@@ -52,12 +52,9 @@
 }
 
 .finder-status {
+    margin: 0;
     font-size: 15px;
     line-height: 1.4;
-
-    p {
-        margin: 0;
-    }
 
     &.close, &.none {
         padding: 8px 12px;

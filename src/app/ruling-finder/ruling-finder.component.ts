@@ -64,6 +64,25 @@ export class RulingFinderComponent implements OnDestroy {
     return question ? this.finder().search(question) : null
   })
 
+  /** What the question found, in one sentence. Empty while there is no question. */
+  readonly outcome = computed(() => {
+    const page = this.result()
+    if (!page) return ''
+    if (!page.close) return 'No ruling on this site is close to this question.'
+    return page.hits.length === 1 ? 'The closest ruling.' : `The ${page.hits.length} closest rulings, best match first.`
+  })
+
+  /** What to make of it: the line that keeps a ruling from being read as an answer. */
+  readonly caveat = computed(() => {
+    const page = this.result()
+    if (!page) return ''
+    if (page.close) return 'Rulings this site already holds, not an answer to your question. '
+      + 'A ruling can be older than a newer reply from the publisher.'
+    if (page.hits.length === 1) return 'This one is only the nearest by wording, and may be about something else.'
+    if (page.hits.length) return `These ${page.hits.length} are only the nearest by wording, and may be about something else.`
+    return 'Try the words printed on the card, or name the card.'
+  })
+
   /** The general rulings whose whole card list has been asked for, by `entry.key`. */
   readonly expanded = signal<ReadonlySet<number>>(new Set())
 

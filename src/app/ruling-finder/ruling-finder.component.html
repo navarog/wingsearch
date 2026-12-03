@@ -7,7 +7,7 @@
 
 <mat-form-field appAnalyticsEvent="Rules question" appearance="fill" class="finder-field">
   <mat-label>Ask a rules question</mat-label>
-  <input #box matInput type="text" autocomplete="off" enterkeyhint="search" [value]="question()"
+  <input #box matInput type="text" autocomplete="off" enterkeyhint="search" maxlength="500" [value]="question()"
     (input)="onInput(box.value)" (keydown.enter)="writeAddress()">
   @if (question()) {
     <button mat-icon-button matSuffix type="button" aria-label="Clear" (click)="onInput(''); box.focus()">
@@ -18,25 +18,14 @@
 </mat-form-field>
 
 <div class="finder-body">
-  <!-- Always in the page, so that a screen reader is told when what it says changes. It is also how
-  the page tells the two kinds of result apart: rulings that are close to the question, and rulings
-  that are only the nearest by wording when none is close. -->
-  <div class="finder-status" role="status" [class.close]="result()?.close" [class.none]="result() && !result().close">
-    @if (result(); as page) {
-      @if (page.close) {
-        <p><strong>{{ page.hits.length === 1 ? 'The closest ruling.' : 'The ' + page.hits.length + ' closest rulings, best match first.' }}</strong>
-          Rulings this site already holds, not an answer to your question. A ruling can be older than a
-          newer reply from the publisher.</p>
-      } @else if (page.hits.length) {
-        <p><strong>No ruling on this site is close to this question.</strong>
-          {{ page.hits.length === 1 ? 'This is only the nearest by wording, and is' : 'These ' + page.hits.length + ' are only the nearest by wording, and are' }}
-          probably about something else.</p>
-      } @else {
-        <p><strong>No ruling on this site is close to this question.</strong>
-          Try the words printed on the card, or name the card.</p>
-      }
-    }
-  </div>
+  <!-- How the page tells the two kinds of result apart: rulings that are close to the question, and
+  rulings that are only the nearest by wording when none is close. The first sentence is the status
+  a screen reader is told when it changes, so it is always in the page, and it is short: the rest
+  would be read out again at every letter typed. -->
+  <p class="finder-status" [class.close]="result()?.close" [class.none]="result() && !result().close">
+    <strong role="status">{{ outcome() }}</strong>
+    {{ caveat() }}
+  </p>
 
   @if (result(); as page) {
     @if (page.hits.length) {

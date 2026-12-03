@@ -21,7 +21,8 @@ const NOTHING = 'Which sleeves fit the bird cards?'
 const entry = (page: Page) => page.getByRole('link', { name: /Rules question\?/ })
 const finder = (page: Page) => page.getByRole('dialog', { name: 'Rules questions' })
 const box = (page: Page) => finder(page).getByRole('textbox', { name: 'Ask a rules question' })
-const status = (page: Page) => finder(page).getByRole('status')
+// The line above the results; its first sentence is the status a screen reader is told.
+const status = (page: Page) => finder(page).locator('.finder-status')
 const rulings = (page: Page) => finder(page).locator('.finder-results > .ruling')
 const address = (question: string) => new RegExp(`/wingsearch/rulings\\?q=${encodeURIComponent(question).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`)
 
@@ -51,7 +52,7 @@ test('a question shows the closest rulings, each with its card and its source', 
   await page.goto('./rulings')
   await ask(page, COWBIRD.question)
 
-  await expect(status(page)).toContainText(/The \d+ closest rulings, best match first\./)
+  await expect(finder(page).getByRole('status')).toHaveText(/^The \d+ closest rulings, best match first\.$/)
   await expect(status(page)).toContainText('not an answer to your question')
   await expect(status(page)).toContainText('A ruling can be older than a newer reply from the publisher.')
 
@@ -94,7 +95,7 @@ test('a shared link shows the same question and the same results', async ({ page
 test('when no ruling is close the page says so, and when nothing fits it shows nothing', async ({ page }) => {
   await page.goto('./rulings')
   await ask(page, UNSETTLED)
-  await expect(status(page)).toContainText('No ruling on this site is close to this question.')
+  await expect(finder(page).getByRole('status')).toHaveText('No ruling on this site is close to this question.')
   await expect(status(page)).toContainText('only the nearest by wording')
   await expect(status(page)).not.toContainText('closest rulings')
   await expect(finder(page).getByRole('list', { name: 'Nearest rulings by wording' })).toBeVisible()

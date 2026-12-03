@@ -175,15 +175,22 @@ describe('RulingFinderComponent', () => {
     expect(el.querySelector('.finder-intro')).toBeNull()
   })
 
-  it('announces the outcome through one status region that is always there', () => {
+  // The region is told to a screen reader whenever it changes, which is at most at every letter:
+  // it is there from the start, and holds the outcome only, not the sentences after it.
+  it('announces the outcome, and only the outcome, through one status region that is always there', () => {
     const el = open('')
-    const region = status(el)
-    expect(region.getAttribute('role')).toBe('status')
+    const region = el.querySelector('[role="status"]')
+    expect(words(region)).toBe('')
 
     fixture.componentInstance.onInput('Can the Bronzed Cowbird hold any eggs?')
     fixture.detectChanges()
-    expect(status(el)).toBe(region)
-    expect(words(region)).toContain('closest rulings')
+    expect(el.querySelector('[role="status"]')).toBe(region)
+    expect(words(region)).toMatch(/^The \d+ closest rulings, best match first\.$/)
+
+    fixture.componentInstance.onInput('Which sleeves fit the bird cards?')
+    fixture.detectChanges()
+    expect(words(region)).toBe('No ruling on this site is close to this question.')
+    expect(el.querySelectorAll('[role="status"]').length).toBe(1)
   })
 
   it('searches at every letter, and writes the question into the address once the typing rests', fakeAsync(() => {
