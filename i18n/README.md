@@ -110,7 +110,9 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Neither| Stands in for the beak icon when a card's beak points neither left nor right |
 | The beak filter uses the regular card.| Explains that the site's beak filter goes by the regular card's direction, not the Fan Art card's |
 
-`Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer. The same is true of the Fan Art rows, which label the site's own filter and detail view. The Fan Art cards' flavour text is shown in English in every language, because the card data only has it in English.
+`Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
+
+The seven Fan Art rows are not printed on a card either: they label the site's own Fan Art Pack filter and detail section. Please translate them like any other label. Only the Fan Art cards' flavour text stays in English, because the card data has it in English only.
 
 Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken.
 

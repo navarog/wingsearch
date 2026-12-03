@@ -431,6 +431,7 @@
         <span appAnalyticsEvent="Toggle fan art" class="pointer fan-art-toggle" role="button" tabindex="0"
           [attr.aria-pressed]="!!query.fanArt" [ngClass]="{inactive: !query.fanArt}"
           (click)="toggleFanArt()" (keydown.enter)="toggleFanArt()"
+          (keydown.space)="$event.preventDefault(); toggleFanArt()"
           matTooltip="{{'Birds with a Fan Art Pack card' | translate}}">
           <mat-icon>palette</mat-icon>
           {{'Fan Art Pack' | translate}}
