@@ -5557,6 +5557,27 @@
     },
     "The beak filter uses the regular card.": {
       "Translated": null
+    },
+    "May we count your visit?": {
+      "Translated": "D\u00fcrfen wir deinen Besuch z\u00e4hlen?"
+    },
+    "If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.": {
+      "Translated": "Wenn du zustimmst, z\u00e4hlt Google Analytics die Besuche und welche Funktionen genutzt werden. Deine Sprach- und Erweiterungseinstellungen werden so oder so in Cookies auf diesem Ger\u00e4t gespeichert."
+    },
+    "Accept": {
+      "Translated": "Akzeptieren"
+    },
+    "Decline": {
+      "Translated": "Ablehnen"
+    },
+    "Cookie settings": {
+      "Translated": "Cookie-Einstellungen"
+    },
+    "No card matches": {
+      "Translated": null
+    },
+    "Showing the closest names instead.": {
+      "Translated": null
     }
   },
   "parameters": {

@@ -6630,6 +6630,27 @@
     },
     "The beak filter uses the regular card.": {
       "Translated": null
+    },
+    "May we count your visit?": {
+      "Translated": "Mogen we je bezoek tellen?"
+    },
+    "If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.": {
+      "Translated": "Als je akkoord gaat, telt Google Analytics de bezoeken en welke functies worden gebruikt. Je taal- en uitbreidingsinstellingen worden hoe dan ook in cookies op dit apparaat opgeslagen."
+    },
+    "Accept": {
+      "Translated": "Accepteren"
+    },
+    "Decline": {
+      "Translated": "Weigeren"
+    },
+    "Cookie settings": {
+      "Translated": "Cookie-instellingen"
+    },
+    "No card matches": {
+      "Translated": null
+    },
+    "Showing the closest names instead.": {
+      "Translated": null
     }
   },
   "parameters": {

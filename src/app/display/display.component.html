@@ -1,5 +1,12 @@
 <div class="card-grid" infiniteScroll [infiniteScrollDistance]="3" [infiniteScrollThrottle]="50"
   [infiniteScrollDisabled]="scrollDisabled$ | async" (scrolled)="onScroll()">
+  <!-- The query found nothing, so these cards are a guess at what it meant (see name-suggest.ts). Said
+  above them rather than offered as a link, so the guess is visible without another tap. -->
+  @if (suggestionsFor$ | async; as typed) {
+    <p class="suggestion-note" role="status">
+      {{ 'No card matches' | translate }} “{{ typed }}”. {{ 'Showing the closest names instead.' | translate }}
+    </p>
+  }
   @for (card of cards$ | async; track card) {
     <!-- A ruling is prose, so it spans the grid instead of taking a card-shaped tile. -->
     @if (isRulingCard(card)) {

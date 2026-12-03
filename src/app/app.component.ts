@@ -1,7 +1,9 @@
 import { Component, OnInit, inject } from '@angular/core'
 import { MatIconRegistry } from '@angular/material/icon'
 import { DomSanitizer } from '@angular/platform-browser'
+import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
+import { TranslatePipe } from './translate.pipe'
 
 @Component({
   standalone: false,
@@ -11,6 +13,8 @@ import { CookiesService } from './cookies.service'
 })
 export class AppComponent implements OnInit {
   private cookies = inject(CookiesService)
+  private analytics = inject(AnalyticsService)
+  private translate = inject(TranslatePipe)
 
   title = 'wingsearch'
   displayConsent = false
@@ -23,10 +27,22 @@ export class AppComponent implements OnInit {
   }
 
   ngOnInit(): void {
-    this.displayConsent = !Number(this.cookies.getCookie('consent'))
+    // The language cookie is only ever written once the banner has been answered, so reading it
+    // here needs no separate check.
+    this.analytics.start(this.cookies.getCookie('language') || 'en')
+    this.displayConsent = this.analytics.consent === null
   }
 
   onConsentChange() {
     this.displayConsent = false
+  }
+
+  /** The footer link: show the banner again so the choice can be changed. */
+  openConsent() {
+    this.displayConsent = true
+  }
+
+  t(text: string): string {
+    return this.translate.transform(text)
   }
 }

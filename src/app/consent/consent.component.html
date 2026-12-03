@@ -1,12 +1,13 @@
-<mat-card class="mat-elevation-z20">
+<mat-card class="mat-elevation-z20" role="region" aria-labelledby="consent-heading">
     <div class="body">
         <div class="text">
-            <strong>We use cookies</strong><br>
-            But only for aggregate analytics and to save some filter settings
-            (selected language, expansions, asset packs).
+            <strong id="consent-heading">{{ t('May we count your visit?') }}</strong><br>
+            {{ t('If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.') }}
         </div>
     </div>
     <mat-card-actions>
-        <div class="choice green" (click)="setConsent('1')">I understand</div>
+        <!-- Two identical buttons on purpose: declining has to be exactly as easy as accepting. -->
+        <button type="button" class="choice" (click)="accept()">{{ t('Accept') }}</button>
+        <button type="button" class="choice" (click)="decline()">{{ t('Decline') }}</button>
     </mat-card-actions>
 </mat-card>
