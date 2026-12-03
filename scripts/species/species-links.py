@@ -11,7 +11,9 @@ Four inputs, two outputs:
   * `allaboutbirds-guide-pages.txt`, the guide pages known to exist, from the
     Internet Archive's index of the site (its header says how it was made).
   * `wikidata.json`, one batch query against Wikidata (CC0), committed so the
-    build step needs no network. Refresh it with --fetch-wikidata.
+    build step needs no network. Refresh it with --fetch-wikidata, which needs
+    --user-agent: the script has no User-Agent of its own, so the request goes out
+    in the name of whoever runs it (see --help).
 
 and it writes
 
@@ -58,7 +60,7 @@ of a split -- Northern_Goshawk is on the Eurasian bird, the page is about the
 American one.)
 
     scripts/species/species-links.py --taxonomy eBird_taxonomy_v2025-4.csv
-    scripts/species/species-links.py --taxonomy ... --fetch-wikidata
+    scripts/species/species-links.py --taxonomy ... --fetch-wikidata --user-agent "..."
     scripts/species/species-links.py --taxonomy ... --old-taxonomy eBird_Taxonomy_v2021.csv
 
 Standard library only.
@@ -81,7 +83,18 @@ DATA = os.path.join(ROOT, 'src', 'assets', 'data')
 
 TAXONOMY_URL = 'https://www.birds.cornell.edu/clementschecklist/download/'
 SPARQL = 'https://query.wikidata.org/sparql'
-USER_AGENT = 'wingsearch-species-links/1.0 (https://github.com/navarog/wingsearch)'
+NO_USER_AGENT = '''--fetch-wikidata needs --user-agent "<text>".
+
+The Wikimedia Foundation User-Agent Policy asks every script for a User-Agent
+that names the person or project running it and a way to contact them, and
+Wikidata's robots.txt disallows its query service (/sparql) for every robot.
+So this script has no User-Agent of its own: decide for yourself whether to
+send the query, say who you are, and run it once, not in a loop. For example:
+
+    --user-agent "my-name-or-project/1.0 (contact: me@example.org)"
+
+The committed wikidata.json is all the build needs; without --fetch-wikidata
+the script reads it and makes no request.'''
 
 # Wikipedia editions, by wiki code: English plus one per language the site offers.
 # The app maps its own language codes onto these (dk -> da, jp -> ja).
@@ -165,7 +178,7 @@ def concept_changes(cards, matched, old_rows):
                    f"now {now['code']} {now.get('ebirdName', '-')} [{now['method']}]")
 
 
-def fetch_wikidata(matched, raw_cache=None):
+def fetch_wikidata(matched, user_agent, raw_cache=None):
     codes = sorted({e['code'] for e in matched.values() if e['code']})
     names = sorted(set(matched) | {e['ebirdSci'] for e in matched.values() if e.get('ebirdSci')})
     q = '''SELECT ?item ?code ?taxon ?aab ?wiki ?title WHERE {
@@ -181,7 +194,7 @@ def fetch_wikidata(matched, raw_cache=None):
         ' '.join(json.dumps(n) for n in names),
         ' '.join(f'<https://{w}.wikipedia.org/>' for w in WIKIS))
     req = urllib.request.Request(SPARQL, data=urllib.parse.urlencode({'query': q}).encode(),
-                                 headers={'User-Agent': USER_AGENT, 'Accept': 'application/sparql-results+json'})
+                                 headers={'User-Agent': user_agent, 'Accept': 'application/sparql-results+json'})
     with urllib.request.urlopen(req, timeout=300) as r:
         rows = json.load(r)['results']['bindings']
 
@@ -277,9 +290,15 @@ def main():
     ap.add_argument('--taxonomy', required=True, help='eBird taxonomy CSV, e.g. eBird_taxonomy_v2025-4.csv')
     ap.add_argument('--taxonomy-url', default=TAXONOMY_URL, help='where that file was downloaded from')
     ap.add_argument('--old-taxonomy', help='an older taxonomy CSV; lists cards whose species concept changed')
-    ap.add_argument('--fetch-wikidata', action='store_true', help='refresh wikidata.json (one query)')
+    ap.add_argument('--fetch-wikidata', action='store_true',
+                    help='refresh wikidata.json (one query); needs --user-agent')
+    ap.add_argument('--user-agent', help='with --fetch-wikidata, the User-Agent to send: who you are and how to '
+                    'reach you, e.g. "my-name-or-project/1.0 (contact: me@example.org)"')
     ap.add_argument('--raw-cache', help='with --fetch-wikidata, also keep the raw query response here')
     args = ap.parse_args()
+    # Before anything else, so that a missing --user-agent can never get as far as a request.
+    if args.fetch_wikidata and not (args.user_agent or '').strip():
+        sys.exit(NO_USER_AGENT)
 
     cards = load_cards()
     taxonomy = load_taxonomy(args.taxonomy)
@@ -304,7 +323,7 @@ def main():
             print('  ' + line)
 
     if args.fetch_wikidata:
-        fetch_wikidata(matched, args.raw_cache)
+        fetch_wikidata(matched, args.user_agent.strip(), args.raw_cache)
     with open(os.path.join(HERE, 'wikidata.json'), encoding='utf-8') as f:
         wikidata = json.load(f)
 
