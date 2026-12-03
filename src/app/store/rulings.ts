@@ -13,8 +13,8 @@ import { rulingCardsSearch } from './cards-search'
  * of a round -- that a player comes to a rulings view to look up. Each of the 58 rows of general.json
  * appears on many cards (2028 attachments), so grouping them back together is what this file does.
  *
- * A ruling is identified by its id *and* its text, never the id alone: three ids carry two general rows
- * each. `key` is the surrogate the FlexSearch document id needs.
+ * A ruling is identified by its id *and* its text, never the id alone: three ids carry more than one
+ * general row. `key` is the surrogate the FlexSearch document id needs.
  */
 
 // `generalRulings` is the 58 rows of general.json in file order (see card-data.ts). `name` is the
