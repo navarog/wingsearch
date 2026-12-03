@@ -33,6 +33,7 @@ export class SearchComponent implements OnInit {
     this.filteredBonusCards = this.store.select(({ app }) => app.activeBonusCards)
     this.bonusCards = this.store.select(({ app }) => app.bonusCards)
     this.rulingCards = this.store.select(({ app }) => app.displayedStats.rulingCards)
+    this.fanArtCards = this.store.select(({ app }) => app.displayedStats.fanArtCards)
     this.query = {
       ...this.query,
       expansion: {
@@ -160,7 +161,10 @@ export class SearchComponent implements OnInit {
     beak: {
       left: true,
       right: true
-    }
+    },
+    // Narrows rather than adds, and says nothing about which sets a player owns, so unlike the
+    // expansions and promo packs it is not kept in a cookie and Reset clears it.
+    fanArt: false
   }
 
   bonusControl = new FormControl()
@@ -168,6 +172,7 @@ export class SearchComponent implements OnInit {
   filteredBonusCards: Observable<BonusCard[]>
   bonusCards: Observable<BonusCard[]>
   rulingCards: Observable<number>
+  fanArtCards: Observable<number>
 
   canFitStats: boolean
 
@@ -319,7 +324,8 @@ export class SearchComponent implements OnInit {
       colors: { brown: true, pink: true, white: true, teal: true, yellow: true },
       food: { invertebrate: 0, seed: 0, fruit: 0, fish: 0, rodent: 0, nectar: 0, 'wild (food)': 0, 'no-food': 0 },
       nest: { bowl: true, cavity: true, ground: true, none: true, platform: true, wild: true },
-      beak: { left: true, right: true }
+      beak: { left: true, right: true },
+      fanArt: false
     }
     this.bonusControl.setValue('')
     this.onBonusChange()
@@ -395,6 +401,11 @@ export class SearchComponent implements OnInit {
 
   toggleBeak(beak: string) {
     this.query = { ...this.query, beak: { ...this.query.beak, [beak]: !this.query.beak[beak] } }
+    this.onQueryChange()
+  }
+
+  toggleFanArt() {
+    this.query = { ...this.query, fanArt: !this.query.fanArt }
     this.onQueryChange()
   }
 

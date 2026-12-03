@@ -11,6 +11,25 @@
           <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher></div>
         </div>
       }
+      @if (hasFanArtCard) {
+        <!-- The Fan Art Pack's card for this bird is mechanically the same card, so what it adds is
+             its own flavour text, and on 40 birds a beak facing another way -- which matters to the
+             beak-direction goals. The flavour text exists in English only, whatever the language. -->
+        <div class="fan-art">
+          <h2>{{'Fan Art Pack' | translate}}</h2>
+          <div class="fan-art-flavor" lang="en">{{data.card['Fan Art flavor text']}}</div>
+          @if (fanArtBeakDiffers) {
+            <div class="fan-art-beak-label">{{'Beak direction' | translate}}</div>
+            <div class="fan-art-beak">
+              <span class="direction">{{'Fan Art card' | translate}}
+                <span class="icons" [innerHTML]="fanArtBeakIcons || ('Neither' | translate) | iconize"></span></span>
+              <span class="direction">{{'Regular card' | translate}}
+                <span class="icons" [innerHTML]="regularBeakIcons || ('Neither' | translate) | iconize"></span></span>
+            </div>
+            <div class="fan-art-beak-note">{{'The beak filter uses the regular card.' | translate}}</div>
+          }
+        </div>
+      }
       @if (data.card.rulings.length || data.card.additionalRulings.length) {
         <div class="rulings">
           @if (data.card.rulings.length) {

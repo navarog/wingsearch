@@ -8,11 +8,14 @@
     "test": "ng test",
     "test:data": "node --test \"test/**/*.test.mjs\"",
     "test:ci": "ng test --watch=false --browsers=ChromeHeadlessNoSandbox --code-coverage",
+    "test:pages": "node --test tools/card-pages/*.test.mjs",
+    "test:e2e": "playwright test",
+    "visual:diff": "node e2e/visual-diff.mjs",
     "lint": "ng lint",
     "http-server": "http-server -p 8080 -c-1 dist/wingsearch",
     "build-local": "ng build --configuration production --output-hashing=bundles && cp dist/wingsearch/index.html dist/wingsearch/404.html",
-    "build-pages": "ng build --configuration production --base-href /wingsearch/ --output-hashing=bundles && cp dist/wingsearch/index.html dist/wingsearch/404.html",
-    "build-preview": "ng build --configuration production,preview --output-hashing=bundles && cp .preview/wingsearch/index.html .preview/wingsearch/404.html",
+    "build-pages": "ng build --configuration production --base-href /wingsearch/ --output-hashing=bundles && cp dist/wingsearch/index.html dist/wingsearch/404.html && node tools/card-pages/card-pages.mjs dist/wingsearch",
+    "build-preview": "ng build --configuration production,preview --output-hashing=bundles && cp .preview/wingsearch/index.html .preview/wingsearch/404.html && node tools/card-pages/card-pages.mjs .preview/wingsearch",
     "preview": "npm run build-preview && http-server .preview -p 8080 -c-1",
     "serve-preview": "http-server .preview -p 8080 -c-1"
   },
@@ -47,6 +50,7 @@
     "@angular/cli": "^22.1.4",
     "@angular/compiler-cli": "^22.1.4",
     "@eslint/js": "^9.36.0",
+    "@playwright/test": "~1.65.2",
     "@types/jasmine": "~5.1.0",
     "angular-eslint": "^22.0.0",
     "eslint": "^9.36.0",
@@ -57,6 +61,8 @@
     "karma-coverage": "~2.2.0",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
+    "pixelmatch": "^7.2.0",
+    "pngjs": "^7.0.0",
     "typescript": "~6.0.0",
     "typescript-eslint": "^8.44.1"
   }
