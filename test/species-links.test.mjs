@@ -1,0 +1,142 @@
+// Data checks for the species links in the card dialog (scripts/species/species-links.py).
+//
+//   npm run test:data
+//   EBIRD_TAXONOMY=path/to/eBird_taxonomy_v2025-4.csv npm run test:data   # also checks every code against it
+//
+// The taxonomy CSV is Cornell's download and is not committed, so the checks against it run only when
+// it is given; everything else runs anywhere, CI included.
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync, readdirSync, existsSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+import { fileURLToPath } from 'node:url'
+import { dirname, join } from 'node:path'
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..')
+const read = (...p) => readFileSync(join(root, ...p), 'utf8')
+const json = (...p) => JSON.parse(read(...p))
+
+const cards = [...json('src/assets/data/master.json'), ...json('src/assets/data/hummingbirds.json')]
+const record = json('scripts/species/ebird-match.json')
+const matched = record.cards
+const overrides = Object.fromEntries(Object.entries(json('scripts/species/overrides.json')).filter(([k]) => !k.startsWith('_')))
+const languageDir = join(root, 'src/assets/data/species')
+const files = Object.fromEntries(readdirSync(languageDir).filter(f => f.endsWith('.json'))
+  .map(f => [f.replace(/\.json$/, ''), JSON.parse(readFileSync(join(languageDir, f), 'utf8'))]))
+const guidePages = new Set(read('scripts/species/allaboutbirds-guide-pages.txt').split('\n')
+  .map(l => l.trim()).filter(l => l && !l.startsWith('#')).map(l => l.toLowerCase()))
+
+// Two cards that are honestly the same eBird species. Empty today; a new entry needs a reason.
+const SHARED_CODES = {}
+
+test('there is one mapping entry per card, keyed by its scientific name', () => {
+  const names = cards.map(c => c['Scientific name'].trim())
+  assert.equal(new Set(names).size, cards.length, 'two cards share a scientific name, so it cannot be the key')
+  // A card renamed or added without re-running the script shows up here, not as a silently missing link.
+  assert.deepEqual(Object.keys(matched).sort(), [...names].sort())
+  for (const card of cards)
+    assert.equal(matched[card['Scientific name'].trim()].card, card['Common name'].trim())
+})
+
+test('the app ships a file for every language the site offers, and no other', () => {
+  const offered = read('src/app/search/search.component.ts').match(/supportedLanguages = \[([\s\S]*?)\]/)[1]
+  const codes = [...offered.matchAll(/value: '(\w+)'/g)].map(m => m[1]).sort()
+  assert.deepEqual(Object.keys(files).sort(), codes)
+})
+
+test('every language file agrees with the review record', () => {
+  for (const [language, file] of Object.entries(files)) {
+    for (const [sci, entry] of Object.entries(file)) {
+      assert.ok(matched[sci], `${language}: ${sci} is not a card`)
+      assert.ok(matched[sci].code, `${language}: ${sci} has links but no confident species`)
+      assert.equal(entry.e, matched[sci].code, `${language}: ${sci}`)
+      assert.ok(!(entry.w && entry.en), `${language}: ${sci} has both a local and an English title`)
+      for (const title of [entry.w, entry.en].filter(t => t !== undefined))
+        assert.ok(title.trim().length, `${language}: ${sci} has a blank title`)
+    }
+    for (const [sci, m] of Object.entries(matched))
+      if (m.code)
+        assert.ok(file[sci], `${language}: ${m.card} has an eBird species but no entry`)
+  }
+})
+
+test('eBird and All About Birds links are the same in every language', () => {
+  const [first, ...rest] = Object.values(files)
+  for (const file of rest)
+    for (const sci of Object.keys(first))
+      assert.deepEqual([file[sci].e, file[sci].a], [first[sci].e, first[sci].a], sci)
+})
+
+test('an English-language file never labels its article as a fallback', () => {
+  assert.ok(Object.values(files.en).every(entry => entry.en === undefined))
+})
+
+test('no two birds share an eBird species unless explained', () => {
+  const byCode = {}
+  for (const m of Object.values(matched))
+    if (m.code)
+      (byCode[m.code] ??= []).push(m.card)
+  const shared = Object.fromEntries(Object.entries(byCode).filter(([, v]) => v.length > 1))
+  assert.deepEqual(Object.keys(shared).sort(), Object.keys(SHARED_CODES).sort(), JSON.stringify(shared))
+})
+
+test('All About Birds is linked only to guide pages known to exist', () => {
+  for (const entry of Object.values(files.en))
+    if (entry.a)
+      assert.ok(guidePages.has(entry.a.toLowerCase()), entry.a)
+})
+
+test('every hand decision names a card and gives a reason', () => {
+  for (const [sci, o] of Object.entries(overrides)) {
+    assert.ok(matched[sci], `override for ${sci}, which no card has`)
+    assert.equal(matched[sci].method, 'override', sci)
+    assert.equal(matched[sci].code, o.code, sci)
+    assert.ok(o.reason && o.reason.length > 40, `${sci}: say why`)
+  }
+})
+
+test('a bird with no confident species gets no links at all', () => {
+  const unmapped = Object.entries(matched).filter(([, m]) => !m.code).map(([sci]) => sci)
+  // Australasian Pipit, Olive-backed Sunbird, Rufous-naped Wren: all split by eBird since printing.
+  assert.deepEqual(unmapped.sort(), ['Anthus novaeseelandiae', 'Campylorhynchus rufinucha', 'Cinnyris jugularis'])
+  for (const file of Object.values(files))
+    for (const sci of unmapped)
+      assert.equal(file[sci], undefined, sci)
+})
+
+test('birds on the far side of a split or lump link the half the card means', () => {
+  // Each of these went wrong at least once while the mapping was built; see overrides.json.
+  const expect = {
+    'Tyto alba': { e: 'brnowl', a: 'American_Barn_Owl', w: 'American barn owl' },           // not Western Barn Owl
+    'Setophaga petechia': { e: 'yelwar1', a: 'Northern_Yellow_Warbler', w: 'American yellow warbler' },
+    'Accipiter gentilis': { e: 'norgos1', w: 'Eurasian goshawk' },                             // not the American guide page
+    'Taeniopygia castanotis': { e: 'zebfin2', w: 'Australian zebra finch' },                   // not Sunda zebra finch
+  }
+  for (const [sci, links] of Object.entries(expect))
+    assert.deepEqual(files.en[sci], links, sci)
+})
+
+const taxonomyPath = process.env.EBIRD_TAXONOMY
+test('every code is a species in the taxonomy the mapping was built from', { skip: !taxonomyPath && 'EBIRD_TAXONOMY not set' }, () => {
+  assert.ok(existsSync(taxonomyPath), taxonomyPath)
+  const raw = readFileSync(taxonomyPath)
+  assert.equal(createHash('sha256').update(raw).digest('hex'), record._taxonomy.sha256,
+    'not the file ebird-match.json was built from')
+  const lines = raw.toString('utf8').replace(/^\uFEFF/, '').split(/\r?\n/)
+  const header = lines[0].split(',')
+  const col = name => header.indexOf(name)
+  const species = new Map()
+  for (const line of lines.slice(1)) {
+    // CATEGORY, SPECIES_CODE and the names come before the first quoted field, so a plain split is enough.
+    const f = line.split(',')
+    if (f[col('CATEGORY')] === 'species')
+      species.set(f[col('SPECIES_CODE')], { name: f[col('PRIMARY_COM_NAME')], sci: f[col('SCI_NAME')] })
+  }
+  assert.equal(species.size, record._taxonomy.species)
+  for (const m of Object.values(matched)) {
+    if (!m.code)
+      continue
+    assert.ok(species.has(m.code), `${m.card}: ${m.code} is not a species`)
+    assert.deepEqual([m.ebirdName, m.ebirdSci], [species.get(m.code).name, species.get(m.code).sci], m.card)
+  }
+})

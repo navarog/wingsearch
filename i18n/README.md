@@ -116,6 +116,8 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Cookie settings| Link in the page footer that brings the banner back so the choice can be changed |
 | No card matches| First half of the note above the cards when a search finds nothing and the closest card names are shown instead. The search text follows it in quotes |
 | Showing the closest names instead.| Second half of that note |
+| Learn more about this bird| Introduces the links under the card in its detail view, to the bird's pages on eBird, All About Birds and Wikipedia |
+| Wikipedia (English)| Label of the Wikipedia link when there is no article in your language and the link goes to the English one |
 | Filter understood| Read to screen reader users before the label of a chip under the search box, as in `Filter understood: Wetland. Remove.` |
 | Remove| Read after the label of such a chip: what pressing it does |
 | Searched for| Introduces the words of a search that were looked up in the card text. The words follow it in quotes |
@@ -139,6 +141,8 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 The seven Fan Art rows are not printed on a card either: they label the site's own Fan Art Pack filter and detail section. Please translate them like any other label. Only the Fan Art cards' flavour text stays in English, because the card data has it in English only.
 
 The five cookie banner rows label the banner a first-time visitor sees and the footer link that brings it back.
+
+The `Learn more about this bird` and `Wikipedia (English)` rows are not printed on a card either: they label the links from a bird's detail view to its pages on eBird, All About Birds and Wikipedia. Please translate them like any other label.
 
 The rows from `Filter understood` down belong to the chips under the search box. When a search finds nothing as plain text, the site reads it as a sentence: `cheap wetland birds that tuck cards` becomes the chips `food cost ≤ 1` and `Wetland` and a text search for `tuck`. Two things to know when you fill them in:
 

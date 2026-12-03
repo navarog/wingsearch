@@ -21,6 +21,16 @@ or 4xx/5xx request for the site's own files, or a request to an analytics host t
 block. The analytics hosts are aborted in every context; the accept test asserts the tag really
 tried to load, so the block is what stopped it.
 
+[back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid, follows a link in one
+of its rulings to another card and walks the history: bird to bird, bird to bonus card, from a card
+opened straight from its address, and after closing the dialog. At every step the one open dialog
+must show the card the address names; Back from the first card must close it onto the list with the
+search kept, the scroll position kept and the tile that opened it focused.
+
+[species-links.spec.ts](species-links.spec.ts) opens `/card/11` (American Robin) and checks the
+links under the card art: eBird, All About Birds and Wikipedia, each with its exact address and
+`target="_blank"` with `rel="noopener"`, and no request from the page to any of those three sites.
+
 [typo-search.spec.ts](typo-search.spec.ts) checks the note above the cards when a misspelt name is
 guessed. [sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck
 cards` and checks the chips under the search box: that each is a button named `Filter understood:

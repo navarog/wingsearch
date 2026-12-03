@@ -147,7 +147,6 @@ candidates = {
     # Powers that lay more than one [egg] somewhere other than a single named bird -- where
     # "may I put both on one bird?" can actually be asked.
     '20260814': lambda row: not pd.isna(row['Power text']) and re.search(r"lay (?!1 )(\d+|all|up to \d+) \[egg\]", row['Power text'], re.IGNORECASE) is not None and re.search(r"lay (\d+|all|up to \d+) \[egg\] on (this bird|each)", row['Power text'], re.IGNORECASE) is None,
-    '20260816': lambda row: not pd.isna(row['Power text']) and re.search(r"birdfeeder", row['Power text'], re.IGNORECASE) is not None and re.search(r"\[(seed|invertebrate|fish|fruit|rodent|nectar)\] and(/or)? (1 )?\[", row['Power text'], re.IGNORECASE) is not None,
 }
 
 

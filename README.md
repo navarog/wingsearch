@@ -12,7 +12,7 @@ If you own the game in another language that is not translated and want to contr
 
 ## Running the tests
 
-`npm run test:ci` runs the unit specs. `npm run build-pages && npm run test:e2e` builds the site and runs the browser smoke tests against it in Chromium (install it once with `npx playwright install chromium`). [e2e/README.md](e2e/README.md) also explains how to compare two builds screenshot by screenshot.
+`npm run test:ci` runs the unit specs. `npm run build-pages && npm run test:e2e` builds the site and runs the browser smoke tests against it in Chromium (install it once with `npx playwright install chromium`; the build needs it too, to draw each card page's link-preview picture). [e2e/README.md](e2e/README.md) also explains how to compare two builds screenshot by screenshot.
 
 ## Special thanks
 The app is using [data](https://boardgamegeek.com/filepage/193164/wingspan-bird-card-spreadsheet) made by TawnyFrogmouth.
@@ -20,6 +20,11 @@ The app is using [data](https://boardgamegeek.com/filepage/193164/wingspan-bird-
 Thanks, Robbie, nightpool, and Bastian for all the work on hidden asset packs 🥚
 
 Special thanks to gspindles for bringing additional fan promo packs to life. 
+
+The links from each card to the real bird use the species codes of the [eBird/Clements Checklist of Birds of the World](https://www.birds.cornell.edu/clementschecklist/) (Cornell Lab of Ornithology, v2025, April 2026 revision), Wikipedia article titles from [Wikidata](https://www.wikidata.org/) (CC0), and, to know which [All About Birds](https://www.allaboutbirds.org/) pages exist, the [Internet Archive](https://web.archive.org/)'s index of that site. Only links and identifiers are used; no text, photos or sounds from these sites are copied.
+
+## Fonts
+The site uses open fonts. [Cardenio Modern](http://nilscordes.com/?page_id=564&lang=en) by Nils Cordes (CC BY 4.0), [Amatic SC](https://github.com/googlefonts/AmaticSC) by Vernon Adams, Ben Nathan and Thomas Jockin (SIL Open Font License 1.1) and [Yellowtail](https://github.com/google/fonts/tree/main/apache/yellowtail) by Astigmatic (Apache License 2.0) are in [src/assets/fonts](src/assets/fonts/README.md), with their licences. Jost, Open Sans, Pangolin and Material Icons are loaded from Google Fonts.
 
 ## License
 This project is licensed under the terms of the [GNU GPLv3  license](LICENSE.md).

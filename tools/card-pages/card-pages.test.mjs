@@ -10,6 +10,7 @@ import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import {
   SITE, loadCards, describeCard, renderPage, renderSitemap, renderRobots, escapeHtml, markersToWords, cardUrl,
+  PREVIEW, previewFile, previewUrl,
 } from './card-pages.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
@@ -21,6 +22,9 @@ const SHELL = `<!doctype html>
   <title>Wingsearch - Wingspan cards search</title>
   <base href="/wingsearch/">
   <meta name="description" content="Browse all cards of popular board game Wingspan">
+  <meta property="og:image" content="https://navarog.github.io/wingsearch/assets/ogimage.jpg">
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:description" content="Not sure how to play a card?" />
 </head>
 <body><app-root></app-root></body>
@@ -94,6 +98,32 @@ test('a bird page carries its own head tags and a summary inside <app-root>', ()
   assert.match(html, /<base href="\/wingsearch\/">/, 'the base href is left alone')
 })
 
+test('a card page names its own preview picture, with its size and a description', () => {
+  const osprey = cards.find(c => c['Common name'] === 'Osprey')
+  const html = renderPage(SHELL, describeCard(osprey))
+  const image = `${SITE}preview/${osprey.id}.jpg`
+  assert.equal(previewUrl(osprey.id), image)
+  assert.equal(previewFile(osprey.id), `preview/${osprey.id}.jpg`)
+  assert.match(html, new RegExp(`<meta property="og:image" content="${image}">`))
+  assert.match(html, new RegExp(`<meta name="twitter:image" content="${image}">`))
+  assert.match(html, /<meta property="og:image:width" content="1200">/)
+  assert.match(html, /<meta property="og:image:height" content="630">/)
+  assert.match(html, /<meta property="og:image:type" content="image\/jpeg">/)
+  const alt = 'Osprey, a Wingspan bird card, as drawn on Wingsearch, an unofficial fan site'
+  assert.match(html, new RegExp(`<meta property="og:image:alt" content="${alt}">`))
+  assert.match(html, new RegExp(`<meta name="twitter:image:alt" content="${alt}">`))
+  assert.doesNotMatch(html, /ogimage\.jpg/, 'the home page picture is replaced, not repeated')
+  for (const tag of ['og:image', 'og:image:width', 'og:image:height']) {
+    assert.equal(html.split(`<meta property="${tag}" `).length - 1, 1, tag)
+  }
+  assert.deepEqual([PREVIEW.width, PREVIEW.height, PREVIEW.type], [1200, 630, 'image/jpeg'])
+})
+
+test('the fan-made bonus card\'s picture description does not say "fan-made" twice', () => {
+  const html = renderPage(SHELL, describeCard(cards.find(c => /^\[Fan Made\]/.test(c['Bonus card'] || ''))))
+  assert.match(html, /content="Caprimulgiform Specialist \(fan-made\), a Wingspan bonus card, as drawn on Wingsearch/)
+})
+
 test('card text is escaped, and only the bonus cards\' own formatting tags survive', () => {
   const tricky = {
     id: 9999, CardType: 'Bird', 'Common name': 'Bird <script>alert(1)</script> & "Co"', 'Scientific name': 'X y',
@@ -110,6 +140,7 @@ test('a shell the generator does not recognise is an error, not a silent copy', 
   const info = describeCard(cards[0])
   assert.throws(() => renderPage(SHELL.replace('<app-root></app-root>', '<app-root>x</app-root>'), info), /app-root/)
   assert.throws(() => renderPage(SHELL.replace(/<title>.*<\/title>/, ''), info), /title/)
+  assert.throws(() => renderPage(SHELL.replace(/<meta property="og:image" [^>]*>/, ''), info), /og:image/)
 })
 
 test('the sitemap and robots.txt use absolute URLs on the live site', () => {

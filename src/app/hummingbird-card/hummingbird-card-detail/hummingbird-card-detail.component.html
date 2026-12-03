@@ -1,9 +1,10 @@
-<div matDialogContent class="detail-container" [ngClass]="layout" (window:resize)="onResize($event)">
+<div #content matDialogContent class="detail-container" [ngClass]="layout" (window:resize)="onResize($event)">
   <div class="flex-content">
     <mat-card #cardWrapper class="card-wrapper">
       <div class="card-content">
         <app-hummingbird-card [card]="data.card"></app-hummingbird-card>
       </div>
+      <app-species-links [scientificName]="data.card['Scientific name']"></app-species-links>
       @if (data.card.Note) {
         <div class="note">
           <h2>Appendix entry</h2>

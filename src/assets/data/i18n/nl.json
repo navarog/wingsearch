@@ -6452,7 +6452,7 @@
     "1042": {
       "English name": "Forest Ranger",
       "Name": "Bosbeheerder",
-      "Condition": "Opeenvolgende vogels in [forest] met op- of aflopende puntenwaarden. ",
+      "Condition": "Opeenvolgende vogels in [forest] met op- of aflopende puntenwaarden.",
       "Explanatory text": "De puntenwaarde van elke vogel moet hoger zijn dan die van de volgende. Je mag van rechts naar links of van links naar rechts.",
       "VP": "3 opeenvolgende vogels: 3[point]; 4 opeenvolgende vogels: 5[point]; 5 opeenvolgende vogels: 8[point]",
       "Note": null
@@ -6468,7 +6468,7 @@
     "1044": {
       "English name": "Grassland Ranger",
       "Name": "Weidewachter",
-      "Condition": "Opeenvolgende vogels in [grassland] met op- of aflopende puntenwaarden. ",
+      "Condition": "Opeenvolgende vogels in [grassland] met op- of aflopende puntenwaarden.",
       "Explanatory text": "De puntenwaarde van elke vogel moet hoger zijn dan die van de volgende. Je mag van rechts naar links of van links naar rechts.",
       "VP": "3 opeenvolgende vogels: 3[point]; 4 opeenvolgende vogels: 5[point]; 5 opeenvolgende vogels: 8[point]",
       "Note": null
@@ -6500,14 +6500,14 @@
     "1048": {
       "English name": "Wetland Ranger",
       "Name": "Moeraswachter",
-      "Condition": "Opeenvolgende vogels in [wetland] met op- of aflopende puntenwaarden. ",
+      "Condition": "Opeenvolgende vogels in [wetland] met op- of aflopende puntenwaarden.",
       "Explanatory text": "De puntenwaarde van elke vogel moet hoger zijn dan die van de volgende. Je mag van rechts naar links of van links naar rechts.",
       "VP": "3 opeenvolgende vogels: 3[point]; 4 opeenvolgende vogels: 5[point]; 5 opeenvolgende vogels: 8[point]",
       "Note": null
     },
     "1049": {
       "English name": "Winter Feeder",
-      "Name": "Wintervoeder ",
+      "Name": "Wintervoeder",
       "Condition": "Voedsel in je voorraad aan het einde van het spel",
       "Explanatory text": null,
       "VP": null,
@@ -6516,49 +6516,49 @@
   },
   "goals": {
     "2031": {
-      "English name": "Invertebrate in Food Cost of Your Birds",
+      "English name": "Invertebrate in food cost of your birds",
       "Name": null,
       "Condition": "[invertebrate] in voedselkosten van je vogels",
       "Explanatory Text": null
     },
     "2030": {
-      "English name": "Fruit + Seed in Food Cost of Your Birds",
+      "English name": "Fruit + Seed in food cost of your birds",
       "Name": null,
       "Condition": "[fruit] + [seed] in voedselkosten van je vogels",
       "Explanatory Text": null
     },
     "2033": {
-      "English name": "Rodent + Fish in Food Cost of Your Birds",
+      "English name": "Rodent + Fish in food cost of your birds",
       "Name": null,
       "Condition": "[rodent] + [fish] in voedselkosten van je vogels",
       "Explanatory Text": null
     },
     "2032": {
-      "English name": "No Goal",
+      "English name": "No goal",
       "Name": null,
       "Condition": "Geen doel",
       "Explanatory Text": null
     },
     "2026": {
-      "English name": "Beak Pointing Left",
+      "English name": "Beak pointing left",
       "Name": null,
       "Condition": "Snavel wijst naar links",
       "Explanatory Text": null
     },
     "2027": {
-      "English name": "Beak Pointing Right",
+      "English name": "Beak pointing right",
       "Name": null,
       "Condition": "Snavel wijst naar rechts",
       "Explanatory Text": null
     },
     "2029": {
-      "English name": "Cubes on \"Play a Bird\"",
+      "English name": "Cubes on \"play a bird\"",
       "Name": null,
       "Condition": "[cube] op \"Speel een vogel\"",
       "Explanatory Text": null
     },
     "2028": {
-      "English name": "Birds Worth Less than or Equal to 3 Points",
+      "English name": "Birds worth less than or equal to 3 points",
       "Name": null,
       "Condition": "[bird] die \u22643[point] waard zijn",
       "Explanatory Text": null
@@ -6650,6 +6650,12 @@
       "Translated": null
     },
     "Showing the closest names instead.": {
+      "Translated": null
+    },
+    "Learn more about this bird": {
+      "Translated": null
+    },
+    "Wikipedia (English)": {
       "Translated": null
     },
     "Filter understood": {

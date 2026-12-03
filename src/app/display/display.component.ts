@@ -5,13 +5,14 @@ import {
 } from '../store/app.interfaces'
 import { selectCard, State } from '../store/router'
 import { Observable } from 'rxjs'
+import { filter } from 'rxjs/operators'
 import { MatDialog } from '@angular/material/dialog'
 import { scroll } from '../store/app.actions'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { BonusCardDetailComponent } from '../bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { HummingbirdCardDetailComponent } from '../hummingbird-card/hummingbird-card-detail/hummingbird-card-detail.component'
 import { AnalyticsService } from '../analytics.service'
-import { ActivatedRoute, Router } from '@angular/router'
+import { ActivatedRoute, NavigationEnd, Router } from '@angular/router'
 import { Title } from '@angular/platform-browser'
 
 // The <title> of src/index.html. A card page (tools/card-pages) is served with that card's own
@@ -51,6 +52,17 @@ export class DisplayComponent implements OnInit {
     this.scrollDisabled$ = this.store.select(({ app }) => app.scrollDisabled)
     this.suggestionsFor$ = this.store.select(({ app }) => app.suggestionsFor)
     this.selectedCard$ = this.store.select(selectCard)
+    // While a dialog is open the page is pinned (MatDialog's block scroll strategy) and reads as
+    // scrolled to the top, so the browser saves 0 for every card entry in the history. Left to
+    // restore that, Forward to a card put the page back to 0 before the dialog opened, the dialog
+    // then saved 0 as the place to return to, and the next Back left the list somewhere else. The
+    // mode is stored per history entry, so card entries are made 'manual' (the dialog keeps the
+    // list's position) and the list's own entry stays 'auto', which is what keeps the position
+    // through a reload or a Back from another site. Set on NavigationEnd, once the entry is current.
+    this.router.events.pipe(filter(event => event instanceof NavigationEnd)).subscribe((event: NavigationEnd) => {
+      if ('scrollRestoration' in history)
+        history.scrollRestoration = event.urlAfterRedirects.startsWith('/card/') ? 'manual' : 'auto'
+    })
   }
 
   ngOnInit(): void {
@@ -71,9 +83,8 @@ export class DisplayComponent implements OnInit {
         const dialogId = newCardType === 'bird' ? this.BIRD_DIALOG_ID
           : newCardType === 'hummingbird' ? this.HUMMINGBIRD_DIALOG_ID
           : this.BONUS_DIALOG_ID
-        const dialogRef = this.dialog.getDialogById(dialogId).componentInstance
-        dialogRef.data = { card }
-        dialogRef.initBonuses()
+        const dialog = this.dialog.getDialogById(dialogId).componentInstance
+        dialog.showCard(card)
       } else {
         // Open new dialog
         this.dialog.closeAll()

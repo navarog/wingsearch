@@ -9,20 +9,20 @@ import { rulingCardsSearch } from './cards-search'
  *
  * Only the general ones are a corpus. A ruling written about one card is already on that card, in its
  * detail dialog, where a player looking that bird up will find it; 411 of them in a flat list only
- * buried the 58 rules of the game -- what the birdfeeder does, how rerolls work, the order of the end
- * of a round -- that a player comes to a rulings view to look up. Each of the 59 rows of general.json
- * appears on many cards (2032 attachments), so grouping them back together is what this file does.
+ * buried the 57 rules of the game -- what the birdfeeder does, how rerolls work, the order of the end
+ * of a round -- that a player comes to a rulings view to look up. Each of the 58 rows of general.json
+ * appears on many cards (2028 attachments), so grouping them back together is what this file does.
  *
  * A ruling is identified by its id *and* its text, never the id alone: three ids carry two general rows
  * each. `key` is the surrogate the FlexSearch document id needs.
  */
 
-// `generalRulings` is the 59 rows of general.json in file order (see card-data.ts). `name` is the
+// `generalRulings` is the 58 rows of general.json in file order (see card-data.ts). `name` is the
 // heading its rulings.tsv row gave it, which is the only title any ruling has; a ruling written about
 // specific cards is titled by those cards instead.
 const rulingKey = (ruling: Ruling): string => `${ruling.id} ${ruling.text}`
 
-// 59 rows but 58 distinct rulings: the Oceania end-of-round comment (20201116a) is filed under both
+// 58 rows but 57 distinct rulings: the Oceania end-of-round comment (20201116a) is filed under both
 // `End of Round Reference` and `Game end`, because one comment settled both. Joining the headings keeps
 // the second one instead of letting whichever row came last win.
 const generalNames: { [key: string]: string } = generalRulings
