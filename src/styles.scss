@@ -1,3 +1,6 @@
+// Jost, Open Sans, Pangolin and Material Icons, served from the site itself. Loaded first, so
+// their rules open the built stylesheet; the note at the top of _fonts.scss says why.
+@use 'fonts';
 
 // Custom Theming for Angular Material
 // https://material.angular.dev/guide/theming
@@ -124,9 +127,6 @@ $wingsearch-theme: mat.m2-define-light-theme((
 @include mat.typography-hierarchy($wingsearch-theme);
 
 /* You can add global styles to this file, and also import other style files */
-
-// Fonts downloadable from Google
-@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wdth@0,75;1,75&family=Pangolin&display=swap');
 
 html, body, .flycatcher { height: 100%; }
 

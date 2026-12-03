@@ -57,7 +57,7 @@ mat-panel-title {
 
 // Smaller than the 32px it was in the stats bar: here it sits with the beak and flag toggles
 // rather than with the big card counts. No artwork icon exists for a ruling, so it borrows the
-// Material Icons font already loaded in index.html.
+// Material Icons font the site already ships (src/_fonts.scss).
 .rulings-toggle {
     display: flex;
     align-items: center;

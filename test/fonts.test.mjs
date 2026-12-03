@@ -1,9 +1,14 @@
 // Every font file the site ships must be credited with an open licence, every @font-face
-// must point at a file that exists, and every font family the code names must be defined. Run with `npm run test:data`.
+// must point at a file that exists, and every font family the code names must be defined.
+// The site serves all of its fonts itself: nothing in src may name a stylesheet or a font on
+// another host, every file must be the one the credits table describes, and the text of every
+// language must keep the glyphs it has. Run with `npm run test:data`.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -27,14 +32,15 @@ const rel = p => path.relative(root, p).split(path.sep).join('/');
 // Build tools and test scripts set text too (link-preview pictures, reports), so the family check reads them as well.
 const codeFiles = [...files, ...['tools', 'scripts', 'e2e'].filter(d => fs.existsSync(path.join(root, d))).flatMap(d => walk(path.join(root, d)))];
 
-// Rows of the credits table: | `file` | font | designer | licence | `licence file` | source |
+// Rows of the credits table:
+// | `file` | font | designer | licence | `licence file` | source | package | file in the package | `sha-256` |
 function credits() {
   const rows = [];
   for (const line of fs.readFileSync(CREDITS, 'utf8').split('\n')) {
     const cells = line.split('|').slice(1, -1).map(c => c.trim());
     if (cells.length < 6 || !cells[0].startsWith('`')) continue;
-    const [file, font, designer, licence, licenceFile, source] = cells.map(c => c.replace(/`/g, ''));
-    rows.push({ file, font, designer, licence, licenceFile, source });
+    const [file, font, designer, licence, licenceFile, source, pkg, packageFile, sha256] = cells.map(c => c.replace(/`/g, ''));
+    rows.push({ file, font, designer, licence, licenceFile, source, pkg, packageFile, sha256 });
   }
   return rows;
 }
@@ -87,7 +93,9 @@ const SYSTEM = new Set(['serif', 'sans-serif', 'monospace', 'cursive', 'fantasy'
   'unset', 'revert', 'helvetica', 'helvetica neue', 'arial', 'roboto', 'menlo', 'monaco', 'consolas', 'courier new',
   'source-code-pro', 'apple-system', '-apple-system', 'blinkmacsystemfont', 'segoe ui']);
 
-test('every font family the code names is defined, loaded from Google Fonts, or a system font', () => {
+// A family requested from Google Fonts used to count as defined. The site asks no other host for
+// a font any more, so only an @font-face of its own does.
+test('every font family the code names is defined by an @font-face of the site, or is a system font', () => {
   const defined = new Set();
   const sources = codeFiles.filter(f => /\.(s?css|[cm]?jsx?|tsx?|html)$/.test(f) && !/\.test\./.test(f));
   const text = new Map(sources.map(f => [f, fs.readFileSync(f, 'utf8')]));
@@ -95,10 +103,6 @@ test('every font family the code names is defined, loaded from Google Fonts, or 
     for (const block of t.match(/@font-face\s*\{[^}]*\}/g) || []) {
       const m = block.match(/font-family\s*:\s*([^;]+);/);
       if (m) defined.add(m[1].trim().replace(/^['"]|['"]$/g, '').toLowerCase());
-    }
-    // Families requested from Google Fonts: css2?family=A+B:wght@...&family=C, or icon?family=Material+Icons
-    for (const url of t.match(/fonts\.googleapis\.com\/[^"')\s]+/g) || []) {
-      for (const m of url.matchAll(/family=([^&:"')]+)/g)) for (const fam of decodeURIComponent(m[1]).split('|')) defined.add(fam.replace(/\+/g, ' ').toLowerCase());
     }
   }
   const unknown = [];
@@ -114,5 +118,209 @@ test('every font family the code names is defined, loaded from Google Fonts, or 
       }
     }
   }
-  assert.deepEqual([...new Set(unknown)], [], 'font families with no @font-face, no Google Fonts link and no system font');
+  assert.deepEqual([...new Set(unknown)], [], 'font families with no @font-face of the site and no system font');
+});
+
+// ---- The site serves its own fonts: nothing is asked of another host ----
+
+// Sass `//` comments and CSS/JS `/* */` comments, so that a note about where a font came from is
+// not mistaken for a request. `://` is not a comment.
+const uncomment = t => t.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:'"])\/\/.*$/gm, '$1');
+const external = u => /^(https?:)?\/\//i.test(u.trim());
+
+test('nothing in src loads a stylesheet or a font from another host', () => {
+  const found = [];
+  for (const f of files.filter(f => /\.(s?css|[cm]?jsx?|tsx?|html)$/.test(f))) {
+    const raw = fs.readFileSync(f, 'utf8');
+    // The hosts the site used to load its fonts from must not be named at all, comments included:
+    // a link can also be put in the page by a script.
+    for (const m of raw.matchAll(/fonts\.(?:googleapis|gstatic)\.com/g)) found.push(`${rel(f)}: names ${m[0]}`);
+    const t = /\.html$/.test(f) ? raw.replace(/<!--[\s\S]*?-->/g, '') : uncomment(raw);
+    // <link rel="stylesheet | preload | prefetch | preconnect | dns-prefetch | modulepreload" href="https://...">
+    for (const m of t.matchAll(/<link\b[^>]*>/gi)) {
+      const href = /\bhref\s*=\s*(['"]?)([^'"\s>]+)\1/i.exec(m[0])?.[2] || '';
+      const rel_ = /\brel\s*=\s*(['"]?)([^'">]+)\1/i.exec(m[0])?.[2] || '';
+      if (external(href) && /stylesheet|preload|prefetch|preconnect/i.test(rel_)) found.push(`${rel(f)}: ${m[0]}`);
+    }
+    // @import url(https://...), @import "https://...", @import '//...'
+    for (const m of t.matchAll(/@import\s+(?:url\(\s*)?(['"]?)([^'")\s;]+)\1/g)) {
+      if (external(m[2])) found.push(`${rel(f)}: @import ${m[2]}`);
+    }
+    // @font-face { src: url(https://...) }, in a stylesheet, a template or a component's inline styles
+    for (const block of t.match(/@font-face\s*\{[^}]*\}/g) || []) {
+      for (const m of block.matchAll(/url\(\s*(['"]?)([^'")]+)\1\s*\)/g)) {
+        if (external(m[2])) found.push(`${rel(f)}: @font-face url(${m[2]})`);
+      }
+    }
+  }
+  assert.deepEqual(found, [], 'the site must serve its own fonts and stylesheets');
+});
+
+test('every font file is the file the credits table describes', () => {
+  const rows = credits();
+  assert.ok(rows.length > 0);
+  for (const r of rows) {
+    assert.match(r.sha256 || '', /^[0-9a-f]{64}$/, `${r.file}: the credits table needs its SHA-256`);
+    const actual = crypto.createHash('sha256').update(fs.readFileSync(path.join(path.dirname(CREDITS), r.file))).digest('hex');
+    assert.equal(actual, r.sha256, `${r.file} is not the file the credits table describes`);
+  }
+});
+
+// ---- Subsets and glyphs ----
+
+// The code points a font file has a glyph for, from its cmap table. Enough of WOFF2 and SFNT to
+// find that table, and cmap formats 4 and 12, which are the ones these files use.
+const WOFF2_TAGS = ['cmap', 'head', 'hhea', 'hmtx', 'maxp', 'name', 'OS/2', 'post', 'cvt ', 'fpgm', 'glyf', 'loca'];
+function cmapTable(file) {
+  const buf = fs.readFileSync(file);
+  if (buf.subarray(0, 4).toString('latin1') !== 'wOF2') {
+    for (let i = 0; i < buf.readUInt16BE(4); i++) {
+      const at = 12 + 16 * i;
+      if (buf.subarray(at, at + 4).toString('latin1') === 'cmap') return buf.subarray(buf.readUInt32BE(at + 8), buf.readUInt32BE(at + 8) + buf.readUInt32BE(at + 12));
+    }
+    throw new Error(`${file}: no cmap table`);
+  }
+  let at = 48; // the WOFF2 header
+  const base128 = () => {
+    let value = 0;
+    for (let i = 0; i < 5; i++) {
+      const byte = buf[at++];
+      value = value * 128 + (byte & 0x7f);
+      if (!(byte & 0x80)) return value;
+    }
+    throw new Error(`${file}: bad table directory`);
+  };
+  const tables = [];
+  for (let i = 0; i < buf.readUInt16BE(12); i++) {
+    const flags = buf[at++];
+    const tag = (flags & 63) === 63 ? buf.subarray(at, at += 4).toString('latin1') : WOFF2_TAGS[flags & 63] || `#${flags & 63}`;
+    const length = base128();
+    // glyf and loca are stored transformed at version 0, every other table at any other version.
+    const transformed = (tag === 'glyf' || tag === 'loca') ? (flags >> 6) === 0 : (flags >> 6) !== 0;
+    tables.push({ tag, length: transformed ? base128() : length });
+  }
+  const data = zlib.brotliDecompressSync(buf.subarray(at, at + buf.readUInt32BE(20)));
+  let offset = 0;
+  for (const t of tables) {
+    if (t.tag === 'cmap') return data.subarray(offset, offset + t.length);
+    offset += t.length;
+  }
+  throw new Error(`${file}: no cmap table`);
+}
+
+const glyphCache = new Map();
+function codePoints(file) {
+  if (glyphCache.has(file)) return glyphCache.get(file);
+  const cmap = cmapTable(file);
+  const set = new Set();
+  for (let i = 0; i < cmap.readUInt16BE(2); i++) {
+    const sub = cmap.subarray(cmap.readUInt32BE(4 + 8 * i + 4));
+    const format = sub.readUInt16BE(0);
+    if (format === 4) {
+      const n = sub.readUInt16BE(6) / 2;
+      const [ends, starts, deltas, offsets] = [14, 16 + 2 * n, 16 + 4 * n, 16 + 6 * n];
+      for (let s = 0; s < n; s++) {
+        const [start, end, rangeOffset] = [sub.readUInt16BE(starts + 2 * s), sub.readUInt16BE(ends + 2 * s), sub.readUInt16BE(offsets + 2 * s)];
+        for (let c = start; c <= end && c < 0xffff; c++) {
+          const glyph = rangeOffset === 0 ? (c + sub.readUInt16BE(deltas + 2 * s)) & 0xffff
+            : sub.readUInt16BE(offsets + 2 * s + rangeOffset + 2 * (c - start));
+          if (glyph) set.add(c);
+        }
+      }
+    } else if (format === 12) {
+      for (let g = 0; g < sub.readUInt32BE(12); g++) {
+        for (let c = sub.readUInt32BE(16 + 12 * g); c <= sub.readUInt32BE(20 + 12 * g); c++) set.add(c);
+      }
+    } else {
+      throw new Error(`${rel(file)}: cmap format ${format} is not read by this test`);
+    }
+  }
+  glyphCache.set(file, set);
+  return set;
+}
+
+// Every @font-face in src: its family, style, file and unicode-range (as [first, last] pairs).
+function fontFaces() {
+  const faces = [];
+  for (const sheet of files.filter(f => /\.(s?css)$/.test(f))) {
+    const css = uncomment(fs.readFileSync(sheet, 'utf8'));
+    for (const block of css.match(/@font-face\s*\{[^}]*\}/g) || []) {
+      const value = name => (new RegExp(`(?:^|[;{\\s])${name}\\s*:\\s*([^;}]+)`).exec(block) || [])[1]?.trim();
+      const url = /url\(\s*(['"]?)([^'")]+)\1\s*\)/.exec(block)[2];
+      const ranges = value('unicode-range')?.split(',').map(r => {
+        const m = /^U\+([0-9A-F]+)(?:-([0-9A-F]+))?$/i.exec(r.trim());
+        assert.ok(m, `${rel(sheet)}: unicode-range "${r.trim()}"`);
+        return [parseInt(m[1], 16), parseInt(m[2] || m[1], 16)];
+      });
+      faces.push({ family: value('font-family').replace(/^['"]|['"]$/g, ''), style: value('font-style') || 'normal',
+        file: path.resolve(path.dirname(sheet), url), ranges });
+    }
+  }
+  return faces;
+}
+
+// A browser draws a character with a face when the face's unicode-range holds it and the file
+// has a glyph for it; otherwise it goes on to the next face, and in the end to a system font.
+const hasGlyph = (faces, c) => faces.some(f => (!f.ranges || f.ranges.some(([a, b]) => c >= a && c <= b)) && codePoints(f.file).has(c));
+
+// The subsets Google's stylesheet offered for each family when the fonts moved here (3 December
+// 2026). Dropping one would send a script back to a system font.
+const SUBSETS = {
+  Jost: { styles: ['normal', 'italic'], subsets: ['cyrillic', 'latin-ext', 'latin'] },
+  'Open Sans': { styles: ['normal', 'italic'],
+    subsets: ['cyrillic-ext', 'cyrillic', 'greek-ext', 'greek', 'hebrew', 'math', 'symbols', 'vietnamese', 'latin-ext', 'latin'] },
+  Pangolin: { styles: ['normal'], subsets: ['cyrillic-ext', 'cyrillic', 'vietnamese', 'latin-ext', 'latin'] },
+};
+
+test('Jost, Open Sans and Pangolin keep every subset, each under its own unicode-range', () => {
+  const faces = fontFaces();
+  for (const [family, { styles, subsets }] of Object.entries(SUBSETS)) {
+    for (const style of styles) {
+      const mine = faces.filter(f => f.family === family && f.style === style);
+      assert.deepEqual(mine.map(f => subsets.find(s => path.basename(f.file).includes(`-${s}-`))), subsets,
+        `${family} ${style}: one file per subset, in the order of Google's stylesheet (where two ranges overlap, the later rule wins)`);
+      for (const face of mine) {
+        assert.ok(face.ranges, `${rel(face.file)} needs a unicode-range, or every visitor downloads it`);
+        // The file belongs under this range: no other file of the family has more of the range's characters.
+        const inRange = f => [...codePoints(f.file)].filter(c => face.ranges.some(([a, b]) => c >= a && c <= b)).length;
+        assert.ok(inRange(face) > 0, `${rel(face.file)} has no glyph in its own unicode-range`);
+        for (const other of mine) {
+          assert.ok(inRange(other) <= inRange(face), `${rel(other.file)} fits the unicode-range of ${rel(face.file)} better than that file does`);
+        }
+      }
+    }
+  }
+  assert.equal(faces.filter(f => f.family === 'Material Icons').length, 1);
+});
+
+// Letters of the Latin and Cyrillic alphabets that the text families cannot draw, so that a
+// browser takes them from a system font. Jost has no Ukrainian letters; that was so when Google
+// served it, too. An addition here means a letter is drawn in another face than its neighbours.
+const NO_GLYPH = { Jost: 'ЄІЇєії', 'Open Sans': '', Pangolin: '' };
+
+test('every Latin and Cyrillic letter of every language has a glyph in Jost, Open Sans and Pangolin', () => {
+  const data = path.join(root, 'src/assets/data');
+  const sources = ['master.json', 'hummingbirds.json', 'bonus.json', 'general.json'].map(f => path.join(data, f))
+    .concat(fs.readdirSync(path.join(data, 'i18n')).filter(f => f.endsWith('.json')).map(f => path.join(data, 'i18n', f)));
+  assert.ok(sources.length >= 15, 'the card data and the eleven language files');
+  const letters = new Map(); // letter -> a file that uses it
+  const walk_ = (node, file) => {
+    if (typeof node === 'string') {
+      for (const ch of node.match(/[\p{Script=Latin}\p{Script=Cyrillic}]/gu) || []) if (!letters.has(ch)) letters.set(ch, rel(file));
+    } else if (node && typeof node === 'object') {
+      for (const value of Object.values(node)) walk_(value, file);
+    }
+  };
+  for (const file of sources) walk_(JSON.parse(fs.readFileSync(file, 'utf8')), file);
+  assert.ok(letters.size > 150, `only ${letters.size} letters found`);
+
+  const faces = fontFaces();
+  for (const [family, { styles }] of Object.entries(SUBSETS)) {
+    for (const style of styles) {
+      const mine = faces.filter(f => f.family === family && f.style === style);
+      const missing = [...letters.keys()].filter(ch => !hasGlyph(mine, ch.codePointAt(0))).sort();
+      assert.deepEqual(missing.map(ch => `${ch} (${letters.get(ch)})`), [...NO_GLYPH[family]].sort().map(ch => `${ch} (${letters.get(ch)})`),
+        `${family} ${style}: letters without a glyph`);
+    }
+  }
 });
