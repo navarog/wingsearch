@@ -75,7 +75,6 @@ describe('general rulings fan-out', () => {
         ['03a', 4, 1],
         ['2020022b', 4, 1],
         ['20210206', 4, 1],
-        ['20260816', 4, 1],
         ['20191202', 3, 1],
         ['20200716a', 3, 1],
         ['20210318', 3, 1],
@@ -103,7 +102,7 @@ describe('general rulings fan-out', () => {
         })
     })
 
-    it('attaches only these 49 general rulings, 2032 times in total', () => {
+    it('attaches only these 48 general rulings, 2028 times in total', () => {
         expect(counts.size).toBe(EXPECTED.length)
         expect(total).toBe(EXPECTED.reduce((sum, [, n]) => sum + n, 0))
     })

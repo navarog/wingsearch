@@ -669,6 +669,31 @@
         "Mockingbird. Eurasian Nuthatch keeps its ruling that [seed] cached on it by another bird's",
         "power can later be spent with its own power, which agrees with them."
       ]
+    },
+    {
+      "ruling_id": "20260816",
+      "cards": [],
+      "source": "https://stonemaiergames.com/games/wingspan/wingspan-pocket/comment-page-6/#comment-168532",
+      "comment": "168532",
+      "verdict": "wrong",
+      "date": "2026-12-03",
+      "by": "claude",
+      "reason": [
+        "An answer about Wingspan Pocket, not Wingspan. Simon T. asked (168513) about Pocket's",
+        "Common Blackbird: \"If a brown ability says to gain one or more specific foods (common",
+        "blackbird) but only one of those foods are available, what do you do? Take the one that",
+        "is available and hope that it reveals the second one?\" Jamey answered \"That's correct!\"",
+        "",
+        "Pocket has no birdfeeder. Its supply is four food decks with their top cards revealed",
+        "(Pocket rulebook: \"4 food decks and 4 revealed bird cards\"), and taking a card reveals",
+        "the next one, which is what \"hope that it reveals the second one\" means. Wingspan's",
+        "Common Blackbird has a different power. The published ruling turned this into a",
+        "statement about Wingspan's birdfeeder (\"the birdfeeder is not reset or refilled to look",
+        "for it\"), which the thread never addressed, and which sits against 20200113 (the normal",
+        "reroll rules apply while you look for a food). It was a general ruling on 4 birds.",
+        "",
+        "The other Pocket-page ruling, 20260814, was kept for the half that is true in Wingspan."
+      ]
     }
   ]
 }
