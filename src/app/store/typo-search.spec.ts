@@ -162,6 +162,34 @@ describe('name suggestions', () => {
             expect(state.suggestionsFor).toBeNull()
         })
 
+        it('guesses nothing when the text matched only cards the filters removed, even with a close name left', () => {
+            // `starting` is in the power text of birds outside the European expansion. With only European
+            // cards on, those are filtered away -- and Common Starling, a European bird one edit from
+            // `starting`'s start, would be offered if a filtered-away match counted as finding nothing.
+            const onlyEuropean = {
+                expansion: { core: false, european: true, oceania: false, asia: false, americas: false },
+                promoPack: { promoAsia: false, promoCA: false, promoEurope: false, promoNZ: false, promoUK: false, promoUS: false },
+            }
+
+            expect(searchIn('en', 'starting').displayedCards.length).toBeGreaterThan(0)
+            const state = searchIn('en', 'starting', onlyEuropean)
+
+            expect(state.displayedCards).toEqual([])
+            expect(state.suggestionsFor).toBeNull()
+        })
+
+        it('offers the next closest names when the closest ones are all filtered out', () => {
+            // The closest names to `litttle` are a dozen Little birds from every set; with only Oceania on,
+            // the first six of them are all filtered out, and the Oceania ones come after.
+            const state = searchIn('en', 'litttle', {
+                expansion: { core: false, european: false, oceania: true, asia: false, americas: false },
+                promoPack: { promoAsia: false, promoCA: false, promoEurope: false, promoNZ: false, promoUK: false, promoUS: false },
+            })
+
+            expect(state.displayedCards.map(card => card['Common name'])).toEqual(['Little Penguin', 'Little Pied Cormorant'])
+            expect(state.suggestionsFor).toBe('litttle')
+        })
+
         it('passes the guesses through the filters, and guesses nothing when none survive', () => {
             const state = searchIn('en', 'ospray', { expansion: { ...formQuery('').expansion, core: false } })
 

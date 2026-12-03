@@ -31,6 +31,7 @@ const SLICE_WINDOW = 18
 // One row of the widest grid. On the typo set the intended card is first 78% of the time and in the
 // first six 91% (typo-search.spec.ts), and on average fewer than two names come close enough to show.
 const SUGGESTION_LIMIT = 6
+const SUGGESTION_POOL = 60
 
 const BirdCardsWithHummingbirds = [...BirdCards, ...HummingbirdCards]
 
@@ -243,10 +244,15 @@ const applySearch = (state: AppState, query: SearchQuery): AppState => {
     let suggestionsFor: string = null
     if (!displayedCards.length && !narrowed.textHits && query.main) {
         const byId = new Map<number, BirdCard>(state.birdCards.map(card => [card.id, card]))
-        const suggestions: Suggestion[] = state.search.names.suggest(query.main, SUGGESTION_LIMIT)
+        // A wider pool than is shown, filtered first and cut to the limit after, so that the closest
+        // names being filtered out does not hide the next ones that would pass.
+        const suggestions: Suggestion[] = state.search.names.suggest(query.main, SUGGESTION_POOL)
         const exact = suggestions.filter(suggestion => suggestion.score === 0)
-        const guesses = (exact.length ? exact : suggestions).map(suggestion => byId.get(suggestion.id))
-        displayedCards = narrowResults(state, query, guesses, true).cards
+        const candidates = (exact.length ? exact : suggestions).map(suggestion => byId.get(suggestion.id))
+        // With rulings off this pass returns cards only.
+        const allowed = narrowResults(state, { ...query, stats: { ...query.stats, rulings: false } }, candidates, true).cards
+            .slice(0, SUGGESTION_LIMIT) as (BirdCard | BonusCard)[]
+        displayedCards = narrowResults(state, query, allowed, true).cards
         if (displayedCards.length && !exact.length)
             suggestionsFor = query.main
     }
