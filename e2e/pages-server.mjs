@@ -1,0 +1,107 @@
+// Serves a production build the way GitHub Pages serves this project site, so the browser
+// tests see what players see:
+//
+//   - the site lives under /wingsearch/ and nothing is served outside it, so an asset URL that
+//     ignores the base href 404s here exactly as it would live;
+//   - /wingsearch redirects to /wingsearch/, and a directory serves its index.html;
+//   - a path with no file behind it gets 404.html with status 404. That is the fallback that
+//     makes /wingsearch/card/<id> work on Pages: 404.html is a copy of index.html, and the app
+//     routes on the address bar.
+//
+// http-server cannot do the last two under a sub-path (it looks for 404.html at its own root),
+// which is why this exists. No dependencies, so CI needs nothing beyond Node.
+//
+//   node e2e/pages-server.mjs [dir=dist/wingsearch] [port=4173] [base=/wingsearch/]
+import { createServer } from 'node:http'
+import { readFile, stat } from 'node:fs/promises'
+import { extname, join, resolve, sep } from 'node:path'
+
+const root = resolve(process.argv[2] || 'dist/wingsearch')
+const port = Number(process.argv[3] || process.env.PORT || 4173)
+const base = process.argv[4] || '/wingsearch/'
+
+const TYPES = {
+  '.html': 'text/html; charset=utf-8',
+  '.js': 'text/javascript; charset=utf-8',
+  '.mjs': 'text/javascript; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.webmanifest': 'application/manifest+json; charset=utf-8',
+  '.txt': 'text/plain; charset=utf-8',
+  '.svg': 'image/svg+xml',
+  '.webp': 'image/webp',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.ico': 'image/x-icon',
+  '.woff': 'font/woff',
+  '.woff2': 'font/woff2',
+  '.ttf': 'font/ttf',
+  '.otf': 'font/otf',
+}
+
+async function file(path) {
+  try {
+    const info = await stat(path)
+    return info.isFile() ? path : info.isDirectory() ? 'dir' : null
+  } catch {
+    return null
+  }
+}
+
+async function send(res, status, path, head) {
+  const body = await readFile(path)
+  res.writeHead(status, {
+    'Content-Type': TYPES[extname(path).toLowerCase()] || 'application/octet-stream',
+    'Content-Length': body.length,
+    'Cache-Control': 'no-store',
+  })
+  res.end(head ? undefined : body)
+}
+
+const server = createServer(async (req, res) => {
+  try {
+    const url = new URL(req.url, 'http://localhost')
+    const pathname = decodeURIComponent(url.pathname)
+    const head = req.method === 'HEAD'
+
+    if (pathname === base.slice(0, -1)) {
+      res.writeHead(301, { Location: base + url.search })
+      return res.end()
+    }
+    if (!pathname.startsWith(base)) {
+      res.writeHead(404, { 'Content-Type': 'text/plain' })
+      return res.end('Not under ' + base)
+    }
+
+    const target = resolve(join(root, pathname.slice(base.length)))
+    if (target !== root && !target.startsWith(root + sep)) {
+      res.writeHead(403)
+      return res.end()
+    }
+
+    const found = await file(target)
+    if (found === 'dir') {
+      if (!pathname.endsWith('/')) {
+        res.writeHead(301, { Location: pathname + '/' + url.search })
+        return res.end()
+      }
+      if (await file(join(target, 'index.html'))) return send(res, 200, join(target, 'index.html'), head)
+    } else if (found) {
+      return send(res, 200, found, head)
+    }
+
+    const fallback = join(root, '404.html')
+    if (await file(fallback)) return send(res, 404, fallback, head)
+    res.writeHead(404, { 'Content-Type': 'text/plain' })
+    res.end('Not found')
+  } catch (error) {
+    res.writeHead(500, { 'Content-Type': 'text/plain' })
+    res.end(String(error))
+  }
+})
+
+server.listen(port, '127.0.0.1', () => {
+  console.log(`Serving ${root} at http://127.0.0.1:${port}${base}`)
+})
+for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => server.close(() => process.exit(0)))

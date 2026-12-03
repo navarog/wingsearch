@@ -1,0 +1,88 @@
+import { test as base, expect, Page, Request } from '@playwright/test'
+
+// Every site ships a Google Analytics tag with the real property id, and a local build would
+// send real hits. Every context blocks these hosts, and every test fails if a request to one
+// of them got through.
+export const ANALYTICS = /google-analytics\.com|googletagmanager\.com|analytics\.google\.com/
+
+export interface SiteGuard {
+  /** Requests to the analytics hosts that the browser attempted and the block stopped. */
+  blockedAnalytics: string[]
+}
+
+/**
+ * `page` here is the stock page plus a guard that fails the test, after it has run, on any of:
+ * an uncaught exception; a console error from the site's own code; a request for one of the
+ * site's own files that failed or came back 4xx/5xx; a request to an analytics host that
+ * was not blocked. Third-party failures (the Material Icons stylesheet) are not the site's.
+ */
+export const test = base.extend<{ guard: SiteGuard }>({
+  guard: [async ({ context, page, baseURL }, use) => {
+    const origin = new URL(baseURL).origin
+    const own = (url: string) => url.startsWith(origin)
+    const problems: string[] = []
+    const guard: SiteGuard = { blockedAnalytics: [] }
+    const leaked: string[] = []
+
+    await context.route(ANALYTICS, route => route.abort('blockedbyclient'))
+    context.on('requestfailed', (request: Request) => {
+      const url = request.url()
+      if (ANALYTICS.test(url)) guard.blockedAnalytics.push(url)
+      // ERR_ABORTED is the browser cancelling a load it no longer needs (an image whose card
+      // a new search removed), not the server failing it.
+      else if (own(url) && request.failure()?.errorText !== 'net::ERR_ABORTED')
+        problems.push(`request failed: ${url} (${request.failure()?.errorText})`)
+    })
+    context.on('requestfinished', (request: Request) => {
+      if (ANALYTICS.test(request.url())) leaked.push(request.url())
+    })
+    context.on('response', response => {
+      const url = response.url()
+      if (!own(url) || response.status() < 400) return
+      // A deep link is served by 404.html with status 404, exactly as on GitHub Pages. That
+      // is how /card/<id> works, so it is not a failure; anything else 4xx is.
+      if (response.request().isNavigationRequest() && response.status() === 404) return
+      problems.push(`HTTP ${response.status()}: ${url}`)
+    })
+    page.on('pageerror', error => problems.push(`uncaught: ${error.message}`))
+    page.on('console', message => {
+      if (message.type() !== 'error') return
+      // "Failed to load resource" duplicates the response checks above, which know whose
+      // resource it was; the deep-link 404 would otherwise show up here too.
+      if (/^Failed to load resource/.test(message.text())) return
+      problems.push(`console error: ${message.text()} (${message.location().url})`)
+    })
+
+    await use(guard)
+
+    expect(leaked, 'requests to analytics hosts that were not blocked').toEqual([])
+    expect(problems, 'errors while the page was open').toEqual([])
+  }, { auto: true }],
+})
+
+export { expect }
+
+/** The search box in the panel header. */
+export const searchBox = (page: Page) => page.getByRole('textbox', { name: 'Search birds and bonus cards' })
+
+/** Card tiles in the result grid (birds, hummingbirds, bonus cards; not rulings). */
+export const tiles = (page: Page) => page.locator('.card-grid .card-tile')
+
+/** A bird tile by the name printed on it. */
+export const birdTile = (page: Page, name: string) =>
+  tiles(page).filter({ has: page.locator('app-bird-card .title', { hasText: new RegExp(`^\\s*${name}\\s*$`) }) })
+
+/** The "N birds" figure in the stats bar, which is the size of the whole result, not of the page. */
+// textContent, not innerText: on a phone the stats bar sits inside the collapsed filter panel.
+export const birdCount = async (page: Page) =>
+  Number((await page.locator('.stats-entry', { has: page.getByAltText('birds', { exact: true }) }).textContent()).trim())
+
+/** Opens the filter panel. Its header holds the search box, so this goes through the keyboard. */
+export async function openFilters(page: Page) {
+  const header = page.locator('mat-expansion-panel-header')
+  if ((await header.getAttribute('aria-expanded')) !== 'true') {
+    await header.focus()
+    await header.press('Enter')
+  }
+  await expect(header).toHaveAttribute('aria-expanded', 'true')
+}
