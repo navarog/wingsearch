@@ -5217,7 +5217,7 @@
       "Name": "Th\u00e9riog\u00e9nologue aviaire",
       "Condition": "Oiseaux dont le nid est complet.",
       "Explanatory text": "Les oiseaux qui n'ont pas de limite d'\u0153ufs ne comptent pas pour cette carte.",
-      "VP": "5 \u00e0 6 oiseaux : 4[point]; 7+ oiseaux : 7[point]",
+      "VP": "5 \u00e0 6 oiseaux: 4[point]; 7+ oiseaux: 7[point]",
       "Note": null
     },
     "1040": {
@@ -5233,7 +5233,7 @@
       "Name": "Suivi des populations",
       "Condition": "Diff\u00e9rents types de nids dans [forest]",
       "Explanatory text": "Vous pouvez comptez chaque nid \u00e9toile comme un autre type de nid, ou comme un cinqui\u00e8me type de nid.",
-      "VP": "2 \u00e0 3 types : 3[point]; 4 types : 5[point]; 5 types : 8[point]",
+      "VP": "2 \u00e0 3 types: 3[point]; 4 types: 5[point]; 5 types: 8[point]",
       "Note": null
     },
     "1042": {
@@ -5241,7 +5241,7 @@
       "Name": "Garde forestier",
       "Condition": "Oiseaux successif dans [forest] avec un score croissant ou d\u00e9croissant.",
       "Explanatory text": "Le score de chaque oiseaux doit \u00eatre supp\u00e9rieur au pr\u00e9c\u00e9dent en allant de gauche \u00e0 droite ou de droite \u00e0 gauche.",
-      "VP": "3 oiseaux successifs : 3[point]; 4 oiseaux successifs : 5[point]; 5 oiseaux successifs : 8[point]",
+      "VP": "3 oiseaux successifs: 3[point]; 4 oiseaux successifs: 5[point]; 5 oiseaux successifs: 8[point]",
       "Note": null
     },
     "1043": {
@@ -5249,7 +5249,7 @@
       "Name": "Suivi des populations d'oiseaux de pairie",
       "Condition": "Diff\u00e9rents types de nids dans [grassland]",
       "Explanatory text": "Vous pouvez comptez chaque nid \u00e9toile comme un autre type de nid, ou comme un cinqui\u00e8me type de nid.",
-      "VP": "2 \u00e0 3 types : 3[point]; 4 types : 5[point]; 5 types : 8[point]",
+      "VP": "2 \u00e0 3 types: 3[point]; 4 types: 5[point]; 5 types: 8[point]",
       "Note": null
     },
     "1044": {
@@ -5257,7 +5257,7 @@
       "Name": "Gardien de prairie",
       "Condition": "Oiseaux successif dans [grassland] avec un score croissant ou d\u00e9croissant.",
       "Explanatory text": "Le score de chaque oiseaux doit \u00eatre supp\u00e9rieur au pr\u00e9c\u00e9dent en allant de gauche \u00e0 droite ou de droite \u00e0 gauche.",
-      "VP": "3 oiseaux successifs : 3[point]; 4 oiseaux successifs : 5[point]; 5 oiseaux successifs : 8[point]",
+      "VP": "3 oiseaux successifs: 3[point]; 4 oiseaux successifs: 5[point]; 5 oiseaux successifs: 8[point]",
       "Note": null
     },
     "1045": {
@@ -5265,7 +5265,7 @@
       "Name": "Dissection",
       "Condition": "Jetons [fish] et [rodent] stock\u00e9s sur vos oiseaux.",
       "Explanatory text": null,
-      "VP": "2 \u00e0 3 jetons stock\u00e9s : 3[point]; 4+ jetons stock\u00e9s : 6[point]",
+      "VP": "2 \u00e0 3 jetons stock\u00e9s: 3[point]; 4+ jetons stock\u00e9s: 6[point]",
       "Note": "(13% des oiseaux peuvent stocker de la nourriture)"
     },
     "1046": {
@@ -5273,7 +5273,7 @@
       "Name": "Sp\u00e9cialiste des petites pontes",
       "Condition": "Oiseaux dont la limite d'\u0153ufs est inf\u00e9rieur ou \u00e9gale \u00e0 2.",
       "Explanatory text": "Vous pouvez comptez les oiseaux qui n'ont pas de limite d'\u0153ufs.",
-      "VP": "5 \u00e0 7 oiseaux : 3[point]; 8+ oiseaux : 7[point]",
+      "VP": "5 \u00e0 7 oiseaux: 3[point]; 8+ oiseaux: 7[point]",
       "Note": "(44% des cartes)"
     },
     "1047": {
@@ -5281,7 +5281,7 @@
       "Name": "Suivi des populations d'oiseaux de marais",
       "Condition": "Diff\u00e9rents types de nids dans [wetland]",
       "Explanatory text": "Vous pouvez comptez chaque nid \u00e9toile comme un autre type de nid, ou comme un cinqui\u00e8me type de nid.",
-      "VP": "2 \u00e0 3 types : 3[point]; 4 types : 5[point]; 5 types : 8[point]",
+      "VP": "2 \u00e0 3 types: 3[point]; 4 types: 5[point]; 5 types: 8[point]",
       "Note": null
     },
     "1048": {
@@ -5289,7 +5289,7 @@
       "Name": "Gardien de marais",
       "Condition": "Oiseaux successif dans [wetland] avec un score croissant ou d\u00e9croissant.",
       "Explanatory text": "Le score de chaque oiseaux doit \u00eatre supp\u00e9rieur au pr\u00e9c\u00e9dent en allant de gauche \u00e0 droite ou de droite \u00e0 gauche.",
-      "VP": "3 oiseaux successifs : 3[point]; 4 oiseaux successifs : 5[point]; 5 oiseaux successifs : 8[point]",
+      "VP": "3 oiseaux successifs: 3[point]; 4 oiseaux successifs: 5[point]; 5 oiseaux successifs: 8[point]",
       "Note": null
     },
     "1049": {
@@ -5297,7 +5297,7 @@
       "Name": "R\u00e9serves hivernales",
       "Condition": "Nourriture dans votre r\u00e9serve \u00e0 la fin de la partie",
       "Explanatory text": null,
-      "VP": "4 \u00e0 6 jetons nourriture : 4[point]; 7+ jetons nourriture : 7[point]",
+      "VP": "4 \u00e0 6 jetons nourriture: 4[point]; 7+ jetons nourriture: 7[point]",
       "Note": null
     },
     "1050": {
