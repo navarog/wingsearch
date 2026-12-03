@@ -21,6 +21,9 @@ Thanks, Robbie, nightpool, and Bastian for all the work on hidden asset packs ðŸ
 
 Special thanks to gspindles for bringing additional fan promo packs to life. 
 
+## Fonts
+The site uses open fonts. [Cardenio Modern](http://nilscordes.com/?page_id=564&lang=en) by Nils Cordes (CC BY 4.0), [Amatic SC](https://github.com/googlefonts/AmaticSC) by Vernon Adams, Ben Nathan and Thomas Jockin (SIL Open Font License 1.1) and [Yellowtail](https://github.com/google/fonts/tree/main/apache/yellowtail) by Astigmatic (Apache License 2.0) are in [src/assets/fonts](src/assets/fonts/README.md), with their licences. Jost, Open Sans, Pangolin and Material Icons are loaded from Google Fonts.
+
 ## License
 This project is licensed under the terms of the [GNU GPLv3  license](LICENSE.md).
 

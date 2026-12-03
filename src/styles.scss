@@ -157,7 +157,7 @@ body {
 
     .wingsearch-title {
         display: unset;
-        font-family: CardenioModernBold, SiliciStrong, sans-serif;
+        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
         color: #f5f6f1;
         font-size: 140px;
         line-height: 140px;
@@ -439,13 +439,18 @@ strong[applink] {
 }
 
 @font-face {
-    // Silici Strong is used as fallback for Cardenio Modern Bold for Cyrillic alphabets
-    font-family: SiliciStrong;
-    src: url('assets/fonts/SiliciBold.ttf') format("opentype");
-    size-adjust: 110%;
+    // Amatic SC Bold (Vernon Adams, Ben Nathan, Thomas Jockin; SIL Open Font License 1.1) is the
+    // fallback for Cardenio Modern Bold, mainly for Cyrillic. It replaces Silici Strong, whose
+    // licence could not be established. Credits and licences: src/assets/fonts/README.md.
+    font-family: AmaticSCBold;
+    src: url('assets/fonts/AmaticSC-Bold.woff2') format("woff2");
+    size-adjust: 105%;
 }
 
 @font-face {
-    font-family: ThirstyRoughLt;
-    src: url('assets/fonts/ThirstyRoughLt.otf') format("opentype");
+    // Yellowtail (Astigmatic, Apache License 2.0), for scientific names. It replaces Thirsty Rough
+    // Light, a commercial font; size-adjust brings the names to about the width they had.
+    font-family: Yellowtail;
+    src: url('assets/fonts/Yellowtail-Regular.woff2') format("woff2");
+    size-adjust: 108%;
 }
