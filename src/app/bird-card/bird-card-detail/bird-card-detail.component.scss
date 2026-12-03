@@ -108,6 +108,50 @@
     }
 }
 
+.fan-art {
+    font-family: Jost, sans-serif;
+    font-weight: 300;
+    padding: 0 5% 0%;
+    margin-bottom: 3%!important;
+    font-size: 18px;
+
+    h2 {
+        margin: 12px 0 6px;
+        font-family: CardenioModernBold, SiliciStrong, sans-serif;
+        text-align: center;
+    }
+
+    // Italic like the flavour text printed on the card it comes from.
+    .fan-art-flavor {
+        font-style: italic;
+    }
+
+    .fan-art-beak-label {
+        margin-top: 8px;
+        font-weight: 400;
+    }
+
+    .fan-art-beak {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        column-gap: 1.5em;
+
+        .direction {
+            white-space: nowrap;
+        }
+
+        .icons {
+            margin-left: 4px;
+        }
+    }
+
+    .fan-art-beak-note {
+        font-size: 0.85em;
+        color: #555555;
+    }
+}
+
 .rulings {
     font-family: Jost, sans-serif;
     font-weight: 300;
@@ -138,6 +182,10 @@
 
 @media screen and (max-width: 800px) {
     .note {
+        font-size: 16px;
+    }
+
+    .fan-art {
         font-size: 16px;
     }
 

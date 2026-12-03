@@ -73,6 +73,35 @@ mat-panel-title {
     }
 }
 
+.fan-art-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin: 10px 0 8px;
+}
+
+// The rulings toggle's look, for the same reason: no artwork exists for the pack. A label rather than
+// an icon alone, because a palette says "colours" before it says "Fan Art Pack".
+.fan-art-toggle {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-family: Pangolin, sans-serif;
+    font-size: 18px;
+    color: #666666;
+
+    mat-icon {
+        font-size: 24px;
+        width: 24px;
+        height: 24px;
+    }
+
+    .fan-art-count {
+        font-size: 16px;
+        min-width: 2.2em;
+        text-align: right;
+    }
+}
+
 .language-wrapper {
     max-height: 50px;
     max-width: 132px;
