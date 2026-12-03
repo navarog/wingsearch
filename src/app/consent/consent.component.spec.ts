@@ -1,5 +1,6 @@
 import { TestBed, ComponentFixture } from '@angular/core/testing'
-import { NO_ERRORS_SCHEMA } from '@angular/core'
+import { NO_ERRORS_SCHEMA, provideZonelessChangeDetection } from '@angular/core'
+import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { ConsentComponent } from './consent.component'
 import { AnalyticsService } from '../analytics.service'
 import { TranslatePipe } from '../translate.pipe'
@@ -54,5 +55,35 @@ describe('ConsentComponent', () => {
     expect(analytics.decline).toHaveBeenCalledTimes(1)
     expect(analytics.accept).not.toHaveBeenCalled()
     expect(emitted).toEqual(['denied'])
+  })
+})
+
+describe('ConsentComponent with the real translation lookup', () => {
+  // The banner is usually on screen before the visitor's language file has loaded. Nothing else
+  // about the banner changes when it arrives, so unless the lookup itself is reactive the banner
+  // stays in English: that is what the first build of it did.
+  it('switches language when the language file arrives while it is showing', async () => {
+    TestBed.configureTestingModule({
+      declarations: [ConsentComponent],
+      providers: [
+        provideZonelessChangeDetection(),
+        provideMockStore({ initialState: { app: { translatedContent: {} } } }),
+        TranslatePipe,
+        { provide: AnalyticsService, useValue: {} },
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    const fixture = TestBed.createComponent(ConsentComponent)
+    const heading = () => fixture.nativeElement.querySelector('strong').textContent.trim()
+    fixture.autoDetectChanges()
+    await fixture.whenStable()
+    expect(heading()).toBe('May we count your visit?')
+
+    TestBed.inject(MockStore).setState({
+      app: { translatedContent: { 'May we count your visit?': { Translated: 'Dürfen wir deinen Besuch zählen?' } } },
+    })
+    await fixture.whenStable()
+
+    expect(heading()).toBe('Dürfen wir deinen Besuch zählen?')
   })
 })
