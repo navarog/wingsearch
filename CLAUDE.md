@@ -27,7 +27,7 @@ Docker alternative (avoids installing Node 22 locally): `docker compose up` serv
 
 ### Tests
 
-`src/app/store/app.reducer.spec.ts` holds 80 characterization specs covering text search, every attribute filter, the bonus-card filter branch, pagination, the `setLanguage`/`resetLanguage` round trip, what a language change does to an active bonus filter, and the rulings view (~91% statement coverage of the store). `src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels. `src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`; it exists because the one effect is a class field initialized from a constructor parameter property, which a compiler-flag default silently broke during the Angular 22 upgrade (see below). 159 specs in total.
+`src/app/store/app.reducer.spec.ts` holds 80 characterization specs covering text search, every attribute filter, the bonus-card filter branch, pagination, the `setLanguage`/`resetLanguage` round trip, what a language change does to an active bonus filter, and the rulings view (~91% statement coverage of the store). `src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels. `src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`; it exists because the one effect is a class field initialized from a constructor parameter property, which a compiler-flag default silently broke during the Angular 22 upgrade (see below). `src/app/store/fan-art.spec.ts`, `bird-card-detail.component.spec.ts` and `search.component.spec.ts` cover the Fan Art Pack filter and detail section; the two component specs are the first to render or construct a component outside the store, and they are why the coverage figure now includes component files. 229 specs in total.
 
 These specs deliberately **pin current behaviour, including where it is wrong**. Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change. Don't "fix" a failing spec by loosening the assertion — work out which side is wrong first.
 
@@ -269,6 +269,16 @@ Two consequences that have already bitten once each:
 - **`ngsw-config.json` must cover `/media/**` as well as `/assets/**`.** It didn't, so the service worker cached 824 kB of files the app never asks for while the fonts and backgrounds it does ask for stayed uncached — the PWA lost its title font and backgrounds offline.
 
 The remaining `media/` residue is 13 files (~776 kB) that only stylesheets reference. Their `assets/` twins still ship, unrequested; that is ~270 kB of artifact and no download, and it is left alone on purpose, because excluding them would turn a future `<img src="assets/background.webp">` into a production 404.
+
+### The Fan Art Pack
+
+Not to be confused with the asset packs below. The Fan Art Pack is a product Stonemaier sells: 255 alternate-art cards, one per bird, for birds of the base game, European, Oceania and Asia. `wingspan-card-list.xlsx` records it on the regular bird's row (`Fan Art Pack?`, `Fan Art flavor text`, `Fan art beak direction`), so it ships in `master.json` and there is no separate card. Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
+
+- The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest: bonus cards pass, hummingbirds do not. Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it. `displayedStats.fanArtCards` is the count on its toggle.
+- The bird detail shows the Fan Art flavour text, and both beak directions where they score differently: 40 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.
+- The beak filter keeps reading the regular card's `Beak direction` whether the Fan Art filter is on or not. A player may own the Fan Art card and still be holding the regular one; the detail says which way each faces.
+- The flavour text exists in English only. The i18n workbooks have no column for it.
+- `OnPush` is Angular 22's default, so the detail dialog's derived values are getters over `data.card`: `DisplayComponent` reuses an open dialog by replacing `data`, and anything computed once in `ngOnInit` would describe the previous bird.
 
 ### Asset packs (hidden feature)
 

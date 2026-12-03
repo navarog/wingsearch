@@ -424,6 +424,19 @@
           </picture>
         </span>
       </div>
+      <!-- Beside the sets because that is where a player looks for a product, but a filter rather
+           than a set: it narrows the birds to the 255 the Fan Art Pack has a card for, so Reset
+           clears it and no cookie keeps it. The count is how many of the birds on display have one. -->
+      <div class="fan-art-wrapper">
+        <span appAnalyticsEvent="Toggle fan art" class="pointer fan-art-toggle" role="button" tabindex="0"
+          [attr.aria-pressed]="!!query.fanArt" [ngClass]="{inactive: !query.fanArt}"
+          (click)="toggleFanArt()" (keydown.enter)="toggleFanArt()"
+          matTooltip="{{'Birds with a Fan Art Pack card' | translate}}">
+          <mat-icon>palette</mat-icon>
+          {{'Fan Art Pack' | translate}}
+          <span class="fan-art-count">{{fanArtCards | async}}</span>
+        </span>
+      </div>
       @if (query.main.toLowerCase() === 'images') {
         <div class="assetPack-wrapper">
           <mat-form-field class="assetPack-select">
