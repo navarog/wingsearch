@@ -6,7 +6,7 @@ import GeneralRulingsJson from '../../assets/data/general.json'
  * The one place that knows the on-disk shape of the card data, so that the difference between what the
  * notebook writes and what the app reads lives here rather than in the reducer.
  *
- * There is one such difference. A general ruling reaches many birds -- the 58 of them cover 2028 birds
+ * There is one such difference. A general ruling reaches many birds -- the 58 of them are attached 2028 times
  * between them -- and master.json used to carry a full copy of the text on every bird it reached: 628KB
  * of the file, 67KB of it gzipped, because gzip's 32KB window cannot see one copy from the next. Each
  * bird now holds the *row index* of each general ruling that reaches it, and they are resolved back into

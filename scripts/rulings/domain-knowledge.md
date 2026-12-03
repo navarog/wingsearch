@@ -32,7 +32,7 @@ there. That file is generated but unused at runtime.
 Those 58 general rows carry only **54 distinct ids**: `20201003` and `20201116a` appear
 twice each and `20210199a` three times. A predicate is keyed by *id*, so it attaches every
 row sharing that id — one predicate can deliver two or three separate rulings.
-`general_map.py` covers all 55 ids exactly, and the notebook now *asserts* that rather than
+`general_map.py` covers all 54 ids exactly, and the notebook now *asserts* that rather than
 printing `Rule X not yet implemented`: a general row with no predicate reaches no card, so
 it must fail the build, not scroll past.
 
