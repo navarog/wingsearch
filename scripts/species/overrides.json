@@ -1,0 +1,69 @@
+{
+  "_comment": "Hand decisions for birds the two automatic passes cannot place, or place wrongly. Keyed by the card's own scientific name. `code` is an eBird species code, or null for no link. `reason` says why; it is the review record, so keep it specific. `wikipedia: \"card name\"` makes the Wikipedia link follow the card's own scientific name instead of the eBird code, for a bird eBird lumps and Wikipedia does not.",
+  "Taeniopygia castanotis": {
+    "card": "Australian Zebra Finch",
+    "code": "zebfin2",
+    "reason": "eBird lumps the Australian and Lesser Sundas zebra finches into one species, Zebra Finch (Taeniopygia guttata); the card's bird is its Australian group (chefin1), which has no species page of its own. Wikipedia does split them, and the eBird code's Wikidata item is the Sunda zebra finch, so the Wikipedia link uses the card's own name.",
+    "wikipedia": "card name"
+  },
+  "Ixobrychus minutus": {
+    "card": "Common Little Bittern",
+    "code": "litbit1",
+    "reason": "eBird moved Little Bittern to Botaurus (Botaurus minutus); same species, new genus. The card's English name carries the IOC-era 'Common' prefix."
+  },
+  "Erythrura gouldiae": {
+    "card": "Gould's Finch",
+    "code": "goufin3",
+    "reason": "eBird calls it Gouldian Finch and places it in Chloebia (Chloebia gouldiae); same species."
+  },
+  "Anser caerulescens atlanticus": {
+    "card": "Greater Snow Goose",
+    "code": "snogoo",
+    "reason": "The card is a subspecies. eBird has no separate taxon for it, so the link goes to the species, Snow Goose (Anser caerulescens)."
+  },
+  "Strigops habroptila": {
+    "card": "Kākāpō",
+    "code": "kakapo2",
+    "reason": "eBird spells the epithet habroptilus (Strigops habroptilus, Kakapo); same species."
+  },
+  "Lophochroa leadbeateri": {
+    "card": "Major Mitchell's Cockatoo",
+    "code": "pincoc1",
+    "reason": "eBird calls it Pink Cockatoo and places it in Cacatua (Cacatua leadbeateri); same species."
+  },
+  "Sternula nereis davisae": {
+    "card": "New Zealand Fairy Tern",
+    "code": "faiter2",
+    "reason": "The card is the New Zealand subspecies. eBird has no separate taxon for it; its species Sternula nereis (named Australian Fairy Tern there) includes it."
+  },
+  "Accipiter gentilis": {
+    "card": "Northern Goshawk",
+    "code": "norgos1",
+    "reason": "eBird split Northern Goshawk into Eurasian Goshawk (Astur gentilis) and American Goshawk (Astur atricapillus). The card is from the European expansion and keeps the name gentilis, so Eurasian Goshawk."
+  },
+  "Tyto alba": {
+    "card": "Barn Owl",
+    "code": "brnowl",
+    "reason": "eBird split the worldwide Barn Owl in three; Tyto alba is now the Western Barn Owl of Europe and Africa, which does not occur in North America. The card is in the core set, whose birds are all North American, so American Barn Owl (Tyto furcata), which kept the old code."
+  },
+  "Setophaga petechia": {
+    "card": "Yellow Warbler",
+    "code": "yelwar1",
+    "reason": "eBird split Yellow Warbler; Setophaga petechia is now the resident Mangrove Yellow Warbler. The card lists North America and its flavor text is about migration, so Northern Yellow Warbler (Setophaga aestiva). The old code, yelwar, is now the slash Northern/Mangrove Yellow Warbler and has no species page."
+  },
+  "Anthus novaeseelandiae": {
+    "card": "Australasian Pipit",
+    "code": null,
+    "reason": "eBird split Australasian Pipit into New Zealand Pipit (Anthus novaeseelandiae) and Australian Pipit (Anthus australis). The card is from the Oceania expansion, which covers both countries, and names the pre-split species; nothing on it picks one. No eBird link rather than a guess."
+  },
+  "Cinnyris jugularis": {
+    "card": "Olive-Backed Sunbird",
+    "code": null,
+    "reason": "eBird split Olive-backed Sunbird; Cinnyris jugularis is now Garden Sunbird, and the old code olbsun4 went to Ornate Sunbird (Cinnyris ornatus), with Sahul Sunbird (Cinnyris frenatus) split off as well. The card lists Asia and Oceania, the range of all three together, so nothing on it picks one. No eBird link rather than a guess."
+  },
+  "Campylorhynchus rufinucha": {
+    "card": "Rufous-Naped Wren",
+    "code": null,
+    "reason": "eBird split Rufous-naped Wren into Veracruz Wren (Campylorhynchus rufinucha), Sclater's Wren and Rufous-backed Wren. The card lists Central America and names the pre-split species; nothing on it picks one. No eBird link rather than a guess."
+  }
+}

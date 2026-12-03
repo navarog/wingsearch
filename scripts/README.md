@@ -87,6 +87,26 @@ ruling. Read [domain-knowledge.md](rulings/domain-knowledge.md) before changing 
 this — it is fed to the model as prompt context, so an error in it is a prompt bug that
 produces wrong rulings, not merely stale documentation.
 
+## [species/](species/) — each bird's real species
+
+Maps every card to an eBird species code, an All About Birds page where the guide has
+one, and a Wikipedia article per language, for the links in the card detail dialog.
+`species-links.py` writes `src/assets/data/species/<language>.json` and the review
+record `ebird-match.json`, which says for every card which species it got and how.
+
+```bash
+scripts/species/species-links.py --taxonomy eBird_taxonomy_v2025-4.csv --taxonomy-url <where it came from>
+scripts/species/species-links.py --taxonomy ... --fetch-wikidata    # refresh wikidata.json (one query)
+scripts/species/species-links.py --taxonomy ... --old-taxonomy eBird_Taxonomy_v2021.csv
+```
+
+The taxonomy CSV is Cornell's free download and is not committed; the file name, URL and
+SHA-256 it was built from are in `ebird-match.json`. Hand decisions, each with its reason,
+are in `overrides.json` -- read it before adding one. The output is keyed by the card's
+scientific name, not its id, because ids move when a bird is inserted. Run it again
+whenever card data is regenerated: a card whose scientific name changed loses its links
+until it does, and `test/species-links.test.mjs` fails.
+
 ## [images/](images/) — card art
 
 Bulk tools for preparing card art, all operating on the gitignored `new_assets/`. They
