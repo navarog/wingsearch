@@ -1,4 +1,4 @@
-import { Component, ElementRef, OnInit, ViewChild, inject } from '@angular/core'
+import { ChangeDetectorRef, Component, ElementRef, OnInit, ViewChild, inject } from '@angular/core'
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { Store } from '@ngrx/store'
 import { combineLatest, Observable } from 'rxjs'
@@ -21,6 +21,7 @@ export class BirdCardDetailComponent implements OnInit {
   private store = inject<Store<{
     app: AppState;
 }>>(Store)
+  private changeDetector = inject(ChangeDetectorRef)
   private sanitizer = inject(DomSanitizer)
 
   @ViewChild('cardWrapper', { read: ElementRef })
@@ -34,6 +35,16 @@ export class BirdCardDetailComponent implements OnInit {
   ngOnInit(): void {
     this.layout = this.calculateLayout(window.innerWidth)
     this.initBonuses()
+  }
+
+  // How `DisplayComponent` moves an open dialog to another card of the same kind. The component is
+  // OnPush, and assigning `data` from outside is not an input binding, so nothing would mark the
+  // view for a check: the dialog kept the previous card whenever the change came from the address
+  // (Back, Forward) rather than from a click inside the dialog, which marks it as a side effect.
+  showCard(card: BirdCard) {
+    this.data = { card }
+    this.initBonuses()
+    this.changeDetector.markForCheck()
   }
 
   // Getters rather than fields set in ngOnInit: `DisplayComponent` reuses an open dialog for the next

@@ -32,7 +32,7 @@ describe('DisplayComponent title', () => {
         { provide: MatDialog, useValue: {
           open: () => ({ afterClosed: () => NEVER }),
           closeAll: () => {},
-          getDialogById: () => ({ componentInstance: { initBonuses: () => {} } }),
+          getDialogById: () => ({ componentInstance: { showCard: () => {} } }),
         } },
         { provide: Router, useValue: { navigate: () => {} } },
         { provide: ActivatedRoute, useValue: {} },

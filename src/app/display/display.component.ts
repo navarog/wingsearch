@@ -51,6 +51,12 @@ export class DisplayComponent implements OnInit {
     this.scrollDisabled$ = this.store.select(({ app }) => app.scrollDisabled)
     this.suggestionsFor$ = this.store.select(({ app }) => app.suggestionsFor)
     this.selectedCard$ = this.store.select(selectCard)
+    // The list's scroll position is kept by the dialog, not by the browser. While a dialog is open
+    // the page is pinned (MatDialog's block scroll strategy) and reads as scrolled to the top, so
+    // the browser saves 0 for every card entry in the history. With its own restoration on, Forward
+    // to a card put the page back to 0 before the dialog opened, the dialog then saved 0 as the
+    // place to return to, and the next Back left the list somewhere else.
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual'
   }
 
   ngOnInit(): void {
@@ -71,9 +77,8 @@ export class DisplayComponent implements OnInit {
         const dialogId = newCardType === 'bird' ? this.BIRD_DIALOG_ID
           : newCardType === 'hummingbird' ? this.HUMMINGBIRD_DIALOG_ID
           : this.BONUS_DIALOG_ID
-        const dialogRef = this.dialog.getDialogById(dialogId).componentInstance
-        dialogRef.data = { card }
-        dialogRef.initBonuses()
+        const dialog = this.dialog.getDialogById(dialogId).componentInstance
+        dialog.showCard(card)
       } else {
         // Open new dialog
         this.dialog.closeAll()
