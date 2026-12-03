@@ -102,8 +102,10 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Official ruling| Heading of a ruling in the rulings section that has no heading of its own |
 | Applies to| Introduces the list of cards a ruling applies to |
 | Show less| Collapses that list of cards once it has been expanded |
+| Learn more about this bird| Introduces the links under the card in its detail view, to the bird's pages on eBird, All About Birds and Wikipedia |
+| Wikipedia (English)| Label of the Wikipedia link when there is no article in your language and the link goes to the English one |
 
-The last three are the only strings on this list that are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
+`Official ruling`, `Applies to` and `Show less` label the site's own rulings section, and the last two label the links to the real bird: these five are the only strings on this list that are not printed on a card. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
 
 Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken.
 
