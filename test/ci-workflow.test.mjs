@@ -5,8 +5,10 @@
 //    default of six hours.
 // 2. A step that installs system packages (`apt`, `playwright install-deps`, or
 //    `playwright install --with-deps`) must have its own `timeout-minutes` and a comment
-//    directly above it that mentions apt and says why it is needed. The browser tests are
-//    set up so that no step needs apt on GitHub's hosted runners; see the workflow comments.
+//    directly above it that says "needs apt because ..." and gives the reason. The browser
+//    tests are set up so that no step needs apt on GitHub's hosted runners; see the workflow
+//    comments. (A comment that only mentions apt is not enough: the comments that explain why
+//    the install runs *without* apt mention it too.)
 //
 // The workflow files follow a fixed layout (two-space indents, jobs under `jobs:`, steps as
 // `- name:` items), so a small line reader is enough and no YAML parser is needed.
@@ -101,8 +103,8 @@ for (const file of files) {
       test(`${file}: "${job.name}" step "${step.name}" installs system packages only with a reason and a limit`, () => {
         assert.match(
           step.comment,
-          /\bapt\b/,
-          `step "${step.name}" installs system packages; a comment directly above it must say why apt is needed (the browser tests are set up not to need it)`,
+          /needs apt because/i,
+          `step "${step.name}" installs system packages; a comment directly above it must say why: "This step needs apt because ..." (the browser tests are set up not to need it)`,
         )
         assert.ok(
           step.body.some((l) => /^ {8}timeout-minutes:\s*\d+/.test(l)),
