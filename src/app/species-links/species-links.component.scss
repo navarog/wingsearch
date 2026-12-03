@@ -1,0 +1,58 @@
+// Sits in the card dialog between the card art and the appendix entry, so it borrows their type: Jost,
+// the same 18px (16px on narrow screens) and the same 5% side padding. Kept to one line where it fits;
+// on a phone the three links wrap under the title rather than shrink.
+:host {
+    display: block;
+    // The dialog's mat-card is a scrolling flex column; like `.card-content`, this row should scroll
+    // with it rather than be squashed.
+    flex-shrink: 0;
+}
+
+.species-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: center;
+    gap: 4px 12px;
+    padding: 10px 5% 12px;
+    font-family: Jost, sans-serif;
+    font-size: 16px;
+    color: #555555;
+}
+
+.title {
+    font-weight: 300;
+    font-style: italic;
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 12px;
+}
+
+a {
+    color: #33627a;
+    font-weight: 400;
+    text-decoration: none;
+    white-space: nowrap;
+
+    &:hover,
+    &:focus-visible {
+        text-decoration: underline;
+    }
+
+    mat-icon {
+        width: 12px;
+        height: 12px;
+        margin-left: 3px;
+        vertical-align: baseline;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .species-links {
+        font-size: 15px;
+    }
+}

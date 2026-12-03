@@ -48,6 +48,7 @@ import { AnalyticsEventDirective } from './analytics-event.directive'
 import { ApplinkDirective } from './applink.directive'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
+import { SpeciesLinksComponent } from './species-links/species-links.component'
 
 @NgModule({
   declarations: [
@@ -72,6 +73,7 @@ import { SafePipe } from './safe.pipe'
     ApplinkDirective,
     FitTextDirective,
     SafePipe,
+    SpeciesLinksComponent,
   ],
   imports: [
     BrowserModule,

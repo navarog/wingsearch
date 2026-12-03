@@ -52,26 +52,8 @@ jobs:
       - name: Test
         run: npm run test:ci
 
-      - name: Build
-        run: npm run build-pages
-
-      # Runs on the build output: a page per card, the sitemap, robots.txt, and no broken links.
-      - name: Test card pages
-        run: npm run test:pages
-
-      # Downloadable on any run, so a PR (or a master build awaiting approval)
-      # can be inspected locally before it ever reaches users:
-      #   unzip wingsearch-site.zip -d .preview/wingsearch && npm run serve-preview
-      - name: Upload inspectable site build
-        uses: actions/upload-artifact@v4
-        with:
-          name: wingsearch-site
-          path: dist/wingsearch
-          retention-days: 7
-
-      # The specs above never render the page; these load the build that was just made, the
-      # way Pages serves it, in Chromium. A blank page or a console error fails the job, and
-      # with it the deploy that `needs` it. See e2e/README.md.
+      # Chromium is needed from the build on: besides the smoke tests below, the build itself
+      # uses it to draw each card page's link-preview picture (tools/card-pages/card-previews.mjs).
       - name: Read the Playwright version
         id: playwright
         run: echo "version=$(node -p "require('@playwright/test/package.json').version")" >> "$GITHUB_OUTPUT"
@@ -89,6 +71,27 @@ jobs:
         if: steps.playwright-cache.outputs.cache-hit != 'true'
         run: npx playwright install --with-deps --only-shell chromium
 
+      - name: Build
+        run: npm run build-pages
+
+      # Runs on the build output: a page per card, its preview picture, the sitemap, robots.txt,
+      # and no broken links.
+      - name: Test card pages
+        run: npm run test:pages
+
+      # Downloadable on any run, so a PR (or a master build awaiting approval)
+      # can be inspected locally before it ever reaches users:
+      #   unzip wingsearch-site.zip -d .preview/wingsearch && npm run serve-preview
+      - name: Upload inspectable site build
+        uses: actions/upload-artifact@v4
+        with:
+          name: wingsearch-site
+          path: dist/wingsearch
+          retention-days: 7
+
+      # The specs above never render the page; these load the build that was just made, the
+      # way Pages serves it, in Chromium. A blank page or a console error fails the job, and
+      # with it the deploy that `needs` it. See e2e/README.md.
       - name: Browser smoke tests
         run: npm run test:e2e
 
@@ -137,13 +140,10 @@ jobs:
             package-lock.json
             .visual-base/package-lock.json
 
-      - name: Build the PR head
-        run: npm ci && npm run build-pages
+      - name: Install dependencies
+        run: npm ci
 
-      - name: Build the base commit
-        working-directory: .visual-base
-        run: npm ci && npm run build-pages
-
+      # Before the builds, which use Chromium to draw the card pages' preview pictures.
       - name: Read the Playwright version
         id: playwright
         run: echo "version=$(node -p "require('@playwright/test/package.json').version")" >> "$GITHUB_OUTPUT"
@@ -158,6 +158,15 @@ jobs:
       - name: Install Playwright's Chromium
         if: steps.playwright-cache.outputs.cache-hit != 'true'
         run: npx playwright install --with-deps --only-shell chromium
+
+      - name: Build the PR head
+        run: npm run build-pages
+
+      # The base may pin another Playwright version, whose Chromium the step above did not
+      # install. When it is the same version, this install finds it present and does nothing.
+      - name: Build the base commit
+        working-directory: .visual-base
+        run: npm ci && npx playwright install --only-shell chromium && npm run build-pages
 
       - name: Compare base and head
         run: node e2e/visual-diff.mjs .visual-base/dist/wingsearch dist/wingsearch visual-diff

@@ -23,6 +23,30 @@ import { fileURLToPath } from 'node:url'
 
 export const SITE = 'https://navarog.github.io/wingsearch/'
 
+// The link-preview picture of each card page, drawn by card-previews.mjs after this script. 1200x630
+// is the size Facebook asks for and the one the home page's ogimage.jpg already has. JPEG because
+// every app that unfurls links reads it, which is not true of WebP. Quality 60 keeps the 808
+// pictures under 40 MB in all (measured: 36.4 MB); the card's text stays clean at that size.
+export const PREVIEW = { dir: 'preview', width: 1200, height: 630, type: 'image/jpeg', quality: 60 }
+
+export function previewFile(id) {
+  return `${PREVIEW.dir}/${id}.jpg`
+}
+
+export function previewUrl(id) {
+  return SITE + previewFile(id)
+}
+
+// "bird card", or "bonus card" for the fan-made one, whose name already says "(fan-made)".
+export function previewKind(info) {
+  return info.name.endsWith('(fan-made)') ? info.kind.replace(/ \(fan-made\)$/, '') : info.kind
+}
+
+// What the picture shows, for og:image:alt and twitter:image:alt.
+export function previewAlt(info) {
+  return `${info.name}, a Wingspan ${previewKind(info)}, as drawn on Wingsearch, an unofficial fan site`
+}
+
 // Matches what the search form calls them (search.component.ts and the promo pack tooltips).
 const SET_NAMES = {
   core: 'Base game',
@@ -256,13 +280,19 @@ export function renderPage(shell, info) {
   const title = escapeHtml(info.title)
   const description = escapeHtml(info.description)
   const url = escapeHtml(cardUrl(info.id))
+  const image = escapeHtml(previewUrl(info.id))
+  const alt = escapeHtml(previewAlt(info))
   const head = [
     `<link rel="canonical" href="${url}">`,
     `<meta property="og:type" content="website">`,
     `<meta property="og:site_name" content="Wingsearch">`,
     `<meta property="og:title" content="${title}">`,
     `<meta property="og:url" content="${url}">`,
+    `<meta property="og:image:type" content="${PREVIEW.type}">`,
+    `<meta property="og:image:alt" content="${alt}">`,
     `<meta name="twitter:card" content="summary_large_image">`,
+    `<meta name="twitter:image" content="${image}">`,
+    `<meta name="twitter:image:alt" content="${alt}">`,
   ].map(tag => '  ' + tag).join('\n')
 
   let html = shell
@@ -271,6 +301,13 @@ export function renderPage(shell, info) {
     `<meta name="description" content="${description}">`, 'meta description')
   html = replaceOnce(html, /<meta property="og:description" content="[^"]*"\s*\/?>/,
     `<meta property="og:description" content="${description}">`, 'og:description')
+  // The home page's picture and its size become this card's.
+  html = replaceOnce(html, /<meta property="og:image" content="[^"]*"\s*\/?>/,
+    `<meta property="og:image" content="${image}">`, 'og:image')
+  html = replaceOnce(html, /<meta property="og:image:width" content="[^"]*"\s*\/?>/,
+    `<meta property="og:image:width" content="${PREVIEW.width}">`, 'og:image:width')
+  html = replaceOnce(html, /<meta property="og:image:height" content="[^"]*"\s*\/?>/,
+    `<meta property="og:image:height" content="${PREVIEW.height}">`, 'og:image:height')
   html = replaceOnce(html, /<\/head>/, head + '\n</head>', '</head>')
   html = replaceOnce(html, /<app-root><\/app-root>/,
     `<app-root>\n${renderSummary(info)}\n</app-root>`, 'empty <app-root>')
