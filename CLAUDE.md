@@ -32,7 +32,7 @@ Docker alternative (avoids installing Node 22 locally): `docker compose up` serv
 
 These specs deliberately **pin current behaviour, including where it is wrong**. Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change. Don't "fix" a failing spec by loosening the assertion — work out which side is wrong first.
 
-`src/app/store/extra-assets.test.mjs` is the one check that is not a Karma spec, because it has to list directories: it asserts that `extra-assets.json` lists exactly the `.webp` files in each `cards/birds-<pack>` directory, in both directions, and that `scripts/images/index-extra-assets.sh` regenerates it unchanged. It runs under `node --test` (`npm run test:data`), as its own CI step.
+`test/*.test.mjs` holds checks that are not Karma specs and run under `node --test` (`npm run test:data`), as their own CI step. `test/extra-assets.test.mjs` is one because it has to list directories, which a spec in the browser cannot: it asserts that `extra-assets.json` lists exactly the `.webp` files in each `cards/birds-<pack>` directory, in both directions, and that `scripts/images/index-extra-assets.sh` regenerates it unchanged.
 
 Angular schematics are configured with `skipTests: true`, so generated components come without specs.
 

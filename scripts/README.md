@@ -101,5 +101,5 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 | `process-silhouettes.py` | cut out and normalise silhouettes |
 | `flip-horizontal.sh` | mirror art so birds face the same way |
 | `webp.sh` | bulk PNG/JPG → WebP |
-| `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack) from the `.webp` files; checked in CI by `src/app/store/extra-assets.test.mjs` |
+| `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack) from the `.webp` files; checked in CI by `test/extra-assets.test.mjs` |
 | `ai-bird-art/` | generated art experiment; has its own `requirements.txt` |

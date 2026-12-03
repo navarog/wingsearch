@@ -8,7 +8,7 @@
 # masters next to them are not shipped. Keys are written in numeric order.
 #
 # Every pack is regenerated on each run. Add a new pack to PACKS (and to
-# `assetPacks` in search.component.ts); src/app/store/extra-assets.test.mjs fails
+# `assetPacks` in search.component.ts); test/extra-assets.test.mjs fails
 # in CI if a cards/birds-<pack> directory and the index disagree.
 #
 # Usage: scripts/images/index-extra-assets.sh [output-file]
