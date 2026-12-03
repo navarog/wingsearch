@@ -3,7 +3,9 @@ import { test, expect, tiles, openFilters } from './fixtures'
 
 // The site serves its own fonts (src/_fonts.scss). Jost, Open Sans, Pangolin and Material Icons
 // used to come from Google's font host, so every visit told Google the visitor's address before
-// the cookie banner had been answered, and the banner says nothing goes to Google until then.
+// the cookie banner had been answered, and whatever the answer. The banner asks only whether
+// Google Analytics may count the visit; the note at the top of index.html goes further and says
+// that until the visitor accepts, nothing is requested from Google. With the fonts it was.
 //
 // The guard in fixtures.ts refuses and reports a request to another host in every test. These
 // tests look at the first visit itself and at the fonts: that the text really is drawn in each
