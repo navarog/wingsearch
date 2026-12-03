@@ -34,6 +34,11 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      # Checks that need the filesystem, which a Karma spec in the browser cannot
+      # list: for now, that the art-pack index matches the images on disk.
+      - name: Data checks
+        run: npm run test:data
+
       - name: Locate Chrome for Karma
         run: |
           CHROME="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium-browser || command -v chromium)"
