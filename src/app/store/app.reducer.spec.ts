@@ -842,13 +842,13 @@ describe('appReducer', () => {
    * Issue #46. The rulings toggle adds a second corpus rather than filtering the cards: a ruling is in
    * the result when its own text matches the query *or* when it is attached to a card that survived the
    * filters. The corpus is the general rulings only -- a ruling written about one card is already in
-   * that card's detail dialog -- so `TOTAL_RULINGS` is the 58 distinct rulings the 59 rows of
+   * that card's detail dialog -- so `TOTAL_RULINGS` is the 57 distinct rulings the 58 rows of
    * general.json make. It is pinned the way rulings.spec.ts pins per-ruling attachment counts: if
    * regenerating master.json changes it, that is a change to what players read and belongs in the same
    * commit as an updated number.
    */
   describe('rulings view', () => {
-    const TOTAL_RULINGS = 58
+    const TOTAL_RULINGS = 57
     const OSPREY = 182
 
     const rulings = (state: AppState): RulingCard[] => allResults(state).filter(isRulingCard)

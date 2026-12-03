@@ -24,15 +24,15 @@ The notebook reads it as columns `id, general, specific, text, source`:
 | 3 | `text` | ruling text (LaTeX-ish: `` ``quoted'' ``, `\textbf{}`, `\textit{}`, `---`, `--`) |
 | 4 | `source` | URL, or free text like "Card update pack." |
 
-**59 rows are general** (col 2 blank) and **532 are named**. The 59 general rulings are
+**58 rows are general** (col 2 blank) and **532 are named**. The 58 general rulings are
 also emitted verbatim to `src/assets/data/general.json` as `{name, text, source}` keyed by
-*position* `0`–`58`, not by ruling id — so you cannot look a general ruling up by id
+*position* `0`–`57`, not by ruling id — so you cannot look a general ruling up by id
 there. That file is generated but unused at runtime.
 
-Those 59 general rows carry only **55 distinct ids**: `20201003` and `20201116a` appear
+Those 58 general rows carry only **54 distinct ids**: `20201003` and `20201116a` appear
 twice each and `20210199a` three times. A predicate is keyed by *id*, so it attaches every
 row sharing that id — one predicate can deliver two or three separate rulings.
-`general_map.py` covers all 55 ids exactly, and the notebook now *asserts* that rather than
+`general_map.py` covers all 54 ids exactly, and the notebook now *asserts* that rather than
 printing `Rule X not yet implemented`: a general row with no predicate reaches no card, so
 it must fail the build, not scroll past.
 
@@ -154,7 +154,7 @@ any plan that drops a ruling, so a model cannot delete one; deletions go through
 
 ## 3. Known failure modes in the current fan-out
 
-`general_map.py` holds 55 predicates. **49 match at least one card**:
+`general_map.py` holds 54 predicates. **48 match at least one card**:
 
 - **7 of the 13 `lambda row: False` stubs were implemented on 2026-08-30**, taking the
   fan-out from 18 rulings / 861 attachments to 28 / 941; resolving the pending proposals the
@@ -183,7 +183,9 @@ any plan that drops a ruling, so a model cannot delete one; deletions go through
   any length, separately per bonus card — 12 each), `20260520b` (end-of-turn powers trigger
   after hummingbird actions, 10), `20221116` (a `[card]` just drawn is already in your hand,
   9), `20260816` (gain only the birdfeeder foods actually present, 4) and `20260814` (a power
-  laying 2+ `[egg]` may put them on one bird, 3). The ninth, `20191004` (you choose the order
+  laying 2+ `[egg]` may put them on one bird, 3). Both of the last two came from the Wingspan
+  Pocket page: `20260816` was removed on 2026-12-03 (`rejections.json`) and `20260814` cut to
+  its true half; see "Wingspan Pocket" in §9. The ninth, `20191004` (you choose the order
   of your own teal powers), is a **promotion**: it existed as two named rows on Griffon
   Vulture and Lesser Whitethroat, and the fact is about every teal power, so the rows were
   replaced by one general row reaching all 63.
@@ -629,8 +631,24 @@ the raw corpus rather than trusting that a name matcher matches names.
 - **Wingspan Pocket.** Pocket reworks card texts and wingsearch carries no Pocket cards, so
   a Pocket thread's card names resolve to full-game cards with different powers. The prompt
   tells the model to propose from a Pocket thread only where the rule holds in the full
-  game, and it does decline correctly — but only 5 of 452 candidates come from that page, so
-  this is a small risk either way.
+  game. Only 5 of 452 candidates come from that page, but both of the two rulings published
+  from it were wrong for Wingspan, so treat any proposal from that page as unchecked until someone has read
+  it against the full-game rulebook. Pocket differs in more than its cards:
+
+  - **Its main actions.** `20260814` was first published as "the restriction that [egg] must
+    be laid on different birds belongs to the lay eggs action, not to bird powers". The asker
+    was quoting Pocket's lay eggs action; in Wingspan the action has no such restriction (base
+    rulebook p. 8: "You can lay eggs on any combination of birds (including all on 1 bird)").
+    The row now keeps only the half that is true in both games.
+  - **Its supply.** Pocket has no birdfeeder: food is four decks with their top cards revealed.
+    `20260816` turned "take the one that is available and hope that it reveals the second
+    one?" — "That's correct!" into a rule about Wingspan's birdfeeder ("not reset or refilled
+    to look for it"), which the thread never addressed and which sits against `20200113`
+    (normal reroll rules apply while you look for a food). It was removed and recorded in
+    `rejections.json`.
+
+  So when a Pocket thread compares a power with a main action or talks about where food comes
+  from, check the full-game rule in the rulebook before transferring the answer.
 
 ### Inverted transcription: the one failure mode that survives every gate
 
@@ -809,14 +827,14 @@ weaker gate, which would cost the next inversion.
 **When judging a queued item, read `graph.py --related <ruling_id>` first.** Judging a ruling
 alone is what let `20260617` through; the same rule stated six other times is what exposes it.
 
-Where the queue stands: **the source-verifiable queue is empty.** 402 of 591 rows are
+Where the queue stands: **the source-verifiable queue is empty.** 402 of 590 rows are
 verifiable against a held comment, all 402 are judged, 401 are `faithful` and the one
-`overstated` (Red-Winged Parrot) is approved with reasons. Nothing is pending. The other 189
+`overstated` (Red-Winged Parrot) is approved with reasons. Nothing is pending. The other 188
 rows cannot be checked this way at all: 130 cite no Stonemaier comment (Facebook, BGG,
-rulebooks) and 59 are general rulings, which have no per-card source to check against and are
+rulebooks) and 58 are general rulings, which have no per-card source to check against and are
 reviewable only for internal consistency. Those two sets are where the next unverified defect
 will be, and neither has a mechanical check — the 130 need their sources held (the Facebook
-captures and the BGG threads), and the 59 need `graph.py --related` read against each other.
+captures and the BGG threads), and the 58 need `graph.py --related` read against each other.
 
 ### Re-running
 

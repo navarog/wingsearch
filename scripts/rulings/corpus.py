@@ -64,8 +64,8 @@ def general_rows():
 def general_for(card, rows=None):
     """The general rulings attached to a card, as {id, name, text, source} dicts.
 
-    A card holds row indices into general.json, not copies of the text: 59 general
-    rulings reach 2564 birds between them, and inlining them was 628KB of master.json.
+    A card holds row indices into general.json, not copies of the text: 58 general
+    rulings are attached to birds 2028 times between them, and inlining them was 628KB of master.json.
     Pass `rows` when resolving many cards, so general.json is read once.
     """
     rows = general_rows() if rows is None else rows
