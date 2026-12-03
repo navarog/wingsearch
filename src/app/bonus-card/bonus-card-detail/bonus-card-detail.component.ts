@@ -25,6 +25,9 @@ export class BonusCardDetailComponent implements OnInit {
   cardWrapper: ElementRef
   @ViewChild('carousel', { read: ElementRef })
   carousel: ElementRef
+  // What scrolls on a phone, where the card and its rulings are one column.
+  @ViewChild('content', { read: ElementRef })
+  content: ElementRef
 
   layout: 'desktop' | 'mobile'
   bonusCards$: Observable<RelatedBonusCard[]>
@@ -61,6 +64,7 @@ export class BonusCardDetailComponent implements OnInit {
     )
     this.cardWrapper?.nativeElement.scroll(0, 0)
     this.carousel?.nativeElement.scroll(0, 0)
+    this.content?.nativeElement.scroll(0, 0)
   }
 
   // The card and carousel sizes are pure CSS now; only the layout switch is left, and it has to

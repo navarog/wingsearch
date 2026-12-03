@@ -16,11 +16,15 @@ const ANATOMIST = { id: 1000, name: 'Anatomist' }
 
 const dialog = (page: Page) => page.getByRole('dialog')
 
-/** The address is the card's, and the one dialog open shows that card. */
+/** The address is the card's, and the one dialog open shows that card, from its top. */
 async function expectCard(page: Page, card: { id: number, name: string }) {
   await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${card.id}$`))
   await expect(dialog(page)).toHaveCount(1)
-  await expect(dialog(page).locator('.card-content .title')).toHaveText(card.name)
+  const title = dialog(page).locator('.card-content .title')
+  await expect(title).toHaveText(card.name)
+  // Scrolled back to the top, so the card itself is on screen and not the previous card's rulings.
+  // On a phone that is the dialog content scrolling, not the card.
+  await expect(title).toBeInViewport()
 }
 
 async function expectList(page: Page) {
