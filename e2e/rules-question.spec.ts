@@ -1,0 +1,207 @@
+import { Page } from '@playwright/test'
+import { test, expect, searchBox, tiles, birdTile } from './fixtures'
+
+// The rules question page: a question in plain words, and the closest rulings the site holds, each
+// with its cards and its source. It is a dialog over the list at /rulings, with the question in the
+// address. Every test also runs the guard in fixtures.ts, at 1280x800 and at 390x844.
+
+// Bronzed Cowbird's first ruling, as its card's dialog shows it.
+const COWBIRD = {
+  id: 52,
+  name: 'Bronzed Cowbird',
+  question: 'Can the Bronzed Cowbird hold any eggs?',
+  ruling: 'Bronzed Cowbird has an egg limit of 0 and cannot hold eggs.',
+  source: 'https://stonemaiergames.com/games/wingspan/rules/comment-page-6/#comment-33576',
+}
+// No ruling is about player counts or Flock mode; three share a word or two with the question.
+const UNSETTLED = 'How many players can play with the Asia expansion in Flock mode?'
+// And none shares anything worth showing with this one.
+const NOTHING = 'Which sleeves fit the bird cards?'
+
+const entry = (page: Page) => page.getByRole('link', { name: /Rules question\?/ })
+const finder = (page: Page) => page.getByRole('dialog', { name: 'Rules questions' })
+const box = (page: Page) => finder(page).getByRole('textbox', { name: 'Ask a rules question' })
+const status = (page: Page) => finder(page).getByRole('status')
+const rulings = (page: Page) => finder(page).locator('.finder-results > .ruling')
+const address = (question: string) => new RegExp(`/wingsearch/rulings\\?q=${encodeURIComponent(question).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`)
+
+async function ask(page: Page, question: string) {
+  await box(page).fill(question)
+  // The address follows the typing a moment late.
+  await expect(page).toHaveURL(address(question))
+}
+
+test('the list links to the rules question page, which opens over it', async ({ page }) => {
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  await expect(entry(page)).toBeVisible()
+  await expect(entry(page)).toBeInViewport()
+
+  await entry(page).click()
+  await expect(page).toHaveURL(/\/wingsearch\/rulings$/)
+  await expect(finder(page)).toBeVisible()
+  await expect(box(page)).toBeFocused()
+  await expect(finder(page)).toContainText('It does not write an answer of its own.')
+  await expect(rulings(page)).toHaveCount(0)
+  // The list is still there under it.
+  await expect(tiles(page)).toHaveCount(18)
+})
+
+test('a question shows the closest rulings, each with its card and its source', async ({ page }) => {
+  await page.goto('./rulings')
+  await ask(page, COWBIRD.question)
+
+  await expect(status(page)).toContainText(/The \d+ closest rulings, best match first\./)
+  await expect(status(page)).toContainText('not an answer to your question')
+  await expect(status(page)).toContainText('A ruling can be older than a newer reply from the publisher.')
+
+  const first = rulings(page).first()
+  await expect(first.locator('.ruling-text')).toHaveText(COWBIRD.ruling)
+  const card = first.getByRole('heading').getByRole('link', { name: COWBIRD.name })
+  await expect(card).toHaveAttribute('href', `/wingsearch/card/${COWBIRD.id}`)
+  const source = first.getByRole('link', { name: /Source of this ruling/ })
+  await expect(source).toHaveAttribute('href', COWBIRD.source)
+  await expect(source).toHaveAttribute('target', '_blank')
+  await expect(source).toHaveAttribute('rel', 'noopener noreferrer')
+
+  // Every ruling on the page has cards or a heading above it, and a source.
+  for (const ruling of await rulings(page).all()) {
+    await expect(ruling.getByRole('heading')).not.toBeEmpty()
+    await expect(ruling.locator('.source')).toHaveCount(1)
+  }
+  // The results fit the screen's width: nothing to scroll sideways.
+  expect(await finder(page).locator('.finder-body').evaluate(el => el.scrollWidth - el.clientWidth)).toBe(0)
+})
+
+test('a shared link shows the same question and the same results', async ({ page }) => {
+  await page.goto('./rulings')
+  await ask(page, COWBIRD.question)
+  const shown = await rulings(page).locator('.ruling-text').allTextContents()
+  expect(shown.length).toBeGreaterThan(1)
+  const link = page.url()
+
+  await page.goto('./')
+  await expect(finder(page)).toHaveCount(0)
+  await page.goto(link)
+  await expect(box(page)).toHaveValue(COWBIRD.question)
+  await expect(rulings(page).locator('.ruling-text')).toHaveText(shown)
+  // The results are what the link is for, so the cursor is not put into the box: on a phone that
+  // would raise the keyboard over them.
+  await expect(box(page)).not.toBeFocused()
+  await expect(rulings(page).first()).toBeInViewport()
+})
+
+test('when no ruling is close the page says so, and when nothing fits it shows nothing', async ({ page }) => {
+  await page.goto('./rulings')
+  await ask(page, UNSETTLED)
+  await expect(status(page)).toContainText('No ruling on this site is close to this question.')
+  await expect(status(page)).toContainText('only the nearest by wording')
+  await expect(status(page)).not.toContainText('closest rulings')
+  await expect(finder(page).getByRole('list', { name: 'Nearest rulings by wording' })).toBeVisible()
+  expect(await rulings(page).count()).toBeLessThanOrEqual(3)
+
+  await ask(page, NOTHING)
+  await expect(status(page)).toHaveText(/^\s*No ruling on this site is close to this question\.\s+Try the words printed on the card, or name the card\.\s*$/)
+  await expect(rulings(page)).toHaveCount(0)
+
+  // Emptying the box brings the introduction back and takes the question out of the address.
+  await box(page).fill('')
+  await expect(finder(page)).toContainText('It does not write an answer of its own.')
+  await expect(page).toHaveURL(/\/wingsearch\/rulings$/)
+})
+
+test('a result leads to its card, and Back and closing the card both return to the question', async ({ page }) => {
+  await page.goto('./')
+  await entry(page).click()
+  await ask(page, COWBIRD.question)
+  const shown = await rulings(page).locator('.ruling-text').allTextContents()
+
+  const openCard = async () => {
+    await rulings(page).first().getByRole('heading').getByRole('link', { name: COWBIRD.name }).click()
+    await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${COWBIRD.id}$`))
+    await expect(page.getByRole('dialog')).toHaveCount(1)
+    await expect(page.getByRole('dialog').locator('.card-content .title')).toHaveText(COWBIRD.name)
+    // The card's dialog holds the page still, as it does when opened from the list.
+    await expect(page.locator('html')).toHaveClass(/cdk-global-scrollblock/)
+  }
+  const expectQuestion = async () => {
+    await expect(page).toHaveURL(address(COWBIRD.question))
+    await expect(page.getByRole('dialog')).toHaveCount(1)
+    await expect(box(page)).toHaveValue(COWBIRD.question)
+    await expect(rulings(page).locator('.ruling-text')).toHaveText(shown)
+    await expect(page.locator('html')).toHaveClass(/cdk-global-scrollblock/)
+  }
+
+  await openCard()
+  await page.goBack()
+  await expectQuestion()
+
+  await openCard()
+  await page.getByRole('dialog').getByRole('button', { name: 'Clear' }).click()
+  await expectQuestion()
+
+  // Closing the question leaves the page for the list.
+  await finder(page).getByRole('button', { name: 'Close' }).click()
+  await expect(page).toHaveURL(/\/wingsearch\/$/)
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(page.locator('html')).not.toHaveClass(/cdk-global-scrollblock/)
+})
+
+test('the keyboard opens it, stays inside it, and Escape gives the focus back to the link', async ({ page }) => {
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  await entry(page).focus()
+  await page.keyboard.press('Enter')
+  await expect(box(page)).toBeFocused()
+
+  await page.keyboard.type('pink power on my own turn')
+  await expect(rulings(page).first()).toBeVisible()
+  // Tab walks the box, its clear button, the results' links and the close button, and comes round
+  // again without ever leaving the dialog.
+  for (let i = 0; i < 40; i++) {
+    await page.keyboard.press('Tab')
+    expect(await page.evaluate(() => !!document.activeElement.closest('[role="dialog"]')), `Tab ${i + 1}`).toBe(true)
+  }
+
+  await page.keyboard.press('Escape')
+  await expect(finder(page)).toHaveCount(0)
+  await expect(page).toHaveURL(/\/wingsearch\/$/)
+  await expect(entry(page)).toBeFocused()
+})
+
+test('the card search is as it was before, during and after a rules question', async ({ page }) => {
+  await page.goto('./')
+  await searchBox(page).fill('Osprey')
+  await expect(birdTile(page, 'Osprey')).toHaveCount(1)
+  const found = await tiles(page).count()
+
+  await entry(page).click()
+  await ask(page, COWBIRD.question)
+  // The question went to the rules page only: the list under it still shows the card search.
+  await expect(tiles(page)).toHaveCount(found)
+  await finder(page).getByRole('button', { name: 'Close' }).click()
+
+  await expect(page).toHaveURL(/\/wingsearch\/$/)
+  await expect(searchBox(page)).toHaveValue('Osprey')
+  await expect(tiles(page)).toHaveCount(found)
+  await expect(birdTile(page, 'Osprey')).toHaveCount(1)
+  // And a card still opens from the list, and closes back onto it.
+  await birdTile(page, 'Osprey').locator('mat-card').click()
+  await expect(page).toHaveURL(/\/wingsearch\/card\/182$/)
+  await page.getByRole('dialog').getByRole('button', { name: 'Clear' }).click()
+  await expect(page).toHaveURL(/\/wingsearch\/$/)
+  await expect(searchBox(page)).toHaveValue('Osprey')
+})
+
+test('in another language the rulings stay as they are and the card links take the translated names', async ({ page, context, baseURL }) => {
+  await context.addCookies([
+    { name: 'consent', value: 'denied', url: baseURL },
+    { name: 'language', value: 'de', url: baseURL },
+  ])
+  await page.goto('./rulings?q=' + encodeURIComponent(COWBIRD.question))
+
+  const first = rulings(page).first()
+  const card = first.getByRole('heading').getByRole('link', { name: 'Rotaugen-Kuhstärling' })
+  await expect(card).toHaveAttribute('href', `/wingsearch/card/${COWBIRD.id}`)
+  await expect(first.locator('.ruling-text')).toContainText('has an egg limit of 0 and cannot hold eggs.')
+})
