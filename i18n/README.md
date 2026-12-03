@@ -102,8 +102,15 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Official ruling| Heading of a ruling in the rulings section that has no heading of its own |
 | Applies to| Introduces the list of cards a ruling applies to |
 | Show less| Collapses that list of cards once it has been expanded |
+| Fan Art Pack| The name of the Wingspan Fan Art Pack, the publisher's pack of 255 alternate-art bird cards. Labels the filter for those birds and the section about a bird's Fan Art card. Use the name the pack is sold under in your language, if it has one |
+| Birds with a Fan Art Pack card| Tooltip of that filter |
+| Beak direction| Introduces the two beak directions below, shown when a bird's Fan Art card faces a different way from its regular card |
+| Fan Art card| The bird's card in the Fan Art Pack |
+| Regular card| The bird's card in the base game or the expansion it comes from |
+| Neither| Stands in for the beak icon when a card's beak points neither left nor right |
+| The beak filter uses the regular card.| Explains that the site's beak filter goes by the regular card's direction, not the Fan Art card's |
 
-The last three are the only strings on this list that are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
+`Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer. The same is true of the Fan Art rows, which label the site's own filter and detail view. The Fan Art cards' flavour text is shown in English in every language, because the card data only has it in English.
 
 Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken.
 
