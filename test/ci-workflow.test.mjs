@@ -76,7 +76,7 @@ function parseJobs(text) {
 const commandLines = (step) => step.body.filter((l) => !/^\s*#/.test(l) && !/^\s*echo\b/.test(l)).join('\n')
 
 const INSTALLS_SYSTEM_PACKAGES =
-  /\bapt(-get)?\s+(-\S+\s+)*(install|update|upgrade)\b|playwright\s+install-deps\b|playwright\s+install\b[^\n]*--with-deps/
+  /\bapt(-get)?\s+(-\S+\s+)*(install|update|upgrade)\b|playwright\s+install-deps\b|--with-deps\b/
 
 test('there is at least one workflow to check', () => {
   assert.ok(files.length > 0, `no workflow files in ${DIR}`)
@@ -92,12 +92,15 @@ for (const file of files) {
   })
 
   for (const job of jobs) {
-    test(`${file}: job "${job.name}" has timeout-minutes`, () => {
-      assert.ok(
-        job.keys.includes('timeout-minutes'),
-        `job "${job.name}" has no timeout-minutes, so a hung step can hold it for six hours`,
-      )
-    })
+    // A job that calls a reusable workflow (`uses:` at job level) cannot take timeout-minutes;
+    // the called workflow's own jobs carry the limits.
+    if (!job.keys.includes('uses'))
+      test(`${file}: job "${job.name}" has timeout-minutes`, () => {
+        assert.ok(
+          job.keys.includes('timeout-minutes'),
+          `job "${job.name}" has no timeout-minutes, so a hung step can hold it for six hours`,
+        )
+      })
 
     for (const step of job.steps.filter((s) => INSTALLS_SYSTEM_PACKAGES.test(commandLines(s)))) {
       test(`${file}: "${job.name}" step "${step.name}" installs system packages only with a reason and a limit`, () => {
@@ -123,10 +126,17 @@ test('the check for system-package installs recognises the forms it is meant to 
     'sudo apt-get install -y libnss3',
     'sudo apt-get -y update',
     'sudo apt install libgbm1',
+    'npx --no-install playwright install \\\n            --with-deps chromium',
   ]) {
     assert.match(cmd, INSTALLS_SYSTEM_PACKAGES, cmd)
   }
   for (const cmd of ['npx --no-install playwright install --only-shell chromium', 'npm run test:e2e']) {
     assert.doesNotMatch(cmd, INSTALLS_SYSTEM_PACKAGES, cmd)
   }
+})
+
+test('the line reader sees a job that calls a reusable workflow, which takes no timeout-minutes', () => {
+  const [job] = parseJobs('jobs:\n  call:\n    uses: ./.github/workflows/other.yml\n')
+  assert.equal(job.name, 'call')
+  assert.ok(job.keys.includes('uses'))
 })
