@@ -61,6 +61,7 @@ the app only ever sees what the notebook wrote from it.
 ```
 fetch_stonemaier.py   FAQ pages       -> stonemaier-comments.json
 propose.py            comment threads -> proposals.json      -> rows in rulings.tsv
+apply_decisions.py    a review's decisions file -> "review" fields in proposals.json
 audit.py              general rulings -> applicability.json   (which cards a rule reaches)
 curate.py             a card's list   -> curation.json        (merge, reorder, rewrite)
 general_map.py        regex candidates for each general ruling; imported by the notebook
@@ -88,6 +89,19 @@ unsure of stays in them marked pending, so hedging can never silently publish or
 ruling. Read [domain-knowledge.md](rulings/domain-knowledge.md) before changing any of
 this — it is fed to the model as prompt context, so an error in it is a prompt bug that
 produces wrong rulings, not merely stale documentation.
+
+To work through `proposals.json` without hand-editing it, record each verdict elsewhere and
+export a decisions file (the format is in the script's docstring), then:
+
+```bash
+python3 scripts/rulings/apply_decisions.py decisions.json --dry-run   # check, write nothing
+python3 scripts/rulings/apply_decisions.py decisions.json             # set accept / reject
+```
+
+It checks the whole file before writing anything, refuses an accept with no ruling text or
+with markup the site cannot render, and ends by printing what the next `refresh.sh` would
+append to `rulings.tsv`. It publishes nothing itself. Its test is
+`PYTHON=<python with requirements.txt> npm run test:data`.
 
 ## [images/](images/) — card art
 
