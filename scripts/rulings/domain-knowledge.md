@@ -632,7 +632,7 @@ the raw corpus rather than trusting that a name matcher matches names.
   game, and it usually declines correctly — but only 5 of 452 candidates come from that page, so
   this is a small risk either way.
 
-  It did not decline once, and the way it failed carries over. Pocket's **main actions** differ
+  Once it did not decline, and the way it failed carries over. Pocket's **main actions** differ
   too, not just its cards. `20260814` was first published as "the restriction that [egg] must be
   laid on different birds belongs to the lay eggs action, not to bird powers". The asker was
   quoting Pocket's lay eggs action; in Wingspan the action has no such restriction (base
