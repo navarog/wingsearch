@@ -100,7 +100,8 @@ python3 scripts/rulings/apply_decisions.py decisions.json             # set acce
 
 It checks the whole file before writing anything, refuses an accept with no ruling text or
 with markup the site cannot render, and ends by printing what the next `refresh.sh` would
-append to `rulings.tsv`. It publishes nothing itself. Its test is
+append to `rulings.tsv`. It publishes nothing itself. Note that `propose.py --recheck`
+rewrites every entry it re-judges as `pending`, so it undoes decisions applied this way. Its test is
 `PYTHON=<python with requirements.txt> npm run test:data`.
 
 ## [images/](images/) — card art

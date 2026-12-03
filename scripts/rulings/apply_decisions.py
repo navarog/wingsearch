@@ -86,9 +86,11 @@ def save(store, path):
     os.replace(tmp, path)
 
 
-def apply(store, decisions, cards, threads, force=False):
+def apply(store, decisions, cards, threads, force=False, applied=frozenset()):
     """Apply decisions to `store` in place. Returns (changes, warnings); raises
-    DecisionError listing every problem if any decision is invalid."""
+    DecisionError listing every problem if any decision is invalid.
+
+    `applied` is propose.applied_comment_ids(): comments the TSV already publishes."""
     props = store['proposals']
     errors, warnings, changes = [], [], []
     seen = set()
@@ -187,6 +189,13 @@ def apply(store, decisions, cards, threads, force=False):
                 errors.append(f'{where}: cited comment is by {new["answered_by"]}; '
                               'give a source_comment from an official answer')
                 continue
+            # emit_tsv skips an entry whose source is already published, so editing one here
+            # (only reachable with --force) changes nothing players see.
+            m = re.search(r'#comment-(\d+)', new['source'])
+            if m and m.group(1) in applied and any(new[f] != p[f] for f in ('text', 'cards')):
+                warnings.append(f'{where}: comment {m.group(1)} is already published, so the next '
+                                'refresh will not re-emit this entry; edit rulings.tsv to change '
+                                'the live ruling')
         changes.append((key, p, new))
 
     # Markup the site cannot render is a hard error, but only for what this file touched:
@@ -221,7 +230,8 @@ def main(argv=None):
     threads = {str(t['root']): t for t in rc.load_threads()}
 
     try:
-        changes, warnings = apply(store, decisions, cards, threads, force=args.force)
+        changes, warnings = apply(store, decisions, cards, threads, force=args.force,
+                                  applied=propose.applied_comment_ids())
     except DecisionError as e:
         print('nothing written; fix these first:', file=sys.stderr)
         for line in str(e).splitlines():

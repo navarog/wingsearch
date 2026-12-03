@@ -39,8 +39,10 @@ function fixture () {
   const dismissed = Object.keys(store.proposals).find(k => !store.proposals[k].is_ruling && officialIn(k))
   assert.ok(dismissed, 'proposals.json has a dismissed thread with an uncited official answer')
   Object.assign(store.proposals[withText], { review: 'pending' })
+  // A date and author no official comment has, so the test can see source_comment replace them.
   Object.assign(store.proposals[dismissed], {
-    review: 'pending', is_ruling: false, text: '', scope: 'none', reject_reason: 'Not a rules question.'
+    review: 'pending', is_ruling: false, text: '', scope: 'none', reject_reason: 'Not a rules question.',
+    ruling_id: '19990101', answered_on: '1999-01-01', answered_by: 'A Player'
   })
   Object.assign(store.proposals[decided], { review: 'accept' })
   const proposals = join(dir, 'proposals.json')
@@ -166,6 +168,8 @@ test('accepting a dismissed thread with text, cards and a source makes it a ruli
     assert.equal(p.answered_by, official.author)
     assert.ok(p.source.endsWith(`#comment-${official.id}`), p.source)
     assert.equal(p.ruling_id, official.date.slice(0, 10).replaceAll('-', ''))
+    assert.equal(p.answered_on, official.date.slice(0, 10))
+    assert.equal(p.source_resolved, true)
     // emit_tsv prints one row per card: id, blank general, card, text, source.
     assert.ok(r.stdout.includes(`\t\t${card}\t${p.text}\t${p.source}`), r.stdout)
   } finally { rmSync(f.dir, { recursive: true }) }
@@ -210,5 +214,29 @@ test('--force changes a decided entry, and --dry-run writes nothing', { skip }, 
     const r = run(f.dir, f.proposals, d, '--force')
     assert.equal(r.status, 0, r.stderr)
     assert.equal(f.read()[f.decided].review, 'reject')
+  } finally { rmSync(f.dir, { recursive: true }) }
+})
+
+test('an accept whose cited comment is not official needs a source_comment', { skip }, () => {
+  const f = fixture()
+  try {
+    const before = readFileSync(f.proposals)
+    const r = run(f.dir, f.proposals, [{ thread: f.dismissed, review: 'accept', text: 'Fine.' }])
+    assert.equal(r.status, 1)
+    assert.match(r.stderr, /cited comment is by A Player; give a source_comment/)
+    assert.ok(readFileSync(f.proposals).equals(before))
+  } finally { rmSync(f.dir, { recursive: true }) }
+})
+
+test('editing an already published entry with --force warns that nothing will be re-published', { skip }, () => {
+  const f = fixture()
+  try {
+    const plain = run(f.dir, f.proposals, [{ thread: f.decided, review: 'accept' }], '--force')
+    assert.equal(plain.status, 0, plain.stderr)
+    assert.doesNotMatch(plain.stderr, /already published/)
+    const r = run(f.dir, f.proposals, [{ thread: f.decided, review: 'accept', text: 'Reworded.' }], '--force')
+    assert.equal(r.status, 0, r.stderr)
+    assert.match(r.stderr, /already published, so the next refresh will not re-emit this entry/)
+    assert.equal(f.read()[f.decided].text, 'Reworded.')
   } finally { rmSync(f.dir, { recursive: true }) }
 })
