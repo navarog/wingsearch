@@ -52,3 +52,8 @@ new_assets/
 
 # Python files
 __pycache__/
+
+# Browser smoke tests (Playwright) and the visual comparison
+/test-results
+/playwright-report
+/visual-diff
