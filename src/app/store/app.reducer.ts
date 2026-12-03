@@ -14,7 +14,8 @@ import {
     LeftBeakDirections,
     RightBeakDirections,
     SearchQuery,
-    RulingCard
+    RulingCard,
+    Understood
 } from './app.interfaces'
 import { birdCards as BirdCards } from './card-data'
 import BonusCards from '../../assets/data/bonus.json'
@@ -22,6 +23,7 @@ import HummingbirdCards from '../../assets/data/hummingbirds.json'
 import Parameters from '../../assets/data/parameters.json'
 import { birdCardsSearch, bonusCardsSearch } from './cards-search'
 import { nameSuggester, Suggestion } from './name-suggest'
+import { narrowQuery, sentenceReader, stem, SYNONYMS } from './sentence-search'
 import { restrictRuling, rulingCorpus } from './rulings'
 import { bonusSearchMap, dynamicPercentage } from './bonus-search-map'
 import { hasFanArtCard } from './fan-art'
@@ -52,6 +54,20 @@ const nameSearch = (cards: BirdCard[]) => nameSuggester(cards.map(card => ({
     id: card.id,
     names: [card['Common name'], englishBirdCardsMap[card.id]['Common name']],
 })))
+
+/**
+ * The sentence reader for one language's cards (see sentence-search.ts). The names are what keeps a run
+ * of words that belongs to a card -- `Forest Owlet`, `Fishery Manager` -- out of the vocabulary's reach:
+ * the names in the language in use and the English ones, as for `nameSearch`, and the bonus cards too.
+ */
+const sentenceSearch = (birdCards: BirdCard[], bonusCards: BonusCard[], translated: AppState['translatedContent'] = {}) =>
+    sentenceReader(
+        () => [
+            ...birdCards.flatMap(card => [card['Common name'], englishBirdCardsMap[card.id]['Common name']]),
+            ...bonusCards.flatMap(card => [card['Bonus card'], englishBonusCardsMap[card.id]['Bonus card']]),
+        ],
+        Object.entries(translated || {}).reduce((acc, [key, value]) => ({ ...acc, [key]: value?.Translated }), {})
+    )
 
 const calculateDisplayedStats = (cards: (BirdCard | BonusCard | RulingCard)[]): DisplayedStats => {
 
@@ -147,8 +163,11 @@ export const initialState: AppState = {
         bonusCards: bonusCardsSearch(BonusCards),
         // @ts-ignore
         names: nameSearch(BirdCardsWithHummingbirds),
+        // @ts-ignore
+        sentences: sentenceSearch(BirdCardsWithHummingbirds, BonusCards),
     },
     suggestionsFor: null,
+    understood: null,
     // @ts-ignore
     displayedCards: BirdCardsWithHummingbirds.concat(BonusCards).slice(0, SLICE_WINDOW),
     // @ts-ignore
@@ -220,20 +239,7 @@ const matchingRulings = (
  * filter listing whichever birds qualified in the language you came *from* (issue #38).
  */
 const applySearch = (state: AppState, query: SearchQuery): AppState => {
-    const textMatches = Array.from(new Set([
-        'Common name',
-        'Scientific name',
-        'Power text',
-    ].reduce((acc, val) => {
-        return [
-            ...acc,
-            ...state.search.birdCards.search({
-                query: query.main, field: val
-            })
-        ]
-    }, [])))
-
-    const narrowed = narrowResults(state, query, textMatches, false)
+    const narrowed = narrowResults(state, query, birdTextMatches(state, query.main), false)
     let displayedCards = narrowed.cards
 
     // A query that matched no card text at all is most often a misspelled name (`ospray`), so offer the
@@ -245,19 +251,18 @@ const applySearch = (state: AppState, query: SearchQuery): AppState => {
     // English name typed into a translated site is (`osprey` in German). Then only those cards are shown,
     // and without the note, because the card does match what was typed.
     let suggestionsFor: string = null
+    let understood: Understood = null
     if (!displayedCards.length && !narrowed.textHits && query.main) {
-        const byId = new Map<number, BirdCard>(state.birdCards.map(card => [card.id, card]))
-        // A wider pool than is shown, filtered first and cut to the limit after, so that the closest
-        // names being filtered out does not hide the next ones that would pass.
-        const suggestions: Suggestion[] = state.search.names.suggest(query.main, SUGGESTION_POOL)
-        const exact = suggestions.filter(suggestion => suggestion.score === 0)
-        const candidates = (exact.length ? exact : suggestions).map(suggestion => byId.get(suggestion.id))
-        // With rulings off this pass returns cards only.
-        const allowed = narrowResults(state, { ...query, stats: { ...query.stats, rulings: false } }, candidates, true).cards
-            .slice(0, SUGGESTION_LIMIT) as (BirdCard | BonusCard)[]
-        displayedCards = narrowResults(state, query, allowed, true).cards
-        if (displayedCards.length && !exact.length)
-            suggestionsFor = query.main
+        ({ cards: displayedCards, suggestionsFor } = closestNames(state, query, query.main))
+
+        // Still nothing: no card text matches and no name is close. Only now is the query read as a
+        // sentence, so that reading one can never change what a search already shows. See
+        // sentence-search.ts.
+        if (!displayedCards.length) {
+            const sentence = searchSentence(state, query)
+            if (sentence)
+                ({ cards: displayedCards, suggestionsFor, understood } = sentence)
+        }
     }
 
     const displayedStats = calculateDisplayedStats(displayedCards)
@@ -267,8 +272,124 @@ const applySearch = (state: AppState, query: SearchQuery): AppState => {
 
     return {
         ...state, query, displayedCards, displayedCardsHidden, displayedStats, scrollDisabled: false, expansion: query.expansion,
-        suggestionsFor,
+        suggestionsFor, understood,
     }
+}
+
+/** What the text search finds for `text` among the birds: name, scientific name and power text, in that order. */
+const birdTextMatches = (state: AppState, text: string): BirdCard[] => Array.from(new Set([
+    'Common name',
+    'Scientific name',
+    'Power text',
+].reduce((acc, val) => {
+    return [
+        ...acc,
+        ...state.search.birdCards.search({
+            query: text, field: val
+        })
+    ]
+}, [])))
+
+/**
+ * The cards whose names are closest to `text`, through the filters of `query`, and the text to say they
+ * were guessed for -- null when the name is exact, or when there is nothing to show. `keep` is passed on
+ * to `narrowResults`.
+ */
+const closestNames = (
+    state: AppState, query: SearchQuery, text: string, keep?: (card: BirdCard) => boolean
+): { cards: (BirdCard | BonusCard | RulingCard)[], suggestionsFor: string } => {
+    const byId = new Map<number, BirdCard>(state.birdCards.map(card => [card.id, card]))
+    // A wider pool than is shown, filtered first and cut to the limit after, so that the closest
+    // names being filtered out does not hide the next ones that would pass.
+    const suggestions: Suggestion[] = state.search.names.suggest(text, SUGGESTION_POOL)
+    const exact = suggestions.filter(suggestion => suggestion.score === 0)
+    const candidates = (exact.length ? exact : suggestions).map(suggestion => byId.get(suggestion.id))
+    // With rulings off this pass returns cards only.
+    const allowed = narrowResults(state, { ...query, stats: { ...query.stats, rulings: false } }, candidates, true, keep).cards
+        .slice(0, SUGGESTION_LIMIT) as (BirdCard | BonusCard)[]
+    const cards = narrowResults(state, query, allowed, true, keep).cards
+    return { cards, suggestionsFor: cards.length && !exact.length ? text : null }
+}
+
+/**
+ * Reads a query that found nothing as a sentence: the phrases it knows narrow the search the way the
+ * filter panel would, on top of the panel's own state, and the words left over go to the text search.
+ * Returns null when there is nothing to read it as, which leaves the empty result as it was.
+ *
+ * The leftover words are tried as typed, then as stems (`owls` -> `owl`), then with the cards' own word
+ * for a player's (`store` -> `cache`), and the first that finds a card wins -- so a rewrite is never
+ * used where the plain words already work. If none does, they may be a misspelled name (`wetland
+ * ospray`), or several kinds of bird (`herons egrets`). Beyond that only a sentence with a filter or a
+ * card's name in it is given any slack: words that no card has are set aside and named as unused, rather
+ * than emptying a page the rest could fill.
+ */
+const searchSentence = (
+    state: AppState, query: SearchQuery
+): { cards: (BirdCard | BonusCard | RulingCard)[], suggestionsFor: string, understood: Understood } => {
+    const { phrases, rest, named } = state.search.sentences.read(query.main, query.asText)
+    if (!phrases.length && !rest.length)
+        return null
+
+    const { query: narrowed, withoutBonus, power, impossible } = narrowQuery(query, phrases, '')
+    const keep = withoutBonus.length || power !== null
+        ? (card: BirdCard) => !withoutBonus.some(id => bonusSearchMap[id].callbackfn(card)) && (power === null || !!card.Color === power)
+        : undefined
+    const chips = phrases.map(({ words, label }) => ({ words, label }))
+    const found = (
+        cards: (BirdCard | BonusCard | RulingCard)[], text: string, unused: string[], suggestionsFor: string = null, either = false
+    ) => ({ cards, suggestionsFor, understood: { chips, text, either, unused: unused.join(' ') } })
+    const search = (text: string) =>
+        narrowResults(state, { ...narrowed, main: text }, text ? birdTextMatches(state, text) : [], false, keep).cards
+
+    if (impossible)
+        return found([], '', [])
+    if (!rest.length)
+        return found(search(''), '', [])
+
+    const forms = rest.map(({ word, kept }) => {
+        const stemmed = stem(word) || word
+        return kept ? [word] : [word, stemmed, SYNONYMS[word] || SYNONYMS[stemmed] || stemmed]
+    })
+    const tried = new Set<string>()
+    for (const form of [0, 1, 2]) {
+        const text = forms.map(of => of[Math.min(form, of.length - 1)]).join(' ')
+        if (tried.has(text)) continue
+        tried.add(text)
+        const cards = search(text)
+        if (cards.length)
+            return found(cards, text, [])
+    }
+
+    const typed = rest.map(({ word }) => word)
+    const names = closestNames(state, { ...narrowed, main: typed.join(' ') }, typed.join(' '), keep)
+    if (names.cards.length)
+        return found(names.cards, '', [], names.suggestionsFor)
+
+    // Several kinds of bird at once (`herons egrets`): no card has both words, but each is a word of
+    // some card's name, so show the cards of each kind.
+    const kinds = forms.map(of => of.slice(0, 2).find(form => state.search.sentences.isNameWord(form)))
+    if (kinds.length > 1 && kinds.every(Boolean)) {
+        const matches = Array.from(new Set(kinds.flatMap(kind => birdTextMatches(state, kind))))
+        const cards = narrowResults(state, { ...narrowed, main: kinds.join(' ') }, matches, true, keep).cards
+        if (cards.length)
+            return found(cards, kinds.join(' '), [], null, true)
+    }
+    if (!phrases.length && !named)
+        return null
+
+    // The form of each word that some card has; a word with none is not one the cards can be asked for.
+    const usable = forms.map(of => of.find(form => birdTextMatches(state, form).length))
+    const unused = typed.filter((_word, index) => !usable[index])
+    const text = usable.filter(Boolean).join(' ')
+    const cards = unused.length ? search(text) : []
+    if (named && !cards.length) {
+        // A card's name among words that card does not have (`white stork eggs`): show the card.
+        const name = rest.filter(({ kept }) => kept).map(({ word }) => word).join(' ')
+        const card = search(name)
+        if (card.length)
+            return found(card, name, rest.filter(({ kept }) => !kept).map(({ word }) => word))
+    }
+    return cards.length || phrases.length ? found(cards, text, unused) : null
 }
 
 /**
@@ -279,7 +400,8 @@ const applySearch = (state: AppState, query: SearchQuery): AppState => {
  * bonus card text search, which has already found nothing for this query.
  */
 const narrowResults = (
-    state: AppState, query: SearchQuery, textMatches: (BirdCard | BonusCard)[], guessing: boolean
+    state: AppState, query: SearchQuery, textMatches: (BirdCard | BonusCard)[], guessing: boolean,
+    keep?: (card: BirdCard) => boolean
 ): { cards: (BirdCard | BonusCard | RulingCard)[], textHits: number } => {
     // `any`, as it was when this was the body of applySearch: the filters below read fields that only
     // some of the card types have.
@@ -314,6 +436,10 @@ const narrowResults = (
         textHits += bonusCards.length
         displayedCards = displayedCards.concat(bonusCards.map(dynamicPercentage(state.birdCards, query.expansion)))
     }
+
+    // What a sentence asks for and the search form has no control for: see `searchSentence`.
+    if (keep)
+        displayedCards = displayedCards.filter(card => isBonusCard(card) || keep(card))
 
     const allowedExpansions = Object.entries(query.expansion).reduce(
         (acc, val) => val[1] ? [...acc, val[0]] : acc, []
@@ -518,7 +644,12 @@ const reducer = createReducer(
             ...state,
             birdCards,
             bonusCards,
-            search: { birdCards: birdCardsSearch(birdCards), bonusCards: bonusCardsSearch(bonusCards), names: nameSearch(birdCards) },
+            search: {
+                birdCards: birdCardsSearch(birdCards),
+                bonusCards: bonusCardsSearch(bonusCards),
+                names: nameSearch(birdCards),
+                sentences: sentenceSearch(birdCards, bonusCards, action.payload.other),
+            },
             activeBonusCards: bonusCards.filter(b => state.activeBonusCards.find(ab => b.id === ab.id)),
             translatedContent: action.payload.other,
             parameters: action.payload.parameters,
@@ -545,6 +676,8 @@ const reducer = createReducer(
                 bonusCards: bonusCardsSearch(BonusCards),
                 // @ts-ignore
                 names: nameSearch(BirdCardsWithHummingbirds),
+                // @ts-ignore
+                sentences: sentenceSearch(BirdCardsWithHummingbirds, BonusCards),
             },
             // @ts-ignore
             activeBonusCards: BonusCards.filter(eb => state.activeBonusCards.find(b => b.id === eb.id)),
