@@ -21,6 +21,10 @@ or 4xx/5xx request for the site's own files, or a request to an analytics host t
 block. The analytics hosts are aborted in every context; the accept test asserts the tag really
 tried to load, so the block is what stopped it.
 
+[species-links.spec.ts](species-links.spec.ts) opens `/card/11` (American Robin) and checks the
+links under the card art: eBird, All About Birds and Wikipedia, each with its exact address and
+`target="_blank"` with `rel="noopener"`, and no request from the page to any of those three sites.
+
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.
 

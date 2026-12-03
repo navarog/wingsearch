@@ -1,0 +1,13 @@
+@if (links$ | async; as links) {
+  @if (links.length) {
+    <nav class="species-links" [attr.aria-label]="'Learn more about this bird' | translate">
+      <span class="title">{{'Learn more about this bird' | translate}}</span>
+      <span class="links">
+        @for (link of links; track link.href) {
+          <a [href]="link.href" [attr.hreflang]="link.hreflang" target="_blank" rel="noopener noreferrer"
+            >{{link.label | translate}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>
+        }
+      </span>
+    </nav>
+  }
+}

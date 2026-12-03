@@ -163,7 +163,9 @@ export const initialState: AppState = {
     query: UNFILTERED_QUERY,
     expansion: UNFILTERED_QUERY.expansion,
     promoPack: UNFILTERED_QUERY.promoPack,
-    assetPack: cookies.getCookie('assetPack') || 'silhouette'
+    assetPack: cookies.getCookie('assetPack') || 'silhouette',
+    // English until the effect's `setLanguage` arrives, which is also what the translated card text does.
+    language: 'en',
 }
 
 /**
@@ -522,6 +524,7 @@ const reducer = createReducer(
             activeBonusCards: bonusCards.filter(b => state.activeBonusCards.find(ab => b.id === ab.id)),
             translatedContent: action.payload.other,
             parameters: action.payload.parameters,
+            language: action.language,
         }, { ...state.query, expansion: action.expansion })
     }),
 
@@ -550,6 +553,7 @@ const reducer = createReducer(
             activeBonusCards: BonusCards.filter(eb => state.activeBonusCards.find(b => b.id === eb.id)),
             translatedContent: {},
             parameters: Parameters,
+            language: 'en',
         }, { ...state.query, expansion: action.expansion })
     }),
 
