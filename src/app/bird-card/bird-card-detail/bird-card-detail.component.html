@@ -4,6 +4,7 @@
       <div class="card-content">
         <app-bird-card [card]="data.card" [showBeakDirection]="true"></app-bird-card>
       </div>
+      <app-species-links [scientificName]="data.card['Scientific name']"></app-species-links>
       @if (data.card.Note) {
         <div class="note">
           <h2>Appendix entry</h2>

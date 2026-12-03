@@ -690,6 +690,14 @@ describe('appReducer', () => {
       expect(state.parameters).toEqual(payload.parameters as any)
     })
 
+    it('records the language it switched to, and English again on resetLanguage', () => {
+      expect(initialState.language).toBe('en')
+      expect(setLanguage().language).toBe('de')
+      expect(appReducer(setLanguage(), appActions.resetLanguage({
+        expansion: allExpansions(),
+      } as any)).language).toBe('en')
+    })
+
     it('re-sorts bird cards by the translated name', () => {
       const sorted = setLanguage().birdCards.map(card => card['Common name'])
       const resorted = [...sorted].sort((a, b) => a.localeCompare(b, 'de'))
