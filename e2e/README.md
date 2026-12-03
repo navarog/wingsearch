@@ -30,6 +30,12 @@ what the browser actually painted the text with (its own account of the fonts it
 DevTools shows as "Rendered Fonts"). In Polish and in Ukrainian the subset files for those
 letters must come from the site too, with no Open Sans or Pangolin text left to a system font.
 
+[offline-fonts.spec.ts](offline-fonts.spec.ts) is the one spec that lets the service worker
+register. After a single visit, every font file the page loaded must be in the worker's cache,
+so that a visitor who comes back without a connection still has them
+(`src/app/offline-fonts.ts`). It looks at the cache and does not load a page offline: offline,
+the card art the worker has not kept fails to load, which the guard rightly reports.
+
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid, follows a link in one
 of its rulings to another card and walks the history: bird to bird, bird to bonus card, from a card
 opened straight from its address, and after closing the dialog. At every step the one open dialog
