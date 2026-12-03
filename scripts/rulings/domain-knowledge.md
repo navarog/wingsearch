@@ -629,8 +629,17 @@ the raw corpus rather than trusting that a name matcher matches names.
 - **Wingspan Pocket.** Pocket reworks card texts and wingsearch carries no Pocket cards, so
   a Pocket thread's card names resolve to full-game cards with different powers. The prompt
   tells the model to propose from a Pocket thread only where the rule holds in the full
-  game, and it does decline correctly — but only 5 of 452 candidates come from that page, so
+  game, and it usually declines correctly — but only 5 of 452 candidates come from that page, so
   this is a small risk either way.
+
+  It did not decline once, and the way it failed carries over. Pocket's **main actions** differ
+  too, not just its cards. `20260814` was first published as "the restriction that [egg] must be
+  laid on different birds belongs to the lay eggs action, not to bird powers". The asker was
+  quoting Pocket's lay eggs action; in Wingspan the action has no such restriction (base
+  rulebook p. 8: "You can lay eggs on any combination of birds (including all on 1 bird)"). The
+  row now keeps only the half that is true in both games. So when a Pocket thread compares a
+  power with a main action, check the full-game action in the rulebook before transferring the
+  answer.
 
 ### Inverted transcription: the one failure mode that survives every gate
 

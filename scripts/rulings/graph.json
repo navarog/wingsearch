@@ -12301,7 +12301,7 @@
    "ruling_id": "20260814",
    "card": null,
    "topic": "Laying eggs with bird powers",
-   "text": "The restriction that [egg] must be laid on different birds belongs to the lay eggs action, not to bird powers. When a power lets you lay more than one [egg], you may lay them all on the same bird, up to that bird's [egg] limit.",
+   "text": "When a power lets you lay more than one [egg], you may lay them all on the same bird, up to that bird's [egg] limit.",
    "source": "https://stonemaiergames.com/games/wingspan/wingspan-pocket/comment-page-6/#comment-168218",
    "source_kind": "stonemaier",
    "author": "Joe Aubrey",
@@ -15525,7 +15525,7 @@
    ],
    "general_rulings": 3,
    "general_texts": [
-    "The restriction that [egg] must be laid on different birds belongs to the lay eggs action, not to bird powers. When a power lets you lay more than one [egg], you may lay them all on the same bird, up to that bird's [egg] limit.",
+    "When a power lets you lay more than one [egg], you may lay them all on the same bird, up to that bird's [egg] limit.",
     "[egg] laid by a bird power must always be placed on a nest with available space; you may not hold [egg] to the side of your player mat.",
     "Whenever you are entitled to gain resources, you may choose to take some but not all of the quantity specified."
    ],
@@ -17974,7 +17974,7 @@
    ],
    "general_rulings": 8,
    "general_texts": [
-    "The restriction that [egg] must be laid on different birds belongs to the lay eggs action, not to bird powers. When a power lets you lay more than one [egg], you may lay them all on the same bird, up to that bird's [egg] limit.",
+    "When a power lets you lay more than one [egg], you may lay them all on the same bird, up to that bird's [egg] limit.",
     "<i>\"Giving\"</i> a resource to another player does not count as <i>\"spending\"</i>.",
     "When a bird power has each player make a selection, all players make their selections in turn order; the active player then carries on activating the remaining brown powers in that habitat until their turn ends.",
     "Any player may decline a benefit, whether it comes from their own power or from another player's power. Having food stolen is not a benefit, so a player being stolen from has no choice.",
@@ -18825,7 +18825,7 @@
    ],
    "general_rulings": 6,
    "general_texts": [
-    "The restriction that [egg] must be laid on different birds belongs to the lay eggs action, not to bird powers. When a power lets you lay more than one [egg], you may lay them all on the same bird, up to that bird's [egg] limit.",
+    "When a power lets you lay more than one [egg], you may lay them all on the same bird, up to that bird's [egg] limit.",
     "When a bird power has each player make a selection, all players make their selections in turn order; the active player then carries on activating the remaining brown powers in that habitat until their turn ends.",
     "Any player may decline a benefit, whether it comes from their own power or from another player's power. Having food stolen is not a benefit, so a player being stolen from has no choice.",
     "A <i>\"When Played\"</i> power resolves only after the bird has been played, so the bird's cost must be paid first—you cannot use <strong applink=\"/card/53\">Brown Pelican</strong>'s power to gain the [fish] needed to pay for it.",
