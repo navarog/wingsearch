@@ -99,7 +99,10 @@ The `search` action carries the *entire* query object (`SearchQuery` in `app.int
 3. If bonus cards are selected as filters, drops all bonus cards from the result and keeps only birds satisfying every selected bonus predicate; otherwise appends matching bonus cards.
 4. Applies the remaining attribute filters in sequence — habitat first, then the card-type toggles, which are deliberately two passes because the rulings view needs the set between them (see below).
 5. Prepends matching rulings when `query.stats.rulings` is on.
-6. Recomputes `displayedStats` and re-paginates.
+6. If the result is empty and the text query matched nothing at all (no bird, bonus card or ruling text), shows the closest card *names* instead and sets `state.suggestionsFor` to the query, which `DisplayComponent` turns into a "No card matches … Showing the closest names instead." note. Steps 3–5 are `narrowResults`, run a second time over those guesses so a guess is never a card the filters exclude.
+7. Recomputes `displayedStats` and re-paginates.
+
+Step 6 is in [src/app/store/name-suggest.ts](src/app/store/name-suggest.ts): edit distance over every run of words in each card's name in the current language and its English name, not FlexSearch (0.6 has no edit distance; its phonetic encoders reached 25–53% on the typo set). Because it only runs when the result would otherwise be empty, it cannot change what a working query returns, and `typo-search.spec.ts` holds it to that: 101 control queries must return exactly what they returned before suggestions existed (`typo-search.controls.json`, a frozen snapshot — never regenerate it to make the spec pass), and the hit rate on 1152 generated misspellings (`typo-search.fixture.json`, from `scripts/search/typo-fixture.mjs`) must not fall. An exact name match (an English name on a translated site, any Japanese name, which the text search does not find at all) is shown without the note.
 
 Pagination is manual: `SLICE_WINDOW = 18`. Results are split into `displayedCards` (rendered) and `displayedCardsHidden` (rest); `ngx-infinite-scroll` in [src/app/display/display.component.ts](src/app/display/display.component.ts) dispatches `scroll` to move the next 18 across, and `scrollDisabled` flips true when the hidden list empties.
 
