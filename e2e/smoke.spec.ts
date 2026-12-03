@@ -7,7 +7,7 @@ import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters } from
 // Osprey is a core-set brown-power bird, so every expansion setting shows it.
 const OSPREY_ID = 182
 
-test('the page renders cards, not a blank shell', async ({ page, guard }) => {
+test('the page renders cards, not a blank shell', async ({ page }) => {
   await page.goto('./')
   await expect(page.locator('app-root app-search')).toBeVisible()
   await expect(searchBox(page)).toBeVisible()
@@ -15,8 +15,53 @@ test('the page renders cards, not a blank shell', async ({ page, guard }) => {
   await expect(tiles(page)).toHaveCount(18)
   await expect(tiles(page).first().locator('app-bird-card .title')).not.toBeEmpty()
   expect(await birdCount(page)).toBeGreaterThan(500)
-  // The analytics tag did try to load, so the block is what stopped it rather than luck.
-  expect(guard.blockedAnalytics.length).toBeGreaterThan(0)
+})
+
+// The tag the site loads once a visitor accepts. Nothing else from an analytics host is wanted.
+const GA4_TAG = 'https://www.googletagmanager.com/gtag/js?id=G-G2MRDF5R18'
+
+test('a first visit asks before analytics, and sends nothing while it waits', async ({ page, guard }) => {
+  await page.goto('./')
+  const banner = page.getByRole('region', { name: 'May we count your visit?' })
+  await expect(banner).toBeVisible()
+  await expect(banner.getByRole('button', { name: 'Accept' })).toBeVisible()
+  await expect(banner.getByRole('button', { name: 'Decline' })).toBeVisible()
+  await expect(tiles(page)).toHaveCount(18)
+  await page.waitForLoadState('networkidle')
+  // Not even an attempt: the block in fixtures.ts would have recorded one.
+  expect(guard.blockedAnalytics).toEqual([])
+})
+
+test('accepting loads the GA4 tag once, and the next visit loads it without asking', async ({ page, guard }) => {
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  expect(guard.blockedAnalytics).toEqual([])
+
+  const banner = page.getByRole('region', { name: 'May we count your visit?' })
+  await banner.getByRole('button', { name: 'Accept' }).click()
+  await expect(banner).toHaveCount(0)
+  // The tag did try to load, so the block is what stopped it rather than luck.
+  await expect.poll(() => guard.blockedAnalytics).toEqual([GA4_TAG])
+
+  await page.reload()
+  await expect(tiles(page)).toHaveCount(18)
+  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toHaveCount(0)
+  await expect.poll(() => guard.blockedAnalytics).toEqual([GA4_TAG, GA4_TAG])
+})
+
+test('declining sends nothing, now or on the next visit', async ({ page, guard }) => {
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+
+  const banner = page.getByRole('region', { name: 'May we count your visit?' })
+  await banner.getByRole('button', { name: 'Decline' }).click()
+  await expect(banner).toHaveCount(0)
+
+  await page.reload()
+  await expect(tiles(page)).toHaveCount(18)
+  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toHaveCount(0)
+  await page.waitForLoadState('networkidle')
+  expect(guard.blockedAnalytics).toEqual([])
 })
 
 test('a search finds the card, and clearing it restores the list', async ({ page }) => {
