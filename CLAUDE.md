@@ -17,6 +17,8 @@ npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch (what CI deploys)
+npm run test:e2e       # browser smoke tests against that build (build it first)
+npm run visual:diff -- <base-site> <head-site> [out]   # screenshot comparison of two builds
 ```
 
 Docker alternative (avoids installing Node 22 locally): `docker compose up` serves the dev server on `$WEB_PORT` (default 8080) with `src/` mounted read-only.
@@ -33,21 +35,19 @@ These specs deliberately **pin current behaviour, including where it is wrong**.
 
 Angular schematics are configured with `skipTests: true`, so generated components come without specs.
 
-Specs are the only automated check on the app shell, and they do not render it. A green suite plus a green AOT build **does not** mean the page works — the upgrade below produced exactly that state while serving a blank page. Before shipping anything that touches bootstrap, module providers, or a compiler flag, serve the real artifact and look at it:
+The Karma specs do not render the app shell. A green suite plus a green AOT build **does not** mean the page works — the upgrade below produced exactly that state while serving a blank page. The browser smoke tests in [e2e/](e2e/README.md) close that gap: Playwright loads the `build-pages` output under `/wingsearch/`, served the way GitHub Pages serves it (`e2e/pages-server.mjs`, `404.html` fallback with status 404 included), at 1280×800 and 390×844, and checks cards render, search, a filter, the card dialog, a `/card/<id>` deep link and a language switch. Every test also fails on an uncaught error, a console error, a failed request for the site's own files, or an analytics request that was not blocked. In CI they run after the build, so the deploy cannot run when they fail. Locally:
+
+```bash
+npm run build-pages && npm run test:e2e   # 12 tests, ~3 s locally once built (~9 s with CI=1, 2 workers)
+```
+
+Reintroducing the upgrade's class-field bug in `AppEffects`, or renaming the root component's selector (which the Karma suite does not notice), turns all 12 red with the error in the output. Still serve the real artifact and look at it before shipping anything that touches bootstrap, module providers, or a compiler flag — the tests check behaviour, not looks:
 
 ```bash
 npm run preview   # then http://localhost:8080/wingsearch/
 ```
 
-A headless equivalent, useful when there is no browser to hand — an empty `<app-root>` is the failure signature:
-
-```bash
-npm run build-pages && cp -R dist/wingsearch /tmp/pagesroot/wingsearch
-npx http-server /tmp/pagesroot -p 8126 -c-1 &
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --disable-gpu \
-  --virtual-time-budget=20000 --enable-logging=stderr --v=0 \
-  --dump-dom http://localhost:8126/wingsearch/ 2>&1 | grep -a CONSOLE
-```
+**Visual comparison.** On a pull request CI also builds the base commit and the head and runs `e2e/visual-diff.mjs`, which screenshots twelve fixed views in both, in the same browser, and prints the changed-pixel share per view in the job summary, with side-by-side images in the `visual-diff` artifact. It reports and never fails the build. No baseline images are committed, because shots from two machines differ in font rendering before anything has changed. To run it locally, build the base in a second worktree — the commands are in [e2e/README.md](e2e/README.md).
 
 ## The Angular 22 upgrade
 
@@ -78,7 +78,7 @@ Since none of this is covered by a spec — the suite does not render the shell 
 
 ## Deployment
 
-`.github/workflows/ci.yml` owns the build. Every PR and every push to master installs from the lockfile, lints, runs the specs, and builds. On master the `deploy` job is gated on the protected `github-pages` environment, so **a push builds and then waits for manual approval** — nothing reaches users without a click. Every run also uploads the built site as a downloadable artifact for local inspection.
+`.github/workflows/ci.yml` owns the build. Every PR and every push to master installs from the lockfile, lints, runs the specs, builds, and runs the browser smoke tests against that build; pull requests also get the visual comparison against their base. On master the `deploy` job is gated on the protected `github-pages` environment, so **a push builds and then waits for manual approval** — nothing reaches users without a click. Every run also uploads the built site as a downloadable artifact for local inspection.
 
 Lint is blocking as of 2026-08-30, when the 172-violation backlog was cleared. 159 of those were `ng lint --fix`; the 13 judgement calls are described in the commit that cleared them.
 

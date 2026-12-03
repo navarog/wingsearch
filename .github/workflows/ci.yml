@@ -60,11 +60,115 @@ jobs:
           path: dist/wingsearch
           retention-days: 7
 
+      # The specs above never render the page; these load the build that was just made, the
+      # way Pages serves it, in Chromium. A blank page or a console error fails the job, and
+      # with it the deploy that `needs` it. See e2e/README.md.
+      - name: Read the Playwright version
+        id: playwright
+        run: echo "version=$(node -p "require('@playwright/test/package.json').version")" >> "$GITHUB_OUTPUT"
+
+      - name: Cache Playwright's Chromium
+        id: playwright-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ steps.playwright.outputs.version }}
+
+      # On a cache hit the browser is restored and its system libraries are already on the
+      # runner image (it ships Google Chrome), so there is nothing to install.
+      - name: Install Playwright's Chromium
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: npx playwright install --with-deps --only-shell chromium
+
+      - name: Browser smoke tests
+        run: npm run test:e2e
+
+      - name: Upload smoke test report
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            playwright-report
+            test-results
+          retention-days: 7
+
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist/wingsearch
+
+  # Pull requests only: builds the base commit and the PR head, screenshots the same views in
+  # both, and puts a table of changed pixels in the job summary with the images as an artifact.
+  # It reports and never blocks -- an intended visual change is not a failure.
+  visual-diff:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    # It builds and runs the PR's own code, and only needs to read the repository.
+    permissions:
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out the base commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: .visual-base
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            .visual-base/package-lock.json
+
+      - name: Build the PR head
+        run: npm ci && npm run build-pages
+
+      - name: Build the base commit
+        working-directory: .visual-base
+        run: npm ci && npm run build-pages
+
+      - name: Read the Playwright version
+        id: playwright
+        run: echo "version=$(node -p "require('@playwright/test/package.json').version")" >> "$GITHUB_OUTPUT"
+
+      - name: Cache Playwright's Chromium
+        id: playwright-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ steps.playwright.outputs.version }}
+
+      - name: Install Playwright's Chromium
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: npx playwright install --with-deps --only-shell chromium
+
+      - name: Compare base and head
+        run: node e2e/visual-diff.mjs .visual-base/dist/wingsearch dist/wingsearch visual-diff
+
+      - name: Write the job summary
+        if: always()
+        run: |
+          if [ -f visual-diff/summary.md ]; then
+            cat visual-diff/summary.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "The visual comparison did not run to the end; see the log." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload the comparison
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-diff
+          path: visual-diff
+          retention-days: 7
 
   deploy:
     # Gated on the protected `github-pages` environment, so master builds wait

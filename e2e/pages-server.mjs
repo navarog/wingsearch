@@ -12,13 +12,12 @@
 // which is why this exists. No dependencies, so CI needs nothing beyond Node.
 //
 //   node e2e/pages-server.mjs [dir=dist/wingsearch] [port=4173] [base=/wingsearch/]
+//
+// or `import { serve } from './pages-server.mjs'`, as visual-diff.mjs does.
 import { createServer } from 'node:http'
 import { readFile, stat } from 'node:fs/promises'
 import { extname, join, resolve, sep } from 'node:path'
-
-const root = resolve(process.argv[2] || 'dist/wingsearch')
-const port = Number(process.argv[3] || process.env.PORT || 4173)
-const base = process.argv[4] || '/wingsearch/'
+import { fileURLToPath } from 'node:url'
 
 const TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -59,49 +58,60 @@ async function send(res, status, path, head) {
   res.end(head ? undefined : body)
 }
 
-const server = createServer(async (req, res) => {
-  try {
-    const url = new URL(req.url, 'http://localhost')
-    const pathname = decodeURIComponent(url.pathname)
-    const head = req.method === 'HEAD'
+/** Starts serving `dir` under `base` on 127.0.0.1:`port`; resolves to the listening server. */
+export function serve(dir, port, base = '/wingsearch/') {
+  const root = resolve(dir)
+  const server = createServer(async (req, res) => {
+    try {
+      const url = new URL(req.url, 'http://localhost')
+      const pathname = decodeURIComponent(url.pathname)
+      const head = req.method === 'HEAD'
 
-    if (pathname === base.slice(0, -1)) {
-      res.writeHead(301, { Location: base + url.search })
-      return res.end()
-    }
-    if (!pathname.startsWith(base)) {
-      res.writeHead(404, { 'Content-Type': 'text/plain' })
-      return res.end('Not under ' + base)
-    }
-
-    const target = resolve(join(root, pathname.slice(base.length)))
-    if (target !== root && !target.startsWith(root + sep)) {
-      res.writeHead(403)
-      return res.end()
-    }
-
-    const found = await file(target)
-    if (found === 'dir') {
-      if (!pathname.endsWith('/')) {
-        res.writeHead(301, { Location: pathname + '/' + url.search })
+      if (pathname === base.slice(0, -1)) {
+        res.writeHead(301, { Location: base + url.search })
         return res.end()
       }
-      if (await file(join(target, 'index.html'))) return send(res, 200, join(target, 'index.html'), head)
-    } else if (found) {
-      return send(res, 200, found, head)
+      if (!pathname.startsWith(base)) {
+        res.writeHead(404, { 'Content-Type': 'text/plain' })
+        return res.end('Not under ' + base)
+      }
+
+      const target = resolve(join(root, pathname.slice(base.length)))
+      if (target !== root && !target.startsWith(root + sep)) {
+        res.writeHead(403)
+        return res.end()
+      }
+
+      const found = await file(target)
+      if (found === 'dir') {
+        if (!pathname.endsWith('/')) {
+          res.writeHead(301, { Location: pathname + '/' + url.search })
+          return res.end()
+        }
+        if (await file(join(target, 'index.html'))) return send(res, 200, join(target, 'index.html'), head)
+      } else if (found) {
+        return send(res, 200, found, head)
+      }
+
+      const fallback = join(root, '404.html')
+      if (await file(fallback)) return send(res, 404, fallback, head)
+      res.writeHead(404, { 'Content-Type': 'text/plain' })
+      res.end('Not found')
+    } catch (error) {
+      res.writeHead(500, { 'Content-Type': 'text/plain' })
+      res.end(String(error))
     }
+  })
 
-    const fallback = join(root, '404.html')
-    if (await file(fallback)) return send(res, 404, fallback, head)
-    res.writeHead(404, { 'Content-Type': 'text/plain' })
-    res.end('Not found')
-  } catch (error) {
-    res.writeHead(500, { 'Content-Type': 'text/plain' })
-    res.end(String(error))
-  }
-})
+  return new Promise((ok, fail) => {
+    server.once('error', fail)
+    server.listen(port, '127.0.0.1', () => ok(server))
+  })
+}
 
-server.listen(port, '127.0.0.1', () => {
-  console.log(`Serving ${root} at http://127.0.0.1:${port}${base}`)
-})
-for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => server.close(() => process.exit(0)))
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const [dir = 'dist/wingsearch', port = process.env.PORT || 4173, base = '/wingsearch/'] = process.argv.slice(2)
+  const server = await serve(dir, Number(port), base)
+  console.log(`Serving ${resolve(dir)} at http://127.0.0.1:${port}${base}`)
+  for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => server.close(() => process.exit(0)))
+}

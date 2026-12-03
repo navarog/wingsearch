@@ -1,0 +1,54 @@
+# Browser tests
+
+Two tools, both against the production build (`npm run build-pages`, served under `/wingsearch/`
+exactly as GitHub Pages serves it), never against the dev server.
+
+## Smoke tests
+
+```bash
+npm run build-pages
+npm run test:e2e                 # Playwright, Chromium, desktop 1280x800 and phone 390x844
+```
+
+[smoke.spec.ts](smoke.spec.ts) checks that cards render, a search finds Osprey and clearing it
+restores the list, the brown-power filter removes it, a click opens the detail dialog, a
+`/card/182` deep link opens it too, and switching to German translates the cards. Through
+[fixtures.ts](fixtures.ts) every test also fails on an uncaught error, a console error, a failed
+or 4xx/5xx request for the site's own files, or a request to an analytics host that got past the
+block. The analytics hosts are aborted in every context; the first test asserts the tag really
+tried to load, so the block is what stopped it.
+
+Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
+In CI they run after the build, and the deploy job cannot start when they fail.
+
+[pages-server.mjs](pages-server.mjs) is the server: files under `/wingsearch/` only, `index.html`
+for directories, and `404.html` with status 404 for any path without a file, which is how
+`/card/<id>` works on Pages. `node e2e/pages-server.mjs dist/wingsearch 4173` serves a build by
+hand.
+
+## Visual comparison
+
+```bash
+git worktree add ../wingsearch-base master
+(cd ../wingsearch-base && npm ci && npm run build-pages)
+npm run build-pages
+npm run visual:diff -- ../wingsearch-base/dist/wingsearch dist/wingsearch visual-diff
+```
+
+[visual-diff.mjs](visual-diff.mjs) shoots the same twelve views in both builds, one after the
+other in one browser, and writes `visual-diff/index.html` (base, head and the changed pixels side
+by side), `summary.md` and `summary.json`. No baseline images are committed: shots taken on two
+machines differ in font rasterization before anything has changed.
+
+Each shot is the first screen of its view only (1280×800 or 390×844), not the whole page: a change
+further down, such as in the footer or the cards below the fold, is not seen. "0 of 12 views changed"
+means those twelve screens are identical, not that nothing changed.
+
+The views are made repeatable by a fixed viewport, animations and transitions off, the caret
+hidden, waiting for the network, fonts and every image, and shooting until two shots in a row
+agree. A view that still differs is shot again, up to three times, and the closest pair is kept,
+because the fitted text in a card occasionally settles one size smaller. Comparing a build with
+itself reports 0 of 12 views changed.
+
+On a pull request CI builds the base commit and the head, runs this, prints the table in the job
+summary and uploads the report as the `visual-diff` artifact. It never fails the build.
