@@ -236,13 +236,18 @@ const applySearch = (state: AppState, query: SearchQuery): AppState => {
     // cards whose names are closest -- through the same filters, so a guess is never a card the player
     // has filtered out. Only here, when the result would otherwise be empty: a query that finds anything
     // shows exactly what it always did. See name-suggest.ts.
+    //
+    // One case is not a guess: the query is exactly a name the search does not index, which is what an
+    // English name typed into a translated site is (`osprey` in German). Then only those cards are shown,
+    // and without the note, because the card does match what was typed.
     let suggestionsFor: string = null
     if (!displayedCards.length && !narrowed.textHits && query.main) {
         const byId = new Map<number, BirdCard>(state.birdCards.map(card => [card.id, card]))
-        const guesses = state.search.names.suggest(query.main, SUGGESTION_LIMIT)
-            .map((suggestion: Suggestion) => byId.get(suggestion.id))
+        const suggestions: Suggestion[] = state.search.names.suggest(query.main, SUGGESTION_LIMIT)
+        const exact = suggestions.filter(suggestion => suggestion.score === 0)
+        const guesses = (exact.length ? exact : suggestions).map(suggestion => byId.get(suggestion.id))
         displayedCards = narrowResults(state, query, guesses, true).cards
-        if (displayedCards.length)
+        if (displayedCards.length && !exact.length)
             suggestionsFor = query.main
     }
 

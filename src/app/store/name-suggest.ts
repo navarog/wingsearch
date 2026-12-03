@@ -18,8 +18,12 @@ import { removeDiacritics } from './cards-search'
  * the best prefix of the name instead of all of it, ranked just after a whole-word match.
  */
 
-/** Edits forgiven at each query length; below four letters a slip is indistinguishable from a different word. */
-const allowedEdits = (length: number): number => length < 4 ? -1 : length < 7 ? 1 : length < 10 ? 2 : 3
+/**
+ * Edits forgiven at each query length. Below four letters a slip is indistinguishable from a different
+ * word, so a query that short has to be a whole word of a name exactly: that still finds `emu` on a
+ * German site, and the Japanese names the text search cannot find at all, which are often three letters.
+ */
+const allowedEdits = (length: number): number => length < 2 ? -1 : length < 4 ? 0 : length < 7 ? 1 : length < 10 ? 2 : 3
 
 const PREFIX_PENALTY = 0.5
 
@@ -107,7 +111,10 @@ export const nameSuggester = (cards: { id: number, names: string[] }[]) => {
                 for (const span of entry.spans) {
                     // Too short to be within reach of the query even as a whole word.
                     if (span.length < normalized.length - edits) continue
-                    if (span.length > normalized.length + edits) {
+                    if (!edits) {
+                        // Exact whole words only: the start of a word is no evidence at this length.
+                        if (span.join('') === normalized.join('')) best = 0
+                    } else if (span.length > normalized.length + edits) {
                         // Too long to be a whole-word match, so only its start can be: compare just that.
                         best = Math.min(best, distance(normalized, span.slice(0, normalized.length + edits), edits).prefix
                             + PREFIX_PENALTY)

@@ -32,6 +32,7 @@ import UkJson from '../../assets/data/i18n/uk.json'
  */
 
 const OSPREY = 182
+const GREAT_CORMORANT = 393
 
 const allOn = (keys: string[]) => keys.reduce((acc, key) => ({ ...acc, [key]: true }), {})
 
@@ -115,7 +116,15 @@ describe('name suggestions', () => {
             expect(ranked[0].score).toBeLessThan(ranked[1].score)
         })
 
-        it('offers nothing for under four letters, for no letters at all, or for nothing close', () => {
+        it('wants a whole word exactly below four letters, and nothing at all below two', () => {
+            const short = nameSuggester([{ id: 1, names: ['Emu'] }, { id: 2, names: ['Emerald Toucanet'] }])
+            expect(short.suggest('emu', 6).map(suggestion => suggestion.id)).toEqual([1])
+            expect(short.suggest('emy', 6)).toEqual([])
+            expect(short.suggest('eme', 6)).toEqual([])
+            expect(short.suggest('e', 6)).toEqual([])
+        })
+
+        it('offers nothing for no letters at all, or for nothing close', () => {
             expect(ids('osp')).toEqual([])
             expect(ids('125')).toEqual([])
             expect(ids('?!?!')).toEqual([])
@@ -191,7 +200,22 @@ describe('name suggestions', () => {
             expect(resultIds(typo)[0]).toBe(OSPREY)
             expect(nameOf(typo, OSPREY)).toBe('Fischadler')
             expect(resultIds(english)).toEqual([OSPREY])
-            expect(english.suggestionsFor).toBe('osprey')
+        })
+
+        it('shows a name the search does not index without calling it a guess', () => {
+            // `osprey` is exactly Osprey's English name, which the German index does not hold.
+            const english = searchIn('de', 'osprey')
+            // Japanese names are not found by the text search at all (FlexSearch 0.6's tokenizer drops
+            // them), so a correctly typed one is an exact name match here rather than a search hit.
+            const japanese = searchIn('jp', 'カワウ')
+
+            expect(english.suggestionsFor).toBeNull()
+            expect(resultIds(japanese)).toEqual([GREAT_CORMORANT])
+            expect(japanese.suggestionsFor).toBeNull()
+        })
+
+        it('calls it a guess as soon as the name is not exact', () => {
+            expect(searchIn('jp', 'カワウウ').suggestionsFor).toBe('カワウウ')
         })
 
         it('is recomputed when the language changes, like the rest of the result', () => {
@@ -241,11 +265,12 @@ describe('name suggestions', () => {
             expect(changed).toEqual([])
         })
 
-        it('guesses for at most 2 of the control queries that find nothing', () => {
-            // Measured: 2 of 45, `forêt` (Pinson des arbres) and `poisson` (Pinson), both in French.
+        it('shows a card for at most 2 of the control queries that used to find nothing', () => {
+            // Measured: 2 of 45, both French: `forêt` (Chevêche forestière, Sterne de Forster) and `poisson`
+            // (Pinson des arbres, Pinson du nord, Mésange buissonnière).
             const empty = Controls.results.filter(control => !control.ids.length)
             const guessed = empty
-                .filter(control => searchIn(control.language, control.query).suggestionsFor)
+                .filter(control => resultIds(searchIn(control.language, control.query)).length)
                 .map(control => `${control.language}:${control.query}`)
 
             expect(empty.length).toBe(45)
