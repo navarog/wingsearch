@@ -85,4 +85,9 @@ export async function openFilters(page: Page) {
     await header.press('Enter')
   }
   await expect(header).toHaveAttribute('aria-expanded', 'true')
+  // aria-expanded flips at once, but the body then grows (a 225ms grid-template-rows transition)
+  // and turns visible (190ms). A click in that window can land on a control that is still
+  // moving and be lost -- the language select did that about once in 120 runs on a phone.
+  await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
+    .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
 }

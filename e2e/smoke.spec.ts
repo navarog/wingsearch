@@ -83,6 +83,7 @@ test('switching the language translates the cards', async ({ page }) => {
 
   await openFilters(page)
   await page.getByRole('combobox', { name: 'Language' }).click()
+  await expect(page.getByRole('listbox')).toBeVisible()
   await page.getByRole('option', { name: 'Deutsch' }).click()
 
   const osprey = birdTile(page, 'Fischadler')
