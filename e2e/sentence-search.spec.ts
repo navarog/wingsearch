@@ -113,6 +113,21 @@ test('a chip can be removed from the keyboard, and the focus ends in the search 
   await expect(chip(page, 'Wetland')).toBeVisible()
 })
 
+test('after a tap on the last chip the search box is left alone, where a phone would open its keyboard', async ({ page, isMobile }) => {
+  await page.goto('./')
+  await searchBox(page).fill('wetland birds under 30cm')
+  // A finger on the phone, the mouse on the desktop.
+  const press = (label: string) => isMobile ? chip(page, label).tap() : chip(page, label).click()
+
+  await press('Wetland')
+  await expect(chip(page, '< 30 cm')).toBeFocused()
+  await press('< 30 cm')
+  await expect(row(page)).toHaveCount(0)
+
+  if (isMobile) await expect(searchBox(page)).not.toBeFocused()
+  else await expect(searchBox(page)).toBeFocused()
+})
+
 test('a search that already finds cards is left alone', async ({ page }) => {
   await page.goto('./')
   // `wetland` is in the power text of 28 cards, which is what this search has always shown.

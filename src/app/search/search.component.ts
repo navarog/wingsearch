@@ -294,17 +294,20 @@ export class SearchComponent implements OnInit {
   /**
    * Removes a chip: the words it was read from are searched as plain text from here on. The panel's
    * own controls are not involved -- a sentence never sets them (see `searchSentence` in the reducer).
-   * `index` is the chip's place in the row, which is where the keyboard focus goes next.
+   * `index` is the chip's place in the row, which is where the keyboard focus goes next. `touch` says a
+   * finger removed the chip.
    */
-  readAsText(words: string, index: number) {
+  readAsText(words: string, index: number, touch = false) {
     this.query = { ...this.query, asText: [...this.query.asText, words] }
     this.onQueryChange()
     // The button that had the focus is gone. Leaving the focus on nothing would send a keyboard or
     // screen reader user back to the top of the page, so it goes to the chip now in that place, or
-    // to the search box after the last one.
+    // to the search box after the last one. Not after a tap, though: a phone opens its keyboard for a
+    // focused text box, over the result the tap was made to see.
     afterNextRender(() => {
       const chips = this.host.nativeElement.querySelectorAll<HTMLElement>('.understood-chip')
-      const next = chips[Math.min(index, chips.length - 1)] || this.host.nativeElement.querySelector<HTMLElement>('input')
+      const next = chips[Math.min(index, chips.length - 1)]
+        || (touch ? null : this.host.nativeElement.querySelector<HTMLElement>('input'))
       next?.focus()
     }, { injector: this.injector })
   }

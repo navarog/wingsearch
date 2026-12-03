@@ -9,7 +9,7 @@ import { UnderstoodComponent } from './understood.component'
 describe('UnderstoodComponent', () => {
   let fixture: ComponentFixture<UnderstoodComponent>
   let store: MockStore
-  let removed: { words: string, index: number }[]
+  let removed: { words: string, index: number, touch: boolean }[]
 
   const READ: Understood = {
     chips: [
@@ -89,7 +89,36 @@ describe('UnderstoodComponent', () => {
     show(READ)
     chips()[1].click()
 
-    expect(removed).toEqual([{ words: 'wetland', index: 1 }])
+    expect(removed).toEqual([{ words: 'wetland', index: 1, touch: false }])
+  })
+
+  it('says whether a finger removed the chip, which a click from the keyboard or a mouse did not', () => {
+    show(READ)
+    const press = (index: number, pointerType: string) =>
+      chips()[index].dispatchEvent(new PointerEvent('pointerdown', { pointerType, bubbles: true }))
+
+    press(1, 'touch')
+    chips()[1].click()
+    press(0, 'mouse')
+    chips()[0].click()
+    // No press before it: Enter, Space, or a screen reader's double tap.
+    chips()[0].click()
+
+    expect(removed.map(({ touch }) => touch)).toEqual([true, false, false])
+  })
+
+  it('forgets a press that did not become a click', () => {
+    show(READ)
+    const touch = () => chips()[0].dispatchEvent(new PointerEvent('pointerdown', { pointerType: 'touch', bubbles: true }))
+
+    touch()
+    chips()[0].dispatchEvent(new PointerEvent('pointercancel', { pointerType: 'touch', bubbles: true }))
+    chips()[0].click()
+    touch()
+    chips()[0].dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true }))
+    chips()[0].click()
+
+    expect(removed.map(({ touch: byTouch }) => byTouch)).toEqual([false, false])
   })
 
   it('removes a chip on Delete and on Backspace, and leaves other keys alone', () => {
@@ -104,7 +133,7 @@ describe('UnderstoodComponent', () => {
     expect(press('Backspace').defaultPrevented).toBeTrue()
     expect(press('a').defaultPrevented).toBeFalse()
     expect(press('Tab').defaultPrevented).toBeFalse()
-    expect(removed).toEqual([{ words: 'cheap', index: 0 }, { words: 'cheap', index: 0 }])
+    expect(removed).toEqual([{ words: 'cheap', index: 0, touch: false }, { words: 'cheap', index: 0, touch: false }])
   })
 
   it('says when the cards have any of the words rather than all of them', () => {

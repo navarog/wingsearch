@@ -469,5 +469,5 @@
 <!-- How a search that found nothing was read as a sentence: a chip for each phrase that became a
      filter. Outside the panel header, which is itself a button, and under it rather than in the filter
      form, so that it is in view with the panel closed. -->
-<app-understood [read]="understood | async" (removed)="readAsText($event.words, $event.index)"></app-understood>
+<app-understood [read]="understood | async" (removed)="readAsText($event.words, $event.index, $event.touch)"></app-understood>
 </div>

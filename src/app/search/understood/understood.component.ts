@@ -18,8 +18,12 @@ export class UnderstoodComponent {
 
   @Input() read: Understood
 
-  // The words of the chip that was removed, and its place in the row.
-  @Output() removed = new EventEmitter<{ words: string, index: number }>()
+  // The words of the chip that was removed, its place in the row, and whether a finger removed it.
+  @Output() removed = new EventEmitter<{ words: string, index: number, touch: boolean }>()
+
+  // What the press that is about to become a click was made with. A click from the keyboard or from a
+  // screen reader has no press before it.
+  private pressedWith: string = null
 
   t(text: string): string {
     return this.translate.transform(text)
@@ -36,11 +40,26 @@ export class UnderstoodComponent {
     return `${this.t('Filter understood')}: ${this.labelOf(chip)}. ${this.t('Remove')}.`
   }
 
+  onPointerDown(event: PointerEvent) {
+    this.pressedWith = event.pointerType
+  }
+
+  forgetPress() {
+    this.pressedWith = null
+  }
+
+  onClick(words: string, index: number) {
+    this.removed.emit({ words, index, touch: this.pressedWith === 'touch' })
+    this.pressedWith = null
+  }
+
   // Enter and Space come with the button; Delete and Backspace are what a chip is removed with elsewhere.
   onKeyDown(event: KeyboardEvent, words: string, index: number) {
+    // A press that never became a click says nothing about the key that follows it.
+    this.pressedWith = null
     if (event.key === 'Delete' || event.key === 'Backspace') {
       event.preventDefault()
-      this.removed.emit({ words, index })
+      this.removed.emit({ words, index, touch: false })
     }
   }
 }

@@ -284,5 +284,29 @@ describe('SearchComponent template', () => {
       expect(chips()).toEqual([])
       expect(document.activeElement).toBe(fixture.nativeElement.querySelector('mat-panel-title input'))
     })
+
+    it('leave the search box alone when a finger removed the last one: a phone would open its keyboard', async () => {
+      show([WETLAND])
+      chips()[0].focus()
+      chips()[0].dispatchEvent(new PointerEvent('pointerdown', { pointerType: 'touch', bubbles: true }))
+      chips()[0].click()
+      show(null)
+      await fixture.whenStable()
+
+      expect(chips()).toEqual([])
+      expect(fixture.componentInstance.query.asText).toEqual(['wetland'])
+      expect(document.activeElement).not.toBe(fixture.nativeElement.querySelector('mat-panel-title input'))
+    })
+
+    it('still pass the focus to the next chip after a tap', async () => {
+      show([CHEAP, WETLAND])
+      chips()[0].focus()
+      chips()[0].dispatchEvent(new PointerEvent('pointerdown', { pointerType: 'touch', bubbles: true }))
+      chips()[0].click()
+      show([WETLAND])
+      await fixture.whenStable()
+
+      expect(document.activeElement).toBe(chips()[0])
+    })
   })
 })

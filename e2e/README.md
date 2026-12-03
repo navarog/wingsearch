@@ -47,7 +47,9 @@ leaves the other, searches the removed words as plain text and moves the focus; 
 one from the keyboard; and that a search which already finds cards gets no chips. Two tests are
 about where the row stands: on the wide screen the first row of cards is where it was before the
 chips appeared, on the phone it is below them; and twelve chips under the open filter panel, which
-need 140px where the panel leaves 100px, end above the cards instead of on them.
+need 140px where the panel leaves 100px, end above the cards instead of on them. One removes the
+last chip with a tap on the phone and with the mouse on the wide screen: the mouse leaves the focus
+in the search box, the tap does not, because a phone opens its keyboard for a focused text box.
 
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.
