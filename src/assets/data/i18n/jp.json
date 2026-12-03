@@ -1203,6 +1203,12 @@
     },
     "Cookie settings": {
       "Translated": "Cookie \u306e\u8a2d\u5b9a"
+    },
+    "No card matches": {
+      "Translated": null
+    },
+    "Showing the closest names instead.": {
+      "Translated": null
     }
   },
   "parameters": {
