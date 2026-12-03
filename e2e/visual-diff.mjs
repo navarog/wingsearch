@@ -1,0 +1,241 @@
+// Screenshots the same fixed list of views in two builds of the site and compares them pixel by
+// pixel, so a pull request shows what it changed on screen.
+//
+//   node e2e/visual-diff.mjs <base-site> <head-site> [out=visual-diff]
+//
+// <base-site> and <head-site> are `npm run build-pages` outputs (dist/wingsearch). Both are shot
+// here, in one browser, one after the other, which is why no baseline images are committed: a
+// screenshot taken on another machine differs in font rasterization before anything has changed.
+//
+// Writes <out>/index.html (side by side, with the changed pixels highlighted), <out>/summary.md
+// (the table CI prints into the job summary) and <out>/summary.json. It reports; it never fails
+// because something changed, since an intended visual change must not block a pull request. It
+// exits non-zero only when it could not take the screenshots at all.
+import { readFileSync, writeFileSync } from 'node:fs'
+import { mkdir, readdir, rename, rm, writeFile } from 'node:fs/promises'
+import { join, resolve } from 'node:path'
+import { chromium } from '@playwright/test'
+import pixelmatch from 'pixelmatch'
+import { PNG } from 'pngjs'
+import { serve } from './pages-server.mjs'
+
+const [baseSite, headSite, outDir = 'visual-diff'] = process.argv.slice(2)
+if (!baseSite || !headSite) {
+  console.error('usage: node e2e/visual-diff.mjs <base-site> <head-site> [out-dir]')
+  process.exit(2)
+}
+const PORT = Number(process.env.VISUAL_DIFF_PORT || 4180)
+const ATTEMPTS = 3
+const ANALYTICS = /google-analytics\.com|googletagmanager\.com|analytics\.google\.com/
+
+const DESKTOP = { viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 }
+// Same scale as the smoke tests' phone project in playwright.config.ts.
+const PHONE = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true }
+// Without consent the banner covers the bottom of the grid, so only the first-visit views keep it.
+const CONSENT = { consent: '1' }
+
+const openFilters = async page => {
+  const header = page.locator('mat-expansion-panel-header')
+  await header.focus()
+  await header.press('Enter')
+  await page.locator('mat-expansion-panel-header[aria-expanded="true"]').waitFor()
+}
+const search = text => async page => {
+  await page.getByRole('textbox', { name: 'Search birds and bonus cards' }).fill(text)
+}
+
+// The fixed list. Each is a path, a device, cookies set before load, and an optional action.
+// Card order is the reducer's own sort, which only the data changes, so the grid is stable.
+const VIEWS = [
+  { name: 'home-desktop', title: 'First visit, desktop', device: DESKTOP, path: './' },
+  { name: 'home-phone', title: 'First visit, phone', device: PHONE, path: './' },
+  { name: 'grid-desktop', title: 'Card grid, desktop', device: DESKTOP, path: './', cookies: CONSENT },
+  { name: 'grid-phone', title: 'Card grid, phone', device: PHONE, path: './', cookies: CONSENT },
+  { name: 'filters-desktop', title: 'Filter panel open, desktop', device: DESKTOP, path: './', cookies: CONSENT, act: openFilters },
+  { name: 'filters-phone', title: 'Filter panel open, phone', device: PHONE, path: './', cookies: CONSENT, act: openFilters },
+  { name: 'search-desktop', title: 'Search "hawk", desktop', device: DESKTOP, path: './', cookies: CONSENT, act: search('hawk') },
+  { name: 'bird-desktop', title: 'Bird detail (Osprey), desktop', device: DESKTOP, path: 'card/182', cookies: CONSENT },
+  { name: 'bird-phone', title: 'Bird detail (Osprey), phone', device: PHONE, path: 'card/182', cookies: CONSENT },
+  { name: 'bonus-desktop', title: 'Bonus detail (Anatomist), desktop', device: DESKTOP, path: 'card/1000', cookies: CONSENT },
+  { name: 'hummingbird-desktop', title: 'Hummingbird detail, desktop', device: DESKTOP, path: 'card/2000', cookies: CONSENT },
+  { name: 'german-desktop', title: 'German, desktop', device: DESKTOP, path: './', cookies: { ...CONSENT, language: 'de' } },
+]
+
+// Animations and transitions off, the text caret hidden: everything that depends on when the
+// shot happens to be taken rather than on what the page is.
+const FREEZE = `*, *::before, *::after {
+  animation-duration: 0s !important; animation-delay: 0s !important;
+  transition-duration: 0s !important; transition-delay: 0s !important;
+  caret-color: transparent !important;
+}`
+
+/** Waits until nothing on screen is still arriving: network, fonts, and every image and
+ *  background image in the document. */
+async function settle(page) {
+  await page.waitForLoadState('networkidle')
+  await page.evaluate(async () => {
+    await document.fonts.ready
+    const urls = new Set()
+    for (const el of document.querySelectorAll('*')) {
+      const bg = getComputedStyle(el).backgroundImage
+      for (const m of bg.matchAll(/url\("?(.*?)"?\)/g)) urls.add(m[1])
+    }
+    await Promise.all([
+      ...[...document.images].filter(img => img.loading !== 'lazy' || img.getBoundingClientRect().top < innerHeight)
+        .map(img => img.decode().catch(() => undefined)),
+      ...[...urls].map(src => new Promise(done => {
+        const img = new Image()
+        img.onload = img.onerror = done
+        img.src = src
+      })),
+    ])
+  })
+  await page.waitForLoadState('networkidle')
+  // Two frames, so layout triggered by the last image to arrive has been painted.
+  await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+}
+
+async function shoot(browser, origin, view, file) {
+  const context = await browser.newContext({ ...view.device, reducedMotion: 'reduce', serviceWorkers: 'block' })
+  await context.route(ANALYTICS, route => route.abort('blockedbyclient'))
+  const url = new URL(view.path, `${origin}/wingsearch/`).href
+  const cookies = Object.entries(view.cookies || {}).map(([name, value]) => ({ name, value, url: origin }))
+  if (cookies.length) await context.addCookies(cookies)
+  const page = await context.newPage()
+  try {
+    await page.goto(url)
+    await page.addStyleTag({ content: FREEZE })
+    await page.locator('app-search').waitFor()
+    if (view.path.startsWith('card/')) await page.getByRole('dialog').waitFor()
+    else await page.locator('.card-grid .card-tile').first().waitFor()
+    if (view.act) await view.act(page)
+    await settle(page)
+    // FitTextDirective refits from a ResizeObserver, so text can still be moving after the
+    // network is quiet. Take shots until two in a row agree, as toHaveScreenshot does.
+    let shot = await page.screenshot({ animations: 'disabled', caret: 'hide' })
+    for (let attempt = 0; attempt < 10; attempt++) {
+      await page.waitForTimeout(150)
+      const next = await page.screenshot({ animations: 'disabled', caret: 'hide' })
+      if (next.equals(shot)) break
+      shot = next
+    }
+    await writeFile(file, shot)
+  } finally {
+    await context.close()
+  }
+}
+
+/** Compares two PNGs, padding the smaller one so a size change counts as changed pixels. */
+function compare(baseFile, headFile, diffFile) {
+  const a = readPng(baseFile)
+  const b = readPng(headFile)
+  const width = Math.max(a.width, b.width)
+  const height = Math.max(a.height, b.height)
+  const pad = img => {
+    if (img.width === width && img.height === height) return img.data
+    const out = new PNG({ width, height })
+    PNG.bitblt(img, out, 0, 0, img.width, img.height, 0, 0)
+    return out.data
+  }
+  const diff = new PNG({ width, height })
+  const changed = pixelmatch(pad(a), pad(b), diff.data, width, height, { threshold: 0.1 })
+  writePng(diffFile, diff)
+  return { changed, total: width * height, resized: a.width !== b.width || a.height !== b.height }
+}
+
+const readPng = file => PNG.sync.read(readFileSync(file))
+const writePng = (file, png) => writeFileSync(file, PNG.sync.write(png))
+
+const escape = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
+const percent = r => (100 * r.changed / r.total).toFixed(2) + '%'
+
+function report(results) {
+  const rows = results.map(r => `
+  <section class="${r.changed ? 'changed' : 'same'}">
+    <h2>${escape(r.title)} <span>${percent(r)} of pixels changed${r.resized ? ', size changed' : ''}</span></h2>
+    <div class="row">
+      <figure><figcaption>base</figcaption><a href="${r.name}/base.png"><img src="${r.name}/base.png"></a></figure>
+      <figure><figcaption>head</figcaption><a href="${r.name}/head.png"><img src="${r.name}/head.png"></a></figure>
+      <figure><figcaption>changed pixels in red</figcaption><a href="${r.name}/diff.png"><img src="${r.name}/diff.png"></a></figure>
+    </div>
+  </section>`).join('')
+  return `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Wingsearch visual comparison</title>
+<style>
+  body { font: 14px/1.4 system-ui, sans-serif; margin: 16px; }
+  section { border-top: 1px solid #ccc; padding: 8px 0; }
+  section.same { opacity: .55; }
+  h2 { font-size: 16px; } h2 span { font-weight: normal; color: #555; }
+  .row { display: flex; gap: 8px; align-items: flex-start; }
+  figure { margin: 0; flex: 1; min-width: 0; } img { max-width: 100%; border: 1px solid #ddd; }
+  figcaption { color: #555; }
+  @media (max-width: 700px) { .row { flex-direction: column; } }
+</style></head><body>
+<h1>Visual comparison: base vs head</h1>
+<p>${results.filter(r => r.changed).length} of ${results.length} views changed. Both builds were shot in the same browser,
+one after the other.</p>
+${rows}
+</body></html>
+`
+}
+
+function summary(results) {
+  const lines = [
+    '### Visual comparison against the base branch',
+    '',
+    '| View | Changed pixels |',
+    '|---|---|',
+    ...results.map(r => `| ${r.title} | ${r.changed ? '**' + percent(r) + '**' : '0.00%'}${r.resized ? ' (size changed)' : ''} |`),
+    '',
+    `${results.filter(r => r.changed).length} of ${results.length} views changed. ` +
+      'Download the `visual-diff` artifact and open `index.html` for the side-by-side images.',
+    '',
+  ]
+  return lines.join('\n')
+}
+
+async function main() {
+  const out = resolve(outDir)
+  const sites = { base: resolve(baseSite), head: resolve(headSite) }
+  const servers = {
+    base: await serve(sites.base, PORT),
+    head: await serve(sites.head, PORT + 1),
+  }
+  const browser = await chromium.launch()
+  const results = []
+  try {
+    for (const view of VIEWS) {
+      const dir = join(out, view.name)
+      await mkdir(dir, { recursive: true })
+      // A view that differs is shot again, up to ATTEMPTS times, and the closest pair is kept.
+      // A real change survives every attempt; a one-off (FitTextDirective occasionally settles
+      // on a smaller size for the same text) does not.
+      let result
+      for (let attempt = 1; attempt <= ATTEMPTS && !(result?.changed === 0); attempt++) {
+        const files = ['base', 'head', 'diff'].map(n => join(dir, `${n}-${attempt}.png`))
+        await shoot(browser, `http://127.0.0.1:${PORT}`, view, files[0])
+        await shoot(browser, `http://127.0.0.1:${PORT + 1}`, view, files[1])
+        const next = { ...compare(...files), files }
+        if (!result || next.changed < result.changed) result = next
+      }
+      for (const [i, n] of ['base', 'head', 'diff'].entries()) await rename(result.files[i], join(dir, `${n}.png`))
+      for (const file of await readdir(dir)) if (/-\d+\.png$/.test(file)) await rm(join(dir, file))
+      delete result.files
+      result = { name: view.name, title: view.title, ...result }
+      results.push(result)
+      console.log(`${view.name.padEnd(22)} ${percent(result).padStart(7)}${result.resized ? '  (size changed)' : ''}`)
+    }
+  } finally {
+    await browser.close()
+    for (const server of Object.values(servers)) server.close()
+  }
+  await writeFile(join(out, 'index.html'), report(results))
+  await writeFile(join(out, 'summary.md'), summary(results))
+  await writeFile(join(out, 'summary.json'), JSON.stringify(results, null, 2) + '\n')
+  console.log(`\n${results.filter(r => r.changed).length} of ${results.length} views changed. Report: ${join(out, 'index.html')}`)
+}
+
+main().catch(error => {
+  console.error(error)
+  process.exit(1)
+})

@@ -1,0 +1,92 @@
+import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters } from './fixtures'
+
+// Every test here also runs the guard in fixtures.ts: no uncaught error, no failed request for
+// the site's own files, no analytics request let through. Each test runs at 1280x800 and at
+// 390x844 (the `desktop` and `phone` projects).
+
+// Osprey is a core-set brown-power bird, so every expansion setting shows it.
+const OSPREY_ID = 182
+
+test('the page renders cards, not a blank shell', async ({ page, guard }) => {
+  await page.goto('./')
+  await expect(page.locator('app-root app-search')).toBeVisible()
+  await expect(searchBox(page)).toBeVisible()
+  // The first page of results is 18 cards (SLICE_WINDOW in the reducer).
+  await expect(tiles(page)).toHaveCount(18)
+  await expect(tiles(page).first().locator('app-bird-card .title')).not.toBeEmpty()
+  expect(await birdCount(page)).toBeGreaterThan(500)
+  // The analytics tag did try to load, so the block is what stopped it rather than luck.
+  expect(guard.blockedAnalytics.length).toBeGreaterThan(0)
+})
+
+test('a search finds the card, and clearing it restores the list', async ({ page }) => {
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  const everything = await birdCount(page)
+
+  await searchBox(page).fill('osprey')
+  await expect(birdTile(page, 'Osprey')).toBeVisible()
+  expect(await birdCount(page)).toBeLessThan(everything)
+
+  await page.getByRole('button', { name: 'Clear', exact: true }).click()
+  await expect(searchBox(page)).toHaveValue('')
+  await expect(tiles(page)).toHaveCount(18)
+  expect(await birdCount(page)).toBe(everything)
+})
+
+test('a filter narrows the list', async ({ page }) => {
+  await page.goto('./')
+  await searchBox(page).fill('osprey')
+  await expect(birdTile(page, 'Osprey')).toBeVisible()
+  const before = await birdCount(page)
+
+  await openFilters(page)
+  // Osprey has a brown power; switching brown powers off must take it out of the result.
+  await page.getByRole('img', { name: 'Toggle brown power' }).click()
+  await expect(birdTile(page, 'Osprey')).toHaveCount(0)
+  expect(await birdCount(page)).toBeLessThan(before)
+
+  await page.getByRole('img', { name: 'Toggle brown power' }).click()
+  await expect(birdTile(page, 'Osprey')).toBeVisible()
+})
+
+test('clicking a card opens its detail dialog', async ({ page }) => {
+  await page.goto('./')
+  await searchBox(page).fill('osprey')
+  await birdTile(page, 'Osprey').click()
+
+  const dialog = page.getByRole('dialog')
+  await expect(dialog).toBeVisible()
+  await expect(dialog.locator('app-bird-card .title')).toHaveText('Osprey')
+  await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${OSPREY_ID}$`))
+
+  await page.keyboard.press('Escape')
+  await expect(dialog).toHaveCount(0)
+  await expect(page).toHaveURL(/\/wingsearch\/$/)
+})
+
+test('loading /card/<id> from the address bar opens that card', async ({ page }) => {
+  // Through whatever the host does with a path that has no file of its own: today that is
+  // 404.html, as on GitHub Pages. The test only cares that the address bar works.
+  await page.goto(`card/${OSPREY_ID}`)
+  const dialog = page.getByRole('dialog')
+  await expect(dialog).toBeVisible()
+  await expect(dialog.locator('app-bird-card .title')).toHaveText('Osprey')
+  await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${OSPREY_ID}$`))
+})
+
+test('switching the language translates the cards', async ({ page }) => {
+  await page.goto('./')
+  // German for Osprey. In English nothing matches it.
+  await searchBox(page).fill('Fischadler')
+  await expect(tiles(page)).toHaveCount(0)
+
+  await openFilters(page)
+  await page.getByRole('combobox', { name: 'Language' }).click()
+  await expect(page.getByRole('listbox')).toBeVisible()
+  await page.getByRole('option', { name: 'Deutsch' }).click()
+
+  const osprey = birdTile(page, 'Fischadler')
+  await expect(osprey).toBeVisible()
+  await expect(osprey).toContainText('Alle Spieler erhalten 1')
+})
