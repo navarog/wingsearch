@@ -13,6 +13,7 @@ Angular 22 + NgRx 22 + Angular Material, TypeScript 6.0, SCSS. Node 22 / npm 10 
 ```bash
 npm start              # dev server on :4200
 npm run test:ci        # specs in headless Chrome, non-interactive (what CI runs)
+npm run test:data      # node --test checks that need the filesystem (CI runs these too)
 npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run preview        # build + serve an exact production replica (see below)
@@ -31,6 +32,8 @@ Docker alternative (avoids installing Node 22 locally): `docker compose up` serv
 `src/app/store/app.reducer.spec.ts` holds 80 characterization specs covering text search, every attribute filter, the bonus-card filter branch, pagination, the `setLanguage`/`resetLanguage` round trip, what a language change does to an active bonus filter, and the rulings view (~91% statement coverage of the store). `src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels. `src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`; it exists because the one effect is a class field initialized from a constructor parameter property, which a compiler-flag default silently broke during the Angular 22 upgrade (see below). 159 specs in total.
 
 These specs deliberately **pin current behaviour, including where it is wrong**. Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change. Don't "fix" a failing spec by loosening the assertion — work out which side is wrong first.
+
+`test/*.test.mjs` holds checks that are not Karma specs and run under `node --test` (`npm run test:data`), as their own CI step. `test/extra-assets.test.mjs` is one because it has to list directories, which a spec in the browser cannot: it asserts that `extra-assets.json` lists exactly the `.webp` files in each `cards/birds-<pack>` directory, in both directions, and that `scripts/images/index-extra-assets.sh` regenerates it unchanged.
 
 Angular schematics are configured with `skipTests: true`, so generated components come without specs.
 
@@ -292,11 +295,11 @@ The remaining `media/` residue is 13 files (~776 kB) that only stylesheets refer
 
 ### Asset packs (hidden feature)
 
-Default art is `silhouette` (`assets/cards/birds/<id>.webp`). Alternative packs live in `assets/cards/birds-robbie/` and `assets/cards/birds-diffusion/`; `src/assets/data/extra-assets.json` indexes which ids each pack actually covers, and `getBirdSilhouette()` falls back to the silhouette when a pack lacks the id. The pack selector is only rendered when the search box contains exactly `images` (see `search.component.html`).
+Default art is `silhouette` (`assets/cards/birds/<id>.webp`). Alternative packs live in `assets/cards/birds-robbie/` and `assets/cards/birds-diffusion/`; `src/assets/data/extra-assets.json` indexes which ids each pack actually covers, and `getBirdSilhouette()` falls back to the silhouette when a pack lacks the id. Regenerate the index with `scripts/images/index-extra-assets.sh` after adding art; it rebuilds every pack listed in its `PACKS` from the `.webp` files. Until it was fixed it dropped the first file of the listing, which kept the hand-drawn American Redstart (id 10) out of the index, and it knew only `robbie`, so a run would have deleted `diffusion`. The pack selector is only rendered when the search box contains exactly `images` (see `search.component.html`).
 
 ## Data pipeline
 
-`scripts/` is maintainer tooling in three groups — `transform/` (spreadsheets → JSON), `rulings/` (the official-rulings pipeline), `images/` (card art) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md). **None of it runs during a build or in CI**; the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app.
+`scripts/` is maintainer tooling in three groups — `transform/` (spreadsheets → JSON), `rulings/` (the official-rulings pipeline), `images/` (card art) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md). **None of it runs during a build or in CI** (one exception: `extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index; it writes nothing in the tree); the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app.
 
 Source spreadsheets in [scripts/transform/](scripts/transform/), transformed by Jupyter notebooks that **write straight into `src/assets/data/`** (there is no `scripts/generated/` step, whatever old docs say):
 

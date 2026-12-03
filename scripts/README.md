@@ -3,7 +3,9 @@
 Everything here is a maintainer tool. None of it runs during `npm start`, `npm run
 build-pages`, or in CI — the app ships the committed JSON under `src/assets/data/`, and
 that JSON is the only contract between this directory and the app. So a broken script
-here cannot break the site, and nothing here needs to be fast, hermetic, or free.
+here cannot break the site, and nothing here needs to be fast, hermetic, or free. The one
+exception is `images/index-extra-assets.sh`, which CI runs into a temp file to check that
+it still reproduces the committed `extra-assets.json`.
 
 Python 3.12, dependencies in [requirements.txt](requirements.txt):
 
@@ -99,5 +101,5 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 | `process-silhouettes.py` | cut out and normalise silhouettes |
 | `flip-horizontal.sh` | mirror art so birds face the same way |
 | `webp.sh` | bulk PNG/JPG → WebP |
-| `index-extra-assets.sh` | regenerate `extra-assets.json` from directory listings |
+| `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack) from the `.webp` files; checked in CI by `test/extra-assets.test.mjs` |
 | `ai-bird-art/` | generated art experiment; has its own `requirements.txt` |

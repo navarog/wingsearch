@@ -6,6 +6,7 @@
     "start": "ng serve",
     "build": "ng build",
     "test": "ng test",
+    "test:data": "node --test \"test/**/*.test.mjs\"",
     "test:ci": "ng test --watch=false --browsers=ChromeHeadlessNoSandbox --code-coverage",
     "test:pages": "node --test tools/card-pages/*.test.mjs",
     "lint": "ng lint",
