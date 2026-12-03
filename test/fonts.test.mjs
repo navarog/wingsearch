@@ -24,6 +24,8 @@ function walk(dir, out = []) {
 }
 const files = ['src', 'public'].filter(d => fs.existsSync(path.join(root, d))).flatMap(d => walk(path.join(root, d)));
 const rel = p => path.relative(root, p).split(path.sep).join('/');
+// Build tools and test scripts set text too (link-preview pictures, reports), so the family check reads them as well.
+const codeFiles = [...files, ...['tools', 'scripts', 'e2e'].filter(d => fs.existsSync(path.join(root, d))).flatMap(d => walk(path.join(root, d)))];
 
 // Rows of the credits table: | `file` | font | designer | licence | `licence file` | source |
 function credits() {
@@ -87,7 +89,7 @@ const SYSTEM = new Set(['serif', 'sans-serif', 'monospace', 'cursive', 'fantasy'
 
 test('every font family the code names is defined, loaded from Google Fonts, or a system font', () => {
   const defined = new Set();
-  const sources = files.filter(f => /\.(s?css|jsx?|tsx?|html)$/.test(f) && !/\.test\./.test(f));
+  const sources = codeFiles.filter(f => /\.(s?css|[cm]?jsx?|tsx?|html)$/.test(f) && !/\.test\./.test(f));
   const text = new Map(sources.map(f => [f, fs.readFileSync(f, 'utf8')]));
   for (const [, t] of text) {
     for (const block of t.match(/@font-face\s*\{[^}]*\}/g) || []) {
