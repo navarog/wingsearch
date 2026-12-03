@@ -17,9 +17,18 @@ reload; that a search finds Osprey and clearing it
 restores the list, the brown-power filter removes it, a click opens the detail dialog, a
 `/card/182` deep link opens it too, and switching to German translates the cards. Through
 [fixtures.ts](fixtures.ts) every test also fails on an uncaught error, a console error, a failed
-or 4xx/5xx request for the site's own files, or a request to an analytics host that got past the
-block. The analytics hosts are aborted in every context; the accept test asserts the tag really
-tried to load, so the block is what stopped it.
+or 4xx/5xx request for the site's own files, or a request to any other host. Every request that
+leaves the site is refused in every context, so no test reaches another server, Google's font
+hosts included; the only ones a page may even attempt are the analytics tag's after Accept, and
+the accept test asserts the tag really tried to load, so the block is what stopped it.
+
+[own-origin.spec.ts](own-origin.spec.ts) is about the fonts, which the site serves itself. On a
+first visit, with the filter panel open and then on a card's page, every request made while the
+cookie banner waits must be to the site. Jost, Open Sans, Pangolin and Material Icons must each
+be declared by `@font-face` rules that name the site's own files, be fetched from there, and be
+what the browser actually painted the text with (its own account of the fonts it drew, the one
+DevTools shows as "Rendered Fonts"). In Polish and in Ukrainian the subset files for those
+letters must come from the site too, with no Open Sans or Pangolin text left to a system font.
 
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid, follows a link in one
 of its rulings to another card and walks the history: bird to bird, bird to bonus card, from a card
