@@ -11,7 +11,7 @@ re-checked rather than trusted.
 
 ## 1. How rulings reach a card today
 
-Two kinds of ruling live in `scripts/rulings/rulings.tsv` (580 rows, **no header**,
+Two kinds of ruling live in `scripts/rulings/rulings.tsv` (590 rows, **no header**,
 tab-separated, 5 positional columns):
 
 The notebook reads it as columns `id, general, specific, text, source`:
@@ -25,9 +25,10 @@ The notebook reads it as columns `id, general, specific, text, source`:
 | 4 | `source` | URL, or free text like "Card update pack." |
 
 **58 rows are general** (col 2 blank) and **532 are named**. The 58 general rulings are
-also emitted verbatim to `src/assets/data/general.json` as `{name, text, source}` keyed by
-*position* `0`–`57`, not by ruling id — so you cannot look a general ruling up by id
-there. That file is generated but unused at runtime.
+also emitted verbatim to `src/assets/data/general.json` as `{id, name, text, source}` keyed
+by *position* `0`–`57`, not by ruling id — an id can have more than one row, so it does not
+identify a row. The app reads that file at load (`src/app/store/card-data.ts`): a bird's
+`additionalRulings` in `master.json` is a list of those positions.
 
 Those 58 general rows carry only **54 distinct ids**: `20201003` and `20201116a` appear
 twice each and `20210199a` three times. A predicate is keyed by *id*, so it attaches every
@@ -278,8 +279,8 @@ and was **never validated against cards released after early 2021** (Asia, Ameri
 
 **524 of 707 birds carried at least one `additionalRulings` entry, and 249 of those birds
 did not exist when the predicates were written.** Roughly half of that fan-out was
-unreviewed. It is 644 of 707 birds after the promotions above, at a mean of 2.8 general
-rulings each and a maximum of 8.
+unreviewed. It was 644 of 707 birds after the promotions above; on 2026-12-03 it is 643, at
+a mean of 3.2 general rulings each and a maximum of 9.
 
 That table is the *pre-audit* state, kept because it is what the predicates still generate
 — the audit narrows the result afterwards. See §8 for what it narrowed to.
@@ -498,7 +499,8 @@ translations, artwork and `/card/:id` links are unaffected.
 
 These are the audit's own before/after numbers and are not the current state: the stub
 implementations, the resolved proposals and the promotions of the same day took the fan-out
-to 52 rulings / 2032 attachments, with 63 birds carrying none (§3).
+to 52 rulings / 2032 attachments, with 63 birds carrying none (§3). That held until
+2026-12-03, when the removal of `20260816` made it 51 / 2028 / 64.
 
 The two clean wins were both *resource-kind* errors — the regex could not tell what was
 being drawn or discarded:

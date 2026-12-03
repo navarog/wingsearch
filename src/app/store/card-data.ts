@@ -13,7 +13,7 @@ import GeneralRulingsJson from '../../assets/data/general.json'
  * ruling objects here, once, into the shape the rest of the app already expects. Resolving means the
  * detail dialogs, the rulings view and the specs need to know nothing about it.
  *
- * By index and not by id: three ids carry two general rows each (see `RulingCard.key`).
+ * By index and not by id: three ids carry more than one general row (see `RulingCard.key`).
  */
 export const generalRulings: GeneralRuling[] = Object.values(GeneralRulingsJson)
 
