@@ -31,11 +31,11 @@ const bands = vp => {
 
 // The Bonus Cards Update Pack, a PDF of five core bonus cards the publisher released in 2019
 // (file WS_BonusCards_UpdatePack.pdf, Wingspan_BonusCards_r5), one card per page. These are
-// the scoring lines as printed on those pages.
+// the scoring lines as printed on those pages, for the three cards where the data agrees with
+// it and no other source disagrees. Anatomist and Photographer are on those pages too, but were
+// reprinted with the Asia expansion, and no source at hand shows the reprints' points; see below.
 const UPDATE_PACK = {
   'Oologist': '7 to 8 birds: 3[point]; 9+ birds: 6[point]',
-  'Anatomist': '2 to 3 birds: 3[point]; 4+ birds: 7[point]',
-  'Photographer': '4 to 5 birds: 3[point]; 6+ birds: 6[point]',
   'Rodentologist': '2[point] per bird',
   'Ecologist': '2[point] per bird',
 }
@@ -45,6 +45,28 @@ for (const [name, vp] of Object.entries(UPDATE_PACK)) {
     const card = bonuses.find(c => c['Bonus card'] === name)
     assert.ok(card, `no bonus card named ${name}`)
     assert.equal(card.VP, vp)
+  })
+}
+
+// Unsettled: the sources disagree, so the data is left as it is, and this test fails when
+// someone changes it, so that the change comes with its evidence.
+// - Photographer: the Update Pack prints "6+ birds: 6"; the data has said 7 since 2020. The Asia
+//   expansion reprinted the card with a longer word list, and no source at hand shows the
+//   reprint's points. In 2022 a player asked on the Asia page why the reprinted Anatomist pays 6
+//   for 4+ birds instead of 7, and the publisher answered "7 points is how the card was printed,
+//   so that is the value now", so a reprint can differ from the Update Pack. Danish, Spanish,
+//   French and Dutch print 3 and 6; German and Lithuanian 4 and 7; Portuguese 3 and 7.
+// - Anatomist: the Update Pack and the data say 7 for 4+ birds; the 2022 exchange above leaves
+//   open whether the Asia reprint prints 6. Lithuanian prints 6.
+const UNSETTLED = {
+  1023: ['Photographer', '4 to 5 birds: 3[point]; 6+ birds: 7[point]'],
+  1000: ['Anatomist', '2 to 3 birds: 3[point]; 4+ birds: 7[point]'],
+}
+
+for (const [id, [name, vp]] of Object.entries(UNSETTLED)) {
+  test(`${name}'s points stay as they are until a printed card settles them`, () => {
+    assert.equal(byId[id]?.['Bonus card'], name)
+    assert.equal(byId[id].VP, vp)
   })
 }
 
@@ -76,18 +98,15 @@ test('the score bands of a bonus card do not overlap, and pay more as they go up
 })
 
 // A translation whose bird counts are the same as the English card's prints the English
-// points too, unless the local edition printed something else. Portuguese repeated an old
-// English 7 for Photographer and was corrected with it. Every entry below differs from the
-// English card and has not been checked against a printed card in that language; each is
-// either a local printing or a mistake in the sheet.
+// points too, unless the local edition printed something else. Every entry below differs from
+// the English card and has not been checked against a printed card in that language; each is
+// either a local printing or a mistake in the sheet. The unsettled cards above are left out:
+// while English itself is in doubt, a translation that disagrees with it proves nothing.
 const TRANSLATION_EXCEPTIONS = {
   'de 1009': 'Diet Specialist: 8 points for 4+ birds, English 6',
-  'de 1023': 'Photographer: 4 and 7 points, English 3 and 6',
   'de 1040': 'Endangered Species Protector: the VP cell holds explanatory text',
   'fr 1008': 'Citizen Scientist: 7 points for 7+ birds, English 6',
-  'lt 1000': 'Anatomist: 6 points for 4+ birds, English 7',
   'lt 1017': 'Historian: 3 points per bird, English 2',
-  'lt 1023': 'Photographer: 4 and 7 points, English 3 and 6',
   'pl 1007': 'Cartographer: 8 points for 4+ birds, English 7',
   'pt 1016': 'Forester: 5 points for 5 birds, English 8',
 }
@@ -102,7 +121,7 @@ test('a translation that keeps the English bird counts keeps the English points'
     const lang = file.slice(0, -'.json'.length)
     for (const [id, card] of Object.entries(load(`i18n/${file}`).bonuses ?? {})) {
       const english = byId[id]?.VP
-      if (!card.VP || !english) continue
+      if (!card.VP || !english || UNSETTLED[id]) continue
       if (countsOf(card.VP).join() !== countsOf(english).join()) continue
       const key = `${lang} ${id}`
       const differs = pointsOf(card.VP).join() !== pointsOf(english).join()
@@ -131,15 +150,16 @@ test('no English card text has a raw line break (the app needs <br>)', () => {
   assert.deepEqual(bad, [])
 })
 
-// Wingspan Pocket has its own cards and its own main actions; wingsearch carries neither. Its
-// lay eggs action puts eggs on different birds, and a ruling taken from the Pocket page once
-// told Wingspan players that their lay eggs action did too. The base rulebook (p. 8) says the
-// opposite: "You can lay eggs on any combination of birds (including all on 1 bird)".
-// So every ruling sourced from that page is listed here, after its text was read against the
-// Wingspan rulebook. A new one fails until someone has done the same.
+// Wingspan Pocket has its own cards, its own main actions and no birdfeeder; wingsearch carries
+// none of them. Both rulings once taken from the Pocket page were wrong for Wingspan. One told
+// Wingspan players that their lay eggs action puts eggs on different birds, which is Pocket's
+// action; the base rulebook (p. 8) says "You can lay eggs on any combination of birds (including
+// all on 1 bird)". It is kept for its second sentence, which is true in both games. The other,
+// 20260816, turned an answer about Pocket's food decks into a rule about the birdfeeder, and was
+// removed (rejections.json). So every ruling sourced from that page is listed here, after its
+// text was read against the Wingspan rulebook. A new one fails until someone has done the same.
 const POCKET_RULINGS_READ = {
   '20260814': 'When a power lets you lay more than one [egg], you may lay them all on the same bird, up to that bird\'s [egg] limit.',
-  '20260816': 'When a power tells you to gain more than one specific type of food from the birdfeeder, gain only the types actually in the birdfeeder; the food that is not there is simply not gained, and the birdfeeder is not reset or refilled to look for it.',
 }
 
 test('every ruling taken from the Wingspan Pocket page has been read against the Wingspan rules', () => {
@@ -155,5 +175,15 @@ test('no ruling says the lay eggs action puts eggs on different birds', () => {
     ...[...birds, ...hummingbirds, ...bonuses].flatMap(card => (card.rulings ?? []).map(r => [r.id, r.text])),
   ]
   const bad = texts.filter(([, text]) => /different birds/i.test(text) && /lay eggs action/i.test(text))
+  assert.deepEqual(bad, [])
+})
+
+test('no ruling cites a comment that rejections.json records as unpublishable', () => {
+  const { rejections } = JSON.parse(readFileSync(new URL('../scripts/rulings/rejections.json', import.meta.url), 'utf8'))
+  assert.ok(rejections.length > 30, `only ${rejections.length} rejections; did the file change shape?`)
+  const rejected = new Set(rejections.map(r => r.comment).filter(Boolean))
+  const bad = rulingsTsv.split('\n').map(line => line.split('\t'))
+    .filter(row => rejected.has(/#comment-(\d+)/.exec(row[4] ?? '')?.[1]))
+    .map(row => `${row[0]} ${row[1] || row[2]}: ${row[4]}`)
   assert.deepEqual(bad, [])
 })

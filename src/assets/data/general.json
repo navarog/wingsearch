@@ -234,120 +234,114 @@
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-pocket\/comment-page-6\/#comment-168218"
   },
   "39":{
-    "id":"20260816",
-    "name":"Gaining specific foods from the birdfeeder",
-    "text":"When a power tells you to gain more than one specific type of food from the birdfeeder, gain only the types actually in the birdfeeder; the food that is not there is simply not gained, and the birdfeeder is not reset or refilled to look for it.",
-    "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-pocket\/comment-page-6\/#comment-168532"
-  },
-  "40":{
     "id":"20221116",
     "name":"Drawn cards enter your hand",
     "text":"[card] you draw enter your hand immediately, so a [card] you have just drawn is eligible when a power tells you to discard a [card] from your hand.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-51\/#comment-56989"
   },
-  "41":{
+  "40":{
     "id":"20231228",
     "name":"Wingspan of flightless birds",
     "text":"A bird with a [star] wingspan has no printed wingspan. Per page 3 of the <i>Oceania<\/i> rulebook, treat its wingspan as any length you want it to be, whether for an end-of-round goal, a bonus card, or a power that looks at wingspan.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-64\/#comment-65152"
   },
-  "42":{
+  "41":{
     "id":"20221013",
     "name":"Wild wingspan",
     "text":"A [star] wingspan is wild for each bonus card separately, in the same way a [wild] nest can act as a different nest type for each bonus card, goal or power. <strong applink=\"\/card\/286\">Emu<\/strong> can count as a mid-sized wingspan for <strong applink=\"\/card\/1035\">Grassland Data Analyst<\/strong> and as a wingspan over 65 cm for <strong applink=\"\/card\/1018\">Large Bird Specialist<\/strong> at the same time.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-oceania-expansion\/comment-page-36\/#comment-55544"
   },
-  "43":{
+  "42":{
     "id":"20240713",
     "name":"Rerolling dice",
     "text":"Unless a card says otherwise, the birdfeeder [die] are rerolled in exactly two situations: when the birdfeeder is empty of [die], refill it immediately by rolling all 5; and when a player is about to gain food and every [die] in the birdfeeder shows the same face, that player may refill it by rolling all 5. There is no default option to pay food to reset the birdfeeder.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-69\/#comment-71887"
   },
-  "44":{
+  "43":{
     "id":"20200413",
     "name":"Tucking",
     "text":"There is no limit to the number of [card] that may be tucked behind a bird.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-16\/#comment-37939"
   },
-  "45":{
+  "44":{
     "id":"20210830",
     "name":"Rolling dice outside the birdfeeder",
     "text":"Powers that say <i>\"Roll all dice not in birdfeeder\"<\/i> are always resolved outside of the birdfeeder: do not roll those dice back into the birdfeeder, and consider only the dice rolled outside it, not the dice sitting in the birdfeeder. If there are no dice outside the birdfeeder, the power has no dice to roll and gains nothing.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-36\/#comment-47869"
   },
-  "46":{
+  "45":{
     "id":"20210830b",
     "name":"When Played",
     "text":"A <i>\"When Played\"<\/i> power resolves only after the bird has been played, so the bird's cost must be paid first\u2014you cannot use <strong applink=\"\/card\/53\">Brown Pelican<\/strong>'s power to gain the [fish] needed to pay for it.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-36\/#comment-47869"
   },
-  "47":{
+  "46":{
     "id":"20210830c",
     "name":"Ties",
     "text":"When a power refers to the <i>\"player(s) with the fewest\"<\/i> something, the <i>\"(s)\"<\/i> means that if several players are tied for the fewest, they all gain the benefit.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-36\/#comment-47869"
   },
-  "48":{
+  "47":{
     "id":"20210830d",
     "name":"Laying eggs with bird powers",
     "text":"[egg] laid by a bird power must always be placed on a nest with available space; you may not hold [egg] to the side of your player mat.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-36\/#comment-47869"
   },
-  "49":{
+  "48":{
     "id":"20200504",
     "name":"Rolling dice outside the birdfeeder",
     "text":"When the birdfeeder becomes empty, all 5 [die] are immediately refilled and rerolled before anything else happens, so a power that rolls the dice not in the birdfeeder can roll at most 4 of them.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-18\/#comment-38364"
   },
-  "50":{
+  "49":{
     "id":"20220429",
     "name":"Drawing cards",
     "text":"A power that says <i>\"Look at a [card] from the deck\"<\/i> must use the top card of the deck; a face-up card from the bird tray may not be used.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-46\/#comment-52245"
   },
-  "51":{
+  "50":{
     "id":"20220429b",
     "name":"Drawing cards",
     "text":"A power that says <i>\"Draw [card]\"<\/i> without naming a source lets you take either a face-up [card] from the bird tray or the top [card] of the deck. (Contrast <strong applink=\"\/card\/136\">Great Horned Owl<\/strong>, whose <i>\"Look at a [card] from the deck\"<\/i> must use the top card of the deck.)",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-46\/#comment-52245"
   },
-  "52":{
+  "51":{
     "id":"20260503",
     "name":"Caching",
     "text":"A <i>\"you may cache\"<\/i> power is literal and the <i>\"may\"<\/i> is a genuine choice: food you gain goes to your personal supply, and you may instead choose to cache any or all of it on this bird, where it scores 1 point at the end of the game instead of being available to spend.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-80\/#comment-155493"
   },
-  "53":{
+  "52":{
     "id":"20190617",
     "name":"Food cost of bird powers",
     "text":"Paying 2 food of one type in place of 1 food of another type applies only when playing a bird; it cannot pay a food cost inside a bird's power, such as discarding 1 [seed] for <strong applink=\"\/card\/60\">Canada Goose<\/strong>.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-5\/#comment-33198"
   },
-  "54":{
+  "53":{
     "id":"20220516",
     "name":"Nectar",
     "text":"[nectar] is not wild for a bird power that names a specific food type: <strong applink=\"\/card\/60\">Canada Goose<\/strong> requires discarding a [seed], and [nectar] may not be discarded instead. [nectar] is wild only when paying food to play a bird, using an <i>\"any food\"<\/i> bird power, or upgrading an action.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-43\/#comment-52571"
   },
-  "55":{
+  "54":{
     "id":"20220326",
     "name":"Powers",
     "text":"Activating a bird power is optional, including a teal (round end) or pink (once between turns) power. A player may decline to activate one\u2014for example, to avoid laying [egg] on a bird when the end-of-round goal counts birds with no [egg].",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/wingspan-european-expansion\/comment-page-9\/#comment-51436"
   },
-  "56":{
+  "55":{
     "id":"20230827",
     "name":"Powers",
     "text":"Powers that refer to types of birds (e.g., <strong applink=\"\/card\/64\">Carrion Crow<\/strong>, which caches 1 [rodent] for each [predator] a player has) always refer to birds played on a player mat, never to birds in hand.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-60\/#comment-62523"
   },
-  "57":{
+  "56":{
     "id":"20200423b",
     "name":"Food cost of bird powers",
     "text":"The food a power tells you to discard is a cost, not something you may substitute or skip: if you cannot pay it you cannot use the power, and you may not take the benefit without paying\u2014no [seed], no tuck for <strong applink=\"\/card\/215\">Sandhill Crane<\/strong>.",
     "source":"https:\/\/stonemaiergames.com\/games\/wingspan\/rules\/comment-page-17\/#comment-38179"
   },
-  "58":{
+  "57":{
     "id":"20221121b",
     "name":"Powers",
     "text":"Any player may decline a benefit, whether it comes from their own power or from another player's power. Having food stolen is not a benefit, so a player being stolen from has no choice.",

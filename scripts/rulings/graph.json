@@ -478,8 +478,7 @@
     "20251220@Australian Owlet-Nightjar",
     "20251220@Laughing Gull",
     "20260217@California Scrub-Jay",
-    "20260731@Red-Legged Seriema",
-    "20260816@Gaining specific foods from the birdfeeder"
+    "20260731@Red-Legged Seriema"
    ]
   },
   "beak-direction": {
@@ -12315,24 +12314,6 @@
    "settled": false,
    "contradicts": []
   },
-  "20260816@Gaining specific foods from the birdfeeder": {
-   "ruling_id": "20260816",
-   "card": null,
-   "topic": "Gaining specific foods from the birdfeeder",
-   "text": "When a power tells you to gain more than one specific type of food from the birdfeeder, gain only the types actually in the birdfeeder; the food that is not there is simply not gained, and the birdfeeder is not reset or refilled to look for it.",
-   "source": "https://stonemaiergames.com/games/wingspan/wingspan-pocket/comment-page-6/#comment-168532",
-   "source_kind": "stonemaier",
-   "author": "Jamey Stegmaier",
-   "date": "2026-08-16",
-   "mentions": [],
-   "concepts": [
-    "birdfeeder"
-   ],
-   "verified": null,
-   "verified_confidence": null,
-   "settled": false,
-   "contradicts": []
-  },
   "20221116@Drawn cards enter your hand": {
    "ruling_id": "20221116",
    "card": null,
@@ -15013,9 +14994,8 @@
    "habitats": [
     "Wetland"
    ],
-   "general_rulings": 4,
+   "general_rulings": 3,
    "general_texts": [
-    "When a power tells you to gain more than one specific type of food from the birdfeeder, gain only the types actually in the birdfeeder; the food that is not there is simply not gained, and the birdfeeder is not reset or refilled to look for it.",
     "Teal ROUND END powers trigger at the end of every round after the bird is played, not only the round in which it was played, so a bird played in round 1 may activate its round end power up to 4 times.",
     "Each player chooses the order in which they activate their own round end (teal) powers.",
     "Activating a bird power is optional, including a teal (round end) or pink (once between turns) power. A player may decline to activate one—for example, to avoid laying [egg] on a bird when the end-of-round goal counts birds with no [egg]."
@@ -24132,9 +24112,8 @@
     "Grassland",
     "Wetland"
    ],
-   "general_rulings": 4,
+   "general_rulings": 3,
    "general_texts": [
-    "When a power tells you to gain more than one specific type of food from the birdfeeder, gain only the types actually in the birdfeeder; the food that is not there is simply not gained, and the birdfeeder is not reset or refilled to look for it.",
     "Teal ROUND END powers trigger at the end of every round after the bird is played, not only the round in which it was played, so a bird played in round 1 may activate its round end power up to 4 times.",
     "Each player chooses the order in which they activate their own round end (teal) powers.",
     "Activating a bird power is optional, including a teal (round end) or pink (once between turns) power. A player may decline to activate one—for example, to avoid laying [egg] on a bird when the end-of-round goal counts birds with no [egg]."
@@ -24988,9 +24967,8 @@
    "habitats": [
     "Forest"
    ],
-   "general_rulings": 7,
+   "general_rulings": 6,
    "general_texts": [
-    "When a power tells you to gain more than one specific type of food from the birdfeeder, gain only the types actually in the birdfeeder; the food that is not there is simply not gained, and the birdfeeder is not reset or refilled to look for it.",
     "Regular reroll rules apply whenever you have the opportunity to gain food from the birdfeeder: whenever you go to the birdfeeder to gain food for any reason—caching included, and including a power that gains 1 [die] or that gains a specific food <i>\"if available\"</i>—you may reroll if all the [die] in the birdfeeder show the same face. A single remaining [die] trivially shows the same face, so it may be rerolled. You may also take fewer food than the birdfeeder offers and reroll before choosing the next.",
     "Unless a card says otherwise, the birdfeeder [die] are rerolled in exactly two situations: when the birdfeeder is empty of [die], refill it immediately by rolling all 5; and when a player is about to gain food and every [die] in the birdfeeder shows the same face, that player may refill it by rolling all 5. There is no default option to pay food to reset the birdfeeder.",
     "When a bird power has each player make a selection, all players make their selections in turn order; the active player then carries on activating the remaining brown powers in that habitat until their turn ends.",
@@ -27148,10 +27126,8 @@
     "Forest",
     "Grassland"
    ],
-   "general_rulings": 1,
-   "general_texts": [
-    "When a power tells you to gain more than one specific type of food from the birdfeeder, gain only the types actually in the birdfeeder; the food that is not there is simply not gained, and the birdfeeder is not reset or refilled to look for it."
-   ],
+   "general_rulings": 0,
+   "general_texts": [],
    "rulings": [
     "20251105@Western Screech-Owl"
    ],

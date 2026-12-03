@@ -6,7 +6,7 @@ import GeneralRulingsJson from '../../assets/data/general.json'
  * The one place that knows the on-disk shape of the card data, so that the difference between what the
  * notebook writes and what the app reads lives here rather than in the reducer.
  *
- * There is one such difference. A general ruling reaches many birds -- the 59 of them cover 2564 birds
+ * There is one such difference. A general ruling reaches many birds -- the 58 of them cover 2028 birds
  * between them -- and master.json used to carry a full copy of the text on every bird it reached: 628KB
  * of the file, 67KB of it gzipped, because gzip's 32KB window cannot see one copy from the next. Each
  * bird now holds the *row index* of each general ruling that reaches it, and they are resolved back into
@@ -22,7 +22,7 @@ export const birdCards: BirdCard[] = BirdCardsJson.map(card => ({
     ...card,
     // One object per general ruling, shared by every bird that carries it. Nothing mutates a ruling
     // (`setLanguage` rebuilds cards but leaves rulings in English), and the rulings view groups by id
-    // and text rather than by identity, so sharing is invisible -- it just costs 59 objects instead of
-    // 2564.
+    // and text rather than by identity, so sharing is invisible -- it just costs 58 objects instead of
+    // 2028.
     additionalRulings: card.additionalRulings.map(index => generalRulings[index]),
 }))
