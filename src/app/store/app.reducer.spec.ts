@@ -724,8 +724,14 @@ describe('appReducer', () => {
 
       const german = translate(english)
 
-      expect(matchedIds(german)).not.toContain(OSPREY)
-      expect(matchedIds(search({ main: 'Fischadler' }, german))).toContain(OSPREY)
+      // The translated index does not know the English name, so the query finds nothing, and what is
+      // shown is a name suggestion -- English names are suggested in every language (name-suggest.ts).
+      // Before suggestions existed this asserted the result no longer contained Osprey at all.
+      expect(german.suggestionsFor).toBe('Osprey')
+      expect(matchedIds(german)).toEqual([OSPREY])
+      const fischadler = search({ main: 'Fischadler' }, german)
+      expect(matchedIds(fischadler)).toContain(OSPREY)
+      expect(fischadler.suggestionsFor).toBeNull()
     })
   })
 

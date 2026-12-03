@@ -1,11 +1,17 @@
+import { Suggestion } from './name-suggest'
+
 export interface AppState {
     birdCards: BirdCard[]
     bonusCards: BonusCard[]
     search: {
         birdCards: any
         bonusCards: any
+        names: { suggest: (query: string, limit: number) => Suggestion[] }
     }
     query: SearchQuery
+    // The query the displayed cards were guessed for, when it matched nothing and they are the closest
+    // names instead (see name-suggest.ts); null when they are what the query found.
+    suggestionsFor: string | null
     // No `rulingCards` beside these: the rulings corpus is derived from them and memoized in rulings.ts
     // rather than stored, so that a view which is off by default costs nothing until it is switched on.
     displayedCards: (BirdCard | BonusCard | RulingCard)[]

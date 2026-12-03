@@ -21,11 +21,16 @@ import BonusCards from '../../assets/data/bonus.json'
 import HummingbirdCards from '../../assets/data/hummingbirds.json'
 import Parameters from '../../assets/data/parameters.json'
 import { birdCardsSearch, bonusCardsSearch } from './cards-search'
+import { nameSuggester, Suggestion } from './name-suggest'
 import { restrictRuling, rulingCorpus } from './rulings'
 import { bonusSearchMap, dynamicPercentage } from './bonus-search-map'
 import { CookiesService } from '../cookies.service'
 
 const SLICE_WINDOW = 18
+
+// One row of the widest grid. On the typo set the intended card is first 78% of the time and in the
+// first six 91% (typo-search.spec.ts), and on average fewer than two names come close enough to show.
+const SUGGESTION_LIMIT = 6
 
 const BirdCardsWithHummingbirds = [...BirdCards, ...HummingbirdCards]
 
@@ -33,6 +38,18 @@ const BirdCardsWithHummingbirds = [...BirdCards, ...HummingbirdCards]
 const englishBirdCardsMap: BirdCard[] = BirdCardsWithHummingbirds.reduce((acc, card) => ({ ...acc, [card.id]: card }), {})
 // @ts-ignore
 const englishBonusCardsMap: BonusCard[] = BonusCards.reduce((acc, card) => ({ ...acc, [card.id]: card }), {})
+
+/**
+ * The names a misspelled query is compared with: each card's name in the language in use and its English
+ * name. English as well because the site's own default is English and a player reading translated cards
+ * may still know the bird by its English name -- on the typo set's translated cards, typing the English
+ * name finds the card 158 times in 160 with it and 5 without. Scientific names were measured too and left
+ * out: no gain on the typo set, one more false suggestion (`migrate`), and twice the time per query.
+ */
+const nameSearch = (cards: BirdCard[]) => nameSuggester(cards.map(card => ({
+    id: card.id,
+    names: [card['Common name'], englishBirdCardsMap[card.id]['Common name']],
+})))
 
 const calculateDisplayedStats = (cards: (BirdCard | BonusCard | RulingCard)[]): DisplayedStats => {
 
@@ -124,7 +141,10 @@ export const initialState: AppState = {
         birdCards: birdCardsSearch(BirdCardsWithHummingbirds),
         // @ts-ignore
         bonusCards: bonusCardsSearch(BonusCards),
+        // @ts-ignore
+        names: nameSearch(BirdCardsWithHummingbirds),
     },
+    suggestionsFor: null,
     // @ts-ignore
     displayedCards: BirdCardsWithHummingbirds.concat(BonusCards).slice(0, SLICE_WINDOW),
     // @ts-ignore
@@ -196,7 +216,7 @@ const matchingRulings = (
  * filter listing whichever birds qualified in the language you came *from* (issue #38).
  */
 const applySearch = (state: AppState, query: SearchQuery): AppState => {
-    let displayedCards = Array.from(new Set([
+    const textMatches = Array.from(new Set([
         'Common name',
         'Scientific name',
         'Power text',
@@ -209,6 +229,49 @@ const applySearch = (state: AppState, query: SearchQuery): AppState => {
         ]
     }, [])))
 
+    const narrowed = narrowResults(state, query, textMatches, false)
+    let displayedCards = narrowed.cards
+
+    // A query that matched no card text at all is most often a misspelled name (`ospray`), so offer the
+    // cards whose names are closest -- through the same filters, so a guess is never a card the player
+    // has filtered out. Only here, when the result would otherwise be empty: a query that finds anything
+    // shows exactly what it always did. See name-suggest.ts.
+    let suggestionsFor: string = null
+    if (!displayedCards.length && !narrowed.textHits && query.main) {
+        const byId = new Map<number, BirdCard>(state.birdCards.map(card => [card.id, card]))
+        const guesses = state.search.names.suggest(query.main, SUGGESTION_LIMIT)
+            .map((suggestion: Suggestion) => byId.get(suggestion.id))
+        displayedCards = narrowResults(state, query, guesses, true).cards
+        if (displayedCards.length)
+            suggestionsFor = query.main
+    }
+
+    const displayedStats = calculateDisplayedStats(displayedCards)
+
+    const displayedCardsHidden = displayedCards.slice(SLICE_WINDOW)
+    displayedCards = displayedCards.slice(0, SLICE_WINDOW)
+
+    return {
+        ...state, query, displayedCards, displayedCardsHidden, displayedStats, scrollDisabled: false, expansion: query.expansion,
+        suggestionsFor,
+    }
+}
+
+/**
+ * Everything `applySearch` does after the bird text search: the bonus card branch, the attribute filters
+ * and the rulings, in that order. `textHits` counts what the text query matched before any filter, which
+ * is how a query that found nothing is told apart from one whose matches were all filtered away.
+ * `guessing` is set when `textMatches` are name suggestions rather than search hits, and only skips the
+ * bonus card text search, which has already found nothing for this query.
+ */
+const narrowResults = (
+    state: AppState, query: SearchQuery, textMatches: (BirdCard | BonusCard)[], guessing: boolean
+): { cards: (BirdCard | BonusCard | RulingCard)[], textHits: number } => {
+    // `any`, as it was when this was the body of applySearch: the filters below read fields that only
+    // some of the card types have.
+    let displayedCards: any[] = textMatches
+    let textHits = textMatches.length
+
     if (!displayedCards.length && !query.main) {
         // @ts-ignore
         displayedCards = state.birdCards.concat(state.bonusCards.map(dynamicPercentage(state.birdCards, query.expansion)))
@@ -220,7 +283,7 @@ const applySearch = (state: AppState, query: SearchQuery): AppState => {
         displayedCards = displayedCards.filter(isBirdOrHummingbirdCard)
             .filter(card => bonusCards.reduce((acc, val) => acc && bonusSearchMap[val.id].callbackfn(card), true)
         )
-    } else {
+    } else if (!guessing) {
         const bonusCards = Array.from(new Set([
             'Bonus card',
             'Condition',
@@ -234,6 +297,7 @@ const applySearch = (state: AppState, query: SearchQuery): AppState => {
             ]
         }, [])))
 
+        textHits += bonusCards.length
         displayedCards = displayedCards.concat(bonusCards.map(dynamicPercentage(state.birdCards, query.expansion)))
     }
 
@@ -329,16 +393,15 @@ const applySearch = (state: AppState, query: SearchQuery): AppState => {
         || (isHummingbirdCard(card) && query.stats.hummingbirds)
     )
 
-    if (query.stats.rulings)
-        displayedCards = matchingRulings(state, query, matchedCards, [...allowedExpansions, ...allowedPromoPacks])
-            .concat(displayedCards)
+    if (query.stats.rulings) {
+        const rulings = matchingRulings(state, query, matchedCards, [...allowedExpansions, ...allowedPromoPacks])
+        // A ruling whose own text matches is a hit for the query like any card: nothing to guess at.
+        if (!guessing)
+            textHits += rulings.length
+        displayedCards = rulings.concat(displayedCards)
+    }
 
-    const displayedStats = calculateDisplayedStats(displayedCards)
-
-    const displayedCardsHidden = displayedCards.slice(SLICE_WINDOW)
-    displayedCards = displayedCards.slice(0, SLICE_WINDOW)
-
-    return { ...state, query, displayedCards, displayedCardsHidden, displayedStats, scrollDisabled: false, expansion: query.expansion }
+    return { cards: displayedCards, textHits }
 }
 
 const reducer = createReducer(
@@ -433,7 +496,7 @@ const reducer = createReducer(
             ...state,
             birdCards,
             bonusCards,
-            search: { birdCards: birdCardsSearch(birdCards), bonusCards: bonusCardsSearch(bonusCards) },
+            search: { birdCards: birdCardsSearch(birdCards), bonusCards: bonusCardsSearch(bonusCards), names: nameSearch(birdCards) },
             activeBonusCards: bonusCards.filter(b => state.activeBonusCards.find(ab => b.id === ab.id)),
             translatedContent: action.payload.other,
             parameters: action.payload.parameters,
@@ -453,8 +516,14 @@ const reducer = createReducer(
             birdCards: BirdCardsWithHummingbirds,
             // @ts-ignore
             bonusCards: BonusCards,
-            // @ts-ignore
-            search: { birdCards: birdCardsSearch(BirdCardsWithHummingbirds), bonusCards: bonusCardsSearch(BonusCards) },
+            search: {
+                // @ts-ignore
+                birdCards: birdCardsSearch(BirdCardsWithHummingbirds),
+                // @ts-ignore
+                bonusCards: bonusCardsSearch(BonusCards),
+                // @ts-ignore
+                names: nameSearch(BirdCardsWithHummingbirds),
+            },
             // @ts-ignore
             activeBonusCards: BonusCards.filter(eb => state.activeBonusCards.find(b => b.id === eb.id)),
             translatedContent: {},
