@@ -28,7 +28,7 @@ const SET_NAMES = {
   core: 'Base game',
   european: 'European expansion',
   oceania: 'Oceania expansion',
-  asia: 'Asia',
+  asia: 'Wingspan Asia',
   americas: 'Americas expansion',
   promoAsia: 'Additional Asian Avians promo pack',
   promoCA: 'Birds of Canada promo pack',
@@ -72,16 +72,37 @@ export function escapeHtml(text) {
 }
 
 // `[egg]` and friends are icon markers that IconizePipe turns into pictures. Here they become the
-// word itself, which is what the icon's alt text says too.
+// word itself, which is what the icon's alt text says too. On the cards an icon often sits right
+// against a number (`3[point]`), so a marker glued to the text before it gets a space, and a
+// countable one after a number agrees with it: "3 points", "1 point", "lay 2 eggs", "2 dice".
 export function markersToWords(text) {
-  return String(text ?? '').replace(/\[([a-z_-]+)\]/g, (_, name) => name.replace(/[_-]/g, ' '))
+  return String(text ?? '')
+    .replace(/\b(\d+)\s*\[(point|egg|card|die)\]/g, (_, n, word) => count(Number(n), word))
+    .replace(/([^\s(/>])\[(?=[a-z_-]+\])/g, '$1 [')
+    .replace(/\[([a-z_-]+)\]/g, (_, name) => name.replace(/[_-]/g, ' '))
 }
 
+const PLURALS = { die: 'dice' }
+
+export function count(n, word) {
+  return `${n} ${n === 1 ? word : PLURALS[word] || word + 's'}`
+}
+
+// "the European expansion", but "Wingspan Asia", which is a game of its own.
+function fromSet(set) {
+  return set.startsWith('Wingspan') ? set : 'the ' + (set === 'Base game' ? 'base game' : set)
+}
+
+// Two bonus cards' conditions are a table; flattened, it reads "Eaglet: 2 or 3 points; Eagle: …".
 export function plainText(text) {
   return markersToWords(text)
+    .replace(/<\/t[hd]>\s*<t[hd]>/gi, ': ')
+    .replace(/<\/(tr|th)>/gi, '; ')
     .replace(/<[^>]*>/g, ' ')
     .replace(/&nbsp;/g, ' ')
     .replace(/\s+/g, ' ')
+    .replace(/\s*;\s*(;\s*)*$/, '')
+    .replace(/\s+([;:,.])/g, '$1')
     .trim()
 }
 
@@ -92,11 +113,16 @@ function richText(text) {
     .join('')
 }
 
-// "[automa] Rare Species Lister" reads better as "Rare Species Lister (Automa)".
+// "[automa] Rare Species Lister" reads better as "Rare Species Lister (Automa)", and the one
+// "[Fan Made] …" card in the data says so after its name rather than before it.
+const AUTOMA = /^\s*\[automa\]\s*/
+const FAN_MADE = /^\s*\[Fan Made\]\s*/i
+
 function bonusName(card) {
   const name = card['Bonus card']
-  const automa = /^\s*\[automa\]\s*/
-  return automa.test(name) ? name.replace(automa, '') + ' (Automa)' : plainText(name)
+  if (AUTOMA.test(name)) return name.replace(AUTOMA, '') + ' (Automa)'
+  if (FAN_MADE.test(name)) return name.replace(FAN_MADE, '') + ' (fan-made)'
+  return plainText(name)
 }
 
 function setName(card) {
@@ -132,17 +158,19 @@ export function describeCard(card) {
 
   if (card.CardType === 'Bonus') {
     const name = bonusName(card)
+    const fanMade = FAN_MADE.test(card['Bonus card'])
     const condition = plainText(card.Condition)
     const scoring = plainText(card.VP)
+    const what = fanMade ? 'a fan-made Wingspan bonus card, not an official one' : `a Wingspan bonus card from ${fromSet(set)}`
     return {
       id: card.id,
       name,
-      kind: 'bonus card',
+      kind: fanMade ? 'bonus card (fan-made)' : 'bonus card',
       title: `${name} – Wingspan bonus card | Wingsearch`,
-      description: truncate(`${name}, a Wingspan bonus card from the ${set}. ${condition}.`
+      description: truncate(`${name}, ${what}. ${condition}.`
         + (scoring ? ` Scoring: ${scoring}.` : ''), 300).replace(/\.\./g, '.'),
       subtitle: null,
-      facts: [['From', set], ['Scoring', richText(card.VP)]].filter(([, v]) => v),
+      facts: [['From', fanMade ? 'Fan-made, not an official card' : set], ['Scoring', richText(card.VP)]].filter(([, v]) => v),
       paragraphs: [richText(card.Condition), richText(card['Explanatory text'])].filter(Boolean),
       flavor: null,
     }
@@ -158,7 +186,7 @@ export function describeCard(card) {
       name,
       kind: 'hummingbird card',
       title: `${name} – Wingspan hummingbird card | Wingsearch`,
-      description: truncate(`${name} (${latin}), a Wingspan hummingbird card from the ${set}. `
+      description: truncate(`${name} (${latin}), a Wingspan hummingbird card from ${fromSet(set)}. `
         + `Group: ${card.Group}. Benefit: ${benefit}.`, 300),
       subtitle: latin,
       facts: [['From', set], ['Group', escapeHtml(card.Group)], ['Benefit', escapeHtml(benefit)]],
@@ -178,8 +206,8 @@ export function describeCard(card) {
     name,
     kind: 'bird card',
     title: `${name} – Wingspan bird card | Wingsearch`,
-    description: truncate(`${name} (${latin}), a Wingspan bird card from the ${set}. `
-      + `Habitat: ${where}. ${card['Victory points']} points, ${nest}, ${card['Egg limit']} eggs, `
+    description: truncate(`${name} (${latin}), a Wingspan bird card from ${fromSet(set)}. `
+      + `Habitat: ${where}. ${count(card['Victory points'], 'point')}, ${nest}, ${count(card['Egg limit'], 'egg')}, `
       + `${wingspan} wingspan, costs ${foodCost(card)}. ${power}`, 300),
     subtitle: latin,
     facts: [

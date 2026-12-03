@@ -21,7 +21,7 @@ assert.ok(existsSync(join(dist, 'index.html')), `no build at ${dist}; run npm ru
 // The ids come from the committed source data, not from the build, so a build that dropped a
 // card from its own copy of the data would still be caught.
 const cards = loadCards(join(root, 'src', 'assets', 'data'))
-const nameOf = card => card['Common name'] || card['Bonus card'].replace(/^\[automa\]\s*/, '')
+const nameOf = card => card['Common name'] || card['Bonus card'].replace(/^\[(automa|Fan Made)\]\s*/i, '')
 const shell = read('index.html')
 const base = shell.match(/<base href="([^"]*)">/)[1]
 // A missing page reads as empty, so the tests below report it instead of the whole file crashing.

@@ -6,6 +6,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { join, dirname } from 'node:path'
+import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import {
   SITE, loadCards, describeCard, renderPage, renderSitemap, renderRobots, escapeHtml, markersToWords, cardUrl,
@@ -46,12 +47,38 @@ test('descriptions are plain text of a sensible length', () => {
     const { description, id } = describeCard(card)
     assert.ok(description.length >= 40 && description.length <= 300, `${id}: ${description.length} chars`)
     assert.doesNotMatch(description, /[<>]|\[[a-z_-]+\]|undefined|null/, `${id}: ${description}`)
+    // A marker glued to a number used to come out as "3point"; counts agree with their noun.
+    assert.doesNotMatch(description, /\d(points?|eggs?|cards?)\b|\b1 (points|eggs)\b|\b(0|[2-9]|\d\d+) (point|egg)\b/, `${id}: ${description}`)
+    assert.doesNotMatch(description, /from the Wingspan|from the Asia/, `${id}: ${description}`)
   }
+})
+
+test('bonus scoring reads as points, and the table conditions read as a list', () => {
+  const describe = id => describeCard(cards.find(c => c.id === id)).description
+  assert.match(describe(1000), /Scoring: 2 to 3 birds: 3 points; 4\+ birds: 7 points\.$/)
+  assert.match(describe(1050), /from Wingspan Asia\. Difficulty: Birds that are worth; Eaglet: 2 or 3 points; Eagle: 3 or 4 points;/)
+})
+
+test('the fan-made bonus card says so, and does not claim a set', () => {
+  const info = describeCard(cards.find(c => /^\[Fan Made\]/.test(c['Bonus card'] || '')))
+  assert.equal(info.name, 'Caprimulgiform Specialist (fan-made)')
+  assert.match(info.description, /a fan-made Wingspan bonus card, not an official one\./)
+  assert.doesNotMatch(info.description, /base game/)
+})
+
+// The app puts this title back once the person leaves the card a card page was served for.
+test('the home title the app restores is the title of src/index.html', () => {
+  const index = readFileSync(join(root, 'src', 'index.html'), 'utf8').match(/<title>([^<]*)<\/title>/)[1]
+  const display = readFileSync(join(root, 'src', 'app', 'display', 'display.component.ts'), 'utf8')
+  assert.equal(display.match(/export const HOME_TITLE = '([^']*)'/)[1], index)
 })
 
 test('icon markers become words', () => {
   assert.equal(markersToWords('Gain 1 [fish]. Tuck 1 [card].'), 'Gain 1 fish. Tuck 1 card.')
   assert.equal(markersToWords('[no-food]'), 'no food')
+  assert.equal(markersToWords('2 to 3 birds: 3[point]; 1[point] per [egg]'), '2 to 3 birds: 3 points; 1 point per egg')
+  assert.equal(markersToWords('gain 1[fish]'), 'gain 1 fish')
+  assert.equal(markersToWords('lay 2 [egg], tuck 1 [card], roll 3 [die]'), 'lay 2 eggs, tuck 1 card, roll 3 dice')
 })
 
 test('a bird page carries its own head tags and a summary inside <app-root>', () => {
