@@ -44,7 +44,10 @@ guessed. [sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland
 cards` and checks the chips under the search box: that each is a button named `Filter understood:
 Wetland. Remove.`, at least 44px tall on the phone and in view under the box; that removing one
 leaves the other, searches the removed words as plain text and moves the focus; that Delete removes
-one from the keyboard; and that a search which already finds cards gets no chips.
+one from the keyboard; and that a search which already finds cards gets no chips. Two tests are
+about where the row stands: on the wide screen the first row of cards is where it was before the
+chips appeared, on the phone it is below them; and twelve chips under the open filter panel, which
+need 140px where the panel leaves 100px, end above the cards instead of on them.
 
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.

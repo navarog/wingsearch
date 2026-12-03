@@ -1,10 +1,10 @@
 @media screen and (min-width: 850px) {
     .search-area {
-        // The room kept under the panel for the background illustration. The row of chips is drawn
-        // into it rather than added above it, so the cards do not move when the row appears.
+        // The room kept under the panel for the background illustration. The row of chips stands in
+        // it rather than above it, so the cards do not move when the row appears. It is a least
+        // height, not a fixed one: chips that need more than the room (three rows of them under the
+        // open filter panel, where the room is 100px) push the cards down instead of covering them.
         --room-below: 300px;
-        display: flow-root;
-        position: relative;
     }
 
     .search-area.expanded {
@@ -13,17 +13,16 @@
 
     mat-expansion-panel {
         max-width: 700px;
-        margin: 0 auto var(--room-below) auto;
+        margin: 0 auto;
         background-color: #f5f6f1;
     }
 
     app-understood {
-        position: absolute;
-        top: calc(100% - var(--room-below));
-        left: 0;
-        right: 0;
         max-width: 700px;
+        min-height: var(--room-below);
         margin: 0 auto;
+        // In step with the panel, which opens over the same time.
+        transition: min-height 225ms cubic-bezier(0.4, 0, 0.2, 1);
     }
 }
 
