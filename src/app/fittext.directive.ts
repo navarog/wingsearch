@@ -19,6 +19,15 @@ import { Directive, ElementRef, Input, AfterViewInit, NgZone, OnChanges, OnDestr
     // ran against the fallback face no longer describes the text on screen. Bound once so the
     // same function can be removed again.
     private readonly onFontsLoaded = () => this.scheduleFit()
+    // The same for a picture: an icon has no size until it has loaded, and one in the lines above
+    // this text pushes it down by that much when it arrives -- off the card, for a bonus card's
+    // percentage. `load` does not bubble, so it is caught on the way down.
+    private readonly onPictureLoaded = (event: Event) => {
+      if (event.target instanceof HTMLImageElement) {
+        this.scheduleFit()
+      }
+    }
+    private watched: HTMLElement
 
     constructor() {
       this.el = this.elementRef.nativeElement
@@ -44,6 +53,8 @@ import { Directive, ElementRef, Input, AfterViewInit, NgZone, OnChanges, OnDestr
         // Fires once on observe, which is the initial fit.
         this.observer.observe(target)
         document.fonts?.addEventListener('loadingdone', this.onFontsLoaded)
+        this.watched = target
+        target.addEventListener('load', this.onPictureLoaded, true)
       })
     }
 
@@ -56,6 +67,7 @@ import { Directive, ElementRef, Input, AfterViewInit, NgZone, OnChanges, OnDestr
     ngOnDestroy() {
       this.observer?.disconnect()
       document.fonts?.removeEventListener('loadingdone', this.onFontsLoaded)
+      this.watched?.removeEventListener('load', this.onPictureLoaded, true)
       cancelAnimationFrame(this.frame)
     }
 
@@ -107,7 +119,10 @@ import { Directive, ElementRef, Input, AfterViewInit, NgZone, OnChanges, OnDestr
 
     // Whether the lines need more room than the box gives them: the box's height with its height
     // limits lifted, against its height with them. That compares line boxes, which is what the
-    // layout stacks, and nothing else.
+    // layout stacks, and nothing else. And whether the box itself ends inside its parent: a bonus
+    // card's percentage has no height of its own to overflow, only whatever room the lines above it
+    // leave on the card, and on a card with three scoring lines on a phone that is less than its
+    // stylesheet size needs.
     //
     // It used to be `scrollHeight <= clientHeight`, which also counts the part of each glyph's
     // ascent and descent that reaches past its line. The lines here are only 1px taller than the
@@ -118,9 +133,14 @@ import { Directive, ElementRef, Input, AfterViewInit, NgZone, OnChanges, OnDestr
       if (this.el.scrollWidth > this.el.clientWidth) {
         return false
       }
+      const box = this.el.getBoundingClientRect()
+      const parent = this.el.parentElement
+      if (parent && box.bottom > parent.getBoundingClientRect().bottom + 0.5) {
+        return false
+      }
       const style = this.el.style
       const { height, maxHeight } = style
-      const constrained = this.el.getBoundingClientRect().height
+      const constrained = box.height
       style.height = 'auto'
       style.maxHeight = 'none'
       const natural = this.el.getBoundingClientRect().height

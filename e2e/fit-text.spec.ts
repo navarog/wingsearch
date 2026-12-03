@@ -16,12 +16,18 @@ const CARDS = [
   { id: 1023, search: 'Photographer', why: 'the longest explanation with a percentage' },
   { id: 1010, search: 'Ecologist', why: 'the shortest explanation' },
   { id: 1000, search: 'Anatomist', why: 'Anatomist' },
+  { id: 1041, search: 'Forest Population', why: 'three scoring lines, the least room left for the percentage' },
 ]
 
 // The directive gives up at its minimum of 7px, which is what every one of these showed when the
 // fit failed. Fitted properly, the smallest of them is the longest explanation on a phone at 11px
 // (measured, 390x844), so 10px tells the two apart with a pixel to spare.
 const FLOOR = 10
+
+// The one exception, and the reason 1041 is here. Its three scoring lines leave 8px of card under
+// the explanation on a phone, so the percentage has to be 7px there to stay on the card; at its
+// stylesheet size it used to run off the bottom edge whenever the fit had not gone wrong.
+const SQUEEZED = { id: 1041, project: 'phone', name: 'percentage' }
 
 const FITTED = '.title, .condition, .explanation, .percentage'
 
@@ -124,7 +130,7 @@ const lineCheck = (page: Page, larger = false) => dialogCard(page).evaluate((car
 }, [FITTED, larger] as const)
 
 for (const card of CARDS) {
-  test(`bonus card ${card.id}, ${card.why}: its text is the same size however it was opened`, async ({ page }) => {
+  test(`bonus card ${card.id}, ${card.why}: its text is the same size however it was opened`, async ({ page }, testInfo) => {
     // A first visit: the fonts are fetched while the card is already on screen.
     await page.goto(`card/${card.id}`)
     const fresh = await settledSizes(page)
@@ -149,7 +155,8 @@ for (const card of CARDS) {
     expect(reloaded, 'after a reload, against a first visit').toEqual(fresh)
     expect(fromGrid, 'opened from the grid, against a first visit').toEqual(fresh)
     for (const { name, fontSize } of fresh) {
-      if (name === 'explanation' || name === 'percentage') {
+      const squeezed = card.id === SQUEEZED.id && testInfo.project.name === SQUEEZED.project && name === SQUEEZED.name
+      if ((name === 'explanation' || name === 'percentage') && !squeezed) {
         expect(fontSize, `${name} at ${fontSize}px`).toBeGreaterThanOrEqual(FLOOR)
       }
     }
