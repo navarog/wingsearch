@@ -12,6 +12,11 @@ import { BonusCardDetailComponent } from '../bonus-card/bonus-card-detail/bonus-
 import { HummingbirdCardDetailComponent } from '../hummingbird-card/hummingbird-card-detail/hummingbird-card-detail.component'
 import { AnalyticsService } from '../analytics.service'
 import { ActivatedRoute, Router } from '@angular/router'
+import { Title } from '@angular/platform-browser'
+
+// The <title> of src/index.html. A card page (tools/card-pages) is served with that card's own
+// title instead; once the person moves off the card they landed on, the tab goes back to this.
+export const HOME_TITLE = 'Wingsearch - Wingspan cards search'
 
 @Component({
   standalone: false,
@@ -25,6 +30,7 @@ export class DisplayComponent implements OnInit {
   private analytics = inject(AnalyticsService)
   private router = inject(Router)
   private route = inject(ActivatedRoute)
+  private title = inject(Title)
 
   cards$: Observable<(BirdCard | BonusCard | RulingCard)[]>
   selectedCard$: Observable<BirdCard | BonusCard>
@@ -36,6 +42,9 @@ export class DisplayComponent implements OnInit {
 
   selectedCardType: 'bird' | 'hummingbird' | 'bonus' | null = null
 
+  // The first card the app showed: on a card page, the one whose title the HTML was served with.
+  private landingCardId: number | undefined
+
   constructor() {
     this.cards$ = this.store.select(({ app }) => app.displayedCards)
     this.scrollDisabled$ = this.store.select(({ app }) => app.scrollDisabled)
@@ -44,6 +53,7 @@ export class DisplayComponent implements OnInit {
 
   ngOnInit(): void {
     this.selectedCard$.subscribe(card => {
+      this.restoreHomeTitle(card)
       if (!card) {
         this.dialog.closeAll()
         this.selectedCardType = null
@@ -75,6 +85,16 @@ export class DisplayComponent implements OnInit {
         }
       }
     })
+  }
+
+  // The app never sets the title itself, so before card pages existed the tab always read
+  // HOME_TITLE. Keep the landing card's title only while that card is open: the empty emission
+  // before the router has resolved the URL leaves it alone (no dialog is open yet), closing the
+  // dialog or moving to another card puts HOME_TITLE back, as it always was.
+  private restoreHomeTitle(card: BirdCard | BonusCard | undefined) {
+    if (card && this.landingCardId === undefined) this.landingCardId = card.id
+    const leftLandingCard = card ? card.id !== this.landingCardId : this.selectedCardType !== null
+    if (leftLandingCard && this.title.getTitle() !== HOME_TITLE) this.title.setTitle(HOME_TITLE)
   }
 
   isBirdCard(card: BirdCard | BonusCard | RulingCard): card is BirdCard {

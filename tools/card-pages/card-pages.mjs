@@ -1,0 +1,332 @@
+#!/usr/bin/env node
+// Writes a real HTML page for every card into a production build, plus sitemap.xml and robots.txt.
+//
+//   node tools/card-pages/card-pages.mjs dist/wingsearch
+//
+// The app is a single-page app, and GitHub Pages used to answer every /card/<id> link from
+// 404.html, with status 404. Search engines do not index a 404, and a link preview only ever saw
+// the home page's title. This script copies the built index.html to card/<id>.html with the card's
+// own title, description, canonical URL and link-preview tags in the head, and a plain-HTML summary
+// of the card inside <app-root>. GitHub Pages serves card/<id>.html for /card/<id> with status 200,
+// so the URLs that are already shared keep working and now have a page of their own.
+//
+// The summary is only what a crawler, a reader without JavaScript, or the first moment of a page
+// load sees: Angular empties <app-root> when it boots, and the app then opens the card's dialog
+// from the URL exactly as it did when the same URL came through 404.html.
+//
+// The card data is read from the build's own copy of src/assets/data, so the pages describe the
+// cards the build actually ships. No dependencies, no network: this runs in CI after `ng build`.
+
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
+import { join, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+export const SITE = 'https://navarog.github.io/wingsearch/'
+
+// Matches what the search form calls them (search.component.ts and the promo pack tooltips).
+const SET_NAMES = {
+  core: 'Base game',
+  european: 'European expansion',
+  oceania: 'Oceania expansion',
+  asia: 'Wingspan Asia',
+  americas: 'Americas expansion',
+  promoAsia: 'Additional Asian Avians promo pack',
+  promoCA: 'Birds of Canada promo pack',
+  promoEurope: 'Birds of Continental Europe promo pack',
+  promoNZ: 'Birds of New Zealand promo pack',
+  promoUK: 'British Birds promo pack',
+  promoUS: 'Birds of U.S.A. promo pack',
+}
+
+// The same power headings bird-card.component.ts prints, in sentence case.
+const POWER_TITLES = {
+  brown: 'When activated',
+  white: 'When played',
+  pink: 'Once between turns',
+  teal: 'Round end',
+  yellow: 'Game end',
+}
+
+const FOODS = [
+  ['Invertebrate', 'invertebrate'],
+  ['Seed', 'seed'],
+  ['Fruit', 'fruit'],
+  ['Fish', 'fish'],
+  ['Rodent', 'rodent'],
+  ['Nectar', 'nectar'],
+  ['Wild (food)', 'wild'],
+]
+
+const NESTS = { wild: 'any nest', none: 'no nest' }
+
+// Tags the bonus-card texts use and the app renders as HTML. Only these survive, and only without
+// attributes; everything else in the data is escaped as text.
+const ALLOWED_TAGS = /^<\/?(b|i|br|ul|li|table|tr|th|td)\s*\/?>$/i
+
+export function escapeHtml(text) {
+  return String(text)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+}
+
+// `[egg]` and friends are icon markers that IconizePipe turns into pictures. Here they become the
+// word itself, which is what the icon's alt text says too. On the cards an icon often sits right
+// against a number (`3[point]`), so a marker glued to the text before it gets a space, and a
+// countable one after a number agrees with it: "3 points", "1 point", "lay 2 eggs", "2 dice".
+export function markersToWords(text) {
+  return String(text ?? '')
+    .replace(/\b(\d+)\s*\[(point|egg|card|die)\]/g, (_, n, word) => count(Number(n), word))
+    .replace(/([^\s(/>])\[(?=[a-z_-]+\])/g, '$1 [')
+    .replace(/\[([a-z_-]+)\]/g, (_, name) => name.replace(/[_-]/g, ' '))
+}
+
+const PLURALS = { die: 'dice' }
+
+export function count(n, word) {
+  return `${n} ${n === 1 ? word : PLURALS[word] || word + 's'}`
+}
+
+// "the European expansion", but "Wingspan Asia", which is a game of its own.
+function fromSet(set) {
+  return set.startsWith('Wingspan') ? set : 'the ' + (set === 'Base game' ? 'base game' : set)
+}
+
+// Two bonus cards' conditions are a table; flattened, it reads "Eaglet: 2 or 3 points; Eagle: …".
+export function plainText(text) {
+  return markersToWords(text)
+    .replace(/<\/t[hd]>\s*<t[hd]>/gi, ': ')
+    .replace(/<\/(tr|th)>/gi, '; ')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/\s+/g, ' ')
+    .replace(/\s*;\s*(;\s*)*$/, '')
+    .replace(/\s+([;:,.])/g, '$1')
+    .trim()
+}
+
+function richText(text) {
+  return markersToWords(text)
+    .split(/(<[^>]*>)/)
+    .map(part => ALLOWED_TAGS.test(part) ? part.toLowerCase().replace(/\s+/g, '') : escapeHtml(part))
+    .join('')
+}
+
+// "[automa] Rare Species Lister" reads better as "Rare Species Lister (Automa)", and the one
+// "[Fan Made] …" card in the data says so after its name rather than before it.
+const AUTOMA = /^\s*\[automa\]\s*/
+const FAN_MADE = /^\s*\[Fan Made\]\s*/i
+
+function bonusName(card) {
+  const name = card['Bonus card']
+  if (AUTOMA.test(name)) return name.replace(AUTOMA, '') + ' (Automa)'
+  if (FAN_MADE.test(name)) return name.replace(FAN_MADE, '') + ' (fan-made)'
+  return plainText(name)
+}
+
+function setName(card) {
+  return SET_NAMES[card.Set] || card.Set
+}
+
+function habitats(card) {
+  return ['Forest', 'Grassland', 'Wetland'].filter(h => card[h]).map(h => h.toLowerCase())
+}
+
+function joinWords(words) {
+  if (words.length <= 1) return words.join('')
+  return words.slice(0, -1).join(', ') + ' and ' + words[words.length - 1]
+}
+
+function foodCost(card) {
+  const parts = FOODS.filter(([key]) => card[key]).map(([key, word]) => `${card[key]} ${word}`)
+  if (!parts.length) return 'no food'
+  const cost = parts.join(card['/ (food cost)'] ? ' or ' : ' + ')
+  return card['* (food cost)'] ? cost + ' (see power)' : cost
+}
+
+function truncate(text, max) {
+  if (text.length <= max) return text
+  const cut = text.slice(0, max - 1)
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:.]$/, '') + '…'
+}
+
+// One card, described three ways: a title, a one-paragraph description for the meta tags, and the
+// rows of the visible summary. Every value is plain text here; renderSummary escapes it.
+export function describeCard(card) {
+  const set = setName(card)
+
+  if (card.CardType === 'Bonus') {
+    const name = bonusName(card)
+    const fanMade = FAN_MADE.test(card['Bonus card'])
+    const condition = plainText(card.Condition)
+    const scoring = plainText(card.VP)
+    const what = fanMade ? 'a fan-made Wingspan bonus card, not an official one' : `a Wingspan bonus card from ${fromSet(set)}`
+    return {
+      id: card.id,
+      name,
+      kind: fanMade ? 'bonus card (fan-made)' : 'bonus card',
+      title: `${name} – Wingspan bonus card | Wingsearch`,
+      description: truncate(`${name}, ${what}. ${condition}.`
+        + (scoring ? ` Scoring: ${scoring}.` : ''), 300).replace(/\.\./g, '.'),
+      subtitle: null,
+      facts: [['From', fanMade ? 'Fan-made, not an official card' : set], ['Scoring', richText(card.VP)]].filter(([, v]) => v),
+      paragraphs: [richText(card.Condition), richText(card['Explanatory text'])].filter(Boolean),
+      flavor: null,
+    }
+  }
+
+  const name = card['Common name']
+  const latin = card['Scientific name']
+
+  if (card.CardType === 'Hummingbird') {
+    const benefit = plainText(card.Benefit)
+    return {
+      id: card.id,
+      name,
+      kind: 'hummingbird card',
+      title: `${name} – Wingspan hummingbird card | Wingsearch`,
+      description: truncate(`${name} (${latin}), a Wingspan hummingbird card from ${fromSet(set)}. `
+        + `Group: ${card.Group}. Benefit: ${benefit}.`, 300),
+      subtitle: latin,
+      facts: [['From', set], ['Group', escapeHtml(card.Group)], ['Benefit', escapeHtml(benefit)]],
+      paragraphs: [],
+      flavor: null,
+    }
+  }
+
+  const where = joinWords(habitats(card))
+  const nest = NESTS[card['Nest type']] || `${card['Nest type']} nest`
+  const wingspan = card.Wingspan === '*' ? '*' : `${card.Wingspan} cm`
+  const power = card['Power text']
+    ? `${POWER_TITLES[card.Color] || 'Power'}: ${plainText(card['Power text'])}`
+    : 'No power.'
+  return {
+    id: card.id,
+    name,
+    kind: 'bird card',
+    title: `${name} – Wingspan bird card | Wingsearch`,
+    description: truncate(`${name} (${latin}), a Wingspan bird card from ${fromSet(set)}. `
+      + `Habitat: ${where}. ${count(card['Victory points'], 'point')}, ${nest}, ${count(card['Egg limit'], 'egg')}, `
+      + `${wingspan} wingspan, costs ${foodCost(card)}. ${power}`, 300),
+    subtitle: latin,
+    facts: [
+      ['From', set],
+      ['Habitat', where],
+      ['Food cost', foodCost(card)],
+      ['Victory points', card['Victory points']],
+      ['Nest', nest],
+      ['Egg limit', card['Egg limit']],
+      ['Wingspan', wingspan],
+    ].map(([k, v]) => [k, escapeHtml(v)]),
+    paragraphs: [card['Power text']
+      ? `<b>${POWER_TITLES[card.Color] || 'Power'}:</b> ${richText(card['Power text'])}`
+      : 'This bird has no power.'],
+    flavor: card['Flavor text'] ? escapeHtml(plainText(card['Flavor text'])) : null,
+  }
+}
+
+export function cardUrl(id) {
+  return `${SITE}card/${id}`
+}
+
+// The facts and paragraphs arrive already escaped (or allowlisted, for the bonus-card tables).
+export function renderSummary(info) {
+  const lines = [
+    '<article class="card-summary" lang="en">',
+    `<h1>${escapeHtml(info.name)}</h1>`,
+  ]
+  if (info.subtitle) lines.push(`<p class="card-summary-latin">${escapeHtml(info.subtitle)}</p>`)
+  lines.push(`<p class="card-summary-kind">Wingspan ${info.kind}</p>`)
+  lines.push('<dl>' + info.facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('') + '</dl>')
+  // <div>, not <p>: two bonus cards' conditions are a <table>, which a <p> cannot contain.
+  for (const p of info.paragraphs) lines.push(`<div class="card-summary-text">${p}</div>`)
+  if (info.flavor) lines.push(`<p class="card-summary-flavor">${info.flavor}</p>`)
+  lines.push('<p><a href="./">Search all Wingspan cards</a></p>')
+  lines.push('</article>')
+  return lines.join('\n')
+}
+
+function replaceOnce(html, pattern, replacement, what) {
+  if (!pattern.test(html)) throw new Error(`card-pages: index.html has no ${what}; update tools/card-pages`)
+  return html.replace(pattern, () => replacement)
+}
+
+export function renderPage(shell, info) {
+  const title = escapeHtml(info.title)
+  const description = escapeHtml(info.description)
+  const url = escapeHtml(cardUrl(info.id))
+  const head = [
+    `<link rel="canonical" href="${url}">`,
+    `<meta property="og:type" content="website">`,
+    `<meta property="og:site_name" content="Wingsearch">`,
+    `<meta property="og:title" content="${title}">`,
+    `<meta property="og:url" content="${url}">`,
+    `<meta name="twitter:card" content="summary_large_image">`,
+  ].map(tag => '  ' + tag).join('\n')
+
+  let html = shell
+  html = replaceOnce(html, /<title>[^<]*<\/title>/, `<title>${title}</title>`, '<title>')
+  html = replaceOnce(html, /<meta name="description" content="[^"]*">/,
+    `<meta name="description" content="${description}">`, 'meta description')
+  html = replaceOnce(html, /<meta property="og:description" content="[^"]*"\s*\/?>/,
+    `<meta property="og:description" content="${description}">`, 'og:description')
+  html = replaceOnce(html, /<\/head>/, head + '\n</head>', '</head>')
+  html = replaceOnce(html, /<app-root><\/app-root>/,
+    `<app-root>\n${renderSummary(info)}\n</app-root>`, 'empty <app-root>')
+  return html
+}
+
+export function renderSitemap(urls) {
+  return '<?xml version="1.0" encoding="UTF-8"?>\n'
+    + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + urls.map(u => `  <url><loc>${escapeHtml(u)}</loc></url>`).join('\n')
+    + '\n</urlset>\n'
+}
+
+// GitHub Pages serves a project site under the owner's host, and crawlers only ever read
+// robots.txt from the root of a host, never from /wingsearch/. This file is therefore not what
+// decides crawling; it is here so the sitemap's address is written down next to it, and for any
+// tool that does look in the directory. For search engines to find the sitemap it has to be
+// submitted to them (Google Search Console, Bing Webmaster Tools) or named in a robots.txt at
+// https://navarog.github.io/robots.txt.
+export function renderRobots() {
+  return `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`
+}
+
+// Birds (with hummingbirds) and bonus cards are exactly the arrays selectCard in
+// src/app/store/router.ts resolves /card/:id against.
+export function loadCards(dataDir) {
+  const read = name => JSON.parse(readFileSync(join(dataDir, name), 'utf8'))
+  return [...read('master.json'), ...read('hummingbirds.json'), ...read('bonus.json')]
+    .sort((a, b) => a.id - b.id)
+}
+
+export function generate(outDir) {
+  const shell = readFileSync(join(outDir, 'index.html'), 'utf8')
+  const cards = loadCards(join(outDir, 'assets', 'data'))
+  const ids = new Set()
+  mkdirSync(join(outDir, 'card'), { recursive: true })
+
+  for (const card of cards) {
+    if (!Number.isInteger(card.id) || ids.has(card.id)) throw new Error(`card-pages: bad or duplicate id ${card.id}`)
+    ids.add(card.id)
+    const page = renderPage(shell, describeCard(card))
+    writeFileSync(join(outDir, 'card', `${card.id}.html`), page)
+  }
+
+  writeFileSync(join(outDir, 'sitemap.xml'), renderSitemap([SITE, ...cards.map(c => cardUrl(c.id))]))
+  writeFileSync(join(outDir, 'robots.txt'), renderRobots())
+  return cards.length
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const outDir = process.argv[2]
+  if (!outDir || !existsSync(join(outDir, 'index.html'))) {
+    console.error('usage: node tools/card-pages/card-pages.mjs <build output dir containing index.html>')
+    process.exit(2)
+  }
+  const started = Date.now()
+  const count = generate(outDir)
+  console.log(`card-pages: wrote ${count} card pages, sitemap.xml and robots.txt in ${Date.now() - started} ms`)
+}
