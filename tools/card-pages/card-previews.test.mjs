@@ -84,12 +84,11 @@ test('on the longest name, the longest power text and the longest bonus cards, a
     const { metrics } = results.get(extremes[what].id)
     assert.ok(metrics.smallest >= 13, `${what}: text at ${metrics.smallest}px (${metrics.smallestAt})`)
   }
-  // Known app bug, pinned rather than worked around: FitTextDirective counts a text as fitting
-  // only when its scrollHeight is at most its clientHeight, and Jost's glyphs reach outside their
-  // line, so once Jost has loaded every size fails and the bonus cards' "(x% of cards)" and
-  // explanation lines drop to the 7px minimum. The app shows the same 7px whenever Jost is loaded
-  // before a bonus card opens (a click from the grid, a reload). Fixing the directive fixes this.
+  // The longest bonus card name also has the longest explanation, which FitTextDirective sizes.
+  // It used to count a text as fitting only when its scrollHeight was at most its clientHeight,
+  // and Jost's glyphs reach outside their line, so with Jost loaded every size failed and the
+  // explanation and "(x% of cards)" lines dropped to the 7px minimum. It now compares line boxes;
+  // this card's explanation comes out at 12px, and no bonus card's picture has text below 11px.
   const fanMade = results.get(extremes['the longest bonus card name'].id).metrics
-  assert.equal(fanMade.smallest, 7)
-  assert.ok(['explanation', 'percentage'].includes(fanMade.smallestAt), fanMade.smallestAt)
+  assert.ok(fanMade.smallest >= 11, `the longest bonus card name: text at ${fanMade.smallest}px (${fanMade.smallestAt})`)
 })

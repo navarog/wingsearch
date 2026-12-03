@@ -31,6 +31,14 @@ search kept, the scroll position kept and the tile that opened it focused.
 links under the card art: eBird, All About Birds and Wikipedia, each with its exact address and
 `target="_blank"` with `rel="noopener"`, and no request from the page to any of those three sites.
 
+[fit-text.spec.ts](fit-text.spec.ts) opens five bonus cards (the longest explanation, the
+longest with a percentage, the shortest, Anatomist, and Forest Population Monitor with its three
+scoring lines) on a first visit, after a reload and from the grid, once their fonts have loaded.
+Each fitted text must be the same size all three times, every line of text must lie inside its
+box and the card (compared as rectangles, not `scrollHeight`), no text the fit shrank may still
+fit two pixels larger, and the explanation and percentage must be at least 10px, except
+Forest Population Monitor's percentage on a phone, which has 8px of card left.
+
 [typo-search.spec.ts](typo-search.spec.ts) checks the note above the cards when a misspelt name is
 guessed. [sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck
 cards` and checks the chips under the search box: that each is a button named `Filter understood:

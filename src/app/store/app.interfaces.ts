@@ -218,8 +218,8 @@ export interface GeneralRuling extends Ruling {
 export interface RulingCard extends Ruling {
     /**
      * The FlexSearch document id, and the only unique handle a ruling has. The ruling id is not one:
-     * three ids (20201003, 20201116a, 20210199a) carry two general rows each, because one comment can
-     * settle two rules and the fan-out predicate in general_map.py is keyed per id, not per row.
+     * three ids (20201003, 20201116a, 20210199a) carry more than one general row, because one comment
+     * can settle several rules and the fan-out predicate in general_map.py is keyed per id, not per row.
      */
     key: number
     /** The general ruling's heading from general.json; null for a ruling that belongs to named cards. */
