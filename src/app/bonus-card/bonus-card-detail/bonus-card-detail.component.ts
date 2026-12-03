@@ -1,4 +1,4 @@
-import { Component, ElementRef, OnInit, ViewChild, inject } from '@angular/core'
+import { ChangeDetectorRef, Component, ElementRef, OnInit, ViewChild, inject } from '@angular/core'
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { select, Store } from '@ngrx/store'
 import { Observable } from 'rxjs'
@@ -19,11 +19,15 @@ export class BonusCardDetailComponent implements OnInit {
   private store = inject<Store<{
     app: AppState;
 }>>(Store)
+  private changeDetector = inject(ChangeDetectorRef)
 
   @ViewChild('cardWrapper', { read: ElementRef })
   cardWrapper: ElementRef
   @ViewChild('carousel', { read: ElementRef })
   carousel: ElementRef
+  // What scrolls on a phone, where the card and its rulings are one column.
+  @ViewChild('content', { read: ElementRef })
+  content: ElementRef
 
   layout: 'desktop' | 'mobile'
   bonusCards$: Observable<RelatedBonusCard[]>
@@ -35,6 +39,16 @@ export class BonusCardDetailComponent implements OnInit {
   ngOnInit(): void {
     this.layout = this.calculateLayout(window.innerWidth)
     this.initBonuses()
+  }
+
+  // How `DisplayComponent` moves an open dialog to another card of the same kind. The component is
+  // OnPush, and assigning `data` from outside is not an input binding, so nothing would mark the
+  // view for a check: the dialog kept the previous card whenever the change came from the address
+  // (Back, Forward) rather than from a click inside the dialog, which marks it as a side effect.
+  showCard(card: BonusCard) {
+    this.data = { card }
+    this.initBonuses()
+    this.changeDetector.markForCheck()
   }
 
   initBonuses() {
@@ -50,6 +64,7 @@ export class BonusCardDetailComponent implements OnInit {
     )
     this.cardWrapper?.nativeElement.scroll(0, 0)
     this.carousel?.nativeElement.scroll(0, 0)
+    this.content?.nativeElement.scroll(0, 0)
   }
 
   // The card and carousel sizes are pure CSS now; only the layout switch is left, and it has to
