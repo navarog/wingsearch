@@ -158,6 +158,8 @@ describe('reading a search as a sentence', () => {
             each([
                 ['cheap wetland birds that tuck cards', ['food cost ≤ 1', 'Wetland'], 'tuck'],
                 ['show me all the birds that have a bowl nest please', ['bowl nest'], ''],
+                ['birds that eat both seeds and fruit', ['eats seed', 'eats fruit'], ''],
+                ['which birds have the flocking symbol', ['flocking'], ''],
                 ['predators that tuck', ['predator'], 'tuck'],
             ])
         })
@@ -179,6 +181,8 @@ describe('reading a search as a sentence', () => {
                 ['5+ points', ['points ≥ 5'], ''],
                 ['2 points or less', ['points ≤ 2'], ''],
                 ['fewer than 4 points', ['points < 4'], ''],
+                // A common slip for `than`.
+                ['wingspan less then 25cm', ['< 25 cm'], ''],
                 ['no more than 2 food', ['food cost ≤ 2'], ''],
                 ['at least four eggs', ['eggs ≥ 4'], ''],
                 ['100 cm or more', ['≥ 100 cm'], ''],
@@ -284,8 +288,27 @@ describe('reading a search as a sentence', () => {
             expect(reader.read('birds that don\'t eat fish').phrases.map(phrase => phrase.words)).toEqual(['don\'t eat fish'])
         })
 
-        it('leaves a negated size word to the text, since there is no filter for it', () => {
-            each([['not cheap', [], 'cheap']])
+        it('reaches a habitat across the verbs a player puts in between', () => {
+            each([
+                ['cavity nesters that can\'t go in the forest', ['cavity nest', 'not Forest'], ''],
+                ['birds that are not found in the wetland', ['not Wetland'], ''],
+            ])
+        })
+
+        it('refuses the words after a negation it has no filter for, rather than search for them', () => {
+            // Searching for `lay eggs` would show the very cards that were not wanted.
+            expect(reader.read('pink powers that don\'t lay eggs')).toEqual(jasmine.objectContaining({
+                rest: [], refused: ['don\'t', 'lay', 'eggs'],
+            }))
+            expect(reader.read('not cheap wetland birds')).toEqual(jasmine.objectContaining({ rest: [], refused: ['not', 'cheap'] }))
+            expect(read('not cheap wetland birds')[0]).toEqual(['Wetland'])
+        })
+
+        it('stops refusing at the next phrase, and refuses nothing without a negation', () => {
+            expect(reader.read('birds that never tuck in the forest that draw cards')).toEqual(jasmine.objectContaining({
+                rest: [{ word: 'draw', kept: false }], refused: ['never', 'tuck', 'in', 'the'],
+            }))
+            expect(reader.read('forest birds that tuck').refused).toEqual([])
         })
 
         it('reads only before a habitat or after it', () => {

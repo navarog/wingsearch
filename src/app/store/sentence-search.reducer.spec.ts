@@ -254,6 +254,15 @@ describe('a search read as a sentence', () => {
             })))
         })
 
+        it('are not searched for when the sentence says not, and are named with the negation', () => {
+            const state = search('pink powers that don\'t lay eggs')
+            const pink = initialState.birdCards.filter(card => card.Color === 'pink')
+
+            expect(readingOf(state)).toEqual({ chips: ['pink powers'], text: '', unused: 'don\'t lay eggs' })
+            // Every pink power, not the ones that lay eggs: the filter is kept and the rest said to be unused.
+            expect(birdsOf(state).length).toBe(pink.length)
+        })
+
         it('are set aside when they are not on the card that was named', () => {
             const state = search('white stork eggs')
 

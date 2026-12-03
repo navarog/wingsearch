@@ -59,6 +59,11 @@ export interface Reading {
      * `kept` words are searched exactly as typed: a card name, or a phrase whose chip was removed.
      */
     rest: { word: string, kept: boolean }[]
+    /**
+     * Words that cannot be searched for because the sentence says not: `don't lay eggs`. The text search
+     * can only ask for a word, and asking for these would show exactly the cards that were not wanted.
+     */
+    refused: string[]
     // Some run of the words is part of a card's name (`the forest owlet card`).
     named: boolean
 }
@@ -75,9 +80,9 @@ type Comparison = 'ge' | 'gt' | 'le' | 'lt' | 'eq'
 
 const COMPARE_BEFORE: { [key in Comparison]: string } = {
     ge: 'at least, no less than, not less than, minimum, minimum of, min, >=',
-    gt: 'more than, over, above, greater than, bigger than, larger than, higher than, longer than, wider than, >',
+    gt: 'more than, more then, over, above, greater than, bigger than, larger than, higher than, longer than, wider than, >',
     le: 'at most, up to, no more than, not more than, maximum, maximum of, max, <=',
-    lt: 'less than, fewer than, under, below, smaller than, lower than, shorter than, <',
+    lt: 'less than, less then, fewer than, under, below, smaller than, lower than, shorter than, <',
     eq: 'exactly, equal to, =',
 }
 
@@ -220,7 +225,7 @@ const NEGATIONS = [
 // so `non-predator wetland birds` is not about the wetland.
 const FILLER = [
     'a', 'an', 'the', 'in', 'their', 'eat', 'eats', 'need', 'needs', 'are', 'is', 'do', 'does', 'live', 'lives',
-    'any', 'of', 'have', 'has', 'with', 'from', 'that', 'part',
+    'any', 'of', 'have', 'has', 'with', 'from', 'that', 'part', 'go', 'goes', 'be', 'found', 'placed', 'played',
 ]
 
 // With one of these in the sentence a food word is about the power (`gain fish`, `cache seeds`), not the
@@ -245,6 +250,7 @@ const STOP = new Set(`
     they this these those other there here but only also just very really please want need needs looking
     something anything everything thing things kind kinds type types expansion expansions set sets game let lets by as so
     would should will there's theres whats what's point points stats info details text effect effects mean means
+    both you your lot lots many much well still then symbol symbols icon icons
 `.split(/\s+/).filter(Boolean).concat(NEGATIONS, ['over', 'under', 'above', 'below', 'between', 'exactly', 'hold', 'holds', 'holding']))
 
 const list = (text: string): string[] => text.split(',').map(entry => entry.trim()).filter(Boolean)
@@ -564,11 +570,24 @@ export const sentenceReader = (
                 }
 
             const phrases = readTokens(tokens, vocabulary)
+
+            // A negation no phrase used governs the words after it, up to the next phrase.
+            const refused: string[] = []
+            let negated = false
+            tokens.forEach(token => {
+                if (token.taken) negated = false
+                else if (!token.kept && NEGATIONS.includes(token.word)) negated = true
+                if (negated && !token.kept) {
+                    token.taken = true
+                    refused.push(token.word)
+                }
+            })
+
             const rest = tokens
                 .filter(token => !token.taken && (token.kept || (!STOP.has(token.word) && token.word.length > 1)))
                 .map(token => ({ word: token.word, kept: !!token.kept }))
 
-            return { phrases, rest, named }
+            return { phrases, rest, named, refused: refused.length > 1 ? refused : [] }
         },
 
         /** Whether `word` is a whole word of some bird's name. */
