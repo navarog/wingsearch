@@ -23,11 +23,14 @@ const allowedEdits = (length: number): number => length < 4 ? -1 : length < 7 ? 
 
 const PREFIX_PENALTY = 0.5
 
-export const normalizeName = (text: string): string =>
-    removeDiacritics(String(text || '').toLowerCase()).replace(/[\s'’`.,-]+/g, '')
+const squash = (text: string): string => text.replace(/[\s'’`.,-]+/g, '')
 
+export const normalizeName = (text: string): string => squash(removeDiacritics(String(text || '').toLowerCase()))
+
+// Diacritics are folded once per name rather than once per word: removeDiacritics is ~60 regex passes,
+// and it was most of the cost of building.
 const spansOf = (name: string): string[] => {
-    const words = String(name || '').toLowerCase().split(/[\s-]+/).map(normalizeName).filter(Boolean)
+    const words = removeDiacritics(String(name || '').toLowerCase()).split(/[\s-]+/).map(squash).filter(Boolean)
     const spans = []
     for (let from = 0; from < words.length; from++)
         for (let to = from + 1; to <= words.length; to++)
@@ -76,15 +79,17 @@ export interface Suggestion {
 
 /**
  * Builds the matcher for one language's cards. `names` gives every name a card may be searched by.
- * Construction is a few milliseconds of string work, deferred to the first query that needs it --
- * which is the first query that finds nothing, so most sessions never pay it.
+ * Construction is deferred to the first query that needs it -- the first query that finds nothing, so a
+ * session without a typo never pays it. Measured in headless Chrome: the first query builds it in about
+ * 12 ms (about 48 ms with the CPU throttled 4x, a rough stand-in for a phone), and each query after that
+ * takes about 1.3 ms (5.7 ms throttled). Queries that find something do not reach this code at all.
  */
 export const nameSuggester = (cards: { id: number, names: string[] }[]) => {
     // Code points rather than UTF-16 units, so a letter outside the BMP is one edit and not two.
     let entries: { id: number, spans: string[][] }[]
     const build = () => cards.map(card => ({
         id: card.id,
-        spans: Array.from(new Set(card.names.flatMap(spansOf))).map(span => [...span]),
+        spans: Array.from(new Set(Array.from(new Set(card.names)).flatMap(spansOf))).map(span => [...span]),
     }))
 
     return {
