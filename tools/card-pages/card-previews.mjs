@@ -14,8 +14,10 @@
 // component shows in its preview from the next build on.
 //
 // The browser is the Chromium @playwright/test installs for the smoke tests, so this adds no
-// dependency. Every request is answered from the build directory and every other one is refused:
-// no network is used, and no analytics hit can be sent.
+// dependency. Every request is answered from the build directory, except the three card fonts the
+// site itself loads from Google Fonts (Jost, Open Sans, Pangolin; see styles.scss), which are
+// fetched from there exactly as a visitor's browser fetches them. Everything else is refused, so
+// no analytics hit can be sent.
 
 import { chromium } from '@playwright/test'
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises'
@@ -61,7 +63,7 @@ const FRAME_CSS = `
   width: ${PREVIEW.width}px; height: ${PREVIEW.height}px;
   background: #b0e5df;
   display: flex; align-items: center; gap: 56px; padding: 0 60px; box-sizing: border-box;
-  font-family: Roboto, "Helvetica Neue", Arial, sans-serif; color: #1f4f52;
+  font-family: Jost, sans-serif; color: #1f4f52;
 }
 #og-frame .og-card {
   position: relative; flex: none; width: ${CARD_WIDTH}px; height: ${CARD_HEIGHT}px; overflow: hidden;
@@ -91,7 +93,7 @@ const FRAME_HTML = '<div class="og-card"></div><div class="og-text">'
 
 // The dialog itself is never seen (opacity, because it sits in the top layer, above any z-index),
 // but its card is held at exactly the size it will have on the frame, so the app's own text
-// fitting (FitTextDirective) fits it for that size before it is copied.
+// fitting (FitTextDirective) has fitted it for that size before it is copied.
 const DIALOG_CSS = `
 .cdk-overlay-container, .cdk-overlay-popover { opacity: 0 !important; }
 .card-detail-panel .card-wrapper { width: ${CARD_WIDTH}px !important; min-width: 0 !important; max-width: none !important; }
@@ -111,9 +113,15 @@ const TYPES = {
 const ORIGIN = 'http://wingsearch.invalid'
 const BASE = '/wingsearch/'
 
+// The font stylesheet styles.scss imports, and the font files it names. Nothing else goes out.
+export const FONT_HOSTS = /^https:\/\/(fonts\.googleapis\.com\/css2\?|fonts\.gstatic\.com\/)/
+// The faces the cards are set in. A preview drawn without them would quietly use a fallback.
+const CARD_FONTS = ['16px Jost', '16px "Open Sans"', '16px Pangolin', '16px CardenioModernBold', '16px ThirstyRoughLt']
+
 async function serveFromDisk(context, outDir) {
   const root = resolve(outDir)
   await context.route('**/*', async route => {
+    if (FONT_HOSTS.test(route.request().url())) return route.continue()
     const url = new URL(route.request().url())
     if (url.origin !== ORIGIN || !url.pathname.startsWith(BASE)) return route.abort('blockedbyclient')
     const path = resolve(root, decodeURIComponent(url.pathname.slice(BASE.length)) || 'index.html')
@@ -180,11 +188,12 @@ async function compose({ text, nameMax, nameMin, fitNameSource }) {
   const label = el => el.className || el.tagName.toLowerCase()
   const clipped = []
   let smallest = Infinity
+  let smallestAt = null
   for (const el of [...slot.querySelectorAll('*'), ...frame.querySelectorAll('.og-text *')]) {
     if (![...el.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())) continue
     const style = getComputedStyle(el)
     if (style.display === 'none' || style.visibility === 'hidden') continue
-    smallest = Math.min(smallest, parseFloat(style.fontSize))
+    if (parseFloat(style.fontSize) < smallest) [smallest, smallestAt] = [parseFloat(style.fontSize), label(el)]
     if (style.overflowY !== 'visible' && el.clientHeight > 0 && el.scrollHeight > el.clientHeight + 1) clipped.push(label(el))
   }
   const card = slot.getBoundingClientRect()
@@ -192,7 +201,7 @@ async function compose({ text, nameMax, nameMin, fitNameSource }) {
     const r = el.getBoundingClientRect()
     return r.width > 0 && r.height > 0 && (r.right > card.right + 1 || r.bottom > card.bottom + 1)
   }).map(label)
-  return { nameSize, smallest, clipped, outside }
+  return { nameSize, smallest, smallestAt, clipped, outside }
 }
 
 const COMPONENTS = { Bird: 'app-bird-card', Hummingbird: 'app-hummingbird-card', Bonus: 'app-bonus-card' }
@@ -210,21 +219,26 @@ async function openRenderer(browser, outDir) {
   const page = await context.newPage()
   const errors = []
   page.on('pageerror', e => errors.push(e.message))
-  // The route above refuses everything else; this is the proof that nothing got past it.
+  // The route refuses everything else; this is the proof that nothing else got past it.
   context.on('requestfinished', request => {
-    if (!request.url().startsWith(ORIGIN + '/') && !request.url().startsWith('data:')) errors.push(`request left the build: ${request.url()}`)
+    const url = request.url()
+    if (!url.startsWith(ORIGIN + '/') && !url.startsWith('data:') && !FONT_HOSTS.test(url)) errors.push(`request left the build: ${url}`)
   })
   await page.goto(`${ORIGIN}${BASE}`)
   await page.addStyleTag({ content: DIALOG_CSS + FRAME_CSS })
-  await page.evaluate(html => {
+  const missing = await page.evaluate(async ({ html, fonts }) => {
     const frame = Object.assign(document.createElement('div'), { id: 'og-frame', innerHTML: html })
     document.body.appendChild(frame)
-    return Promise.all([
-      document.fonts.load('40px CardenioModernBold'),
-      document.fonts.load('40px ThirstyRoughLt'),
-      document.fonts.ready,
-    ])
-  }, FRAME_HTML)
+    await Promise.all(fonts.map(font => document.fonts.load(font).catch(() => null)))
+    await document.fonts.ready
+    return fonts.filter(font => !document.fonts.check(font) || ![...document.fonts].some(f =>
+      f.status === 'loaded' && font.includes(f.family.replace(/"/g, ''))))
+  }, { html: FRAME_HTML, fonts: CARD_FONTS })
+  if (missing.length) {
+    await context.close()
+    throw new Error(`card-previews: the card fonts did not load (${missing.join(', ')}); `
+      + 'the three Google Fonts ones need fonts.googleapis.com and fonts.gstatic.com')
+  }
 
   // The router follows the address bar on popstate, as it does for the browser's back button.
   const navigate = path => page.evaluate(path => {

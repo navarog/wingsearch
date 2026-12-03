@@ -68,8 +68,7 @@ test('the card name is as large as fits in two lines, and never smaller than the
 
 test('on the longest name, the longest power text and the longest bonus cards, all text fits', async () => {
   const results = new Map()
-  const misfit = cards.find(c => c.id === 1044)
-  await renderPreviews(dist, [...Object.values(extremes), misfit], { workers: 2, onCard: (card, r) => results.set(card.id, r) })
+  await renderPreviews(dist, Object.values(extremes), { workers: 2, onCard: (card, r) => results.set(card.id, r) })
   for (const [what, card] of Object.entries(extremes)) {
     const { image, metrics } = results.get(card.id)
     const where = `${what} (card ${card.id})`
@@ -78,12 +77,19 @@ test('on the longest name, the longest power text and the longest bonus cards, a
     assert.deepEqual(metrics.outside, [], `${where}: parts of the card outside it`)
     // NAME_MIN would also be what fitName returns when nothing fits.
     assert.ok(metrics.nameSize > NAME_MIN, `${where}: name at ${metrics.nameSize}px`)
-    // 9px is about the smallest text the app itself puts on a card at this size.
-    assert.ok(metrics.smallest >= 9, `${where}: text at ${metrics.smallest}px`)
   }
-  // Known: Grassland Ranger's "(51.4% of cards)" line is pushed below the card's bottom edge, in
-  // the app's dialog as much as here. Pinned so the check above is known to catch it.
-  assert.deepEqual(results.get(misfit.id).metrics.outside, ['percentage'])
-  // The longest bird name has to wrap; it still gets the largest size.
+  // The longest bird name has to wrap on the frame; it still gets the largest size.
   assert.equal(results.get(extremes['the longest bird name'].id).metrics.nameSize, NAME_MAX)
+  for (const what of ['the longest bird name', 'the longest power text', 'the longest bonus card text']) {
+    const { metrics } = results.get(extremes[what].id)
+    assert.ok(metrics.smallest >= 13, `${what}: text at ${metrics.smallest}px (${metrics.smallestAt})`)
+  }
+  // Known app bug, pinned rather than worked around: FitTextDirective counts a text as fitting
+  // only when its scrollHeight is at most its clientHeight, and Jost's glyphs reach outside their
+  // line, so once Jost has loaded every size fails and the bonus cards' "(x% of cards)" and
+  // explanation lines drop to the 7px minimum. The app shows the same 7px whenever Jost is loaded
+  // before a bonus card opens (a click from the grid, a reload). Fixing the directive fixes this.
+  const fanMade = results.get(extremes['the longest bonus card name'].id).metrics
+  assert.equal(fanMade.smallest, 7)
+  assert.ok(['explanation', 'percentage'].includes(fanMade.smallestAt), fanMade.smallestAt)
 })

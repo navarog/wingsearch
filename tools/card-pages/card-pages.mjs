@@ -26,7 +26,7 @@ export const SITE = 'https://navarog.github.io/wingsearch/'
 // The link-preview picture of each card page, drawn by card-previews.mjs after this script. 1200x630
 // is the size Facebook asks for and the one the home page's ogimage.jpg already has. JPEG because
 // every app that unfurls links reads it, which is not true of WebP. Quality 60 keeps the 808
-// pictures under 40 MB in all (measured: 37 MB); the text on the card stays clean at that size.
+// pictures under 40 MB in all (measured: 36.4 MB); the card's text stays clean at that size.
 export const PREVIEW = { dir: 'preview', width: 1200, height: 630, type: 'image/jpeg', quality: 60 }
 
 export function previewFile(id) {

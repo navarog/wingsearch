@@ -114,8 +114,8 @@ test('the service worker manifest knows index.html and none of the card pages', 
 
 // The link-preview pictures (card-previews.mjs). The limits: Facebook takes up to 8 MB a picture,
 // and some chat apps are reported to drop previews over about 300 kB; 80 kB is far inside both and
-// still 1.5 times the largest picture measured (54.5 kB). The whole set has to stay under 40 MB so
-// that the deployed site does not double: it was 37.4 MB when this was written.
+// still 1.5 times the largest picture measured (53.4 kB). The whole set has to stay under 40 MB; it
+// was 36.4 MB when this was written.
 const PREVIEW_MAX_BYTES = 80_000
 const PREVIEWS_MAX_BYTES = 40_000_000
 
@@ -157,7 +157,7 @@ test('every preview picture exists, is a 1200x630 JPEG, and is within its byte l
     const bytes = readFileSync(file)
     assert.deepEqual(jpegSize(bytes), { width: PREVIEW.width, height: PREVIEW.height }, `${card.id}: not a 1200x630 JPEG`)
     assert.ok(bytes.length <= PREVIEW_MAX_BYTES, `${previewFile(card.id)} is ${bytes.length} bytes, over ${PREVIEW_MAX_BYTES}`)
-    // A blank or broken picture would be far smaller than any drawn card (the smallest measured is 31 kB).
+    // A blank or broken picture would be far smaller than any drawn card (the smallest measured is 31.0 kB).
     assert.ok(bytes.length >= 15_000, `${previewFile(card.id)} is only ${bytes.length} bytes`)
     total += statSync(file).size
   }
