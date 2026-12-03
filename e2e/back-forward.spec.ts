@@ -142,3 +142,21 @@ test('the list keeps its scroll position through Back and Forward', async ({ pag
   await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(600)
   await expect(tile).toBeFocused()
 })
+
+// The browser's own scroll restoration is switched off for card entries only. Switched off for the
+// list as well, a reload or a Back from another site put the list back at the top.
+test('the list keeps its scroll position through a reload and a Back from another page', async ({ page }) => {
+  await page.goto('./')
+  await expect(tiles(page).first()).toBeVisible()
+  await page.evaluate(() => window.scrollTo(0, 600))
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(600)
+
+  await page.reload()
+  await expect(tiles(page).first()).toBeVisible()
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(600)
+
+  await page.goto('about:blank')
+  await page.goBack()
+  await expect(tiles(page).first()).toBeVisible()
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(600)
+})
