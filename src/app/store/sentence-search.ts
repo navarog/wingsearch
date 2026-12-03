@@ -64,6 +64,11 @@ export interface Reading {
      * can only ask for a word, and asking for these would show exactly the cards that were not wanted.
      */
     refused: string[]
+    /**
+     * Words of one character that are neither searched nor understood: the `5` of `forest birds 5`. The
+     * text search cannot do anything with them, and the player is told so rather than left to guess.
+     */
+    dropped: string[]
     // Some run of the words is part of a card's name (`the forest owlet card`).
     named: boolean
 }
@@ -218,8 +223,19 @@ const TERMS: { say: string, label: string, filter: Filter, titles?: string[], sh
 
 const NEGATIONS = [
     'no', 'not', 'non', 'without', 'never', 'except', 'excluding', 'don\'t', 'dont', 'doesn\'t', 'doesnt',
-    'isn\'t', 'isnt', 'aren\'t', 'arent', 'can\'t', 'cant', 'cannot',
+    'isn\'t', 'isnt', 'aren\'t', 'arent', 'can\'t', 'cant', 'cannot', 'neither', 'nor',
 ]
+
+// What joins the items of a list: `not oceania or european`. A comma does too, and is kept on the token
+// before it, because punctuation is gone by the time the words are read. The nouns may stand between two
+// items without ending the list: `not oceania birds or european birds`.
+const CONNECTORS = ['and', 'or']
+const LISTED_NOUNS = ['bird', 'birds', 'card', 'cards', 'ones']
+
+// A text longer than this is not read. Nobody types a sentence of a hundred words, but a pasted page is
+// that long, and it is left to the text search exactly as before. A number stuck to its unit counts as
+// two (`40cm`), and a sentence that names twelve filters has 44. Reading 100 words takes under 10 ms.
+const MAX_WORDS = 100
 
 // Words a negation reaches across: `don't eat fish`, `not from the base game`. Any other word ends its reach,
 // so `non-predator wetland birds` is not about the wetland.
@@ -260,9 +276,14 @@ const table = <T>(entries: [string, T][]): Map<string, T> => new Map(entries)
 const fold = (text: string): string => removeDiacritics(String(text || '').toLowerCase())
 
 const split = (folded: string): string[] => folded
+    // An accent typed or stored as a mark of its own (`e` + U+0301, as in fifty of the French names) is
+    // part of its letter, not a gap between two words.
+    .replace(/\p{M}+/gu, '')
     .replace(/[’`´]/g, '\'')
     .replace(/≥/g, '>=')
     .replace(/≤/g, '<=')
+    // A dash between two numbers is a range: `50-75cm` is `50 to 75 cm`.
+    .replace(/(\d)\s*[-–—]\s*(?=\d)/g, '$1 to ')
     .replace(/(\d)(?=[^\d\s.,])/g, '$1 ')
     .replace(/([^\d\s.,])(?=\d)/g, '$1 ')
     .replace(/[^\p{L}\p{N}+<>=' ]+/gu, ' ')
@@ -272,8 +293,9 @@ const split = (folded: string): string[] => folded
 
 /**
  * Splits a search into the words everything here works on: lower case, diacritics folded the way the
- * index folds them, digits apart from what they are stuck to (`30cm`, `5+`, `<30`) and punctuation gone.
- * Card names go through the same steps, so a name in a sentence is found whatever its hyphens.
+ * index folds them, digits apart from what they are stuck to (`30cm`, `5+`, `<30`), a dash between two
+ * numbers turned into `to`, and punctuation gone. Card names go through the same steps, so a name in a
+ * sentence is found whatever its hyphens.
  */
 export const tokenize = (text: string): string[] => split(fold(text))
 
@@ -288,24 +310,40 @@ const nameKey = (words: string[]): string => words.map(word => word.replace(/'/g
  *
  * `whole` are names that count only in full: the bonus cards. `Large Bird Specialist` is a card, but
  * `a large bird` is a bird over 65 cm, and nobody looks for a bonus card by two words from its middle.
+ *
+ * `longest` is the number of words in the longest name, which is as long as a run can be.
  */
-export const nameIndex = (names: string[], whole: string[] = []): { runs: Set<string>, words: Set<string> } => {
+export const nameIndex = (
+    names: string[], whole: string[] = []
+): { runs: Set<string>, words: Set<string>, longest: number } => {
     const runs = new Set<string>()
     const single = new Set<string>()
+    let longest = 0
     // Folded in one piece: removeDiacritics is some sixty regex passes, and one pass over every name
     // at once costs a fraction of one per name.
     const folded = (of: string[]): string[][] => fold(Array.from(new Set(of)).join('\n')).split('\n').map(split)
     // `of the` is two words of Andean Cock-of-the-Rock and `de la` of thirty French names, and neither
     // says a card was meant: a run has to have a word in it that is not just grammar.
     const telling = (word: string): boolean => word.length > 3 && !STOP.has(word)
+    // Nor does a piece of a name that starts or ends on grammar: `and white` is two words of
+    // Black-and-White Warbler, and in `pink and white powers` it joins two colours. A whole name is
+    // a name however it starts (`Ny Guinea Fløjtefugl`).
+    const edge = (word: string): boolean => word.length > 2 && !STOP.has(word)
     folded(names).forEach(words => {
+        longest = Math.max(longest, words.length)
         words.forEach(word => single.add(word.replace(/'/g, '')))
         for (let from = 0; from < words.length; from++)
-            for (let to = from + 2; to <= words.length; to++)
-                if (words.slice(from, to).some(telling)) runs.add(nameKey(words.slice(from, to)))
+            for (let to = from + 2; to <= words.length; to++) {
+                const run = words.slice(from, to)
+                const all = from === 0 && to === words.length
+                if (run.some(telling) && (all || (edge(run[0]) && edge(run[run.length - 1])))) runs.add(nameKey(run))
+            }
     })
-    folded(whole).filter(words => words.length > 1).forEach(words => runs.add(nameKey(words)))
-    return { runs, words: single }
+    folded(whole).filter(words => words.length > 1).forEach(words => {
+        longest = Math.max(longest, words.length)
+        runs.add(nameKey(words))
+    })
+    return { runs, words: single, longest }
 }
 
 interface Token {
@@ -314,6 +352,8 @@ interface Token {
     taken?: boolean
     // Left to the text search exactly as typed.
     kept?: boolean
+    // A comma followed the word.
+    comma?: boolean
 }
 
 interface Vocabulary {
@@ -369,13 +409,41 @@ const rangePhrase = (tokens: Token[], from: number, to: number, kind: RangeKind,
     return { words: words(tokens, from, to), label: rangeLabel(kind, text), filter: { range: kind, min, max } }
 }
 
+/** What a number phrase says: one compared number, or the two ends of a range. No `kind`: nothing to read here. */
+interface Measure {
+    end: number
+    kind: RangeKind
+    comparison?: Comparison
+    n?: number
+    low?: number
+    high?: number
+}
+
+// What a comparison becomes with a negation in front of it: `not under 30 cm` is 30 cm or more.
+const OPPOSITE: { [key in Comparison]?: Comparison } = { ge: 'lt', gt: 'le', le: 'gt', lt: 'ge' }
+
+/**
+ * The phrase for a measure whose words start at `from`. With a negation in front the comparison is turned
+ * round; an exact value or a range has nothing to turn into, and gives null.
+ */
+const measurePhrase = (tokens: Token[], from: number, found: Measure, negated: boolean): Phrase => {
+    if (found.comparison === undefined) {
+        if (negated) return null
+        const label = rangeLabel(found.kind, `${found.low}–${found.high}`)
+        return { words: words(tokens, from, found.end), label, filter: { range: found.kind, min: found.low, max: found.high } }
+    }
+    const comparison = negated ? OPPOSITE[found.comparison] : found.comparison
+    return comparison ? rangePhrase(tokens, from, found.end, found.kind, comparison, found.n) : null
+}
+
 /**
  * A number and what it measures, starting at `at`: `at least 5 points`, `5+ points`, `2 points or less`,
  * `wingspan over 100 cm`, `egg limit of 6`, `worth 5 or more`, `costs 1` (before a food), `between 50 and
- * 75 cm`, and `under 30` -- a compared number of 10 or more can only be centimetres, since nothing else on
- * a card goes that high.
+ * 75 cm`, `50 to 75 cm`, `from 5 to 7 points` (and `50-75cm`, which `split` has turned into `50 to 75 cm`),
+ * and `under 30` -- a compared number of 10 or more can only be centimetres, since nothing else on a card
+ * goes that high.
  */
-const numberPhrase = (tokens: Token[], at: number, afterPowerVerb: boolean): { phrase: Phrase, end: number } => {
+const numberPhrase = (tokens: Token[], at: number, afterPowerVerb: boolean): Measure => {
     let next = at
     let comparison: Comparison = null
     let kind: RangeKind = null
@@ -386,19 +454,23 @@ const numberPhrase = (tokens: Token[], at: number, afterPowerVerb: boolean): { p
         next += marker.length
         while (free(tokens[next]) && GLUE.includes(tokens[next].word)) next++
     }
+    // `lay 2 eggs` and `gain 1 food` are what a power does, not how many eggs or how much food a bird has.
+    const aboutPower = (of: RangeKind): boolean => !marker && afterPowerVerb && (of === 'eggs' || of === 'foodCost')
 
-    if (free(tokens[next]) && tokens[next].word === 'between') {
-        const low = numberAt(tokens, next + 1)
-        const high = numberAt(tokens, next + 3)
-        const unit = phraseAt(tokens, next + 4, UNIT_TABLE, 2)
-        if (low !== null && high !== null && tokens[next + 2]?.word === 'and' && (unit || kind || high >= 10)) {
-            const end = next + 4 + (unit ? unit.length : 0)
-            const of = unit ? unit.value : kind || 'wingspan'
-            const label = rangeLabel(of, `${low}–${high}`)
-            return { phrase: { words: words(tokens, at, end), label, filter: { range: of, min: low, max: high } }, end }
-        }
-        return null
+    const opener = free(tokens[next]) && ['between', 'from'].includes(tokens[next].word) ? tokens[next].word : null
+    const first = opener ? next + 1 : next
+    const low = numberAt(tokens, first)
+    const joiner = free(tokens[first + 1]) ? tokens[first + 1].word : null
+    const high = low !== null ? numberAt(tokens, first + 2) : null
+    if (high !== null && (joiner === 'to' || (opener === 'between' && joiner === 'and'))) {
+        const unit = phraseAt(tokens, first + 3, UNIT_TABLE, 2)
+        const of = unit ? unit.value : kind || (high >= 10 ? 'wingspan' : null)
+        if (!of) return null
+        // What a power does is passed over whole, so that `lay 2 to 3 eggs` does not leave `3 eggs` behind.
+        const end = first + 3 + (unit ? unit.length : 0)
+        return { end, kind: aboutPower(of) ? null : of, low: Math.min(low, high), high: Math.max(low, high) }
     }
+    if (opener === 'between') return null
 
     const before = phraseAt(tokens, next, COMPARE_BEFORE_TABLE, 3)
     if (before) {
@@ -429,10 +501,9 @@ const numberPhrase = (tokens: Token[], at: number, afterPowerVerb: boolean): { p
 
     if (!kind && comparison && n >= 10) kind = 'wingspan'
     if (!kind) return null
-    // `lay 2 eggs` and `gain 1 food` are what a power does, not how many eggs or how much food a bird has.
-    if (!marker && !comparison && afterPowerVerb && (kind === 'eggs' || kind === 'foodCost')) return null
+    if (!comparison && aboutPower(kind)) return null
 
-    return { phrase: rangePhrase(tokens, at, next, kind, comparison || 'eq', n), end: next }
+    return { end: next, kind, comparison: comparison || 'eq', n }
 }
 
 /** How far back a negation (or `only`) reaches from the word at `at`: the index it starts at, or -1. */
@@ -446,8 +517,50 @@ const reachBack = (tokens: Token[], at: number, wanted: string[]): number => {
     return -1
 }
 
-const readTokens = (tokens: Token[], vocabulary: Vocabulary): Phrase[] => {
-    const phrases: { at: number, phrase: Phrase }[] = []
+// What a phrase is about, for telling whether two of them are items of one list.
+const kindOf = (filter: Filter): string =>
+    ['habitat', 'food', 'nest', 'color', 'expansion', 'bonus'].find(key => filter[key] !== undefined) || null
+
+// A word that can stand between two items of a list.
+const joining = (token: Token): boolean =>
+    free(token) && (CONNECTORS.includes(token.word) || FILLER.includes(token.word) || LISTED_NOUNS.includes(token.word))
+
+/**
+ * Whether the words from `from` up to `to` do nothing but join two items of a list: `or`, `and` and
+ * filler -- or nothing at all, after a comma (`no fish, rodents or seeds`).
+ */
+const joins = (tokens: Token[], from: number, to: number): boolean => {
+    const between = tokens.slice(from, to)
+    return between.every(joining) && (between.some(token => CONNECTORS.includes(token.word)) || !!tokens[from - 1]?.comma)
+}
+
+interface Found {
+    at: number
+    end: number
+    phrase: Phrase
+}
+
+// The same words read the same way twice (`wetland birds or wetland things`) are one chip.
+const unique = (found: Found[]): Found[] => found.filter(({ phrase }, index) =>
+    found.findIndex(other => other.phrase.words === phrase.words
+        && JSON.stringify(other.phrase.filter) === JSON.stringify(phrase.filter)) === index)
+
+/**
+ * The phrases the player turned back into plain text by removing their chip are taken out here, after
+ * everything has been read, and their words kept as typed. Reading first means removing one chip never
+ * changes what another says: `not oceania or european` without its first chip still leaves Europe out.
+ */
+const withoutRemoved = (tokens: Token[], found: Found[], asText: string[]): Found[] => found.filter(({ at, end, phrase }) => {
+    if (!asText.includes(phrase.words)) return true
+    tokens.slice(at, end).forEach(token => {
+        token.taken = false
+        token.kept = true
+    })
+    return false
+})
+
+const readTokens = (tokens: Token[], vocabulary: Vocabulary, asText: string[]): Phrase[] => {
+    let numbers: Found[] = []
     const hasPowerVerb = tokens.some(token => POWER_VERBS.includes(token.word))
 
     // Numbers first, so that `food cost of 2` is a number before `food` is anything else.
@@ -456,14 +569,40 @@ const readTokens = (tokens: Token[], vocabulary: Vocabulary): Phrase[] => {
         const afterPowerVerb = tokens.slice(Math.max(0, at - 2), at).some(token => POWER_VERBS.includes(token.word))
         const found = numberPhrase(tokens, at, afterPowerVerb)
         if (!found) continue
-        take(tokens, at, found.end)
-        phrases.push({ at, phrase: found.phrase })
+        // `not under 30 cm` is 30 cm or more. `not exactly 5 points` has no filter to become: it is left
+        // alone, negation and all, rather than read as the 5 points that were not wanted.
+        const negatedFrom = reachBack(tokens, at, NEGATIONS)
+        const from = negatedFrom >= 0 ? negatedFrom : at
+        const phrase = found.kind ? measurePhrase(tokens, from, found, negatedFrom >= 0) : null
+        if (phrase) {
+            take(tokens, from, found.end)
+            numbers.push({ at: from, end: found.end, phrase })
+        }
         at = found.end - 1
     }
-    const measured = new Set(phrases.map(({ phrase }) => phrase.filter.range))
+    numbers = withoutRemoved(tokens, unique(numbers), asText)
+    const measured = new Set(numbers.map(({ phrase }) => phrase.filter.range))
 
+    let terms: Found[] = []
+    // The item before, which this one may be listed with, and where a size word ruled out by a negation ended.
+    let last: { end: number, kind: string, not: boolean } = null
+    let ruledOut = -1
+    // `ground` alone is in too many power texts to be the nest, but not where it is listed with nests:
+    // `ground or cavity nests`, `bowl, ground or star nests`.
+    const groundListed = (at: number): boolean => {
+        if (!free(tokens[at]) || tokens[at].word !== 'ground') return false
+        if (last && last.kind === 'nest' && joins(tokens, last.end, at)) return true
+        for (let next = at + 1; next < tokens.length; next++) {
+            const after = phraseAt(tokens, next, vocabulary.terms, vocabulary.longest)
+            if (after) return after.value.filter.nest !== undefined && joins(tokens, at + 1, next)
+            // Only what can stand between two items of a list is looked past.
+            if (!joining(tokens[next])) return false
+        }
+        return false
+    }
     for (let at = 0; at < tokens.length; at++) {
         const found = phraseAt(tokens, at, vocabulary.terms, vocabulary.longest)
+            || (groundListed(at) ? { value: vocabulary.terms.get('ground nest'), length: 1 } : null)
         if (!found) continue
         const { label, filter, show } = found.value
         const end = at + found.length
@@ -473,27 +612,35 @@ const readTokens = (tokens: Token[], vocabulary: Vocabulary): Phrase[] => {
         // `attract hummingbirds` is what a power does.
         if (filter.type && hasPowerVerb) continue
         if (filter.range) {
-            // `not cheap` has no filter to become, so it is left to the text rather than read as `cheap`.
-            if (reachBack(tokens, at, NEGATIONS) >= 0) continue
+            // `not cheap` has no filter to become, so it is left to the text rather than read as `cheap`,
+            // and so is what it is listed with: `not cheap or small`.
+            if (reachBack(tokens, at, NEGATIONS) >= 0 || (ruledOut >= 0 && joins(tokens, ruledOut, at))) {
+                ruledOut = end
+                continue
+            }
             // A number says it better than an adjective: `tiny birds under 20cm` is under 20 cm.
             take(tokens, at, end)
             if (!measured.has(filter.range))
-                phrases.push({ at, phrase: { words: words(tokens, at, end), label: show, filter } })
+                terms.push({ at, end, phrase: { words: words(tokens, at, end), label: show, filter } })
             continue
         }
 
+        const kind = kindOf(filter)
         const negatable = !filter.type && !filter.beak && !filter.fanArt && filter.nest !== 'none' && filter.color !== 'none'
         const negatedFrom = negatable ? reachBack(tokens, at, NEGATIONS) : -1
-        const onlyFrom = filter.habitat && negatedFrom < 0 ? reachBack(tokens, at, ['only']) : -1
-        const onlyAfter = filter.habitat && negatedFrom < 0 && onlyFrom < 0 && free(tokens[end]) && tokens[end].word === 'only'
+        // A negation holds for the rest of its list: `not oceania or european` leaves out both.
+        const listed = negatable && negatedFrom < 0 && !!last && last.not && last.kind === kind && joins(tokens, last.end, at)
+        const not = negatedFrom >= 0 || listed
+        const onlyFrom = filter.habitat && !not ? reachBack(tokens, at, ['only']) : -1
+        const onlyAfter = filter.habitat && !not && onlyFrom < 0 && free(tokens[end]) && tokens[end].word === 'only'
         const from = negatedFrom >= 0 ? negatedFrom : onlyFrom >= 0 ? onlyFrom : at
         const to = onlyAfter ? end + 1 : end
-        const not = negatedFrom >= 0
         const only = onlyFrom >= 0 || onlyAfter
 
         take(tokens, from, to)
-        phrases.push({
+        terms.push({
             at: from,
+            end: to,
             phrase: {
                 words: words(tokens, from, to),
                 label: [
@@ -503,8 +650,10 @@ const readTokens = (tokens: Token[], vocabulary: Vocabulary): Phrase[] => {
                 filter: { ...filter, ...(not ? { not } : {}), ...(only ? { only } : {}) },
             },
         })
+        last = { end: to, kind, not }
         at = end - 1
     }
+    terms = withoutRemoved(tokens, unique(terms), asText)
 
     // A unit left behind by a number that has been read (`tiny birds under 20cm wingspan`) is not a word
     // to search for: there it would keep only the powers that mention a wingspan.
@@ -513,7 +662,7 @@ const readTokens = (tokens: Token[], vocabulary: Vocabulary): Phrase[] => {
         if (unit && measured.has(unit)) token.taken = true
     })
 
-    return phrases.sort((a, b) => a.at - b.at).map(({ phrase }) => phrase)
+    return [...numbers, ...terms].sort((a, b) => a.at - b.at).map(({ phrase }) => phrase)
 }
 
 /**
@@ -547,29 +696,32 @@ export const sentenceReader = (
         read: (text: string, asText: string[] = []): Reading => {
             vocabulary = vocabulary || build()
             index = index || nameIndex(names(), whole())
-            const runs = index.runs
-            const tokens: Token[] = tokenize(text).map(word => ({ word }))
-
-            // Phrases the player turned back into plain text by removing their chip.
-            asText.forEach(phrase => {
-                const wanted = phrase.split(' ')
-                for (let at = 0; at + wanted.length <= tokens.length; at++)
-                    if (wanted.every((word, offset) => tokens[at + offset].word === word))
-                        tokens.slice(at, at + wanted.length).forEach(token => token.kept = true)
+            const { runs, longest } = index
+            // Split at the commas first, to remember where they were: a comma joins a list.
+            const tokens: Token[] = fold(text).split(/[,;]/).flatMap((piece, at, pieces) => {
+                const of: Token[] = split(piece).map(word => ({ word }))
+                if (of.length && at < pieces.length - 1) of[of.length - 1].comma = true
+                return of
             })
+            if (tokens.length > MAX_WORDS)
+                return { phrases: [], rest: [], named: false, refused: [], dropped: [] }
 
-            // Card names, longest first.
+            // Card names, longest first, and no longer than the longest name there is. A run made of
+            // nothing but filter words and grammar is not one: `giant fish eaters` are big birds that
+            // eat fish, though `giant fish` is two words of a name.
+            const filterWord = (word: string): boolean => STOP.has(word) || vocabulary.terms.has(word)
             let named = false
-            for (let length = tokens.length; length >= 2; length--)
+            for (let length = Math.min(tokens.length, longest); length >= 2; length--)
                 for (let at = 0; at + length <= tokens.length; at++) {
                     const run = tokens.slice(at, at + length)
-                    if (run.every(token => !token.kept) && runs.has(nameKey(run.map(token => token.word)))) {
+                    if (run.every(token => !token.kept) && runs.has(nameKey(run.map(token => token.word)))
+                        && !run.every(token => filterWord(token.word))) {
                         run.forEach(token => token.kept = true)
                         named = true
                     }
                 }
 
-            const phrases = readTokens(tokens, vocabulary)
+            const phrases = readTokens(tokens, vocabulary, asText)
 
             // A negation no phrase used governs the words after it, up to the next phrase.
             const refused: string[] = []
@@ -583,11 +735,15 @@ export const sentenceReader = (
                 }
             })
 
-            const rest = tokens
-                .filter(token => !token.taken && (token.kept || (!STOP.has(token.word) && token.word.length > 1)))
+            const left = tokens.filter(token => !token.taken)
+            const rest = left
+                .filter(token => token.kept || (!STOP.has(token.word) && token.word.length > 1))
                 .map(token => ({ word: token.word, kept: !!token.kept }))
+            const dropped = left
+                .filter(token => !token.kept && !STOP.has(token.word) && token.word.length === 1)
+                .map(token => token.word)
 
-            return { phrases, rest, named, refused: refused.length > 1 ? refused : [] }
+            return { phrases, rest, named, refused: refused.length > 1 ? refused : [], dropped }
         },
 
         /** Whether `word` is a whole word of some bird's name. */

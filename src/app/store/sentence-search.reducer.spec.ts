@@ -111,6 +111,27 @@ describe('a search read as a sentence', () => {
             expect(state.understood).toBeNull()
             expect(state.suggestionsFor).toBeNull()
         })
+
+        it('shows nothing, as before, for a pasted paragraph, and does so at once', () => {
+            // More than 100 words are not read. Reading them took seconds: 800 words froze the page for ten.
+            const LOREM = 'lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore'.split(' ')
+            const lorem = (count: number) => Array.from({ length: count }, (_, index) => LOREM[index % LOREM.length]).join(' ')
+            const paragraph = `${SENTENCE} ${lorem(95)}`
+            const page = Array.from({ length: 800 }, (_, index) => ['wetland', 'forest', 'heron', 'tuck'][index % 4]).join(' ')
+            search(SENTENCE)
+            const started = performance.now()
+            const states = [search(paragraph), search(page)]
+
+            expect(performance.now() - started).toBeLessThan(1000)
+            expect(paragraph.split(' ').length).toBe(101)
+            // One word fewer is read.
+            expect(labelsOf(search(`${SENTENCE} ${lorem(94)}`))).toEqual(['food cost ≤ 1', 'Wetland'])
+            states.forEach(state => {
+                expect(cardsOf(state)).toEqual([])
+                expect(state.understood).toBeNull()
+                expect(state.suggestionsFor).toBeNull()
+            })
+        })
     })
 
     describe('a sentence', () => {
@@ -161,6 +182,53 @@ describe('a search read as a sentence', () => {
             expect(readingOf(state).chips).toEqual(['not oceania'])
             expect(cardsOf(state).some(isBonusCard)).toBeTrue()
             expect(cardsOf(state).every(card => (card as BirdCard).Set !== 'oceania')).toBeTrue()
+        })
+
+        it('leaves out everything in a negated list, not only the first of it', () => {
+            const expansions = search('everything except oceania and european')
+            const nests = search('without bowl or cavity nests')
+            const foods = search('birds that eat neither fish nor rodents')
+
+            expect(labelsOf(expansions)).toEqual(['not Oceania expansion', 'not European expansion'])
+            expect(cardsOf(expansions).length).toBe(620)
+            expect(cardsOf(expansions).some(card => ['oceania', 'european'].includes((card as BirdCard).Set))).toBeFalse()
+            expect(labelsOf(nests)).toEqual(['not bowl nest', 'not cavity nest'])
+            expect(birdsOf(nests).length).toBe(403)
+            expect(birdsOf(nests).some(card => ['bowl', 'cavity'].includes(card['Nest type']))).toBeFalse()
+            expect(labelsOf(foods)).toEqual(['no fish', 'no rodent'])
+            expect(birdsOf(foods).length).toBe(514)
+            expect(birdsOf(foods).some(card => !!card.Fish || !!card.Rodent)).toBeFalse()
+        })
+
+        it('knows the ground nest in a list of nests, where the word nest is said once', () => {
+            const either = search('birds with ground or platform nests')
+            const neither = search('without ground or cavity nests')
+
+            expect(labelsOf(either)).toEqual(['ground nest', 'platform nest'])
+            expect(birdsOf(either).length).toBe(307)
+            expect(birdsOf(either).every(card => ['ground', 'platform'].includes(card['Nest type']))).toBeTrue()
+            expect(labelsOf(neither)).toEqual(['not ground nest', 'not cavity nest'])
+            expect(birdsOf(neither).length).toBe(383)
+            expect(birdsOf(neither).some(card => ['ground', 'cavity'].includes(card['Nest type']))).toBeFalse()
+        })
+
+        it('reads a range, however it is written, as the panel\'s own range', () => {
+            const byPanel = search('', { wingspan: { min: 50, max: 75 }, stats: { ...FORM.stats, bonuses: false, hummingbirds: false } })
+            const points = search('birds worth 5-7 points in the forest')
+
+            expect(cardsOf(byPanel).length).toBe(132)
+            ;['wingspan 50-75cm', '50 to 75 cm', 'between 50 and 75 cm'].forEach(typed => {
+                expect([typed, labelsOf(search(typed))]).toEqual([typed, ['50–75 cm']])
+                expect([typed, idsOf(search(typed))]).toEqual([typed, idsOf(byPanel)])
+            })
+            expect(labelsOf(points)).toEqual(['points 5–7', 'Forest'])
+            expect(birdsOf(points).length).toBe(102)
+            expect(birdsOf(points).every(card => card['Victory points'] >= 5 && card['Victory points'] <= 7 && !!card.Forest)).toBeTrue()
+        })
+
+        it('turns a negated comparison round', () => {
+            expect(labelsOf(search('birds not under 30cm'))).toEqual(['≥ 30 cm'])
+            expect(idsOf(search('birds not under 30cm'))).toEqual(idsOf(search('birds of 30cm or more')))
         })
 
         it('adds the rulings of the cards it found when the rulings view is on', () => {
@@ -263,6 +331,20 @@ describe('a search read as a sentence', () => {
             expect(birdsOf(state).length).toBe(pink.length)
         })
 
+        it('are named when they are a lone character, which is neither understood nor searched', () => {
+            const state = search('cheap wetland birds 7')
+
+            expect(readingOf(state)).toEqual({ chips: ['cheap', 'wetland'], text: '', unused: '7' })
+            expect(idsOf(state)).toEqual(idsOf(search('cheap wetland birds')))
+        })
+
+        it('are named with the negation when a negated number has no filter', () => {
+            const state = search('forest birds not worth 5 points')
+
+            expect(readingOf(state)).toEqual({ chips: ['forest'], text: '', unused: 'not worth 5 points' })
+            expect(idsOf(state)).toEqual(idsOf(search('forest birds zzz')))
+        })
+
         it('are set aside when they are not on the card that was named', () => {
             const state = search('white stork eggs')
 
@@ -295,6 +377,27 @@ describe('a search read as a sentence', () => {
             expect(readingOf(woods)).toEqual({ chips: ['woods'], text: '', unused: '' })
             expect(birdsOf(woods).length).toBe(initialState.birdCards.filter(card => isBirdCard(card) && !!card.Forest).length)
             expect(labelsOf(round)).toEqual(['teal power'])
+        })
+
+        it('is not the word that joins two colours', () => {
+            // `and white` is two words of Black-and-White Warbler, `and yellow` of Blue-and-Yellow Macaw.
+            const state = search('pink and white powers')
+
+            expect(readingOf(state)).toEqual({ chips: ['pink', 'white powers'], text: '', unused: '' })
+            expect(birdsOf(state).length).toBe(189)
+            expect(birdsOf(state).every(card => card.Color === 'pink' || card.Color === 'white')).toBeTrue()
+            expect(idsOf(state).slice().sort()).toEqual(idsOf(search('white and pink powers')).slice().sort())
+            expect(labelsOf(search('teal and yellow powers'))).toEqual(['teal power', 'yellow power'])
+            expect(namesOf(search('black and white warbler'))).toEqual(['Black-and-White Warbler'])
+        })
+
+        it('is not two filter words that some name happens to have side by side', () => {
+            // Giant Fish Owl. The card itself is still found by its name.
+            const state = search('giant fish eaters')
+
+            expect(labelsOf(state)).toEqual(['≥ 100 cm', 'eats fish'])
+            expect(birdsOf(state).length).toBe(51)
+            expect(namesOf(search('giant fish owl'))).toEqual(['Giant Fish Owl'])
         })
 
         it('is a bonus card only by its whole name', () => {
@@ -397,6 +500,21 @@ describe('a search read as a sentence', () => {
             expect(readingOf(state)).toEqual({ chips: ['cheap'], text: 'wetland tuck', unused: '' })
             expect(birdsOf(state).every(card => foodCost(card) <= 1 && /wetland/i.test(card['Power text']))).toBeTrue()
             expect(namesOf(state)).toEqual(['Common Teal'])
+        })
+
+        it('leaves the rest of a negated list negated', () => {
+            // Removing the chip with the `not` in it used to be the only way to see the second one as wanted.
+            const state = search('not oceania or european', { asText: ['not oceania'] })
+
+            expect(labelsOf(state)).toEqual(['not European expansion'])
+            expect(cardsOf(state).some(card => (card as BirdCard).Set === 'european')).toBeFalse()
+        })
+
+        it('shows one chip for a phrase typed twice, and removing it leaves none', () => {
+            const typed = 'wetland birds or wetland things that tuck'
+
+            expect(readingOf(search(typed))).toEqual({ chips: ['wetland'], text: 'tuck', unused: '' })
+            expect(readingOf(search(typed, { asText: ['wetland'] })).chips).toEqual([])
         })
 
         it('shows what the words find as plain text once every chip is removed', () => {

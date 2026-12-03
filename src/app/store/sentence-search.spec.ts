@@ -10,6 +10,7 @@ import { Filter, narrowQuery, nameIndex, Phrase, sentenceReader, stem, stillType
 const NAMES = [
     'Forest Owlet', 'Fish Crow', 'Pink-Eared Duck', 'Common Teal', 'Prairie Falcon', 'Anna\'s Hummingbird',
     'European Robin', 'White Stork', 'Great Blue Heron', 'Brown Pelican', 'Kākāpō', 'Bowl Maker',
+    'Black-and-White Warbler', 'Blue-and-Yellow Macaw', 'Giant Fish Owl', 'Andean Cock-of-the-Rock',
 ]
 
 // Bonus cards, which count as a name only in full.
@@ -48,6 +49,17 @@ describe('reading a search as a sentence', () => {
         it('keeps an apostrophe inside a word, whichever one was typed', () => {
             expect(tokenize('don’t')).toEqual(['don\'t'])
             expect(tokenize('\'quoted\'')).toEqual(['quoted'])
+        })
+
+        it('reads a dash between two numbers as `to`, and any other dash as a gap', () => {
+            expect(tokenize('5-7 points')).toEqual(['5', 'to', '7', 'points'])
+            expect(tokenize('wingspan 50–75cm')).toEqual(['wingspan', '50', 'to', '75', 'cm'])
+            expect(tokenize('pink-eared duck')).toEqual(['pink', 'eared', 'duck'])
+        })
+
+        it('reads a letter and an accent typed after it as one letter, not as the end of a word', () => {
+            // Fifty of the French bird names are stored that way.
+            expect(tokenize('E\u0301gothe\u0300le de Nouvelle-Cale\u0301donie')).toEqual(['egothele', 'de', 'nouvelle', 'caledonie'])
         })
 
         it('gives nothing for nothing', () => {
@@ -89,6 +101,20 @@ describe('reading a search as a sentence', () => {
                 ['ground birds', [], 'ground'],
                 ['birds without a nest', ['no nest'], ''],
             ])
+        })
+
+        it('reads ground without the word nest where it is listed with nests', () => {
+            each([
+                ['ground or cavity nests', ['ground nest', 'cavity nest'], ''],
+                ['bowl, ground or star nests', ['bowl nest', 'ground nest', 'star nest'], ''],
+                ['platform or ground', ['platform nest', 'ground nest'], ''],
+                ['without ground or cavity nests', ['not ground nest', 'not cavity nest'], ''],
+                ['without platform, ground or cavity nests', ['not platform nest', 'not ground nest', 'not cavity nest'], ''],
+                // Not listed: nothing joins the two.
+                ['ground birds with a bowl nest', ['bowl nest'], 'ground'],
+                ['ground forest', ['Forest'], 'ground'],
+            ])
+            expect(filtersOf('ground or cavity nests')).toEqual([{ nest: 'ground' }, { nest: 'cavity' }])
         })
 
         it('reads star nest and wild nest as the same nest, in the singular and the plural', () => {
@@ -228,6 +254,31 @@ describe('reading a search as a sentence', () => {
             expect(filtersOf('between 50 and 75 cm')).toEqual([{ range: 'wingspan', min: 50, max: 75 }])
         })
 
+        it('reads the same range written with a dash, with to, and from one number to another', () => {
+            each([
+                ['wingspan 50-75cm', ['50–75 cm'], ''],
+                ['50 to 75 cm', ['50–75 cm'], ''],
+                ['5-7 points', ['points 5–7'], ''],
+                ['5 to 7 points', ['points 5–7'], ''],
+                ['birds worth 5-7 points in the forest', ['points 5–7', 'Forest'], ''],
+                ['from 2 to 3 eggs', ['eggs 2–3'], ''],
+                ['costs 1-2 food', ['food cost 1–2'], ''],
+                // The smaller number is the lower end, whichever came first.
+                ['75 to 50 cm', ['50–75 cm'], ''],
+            ])
+            expect(filtersOf('wingspan 50-75cm')).toEqual([{ range: 'wingspan', min: 50, max: 75 }])
+            expect(filtersOf('5 to 7 points')).toEqual([{ range: 'points', min: 5, max: 7 }])
+            // One chip, and its words are the whole range: removing it gives all of them back.
+            expect(reader.read('5 to 7 points').phrases.map(phrase => phrase.words)).toEqual(['5 to 7 points'])
+        })
+
+        it('takes a range of two numbers of 10 or more for centimetres, and leaves a smaller one alone', () => {
+            each([
+                ['between 50 and 75', ['50–75 cm'], ''],
+                ['5 to 7', [], ''],
+            ])
+        })
+
         it('takes a compared number of 10 or more for centimetres, and leaves a smaller one alone', () => {
             each([
                 ['birds under 30', ['< 30 cm'], ''],
@@ -240,6 +291,8 @@ describe('reading a search as a sentence', () => {
             each([
                 ['lay 2 eggs', [], 'lay eggs'],
                 ['gain 1 food', [], 'gain food'],
+                // Not `eggs = 3` from the second half of the range either.
+                ['lay 2 to 3 eggs', [], 'lay eggs'],
             ])
         })
 
@@ -311,6 +364,66 @@ describe('reading a search as a sentence', () => {
             expect(reader.read('forest birds that tuck').refused).toEqual([])
         })
 
+        it('carries a negation to the next thing of the same kind in a list', () => {
+            each([
+                ['not oceania or european', ['not Oceania expansion', 'not European expansion'], ''],
+                ['everything except oceania and european', ['not Oceania expansion', 'not European expansion'], ''],
+                ['without bowl or cavity nests', ['not bowl nest', 'not cavity nest'], ''],
+                ['no fish or rodents', ['no fish', 'no rodent'], ''],
+                ['not brown or pink powers', ['not brown power', 'not pink power'], ''],
+                ['not forest or grassland', ['not Forest', 'not Grassland'], ''],
+                ['not predators or flocking', ['not predator', 'not flocking'], ''],
+                // A comma joins like `and`, and the list can go on.
+                ['no fish, rodents or seeds', ['no fish', 'no rodent', 'no seed'], ''],
+                // The noun may be repeated between the two.
+                ['not oceania birds or european birds', ['not Oceania expansion', 'not European expansion'], ''],
+            ])
+            expect(filtersOf('not oceania or european'))
+                .toEqual([{ expansion: 'oceania', not: true }, { expansion: 'european', not: true }])
+        })
+
+        it('reads neither and nor as negations', () => {
+            each([
+                ['birds that eat neither fish nor rodents', ['no fish', 'no rodent'], ''],
+                ['nor seeds', ['no seed'], ''],
+            ])
+        })
+
+        it('does not carry a negation to another kind of thing, past another word, or without a joining word', () => {
+            each([
+                ['not forest or bowl nests', ['not Forest', 'bowl nest'], ''],
+                ['not oceania but european', ['not Oceania expansion', 'European expansion'], ''],
+                ['non-forest wetland birds', ['not Forest', 'Wetland'], ''],
+                // The comma is after `wetland birds`, which is not negated.
+                ['non-forest wetland birds, grassland birds', ['not Forest', 'Wetland', 'Grassland'], ''],
+                ['european and not oceania', ['European expansion', 'not Oceania expansion'], ''],
+            ])
+        })
+
+        it('turns a negated comparison round', () => {
+            each([
+                ['birds not under 30cm', ['≥ 30 cm'], ''],
+                ['not over 50 cm', ['≤ 50 cm'], ''],
+                ['birds that can\'t hold more than 2 eggs', ['eggs ≤ 2'], ''],
+                ['not worth at least 5 points', ['points < 5'], ''],
+            ])
+            expect(filtersOf('birds not under 30cm')).toEqual([{ range: 'wingspan', min: 30, max: Infinity }])
+            // The negation is part of the chip's words, like any other.
+            expect(reader.read('birds not under 30cm').phrases.map(phrase => phrase.words)).toEqual(['not under 30 cm'])
+        })
+
+        it('refuses a negated exact number, range or size word, which the panel cannot say', () => {
+            expect(reader.read('forest birds not worth 5 points')).toEqual(jasmine.objectContaining({
+                rest: [], refused: ['not', 'worth', '5', 'points'],
+            }))
+            expect(read('forest birds not worth 5 points')[0]).toEqual(['Forest'])
+            expect(reader.read('not between 50 and 75 cm wetland').refused).toEqual(['not', 'between', '50', 'and', '75', 'cm'])
+            expect(read('not between 50 and 75 cm wetland')[0]).toEqual(['Wetland'])
+            // Both size words of the list are under the negation, not only the first.
+            expect(reader.read('not cheap or small wetland birds').refused).toEqual(['not', 'cheap', 'or', 'small'])
+            expect(read('not cheap or small wetland birds')[0]).toEqual(['Wetland'])
+        })
+
         it('reads only before a habitat or after it', () => {
             each([
                 ['only forest', ['only Forest'], ''],
@@ -371,8 +484,51 @@ describe('reading a search as a sentence', () => {
 
             expect(index.runs.has('of the')).toBeFalse()
             expect(index.runs.has('de la')).toBeFalse()
-            expect(index.runs.has('of the rock')).toBeTrue()
-            expect(index.runs.has('de la perouse')).toBeTrue()
+            expect(index.runs.has('cock of the rock')).toBeTrue()
+            expect(index.runs.has('ptilope de la perouse')).toBeTrue()
+        })
+
+        it('does not take a piece of a name that starts or ends on grammar for a name', () => {
+            const index = nameIndex(['Andean Cock-of-the-Rock', 'Ptilope de La Pérouse', 'Black-and-White Warbler'])
+
+            // These three used to be names. `and white` joined two colours in `pink and white powers`.
+            expect(index.runs.has('and white')).toBeFalse()
+            expect(index.runs.has('of the rock')).toBeFalse()
+            expect(index.runs.has('de la perouse')).toBeFalse()
+            expect(index.runs.has('black and white')).toBeTrue()
+            expect(index.runs.has('white warbler')).toBeTrue()
+        })
+
+        it('keeps a whole name, however it starts', () => {
+            const index = nameIndex(['Io Lorikeet', 'The Wren'])
+
+            expect(index.runs.has('io lorikeet')).toBeTrue()
+            expect(index.runs.has('the wren')).toBeTrue()
+        })
+
+        it('reads two colours joined by and, though a card name has the same words', () => {
+            each([
+                ['pink and white powers', ['pink power', 'white power'], ''],
+                ['teal and yellow powers', ['teal power', 'yellow power'], ''],
+                ['brown and yellow power birds', ['brown power', 'yellow power'], ''],
+                ['black and white warbler', [], 'black and white warbler'],
+                ['blue and yellow macaw', [], 'blue and yellow macaw'],
+            ])
+        })
+
+        it('does not take a run made only of filter words for a name', () => {
+            each([
+                // Two words of Giant Fish Owl, and a size and a food.
+                ['giant fish eaters', ['≥ 100 cm', 'eats fish'], ''],
+                ['giant fish owl', [], 'giant fish owl'],
+                ['fish owl in the forest', ['Forest'], 'fish owl'],
+            ])
+            expect(reader.read('giant fish eaters').named).toBeFalse()
+        })
+
+        it('knows how long the longest name is', () => {
+            expect(nameIndex(['Great Blue Heron', 'Andean Cock-of-the-Rock'], ['Large Bird Specialist']).longest).toBe(5)
+            expect(nameIndex(['Osprey'], ['Bird Counter', 'Large Bird Specialist']).longest).toBe(3)
         })
 
         it('indexes every run of two or more words of a name, and each word', () => {
@@ -381,8 +537,9 @@ describe('reading a search as a sentence', () => {
             expect(Array.from(index.runs).sort()).toEqual(['annas hummingbird', 'blue heron', 'great blue', 'great blue heron'])
             expect(index.words.has('heron')).toBeTrue()
             expect(index.words.has('herons')).toBeFalse()
-            expect(reader.isNameWord('owlet')).toBeTrue()
-            expect(reader.isNameWord('owl')).toBeFalse()
+            expect(reader.isNameWord('stork')).toBeTrue()
+            // The start of a name's word is not that word.
+            expect(reader.isNameWord('stor')).toBeFalse()
         })
     })
 
@@ -418,10 +575,77 @@ describe('reading a search as a sentence', () => {
             expect(read('not oceania predators', ['not oceania'])).toEqual([['predator'], 'not oceania'])
         })
 
+        it('leaves the other chips as they were read, also in a negated list', () => {
+            // Removing the chip that carries the `not` must not turn the next one into a wish for European.
+            expect(read('not oceania or european', ['not oceania'])).toEqual([['not European expansion'], 'not oceania'])
+            expect(read('not oceania or european', ['european'])).toEqual([['not Oceania expansion'], 'european'])
+            expect(read('no fish, rodents or seeds', ['rodents'])).toEqual([['no fish', 'no seed'], 'rodents'])
+        })
+
+        it('shows one chip for a phrase typed twice, since removing a chip removes its words wherever they are', () => {
+            expect(read('wetland birds or wetland things that tuck')).toEqual([['Wetland'], 'tuck'])
+            expect(read('wetland birds or wetland things that tuck', ['wetland'])).toEqual([[], 'wetland tuck'])
+            expect(read('under 30 cm, under 30 cm')[0]).toEqual(['< 30 cm'])
+            // Not the same phrase: one is negated.
+            expect(read('wetland birds, not wetland')[0]).toEqual(['Wetland', 'not Wetland'])
+        })
+
         it('forgets a phrase whose words are no longer in the box', () => {
             expect(stillTyped('cheap Wetland birds', ['wetland', 'at least 5 points'])).toEqual(['wetland'])
             expect(stillTyped('wetlands', ['wetland'])).toEqual([])
             expect(stillTyped('', ['wetland'])).toEqual([])
+        })
+    })
+
+    describe('what is not read', () => {
+        const words = (count: number): string =>
+            Array.from({ length: count }, (_, index) => ['wetland', 'forest', 'heron'][index % 3]).join(' ')
+
+        it('reads 100 words, and leaves a longer text alone', () => {
+            expect(reader.read(words(100)).phrases.length).toBeGreaterThan(0)
+            expect(reader.read(words(101))).toEqual({ phrases: [], rest: [], named: false, refused: [], dropped: [] })
+        })
+
+        it('counts a number and its unit as two words', () => {
+            expect(reader.read(`${words(98)} under 30cm`).phrases).toEqual([])
+            expect(reader.read(`${words(97)} under 30cm`).phrases.length).toBeGreaterThan(0)
+        })
+
+        it('answers for a pasted page at once', () => {
+            // Trying every run of the words as a card name took over a second for 400 words, and ten for 800.
+            reader.read('wetland')
+            const started = performance.now()
+
+            expect(reader.read(words(400)).phrases).toEqual([])
+            expect(performance.now() - started).toBeLessThan(250)
+        })
+
+        it('tries a run of words as a card name only up to the length of the longest name', () => {
+            // 100 words have 4,950 runs of two or more, which is what made a long text slow. Of two to five
+            // words, the longest name here, they have 99 + 98 + 97 + 96.
+            const letters = 'abcdefghij'
+            const nonsense = Array.from({ length: 99 }, (_, index) => `q${letters[index % 10]}${letters[Math.floor(index / 10)]}x`)
+            const has = spyOn(Set.prototype, 'has').and.callThrough()
+            const { phrases, rest } = reader.read(`wetland ${nonsense.join(' ')}`)
+            const runsTried = has.calls.allArgs().filter(([key]) => typeof key === 'string' && key.includes(' ')).length
+
+            expect(runsTried).toBe(390)
+            expect(phrases.map(labelOf)).toEqual(['Wetland'])
+            expect(rest.length).toBe(99)
+        })
+
+        it('still knows the longest name there is, in a sentence', () => {
+            // No run longer than the longest name is tried, so that length has to be right.
+            each([['andean cock of the rock in the forest', ['Forest'], 'andean cock of the rock']])
+        })
+
+        it('names a lone character that is neither understood nor searched', () => {
+            expect(reader.read('forest birds 5').dropped).toEqual(['5'])
+            expect(reader.read('wetland birds x').dropped).toEqual(['x'])
+            expect(reader.read('5 to 7').dropped).toEqual(['5', '7'])
+            // A number that was read is not left over, and grammar is not named.
+            expect(reader.read('forest birds worth 5 points').dropped).toEqual([])
+            expect(reader.read('a forest bird').dropped).toEqual([])
         })
     })
 

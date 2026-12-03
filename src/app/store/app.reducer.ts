@@ -330,7 +330,7 @@ const closestNames = (
 const searchSentence = (
     state: AppState, query: SearchQuery
 ): { cards: (BirdCard | BonusCard | RulingCard)[], suggestionsFor: string, understood: Understood } => {
-    const { phrases, rest, named, refused } = state.search.sentences.read(query.main, query.asText)
+    const { phrases, rest, named, refused, dropped } = state.search.sentences.read(query.main, query.asText)
     if (!phrases.length && !rest.length)
         return null
 
@@ -339,10 +339,11 @@ const searchSentence = (
         ? (card: BirdCard) => !withoutBonus.some(id => bonusSearchMap[id].callbackfn(card)) && (power === null || !!card.Color === power)
         : undefined
     const chips = phrases.map(({ words, label }) => ({ words, label }))
-    // Words under a negation the search cannot honour are named with the unused ones, negation and all.
+    // Words under a negation the search cannot honour are named with the unused ones, negation and all,
+    // and so is a lone character that was neither searched nor understood.
     const found = (
         cards: (BirdCard | BonusCard | RulingCard)[], text: string, unused: string[], suggestionsFor: string = null, either = false
-    ) => ({ cards, suggestionsFor, understood: { chips, text, either, unused: [...unused, ...refused].join(' ') } })
+    ) => ({ cards, suggestionsFor, understood: { chips, text, either, unused: [...unused, ...refused, ...dropped].join(' ') } })
     const search = (text: string) =>
         narrowResults(state, { ...narrowed, main: text }, text ? birdTextMatches(state, text) : [], false, keep).cards
 
