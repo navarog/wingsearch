@@ -50,6 +50,10 @@ jobs:
       - name: Build
         run: npm run build-pages
 
+      # Runs on the build output: a page per card, the sitemap, robots.txt, and no broken links.
+      - name: Test card pages
+        run: npm run test:pages
+
       # Downloadable on any run, so a PR (or a master build awaiting approval)
       # can be inspected locally before it ever reaches users:
       #   unzip wingsearch-site.zip -d .preview/wingsearch && npm run serve-preview

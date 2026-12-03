@@ -16,7 +16,8 @@ npm run test:ci        # specs in headless Chrome, non-interactive (what CI runs
 npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run preview        # build + serve an exact production replica (see below)
-npm run build-pages    # production build into dist/wingsearch (what CI deploys)
+npm run build-pages    # production build into dist/wingsearch, plus the card pages (what CI deploys)
+npm run test:pages     # node --test over that build: card pages, sitemap.xml, robots.txt (build first)
 ```
 
 Docker alternative (avoids installing Node 22 locally): `docker compose up` serves the dev server on `$WEB_PORT` (default 8080) with `src/` mounted read-only.
@@ -78,11 +79,29 @@ Since none of this is covered by a spec — the suite does not render the shell 
 
 ## Deployment
 
-`.github/workflows/ci.yml` owns the build. Every PR and every push to master installs from the lockfile, lints, runs the specs, and builds. On master the `deploy` job is gated on the protected `github-pages` environment, so **a push builds and then waits for manual approval** — nothing reaches users without a click. Every run also uploads the built site as a downloadable artifact for local inspection.
+`.github/workflows/ci.yml` owns the build. Every PR and every push to master installs from the lockfile, lints, runs the specs, builds, and runs `test:pages` on the build. On master the `deploy` job is gated on the protected `github-pages` environment, so **a push builds and then waits for manual approval** — nothing reaches users without a click. Every run also uploads the built site as a downloadable artifact for local inspection.
 
 Lint is blocking as of 2026-08-30, when the 172-violation backlog was cleared. 159 of those were `ng lint --fix`; the 13 judgement calls are described in the commit that cleared them.
 
 Running Claude itself from CI — `@claude` on the issues, a scheduled rulings refresh — is scoped out in [.github/AUTOMATION.md](.github/AUTOMATION.md) and **not installed**: there is no `claude.yml`, and the blocker is which AWS account owns the Bedrock role, not the workflow. Read that file before adding one; a public repo means anyone can start the run, and the docs' own hazards apply here.
+
+### A real page for every card
+
+The app is a single-page app, and Pages used to answer every `/card/<id>` link from `404.html` — with **status 404**, so no search engine indexed a card and a shared link previewed as the home page. After `ng build`, `build-pages` (and `build-preview`) run [tools/card-pages/card-pages.mjs](tools/card-pages/card-pages.mjs), which writes:
+
+- **`card/<id>.html` for every card** — 707 birds, 40 hummingbirds, 61 bonus cards; the arrays `selectCard` resolves `/card/:id` against. Each is the built `index.html` with its own `<title>`, description, canonical URL and `og:`/`twitter:` tags, and a plain-HTML summary of the card inside `<app-root>`. Pages serves `card/<id>.html` for the extensionless `/card/<id>` with status 200 (checked: the live `/wingsearch/index` answers 200 from `index.html`), so existing links keep their URL and no redirect is involved. Do **not** switch to `card/<id>/index.html`: Pages answers a directory URL without its trailing slash with a redirect to the slashed one, so every existing link would bounce.
+- **`sitemap.xml`** — the home page and every card page, absolute URLs under `https://navarog.github.io/wingsearch/`.
+- **`robots.txt`** — allows everything and names the sitemap. Crawlers only read `robots.txt` at the root of a host, and `navarog.github.io/robots.txt` is not this repo's to write, so this file decides nothing; the sitemap reaches search engines by being submitted to them.
+
+Things that hold this together:
+
+- **Angular empties `<app-root>` when it boots**, so the summary is what a crawler, a link preview or a reader without JavaScript sees, and what a person sees for the moment before the bundle runs (~300 ms locally); after boot the page is exactly the home page with the card's dialog open, as before. The summary is styled by `.card-summary` in `styles.scss`.
+- **It is a copy of the shell, not a prerender.** Nothing runs the app on a server, so nothing in the app has to be server-safe. The generator refuses (throws) if `index.html` loses the `<title>`, the description tags or an empty `<app-root>` it rewrites.
+- **The data comes from the build's own `assets/data`**, i.e. what the build ships. Card ids are positional (see "Card IDs are positional"), so the URLs inherit their stability: a regenerated `master.json` that shifts ids also moves every sitemap URL and every indexed page. `i18n.spec.ts` fails on such a shift until the translation sheets are re-synced, which is the moment to notice it.
+- **The service worker is unaffected.** The card pages are not in `ngsw.json` (`test:pages` checks), and once the worker is installed it answers a `/card/<id>` navigation from its cached `index.html`, exactly as it did when the URL came through `404.html`. The per-card head tags matter only to clients without the worker, which is every crawler.
+- **English only.** Language is a cookie, not a URL, so there is one page per card. Every page also inlines the build's ~56 kB of critical CSS, which is most of the 47 MB the 808 pages add to `dist/wingsearch` (~7 MB gzipped).
+
+[tools/card-pages/build-output.test.mjs](tools/card-pages/build-output.test.mjs) checks the build: a page for every card id and no other, each naming its card, unique titles and descriptions, the sitemap listing exactly those URLs, no relative link to a missing file, the same bundles as `index.html`, `404.html` still the shell. It fails rather than skips when there is no build. `PAGES_DIR=.preview/wingsearch npm run test:pages` checks a preview build instead. Note `npm run preview` serves with http-server, which answers an unknown path under `/wingsearch/` with an empty 404 instead of `wingsearch/404.html`; Pages serves the project's `404.html`.
 
 The site used to be published by committing a production build into `docs/` (`npm run build-prod` + a "Publish changes" commit) and pointing Pages at that directory. Both the directory and the script are gone as of the first Actions deploy (run 33307156204, 2026-08-30) — never re-add a committed build artifact. Old commits still contain `docs/`, so `git log`/`git blame` over that path will turn up ~2300 files of generated output; ignore them.
 
@@ -207,7 +226,7 @@ changed nothing on screen.
 
 ### Routing and card detail
 
-`app-routing.module.ts` defines a single route `card/:id` that renders `AppComponent` itself — the detail view is a Material dialog, not a routed component. `selectCard` in [src/app/store/router.ts](src/app/store/router.ts) resolves the route param against the card arrays; `DisplayComponent` subscribes and opens/updates/closes dialogs with fixed dialog ids (`'0'` bird, `'1'` bonus, `'2'` hummingbird), navigating back to `/` on close. `ApplinkDirective` intercepts clicks on `applink="/card/<id>"` attributes injected into ruling text by the data pipeline, turning them into router navigations.
+`app-routing.module.ts` defines a single route `card/:id` (served as a real file per card, see "A real page for every card") that renders `AppComponent` itself — the detail view is a Material dialog, not a routed component. `selectCard` in [src/app/store/router.ts](src/app/store/router.ts) resolves the route param against the card arrays; `DisplayComponent` subscribes and opens/updates/closes dialogs with fixed dialog ids (`'0'` bird, `'1'` bonus, `'2'` hummingbird), navigating back to `/` on close. `ApplinkDirective` intercepts clicks on `applink="/card/<id>"` attributes injected into ruling text by the data pipeline, turning them into router navigations.
 
 The dialog contributes no surface of its own — the card art is the dialog — so `.card-detail-panel` is `pointer-events: none` and the card, the carousel and the close button turn it back on individually. That is what lets a click anywhere else in the panel reach the backdrop and navigate back, and it is the constraint on anything added to these dialogs: a full-width wrapper that takes pointer events would silently stop the click-outside-to-close. Below 600px the pane is widened to the viewport (`styles.scss`, `!important` because `MatDialog` writes the config's width inline) while the card keeps its own `80vw`, which is what puts the close button in a corner of the viewport rather than on the card's own corner.
 
