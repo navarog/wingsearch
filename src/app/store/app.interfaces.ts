@@ -56,6 +56,11 @@ export interface BirdCard {
     'Total food cost': number
     'Beak direction': BeakDirection | null
     'Swift Start': string | null
+    // The Fan Art Pack's alternate card for this bird, recorded on the regular card's row: `X` when there
+    // is one, and that card's own flavour text and beak direction. Absent on hummingbirds. See fan-art.ts.
+    'Fan Art Pack?': string | null
+    'Fan Art flavor text': string | null
+    'Fan art beak direction': BeakDirection | null
     Anatomist: string | null
     Cartographer: string | null
     Historian: string | null
@@ -322,7 +327,10 @@ export interface SearchQuery {
     beak: {
         left: boolean,
         right: boolean
-    }
+    },
+    // Narrows the birds to the ones the Fan Art Pack has a card for. Optional because a query from before
+    // it existed means "off", which is also how the reducer reads it.
+    fanArt?: boolean
 }
 
 export interface DisplayedStats {
@@ -330,6 +338,8 @@ export interface DisplayedStats {
     hummingbirdCards: number
     bonusCards: number
     rulingCards: number
+    // How many of the birds on display have a Fan Art Pack card -- the figure on the filter's toggle.
+    fanArtCards: number
     habitat: {
         forest: number
         grassland: number
