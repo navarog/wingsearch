@@ -29,6 +29,7 @@ export class DisplayComponent implements OnInit {
   cards$: Observable<(BirdCard | BonusCard | RulingCard)[]>
   selectedCard$: Observable<BirdCard | BonusCard>
   scrollDisabled$: Observable<boolean>
+  suggestionsFor$: Observable<string | null>
 
   private readonly BIRD_DIALOG_ID = '0'
   private readonly BONUS_DIALOG_ID = '1'
@@ -39,6 +40,7 @@ export class DisplayComponent implements OnInit {
   constructor() {
     this.cards$ = this.store.select(({ app }) => app.displayedCards)
     this.scrollDisabled$ = this.store.select(({ app }) => app.scrollDisabled)
+    this.suggestionsFor$ = this.store.select(({ app }) => app.suggestionsFor)
     this.selectedCard$ = this.store.select(selectCard)
   }
 
