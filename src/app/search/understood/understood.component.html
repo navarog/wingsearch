@@ -1,37 +1,28 @@
 <!-- Always in the page, so that a screen reader announces the filters when they appear. -->
 <p class="visually-hidden" role="status">
   @if (read?.chips.length) {
-    {{ 'Filter understood' | translate }}:
+    {{ t('Filter understood') }}:
     @for (chip of read.chips; track chip.words; let last = $last) {
-      @for (part of chip.label; track $index) {
-        {{ part.key ? (part.key | translate) : part.text }}
-      }{{ last ? '' : ',' }}
+      {{ labelOf(chip) }}{{ last ? '' : ',' }}
     }
   }
 </p>
 @if (read && (read.chips.length || read.text || read.unused)) {
   <div class="understood">
-    <!-- A real button each: one tap, or Enter, Space, Delete or Backspace, removes it. -->
+    <!-- A real button each: one tap, or Enter, Space, Delete or Backspace, removes it. The name is an
+         aria-label because text hidden inside the button is read with a gap before its full stop. -->
     @for (chip of read.chips; track chip.words; let index = $index) {
-      <button type="button" class="understood-chip" (click)="removed.emit({ words: chip.words, index: index })"
-        (keydown)="onKeyDown($event, chip.words, index)">
-        <span class="visually-hidden">{{ 'Filter understood' | translate }}: </span>
-        <span class="understood-label">
-          @for (part of chip.label; track $index) {
-            {{ part.key ? (part.key | translate) : part.text }}
-          }
-        </span>
-        <span class="visually-hidden">. {{ 'Remove' | translate }}.</span>
+      <button type="button" class="understood-chip" [attr.aria-label]="nameOf(chip)"
+        (click)="removed.emit({ words: chip.words, index: index })" (keydown)="onKeyDown($event, chip.words, index)">
+        <span class="understood-label">{{ labelOf(chip) }}</span>
         <mat-icon aria-hidden="true">close</mat-icon>
       </button>
     }
     @if (read.text) {
-      <span class="understood-note">
-        {{ (read.either ? 'Searched for any of' : 'Searched for') | translate }} “{{ read.text }}”
-      </span>
+      <span class="understood-note">{{ t(read.either ? 'Searched for any of' : 'Searched for') }} “{{ read.text }}”</span>
     }
     @if (read.unused) {
-      <span class="understood-note">{{ 'Not used' | translate }}: “{{ read.unused }}”</span>
+      <span class="understood-note">{{ t('Not used') }}: “{{ read.unused }}”</span>
     }
   </div>
 }

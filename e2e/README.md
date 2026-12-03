@@ -21,6 +21,13 @@ or 4xx/5xx request for the site's own files, or a request to an analytics host t
 block. The analytics hosts are aborted in every context; the accept test asserts the tag really
 tried to load, so the block is what stopped it.
 
+[typo-search.spec.ts](typo-search.spec.ts) checks the note above the cards when a misspelt name is
+guessed. [sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck
+cards` and checks the chips under the search box: that each is a button named `Filter understood:
+Wetland. Remove.`, at least 44px tall on the phone and in view under the box; that removing one
+leaves the other, searches the removed words as plain text and moves the focus; that Delete removes
+one from the keyboard; and that a search which already finds cards gets no chips.
+
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.
 

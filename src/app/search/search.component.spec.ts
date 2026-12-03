@@ -159,6 +159,7 @@ describe('SearchComponent template', () => {
       ],
       declarations: [SearchComponent, UnderstoodComponent, TranslatePipe],
       providers: [
+        TranslatePipe,
         provideMockStore({ initialState: { app: {
           activeBonusCards: [], bonusCards: [], translatedContent: {},
           displayedStats: { rulingCards: 0, fanArtCards: 255 },

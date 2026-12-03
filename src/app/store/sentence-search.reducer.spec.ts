@@ -172,12 +172,7 @@ describe('a search read as a sentence', () => {
     })
 
     describe('the words left over', () => {
-        it('are tried as typed first', () => {
-            // `feeder` has a rewrite (`birdfeeder`), which is not used: the word as typed finds cards.
-            expect(readingOf(search('forest feeder'))).toEqual({ chips: ['forest'], text: 'feeder', unused: '' })
-        })
-
-        it('are then tried without their endings', () => {
+        it('are tried without their endings, so a plural finds the singular', () => {
             const state = search('all the hawks')
 
             expect(readingOf(state)).toEqual({ chips: [], text: 'hawk', unused: '' })
@@ -185,7 +180,21 @@ describe('a search read as a sentence', () => {
             expect(namesOf(state).every(name => /hawk/i.test(name))).toBeTrue()
         })
 
-        it('are then tried in the cards\' own words', () => {
+        it('find every form of a word, not only the one typed', () => {
+            // Two forest cards say `tucks`; the others say `tuck` or `tucked`, and are meant as much.
+            const state = search('forest birds that tucks cards')
+
+            expect(readingOf(state)).toEqual({ chips: ['forest'], text: 'tuck', unused: '' })
+            expect(birdsOf(state).length).toBeGreaterThan(2)
+            expect(birdsOf(state).every(card => /tuck/i.test(card['Power text']) && !!card.Forest)).toBeTrue()
+        })
+
+        it('are not rewritten when the word as typed finds cards', () => {
+            // `feeder` has a rewrite (`birdfeeder`), which is not used here.
+            expect(readingOf(search('forest feeder'))).toEqual({ chips: ['forest'], text: 'feeder', unused: '' })
+        })
+
+        it('are otherwise tried in the cards\' own words', () => {
             expect(readingOf(search('store food'))).toEqual({ chips: [], text: 'cache food', unused: '' })
             expect(readingOf(search('cheap birds that reroll'))).toEqual({ chips: ['cheap'], text: 'reset', unused: '' })
         })

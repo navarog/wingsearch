@@ -32,15 +32,16 @@ describe('UnderstoodComponent', () => {
   const textOf = (node: Element): string => {
     const copy = node.cloneNode(true) as Element
     copy.querySelectorAll('[aria-hidden="true"]').forEach(hidden => hidden.remove())
-    return copy.textContent.replace(/\s+/g, ' ').replace(/ ([.,:])/g, '$1').trim()
+    return copy.textContent.replace(/\s+/g, ' ').trim()
   }
+  const nameOf = (chip: Element): string => chip.getAttribute('aria-label')
   const status = (): string => textOf(element().querySelector('[role="status"]'))
 
   beforeEach(() => {
     TestBed.configureTestingModule({
       imports: [MatIconModule],
       declarations: [UnderstoodComponent, TranslatePipe],
-      providers: [provideMockStore({ initialState: { app: { translatedContent: {} } } })],
+      providers: [TranslatePipe, provideMockStore({ initialState: { app: { translatedContent: {} } } })],
     })
     store = TestBed.inject(MockStore)
     fixture = TestBed.createComponent(UnderstoodComponent)
@@ -67,8 +68,10 @@ describe('UnderstoodComponent', () => {
     show(READ)
 
     expect(chips().every(chip => chip.tagName === 'BUTTON' && chip.type === 'button')).toBeTrue()
-    expect(chips().map(textOf)).toEqual(['Filter understood: food cost ≤ 1. Remove.', 'Filter understood: Wetland. Remove.'])
-    // The cross is decoration: the words above already say Remove.
+    expect(chips().map(nameOf)).toEqual(['Filter understood: food cost ≤ 1. Remove.', 'Filter understood: Wetland. Remove.'])
+    // The name contains the text on the chip, so a voice command for what is seen finds it.
+    expect(chips().every(chip => nameOf(chip).includes(textOf(chip)))).toBeTrue()
+    // The cross is decoration: the name already says Remove.
     expect(chips().every(chip => chip.querySelector('mat-icon').getAttribute('aria-hidden') === 'true')).toBeTrue()
   })
 
@@ -79,6 +82,7 @@ describe('UnderstoodComponent', () => {
 
     expect(element().querySelector('[role="status"]')).toBe(region)
     expect(status()).toBe('Filter understood: food cost ≤ 1, Wetland')
+    expect(element().querySelector('[role="status"]').classList).toContain('visually-hidden')
   })
 
   it('removes a chip on a click', () => {
@@ -132,7 +136,8 @@ describe('UnderstoodComponent', () => {
     } } })
     show(READ)
 
-    expect(chips().map(textOf)).toEqual(['Filter erkannt: Futterkosten ≤ 1. Entfernen.', 'Filter erkannt: Feuchtgebiet. Entfernen.'])
+    expect(chips().map(nameOf)).toEqual(['Filter erkannt: Futterkosten ≤ 1. Entfernen.', 'Filter erkannt: Feuchtgebiet. Entfernen.'])
+    expect(chips().map(textOf)).toEqual(['Futterkosten ≤ 1', 'Feuchtgebiet'])
     expect(notes()).toEqual(['Gesucht nach “tuck”'])
   })
 })

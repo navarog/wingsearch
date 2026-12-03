@@ -317,12 +317,13 @@ const closestNames = (
  * filter panel would, on top of the panel's own state, and the words left over go to the text search.
  * Returns null when there is nothing to read it as, which leaves the empty result as it was.
  *
- * The leftover words are tried as typed, then as stems (`owls` -> `owl`), then with the cards' own word
- * for a player's (`store` -> `cache`), and the first that finds a card wins -- so a rewrite is never
- * used where the plain words already work. If none does, they may be a misspelled name (`wetland
- * ospray`), or several kinds of bird (`herons egrets`). Beyond that only a sentence with a filter or a
- * card's name in it is given any slack: words that no card has are set aside and named as unused, rather
- * than emptying a page the rest could fill.
+ * The leftover words are tried without their endings (`owls` -> `owl`, `tucks` -> `tuck`: the search
+ * matches the start of a word, so the stem finds what the word finds and its other forms too), then as
+ * typed, then with the cards' own word for a player's (`store` -> `cache`), and the first that finds a
+ * card wins -- so a rewrite is never used where the plain words already work. If none does, they may
+ * be a misspelled name (`wetland ospray`), or several kinds of bird (`herons egrets`). Beyond that only
+ * a sentence with a filter or a card's name in it is given any slack: words that no card has are set
+ * aside and named as unused, rather than emptying a page the rest could fill.
  */
 const searchSentence = (
     state: AppState, query: SearchQuery
@@ -351,7 +352,7 @@ const searchSentence = (
     // would find the storks.
     const forms = rest.map(({ word, kept }) => {
         const stemmed = stem(word) || word
-        return kept ? [word] : SYNONYMS[word] ? [word, SYNONYMS[word]] : [word, stemmed, SYNONYMS[stemmed] || stemmed]
+        return kept ? [word] : SYNONYMS[word] ? [word, SYNONYMS[word]] : [stemmed, word, SYNONYMS[stemmed] || stemmed]
     })
     const tried = new Set<string>()
     for (const form of [0, 1, 2]) {
