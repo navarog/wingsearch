@@ -7,10 +7,10 @@
 
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync, readdirSync, existsSync } from 'node:fs'
+import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
 import { join, dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { SITE, cardUrl, loadCards } from './card-pages.mjs'
+import { SITE, PREVIEW, cardUrl, loadCards, previewFile, previewUrl } from './card-pages.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
 const dist = resolve(root, process.env.PAGES_DIR || join('dist', 'wingsearch'))
@@ -109,5 +109,57 @@ test('the service worker manifest knows index.html and none of the card pages', 
   const ngsw = JSON.parse(read('ngsw.json'))
   const urls = [...Object.keys(ngsw.hashTable), ...ngsw.assetGroups.flatMap(g => g.urls)]
   assert.ok(urls.some(u => u.endsWith('/index.html')))
-  assert.deepEqual(urls.filter(u => /\/card\/|sitemap\.xml|robots\.txt/.test(u)), [])
+  assert.deepEqual(urls.filter(u => /\/card\/|\/preview\/|sitemap\.xml|robots\.txt/.test(u)), [])
+})
+
+// The link-preview pictures (card-previews.mjs). The limits: Facebook takes up to 8 MB a picture,
+// and some chat apps are reported to drop previews over about 300 kB; 80 kB is far inside both and
+// still 1.5 times the largest picture measured (53.4 kB). The whole set has to stay under 40 MB; it
+// was 36.4 MB when this was written.
+const PREVIEW_MAX_BYTES = 80_000
+const PREVIEWS_MAX_BYTES = 40_000_000
+
+// Width and height from a JPEG's start-of-frame segment, or null if it is not a baseline or
+// progressive JPEG.
+function jpegSize(buffer) {
+  if (buffer[0] !== 0xff || buffer[1] !== 0xd8) return null
+  for (let i = 2; i + 9 < buffer.length;) {
+    if (buffer[i] !== 0xff) return null
+    const marker = buffer[i + 1]
+    if (marker >= 0xc0 && marker <= 0xc2) return { height: buffer.readUInt16BE(i + 5), width: buffer.readUInt16BE(i + 7) }
+    i += 2 + buffer.readUInt16BE(i + 2)
+  }
+  return null
+}
+
+test('every card page names its own preview picture, and the home page keeps the site picture', () => {
+  for (const { card, html } of pages) {
+    const image = previewUrl(card.id)
+    assert.equal(first(html, /<meta property="og:image" content="([^"]*)">/), image, `${card.id} og:image`)
+    assert.equal(first(html, /<meta name="twitter:image" content="([^"]*)">/), image, `${card.id} twitter:image`)
+    assert.equal(first(html, /<meta property="og:image:width" content="([^"]*)">/), String(PREVIEW.width), `${card.id} width`)
+    assert.equal(first(html, /<meta property="og:image:height" content="([^"]*)">/), String(PREVIEW.height), `${card.id} height`)
+    assert.equal(first(html, /<meta property="og:image:type" content="([^"]*)">/), 'image/jpeg', `${card.id} type`)
+    const alt = unescape(first(html, /<meta property="og:image:alt" content="([^"]*)">/))
+    assert.ok(alt.startsWith(nameOf(card)), `${card.id} alt: ${alt}`)
+    assert.equal(first(html, /<meta name="twitter:image:alt" content="([^"]*)">/), first(html, /<meta property="og:image:alt" content="([^"]*)">/))
+  }
+  assert.match(shell, /<meta property="og:image" content="https:\/\/navarog\.github\.io\/wingsearch\/assets\/ogimage\.jpg">/)
+  assert.ok(existsSync(join(dist, 'assets', 'ogimage.jpg')), 'the home page picture is still shipped')
+})
+
+test('every preview picture exists, is a 1200x630 JPEG, and is within its byte limit', () => {
+  assert.ok(existsSync(join(dist, PREVIEW.dir)), `no ${PREVIEW.dir}/ in the build; card-previews.mjs did not run`)
+  assert.deepEqual(readdirSync(join(dist, PREVIEW.dir)).sort(), cards.map(c => `${c.id}.jpg`).sort(), 'one picture per card and no others')
+  let total = 0
+  for (const { card } of pages) {
+    const file = join(dist, previewFile(card.id))
+    const bytes = readFileSync(file)
+    assert.deepEqual(jpegSize(bytes), { width: PREVIEW.width, height: PREVIEW.height }, `${card.id}: not a 1200x630 JPEG`)
+    assert.ok(bytes.length <= PREVIEW_MAX_BYTES, `${previewFile(card.id)} is ${bytes.length} bytes, over ${PREVIEW_MAX_BYTES}`)
+    // A blank or broken picture would be far smaller than any drawn card (the smallest measured is 31.0 kB).
+    assert.ok(bytes.length >= 15_000, `${previewFile(card.id)} is only ${bytes.length} bytes`)
+    total += statSync(file).size
+  }
+  assert.ok(total <= PREVIEWS_MAX_BYTES, `the previews add ${total} bytes, over ${PREVIEWS_MAX_BYTES}`)
 })
