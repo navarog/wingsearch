@@ -206,8 +206,10 @@ async function compose({ text, nameMax, nameMin, fitNameSource }) {
 
 const COMPONENTS = { Bird: 'app-bird-card', Hummingbird: 'app-hummingbird-card', Bonus: 'app-bonus-card' }
 
-// Opens one page on the build and returns a function that draws a card on it.
-async function openRenderer(browser, outDir) {
+// Opens one page on the build and returns a function that draws a card on it. `warmup` cards are
+// drawn once first and thrown away: a face loads when text first uses it (Jost 300 italic, Open
+// Sans italic), and a card drawn while one was loading would be fitted in the fallback.
+async function openRenderer(browser, outDir, warmup = []) {
   const context = await browser.newContext({
     viewport: { width: PREVIEW.width, height: PREVIEW.height },
     deviceScaleFactor: 1,
@@ -262,7 +264,8 @@ async function openRenderer(browser, outDir) {
     }, { tag, id: card.id, bird: card.CardType === 'Bird' }, { timeout: 15000 })
       .catch(e => { throw new Error(`card-previews: the dialog for card ${card.id} did not open: ${e.message}`) })
     // FitTextDirective fits on the next animation frame; give it two.
-    await page.evaluate(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r))))
+    await page.evaluate(() => document.fonts.ready.then(() =>
+      new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)))))
     const metrics = await page.evaluate(compose, {
       text: frameText(card), nameMax: NAME_MAX, nameMin: NAME_MIN, fitNameSource: fitName.toString(),
     })
@@ -272,7 +275,8 @@ async function openRenderer(browser, outDir) {
     if (errors.length) throw new Error(`card-previews: while drawing card ${card.id}: ${errors.join('; ')}`)
     return { image, metrics }
   }
-  return { draw, page, close: () => context.close() }
+  for (const card of warmup) await draw(card)
+  return { draw, close: () => context.close() }
 }
 
 export async function launch() {
@@ -290,8 +294,9 @@ export async function renderPreviews(outDir, cards, { workers = 4, onCard } = {}
   const browser = await launch()
   try {
     const queue = [...cards]
+    const warmup = Object.keys(COMPONENTS).map(type => cards.find(c => c.CardType === type)).filter(Boolean)
     await Promise.all(Array.from({ length: Math.max(1, Math.min(workers, cards.length)) }, async () => {
-      const renderer = await openRenderer(browser, outDir)
+      const renderer = await openRenderer(browser, outDir, warmup)
       try {
         for (let card = queue.shift(); card; card = queue.shift()) await onCard(card, await renderer.draw(card))
       } finally {
