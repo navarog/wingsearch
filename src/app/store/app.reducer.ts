@@ -23,7 +23,7 @@ import HummingbirdCards from '../../assets/data/hummingbirds.json'
 import Parameters from '../../assets/data/parameters.json'
 import { birdCardsSearch, bonusCardsSearch } from './cards-search'
 import { nameSuggester, Suggestion } from './name-suggest'
-import { narrowQuery, sentenceReader, stem, SYNONYMS } from './sentence-search'
+import { narrowQuery, sentenceReader, stem, SYNONYMS, tokenize } from './sentence-search'
 import { restrictRuling, rulingCorpus } from './rulings'
 import { bonusSearchMap, dynamicPercentage } from './bonus-search-map'
 import { hasFanArtCard } from './fan-art'
@@ -58,15 +58,14 @@ const nameSearch = (cards: BirdCard[]) => nameSuggester(cards.map(card => ({
 /**
  * The sentence reader for one language's cards (see sentence-search.ts). The names are what keeps a run
  * of words that belongs to a card -- `Forest Owlet`, `Fishery Manager` -- out of the vocabulary's reach:
- * the names in the language in use and the English ones, as for `nameSearch`, and the bonus cards too.
+ * the names in the language in use and the English ones, as for `nameSearch`. A bird is known by any run
+ * of its name's words, a bonus card only by its whole name.
  */
 const sentenceSearch = (birdCards: BirdCard[], bonusCards: BonusCard[], translated: AppState['translatedContent'] = {}) =>
     sentenceReader(
-        () => [
-            ...birdCards.flatMap(card => [card['Common name'], englishBirdCardsMap[card.id]['Common name']]),
-            ...bonusCards.flatMap(card => [card['Bonus card'], englishBonusCardsMap[card.id]['Bonus card']]),
-        ],
-        Object.entries(translated || {}).reduce((acc, [key, value]) => ({ ...acc, [key]: value?.Translated }), {})
+        () => birdCards.flatMap(card => [card['Common name'], englishBirdCardsMap[card.id]['Common name']]),
+        Object.entries(translated || {}).reduce((acc, [key, value]) => ({ ...acc, [key]: value?.Translated }), {}),
+        () => bonusCards.flatMap(card => [card['Bonus card'], englishBonusCardsMap[card.id]['Bonus card']])
     )
 
 const calculateDisplayedStats = (cards: (BirdCard | BonusCard | RulingCard)[]): DisplayedStats => {
@@ -293,15 +292,17 @@ const birdTextMatches = (state: AppState, text: string): BirdCard[] => Array.fro
 /**
  * The cards whose names are closest to `text`, through the filters of `query`, and the text to say they
  * were guessed for -- null when the name is exact, or when there is nothing to show. `keep` is passed on
- * to `narrowResults`.
+ * to `narrowResults`. `wholeWords` leaves out the names `text` is only the start of, which is right for
+ * a word out of a sentence: nobody is half way through typing it, and `hunt` is not the start of Bunting.
  */
 const closestNames = (
-    state: AppState, query: SearchQuery, text: string, keep?: (card: BirdCard) => boolean
+    state: AppState, query: SearchQuery, text: string, keep?: (card: BirdCard) => boolean, wholeWords = false
 ): { cards: (BirdCard | BonusCard | RulingCard)[], suggestionsFor: string } => {
     const byId = new Map<number, BirdCard>(state.birdCards.map(card => [card.id, card]))
     // A wider pool than is shown, filtered first and cut to the limit after, so that the closest
     // names being filtered out does not hide the next ones that would pass.
     const suggestions: Suggestion[] = state.search.names.suggest(text, SUGGESTION_POOL)
+        .filter((suggestion: Suggestion) => !wholeWords || Number.isInteger(suggestion.score))
     const exact = suggestions.filter(suggestion => suggestion.score === 0)
     const candidates = (exact.length ? exact : suggestions).map(suggestion => byId.get(suggestion.id))
     // With rulings off this pass returns cards only.
@@ -361,15 +362,17 @@ const searchSentence = (
     }
 
     const typed = rest.map(({ word }) => word)
-    const names = closestNames(state, { ...narrowed, main: typed.join(' ') }, typed.join(' '), keep)
+    const names = closestNames(state, { ...narrowed, main: typed.join(' ') }, typed.join(' '), keep, true)
     if (names.cards.length)
         return found(names.cards, '', [], names.suggestionsFor)
 
     // Several kinds of bird at once (`herons egrets`): no card has both words, but each is a word of
-    // some card's name, so show the cards of each kind.
+    // some bird's name, so show the birds of each kind. Not for words kept as typed: those are a name
+    // already, or a chip the player turned back into text.
     const kinds = forms.map(of => of.slice(0, 2).find(form => state.search.sentences.isNameWord(form)))
-    if (kinds.length > 1 && kinds.every(Boolean)) {
-        const matches = Array.from(new Set(kinds.flatMap(kind => birdTextMatches(state, kind))))
+    if (kinds.length > 1 && kinds.every(Boolean) && !rest.some(({ kept }) => kept)) {
+        const ofKind = (card: BirdCard | BonusCard) => tokenize(card['Common name']).some(word => kinds.some(kind => word.startsWith(kind)))
+        const matches = Array.from(new Set(kinds.flatMap(kind => birdTextMatches(state, kind)))).filter(ofKind)
         const cards = narrowResults(state, { ...narrowed, main: kinds.join(' ') }, matches, true, keep).cards
         if (cards.length)
             return found(cards, kinds.join(' '), [], null, true)

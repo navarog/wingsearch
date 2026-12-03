@@ -178,7 +178,7 @@ const TERMS: { say: string, label: string, filter: Filter, titles?: string[], sh
     { say: 'asia, asian, asia expansion', label: 'Asia', filter: { expansion: 'asia' } },
     { say: 'americas, americas expansion', label: 'Americas expansion', filter: { expansion: 'americas' } },
 
-    { say: 'predator, predators, predatory', label: 'predator', filter: { bonus: FALCONER } },
+    { say: 'predator, predators, predatory, hunt, hunts, hunting, hunter, hunters', label: 'predator', filter: { bonus: FALCONER } },
     { say: 'flocking, flock, flocks', label: 'flocking', filter: { bonus: BIRD_COUNTER } },
     { say: 'hummingbird, hummingbirds', label: 'hummingbirds', filter: { type: 'hummingbirds' } },
 
@@ -228,7 +228,7 @@ const FILLER = [
 const POWER_VERBS = [
     'gain', 'gains', 'get', 'gets', 'cache', 'caches', 'caching', 'store', 'stores', 'steal', 'steals', 'give', 'gives',
     'roll', 'rolls', 'discard', 'discards', 'trade', 'trades', 'spend', 'spends', 'hunt', 'hunts', 'take', 'takes',
-    'lay', 'lays', 'draw', 'draws', 'tuck', 'tucks',
+    'lay', 'lays', 'draw', 'draws', 'tuck', 'tucks', 'attract', 'attracts',
 ]
 const EATS = ['eat', 'eats', 'eating', 'eater', 'eaters', 'diet', 'cost', 'costs', 'costing', 'need', 'needs', 'feed', 'feeds']
 
@@ -243,7 +243,7 @@ const STOP = new Set(`
     power powers ability abilities worth habitat habitats nest nests nester nesters nesting cost costs costing
     eat eats eating eater eaters than least most more less fewer good best from when where their them
     they this these those other there here but only also just very really please want need needs looking
-    something anything thing things kind kinds type types expansion expansions set sets game let lets by as so
+    something anything everything thing things kind kinds type types expansion expansions set sets game let lets by as so
     would should will there's theres whats what's point points stats info details text effect effects mean means
 `.split(/\s+/).filter(Boolean).concat(NEGATIONS, ['over', 'under', 'above', 'below', 'between', 'exactly', 'hold', 'holds', 'holding']))
 
@@ -279,19 +279,23 @@ const nameKey = (words: string[]): string => words.map(word => word.replace(/'/g
  * words that is part of a name is left to the text search as typed. One word is not enough for that --
  * `teal` on its own is a power colour -- but `words` holds them, for `herons egrets`: several kinds of
  * bird, each a word of some name.
+ *
+ * `whole` are names that count only in full: the bonus cards. `Large Bird Specialist` is a card, but
+ * `a large bird` is a bird over 65 cm, and nobody looks for a bonus card by two words from its middle.
  */
-export const nameIndex = (names: string[]): { runs: Set<string>, words: Set<string> } => {
+export const nameIndex = (names: string[], whole: string[] = []): { runs: Set<string>, words: Set<string> } => {
     const runs = new Set<string>()
     const single = new Set<string>()
     // Folded in one piece: removeDiacritics is some sixty regex passes, and one pass over every name
     // at once costs a fraction of one per name.
-    fold(Array.from(new Set(names)).join('\n')).split('\n').forEach(name => {
-        const words = split(name)
+    const folded = (of: string[]): string[][] => fold(Array.from(new Set(of)).join('\n')).split('\n').map(split)
+    folded(names).forEach(words => {
         words.forEach(word => single.add(word.replace(/'/g, '')))
         for (let from = 0; from < words.length; from++)
             for (let to = from + 2; to <= words.length; to++)
                 runs.add(nameKey(words.slice(from, to)))
     })
+    folded(whole).filter(words => words.length > 1).forEach(words => runs.add(nameKey(words)))
     return { runs, words: single }
 }
 
@@ -504,11 +508,14 @@ const readTokens = (tokens: Token[], vocabulary: Vocabulary): Phrase[] => {
 }
 
 /**
- * Builds the reader for one language's cards. `names` are the names a run of words may belong to (see
- * `nameIndex`), built on first use: a session that never types a sentence never pays for it. `translated`
- * is the language file's `other` sheet, already flattened to key -> text.
+ * Builds the reader for one language's cards. `names` are the names a run of words may belong to and
+ * `whole` the ones that count only in full (see `nameIndex`), both read on first use: a session that
+ * never types a sentence never pays for them. `translated` is the language file's `other` sheet, already
+ * flattened to key -> text.
  */
-export const sentenceReader = (names: () => string[], translated: { [key: string]: string } = {}) => {
+export const sentenceReader = (
+    names: () => string[], translated: { [key: string]: string } = {}, whole: () => string[] = () => []
+) => {
     let index: ReturnType<typeof nameIndex>
     let vocabulary: Vocabulary
 
@@ -530,7 +537,7 @@ export const sentenceReader = (names: () => string[], translated: { [key: string
     return {
         read: (text: string, asText: string[] = []): Reading => {
             vocabulary = vocabulary || build()
-            index = index || nameIndex(names())
+            index = index || nameIndex(names(), whole())
             const runs = index.runs
             const tokens: Token[] = tokenize(text).map(word => ({ word }))
 
@@ -561,9 +568,9 @@ export const sentenceReader = (names: () => string[], translated: { [key: string
             return { phrases, rest, named }
         },
 
-        /** Whether `word` is a whole word of some card's name. */
+        /** Whether `word` is a whole word of some bird's name. */
         isNameWord: (word: string): boolean => {
-            index = index || nameIndex(names())
+            index = index || nameIndex(names(), whole())
             return index.words.has(word)
         },
     }
@@ -702,6 +709,5 @@ export const SYNONYMS: { [word: string]: string } = {
     extra: 'additional', migrate: 'move', migrates: 'move', migrating: 'move',
     opponent: 'player', opponents: 'player',
     underneath: 'behind', beneath: 'behind',
-    hunt: 'predator', hunts: 'predator', hunting: 'predator', hunters: 'predator', hunter: 'predator',
     swap: 'trade', swaps: 'trade', exchange: 'trade', duplicate: 'copy', duplicates: 'copy',
 }
