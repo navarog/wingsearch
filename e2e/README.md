@@ -10,12 +10,15 @@ npm run build-pages
 npm run test:e2e                 # Playwright, Chromium, desktop 1280x800 and phone 390x844
 ```
 
-[smoke.spec.ts](smoke.spec.ts) checks that cards render, a search finds Osprey and clearing it
+[smoke.spec.ts](smoke.spec.ts) checks that cards render; that a first visit shows the cookie
+banner and sends nothing to an analytics host while it waits; that accepting requests the GA4 tag
+exactly once (and once more on the next visit) and declining requests nothing, then or after a
+reload; that a search finds Osprey and clearing it
 restores the list, the brown-power filter removes it, a click opens the detail dialog, a
 `/card/182` deep link opens it too, and switching to German translates the cards. Through
 [fixtures.ts](fixtures.ts) every test also fails on an uncaught error, a console error, a failed
 or 4xx/5xx request for the site's own files, or a request to an analytics host that got past the
-block. The analytics hosts are aborted in every context; the first test asserts the tag really
+block. The analytics hosts are aborted in every context; the accept test asserts the tag really
 tried to load, so the block is what stopped it.
 
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
