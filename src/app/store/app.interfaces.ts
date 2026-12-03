@@ -1,11 +1,17 @@
+import { Suggestion } from './name-suggest'
+
 export interface AppState {
     birdCards: BirdCard[]
     bonusCards: BonusCard[]
     search: {
         birdCards: any
         bonusCards: any
+        names: { suggest: (query: string, limit: number) => Suggestion[] }
     }
     query: SearchQuery
+    // The query the displayed cards were guessed for, when it matched nothing and they are the closest
+    // names instead (see name-suggest.ts); null when they are what the query found.
+    suggestionsFor: string | null
     // No `rulingCards` beside these: the rulings corpus is derived from them and memoized in rulings.ts
     // rather than stored, so that a view which is off by default costs nothing until it is switched on.
     displayedCards: (BirdCard | BonusCard | RulingCard)[]
@@ -19,6 +25,9 @@ export interface AppState {
     translatedContent: { [key: string]: { Translated: string } }
     parameters: { [key: string]: {Value: unknown} }
     assetPack: string
+    // The site's own language code ('en', 'de', 'dk', ...), for anything that has to pick a file or
+    // a URL by language rather than read a translated string -- the species links in the card dialog.
+    language: string
 }
 
 export interface BirdCard {
@@ -56,6 +65,11 @@ export interface BirdCard {
     'Total food cost': number
     'Beak direction': BeakDirection | null
     'Swift Start': string | null
+    // The Fan Art Pack's alternate card for this bird, recorded on the regular card's row: `X` when there
+    // is one, and that card's own flavour text and beak direction. Absent on hummingbirds. See fan-art.ts.
+    'Fan Art Pack?': string | null
+    'Fan Art flavor text': string | null
+    'Fan art beak direction': BeakDirection | null
     Anatomist: string | null
     Cartographer: string | null
     Historian: string | null
@@ -322,7 +336,10 @@ export interface SearchQuery {
     beak: {
         left: boolean,
         right: boolean
-    }
+    },
+    // Narrows the birds to the ones the Fan Art Pack has a card for. Optional because a query from before
+    // it existed means "off", which is also how the reducer reads it.
+    fanArt?: boolean
 }
 
 export interface DisplayedStats {
@@ -330,6 +347,8 @@ export interface DisplayedStats {
     hummingbirdCards: number
     bonusCards: number
     rulingCards: number
+    // How many of the birds on display have a Fan Art Pack card -- the figure on the filter's toggle.
+    fanArtCards: number
     habitat: {
         forest: number
         grassland: number

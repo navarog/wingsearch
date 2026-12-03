@@ -31,7 +31,7 @@ Docker alternative (avoids installing Node 22 locally): `docker compose up` serv
 
 ### Tests
 
-`src/app/store/app.reducer.spec.ts` holds 80 characterization specs covering text search, every attribute filter, the bonus-card filter branch, pagination, the `setLanguage`/`resetLanguage` round trip, what a language change does to an active bonus filter, and the rulings view (~91% statement coverage of the store). `src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels. `src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`; it exists because the one effect is a class field initialized from a constructor parameter property, which a compiler-flag default silently broke during the Angular 22 upgrade (see below). 159 specs in total.
+`src/app/store/app.reducer.spec.ts` holds 80 characterization specs covering text search, every attribute filter, the bonus-card filter branch, pagination, the `setLanguage`/`resetLanguage` round trip, what a language change does to an active bonus filter, and the rulings view (~91% statement coverage of the store). `src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels. `src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`; it exists because the one effect is a class field initialized from a constructor parameter property, which a compiler-flag default silently broke during the Angular 22 upgrade (see below). `src/app/store/fan-art.spec.ts`, `bird-card-detail.component.spec.ts` and `search.component.spec.ts` cover the Fan Art Pack filter and detail section; the two component specs are the first to render or construct a component outside the store, and they are why the coverage figure now includes component files. `search.component.spec.ts` also renders the real search template, to cover the toggle's keyboard handling. `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`. 298 specs in total.
 
 These specs deliberately **pin current behaviour, including where it is wrong**. Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change. Don't "fix" a failing spec by loosening the assertion — work out which side is wrong first.
 
@@ -39,13 +39,13 @@ These specs deliberately **pin current behaviour, including where it is wrong**.
 
 Angular schematics are configured with `skipTests: true`, so generated components come without specs.
 
-The Karma specs do not render the app shell. A green suite plus a green AOT build **does not** mean the page works — the upgrade below produced exactly that state while serving a blank page. The browser smoke tests in [e2e/](e2e/README.md) close that gap: Playwright loads the `build-pages` output under `/wingsearch/`, served the way GitHub Pages serves it (`e2e/pages-server.mjs`, `404.html` fallback with status 404 included), at 1280×800 and 390×844, and checks cards render, search, a filter, the card dialog, a `/card/<id>` deep link and a language switch. Every test also fails on an uncaught error, a console error, a failed request for the site's own files, or an analytics request that was not blocked. In CI they run after the build, so the deploy cannot run when they fail. Locally:
+The Karma specs do not render the app shell. A green suite plus a green AOT build **does not** mean the page works — the upgrade below produced exactly that state while serving a blank page. The browser smoke tests in [e2e/](e2e/README.md) close that gap: Playwright loads the `build-pages` output under `/wingsearch/`, served the way GitHub Pages serves it (`e2e/pages-server.mjs`, `404.html` fallback with status 404 included), at 1280×800 and 390×844, and checks cards render, the cookie banner (nothing reaches an analytics host before an answer; Accept requests the GA4 tag once, Decline requests nothing), search, a filter, the card dialog, a `/card/<id>` deep link, a language switch, the closest-name note for a misspelt search, and the species links in a bird's dialog (the addresses, a new tab, and no request to those sites). Every test also fails on an uncaught error, a console error, a failed request for the site's own files, or an analytics request that was not blocked. In CI they run after the build, so the deploy cannot run when they fail. Locally:
 
 ```bash
-npm run build-pages && npm run test:e2e   # 12 tests, ~3 s locally once built (~9 s with CI=1, 2 workers)
+npm run build-pages && npm run test:e2e   # 24 tests, ~3 s locally once built (~9 s with CI=1, 2 workers)
 ```
 
-Reintroducing the upgrade's class-field bug in `AppEffects`, or renaming the root component's selector (which the Karma suite does not notice), turns all 12 red with the error in the output. Still serve the real artifact and look at it before shipping anything that touches bootstrap, module providers, or a compiler flag — the tests check behaviour, not looks:
+Reintroducing the upgrade's class-field bug in `AppEffects`, or renaming the root component's selector (which the Karma suite does not notice), turns all 24 red with the error in the output. Still serve the real artifact and look at it before shipping anything that touches bootstrap, module providers, or a compiler flag — the tests check behaviour, not looks:
 
 ```bash
 npm run preview   # then http://localhost:8080/wingsearch/
@@ -122,7 +122,10 @@ The `search` action carries the *entire* query object (`SearchQuery` in `app.int
 3. If bonus cards are selected as filters, drops all bonus cards from the result and keeps only birds satisfying every selected bonus predicate; otherwise appends matching bonus cards.
 4. Applies the remaining attribute filters in sequence — habitat first, then the card-type toggles, which are deliberately two passes because the rulings view needs the set between them (see below).
 5. Prepends matching rulings when `query.stats.rulings` is on.
-6. Recomputes `displayedStats` and re-paginates.
+6. If the result is empty and the text query matched nothing at all (no bird or ruling text, and no bonus card text — which is only searched when no bonus card is selected, so with one selected a query matching only bonus-card text counts as matching nothing), shows the closest card *names* instead and sets `state.suggestionsFor` to the query, which `DisplayComponent` turns into a "No card matches … Showing the closest names instead." note. Steps 3–5 are `narrowResults`, run again over those guesses so a guess is never a card the filters exclude: the 60 closest names are filtered, then cut to 6, so filtering out the very closest does not leave the page empty.
+7. Recomputes `displayedStats` and re-paginates.
+
+Step 6 is in [src/app/store/name-suggest.ts](src/app/store/name-suggest.ts): edit distance over every run of words in each card's name in the current language and its English name, not FlexSearch (0.6 has no edit distance; its phonetic encoders reached 25–53% on the typo set). Because it only runs when the result would otherwise be empty, it cannot change what a working query returns, and `typo-search.spec.ts` holds it to that: 101 control queries must return exactly what they returned before suggestions existed (`typo-search.controls.json`, a frozen snapshot — never regenerate it to make the spec pass), and the hit rate on 1152 generated misspellings (`typo-search.fixture.json`, from `scripts/search/typo-fixture.mjs`) must not fall. An exact name match (an English name on a translated site, any Japanese name, which the text search does not find at all) is shown without the note.
 
 Pagination is manual: `SLICE_WINDOW = 18`. Results are split into `displayedCards` (rendered) and `displayedCardsHidden` (rest); `ngx-infinite-scroll` in [src/app/display/display.component.ts](src/app/display/display.component.ts) dispatches `scroll` to move the next 18 across, and `scrollDisabled` flips true when the hidden list empties.
 
@@ -140,7 +143,7 @@ Four bonus cards — Anatomist, Cartographer, Historian, Photographer — match 
 Both handlers used to translate the previous result set card by card, so an active bonus filter kept listing whichever birds qualified in the language you came from (issue #38, and the abandoned PR #44 against a 2022 tree). They now build the translated card arrays and indexes and hand them to `applySearch` with `{ ...state.query, expansion: action.expansion }` — the action's expansion wins so the `ROOT_EFFECTS_INIT` path, which reads it from the cookies, still applies. That is what `AppState.query` exists for. Consequences worth knowing:
 
 - `state.query` starts as `UNFILTERED_QUERY`, deliberately more permissive than the search form's own defaults (open ranges instead of 0–6 eggs, 0–9 points, 0–500 wingspan, 0–3 food) so it can never drift out of step with the form and start excluding cards. It is only ever the starting value: `SearchComponent`'s constructor dispatches the real form state synchronously during bootstrap, which strictly precedes the effect's HTTP response.
-- Results now follow the query into the new language, so a text search for `Osprey` goes empty when you switch to German rather than freezing the English match set. That is deliberate — the old set was already inconsistent with the search box and changed silently on the next keystroke.
+- Results now follow the query into the new language, so a text search for `Osprey` no longer matches anything in the German index when you switch, rather than freezing the English match set. (Osprey still shows — as Fischadler — because the name suggestions of step 6 know English names in every language and an exact one is shown without the note; the text search itself goes empty.) That is deliberate — the old set was already inconsistent with the search box and changed silently on the next keystroke.
 - `resetLanguage` no longer re-sorts, because it restores the module-level English arrays, which are already in English order. Card order after it therefore matches a fresh English load exactly (hummingbirds after the birds rather than merged in among them).
 
 ### The rulings view
@@ -234,9 +237,25 @@ changed nothing on screen.
 
 The dialog contributes no surface of its own — the card art is the dialog — so `.card-detail-panel` is `pointer-events: none` and the card, the carousel and the close button turn it back on individually. That is what lets a click anywhere else in the panel reach the backdrop and navigate back, and it is the constraint on anything added to these dialogs: a full-width wrapper that takes pointer events would silently stop the click-outside-to-close. Below 600px the pane is widened to the viewport (`styles.scss`, `!important` because `MatDialog` writes the config's width inline) while the card keeps its own `80vw`, which is what puts the close button in a corner of the viewport rather than on the card's own corner.
 
+### Species links in the card dialog
+
+Under the card art, the bird and hummingbird dialogs link to the real species: eBird, All About Birds where the guide has a page, and Wikipedia in the site's language (else English, labelled so). [src/app/species-links/](src/app/species-links/) renders the row; it renders nothing for a card without links, so an unmapped bird looks exactly as before.
+
+- **Not in the bundle.** The data is `src/assets/data/species/<language>.json`, one per site language (~51 kB, 15–20 kB gzipped each), fetched by `SpeciesLinksService` the first time a dialog opens and kept for the session; `/assets/**` puts it in the service worker's lazy group. Split by language because one file with every edition's Wikipedia titles was 224 kB, against 33 kB without them. A failed fetch shows no links and is retried by the next dialog.
+- **Keyed by `Scientific name`, not `id`,** because ids are positional (see below). A card whose scientific name changes loses its links until `scripts/species/species-links.py` is re-run, and `test/species-links.test.mjs` fails until it is.
+- The language comes from `AppState.language`, which `setLanguage`/`resetLanguage` set; it exists only for this. The two UI strings are in the `Other` sheet.
+- **A split species is the trap.** Matching by scientific name is right 96% of the time and silently wrong when eBird has split a species since the card was printed and the printed name went with the other half: *Tyto alba* is now the Western Barn Owl, not found in North America, so the core-set Barn Owl is overridden to American Barn Owl. Every such decision is in `scripts/species/overrides.json` with its reason; three birds whose card does not say which half it is get **no links at all** rather than a guess. Wikipedia has mostly followed the splits, which is why those three get no Wikipedia link either.
+
 ### Cookies, consent, and preferences
 
-`CookiesService.setCookie` is a no-op unless the `consent` cookie is `'1'` (`ConsentComponent` sets it). Preferences persisted as cookies: `language`, `assetPack`, and `expansion.<core|european|oceania|asia|americas|promoAsia|promoCA|promoEurope|promoNZ|promoUK|promoUS>` (`'0'` means off; *absent* means on, hence the `!== '0'` checks). Initial state is read from cookies in three places — `initialState`, `AppEffects`, and the `SearchComponent` constructor — keep them in sync when adding a preference.
+`CookiesService.setCookie` is a no-op until the cookie banner has been answered, either way: `hasConsent()` is true for a `consent` cookie of `granted`, `denied`, or the old banner's `1`. Preferences persisted as cookies: `language`, `assetPack`, and `expansion.<core|european|oceania|asia|americas|promoAsia|promoCA|promoEurope|promoNZ|promoUK|promoUS>` (`'0'` means off; *absent* means on, hence the `!== '0'` checks). Initial state is read from cookies in three places — `initialState`, `AppEffects`, and the `SearchComponent` constructor — keep them in sync when adding a preference.
+
+Google Analytics is not in `index.html`. [src/app/analytics.service.ts](src/app/analytics.service.ts) owns it and the decision: until `consent=granted` it requests nothing from Google and pushes nothing to `dataLayer`, and on accept it loads the GA4 id `G-G2MRDF5R18` with the standard gtag snippet. The things worth knowing before touching it:
+
+- **`consent=1` is not a yes.** It is what the old one-button "I understand" banner stored, which offered no way to decline, so those visitors are asked once more; it still counts as an answer for saving preferences. The choice is written on the base path (`/wingsearch/`), not the page's directory — the old cookie, written without a path, could land on `/wingsearch/card`, so `getCookies` returns every copy and the reader prefers a `granted`/`denied` one.
+- **gtag commands must be pushed as an `arguments` object.** gtag.js runs a `dataLayer` entry as a command only if it is one; a plain array is read as a call to a method named by its first element and dropped silently. The Angular 22 upgrade turned it into a rest-parameter array and every engagement event was lost until this was found. A spec pins it.
+- **Specs must never load the real script.** It is appended through the `GTAG_LOADER` token, which specs replace with a spy; the real one would make the test browser fetch gtag.js from Google.
+- `TranslatePipe` keeps its lookup in a signal. The banner is usually on screen before the language file arrives and calls `transform()` from a method, so a plain field left it in English.
 
 ### Cards size their own typography with container queries
 
@@ -292,6 +311,16 @@ Two consequences that have already bitten once each:
 - **`ngsw-config.json` must cover `/media/**` as well as `/assets/**`.** It didn't, so the service worker cached 824 kB of files the app never asks for while the fonts and backgrounds it does ask for stayed uncached — the PWA lost its title font and backgrounds offline.
 
 The remaining `media/` residue is 13 files (~776 kB) that only stylesheets reference. Their `assets/` twins still ship, unrequested; that is ~270 kB of artifact and no download, and it is left alone on purpose, because excluding them would turn a future `<img src="assets/background.webp">` into a production 404.
+
+### The Fan Art Pack
+
+Not to be confused with the asset packs below. The Fan Art Pack is a product Stonemaier sells: 255 alternate-art cards, one per bird, for birds of the base game, European, Oceania and Asia. `wingspan-card-list.xlsx` records it on the regular bird's row (`Fan Art Pack?`, `Fan Art flavor text`, `Fan art beak direction`), so it ships in `master.json` and there is no separate card. Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
+
+- The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest: bonus cards pass, hummingbirds do not. Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it. `displayedStats.fanArtCards` is the count on its toggle.
+- The bird detail shows the Fan Art flavour text, and both beak directions where they score differently: 40 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.
+- The beak filter keeps reading the regular card's `Beak direction` whether the Fan Art filter is on or not. A player may own the Fan Art card and still be holding the regular one; the detail says which way each faces.
+- The flavour text exists in English only. The i18n workbooks have no column for it.
+- `OnPush` is Angular 22's default, so the detail dialog's derived values are getters over `data.card`: `DisplayComponent` reuses an open dialog by replacing `data`, and anything computed once in `ngOnInit` would describe the previous bird.
 
 ### Asset packs (hidden feature)
 
@@ -353,6 +382,10 @@ Two things make this safe to automate. First, **`proposals.json` and `curation.j
 Curation edits `rulings.tsv` in place, and per-card display order *is* TSV row order (the notebook's `groupby().apply()` preserves it), so a reorder is a row reorder. Merging drops the absorbed rows' source URLs, which is why `propose.py` derives "already applied" from citations **unioned with** `curation.json`'s `superseded` list — from citations alone, every merged ruling would be re-appended on the next run, forever.
 
 After a run: read the TSV diff, then the queues (`proposals.json` entries with `"review": "pending"`, `curation.json` plans with `confidence != high` or a non-empty `warnings`). If `rulings.spec.ts` failed, a general ruling's fan-out changed — update the pinned counts in the same commit and say why.
+
+### Species mapping
+
+`scripts/species/species-links.py` regenerates the species links from three inputs: Cornell's eBird taxonomy CSV (not committed; its URL and SHA-256 are in `ebird-match.json`), `wikidata.json` (one SPARQL query, committed, CC0) and `allaboutbirds-guide-pages.txt` (which guide pages exist, from the Internet Archive's CDX index, because the guide itself sits behind a bot challenge). `ebird-match.json` is the review record: per card, the species, how it was matched and, for hand decisions, why. Run it whenever card data is regenerated, and when Cornell publishes a new taxonomy, with `--old-taxonomy` to list every card whose species concept changed. `EBIRD_TAXONOMY=<csv> npm run test:data` checks every code against the file.
 
 ### Image tooling
 

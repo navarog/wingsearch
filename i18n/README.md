@@ -102,8 +102,28 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Official ruling| Heading of a ruling in the rulings section that has no heading of its own |
 | Applies to| Introduces the list of cards a ruling applies to |
 | Show less| Collapses that list of cards once it has been expanded |
+| Fan Art Pack| The name of the Wingspan Fan Art Pack, the publisher's pack of 255 alternate-art bird cards. Labels the filter for those birds and the section about a bird's Fan Art card. Use the name the pack is sold under in your language, if it has one |
+| Birds with a Fan Art Pack card| Tooltip of that filter |
+| Beak direction| Introduces the two beak directions below, shown when a bird's Fan Art card faces a different way from its regular card |
+| Fan Art card| The bird's card in the Fan Art Pack |
+| Regular card| The bird's card in the base game or the expansion it comes from |
+| Neither| Stands in for the beak icon when a card's beak points neither left nor right |
+| The beak filter uses the regular card.| Explains that the site's beak filter goes by the regular card's direction, not the Fan Art card's |
+| May we count your visit?| Heading of the cookie banner a first-time visitor sees |
+| If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.| The banner's explanation. Keep both halves: what accepting turns on, and that the settings are saved whatever the visitor chooses |
+| Accept| The banner's button that turns analytics on |
+| Decline| The banner's button that leaves analytics off. Use a word as short and as neutral as the one for `Accept`: neither choice should look like the expected one |
+| Cookie settings| Link in the page footer that brings the banner back so the choice can be changed |
+| Learn more about this bird| Introduces the links under the card in its detail view, to the bird's pages on eBird, All About Birds and Wikipedia |
+| Wikipedia (English)| Label of the Wikipedia link when there is no article in your language and the link goes to the English one |
 
-The last three are the only strings on this list that are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
+`Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
+
+The seven Fan Art rows are not printed on a card either: they label the site's own Fan Art Pack filter and detail section. Please translate them like any other label. Only the Fan Art cards' flavour text stays in English, because the card data has it in English only.
+
+The five cookie banner rows label the banner a first-time visitor sees and the footer link that brings it back.
+
+The last two rows are not printed on a card either: they label the links from a bird's detail view to its pages on eBird, All About Birds and Wikipedia. Please translate them like any other label.
 
 Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken.
 

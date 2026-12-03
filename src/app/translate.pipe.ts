@@ -1,4 +1,4 @@
-import { Pipe, PipeTransform, inject } from '@angular/core'
+import { Pipe, PipeTransform, inject, signal } from '@angular/core'
 import { Store } from '@ngrx/store'
 import { AppState } from './store/app.interfaces'
 
@@ -11,12 +11,13 @@ export class TranslatePipe implements PipeTransform {
     app: AppState;
 }>>(Store)
 
-  translatedContent: {
-    [key: string]: string
-  }
+  // A signal so that a template calling `transform` through a component method (the cookie
+  // banner, which is on screen before the language file arrives) is refreshed when it does.
+  // The `| translate` pipe itself is pure and only re-runs when its input changes.
+  private readonly translatedContent = signal<{ [key: string]: string }>({})
 
   transform(value: string): string {
-    return this.translatedContent[value] || value
+    return this.translatedContent()[value] || value
   }
 
   constructor() {
@@ -24,9 +25,9 @@ export class TranslatePipe implements PipeTransform {
 
     store.select(({ app }) => app.translatedContent)
       .subscribe(translatedContent => {
-        this.translatedContent = Object.entries(translatedContent).reduce((acc, val) =>
+        this.translatedContent.set(Object.entries(translatedContent).reduce((acc, val) =>
           ({ ...acc, [val[0].replace(/[\u00A0\u1680\u180e\u2000-\u200a\u200b\u202f\u205f\u3000]/g, ' ')]: val[1].Translated }),
-          {})
+          {}))
       })
   }
 }

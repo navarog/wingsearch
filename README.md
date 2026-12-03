@@ -21,6 +21,8 @@ Thanks, Robbie, nightpool, and Bastian for all the work on hidden asset packs ðŸ
 
 Special thanks to gspindles for bringing additional fan promo packs to life. 
 
+The links from each card to the real bird use the species codes of the [eBird/Clements Checklist of Birds of the World](https://www.birds.cornell.edu/clementschecklist/) (Cornell Lab of Ornithology, v2025, April 2026 revision), Wikipedia article titles from [Wikidata](https://www.wikidata.org/) (CC0), and, to know which [All About Birds](https://www.allaboutbirds.org/) pages exist, the [Internet Archive](https://web.archive.org/)'s index of that site. Only links and identifiers are used; no text, photos or sounds from these sites are copied.
+
 ## License
 This project is licensed under the terms of the [GNU GPLv3  license](LICENSE.md).
 

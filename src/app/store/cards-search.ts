@@ -136,7 +136,7 @@ const stripMarkup = (text: string): string => (text || '')
     .replace(/<[^>]*>/g, ' ')
     .replace(/[[\]]/g, ' ')
 
-const removeDiacritics = (str: string): string => {
+export const removeDiacritics = (str: string): string => {
     return defaultDiacriticsRemovalMap.reduce((acc, val) => acc.replace(val.letters, val.base), str)
 }
 

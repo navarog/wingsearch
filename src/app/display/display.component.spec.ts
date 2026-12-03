@@ -1,4 +1,4 @@
-import { TestBed } from '@angular/core/testing'
+import { TestBed, ComponentFixture } from '@angular/core/testing'
 import { Title } from '@angular/platform-browser'
 import { Store } from '@ngrx/store'
 import { MatDialog } from '@angular/material/dialog'
@@ -7,6 +7,12 @@ import { BehaviorSubject, NEVER, of } from 'rxjs'
 import { DisplayComponent, HOME_TITLE } from './display.component'
 import { selectCard } from '../store/router'
 import { AnalyticsService } from '../analytics.service'
+import { RouterTestingModule } from '@angular/router/testing'
+import { NO_ERRORS_SCHEMA } from '@angular/core'
+import { MockStore, provideMockStore } from '@ngrx/store/testing'
+import { TranslatePipe } from '../translate.pipe'
+import { initialState } from '../store/app.reducer'
+import { AppState } from '../store/app.interfaces'
 
 // A card page (tools/card-pages) is served with the card's own <title>, and the app never set
 // the title itself, so without DisplayComponent putting HOME_TITLE back the card's name stayed in
@@ -66,5 +72,58 @@ describe('DisplayComponent title', () => {
     expect(title.getTitle()).toBe(HOME_TITLE)
     card$.next(undefined)
     expect(title.getTitle()).toBe(HOME_TITLE)
+  })
+})
+
+// Only the note above the grid: whether it appears, and what it says. NO_ERRORS_SCHEMA keeps the card
+// components and the infinite scroll directive out of it, so nothing here renders a card.
+describe('DisplayComponent suggestion note', () => {
+  let fixture: ComponentFixture<DisplayComponent>
+  let store: MockStore
+
+  const render = (app: Partial<AppState>): HTMLElement => {
+    store.setState({ app: { ...initialState, displayedCards: [], ...app } })
+    fixture.detectChanges()
+    return fixture.nativeElement.querySelector('.suggestion-note')
+  }
+
+  beforeEach(() => {
+    TestBed.configureTestingModule({
+      imports: [RouterTestingModule],
+      declarations: [DisplayComponent, TranslatePipe],
+      providers: [
+        provideMockStore({ initialState: { app: initialState } }),
+        { provide: AnalyticsService, useValue: jasmine.createSpyObj('AnalyticsService', ['sendEvent']) },
+        { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open', 'closeAll', 'getDialogById']) },
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    store = TestBed.inject(MockStore)
+    store.overrideSelector(selectCard, undefined)
+    fixture = TestBed.createComponent(DisplayComponent)
+  })
+
+  it('says the cards are a guess, quoting the query, when they are', () => {
+    const note = render({ suggestionsFor: 'ospray' })
+
+    expect(note).toBeTruthy()
+    expect(note.textContent.trim()).toBe('No card matches “ospray”. Showing the closest names instead.')
+    expect(note.getAttribute('role')).toBe('status')
+  })
+
+  it('says nothing when the cards are what the query found', () => {
+    expect(render({ suggestionsFor: null })).toBeNull()
+  })
+
+  it('translates both halves of the note', () => {
+    const note = render({
+      suggestionsFor: 'fischadlr',
+      translatedContent: {
+        'No card matches': { Translated: 'Keine Karte passt zu' },
+        'Showing the closest names instead.': { Translated: 'Stattdessen die ähnlichsten Namen.' },
+      },
+    })
+
+    expect(note.textContent.trim()).toBe('Keine Karte passt zu “fischadlr”. Stattdessen die ähnlichsten Namen.')
   })
 })

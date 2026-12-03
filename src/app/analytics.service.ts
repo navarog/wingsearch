@@ -1,34 +1,162 @@
-import { Injectable, inject } from '@angular/core'
+import { DOCUMENT } from '@angular/common'
+import { Injectable, InjectionToken, inject } from '@angular/core'
 import { CookiesService } from './cookies.service'
 
+/** The GA4 property's measurement id. The page used to load the Universal Analytics id
+ * `UA-177825186-1`, which reached this property only through a connected-site tag. */
+export const GA_MEASUREMENT_ID = 'G-G2MRDF5R18'
+export const GTAG_URL = `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`
+
+export const CONSENT_COOKIE = 'consent'
+const CONSENT_DAYS = 180
+
+/** What a visitor answered the banner. `null` means they have not been asked yet, or were only
+ * ever shown the old banner. */
+export type ConsentChoice = 'granted' | 'denied' | null
+
+/**
+ * Adds the gtag.js script to the page. A token so that specs can replace it: a spec that
+ * appended the real script would make the test browser fetch it from Google.
+ */
+export const GTAG_LOADER = new InjectionToken<(src: string) => void>('GTAG_LOADER', {
+  providedIn: 'root',
+  factory: () => {
+    const document = inject(DOCUMENT)
+    return (src: string) => {
+      const script = document.createElement('script')
+      script.async = true
+      script.src = src
+      document.head.appendChild(script)
+    }
+  },
+})
+
+/**
+ * Google Analytics, and the visitor's decision about it. Nothing is requested from Google and
+ * nothing is queued for it until the visitor accepts: before that, every method is a no-op.
+ */
 @Injectable({
   providedIn: 'root'
 })
 export class AnalyticsService {
   private cookies = inject(CookiesService)
+  private document = inject(DOCUMENT)
+  private loadScript = inject(GTAG_LOADER)
 
-  constructor() {
-    // @ts-ignore
-    window.dataLayer = window.dataLayer || []
+  /** Kept in memory as well as in the cookie, so a choice holds for the rest of the visit when
+   * the browser refuses to store cookies. */
+  private choice: ConsentChoice = null
+  private loaded = false
+  private language = 'en'
+
+  /** Reads the stored choice, and starts analytics if the visitor accepted on an earlier visit. */
+  start(language: string) {
+    this.language = language || 'en'
+    this.choice = this.storedChoice()
+    if (this.choice === 'granted')
+      this.load()
+  }
+
+  private get active(): boolean {
+    return this.loaded && this.choice === 'granted'
+  }
+
+  get consent(): ConsentChoice {
+    return this.choice
+  }
+
+  accept() {
+    this.remember('granted')
+    this.load()
+  }
+
+  decline() {
+    this.remember('denied')
+    // Accepted earlier in this visit: gtag.js is already on the page, and this flag is how
+    // Google documents switching it off without a reload.
+    this.window()[`ga-disable-${GA_MEASUREMENT_ID}`] = true
+    this.deleteAnalyticsCookies()
   }
 
   setLanguage(language: string) {
-    if (!this.cookies.hasConsent())
-      return
-
-    this.gtag('js', new Date())
-    this.gtag('config', 'UA-177825186-1', { dimension1: language })
+    this.language = language || 'en'
+    if (this.active)
+      this.gtag('set', { site_language: this.language })
   }
 
   sendEvent(eventName: string, metaData = {}) {
-    this.gtag('event', eventName, metaData)
+    if (this.active)
+      this.gtag('event', eventName, metaData)
   }
 
-  // Google's own snippet pushes the `arguments` object; gtag.js reads each
-  // dataLayer entry array-like, so a rest parameter is equivalent — and it lets
-  // the three call sites above be typed instead of `@ts-ignore`d for arity.
-  private gtag(...args: unknown[]) {
-    // @ts-ignore
-    dataLayer.push(args)
+  /**
+   * `'granted'` or `'denied'` from this banner. The old banner stored `'1'` from a single
+   * "I understand" button, which told the visitor analytics was on and offered no way to say
+   * no; that is not taken as a yes, so those visitors are asked once more. Their stored
+   * preferences are kept either way (CookiesService.hasConsent still accepts `'1'`).
+   */
+  private storedChoice(): ConsentChoice {
+    const answer = this.cookies.getCookies(CONSENT_COOKIE).find(v => v === 'granted' || v === 'denied')
+    return (answer as ConsentChoice) ?? null
+  }
+
+  private remember(choice: 'granted' | 'denied') {
+    this.choice = choice
+    // On the app's base path rather than the current page's directory, so a choice made on a
+    // /card/<id> page is the same choice on the front page.
+    this.cookies.setCookie(CONSENT_COOKIE, choice, CONSENT_DAYS, true, this.basePath())
+  }
+
+  private load() {
+    const w = this.window()
+    w[`ga-disable-${GA_MEASUREMENT_ID}`] = false
+    if (this.loaded)
+      return
+    this.loaded = true
+
+    w.dataLayer = w.dataLayer || []
+    this.gtag('js', new Date())
+    this.gtag('set', { site_language: this.language })
+    this.gtag('config', GA_MEASUREMENT_ID)
+    this.loadScript(GTAG_URL)
+  }
+
+  /**
+   * Google's snippet, exactly: gtag.js only runs a dataLayer entry as a command when it is an
+   * `arguments` object. A plain array is read as a call to a method named by its first element,
+   * so `dataLayer.push(['event', ...])` is silently dropped.
+   */
+  private gtag(..._args: unknown[]) {
+    // eslint-disable-next-line prefer-rest-params
+    this.window().dataLayer.push(arguments)
+  }
+
+  /** `_ga`, `_ga_<id>`, and the Universal Analytics `_gid` / `_gat*` an older visit may have left. */
+  private deleteAnalyticsCookies() {
+    const host = this.document.location?.hostname || ''
+    const names = new Set(this.readCookieNames().filter(n => /^_ga($|_)|^_gid$|^_gat/.test(n)))
+    for (const name of names)
+      for (const domain of ['', host, `.${host}`])
+        this.cookies.setCookie(name, '', -1, true, '/', domain)
+  }
+
+  private readCookieNames(): string[] {
+    try {
+      return this.document.cookie.split(';').map(c => c.split('=')[0].trim()).filter(Boolean)
+    } catch {
+      return []
+    }
+  }
+
+  private basePath(): string {
+    try {
+      return new URL('.', this.document.baseURI).pathname
+    } catch {
+      return '/'
+    }
+  }
+
+  private window(): any {
+    return this.document.defaultView
   }
 }

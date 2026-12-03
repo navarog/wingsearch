@@ -55,6 +55,19 @@
     grid-column: 1 / -1;
 }
 
+// Spans the grid like a ruling, so it lines up with the cards under it. The same off-white as the cards
+// and the search panel, because it sits on the background illustration.
+.suggestion-note {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background-color: #f5f6f1;
+    box-shadow: 0 2px 1px -1px rgba(0, 0, 0, .2), 0 1px 1px 0 rgba(0, 0, 0, .14), 0 1px 3px 0 rgba(0, 0, 0, .12);
+    font-size: 15px;
+    line-height: 1.4;
+}
+
 .card-tile {
     // `rowHeight="28:43"` -- 28 units wide for every 43 tall.
     aspect-ratio: 28 / 43;

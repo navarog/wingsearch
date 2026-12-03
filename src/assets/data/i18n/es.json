@@ -4475,6 +4475,54 @@
     },
     "Show less": {
       "Translated": null
+    },
+    "Fan Art Pack": {
+      "Translated": null
+    },
+    "Birds with a Fan Art Pack card": {
+      "Translated": null
+    },
+    "Beak direction": {
+      "Translated": null
+    },
+    "Fan Art card": {
+      "Translated": null
+    },
+    "Regular card": {
+      "Translated": null
+    },
+    "Neither": {
+      "Translated": null
+    },
+    "The beak filter uses the regular card.": {
+      "Translated": null
+    },
+    "May we count your visit?": {
+      "Translated": "\u00bfPodemos contar tu visita?"
+    },
+    "If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.": {
+      "Translated": "Si aceptas, Google Analytics cuenta las visitas y qu\u00e9 funciones se usan. Tus ajustes de idioma y expansiones se guardan en cookies en este dispositivo en cualquier caso."
+    },
+    "Accept": {
+      "Translated": "Aceptar"
+    },
+    "Decline": {
+      "Translated": "Rechazar"
+    },
+    "Cookie settings": {
+      "Translated": "Configuraci\u00f3n de cookies"
+    },
+    "No card matches": {
+      "Translated": null
+    },
+    "Showing the closest names instead.": {
+      "Translated": null
+    },
+    "Learn more about this bird": {
+      "Translated": null
+    },
+    "Wikipedia (English)": {
+      "Translated": null
     }
   },
   "parameters": {

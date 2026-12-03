@@ -6,6 +6,7 @@ import { map } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard } from '../../store/app.interfaces'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
 import { DomSanitizer } from '@angular/platform-browser'
+import { beakDirectionIcons, fanArtBeakDiffers, hasFanArtCard } from '../../store/fan-art'
 
 @Component({
   standalone: false,
@@ -33,6 +34,24 @@ export class BirdCardDetailComponent implements OnInit {
   ngOnInit(): void {
     this.layout = this.calculateLayout(window.innerWidth)
     this.initBonuses()
+  }
+
+  // Getters rather than fields set in ngOnInit: `DisplayComponent` reuses an open dialog for the next
+  // bird by replacing `data`, so anything worked out once would describe the previous card.
+  get hasFanArtCard(): boolean {
+    return hasFanArtCard(this.data.card)
+  }
+
+  get fanArtBeakDiffers(): boolean {
+    return fanArtBeakDiffers(this.data.card)
+  }
+
+  get fanArtBeakIcons(): string {
+    return beakDirectionIcons(this.data.card['Fan art beak direction'])
+  }
+
+  get regularBeakIcons(): string {
+    return beakDirectionIcons(this.data.card['Beak direction'])
   }
 
   // Three separate `select` calls rather than one projector returning an object: each is memoised on

@@ -20,6 +20,9 @@ const TOTAL_BIRDS = 707
 const TOTAL_HUMMINGBIRDS = 40
 const TOTAL_BONUS = 61
 const TOTAL_CARDS = TOTAL_BIRDS + TOTAL_HUMMINGBIRDS + TOTAL_BONUS
+// Birds with a card in the Fan Art Pack, by `Fan Art Pack?` in master.json and wingspan-card-list.xlsx
+// alike, and the number of illustrations Stonemaier's own description of the pack gives.
+const TOTAL_FAN_ART = 255
 
 type SearchAction = ReturnType<typeof appActions.search>
 
@@ -428,6 +431,97 @@ describe('appReducer', () => {
     })
   })
 
+  describe('Fan Art Pack filter', () => {
+    const fanArtBirds = (state: AppState) => allResults(state).filter(isBirdOrHummingbirdCard)
+
+    it('keeps everything while it is off, or absent from the query', () => {
+      expect(allResults(search({ fanArt: false })).length).toBe(TOTAL_CARDS)
+      expect(allResults(search()).length).toBe(TOTAL_CARDS)
+    })
+
+    it('keeps exactly the birds that have a Fan Art card', () => {
+      const birds = fanArtBirds(search({ fanArt: true }))
+
+      expect(birds.length).toBe(TOTAL_FAN_ART)
+      birds.forEach(card => expect(card['Fan Art Pack?']).toBe('X'))
+    })
+
+    it('drops the hummingbirds, which the pack has none of, and keeps the bonus cards', () => {
+      const state = search({ fanArt: true })
+
+      expect(state.displayedStats.hummingbirdCards).toBe(0)
+      expect(state.displayedStats.birdCards).toBe(TOTAL_FAN_ART)
+      expect(state.displayedStats.bonusCards).toBe(TOTAL_BONUS)
+    })
+
+    it('combines with the expansion filter', () => {
+      const birds = fanArtBirds(search({ fanArt: true, expansion: { ...noExpansions(), core: true } }))
+
+      expect(birds.length).toBe(123)
+      birds.forEach(card => expect(card.Set).toBe('core'))
+    })
+
+    it('finds nothing in the sets the pack does not cover', () => {
+      const state = search({ fanArt: true, expansion: { ...noExpansions(), americas: true }, promoPack: allPromoPacks() })
+
+      expect(fanArtBirds(state).length).toBe(0)
+    })
+
+    it('narrows a text search to its birds with a Fan Art card', () => {
+      const all = fanArtBirds(search({ main: 'heron' }))
+      const narrowed = fanArtBirds(search({ main: 'heron', fanArt: true }))
+
+      expect(narrowed.length).toBeGreaterThan(0)
+      expect(narrowed.length).toBeLessThan(all.length)
+      expect(narrowed.map(card => card.id)).toEqual(all.filter(card => card['Fan Art Pack?']).map(card => card.id))
+    })
+
+    it('combines with a bonus card filter', () => {
+      const narrowed = fanArtBirds(search({ bonus: [1000], fanArt: true }))
+
+      expect(narrowed.length).toBeGreaterThan(0)
+      narrowed.forEach(card => {
+        expect(card['Fan Art Pack?']).toBe('X')
+        expect(bonusSearchMap[1000].callbackfn(card)).toBeTruthy()
+      })
+    })
+
+    // The beak filter reads the regular card even with this on: a player can own the Fan Art card and
+    // still be holding the regular one. Abbott's Booby faces left on its regular card and right on its
+    // Fan Art card, so it is a left-facing bird here.
+    it('leaves the beak filter on the regular card', () => {
+      const ABBOTTS_BOOBY = 263
+      const right = fanArtBirds(search({ fanArt: true, beak: { left: false, right: true } }))
+      const left = fanArtBirds(search({ fanArt: true, beak: { left: true, right: false } }))
+
+      expect(right.length).toBe(139)
+      right.forEach(card => expect(['R', 'LR']).toContain(card['Beak direction']))
+      expect(right.map(card => card.id)).not.toContain(ABBOTTS_BOOBY)
+      expect(left.map(card => card.id)).toContain(ABBOTTS_BOOBY)
+    })
+
+    it('goes back to every card once it is switched off again', () => {
+      const on = search({ fanArt: true })
+
+      expect(allResults(search({ fanArt: false }, on)).length).toBe(TOTAL_CARDS)
+    })
+
+    it('counts the birds on display that have a Fan Art card', () => {
+      expect(search().displayedStats.fanArtCards).toBe(TOTAL_FAN_ART)
+      expect(search({ fanArt: true }).displayedStats.fanArtCards).toBe(TOTAL_FAN_ART)
+      expect(search({ expansion: { ...noExpansions(), core: true } }).displayedStats.fanArtCards).toBe(123)
+      expect(search({ stats: { birds: false } }).displayedStats.fanArtCards).toBe(0)
+    })
+
+    it('stays applied across a language change', () => {
+      const translated = appReducer(search({ fanArt: true }), appActions.setLanguage({
+        payload: { birds: {}, bonuses: {}, other: {}, parameters: {} }, language: 'de', expansion: allExpansions(),
+      } as any))
+
+      expect(translated.displayedStats.birdCards).toBe(TOTAL_FAN_ART)
+    })
+  })
+
   describe('bonus card filtering', () => {
     it('drops every bonus card from the results when a bonus filter is active', () => {
       const state = search({ bonus: [1000] })
@@ -596,6 +690,14 @@ describe('appReducer', () => {
       expect(state.parameters).toEqual(payload.parameters as any)
     })
 
+    it('records the language it switched to, and English again on resetLanguage', () => {
+      expect(initialState.language).toBe('en')
+      expect(setLanguage().language).toBe('de')
+      expect(appReducer(setLanguage(), appActions.resetLanguage({
+        expansion: allExpansions(),
+      } as any)).language).toBe('en')
+    })
+
     it('re-sorts bird cards by the translated name', () => {
       const sorted = setLanguage().birdCards.map(card => card['Common name'])
       const resorted = [...sorted].sort((a, b) => a.localeCompare(b, 'de'))
@@ -724,8 +826,15 @@ describe('appReducer', () => {
 
       const german = translate(english)
 
-      expect(matchedIds(german)).not.toContain(OSPREY)
-      expect(matchedIds(search({ main: 'Fischadler' }, german))).toContain(OSPREY)
+      // The translated index does not know the English name, so the text search finds nothing; Osprey
+      // is back only because the name matcher also knows English names in every language, and as an
+      // exact name it is shown without the "closest names" note (name-suggest.ts). Before that existed
+      // this asserted the result no longer contained Osprey at all.
+      expect(matchedIds(german)).toEqual([OSPREY])
+      expect(german.suggestionsFor).toBeNull()
+      const fischadler = search({ main: 'Fischadler' }, german)
+      expect(matchedIds(fischadler)).toContain(OSPREY)
+      expect(fischadler.suggestionsFor).toBeNull()
     })
   })
 
