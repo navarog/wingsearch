@@ -124,36 +124,82 @@ test('every font family the code names is defined by an @font-face of the site, 
 // ---- The site serves its own fonts: nothing is asked of another host ----
 
 // Sass `//` comments and CSS/JS `/* */` comments, so that a note about where a font came from is
-// not mistaken for a request. `://` is not a comment.
-const uncomment = t => t.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:'"])\/\/.*$/gm, '$1');
+// not mistaken for a request. `//` does not open a comment after `:` (https://), after a quote, or
+// after `url(`, where it opens an address on another host with the scheme left out.
+const uncomment = t => t.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\burl\(\s+/g, 'url(').replace(/(^|[^:'"(])\/\/.*$/gm, '$1');
 const external = u => /^(https?:)?\/\//i.test(u.trim());
+
+// Everything in one file's text that loads a stylesheet or a font from another host.
+function offSite(raw, html) {
+  const found = [];
+  // The hosts the site used to load its fonts from must not be named at all, comments included:
+  // a link can also be put in the page by a script.
+  for (const m of raw.matchAll(/fonts\.(?:googleapis|gstatic)\.com/g)) found.push(`names ${m[0]}`);
+  const t = html ? raw.replace(/<!--[\s\S]*?-->/g, '') : uncomment(raw);
+  // <link rel="stylesheet | preload | prefetch | preconnect | dns-prefetch | modulepreload" href="https://...">
+  for (const m of t.matchAll(/<link\b[^>]*>/gi)) {
+    const href = /\bhref\s*=\s*(['"]?)([^'"\s>]+)\1/i.exec(m[0])?.[2] || '';
+    const rel_ = /\brel\s*=\s*(['"]?)([^'">]+)\1/i.exec(m[0])?.[2] || '';
+    if (external(href) && /stylesheet|preload|prefetch|preconnect/i.test(rel_)) found.push(m[0]);
+  }
+  // @import url(https://...), @import "https://...", @import '//...', @import url(//...)
+  for (const m of t.matchAll(/@import\s+(?:url\(\s*)?(['"]?)([^'")\s;]+)\1/g)) {
+    if (external(m[2])) found.push(`@import ${m[2]}`);
+  }
+  // @font-face { src: url(https://...) }, in a stylesheet, a template or a component's inline styles
+  for (const block of t.match(/@font-face\s*\{[^}]*\}/g) || []) {
+    for (const m of block.matchAll(/url\(\s*(['"]?)([^'")]+)\1\s*\)/g)) {
+      if (external(m[2])) found.push(`@font-face url(${m[2]})`);
+    }
+  }
+  return found;
+}
 
 test('nothing in src loads a stylesheet or a font from another host', () => {
   const found = [];
   for (const f of files.filter(f => /\.(s?css|[cm]?jsx?|tsx?|html)$/.test(f))) {
-    const raw = fs.readFileSync(f, 'utf8');
-    // The hosts the site used to load its fonts from must not be named at all, comments included:
-    // a link can also be put in the page by a script.
-    for (const m of raw.matchAll(/fonts\.(?:googleapis|gstatic)\.com/g)) found.push(`${rel(f)}: names ${m[0]}`);
-    const t = /\.html$/.test(f) ? raw.replace(/<!--[\s\S]*?-->/g, '') : uncomment(raw);
-    // <link rel="stylesheet | preload | prefetch | preconnect | dns-prefetch | modulepreload" href="https://...">
-    for (const m of t.matchAll(/<link\b[^>]*>/gi)) {
-      const href = /\bhref\s*=\s*(['"]?)([^'"\s>]+)\1/i.exec(m[0])?.[2] || '';
-      const rel_ = /\brel\s*=\s*(['"]?)([^'">]+)\1/i.exec(m[0])?.[2] || '';
-      if (external(href) && /stylesheet|preload|prefetch|preconnect/i.test(rel_)) found.push(`${rel(f)}: ${m[0]}`);
-    }
-    // @import url(https://...), @import "https://...", @import '//...'
-    for (const m of t.matchAll(/@import\s+(?:url\(\s*)?(['"]?)([^'")\s;]+)\1/g)) {
-      if (external(m[2])) found.push(`${rel(f)}: @import ${m[2]}`);
-    }
-    // @font-face { src: url(https://...) }, in a stylesheet, a template or a component's inline styles
-    for (const block of t.match(/@font-face\s*\{[^}]*\}/g) || []) {
-      for (const m of block.matchAll(/url\(\s*(['"]?)([^'")]+)\1\s*\)/g)) {
-        if (external(m[2])) found.push(`${rel(f)}: @font-face url(${m[2]})`);
-      }
-    }
+    for (const what of offSite(fs.readFileSync(f, 'utf8'), /\.html$/.test(f))) found.push(`${rel(f)}: ${what}`);
   }
   assert.deepEqual(found, [], 'the site must serve its own fonts and stylesheets');
+});
+
+// The check above is only worth something if it sees the request however it is written.
+test('a stylesheet or a font on another host is noticed however it is written', () => {
+  const face = src => `@font-face { font-family: X; src: ${src} format('woff2'); }`;
+  const styles = [
+    `@import url('https://fonts.example.net/css2?family=Jost');`,
+    `@import "https://fonts.example.net/css2?family=Jost";`,
+    `@import url(https://fonts.example.net/css2?family=Jost);`,
+    // No quotes and no scheme: after `url(`, `//` is an address, not a comment.
+    `@import url(//fonts.example.net/css?family=jost);`,
+    `@import url( //fonts.example.net/css?family=jost );`,
+    `@import '//fonts.example.net/css?family=jost';`,
+    face(`url('https://fonts.example.net/s/jost.woff2')`),
+    face(`url(https://fonts.example.net/s/jost.woff2)`),
+    face(`url(//fonts.example.net/s/jost.woff2)`),
+    face(`url( "//fonts.example.net/s/jost.woff2" )`),
+    `@Component({ styles: ["${face('url(https://fonts.example.net/s/jost.woff2)')}"] })`,
+    `// a note\n@import url(//fonts.example.net/css); // and another`,
+  ];
+  for (const text of styles) assert.notDeepEqual(offSite(text, false), [], `not noticed in a stylesheet or script: ${text}`);
+  const pages = [
+    `<link href="https://fonts.example.net/icon?family=Material+Icons" rel="stylesheet">`,
+    `<link rel=stylesheet href=https://fonts.example.net/icon>`,
+    `<link rel="stylesheet" href="//fonts.example.net/icon">`,
+    `<link rel="preconnect" href="https://fonts.example.net" crossorigin>`,
+    `<link rel="preload" as="font" href="https://fonts.example.net/s/jost.woff2">`,
+    `<style>${face('url(https://fonts.example.net/s/jost.woff2)')}</style>`,
+  ];
+  for (const text of pages) assert.notDeepEqual(offSite(text, true), [], `not noticed in a page: ${text}`);
+  // And it does not cry wolf: the site's own files, notes, and links that load nothing.
+  const fine = [
+    `@use 'fonts';\n@import 'theme';`,
+    face(`url('assets/fonts/jost-latin-wght-normal.woff2')`),
+    `// Jost comes from https://github.com/indestructible-type/Jost\n/* see https://example.net/fonts.css */`,
+    `const page = 'https://example.net/about' // not a stylesheet`,
+  ];
+  for (const text of fine) assert.deepEqual(offSite(text, false), [], text);
+  assert.deepEqual(offSite(`<a href="https://example.net/Jost.html">Jost</a><link rel="icon" href="favicon.ico"><!-- <link rel="stylesheet" href="https://example.net/x.css"> -->`, true), []);
 });
 
 test('every font file is the file the credits table describes', () => {
@@ -271,6 +317,40 @@ const SUBSETS = {
     subsets: ['cyrillic-ext', 'cyrillic', 'greek-ext', 'greek', 'hebrew', 'math', 'symbols', 'vietnamese', 'latin-ext', 'latin'] },
   Pangolin: { styles: ['normal'], subsets: ['cyrillic-ext', 'cyrillic', 'vietnamese', 'latin-ext', 'latin'] },
 };
+
+// Each subset's unicode-range as Google's stylesheet gave it: how many ranges, how many code
+// points they hold, and the start of the SHA-256 of the ranges written as `first-last` in
+// lower-case hex, joined by commas. A range that loses a code point sends that character to a
+// system font, and one that gains a code point makes visitors download a file for nothing, and
+// neither shows in any other check: the files and their order stay the same.
+const RANGES = {
+  cyrillic: { ranges: 5, codePoints: 102, sha256: '2ced24687f1593bd' },
+  'latin-ext': { ranges: 17, codePoints: 1166, sha256: '96e4bb806db77c8b' },
+  latin: { ranges: 19, codePoints: 387, sha256: 'be76e48cf21b7ed9' },
+  'cyrillic-ext': { ranges: 6, codePoints: 350, sha256: 'c23acdfa4274caae' },
+  'greek-ext': { ranges: 1, codePoints: 256, sha256: '87b4f4cc4555e22d' },
+  greek: { ranges: 6, codePoints: 135, sha256: 'd08ff8e23cf6fd29' },
+  hebrew: { ranges: 6, codePoints: 172, sha256: '24b7372005271838' },
+  math: { ranges: 78, codePoints: 2614, sha256: 'a1c81e69c0aab456' },
+  symbols: { ranges: 128, codePoints: 3960, sha256: '0c318ed246f35e37' },
+  vietnamese: { ranges: 13, codePoints: 111, sha256: 'd29b7c05eec1739c' },
+};
+const fingerprint = ranges => ({
+  ranges: ranges.length,
+  codePoints: ranges.reduce((n, [a, b]) => n + b - a + 1, 0),
+  sha256: crypto.createHash('sha256').update(ranges.map(([a, b]) => `${a.toString(16)}-${b.toString(16)}`).join(',')).digest('hex').slice(0, 16),
+});
+
+test('every subset has the unicode-range Google\'s stylesheet gave it', () => {
+  const faces = fontFaces();
+  for (const [family, { subsets }] of Object.entries(SUBSETS)) {
+    for (const face of faces.filter(f => f.family === family)) {
+      const subset = subsets.find(s => path.basename(face.file).includes(`-${s}-`));
+      assert.deepEqual(face.ranges && fingerprint(face.ranges), RANGES[subset],
+        `${rel(face.file)}: the unicode-range of the ${subset} subset has changed; compare it with the other ${subset} faces in src/_fonts.scss`);
+    }
+  }
+});
 
 test('Jost, Open Sans and Pangolin keep every subset, each under its own unicode-range', () => {
   const faces = fontFaces();
