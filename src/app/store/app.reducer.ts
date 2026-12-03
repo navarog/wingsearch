@@ -347,9 +347,11 @@ const searchSentence = (
     if (!rest.length)
         return found(search(''), '', [])
 
+    // A word with a rewrite of its own skips the stem: `stored` is the cards' `cache`, and its stem `stor`
+    // would find the storks.
     const forms = rest.map(({ word, kept }) => {
         const stemmed = stem(word) || word
-        return kept ? [word] : [word, stemmed, SYNONYMS[word] || SYNONYMS[stemmed] || stemmed]
+        return kept ? [word] : SYNONYMS[word] ? [word, SYNONYMS[word]] : [word, stemmed, SYNONYMS[stemmed] || stemmed]
     })
     const tried = new Set<string>()
     for (const form of [0, 1, 2]) {

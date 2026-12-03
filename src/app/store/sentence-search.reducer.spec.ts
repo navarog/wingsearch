@@ -190,6 +190,22 @@ describe('a search read as a sentence', () => {
             expect(readingOf(search('cheap birds that reroll'))).toEqual({ chips: ['cheap'], text: 'reset', unused: '' })
         })
 
+        it('keep the stem that finds a card rather than a rewrite of it', () => {
+            // One card says `reroll`; the rewrite to the cards' usual `reset` is for when none does.
+            const state = search('rerolls')
+
+            expect(readingOf(state)).toEqual({ chips: [], text: 'reroll', unused: '' })
+            expect(cardsOf(state).length).toBe(1)
+        })
+
+        it('skip a stem that is not a word when the word has a rewrite of its own', () => {
+            // `stor` would find the storks.
+            const state = search('birds that stored food')
+
+            expect(readingOf(state)).toEqual({ chips: [], text: 'cache food', unused: '' })
+            expect(namesOf(state).some(name => /stork/i.test(name))).toBeFalse()
+        })
+
         it('may be a misspelled name, shown as a guess through the sentence\'s filters', () => {
             const state = search('wetland ospray')
 
@@ -234,6 +250,38 @@ describe('a search read as a sentence', () => {
 
             expect(namesOf(state)).toEqual(['White Stork'])
             expect(readingOf(state)).toEqual({ chips: [], text: 'white stork', unused: 'eggs' })
+        })
+    })
+
+    describe('a card\'s name in a sentence', () => {
+        it('is not read as a filter, whatever words it is made of', () => {
+            const state = search('is the forest owlet any good')
+
+            expect(namesOf(state)).toEqual(['Forest Owlet'])
+            expect(readingOf(state)).toEqual({ chips: [], text: 'forest owlet', unused: '' })
+        })
+
+        it('still leaves the rest of the sentence to be read', () => {
+            const state = search('brown pelican in the wetland')
+
+            expect(namesOf(state)).toEqual(['Brown Pelican'])
+            expect(readingOf(state)).toEqual({ chips: ['wetland'], text: 'brown pelican', unused: '' })
+        })
+
+        it('is not two words of grammar that some name happens to have', () => {
+            // `of the` is in Andean Cock-of-the-Rock. Kept as a name it became a text search for `of the`,
+            // and hid the phrase `end of the round`.
+            const woods = search('birds of the woods')
+            const round = search('end of the round powers')
+
+            expect(readingOf(woods)).toEqual({ chips: ['woods'], text: '', unused: '' })
+            expect(birdsOf(woods).length).toBe(initialState.birdCards.filter(card => isBirdCard(card) && !!card.Forest).length)
+            expect(labelsOf(round)).toEqual(['teal power'])
+        })
+
+        it('is a bonus card only by its whole name', () => {
+            expect(namesOf(search('large bird specialist'))).toEqual(['Large Bird Specialist'])
+            expect(labelsOf(search('a large bird with a platform nest'))).toEqual(['> 65 cm', 'platform nest'])
         })
     })
 

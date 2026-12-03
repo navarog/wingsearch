@@ -704,13 +704,17 @@ export const stem = (word: string): string => {
 
 /**
  * A player's word for something the cards call by another name, tried last: only when neither the words
- * as typed nor their stems find a card, so a rewrite never replaces a search that already works.
+ * as typed nor their stems find a card, so a rewrite never replaces a search that already works (one
+ * card does say `reroll`). Plurals and `-s` forms need no entry of their own, their stem has one. The
+ * `-ing` and `-ed` forms of a verb that ends in `e` do: their stem (`stor`, `migrat`) is not a word, and
+ * as the start of one it finds the storks.
  */
 export const SYNONYMS: { [word: string]: string } = {
-    store: 'cache', stores: 'cache', storing: 'cache', stored: 'cache', stash: 'cache', hoard: 'cache',
-    feeder: 'birdfeeder', reroll: 'reset', rerolls: 'reset', rerolling: 'reset',
-    extra: 'additional', migrate: 'move', migrates: 'move', migrating: 'move',
-    opponent: 'player', opponents: 'player',
+    store: 'cache', storing: 'cache', stored: 'cache', stash: 'cache', hoard: 'cache',
+    feeder: 'birdfeeder', reroll: 'reset',
+    extra: 'additional', migrate: 'move', migrating: 'move', migrated: 'move',
+    opponent: 'player',
     underneath: 'behind', beneath: 'behind',
-    swap: 'trade', swaps: 'trade', exchange: 'trade', duplicate: 'copy', duplicates: 'copy',
+    swap: 'trade', exchange: 'trade', exchanging: 'trade', exchanged: 'trade',
+    duplicate: 'copy', duplicating: 'copy', duplicated: 'copy',
 }

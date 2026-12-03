@@ -343,6 +343,15 @@ describe('reading a search as a sentence', () => {
             expect(index.words.has('specialist')).toBeFalse()
         })
 
+        it('does not take two words of grammar for a name', () => {
+            const index = nameIndex(['Andean Cock-of-the-Rock', 'Ptilope de La Pérouse'])
+
+            expect(index.runs.has('of the')).toBeFalse()
+            expect(index.runs.has('de la')).toBeFalse()
+            expect(index.runs.has('of the rock')).toBeTrue()
+            expect(index.runs.has('de la perouse')).toBeTrue()
+        })
+
         it('indexes every run of two or more words of a name, and each word', () => {
             const index = nameIndex(['Great Blue Heron', 'Anna\'s Hummingbird'])
 
@@ -441,6 +450,9 @@ describe('reading a search as a sentence', () => {
             expect(SYNONYMS.store).toBe('cache')
             expect(SYNONYMS.migrate).toBe('move')
             expect(SYNONYMS.reroll).toBe('reset')
+            // Only where the stem would not be a word: `storing` -> `stor`.
+            expect(SYNONYMS.storing).toBe('cache')
+            expect(SYNONYMS.stores).toBeUndefined()
         })
     })
 
