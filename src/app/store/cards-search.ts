@@ -103,7 +103,7 @@ export const bonusCardsSearch = (cards: BonusCard[]) => lazyIndex(() => {
 
 // The rulings corpus is 74KB of prose across 470 documents (see rulings.ts), so this index is small next
 // to the bird one even though every ruling is a paragraph rather than a name. `name` is only present on
-// the 59 general rulings and is what a player searching for "nectar" or "brood parasite" is most likely
+// the 58 general rulings and is what a player searching for "nectar" or "brood parasite" is most likely
 // to be aiming at, so it is indexed the way a card name is: whole-word, no fuzziness.
 export const rulingCardsSearch = (rulings: RulingCard[]) => lazyIndex(() => {
     const search = FlexSearch.create({

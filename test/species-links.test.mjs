@@ -11,6 +11,8 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
+import { spawnSync, execFile } from 'node:child_process'
+import { createServer } from 'node:net'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const read = (...p) => readFileSync(join(root, ...p), 'utf8')
@@ -139,4 +141,60 @@ test('every code is a species in the taxonomy the mapping was built from', { ski
     assert.ok(species.has(m.code), `${m.card}: ${m.code} is not a species`)
     assert.deepEqual([m.ebirdName, m.ebirdSci], [species.get(m.code).name, species.get(m.code).sci], m.card)
   }
+})
+
+// The script sends a request only with --fetch-wikidata, and then only in the name of whoever runs it:
+// it must carry no User-Agent of its own, and must stop before any request when none is given.
+const script = 'scripts/species/species-links.py'
+const python = process.env.PYTHON || 'python3'
+const hasPython = spawnSync(python, ['--version']).status === 0
+
+test('the script carries no User-Agent of its own', () => {
+  const source = read(script)
+  assert.doesNotMatch(source, /github\.com\/navarog/)
+  assert.doesNotMatch(source, /wingsearch-species-links/)
+  assert.doesNotMatch(source, /\bUSER_AGENT\s*=/, 'a fixed User-Agent constant')
+  assert.doesNotMatch(source, /['"]User-Agent['"]\s*:\s*['"]/, 'a User-Agent header written as a literal')
+  // Anything shaped like a User-Agent (product/version, then a comment) is the help text's placeholder.
+  for (const [ua] of source.matchAll(/[\w.-]+\/\d[\w.]* \([^)]*\)/g))
+    assert.match(ua, /example\.org/, `a User-Agent-like string: ${ua}`)
+})
+
+// Runs the script with every proxy variable pointing at a local listener that answers nothing, so any
+// request it makes ends at that listener -- never at Wikidata, here or on a CI runner -- and is counted.
+async function runOffline(args) {
+  const connections = []
+  const server = createServer(socket => { connections.push(socket.remoteAddress); socket.destroy() })
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve))
+  const proxy = `http://127.0.0.1:${server.address().port}`
+  const env = { ...process.env }
+  for (const k of ['no_proxy', 'NO_PROXY']) delete env[k]
+  for (const k of ['http_proxy', 'https_proxy', 'all_proxy']) env[k] = env[k.toUpperCase()] = proxy
+  try {
+    const result = await new Promise(resolve => execFile(python, [script, ...args], { cwd: root, env, timeout: 60000 },
+      (error, stdout, stderr) => resolve({ code: error ? error.code : 0, stdout, stderr })))
+    return { ...result, connections }
+  } finally {
+    server.close()
+  }
+}
+
+test('--fetch-wikidata without --user-agent stops before any request', { skip: !hasPython && `needs ${python}` }, async () => {
+  // Any existing file will do as the taxonomy: the stop comes before the script reads it.
+  for (const extra of [[], ['--user-agent', '  ']]) {
+    const run = await runOffline(['--taxonomy', 'package.json', '--fetch-wikidata', ...extra])
+    assert.notEqual(run.code, 0, run.stdout)
+    assert.match(run.stderr, /--fetch-wikidata needs --user-agent/)
+    assert.match(run.stderr, /Wikimedia Foundation User-Agent Policy/)
+    assert.match(run.stderr, /robots\.txt/)
+    assert.deepEqual(run.connections, [], 'the script made a request')
+  }
+})
+
+test('--user-agent lets the script past that check', { skip: !hasPython && `needs ${python}` }, async () => {
+  // It then stops at the taxonomy, which is not one -- still before any request.
+  const run = await runOffline(['--taxonomy', 'package.json', '--fetch-wikidata', '--user-agent', 'test/1.0 (contact: me@example.org)'])
+  assert.notEqual(run.code, 0)
+  assert.match(run.stderr, /not an eBird taxonomy CSV/)
+  assert.deepEqual(run.connections, [])
 })

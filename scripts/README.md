@@ -113,9 +113,16 @@ record `ebird-match.json`, which says for every card which species it got and ho
 
 ```bash
 scripts/species/species-links.py --taxonomy eBird_taxonomy_v2025-4.csv --taxonomy-url <where it came from>
-scripts/species/species-links.py --taxonomy ... --fetch-wikidata    # refresh wikidata.json (one query)
+scripts/species/species-links.py --taxonomy ... --fetch-wikidata --user-agent "<who you are, how to reach you>"
 scripts/species/species-links.py --taxonomy ... --old-taxonomy eBird_Taxonomy_v2021.csv
 ```
+
+Without `--fetch-wikidata` the script reads the committed `wikidata.json` and makes no
+request, which is all a regeneration needs. Refreshing that file is rare and sends one
+query to Wikidata's query service in your name: the script has no User-Agent of its own
+and stops unless you pass `--user-agent`, because the Wikimedia Foundation User-Agent
+Policy asks scripts to identify their operator and Wikidata's robots.txt disallows the
+query service (`/sparql`) for every robot. Run it once, by hand.
 
 The taxonomy CSV is Cornell's free download and is not committed; the file name, URL and
 SHA-256 it was built from are in `ebird-match.json`. Hand decisions, each with its reason,
