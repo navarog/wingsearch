@@ -13,10 +13,12 @@ Angular 22 + NgRx 22 + Angular Material, TypeScript 6.0, SCSS. Node 22 / npm 10 
 ```bash
 npm start              # dev server on :4200
 npm run test:ci        # specs in headless Chrome, non-interactive (what CI runs)
+npm run test:data      # node --test checks that need the filesystem (CI runs these too)
 npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run preview        # build + serve an exact production replica (see below)
-npm run build-pages    # production build into dist/wingsearch (what CI deploys)
+npm run build-pages    # production build into dist/wingsearch, plus the card pages (what CI deploys)
+npm run test:pages     # node --test over that build: card pages, sitemap.xml, robots.txt (build first)
 npm run test:e2e       # browser smoke tests against that build (build it first)
 npm run visual:diff -- <base-site> <head-site> [out]   # screenshot comparison of two builds
 ```
@@ -32,6 +34,8 @@ Docker alternative (avoids installing Node 22 locally): `docker compose up` serv
 `src/app/store/app.reducer.spec.ts` holds 80 characterization specs covering text search, every attribute filter, the bonus-card filter branch, pagination, the `setLanguage`/`resetLanguage` round trip, what a language change does to an active bonus filter, and the rulings view (~91% statement coverage of the store). `src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels. `src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`; it exists because the one effect is a class field initialized from a constructor parameter property, which a compiler-flag default silently broke during the Angular 22 upgrade (see below). 159 specs in total.
 
 These specs deliberately **pin current behaviour, including where it is wrong**. Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change. Don't "fix" a failing spec by loosening the assertion — work out which side is wrong first.
+
+`test/*.test.mjs` holds checks that are not Karma specs and run under `node --test` (`npm run test:data`), as their own CI step. `test/extra-assets.test.mjs` is one because it has to list directories, which a spec in the browser cannot: it asserts that `extra-assets.json` lists exactly the `.webp` files in each `cards/birds-<pack>` directory, in both directions, and that `scripts/images/index-extra-assets.sh` regenerates it unchanged.
 
 Angular schematics are configured with `skipTests: true`, so generated components come without specs.
 
@@ -78,11 +82,30 @@ Since none of this is covered by a spec — the suite does not render the shell 
 
 ## Deployment
 
-`.github/workflows/ci.yml` owns the build. Every PR and every push to master installs from the lockfile, lints, runs the specs, builds, and runs the browser smoke tests against that build; pull requests also get the visual comparison against their base. On master the `deploy` job is gated on the protected `github-pages` environment, so **a push builds and then waits for manual approval** — nothing reaches users without a click. Every run also uploads the built site as a downloadable artifact for local inspection.
+`.github/workflows/ci.yml` owns the build. Every PR and every push to master installs from the lockfile, lints, runs the specs, builds, runs `test:pages` on the build, and runs the browser smoke tests against it; pull requests also get the visual comparison against their base. On master the `deploy` job is gated on the protected `github-pages` environment, so **a push builds and then waits for manual approval** — nothing reaches users without a click. Every run also uploads the built site as a downloadable artifact for local inspection.
 
 Lint is blocking as of 2026-08-30, when the 172-violation backlog was cleared. 159 of those were `ng lint --fix`; the 13 judgement calls are described in the commit that cleared them.
 
 Running Claude itself from CI — `@claude` on the issues, a scheduled rulings refresh — is scoped out in [.github/AUTOMATION.md](.github/AUTOMATION.md) and **not installed**: there is no `claude.yml`, and the blocker is which AWS account owns the Bedrock role, not the workflow. Read that file before adding one; a public repo means anyone can start the run, and the docs' own hazards apply here.
+
+### A real page for every card
+
+The app is a single-page app, and Pages used to answer every `/card/<id>` link from `404.html` — with **status 404**, so no search engine indexed a card and a shared link previewed as the home page. After `ng build`, `build-pages` (and `build-preview`) run [tools/card-pages/card-pages.mjs](tools/card-pages/card-pages.mjs), which writes:
+
+- **`card/<id>.html` for every card** — 707 birds, 40 hummingbirds, 61 bonus cards; the arrays `selectCard` resolves `/card/:id` against. Each is the built `index.html` with its own `<title>`, description, canonical URL and `og:`/`twitter:` tags, and a plain-HTML summary of the card inside `<app-root>`. Pages serves `card/<id>.html` for the extensionless `/card/<id>` with status 200 (checked: the live `/wingsearch/index` answers 200 from `index.html`), so existing links keep their URL and no redirect is involved. Do **not** switch to `card/<id>/index.html`: Pages answers a directory URL without its trailing slash with a redirect to the slashed one, so every existing link would bounce.
+- **`sitemap.xml`** — the home page and every card page, absolute URLs under `https://navarog.github.io/wingsearch/`.
+- **`robots.txt`** — allows everything and names the sitemap. Crawlers only read `robots.txt` at the root of a host, and `navarog.github.io/robots.txt` is not this repo's to write, so this file decides nothing; the sitemap reaches search engines by being submitted to them.
+
+Things that hold this together:
+
+- **Angular empties `<app-root>` when it boots**, so the summary is what a crawler, a link preview or a reader without JavaScript sees, and what a person sees for the moment before the bundle runs (~300 ms locally); after boot the page is exactly the home page with the card's dialog open, as before. The summary is styled by `.card-summary` in `styles.scss`.
+- **It is a copy of the shell, not a prerender.** Nothing runs the app on a server, so nothing in the app has to be server-safe. The generator refuses (throws) if `index.html` loses the `<title>`, the description tags or an empty `<app-root>` it rewrites.
+- **The data comes from the build's own `assets/data`**, i.e. what the build ships. Card ids are positional (see "Card IDs are positional"), so the URLs inherit their stability: a regenerated `master.json` that shifts ids also moves every sitemap URL and every indexed page. `i18n.spec.ts` fails on such a shift until the translation sheets are re-synced, which is the moment to notice it.
+- **The service worker is unaffected.** The card pages are not in `ngsw.json` (`test:pages` checks), and once the worker is installed it answers a `/card/<id>` navigation from its cached `index.html`, exactly as it did when the URL came through `404.html`. The per-card head tags matter only to clients without the worker, which is every crawler.
+- **English only.** Language is a cookie, not a URL, so there is one page per card. Every page also inlines the build's ~56 kB of critical CSS, which is most of the 46.8 MiB the 808 pages add to `dist/wingsearch` (6.4 MiB gzipped).
+- **The tab title.** A card page is served with that card's title, and the app itself never set one, so `DisplayComponent` puts `HOME_TITLE` back once the person closes the dialog or moves to another card — the title the tab always had before. `HOME_TITLE` must equal `src/index.html`'s `<title>`; `test:pages` checks it, and `display.component.spec.ts` pins when it is restored.
+
+[tools/card-pages/build-output.test.mjs](tools/card-pages/build-output.test.mjs) checks the build: a page for every card id and no other, each naming its card, unique titles and descriptions, the sitemap listing exactly those URLs, no relative link to a missing file, the same bundles as `index.html`, `404.html` still the shell. It fails rather than skips when there is no build. `PAGES_DIR=.preview/wingsearch npm run test:pages` checks a preview build instead. Note `npm run preview` serves with http-server, which answers an unknown path under `/wingsearch/` with an empty 404 instead of `wingsearch/404.html`; Pages serves the project's `404.html`.
 
 The site used to be published by committing a production build into `docs/` (`npm run build-prod` + a "Publish changes" commit) and pointing Pages at that directory. Both the directory and the script are gone as of the first Actions deploy (run 33307156204, 2026-08-30) — never re-add a committed build artifact. Old commits still contain `docs/`, so `git log`/`git blame` over that path will turn up ~2300 files of generated output; ignore them.
 
@@ -207,7 +230,7 @@ changed nothing on screen.
 
 ### Routing and card detail
 
-`app-routing.module.ts` defines a single route `card/:id` that renders `AppComponent` itself — the detail view is a Material dialog, not a routed component. `selectCard` in [src/app/store/router.ts](src/app/store/router.ts) resolves the route param against the card arrays; `DisplayComponent` subscribes and opens/updates/closes dialogs with fixed dialog ids (`'0'` bird, `'1'` bonus, `'2'` hummingbird), navigating back to `/` on close. `ApplinkDirective` intercepts clicks on `applink="/card/<id>"` attributes injected into ruling text by the data pipeline, turning them into router navigations.
+`app-routing.module.ts` defines a single route `card/:id` (served as a real file per card, see "A real page for every card") that renders `AppComponent` itself — the detail view is a Material dialog, not a routed component. `selectCard` in [src/app/store/router.ts](src/app/store/router.ts) resolves the route param against the card arrays; `DisplayComponent` subscribes and opens/updates/closes dialogs with fixed dialog ids (`'0'` bird, `'1'` bonus, `'2'` hummingbird), navigating back to `/` on close. `ApplinkDirective` intercepts clicks on `applink="/card/<id>"` attributes injected into ruling text by the data pipeline, turning them into router navigations.
 
 The dialog contributes no surface of its own — the card art is the dialog — so `.card-detail-panel` is `pointer-events: none` and the card, the carousel and the close button turn it back on individually. That is what lets a click anywhere else in the panel reach the backdrop and navigate back, and it is the constraint on anything added to these dialogs: a full-width wrapper that takes pointer events would silently stop the click-outside-to-close. Below 600px the pane is widened to the viewport (`styles.scss`, `!important` because `MatDialog` writes the config's width inline) while the card keeps its own `80vw`, which is what puts the close button in a corner of the viewport rather than on the card's own corner.
 
@@ -272,11 +295,11 @@ The remaining `media/` residue is 13 files (~776 kB) that only stylesheets refer
 
 ### Asset packs (hidden feature)
 
-Default art is `silhouette` (`assets/cards/birds/<id>.webp`). Alternative packs live in `assets/cards/birds-robbie/` and `assets/cards/birds-diffusion/`; `src/assets/data/extra-assets.json` indexes which ids each pack actually covers, and `getBirdSilhouette()` falls back to the silhouette when a pack lacks the id. The pack selector is only rendered when the search box contains exactly `images` (see `search.component.html`).
+Default art is `silhouette` (`assets/cards/birds/<id>.webp`). Alternative packs live in `assets/cards/birds-robbie/` and `assets/cards/birds-diffusion/`; `src/assets/data/extra-assets.json` indexes which ids each pack actually covers, and `getBirdSilhouette()` falls back to the silhouette when a pack lacks the id. Regenerate the index with `scripts/images/index-extra-assets.sh` after adding art; it rebuilds every pack listed in its `PACKS` from the `.webp` files. Until it was fixed it dropped the first file of the listing, which kept the hand-drawn American Redstart (id 10) out of the index, and it knew only `robbie`, so a run would have deleted `diffusion`. The pack selector is only rendered when the search box contains exactly `images` (see `search.component.html`).
 
 ## Data pipeline
 
-`scripts/` is maintainer tooling in three groups — `transform/` (spreadsheets → JSON), `rulings/` (the official-rulings pipeline), `images/` (card art) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md). **None of it runs during a build or in CI**; the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app.
+`scripts/` is maintainer tooling in three groups — `transform/` (spreadsheets → JSON), `rulings/` (the official-rulings pipeline), `images/` (card art) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md). **None of it runs during a build or in CI** (one exception: `extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index; it writes nothing in the tree); the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app.
 
 Source spreadsheets in [scripts/transform/](scripts/transform/), transformed by Jupyter notebooks that **write straight into `src/assets/data/`** (there is no `scripts/generated/` step, whatever old docs say):
 

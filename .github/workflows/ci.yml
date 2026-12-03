@@ -34,6 +34,11 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      # Checks that need the filesystem, which a Karma spec in the browser cannot
+      # list: for now, that the art-pack index matches the images on disk.
+      - name: Data checks
+        run: npm run test:data
+
       - name: Locate Chrome for Karma
         run: |
           CHROME="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium-browser || command -v chromium)"
@@ -49,6 +54,10 @@ jobs:
 
       - name: Build
         run: npm run build-pages
+
+      # Runs on the build output: a page per card, the sitemap, robots.txt, and no broken links.
+      - name: Test card pages
+        run: npm run test:pages
 
       # Downloadable on any run, so a PR (or a master build awaiting approval)
       # can be inspected locally before it ever reaches users:
