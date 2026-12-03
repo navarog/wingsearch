@@ -5117,6 +5117,21 @@
     },
     "Show less": {
       "Translated": null
+    },
+    "May we count your visit?": {
+      "Translated": "Podemos contar sua visita?"
+    },
+    "If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.": {
+      "Translated": "Se voc\u00ea aceitar, o Google Analytics conta as visitas e quais recursos s\u00e3o usados. Suas configura\u00e7\u00f5es de idioma e expans\u00f5es ficam salvas em cookies neste dispositivo de qualquer forma."
+    },
+    "Accept": {
+      "Translated": "Aceitar"
+    },
+    "Decline": {
+      "Translated": "Recusar"
+    },
+    "Cookie settings": {
+      "Translated": "Configura\u00e7\u00f5es de cookies"
     }
   },
   "parameters": {

@@ -4458,6 +4458,21 @@
     },
     "Show less": {
       "Translated": null
+    },
+    "May we count your visit?": {
+      "Translated": "M\u00e5 vi t\u00e6lle dit bes\u00f8g?"
+    },
+    "If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.": {
+      "Translated": "Hvis du accepterer, t\u00e6ller Google Analytics bes\u00f8g og hvilke funktioner der bliver brugt. Dine indstillinger for sprog og udvidelser gemmes i cookies p\u00e5 denne enhed uanset hvad."
+    },
+    "Accept": {
+      "Translated": "Accepter"
+    },
+    "Decline": {
+      "Translated": "Afvis"
+    },
+    "Cookie settings": {
+      "Translated": "Cookie-indstillinger"
     }
   },
   "parameters": {

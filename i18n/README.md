@@ -102,8 +102,13 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Official ruling| Heading of a ruling in the rulings section that has no heading of its own |
 | Applies to| Introduces the list of cards a ruling applies to |
 | Show less| Collapses that list of cards once it has been expanded |
+| May we count your visit?| Heading of the cookie banner a first-time visitor sees |
+| If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.| The banner's explanation. Keep both halves: what accepting turns on, and that the settings are saved whatever the visitor chooses |
+| Accept| The banner's button that turns analytics on |
+| Decline| The banner's button that leaves analytics off. Use a word as short and as neutral as the one for `Accept`: neither choice should look like the expected one |
+| Cookie settings| Link in the page footer that brings the banner back so the choice can be changed |
 
-The last three are the only strings on this list that are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
+`Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The last five are the cookie banner's. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
 
 Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken.
 
