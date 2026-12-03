@@ -114,12 +114,36 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Accept| The banner's button that turns analytics on |
 | Decline| The banner's button that leaves analytics off. Use a word as short and as neutral as the one for `Accept`: neither choice should look like the expected one |
 | Cookie settings| Link in the page footer that brings the banner back so the choice can be changed |
+| No card matches| First half of the note above the cards when a search finds nothing and the closest card names are shown instead. The search text follows it in quotes |
+| Showing the closest names instead.| Second half of that note |
+| Filter understood| Read to screen reader users before the label of a chip under the search box, as in `Filter understood: Wetland. Remove.` |
+| Remove| Read after the label of such a chip: what pressing it does |
+| Searched for| Introduces the words of a search that were looked up in the card text. The words follow it in quotes |
+| Searched for any of| The same, when the cards shown have at least one of the words rather than all of them |
+| Not used| Introduces the words of a search that no card has, which were therefore left out |
+| Forest, Grassland, Wetland| Chip for a habitat |
+| eats| Goes before a food on a chip: `eats fish` |
+| no| Goes before a food the bird must not need: `no fish` |
+| not| Goes before anything else that is excluded: `not Forest`, `not Oceania expansion`, `not predator` |
+| only| Goes before a habitat when the bird lives nowhere else: `only Forest` |
+| fish, seed, invertebrate, fruit, rodent, nectar, wild food| The foods, as they follow `eats` or `no` |
+| platform nest, cavity nest, bowl nest, ground nest, star nest, no nest| Chip for a nest type. `star nest` is the wild nest, drawn as a star |
+| brown power, pink power, white power, teal power, yellow power, no power| Chip for the colour of a bird's power, or for a bird without one |
+| Base game, European expansion, Oceania expansion, Asia, Americas expansion| Chip for an expansion |
+| predator, flocking, hummingbirds| Chips for predators, flocking birds and the hummingbird cards |
+| beak facing left, beak facing right| Chip for the direction a bird's beak points |
+| points, eggs, food cost| Goes before a number on a chip: `points ≥ 5`, `eggs = 6`, `food cost ≤ 1` |
 
 `Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
 
 The seven Fan Art rows are not printed on a card either: they label the site's own Fan Art Pack filter and detail section. Please translate them like any other label. Only the Fan Art cards' flavour text stays in English, because the card data has it in English only.
 
 The five cookie banner rows label the banner a first-time visitor sees and the footer link that brings it back.
+
+The rows from `Filter understood` down belong to the chips under the search box. When a search finds nothing as plain text, the site reads it as a sentence: `cheap wetland birds that tuck cards` becomes the chips `food cost ≤ 1` and `Wetland` and a text search for `tuck`. Two things to know when you fill them in:
+
+* Each chip label is a few words on a small button, so keep it short.
+* **What you write for a chip is also what the search box understands in your language.** If the `Wetland` row says `Feuchtgebiet`, a player who types `Feuchtgebiet` gets the wetland filter. So use the word a player would type, in lower case unless your language capitalises it. The English words keep working in every language. The five power titles at the top of this sheet are read the same way: `WHEN ACTIVATED` in your language is understood as the brown power.
 
 Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken.
 

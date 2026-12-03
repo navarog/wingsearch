@@ -1,0 +1,83 @@
+:host {
+    display: block;
+}
+
+// Under the search panel and the same width, as its lower edge. White below 850px and off-white
+// above, as the panel is.
+.understood {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    box-sizing: border-box;
+    padding: 8px 24px;
+    border-radius: 0 0 4px 4px;
+    background-color: #ffffff;
+    box-shadow: 0 3px 1px -2px rgba(0, 0, 0, .2), 0 2px 2px 0 rgba(0, 0, 0, .14), 0 1px 5px 0 rgba(0, 0, 0, .12);
+    font-family: Pangolin, sans-serif;
+    font-size: 15px;
+    color: #555555;
+}
+
+@media screen and (min-width: 850px) {
+    .understood {
+        background-color: #f5f6f1;
+    }
+}
+
+// The bonus card chips' colours, on a button of our own: a chip here does one thing, and Material's
+// chip row is a grid of two buttons.
+.understood-chip {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 36px;
+    padding: 0 8px 0 14px;
+    border: 0;
+    border-radius: 22px;
+    background-color: #e8e8e8;
+    color: #555555;
+    font: inherit;
+    cursor: pointer;
+
+    &:hover {
+        background-color: #dcdcdc;
+    }
+
+    &:focus-visible {
+        outline: 2px solid #555555;
+        outline-offset: 2px;
+    }
+
+    mat-icon {
+        width: 18px;
+        height: 18px;
+        font-size: 18px;
+    }
+}
+
+// A finger needs 44px; a mouse pointer does not.
+@media (max-width: 599px), (pointer: coarse) {
+    .understood-chip {
+        min-height: 44px;
+        padding: 0 10px 0 16px;
+    }
+}
+
+.understood-note {
+    padding: 4px 0;
+}
+
+// Read out, not shown.
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}

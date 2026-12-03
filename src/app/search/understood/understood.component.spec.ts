@@ -1,0 +1,138 @@
+import { ComponentFixture, TestBed } from '@angular/core/testing'
+import { MatIconModule } from '@angular/material/icon'
+import { MockStore, provideMockStore } from '@ngrx/store/testing'
+import { TranslatePipe } from '../../translate.pipe'
+import { Understood } from '../../store/app.interfaces'
+import { UnderstoodComponent } from './understood.component'
+
+// The row of chips under the search box, rendered for real: what a chip is called, how it is removed.
+describe('UnderstoodComponent', () => {
+  let fixture: ComponentFixture<UnderstoodComponent>
+  let store: MockStore
+  let removed: { words: string, index: number }[]
+
+  const READ: Understood = {
+    chips: [
+      { words: 'cheap', label: [{ key: 'food cost' }, { text: '≤ 1' }] },
+      { words: 'wetland', label: [{ key: 'Wetland' }] },
+    ],
+    text: 'tuck',
+    either: false,
+    unused: '',
+  }
+
+  const show = (read: Understood) => {
+    fixture.componentRef.setInput('read', read)
+    fixture.detectChanges()
+  }
+  const element = (): HTMLElement => fixture.nativeElement
+  const chips = (): HTMLButtonElement[] => Array.from(element().querySelectorAll('button.understood-chip'))
+  const notes = (): string[] => Array.from(element().querySelectorAll('.understood-note')).map(textOf)
+  // What a screen reader reads: every text node, the visually hidden ones included, but not the icon.
+  const textOf = (node: Element): string => {
+    const copy = node.cloneNode(true) as Element
+    copy.querySelectorAll('[aria-hidden="true"]').forEach(hidden => hidden.remove())
+    return copy.textContent.replace(/\s+/g, ' ').replace(/ ([.,:])/g, '$1').trim()
+  }
+  const status = (): string => textOf(element().querySelector('[role="status"]'))
+
+  beforeEach(() => {
+    TestBed.configureTestingModule({
+      imports: [MatIconModule],
+      declarations: [UnderstoodComponent, TranslatePipe],
+      providers: [provideMockStore({ initialState: { app: { translatedContent: {} } } })],
+    })
+    store = TestBed.inject(MockStore)
+    fixture = TestBed.createComponent(UnderstoodComponent)
+    removed = []
+    fixture.componentInstance.removed.subscribe(event => removed.push(event))
+  })
+
+  it('shows nothing when the search was not read as a sentence', () => {
+    show(null)
+
+    expect(element().querySelector('.understood')).toBeNull()
+    expect(status()).toBe('')
+  })
+
+  it('shows a chip for each phrase, and the words that went to the text search', () => {
+    show(READ)
+
+    expect(chips().map(chip => chip.querySelector('.understood-label').textContent.replace(/\s+/g, ' ').trim()))
+      .toEqual(['food cost ≤ 1', 'Wetland'])
+    expect(notes()).toEqual(['Searched for “tuck”'])
+  })
+
+  it('makes each chip a real button that says what it is and what it does', () => {
+    show(READ)
+
+    expect(chips().every(chip => chip.tagName === 'BUTTON' && chip.type === 'button')).toBeTrue()
+    expect(chips().map(textOf)).toEqual(['Filter understood: food cost ≤ 1. Remove.', 'Filter understood: Wetland. Remove.'])
+    // The cross is decoration: the words above already say Remove.
+    expect(chips().every(chip => chip.querySelector('mat-icon').getAttribute('aria-hidden') === 'true')).toBeTrue()
+  })
+
+  it('announces the filters in a status region that is there before they are', () => {
+    show(null)
+    const region = element().querySelector('[role="status"]')
+    show(READ)
+
+    expect(element().querySelector('[role="status"]')).toBe(region)
+    expect(status()).toBe('Filter understood: food cost ≤ 1, Wetland')
+  })
+
+  it('removes a chip on a click', () => {
+    show(READ)
+    chips()[1].click()
+
+    expect(removed).toEqual([{ words: 'wetland', index: 1 }])
+  })
+
+  it('removes a chip on Delete and on Backspace, and leaves other keys alone', () => {
+    show(READ)
+    const press = (key: string) => {
+      const event = new KeyboardEvent('keydown', { key, cancelable: true, bubbles: true })
+      chips()[0].dispatchEvent(event)
+      return event
+    }
+
+    expect(press('Delete').defaultPrevented).toBeTrue()
+    expect(press('Backspace').defaultPrevented).toBeTrue()
+    expect(press('a').defaultPrevented).toBeFalse()
+    expect(press('Tab').defaultPrevented).toBeFalse()
+    expect(removed).toEqual([{ words: 'cheap', index: 0 }, { words: 'cheap', index: 0 }])
+  })
+
+  it('says when the cards have any of the words rather than all of them', () => {
+    show({ chips: [], text: 'heron egret', either: true, unused: '' })
+
+    expect(notes()).toEqual(['Searched for any of “heron egret”'])
+  })
+
+  it('names the words it could not use', () => {
+    show({ chips: [READ.chips[1]], text: '', either: false, unused: 'zzz' })
+
+    expect(notes()).toEqual(['Not used: “zzz”'])
+  })
+
+  it('shows nothing for a reading with nothing to say', () => {
+    // A misspelled name out of a sentence: the note above the cards already says it was a guess.
+    show({ chips: [], text: '', either: false, unused: '' })
+
+    expect(element().querySelector('.understood')).toBeNull()
+  })
+
+  it('translates the labels and its own words through the Other sheet', () => {
+    store.setState({ app: { translatedContent: {
+      Wetland: { Translated: 'Feuchtgebiet' },
+      'food cost': { Translated: 'Futterkosten' },
+      'Filter understood': { Translated: 'Filter erkannt' },
+      Remove: { Translated: 'Entfernen' },
+      'Searched for': { Translated: 'Gesucht nach' },
+    } } })
+    show(READ)
+
+    expect(chips().map(textOf)).toEqual(['Filter erkannt: Futterkosten ≤ 1. Entfernen.', 'Filter erkannt: Feuchtgebiet. Entfernen.'])
+    expect(notes()).toEqual(['Gesucht nach “tuck”'])
+  })
+})

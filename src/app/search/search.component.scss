@@ -1,12 +1,29 @@
 @media screen and (min-width: 850px) {
+    .search-area {
+        // The room kept under the panel for the background illustration. The row of chips is drawn
+        // into it rather than added above it, so the cards do not move when the row appears.
+        --room-below: 300px;
+        display: flow-root;
+        position: relative;
+    }
+
+    .search-area.expanded {
+        --room-below: 100px;
+    }
+
     mat-expansion-panel {
         max-width: 700px;
-        margin: 0 auto 300px auto;
+        margin: 0 auto var(--room-below) auto;
         background-color: #f5f6f1;
     }
 
-    mat-expansion-panel.mat-expanded {
-        margin: 0 auto 100px auto;
+    app-understood {
+        position: absolute;
+        top: calc(100% - var(--room-below));
+        left: 0;
+        right: 0;
+        max-width: 700px;
+        margin: 0 auto;
     }
 }
 

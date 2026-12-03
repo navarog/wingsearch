@@ -1,7 +1,8 @@
-import { Component, OnInit, ViewChild, inject } from '@angular/core'
+import { Component, ElementRef, Injector, OnInit, ViewChild, afterNextRender, inject } from '@angular/core'
 import { Store } from '@ngrx/store'
 import { search, bonusCardSearch, changeLanguage, resetLanguage, changeAssetPack } from '../store/app.actions'
-import { AppState, BonusCard } from '../store/app.interfaces'
+import { AppState, BonusCard, Understood } from '../store/app.interfaces'
+import { stillTyped } from '../store/sentence-search'
 import { Observable } from 'rxjs'
 import { Options } from '@angular-slider/ngx-slider'
 import { FormControl } from '@angular/forms'
@@ -25,6 +26,8 @@ export class SearchComponent implements OnInit {
   private cookies = inject(CookiesService)
   dialog = inject(MatDialog)
   private analytics = inject(AnalyticsService)
+  private host: ElementRef<HTMLElement> = inject(ElementRef)
+  private injector = inject(Injector)
 
   constructor() {
     const store = this.store
@@ -34,6 +37,7 @@ export class SearchComponent implements OnInit {
     this.bonusCards = this.store.select(({ app }) => app.bonusCards)
     this.rulingCards = this.store.select(({ app }) => app.displayedStats.rulingCards)
     this.fanArtCards = this.store.select(({ app }) => app.displayedStats.fanArtCards)
+    this.understood = this.store.select(({ app }) => app.understood)
     this.query = {
       ...this.query,
       expansion: {
@@ -164,7 +168,9 @@ export class SearchComponent implements OnInit {
     },
     // Narrows rather than adds, and says nothing about which sets a player owns, so unlike the
     // expansions and promo packs it is not kept in a cookie and Reset clears it.
-    fanArt: false
+    fanArt: false,
+    // Phrases of the search box that are plain text because their chip was removed: see readAsText.
+    asText: [] as string[]
   }
 
   bonusControl = new FormControl()
@@ -173,6 +179,8 @@ export class SearchComponent implements OnInit {
   bonusCards: Observable<BonusCard[]>
   rulingCards: Observable<number>
   fanArtCards: Observable<number>
+  // How the reducer read the search box as a sentence, or null when it did not (see sentence-search.ts).
+  understood: Observable<Understood>
 
   canFitStats: boolean
 
@@ -273,7 +281,32 @@ export class SearchComponent implements OnInit {
   }
 
   onQueryChange() {
+    // A removed chip stays plain text for as long as its words are in the box, and no longer:
+    // typed again later, or after the box was cleared, they are read as the filter again.
+    if (this.query.asText.length) {
+      const asText = stillTyped(this.query.main, this.query.asText)
+      if (asText.length !== this.query.asText.length)
+        this.query = { ...this.query, asText }
+    }
     this.store.dispatch(search(this.query))
+  }
+
+  /**
+   * Removes a chip: the words it was read from are searched as plain text from here on. The panel's
+   * own controls are not involved -- a sentence never sets them (see `searchSentence` in the reducer).
+   * `index` is the chip's place in the row, which is where the keyboard focus goes next.
+   */
+  readAsText(words: string, index: number) {
+    this.query = { ...this.query, asText: [...this.query.asText, words] }
+    this.onQueryChange()
+    // The button that had the focus is gone. Leaving the focus on nothing would send a keyboard or
+    // screen reader user back to the top of the page, so it goes to the chip now in that place, or
+    // to the search box after the last one.
+    afterNextRender(() => {
+      const chips = this.host.nativeElement.querySelectorAll<HTMLElement>('.understood-chip')
+      const next = chips[Math.min(index, chips.length - 1)] || this.host.nativeElement.querySelector<HTMLElement>('input')
+      next?.focus()
+    }, { injector: this.injector })
   }
 
   onBonusChange() {
@@ -325,7 +358,8 @@ export class SearchComponent implements OnInit {
       food: { invertebrate: 0, seed: 0, fruit: 0, fish: 0, rodent: 0, nectar: 0, 'wild (food)': 0, 'no-food': 0 },
       nest: { bowl: true, cavity: true, ground: true, none: true, platform: true, wild: true },
       beak: { left: true, right: true },
-      fanArt: false
+      fanArt: false,
+      asText: []
     }
     this.bonusControl.setValue('')
     this.onBonusChange()

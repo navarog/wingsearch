@@ -289,11 +289,14 @@ export const nameIndex = (names: string[], whole: string[] = []): { runs: Set<st
     // Folded in one piece: removeDiacritics is some sixty regex passes, and one pass over every name
     // at once costs a fraction of one per name.
     const folded = (of: string[]): string[][] => fold(Array.from(new Set(of)).join('\n')).split('\n').map(split)
+    // `of the` is two words of Andean Cock-of-the-Rock and `de la` of thirty French names, and neither
+    // says a card was meant: a run has to have a word in it that is not just grammar.
+    const telling = (word: string): boolean => word.length > 3 && !STOP.has(word)
     folded(names).forEach(words => {
         words.forEach(word => single.add(word.replace(/'/g, '')))
         for (let from = 0; from < words.length; from++)
             for (let to = from + 2; to <= words.length; to++)
-                runs.add(nameKey(words.slice(from, to)))
+                if (words.slice(from, to).some(telling)) runs.add(nameKey(words.slice(from, to)))
     })
     folded(whole).filter(words => words.length > 1).forEach(words => runs.add(nameKey(words)))
     return { runs, words: single }
