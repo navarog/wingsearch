@@ -20,7 +20,8 @@ import { birdCards as BirdCards } from './card-data'
  */
 describe('general rulings fan-out', () => {
 
-    // ruling id -> [birds carrying it, distinct texts published under that id].
+    // ruling id -> [times it is attached to a bird, distinct texts published under that id].
+    // The two differ when an id has several rows: 20201003 is 10 attachments on 5 birds.
     //
     // Keyed by id since 2026-08-30, when the pipeline stopped stripping it. Text prefixes
     // used to be the only handle, which conflated two different events: rewording a ruling
@@ -29,7 +30,7 @@ describe('general rulings fan-out', () => {
     // still catches a reword -- specifically the kind that matters, a row splitting into two
     // texts under one id or two merging into one.
     //
-    // Three ids legitimately carry more than one text: one comment answering several
+    // Two ids legitimately carry more than one text: one comment answering several
     // unrelated questions becomes several rows sharing its date-derived id (see
     // scripts/rulings/domain-knowledge.md, "the omnibus split").
     const EXPECTED: [string, number, number][] = [
@@ -96,13 +97,13 @@ describe('general rulings fan-out', () => {
     }
 
     EXPECTED.forEach(([id, expected, expectedTexts]) => {
-        it(`attaches ${id} to ${expected} birds as ${expectedTexts} ruling(s)`, () => {
+        it(`attaches ${id} ${expected} times as ${expectedTexts} ruling(s)`, () => {
             expect(counts.get(id)).toBe(expected)
             expect(texts.get(id) && texts.get(id).size).toBe(expectedTexts)
         })
     })
 
-    it('attaches only these 48 general rulings, 2028 times in total', () => {
+    it('attaches only these 48 general ruling ids, 2028 times in total', () => {
         expect(counts.size).toBe(EXPECTED.length)
         expect(total).toBe(EXPECTED.reduce((sum, [, n]) => sum + n, 0))
     })
