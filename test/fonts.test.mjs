@@ -1,5 +1,5 @@
-// Every font file the site ships must be credited with an open licence, and every
-// @font-face must point at a file that exists. Run with `npm run test:data`.
+// Every font file the site ships must be credited with an open licence, every @font-face
+// must point at a file that exists, and every font family the code names must be defined. Run with `npm run test:data`.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -77,4 +77,40 @@ test('every @font-face source exists and woff2 files are real WOFF2', () => {
     }
   }
   assert.ok(faces > 0, 'no @font-face rules found');
+});
+
+// Families that are not defined here but are fine to name: generic families, CSS keywords, and
+// common system fonts used as fallbacks.
+const SYSTEM = new Set(['serif', 'sans-serif', 'monospace', 'cursive', 'fantasy', 'system-ui', 'inherit', 'initial',
+  'unset', 'revert', 'helvetica', 'helvetica neue', 'arial', 'roboto', 'menlo', 'monaco', 'consolas', 'courier new',
+  'source-code-pro', 'apple-system', '-apple-system', 'blinkmacsystemfont', 'segoe ui']);
+
+test('every font family the code names is defined, loaded from Google Fonts, or a system font', () => {
+  const defined = new Set();
+  const sources = files.filter(f => /\.(s?css|jsx?|tsx?|html)$/.test(f) && !/\.test\./.test(f));
+  const text = new Map(sources.map(f => [f, fs.readFileSync(f, 'utf8')]));
+  for (const [, t] of text) {
+    for (const block of t.match(/@font-face\s*\{[^}]*\}/g) || []) {
+      const m = block.match(/font-family\s*:\s*([^;]+);/);
+      if (m) defined.add(m[1].trim().replace(/^['"]|['"]$/g, '').toLowerCase());
+    }
+    // Families requested from Google Fonts: css2?family=A+B:wght@...&family=C, or icon?family=Material+Icons
+    for (const url of t.match(/fonts\.googleapis\.com\/[^"')\s]+/g) || []) {
+      for (const m of url.matchAll(/family=([^&:"')]+)/g)) for (const fam of decodeURIComponent(m[1]).split('|')) defined.add(fam.replace(/\+/g, ' ').toLowerCase());
+    }
+  }
+  const unknown = [];
+  for (const [f, t] of text) {
+    const values = [
+      ...[...t.matchAll(/(?<![\w$-])font-family\s*:\s*([^;{}]+)/g)].map(m => m[1]),
+      ...[...t.matchAll(/fontFamily\s*:\s*(['"`])(.*?)\1/g)].map(m => m[2]),
+    ];
+    for (const v of values) {
+      if (/[$#{]|var\(/.test(v)) continue; // Sass variables and custom properties are resolved elsewhere
+      for (const name of v.split(',').map(x => x.trim().replace(/^['"]|['"]$/g, '').toLowerCase()).filter(Boolean)) {
+        if (!defined.has(name) && !SYSTEM.has(name)) unknown.push(`${rel(f)}: ${name}`);
+      }
+    }
+  }
+  assert.deepEqual([...new Set(unknown)], [], 'font families with no @font-face, no Google Fonts link and no system font');
 });
