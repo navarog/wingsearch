@@ -109,12 +109,19 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Regular card| The bird's card in the base game or the expansion it comes from |
 | Neither| Stands in for the beak icon when a card's beak points neither left nor right |
 | The beak filter uses the regular card.| Explains that the site's beak filter goes by the regular card's direction, not the Fan Art card's |
+| May we count your visit?| Heading of the cookie banner a first-time visitor sees |
+| If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.| The banner's explanation. Keep both halves: what accepting turns on, and that the settings are saved whatever the visitor chooses |
+| Accept| The banner's button that turns analytics on |
+| Decline| The banner's button that leaves analytics off. Use a word as short and as neutral as the one for `Accept`: neither choice should look like the expected one |
+| Cookie settings| Link in the page footer that brings the banner back so the choice can be changed |
 | Learn more about this bird| Introduces the links under the card in its detail view, to the bird's pages on eBird, All About Birds and Wikipedia |
 | Wikipedia (English)| Label of the Wikipedia link when there is no article in your language and the link goes to the English one |
 
 `Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
 
 The seven Fan Art rows are not printed on a card either: they label the site's own Fan Art Pack filter and detail section. Please translate them like any other label. Only the Fan Art cards' flavour text stays in English, because the card data has it in English only.
+
+The five cookie banner rows label the banner a first-time visitor sees and the footer link that brings it back.
 
 The last two rows are not printed on a card either: they label the links from a bird's detail view to its pages on eBird, All About Birds and Wikipedia. Please translate them like any other label.
 

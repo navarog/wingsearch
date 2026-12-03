@@ -3,6 +3,8 @@ import { NO_ERRORS_SCHEMA } from '@angular/core'
 import { RouterTestingModule } from '@angular/router/testing'
 import { AppComponent } from './app.component'
 import { CookiesService } from './cookies.service'
+import { AnalyticsService, ConsentChoice } from './analytics.service'
+import { TranslatePipe } from './translate.pipe'
 
 // AppComponent's template is just the app-search / app-display / app-consent
 // shell, so NO_ERRORS_SCHEMA lets us assert on the component without pulling in
@@ -11,14 +13,24 @@ describe('AppComponent', () => {
   let fixture: ComponentFixture<AppComponent>
   let component: AppComponent
   let cookies: jasmine.SpyObj<CookiesService>
+  let analytics: jasmine.SpyObj<AnalyticsService>
+  let consent: ConsentChoice
 
   beforeEach(() => {
     cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie'])
+    cookies.getCookie.and.returnValue('')
+    consent = null
+    analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
+    Object.defineProperty(analytics, 'consent', { get: () => consent })
 
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
       declarations: [AppComponent],
-      providers: [{ provide: CookiesService, useValue: cookies }],
+      providers: [
+        { provide: CookiesService, useValue: cookies },
+        { provide: AnalyticsService, useValue: analytics },
+        { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
+      ],
       schemas: [NO_ERRORS_SCHEMA],
     })
 
@@ -43,29 +55,47 @@ describe('AppComponent', () => {
   })
 
   describe('consent banner', () => {
-    it('shows when the consent cookie is absent', () => {
-      cookies.getCookie.and.returnValue('')
-
+    it('shows when the visitor has not answered it', () => {
       component.ngOnInit()
 
       expect(component.displayConsent).toBe(true)
     })
 
-    it('stays hidden when consent has already been given', () => {
-      cookies.getCookie.and.returnValue('1')
+    it('starts analytics with the stored language', () => {
+      cookies.getCookie.and.callFake(name => name === 'language' ? 'de' : '')
 
       component.ngOnInit()
 
-      expect(component.displayConsent).toBe(false)
+      expect(analytics.start).toHaveBeenCalledOnceWith('de')
     })
 
-    it('hides once consent is acknowledged', () => {
-      cookies.getCookie.and.returnValue('')
+    for (const answer of ['granted', 'denied'] as const)
+      it(`stays hidden once it has been answered (${answer})`, () => {
+        consent = answer
+
+        component.ngOnInit()
+
+        expect(component.displayConsent).toBe(false)
+      })
+
+    it('hides once it is answered', () => {
       component.ngOnInit()
 
       component.onConsentChange()
 
       expect(component.displayConsent).toBe(false)
+    })
+
+    it('comes back from the footer link, so the answer can be changed', () => {
+      consent = 'granted'
+      fixture.detectChanges()
+      const compiled: HTMLElement = fixture.nativeElement
+      expect(compiled.querySelector('app-consent')).toBeNull()
+
+      compiled.querySelector<HTMLButtonElement>('footer button.cookie-settings').click()
+      fixture.detectChanges()
+
+      expect(compiled.querySelector('app-consent')).toBeTruthy()
     })
   })
 })
