@@ -42,10 +42,10 @@ Angular schematics are configured with `skipTests: true`, so generated component
 The Karma specs do not render the app shell. A green suite plus a green AOT build **does not** mean the page works — the upgrade below produced exactly that state while serving a blank page. The browser smoke tests in [e2e/](e2e/README.md) close that gap: Playwright loads the `build-pages` output under `/wingsearch/`, served the way GitHub Pages serves it (`e2e/pages-server.mjs`, `404.html` fallback with status 404 included), at 1280×800 and 390×844, and checks cards render, the cookie banner (nothing reaches an analytics host before an answer; Accept requests the GA4 tag once, Decline requests nothing), search, a filter, the card dialog, a `/card/<id>` deep link, a language switch, the closest-name note for a misspelt search, the species links in a bird's dialog (the addresses, a new tab, and no request to those sites), and Back/Forward between cards (the dialog shows the card the address names, the list keeps its scroll position and focus returns to the tile). Every test also fails on an uncaught error, a console error, a failed request for the site's own files, or an analytics request that was not blocked. In CI they run after the build, so the deploy cannot run when they fail. Locally:
 
 ```bash
-npm run build-pages && npm run test:e2e   # 24 tests, ~3 s locally once built (~9 s with CI=1, 2 workers)
+npm run build-pages && npm run test:e2e   # 34 tests, ~10 s locally once built (~25 s with CI=1, 2 workers)
 ```
 
-Reintroducing the upgrade's class-field bug in `AppEffects`, or renaming the root component's selector (which the Karma suite does not notice), turns all 24 red with the error in the output. Still serve the real artifact and look at it before shipping anything that touches bootstrap, module providers, or a compiler flag — the tests check behaviour, not looks:
+Reintroducing the upgrade's class-field bug in `AppEffects`, or renaming the root component's selector (which the Karma suite does not notice), turns all 34 red with the error in the output. Still serve the real artifact and look at it before shipping anything that touches bootstrap, module providers, or a compiler flag — the tests check behaviour, not looks:
 
 ```bash
 npm run preview   # then http://localhost:8080/wingsearch/
