@@ -77,6 +77,15 @@
     overflow: hidden;
 }
 
+// A card's text is fitted after the card is drawn (FitTextDirective, once the fonts are in), which
+// moves lines inside the card by a few pixels. The browser's scroll anchoring followed whichever
+// line sat at the top of the screen, so a reload or a Back put the list back 4 to 8px off, depending
+// on where in a card the screen began. The tile itself never moves, so the anchor is kept out of the
+// card and left to the tile.
+.card-tile mat-card > * {
+    overflow-anchor: none;
+}
+
 :host {
     padding: 0 5px;
 }
