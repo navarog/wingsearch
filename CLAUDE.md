@@ -15,7 +15,6 @@ npm start              # dev server on :4200
 npm run test:ci        # specs in headless Chrome, non-interactive (what CI runs)
 npm run test:data      # node --test checks that need the filesystem (CI runs these too)
 npm test               # specs in watch mode
-npm run test:data      # node --test data checks in test/ (CI runs these too)
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages (what CI deploys)
@@ -376,7 +375,7 @@ After a run: read the TSV diff, then the queues (`proposals.json` entries with `
 
 ### Species mapping
 
-`scripts/species/species-links.py` regenerates the species links from three inputs: Cornell's eBird taxonomy CSV (not committed; its URL and SHA-256 are in `ebird-match.json`), `wikidata.json` (one SPARQL query, committed, CC0) and `allaboutbirds-guide-pages.txt` (which guide pages exist, from the Internet Archive's CDX index, because the guide itself sits behind a bot challenge). `ebird-match.json` is the review record: per card, the species, how it was matched and, for hand decisions, why. Run it whenever card data is regenerated, and when Cornell publishes a new taxonomy (each October), with `--old-taxonomy` to list every card whose species concept changed. `EBIRD_TAXONOMY=<csv> npm run test:data` checks every code against the file.
+`scripts/species/species-links.py` regenerates the species links from three inputs: Cornell's eBird taxonomy CSV (not committed; its URL and SHA-256 are in `ebird-match.json`), `wikidata.json` (one SPARQL query, committed, CC0) and `allaboutbirds-guide-pages.txt` (which guide pages exist, from the Internet Archive's CDX index, because the guide itself sits behind a bot challenge). `ebird-match.json` is the review record: per card, the species, how it was matched and, for hand decisions, why. Run it whenever card data is regenerated, and when Cornell publishes a new taxonomy, with `--old-taxonomy` to list every card whose species concept changed. `EBIRD_TAXONOMY=<csv> npm run test:data` checks every code against the file.
 
 ### Image tooling
 
