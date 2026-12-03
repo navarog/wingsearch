@@ -5572,6 +5572,12 @@
     },
     "Cookie settings": {
       "Translated": "Cookie-Einstellungen"
+    },
+    "No card matches": {
+      "Translated": null
+    },
+    "Showing the closest names instead.": {
+      "Translated": null
     }
   },
   "parameters": {

@@ -4494,6 +4494,12 @@
     },
     "Cookie settings": {
       "Translated": "Cookie-indstillinger"
+    },
+    "No card matches": {
+      "Translated": null
+    },
+    "Showing the closest names instead.": {
+      "Translated": null
     }
   },
   "parameters": {
