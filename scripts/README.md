@@ -3,7 +3,9 @@
 Everything here is a maintainer tool. None of it runs during `npm start`, `npm run
 build-pages`, or in CI — the app ships the committed JSON under `src/assets/data/`, and
 that JSON is the only contract between this directory and the app. So a broken script
-here cannot break the site, and nothing here needs to be fast, hermetic, or free.
+here cannot break the site, and nothing here needs to be fast, hermetic, or free. The one
+exception is `images/index-extra-assets.sh`, which CI runs into a temp file to check that
+it still reproduces the committed `extra-assets.json`.
 
 Python 3.12, dependencies in [requirements.txt](requirements.txt):
 
@@ -59,6 +61,7 @@ the app only ever sees what the notebook wrote from it.
 ```
 fetch_stonemaier.py   FAQ pages       -> stonemaier-comments.json
 propose.py            comment threads -> proposals.json      -> rows in rulings.tsv
+apply_decisions.py    a review's decisions file -> "review" fields in proposals.json
 audit.py              general rulings -> applicability.json   (which cards a rule reaches)
 curate.py             a card's list   -> curation.json        (merge, reorder, rewrite)
 general_map.py        regex candidates for each general ruling; imported by the notebook
@@ -87,6 +90,20 @@ ruling. Read [domain-knowledge.md](rulings/domain-knowledge.md) before changing 
 this — it is fed to the model as prompt context, so an error in it is a prompt bug that
 produces wrong rulings, not merely stale documentation.
 
+To work through `proposals.json` without hand-editing it, record each verdict elsewhere and
+export a decisions file (the format is in the script's docstring), then:
+
+```bash
+python3 scripts/rulings/apply_decisions.py decisions.json --dry-run   # check, write nothing
+python3 scripts/rulings/apply_decisions.py decisions.json             # set accept / reject
+```
+
+It checks the whole file before writing anything, refuses an accept with no ruling text or
+with markup the site cannot render, and ends by printing what the next `refresh.sh` would
+append to `rulings.tsv`. It publishes nothing itself. Note that `propose.py --recheck`
+rewrites every entry it re-judges as `pending`, so it undoes decisions applied this way. Its test is
+`PYTHON=<python with requirements.txt> npm run test:data`.
+
 ## [images/](images/) — card art
 
 Bulk tools for preparing card art, all operating on the gitignored `new_assets/`. They
@@ -99,5 +116,5 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 | `process-silhouettes.py` | cut out and normalise silhouettes |
 | `flip-horizontal.sh` | mirror art so birds face the same way |
 | `webp.sh` | bulk PNG/JPG → WebP |
-| `index-extra-assets.sh` | regenerate `extra-assets.json` from directory listings |
+| `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack) from the `.webp` files; checked in CI by `test/extra-assets.test.mjs` |
 | `ai-bird-art/` | generated art experiment; has its own `requirements.txt` |

@@ -167,6 +167,32 @@ body {
     }
 }
 
+// The plain-HTML card summary that tools/card-pages writes into <app-root> of every
+// card/<id>.html. A person sees it only until Angular boots and empties <app-root>; it is
+// there for crawlers, link previews and readers without JavaScript.
+.card-summary {
+    box-sizing: border-box;
+    width: calc(100% - 32px);
+    max-width: 40em;
+    margin: 16px auto;
+    padding: 16px 24px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.92);
+    color: rgba(0, 0, 0, 0.87);
+    font-size: 15px;
+    line-height: 1.5;
+
+    h1 { margin: 0; font-size: 28px; line-height: 1.2; }
+    .card-summary-latin { margin: 0; font-style: italic; }
+    .card-summary-kind { margin: 0 0 8px; color: rgba(0, 0, 0, 0.6); }
+    dl { display: grid; grid-template-columns: max-content 1fr; gap: 0 16px; margin: 8px 0; }
+    dt { font-weight: 500; }
+    dd { margin: 0; }
+    .card-summary-text { margin: 8px 0; }
+    .card-summary-flavor { font-style: italic; }
+    td, th { padding: 0 8px 0 0; text-align: left; }
+}
+
 .icon-image {
     max-width: 1em;
     max-height: 1em;
