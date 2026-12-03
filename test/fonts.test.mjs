@@ -404,3 +404,34 @@ test('every Latin and Cyrillic letter of every language has a glyph in Jost, Ope
     }
   }
 });
+
+// ---- The service worker and the fonts ----
+
+// Most fonts are in the worker's lazy group: kept once a page has asked for them through the
+// worker. The fonts of the first screen are not left to that. A visitor who already has the
+// worker gets a new version of the site in the background, and the next visit runs it; if that
+// visit is without a connection, the page has only what the worker fetched by itself. So the
+// worker fetches these with every version (installMode prefetch). A glob that matches no file
+// is dropped without a word when the worker's manifest is built, hence this check.
+// e2e/offline-fonts.spec.ts checks, in the build, that these are exactly the first screen's fonts.
+test('the service worker fetches the fonts of the first screen with every version', () => {
+  const { assetGroups } = JSON.parse(fs.readFileSync(path.join(root, 'ngsw-config.json'), 'utf8'));
+  const at = assetGroups.findIndex(g => g.name === 'first-screen-fonts');
+  assert.ok(at >= 0, 'ngsw-config.json has no first-screen-fonts group');
+  const group = assetGroups[at];
+  assert.equal(group.installMode, 'prefetch');
+  assert.ok(!group.updateMode || group.updateMode === 'prefetch', 'a new version must fetch them as well');
+  // A file belongs to the first group that names it, and the lazy group names all of /media/.
+  const lazy = assetGroups.findIndex(g => g.installMode === 'lazy' && g.resources.files.includes('/media/**'));
+  assert.ok(lazy > at, 'first-screen-fonts must come before the lazy group that holds /media/**');
+  // The builder puts a font that a stylesheet names at media/<its file name>.
+  const declared = new Set(fontFaces().map(f => `/media/${path.basename(f.file)}`));
+  const files_ = group.resources.files;
+  assert.deepEqual(files_.filter(f => !declared.has(f)), [], 'not a font file that an @font-face of the site names');
+  assert.equal(new Set(files_).size, files_.length);
+  // One upright Latin file of each text family, and the icons: without these the first screen
+  // falls back to system fonts and spells out its icons.
+  for (const needed of ['jost-latin-wght-normal.woff2', 'open-sans-latin-wdth75-400-normal.woff2', 'pangolin-latin-400-normal.woff2', 'material-icons.woff2']) {
+    assert.ok(files_.includes(`/media/${needed}`), `${needed} is not in the first-screen-fonts group`);
+  }
+});

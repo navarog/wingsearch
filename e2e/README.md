@@ -31,10 +31,16 @@ DevTools shows as "Rendered Fonts"). In Polish and in Ukrainian the subset files
 letters must come from the site too, with no Open Sans or Pangolin text left to a system font.
 
 [offline-fonts.spec.ts](offline-fonts.spec.ts) is the one spec that lets the service worker
-register. After a single visit, every font file the page loaded must be in the worker's cache,
-so that a visitor who comes back without a connection still has them
-(`src/app/offline-fonts.ts`). It looks at the cache and does not load a page offline: offline,
-the card art the worker has not kept fails to load, which the guard rightly reports.
+register, and it is about a visitor who comes back without a connection. First, the worker must
+fetch the fonts of the first screen by itself (the `first-screen-fonts` group of
+`ngsw-config.json`): the test registers the worker from a page that draws no text in a web font,
+waits for those files to be in its cache, and then checks that they are exactly the fonts the
+home page loads. That is what a visitor who already has the worker gets when a new version
+arrives behind a page still running the old one. Second, after a single visit to a card's page,
+every font file the page loaded must be in the worker's cache, the ones outside that group
+included (`src/app/offline-fonts.ts` hands them over). Both look at the cache and do not load a
+page offline: offline, the card art the worker has not kept fails to load, which the guard
+rightly reports.
 
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid, follows a link in one
 of its rulings to another card and walks the history: bird to bird, bird to bonus card, from a card
