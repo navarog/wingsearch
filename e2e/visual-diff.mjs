@@ -31,8 +31,11 @@ const ANALYTICS = /google-analytics\.com|googletagmanager\.com|analytics\.google
 const DESKTOP = { viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 }
 // Same scale as the smoke tests' phone project in playwright.config.ts.
 const PHONE = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true }
-// Without consent the banner covers the bottom of the grid, so only the first-visit views keep it.
-const CONSENT = { consent: '1' }
+// Without an answer the banner covers the bottom of the grid, so only the first-visit views keep it.
+// `denied` is an answer that loads no analytics. The page keeps the banner away for `1` too, but
+// only the one-button banner it replaced did that, which is the base of the pull request that
+// brought in the two-button one; `cookiesFor` sends both so that comparison is banner-free as well.
+const CONSENT = { consent: 'denied' }
 
 const openFilters = async page => {
   const header = page.locator('mat-expansion-panel-header')
@@ -95,11 +98,23 @@ async function settle(page) {
   await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
 }
 
+/**
+ * The view's cookies for `origin`. A `consent` answer also goes in as the old banner's `1`, on the
+ * app's own path so a build that only knows `1` reads that copy first (the browser lists the more
+ * specific path first). A build that knows `denied` prefers it to `1`, so both stay banner-free.
+ */
+function cookiesFor(values, origin) {
+  const cookies = Object.entries(values).map(([name, value]) => ({ name, value, url: origin }))
+  if (values.consent && values.consent !== '1')
+    cookies.push({ name: 'consent', value: '1', domain: new URL(origin).hostname, path: '/wingsearch/' })
+  return cookies
+}
+
 async function shoot(browser, origin, view, file) {
   const context = await browser.newContext({ ...view.device, reducedMotion: 'reduce', serviceWorkers: 'block' })
   await context.route(ANALYTICS, route => route.abort('blockedbyclient'))
   const url = new URL(view.path, `${origin}/wingsearch/`).href
-  const cookies = Object.entries(view.cookies || {}).map(([name, value]) => ({ name, value, url: origin }))
+  const cookies = cookiesFor(view.cookies || {}, origin)
   if (cookies.length) await context.addCookies(cookies)
   const page = await context.newPage()
   try {

@@ -1,6 +1,6 @@
 import { Component, EventEmitter, Output, inject } from '@angular/core'
 import { AnalyticsService } from '../analytics.service'
-import { CookiesService } from '../cookies.service'
+import { TranslatePipe } from '../translate.pipe'
 
 @Component({
   standalone: false,
@@ -9,17 +9,25 @@ import { CookiesService } from '../cookies.service'
   styleUrls: ['./consent.component.scss']
 })
 export class ConsentComponent {
-  private cookies = inject(CookiesService)
   private analytics = inject(AnalyticsService)
+  private translate = inject(TranslatePipe)
 
   @Output()
-  consentChange = new EventEmitter<string>()
+  consentChange = new EventEmitter<'granted' | 'denied'>()
 
-  setConsent(value: string) {
-    this.cookies.setCookie('consent', value, 180, true)
-    this.consentChange.emit(value)
+  accept() {
+    this.analytics.accept()
+    this.consentChange.emit('granted')
+  }
 
-    if (value === '1')
-      this.analytics.setLanguage(this.cookies.getCookie('language') || 'en')
+  decline() {
+    this.analytics.decline()
+    this.consentChange.emit('denied')
+  }
+
+  // A method rather than the pure `translate` pipe, which would not re-run when the language
+  // file arrives while the banner is already on screen.
+  t(text: string): string {
+    return this.translate.transform(text)
   }
 }

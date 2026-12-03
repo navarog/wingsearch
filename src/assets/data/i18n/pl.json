@@ -5640,6 +5640,48 @@
     },
     "Show less": {
       "Translated": null
+    },
+    "Fan Art Pack": {
+      "Translated": null
+    },
+    "Birds with a Fan Art Pack card": {
+      "Translated": null
+    },
+    "Beak direction": {
+      "Translated": null
+    },
+    "Fan Art card": {
+      "Translated": null
+    },
+    "Regular card": {
+      "Translated": null
+    },
+    "Neither": {
+      "Translated": null
+    },
+    "The beak filter uses the regular card.": {
+      "Translated": null
+    },
+    "May we count your visit?": {
+      "Translated": "Czy mo\u017cemy policzy\u0107 Twoj\u0105 wizyt\u0119?"
+    },
+    "If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.": {
+      "Translated": "Je\u015bli si\u0119 zgodzisz, Google Analytics b\u0119dzie liczy\u0107 odwiedziny i to, z kt\u00f3rych funkcji si\u0119 korzysta. Ustawienia j\u0119zyka i dodatk\u00f3w s\u0105 w ka\u017cdym przypadku zapisywane w plikach cookie na tym urz\u0105dzeniu."
+    },
+    "Accept": {
+      "Translated": "Akceptuj"
+    },
+    "Decline": {
+      "Translated": "Odrzu\u0107"
+    },
+    "Cookie settings": {
+      "Translated": "Ustawienia plik\u00f3w cookie"
+    },
+    "No card matches": {
+      "Translated": null
+    },
+    "Showing the closest names instead.": {
+      "Translated": null
     }
   },
   "parameters": {

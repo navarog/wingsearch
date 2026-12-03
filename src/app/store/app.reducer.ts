@@ -24,6 +24,7 @@ import { birdCardsSearch, bonusCardsSearch } from './cards-search'
 import { nameSuggester, Suggestion } from './name-suggest'
 import { restrictRuling, rulingCorpus } from './rulings'
 import { bonusSearchMap, dynamicPercentage } from './bonus-search-map'
+import { hasFanArtCard } from './fan-art'
 import { CookiesService } from '../cookies.service'
 
 const SLICE_WINDOW = 18
@@ -58,6 +59,7 @@ const calculateDisplayedStats = (cards: (BirdCard | BonusCard | RulingCard)[]): 
     const bonusCards = cards.filter(isBonusCard).length
     const hummingbirdCards = cards.filter(isHummingbirdCard).length
     const rulingCards = cards.filter(isRulingCard).length
+    const fanArtCards = cards.filter(isBirdCard).filter(hasFanArtCard).length
 
     const habitat = cards.filter(isBirdOrHummingbirdCard).reduce((acc, val: BirdCard) => {
         acc.forest += val.Forest ? 1 : 0
@@ -66,7 +68,7 @@ const calculateDisplayedStats = (cards: (BirdCard | BonusCard | RulingCard)[]): 
         return acc
     }, { forest: 0, grassland: 0, wetland: 0 })
 
-    return { birdCards, hummingbirdCards, bonusCards, rulingCards, habitat }
+    return { birdCards, hummingbirdCards, bonusCards, rulingCards, fanArtCards, habitat }
 }
 
 const eatsMustFood = (card: BirdCard, mustFood: string[]): boolean => {
@@ -130,6 +132,7 @@ const UNFILTERED_QUERY: SearchQuery = {
     },
     nest: { bowl: true, cavity: true, ground: true, none: true, platform: true, wild: true },
     beak: { left: true, right: true },
+    fanArt: false,
 }
 
 export const initialState: AppState = {
@@ -369,6 +372,14 @@ const narrowResults = (
         || (query.beak?.left && LeftBeakDirections.includes(card['Beak direction']))
         || (query.beak?.right && RightBeakDirections.includes(card['Beak direction']))
         || (!query.beak?.left && !query.beak?.right && card['Beak direction'] === BeakDirection.Neither)
+    )
+
+    // A bird card property like the nest or the beak, so bonus cards pass and hummingbirds, which the
+    // Fan Art Pack has none of, do not. The beak filter above deliberately keeps reading the regular
+    // card's direction whether this is on or not: a player can own a Fan Art card and still be holding
+    // the regular one, and the detail dialog names the 40 birds where the two face different ways.
+    displayedCards = displayedCards.filter(card =>
+        isBonusCard(card) || !query.fanArt || hasFanArtCard(card)
     )
 
     // The habitat toggles and the card-type toggles used to be one expression. They are the same filter

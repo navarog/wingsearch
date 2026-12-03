@@ -31,7 +31,7 @@ Docker alternative (avoids installing Node 22 locally): `docker compose up` serv
 
 ### Tests
 
-`src/app/store/app.reducer.spec.ts` holds 80 characterization specs covering text search, every attribute filter, the bonus-card filter branch, pagination, the `setLanguage`/`resetLanguage` round trip, what a language change does to an active bonus filter, and the rulings view (~91% statement coverage of the store). `src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels. `src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`; it exists because the one effect is a class field initialized from a constructor parameter property, which a compiler-flag default silently broke during the Angular 22 upgrade (see below). 159 specs in total.
+`src/app/store/app.reducer.spec.ts` holds 80 characterization specs covering text search, every attribute filter, the bonus-card filter branch, pagination, the `setLanguage`/`resetLanguage` round trip, what a language change does to an active bonus filter, and the rulings view (~91% statement coverage of the store). `src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels. `src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`; it exists because the one effect is a class field initialized from a constructor parameter property, which a compiler-flag default silently broke during the Angular 22 upgrade (see below). `src/app/store/fan-art.spec.ts`, `bird-card-detail.component.spec.ts` and `search.component.spec.ts` cover the Fan Art Pack filter and detail section; the two component specs are the first to render or construct a component outside the store, and they are why the coverage figure now includes component files. `search.component.spec.ts` also renders the real search template, to cover the toggle's keyboard handling. `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`. 259 specs in total.
 
 These specs deliberately **pin current behaviour, including where it is wrong**. Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change. Don't "fix" a failing spec by loosening the assertion — work out which side is wrong first.
 
@@ -39,10 +39,10 @@ These specs deliberately **pin current behaviour, including where it is wrong**.
 
 Angular schematics are configured with `skipTests: true`, so generated components come without specs.
 
-The Karma specs do not render the app shell. A green suite plus a green AOT build **does not** mean the page works — the upgrade below produced exactly that state while serving a blank page. The browser smoke tests in [e2e/](e2e/README.md) close that gap: Playwright loads the `build-pages` output under `/wingsearch/`, served the way GitHub Pages serves it (`e2e/pages-server.mjs`, `404.html` fallback with status 404 included), at 1280×800 and 390×844, and checks cards render, search, a filter, the card dialog, a `/card/<id>` deep link and a language switch. Every test also fails on an uncaught error, a console error, a failed request for the site's own files, or an analytics request that was not blocked. In CI they run after the build, so the deploy cannot run when they fail. Locally:
+The Karma specs do not render the app shell. A green suite plus a green AOT build **does not** mean the page works — the upgrade below produced exactly that state while serving a blank page. The browser smoke tests in [e2e/](e2e/README.md) close that gap: Playwright loads the `build-pages` output under `/wingsearch/`, served the way GitHub Pages serves it (`e2e/pages-server.mjs`, `404.html` fallback with status 404 included), at 1280×800 and 390×844, and checks cards render, the cookie banner (nothing reaches an analytics host before an answer; Accept requests the GA4 tag once, Decline requests nothing), search, a filter, the card dialog, a `/card/<id>` deep link and a language switch. Every test also fails on an uncaught error, a console error, a failed request for the site's own files, or an analytics request that was not blocked. In CI they run after the build, so the deploy cannot run when they fail. Locally:
 
 ```bash
-npm run build-pages && npm run test:e2e   # 12 tests, ~3 s locally once built (~9 s with CI=1, 2 workers)
+npm run build-pages && npm run test:e2e   # 18 tests, ~3 s locally once built (~9 s with CI=1, 2 workers)
 ```
 
 Reintroducing the upgrade's class-field bug in `AppEffects`, or renaming the root component's selector (which the Karma suite does not notice), turns all 12 red with the error in the output. Still serve the real artifact and look at it before shipping anything that touches bootstrap, module providers, or a compiler flag — the tests check behaviour, not looks:
@@ -239,7 +239,14 @@ The dialog contributes no surface of its own — the card art is the dialog — 
 
 ### Cookies, consent, and preferences
 
-`CookiesService.setCookie` is a no-op unless the `consent` cookie is `'1'` (`ConsentComponent` sets it). Preferences persisted as cookies: `language`, `assetPack`, and `expansion.<core|european|oceania|asia|americas|promoAsia|promoCA|promoEurope|promoNZ|promoUK|promoUS>` (`'0'` means off; *absent* means on, hence the `!== '0'` checks). Initial state is read from cookies in three places — `initialState`, `AppEffects`, and the `SearchComponent` constructor — keep them in sync when adding a preference.
+`CookiesService.setCookie` is a no-op until the cookie banner has been answered, either way: `hasConsent()` is true for a `consent` cookie of `granted`, `denied`, or the old banner's `1`. Preferences persisted as cookies: `language`, `assetPack`, and `expansion.<core|european|oceania|asia|americas|promoAsia|promoCA|promoEurope|promoNZ|promoUK|promoUS>` (`'0'` means off; *absent* means on, hence the `!== '0'` checks). Initial state is read from cookies in three places — `initialState`, `AppEffects`, and the `SearchComponent` constructor — keep them in sync when adding a preference.
+
+Google Analytics is not in `index.html`. [src/app/analytics.service.ts](src/app/analytics.service.ts) owns it and the decision: until `consent=granted` it requests nothing from Google and pushes nothing to `dataLayer`, and on accept it loads the GA4 id `G-G2MRDF5R18` with the standard gtag snippet. The things worth knowing before touching it:
+
+- **`consent=1` is not a yes.** It is what the old one-button "I understand" banner stored, which offered no way to decline, so those visitors are asked once more; it still counts as an answer for saving preferences. The choice is written on the base path (`/wingsearch/`), not the page's directory — the old cookie, written without a path, could land on `/wingsearch/card`, so `getCookies` returns every copy and the reader prefers a `granted`/`denied` one.
+- **gtag commands must be pushed as an `arguments` object.** gtag.js runs a `dataLayer` entry as a command only if it is one; a plain array is read as a call to a method named by its first element and dropped silently. The Angular 22 upgrade turned it into a rest-parameter array and every engagement event was lost until this was found. A spec pins it.
+- **Specs must never load the real script.** It is appended through the `GTAG_LOADER` token, which specs replace with a spy; the real one would make the test browser fetch gtag.js from Google.
+- `TranslatePipe` keeps its lookup in a signal. The banner is usually on screen before the language file arrives and calls `transform()` from a method, so a plain field left it in English.
 
 ### Cards size their own typography with container queries
 
@@ -295,6 +302,16 @@ Two consequences that have already bitten once each:
 - **`ngsw-config.json` must cover `/media/**` as well as `/assets/**`.** It didn't, so the service worker cached 824 kB of files the app never asks for while the fonts and backgrounds it does ask for stayed uncached — the PWA lost its title font and backgrounds offline.
 
 The remaining `media/` residue is 13 files (~776 kB) that only stylesheets reference. Their `assets/` twins still ship, unrequested; that is ~270 kB of artifact and no download, and it is left alone on purpose, because excluding them would turn a future `<img src="assets/background.webp">` into a production 404.
+
+### The Fan Art Pack
+
+Not to be confused with the asset packs below. The Fan Art Pack is a product Stonemaier sells: 255 alternate-art cards, one per bird, for birds of the base game, European, Oceania and Asia. `wingspan-card-list.xlsx` records it on the regular bird's row (`Fan Art Pack?`, `Fan Art flavor text`, `Fan art beak direction`), so it ships in `master.json` and there is no separate card. Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
+
+- The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest: bonus cards pass, hummingbirds do not. Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it. `displayedStats.fanArtCards` is the count on its toggle.
+- The bird detail shows the Fan Art flavour text, and both beak directions where they score differently: 40 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.
+- The beak filter keeps reading the regular card's `Beak direction` whether the Fan Art filter is on or not. A player may own the Fan Art card and still be holding the regular one; the detail says which way each faces.
+- The flavour text exists in English only. The i18n workbooks have no column for it.
+- `OnPush` is Angular 22's default, so the detail dialog's derived values are getters over `data.card`: `DisplayComponent` reuses an open dialog by replacing `data`, and anything computed once in `ngOnInit` would describe the previous bird.
 
 ### Asset packs (hidden feature)
 
