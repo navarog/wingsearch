@@ -3,6 +3,7 @@ import * as appActions from './app.actions'
 import { AppState, BirdCard, isBirdCard, isBonusCard, isHummingbirdCard, isRulingCard, SearchQuery } from './app.interfaces'
 import { bonusSearchMap } from './bonus-search-map'
 import DeJson from '../../assets/data/i18n/de.json'
+import FrJson from '../../assets/data/i18n/fr.json'
 
 /**
  * What the reducer does with a search read as a sentence (the parser itself is in sentence-search.spec.ts).
@@ -46,6 +47,8 @@ const toGerman = (state: AppState): AppState =>
     appReducer(state, appActions.setLanguage({ payload: DeJson, language: 'de', expansion: FORM.expansion } as any))
 
 const german = toGerman(initialState)
+
+const french = appReducer(initialState, appActions.setLanguage({ payload: FrJson, language: 'fr', expansion: FORM.expansion } as any))
 
 const searchFrom = (state: AppState, main: string, overrides: Partial<SearchQuery> = {}): AppState =>
     appReducer(state, appActions.search(formQuery(main, overrides)))
@@ -200,6 +203,42 @@ describe('a search read as a sentence', () => {
             expect(birdsOf(foods).some(card => !!card.Fish || !!card.Rodent)).toBeFalse()
         })
 
+        it('shows the birds that have what is asked for after `with` or a verb, not the ones without it', () => {
+            const nests = search('birds without a bowl nest and with a cavity nest')
+            const foods = search('birds that don\'t eat fish and eat rodents')
+            const seeds = search('no fish and eats seeds')
+            const either = search('wetland birds without fish or with rodents')
+
+            expect(labelsOf(nests)).toEqual(['not bowl nest', 'cavity nest'])
+            expect(birdsOf(nests).length).toBe(151)
+            expect(birdsOf(nests).every(card => card['Nest type'] === 'cavity')).toBeTrue()
+            expect(labelsOf(foods)).toEqual(['no fish', 'eats rodent'])
+            expect(birdsOf(foods).length).toBe(80)
+            expect(birdsOf(foods).every(card => !card.Fish && !!card.Rodent)).toBeTrue()
+            expect(labelsOf(seeds)).toEqual(['no fish', 'eats seed'])
+            expect(birdsOf(seeds).length).toBe(283)
+            expect(birdsOf(seeds).every(card => !card.Fish && !!card.Seed)).toBeTrue()
+            expect(labelsOf(either)).toEqual(['Wetland', 'no fish', 'eats rodent'])
+            expect(birdsOf(either).length).toBe(29)
+            expect(birdsOf(either).every(card => !!card.Wetland && !card.Fish && !!card.Rodent)).toBeTrue()
+        })
+
+        it('reads a preposition said again as wanted after and, and as left out after or', () => {
+            const and = search('not in the forest and in the wetland')
+            const or = search('not in the forest or in the wetland')
+            const expansions = search('birds not from oceania and from the european expansion')
+
+            expect(labelsOf(and)).toEqual(['not Forest', 'Wetland'])
+            expect(birdsOf(and).length).toBe(230)
+            expect(birdsOf(and).every(card => !card.Forest && !!card.Wetland)).toBeTrue()
+            expect(labelsOf(or)).toEqual(['not Forest', 'not Wetland'])
+            expect(birdsOf(or).length).toBe(114)
+            expect(birdsOf(or).some(card => !!card.Forest || !!card.Wetland)).toBeFalse()
+            expect(labelsOf(expansions)).toEqual(['not Oceania expansion', 'European expansion'])
+            expect(birdsOf(expansions).length).toBe(81)
+            expect(birdsOf(expansions).every(card => card.Set === 'european')).toBeTrue()
+        })
+
         it('knows the ground nest in a list of nests, where the word nest is said once', () => {
             const either = search('birds with ground or platform nests')
             const neither = search('without ground or cavity nests')
@@ -224,6 +263,25 @@ describe('a search read as a sentence', () => {
             expect(labelsOf(points)).toEqual(['points 5–7', 'Forest'])
             expect(birdsOf(points).length).toBe(102)
             expect(birdsOf(points).every(card => card['Victory points'] >= 5 && card['Victory points'] <= 7 && !!card.Forest)).toBeTrue()
+        })
+
+        it('reads a range with the unit on both numbers as that one range', () => {
+            const byPanel = search('', { wingspan: { min: 30, max: 50 }, stats: { ...FORM.stats, bonuses: false, hummingbirds: false } })
+
+            expect(cardsOf(byPanel).length).toBe(177)
+            ;[
+                'between 30cm and 50cm', 'wingspan between 30cm and 50cm', 'from 30cm to 50cm', 'birds with a wingspan of 30cm to 50cm',
+                '30cm-50cm', 'wingspan 30cm - 50cm', '30 cm to 50 cm', 'between 30 and 50 cm',
+            ].forEach(typed => {
+                expect([typed, labelsOf(search(typed))]).toEqual([typed, ['30–50 cm']])
+                expect([typed, idsOf(search(typed))]).toEqual([typed, idsOf(byPanel)])
+            })
+            expect(labelsOf(search('between 5 points and 7 points'))).toEqual(['points 5–7'])
+            expect(idsOf(search('between 5 points and 7 points'))).toEqual(idsOf(search('5 to 7 points')))
+            expect(birdsOf(search('between 5 points and 7 points')).length).toBe(217)
+            expect(labelsOf(search('2 eggs to 4 eggs'))).toEqual(['eggs 2–4'])
+            expect(idsOf(search('2 eggs to 4 eggs'))).toEqual(idsOf(search('2 to 4 eggs')))
+            expect(birdsOf(search('2 eggs to 4 eggs')).length).toBe(571)
         })
 
         it('turns a negated comparison round', () => {
@@ -600,6 +658,52 @@ describe('a search read as a sentence', () => {
 
             expect(cardsOf(state).length).toBe(2)
             expect(state.understood).toBeNull()
+        })
+
+        // The negations and the words that end one's reach are English, and are read in every language; the
+        // list is pinned against the parser's own in sentence-search.spec.ts. What German and French add is
+        // their power titles, which are items of a list like any other.
+        const ENDING = [
+            'eat', 'eats', 'need', 'needs', 'are', 'is', 'do', 'does', 'live', 'lives', 'have', 'has', 'with', 'that',
+            'go', 'goes', 'be', 'found', 'placed', 'played',
+        ]
+        const SITES: [string, AppState, string, string][] = [
+            ['English', initialState, 'brown', 'teal powers'],
+            ['German', german, 'Bei Aktivierung', 'Am Rundenende'],
+            ['French', french, 'ACTIVATION', 'FIN DE MANCHE'],
+        ]
+
+        SITES.forEach(([language, site, brown, teal]) => {
+            it(`does not carry a negation past with, a verb or that on the ${language} site`, () => {
+                const foods = ENDING.filter(word => {
+                    const state = searchFrom(site, `no fish and ${word} rodents`)
+                    return JSON.stringify(labelsOf(state)) !== JSON.stringify(['no fish', 'eats rodent'])
+                        || birdsOf(state).some(card => !!card.Fish || !card.Rodent)
+                })
+                const titles = ENDING.filter(word => {
+                    const state = searchFrom(site, `not ${brown} or ${word} ${teal}`)
+                    return JSON.stringify(labelsOf(state)) !== JSON.stringify(['not brown power', 'teal power'])
+                        || birdsOf(state).some(card => card.Color !== 'teal')
+                })
+                const wanted = searchFrom(site, `not ${brown} and with ${teal}`)
+                const leftOut = searchFrom(site, `not ${brown} or ${teal}`)
+
+                expect(foods).toEqual([])
+                expect(titles).toEqual([])
+                expect(birdsOf(searchFrom(site, 'birds that don\'t eat fish and eat rodents')).length).toBe(80)
+                expect(birdsOf(wanted).length).toBe(63)
+                expect(labelsOf(leftOut)).toEqual(['not brown power', 'not teal power'])
+                expect(birdsOf(leftOut).some(card => ['brown', 'teal'].includes(card.Color))).toBeFalse()
+            })
+
+            it(`reads a range with the unit on both numbers on the ${language} site`, () => {
+                ;['between 30cm and 50cm', '30cm-50cm', '30 cm - 50 cm'].forEach(typed => {
+                    const state = searchFrom(site, typed)
+
+                    expect([typed, labelsOf(state)]).toEqual([typed, ['30–50 cm']])
+                    expect([typed, birdsOf(state).length]).toEqual([typed, 177])
+                })
+            })
         })
 
         it('does not know the German titles in English', () => {

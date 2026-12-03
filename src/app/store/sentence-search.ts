@@ -98,8 +98,8 @@ const COMPARE_AFTER: { [key: string]: string } = {
 
 type RangeKind = 'eggs' | 'points' | 'wingspan' | 'foodCost'
 
-// Units that follow a number: `5 points`, `30 cm`.
-const UNITS: { [key in RangeKind]: string } = {
+// Units that follow a number: `5 points`, `30 cm`. Exported for the spec, which tries every one of them.
+export const UNITS: { [key in RangeKind]: string } = {
     points: 'point, points, pt, pts, vp, vps, victory point, victory points',
     eggs: 'egg, eggs, egg limit, egg capacity',
     wingspan: 'cm, centimeter, centimeters, centimetre, centimetres, cm wingspan, wingspan',
@@ -232,14 +232,21 @@ const NEGATIONS = [
 const CONNECTORS = ['and', 'or']
 const LISTED_NOUNS = ['bird', 'birds', 'card', 'cards', 'ones']
 
+// What else may stand between two items for the second to be under the first one's `not`: an article
+// (`without a bowl or a cavity nest`) and, after `or`, a preposition said again (`not from oceania or
+// from europe`). See `carries`.
+const ARTICLES = ['a', 'an', 'the', 'any', 'their']
+const PREPOSITIONS = ['in', 'from', 'of', 'part']
+
 // A text longer than this is not read. Nobody types a sentence of a hundred words, but a pasted page is
 // that long, and it is left to the text search exactly as before. A number stuck to its unit counts as
 // two (`40cm`), and a sentence that names twelve filters has 44. Reading 100 words takes under 10 ms.
 const MAX_WORDS = 100
 
 // Words a negation reaches across: `don't eat fish`, `not from the base game`. Any other word ends its reach,
-// so `non-predator wetland birds` is not about the wetland.
-const FILLER = [
+// so `non-predator wetland birds` is not about the wetland. Exported for the spec, which tries every one of
+// them between two items of a list; see `carries` for which of them a negation is carried over.
+export const FILLER = [
     'a', 'an', 'the', 'in', 'their', 'eat', 'eats', 'need', 'needs', 'are', 'is', 'do', 'does', 'live', 'lives',
     'any', 'of', 'have', 'has', 'with', 'from', 'that', 'part', 'go', 'goes', 'be', 'found', 'placed', 'played',
 ]
@@ -282,8 +289,10 @@ const split = (folded: string): string[] => folded
     .replace(/[’`´]/g, '\'')
     .replace(/≥/g, '>=')
     .replace(/≤/g, '<=')
-    // A dash between two numbers is a range: `50-75cm` is `50 to 75 cm`.
+    // A dash between two numbers is a range: `50-75cm` is `50 to 75 cm`. So is one between a number's
+    // unit, of one or two words, and the next number: `30cm-50cm`, `5 victory points - 7 victory points`.
     .replace(/(\d)\s*[-–—]\s*(?=\d)/g, '$1 to ')
+    .replace(/(\d\s*\p{L}+(?: \p{L}+)?)\s*[-–—]\s*(?=\d)/gu, '$1 to ')
     .replace(/(\d)(?=[^\d\s.,])/g, '$1 ')
     .replace(/([^\d\s.,])(?=\d)/g, '$1 ')
     .replace(/[^\p{L}\p{N}+<>=' ]+/gu, ' ')
@@ -440,8 +449,9 @@ const measurePhrase = (tokens: Token[], from: number, found: Measure, negated: b
  * A number and what it measures, starting at `at`: `at least 5 points`, `5+ points`, `2 points or less`,
  * `wingspan over 100 cm`, `egg limit of 6`, `worth 5 or more`, `costs 1` (before a food), `between 50 and
  * 75 cm`, `50 to 75 cm`, `from 5 to 7 points` (and `50-75cm`, which `split` has turned into `50 to 75 cm`),
- * and `under 30` -- a compared number of 10 or more can only be centimetres, since nothing else on a card
- * goes that high.
+ * the same with the unit on both numbers (`between 30cm and 50cm`, `2 eggs to 4 eggs`, `30cm-50cm`), and
+ * `under 30` -- a compared number of 10 or more can only be centimetres, since nothing else on a card goes
+ * that high.
  */
 const numberPhrase = (tokens: Token[], at: number, afterPowerVerb: boolean): Measure => {
     let next = at
@@ -460,14 +470,19 @@ const numberPhrase = (tokens: Token[], at: number, afterPowerVerb: boolean): Mea
     const opener = free(tokens[next]) && ['between', 'from'].includes(tokens[next].word) ? tokens[next].word : null
     const first = opener ? next + 1 : next
     const low = numberAt(tokens, first)
-    const joiner = free(tokens[first + 1]) ? tokens[first + 1].word : null
-    const high = low !== null ? numberAt(tokens, first + 2) : null
-    if (high !== null && (joiner === 'to' || (opener === 'between' && joiner === 'and'))) {
-        const unit = phraseAt(tokens, first + 3, UNIT_TABLE, 2)
-        const of = unit ? unit.value : kind || (high >= 10 ? 'wingspan' : null)
+    // The unit may be written on both numbers (`between 30cm and 50cm`) or on the first alone (`30cm to 50`).
+    const lowUnit = low !== null ? phraseAt(tokens, first + 1, UNIT_TABLE, 2) : null
+    const joinerAt = first + 1 + (lowUnit ? lowUnit.length : 0)
+    const joiner = free(tokens[joinerAt]) ? tokens[joinerAt].word : null
+    const high = low !== null ? numberAt(tokens, joinerAt + 1) : null
+    const highUnit = high !== null ? phraseAt(tokens, joinerAt + 2, UNIT_TABLE, 2) : null
+    // Two different units are two numbers, not the ends of one range: `5 points to 7 eggs`.
+    const oneUnit = !lowUnit || !highUnit || lowUnit.value === highUnit.value
+    if (high !== null && oneUnit && (joiner === 'to' || (opener === 'between' && joiner === 'and'))) {
+        const of = highUnit ? highUnit.value : lowUnit ? lowUnit.value : kind || (high >= 10 ? 'wingspan' : null)
         if (!of) return null
         // What a power does is passed over whole, so that `lay 2 to 3 eggs` does not leave `3 eggs` behind.
-        const end = first + 3 + (unit ? unit.length : 0)
+        const end = joinerAt + 2 + (highUnit ? highUnit.length : 0)
         return { end, kind: aboutPower(of) ? null : of, low: Math.min(low, high), high: Math.max(low, high) }
     }
     if (opener === 'between') return null
@@ -521,7 +536,7 @@ const reachBack = (tokens: Token[], at: number, wanted: string[]): number => {
 const kindOf = (filter: Filter): string =>
     ['habitat', 'food', 'nest', 'color', 'expansion', 'bonus'].find(key => filter[key] !== undefined) || null
 
-// A word that can stand between two items of a list.
+// A word that can stand between two items of a list, for telling that `ground` is listed with nests.
 const joining = (token: Token): boolean =>
     free(token) && (CONNECTORS.includes(token.word) || FILLER.includes(token.word) || LISTED_NOUNS.includes(token.word))
 
@@ -532,6 +547,28 @@ const joining = (token: Token): boolean =>
 const joins = (tokens: Token[], from: number, to: number): boolean => {
     const between = tokens.slice(from, to)
     return between.every(joining) && (between.some(token => CONNECTORS.includes(token.word)) || !!tokens[from - 1]?.comma)
+}
+
+/**
+ * Whether a negation in front of one item holds for the next one too, given the words from `from` up to
+ * `to` that stand between them. It does while the list is bare: `and`, `or` or a comma, with nothing else
+ * but an article or the noun (`without bowl or cavity nests`, `no fish, rodents or seeds`, `not oceania
+ * birds or european birds`). After `or` a preposition may be said again: `not from oceania or from europe`
+ * leaves out both.
+ *
+ * Every other word ends the negation's reach, because the next item then comes with words of its own that
+ * say how it is meant. That is `with`, a verb or `that` -- `without a bowl nest and with a cavity nest`,
+ * `don't eat fish and eat rodents`, `not brown and have a pink power` -- and, after `and` or a comma, a
+ * preposition: `not in the forest and in the wetland` asks for the wetland. These are the same words a
+ * negation is looked for across (`FILLER`): `don't eat fish` reaches its fish over `eat`, and for that
+ * very reason an `eat` that comes after the fish starts something new.
+ */
+const carries = (tokens: Token[], from: number, to: number): boolean => {
+    const between = tokens.slice(from, to)
+    const or = between.some(token => token.word === 'or')
+    return between.every(token => free(token) && (CONNECTORS.includes(token.word) || ARTICLES.includes(token.word)
+            || LISTED_NOUNS.includes(token.word) || (or && PREPOSITIONS.includes(token.word))))
+        && (between.some(token => CONNECTORS.includes(token.word)) || !!tokens[from - 1]?.comma)
 }
 
 interface Found {
@@ -614,7 +651,7 @@ const readTokens = (tokens: Token[], vocabulary: Vocabulary, asText: string[]): 
         if (filter.range) {
             // `not cheap` has no filter to become, so it is left to the text rather than read as `cheap`,
             // and so is what it is listed with: `not cheap or small`.
-            if (reachBack(tokens, at, NEGATIONS) >= 0 || (ruledOut >= 0 && joins(tokens, ruledOut, at))) {
+            if (reachBack(tokens, at, NEGATIONS) >= 0 || (ruledOut >= 0 && carries(tokens, ruledOut, at))) {
                 ruledOut = end
                 continue
             }
@@ -629,7 +666,7 @@ const readTokens = (tokens: Token[], vocabulary: Vocabulary, asText: string[]): 
         const negatable = !filter.type && !filter.beak && !filter.fanArt && filter.nest !== 'none' && filter.color !== 'none'
         const negatedFrom = negatable ? reachBack(tokens, at, NEGATIONS) : -1
         // A negation holds for the rest of its list: `not oceania or european` leaves out both.
-        const listed = negatable && negatedFrom < 0 && !!last && last.not && last.kind === kind && joins(tokens, last.end, at)
+        const listed = negatable && negatedFrom < 0 && !!last && last.not && last.kind === kind && carries(tokens, last.end, at)
         const not = negatedFrom >= 0 || listed
         const onlyFrom = filter.habitat && !not ? reachBack(tokens, at, ['only']) : -1
         const onlyAfter = filter.habitat && !not && onlyFrom < 0 && free(tokens[end]) && tokens[end].word === 'only'

@@ -8,7 +8,7 @@ import DeJson from '../../assets/data/i18n/de.json'
 import FrJson from '../../assets/data/i18n/fr.json'
 
 /**
- * How well the search answers a sentence, measured through the reducer on 384 queries, before and after
+ * How well the search answers a sentence, measured through the reducer on 398 queries, before and after
  * a search could be read as one (see sentence-search.ts).
  *
  * **Every query here was written by a language model. None comes from a player.** The numbers say how
@@ -25,11 +25,14 @@ import FrJson from '../../assets/data/i18n/fr.json'
  *     chip labels in the translation files). Measured once before anything was changed for it: nDCG@10
  *     0.734, nothing relevant in the first ten for 16 of 80. Six general fixes followed from reading its
  *     failures, so the figures below are no longer blind.
- *   - `followup` (28): written after a review found wrong readings, with the parser in view, one or more
+ *   - `followup` (42): written after a review found wrong readings, with the parser in view, one or more
  *     for each: a negation that has to reach every item of a list (`except oceania and european`), a range
  *     written `50-75cm` or `5 to 7 points`, two colours joined by words that are also in a card's name
  *     (`pink and white powers`), a negated comparison (`not under 30cm`), `ground` in a list of nests.
- *     Every one showed nothing before. Like `new`, they show those cases work and cannot show more.
+ *     The last 14 came from a second review: a negation that must not reach past `with` or a verb
+ *     (`without a bowl nest and with a cavity nest`), and a range with the unit on both numbers
+ *     (`between 30cm and 50cm`). Every one showed nothing before. Like `new`, they show those cases
+ *     work and cannot show more.
  *
  * For each query `relevant` lists the right cards by grade: 2 for the card that was meant, 1 for a card
  * that fits. For a filter sentence that is every card with those properties, read off the card data; for
@@ -60,7 +63,7 @@ import FrJson from '../../assets/data/i18n/fr.json'
  *   | lab-heldout          | 75  | 0.245       | 0.659 | 53                      | 19    |
  *   | new                  | 48  | 0.009       | 0.965 | 46                      | 0     |
  *   | blind                | 80  | 0.200       | 0.786 | 63                      | 14    |
- *   | followup             | 28  | 0.000       | 1.000 | 28                      | 0     |
+ *   | followup             | 42  | 0.000       | 1.000 | 42                      | 0     |
  *
  * What it does not do: a sentence about what a power does is still a text search for its words, a vague
  * wish (`good early game birds`) is not understood at all, and German and French sentences are no better
@@ -161,8 +164,8 @@ describe('the search on the sentence query sets', () => {
     it('has the five sets, and a frozen result for every query', () => {
         const count = (set: string) => inSet(set).length
 
-        expect(['lab-dev', 'lab-heldout', 'new', 'blind', 'followup'].map(count)).toEqual([153, 75, 48, 80, 28])
-        expect(rows.length).toBe(384)
+        expect(['lab-dev', 'lab-heldout', 'new', 'blind', 'followup'].map(count)).toEqual([153, 75, 48, 80, 42])
+        expect(rows.length).toBe(398)
         expect(rows.every(row => Array.isArray(row.before))).toBeTrue()
         expect(rows.every(row => gradesOf(row.query).size > 0)).toBeTrue()
     })
@@ -274,7 +277,7 @@ describe('the search on the sentence query sets', () => {
 
             expect(ndcgBefore).toBe(0)
             expect(ndcgAfter).toBeGreaterThanOrEqual(1 - 1e-9)
-            expect([emptyBefore, emptyAfter]).toEqual([28, 0])
+            expect([emptyBefore, emptyAfter]).toEqual([42, 0])
         })
 
         it('the ones written after the review show the cards asked for and no other bird', () => {

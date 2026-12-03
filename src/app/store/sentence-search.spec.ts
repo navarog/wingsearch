@@ -1,5 +1,7 @@
 import { SearchQuery } from './app.interfaces'
-import { Filter, narrowQuery, nameIndex, Phrase, sentenceReader, stem, stillTyped, SYNONYMS, tokenize } from './sentence-search'
+import {
+    FILLER, Filter, narrowQuery, nameIndex, Phrase, sentenceReader, stem, stillTyped, SYNONYMS, tokenize, UNITS,
+} from './sentence-search'
 
 /**
  * The parser on its own: plain functions, no store. What the reducer does with a reading -- when it is
@@ -55,6 +57,15 @@ describe('reading a search as a sentence', () => {
             expect(tokenize('5-7 points')).toEqual(['5', 'to', '7', 'points'])
             expect(tokenize('wingspan 50–75cm')).toEqual(['wingspan', '50', 'to', '75', 'cm'])
             expect(tokenize('pink-eared duck')).toEqual(['pink', 'eared', 'duck'])
+        })
+
+        it('reads a dash between a number\'s unit and the next number as `to` as well', () => {
+            expect(tokenize('30cm-50cm')).toEqual(['30', 'cm', 'to', '50', 'cm'])
+            expect(tokenize('30 cm – 50 cm')).toEqual(['30', 'cm', 'to', '50', 'cm'])
+            expect(tokenize('5 victory points - 7 victory points')).toEqual(['5', 'victory', 'points', 'to', '7', 'victory', 'points'])
+            // Not after a word that no number stands in front of, and not three words on.
+            expect(tokenize('top-10 birds')).toEqual(['top', '10', 'birds'])
+            expect(tokenize('2 birds of prey - 5 points')).toEqual(['2', 'birds', 'of', 'prey', '5', 'points'])
         })
 
         it('reads a letter and an accent typed after it as one letter, not as the end of a word', () => {
@@ -272,6 +283,79 @@ describe('reading a search as a sentence', () => {
             expect(reader.read('5 to 7 points').phrases.map(phrase => phrase.words)).toEqual(['5 to 7 points'])
         })
 
+        describe('a range with the unit on both numbers', () => {
+            // Two numbers that fit each thing a number can measure.
+            const ENDS: { [kind: string]: [number, number] } = { wingspan: [30, 50], points: [5, 7], eggs: [2, 4], foodCost: [1, 2] }
+            const units = Object.entries(UNITS).flatMap(([kind, say]) =>
+                say.split(',').map((unit): [string, string] => [kind, unit.trim()]))
+
+            // The forms a player types, with the unit stuck to its number and apart from it.
+            const forms = (low: number, high: number, unit: string): string[] => [true, false].flatMap(stuck => {
+                const [first, second] = [low, high].map(n => stuck ? `${n}${unit}` : `${n} ${unit}`)
+                return [
+                    `between ${first} and ${second}`,
+                    `from ${first} to ${second}`,
+                    `${first} to ${second}`,
+                    `${first}-${second}`,
+                    `${first} - ${second}`,
+                    `${first}–${second}`,
+                    // The larger number first.
+                    `${second} to ${first}`,
+                    // The unit on the first number alone.
+                    `${first} to ${high}`,
+                    `between ${first} and ${high}`,
+                    `${first}-${high}`,
+                ]
+            })
+
+            it('knows the units it is tried with', () => {
+                expect(units.map(([, unit]) => unit)).toEqual([
+                    'point', 'points', 'pt', 'pts', 'vp', 'vps', 'victory point', 'victory points',
+                    'egg', 'eggs', 'egg limit', 'egg capacity',
+                    'cm', 'centimeter', 'centimeters', 'centimetre', 'centimetres', 'cm wingspan', 'wingspan',
+                    'food', 'food cost', 'food tokens',
+                ])
+            })
+
+            units.forEach(([kind, unit]) => {
+                it(`is one range for \`${unit}\`, however it is written`, () => {
+                    const [low, high] = ENDS[kind]
+                    const wrong = forms(low, high, unit).filter(text =>
+                        JSON.stringify(filtersOf(text)) !== JSON.stringify([{ range: kind, min: low, max: high }])
+                        || read(text)[1] !== '')
+
+                    expect(forms(low, high, unit).length).toBe(20)
+                    expect(wrong).toEqual([])
+                })
+            })
+
+            it('reads it inside a sentence, as one chip whose words are the whole range', () => {
+                each([
+                    ['between 30cm and 50cm', ['30–50 cm'], ''],
+                    ['wingspan between 30cm and 50cm', ['30–50 cm'], ''],
+                    ['birds with a wingspan of 30cm to 50cm', ['30–50 cm'], ''],
+                    ['wingspan 30cm - 50cm in the forest', ['30–50 cm', 'Forest'], ''],
+                    ['forest birds worth between 5 points and 7 points', ['Forest', 'points 5–7'], ''],
+                    ['wetland birds with 2 eggs to 4 eggs', ['Wetland', 'eggs 2–4'], ''],
+                ])
+                expect(reader.read('between 30cm and 50cm').phrases.map(phrase => phrase.words)).toEqual(['between 30 cm and 50 cm'])
+                expect(reader.read('30cm-50cm').phrases.map(phrase => phrase.words)).toEqual(['30 cm to 50 cm'])
+            })
+
+            it('keeps two numbers with different units, or joined by a bare `and`, as two numbers', () => {
+                each([
+                    ['5 points to 7 eggs', ['points = 5', 'eggs = 7'], ''],
+                    ['between 2 eggs and 5 points', ['eggs = 2', 'points = 5'], ''],
+                    ['2 eggs and 5 points', ['eggs = 2', 'points = 5'], ''],
+                    ['30cm and 50cm', ['30 cm', '50 cm'], ''],
+                ])
+            })
+
+            it('still passes over what a power does', () => {
+                expect(read('lay 2 eggs to 4 eggs')[0]).toEqual([])
+            })
+        })
+
         it('takes a range of two numbers of 10 or more for centimetres, and leaves a smaller one alone', () => {
             each([
                 ['between 50 and 75', ['50–75 cm'], ''],
@@ -398,6 +482,118 @@ describe('reading a search as a sentence', () => {
                 ['non-forest wetland birds, grassland birds', ['not Forest', 'Wetland', 'Grassland'], ''],
                 ['european and not oceania', ['European expansion', 'not Oceania expansion'], ''],
             ])
+        })
+
+        describe('where a negation\'s reach ends in a list', () => {
+            // The words a negation is looked for across (`don't eat fish`), by what each does when it
+            // stands between two items instead.
+            const ARTICLES = ['a', 'an', 'the', 'any', 'their']
+            const PREPOSITIONS = ['in', 'from', 'of', 'part']
+            const ENDING = FILLER.filter(word => !ARTICLES.includes(word) && !PREPOSITIONS.includes(word))
+            const JOINERS = [' and ', ' or ', ', ']
+
+            // A list for each kind of thing a negation is carried between: the first item with its
+            // negation, the second, the first one's chip, and the second one's chip when it is wanted
+            // and when it is left out.
+            const LISTS: [string, string, string, string, string][] = [
+                ['no fish', 'rodents', 'no fish', 'eats rodent', 'no rodent'],
+                ['without a bowl nest', 'cavity nests', 'not bowl nest', 'cavity nest', 'not cavity nest'],
+                ['not brown', 'pink powers', 'not brown power', 'pink power', 'not pink power'],
+                ['not oceania', 'european', 'not Oceania expansion', 'European expansion', 'not European expansion'],
+                ['not forest', 'wetland', 'not Forest', 'Wetland', 'not Wetland'],
+                ['not predators', 'flocking', 'not predator', 'flocking', 'not flocking'],
+            ]
+
+            // The sentences of every list with `word` between the items that do not read as `carried` says.
+            const misread = (word: string, joiners: string[], carried: boolean): string[] =>
+                LISTS.flatMap(([first, second, chip, wanted, leftOut]) => joiners
+                    .map(joiner => `${first}${joiner}${word} ${second}`)
+                    .filter(text => JSON.stringify(read(text)[0]) !== JSON.stringify([chip, carried ? leftOut : wanted])))
+
+            it('knows the words that end it', () => {
+                expect(ENDING).toEqual([
+                    'eat', 'eats', 'need', 'needs', 'are', 'is', 'do', 'does', 'live', 'lives', 'have', 'has', 'with', 'that',
+                    'go', 'goes', 'be', 'found', 'placed', 'played',
+                ])
+            })
+
+            ENDING.forEach(word => {
+                it(`ends at \`${word}\`, after and, or and a comma, for every kind of thing`, () => {
+                    expect(misread(word, JOINERS, false)).toEqual([])
+                })
+            })
+
+            ARTICLES.forEach(word => {
+                it(`does not end at the article \`${word}\``, () => {
+                    expect(misread(word, JOINERS, true)).toEqual([])
+                })
+            })
+
+            PREPOSITIONS.forEach(word => {
+                it(`ends at the preposition \`${word}\` after and or a comma, and not after or`, () => {
+                    expect(misread(word, [' or '], true)).toEqual([])
+                    expect(misread(word, [' and ', ', '], false)).toEqual([])
+                })
+            })
+
+            it('reads the item after `with` or a verb as wanted', () => {
+                each([
+                    ['birds without a bowl nest and with a cavity nest', ['not bowl nest', 'cavity nest'], ''],
+                    ['birds that don\'t eat fish and eat rodents', ['no fish', 'eats rodent'], ''],
+                    ['no fish and eats seeds', ['no fish', 'eats seed'], ''],
+                    ['wetland birds without fish or with rodents', ['Wetland', 'no fish', 'eats rodent'], ''],
+                    ['not brown and have a pink power', ['not brown power', 'pink power'], ''],
+                    ['birds that are not predators and are flocking', ['not predator', 'flocking'], ''],
+                ])
+                expect(filtersOf('birds without a bowl nest and with a cavity nest'))
+                    .toEqual([{ nest: 'bowl', not: true }, { nest: 'cavity' }])
+            })
+
+            it('reads a preposition said again as one list after or, and as something new after and', () => {
+                each([
+                    ['not from oceania or from europe', ['not Oceania expansion', 'not European expansion'], ''],
+                    ['not in the forest or in the wetland', ['not Forest', 'not Wetland'], ''],
+                    ['not in the forest and in the wetland', ['not Forest', 'Wetland'], ''],
+                    ['birds not from oceania and from the european expansion', ['not Oceania expansion', 'European expansion'], ''],
+                    ['not in the forest, in the wetland', ['not Forest', 'Wetland'], ''],
+                ])
+            })
+
+            it('starts a list of its own after the word that ended the first', () => {
+                each([
+                    ['no fish and eats seeds or rodents', ['no fish', 'eats seed', 'eats rodent'], ''],
+                    ['no fish or seeds and eats rodents', ['no fish', 'no seed', 'eats rodent'], ''],
+                    // A negation said again holds, whatever stands before it.
+                    ['no fish and with no rodents', ['no fish', 'no rodent'], ''],
+                    ['birds that neither eat fish nor eat rodents', ['no fish', 'no rodent'], ''],
+                ])
+            })
+
+            it('reads a size word after a verb, where a bare one is refused with the negated one', () => {
+                expect(read('forest birds not cheap and are small')[0]).toEqual(['Forest', '≤ 30 cm'])
+                expect(reader.read('forest birds not cheap and are small').refused).toEqual(['not', 'cheap', 'and', 'are'])
+                expect(read('forest birds not cheap and small')[0]).toEqual(['Forest'])
+            })
+
+            // The negations, `and`, `or` and these words are English in every language. What another
+            // language adds is its own labels, today the power titles, as items of such a list.
+            const TITLES: [string, string, string][] = [
+                ['German', 'Bei Aktivierung', 'Am Rundenende'],
+                ['French', 'ACTIVATION', 'FIN DE MANCHE'],
+            ]
+            TITLES.forEach(([language, brown, teal]) => {
+                const translated = sentenceReader(() => NAMES, { 'WHEN ACTIVATED': brown, 'ROUND END': teal })
+                const chips = (text: string) => translated.read(text).phrases.map(labelOf)
+
+                it(`ends at each of them before a ${language} power title too`, () => {
+                    const wrong = ENDING.flatMap(word => JOINERS.map(joiner => `not ${brown}${joiner}${word} ${teal}`))
+                        .filter(text => JSON.stringify(chips(text)) !== JSON.stringify(['not brown power', 'teal power']))
+
+                    expect(wrong).toEqual([])
+                    expect(chips(`not ${brown} or ${teal}`)).toEqual(['not brown power', 'not teal power'])
+                    expect(chips(`not ${brown} or the ${teal}`)).toEqual(['not brown power', 'not teal power'])
+                })
+            })
         })
 
         it('turns a negated comparison round', () => {
