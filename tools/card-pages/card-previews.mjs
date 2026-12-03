@@ -75,10 +75,10 @@ const FRAME_CSS = `
 #og-frame .og-fan { font-size: 28px; line-height: 1.2; margin-top: 6px; }
 #og-frame .og-body { margin-top: auto; background: #f5f6f1; border-radius: 14px; padding: 22px 28px 24px; color: #253a3a; }
 #og-frame .og-name {
-  font-family: CardenioModernBold, SiliciStrong, sans-serif; line-height: 1.05; color: #1e2b2b;
+  font-family: CardenioModernBold, AmaticSCBold, sans-serif; line-height: 1.05; color: #1e2b2b;
   max-height: 2.1em; overflow: hidden; overflow-wrap: anywhere;
 }
-#og-frame .og-latin { font-family: ThirstyRoughLt, serif; font-size: 34px; line-height: 1.15; margin-top: 4px; }
+#og-frame .og-latin { font-family: Yellowtail, serif; font-size: 34px; line-height: 1.15; margin-top: 4px; }
 #og-frame .og-latin:empty { display: none; }
 #og-frame .og-kind { font-size: 26px; line-height: 1.3; margin-top: 12px; }
 #og-frame .og-set { font-size: 26px; line-height: 1.3; }
@@ -116,7 +116,7 @@ const BASE = '/wingsearch/'
 // The font stylesheet styles.scss imports, and the font files it names. Nothing else goes out.
 export const FONT_HOSTS = /^https:\/\/(fonts\.googleapis\.com\/css2\?|fonts\.gstatic\.com\/)/
 // The faces the cards are set in. A preview drawn without them would quietly use a fallback.
-const CARD_FONTS = ['16px Jost', '16px "Open Sans"', '16px Pangolin', '16px CardenioModernBold', '16px ThirstyRoughLt']
+const CARD_FONTS = ['16px Jost', '16px "Open Sans"', '16px Pangolin', '16px CardenioModernBold', '16px Yellowtail']
 
 async function serveFromDisk(context, outDir) {
   const root = resolve(outDir)
