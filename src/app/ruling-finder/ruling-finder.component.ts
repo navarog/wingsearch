@@ -1,0 +1,135 @@
+import { Component, OnDestroy, computed, inject, signal } from '@angular/core'
+import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog'
+import { Router } from '@angular/router'
+import { Store } from '@ngrx/store'
+import { BirdCard, BonusCard } from '../store/app.interfaces'
+import { RULINGS_PATH, State } from '../store/router'
+import { RulingEntry, RulingSearchResult, cardName, rulingFinder } from '../store/ruling-finder'
+
+export const RULING_FINDER_TITLE_ID = 'ruling-finder-title'
+
+export interface RulingFinderData {
+  question: string
+}
+
+// How long the question has to rest before it is written into the address. Long enough that typing
+// does not rewrite the address at every letter (Safari allows 100 history changes in 30 seconds),
+// short enough that it is there by the time anybody copies the address or follows a link.
+export const ADDRESS_DELAY = 400
+
+/**
+ * The rules question page: a question in plain words, and under it the rulings the site holds that
+ * come closest to it (see store/ruling-finder.ts). Nothing here is written by the app: a result is
+ * a ruling as the card dialogs show it, the cards it is filed under, and its source.
+ *
+ * It is a dialog over the list, opened by RulingFinderLinkComponent from the address, so the page
+ * under it and the card search are left as they are. The question lives in the address (`?q=`),
+ * which is what a shared link, Back and Forward carry.
+ *
+ * The strings are English and not in the translation sheets: the rulings exist in English only, in
+ * every language of the site, like the headings above them in the card dialogs.
+ */
+@Component({
+  standalone: false,
+  selector: 'app-ruling-finder',
+  templateUrl: './ruling-finder.component.html',
+  styleUrls: ['./ruling-finder.component.scss']
+})
+export class RulingFinderComponent implements OnDestroy {
+  private store = inject<Store<State>>(Store)
+  private router = inject(Router)
+  private ref = inject<DialogRef<void>>(DialogRef)
+  private data = inject<RulingFinderData>(DIALOG_DATA)
+
+  readonly titleId = RULING_FINDER_TITLE_ID
+  // The widest general ruling reaches 315 cards; the rest are behind a button, as in the rulings view.
+  readonly CARD_LIMIT = 8
+
+  readonly examples = [
+    'Can the Bronzed Cowbird hold any eggs?',
+    'Does a bird with a star nest count for a goal that asks for a bowl nest?',
+    'Can I use a pink power on my own turn?',
+  ]
+
+  readonly question = signal(this.data.question)
+
+  // The cards of the language in use, so that a ruling's card links carry the names the list shows.
+  private readonly birdCards = this.store.selectSignal(({ app }) => app.birdCards)
+  private readonly bonusCards = this.store.selectSignal(({ app }) => app.bonusCards)
+  private readonly finder = computed(() => rulingFinder(this.birdCards(), this.bonusCards()))
+
+  /** What the question finds, or null while there is no question. */
+  readonly result = computed<RulingSearchResult | null>(() => {
+    const question = this.question().trim()
+    return question ? this.finder().search(question) : null
+  })
+
+  /** The general rulings whose whole card list has been asked for, by `entry.key`. */
+  readonly expanded = signal<ReadonlySet<number>>(new Set())
+
+  // The question the address holds, as far as this dialog knows. The address follows the typing a
+  // moment late, so an address that only repeats what was written to it must not undo the typing.
+  private written = this.data.question
+  private timer: ReturnType<typeof setTimeout>
+
+  get total(): number {
+    return this.finder().entries.length
+  }
+
+  onInput(value: string) {
+    this.question.set(value)
+    this.expanded.set(new Set())
+    clearTimeout(this.timer)
+    this.timer = setTimeout(() => this.writeAddress(), ADDRESS_DELAY)
+  }
+
+  ask(question: string, input: HTMLInputElement) {
+    this.onInput(question)
+    this.writeAddress()
+    input.focus()
+  }
+
+  /** Puts the question into the address, in place of the entry already there. */
+  writeAddress() {
+    clearTimeout(this.timer)
+    const q = this.question().trim()
+    if (q === this.written) return
+    this.written = q
+    this.router.navigate(['/' + RULINGS_PATH], { queryParams: q ? { q } : {}, replaceUrl: true })
+  }
+
+  /** The address changed under the open dialog: Back or Forward between two questions. */
+  showQuestion(question: string) {
+    if (question === this.written) return
+    clearTimeout(this.timer)
+    this.written = question
+    this.question.set(question)
+    this.expanded.set(new Set())
+  }
+
+  close() {
+    this.ref.close()
+  }
+
+  cardName(card: BirdCard | BonusCard): string {
+    return cardName(card)
+  }
+
+  shownCards(entry: RulingEntry): (BirdCard | BonusCard)[] {
+    return entry.general && !this.expanded().has(entry.key) ? entry.cards.slice(0, this.CARD_LIMIT) : entry.cards
+  }
+
+  hiddenCount(entry: RulingEntry): number {
+    return entry.cards.length - this.shownCards(entry).length
+  }
+
+  toggleCards(entry: RulingEntry) {
+    const expanded = new Set(this.expanded())
+    if (!expanded.delete(entry.key)) expanded.add(entry.key)
+    this.expanded.set(expanded)
+  }
+
+  ngOnDestroy() {
+    clearTimeout(this.timer)
+  }
+}

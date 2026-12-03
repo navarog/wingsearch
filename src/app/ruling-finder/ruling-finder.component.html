@@ -1,0 +1,106 @@
+<div class="finder-header">
+  <h2 [id]="titleId">Rules questions</h2>
+  <button mat-icon-button type="button" class="finder-close" aria-label="Close" (click)="close()">
+    <mat-icon>close</mat-icon>
+  </button>
+</div>
+
+<mat-form-field appAnalyticsEvent="Rules question" appearance="fill" class="finder-field">
+  <mat-label>Ask a rules question</mat-label>
+  <input #box matInput type="text" autocomplete="off" enterkeyhint="search" [value]="question()"
+    (input)="onInput(box.value)" (keydown.enter)="writeAddress()">
+  @if (question()) {
+    <button mat-icon-button matSuffix type="button" aria-label="Clear" (click)="onInput(''); box.focus()">
+      <mat-icon>close</mat-icon>
+    </button>
+  }
+  <mat-hint>In plain words, in English. Name the card if it is about one.</mat-hint>
+</mat-form-field>
+
+<div class="finder-body">
+  <!-- Always in the page, so that a screen reader is told when what it says changes. It is also how
+  the page tells the two kinds of result apart: rulings that are close to the question, and rulings
+  that are only the nearest by wording when none is close. -->
+  <div class="finder-status" role="status" [class.close]="result()?.close" [class.none]="result() && !result().close">
+    @if (result(); as page) {
+      @if (page.close) {
+        <p><strong>{{ page.hits.length === 1 ? 'The closest ruling.' : 'The ' + page.hits.length + ' closest rulings, best match first.' }}</strong>
+          Rulings this site already holds, not an answer to your question. A ruling can be older than a
+          newer reply from the publisher.</p>
+      } @else if (page.hits.length) {
+        <p><strong>No ruling on this site is close to this question.</strong>
+          {{ page.hits.length === 1 ? 'This is only the nearest by wording, and is' : 'These ' + page.hits.length + ' are only the nearest by wording, and are' }}
+          probably about something else.</p>
+      } @else {
+        <p><strong>No ruling on this site is close to this question.</strong>
+          Try the words printed on the card, or name the card.</p>
+      }
+    }
+  </div>
+
+  @if (result(); as page) {
+    @if (page.hits.length) {
+      <ol class="finder-results" [class.nearest]="!page.close"
+        [attr.aria-label]="page.close ? 'Closest rulings' : 'Nearest rulings by wording'">
+        @for (hit of page.hits; track hit.entry.key) {
+          <li class="ruling">
+            <div class="ruling-header">
+              <!-- A ruling written about cards is headed by those cards; a general one by its own
+              heading, which some are written in icons. -->
+              <h3>
+                @if (hit.entry.general) {
+                  <span [innerHTML]="hit.entry.name | iconize"></span>
+                } @else {
+                  @for (card of hit.entry.cards; track card.id) {
+                    <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
+                      routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize"></a>
+                  }
+                }
+              </h3>
+              <!-- The source as the card's dialog gives it: a link out, or a note where it is a rulebook. -->
+              @if (hit.entry.source.startsWith('http')) {
+                <a class="source" appAnalyticsEvent="Ruling source" [eventLabel]="hit.entry.id"
+                  [href]="hit.entry.source" target="_blank" rel="noopener noreferrer"
+                  aria-label="Source of this ruling, opens in a new tab">
+                  <mat-icon svgIcon="externalLink"></mat-icon>
+                </a>
+              } @else {
+                <span class="source" tabindex="0" role="img" [matTooltip]="hit.entry.source"
+                  [attr.aria-label]="'Source of this ruling: ' + hit.entry.source">
+                  <mat-icon svgIcon="externalLink"></mat-icon>
+                </span>
+              }
+            </div>
+            <div class="ruling-text" [innerHTML]="hit.entry.text | iconize | safe" appLinkWatcher></div>
+            @if (hit.entry.general && hit.entry.cards.length) {
+              <div class="ruling-cards">
+                <span class="label">Applies to:</span>
+                @for (card of shownCards(hit.entry); track card.id) {
+                  <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
+                    routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize"></a>
+                }
+                @if (hit.entry.cards.length > CARD_LIMIT) {
+                  <button type="button" class="more" (click)="toggleCards(hit.entry)">
+                    {{ hiddenCount(hit.entry) ? '+' + hiddenCount(hit.entry) + ' more cards' : 'Show fewer cards' }}
+                  </button>
+                }
+              </div>
+            }
+          </li>
+        }
+      </ol>
+    }
+  } @else {
+    <div class="finder-intro">
+      <p>Type a question about the rules of Wingspan. This page looks through the {{ total }} rulings
+        collected on this site and shows the closest ones, each with its cards and its source. It does
+        not write an answer of its own.</p>
+      <p class="examples-label">For example:</p>
+      <ul class="examples">
+        @for (example of examples; track example) {
+          <li><button type="button" (click)="ask(example, box)">{{ example }}</button></li>
+        }
+      </ul>
+    </div>
+  }
+</div>

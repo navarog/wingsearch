@@ -1,0 +1,248 @@
+import { ComponentFixture, TestBed, fakeAsync, tick } from '@angular/core/testing'
+import { NO_ERRORS_SCHEMA } from '@angular/core'
+import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog'
+import { provideLocationMocks } from '@angular/common/testing'
+import { Router, RouterModule, provideRouter } from '@angular/router'
+import { provideMockStore } from '@ngrx/store/testing'
+import { ADDRESS_DELAY, RulingFinderComponent } from './ruling-finder.component'
+import { ApplinkDirective } from '../applink.directive'
+import { IconizePipe } from '../iconize.pipe'
+import { SafePipe } from '../safe.pipe'
+import { initialState } from '../store/app.reducer'
+import { rulingFinder } from '../store/ruling-finder'
+import Fixture from '../store/ruling-finder.fixture.json'
+
+// The rules question page, rendered for real except for its Material parts: what it shows for a
+// question, and that everything it shows is a ruling's own text, cards and source.
+describe('RulingFinderComponent', () => {
+  let fixture: ComponentFixture<RulingFinderComponent>
+  let router: Router
+  const data = { question: '' }
+  const ref = jasmine.createSpyObj('DialogRef', ['close'])
+  const finder = rulingFinder(initialState.birdCards, initialState.bonusCards)
+  const iconize = new IconizePipe()
+
+  const open = (question: string): HTMLElement => {
+    data.question = question
+    fixture = TestBed.createComponent(RulingFinderComponent)
+    fixture.detectChanges()
+    return fixture.nativeElement
+  }
+  const status = (el: HTMLElement) => el.querySelector('.finder-status')
+  const rulings = (el: HTMLElement) => Array.from(el.querySelectorAll<HTMLElement>('.finder-results > .ruling'))
+  const words = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
+
+  beforeEach(() => {
+    TestBed.configureTestingModule({
+      declarations: [RulingFinderComponent, IconizePipe, SafePipe, ApplinkDirective],
+      imports: [RouterModule],
+      providers: [
+        provideRouter([]),
+        provideLocationMocks(),
+        provideMockStore({ initialState: { app: initialState } }),
+        { provide: DialogRef, useValue: ref },
+        { provide: DIALOG_DATA, useValue: data },
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    router = TestBed.inject(Router)
+    spyOn(router, 'navigate').and.resolveTo(true)
+  })
+
+  it('shows what the page is for, and no result, until there is a question', () => {
+    const el = open('')
+
+    expect(words(el.querySelector('.finder-intro'))).toContain('looks through the 468 rulings')
+    expect(words(el.querySelector('.finder-intro'))).toContain('does not write an answer of its own')
+    expect(el.querySelectorAll('.examples button').length).toBe(3)
+    expect(words(status(el))).toBe('')
+    expect(el.querySelector('.finder-results')).toBeNull()
+  })
+
+  it('offers examples that find a close ruling', () => {
+    fixture = TestBed.createComponent(RulingFinderComponent)
+    fixture.componentInstance.examples.forEach(example =>
+      expect(finder.search(example).close).withContext(example).toBeTrue())
+  })
+
+  it('shows the closest rulings for a question, and says they are rulings and not an answer', () => {
+    const el = open('Can the Bronzed Cowbird hold any eggs?')
+    const page = finder.search('Can the Bronzed Cowbird hold any eggs?')
+
+    expect(status(el).classList).toContain('close')
+    expect(words(status(el))).toContain(`The ${page.hits.length} closest rulings, best match first.`)
+    expect(words(status(el))).toContain('not an answer to your question')
+    expect(words(status(el))).toContain('can be older than a newer reply from the publisher')
+    expect(el.querySelector('.finder-results').getAttribute('aria-label')).toBe('Closest rulings')
+    expect(el.querySelector('.finder-results').classList).not.toContain('nearest')
+    expect(rulings(el).length).toBe(page.hits.length)
+    expect(el.querySelector('.finder-intro')).toBeNull()
+  })
+
+  it('shows a ruling with its text, a link to its card, and its source as the card\'s dialog links it', () => {
+    const el = open('Can the Bronzed Cowbird hold any eggs?')
+    const entry = finder.search('Can the Bronzed Cowbird hold any eggs?').hits[0].entry
+    const first = rulings(el)[0]
+
+    expect(entry.id).toBe('20190718')
+    expect(words(first.querySelector('.ruling-text'))).toBe('Bronzed Cowbird has an egg limit of 0 and cannot hold eggs.')
+    const card = first.querySelector('h3 a.card-link')
+    expect(words(card)).toBe('Bronzed Cowbird')
+    expect(card.getAttribute('href')).toBe(`/card/${entry.cards[0].id}`)
+    const source = first.querySelector('a.source')
+    expect(source.getAttribute('href')).toBe(entry.source)
+    expect(source.getAttribute('target')).toBe('_blank')
+    expect(source.getAttribute('rel')).toBe('noopener noreferrer')
+    expect(source.getAttribute('aria-label')).toContain('Source of this ruling')
+    expect(source.querySelector('mat-icon').getAttribute('svgIcon')).toBe('externalLink')
+  })
+
+  // Nothing is generated, summarised or reworded: what is on the page is the ruling's own markup,
+  // put through the same pipe the card dialogs put it through.
+  it('shows every ruling exactly as it is stored', () => {
+    const shown = document.createElement('div')
+    Fixture.answered.slice(0, 25).forEach(item => {
+      const el = open(item.question)
+      const hits = finder.search(item.question).hits
+      expect(rulings(el).length).withContext(item.question).toBe(hits.length)
+      rulings(el).forEach((ruling, index) => {
+        shown.innerHTML = iconize.transform(hits[index].entry.text)
+        expect(ruling.querySelector('.ruling-text').innerHTML).withContext(item.question).toBe(shown.innerHTML)
+      })
+    })
+  })
+
+  it('heads a general ruling with its heading, and lists the cards it applies to behind a limit', () => {
+    const el = open('Can I use a pink power on my own turn?')
+    const entry = finder.search('Can I use a pink power on my own turn?').hits[0].entry
+    const first = rulings(el)[0]
+    const links = () => first.querySelectorAll('.ruling-cards a.card-link')
+
+    expect(entry.general).toBeTrue()
+    expect(entry.cards.length).toBeGreaterThan(8)
+    expect(words(first.querySelector('h3'))).toBe('Once between turns')
+    expect(first.querySelector('h3 a')).toBeNull()
+    expect(words(first.querySelector('.ruling-cards .label'))).toBe('Applies to:')
+    expect(links().length).toBe(8)
+    expect(links()[0].getAttribute('href')).toBe(`/card/${entry.cards[0].id}`)
+
+    const more = first.querySelector<HTMLButtonElement>('.ruling-cards .more')
+    expect(words(more)).toBe(`+${entry.cards.length - 8} more cards`)
+    more.click()
+    fixture.detectChanges()
+    expect(links().length).toBe(entry.cards.length)
+    expect(words(first.querySelector('.ruling-cards .more'))).toBe('Show fewer cards')
+  })
+
+  it('gives a source that is not a link as a note, as the card\'s dialog does', () => {
+    const entry = finder.entries.find(candidate => !candidate.general && !candidate.source.startsWith('http'))
+    const text = entry.text.replace(/<[^>]*>/g, ' ').replace(/\[[^\]]*\]/g, ' ')
+    const el = open(text)
+    const shown = rulings(el).find(ruling => words(ruling.querySelector('.ruling-text')) === words(Object.assign(
+      document.createElement('div'), { innerHTML: iconize.transform(entry.text) })))
+
+    expect(shown).withContext(text).toBeDefined()
+    expect(shown.querySelector('a.source')).toBeNull()
+    expect(shown.querySelector('span.source').getAttribute('aria-label')).toBe(`Source of this ruling: ${entry.source}`)
+    expect(shown.querySelector('span.source').getAttribute('tabindex')).toBe('0')
+  })
+
+  // The two kinds of result must not look alike: a question no ruling settles gets the plain
+  // statement, a different bar, a differently named list, and three rulings at most.
+  it('says so plainly when no ruling is close, and offers the rest only as the nearest by wording', () => {
+    Fixture.unanswered.forEach(item => {
+      const el = open(item.question)
+
+      expect(status(el).classList).withContext(item.question).toContain('none')
+      expect(status(el).classList).withContext(item.question).not.toContain('close')
+      expect(words(status(el))).withContext(item.question).toContain('No ruling on this site is close to this question.')
+      expect(words(status(el))).withContext(item.question).not.toContain('closest rulings')
+      expect(rulings(el).length).withContext(item.question).toBeLessThanOrEqual(3)
+      if (rulings(el).length) {
+        expect(words(status(el))).withContext(item.question).toContain('only the nearest by wording')
+        expect(el.querySelector('.finder-results').classList).toContain('nearest')
+        expect(el.querySelector('.finder-results').getAttribute('aria-label')).toBe('Nearest rulings by wording')
+      }
+    })
+  })
+
+  it('shows no ruling at all when none shares more than a common word with the question', () => {
+    const el = open('Which sleeves fit the bird cards?')
+
+    expect(status(el).classList).toContain('none')
+    expect(words(status(el))).toBe('No ruling on this site is close to this question. Try the words printed on the card, or name the card.')
+    expect(el.querySelector('.finder-results')).toBeNull()
+    expect(el.querySelector('.finder-intro')).toBeNull()
+  })
+
+  it('announces the outcome through one status region that is always there', () => {
+    const el = open('')
+    const region = status(el)
+    expect(region.getAttribute('role')).toBe('status')
+
+    fixture.componentInstance.onInput('Can the Bronzed Cowbird hold any eggs?')
+    fixture.detectChanges()
+    expect(status(el)).toBe(region)
+    expect(words(region)).toContain('closest rulings')
+  })
+
+  it('searches at every letter, and writes the question into the address once the typing rests', fakeAsync(() => {
+    const el = open('')
+    const component = fixture.componentInstance
+
+    component.onInput('Can the Bronzed Cow')
+    component.onInput('Can the Bronzed Cowbird hold any eggs? ')
+    fixture.detectChanges()
+    expect(rulings(el).length).toBeGreaterThan(0)
+    expect(router.navigate).not.toHaveBeenCalled()
+
+    tick(ADDRESS_DELAY)
+    expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'],
+      { queryParams: { q: 'Can the Bronzed Cowbird hold any eggs?' }, replaceUrl: true })
+  }))
+
+  it('takes the question out of the address when the box is emptied', fakeAsync(() => {
+    open('Can the Bronzed Cowbird hold any eggs?')
+
+    fixture.componentInstance.onInput('')
+    tick(ADDRESS_DELAY)
+    expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'], { queryParams: {}, replaceUrl: true })
+  }))
+
+  it('takes a question from the address, but not the echo of the one it wrote there', fakeAsync(() => {
+    const el = open('')
+    const component = fixture.componentInstance
+
+    // Typing "pink", the address catches up, and the typing has gone on meanwhile.
+    component.onInput('pink')
+    tick(ADDRESS_DELAY)
+    component.onInput('pink power')
+    component.showQuestion('pink')
+    expect(component.question()).toBe('pink power')
+
+    // Back to an entry with another question.
+    component.showQuestion('Can the Bronzed Cowbird hold any eggs?')
+    fixture.detectChanges()
+    expect(component.question()).toBe('Can the Bronzed Cowbird hold any eggs?')
+    expect(words(rulings(el)[0].querySelector('h3'))).toBe('Bronzed Cowbird')
+    tick(ADDRESS_DELAY)
+    expect(router.navigate).toHaveBeenCalledTimes(1)
+  }))
+
+  it('asks an example when it is chosen, and puts it into the address at once', () => {
+    const el = open('')
+    const input = document.createElement('input')
+
+    fixture.componentInstance.ask('Can I use a pink power on my own turn?', input)
+    fixture.detectChanges()
+    expect(words(rulings(el)[0].querySelector('h3'))).toBe('Once between turns')
+    expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'],
+      { queryParams: { q: 'Can I use a pink power on my own turn?' }, replaceUrl: true })
+  })
+
+  it('closes through the dialog, so that leaving is one thing whoever asks for it', () => {
+    open('')
+    fixture.componentInstance.close()
+    expect(ref.close).toHaveBeenCalled()
+  })
+})

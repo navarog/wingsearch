@@ -49,6 +49,8 @@ import { ApplinkDirective } from './applink.directive'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
+import { RulingFinderComponent } from './ruling-finder/ruling-finder.component'
+import { RulingFinderLinkComponent } from './ruling-finder/ruling-finder-link.component'
 
 @NgModule({
   declarations: [
@@ -74,6 +76,8 @@ import { SpeciesLinksComponent } from './species-links/species-links.component'
     FitTextDirective,
     SafePipe,
     SpeciesLinksComponent,
+    RulingFinderComponent,
+    RulingFinderLinkComponent,
   ],
   imports: [
     BrowserModule,
