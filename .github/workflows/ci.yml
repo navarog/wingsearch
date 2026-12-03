@@ -47,6 +47,10 @@ jobs:
       - name: Test
         run: npm run test:ci
 
+      # Plain `node --test` checks on the committed data, no browser needed.
+      - name: Data checks
+        run: npm run test:data
+
       - name: Build
         run: npm run build-pages
 
