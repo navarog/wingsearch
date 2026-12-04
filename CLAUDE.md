@@ -51,7 +51,7 @@ Reintroducing the upgrade's class-field bug in `AppEffects`, or renaming the roo
 npm run preview   # then http://localhost:8080/wingsearch/
 ```
 
-**Visual comparison.** On a pull request CI also builds the base commit and the head and runs `e2e/visual-diff.mjs`, which screenshots twelve fixed views in both, in the same browser, and prints the changed-pixel share per view in the job summary, with side-by-side images in the `visual-diff` artifact. It reports and never fails the build. No baseline images are committed, because shots from two machines differ in font rendering before anything has changed. To run it locally, build the base in a second worktree — the commands are in [e2e/README.md](e2e/README.md).
+**Visual comparison.** On a pull request CI also builds the base commit and the head and runs `e2e/visual-diff.mjs`, which screenshots twelve fixed views in both, in the same browser, and prints the changed-pixel share per view in the job summary, with side-by-side images in the `visual-diff` artifact. It reports and never fails the build. Like the smoke tests it refuses every request that leaves the site, so it reaches no other server; none of its views accepts cookies, so a page that asks another host for anything is named in the report and the script ends with an error (the job is `continue-on-error`, so that does not block a merge either; the smoke tests are what block). `e2e/visual-diff.spec.ts` runs the script on two stand-in sites to hold it to that. No baseline images are committed, because shots from two machines differ in font rendering before anything has changed. To run it locally, build the base in a second worktree — the commands are in [e2e/README.md](e2e/README.md).
 
 ## The Angular 22 upgrade
 

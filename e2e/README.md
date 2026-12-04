@@ -114,5 +114,17 @@ agree. A view that still differs is shot again, up to three times, and the close
 because the fitted text in a card occasionally settles one size smaller. Comparing a build with
 itself reports 0 of 12 views changed.
 
+Like the smoke tests, it refuses every request that leaves the site, so it reaches no other
+server. None of the twelve views accepts cookies, so a page has no reason to ask another host
+for anything, the analytics hosts included. When a page of either build does, the request is
+named under its view in the report and in `summary.md`, and the script ends with an error once
+the report is written: the pictures of that build lack whatever it asked for.
+[visual-diff.spec.ts](visual-diff.spec.ts) runs with the smoke tests and holds the script to
+that: it runs it on two small stand-in sites, one of which asks a second server the test starts
+on the same machine, and requires the error, the address in the report, and that the second
+server heard nothing. `VISUAL_DIFF_VIEWS=home-desktop,filters-phone` shoots only the views named,
+which is how that test keeps to one view.
+
 On a pull request CI builds the base commit and the head, runs this, prints the table in the job
-summary and uploads the report as the `visual-diff` artifact. It never fails the build.
+summary and uploads the report as the `visual-diff` artifact. A changed view never fails the
+build, and neither does the error above: the job is `continue-on-error`.
