@@ -158,7 +158,7 @@ function problems(text) {
     if (job.steps.some(step => BUILDS.test(commands(step))))
       found.push(`"${name}" must not build the site: it tests the build "${builder}" made, and a build of its own would take its place`)
   }
-  // The folder the tests serve is ${SITE} unless E2E_SITE names another (playwright.config.ts).
+  // The folder the tests serve is dist/wingsearch unless E2E_SITE names another (playwright.config.ts).
   const above = text.split(/^jobs:\s*$/m)[0].split('\n').filter(line => !/^\s*#/.test(line)).join('\n')
   if (/\bE2E_SITE\b/.test(above + job.text))
     found.push(`"${name}" must not set E2E_SITE: the tests would serve another folder than the build it downloads`)
@@ -186,7 +186,7 @@ function problems(text) {
   for (const step of runs) {
     if (!stopsOnError(key(step, 'continue-on-error')))
       found.push('the step that runs the tests must not have "continue-on-error": a shard with a failed test would be green')
-    if (/^ {8}if:/m.test(step))
+    if (key(step, 'if'))
       found.push('the step that runs the tests must not have an "if": a shard whose tests are skipped is green and has run nothing')
   }
   return found
@@ -316,6 +316,7 @@ test('the check on the shards finds what it is there for', () => {
   one(tests, under(tests, 'continue-on-error: true'), /the step that runs the tests must not have "continue-on-error"/)
   one(tests, under(tests, 'if: matrix.shard != 3'), /must not have an "if"/)
   one(tests, under(tests, 'if: >-\n          matrix.shard != 3'), /must not have an "if"/)
+  one(tests, tests.replace('- name:', "- if: github.event_name == 'pull_request'\n        name:"), /must not have an "if"/)
   // Written out as what it is without the line, it changes nothing.
   assert.deepEqual(changed(tests, under(tests, 'continue-on-error: false')), [])
 
