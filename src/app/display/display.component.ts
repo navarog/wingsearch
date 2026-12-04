@@ -3,7 +3,7 @@ import { Store } from '@ngrx/store'
 import {
   BirdCard, BonusCard, RulingCard, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
 } from '../store/app.interfaces'
-import { selectCard, State } from '../store/router'
+import { isRulingsUrl, selectCard, State } from '../store/router'
 import { Observable } from 'rxjs'
 import { filter } from 'rxjs/operators'
 import { MatDialog } from '@angular/material/dialog'
@@ -46,6 +46,11 @@ export class DisplayComponent implements OnInit {
   // The first card the app showed: on a card page, the one whose title the HTML was served with.
   private landingCardId: number | undefined
 
+  // The page a card was opened from, which is where closing its dialog goes back to: the list, or
+  // the rules question page whose results linked to the card. It is the router's address, which
+  // holds no question; RulingFinderLinkComponent puts the question the reader left back.
+  private returnUrl = '/'
+
   constructor() {
     this.cards$ = this.store.select(({ app }) => app.displayedCards)
     this.scrollDisabled$ = this.store.select(({ app }) => app.scrollDisabled)
@@ -58,9 +63,14 @@ export class DisplayComponent implements OnInit {
     // mode is stored per history entry, so card entries are made 'manual' (the dialog keeps the
     // list's position) and the list's own entry stays 'auto', which is what keeps the position
     // through a reload or a Back from another site. Set on NavigationEnd, once the entry is current.
+    // The rules question page pins the page behind its dialog in the same way, so its entry is
+    // 'manual' too.
     this.router.events.pipe(filter(event => event instanceof NavigationEnd)).subscribe((event: NavigationEnd) => {
+      const url = event.urlAfterRedirects
+      const onCard = url.startsWith('/card/')
       if ('scrollRestoration' in history)
-        history.scrollRestoration = event.urlAfterRedirects.startsWith('/card/') ? 'manual' : 'auto'
+        history.scrollRestoration = onCard || isRulingsUrl(url) ? 'manual' : 'auto'
+      if (!onCard) this.returnUrl = url
     })
   }
 
@@ -107,6 +117,13 @@ export class DisplayComponent implements OnInit {
     if (card && this.landingCardId === undefined) this.landingCardId = card.id
     const leftLandingCard = card ? card.id !== this.landingCardId : this.selectedCardType !== null
     if (leftLandingCard && this.title.getTitle() !== HOME_TITLE) this.title.setTitle(HOME_TITLE)
+  }
+
+  // A card's dialog was closed. By the person, the address still names the card, and closing is
+  // leaving it. By `closeAll()` above, the address has already moved off the card (Back), and going
+  // anywhere from here would undo that: Back to a rules question used to end on the list.
+  private leaveCard() {
+    if (this.selectedCardType !== null) this.router.navigateByUrl(this.returnUrl)
   }
 
   isBirdCard(card: BirdCard | BonusCard | RulingCard): card is BirdCard {
@@ -157,7 +174,7 @@ export class DisplayComponent implements OnInit {
     }).afterClosed().subscribe(() => {
       if ([this.BIRD_DIALOG_ID, this.HUMMINGBIRD_DIALOG_ID, this.BONUS_DIALOG_ID]
           .every(other => other === id || !this.dialog.getDialogById(other)))
-        this.router.navigate(['/'])
+        this.leaveCard()
     })
   }
 
@@ -175,7 +192,7 @@ export class DisplayComponent implements OnInit {
     }).afterClosed().subscribe(() => {
       if (!this.dialog.getDialogById(this.BIRD_DIALOG_ID)
           && !this.dialog.getDialogById(this.HUMMINGBIRD_DIALOG_ID))
-        this.router.navigate(['/'])
+        this.leaveCard()
     })
   }
 
