@@ -3,10 +3,10 @@ import { DAILY_TITLE } from '../src/app/daily/daily-route'
 import { numberOn } from '../src/app/daily/daily-schedule'
 import { Told, heard, leave, visitor } from './analytics-stand-in'
 import {
-  TODAY, ZONE, answerOf, at, atRest, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows, stored, tabTo,
-  wrongGuessThat, wrongGuesses,
+  CONTROLS, TODAY, ZONE, answerOf, at, atRest, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows, stored,
+  tabTo, taps, wrongGuessThat, wrongGuesses,
 } from './daily'
-import { test, expect, expectPath, searchBox, tiles } from './fixtures'
+import { test, expect, expectPath, openFilters, searchBox, tiles } from './fixtures'
 
 // "Guess today's bird", the daily puzzle at /daily: played through the way a visitor plays it, at
 // both sizes, with the page's clock held at a day so the bird is known. The guard of fixtures.ts
@@ -601,6 +601,132 @@ for (const width of [320, 344, 360, 375, 390]) {
     expect(await tooNarrow(page, width), 'with the results sheet open').toEqual([])
   })
 }
+
+// A first visit: the cookie question is on the page and has not been answered. On the list it lies
+// in the room under the closed search panel from 850px, where the link to the puzzle goes too once
+// the question is answered; on the puzzle's page it is in the side column, or under the board in a
+// window narrower than 1180px. Nothing there may lie over anything else. So with the question
+// unanswered, the link, the question's two buttons and every control of the puzzle's page are tapped
+// at their middle, as the page stands and scrolled to the screen's lower edge: at the two sizes of
+// the other tests and at a width between them. For the list that is two widths: 850px is the
+// narrowest window in which the question is in that room, so the one in which the link and the
+// question are nearest to each other.
+const ON_THE_LIST: [number, number, boolean][] = [[1280, 800, false], [960, 800, false], [850, 800, false], [390, 844, true]]
+const ON_THE_PUZZLE: [number, number, boolean][] = [[1280, 800, false], [960, 800, false], [390, 844, true]]
+test.describe('on a first visit, with the cookie question unanswered', () => {
+  const question = (page: Page) => page.getByRole('region', { name: 'May we count your visit?' })
+  const ASKED = ['button.choice', 'button.choice']
+
+  for (const [width, height, phone] of ON_THE_LIST) {
+    const size = `${width}x${height}`
+    test(`at ${size} the link on the list and the question's two buttons each take their own taps`, async ({ page, isMobile }) => {
+      test.skip(isMobile !== phone, phone ? 'a phone\'s screen' : 'a window on a desk')
+      await page.setViewportSize({ width, height })
+      await page.clock.install({ time: at() })
+      await page.goto('./')
+      await expect(tiles(page)).toHaveCount(18)
+      await expect(question(page)).toBeVisible()
+      await page.evaluate(() => document.fonts.ready)
+      const BOTH = 'app-consent button, app-daily-link a'
+      const all = { looked: [...ASKED, 'a.daily-link'], missed: [] }
+      /** Where the link and the question lie over each other, if they do anywhere: a tap at the middle of each can miss that. */
+      const shared = () => page.evaluate(() => {
+        const [link, asked] = ['app-daily-link a', 'app-consent mat-card']
+          .map(selector => document.querySelector(selector).getBoundingClientRect())
+        const wide = Math.min(link.right, asked.right) - Math.max(link.left, asked.left)
+        const high = Math.min(link.bottom, asked.bottom) - Math.max(link.top, asked.top)
+        return wide > 0 && high > 0 ? `${Math.round(wide)}px by ${Math.round(high)}px of the link lie on the question` : 'nothing'
+      })
+
+      // All three are on the first screen, and each is on top where it is.
+      expect(await taps(page, BOTH), 'on the first screen').toEqual(all)
+      expect(await shared(), 'what the link and the question share of the screen').toBe('nothing')
+      expect(await taps(page, BOTH, true), 'each scrolled to the screen\'s lower edge').toEqual(all)
+      // With the filter panel open the room under it is a third of what it was.
+      await page.evaluate(() => scrollTo(0, 0))
+      await openFilters(page)
+      expect(await taps(page, BOTH, true), 'under the open filter panel').toEqual(all)
+      expect(await shared(), 'what the link and the question share under the open filter panel').toBe('nothing')
+
+      // The link leads to the puzzle, where the question is still to be answered.
+      await page.getByRole('link', { name: /Guess today's bird/ }).click()
+      await expect(page.locator('app-daily-page h1')).toHaveText('Guess today\'s bird')
+      await expectPath(page, 'daily')
+      await expect(question(page)).toHaveCount(1)
+    })
+  }
+
+  for (const [width, height, phone] of ON_THE_PUZZLE) {
+    test(`at ${width}x${height} every control of the puzzle's page takes its own taps`, async ({ page, isMobile }) => {
+      test.skip(isMobile !== phone, phone ? 'a phone\'s screen' : 'a window on a desk')
+      await page.setViewportSize({ width, height })
+      const ON_THE_PAGE = `app-daily-page :is(${CONTROLS})`
+      const HEAD = ['a.back', 'button.open-help', 'button.open-stats']
+      const ROW = 'div.row'
+      /** In this state of the page, the controls `selector` finds are exactly `wanted`, and each takes a tap at its middle. */
+      const everyTap = async (state: string, selector: string, wanted: string[]) => {
+        await atRest(page)
+        expect((await taps(page, selector)).missed, `${state}, as the page stands`).toEqual([])
+        expect(await taps(page, selector, true), `${state}, each control scrolled to the screen's lower edge`)
+          .toEqual({ looked: wanted, missed: [] })
+        await page.evaluate(() => scrollTo(0, 0))
+      }
+
+      // Each state is waited for by something only that state shows: the app draws a moment after
+      // an event, and a look straight after a tap can still see the controls of the state before.
+      await openDaily(page, at(), { keepHelp: true })
+      await expect(question(page)).toHaveCount(1)
+      await expect(helpSheet(page).getByRole('button', { name: 'Start guessing' })).toBeFocused()
+      await everyTap('the how-to-play sheet', `app-daily-help dialog :is(${CONTROLS})`, ['button.done'])
+      await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+      await expect(helpSheet(page)).toBeHidden()
+      await expect(question(page)).toBeVisible()
+      await everyTap('the empty board', ON_THE_PAGE, [...HEAD, 'input', 'button.go', ...ASKED])
+
+      // The birds the box lists lie over what is under the box, the question too on a phone.
+      await guessBox(page).fill('gre')
+      await expect(page.locator('#daily-option-3')).toBeVisible()
+      const listed = await taps(page, '#daily-options [role="option"]', true)
+      expect(listed.looked.length, 'birds listed for "gre"').toBeGreaterThan(3)
+      expect(listed.missed, 'the list of birds').toEqual([])
+      await guessBox(page).fill('')
+      await page.evaluate(() => scrollTo(0, 0))
+
+      for (const name of wrongGuesses(3)) await guess(page, name)
+      await expect(page.locator('button.hint')).toBeVisible()
+      await everyTap('three guesses', ON_THE_PAGE, [...HEAD, 'input', 'button.go', 'button.hint', 'button.give-up',
+        ROW, ROW, ROW, ...ASKED])
+
+      await page.locator('button.hint').click()
+      await expect(page.locator('.hints li')).toHaveCount(1)
+      await page.locator('.give-up').click()
+      await expect(page.locator('.give-no')).toBeFocused()
+      await everyTap('a hint and the give-up question', ON_THE_PAGE, [...HEAD, 'input', 'button.go', 'button.give-no', 'button.give-yes',
+        ROW, ROW, ROW, ...ASKED])
+      await page.locator('.give-no').click()
+      await expect(page.locator('.sure')).toHaveCount(0)
+
+      await guess(page, NAME)
+      await expect(reveal(page).locator('.result')).toHaveText('Solved in 4!')
+      await everyTap('the solved page', ON_THE_PAGE, [...HEAD, 'button.share', 'a.card', 'button.results', ROW, ROW, ROW, ROW, ...ASKED])
+
+      await reveal(page).locator('button.results').click()
+      await expect(page.locator('app-daily-stats dialog')).toBeVisible()
+      const ON_THE_SHEET = `app-daily-stats dialog :is(${CONTROLS})`
+      await everyTap('the results sheet', ON_THE_SHEET, ['button.clear', 'button.done'])
+      await page.locator('app-daily-stats .clear').click()
+      await expect(page.locator('app-daily-stats .clear-yes')).toBeVisible()
+      await everyTap('the results sheet asking', ON_THE_SHEET, ['button.clear-yes', 'button.clear-no'])
+      await page.locator('app-daily-stats .clear-no').click()
+      await page.locator('app-daily-stats .done').click()
+      await expect(page.locator('app-daily-stats dialog')).toBeHidden()
+
+      // After all that the question is where it was, and is answered by a tap.
+      await question(page).getByRole('button', { name: 'Decline' }).click()
+      await expect(question(page)).toHaveCount(0)
+    })
+  }
+})
 
 /**
  * The texts of the puzzle's page that the browser drew, in whole or in part, with a font the site

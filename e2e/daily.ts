@@ -94,6 +94,41 @@ export async function expectFigures(page: Page, figures: [number, number, number
   await expect(page.locator('app-daily-stats .figures dd')).toHaveText(figures.map(String))
 }
 
+/** What a visitor can press on the puzzle's page: its links, buttons and fields, a row of clues, a bird of the list. */
+export const CONTROLS = 'a[href], button, input, textarea, [tabindex="0"], [role="option"]'
+
+/**
+ * Of the controls `selector` finds: the ones that were looked at, each by its tag and first class,
+ * and the ones among them that a tap at the middle would not reach, because something else is
+ * drawn over that point. As the page stands, or with `scroll`, after each control has been
+ * scrolled to the lower edge of the screen, which is where scrolling down to it, or the Tab key,
+ * leaves it. A control whose middle is not on the screen is not looked at. This is the check
+ * e2e/consent-placement.spec.ts makes for the filter panel.
+ */
+export function taps(page: Page, selector: string, scroll = false): Promise<{ looked: string[], missed: string[] }> {
+  return page.evaluate(([selector, scroll]) => {
+    const kind = (element: Element) => element.tagName.toLowerCase()
+      + (typeof element.className === 'string' && element.className.trim() ? '.' + element.className.trim().split(/\s+/)[0] : '')
+    const called = (element: Element) => `${kind(element)} "${(element.getAttribute('aria-label') || element.textContent
+      || element.getAttribute('placeholder') || '').trim().replace(/\s+/g, ' ').slice(0, 24)}"`
+    const looked: string[] = []
+    const missed: string[] = []
+    for (const element of document.querySelectorAll(selector)) {
+      if (scroll) element.scrollIntoView({ block: 'end', behavior: 'instant' })
+      const box = element.getBoundingClientRect()
+      if (!box.width || !box.height || getComputedStyle(element).visibility === 'hidden') continue
+      const x = box.left + box.width / 2
+      const y = box.top + box.height / 2
+      if (x < 0 || y < 0 || x >= innerWidth || y >= innerHeight) continue
+      looked.push(kind(element))
+      const hit = document.elementFromPoint(x, y)
+      if (!hit || !(element === hit || element.contains(hit)))
+        missed.push(`${called(element)}, at ${Math.round(x)},${Math.round(y)}: a tap there reaches ${hit ? called(hit) : 'nothing'}`)
+    }
+    return { looked, missed }
+  }, [selector, scroll] as const)
+}
+
 /** What the browser keeps for the puzzle, as text. */
 export const stored = (page: Page) => page.evaluate(() => localStorage.getItem('wingsearch.daily'))
 

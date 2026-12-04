@@ -280,6 +280,18 @@ drew every text of the page (the how-to-play sheet, a board with all five marks,
 the solved page) and fails on a font the site did not serve: a character that none of the site's
 fonts holds, as a tick is, would be drawn by whatever the visitor's device has.
 
+One group is a first visit, with the cookie question on the page and not answered, at 1280×800,
+960×800 and 390×844. On the list the link to the puzzle and the question's two buttons are each
+hit at their middle (the check [consent-placement.spec.ts](consent-placement.spec.ts) makes for
+the filter panel), as the page stands, scrolled to the screen's lower edge and with the filter
+panel open, and the link and the question must share no part of the screen. That is also done at
+850×800: from 850px the question lies in the room under the closed panel, where the link goes
+once the question is answered, and 850px is where the two are nearest. On the puzzle's page every
+link, button, field, row of clues and listed bird is hit at its middle in each state of a game
+(the how-to-play sheet, the empty board, the list of birds, three guesses, a hint and the give-up
+question, the solved page, the results sheet and its question), and each state's controls must be
+exactly the ones the test names, so a control added to the page fails here until it is named.
+
 Its last group is about Google Analytics, with the same stand-in, which hands on every parameter
 of an event (`epn.<name>` for a number, as the tag writes it). Nothing may be asked of an
 analytics host before a choice or after Decline, through a whole game. After Accept the hits must
