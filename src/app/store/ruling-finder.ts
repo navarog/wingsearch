@@ -321,18 +321,32 @@ const buildIndex = (entries: RulingEntry[], birdCards: BirdCard[], bonusCards: B
 
 /**
  * The rulings, and the search over them. The rulings are collected at once, because the page names
- * their number before any question is asked; the index is built by the first question, which is
- * most of the work (13 ms of the 15 in Node).
+ * their number before any question is asked (2 to 3 ms in Node). The index is most of the work (11
+ * to 14 ms) and is not built until it is wanted: by the first question, or by `warm` before that.
  */
 export const buildRulingFinder = (birdCards: BirdCard[], bonusCards: BonusCard[]) => {
     const entries = buildRulingEntries(birdCards, bonusCards)
     let index: ReturnType<typeof buildIndex>
+    let warming = false
     const built = () => index || (index = buildIndex(entries, birdCards, bonusCards))
 
     return {
         entries,
-        /** Whether a question has been asked yet, and the index built for it. */
+        /** Whether the index has been built yet. */
         get indexed(): boolean { return !!index },
+        /**
+         * Builds the index when the browser is next idle. The page calls this when it opens, so that
+         * the first letter typed does not wait for the index; a question that comes sooner builds it
+         * on the spot. cards-search.ts warms the card search the same way, with the same fallback
+         * where `requestIdleCallback` does not exist (Safari before 17.4).
+         */
+        warm: () => {
+            if (warming || index) return
+            warming = true
+            const idle = (window as { requestIdleCallback?: (work: () => void) => void }).requestIdleCallback
+            if (idle) idle(built)
+            else setTimeout(built, 1000)
+        },
         rank: (question: string) => built().rank(question),
         search: (question: string) => built().search(question),
         namedIn: (question: string) => built().namedIn(question),

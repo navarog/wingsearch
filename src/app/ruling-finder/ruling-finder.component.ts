@@ -108,6 +108,8 @@ export class RulingFinderComponent implements OnDestroy {
   private timer: ReturnType<typeof setTimeout>
 
   constructor() {
+    // Nobody has typed yet; the index can be ready by the time somebody does.
+    this.finder().warm()
     const place = this.data.place
     // Back from a card: the results where they were, and the focus on the link that was followed.
     if (place) afterNextRender(() => {

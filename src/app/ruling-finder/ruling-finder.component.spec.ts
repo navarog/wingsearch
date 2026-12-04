@@ -63,6 +63,12 @@ describe('RulingFinderComponent', () => {
     expect(el.querySelector('.finder-results')).toBeNull()
   })
 
+  it('warms the index as it opens, before anybody has typed', () => {
+    const warm = spyOn(finder, 'warm')
+    open('')
+    expect(warm).toHaveBeenCalledTimes(1)
+  })
+
   it('offers examples that find a close ruling', () => {
     fixture = TestBed.createComponent(RulingFinderComponent)
     fixture.componentInstance.examples.forEach(example =>

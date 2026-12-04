@@ -259,6 +259,33 @@ describe('the rulings a rules question finds', () => {
         expect(fresh.indexed).toBeTrue()
     })
 
+    // The page warms the index when it opens: built when the browser is idle, not on the spot, and
+    // asked for once.
+    it('builds the index in idle time when it is warmed, so that the first letter does not wait for it', () => {
+        const fresh = buildRulingFinder(birds, bonuses)
+        const idle = spyOn(window, 'requestIdleCallback').and.returnValue(0)
+
+        fresh.warm()
+        fresh.warm()
+        expect(idle).toHaveBeenCalledTimes(1)
+        expect(fresh.indexed).toBeFalse()
+
+        // The browser is idle.
+        idle.calls.mostRecent().args[0](undefined)
+        expect(fresh.indexed).toBeTrue()
+        fresh.warm()
+        expect(idle).toHaveBeenCalledTimes(1)
+    })
+
+    it('does not ask for idle time once a question has built the index', () => {
+        const fresh = buildRulingFinder(birds, bonuses)
+        const idle = spyOn(window, 'requestIdleCallback').and.returnValue(0)
+
+        fresh.search('Can the Bronzed Cowbird hold any eggs?')
+        fresh.warm()
+        expect(idle).not.toHaveBeenCalled()
+    })
+
     describe('what it shows', () => {
 
         const far = (hit: RulingHit) => Math.max(hit.coverage, hit.ruleCoverage) < NEAREST_FLOOR
