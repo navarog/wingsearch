@@ -10,6 +10,11 @@ export interface SiteGuard {
   blockedAnalytics: string[]
   /** Every request the browser attempted, to any host, in the order it was made. */
   requests: string[]
+  /**
+   * Addresses of the site whose requests a test expects to fail: what a page asks for without
+   * a connection and the service worker has not kept. Empty unless a test adds to it.
+   */
+  mayFail: RegExp[]
 }
 
 /** True for an address the browser has to ask a server for (not `data:`, `blob:` or `about:`). */
@@ -31,7 +36,8 @@ export const test = base.extend<{ guard: SiteGuard }>({
     const origin = new URL(baseURL).origin
     const own = (url: string) => url.startsWith(origin)
     const problems: string[] = []
-    const guard: SiteGuard = { blockedAnalytics: [], requests: [] }
+    const guard: SiteGuard = { blockedAnalytics: [], requests: [], mayFail: [] }
+    const expected = (url: string) => guard.mayFail.some(pattern => pattern.test(url))
     const leaked: string[] = []
     const otherHosts: string[] = []
 
@@ -47,7 +53,7 @@ export const test = base.extend<{ guard: SiteGuard }>({
       if (ANALYTICS.test(url)) guard.blockedAnalytics.push(url)
       // ERR_ABORTED is the browser cancelling a load it no longer needs (an image whose card
       // a new search removed), not the server failing it.
-      else if (own(url) && request.failure()?.errorText !== 'net::ERR_ABORTED')
+      else if (own(url) && request.failure()?.errorText !== 'net::ERR_ABORTED' && !expected(url))
         problems.push(`request failed: ${url} (${request.failure()?.errorText})`)
     })
     context.on('requestfinished', (request: Request) => {
@@ -55,7 +61,7 @@ export const test = base.extend<{ guard: SiteGuard }>({
     })
     context.on('response', response => {
       const url = response.url()
-      if (!own(url) || response.status() < 400) return
+      if (!own(url) || response.status() < 400 || expected(url)) return
       // A deep link is served by 404.html with status 404, exactly as on GitHub Pages. That
       // is how /card/<id> works, so it is not a failure; anything else 4xx is.
       if (response.request().isNavigationRequest() && response.status() === 404) return
@@ -79,6 +85,14 @@ export const test = base.extend<{ guard: SiteGuard }>({
 })
 
 export { expect }
+
+/**
+ * The page is at this path of the site: '' for the list, 'card/27' for a card. The search text and
+ * the filters follow the path in the address (view-address.spec.ts checks what is written there), so
+ * a test that searched for its card on the way cannot expect the address to end with the path.
+ */
+export const expectPath = (page: Page, path: string) =>
+  expect(page).toHaveURL(url => url.pathname === `/wingsearch/${path}`)
 
 /** The search box in the panel header. */
 export const searchBox = (page: Page) => page.getByRole('textbox', { name: 'Search birds and bonus cards' })

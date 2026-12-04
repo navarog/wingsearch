@@ -1,0 +1,494 @@
+import { DefaultUrlSerializer } from '@angular/router'
+import { SearchQuery } from './app.interfaces'
+import BonusCards from '../../assets/data/bonus.json'
+import {
+    AddressView, Home, LANGUAGES, RANGE_STEPS, VIEW_PARAMS, changedFields, defaultQuery, fromParams, homeView, searchWithView,
+    searchWithoutView, serialize, toParams,
+} from './view-address'
+
+// A visitor who owns everything and reads English: for them the plain address is the site's defaults.
+const everything = (): Home => ({
+    expansion: defaultQuery().expansion,
+    promoPack: defaultQuery().promoPack,
+    language: 'en',
+})
+
+const view = (change: (query: SearchQuery) => void = () => {}, language = 'en'): AddressView => {
+    const query = defaultQuery()
+    change(query)
+    return { query, language }
+}
+
+const address = (shown: AddressView, home = everything()) => serialize(toParams(shown, home))
+
+describe('the view in the address', () => {
+    it('leaves the address plain for a view that filters nothing', () => {
+        expect(toParams(view(), everything())).toEqual([])
+        expect(fromParams('', everything())).toEqual(view())
+        expect(fromParams('?', everything())).toEqual(view())
+    })
+
+    // One row per field of SearchQuery, and per value where the values are written differently: the
+    // change, and the address it has to give. Each is also read back.
+    const fields: [string, (query: SearchQuery) => void, string][] = [
+        ['the search text', query => query.main = 'heron', 'find=heron'],
+        ['a search text with a space', query => query.main = 'great blue', 'find=great%20blue'],
+        ['a search text with the characters of a query string', query => query.main = 'a&b=c+d#e%f?', 'find=a%26b%3Dc%2Bd%23e%25f%3F'],
+        ['a search text that is not Latin', query => query.main = 'ミサゴ', 'find=%E3%83%9F%E3%82%B5%E3%82%B4'],
+        ['one kind switched off', query => query.stats.birds = false, 'kind=hummingbird,bonus'],
+        ['one kind left', query => { query.stats.bonuses = false; query.stats.hummingbirds = false }, 'kind=bird'],
+        ['no kind left', query => { query.stats.birds = query.stats.bonuses = query.stats.hummingbirds = false }, 'kind='],
+        ['the rulings', query => query.stats.rulings = true, 'rulings=on'],
+        ['a habitat a bird must have', query => query.stats.habitat.forest = 1, 'habitat=forest'],
+        ['a habitat a bird must not have', query => query.stats.habitat.grassland = 2, 'habitat=-grassland'],
+        ['three habitats', query => query.stats.habitat = { forest: 2, grassland: 1, wetland: 1 }, 'habitat=-forest,grassland,wetland'],
+        ['a food a bird must eat', query => query.food.fish = 1, 'food=fish'],
+        ['a food a bird must not eat', query => query.food.seed = 2, 'food=-seed'],
+        ['every food', query => query.food = {
+            invertebrate: 1, seed: 2, fruit: 1, fish: 2, rodent: 1, nectar: 2, 'wild (food)': 1, 'no-food': 2,
+        }, 'food=invertebrate,-seed,fruit,-fish,rodent,-nectar,wild,-none'],
+        ['one power colour switched off', query => query.colors.brown = false, 'power=pink,white,teal,yellow'],
+        ['one power colour left', query => query.colors = { brown: false, pink: true, white: false, teal: false, yellow: false },
+            'power=pink'],
+        ['no power colour left', query => query.colors = { brown: false, pink: false, white: false, teal: false, yellow: false },
+            'power='],
+        ['one nest switched off', query => query.nest.bowl = false, 'nest=cavity,ground,platform,wild,none'],
+        ['two nests left', query => query.nest = { bowl: false, cavity: false, ground: true, none: true, platform: false, wild: false },
+            'nest=ground,none'],
+        ['one beak direction', query => query.beak.right = false, 'beak=left'],
+        ['no beak direction', query => query.beak = { left: false, right: false }, 'beak='],
+        ['a range of eggs', query => query.eggs = { min: 2, max: 4 }, 'eggs=2-4'],
+        ['one number of eggs', query => query.eggs = { min: 3, max: 3 }, 'eggs=3'],
+        ['a range of points', query => query.points = { min: 0, max: 5 }, 'points=0-5'],
+        ['a range of wingspans', query => query.wingspan = { min: 30, max: 75 }, 'wingspan=30-75'],
+        ['a range of food costs', query => query.foodCost = { min: 1, max: 3 }, 'cost=1-3'],
+        ['a bonus card', query => query.bonus = [1000], 'bonus=1000'],
+        ['two bonus cards, in the order they were chosen', query => query.bonus = [1016, 1000], 'bonus=1016,1000'],
+        ['the Fan Art Pack', query => query.fanArt = true, 'fanart=on'],
+        ['one expansion switched off', query => query.expansion.oceania = false, 'expansion=base,european,asia,americas'],
+        ['the base game alone',
+            query => query.expansion = { core: true, european: false, oceania: false, asia: false, americas: false }, 'expansion=base'],
+        ['no expansion', query => query.expansion = { core: false, european: false, oceania: false, asia: false, americas: false },
+            'expansion='],
+        ['one promo pack switched off', query => query.promoPack.promoUS = false, 'promo=asia,ca,europe,nz,uk'],
+        ['no promo pack', query => query.promoPack = {
+            promoAsia: false, promoCA: false, promoEurope: false, promoNZ: false, promoUK: false, promoUS: false,
+        }, 'promo='],
+    ]
+
+    fields.forEach(([name, change, written]) => {
+        it(`writes ${name} as ?${written} and reads it back`, () => {
+            const shown = view(change)
+
+            expect(address(shown)).toBe(written)
+            expect(fromParams(written, everything())).toEqual(shown)
+            expect(fromParams(new URLSearchParams(written), everything())).toEqual(shown)
+        })
+    })
+
+    // The table above is written by hand, so a field added to SearchQuery could be missing from it and
+    // from the address. This walks the query itself: changing any one value in it has to change the
+    // address, and has to come back.
+    it('has a place for every value of the query', () => {
+        const changes: [string, (query: SearchQuery) => void][] = []
+        const walk = (path: string[], value: unknown) => {
+            const set = (to: unknown) => (query: SearchQuery) => {
+                const parent = path.slice(0, -1).reduce((part, key) => part[key], query)
+                parent[path[path.length - 1]] = to
+            }
+            if (typeof value === 'boolean')
+                changes.push([path.join('.'), set(!value)])
+            else if (typeof value === 'number' && path.length > 1 && (path[path.length - 1] === 'min' || path[path.length - 1] === 'max'))
+                changes.push([path.join('.'), set(RANGE_STEPS[path[0]].at(path[path.length - 1] === 'min' ? 1 : -2))])
+            else if (typeof value === 'number')
+                changes.push([path.join('.'), set(1)], [path.join('.'), set(2)])
+            else if (typeof value === 'string')
+                changes.push([path.join('.'), set('x')])
+            else if (Array.isArray(value))
+                changes.push([path.join('.'), set([1007])])
+            else
+                Object.keys(value).forEach(key => walk([...path, key], value[key]))
+        }
+        walk([], defaultQuery())
+
+        // 1 text, 1 bonus, 3 habitats x 2, 3 kinds, rulings, 5 + 6 sets, 4 ranges x 2, 5 colours, 8 foods x 2, 6 nests,
+        // 2 beaks, Fan Art.
+        expect(changes.length).toBe(61)
+        const seen = new Set<string>()
+        for (const [path, change] of changes) {
+            const shown = view(change)
+            const written = address(shown)
+
+            expect(written).withContext(path).not.toBe('')
+            expect(fromParams(written, everything())).withContext(path).toEqual(shown)
+            seen.add(written)
+        }
+        expect(seen.size).withContext('each change has an address of its own').toBe(changes.length)
+    })
+
+    it('writes a whole view in a fixed order, short enough to read', () => {
+        const shown = view(query => {
+            query.main = 'heron'
+            query.stats = {
+                habitat: { forest: 2, grassland: 0, wetland: 1 }, birds: true, hummingbirds: false, bonuses: false, rulings: true,
+            }
+            query.food = { ...query.food, fish: 1, seed: 2 }
+            query.colors = { brown: true, pink: false, white: true, teal: false, yellow: false }
+            query.nest = { bowl: false, cavity: false, ground: true, none: false, platform: true, wild: false }
+            query.beak = { left: true, right: false }
+            query.eggs = { min: 2, max: 4 }
+            query.points = { min: 3, max: 9 }
+            query.wingspan = { min: 50, max: 100 }
+            query.foodCost = { min: 1, max: 2 }
+            query.bonus = [1000, 1016]
+            query.fanArt = true
+            query.expansion = { core: true, european: true, oceania: false, asia: false, americas: false }
+            query.promoPack = { promoAsia: false, promoCA: false, promoEurope: false, promoNZ: false, promoUK: true, promoUS: false }
+        }, 'de')
+        const written = 'find=heron&kind=bird&rulings=on&habitat=-forest,wetland&food=-seed,fish&power=brown,white&nest=ground,platform'
+            + '&beak=left&eggs=2-4&points=3-9&wingspan=50-100&cost=1-2&bonus=1000,1016&fanart=on&expansion=base,european&promo=uk&lang=de'
+
+        expect(address(shown)).toBe(written)
+        expect(fromParams(written, everything())).toEqual(shown)
+        expect(toParams(shown, everything()).map(([name]) => name)).toEqual(VIEW_PARAMS.filter(name => written.includes(`${name}=`)))
+    })
+
+    describe('an address that is broken, or not ours', () => {
+        const nothing = [
+            'nest=burrow', 'kind=dragon', 'power=purple', 'beak=up', 'habitat=desert', 'habitat=-', 'food=-', 'food=pizza',
+            'eggs=', 'eggs=many', 'eggs=-', 'eggs=-2', 'eggs=1-2-3', 'eggs=1e3', 'eggs=2-', 'points=NaN', 'wingspan=big', 'cost=free',
+            'bonus=', 'bonus=9999', 'bonus=anatomist', 'bonus=-1000', 'bonus=1000.5', 'rulings=off', 'rulings=yes', 'fanart=maybe',
+            'expansion=moon', 'promo=mars', 'lang=xx', 'lang=', 'find=', 'unknown=1', 'utm_source=newsletter', '%', '%E0%A4%A', '&&&', '=',
+            '=&=', 'find', 'eggs', 'NEST=bowl', 'FIND=heron', 'find[]=heron', 'constructor=1', '__proto__=1', 'toString=bowl',
+            'q=heron', 's=heron', 'search=heron', 'query=heron', 'keyword=heron',
+        ]
+
+        nothing.forEach(search => {
+            it(`reads ?${search} as the plain address, without an error`, () => {
+                expect(fromParams(search, everything())).toEqual(view())
+                expect(toParams(fromParams(search, everything()), everything())).toEqual([])
+            })
+        })
+
+        it('keeps what it can read of a parameter and of an address', () => {
+            expect(address(fromParams('nest=bowl,burrow', everything()))).toBe('nest=bowl')
+            expect(address(fromParams('nest=burrow&beak=left&eggs=many&find=owl&lang=xx', everything()))).toBe('find=owl&beak=left')
+            expect(address(fromParams('food=fish,pizza,-seed', everything()))).toBe('food=-seed,fish')
+            expect(address(fromParams('bonus=1000,9999,abc,1016', everything()))).toBe('bonus=1000,1016')
+        })
+
+        it('reads values in any case, with spaces, and in any order', () => {
+            expect(address(fromParams('nest=PLATFORM,%20Bowl', everything()))).toBe('nest=bowl,platform')
+            expect(address(fromParams('habitat= -Wetland , forest', everything()))).toBe('habitat=forest,-wetland')
+            expect(address(fromParams('lang=DE&rulings=ON&eggs= 2 - 4 ', everything()))).toBe('rulings=on&eggs=2-4&lang=de')
+        })
+
+        it('takes the first of a parameter or a value given twice', () => {
+            expect(address(fromParams('nest=bowl&nest=cavity', everything()))).toBe('nest=bowl')
+            expect(address(fromParams('habitat=forest,-forest', everything()))).toBe('habitat=forest')
+            expect(address(fromParams('bonus=1000,1000,1016,1000', everything()))).toBe('bonus=1000,1016')
+        })
+
+        // Not broken: this is how "none of them" is written.
+        it('reads a list with nothing in it as none switched on', () => {
+            for (const search of ['nest=', 'nest', 'nest=,,', 'nest=%20']) {
+                const { nest } = fromParams(search, everything()).query
+
+                expect(Object.values(nest)).withContext(search).toEqual([false, false, false, false, false, false])
+            }
+            expect(address(fromParams('nest=,,', everything()))).toBe('nest=')
+        })
+
+        it('reads a list that names its default as nothing to say', () => {
+            expect(address(fromParams('kind=bird,hummingbird,bonus&nest=bowl,cavity,ground,platform,wild,none', everything()))).toBe('')
+            expect(address(fromParams('eggs=0-6&points=0-9&wingspan=0-500&cost=0-3', everything()))).toBe('')
+        })
+    })
+
+    describe('a number the slider does not have', () => {
+        const range = (search: string, field: 'eggs' | 'points' | 'wingspan' | 'foodCost') => fromParams(search, everything()).query[field]
+
+        it('past either end is held at that end', () => {
+            expect(range('eggs=2-99', 'eggs')).toEqual({ min: 2, max: 6 })
+            expect(range('eggs=7-9', 'eggs')).toEqual({ min: 6, max: 6 })
+            expect(range('points=77', 'points')).toEqual({ min: 9, max: 9 })
+            expect(range('wingspan=40-9000', 'wingspan')).toEqual({ min: 40, max: 500 })
+            expect(range('cost=2-4', 'foodCost')).toEqual({ min: 2, max: 3 })
+        })
+
+        it('between two ticks goes to the closest, and half-way between them outwards', () => {
+            expect(range('wingspan=60-70', 'wingspan')).toEqual({ min: 65, max: 75 })
+            expect(range('wingspan=45-200', 'wingspan')).toEqual({ min: 40, max: 100 })
+            expect(range('wingspan=45', 'wingspan')).toEqual({ min: 40, max: 50 })
+            expect(range('eggs=2.4-3.6', 'eggs')).toEqual({ min: 2, max: 4 })
+        })
+
+        it('reads a range written backwards', () => {
+            expect(range('eggs=4-2', 'eggs')).toEqual({ min: 2, max: 4 })
+            expect(address(fromParams('eggs=4-2', everything()))).toBe('eggs=2-4')
+        })
+    })
+
+    describe('a visitor with sets and a language of their own', () => {
+        const mine = (): Home => ({
+            expansion: { core: true, european: true, oceania: false, asia: false, americas: false },
+            promoPack: { ...defaultQuery().promoPack, promoUS: false },
+            language: 'de',
+        })
+
+        it('gets them from the plain address, and the address stays plain', () => {
+            const opened = fromParams('', mine())
+
+            expect(opened).toEqual(homeView(mine()))
+            expect(opened.query.expansion.oceania).toBe(false)
+            expect(opened.query.promoPack.promoUS).toBe(false)
+            expect(opened.language).toBe('de')
+            expect(toParams(opened, mine())).toEqual([])
+        })
+
+        it('has the sets written out once the view filters anything, so the link lists the same cards for anyone', () => {
+            const shown = { ...homeView(mine()), query: { ...homeView(mine()).query, fanArt: true } }
+            const written = address(shown, mine())
+
+            expect(written).toBe('fanart=on&expansion=base,european&promo=asia,ca,europe,nz,uk')
+            expect(fromParams(written, everything()).query).toEqual(shown.query)
+            expect(fromParams(written, mine())).toEqual(shown)
+        })
+
+        it('gets every set from an address that names none', () => {
+            const opened = fromParams('nest=bowl', mine())
+
+            expect(opened.query.expansion).toEqual(defaultQuery().expansion)
+            expect(opened.query.promoPack).toEqual(defaultQuery().promoPack)
+        })
+
+        // Nothing to say against the site's defaults, and still not this visitor's plain address.
+        it('has every set spelled out for the view that shows them all and filters nothing', () => {
+            const all = view(() => {}, 'de')
+            const written = address(all, mine())
+
+            expect(written).toBe('expansion=base,european,oceania,asia,americas&promo=asia,ca,europe,nz,uk,us')
+            expect(fromParams(written, mine())).toEqual(all)
+            // For a visitor who owns everything the same address is their plain one.
+            expect(address(fromParams(written, everything()))).toBe('')
+        })
+
+        it('reads a filter without a search text in their own language', () => {
+            expect(address(view(query => query.fanArt = true, 'de'), mine())).not.toContain('lang')
+            expect(fromParams('fanart=on', mine()).language).toBe('de')
+            expect(fromParams('fanart=on', everything()).language).toBe('en')
+        })
+
+        // A text finds cards by their names in one language, so an address with a text says which.
+        it('has the language written beside a search text that is not English', () => {
+            const shown = homeView(mine())
+            shown.query.main = 'Fischadler'
+
+            expect(address(shown, mine())).toBe('find=Fischadler&expansion=base,european&promo=asia,ca,europe,nz,uk&lang=de')
+            expect(address(view(query => query.main = 'Fischadler', 'de'), everything())).toBe('find=Fischadler&lang=de')
+            expect(fromParams('find=Fischadler&lang=de', everything()).language).toBe('de')
+        })
+
+        it('reads a search text without a language as English', () => {
+            expect(fromParams('find=osprey', mine()).language).toBe('en')
+            expect(address(view(query => query.main = 'osprey', 'en'), everything())).toBe('find=osprey')
+        })
+
+        it('keeps a language that is not their own in the address', () => {
+            expect(address({ ...homeView(mine()), language: 'en' }, mine()))
+                .toBe('expansion=base,european&promo=asia,ca,europe,nz,uk&lang=en')
+            expect(address(view(() => {}, 'fr'), everything())).toBe('lang=fr')
+            expect(fromParams('lang=fr', everything())).toEqual(view(() => {}, 'fr'))
+        })
+    })
+
+    describe('random views', () => {
+        // mulberry32: a fixed seed, so a failure can be run again.
+        const random = (seed: number) => () => {
+            seed = seed + 0x6D2B79F5 | 0
+            let t = Math.imul(seed ^ seed >>> 15, 1 | seed)
+            t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t
+            return ((t ^ t >>> 14) >>> 0) / 4294967296
+        }
+        const next = random(20261204)
+        const chance = (share: number) => next() < share
+        const pick = <T>(from: T[]): T => from[Math.floor(next() * from.length)]
+        const texts = [
+            'heron', 'great blue heron', 'Fischadler', ' owl ', 'a&b=c', 'x+y', '100%', '#1', 'a,b;c:d@e$f', '?find=', 'ミサゴ', 'żółw',
+            'українська', '"quoted" \'text\'', '-forest', 'tab\there', '/card/5', '%20', '%E0%A4%A', '\u{1F426}', '<b>', '  ',
+        ]
+        const bonusIds = BonusCards.map(card => card.id)
+        const switches = (values: { [key: string]: boolean }, share: number) =>
+            Object.keys(values).forEach(key => values[key] = chance(share))
+        const sets = (home: Home, share: number) => {
+            switches(home.expansion as unknown as { [key: string]: boolean }, share)
+            switches(home.promoPack as unknown as { [key: string]: boolean }, share)
+        }
+
+        const randomHome = (): Home => {
+            const home = everything()
+            if (chance(0.5))
+                sets(home, 0.7)
+            home.language = chance(0.5) ? 'en' : pick(LANGUAGES)
+            return home
+        }
+
+        const randomView = (home: Home): AddressView => {
+            const shown = homeView(home)
+            const { query } = shown
+            if (chance(0.1))
+                return shown
+            if (chance(0.4))
+                query.main = pick(texts)
+            if (chance(0.3)) {
+                query.stats.birds = chance(0.6)
+                query.stats.hummingbirds = chance(0.6)
+                query.stats.bonuses = chance(0.6)
+                query.stats.rulings = chance(0.4)
+            }
+            if (chance(0.3))
+                Object.keys(query.stats.habitat).forEach(key => query.stats.habitat[key] = pick([0, 0, 1, 2]))
+            if (chance(0.3))
+                Object.keys(query.food).forEach(key => query.food[key] = pick([0, 0, 0, 1, 2]))
+            if (chance(0.3))
+                switches(query.colors, 0.6)
+            if (chance(0.3))
+                switches(query.nest, 0.6)
+            if (chance(0.2))
+                switches(query.beak, 0.5)
+            for (const field of ['eggs', 'points', 'wingspan', 'foodCost'] as const) {
+                if (chance(0.25)) {
+                    const [a, b] = [pick(RANGE_STEPS[field]), pick(RANGE_STEPS[field])]
+                    query[field] = { min: Math.min(a, b), max: Math.max(a, b) }
+                }
+            }
+            if (chance(0.25))
+                query.bonus = Array.from(new Set(Array.from({ length: 1 + Math.floor(next() * 4) }, () => pick(bonusIds))))
+            query.fanArt = chance(0.15)
+            if (chance(0.3)) {
+                switches(query.expansion as unknown as { [key: string]: boolean }, 0.6)
+                switches(query.promoPack as unknown as { [key: string]: boolean }, 0.6)
+            }
+            if (chance(0.3))
+                shown.language = pick(LANGUAGES)
+            return shown
+        }
+
+        it('come back from the address they were written to, for the visitor who wrote it and for anyone else', () => {
+            const router = new DefaultUrlSerializer()
+            let plain = 0
+            for (let i = 0; i < 4000; i++) {
+                const home = randomHome()
+                const shown = randomView(home)
+                const params = toParams(shown, home)
+                const search = searchWithView('', params)
+                const context = `view ${i}: ${search}`
+
+                // The same visitor: on a reload, or coming back to it with Back.
+                expect(fromParams(search, home)).withContext(context).toEqual(shown)
+                // Written again, it is the same address: it does not change under the visitor.
+                expect(searchWithView(search, toParams(fromParams(search, home), home))).withContext(context).toBe(search)
+                // Nothing in it is left for the router, and the router reads the same values out of it.
+                expect(searchWithoutView(search)).withContext(context).toBe('')
+                expect(router.parse('/' + search).queryParams).withContext(context)
+                    .toEqual(Object.fromEntries(params))
+
+                if (!params.length) {
+                    plain++
+                    continue
+                }
+                // Someone else, with other sets and another language: the same cards. The language is
+                // theirs unless the address says one, or has a text, which is English unless it says.
+                const other = randomHome()
+                const theirs = fromParams(search, other)
+                const said = params.some(([name]) => name === 'lang')
+
+                expect(theirs.query).withContext(context).toEqual(shown.query)
+                expect(theirs.language).withContext(context).toBe(said ? shown.language : shown.query.main ? 'en' : other.language)
+            }
+            // Both kinds were tried.
+            expect(plain).toBeGreaterThan(100)
+            expect(plain).toBeLessThan(2000)
+        })
+    })
+
+    describe('beside the parameters of others', () => {
+        it('takes the view out of a query string and leaves the rest as it is written', () => {
+            expect(searchWithoutView('')).toBe('')
+            expect(searchWithoutView('?')).toBe('')
+            expect(searchWithoutView('?find=heron&nest=bowl')).toBe('')
+            expect(searchWithoutView('?utm_source=news+letter&find=heron&utm_medium=e%2Dmail&nest=bowl&x')).toBe(
+                '?utm_source=news+letter&utm_medium=e%2Dmail&x')
+            expect(searchWithoutView('?fbclid=AbC&lang=de')).toBe('?fbclid=AbC')
+            // A name is a name however it is encoded.
+            expect(searchWithoutView('?%66ind=heron&n%65st=bowl&a=1')).toBe('?a=1')
+            expect(searchWithoutView('?%=1&%E0%A4%A=2&find=3')).toBe('?%=1&%E0%A4%A=2')
+        })
+
+        it('puts the view after them', () => {
+            const params = toParams(view(query => query.main = 'heron'), everything())
+
+            expect(searchWithView('', params)).toBe('?find=heron')
+            expect(searchWithView('?utm_source=x', params)).toBe('?utm_source=x&find=heron')
+            expect(searchWithView('?find=owl&utm_source=x&nest=bowl', params)).toBe('?utm_source=x&find=heron')
+            expect(searchWithView('?find=owl&utm_source=x', [])).toBe('?utm_source=x')
+            expect(searchWithView('?find=owl', [])).toBe('')
+        })
+
+        it('owns exactly these names', () => {
+            expect([...VIEW_PARAMS]).toEqual([
+                'find', 'kind', 'rulings', 'habitat', 'food', 'power', 'nest', 'beak', 'eggs', 'points', 'wingspan', 'cost', 'bonus',
+                'fanart', 'expansion', 'promo', 'lang',
+            ])
+        })
+
+        // Google's tag, where the Analytics property has "Site search" switched on, looks in the address bar
+        // itself for these five names and sends the value it finds as the visitor's search term, whatever
+        // page address the site gave it. So the view may not use one of them, for the search text or for
+        // anything else; a link that carries one is not read, and the parameter stays as it was written.
+        const GOOGLE_READS_AS_A_SEARCH = ['q', 's', 'search', 'query', 'keyword']
+
+        it('owns no name that Google\'s tag reads from the address bar as a site search', () => {
+            expect(VIEW_PARAMS.filter(name => GOOGLE_READS_AS_A_SEARCH.includes(name.toLowerCase()))).toEqual([])
+        })
+
+        it('writes no such name, whatever the view', () => {
+            const shown = view(query => { query.main = 'search query keyword q s'; query.fanArt = true }, 'de')
+            const names = toParams(shown, everything()).map(([name]) => name)
+
+            expect(names).toEqual(['find', 'fanart', 'lang'])
+            expect(names.filter(name => GOOGLE_READS_AS_A_SEARCH.includes(name))).toEqual([])
+        })
+
+        GOOGLE_READS_AS_A_SEARCH.forEach(name => {
+            it(`leaves ?${name}= to whoever wrote it`, () => {
+                const search = `?${name}=heron&nest=bowl`
+                const bowlNests = view(query => Object.keys(query.nest).forEach(nest => query.nest[nest] = nest === 'bowl'))
+
+                expect(fromParams(search, everything())).toEqual(bowlNests)
+                expect(searchWithoutView(search)).toBe(`?${name}=heron`)
+                expect(searchWithView(search, toParams(fromParams(search, everything()), everything()))).toBe(search)
+            })
+        })
+    })
+
+    describe('what changed between two views', () => {
+        it('names the fields of the query, and the language', () => {
+            expect(changedFields(view(), view())).toEqual([])
+            expect(changedFields(view(), view(query => query.main = 'a'))).toEqual(['main'])
+            expect(changedFields(view(), view(query => query.stats.habitat.forest = 1))).toEqual(['stats'])
+            expect(changedFields(view(), view(query => { query.eggs.min = 1; query.fanArt = true }))).toEqual(['eggs', 'fanArt'])
+            expect(changedFields(view(), view(() => {}, 'de'))).toEqual(['language'])
+        })
+
+        it('does not mind the order the keys were written in, or a Fan Art filter that was never set', () => {
+            const rebuilt = view(query => {
+                query.food = { 'wild (food)': 0, 'no-food': 0, nectar: 0, rodent: 0, fish: 0, fruit: 0, seed: 0, invertebrate: 0 }
+                delete query.fanArt
+            })
+
+            expect(changedFields(view(), rebuilt)).toEqual([])
+            expect(toParams(rebuilt, everything())).toEqual([])
+        })
+    })
+})

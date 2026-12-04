@@ -37,17 +37,34 @@ Icons file, 24px wide; the letters of a listed name written backwards, as a cont
 come out as one glyph. A second test looks at the icons where they are: the open filter panel
 with a search typed and a bonus card chosen, and a card's dialog.
 
-[offline-fonts.spec.ts](offline-fonts.spec.ts) is the one spec that lets the service worker
-register, and it is about a visitor who comes back without a connection. First, the worker must
-fetch the fonts of the first screen by itself (the `first-screen-fonts` group of
-`ngsw-config.json`): the test registers the worker from a page that draws no text in a web font,
-waits for those files to be in its cache, and then checks that they are exactly the fonts the
-home page loads. That is what a visitor who already has the worker gets when a new version
-arrives behind a page still running the old one. Second, after a single visit to a card's page,
-every font file the page loaded must be in the worker's cache, the ones outside that group
-included (`src/app/offline-fonts.ts` hands them over). Both look at the cache and do not load a
-page offline: offline, the card art the worker has not kept fails to load, which the guard
-rightly reports.
+[offline-fonts.spec.ts](offline-fonts.spec.ts) and [offline-pictures.spec.ts](offline-pictures.spec.ts)
+are the two specs that let the service worker register, and they are about a visitor who comes
+back without a connection.
+
+The fonts first. The worker must fetch the fonts of the first screen, and the one a card's dialog
+adds, by itself (the `first-screen-fonts` group of `ngsw-config.json`): the test registers the
+worker from a page that draws no text in a web font, waits for those files to be in its cache,
+and then checks that they are exactly the fonts the home page and a card opened from it load.
+That is what a visitor who already has the worker gets when a new version arrives behind a page
+still running the old one. Second, after a single visit to a card's page in Polish, every font
+file the page loaded must be in the worker's cache, the ones outside that group included
+(`src/app/offline-files.ts` hands them over).
+
+Then the pictures, and here the page is loaded without a connection. After one visit to the list
+the connection is cut and the page loaded again: the first screen, the open filter panel and a
+card opened from the list must come back with no failed request, no picture without a width of
+its own (which is what the browser draws as a broken picture), no font that failed to load, and
+the birds of the first screen answered by the worker. The second test registers the worker from
+a page that does not start the app, so that the worker has only what it fetched by itself (the
+`first-screen-pictures` group as well as the fonts and the page): those files must be exactly
+the ones `ngsw.json` lists, none of them a bird picture, a link-preview picture, a card's page
+or card data, and the worker must not have asked the server for one either. Then, without a
+connection, the same first screen, panel and card must be whole, with the birds' own pictures
+the only thing missing, and nothing broken in their place. The guard still applies: a test
+names the requests it expects to fail (`guard.mayFail`), which are the species links' list
+under an opened card, the worker's own look for a new version, and in the second test the
+birds. A cut connection is checked, not assumed: a file the worker does not keep is asked for
+and must not arrive.
 
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid, follows a link in one
 of its rulings to another card and walks the history: bird to bird, bird to bonus card, from a card
@@ -88,6 +105,17 @@ list. It also checks the tile's focus ring (shown for the keyboard, not after a 
 of the controls that show only an icon: the language and expansion choices, the bonus-card field,
 the eight slider handles and the rulings' source links, in the dialogs and in the rulings view.
 
+[enter-in-search.spec.ts](enter-in-search.spec.ts) is about the search field, which sits inside
+the header of the filter panel, and the header opens or closes the panel on every Enter and Space
+that reaches it. The test types a name and presses Enter, with the panel closed and with it open:
+the panel's state, the list and the place of its first card must be what they were. At the desktop
+size the field keeps the focus; at the phone size, where the main pointer is a finger, it gives the
+focus up (which is what puts an on-screen keyboard away) and takes it back on a tap. Space in the
+field must type a space, Enter and Space on the field's clear button must clear the search and
+leave the panel alone, and the header itself must still open and close the panel from the keyboard
+(Tab to it, where it is tinted as the focused header always was, then Enter and Space) and on a
+click.
+
 [species-links.spec.ts](species-links.spec.ts) opens `/card/11` (American Robin) and checks the
 links under the card art: eBird, All About Birds and Wikipedia, each with its exact address and
 `target="_blank"` with `rel="noopener"`, and no request from the page to any of those three sites.
@@ -99,6 +127,44 @@ Each fitted text must be the same size all three times, every line of text must 
 box and the card (compared as rectangles, not `scrollHeight`), no text the fit shrank may still
 fit two pixels larger, and the explanation and percentage must be at least 10px, except
 Forest Population Monitor's percentage on a phone, which has 8px of card left.
+
+[view-address.spec.ts](view-address.spec.ts) is about the view kept in the address. It filters the
+list and reloads; opens the copied address in a second browser profile and compares the figures
+and the cards in order; walks Back and Forward through filters, a search (one step however many
+letters) and a slider (one step however far it moves); goes Back from the first view and must be
+out of the site; opens a card from a filtered list, reloads on it, closes it and walks the
+history; opens `/card/182?…` both from the test server's `404.html` and from the card's own page
+as GitHub Pages serves it; opens broken and half-right addresses; and checks that a link changes
+nothing the visitor has stored and which language a link opens in. The last group is about
+Google Analytics: each test opens a browser profile of its own in which the analytics hosts are
+answered by a stand-in for the tag, and looks at every request made to them. There must be none
+before a choice and after Decline, and after Accept none may carry a parameter of the view, in
+the hit, in the request's address or in its Referer header, while the address bar holds one.
+
+The stand-in learns of the page in each way Google's tag can:
+
+- It uses the page address and the referrer the site gives it, and reads them itself otherwise.
+- As the tag does for a property with "Site search" on, it looks in the address bar itself for
+  `q`, `s`, `search`, `query` and `keyword` and reports what it finds as a search term, and there
+  must be none; that is why the search text is `find` in the address.
+- As the tag does for a property that counts changes of the address as page views, it remembers
+  the address bar when it starts, wraps `history.pushState` and `replaceState`, and listens for
+  `popstate` and `hashchange` in the plain way the tag does. After a wrapped call and on those
+  events it reports a page view of the address bar, with the address it knew before as the page
+  the visitor came from. Of a visitor's own changes of the address (a card opened and closed,
+  Back, Forward, a fragment typed by hand) it must hear none.
+- It reports a page view when the browser shows the page again from its back/forward cache
+  (`pageshow` with `persisted`): the address bar, and the referrer as the browser has it. The
+  tests send that event by hand, because the headless shell they run in never keeps a page in
+  that cache. On a filtered list the stand-in must read the plain address at that moment; in a
+  tab that was opened from a filtered list it must not hear the event at all.
+
+One test opens a ruling's card in a new tab from a filtered list, where the browser hands the new
+page the list's whole address as the page it came from. One tries the stand-in's ears on a page
+of the same host that is not the site (`robots.txt`), where every one of those ways is heard.
+And every test ends with a control that makes the stand-in speak, because a stand-in that stays
+silent proves nothing: an address with `?q=` and a view is opened, and the test writes to the
+history itself through the function the stand-in wrapped.
 
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.
