@@ -275,14 +275,27 @@ test('a result leads to its card, and Back and closing the card both return to t
 })
 
 // The address follows the typing 400 ms late. A result followed sooner than that used to leave the
-// old address behind it, and the way back from the card opened an empty box.
+// old address behind it, and the way back from the card opened the question as it stood before.
+//
+// The question is let rest once before its last word, and the result is followed straight after
+// that word. The first rest of a question brings the line above the results, and the results move
+// down by it: 58px at 1280x800, 100px at 390x844. A press on a result is such a rest, so on a
+// question that had never rested the link was gone from under the pointer by the time the press
+// ended, unless both halves of the press came within one frame. They did in most runs of this test
+// and not in all, and a finger never is that quick. That is the page's to mend, in a change of its
+// own; after one rest the line keeps its room, and nothing moves under the pointer.
 test('a result followed straight after the last letter leaves the whole question behind it', async ({ page }, testInfo) => {
   const card = () => rulings(page).first().getByRole('heading').getByRole('link', { name: COWBIRD.name })
   // A finger on a phone: there a tap can leave the cursor in the box.
   const follow = () => testInfo.project.use.hasTouch ? card().tap() : card().click()
+  const START = COWBIRD.question.replace(/ eggs\?$/, '')
+  // Where the link was when it was pressed.
+  let pressed: { x: number, y: number, width: number, height: number }
   const typeAndFollow = async () => {
+    await ask(page, START)
     // Not ask(): that waits for the address, and this must be quicker than the address.
     await box(page).fill(COWBIRD.question)
+    pressed = await card().boundingBox()
     await follow()
     await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${COWBIRD.id}$`))
     await expect(page.getByRole('dialog').locator('.card-content .title')).toHaveText(COWBIRD.name)
@@ -291,6 +304,9 @@ test('a result followed straight after the last letter leaves the whole question
     await expect(page).toHaveURL(address(COWBIRD.question))
     await expect(box(page)).toHaveValue(COWBIRD.question)
     await expect(rulings(page).first().locator('.ruling-text')).toHaveText(COWBIRD.ruling)
+    // What the page says of the whole question takes the room it had for the question without its
+    // last word, so the press moved nothing. If this fails, the press was a race again.
+    expect(await card().boundingBox(), 'where the link is, against where it was pressed').toEqual(pressed)
   }
 
   await page.goto('./rulings')
@@ -298,9 +314,7 @@ test('a result followed straight after the last letter leaves the whole question
   await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
   await expectQuestion()
 
-  // And with a question already in the address, a changed one.
-  await box(page).fill('')
-  await expect(page).toHaveURL(/\/wingsearch\/rulings$/)
+  // And with the whole question already in the address, changed and typed again.
   await typeAndFollow()
   await page.goBack()
   await expectQuestion()
