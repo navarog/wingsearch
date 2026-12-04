@@ -92,8 +92,8 @@ app-consent.floating {
 
 // The link to the daily puzzle goes into the foot of that same room, but only when it follows the
 // panel directly. On a first visit the question is in the room, and a link pulled up behind it
-// would lie over the question's buttons on a screen 850 to about 1000px wide. There it follows
-// the question in the flow.
+// would lie on the question in a window 850 to 910px wide, and on its first button up to 874px.
+// There it follows the question in the flow.
 @media screen and (min-width: 850px) {
     app-search + app-daily-link {
         margin-top: -52px;
