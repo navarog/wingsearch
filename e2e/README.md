@@ -37,17 +37,34 @@ Icons file, 24px wide; the letters of a listed name written backwards, as a cont
 come out as one glyph. A second test looks at the icons where they are: the open filter panel
 with a search typed and a bonus card chosen, and a card's dialog.
 
-[offline-fonts.spec.ts](offline-fonts.spec.ts) is the one spec that lets the service worker
-register, and it is about a visitor who comes back without a connection. First, the worker must
-fetch the fonts of the first screen by itself (the `first-screen-fonts` group of
-`ngsw-config.json`): the test registers the worker from a page that draws no text in a web font,
-waits for those files to be in its cache, and then checks that they are exactly the fonts the
-home page loads. That is what a visitor who already has the worker gets when a new version
-arrives behind a page still running the old one. Second, after a single visit to a card's page,
-every font file the page loaded must be in the worker's cache, the ones outside that group
-included (`src/app/offline-fonts.ts` hands them over). Both look at the cache and do not load a
-page offline: offline, the card art the worker has not kept fails to load, which the guard
-rightly reports.
+[offline-fonts.spec.ts](offline-fonts.spec.ts) and [offline-pictures.spec.ts](offline-pictures.spec.ts)
+are the two specs that let the service worker register, and they are about a visitor who comes
+back without a connection.
+
+The fonts first. The worker must fetch the fonts of the first screen, and the one a card's dialog
+adds, by itself (the `first-screen-fonts` group of `ngsw-config.json`): the test registers the
+worker from a page that draws no text in a web font, waits for those files to be in its cache,
+and then checks that they are exactly the fonts the home page and a card opened from it load.
+That is what a visitor who already has the worker gets when a new version arrives behind a page
+still running the old one. Second, after a single visit to a card's page in Polish, every font
+file the page loaded must be in the worker's cache, the ones outside that group included
+(`src/app/offline-files.ts` hands them over).
+
+Then the pictures, and here the page is loaded without a connection. After one visit to the list
+the connection is cut and the page loaded again: the first screen, the open filter panel and a
+card opened from the list must come back with no failed request, no picture without a width of
+its own (which is what the browser draws as a broken picture), no font that failed to load, and
+the birds of the first screen answered by the worker. The second test registers the worker from
+a page that does not start the app, so that the worker has only what it fetched by itself (the
+`first-screen-pictures` group as well as the fonts and the page): those files must be exactly
+the ones `ngsw.json` lists, none of them a bird picture, a link-preview picture, a card's page
+or card data, and the worker must not have asked the server for one either. Then, without a
+connection, the same first screen, panel and card must be whole, with the birds' own pictures
+the only thing missing, and nothing broken in their place. The guard still applies: a test
+names the requests it expects to fail (`guard.mayFail`), which are the species links' list
+under an opened card, the worker's own look for a new version, and in the second test the
+birds. A cut connection is checked, not assumed: a file the worker does not keep is asked for
+and must not arrive.
 
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid, follows a link in one
 of its rulings to another card and walks the history: bird to bird, bird to bonus card, from a card
