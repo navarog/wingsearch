@@ -1,0 +1,226 @@
+import { birdCards } from '../store/card-data'
+import { answerOf, gameOf, withGiveUp, withGuess, withHint, withSent, wasSent, HINT_AFTER } from './daily-game'
+import {
+  Progress, SENT, STORAGE_KEY, emptyProgress, guessMark, hasPlayed, openProgressStore, parseProgress, serializeProgress, statsOf,
+} from './daily-progress'
+import { scheduleKey } from './daily-schedule'
+
+const named = (name: string) => birdCards.find(card => card['Common name'] === name)
+
+/** Plays puzzle `number`: the given wrong guesses, then the day's bird when `win`. */
+function play(progress: Progress, number: number, wrong: number, win: boolean): Progress {
+  const answer = answerOf(birdCards, number)
+  const others = birdCards.filter(card => scheduleKey(card) !== scheduleKey(answer))
+  for (let i = 0; i < wrong; i++) progress = withGuess(progress, number, others[i], answer)
+  return win ? withGuess(progress, number, answer, answer) : progress
+}
+
+describe('daily game', () => {
+  it('is won by guessing the day\'s bird, and takes no guess after that', () => {
+    const answer = answerOf(birdCards, 3)
+    let progress = play(emptyProgress(), 3, 2, true)
+    let game = gameOf(progress, 3, birdCards)
+    expect(game.result).toBe('won')
+    expect(game.guesses.length).toBe(3)
+    expect(game.guesses[2]).toBe(answer)
+    expect(game.rows.length).toBe(3)
+    expect(game.left).toBe(5)
+    const after = withGuess(progress, 3, named('Osprey'), answer)
+    expect(after).toBe(progress)
+    progress = withGiveUp(progress, 3)
+    game = gameOf(progress, 3, birdCards)
+    expect(game.result).toBe('won')
+  })
+
+  it('is lost at the eighth wrong guess', () => {
+    const game = gameOf(play(emptyProgress(), 3, 8, false), 3, birdCards)
+    expect(game.result).toBe('lost')
+    expect(game.left).toBe(0)
+    expect(gameOf(play(emptyProgress(), 3, 7, false), 3, birdCards).result).toBeUndefined()
+    expect(gameOf(play(emptyProgress(), 3, 7, true), 3, birdCards).result).toBe('won')
+  })
+
+  it('counts a bird once, however often it is guessed', () => {
+    const answer = answerOf(birdCards, 3)
+    const wrong = birdCards.find(card => card !== answer)
+    const once = withGuess(emptyProgress(), 3, wrong, answer)
+    expect(withGuess(once, 3, wrong, answer)).toBe(once)
+  })
+
+  it('can be given up while it is open, and only then', () => {
+    const open = play(emptyProgress(), 3, 2, false)
+    expect(gameOf(withGiveUp(open, 3), 3, birdCards).result).toBe('gave')
+    expect(gameOf(withGiveUp(open, 3), 3, birdCards).guesses.length).toBe(2)
+    const lost = play(emptyProgress(), 3, 8, false)
+    expect(withGiveUp(lost, 3)).toBe(lost)
+  })
+
+  it('offers the first hint after three guesses and the second after five, and shows none unasked', () => {
+    expect(HINT_AFTER).toEqual([3, 5])
+    const offered = (wrong: number) => gameOf(play(emptyProgress(), 3, wrong, false), 3, birdCards).hintsOffered
+    expect([0, 1, 2, 3, 4, 5, 6, 7].map(offered)).toEqual([0, 0, 0, 1, 1, 2, 2, 2])
+    let progress = play(emptyProgress(), 3, 2, false)
+    expect(withHint(progress, 3)).toBe(progress)
+    progress = withHint(play(emptyProgress(), 3, 3, false), 3)
+    expect(gameOf(progress, 3, birdCards).hints).toBe(1)
+    expect(withHint(progress, 3)).toBe(progress)
+    progress = withHint(play(progress, 3, 5, false), 3)
+    expect(gameOf(progress, 3, birdCards).hints).toBe(2)
+    expect(withHint(progress, 3)).toBe(progress)
+  })
+
+  it('leaves the other days alone', () => {
+    const progress = play(play(emptyProgress(), 3, 1, true), 4, 2, false)
+    expect(gameOf(progress, 3, birdCards).result).toBe('won')
+    expect(gameOf(progress, 4, birdCards).guesses.length).toBe(2)
+    expect(gameOf(progress, 5, birdCards).guesses).toEqual([])
+  })
+
+  it('remembers which events a puzzle has sent, each by itself', () => {
+    let progress = withSent(emptyProgress(), 3, SENT.view)
+    expect(wasSent(progress, 3, SENT.view)).toBe(true)
+    expect(wasSent(progress, 3, SENT.start)).toBe(false)
+    expect(wasSent(progress, 4, SENT.view)).toBe(false)
+    progress = withSent(withSent(progress, 3, SENT.solved), 3, SENT.solved)
+    expect(progress.days[3].e).toBe(SENT.view | SENT.solved)
+    expect(hasPlayed(progress)).toBe(false)
+    expect(hasPlayed(play(progress, 3, 1, false))).toBe(true)
+  })
+})
+
+describe('daily results and streak', () => {
+  const wins = (numbers: number[]) => numbers.reduce((progress, number) => play(progress, number, 1, true), emptyProgress())
+
+  it('counts played, won, the streak and the guesses each win took', () => {
+    let progress = wins([1, 2, 3])
+    progress = play(progress, 4, 8, false)
+    progress = play(progress, 5, 0, true)
+    expect(statsOf(progress, 5)).toEqual({ played: 5, won: 4, streak: 1, best: 3, spread: [1, 3, 0, 0, 0, 0, 0, 0] })
+  })
+
+  it('keeps the streak through today until today\'s puzzle is played, and ends it after a missed day', () => {
+    const progress = wins([10, 11, 12])
+    expect(statsOf(progress, 12).streak).toBe(3)
+    expect(statsOf(progress, 13).streak).toBe(3)
+    expect(statsOf(progress, 14).streak).toBe(0)
+    expect(statsOf(progress, 14).best).toBe(3)
+    expect(statsOf(wins([10, 12]), 12).streak).toBe(1)
+    expect(statsOf(withGiveUp(play(wins([10, 11]), 12, 1, false), 12), 12).streak).toBe(0)
+  })
+
+  // A clock set back a day shows yesterday's puzzle again, already solved. Nothing can be
+  // guessed on it, so the same day cannot be won twice and the streak cannot be credited twice.
+  it('does not credit a day twice when the clock jumps back', () => {
+    const progress = wins([20, 21])
+    expect(statsOf(progress, 21)).toEqual(jasmine.objectContaining({ played: 2, won: 2, streak: 2, best: 2 }))
+    // The clock now says it is the day of No. 20 again.
+    const again = play(progress, 20, 1, true)
+    expect(again).toBe(progress)
+    expect(gameOf(again, 20, birdCards).result).toBe('won')
+    expect(statsOf(again, 20)).toEqual(jasmine.objectContaining({ played: 2, won: 2, best: 2 }))
+    // And forward again: still two days, a streak of two.
+    expect(statsOf(play(again, 21, 0, true), 21)).toEqual(jasmine.objectContaining({ played: 2, won: 2, streak: 2, best: 2 }))
+    // A clock set a year back finds no game to play twice either, and breaks nothing.
+    expect(statsOf(progress, 1).played).toBe(2)
+  })
+})
+
+describe('daily storage', () => {
+  it('is one readable entry, and the day\'s bird is not in it as a name or an id', () => {
+    const answer = answerOf(birdCards, 30)
+    const text = serializeProgress(withSent(play(emptyProgress(), 30, 2, true), 30, SENT.view), 30)
+    const stored = JSON.parse(text)
+    expect(Object.keys(stored)).toEqual(['v', 'days'])
+    expect(stored.days[30].r).toBe('won')
+    expect(stored.days[30].g.length).toBe(3)
+    expect(stored.days[30].g[2]).toBe(guessMark(scheduleKey(answer)))
+    for (const card of birdCards.filter(bird => text.includes(bird['Common name']) || text.includes(bird['Scientific name'])))
+      fail(`the stored game names ${card['Common name']}`)
+    expect(stored.days[30].g.includes(answer.id)).toBe(false)
+    // While the game is open, nothing of the day's bird is in it at all: only the guesses made.
+    const open = serializeProgress(play(emptyProgress(), 30, 2, false), 30)
+    expect(open.includes(String(guessMark(scheduleKey(answer))))).toBe(false)
+  })
+
+  it('comes back as it was stored', () => {
+    const progress = withHint(play(emptyProgress(), 30, 3, false), 30)
+    expect(parseProgress(serializeProgress(progress, 30))).toEqual(progress)
+    const game = gameOf(parseProgress(serializeProgress(progress, 30)), 30, birdCards)
+    expect(game.guesses.length).toBe(3)
+    expect(game.hints).toBe(1)
+  })
+
+  it('keeps only the count of the guesses of days gone by', () => {
+    const progress = play(play(emptyProgress(), 30, 2, true), 33, 1, false)
+    const stored = JSON.parse(serializeProgress(progress, 33))
+    expect(stored.days[30]).toEqual({ c: 3, r: 'won' })
+    expect(stored.days[33].g.length).toBe(1)
+    expect(statsOf(parseProgress(JSON.stringify(stored)), 33).spread[2]).toBe(1)
+  })
+
+  it('starts empty from anything that is not its own', () => {
+    for (const text of [null, '', 'x', '[]', '{"v":2,"days":{}}', '{"v":1}', '{"v":1,"days":null}'])
+      expect(parseProgress(text)).toEqual(emptyProgress())
+    expect(parseProgress('{"v":1,"days":{"0":{"r":"won"},"x":{"r":"won"},"7":{"r":"no","g":["a",5,6.5],"h":-1,"e":"1"}}}'))
+      .toEqual({ v: 1, days: { 7: { g: [5] } } })
+  })
+
+  function storage(): Storage {
+    const items = new Map<string, string>()
+    return {
+      getItem: key => items.get(key) ?? null,
+      setItem: (key, value) => void items.set(key, String(value)),
+      removeItem: key => void items.delete(key),
+      clear: () => items.clear(),
+      key: () => null,
+      get length() {
+        return items.size
+      },
+    }
+  }
+
+  it('reads and writes the browser\'s storage under one key, and clears it', () => {
+    const area = storage()
+    const store = openProgressStore(() => area)
+    expect(store.kept).toBe(true)
+    expect(area.length).toBe(0)
+    const progress = play(emptyProgress(), 30, 1, true)
+    store.save(progress, 30)
+    expect(area.length).toBe(1)
+    expect(area.getItem(STORAGE_KEY)).toBe(serializeProgress(progress, 30))
+    expect(openProgressStore(() => area).load()).toEqual(progress)
+    store.clear()
+    expect(area.length).toBe(0)
+    expect(store.load()).toEqual(emptyProgress())
+  })
+
+  // Storage refused: the property itself throws (cookies blocked for the site), or every write
+  // does (some private windows, a full disk). The game goes on in memory and says so.
+  it('plays on in memory when the browser refuses storage', () => {
+    const refusals: (() => Storage)[] = [
+      () => { throw new DOMException('denied', 'SecurityError') },
+      () => undefined,
+      () => ({ ...storage(), setItem: () => { throw new DOMException('full', 'QuotaExceededError') } }),
+    ]
+    for (const refusal of refusals) {
+      const store = openProgressStore(refusal)
+      expect(store.kept).toBe(false)
+      expect(store.load()).toEqual(emptyProgress())
+      const progress = play(emptyProgress(), 30, 1, true)
+      store.save(progress, 30)
+      expect(store.load()).toEqual(progress)
+      store.clear()
+      expect(store.load()).toEqual(emptyProgress())
+    }
+  })
+
+  it('goes on in memory when storage is taken away while the page is open', () => {
+    const area = storage()
+    const store = openProgressStore(() => area)
+    area.setItem = () => { throw new DOMException('full', 'QuotaExceededError') }
+    const progress = play(emptyProgress(), 30, 1, true)
+    store.save(progress, 30)
+    expect(store.kept).toBe(false)
+    expect(store.load()).toEqual(progress)
+  })
+})

@@ -1,9 +1,13 @@
 import { TestBed, ComponentFixture } from '@angular/core/testing'
 import { NO_ERRORS_SCHEMA } from '@angular/core'
+import { Title } from '@angular/platform-browser'
+import { Router } from '@angular/router'
 import { RouterTestingModule } from '@angular/router/testing'
 import { AppComponent } from './app.component'
 import { CookiesService } from './cookies.service'
 import { AnalyticsService, ConsentChoice } from './analytics.service'
+import { DAILY_TITLE, isDailyUrl } from './daily/daily-route'
+import { HOME_TITLE } from './display/display.component'
 import { TranslatePipe } from './translate.pipe'
 
 // AppComponent's template is just the app-search / app-display / app-consent
@@ -96,6 +100,74 @@ describe('AppComponent', () => {
       fixture.detectChanges()
 
       expect(compiled.querySelector('app-consent')).toBeTruthy()
+    })
+  })
+
+  // "Guess today's bird" is a page of its own at /daily: the shell shows it in place of the search
+  // panel and the list, and fetches its code when the address first asks for it.
+  describe('the daily puzzle', () => {
+    let router: Router
+    let load: jasmine.Spy
+
+    beforeEach(() => {
+      router = TestBed.inject(Router)
+      router.resetConfig([{ path: 'daily', component: AppComponent }, { path: 'card/:id', component: AppComponent }])
+      load = spyOn(component, 'loadDaily')
+      fixture.detectChanges()
+    })
+
+    afterEach(() => TestBed.inject(Title).setTitle(HOME_TITLE))
+
+    it('is not loaded, and not shown, while the address is the list\'s', async () => {
+      await router.navigateByUrl('/')
+      fixture.detectChanges()
+      expect(component.onDaily()).toBe(false)
+      expect(load).not.toHaveBeenCalled()
+      expect(fixture.nativeElement.querySelector('app-search')).toBeTruthy()
+      expect(fixture.nativeElement.querySelector('app-daily-link')).toBeTruthy()
+      expect(fixture.nativeElement.querySelector('.daily-wait')).toBeNull()
+    })
+
+    it('takes the place of the search panel and the list at /daily, with its own tab title', async () => {
+      await router.navigateByUrl('/daily')
+      fixture.detectChanges()
+      expect(component.onDaily()).toBe(true)
+      expect(load).toHaveBeenCalledTimes(1)
+      expect(fixture.nativeElement.querySelector('app-search')).toBeNull()
+      expect(fixture.nativeElement.querySelector('app-display')).toBeNull()
+      expect(fixture.nativeElement.querySelector('app-daily-link')).toBeNull()
+      expect(fixture.nativeElement.querySelector('.daily-wait')).toBeTruthy()
+      expect(fixture.nativeElement.querySelector('footer')).toBeTruthy()
+      expect(TestBed.inject(Title).getTitle()).toBe(DAILY_TITLE)
+    })
+
+    it('gives the list back, and its title, when the address leaves /daily', async () => {
+      await router.navigateByUrl('/daily')
+      await router.navigateByUrl('/card/182')
+      fixture.detectChanges()
+      expect(component.onDaily()).toBe(false)
+      expect(fixture.nativeElement.querySelector('app-search')).toBeTruthy()
+      expect(fixture.nativeElement.querySelector('app-display')).toBeTruthy()
+      expect(TestBed.inject(Title).getTitle()).toBe(HOME_TITLE)
+    })
+
+    it('says so when its code cannot be fetched, and offers to try again', async () => {
+      await router.navigateByUrl('/daily')
+      component.dailyFailed.set(true)
+      fixture.detectChanges()
+      const wait: HTMLElement = fixture.nativeElement.querySelector('.daily-wait')
+      expect(wait.textContent).toContain('The puzzle could not be loaded.')
+      wait.querySelector('button').click()
+      expect(load).toHaveBeenCalledTimes(2)
+    })
+
+    it('names no bird in its title', () => {
+      expect(DAILY_TITLE).toBe('Guess today\'s bird – a daily Wingspan puzzle | Wingsearch')
+      expect(isDailyUrl('/daily')).toBe(true)
+      expect(isDailyUrl('/daily?x=1')).toBe(true)
+      expect(isDailyUrl('/dailyx')).toBe(false)
+      expect(isDailyUrl('/card/5')).toBe(false)
+      expect(isDailyUrl('/')).toBe(false)
     })
   })
 })

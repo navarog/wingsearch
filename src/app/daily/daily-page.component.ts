@@ -277,7 +277,11 @@ export class DailyPageComponent {
         if (event.isComposing || event.keyCode === 229)
           return
         event.preventDefault()
-        this.choose()
+        // With the list put away by Escape, Enter brings it back and guesses nothing unseen.
+        if (this.dismissed())
+          this.dismissed.set(false)
+        else
+          this.choose()
         break
       case 'Escape':
         if (this.listOpen())

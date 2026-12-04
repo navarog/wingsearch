@@ -34,7 +34,7 @@
               autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go"
               [placeholder]="w(words.guessPlaceholder)" [value]="typed()"
               (input)="onType(guessInput.value)" (keydown)="onKey($event)" (focus)="onFocus()" (blur)="onBlur()">
-            <button type="button" class="go" [disabled]="!options().length" (click)="choose()">{{ w(words.guessButton) }}</button>
+            <button type="button" class="go" [disabled]="!options().length" (mousedown)="$event.preventDefault()" (click)="choose()">{{ w(words.guessButton) }}</button>
             <ul id="daily-options" class="options" role="listbox" [attr.aria-label]="w(words.guessLabel)" [hidden]="!listOpen()">
               @for (option of options(); track option.bird.id; let i = $index) {
                 <li role="option" id="daily-option-{{ i }}" [class.active]="i === active()" [attr.aria-selected]="i === active()"

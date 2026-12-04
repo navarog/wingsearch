@@ -1,0 +1,539 @@
+import { Location } from '@angular/common'
+import { WritableSignal, signal } from '@angular/core'
+import { ComponentFixture, TestBed } from '@angular/core/testing'
+import { provideRouter } from '@angular/router'
+import { MockStore, provideMockStore } from '@ngrx/store/testing'
+import { AnalyticsService } from '../analytics.service'
+import { BirdCard } from '../store/app.interfaces'
+import { initialState } from '../store/app.reducer'
+import { birdCards } from '../store/card-data'
+import { TranslatePipe } from '../translate.pipe'
+import { answerOf } from './daily-game'
+import { DailyPageComponent } from './daily-page.component'
+import { STORAGE_KEY } from './daily-progress'
+import { dateOf, inPool, keyOfDay, poolOf, scheduleKey } from './daily-schedule'
+
+// The page itself, drawn for real against the card data, with the clock held and Analytics
+// replaced by a list of what it was sent. The browser's storage is the test browser's own, and is
+// emptied of the page's one key around each spec.
+describe('DailyPageComponent', () => {
+  const TODAY = 8
+  let fixture: ComponentFixture<DailyPageComponent>
+  let page: DailyPageComponent
+  let element: HTMLElement
+  let counting: WritableSignal<boolean>
+  let sent: [string, Record<string, number>][]
+  let store: MockStore
+
+  const named = (name: string) => birdCards.find(card => card['Common name'] === name)
+  const answer = (number = TODAY) => answerOf(birdCards, number)
+  const wrong = (count: number, number = TODAY): BirdCard[] =>
+    birdCards.filter(card => inPool(card) && scheduleKey(card) !== scheduleKey(answer(number))).slice(0, count)
+  const text = () => element.textContent.replace(/\s+/g, ' ')
+  const names = () => sent.map(([name]) => name)
+
+  /** Opens the page at noon of the day of puzzle No. `number`. */
+  function open({ accepted = true, number = TODAY, hour = 12 } = {}) {
+    const [year, month, day] = dateOf(number).split('-').map(Number)
+    jasmine.clock().mockDate(new Date(year, month - 1, day, hour))
+    counting = signal(accepted)
+    TestBed.resetTestingModule()
+    TestBed.configureTestingModule({
+      imports: [DailyPageComponent],
+      providers: [
+        provideMockStore({ initialState: { app: initialState } }),
+        provideRouter([]),
+        TranslatePipe,
+        { provide: AnalyticsService, useValue: {
+          counting,
+          sendEvent: (name: string, values: Record<string, number>) => {
+            if (counting()) sent.push([name, values])
+          },
+        } },
+      ],
+    })
+    store = TestBed.inject(MockStore)
+    spyOn(store, 'dispatch').and.callThrough()
+    fixture = TestBed.createComponent(DailyPageComponent)
+    page = fixture.componentInstance
+    element = fixture.nativeElement
+    fixture.detectChanges()
+    // What the first drawing set off (the how-to-play sheet for a newcomer) is drawn too.
+    fixture.detectChanges()
+  }
+
+  /** Closes the how-to-play sheet a newcomer is shown, as its button does. */
+  function start() {
+    element.querySelector<HTMLDialogElement>('app-daily-help dialog').close()
+    fixture.detectChanges()
+  }
+
+  function guess(...birds: BirdCard[]) {
+    for (const bird of birds) {
+      page.guess(bird)
+      fixture.detectChanges()
+    }
+  }
+
+  beforeEach(() => {
+    localStorage.removeItem(STORAGE_KEY)
+    jasmine.clock().install()
+    sent = []
+  })
+
+  afterEach(() => {
+    fixture?.destroy()
+    jasmine.clock().uninstall()
+    localStorage.removeItem(STORAGE_KEY)
+  })
+
+  it('is headed "Guess today\'s bird" and shows the number of the visitor\'s day', () => {
+    open()
+    expect(element.querySelector('h1').textContent).toBe('Guess today\'s bird')
+    expect(element.querySelector('.number').textContent).toBe('No. 8')
+    expect(element.querySelector('.count').textContent).toBe('Guess 1 of 8')
+  })
+
+  it('explains itself to a visitor who has not played here, and not again once they have', () => {
+    open()
+    const sheet = element.querySelector<HTMLDialogElement>('app-daily-help dialog')
+    expect(sheet.open).toBe(true)
+    expect(sheet.querySelector('.done').textContent).toBe('Start guessing')
+    sheet.close()
+    guess(wrong(1)[0])
+    fixture.destroy()
+    open()
+    expect(element.querySelector<HTMLDialogElement>('app-daily-help dialog').open).toBe(false)
+    element.querySelector<HTMLElement>('.open-help').click()
+    fixture.detectChanges()
+    expect(element.querySelector<HTMLDialogElement>('app-daily-help dialog').open).toBe(true)
+    expect(element.querySelector('app-daily-help .done').textContent).toBe('Close')
+  })
+
+  // Decision: the day's bird is nowhere but on the solved page.
+  it('does not hold the day\'s bird anywhere on the page until the game is over', () => {
+    open()
+    const bird = answer()
+    const holds = () => element.innerHTML.includes(bird['Common name']) || element.innerHTML.includes(bird['Scientific name'])
+      || element.innerHTML.includes(`/${bird.id}.webp`) || element.innerHTML.includes(`card/${bird.id}`)
+    expect(holds()).toBe(false)
+    guess(...wrong(3))
+    page.showHint()
+    fixture.detectChanges()
+    expect(holds()).toBe(false)
+    expect(localStorage.getItem(STORAGE_KEY)).not.toContain(bird['Common name'])
+    guess(bird)
+    expect(holds()).toBe(true)
+    expect(element.querySelector('app-daily-reveal .name').textContent).toBe(bird['Common name'])
+  })
+
+  it('answers a guess with a row of seven tiles, the newest row first', () => {
+    open()
+    const [first, second] = wrong(2)
+    guess(first, second)
+    const rows = [...element.querySelectorAll('app-daily-row')]
+    expect(rows.map(row => row.querySelector('.name').textContent)).toEqual([second['Common name'], first['Common name']])
+    expect(rows[0].querySelectorAll('app-daily-tile').length).toBe(7)
+    expect(rows[0].querySelector('.label').textContent).toBe('Guess 2')
+    // Each tile is a picture with a sentence for a name, and the row can take the focus and says it all.
+    const tile = rows[0].querySelector('app-daily-tile')
+    expect(tile.getAttribute('role')).toBe('img')
+    expect(tile.getAttribute('aria-label')).toMatch(/^Habitat: [a-z, ]+\. (A match|Partly: some in common|No match)\.$/)
+    const row = rows[0].querySelector('.row')
+    expect(row.getAttribute('tabindex')).toBe('0')
+    expect(row.getAttribute('aria-label')).toContain(`Guess 2: ${second['Common name']}. Habitat: `)
+    expect(element.querySelector('.said').textContent).toContain('6 guesses left.')
+    expect(element.querySelector('.count').textContent).toBe('Guess 3 of 8')
+  })
+
+  it('reveals the bird with the card\'s own flavour text, a link to its card and the result', () => {
+    open()
+    const bird = answer()
+    guess(...wrong(2), bird)
+    const reveal = element.querySelector('app-daily-reveal')
+    expect(reveal.querySelector('.result').textContent).toBe('Solved in 3!')
+    expect(reveal.querySelector('.flavour').textContent).toBe(bird['Flavor text'])
+    expect(bird['Flavor text'].length).toBeGreaterThan(20)
+    expect(reveal.querySelector('.plate img').getAttribute('src')).toBe(`assets/cards/birds/${bird.id}.webp`)
+    expect(reveal.querySelector('.plate img').getAttribute('alt')).toBe(`Picture of ${bird['Common name']}`)
+    const link = reveal.querySelector('a.card')
+    expect(link.getAttribute('href')).toBe(`/card/${bird.id}`)
+    // The link carries no Analytics event of its own, so a bird's name is not sent from this page.
+    expect(element.querySelector('[appAnalyticsEvent], [appanalyticsevent]')).toBeNull()
+    expect(element.querySelector('#daily-guess')).toBeNull()
+    expect(element.querySelector('.said').textContent).toContain(`Solved in 3! Today's bird: ${bird['Common name']}.`)
+  })
+
+  it('shows a lost game and a given-up game the same reveal, with the bird\'s own values', () => {
+    open()
+    guess(...wrong(8))
+    expect(element.querySelector('app-daily-reveal .result').textContent).toBe('Out of guesses')
+    expect(element.querySelector('app-daily-reveal .name').textContent).toBe(answer()['Common name'])
+    expect(element.querySelectorAll('app-daily-reveal .values app-daily-tile').length).toBe(7)
+    fixture.destroy()
+    localStorage.removeItem(STORAGE_KEY)
+
+    open()
+    expect(element.querySelector('.give-up')).withContext('nothing to give up before the first guess').toBeNull()
+    guess(wrong(1)[0])
+    element.querySelector<HTMLElement>('.give-up').click()
+    fixture.detectChanges()
+    expect(element.querySelector('app-daily-reveal')).toBeNull()
+    element.querySelector<HTMLElement>('.give-yes').click()
+    fixture.detectChanges()
+    expect(element.querySelector('app-daily-reveal .result').textContent).toBe('Not this time')
+  })
+
+  it('offers a hint from the third guess and a second from the fifth, and only shows one when asked', () => {
+    open()
+    const bird = answer()
+    guess(...wrong(2))
+    expect(element.querySelector('.hint')).toBeNull()
+    expect(element.querySelector('.hint-later').textContent).toBe('You can ask for a hint after 3 guesses.')
+    guess(wrong(3)[2])
+    expect(element.querySelector('.hints')).toBeNull()
+    element.querySelector<HTMLElement>('.hint').click()
+    fixture.detectChanges()
+    expect(element.querySelector('.hints').textContent).toMatch(/^Today's bird is from: (Base game|European expansion|Oceania expansion|Asia|Americas expansion)$/)
+    expect(element.querySelector('.hint-later').textContent).toBe('You can ask for a hint after 5 guesses.')
+    guess(...wrong(5).slice(3))
+    element.querySelector<HTMLElement>('.hint').click()
+    fixture.detectChanges()
+    expect(element.querySelectorAll('.hints li')[1].textContent).toBe(`Its name begins with “${bird['Common name'][0]}”.`)
+    expect(element.querySelector('.hint')).toBeNull()
+    expect(element.querySelector('.hint-later')).toBeNull()
+    expect(page.game().hints).toBe(2)
+  })
+
+  // Two birds of the pool share all seven clues. On the day of one of them the other gets a row
+  // of seven matches, and the page says that it is not the bird.
+  it('says so when a guess matches on every clue and is not the day\'s bird', () => {
+    const pool = poolOf(birdCards)
+    const chickadee = scheduleKey(named('Mountain Chickadee'))
+    let number = 1
+    while (keyOfDay(pool, number) !== chickadee) number++
+    open({ number })
+    guess(named('Red-Breasted Nuthatch'))
+    expect(page.game().result).toBeUndefined()
+    const row = element.querySelector('app-daily-row')
+    expect([...row.querySelectorAll('app-daily-tile')].every(tile => tile.classList.contains('hit'))).toBe(true)
+    expect(row.querySelector('.note').textContent).toBe('Same clues, another bird')
+    expect(element.querySelector('.said').textContent).toContain('Same clues, another bird.')
+    guess(named('Mountain Chickadee'))
+    expect(page.game().result).toBe('won')
+  })
+
+  describe('the guess box', () => {
+    function type(value: string) {
+      const input = element.querySelector<HTMLInputElement>('#daily-guess')
+      input.focus()
+      input.value = value
+      input.dispatchEvent(new Event('input'))
+      fixture.detectChanges()
+      return input
+    }
+    const press = (input: HTMLInputElement, key: string) => {
+      input.dispatchEvent(new KeyboardEvent('keydown', { key, bubbles: true, cancelable: true }))
+      fixture.detectChanges()
+    }
+    const options = () => [...element.querySelectorAll('#daily-options li')].map(option => option.textContent.trim())
+
+    it('lists birds for what is typed, and Enter guesses the marked one', () => {
+      open()
+      start()
+      const input = type('osprey')
+      expect(input.getAttribute('aria-expanded')).toBe('true')
+      expect(options()[0]).toBe('Osprey')
+      expect(input.getAttribute('aria-activedescendant')).toBe('daily-option-0')
+      press(input, 'Enter')
+      expect(page.game().guesses.map(bird => bird['Common name'])).toEqual(['Osprey'])
+      expect(input.value).toBe('')
+      expect(document.activeElement).toBe(input)
+    })
+
+    it('moves through the list with the arrow keys, and Escape closes it', () => {
+      open()
+      start()
+      const input = type('barn')
+      const listed = options()
+      expect(listed.length).toBeGreaterThan(1)
+      press(input, 'ArrowDown')
+      expect(input.getAttribute('aria-activedescendant')).toBe('daily-option-1')
+      expect(element.querySelector('#daily-option-1').getAttribute('aria-selected')).toBe('true')
+      press(input, 'ArrowUp')
+      press(input, 'ArrowUp')
+      expect(input.getAttribute('aria-activedescendant')).toBe(`daily-option-${listed.length - 1}`)
+      press(input, 'Escape')
+      expect(input.getAttribute('aria-expanded')).toBe('false')
+      expect(element.querySelector<HTMLElement>('#daily-options').hidden).toBe(true)
+      // Enter does not guess a bird of a list that is put away: it brings the list back.
+      press(input, 'Enter')
+      expect(page.game().guesses).toEqual([])
+      expect(input.getAttribute('aria-expanded')).toBe('true')
+      press(input, 'Enter')
+      expect(page.game().guesses.map(bird => bird['Common name'])).toEqual([listed[listed.length - 1]])
+    })
+
+    it('says when no bird goes by what is typed, and guesses nothing', () => {
+      open()
+      start()
+      const input = type('zzzzqqq')
+      expect(options()).toEqual(['No bird by that name'])
+      expect(element.querySelector<HTMLButtonElement>('.go').disabled).toBe(true)
+      press(input, 'Enter')
+      expect(page.game().guesses).toEqual([])
+    })
+
+    it('does not offer a bird that was guessed already', () => {
+      open()
+      start()
+      expect(type('osprey') && options()).toContain('Osprey')
+      guess(named('Osprey'))
+      type('osprey')
+      expect(options()).not.toContain('Osprey')
+    })
+
+    // Decision: what is typed here is not the site's search. It goes to no store action and
+    // never into the address.
+    it('is not the site\'s search: nothing typed reaches the store or the address', () => {
+      open()
+      start()
+      const location = TestBed.inject(Location)
+      const before = [location.path(), window.location.href]
+      const input = type('osprey')
+      press(input, 'Enter')
+      type('mallard')
+      expect(store.dispatch).not.toHaveBeenCalled()
+      expect([location.path(), window.location.href]).toEqual(before)
+      expect(input.getAttribute('name')).toBeNull()
+      expect(input.closest('form')).toBeNull()
+    })
+  })
+
+  describe('what Analytics is told', () => {
+    const ALLOWED: Record<string, string[]> = {
+      puzzle_view: ['puzzle_number'],
+      puzzle_start: ['puzzle_number'],
+      puzzle_guess: ['puzzle_number', 'guess_number'],
+      puzzle_solved: ['puzzle_number', 'guesses'],
+      puzzle_gave_up: ['puzzle_number'],
+      puzzle_share: ['puzzle_number'],
+    }
+
+    async function share() {
+      spyOn(navigator.clipboard, 'writeText').and.resolveTo()
+      await page.share()
+      fixture.detectChanges()
+    }
+
+    afterEach(() => {
+      // Six events, each with the puzzle's number, and whole numbers only.
+      for (const [name, values] of sent) {
+        expect(Object.keys(values)).withContext(name).toEqual(ALLOWED[name])
+        expect(Object.values(values).every(value => Number.isInteger(value))).withContext(name).toBe(true)
+      }
+    })
+
+    it('a game won in three: each of the events once, with the number of the puzzle', async () => {
+      open()
+      expect(sent).toEqual([['puzzle_view', { puzzle_number: 8 }]])
+      guess(...wrong(2), answer())
+      await share()
+      expect(sent).toEqual([
+        ['puzzle_view', { puzzle_number: 8 }],
+        ['puzzle_start', { puzzle_number: 8 }],
+        ['puzzle_guess', { puzzle_number: 8, guess_number: 1 }],
+        ['puzzle_guess', { puzzle_number: 8, guess_number: 2 }],
+        ['puzzle_guess', { puzzle_number: 8, guess_number: 3 }],
+        ['puzzle_solved', { puzzle_number: 8, guesses: 3 }],
+        ['puzzle_share', { puzzle_number: 8 }],
+      ])
+      expect(element.querySelector('.share-note').textContent).toBe('Copied. Paste it wherever you like.')
+      // Shared a second time: copied again, counted once.
+      await page.share()
+      expect(names().filter(name => name === 'puzzle_share').length).toBe(1)
+    })
+
+    it('a game given up, and a game lost', () => {
+      open()
+      guess(...wrong(2))
+      page.giveUp()
+      expect(names()).toEqual(['puzzle_view', 'puzzle_start', 'puzzle_guess', 'puzzle_guess', 'puzzle_gave_up'])
+      fixture.destroy()
+      localStorage.removeItem(STORAGE_KEY)
+      sent = []
+
+      open()
+      guess(...wrong(8))
+      expect(names()).toEqual(['puzzle_view', 'puzzle_start', ...new Array(8).fill('puzzle_guess')])
+      expect(sent[sent.length - 1]).toEqual(['puzzle_guess', { puzzle_number: 8, guess_number: 8 }])
+    })
+
+    it('sends nothing twice when the page is loaded again: not the view, not the solved game', async () => {
+      open()
+      guess(wrong(1)[0])
+      fixture.destroy()
+      open()
+      guess(answer())
+      await share()
+      const all = [...sent]
+      expect(names()).toEqual(['puzzle_view', 'puzzle_start', 'puzzle_guess', 'puzzle_guess', 'puzzle_solved', 'puzzle_share'])
+      fixture.destroy()
+      // The solved page, loaded again and shared again.
+      open()
+      expect(element.querySelector('app-daily-reveal .result').textContent).toBe('Solved in 2!')
+      await page.share()
+      expect(sent).toEqual(all)
+    })
+
+    it('sends nothing for a visitor who has not accepted, whatever they do', async () => {
+      open({ accepted: false })
+      guess(...wrong(3))
+      page.showHint()
+      guess(answer())
+      await share()
+      expect(sent).toEqual([])
+      expect(localStorage.getItem(STORAGE_KEY)).not.toContain('"e"')
+    })
+
+    // A game is counted from its first guess. One started before the visitor accepted sends the
+    // view from that moment and none of the later events, so "solved" is never counted without
+    // its "start".
+    it('counts the view from the moment the visitor accepts, and not the game that was already started', () => {
+      open({ accepted: false })
+      guess(wrong(1)[0])
+      counting.set(true)
+      fixture.detectChanges()
+      expect(sent).toEqual([['puzzle_view', { puzzle_number: 8 }]])
+      guess(answer())
+      expect(names()).toEqual(['puzzle_view'])
+    })
+
+    it('stops when the visitor declines in the middle of a game', () => {
+      open()
+      guess(wrong(1)[0])
+      counting.set(false)
+      guess(answer())
+      expect(names()).toEqual(['puzzle_view', 'puzzle_start', 'puzzle_guess'])
+    })
+
+    it('never sends a hint, the results or anything of the bird', () => {
+      open()
+      guess(...wrong(3))
+      page.showHint()
+      page.openStats()
+      page.openHelp()
+      guess(answer())
+      const bird = answer()
+      const all = JSON.stringify(sent)
+      expect(all).not.toContain(bird['Common name'])
+      expect(all).not.toContain(String(bird.id))
+      expect(new Set(names())).toEqual(new Set(['puzzle_view', 'puzzle_start', 'puzzle_guess', 'puzzle_solved']))
+    })
+  })
+
+  describe('the day', () => {
+    it('brings the next bird at the visitor\'s midnight while the page is open, and counts its view', () => {
+      open({ hour: 23 })
+      guess(...wrong(2))
+      expect(element.querySelector('.number').textContent).toBe('No. 8')
+      jasmine.clock().tick(59 * 60 * 1000)
+      fixture.detectChanges()
+      expect(element.querySelector('.number').textContent).toBe('No. 8')
+      expect(element.querySelector('.new-day')).toBeNull()
+      jasmine.clock().tick(61 * 1000)
+      fixture.detectChanges()
+      expect(element.querySelector('.number').textContent).toBe('No. 9')
+      expect(element.querySelector('.new-day').textContent).toBe('A new day, a new bird.')
+      expect(element.querySelectorAll('app-daily-row').length).toBe(0)
+      expect(element.querySelector('.count').textContent).toBe('Guess 1 of 8')
+      expect(names()).toEqual(['puzzle_view', 'puzzle_start', 'puzzle_guess', 'puzzle_guess', 'puzzle_view'])
+      expect(sent[sent.length - 1]).toEqual(['puzzle_view', { puzzle_number: 9 }])
+      // Yesterday's game is still what it was.
+      guess(answer(9))
+      expect(page.stats()).toEqual(jasmine.objectContaining({ played: 1, won: 1, streak: 1 }))
+      expect(JSON.parse(localStorage.getItem(STORAGE_KEY)).days[8].g.length).toBe(2)
+    })
+
+    it('counts down to the visitor\'s next midnight', () => {
+      open({ hour: 9 })
+      guess(answer())
+      expect(element.querySelector('app-daily-reveal .next').textContent).toBe('Next bird in 15 h 0 min')
+      jasmine.clock().tick(61 * 60 * 1000)
+      fixture.detectChanges()
+      expect(element.querySelector('app-daily-reveal .next').textContent).toBe('Next bird in 13 h 59 min')
+    })
+
+    // A clock set back a day shows that day's puzzle as it was left: solved, with nothing to guess.
+    it('shows a day that was already played as played, when the clock jumps back', () => {
+      open({ number: 8 })
+      guess(answer(8))
+      fixture.destroy()
+      open({ number: 9 })
+      guess(answer(9))
+      expect(page.stats()).toEqual(jasmine.objectContaining({ played: 2, won: 2, streak: 2 }))
+      fixture.destroy()
+      open({ number: 8 })
+      expect(element.querySelector('app-daily-reveal .result').textContent).toBe('Solved in 1!')
+      expect(element.querySelector('#daily-guess')).toBeNull()
+      page.guess(wrong(1, 8)[0])
+      expect(page.stats()).toEqual(jasmine.objectContaining({ played: 2, won: 2, best: 2 }))
+      expect(names().filter(name => name === 'puzzle_solved').length).toBe(2)
+    })
+  })
+
+  describe('the results', () => {
+    it('are kept in the browser under one key, whatever was answered about cookies, and the sheet says so', () => {
+      open({ accepted: false })
+      guess(answer())
+      expect(Object.keys(localStorage).filter(key => key.includes('daily'))).toEqual([STORAGE_KEY])
+      page.openStats()
+      fixture.detectChanges()
+      const sheet = element.querySelector('app-daily-stats')
+      expect([...sheet.querySelectorAll('.figures dd')].map(figure => figure.textContent)).toEqual(['1', '1', '1', '1'])
+      expect(sheet.querySelector('.kept').textContent)
+        .toBe('Kept in this browser only, whatever you answered about cookies. Nothing of it is sent anywhere.')
+    })
+
+    it('are removed by "Clear my results", after a question', () => {
+      open()
+      guess(answer())
+      page.openStats()
+      fixture.detectChanges()
+      const sheet = element.querySelector('app-daily-stats')
+      sheet.querySelector<HTMLElement>('.clear').click()
+      fixture.detectChanges()
+      expect(localStorage.getItem(STORAGE_KEY)).not.toBeNull()
+      sheet.querySelector<HTMLElement>('.clear-yes').click()
+      fixture.detectChanges()
+      expect(localStorage.getItem(STORAGE_KEY)).toBeNull()
+      expect([...sheet.querySelectorAll('.figures dd')].map(figure => figure.textContent)).toEqual(['0', '0', '0', '0'])
+      expect(sheet.querySelector('.note').textContent).toBe('Cleared.')
+      // Today's game is gone with them, and playing it again on this page is not counted again.
+      const before = sent.length
+      guess(answer())
+      expect(page.game().result).toBe('won')
+      expect(sent.length).toBe(before)
+    })
+
+    // Storage refused: the page still plays, and says that the streak cannot be kept.
+    it('plays on where the browser refuses storage, and says the results cannot be kept', () => {
+      spyOn(Storage.prototype, 'setItem').and.throwError(new DOMException('denied', 'SecurityError'))
+      open()
+      expect(element.querySelector('.not-kept').textContent)
+        .toBe('This browser does not let the page keep anything, so your results and streak last only until the page is closed.')
+      guess(...wrong(2), answer())
+      expect(element.querySelector('app-daily-reveal .result').textContent).toBe('Solved in 3!')
+      expect(page.stats().streak).toBe(1)
+      expect(localStorage.getItem(STORAGE_KEY)).toBeNull()
+      page.openStats()
+      fixture.detectChanges()
+      expect(element.querySelector('app-daily-stats .kept').textContent).toContain('last only until the page is closed')
+    })
+  })
+
+  it('gives the cookie question a place when the shell hands it one', () => {
+    open()
+    expect(element.querySelector('.question')).toBeNull()
+  })
+})
