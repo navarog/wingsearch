@@ -87,6 +87,40 @@ opened straight from its address, and after closing the dialog. At every step th
 must show the card the address names; Back from the first card must close it onto the list with the
 search kept, the scroll position kept and the tile that opened it focused.
 
+[card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens
+as. A visitor's first request for `/card/2` must be answered with status 200 and the card's own
+page, summary and title included, before the app starts, and with scripts switched off the
+summary is what stays; an address of no card gets `404.html` and the list. At 1280x800 and
+1920x1080 the first screen must hold the card, the name, the eight tiles, the power and the
+first lines of the appendix entry, with the text beside the card and no more than 80 characters
+to a line. A hummingbird card gets the same page without the numbers, and a bonus card its
+dialog. On a phone nothing may reach past the screen, the row of bonus cards must scroll inside
+itself, the bar must stay at the top, and the fold must open and close from the keyboard.
+Nothing inside the page may move while it loads (the browser's own layout-shift entries, which
+must be none). The bar names the card only once the page's heading has left the screen (on a
+phone, the name printed on the card), without moving anything, and without a transition when
+reduced motion is asked for. From the keyboard, Space, Shift+Space, End, Home and the arrows
+scroll the page, Tab reaches "All cards", and Enter there, Escape and Back each return to the
+list with the focus on the tile. "All cards" returns to the place the list was left at, and to
+exactly the filtered list a card was opened from; a click beside the sheet closes the page, and
+letting go of a dragged selection there does not. The headings must come in order, a ruling's
+link must draw the next card anew, and no request may be made for a plate, which the site does
+not have.
+
+[every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird
+card, in English, at both sizes (on the phone with the fold open). On each page nothing may
+reach sideways past the sheet or past its own box (a tile, a bonus card's place, the power, the
+appendix entry, the rulings, the Fan Art line), no picture may be broken, the bird's own
+included, no heading may be empty and no heading may have nothing under it. The cards are
+opened one after another in one page, the way Back and Forward move between cards, and a
+failure names the card. Then, in each of the other eleven languages, the cards with the longest
+translated name, the longest single word in a name, the longest power and the longest appendix
+entry; the hummingbird cards are translated in no language. And at 320, 360, 761, 900, 1024,
+1199, 1200 and 1920px wide, the cards with the widest food cost, three habitats, the longest
+wingspan, the most continents, the longest name, the longest word, the most rulings, the
+longest power and the longest appendix entry. One known fault is pinned there and not hidden:
+the Japanese file names a symbol the site has no picture of (`NO_PICTURE`).
+
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
 with the cookie banner unanswered, at both sizes and at 320px wide, and checks that the point a
 tap at the centre of every control would hit belongs to that control: as the panel opens, and
@@ -130,8 +164,8 @@ list and reloads; opens the copied address in a second browser profile and compa
 and the cards in order; walks Back and Forward through filters, a search (one step however many
 letters) and a slider (one step however far it moves); goes Back from the first view and must be
 out of the site; opens a card from a filtered list, reloads on it, closes it and walks the
-history; opens `/card/182?…` both from the test server's `404.html` and from the card's own page
-as GitHub Pages serves it; opens broken and half-right addresses; and checks that a link changes
+history; opens `/card/182?…`, which is answered with the card's own page as GitHub Pages answers
+it; opens broken and half-right addresses; and checks that a link changes
 nothing the visitor has stored and which language a link opens in. The last group is about
 Google Analytics: each test opens a browser profile of its own in which the analytics hosts are
 answered by a stand-in for the tag, and looks at every request made to them. There must be none
@@ -163,6 +197,15 @@ And every test ends with a control that makes the stand-in speak, because a stan
 silent proves nothing: an address with `?q=` and a view is opened, and the test writes to the
 history itself through the function the stand-in wrapped.
 
+Two tests are about what a card sends. A card tells Analytics of the tile that opened it, with
+the card's name, and of nothing else: one test opens a bird from a filtered list, follows a
+ruling's link, walks Back and Forward, closes the card with Escape, Close and Back, and opens a
+hummingbird card, and the events must be exactly the tiles'. It uses only what a card had before
+it was a page, so it gives the same list on a build from before. The other uses what the page
+added (its bar, its fold, its row of bonus cards, the keys that scroll it, the click beside the
+sheet, a card's own address) and must hear nothing more. Both leave out the list's own
+`Scroll cards`, which a list shorter than the window sends once when a card is opened over it.
+
 [ai-pack.spec.ts](ai-pack.spec.ts) is about the "Bird display" select, which the filter panel shows
 while the search text is `images`. The public site offers the silhouettes and Robbie's hand-drawn
 birds there. It used to offer AI-made pictures too, and the public build no longer has them. The
@@ -188,8 +231,9 @@ Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test an
 In CI they run after the build, and the deploy job cannot start when they fail.
 
 [pages-server.mjs](pages-server.mjs) is the server: files under `/wingsearch/` only, `index.html`
-for directories, and `404.html` with status 404 for any path without a file, which is how
-`/card/<id>` works on Pages. `node e2e/pages-server.mjs dist/wingsearch 4173` serves a build by
+for directories, for a path without a file the file of that name with `.html` after it and
+status 200 (which is how Pages answers `/card/<id>`, with the card's own page), and `404.html`
+with status 404 for any other path without a file. `node e2e/pages-server.mjs dist/wingsearch 4173` serves a build by
 hand.
 
 ## Visual comparison
