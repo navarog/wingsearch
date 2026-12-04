@@ -61,6 +61,16 @@ function sitePictures(root) {
       .map(name => ({ pack, name, path: join(cards, pack, name) })))
 }
 
+/** The sent file as pixels. A file that has the first bytes of a picture and is not one is refused. */
+async function decodeSent(codec, bytes, file) {
+  try {
+    return await codec.decode(bytes, file.type)
+  } catch (error) {
+    if (error.code !== 'UNDECODABLE') throw error
+    throw new Refusal(`The file begins as a ${file.kind} and cannot be decoded as one: it is broken or cut short.`)
+  }
+}
+
 /**
  * Rows 1 to 5 for one picture and one card, and the picture as the pack would store it.
  * `replacing` is the id of a card whose own community picture is not compared with (a swap).
@@ -68,7 +78,7 @@ function sitePictures(root) {
 async function examine(codec, root, picturePath, card, { replacing } = {}) {
   const bytes = readPicture(picturePath)
   const file = inspect(bytes, picturePath)
-  const decoded = await codec.decode(bytes, file.type)
+  const decoded = await decodeSent(codec, bytes, file)
   const { natural } = decoded
   const sides = [natural.width, natural.height].sort().join()
   if (sides !== [file.width, file.height].sort().join()) {
@@ -133,7 +143,7 @@ async function examine(codec, root, picturePath, card, { replacing } = {}) {
       verdict: hidden > HIDDEN_MOST ? 'fail' : parts.length ? 'eye' : 'pass',
       text: `the drawing lies ${across(mark.box.left)} to ${across(mark.box.right)} across and ${down(mark.box.top)} to ${down(mark.box.bottom)} down; `
         + `on ${card.kind === 'Bird' ? 'a bird card' : 'a hummingbird card'} the name row ends at ${percent(zone.top)}`
-        + (zone.bottom < 1 ? ` and the power begins at ${percent(zone.bottom)}` : '')
+        + (zone.bottom < 1 ? ` and ${card.kind === 'Bird' ? 'the power begins' : 'the card\'s lower edge cuts the picture'} at ${percent(zone.bottom)}` : '')
         + (parts.length ? `; ${parts.join(', ')}` : '; nothing of it is under the card\'s print'),
     }
   }
@@ -165,7 +175,7 @@ async function examine(codec, root, picturePath, card, { replacing } = {}) {
       ? { verdict: 'fail', text: `it is ${whose} again: ${label} (${measure})` }
       : closest.distance < NEAR
         ? { verdict: 'eye', text: `it is close to ${whose}, ${label} (${measure}): look at the two side by side` }
-        : { verdict: 'pass', text: `compared with ${number(compared)} pictures; the closest is ${label} (${measure})` }
+        : { verdict: 'pass', text: `compared with ${number(compared)} ${compared === 1 ? 'picture' : 'pictures'}; the closest is ${label} (${measure})` }
   }
 
   const carried = file.carries.length ? `the file carries ${file.carries.join(', ')}` : 'the file carries nothing but the picture'
@@ -323,7 +333,7 @@ export async function run(argv, { out = console.log, root: defaultRoot } = {}) {
     const bytes = readPicture(picture)
     const file = inspect(bytes, picture)
     return withCodec(async codec => {
-      const decoded = await codec.decode(bytes, file.type)
+      const decoded = await decodeSent(codec, bytes, file)
       const ground = background(decoded)
       const image = ground.kind === 'plain' ? takeOutBackground(decoded, ground.colour).image : decoded
       const { drawOnCard } = await import('./browser.mjs')

@@ -103,7 +103,8 @@ export async function openCodec() {
         pictures: pictures.map(bytes => bytes.toString('base64')), type, maxWidth: box.width, maxHeight: box.height,
       })
       return results.map(result => {
-        if (result.error) throw new Error(`the browser could not decode the picture: ${result.error}`)
+        // Told apart from a fault of the script's: a file that is cut short or broken is the sender's.
+        if (result.error) throw Object.assign(new Error(`the browser could not decode the picture: ${result.error}`), { code: 'UNDECODABLE' })
         return {
           natural: result.natural, width: result.width, height: result.height,
           data: new Uint8ClampedArray(Buffer.from(result.base64, 'base64')),
