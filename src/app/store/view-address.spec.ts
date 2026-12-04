@@ -2,8 +2,8 @@ import { DefaultUrlSerializer } from '@angular/router'
 import { SearchQuery } from './app.interfaces'
 import BonusCards from '../../assets/data/bonus.json'
 import {
-    AddressView, Home, LANGUAGES, QUESTION, RANGE_STEPS, VIEW_PARAMS, changedFields, defaultQuery, fromParams, homeView, questionIn,
-    searchWithView, searchWithoutView, serialize, toParams,
+    AddressView, Home, LANGUAGES, RANGE_STEPS, VIEW_PARAMS, changedFields, defaultQuery, fromParams, homeView, searchWithView,
+    searchWithoutView, serialize, toParams,
 } from './view-address'
 
 // A visitor who owns everything and reads English: for them the plain address is the site's defaults.
@@ -438,31 +438,8 @@ describe('the view in the address', () => {
         it('owns exactly these names', () => {
             expect([...VIEW_PARAMS]).toEqual([
                 'find', 'kind', 'rulings', 'habitat', 'food', 'power', 'nest', 'beak', 'eggs', 'points', 'wingspan', 'cost', 'bonus',
-                'fanart', 'expansion', 'promo', 'lang', 'ask',
+                'fanart', 'expansion', 'promo', 'lang',
             ])
-        })
-
-        // The question of the rules question page: no part of a view, and one of the site's names all the
-        // same, so that it is taken out of whatever is shown to another script wherever the view is.
-        it('owns the name of the rules question, which no view writes or reads', () => {
-            expect(QUESTION).toBe('ask')
-            expect(searchWithoutView('?ask=Can+I+look+through+the+discard+pile%3F')).toBe('')
-            expect(searchWithoutView('?utm_source=x&ask=pink%20power&find=heron')).toBe('?utm_source=x')
-            expect(searchWithoutView('?%61sk=pink')).toBe('')
-
-            const asked = fromParams('?ask=heron&nest=bowl', everything())
-            expect(asked).toEqual(fromParams('?nest=bowl', everything()))
-            expect(toParams(asked, everything()).map(([name]) => name)).toEqual(['nest'])
-        })
-
-        it('reads the question of an address, and only under its own name', () => {
-            expect(questionIn('')).toBe('')
-            expect(questionIn('?find=heron&nest=bowl')).toBe('')
-            expect(questionIn('?ask=')).toBe('')
-            expect(questionIn('?ask=Can+I+look+through+the+discard+pile%3F&find=heron')).toBe('Can I look through the discard pile?')
-            expect(questionIn('?utm_source=x&ask=pink%20power')).toBe('pink power')
-            expect(questionIn('?ask=first&ask=second')).toBe('first')
-            expect(questionIn('?q=pink+power&query=pink&search=pink')).toBe('')
         })
 
         // Google's tag, where the Analytics property has "Site search" switched on, looks in the address bar

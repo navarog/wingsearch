@@ -185,23 +185,8 @@ const ORDER = [
     'expansion', 'promo', LANGUAGE,
 ]
 
-/**
- * The question on the rules question page: `/rulings?ask=Can+I+look+through+the+discard+pile`. It is not
- * part of the view, since no field of the search form holds it and it is written on that page only. But it
- * is a visitor's own words in the address, as the search text is, so ViewAddressService writes it as it
- * writes the view, and it is one of the names below: whatever keeps the view from another script on the
- * page keeps the question from it by the same code. Not `q`, for the reason the search text is not.
- */
-export const QUESTION = 'ask'
-
-/**
- * Every parameter name the site itself keeps in the address: the view's, and the rules question. Any other
- * parameter of an address is left exactly as it is.
- */
-export const VIEW_PARAMS: readonly string[] = [...ORDER, QUESTION]
-
-/** The question an address asks on the rules question page; empty when it asks none. */
-export const questionIn = (search: string): string => new URLSearchParams(search).get(QUESTION) ?? ''
+/** Every parameter name the view owns. Any other parameter of an address is left exactly as it is. */
+export const VIEW_PARAMS: readonly string[] = ORDER
 
 const BONUS_IDS = new Set<number>(BonusCards.map(card => card.id))
 

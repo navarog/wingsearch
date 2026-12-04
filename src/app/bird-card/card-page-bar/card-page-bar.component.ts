@@ -2,12 +2,6 @@ import { Component, Input, inject } from '@angular/core'
 import { TranslatePipe } from '../../translate.pipe'
 
 /**
- * What the page is closed with by "All cards". `DisplayComponent` then goes to the list, wherever the
- * card was opened from; closed in any other way, a card goes back to where it was opened from.
- */
-export const TO_THE_LIST = 'list'
-
-/**
  * The bar that stays at the top of a card's page: the way back to the list, the card's name once the
  * page's own heading has left the screen, and Close.
  */
@@ -19,8 +13,6 @@ export const TO_THE_LIST = 'list'
 })
 export class CardPageBarComponent {
   private translate = inject(TranslatePipe)
-
-  readonly toTheList = TO_THE_LIST
 
   @Input()
   name: string

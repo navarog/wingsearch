@@ -87,24 +87,6 @@ opened straight from its address, and after closing the dialog. At every step th
 must show the card the address names; Back from the first card must close it onto the list with the
 search kept, the scroll position kept and the tile that opened it focused.
 
-[rules-question.spec.ts](rules-question.spec.ts) covers the rules question page at `/rulings`, with the question in the
-address as `?ask=`: the link on the list opens it over the list; a question shows its ruling with the card link and the
-source link exactly as the card's dialog has them; the address reloaded shows the same question and
-results; a question no ruling is close to says so, and one that shares nothing shows nothing; a
-card named in the question brings the rulings of its page under a line of their own, the same
-rulings its dialog lists; typed letter by letter, the rulings change between the letters while
-what the page says about them, and its bar, change only 350 ms or more after a letter; a
-result's card opens, and Back and closing it both return to the question, with the page pinned
-behind whichever dialog is open; a result followed straight after the last letter, before the
-address has caught up, still leaves the whole question behind it (a tap on the phone); the way back
-from a card finds the results as far down as they were, the card lists open and the focus on the
-link that was followed; Tab stays inside the dialog and Escape returns the focus to the link; the
-card search holds its query and results before, during and after; in German the card links take
-the German names while the rulings stay English; and on a first visit, with the cookie banner
-unanswered, the link starts below the banner and the first card below the link, at both sizes and
-at 900px wide, where a link pulled up into the room under the search panel would lie over the
-banner's buttons.
-
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
 with the cookie banner unanswered, at both sizes and at 320px wide, and checks that the point a
 tap at the centre of every control would hit belongs to that control: as the panel opens, and
@@ -174,19 +156,33 @@ The stand-in learns of the page in each way Google's tag can:
   that cache. On a filtered list the stand-in must read the plain address at that moment; in a
   tab that was opened from a filtered list it must not hear the event at all.
 
-Three more tests walk the rules question page in the same way, because its question
-(`/rulings?ask=…`) is kept in the address by the same code as the view: after Accept (the typing,
-a result's card and its closing, Back and Forward, a page shown again, a fragment, a ruling's
-source), for a visitor who accepted earlier and opens a link with a question, and for a result's
-card opened in a new tab. They fail if a request to an analytics host holds `ask=` or a word of
-the question.
-
 One test opens a ruling's card in a new tab from a filtered list, where the browser hands the new
 page the list's whole address as the page it came from. One tries the stand-in's ears on a page
 of the same host that is not the site (`robots.txt`), where every one of those ways is heard.
 And every test ends with a control that makes the stand-in speak, because a stand-in that stays
 silent proves nothing: an address with `?q=` and a view is opened, and the test writes to the
 history itself through the function the stand-in wrapped.
+
+[ai-pack.spec.ts](ai-pack.spec.ts) is about the "Bird display" select, which the filter panel shows
+while the search text is `images`. The public site offers the silhouettes and Robbie's hand-drawn
+birds there. It used to offer AI-made pictures too, and the public build no longer has them. The
+tests check that the select lists the two and that nothing on the page says "AI-made"; that a
+visitor whose browser still stores the choice of that pack (the `assetPack` cookie, set by hand,
+on the list's folder as the select wrote it) sees silhouettes, with no request for a picture of
+the pack and the stored choice gone, from the list and from a card's address; and that the address
+the pictures had answers 404. One more test is for a local build that has the pack. No workflow
+builds one, so it only runs by hand:
+
+```bash
+npx ng build --configuration production,ai-pack --output-hashing=bundles --base-href /wingsearch/
+cp dist/wingsearch-ai-pack/index.html dist/wingsearch-ai-pack/404.html
+E2E_SITE=dist/wingsearch-ai-pack E2E_AI_PACK=1 npx playwright test e2e/ai-pack.spec.ts
+```
+
+That is `npm run build:ai-pack` with the base path these tests serve under. There the third entry
+must read "AI-made (Stable Diffusion)", its dialog must say so and link to the scripts, and the
+cards must show the pack's pictures. Without `E2E_AI_PACK` the same build fails every test of the
+file, as a public build that had the pack would.
 
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.

@@ -4,7 +4,9 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
+    "start:ai-pack": "ng serve --configuration ai-pack",
     "build": "ng build",
+    "build:ai-pack": "ng build --configuration production,ai-pack --output-hashing=bundles && cp dist/wingsearch-ai-pack/index.html dist/wingsearch-ai-pack/404.html",
     "test": "ng test",
     "test:data": "node --test \"test/**/*.test.mjs\"",
     "test:ci": "ng test --watch=false --browsers=ChromeHeadlessNoSandbox --code-coverage",
