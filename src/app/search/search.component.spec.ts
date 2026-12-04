@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing'
-import { ChangeDetectorRef, ElementRef, NO_ERRORS_SCHEMA } from '@angular/core'
+import { ChangeDetectorRef, Component, ElementRef, NO_ERRORS_SCHEMA } from '@angular/core'
 import { Router } from '@angular/router'
 import { NEVER } from 'rxjs'
 import { FormsModule, ReactiveFormsModule } from '@angular/forms'
@@ -453,6 +453,14 @@ describe('SearchComponent', () => {
   })
 })
 
+// What the page hands to the search form: the question of a first visit.
+@Component({
+  selector: 'app-page-with-question',
+  template: '<app-search class="with-question"><section class="handed-in">May we count your visit?</section></app-search>',
+  standalone: false,
+})
+class PageWithQuestionComponent {}
+
 // Rendered for real this time, because the keyboard handling lives in the template: the toggle is a
 // span with role="button", so Enter and Space both have to be wired up by hand.
 describe('SearchComponent template', () => {
@@ -468,7 +476,7 @@ describe('SearchComponent template', () => {
         MatChipsModule, MatExpansionModule, MatFormFieldModule, MatInputModule, MatIconModule,
         MatSelectModule, MatTooltipModule, NgxSliderModule,
       ],
-      declarations: [SearchComponent, UnderstoodComponent, TranslatePipe],
+      declarations: [SearchComponent, UnderstoodComponent, TranslatePipe, PageWithQuestionComponent],
       providers: [
         TranslatePipe,
         provideMockStore({ initialState: { app: {
@@ -773,6 +781,40 @@ describe('SearchComponent template', () => {
       await fixture.whenStable()
 
       expect(document.activeElement).toBe(chips()[0])
+    })
+  })
+
+  // On a first visit the page hands the form its question about counting the visit. Laid out by the
+  // page it stood over the right end of the row of chips and took the clicks meant for a chip there.
+  // The form gives both their place under the panel, so they have to be children of one box, in the
+  // order they are read in: the row, then the question.
+  describe('what the page hands to the form', () => {
+    let page: ComponentFixture<PageWithQuestionComponent>
+    let below: HTMLElement
+
+    beforeEach(() => {
+      page = TestBed.createComponent(PageWithQuestionComponent)
+      page.detectChanges()
+      below = page.nativeElement.querySelector('.search-area > .below-panel')
+    })
+
+    it('stands under the panel, in one box with the row of chips and after it', () => {
+      expect(below).toBeTruthy()
+      expect(Array.from(below.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood', 'section'])
+      expect(below.previousElementSibling.tagName.toLowerCase()).toBe('mat-expansion-panel')
+    })
+
+    it('is outside the panel and its header, which is a button itself', () => {
+      const handedIn = page.nativeElement.querySelector('.handed-in')
+
+      expect(handedIn.closest('mat-expansion-panel')).toBeNull()
+      expect(handedIn.closest('mat-expansion-panel-header')).toBeNull()
+    })
+
+    it('leaves the box holding only the row when the page hands in nothing', () => {
+      const own: HTMLElement = fixture.nativeElement.querySelector('.search-area > .below-panel')
+
+      expect(Array.from(own.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood'])
     })
   })
 })

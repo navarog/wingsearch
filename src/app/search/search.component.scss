@@ -24,6 +24,39 @@
         // In step with the panel, which opens over the same time.
         transition: min-height 225ms cubic-bezier(0.4, 0, 0.2, 1);
     }
+
+    // A first visit, with the panel closed: the cookie question stands in the room under the panel,
+    // 20px below it at the right edge of the window, where it stood before there was a row of chips.
+    // On a window narrower than about 1400px that place is partly under the panel's own column, which
+    // is the row's. So the two are columns of one grid: the row has the panel's column as far as the
+    // question's column leaves it, and the question's column is as wide as the question. A row that is
+    // narrower wraps its chips sooner; nothing here depends on how many there are or how long.
+    // The room is no least height then. It is as tall as the question, which is what it came to when
+    // the question was pulled up into it and the cards followed the question, or as the row where
+    // that is taller.
+    :host(.with-question) .search-area:not(.expanded) {
+        .below-panel {
+            display: grid;
+            // The panel's left margin, the panel's column, what is left over, the question.
+            grid-template-columns: calc((100% - 700px) / 2) minmax(0, 700px) minmax(8px, 1fr) max-content;
+            // 15px and the question's own 5px are the 20px it keeps from the panel.
+            grid-template-rows: 15px auto;
+            align-items: start;
+        }
+
+        app-understood {
+            grid-area: 1 / 2 / 3 / 3;
+            min-height: 0;
+            margin: 0;
+        }
+    }
+}
+
+// The row of chips and, on a first visit, the cookie question that app.component.html hands in.
+// One box lays out both, so that they cannot share room: the question follows the row here, and
+// stands beside it in the grid above. A formatting context of its own keeps the question's margins.
+.below-panel {
+    display: flow-root;
 }
 
 mat-panel-title > mat-form-field {

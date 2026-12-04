@@ -63,21 +63,17 @@ footer {
 
 // In the flow of the page, at the right as it was when it floated in the corner, and the same size:
 // shrink-to-fit up to the card's 347px, flush left on a screen narrower than that plus 5px.
+// The search form lays it out, because the form has a row of its own under the panel (how a sentence
+// was read) and the two must not share room: see `.below-panel` in search.component.scss. The question
+// follows that row. On a wide screen, with the panel closed, it stands beside the row instead, in the
+// room the form keeps under the panel, so that the first screen still shows cards: there the form is a
+// grid, and `grid-area` puts the question in its last column, under the 15px the grid keeps above it.
+// Nothing here asks for `:has`, so a browser without it (Firefox before 121) lays it out the same.
 app-consent {
     display: block;
-    align-self: flex-end;
-    margin: 5px 5px 16px 0;
-}
-
-// On a wide screen the closed panel keeps 300px of empty background under it (search.component.scss).
-// The question goes in that room rather than after it, so the cards stay where they were and the
-// first screen still shows some. 280px up leaves 20px below the panel and cannot reach it. With the
-// panel open that room is only 100px, so the question just follows the panel. A browser without
-// `:has` (Firefox before 121) leaves it after the room, which costs scrolling and covers nothing.
-@media screen and (min-width: 850px) {
-    app-search:has(mat-expansion-panel:not(.mat-expanded)) + app-consent {
-        margin-top: -280px;
-    }
+    width: fit-content;
+    margin: 5px 5px 16px auto;
+    grid-area: 2 / 4;
 }
 
 // Reopened from the footer: floating in the corner, as before. Below the CDK overlay's 1000, so a

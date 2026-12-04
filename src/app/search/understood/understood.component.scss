@@ -69,6 +69,20 @@
     padding: 4px 0;
 }
 
+// Nothing in the row is wider than the row: a chip is at most as wide as it, and a long label, or a
+// long word of the search in a note, breaks where it has to. The row is narrow on a phone, and on a
+// first visit to a wide screen it stands beside the cookie question (search.component.scss), where a
+// chip that stuck out of it would be under the question.
+.understood-chip {
+    max-width: 100%;
+}
+
+.understood-label,
+.understood-note {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
 // Read out, not shown.
 .visually-hidden {
     position: absolute;

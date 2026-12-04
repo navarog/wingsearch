@@ -1,10 +1,12 @@
-<app-search></app-search>
-
 <!-- In the page, not floating over it: a fixed bar lay over the bottom of the open filter panel,
-and on a phone over most of its lower half, so taps meant for the controls there landed on it. -->
-@if (displayConsent && !consentFloating) {
-  <app-consent (consentChange)="onConsentChange()"></app-consent>
-}
+and on a phone over most of its lower half, so taps meant for the controls there landed on it.
+It is handed to the search form, which gives it its place under the panel: the form has a row of its
+own there (how a sentence was read), and one layout holds the two apart. -->
+<app-search [class.with-question]="displayConsent && !consentFloating">
+  @if (displayConsent && !consentFloating) {
+    <app-consent (consentChange)="onConsentChange()"></app-consent>
+  }
+</app-search>
 
 <app-display></app-display>
 

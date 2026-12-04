@@ -214,6 +214,19 @@ under the chips. The word `images` alone still shows the "Bird display" select a
 Analytics is told is in [view-address.spec.ts](view-address.spec.ts): two of its tests type or
 open a sentence with a removed chip and fail if a word of it reaches the stand-in for the tag.
 
+[chips-first-visit.spec.ts](chips-first-visit.spec.ts) is the chips on a first visit, with the
+cookie banner unanswered. From 850px wide the banner stands in the room under the closed panel,
+which is where the row of chips is, and it used to lie over the right end of the row. The file
+sets its own window sizes (850x800, 900x700, 1024x768, 1280x800, 1366x768, 1440x900 and 390x844)
+and runs each in both projects. It types a sentence of six chips, one of five, one with a note
+after the chips and one whose note holds a word too long for any row, and asks for each what a
+click at the middle and at the cross of every chip, at the middle of every note and at the middle
+of the banner's two buttons would hit; the row and the banner may share no room, and no chip or
+note may reach out of the row or of the window. Then it removes the last of six chips with a real
+click on its cross and answers the banner. A second test does the same with the filter panel
+open, each point scrolled to the lower edge of the window, and a third (from 850px) holds the
+banner and the first card to where they were before the first chip appeared.
+
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address. It filters the
 list and reloads; opens the copied address in a second browser profile and compares the figures
 and the cards in order; walks Back and Forward through filters, a search (one step however many

@@ -97,5 +97,44 @@ describe('AppComponent', () => {
 
       expect(compiled.querySelector('app-consent')).toBeTruthy()
     })
+
+    // The search form has a row of its own under the panel (how a sentence was read), where the question
+    // of a first visit used to be laid over it. The form can only hold the two apart if the question is
+    // its own content, and it lays the two out side by side only when told there is a question.
+    it('is handed to the search form on a first visit, which is told that it has it', () => {
+      fixture.detectChanges()
+      const compiled: HTMLElement = fixture.nativeElement
+
+      expect(compiled.querySelectorAll('app-consent').length).toBe(1)
+      expect(compiled.querySelector('app-search > app-consent')).toBeTruthy()
+      expect(compiled.querySelector('app-search').classList).toContain('with-question')
+      expect(compiled.querySelector('app-consent').classList).not.toContain('floating')
+    })
+
+    it('leaves the search form once it is answered', () => {
+      fixture.detectChanges()
+      const compiled: HTMLElement = fixture.nativeElement
+
+      // The answer, as the question reports it (the question itself is not rendered here).
+      compiled.querySelector('app-consent').dispatchEvent(new Event('consentChange'))
+      fixture.detectChanges()
+
+      expect(compiled.querySelector('app-consent')).toBeNull()
+      expect(compiled.querySelector('app-search').classList).not.toContain('with-question')
+    })
+
+    it('floats outside the search form when it comes back from the footer link', () => {
+      consent = 'denied'
+      fixture.detectChanges()
+      const compiled: HTMLElement = fixture.nativeElement
+
+      compiled.querySelector<HTMLButtonElement>('footer button.cookie-settings').click()
+      fixture.detectChanges()
+
+      expect(compiled.querySelectorAll('app-consent').length).toBe(1)
+      expect(compiled.querySelector('app-consent').classList).toContain('floating')
+      expect(compiled.querySelector('app-search app-consent')).toBeNull()
+      expect(compiled.querySelector('app-search').classList).not.toContain('with-question')
+    })
   })
 })
