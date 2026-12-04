@@ -1,0 +1,43 @@
+// One line between the search panel and the cards, centred on the panel. The same off-white and
+// shadow as the note above the grid, because it sits on the background illustration too.
+:host {
+    display: flex;
+    justify-content: center;
+    padding: 0 5px;
+    margin-top: 12px;
+}
+
+.finder-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 36px;
+    padding: 0 14px 0 10px;
+    border-radius: 18px;
+    background-color: #f5f6f1;
+    box-shadow: 0 2px 1px -1px rgba(0, 0, 0, .2), 0 1px 1px 0 rgba(0, 0, 0, .14), 0 1px 3px 0 rgba(0, 0, 0, .12);
+    font-size: 15px;
+    line-height: 20px;
+    color: #666666;
+    text-decoration: none;
+
+    mat-icon {
+        font-size: 20px;
+        width: 20px;
+        height: 20px;
+    }
+
+    .action {
+        color: #33691e;
+        text-decoration: underline;
+    }
+}
+
+// From 850px the search panel keeps 300px of the illustration free under it (100px when it is
+// open). The link goes into the foot of that space, so the cards start where they always did: its
+// own 36px and this margin are the 52px that app.component.scss pulls it up by.
+@media screen and (min-width: 850px) {
+    :host {
+        margin-bottom: 16px;
+    }
+}

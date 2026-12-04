@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Writes a real HTML page for every card into a production build, plus sitemap.xml and robots.txt.
+// Writes a real HTML page for every card into a production build, one for the rules question page,
+// plus sitemap.xml and robots.txt.
 //
 //   node tools/card-pages/card-pages.mjs dist/wingsearch
 //
@@ -314,6 +315,47 @@ export function renderPage(shell, info) {
   return html
 }
 
+// The rules question page (src/app/ruling-finder) is a route of the app like a card's, and it gets a
+// file for the same reason: without one, Pages answers /rulings from 404.html with status 404, and a
+// link to a question previews as nothing. Pages serves rulings.html for /rulings, query and all. The
+// question itself is read by the app from the address, so one file serves every question.
+export const RULINGS_FILE = 'rulings.html'
+export const RULINGS_URL = SITE + 'rulings'
+export const RULINGS_TITLE = 'Rules questions – the closest Wingspan rulings | Wingsearch'
+export const RULINGS_DESCRIPTION = 'Type a Wingspan rules question in plain words and see the closest rulings collected on '
+  + 'Wingsearch, each with the cards it belongs to and its source.'
+
+export function renderRulingsPage(shell) {
+  const title = escapeHtml(RULINGS_TITLE)
+  const description = escapeHtml(RULINGS_DESCRIPTION)
+  const url = escapeHtml(RULINGS_URL)
+  const head = [
+    `<link rel="canonical" href="${url}">`,
+    `<meta property="og:type" content="website">`,
+    `<meta property="og:site_name" content="Wingsearch">`,
+    `<meta property="og:title" content="${title}">`,
+    `<meta property="og:url" content="${url}">`,
+  ].map(tag => '  ' + tag).join('\n')
+  const summary = [
+    '<article class="card-summary" lang="en">',
+    '<h1>Wingspan rules questions</h1>',
+    `<p>${description}</p>`,
+    '<p>The page shows rulings as they are, with their source. It does not write an answer of its own.</p>',
+    '<p><a href="./">Search all Wingspan cards</a></p>',
+    '</article>',
+  ].join('\n')
+
+  let html = shell
+  html = replaceOnce(html, /<title>[^<]*<\/title>/, `<title>${title}</title>`, '<title>')
+  html = replaceOnce(html, /<meta name="description" content="[^"]*">/,
+    `<meta name="description" content="${description}">`, 'meta description')
+  html = replaceOnce(html, /<meta property="og:description" content="[^"]*"\s*\/?>/,
+    `<meta property="og:description" content="${description}">`, 'og:description')
+  html = replaceOnce(html, /<\/head>/, head + '\n</head>', '</head>')
+  html = replaceOnce(html, /<app-root><\/app-root>/, `<app-root>\n${summary}\n</app-root>`, 'empty <app-root>')
+  return html
+}
+
 export function renderSitemap(urls) {
   return '<?xml version="1.0" encoding="UTF-8"?>\n'
     + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -352,7 +394,8 @@ export function generate(outDir) {
     writeFileSync(join(outDir, 'card', `${card.id}.html`), page)
   }
 
-  writeFileSync(join(outDir, 'sitemap.xml'), renderSitemap([SITE, ...cards.map(c => cardUrl(c.id))]))
+  writeFileSync(join(outDir, RULINGS_FILE), renderRulingsPage(shell))
+  writeFileSync(join(outDir, 'sitemap.xml'), renderSitemap([SITE, RULINGS_URL, ...cards.map(c => cardUrl(c.id))]))
   writeFileSync(join(outDir, 'robots.txt'), renderRobots())
   return cards.length
 }
@@ -365,5 +408,5 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   }
   const started = Date.now()
   const count = generate(outDir)
-  console.log(`card-pages: wrote ${count} card pages, sitemap.xml and robots.txt in ${Date.now() - started} ms`)
+  console.log(`card-pages: wrote ${count} card pages, ${RULINGS_FILE}, sitemap.xml and robots.txt in ${Date.now() - started} ms`)
 }
