@@ -179,9 +179,12 @@ async function examine(codec, root, { bytes, file }, card, { replacing } = {}) {
 
   const carried = file.carries.length ? `the file carries ${file.carries.join(', ')}` : 'the file carries nothing but the picture'
   const editors = file.editors.length ? `; it names ${file.editors.join(', ')}` : ''
+  // A file whose packed text was not all unpacked has not been read through: that is for the eye, not a pass.
   rows[5] = file.aiMarks.length
     ? { verdict: 'fail', text: `the file names ${file.aiMarks.join(' and ')}: ask how the picture was made (${carried})` }
-    : { verdict: 'pass', text: `no mark of an AI tool, which proves nothing; ${carried}${editors}` }
+    : file.unread
+      ? { verdict: 'eye', text: `no mark of an AI tool in what was read, and not all of the file's text was read; ${carried}${editors}` }
+      : { verdict: 'pass', text: `no mark of an AI tool, which proves nothing; ${carried}${editors}` }
 
   if (!wrongSize.length) changes.push('resized')
   changes.push('WebP')

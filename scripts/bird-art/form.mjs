@@ -48,6 +48,8 @@ const NO_ANSWER = '_No response_'
 export const NAME_MAX = 80
 export const LINK_MAX = 200
 export const BODY_MAX = 100_000
+/** The longest answer to "Which bird?" and the longest title that are read, in characters. */
+export const BIRD_MAX = 200
 
 // Characters that change the direction of the text around them.
 const DIRECTION = /[\u061C\u200E\u200F\u202A-\u202E\u2066-\u2069]/gu
@@ -209,6 +211,9 @@ export function parseIssueBody(text) {
 
   const bird = oneLine('bird')
   if (!bird) throw new Refusal('The form names no bird.')
+  if ([...bird].length > BIRD_MAX) {
+    throw new Refusal(`The answer under "${LABELS.bird}" is ${[...bird].length} characters long; a bird's name is at most ${BIRD_MAX}: ${show(bird)}.`)
+  }
   const name = oneLine('name')
   const link = oneLine('link')
   const licenceText = oneLine('licence')
@@ -277,6 +282,9 @@ export const describeCard = card => `card ${card.id}, ${card.name} (${card.scien
  * stands alone against the name: where both are known they must be the same card.
  */
 export function findCard(cards, answer, { given, title = '' } = {}) {
+  // Both are a stranger's text and are searched with patterns: neither is read past BIRD_MAX.
+  if ([...answer].length > BIRD_MAX) throw new Refusal(`The form's bird is ${[...answer].length} characters long; a bird's name is at most ${BIRD_MAX}.`)
+  title = [...String(title)].slice(0, BIRD_MAX).join('')
   // The name, without an address or a "card <id>" written beside it; those are read further down.
   const plain = answer.replace(/https?:\/\/\S+/gi, ' ').replace(CARD_ID_ALL, ' ')
   const outer = plain.replace(/\([^)]*\)/g, ' ')

@@ -77,7 +77,7 @@ another artist or from someone else's photograph (8), own work, no AI tool, and 
 | 2 Clear of the card's print | Where the drawing lies, and how much of it is under the boxes that card kind prints over a picture (name, habitat or group box, power) or cut off by the card's edge | FAIL above 3% of the drawing; any less, or anything under the wingspan or the two symbols, is for the eye |
 | 3 Background | The four corners: transparent, one plain colour (within 6 levels of 255), or neither | transparent passes; a plain colour is taken out and is for the eye; neither FAILs |
 | 4 Not sent before | The picture against every picture of the site's packs and of this pack, also flipped | FAIL under 4.5 apart, for the eye under 6.5 |
-| 5 Marks in the file | What the file carries beside the picture: text, Exif, XMP, content credentials | FAIL when it names an AI tool or a generator's settings; an editor's name is only printed |
+| 5 Marks in the file | What the file carries beside the picture: text, Exif, XMP, content credentials, bytes after the picture's end | FAIL when it names an AI tool or a generator's settings; for the eye when part of the file's text was left packed and so was not read; an editor's name is only printed |
 | 10 Licence and statements | The licence is one of the two, all five statements are ticked, the name and the link can be taken | refused (exit 2) when not; "for the eye" when the name or the link holds something a reader could be misled by |
 
 The measure of row 2 is per card kind, from the built site: the name row of a bird card ends at
@@ -107,13 +107,21 @@ a command. The file is named after the card's id, which comes from the site's ow
   longer once stored than as typed, and the script says both numbers when it refuses one.
 - **The answers** are read from the form's own headings, each exactly once and in the form's
   order, so a heading typed into a free-text answer is refused and cannot pass for another field.
-  The five statements must be the form's, word for word, and ticked.
+  The five statements must be the form's, word for word, and ticked. The answer to "Which bird?"
+  is at most 200 characters, and an issue's text at most 100,000 bytes.
 - **The picture** is PNG or JPEG by its first bytes, and its name must say the same. It is at
   most **10 MB** (the form's limit) and is refused from its header, before anything decodes it,
   when it would unpack to more than **40 million pixels** or 12,000 on a side. Animated PNGs are
-  refused; SVG, GIF, WebP and anything else are named and refused. Packed text inside a PNG is
-  unpacked up to 256 kB and no further. The file is handed to the browser's decoder as bytes of a
-  stated type; nothing of it is run or passed to a shell.
+  refused; SVG, GIF, WebP and anything else are named and refused. The file is handed to the
+  browser's decoder as bytes of a stated type; nothing of it is run or passed to a shell.
+- **The header is read the way a decoder reads it**, so that the size the script judges is the
+  size the decoder will find. A JPEG with a marker that carries no length before its picture's
+  data, with bytes between its parts, or with its size said twice is refused: a decoder steps
+  over such things, and a file could be made to show the script one size and the decoder
+  another. The size is compared again once the picture is decoded.
+- **What is read and said of a file is bounded.** Packed text inside a PNG is unpacked up to
+  256 kB a text and 1 MB a file; what is left packed is counted, and row 5 is then for the eye.
+  Of the kinds of part a file carries, twelve are named and the others counted.
 - **The stored picture carries nothing of the sent file** but its pixels: it is encoded anew from
   them, and the colour profile the encoder adds is taken out, so the file holds the picture and
   its transparency and nothing else. `test/bird-art.test.mjs` holds every picture of the pack to

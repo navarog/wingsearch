@@ -27,6 +27,8 @@ export const LIMITS = {
   side: 12_000,
   /** A packed text in the file is unpacked up to this many bytes and no further. */
   text: 256 * 1024,
+  /** All the packed texts of one file together are unpacked up to this many bytes; the rest stay packed. */
+  unpacked: 1024 * 1024,
 }
 
 /** The size the pack stores: 2:3, as wide as the widest of the existing packs (440 to 683 px). */
@@ -71,14 +73,28 @@ export function readPicture(path) {
   return readFileSync(path)
 }
 
-const printable = text => text.replace(/\0+$/, '')
+/**
+ * A text without the zero bytes that pad its end. Counted from the end, not found with a pattern:
+ * `/\0+$/` starts again at every zero, which took 17 seconds on 160 kB of them and four times as
+ * long for every doubling.
+ */
+function printable(text) {
+  let end = text.length
+  while (end > 0 && text.charCodeAt(end - 1) === 0) end--
+  return end === text.length ? text : text.slice(0, end)
+}
+
+/** How many different things a file carries are named; a file can be made to carry a million. */
+const NAMED_MOST = 12
 
 /** Walks the chunks of a PNG: its size, and every chunk that says something about the file. */
 function readPng(bytes) {
   const broken = why => new Refusal(`The file is a broken PNG (${why}).`)
-  const found = { kind: 'PNG', type: 'image/png', texts: [], others: [] }
+  const found = { kind: 'PNG', type: 'image/png', texts: [], others: new Set(), unread: false }
   let at = PNG.length
   let ended = false
+  let unpacked = 0
+  let leftPacked = 0
   for (let count = 0; at + 12 <= bytes.length; count++) {
     const length = bytes.readUInt32BE(at)
     const type = bytes.toString('latin1', at + 4, at + 8)
@@ -113,60 +129,114 @@ function readPng(bytes) {
         text = translated < 0 ? Buffer.alloc(0) : data.subarray(translated + 1)
       }
       if (packed) {
+        // Two limits: one text, and all the packed texts of the file together. A few hundred
+        // bytes unpack to the first, and a file has room for thousands of such texts.
+        const room = Math.min(LIMITS.text, LIMITS.unpacked - unpacked)
+        found.unread ||= room <= 0
+        if (room <= 0) {
+          leftPacked++
+          continue
+        }
         try {
-          text = inflateSync(text, { maxOutputLength: LIMITS.text })
+          text = inflateSync(text, { maxOutputLength: room })
+          unpacked += text.length
         } catch {
-          found.others.push(`a packed text ${keyword} that does not unpack within ${number(LIMITS.text)} bytes (left packed)`)
+          found.unread = true
+          if (room < LIMITS.text) leftPacked++
+          else found.others.add(`a packed text ${keyword} that does not unpack within ${number(LIMITS.text)} bytes (left packed)`)
           continue
         }
       }
       found.texts.push({ where: `PNG text ${keyword}`, text: printable(text.toString(type === 'iTXt' ? 'utf8' : 'latin1')) })
     } else if (type === 'eXIf') found.texts.push({ where: 'Exif', text: data.toString('latin1') })
-    else if (type === 'caBX') found.others.push('content credentials (C2PA)')
+    // Content credentials say how a picture was made, a tool that signs its pictures among them: read like any text.
+    else if (type === 'caBX') found.texts.push({ where: 'content credentials (C2PA)', text: data.toString('latin1') })
     // Chunks a program wrote for itself: the second letter is lower case.
-    else if (/^[a-z][a-z]/.test(type)) found.others.push(`a private chunk ${show(type)}`)
+    else if (/^[a-z][a-z]/.test(type)) found.others.add(`a private chunk ${show(type)}`)
   }
   if (!ended) throw broken('it has no end')
-  if (at < bytes.length) found.others.push(`${number(bytes.length - at)} bytes after the picture's end`)
+  if (leftPacked) {
+    found.others.add(`${number(leftPacked)} more packed ${leftPacked === 1 ? 'text' : 'texts'} `
+      + `(left packed: no more than ${number(LIMITS.unpacked)} bytes of a file's packed text are unpacked)`)
+  }
+  if (at < bytes.length) found.others.add(`${number(bytes.length - at)} bytes after the picture's end`)
   return found
 }
 
-/** Walks the segments of a JPEG up to the picture's data. */
+/**
+ * Walks the parts of a JPEG up to the picture's data, the way a decoder walks them, so that the
+ * size read here is the size a decoder will find. A decoder steps over some markers without
+ * reading a length (a restart, a padding marker) and over bytes that are no marker at all; a
+ * reader that took a length there would be sent to another place than the decoder goes, and a
+ * file could show the two of them two different sizes. None of that has a place before the
+ * picture's data, so it is refused, and so is a second frame header.
+ */
 function readJpeg(bytes) {
   const broken = why => new Refusal(`The file is a broken JPEG (${why}).`)
-  const found = { kind: 'JPEG', type: 'image/jpeg', texts: [], others: [] }
+  const found = { kind: 'JPEG', type: 'image/jpeg', texts: [], others: new Set(), unread: false }
   let at = 2
-  while (at + 4 <= bytes.length) {
+  let data = -1
+  while (data < 0 && at + 4 <= bytes.length) {
     if (bytes[at] !== 0xff) throw broken('a part does not begin with its marker')
     const marker = bytes[at + 1]
     if (marker === 0xff) {
       at += 1
       continue
     }
+    if (marker === 0x00 || marker === 0x01 || (marker >= 0xd0 && marker <= 0xd9)) {
+      throw broken('a marker that carries no length stands before the picture\'s data')
+    }
     const length = bytes.readUInt16BE(at + 2)
     if (length < 2 || at + 2 + length > bytes.length) throw broken('a part runs past the end of the file')
-    const data = bytes.subarray(at + 4, at + 2 + length)
+    const part = bytes.subarray(at + 4, at + 2 + length)
     at += 2 + length
     // Start of frame: every marker from C0 to CF but the three that are tables.
     if (marker >= 0xc0 && marker <= 0xcf && marker !== 0xc4 && marker !== 0xc8 && marker !== 0xcc) {
-      if (data.length < 5) throw broken('its size cannot be read')
-      found.height = data.readUInt16BE(1)
-      found.width = data.readUInt16BE(3)
-    } else if (marker === 0xfe) found.texts.push({ where: 'JPEG comment', text: printable(data.toString('latin1')) })
+      if (found.width !== undefined) throw broken('it says its size twice')
+      if (part.length < 5) throw broken('its size cannot be read')
+      found.height = part.readUInt16BE(1)
+      found.width = part.readUInt16BE(3)
+    } else if (marker === 0xfe) found.texts.push({ where: 'JPEG comment', text: printable(part.toString('latin1')) })
     else if (marker >= 0xe0 && marker <= 0xef) {
-      const end = data.indexOf(0)
-      const name = data.toString('latin1', 0, end < 0 ? Math.min(data.length, 32) : Math.min(end, 32))
+      const end = part.indexOf(0)
+      const name = part.toString('latin1', 0, end < 0 ? Math.min(part.length, 32) : Math.min(end, 32))
       if (name === 'JFIF' || name === 'JFXX' || name === 'ICC_PROFILE' || name === 'Adobe' || name === 'MPF') continue
       const where = name === 'Exif' ? 'Exif' : name.startsWith('http://ns.adobe.com/x') ? 'XMP'
         : name.startsWith('Photoshop') ? 'Photoshop and IPTC data' : marker === 0xeb ? 'content credentials (C2PA)'
           : `application data ${show(name, 32)}`
-      found.texts.push({ where, text: data.toString('latin1') })
+      found.texts.push({ where, text: part.toString('latin1') })
     }
     // Start of scan: the picture's data follows, and nothing after it is a header.
-    if (marker === 0xda) break
+    if (marker === 0xda) data = at
   }
   if (!found.width || !found.height) throw broken('it does not say its size before its data')
+  const end = data < 0 ? -1 : jpegEnd(bytes, data)
+  if (end >= 0 && end < bytes.length) found.others.add(`${number(bytes.length - end)} bytes after the picture's end`)
   return found
+}
+
+/**
+ * Where a JPEG's picture ends: the place after its end-of-image marker, or -1 if it has none.
+ * `at` is where the first scan's data begins. Every step moves forward, so the time is the
+ * file's length.
+ */
+function jpegEnd(bytes, at) {
+  for (;;) {
+    at = bytes.indexOf(0xff, at)
+    if (at < 0 || at + 1 >= bytes.length) return -1
+    const marker = bytes[at + 1]
+    if (marker === 0xd9) return at + 2
+    // In the picture's data: a stuffed byte, a restart, a marker without a length.
+    if (marker === 0x00 || marker === 0x01 || (marker >= 0xd0 && marker <= 0xd8)) at += 2
+    else if (marker === 0xff) at += 1
+    else {
+      // A part between two scans (tables, the next scan's header): stepped over by its length.
+      if (at + 4 > bytes.length) return -1
+      const length = bytes.readUInt16BE(at + 2)
+      if (length < 2) return -1
+      at += 2 + length
+    }
+  }
 }
 
 // Marks of an AI image tool, as tools and standards write them into a file. Kept to words that
@@ -186,8 +256,12 @@ const AI_MARKS = [
   [/ai[- ]generated|generated (by|with|using) (an? )?ai\b|generative (ai|fill)|text[- ]to[- ]image/i, 'the words "AI generated" or the like'],
 ]
 
-// Programs a picture is drawn or edited in. Not a finding: it says how the file was made.
-const EDITORS = /photoshop|gimp|krita|procreate|clip studio|paint tool sai|medibang|ibis ?paint|affinity|inkscape|illustrator|lightroom|paint\.net|pixelmator|aseprite|corel|rebelle|artrage|sketchbook|adobe fresco|photopea|firealpaca|canva\b/ig
+// Programs a picture is drawn or edited in. Not a finding: it says how the file was made. Each
+// is looked for once: a list of every place a name stands would be as long as the text allows.
+const EDITORS = ['photoshop', 'gimp', 'krita', 'procreate', 'clip studio', 'paint tool sai', 'medibang', 'ibis paint', 'affinity',
+  'inkscape', 'illustrator', 'lightroom', 'paint.net', 'pixelmator', 'aseprite', 'corel', 'rebelle', 'artrage', 'sketchbook',
+  'adobe fresco', 'photopea', 'firealpaca', 'canva'].map(name => [name, name === 'ibis paint' ? /ibis ?paint/i
+  : name === 'canva' ? /canva\b/i : new RegExp(name.replace('.', '\\.'), 'i')])
 
 /**
  * What the file is, from its bytes alone: PNG or JPEG by content, its size in pixels, and what
@@ -212,8 +286,9 @@ export function inspect(bytes, fileName) {
   found.bytes = bytes.length
   // A mark is one pattern, or several that must all be in the text.
   found.aiMarks = [...new Set(AI_MARKS.filter(([patterns]) => [patterns].flat().every(pattern => pattern.test(all))).map(([, what]) => what))]
-  found.editors = [...new Set((all.match(EDITORS) || []).map(name => name.toLowerCase()))]
-  found.carries = [...new Set(found.texts.map(part => part.where)), ...found.others]
+  found.editors = EDITORS.filter(([, pattern]) => pattern.test(all)).map(([name]) => name)
+  const kinds = [...new Set([...found.texts.map(part => part.where), ...found.others])]
+  found.carries = kinds.length > NAMED_MOST ? [...kinds.slice(0, NAMED_MOST), `${number(kinds.length - NAMED_MOST)} more kinds of part`] : kinds
   return found
 }
 

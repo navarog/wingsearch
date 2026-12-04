@@ -652,6 +652,72 @@ test('what the file carries besides the picture is read, and a mark of an AI too
   assert.deepEqual(inspect(jpegHeader(900, 1350, [[0xe1, 'http://ns.adobe.com/xap/1.0/\0<x xmp:CreatorTool="Adobe Photoshop 25.0"/>']]), 'bird.jpg').editors, ['photoshop'])
   assert.deepEqual(inspect(jpegHeader(900, 1350, [[0xfe, 'made with Firefly']]), 'bird.jpg').aiMarks, ['Adobe Firefly'])
   assert.deepEqual(inspect(jpegHeader(900, 1350, [[0xeb, 'JP\0\0c2pa']]), 'bird.jpg').carries, ['content credentials (C2PA)'])
+
+  // Content credentials are where a tool that signs its pictures says how they were made. They
+  // are read in a PNG as they are in a JPEG.
+  const signed = 'jumb\0c2pa.assertions digitalSourceType: http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia softwareAgent: OpenAI'
+  const marks = ['the IPTC source type "trainedAlgorithmicMedia" (made or changed by an AI model)', 'an OpenAI tool']
+  for (const found of [carries([['caBX', signed]]), inspect(jpegHeader(900, 1350, [[0xeb, 'JP\0\0' + signed]]), 'bird.jpg')]) {
+    assert.deepEqual(found.aiMarks, marks, found.kind)
+    assert.deepEqual(found.carries, ['content credentials (C2PA)'], found.kind)
+  }
+  assert.deepEqual(carries([['caBX', 'jumb\0c2pa.actions: c2pa.created, softwareAgent: Krita']]).aiMarks, [])
+})
+
+test('the size read from a JPEG is the size a decoder will find, and a file made to show the two another is refused', () => {
+  const part = (marker, body) => Buffer.concat([Buffer.from([0xff, marker, (body.length + 2) >> 8, (body.length + 2) & 255]), body])
+  const frame = (width, height) => {
+    const body = Buffer.from([8, 0, 0, 0, 0, 3, 1, 0x22, 0, 2, 0x11, 1, 3, 0x11, 1])
+    body.writeUInt16BE(height, 1)
+    body.writeUInt16BE(width, 3)
+    return part(0xc0, body)
+  }
+  const scan = Buffer.concat([part(0xda, Buffer.from([3, 1, 0, 2, 0x11, 3, 0x11, 0, 0x3f, 0])), Buffer.from([0xff, 0xd9])])
+  // A restart marker has no length, and a decoder steps over it to the frame header behind it:
+  // 10,000 x 15,000. A reader that takes the next two bytes for a length (ff c0: 65,472) is sent
+  // into the comment instead, onto a second frame header that says 900 x 1350.
+  const comment = Buffer.alloc(65_533, 0x41)
+  const landing = 2 + 2 + 0xffc0 - (2 + 2 + 19 + 4)
+  frame(900, 1350).copy(comment, landing)
+  part(0xfe, Buffer.alloc(65_533 - landing - 19 - 4, 0x41)).copy(comment, landing + 19)
+  const twoSizes = Buffer.concat([Buffer.from([0xff, 0xd8, 0xff, 0xd0]), frame(10_000, 15_000), part(0xfe, comment), scan])
+  assert.equal(twoSizes.readUInt16BE(2 + 2 + 0xffc0 + 5), 1350, 'the second frame header stands where such a reader lands')
+  refuses(() => inspect(twoSizes, 'two-sizes.jpg'), /broken JPEG \(a marker that carries no length stands before the picture's data\)/)
+  // Without the restart marker the same file is read as a decoder reads it, and refused for its size.
+  refuses(() => inspect(Buffer.concat([twoSizes.subarray(0, 2), twoSizes.subarray(4)]), 'large.jpg'), /would unpack to 10,000 x 15,000 pixels/)
+
+  // Every marker a decoder steps over without a length, and bytes that are no marker.
+  const head = Buffer.from([0xff, 0xd8])
+  for (const marker of [0x00, 0x01, 0xd0, 0xd7, 0xd8, 0xd9]) {
+    refuses(() => inspect(Buffer.concat([head, Buffer.from([0xff, marker]), frame(900, 1350), scan]), 'stepped-over.jpg'), /carries no length/)
+  }
+  refuses(() => inspect(Buffer.concat([head, frame(900, 1350), Buffer.from([0x41, 0x42]), scan]), 'between.jpg'), /a part does not begin with its marker/)
+  // A size said twice: a decoder takes the first or gives up; the script does not choose.
+  refuses(() => inspect(Buffer.concat([head, frame(900, 1350), frame(10_000, 15_000), scan]), 'twice.jpg'), /it says its size twice/)
+  refuses(() => inspect(Buffer.concat([head, frame(10_000, 15_000), frame(900, 1350), scan]), 'twice.jpg'), /it says its size twice/)
+  // Padding before a marker is the format's own, and a progressive picture's frame header is read like any.
+  const padded = inspect(Buffer.concat([head, Buffer.from([0xff, 0xff, 0xff]), frame(900, 1350), scan]), 'padded.jpg')
+  assert.deepEqual([padded.width, padded.height], [900, 1350])
+  const progressive = Buffer.concat([head, frame(1000, 1500), scan])
+  progressive[3] = 0xc2
+  assert.deepEqual([inspect(progressive, 'progressive.jpg').width, inspect(progressive, 'progressive.jpg').height], [1000, 1500])
+})
+
+test('what follows a JPEG\'s picture is said, as it is for a PNG', () => {
+  const whole = jpegHeader(900, 1350)
+  assert.deepEqual(inspect(whole, 'bird.jpg').carries, [])
+  assert.deepEqual(inspect(Buffer.concat([whole, Buffer.from('PK\x03\x04 a second file')]), 'two.jpg').carries, ['18 bytes after the picture\'s end'])
+  // The picture's end is its end-of-image marker, and not the same two bytes inside a table
+  // between two scans; a stuffed byte, a restart and padding in the data are stepped over.
+  const table = Buffer.from([0xff, 0xc4, 0, 6, 0xff, 0xd9, 0x11, 0x22])
+  const nextScan = Buffer.from([0xff, 0xda, 0, 4, 0, 0])
+  const data = Buffer.from([0x12, 0xff, 0x00, 0x34, 0xff, 0xd0, 0x56, 0xff, 0xff, 0xd1, 0x78])
+  const twoScans = Buffer.concat([whole.subarray(0, whole.length - 2), data, table, nextScan, data, Buffer.from([0xff, 0xd9])])
+  assert.deepEqual(inspect(twoScans, 'scans.jpg').carries, [])
+  assert.deepEqual(inspect(Buffer.concat([twoScans, Buffer.alloc(5)]), 'scans.jpg').carries, ['5 bytes after the picture\'s end'])
+  // A picture without its end says nothing here: whether it can be shown is the decoder's to say.
+  assert.deepEqual(inspect(twoScans.subarray(0, twoScans.length - 2), 'open.jpg').carries, [])
+  assert.deepEqual(inspect(Buffer.concat([whole.subarray(0, whole.length - 2), Buffer.from([0xff, 0xe1, 0xff])]), 'cut.jpg').carries, [])
 })
 
 test('what the file says about itself is printed in quotes, cut, and with nothing a terminal would act on', () => {
@@ -722,6 +788,72 @@ test('a packed text in the file is unpacked up to a limit and no further', () =>
   assert.ok(bomb.length < 16 * 1024)
   const found = inspect(png(shape(4, 6), [['zTXt', bomb]]), 'bird.png')
   assert.match(found.carries.join(), /a packed text "Comment" that does not unpack within 262,144 bytes \(left packed\)/)
+  // A file that was not read through says so, which row 5 turns into "for the eye".
+  assert.equal(found.unread, true)
+  assert.equal(inspect(png(shape(4, 6), [['zTXt', Buffer.concat([Buffer.from('k\0\0'), deflateSync(Buffer.from('text'))])]]), 'bird.png').unread, false)
+  assert.equal(inspect(jpegHeader(900, 1350, [[0xfe, 'a comment']]), 'bird.jpg').unread, false)
+})
+
+test('the time, the memory and the length of what is said are bounded by the limits, not by what a file can be made to hold', () => {
+  // Each limit is one that the reader as it is stays far under, and that the reader as it was
+  // did not: so a reader that goes back to any of this fails here within half a minute.
+  const within = (limit, work) => {
+    const start = Date.now()
+    const result = work()
+    const took = Date.now() - start
+    assert.ok(took < limit, `it took ${took} ms`)
+    return result
+  }
+
+  // A text of zero bytes with one other byte at its end. Taking the padding off with a pattern
+  // started again at every zero: 17 seconds for 160 kB, and four times as long for each doubling.
+  const zeros = '\0'.repeat(200_000) + 'x'
+  assert.deepEqual(within(10_000, () => inspect(png(shape(4, 6), [['tEXt', 'Comment\0' + zeros]]), 'zeros.png')).carries, ['PNG text "Comment"'])
+  const comments = Array.from({ length: 6 }, () => [0xfe, '\0'.repeat(65_000) + 'x'])
+  assert.deepEqual(within(10_000, () => inspect(jpegHeader(900, 1350, comments), 'zeros.jpg')).carries, ['JPEG comment'])
+
+  // Packed texts of under 300 bytes that each unpack to the limit of one text. The first four are
+  // read, which is the limit for a file; the others stay packed and are counted. A thousand used
+  // to be 256 MB of text, and four thousand ended in a fault where a sentence belongs.
+  const packed = Buffer.concat([Buffer.from('k\0\0', 'latin1'), deflateSync(Buffer.alloc(LIMITS.text))])
+  assert.ok(packed.length < 300 && LIMITS.unpacked === 4 * LIMITS.text)
+  const many = count => png(shape(4, 6), Array.from({ length: count }, () => ['zTXt', packed]))
+  const thousand = within(10_000, () => inspect(many(1000), 'packed.png'))
+  assert.deepEqual(thousand.carries, ['PNG text "k"', '996 more packed texts (left packed: no more than 1,048,576 bytes of a file\'s packed text are unpacked)'])
+  assert.equal(thousand.unread, true)
+  assert.equal(within(10_000, () => inspect(many(4000), 'packed.png')).carries[1].startsWith('3,996 more packed texts'), true)
+  // The texts that are read are still read: a mark in the fifth is not found, one in the fourth is.
+  const marked = Buffer.concat([Buffer.from('k\0\0', 'latin1'), deflateSync(Buffer.concat([Buffer.alloc(LIMITS.text - 10), Buffer.from('Midjourney')]))])
+  const at = place => png(shape(4, 6), Array.from({ length: 5 }, (_, index) => ['zTXt', index === place ? marked : packed]))
+  assert.deepEqual(inspect(at(3), 'packed.png').aiMarks, ['Midjourney'])
+  assert.deepEqual(inspect(at(4), 'packed.png').aiMarks, [])
+  assert.equal(inspect(at(4), 'packed.png').unread, true)
+
+  // Parts by the hundred thousand: each kind is named once, and no more than twelve kinds.
+  const same = png(shape(4, 6), Array.from({ length: 200_000 }, () => ['prIv', '']))
+  assert.deepEqual(within(20_000, () => inspect(same, 'many.png')).carries, ['a private chunk "prIv"'])
+  const letters = 'abcdefghijklmnopqrstuvwxyz'
+  const kinds = Array.from({ length: 5000 }, (_, index) =>
+    ['p' + letters[index % 26] + letters[Math.floor(index / 26) % 26].toUpperCase() + letters[Math.floor(index / 676) % 26], ''])
+  const ofManyKinds = within(20_000, () => inspect(png(shape(4, 6), kinds), 'kinds.png'))
+  assert.equal(ofManyKinds.carries.length, 13)
+  assert.equal(ofManyKinds.carries.at(-1), '4,988 more kinds of part')
+  const keywords = Array.from({ length: 5000 }, (_, index) => ['tEXt', `key ${index}\0x`])
+  assert.equal(inspect(png(shape(4, 6), keywords), 'keywords.png').carries.at(-1), '4,988 more kinds of part')
+  const named = jpegHeader(900, 1350, Array.from({ length: 5000 }, (_, index) => [0xe5, `tool ${index}\0x`]))
+  assert.equal(inspect(named, 'named.jpg').carries.at(-1), '4,988 more kinds of part')
+  assert.ok(ofManyKinds.carries.join(', ').length < 1000)
+
+  // The answer to "Which bird?" is searched with patterns, and one of them started again at
+  // every bracket: 12 seconds for 99,000 of them. A bird's name is short; a longer answer is
+  // refused before anything is searched, and a title is read no further than a name.
+  const cards = loadCards(root)
+  within(5_000, () => {
+    refuses(() => parseIssueBody(issueBody({ answers: { bird: '('.repeat(95_000) } })), /is 95000 characters long; a bird's name is at most 200/)
+    refuses(() => findCard(cards, '('.repeat(95_000)), /a bird's name is at most 200/)
+    assert.equal(findCard(cards, 'Acorn Woodpecker', { title: `${'card '.repeat(50_000)}3` }).card.id, 2)
+  })
+  assert.equal(findCard(cards, 'Acorn Woodpecker (Melanerpes formicivorus)', { title: `[Bird art] ${'x'.repeat(150)} card 2` }).card.id, 2)
 })
 
 test('the file\'s size and shape are those the form asks for', () => {
