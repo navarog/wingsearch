@@ -382,6 +382,35 @@ test('on a phone with its keyboard up, the box, the birds it lists and the newes
   await onScreen('app-daily-row .tiles')
   // Nothing of the page is wider than the phone.
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390)
+
+  // A player who has scrolled down to read the older rows: the box has stayed at the top of the
+  // screen, and the row of the next guess is added above what they are looking at. The page brings
+  // it to just under the box, whole, with the names of the clues over it.
+  const guessWhenScrolled = async (name: string, screen: number) => {
+    await page.evaluate(() => window.scrollBy(0, 250))
+    expect(await page.evaluate(() => window.scrollY), 'how far the page is scrolled before the guess').toBeGreaterThanOrEqual(250)
+    const before = await rows(page).count()
+    await page.keyboard.type(name)
+    await page.locator('#daily-options li[role=option]', { hasText: new RegExp(`^\\s*${name}\\s*$`) }).tap()
+    await expect(rows(page)).toHaveCount(before + 1)
+    await expect(rows(page).first().locator('.name')).toHaveText(name)
+    const place = await page.evaluate(() => {
+      const edges = (selector: string) => document.querySelector(selector).getBoundingClientRect()
+      return { box: edges('.guess').bottom, labels: edges('.labels').top, top: edges('app-daily-row').top, bottom: edges('app-daily-row').bottom }
+    })
+    expect(place.labels, 'the names of the clues begin under the box').toBeGreaterThanOrEqual(place.box)
+    expect(place.top, 'the newest row begins under the box').toBeGreaterThan(place.labels)
+    expect(place.top - place.box, 'the room between the box and the newest row').toBeLessThan(60)
+    expect(place.bottom, 'the newest row ends on the screen').toBeLessThanOrEqual(screen)
+    await onScreen('#daily-guess')
+  }
+  const [third, fourth, fifth, sixth] = wrongGuesses(6).filter(name => /^[A-Za-z -]+$/.test(name)).slice(2)
+  await guess(page, third)
+  await guess(page, fourth)
+  await guessWhenScrolled(fifth, height)
+  // The same with the keyboard put away, on the whole screen.
+  await page.setViewportSize({ width: 390, height: 844 })
+  await guessWhenScrolled(sixth, 844)
 })
 
 // What Google Analytics learns of the puzzle: six events, each with the puzzle's number and at most

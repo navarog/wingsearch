@@ -104,7 +104,8 @@
 }
 
 // The guess box stays at the top of the screen while the rows scroll under it, so on a phone it is
-// in reach with the keyboard open.
+// in reach with the keyboard open. A new row is added right under it; where the page was scrolled
+// past that place, the page brings the row back into sight (`showNewestRow`).
 .guess {
     @include daily.panel;
     position: sticky;

@@ -28,6 +28,8 @@ import { WORDS } from './daily-words'
 
 /** How many birds the guess box lists for what is typed. */
 const OPTIONS = 8
+/** The room between the guess box and the names of the clues, when a new row is brought under the box. */
+const UNDER_BOX = 8
 
 /**
  * "Guess today's bird": the page at `/daily`.
@@ -159,6 +161,8 @@ export class DailyPageComponent {
 
   private readonly input = viewChild<ElementRef<HTMLInputElement>>('guessInput')
   private readonly guessBox = viewChild<ElementRef<HTMLElement>>('guessBox')
+  private readonly rowLabels = viewChild<ElementRef<HTMLElement>>('rowLabels')
+  private readonly rowList = viewChild<ElementRef<HTMLElement>>('rowList')
   private readonly keepGuessing = viewChild<ElementRef<HTMLElement>>('keepGuessing')
   private readonly reveal = viewChild(DailyRevealComponent)
   private readonly help = viewChild.required(DailyHelpComponent)
@@ -331,7 +335,28 @@ export class DailyPageComponent {
     } else {
       const left = game.left === 1 ? this.w(WORDS.oneGuessLeft) : this.w(WORDS.guessesLeft, { n: game.left })
       this.said.set(`${row.spoken} ${left}`)
+      afterNextRender(() => this.showNewestRow(), { injector: this.injector })
     }
+  }
+
+  /**
+   * Brings the newest row to just under the guess box when it is not in sight. The box stays at
+   * the top of the screen while the rows scroll under it, and a new row is added above the older
+   * ones: for a player who had scrolled down to read those, it would arrive above the screen.
+   */
+  private showNewestRow() {
+    const view = this.document.defaultView
+    const box = this.guessBox()?.nativeElement.getBoundingClientRect()
+    const labels = this.rowLabels()?.nativeElement.getBoundingClientRect()
+    const row = this.rowList()?.nativeElement.firstElementChild?.getBoundingClientRect()
+    if (!box || !labels || !row)
+      return
+    if (row.top < box.bottom)
+      // Behind the box or above the screen: up, until the names of the clues are clear of the box.
+      view.scrollBy({ top: labels.top - box.bottom - UNDER_BOX, behavior: 'instant' })
+    else if (row.bottom > view.innerHeight && box.top > 0)
+      // Below the screen: down, and no further than the box goes, which is the top.
+      view.scrollBy({ top: Math.min(box.top, row.bottom - view.innerHeight), behavior: 'instant' })
   }
 
   showHint() {

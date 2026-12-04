@@ -80,14 +80,14 @@
 
       @if (rows().length) {
         <h2 class="visually-hidden">{{ w(words.yourGuesses) }}</h2>
-        <div class="labels" aria-hidden="true">
+        <div class="labels" #rowLabels aria-hidden="true">
           <span class="labels-tiles">
             @for (clue of clues; track clue) {
               <span>{{ w(words.clue[clue]) }}</span>
             }
           </span>
         </div>
-        <ol class="rows" reversed>
+        <ol class="rows" #rowList reversed>
           @for (row of rows(); track row.id) {
             <li>
               <app-daily-row [label]="row.label" [name]="row.name" [picture]="row.picture" [tiles]="row.tiles"
