@@ -8,6 +8,7 @@ import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card
 import { HummingbirdCardDetailComponent } from '../hummingbird-card/hummingbird-card-detail/hummingbird-card-detail.component'
 import { IconizePipe } from '../iconize.pipe'
 import { SafePipe } from '../safe.pipe'
+import { RulingSourcePipe } from '../ruling-source.pipe'
 import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
@@ -52,7 +53,7 @@ describe('species links', () => {
 
     const open = <T>(component: new (...args: unknown[]) => T, bird: BirdCard): ComponentFixture<T> => {
       TestBed.configureTestingModule({
-        declarations: [component, SpeciesLinksComponent, TranslatePipe, IconizePipe, SafePipe],
+        declarations: [component, SpeciesLinksComponent, TranslatePipe, IconizePipe, SafePipe, RulingSourcePipe],
         providers: [
           provideMockStore({ initialState: { app: initialState } }),
           provideHttpClient(),
