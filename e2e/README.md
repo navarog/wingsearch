@@ -41,6 +41,13 @@ link that was followed; Tab stays inside the dialog and Escape returns the focus
 card search holds its query and results before, during and after; and in German the card links
 take the German names while the rulings stay English.
 
+[consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
+with the cookie banner unanswered, at both sizes and at 320px wide, and checks that the point a
+tap at the centre of every control would hit belongs to that control: as the panel opens, and
+with each control scrolled to the bottom of the screen. It also checks the banner can still be
+answered, that a first visit still shows a card on the first screen, and that reopened from the
+footer at the end of the full list (with cards still loading) it is on screen.
+
 [keyboard-and-names.spec.ts](keyboard-and-names.spec.ts) uses the keyboard only: it types a card's
 name, presses Tab until that card's tile has the focus and opens it with Enter, then with Space, for a
 bird, a hummingbird and a bonus card. Each time the dialog must take the focus and be named after
