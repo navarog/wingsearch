@@ -191,7 +191,7 @@ export class SearchComponent implements OnInit {
   // is the base path; a visit that starts at a card's address is in another folder, so the cookie
   // is deleted on both. Taking a stored value away needs no answer to the cookie question.
   private forgetAssetPack() {
-    const base = new URL('.', document.baseURI).pathname.replace(/(?<=.)\/$/, '')
+    const base = new URL('.', document.baseURI).pathname.replace(/(.)\/$/, '$1')
     this.cookies.deleteCookie('assetPack', true)
     this.cookies.setCookie('assetPack', '', -1, true, base)
     this.store.dispatch(changeAssetPack({ assetPack: this.assetPack }))

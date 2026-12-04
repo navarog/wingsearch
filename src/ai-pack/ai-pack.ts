@@ -6,8 +6,9 @@ import Pictures from './pictures.json'
  *
  * The public site does not have them. Stonemaier Games' page of fan projects, which lists this
  * site, allows no AI-generated content, so nothing in this folder is part of the public build:
- * only `main.ts` beside this file reads it, and only a build with the `ai-pack` configuration
- * starts there and copies the pictures (`npm run start:ai-pack`, `npm run build:ai-pack`).
+ * nothing outside the folder reads it, and only a build with the `ai-pack` configuration starts
+ * at `main.ts` beside this file and copies the pictures (`npm run start:ai-pack`,
+ * `npm run build:ai-pack`).
  * The name in the select says what the pictures are.
  */
 export const AI_PACK: LocalPack = {

@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { test, expect, openFilters, searchBox, tiles } from './fixtures'
 
@@ -17,7 +18,8 @@ const LOCAL = !!process.env.E2E_AI_PACK
 /** A request for one of the pack's pictures, at the address the site had them. */
 const PACK_PICTURE = /\/assets\/cards\/birds-diffusion\//
 /** The cards the pack has a picture for, from the index that only the local build reads. */
-const PACK_IDS: string[] = Object.keys(JSON.parse(readFileSync('src/ai-pack/pictures.json', 'utf8')).diffusion)
+const PACK_IDS: string[] = Object.keys(
+  JSON.parse(readFileSync(join(__dirname, '..', 'src', 'ai-pack', 'pictures.json'), 'utf8')).diffusion)
 // Osprey is a core-set bird, so every expansion setting shows it, and the pack has its picture.
 const OSPREY_ID = 182
 
