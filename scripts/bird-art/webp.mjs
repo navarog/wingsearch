@@ -1,5 +1,8 @@
 // The pack's file format, read and written as bytes: a WebP is a list of named chunks.
 
+/** The chunks of a WebP that are the picture: the header, the transparency and the pixels. */
+export const PICTURE_PARTS = ['VP8X', 'ALPH', 'VP8 ', 'VP8L']
+
 /**
  * Takes everything but the picture out of a WebP: the browser writes a colour profile into the
  * files it encodes, and the pack's files carry nothing but pixels. Keeps the chunks that are the
@@ -12,7 +15,7 @@ export function bareWebp(bytes) {
     const type = bytes.toString('latin1', at, at + 4)
     const size = bytes.readUInt32LE(at + 4)
     const end = at + 8 + size + (size & 1)
-    if (['VP8X', 'ALPH', 'VP8 ', 'VP8L'].includes(type)) {
+    if (PICTURE_PARTS.includes(type)) {
       const chunk = Buffer.from(bytes.subarray(at, Math.min(end, bytes.length)))
       // Flags of the extended header: 0x20 colour profile, 0x08 Exif, 0x04 XMP, 0x02 animation.
       if (type === 'VP8X') chunk[8] &= ~(0x20 | 0x08 | 0x04)

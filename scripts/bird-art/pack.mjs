@@ -16,7 +16,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, w
 import { join } from 'node:path'
 import { checkDate, checkLink, checkName, loadCards, Refusal } from './form.mjs'
 import { STORED } from './picture.mjs'
-import { webpInfo } from './webp.mjs'
+import { PICTURE_PARTS, webpInfo } from './webp.mjs'
 
 export const PACK_DIR = join('src', 'assets', 'cards', 'birds-community')
 export const RECORD_FILE = join('src', 'assets', 'data', 'community-art.json')
@@ -152,7 +152,7 @@ export function checkPack(root) {
       if (info.width !== STORED.width || info.height !== STORED.height) {
         say(`${PACK_DIR}/${id}.webp is ${info.width} x ${info.height}, not the pack's ${STORED.width} x ${STORED.height}.`)
       }
-      const extra = info.chunks.filter(type => !['VP8X', 'ALPH', 'VP8 ', 'VP8L'].includes(type))
+      const extra = info.chunks.filter(type => !PICTURE_PARTS.includes(type))
       if (extra.length) say(`${PACK_DIR}/${id}.webp carries more than the picture (${extra.join(', ')}).`)
     }
   }

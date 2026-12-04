@@ -25,7 +25,7 @@ import {
   takeOutBackground, thumbnail, underPrint,
 } from './picture.mjs'
 import { PACK_DIR, RECORD_FILE, addPicture, changeCredit, checkPack, readRecords, removePicture, requireSoundPack } from './pack.mjs'
-import { webpInfo } from './webp.mjs'
+import { PICTURE_PARTS, webpInfo } from './webp.mjs'
 
 const USAGE = `  node scripts/bird-art/bird-art.mjs check <picture> --issue-body <file> [--card <id>] [--title <text>]
   node scripts/bird-art/bird-art.mjs import <picture> --issue <n> --issue-body <file> [--date YYYY-MM-DD]
@@ -189,6 +189,12 @@ async function examine(codec, root, picturePath, card, { replacing } = {}) {
   return { rows, image, changes: changes.join(', ') }
 }
 
+/** After a command has written: the pack must hold together still. If it does not, the script is at fault, and says what it left. */
+function stillSound(root, written) {
+  const problems = checkPack(root)
+  if (problems.length) throw new Error(`${written}, and the pack does not hold together now:\n  ${problems.join('\n  ')}`)
+}
+
 /** Row 10, and what of the form goes into the record. Refuses what cannot be taken at all. */
 function readForm(root, options) {
   if (!options['issue-body']) throw new Refusal('Say where the issue\'s text is: --issue-body <file>.')
@@ -301,14 +307,17 @@ export async function run(argv, { out = console.log, root: defaultRoot } = {}) {
 
       const stored = fitToCard(image)
       const bytes = await codec.encode(stored)
+      // What the pack's check would find wrong with the file is found before anything is written.
       const written = webpInfo(bytes)
       if (!written || written.width !== STORED.width || written.height !== STORED.height) {
         throw new Error(`The picture came out as ${written?.width} x ${written?.height}, not ${STORED.width} x ${STORED.height}; nothing was written.`)
       }
+      const more = written.chunks.filter(type => !PICTURE_PARTS.includes(type))
+      if (more.length) throw new Error(`The picture came out carrying more than the picture (${more.join(', ')}); nothing was written.`)
       addPicture(root, card.id, bytes, {
         bird: card.name, scientific: card.scientific, ...form.record, date, issue, changes,
       }, { replace: !!options.swap })
-      requireSoundPack(root)
+      stillSound(root, `${PACK_DIR}/${card.id}.webp and its record were written`)
       out('')
       if (existing) out(`Swapped: the picture of issue #${existing.issue}, by ${show(existing.name)}, and its record are gone.`)
       out(`Written: ${PACK_DIR}/${card.id}.webp (${number(bytes.length)} bytes, ${changes}) and its record in ${RECORD_FILE}.`)
@@ -367,7 +376,7 @@ export async function run(argv, { out = console.log, root: defaultRoot } = {}) {
     const name = options.name === undefined ? undefined : checkName(options.name)
     const link = options['no-link'] ? null : options.link === undefined ? undefined : checkLink(options.link)
     const { before, after } = changeCredit(root, id, { name: name?.name, link: link === null ? null : link?.href })
-    requireSoundPack(root)
+    stillSound(root, `The record of card ${id} was changed`)
     out(`Card ${id}, ${after.bird}: the name was ${show(before.name)} and is ${show(after.name)}; `
       + `the link was ${before.link ? show(before.link, 200) : 'none'} and is ${after.link ? show(after.link, 200) : 'none'}.`)
     for (const note of [...(name?.notes ?? []).map(note => `the name holds ${note}`), ...(link?.notes ?? []).map(note => `the link: ${note}`)]) {

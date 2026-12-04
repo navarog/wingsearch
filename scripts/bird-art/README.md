@@ -53,7 +53,9 @@ Options of `check` and `import`: `--card <id>` says which card when the form's n
 or two cards share it (it never overrules a name the site knows); `--title <text>` is the
 issue's title, read only for a `card <id>` or a `.../card/<id>` in it. Of `import` alone:
 `--date YYYY-MM-DD`, the day the form was sent (today if left out, and the script says so);
-`--swap`, see below; `--accept 2,4,5`, see the rows.
+`--swap`, see below; `--accept 2,4,5`, see the rows. `--checkout <dir>` makes any command read
+and write another checkout than the one the script is in, which is how the tests keep out of
+the repository.
 
 It ends with **0** when it did what was asked, **1** when a row of the review failed (nothing is
 written), **2** when it refuses, with a sentence that says why, and 3 for a fault of its own.
