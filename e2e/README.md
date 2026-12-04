@@ -146,8 +146,7 @@ translated name, the longest single word in a name, the longest power and the lo
 entry; the hummingbird cards are translated in no language. And at 320, 360, 761, 900, 1024,
 1199, 1200 and 1920px wide, the cards with the widest food cost, three habitats, the longest
 wingspan, the most continents, the longest name, the longest word, the most rulings, the
-longest power and the longest appendix entry. One known fault is pinned there and not hidden:
-the Japanese file names a symbol the site has no picture of (`NO_PICTURE`).
+longest power and the longest appendix entry.
 
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
 with the cookie banner unanswered, at both sizes and at 320px wide, and checks that the point a
