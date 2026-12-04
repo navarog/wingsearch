@@ -11,8 +11,14 @@
 # `assetPacks` in search.component.ts); test/extra-assets.test.mjs fails
 # in CI if a cards/birds-<pack> directory and the index disagree.
 #
-# Usage: scripts/images/index-extra-assets.sh [output-file]
-# (defaults to src/assets/data/extra-assets.json; works from any directory)
+# A pack named in LOCAL_ONLY is not part of the public site: its pictures are
+# left out of the public build, and its index goes to a file of its own that
+# only a local build reads (src/ai-pack/pictures.json), not to the index the
+# site ships.
+#
+# Usage: scripts/images/index-extra-assets.sh [output-file] [local-only-output-file]
+# (defaults to src/assets/data/extra-assets.json and src/ai-pack/pictures.json;
+# works from any directory)
 set -euo pipefail
 
 PACKS=(robbie diffusion)
@@ -20,14 +26,32 @@ PACKS=(robbie diffusion)
 assets="$(cd "$(dirname "$0")/../../src/assets" && pwd)"
 out="${1:-$assets/data/extra-assets.json}"
 
-for pack in "${PACKS[@]}"; do
-    dir="$assets/cards/birds-$pack"
-    [ -d "$dir" ] || { echo "no such pack directory: $dir" >&2; exit 1; }
-    # -n: without it jq reads the first file name as its input and `inputs`
-    # only sees the rest. That is how robbie's id 10, first in the listing,
-    # went missing from the index.
-    (cd "$dir" && ls -1 -- *.webp) \
-        | jq -nR --arg pack "$pack" '
-            [inputs | sub("\\.webp$"; "") | tonumber] | sort
-            | {($pack): (map({(tostring): true}) | add // {})}'
-done | jq -s 'add' > "$out"
+# The packs of PACKS that only a local build has, and where their index goes.
+LOCAL_ONLY=(diffusion)
+local_out="${2:-$assets/../ai-pack/pictures.json}"
+
+# The index of the packs named, as one JSON object.
+index_of() {
+    for pack in "$@"; do
+        dir="$assets/cards/birds-$pack"
+        [ -d "$dir" ] || { echo "no such pack directory: $dir" >&2; exit 1; }
+        # -n: without it jq reads the first file name as its input and `inputs`
+        # only sees the rest. That is how robbie's id 10, first in the listing,
+        # went missing from the index.
+        (cd "$dir" && ls -1 -- *.webp) \
+            | jq -nR --arg pack "$pack" '
+                [inputs | sub("\\.webp$"; "") | tonumber] | sort
+                | {($pack): (map({(tostring): true}) | add // {})}'
+    done | jq -s 'add // {}'
+}
+
+public=()
+local_only=()
+# `${list[@]+"${list[@]}"}` and `${list[*]-}`: a list may be empty, and under `set -u` a bash
+# older than 4.4 (the one macOS ships) takes an empty list for a variable that is not set.
+for pack in ${PACKS[@]+"${PACKS[@]}"}; do
+    if [[ " ${LOCAL_ONLY[*]-} " == *" $pack "* ]]; then local_only+=("$pack"); else public+=("$pack"); fi
+done
+
+index_of ${public[@]+"${public[@]}"} > "$out"
+index_of ${local_only[@]+"${local_only[@]}"} > "$local_out"

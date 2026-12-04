@@ -29,13 +29,3 @@ export const selectCard = createSelector(
     selectCardId,
     (cards: (BirdCard | BonusCard)[], id: string) => cards.find(card => card.id.toString() === id)
 )
-
-/**
- * The address of the rules question page. The question typed there is the address's `ask` parameter,
- * which the router never sees: ViewAddressService keeps it, as it keeps the view (see
- * `QUESTION` in view-address.ts).
- */
-export const RULINGS_PATH = 'rulings'
-
-/** Whether the router's address `url` is the rules question page. */
-export const isRulingsUrl = (url: string): boolean => new RegExp(`^/${RULINGS_PATH}(?:[?#]|$)`).test(url || '')

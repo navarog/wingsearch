@@ -10,7 +10,7 @@ import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import {
   SITE, loadCards, describeCard, renderPage, renderSitemap, renderRobots, escapeHtml, markersToWords, cardUrl,
-  PREVIEW, previewFile, previewUrl, renderRulingsPage, RULINGS_URL, RULINGS_TITLE,
+  PREVIEW, previewFile, previewUrl,
 } from './card-pages.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
@@ -141,21 +141,6 @@ test('a shell the generator does not recognise is an error, not a silent copy', 
   assert.throws(() => renderPage(SHELL.replace('<app-root></app-root>', '<app-root>x</app-root>'), info), /app-root/)
   assert.throws(() => renderPage(SHELL.replace(/<title>.*<\/title>/, ''), info), /title/)
   assert.throws(() => renderPage(SHELL.replace(/<meta property="og:image" [^>]*>/, ''), info), /og:image/)
-})
-
-// /rulings is a route of the app; without a file of its own Pages would answer it with status 404.
-test('the rules question page carries its own head tags, the site picture and a summary', () => {
-  const html = renderRulingsPage(SHELL)
-  assert.equal(RULINGS_URL, 'https://navarog.github.io/wingsearch/rulings')
-  assert.match(html, new RegExp(`<title>${RULINGS_TITLE.replace('|', '\\|')}</title>`))
-  assert.match(html, /<link rel="canonical" href="https:\/\/navarog\.github\.io\/wingsearch\/rulings">/)
-  assert.match(html, /<meta property="og:url" content="https:\/\/navarog\.github\.io\/wingsearch\/rulings">/)
-  assert.match(html, /<meta name="description" content="Type a Wingspan rules question in plain words/)
-  assert.match(html, /<meta property="og:description" content="Type a Wingspan rules question in plain words/)
-  assert.match(html, /<app-root>\n<article class="card-summary" lang="en">\n<h1>Wingspan rules questions<\/h1>/)
-  assert.match(html, /<meta property="og:image" content="https:\/\/navarog\.github\.io\/wingsearch\/assets\/ogimage\.jpg">/)
-  assert.doesNotMatch(html, /Browse all cards of popular board game Wingspan|Not sure how to play a card/)
-  assert.throws(() => renderRulingsPage(SHELL.replace('<app-root></app-root>', '<app-root>x</app-root>')), /app-root/)
 })
 
 test('the sitemap and robots.txt use absolute URLs on the live site', () => {

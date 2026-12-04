@@ -164,8 +164,12 @@ test('the credit file is the index: its keys are the cards that have a picture, 
 test('the build takes the pack\'s folder without the empty file that keeps it in the repository', () => {
   assert.ok(existsSync(join(root, PACK_DIR, '.gitkeep')), 'the folder is kept by a .gitkeep')
   const builds = Object.values(JSON.parse(readFileSync(join(root, 'angular.json'), 'utf8')).projects).map(project => project.architect.build)
-  for (const build of builds) {
-    const copied = [build.options, ...Object.values(build.configurations ?? {})].flatMap(options => options.assets ?? [])
+  // A configuration that has a list of its own replaces the list of the build options whole, so
+  // each list is held to it by itself.
+  const lists = builds.flatMap(build => [build.options, ...Object.values(build.configurations ?? {})])
+    .map(options => options.assets).filter(Boolean)
+  assert.ok(lists.length >= 1)
+  for (const copied of lists) {
     const whole = copied.filter(entry => entry.input === 'src/assets' && entry.glob === '**/*')
     assert.equal(whole.length, 1, 'one entry copies the assets folder whole')
     assert.ok(whole[0].ignore.includes('**/.gitkeep'), 'that entry leaves out .gitkeep at any depth')

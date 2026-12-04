@@ -146,8 +146,8 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 | `process-silhouettes.py` | cut out and normalise silhouettes |
 | `flip-horizontal.sh` | mirror art so birds face the same way |
 | `webp.sh` | bulk PNG/JPG → WebP |
-| `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack) from the `.webp` files; checked in CI by `test/extra-assets.test.mjs` |
-| `ai-bird-art/` | generated art experiment; has its own `requirements.txt` |
+| `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack the site has) and `src/ai-pack/pictures.json` (the pack only a local build has) from the `.webp` files; checked in CI by `test/extra-assets.test.mjs` |
+| `ai-bird-art/` | made the AI-generated pictures in `src/assets/cards/birds-diffusion/`, which the public site does not have (a local build does: `npm run start:ai-pack`); has its own `requirements.txt` |
 
 ## [fonts/](fonts/) — the icon font, and the letters Jost does not have
 
