@@ -47,9 +47,11 @@ index_of() {
 
 public=()
 local_only=()
-for pack in "${PACKS[@]}"; do
-    if [[ " ${LOCAL_ONLY[*]} " == *" $pack "* ]]; then local_only+=("$pack"); else public+=("$pack"); fi
+# `${list[@]+"${list[@]}"}` and `${list[*]-}`: a list may be empty, and under `set -u` a bash
+# older than 4.4 (the one macOS ships) takes an empty list for a variable that is not set.
+for pack in ${PACKS[@]+"${PACKS[@]}"}; do
+    if [[ " ${LOCAL_ONLY[*]-} " == *" $pack "* ]]; then local_only+=("$pack"); else public+=("$pack"); fi
 done
 
-index_of "${public[@]}" > "$out"
-index_of "${local_only[@]}" > "$local_out"
+index_of ${public[@]+"${public[@]}"} > "$out"
+index_of ${local_only[@]+"${local_only[@]}"} > "$local_out"

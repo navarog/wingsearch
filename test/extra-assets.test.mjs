@@ -13,7 +13,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
-import { mkdtempSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -78,6 +78,40 @@ test('scripts/images/index-extra-assets.sh regenerates both committed indexes un
             const lf = path => readFileSync(path, 'utf8').replace(/\r\n/g, '\n')
             assert.equal(lf(out), lf(indexPath))
             assert.equal(lf(localOut), lf(localIndexPath))
+        } finally {
+            rmSync(dir, { recursive: true, force: true })
+        }
+    })
+
+// A list of the script can be empty: LOCAL_ONLY once no pack is local, the public ones if every
+// pack were. Under `set -u` a bash older than 4.4 takes an empty list for a variable that is not
+// set, and the script writes its lists so that it does not. This runs it with each list emptied,
+// on whatever bash the machine has.
+test('scripts/images/index-extra-assets.sh still runs when one of its lists is empty',
+    { skip: !hasJq && !process.env.CI && 'jq is not installed' }, () => {
+        const script = readFileSync(join(root, 'scripts/images/index-extra-assets.sh'), 'utf8')
+        const list = name => script.match(new RegExp(`^${name}=\\((.*)\\)$`, 'm'))[1].split(/\s+/).filter(Boolean)
+        const packs = list('PACKS')
+        const localOnly = list('LOCAL_ONLY')
+        const dir = mkdtempSync(join(tmpdir(), 'extra-assets-'))
+        try {
+            // The script finds the pictures from its own place, so the copy gets the same place
+            // in a folder that has `src`.
+            mkdirSync(join(dir, 'scripts/images'), { recursive: true })
+            symlinkSync(join(root, 'src'), join(dir, 'src'), 'dir')
+            const keysWith = (name, value) => {
+                const edited = script.replace(new RegExp(`^${name}=.*$`, 'm'), `${name}=(${value.join(' ')})`)
+                assert.notEqual(edited, script, `the script no longer has a line ${name}=(...)`)
+                const copy = join(dir, 'scripts/images/index-extra-assets.sh')
+                writeFileSync(copy, edited)
+                const out = join(dir, 'extra-assets.json')
+                const localOut = join(dir, 'pictures.json')
+                execFileSync('bash', [copy, out, localOut], { cwd: dir })
+                return [out, localOut].map(path => Object.keys(JSON.parse(readFileSync(path, 'utf8'))).sort())
+            }
+            assert.deepEqual(keysWith('LOCAL_ONLY', []), [[...packs].sort(), []])
+            assert.deepEqual(keysWith('PACKS', localOnly), [[], [...localOnly].sort()])
+            assert.deepEqual(keysWith('PACKS', []), [[], []])
         } finally {
             rmSync(dir, { recursive: true, force: true })
         }
