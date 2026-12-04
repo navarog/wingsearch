@@ -174,5 +174,16 @@ test('the list comes back to the pixel wherever the screen began', async ({ page
     await expect(tiles(page).first()).toBeVisible()
     await page.evaluate(() => document.fonts.ready)
     await expect.poll(() => page.evaluate(() => window.scrollY), `reloaded at ${y}`).toBe(y)
+    // The text is fitted a frame or more after the cards are drawn, so one reading is not enough:
+    // the position has to hold for the half second after it was reached.
+    const held = await page.evaluate(async () => {
+      const positions: number[] = []
+      for (let i = 0; i < 10; i++) {
+        await new Promise(done => setTimeout(done, 50))
+        positions.push(window.scrollY)
+      }
+      return positions
+    })
+    expect(held, `half a second after the reload at ${y}`).toEqual(Array(10).fill(y))
   }
 })
