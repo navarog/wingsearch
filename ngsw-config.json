@@ -26,7 +26,37 @@
           "/media/open-sans-latin-wdth75-400-normal.woff2",
           "/media/open-sans-latin-wdth75-400-italic.woff2",
           "/media/pangolin-latin-400-normal.woff2",
-          "/media/material-icons.woff2"
+          "/media/material-icons.woff2",
+          "/media/jost-latin-wght-italic.woff2"
+        ]
+      }
+    },
+    {
+      "name": "first-screen-pictures",
+      "installMode": "prefetch",
+      "resources": {
+        "files": [
+          "/media/background.webp",
+          "/media/flycatcher.webp",
+          "/media/footer-background.webp",
+          "/media/brown.webp",
+          "/media/green.webp",
+          "/media/pink.webp",
+          "/media/teal.webp",
+          "/media/yellow.webp",
+          "/assets/cards/backgrounds/bonus-background.webp",
+          "/assets/cards/backgrounds/hummingbird-background.webp",
+          "/assets/tit-400.webp",
+          "/assets/tit-800.webp",
+          "/assets/icons/svg/*.svg",
+          "/assets/icons/**/*.webp",
+          "!/assets/icons/png/action_cube.webp",
+          "!/assets/icons/png/duet_token.webp",
+          "!/assets/icons/png/play_a_bird.webp",
+          "!/assets/icons/png/promo.webp",
+          "!/assets/icons/png/spent_nectar.webp",
+          "!/assets/icons/png/swiftstart.webp",
+          "!/assets/icons/png/expansion-indicators/fanart.webp"
         ]
       }
     },
