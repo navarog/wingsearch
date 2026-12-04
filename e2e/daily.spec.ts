@@ -1,5 +1,6 @@
 import { Page } from '@playwright/test'
 import { DAILY_TITLE } from '../src/app/daily/daily-route'
+import { numberOn } from '../src/app/daily/daily-schedule'
 import { Told, heard, leave, visitor } from './analytics-stand-in'
 import {
   TODAY, ZONE, answerOf, at, figures, guess, guessBox, helpSheet, openDaily, reveal, rows, stored, tabTo, wrongGuesses,
@@ -233,10 +234,11 @@ test('the next day arrives while the page is open: a new bird, and the streak go
 // The night the clocks go forward in the tests' zone (28 March 2027) makes a day of 23 hours. The
 // number is the date's, so it changes at the visitor's midnight and not 24 hours after the last one.
 test('a day of 23 hours has one number, and the next begins at the visitor\'s midnight', async ({ page }) => {
+  const short = numberOn({ year: 2027, month: 3, day: 28 })
   await openDaily(page, new Date('2027-03-28T23:50:00+02:00'))
-  await expect(page.locator('.number')).toHaveText('No. 114')
+  await expect(page.locator('.number')).toHaveText(`No. ${short}`)
   await page.clock.fastForward('20:00')
-  await expect(page.locator('.number')).toHaveText('No. 115')
+  await expect(page.locator('.number')).toHaveText(`No. ${short + 1}`)
   await expect(page.locator('.new-day')).toHaveText('A new day, a new bird.')
 })
 
