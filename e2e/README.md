@@ -304,7 +304,8 @@ cmp /tmp/all.txt /tmp/shards.txt && echo "$(wc -l < /tmp/all.txt) tests, each in
 The parts are equal in tests, not in time: the tests of one file stand together in the list,
 so a file of slow tests makes its shard the slowest. `test/ci-browser-shards.test.mjs` holds the
 workflow to the numbers (the shards are 1 to their number with none left out, the deploy needs
-them all, and they test the build job's build).
+them all, and they test the build job's build) and to a red shard staying red: nothing in the
+workflow may let the deploy run after one, or let a shard pass without running its tests.
 
 [pages-server.mjs](pages-server.mjs) is the server: files under `/wingsearch/` only, `index.html`
 for directories, for a path without a file the file of that name with `.html` after it and

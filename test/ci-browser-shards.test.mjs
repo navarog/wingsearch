@@ -13,8 +13,16 @@
 // 3. A red shard does not cancel the others.
 // 4. It tests the build job's build: that job uploads dist/wingsearch after the check on its
 //    content, hidden files included, and the shards download it into the folder the tests serve.
+//    They build nothing themselves, and nothing points the tests at another folder (E2E_SITE).
 // 5. A failed shard's report is uploaded under a name of its own.
-// 6. The deploy needs the job that uploads the Pages artifact and the job with the shards.
+// 6. The deploy needs the job that uploads the Pages artifact and the job with the shards, and
+//    its `if` names no status function. GitHub runs a job after a job it needs has failed when
+//    its `if` says `always()` or `!cancelled()`, whatever `needs` says.
+// 7. A red shard is red, and a green one has run its tests: no `continue-on-error` on the job
+//    or on the step that runs the tests, and no `if` on that step.
+//
+// Not held: an `if` on the whole job of the shards. Shards that are skipped skip the deploy
+// with them, which shows. Nor a step that changes the downloaded folder by a command of its own.
 //
 // That Playwright puts each test into exactly one shard cannot be checked here: listing the tests
 // needs a build (playwright.config.ts refuses to start without one, and every-card.spec.ts makes
@@ -56,8 +64,10 @@ function jobsOf(text) {
       const end = own.findIndex((line, i) => i > at && indentOf(line) <= indent)
       return own.slice(at + 1, end < 0 ? own.length : end)
     }
+    // What stands on the line of a key of the job, after the key; undefined without the key.
+    const value = key => own.find(line => new RegExp(`^ {4}${key}:`).test(line))?.replace(/^ {4}[\w-]+:\s*/, '')
     const list = value => value.replace(/^\[|\]$/g, '').split(',').map(item => item.trim()).filter(Boolean)
-    const needs = own.find(line => /^ {4}needs:/.test(line))?.replace(/^ {4}needs:\s*/, '')
+    const needs = value('needs')
     const steps = []
     for (const line of under('steps', 4)) {
       if (/^ {6}- /.test(line)) steps.push(line)
@@ -67,9 +77,13 @@ function jobsOf(text) {
       .map(line => line.trim().match(/^([\w-]+):\s*(.*)$/).slice(1)))
     return [job, {
       needs: needs === undefined ? [] : needs ? list(needs) : under('needs', 4).map(line => line.trim().replace(/^- /, '')),
+      // The condition, with the lines under it when it is written over several.
+      if: [value('if') || '', ...under('if', 4)].join(' ').trim(),
+      continueOnError: value('continue-on-error'),
       matrix,
       failFast: under('strategy', 4).find(line => /^ {6}fail-fast:/.test(line))?.split(':')[1].trim(),
       steps,
+      text: own.join('\n'),
     }]
   }))
 }
@@ -88,6 +102,13 @@ const commands = step => {
   return at < 0 ? '' : lines.slice(at).filter(line => !/^\s*echo\b/.test(line)).join('\n')
 }
 const runsTheTests = step => RUNS_THE_TESTS.test(commands(step))
+// A step that builds the site, by one of the scripts or by Angular's own command.
+const BUILDS = /\bnpm run build|\bng build\b/
+// `continue-on-error` that is not there, or says `false`.
+const stopsOnError = value => (value ?? 'false').replace(/\s+#.*$/, '') === 'false'
+// The functions that make GitHub run a step or a job after something before it has failed, or
+// keep it from running. An `if` without one runs only when everything before it has passed.
+const STATUS_FUNCTION = /\b(?:always|cancelled|failure|success)\s*\(/
 
 /** What is wrong with the workflow as far as the shards go; an empty list when nothing is. */
 function problems(text) {
@@ -134,7 +155,13 @@ function problems(text) {
     if (download < 0 || input(job.steps[download], 'name') !== input(step, 'name') || input(job.steps[download], 'path') !== SITE)
       found.push(`"${name}" must download the artifact "${input(step, 'name')}" into ${SITE}`)
     else if (download > job.steps.indexOf(runs[0])) found.push(`"${name}" must download the build before it runs the tests`)
+    if (job.steps.some(step => BUILDS.test(commands(step))))
+      found.push(`"${name}" must not build the site: it tests the build "${builder}" made, and a build of its own would take its place`)
   }
+  // The folder the tests serve is ${SITE} unless E2E_SITE names another (playwright.config.ts).
+  const above = text.split(/^jobs:\s*$/m)[0].split('\n').filter(line => !/^\s*#/.test(line)).join('\n')
+  if (/\bE2E_SITE\b/.test(above + job.text))
+    found.push(`"${name}" must not set E2E_SITE: the tests would serve another folder than the build it downloads`)
 
   // 5. The report of a red shard.
   const reports = job.steps.filter(step => uses(step, 'actions/upload-artifact'))
@@ -149,6 +176,18 @@ function problems(text) {
   for (const deploy of deploys) {
     for (const needed of [...publishers, name])
       if (!jobs[deploy].needs.includes(needed)) found.push(`"${deploy}" must need "${needed}"`)
+    if (STATUS_FUNCTION.test(jobs[deploy].if))
+      found.push(`"${deploy}" must not name a status function (always, cancelled, failure, success) in its "if": with one it can run after a red shard, and without one it runs only when every job it needs has passed`)
+  }
+
+  // 7. A red shard is red, and a green one has run its tests.
+  if (!stopsOnError(job.continueOnError))
+    found.push(`"${name}" must not have "continue-on-error": a red shard would count as passed, and the deploy would run`)
+  for (const step of runs) {
+    if (!stopsOnError(key(step, 'continue-on-error')))
+      found.push('the step that runs the tests must not have "continue-on-error": a shard with a failed test would be green')
+    if (/^ {8}if:/m.test(step))
+      found.push('the step that runs the tests must not have an "if": a shard whose tests are skipped is green and has run nothing')
   }
   return found
 }
@@ -208,6 +247,8 @@ test('the check on the shards finds what it is there for', () => {
   const step = name => workflow.match(new RegExp(`^ {6}- name: ${name}\\n(?: {8,}.*\\n)+\\n?`, 'm'))[0]
   const download = step('Download the site build')
   const tests = step('Browser smoke tests')
+  // A step with one more key under its first line.
+  const under = (text, line) => text.replace('\n', `\n        ${line}\n`)
   // The list of shards as the workflow has it, and the workflow with another list. The changes
   // below are made from the list's own length, so they hold for a longer and a shorter list.
   const shards = workflow.match(/^ {8}shard: \[(.*)\]$/m)[1].split(', ')
@@ -262,6 +303,22 @@ test('the check on the shards finds what it is there for', () => {
   one(download, '', /must download the artifact "wingsearch-site"/)
   one(download + tests, tests + download, /before it runs the tests/)
 
+  // A build of the shard's own in place of the downloaded one; another folder for the tests,
+  // named on the step, on the job, or for the whole workflow.
+  one(tests, `      - name: Build again\n        run: npm run build-pages\n\n${tests}`, /must not build the site/)
+  one(tests, under(tests, 'env:\n          E2E_SITE: somewhere-else'), /must not set E2E_SITE/)
+  one(/^( {2}browser-tests:\n)/m, '$1    env:\n      E2E_SITE: somewhere-else\n', /must not set E2E_SITE/)
+  one(/^(jobs:\n)/m, 'env:\n  E2E_SITE: somewhere-else\n\n$1', /must not set E2E_SITE/)
+
+  // A red shard that counts as passed, and a green one that has run nothing.
+  one(/^( {2}browser-tests:\n)/m, '$1    continue-on-error: true\n', /"browser-tests" must not have "continue-on-error"/)
+  one(/^( {2}browser-tests:\n)/m, '$1    continue-on-error: ${{ matrix.shard == 3 }}\n', /"browser-tests" must not have "continue-on-error"/)
+  one(tests, under(tests, 'continue-on-error: true'), /the step that runs the tests must not have "continue-on-error"/)
+  one(tests, under(tests, 'if: matrix.shard != 3'), /must not have an "if"/)
+  one(tests, under(tests, 'if: >-\n          matrix.shard != 3'), /must not have an "if"/)
+  // Written out as what it is without the line, it changes nothing.
+  assert.deepEqual(changed(tests, under(tests, 'continue-on-error: false')), [])
+
   // The report: one name for every shard (the second upload of a name fails), or not only on a failure.
   one('name: playwright-report-shard-${{ matrix.shard }}', 'name: playwright-report', /under a name with/)
   one(/^( {6}- name: Upload smoke test report\n) {8}if: failure\(\)\n/m, '$1', /when it fails/)
@@ -271,6 +328,13 @@ test('the check on the shards finds what it is there for', () => {
   one('needs: [build, browser-tests]', 'needs: [browser-tests]', /"deploy" must need "build"/)
   one('needs: [build, browser-tests]', 'needs:\n      - build', /"deploy" must need "browser-tests"/)
   assert.deepEqual(changed('needs: [build, browser-tests]', 'needs:\n      - build\n      - browser-tests'), [])
+  // The deploy that runs after a red shard although it needs the shards: `needs` decides the
+  // order, and the `if` decides whether a failure before it stops it.
+  const condition = /^( {2}deploy:\n(?: .*\n)*? {4}if: )(.*)$/m
+  one(condition, '$1always() && $2', /must not name a status function/)
+  one(condition, '$1!cancelled() && $2', /must not name a status function/)
+  one(condition, "$1${{ !cancelled() && needs.build.result == 'success' }}", /must not name a status function/)
+  one(condition, '$1>-\n      (success() || failure()) &&\n      $2', /must not name a status function/)
   // A deploy this check does not know is not passed for one that needs the shards.
   one('uses: actions/deploy-pages@v4', 'run: npx gh-pages -d dist/wingsearch', /no job deploys with actions\/deploy-pages/)
 })
