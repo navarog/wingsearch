@@ -55,7 +55,8 @@ describe('daily clues', () => {
 
   it('reads the seven values off a card', () => {
     const named = (name: string) => valuesOf(birdCards.find(card => card['Common name'] === name))
-    expect(named('Osprey')).toEqual({ habitat: ['wetland'], food: ['fish'], nest: 'platform', wingspan: 160, points: 5, eggs: 2, power: 'brown' })
+    expect(named('Osprey'))
+      .toEqual({ habitat: ['wetland'], food: ['fish'], nest: 'platform', wingspan: 160, points: 5, eggs: 2, power: 'brown' })
     expect(named('Emu').wingspan).toBeNull()
     expect(named('American Crow').habitat).toEqual(['forest', 'grassland', 'wetland'])
     expect(named('American Crow').food).toEqual(['wild'])

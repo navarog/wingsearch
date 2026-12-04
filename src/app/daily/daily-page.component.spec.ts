@@ -29,7 +29,6 @@ describe('DailyPageComponent', () => {
   const answer = (number = TODAY) => answerOf(birdCards, number)
   const wrong = (count: number, number = TODAY): BirdCard[] =>
     birdCards.filter(card => inPool(card) && scheduleKey(card) !== scheduleKey(answer(number))).slice(0, count)
-  const text = () => element.textContent.replace(/\s+/g, ' ')
   const names = () => sent.map(([name]) => name)
 
   /** Opens the page at noon of the day of puzzle No. `number`. */
