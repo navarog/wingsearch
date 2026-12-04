@@ -225,7 +225,23 @@ of the banner's two buttons would hit; the row and the banner may share no room,
 note may reach out of the row or of the window. Then it removes the last of six chips with a real
 click on its cross and answers the banner. A second test does the same with the filter panel
 open, each point scrolled to the lower edge of the window, and a third (from 850px) holds the
-banner and the first card to where they were before the first chip appeared.
+banner and the first card to where they were before the first chip appeared. The banner has to be
+whole inside the window as well: its buttons are at its left, and a row that kept its width would
+push its right half out while the buttons stayed in reach.
+
+[question-leaves.spec.ts](question-leaves.spec.ts) is the moment the banner leaves the search
+form: Accept, Decline, and the footer's "Cookie settings" before an answer, after which it floats
+in the corner. From 850px wide the room under the closed panel is then taller than the banner
+was, so the list starts lower, and it has to get there in one step. For one build it slid there:
+the cards jumped up to the panel and came down again over 225 ms. The tests read where the list
+starts in every frame from the click until it has stood still for thirty frames, with nothing
+typed and with a sentence of six chips, at 1280x800, 1024x768 and 1920x1080 (in the desktop
+project) and once on the phone. Every frame has to show the list where it was or where it rests,
+never above where it was on a wide window, with nothing animating on the row of chips; at rest it
+is 300px under the closed panel, and where a visitor who has answered finds it after a reload.
+After the footer's link, answering the floating banner must move nothing. On the site before the
+search read sentences the first card went from 552 to 616px at 1280x800, from 549.1 to 613.1 at
+1024x768, from 577.2 to 641.2 at 1920x1080 and from 325 to 104 on the phone, one step each.
 
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address. It filters the
 list and reloads; opens the copied address in a second browser profile and compares the figures

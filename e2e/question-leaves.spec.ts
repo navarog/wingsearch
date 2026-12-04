@@ -1,0 +1,198 @@
+import { Page } from '@playwright/test'
+import { test, expect, searchBox, tiles } from './fixtures'
+
+// On a first visit the visit-counting question stands in the search form, and from 850px wide the room
+// under the closed panel is then as tall as the question. It leaves the form when the visitor answers
+// it, and when they open "Cookie settings" in the footer before answering (it then floats in the corner
+// of the window). From that moment the room is the 300px every other visitor has, which is more than
+// the question took, so the list starts lower than it did.
+//
+// It has to get there in one step. For one build it did not: the least height of the row of chips,
+// which slides when the panel opens and closes, went from nothing to 300px and slid too, so the cards
+// jumped up to the panel and came down again over 225ms (at 1280x800 the first card stood at 552px,
+// then at 320, 335, 369, and thirteen frames later at 616).
+//
+// These tests read where the list starts in every frame from the click until it rests. On the site as
+// it was before the search read sentences, measured on a build of it in this browser, the first card
+// went in one step from 552 to 616px at 1280x800, from 549.1 to 613.1 at 1024x768, from 577.2 to 641.2
+// at 1920x1080, and on a phone (390x844, where the question stands between the panel and the list)
+// from 325 to 104; by the footer's link the same. The first card starts 20px under the list's top.
+
+const WIDE = [[1280, 800], [1024, 768], [1920, 1080]]
+const PHONE = [390, 844]
+/** What the panel keeps under it from 850px wide when it is closed: `--room-below`. */
+const ROOM = 300
+const SIX_CHIPS = 'cheap forest birds with a bowl nest worth at least 5 points under 50cm that don\'t eat fish'
+
+const banner = (page: Page) => page.getByRole('region', { name: 'May we count your visit?' })
+const chips = (page: Page) => page.locator('app-understood .understood-chip')
+
+interface Seen {
+  /** Where the list started when the watching began, in px from the top of the page. */
+  before: number
+  /** Where it started in each frame from the click on. */
+  after: number[]
+  /** What the browser was animating on the row of chips in those frames. */
+  sliding: string[]
+  clicked: boolean
+  done: boolean
+}
+const seenBy = (page: Page) => page.evaluate(() => (window as unknown as { seen: Seen }).seen)
+
+/** The page as a first-time visitor has it, with `typed` in the search box. */
+async function firstVisit(page: Page, typed: string) {
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  await expect(banner(page)).toBeVisible()
+  await page.evaluate(() => document.fonts.ready)
+  await shows(page, typed)
+}
+
+/** The list has followed what is in the search box. The six-chip sentence finds no card. */
+async function shows(page: Page, typed: string) {
+  if (typed) {
+    await searchBox(page).fill(typed)
+    await expect(chips(page)).toHaveCount(6)
+    await expect(tiles(page)).toHaveCount(0)
+  } else {
+    // At least the first screen of cards: a reload at the end of the page comes back with more.
+    await expect(tiles(page).nth(17)).toBeAttached()
+  }
+  await page.evaluate(() => new Promise<void>(resolve =>
+    requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(resolve)))))
+}
+
+/** Where the list starts, in px from the top of the page. */
+const listTop = (page: Page) => page.locator('app-display')
+  .evaluate(list => Math.round((list.getBoundingClientRect().top + scrollY) * 10) / 10)
+
+/** Where the search panel ends, on the same scale. */
+const underPanel = (page: Page) => page.locator('mat-expansion-panel')
+  .evaluate(panel => Math.round((panel.getBoundingClientRect().bottom + scrollY) * 10) / 10)
+
+/** Reads where the list starts once a frame, from the next click on. */
+const watch = (page: Page) => page.evaluate(() => {
+  const top = () => Math.round((document.querySelector('app-display').getBoundingClientRect().top + scrollY) * 10) / 10
+  const seen: Seen = { before: top(), after: [], sliding: [], clicked: false, done: false }
+  ;(window as unknown as { seen: Seen }).seen = seen
+  document.addEventListener('click', () => { seen.clicked = true }, { capture: true, once: true })
+  const frame = () => {
+    if (seen.done) return
+    if (seen.clicked) {
+      seen.after.push(top())
+      for (const moving of document.querySelector('app-understood').getAnimations())
+        seen.sliding.push((moving as CSSTransition).transitionProperty || (moving as CSSAnimation).animationName || 'an animation')
+    }
+    requestAnimationFrame(frame)
+  }
+  requestAnimationFrame(frame)
+})
+
+/** Waits until the list has stood in one place for thirty frames, and hands back every frame since the click. */
+async function rested(page: Page): Promise<Seen> {
+  await expect.poll(async () => {
+    const { after } = await seenBy(page)
+    return after.length >= 40 && after.slice(-30).every(y => y === after[after.length - 1])
+  }, 'the list comes to rest').toBe(true)
+  return page.evaluate(() => {
+    const { seen } = window as unknown as { seen: Seen }
+    seen.done = true
+    return seen
+  })
+}
+
+/** The frames in which the list was neither where it stood at the click nor where it came to rest. */
+const between = (seen: Seen) => seen.after.filter(y => y !== seen.before && y !== seen.after[seen.after.length - 1])
+
+/** The footer's link, pressed the moment the end of the page comes on screen, as consent-placement.spec.ts does. */
+const cookieSettings = (page: Page) => page.getByRole('button', { name: 'Cookie settings' }).evaluate((link: HTMLElement) => {
+  window.scrollTo(0, document.documentElement.scrollHeight)
+  link.click()
+})
+
+/** A visitor who has answered, with the same search, after a reload: where the list starts for them. */
+async function answeredVisitor(page: Page, typed: string) {
+  await page.reload()
+  await expect(banner(page)).toHaveCount(0)
+  await shows(page, typed)
+  return listTop(page)
+}
+
+for (const [width, height] of WIDE) {
+  test.describe(`a first visit at ${width}x${height}: the question leaves the search form`, () => {
+    test.use({ viewport: { width, height } })
+    test.skip(({ isMobile }) => isMobile, 'a wide window, in the desktop project')
+
+    for (const typed of ['', SIX_CHIPS]) {
+      const search = typed ? 'six chips under the panel' : 'nothing typed'
+
+      for (const answer of ['Accept', 'Decline']) {
+        test(`${answer}, ${search}: the list goes down to its place in one step and is never above where it was`, async ({ page }) => {
+          await firstVisit(page, typed)
+          await watch(page)
+          await banner(page).getByRole('button', { name: answer }).click()
+          await expect(banner(page)).toHaveCount(0)
+          const seen = await rested(page)
+          const rest = seen.after[seen.after.length - 1]
+
+          expect(between(seen), `where the list started on the way from ${seen.before} to ${rest}px`).toEqual([])
+          expect(Math.min(...seen.after), 'the highest the list stood after the answer').toBeGreaterThanOrEqual(seen.before)
+          expect(seen.sliding, 'what slid on the row of chips').toEqual([])
+
+          // At rest it is where the panel's room puts it, as on the site before this row existed, and
+          // where a visitor who has answered finds it.
+          expect(rest, 'the list, under the closed panel and its room').toBe(await underPanel(page) + ROOM)
+          expect(rest, 'lower than with the question, which took less than the room').toBeGreaterThan(seen.before)
+          expect(await answeredVisitor(page, typed), 'the list of a visitor who has answered').toBe(rest)
+        })
+      }
+
+      test(`"Cookie settings" before an answer, ${search}: the same, and the answer then moves nothing`, async ({ page }) => {
+        await firstVisit(page, typed)
+        await watch(page)
+        await cookieSettings(page)
+        await expect(page.locator('app-consent.floating')).toBeVisible()
+        await expect(page.locator('app-search app-consent')).toHaveCount(0)
+        const seen = await rested(page)
+        const rest = seen.after[seen.after.length - 1]
+
+        expect(between(seen), `where the list started on the way from ${seen.before} to ${rest}px`).toEqual([])
+        expect(Math.min(...seen.after), 'the highest the list stood after the link was pressed').toBeGreaterThanOrEqual(seen.before)
+        expect(seen.sliding, 'what slid on the row of chips').toEqual([])
+        expect(rest, 'the list, under the closed panel and its room').toBe(await underPanel(page) + ROOM)
+
+        // The question floats now, and answering it is no business of the form's.
+        await watch(page)
+        await banner(page).getByRole('button', { name: 'Decline' }).click()
+        await expect(banner(page)).toHaveCount(0)
+        const answered = await rested(page)
+        expect(answered.after.filter(y => y !== rest), 'frames in which the list was anywhere else').toEqual([])
+        expect(answered.sliding, 'what slid on the row of chips').toEqual([])
+        expect(await answeredVisitor(page, typed), 'the list of a visitor who has answered').toBe(rest)
+      })
+    }
+  })
+}
+
+test.describe('a first visit on a phone: the question leaves the search form', () => {
+  test.use({ viewport: { width: PHONE[0], height: PHONE[1] } })
+  test.skip(({ isMobile }) => !isMobile, 'a phone')
+
+  // The question stands between the panel and the list there, in the flow, so the list goes up by the
+  // room the question took: in one step, as it always did.
+  test('Decline, nothing typed: the list goes up to the panel in one step', async ({ page }) => {
+    await firstVisit(page, '')
+    const question = await banner(page).boundingBox()
+    await watch(page)
+    await banner(page).getByRole('button', { name: 'Decline' }).click()
+    await expect(banner(page)).toHaveCount(0)
+    const seen = await rested(page)
+    const rest = seen.after[seen.after.length - 1]
+
+    expect(seen.before, 'the list started under the question').toBeGreaterThanOrEqual(question.y + question.height)
+    expect(between(seen), `where the list started on the way from ${seen.before} to ${rest}px`).toEqual([])
+    expect(seen.sliding, 'what slid on the row of chips').toEqual([])
+    expect(rest, 'the list, directly under the panel').toBe(await underPanel(page))
+    expect(await answeredVisitor(page, ''), 'the list of a visitor who has answered').toBe(rest)
+  })
+})

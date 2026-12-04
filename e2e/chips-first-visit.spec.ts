@@ -58,7 +58,7 @@ interface Look {
   tried: number
   /** What the row and the question share, as `width by height`, when they share anything. */
   shared: string
-  /** Chips and notes that reach out of the row, or out of the window sideways. */
+  /** Chips and notes that reach out of the row, or out of the window sideways, and the question if it does. */
   out: string[]
 }
 
@@ -108,6 +108,8 @@ function look(page: Page, scroll: boolean): Promise<Look> {
         out.push(`"${name(el)}" reaches out of the row`)
       if (box.left < 0 || box.right > document.documentElement.clientWidth) out.push(`"${name(el)}" reaches out of the window`)
     }
+    // The question too: its buttons are at its left, and stay in reach when its right half does not.
+    if (b.left < 0 || b.right > document.documentElement.clientWidth) out.push('the question reaches out of the window')
     return { missed, tried, shared: width > 0.5 && height > 0.5 ? `${Math.round(width)} by ${Math.round(height)}px` : 'nothing', out }
   }, scroll)
 }
@@ -125,7 +127,9 @@ for (const [width, height] of SIZES) {
         expect(seen.missed, `clicks that would miss with "${sentence.typed}"`).toEqual([])
         expect(seen.shared, `what the row and the question share with "${sentence.typed}"`).toBe('nothing')
         expect(seen.out, `with "${sentence.typed}"`).toEqual([])
-        // The question is still there to answer, whole, without scrolling.
+        // The question is still there to answer, whole, without scrolling. All of it and not only its
+        // buttons, which are at its left: a row that kept its width would push the rest out of the window.
+        await expect(banner(page), `the question, whole inside the window, with "${sentence.typed}"`).toBeInViewport({ ratio: 1 })
         await expect(banner(page).getByRole('button', { name: 'Accept' })).toBeInViewport({ ratio: 1 })
         await expect(banner(page).getByRole('button', { name: 'Decline' })).toBeInViewport({ ratio: 1 })
       }
