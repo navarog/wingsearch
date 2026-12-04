@@ -10,8 +10,8 @@
 // Two rules, for every text of the sheets the site reads (Birds, Bonuses, Other):
 //   1. a marker, as the pipe reads one, names a picture in src/assets/icons/png;
 //   2. brackets the pipe leaves alone are printed as letters, which is right only where the
-//      English text of the same field prints such brackets too (`[specified food type]` in the
-//      appendix entries of five Asia birds, `[*]`, `[Fan Made]`): a text has no more of them
+//      English text of the same field prints such brackets too (`[specified food type]` in
+//      appendix entries of the Asia birds, `[*]`, `[Fan Made]`): a text has no more of them
 //      than its English text.
 // The English card data is the measure for rule 2, so it is held to rule 1 here as well.
 //
