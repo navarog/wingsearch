@@ -52,6 +52,9 @@ search kept, the scroll position kept and the tile that opened it focused.
 link on the list opens it over the list; a question shows its ruling with the card link and the
 source link exactly as the card's dialog has them; the address reloaded shows the same question and
 results; a question no ruling is close to says so, and one that shares nothing shows nothing; a
+card named in the question brings the rulings of its page under a line of their own, the same
+rulings its dialog lists; typed letter by letter, the rulings change between the letters while
+what the page says about them, and its bar, change only 350 ms or more after a letter; a
 result's card opens, and Back and closing it both return to the question, with the page pinned
 behind whichever dialog is open; a result followed straight after the last letter, before the
 address has caught up, still leaves the whole question behind it (a tap on the phone); the way back
