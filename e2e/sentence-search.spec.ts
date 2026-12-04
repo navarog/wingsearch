@@ -296,10 +296,19 @@ test.describe('a sentence and the address', () => {
       await expect(tiles(page)).toHaveCount(1)
       expect(await shown(page)).toEqual(removed)
 
-      // Its words edited out of the box, the chip is forgotten, in the address as well.
+      // Its words edited out of the box, the chip is forgotten, in the address as well. That is part of the
+      // typing that took them out: one step Back undoes the whole edit, and the chip is removed as before it.
+      await searchBox(page).press('End')
+      await searchBox(page).pressSequentially('xy')
+      await expect.poll(() => address(page)).toBe(`${FIND}xy&plain=wetland`)
       await searchBox(page).fill('cheap forest birds that tuck cards')
       await expect.poll(() => address(page)).toBe('?find=cheap%20forest%20birds%20that%20tuck%20cards')
       await expect(chip(page, 'Forest')).toBeVisible()
+      await page.goBack()
+      await expect.poll(() => address(page)).toBe(`${FIND}&plain=wetland`)
+      await expect(chip(page, 'Wetland')).toHaveCount(0)
+      await expect(tiles(page)).toHaveCount(1)
+      expect(await shown(page)).toEqual(removed)
     })
 
   test('Back and Forward step through a sentence, a filter beside it and a card, and the chips follow', async ({ page }) => {

@@ -219,6 +219,21 @@ describe('the view in the address', () => {
             expect(fromParams('find=cheap%20wetland%20birds', everything()).query.asText).toEqual([])
         })
 
+        // Writing leaves such a phrase out as well, so the address alone does not show whether the reader
+        // dropped it. The view that is read has to be without it: the form is handed that view, and a view
+        // that differs from the one its own address gives is searched again on Back.
+        it('hands on no removed chip that the search text does not hold', () => {
+            const read = (search: string) => fromParams(search, everything()).query.asText
+            expect(read('find=cheap%20wetland%20birds&plain=cheap,forest')).toEqual(['cheap'])
+            expect(read('find=heron&plain=cheap')).toEqual([])
+            expect(read('find=cheap%20wetland%20birds&plain=wet')).toEqual([])
+            expect(read('find=cheap%20wetland%20birds&plain=CHEAP,%20wetland%20,cheap,,')).toEqual(['cheap', 'wetland'])
+            for (const search of ['find=heron&plain=cheap', 'find=cheap%20wetland%20birds&plain=wet,cheap,forest']) {
+                const once = fromParams(search, everything())
+                expect(fromParams(address(once), everything())).toEqual(once)
+            }
+        })
+
         it('writes no removed chip whose words have left the search text', () => {
             expect(address(view(query => { query.main = 'cheap forest birds'; query.asText = ['wetland', 'cheap'] })))
                 .toBe('find=cheap%20forest%20birds&plain=cheap')
