@@ -448,12 +448,11 @@ export class SearchComponent implements OnInit {
   // click the button, so that the keyboard does everything a click does (Analytics is told by a
   // listener for clicks), once for each press: a key held down repeats.
   press(event: Event) {
-    if ((event as KeyboardEvent).repeat) {
-      return
-    }
-    // Space would scroll the page.
+    // Space would scroll the page, and goes on scrolling it while the key is held down.
     event.preventDefault()
-    ;(event.currentTarget as HTMLElement).click()
+    if (!(event as KeyboardEvent).repeat) {
+      (event.currentTarget as HTMLElement).click()
+    }
   }
 
   toggleFanArt() {

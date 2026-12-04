@@ -801,9 +801,13 @@ describe('SearchComponent template', () => {
       expect(pressed(NESTS)).toEqual(['ground nest'])
       expect(space.defaultPrevented).toBe(true)
 
-      // A key that is held down repeats; the button was pressed once.
+      // A key that is held down repeats; the button was pressed once, and a held Space still does
+      // not scroll the page.
       key(button('pink power'), 'Enter')
       key(button('pink power'), 'Enter', { repeat: true })
+      expect(pressed(POWERS)).toEqual(['pink power', 'yellow power'])
+      const held = key(button('pink power'), ' ', { repeat: true })
+      expect(held.defaultPrevented).toBe(true)
       expect(pressed(POWERS)).toEqual(['pink power', 'yellow power'])
 
       key(button('fish'), ' ')
