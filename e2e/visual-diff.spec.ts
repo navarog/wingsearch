@@ -1,6 +1,7 @@
 import { execFile } from 'node:child_process'
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { createServer } from 'node:http'
+import { AddressInfo, createServer as createListener, Server } from 'node:net'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test, expect } from '@playwright/test'
@@ -17,9 +18,32 @@ import { test, expect } from '@playwright/test'
 test.skip(({ isMobile }) => isMobile, 'runs in the desktop project only')
 
 const ROOT = join(__dirname, '..')
-const PORT = Number(process.env.VISUAL_DIFF_PORT || 4180)
-// The script serves the two sites on PORT and PORT + 1.
-const OTHER = `http://127.0.0.1:${PORT + 2}`
+
+/**
+ * A port that is free, with the next one free too: the script serves its two sites on a port and
+ * on the one after it. The machine is asked each time, and no port is written down here, so two
+ * runs of the tests on one machine do not meet on the same ports.
+ */
+async function freePair() {
+  const hold = (port: number) => new Promise<Server | null>(held => {
+    const listener = createListener()
+    listener.once('error', () => held(null))
+    listener.listen(port, '127.0.0.1', () => held(listener))
+  })
+  const release = (listener: Server) => new Promise<void>(released => listener.close(() => released()))
+  for (let attempt = 0; attempt < 50; attempt++) {
+    const first = await hold(0)
+    if (!first) continue
+    const port = (first.address() as AddressInfo).port
+    const second = port < 65535 ? await hold(port + 1) : null
+    await release(first)
+    if (second) {
+      await release(second)
+      return port
+    }
+  }
+  throw new Error('found no two free ports in a row')
+}
 
 /** What the "home-desktop" view waits for, and nothing else of the app. */
 const page = (extra = '') => `<!doctype html>
@@ -30,8 +54,8 @@ const page = (extra = '') => `<!doctype html>
 interface Run { code: number, output: string, summary: string, results: { offSite: { base: string[], head: string[] } }[] }
 
 /** Runs the script on one view of two sites; resolves to its exit code, what it printed and what it wrote. */
-function compare(base: string, head: string, out: string) {
-  const env = { ...process.env, VISUAL_DIFF_PORT: String(PORT), VISUAL_DIFF_VIEWS: 'home-desktop' }
+async function compare(base: string, head: string, out: string) {
+  const env = { ...process.env, VISUAL_DIFF_PORT: String(await freePair()), VISUAL_DIFF_VIEWS: 'home-desktop' }
   return new Promise<Run>(done => {
     execFile(process.execPath, ['e2e/visual-diff.mjs', base, head, out], { cwd: ROOT, env }, (error, stdout, stderr) => {
       const read = (file: string) => {
@@ -57,7 +81,9 @@ test('the visual comparison refuses a request to another host, names it, and end
     response.writeHead(200, { 'Content-Type': 'image/gif' })
     response.end()
   })
-  await new Promise<void>(listening => other.listen(PORT + 2, '127.0.0.1', listening))
+  // On a port the machine picks, for the same reason as above.
+  await new Promise<void>(listening => other.listen(0, '127.0.0.1', listening))
+  const OTHER = `http://127.0.0.1:${(other.address() as AddressInfo).port}`
   try {
     for (const site of ['own', 'asks']) {
       // Hidden, so the two pictures are the same and only the request tells the sites apart.

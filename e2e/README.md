@@ -123,7 +123,8 @@ the report is written: the pictures of that build lack whatever it asked for.
 that: it runs it on two small stand-in sites, one of which asks a second server the test starts
 on the same machine, and requires the error, the address in the report, and that the second
 server heard nothing. `VISUAL_DIFF_VIEWS=home-desktop,filters-phone` shoots only the views named,
-which is how that test keeps to one view.
+which is how that test keeps to one view. The test asks the machine for free ports, for the
+script and for the second server, so two runs of the smoke tests on one machine do not collide.
 
 On a pull request CI builds the base commit and the head, runs this, prints the table in the job
 summary and uploads the report as the `visual-diff` artifact. A changed view never fails the
