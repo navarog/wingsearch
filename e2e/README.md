@@ -171,10 +171,14 @@ and Enter, the focus after the way back), what a screen reader is told (a named 
 button's name, and "pressed" of the buttons that carry the mark and of a food that is excluded, so
 of none in a row that shows everything), and the
 address: what the clicks write, a reload, Back and Forward, and addresses as the site wrote them
-before the click changed, which must open the lists they opened then. The last group is a first
-visit with the cookie banner unanswered: at 1280x800, 1000x800 and 390x844, and then at widths
-from 320px to 1400px, the middle of every button and of every way back must belong to it, and no
-way back may lie over the middle of another control.
+before the click changed, which must open the lists they opened then. It taps twice at the places
+two buttons had when the panel opened (on the phone with a touch) and expects both filters: the
+count chips stand above the rows on a phone, and the rows must not move when the first tap makes
+the list short. At widths from 320px to 599px it holds the chips to one height and every row
+button to its place under the full list, a short one and one without a bird. The last group is a
+first visit with the cookie banner unanswered: at 1280x800, 1000x800 and 390x844, and then at
+widths from 320px to 1400px, the middle of every button and of every way back must belong to it,
+and no way back may lie over the middle of another control.
 
 [keyboard-and-names.spec.ts](keyboard-and-names.spec.ts) uses the keyboard only: it types a card's
 name, presses Tab until that card's tile has the focus and opens it with Enter, then with Space, for a

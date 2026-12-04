@@ -328,11 +328,11 @@ test('the mark of a picked value shows in a forced-colours mode', async ({ page 
   await expect.poll(() => markedOf(page, PACKS)).toEqual(PACKS)
 })
 
-test('nothing in the panel moves when a way back comes or goes', async ({ page }, testInfo) => {
+test('nothing in the panel moves when a way back comes or goes', async ({ page }) => {
   await openPanel(page)
-  // Each control's box, measured from the first button of the first row. On a phone the count chips
-  // stand above the rows and take one line or two with the width of their numbers, so the rows as a
-  // whole stand higher under a short list; what must not happen is a way back pushing its neighbours.
+  // Each control's box, measured from the first button of the first row, and where that button is
+  // on the page. On a phone the count chips stand above the rows, and the list is short after the
+  // first click: the rows must not stand higher for that.
   const places = () => page.locator('mat-expansion-panel').evaluate(panel => {
     const first = panel.querySelector('.filter-row [role="button"]').getBoundingClientRect()
     const boxes = Array.from(panel.querySelectorAll(
@@ -350,15 +350,87 @@ test('nothing in the panel moves when a way back comes or goes', async ({ page }
 
   for (const name of ['yellow power', 'fish', 'platform nest', 'beak pointing left']) await button(page, name).click()
   for (const name of WAYS_BACK) await expect(button(page, name)).toBeVisible()
-  const filtering = await places()
-  expect(filtering.boxes).toEqual(before.boxes)
+  await expect.poll(() => figure(page, 'birds')).toBeLessThan(10)
+  expect(await places()).toEqual(before)
 
   for (const name of WAYS_BACK) await button(page, name).click()
   await expect.poll(() => figure(page, 'birds')).toBe(BIRDS.length)
   expect(await places()).toEqual(before)
+})
 
-  // From 600px up the chips are in the panel's header, and the rows do not move at all.
-  if (testInfo.project.name === 'desktop') expect(filtering.first).toBe(before.first)
+// A player with two buttons in mind taps the second where it was when they looked. On a phone the
+// count chips stand above the rows, and they used to take two lines under the full list and one
+// under a short one: after the first tap every row stood 33px higher, and the second tap, made at
+// the place the button had had, set the eggs slider or a food.
+test('a second tap at the place a button had when the panel opened presses that button', async ({ page }, testInfo) => {
+  const tap = (at: { x: number, y: number }) =>
+    testInfo.project.name === 'phone' ? page.touchscreen.tap(at.x, at.y) : page.mouse.click(at.x, at.y)
+  const middle = async (name: string) => {
+    const box = await button(page, name).boundingBox()
+    return { x: box.x + box.width / 2, y: box.y + box.height / 2 }
+  }
+  const pairs: [string, string, string, number][] = [
+    ['yellow power', 'ground nest', '?power=yellow&nest=ground',
+      BIRDS.filter(bird => colorOf(bird) === 'yellow' && bird['Nest type'] === 'ground').length],
+    ['yellow power', 'pink power', '?power=pink,yellow', BIRDS.filter(bird => ['pink', 'yellow'].includes(colorOf(bird))).length],
+    ['pink power', 'platform nest', '?power=pink&nest=platform',
+      BIRDS.filter(bird => colorOf(bird) === 'pink' && bird['Nest type'] === 'platform').length],
+  ]
+
+  for (const [first, second, expected, birds] of pairs) {
+    await openPanel(page)
+    const [here, there] = [await middle(first), await middle(second)]
+
+    await tap(here)
+    // The list is short now, and the chips are drawn with their new figures.
+    await expect.poll(() => pressed(page, POWER_NAMES)).toEqual([first])
+    await expect.poll(() => figure(page, 'birds')).toBeLessThan(100)
+    await tap(there)
+
+    await expect.poll(() => address(page), `${first}, then where "${second}" was`).toBe(expected)
+    await expect.poll(() => figure(page, 'birds')).toBe(birds)
+  }
+})
+
+// Below 600px the chips are inside the panel, above the rows. Whatever the list holds, they take
+// the same room, so no first click moves the buttons under it. (From 600px up they are in the
+// panel's header, which has one height.)
+test('on a phone of any width the rows stand where they stood, however short the list gets', async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== 'phone', 'the widths below 600px are tried once, in the phone project')
+  test.setTimeout(180_000)
+  const places = () => page.locator('mat-expansion-panel').evaluate(panel =>
+    Array.from(panel.querySelectorAll('.filter-row [role="button"], .packs [role="button"]')).map(el => {
+      const box = el.getBoundingClientRect()
+      return `${el.getAttribute('aria-label')} ${box.left} ${box.top + scrollY}`
+    }))
+  // The chips' block: the same height under every list.
+  const chips = () => page.locator('.stats-container').evaluate(el => el.getBoundingClientRect().height)
+
+  for (const width of [320, 360, 375, 390, 393, 412, 414, 430, 440, 480, 540, 599]) {
+    await page.setViewportSize({ width, height: 844 })
+    await openPanel(page)
+    const [before, height] = [await places(), await chips()]
+    expect(before.length, `${width}px`).toBe(27)
+
+    const firstClicks: [string, string][] = [['yellow power', 'Show all power colors'], ['brown power', 'Show all power colors'],
+      ['no nest', 'Show all nest types'], ['beak pointing left', 'Show all beak directions']]
+    for (const [name, back] of firstClicks) {
+      const full = await figure(page, 'birds')
+      await button(page, name).click()
+      await expect.poll(() => figure(page, 'birds'), `${width}px, ${name}`).toBeLessThan(full)
+      await expect(button(page, back)).toBeVisible()
+      expect(await chips(), `${width}px, the chips after a click on "${name}"`).toBe(height)
+      expect(await places(), `${width}px, the buttons after a click on "${name}"`).toEqual(before)
+      await button(page, back).click()
+      await expect.poll(() => figure(page, 'birds')).toBe(full)
+    }
+    // No bird at all: the shortest figures there are.
+    await button(page, 'yellow power').click()
+    await button(page, 'no nest').click()
+    await expect.poll(() => figure(page, 'birds')).toBe(0)
+    expect(await chips(), `${width}px, the chips over a list without a bird`).toBe(height)
+    expect(await places(), `${width}px, the buttons over a list without a bird`).toEqual(before)
+  }
 })
 
 test('the keyboard reaches every button: Tab moves to it, Space and Enter press it, and the way back leaves the focus in its row', async ({ page }) => {
