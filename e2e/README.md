@@ -160,7 +160,9 @@ rulings its dialog lists; typed letter by letter, the rulings change between the
 what the page says about them, and its bar, change only 350 ms or more after a letter; a
 result's card opens, and Back and closing it both return to the question, with the page pinned
 behind whichever dialog is open; a result followed straight after the last letter, before the
-address has caught up, still leaves the whole question behind it (a tap on the phone); the way back
+address has caught up, still leaves the whole question behind it (a tap on the phone), on a
+question that has rested once before its last word, because the first rest of a question moves
+the results down by the line it brings and a press that causes it can miss the link; the way back
 from a card finds the results as far down as they were, the card lists open and the focus on the
 link that was followed; Tab stays inside the dialog and Escape returns the focus to the link; the
 card search holds its query and results before, during and after; in German the card links take
@@ -306,7 +308,8 @@ In CI they run after the build, and the deploy job cannot start when they fail.
 
 [pages-server.mjs](pages-server.mjs) is the server: files under `/wingsearch/` only, `index.html`
 for directories, for a path without a file the file of that name with `.html` after it and
-status 200 (which is how Pages answers `/card/<id>`, with the card's own page), and `404.html`
+status 200 (which is how Pages answers `/card/<id>`, with the card's own page, and `/rulings`,
+with `rulings.html`), and `404.html`
 with status 404 for any other path without a file. `node e2e/pages-server.mjs dist/wingsearch 4173` serves a build by
 hand.
 
