@@ -31,3 +31,5 @@ The site uses open fonts. [Cardenio Modern](http://nilscordes.com/?page_id=564&l
 ## License
 This project is licensed under the terms of the [GNU GPLv3  license](LICENSE.md).
 
+The bird pictures that players sent, in [src/assets/cards/birds-community](src/assets/cards/birds-community), are not under it. Each stays its artist's, under the licence named for it in [src/assets/data/community-art.json](src/assets/data/community-art.json).
+
