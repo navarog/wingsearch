@@ -24,6 +24,13 @@ const sheet = (page: Page) => page.locator('.card-page .sheet')
 const allCards = (page: Page) => bar(page).getByRole('button', { name: 'All cards', exact: true })
 const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')
 
+// What the Acorn Woodpecker's tiles are drawn with, by the names of their symbols: points, habitat,
+// food cost, nest, egg limit, wingspan, beak direction and the continents on the card's map.
+const WOODPECKER_TILES = [['point'], ['forest'], ['seed', 'seed', 'seed'], ['cavity'], ['smallegg'], ['wingspan'],
+  ['beak_pointing_right'], ['North America', 'Central America']]
+const symbols = (tile: Locator) => tile.evaluateAll(all =>
+  all.map(el => Array.from(el.querySelectorAll('img')).map(img => img.alt).filter(Boolean)))
+
 /** The card's page is open and complete: the card is drawn, the fonts are in, the species links have arrived. */
 async function shown(page: Page, card: { id: number, name: string }) {
   await expectPath(page, `card/${card.id}`)
@@ -123,10 +130,9 @@ for (const [width, height] of [[1280, 800], [1920, 1080]]) {
       const lineHeight = await sheet(page).locator('.note > div').evaluate(el => parseFloat(getComputedStyle(el).lineHeight))
       expect(entry.y + 3 * lineHeight, 'three lines of the appendix entry').toBeLessThanOrEqual(height)
 
-      // The numbers stand open, each with its word.
+      // The numbers stand open, in the card's own symbols.
       await expect(sheet(page).locator('details')).toHaveCount(0)
-      await expect(sheet(page).locator('app-card-tiles dt'))
-        .toHaveText(['Points', 'Habitat', 'Food cost', 'Nest', 'Egg limit', 'Wingspan', 'Beak direction', 'Continents'])
+      expect(await symbols(sheet(page).locator('app-card-tiles .tile'))).toEqual(WOODPECKER_TILES)
       for (const tile of await sheet(page).locator('app-card-tiles .tile').all()) await expect(tile).toBeVisible()
 
       // The text is beside the card, in a column made for reading: wider than the 360px the dialog
@@ -233,10 +239,10 @@ test('on a phone the card\'s numbers are under one line, which opens and closes 
   await line.focus()
   await page.keyboard.press('Enter')
   expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(true)
-  await expect(fold.locator('dt')).toHaveText(['Points', 'Habitat', 'Food cost', 'Nest', 'Egg limit', 'Wingspan', 'Beak direction', 'Continents'])
+  expect(await symbols(fold.locator('.tile'))).toEqual(WOODPECKER_TILES)
   for (const tile of await fold.locator('.tile').all()) await expect(tile).toBeVisible()
-  await expect(fold.locator('.tile').nth(0).locator('dd')).toContainText('5')
-  await expect(fold.locator('.tile').nth(5).locator('dd')).toHaveText('46 cm')
+  await expect(fold.locator('.tile').nth(0)).toHaveText('5')
+  await expect(fold.locator('.tile').nth(5)).toHaveText('46 cm')
 
   await page.keyboard.press('Space')
   expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)

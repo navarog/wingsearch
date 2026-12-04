@@ -47,8 +47,7 @@ const hasPlates = 'plates' in JSON.parse(read('src/assets/data/extra-assets.json
 
 test('the page takes its words from the translation, and the test finds them', () => {
   assert.ok(LANGUAGES.length === 11, `eleven languages beside English, found ${LANGUAGES.length}`);
-  for (const word of ['The card in words', 'All cards', 'Points', 'Habitat', 'Food cost', 'Nest', 'Egg limit', 'Wingspan',
-    'Beak direction', 'Continents', 'WHEN ACTIVATED', 'GAME END'])
+  for (const word of ['The card in words', 'All cards', 'Beak direction', 'Neither', 'Fan Art Pack', 'WHEN ACTIVATED', 'GAME END'])
     assert.ok(WORDS.includes(word), `"${word}" is no longer among the page's words: ${WORDS.join(' | ')}`);
   for (const word of ['Source', 'Also on the plate', 'Public domain: the artist died more than 100 years ago',
     'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago'])
@@ -59,6 +58,19 @@ test('the page takes its words from the translation, and the test finds them', (
   for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {
     assert.doesNotMatch(read(file), /\|\s*translate\b/, `${file}: the pipe is pure and does not run again when the language file arrives; use words()`);
   }
+});
+
+// The tiles are the card's symbols and numbers. The site has no translated word for what they are,
+// so a word under a tile would be English in every language until someone translates it: the two
+// they hand over are rows the sheets had before the page, read out for a beak that faces neither way.
+test('the tiles add no word of their own', () => {
+  const tiles = 'src/app/bird-card/card-tiles/card-tiles.component.html';
+  assert.deepEqual(wordsOf(tiles).sort(), ['Beak direction', 'Neither']);
+  // Nothing written between the tags either: what is left of the template without its tags, its
+  // comments and its `{{ }}` and `@` blocks has no letter in it.
+  const plain = read(tiles).replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, '').replace(/\{\{[\s\S]*?\}\}/g, '')
+    .replace(/@(?:if|else|for)\b[^{]*\{|\}/g, '');
+  assert.doesNotMatch(plain, /\p{L}/u, `a word written into the tiles' template: ${plain.replace(/\s+/g, ' ').trim()}`);
 });
 
 test('every word of the page is a row of the Other sheet in every language', () => {

@@ -14,9 +14,11 @@ $line: #c7c1b3;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 1px;
     margin: 0;
+    padding: 0;
     border: 1px solid $line;
     border-radius: 10px;
     background-color: $line;
+    list-style: none;
     overflow: hidden;
 }
 
@@ -26,39 +28,22 @@ $line: #c7c1b3;
     border-radius: 0 0 9px 9px;
 }
 
-// The word comes first for a screen reader and stands under the value on screen.
+// A tile is the card's own symbols and numbers and no word: the site has no translated word for what
+// they are, and the symbols are the ones the card and the filter panel draw.
 .tile {
-    display: flex;
-    flex-direction: column-reverse;
-    justify-content: flex-end;
-    padding: 12px 6px 9px;
-    background-color: $paper;
-    text-align: center;
-}
-
-dt {
-    margin-top: 4px;
-    font-family: Jost, sans-serif;
-    font-size: 12.5px;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    line-height: 1.3;
-    color: #74685e;
-    overflow-wrap: anywhere;
-}
-
-dd {
     --symbol: min(28px, 6cqw);
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 5px;
     min-height: 34px;
-    margin: 0;
+    padding: 12px 6px;
+    background-color: $paper;
     font-family: CardenioModernBold, AmaticSCBold, sans-serif;
     font-size: min(28px, 7.4cqw);
     line-height: 34px;
     color: #3d362f;
+    text-align: center;
     white-space: nowrap;
 
     // The symbols are drawn at the height of the number beside them.
@@ -84,6 +69,29 @@ dd {
     }
 }
 
+// The wingspan is the number over the card's arrow, which is nearly five times as wide as it is high.
+.wingspan {
+    flex-direction: column;
+    gap: 0;
+    line-height: 24px;
+
+    .arrow {
+        display: block;
+        line-height: 0;
+    }
+
+    ::ng-deep .icon-image {
+        display: block;
+        width: min(46px, 13cqw);
+        height: auto;
+    }
+}
+
+// A beak that faces neither way: both symbols, faint.
+.neither {
+    opacity: 0.25;
+}
+
 // The card's map, at the height of the symbols.
 .map {
     position: relative;
@@ -102,16 +110,8 @@ dd {
 // On a phone a tile has less room round its value, and the value may take more of the tile.
 @media (max-width: 760px) {
     .tile {
-        padding: 9px 2px 7px;
-    }
-
-    dt {
-        font-size: 11px;
-        letter-spacing: 0;
-    }
-
-    dd {
         --symbol: min(22px, 6.5cqw);
+        padding: 8px 2px;
         font-size: min(22px, 6.5cqw);
 
         .food {

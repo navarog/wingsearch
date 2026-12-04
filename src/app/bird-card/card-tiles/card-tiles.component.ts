@@ -5,8 +5,8 @@ import { beakDirectionIcons } from '../../store/fan-art'
 import { TranslatePipe } from '../../translate.pipe'
 
 /**
- * What a bird's card says, a tile each: the card's own symbols and numbers over a word for what they
- * are. On the card's page it stands open beside the card on a wide screen and inside a fold on a phone.
+ * What a bird's card says, a tile each, in the card's own symbols and numbers. On the card's page it
+ * stands open beside the card on a wide screen and inside a fold on a phone.
  */
 @Component({
   standalone: false,
@@ -20,8 +20,9 @@ export class CardTilesComponent {
   @Input()
   card: BirdCard
 
-  // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again
-  // when the language file arrives, and on a card's own address the page is drawn before it has.
+  // For the one thing a screen reader is told in words. Through the pipe's `transform()` and not
+  // `| translate`: the pipe is pure, so it would not run again when the language file arrives, and on a
+  // card's own address the page is drawn before it has.
   words(text: string): string {
     return this.translate.transform(text)
   }

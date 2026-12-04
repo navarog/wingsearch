@@ -104,7 +104,7 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Show less| Collapses that list of cards once it has been expanded |
 | Fan Art Pack| The name of the Wingspan Fan Art Pack, the publisher's pack of 255 alternate-art bird cards. Labels the filter for those birds and the section about a bird's Fan Art card. Use the name the pack is sold under in your language, if it has one |
 | Birds with a Fan Art Pack card| Tooltip of that filter |
-| Beak direction| Introduces the two beak directions below, shown when a bird's Fan Art card faces a different way from its regular card. Also stands under the beak symbol among the tiles on a card's page (see `Points` below) |
+| Beak direction| Introduces the two beak directions below, shown when a bird's Fan Art card faces a different way from its regular card. On a card's page it is also read out to a screen reader, with `Neither`, for a bird whose beak faces neither way |
 | Fan Art card| The bird's card in the Fan Art Pack |
 | Regular card| The bird's card in the base game or the expansion it comes from |
 | Neither| Stands in for the beak icon when a card's beak points neither left nor right |
@@ -116,15 +116,8 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Cookie settings| Link in the page footer that brings the banner back so the choice can be changed |
 | Learn more about this bird| Introduces the links under the card in its detail view, to the bird's pages on eBird, All About Birds and Wikipedia |
 | Wikipedia (English)| Label of the Wikipedia link when there is no article in your language and the link goes to the English one |
-| The card in words| On a phone, the line on a card's page that opens and closes the tiles with what the card says: its points, habitat, food cost, nest, egg limit, wingspan, beak direction and continents |
+| The card in words| On a phone, the line on a card's page that opens and closes the row of tiles with what the card says, in the card's own symbols: its points, habitat, food cost, nest, egg limit, wingspan, beak direction and continents |
 | All cards| Button at the top of a card's page that leads back to the list of cards |
-| Points| Stands under the card's points, in a tile on the card's page |
-| Habitat| Under the card's habitat symbols |
-| Food cost| Under the card's food symbols |
-| Nest| Under the card's nest symbol |
-| Egg limit| Under the number of eggs the card can hold |
-| Wingspan| Under the card's wingspan |
-| Continents| Under the number of continents coloured in on the card's map |
 
 `Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
 
@@ -134,7 +127,7 @@ The five cookie banner rows label the banner a first-time visitor sees and the f
 
 The last two rows are not printed on a card either: they label the links from a bird's detail view to its pages on eBird, All About Birds and Wikipedia. Please translate them like any other label.
 
-The rows from `The card in words` to `Continents` label a card's own page, which opens when a card is chosen from the list. The seven words that stand under a tile (`Points` to `Continents`, and `Beak direction`) have little room: on a phone a tile is about 85 pixels wide, so please prefer a short word.
+`The card in words` and `All cards` label a card's own page, which opens when a card is chosen from the list. The tiles on that page have no words of their own: they are drawn with the card's symbols.
 
 Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken.
 
