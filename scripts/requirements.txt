@@ -24,3 +24,10 @@ boto3>=1.36
 # Skip this group unless you are actually processing card art.
 opencv-python>=4.10
 numpy>=1.26
+
+# --- fonts/ : the icon font -----------------------------------------------------------
+# Pinned because subset-material-icons.py must make src/assets/fonts/material-icons.woff2
+# byte for byte again, and another fontTools or brotli may write other bytes for the same
+# font. These are the versions the Open Sans files in that folder were made with.
+fonttools==4.69.1
+brotli==1.2.1

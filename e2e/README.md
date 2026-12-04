@@ -30,6 +30,13 @@ what the browser actually painted the text with (its own account of the fonts it
 DevTools shows as "Rendered Fonts"). In Polish and in Ukrainian the subset files for those
 letters must come from the site too, with no Open Sans or Pangolin text left to a system font.
 
+[icons.spec.ts](icons.spec.ts) is about the icon font, which holds only the icons the site uses
+(`src/assets/fonts/material-icons.list`). A name the font does not have is drawn as its letters,
+so for every name in that list the browser must report one glyph, drawn from the site's Material
+Icons file, 24px wide; the letters of a listed name written backwards, as a control, must not
+come out as one glyph. A second test looks at the icons where they are: the open filter panel
+with a search typed and a bonus card chosen, and a card's dialog.
+
 [offline-fonts.spec.ts](offline-fonts.spec.ts) is the one spec that lets the service worker
 register, and it is about a visitor who comes back without a connection. First, the worker must
 fetch the fonts of the first screen by itself (the `first-screen-fonts` group of
@@ -107,5 +114,18 @@ agree. A view that still differs is shot again, up to three times, and the close
 because the fitted text in a card occasionally settles one size smaller. Comparing a build with
 itself reports 0 of 12 views changed.
 
+Like the smoke tests, it refuses every request that leaves the site, so it reaches no other
+server. None of the twelve views accepts cookies, so a page has no reason to ask another host
+for anything, the analytics hosts included. When a page of either build does, the request is
+named under its view in the report and in `summary.md`, and the script ends with an error once
+the report is written: the pictures of that build lack whatever it asked for.
+[visual-diff.spec.ts](visual-diff.spec.ts) runs with the smoke tests and holds the script to
+that: it runs it on two small stand-in sites, one of which asks a second server the test starts
+on the same machine, and requires the error, the address in the report, and that the second
+server heard nothing. `VISUAL_DIFF_VIEWS=home-desktop,filters-phone` shoots only the views named,
+which is how that test keeps to one view. The test asks the machine for free ports, for the
+script and for the second server, so two runs of the smoke tests on one machine do not collide.
+
 On a pull request CI builds the base commit and the head, runs this, prints the table in the job
-summary and uploads the report as the `visual-diff` artifact. It never fails the build.
+summary and uploads the report as the `visual-diff` artifact. A changed view never fails the
+build, and neither does the error above: the job is `continue-on-error`.
