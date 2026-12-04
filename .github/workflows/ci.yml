@@ -66,8 +66,10 @@ jobs:
       - name: Test
         run: npm run test:ci
 
-      # Chromium is needed from the build on: besides the smoke tests below, the build itself
-      # uses it to draw each card page's link-preview picture (tools/card-pages/card-previews.mjs).
+      # Chromium is needed from the build on: the build draws each card page's link-preview
+      # picture with it (tools/card-pages/card-previews.mjs), and the card-page tests after it
+      # draw some of them again. The browser tests are a job of their own, below, which sets
+      # Chromium up the same way.
       - name: Read the Playwright version
         id: playwright
         run: echo "version=$(node -p "require('@playwright/test/package.json').version")" >> "$GITHUB_OUTPUT"
@@ -89,7 +91,7 @@ jobs:
         run: npx playwright install --only-shell chromium
 
       # Fails in seconds, with the fix in the message, if the runner image ever stops shipping a
-      # library the browser needs, instead of leaving the build and the smoke tests to fail on it.
+      # library the browser needs, instead of leaving the build to fail on it.
       - name: Check that Chromium starts
         timeout-minutes: 2
         run: |
@@ -189,7 +191,7 @@ jobs:
         timeout-minutes: 5
         run: npx playwright install --only-shell chromium
 
-      # The same check as in the build job.
+      # The same check as in the build job, here before the browser tests.
       - name: Check that Chromium starts
         timeout-minutes: 2
         run: |
