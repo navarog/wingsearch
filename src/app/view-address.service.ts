@@ -5,6 +5,7 @@ import { filter } from 'rxjs/operators'
 import { AnalyticsService } from './analytics.service'
 import { onBackOrForward, onShownAgain, ownHistory } from './browser-history'
 import { CookiesService } from './cookies.service'
+import { isDailyUrl } from './daily/daily-route'
 import { AddressView, Home, changedFields, fromParams, searchWithView, searchWithoutView, toParams } from './store/view-address'
 
 /** The address bar, as far as the view needs it. A token so that specs can put a fake in its place. */
@@ -120,6 +121,11 @@ export class ViewAddressService {
           if (this.routerUrl !== null && event.urlAfterRedirects !== this.routerUrl)
             this.lastControl = null
           this.routerUrl = event.urlAfterRedirects
+          // The daily puzzle is not a view of the list, and its address is the one people share:
+          // it carries nothing of the list's search or filters. The list's own entry in the
+          // history keeps them, so Back shows the list as it was left.
+          if (isDailyUrl(this.routerUrl))
+            this.view = fromParams('', this.home)
         }
         this.write('replace')
         this.analytics.pageAddress()

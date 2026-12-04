@@ -53,6 +53,7 @@ import { RulingSourcePipe } from './ruling-source.pipe'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
+import { DailyLinkComponent } from './daily/daily-link.component'
 import { LenientUrlSerializer, ViewUrlStrategy } from './view-url-strategy'
 import { SitePlatformLocation } from './browser-history'
 
@@ -82,6 +83,7 @@ import { SitePlatformLocation } from './browser-history'
     FitTextDirective,
     SafePipe,
     SpeciesLinksComponent,
+    DailyLinkComponent,
   ],
   imports: [
     BrowserModule,

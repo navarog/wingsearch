@@ -1,0 +1,114 @@
+@use 'daily';
+
+dialog {
+    @include daily.sheet;
+    padding: 0;
+}
+
+.inside {
+    padding: 20px;
+}
+
+.figures {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin: 0 0 16px;
+    text-align: center;
+
+    dd {
+        margin: 0;
+        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-size: 40px;
+        line-height: 40px;
+    }
+
+    dt {
+        font-size: 13px;
+        line-height: 16px;
+        color: daily.$quiet;
+    }
+}
+
+h3 {
+    margin: 0 0 6px;
+    font: 500 15px/20px Jost, sans-serif;
+    letter-spacing: 0;
+}
+
+.spread {
+    display: grid;
+    gap: 3px;
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+
+    li {
+        display: grid;
+        grid-template-columns: 16px minmax(0, 1fr);
+        gap: 6px;
+        align-items: center;
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .guesses {
+        text-align: right;
+    }
+
+    .bar {
+        box-sizing: border-box;
+        min-width: 24px;
+        padding: 0 6px;
+        border-radius: 3px;
+        background-color: daily.$hit;
+        color: #ffffff;
+        font-weight: 500;
+        text-align: right;
+
+        &.none {
+            background-color: daily.$miss;
+        }
+    }
+}
+
+p {
+    margin: 0;
+}
+
+.kept {
+    font-size: 14px;
+    line-height: 20px;
+    color: daily.$quiet;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.sure {
+    flex-basis: 100%;
+    font-weight: 500;
+}
+
+.clear, .clear-no, .clear-yes {
+    @include daily.button;
+}
+
+.done {
+    @include daily.button-main;
+    min-width: 100px;
+}
+
+.note {
+    min-height: 22px;
+    margin-top: 6px;
+    font-size: 15px;
+    line-height: 22px;
+    color: daily.$link;
+}

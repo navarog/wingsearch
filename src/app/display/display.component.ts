@@ -1,4 +1,5 @@
-import { Component, OnInit, inject } from '@angular/core'
+import { Component, DestroyRef, OnInit, inject } from '@angular/core'
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import {
   BirdCard, BonusCard, RulingCard, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
@@ -32,6 +33,7 @@ export class DisplayComponent implements OnInit {
   private router = inject(Router)
   private route = inject(ActivatedRoute)
   private title = inject(Title)
+  private destroyRef = inject(DestroyRef)
 
   cards$: Observable<(BirdCard | BonusCard | RulingCard)[]>
   selectedCard$: Observable<BirdCard | BonusCard>
@@ -59,14 +61,17 @@ export class DisplayComponent implements OnInit {
     // mode is stored per history entry, so card entries are made 'manual' (the dialog keeps the
     // list's position) and the list's own entry stays 'auto', which is what keeps the position
     // through a reload or a Back from another site. Set on NavigationEnd, once the entry is current.
-    this.router.events.pipe(filter(event => event instanceof NavigationEnd)).subscribe((event: NavigationEnd) => {
+    // Both subscriptions end with the component: the list is taken off the page while the daily
+    // puzzle is shown (AppComponent) and drawn anew afterwards, and a list that is gone must not go
+    // on opening dialogs.
+    this.router.events.pipe(filter(event => event instanceof NavigationEnd), takeUntilDestroyed()).subscribe((event: NavigationEnd) => {
       if ('scrollRestoration' in history)
         history.scrollRestoration = event.urlAfterRedirects.startsWith('/card/') ? 'manual' : 'auto'
     })
   }
 
   ngOnInit(): void {
-    this.selectedCard$.subscribe(card => {
+    this.selectedCard$.pipe(takeUntilDestroyed(this.destroyRef)).subscribe(card => {
       this.restoreHomeTitle(card)
       if (!card) {
         this.dialog.closeAll()
@@ -110,6 +115,14 @@ export class DisplayComponent implements OnInit {
     if (leftLandingCard && this.title.getTitle() !== HOME_TITLE) this.title.setTitle(HOME_TITLE)
   }
 
+  // A card's dialog was closed. By the person, the address still names the card, and closing is
+  // leaving it for the list. By the address moving off the card (Back to the daily puzzle that
+  // linked to it), the visitor is already where they meant to go, and going to the list from
+  // here would take them away from it again.
+  private leaveCard() {
+    if (this.router.url.startsWith('/card/')) this.router.navigate(['/'])
+  }
+
   isBirdCard(card: BirdCard | BonusCard | RulingCard): card is BirdCard {
     return isBirdCard(card)
   }
@@ -146,7 +159,7 @@ export class DisplayComponent implements OnInit {
     }).afterClosed().subscribe(() => {
       if (!this.dialog.getDialogById(this.HUMMINGBIRD_DIALOG_ID)
           && !this.dialog.getDialogById(this.BONUS_DIALOG_ID))
-        this.router.navigate(['/'])
+        this.leaveCard()
     })
   }
 
@@ -164,7 +177,7 @@ export class DisplayComponent implements OnInit {
     }).afterClosed().subscribe(() => {
       if (!this.dialog.getDialogById(this.BIRD_DIALOG_ID)
           && !this.dialog.getDialogById(this.HUMMINGBIRD_DIALOG_ID))
-        this.router.navigate(['/'])
+        this.leaveCard()
     })
   }
 
@@ -182,7 +195,7 @@ export class DisplayComponent implements OnInit {
     }).afterClosed().subscribe(() => {
       if (!this.dialog.getDialogById(this.BIRD_DIALOG_ID)
           && !this.dialog.getDialogById(this.BONUS_DIALOG_ID))
-        this.router.navigate(['/'])
+        this.leaveCard()
     })
   }
 

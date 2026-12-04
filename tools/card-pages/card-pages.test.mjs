@@ -10,7 +10,7 @@ import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import {
   SITE, loadCards, describeCard, renderPage, renderSitemap, renderRobots, escapeHtml, markersToWords, cardUrl,
-  PREVIEW, previewFile, previewUrl,
+  PREVIEW, previewFile, previewUrl, renderDailyPage, DAILY_URL, DAILY_TITLE, DAILY_DESCRIPTION,
 } from './card-pages.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
@@ -141,6 +141,38 @@ test('a shell the generator does not recognise is an error, not a silent copy', 
   assert.throws(() => renderPage(SHELL.replace('<app-root></app-root>', '<app-root>x</app-root>'), info), /app-root/)
   assert.throws(() => renderPage(SHELL.replace(/<title>.*<\/title>/, ''), info), /title/)
   assert.throws(() => renderPage(SHELL.replace(/<meta property="og:image" [^>]*>/, ''), info), /og:image/)
+})
+
+// /daily is a route of the app; without a file of its own Pages would answer it with status 404.
+test('the daily puzzle has a page with its own head tags, and it names no bird', () => {
+  const html = renderDailyPage(SHELL)
+  assert.equal(DAILY_URL, 'https://navarog.github.io/wingsearch/daily')
+  assert.ok(html.includes(`<title>${escapeHtml(DAILY_TITLE)}</title>`), 'title')
+  assert.match(html, /<link rel="canonical" href="https:\/\/navarog\.github\.io\/wingsearch\/daily">/)
+  assert.match(html, /<meta property="og:url" content="https:\/\/navarog\.github\.io\/wingsearch\/daily">/)
+  assert.ok(html.includes(`<meta name="description" content="${escapeHtml(DAILY_DESCRIPTION)}">`), 'description')
+  assert.ok(html.includes(`<meta property="og:description" content="${escapeHtml(DAILY_DESCRIPTION)}">`), 'og:description')
+  assert.match(html, /<app-root>\s*<article class="card-summary" lang="en">\s*<h1>Guess today&#39;s bird<\/h1>/)
+  // The link preview keeps the site's picture: a picture of the day's bird would give it away.
+  assert.match(html, /<meta property="og:image" content="https:\/\/navarog\.github\.io\/wingsearch\/assets\/ogimage\.jpg">/)
+  assert.doesNotMatch(html, /\/preview\//)
+  // What the generator adds to the shell holds no bird's name, in either spelling the data has.
+  const added = html.split('\n').filter(line => !SHELL.includes(line)).join('\n').toLowerCase()
+  for (const card of cards.filter(c => c['Common name'])) {
+    assert.ok(!added.includes(card['Common name'].toLowerCase()), `the page names ${card['Common name']}`)
+    assert.ok(!added.includes(card['Scientific name'].toLowerCase()), `the page names ${card['Scientific name']}`)
+  }
+  assert.throws(() => renderDailyPage(SHELL.replace('<app-root></app-root>', '<app-root>x</app-root>')), /app-root/)
+  assert.throws(() => renderDailyPage(SHELL.replace(/<title>.*<\/title>/, '')), /title/)
+})
+
+// The app sets this title when the puzzle is opened from the list, and the built page is served with it.
+test('the puzzle\'s title and address in the app are those of its built page', () => {
+  const route = readFileSync(join(root, 'src', 'app', 'daily', 'daily-route.ts'), 'utf8')
+  assert.equal(route.match(/export const DAILY_TITLE = '((?:[^'\\]|\\.)*)'/)[1].replace(/\\'/g, "'"), DAILY_TITLE)
+  assert.equal(SITE + route.match(/export const DAILY_PATH = '([^']*)'/)[1], DAILY_URL)
+  const share = readFileSync(join(root, 'src', 'app', 'daily', 'daily-share.ts'), 'utf8')
+  assert.equal(share.match(/export const DAILY_URL = '([^']*)'/)[1], DAILY_URL)
 })
 
 test('the sitemap and robots.txt use absolute URLs on the live site', () => {

@@ -1,0 +1,127 @@
+@use 'daily';
+
+// A tile is a face with the guessed bird's value and, under it, a band with the mark of the
+// comparison. The state is told three ways, so never by colour alone: the mark, the colour, and
+// the border (solid and heavy for a match, dashed for partly or close, thin for no match).
+:host {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    min-width: 0;
+    min-height: var(--tile-height, 58px);
+    border: 1px solid daily.$miss;
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: daily.$miss-face;
+    color: daily.$ink;
+}
+
+.face {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 3px 2px;
+    min-height: 0;
+}
+
+.icons {
+    display: flex;
+    align-self: stretch;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+
+    // Two side by side at the most, so three habitats or foods are two lines in every tile.
+    img {
+        display: block;
+        height: var(--tile-icon, 15px);
+        width: auto;
+        max-width: calc(50% - 1px);
+        object-fit: contain;
+    }
+}
+
+// The wings are five times as wide as they are high, the feather twice as high as it is wide.
+.wingspan .icons img {
+    width: 70%;
+    max-width: 44px;
+    height: auto;
+}
+
+.points .icons img, .eggs .icons img, .nest .icons img {
+    max-width: none;
+}
+
+.text {
+    font-family: Jost, sans-serif;
+    font-size: var(--tile-text, 15px);
+    line-height: 1.1;
+    font-weight: 500;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.power .text {
+    font-size: var(--tile-word, 10px);
+    font-weight: 400;
+}
+
+// The colour of the power's row, from the picture the cards draw that row with.
+.swatch {
+    display: block;
+    width: 70%;
+    max-width: 44px;
+    height: var(--tile-icon, 15px);
+    border-radius: 3px;
+    border: 1px solid rgba(0, 0, 0, 0.35);
+    box-sizing: border-box;
+    background-size: cover;
+    background-position: center;
+
+    &.brown { background-image: url('../../assets/powers/brown.webp'); }
+    &.pink { background-image: url('../../assets/powers/pink.webp'); }
+    &.teal { background-image: url('../../assets/powers/teal.webp'); }
+    &.yellow { background-image: url('../../assets/powers/yellow.webp'); }
+    &.white { background-color: #ffffff; }
+}
+
+.mark {
+    display: block;
+    height: var(--tile-mark, 18px);
+    line-height: var(--tile-mark, 18px);
+    background-color: daily.$miss;
+    color: #ffffff;
+    font-family: CardenioModernBold, 'DejaVu Sans', 'Segoe UI Symbol', 'Apple Symbols', 'Noto Sans Symbols 2', sans-serif;
+    font-size: calc(var(--tile-mark, 18px) * 0.9);
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+// A value by itself, with nothing to compare it with: the day's bird's own, in the reveal.
+:host(.own) {
+    border-color: daily.$line;
+    background-color: #ffffff;
+}
+
+:host(.hit) {
+    border: 2px solid daily.$hit;
+    background-color: daily.$hit-face;
+
+    .mark { background-color: daily.$hit; }
+}
+
+:host(.part), :host(.close) {
+    border: 2px dashed #8a6100;
+    background-color: daily.$near-face;
+
+    .mark {
+        background-color: daily.$near;
+        background-image: repeating-linear-gradient(135deg, rgba(0, 0, 0, 0.1) 0 3px, transparent 3px 7px);
+        color: daily.$ink;
+    }
+}

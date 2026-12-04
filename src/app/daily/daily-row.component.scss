@@ -1,0 +1,117 @@
+@use 'daily';
+
+:host {
+    display: block;
+}
+
+// On a phone: the picture at the left, the name over the seven tiles. From 900px the row is one
+// line, and the tiles of every row stand in the same columns under the labels of the board.
+.row {
+    @include daily.panel;
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    grid-template-areas: 'thumb who' 'thumb tiles';
+    gap: 4px 8px;
+    padding: 8px;
+
+    &:focus-visible {
+        outline: 3px solid #0b57d0;
+        outline-offset: 2px;
+    }
+}
+
+.thumb {
+    grid-area: thumb;
+    align-self: center;
+    width: 40px;
+    height: auto;
+    border-radius: 3px;
+}
+
+.who {
+    grid-area: who;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 8px;
+    min-width: 0;
+}
+
+.label {
+    font-family: Jost, sans-serif;
+    font-size: 12px;
+    line-height: 16px;
+    color: daily.$quiet;
+}
+
+.name {
+    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-size: 22px;
+    line-height: 22px;
+    color: daily.$ink;
+    overflow-wrap: anywhere;
+}
+
+.note {
+    flex-basis: 100%;
+    font-family: Jost, sans-serif;
+    font-size: 13px;
+    line-height: 18px;
+    font-weight: 500;
+    color: #8a3b00;
+}
+
+.tiles {
+    grid-area: tiles;
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 4px;
+}
+
+@media (min-width: 900px) {
+    .row {
+        grid-template-columns: 52px minmax(0, 1fr) var(--tiles-width);
+        grid-template-areas: 'thumb who tiles';
+        align-items: center;
+        gap: 12px;
+        padding: 8px 12px;
+        --tile-height: 72px;
+        --tile-icon: 22px;
+        --tile-text: 19px;
+        --tile-word: 13px;
+        --tile-mark: 22px;
+    }
+
+    .thumb {
+        width: 52px;
+    }
+
+    .who {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .name {
+        font-size: 26px;
+        line-height: 26px;
+    }
+
+    .tiles {
+        gap: 6px;
+    }
+}
+
+// A new row's tiles turn over one after another. Nothing moves for a visitor who asked for that.
+@media (prefers-reduced-motion: no-preference) {
+    .fresh app-daily-tile {
+        animation: turn 0.4s ease-out backwards;
+        animation-delay: calc(var(--i) * 80ms);
+    }
+
+    @keyframes turn {
+        from {
+            transform: rotateX(90deg);
+            opacity: 0;
+        }
+    }
+}

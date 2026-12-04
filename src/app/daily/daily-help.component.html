@@ -1,0 +1,15 @@
+<dialog #sheet aria-labelledby="daily-help-title" (click)="onClick($event)" (close)="closed.emit()">
+  <div class="inside">
+    <h2 id="daily-help-title">{{ w(words.howToPlay) }}</h2>
+    <p>{{ w(words.helpGoal, { limit }) }}</p>
+    <p>{{ w(words.helpTiles) }}</p>
+    <app-daily-legend />
+    <p class="more">{{ w(words.helpClose, { a: hintAfter[0], b: hintAfter[1] }) }}</p>
+    <p class="more">{{ w(words.helpDay) }}</p>
+    <p class="more">{{ w(words.helpTwins) }}</p>
+    <p class="more kept">{{ w(kept() ? words.keptHere : words.notKept) }}</p>
+  </div>
+  <div class="actions">
+    <button type="button" class="done" autofocus (click)="close()">{{ w(welcome() ? words.helpStart : words.close) }}</button>
+  </div>
+</dialog>

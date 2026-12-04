@@ -89,3 +89,29 @@ app-consent.floating {
     margin: 0;
     z-index: 100;
 }
+
+// The link to the daily puzzle goes into the foot of that same room, but only when it follows the
+// panel directly. On a first visit the question is in the room, and a link pulled up behind it
+// would lie over the question's buttons on a screen 850 to about 1000px wide. There it follows
+// the question in the flow.
+@media screen and (min-width: 850px) {
+    app-search + app-daily-link {
+        margin-top: -52px;
+    }
+}
+
+// The room the daily puzzle's page takes while its code is on the way, so the footer does not
+// jump up and down again. With the code in the browser's cache that is a moment.
+.daily-wait {
+    min-height: 60vh;
+    padding: 24px 16px;
+    text-align: center;
+    font-family: Jost, sans-serif;
+    font-size: 16px;
+    color: #333;
+
+    button {
+        margin-left: 8px;
+        font: inherit;
+    }
+}

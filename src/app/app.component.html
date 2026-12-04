@@ -1,12 +1,34 @@
-<app-search></app-search>
+@if (onDaily()) {
+  <!-- "Guess today's bird" (src/app/daily). Its code is fetched when the page is opened, so until it
+  arrives there is nothing to draw but the room for it. The cookie question is handed to the page,
+  which puts it beside the board: a visitor who opens the puzzle from a shared link never sees the list. -->
+  @if (dailyPage(); as page) {
+    <ng-container *ngComponentOutlet="page; inputs: { question: displayConsent && !consentFloating ? question : null }" />
+  } @else {
+    <div class="daily-wait" role="status">
+      @if (dailyFailed()) {
+        {{ t(dailyWords.failed) }}
+        <button type="button" (click)="loadDaily()">{{ t(dailyWords.retry) }}</button>
+      }
+    </div>
+  }
+} @else {
+  <app-search></app-search>
 
-<!-- In the page, not floating over it: a fixed bar lay over the bottom of the open filter panel,
-and on a phone over most of its lower half, so taps meant for the controls there landed on it. -->
-@if (displayConsent && !consentFloating) {
-  <app-consent (consentChange)="onConsentChange()"></app-consent>
+  <!-- In the page, not floating over it: a fixed bar lay over the bottom of the open filter panel,
+  and on a phone over most of its lower half, so taps meant for the controls there landed on it. -->
+  @if (displayConsent && !consentFloating) {
+    <app-consent (consentChange)="onConsentChange()"></app-consent>
+  }
+
+  <app-daily-link></app-daily-link>
+
+  <app-display></app-display>
 }
 
-<app-display></app-display>
+<ng-template #question>
+  <app-consent (consentChange)="onConsentChange()"></app-consent>
+</ng-template>
 
 <footer>
   <div class="text-wrapper">

@@ -1,0 +1,119 @@
+<main class="daily">
+  <header class="head">
+    <a class="back" routerLink="/">← {{ w(words.allCards) }}</a>
+    <div class="title">
+      <h1>{{ w(words.heading) }}</h1>
+      <p class="number">{{ w(words.number, { n: number() }) }}</p>
+    </div>
+    <div class="tools">
+      <button type="button" class="open-help" (click)="openHelp()">{{ w(words.howToPlay) }}</button>
+      <button type="button" class="open-stats" (click)="openStats()">{{ w(words.resultsShort) }}</button>
+    </div>
+  </header>
+
+  <div class="columns">
+    <section class="board" [attr.aria-label]="w(words.heading)">
+      @if (!kept()) {
+        <p class="notice not-kept">{{ w(words.notKept) }}</p>
+      }
+      @if (newDay()) {
+        <p class="notice new-day">{{ w(words.newDay) }}</p>
+      }
+
+      @if (game().result; as result) {
+        <app-daily-reveal [answer]="game().answer" [picture]="answerPicture()" [result]="result" [rows]="game().rows"
+          [tiles]="answerTiles()" [hints]="game().hints" [minutesLeft]="minutesLeft()" [arriving]="arriving()"
+          [shareNote]="shareNote()" [shareFallback]="shareFallback()" (share)="share()" (results)="openStats()" />
+      } @else {
+        <div class="guess" #guessBox>
+          <label for="daily-guess">{{ w(words.guessLabel) }}</label>
+          <div class="field">
+            <input id="daily-guess" #guessInput type="text" role="combobox" aria-autocomplete="list" aria-controls="daily-options"
+              [attr.aria-expanded]="listOpen()"
+              [attr.aria-activedescendant]="listOpen() && options().length ? 'daily-option-' + active() : null"
+              autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go"
+              [placeholder]="w(words.guessPlaceholder)" [value]="typed()"
+              (input)="onType(guessInput.value)" (keydown)="onKey($event)" (focus)="onFocus()" (blur)="onBlur()">
+            <button type="button" class="go" [disabled]="!options().length" (click)="choose()">{{ w(words.guessButton) }}</button>
+            <ul id="daily-options" class="options" role="listbox" [attr.aria-label]="w(words.guessLabel)" [hidden]="!listOpen()">
+              @for (option of options(); track option.bird.id; let i = $index) {
+                <li role="option" id="daily-option-{{ i }}" [class.active]="i === active()" [attr.aria-selected]="i === active()"
+                  (mousedown)="$event.preventDefault()" (click)="guess(option.bird)">
+                  <span class="option-name">{{ option.name }}</span>
+                  @if (option.also) {
+                    <span class="option-also">{{ option.also }}</span>
+                  }
+                </li>
+              } @empty {
+                <li class="none" role="option" aria-disabled="true" aria-selected="false">{{ w(words.noSuchBird) }}</li>
+              }
+            </ul>
+          </div>
+
+          <div class="moves">
+            <span class="count">{{ w(words.guessOf, { n: game().guesses.length + 1, limit }) }}</span>
+            @if (game().hintsOffered > game().hints) {
+              <button type="button" class="hint" (click)="showHint()">{{ w(words.hintShow) }}</button>
+            } @else if (hintAfter()) {
+              <span class="hint-later">{{ w(words.hintLater, { n: hintAfter() }) }}</span>
+            }
+            @if (game().guesses.length && !givingUp()) {
+              <button type="button" class="give-up" (click)="askGiveUp()">{{ w(words.giveUp) }}</button>
+            }
+          </div>
+          @if (givingUp()) {
+            <div class="sure" role="group" [attr.aria-label]="w(words.giveUpSure)">
+              <span>{{ w(words.giveUpSure) }}</span>
+              <button type="button" class="give-no" #keepGuessing (click)="keepOn()">{{ w(words.giveUpNo) }}</button>
+              <button type="button" class="give-yes" (click)="giveUp()">{{ w(words.giveUpYes) }}</button>
+            </div>
+          }
+          @if (hints().length) {
+            <ul class="hints" [attr.aria-label]="w(words.hints)">
+              @for (hint of hints(); track $index) {
+                <li>{{ hint }}</li>
+              }
+            </ul>
+          }
+        </div>
+      }
+
+      @if (rows().length) {
+        <h2 class="visually-hidden">{{ w(words.yourGuesses) }}</h2>
+        <div class="labels" aria-hidden="true">
+          <span class="labels-tiles">
+            @for (clue of clues; track clue) {
+              <span>{{ w(words.clue[clue]) }}</span>
+            }
+          </span>
+        </div>
+        <ol class="rows" reversed>
+          @for (row of rows(); track row.id) {
+            <li>
+              <app-daily-row [label]="row.label" [name]="row.name" [picture]="row.picture" [tiles]="row.tiles"
+                [spoken]="row.spoken" [note]="row.note" [fresh]="row.id === freshRow()" />
+            </li>
+          }
+        </ol>
+      } @else if (!game().result) {
+        <p class="start">{{ w(words.start) }}</p>
+      }
+    </section>
+
+    <aside class="side">
+      <section class="legend" aria-labelledby="daily-legend-title">
+        <h2 id="daily-legend-title">{{ w(words.legend) }}</h2>
+        <app-daily-legend />
+      </section>
+      @if (question(); as template) {
+        <div class="question">
+          <ng-container *ngTemplateOutlet="template" />
+        </div>
+      }
+    </aside>
+  </div>
+
+  <p class="visually-hidden said" role="status" aria-live="polite">{{ said() }}</p>
+  <app-daily-help [kept]="kept()" (closed)="onHelpClosed()" />
+  <app-daily-stats [stats]="stats()" [kept]="kept()" (cleared)="clearStats()" />
+</main>
