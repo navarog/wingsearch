@@ -194,12 +194,6 @@ test.describe('every card\'s page, in English', () => {
 // translated power, and the one with the longest translated appendix entry where the language
 // has any. The hummingbird cards are not translated in any language, so English covers them.
 test.describe('the cards with the longest strings, in each other language', () => {
-  // Known, and pinned here rather than hidden. The Japanese file writes the power of the Sri Lanka
-  // Frogmouth (435), which is its longest name and its longest power, with `[invertabrate]`, a
-  // symbol the site has no picture of (it is `[invertebrate]`). The card in the list draws the same
-  // broken picture, and so did the dialog. When the workbook is corrected this entry goes.
-  const NO_PICTURE: Record<string, RegExp> = { jp: /\/icons\/png\/invertabrate\.webp$/ }
-
   const longest = (rows: [string, Record<string, string>][], measure: (row: Record<string, string>) => number) =>
     rows.reduce((best, row) => measure(row[1]) > measure(best[1]) ? row : best)
 
@@ -222,22 +216,17 @@ test.describe('the cards with the longest strings, in each other language', () =
     }))
     const line = file.other['The card in words'].Translated
 
-    test(`${language}: ${cards.map(card => `${card.name} (${picks.get(String(card.id))})`).join('; ')}`, async ({ page, context, baseURL, isMobile, guard }) => {
+    test(`${language}: ${cards.map(card => `${card.name} (${picks.get(String(card.id))})`).join('; ')}`, async ({ page, context, baseURL, isMobile }) => {
       await context.addCookies([
         { name: 'consent', value: 'denied', url: baseURL },
         { name: 'language', value: language, url: baseURL },
       ])
-      const known = NO_PICTURE[language]
-      if (known) guard.mayFail.push(known)
       await start(page, cards[0])
       // The language file has arrived once the card carries its translated name.
       await expect(page.locator('.card-page .sheet .card-content .title')).toHaveText(cards[0].name)
       const problems: string[] = []
       for (const card of cards) problems.push(...await visit(page, card, isMobile))
-      expect(problems.filter(problem => !known?.test(problem))).toEqual([])
-      if (known)
-        expect(problems.filter(problem => known.test(problem)).length,
-          `the ${language} file no longer names that symbol: take it out of NO_PICTURE`).toBeGreaterThan(0)
+      expect(problems).toEqual([])
       // The fold's line is in the reader's language.
       expect(line, `the ${language} file translates the fold's line`).toBeTruthy()
       if (isMobile) await expect(page.locator('.card-page details.fold summary')).toHaveText(line)

@@ -146,9 +146,8 @@ translated name, the longest single word in a name, the longest power and the lo
 entry; the hummingbird cards are translated in no language. And at 320, 360, 761, 900, 1024,
 1199, 1200 and 1920px wide, the cards with the widest food cost, three habitats, the longest
 wingspan, the most continents, the longest name, the longest word, the most rulings, the
-longest power and the longest appendix entry. One known fault is pinned there and not hidden:
-the Japanese file names a symbol the site has no picture of (`NO_PICTURE`). Last, the same walk
-for a visitor who has chosen the historical plates: the page of every card that has a plate, in
+longest power and the longest appendix entry. Last, the same walk for a visitor who has chosen
+the historical plates: the page of every card that has a plate, in
 English at both sizes, and the plates with the longest credits at 320, 360, 761, 1024, 1199,
 1200, 1423, 1424 and 1920px. Such a page has one part more, and beyond the checks above the
 plate's place must have a plate's shape, its picture must load, its credit must stand under it
