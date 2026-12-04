@@ -10,7 +10,8 @@ $bar-phone: 48px;
     gap: 22px;
     height: $bar;
     padding: 0 12px 0 32px;
-    background-color: rgba(#f5f6f1, 0.96);
+    // Opaque: the page's text passes under the bar, and showed through it behind the name.
+    background-color: #f5f6f1;
     border-bottom: 1px solid $line;
     color: $ink;
 }

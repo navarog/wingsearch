@@ -133,14 +133,14 @@ for (const [width, height] of [[1280, 800], [1920, 1080]]) {
       // gave it, and a line of the appendix entry is neither a newspaper column nor the width of
       // the window.
       expect(power.x, 'the power stands beside the card').toBeGreaterThan(card.x + card.width)
-      expect(entry.width).toBeGreaterThan(520)
-      expect(entry.width).toBeLessThan(760)
+      expect(entry.width).toBeGreaterThan(480)
+      expect(entry.width).toBeLessThan(600)
       const lines = await lineLengths(sheet(page).locator('.note > div'))
       const full = lines.slice(0, -1)
       expect(full.length, 'the appendix entry runs over several lines').toBeGreaterThan(2)
       const average = full.reduce((sum, length) => sum + length, 0) / full.length
       expect(average, `characters to a line (${lines.join(', ')})`).toBeGreaterThan(55)
-      expect(average, `characters to a line (${lines.join(', ')})`).toBeLessThan(100)
+      expect(average, `characters to a line (${lines.join(', ')})`).toBeLessThanOrEqual(80)
 
       // The site has no plate for this card, and the sheet has no column kept for one: the text
       // column ends where the sheet's own padding begins.

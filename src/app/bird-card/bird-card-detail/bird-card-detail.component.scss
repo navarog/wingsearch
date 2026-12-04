@@ -8,6 +8,9 @@ $soft: #74685e;
 $line: #c7c1b3;
 $link: #33627a;
 $head: CardenioModernBold, AmaticSCBold, sans-serif;
+// The widest a block of running text gets: about 75 characters of the text face at its size here.
+// The column beside the card is wider than that when the sheet has no plate.
+$measure: 540px;
 
 // The dialog's pane is the size of the window, and every box down to the page has to pass that height
 // on: a host element is `display: inline` by default, which passes on nothing.
@@ -269,6 +272,10 @@ h2 {
     }
 }
 
+.note > div {
+    max-width: $measure;
+}
+
 // ---- the bonus cards ----
 
 .bonus {
@@ -291,7 +298,7 @@ h2 {
         column-gap: 44px;
 
         &.alone {
-            max-width: 640px;
+            max-width: $measure;
         }
     }
 
@@ -323,7 +330,7 @@ h2 {
 
 .fan-art {
     padding-top: 22px;
-    max-width: 640px;
+    max-width: $measure;
 
     // Italic like the flavour text printed on the card it comes from.
     .fan-art-flavor {
