@@ -4,6 +4,13 @@ Every font the site uses is a file in this folder. No page and no build asks ano
 font. Every file is openly licensed and may be redistributed. The table is read by
 `test/fonts.test.mjs`, so keep one row per file; the test also checks each SHA-256 against the file.
 
+The licence texts (`*.txt`) are served with the site, at `assets/fonts/`: the Open Font License
+and the Apache License ask that a copy of the licence goes wherever the font goes. The build
+copies every `.txt` of this folder, so keep that ending for licence texts only.
+`tools/card-pages/font-licences.test.mjs` checks the built site for them. Cardenio Modern has
+no text here: its licence (CC BY 4.0) asks for the credit and for the licence's text or its
+address, and the font file carries the credit and the address.
+
 | File | Font | Designer | Licence | Licence file | Source | Package | File in the package | SHA-256 |
 |---|---|---|---|---|---|---|---|---|
 | `CardenioModern-Bold.otf` | Cardenio Modern Bold | Nils Cordes | CC-BY-4.0 | | http://nilscordes.com/?page_id=564&lang=en | | | `8ae40976480c375b21db0451919523a83af55e15699bbcc763f7b77e554c57fb` |
