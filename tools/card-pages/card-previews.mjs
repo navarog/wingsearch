@@ -14,10 +14,9 @@
 // component shows in its preview from the next build on.
 //
 // The browser is the Chromium @playwright/test installs for the smoke tests, so this adds no
-// dependency. Every request is answered from the build directory, except the three card fonts the
-// site itself loads from Google Fonts (Jost, Open Sans, Pangolin; see styles.scss), which are
-// fetched from there exactly as a visitor's browser fetches them. Everything else is refused, so
-// no analytics hit can be sent.
+// dependency. Every request is answered from the build directory, the card fonts included: they
+// are files of the site's own (src/_fonts.scss). A request for anything else is refused, so the
+// build needs no other host and no analytics hit can be sent.
 
 import { chromium } from '@playwright/test'
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises'
@@ -113,15 +112,13 @@ const TYPES = {
 const ORIGIN = 'http://wingsearch.invalid'
 const BASE = '/wingsearch/'
 
-// The font stylesheet styles.scss imports, and the font files it names. Nothing else goes out.
-export const FONT_HOSTS = /^https:\/\/(fonts\.googleapis\.com\/css2\?|fonts\.gstatic\.com\/)/
-// The faces the cards are set in. A preview drawn without them would quietly use a fallback.
+// The faces the cards are set in, all of them files in the build's media/. A preview drawn
+// without them would quietly use a fallback.
 const CARD_FONTS = ['16px Jost', '16px "Open Sans"', '16px Pangolin', '16px CardenioModernBold', '16px Yellowtail']
 
 async function serveFromDisk(context, outDir) {
   const root = resolve(outDir)
   await context.route('**/*', async route => {
-    if (FONT_HOSTS.test(route.request().url())) return route.continue()
     const url = new URL(route.request().url())
     if (url.origin !== ORIGIN || !url.pathname.startsWith(BASE)) return route.abort('blockedbyclient')
     const path = resolve(root, decodeURIComponent(url.pathname.slice(BASE.length)) || 'index.html')
@@ -224,7 +221,7 @@ async function openRenderer(browser, outDir, warmup = []) {
   // The route refuses everything else; this is the proof that nothing else got past it.
   context.on('requestfinished', request => {
     const url = request.url()
-    if (!url.startsWith(ORIGIN + '/') && !url.startsWith('data:') && !FONT_HOSTS.test(url)) errors.push(`request left the build: ${url}`)
+    if (!url.startsWith(ORIGIN + '/') && !url.startsWith('data:')) errors.push(`request left the build: ${url}`)
   })
   await page.goto(`${ORIGIN}${BASE}`)
   await page.addStyleTag({ content: DIALOG_CSS + FRAME_CSS })
@@ -239,7 +236,7 @@ async function openRenderer(browser, outDir, warmup = []) {
   if (missing.length) {
     await context.close()
     throw new Error(`card-previews: the card fonts did not load (${missing.join(', ')}); `
-      + 'the three Google Fonts ones need fonts.googleapis.com and fonts.gstatic.com')
+      + 'they are files of the build, named by the @font-face rules in its stylesheet')
   }
 
   // The router follows the address bar on popstate, as it does for the browser's back button.
