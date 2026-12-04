@@ -16,6 +16,21 @@
       }
     },
     {
+      "name": "first-screen-fonts",
+      "installMode": "prefetch",
+      "resources": {
+        "files": [
+          "/media/CardenioModern-Bold.otf",
+          "/media/Yellowtail-Regular.woff2",
+          "/media/jost-latin-wght-normal.woff2",
+          "/media/open-sans-latin-wdth75-400-normal.woff2",
+          "/media/open-sans-latin-wdth75-400-italic.woff2",
+          "/media/pangolin-latin-400-normal.woff2",
+          "/media/material-icons.woff2"
+        ]
+      }
+    },
+    {
       "name": "assets",
       "installMode": "lazy",
       "updateMode": "prefetch",

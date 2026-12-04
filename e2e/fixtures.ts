@@ -8,23 +8,40 @@ export const ANALYTICS = /google-analytics\.com|googletagmanager\.com|analytics\
 export interface SiteGuard {
   /** Requests to the analytics hosts that the browser attempted and the block stopped. */
   blockedAnalytics: string[]
+  /** Every request the browser attempted, to any host, in the order it was made. */
+  requests: string[]
 }
+
+/** True for an address the browser has to ask a server for (not `data:`, `blob:` or `about:`). */
+const fetched = (url: string) => /^(https?|wss?):/.test(url)
 
 /**
  * `page` here is the stock page plus a guard that fails the test, after it has run, on any of:
  * an uncaught exception; a console error from the site's own code; a request for one of the
  * site's own files that failed or came back 4xx/5xx; a request to an analytics host that
- * was not blocked. Third-party failures (the Material Icons stylesheet) are not the site's.
+ * was not blocked; a request to any other host at all.
+ *
+ * The site serves everything it shows, its fonts included, so the only requests that may leave
+ * it are the analytics tag's after a visitor accepts. Every request to another host is refused
+ * here: nothing a test does reaches Google Fonts or any other server, and a page that asks one
+ * fails its test.
  */
 export const test = base.extend<{ guard: SiteGuard }>({
   guard: [async ({ context, page, baseURL }, use) => {
     const origin = new URL(baseURL).origin
     const own = (url: string) => url.startsWith(origin)
     const problems: string[] = []
-    const guard: SiteGuard = { blockedAnalytics: [] }
+    const guard: SiteGuard = { blockedAnalytics: [], requests: [] }
     const leaked: string[] = []
+    const otherHosts: string[] = []
 
-    await context.route(ANALYTICS, route => route.abort('blockedbyclient'))
+    await context.route(url => fetched(url.href) && !own(url.href), route => route.abort('blockedbyclient'))
+    context.on('request', (request: Request) => {
+      const url = request.url()
+      if (!fetched(url)) return
+      guard.requests.push(url)
+      if (!own(url) && !ANALYTICS.test(url)) otherHosts.push(url)
+    })
     context.on('requestfailed', (request: Request) => {
       const url = request.url()
       if (ANALYTICS.test(url)) guard.blockedAnalytics.push(url)
@@ -34,7 +51,7 @@ export const test = base.extend<{ guard: SiteGuard }>({
         problems.push(`request failed: ${url} (${request.failure()?.errorText})`)
     })
     context.on('requestfinished', (request: Request) => {
-      if (ANALYTICS.test(request.url())) leaked.push(request.url())
+      if (fetched(request.url()) && !own(request.url())) leaked.push(request.url())
     })
     context.on('response', response => {
       const url = response.url()
@@ -55,7 +72,8 @@ export const test = base.extend<{ guard: SiteGuard }>({
 
     await use(guard)
 
-    expect(leaked, 'requests to analytics hosts that were not blocked').toEqual([])
+    expect(leaked, 'requests to another host that were not blocked').toEqual([])
+    expect(otherHosts, 'requests to a host that is neither the site nor its analytics').toEqual([])
     expect(problems, 'errors while the page was open').toEqual([])
   }, { auto: true }],
 })

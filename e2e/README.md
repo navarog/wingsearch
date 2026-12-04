@@ -17,9 +17,30 @@ reload; that a search finds Osprey and clearing it
 restores the list, the brown-power filter removes it, a click opens the detail dialog, a
 `/card/182` deep link opens it too, and switching to German translates the cards. Through
 [fixtures.ts](fixtures.ts) every test also fails on an uncaught error, a console error, a failed
-or 4xx/5xx request for the site's own files, or a request to an analytics host that got past the
-block. The analytics hosts are aborted in every context; the accept test asserts the tag really
-tried to load, so the block is what stopped it.
+or 4xx/5xx request for the site's own files, or a request to any other host. Every request that
+leaves the site is refused in every context, so no test reaches another server, Google's font
+hosts included; the only ones a page may even attempt are the analytics tag's after Accept, and
+the accept test asserts the tag really tried to load, so the block is what stopped it.
+
+[own-origin.spec.ts](own-origin.spec.ts) is about the fonts, which the site serves itself. On a
+first visit, with the filter panel open and then on a card's page, every request made while the
+cookie banner waits must be to the site. Jost, Open Sans, Pangolin and Material Icons must each
+be declared by `@font-face` rules that name the site's own files, be fetched from there, and be
+what the browser actually painted the text with (its own account of the fonts it drew, the one
+DevTools shows as "Rendered Fonts"). In Polish and in Ukrainian the subset files for those
+letters must come from the site too, with no Open Sans or Pangolin text left to a system font.
+
+[offline-fonts.spec.ts](offline-fonts.spec.ts) is the one spec that lets the service worker
+register, and it is about a visitor who comes back without a connection. First, the worker must
+fetch the fonts of the first screen by itself (the `first-screen-fonts` group of
+`ngsw-config.json`): the test registers the worker from a page that draws no text in a web font,
+waits for those files to be in its cache, and then checks that they are exactly the fonts the
+home page loads. That is what a visitor who already has the worker gets when a new version
+arrives behind a page still running the old one. Second, after a single visit to a card's page,
+every font file the page loaded must be in the worker's cache, the ones outside that group
+included (`src/app/offline-fonts.ts` hands them over). Both look at the cache and do not load a
+page offline: offline, the card art the worker has not kept fails to load, which the guard
+rightly reports.
 
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid, follows a link in one
 of its rulings to another card and walks the history: bird to bird, bird to bonus card, from a card

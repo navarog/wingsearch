@@ -1,13 +1,46 @@
 # Fonts
 
-Every font file in this folder is openly licensed and may be redistributed. The table is read by
-`test/fonts.test.mjs`, so keep one row per file.
+Every font the site uses is a file in this folder. No page and no build asks another host for a
+font. Every file is openly licensed and may be redistributed. The table is read by
+`test/fonts.test.mjs`, so keep one row per file; the test also checks each SHA-256 against the file.
 
-| File | Font | Designer | Licence | Licence file | Source |
-|---|---|---|---|---|---|
-| `CardenioModern-Bold.otf` | Cardenio Modern Bold | Nils Cordes | CC-BY-4.0 | | http://nilscordes.com/?page_id=564&lang=en |
-| `AmaticSC-Bold.woff2` | Amatic SC Bold | Vernon Adams, Ben Nathan, Thomas Jockin | OFL-1.1 | `AmaticSC-OFL.txt` | https://github.com/google/fonts/tree/main/ofl/amaticsc |
-| `Yellowtail-Regular.woff2` | Yellowtail | Astigmatic | Apache-2.0 | `Yellowtail-LICENSE.txt` | https://github.com/google/fonts/tree/main/apache/yellowtail |
+| File | Font | Designer | Licence | Licence file | Source | Package | File in the package | SHA-256 |
+|---|---|---|---|---|---|---|---|---|
+| `CardenioModern-Bold.otf` | Cardenio Modern Bold | Nils Cordes | CC-BY-4.0 | | http://nilscordes.com/?page_id=564&lang=en | | | `8ae40976480c375b21db0451919523a83af55e15699bbcc763f7b77e554c57fb` |
+| `AmaticSC-Bold.woff2` | Amatic SC Bold | Vernon Adams, Ben Nathan, Thomas Jockin | OFL-1.1 | `AmaticSC-OFL.txt` | https://github.com/google/fonts/tree/main/ofl/amaticsc | | | `1f2451ca9006dd58906b128c6b157fbe07a79976b953d5b4300a90ed00a7a5c3` |
+| `Yellowtail-Regular.woff2` | Yellowtail | Astigmatic | Apache-2.0 | `Yellowtail-LICENSE.txt` | https://github.com/google/fonts/tree/main/apache/yellowtail | | | `fb80739a7152e20200f0e752d81abcb96bfebbaa265033d7ab53284fe7657959` |
+| `jost-latin-wght-normal.woff2` | Jost, weights 100 to 900, latin | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-wght-normal.woff2` | `7726a5cd6f3c0e876c028ea2a643d45f7aad4b0f164b70966c669f4a4668f4b9` |
+| `jost-latin-ext-wght-normal.woff2` | Jost, weights 100 to 900, latin-ext | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-ext-wght-normal.woff2` | `312ef2b80cefd8d6fd0e8553536862e7103f80be117a5aeba333dac68e4c0a6a` |
+| `jost-cyrillic-wght-normal.woff2` | Jost, weights 100 to 900, cyrillic | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-cyrillic-wght-normal.woff2` | `732ac61fdb7b964d3edfe40fe4a96aba1d1e34c349aebf0353118f8bda4aabdb` |
+| `jost-latin-wght-italic.woff2` | Jost Italic, weights 100 to 900, latin | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-wght-italic.woff2` | `0cadc07f42c10553256ae8fd50fe5eb8b09afe79443f68f50a977fdfc8d25ea8` |
+| `jost-latin-ext-wght-italic.woff2` | Jost Italic, weights 100 to 900, latin-ext | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-ext-wght-italic.woff2` | `11391200629cbca418e8725426a9b8b3487de41079ad0425597b7ef6a34e3d27` |
+| `jost-cyrillic-wght-italic.woff2` | Jost Italic, weights 100 to 900, cyrillic | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-cyrillic-wght-italic.woff2` | `013098b0c5cd02ba9df0f917d2f9131c0c1ed2552ec878b56e5ad3c41691f734` |
+| `open-sans-latin-wdth75-400-normal.woff2` | Open Sans Condensed, latin | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-latin-wdth-normal.woff2`, instanced | `741a42fea36222cae697af43a867008b7d0ed8b3c3fe39959ff5164bf2260754` |
+| `open-sans-latin-ext-wdth75-400-normal.woff2` | Open Sans Condensed, latin-ext | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-latin-ext-wdth-normal.woff2`, instanced | `54a519636341fddc6bff44cdbd206d630d92cfeaa1432f7955ee803d05a2d62e` |
+| `open-sans-vietnamese-wdth75-400-normal.woff2` | Open Sans Condensed, vietnamese | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-vietnamese-wdth-normal.woff2`, instanced | `8c6e4cc7fdbced1715e6bffc44920632b1d51cbd3c4a2b1fc5a154cd2bf964c2` |
+| `open-sans-cyrillic-wdth75-400-normal.woff2` | Open Sans Condensed, cyrillic | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-cyrillic-wdth-normal.woff2`, instanced | `6a0057c13b9794f288aa4a2f008d0472e10197b9a8c72953625b015ce4f2eaf2` |
+| `open-sans-cyrillic-ext-wdth75-400-normal.woff2` | Open Sans Condensed, cyrillic-ext | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-cyrillic-ext-wdth-normal.woff2`, instanced | `fc3162a1baf75527cd2e10ec8e2ce0d7b204ff3398f3e67868b63e0b9449fa70` |
+| `open-sans-greek-wdth75-400-normal.woff2` | Open Sans Condensed, greek | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-greek-wdth-normal.woff2`, instanced | `99ef7fe3332137245b4f7c8db68ae529d27fb2ee2b910a434ef314af53b024c3` |
+| `open-sans-greek-ext-wdth75-400-normal.woff2` | Open Sans Condensed, greek-ext | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-greek-ext-wdth-normal.woff2`, instanced | `3ecbbde1043a44761269b466cf288e0c8edaba301409938bdb7a2ffbd30aa16b` |
+| `open-sans-hebrew-wdth75-400-normal.woff2` | Open Sans Condensed, hebrew | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-hebrew-wdth-normal.woff2`, instanced | `8a9ca6c5651415266cb82af20c89b79c26af4ca75afb9b43d004f6ddb0bf8a38` |
+| `open-sans-math-wdth75-400-normal.woff2` | Open Sans Condensed, math | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-math-wdth-normal.woff2`, instanced | `a4ee15296657080cb901828b17bccf023daf3fe8f46db976e5939f54f926e322` |
+| `open-sans-symbols-wdth75-400-normal.woff2` | Open Sans Condensed, symbols | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-symbols-wdth-normal.woff2`, instanced | `f46d3b7d89e06e069d251be06a6410415f6f8efadfe0e6fa3f3c4b378a88fb7a` |
+| `open-sans-latin-wdth75-400-italic.woff2` | Open Sans Condensed Italic, latin | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-latin-wdth-italic.woff2`, instanced | `f19b479c6b8519289fee4509cae1050c941d45a0d5c30a403772f456868d0f1c` |
+| `open-sans-latin-ext-wdth75-400-italic.woff2` | Open Sans Condensed Italic, latin-ext | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-latin-ext-wdth-italic.woff2`, instanced | `0d2016974977c9b3ec16a0dce79e7626c04e2eab978c3f1cd4aa4bb0ae22c789` |
+| `open-sans-vietnamese-wdth75-400-italic.woff2` | Open Sans Condensed Italic, vietnamese | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-vietnamese-wdth-italic.woff2`, instanced | `3828b1be9b679583dd123379bd4b6cc9dd0d45f4cd5998f644c37b50b95d683b` |
+| `open-sans-cyrillic-wdth75-400-italic.woff2` | Open Sans Condensed Italic, cyrillic | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-cyrillic-wdth-italic.woff2`, instanced | `a80737b365c74f697e0553bf822471d93c097ad88263f33539fef4aba0bf3959` |
+| `open-sans-cyrillic-ext-wdth75-400-italic.woff2` | Open Sans Condensed Italic, cyrillic-ext | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-cyrillic-ext-wdth-italic.woff2`, instanced | `1926c1fdc184f6d5bb2e8363aaf4f19107dd480a45f4a207dead140a145b6e42` |
+| `open-sans-greek-wdth75-400-italic.woff2` | Open Sans Condensed Italic, greek | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-greek-wdth-italic.woff2`, instanced | `4d837a38d38099cbb2e074d966b2c977c204926a09ad8881e267b809c87644d2` |
+| `open-sans-greek-ext-wdth75-400-italic.woff2` | Open Sans Condensed Italic, greek-ext | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-greek-ext-wdth-italic.woff2`, instanced | `4f51c8b4bd1770bb2ae38801ef7cb99a0037ff72bbc215f488f370dce90ae2e7` |
+| `open-sans-hebrew-wdth75-400-italic.woff2` | Open Sans Condensed Italic, hebrew | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-hebrew-wdth-italic.woff2`, instanced | `ff63a2794acf15717f731092c234dcd41b67dd588960ae4360c1bd7b3a6ae65e` |
+| `open-sans-math-wdth75-400-italic.woff2` | Open Sans Condensed Italic, math | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-math-wdth-italic.woff2`, instanced | `52783a40cff44064a7c1fde995eb2fcb3630a08343fdd6ca5cb11701ea021894` |
+| `open-sans-symbols-wdth75-400-italic.woff2` | Open Sans Condensed Italic, symbols | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-symbols-wdth-italic.woff2`, instanced | `830cef34f1f5abbd8f2883ab8e6d854a58ac67fbb65c651c839855acbb50d68e` |
+| `pangolin-latin-400-normal.woff2` | Pangolin, latin | Kevin Burke | OFL-1.1 | `Pangolin-OFL.txt` | https://github.com/googlefonts/pangolin | `@fontsource/pangolin` 5.3.0 | `files/pangolin-latin-400-normal.woff2` | `22aacb361ed1c64e49c49307f397e1fc1808fc6947e33a8f0a19aa17e4f1d847` |
+| `pangolin-latin-ext-400-normal.woff2` | Pangolin, latin-ext | Kevin Burke | OFL-1.1 | `Pangolin-OFL.txt` | https://github.com/googlefonts/pangolin | `@fontsource/pangolin` 5.3.0 | `files/pangolin-latin-ext-400-normal.woff2` | `6e2f4c7861e9f4e9dfeb243827e86653d8881e5223c1271364a87b83ffa850ae` |
+| `pangolin-vietnamese-400-normal.woff2` | Pangolin, vietnamese | Kevin Burke | OFL-1.1 | `Pangolin-OFL.txt` | https://github.com/googlefonts/pangolin | `@fontsource/pangolin` 5.3.0 | `files/pangolin-vietnamese-400-normal.woff2` | `2328e1587c41ca9eb87ce06d28591be2259171aaee915dabfa6e666aa1336bc9` |
+| `pangolin-cyrillic-400-normal.woff2` | Pangolin, cyrillic | Kevin Burke | OFL-1.1 | `Pangolin-OFL.txt` | https://github.com/googlefonts/pangolin | `@fontsource/pangolin` 5.3.0 | `files/pangolin-cyrillic-400-normal.woff2` | `028b7dcd43d87fbc18089ef28938d4ba05e531122a4a1bf3d2589dac698148a4` |
+| `pangolin-cyrillic-ext-400-normal.woff2` | Pangolin, cyrillic-ext | Kevin Burke | OFL-1.1 | `Pangolin-OFL.txt` | https://github.com/googlefonts/pangolin | `@fontsource/pangolin` 5.3.0 | `files/pangolin-cyrillic-ext-400-normal.woff2` | `4a768d4d7e68f96ee982b90729731c2f96e9195e1fc6981d4de6b7fa9714be61` |
+| `material-icons.woff2` | Material Icons | Google | Apache-2.0 | `MaterialIcons-LICENSE.txt` | https://github.com/google/material-design-icons | `material-icons` 1.13.14 | `iconfont/material-icons.woff2` | `8265f64786397d6b832d1ca0aafdf149ad84e72759fffa9f7272e91a0fb015d1` |
 
 What each one is used for:
 
@@ -18,16 +51,60 @@ What each one is used for:
   mainly Cyrillic (Ukrainian). It replaces Silici Strong, whose licence could not be established.
 - **Yellowtail**: the scientific names on bird and hummingbird cards. It replaces Thirsty Rough
   Light, a commercial font whose licence does not allow publishing the file here.
+- **Jost**: the running text: notes and rulings in the card dialogs, the text of bonus cards,
+  the species links and the footer.
+- **Open Sans**, condensed to width 75: the power text and the flavour text on bird cards.
+- **Pangolin**: the card counts, the labels of the search form and the names of bonus cards.
+- **Material Icons**: the icons in buttons (close, cancel, gavel, help_outline, palette,
+  filter_alt).
 
 Japanese text is not covered by any of these and uses the visitor's system font, as before.
 
-Fonts loaded from Google Fonts in `src/index.html` and `src/styles.scss` are not in this folder:
-Jost, Open Sans and Pangolin (SIL Open Font License 1.1) and Material Icons (Apache License 2.0).
+## Jost, Open Sans, Pangolin and Material Icons
+
+These four used to be loaded from Google Fonts. They are the same fonts in the versions Google
+served on 3 December 2026 (Jost v20, Open Sans v44, Pangolin v12, Material Icons v145), taken from
+npm packages, each of which carries the licence text that is copied here:
+
+| Package | Version | Licence file in the package | SHA-256 of the package tarball |
+|---|---|---|---|
+| `@fontsource-variable/jost` | 5.3.0 | `LICENSE` (OFL-1.1), here `Jost-OFL.txt` | `82991d31e672bee51565e187d2f5634061978dcc612395bad778b3df3c67f21a` |
+| `@fontsource-variable/open-sans` | 5.3.0 | `LICENSE` (OFL-1.1), here `OpenSans-OFL.txt` | `8f4c371d85381ef59af7ce93db9e0687fc7418409d366f6cace8f5d53c81711f` |
+| `@fontsource/pangolin` | 5.3.0 | `LICENSE` (OFL-1.1), here `Pangolin-OFL.txt` | `0b7bd4f9ad33a18fc9de29e28dfb23fc4281635cc153df856443106c94f0e0b3` |
+| `material-icons` | 1.13.14 | `LICENSE` (Apache-2.0), here `MaterialIcons-LICENSE.txt` | `31196d01fc9f0615eb35bd0c51a40a2248351268432c5939fe8a2ebee21aa599` |
+
+The files are copied into the repository, not installed as dependencies: the fonts that ship are
+then the files this table lists, an update of a package cannot change them unseen, and the
+licence test reads what is served.
+
+`src/_fonts.scss` declares them with the rules of Google's own stylesheet: one file per subset,
+each with Google's `unicode-range`, so a browser downloads only the subsets whose characters a
+page sets. Jost has three subsets (latin, latin-ext, cyrillic), Pangolin five (those and
+vietnamese, cyrillic-ext), Open Sans ten (those five and greek, greek-ext, hebrew, math, symbols).
+The ranges are Google's, read from the production build of the site as it was. For three subsets
+(latin-ext, math, symbols) Google's range is a few code points wider than the range in the
+package's own stylesheet, which is why the packages' stylesheets are not used.
+
+- **Jost, Pangolin, Material Icons**: the packages' files, unchanged. Ten of the twelve are files
+  the site's pages requested from Google in one of its twelve languages, and those ten are
+  byte for byte what Google served.
+- **Material Icons** comes from `material-icons`, not from `@fontsource/material-icons`: the file
+  is the same in both, but the Fontsource package labels it OFL-1.1, and the font is published
+  under the Apache License 2.0, which is the licence `material-icons` carries.
+- **Open Sans**: Google serves this family at width 75 as static files, made from the variable
+  font. No package has those: the packages carry width 100, or the variable font with both its
+  axes, which is 83 kB for Latin where the static file is 19 kB. So the twenty files here are
+  made from the package's variable files with fontTools, pinned at width 75 and weight 400 (the
+  licence allows modified versions, and reserves no font name). Four of them are files the
+  site's pages requested from Google; compared with what Google served, their outlines, metrics,
+  character maps and hinting are byte for byte the same and their layout tables hold the same
+  rules. Only the `name` table (the instance is named Open Sans Condensed) and the checksum and
+  date in `head` differ.
 
 ## How the files were made
 
-`CardenioModern-Bold.otf` is the designer's file, unchanged. The other two come from the sources
-above, subset to Latin (and Cyrillic for Amatic SC) and converted to WOFF2 with
+`CardenioModern-Bold.otf` is the designer's file, unchanged. Amatic SC and Yellowtail come from the
+sources above, subset to Latin (and Cyrillic for Amatic SC) and converted to WOFF2 with
 [fontTools](https://github.com/fonttools/fonttools). The name table, which carries the copyright
 and licence notice, is kept whole.
 
@@ -38,3 +115,23 @@ pyftsubset AmaticSC-Bold.ttf --flavor=woff2 --layout-features='*' --name-IDs='*'
 pyftsubset Yellowtail-Regular.ttf --flavor=woff2 --layout-features='*' --name-IDs='*' --name-languages='*' \
   --notdef-outline --output-file=Yellowtail-Regular.woff2 --unicodes="$LATIN"
 ```
+
+The other four families, in an empty folder, with fontTools 4.69.1 and brotli 1.2.1. Run again,
+this gives the same 32 files byte for byte:
+
+```sh
+for p in @fontsource-variable/jost@5.3.0 @fontsource-variable/open-sans@5.3.0 @fontsource/pangolin@5.3.0 material-icons@1.13.14; do
+  mkdir -p "pkg/$p" && tar -xzf "$(npm pack --silent "$p")" -C "pkg/$p"
+done
+cp pkg/@fontsource-variable/jost@5.3.0/package/files/*.woff2 .
+cp pkg/@fontsource/pangolin@5.3.0/package/files/*.woff2 .
+cp pkg/material-icons@1.13.14/package/iconfont/material-icons.woff2 .
+for f in pkg/@fontsource-variable/open-sans@5.3.0/package/files/open-sans-*-wdth-*.woff2; do
+  fonttools varLib.instancer "$f" wdth=75 wght=400 --update-name-table --no-overlap-flag --no-recalc-timestamp \
+    -o "$(basename "$f" | sed 's/-wdth-/-wdth75-400-/')"
+done
+```
+
+When Google publishes a new version of one of these fonts, nothing here changes by itself. To
+take it, repeat the steps with the newer package, and compare the subsets and `unicode-range`s of
+the package's stylesheet with `src/_fonts.scss`.
