@@ -11,6 +11,12 @@
 // downloaded twice, and the request passes through the worker, which keeps the file. Files
 // first used later in the visit pass through the worker anyway.
 //
+// A file that is still arriving at that moment is neither: the page asked for it before the
+// worker was there, and the browser reports a file only once it has arrived. On a connection
+// where the pictures take longer than the worker, those were most of the first screen's birds,
+// and none of them was kept. So the page goes on listening, and asks again for each file that
+// was asked for before the worker took control, as it arrives.
+//
 // The worker's own lists do not depend on this: it fetches those itself with every version. They
 // hold what any screen of cards needs, the symbols above all. This is for what only this
 // visitor's screen showed.
@@ -25,9 +31,20 @@ export function keepLoadedFilesOffline(win: Window & typeof globalThis = window)
   // The folder the site is served from: `<base href>` names it, also on a card's own address.
   const site = new URL('.', win.document.baseURI).href
   const loaded = new Set<string>()
+  // Null until a worker has taken control and has been handed what the page had loaded. From then
+  // on, the moment it took control, on the clock the browser times the page's requests by.
+  let controlledAt: number | null = null
+  const keep = (url: string) => win.fetch(url).catch(() => undefined)
   const note = (entries: PerformanceEntryList) => {
-    for (const { name } of entries) {
-      if (name.startsWith(site) && KEPT_ONCE_ASKED.test(name.slice(site.length))) loaded.add(name)
+    for (const { name, startTime } of entries) {
+      if (!name.startsWith(site) || !KEPT_ONCE_ASKED.test(name.slice(site.length))) continue
+      if (controlledAt === null) loaded.add(name)
+      // Reported after the hand-over. A file the page asked for before the worker took control
+      // did not pass through it. Any other did, this function's own requests among them.
+      else if (startTime < controlledAt && !loaded.has(name)) {
+        loaded.add(name)
+        keep(name)
+      }
     }
   }
   // An observer, not performance.getEntriesByType(): that list stops growing at 250 entries,
@@ -36,10 +53,12 @@ export function keepLoadedFilesOffline(win: Window & typeof globalThis = window)
   const observer = new win.PerformanceObserver(list => note(list.getEntries()))
   observer.observe({ type: 'resource', buffered: true })
   workers.addEventListener('controllerchange', async () => {
+    const now = win.performance.now()
+    controlledAt = null
     // A font that is still arriving has not been reported yet.
     await win.document.fonts.ready
     note(observer.takeRecords())
-    observer.disconnect()
-    for (const url of loaded) win.fetch(url).catch(() => undefined)
+    for (const url of loaded) keep(url)
+    controlledAt = now
   })
 }
