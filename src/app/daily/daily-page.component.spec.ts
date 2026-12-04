@@ -491,7 +491,7 @@ describe('DailyPageComponent', () => {
       const sheet = element.querySelector('app-daily-stats')
       expect([...sheet.querySelectorAll('.figures dd')].map(figure => figure.textContent)).toEqual(['1', '1', '1', '1'])
       expect(sheet.querySelector('.kept').textContent)
-        .toBe('Kept in this browser only, whatever you answered about cookies. Nothing of it is sent anywhere.')
+        .toBe('Your results and streak are kept in this browser only, whatever you answered about cookies.')
     })
 
     it('are removed by "Clear my results", after a question', () => {

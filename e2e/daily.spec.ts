@@ -300,7 +300,7 @@ test('"Clear my results" asks first and forgets everything', async ({ page }) =>
   await reveal(page).locator('button.results').click()
   expect(await figures(page)).toEqual([1, 1, 1, 1])
   await expect(page.locator('app-daily-stats .kept'))
-    .toHaveText('Kept in this browser only, whatever you answered about cookies. Nothing of it is sent anywhere.')
+    .toHaveText('Your results and streak are kept in this browser only, whatever you answered about cookies.')
   await page.locator('app-daily-stats .clear').click()
   await page.locator('app-daily-stats .clear-no').click()
   expect(await figures(page)).toEqual([1, 1, 1, 1])

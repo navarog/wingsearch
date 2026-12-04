@@ -3,9 +3,10 @@ import { hash32 } from './daily-schedule'
 
 /**
  * What "Guess today's bird" remembers, and where: one entry of the browser's `localStorage`,
- * `wingsearch.daily`, as readable JSON. Nothing of it is sent anywhere. It is kept whatever the
- * visitor answered the cookie question, because it is the visitor's own game and not a count of
- * them; the stats panel says so and has a button that removes it.
+ * `wingsearch.daily`, as readable JSON. The entry is never sent anywhere (what Analytics is told of
+ * a game after Accept, six events with whole numbers, is `DailyPageComponent`'s matter). It is kept
+ * whatever the visitor answered the cookie question, because it is the visitor's own game and not
+ * a count of them; the stats panel says so and has a button that removes it.
  *
  * A guess is stored as a number made from the bird's scientific name (`guessMark`), not as a name
  * and not as a card id: ids move when the card data is regenerated, and the day's bird, once it is

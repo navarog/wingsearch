@@ -95,7 +95,7 @@ export const WORDS = {
   streak: 'Streak',
   bestStreak: 'Best streak',
   guessesPerWin: 'Guesses per win',
-  keptHere: 'Kept in this browser only, whatever you answered about cookies. Nothing of it is sent anywhere.',
+  keptHere: 'Your results and streak are kept in this browser only, whatever you answered about cookies.',
   notKept: 'This browser does not let the page keep anything, so your results and streak last only until the page is closed.',
   clear: 'Clear my results',
   clearSure: 'Clear every result and the streak?',
