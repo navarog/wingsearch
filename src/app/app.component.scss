@@ -61,12 +61,31 @@ footer {
     }
 }
 
+// In the flow of the page, at the right as it was when it floated in the corner, and the same size:
+// shrink-to-fit up to the card's 347px, flush left on a screen narrower than that plus 5px.
 app-consent {
+    display: block;
+    align-self: flex-end;
+    margin: 5px 5px 16px 0;
+}
+
+// On a wide screen the closed panel keeps 300px of empty background under it (search.component.scss).
+// The question goes in that room rather than after it, so the cards stay where they were and the
+// first screen still shows some. 280px up leaves 20px below the panel and cannot reach it. With the
+// panel open that room is only 100px, so the question just follows the panel. A browser without
+// `:has` (Firefox before 121) leaves it after the room, which costs scrolling and covers nothing.
+@media screen and (min-width: 850px) {
+    app-search:has(mat-expansion-panel:not(.mat-expanded)) + app-consent {
+        margin-top: -280px;
+    }
+}
+
+// Reopened from the footer: floating in the corner, as before. Below the CDK overlay's 1000, so a
+// card dialog still covers it, and above any card that raises a child (bird-card's `isolation`).
+app-consent.floating {
     position: fixed;
     bottom: 5px;
     right: 5px;
-    // It had none, so it sat at the bottom of the positioned layer and lost to any card that
-    // raised a child (see bird-card's `isolation`). Well below the CDK overlay's 1000, so a card
-    // detail dialog still covers it.
+    margin: 0;
     z-index: 100;
 }
