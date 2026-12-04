@@ -15,7 +15,8 @@ banner and sends nothing to an analytics host while it waits; that accepting req
 exactly once (and once more on the next visit) and declining requests nothing, then or after a
 reload; that a search finds Osprey and clearing it
 restores the list, the brown-power filter removes it, a click opens the detail dialog, a
-`/card/182` deep link opens it too, and switching to German translates the cards. Through
+`/card/182` deep link opens it too (from the card's own page, status 200), an address with no
+page of its own still opens the app from `404.html`, and switching to German translates the cards. Through
 [fixtures.ts](fixtures.ts) every test also fails on an uncaught error, a console error, a failed
 or 4xx/5xx request for the site's own files, or a request to any other host. Every request that
 leaves the site is refused in every context, so no test reaches another server, Google's font
@@ -115,15 +116,16 @@ list and reloads; opens the copied address in a second browser profile and compa
 and the cards in order; walks Back and Forward through filters, a search (one step however many
 letters) and a slider (one step however far it moves); goes Back from the first view and must be
 out of the site; opens a card from a filtered list, reloads on it, closes it and walks the
-history; opens `/card/182?…` both from the test server's `404.html` and from the card's own page
-as GitHub Pages serves it; opens broken and half-right addresses; and checks that a link changes
+history; opens `/card/182?…` from the card's own page, as GitHub Pages serves it; opens broken
+and half-right addresses; and checks that a link changes
 nothing the visitor has stored and which language a link opens in. The last group is about
 Google Analytics: each test opens a browser profile of its own in which the analytics hosts are
 answered by a stand-in for the tag, and looks at every request made to them. There must be none
 before a choice and after Decline, and after Accept none may carry a parameter of the view, in
 the hit, in the request's address or in its Referer header, while the address bar holds one.
 
-The stand-in learns of the page in each way Google's tag can:
+The stand-in ([analytics-stand-in.ts](analytics-stand-in.ts), shared with the daily puzzle's
+tests) learns of the page in each way Google's tag can:
 
 - It uses the page address and the referrer the site gives it, and reads them itself otherwise.
 - As the tag does for a property with "Site search" on, it looks in the address bar itself for
@@ -148,13 +150,40 @@ And every test ends with a control that makes the stand-in speak, because a stan
 silent proves nothing: an address with `?q=` and a view is opened, and the test writes to the
 history itself through the function the stand-in wrapped.
 
+[daily.spec.ts](daily.spec.ts) plays "Guess today's bird" at `/daily`, with the page's clock held
+at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does). A
+game is won with the keyboard alone, from Enter on the how-to-play sheet to Enter on the share
+button, and the clipboard must then hold the squares, the puzzle's number and the page's address
+and no bird's name; until the game is over the address, the title, the page's text and every
+request must be free of the day's bird (its picture is asked for only by the solved page). A game
+is lost after eight guesses and one is given up; a reload in the middle brings back the same rows
+and hint, and what `localStorage` holds must not contain a word of five letters, so no name. The
+next day arrives while the page is open (the clock is moved past midnight): a new number, an empty
+board, and a second win makes a streak of two. The list's link leads to the plain `/daily` from a
+filtered list, the solved page's link opens the bird's card, and Back returns to each as it was
+left. With `localStorage` refused the game is played and the page says nothing can be kept. At
+the phone size one test shrinks the screen to what an on-screen keyboard leaves and requires the
+guess box, the first birds of its list and the newest row to be on it.
+
+Its last group is about Google Analytics, with the same stand-in, which hands on every parameter
+of an event (`epn.<name>` for a number, as the tag writes it). Nothing may be asked of an
+analytics host before a choice or after Decline, through a whole game. After Accept the hits must
+be exactly the six events of the puzzle, each once, each with the puzzle's number and at most one
+more whole number, the page's own address and title, and no field that holds a bird's name or
+anything typed; a reload of the solved page adds a page view and nothing else, and typing, the
+two sheets, a hint and a second share add nothing. A game that began before Accept is not counted
+after it. The way from a filtered list to the puzzle, on to the bird's card and Back sends no hit
+and is not heard by the stand-in as a change of the address. Each of these ends by making the
+stand-in speak.
+
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.
 
 [pages-server.mjs](pages-server.mjs) is the server: files under `/wingsearch/` only, `index.html`
-for directories, and `404.html` with status 404 for any path without a file, which is how
-`/card/<id>` works on Pages. `node e2e/pages-server.mjs dist/wingsearch 4173` serves a build by
-hand.
+for directories, a path without an extension from the file of that name with `.html` (which is
+how Pages serves `/card/<id>` and `/daily` from the pages `tools/card-pages` writes, with status
+200), and `404.html` with status 404 for any path without a file, which still opens the app.
+`node e2e/pages-server.mjs dist/wingsearch 4173` serves a build by hand.
 
 ## Visual comparison
 

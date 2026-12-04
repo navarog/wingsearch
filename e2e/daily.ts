@@ -1,0 +1,77 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { Page, expect } from '@playwright/test'
+import { dateOf, keyOfDay, poolOf } from '../src/app/daily/daily-schedule'
+
+// What the tests of the daily puzzle share: which bird is a day's, a clock held at a day, and the
+// few moves a player makes.
+
+const birds: { 'Common name': string, 'Scientific name': string, id: number, Set: string, CardType: string }[] =
+  JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'master.json'), 'utf8'))
+const pool = poolOf(birds as never)
+
+/** The tests' own time zone, set with `test.use`: the page reads the visitor's clock. */
+export const ZONE = { timezoneId: 'Europe/Bratislava', locale: 'en-GB' }
+
+/** The day the tests play: puzzle No. 8, 12 December 2026. */
+export const TODAY = 8
+
+const answers = new Map<number, typeof birds[number]>()
+
+/** The bird of puzzle No. `number`. */
+export function answerOf(number = TODAY) {
+  if (!answers.has(number)) {
+    const key = keyOfDay(pool, number)
+    answers.set(number, birds.find(bird => bird['Scientific name'] === key))
+  }
+  return answers.get(number)
+}
+
+/** Birds of the pool that are not the day's, to guess wrong with. */
+export function wrongGuesses(count: number, number = TODAY): string[] {
+  const answer = answerOf(number)
+  return birds.filter(bird => !bird.Set.startsWith('promo') && bird !== answer).slice(40, 40 + count).map(bird => bird['Common name'])
+}
+
+/** A moment of the day of puzzle No. `number`, in the tests' zone (UTC+1 in December). */
+export const at = (number = TODAY, time = '10:00:00') => new Date(`${dateOf(number)}T${time}+01:00`)
+
+export const guessBox = (page: Page) => page.locator('#daily-guess')
+export const rows = (page: Page) => page.locator('app-daily-row')
+export const reveal = (page: Page) => page.locator('app-daily-reveal')
+export const helpSheet = (page: Page) => page.locator('app-daily-help dialog')
+
+/** Opens the puzzle with the page's clock held at `now`. A newcomer's how-to-play sheet is closed unless `keepHelp`. */
+export async function openDaily(page: Page, now = at(), { keepHelp = false, path = 'daily' } = {}) {
+  await page.clock.install({ time: now })
+  const response = await page.goto(path)
+  await expect(page.locator('app-daily-page h1')).toHaveText('Guess today\'s bird')
+  if (!keepHelp && await helpSheet(page).evaluate((sheet: HTMLDialogElement) => sheet.open))
+    await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+  return response
+}
+
+const escaped = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+
+/** Guesses a bird the way a player with a pointer does: types its name and picks it from the list. */
+export async function guess(page: Page, name: string) {
+  const before = await rows(page).count()
+  await guessBox(page).fill(name)
+  await page.locator('#daily-options li[role=option]', { hasText: new RegExp(`^\\s*${escaped(name)}\\s*$`) }).click()
+  await expect(rows(page)).toHaveCount(before + 1)
+}
+
+/** The four figures of the results sheet, which has to be open: played, won, streak, best streak. */
+export const figures = (page: Page) => page.locator('app-daily-stats .figures dd').allTextContents().then(all => all.map(Number))
+
+/** What the browser keeps for the puzzle, as text. */
+export const stored = (page: Page) => page.evaluate(() => localStorage.getItem('wingsearch.daily'))
+
+/** Presses Tab until `selector` has the focus. */
+export async function tabTo(page: Page, selector: string, most = 15) {
+  for (let presses = 0; presses < most; presses++) {
+    if (await page.evaluate(wanted => document.activeElement?.matches(wanted), selector)) return
+    await page.keyboard.press('Tab')
+  }
+  expect(await page.evaluate(wanted => document.activeElement?.matches(wanted), selector), `Tab reaches ${selector}`).toBe(true)
+}

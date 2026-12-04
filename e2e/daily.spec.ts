@@ -1,0 +1,537 @@
+import { Page } from '@playwright/test'
+import { DAILY_TITLE } from '../src/app/daily/daily-route'
+import { Told, heard, leave, visitor } from './analytics-stand-in'
+import {
+  TODAY, ZONE, answerOf, at, figures, guess, guessBox, helpSheet, openDaily, reveal, rows, stored, tabTo, wrongGuesses,
+} from './daily'
+import { test, expect, expectPath, searchBox, tiles } from './fixtures'
+
+// "Guess today's bird", the daily puzzle at /daily: played through the way a visitor plays it, at
+// both sizes, with the page's clock held at a day so the bird is known. The guard of fixtures.ts
+// is on every page, so each test also fails on an error, a failed request or a request to another
+// host.
+
+test.use(ZONE)
+
+const ANSWER = answerOf()
+const NAME = ANSWER['Common name']
+const SQUARES = /^(🟩|🟨|⬛){7}$/u
+const ADDRESS = 'https://navarog.github.io/wingsearch/daily'
+
+/** The bird's own picture, in any of the picture packs: the one request that tells which bird it is. */
+const pictureOf = (bird: { id: number }) => new RegExp(`/assets/cards/birds[^/]*/${bird.id}\\.webp`)
+
+/** The page says a text was copied, and the clipboard has it. */
+async function shared(page: Page): Promise<string[]> {
+  await expect(reveal(page).locator('.share-note')).toHaveText('Copied. Paste it wherever you like.')
+  return (await page.evaluate(() => navigator.clipboard.readText())).split('\n')
+}
+
+test('the built page answers with its own title and status 200', async ({ page }) => {
+  const response = await openDaily(page)
+  expect(response.status()).toBe(200)
+  expect(await response.text()).toContain(`<title>${DAILY_TITLE}</title>`)
+  await expect(page).toHaveTitle(DAILY_TITLE)
+  await expect(page.locator('.number')).toHaveText(`No. ${TODAY}`)
+})
+
+test('a first visit is shown how to play, and the cookie question is on the page', async ({ page }) => {
+  await openDaily(page, at(), { keepHelp: true })
+  await expect(helpSheet(page).getByRole('heading', { name: 'How to play' })).toBeVisible()
+  await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+  await expect(helpSheet(page)).toBeHidden()
+
+  // The question about counting visits is asked here as on the list, and is not laid over the board.
+  const question = page.getByRole('region', { name: 'May we count your visit?' })
+  await expect(question).toBeVisible()
+  const box = await guessBox(page).boundingBox()
+  const asked = await question.boundingBox()
+  expect(asked.y >= box.y + box.height || asked.x >= box.x + box.width, 'the question is beside or below the guess box').toBe(true)
+  await question.getByRole('button', { name: 'Decline' }).click()
+  await expect(question).toHaveCount(0)
+
+  // Someone who has played is not shown the sheet again, and can still open it.
+  await guess(page, wrongGuesses(1)[0])
+  await page.reload()
+  await expect(rows(page)).toHaveCount(1)
+  await expect(helpSheet(page)).toBeHidden()
+  await page.locator('.open-help').click()
+  await expect(helpSheet(page).getByRole('button', { name: 'Close' })).toBeFocused()
+  await page.keyboard.press('Escape')
+  await expect(helpSheet(page)).toBeHidden()
+})
+
+test('a whole game is won by keyboard alone, from the first key to the share button', async ({ page, context, baseURL, guard }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+  await openDaily(page, at(), { keepHelp: true })
+
+  // The sheet's one button has the focus; Enter starts the game.
+  await expect(helpSheet(page).locator('.done')).toBeFocused()
+  await page.keyboard.press('Enter')
+  await expect(helpSheet(page)).toBeHidden()
+  await tabTo(page, '#daily-guess')
+
+  const [first, second] = wrongGuesses(2)
+  await page.keyboard.type(first)
+  await page.keyboard.press('Enter')
+  await expect(rows(page)).toHaveCount(1)
+  await expect(guessBox(page)).toBeFocused()
+  await expect(guessBox(page)).toHaveValue('')
+
+  // The arrow keys walk the list: the second bird is picked from what a few letters bring up.
+  await page.keyboard.type(second.slice(0, 4))
+  const offered = await page.locator('#daily-options li[role=option] .option-name').allTextContents()
+  const place = offered.map(name => name.trim()).indexOf(second)
+  expect(place, `"${second}" is offered for "${second.slice(0, 4)}"`).toBeGreaterThanOrEqual(0)
+  for (let press = 0; press < place; press++) await page.keyboard.press('ArrowDown')
+  await expect(guessBox(page)).toHaveAttribute('aria-activedescendant', `daily-option-${place}`)
+  await page.keyboard.press('Enter')
+  await expect(rows(page)).toHaveCount(2)
+  // The newest guess is the first row, and each row is one stop of the Tab key with the whole row as its name.
+  await expect(rows(page).first().locator('.name')).toHaveText(second)
+  await expect(rows(page).first().locator('.row')).toHaveAttribute('aria-label', /^Guess 2: .+\. Habitat: .+ Power: .+\.$/)
+  expect(await rows(page).first().locator('.row').getAttribute('aria-label')).toContain(`Guess 2: ${second}. `)
+  await expect(page.locator('.said')).toContainText('Habitat: ')
+
+  // Nothing so far has told which bird it is: not the address, not the title, not a request.
+  await expectPath(page, 'daily')
+  expect(new URL(page.url()).search).toBe('')
+  await expect(page).toHaveTitle(DAILY_TITLE)
+  expect(guard.requests.filter(url => pictureOf(ANSWER).test(url)), 'requests for the day\'s bird\'s picture before the end').toEqual([])
+  expect(await page.content()).not.toContain(NAME)
+
+  await page.keyboard.type(NAME)
+  await page.keyboard.press('Enter')
+  const result = reveal(page).locator('.result')
+  await expect(result).toHaveText('Solved in 3!')
+  await expect(result).toBeFocused()
+  await expect(reveal(page).locator('.name')).toHaveText(NAME)
+  await expect(reveal(page).locator('.plate img')).toHaveAttribute('alt', `Picture of ${NAME}`)
+  await expect(reveal(page).locator('.plate img')).toHaveJSProperty('complete', true)
+
+  await page.keyboard.press('Tab')
+  await expect(reveal(page).locator('button.share')).toBeFocused()
+  await page.keyboard.press('Enter')
+  const text = await shared(page)
+  expect(text[0]).toBe(`Wingsearch · Guess today's bird No. ${TODAY} · 3/8`)
+  expect(text.slice(1, 4).every(line => SQUARES.test(line)), text.join(' / ')).toBe(true)
+  expect(text[3]).toBe('🟩'.repeat(7))
+  expect(text.slice(4)).toEqual([ADDRESS])
+  for (const name of [NAME, first, second]) expect(text.join('\n')).not.toContain(name)
+
+  // The game never wrote to the address, the title stayed the page's own, and nothing typed went
+  // into any request: the guess box is not the site's search.
+  await expectPath(page, 'daily')
+  expect(new URL(page.url()).search).toBe('')
+  await expect(page).toHaveTitle(DAILY_TITLE)
+  const typed = [first, second, NAME].map(name => encodeURIComponent(name.split(' ')[0]).toLowerCase())
+  expect(guard.requests.filter(url => /[?&]find=/.test(url) || typed.some(word => url.toLowerCase().includes(word)))).toEqual([])
+})
+
+test('eight wrong guesses end the game: the bird is shown, with its clues and without applause', async ({ page, context }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  await openDaily(page)
+  const wrong = wrongGuesses(8)
+  for (const [index, name] of wrong.entries()) {
+    await expect(page.locator('.moves .count')).toHaveText(`Guess ${index + 1} of 8`)
+    await guess(page, name)
+  }
+  await expect(reveal(page).locator('.result')).toHaveText('Out of guesses')
+  await expect(reveal(page).locator('.name')).toHaveText(NAME)
+  await expect(reveal(page).locator('.values app-daily-tile')).toHaveCount(7)
+  await expect(guessBox(page)).toHaveCount(0)
+  await expect(rows(page)).toHaveCount(8)
+
+  await reveal(page).locator('button.share').click()
+  const text = await shared(page)
+  expect(text[0]).toBe(`Wingsearch · Guess today's bird No. ${TODAY} · X/8`)
+  expect(text.length).toBe(10)
+
+  await reveal(page).locator('button.results').click()
+  expect(await figures(page)).toEqual([1, 0, 0, 0])
+})
+
+test('giving up asks first, and then shows the bird', async ({ page }) => {
+  await openDaily(page)
+  // Not before a guess: a game that was never started is not one to give up.
+  await expect(page.locator('.give-up')).toHaveCount(0)
+  await guess(page, wrongGuesses(1)[0])
+
+  await page.locator('.give-up').click()
+  await expect(page.locator('.give-no')).toBeFocused()
+  await page.locator('.give-no').click()
+  await expect(page.locator('.sure')).toHaveCount(0)
+  await expect(reveal(page)).toHaveCount(0)
+
+  await page.locator('.give-up').click()
+  await page.locator('.give-yes').click()
+  await expect(reveal(page).locator('.result')).toHaveText('Not this time')
+  await expect(reveal(page).locator('.result')).toBeFocused()
+  await expect(reveal(page).locator('.name')).toHaveText(NAME)
+  await expect(reveal(page).locator('.values app-daily-tile')).toHaveCount(7)
+  await reveal(page).locator('button.results').click()
+  expect(await figures(page)).toEqual([1, 0, 0, 0])
+})
+
+test('a reload keeps the game, hints included, and what the browser keeps names no bird', async ({ page }) => {
+  await openDaily(page)
+  const wrong = wrongGuesses(3)
+  await expect(page.locator('.hint-later')).toHaveText('You can ask for a hint after 3 guesses.')
+  for (const name of wrong) await guess(page, name)
+  await page.locator('button.hint').click()
+  await expect(page.locator('.hints li')).toHaveText([/^Today's bird is from: /])
+  const hint = await page.locator('.hints li').first().textContent()
+  const names = await rows(page).locator('.name').allTextContents()
+  expect(names.map(name => name.trim())).toEqual([...wrong].reverse())
+  const marks = await rows(page).locator('app-daily-tile').evaluateAll(all => all.map(tile => tile.className))
+
+  const kept = await stored(page)
+  for (const text of [NAME, ANSWER['Scientific name'], ...wrong]) expect(kept).not.toContain(text)
+  // Numbers and a few short keys: no word, so no name in any language.
+  expect(kept).toMatch(/^[\x20-\x7e]+$/)
+  expect(kept).not.toMatch(/[a-z]{5,}/i)
+
+  await page.reload()
+  await expect(rows(page)).toHaveCount(3)
+  expect((await rows(page).locator('.name').allTextContents()).map(name => name.trim())).toEqual([...wrong].reverse())
+  expect(await rows(page).locator('app-daily-tile').evaluateAll(all => all.map(tile => tile.className))).toEqual(marks)
+  await expect(page.locator('.hints li')).toHaveText([hint])
+  await expect(page.locator('.moves .count')).toHaveText('Guess 4 of 8')
+  await expect(helpSheet(page)).toBeHidden()
+
+  await guess(page, NAME)
+  await expect(reveal(page).locator('.result')).toHaveText('Solved in 4!')
+  await page.reload()
+  await expect(reveal(page).locator('.result')).toHaveText('Solved in 4!')
+  await expect(reveal(page).locator('.name')).toHaveText(NAME)
+  await expect(guessBox(page)).toHaveCount(0)
+  await expect(rows(page)).toHaveCount(4)
+})
+
+test('the next day arrives while the page is open: a new bird, and the streak goes on', async ({ page }) => {
+  await openDaily(page, at(TODAY, '23:57:10'))
+  await guess(page, wrongGuesses(1)[0])
+  await guess(page, NAME)
+  await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
+  await expect(reveal(page).locator('.next')).toHaveText('Next bird in 0 h 3 min')
+
+  // Three minutes on, with the page left open: it is the visitor's next day.
+  await page.clock.fastForward('03:00')
+  await expect(page.locator('.number')).toHaveText(`No. ${TODAY + 1}`)
+  await expect(page.locator('.new-day')).toHaveText('A new day, a new bird.')
+  await expect(reveal(page)).toHaveCount(0)
+  await expect(rows(page)).toHaveCount(0)
+  await expect(guessBox(page)).toBeVisible()
+
+  await guess(page, answerOf(TODAY + 1)['Common name'])
+  await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
+  await reveal(page).locator('button.results').click()
+  expect(await figures(page)).toEqual([2, 2, 2, 2])
+})
+
+test('the list links to the puzzle, and Back returns to the list as it was left', async ({ page }) => {
+  await page.clock.install({ time: at() })
+  await page.goto('./?find=heron')
+  await expect(tiles(page).first()).toBeVisible()
+  const listed = await tiles(page).locator('.title').allTextContents()
+
+  await page.getByRole('link', { name: /Guess today's bird/ }).click()
+  await expect(page.locator('app-daily-page h1')).toHaveText('Guess today\'s bird')
+  // The puzzle's address is the one people share: it carries nothing of the list's search.
+  await expectPath(page, 'daily')
+  expect(new URL(page.url()).search).toBe('')
+  await expect(page).toHaveTitle(DAILY_TITLE)
+  await expect(tiles(page)).toHaveCount(0)
+  await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+  await guess(page, NAME)
+
+  // From the solved page to the bird's whole card, and back to the solved page.
+  await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
+  await expectPath(page, `card/${ANSWER.id}`)
+  await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText(NAME)
+  await page.goBack()
+  await expectPath(page, 'daily')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
+
+  await page.goBack()
+  await expect(tiles(page).first()).toBeVisible()
+  expect(new URL(page.url()).search).toBe('?find=heron')
+  await expect(searchBox(page)).toHaveValue('heron')
+  expect(await tiles(page).locator('.title').allTextContents()).toEqual(listed)
+  await expect(page.locator('app-daily-page')).toHaveCount(0)
+
+  await page.goForward()
+  await expectPath(page, 'daily')
+  await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
+  // "All cards" leads to the list.
+  await page.locator('.daily a.back').click()
+  await expectPath(page, '')
+  await expect(tiles(page).first()).toBeVisible()
+})
+
+test('with storage refused the game is played, and the page says nothing can be kept', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(window, 'localStorage', {
+      get() { throw new DOMException('The operation is insecure.', 'SecurityError') },
+    })
+  })
+  await openDaily(page)
+  const notKept = 'This browser does not let the page keep anything, so your results and streak last only until the page is closed.'
+  await expect(page.locator('.not-kept')).toHaveText(notKept)
+  await guess(page, wrongGuesses(1)[0])
+  await guess(page, NAME)
+  await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
+  await reveal(page).locator('button.results').click()
+  expect(await figures(page)).toEqual([1, 1, 1, 1])
+  await expect(page.locator('app-daily-stats .kept')).toHaveText(notKept)
+  await page.locator('app-daily-stats .done').click()
+
+  // Nothing was kept: a reload is a first visit again.
+  await page.reload()
+  await expect(helpSheet(page).getByRole('button', { name: 'Start guessing' })).toBeVisible()
+  await expect(rows(page)).toHaveCount(0)
+})
+
+test('"Clear my results" asks first and forgets everything', async ({ page }) => {
+  await openDaily(page)
+  await guess(page, NAME)
+  await reveal(page).locator('button.results').click()
+  expect(await figures(page)).toEqual([1, 1, 1, 1])
+  await expect(page.locator('app-daily-stats .kept'))
+    .toHaveText('Kept in this browser only, whatever you answered about cookies. Nothing of it is sent anywhere.')
+  await page.locator('app-daily-stats .clear').click()
+  await page.locator('app-daily-stats .clear-no').click()
+  expect(await figures(page)).toEqual([1, 1, 1, 1])
+  await page.locator('app-daily-stats .clear').click()
+  await page.locator('app-daily-stats .clear-yes').click()
+  await expect(page.locator('app-daily-stats .note')).toHaveText('Cleared.')
+  expect(await figures(page)).toEqual([0, 0, 0, 0])
+  expect(await stored(page)).toBeNull()
+})
+
+test('on a phone with its keyboard up, the box, the birds it lists and the newest row are on screen', async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'the phone\'s layout')
+  await openDaily(page)
+  await guess(page, wrongGuesses(1)[0])
+  // What an on-screen keyboard leaves of an 844px screen.
+  const height = 470
+  await page.setViewportSize({ width: 390, height })
+  await guessBox(page).tap()
+  await page.keyboard.type('gre')
+  const onScreen = async (selector: string) => {
+    const { top, bottom } = await page.locator(selector).first().evaluate(element => {
+      const box = element.getBoundingClientRect()
+      return { top: box.top, bottom: box.bottom }
+    })
+    expect(top, `${selector}: top`).toBeGreaterThanOrEqual(0)
+    expect(bottom, `${selector}: bottom`).toBeLessThanOrEqual(height)
+  }
+  await onScreen('#daily-guess')
+  await onScreen('button.go')
+  for (const option of [0, 1, 2]) await onScreen(`#daily-option-${option}`)
+
+  // A tap on a bird of the list is the guess, and its row is where the eye is: under the box, on screen.
+  await page.locator('#daily-option-1').tap()
+  await expect(rows(page)).toHaveCount(2)
+  await expect(guessBox(page)).toBeFocused()
+  await onScreen('#daily-guess')
+  await onScreen('app-daily-row .tiles')
+  // Nothing of the page is wider than the phone.
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390)
+})
+
+// What Google Analytics learns of the puzzle: six events, each with the puzzle's number and at most
+// one more whole number, and nothing else. The analytics hosts are answered by the stand-in for
+// the tag (analytics-stand-in.ts), so nothing reaches Google.
+test.describe('what Analytics is told', () => {
+  const PAGE = 'http://127.0.0.1/wingsearch/daily'
+  const ALLOWED = ['v', 'tid', 'en', 'dl', 'dr', 'dt', 'ul', 'ep.category', 'ep.label', 'ep.heard',
+    'epn.puzzle_number', 'epn.guess_number', 'epn.guesses']
+
+  /** Each hit since `from` as its name and its numbers: `puzzle_guess number=8 guess_number=2`. */
+  const said = (told: Told, from = 0) => told.hits.slice(from).map(hit => [hit.get('en'),
+    ...[...hit].filter(([key]) => key.startsWith('epn.')).map(([key, value]) => `${key.slice(4)}=${value}`)].join(' '))
+
+  /** Every hit is made of the allowed fields, whole numbers and the page's own address and title, and names no bird. */
+  function expectOnlyNumbers(told: Told, birds: string[]) {
+    for (const hit of told.hits) {
+      const name = hit.get('en')
+      expect([...hit.keys()].filter(key => !ALLOWED.includes(key)), `${name}: fields`).toEqual([])
+      for (const [key, value] of hit) {
+        if (key.startsWith('epn.')) expect(value, `${name}: ${key}`).toMatch(/^\d+$/)
+        for (const bird of birds) expect(value.toLowerCase(), `${name}: ${key}`).not.toContain(bird.toLowerCase())
+      }
+      if (!name.startsWith('puzzle_')) continue
+      expect(hit.get('dl'), `${name}: the page`).toBe(PAGE)
+      expect(hit.get('dt'), `${name}: the title`).toBe(DAILY_TITLE)
+      expect([hit.get('ep.category'), hit.get('ep.label')], `${name}: category and label`).toEqual(['', ''])
+    }
+    for (const url of told.attempts) {
+      for (const bird of birds)
+        expect(decodeURIComponent(url).toLowerCase(), 'a request to an analytics host').not.toContain(bird.toLowerCase())
+    }
+  }
+
+  /** The control every test here ends with: the stand-in is on the page and hears what the page does not keep from it. */
+  async function speaks(told: Told) {
+    const from = told.hits.length
+    await told.page.evaluate(() => history.pushState(null, '', '?seen=yes'))
+    await expect.poll(() => told.hits.slice(from).map(hit => hit.get('ep.heard'))).toEqual(['pushState'])
+  }
+
+  const quiet = (page: Page) => page.waitForLoadState('networkidle')
+
+  test('is nothing before a choice and nothing after Decline, through a whole game', async ({ browser, baseURL }) => {
+    const told = await visitor(browser, baseURL, undefined, ZONE)
+    await told.context.grantPermissions(['clipboard-read', 'clipboard-write'])
+    await openDaily(told.page)
+    await guess(told.page, wrongGuesses(1)[0])
+    await told.page.getByRole('region', { name: 'May we count your visit?' }).getByRole('button', { name: 'Decline' }).click()
+    await guess(told.page, NAME)
+    await reveal(told.page).locator('button.share').click()
+    await shared(told.page)
+    await told.page.reload()
+    await expect(reveal(told.page).locator('.result')).toHaveText('Solved in 2!')
+    await quiet(told.page)
+    expect(told.attempts).toEqual([])
+    await leave(told)
+  })
+
+  test('is each of the six events once, with the puzzle\'s number and a count and nothing else', async ({ browser, baseURL }) => {
+    const told = await visitor(browser, baseURL, 'granted', ZONE)
+    await told.context.grantPermissions(['clipboard-read', 'clipboard-write'])
+    const { page } = told
+    const wrong = wrongGuesses(3)
+
+    await openDaily(page, at(TODAY, '23:50:00'))
+    await expect.poll(() => said(told)).toEqual(['page_view', `puzzle_view puzzle_number=${TODAY}`])
+    // Typing is not told, nor is opening the two sheets.
+    await guessBox(page).fill('gre')
+    await page.locator('.open-help').click()
+    await helpSheet(page).locator('.done').click()
+    await guess(page, wrong[0])
+    await guess(page, wrong[1])
+    await guess(page, wrong[2])
+    // A hint is not told either.
+    await page.locator('button.hint').click()
+    await expect(page.locator('.hints li')).toHaveCount(1)
+    await guess(page, NAME)
+    await reveal(page).locator('button.share').click()
+    await shared(page)
+    // A second share of the same game is not a second event.
+    await reveal(page).locator('button.share').click()
+    await reveal(page).locator('button.results').click()
+    await page.locator('app-daily-stats .done').click()
+    const game = [
+      'page_view',
+      `puzzle_view puzzle_number=${TODAY}`,
+      `puzzle_start puzzle_number=${TODAY}`,
+      `puzzle_guess puzzle_number=${TODAY} guess_number=1`,
+      `puzzle_guess puzzle_number=${TODAY} guess_number=2`,
+      `puzzle_guess puzzle_number=${TODAY} guess_number=3`,
+      `puzzle_guess puzzle_number=${TODAY} guess_number=4`,
+      `puzzle_solved puzzle_number=${TODAY} guesses=4`,
+      `puzzle_share puzzle_number=${TODAY}`,
+    ]
+    await expect.poll(() => said(told)).toEqual(game)
+
+    // The solved page opened again sends its page view and none of the puzzle's events a second time.
+    await page.reload()
+    await expect(reveal(page).locator('.result')).toHaveText('Solved in 4!')
+    await expect.poll(() => said(told)).toEqual([...game, 'page_view'])
+    await reveal(page).locator('button.share').click()
+    await shared(page)
+
+    // The next day, with the page left open: a new puzzle is shown, started, and given up.
+    await page.clock.fastForward('10:00')
+    await expect(page.locator('.number')).toHaveText(`No. ${TODAY + 1}`)
+    await guess(page, wrong[0])
+    await page.locator('.give-up').click()
+    await page.locator('.give-yes').click()
+    await reveal(page).locator('button.share').click()
+    await shared(page)
+    await quiet(page)
+    expect(said(told)).toEqual([...game, 'page_view',
+      `puzzle_view puzzle_number=${TODAY + 1}`,
+      `puzzle_start puzzle_number=${TODAY + 1}`,
+      `puzzle_guess puzzle_number=${TODAY + 1} guess_number=1`,
+      `puzzle_gave_up puzzle_number=${TODAY + 1}`,
+      `puzzle_share puzzle_number=${TODAY + 1}`,
+    ])
+    expectOnlyNumbers(told, [NAME, ANSWER['Scientific name'], answerOf(TODAY + 1)['Common name'], ...wrong, 'gre'])
+    expect(heard(told.hits), 'changes of the address the stand-in heard of').toEqual([])
+    await speaks(told)
+    await leave(told)
+  })
+
+  test('counts the puzzle from the moment of Accept, and only a game it saw start', async ({ browser, baseURL }) => {
+    const told = await visitor(browser, baseURL, undefined, ZONE)
+    const { page } = told
+    await openDaily(page)
+    await guess(page, wrongGuesses(1)[0])
+    await quiet(page)
+    expect(told.attempts).toEqual([])
+
+    await page.getByRole('region', { name: 'May we count your visit?' }).getByRole('button', { name: 'Accept' }).click()
+    await expect.poll(() => said(told)).toEqual(['page_view', `puzzle_view puzzle_number=${TODAY}`])
+    // This game began before the answer, so its start was not counted, and neither is the rest of it:
+    // a solved game without a start would spoil the rate of games solved.
+    await guess(page, NAME)
+    await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
+    await quiet(page)
+    expect(said(told)).toEqual(['page_view', `puzzle_view puzzle_number=${TODAY}`])
+    expectOnlyNumbers(told, [NAME])
+    await speaks(told)
+    await leave(told)
+  })
+
+  test('hears nothing of the list\'s view, of the way to the puzzle, or of the way to the bird\'s card', async ({ browser, baseURL }) => {
+    const told = await visitor(browser, baseURL, 'granted', ZONE)
+    const { page } = told
+    await page.clock.install({ time: at() })
+    await page.goto('./?find=heron')
+    await expect(tiles(page).first()).toBeVisible()
+    await expect.poll(() => said(told)).toEqual(['page_view'])
+
+    // The link on the list is a link: no event of its own. The puzzle counts its own showing.
+    await page.getByRole('link', { name: /Guess today's bird/ }).click()
+    await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+    await expect.poll(() => said(told)).toEqual(['page_view', `puzzle_view puzzle_number=${TODAY}`])
+    await guess(page, NAME)
+    const game = ['page_view', `puzzle_view puzzle_number=${TODAY}`, `puzzle_start puzzle_number=${TODAY}`,
+      `puzzle_guess puzzle_number=${TODAY} guess_number=1`, `puzzle_solved puzzle_number=${TODAY} guesses=1`]
+    await expect.poll(() => said(told)).toEqual(game)
+
+    // The link to the bird's card, the card open, and Back: nothing is sent, so the bird is not named.
+    await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
+    await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText(NAME)
+    await page.goBack()
+    await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
+    await page.goBack()
+    await expect(searchBox(page)).toHaveValue('heron')
+    await quiet(page)
+    expect(said(told)).toEqual(game)
+    expect(heard(told.hits), 'changes of the address the stand-in heard of').toEqual([])
+    expect(told.hits.map(hit => hit.get('dl'))).toEqual(['http://127.0.0.1/wingsearch/', PAGE, PAGE, PAGE, PAGE])
+    for (const url of told.attempts) expect(decodeURIComponent(url)).not.toMatch(/find=|heron/)
+    for (const referrer of told.referrers) expect(referrer).not.toContain('?')
+    expectOnlyNumbers(told, [NAME, 'heron'])
+    await speaks(told)
+    await leave(told)
+  })
+
+  test('is given the puzzle\'s plain address when a link to it carries a search', async ({ browser, baseURL }) => {
+    const told = await visitor(browser, baseURL, 'granted', ZONE)
+    const { page } = told
+    await openDaily(page, at(), { path: 'daily?find=heron&utm_source=flyer' })
+    // The puzzle keeps nothing of the list's view in its address; a campaign's tag stays.
+    await expect.poll(() => new URL(page.url()).search).toBe('?utm_source=flyer')
+    await expect.poll(() => said(told)).toEqual(['page_view', `puzzle_view puzzle_number=${TODAY}`])
+    expect(told.hits.map(hit => hit.get('dl'))).toEqual([`${PAGE}?utm_source=flyer`, `${PAGE}?utm_source=flyer`])
+    for (const url of told.attempts) expect(decodeURIComponent(url)).not.toMatch(/find=|heron/)
+    await speaks(told)
+    await leave(told)
+  })
+})

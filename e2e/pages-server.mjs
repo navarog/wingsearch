@@ -4,11 +4,13 @@
 //   - the site lives under /wingsearch/ and nothing is served outside it, so an asset URL that
 //     ignores the base href 404s here exactly as it would live;
 //   - /wingsearch redirects to /wingsearch/, and a directory serves its index.html;
-//   - a path with no file behind it gets 404.html with status 404. That is the fallback that
-//     makes /wingsearch/card/<id> work on Pages: 404.html is a copy of index.html, and the app
-//     routes on the address bar.
+//   - a path without an extension is answered from the file of that name with `.html`, with
+//     status 200. That is how /wingsearch/card/<id> and /wingsearch/daily are served on Pages:
+//     tools/card-pages writes card/<id>.html and daily.html;
+//   - a path with no file behind it gets 404.html with status 404. 404.html is a copy of
+//     index.html, and the app routes on the address bar, so such an address still opens the app.
 //
-// http-server cannot do the last two under a sub-path (it looks for 404.html at its own root),
+// http-server cannot do the last three under a sub-path (it looks for 404.html at its own root),
 // which is why this exists. No dependencies, so CI needs nothing beyond Node.
 //
 //   node e2e/pages-server.mjs [dir=dist/wingsearch] [port=4173] [base=/wingsearch/]
@@ -91,6 +93,8 @@ export function serve(dir, port, base = '/wingsearch/') {
         if (await file(join(target, 'index.html'))) return send(res, 200, join(target, 'index.html'), head)
       } else if (found) {
         return send(res, 200, found, head)
+      } else if (!extname(target) && await file(target + '.html')) {
+        return send(res, 200, target + '.html', head)
       }
 
       const fallback = join(root, '404.html')
