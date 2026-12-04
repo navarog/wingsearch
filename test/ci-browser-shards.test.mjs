@@ -74,8 +74,14 @@ const input = (step, name) => step.match(new RegExp(`^ {10}${name}:\\s*(.+?)\\s*
 const uses = (step, action) => (key(step, 'uses') || '').startsWith(`${action}@`)
 // A step that runs the browser tests, by the script or by Playwright's own command.
 const RUNS_THE_TESTS = /\btest:e2e\b|\bplaywright\s+test\b/
-const commands = step => step.split('\n').filter(line => !/^\s*echo\b/.test(line)).join('\n')
-const runsTheTests = step => /^\s*(?:- )?run:/m.test(step) && RUNS_THE_TESTS.test(commands(step))
+// What a step runs: its lines from `run:` on, without those that only print (a message may name
+// a command without running it).
+const commands = step => {
+  const lines = step.split('\n')
+  const at = lines.findIndex(line => /^ {6}(?:- | {2})run:/.test(line))
+  return at < 0 ? '' : lines.slice(at).filter(line => !/^\s*echo\b/.test(line)).join('\n')
+}
+const runsTheTests = step => RUNS_THE_TESTS.test(commands(step))
 
 /** What is wrong with the workflow as far as the shards go; an empty list when nothing is. */
 function problems(text) {
@@ -129,7 +135,9 @@ function problems(text) {
 
   // 6. The deploy.
   const publishers = Object.keys(jobs).filter(other => jobs[other].steps.some(step => uses(step, 'actions/upload-pages-artifact')))
-  for (const deploy of Object.keys(jobs).filter(other => jobs[other].steps.some(step => uses(step, 'actions/deploy-pages')))) {
+  const deploys = Object.keys(jobs).filter(other => jobs[other].steps.some(step => uses(step, 'actions/deploy-pages')))
+  if (!deploys.length) found.push('no job deploys with actions/deploy-pages: if the site is published another way, this check has to follow it')
+  for (const deploy of deploys) {
     for (const needed of [...publishers, name])
       if (!jobs[deploy].needs.includes(needed)) found.push(`"${deploy}" must need "${needed}"`)
   }
@@ -210,4 +218,6 @@ test('the check on the shards finds what it is there for', () => {
   one('needs: [build, browser-tests]', 'needs: [browser-tests]', /"deploy" must need "build"/)
   one('needs: [build, browser-tests]', 'needs:\n      - build', /"deploy" must need "browser-tests"/)
   assert.deepEqual(changed('needs: [build, browser-tests]', 'needs:\n      - build\n      - browser-tests'), [])
+  // A deploy this check does not know is not passed for one that needs the shards.
+  one('uses: actions/deploy-pages@v4', 'run: npx gh-pages -d dist/wingsearch', /no job deploys with actions\/deploy-pages/)
 })
