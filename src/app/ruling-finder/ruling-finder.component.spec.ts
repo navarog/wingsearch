@@ -73,10 +73,24 @@ describe('RulingFinderComponent', () => {
     expect(warm).toHaveBeenCalledTimes(1)
   })
 
-  it('offers examples that find a close ruling', () => {
+  // The examples are the first questions anybody asks here, so each has to be settled by the first
+  // ruling it shows. One of them used to be settled by its second, under a ruling that read like
+  // the opposite ("You may use a pink power during another player's turn after your last turn").
+  it('offers examples that the first ruling shown settles', () => {
+    const settledBy = [
+      'Bronzed Cowbird has an egg limit of 0 and cannot hold eggs.',
+      'A bird with a [star] nest counts as any and all nest types at all times',
+      'Players may look through the discard pile at any time.',
+    ]
     fixture = TestBed.createComponent(RulingFinderComponent)
-    fixture.componentInstance.examples.forEach(example =>
-      expect(finder.search(example).close).withContext(example).toBeTrue())
+    const examples = fixture.componentInstance.examples
+
+    expect(examples.length).toBe(settledBy.length)
+    examples.forEach((example, index) => {
+      const first = finder.search(example).hits[0]
+      expect(first.close).withContext(example).toBeTrue()
+      expect(first.entry.text.replace(/<[^>]*>/g, '')).withContext(example).toContain(settledBy[index])
+    })
   })
 
   it('shows the closest rulings for a question, and says they are rulings and not an answer', () => {
@@ -439,11 +453,13 @@ describe('RulingFinderComponent', () => {
     const el = open('')
     const input = document.createElement('input')
 
-    fixture.componentInstance.ask('Can I use a pink power on my own turn?', input)
+    fixture.componentInstance.ask('Can I look through the discard pile?', input)
     fixture.detectChanges()
-    expect(words(rulings(el)[0].querySelector('h3'))).toBe('Once between turns')
+    expect(fixture.componentInstance.examples).toContain('Can I look through the discard pile?')
+    expect(words(rulings(el)[0].querySelector('h3'))).toBe('Discard pile')
+    expect(words(el.querySelector('[role="status"]'))).toMatch(/closest rulings/)
     expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'],
-      { queryParams: { q: 'Can I use a pink power on my own turn?' }, replaceUrl: true })
+      { queryParams: { q: 'Can I look through the discard pile?' }, replaceUrl: true })
   })
 
   describe('on the way to a card and back', () => {

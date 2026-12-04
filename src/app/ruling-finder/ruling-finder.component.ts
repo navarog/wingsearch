@@ -76,10 +76,12 @@ export class RulingFinderComponent implements OnDestroy {
   // The widest general ruling reaches 315 cards; the rest are behind a button, as in the rulings view.
   readonly CARD_LIMIT = 8
 
+  // The first questions anybody asks here. Each is settled by the first ruling it shows: one about
+  // a card, one about a rule that many cards share, one about the game itself.
   readonly examples = [
     'Can the Bronzed Cowbird hold any eggs?',
     'Does a bird with a star nest count for a goal that asks for a bowl nest?',
-    'Can I use a pink power on my own turn?',
+    'Can I look through the discard pile?',
   ]
 
   readonly question = signal(this.data.question)
