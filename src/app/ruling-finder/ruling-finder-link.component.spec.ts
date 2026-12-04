@@ -141,8 +141,9 @@ describe('RulingFinderLinkComponent', () => {
     expect(opened[0].config.data).toEqual({ question: '' })
   })
 
-  // Two entries of the page with two questions, as a link to a fragment of the page would leave them.
-  // The router does not see Back between them as a move at all.
+  // Two entries of the page that differ only in the question. The page writes a question in place of
+  // its entry, so it never leaves two behind; should the history hold them all the same, the router
+  // sees no move between them, and the address service is what says the question is another.
   it('hands a changed question to the open dialog instead of opening another', () => {
     start('/rulings', PINK)
     bar.routerWrites(PINK)

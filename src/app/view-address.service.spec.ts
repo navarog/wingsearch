@@ -660,8 +660,9 @@ describe('ViewAddressService, for the rules question', () => {
       expect(analytics.pageAddress).toHaveBeenCalledOnceWith()
     })
 
-    // Two entries of the page, as a link to a fragment of it would leave them: the router has
-    // nothing to do, so nothing but this says that the question is another.
+    // Two entries of the page that differ only in the question. The page never leaves two behind (a
+    // question is written in place of its entry); should the history hold them all the same, the
+    // router has nothing to do, so nothing but this says that the question is another.
     it('say so when they reach another question on the same page, once the router has settled', () => {
       bar.routerWrites(PINK)
       address.ask('brown power')
