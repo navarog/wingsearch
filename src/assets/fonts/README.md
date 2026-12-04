@@ -4,6 +4,13 @@ Every font the site uses is a file in this folder. No page and no build asks ano
 font. Every file is openly licensed and may be redistributed. The table is read by
 `test/fonts.test.mjs`, so keep one row per file; the test also checks each SHA-256 against the file.
 
+The licence texts (`*.txt`) are served with the site, at `assets/fonts/`: the Open Font License
+and the Apache License ask that a copy of the licence goes wherever the font goes. The build
+copies every `.txt` of this folder, so keep that ending for licence texts only.
+`tools/card-pages/font-licences.test.mjs` checks the built site for them. Cardenio Modern has
+no text here: its licence (CC BY 4.0) asks for the credit and for the licence's text or its
+address, and the font file carries the credit and the address.
+
 | File | Font | Designer | Licence | Licence file | Source | Package | File in the package | SHA-256 |
 |---|---|---|---|---|---|---|---|---|
 | `CardenioModern-Bold.otf` | Cardenio Modern Bold | Nils Cordes | CC-BY-4.0 | | http://nilscordes.com/?page_id=564&lang=en | | | `8ae40976480c375b21db0451919523a83af55e15699bbcc763f7b77e554c57fb` |
@@ -42,7 +49,7 @@ font. Every file is openly licensed and may be redistributed. The table is read 
 | `pangolin-vietnamese-400-normal.woff2` | Pangolin, vietnamese | Kevin Burke | OFL-1.1 | `Pangolin-OFL.txt` | https://github.com/googlefonts/pangolin | `@fontsource/pangolin` 5.3.0 | `files/pangolin-vietnamese-400-normal.woff2` | `2328e1587c41ca9eb87ce06d28591be2259171aaee915dabfa6e666aa1336bc9` |
 | `pangolin-cyrillic-400-normal.woff2` | Pangolin, cyrillic | Kevin Burke | OFL-1.1 | `Pangolin-OFL.txt` | https://github.com/googlefonts/pangolin | `@fontsource/pangolin` 5.3.0 | `files/pangolin-cyrillic-400-normal.woff2` | `028b7dcd43d87fbc18089ef28938d4ba05e531122a4a1bf3d2589dac698148a4` |
 | `pangolin-cyrillic-ext-400-normal.woff2` | Pangolin, cyrillic-ext | Kevin Burke | OFL-1.1 | `Pangolin-OFL.txt` | https://github.com/googlefonts/pangolin | `@fontsource/pangolin` 5.3.0 | `files/pangolin-cyrillic-ext-400-normal.woff2` | `4a768d4d7e68f96ee982b90729731c2f96e9195e1fc6981d4de6b7fa9714be61` |
-| `material-icons.woff2` | Material Icons | Google | Apache-2.0 | `MaterialIcons-LICENSE.txt` | https://github.com/google/material-design-icons | `material-icons` 1.13.14 | `iconfont/material-icons.woff2` | `8265f64786397d6b832d1ca0aafdf149ad84e72759fffa9f7272e91a0fb015d1` |
+| `material-icons.woff2` | Material Icons, the icons the site uses | Google | Apache-2.0 | `MaterialIcons-LICENSE.txt` | https://github.com/google/material-design-icons | `material-icons` 1.13.14 | `iconfont/material-icons.woff2`, subset | `41bcb10135cbd4bcb71ebb6b2240542a887e8c7ec736abd7a8289903278d3c6f` |
 
 What each one is used for:
 
@@ -59,8 +66,8 @@ What each one is used for:
   below).
 - **Open Sans**, condensed to width 75: the power text and the flavour text on bird cards.
 - **Pangolin**: the card counts, the labels of the search form and the names of bonus cards.
-- **Material Icons**: the icons in buttons (close, cancel, gavel, help_outline, palette,
-  filter_alt).
+- **Material Icons**: the icons in the search form and on the close button of a card's dialog.
+  The file holds only those icons; see "The icon font" below.
 
 Japanese text is not covered by any of these and uses the visitor's system font, as before.
 
@@ -90,13 +97,15 @@ The ranges are Google's, read from the production build of the site as it was. F
 (latin-ext, math, symbols) Google's range is a few code points wider than the range in the
 package's own stylesheet, which is why the packages' stylesheets are not used.
 
-- **Jost, Pangolin, Material Icons**: the packages' files, unchanged. Ten of the twelve are files
-  the site's pages requested from Google in one of its twelve languages, and those ten are
-  byte for byte what Google served. (The two `jost-ukrainian` files are not package files;
-  they are described in their own section below.)
+- **Jost, Pangolin**: the packages' files, unchanged. Nine of the eleven are files the site's
+  pages requested from Google in one of its twelve languages, and those nine are byte for byte
+  what Google served. (The two `jost-ukrainian` files are not package files; they are described in
+  their own section below.)
 - **Material Icons** comes from `material-icons`, not from `@fontsource/material-icons`: the file
   is the same in both, but the Fontsource package labels it OFL-1.1, and the font is published
-  under the Apache License 2.0, which is the licence `material-icons` carries.
+  under the Apache License 2.0, which is the licence `material-icons` carries. The package's
+  file is byte for byte what Google served. The file here is made from it and holds only the
+  icons the site uses; see "The icon font" below.
 - **Open Sans**: Google serves this family at width 75 as static files, made from the variable
   font. No package has those: the packages carry width 100, or the variable font with both its
   axes, which is 83 kB for Latin where the static file is 19 kB. So the twenty files here are
@@ -122,16 +131,15 @@ pyftsubset Yellowtail-Regular.ttf --flavor=woff2 --layout-features='*' --name-ID
   --notdef-outline --output-file=Yellowtail-Regular.woff2 --unicodes="$LATIN"
 ```
 
-The other four families, in an empty folder, with fontTools 4.69.1 and brotli 1.2.1. Run again,
-this gives the same 32 files byte for byte:
+Jost, Pangolin and Open Sans, in an empty folder, with fontTools 4.69.1 and brotli 1.2.1. Run
+again, this gives the same 31 files byte for byte:
 
 ```sh
-for p in @fontsource-variable/jost@5.3.0 @fontsource-variable/open-sans@5.3.0 @fontsource/pangolin@5.3.0 material-icons@1.13.14; do
+for p in @fontsource-variable/jost@5.3.0 @fontsource-variable/open-sans@5.3.0 @fontsource/pangolin@5.3.0; do
   mkdir -p "pkg/$p" && tar -xzf "$(npm pack --silent "$p")" -C "pkg/$p"
 done
 cp pkg/@fontsource-variable/jost@5.3.0/package/files/*.woff2 .
 cp pkg/@fontsource/pangolin@5.3.0/package/files/*.woff2 .
-cp pkg/material-icons@1.13.14/package/iconfont/material-icons.woff2 .
 for f in pkg/@fontsource-variable/open-sans@5.3.0/package/files/open-sans-*-wdth-*.woff2; do
   fonttools varLib.instancer "$f" wdth=75 wght=400 --update-name-table --no-overlap-flag --no-recalc-timestamp \
     -o "$(basename "$f" | sed 's/-wdth-/-wdth75-400-/')"
@@ -198,3 +206,53 @@ If a later Jost has these letters itself, drop the two files and their two rules
 stand before the `cyrillic` ones so that the designer's own letters would already be the ones
 drawn, and `test/fonts.test.mjs` fails as soon as another Jost file has a glyph for one of
 them.
+
+## The icon font
+
+`material-icons.woff2` is a made file. The package's file holds 2,189 icons in 128,352 bytes,
+and every visitor downloaded all of it for the few icons the site draws. The file here holds
+those icons and nothing else, in 1,300 bytes.
+
+The font is published under the Apache License 2.0, which asks that a changed file says it was
+changed. **This file is changed from the package's file**: every icon that is not in the list
+below was removed, together with the names and the code points (U+E000 and up) that called the
+icons. What is kept is copied as it was: the outlines, sizes and spacing of the listed icons,
+and the rule that turns each of their names into the icon. So each icon is drawn exactly as the
+package's file draws it. The file is served without this README, so it says the same about
+itself in its name table (the description, the licence and the licence's address).
+
+The icons in the file: `cancel`, `close`, `filter_alt`, `gavel`, `help_outline`, `palette`.
+
+They are listed, one name per line, in `material-icons.list`, and the file is made from that
+list. A page draws an icon by writing its name (`<mat-icon>close</mat-icon>`). A name the file
+does not have is not drawn as an icon: the visitor sees its letters, or gaps. So
+`test/icon-font.test.mjs` fails when a template asks for an icon that is not in the list, when a
+listed icon is no longer used, and when the file does not hold exactly the list; and
+`e2e/icons.spec.ts` checks in a browser that each listed icon is drawn as one glyph of this font.
+The first of those reads an icon from the text of a `<mat-icon>` (also one that closes itself,
+`<mat-icon ... />`), from its `fontIcon`, and from an element with a plain
+`class="material-icons"`. Anything else that reaches the font (the class put on at run time, the
+family named in a style or a stylesheet) it reports, because it cannot tell which icon that
+draws. So write an icon as `<mat-icon>name</mat-icon>`.
+
+To add an icon, add its name to `material-icons.list` (the names are the ones in the package's
+`index.d.ts`) and make the file again, with fontTools 4.69.1 and brotli 1.2.1 as above
+(`scripts/requirements.txt` pins them, and the script refuses other versions):
+
+```sh
+dir=$(mktemp -d) && (cd "$dir" && tar -xzf "$(npm pack --silent material-icons@1.13.14)")
+scripts/fonts/subset-material-icons.py "$dir/package/iconfont/material-icons.woff2"
+```
+
+The first line fetches the package into a temporary folder, so that nothing is left in the
+repository; run both from the repository's root. Run again, this gives the same file byte for
+byte. The script checks that it was given the
+package's file, writes `material-icons.woff2`, and puts the file's SHA-256 into the table above
+and the icons' names into the line above. With `--check` it writes nothing and says whether the
+file here is the one it would make.
+
+The file keeps its address when its content changes, and GitHub Pages lets a browser keep a file
+for ten minutes. So for up to ten minutes after a deploy that adds an icon, a browser that
+loaded the site just before it, and runs without the service worker, can show the new icon's
+name in letters. The service worker fetches a file again when its content is not the one the
+new version lists, so its visitors get the new font together with the new pages.

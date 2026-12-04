@@ -24,6 +24,8 @@
 // before every other rule: `.material-icons` must not move behind a rule of the same weight.
 
 // Material Icons: the font, and the class Angular Material's <mat-icon> puts on its element.
+// The file holds only the icons listed in assets/fonts/material-icons.list; an icon that is not
+// there is drawn as the letters of its name (see "The icon font" in assets/fonts/README.md).
 @font-face {
     font-family: 'Material Icons';
     font-style: normal;

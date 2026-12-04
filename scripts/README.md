@@ -2,11 +2,11 @@
 
 Everything here is a maintainer tool. None of it runs during `npm start`, `npm run
 build-pages`, or in CI — the app ships the committed JSON under `src/assets/data/` and, from
-`fonts/`, two committed font files, and those committed files are the only contract between
-this directory and the app. So a broken script
-here cannot break the site, and nothing here needs to be fast, hermetic, or free. The one
-exception is `images/index-extra-assets.sh`, which CI runs into a temp file to check that
-it still reproduces the committed `extra-assets.json`.
+`fonts/`, three committed font files (the icon font and the two with Jost's Ukrainian letters),
+and those committed files are the only contract between this directory and the app. So a
+broken script here cannot break the site, and nothing here needs to be fast, hermetic, or
+free. The one exception is `images/index-extra-assets.sh`, which CI runs into a temp file to
+check that it still reproduces the committed `extra-assets.json`.
 
 Python 3.12, dependencies in [requirements.txt](requirements.txt):
 
@@ -147,15 +147,33 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 | `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack) from the `.webp` files; checked in CI by `test/extra-assets.test.mjs` |
 | `ai-bird-art/` | generated art experiment; has its own `requirements.txt` |
 
-## [fonts/](fonts/) — the letters Jost does not have
+## [fonts/](fonts/) — the icon font, and the letters Jost does not have
+
+`subset-material-icons.py` makes `src/assets/fonts/material-icons.woff2`: Material Icons with
+only the icons listed in `src/assets/fonts/material-icons.list`, which are the ones the site
+draws. To add an icon, add its name to the list and run it on the package's file, from the
+repository's root (the package goes into a temporary folder, so nothing is left in the tree):
+
+```bash
+dir=$(mktemp -d) && (cd "$dir" && tar -xzf "$(npm pack --silent material-icons@1.13.14)")
+scripts/fonts/subset-material-icons.py "$dir/package/iconfont/material-icons.woff2"
+scripts/fonts/subset-material-icons.py --check "$dir/package/iconfont/material-icons.woff2"   # write nothing, compare
+```
+
+It needs the `fonttools` and `brotli` of `requirements.txt`, at exactly those versions, so that
+the same list always gives the same file, byte for byte; it stops if it finds others. It also
+writes the file's SHA-256 and the icons' names into `src/assets/fonts/README.md`, which says
+what the file is and how it differs from the package's. `test/icon-font.test.mjs` fails when a
+template asks for an icon that is not in the list, or the file does not hold exactly the list.
 
 `jost-ukrainian.py` makes `src/assets/fonts/jost-ukrainian-wght-normal.woff2` and
 `-italic.woff2`: the six Ukrainian letters Є І Ї є і ї, which Jost lacks, made from Jost's own
-glyphs (І і Ї ї are its I i Ï ï, Є є are its Э э turned half a turn). It reads the files of the `@fontsource-variable/jost` package from a folder
-you give it and fetches nothing. Run with the pinned fontTools and brotli it gives the same two
-files byte for byte, and `test/fonts.test.mjs` compares the committed files with the SHA-256
-their README rows carry. What each letter is made of, the licence's conditions and the two
-commands are in [src/assets/fonts/README.md](../src/assets/fonts/README.md).
+glyphs (І і Ї ї are its I i Ï ï, Є є are its Э э turned half a turn). It reads the files of the
+`@fontsource-variable/jost` package from a folder you give it and fetches nothing. Run with the
+same pinned fontTools and brotli it gives the same two files byte for byte, and
+`test/fonts.test.mjs` compares the committed files with the SHA-256 their README rows carry.
+What each letter is made of, the licence's conditions and the two commands are in
+[src/assets/fonts/README.md](../src/assets/fonts/README.md).
 
 ## [search/](search/) — the typo set
 

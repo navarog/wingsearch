@@ -55,6 +55,11 @@
                 "input": "src/assets",
                 "output": "assets"
               },
+              {
+                "glob": "fonts/*.txt",
+                "input": "src/assets",
+                "output": "assets"
+              },
               "src/manifest.webmanifest"
             ],
             "styles": [
