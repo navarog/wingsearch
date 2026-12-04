@@ -404,9 +404,9 @@ describe('ViewAddressService', () => {
     it('has nothing of the list\'s view in its address, and Back finds the list as it was left', () => {
       const address = open()
       address.show(changed(address, view => view.query.fanArt = true))
-      // The link in the list: the router pushes /daily.
+      // The link in the list: the router pushes /birdle.
       bar.routerWrites('')
-      routerEvents.next(new NavigationEnd(2, '/daily', '/daily'))
+      routerEvents.next(new NavigationEnd(2, '/birdle', '/birdle'))
 
       expect(bar.entries).toEqual(['', '?fanart=on', ''])
       expect(address.current).toEqual({ query: defaultQuery(), language: 'en' })
@@ -425,7 +425,7 @@ describe('ViewAddressService', () => {
       routerEvents.next(new NavigationEnd(2, '/card/182', '/card/182'))
       expect(bar.search()).toBe('?find=heron')
       bar.routerWrites('')
-      routerEvents.next(new NavigationEnd(3, '/daily', '/daily'))
+      routerEvents.next(new NavigationEnd(3, '/birdle', '/birdle'))
 
       expect(bar.search()).toBe('')
       expect(address.current.query.main).toBe('')

@@ -246,7 +246,7 @@ test.describe('the daily puzzle', () => {
     const lost = lostRequests(context, guard, baseURL)
     guard.mayFail.push(/\/assets\/cards\/birds\/\d+\.webp$/)
     const response = await openDaily(page)
-    expect(response.status(), 'the answer to /daily without a connection').toBe(200)
+    expect(response.status(), 'the answer to /birdle without a connection').toBe(200)
     expect(response.fromServiceWorker(), 'answered by the service worker').toBe(true)
     // The worker answers with the list's page, whose title is the list's; the app puts the puzzle's there.
     await expect(page).toHaveTitle(DAILY_TITLE)

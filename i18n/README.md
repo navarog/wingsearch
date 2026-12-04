@@ -125,7 +125,7 @@ The seven Fan Art rows are not printed on a card either: they label the site's o
 
 The five cookie banner rows label the banner a first-time visitor sees and the footer link that brings it back.
 
-The rows from `Guess today's bird` to `Start guessing` are the page of Birdle, the site's daily puzzle (`/daily`): the line under its name, its buttons, the sentences that say how a guess compares with the bird of the day, the results sheet and the how-to-play sheet. A few things to know when translating them:
+The rows from `Guess today's bird` to `Start guessing` are the page of Birdle, the site's daily puzzle (`/birdle`): the line under its name, its buttons, the sentences that say how a guess compares with the bird of the day, the results sheet and the how-to-play sheet. A few things to know when translating them:
 
 * A word in braces, such as `{n}` in `Guess {n} of {limit}` or `{set}` in `Today's bird is from: {set}`, is filled in by the site. Keep it exactly as it is, braces included, wherever it belongs in your sentence.
 * The one-word rows in small letters (`forest`, `seed`, `bowl`, `brown`, `no nest`, `any food` …) are read out by a screen reader inside a sentence like `Habitat: forest, wetland. A match.`, and the five colours are also printed on a small tile, so keep them short.

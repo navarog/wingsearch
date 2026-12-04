@@ -10,7 +10,7 @@ import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import {
   SITE, loadCards, describeCard, renderPage, renderSitemap, renderRobots, escapeHtml, markersToWords, cardUrl,
-  PREVIEW, previewFile, previewUrl, renderDailyPage, DAILY_URL, DAILY_NAME, DAILY_TITLE, DAILY_DESCRIPTION,
+  PREVIEW, previewFile, previewUrl, renderDailyPage, DAILY_FILE, DAILY_URL, DAILY_NAME, DAILY_TITLE, DAILY_DESCRIPTION,
 } from './card-pages.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
@@ -143,13 +143,14 @@ test('a shell the generator does not recognise is an error, not a silent copy', 
   assert.throws(() => renderPage(SHELL.replace(/<meta property="og:image" [^>]*>/, ''), info), /og:image/)
 })
 
-// /daily is a route of the app; without a file of its own Pages would answer it with status 404.
+// /birdle is a route of the app; without a file of its own Pages would answer it with status 404.
 test('the daily puzzle has a page with its own head tags, and it names no bird', () => {
   const html = renderDailyPage(SHELL)
-  assert.equal(DAILY_URL, 'https://navarog.github.io/wingsearch/daily')
+  assert.equal(DAILY_URL, 'https://navarog.github.io/wingsearch/birdle')
+  assert.equal(DAILY_FILE, 'birdle.html')
   assert.ok(html.includes(`<title>${escapeHtml(DAILY_TITLE)}</title>`), 'title')
-  assert.match(html, /<link rel="canonical" href="https:\/\/navarog\.github\.io\/wingsearch\/daily">/)
-  assert.match(html, /<meta property="og:url" content="https:\/\/navarog\.github\.io\/wingsearch\/daily">/)
+  assert.match(html, /<link rel="canonical" href="https:\/\/navarog\.github\.io\/wingsearch\/birdle">/)
+  assert.match(html, /<meta property="og:url" content="https:\/\/navarog\.github\.io\/wingsearch\/birdle">/)
   assert.ok(html.includes(`<meta name="description" content="${escapeHtml(DAILY_DESCRIPTION)}">`), 'description')
   assert.ok(html.includes(`<meta property="og:description" content="${escapeHtml(DAILY_DESCRIPTION)}">`), 'og:description')
   // The puzzle's name heads the page and its link preview, and the line under it says what it is.

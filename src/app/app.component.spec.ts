@@ -104,7 +104,7 @@ describe('AppComponent', () => {
     })
   })
 
-  // Birdle, the daily puzzle, is a page of its own at /daily: the shell shows it in place of the search
+  // Birdle, the daily puzzle, is a page of its own at /birdle: the shell shows it in place of the search
   // panel and the list, and fetches its code when the address first asks for it.
   describe('the daily puzzle', () => {
     let router: Router
@@ -112,7 +112,7 @@ describe('AppComponent', () => {
 
     beforeEach(() => {
       router = TestBed.inject(Router)
-      router.resetConfig([{ path: 'daily', component: AppComponent }, { path: 'card/:id', component: AppComponent }])
+      router.resetConfig([{ path: 'birdle', component: AppComponent }, { path: 'card/:id', component: AppComponent }])
       load = spyOn(component, 'loadDaily')
       fixture.detectChanges()
     })
@@ -129,8 +129,8 @@ describe('AppComponent', () => {
       expect(fixture.nativeElement.querySelector('.daily-wait')).toBeNull()
     })
 
-    it('takes the place of the search panel and the list at /daily, with its own tab title', async () => {
-      await router.navigateByUrl('/daily')
+    it('takes the place of the search panel and the list at /birdle, with its own tab title', async () => {
+      await router.navigateByUrl('/birdle')
       fixture.detectChanges()
       expect(component.onDaily()).toBe(true)
       expect(load).toHaveBeenCalledTimes(1)
@@ -142,8 +142,8 @@ describe('AppComponent', () => {
       expect(TestBed.inject(Title).getTitle()).toBe(DAILY_TITLE)
     })
 
-    it('gives the list back, and its title, when the address leaves /daily', async () => {
-      await router.navigateByUrl('/daily')
+    it('gives the list back, and its title, when the address leaves /birdle', async () => {
+      await router.navigateByUrl('/birdle')
       await router.navigateByUrl('/card/182')
       fixture.detectChanges()
       expect(component.onDaily()).toBe(false)
@@ -153,7 +153,7 @@ describe('AppComponent', () => {
     })
 
     it('says so when its code cannot be fetched, and offers to try again', async () => {
-      await router.navigateByUrl('/daily')
+      await router.navigateByUrl('/birdle')
       component.dailyFailed.set(true)
       fixture.detectChanges()
       const wait: HTMLElement = fixture.nativeElement.querySelector('.daily-wait')
@@ -164,9 +164,11 @@ describe('AppComponent', () => {
 
     it('names no bird in its title', () => {
       expect(DAILY_TITLE).toBe('Birdle – a daily Wingspan puzzle | Wingsearch')
-      expect(isDailyUrl('/daily')).toBe(true)
-      expect(isDailyUrl('/daily?x=1')).toBe(true)
-      expect(isDailyUrl('/dailyx')).toBe(false)
+      expect(isDailyUrl('/birdle')).toBe(true)
+      expect(isDailyUrl('/birdle?x=1')).toBe(true)
+      expect(isDailyUrl('/birdlex')).toBe(false)
+      // Where the puzzle was while it was being built. It is no address of the site.
+      expect(isDailyUrl('/daily')).toBe(false)
       expect(isDailyUrl('/card/5')).toBe(false)
       expect(isDailyUrl('/')).toBe(false)
     })
@@ -201,8 +203,8 @@ describe('AppComponent, started at an address', () => {
     return { fixture, load }
   }
 
-  it('has the puzzle\'s tab title and fetches its code at /daily, with no navigation to tell it', () => {
-    const { fixture, load } = startAt('/daily', HOME_TITLE)
+  it('has the puzzle\'s tab title and fetches its code at /birdle, with no navigation to tell it', () => {
+    const { fixture, load } = startAt('/birdle', HOME_TITLE)
     expect(fixture.componentInstance.onDaily()).toBe(true)
     expect(TestBed.inject(Title).getTitle()).toBe(DAILY_TITLE)
     expect(load).toHaveBeenCalledTimes(1)

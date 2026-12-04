@@ -6,8 +6,8 @@
 //   - /wingsearch redirects to /wingsearch/, and a directory serves its index.html;
 //   - a path with no file behind it, no extension and no slash at its end gets the file of that
 //     name with `.html` after it, with status 200, when the site has one. That is how
-//     /wingsearch/card/<id> and /wingsearch/daily are answered on Pages: with card/<id>.html, the
-//     card's own page, and daily.html, the daily puzzle's (tools/card-pages writes both);
+//     /wingsearch/card/<id> and /wingsearch/birdle are answered on Pages: with card/<id>.html, the
+//     card's own page, and birdle.html, the daily puzzle's (tools/card-pages writes both);
 //   - any other path with no file behind it gets 404.html with status 404. 404.html is a copy of
 //     index.html, and the app routes on the address bar, so such an address still opens the app.
 //

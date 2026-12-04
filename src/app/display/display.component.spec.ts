@@ -205,7 +205,7 @@ describe('DisplayComponent, a card that has closed', () => {
     it(`leads nowhere when ${kind} closes because the address has left the card`, () => {
       router.url = '/card/182'
       card$.next(card)
-      router.url = '/daily'
+      router.url = '/birdle'
       close(id)
       expect(router.navigate).not.toHaveBeenCalled()
     })

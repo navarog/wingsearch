@@ -15,7 +15,7 @@ describe('daily share text', () => {
       '🟩⬛⬛⬛⬛⬛🟩',
       '🟩🟨🟩⬛⬛🟨⬛',
       '🟩🟩🟩🟩🟩🟩🟩',
-      'https://navarog.github.io/wingsearch/daily',
+      'https://navarog.github.io/wingsearch/birdle',
     ].join('\n'))
   })
 
@@ -47,7 +47,7 @@ describe('daily share text', () => {
     })
     expect(pool.length).toBe(557)
     // The address is the page's own and carries nothing: no query string, no number, no bird.
-    expect(DAILY_URL).toBe('https://navarog.github.io/wingsearch/daily')
+    expect(DAILY_URL).toBe('https://navarog.github.io/wingsearch/birdle')
     expect(answerOf(birdCards, 1)).toBeDefined()
   })
 })

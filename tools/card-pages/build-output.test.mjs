@@ -29,7 +29,7 @@ const pages = cards.map(card => {
   const file = join('card', `${card.id}.html`)
   return { card, html: existsSync(join(dist, file)) ? read(file) : '' }
 })
-// The daily puzzle's page, /daily. Empty when missing, like a card page.
+// The daily puzzle's page, /birdle. Empty when missing, like a card page.
 const daily = existsSync(join(dist, DAILY_FILE)) ? read(DAILY_FILE) : ''
 const first = (html, pattern) => (html.match(pattern) || [])[1] ?? ''
 
@@ -61,7 +61,7 @@ test('titles and descriptions are unique', () => {
   assert.equal(new Set(descriptions).size, descriptions.length)
 })
 
-// /daily is a route of the app. Pages serves daily.html for it with status 200; without the file
+// /birdle is a route of the app. Pages serves birdle.html for it with status 200; without the file
 // the address is answered from 404.html with status 404, as every card's address once was.
 test('the daily puzzle has a page of its own, with its own title, address and description', () => {
   assert.ok(daily, `${DAILY_FILE} exists`)
@@ -70,6 +70,12 @@ test('the daily puzzle has a page of its own, with its own title, address and de
   assert.ok(daily.includes(`<meta property="og:url" content="${DAILY_URL}">`), 'og:url')
   assert.match(daily, /<app-root>\s*<article class="card-summary" lang="en">\s*<h1>Birdle<\/h1>\s*<p>Guess today&#39;s bird<\/p>/)
   assert.equal(unescape(first(daily, /<meta property="og:title" content="([^"]*)">/)), DAILY_TITLE)
+  // The address is /birdle. Nothing is kept for /daily, where the puzzle was while it was being
+  // built: without a file, Pages answers that address from 404.html, as any address the site
+  // does not have.
+  assert.equal(DAILY_URL, 'https://navarog.github.io/wingsearch/birdle')
+  assert.ok(!existsSync(join(dist, 'daily.html')), 'the build has a page for /daily')
+  assert.ok(!read('sitemap.xml').includes('/wingsearch/daily'), 'the sitemap lists /daily')
   assert.equal(daily.split('<title>').length - 1, 1)
   assert.equal(daily.split('<meta name="description"').length - 1, 1)
   assert.equal(daily.split('<meta property="og:description"').length - 1, 1)
@@ -102,8 +108,8 @@ test('the daily puzzle\'s page names no bird and no card\'s preview picture', ()
   const added = unescape(daily.split('\n').filter(line => !shellLines.has(line)).join('\n')).toLowerCase()
   assert.ok(added.includes('guess today'), 'the page has its own lines')
   for (const card of cards.filter(c => c['Common name'])) {
-    assert.ok(!added.includes(card['Common name'].toLowerCase()), `daily.html names ${card['Common name']}`)
-    assert.ok(!added.includes(card['Scientific name'].toLowerCase()), `daily.html names ${card['Scientific name']}`)
+    assert.ok(!added.includes(card['Common name'].toLowerCase()), `${DAILY_FILE} names ${card['Common name']}`)
+    assert.ok(!added.includes(card['Scientific name'].toLowerCase()), `${DAILY_FILE} names ${card['Scientific name']}`)
   }
 })
 
@@ -122,7 +128,7 @@ test('robots.txt points at the sitemap', () => {
 // Every relative src/href resolves against <base href>, exactly as the browser resolves it.
 test('no page links to a file the build does not have', () => {
   const checked = new Set()
-  for (const { card, html } of [...pages, { card: { id: 'index' }, html: shell }, { card: { id: 'daily' }, html: daily }]) {
+  for (const { card, html } of [...pages, { card: { id: 'index' }, html: shell }, { card: { id: 'birdle' }, html: daily }]) {
     for (const [, ref] of html.matchAll(/\s(?:src|href)="([^"]*)"/g)) {
       if (/^(https?:|data:|#|mailto:)/.test(ref)) continue
       const path = new URL(ref, 'https://example.invalid' + base).pathname
@@ -167,26 +173,26 @@ test('404.html is still the app shell, so unknown paths still load the app', () 
 // The service worker answers every navigation with its cached index.html. The card pages must not
 // be in its manifest: 808 prefetched copies of the shell would be pointless, and it is the shell
 // in ngsw.json that has to match the one this build deploys. The daily puzzle's page is the same
-// case: /daily is a navigation, so the worker answers it from index.html, with or without a
+// case: /birdle is a navigation, so the worker answers it from index.html, with or without a
 // connection, and the app shows the puzzle from the address.
 test('the service worker manifest knows index.html and none of the card pages', () => {
   const ngsw = JSON.parse(read('ngsw.json'))
   const urls = [...Object.keys(ngsw.hashTable), ...ngsw.assetGroups.flatMap(g => g.urls)]
   assert.ok(urls.some(u => u.endsWith('/index.html')))
-  assert.deepEqual(urls.filter(u => /\/card\/|\/preview\/|sitemap\.xml|robots\.txt|daily\.html/.test(u)), [])
+  assert.deepEqual(urls.filter(u => /\/card\/|\/preview\/|sitemap\.xml|robots\.txt|birdle\.html|daily\.html/.test(u)), [])
 })
 
 // What the worker must have for the puzzle to open without a connection: its code, which is a
 // script of the build like any other and so in the group the worker fetches by itself, and a
-// navigation to /daily not being one of the addresses the worker leaves to the network.
-test('the service worker fetches the daily puzzle\'s code by itself and answers /daily as a navigation', () => {
+// navigation to /birdle not being one of the addresses the worker leaves to the network.
+test('the service worker fetches the daily puzzle\'s code by itself and answers /birdle as a navigation', () => {
   const ngsw = JSON.parse(read('ngsw.json'))
   const puzzle = readdirSync(dist).filter(name => name.endsWith('.js') && read(name).includes('app-daily-page'))
   const app = ngsw.assetGroups.find(group => group.name === 'app')
   assert.equal(app.installMode, 'prefetch')
   assert.ok(app.urls.includes(`${base}${puzzle[0]}`), `${puzzle[0]} is not in the worker's app group`)
   const navigable = url => ngsw.navigationUrls.every(({ positive, regex }) => new RegExp(regex).test(url) === positive)
-  assert.ok(navigable(`${base}daily`), '/daily is not an address the worker answers from index.html')
+  assert.ok(navigable(`${base}birdle`), '/birdle is not an address the worker answers from index.html')
   assert.ok(navigable(`${base}card/5`), 'a card is, as before')
 })
 

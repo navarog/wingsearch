@@ -12,7 +12,7 @@ import { DAILY_NAME } from './daily-route'
 export const SQUARE: Record<Verdict, string> = { hit: '🟩', near: '🟨', miss: '⬛' }
 
 /** The page's address on the live site. The share text names it, whatever host a copy is opened from. */
-export const DAILY_URL = 'https://navarog.github.io/wingsearch/daily'
+export const DAILY_URL = 'https://navarog.github.io/wingsearch/birdle'
 
 export interface ShareInput {
   number: number

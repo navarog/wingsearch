@@ -8,7 +8,7 @@ import {
 } from './daily'
 import { test, expect, expectPath, openFilters, searchBox, tiles } from './fixtures'
 
-// Birdle, the daily puzzle at /daily: played through the way a visitor plays it, at
+// Birdle, the daily puzzle at /birdle: played through the way a visitor plays it, at
 // both sizes, with the page's clock held at a day so the bird is known. The guard of fixtures.ts
 // is on every page, so each test also fails on an error, a failed request or a request to another
 // host.
@@ -20,7 +20,7 @@ const NAME = ANSWER['Common name']
 const SQUARES = /^(🟩|🟨|⬛){7}$/u
 /** The link on the list, as a screen reader names it: the puzzle's name, what it is, and what the link does. */
 const LINK = 'Birdle Guess today\'s bird Play'
-const ADDRESS = 'https://navarog.github.io/wingsearch/daily'
+const ADDRESS = 'https://navarog.github.io/wingsearch/birdle'
 
 /** The bird's own picture, in any of the picture packs: the one request that tells which bird it is. */
 const pictureOf = (bird: { id: number }) => new RegExp(`/assets/cards/birds[^/]*/${bird.id}\\.webp`)
@@ -47,6 +47,27 @@ test('the built page answers with status 200 and is called Birdle: in the tab, a
   await expect(page.locator('app-daily-page .what')).toHaveText('Guess today\'s bird')
   await expect(page.locator('.number')).toHaveText(`No. ${TODAY}`)
 })
+
+// While it was being built the puzzle was at /daily. It was never public there, and nothing is kept
+// for that address: it does what any address does that the site has no page and no route for. The
+// host answers with 404.html, which is the app; the router finds no route, says so in the console,
+// and the app shows the list at the site's own address.
+for (const path of ['daily', 'no-such-page']) {
+  test(`/${path} is no address of the site: the list opens, at the site's own address`, async ({ page, guard }) => {
+    guard.maySay.push(new RegExp(`NG04002: '${path}'`))
+    const response = await page.goto(path)
+    expect(response.status()).toBe(404)
+    await expect(tiles(page).first()).toBeVisible()
+    await expectPath(page, '')
+    await expect(page).toHaveTitle('Wingsearch - Wingspan cards search')
+    await expect(page.locator('app-daily-page')).toHaveCount(0)
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    // The puzzle is one click away, at its own address.
+    await page.getByRole('link', { name: LINK, exact: true }).click()
+    await expectPath(page, 'birdle')
+    await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
+  })
+}
 
 test('a first visit is shown how to play, and the cookie question is on the page', async ({ page }) => {
   await openDaily(page, at(), { keepHelp: true })
@@ -115,7 +136,7 @@ test('a whole game is won by keyboard alone, from the first key to the share but
   await expect(page.locator('.said')).toContainText('Habitat: ')
 
   // Nothing so far has told which bird it is: not the address, not the title, not a request.
-  await expectPath(page, 'daily')
+  await expectPath(page, 'birdle')
   expect(new URL(page.url()).search).toBe('')
   await expect(page).toHaveTitle(DAILY_TITLE)
   expect(guard.requests.filter(url => pictureOf(ANSWER).test(url)), 'requests for the day\'s bird\'s picture before the end').toEqual([])
@@ -146,7 +167,7 @@ test('a whole game is won by keyboard alone, from the first key to the share but
 
   // The game never wrote to the address, the title stayed the page's own, and nothing typed went
   // into any request: the guess box is not the site's search.
-  await expectPath(page, 'daily')
+  await expectPath(page, 'birdle')
   expect(new URL(page.url()).search).toBe('')
   await expect(page).toHaveTitle(DAILY_TITLE)
   const typed = [first, second, NAME].map(name => encodeURIComponent(name.split(' ')[0]).toLowerCase())
@@ -274,7 +295,7 @@ test('the list links to the puzzle, and Back returns to the list as it was left'
   await page.getByRole('link', { name: LINK, exact: true }).click()
   await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
   // The puzzle's address is the one people share: it carries nothing of the list's search.
-  await expectPath(page, 'daily')
+  await expectPath(page, 'birdle')
   expect(new URL(page.url()).search).toBe('')
   await expect(page).toHaveTitle(DAILY_TITLE)
   await expect(tiles(page)).toHaveCount(0)
@@ -286,7 +307,7 @@ test('the list links to the puzzle, and Back returns to the list as it was left'
   await expectPath(page, `card/${ANSWER.id}`)
   await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText(NAME)
   await page.goBack()
-  await expectPath(page, 'daily')
+  await expectPath(page, 'birdle')
   await expect(page.getByRole('dialog')).toHaveCount(0)
   await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
 
@@ -298,7 +319,7 @@ test('the list links to the puzzle, and Back returns to the list as it was left'
   await expect(page.locator('app-daily-page')).toHaveCount(0)
 
   await page.goForward()
-  await expectPath(page, 'daily')
+  await expectPath(page, 'birdle')
   await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
   // "All cards" leads to the list.
   await page.locator('.daily a.back').click()
@@ -353,7 +374,7 @@ test(waysOut, async ({ page, isMobile }) => {
     await expectPath(page, `card/${ANSWER.id}`)
     await expect(cardPage.locator('h1')).toHaveText(NAME)
     await page.goBack()
-    await expectPath(page, 'daily')
+    await expectPath(page, 'birdle')
     await expect(page.getByRole('dialog')).toHaveCount(0)
     expect(await held(), 'the list\'s width at the puzzle').toBe('')
   }
@@ -749,7 +770,7 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       // The link leads to the puzzle, where the question is still to be answered.
       await page.getByRole('link', { name: LINK, exact: true }).click()
       await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
-      await expectPath(page, 'daily')
+      await expectPath(page, 'birdle')
       await expect(question(page)).toHaveCount(1)
     })
   }
@@ -895,7 +916,7 @@ test('every word and mark of the page is drawn in a font the site serves', async
 // one more whole number, and nothing else. The analytics hosts are answered by the stand-in for
 // the tag (analytics-stand-in.ts), so nothing reaches Google.
 test.describe('what Analytics is told', () => {
-  const PAGE = 'http://127.0.0.1/wingsearch/daily'
+  const PAGE = 'http://127.0.0.1/wingsearch/birdle'
   const ALLOWED = ['v', 'tid', 'en', 'dl', 'dr', 'dt', 'ul', 'ep.category', 'ep.label', 'ep.heard',
     'epn.puzzle_number', 'epn.guess_number', 'epn.guesses']
 
@@ -1074,7 +1095,7 @@ test.describe('what Analytics is told', () => {
   test('is given the puzzle\'s plain address when a link to it carries a search', async ({ browser, baseURL }) => {
     const told = await visitor(browser, baseURL, 'granted', ZONE)
     const { page } = told
-    await openDaily(page, at(), { path: 'daily?find=heron&utm_source=flyer' })
+    await openDaily(page, at(), { path: 'birdle?find=heron&utm_source=flyer' })
     // The puzzle keeps nothing of the list's view in its address; a campaign's tag stays.
     await expect.poll(() => new URL(page.url()).search).toBe('?utm_source=flyer')
     await expect.poll(() => said(told)).toEqual(['page_view', `puzzle_view puzzle_number=${TODAY}`])

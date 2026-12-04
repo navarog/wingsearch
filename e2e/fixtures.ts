@@ -15,6 +15,11 @@ export interface SiteGuard {
    * a connection and the service worker has not kept. Empty unless a test adds to it.
    */
   mayFail: RegExp[]
+  /**
+   * Console errors a test expects: what the router says of an address the app has no route for.
+   * Empty unless a test adds to it.
+   */
+  maySay: RegExp[]
 }
 
 /** True for an address the browser has to ask a server for (not `data:`, `blob:` or `about:`). */
@@ -36,7 +41,7 @@ export const test = base.extend<{ guard: SiteGuard }>({
     const origin = new URL(baseURL).origin
     const own = (url: string) => url.startsWith(origin)
     const problems: string[] = []
-    const guard: SiteGuard = { blockedAnalytics: [], requests: [], mayFail: [] }
+    const guard: SiteGuard = { blockedAnalytics: [], requests: [], mayFail: [], maySay: [] }
     const expected = (url: string) => guard.mayFail.some(pattern => pattern.test(url))
     const leaked: string[] = []
     const otherHosts: string[] = []
@@ -65,7 +70,7 @@ export const test = base.extend<{ guard: SiteGuard }>({
       // An address the site has no file for is served by 404.html with status 404, exactly as on
       // GitHub Pages, and the app then routes on the address bar. That is not a failure; anything
       // else 4xx is. (A card's address and the daily puzzle's have a file, card/<id>.html and
-      // daily.html, and are answered with 200.)
+      // birdle.html, and are answered with 200.)
       if (response.request().isNavigationRequest() && response.status() === 404) return
       problems.push(`HTTP ${response.status()}: ${url}`)
     })
@@ -75,6 +80,7 @@ export const test = base.extend<{ guard: SiteGuard }>({
       // "Failed to load resource" duplicates the response checks above, which know whose
       // resource it was; the deep-link 404 would otherwise show up here too.
       if (/^Failed to load resource/.test(message.text())) return
+      if (guard.maySay.some(pattern => pattern.test(message.text()))) return
       problems.push(`console error: ${message.text()} (${message.location().url})`)
     })
 

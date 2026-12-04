@@ -54,7 +54,7 @@ export const reveal = (page: Page) => page.locator('app-daily-reveal')
 export const helpSheet = (page: Page) => page.locator('app-daily-help dialog')
 
 /** Opens the puzzle with the page's clock held at `now`. A newcomer's how-to-play sheet is closed unless `keepHelp`. */
-export async function openDaily(page: Page, now = at(), { keepHelp = false, path = 'daily' } = {}) {
+export async function openDaily(page: Page, now = at(), { keepHelp = false, path = 'birdle' } = {}) {
   await page.clock.install({ time: now })
   const response = await page.goto(path)
   await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')

@@ -316,14 +316,14 @@ export function renderPage(shell, info) {
 }
 
 // Birdle, the daily puzzle (src/app/daily), is a route of the app like a card's, and it gets a file for
-// the same reason: without one, Pages answers /daily from 404.html with status 404, no search
-// engine lists it and a shared link previews as nothing. Pages serves daily.html for /daily.
+// the same reason: without one, Pages answers /birdle from 404.html with status 404, no search
+// engine lists it and a shared link previews as nothing. Pages serves birdle.html for /birdle.
 //
 // The page is the same every day, and it names no bird: which bird is the day's is worked out in
 // the visitor's browser from their own date, so neither this file nor its link preview can give
 // it away. The preview keeps the site's own picture.
-export const DAILY_FILE = 'daily.html'
-export const DAILY_URL = SITE + 'daily'
+export const DAILY_FILE = 'birdle.html'
+export const DAILY_URL = SITE + 'birdle'
 export const DAILY_NAME = 'Birdle'
 export const DAILY_TITLE = 'Birdle – a daily Wingspan puzzle | Wingsearch'
 export const DAILY_DESCRIPTION = 'A new Wingspan bird to guess every day. Each guess shows how its habitat, food, nest, '

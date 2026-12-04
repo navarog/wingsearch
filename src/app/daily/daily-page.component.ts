@@ -33,7 +33,7 @@ const OPTIONS = 8
 const UNDER_BOX = 8
 
 /**
- * Birdle, "Guess today's bird": the page at `/daily`.
+ * Birdle, "Guess today's bird": the page at `/birdle`.
  *
  * Everything it shows is worked out from the card data, the visitor's clock and what the browser
  * keeps under one key (`daily-progress.ts`). The day's bird is on the page only once the game is

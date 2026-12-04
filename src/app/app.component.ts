@@ -51,7 +51,7 @@ export class AppComponent implements OnInit {
     registry.addSvgIcon('externalLink', sanitizer.bypassSecurityTrustResourceUrl('assets/icons/svg/external-link.svg'))
 
     if (this.onDaily()) {
-      // The service worker answers /daily with the list's page, title and all: a visitor who has
+      // The service worker answers /birdle with the list's page, title and all: a visitor who has
       // been here before and opens the puzzle's address gets the puzzle's title from here.
       this.tabTitle.setTitle(DAILY_TITLE)
       this.loadDaily()

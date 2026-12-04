@@ -93,7 +93,7 @@ test those of cards the visit did not show, in the second all of them. A cut con
 checked, not assumed: a file the worker does not keep is asked for and must not arrive.
 
 The third test is the daily puzzle with that same worker, one that has only what it fetched by
-itself: without a connection `/daily` must be answered by the worker with status 200, the tab
+itself: without a connection `/birdle` must be answered by the worker with status 200, the tab
 must have the puzzle's title (the worker answers with the list's page, whose title is the list's),
 and a game is played to its end. The pictures of the two guessed birds and of the reveal cannot arrive, and
 each must then not be drawn at all, with the reveal's plate keeping its shape.
@@ -242,11 +242,14 @@ added (its bar, its two folds, its row of bonus cards, the keys that scroll it, 
 sheet, a card's own address) and must hear nothing more. Both leave out the list's own
 `Scroll cards`, which a list shorter than the window sends once when a card is opened over it.
 
-[daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/daily`, with the page's clock held
+[daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/birdle`, with the page's clock held
 at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does). The
 page must be called Birdle where a visitor meets it: in the tab, in the page as it is served, at
 its head with the line "Guess today's bird" under the name, on the how-to-play sheet and on the
-list's link. A
+list's link. `/daily`, where the puzzle was while it was being built, must do what an address
+nobody ever had does: the host answers with `404.html` and status 404, the app shows the list at
+the site's own address, and the router's one line in the console about an address without a route
+is the only error, which the test names as expected (`guard.maySay` in fixtures.ts). A
 game is won with the keyboard alone, from Enter on the how-to-play sheet to Enter on the share
 button, and the clipboard must then hold the puzzle's name with its number and the count
 (`Birdle #8 3/8`), the squares and the page's address, which is what the page says is shared,
@@ -258,7 +261,7 @@ next day arrives while the page is open (the clock is moved past midnight): a ne
 board, and a second win makes a streak of two. Midnight is also passed at the end of the day the
 clocks go forward in the tests' zone, a day of 23 hours: the number changes at the visitor's
 midnight, which a count of 24-hour spans gets wrong for an hour. The list's link leads to the
-plain `/daily` from a filtered list, the solved page's link opens the bird's card, and Back
+plain `/birdle` from a filtered list, the solved page's link opens the bird's card, and Back
 returns to each as it was left. The card is the bird's page, and the page's own ways out (the way
 back in its bar, Close, Escape and, in a window on a desk, a click beside the sheet) lead to the
 list, from where Back is the card again and then the solved puzzle. The click beside the sheet is
@@ -360,7 +363,7 @@ In CI they run after the build, and the deploy job cannot start when they fail.
 
 [pages-server.mjs](pages-server.mjs) is the server: files under `/wingsearch/` only, `index.html`
 for directories, for a path without a file and without an extension the file of that name with
-`.html` after it and status 200 (which is how Pages answers `/card/<id>` and `/daily`, with the
+`.html` after it and status 200 (which is how Pages answers `/card/<id>` and `/birdle`, with the
 pages `tools/card-pages` writes), and `404.html` with status 404 for any other path without a
 file, which still opens the app. `node e2e/pages-server.mjs dist/wingsearch 4173` serves a build
 by hand.
