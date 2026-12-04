@@ -346,7 +346,7 @@
       "Common name": "Sortsp\u00e6tte",
       "Power text": "F\u00e5r du alle [invertebrate] der er p\u00e5 foderbr\u00e6ttet.",
       "Flavor text": null,
-      "Note": "Hvis der kun vises \u00e9n terningeside n\u00e5r denne handling aktiveres, kan du nulstille fuglehuset og tage alle [invertebrate]. Denne handling afsluttes n\u00e5r du har f\u00e5et alt af denne f\u00f8detype, som er synligt. Hvis foderbr\u00e6ttet bliver t\u00f8mt og genopfyldes pga. Denne handling, f\u00e5r du ikke ekstra f\u00f8de efter genopfyldningen. Hvis der kun vises \u00e9n terningeside efter at du har taget alle [invertrebrate] m\u00e5 du ikke genopfylde fuglehuset og finde flere.",
+      "Note": "Hvis der kun vises \u00e9n terningeside n\u00e5r denne handling aktiveres, kan du nulstille fuglehuset og tage alle [invertebrate]. Denne handling afsluttes n\u00e5r du har f\u00e5et alt af denne f\u00f8detype, som er synligt. Hvis foderbr\u00e6ttet bliver t\u00f8mt og genopfyldes pga. Denne handling, f\u00e5r du ikke ekstra f\u00f8de efter genopfyldningen. Hvis der kun vises \u00e9n terningeside efter at du har taget alle [invertebrate] m\u00e5 du ikke genopfylde fuglehuset og finde flere.",
       "Anatomist": null,
       "Cartographer": null,
       "Historian": null,
@@ -3292,7 +3292,7 @@
     "300": {
       "English name": "Kerer\u016b",
       "Common name": "Maoridue",
-      "Power text": "Hvis spilleren til venstre for dig har [nectar] i sit personlige forr\u00e5d, m\u00e5 du tage 1 [forr\u00e5det] fra forr\u00e5det.",
+      "Power text": "Hvis spilleren til venstre for dig har [nectar] i sit personlige forr\u00e5d, m\u00e5 du tage 1 [nectar] fra forr\u00e5det.",
       "Flavor text": null,
       "Note": null,
       "Anatomist": null,
