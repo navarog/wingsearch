@@ -208,6 +208,9 @@ mkdir -p pkg && tar -xzf "$(npm pack --silent @fontsource-variable/jost@5.3.0)" 
 python3 <the repository>/scripts/fonts/jost-ukrainian.py pkg/package/files .
 ```
 
+The first command needs the package registry. With `--offline`, `npm pack` takes the package
+from npm's local cache instead, when it is there.
+
 If a later Jost has these letters itself, drop the two files and their two rules: the rules
 stand before the `cyrillic` ones so that the designer's own letters would already be the ones
 drawn, and `test/jost-ukrainian.test.mjs` fails as soon as another Jost file has a glyph for one
