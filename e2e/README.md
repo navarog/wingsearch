@@ -79,8 +79,12 @@ connection, the same first screen, panel and card must be whole, with the birds'
 the only thing missing, and nothing broken in their place. The guard still applies: a test
 names the requests it expects to fail (`guard.mayFail`), which are the species links' list
 under an opened card, the worker's own look for a new version, and in the second test the
-birds. A cut connection is checked, not assumed: a file the worker does not keep is asked for
-and must not arrive.
+birds. In the first test the birds of cards the visit never showed may fail as well: the click
+that opens the card scrolls the page to it first, and when the page draws a frame before the
+click lands, the list sees itself scrolled near its end and draws its next 18 cards, whose
+birds the worker cannot have. On a busy machine that is the usual order, and the test failed on
+it; a bird of the first screen must still arrive. A cut connection is checked, not assumed: a
+file the worker does not keep is asked for and must not arrive.
 
 The third test is the daily puzzle with that same worker, one that has only what it fetched by
 itself: without a connection `/daily` must be answered by the worker with status 200, and a game

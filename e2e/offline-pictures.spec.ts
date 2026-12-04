@@ -135,6 +135,15 @@ test(WHOLE, async ({ page, context, guard, baseURL }) => {
   await expect.poll(() => missing(loaded), { timeout: 20_000 }).toEqual([]).catch(() => undefined)
 
   await goOffline(page, context, guard)
+  // The list may draw its next 18 cards while this test opens a card. With the filter panel open
+  // the first card is below the screen, so the click first scrolls the page to it, and the list
+  // loads more cards when it sees the page scrolled that near the end of the ones it has. Whether
+  // it sees that depends on which comes first: the page's next frame, or the click, whose dialog
+  // pins the page at the top. On a busy machine it is the frame. The visit never showed those
+  // cards, so the worker has none of their birds and they are drawn without one, which is what a
+  // visitor gets. Their pictures may fail here; a bird of the first screen may not.
+  const shown = birds.map(bird => /(\d+)\.webp$/.exec(bird)[1])
+  guard.mayFail.push(new RegExp(`/assets/cards/birds/(?!(?:${shown.join('|')})\\.webp$)\\d+\\.webp$`))
   const lost = lostRequests(context, guard, baseURL)
   // The links to eBird and Wikipedia under an opened card: their list is fetched when a card is
   // first opened, and they lead to other sites. Without a connection the row is not drawn.
