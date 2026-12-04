@@ -297,7 +297,7 @@ test('the list links to the puzzle, and Back returns to the list as it was left'
 // again, and Back from the card the solved puzzle. Whichever way the card went, the list behind it
 // is let go of the width the page held it at: left held, the puzzle's page would be held at it.
 const waysOut = 'a card opened from the solved puzzle is left for the list by the page\'s own ways out, and by Back for the puzzle'
-test(waysOut, async ({ page }) => {
+test(waysOut, async ({ page, isMobile }) => {
   await openDaily(page)
   await guess(page, NAME)
   const cardPage = page.locator('.card-page')
@@ -307,10 +307,14 @@ test(waysOut, async ({ page }) => {
     ['Close', () => cardPage.getByRole('button', { name: 'Close' }).click()],
     ['Escape', () => page.keyboard.press('Escape')],
   ]
-  await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
-  const paper = await cardPage.locator('.sheet').boundingBox()
-  if (paper.x > 40) ways.push(['a click beside the sheet', () => page.mouse.click(paper.x / 2, 400)])
-  await page.goBack()
+  // On a phone the sheet is as wide as the screen and there is nothing beside it to click on. The
+  // sheet is measured where it lies now, on the page that has opened, and the click is halfway
+  // between the window's edge and the sheet's.
+  if (!isMobile) ways.push(['a click beside the sheet', async () => {
+    const paper = await cardPage.locator('.sheet').boundingBox()
+    expect(paper.x, 'the room beside the sheet').toBeGreaterThan(40)
+    await page.mouse.click(paper.x / 2, 400)
+  }])
 
   for (const [way, leave] of ways) {
     await expect(reveal(page).locator('.result'), `at the puzzle before ${way}`).toHaveText('Solved in 1!')
@@ -318,6 +322,9 @@ test(waysOut, async ({ page }) => {
     await expectPath(page, `card/${ANSWER.id}`)
     await expect(cardPage.locator('h1')).toHaveText(NAME)
     await expect(page.locator('mat-dialog-container')).toBeFocused()
+    // A dialog opens at four fifths of its size and grows for 150 ms. Until it has, the sheet's
+    // edge is further in than it will be, and a click halfway to it lands on the sheet.
+    await expect(page.locator('.mat-mdc-dialog-surface')).toHaveCSS('transform', 'none')
     expect(await held(), 'the list is held while the page is open').not.toBe('')
 
     await leave()

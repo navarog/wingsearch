@@ -256,8 +256,11 @@ clocks go forward in the tests' zone, a day of 23 hours: the number changes at t
 midnight, which a count of 24-hour spans gets wrong for an hour. The list's link leads to the
 plain `/daily` from a filtered list, the solved page's link opens the bird's card, and Back
 returns to each as it was left. The card is the bird's page, and the page's own ways out (the way
-back in its bar, Close, Escape, a click beside the sheet where there is room) lead to the list,
-from where Back is the card again and then the solved puzzle. With `localStorage` refused the game is played and the page says nothing can be kept. A
+back in its bar, Close, Escape and, in a window on a desk, a click beside the sheet) lead to the
+list, from where Back is the card again and then the solved puzzle. The click beside the sheet is
+at a place and not on an element, so it waits for nothing by itself: a dialog opens at four fifths
+of its size and grows, and the test waits until it has before it measures where the sheet begins.
+With `localStorage` refused the game is played and the page says nothing can be kept. A
 new row's tiles and the reveal must be animating straight after a guess, and for a visitor who
 asked for reduced motion no animation or transition may be running at those moments. At the
 phone size one test shrinks the screen to what an on-screen keyboard leaves and requires the
