@@ -193,41 +193,186 @@ test('the check on the workflows recognises the ways the switch can be turned on
     assert.ok(!names(line), line)
 })
 
-// The steps of a workflow file, in order: each `- ` item that is six spaces in, with its lines.
-function stepsOf(text) {
-  const steps = []
-  for (const line of commandLines(text)) {
-    if (/^ {6}- /.test(line)) steps.push([line])
-    else if (steps.length && /^ {7,}\S/.test(line)) steps[steps.length - 1].push(line)
-    else if (/^ {0,4}\S/.test(line)) steps.push(null)
+// ---- What a workflow publishes ----
+
+const indentOf = line => line.match(/^ */)[0].length
+
+/**
+ * The lists of steps in a workflow file: for every `steps:` key, its items in order, each as the
+ * text of its lines. Read by indentation alone, in both ways a list is written under its key:
+ * the dashes further in than `steps:`, or at its own indent. Anything else in the file (a
+ * matrix, the inputs of a trigger, another list) is passed over.
+ */
+function stepLists(text) {
+  const lines = commandLines(text).filter(line => line.trim())
+  const lists = []
+  for (let i = 0; i < lines.length; i++) {
+    if (!/^ *steps:\s*$/.test(lines[i])) continue
+    const key = indentOf(lines[i])
+    const steps = []
+    let dash = null
+    for (i++; i < lines.length; i++) {
+      const indent = indentOf(lines[i])
+      const item = /^ *-(?: |$)/.test(lines[i])
+      // The first line after the key says where the dashes are; no item there, no list.
+      if (dash === null && (!item || indent < key)) break
+      if (dash === null) dash = indent
+      if (indent < dash || (indent === dash && !item)) break
+      if (indent === dash) steps.push([lines[i]])
+      else steps[steps.length - 1].push(lines[i])
+    }
+    // The line that ended the list is read again: it can be the key of the next job.
+    i--
+    lists.push(steps.map(step => step.join('\n')))
   }
-  // A `null` marks the end of a job, so that steps of two jobs are never read as one list.
-  return steps.reduce((jobs, step) => {
-    if (step) jobs[jobs.length - 1].push(step.join('\n'))
-    else if (jobs[jobs.length - 1].length) jobs.push([])
-    return jobs
-  }, [[]]).filter(job => job.length)
+  return lists
+}
+
+const UPLOADS_PAGES = /actions\/upload-pages-artifact@/
+// GitHub's own three actions for Pages. Any other action with Pages in its name, and anything
+// that names the `gh-pages` branch, is another way to publish a folder as the site.
+const OTHER_PUBLISHER = /uses:\s*['"]?(?!actions\/(?:upload-pages-artifact|deploy-pages|configure-pages)@)[^\s'"#]*pages|gh-pages/i
+const runs = (step, script) => new RegExp(`run:\\s*npm run ${script}\\s*$`, 'm').test(step)
+
+/** What is wrong with a workflow file as far as publishing goes, and how many Pages artifacts it uploads. */
+function publishing(file, text) {
+  const problems = []
+  let uploads = 0
+  for (const steps of stepLists(text)) {
+    steps.forEach((step, upload) => {
+      if (!/uses:\s*['"]?actions\/upload-pages-artifact@/.test(step)) return
+      uploads++
+      // GitHub Pages serves the artifact of this step and nothing else of the repository.
+      if (!/^\s*path:\s*dist\/wingsearch\s*$/m.test(step)) problems.push(`${file}: the Pages artifact is not dist/wingsearch`)
+      // The last build before the upload, and the last check: a build after the check is not checked.
+      const built = steps.slice(0, upload).findLastIndex(other => runs(other, 'build-pages'))
+      const checked = steps.slice(0, upload).findLastIndex(other => runs(other, 'test:pages'))
+      if (!(built >= 0 && built < checked)) {
+        problems.push(`${file}: the job must run "npm run build-pages", then "npm run test:pages", then upload the artifact`)
+        return
+      }
+      // After the check on the build's content, no command may name the folder that is uploaded:
+      // what it puts there is published unread. (A command that reaches the folder without
+      // naming it is not seen.)
+      for (const between of steps.slice(checked + 1, upload)) {
+        if (/^\s*(?:- )?run:/m.test(between) && /dist\/wingsearch/.test(between)) {
+          problems.push(`${file}: a command names dist/wingsearch after "npm run test:pages" and before the upload of the Pages artifact ` +
+            `(${between.trim().split('\n')[0]}). Put the step before the check, so that the check reads what the step leaves in the build`)
+        }
+      }
+    })
+  }
+  // A layout stepLists() cannot read must not pass for a file that uploads nothing.
+  const named = commandLines(text).filter(line => UPLOADS_PAGES.test(line)).length
+  if (named !== uploads) {
+    problems.push(`${file}: this check cannot read the layout of the file: upload-pages-artifact is named on ${named} line(s), ` +
+      `and ${uploads} of them are steps it found. Write the steps as a plain list under \`steps:\``)
+  }
+  for (const line of commandLines(text).filter(line => OTHER_PUBLISHER.test(line)))
+    problems.push(`${file}: "${line.trim()}" is another way to publish the site: see what it publishes, then let this check know it`)
+  return { problems, uploads }
 }
 
 test('what the deploy publishes is the public build, after the check on its content', () => {
-  const uploads = []
-  for (const file of workflowFiles) {
-    for (const steps of stepsOf(read(`.github/${file}`))) {
-      const upload = steps.findIndex(step => /uses:\s*actions\/upload-pages-artifact@/.test(step))
-      if (upload < 0) continue
-      uploads.push(file)
-      // GitHub Pages serves the artifact of this step and nothing else of the repository.
-      assert.match(steps[upload], /^\s*path:\s*dist\/wingsearch\s*$/m, `${file}: the Pages artifact is not dist/wingsearch`)
-      const built = steps.findIndex(step => /run:\s*npm run build-pages\s*$/m.test(step))
-      const checked = steps.findIndex(step => /run:\s*npm run test:pages\s*$/m.test(step))
-      assert.ok(built >= 0 && built < checked && checked < upload,
-        `${file}: the job must run "npm run build-pages", then "npm run test:pages", then upload the artifact`)
-    }
-  }
-  assert.ok(uploads.length > 0, 'no workflow uploads a Pages artifact: if the site is published another way, this check has to follow it')
+  const found = workflowFiles.map(file => publishing(`.github/${file}`, read(`.github/${file}`)))
+  assert.deepEqual(found.flatMap(({ problems }) => problems), [])
+  assert.ok(found.some(({ uploads }) => uploads > 0),
+    'no workflow uploads a Pages artifact: if the site is published another way, this check has to follow it')
   // build-pages is the public build: it names no configuration but `production`.
   assert.match(scripts['build-pages'], /^ng build --configuration production --base-href \/wingsearch\/ /)
   // And test:pages runs every test of that folder, the one on the pack's content among them.
   assert.equal(scripts['test:pages'], 'node --test tools/card-pages/*.test.mjs')
   assert.ok(existsSync(join(root, 'tools/card-pages/ai-pack.test.mjs')))
+})
+
+// A workflow as this repository writes one: the dashes two spaces further in than `steps:`.
+const workflow = ({ before = '', job = '', between = '', path = 'dist/wingsearch', check = '      - run: npm run test:pages\n' } = {}) => `name: CI
+on:
+  push:
+    branches: [master]
+${before}jobs:
+  build:
+    runs-on: ubuntu-latest
+${job}    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Build
+        run: npm run build-pages
+${check}      - name: Browser smoke tests
+        run: npm run test:e2e
+${between}      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/master'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${path}
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy
+        uses: actions/deploy-pages@v4
+`
+// The other usual way to write the same lists: the dashes at the indent of `steps:`.
+const flush = ({ last = '    - run: npm run lint\n' } = {}) => `name: Lint
+on: pull_request
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-node@v4
+      with:
+        node-version-file: .nvmrc
+${last}`
+
+test('the check on what is published reads the ways a workflow file is laid out', () => {
+  const problems = text => publishing('a.yml', text).problems
+  const none = text => assert.deepEqual(problems(text), [])
+  const one = (text, pattern) => {
+    assert.equal(problems(text).length, 1, problems(text).join('\n'))
+    assert.match(problems(text)[0], pattern)
+  }
+
+  // Laid out as today, and with the things a workflow has besides steps.
+  none(workflow())
+  assert.deepEqual(stepLists(workflow()).map(steps => steps.length), [6, 1])
+  none(workflow({ job: '    strategy:\n      matrix:\n        node: [22, 24]\n' }))
+  none(workflow({ job: '    strategy:\n      matrix:\n        include:\n          - node: 22\n          - node: 24\n' }))
+  none(workflow({ before: '  workflow_dispatch:\n    inputs:\n      reason:\n        description: Why this run\n        required: false\n' }))
+  none(workflow({ between: '      - name: Upload smoke test report\n        if: failure()\n        uses: actions/upload-artifact@v4\n' }))
+  none(flush())
+  assert.deepEqual(stepLists(flush()).map(steps => steps.length), [3])
+  assert.equal(publishing('a.yml', workflow()).uploads, 1)
+  assert.equal(publishing('a.yml', flush()).uploads, 0)
+
+  // What it has to find, in either layout.
+  one(workflow({ path: 'src' }), /the Pages artifact is not dist\/wingsearch/)
+  one(workflow({ path: '.' }), /the Pages artifact is not dist\/wingsearch/)
+  // A second workflow that uploads an artifact of its own: wrong folder, and no build or check before it.
+  for (const last of ['    - uses: actions/upload-pages-artifact@v3\n      with:\n        path: src\n', '    - uses: actions/upload-pages-artifact@v3\n']) {
+    assert.deepEqual(problems(flush({ last })).map(problem => problem.replace(/^a\.yml: /, '').slice(0, 44)),
+      ['the Pages artifact is not dist/wingsearch', 'the job must run "npm run build-pages", then'])
+  }
+  one(workflow({ check: '' }), /then "npm run test:pages", then upload/)
+  one(workflow({ check: '', between: '      - run: npm run test:pages\n      - run: npm run build-pages\n' }), /then "npm run test:pages", then upload/)
+  one(workflow({ between: '      - name: More pictures\n        run: cp -r src/assets/cards dist/wingsearch/assets/\n' }),
+    /a command names dist\/wingsearch after "npm run test:pages" and before the upload/)
+  one(workflow({ between: '      - run: |\n          npm run test:e2e\n          cp -r src/assets/cards dist/wingsearch/assets/\n' }),
+    /a command names dist\/wingsearch after "npm run test:pages" and before the upload/)
+  // The same command before the check is the check's to read, and a step that only uploads the folder is no command.
+  none(workflow({ check: '      - run: cp -r src/assets/icons dist/wingsearch/assets/\n      - run: npm run test:pages\n' }))
+  none(workflow({ between: '      - uses: actions/upload-artifact@v4\n        with:\n          name: site\n          path: dist/wingsearch\n' }))
+  // Steps that set the tests up may stand between the check and the upload.
+  none(workflow({ between: '      - name: Install the browser\n        run: npx playwright install --only-shell chromium\n' }))
+
+  // A list it cannot read is said to be one, not passed for a file that uploads nothing.
+  one('jobs:\n  build:\n    steps: [{ uses: actions/upload-pages-artifact@v3, with: { path: src } }]\n', /cannot read the layout of the file/)
+
+  // Publishing by another road.
+  one(workflow({ between: '      - uses: peaceiris/actions-gh-pages@v4\n        with:\n          publish_dir: ./src\n' }), /another way to publish/)
+  one(flush({ last: '    - uses: JamesIves/github-pages-deploy-action@v4\n      with:\n        folder: src\n' }), /another way to publish/)
+  one(flush({ last: '    - run: npx gh-pages -d src\n' }), /another way to publish/)
 })
