@@ -1,120 +1,147 @@
-<!-- The dialog's name (DisplayComponent opens it with aria-labelledby on this id). The card art
-     already shows the name, so it is only for screen readers. -->
-<h2 id="bird-dialog-title" class="visually-hidden">{{data.card['Common name']}}</h2>
-<div #content matDialogContent class="detail-container" [ngClass]="layout" (window:resize)="onResize($event)">
-  <div class="flex-content">
-    <mat-card #cardWrapper class="card-wrapper">
-      <div class="card-content">
-        <app-bird-card [card]="data.card" [showBeakDirection]="true"></app-bird-card>
-      </div>
-      <app-species-links [scientificName]="data.card['Scientific name']"></app-species-links>
-      @if (data.card.Note) {
-        <div class="note">
-          <h2>Appendix entry</h2>
-          <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher></div>
-        </div>
-      }
-      @if (hasFanArtCard) {
-        <!-- The Fan Art Pack's card for this bird is mechanically the same card, so what it adds is
-             its own flavour text, and on 40 birds a beak facing another way -- which matters to the
-             beak-direction goals. The flavour text exists in English only, whatever the language. -->
-        <div class="fan-art">
-          <h2>{{'Fan Art Pack' | translate}}</h2>
-          <div class="fan-art-flavor" lang="en">{{data.card['Fan Art flavor text']}}</div>
-          @if (fanArtBeakDiffers) {
-            <div class="fan-art-beak-label">{{'Beak direction' | translate}}</div>
-            <div class="fan-art-beak">
-              <span class="direction">{{'Fan Art card' | translate}}
-                <span class="icons" [innerHTML]="fanArtBeakIcons || ('Neither' | translate) | iconize"></span></span>
-              <span class="direction">{{'Regular card' | translate}}
-                <span class="icons" [innerHTML]="regularBeakIcons || ('Neither' | translate) | iconize"></span></span>
-            </div>
-            <div class="fan-art-beak-note">{{'The beak filter uses the regular card.' | translate}}</div>
-          }
-        </div>
-      }
-      @if (data.card.rulings.length || data.card.additionalRulings.length) {
-        <div class="rulings">
-          @if (data.card.rulings.length) {
-            <h2>Official rulings</h2>
-          }
-          <div>
-            @for (ruling of data.card.rulings; track ruling) {
-              <div class="ruling">
-                <span [innerHTML]="ruling.text | iconize | safe" appLinkWatcher></span>
-                @if (ruling.source.startsWith('http')) {
-                  <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
-                    [attr.aria-label]="ruling.source | rulingSource">
-                    <mat-icon svgIcon="externalLink"></mat-icon>
-                  </a>
-                }
-                @if (!ruling.source.startsWith('http')) {
-                  <a [matTooltip]="ruling.source" role="img" [attr.aria-label]="ruling.source | rulingSource">
-                    <mat-icon svgIcon="externalLink"></mat-icon>
-                  </a>
-                }
-              </div>
+<!-- The page of a bird or a hummingbird card. The whole of it scrolls: the bar stays at the top, and around
+     the sheet the site's background shows, where a click goes back to the list. -->
+@let plate = plate$ | async;
+<div #content matDialogContent class="detail-container card-page" [class.phone]="phone" [class.with-plate]="!!plate"
+  (mousedown)="onPress($event)" (click)="onClick($event)">
+  <!-- The name is in the bar only while the page's own heading is out of view. -->
+  <app-card-page-bar class="page-bar" [name]="data.card['Common name']" [named]="nameInBar()"></app-card-page-bar>
+
+  <article class="sheet" [class.hummingbird]="hummingbird">
+    <!-- The card as the app draws it. What stands under the picture is a line each, inside the card's
+         wrapper: the links to the species, and room for more lines above them. -->
+    <div class="rail" [class.links-pending]="linksPending()">
+      <mat-card class="card-wrapper">
+        <div class="card-content">
+          @for (card of cards; track card.id) {
+            @if (hummingbird) {
+              <app-hummingbird-card [card]="card"></app-hummingbird-card>
+            } @else {
+              <app-bird-card [card]="card" [showBeakDirection]="true"></app-bird-card>
             }
-          </div>
-          @if (data.card.additionalRulings.length) {
-            <h2>{{data.card.rulings.length ? "Additional related rulings"
-            : "Related rulings"}}</h2>
           }
-          <div>
-            @for (ruling of data.card.additionalRulings; track ruling) {
-              <div class="ruling">
-                <span [innerHTML]="ruling.text | iconize | safe" appLinkWatcher></span>
-                @if (ruling.source.startsWith('http')) {
-                  <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
-                    [attr.aria-label]="ruling.source | rulingSource">
-                    <mat-icon svgIcon="externalLink"></mat-icon>
-                  </a>
-                }
-                @if (!ruling.source.startsWith('http')) {
-                  <a [matTooltip]="ruling.source" role="img" [attr.aria-label]="ruling.source | rulingSource">
-                    <mat-icon svgIcon="externalLink"></mat-icon>
-                  </a>
-                }
-              </div>
-            }
-          </div>
         </div>
+        <app-species-links [scientificName]="data.card['Scientific name']"></app-species-links>
+      </mat-card>
+    </div>
+
+    <!-- The name, which is also the dialog's name (DisplayComponent opens it with aria-labelledby on
+         this id), and the card's numbers. On a phone the card above carries the name, so the heading
+         is for screen readers only there, and the numbers are folded under one line. -->
+    <div class="head">
+      <h1 id="bird-dialog-title" class="name" [class.visually-hidden]="phone">{{data.card['Common name']}}</h1>
+      @if (data.card['Native name']) {
+        <div class="native">{{data.card['Native name']}}</div>
       }
-    </mat-card>
-  </div>
-  <div class="flex-content right">
-    @if (layout !== 'mobile') {
-      <div matDialogClose class="carousel-info"></div>
-    }
-    <div class="carousel-wrapper">
-      <div class="carousel-title">
-        Compatible bonus cards
-        <div class="subtitle">(Best point value)</div>
-      </div>
-      <div #carousel class="carousel">
-        @for (bonus of bonusCards$ | async; track bonus; let i = $index) {
-          <div class="bonus-card-wrapper" [style.z-index]="i">
-            <app-bonus-card [card]="bonus"></app-bonus-card>
-            <div class="bonus-card-stats">
-              @if (layout !== 'mobile') {
-                <div class="bonus-card-title">{{bonus['Bonus card']}}</div>
-              }
-              <div class="bonus-card-vp-average">
-                {{bonus['VP Average']}}
-                <picture class="icon-picture">
-                  <img class="icon-image" src="assets/icons/png/point.webp" alt="point" aria-hidden="true"
-                    aria-label="point icon">
-                </picture>
-                on average
-              </div>
-            </div>
+      <div class="scientific">{{data.card['Scientific name']}}</div>
+      @if (!hummingbird) {
+        @if (phone) {
+          <details class="fold">
+            <summary>{{words('The card in words')}}</summary>
+            <app-card-tiles [card]="data.card"></app-card-tiles>
+          </details>
+        } @else {
+          <app-card-tiles [card]="data.card"></app-card-tiles>
+        }
+      }
+    </div>
+
+    @if ((data.card.Color && data.card['Power text']) || data.card.Note) {
+      <div class="how">
+        @if (data.card.Color && data.card['Power text']) {
+          <div class="power" [ngClass]="data.card.Color.toLowerCase()">
+            @if (powerIcons) {
+              <span class="power-icons" [innerHTML]="powerIcons | iconize"></span>
+            }
+            <span class="power-text">
+              <span class="intro">{{powerTitle}}: </span>
+              <span [innerHTML]="data.card['Power text'] | iconize:powerOnColor:powerOnColor"></span>
+            </span>
+          </div>
+        }
+        @if (data.card.Note) {
+          <div class="note">
+            <h2>Appendix entry</h2>
+            <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher></div>
           </div>
         }
       </div>
-    </div>
-  </div>
+    }
+
+    @if (bonusCards$ | async; as bonusCards) {
+      @if (bonusCards.length) {
+        <app-bonus-strip class="bonus" [cards]="bonusCards" [scrolls]="phone"></app-bonus-strip>
+      }
+    }
+
+    @if (data.card.rulings?.length || data.card.additionalRulings?.length) {
+      <div class="rulings">
+        @if (data.card.rulings?.length) {
+          <h2>Official rulings</h2>
+          <div class="rules" [class.alone]="data.card.rulings.length === 1"
+            [style.column-count]="columns(data.card.rulings.length)">
+            @for (ruling of data.card.rulings; track $index) {
+              <ng-container [ngTemplateOutlet]="rule" [ngTemplateOutletContext]="{ $implicit: ruling }"></ng-container>
+            }
+          </div>
+        }
+        @if (data.card.additionalRulings?.length) {
+          <h2>{{data.card.rulings?.length ? "Additional related rulings"
+          : "Related rulings"}}</h2>
+          <div class="rules" [class.alone]="data.card.additionalRulings.length === 1"
+            [style.column-count]="columns(data.card.additionalRulings.length)">
+            @for (ruling of data.card.additionalRulings; track $index) {
+              <ng-container [ngTemplateOutlet]="rule" [ngTemplateOutletContext]="{ $implicit: ruling }"></ng-container>
+            }
+          </div>
+        }
+      </div>
+    }
+
+    @if (hasFanArtCard) {
+      <!-- The Fan Art Pack's card for this bird is mechanically the same card, so what it adds is
+           its own flavour text, and on 40 birds a beak facing another way -- which matters to the
+           beak-direction goals. The flavour text exists in English only, whatever the language. -->
+      <div class="fan-art">
+        <h2>{{words('Fan Art Pack')}}</h2>
+        <div class="fan-art-flavor" lang="en">{{data.card['Fan Art flavor text']}}</div>
+        @if (fanArtBeakDiffers) {
+          <div class="fan-art-beak-label">{{words('Beak direction')}}</div>
+          <div class="fan-art-beak">
+            <span class="direction">{{words('Fan Art card')}}
+              <span class="icons" [innerHTML]="fanArtBeakIcons || words('Neither') | iconize"></span></span>
+            <span class="direction">{{words('Regular card')}}
+              <span class="icons" [innerHTML]="regularBeakIcons || words('Neither') | iconize"></span></span>
+          </div>
+          <div class="fan-art-beak-note">{{words('The beak filter uses the regular card.')}}</div>
+        }
+      </div>
+    }
+
+    <!-- The plate, where the site has one for this card: beside the name on a wide screen, at the end
+         of the page on a phone. Without one the part is left out and the sheet is narrower. -->
+    @if (plate) {
+      <app-page-plate class="hero" [plate]="plate" [name]="data.card['Common name']"></app-page-plate>
+    }
+  </article>
 </div>
 
-<button mat-icon-button matDialogClose cdkFocusInitial aria-label="Close">
-  <mat-icon>close</mat-icon>
-</button>
+<!-- One ruling: a general ruling's heading, where it has one, the text, and where it was published. -->
+<ng-template #rule let-ruling>
+  <div class="ruling">
+    @if (ruling.name) {
+      <h3 [innerHTML]="ruling.name | iconize"></h3>
+    }
+    <span [innerHTML]="ruling.text | iconize | safe" appLinkWatcher></span>
+    @if (ruling.source.startsWith('http')) {
+      <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
+        [attr.aria-label]="ruling.source | rulingSource">
+        <mat-icon svgIcon="externalLink"></mat-icon>
+      </a>
+    }
+    @if (!ruling.source.startsWith('http')) {
+      <a [matTooltip]="ruling.source" role="img" [attr.aria-label]="ruling.source | rulingSource">
+        <mat-icon svgIcon="externalLink"></mat-icon>
+      </a>
+    }
+  </div>
+</ng-template>

@@ -1,44 +1,69 @@
 import { TestBed, ComponentFixture } from '@angular/core/testing'
 import { ChangeDetectorRef, NO_ERRORS_SCHEMA } from '@angular/core'
-import { MAT_DIALOG_DATA } from '@angular/material/dialog'
+import { provideHttpClient } from '@angular/common/http'
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
+import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { BirdCardDetailComponent } from './bird-card-detail.component'
 import { IconizePipe } from '../../iconize.pipe'
 import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
 import { TranslatePipe } from '../../translate.pipe'
-import { birdCards } from '../../store/card-data'
+import { PLATE_PACK, PlatePack } from '../../page-plate/page-plates.service'
+import { initialState } from '../../store/app.reducer'
 import { BirdCard } from '../../store/app.interfaces'
 
-const birds = birdCards as unknown as BirdCard[]
+// Birds and hummingbird cards, as the app holds them.
+const birds = initialState.birdCards as BirdCard[]
 const byName = (name: string) => birds.find(card => card['Common name'] === name)
 
-// Only the Fan Art section is under test, so the bird card itself, the carousel and the Material parts
-// are left unrendered; the pipes are real, because the section is built out of them.
+// The page's own parts are under test: which of them a card gets, and in what order. The card itself,
+// the tiles, the bonus cards, the bar and the Material parts are left unrendered; the pipes are real,
+// because the texts are built out of them.
 describe('BirdCardDetailComponent', () => {
   let fixture: ComponentFixture<BirdCardDetailComponent>
   let store: MockStore
+  let http: HttpTestingController
+  let closed: jasmine.Spy
   // What MAT_DIALOG_DATA hands the component; `open` fills it in before creating one.
   const data: { card: BirdCard } = { card: null }
 
-  const open = (card: BirdCard): HTMLElement => {
+  const open = (card: BirdCard, phone = false): HTMLElement => {
     data.card = card
     fixture = TestBed.createComponent(BirdCardDetailComponent)
     fixture.detectChanges()
+    if (phone) {
+      // What the component does when the window is as narrow as a phone.
+      fixture.componentInstance.phone = true
+      fixture.debugElement.injector.get(ChangeDetectorRef).markForCheck()
+      fixture.detectChanges()
+    }
     return fixture.nativeElement
   }
 
-  beforeEach(() => {
+  const configure = (pack?: PlatePack) => {
+    closed = jasmine.createSpy('close')
     TestBed.configureTestingModule({
       declarations: [BirdCardDetailComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe],
       providers: [
-        provideMockStore({ initialState: { app: { bonusCards: [], birdCards: [], expansion: {}, translatedContent: {} } } }),
+        provideMockStore({ initialState: { app: {
+          bonusCards: [], birdCards: [], expansion: {}, translatedContent: {}, language: 'en',
+        } } }),
+        provideHttpClient(),
+        provideHttpClientTesting(),
         { provide: MAT_DIALOG_DATA, useValue: data },
+        { provide: MatDialogRef, useValue: { close: closed } },
+        // The page reads its words through the pipe's `transform()`.
+        TranslatePipe,
+        ...(pack ? [{ provide: PLATE_PACK, useValue: pack }] : []),
       ],
       schemas: [NO_ERRORS_SCHEMA],
     })
     store = TestBed.inject(MockStore)
-  })
+    http = TestBed.inject(HttpTestingController)
+  }
+
+  beforeEach(() => configure())
 
   it('shows the Fan Art card\'s flavour text for a bird that has one', () => {
     const booby = byName('Abbott\'s Booby')
@@ -99,11 +124,231 @@ describe('BirdCardDetailComponent', () => {
 
   it('translates its labels through the Other sheet', () => {
     store.setState({ app: {
-      bonusCards: [], birdCards: [], expansion: {},
+      bonusCards: [], birdCards: [], expansion: {}, language: 'en',
       translatedContent: { 'Fan Art Pack': { Translated: 'translated heading' } },
     } })
     const el = open(byName('Abbott\'s Booby'))
 
     expect(el.querySelector('.fan-art h2').textContent.trim()).toBe('translated heading')
+  })
+
+  describe('the parts of the page', () => {
+    const headings = (el: HTMLElement) =>
+      Array.from(el.querySelectorAll('h1, h2, h3')).map(h => `${h.tagName} ${h.textContent.trim()}`)
+    // The parts in the order they stand in: the element or class each is drawn with.
+    const parts = (el: HTMLElement) => Array.from(el.querySelector('.sheet').children)
+      .map(part => part.tagName.startsWith('APP-') ? part.tagName.toLowerCase() : part.className.split(' ')[0])
+
+    it('has the card, the name, the power and the appendix entry, the rulings and the Fan Art line, in that order', () => {
+      const el = open(byName('Acorn Woodpecker'))
+
+      // The bonus cards come from the store, which has none here; the bar stands above the sheet.
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'fan-art'])
+      expect(el.querySelector('.card-page > app-card-page-bar')).not.toBeNull()
+      expect(el.querySelector('.rail .card-wrapper > .card-content > app-bird-card')).not.toBeNull()
+      expect(el.querySelector('.rail .card-wrapper > .card-content + app-species-links')).not.toBeNull()
+      expect(el.querySelector('.power').classList).toContain('brown')
+      expect(el.querySelector('.power').textContent.replace(/\s+/g, ' ').trim())
+        .toBe('WHEN ACTIVATED: Gain 1 from the birdfeeder, if available. You may cache it on this bird.')
+    })
+
+    it('names the page after the card, in a heading that the headings below it follow in order', () => {
+      const el = open(byName('Acorn Woodpecker'))
+
+      expect(el.querySelector('h1').id).toBe('bird-dialog-title')
+      expect(el.querySelector('h1').classList).not.toContain('visually-hidden')
+      expect(headings(el)).toEqual([
+        'H1 Acorn Woodpecker',
+        'H2 Appendix entry',
+        'H2 Official rulings',
+        'H2 Additional related rulings',
+        'H3 Caching',
+        'H3 Rerolling dice',
+        'H3 Rerolling dice',
+        'H2 Fan Art Pack',
+      ])
+    })
+
+    it('shows the tiles open on a wide screen', () => {
+      const el = open(byName('Acorn Woodpecker'))
+
+      expect(el.querySelector('.head > app-card-tiles')).not.toBeNull()
+      expect(el.querySelector('details')).toBeNull()
+    })
+
+    it('folds the tiles under one line on a phone, where the card carries the name', () => {
+      const el = open(byName('Acorn Woodpecker'), true)
+
+      const fold = el.querySelector<HTMLDetailsElement>('.head > details.fold')
+      expect(fold.open).toBe(false)
+      expect(fold.querySelector('summary').textContent.trim()).toBe('The card in words')
+      expect(fold.querySelector('app-card-tiles')).not.toBeNull()
+      expect(el.querySelector('.head > app-card-tiles')).toBeNull()
+      // The heading stays for a screen reader and as the dialog's name.
+      expect(el.querySelector('h1').classList).toContain('visually-hidden')
+      expect(el.querySelector('h1').textContent).toBe('Acorn Woodpecker')
+    })
+
+    it('leaves out a part the card has nothing for, heading and all', () => {
+      // A power and no appendix entry.
+      const bluebird = byName('Amazon Kingfisher')
+      expect(bluebird['Power text'] && !bluebird.Note).toBe(true)
+      const noNote = open(bluebird)
+      expect(noNote.querySelector('.power')).not.toBeNull()
+      expect(noNote.querySelector('.note')).toBeNull()
+
+      // Neither a power nor an appendix entry: the part they share is not there at all.
+      const swan = byName('Trumpeter Swan')
+      expect(swan['Power text'] || swan.Note).toBeFalsy()
+      expect(parts(open(swan))).not.toContain('how')
+
+      for (const card of [bluebird, swan, byName('Acorn Woodpecker'), byName('Amethyst Woodstar'), ...birds.slice(0, 60)]) {
+        const page = open(card)
+        expect(Array.from(page.querySelectorAll('h1, h2, h3')).filter(h => !h.textContent.trim())).toEqual([])
+        expect(!!page.querySelector('.rulings')).toBe(!!(card.rulings?.length || card.additionalRulings?.length))
+        expect(!!page.querySelector('.rulings h2')).toBe(!!page.querySelector('.rulings .ruling'))
+        expect(!!page.querySelector('.fan-art')).toBe(!!card['Fan Art Pack?'])
+        expect(!!page.querySelector('.note')).toBe(!!card.Note)
+      }
+    })
+
+    it('gives a hummingbird card its card and its name, and no numbers it does not print', () => {
+      const woodstar = byName('Amethyst Woodstar')
+      expect(woodstar.CardType).toBe('Hummingbird')
+      const el = open(woodstar)
+
+      expect(parts(el)).toEqual(['rail', 'head'])
+      expect(el.querySelector('.card-content > app-hummingbird-card')).not.toBeNull()
+      expect(el.querySelector('app-bird-card')).toBeNull()
+      expect(el.querySelector('app-card-tiles')).toBeNull()
+      expect(headings(el)).toEqual(['H1 Amethyst Woodstar'])
+      // On a phone there is nothing to fold either.
+      expect(open(woodstar, true).querySelector('details')).toBeNull()
+    })
+
+    it('heads a general ruling with its own heading, and the card\'s own rulings with none', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      const [own, general] = Array.from(el.querySelectorAll('.rulings .rules'))
+
+      expect(own.querySelectorAll('.ruling').length).toBe(1)
+      expect(own.querySelector('h3')).toBeNull()
+      expect(general.querySelectorAll('.ruling').length).toBe(3)
+      expect(general.querySelectorAll('.ruling > h3').length).toBe(3)
+      // Where it was published stays a child of the ruling, after its text.
+      expect(el.querySelectorAll('.ruling > a[aria-label^="Ruling source: "]').length).toBe(4)
+    })
+
+    it('never sets more columns than there are rulings', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      const [own, general] = Array.from(el.querySelectorAll<HTMLElement>('.rulings .rules'))
+
+      expect(own.style.columnCount).toBe('1')
+      expect(own.classList).toContain('alone')
+      expect(general.style.columnCount).toBe('3')
+
+      const vulture = open(byName('Turkey Vulture'))
+      expect(Array.from(vulture.querySelectorAll<HTMLElement>('.rulings .rules')).map(rules => rules.style.columnCount)).toEqual(['3', '3'])
+    })
+
+    it('makes the card anew for the next card, so that nothing of the last one stays on it', () => {
+      const el = open(byName('Belted Kingfisher'))
+      const first = el.querySelector('app-bird-card')
+
+      fixture.componentInstance.showCard(byName('Common Moorhen'))
+      fixture.detectChanges()
+      expect(el.querySelector('app-bird-card')).not.toBe(first)
+      expect(el.querySelectorAll('app-bird-card').length).toBe(1)
+      expect(el.querySelector('h1').textContent).toBe('Common Moorhen')
+
+      // And the same card again leaves it alone.
+      const second = el.querySelector('app-bird-card')
+      fixture.componentInstance.showCard(byName('Common Moorhen'))
+      fixture.detectChanges()
+      expect(el.querySelector('app-bird-card')).toBe(second)
+    })
+
+    it('takes its words from the Other sheet when it arrives after the page was drawn', () => {
+      const el = open(byName('Acorn Woodpecker'), true)
+      store.setState({ app: {
+        bonusCards: [], birdCards: [], expansion: {}, language: 'de',
+        translatedContent: {
+          'The card in words': { Translated: 'Die Karte in Worten' },
+          'WHEN ACTIVATED': { Translated: 'Bei Aktivierung' },
+        },
+      } })
+      fixture.detectChanges()
+
+      expect(el.querySelector('summary').textContent.trim()).toBe('Die Karte in Worten')
+      expect(el.querySelector('.power .intro').textContent).toBe('Bei Aktivierung: ')
+    })
+  })
+
+  describe('the page\'s background', () => {
+    const click = (target: Element, from: Element = target) => {
+      from.dispatchEvent(new MouseEvent('mousedown', { bubbles: true }))
+      target.dispatchEvent(new MouseEvent('click', { bubbles: true }))
+    }
+
+    it('goes back to the list on a click beside the sheet', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      click(el.querySelector('.card-page'))
+      expect(closed).toHaveBeenCalledTimes(1)
+    })
+
+    it('does nothing on a click in the sheet, or on one that began in the sheet and ended beside it', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      click(el.querySelector('.note'))
+      // What a browser reports when a selection of text is dragged out of the sheet and let go.
+      click(el.querySelector('.card-page'), el.querySelector('.note'))
+      expect(closed).not.toHaveBeenCalled()
+    })
+  })
+
+  describe('the plate', () => {
+    const STAND_IN: PlatePack = {
+      cards: { 2: true, 2000: true },
+      picture: id => `assets/cards/birds/${id}.webp`,
+      credits: 'stand-in/plates.json',
+    }
+    const SCAN = 'https://commons.wikimedia.org/wiki/File:Stand-in'
+    const CREDITS = { plates: {
+      2: { artist: 'A. Painter', work: 'Birds of a Stand-in Land', year: '1850', page: `${SCAN}.jpg`, ground: 'artist' },
+      2000: { artist: 'B. Engraver', year: 'c. 1800', page: `${SCAN}_2.jpg`, ground: 'before-1870' },
+    } }
+
+    it('is left out where the site has none, and nothing is asked for', () => {
+      const el = open(byName('Acorn Woodpecker'))
+
+      expect(el.querySelector('app-page-plate')).toBeNull()
+      expect(el.querySelector('.card-page').classList).not.toContain('with-plate')
+      http.expectNone(request => /plates/.test(request.url))
+    })
+
+    it('stands at the end of the sheet with its credit where the site has one, for a bird and for a hummingbird card', () => {
+      TestBed.resetTestingModule()
+      configure(STAND_IN)
+
+      for (const name of ['Acorn Woodpecker', 'Amethyst Woodstar']) {
+        const el = open(byName(name))
+        http.match('stand-in/plates.json').forEach(request => request.flush(CREDITS))
+        fixture.detectChanges()
+
+        const plate = el.querySelector('.sheet > app-page-plate:last-child')
+        expect(plate).withContext(name).not.toBeNull()
+        expect(el.querySelector('.card-page').classList).toContain('with-plate')
+        expect(fixture.debugElement.query(node => node.name === 'app-page-plate').properties['plate']).toEqual({
+          picture: `assets/cards/birds/${byName(name).id}.webp`, credit: CREDITS.plates[byName(name).id],
+        })
+      }
+    })
+
+    it('is left out for a card the pack has no plate for', () => {
+      TestBed.resetTestingModule()
+      configure(STAND_IN)
+      const el = open(byName('American Robin'))
+
+      expect(el.querySelector('app-page-plate')).toBeNull()
+      http.expectNone('stand-in/plates.json')
+    })
   })
 })

@@ -1,0 +1,49 @@
+<dl class="tiles">
+  <div class="tile">
+    <dt>{{words('Points')}}</dt>
+    <dd><span class="number">{{card['Victory points']}}</span><span [innerHTML]="'[point]' | iconize"></span></dd>
+  </div>
+  <div class="tile">
+    <dt>{{words('Habitat')}}</dt>
+    <dd><span [innerHTML]="habitats | iconize"></span></dd>
+  </div>
+  <div class="tile">
+    <dt>{{words('Food cost')}}</dt>
+    <dd><span class="food" [innerHTML]="foodCost | iconize"></span></dd>
+  </div>
+  <div class="tile">
+    <dt>{{words('Nest')}}</dt>
+    <dd><span [innerHTML]="nest | iconize"></span></dd>
+  </div>
+  <div class="tile">
+    <dt>{{words('Egg limit')}}</dt>
+    <dd><span class="number">{{card['Egg limit']}}</span><span [innerHTML]="'[smallegg]' | iconize"></span></dd>
+  </div>
+  <div class="tile">
+    <dt>{{words('Wingspan')}}</dt>
+    <dd><span class="number">{{wingspan}}</span></dd>
+  </div>
+  <div class="tile">
+    <dt>{{words('Beak direction')}}</dt>
+    <dd>
+      @if (beak) {
+        <span [innerHTML]="beak | iconize"></span>
+      } @else {
+        <span class="number">{{words('Neither')}}</span>
+      }
+    </dd>
+  </div>
+  <div class="tile">
+    <dt>{{words('Continents')}}</dt>
+    <dd>
+      <span class="number">{{continents.length}}</span>
+      <!-- The card's map: the grey map with the bird's continents laid over it. -->
+      <span class="map">
+        <img src="assets/icons/png/map.webp" alt="">
+        @for (continent of continents; track continent.icon) {
+          <img src="assets/icons/png/{{continent.icon}}.webp" [alt]="continent.name">
+        }
+      </span>
+    </dd>
+  </div>
+</dl>

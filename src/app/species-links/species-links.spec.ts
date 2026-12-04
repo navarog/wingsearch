@@ -5,7 +5,6 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
-import { HummingbirdCardDetailComponent } from '../hummingbird-card/hummingbird-card-detail/hummingbird-card-detail.component'
 import { IconizePipe } from '../iconize.pipe'
 import { SafePipe } from '../safe.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
@@ -59,6 +58,8 @@ describe('species links', () => {
           provideHttpClient(),
           provideHttpClientTesting(),
           { provide: MAT_DIALOG_DATA, useValue: { card: bird } },
+          // The page reads its words through the pipe's `transform()`.
+          TranslatePipe,
         ],
         // The card art, Material and the icon registry are not what is under test here.
         schemas: [NO_ERRORS_SCHEMA],
@@ -116,10 +117,10 @@ describe('species links', () => {
       expect(links(fixture).map(l => l.href)).toContain('https://de.wikipedia.org/wiki/Wanderdrossel')
     })
 
-    it('shows links in the hummingbird dialog too', () => {
+    it('shows links on a hummingbird card\'s page too', () => {
       const woodstar = card('Amethyst Woodstar')
       expect(woodstar.CardType).toBe('Hummingbird')
-      const fixture = open(HummingbirdCardDetailComponent, woodstar)
+      const fixture = open(BirdCardDetailComponent, woodstar)
       http.expectOne('assets/data/species/en.json').flush(EnglishSpecies)
       fixture.detectChanges()
 

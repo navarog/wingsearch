@@ -262,6 +262,21 @@ body {
     }
 }
 
+// A bird's or a hummingbird's page is the same dialog at the size of the window. Behind it the site's
+// own background stands in place of the dimmed list (the picture is the one `body` has, so it is not
+// fetched again), and the page is as wide as the overlay at every width: the `100vw` above is wider
+// than that by the list's scrollbar, which would push the page's own scrollbar off the screen.
+.card-detail-panel.card-page-panel {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.card-page-backdrop {
+    background-color: #9fd6cf;
+    background-image: url('assets/background.webp');
+    background-size: cover;
+}
+
 .mat-mdc-dialog-content.detail-container {
     height: 100vh;
     max-height: unset;

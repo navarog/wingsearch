@@ -1,0 +1,89 @@
+$ink: #4a4139;
+$line: #c7c1b3;
+$bar: 52px;
+$bar-phone: 48px;
+
+:host {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    height: $bar;
+    padding: 0 12px 0 32px;
+    background-color: rgba(#f5f6f1, 0.96);
+    border-bottom: 1px solid $line;
+    color: $ink;
+}
+
+.back {
+    flex: none;
+    font: 400 16px/1.5 Jost, sans-serif;
+    color: $ink;
+    background-color: #ffffff;
+    border: 1px solid $line;
+    border-radius: 18px;
+    padding: 3px 14px 3px 10px;
+    white-space: nowrap;
+    cursor: pointer;
+
+    &:hover {
+        border-color: #74685e;
+    }
+}
+
+.bar-name {
+    flex: 1 1 0;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-size: 24px;
+    line-height: $bar;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #3d362f;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.15s ease, visibility 0s linear 0.15s;
+
+    &.shown {
+        opacity: 1;
+        visibility: visible;
+        transition-delay: 0s;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bar-name {
+        transition: none;
+    }
+}
+
+.close {
+    flex: none;
+
+    mat-icon {
+        color: $ink;
+    }
+}
+
+@media (max-width: 760px) {
+    // The close button is 40px wide and takes touches over 48px: the 4px at the right keep that
+    // inside the screen, so that the page is not 2px wider than the screen.
+    :host {
+        height: $bar-phone;
+        gap: 10px;
+        padding: 0 4px 0 10px;
+    }
+
+    .back {
+        font-size: 14px;
+        padding: 2px 10px 2px 8px;
+    }
+
+    .bar-name {
+        font-size: 19px;
+        line-height: $bar-phone;
+    }
+}
