@@ -50,16 +50,17 @@ as leaving it too. -->
                   }
                 }
               </h3>
-              <!-- The source as the card's dialog gives it: a link out, or a note where it is a rulebook. -->
+              <!-- The source as the card's dialog gives it: a link out, or a note where it is a
+              rulebook, with the name the dialog gives it. -->
               @if (hit.entry.source.startsWith('http')) {
                 <a class="source" appAnalyticsEvent="Ruling source" [eventLabel]="hit.entry.id"
                   [href]="hit.entry.source" target="_blank" rel="noopener noreferrer"
-                  aria-label="Source of this ruling, opens in a new tab">
+                  [attr.aria-label]="hit.entry.source | rulingSource">
                   <mat-icon svgIcon="externalLink"></mat-icon>
                 </a>
               } @else {
                 <span class="source" tabindex="0" role="img" [matTooltip]="hit.entry.source"
-                  [attr.aria-label]="'Source of this ruling: ' + hit.entry.source">
+                  [attr.aria-label]="hit.entry.source | rulingSource">
                   <mat-icon svgIcon="externalLink"></mat-icon>
                 </span>
               }

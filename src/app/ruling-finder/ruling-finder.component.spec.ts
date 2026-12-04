@@ -7,6 +7,7 @@ import { provideMockStore } from '@ngrx/store/testing'
 import { ADDRESS_DELAY, RulingFinderComponent, RulingFinderData } from './ruling-finder.component'
 import { ApplinkDirective } from '../applink.directive'
 import { IconizePipe } from '../iconize.pipe'
+import { RulingSourcePipe } from '../ruling-source.pipe'
 import { SafePipe } from '../safe.pipe'
 import { initialState } from '../store/app.reducer'
 import { rulingFinder } from '../store/ruling-finder'
@@ -37,7 +38,7 @@ describe('RulingFinderComponent', () => {
   beforeEach(() => {
     delete data.place
     TestBed.configureTestingModule({
-      declarations: [RulingFinderComponent, IconizePipe, SafePipe, ApplinkDirective],
+      declarations: [RulingFinderComponent, IconizePipe, RulingSourcePipe, SafePipe, ApplinkDirective],
       imports: [RouterModule],
       providers: [
         provideRouter([]),
@@ -96,7 +97,7 @@ describe('RulingFinderComponent', () => {
     expect(source.getAttribute('href')).toBe(entry.source)
     expect(source.getAttribute('target')).toBe('_blank')
     expect(source.getAttribute('rel')).toBe('noopener noreferrer')
-    expect(source.getAttribute('aria-label')).toContain('Source of this ruling')
+    expect(source.getAttribute('aria-label')).toBe('Ruling source: Stonemaier Games')
     expect(source.querySelector('mat-icon').getAttribute('svgIcon')).toBe('externalLink')
   })
 
@@ -146,7 +147,7 @@ describe('RulingFinderComponent', () => {
 
     expect(shown).withContext(text).toBeDefined()
     expect(shown.querySelector('a.source')).toBeNull()
-    expect(shown.querySelector('span.source').getAttribute('aria-label')).toBe(`Source of this ruling: ${entry.source}`)
+    expect(shown.querySelector('span.source').getAttribute('aria-label')).toBe(`Ruling source: ${entry.source}`)
     expect(shown.querySelector('span.source').getAttribute('tabindex')).toBe('0')
   })
 

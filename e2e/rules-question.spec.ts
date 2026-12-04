@@ -60,7 +60,8 @@ test('a question shows the closest rulings, each with its card and its source', 
   await expect(first.locator('.ruling-text')).toHaveText(COWBIRD.ruling)
   const card = first.getByRole('heading').getByRole('link', { name: COWBIRD.name })
   await expect(card).toHaveAttribute('href', `/wingsearch/card/${COWBIRD.id}`)
-  const source = first.getByRole('link', { name: /Source of this ruling/ })
+  // Named as the card's dialog names it, by where the ruling was published.
+  const source = first.getByRole('link', { name: 'Ruling source: Stonemaier Games', exact: true })
   await expect(source).toHaveAttribute('href', COWBIRD.source)
   await expect(source).toHaveAttribute('target', '_blank')
   await expect(source).toHaveAttribute('rel', 'noopener noreferrer')
@@ -138,7 +139,7 @@ test('a result leads to its card, and Back and closing the card both return to t
   await expectQuestion()
 
   await openCard()
-  await page.getByRole('dialog').getByRole('button', { name: 'Clear' }).click()
+  await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
   await expectQuestion()
 
   // Closing the question leaves the page for the list.
@@ -169,7 +170,7 @@ test('a result followed straight after the last letter leaves the whole question
 
   await page.goto('./rulings')
   await typeAndFollow()
-  await page.getByRole('dialog').getByRole('button', { name: 'Clear' }).click()
+  await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
   await expectQuestion()
 
   // And with a question already in the address, a changed one.
@@ -217,7 +218,7 @@ test('the way back from a card finds the page as it was left: as far down, the l
     await expect(page.getByRole('dialog').locator('.card-content .title')).toHaveText(name)
 
     if (leave === 'Back') await page.goBack()
-    else await page.getByRole('dialog').getByRole('button', { name: 'Clear' }).click()
+    else await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
     await expect(finder(page)).toBeVisible()
     await expect(fewer, `after ${leave}`).toHaveCount(lists)
     await expect(link, `after ${leave}`).toBeFocused()
@@ -271,7 +272,7 @@ test('the card search is as it was before, during and after a rules question', a
   // And a card still opens from the list, and closes back onto it.
   await birdTile(page, 'Osprey').locator('mat-card').click()
   await expect(page).toHaveURL(/\/wingsearch\/card\/182$/)
-  await page.getByRole('dialog').getByRole('button', { name: 'Clear' }).click()
+  await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
   await expect(page).toHaveURL(/\/wingsearch\/$/)
   await expect(searchBox(page)).toHaveValue('Osprey')
 })
