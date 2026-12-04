@@ -4,11 +4,11 @@ import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { provideRouter } from '@angular/router'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { AnalyticsService } from '../analytics.service'
-import { BirdCard } from '../store/app.interfaces'
+import { BirdCard, isBirdCard } from '../store/app.interfaces'
 import { initialState } from '../store/app.reducer'
 import { birdCards } from '../store/card-data'
 import { TranslatePipe } from '../translate.pipe'
-import { answerOf } from './daily-game'
+import { answerOf, guessable } from './daily-game'
 import { DailyPageComponent } from './daily-page.component'
 import { STORAGE_KEY } from './daily-progress'
 import { dateOf, inPool, keyOfDay, poolOf, scheduleKey } from './daily-schedule'
@@ -308,6 +308,26 @@ describe('DailyPageComponent', () => {
       guess(named('Osprey'))
       type('osprey')
       expect(options()).not.toContain('Osprey')
+    })
+
+    // Decision: promo-pack birds can be guessed, and none is ever the day's bird.
+    it('lists a promo-pack bird and takes it as a guess', () => {
+      open()
+      start()
+      const promo = birdCards.filter(card => isBirdCard(card) && /^promo/.test(String(card.Set)))
+      expect(promo.length).toBe(150)
+      expect(promo.some(inPool)).toBe(false)
+      expect(promo.filter(card => !guessable(birdCards).includes(card))).toEqual([])
+      const bird = promo[0]
+      type(bird['Common name'])
+      const listed = [...element.querySelectorAll<HTMLElement>('#daily-options li')]
+        .find(option => option.querySelector('.option-name')?.textContent === bird['Common name'])
+      expect(listed).withContext(bird['Common name']).toBeTruthy()
+      listed.click()
+      fixture.detectChanges()
+      expect(page.game().guesses).toEqual([bird])
+      expect(element.querySelectorAll('app-daily-row').length).toBe(1)
+      expect(page.game().result).toBeUndefined()
     })
 
     // Decision: what is typed here is not the site's search. It goes to no store action and
