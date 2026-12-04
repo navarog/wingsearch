@@ -424,18 +424,32 @@ test('"All cards" on a card\'s address with a view after it leads to exactly tha
   expect({ names: await names(), birds: await birdCount(page) }).toEqual(list)
 })
 
-test('a click beside the sheet goes back to the list, and letting go of a dragged selection there does not', async ({ page, isMobile }) => {
+test('a click beside the sheet goes back to the list, and a selection dragged across the sheet\'s edge does not',
+  async ({ page, isMobile }) => {
   test.skip(isMobile, 'on a phone the sheet is as wide as the screen')
   await open(page, WOODPECKER)
   const paper = await box(sheet(page))
   expect(paper.x, 'there is room beside the sheet').toBeGreaterThan(40)
+  const entry = await box(sheet(page).locator('.note > div'))
+  const selected = () => page.evaluate(() => getSelection().toString().length)
 
   // A selection of the appendix entry, dragged out of the sheet and let go beside it.
-  const entry = await box(sheet(page).locator('.note > div'))
   await page.mouse.move(entry.x + 200, entry.y + 10)
   await page.mouse.down()
   await page.mouse.move(paper.x + paper.width + 20, entry.y + 40, { steps: 5 })
   await page.mouse.up()
+  await expect(dialog(page)).toHaveCount(1)
+  await expectPath(page, `card/${WOODPECKER.id}`)
+
+  // And the other way: begun in the margin beside the sheet, which is how a paragraph is often
+  // selected, and let go on the text. The browser reports a click on the page for this one too.
+  await page.mouse.click(entry.x + 5, entry.y + 5)
+  expect(await selected()).toBe(0)
+  await page.mouse.move(paper.x - 30, entry.y + 10)
+  await page.mouse.down()
+  await page.mouse.move(entry.x + 300, entry.y + 60, { steps: 8 })
+  await page.mouse.up()
+  expect(await selected(), 'characters selected by the drag').toBeGreaterThan(100)
   await expect(dialog(page)).toHaveCount(1)
   await expectPath(page, `card/${WOODPECKER.id}`)
 

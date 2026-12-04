@@ -284,8 +284,11 @@ describe('BirdCardDetailComponent', () => {
   })
 
   describe('the page\'s background', () => {
-    const click = (target: Element, from: Element = target) => {
-      from.dispatchEvent(new MouseEvent('mousedown', { bubbles: true }))
+    // A click as a browser reports it: the press, the release, and the click itself on the nearest
+    // element that holds both, which for a drag across the sheet's edge is the page.
+    const click = (target: Element, pressed: Element = target, released: Element = target) => {
+      pressed.dispatchEvent(new MouseEvent('mousedown', { bubbles: true }))
+      released.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }))
       target.dispatchEvent(new MouseEvent('click', { bubbles: true }))
     }
 
@@ -295,12 +298,25 @@ describe('BirdCardDetailComponent', () => {
       expect(closed).toHaveBeenCalledTimes(1)
     })
 
-    it('does nothing on a click in the sheet, or on one that began in the sheet and ended beside it', () => {
+    it('does nothing on a click in the sheet', () => {
       const el = open(byName('Acorn Woodpecker'))
       click(el.querySelector('.note'))
-      // What a browser reports when a selection of text is dragged out of the sheet and let go.
-      click(el.querySelector('.card-page'), el.querySelector('.note'))
       expect(closed).not.toHaveBeenCalled()
+    })
+
+    it('does nothing when a selection of text is dragged out of the sheet and let go beside it', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      click(el.querySelector('.card-page'), el.querySelector('.note'), el.querySelector('.card-page'))
+      expect(closed).not.toHaveBeenCalled()
+    })
+
+    it('does nothing when a selection is begun beside the sheet and let go on the text', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      click(el.querySelector('.card-page'), el.querySelector('.card-page'), el.querySelector('.note'))
+      expect(closed).not.toHaveBeenCalled()
+      // And the next plain click beside the sheet still closes the page.
+      click(el.querySelector('.card-page'))
+      expect(closed).toHaveBeenCalledTimes(1)
     })
   })
 

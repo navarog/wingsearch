@@ -76,8 +76,9 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private heading: Element | null = null
   private headingWatcher: IntersectionObserver | null = null
   private keys: { from: HTMLElement, listener: (event: KeyboardEvent) => void } | null = null
-  // Whether the press that a click ends began on the page's own background.
+  // Whether the press and the release that a click is made of were on the page's own background.
   private pressedOnBackground = false
+  private releasedOnBackground = false
 
   ngOnInit(): void {
     this.phone = this.media.matches
@@ -175,16 +176,22 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   }
 
   // Around the sheet the page shows the site's background, and a click there goes back to the list, as
-  // a click beside the card always did. The press has to begin there as well: a click is also what a
-  // browser reports when a selection of text is dragged from the sheet and let go outside it.
+  // a click beside the card always did. The button has to be pressed there and let go there as well: a
+  // click on the page is also what a browser reports when a selection of text is dragged out of the
+  // sheet and let go beside it, and when one is begun beside the sheet and let go on the text.
   onPress(event: MouseEvent) {
     this.pressedOnBackground = event.target === event.currentTarget
+    this.releasedOnBackground = false
+  }
+
+  onRelease(event: MouseEvent) {
+    this.releasedOnBackground = event.target === event.currentTarget
   }
 
   onClick(event: MouseEvent) {
-    if (this.pressedOnBackground && event.target === event.currentTarget)
+    if (this.pressedOnBackground && this.releasedOnBackground && event.target === event.currentTarget)
       this.dialogRef?.close()
-    this.pressedOnBackground = false
+    this.pressedOnBackground = this.releasedOnBackground = false
   }
 
   ngAfterViewChecked(): void {
