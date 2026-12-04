@@ -16,8 +16,8 @@ concurrency:
 # one after another (above), a single hung step would hold every later deploy that long.
 # Each limit is several times the job's longest healthy run, so only a stuck run reaches it:
 #
-#   build          about 3m 50s on 4 Dec 2026, without the browser tests
-#   browser-tests  about 6m 30s expected for the slowest shard (below)
+#   build          about 3m 50s on 4 Dec 2026 (14m 30s, less the browser tests' 10m 41s)
+#   browser-tests  about 6m 30s expected for the slowest shard (see the job)
 #   visual-diff    4m 7s on 3 Dec 2026
 #   deploy         54s on 3 Dec 2026
 #
@@ -140,11 +140,12 @@ jobs:
   #
   # Six, by measurement on 4 Dec 2026 (the suite timed on another machine, scaled by the
   # 10m 41s it took here as one step). With the tests of #153 the slowest of six shards is
-  # expected to take about 5 minutes and the others 1m 40s to 2m 50s, and a seventh shard
-  # does not make the slowest faster: its time is one file's slow tests, which stand
-  # together in the list. Without them the slowest takes about 2m 10s. Add to that a
-  # shard's set-up, not measured, a minute or two. When the slowest shard takes over
-  # 8 minutes, add a shard: the limit is for a stuck run, not for a suite that has grown.
+  # expected to take about 5 minutes of tests and the others 1m 40s to 2m 45s, and a
+  # seventh or an eighth shard makes the slowest only 3 to 5% faster: its time is one
+  # file's slow tests, which stand together in the list. Without the tests of #153 the
+  # slowest takes about 2m 10s. Add to each a shard's set-up, which is not measured: a
+  # minute or two. When the slowest shard takes over 8 minutes, add a shard: the limit is
+  # for a stuck run, not for a suite that has grown.
   browser-tests:
     needs: build
     runs-on: ubuntu-latest
