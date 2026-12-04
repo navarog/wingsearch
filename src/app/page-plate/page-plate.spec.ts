@@ -43,8 +43,22 @@ const frames = (count: number) => new Promise<void>(resolve => {
   const next = (left: number) => left ? requestAnimationFrame(() => next(left - 1)) : resolve()
   next(count)
 })
-const requested = (address: string) =>
-  performance.getEntriesByType('resource').some(entry => entry.name.endsWith(address))
+
+// What the browser has asked for since `listen()`. Not `performance.getEntriesByType('resource')`:
+// that list stops at 250 entries, which a run of every spec passes, and from then on it would say
+// of every picture that it was never asked for. An observer is told of each request whatever the
+// list holds.
+const asked: string[] = []
+let listener: PerformanceObserver | undefined
+const listen = () => {
+  asked.length = 0
+  listener = new PerformanceObserver(list => asked.push(...list.getEntries().map(entry => entry.name)))
+  listener.observe({ type: 'resource' })
+}
+const requested = (address: string) => {
+  asked.push(...listener.takeRecords().map(entry => entry.name))
+  return asked.some(name => name.endsWith(address))
+}
 
 describe('the plate of a card\'s page', () => {
   let http: HttpTestingController
@@ -65,7 +79,11 @@ describe('the plate of a card\'s page', () => {
     http = TestBed.inject(HttpTestingController)
   }
 
-  afterEach(() => http.verify())
+  // Not every spec asks for anything, and they run in any order.
+  afterEach(() => {
+    http?.verify()
+    http = undefined
+  })
 
   describe('is there a plate for this card, and what is its credit', () => {
     it('answers none for a card the site has no plate for, without asking for anything', async () => {
@@ -157,9 +175,11 @@ describe('the plate of a card\'s page', () => {
     beforeEach(() => {
       configure(STAND_IN)
       window.scrollTo(0, 0)
+      listen()
     })
 
     afterEach(() => {
+      listener?.disconnect()
       spacer?.remove()
       window.scrollTo(0, 0)
     })
@@ -197,7 +217,7 @@ describe('the plate of a card\'s page', () => {
       const img = el.querySelector('img')
       expect(img.getAttribute('src')).toBe(plate.picture)
       expect(img.alt).toBe('Acorn Woodpecker: A. Painter · Birds of a Stand-in Land · 1850')
-      expect(requested(plate.picture)).toBe(true)
+      await until(() => requested(plate.picture), 'the request for the plate to be listed')
       expect(frame.getBoundingClientRect().height).toBe(before)
     })
 
