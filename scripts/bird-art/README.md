@@ -135,6 +135,10 @@ a command. The file is named after the card's id, which comes from the site's ow
   another. The size is compared again once the picture is decoded.
 - **What is read and said of a file is bounded.** Packed text inside a PNG is unpacked up to
   256 kB a text and 1 MB a file; what is left packed is counted, and row 5 is then for the eye.
+  A packed text that does not unpack (its stream is broken, or it holds more than its limit)
+  counts for all the room it was given, so after four of them at most no further text is tried.
+  A file has room for hundreds of thousands of broken ones, and each one that is tried holds
+  about 9 kB of memory until the file has been read.
   Of the kinds of part a file carries, twelve are named and the others counted.
 - **The decoder is confined where the system allows it**: see the sandbox, above. The script
   itself narrows what reaches the decoder (PNG or JPEG by its first bytes, a header it could

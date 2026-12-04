@@ -849,6 +849,35 @@ test('the time, the memory and the length of what is said are bounded by the lim
   assert.deepEqual(inspect(at(4), 'packed.png').aiMarks, [])
   assert.equal(inspect(at(4), 'packed.png').unread, true)
 
+  // Packed texts that do not unpack at all: a stream that is no stream, one that is cut short,
+  // and the same in an international text, each some twenty bytes of the file. Such a text counts
+  // for all the room it was given, so four are tried and the others stay packed and are counted.
+  // Each used to be tried with the whole room again, and a try that fails keeps about 9 kB until
+  // the file has been read: 200,000 of them took 7 seconds and 1.7 GB, and a file the form takes
+  // has room for 600,000.
+  const grows = (limit, work) => {
+    const before = process.memoryUsage().rss
+    const result = work()
+    const megabytes = Math.round((process.memoryUsage().rss - before) / (1024 * 1024))
+    assert.ok(megabytes < limit, `the process grew by ${megabytes} MB`)
+    return result
+  }
+  const cut = Buffer.concat([Buffer.from('k\0\0', 'latin1'), deflateSync(Buffer.alloc(100, 'a')).subarray(0, 6)])
+  for (const [type, body] of [['zTXt', 'k\0\0zz'], ['zTXt', cut], ['iTXt', 'k\0\x01\0\0\0zz']]) {
+    const flood = png(shape(4, 6), Array.from({ length: 200_000 }, () => [type, body]))
+    const found = within(5_000, () => grows(250, () => inspect(flood, 'broken.png')))
+    assert.deepEqual(found.carries, ['a packed text "k" that does not unpack within 262,144 bytes (left packed)',
+      '199,996 more packed texts (left packed: no more than 1,048,576 bytes of a file\'s packed text are unpacked)'])
+    assert.equal(found.unread, true)
+    assert.deepEqual(found.texts, [])
+  }
+  // A text that is whole is still read after three that are not, and not after four.
+  const small = Buffer.concat([Buffer.from('k\0\0', 'latin1'), deflateSync(Buffer.from('made with Midjourney'))])
+  const after = count => png(shape(4, 6), [...Array.from({ length: count }, () => ['zTXt', 'k\0\0zz']), ['zTXt', small]])
+  assert.deepEqual(inspect(after(3), 'broken.png').aiMarks, ['Midjourney'])
+  assert.deepEqual(inspect(after(4), 'broken.png').aiMarks, [])
+  assert.equal(inspect(after(4), 'broken.png').carries.at(-1).startsWith('1 more packed text (left packed'), true)
+
   // Parts by the hundred thousand: each kind is named once, and no more than twelve kinds.
   const same = png(shape(4, 6), Array.from({ length: 200_000 }, () => ['prIv', '']))
   assert.deepEqual(within(20_000, () => inspect(same, 'many.png')).carries, ['a private chunk "prIv"'])

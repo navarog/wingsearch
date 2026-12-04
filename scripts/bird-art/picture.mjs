@@ -27,7 +27,10 @@ export const LIMITS = {
   side: 12_000,
   /** A packed text in the file is unpacked up to this many bytes and no further. */
   text: 256 * 1024,
-  /** All the packed texts of one file together are unpacked up to this many bytes; the rest stay packed. */
+  /**
+   * All the packed texts of one file together are unpacked up to this many bytes; the rest stay
+   * packed. A text that does not unpack counts for all the room it was given.
+   */
   unpacked: 1024 * 1024,
 }
 
@@ -141,6 +144,13 @@ function readPng(bytes) {
           text = inflateSync(text, { maxOutputLength: room })
           unpacked += text.length
         } catch {
+          // A text that does not unpack counts for all the room it was given, so a few of them
+          // use up the file's total and no text after them is tried. Nothing says how far such a
+          // text got, and a try that fails is not free: zlib keeps about 9 kB for a stream it
+          // gave up on until memory is next collected, which is not while a file is being read.
+          // A file the form takes has room for 600,000 broken texts of 17 bytes, and trying each
+          // of them took 6 GB.
+          unpacked += room
           found.unread = true
           if (room < LIMITS.text) leftPacked++
           else found.others.add(`a packed text ${keyword} that does not unpack within ${number(LIMITS.text)} bytes (left packed)`)
