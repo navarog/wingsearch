@@ -146,6 +146,24 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 | `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack) from the `.webp` files; checked in CI by `test/extra-assets.test.mjs` |
 | `ai-bird-art/` | generated art experiment; has its own `requirements.txt` |
 
+## [fonts/](fonts/) — the icon font
+
+`subset-material-icons.py` makes `src/assets/fonts/material-icons.woff2`: Material Icons with
+only the icons listed in `src/assets/fonts/material-icons.list`, which are the ones the site
+draws. To add an icon, add its name to the list and run it on the package's file:
+
+```bash
+tar -xzf "$(npm pack --silent material-icons@1.13.14)"    # unpacks into package/
+scripts/fonts/subset-material-icons.py package/iconfont/material-icons.woff2
+scripts/fonts/subset-material-icons.py --check package/iconfont/material-icons.woff2   # write nothing, compare
+```
+
+It needs the `fonttools` and `brotli` of `requirements.txt`, at exactly those versions, so that
+the same list always gives the same file, byte for byte; it stops if it finds others. It also
+writes the file's SHA-256 and the icons' names into `src/assets/fonts/README.md`, which says
+what the file is and how it differs from the package's. `test/icon-font.test.mjs` fails when a
+template asks for an icon that is not in the list, or the file does not hold exactly the list.
+
 ## [search/](search/) — the typo set
 
 `typo-fixture.mjs` writes `src/app/store/typo-search.fixture.json`, which

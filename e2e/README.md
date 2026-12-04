@@ -30,6 +30,13 @@ what the browser actually painted the text with (its own account of the fonts it
 DevTools shows as "Rendered Fonts"). In Polish and in Ukrainian the subset files for those
 letters must come from the site too, with no Open Sans or Pangolin text left to a system font.
 
+[icons.spec.ts](icons.spec.ts) is about the icon font, which holds only the icons the site uses
+(`src/assets/fonts/material-icons.list`). A name the font does not have is drawn as its letters,
+so for every name in that list the browser must report one glyph, drawn from the site's Material
+Icons file, 24px wide; the letters of a listed name written backwards, as a control, must not
+come out as one glyph. A second test looks at the icons where they are: the open filter panel
+with a search typed and a bonus card chosen, and a card's dialog.
+
 [offline-fonts.spec.ts](offline-fonts.spec.ts) is the one spec that lets the service worker
 register, and it is about a visitor who comes back without a connection. First, the worker must
 fetch the fonts of the first screen by itself (the `first-screen-fonts` group of
