@@ -1,4 +1,4 @@
-import { BrowserContext, Page } from '@playwright/test'
+import { BrowserContext, Locator, Page } from '@playwright/test'
 import { test, expect, tiles, openFilters, SiteGuard } from './fixtures'
 
 // A visitor who comes back without a connection. With offline-fonts.spec.ts these are the specs
@@ -87,6 +87,36 @@ async function brokenPictures(page: Page): Promise<string[]> {
   })
 }
 
+/**
+ * Brings a tile onto the screen as a visitor does before clicking it, and returns once the page
+ * has been told of the scroll: the browser tells it with the next frame it draws.
+ *
+ * With the filter panel open every tile is below the screen. A click alone scrolls to its tile
+ * too, but its dialog then pins the page, which reads as scrolled back to the top, and whether
+ * the list had heard of the scroll by then differed from run to run. It had when what Playwright
+ * does between the scroll and the click, a snapshot of the page for its trace above all, took
+ * longer than a frame. A visitor's own scroll is always heard, so that is the order here.
+ */
+async function scrollToTile(page: Page, tile: Locator) {
+  await tile.scrollIntoViewIfNeeded()
+  await page.evaluate(() => new Promise(requestAnimationFrame))
+}
+
+/**
+ * The address of a bird's own picture, when the visit with a connection did not load it
+ * (`shown` are the pictures it did load).
+ *
+ * The list takes its next 18 cards once it has been scrolled 70% of the way down, and on the
+ * desktop screen the scroll to the first tile under the open filter panel is that far. Those
+ * cards are rows below the screen, made ready ahead of the visitor. No visit has shown them, so
+ * the worker cannot have their birds, and such a card is drawn without its bird and with nothing
+ * broken in its place: the bird is a background of the card (the second test looks at that). A
+ * request for one of these birds may fail. A request for a bird the visit showed may not, and
+ * neither may a request for anything else.
+ */
+const notShown = (shown: string[]) =>
+  new RegExp(`/assets/cards/birds/(?!(?:${shown.map(bird => bird.match(/(\d+)\.webp$/)[1]).join('|')})\\.webp$)\\d+\\.webp$`)
+
 /** The first screen, the filter panel and a card opened from the list, all with every picture. */
 async function expectWholeFirstScreen(page: Page, lost: string[]) {
   await expect(tiles(page)).toHaveCount(18)
@@ -95,6 +125,7 @@ async function expectWholeFirstScreen(page: Page, lost: string[]) {
   expect(await brokenPictures(page), 'broken pictures on the first screen, with the filter panel open').toEqual([])
   expect(lost, 'requests that failed on the first screen').toEqual([])
 
+  await scrollToTile(page, tiles(page).first())
   await tiles(page).first().click()
   const card = page.locator('.card-detail-panel .card-content > app-bird-card')
   await expect(card).toBeVisible()
@@ -138,6 +169,8 @@ test(WHOLE, async ({ page, context, guard, baseURL }) => {
   // The links to eBird and Wikipedia under an opened card: their list is fetched when a card is
   // first opened, and they lead to other sites. Without a connection the row is not drawn.
   guard.mayFail.push(/\/assets\/data\/species\/en\.json$/)
+  // The birds of the cards the list makes ready below the screen, which no visit has shown.
+  guard.mayFail.push(notShown(birds))
   // The birds of the first screen are there as well: the worker has them from the visit.
   const answered = new Set<string>()
   page.on('response', response => {
