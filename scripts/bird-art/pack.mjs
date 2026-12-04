@@ -4,7 +4,7 @@
 //   src/assets/data/community-art.json                its credit record, by card id
 //
 // The credit file is the record and the index at once: a card has a community picture exactly
-// when its id is a key of `pictures`. There is no second list (the other packs' is
+// when its id is a key of `pictures`. There is no second list (the hand-drawn pack's is
 // extra-assets.json) because whatever shows such a picture must show its credit too, so it has
 // this file in hand, and a second list could only disagree with it.
 //

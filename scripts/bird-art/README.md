@@ -8,9 +8,10 @@ way a picture gets into the community pack:
 - `src/assets/data/community-art.json`, its credit record, by card id.
 
 The credit file is the record and the index at once: a card has a community picture exactly when
-its id is a key of `pictures`. The other packs are listed in `extra-assets.json`, which is part of
-the app's bundle; this pack is not listed there, because whatever shows one of its pictures has to
-show the credit too and so has this file in hand, and a second list could only disagree with it.
+its id is a key of `pictures`. The site's other pack, the hand-drawn one, is listed in
+`extra-assets.json`, which is part of the app's bundle; this pack is not listed there, because
+whatever shows one of its pictures has to show the credit too and so has this file in hand, and a
+second list could only disagree with it.
 
 Nothing here runs in a build or on the site. It needs Node 22, `npm ci`, and the browser the
 smoke tests use (`npx playwright install chromium`): the repository has no library that reads a
@@ -83,7 +84,7 @@ another artist or from someone else's photograph (8), own work, no AI tool, and 
 | 1 The file | PNG or JPEG by its content, upright (a camera's note to turn the picture is followed), 2 wide by 3 tall within 3%, at least 900 x 1350 | FAIL when not |
 | 2 Clear of the card's print | Where the drawing lies, and how much of it is under the boxes that card kind prints over a picture (name, habitat or group box, power) or cut off by the card's edge | FAIL above 3% of the drawing; any less, or anything under the wingspan or the two symbols, is for the eye |
 | 3 Background | The four corners: transparent, one plain colour (within 6 levels of 255), or neither | transparent passes; a plain colour is taken out and is for the eye; neither FAILs |
-| 4 Not sent before | The picture against every picture of the site's packs and of this pack, also flipped | FAIL under 4.5 apart, for the eye under 6.5 |
+| 4 Not sent before | The picture against every bird picture in the checkout (the cards' own, every pack under `src/assets/cards`, this pack), also flipped | FAIL under 4.5 apart, for the eye under 6.5 |
 | 5 Marks in the file | What the file carries beside the picture: text, Exif, XMP, content credentials, bytes after the picture's end | FAIL when it names an AI tool or a generator's settings; for the eye when part of the file's text was left packed and so was not read; an editor's name is only printed |
 | 10 Licence and statements | The licence is one of the two, all five statements are ticked, the name and the link can be taken | refused (exit 2) when not; "for the eye" when the name or the link holds something a reader could be misled by |
 
@@ -93,9 +94,10 @@ card reaches 19.8%, so "keep the top fifth clear" holds on both. The numbers are
 `card-window.mjs`, and `e2e/bird-art.spec.ts` measures them again on every build.
 
 A pass in row 2 says that nothing of the drawing is under what the card prints. It does not say
-that the guidelines' top fifth was kept clear: the name box of a bird card covers the left of
-the top only, so a drawing that begins a tenth of the way down, to the right of that box, passes.
-That is what the card shows, and it is less than the guidelines ask of an artist.
+that the guidelines' top fifth was kept clear. On a bird card the name box ends a tenth of the
+way down the picture; only the habitat box, over the left quarter, reaches 15.7%. So a drawing
+that begins a tenth of the way down, to the right of the habitat box, passes. That is what the
+card shows, and it is less than the guidelines ask of an artist.
 
 `import --accept 2,4,5` lets a look by the maintainer overrule those three rows and no other:
 row 2 after looking at the preview, row 4 when a close picture is not the same one, row 5 when
