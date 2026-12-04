@@ -188,19 +188,24 @@ Forest Population Monitor's percentage on a phone, which has 8px of card left.
 
 [readable-text.spec.ts](readable-text.spec.ts) is about the page's own text standing out from its
 ground: 4.5 to 1, and 3 to 1 for type of 24px and more (18.66px in bold) and for a symbol of the
-icon font. [contrast.ts](contrast.ts) reads what the browser painted: for every text its colour and
-each ground under it, at the strength the elements above give them. A switched-off filter used to
+icon font. [contrast.ts](contrast.ts) is the reader: for every text its colour and the ground of
+each element it stands in, at the strength those elements give them. A switched-off filter used to
 be drawn at half strength, words and picture together, and a reading of `color` alone does not
 show that. The tests open the list on a first visit, a search that finds nothing, the filter panel
 with its switches off and on (also at 700px wide, and with the header darkened by the keyboard and
 by the pointer), the list of expansions with one switched off, a bonus card and a bird's page, and
-fail on any text that is under its line. They also hold "off" to looking off: the picture of a
-count and of an expansion at half strength, and 2 to 1 between the off and the on colour of the
-rulings switch and the Fan Art Pack's. Text on a picture is not judged, except the power on a
-bird's page: its band is measured from the pixels of a screenshot taken with the letters hidden.
-The faces of the cards are left out, because they follow the printed cards. Two places are known
-to be under 3 to 1 and are not in the test: the site's name over the background, and the white
-cross that closes a bonus card.
+fail on any text on a plain ground that is under its line. They also hold "off" to looking off:
+the picture of a count and of an expansion at half strength, and 2 to 1 between the off and the on
+colour of the rulings switch, of the Fan Art Pack's, and of an expansion's name.
+
+What it does not judge. The reader cannot work out a ground that is a picture, so text on a
+picture is judged only where a test asks for the pixels under it (a screenshot taken with the
+letters hidden): the power on a bird's page and the cookie question. The footer's text is not
+looked at. The reader follows a text's own ancestors, so it does not see a ground that something
+else darkens: the layer Material lays over a chip while the keyboard is on it, or the shadow of an
+open list on what lies beside it. The faces of the cards are left out, because they follow the
+printed cards. Two places are known to be under 3 to 1 and are not in the test: the site's name
+over the background, and the white cross that closes a bonus card.
 
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address. It filters the
 list and reloads; opens the copied address in a second browser profile and compares the figures

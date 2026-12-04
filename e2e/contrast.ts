@@ -13,6 +13,10 @@ import { PNG } from 'pngjs'
 //
 // What this cannot work out is a ground that is a picture. Such a text comes back with `ground: null`
 // and what is painted above the picture; `onPictures` then looks at the pixels under it.
+//
+// And it follows a text's ancestors only. A ground that something else darkens is not seen: the layer
+// Material lays over a chip while the keyboard is on it is a sibling of the chip's words, and an open
+// list throws its shadow on what lies beside it. Where that matters, look at the pixels.
 
 /** Red, green, blue (0 to 255) and alpha (0 to 1). */
 export type Rgba = [number, number, number, number]

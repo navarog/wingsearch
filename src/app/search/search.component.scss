@@ -200,7 +200,8 @@ mat-select-trigger {
 // `.mat-selected` is another v15 casualty. While it never matched, every option was dimmed --
 // including the selected ones this is meant to distinguish. Only the picture is dimmed: the name
 // with it was 2 to 1. #666666 is the lightest grey that is 4.5 to 1 on the option the keyboard is
-// on, which is #e4e4e4.
+// on, which is #e4e4e4. A selected name is $switched-on, 2.2 to 1 from that: the list has no
+// checkbox, and a picture that is pale by itself (the European owl) hardly shows that it is faded.
 .expansion-option:not(.mdc-list-item--selected) {
     .option-icon {
         opacity: 0.5;
@@ -224,7 +225,7 @@ mat-select-trigger {
     .option-content {
         font-family: CardenioModernBold, AmaticSCBold, sans-serif;
         font-size: 16px;
-        color: #555555;
+        color: $switched-on;
     }
 
     .option-icon {

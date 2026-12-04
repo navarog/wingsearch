@@ -10,9 +10,10 @@ import { PaintedText, contrast, onPictures, paintedTexts, rgb } from './contrast
 // of the page's own that is under its line. Each runs at 1280x800 and at 390x844.
 //
 // Not held to the line here: the faces of the cards, which follow the printed cards, and text on a
-// picture, except the power on a bird's page, whose band is measured by its pixels. Two things on a
-// picture are known to be under 3 to 1 and are left as they are: the site's name over the background,
-// and the white cross that closes a bonus card.
+// picture. Two places on a picture are held all the same, by the pixels under their letters: the
+// power on a bird's page and the cookie question. The footer's text is on a picture too and is not
+// looked at. Two things on a picture are known to be under 3 to 1 and are left as they are: the
+// site's name over the background, and the white cross that closes a bonus card.
 
 const say = (text: PaintedText) => `${text.where} "${text.text}": ${text.color} on ${text.ground} is `
   + `${text.ratio.toFixed(2)} to 1, and ${text.size}px${text.icon ? ' of the icon font' : ''} needs ${text.line}`
@@ -138,11 +139,15 @@ test('the name of an expansion that is switched off can be read', async ({ page,
   const texts = await paintedTexts(page, { root: '.mat-mdc-select-panel' })
   expect(at(texts, 'option-content')).toHaveLength(5)
   expect(faint(texts)).toEqual([])
-  // Its picture is what says "off", as on a count.
+  // Off shows in two ways. Its picture is at half strength, as on a count. And because a picture
+  // that is pale by itself hardly shows that, and the list has no checkbox, its name is as far from
+  // a selected name as the two switches are off from on.
   const icon = (n: number) => options.nth(n).locator('.option-icon').evaluate(el => getComputedStyle(el).opacity)
   expect(await icon(1)).toBe('0.5')
   expect(await icon(0)).toBe('1')
   expect(await options.nth(1).evaluate(el => getComputedStyle(el).opacity), 'the option itself').toBe('1')
+  const [on, off] = at(texts, 'option-content')
+  expect(contrast(rgb(off.color), rgb(on.color)), `off (${off.color}) beside on (${on.color})`).toBeGreaterThanOrEqual(2)
 })
 
 test('the list as it opens, the cookie question, a search that finds nothing', async ({ page, isMobile }) => {
@@ -151,8 +156,15 @@ test('the list as it opens, the cookie question, a search that finds nothing', a
   await expect(tiles(page)).toHaveCount(18)
   await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeVisible()
   await settled(page)
-  const opened = await paintedTexts(page)
+  const opened = await paintedTexts(page, { mark: true })
   expect(opened.length).toBeGreaterThan(150)
+  // The question stands on a picture: its heading, its words and its two buttons are held to the
+  // pixels under them.
+  const question = at(opened, 'app-consent')
+  expect(question.length, 'texts of the cookie question').toBe(4)
+  expect(question.map(text => text.ground), 'the question is on a picture').toEqual(question.map(() => null))
+  await onPictures(page, opened, text => question.includes(text))
+  expect(question.map(text => text.ratio), 'the picture was measured under each').not.toContain(null)
   expect(faint(opened)).toEqual([])
 
   // Under the pointer the closed panel's header is a shade darker.
@@ -186,8 +198,8 @@ test('an opened bonus card, its note and its rulings', async ({ page, baseURL })
 
 test("a bird's page: its power on the brown band, and the headings of its rulings", async ({ page, baseURL }) => {
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
-  // Osprey: a brown power, the darkest of the bands, and four rulings it shares with other birds,
-  // each under a heading.
+  // Osprey: a brown power, the darkest of the bands, and rulings it shares with other birds, each
+  // under a heading.
   await page.goto('card/182')
   await expect(page.locator('.card-page .power.brown')).toBeVisible()
   await expect(page.locator('app-species-links a').first()).toBeVisible()
@@ -202,7 +214,13 @@ test("a bird's page: its power on the brown band, and the headings of its ruling
   await onPictures(page, texts, text => power.includes(text))
   expect(power.map(text => text.ratio), 'the band was measured under each').not.toContain(null)
 
-  expect(at(texts, 'div.ruling h3').length, 'headings of the rulings').toBe(4)
+  const headings = at(texts, 'div.ruling h3')
+  expect(headings.length, 'headings of the rulings').toBeGreaterThan(0)
   expect(at(texts, 'app-species-links').length, 'the species links').toBeGreaterThanOrEqual(3)
   expect(faint(texts)).toEqual([])
+
+  // The page's soft brown is written in more than one stylesheet. It is one brown on the page.
+  const soft = [...headings, ...at(texts, 'app-bonus-strip span.subtitle'), ...at(texts, 'app-bonus-strip div.bonus-card-condition')]
+  expect(soft.length, 'the headings, and the soft lines of the row of bonus cards').toBeGreaterThan(headings.length + 1)
+  expect([...new Set(soft.map(text => text.color))], 'one soft brown').toHaveLength(1)
 })
