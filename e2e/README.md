@@ -168,11 +168,11 @@ with one click each. It checks what a row shows (a mark under what is picked, th
 packs marked from the start, and the mark still there in a forced-colours mode), the way back at
 the end of each filtering row and that it moves nothing, the keyboard (Tab to every button, Space
 and Enter, the focus after the way back), what a screen reader is told (a named group, each
-button's name, and "pressed" of exactly the buttons
-that carry the mark, so of none in a row that shows everything), and the
+button's name, and "pressed" of the buttons that carry the mark and of a food that is excluded, so
+of none in a row that shows everything), and the
 address: what the clicks write, a reload, Back and Forward, and addresses as the site wrote them
 before the click changed, which must open the lists they opened then. The last group is a first
-visit with the cookie banner unanswered: at 1280x800, 1000x800 and 390x844, and then at 28 widths
+visit with the cookie banner unanswered: at 1280x800, 1000x800 and 390x844, and then at widths
 from 320px to 1400px, the middle of every button and of every way back must belong to it, and no
 way back may lie over the middle of another control.
 

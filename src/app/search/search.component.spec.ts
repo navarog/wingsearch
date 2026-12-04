@@ -620,7 +620,7 @@ describe('SearchComponent template', () => {
 
     // Five buttons that all said "pressed" would ask to be switched off one by one, which is what a
     // click no longer does. Nothing is pressed until something is picked.
-    it('say "pressed" to a screen reader of exactly the buttons that carry the mark: none in a row that shows everything', () => {
+    it('say "pressed" of the buttons that carry the mark and of an excluded food: of none in a row that shows everything', () => {
       const all = [...POWERS, ...FOODS, ...NESTS, ...BEAKS, ...PACKS]
       expect(pressed([...POWERS, ...FOODS, ...NESTS, ...BEAKS])).toEqual([])
       expect(pressed(all)).toEqual(marked(all))
@@ -790,6 +790,36 @@ describe('SearchComponent template', () => {
       // With the three colours on screen all on, the two without a button are on again as well.
       click('brown power', 'white power')
       expect(component().query.colors).toEqual(defaultQuery().colors)
+    })
+
+    // A colour without a button can be off all the same: picked away while it had one, or left out
+    // by a link (`?power=brown,pink,white&expansion=base&promo=`). No bird on the list has it, so
+    // the row takes nothing out of the list and says so: no mark and no way back. The pick itself
+    // is kept, in the query and in the address, and shows again when the buttons are back.
+    it('keep a pick while the colours it left out have no button: nothing is marked until they are back', () => {
+      const bar = TestBed.inject(ADDRESS_BAR) as FakeAddressBar
+      click('brown power', 'pink power', 'white power')
+      const picked = { brown: true, pink: true, white: true, teal: false, yellow: false }
+      expect(marked(POWERS)).toEqual(['brown power', 'pink power', 'white power'])
+
+      component().expansionChange(['core'])
+      click(...PACKS)
+
+      expect(button('teal power')).toBeNull()
+      expect(button('yellow power')).toBeNull()
+      expect(marked(POWERS.slice(0, 3))).toEqual([])
+      expect(pressed(POWERS.slice(0, 3))).toEqual([])
+      expect(faint(POWERS.slice(0, 3))).toEqual([])
+      expect(wayBack('Show all power colors')).toBeNull()
+      expect(component().query.colors).toEqual(picked)
+      expect(bar.search()).toBe('?power=brown,pink,white&expansion=base&promo=')
+
+      // The Asian promo pack has both a teal and a yellow power.
+      click('Additional Asian Avians promo pack')
+
+      expect(marked(POWERS)).toEqual(['brown power', 'pink power', 'white power'])
+      expect(faint(POWERS)).toEqual(['teal power', 'yellow power'])
+      expect(wayBack('Show all power colors')).not.toBeNull()
     })
 
     it('are pressed by Enter and by Space, once for each press, and Space does not scroll the page', () => {
