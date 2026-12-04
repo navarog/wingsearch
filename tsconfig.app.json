@@ -4,7 +4,8 @@
     "outDir": "./out-tsc/app"
   },
   "files": [
-    "src/main.ts"
+    "src/main.ts",
+    "src/ai-pack/main.ts"
   ],
   "include": [
     "src/**/*.d.ts"
