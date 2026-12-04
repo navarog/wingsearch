@@ -54,7 +54,7 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | ![historian](../src/assets/icons/png/historian.png)    | [historian] |
 | ![photographer](../src/assets/icons/png/photographer.png) | [photographer] |
 
-Write a code exactly as the table, or the English text of the same card, has it. The site draws whatever name stands between the brackets, so a misspelt code (`[dice]` for `[die]`) or a translated one shows as a broken picture. Square brackets around anything else are printed as they are, so use them only where the English text has them too. `npm run test:data`, which runs on every pull request, names each text that breaks either rule.
+Write a code exactly as the table, or the English text of the same card, has it. The site draws whatever name stands between the brackets, so a misspelt code (`[dice]` for `[die]`) or a translated one does not show the icon: the card shows a broken picture, or the word in its brackets. Square brackets around anything else are printed as they are, so use them only where the English text has them too. `npm run test:data`, which runs on every pull request, names each text that breaks either rule.
 
 
 ## Excel sheets
