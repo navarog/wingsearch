@@ -37,11 +37,13 @@ between them set all six in Jost, and asks the browser what it painted: no text 
 the footer may come from a system font, each letter of it, set alone in the same weight and
 style, must come from a web font (a failure names the letter and the font that drew it), and
 the two files must have been fetched from the site. In each of the other languages the same
-page must not ask for the two files at all. One more test is about the shape of Є and є, which
-are Jost's Э and э turned half a turn: it draws both large at the lightest, the regular and the
-heaviest weight, turns Jost's letter and lays the one over the other. The site sets Jost no
-heavier than regular, so a letter that is wrong only in the heavy weights (Jost's С with the
-bar of Э is) would show in no picture of a page.
+page must not ask for the two files at all. One more test is about the shapes. No outline of
+the six was drawn anew: І і Ї ї are Jost's I i Ï ï as they stand, and Є є are Jost's Э э turned
+half a turn. The test draws each of the six large at the lightest, the regular and the heaviest
+weight, upright and italic, draws the letter of Jost it was made from, turns that one where it
+was turned, and lays the one over the other. The site sets Jost no heavier than regular, so a
+letter that is wrong only in the heavy weights (Jost's С with the bar of Э is) would show in no
+picture of a page.
 
 [icons.spec.ts](icons.spec.ts) is about the icon font, which holds only the icons the site uses
 (`src/assets/fonts/material-icons.list`). A name the font does not have is drawn as its letters,

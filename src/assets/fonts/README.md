@@ -156,7 +156,12 @@ Jost 3.710 has the Russian alphabet, but not the letters Ukrainian adds to it th
 text uses: Є І Ї є і ї. In Ukrainian text set in Jost, a browser took those six from a font of
 the visitor's system, so words had letters of another shape and weight in the middle. The two
 `jost-ukrainian` files hold exactly those six letters, in Jost's own shapes, with Jost's weight
-axis:
+axis.
+
+**No outline in them was drawn anew.** A script copies or turns outlines that are in Jost: it
+reads Jost's own files, takes six of their glyphs and writes them out under the six code points,
+four as they stand and two turned half a turn. The script holds no outline of its own, so every
+point of the six letters is a point of a Jost glyph, where Jost has it or turned:
 
 - **І і Ї ї** are Jost's Latin I i Ï ï, unchanged: the same outlines, widths and variations.
 - **Є є** are Jost's Э э turned half a turn: the whole letter, bowl and bar, in every master of
@@ -168,8 +173,9 @@ axis:
   - In the heavier weights it is not. Jost thins and opens the bowl of Э to make room for the
     bar, by up to 32 thousandths at weight 900, and Є є have that bowl. С с with the same bar
     would close up: at weight 900 the bar would be thicker than the opening it stands in.
-  - є is as wide as э, which below the regular weight is a little wider than с (4 thousandths at
-    weight 300, 10 at weight 100).
+  - є is as wide as э, which is not always as wide as с. Below the regular weight э is a little
+    wider (4 thousandths at weight 300, 10 at weight 100), and in the italic above it too (up to
+    3 thousandths, at weight 900).
 - **One thing is added**: a kerning pair for two Ї and for two ї in a row. The dots of Jost's ï
   reach past the letter's own width, which no Latin word notices; in «її» (her, its) the two
   inner dots would run into one. The pair sets them about a third as far apart as the two dots
@@ -204,8 +210,8 @@ python3 <the repository>/scripts/fonts/jost-ukrainian.py pkg/package/files .
 
 If a later Jost has these letters itself, drop the two files and their two rules: the rules
 stand before the `cyrillic` ones so that the designer's own letters would already be the ones
-drawn, and `test/fonts.test.mjs` fails as soon as another Jost file has a glyph for one of
-them.
+drawn, and `test/jost-ukrainian.test.mjs` fails as soon as another Jost file has a glyph for one
+of them.
 
 ## The icon font
 

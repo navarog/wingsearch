@@ -3,7 +3,8 @@
 
 Jost 3.710 has the Russian alphabet but not the letters Ukrainian adds to it that the site's
 text uses: Є І Ї є і ї. This writes them into two small font files, one upright and one italic,
-both with Jost's weight axis (100 to 900):
+both with Jost's weight axis (100 to 900). It draws nothing. It holds no outline of its own:
+every point it writes is a point of a glyph in Jost's files, copied where it is or turned:
 
     І і Ї ї   are Jost's Latin I i Ï ï, unchanged: the same outlines, widths and variations.
               In a geometric face these letters are the same shapes in both alphabets. The one

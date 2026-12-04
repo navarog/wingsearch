@@ -168,7 +168,8 @@ template asks for an icon that is not in the list, or the file does not hold exa
 
 `jost-ukrainian.py` makes `src/assets/fonts/jost-ukrainian-wght-normal.woff2` and
 `-italic.woff2`: the six Ukrainian letters Є І Ї є і ї, which Jost lacks, made from Jost's own
-glyphs (І і Ї ї are its I i Ï ï, Є є are its Э э turned half a turn). It reads the files of the
+glyphs (І і Ї ї are its I i Ï ï, Є є are its Э э turned half a turn). It draws nothing: it holds
+no outline of its own, and copies or turns outlines that are in Jost. It reads the files of the
 `@fontsource-variable/jost` package from a folder you give it and fetches nothing. Run with the
 same pinned fontTools and brotli it gives the same two files byte for byte, and
 `test/fonts.test.mjs` compares the committed files with the SHA-256 their README rows carry.

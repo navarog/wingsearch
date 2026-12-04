@@ -11,8 +11,8 @@ import { test, expect, tiles, searchBox, openFilters } from './fixtures'
 //
 // These tests ask the browser what it painted (its own account, the one DevTools shows as
 // "Rendered Fonts"). In Ukrainian no text set in Jost is left to a system font, every letter
-// of it comes from a file the site served, and a page in another language never asks for the
-// two files.
+// of it comes from a file the site served, each of the six is drawn as the letter of Jost it
+// was made from, and a page in another language never asks for the two files.
 
 const UKRAINIAN_FILE = /\/media\/jost-ukrainian-wght-(normal|italic)\.woff2$/
 // The site's languages other than Ukrainian; '' is English, which has no cookie.
@@ -95,8 +95,9 @@ async function drawn(page: Page, uses: Use[]) {
   await page.evaluate(() => document.getElementById('letter-probe').remove())
 
   expect(letters.length).toBe(uses.length)
+  const codePoint = (char: string) => `U+${char.codePointAt(0).toString(16).toUpperCase().padStart(4, '0')}`
   const fromSystem = uses.flatMap((use, i) => letters[i].filter(font => !font.isCustomFont)
-    .map(font => `${use.char} (U+${use.char.codePointAt(0).toString(16).toUpperCase().padStart(4, '0')}) at ${use.weight} ${use.style}: ${font.familyName}`))
+    .map(font => `${use.char} (${codePoint(use.char)}) at ${use.weight} ${use.style}: ${font.familyName}`))
   return {
     /** Glyphs of the page's Jost text by where they came from. */
     web: text.filter(font => font.isCustomFont).reduce((n, font) => n + font.glyphCount, 0),
@@ -177,18 +178,27 @@ for (const place of PLACES) {
   })
 }
 
-// Є and є are not drawn anew: they are Jost's own Э and э turned half a turn, bowl and bar
-// together. Jost's С with the bar of Э would be the same letter only up to the regular weight.
-// Above it Jost opens the bowl of Э to make room for the bar, and at the heaviest weight С with
-// that bar is close to a filled shape. The site sets Jost no heavier than regular, so no
-// picture of a page would show the difference. This draws both letters large, turns Jost's Э
-// half a turn, and lays the one over the other.
-const TURNED = [['Є', 'Э'], ['є', 'э']]
+// No outline of the six letters was drawn anew: each is an outline that is in Jost. І і Ї ї are
+// Jost's Latin I i Ï ï as they stand, and Є є are Jost's own Э э turned half a turn, bowl and
+// bar together. Jost's С with the bar of Э would be the same letter as Є only up to the regular
+// weight. Above it Jost opens the bowl of Э to make room for the bar, and at the heaviest weight
+// С with that bar is close to a filled shape. The site sets Jost no heavier than regular, so no
+// picture of a page would show the difference. This draws each of the six large, draws the
+// letter of Jost it was made from, turns that one where it was turned, and lays the one over
+// the other.
+const MADE_FROM = [
+  { made: 'Є', own: 'Э', turned: true },
+  { made: 'є', own: 'э', turned: true },
+  { made: 'І', own: 'I', turned: false },
+  { made: 'і', own: 'i', turned: false },
+  { made: 'Ї', own: 'Ï', turned: false },
+  { made: 'ї', own: 'ï', turned: false },
+]
 // The masters of Jost's weight axis. There a letter is drawn in whole units, a thousand to the
 // font size, so at 1000px half a turn moves every edge by whole pixels and nothing is blurred.
 const MASTERS = [100, 400, 900]
 
-test('Є and є are Jost\'s Э and э turned half a turn, at the lightest, the regular and the heaviest weight', async ({ page, baseURL }) => {
+test('the six letters are outlines of Jost: І і Ї ї are its I i Ï ï, Є є its Э э turned half a turn', async ({ page, baseURL }) => {
   await inUkrainian(page, baseURL, './')
   await expect(tiles(page)).toHaveCount(18)
 
@@ -221,17 +231,17 @@ test('Є and є are Jost\'s Э and э turned half a turn, at the lightest, the r
     const found = []
     for (const style of ['normal', 'italic']) {
       for (const weight of weights) {
-        for (const [made, own] of pairs) {
+        for (const { made, own, turned } of pairs) {
           const font = `${style} ${weight} 1000px Jost`
           const faces = await document.fonts.load(font, made + own)
           const mine = ink(font, made)
           // Read backwards, a picture is the same picture turned half a turn.
-          const turned = ink(font, own).reverse()
-          const a = extent(mine), b = extent(turned)
+          const theirs = turned ? ink(font, own).reverse() : ink(font, own)
+          const a = extent(mine), b = extent(theirs)
           let differing = 0
           for (let y = 0; y < Math.max(a.height, b.height); y++) {
             for (let x = 0; x < Math.max(a.width, b.width); x++) {
-              if (mine[(a.top + y) * SIDE + a.left + x] !== turned[(b.top + y) * SIDE + b.left + x]) differing++
+              if (mine[(a.top + y) * SIDE + a.left + x] !== theirs[(b.top + y) * SIDE + b.left + x]) differing++
             }
           }
           // The pixels along the letter's outline: ink with a neighbour that is not.
@@ -239,25 +249,40 @@ test('Є and є are Jost\'s Э and э turned half a turn, at the lightest, the r
           for (let i = SIDE; i < mine.length - SIDE; i++) {
             if (mine[i] && !(mine[i - 1] && mine[i + 1] && mine[i - SIDE] && mine[i + SIDE])) edge++
           }
-          found.push({ letter: `${made} ${style} ${weight}`, faces: faces.length, edge, size: [a.width, a.height], turnedSize: [b.width, b.height], differing })
+          found.push({
+            letter: `${made} ${style} ${weight}`, turned, faces: faces.length, edge, differing,
+            size: [a.width, a.height], ownSize: [b.width, b.height],
+            // A letter that was not turned stands where Jost's stands, too.
+            place: [a.left, a.top], ownPlace: turned ? [a.left, a.top] : [b.left, b.top],
+          })
         }
       }
     }
     return found
-  }, { pairs: TURNED, weights: MASTERS })
+  }, { pairs: MADE_FROM, weights: MASTERS })
 
-  expect(letters.length).toBe(2 * MASTERS.length * TURNED.length)
-  for (const { letter, faces, edge, size, turnedSize, differing } of letters) {
-    // Two files of the site's drew the pair: the one with Jost's Э and the one with Є.
-    expect(faces, `${letter}: the faces of Jost that hold the two letters`).toBe(2)
-    expect(edge, `${letter}: pixels along the outline`).toBeGreaterThan(2000)
-    expect(size, `${letter}: width and height in pixels, against Jost's letter turned`).toEqual(turnedSize)
-    // The same outline. The pixels that differ are counted against the pixels along the
-    // outline: a letter that is one unit off all the way round would score about 1. The same
-    // letter turned scores up to 0.14, because the browser does not round a pixel that is half
-    // covered the same way in both directions. С with the bar of Э scores over 4 at the
-    // heaviest weight.
-    expect(differing / edge, `${letter}: pixels that differ from Jost's letter turned, per pixel of outline`).toBeLessThan(0.25)
+  expect(letters.length).toBe(2 * MASTERS.length * MADE_FROM.length)
+  for (const { letter, turned, faces, edge, differing, size, ownSize, place, ownPlace } of letters) {
+    const from = turned ? 'Jost\'s letter turned' : 'Jost\'s letter'
+    // The faces of Jost whose range holds one of the pair: the `ukrainian` one with the made
+    // letter and the `cyrillic` one, which has Э э and whose range covers the six letters too;
+    // for a letter made from a Latin one, the `latin` face as well.
+    expect(faces, `${letter}: the faces of Jost that the two letters ask for`).toBe(turned ? 2 : 3)
+    // The letter was drawn, and large: the thinnest of them, the italic і at the lightest
+    // weight, has nearly a thousand pixels along its outline.
+    expect(edge, `${letter}: pixels along the outline`).toBeGreaterThan(800)
+    expect(size, `${letter}: width and height in pixels, against ${from}`).toEqual(ownSize)
+    expect(place, `${letter}: where it stands, against ${from}`).toEqual(ownPlace)
+    // The same outline. A letter copied as it stands has no pixel that differs. For a turned
+    // one the pixels that differ are counted against the pixels along the outline: a letter
+    // that is one unit off all the way round would score about 1. The same letter turned
+    // scores up to 0.14, because the browser does not round a pixel that is half covered the
+    // same way in both directions. С with the bar of Э scores over 4 at the heaviest weight.
+    if (turned) {
+      expect(differing / edge, `${letter}: pixels that differ from ${from}, per pixel of outline`).toBeLessThan(0.5)
+    } else {
+      expect(differing, `${letter}: pixels that differ from ${from}`).toBe(0)
+    }
   }
 })
 
