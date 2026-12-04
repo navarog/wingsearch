@@ -118,7 +118,9 @@ phone, the name printed on the card), without moving anything, and without a tra
 reduced motion is asked for. From the keyboard, Space, Shift+Space, End, Home and the arrows
 scroll the page, Tab reaches "All cards", and Enter there, Escape and Back each return to the
 list with the focus on the tile. "All cards" returns to the place the list was left at, and to
-exactly the filtered list a card was opened from; a click beside the sheet closes the page, and
+exactly the filtered list a card was opened from; from a card opened from a result of the rules
+question page it leads to the list as well, where Back is the card again and then the question,
+while Escape and a click beside the sheet return to the question and its rulings; a click beside the sheet closes the page, and
 a selection dragged across the sheet's edge does not, whether it began on the text or beside the
 sheet. The headings must come in order, a ruling's
 link must draw the next card anew, and no request may be made for a plate, which the site does

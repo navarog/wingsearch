@@ -9,6 +9,7 @@ import { filter } from 'rxjs/operators'
 import { MatDialog } from '@angular/material/dialog'
 import { scroll } from '../store/app.actions'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
+import { TO_THE_LIST } from '../bird-card/card-page-bar/card-page-bar.component'
 import { BonusCardDetailComponent } from '../bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { AnalyticsService } from '../analytics.service'
 import { ActivatedRoute, NavigationEnd, Router } from '@angular/router'
@@ -173,11 +174,15 @@ export class DisplayComponent implements OnInit {
       id,
       autoFocus: 'dialog',
       ariaLabelledBy: 'bird-dialog-title',
-    }).afterClosed().subscribe(() => {
+    }).afterClosed().subscribe(how => {
       if (pages.every(other => other === id || !this.dialog.getDialogById(other)))
         this.releaseListWidth()
-      if ([...pages, this.BONUS_DIALOG_ID].every(other => other === id || !this.dialog.getDialogById(other)))
-        this.leaveCard()
+      if (![...pages, this.BONUS_DIALOG_ID].every(other => other === id || !this.dialog.getDialogById(other)))
+        return
+      // "All cards" in the page's bar leads to the list, as it says, also from a card that was opened
+      // from a rules question. Closed in any other way, the card goes back to where it was opened.
+      if (how === TO_THE_LIST) this.router.navigateByUrl('/')
+      else this.leaveCard()
     })
   }
 
