@@ -4,7 +4,7 @@ import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog'
 import { provideLocationMocks } from '@angular/common/testing'
 import { Router, RouterModule, provideRouter } from '@angular/router'
 import { provideMockStore } from '@ngrx/store/testing'
-import { ADDRESS_DELAY, RulingFinderComponent } from './ruling-finder.component'
+import { ADDRESS_DELAY, RulingFinderComponent, RulingFinderData } from './ruling-finder.component'
 import { ApplinkDirective } from '../applink.directive'
 import { IconizePipe } from '../iconize.pipe'
 import { SafePipe } from '../safe.pipe'
@@ -17,14 +17,16 @@ import Fixture from '../store/ruling-finder.fixture.json'
 describe('RulingFinderComponent', () => {
   let fixture: ComponentFixture<RulingFinderComponent>
   let router: Router
-  const data = { question: '' }
+  const data: RulingFinderData = { question: '' }
   const ref = jasmine.createSpyObj('DialogRef', ['close'])
   const finder = rulingFinder(initialState.birdCards, initialState.bonusCards)
   const iconize = new IconizePipe()
 
-  const open = (question: string): HTMLElement => {
+  // In the dialog the pane limits the height and the results scroll; `height` stands in for the pane.
+  const open = (question: string, height = ''): HTMLElement => {
     data.question = question
     fixture = TestBed.createComponent(RulingFinderComponent)
+    fixture.nativeElement.style.height = height
     fixture.detectChanges()
     return fixture.nativeElement
   }
@@ -33,6 +35,7 @@ describe('RulingFinderComponent', () => {
   const words = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
 
   beforeEach(() => {
+    delete data.place
     TestBed.configureTestingModule({
       declarations: [RulingFinderComponent, IconizePipe, SafePipe, ApplinkDirective],
       imports: [RouterModule],
@@ -208,6 +211,33 @@ describe('RulingFinderComponent', () => {
       { queryParams: { q: 'Can the Bronzed Cowbird hold any eggs?' }, replaceUrl: true })
   }))
 
+  // A link followed straight after the last letter must leave the whole question in the address
+  // behind it: that entry is where Back, and closing the card, return to.
+  it('brings the address up to date at once when the box is left', fakeAsync(() => {
+    const el = open('')
+
+    fixture.componentInstance.onInput('Can the Bronzed Cowbird hold any eggs?')
+    el.querySelector('input').dispatchEvent(new Event('blur'))
+    expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'],
+      { queryParams: { q: 'Can the Bronzed Cowbird hold any eggs?' }, replaceUrl: true })
+
+    tick(ADDRESS_DELAY)
+    el.querySelector('input').dispatchEvent(new Event('blur'))
+    expect(router.navigate).toHaveBeenCalledTimes(1)
+  }))
+
+  it('and when the results are touched, where a phone may leave the cursor in the box', fakeAsync(() => {
+    const el = open('')
+
+    fixture.componentInstance.onInput('pink power')
+    fixture.detectChanges()
+    el.querySelector('.finder-results a.card-link').dispatchEvent(new Event('pointerdown', { bubbles: true }))
+    expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'], { queryParams: { q: 'pink power' }, replaceUrl: true })
+
+    tick(ADDRESS_DELAY)
+    expect(router.navigate).toHaveBeenCalledTimes(1)
+  }))
+
   it('takes the question out of the address when the box is emptied', fakeAsync(() => {
     open('Can the Bronzed Cowbird hold any eggs?')
 
@@ -245,6 +275,43 @@ describe('RulingFinderComponent', () => {
     expect(words(rulings(el)[0].querySelector('h3'))).toBe('Once between turns')
     expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'],
       { queryParams: { q: 'Can I use a pink power on my own turn?' }, replaceUrl: true })
+  })
+
+  describe('on the way to a card and back', () => {
+    const question = 'Can I use a pink power on my own turn?'
+    const links = (el: HTMLElement) => Array.from(el.querySelectorAll<HTMLElement>('a.card-link'))
+
+    it('says where the reader is: how far down, on which card link, and which card lists are open', () => {
+      const el = open(question, '360px')
+      const entry = finder.search(question).hits[0].entry
+
+      expect(fixture.componentInstance.place()).toEqual({ question, top: 0, link: -1, expanded: [] })
+
+      el.querySelector<HTMLButtonElement>('.ruling-cards .more').click()
+      fixture.detectChanges()
+      links(el)[11].focus()
+      el.querySelector('.finder-body').scrollTop = 150
+      expect(fixture.componentInstance.place()).toEqual({ question, top: 150, link: 11, expanded: [entry.key] })
+    })
+
+    it('opens where the reader was: the same lists open, as far down, with the focus on the link that was followed', () => {
+      const entry = finder.search(question).hits[0].entry
+      data.place = { question, top: 150, link: 11, expanded: [entry.key] }
+      const el = open(question, '360px')
+
+      expect(links(el).length).toBeGreaterThan(entry.cards.length)
+      expect(el.querySelector('.finder-body').scrollTop).toBe(150)
+      expect(document.activeElement).toBe(links(el)[11])
+      expect(links(el)[11].getAttribute('href')).toBe(`/card/${entry.cards[11].id}`)
+    })
+
+    it('opens at the top, and takes the focus from nobody, without a place', () => {
+      const before = document.activeElement
+      const el = open(question, '360px')
+
+      expect(el.querySelector('.finder-body').scrollTop).toBe(0)
+      expect(document.activeElement).toBe(before)
+    })
   })
 
   it('closes through the dialog, so that leaving is one thing whoever asks for it', () => {

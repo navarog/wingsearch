@@ -148,6 +148,88 @@ test('a result leads to its card, and Back and closing the card both return to t
   await expect(page.locator('html')).not.toHaveClass(/cdk-global-scrollblock/)
 })
 
+// The address follows the typing 400 ms late. A result followed sooner than that used to leave the
+// old address behind it, and the way back from the card opened an empty box.
+test('a result followed straight after the last letter leaves the whole question behind it', async ({ page }, testInfo) => {
+  const card = () => rulings(page).first().getByRole('heading').getByRole('link', { name: COWBIRD.name })
+  // A finger on a phone: there a tap can leave the cursor in the box.
+  const follow = () => testInfo.project.use.hasTouch ? card().tap() : card().click()
+  const typeAndFollow = async () => {
+    // Not ask(): that waits for the address, and this must be quicker than the address.
+    await box(page).fill(COWBIRD.question)
+    await follow()
+    await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${COWBIRD.id}$`))
+    await expect(page.getByRole('dialog').locator('.card-content .title')).toHaveText(COWBIRD.name)
+  }
+  const expectQuestion = async () => {
+    await expect(page).toHaveURL(address(COWBIRD.question))
+    await expect(box(page)).toHaveValue(COWBIRD.question)
+    await expect(rulings(page).first().locator('.ruling-text')).toHaveText(COWBIRD.ruling)
+  }
+
+  await page.goto('./rulings')
+  await typeAndFollow()
+  await page.getByRole('dialog').getByRole('button', { name: 'Clear' }).click()
+  await expectQuestion()
+
+  // And with a question already in the address, a changed one.
+  await box(page).fill('')
+  await expect(page).toHaveURL(/\/wingsearch\/rulings$/)
+  await typeAndFollow()
+  await page.goBack()
+  await expectQuestion()
+})
+
+// The card's dialog replaces this one, which is built again on the way back. The list keeps its
+// scroll position and gives the focus back to the tile; a result does the same.
+test('the way back from a card finds the page as it was left: as far down, the lists open, the focus on the link', async ({ page }) => {
+  await page.goto('./rulings')
+  await ask(page, 'Can I use a pink power on my own turn?')
+  const body = finder(page).locator('.finder-body')
+  const top = () => body.evaluate(el => el.scrollTop)
+
+  // Every card list open makes the page long enough to scroll at both sizes.
+  const more = finder(page).getByRole('button', { name: /more cards$/ })
+  const fewer = finder(page).getByRole('button', { name: 'Show fewer cards' })
+  const lists = await more.count()
+  expect(lists).toBeGreaterThan(1)
+  for (let open = 1; open <= lists; open++) {
+    await more.first().click()
+    await expect(fewer).toHaveCount(open)
+  }
+  // However long the results, the dialog ends inside the screen and the results scroll in it: the
+  // page behind is pinned, so anything below the screen's edge could not be reached at all.
+  const frame = await finder(page).boundingBox()
+  expect(frame.y).toBeGreaterThanOrEqual(0)
+  expect(frame.y + frame.height).toBeLessThanOrEqual(page.viewportSize().height)
+  expect(await body.evaluate(el => el.scrollHeight - el.clientHeight)).toBeGreaterThan(100)
+  const last = rulings(page).last()
+  const link = last.locator('.ruling-cards a.card-link').last()
+  const name = await link.innerText()
+  const href = await link.getAttribute('href')
+
+  for (const leave of ['Back', 'the close button']) {
+    await link.scrollIntoViewIfNeeded()
+    const left = await top()
+    expect(left, 'the link is far enough down to need scrolling').toBeGreaterThan(100)
+    await link.click()
+    await expect(page).toHaveURL(new RegExp(`${href}$`))
+    await expect(page.getByRole('dialog').locator('.card-content .title')).toHaveText(name)
+
+    if (leave === 'Back') await page.goBack()
+    else await page.getByRole('dialog').getByRole('button', { name: 'Clear' }).click()
+    await expect(finder(page)).toBeVisible()
+    await expect(fewer, `after ${leave}`).toHaveCount(lists)
+    await expect(link, `after ${leave}`).toBeFocused()
+    expect(Math.abs(await top() - left), `scrolled as before, after ${leave}`).toBeLessThanOrEqual(1)
+    await expect(link).toBeInViewport()
+  }
+
+  // Tab goes on from the link, inside the dialog.
+  await page.keyboard.press('Tab')
+  await expect(last.getByRole('button', { name: 'Show fewer cards' })).toBeFocused()
+})
+
 test('the keyboard opens it, stays inside it, and Escape gives the focus back to the link', async ({ page }) => {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)

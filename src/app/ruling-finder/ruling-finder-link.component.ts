@@ -7,7 +7,7 @@ import { Subscription } from 'rxjs'
 import { take } from 'rxjs/operators'
 import { HOME_TITLE } from '../display/display.component'
 import { RULINGS_PATH, State, selectRulingQuestion } from '../store/router'
-import { RULING_FINDER_TITLE_ID, RulingFinderComponent, RulingFinderData } from './ruling-finder.component'
+import { RULING_FINDER_TITLE_ID, RulingFinderComponent, RulingFinderData, RulingFinderPlace } from './ruling-finder.component'
 
 /**
  * The link from the list to the rules question page, and the one place that opens and closes that
@@ -36,6 +36,8 @@ export class RulingFinderLinkComponent implements OnDestroy {
 
   private ref: DialogRef<void, RulingFinderComponent> | null = null
   private question: string | null = null
+  // Where the reader was when the address took the dialog away, for the way back (see open()).
+  private place: RulingFinderPlace | null = null
   private subscription: Subscription
 
   constructor() {
@@ -50,7 +52,12 @@ export class RulingFinderLinkComponent implements OnDestroy {
       // The page has a file of its own (tools/card-pages), served with its own title. As with a
       // card's page, the tab goes back to the title it always had once the person moves on.
       if (leaving && this.title.getTitle() !== HOME_TITLE) this.title.setTitle(HOME_TITLE)
-      if (question === null) return this.close()
+      if (question === null) {
+        // Taken away by the address, which is a result's card more often than not. When the person
+        // closed it, `ref` is gone already and there is no place to come back to.
+        this.place = this.ref ? this.ref.componentInstance.place() : null
+        return this.close()
+      }
       if (this.ref) return this.ref.componentInstance.showQuestion(question)
       // Back from a card: its dialog is still on its way out, for the same reason as above. With no
       // dialog open this runs at once.
@@ -60,8 +67,12 @@ export class RulingFinderLinkComponent implements OnDestroy {
 
   private open() {
     if (this.ref || this.question === null) return
+    // The same question as when the address took the dialog away: Back from a card, or the card
+    // closed. Any other way here starts at the top.
+    const place = this.place?.question === this.question ? this.place : undefined
+    this.place = null
     const ref = this.ref = this.dialog.open<void, RulingFinderData, RulingFinderComponent>(RulingFinderComponent, {
-      data: { question: this.question },
+      data: place ? { question: this.question, place } : { question: this.question },
       panelClass: 'ruling-finder-panel',
       ariaLabelledBy: RULING_FINDER_TITLE_ID,
       // A link with a question in it opens on its results, and the cursor in the box would raise a

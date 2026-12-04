@@ -7,8 +7,10 @@
 
 <mat-form-field appAnalyticsEvent="Rules question" appearance="fill" class="finder-field">
   <mat-label>Ask a rules question</mat-label>
+  <!-- The address follows the typing a moment late. Leaving the box brings it up to date at once, so
+  that a link followed straight after the last letter leaves the whole question behind it. -->
   <input #box matInput type="text" autocomplete="off" enterkeyhint="search" maxlength="500" [value]="question()"
-    (input)="onInput(box.value)" (keydown.enter)="writeAddress()">
+    (input)="onInput(box.value)" (keydown.enter)="writeAddress()" (blur)="writeAddress()">
   @if (question()) {
     <button mat-icon-button matSuffix type="button" aria-label="Clear" (click)="onInput(''); box.focus()">
       <mat-icon>close</mat-icon>
@@ -17,7 +19,9 @@
   <mat-hint>In plain words, in English. Name the card if it is about one.</mat-hint>
 </mat-form-field>
 
-<div class="finder-body">
+<!-- A phone can leave the cursor in the box when a link is tapped, so a touch on the results counts
+as leaving it too. -->
+<div class="finder-body" (pointerdown)="writeAddress()">
   <!-- How the page tells the two kinds of result apart: rulings that are close to the question, and
   rulings that are only the nearest by wording when none is close. The first sentence is the status
   a screen reader is told when it changes, so it is always in the page, and it is short: the rest

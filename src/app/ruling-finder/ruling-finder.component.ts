@@ -1,4 +1,4 @@
-import { Component, OnDestroy, computed, inject, signal } from '@angular/core'
+import { Component, ElementRef, OnDestroy, afterNextRender, computed, inject, signal } from '@angular/core'
 import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog'
 import { Router } from '@angular/router'
 import { Store } from '@ngrx/store'
@@ -8,8 +8,23 @@ import { RulingEntry, RulingSearchResult, cardName, rulingFinder } from '../stor
 
 export const RULING_FINDER_TITLE_ID = 'ruling-finder-title'
 
+/**
+ * Where the reader was on the page when a link took them to a card: how far down the results, on
+ * which card link, and which card lists were open. The dialog is closed for the card and built
+ * again on the way back, and without this it came back at the top with the focus on nothing, where
+ * the list puts both back (see "Routing and card detail" in CLAUDE.md).
+ */
+export interface RulingFinderPlace {
+  question: string
+  top: number
+  /** The focused card link, counted among the page's card links; -1 when the focus was elsewhere. */
+  link: number
+  expanded: number[]
+}
+
 export interface RulingFinderData {
   question: string
+  place?: RulingFinderPlace
 }
 
 // How long the question has to rest before it is written into the address. Long enough that typing
@@ -40,6 +55,7 @@ export class RulingFinderComponent implements OnDestroy {
   private router = inject(Router)
   private ref = inject<DialogRef<void>>(DialogRef)
   private data = inject<RulingFinderData>(DIALOG_DATA)
+  private host: HTMLElement = inject(ElementRef).nativeElement
 
   readonly titleId = RULING_FINDER_TITLE_ID
   // The widest general ruling reaches 315 cards; the rest are behind a button, as in the rulings view.
@@ -84,12 +100,39 @@ export class RulingFinderComponent implements OnDestroy {
   })
 
   /** The general rulings whose whole card list has been asked for, by `entry.key`. */
-  readonly expanded = signal<ReadonlySet<number>>(new Set())
+  readonly expanded = signal<ReadonlySet<number>>(new Set(this.data.place?.expanded))
 
   // The question the address holds, as far as this dialog knows. The address follows the typing a
   // moment late, so an address that only repeats what was written to it must not undo the typing.
   private written = this.data.question
   private timer: ReturnType<typeof setTimeout>
+
+  constructor() {
+    const place = this.data.place
+    // Back from a card: the results where they were, and the focus on the link that was followed.
+    if (place) afterNextRender(() => {
+      this.body.scrollTop = place.top
+      this.cardLinks[place.link]?.focus({ preventScroll: true })
+    })
+  }
+
+  private get body(): HTMLElement {
+    return this.host.querySelector('.finder-body')
+  }
+
+  private get cardLinks(): HTMLElement[] {
+    return Array.from(this.host.querySelectorAll<HTMLElement>('a.card-link'))
+  }
+
+  /** Where the reader is, for RulingFinderLinkComponent to hand back when the page is opened again. */
+  place(): RulingFinderPlace {
+    return {
+      question: this.written,
+      top: this.body.scrollTop,
+      link: this.cardLinks.indexOf(document.activeElement as HTMLElement),
+      expanded: Array.from(this.expanded()),
+    }
+  }
 
   get total(): number {
     return this.finder().entries.length

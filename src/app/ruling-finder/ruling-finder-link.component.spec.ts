@@ -5,7 +5,7 @@ import { Router } from '@angular/router'
 import { Store } from '@ngrx/store'
 import { BehaviorSubject, Subject, of } from 'rxjs'
 import { RulingFinderLinkComponent } from './ruling-finder-link.component'
-import { RulingFinderComponent } from './ruling-finder.component'
+import { RulingFinderComponent, RulingFinderPlace } from './ruling-finder.component'
 import { HOME_TITLE } from '../display/display.component'
 import { selectRulingQuestion } from '../store/router'
 
@@ -14,7 +14,9 @@ import { selectRulingQuestion } from '../store/router'
 describe('RulingFinderLinkComponent', () => {
   let question$: BehaviorSubject<string | null>
   let allClosed$: Subject<void> | null
-  let opened: { config: any, closed: Subject<void>, close: jasmine.Spy, componentInstance: { showQuestion: jasmine.Spy } }[]
+  let opened: {
+    config: any, closed: Subject<void>, close: jasmine.Spy, componentInstance: { showQuestion: jasmine.Spy, place: jasmine.Spy }
+  }[]
   let navigate: jasmine.Spy
   let title: Title
 
@@ -30,7 +32,12 @@ describe('RulingFinderLinkComponent', () => {
           get afterAllClosed() { return allClosed$ || of(undefined) },
           open: (component: unknown, config: any) => {
             expect(component).toBe(RulingFinderComponent)
-            const ref = { config, closed: new Subject<void>(), close: null, componentInstance: { showQuestion: jasmine.createSpy() } }
+            // Where the reader is in a dialog that was only opened: at the top, on no link.
+            const place: RulingFinderPlace = { question: config.data.question, top: 0, link: -1, expanded: [] }
+            const ref = {
+              config, closed: new Subject<void>(), close: null,
+              componentInstance: { showQuestion: jasmine.createSpy(), place: jasmine.createSpy('place').and.returnValue(place) },
+            }
             // The CDK closes at once, and tells whoever listens.
             ref.close = jasmine.createSpy('close').and.callFake(() => ref.closed.next())
             opened.push(ref)
@@ -103,6 +110,42 @@ describe('RulingFinderLinkComponent', () => {
     question$.next('pink power')
 
     expect(opened.length).toBe(2)
+    expect(opened[1].config.data.question).toBe('pink power')
+  })
+
+  // A result's card takes the dialog away, and Back or closing the card brings it back. The grid
+  // keeps its scroll position and puts the focus back on the tile; this is the same for a result.
+  it('hands the reader\'s place back when the same question comes back', () => {
+    start('pink power')
+    const place: RulingFinderPlace = { question: 'pink power', top: 240, link: 3, expanded: [461] }
+    opened[0].componentInstance.place.and.returnValue(place)
+    question$.next(null)
+    question$.next('pink power')
+
+    expect(opened[1].config.data).toEqual({ question: 'pink power', place })
+    // Once: the next time round it is where the reader was in the second dialog.
+    question$.next(null)
+    question$.next('pink power')
+    expect(opened[2].config.data.place).toEqual({ question: 'pink power', top: 0, link: -1, expanded: [] })
+  })
+
+  it('starts at the top for another question', () => {
+    start('pink power')
+    opened[0].componentInstance.place.and.returnValue({ question: 'pink power', top: 240, link: 3, expanded: [] })
+    question$.next(null)
+    question$.next('brown power')
+
+    expect(opened[1].config.data).toEqual({ question: 'brown power' })
+  })
+
+  it('starts at the top after the person closed the page', () => {
+    start('pink power')
+    opened[0].componentInstance.place.and.returnValue({ question: 'pink power', top: 240, link: 3, expanded: [] })
+    opened[0].closed.next()
+    question$.next(null)
+    question$.next('pink power')
+
+    expect(opened[0].componentInstance.place).not.toHaveBeenCalled()
     expect(opened[1].config.data).toEqual({ question: 'pink power' })
   })
 
