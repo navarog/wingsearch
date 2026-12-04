@@ -146,6 +146,16 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 | `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack) from the `.webp` files; checked in CI by `test/extra-assets.test.mjs` |
 | `ai-bird-art/` | generated art experiment; has its own `requirements.txt` |
 
+## [fonts/](fonts/) — the letters Jost does not have
+
+`jost-ukrainian.py` makes `src/assets/fonts/jost-ukrainian-wght-normal.woff2` and
+`-italic.woff2`: the six Ukrainian letters Є І Ї є і ї, which Jost lacks, put together from
+Jost's own glyphs. It reads the files of the `@fontsource-variable/jost` package from a folder
+you give it and fetches nothing. Run with the pinned fontTools and brotli it gives the same two
+files byte for byte, and `test/fonts.test.mjs` compares the committed files with the SHA-256
+their README rows carry. What each letter is made of, the licence's conditions and the two
+commands are in [src/assets/fonts/README.md](../src/assets/fonts/README.md).
+
 ## [search/](search/) — the typo set
 
 `typo-fixture.mjs` writes `src/app/store/typo-search.fixture.json`, which

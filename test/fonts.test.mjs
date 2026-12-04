@@ -315,9 +315,11 @@ function fontFaces() {
 const hasGlyph = (faces, c) => faces.some(f => (!f.ranges || f.ranges.some(([a, b]) => c >= a && c <= b)) && codePoints(f.file).has(c));
 
 // The subsets Google's stylesheet offered for each family when the fonts moved here (3 December
-// 2026). Dropping one would send a script back to a system font.
+// 2026). Dropping one would send a script back to a system font. Jost has one more, `ukrainian`,
+// which is the site's own: the six letters Jost lacks (see UKRAINIAN below). It stands first, so
+// that the `cyrillic` face, whose range covers those letters too, is asked before it.
 const SUBSETS = {
-  Jost: { styles: ['normal', 'italic'], subsets: ['cyrillic', 'latin-ext', 'latin'] },
+  Jost: { styles: ['normal', 'italic'], subsets: ['ukrainian', 'cyrillic', 'latin-ext', 'latin'] },
   'Open Sans': { styles: ['normal', 'italic'],
     subsets: ['cyrillic-ext', 'cyrillic', 'greek-ext', 'greek', 'hebrew', 'math', 'symbols', 'vietnamese', 'latin-ext', 'latin'] },
   Pangolin: { styles: ['normal'], subsets: ['cyrillic-ext', 'cyrillic', 'vietnamese', 'latin-ext', 'latin'] },
@@ -329,6 +331,8 @@ const SUBSETS = {
 // system font, and one that gains a code point makes visitors download a file for nothing, and
 // neither shows in any other check: the files and their order stay the same.
 const RANGES = {
+  // Not Google's: the six code points of the site's own `ukrainian` faces of Jost.
+  ukrainian: { ranges: 4, codePoints: 6, sha256: 'ec176a6384899c71' },
   cyrillic: { ranges: 5, codePoints: 102, sha256: '2ced24687f1593bd' },
   'latin-ext': { ranges: 17, codePoints: 1166, sha256: '96e4bb806db77c8b' },
   latin: { ranges: 19, codePoints: 387, sha256: 'be76e48cf21b7ed9' },
@@ -379,9 +383,11 @@ test('Jost, Open Sans and Pangolin keep every subset, each under its own unicode
 });
 
 // Letters of the Latin and Cyrillic alphabets that the text families cannot draw, so that a
-// browser takes them from a system font. Jost has no Ukrainian letters; that was so when Google
-// served it, too. An addition here means a letter is drawn in another face than its neighbours.
-const NO_GLYPH = { Jost: 'ЄІЇєії', 'Open Sans': '', Pangolin: '' };
+// browser takes them from a system font. There are none. Jost's own files have no Є І Ї є і ї,
+// and until the `ukrainian` faces a browser took those six from a system font; that was so when
+// Google served Jost, too. An addition here means a letter is drawn in another face than its
+// neighbours.
+const NO_GLYPH = { Jost: '', 'Open Sans': '', Pangolin: '' };
 
 test('every Latin and Cyrillic letter of every language has a glyph in Jost, Open Sans and Pangolin', () => {
   const data = path.join(root, 'src/assets/data');
@@ -406,6 +412,31 @@ test('every Latin and Cyrillic letter of every language has a glyph in Jost, Ope
       const missing = [...letters.keys()].filter(ch => !hasGlyph(mine, ch.codePointAt(0))).sort();
       assert.deepEqual(missing.map(ch => `${ch} (${letters.get(ch)})`), [...NO_GLYPH[family]].sort().map(ch => `${ch} (${letters.get(ch)})`),
         `${family} ${style}: letters without a glyph`);
+    }
+  }
+});
+
+// The six Ukrainian letters Jost does not have. The two `ukrainian` files hold them, made from
+// Jost's own glyphs (src/assets/fonts/README.md says how), and nothing else.
+const UKRAINIAN = [...'ЄІЇєії'].map(ch => ch.codePointAt(0));
+
+test('the ukrainian faces of Jost hold the six letters Jost lacks, and only those', () => {
+  const faces = fontFaces().filter(f => f.family === 'Jost');
+  for (const style of SUBSETS.Jost.styles) {
+    const mine = faces.filter(f => f.style === style);
+    const ukrainian = mine.filter(f => path.basename(f.file).includes('-ukrainian-'));
+    assert.equal(ukrainian.length, 1, `Jost ${style}: one ukrainian face`);
+    const [face] = ukrainian;
+    // The range is what makes a browser ask for the file: these six code points and no other,
+    // or a page in another language would download it.
+    const inRange = face.ranges.flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => a + i));
+    assert.deepEqual(inRange, UKRAINIAN, `${rel(face.file)}: unicode-range`);
+    assert.deepEqual([...codePoints(face.file)].sort((a, b) => a - b), UKRAINIAN, `${rel(face.file)}: the letters in the file`);
+    // The files stand in for letters Jost lacks. When a Jost file has one of them itself, the
+    // designer's own letter is the one to draw, and the stand-in should go.
+    for (const other of mine.filter(f => f !== face)) {
+      assert.deepEqual(UKRAINIAN.filter(c => codePoints(other.file).has(c)), [],
+        `${rel(other.file)} has these letters itself, so the ukrainian files are no longer needed`);
     }
   }
 });

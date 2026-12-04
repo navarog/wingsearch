@@ -142,8 +142,9 @@ test('Jost, Open Sans, Pangolin and Material Icons are drawn from files the site
 })
 
 // A language whose letters are in another subset file than English: the file comes from the site
-// too, and the text does not fall back to a system font. Jost is not held to that: it has no
-// Ukrainian letters (see NO_GLYPH in test/fonts.test.mjs), and the footer has a heart in it.
+// too, and the text does not fall back to a system font. Jost is not held to that here: the
+// footer is set in it and has a heart in it, which no text font has. Its text outside the footer
+// is held to it in ukrainian-letters.spec.ts.
 // The site reads the language cookie only once the banner has been answered, so this visitor has
 // declined: nothing may leave the site for them at all.
 for (const { language, name, subset } of [

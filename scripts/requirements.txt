@@ -19,6 +19,13 @@ simplejson>=3.19       # language-to-json.ipynb only, for ignore_nan=True
 # Needs AWS credentials for Bedrock; the fetch and corpus steps do not.
 boto3>=1.36
 
+# --- fonts/ : the Ukrainian letters of Jost ------------------------------------------
+# Pinned because jost-ukrainian.py is checked to write the two committed font files byte
+# for byte under these versions; another fontTools or brotli may pack the same glyphs into
+# different bytes, and test/fonts.test.mjs compares the files with their recorded SHA-256.
+fonttools==4.69.1
+brotli==1.2.1
+
 # --- images/ : card art tooling (optional, heavy) ------------------------------------
 # Also needs ImageMagick and cwebp on PATH, which pip cannot install.
 # Skip this group unless you are actually processing card art.

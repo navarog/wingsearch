@@ -30,6 +30,15 @@ what the browser actually painted the text with (its own account of the fonts it
 DevTools shows as "Rendered Fonts"). In Polish and in Ukrainian the subset files for those
 letters must come from the site too, with no Open Sans or Pangolin text left to a system font.
 
+[ukrainian-letters.spec.ts](ukrainian-letters.spec.ts) is about the six letters Jost does not
+have, Є І Ї є і ї, which the site serves in two small files of its own. In Ukrainian it opens a
+bonus card with its note, a bird's note and the rulings with the birds they apply to, which
+between them set all six in Jost, and asks the browser what it painted: no text in Jost outside
+the footer may come from a system font, each letter of it, set alone in the same weight and
+style, must come from a web font (a failure names the letter and the font that drew it), and
+the two files must have been fetched from the site. In each of the other languages the same
+page must not ask for the two files at all.
+
 [offline-fonts.spec.ts](offline-fonts.spec.ts) is the one spec that lets the service worker
 register, and it is about a visitor who comes back without a connection. First, the worker must
 fetch the fonts of the first screen by itself (the `first-screen-fonts` group of
