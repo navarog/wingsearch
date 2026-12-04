@@ -418,7 +418,8 @@ test('every Latin and Cyrillic letter of every language has a glyph in Jost, Ope
 // visit is without a connection, the page has only what the worker fetched by itself. So the
 // worker fetches these with every version (installMode prefetch). A glob that matches no file
 // is dropped without a word when the worker's manifest is built, hence this check.
-// e2e/offline-fonts.spec.ts checks, in the build, that these are exactly the first screen's fonts.
+// e2e/offline-fonts.spec.ts checks, in the build, that these are exactly the fonts the first
+// screen and a card opened from it load.
 test('the service worker fetches the fonts of the first screen with every version', () => {
   const { assetGroups } = JSON.parse(fs.readFileSync(path.join(root, 'ngsw-config.json'), 'utf8'));
   const at = assetGroups.findIndex(g => g.name === 'first-screen-fonts');
