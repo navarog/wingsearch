@@ -189,6 +189,36 @@ describe('BirdCardDetailComponent', () => {
       expect(el.querySelector('h1').textContent).toBe('Acorn Woodpecker')
     })
 
+    it('folds the related rulings under their heading and their number on a phone, and the card\'s own stay open', () => {
+      const woodpecker = byName('Acorn Woodpecker')
+      const el = open(woodpecker, true)
+
+      const fold = el.querySelector<HTMLDetailsElement>('.rulings > details.related')
+      expect(fold.open).toBe(false)
+      // The line is the heading the part always had, and how many rulings are under it: no new word.
+      expect(fold.querySelector('summary').textContent.trim()).toBe('Additional related rulings (3)')
+      expect(fold.querySelector('summary > h2').textContent).toBe('Additional related rulings')
+      expect(fold.querySelectorAll('.rules .ruling').length).toBe(woodpecker.additionalRulings.length)
+      // The card's own rulings are not in the fold, and no ruling is drawn twice.
+      expect(el.querySelectorAll('.rulings > .rules .ruling').length).toBe(woodpecker.rulings.length)
+      expect(el.querySelectorAll('.rulings .ruling').length).toBe(woodpecker.rulings.length + woodpecker.additionalRulings.length)
+      expect(headings(el).filter(heading => heading.startsWith('H2'))).toEqual([
+        'H2 Appendix entry', 'H2 Official rulings', 'H2 Additional related rulings', 'H2 Fan Art Pack',
+      ])
+
+      // A bird with no ruling of its own: the fold is the whole part, under the other heading.
+      const related = birds.find(card => !card.rulings?.length && card.additionalRulings?.length === 2)
+      const only = open(related, true)
+      expect(only.querySelector('.rulings > details.related summary').textContent.trim()).toBe('Related rulings (2)')
+      expect(only.querySelectorAll('.rulings > *').length).toBe(1)
+
+      // On a wide screen nothing of it is folded.
+      const wide = open(woodpecker)
+      expect(wide.querySelector('.rulings details')).toBeNull()
+      expect(wide.querySelectorAll('.rulings > .rules').length).toBe(2)
+      expect(wide.querySelectorAll('.rulings > h2').length).toBe(2)
+    })
+
     it('leaves out a part the card has nothing for, heading and all', () => {
       // A power and no appendix entry.
       const bluebird = byName('Amazon Kingfisher')

@@ -872,10 +872,10 @@ test.describe('what Analytics is told', () => {
   })
 
   // What a card's page has and its dialog had not: the way back in its bar, the card's name coming
-  // into the bar, the keys that scroll it, the fold of a phone, the row of bonus cards, a click
+  // into the bar, the keys that scroll it, the two folds of a phone, the row of bonus cards, a click
   // beside the sheet. None of it is an event, and a card's own address is reported without the
   // view after it, as before.
-  test('of a card\'s page is nothing more: its bar, its fold, its row of bonus cards and the keys that scroll it send no event', async ({ browser, baseURL }) => {
+  test('of a card\'s page is nothing more: its bar, its folds, its row of bonus cards and the keys that scroll it send no event', async ({ browser, baseURL }) => {
     const told = await visitor(browser, baseURL, 'granted')
     const site = `${new URL(baseURL).protocol}//${new URL(baseURL).hostname}/wingsearch/`
     const WOODPECKER = { id: 2, name: 'Acorn Woodpecker' }
@@ -894,11 +894,13 @@ test.describe('what Analytics is told', () => {
     await expect(cardPage.locator('.bar-name')).toBeVisible()
     await told.page.keyboard.press('Home')
     await expect(cardPage.locator('.bar-name')).toBeHidden()
-    // The fold, where the page has one.
+    // The folds, where the page has them: the one over the tiles and the one over the related rulings.
     const fold = cardPage.locator('details.fold summary')
     if (await fold.count()) {
       await fold.click()
       await expect(cardPage.locator('.fold .tile').first()).toBeVisible()
+      await cardPage.locator('details.related summary').click()
+      await expect(cardPage.locator('.related .ruling').first()).toBeVisible()
     }
     // The row of bonus cards: a press on one, and the row scrolled.
     const row = cardPage.locator('app-bonus-strip .strip')

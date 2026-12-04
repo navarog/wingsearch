@@ -248,6 +248,52 @@ test('on a phone the card\'s numbers are under one line, which opens and closes 
   expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
 })
 
+test('on a phone the related rulings are under their heading and their number, which opens from the keyboard',
+  async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'a phone')
+  await open(page, WOODPECKER)
+  const fold = sheet(page).locator('.rulings details.related')
+  const line = fold.locator('summary')
+  // The line is the heading the part has on a wide screen, and how many rulings are under it.
+  await expect(line).toHaveText('Additional related rulings (3)')
+  await expect(line.getByRole('heading', { level: 2 })).toHaveText('Additional related rulings')
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
+  await expect(fold.locator('.ruling').first()).toBeHidden()
+  expect((await box(fold)).height).toBeLessThan(60)
+  // The card's own ruling stands open above the fold, and the Fan Art line comes right under it.
+  await expect(sheet(page).locator('.rulings > .rules .ruling')).toHaveCount(1)
+  await expect(sheet(page).locator('.rulings > .rules .ruling')).toBeVisible()
+  const closed = { fold: await box(fold), fanArt: await box(sheet(page).locator('.fan-art')) }
+  expect(closed.fanArt.y - (closed.fold.y + closed.fold.height), 'from the fold to the Fan Art line').toBeLessThan(40)
+
+  await line.focus()
+  await page.keyboard.press('Enter')
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(true)
+  await expect(fold.locator('.ruling')).toHaveCount(3)
+  for (const ruling of await fold.locator('.ruling').all()) await expect(ruling).toBeVisible()
+  // Each general ruling under its own heading; two of these three share one.
+  await expect(fold.locator('.ruling h3')).toHaveText(['Caching', 'Rerolling dice', 'Rerolling dice'])
+  // Nothing in the open fold reaches past it.
+  const frame = await box(fold)
+  for (const ruling of await fold.locator('.ruling').all()) {
+    const inside = await box(ruling)
+    expect(inside.x).toBeGreaterThanOrEqual(frame.x)
+    expect(inside.x + inside.width).toBeLessThanOrEqual(frame.x + frame.width)
+  }
+
+  await page.keyboard.press('Space')
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
+})
+
+test('on a wide screen the related rulings stand open under their heading', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'a wide screen')
+  await open(page, WOODPECKER)
+  await expect(sheet(page).locator('.rulings details')).toHaveCount(0)
+  await expect(sheet(page).locator('.rulings > h2')).toHaveText(['Official rulings', 'Additional related rulings'])
+  for (const ruling of await sheet(page).locator('.rulings .ruling').all()) await expect(ruling).toBeVisible()
+  await expect(sheet(page).locator('.rulings .ruling')).toHaveCount(4)
+})
+
 // ---- nothing jumps ----
 
 // Layout shifts as the browser itself reports them, from the first byte on: the pictures of the

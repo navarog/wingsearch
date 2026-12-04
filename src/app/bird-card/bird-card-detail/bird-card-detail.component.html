@@ -85,14 +85,17 @@
           </div>
         }
         @if (data.card.additionalRulings?.length) {
-          <h2>{{data.card.rulings?.length ? "Additional related rulings"
-          : "Related rulings"}}</h2>
-          <div class="rules" [class.alone]="data.card.additionalRulings.length === 1"
-            [style.column-count]="columns(data.card.additionalRulings.length)">
-            @for (ruling of data.card.additionalRulings; track $index) {
-              <ng-container [ngTemplateOutlet]="rule" [ngTemplateOutletContext]="{ $implicit: ruling }"></ng-container>
-            }
-          </div>
+          <!-- The rulings a card shares with others. On a phone they are folded under their own
+               heading and their number, so that what is about this card alone comes first. -->
+          @if (phone) {
+            <details class="related">
+              <summary><h2>{{relatedHeading}}</h2> ({{data.card.additionalRulings.length}})</summary>
+              <ng-container [ngTemplateOutlet]="related"></ng-container>
+            </details>
+          } @else {
+            <h2>{{relatedHeading}}</h2>
+            <ng-container [ngTemplateOutlet]="related"></ng-container>
+          }
         }
       </div>
     }
@@ -124,6 +127,15 @@
     }
   </article>
 </div>
+
+<ng-template #related>
+  <div class="rules" [class.alone]="data.card.additionalRulings.length === 1"
+    [style.column-count]="columns(data.card.additionalRulings.length)">
+    @for (ruling of data.card.additionalRulings; track $index) {
+      <ng-container [ngTemplateOutlet]="rule" [ngTemplateOutletContext]="{ $implicit: ruling }"></ng-container>
+    }
+  </div>
+</ng-template>
 
 <!-- One ruling: a general ruling's heading, where it has one, the text, and where it was published. -->
 <ng-template #rule let-ruling>

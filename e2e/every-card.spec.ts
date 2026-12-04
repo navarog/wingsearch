@@ -53,9 +53,11 @@ const visit = (page: Page, card: Card, openFold: boolean) => page.evaluate(async
     if (performance.now() - since > 15000) return [`the page of ${name} was not complete after 15 s`]
     await frame()
   }
+  // On a phone the tiles and the related rulings are folded; both are looked at open.
   const fold = sheet().querySelector<HTMLDetailsElement>('details.fold')
-  if (openFold && fold && !fold.open) {
-    fold.querySelector('summary').click()
+  for (const folded of openFold ? sheet().querySelectorAll('details') : []) {
+    if (folded.open) continue
+    folded.querySelector('summary').click()
     await frame()
   }
   await document.fonts.ready
@@ -91,6 +93,7 @@ const visit = (page: Page, card: Card, openFold: boolean) => page.evaluate(async
     if (rect.left < paperFrame.left - 1 || rect.right > paperFrame.right + 1) found.push(`${describe(el)} reaches past the sheet`)
   }
   for (const [selector, what] of [['.tile', 'its tile'], ['app-bonus-strip li', 'its bonus card\'s place'], ['.rules', 'the rulings'],
+    ['details.related', 'the related rulings\' fold'], ['.species-links', 'the links under the card'],
     ['.note', 'the appendix entry'], ['.power', 'the power'], ['.fan-art', 'the Fan Art line'], ['.head', 'the name\'s column'],
     ['.rail', 'the card\'s column']])
     for (const box of paper.querySelectorAll(selector)) within(box, what)
@@ -113,7 +116,10 @@ const visit = (page: Page, card: Card, openFold: boolean) => page.evaluate(async
   for (const heading of document.querySelectorAll('mat-dialog-container :is(h1, h2, h3, h4)')) {
     const says = (el: Element) => (el.textContent + [...el.querySelectorAll('img')].map(img => img.alt).join('')).trim()
     if (!says(heading)) found.push(`an empty ${heading.tagName.toLowerCase()}`)
-    else if (heading.tagName === 'H2' && says(heading.parentElement).length <= says(heading).length)
+    // A heading that is a fold's line has its part in the fold.
+    const part = heading.parentElement.tagName === 'SUMMARY' ? heading.parentElement.parentElement : heading.parentElement
+    const line = heading.parentElement.tagName === 'SUMMARY' ? heading.parentElement : heading
+    if (says(heading) && heading.tagName === 'H2' && says(part).length <= says(line).length)
       found.push(`nothing under the heading "${heading.textContent.trim()}"`)
   }
   return found.map(problem => `${name} (${id}): ${problem}`)

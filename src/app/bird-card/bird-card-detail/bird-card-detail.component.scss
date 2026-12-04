@@ -164,8 +164,9 @@ $measure: 540px;
     }
 }
 
-// The fold a phone gets in place of the open tiles.
-.fold {
+// The folds a phone gets: one in place of the open tiles, and one over the related rulings.
+.fold,
+.related {
     border: 1px solid $line;
     border-radius: 10px;
     background-color: #ebe9df;
@@ -299,6 +300,26 @@ h2 {
 
         &.alone {
             max-width: $measure;
+        }
+    }
+
+    // The related rulings' fold. Its line is their heading, set as the other fold's line is, and
+    // their number.
+    .related {
+        &:not(:first-child) {
+            margin-top: 6px;
+        }
+
+        summary h2 {
+            display: inline;
+            margin: 0;
+            font: inherit;
+            letter-spacing: inherit;
+            color: inherit;
+        }
+
+        .rules {
+            padding: 2px 14px 0;
         }
     }
 

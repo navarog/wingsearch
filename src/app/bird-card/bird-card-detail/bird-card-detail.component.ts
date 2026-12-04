@@ -155,6 +155,11 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     return beakDirectionIcons(this.data.card['Beak direction'])
   }
 
+  // The heading the dialog always gave the general rulings a card shares with others.
+  get relatedHeading(): string {
+    return this.data.card.rulings?.length ? 'Additional related rulings' : 'Related rulings'
+  }
+
   // The rulings stand in columns, never more columns than there are rulings: one ruling alone keeps a
   // line made for reading and is not squeezed into the first of three columns.
   columns(rulings: number): number {
