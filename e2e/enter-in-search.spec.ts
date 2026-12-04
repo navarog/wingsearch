@@ -62,6 +62,14 @@ for (const panel of ['closed', 'open'] as const) {
       await expect(searchBox(page)).not.toBeFocused()
       await page.locator('mat-panel-title mat-form-field').click()
       await expect(searchBox(page)).toBeFocused()
+      // A tablet with a hardware keyboard and no mouse is such a device too. Its way back into
+      // the field without a tap is Shift+Tab, which lands on the header, and then Tab.
+      await page.keyboard.press('Enter')
+      await expect(searchBox(page)).not.toBeFocused()
+      await page.keyboard.press('Shift+Tab')
+      await expect(header(page)).toBeFocused()
+      await page.keyboard.press('Tab')
+      await expect(searchBox(page)).toBeFocused()
       expect(await view(page)).toEqual(before)
     } else {
       // A desktop: nothing to see. The field keeps the focus, and a second Enter changes nothing either.

@@ -169,10 +169,12 @@ describe('SearchComponent template', () => {
       fixture.detectChanges()
       return fixture.nativeElement.querySelector('mat-panel-title button[aria-label="Clear"]') as HTMLElement
     }
-    const mainPointerIsAFinger = () => {
+    // What the component asks to tell a phone from a desktop, answered here and not by the
+    // machine the specs run on.
+    const mainPointerIs = (pointer: 'finger' | 'mouse') => {
       const matchMedia = window.matchMedia.bind(window)
       spyOn(window, 'matchMedia').and.callFake((query: string) =>
-        query === '(pointer: coarse)' ? { matches: true } as MediaQueryList : matchMedia(query))
+        query === '(pointer: coarse)' ? { matches: pointer === 'finger' } as MediaQueryList : matchMedia(query))
     }
 
     beforeEach(() => {
@@ -242,6 +244,7 @@ describe('SearchComponent template', () => {
     })
 
     it('keeps the focus in the field on Enter where the main pointer is a mouse', () => {
+      mainPointerIs('mouse')
       input.focus()
       keydown(input, 'Enter')
 
@@ -250,7 +253,7 @@ describe('SearchComponent template', () => {
 
     // A phone: giving up the focus is what puts the on-screen keyboard away.
     it('gives up the focus on Enter where the main pointer is a finger', () => {
-      mainPointerIsAFinger()
+      mainPointerIs('finger')
       input.focus()
       keydown(input, 'Enter')
 
@@ -259,7 +262,7 @@ describe('SearchComponent template', () => {
     })
 
     it('keeps the focus on Space, and on an Enter that belongs to an input method', () => {
-      mainPointerIsAFinger()
+      mainPointerIs('finger')
       input.focus()
 
       keydown(input, ' ')
@@ -272,8 +275,22 @@ describe('SearchComponent template', () => {
       expect(document.activeElement).toBe(input)
     })
 
+    // The header never acted on Enter with a modifier held, so such an Enter did nothing before
+    // and does nothing now. Only a hardware keyboard can send one.
+    it('keeps the focus on Enter with Shift, Ctrl, Alt or Meta held', () => {
+      mainPointerIs('finger')
+      input.focus()
+
+      for (const modifier of ['shiftKey', 'ctrlKey', 'altKey', 'metaKey'] as const) {
+        keydown(input, 'Enter', { [modifier]: true })
+
+        expect(document.activeElement).withContext(modifier).toBe(input)
+        expect(expanded()).withContext(modifier).toBe('false')
+      }
+    })
+
     it('keeps the focus on the clear button when Enter presses it', () => {
-      mainPointerIsAFinger()
+      mainPointerIs('finger')
       const clear = clearButton()
       clear.focus()
       keydown(clear, 'Enter')

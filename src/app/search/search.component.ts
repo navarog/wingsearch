@@ -6,6 +6,7 @@ import { Observable } from 'rxjs'
 import { Options } from '@angular-slider/ngx-slider'
 import { FormControl } from '@angular/forms'
 import { MatAutocompleteSelectedEvent, MatAutocompleteTrigger } from '@angular/material/autocomplete'
+import { hasModifierKey } from '@angular/cdk/keycodes'
 import { CookiesService } from '../cookies.service'
 import { MatDialog } from '@angular/material/dialog'
 import { LanguageDialogComponent } from './language-dialog/language-dialog.component'
@@ -303,10 +304,11 @@ export class SearchComponent implements OnInit {
     event.stopPropagation()
     // Where the main pointer is a finger, an on-screen keyboard lies over the list, and its
     // Enter key means "show me": the field gives up the focus, which puts the keyboard away.
-    // Not for an Enter that belongs to an input method, where it picks a candidate: that one
-    // is marked as composing, or carries keyCode 229.
-    if (event.key === 'Enter' && event.target instanceof HTMLInputElement && !event.isComposing
-      && event.keyCode !== 229 && window.matchMedia('(pointer: coarse)').matches) {
+    // Only the plain Enter, the one the header used to act on. Not Enter with Shift, Ctrl, Alt
+    // or Meta held, which did nothing before. Not an Enter that belongs to an input method,
+    // where it picks a candidate: that one is marked as composing, or carries keyCode 229.
+    if (event.key === 'Enter' && event.target instanceof HTMLInputElement && !hasModifierKey(event)
+      && !event.isComposing && event.keyCode !== 229 && window.matchMedia('(pointer: coarse)').matches) {
       event.target.blur()
     }
   }
