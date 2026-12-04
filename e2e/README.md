@@ -83,8 +83,9 @@ birds. A cut connection is checked, not assumed: a file the worker does not keep
 and must not arrive.
 
 The third test is the daily puzzle with that same worker, one that has only what it fetched by
-itself: without a connection `/daily` must be answered by the worker with status 200, and a game
-is played to its end. The pictures of the two guessed birds and of the reveal cannot arrive, and
+itself: without a connection `/daily` must be answered by the worker with status 200, the tab
+must have the puzzle's title (the worker answers with the list's page, whose title is the list's),
+and a game is played to its end. The pictures of the two guessed birds and of the reveal cannot arrive, and
 each must then not be drawn at all, with the reveal's plate keeping its shape.
 
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid, follows a link in one
@@ -187,7 +188,12 @@ returns to each as it was left. With `localStorage` refused the game is played a
 new row's tiles and the reveal must be animating straight after a guess, and for a visitor who
 asked for reduced motion no animation or transition may be running at those moments. At the
 phone size one test shrinks the screen to what an on-screen keyboard leaves and requires the
-guess box, the first birds of its list and the newest row to be on it.
+guess box, the first birds of its list and the newest row to be on it; it then scrolls down to
+the older rows, as a player does to read them, guesses again, and requires the new row whole
+under the box, with the keyboard up and on the whole screen. One test asks the browser which font
+drew every text of the page (the how-to-play sheet, a board with all five marks, the results sheet,
+the solved page) and fails on a font the site did not serve: a character that none of the site's
+fonts holds, as a tick is, would be drawn by whatever the visitor's device has.
 
 Its last group is about Google Analytics, with the same stand-in, which hands on every parameter
 of an event (`epn.<name>` for a number, as the tag writes it). Nothing may be asked of an
