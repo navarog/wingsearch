@@ -43,10 +43,12 @@ describe('daily pictures', () => {
   })
 
   // This build's own index. When the plates pack lands, `revealPicture` starts answering with
-  // plates by itself, and this fails to say what the reveal still owes: a plate is shown with its
-  // credit, the way that pack shows it on a card (its `<app-plate-credit>`), and
-  // daily-reveal.component.html has no place for one yet. Add it under the picture for
-  // `picture().pack === 'plates'`, then change this spec to expect the pack.
+  // plates by itself, and this fails to say what the reveal still owes. A card's page never shows
+  // a plate without its credit: `PagePlates.plateOf(id)` answers with both or with nothing, and
+  // `<app-page-plate>` draws them. The reveal reads the same `plates` entry and would show the
+  // picture alone, also for a card whose plate has no credit: daily-reveal.component.html has no
+  // place for a credit yet. Take the reveal's plate from `PagePlates` as well and show its
+  // credit under the picture, then change this spec to expect the pack.
   it('has no plates in this build yet, so the reveal owes no plate a credit', () => {
     expect(Object.keys(ExtraAssets).sort()).toEqual(['robbie'])
     expect((ExtraAssets as PackIndex)[PLATES]).toBeUndefined()
