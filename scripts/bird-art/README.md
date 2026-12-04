@@ -66,9 +66,10 @@ record out and puts the new ones in, in the same step.
 
 ## The rows
 
-The numbers are those of the review table in the proposal; rows 6 to 9 (the right species, not a
-copy of the card's art or of another artist, own work, no AI tool, age) are for a person or rest
-on the artist's statements, and the script says nothing about them.
+A submission is reviewed in ten rows. The script makes six of them and keeps their numbers. The
+other four are for a person, or rest on the artist's statements, and the script says nothing
+about them: the right species (6), not a copy or tracing of the card's art (7), not copied from
+another artist or from someone else's photograph (8), own work, no AI tool, and age (9).
 
 | Row | The script measures | pass / FAIL / for the eye |
 |---|---|---|

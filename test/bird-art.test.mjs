@@ -918,4 +918,17 @@ test('a command refuses before it opens a picture when the form or the card is w
   writeFileSync(picture, Buffer.alloc(LIMITS.bytes + 1))
   await assert.rejects(withBody({}, 'check', picture), /is 10,485,761 bytes; the form takes at most 10,485,760 \(10 MB\)\. It was not read/)
   await assert.rejects(withBody({}, 'check', dir), /is not a file/)
+  // A file that is refused by its header is refused before the browser is started: nothing
+  // decodes it. (None of the tests in this file starts the browser; where CI runs them it is
+  // not installed yet.)
+  writeFileSync(picture, jpegHeader(900, 1350))
+  await assert.rejects(withBody({}, 'check', picture), /named as a PNG, but its content is JPEG/)
+  const bomb = png(shape(1, 1))
+  bomb.writeUInt32BE(30_000, 16)
+  bomb.writeUInt32BE(30_000, 20)
+  writeFileSync(picture, bomb)
+  await assert.rejects(withBody({}, 'import', picture, '--issue', '9', '--swap'), /The pack does not hold together/)
+  addPicture(dir, 2, webp(), RECORD, { replace: true })
+  await assert.rejects(withBody({}, 'import', picture, '--issue', '9', '--swap'), /would unpack to 30,000 x 30,000 pixels/)
+  await assert.rejects(withBody({}, 'preview', picture, '--card', '2', '--build', dir), /There is no build of the site/)
 })

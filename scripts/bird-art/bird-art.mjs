@@ -37,7 +37,7 @@ const USAGE = `  node scripts/bird-art/bird-art.mjs check <picture> --issue-body
 /** More of the drawing than this under the card's print fails row 2; less is for the eye. */
 export const HIDDEN_MOST = 0.03
 
-/** The rows of the review the script makes, by their numbers in the proposal's table. */
+/** The rows of the review the script makes, by their numbers in the review of a submission (README.md). */
 const ROWS = {
   1: 'The file',
   2: 'Clear of the card\'s print',
@@ -72,12 +72,11 @@ async function decodeSent(codec, bytes, file) {
 }
 
 /**
- * Rows 1 to 5 for one picture and one card, and the picture as the pack would store it.
- * `replacing` is the id of a card whose own community picture is not compared with (a swap).
+ * Rows 1 to 5 for one picture and one card, and the picture as the pack would store it. `bytes`
+ * is the sent file and `file` what its header says (inspect), both read before the browser was
+ * opened. `replacing` is the id of a card whose own community picture is not compared with (a swap).
  */
-async function examine(codec, root, picturePath, card, { replacing } = {}) {
-  const bytes = readPicture(picturePath)
-  const file = inspect(bytes, picturePath)
+async function examine(codec, root, { bytes, file }, card, { replacing } = {}) {
   const decoded = await decodeSent(codec, bytes, file)
   const { natural } = decoded
   const sides = [natural.width, natural.height].sort().join()
@@ -289,8 +288,12 @@ export async function run(argv, { out = console.log, root: defaultRoot } = {}) {
       throw new Refusal(`Card ${card.id}, ${card.name}, has a picture already (issue #${existing.issue}, by ${show(existing.name)}). `
         + 'The first stays unless you decide a swap; then tell its artist first, and run this again with --swap.')
     }
+    // The file is read and its header judged before the browser is started: a file that is
+    // refused is never handed to a decoder, and a refusal needs no browser.
+    const bytes = readPicture(picture)
+    const sent = { bytes, file: inspect(bytes, picture) }
     return withCodec(async codec => {
-      const { rows, image, changes } = await examine(codec, root, picture, card, { replacing: importing && options.swap ? card.id : undefined })
+      const { rows, image, changes } = await examine(codec, root, sent, card, { replacing: importing && options.swap ? card.id : undefined })
       rows[10] = form.row
       report(out, `Bird art: ${show(basename(picture))} for ${describeCard(card)}`, rows)
       const failed = rowsWith(rows, 'fail')
