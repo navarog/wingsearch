@@ -41,10 +41,11 @@ export interface RulingFinderData {
   place?: RulingFinderPlace
 }
 
-// How long the question has to rest before it is written into the address. Long enough that typing
-// does not rewrite the address at every letter (Safari allows 100 history changes in 30 seconds),
-// short enough that it is there by the time anybody copies the address or follows a link.
-export const ADDRESS_DELAY = 400
+// How long the question has to rest before the page says what it found and writes it into the
+// address. Long enough that typing does not rewrite the address at every letter (Safari allows 100
+// history changes in 30 seconds) and that a half-typed word is not judged, short enough that the
+// address is there by the time anybody copies it or follows a link.
+export const REST_DELAY = 400
 
 /**
  * The rules question page: a question in plain words, and under it the rulings the site holds that
@@ -82,21 +83,35 @@ export class RulingFinderComponent implements OnDestroy {
   ]
 
   readonly question = signal(this.data.question)
+  // The question as it stood when the typing last rested. The rulings follow the letters; what the
+  // page says about them waits for this. Judged at every letter, a half-typed word is a word no
+  // ruling holds: the sentence went from "the closest rulings" to "no ruling is close" and back
+  // eight times in one question, each time with the other bar, each time told to a screen reader.
+  private readonly rested = signal(this.data.question.trim())
+  /** True while the question is being typed: the page has not yet said what this one found. */
+  readonly waiting = computed(() => this.question().trim() !== this.rested())
 
   // The cards of the language in use, so that a ruling's card links carry the names the list shows.
   private readonly birdCards = this.store.selectSignal(({ app }) => app.birdCards)
   private readonly bonusCards = this.store.selectSignal(({ app }) => app.bonusCards)
   private readonly finder = computed(() => rulingFinder(this.birdCards(), this.bonusCards()))
 
-  /** What the question finds, or null while there is no question. */
+  /** What the rested question found, or null when there was none: what the page speaks about. */
+  readonly verdict = computed<RulingSearchResult | null>(() => {
+    const question = this.rested()
+    return question ? this.finder().search(question) : null
+  })
+
+  /** What the question in the box finds, at every letter, or null while there is no question. */
   readonly result = computed<RulingSearchResult | null>(() => {
     const question = this.question().trim()
+    if (!this.waiting()) return this.verdict()
     return question ? this.finder().search(question) : null
   })
 
   /** What the question found, in one sentence. Empty while there is no question. */
   readonly outcome = computed(() => {
-    const page = this.result()
+    const page = this.verdict()
     if (!page) return ''
     if (!page.close) return 'No ruling on this site is close to this question.'
     return page.hits.length === 1 ? 'The closest ruling.' : `The ${page.hits.length} closest rulings, best match first.`
@@ -104,7 +119,7 @@ export class RulingFinderComponent implements OnDestroy {
 
   /** What to make of it: the line that keeps a ruling from being read as an answer. */
   readonly caveat = computed(() => {
-    const page = this.result()
+    const page = this.verdict()
     if (!page) return ''
     if (page.close) return 'Rulings this site already holds, not an answer to your question. '
       + 'A ruling can be older than a newer reply from the publisher.'
@@ -178,19 +193,23 @@ export class RulingFinderComponent implements OnDestroy {
     this.question.set(value)
     this.expanded.set(new Set())
     clearTimeout(this.timer)
-    this.timer = setTimeout(() => this.writeAddress(), ADDRESS_DELAY)
+    this.timer = setTimeout(() => this.rest(), REST_DELAY)
   }
 
   ask(question: string, input: HTMLInputElement) {
     this.onInput(question)
-    this.writeAddress()
+    this.rest()
     input.focus()
   }
 
-  /** Puts the question into the address, in place of the entry already there. */
-  writeAddress() {
+  /**
+   * The typing has rested, or the reader has left the box: the page says what the question found,
+   * and the question goes into the address, in place of the entry already there.
+   */
+  rest() {
     clearTimeout(this.timer)
     const q = this.question().trim()
+    this.rested.set(q)
     if (q === this.written) return
     this.written = q
     this.router.navigate(['/' + RULINGS_PATH], { queryParams: q ? { q } : {}, replaceUrl: true })
@@ -202,6 +221,7 @@ export class RulingFinderComponent implements OnDestroy {
     clearTimeout(this.timer)
     this.written = question
     this.question.set(question)
+    this.rested.set(question.trim())
     this.expanded.set(new Set())
   }
 

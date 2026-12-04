@@ -55,6 +55,7 @@
     margin: 0;
     font-size: 15px;
     line-height: 1.4;
+    transition: opacity .12s;
 
     &.close, &.none {
         padding: 8px 12px;
@@ -65,6 +66,12 @@
     // The same words would be easy to miss if only they changed, so the bar changes with them.
     &.none {
         border-left-color: #a35a00;
+    }
+
+    // While the question is being typed the line is about an older one. It goes out of sight and
+    // keeps its room, so the rulings under it stay where they are.
+    &.waiting {
+        opacity: 0;
     }
 }
 

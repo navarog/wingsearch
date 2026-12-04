@@ -10,7 +10,7 @@
   <!-- The address follows the typing a moment late. Leaving the box brings it up to date at once, so
   that a link followed straight after the last letter leaves the whole question behind it. -->
   <input #box matInput type="text" autocomplete="off" enterkeyhint="search" maxlength="500" [value]="question()"
-    (input)="onInput(box.value)" (keydown.enter)="writeAddress()" (blur)="writeAddress()">
+    (input)="onInput(box.value)" (keydown.enter)="rest()" (blur)="rest()">
   @if (question()) {
     <button mat-icon-button matSuffix type="button" aria-label="Clear" (click)="onInput(''); box.focus()">
       <mat-icon>close</mat-icon>
@@ -21,12 +21,15 @@
 
 <!-- A phone can leave the cursor in the box when a link is tapped, so a touch on the results counts
 as leaving it too. -->
-<div class="finder-body" (pointerdown)="writeAddress()">
+<div class="finder-body" (pointerdown)="rest()">
   <!-- How the page tells the two kinds of result apart: rulings that are close to the question, and
   rulings that are only the nearest by wording when none is close. The first sentence is the status
-  a screen reader is told when it changes, so it is always in the page, and it is short: the rest
-  would be read out again at every letter typed. -->
-  <p class="finder-status" [class.close]="result()?.close" [class.none]="result() && !result().close">
+  a screen reader is told when it changes, so it is always in the page, and it is short. The rulings
+  follow the letters, but this line is about the question as it stood when the typing last rested:
+  while a letter is newer than that it is out of sight, and it keeps its words and its room, so that
+  nothing is told and nothing moves until there is something to say. -->
+  <p class="finder-status" [class.close]="verdict()?.close" [class.none]="verdict() && !verdict().close"
+    [class.waiting]="waiting()">
     <strong role="status">{{ outcome() }}</strong>
     {{ caveat() }}
   </p>
@@ -45,7 +48,7 @@ as leaving it too. -->
       }
       @if (group.entries.length) {
         <ol [class.finder-results]="!group.card" [class.page-rulings]="group.card"
-          [class.nearest]="!group.card && !page.close" [attr.aria-label]="group.label">
+          [class.nearest]="!group.card && !page.close && !waiting()" [attr.aria-label]="group.label">
           @for (entry of group.entries; track entry.key) {
             <li class="ruling">
               <div class="ruling-header">

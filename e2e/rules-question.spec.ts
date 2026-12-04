@@ -28,8 +28,9 @@ const address = (question: string) => new RegExp(`/wingsearch/rulings\\?q=${enco
 
 async function ask(page: Page, question: string) {
   await box(page).fill(question)
-  // The address follows the typing a moment late.
+  // The address follows the typing a moment late, and so does what the page says it found.
   await expect(page).toHaveURL(address(question))
+  await expect(status(page)).not.toHaveClass(/waiting/)
 }
 
 test('the list links to the rules question page, which opens over it', async ({ page }) => {
@@ -185,6 +186,50 @@ test('a card the question names brings the rulings of its page, under a line of 
   await ask(page, COWBIRD.question)
   await expect(rulings(page).first().locator('.ruling-text')).toHaveText(COWBIRD.ruling)
   await expect(finder(page).locator('.card-page')).toHaveCount(0)
+})
+
+// Judged at every letter, a half-typed word is a word no ruling holds: on its way this question went
+// from "the closest rulings" to "no ruling is close" and back eight times, each time with the other
+// bar and each time told to a screen reader. The rulings follow the letters; what the page says
+// about them waits until the typing has rested for 400 ms.
+test('the rulings follow the letters, and the page says what the question found once the typing rests', async ({ page }) => {
+  await page.goto('./rulings')
+  await expect(box(page)).toBeVisible()
+  // Every letter typed, every change of what the page says, and every change of the list, with the time of each.
+  await finder(page).evaluate(dialog => {
+    const log: { what: string, at: number, said?: string }[] = (window as any).typingLog = []
+    const said = dialog.querySelector('[role="status"]')
+    const line = dialog.querySelector('.finder-status')
+    dialog.querySelector('input').addEventListener('input', () => log.push({ what: 'letter', at: performance.now() }), true)
+    new MutationObserver(() => log.push({ what: 'said', at: performance.now(), said: said.textContent.trim() }))
+      .observe(said, { childList: true, characterData: true, subtree: true })
+    new MutationObserver(() => log.push({ what: 'bar', at: performance.now(), said: line.className }))
+      .observe(line, { attributes: true, attributeFilter: ['class'] })
+    new MutationObserver(() => log.push({ what: 'list', at: performance.now() }))
+      .observe(dialog.querySelector('.finder-body'), { childList: true, subtree: true })
+  })
+
+  await box(page).pressSequentially(COWBIRD.question, { delay: 40 })
+  await expect(page).toHaveURL(address(COWBIRD.question))
+  await expect(finder(page).getByRole('status')).toHaveText(/^The \d+ closest rulings, best match first\.$/)
+  await expect(status(page)).toHaveClass(/close/)
+  await expect(status(page)).not.toHaveClass(/waiting/)
+
+  const log: { what: string, at: number, said?: string }[] = await page.evaluate(() => (window as any).typingLog)
+  const letters = log.filter(entry => entry.what === 'letter')
+  expect(letters.length).toBe(COWBIRD.question.length)
+  const sinceLetter = (entry: { at: number }) => entry.at - Math.max(...letters.filter(letter => letter.at <= entry.at).map(letter => letter.at))
+  // The list changed between the letters, more than once.
+  const lists = log.filter(entry => entry.what === 'list' && entry.at < letters[letters.length - 1].at)
+  expect(new Set(lists.map(entry => letters.filter(letter => letter.at <= entry.at).length)).size, 'letters the list changed after').toBeGreaterThan(2)
+  // Whatever was said, and whichever bar was shown, came after a rest, never on a letter.
+  const told = log.filter(entry => entry.what === 'said' || (entry.what === 'bar' && /close|none/.test(entry.said) && !/waiting/.test(entry.said)))
+  expect(told.length).toBeGreaterThan(0)
+  for (const entry of told)
+    expect(sinceLetter(entry), `"${entry.said}" ${Math.round(sinceLetter(entry))} ms after a letter`).toBeGreaterThanOrEqual(350)
+  // Typed at this pace the question is judged once, when it is whole.
+  if (Math.max(...letters.slice(1).map((letter, index) => letter.at - letters[index].at)) < 350)
+    expect(log.filter(entry => entry.what === 'said').map(entry => entry.said)).toHaveLength(1)
 })
 
 test('a result leads to its card, and Back and closing the card both return to the question', async ({ page }) => {

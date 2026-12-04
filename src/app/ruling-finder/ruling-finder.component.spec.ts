@@ -4,7 +4,7 @@ import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog'
 import { provideLocationMocks } from '@angular/common/testing'
 import { Router, RouterModule, provideRouter } from '@angular/router'
 import { provideMockStore } from '@ngrx/store/testing'
-import { ADDRESS_DELAY, RulingFinderComponent, RulingFinderData } from './ruling-finder.component'
+import { REST_DELAY, RulingFinderComponent, RulingFinderData } from './ruling-finder.component'
 import { ApplinkDirective } from '../applink.directive'
 import { IconizePipe } from '../iconize.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
@@ -189,22 +189,112 @@ describe('RulingFinderComponent', () => {
     expect(el.querySelector('.finder-intro')).toBeNull()
   })
 
-  // The region is told to a screen reader whenever it changes, which is at most at every letter:
-  // it is there from the start, and holds the outcome only, not the sentences after it.
-  it('announces the outcome, and only the outcome, through one status region that is always there', () => {
+  // The region is told to a screen reader whenever it changes: it is there from the start, and
+  // holds the outcome only, not the sentences after it.
+  it('announces the outcome, and only the outcome, through one status region that is always there', fakeAsync(() => {
     const el = open('')
     const region = el.querySelector('[role="status"]')
     expect(words(region)).toBe('')
 
     fixture.componentInstance.onInput('Can the Bronzed Cowbird hold any eggs?')
+    tick(REST_DELAY)
     fixture.detectChanges()
     expect(el.querySelector('[role="status"]')).toBe(region)
     expect(words(region)).toMatch(/^The \d+ closest rulings, best match first\.$/)
 
     fixture.componentInstance.onInput('Which sleeves fit the bird cards?')
+    tick(REST_DELAY)
     fixture.detectChanges()
     expect(words(region)).toBe('No ruling on this site is close to this question.')
     expect(el.querySelectorAll('[role="status"]').length).toBe(1)
+  }))
+
+  // A half-typed word is a word no ruling holds. Judged at every letter, this question went from
+  // "the closest rulings" to "no ruling is close" and back eight times on its way, each time with
+  // the other bar and each time told to a screen reader.
+  describe('while a question is being typed', () => {
+    const typed = ['C', 'Can the Bronzed', 'Can the Bronzed C', 'Can the Bronzed Cowbird', 'Can the Bronzed Cowbird h',
+      'Can the Bronzed Cowbird hold ', 'Can the Bronzed Cowbird hold any egg', 'Can the Bronzed Cowbird hold any eggs?']
+
+    it('would have a different thing to say at nearly every word', () => {
+      const said = typed.map(question => { const page = finder.search(question); return `${page.close} ${page.hits.length}` })
+      expect(said.filter((outcome, index) => index && outcome !== said[index - 1]).length).toBeGreaterThanOrEqual(6)
+    })
+
+    it('lets the rulings follow the letters, and says what the question found only once the typing rests', fakeAsync(() => {
+      const el = open('')
+      const region = el.querySelector('[role="status"]')
+      const shown: number[] = []
+
+      typed.forEach(question => {
+        fixture.componentInstance.onInput(question)
+        tick(REST_DELAY - 1)
+        fixture.detectChanges()
+        shown.push(rulings(el).length)
+        expect(rulings(el).length).withContext(question).toBe(finder.search(question).hits.length)
+        // Nothing said, no bar of either colour, and no ruling drawn as "only the nearest".
+        expect(words(region)).withContext(question).toBe('')
+        expect(status(el).classList).withContext(question).toContain('waiting')
+        expect(status(el).classList).withContext(question).not.toContain('close')
+        expect(status(el).classList).withContext(question).not.toContain('none')
+        expect(el.querySelector('.finder-results.nearest')).withContext(question).toBeNull()
+      })
+      expect(new Set(shown).size).toBeGreaterThan(2)
+
+      tick(1)
+      fixture.detectChanges()
+      expect(words(region)).toBe(`The ${shown[shown.length - 1]} closest rulings, best match first.`)
+      expect(status(el).classList).not.toContain('waiting')
+      expect(status(el).classList).toContain('close')
+    }))
+
+    it('keeps the line it last said, out of sight, until the typing rests again', fakeAsync(() => {
+      const el = open('Can the Bronzed Cowbird')
+      const said = words(status(el))
+      expect(said).toContain('closest rulings')
+      expect(status(el).classList).not.toContain('waiting')
+
+      // The next letter makes a question no ruling is close to; only the rest says so.
+      fixture.componentInstance.onInput('Can the Bronzed Cowbird h')
+      fixture.detectChanges()
+      expect(finder.search('Can the Bronzed Cowbird h').close).toBeFalse()
+      expect(status(el).classList).toContain('waiting')
+      expect(getComputedStyle(status(el)).opacity).toBe('0')
+      expect(words(status(el))).toBe(said)
+
+      tick(REST_DELAY)
+      fixture.detectChanges()
+      expect(status(el).classList).not.toContain('waiting')
+      expect(status(el).classList).toContain('none')
+      expect(words(status(el))).toContain('No ruling on this site is close to this question.')
+      expect(el.querySelector('.finder-results').classList).toContain('nearest')
+    }))
+
+    it('says it at once when the box is left, an example is chosen or the address brings a question', () => {
+      const el = open('')
+      const component = fixture.componentInstance
+      const said = () => {
+        fixture.detectChanges()
+        return status(el).classList.contains('waiting') ? null : words(el.querySelector('[role="status"]'))
+      }
+
+      component.onInput('Can the Bronzed Cowbird hold any eggs?')
+      expect(said()).toBeNull()
+      el.querySelector('input').dispatchEvent(new Event('blur'))
+      expect(said()).toMatch(/closest rulings/)
+
+      component.onInput('Which sleeves fit the bird cards?')
+      expect(said()).toBeNull()
+      el.querySelector('.finder-body').dispatchEvent(new Event('pointerdown'))
+      expect(said()).toBe('No ruling on this site is close to this question.')
+
+      component.ask(component.examples[0], document.createElement('input'))
+      expect(said()).toMatch(/closest rulings/)
+
+      component.showQuestion('Which sleeves fit the bird cards?')
+      expect(said()).toBe('No ruling on this site is close to this question.')
+      component.ngOnDestroy()
+    })
   })
 
   // Half the cards have no ruling written about them, only general ones, and a general ruling does
@@ -285,7 +375,7 @@ describe('RulingFinderComponent', () => {
     expect(rulings(el).length).toBeGreaterThan(0)
     expect(router.navigate).not.toHaveBeenCalled()
 
-    tick(ADDRESS_DELAY)
+    tick(REST_DELAY)
     expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'],
       { queryParams: { q: 'Can the Bronzed Cowbird hold any eggs?' }, replaceUrl: true })
   }))
@@ -300,7 +390,7 @@ describe('RulingFinderComponent', () => {
     expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'],
       { queryParams: { q: 'Can the Bronzed Cowbird hold any eggs?' }, replaceUrl: true })
 
-    tick(ADDRESS_DELAY)
+    tick(REST_DELAY)
     el.querySelector('input').dispatchEvent(new Event('blur'))
     expect(router.navigate).toHaveBeenCalledTimes(1)
   }))
@@ -313,7 +403,7 @@ describe('RulingFinderComponent', () => {
     el.querySelector('.finder-results a.card-link').dispatchEvent(new Event('pointerdown', { bubbles: true }))
     expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'], { queryParams: { q: 'pink power' }, replaceUrl: true })
 
-    tick(ADDRESS_DELAY)
+    tick(REST_DELAY)
     expect(router.navigate).toHaveBeenCalledTimes(1)
   }))
 
@@ -321,7 +411,7 @@ describe('RulingFinderComponent', () => {
     open('Can the Bronzed Cowbird hold any eggs?')
 
     fixture.componentInstance.onInput('')
-    tick(ADDRESS_DELAY)
+    tick(REST_DELAY)
     expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'], { queryParams: {}, replaceUrl: true })
   }))
 
@@ -331,7 +421,7 @@ describe('RulingFinderComponent', () => {
 
     // Typing "pink", the address catches up, and the typing has gone on meanwhile.
     component.onInput('pink')
-    tick(ADDRESS_DELAY)
+    tick(REST_DELAY)
     component.onInput('pink power')
     component.showQuestion('pink')
     expect(component.question()).toBe('pink power')
@@ -341,7 +431,7 @@ describe('RulingFinderComponent', () => {
     fixture.detectChanges()
     expect(component.question()).toBe('Can the Bronzed Cowbird hold any eggs?')
     expect(words(rulings(el)[0].querySelector('h3'))).toBe('Bronzed Cowbird')
-    tick(ADDRESS_DELAY)
+    tick(REST_DELAY)
     expect(router.navigate).toHaveBeenCalledTimes(1)
   }))
 
