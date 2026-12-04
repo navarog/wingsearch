@@ -1,3 +1,6 @@
+<!-- The dialog's name (DisplayComponent opens it with aria-labelledby on this id). The card art
+     already shows the name, so it is only for screen readers. -->
+<h2 id="bonus-dialog-title" class="visually-hidden">{{data.card['Bonus card']}}</h2>
 <div #content matDialogContent class="detail-container" [ngClass]="layout" (window:resize)="onResize($event)">
   <div class="flex-content">
     <mat-card #cardWrapper class="card-wrapper">
@@ -21,12 +24,12 @@
                 <span [innerHTML]="ruling.text | iconize | safe" appLinkWatcher></span>
                 @if (ruling.source.startsWith('http')) {
                   <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
-                    >
+                    [attr.aria-label]="ruling.source | rulingSource">
                     <mat-icon svgIcon="externalLink"></mat-icon>
                   </a>
                 }
                 @if (!ruling.source.startsWith('http')) {
-                  <a [matTooltip]="ruling.source">
+                  <a [matTooltip]="ruling.source" role="img" [attr.aria-label]="ruling.source | rulingSource">
                     <mat-icon svgIcon="externalLink"></mat-icon>
                   </a>
                 }
@@ -85,6 +88,6 @@
   </div>
 </div>
 
-<button mat-icon-button matDialogClose aria-label="Clear">
+<button mat-icon-button matDialogClose aria-label="Close">
   <mat-icon>close</mat-icon>
 </button>

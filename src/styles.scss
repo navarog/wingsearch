@@ -454,3 +454,16 @@ strong[applink] {
     src: url('assets/fonts/Yellowtail-Regular.woff2') format("woff2");
     size-adjust: 108%;
 }
+
+// Text for screen readers only: the name of a card dialog, whose card art already shows it.
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
