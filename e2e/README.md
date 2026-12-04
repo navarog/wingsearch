@@ -169,8 +169,8 @@ with this browser and draws its preview on the card of the build under test. Eve
 plain shape the test draws on a canvas when it runs, saved as PNG or JPEG in a temporary folder
 together with a copy of the card data; the commands write there and never into the repository.
 The shapes are on a white, a transparent and a gradient ground, reach into the part of the
-picture a card prints over, are too small or the wrong shape, are a JPEG named `.png` or a
-broken file, are sent a second time after a resize and a re-save, carry metadata that must not
+picture a card prints over, are too small or the wrong shape, lie on their side as a phone
+stores a photograph (with the camera's note to turn it), are a JPEG named `.png` or a broken file, are sent a second time after a resize and a re-save, carry metadata that must not
 reach the stored file, and come with a hostile name and link. One test starts a server on the
 same machine and has the tool's browser ask it for something: the request must be refused, the
 server must hear nothing, and the tool must end with an error. A last test, at both window
