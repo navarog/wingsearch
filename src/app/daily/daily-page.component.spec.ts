@@ -310,6 +310,21 @@ describe('DailyPageComponent', () => {
       expect(options()).not.toContain('Osprey')
     })
 
+    // A whole name and Enter before the page is drawn again, as an input method may hand them
+    // over: what is typed goes from nothing to the name and back, so the page sees no change.
+    it('is emptied by a guess even when the name and Enter arrive together', () => {
+      open()
+      start()
+      const input = element.querySelector<HTMLInputElement>('#daily-guess')
+      input.focus()
+      input.value = 'Osprey'
+      input.dispatchEvent(new Event('input'))
+      input.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true, cancelable: true }))
+      fixture.detectChanges()
+      expect(page.game().guesses.map(bird => bird['Common name'])).toEqual(['Osprey'])
+      expect(input.value).toBe('')
+    })
+
     // Decision: promo-pack birds can be guessed, and none is ever the day's bird.
     it('lists a promo-pack bird and takes it as a guess', () => {
       open()

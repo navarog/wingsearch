@@ -315,6 +315,12 @@ export class DailyPageComponent {
       return
     const made = game.guesses.length
     this.typed.set('')
+    // The box itself as well. When a name and its guess arrive before the page is drawn again, what
+    // is typed goes from nothing to the name and back, the page sees no change, and the name would
+    // stay in the box for the next one to be typed after it.
+    const box = this.input()?.nativeElement
+    if (box)
+      box.value = ''
     this.active.set(0)
     this.givingUp.set(false)
     this.newDay.set(false)
