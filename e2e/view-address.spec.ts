@@ -604,7 +604,8 @@ test.describe('what Analytics is told', () => {
   // ends an event or writes with other functions, so each way it can hear of a change is heard.
   test('is heard by the stand-in in every way a tag can hear, on a page where the site is not in the way', async ({ browser, baseURL }) => {
     const told = await visitor(browser, baseURL)
-    await told.page.goto('./robots.txt')
+    const answer = await told.page.goto('./robots.txt')
+    expect(answer.status(), 'robots.txt is a file of the build, not the site\'s own page for an unknown address').toBe(200)
     const start = told.page.url()
     await told.page.evaluate(STAND_IN)
     await told.page.evaluate(() => history.pushState(null, '', '?find=heron'))
