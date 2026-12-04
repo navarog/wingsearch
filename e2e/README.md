@@ -176,7 +176,7 @@ builds one, so it only runs by hand:
 ```bash
 npx ng build --configuration production,ai-pack --output-hashing=bundles --base-href /wingsearch/
 cp dist/wingsearch-ai-pack/index.html dist/wingsearch-ai-pack/404.html
-E2E_SITE=dist/wingsearch-ai-pack E2E_AI_PACK=1 npx playwright test ai-pack
+E2E_SITE=dist/wingsearch-ai-pack E2E_AI_PACK=1 npx playwright test e2e/ai-pack.spec.ts
 ```
 
 That is `npm run build:ai-pack` with the base path these tests serve under. There the third entry
