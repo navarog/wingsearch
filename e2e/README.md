@@ -169,7 +169,11 @@ card search holds its query and results before, during and after; in German the 
 the German names while the rulings stay English; and on a first visit, with the cookie banner
 unanswered, the link starts below the banner and the first card below the link, at both sizes and
 at 900px wide, where a link pulled up into the room under the search panel would lie over the
-banner's buttons.
+banner's buttons; and at the same three widths, with the banner still unanswered, the point a
+press would hit at the middle and just inside each end of the link, of the banner's two buttons
+and of every control of the rules question page, empty and with a question's rulings, belongs to
+that control (the ends as well, because two things that overlap by a part can each still own
+their middle).
 
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
 with the cookie banner unanswered, at both sizes and at 320px wide, and checks that the point a

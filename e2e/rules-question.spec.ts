@@ -81,9 +81,84 @@ async function expectLinkClearOfCookieQuestion(page: Page) {
   expect((await tiles(page).first().boundingBox()).y, 'the first card starts below the link').toBeGreaterThanOrEqual(after.y + after.height)
 }
 
+interface Miss { control: string, x: number, y: number, hit: string }
+
+/**
+ * The controls among `selector` that would not take a press of their own: at the middle, or just
+ * inside either end, the point belongs to something else. The ends as well, because two things that
+ * overlap by a part can each still own their middle. Each control is first brought on screen, as a
+ * player scrolls to it. A link in running text can be broken over two lines, so a control is
+ * pressed along the middle of its first line.
+ */
+function misses(page: Page, selector: string): Promise<{ checked: number, misses: Miss[] }> {
+  return page.evaluate(selector => {
+    const describe = (el: Element) => (el.getAttribute('aria-label') || el.textContent.trim().replace(/\s+/g, ' ').slice(0, 30)
+      || el.tagName.toLowerCase()) + ` <${el.tagName.toLowerCase()} class="${el.className}">`
+    const found: Miss[] = []
+    let checked = 0
+    for (const el of Array.from(document.querySelectorAll(selector))) {
+      el.scrollIntoView({ block: 'nearest', behavior: 'instant' })
+      const box = el.getClientRects()[0]
+      if (!box || !box.width || !box.height) continue
+      const y = box.top + box.height / 2
+      const inset = Math.min(4, box.width / 4)
+      checked++
+      for (const x of [box.left + box.width / 2, box.left + inset, box.right - inset]) {
+        const hit = document.elementFromPoint(x, y)
+        if (!hit || !(el === hit || el.contains(hit)))
+          found.push({ control: describe(el), x: Math.round(x), y: Math.round(y), hit: hit ? describe(hit) : 'nothing' })
+      }
+    }
+    return { checked, misses: found }
+  }, selector)
+}
+
+// Everything on the rules question page that takes a press. The question box counts as its whole
+// field, because a press on its label is a press on the field.
+const PAGE_CONTROLS = ['mat-form-field', 'button', 'a'].map(s => `app-ruling-finder ${s}`).join(', ')
+
+// With the cookie question unanswered it is part of the page, beside the link, and whatever it lay
+// over would lose its presses to it (as the link, pulled up, once lay over its Accept button). So
+// each of these is hit at its middle and at its ends while the question waits: the link, the
+// question's own two buttons, and every control of the page the link opens, empty and with a
+// question's rulings.
+async function expectEveryControlTakesItsPress(page: Page) {
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  const question = page.getByRole('region', { name: 'May we count your visit?' })
+  await expect(question).toBeInViewport({ ratio: 1 })
+  await page.evaluate(() => document.fonts.ready)
+
+  const onTheList = await misses(page, 'app-ruling-finder-link a, app-consent button')
+  expect(onTheList.checked, 'the link and the two buttons of the cookie question').toBe(3)
+  expect(onTheList.misses, 'controls a press would miss on the list').toEqual([])
+
+  await entry(page).click()
+  await expect(box(page)).toBeFocused()
+  const empty = await misses(page, PAGE_CONTROLS)
+  expect(empty.checked, 'the box, the close button and the examples').toBeGreaterThanOrEqual(5)
+  expect(empty.misses, 'controls a press would miss on the empty page').toEqual([])
+
+  await finder(page).getByRole('button', { name: COWBIRD.question }).click()
+  await expect(rulings(page).first().locator('.ruling-text')).toHaveText(COWBIRD.ruling)
+  await expect(status(page)).not.toHaveClass(/waiting/)
+  const asked = await misses(page, PAGE_CONTROLS)
+  expect(asked.checked, 'the box and its two buttons, and the links and buttons of the rulings').toBeGreaterThan(10)
+  expect(asked.misses, 'controls a press would miss with a question\'s rulings on the page').toEqual([])
+
+  // The question is still there to answer. Not asked for by its role: behind an open dialog the
+  // page is hidden from a screen reader, and the question with it.
+  await expect(page.locator('app-consent button')).toHaveCount(2)
+}
+
 test('on a first visit the link and the cookie question are clear of each other', async ({ page }) => {
   await expectLinkClearOfCookieQuestion(page)
 })
+
+test('with the cookie question unanswered, the link, the question\'s buttons and every control of the page take their own presses',
+  async ({ page }) => {
+    await expectEveryControlTakesItsPress(page)
+  })
 
 test.describe('at 900px wide', () => {
   test.use({ viewport: { width: 900, height: 800 } })
@@ -91,6 +166,11 @@ test.describe('at 900px wide', () => {
   test('on a first visit the link and the cookie question are clear of each other', async ({ page }) => {
     await expectLinkClearOfCookieQuestion(page)
   })
+
+  test('with the cookie question unanswered, the link, the question\'s buttons and every control of the page take their own presses',
+    async ({ page }) => {
+      await expectEveryControlTakesItsPress(page)
+    })
 })
 
 test('a question shows the closest rulings, each with its card and its source', async ({ page }) => {
