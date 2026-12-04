@@ -75,6 +75,20 @@ box and the card (compared as rectangles, not `scrollHeight`), no text the fit s
 fit two pixels larger, and the explanation and percentage must be at least 10px, except
 Forest Population Monitor's percentage on a phone, which has 8px of card left.
 
+[view-address.spec.ts](view-address.spec.ts) is about the view kept in the address. It filters the
+list and reloads; opens the copied address in a second browser profile and compares the figures
+and the cards in order; walks Back and Forward through filters, a search (one step however many
+letters) and a slider (one step however far it moves); goes Back from the first view and must be
+out of the site; opens a card from a filtered list, reloads on it, closes it and walks the
+history; opens `/card/182?…` both from the test server's `404.html` and from the card's own page
+as GitHub Pages serves it; opens broken and half-right addresses; and checks that a link changes
+nothing the visitor has stored and which language a link opens in. The last group is about
+Google Analytics: each test opens a browser profile of its own in which the analytics hosts are
+answered by a stand-in for the tag, written to report the page address the way the real tag
+does, and looks at every request made to them. There must be none before a choice and after
+Decline, and after Accept none may carry a parameter of the view, in the hit, in the request's
+address or in its Referer header, while the address bar holds one.
+
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.
 
