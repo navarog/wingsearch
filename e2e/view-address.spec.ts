@@ -30,8 +30,9 @@ const list = async (page: Page) => ({ figures: await figures(page), names: await
 // keeps the clicked value and takes the others away (filter-buttons.spec.ts); a food and a promo
 // pack are each a switch of their own.
 const toggle = (page: Page, name: string) => page.getByRole('button', { name, exact: true }).click()
-const switchedOff = async (page: Page, name: string) =>
-  await page.getByRole('button', { name, exact: true }).getAttribute('aria-pressed') !== 'true'
+/** Drawn faint: a value that is out of the list, or a food that is not asked for. */
+const switchedOff = (page: Page, name: string) =>
+  page.getByRole('button', { name, exact: true }).evaluate(button => button.classList.contains('inactive'))
 
 /** The list has been drawn for the view the address names. */
 async function settled(page: Page, expected: string | RegExp) {

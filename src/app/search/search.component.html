@@ -72,19 +72,21 @@
   </mat-form-field>
   <!-- The three rows of buttons below, and the beaks and the promo packs further down, are the same
        kind of button: a span that the keyboard reaches and that tells a screen reader whether it is
-       switched on. What a click does differs by row, and a mark says which kind a row is:
+       pressed. A button is pressed exactly when it carries the mark (a bar under it), and what a
+       click does differs by row:
        - power colour, nest type and beak are rows a bird has exactly one value of. They start with
-         everything in the list and no mark; the first click keeps only what was clicked (store/filter-choice.ts);
+         everything in the list, no mark and nothing pressed; the first click keeps only what was
+         clicked (store/filter-choice.ts);
        - food has three states for each value (does not matter, must have, must not have);
-       - the promo packs are a player's own sets, each its own switch, and so each carries its mark
-         from the start.
+       - the promo packs are a player's own sets, each its own switch, and so each is pressed and
+         carries its mark from the start.
        A row that filters shows a button at its end that takes its filter away. -->
   <div class="flex-mgt20 justify-content-unset filter-row">
     <div class="choices" role="group" aria-label="Toggle birds with a specific power color"
       matTooltip="Toggle birds with a specific power color">
       @for (color of offeredPowers(); track color) {
         <span appAnalyticsEvent="Toggle power" [eventLabel]="color" class="pointer shrink" role="button" tabindex="0"
-          [attr.aria-label]="color + ' power'" [attr.aria-pressed]="!!query.colors[color]"
+          [attr.aria-label]="color + ' power'" [attr.aria-pressed]="!!query.colors[color] && powerFilters()"
           [ngClass]="{inactive: !query.colors[color], chosen: query.colors[color] && powerFilters()}"
           (click)="togglePower(color)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
           <picture>
@@ -136,7 +138,7 @@
           matTooltip="Toggle birds with a specific nest type">
           @for (button of nestButtons; track button.nest) {
             <span appAnalyticsEvent="Toggle nest" [eventLabel]="button.nest" class="pointer shrink" role="button" tabindex="0"
-              [attr.aria-label]="button.name" [attr.aria-pressed]="!!query.nest[button.nest]"
+              [attr.aria-label]="button.name" [attr.aria-pressed]="!!query.nest[button.nest] && nestFilters()"
               [ngClass]="{
                 inactive: !query.nest[button.nest],
                 chosen: query.nest[button.nest] && nestFilters(),
@@ -234,7 +236,7 @@
           matTooltip="Toggle birds with a specific beak type">
           @for (button of beakButtons; track button.beak) {
             <span appAnalyticsEvent="Toggle beak" [eventLabel]="button.beak" class="pointer shrink" role="button" tabindex="0"
-              [attr.aria-label]="button.name" [attr.aria-pressed]="!!query.beak[button.beak]"
+              [attr.aria-label]="button.name" [attr.aria-pressed]="!!query.beak[button.beak] && beakFilters()"
               [ngClass]="{inactive: !query.beak[button.beak], chosen: query.beak[button.beak] && beakFilters()}"
               (click)="toggleBeak(button.beak)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
               <picture>

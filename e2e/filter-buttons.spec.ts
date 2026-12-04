@@ -40,12 +40,20 @@ const habitat = (page: Page, name: string) => page.locator('.stats-entry', { has
 const figure = async (page: Page, alt: string) =>
   Number((await page.locator('.stats-entry', { has: page.getByAltText(alt, { exact: true }) }).textContent()).trim())
 
-/** Of these buttons, the ones a screen reader hears as switched on. */
+/** Of these buttons, the ones a screen reader hears as pressed. */
 const pressed = async (page: Page, names: string[]) => {
   const on: string[] = []
   for (const name of names)
     if (await button(page, name).getAttribute('aria-pressed') === 'true') on.push(name)
   return on
+}
+
+/** Of these buttons, the ones drawn faint: their value is out of the list. */
+const faint = async (page: Page, names: string[]) => {
+  const off: string[] = []
+  for (const name of names)
+    if (await button(page, name).evaluate(el => getComputedStyle(el).opacity === '0.5')) off.push(name)
+  return off
 }
 
 /** Whether the button carries the mark of a value that is switched on (a bar under it). */
@@ -156,17 +164,20 @@ test('in every row of one-value buttons the first click keeps what was clicked, 
     ['Show all beak directions', BEAKS, 'beak', name => name === 'beak pointing left' ? left : right],
   ]
   for (const [wayBack, names, parameter, keeps] of rows) {
-    expect(await pressed(page, names), `${parameter}: every value is in the list to begin with`).toEqual(names)
+    expect(await faint(page, names), `${parameter}: every value is in the list to begin with`).toEqual([])
+    expect(await pressed(page, names), `${parameter}: nothing is picked to begin with`).toEqual([])
     for (const name of names) {
       await button(page, name).click()
 
       await expect.poll(figures, `after a click on ${name}`).toEqual(count(keeps(name)))
       expect(await pressed(page, names), `after a click on ${name}`).toEqual([name])
+      expect(await faint(page, names), `after a click on ${name}`).toEqual(names.filter(other => other !== name))
       expect(address(page)).toMatch(new RegExp(`^\\?${parameter}=[a-z]+$`))
 
       await button(page, wayBack).click()
       await expect.poll(figures, `after the way back from ${name}`).toEqual(all)
-      expect(await pressed(page, names)).toEqual(names)
+      expect(await pressed(page, names)).toEqual([])
+      expect(await faint(page, names)).toEqual([])
       expect(address(page)).toBe('')
       await expect(button(page, wayBack)).toHaveCount(0)
     }
@@ -189,7 +200,8 @@ test('a second click adds a value, a click on a value that is on takes it away, 
 
   await button(page, 'pink power').click()
   await expect.poll(() => figure(page, 'birds')).toBe(BIRDS.length)
-  expect(await pressed(page, POWER_NAMES)).toEqual(POWER_NAMES)
+  expect(await pressed(page, POWER_NAMES)).toEqual([])
+  expect(await faint(page, POWER_NAMES)).toEqual([])
   expect(address(page)).toBe('')
 })
 
@@ -215,13 +227,14 @@ test('the beaks keep the one that was clicked, and with neither switched on list
 
   await expect.poll(() => figure(page, 'birds')).toBe(neither.length)
   expect(await pressed(page, BEAKS)).toEqual([])
+  expect(await faint(page, BEAKS)).toEqual(BEAKS)
   expect(address(page)).toBe('?beak=')
   expect(await listedBirds(page)).toEqual(namesOf(neither))
 
   await page.evaluate(() => window.scrollTo(0, 0))
   await button(page, 'Show all beak directions').click()
   await expect.poll(() => figure(page, 'birds')).toBe(BIRDS.length)
-  expect(await pressed(page, BEAKS)).toEqual(BEAKS)
+  expect(await faint(page, BEAKS)).toEqual([])
 })
 
 test('a food has its three states, says each to a screen reader, and has the same way back', async ({ page }) => {
@@ -255,6 +268,7 @@ test('a promo pack is one click for each box, as it was, and carries its mark fr
   expect(await markedOf(page, PACKS)).toEqual(PACKS)
   // A row where the first click picks has no mark until then: that is how the two kinds differ.
   expect(await markedOf(page, [...POWER_NAMES, ...NEST_NAMES, ...BEAKS])).toEqual([])
+  expect(await pressed(page, [...POWER_NAMES, ...NEST_NAMES, ...BEAKS])).toEqual([])
 
   await button(page, 'British Birds promo pack').click()
 
@@ -351,7 +365,8 @@ test('the keyboard reaches every button: Tab moves to it, Space and Enter press 
   await page.keyboard.press('Tab')
   await expect(button(page, 'Show all power colors')).toBeFocused()
   await page.keyboard.press('Enter')
-  expect(await pressed(page, POWER_NAMES)).toEqual(POWER_NAMES)
+  expect(await pressed(page, POWER_NAMES)).toEqual([])
+  expect(await faint(page, POWER_NAMES)).toEqual([])
   await expect(button(page, 'Show all power colors')).toHaveCount(0)
   await expect(button(page, 'brown power')).toBeFocused()
 
@@ -368,7 +383,7 @@ test('the keyboard reaches every button: Tab moves to it, Space and Enter press 
   await expect(button(page, 'Birds of U.S.A. promo pack')).toHaveAttribute('aria-pressed', 'false')
 })
 
-test('a screen reader hears a named group of buttons in each row, and of each button whether it is switched on', async ({ page }) => {
+test('a screen reader hears a named group of buttons in each row, and "pressed" of exactly the buttons that carry the mark', async ({ page }) => {
   await openPanel(page)
   const groups: [string, string[]][] = [
     ['Toggle birds with a specific power color', POWER_NAMES],
@@ -385,6 +400,20 @@ test('a screen reader hears a named group of buttons in each row, and of each bu
   // The pictures are the buttons' own and say nothing a second time.
   await expect(page.locator('.filter-row [role="button"] img:not([alt=""]), .packs [role="button"] img:not([alt=""])')).toHaveCount(0)
   await expect(page.locator('.filter-row [role="button"] img, .packs [role="button"] img')).toHaveCount(27)
+
+  // Five colours that all said "pressed" would ask to be switched off one by one, which is what a
+  // click no longer does. In a row that shows everything nothing is pressed; the packs, each a
+  // switch of its own, are pressed from the start.
+  const all = [...POWER_NAMES, ...FOODS, ...NEST_NAMES, ...BEAKS, ...PACKS]
+  for (const name of [...POWER_NAMES, ...FOODS, ...NEST_NAMES, ...BEAKS])
+    await expect(page.getByRole('button', { name, exact: true, pressed: false })).toHaveCount(1)
+  for (const name of PACKS) await expect(page.getByRole('button', { name, exact: true, pressed: true })).toHaveCount(1)
+  expect(await pressed(page, all)).toEqual(await markedOf(page, all))
+
+  for (const name of ['yellow power', 'pink power', 'fish', 'beak pointing left', 'British Birds promo pack'])
+    await button(page, name).click()
+  expect(await pressed(page, all)).toEqual(await markedOf(page, all))
+  expect(await pressed(page, [...POWER_NAMES, ...FOODS, ...BEAKS])).toEqual(['pink power', 'yellow power', 'fish', 'beak pointing left'])
 
   await button(page, 'ground nest').click()
   await expect(page.getByRole('button', { name: 'ground nest', exact: true, pressed: true })).toHaveCount(1)
@@ -415,7 +444,7 @@ test('the address says the picked values the way it always said a row, and reloa
   expect(await figure(page, 'birds')).toBe(ground)
   await openFilters(page)
   expect(await pressed(page, NEST_NAMES)).toEqual(['ground nest'])
-  expect(await pressed(page, POWER_NAMES)).toEqual(POWER_NAMES)
+  expect(await faint(page, POWER_NAMES)).toEqual([])
 
   // Each click was a step, and so was the way back.
   await page.goBack()
@@ -426,7 +455,8 @@ test('the address says the picked values the way it always said a row, and reloa
   await page.goBack()
   await expect.poll(() => address(page)).toBe('?power=yellow')
   await expect.poll(() => figure(page, 'birds')).toBe(yellow)
-  expect(await pressed(page, NEST_NAMES)).toEqual(NEST_NAMES)
+  expect(await faint(page, NEST_NAMES)).toEqual([])
+  expect(await pressed(page, NEST_NAMES)).toEqual([])
   await page.goBack()
   await expect.poll(() => address(page)).toBe('')
   await expect.poll(() => figure(page, 'birds')).toBe(everything)
@@ -488,6 +518,7 @@ test.describe('an address from before', () => {
     expect(await figure(page, 'birds')).toBe(0)
     expect(await figure(page, 'bonus cards')).toBeGreaterThan(0)
     expect(await pressed(page, POWER_NAMES)).toEqual([])
+    expect(await faint(page, POWER_NAMES)).toEqual(POWER_NAMES)
     await expect(button(page, 'Show all power colors')).toBeVisible()
 
     await button(page, 'teal power').click()
@@ -500,6 +531,7 @@ test.describe('an address from before', () => {
 
     expect(await figure(page, 'birds')).toBe(BIRDS.filter(bird => bird['Beak direction'] === 'N').length)
     expect(await pressed(page, BEAKS)).toEqual([])
+    expect(await faint(page, BEAKS)).toEqual(BEAKS)
     await expect(button(page, 'Show all beak directions')).toBeVisible()
   })
 })
@@ -555,7 +587,8 @@ test.describe('with the cookie question unanswered', () => {
 
     // And each of them does what it is there for, by a real click at its middle.
     for (const name of WAYS_BACK) await button(page, name).click()
-    expect(await pressed(page, POWER_NAMES)).toEqual(POWER_NAMES)
+    expect(await pressed(page, [...POWER_NAMES, ...FOODS, ...NEST_NAMES, ...BEAKS])).toEqual([])
+    expect(await faint(page, [...POWER_NAMES, ...NEST_NAMES, ...BEAKS])).toEqual([])
     expect(address(page)).toBe('')
     await expect(question(page)).toHaveCount(1)
   }

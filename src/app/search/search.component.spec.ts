@@ -585,9 +585,9 @@ describe('SearchComponent template', () => {
       fixture.detectChanges()
     })
     const where = (names: string[], test: (button: HTMLElement) => boolean) => names.filter(name => test(button(name)))
-    /** The buttons a screen reader hears as switched on. */
+    /** The buttons a screen reader hears as pressed. */
     const pressed = (names: string[]) => where(names, each => each.getAttribute('aria-pressed') === 'true')
-    /** The buttons with the mark of a value that is switched on. */
+    /** The buttons with the mark of a value that was picked. */
     const marked = (names: string[]) => where(names, each => each.classList.contains('chosen'))
     /** The buttons drawn faint. */
     const faint = (names: string[]) => where(names, each => each.classList.contains('inactive'))
@@ -612,13 +612,29 @@ describe('SearchComponent template', () => {
     })
 
     it('start with every power, nest and beak in the list, no food asked for, nothing marked and no way back to show', () => {
-      expect(pressed(POWERS)).toEqual(POWERS)
-      expect(pressed(NESTS)).toEqual(NESTS)
-      expect(pressed(BEAKS)).toEqual(BEAKS)
-      expect(pressed(FOODS)).toEqual([])
+      expect(component().query.colors).toEqual(defaultQuery().colors)
       expect(marked([...POWERS, ...FOODS, ...NESTS, ...BEAKS])).toEqual([])
       expect(faint([...POWERS, ...NESTS, ...BEAKS])).toEqual([])
       expect(WAYS_BACK.filter(name => wayBack(name))).toEqual([])
+    })
+
+    // Five buttons that all said "pressed" would ask to be switched off one by one, which is what a
+    // click no longer does. Nothing is pressed until something is picked.
+    it('say "pressed" to a screen reader of exactly the buttons that carry the mark: none in a row that shows everything', () => {
+      const all = [...POWERS, ...FOODS, ...NESTS, ...BEAKS, ...PACKS]
+      expect(pressed([...POWERS, ...FOODS, ...NESTS, ...BEAKS])).toEqual([])
+      expect(pressed(all)).toEqual(marked(all))
+      for (const name of all)
+        expect(button(name).getAttribute('aria-pressed')).withContext(name).toMatch(/^(true|false)$/)
+
+      click('yellow power', 'pink power', 'ground nest', 'beak pointing left', 'fish', 'British Birds promo pack')
+      expect(pressed(all)).toEqual(marked(all))
+      expect(pressed(POWERS)).toEqual(['pink power', 'yellow power'])
+
+      // A food that must not be there is an answer too, and its name says which.
+      click('fish')
+      expect(button('fish excluded').getAttribute('aria-pressed')).toBe('true')
+      expect(button('fish excluded').classList.contains('chosen')).toBe(false)
     })
 
     it('keep only the power colour that was clicked, mark it and draw the others faint', () => {
@@ -629,7 +645,8 @@ describe('SearchComponent template', () => {
       expect(marked(POWERS)).toEqual(['yellow power'])
       expect(faint(POWERS)).toEqual(['brown power', 'pink power', 'white power', 'teal power'])
       // The other rows are as they were.
-      expect(pressed(NESTS)).toEqual(NESTS)
+      expect(component().query.nest).toEqual(defaultQuery().nest)
+      expect(pressed(NESTS)).toEqual([])
       expect(marked(NESTS)).toEqual([])
     })
 
@@ -646,8 +663,9 @@ describe('SearchComponent template', () => {
       click('yellow power', 'yellow power')
 
       expect(component().query.colors).toEqual(defaultQuery().colors)
-      expect(pressed(POWERS)).toEqual(POWERS)
+      expect(pressed(POWERS)).toEqual([])
       expect(marked(POWERS)).toEqual([])
+      expect(faint(POWERS)).toEqual([])
       expect(wayBack('Show all power colors')).toBeNull()
     })
 
