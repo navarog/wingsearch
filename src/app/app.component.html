@@ -1,5 +1,11 @@
 <app-search></app-search>
 
+<!-- In the page, not floating over it: a fixed bar lay over the bottom of the open filter panel,
+and on a phone over most of its lower half, so taps meant for the controls there landed on it. -->
+@if (displayConsent && !consentInFooter) {
+  <app-consent (consentChange)="onConsentChange()"></app-consent>
+}
+
 <app-display></app-display>
 
 <footer>
@@ -35,6 +41,7 @@
 </div>
 </footer>
 
-@if (displayConsent) {
-  <app-consent (consentChange)="onConsentChange()"></app-consent>
+<!-- Reopened from the footer, the bar comes up where it was asked for, not at the top of the list. -->
+@if (displayConsent && consentInFooter) {
+  <app-consent #footerConsent (consentChange)="onConsentChange()"></app-consent>
 }

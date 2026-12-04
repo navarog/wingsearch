@@ -61,12 +61,10 @@ footer {
     }
 }
 
+// In the flow of the page, at the right as it was when it floated in the corner, and the same size:
+// shrink-to-fit up to the card's 347px, flush left on a screen narrower than that plus 5px.
 app-consent {
-    position: fixed;
-    bottom: 5px;
-    right: 5px;
-    // It had none, so it sat at the bottom of the positioned layer and lost to any card that
-    // raised a child (see bird-card's `isolation`). Well below the CDK overlay's 1000, so a card
-    // detail dialog still covers it.
-    z-index: 100;
+    display: block;
+    align-self: flex-end;
+    margin: 5px 5px 16px 0;
 }
