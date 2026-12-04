@@ -73,7 +73,7 @@ another artist or from someone else's photograph (8), own work, no AI tool, and 
 
 | Row | The script measures | pass / FAIL / for the eye |
 |---|---|---|
-| 1 The file | PNG or JPEG by its content, upright, 2 wide by 3 tall within 3%, at least 900 x 1350 | FAIL when not |
+| 1 The file | PNG or JPEG by its content, upright (a camera's note to turn the picture is followed), 2 wide by 3 tall within 3%, at least 900 x 1350 | FAIL when not |
 | 2 Clear of the card's print | Where the drawing lies, and how much of it is under the boxes that card kind prints over a picture (name, habitat or group box, power) or cut off by the card's edge | FAIL above 3% of the drawing; any less, or anything under the wingspan or the two symbols, is for the eye |
 | 3 Background | The four corners: transparent, one plain colour (within 6 levels of 255), or neither | transparent passes; a plain colour is taken out and is for the eye; neither FAILs |
 | 4 Not sent before | The picture against every picture of the site's packs and of this pack, also flipped | FAIL under 4.5 apart, for the eye under 6.5 |

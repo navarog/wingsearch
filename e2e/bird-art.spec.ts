@@ -384,6 +384,43 @@ test.describe('the commands, on pictures the test draws', () => {
     })
   })
 
+  test('a phone\'s photograph, stored on its side with a note to turn it, is read and stored upright', async ({ page }) => {
+    await inPlace(async place => {
+      const body = issue(place)
+      // The bird lies on its side in the file, so that it stands once the picture is turned a quarter turn to the right.
+      const lying = BIRD.map(([x, y, across, down]) => [y, 1 - x, down, across])
+      const onItsSide = await draw(page, place, 'on-its-side.jpg', {
+        width: 1500, height: 1000, shapes: lying, ground: 'white', type: 'image/jpeg', quality: 0.9,
+      })
+      const asStored = await check(place, onItsSide, body)
+      expect(asStored.code).toBe(1)
+      expect(row(asStored, 1)).toEqual({ verdict: 'FAIL', text: expect.stringMatching(/^JPEG, 1500 x 1000 pixels, .*not upright/) })
+
+      // The same file with the note a camera writes: Exif, orientation 6, "the top of the picture is on the right".
+      const jpeg = readFileSync(onItsSide)
+      const tiff = [0x4d, 0x4d, 0, 0x2a, 0, 0, 0, 8, 0, 1, 0x01, 0x12, 0, 3, 0, 0, 0, 1, 0, 6, 0, 0, 0, 0, 0, 0]
+      const exif = Buffer.from([0xff, 0xe1, 0, 2 + 6 + tiff.length, ...Buffer.from('Exif\0\0', 'latin1'), ...tiff])
+      const photo = join(place.inbox, 'photo.jpg')
+      writeFileSync(photo, Buffer.concat([jpeg.subarray(0, 2), exif, jpeg.subarray(2)]))
+
+      const ran = await bring(place, photo, 1, body)
+      expect(ran.code, ran.out + ran.err).toBe(0)
+      expect(row(ran, 1)).toEqual({ verdict: 'pass', text: expect.stringMatching(/^JPEG, 1000 x 1500 pixels, [\d,]+ bytes$/) })
+      expect(row(ran, 2).text).toContain('the drawing lies 25% to 76% across and 27% to 67% down')
+      expect(row(ran, 5).text).toContain('the file carries Exif')
+
+      // The stored picture stands, turned the right way: the head is on the right, and the note is not in the file.
+      const stored = readFileSync(join(place.checkout, PACK, '2.webp'))
+      expect(parts(stored)).toEqual(['VP8X', 'ALPH', 'VP8 '])
+      const seen = await look(page, stored, 'image/webp', [[340, 479], [496, 316], [184, 316], [340, 150]])
+      expect([seen.width, seen.height]).toEqual([680, 1020])
+      expect(near(seen.at[0], [...BLUE, 255]), 'the body').toBe(true)
+      expect(near(seen.at[1], [...BLUE, 255]), 'the head, right of the body').toBe(true)
+      expect(seen.at[2][3], 'left of the body, where the head would be in a picture turned the other way or flipped').toBe(0)
+      expect(seen.at[3][3], 'above the drawing').toBe(0)
+    })
+  })
+
   test('a file that is not what its name says is refused, and so is one that is broken', async ({ page }) => {
     await inPlace(async place => {
       const body = issue(place)
