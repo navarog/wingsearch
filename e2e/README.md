@@ -14,7 +14,8 @@ npm run test:e2e                 # Playwright, Chromium, desktop 1280x800 and ph
 banner and sends nothing to an analytics host while it waits; that accepting requests the GA4 tag
 exactly once (and once more on the next visit) and declining requests nothing, then or after a
 reload; that a search finds Osprey and clearing it
-restores the list, the brown-power filter removes it, a click opens the detail dialog, a
+restores the list, a click on another power colour removes it and a click on brown brings it
+back, a click opens the detail dialog, a
 `/card/182` deep link opens it too, and switching to German translates the cards. Through
 [fixtures.ts](fixtures.ts) every test also fails on an uncaught error, a console error, a failed
 or 4xx/5xx request for the site's own files, or a request to any other host. Every request that
@@ -155,6 +156,24 @@ tap at the centre of every control would hit belongs to that control: as the pan
 with each control scrolled to the bottom of the screen. It also checks the banner can still be
 answered, that a first visit still shows a card on the first screen, and that reopened from the
 footer at the end of the full list (with cards still loading) it is on screen.
+
+[filter-buttons.spec.ts](filter-buttons.spec.ts) is about the rows of buttons in the filter panel
+(power colours, foods, nests, beaks, promo packs). It makes the clicks of a player who has not seen
+the panel before and compares the list with the card data of the build under test: one click on
+yellow lists the birds with a yellow power and no others; yellow and the ground nest; pink, the
+platform nest and the wetland; teal and the wingspan slider. It clicks every button of the rows
+where a bird has one value (the first click keeps what was clicked, the next ones add and take
+away, the last one off shows everything, and the beaks with neither list the birds whose beak
+points neither way), walks a food through its three states, and switches a promo pack off and on
+with one click each. It checks what a row shows (a mark under what is picked, the rest faint, the
+packs marked from the start), the way back at the end of each filtering row and that it moves
+nothing, the keyboard (Tab to every button, Space and Enter, the focus after the way back), what a
+screen reader is told (a named group, each button's name and whether it is pressed), and the
+address: what the clicks write, a reload, Back and Forward, and addresses as the site wrote them
+before the click changed, which must open the lists they opened then. The last group is a first
+visit with the cookie banner unanswered: at 1280x800, 1000x800 and 390x844, and then at 28 widths
+from 320px to 1400px, the middle of every button and of every way back must belong to it, and no
+way back may lie over the middle of another control.
 
 [keyboard-and-names.spec.ts](keyboard-and-names.spec.ts) uses the keyboard only: it types a card's
 name, presses Tab until that card's tile has the focus and opens it with Enter, then with Space, for a

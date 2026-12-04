@@ -86,12 +86,14 @@ test('a filter narrows the list', async ({ page }) => {
   const before = await birdCount(page)
 
   await openFilters(page)
-  // Osprey has a brown power; switching brown powers off must take it out of the result.
-  await page.getByRole('img', { name: 'Toggle brown power' }).click()
+  // Osprey has a brown power; a click on another colour keeps that colour and takes Osprey out of
+  // the result.
+  await page.getByRole('button', { name: 'pink power', exact: true }).click()
   await expect(birdTile(page, 'Osprey')).toHaveCount(0)
   expect(await birdCount(page)).toBeLessThan(before)
 
-  await page.getByRole('img', { name: 'Toggle brown power' }).click()
+  // A click on brown adds it to the colours in the list.
+  await page.getByRole('button', { name: 'brown power', exact: true }).click()
   await expect(birdTile(page, 'Osprey')).toBeVisible()
 })
 
