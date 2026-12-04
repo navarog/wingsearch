@@ -125,8 +125,9 @@ test('every font family the code names is defined by an @font-face of the site, 
 
 // Sass `//` comments and CSS/JS `/* */` comments, so that a note about where a font came from is
 // not mistaken for a request. `//` does not open a comment after `:` (https://), after a quote, or
-// after `url(`, where it opens an address on another host with the scheme left out.
-const uncomment = t => t.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\burl\(\s+/g, 'url(').replace(/(^|[^:'"(])\/\/.*$/gm, '$1');
+// after `url(`, where it opens an address on another host with the scheme left out. CSS reads
+// `url(` and the names of its rules in any case, so the patterns below do too.
+const uncomment = t => t.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\burl\(\s+/gi, 'url(').replace(/(^|[^:'"(])\/\/.*$/gm, '$1');
 const external = u => /^(https?:)?\/\//i.test(u.trim());
 
 // Everything in one file's text that loads a stylesheet or a font from another host.
@@ -143,12 +144,12 @@ function offSite(raw, html) {
     if (external(href) && /stylesheet|preload|prefetch|preconnect/i.test(rel_)) found.push(m[0]);
   }
   // @import url(https://...), @import "https://...", @import '//...', @import url(//...)
-  for (const m of t.matchAll(/@import\s+(?:url\(\s*)?(['"]?)([^'")\s;]+)\1/g)) {
+  for (const m of t.matchAll(/@import\s+(?:url\(\s*)?(['"]?)([^'")\s;]+)\1/gi)) {
     if (external(m[2])) found.push(`@import ${m[2]}`);
   }
   // @font-face { src: url(https://...) }, in a stylesheet, a template or a component's inline styles
-  for (const block of t.match(/@font-face\s*\{[^}]*\}/g) || []) {
-    for (const m of block.matchAll(/url\(\s*(['"]?)([^'")]+)\1\s*\)/g)) {
+  for (const block of t.match(/@font-face\s*\{[^}]*\}/gi) || []) {
+    for (const m of block.matchAll(/url\(\s*(['"]?)([^'")]+)\1\s*\)/gi)) {
       if (external(m[2])) found.push(`@font-face url(${m[2]})`);
     }
   }
@@ -180,6 +181,10 @@ test('a stylesheet or a font on another host is noticed however it is written', 
     face(`url( "//fonts.example.net/s/jost.woff2" )`),
     `@Component({ styles: ["${face('url(https://fonts.example.net/s/jost.woff2)')}"] })`,
     `// a note\n@import url(//fonts.example.net/css); // and another`,
+    // CSS reads `url(` and the names of its rules in any case.
+    `@import URL(//fonts.example.net/css?family=jost);`,
+    `@IMPORT Url( //fonts.example.net/css?family=jost );`,
+    `@FONT-FACE { font-family: X; src: URL(//fonts.example.net/s/jost.woff2); }`,
   ];
   for (const text of styles) assert.notDeepEqual(offSite(text, false), [], `not noticed in a stylesheet or script: ${text}`);
   const pages = [
