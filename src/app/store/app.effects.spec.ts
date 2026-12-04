@@ -133,7 +133,7 @@ describe('AppEffects', () => {
   it('stays in English for an address with an English search, whatever the language cookie says', async () => {
     cookieJar.consent = '1'
     cookieJar.language = 'de'
-    bar.entries = ['?q=osprey']
+    bar.entries = ['?find=osprey']
 
     const effects = TestBed.inject(AppEffects)
     actions$.next({ type: ROOT_EFFECTS_INIT })

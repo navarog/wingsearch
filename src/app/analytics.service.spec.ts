@@ -259,7 +259,7 @@ describe('AnalyticsService', () => {
     })
 
     it('is given without the view when the page was opened with one, before the page view is sent', () => {
-      openAt('?q=heron&nest=bowl,cavity&eggs=2-4&lang=de')
+      openAt('?find=heron&nest=bowl,cavity&eggs=2-4&lang=de')
       const analytics = TestBed.inject(AnalyticsService)
       analytics.start('en')
       analytics.accept()
@@ -281,7 +281,7 @@ describe('AnalyticsService', () => {
     })
 
     it('keeps the parameters that are not the view\'s, as they are written', () => {
-      openAt('?utm_source=news+letter&q=heron&utm_medium=e%2Dmail')
+      openAt('?utm_source=news+letter&find=heron&utm_medium=e%2Dmail')
       const analytics = TestBed.inject(AnalyticsService)
       analytics.start('en')
       analytics.accept()
@@ -296,7 +296,7 @@ describe('AnalyticsService', () => {
       analytics.accept()
       analytics.pageAddress('?fanart=on')
       analytics.pageAddress('?fanart=on&nest=bowl')
-      analytics.pageAddress('?q=h&fanart=on&nest=bowl')
+      analytics.pageAddress('?find=h&fanart=on&nest=bowl')
 
       expect(pageLocations()).toEqual([page])
     })
@@ -307,7 +307,7 @@ describe('AnalyticsService', () => {
       analytics.start('en')
       analytics.accept()
       // The address changed with nobody telling the service.
-      openAt('?q=heron')
+      openAt('?find=heron')
       analytics.sendEvent('Bird detail', { event_category: 'engagement' })
 
       const cmds = commands()
@@ -333,11 +333,11 @@ describe('AnalyticsService', () => {
     })
 
     it('is not given to anyone before an answer, or after Decline', () => {
-      openAt('?q=heron')
+      openAt('?find=heron')
       const analytics = TestBed.inject(AnalyticsService)
       analytics.start('en')
       analytics.pageAddress()
-      analytics.pageAddress('?q=heron&fanart=on')
+      analytics.pageAddress('?find=heron&fanart=on')
 
       expect(win.dataLayer).toBeUndefined()
 
@@ -354,7 +354,7 @@ describe('AnalyticsService', () => {
       analytics.start('en')
       analytics.accept()
       analytics.decline()
-      openAt('?q=heron')
+      openAt('?find=heron')
       analytics.pageAddress()
       expect(pageLocations()).toEqual([])
 
@@ -384,7 +384,7 @@ describe('AnalyticsService', () => {
     })
 
     it('is given without the view when it is a page of this site that held one, before the page view is sent', () => {
-      cameFrom(`${site}/?q=tuck&rulings=on`)
+      cameFrom(`${site}/?find=tuck&rulings=on`)
       accept()
 
       const cmds = commands()
@@ -394,7 +394,7 @@ describe('AnalyticsService', () => {
     })
 
     it('keeps its path and the parameters that are not the view\'s, as they are written', () => {
-      cameFrom(`${site}/card/270?utm_source=news+letter&q=moorhen&rulings=on`)
+      cameFrom(`${site}/card/270?utm_source=news+letter&find=moorhen&rulings=on`)
       accept()
 
       expect(referrers()).toEqual([`${site}/card/270?utm_source=news+letter`])
@@ -415,7 +415,7 @@ describe('AnalyticsService', () => {
       ['there is none', ''],
       ['it is a page of this site that held no view', `${site}/card/3`],
       ['it is a page of this site with a campaign tag and no view', `${site}/?utm_source=newsletter`],
-      ['it is a page of another site, whatever its address holds', 'https://www.example.org/?q=heron&nest=bowl'],
+      ['it is a page of another site, whatever its address holds', 'https://www.example.org/?find=heron&nest=bowl'],
     ]) {
       it(`is left to the tag when ${what}: the commands are the ones it always sent`, () => {
         cameFrom(address)
@@ -436,18 +436,18 @@ describe('AnalyticsService', () => {
       // Stored beforehand, so that nothing here writes a cookie on the path the base names.
       document.cookie = 'consent=granted; path=/'
 
-      cameFrom(`${site}/elsewhere/?q=heron`)
+      cameFrom(`${site}/elsewhere/?find=heron`)
       TestBed.inject(AnalyticsService).start('en')
       expect(referrers()).toEqual([])
 
       delete win.dataLayer
-      cameFrom(`${site}/wingsearch/card/3?q=heron`)
+      cameFrom(`${site}/wingsearch/card/3?find=heron`)
       freshService().start('en')
       expect(referrers()).toEqual([`${site}/wingsearch/card/3`])
     })
 
     it('is not given to anyone before an answer, or after Decline', () => {
-      cameFrom(`${site}/?q=tuck&rulings=on`)
+      cameFrom(`${site}/?find=tuck&rulings=on`)
       const analytics = TestBed.inject(AnalyticsService)
       analytics.start('en')
       expect(win.dataLayer).toBeUndefined()

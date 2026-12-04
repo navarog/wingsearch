@@ -6,7 +6,7 @@ import BonusCards from '../../assets/data/bonus.json'
  * string and read back, so that a link shows the same list, a reload keeps it and Back undoes the last
  * change. Pure functions, no Angular: ViewAddressService does the browser's side.
  *
- *     ?q=heron&kind=bird&habitat=wetland,-forest&nest=platform&eggs=2-4&expansion=base,european
+ *     ?find=heron&kind=bird&habitat=wetland,-forest&nest=platform&eggs=2-4&expansion=base,european
  *
  * Only what differs from the site's defaults is written, so the plain address stays plain. A list names
  * the values that are switched on (an empty value means none); in `habitat` and `food`, which have three
@@ -171,7 +171,11 @@ const RANGES: { param: string, field: keyof typeof RANGE_STEPS }[] = [
     { param: 'cost', field: 'foodCost' },
 ]
 
-const TEXT = 'q'
+// The search text. Not `q`: Google's tag, where the Analytics property has "Site search" switched on, looks
+// in the address bar itself for `q`, `s`, `search`, `query` and `keyword` and sends what it finds there as
+// the visitor's search term, whatever page address it was given. No parameter of the view may have one of
+// those names (view-address.spec.ts holds the five), so that switching that setting on never sends a search.
+const TEXT = 'find'
 const BONUS = 'bonus'
 const LANGUAGE = 'lang'
 

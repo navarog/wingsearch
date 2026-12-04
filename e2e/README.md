@@ -122,7 +122,10 @@ Google Analytics: each test opens a browser profile of its own in which the anal
 answered by a stand-in for the tag, written to report the page address the way the real tag
 does, and looks at every request made to them. There must be none before a choice and after
 Decline, and after Accept none may carry a parameter of the view, in the hit, in the request's
-address or in its Referer header, while the address bar holds one. One of them opens a ruling's
+address or in its Referer header, while the address bar holds one. The stand-in also does what
+the tag does for a property with "Site search" on: it looks in the address bar itself for `q`,
+`s`, `search`, `query` and `keyword` and reports what it finds as a search term, and there must
+be none; that is why the search text is `find` in the address. One of them opens a ruling's
 card in a new tab from a filtered list, where the browser hands the new page the list's whole
 address as the page it came from.
 

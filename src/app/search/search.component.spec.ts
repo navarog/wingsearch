@@ -151,8 +151,8 @@ describe('SearchComponent', () => {
       component.onEggsChange()
 
       expect(bar.entries).toEqual([
-        '', '?nest=cavity,ground,platform,wild,none', '?q=heron&nest=cavity,ground,platform,wild,none',
-        '?q=heron&nest=cavity,ground,platform,wild,none&eggs=2-4',
+        '', '?nest=cavity,ground,platform,wild,none', '?find=heron&nest=cavity,ground,platform,wild,none',
+        '?find=heron&nest=cavity,ground,platform,wild,none&eggs=2-4',
       ])
     })
 
@@ -189,7 +189,7 @@ describe('SearchComponent', () => {
   describe('at an address with parameters', () => {
     it('starts with the view it asks for: text, filters, sliders, sets and language', () => {
       cookieJar = { consent: 'granted', language: 'fr', 'expansion.core': '0' }
-      open('?q=Reiher&habitat=wetland&eggs=2-4&wingspan=30-75&bonus=1016&expansion=base,european&lang=de')
+      open('?find=Reiher&habitat=wetland&eggs=2-4&wingspan=30-75&bonus=1016&expansion=base,european&lang=de')
 
       expect(component.query.main).toBe('Reiher')
       expect(component.query.stats.habitat.wetland).toBe(1)
@@ -258,7 +258,7 @@ describe('SearchComponent', () => {
       expect(cookies.setCookie).toHaveBeenCalledOnceWith('language', 'de', 180)
       expect(dispatched(changeLanguage.type).map(action => action.language)).toEqual(['de'])
       expect(analytics.setLanguage).toHaveBeenCalledOnceWith('de')
-      expect(bar.entries).toEqual(['', '?q=Fischadler&lang=de'])
+      expect(bar.entries).toEqual(['', '?find=Fischadler&lang=de'])
     })
 
     it('chosen back to English forgets the cookie and needs no parameter', () => {

@@ -31,10 +31,10 @@ describe('the view in the address', () => {
     // One row per field of SearchQuery, and per value where the values are written differently: the
     // change, and the address it has to give. Each is also read back.
     const fields: [string, (query: SearchQuery) => void, string][] = [
-        ['the search text', query => query.main = 'heron', 'q=heron'],
-        ['a search text with a space', query => query.main = 'great blue', 'q=great%20blue'],
-        ['a search text with the characters of a query string', query => query.main = 'a&b=c+d#e%f?', 'q=a%26b%3Dc%2Bd%23e%25f%3F'],
-        ['a search text that is not Latin', query => query.main = 'ミサゴ', 'q=%E3%83%9F%E3%82%B5%E3%82%B4'],
+        ['the search text', query => query.main = 'heron', 'find=heron'],
+        ['a search text with a space', query => query.main = 'great blue', 'find=great%20blue'],
+        ['a search text with the characters of a query string', query => query.main = 'a&b=c+d#e%f?', 'find=a%26b%3Dc%2Bd%23e%25f%3F'],
+        ['a search text that is not Latin', query => query.main = 'ミサゴ', 'find=%E3%83%9F%E3%82%B5%E3%82%B4'],
         ['one kind switched off', query => query.stats.birds = false, 'kind=hummingbird,bonus'],
         ['one kind left', query => { query.stats.bonuses = false; query.stats.hummingbirds = false }, 'kind=bird'],
         ['no kind left', query => { query.stats.birds = query.stats.bonuses = query.stats.hummingbirds = false }, 'kind='],
@@ -145,7 +145,7 @@ describe('the view in the address', () => {
             query.expansion = { core: true, european: true, oceania: false, asia: false, americas: false }
             query.promoPack = { promoAsia: false, promoCA: false, promoEurope: false, promoNZ: false, promoUK: true, promoUS: false }
         }, 'de')
-        const written = 'q=heron&kind=bird&rulings=on&habitat=-forest,wetland&food=-seed,fish&power=brown,white&nest=ground,platform'
+        const written = 'find=heron&kind=bird&rulings=on&habitat=-forest,wetland&food=-seed,fish&power=brown,white&nest=ground,platform'
             + '&beak=left&eggs=2-4&points=3-9&wingspan=50-100&cost=1-2&bonus=1000,1016&fanart=on&expansion=base,european&promo=uk&lang=de'
 
         expect(address(shown)).toBe(written)
@@ -158,8 +158,9 @@ describe('the view in the address', () => {
             'nest=burrow', 'kind=dragon', 'power=purple', 'beak=up', 'habitat=desert', 'habitat=-', 'food=-', 'food=pizza',
             'eggs=', 'eggs=many', 'eggs=-', 'eggs=-2', 'eggs=1-2-3', 'eggs=1e3', 'eggs=2-', 'points=NaN', 'wingspan=big', 'cost=free',
             'bonus=', 'bonus=9999', 'bonus=anatomist', 'bonus=-1000', 'bonus=1000.5', 'rulings=off', 'rulings=yes', 'fanart=maybe',
-            'expansion=moon', 'promo=mars', 'lang=xx', 'lang=', 'q=', 'unknown=1', 'utm_source=newsletter', '%', '%E0%A4%A', '&&&', '=',
-            '=&=', 'q', 'eggs', 'NEST=bowl', 'Q=heron', 'q[]=heron', 'constructor=1', '__proto__=1', 'toString=bowl',
+            'expansion=moon', 'promo=mars', 'lang=xx', 'lang=', 'find=', 'unknown=1', 'utm_source=newsletter', '%', '%E0%A4%A', '&&&', '=',
+            '=&=', 'find', 'eggs', 'NEST=bowl', 'FIND=heron', 'find[]=heron', 'constructor=1', '__proto__=1', 'toString=bowl',
+            'q=heron', 's=heron', 'search=heron', 'query=heron', 'keyword=heron',
         ]
 
         nothing.forEach(search => {
@@ -171,7 +172,7 @@ describe('the view in the address', () => {
 
         it('keeps what it can read of a parameter and of an address', () => {
             expect(address(fromParams('nest=bowl,burrow', everything()))).toBe('nest=bowl')
-            expect(address(fromParams('nest=burrow&beak=left&eggs=many&q=owl&lang=xx', everything()))).toBe('q=owl&beak=left')
+            expect(address(fromParams('nest=burrow&beak=left&eggs=many&find=owl&lang=xx', everything()))).toBe('find=owl&beak=left')
             expect(address(fromParams('food=fish,pizza,-seed', everything()))).toBe('food=-seed,fish')
             expect(address(fromParams('bonus=1000,9999,abc,1016', everything()))).toBe('bonus=1000,1016')
         })
@@ -283,14 +284,14 @@ describe('the view in the address', () => {
             const shown = homeView(mine())
             shown.query.main = 'Fischadler'
 
-            expect(address(shown, mine())).toBe('q=Fischadler&expansion=base,european&promo=asia,ca,europe,nz,uk&lang=de')
-            expect(address(view(query => query.main = 'Fischadler', 'de'), everything())).toBe('q=Fischadler&lang=de')
-            expect(fromParams('q=Fischadler&lang=de', everything()).language).toBe('de')
+            expect(address(shown, mine())).toBe('find=Fischadler&expansion=base,european&promo=asia,ca,europe,nz,uk&lang=de')
+            expect(address(view(query => query.main = 'Fischadler', 'de'), everything())).toBe('find=Fischadler&lang=de')
+            expect(fromParams('find=Fischadler&lang=de', everything()).language).toBe('de')
         })
 
         it('reads a search text without a language as English', () => {
-            expect(fromParams('q=osprey', mine()).language).toBe('en')
-            expect(address(view(query => query.main = 'osprey', 'en'), everything())).toBe('q=osprey')
+            expect(fromParams('find=osprey', mine()).language).toBe('en')
+            expect(address(view(query => query.main = 'osprey', 'en'), everything())).toBe('find=osprey')
         })
 
         it('keeps a language that is not their own in the address', () => {
@@ -313,7 +314,7 @@ describe('the view in the address', () => {
         const chance = (share: number) => next() < share
         const pick = <T>(from: T[]): T => from[Math.floor(next() * from.length)]
         const texts = [
-            'heron', 'great blue heron', 'Fischadler', ' owl ', 'a&b=c', 'x+y', '100%', '#1', 'a,b;c:d@e$f', '?q=', 'ミサゴ', 'żółw',
+            'heron', 'great blue heron', 'Fischadler', ' owl ', 'a&b=c', 'x+y', '100%', '#1', 'a,b;c:d@e$f', '?find=', 'ミサゴ', 'żółw',
             'українська', '"quoted" \'text\'', '-forest', 'tab\there', '/card/5', '%20', '%E0%A4%A', '\u{1F426}', '<b>', '  ',
         ]
         const bonusIds = BonusCards.map(card => card.id)
@@ -415,30 +416,59 @@ describe('the view in the address', () => {
         it('takes the view out of a query string and leaves the rest as it is written', () => {
             expect(searchWithoutView('')).toBe('')
             expect(searchWithoutView('?')).toBe('')
-            expect(searchWithoutView('?q=heron&nest=bowl')).toBe('')
-            expect(searchWithoutView('?utm_source=news+letter&q=heron&utm_medium=e%2Dmail&nest=bowl&x')).toBe(
+            expect(searchWithoutView('?find=heron&nest=bowl')).toBe('')
+            expect(searchWithoutView('?utm_source=news+letter&find=heron&utm_medium=e%2Dmail&nest=bowl&x')).toBe(
                 '?utm_source=news+letter&utm_medium=e%2Dmail&x')
             expect(searchWithoutView('?fbclid=AbC&lang=de')).toBe('?fbclid=AbC')
             // A name is a name however it is encoded.
-            expect(searchWithoutView('?%71=heron&n%65st=bowl&a=1')).toBe('?a=1')
-            expect(searchWithoutView('?%=1&%E0%A4%A=2&q=3')).toBe('?%=1&%E0%A4%A=2')
+            expect(searchWithoutView('?%66ind=heron&n%65st=bowl&a=1')).toBe('?a=1')
+            expect(searchWithoutView('?%=1&%E0%A4%A=2&find=3')).toBe('?%=1&%E0%A4%A=2')
         })
 
         it('puts the view after them', () => {
             const params = toParams(view(query => query.main = 'heron'), everything())
 
-            expect(searchWithView('', params)).toBe('?q=heron')
-            expect(searchWithView('?utm_source=x', params)).toBe('?utm_source=x&q=heron')
-            expect(searchWithView('?q=owl&utm_source=x&nest=bowl', params)).toBe('?utm_source=x&q=heron')
-            expect(searchWithView('?q=owl&utm_source=x', [])).toBe('?utm_source=x')
-            expect(searchWithView('?q=owl', [])).toBe('')
+            expect(searchWithView('', params)).toBe('?find=heron')
+            expect(searchWithView('?utm_source=x', params)).toBe('?utm_source=x&find=heron')
+            expect(searchWithView('?find=owl&utm_source=x&nest=bowl', params)).toBe('?utm_source=x&find=heron')
+            expect(searchWithView('?find=owl&utm_source=x', [])).toBe('?utm_source=x')
+            expect(searchWithView('?find=owl', [])).toBe('')
         })
 
         it('owns exactly these names', () => {
             expect([...VIEW_PARAMS]).toEqual([
-                'q', 'kind', 'rulings', 'habitat', 'food', 'power', 'nest', 'beak', 'eggs', 'points', 'wingspan', 'cost', 'bonus',
+                'find', 'kind', 'rulings', 'habitat', 'food', 'power', 'nest', 'beak', 'eggs', 'points', 'wingspan', 'cost', 'bonus',
                 'fanart', 'expansion', 'promo', 'lang',
             ])
+        })
+
+        // Google's tag, where the Analytics property has "Site search" switched on, looks in the address bar
+        // itself for these five names and sends the value it finds as the visitor's search term, whatever
+        // page address the site gave it. So the view may not use one of them, for the search text or for
+        // anything else; a link that carries one is not read, and the parameter stays as it was written.
+        const GOOGLE_READS_AS_A_SEARCH = ['q', 's', 'search', 'query', 'keyword']
+
+        it('owns no name that Google\'s tag reads from the address bar as a site search', () => {
+            expect(VIEW_PARAMS.filter(name => GOOGLE_READS_AS_A_SEARCH.includes(name.toLowerCase()))).toEqual([])
+        })
+
+        it('writes no such name, whatever the view', () => {
+            const shown = view(query => { query.main = 'search query keyword q s'; query.fanArt = true }, 'de')
+            const names = toParams(shown, everything()).map(([name]) => name)
+
+            expect(names).toEqual(['find', 'fanart', 'lang'])
+            expect(names.filter(name => GOOGLE_READS_AS_A_SEARCH.includes(name))).toEqual([])
+        })
+
+        GOOGLE_READS_AS_A_SEARCH.forEach(name => {
+            it(`leaves ?${name}= to whoever wrote it`, () => {
+                const search = `?${name}=heron&nest=bowl`
+                const bowlNests = view(query => Object.keys(query.nest).forEach(nest => query.nest[nest] = nest === 'bowl'))
+
+                expect(fromParams(search, everything())).toEqual(bowlNests)
+                expect(searchWithoutView(search)).toBe(`?${name}=heron`)
+                expect(searchWithView(search, toParams(fromParams(search, everything()), everything()))).toBe(search)
+            })
         })
     })
 

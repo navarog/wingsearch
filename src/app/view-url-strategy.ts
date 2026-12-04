@@ -29,7 +29,7 @@ export class ViewUrlStrategy implements UrlHandlingStrategy {
 
 /**
  * Reads an address for the router, and forgives a query string it cannot read. The router's own
- * reader throws on a broken escape (`/card/182?q=%`, a link cut short), and the router then goes to
+ * reader throws on a broken escape (`/card/182?find=%`, a link cut short), and the router then goes to
  * the list, so the card the address names is lost. Such an address is routed on its path alone. The
  * view is not read here but with URLSearchParams, which takes a broken escape as it is written.
  */

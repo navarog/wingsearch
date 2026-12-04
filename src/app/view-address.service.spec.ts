@@ -99,7 +99,7 @@ describe('ViewAddressService', () => {
     })
 
     it('hands out copies of the view, so the form can change its own', () => {
-      const address = open('?q=owl')
+      const address = open('?find=owl')
       address.current.query.main = 'changed'
 
       expect(address.current.query.main).toBe('owl')
@@ -128,7 +128,7 @@ describe('ViewAddressService', () => {
         address.show(changed(address, view => view.query.main = text))
 
       expect(bar.writes.map(([how]) => how)).toEqual(['push', 'replace', 'replace', 'replace', 'replace'])
-      expect(bar.entries).toEqual(['', '?q=heron'])
+      expect(bar.entries).toEqual(['', '?find=heron'])
     })
 
     it('is one entry for consecutive moves of one slider, and a new one for the next slider', () => {
@@ -148,7 +148,7 @@ describe('ViewAddressService', () => {
       address.show(changed(address, view => view.query.main = 'her'))
       address.show(changed(address, view => view.query.main = 'hero'))
 
-      expect(bar.entries).toEqual(['', '?q=he', '?q=he&fanart=on', '?q=hero&fanart=on'])
+      expect(bar.entries).toEqual(['', '?find=he', '?find=he&fanart=on', '?find=hero&fanart=on'])
     })
 
     it('starts a new entry when two things change at once, as Reset does', () => {
@@ -158,7 +158,7 @@ describe('ViewAddressService', () => {
       address.show({ query: defaultQuery(), language: 'en' })
       address.show(changed(address, view => { view.query.main = 'owl'; view.query.fanArt = true }))
 
-      expect(bar.entries).toEqual(['', '?q=heron', '?q=heron&eggs=2-6', '', '?q=owl&fanart=on'])
+      expect(bar.entries).toEqual(['', '?find=heron', '?find=heron&eggs=2-6', '', '?find=owl&fanart=on'])
     })
 
     it('writes nothing when the address already says it', () => {
@@ -224,12 +224,12 @@ describe('ViewAddressService', () => {
       address.home.language = 'de'
       address.show(changed(address, view => view.language = 'de'), false)
 
-      expect(bar.entries).toEqual(['', '?q=Fischadler&lang=de'])
+      expect(bar.entries).toEqual(['', '?find=Fischadler&lang=de'])
 
       // And typing on after it is a new step.
       address.show(changed(address, view => view.query.main = 'Fischadle'))
 
-      expect(bar.entries).toEqual(['', '?q=Fischadler&lang=de', '?q=Fischadle&lang=de'])
+      expect(bar.entries).toEqual(['', '?find=Fischadler&lang=de', '?find=Fischadle&lang=de'])
     })
 
     it('a language needs no parameter while nothing is searched for', () => {
@@ -289,7 +289,7 @@ describe('ViewAddressService', () => {
       address.show(changed(address, view => view.query.main = 'hero'))
 
       expect(bar.entries.slice(-2)).toEqual([
-        '?q=her&nest=cavity,ground,platform,wild,none&fanart=on', '?q=hero&nest=cavity,ground,platform,wild,none&fanart=on',
+        '?find=her&nest=cavity,ground,platform,wild,none&fanart=on', '?find=hero&nest=cavity,ground,platform,wild,none&fanart=on',
       ])
     })
 
@@ -359,7 +359,7 @@ describe('ViewAddressService', () => {
       address.show(changed(address, view => view.query.main = 'ospr'))
 
       // The list, the card, the list after the card, and the search typed on.
-      expect(bar.entries).toEqual(['', '?q=osp', '?q=osp', '?q=osp', '?q=ospr'])
+      expect(bar.entries).toEqual(['', '?find=osp', '?find=osp', '?find=osp', '?find=ospr'])
     })
 
     it('does not end a run when the router stays where it is: the page opening, a link to the open card', () => {
@@ -371,7 +371,7 @@ describe('ViewAddressService', () => {
       routerEvents.next(new NavigationSkipped(3, '/', ''))
       address.show(changed(address, view => view.query.main = 'osp'))
 
-      expect(bar.entries).toEqual(['', '?q=osp'])
+      expect(bar.entries).toEqual(['', '?find=osp'])
     })
 
     it('has Analytics told the page address after every navigation', () => {
@@ -389,12 +389,12 @@ describe('ViewUrlStrategy', () => {
   const routed = (url: string) => urls.serialize(strategy.extract(urls.parse(url)))
 
   it('takes the view out of the address the router routes on', () => {
-    expect(routed('/card/182?q=heron&nest=bowl,cavity&eggs=2-4&lang=de')).toBe('/card/182')
+    expect(routed('/card/182?find=heron&nest=bowl,cavity&eggs=2-4&lang=de')).toBe('/card/182')
     expect(routed('/?fanart=on')).toBe('/')
   })
 
   it('leaves the path, the fragment and the parameters of others', () => {
-    expect(routed('/card/182?utm_source=x&q=heron&fbclid=y#rulings')).toBe('/card/182?utm_source=x&fbclid=y#rulings')
+    expect(routed('/card/182?utm_source=x&find=heron&fbclid=y#rulings')).toBe('/card/182?utm_source=x&fbclid=y#rulings')
   })
 
   it('hands back the very same address when there is nothing of the view in it', () => {
@@ -416,14 +416,14 @@ describe('LenientUrlSerializer', () => {
   const plain = new DefaultUrlSerializer()
 
   it('routes an address on its path alone when its query string cannot be read', () => {
-    expect(() => plain.parse('/card/182?q=%')).toThrow()
-    expect(urls.serialize(urls.parse('/card/182?q=%'))).toBe('/card/182')
-    expect(urls.serialize(urls.parse('/card/182?q=heron&utm_source=%E0%A4%A#rulings'))).toBe('/card/182')
-    expect(urls.serialize(urls.parse('/?q=%'))).toBe('/')
+    expect(() => plain.parse('/card/182?find=%')).toThrow()
+    expect(urls.serialize(urls.parse('/card/182?find=%'))).toBe('/card/182')
+    expect(urls.serialize(urls.parse('/card/182?find=heron&utm_source=%E0%A4%A#rulings'))).toBe('/card/182')
+    expect(urls.serialize(urls.parse('/?find=%'))).toBe('/')
   })
 
   it('reads every other address as the router always did', () => {
-    for (const url of ['/', '/card/182', '/card/182?q=heron%20x&nest=bowl,cavity#rulings', '/?utm_source=news+letter'])
+    for (const url of ['/', '/card/182', '/card/182?find=heron%20x&nest=bowl,cavity#rulings', '/?utm_source=news+letter'])
       expect(urls.serialize(urls.parse(url))).toBe(plain.serialize(plain.parse(url)))
   })
 

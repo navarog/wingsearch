@@ -104,11 +104,11 @@ test('clicking a card opens its detail dialog', async ({ page }) => {
   await expect(dialog).toBeVisible()
   await expect(dialog.locator('app-bird-card .title')).toHaveText('Osprey')
   // The card's address, and after it the search the card was opened from.
-  await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${OSPREY_ID}\\?q=osprey$`))
+  await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${OSPREY_ID}\\?find=osprey$`))
 
   await page.keyboard.press('Escape')
   await expect(dialog).toHaveCount(0)
-  await expect(page).toHaveURL(/\/wingsearch\/\?q=osprey$/)
+  await expect(page).toHaveURL(/\/wingsearch\/\?find=osprey$/)
 })
 
 test('loading /card/<id> from the address bar opens that card', async ({ page }) => {
