@@ -3,7 +3,8 @@ import { DAILY_TITLE } from '../src/app/daily/daily-route'
 import { numberOn } from '../src/app/daily/daily-schedule'
 import { Told, heard, leave, visitor } from './analytics-stand-in'
 import {
-  TODAY, ZONE, answerOf, at, drawn, figures, guess, guessBox, helpSheet, openDaily, reveal, rows, stored, tabTo, wrongGuesses,
+  TODAY, ZONE, answerOf, at, drawn, figures, guess, guessBox, helpSheet, openDaily, reveal, rows, stored, tabTo, wrongGuessThat,
+  wrongGuesses,
 } from './daily'
 import { test, expect, expectPath, searchBox, tiles } from './fixtures'
 
@@ -420,6 +421,103 @@ test('on a phone with its keyboard up, the box, the birds it lists and the newes
   await page.setViewportSize({ width: 390, height: 844 })
   await guessWhenScrolled(sixth, 844)
 })
+
+// The gap between two tiles of a row. The names of the clues stand over the tiles, one over each,
+// and must stand at least that far apart: closer than the tiles they name, two names read as one.
+const NAMES_APART = 4
+
+/**
+ * What is wrong with the page on a screen `width` px wide, in words; nothing where all is well.
+ * The page is no wider than the screen (a phone draws a wider page zoomed out, with everything
+ * smaller than it was made). No button, field, link, row or tile reaches beyond the screen. Two
+ * neighbouring names of clues stand apart. And what a tile prints is whole: a word or a number on
+ * one line, no wider than the room a tile has with its heaviest border, whichever border this
+ * tile happens to have (2px of border and 2px of padding on either side, 2px of border for a mark).
+ */
+const tooNarrow = (page: Page, width: number): Promise<string[]> => page.evaluate(({ width, apart }) => {
+  const wrong: string[] = []
+  const inked = (element: Element) => {
+    const range = document.createRange()
+    range.selectNodeContents(element)
+    return { box: range.getBoundingClientRect(), lines: new Set([...range.getClientRects()].map(rect => Math.round(rect.top))).size }
+  }
+  const called = (element: Element) => `${element.tagName.toLowerCase()} "${element.textContent.trim().replace(/\s+/g, ' ').slice(0, 30)}"`
+  const round = (length: number) => Math.round(length * 100) / 100
+
+  if (innerWidth !== width) wrong.push(`the browser draws the page ${innerWidth}px wide`)
+  if (document.documentElement.scrollWidth > width) wrong.push(`the page is ${document.documentElement.scrollWidth}px wide`)
+  for (const element of document.querySelectorAll('app-daily-page :is(button, input, a, app-daily-row, app-daily-tile)')) {
+    const box = element.getBoundingClientRect()
+    if (box.width && (box.left < -0.5 || box.right > width + 0.5))
+      wrong.push(`${called(element)} reaches from ${round(box.left)}px to ${round(box.right)}px`)
+  }
+
+  const names = [...document.querySelectorAll('.labels-tiles span')].map(name => ({ name: name.textContent.trim(), box: inked(name).box }))
+  names.slice(1).forEach((next, before) => {
+    const gap = next.box.left - names[before].box.right
+    if (gap < apart) wrong.push(`"${names[before].name}" and "${next.name}" stand ${round(gap)}px apart`)
+  })
+
+  for (const tile of document.querySelectorAll('app-daily-tile')) {
+    const wide = tile.getBoundingClientRect().width
+    if (!wide) continue
+    for (const printed of tile.querySelectorAll('.text, .mark')) {
+      const { box, lines } = inked(printed)
+      const room = wide - (printed.matches('.mark') ? 4 : 8)
+      const text = printed.textContent.trim()
+      if (lines > 1) wrong.push(`"${text}" is broken over ${lines} lines`)
+      else if (box.width > room + 0.5) wrong.push(`"${text}" is ${round(box.width)}px wide and a tile has room for ${round(room)}px`)
+    }
+  }
+  return wrong
+}, { width, apart: NAMES_APART })
+
+// 320px is the narrowest screen the page is made for; 344 and 360 are phones many people have; at
+// 375 and 390 nothing is smaller than it is on a larger phone. The board holds the widest of
+// everything a tile prints: a bird of every colour of power, so each of the five words, and the
+// two wingspans that are widest in print.
+for (const width of [320, 344, 360, 375, 390]) {
+  const fits = `on a screen ${width}px wide the page fits, the names of the clues stand apart and no tile breaks what it prints`
+  test(fits, async ({ page, isMobile }) => {
+    test.skip(!isMobile, 'the phone\'s layout')
+    const widest = [
+      ...['brown', 'pink', 'teal', 'yellow', 'white'].map(colour => wrongGuessThat(bird => bird.Color === colour)),
+      ...['200', '204'].map(wingspan => wrongGuessThat(bird => String(bird.Wingspan) === wingspan)),
+    ]
+    expect(new Set(widest).size, 'seven different birds').toBe(7)
+    await page.setViewportSize({ width, height: 780 })
+
+    await openDaily(page, at(), { keepHelp: true })
+    await expect(helpSheet(page).getByRole('button', { name: 'Start guessing' })).toBeVisible()
+    expect(await tooNarrow(page, width), 'with the how-to-play sheet open').toEqual([])
+    await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+    expect(await tooNarrow(page, width), 'before the first guess').toEqual([])
+
+    for (const name of widest) await guess(page, name)
+    await page.evaluate(() => document.fonts.ready)
+    await expect(page.locator('.labels-tiles span')).toHaveText(['Habitat', 'Food', 'Nest', 'Wingspan', 'Points', 'Eggs', 'Power'])
+    // The newest row is the first.
+    const printed = (clue: string) => rows(page).locator(`.${clue} .text`).allTextContents().then(all => all.map(text => text.trim()))
+    expect((await printed('power')).slice(-5), 'the five words of a power').toEqual(['white', 'yellow', 'teal', 'pink', 'brown'])
+    expect((await printed('wingspan')).slice(0, 2), 'the widest wingspans').toEqual(['204', '200'])
+    expect(await tooNarrow(page, width), 'with seven guesses on the board').toEqual([])
+
+    // From 380px the names, the numbers and the power's word are the size they are on any phone.
+    if (width >= 380) {
+      const sizes = await page.evaluate(() => ['.labels-tiles span', 'app-daily-row .wingspan .text', 'app-daily-row .power .text']
+        .map(selector => getComputedStyle(document.querySelector(selector)).fontSize))
+      expect(sizes).toEqual(['9.5px', '15px', '10px'])
+    }
+
+    await guess(page, NAME)
+    await expect(reveal(page).locator('.result')).toHaveText('Solved in 8!')
+    await expect(reveal(page).locator('.plate')).toHaveCSS('opacity', '1')
+    expect(await tooNarrow(page, width), 'on the solved page').toEqual([])
+    await reveal(page).locator('button.results').click()
+    await expect(page.locator('app-daily-stats .done')).toBeVisible()
+    expect(await tooNarrow(page, width), 'with the results sheet open').toEqual([])
+  })
+}
 
 /**
  * The texts of the puzzle's page that the browser drew, in whole or in part, with a font the site

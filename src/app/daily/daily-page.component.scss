@@ -89,6 +89,9 @@
 
 .board {
     display: grid;
+    // One column of the board's own width. Left to itself the column is as wide as the widest thing
+    // in it wants to be, which is the guess box with its field at full length: 336px, on any screen.
+    grid-template-columns: minmax(0, 1fr);
     gap: 8px;
     min-width: 0;
     align-content: start;
@@ -317,6 +320,41 @@
 .question {
     display: flex;
     justify-content: center;
+}
+
+// Below 380px a tile is narrower than what stands over it and in it at the usual sizes: the name
+// "Wingspan" over the tiles, the word "brown" in the power's tile and, from 363px down, a wingspan
+// of three figures. There each takes its size from the tile, so a name never reaches the next
+// name, and a word or a number is never broken in two. On a screen 320px wide, the narrowest the
+// page is made for, that is 8px for the names, 7.9px for the word and 11.1px for the numbers.
+@media (max-width: 379px) {
+    .board {
+        // A row's tile: a seventh of what the screen's width leaves after the page's padding
+        // (2 × 12px), the row's (2 × 8px), the picture (40px), the gap beside it (8px) and the
+        // six gaps between the tiles (6 × 4px).
+        --tile-wide: calc((100vw - 112px) / 7);
+        // What a tile has for its text: its width less, on either side, its border (2px where
+        // it is heaviest) and its padding (2px).
+        --tile-room: calc(var(--tile-wide) - 8px);
+        // The widest number, 200, is 1.86 times as wide as its letters are high, and the widest
+        // word, brown, 2.65 times.
+        --tile-text: min(15px, calc(var(--tile-room) / 1.95));
+        --tile-word: min(10px, calc(var(--tile-room) / 2.75));
+    }
+
+    // The widest two neighbours, "Wingspan" and "Points", are together 7.11 times as wide as
+    // their letters are high. Each centred over its tile, they stand apart by the gap between
+    // two tiles, 4px, and what this leaves of a tile's width.
+    .labels {
+        font-size: min(9.5px, calc(var(--tile-wide) / 3.7));
+    }
+
+    // Centred also where a name is wider than its tile: left alone, such a name begins at the
+    // tile's edge and reaches into the next name with all of its extra width.
+    .labels-tiles span {
+        display: flex;
+        justify-content: center;
+    }
 }
 
 @media (min-width: 700px) {

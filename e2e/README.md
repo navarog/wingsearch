@@ -261,7 +261,12 @@ asked for reduced motion no animation or transition may be running at those mome
 phone size one test shrinks the screen to what an on-screen keyboard leaves and requires the
 guess box, the first birds of its list and the newest row to be on it; it then scrolls down to
 the older rows, as a player does to read them, guesses again, and requires the new row whole
-under the box, with the keyboard up and on the whole screen. One test asks the browser which font
+under the box, with the keyboard up and on the whole screen. At 320, 344, 360, 375 and 390px wide
+the board is filled with the widest of everything a tile prints (a bird of each colour of power,
+the two widest wingspans), and in each state of the page, from the how-to-play sheet to the
+results sheet, the page must be no wider than the screen, every button, row and tile must end on
+it, two neighbouring names of clues must stand at least the gap between two tiles apart, and every
+word and number of a tile must be on one line and no wider than the room a tile has. One test asks the browser which font
 drew every text of the page (the how-to-play sheet, a board with all five marks, the results sheet,
 the solved page) and fails on a font the site did not serve: a character that none of the site's
 fonts holds, as a tick is, would be drawn by whatever the visitor's device has.

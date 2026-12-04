@@ -6,8 +6,10 @@ import { dateOf, keyOfDay, poolOf } from '../src/app/daily/daily-schedule'
 // What the tests of the daily puzzle share: which bird is a day's, a clock held at a day, and the
 // few moves a player makes.
 
-const birds: { 'Common name': string, 'Scientific name': string, id: number, Set: string, CardType: string }[] =
-  JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'master.json'), 'utf8'))
+type Bird = {
+  'Common name': string, 'Scientific name': string, id: number, Set: string, CardType: string, Color: string | null, Wingspan: string | number,
+}
+const birds: Bird[] = JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'master.json'), 'utf8'))
 const pool = poolOf(birds as never)
 
 /** The tests' own time zone, set with `test.use`: the page reads the visitor's clock. */
@@ -31,6 +33,12 @@ export function answerOf(number = TODAY) {
 export function wrongGuesses(count: number, number = TODAY): string[] {
   const answer = answerOf(number)
   return birds.filter(bird => !bird.Set.startsWith('promo') && bird !== answer).slice(40, 40 + count).map(bird => bird['Common name'])
+}
+
+/** The first bird of the pool that is not the day's and that `shows` what a test wants on the board. */
+export function wrongGuessThat(shows: (bird: Bird) => boolean, number = TODAY): string {
+  const answer = answerOf(number)
+  return birds.find(bird => !bird.Set.startsWith('promo') && bird !== answer && shows(bird))['Common name']
 }
 
 /** The card of a bird, by the name a player types. */
