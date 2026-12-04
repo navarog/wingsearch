@@ -33,7 +33,7 @@ interface Miss { control: string, x: number, y: number, hit: string }
 function misses(page: Page, scroll: boolean): Promise<{ checked: number, misses: Miss[] }> {
   return page.evaluate(([selector, scroll]) => {
     const describe = (el: Element) => (el.getAttribute('aria-label') || el.getAttribute('eventlabel')
-      || el.textContent.trim().replace(/\s+/g, ' ').slice(0, 30) || el.tagName.toLowerCase())
+      || el.querySelector('img')?.getAttribute('alt') || el.textContent.trim().replace(/\s+/g, ' ').slice(0, 30) || el.tagName.toLowerCase())
       + ` <${el.tagName.toLowerCase()} class="${el.className}">`
     const found: Miss[] = []
     let checked = 0
