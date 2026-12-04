@@ -20,7 +20,7 @@ import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { SearchComponent } from './search.component'
 import { CookiesService } from '../cookies.service'
 import { AnalyticsService } from '../analytics.service'
-import { changeLanguage, resetLanguage, search } from '../store/app.actions'
+import { bonusCardSearch, changeLanguage, resetLanguage, search } from '../store/app.actions'
 import { LANGUAGES, defaultQuery } from '../store/view-address'
 import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
@@ -121,6 +121,8 @@ describe('SearchComponent', () => {
       expect(component.selectedExpansions).toEqual(['core', 'european', 'oceania', 'asia', 'americas'])
       expect(bar.writes).toEqual([])
       expect(cookies.setCookie).not.toHaveBeenCalled()
+      // Nothing more than the one search it always started with.
+      expect((store.dispatch as jasmine.Spy).calls.count()).toBe(1)
     })
 
     it('starts with the sets and the language the visitor keeps in cookies', () => {
@@ -198,6 +200,13 @@ describe('SearchComponent', () => {
       expect(component.selectedExpansions).toEqual(['core', 'european'])
       expect(component.language).toBe('de')
       expect(lastSearch()).toEqual({ ...component.query, type: search.type })
+    })
+
+    it('takes the bonus cards it names out of the ones on offer', () => {
+      open('?bonus=1016,1000&expansion=base')
+
+      expect(dispatched(bonusCardSearch.type).map(action => action.bonus)).toEqual([[1016, 1000]])
+      expect(dispatched(bonusCardSearch.type)[0].expansion.european).toBe(false)
     })
 
     it('stores nothing and reports no language for it', () => {

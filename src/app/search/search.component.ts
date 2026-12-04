@@ -42,6 +42,9 @@ export class SearchComponent implements OnInit {
     // language the visitor keeps in cookies.
     this.take(this.address.current)
     store.dispatch(search(this.query))
+    // Bonus cards a link has chosen are no longer among the ones on offer.
+    if (this.query.bonus.length)
+      this.onBonusChange()
     this.address.moved.pipe(takeUntilDestroyed()).subscribe(view => this.onMoved(view))
   }
 
