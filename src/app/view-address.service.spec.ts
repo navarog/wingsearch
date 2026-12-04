@@ -190,6 +190,19 @@ describe('ViewAddressService', () => {
       expect(bar.search()).toBe('?nest=cavity,ground,platform,wild,none&fanart=on')
     })
 
+    it('still adds the step of a run whose first letter the browser refused', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.fanArt = true))
+      const write = spyOn(bar, 'write').and.throwError('The operation is insecure.')
+      address.show(changed(address, view => view.query.main = 'h'))
+      write.and.callThrough()
+      address.show(changed(address, view => view.query.main = 'he'))
+      address.show(changed(address, view => view.query.main = 'her'))
+
+      // Not ['', '?find=her&fanart=on']: the entry before the run is still there to go back to.
+      expect(bar.entries).toEqual(['', '?fanart=on', '?find=her&fanart=on'])
+    })
+
     it('tells Analytics the address before it is written', () => {
       const address = open()
       analytics.pageAddress.and.callFake(() => expect(bar.search()).toBe(''))

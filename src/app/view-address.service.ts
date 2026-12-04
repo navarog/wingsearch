@@ -153,7 +153,10 @@ export class ViewAddressService {
       this.bar.write(search, how)
     } catch {
       // A browser may refuse: there are limits on how often a page may change its address. The list
-      // on screen is right all the same, and the next change writes the whole view again.
+      // on screen is right all the same, and the next change writes the whole view again. A step
+      // that was refused is still owed, so the next change adds it, the next letter of a run too.
+      if (how === 'push')
+        this.lastControl = null
     }
   }
 }
