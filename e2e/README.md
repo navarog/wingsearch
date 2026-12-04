@@ -25,7 +25,21 @@ tried to load, so the block is what stopped it.
 of its rulings to another card and walks the history: bird to bird, bird to bonus card, from a card
 opened straight from its address, and after closing the dialog. At every step the one open dialog
 must show the card the address names; Back from the first card must close it onto the list with the
-search kept, the scroll position kept and the tile that opened it focused.
+search kept, the scroll position kept and the tile that opened it focused. A reload at five scroll
+positions must bring the list back to the pixel, and keep it there for the half second after; it
+came back up to 19px off when the screen began inside a card whose text was still being fitted.
+
+[rules-question.spec.ts](rules-question.spec.ts) covers the rules question page at `/rulings`: the
+link on the list opens it over the list; a question shows its ruling with the card link and the
+source link exactly as the card's dialog has them; the address reloaded shows the same question and
+results; a question no ruling is close to says so, and one that shares nothing shows nothing; a
+result's card opens, and Back and closing it both return to the question, with the page pinned
+behind whichever dialog is open; a result followed straight after the last letter, before the
+address has caught up, still leaves the whole question behind it (a tap on the phone); the way back
+from a card finds the results as far down as they were, the card lists open and the focus on the
+link that was followed; Tab stays inside the dialog and Escape returns the focus to the link; the
+card search holds its query and results before, during and after; and in German the card links
+take the German names while the rulings stay English.
 
 [keyboard-and-names.spec.ts](keyboard-and-names.spec.ts) uses the keyboard only: it types a card's
 name, presses Tab until that card's tile has the focus and opens it with Enter, then with Space, for a
