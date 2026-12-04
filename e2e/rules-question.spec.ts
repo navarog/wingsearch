@@ -358,12 +358,20 @@ test('a result leads to its card, and Back and closing the card both return to t
 // old address behind it, and the way back from the card opened the question as it stood before.
 //
 // The question is let rest once before its last word, and the result is followed straight after
-// that word. The first rest of a question brings the line above the results, and the results move
-// down by it: 58px at 1280x800, 100px at 390x844. A press on a result is such a rest, so on a
-// question that had never rested the link was gone from under the pointer by the time the press
-// ended, unless both halves of the press came within one frame. They did in most runs of this test
-// and not in all, and a finger never is that quick. That is the page's to mend, in a change of its
-// own; after one rest the line keeps its room, and nothing moves under the pointer.
+// that word. A press on a result is a rest, and the results move at every rest that changes the
+// height of the line above them: by the whole line at a question's first rest (58px at 1280x800,
+// 100px at 390x844), and by one line of text (21px) at a later rest when the line's sentence is
+// longer or shorter than at the rest before. The link can then be gone from under the pointer by
+// the time the press ends. On a question that had never rested it was, unless both halves of the
+// press came within one frame; they did in most runs of this test and not in all, and a finger
+// never is that quick. A mouse then opens nothing. A tap is placed where the finger lifts and
+// opens what has come under it, which can be another card or a ruling's source in a new tab
+// (measured with the touch Chromium emulates; not on a phone, and not in Safari). That is the
+// page's to mend, in a change of its own.
+//
+// Here the link stays where it was because the first rest is on words for which the line is as
+// tall as for the whole question (START below). A rest is not enough by itself: after one on the
+// question's first two words the line is one line of text shorter, and the press moves the link.
 test('a result followed straight after the last letter leaves the whole question behind it', async ({ page }, testInfo) => {
   const card = () => rulings(page).first().getByRole('heading').getByRole('link', { name: COWBIRD.name })
   // A finger on a phone: there a tap can leave the cursor in the box.
