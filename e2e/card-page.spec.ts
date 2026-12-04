@@ -565,14 +565,21 @@ test('a click beside the sheet goes back to the list, and a selection dragged ac
   expect(paper.x, 'there is room beside the sheet').toBeGreaterThan(40)
   const entry = await box(sheet(page).locator('.note > div'))
   const selected = () => page.evaluate(() => getSelection().toString().length)
+  // A page that closes is not gone at once: it leaves after its animation, and the address follows.
+  // So a look straight after the drag sees the page whether it is closing or not; this one waits.
+  const staysOpen = async () => {
+    await page.waitForTimeout(600)
+    await expect(dialog(page)).toHaveCount(1)
+    await expectPath(page, `card/${WOODPECKER.id}`)
+  }
 
   // A selection of the appendix entry, dragged out of the sheet and let go beside it.
   await page.mouse.move(entry.x + 200, entry.y + 10)
   await page.mouse.down()
   await page.mouse.move(paper.x + paper.width + 20, entry.y + 40, { steps: 5 })
   await page.mouse.up()
-  await expect(dialog(page)).toHaveCount(1)
-  await expectPath(page, `card/${WOODPECKER.id}`)
+  expect(await selected(), 'characters selected by the drag out of the sheet').toBeGreaterThan(20)
+  await staysOpen()
 
   // And the other way: begun in the margin beside the sheet, which is how a paragraph is often
   // selected, and let go on the text. The browser reports a click on the page for this one too.
@@ -582,9 +589,8 @@ test('a click beside the sheet goes back to the list, and a selection dragged ac
   await page.mouse.down()
   await page.mouse.move(entry.x + 300, entry.y + 60, { steps: 8 })
   await page.mouse.up()
-  expect(await selected(), 'characters selected by the drag').toBeGreaterThan(100)
-  await expect(dialog(page)).toHaveCount(1)
-  await expectPath(page, `card/${WOODPECKER.id}`)
+  expect(await selected(), 'characters selected by the drag into the sheet').toBeGreaterThan(100)
+  await staysOpen()
 
   await page.mouse.click(paper.x / 2, 400)
   await expect(dialog(page)).toHaveCount(0)
