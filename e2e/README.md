@@ -148,6 +148,20 @@ And every test ends with a control that makes the stand-in speak, because a stan
 silent proves nothing: an address with `?q=` and a view is opened, and the test writes to the
 history itself through the function the stand-in wrapped.
 
+[bird-art.spec.ts](bird-art.spec.ts) is not about the site: it runs the maintainer's tool for
+bird pictures that players send, `scripts/bird-art/bird-art.mjs`, which decodes and encodes
+with this browser and draws its preview on the card of the build under test. Every picture is a
+plain shape the test draws on a canvas when it runs, saved as PNG or JPEG in a temporary folder
+together with a copy of the card data; the commands write there and never into the repository.
+The shapes are on a white, a transparent and a gradient ground, reach into the part of the
+picture a card prints over, are too small or the wrong shape, are a JPEG named `.png` or a
+broken file, are sent a second time after a resize and a re-save, carry metadata that must not
+reach the stored file, and come with a hostile name and link. One test starts a server on the
+same machine and has the tool's browser ask it for something: the request must be refused, the
+server must hear nothing, and the tool must end with an error. A last test, at both window
+sizes, measures what a card prints over its bird picture and holds the tool's numbers
+(`scripts/bird-art/card-window.mjs`) to the build.
+
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.
 
