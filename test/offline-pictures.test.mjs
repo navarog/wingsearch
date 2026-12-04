@@ -9,7 +9,8 @@
 // This holds the list to the source: every picture a template, a component or a stylesheet can
 // draw is in it, except the bird pictures (too many to fetch for everyone) and the few that are
 // named below with the reason; every line of the list names a file; nothing in it is drawn by
-// nothing; and no group the worker fetches by itself reaches the big things.
+// nothing; and no group the worker fetches by itself reaches the big things. An address that
+// is put together from pieces when the page runs cannot be followed, so that fails as well.
 // e2e/offline-pictures.spec.ts checks the same in the built site, in a browser.
 // Run with `npm run test:data`.
 import { test } from 'node:test';
@@ -32,7 +33,9 @@ const LEFT_TO_THE_VISIT = new Map([
 // The pictures of the birds, in the regular art and in each pack: one per card. A visitor keeps
 // the ones their own visits have shown, and a card without its picture is drawn without one.
 const BIRD_PICTURE = /^\/assets\/cards\/birds[^/]*\//;
-// The list is fetched in full by a visitor who already has the worker, so it is kept small.
+// The worker of every visitor fetches the whole list. What the page has just loaded is answered
+// by the browser's cache; the rest is a download, and at worst all of it is. So the list is
+// kept small: past this, raise the number on purpose or leave a large picture to the visit.
 const MOST_BYTES = 800_000;
 
 function walk(dir, out = []) {
@@ -49,12 +52,16 @@ const read = file => fs.readFileSync(file, 'utf8');
 // `**` is any number of folders, `*` any run of characters inside one name, `?` one character.
 // A pattern that begins with `!` takes files out again; the patterns apply in the order written.
 // (node_modules/@angular/service-worker/config: globToRegex and globListToMatcher.)
-function patternToRegex(glob) {
+// angular.json's patterns are read by another library, which also knows [0-9] and the like:
+// `classes` keeps those as they are.
+function patternToRegex(glob, { classes = false } = {}) {
   const parts = glob.split('/');
+  const special = classes ? /\[!?[^\]]+\]|[.+^${}()|[\]\\*?]/g : /[.+^${}()|[\]\\*?]/g;
+  const name = part => part.replace(special, m => m === '*' ? '[^/]*' : m === '?' ? '[^/]' : m.length > 1 ? m.replace(/^\[!/, '[^') : `\\${m}`);
   return new RegExp('^' + parts.map((part, i) => {
     const last = i === parts.length - 1;
     if (part === '**') return last ? '.*' : '(?:.+\\/)?';
-    return part.replace(/[.+^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '[^/]*').replace(/\?/g, '[^/]') + (last ? '' : '\\/');
+    return name(part) + (last ? '' : '\\/');
   }).join('') + '$');
 }
 function matcher(patterns) {
@@ -90,10 +97,14 @@ function sheetPictures(text) {
     .map(m => ({ line: css.slice(0, m.index).split('\n').length, path: `/media/${path.posix.basename(m[2])}`, source: m[2] }));
 }
 
-// The build copies src/assets to assets/, without the files angular.json leaves out.
+// The build copies src/assets to assets/, without the files angular.json leaves out, and
+// without three names the builder never copies.
+// (node_modules/@angular/build/src/utils/resolve-assets.js)
+const NEVER_COPIED = ['.gitkeep', '**/.DS_Store', '**/Thumbs.db'];
 const angular = JSON.parse(read(path.join(root, 'angular.json')));
 const copied = angular.projects.wingsearch.architect.build.options.assets.filter(a => typeof a === 'object' && a.input === 'src/assets');
-const ships = file => copied.some(a => patternToRegex(a.glob).test(file) && !(a.ignore || []).some(i => patternToRegex(i).test(file)));
+const fits = (glob, file) => patternToRegex(glob, { classes: true }).test(file);
+const ships = file => copied.some(a => fits(a.glob, file) && ![...NEVER_COPIED, ...(a.ignore || [])].some(i => fits(i, file)));
 const assets = walk(path.join(root, 'src/assets')).map(f => path.relative(path.join(root, 'src/assets'), f).split(path.sep).join('/')).filter(ships);
 const size = new Map(assets.map(f => [`/assets/${f}`, fs.statSync(path.join(root, 'src/assets', f)).size]));
 for (const sheet of sheets) {
@@ -109,11 +120,33 @@ const served = [...size.keys()].sort();
 // Every place a template or a component writes the address of a picture under assets/. Where a
 // part of the address is filled in when the page runs ({{ ... }}, ${ ... }, $1), that part is
 // `*`: the picture can be any file the rest of the address fits.
+const filledIn = text => withoutComments(text).replace(/\{\{[^}]*\}\}|\$\{[^}]*\}|\$\d/g, m => '*' + m.replace(/[^\n]/g, ''));
 function pagePictures(text) {
-  const clean = withoutComments(text).replace(/\{\{[^}]*\}\}|\$\{[^}]*\}|\$\d/g, m => '*' + m.replace(/[^\n]/g, ''));
+  const clean = filledIn(text);
   return [...clean.matchAll(/(?<![\w./*-])(?:\.\/|\/)?(assets\/[\w./*-]+\.(?:webp|svg|png|jpe?g|gif|avif))(?![\w*])/gi)]
     .map(m => ({ line: clean.slice(0, m.index).split('\n').length, pattern: `/${m[1]}` }));
 }
+
+// An address that is put together from pieces ('assets/cards/' + name + '.webp') is not seen by
+// the reader above: no piece of it is a whole address. So a template or a component may name
+// the assets folder only in a whole address, one that ends in a kind of file the folder holds.
+// The card data and the fonts are no pictures, and their folders may be named alone.
+const NOT_PICTURES = /^assets\/(data|fonts)\//;
+const KINDS = new Set(walk(path.join(root, 'src/assets')).map(f => path.extname(f).slice(1).toLowerCase()).filter(Boolean));
+function addressPieces(text) {
+  const clean = filledIn(text);
+  return [...clean.matchAll(/assets\/[\w./*-]*/g)]
+    .filter(m => !KINDS.has(/\.([a-z0-9]+)$/i.exec(m[0])?.[1].toLowerCase()) && !NOT_PICTURES.test(m[0]))
+    .map(m => ({ line: clean.slice(0, m.index).split('\n').length, piece: m[0] }));
+}
+// The same in a stylesheet: url($picture) or url(#{...}) is written out only when the sheet is built.
+function sheetPieces(text) {
+  const css = withoutComments(text);
+  return [...css.matchAll(/url\(\s*([^)]*)\)/g)]
+    .filter(m => /\$|#\{/.test(m[1]))
+    .map(m => ({ line: css.slice(0, m.index).split('\n').length, piece: m[0] }));
+}
+
 const drawn = () => [
   ...pages.flatMap(file => pagePictures(read(file)).map(use => ({ ...use, file: rel(file), files: served.filter(f => patternToRegex(use.pattern).test(f)) }))),
   ...sheets.flatMap(file => sheetPictures(read(file)).map(use => ({ line: use.line, pattern: use.path, file: rel(file), files: served.includes(use.path) ? [use.path] : [] }))),
@@ -142,6 +175,17 @@ test('every picture a template, a component or a stylesheet can draw is fetched 
     }
   }
   assert.deepEqual([...new Set(wrong)], []);
+});
+
+test('every address of a picture is written in one piece', () => {
+  const wrong = [
+    ...pages.flatMap(file => addressPieces(read(file)).map(use => `${rel(file)}:${use.line} names ${use.piece} and puts the rest of the address together when the page runs`)),
+    ...sheets.flatMap(file => sheetPieces(read(file)).map(use => `${rel(file)}:${use.line} has ${use.piece}, an address that is only written out when the stylesheet is built`)),
+  ];
+  assert.deepEqual(wrong, [], 'this test cannot tell which pictures such an address reaches. Write it as one string: '
+    + 'in a template or a component with {{ }} or ${ } for the part that changes, in a stylesheet in full');
+  // The two folders that may be named alone hold no picture the build serves.
+  assert.deepEqual(served.filter(f => NOT_PICTURES.test(f.slice(1)) && PICTURE.test(f)), []);
 });
 
 test('every line of the list names a file, and every line that takes one out takes out a listed file', () => {
@@ -207,7 +251,8 @@ test('the worker fetches nothing big by itself', () => {
   }
   const bytes = served.filter(kept).reduce((n, f) => n + size.get(f), 0);
   assert.ok(bytes <= MOST_BYTES, `the ${GROUP} group comes to ${bytes} bytes, over ${MOST_BYTES}: `
-    + 'a visitor who already has the worker downloads all of it. Leave a large picture to the visit that shows it (LEFT_TO_THE_VISIT)');
+    + 'the worker of every visitor fetches all of it, and what the page has not just loaded is a download. '
+    + 'Leave a large picture that is not a symbol to the visit that shows it (LEFT_TO_THE_VISIT), or raise MOST_BYTES on purpose');
 });
 
 // The checks above are only worth something if they see a picture in each way it can be written.
@@ -233,14 +278,36 @@ test('a picture is noticed in each way the site can write it', () => {
   assert.deepEqual(inSheet('.a { background-image: url(\'../../assets/powers/brown.webp\'); }\n.b { background: url(assets/background.webp) }'),
     ['/media/brown.webp', '/media/background.webp']);
   assert.deepEqual(inSheet('@font-face { src: url(\'assets/fonts/x.woff2\') format(\'woff2\'); }\n// url(assets/old.webp)\n/* url(assets/older.webp) */'), []);
-  // And the patterns are read as the builder reads them.
-  const fits = (list, file) => matcher(list)(file);
-  assert.ok(fits(['/assets/icons/**/*.webp'], '/assets/icons/png/egg.webp'));
-  assert.ok(fits(['/assets/icons/**/*.webp'], '/assets/icons/png/expansion-indicators/core.webp'));
-  assert.ok(!fits(['/assets/icons/**/*.webp'], '/assets/icons/pwa/72x72.png'));
-  assert.ok(!fits(['/assets/icons/*.webp'], '/assets/icons/png/egg.webp'));
-  assert.ok(!fits(['/assets/icons/**/*.webp', '!/assets/icons/png/egg.webp'], '/assets/icons/png/egg.webp'));
-  assert.ok(fits(['!/assets/icons/png/egg.webp', '/assets/icons/**/*.webp'], '/assets/icons/png/egg.webp'));
-  assert.ok(!fits(['/media/teal.webp'], '/media/tealXwebp'));
-  assert.ok(fits(['/assets/**'], '/assets/cards/birds/11.webp'));
+  // An address in pieces is noticed, whichever piece names the folder; a whole one is not.
+  const pieces = text => addressPieces(text).map(use => use.piece);
+  assert.deepEqual(pieces('<img [src]="\'assets/cards/backgrounds/\' + kind + \'-background.webp\'">'), ['assets/cards/backgrounds/']);
+  assert.deepEqual(pieces('return \'assets/cards/backgrounds/\' + name + \'.webp\''), ['assets/cards/backgrounds/']);
+  assert.deepEqual(pieces('const folder = \'assets/icons/png\''), ['assets/icons/png']);
+  assert.deepEqual(pieces('return `assets/icons/png/${name}` + \'.webp\''), ['assets/icons/png/*']);
+  assert.deepEqual(pieces('return `assets/icons/png/${name}.${kind}`'), ['assets/icons/png/*.*']);
+  assert.deepEqual(pieces('return \'assets/cards/v1.5\' + \'/back.webp\''), ['assets/cards/v1.5']);
+  assert.equal(addressPieces('a\n<img [src]="\'assets/\' + picture">')[0].line, 2);
+  assert.deepEqual(pieces('<img src="assets/icons/png/{{nest}}.webp"> `url(assets/cards/birds-${pack}/${id}.webp)` \'assets/tit-400.webp\''), []);
+  assert.deepEqual(pieces('readonly I18N_FOLDER = \'assets/data/i18n/\'\nimport Cards from \'../../assets/data/master.json\''), []);
+  assert.deepEqual(pieces('// everything under assets/ and media/\n/** `/assets/**` */\n<!-- assets/fonts/<name> -->'), []);
+  const sheetInPieces = text => sheetPieces(text).map(use => use.piece);
+  assert.deepEqual(sheetInPieces('$back: \'assets/x.webp\';\n.a { background: url($back) }\n.b { background: url(\'assets/#{$name}.webp\') }'),
+    ['url($back)', 'url(\'assets/#{$name}.webp\')']);
+  assert.deepEqual(sheetInPieces('.a { background-image: url(\'../../assets/powers/brown.webp\'); }\n// url($old)'), []);
+  // And the patterns are read as the builder reads them: the worker's list,
+  const listed = (list, file) => matcher(list)(file);
+  assert.ok(listed(['/assets/icons/**/*.webp'], '/assets/icons/png/egg.webp'));
+  assert.ok(listed(['/assets/icons/**/*.webp'], '/assets/icons/png/expansion-indicators/core.webp'));
+  assert.ok(!listed(['/assets/icons/**/*.webp'], '/assets/icons/pwa/72x72.png'));
+  assert.ok(!listed(['/assets/icons/*.webp'], '/assets/icons/png/egg.webp'));
+  assert.ok(!listed(['/assets/icons/**/*.webp', '!/assets/icons/png/egg.webp'], '/assets/icons/png/egg.webp'));
+  assert.ok(listed(['!/assets/icons/png/egg.webp', '/assets/icons/**/*.webp'], '/assets/icons/png/egg.webp'));
+  assert.ok(!listed(['/media/teal.webp'], '/media/tealXwebp'));
+  assert.ok(listed(['/assets/**'], '/assets/cards/birds/11.webp'));
+  // and the files angular.json has the build copy.
+  assert.ok(fits('icons/pwa/[0-9]*.png', 'icons/pwa/192x192.png'));
+  assert.ok(!fits('icons/pwa/[0-9]*.png', 'icons/pwa/original.png'));
+  assert.ok(fits('[!a-c]x', 'dx') && !fits('[!a-c]x', 'ax'));
+  assert.deepEqual(['icons/pwa/192x192.png', 'ogimage.jpg', 'tit-400.webp', 'fonts/OFL.txt'].filter(f => !ships(f)), []);
+  assert.deepEqual(['icons/pwa/original.png', 'background.png', '.gitkeep', 'fonts/jost-latin-wght-normal.woff2'].filter(ships), []);
 });
