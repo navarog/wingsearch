@@ -11,6 +11,10 @@ import { test, expect, expectPath, searchBox, tiles, birdCount } from './fixture
 const WOODPECKER = { id: 2, name: 'Acorn Woodpecker' }
 const KINGFISHER = { id: 27, name: 'Belted Kingfisher' }
 const MOORHEN = { id: 88, name: 'Common Moorhen' }
+// A short column of text beside the card: its bonus cards stand right under the card and its links.
+const WOODCOCK = { id: 13, name: 'American Woodcock' }
+// One of the three birds the site has no species links for.
+const PIPIT = { id: 264, name: 'Australasian Pipit' }
 // Thirteen rulings and a Fan Art card: every part a page can have, and one of the longest pages.
 const VULTURE = { id: 237, name: 'Turkey Vulture' }
 const WOODSTAR = { id: 2000, name: 'Amethyst Woodstar' }
@@ -298,34 +302,117 @@ test('on a wide screen the related rulings stand open under their heading', asyn
 
 // Layout shifts as the browser itself reports them, from the first byte on: the pictures of the
 // card, the fonts, the species links (fetched when the first card is opened) and the bonus cards
-// all arrive after the page is first drawn.
-test('nothing in a card\'s page moves while its pictures, its fonts and its links arrive', async ({ page }) => {
-  await page.addInitScript(() => {
-    const shifts: { value: number, inPage: boolean, what: string }[] = []
-    Object.assign(window, { shifts })
-    new PerformanceObserver(list => {
-      for (const entry of list.getEntries() as (PerformanceEntry & { value: number, hadRecentInput: boolean, sources: { node: Node }[] })[]) {
-        if (entry.hadRecentInput) continue
-        for (const source of entry.sources || []) {
-          const node = source.node instanceof Element ? source.node : source.node?.parentElement
-          shifts.push({
-            value: entry.value,
-            // A node that is gone by now cannot be placed, and is counted as the page's.
-            inPage: !node || !!node.closest('.cdk-overlay-container'),
-            what: node ? `${node.tagName.toLowerCase()}.${node.className}` : '(gone)',
-          })
+// all arrive after the page is first drawn. The links are held back here as a slow connection
+// holds them, so that the card is certainly drawn before they are known. The widths are the ones
+// where the card is narrowest (a phone 320px wide, a window just wider than a phone's layout) and
+// widest (600px), because the links' line is as wide as the card: on a narrow card it used to
+// break in two, and on a wide one a hummingbird's two links stood beside their title. The cards
+// are a bird with a long text beside the card, one with a short text (its bonus cards are next
+// under the links), a hummingbird card, and at the two usual sizes a bird that has no links.
+const LINKS_PLACE = 74
+type LayoutShift = PerformanceEntry & { value: number, hadRecentInput: boolean, sources: { node: Node }[] }
+for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [761, 800], [900, 800], [1280, 800]]) {
+  test(`nothing in a card's page moves while its pictures, its fonts and its links arrive, ${width}px wide`,
+    async ({ page, isMobile }) => {
+    test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')
+    await page.setViewportSize({ width, height })
+    await page.addInitScript(() => {
+      const shifts: { value: number, inPage: boolean, what: string }[] = []
+      Object.assign(window, { shifts })
+      new PerformanceObserver(list => {
+        for (const entry of list.getEntries() as LayoutShift[]) {
+          if (entry.hadRecentInput) continue
+          for (const source of entry.sources || []) {
+            const node = source.node instanceof Element ? source.node : source.node?.parentElement
+            shifts.push({
+              value: entry.value,
+              // A node that is gone by now cannot be placed, and is counted as the page's.
+              inPage: !node || !!node.closest('.cdk-overlay-container'),
+              what: node ? `${node.tagName.toLowerCase()}.${node.className}` : '(gone)',
+            })
+          }
         }
-      }
-    }).observe({ type: 'layout-shift', buffered: true })
+      }).observe({ type: 'layout-shift', buffered: true })
+    })
+    let arrive = () => {}
+    await page.route('**/assets/data/species/*.json', async route => {
+      await new Promise<void>(done => arrive = done)
+      await route.continue()
+    })
+    const place = () => sheet(page).locator('.rail app-species-links').evaluate(el => el.getBoundingClientRect().height)
+
+    for (const card of [KINGFISHER, WOODCOCK, WOODSTAR, ...(width === 390 || width === 1280 ? [PIPIT] : [])]) {
+      await page.goto(`card/${card.id}`)
+      // The card is drawn and the links are not known yet: their place is held.
+      await expect(sheet(page).locator('.card-content .title')).toHaveText(card.name)
+      await expect(sheet(page).locator('.rail.links-pending')).toHaveCount(1)
+      expect(await place(), `the place held for the links of ${card.name}`).toBe(LINKS_PLACE)
+      await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+
+      arrive()
+      await shown(page, card)
+      if (card === PIPIT) await expect(sheet(page).locator('app-species-links a')).toHaveCount(0)
+      else await expect(sheet(page).locator('app-species-links a').first()).toBeVisible()
+      await expect(sheet(page).locator('app-bonus-strip li').first()).toBeVisible()
+      await page.waitForLoadState('networkidle')
+      await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+      // The links take exactly the place that was held, and so does their absence.
+      expect(await place(), `the place of the links of ${card.name}`).toBe(LINKS_PLACE)
+      const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts)
+      expect(shifts.filter(shift => shift.inPage), `layout shifts inside the page of ${card.name}`).toEqual([])
+    }
   })
-  await open(page, KINGFISHER)
-  await expect(sheet(page).locator('app-species-links a').first()).toBeVisible()
-  await expect(sheet(page).locator('app-bonus-strip li').first()).toBeVisible()
-  await page.waitForLoadState('networkidle')
-  await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
-  const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts)
-  expect(shifts.filter(shift => shift.inPage), 'layout shifts inside the page').toEqual([])
-})
+}
+
+// The links are a title and one line, whatever the width, so that the place held for them is theirs.
+// A line that is longer than the card is wide is set in smaller letters: the three links of most
+// birds on the narrowest cards, and in another language a "Wikipedia (English)" on wider ones too.
+for (const [width, height] of [[320, 640], [390, 844], [761, 800], [1280, 800]]) {
+  test(`the species links are a title and one line of links under the card, ${width}px wide`,
+    async ({ page, context, baseURL, isMobile }) => {
+    test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')
+    await page.setViewportSize({ width, height })
+    // A visitor who has answered the cookie question: only such a visitor has a language of their own.
+    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+    const row = sheet(page).locator('.species-links')
+    const measured = () => row.evaluate(el => {
+      const card = el.closest('.card-wrapper').querySelector('.card-content').getBoundingClientRect()
+      const rect = (part: Element) => part.getBoundingClientRect()
+      const links = [...el.querySelectorAll('a')].map(rect)
+      return {
+        height: rect(el).height,
+        // One line: every link starts at the same height, each after the one before.
+        tops: new Set(links.map(link => Math.round(link.top))).size,
+        inOrder: links.every((link, i) => !i || link.left >= links[i - 1].right),
+        inside: links[0].left >= card.left && links[links.length - 1].right <= card.right + 0.5,
+        title: rect(el.querySelector('.title')).bottom <= links[0].top + 0.5,
+        letters: parseFloat(getComputedStyle(el.querySelector('.links')).fontSize),
+        full: parseFloat(getComputedStyle(el).fontSize),
+      }
+    })
+    const oneLine = { height: LINKS_PLACE, tops: 1, inOrder: true, inside: true, title: true }
+
+    await open(page, KINGFISHER)
+    await expect(row.getByRole('link')).toHaveText(['eBird', 'All About Birds', 'Wikipedia'])
+    const english = await measured()
+    expect(english).toMatchObject(oneLine)
+    // Smaller letters only where the card is too narrow for the line, and never unreadably small.
+    if (width === 320 || width === 761) expect(english.letters).toBeLessThan(english.full)
+    else expect(english.letters).toBe(english.full)
+    expect(english.letters).toBeGreaterThanOrEqual(13)
+
+    // The longest line the site has: three links, the last of them "Wikipedia (English)".
+    await context.addCookies([{ name: 'language', value: 'dk', url: baseURL }])
+    const FLYCATCHER = { id: 573, name: 'Acadian Flycatcher' }
+    await page.goto(`card/${FLYCATCHER.id}`)
+    await expectPath(page, `card/${FLYCATCHER.id}`)
+    await expect(row.getByRole('link')).toHaveText(['eBird', 'All About Birds', 'Wikipedia (English)'])
+    await page.evaluate(() => document.fonts.ready)
+    const danish = await measured()
+    expect(danish).toMatchObject(oneLine)
+    expect(danish.letters).toBeGreaterThanOrEqual(11)
+  })
+}
 
 // ---- the bar ----
 

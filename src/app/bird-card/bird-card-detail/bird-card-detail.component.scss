@@ -125,10 +125,12 @@ $measure: 540px;
     box-shadow: 0 3px 14px rgba(40, 30, 20, 0.35);
 }
 
-// The species links are fetched when the first card is opened. Until they are known, their place is
-// held at the height they take beside a card of 315px to 380px (a title and one line of links), so
-// that their arrival moves nothing below them.
-.rail.links-pending app-species-links {
+// The species links are fetched when the first card is opened. They are a title and one line of links,
+// 74px high at every width (their own stylesheet has the two lines). Their place is held at that
+// height until they are known, and stays held for a card that was drawn before they were: neither
+// their arrival nor a card that turns out to have none moves anything below them.
+.rail.links-pending app-species-links,
+.rail.links-late app-species-links {
     min-height: 74px;
 }
 

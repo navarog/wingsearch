@@ -8,8 +8,9 @@
 
   <article class="sheet" [class.hummingbird]="hummingbird">
     <!-- The card as the app draws it. What stands under the picture is a line each, inside the card's
-         wrapper: the links to the species, and room for more lines above them. -->
-    <div class="rail" [class.links-pending]="linksPending()">
+         wrapper: the links to the species, and room for more lines above them. The links' place is
+         held until they are known, and for a card that was drawn before they were. -->
+    <div class="rail" [class.links-pending]="links() === 'pending'" [class.links-late]="links() === 'late'">
       <mat-card class="card-wrapper">
         <div class="card-content">
           @for (card of cards; track card.id) {

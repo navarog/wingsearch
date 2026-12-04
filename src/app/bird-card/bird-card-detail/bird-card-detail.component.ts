@@ -64,15 +64,20 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   /** Whether the bar names the card: only while the page's own heading is out of view. */
   readonly nameInBar = signal(false)
 
-  /** Whether the species links are still on their way, so that their place is held for them. */
-  readonly linksPending = signal(true)
+  /**
+   * What is known of the species links: still on their way, known when the card was drawn, or known
+   * only after it. Their place is held while they are on their way, and stays held for a card that was
+   * drawn without them, whether or not it turns out to have any: giving the place up then would move
+   * everything under the card.
+   */
+  readonly links = signal<'pending' | 'at once' | 'late'>('pending')
 
   private readonly media = window.matchMedia(PHONE)
   private readonly onMedia = () => {
     this.phone = this.media.matches
     this.changeDetector.markForCheck()
   }
-  private links: Subscription | null = null
+  private linksAnswer: Subscription | null = null
   private heading: Element | null = null
   private headingWatcher: IntersectionObserver | null = null
   private keys: { from: HTMLElement, listener: (event: KeyboardEvent) => void } | null = null
@@ -88,7 +93,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
 
   ngOnDestroy(): void {
     this.media.removeEventListener('change', this.onMedia)
-    this.links?.unsubscribe()
+    this.linksAnswer?.unsubscribe()
     this.headingWatcher?.disconnect()
     this.keys?.from.removeEventListener('keydown', this.keys.listener)
   }
@@ -107,10 +112,14 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     this.cards = [this.data.card]
     this.initBonuses()
     this.plate$ = this.plates.plateOf(this.data.card.id)
-    this.links?.unsubscribe()
-    this.linksPending.set(true)
-    this.links = this.species.linksFor(this.data.card['Scientific name']).pipe(take(1))
-      .subscribe(() => this.linksPending.set(false))
+    this.linksAnswer?.unsubscribe()
+    this.links.set('pending')
+    // The answer comes while this line runs when the language's file is already here, which is every
+    // card but the first of a visit.
+    let asked = false
+    this.linksAnswer = this.species.linksFor(this.data.card['Scientific name']).pipe(take(1))
+      .subscribe(() => this.links.set(asked ? 'late' : 'at once'))
+    asked = true
     this.content?.nativeElement.scroll(0, 0)
   }
 
