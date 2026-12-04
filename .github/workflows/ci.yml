@@ -14,8 +14,16 @@ concurrency:
 
 # Every job has a time limit. GitHub's default is six hours, and because master runs queue
 # one after another (above), a single hung step would hold every later deploy that long.
-# The limits are several times the longest healthy run measured on 3 Dec 2026 (build 3m 30s,
-# visual-diff 4m 7s, deploy 54s), so only a stuck run reaches them.
+# Each limit is several times the job's longest healthy run, so only a stuck run reaches it:
+#
+#   build          about 3m 50s on 4 Dec 2026, without the browser tests
+#   browser-tests  about 6m 30s expected for the slowest shard (below)
+#   visual-diff    4m 7s on 3 Dec 2026
+#   deploy         54s on 3 Dec 2026
+#
+# The browser tests were a step of the build job until 4 Dec 2026. That step took 7m 4s and,
+# one pull request later, 10m 41s of the job's 14m 30s; with the tests of the next (#153) the
+# job was cancelled at its limit with the step 16m 32s old.
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -98,37 +106,116 @@ jobs:
       - name: Test card pages
         run: npm run test:pages
 
-      # Downloadable on any run, so a PR can be inspected locally before it
-      # ever reaches users:
+      # The build as a file of the run. The browser-tests job below downloads it, so every
+      # shard tests the build this job made and checked, and not one of its own. It is also
+      # downloadable on any run, so a PR can be inspected locally before it ever reaches users:
       #   unzip wingsearch-site.zip -d .preview/wingsearch && npm run serve-preview
-      - name: Upload inspectable site build
+      # With hidden files, which the action leaves out unless told: one browser test looks in
+      # the build for a file that must not be there, and its name begins with a dot.
+      - name: Upload the site build
         uses: actions/upload-artifact@v4
         with:
           name: wingsearch-site
           path: dist/wingsearch
+          include-hidden-files: true
           retention-days: 7
 
-      # The specs above never render the page; these load the build that was just made, the
-      # way Pages serves it, in Chromium. A blank page or a console error fails the job, and
-      # with it the deploy that `needs` it. See e2e/README.md.
-      - name: Browser smoke tests
-        run: npm run test:e2e
-
-      - name: Upload smoke test report
-        if: failure()
-        uses: actions/upload-artifact@v4
-        with:
-          name: playwright-report
-          path: |
-            playwright-report
-            test-results
-          retention-days: 7
-
+      # Uploaded here and published by the deploy job, which waits for the browser tests.
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist/wingsearch
+
+  # The Karma specs never render the page; these load the build the build job made, the way
+  # Pages serves it, in Chromium. A blank page or a console error fails its shard, and with
+  # it the deploy, which `needs` every shard. See e2e/README.md.
+  #
+  # The suite is split over the shards below, which run side by side, because in one job it
+  # had outgrown the limit: every pull request adds tests of its own. Playwright cuts the
+  # list of tests into as many parts of the same number of tests as there are shards, so
+  # each test is in one shard. For another number of shards change the list and nothing
+  # else: the command takes the number from it. test/ci-browser-shards.test.mjs holds the
+  # list to 1, 2, 3 and so on.
+  #
+  # Six, by measurement on 4 Dec 2026 (the suite timed on another machine, scaled by the
+  # 10m 41s it took here as one step). With the tests of #153 the slowest of six shards is
+  # expected to take about 5 minutes and the others 1m 40s to 2m 50s, and a seventh shard
+  # does not make the slowest faster: its time is one file's slow tests, which stand
+  # together in the list. Without them the slowest takes about 2m 10s. Add to that a
+  # shard's set-up, not measured, a minute or two. When the slowest shard takes over
+  # 8 minutes, add a shard: the limit is for a stuck run, not for a suite that has grown.
+  browser-tests:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # It runs the PR's own tests, and only needs to read the repository.
+    permissions:
+      contents: read
+    strategy:
+      # A red shard does not stop the others: one run shows every failing test.
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Install dependencies
+        timeout-minutes: 10
+        run: npm ci
+
+      - name: Read the Playwright version
+        id: playwright
+        run: echo "version=$(node -p "require('@playwright/test/package.json').version")" >> "$GITHUB_OUTPUT"
+
+      - name: Cache Playwright's Chromium
+        id: playwright-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ steps.playwright.outputs.version }}
+
+      # Same as in the build job: the headless shell only, and no apt.
+      - name: Install Playwright's Chromium
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        timeout-minutes: 5
+        run: npx playwright install --only-shell chromium
+
+      # The same check as in the build job.
+      - name: Check that Chromium starts
+        timeout-minutes: 2
+        run: |
+          if ! timeout 60 node -e "require('@playwright/test').chromium.launch().then((b) => b.close())"; then
+            echo "::error::Playwright's Chromium did not start. If the log above names a missing library, add a step before this one that runs 'npx playwright install-deps chromium' on every run (it uses apt: give it timeout-minutes and a comment saying 'This step needs apt because ...')."
+            exit 1
+          fi
+
+      # Into the folder the tests serve by default, so they run as they do after a local build.
+      - name: Download the site build
+        uses: actions/download-artifact@v4
+        with:
+          name: wingsearch-site
+          path: dist/wingsearch
+
+      - name: Browser smoke tests
+        run: npm run test:e2e -- --shard=${{ matrix.shard }}/${{ strategy.job-total }}
+
+      - name: Upload smoke test report
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-shard-${{ matrix.shard }}
+          path: |
+            playwright-report
+            test-results
+          retention-days: 7
 
   # Pull requests only: builds the base commit and the PR head, screenshots the same views in
   # both, and puts a table of changed pixels in the job summary with the images as an artifact.
@@ -222,10 +309,11 @@ jobs:
           retention-days: 7
 
   deploy:
-    # Runs as soon as the build job has passed on master. It deploys to the
-    # `github-pages` environment; nothing in this file waits for an approval.
+    # Runs as soon as the build job and every shard of the browser tests have passed on
+    # master. It deploys to the `github-pages` environment; nothing in this file waits for
+    # an approval.
     if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
-    needs: build
+    needs: [build, browser-tests]
     runs-on: ubuntu-latest
     # deploy-pages gives up on its own after 10 minutes; this is the backstop.
     timeout-minutes: 15
