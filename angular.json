@@ -42,6 +42,7 @@
                   "**/*.png",
                   "**/*.jpg",
                   "**/*.jpeg",
+                  "**/.gitkeep",
                   "fonts/**",
                   "cards/birds-diffusion/**"
                 ]
@@ -122,6 +123,7 @@
                     "**/*.png",
                     "**/*.jpg",
                     "**/*.jpeg",
+                    "**/.gitkeep",
                     "fonts/**"
                   ]
                 },
