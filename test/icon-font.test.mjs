@@ -31,11 +31,23 @@ test('the list of icons names each icon once', () => {
 // ---- The names the site writes ----
 
 const RUN_TIME = 'takes its name at run time, so no check can tell which icon it draws: write each name in the template';
+const OTHER_ROAD = 'reaches the icon font by another road than <mat-icon> or a plain class="material-icons", '
+  + 'so no check can tell which icon it draws: use <mat-icon>, with the name written in the template';
+
+// The same text with every match of the pattern blanked out, line breaks kept, so that a place
+// in it is still the same line of the file.
+const blanked = (text, pattern) => text.replace(pattern, match => match.replace(/[^\n]/g, ' '));
 
 // Every place in a template where the icon font is asked for an icon: what it asks for, or why
 // that cannot be read. An icon is asked for by the text of a <mat-icon>, by its `fontIcon`, or by
 // the text of any element with the class the font is attached to. A <mat-icon svgIcon> is a
-// picture of its own and asks the font for nothing.
+// picture of its own and asks the font for nothing. A tag may close itself (<mat-icon ... />).
+//
+// The font can be reached by other roads: the class put on at run time ([class.material-icons],
+// ngClass, a host class, classList), or the family named in a style. Those are reported as they
+// stand, since the icon they draw cannot be read. What this cannot see at all: a stylesheet that
+// gives an icon's element a `content`, a class name put together in code, and the icons a
+// library draws in a template of its own (Angular Material's stepper does; the site has none).
 function iconUses(text) {
   const uses = [];
   const line = at => text.slice(0, at).split('\n').length;
@@ -47,13 +59,32 @@ function iconUses(text) {
     else if (/^[a-z0-9_]+$/.test(name)) uses.push({ line: line(at), name });
     else uses.push({ line: line(at), problem: `asks the icon font for "${name.replace(/\s+/g, ' ')}", which is not one icon name` });
   };
-  for (const m of text.matchAll(/<mat-icon\b([^>]*)>([\s\S]*?)<\/mat-icon\s*>/gi)) {
-    if (!/\[?svgIcon\]?\s*=/i.test(m[1])) add(m.index, m[1], m[2]);
+  // A tag that closes itself has no text. Without that case the pattern would run on to the next
+  // </mat-icon> and take everything between for this tag's text.
+  for (const m of text.matchAll(/<mat-icon(?=[\s/>])([^>]*?)(?:\/>|>([\s\S]*?)<\/mat-icon\s*>)/gi)) {
+    if (!/\[?svgIcon\]?\s*=/i.test(m[1])) add(m.index, m[1], m[2] ?? '');
   }
-  for (const m of text.matchAll(/<(?!mat-icon\b)([a-z][\w-]*)\b([^>]*\bclass\s*=\s*(["'])[^"']*\bmaterial-icons\b[^"']*\3[^>]*)>([\s\S]*?)<\/\1\s*>/gi)) {
-    add(m.index, m[2], m[4]);
+  const classed = /<(?!mat-icon[\s/>])([a-z][\w-]*)\b([^>]*?\bclass\s*=\s*(["'])[^"']*\bmaterial-icons\b[^"']*\3[^>]*?)(?:\/>|>([\s\S]*?)<\/\1\s*>)/gi;
+  for (const m of text.matchAll(classed)) add(m.index, m[2], m[4] ?? '');
+
+  // The other roads. Comments say nothing to a browser, the plain class attributes were read
+  // above, and material-icons.woff2 or .list is the name of a file. The class's name anywhere
+  // else is reported, in a sentence on the page too: better one report too many than an icon missed.
+  let rest = blanked(text, /<!--[\s\S]*?-->|\/\*[\s\S]*?\*\//g);
+  rest = blanked(rest, /(?<=^|\s)\/\/.*$/gm);
+  rest = blanked(rest, /(?<![\w.[\]-])class\s*=\s*(["'])[^"']*\1/gi);
+  for (const m of rest.matchAll(/\bmaterial-icons\b(?!\.[a-z])|\bfont-family\s*:[^;\n]{0,60}\bMaterial Icons\b|\bfontFamily\b[^;\n]{0,40}\bMaterial Icons\b/gi)) {
+    uses.push({ line: line(m.index), problem: OTHER_ROAD });
   }
-  return uses;
+  return uses.sort((a, b) => a.line - b.line);
+}
+
+// A stylesheet can draw an icon as well, by naming the font and writing the icon's name in a
+// `content`. Only src/_fonts.scss, which declares the font and its class, may name it.
+function fontInStyles(text) {
+  const rules = blanked(blanked(text, /\/\*[\s\S]*?\*\//g), /(?<=^|\s)\/\/.*$/gm);
+  return [...rules.matchAll(/\bfont(?:-family)?\s*:[^;{}]*\bMaterial Icons\b|@extend\s[^;{}]*\.material-icons\b/gi)]
+    .map(m => ({ line: rules.slice(0, m.index).split('\n').length, problem: OTHER_ROAD }));
 }
 
 function walk(dir, out = []) {
@@ -82,8 +113,18 @@ test('every listed icon is used', () => {
     `listed, but no template asks for it: take it off the list, and ${REMAKE}`);
 });
 
-// The two checks above are only worth something if they see an icon however it is written.
-test('an icon is noticed however a template asks for it', () => {
+test('no stylesheet but src/_fonts.scss names the icon font', () => {
+  const sheets = walk(path.join(root, 'src')).filter(f => /\.(scss|css)$/.test(f) && rel(f) !== 'src/_fonts.scss');
+  assert.ok(sheets.length > 0, 'no stylesheet found in src');
+  const wrong = sheets.flatMap(file => fontInStyles(fs.readFileSync(file, 'utf8')).map(use => `${rel(file)}:${use.line} ${use.problem}`));
+  assert.deepEqual(wrong, []);
+  // It does see the declarations it is there for.
+  assert.equal(fontInStyles(fs.readFileSync(path.join(root, 'src/_fonts.scss'), 'utf8')).length, 2);
+});
+
+// The checks above are only worth something if they see an icon in each way it can be written,
+// and say so where they cannot read it.
+test('an icon is noticed in each way a template can ask for it', () => {
   const names = text => iconUses(text).map(use => use.name ?? 'PROBLEM');
   assert.deepEqual(names('<mat-icon>home</mat-icon>'), ['home']);
   assert.deepEqual(names('<button mat-icon-button>\n  <mat-icon\n    iconPositionEnd\n    class="big">\n    filter_alt\n  </mat-icon>\n</button>'), ['filter_alt']);
@@ -91,6 +132,11 @@ test('an icon is noticed however a template asks for it', () => {
   assert.deepEqual(names('<mat-icon fontIcon="home"></mat-icon>'), ['home']);
   assert.deepEqual(names('<i class="material-icons">home</i> <span class=\'x material-icons y\'>3d_rotation</span>'), ['home', '3d_rotation']);
   assert.deepEqual(names('@Component({ template: `<mat-icon>home</mat-icon>` })'), ['home']);
+  // A tag that closes itself, alone and in front of another icon.
+  assert.deepEqual(names('<mat-icon fontIcon="home" />'), ['home']);
+  assert.deepEqual(names('<mat-icon fontIcon="home"/><mat-icon>menu</mat-icon>'), ['home', 'menu']);
+  assert.deepEqual(names('<mat-icon svgIcon="x" /> <mat-icon>home</mat-icon>'), ['home']);
+  assert.deepEqual(names('<mat-icon svgIcon="x" />\n<a>link</a>\n<mat-icon svgIcon="y" />\n<mat-icon>menu</mat-icon>'), ['menu']);
   assert.deepEqual(iconUses('a\nb\n<mat-icon>home</mat-icon>')[0].line, 3);
   // A name the check cannot read is reported, not passed over.
   assert.deepEqual(names('<mat-icon>{{ icon }}</mat-icon>'), ['PROBLEM']);
@@ -100,10 +146,28 @@ test('an icon is noticed however a template asks for it', () => {
   assert.deepEqual(names('<mat-icon>&#xe5cd;</mat-icon>'), ['PROBLEM']);
   assert.deepEqual(names('<mat-icon></mat-icon>'), ['PROBLEM']);
   assert.deepEqual(names('<mat-icon>@if (open) { close } @else { menu }</mat-icon>'), ['PROBLEM']);
+  assert.deepEqual(names('<mat-icon />'), ['PROBLEM']);
+  assert.deepEqual(names('<app-icon class="material-icons" />'), ['PROBLEM']);
+  // Nor is the font reached by another road without a word.
+  assert.deepEqual(names('<span [class.material-icons]="on">home</span>'), ['PROBLEM']);
+  assert.deepEqual(names('<span [ngClass]="{ \'material-icons\': on }">home</span>'), ['PROBLEM']);
+  assert.deepEqual(names('<span [class]="\'material-icons\'">home</span>'), ['PROBLEM']);
+  assert.deepEqual(names('@Component({ host: { class: \'material-icons\' }, template: `home` })'), ['PROBLEM']);
+  assert.deepEqual(names('el.classList.add("material-icons")'), ['PROBLEM']);
+  assert.deepEqual(names('<span style="font-family: \'Material Icons\'">home</span>'), ['PROBLEM']);
+  assert.deepEqual(names('<span [style.fontFamily]="\'Material Icons\'">home</span>'), ['PROBLEM']);
+  assert.deepEqual(names('<p>the material-icons class</p>'), ['PROBLEM']);
+  const styles = text => fontInStyles(text).map(use => use.line);
+  assert.deepEqual(styles('.menu::before {\n  font-family: "Material Icons";\n  content: "menu";\n}'), [2]);
+  assert.deepEqual(styles('.menu { font: 24px/1 Material Icons; }'), [1]);
+  assert.deepEqual(styles('.menu {\n  @extend .material-icons;\n}'), [2]);
   // And it does not cry wolf: a picture, a button that only holds an icon, a word in a sentence.
   assert.deepEqual(names('<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon>'), []);
   assert.deepEqual(names('<mat-icon [svgIcon]="picture"></mat-icon>'), []);
-  assert.deepEqual(names('<button mat-icon-button aria-label="Close">x</button><p>the material-icons font</p>'), []);
+  assert.deepEqual(names('<button mat-icon-button aria-label="Close">x</button><p>The icon font: Material Icons, by Google</p>'), []);
+  assert.deepEqual(names('<!-- the material-icons class -->\n// class="material-icons" is what <mat-icon> adds\n/* material-icons */'), []);
+  assert.deepEqual(names('const FONT = \'media/material-icons.woff2\''), []);
+  assert.deepEqual(styles('// the Material Icons font\nmat-icon { font-size: 24px; }\n/* font-family: Material Icons */'), []);
 });
 
 // ---- What the file holds ----

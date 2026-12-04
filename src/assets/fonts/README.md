@@ -166,6 +166,11 @@ does not have is not drawn as an icon: the visitor sees its letters, or gaps. So
 `test/icon-font.test.mjs` fails when a template asks for an icon that is not in the list, when a
 listed icon is no longer used, and when the file does not hold exactly the list; and
 `e2e/icons.spec.ts` checks in a browser that each listed icon is drawn as one glyph of this font.
+The first of those reads an icon from the text of a `<mat-icon>` (also one that closes itself,
+`<mat-icon ... />`), from its `fontIcon`, and from an element with a plain
+`class="material-icons"`. Anything else that reaches the font (the class put on at run time, the
+family named in a style or a stylesheet) it reports, because it cannot tell which icon that
+draws. So write an icon as `<mat-icon>name</mat-icon>`.
 
 To add an icon, add its name to `material-icons.list` (the names are the ones in the package's
 `index.d.ts`) and make the file again, with fontTools 4.69.1 and brotli 1.2.1 as above
