@@ -84,7 +84,7 @@ const STOPWORDS = new Set((
 /** Lower-case, without diacritics, quotes and dashes unified. */
 export const fold = (text: string): string => text
     .normalize('NFKD')
-    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/\p{M}/gu, '')
     .replace(/[\u2018\u2019]/g, '\'')
     .replace(/[\u2013\u2014]/g, '-')
     .toLowerCase()
@@ -98,9 +98,12 @@ const stem = (token: string): string => {
     return token
 }
 
-/** The words a text is searched by: folded, stop words removed, lightly stemmed. */
+/**
+ * The words a text is searched by: folded, stop words removed, lightly stemmed. Letters of any
+ * script make a word, so that a card named in Ukrainian or Japanese is a word of the question too.
+ */
 export const tokens = (text: string): string[] =>
-    (fold(text).match(/[a-z0-9]+/g) || []).filter(token => !STOPWORDS.has(token)).map(stem)
+    (fold(text).match(/[\p{L}\p{N}]+/gu) || []).filter(token => !STOPWORDS.has(token)).map(stem)
 
 // Ruling text is HTML with icon markers (`<strong applink="/card/53">Brown Pelican</strong>`, `[fish]`);
 // the tags come out and the words they wrap stay, as in cards-search.ts.
@@ -124,7 +127,7 @@ const englishName = (card: BirdCard | BonusCard): string => {
 // "bewicks wren" and "Black-Necked Stilt" meets "black necked stilt". Five bonus cards carry a
 // marker before their name (`[automa] Autwitcher`), which no question writes.
 const nameKey = (name: string): string => fold(name.replace(/\[[^\]]*\]/g, ' '))
-    .replace(/'/g, '').replace(/[^a-z0-9]+/g, ' ').trim()
+    .replace(/'/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
 
 const escapeRegExp = (text: string): string => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
@@ -150,9 +153,7 @@ export const buildRulingEntries = (birdCards: BirdCard[], bonusCards: BonusCard[
 export const isClose = (coverage: number, ruleCoverage: number): boolean =>
     coverage >= CLOSE_COVERAGE || ruleCoverage >= CLOSE_RULE_COVERAGE
 
-export const buildRulingFinder = (birdCards: BirdCard[], bonusCards: BonusCard[]) => {
-    const entries = buildRulingEntries(birdCards, bonusCards)
-
+const buildIndex = (entries: RulingEntry[], birdCards: BirdCard[], bonusCards: BonusCard[]) => {
     // What BM25 reads for a ruling: the English names of its cards (the heading, for a general one)
     // and its text. A general ruling reaches up to 315 cards, so their names stay out of its text; a
     // question that names one of them is dealt with by the boost below.
@@ -177,6 +178,15 @@ export const buildRulingFinder = (birdCards: BirdCard[], bonusCards: BonusCard[]
     const textTerms = texts.map(terms => new Set(terms))
     const textWeight = textTerms.map(terms => Array.from(terms).reduce((sum, term) => sum + idf(term), 0))
 
+    // Two rulings with the same score are shown in the order of their ids, then of their texts. Their
+    // place in `entries` would do in one language, but it follows the cards, which every language
+    // sorts by its own names, and a shared link has to show the same page in all of them.
+    const tieOrder: number[] = []
+    const tieKeys = entries.map(rulingKey)
+    entries.map((entry, index) => index)
+        .sort((a, b) => tieKeys[a] < tieKeys[b] ? -1 : tieKeys[a] > tieKeys[b] ? 1 : a - b)
+        .forEach((index, place) => tieOrder[index] = place)
+
     // Which rulings are on which card's page: the ones written about it, and the general ones.
     const ownRulings = new Map<number, number[]>()
     const generalRulings = new Map<number, number[]>()
@@ -186,39 +196,67 @@ export const buildRulingFinder = (birdCards: BirdCard[], bonusCards: BonusCard[]
         map.get(card.id).push(entry.key)
     }))
 
-    // Card names as a question would write them, in English and in the language in use. Longest
-    // first, so that a name holding another one would win; no English name does, a translated one
-    // may. Where two cards share a name the first keeps it.
+    // Card names as a question would write them, in English and in the language in use. The English
+    // names of every card come first, so a translated name can never take one of them. Longest
+    // first in the pattern, so that a name holding another one would win; no English name does, a
+    // translated one may. Where two cards share a name the first keeps it.
     const cardsByName = new Map<string, BirdCard | BonusCard>()
-    ;[...birdCards, ...bonusCards].forEach(card => [englishName(card), cardName(card)].forEach(name => {
-        const key = nameKey(name)
+    const allCards: (BirdCard | BonusCard)[] = [...birdCards, ...bonusCards]
+    allCards.forEach(card => {
+        const key = nameKey(englishName(card))
         if (key && !cardsByName.has(key)) cardsByName.set(key, card)
-    }))
+    })
+    // The rulings are English, so a card named in another language is read as its English name: the
+    // words of the translated name leave the question and the English ones take their place. A
+    // translated name made only of words the rulings themselves use is not a name here: the German
+    // "Star" is the Common Starling, and a question about a star nest must not be about that bird.
+    // Unless they are words of the card's own English name, as in "Rosella" for the Eastern Rosella.
+    const translatedNames = new Map<string, string[]>()
+    allCards.forEach(card => {
+        const key = nameKey(cardName(card))
+        if (!key || cardsByName.has(key)) return
+        const english = tokens(englishName(card))
+        const terms = tokens(key)
+        if (terms.every(term => postings.has(term)) && !(terms.length && terms.every(term => english.includes(term)))) return
+        cardsByName.set(key, card)
+        translatedNames.set(key, [...tokens(cardName(card)), ...tokens(key)])
+    })
     const alternation = Array.from(cardsByName.keys())
         .sort((a, b) => b.length - a.length)
         .map(key => escapeRegExp(key).replace(/ /g, ' +'))
         .join('|')
-    const namePattern = new RegExp(`(?<![a-z0-9])(${alternation})(?:s|es)?(?![a-z0-9])`, 'g')
+    const namePattern = new RegExp(`(?<![\\p{L}\\p{N}])(${alternation})(?:s|es)?(?![\\p{L}\\p{N}])`, 'gu')
 
-    /** The cards a question names in full; case, diacritics, hyphens, apostrophes and a plural ending are ignored. */
-    const namedIn = (question: string): (BirdCard | BonusCard)[] => {
-        const found = new Map<string, BirdCard | BonusCard>()
+    // The names a question holds: the name as the cards have it, and the words as they were typed.
+    const namesIn = (question: string): { key: string, typed: string }[] => {
+        const found = new Map<string, string>()
         for (const match of nameKey(question).matchAll(namePattern)) {
             const key = match[1].replace(/ +/g, ' ')
             // "Bird Feeder" is a bonus card and the dice tower; it is the card only beside "bonus".
             if (key === 'bird feeder' && !/bonus/i.test(question)) continue
-            if (!found.has(key)) found.set(key, cardsByName.get(key))
+            if (!found.has(key)) found.set(key, match[0])
         }
-        return Array.from(new Set(found.values()))
+        return Array.from(found, ([key, typed]) => ({ key, typed }))
     }
+
+    /** The cards a question names in full; case, diacritics, hyphens, apostrophes and a plural ending are ignored. */
+    const namedIn = (question: string): (BirdCard | BonusCard)[] =>
+        Array.from(new Set(namesIn(question).map(name => cardsByName.get(name.key))))
 
     /** Every ruling that shares a word with the question, best first. */
     const rank = (question: string): { hits: RulingHit[], namedCards: (BirdCard | BonusCard)[] } => {
-        const terms = Array.from(new Set(tokens(question)))
-        const namedCards = namedIn(question)
+        const named = namesIn(question)
+        const namedCards = Array.from(new Set(named.map(name => cardsByName.get(name.key))))
+        const words = new Set(tokens(question))
+        const translated = named.filter(name => translatedNames.has(name.key))
+        translated.forEach(name => [...translatedNames.get(name.key), ...tokens(name.typed)].forEach(term => words.delete(term)))
+        translated.forEach(name => tokens(englishName(cardsByName.get(name.key))).forEach(term => words.add(term)))
+        const terms = Array.from(words)
         const scores = new Map<number, number>()
         const covered = new Map<number, number>()
         const ruleCovered = new Map<number, number>()
+        // The name words counted as held by a general ruling, each once however many named cards share it.
+        const credited = new Map<number, Set<string>>()
 
         terms.forEach(term => (postings.get(term) || []).forEach(index => {
             const tf = frequencies[index].get(term)
@@ -233,19 +271,22 @@ export const buildRulingFinder = (birdCards: BirdCard[], bonusCards: BonusCard[]
                 scores.set(index, (scores.get(index) || 0) + NAMED_BOOST))
             // A general ruling does not hold the names of the cards it reaches, so for one on a named
             // card's page the words of that name count as held; it still has to share a word itself.
-            const nameTerms = tokens(englishName(card)).filter(term => terms.includes(term))
+            const nameTerms = tokens(englishName(card)).filter(term => words.has(term))
             ;(generalRulings.get(card.id) || []).forEach(index => {
                 if (!scores.has(index)) return
                 scores.set(index, scores.get(index) + NAMED_GENERAL_BOOST)
+                if (!credited.has(index)) credited.set(index, new Set())
                 nameTerms.forEach(term => {
-                    if (!frequencies[index].has(term)) covered.set(index, covered.get(index) + idf(term))
+                    if (frequencies[index].has(term) || credited.get(index).has(term)) return
+                    credited.get(index).add(term)
+                    covered.set(index, covered.get(index) + idf(term))
                 })
             })
         })
 
         const total = terms.reduce((sum, term) => sum + idf(term), 0)
         const hits = Array.from(scores.entries())
-            .sort((a, b) => b[1] - a[1] || a[0] - b[0])
+            .sort((a, b) => b[1] - a[1] || tieOrder[a[0]] - tieOrder[b[0]])
             .map(([index, score]) => {
                 const coverage = total ? Math.min(1, (covered.get(index) || 0) / total) : 0
                 const ruleCoverage = textWeight[index] ? (ruleCovered.get(index) || 0) / textWeight[index] : 0
@@ -265,16 +306,37 @@ export const buildRulingFinder = (birdCards: BirdCard[], bonusCards: BonusCard[]
         const { hits, namedCards } = rank(question)
         const first = hits.slice(0, CLOSE_LIMIT)
         const close = first.slice(0, NEAREST_LIMIT).some(hit => hit.close)
+        const worthReading = first.filter(hit => Math.max(hit.coverage, hit.ruleCoverage) >= NEAREST_FLOOR)
         return {
             close,
             hits: close
-                ? first.filter((hit, index) => index < NEAREST_LIMIT || hit.close)
-                : first.filter(hit => Math.max(hit.coverage, hit.ruleCoverage) >= NEAREST_FLOOR).slice(0, NEAREST_LIMIT),
+                ? worthReading.filter(hit => hit.close || first.indexOf(hit) < NEAREST_LIMIT)
+                : worthReading.slice(0, NEAREST_LIMIT),
             namedCards,
         }
     }
 
-    return { entries, rank, search, namedIn }
+    return { rank, search, namedIn }
+}
+
+/**
+ * The rulings, and the search over them. The rulings are collected at once, because the page names
+ * their number before any question is asked; the index is built by the first question, which is
+ * most of the work (13 ms of the 15 in Node).
+ */
+export const buildRulingFinder = (birdCards: BirdCard[], bonusCards: BonusCard[]) => {
+    const entries = buildRulingEntries(birdCards, bonusCards)
+    let index: ReturnType<typeof buildIndex>
+    const built = () => index || (index = buildIndex(entries, birdCards, bonusCards))
+
+    return {
+        entries,
+        /** Whether a question has been asked yet, and the index built for it. */
+        get indexed(): boolean { return !!index },
+        rank: (question: string) => built().rank(question),
+        search: (question: string) => built().search(question),
+        namedIn: (question: string) => built().namedIn(question),
+    }
 }
 
 export type RulingFinder = ReturnType<typeof buildRulingFinder>

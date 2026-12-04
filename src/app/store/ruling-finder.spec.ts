@@ -2,11 +2,21 @@ import { appReducer, initialState } from './app.reducer'
 import * as appActions from './app.actions'
 import { BirdCard, BonusCard } from './app.interfaces'
 import {
-    buildRulingFinder, cardName, rulingFinder, tokens, CLOSE_LIMIT, NAMED_BOOST, NAMED_GENERAL_BOOST, NEAREST_LIMIT,
-    RulingEntry, RulingSearchResult
+    buildRulingFinder, cardName, rulingFinder, tokens, CLOSE_LIMIT, NAMED_BOOST, NAMED_GENERAL_BOOST, NEAREST_FLOOR, NEAREST_LIMIT,
+    RulingEntry, RulingHit, RulingSearchResult
 } from './ruling-finder'
 import Fixture from './ruling-finder.fixture.json'
 import DeJson from '../../assets/data/i18n/de.json'
+import DkJson from '../../assets/data/i18n/dk.json'
+import EsJson from '../../assets/data/i18n/es.json'
+import FrJson from '../../assets/data/i18n/fr.json'
+import JpJson from '../../assets/data/i18n/jp.json'
+import LtJson from '../../assets/data/i18n/lt.json'
+import NlJson from '../../assets/data/i18n/nl.json'
+import PlJson from '../../assets/data/i18n/pl.json'
+import PtJson from '../../assets/data/i18n/pt.json'
+import TrJson from '../../assets/data/i18n/tr.json'
+import UkJson from '../../assets/data/i18n/uk.json'
 
 /**
  * The closest-rulings search, held to the questions in ruling-finder.fixture.json: 70 rules questions
@@ -180,19 +190,19 @@ describe('the rulings a rules question finds', () => {
             })
         })
 
+        // The same words in both questions, so the same word score; only the first names the card.
         it('adds the same to every ruling written about the named card, whatever its words', () => {
             const avocet = finder.namedIn('American Avocet')[0]
-            const withName = finder.rank('Does the American Avocet trigger at the end of the round?').hits
-            const without = finder.rank('Does it trigger at the end of the round?').hits
+            const naming = 'Does the American Avocet trigger at the end of the round?'
+            const notNaming = 'Does the Avocet, an American one, trigger at the end of the round?'
             const ownRulings = finder.entries.filter(entry => !entry.general && entry.cards.some(card => card.id === avocet.id))
+            const score = (question: string, entry: RulingEntry) =>
+                finder.rank(question).hits.find(hit => hit.entry.key === entry.key).score
 
-            expect(ownRulings.length).toBeGreaterThan(0)
-            ownRulings.forEach(entry => {
-                const scored = withName.find(hit => hit.entry.key === entry.key)
-                const plain = without.find(hit => hit.entry.key === entry.key)
-                // The name's own words count as well, which is why this is "at least".
-                expect(scored.score - (plain ? plain.score : 0)).withContext(entry.id).toBeGreaterThanOrEqual(NAMED_BOOST)
-            })
+            expect(finder.namedIn(notNaming)).toEqual([])
+            expect(ownRulings.length).toBeGreaterThan(1)
+            ownRulings.forEach(entry =>
+                expect(score(naming, entry) - score(notNaming, entry)).withContext(entry.id).toBeCloseTo(NAMED_BOOST, 6))
         })
 
         it('moves a general ruling on that card\'s page up, and counts the card\'s name as held', () => {
@@ -212,16 +222,79 @@ describe('the rulings a rules question finds', () => {
             expect(elsewhere.score).toBeCloseTo(same(elsewhere).score, 6)
             expect(elsewhere.coverage).toBeLessThan(same(elsewhere).coverage)
         })
+
+        // Two named cards can share a word of their names. A general ruling on both their pages holds
+        // that word once. The shares below are of the question's weight, and "zzzz" is a word no
+        // ruling holds, so held / missed = share / (1 - share) gives every weight in units of zzzz.
+        it('counts a word that two named cards share once', () => {
+            const raven = finder.namedIn('Common Raven')[0]
+            const other = finder.namedIn('Chihuahuan Raven')[0]
+            const ruling = finder.entries.find(entry => entry.general && entry.name === 'Rerolling dice'
+                && entry.cards.some(card => card.id === raven.id) && entry.cards.some(card => card.id === other.id))
+            const held = (question: string) => {
+                const share = finder.rank(question).hits.find(hit => hit.entry.key === ruling.key).coverage
+                return share / (1 - share)
+            }
+
+            expect(tokens(ruling.name + ' ' + ruling.text).filter(word => ['common', 'chihuahuan', 'raven'].includes(word))).toEqual([])
+            expect(finder.namedIn('raven reroll zzzz')).toEqual([])
+            const reroll = held('reroll zzzz')
+            // Not named, "raven" is a word the ruling misses: reroll / (zzzz + raven).
+            const ravenWord = reroll / held('raven reroll zzzz') - 1
+            const both = held('Common Raven reroll zzzz') + held('Chihuahuan Raven reroll zzzz') - reroll - ravenWord
+
+            expect(ravenWord).toBeGreaterThan(0.1)
+            expect(held('Common Raven and Chihuahuan Raven reroll zzzz')).toBeCloseTo(both, 6)
+        })
+    })
+
+    // The page names the number of rulings before anybody has asked anything, and most visits to it
+    // from the list begin there. The index is most of the work and waits for a question.
+    it('collects the rulings at once, and builds the index only for the first question', () => {
+        const fresh = buildRulingFinder(birds, bonuses)
+
+        expect(fresh.entries.length).toBe(468)
+        expect(fresh.indexed).toBeFalse()
+        expect(fresh.search('Can the Bronzed Cowbird hold any eggs?').close).toBeTrue()
+        expect(fresh.indexed).toBeTrue()
     })
 
     describe('what it shows', () => {
 
+        const far = (hit: RulingHit) => Math.max(hit.coverage, hit.ruleCoverage) < NEAREST_FLOOR
+
         it('lists the first three and any further close ruling among the first ten', () => {
-            const page = finder.search('Does Canvasback count for Anatomist?')
-            const ranked = finder.rank('Does Canvasback count for Anatomist?').hits.slice(0, CLOSE_LIMIT)
+            const question = 'Does Canvasback count for Anatomist?'
+            const page = finder.search(question)
+            const ranked = finder.rank(question).hits
+
             expect(page.close).toBeTrue()
-            expect(page.hits).toEqual(ranked.filter((hit, index) => index < NEAREST_LIMIT || hit.close))
-            expect(page.hits.length).toBeLessThanOrEqual(CLOSE_LIMIT)
+            expect(ranked.slice(0, NEAREST_LIMIT).some(far)).toBeFalse()
+            expect(page.hits.slice(0, NEAREST_LIMIT)).toEqual(ranked.slice(0, NEAREST_LIMIT))
+            // Past the third, only close rulings, and every close one of the first ten, in their order.
+            const further = page.hits.slice(NEAREST_LIMIT)
+            expect(further.length).toBeGreaterThan(0)
+            expect(further.every(hit => hit.close)).toBeTrue()
+            expect(further).toEqual(ranked.slice(NEAREST_LIMIT, CLOSE_LIMIT).filter(hit => hit.close))
+            expect(ranked.slice(NEAREST_LIMIT, CLOSE_LIMIT).some(hit => !hit.close)).toBeTrue()
+        })
+
+        // One ruling settles this, and the next two share a word or two with it ("tailed"). Under
+        // "the closest rulings" they would read as if they had something to say about the eagle.
+        it('leaves a ruling that shares next to nothing off a close page, even among its first three', () => {
+            const question = 'Is over 65cm on the Wedge-tailed Eagle a misprint?'
+            const page = finder.search(question)
+            const ranked = finder.rank(question).hits
+
+            expect(ranked.slice(1, NEAREST_LIMIT).every(far)).toBeTrue()
+            expect(page.close).toBeTrue()
+            expect(page.hits).toEqual(ranked.slice(0, 1))
+            expect(cardName(page.hits[0].entry.cards[0])).toBe('Wedge-Tailed Eagle')
+        })
+
+        it('never shows such a ruling for any question of the fixture', () => {
+            [...Fixture.answered, ...Fixture.unanswered, ...Fixture.limits].forEach(item =>
+                expect(finder.search(item.question).hits.some(far)).withContext(item.question).toBeFalse())
         })
 
         it('finds the cards of a ruling filed under several, and none for a general ruling that reaches none', () => {
@@ -242,34 +315,115 @@ describe('the rulings a rules question finds', () => {
     })
 
     describe('in another language', () => {
-        const german = appReducer(initialState, appActions.setLanguage({
-            payload: DeJson, language: 'de', expansion: initialState.expansion,
-        } as any))
-        const germanFinder = rulingFinder(german.birdCards, german.bonusCards)
-        const germanCards: (BirdCard | BonusCard)[] = [...german.birdCards, ...german.bonusCards]
-        const name = (id: number) => cardName(germanCards.find(card => card.id === id))
+        const translate = (payload: any, language: string) => {
+            const state = appReducer(initialState,
+                appActions.setLanguage({ payload, language, expansion: initialState.expansion } as any))
+            const cards: (BirdCard | BonusCard)[] = [...state.birdCards, ...state.bonusCards]
+            return {
+                birds: state.birdCards, bonuses: state.bonusCards, finder: rulingFinder(state.birdCards, state.bonusCards),
+                card: (id: number) => cards.find(card => card.id === id),
+            }
+        }
+        const english = new Map([...birds, ...bonuses].map((card): [number, string] => [card.id, cardName(card)]))
+        const id = (name: string) => finder.namedIn(name)[0].id
+        const german = translate(DeJson, 'de')
+        const germanFinder = german.finder
+        // A page as a reader sees it: the rulings in order, and whether they are called close. Not by
+        // `key`, which is a place in a corpus that every language sorts by its own card names.
+        const shown = (page: RulingSearchResult) =>
+            ({ close: page.close, rulings: page.hits.map(hit => `${hit.entry.id} ${hit.entry.text}`) })
 
         it('still finds a ruling by the card\'s English name, and shows the card under its translated one', () => {
             const page = germanFinder.search('Can the Bronzed Cowbird hold any eggs?')
             expect(page.close).toBeTrue()
             expect(page.hits[0].entry.id).toBe('20190718')
-            expect(page.hits[0].entry.cards.map(cardName)).toEqual([name(page.hits[0].entry.cards[0].id)])
-            expect(cardName(page.hits[0].entry.cards[0])).not.toBe('Bronzed Cowbird')
+            expect(page.hits[0].entry.cards.map(cardName)).toEqual(['Rotaugen-Kuhstärling'])
         })
 
-        it('knows the card by its translated name too', () => {
-            const cowbird = german.birdCards.find(card => card.id === finder.namedIn('Bronzed Cowbird')[0].id)
-            expect(germanFinder.namedIn(`${cardName(cowbird)} eggs`).map(card => card.id)).toEqual([cowbird.id])
+        it('reads a card named in the language in use as its English name', () => {
+            expect(cardName(german.card(id('Common Raven')))).toBe('Kolkrabe')
+            expect(germanFinder.namedIn('Kolkrabe').map(card => card.id)).toEqual([id('Common Raven')])
+            // The name alone, the name in a question, and with the plural and the case of a sentence.
+            const pairs = [
+                ['Kolkrabe', 'Common Raven'],
+                ['Can the Kolkrabe use its power twice?', 'Can the Common Raven use its power twice?'],
+                ['do two kolkrabes each cache food', 'do two common ravens each cache food'],
+                ['Does the Rotaugen-Kuhstärling hold eggs?', 'Does the Bronzed Cowbird hold eggs?'],
+            ]
+            pairs.forEach(([local, inEnglish]) =>
+                expect(shown(germanFinder.search(local))).withContext(local).toEqual(shown(germanFinder.search(inEnglish))))
+            // The name alone shows the card's own rulings first, and calls them close.
+            const page = germanFinder.search('Kolkrabe')
+            const own = page.hits.filter(hit => !hit.entry.general && hit.entry.cards.some(card => card.id === id('Common Raven')))
+            expect(page.close).toBeTrue()
+            expect(own.length).toBe(2)
+            expect(page.hits.slice(0, 2)).toEqual(own)
         })
 
-        it('ranks an English question the same as in English', () => {
-            Fixture.answered.slice(0, 20).forEach(item => expect(
-                germanFinder.rank(item.question).hits.slice(0, 3).map(hit => hit.entry.id)
-            ).withContext(item.question).toEqual(finder.rank(item.question).hits.slice(0, 3).map(hit => hit.entry.id)))
+        // A translated name that is a word the rulings use is that word, not the card: "Star" is the
+        // Common Starling in German and "Keep" the Brambling in Dutch.
+        it('does not take a word of the rules for a card', () => {
+            const dutch = translate(NlJson, 'nl')
+            expect(cardName(german.card(id('Common Starling')))).toBe('Star')
+            expect(cardName(dutch.card(id('Brambling')))).toBe('Keep')
+
+            expect(germanFinder.namedIn('Is a star nest wild?')).toEqual([])
+            expect(shown(germanFinder.search('Is a star nest wild?'))).toEqual(shown(finder.search('Is a star nest wild?')))
+            expect(dutch.finder.namedIn('Do I keep tucked cards at the end?')).toEqual([])
+            // Unless it is a word of the card's own English name.
+            expect(cardName(german.card(id('Eastern Rosella')))).toBe('Rosella')
+            expect(germanFinder.namedIn('Rosella').map(card => card.id)).toEqual([id('Eastern Rosella')])
         })
+
+        it('knows a name in another script, and takes none of its letters for an English word', () => {
+            const ukrainian = translate(UkJson, 'uk')
+            const japanese = translate(JpJson, 'jp')
+            const avocet = id('American Avocet')
+
+            // One letter of this name is Latin: it used to be the whole name, and every "a" the card.
+            expect(cardName(ukrainian.card(avocet))).toMatch(/\ba/)
+            expect(ukrainian.finder.namedIn('Can a bird lay an egg as a power?')).toEqual([])
+            expect(ukrainian.finder.namedIn(`${cardName(ukrainian.card(avocet))} eggs`).map(card => card.id)).toEqual([avocet])
+            expect(shown(ukrainian.finder.search(cardName(ukrainian.card(avocet))))).toEqual(shown(finder.search('American Avocet')))
+
+            const myna = id('Common Myna')
+            expect(cardName(japanese.card(myna))).not.toMatch(/[a-z]/i)
+            expect(japanese.finder.namedIn(cardName(japanese.card(myna))).map(card => card.id)).toEqual([myna])
+            expect(shown(japanese.finder.search(`Can the ${cardName(japanese.card(myna))} copy a brown power?`)))
+                .toEqual(shown(finder.search('Can the Common Myna copy a brown power?')))
+        })
+
+        // Every language file the site ships. The first number is the cards with rulings of their
+        // own whose page is the same asked by their translated name as by their English one, of 284:
+        // the rest are a name two cards share in that file, a name left to the rules ("Star"), and
+        // the Bird Feeder bonus card, which in English is the card only beside the word "bonus".
+        const languages: [string, any, number][] = [
+            ['de', DeJson, 282], ['dk', DkJson, 283], ['es', EsJson, 283], ['fr', FrJson, 283], ['jp', JpJson, 284], ['lt', LtJson, 282],
+            ['nl', NlJson, 283], ['pl', PlJson, 283], ['pt', PtJson, 283], ['tr', TrJson, 284], ['uk', UkJson, 284],
+        ]
+        languages.forEach(([language, payload, sameByName]) => describe(`(${language})`, () => {
+            const site = translate(payload, language)
+
+            it('shows the same page as in English for every question of the fixture', () => {
+                [...Fixture.answered, ...Fixture.unanswered, ...Fixture.limits].forEach(item =>
+                    expect(shown(site.finder.search(item.question))).withContext(item.question)
+                        .toEqual(shown(finder.search(item.question))))
+            })
+
+            it(`shows the same page for a card by its translated name as by its English one, for at least ${sameByName} of 284`, () => {
+                const withOwnRulings = new Set(site.finder.entries.filter(entry => !entry.general)
+                    .flatMap(entry => entry.cards.map(card => card.id)))
+                const ask = (name: string) => site.finder.search(`Can the ${name.replace(/\[[^\]]*\]\s*/g, '')} use its power twice?`)
+                const same = Array.from(withOwnRulings).filter(card =>
+                    JSON.stringify(shown(ask(cardName(site.card(card))))) === JSON.stringify(shown(ask(english.get(card)))))
+
+                expect(withOwnRulings.size).toBe(284)
+                expect(same.length).toBeGreaterThanOrEqual(sameByName)
+            })
+        }))
 
         it('is built once per set of cards', () => {
-            expect(rulingFinder(german.birdCards, german.bonusCards)).toBe(germanFinder)
+            expect(rulingFinder(german.birds, german.bonuses)).toBe(germanFinder)
             expect(rulingFinder(birds, bonuses)).toBe(rulingFinder(birds, bonuses))
             expect(rulingFinder(birds, bonuses)).not.toBe(germanFinder)
         })
