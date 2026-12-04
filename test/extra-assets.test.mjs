@@ -1,4 +1,6 @@
-// The contract between the art packs on disk and src/assets/data/extra-assets.json.
+// The contract between the art packs on disk and their index: src/assets/data/extra-assets.json
+// for the packs the site has, and src/ai-pack/pictures.json for the pack that only a local build
+// has (the site ships neither that index nor its pictures; test/ai-pack.test.mjs holds it to that).
 //
 // getBirdSilhouette() in the bird and hummingbird cards loads a pack's image only for
 // an id the index lists, and falls back to the silhouette otherwise. So the two can
@@ -19,7 +21,10 @@ import { fileURLToPath } from 'node:url'
 const root = fileURLToPath(new URL('../', import.meta.url))
 const cards = join(root, 'src/assets/cards')
 const indexPath = join(root, 'src/assets/data/extra-assets.json')
-const index = JSON.parse(readFileSync(indexPath, 'utf8'))
+const localIndexPath = join(root, 'src/ai-pack/pictures.json')
+const publicIndex = JSON.parse(readFileSync(indexPath, 'utf8'))
+const localIndex = JSON.parse(readFileSync(localIndexPath, 'utf8'))
+const index = { ...publicIndex, ...localIndex }
 
 // Every cards/birds-<pack> directory is an art pack; cards/birds itself is the default.
 const packsOnDisk = readdirSync(cards)
@@ -33,6 +38,7 @@ const idsOnDisk = pack => readdirSync(join(cards, `birds-${pack}`))
 
 test('every art pack on disk has an index entry, and every index entry a directory', () => {
     assert.deepEqual(Object.keys(index).sort(), packsOnDisk)
+    assert.deepEqual(Object.keys(publicIndex).filter(pack => pack in localIndex), [], 'a pack is in both indexes')
 })
 
 for (const pack of packsOnDisk) {
@@ -61,15 +67,17 @@ const hasJq = (() => {
     }
 })()
 
-test('scripts/images/index-extra-assets.sh regenerates the committed index unchanged',
+test('scripts/images/index-extra-assets.sh regenerates both committed indexes unchanged',
     { skip: !hasJq && !process.env.CI && 'jq is not installed' }, () => {
         const dir = mkdtempSync(join(tmpdir(), 'extra-assets-'))
         try {
             const out = join(dir, 'extra-assets.json')
-            execFileSync(join(root, 'scripts/images/index-extra-assets.sh'), [out], { cwd: dir })
+            const localOut = join(dir, 'pictures.json')
+            execFileSync(join(root, 'scripts/images/index-extra-assets.sh'), [out, localOut], { cwd: dir })
             // Compared as text with line endings normalized, so key order counts too.
             const lf = path => readFileSync(path, 'utf8').replace(/\r\n/g, '\n')
             assert.equal(lf(out), lf(indexPath))
+            assert.equal(lf(localOut), lf(localIndexPath))
         } finally {
             rmSync(dir, { recursive: true, force: true })
         }

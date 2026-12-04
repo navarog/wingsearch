@@ -11,6 +11,7 @@ import { FormControl } from '@angular/forms'
 import { MatAutocompleteSelectedEvent, MatAutocompleteTrigger } from '@angular/material/autocomplete'
 import { hasModifierKey } from '@angular/cdk/keycodes'
 import { CookiesService } from '../cookies.service'
+import { LOCAL_PACKS } from '../store/local-packs'
 import { MatDialog } from '@angular/material/dialog'
 import { LanguageDialogComponent } from './language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
@@ -75,7 +76,7 @@ export class SearchComponent implements OnInit {
   readonly assetPacks = [
     { value: 'silhouette', display: 'Silhouettes' },
     { value: 'robbie', display: 'Robbie\'s birds' },
-    { value: 'diffusion', display: 'Stable Diffusion'}
+    ...LOCAL_PACKS, // packs that only a local build has; the public site has none (store/local-packs.ts)
   ]
 
   // The form as a first visit shows it; the constructor puts the address's view in its place.
@@ -177,7 +178,23 @@ export class SearchComponent implements OnInit {
   ngOnInit(): void {
     this.canFitStats = window.innerWidth >= 600
     this.bonusControl.valueChanges.subscribe(() => this.onBonusChange())
-    this.assetPack = this.cookies.getCookie('assetPack') || this.assetPack
+    const stored = this.cookies.getCookie('assetPack')
+    if (this.assetPacks.some(pack => pack.value === stored))
+      this.assetPack = stored
+    else if (stored)
+      this.forgetAssetPack()
+  }
+
+  // A stored choice of a pack this build does not have: the public site once offered a pack that
+  // only a local build has now. The visitor is back on the default display, in the store as well,
+  // and the choice is taken away. The select wrote it on the folder of the list's address, which
+  // is the base path; a visit that starts at a card's address is in another folder, so the cookie
+  // is deleted on both. Taking a stored value away needs no answer to the cookie question.
+  private forgetAssetPack() {
+    const base = new URL('.', document.baseURI).pathname.replace(/(?<=.)\/$/, '')
+    this.cookies.deleteCookie('assetPack', true)
+    this.cookies.setCookie('assetPack', '', -1, true, base)
+    this.store.dispatch(changeAssetPack({ assetPack: this.assetPack }))
   }
 
   onQueryChange() {
