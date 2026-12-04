@@ -529,9 +529,9 @@ button {
     left: 50%;
     bottom: -7px;
     width: min(40%, 28px);
-    height: 3px;
+    // A border and not a background: a forced-colours mode keeps a border and paints no background.
+    border-top: 3px solid #666666;
     border-radius: 2px;
-    background-color: #666666;
     transform: translateX(-50%);
     pointer-events: none;
 }

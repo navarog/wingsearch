@@ -165,9 +165,10 @@ where a bird has one value (the first click keeps what was clicked, the next one
 away, the last one off shows everything, and the beaks with neither list the birds whose beak
 points neither way), walks a food through its three states, and switches a promo pack off and on
 with one click each. It checks what a row shows (a mark under what is picked, the rest faint, the
-packs marked from the start), the way back at the end of each filtering row and that it moves
-nothing, the keyboard (Tab to every button, Space and Enter, the focus after the way back), what a
-screen reader is told (a named group, each button's name, and "pressed" of exactly the buttons
+packs marked from the start, and the mark still there in a forced-colours mode), the way back at
+the end of each filtering row and that it moves nothing, the keyboard (Tab to every button, Space
+and Enter, the focus after the way back), what a screen reader is told (a named group, each
+button's name, and "pressed" of exactly the buttons
 that carry the mark, so of none in a row that shows everything), and the
 address: what the clicks write, a reload, Back and Forward, and addresses as the site wrote them
 before the click changed, which must open the lists they opened then. The last group is a first

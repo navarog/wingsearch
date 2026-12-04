@@ -57,9 +57,10 @@ const faint = async (page: Page, names: string[]) => {
 }
 
 /** Whether the button carries the mark of a value that is switched on (a bar under it). */
+// The bar is a border: a forced-colours mode paints no background of the page's own.
 const marked = (target: Locator) => target.evaluate(el => {
   const mark = getComputedStyle(el, '::after')
-  return mark.content !== 'none' && parseFloat(mark.height) > 0
+  return mark.content !== 'none' && mark.borderTopStyle === 'solid' && parseFloat(mark.borderTopWidth) > 0
 })
 const markedOf = async (page: Page, names: string[]) => {
   const on: string[] = []
@@ -299,12 +300,32 @@ test('a look at a row says what is in the list: the picked values are marked and
   // The mark is under its button, inside the room between this row and the next.
   const mark = await button(page, 'yellow power').evaluate(el => {
     const style = getComputedStyle(el, '::after')
-    return { below: -parseFloat(style.bottom), height: parseFloat(style.height), width: parseFloat(style.width) }
+    return { below: -parseFloat(style.bottom), height: parseFloat(style.borderTopWidth), width: parseFloat(style.width) }
   })
   expect(mark.height).toBe(3)
   expect(mark.below).toBeGreaterThan(mark.height)
   expect(mark.below).toBeLessThan(12)
   expect(mark.width).toBeGreaterThan(10)
+})
+
+// Windows' high-contrast themes, and any other forced-colours mode, paint the page's backgrounds in
+// the theme's own colour, so a bar drawn as a background was not there at all. A border is kept.
+test('the mark of a picked value shows in a forced-colours mode', async ({ page }) => {
+  await page.emulateMedia({ forcedColors: 'active' })
+  await openPanel(page)
+  expect(await page.evaluate(() => matchMedia('(forced-colors: active)').matches)).toBe(true)
+
+  await button(page, 'yellow power').click()
+  await expect.poll(() => markedOf(page, POWER_NAMES)).toEqual(['yellow power'])
+
+  const drawn = await button(page, 'yellow power').evaluate(el => {
+    const mark = getComputedStyle(el, '::after')
+    return { bar: mark.borderTopColor, thick: mark.borderTopWidth, behind: getComputedStyle(el.closest('mat-expansion-panel')).backgroundColor }
+  })
+  expect(drawn.thick).toBe('3px')
+  expect(drawn.bar, 'the bar is not in the colour of what is behind it').not.toBe(drawn.behind)
+  // A switched-on promo pack has the same bar.
+  await expect.poll(() => markedOf(page, PACKS)).toEqual(PACKS)
 })
 
 test('nothing in the panel moves when a way back comes or goes', async ({ page }, testInfo) => {
