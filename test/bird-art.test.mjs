@@ -156,6 +156,12 @@ test('the credit file is the index: its keys are the cards that have a picture, 
   assert.deepEqual(Object.keys(file.pictures).sort(), pictures.sort())
 })
 
+test('the README says, where it names the repository\'s licence, that the pack\'s pictures are not under it', () => {
+  const licence = readFileSync(join(root, 'README.md'), 'utf8').split(/^## License$/m)[1] ?? ''
+  assert.match(licence, /src\/assets\/cards\/birds-community\b[^.]*\bnot under it\./)
+  assert.ok(licence.includes('src/assets/data/community-art.json'), 'it names the file that has each picture\'s licence')
+})
+
 test('a pack with a picture holds together, and each kind of break is found', async t => {
   const dir = checkout(t)
   const picture = webp()
