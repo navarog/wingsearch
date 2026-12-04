@@ -53,6 +53,8 @@ import { RulingSourcePipe } from './ruling-source.pipe'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
+import { RulingFinderComponent } from './ruling-finder/ruling-finder.component'
+import { RulingFinderLinkComponent } from './ruling-finder/ruling-finder-link.component'
 import { LenientUrlSerializer, ViewUrlStrategy } from './view-url-strategy'
 import { SitePlatformLocation } from './browser-history'
 
@@ -82,6 +84,8 @@ import { SitePlatformLocation } from './browser-history'
     FitTextDirective,
     SafePipe,
     SpeciesLinksComponent,
+    RulingFinderComponent,
+    RulingFinderLinkComponent,
   ],
   imports: [
     BrowserModule,
