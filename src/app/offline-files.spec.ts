@@ -38,31 +38,41 @@ describe('keepLoadedFilesOffline', () => {
     `${SITE}preview/assets/11.jpg`,
   ]
 
+  /** A file as the browser reports it: its address and when the page asked for it. */
+  interface Loaded { name: string, startTime: number }
+
   /**
    * `reported` is what the browser has told the observer by the time the worker takes control,
-   * `pending` what it has measured and not yet delivered (takeRecords() hands that over).
+   * `pending` what it has measured and not yet delivered (takeRecords() hands that over). All of
+   * those were asked for at 0 on the page's clock; `clock.now` is what that clock reads, and
+   * `observers[0].report()` is the browser reporting a file later on.
    */
   function fakeWindow({
     fontsReady = Promise.resolve() as Promise<unknown>, reported = entries, pending = [] as string[], baseURI = SITE
   } = {}) {
     const workers = new EventTarget()
     const fetch = jasmine.createSpy('fetch').and.returnValue(Promise.resolve(new Response('')))
+    const clock = { now: 1000 }
     const observers: FakeObserver[] = []
+    const asked = (names: string[]): Loaded[] => names.map(name => ({ name, startTime: 0 }))
     class FakeObserver {
       connected = false
-      constructor(private callback: (list: { getEntries: () => { name: string }[] }) => void) {
+      constructor(private callback: (list: { getEntries: () => Loaded[] }) => void) {
         observers.push(this)
       }
       observe(options: PerformanceObserverInit) {
         expect(options).toEqual({ type: 'resource', buffered: true })
         this.connected = true
-        this.callback({ getEntries: () => reported.map(name => ({ name })) })
+        this.callback({ getEntries: () => asked(reported) })
       }
       takeRecords() {
-        return this.connected ? pending.map(name => ({ name })) : []
+        return this.connected ? asked(pending) : []
       }
       disconnect() {
         this.connected = false
+      }
+      report(...files: Loaded[]) {
+        if (this.connected) this.callback({ getEntries: () => files })
       }
     }
     const win = {
@@ -70,11 +80,11 @@ describe('keepLoadedFilesOffline', () => {
       // `<base href="/wingsearch/">` makes this the site's folder on every address of the site.
       document: { baseURI, fonts: { ready: fontsReady } },
       // The browser's own list keeps the first 250 files and drops the rest.
-      performance: { getEntriesByType: () => reported.slice(0, 250).map(name => ({ name })) },
+      performance: { getEntriesByType: () => reported.slice(0, 250).map(name => ({ name })), now: () => clock.now },
       PerformanceObserver: FakeObserver,
       fetch,
     } as unknown as Window & typeof globalThis
-    return { win, workers, fetch, observers }
+    return { win, workers, fetch, observers, clock }
   }
 
   // The handler awaits document.fonts.ready; this is after that.
@@ -144,16 +154,53 @@ describe('keepLoadedFilesOffline', () => {
     expect(fetch.calls.allArgs()).toEqual([...pictures, JOST].map(url => [url]))
   })
 
-  it('stops listening once the files are handed over, and hands the same ones to a later worker', async () => {
-    const { win, workers, fetch, observers } = fakeWindow()
+  // A picture the page asked for before the worker was there, and that had not arrived when the
+  // worker took control: its request did not pass through the worker, and the browser reports a
+  // file only when it has arrived. On a slow connection that was most of the first screen's birds.
+  it('asks for a file that was still arriving when the worker took control, once it has arrived', async () => {
+    const arriving = `${SITE}assets/cards/birds/12.webp`
+    const { win, workers, fetch, observers, clock } = fakeWindow()
     keepLoadedFilesOffline(win)
+    clock.now = 1000
+    workers.dispatchEvent(new Event('controllerchange'))
+    await settled()
+    expect(fetch).toHaveBeenCalledTimes(KEPT.length)
+    clock.now = 3000
+    observers[0].report({ name: arriving, startTime: 400 }, { name: `${SITE}main-ABC.js`, startTime: 400 })
+    expect(fetch.calls.allArgs().slice(KEPT.length)).toEqual([[arriving]])
+    // The request this made for it is reported too, and so is the page's next one: neither is asked for again.
+    observers[0].report({ name: arriving, startTime: 3000 }, { name: arriving, startTime: 400 })
+    expect(fetch).toHaveBeenCalledTimes(KEPT.length + 1)
+  })
+
+  it('leaves alone a file that was asked for after the worker took control: that request passed through it', async () => {
+    const { win, workers, fetch, observers, clock } = fakeWindow()
+    keepLoadedFilesOffline(win)
+    clock.now = 1000
+    workers.dispatchEvent(new Event('controllerchange'))
+    await settled()
+    clock.now = 3000
+    const [atOnce, later] = [`${SITE}assets/cards/birds/13.webp`, `${SITE}assets/cards/birds/14.webp`]
+    observers[0].report({ name: atOnce, startTime: 1000 }, { name: later, startTime: 2500 })
+    expect(fetch).toHaveBeenCalledTimes(KEPT.length)
+  })
+
+  it('hands the same files to a later worker, with the ones that arrived late', async () => {
+    const arriving = `${SITE}assets/cards/birds/12.webp`
+    const { win, workers, fetch, observers, clock } = fakeWindow()
+    keepLoadedFilesOffline(win)
+    workers.dispatchEvent(new Event('controllerchange'))
+    await settled()
+    observers[0].report({ name: arriving, startTime: 400 })
     expect(observers.map(observer => observer.connected)).toEqual([true])
+    fetch.calls.reset()
+    clock.now = 60_000
     workers.dispatchEvent(new Event('controllerchange'))
     await settled()
-    expect(observers.map(observer => observer.connected)).toEqual([false])
-    workers.dispatchEvent(new Event('controllerchange'))
-    await settled()
-    expect(fetch.calls.allArgs()).toEqual([...KEPT, ...KEPT].map(url => [url]))
+    expect(fetch.calls.allArgs()).toEqual([...KEPT, arriving].map(url => [url]))
+    // What was asked for before this worker took control did not pass through it either.
+    observers[0].report({ name: `${SITE}assets/cards/birds/15.webp`, startTime: 59_000 })
+    expect(fetch.calls.allArgs().slice(KEPT.length + 1)).toEqual([[`${SITE}assets/cards/birds/15.webp`]])
   })
 
   it('does not mind a file that cannot be fetched', async () => {

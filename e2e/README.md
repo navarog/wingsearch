@@ -69,7 +69,17 @@ Then the pictures, and here the page is loaded without a connection. After one v
 the connection is cut and the page loaded again: the first screen, the open filter panel and a
 card opened from the list must come back with no failed request, no picture without a width of
 its own (which is what the browser draws as a broken picture), no font that failed to load, and
-the birds of the first screen answered by the worker. The second test registers the worker from
+the birds of the first screen answered by the worker. With the panel open the tiles are below
+the screen, so the test scrolls to the first one before it clicks, as a visitor has to. On the
+desktop screen that is far enough down for the list to make its next 18 cards ready, below the
+screen. No visit has shown those, so requests for their birds are the one kind that may fail
+there (the second test is about what such a card looks like). The scroll is a step of its own
+because a click alone scrolls too, and its dialog then pins the page: whether the list had heard
+of the scroll by then, and so asked for those birds, differed from run to run. It had when what
+Playwright does between the scroll and the click, a snapshot of the page for its trace above all,
+took longer than a frame, and the test then failed on pictures nobody had on screen.
+
+The second test registers the worker from
 a page that does not start the app, so that the worker has only what it fetched by itself (the
 `first-screen-pictures` group as well as the fonts and the page): those files must be exactly
 the ones `ngsw.json` lists, none of them a bird picture, a link-preview picture, a card's page
@@ -77,9 +87,9 @@ or card data, and the worker must not have asked the server for one either. Then
 connection, the same first screen, panel and card must be whole, with the birds' own pictures
 the only thing missing, and nothing broken in their place. The guard still applies: a test
 names the requests it expects to fail (`guard.mayFail`), which are the species links' list
-under an opened card, the worker's own look for a new version, and in the second test the
-birds. A cut connection is checked, not assumed: a file the worker does not keep is asked for
-and must not arrive.
+under an opened card, the worker's own look for a new version, and the birds: in the first
+test those of cards the visit did not show, in the second all of them. A cut connection is
+checked, not assumed: a file the worker does not keep is asked for and must not arrive.
 
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid, follows a link in one
 of its rulings to another card and walks the history: bird to bird, bird to bonus card, from a card
