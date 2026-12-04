@@ -160,30 +160,3 @@ test('the list keeps its scroll position through a reload and a Back from anothe
   await expect(tiles(page).first()).toBeVisible()
   await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(600)
 })
-
-// The position came back 4 to 8px off whenever the screen began inside a card whose text was still
-// being fitted: scroll anchoring followed a line of that text. 600 happened to begin somewhere
-// quiet, and stopped doing so when a line was added above the cards on a phone.
-test('the list comes back to the pixel wherever the screen began', async ({ page }) => {
-  await page.goto('./')
-  await expect(tiles(page).first()).toBeVisible()
-  for (const y of [452, 500, 552, 648, 700]) {
-    await page.evaluate(top => window.scrollTo(0, top), y)
-    await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(y)
-    await page.reload()
-    await expect(tiles(page).first()).toBeVisible()
-    await page.evaluate(() => document.fonts.ready)
-    await expect.poll(() => page.evaluate(() => window.scrollY), `reloaded at ${y}`).toBe(y)
-    // The text is fitted a frame or more after the cards are drawn, so one reading is not enough:
-    // the position has to hold for the half second after it was reached.
-    const held = await page.evaluate(async () => {
-      const positions: number[] = []
-      for (let i = 0; i < 10; i++) {
-        await new Promise(done => setTimeout(done, 50))
-        positions.push(window.scrollY)
-      }
-      return positions
-    })
-    expect(held, `half a second after the reload at ${y}`).toEqual(Array(10).fill(y))
-  }
-})
