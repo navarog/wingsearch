@@ -145,4 +145,126 @@ describe('SearchComponent template', () => {
     expect(fixture.componentInstance.query.fanArt).toBe(true)
     expect(event.defaultPrevented).toBe(true)
   })
+
+  // The search field and its clear button are inside the panel's header, and the header opens or
+  // closes the panel on every Enter and Space keydown that reaches it, cancelling the key as it
+  // does. A cancelled key is one the browser does nothing with: no space typed, no button pressed.
+  describe('keys in the panel header', () => {
+    let header: HTMLElement
+    let input: HTMLInputElement
+
+    // With the keyCode a browser sends, because that is what the header reads.
+    const keydown = (target: HTMLElement, key: 'Enter' | ' ', init: KeyboardEventInit = {}) => {
+      const event = new KeyboardEvent('keydown', {
+        key, keyCode: key === 'Enter' ? 13 : 32, cancelable: true, bubbles: true, ...init
+      })
+      target.dispatchEvent(event)
+      fixture.detectChanges()
+      return event
+    }
+    const expanded = () => header.getAttribute('aria-expanded')
+    const clearButton = () => {
+      input.value = 'osprey'
+      input.dispatchEvent(new Event('input'))
+      fixture.detectChanges()
+      return fixture.nativeElement.querySelector('mat-panel-title button[aria-label="Clear"]') as HTMLElement
+    }
+    const mainPointerIsAFinger = () => {
+      const matchMedia = window.matchMedia.bind(window)
+      spyOn(window, 'matchMedia').and.callFake((query: string) =>
+        query === '(pointer: coarse)' ? { matches: true } as MediaQueryList : matchMedia(query))
+    }
+
+    beforeEach(() => {
+      header = fixture.nativeElement.querySelector('mat-expansion-panel-header')
+      input = fixture.nativeElement.querySelector('mat-panel-title input')
+    })
+
+    it('leaves the panel closed on Enter in the search field', () => {
+      const event = keydown(input, 'Enter')
+
+      expect(expanded()).toBe('false')
+      expect(event.defaultPrevented).toBe(false)
+    })
+
+    it('leaves the panel open on Enter in the search field', () => {
+      header.click()
+      fixture.detectChanges()
+      expect(expanded()).toBe('true')
+
+      keydown(input, 'Enter')
+
+      expect(expanded()).toBe('true')
+    })
+
+    it('leaves Space in the search field to type a space', () => {
+      const event = keydown(input, ' ')
+
+      expect(expanded()).toBe('false')
+      expect(event.defaultPrevented).toBe(false)
+    })
+
+    it('leaves Enter and Space on the clear button to press the button', () => {
+      const clear = clearButton()
+
+      for (const key of ['Enter', ' '] as const) {
+        const event = keydown(clear, key)
+
+        expect(expanded()).toBe('false')
+        expect(event.defaultPrevented).toBe(false)
+      }
+    })
+
+    it('still opens and closes the panel on Enter, on Space and on a click on the header itself', () => {
+      expect(keydown(header, 'Enter').defaultPrevented).toBe(true)
+      expect(expanded()).toBe('true')
+
+      expect(keydown(header, ' ').defaultPrevented).toBe(true)
+      expect(expanded()).toBe('false')
+
+      header.click()
+      fixture.detectChanges()
+      expect(expanded()).toBe('true')
+    })
+
+    it('keeps the focus in the field on Enter where the main pointer is a mouse', () => {
+      input.focus()
+      keydown(input, 'Enter')
+
+      expect(document.activeElement).toBe(input)
+    })
+
+    // A phone: giving up the focus is what puts the on-screen keyboard away.
+    it('gives up the focus on Enter where the main pointer is a finger', () => {
+      mainPointerIsAFinger()
+      input.focus()
+      keydown(input, 'Enter')
+
+      expect(document.activeElement).not.toBe(input)
+      expect(expanded()).toBe('false')
+    })
+
+    it('keeps the focus on Space, and on an Enter that belongs to an input method', () => {
+      mainPointerIsAFinger()
+      input.focus()
+
+      keydown(input, ' ')
+      expect(document.activeElement).toBe(input)
+
+      keydown(input, 'Enter', { isComposing: true, keyCode: 229 })
+      expect(document.activeElement).toBe(input)
+
+      keydown(input, 'Enter', { keyCode: 229 })
+      expect(document.activeElement).toBe(input)
+    })
+
+    it('keeps the focus on the clear button when Enter presses it', () => {
+      mainPointerIsAFinger()
+      const clear = clearButton()
+      clear.focus()
+      keydown(clear, 'Enter')
+
+      expect(document.activeElement).toBe(clear)
+    })
+  })
 })

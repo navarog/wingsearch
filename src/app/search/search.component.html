@@ -1,15 +1,15 @@
 <mat-expansion-panel (window:resize)="onResize()">
   <mat-expansion-panel-header collapsedHeight="84px" expandedHeight="84px">
     <mat-panel-title>
-      <mat-form-field appAnalyticsEvent="Main search" appearance="fill" (click)="$event.stopPropagation()">
+      <mat-form-field appAnalyticsEvent="Main search" appearance="fill" (click)="$event.stopPropagation()"
+        (keydown)="onKeyDown($event)">
         <mat-label>
           <picture>
             <img class="input-image" src="assets/icons/png/flocking.webp" alt="flocking" aria-hidden="true">
           </picture>
           Search birds and bonus cards
         </mat-label>
-        <input matInput autocomplete="off" [(ngModel)]='query.main' (ngModelChange)="onQueryChange()"
-          (keydown)="onKeyDown($event)">
+        <input matInput autocomplete="off" [(ngModel)]='query.main' (ngModelChange)="onQueryChange()">
         @if (query.main) {
           <button mat-icon-button matSuffix aria-label="Clear"
             (click)="query.main=''; onQueryChange()">

@@ -290,9 +290,23 @@ export class SearchComponent implements OnInit {
     this.store.dispatch(bonusCardSearch({ bonus: this.query.bonus, bonusfield: this.bonusControl.value, expansion: this.query.expansion }))
   }
 
+  // The search field and its clear button sit inside the panel's header, and the header opens or
+  // closes the panel on every Enter and Space keydown that reaches it (and cancels the key, so
+  // the clear button never cleared). Both keys stop at the field, as its clicks do: Space types
+  // a space, Enter has nothing to start because the list already follows the typing, and on the
+  // clear button they press the button.
   onKeyDown(event: KeyboardEvent) {
-    if (event.key === ' ') {
-      event.stopPropagation()
+    if (event.key !== ' ' && event.key !== 'Enter') {
+      return
+    }
+    event.stopPropagation()
+    // Where the main pointer is a finger, an on-screen keyboard lies over the list, and its
+    // Enter key means "show me": the field gives up the focus, which puts the keyboard away.
+    // Not for an Enter that belongs to an input method, where it picks a candidate: that one
+    // is marked as composing, or carries keyCode 229.
+    if (event.key === 'Enter' && event.target instanceof HTMLInputElement && !event.isComposing
+      && event.keyCode !== 229 && window.matchMedia('(pointer: coarse)').matches) {
+      event.target.blur()
     }
   }
 
