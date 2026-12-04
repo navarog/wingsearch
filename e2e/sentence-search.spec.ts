@@ -1,14 +1,65 @@
+import { Browser, BrowserContext, Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters } from './fixtures'
 
 // A search read as a sentence (src/app/store/sentence-search.ts) in the real build: the chips under
-// the search box, what they are called, and what removing one does. The guard in fixtures.ts applies
+// the search box, what they are called, and what removing one does. The second half is the sentence
+// beside the rest of the search form: the view in the address, Enter in the field, the guess for a
+// misspelt name, the filters of the panel and the word `images`. The guard in fixtures.ts applies
 // here too.
 
 const SENTENCE = 'cheap wetland birds that tuck cards'
+// The sentence in the address: the text as it was typed, and nothing for the filters it was read as.
+const FIND = '?find=cheap%20wetland%20birds%20that%20tuck%20cards'
 
-const row = (page: import('@playwright/test').Page) => page.locator('app-understood .understood')
-const chip = (page: import('@playwright/test').Page, label: string) =>
+const row = (page: Page) => page.locator('app-understood .understood')
+const chip = (page: Page, label: string) =>
   page.getByRole('button', { name: `Filter understood: ${label}. Remove.`, exact: true })
+const header = (page: Page) => page.locator('mat-expansion-panel-header')
+const note = (page: Page) => page.locator('.suggestion-note')
+
+/** The address without the site's own start: `?find=owl`, `card/182?find=owl`, or nothing. */
+const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')
+
+/**
+ * What a visitor would compare between two windows: the figures of the stats bar, the cards in order,
+ * the chips by their names and the notes beside them.
+ */
+const shown = async (page: Page) => ({
+  figures: (await page.locator('.stats-entry').allTextContents()).map(text => text.trim()),
+  names: (await tiles(page).locator('.title').allTextContents()).map(text => text.trim()),
+  chips: await row(page).locator('button').evaluateAll(buttons => buttons.map(button => button.getAttribute('aria-label'))),
+  notes: (await row(page).locator('.understood-note').allTextContents()).map(text => text.trim()),
+})
+
+/** Another browser profile with nothing stored, kept off every other host like the first. */
+async function freshVisitor(browser: Browser, baseURL: string): Promise<BrowserContext> {
+  const { viewport, deviceScaleFactor, isMobile, hasTouch } = test.info().project.use
+  const context = await browser.newContext({ viewport, deviceScaleFactor, isMobile, hasTouch, serviceWorkers: 'block', baseURL })
+  await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => route.abort('blockedbyclient'))
+  return context
+}
+
+/** Opens `url` as someone else would, and hands back what they see once the list has `cards` cards. */
+async function seenBySomeoneElse(browser: Browser, baseURL: string, url: string, cards: number) {
+  const other = await freshVisitor(browser, baseURL)
+  const theirs = await other.newPage()
+  const errors: string[] = []
+  theirs.on('pageerror', error => errors.push(error.message))
+  await theirs.goto(url)
+  await expect(tiles(theirs)).toHaveCount(cards)
+  const seen = { ...await shown(theirs), url: theirs.url(), typed: await searchBox(theirs).inputValue() }
+  expect(errors, 'uncaught errors in the other window').toEqual([])
+  await other.close()
+  return seen
+}
+
+/** The page has drawn what it did with the last key, and nothing in the panel is still moving. */
+async function settled(page: Page) {
+  await page.evaluate(() => new Promise<void>(resolve =>
+    requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(resolve)))))
+  await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
+    .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
+}
 
 test('a sentence becomes chips for its filters and a text search for the rest', async ({ page }) => {
   await page.goto('./')
@@ -135,4 +186,322 @@ test('a search that already finds cards is left alone', async ({ page }) => {
   // 24 birds and 4 bonus cards.
   await expect.poll(() => birdCount(page)).toBe(24)
   await expect(row(page)).toHaveCount(0)
+})
+
+// The view in the address (view-address.spec.ts). A sentence is the search text, so it is `find`, as
+// it was typed; the filters it was read as are not written, because the sentence sets none of the
+// panel's controls. A chip the visitor removed is `plain`, beside it.
+test.describe('a sentence and the address', () => {
+  test('the address holds the sentence as it was typed: one step however many letters, and no filter of the panel', async ({ page }) => {
+    await page.goto('./')
+    await expect(tiles(page)).toHaveCount(18)
+    // Letter by letter: on the way the box is read as other sentences, as a name and as nothing.
+    await page.locator('mat-panel-title mat-form-field').click()
+    await page.keyboard.type(SENTENCE)
+    await expect(chip(page, 'Wetland')).toBeVisible()
+    await expect(tiles(page)).toHaveCount(17)
+    await expect.poll(() => address(page)).toBe(FIND)
+    const typed = await shown(page)
+    expect(typed.chips).toEqual(['Filter understood: food cost ≤ 1. Remove.', 'Filter understood: Wetland. Remove.'])
+
+    // The panel's own controls are where they were.
+    await openFilters(page)
+    await expect(page.getByRole('slider', { name: 'Lowest food cost' })).toHaveAttribute('aria-valuenow', '0')
+    await expect(page.getByRole('slider', { name: 'Highest food cost' })).toHaveAttribute('aria-valuenow', '3')
+    expect(address(page)).toBe(FIND)
+
+    await page.reload()
+    await expect(tiles(page)).toHaveCount(17)
+    await expect(searchBox(page)).toHaveValue(SENTENCE)
+    expect(await shown(page)).toEqual(typed)
+    expect(address(page)).toBe(FIND)
+
+    // One step back is the list before the sentence, and one more leaves the site.
+    await page.goBack()
+    await expect.poll(() => address(page)).toBe('')
+    await expect(row(page)).toHaveCount(0)
+    await expect(searchBox(page)).toHaveValue('')
+    await expect(tiles(page)).toHaveCount(18)
+    await page.goForward()
+    await expect.poll(() => address(page)).toBe(FIND)
+    await expect(tiles(page)).toHaveCount(17)
+    await expect(searchBox(page)).toHaveValue(SENTENCE)
+    expect(await shown(page)).toEqual(typed)
+    await page.goBack()
+    await page.goBack()
+    expect(page.url()).toBe('about:blank')
+  })
+
+  test('a link that carries a sentence opens the same cards and the same chips for someone else', async ({ page, browser, baseURL }) => {
+    await page.goto('./')
+    await searchBox(page).fill(SENTENCE)
+    await expect(tiles(page)).toHaveCount(17)
+    await expect.poll(() => address(page)).toBe(FIND)
+    const mine = await shown(page)
+    expect(mine.chips.length).toBe(2)
+    expect(mine.notes).toEqual(['Searched for “tuck”'])
+
+    expect(await seenBySomeoneElse(browser, baseURL, page.url(), 17)).toEqual({ ...mine, url: page.url(), typed: SENTENCE })
+  })
+
+  // The language is in the address beside a search text that is not English. A site that starts in English
+  // reads the text with the English words first, then the language file arrives and it is read again.
+  test('a sentence in a translated label carries its language, and the link opens the same chips for a visitor whose site is English',
+    async ({ page, browser, baseURL }) => {
+      await page.goto('./')
+      await openFilters(page)
+      await page.getByRole('combobox', { name: 'Language' }).click()
+      await page.getByRole('option', { name: 'Deutsch' }).click()
+      await expect(tiles(page).first().locator('.title')).toHaveText('Abbott-Tölpel')
+      await searchBox(page).fill('1x zwischen deinen Zügen')
+      await expect(chip(page, 'pink power')).toBeVisible()
+      await expect.poll(() => address(page)).toBe('?find=1x%20zwischen%20deinen%20Z%C3%BCgen&lang=de')
+      await expect.poll(() => birdCount(page)).toBe(51)
+      await expect(tiles(page)).toHaveCount(18)
+      const mine = await shown(page)
+
+      expect(await seenBySomeoneElse(browser, baseURL, page.url(), 18))
+        .toEqual({ ...mine, url: page.url(), typed: '1x zwischen deinen Zügen' })
+    })
+
+  test('a removed chip is in the address: it survives a reload, travels with the link, and Back puts the chip back',
+    async ({ page, browser, baseURL }) => {
+      await page.goto('./')
+      await searchBox(page).fill(SENTENCE)
+      await expect(tiles(page)).toHaveCount(17)
+      await chip(page, 'Wetland').click()
+      await expect(tiles(page)).toHaveCount(1)
+      await expect.poll(() => address(page)).toBe(`${FIND}&plain=wetland`)
+      const removed = await shown(page)
+      expect(removed.chips).toEqual(['Filter understood: food cost ≤ 1. Remove.'])
+      expect(removed.notes).toEqual(['Searched for “wetland tuck”'])
+      expect(removed.names).toEqual(['Common Teal'])
+
+      await page.reload()
+      await expect(birdTile(page, 'Common Teal')).toBeVisible()
+      await expect(tiles(page)).toHaveCount(1)
+      await expect(searchBox(page)).toHaveValue(SENTENCE)
+      expect(await shown(page)).toEqual(removed)
+      expect(address(page)).toBe(`${FIND}&plain=wetland`)
+
+      expect(await seenBySomeoneElse(browser, baseURL, page.url(), 1)).toEqual({ ...removed, url: page.url(), typed: SENTENCE })
+
+      await page.goBack()
+      await expect.poll(() => address(page)).toBe(FIND)
+      await expect(chip(page, 'Wetland')).toBeVisible()
+      await expect(tiles(page)).toHaveCount(17)
+      await page.goForward()
+      await expect.poll(() => address(page)).toBe(`${FIND}&plain=wetland`)
+      await expect(chip(page, 'Wetland')).toHaveCount(0)
+      await expect(tiles(page)).toHaveCount(1)
+      expect(await shown(page)).toEqual(removed)
+
+      // Its words edited out of the box, the chip is forgotten, in the address as well.
+      await searchBox(page).fill('cheap forest birds that tuck cards')
+      await expect.poll(() => address(page)).toBe('?find=cheap%20forest%20birds%20that%20tuck%20cards')
+      await expect(chip(page, 'Forest')).toBeVisible()
+    })
+
+  test('Back and Forward step through a sentence, a filter beside it and a card, and the chips follow', async ({ page }) => {
+    await page.goto('./')
+    await searchBox(page).fill(SENTENCE)
+    await expect(tiles(page)).toHaveCount(17)
+    const sentence = await shown(page)
+
+    await openFilters(page)
+    await page.getByRole('img', { name: 'Toggle bowl', exact: true }).click()
+    await expect.poll(() => address(page)).toBe(`${FIND}&nest=cavity,ground,platform,wild,none`)
+    await expect(tiles(page)).toHaveCount(16)
+    const narrowed = await shown(page)
+    expect(narrowed.chips).toEqual(sentence.chips)
+
+    // A card over the list, closed with Back: the list and the chips are as they were.
+    await birdTile(page, 'Barn Swallow').locator('mat-card').click()
+    await expect(page.getByRole('dialog')).toHaveCount(1)
+    await expect.poll(() => address(page)).toMatch(new RegExp(`^card/\\d+\\${FIND}&nest=cavity,ground,platform,wild,none$`))
+    await page.goBack()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect.poll(() => address(page)).toBe(`${FIND}&nest=cavity,ground,platform,wild,none`)
+    expect(await shown(page)).toEqual(narrowed)
+
+    await page.goBack()
+    await expect.poll(() => address(page)).toBe(FIND)
+    await expect(tiles(page)).toHaveCount(17)
+    expect(await shown(page)).toEqual(sentence)
+    await page.goBack()
+    await expect.poll(() => address(page)).toBe('')
+    await expect(row(page)).toHaveCount(0)
+    await expect(searchBox(page)).toHaveValue('')
+    await expect(tiles(page)).toHaveCount(18)
+    await page.goForward()
+    await expect(chip(page, 'Wetland')).toBeVisible()
+    await expect(tiles(page)).toHaveCount(17)
+    await expect(searchBox(page)).toHaveValue(SENTENCE)
+    expect(await shown(page)).toEqual(sentence)
+    await page.goForward()
+    await expect.poll(() => address(page)).toBe(`${FIND}&nest=cavity,ground,platform,wild,none`)
+    await expect(tiles(page)).toHaveCount(16)
+    expect(await shown(page)).toEqual(narrowed)
+  })
+})
+
+// The search field is inside the filter panel's header, which opens the panel on every Enter and Space
+// that reaches it (enter-in-search.spec.ts). The chips are outside the header.
+test.describe('Enter and Space, with a sentence in the search field', () => {
+  test('Enter in the field leaves the chips, the list, the address and the filter panel as they were', async ({ page, hasTouch }) => {
+    await page.goto('./')
+    await page.locator('mat-panel-title mat-form-field').click()
+    await page.keyboard.type(SENTENCE)
+    await expect(tiles(page)).toHaveCount(17)
+    const view = async () => {
+      await settled(page)
+      return {
+        ...await shown(page),
+        address: address(page),
+        expanded: await header(page).getAttribute('aria-expanded'),
+        firstCard: await tiles(page).first().boundingBox(),
+        wetland: await chip(page, 'Wetland').boundingBox(),
+      }
+    }
+    const before = await view()
+    expect(before.expanded).toBe('false')
+    expect(before.chips.length).toBe(2)
+
+    await page.keyboard.press('Enter')
+
+    expect(await view()).toEqual(before)
+    await expect(searchBox(page)).toHaveValue(SENTENCE)
+    // On a phone the field gives up the focus, which puts the on-screen keyboard away: the chips and
+    // the list are what it was pressed to see. On a desktop the field keeps it.
+    if (hasTouch) await expect(searchBox(page)).not.toBeFocused()
+    else await expect(searchBox(page)).toBeFocused()
+    await expect(chip(page, 'Wetland')).toBeInViewport()
+  })
+
+  test('Space and Enter on a chip remove it and leave the filter panel as it is, closed or open', async ({ page }) => {
+    await page.goto('./')
+    await searchBox(page).fill('wetland birds under 30cm')
+    await expect(chip(page, 'Wetland')).toBeVisible()
+    const scrollY = await page.evaluate(() => window.scrollY)
+
+    await chip(page, 'Wetland').focus()
+    await page.keyboard.press('Space')
+    await expect(chip(page, 'Wetland')).toHaveCount(0)
+    await settled(page)
+    await expect(header(page)).toHaveAttribute('aria-expanded', 'false')
+    // Space removed the chip; it did not also scroll the page.
+    expect(await page.evaluate(() => window.scrollY)).toBe(scrollY)
+
+    await openFilters(page)
+    await chip(page, '< 30 cm').focus()
+    await page.keyboard.press('Enter')
+    await expect(row(page)).toHaveCount(0)
+    await settled(page)
+    await expect(header(page)).toHaveAttribute('aria-expanded', 'true')
+  })
+})
+
+// The order is the text search, then the closest names for the whole text, then the sentence
+// (typo-search.spec.ts has the note). A misspelt name alone never reaches the sentence.
+test.describe('a misspelt name and a sentence', () => {
+  test('a misspelt name alone is guessed as before and gets no chips, from a link too', async ({ page }) => {
+    await page.goto('./?find=ospray')
+    await expect(note(page)).toHaveText('No card matches “ospray”. Showing the closest names instead.')
+    await expect(tiles(page)).toHaveCount(1)
+    await expect(birdTile(page, 'Osprey')).toBeVisible()
+    await expect(row(page)).toHaveCount(0)
+    await expect(searchBox(page)).toHaveValue('ospray')
+    expect(address(page)).toBe('?find=ospray')
+  })
+
+  test('a misspelt name beside a filter word shows the bird under the chip and the note, and the link does the same', async ({ page }) => {
+    await page.goto('./')
+    await searchBox(page).fill('wetland ospray')
+    await expect(chip(page, 'Wetland')).toBeVisible()
+    await expect(note(page)).toHaveText('No card matches “ospray”. Showing the closest names instead.')
+    await expect(tiles(page)).toHaveCount(1)
+    await expect(birdTile(page, 'Osprey')).toBeVisible()
+    await expect.poll(() => address(page)).toBe('?find=wetland%20ospray')
+    const typed = await shown(page)
+
+    // The chips end above the note, and the note above the card.
+    const chips = await row(page).boundingBox()
+    const guess = await note(page).boundingBox()
+    const card = await tiles(page).first().boundingBox()
+    expect(chips.y + chips.height).toBeLessThanOrEqual(guess.y)
+    expect(guess.y + guess.height).toBeLessThanOrEqual(card.y)
+
+    await page.reload()
+    await expect(birdTile(page, 'Osprey')).toBeVisible()
+    await expect(note(page)).toHaveText('No card matches “ospray”. Showing the closest names instead.')
+    expect(await shown(page)).toEqual(typed)
+  })
+})
+
+// The panel always wins and is never written to: a sentence narrows what the panel shows, for that
+// search, and the address says the panel's filters and the sentence side by side.
+test.describe('a sentence beside filters of the panel', () => {
+  const switchedOff = (page: Page, name: string) =>
+    page.getByRole('img', { name: `Toggle ${name}`, exact: true }).evaluate(image => !!image.closest('.inactive'))
+
+  test('a link with both shows the cards that fit both, and deleting the sentence gives the panel\'s own list back', async ({ page }) => {
+    await page.goto('./?find=cheap%20birds%20that%20tuck&habitat=forest&nest=bowl')
+    await expect(chip(page, 'food cost ≤ 1')).toBeVisible()
+    await expect(row(page).locator('button')).toHaveCount(1)
+    await expect(tiles(page)).toHaveCount(3)
+    expect((await shown(page)).names.sort()).toEqual(['American Robin', 'Common Chaffinch', 'Yellow-Rumped Warbler'])
+
+    // The form says what the panel filters, and nothing of the sentence.
+    await openFilters(page)
+    expect(await switchedOff(page, 'bowl')).toBe(false)
+    expect(await switchedOff(page, 'cavity')).toBe(true)
+    await expect(page.getByRole('slider', { name: 'Highest food cost' })).toHaveAttribute('aria-valuenow', '3')
+    expect(address(page)).toBe('?find=cheap%20birds%20that%20tuck&habitat=forest&nest=bowl')
+
+    await searchBox(page).fill('')
+    await expect.poll(() => address(page)).toBe('?habitat=forest&nest=bowl')
+    await expect(row(page)).toHaveCount(0)
+    // The forest birds with a bowl nest, and the bonus cards.
+    await expect.poll(() => birdCount(page)).toBe(110)
+    await expect(tiles(page)).toHaveCount(18)
+    expect(await switchedOff(page, 'cavity')).toBe(true)
+  })
+
+  test('a filter of the panel that the sentence contradicts wins: an empty list, with the chips saying what was read', async ({ page }) => {
+    await page.goto(`./${FIND}&habitat=-wetland`)
+    await expect(chip(page, 'Wetland')).toBeVisible()
+    await expect(chip(page, 'food cost ≤ 1')).toBeVisible()
+    await expect(tiles(page)).toHaveCount(0)
+    expect(address(page)).toBe(`${FIND}&habitat=-wetland`)
+    await expect(searchBox(page)).toHaveValue(SENTENCE)
+  })
+})
+
+// The filter panel shows the "Bird display" select while the search text is exactly `images`
+// (ai-pack.spec.ts). That word alone finds no card and names no filter, so it is not read.
+test.describe('the word images', () => {
+  const select = (page: Page) => page.getByRole('combobox', { name: 'Bird display' })
+
+  test('alone still shows the picture select and no chips, typed or from a link; in a sentence it is a word not used', async ({ page }) => {
+    await page.goto('./')
+    await searchBox(page).fill('images')
+    await openFilters(page)
+    await expect(select(page)).toBeVisible()
+    await expect(row(page)).toHaveCount(0)
+    await expect(tiles(page)).toHaveCount(0)
+    await expect.poll(() => address(page)).toBe('?find=images')
+
+    await page.reload()
+    await expect(searchBox(page)).toHaveValue('images')
+    await openFilters(page)
+    await expect(select(page)).toBeVisible()
+    await expect(row(page)).toHaveCount(0)
+    await expect(tiles(page)).toHaveCount(0)
+
+    await searchBox(page).fill('images of wetland birds')
+    await expect(chip(page, 'Wetland')).toBeVisible()
+    await expect(row(page).locator('.understood-note')).toHaveText('Not used: “images”')
+    await expect(select(page)).toHaveCount(0)
+    await expect.poll(() => birdCount(page)).toBe(337)
+  })
 })

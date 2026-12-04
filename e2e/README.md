@@ -147,6 +147,21 @@ need 140px where the panel leaves 100px, end above the cards instead of on them.
 last chip with a tap on the phone and with the mouse on the wide screen: the mouse leaves the focus
 in the search box, the tap does not, because a phone opens its keyboard for a focused text box.
 
+The second half of that file is the sentence beside the rest of the search form. In the address:
+typed letter by letter the sentence is one step of the history and is written as `find`, as it
+was typed, with no filter of the panel beside it; the copied address shows the same cards and the
+same chips in a second browser profile; a removed chip is written as `plain`, survives a reload,
+travels with the link, comes back with Back and goes again with Forward; and Back and Forward
+step through a sentence, a filter switched beside it and a card, with the chips following. Enter
+in the field leaves the chips, the list, the address and the filter panel as they were, and Space
+and Enter on a chip remove it without opening or closing the panel. A misspelt name alone is
+still guessed and gets no chips, from a link too, and beside a filter word the chip, the note and
+the card stand one above the other. A link with a sentence and panel filters shows the cards that
+fit both and sets no control, and a filter that contradicts the sentence leaves the list empty
+under the chips. The word `images` alone still shows the "Bird display" select and no chips. What
+Analytics is told is in [view-address.spec.ts](view-address.spec.ts): two of its tests type or
+open a sentence with a removed chip and fail if a word of it reaches the stand-in for the tag.
+
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address. It filters the
 list and reloads; opens the copied address in a second browser profile and compares the figures
 and the cards in order; walks Back and Forward through filters, a search (one step however many
