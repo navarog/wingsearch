@@ -1,10 +1,10 @@
 import { Component, ElementRef, OnDestroy, afterNextRender, computed, inject, signal } from '@angular/core'
 import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog'
-import { Router } from '@angular/router'
 import { Store } from '@ngrx/store'
 import { BirdCard, BonusCard } from '../store/app.interfaces'
-import { RULINGS_PATH, State } from '../store/router'
+import { State } from '../store/router'
 import { RulingEntry, RulingSearchResult, cardName, rulingFinder } from '../store/ruling-finder'
+import { ViewAddressService } from '../view-address.service'
 
 /**
  * One list of rulings on the page: the ones the question's words found, or the page of a card the
@@ -53,8 +53,9 @@ export const REST_DELAY = 400
  * a ruling as the card dialogs show it, the cards it is filed under, and its source.
  *
  * It is a dialog over the list, opened by RulingFinderLinkComponent from the address, so the page
- * under it and the card search are left as they are. The question lives in the address (`?q=`),
- * which is what a shared link, Back and Forward carry.
+ * under it and the card search are left as they are. The question lives in the address (`?ask=`),
+ * which is what a shared link, Back and Forward carry. ViewAddressService writes it there, as it
+ * writes the view, and so keeps it from any other script on the page.
  *
  * The strings are English and not in the translation sheets: the rulings exist in English only, in
  * every language of the site, like the headings above them in the card dialogs.
@@ -67,7 +68,7 @@ export const REST_DELAY = 400
 })
 export class RulingFinderComponent implements OnDestroy {
   private store = inject<Store<State>>(Store)
-  private router = inject(Router)
+  private address = inject(ViewAddressService)
   private ref = inject<DialogRef<void>>(DialogRef)
   private data = inject<RulingFinderData>(DIALOG_DATA)
   private host: HTMLElement = inject(ElementRef).nativeElement
@@ -214,7 +215,7 @@ export class RulingFinderComponent implements OnDestroy {
     this.rested.set(q)
     if (q === this.written) return
     this.written = q
-    this.router.navigate(['/' + RULINGS_PATH], { queryParams: q ? { q } : {}, replaceUrl: true })
+    this.address.ask(q)
   }
 
   /** The address changed under the open dialog: Back or Forward between two questions. */

@@ -30,19 +30,12 @@ export const selectCard = createSelector(
     (cards: (BirdCard | BonusCard)[], id: string) => cards.find(card => card.id.toString() === id)
 )
 
-/** The address of the rules question page; the question typed there is its `q` parameter. */
+/**
+ * The address of the rules question page. The question typed there is the address's `ask` parameter,
+ * which the router never sees: ViewAddressService keeps it, as it keeps the view (see
+ * `QUESTION` in view-address.ts).
+ */
 export const RULINGS_PATH = 'rulings'
 
+/** Whether the router's address `url` is the rules question page. */
 export const isRulingsUrl = (url: string): boolean => new RegExp(`^/${RULINGS_PATH}(?:[?#]|$)`).test(url || '')
-
-/**
- * The question the address carries when it is the rules question page ('' when none is typed yet),
- * and null on every other page. This is all the rules question's dialog is opened and closed by,
- * which is what makes a shared link, Back and Forward show the same question again.
- */
-export const selectRulingQuestion = createSelector(
-    selectUrl,
-    selectQueryParam('q'),
-    (url: string, question: string | string[]): string | null =>
-        isRulingsUrl(url) ? [].concat(question || '')[0] : null
-)

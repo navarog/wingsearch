@@ -6,7 +6,8 @@ import { Store } from '@ngrx/store'
 import { Subscription } from 'rxjs'
 import { take } from 'rxjs/operators'
 import { HOME_TITLE } from '../display/display.component'
-import { RULINGS_PATH, State, selectRulingQuestion } from '../store/router'
+import { RULINGS_PATH, State, isRulingsUrl, selectUrl } from '../store/router'
+import { ViewAddressService } from '../view-address.service'
 import { RULING_FINDER_TITLE_ID, RulingFinderComponent, RulingFinderData, RulingFinderPlace } from './ruling-finder.component'
 
 /**
@@ -14,6 +15,11 @@ import { RULING_FINDER_TITLE_ID, RulingFinderComponent, RulingFinderData, Ruling
  * page's dialog. The dialog follows the address and nothing else: it is open exactly while the
  * address is `/rulings`, with the question the address carries. A click on the link, a shared link,
  * Back and Forward therefore all go the same way, and closing the dialog is leaving the page.
+ *
+ * The address has two keepers. The router knows the page (`/rulings`) and nothing of the question;
+ * the question (`?ask=`) is kept by ViewAddressService, which is what keeps it from any other script
+ * on the page (see "View in the address" in CLAUDE.md). So the page is opened and closed by the
+ * router's address, and asks the service for the question when it opens.
  *
  * It is opened through the CDK's `Dialog` and not `MatDialog`. DisplayComponent closes every
  * `MatDialog` whenever the address stops naming a card, which would take this one with it; the CDK
@@ -29,12 +35,16 @@ import { RULING_FINDER_TITLE_ID, RulingFinderComponent, RulingFinderData, Ruling
 export class RulingFinderLinkComponent implements OnDestroy {
   private store = inject<Store<State>>(Store)
   private router = inject(Router)
+  private address = inject(ViewAddressService)
   private dialog = inject(Dialog)
   private title = inject(Title)
 
   readonly path = '/' + RULINGS_PATH
 
   private ref: DialogRef<void, RulingFinderComponent> | null = null
+  /** The router's address, as last heard. */
+  private url = ''
+  /** The question on the page, or null on every other page. */
   private question: string | null = null
   // Where the reader was when the address took the dialog away, for the way back (see open()).
   private place: RulingFinderPlace | null = null
@@ -46,23 +56,43 @@ export class RulingFinderLinkComponent implements OnDestroy {
     // gone, and the page released, before the card's dialog opens and pins the page for itself. The
     // other way round the card's dialog would find the page already pinned, pin nothing, and leave
     // the list free to scroll behind it once this one closed.
-    this.subscription = this.store.select(selectRulingQuestion).subscribe(question => {
-      const leaving = this.question !== null && question === null
-      this.question = question
-      // The page has a file of its own (tools/card-pages), served with its own title. As with a
-      // card's page, the tab goes back to the title it always had once the person moves on.
-      if (leaving && this.title.getTitle() !== HOME_TITLE) this.title.setTitle(HOME_TITLE)
-      if (question === null) {
-        // Taken away by the address, which is a result's card more often than not. When the person
-        // closed it, `ref` is gone already and there is no place to come back to.
-        this.place = this.ref ? this.ref.componentInstance.place() : null
-        return this.close()
-      }
-      if (this.ref) return this.ref.componentInstance.showQuestion(question)
-      // Back from a card: its dialog is still on its way out, for the same reason as above. With no
-      // dialog open this runs at once.
-      this.dialog.afterAllClosed.pipe(take(1)).subscribe(() => this.open())
-    })
+    this.subscription = this.store.select(selectUrl).subscribe(url => this.moved(url || ''))
+    // Back or Forward from one question to another: the router has not moved, the question has.
+    this.subscription.add(this.address.questionMoved.subscribe(question => {
+      if (this.question !== null) this.show(question)
+    }))
+  }
+
+  /** The router is at `url`: the rules question page with the question its address asks, or another page. */
+  private moved(url: string) {
+    const fromCard = this.url.startsWith('/card/')
+    this.url = url
+    if (!isRulingsUrl(url)) return this.show(null)
+    // A card closed by its button goes back to the page it was opened from, and that is an address
+    // the router writes: `/rulings`, without the question. It is the question the reader left, so it
+    // goes back into the address. (Back from the card finds the entry with its question in it.)
+    if (!this.address.question && fromCard && this.place?.question) this.address.ask(this.place.question)
+    this.show(this.address.question)
+  }
+
+  /** The page is to show `question`, or, with null, the address is another page's. */
+  private show(question: string | null) {
+    if (question === null && this.question === null) return
+    const leaving = this.question !== null && question === null
+    this.question = question
+    // The page has a file of its own (tools/card-pages), served with its own title. As with a
+    // card's page, the tab goes back to the title it always had once the person moves on.
+    if (leaving && this.title.getTitle() !== HOME_TITLE) this.title.setTitle(HOME_TITLE)
+    if (question === null) {
+      // Taken away by the address, which is a result's card more often than not. When the person
+      // closed it, `ref` is gone already and there is no place to come back to.
+      this.place = this.ref ? this.ref.componentInstance.place() : null
+      return this.close()
+    }
+    if (this.ref) return this.ref.componentInstance.showQuestion(question)
+    // Back from a card: its dialog is still on its way out, for the same reason as above. With no
+    // dialog open this runs at once.
+    this.dialog.afterAllClosed.pipe(take(1)).subscribe(() => this.open())
   }
 
   private open() {

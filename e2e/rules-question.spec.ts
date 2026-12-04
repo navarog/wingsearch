@@ -24,12 +24,17 @@ const box = (page: Page) => finder(page).getByRole('textbox', { name: 'Ask a rul
 // The line above the results; its first sentence is the status a screen reader is told.
 const status = (page: Page) => finder(page).locator('.finder-status')
 const rulings = (page: Page) => finder(page).locator('.finder-results > .ruling')
-const address = (question: string) => new RegExp(`/wingsearch/rulings\\?q=${encodeURIComponent(question).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`)
+// The address with the question in it, as the site writes it: percent-encoded, but for the comma and `@ : $ ;`.
+const written = (question: string) => encodeURIComponent(question)
+  .replace(/%40/g, '@').replace(/%3A/gi, ':').replace(/%24/g, '$').replace(/%2C/gi, ',').replace(/%3B/gi, ';')
+// `view` is what the card search has put in the address, which stays there behind the question.
+const address = (question: string, view = '') =>
+  new RegExp(`/wingsearch/rulings\\?ask=${(written(question) + view).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`)
 
-async function ask(page: Page, question: string) {
+async function ask(page: Page, question: string, view = '') {
   await box(page).fill(question)
   // The address follows the typing a moment late, and so does what the page says it found.
-  await expect(page).toHaveURL(address(question))
+  await expect(page).toHaveURL(address(question, view))
   await expect(status(page)).not.toHaveClass(/waiting/)
 }
 
@@ -377,23 +382,28 @@ test('the card search is as it was before, during and after a rules question', a
   await page.goto('./')
   await searchBox(page).fill('Osprey')
   await expect(birdTile(page, 'Osprey')).toHaveCount(1)
+  // The card search keeps its text in the address, on every page of the site.
+  await expect(page).toHaveURL(/\/wingsearch\/\?find=Osprey$/)
   const found = await tiles(page).count()
 
   await entry(page).click()
-  await ask(page, COWBIRD.question)
-  // The question went to the rules page only: the list under it still shows the card search.
+  await expect(page).toHaveURL(/\/wingsearch\/rulings\?find=Osprey$/)
+  // The question goes into the address beside it, and to the rules page only: the list under it
+  // still shows the card search.
+  await ask(page, COWBIRD.question, '&find=Osprey')
   await expect(tiles(page)).toHaveCount(found)
   await finder(page).getByRole('button', { name: 'Close' }).click()
 
-  await expect(page).toHaveURL(/\/wingsearch\/$/)
+  // The question leaves the address with its page; the card search stays.
+  await expect(page).toHaveURL(/\/wingsearch\/\?find=Osprey$/)
   await expect(searchBox(page)).toHaveValue('Osprey')
   await expect(tiles(page)).toHaveCount(found)
   await expect(birdTile(page, 'Osprey')).toHaveCount(1)
   // And a card still opens from the list, and closes back onto it.
   await birdTile(page, 'Osprey').locator('mat-card').click()
-  await expect(page).toHaveURL(/\/wingsearch\/card\/182$/)
+  await expect(page).toHaveURL(/\/wingsearch\/card\/182\?find=Osprey$/)
   await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
-  await expect(page).toHaveURL(/\/wingsearch\/$/)
+  await expect(page).toHaveURL(/\/wingsearch\/\?find=Osprey$/)
   await expect(searchBox(page)).toHaveValue('Osprey')
 })
 
@@ -402,7 +412,7 @@ test('in another language the rulings stay as they are and the card links take t
     { name: 'consent', value: 'denied', url: baseURL },
     { name: 'language', value: 'de', url: baseURL },
   ])
-  await page.goto('./rulings?q=' + encodeURIComponent(COWBIRD.question))
+  await page.goto('./rulings?ask=' + encodeURIComponent(COWBIRD.question))
 
   const first = rulings(page).first()
   const card = first.getByRole('heading').getByRole('link', { name: 'Rotaugen-Kuhstärling' })

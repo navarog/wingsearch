@@ -48,7 +48,8 @@ export class DisplayComponent implements OnInit {
   private landingCardId: number | undefined
 
   // The page a card was opened from, which is where closing its dialog goes back to: the list, or
-  // the rules question whose results linked to the card.
+  // the rules question page whose results linked to the card. It is the router's address, which
+  // holds no question; RulingFinderLinkComponent puts the question the reader left back.
   private returnUrl = '/'
 
   constructor() {

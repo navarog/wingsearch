@@ -13,12 +13,14 @@ import { BirdCard } from '../store/app.interfaces'
 import { initialState } from '../store/app.reducer'
 import { cardName, rulingFinder } from '../store/ruling-finder'
 import Fixture from '../store/ruling-finder.fixture.json'
+import { ViewAddressService } from '../view-address.service'
 
 // The rules question page, rendered for real except for its Material parts: what it shows for a
 // question, and that everything it shows is a ruling's own text, cards and source.
 describe('RulingFinderComponent', () => {
   let fixture: ComponentFixture<RulingFinderComponent>
-  let router: Router
+  // The address is ViewAddressService's to write (view-address.service.spec.ts): this page hands it the question.
+  let address: jasmine.SpyObj<ViewAddressService>
   const data: RulingFinderData = { question: '' }
   const ref = jasmine.createSpyObj('DialogRef', ['close'])
   const finder = rulingFinder(initialState.birdCards, initialState.bonusCards)
@@ -41,6 +43,7 @@ describe('RulingFinderComponent', () => {
 
   beforeEach(() => {
     delete data.place
+    address = jasmine.createSpyObj('ViewAddressService', ['ask'])
     TestBed.configureTestingModule({
       declarations: [RulingFinderComponent, IconizePipe, RulingSourcePipe, SafePipe, ApplinkDirective],
       imports: [RouterModule],
@@ -50,11 +53,10 @@ describe('RulingFinderComponent', () => {
         provideMockStore({ initialState: { app: initialState } }),
         { provide: DialogRef, useValue: ref },
         { provide: DIALOG_DATA, useValue: data },
+        { provide: ViewAddressService, useValue: address },
       ],
       schemas: [NO_ERRORS_SCHEMA],
     })
-    router = TestBed.inject(Router)
-    spyOn(router, 'navigate').and.resolveTo(true)
   })
 
   it('shows what the page is for, and no result, until there is a question', () => {
@@ -387,11 +389,10 @@ describe('RulingFinderComponent', () => {
     component.onInput('Can the Bronzed Cowbird hold any eggs? ')
     fixture.detectChanges()
     expect(rulings(el).length).toBeGreaterThan(0)
-    expect(router.navigate).not.toHaveBeenCalled()
+    expect(address.ask).not.toHaveBeenCalled()
 
     tick(REST_DELAY)
-    expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'],
-      { queryParams: { q: 'Can the Bronzed Cowbird hold any eggs?' }, replaceUrl: true })
+    expect(address.ask).toHaveBeenCalledOnceWith('Can the Bronzed Cowbird hold any eggs?')
   }))
 
   // A link followed straight after the last letter must leave the whole question in the address
@@ -401,12 +402,11 @@ describe('RulingFinderComponent', () => {
 
     fixture.componentInstance.onInput('Can the Bronzed Cowbird hold any eggs?')
     el.querySelector('input').dispatchEvent(new Event('blur'))
-    expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'],
-      { queryParams: { q: 'Can the Bronzed Cowbird hold any eggs?' }, replaceUrl: true })
+    expect(address.ask).toHaveBeenCalledOnceWith('Can the Bronzed Cowbird hold any eggs?')
 
     tick(REST_DELAY)
     el.querySelector('input').dispatchEvent(new Event('blur'))
-    expect(router.navigate).toHaveBeenCalledTimes(1)
+    expect(address.ask).toHaveBeenCalledTimes(1)
   }))
 
   it('and when the results are touched, where a phone may leave the cursor in the box', fakeAsync(() => {
@@ -415,10 +415,10 @@ describe('RulingFinderComponent', () => {
     fixture.componentInstance.onInput('pink power')
     fixture.detectChanges()
     el.querySelector('.finder-results a.card-link').dispatchEvent(new Event('pointerdown', { bubbles: true }))
-    expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'], { queryParams: { q: 'pink power' }, replaceUrl: true })
+    expect(address.ask).toHaveBeenCalledOnceWith('pink power')
 
     tick(REST_DELAY)
-    expect(router.navigate).toHaveBeenCalledTimes(1)
+    expect(address.ask).toHaveBeenCalledTimes(1)
   }))
 
   it('takes the question out of the address when the box is emptied', fakeAsync(() => {
@@ -426,7 +426,7 @@ describe('RulingFinderComponent', () => {
 
     fixture.componentInstance.onInput('')
     tick(REST_DELAY)
-    expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'], { queryParams: {}, replaceUrl: true })
+    expect(address.ask).toHaveBeenCalledOnceWith('')
   }))
 
   it('takes a question from the address, but not the echo of the one it wrote there', fakeAsync(() => {
@@ -446,7 +446,25 @@ describe('RulingFinderComponent', () => {
     expect(component.question()).toBe('Can the Bronzed Cowbird hold any eggs?')
     expect(words(rulings(el)[0].querySelector('h3'))).toBe('Bronzed Cowbird')
     tick(REST_DELAY)
-    expect(router.navigate).toHaveBeenCalledTimes(1)
+    expect(address.ask).toHaveBeenCalledOnceWith('pink')
+  }))
+
+  // The router knows the page and nothing of the question, and a tag can follow what the router is
+  // asked to write. So the page never navigates for a question: not one letter goes through the router.
+  it('never asks the router to go anywhere for a question', fakeAsync(() => {
+    const navigate = spyOn(TestBed.inject(Router), 'navigate')
+    const navigateByUrl = spyOn(TestBed.inject(Router), 'navigateByUrl')
+    const el = open('')
+
+    fixture.componentInstance.onInput('pink power')
+    tick(REST_DELAY)
+    fixture.componentInstance.ask('Can I look through the discard pile?', el.querySelector('input'))
+    fixture.componentInstance.onInput('')
+    el.querySelector('input').dispatchEvent(new Event('blur'))
+
+    expect(address.ask.calls.allArgs()).toEqual([['pink power'], ['Can I look through the discard pile?'], ['']])
+    expect(navigate).not.toHaveBeenCalled()
+    expect(navigateByUrl).not.toHaveBeenCalled()
   }))
 
   it('asks an example when it is chosen, and puts it into the address at once', () => {
@@ -458,8 +476,7 @@ describe('RulingFinderComponent', () => {
     expect(fixture.componentInstance.examples).toContain('Can I look through the discard pile?')
     expect(words(rulings(el)[0].querySelector('h3'))).toBe('Discard pile')
     expect(words(el.querySelector('[role="status"]'))).toMatch(/closest rulings/)
-    expect(router.navigate).toHaveBeenCalledOnceWith(['/rulings'],
-      { queryParams: { q: 'Can I look through the discard pile?' }, replaceUrl: true })
+    expect(address.ask).toHaveBeenCalledOnceWith('Can I look through the discard pile?')
   })
 
   describe('on the way to a card and back', () => {

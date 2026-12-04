@@ -132,21 +132,23 @@ describe('DisplayComponent leaving a card', () => {
     expect(navigateByUrl).toHaveBeenCalledOnceWith('/')
   })
 
-  it('goes back to the rules question the card was opened from, through other cards too', () => {
-    visit('/rulings?q=pink%20power')
+  // The router's address of that page holds no question (ViewUrlStrategy); the page puts the question
+  // the reader left back itself (ruling-finder-link.component.spec.ts).
+  it('goes back to the rules question page the card was opened from, through other cards too', () => {
+    visit('/rulings')
     card$.next(osprey)
     visit('/card/182')
     card$.next(anatomist)
     visit('/card/1000')
     closed[1].next()
 
-    expect(navigateByUrl).toHaveBeenCalledOnceWith('/rulings?q=pink%20power')
+    expect(navigateByUrl).toHaveBeenCalledOnceWith('/rulings')
   })
 
   // Back from a card: `closeAll()` closes the dialog because the address no longer names a card.
   // Navigating from there used to be harmless, since the only place to be was the list.
   it('goes nowhere when the dialog closed because the address had already moved on', () => {
-    visit('/rulings?q=pink%20power')
+    visit('/rulings')
     card$.next(osprey)
     visit('/card/182')
     card$.next(undefined)
@@ -156,7 +158,7 @@ describe('DisplayComponent leaving a card', () => {
   })
 
   it('keeps the page where it is behind the rules question, as behind a card', () => {
-    visit('/rulings?q=pink%20power')
+    visit('/rulings')
     expect(history.scrollRestoration).toBe('manual')
     visit('/')
     expect(history.scrollRestoration).toBe('auto')
