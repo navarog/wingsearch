@@ -3,7 +3,7 @@ import { DAILY_TITLE } from '../src/app/daily/daily-route'
 import { numberOn } from '../src/app/daily/daily-schedule'
 import { Told, heard, leave, visitor } from './analytics-stand-in'
 import {
-  TODAY, ZONE, answerOf, at, figures, guess, guessBox, helpSheet, openDaily, reveal, rows, stored, tabTo, wrongGuesses,
+  TODAY, ZONE, answerOf, at, drawn, figures, guess, guessBox, helpSheet, openDaily, reveal, rows, stored, tabTo, wrongGuesses,
 } from './daily'
 import { test, expect, expectPath, searchBox, tiles } from './fixtures'
 
@@ -62,7 +62,7 @@ test('a first visit is shown how to play, and the cookie question is on the page
   await expect(helpSheet(page)).toBeHidden()
 })
 
-test('a whole game is won by keyboard alone, from the first key to the share button', async ({ page, context, baseURL, guard }) => {
+test('a whole game is won by keyboard alone, from the first key to the share button', async ({ page, context, baseURL, guard, isMobile }) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write'])
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   await openDaily(page, at(), { keepHelp: true })
@@ -71,7 +71,12 @@ test('a whole game is won by keyboard alone, from the first key to the share but
   await expect(helpSheet(page).locator('.done')).toBeFocused()
   await page.keyboard.press('Enter')
   await expect(helpSheet(page)).toBeHidden()
-  await tabTo(page, '#daily-guess')
+  // With a mouse or a trackpad the page puts the keyboard in the box itself when the sheet closes.
+  // On a touch screen it does not, because that would bring up the on-screen keyboard over half
+  // the page, and Tab leads there. (Tab is not pressed where the page moves the focus itself: a
+  // Tab that lands just after that move would walk on from the box.)
+  if (isMobile) await tabTo(page, '#daily-guess')
+  await expect(guessBox(page)).toBeFocused()
 
   const [first, second] = wrongGuesses(2)
   await page.keyboard.type(first)
@@ -80,11 +85,13 @@ test('a whole game is won by keyboard alone, from the first key to the share but
   await expect(guessBox(page)).toBeFocused()
   await expect(guessBox(page)).toHaveValue('')
 
-  // The arrow keys walk the list: the second bird is picked from what a few letters bring up.
-  await page.keyboard.type(second.slice(0, 4))
+  // The arrow keys walk the list: the second bird is picked from what two letters bring up, where
+  // it is not the first. The list is read once the page has drawn it for both letters.
+  await page.keyboard.type(second.slice(0, 2))
+  await drawn(page)
   const offered = await page.locator('#daily-options li[role=option] .option-name').allTextContents()
   const place = offered.map(name => name.trim()).indexOf(second)
-  expect(place, `"${second}" is offered for "${second.slice(0, 4)}"`).toBeGreaterThanOrEqual(0)
+  expect(place, `"${second}" is offered for "${second.slice(0, 2)}", after other birds: ${offered.join(', ')}`).toBeGreaterThanOrEqual(1)
   for (let press = 0; press < place; press++) await page.keyboard.press('ArrowDown')
   await expect(guessBox(page)).toHaveAttribute('aria-activedescendant', `daily-option-${place}`)
   await page.keyboard.press('Enter')

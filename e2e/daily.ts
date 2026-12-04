@@ -64,6 +64,14 @@ export async function guess(page: Page, name: string) {
   await expect(rows(page)).toHaveCount(before + 1)
 }
 
+/**
+ * Waits until the page has drawn what the last keys changed. The app draws a moment after an
+ * event, not within it, so a list read straight after typing can still be the list of the
+ * letters before. Its drawing is queued for the next frame or the next task, whichever comes
+ * first; a frame and then a task queued after it come after both.
+ */
+export const drawn = (page: Page) => page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => setTimeout(done))))
+
 /** The four figures of the results sheet, which has to be open: played, won, streak, best streak. */
 export const figures = (page: Page) => page.locator('app-daily-stats .figures dd').allTextContents().then(all => all.map(Number))
 
