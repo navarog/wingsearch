@@ -1,6 +1,7 @@
 import { birdCards } from '../store/card-data'
 import { CLOSE, CLUES, ClueValues, GUESS_LIMIT, allMatch, compare, rowKey, valuesOf } from './daily-clues'
 import { inPool } from './daily-schedule'
+import { WORDS } from './daily-words'
 
 // How a guess is compared with the day's bird. The limit of eight guesses, the three margins and
 // the choice of seven clues come from playing every bird of the pool with modelled players; the
@@ -16,6 +17,12 @@ describe('daily clues', () => {
     expect([...CLUES]).toEqual(['habitat', 'food', 'nest', 'wingspan', 'points', 'eggs', 'power'])
     expect(GUESS_LIMIT).toBe(8)
     expect(CLOSE).toEqual({ wingspan: 10, points: 1, eggs: 1 })
+  })
+
+  // The how-to-play sheet says the margins in words, in a sentence of its own. A margin that
+  // changes here has to change there, and in the workbooks' row of that sentence.
+  it('has the margins the how-to-play sheet names', () => {
+    expect(WORDS.helpClose).toContain(`Close is within ${CLOSE.wingspan} cm, ${CLOSE.points} point or ${CLOSE.eggs} egg.`)
   })
 
   it('habitat and food: a match for the same set, partly for a shared member, else no match', () => {

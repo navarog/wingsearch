@@ -1,5 +1,5 @@
 import { birdCards } from '../store/card-data'
-import { answerOf, gameOf, withGiveUp, withGuess, withHint, withSent, wasSent, HINT_AFTER } from './daily-game'
+import { answerOf, gameOf, guessable, withGiveUp, withGuess, withHint, withSent, wasSent, HINT_AFTER } from './daily-game'
 import {
   Progress, SENT, STORAGE_KEY, emptyProgress, guessMark, hasPlayed, openProgressStore, parseProgress, serializeProgress, statsOf,
 } from './daily-progress'
@@ -16,6 +16,15 @@ function play(progress: Progress, number: number, wrong: number, win: boolean): 
 }
 
 describe('daily game', () => {
+  // A stored guess is a hash of the bird's scientific name, and a game is read back by it. Two
+  // birds with one hash would be one bird in a stored game; a change of the data that brings
+  // such a pair says so here.
+  it('stores every bird that can be guessed under a hash of its own', () => {
+    const birds = guessable(birdCards)
+    expect(birds.length).toBe(707)
+    expect(new Set(birds.map(bird => guessMark(scheduleKey(bird)))).size).toBe(birds.length)
+  })
+
   it('is won by guessing the day\'s bird, and takes no guess after that', () => {
     const answer = answerOf(birdCards, 3)
     let progress = play(emptyProgress(), 3, 2, true)
