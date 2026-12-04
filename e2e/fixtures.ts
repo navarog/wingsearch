@@ -80,6 +80,14 @@ export const test = base.extend<{ guard: SiteGuard }>({
 
 export { expect }
 
+/**
+ * The page is at this path of the site: '' for the list, 'card/27' for a card. The search text and
+ * the filters follow the path in the address (view-address.spec.ts checks what is written there), so
+ * a test that searched for its card on the way cannot expect the address to end with the path.
+ */
+export const expectPath = (page: Page, path: string) =>
+  expect(page).toHaveURL(url => url.pathname === `/wingsearch/${path}`)
+
 /** The search box in the panel header. */
 export const searchBox = (page: Page) => page.getByRole('textbox', { name: 'Search birds and bonus cards' })
 

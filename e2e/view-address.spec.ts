@@ -440,7 +440,10 @@ test.describe('what Analytics is told', () => {
       if (what === 'set' && typeof first === 'string') given[first] = second
       else if (what === 'set') Object.assign(given, first)
       else if (what === 'config') { id = first; send('page_view', {}) }
-      else if (what === 'event') send(first, { 'ep.category': (second || {}).event_category || '', 'ep.label': (second || {}).event_label || '' })
+      else if (what === 'event') {
+        const { event_category: category = '', event_label: label = '' } = second || {}
+        send(first, { 'ep.category': category, 'ep.label': label })
+      }
     }
     const queue = window.dataLayer = window.dataLayer || []
     queue.forEach(run)

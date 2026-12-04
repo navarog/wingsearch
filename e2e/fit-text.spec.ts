@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, searchBox, tiles } from './fixtures'
+import { test, expect, expectPath, searchBox, tiles } from './fixtures'
 
 // FitTextDirective (src/app/fittext.directive.ts) on the bonus cards' detail dialog. The size a
 // fitted text gets must not depend on when the card was drawn: the same card at the same window
@@ -148,7 +148,7 @@ for (const card of CARDS) {
     await searchBox(page).fill(card.search)
     const tile = tiles(page).filter({ has: page.locator('app-bonus-card') }).first()
     await tile.click()
-    await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${card.id}$`))
+    await expectPath(page, `card/${card.id}`)
     const fromGrid = await settledSizes(page)
     expect(await lineCheck(page), 'text outside its box, opened from the grid').toEqual([])
 
