@@ -4,6 +4,7 @@ import { Store } from '@ngrx/store'
 import { search, bonusCardSearch, changeLanguage, resetLanguage, changeAssetPack } from '../store/app.actions'
 import { AppState, BonusCard, SearchQuery } from '../store/app.interfaces'
 import { AddressView, RANGE_STEPS, defaultQuery } from '../store/view-address'
+import { choose, everything, showsEverything } from '../store/filter-choice'
 import { ViewAddressService } from '../view-address.service'
 import { Observable } from 'rxjs'
 import { Options } from '@angular-slider/ngx-slider'
@@ -77,6 +78,46 @@ export class SearchComponent implements OnInit {
     { value: 'silhouette', display: 'Silhouettes' },
     { value: 'robbie', display: 'Robbie\'s birds' },
     ...LOCAL_PACKS, // packs that only a local build has; the public site has none (store/local-packs.ts)
+  ]
+
+  // The buttons of the filter rows, in the order they stand. `icon` is the file in assets/icons/png
+  // that draws the button, `name` what a screen reader calls it, and `eventLabel` what Analytics is
+  // told with a click: all of them as they were when each button was written out in the template
+  // (five of the promo packs have always sent an empty label).
+  readonly powerButtons = ['brown', 'pink', 'white', 'teal', 'yellow']
+
+  readonly foodButtons = [
+    { food: 'invertebrate', icon: 'invertebrate', eventLabel: 'invertebrate' },
+    { food: 'seed', icon: 'seed', eventLabel: 'seed' },
+    { food: 'fruit', icon: 'fruit', eventLabel: 'fruit' },
+    { food: 'fish', icon: 'fish', eventLabel: 'fish' },
+    { food: 'rodent', icon: 'rodent', eventLabel: 'rodent' },
+    { food: 'nectar', icon: 'nectar', eventLabel: 'nectar' },
+    { food: 'wild (food)', icon: 'wild', eventLabel: 'wild' },
+    { food: 'no-food', icon: 'no-food', eventLabel: 'no-food' },
+  ]
+
+  readonly nestButtons = [
+    { nest: 'bowl', icon: 'bowl', name: 'bowl nest' },
+    { nest: 'cavity', icon: 'cavity', name: 'cavity nest' },
+    { nest: 'ground', icon: 'ground', name: 'ground nest' },
+    { nest: 'platform', icon: 'platform', name: 'platform nest' },
+    { nest: 'wild', icon: 'star', name: 'wild nest' },
+    { nest: 'none', icon: 'none', name: 'no nest' },
+  ]
+
+  readonly beakButtons = [
+    { beak: 'left', icon: 'beak_pointing_left', name: 'beak pointing left' },
+    { beak: 'right', icon: 'beak_pointing_right', name: 'beak pointing right' },
+  ]
+
+  readonly packButtons = [
+    { pack: 'promoAsia', icon: 'promo_asia', name: 'Additional Asian Avians', eventLabel: 'promoAsia' },
+    { pack: 'promoUK', icon: 'promo_uk', name: 'British Birds', eventLabel: '' },
+    { pack: 'promoCA', icon: 'promo_ca', name: 'Birds of Canada', eventLabel: '' },
+    { pack: 'promoEurope', icon: 'promo_europe', name: 'Birds of Continental Europe', eventLabel: '' },
+    { pack: 'promoNZ', icon: 'promo_nz', name: 'Birds of New Zealand', eventLabel: '' },
+    { pack: 'promoUS', icon: 'promo_us', name: 'Birds of U.S.A.', eventLabel: '' },
   ]
 
   // The form as a first visit shows it; the constructor puts the address's view in its place.
@@ -173,6 +214,34 @@ export class SearchComponent implements OnInit {
       || this.query.expansion.americas
       || this.query.promoPack.promoAsia
       || this.query.promoPack.promoNZ
+  }
+
+  // The buttons a row shows: a power colour or a food that no switched-on set has is left out.
+  offeredPowers(): string[] {
+    return this.powerButtons.filter(color =>
+      (color !== 'teal' || this.tealColorEnabled()) && (color !== 'yellow' || this.yellowColorEnabled()))
+  }
+
+  offeredFoods() {
+    return this.foodButtons.filter(button => button.food !== 'nectar' || this.nectarEnabled())
+  }
+
+  // Whether a row takes anything out of the list. Such a row marks what it keeps and shows the
+  // button that takes its filter away.
+  powerFilters(): boolean {
+    return !showsEverything(this.query.colors, this.offeredPowers())
+  }
+
+  nestFilters(): boolean {
+    return !showsEverything(this.query.nest, this.nestButtons.map(button => button.nest))
+  }
+
+  beakFilters(): boolean {
+    return !showsEverything(this.query.beak, this.beakButtons.map(button => button.beak))
+  }
+
+  foodFilters(): boolean {
+    return Object.values(this.query.food).some(state => state !== 0)
   }
 
   ngOnInit(): void {
@@ -340,8 +409,10 @@ export class SearchComponent implements OnInit {
     this.onQueryChange()
   }
 
+  // Power colour, nest type and beak: a bird has exactly one of each, and the row says which of them
+  // are in the list. With all of them in it, a click keeps the one that was clicked (filter-choice.ts).
   togglePower(color: string) {
-    this.query = { ...this.query, colors: { ...this.query.colors, [color]: !this.query.colors[color] } }
+    this.query = { ...this.query, colors: choose(this.query.colors, color, this.offeredPowers()) }
     this.onQueryChange()
   }
 
@@ -351,13 +422,38 @@ export class SearchComponent implements OnInit {
   }
 
   toggleNest(nest: string) {
-    this.query = { ...this.query, nest: { ...this.query.nest, [nest]: !this.query.nest[nest] } }
+    this.query = { ...this.query, nest: choose(this.query.nest, nest, this.nestButtons.map(button => button.nest)) }
     this.onQueryChange()
   }
 
+  // The one row where switching off the last value does not bring everything back: neither left nor
+  // right is a list of its own, the birds whose beak points neither way.
   toggleBeak(beak: string) {
-    this.query = { ...this.query, beak: { ...this.query.beak, [beak]: !this.query.beak[beak] } }
+    this.query = { ...this.query, beak: choose(this.query.beak, beak, this.beakButtons.map(button => button.beak), 'nothing') }
     this.onQueryChange()
+  }
+
+  /**
+   * Takes one row's filter away. The button that was pressed goes with it, so the focus moves to the
+   * row's first button: left on nothing, a keyboard would start again at the top of the page.
+   */
+  clearRow(row: 'colors' | 'food' | 'nest' | 'beak', event: Event) {
+    this.query = { ...this.query, [row]: row === 'food' ? defaultQuery().food : everything(this.query[row]) }
+    this.onQueryChange()
+    const first = (event.currentTarget as HTMLElement).closest('.filter-row')?.querySelector<HTMLElement>('[role="button"]')
+    first?.focus({ preventScroll: true })
+  }
+
+  // The buttons of the filter rows are spans, which a key does not press by itself. Enter and Space
+  // click the button, so that the keyboard does everything a click does (Analytics is told by a
+  // listener for clicks), once for each press: a key held down repeats.
+  press(event: Event) {
+    if ((event as KeyboardEvent).repeat) {
+      return
+    }
+    // Space would scroll the page.
+    event.preventDefault()
+    ;(event.currentTarget as HTMLElement).click()
   }
 
   toggleFanArt() {
