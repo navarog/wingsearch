@@ -15,8 +15,8 @@ font. Every file is openly licensed and may be redistributed. The table is read 
 | `jost-latin-wght-italic.woff2` | Jost Italic, weights 100 to 900, latin | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-wght-italic.woff2` | `0cadc07f42c10553256ae8fd50fe5eb8b09afe79443f68f50a977fdfc8d25ea8` |
 | `jost-latin-ext-wght-italic.woff2` | Jost Italic, weights 100 to 900, latin-ext | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-ext-wght-italic.woff2` | `11391200629cbca418e8725426a9b8b3487de41079ad0425597b7ef6a34e3d27` |
 | `jost-cyrillic-wght-italic.woff2` | Jost Italic, weights 100 to 900, cyrillic | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-cyrillic-wght-italic.woff2` | `013098b0c5cd02ba9df0f917d2f9131c0c1ed2552ec878b56e5ad3c41691f734` |
-| `jost-ukrainian-wght-normal.woff2` | Jost, weights 100 to 900, the letters Є І Ї є і ї, made from Jost's own glyphs | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-wght-normal.woff2` and `files/jost-cyrillic-wght-normal.woff2`, put together | `8124d6d2f94f5811adf423f2fb5ef09d2bdf3dbf5912744a87708f5780c6ce60` |
-| `jost-ukrainian-wght-italic.woff2` | Jost Italic, weights 100 to 900, the letters Є І Ї є і ї, made from Jost's own glyphs | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-wght-italic.woff2` and `files/jost-cyrillic-wght-italic.woff2`, put together | `23db557ea049bc5e01e50dbd06b406595b8a95a6d2367ccca3df5cfe999996a8` |
+| `jost-ukrainian-wght-normal.woff2` | Jost, weights 100 to 900, the letters Є І Ї є і ї, made from Jost's own glyphs | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-wght-normal.woff2` and `files/jost-cyrillic-wght-normal.woff2`, put together | `39c6091c8346f09a115ce61aabb296f0ae0017ac8f1ad5336f0115ca2d2625a9` |
+| `jost-ukrainian-wght-italic.woff2` | Jost Italic, weights 100 to 900, the letters Є І Ї є і ї, made from Jost's own glyphs | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-wght-italic.woff2` and `files/jost-cyrillic-wght-italic.woff2`, put together | `b2516835ff6e1919b35412ac7d8e46e568d68c1a2b3740d5313f7aed15471423` |
 | `open-sans-latin-wdth75-400-normal.woff2` | Open Sans Condensed, latin | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-latin-wdth-normal.woff2`, instanced | `741a42fea36222cae697af43a867008b7d0ed8b3c3fe39959ff5164bf2260754` |
 | `open-sans-latin-ext-wdth75-400-normal.woff2` | Open Sans Condensed, latin-ext | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-latin-ext-wdth-normal.woff2`, instanced | `54a519636341fddc6bff44cdbd206d630d92cfeaa1432f7955ee803d05a2d62e` |
 | `open-sans-vietnamese-wdth75-400-normal.woff2` | Open Sans Condensed, vietnamese | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-vietnamese-wdth-normal.woff2`, instanced | `8c6e4cc7fdbced1715e6bffc44920632b1d51cbd3c4a2b1fc5a154cd2bf964c2` |
@@ -151,20 +151,32 @@ the visitor's system, so words had letters of another shape and weight in the mi
 axis:
 
 - **І і Ї ї** are Jost's Latin I i Ï ï, unchanged: the same outlines, widths and variations.
-- **Є є** are Jost's С с with the bar of its Э э. Jost draws Э as two outlines, a bar and a bowl,
-  and the bowl is its С turned half a turn, point for point. So Є is that С as it stands, with
-  the same bar turned half a turn with it, which puts it on the other side. No outline is drawn
-  anew; a point of the bar is moved by whole font units in every master.
+- **Є є** are Jost's Э э turned half a turn: the whole letter, bowl and bar, in every master of
+  the weight axis. No outline is drawn anew and no point is rounded. The letter turns about the
+  middle of its height, keeps the width Jost gave Э э, and stands so that its round side is
+  where the round side of Jost's С с is.
+  - Up to the regular weight this is Jost's С с with a bar: there Jost's Э is its С turned half
+    a turn, to within 3 thousandths of the font size, with a bar added.
+  - In the heavier weights it is not. Jost thins and opens the bowl of Э to make room for the
+    bar, by up to 32 thousandths at weight 900, and Є є have that bowl. С с with the same bar
+    would close up: at weight 900 the bar would be thicker than the opening it stands in.
+  - є is as wide as э, which below the regular weight is a little wider than с (4 thousandths at
+    weight 300, 10 at weight 100).
 - **One thing is added**: a kerning pair for two Ї and for two ї in a row. The dots of Jost's ï
   reach past the letter's own width, which no Latin word notices; in «її» (her, its) the two
-  inner dots would run into one.
+  inner dots would run into one. The pair sets them about a third as far apart as the two dots
+  of one ї.
+- **«ії» is left as Jost spaces i and ï.** At the weights the site sets Jost in, 300 and 400,
+  the dot of і stands 38 to 66 thousandths from the first dot of ї, which is more than the pair
+  gives «її». From weight 600 up the two dots touch. Nothing on the site is that heavy; text
+  that is would want a pair here too.
 
 `src/_fonts.scss` declares the two files as faces of Jost under a `unicode-range` of only those
 six code points (`U+0404, U+0406-0407, U+0454, U+0456-0457`), so a page in another language
 never asks for them. The letters of a word then come from two files, and a browser does not
 kern across files. For І і Ї ї nothing is lost: Jost has no kerning pair for I, i, Ï or ï. Є and
-є do without the pairs Jost has for С and с (Тс, Гс, Ус and others, 15 to 100 thousandths of
-the font size).
+є do without pairs of the kind Jost has for С and с, the letters nearest to them in shape (Тс,
+Гс, Ус and others, 15 to 100 thousandths of the font size).
 
 This is a modified version of the font. The licence (OFL-1.1, `Jost-OFL.txt`) allows that, on
 the conditions that the copyright notice and the licence stay with the files, that they are

@@ -8,11 +8,13 @@ both with Jost's weight axis (100 to 900):
     І і Ї ї   are Jost's Latin I i Ï ï, unchanged: the same outlines, widths and variations.
               In a geometric face these letters are the same shapes in both alphabets. The one
               addition is a kerning pair for two Ї or two ї in a row (see KERNING below).
-    Є є       are Jost's С с with the bar of its Э э. Jost draws Э as two outlines: a bar, and
-              a bowl that is its С turned half a turn, point for point. So Є is that С the way
-              it stands, with the same bar turned half a turn with it, which puts it on the
-              other side. Nothing is drawn anew, and the italic needs no special care: half a
-              turn keeps a slant.
+    Є є       are Jost's Э э turned half a turn: the whole letter, bowl and bar, with the
+              width Jost gave it. Nothing is drawn anew, no point is rounded, and the italic
+              is made the same way, because half a turn keeps a slant. Up to the regular
+              weight Jost's Э is its С turned half a turn (to within three units), with a
+              bar, so there Є is Jost's С with a bar. In the heavier weights Jost thins and
+              opens the bowl of Э to make room for the bar, and Є has that bowl, not the bowl
+              of С.
 
 Usage, with fontTools 4.69.1 and brotli 1.2.1 (the versions src/assets/fonts/README.md names):
 
@@ -36,12 +38,12 @@ from fontTools.varLib.iup import iup_delta
 
 FAMILY = 'Jost Ukrainian Letters'
 # The new letter: the subset file its glyph comes from, the code point there, and for Є and є
-# the code point of the letter whose bar it takes.
+# the code point of the letter that says where the turned letter's round side stands.
 LETTERS = {
-    0x0404: ('cyrillic', 0x0421, 0x042D),  # Є: С with the bar of Э
+    0x0404: ('cyrillic', 0x042D, 0x0421),  # Є: Э turned half a turn, standing as С stands
     0x0406: ('latin', 0x0049, None),       # І: I
     0x0407: ('latin', 0x00CF, None),       # Ї: Ï
-    0x0454: ('cyrillic', 0x0441, 0x044D),  # є: с with the bar of э
+    0x0454: ('cyrillic', 0x044D, 0x0441),  # є: э turned half a turn, standing as с stands
     0x0456: ('latin', 0x0069, None),       # і: i
     0x0457: ('latin', 0x00EF, None),       # ї: ï
 }
@@ -61,9 +63,8 @@ feature kern {
 DESCRIPTION = (
     'A modified version of Jost 3.710 (https://github.com/indestructible-type/Jost) that holds only the '
     'Ukrainian letters Jost does not have. U+0406, U+0456, U+0407 and U+0457 are Jost\'s Latin I, i, '
-    'Idieresis and idieresis, unchanged. U+0404 and U+0454 are Jost\'s U+0421 and U+0441 with the bar '
-    'of its U+042D and U+044D, turned half a turn. One kerning pair each keeps two U+0407 and two U+0457 '
-    'in a row apart.'
+    'Idieresis and idieresis, unchanged. U+0404 and U+0454 are Jost\'s U+042D and U+044D turned half a '
+    'turn. One kerning pair each keeps two U+0407 and two U+0457 in a row apart.'
 )
 
 
@@ -98,39 +99,55 @@ def masters(font, name):
     return glyph, points, ends, moves
 
 
-def add_bar(font, name, barred_name):
-    """Gives the glyph `name` (С) the bar of `barred_name` (Э), on the other side of the bowl.
+def turn(font, name, beside_name, height):
+    """Turns the glyph `name` (Э) half a turn where it stands, which makes it Є.
 
-    Э is two outlines: a bar of four points, and a bowl that is С turned half a turn, point for
-    point. The first point of both bowls is where the bar meets the bowl, so turning the bar
-    half a turn about the middle between those two points puts it against С the way it stands
-    against the bowl of Э. A point p of the bar goes to (first point of С) + (first point of the
-    bowl of Э) - p, in every master, so nothing is rounded.
+    Every point p of the letter, bowl and bar alike, goes to c - p, in every master, so nothing
+    is drawn anew and nothing is rounded. c is twice the point the letter turns about:
+
+        up and down   `height`, the capital height for Э and the x-height for э. The letter
+                      turns about the middle of its own height, which is where its bar is.
+        sideways      what puts the left edge of the turned letter where the left edge of
+                      `beside_name` (С) is, so that the round side of Є stands as far from its
+                      neighbour as the round side of С. In the upright that is the same as
+                      turning Э about the middle of its own width. The italic leans, so it has
+                      no such middle, and Jost's С says where the round side goes.
+
+    The letter keeps the width Jost gave Э. Up to the regular weight the bowl comes out as
+    Jost's С (Jost's Э is that С turned, with a bar). In the heavier weights it does not: there
+    Jost thins and opens the bowl of Э to make room for the bar, and so the turned letter has
+    the bowl Jost drew for a letter with a bar.
     """
     glyph, points, ends, moves = masters(font, name)
-    barred, barred_points, barred_ends, barred_moves = masters(font, barred_name)
+    _, beside_points, _, beside_moves = masters(font, beside_name)
     count = len(points)
-    assert len(ends) == 1 and len(barred_ends) == 2, f'{name}, {barred_name}: one outline and two are expected'
-    outlines = [(0, barred_ends[0] + 1), (barred_ends[0] + 1, barred_ends[1] + 1)]
-    bar = next(o for o in outlines if o[1] - o[0] == 4)
-    bowl = next(o for o in outlines if o != bar)
-    assert bowl[1] - bowl[0] == count and list(barred.flags[bowl[0]:bowl[1]]) == list(glyph.flags), \
-        f'the bowl of {barred_name} is expected to be {name} turned half a turn'
+    assert [axes for axes, _ in moves] == [axes for axes, _ in beside_moves], \
+        f'{name} and {beside_name} are expected to have the same masters'
+    outlines = list(zip([0] + [end + 1 for end in ends[:-1]], [end + 1 for end in ends]))
+    bars = [o for o in outlines if o[1] - o[0] == 4]
+    assert len(outlines) == 2 and len(bars) == 1, f'{name}: a bowl and a bar of four points are expected'
+    bar = bars[0]
 
-    def turned(own, others):
-        cx, cy = own[0][0] + others[bowl[0]][0], own[0][1] + others[bowl[0]][1]
-        return [(cx - x, cy - y) for x, y in others[bar[0]:bar[1]]]
+    def moved(where, by):
+        return [(x + dx, y + dy) for (x, y), (dx, dy) in zip(where, by)]
 
-    glyph.coordinates = GlyphCoordinates(points + turned(points, barred_points))
-    glyph.flags = glyph.flags + barred.flags[bar[0]:bar[1]]
-    glyph.endPtsOfContours = [count - 1, count + 3]
-    glyph.numberOfContours = 2
-    # Whether the two outlines are marked as overlapping is carried over from Э (Jost 3.710
-    # does not mark them), so that both letters are drawn by the same rules everywhere.
-    glyph.flags[0] |= barred.flags[0] & 0x40
-    assert [axes for axes, _ in moves] == [axes for axes, _ in barred_moves]
-    for variation, (_, own), (_, others) in zip(font['gvar'].variations[name], moves, barred_moves):
-        variation.coordinates = own[:count] + turned(own, others) + own[count:]
+    def centre(own, beside):
+        """Twice the point this master's letter turns about."""
+        # Jost's italic has the bar one unit off the middle in its regular master; no further.
+        bar_ys = [y for _, y in own[bar[0]:bar[1]]]
+        assert abs(min(bar_ys) + max(bar_ys) - height) <= 1, f'{name}: the bar is expected at half the height {height}'
+        cx = min(x for x, _ in beside) + max(x for x, _ in own)
+        assert cx == round(cx), f'{name}: whole font units are expected'
+        return round(cx), height
+
+    cx, cy = centre(points, beside_points)
+    glyph.coordinates = GlyphCoordinates([(cx - x, cy - y) for x, y in points])
+    for variation, (_, own), (_, beside) in zip(font['gvar'].variations[name], moves, beside_moves):
+        mx, my = centre(moved(points, own), moved(beside_points, beside))
+        turned = [(mx - cx - dx, my - cy - dy) for dx, dy in own[:count]]
+        assert all(dx == round(dx) and dy == round(dy) for dx, dy in turned), f'{name}: whole font units are expected'
+        # The last four are not points of the letter: they carry its width, which stays Э's.
+        variation.coordinates = [(round(dx), round(dy)) for dx, dy in turned] + own[count:]
     glyph.recalcBounds(font['glyf'])
     font['hmtx'][name] = (font['hmtx'][name][0], glyph.xMin)
 
@@ -147,11 +164,12 @@ def build(files, style):
     tables = {tag: {} for tag in ('glyf', 'hmtx', 'gvar')}
     notdef = font.getGlyphOrder()[0]
     assert notdef == '.notdef'
-    for code_point, (subset_, source_code_point, bar_code_point) in sorted(LETTERS.items()):
+    for code_point, (subset_, source_code_point, beside_code_point) in sorted(LETTERS.items()):
         source = sources[subset_]
         source_name = source.getBestCmap()[source_code_point]
-        if bar_code_point:
-            add_bar(source, source_name, source.getBestCmap()[bar_code_point])
+        if beside_code_point:
+            height = source['OS/2'].sCapHeight if chr(code_point).isupper() else source['OS/2'].sxHeight
+            turn(source, source_name, source.getBestCmap()[beside_code_point], height)
         name = f'uni{code_point:04X}'
         tables['glyf'][name] = source['glyf'][source_name]
         tables['hmtx'][name] = source['hmtx'][source_name]

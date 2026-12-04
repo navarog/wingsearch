@@ -1,8 +1,9 @@
 # scripts/
 
 Everything here is a maintainer tool. None of it runs during `npm start`, `npm run
-build-pages`, or in CI — the app ships the committed JSON under `src/assets/data/`, and
-that JSON is the only contract between this directory and the app. So a broken script
+build-pages`, or in CI — the app ships the committed JSON under `src/assets/data/` and, from
+`fonts/`, two committed font files, and those committed files are the only contract between
+this directory and the app. So a broken script
 here cannot break the site, and nothing here needs to be fast, hermetic, or free. The one
 exception is `images/index-extra-assets.sh`, which CI runs into a temp file to check that
 it still reproduces the committed `extra-assets.json`.
@@ -149,8 +150,8 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 ## [fonts/](fonts/) — the letters Jost does not have
 
 `jost-ukrainian.py` makes `src/assets/fonts/jost-ukrainian-wght-normal.woff2` and
-`-italic.woff2`: the six Ukrainian letters Є І Ї є і ї, which Jost lacks, put together from
-Jost's own glyphs. It reads the files of the `@fontsource-variable/jost` package from a folder
+`-italic.woff2`: the six Ukrainian letters Є І Ї є і ї, which Jost lacks, made from Jost's own
+glyphs (І і Ї ї are its I i Ï ï, Є є are its Э э turned half a turn). It reads the files of the `@fontsource-variable/jost` package from a folder
 you give it and fetches nothing. Run with the pinned fontTools and brotli it gives the same two
 files byte for byte, and `test/fonts.test.mjs` compares the committed files with the SHA-256
 their README rows carry. What each letter is made of, the licence's conditions and the two
