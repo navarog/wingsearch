@@ -5171,6 +5171,54 @@
     },
     "All cards": {
       "Translated": null
+    },
+    "Historical plates": {
+      "Translated": "Pranchas hist\u00f3ricas"
+    },
+    "These pictures are plates from old bird books, all in the public domain. Open a bird to see its plate whole, with its credit under it.": {
+      "Translated": "Estas imagens s\u00e3o pranchas de livros antigos de aves, todas em dom\u00ednio p\u00fablico. Abra uma ave para ver a prancha inteira, com o cr\u00e9dito abaixo dela."
+    },
+    "{plates} of the {birds} birds have a plate. The others keep their silhouette.": {
+      "Translated": "{plates} das {birds} aves t\u00eam uma prancha. As demais mant\u00eam a silhueta."
+    },
+    "Plate credits": {
+      "Translated": "Cr\u00e9ditos das pranchas"
+    },
+    "Scan": {
+      "Translated": "Digitaliza\u00e7\u00e3o"
+    },
+    "{institution}, via {source}": {
+      "Translated": null
+    },
+    "Source": {
+      "Translated": "Fonte"
+    },
+    "Also on the plate": {
+      "Translated": "Tamb\u00e9m na prancha"
+    },
+    "The plate may face the other way than the printed card. The beak icon shows the printed direction.": {
+      "Translated": "A prancha pode estar virada para o lado oposto ao da carta impressa. O \u00edcone do bico mostra a dire\u00e7\u00e3o impressa."
+    },
+    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
+      "Translated": "As imagens das aves s\u00e3o pranchas de livros antigos de aves, todas em dom\u00ednio p\u00fablico. Cada uma foi recortada para a carta a partir de uma digitaliza\u00e7\u00e3o e, de resto, \u00e9 mostrada como foi desenhada."
+    },
+    "The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.": {
+      "Translated": "As digitaliza\u00e7\u00f5es s\u00e3o arquivos do Wikimedia Commons. Quando a p\u00e1gina de um arquivo indica a biblioteca, o museu ou outra entidade de onde vem a digitaliza\u00e7\u00e3o, o cr\u00e9dito tamb\u00e9m indica. O reposit\u00f3rio do site lista cada arquivo com seu endere\u00e7o e sua soma de verifica\u00e7\u00e3o, tal como foi baixado em 4 de dezembro de 2026 por um programa que informa ao servidor qual projeto est\u00e1 pedindo."
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, or where its page says that the plate shows another bird.": {
+      "Translated": "Uma prancha fica de fora, e sua ave mant\u00e9m a silhueta, quando o arquivo foi alterado depois da digitaliza\u00e7\u00e3o, quando o arquivo traz um aviso de direitos autorais, quando sua p\u00e1gina indica uma licen\u00e7a que este site ainda n\u00e3o consegue creditar ou quando sua p\u00e1gina diz que a prancha mostra outra ave."
+    },
+    "Public domain: the artist died more than 100 years ago": {
+      "Translated": "Dom\u00ednio p\u00fablico: quem fez a prancha morreu h\u00e1 mais de 100 anos"
+    },
+    "Public domain: made before 1870, and the source states that its artist died more than 100 years ago": {
+      "Translated": "Dom\u00ednio p\u00fablico: feita antes de 1870, e a fonte indica que quem a fez morreu h\u00e1 mais de 100 anos"
+    },
+    "Public domain: published in the United States before 1929": {
+      "Translated": "Dom\u00ednio p\u00fablico: publicada nos Estados Unidos antes de 1929"
+    },
+    "Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago": {
+      "Translated": "Dom\u00ednio p\u00fablico: publicada h\u00e1 mais de 140 anos, e a fonte indica que o autor morreu h\u00e1 mais de 70 anos"
     }
   },
   "parameters": {

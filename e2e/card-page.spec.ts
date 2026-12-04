@@ -152,8 +152,8 @@ for (const [width, height] of [[1280, 800], [1920, 1080]]) {
       expect(average, `characters to a line (${lines.join(', ')})`).toBeGreaterThan(55)
       expect(average, `characters to a line (${lines.join(', ')})`).toBeLessThanOrEqual(80)
 
-      // The site has no plate for this card, and the sheet has no column kept for one: the text
-      // column ends where the sheet's own padding begins.
+      // This visitor has not chosen the historical plates, so the page has no plate and the sheet
+      // has no column kept for one: the text column ends where the sheet's own padding begins.
       await expect(sheet(page).locator('app-page-plate')).toHaveCount(0)
       const columns = await sheet(page).evaluate(el => getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length)
       expect(columns).toBe(2)
@@ -628,8 +628,13 @@ test('a card reached from a ruling of another is drawn anew: its own eggs, its o
   expect(await scroller(page).evaluate(el => el.scrollTop), 'the page starts at its top').toBe(0)
 })
 
-test('the site has no plate, and a card\'s page asks for none', async ({ page, guard }) => {
-  await open(page, WOODPECKER)
+// The site has a historical plate for the Belted Kingfisher. It is on the page only for a visitor
+// who has chosen the plates in the "Bird display" list (plates.spec.ts); for everyone else the
+// page is the one it was, and nothing of the plates is asked for.
+test('a visitor who has not chosen the historical plates gets no plate on a card\'s page, and the page asks for none', async ({
+  page, guard,
+}) => {
+  await open(page, KINGFISHER)
   await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
   await page.waitForLoadState('networkidle')
   await expect(page.locator('app-page-plate')).toHaveCount(0)

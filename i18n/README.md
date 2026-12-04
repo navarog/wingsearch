@@ -118,6 +118,22 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Wikipedia (English)| Label of the Wikipedia link when there is no article in your language and the link goes to the English one |
 | The card in words| On a phone, the line on a card's page that opens and closes the row of tiles with what the card says, in the card's own symbols: its points, habitat, food cost, nest, egg limit, wingspan, beak direction and continents |
 | All cards| Button at the top of a card's page that leads back to the list of cards |
+| Historical plates| Name of the historical plates in the "Bird display" list, which the filter panel shows while the search text is `images`. Choosing it shows a plate from an old bird book on each bird that has one, in place of the grey silhouette |
+| These pictures are plates from old bird books, all in the public domain. Open a bird to see its plate whole, with its credit under it.| First paragraph of the note that opens when the historical plates are chosen |
+| {plates} of the {birds} birds have a plate. The others keep their silhouette.| Second paragraph of that note. The site puts the two numbers in: keep `{plates}` and `{birds}` exactly as they are, wherever the sentence needs them |
+| Plate credits| Opens, and heads, the list of every plate with its artist, work, year, source and the ground on which it is public domain. It stands under a plate on a card's page and in the note that opens when the historical plates are chosen |
+| Scan| Introduces who the scan of a plate comes from (a library or a museum for most), in the credit under a plate and in the list of all credits, where the scan's page names them: `Scan: Biodiversity Heritage Library, via Wikimedia Commons` |
+| {institution}, via {source}| What follows `Scan:`. The site puts the two names in, and the second one is the link to the scan's page: keep `{institution}` and `{source}` exactly as they are, wherever the words need them |
+| Source| Introduces the source of a plate in its credit, where the scan's page names nobody the scan comes from. A name with a link to the scan's page: `Source: Wikimedia Commons` |
+| Also on the plate| Introduces the scientific names of other species drawn on the same plate |
+| The plate may face the other way than the printed card. The beak icon shows the printed direction.| Last line of the credit under a plate on a bird's page. A plate is shown as it was drawn, so the bird on it may face left where the printed card's bird faces right |
+| The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.| First paragraph of the list of all credits |
+| The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.| Second paragraph of the list of all credits: where the scans come from and how they were fetched |
+| A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, or where its page says that the plate shows another bird.| Third paragraph of the list of all credits: why some birds have no plate although one was found |
+| Public domain: the artist died more than 100 years ago| A ground on which a plate is public domain, in a plate's credit and in the list of all credits. The site adds the name and year of death of the artist who died last after it: `(Edward Lear, 1888)` |
+| Public domain: made before 1870, and the source states that its artist died more than 100 years ago| A ground on which a plate is public domain, in a plate's credit and in the list of all credits |
+| Public domain: published in the United States before 1929| A ground on which a plate is public domain, in a plate's credit and in the list of all credits |
+| Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago| A ground on which a plate is public domain, in a plate's credit and in the list of all credits |
 
 `Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
 
@@ -125,7 +141,9 @@ The seven Fan Art rows are not printed on a card either: they label the site's o
 
 The five cookie banner rows label the banner a first-time visitor sees and the footer link that brings it back.
 
-The last two rows are not printed on a card either: they label the links from a bird's detail view to its pages on eBird, All About Birds and Wikipedia. Please translate them like any other label.
+The two `Learn more about this bird` and `Wikipedia (English)` rows are not printed on a card either: they label the links from a bird's detail view to its pages on eBird, All About Birds and Wikipedia. Please translate them like any other label.
+
+The rows from `Historical plates` on belong to the historical plates: the public-domain pictures from old bird books that a visitor can choose in place of the silhouettes, the note that opens when they are chosen, the credit under a plate on a card's own page, and the list of all credits. Artists' names, book titles, years and the names of a library and of a source in a credit are not translated; only these labels and sentences are. In the row with `{plates}` and `{birds}`, keep those two words and their braces exactly as they are: the site puts the two numbers in their place, wherever your sentence has them. The same goes for `{institution}` and `{source}`, where the site puts the two names: `Biodiversity Heritage Library, via Wikimedia Commons`.
 
 `The card in words` and `All cards` label a card's own page, which opens when a card is chosen from the list. The tiles on that page have no words of their own: they are drawn with the card's symbols.
 

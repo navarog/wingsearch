@@ -8,7 +8,9 @@ import { test, expect, openFilters, searchBox, tiles } from './fixtures'
 // The site used to offer three displays there: the silhouettes, Robbie's hand-drawn birds and
 // pictures made with Stable Diffusion, an AI model. The public site no longer has the third:
 // Stonemaier Games' page of fan projects, which lists this site, allows no AI-generated content.
-// The pictures stay in the repository for a local build (`npm run build:ai-pack`).
+// The pictures stay in the repository for a local build (`npm run build:ai-pack`). The public
+// site's third display is now the historical plates, which are scans of old bird books in the
+// public domain and have tests of their own (plates.spec.ts).
 //
 // These tests run against the public build, like every other test here. The last group is for
 // a local build with the pack and runs only when E2E_AI_PACK is set (the commands are in
@@ -56,14 +58,14 @@ async function choseThePackBefore(page: Page, baseURL: string) {
 test.describe('the public site', () => {
   test.skip(LOCAL, 'this build is a local one, with the pack')
 
-  test('offers the silhouettes and the hand-drawn birds, and nothing AI-made', async ({ page, baseURL }) => {
+  test('offers the silhouettes, the hand-drawn birds and the historical plates, and nothing AI-made', async ({ page, baseURL }) => {
     await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
     await page.goto('./')
     await showSelect(page)
     await expect(select(page)).toHaveText('Silhouettes')
 
     await select(page).click()
-    await expect(options(page)).toHaveText(['Silhouettes', 'Robbie\'s birds'])
+    await expect(options(page)).toHaveText(['Silhouettes', 'Robbie\'s birds', 'Historical plates'])
     // The whole page with the list open, the list included.
     await expect(page.locator('body')).not.toContainText(/AI-made|diffusion/i)
 
@@ -97,7 +99,7 @@ test.describe('the public site', () => {
       await showSelect(page)
       await expect(select(page)).toHaveText('Silhouettes')
       await select(page).click()
-      await expect(options(page)).toHaveText(['Silhouettes', 'Robbie\'s birds'])
+      await expect(options(page)).toHaveText(['Silhouettes', 'Robbie\'s birds', 'Historical plates'])
       await expect(options(page).first()).toHaveAttribute('aria-selected', 'true')
 
       // And it stays so on the next visit.
@@ -138,7 +140,7 @@ test.describe('a local build with the pack', () => {
     await page.goto('./')
     await showSelect(page)
     await select(page).click()
-    await expect(options(page)).toHaveText(['Silhouettes', 'Robbie\'s birds', 'AI-made (Stable Diffusion)'])
+    await expect(options(page)).toHaveText(['Silhouettes', 'Robbie\'s birds', 'Historical plates', 'AI-made (Stable Diffusion)'])
 
     await options(page).filter({ hasText: 'AI-made' }).click()
     const dialog = page.getByRole('dialog')
