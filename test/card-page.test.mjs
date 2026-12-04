@@ -8,7 +8,8 @@
 //   and asks for the picture only when it comes into view (page-plate.spec.ts). The service worker
 //   must not fetch plates ahead of time either: they are a picture for each card, like the birds'
 //   own, and are kept once a visit has shown them. The site has no plate yet, so this is held on
-//   the addresses the page would ask for, with a stand-in pack of two cards.
+//   the addresses the page would ask for, with a stand-in pack of two cards. The words of a
+//   plate's credit are rows that come with the plates: they are asked for once the site has one.
 // Run with `npm run test:data`.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -29,20 +30,33 @@ const TEMPLATES = [
   'src/app/bird-card/bird-card-detail/bird-card-detail.component.html',
   'src/app/bird-card/card-page-bar/card-page-bar.component.html',
   'src/app/bird-card/card-tiles/card-tiles.component.html',
-  'src/app/page-plate/page-plate.component.html',
 ];
+const PLATE_TEMPLATE = 'src/app/page-plate/page-plate.component.html';
 const wordsOf = file => [...read(file).matchAll(/words\('((?:[^'\\]|\\.)+)'\)/g)].map(([, text]) => text.replace(/\\'/g, '\''));
 const powerTitles = [...read('src/app/store/card-words.ts').match(/POWER_TITLES[^=]*=\s*\{([^}]+)\}/)[1].matchAll(/'([A-Z ]+)'/g)].map(([, text]) => text);
 const WORDS = [...new Set([...TEMPLATES.flatMap(wordsOf), ...powerTitles])];
 
+// The words of a plate's credit: the ones its template hands over, and the grounds, which it takes
+// from a table. A ground's text can be written as two strings joined by `+`.
+const plateService = read('src/app/page-plate/page-plates.service.ts');
+const grounds = [...plateService.match(/GROUND_TEXT[^=]*=\s*\{([\s\S]+?)\n\}/)[1].matchAll(/:\s*((?:'(?:[^'\\]|\\.)*'\s*\+?\s*)+)/g)]
+  .map(([, joined]) => [...joined.matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(([, part]) => part).join(''));
+const PLATE_WORDS = [...new Set([...wordsOf(PLATE_TEMPLATE), ...grounds])];
+// Whether the site has plates: the entry of extra-assets.json the page reads.
+const hasPlates = 'plates' in JSON.parse(read('src/assets/data/extra-assets.json'));
+
 test('the page takes its words from the translation, and the test finds them', () => {
   assert.ok(LANGUAGES.length === 11, `eleven languages beside English, found ${LANGUAGES.length}`);
   for (const word of ['The card in words', 'All cards', 'Points', 'Habitat', 'Food cost', 'Nest', 'Egg limit', 'Wingspan',
-    'Beak direction', 'Continents', 'public domain', 'Scan on Wikimedia Commons', 'Also on the plate', 'WHEN ACTIVATED', 'GAME END'])
+    'Beak direction', 'Continents', 'WHEN ACTIVATED', 'GAME END'])
     assert.ok(WORDS.includes(word), `"${word}" is no longer among the page's words: ${WORDS.join(' | ')}`);
+  for (const word of ['Source', 'Also on the plate', 'Public domain: the artist died more than 100 years ago',
+    'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago'])
+    assert.ok(PLATE_WORDS.includes(word), `"${word}" is no longer among the words of a plate's credit: ${PLATE_WORDS.join(' | ')}`);
+  assert.equal(grounds.length, 4, `the four grounds: ${grounds.join(' | ')}`);
   // A word written into a template as plain text would be English for everyone. The headings the
   // dialog always had in English are the ones allowed to stay so.
-  for (const file of TEMPLATES) {
+  for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {
     assert.doesNotMatch(read(file), /\|\s*translate\b/, `${file}: the pipe is pure and does not run again when the language file arrives; use words()`);
   }
 });
@@ -54,6 +68,18 @@ test('every word of the page is a row of the Other sheet in every language', () 
     for (const word of WORDS) if (!(word in rows)) missing.push(`${language}: "${word}"`);
   }
   assert.deepEqual(missing, [], 'add the row to the Other sheet of i18n/template.xlsx, run scripts/transform/sync-i18n-sheets.py, then the language notebook');
+});
+
+// The site has no plate until the pack arrives, and the pack brings these rows with it: the same
+// words are what its own credit is written in. Until then nobody is shown them, and a row here
+// would be a second copy of the pack's. From the day the site has a plate, they have to be rows.
+test('the words of a plate\'s credit are rows of the Other sheet once the site has plates', { skip: !hasPlates && 'the site has no plates' }, () => {
+  const missing = [];
+  for (const language of LANGUAGES) {
+    const rows = other(language);
+    for (const word of PLATE_WORDS) if (!(word in rows)) missing.push(`${language}: "${word}"`);
+  }
+  assert.deepEqual(missing, [], 'the plates are there and these words of their credit on a card\'s page have no row');
 });
 
 test('the fold\'s line is translated in all eleven languages', () => {

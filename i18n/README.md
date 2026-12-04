@@ -125,9 +125,6 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Egg limit| Under the number of eggs the card can hold |
 | Wingspan| Under the card's wingspan |
 | Continents| Under the number of continents coloured in on the card's map |
-| public domain| Ends the credit under an old bird plate on a card's page: `John Gould · The Birds of Europe · 1837 · public domain`. Lower case, as it follows the year |
-| Scan on Wikimedia Commons| Link from that credit to the page of the scan the picture was cut from |
-| Also on the plate| Introduces the scientific names of other species drawn on the same plate |
 
 `Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
 
@@ -138,8 +135,6 @@ The five cookie banner rows label the banner a first-time visitor sees and the f
 The last two rows are not printed on a card either: they label the links from a bird's detail view to its pages on eBird, All About Birds and Wikipedia. Please translate them like any other label.
 
 The rows from `The card in words` to `Continents` label a card's own page, which opens when a card is chosen from the list. The seven words that stand under a tile (`Points` to `Continents`, and `Beak direction`) have little room: on a phone a tile is about 85 pixels wide, so please prefer a short word.
-
-The last three rows are for the picture from an old bird book that a card's page shows where the site has one, and its credit.
 
 Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken.
 

@@ -5,7 +5,7 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { firstValueFrom } from 'rxjs'
 import { PagePlateComponent } from './page-plate.component'
-import { PLATE_PACK, PagePlates, Plate, PlatePack, creditLine } from './page-plates.service'
+import { GROUND_TEXT, PLATE_PACK, PagePlates, Plate, PlateCredit, PlatePack, creditLine, groundDetail } from './page-plates.service'
 import { TranslatePipe } from '../translate.pipe'
 import ExtraAssets from '../../assets/data/extra-assets.json'
 import { birdCards } from '../store/card-data'
@@ -17,16 +17,16 @@ const STAND_IN: PlatePack = {
   picture: id => `assets/cards/birds/${id}.webp`,
   credits: 'stand-in/plates.json',
 }
-const CREDITS = {
+const CREDITS: { about: string, plates: Record<number, PlateCredit> } = {
   about: 'A stand-in for the file of credits.',
   plates: {
     2: {
-      artist: 'A. Painter', work: 'Birds of a Stand-in Land', year: '1850',
-      page: 'https://commons.wikimedia.org/wiki/File:Stand-in_plate_2.jpg', ground: 'artist',
+      artist: 'A. Painter', work: 'Birds of a Stand-in Land', year: '1850', source: 'Wikimedia Commons',
+      page: 'https://commons.wikimedia.org/wiki/File:Stand-in_plate_2.jpg', ground: 'artist', last: 'A. Painter', died: 1890,
     },
     2000: {
-      artist: 'B. Engraver', year: 'c. 1800', page: 'https://commons.wikimedia.org/wiki/File:Stand-in_plate_2000.jpg',
-      ground: 'before-1870', also: ['Calliphlox mitchellii'],
+      artist: 'B. Engraver', year: 'c. 1800', source: 'A Stand-in Library',
+      page: 'https://library.example/stand-in/leaf/2000', ground: 'before-1870', also: ['Calliphlox mitchellii'],
     },
   },
 }
@@ -153,6 +153,13 @@ describe('the plate of a card\'s page', () => {
       expect(creditLine(CREDITS.plates[2])).toBe('A. Painter · Birds of a Stand-in Land · 1850')
       expect(creditLine(CREDITS.plates[2000])).toBe('B. Engraver · c. 1800')
     })
+
+    it('has words for every ground a plate can be in the public domain on, and names the artist only where that is the ground', () => {
+      for (const ground of ['artist', 'before-1870', 'us-before-1929', 'old-publication'] as const)
+        expect(GROUND_TEXT[ground]).withContext(ground).toMatch(/^Public domain: /)
+      expect(groundDetail(CREDITS.plates[2])).toBe(' (A. Painter, 1890)')
+      expect(groundDetail(CREDITS.plates[2000])).toBe('')
+    })
   })
 
   describe('on the page', () => {
@@ -189,11 +196,14 @@ describe('the plate of a card\'s page', () => {
       const plate: Plate = { picture: 'assets/cards/birds/2.webp?plate-in-view', credit: CREDITS.plates[2] }
       const el = show(plate, 'Acorn Woodpecker')
 
-      // The credit is there from the start, and so is the picture's place, at the plate's shape.
-      expect(el.querySelector('figcaption .credit').textContent.trim())
-        .toBe('A. Painter · Birds of a Stand-in Land · 1850 · public domain')
+      // The credit is there from the start, and so is the picture's place, at the plate's shape:
+      // who made it, where the scan is, and why it may be shown.
+      expect(el.querySelector('figcaption .credit').textContent.trim()).toBe('A. Painter · Birds of a Stand-in Land · 1850')
+      expect(el.querySelector('figcaption .source').textContent.trim()).toBe('Source: Wikimedia Commons')
+      expect(el.querySelector('figcaption .ground').textContent.trim())
+        .toBe('Public domain: the artist died more than 100 years ago (A. Painter, 1890)')
       const link = el.querySelector<HTMLAnchorElement>('figcaption a')
-      expect(link.textContent.trim()).toBe('Scan on Wikimedia Commons')
+      expect(link.textContent.trim()).toBe('Wikimedia Commons')
       expect(link.href).toBe('https://commons.wikimedia.org/wiki/File:Stand-in_plate_2.jpg')
       expect(link.target).toBe('_blank')
       expect(link.rel).toBe('noopener noreferrer')
@@ -224,7 +234,12 @@ describe('the plate of a card\'s page', () => {
     it('names the other species on the plate, where the credit lists any', () => {
       const el = show({ picture: 'assets/cards/birds/2000.webp?plate-also', credit: CREDITS.plates[2000] }, 'Amethyst Woodstar')
 
-      expect(el.querySelector('figcaption .credit').textContent.trim()).toBe('B. Engraver · c. 1800 · public domain')
+      expect(el.querySelector('figcaption .credit').textContent.trim()).toBe('B. Engraver · c. 1800')
+      // The source is named as the credit names it: not every scan is on the same site.
+      expect(el.querySelector('figcaption .source').textContent.trim()).toBe('Source: A Stand-in Library')
+      expect(el.querySelector<HTMLAnchorElement>('figcaption a').href).toBe('https://library.example/stand-in/leaf/2000')
+      expect(el.querySelector('figcaption .ground').textContent.trim())
+        .toBe('Public domain: made before 1870, and the source states that its artist died more than 100 years ago')
       expect(el.querySelector('figcaption .also').textContent.trim()).toBe('Also on the plate: Calliphlox mitchellii')
     })
 

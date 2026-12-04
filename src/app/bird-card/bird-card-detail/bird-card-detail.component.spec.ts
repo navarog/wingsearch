@@ -312,8 +312,11 @@ describe('BirdCardDetailComponent', () => {
     }
     const SCAN = 'https://commons.wikimedia.org/wiki/File:Stand-in'
     const CREDITS = { plates: {
-      2: { artist: 'A. Painter', work: 'Birds of a Stand-in Land', year: '1850', page: `${SCAN}.jpg`, ground: 'artist' },
-      2000: { artist: 'B. Engraver', year: 'c. 1800', page: `${SCAN}_2.jpg`, ground: 'before-1870' },
+      2: {
+        artist: 'A. Painter', work: 'Birds of a Stand-in Land', year: '1850',
+        source: 'Wikimedia Commons', page: `${SCAN}.jpg`, ground: 'artist',
+      },
+      2000: { artist: 'B. Engraver', year: 'c. 1800', source: 'Wikimedia Commons', page: `${SCAN}_2.jpg`, ground: 'before-1870' },
     } }
 
     it('is left out where the site has none, and nothing is asked for', () => {

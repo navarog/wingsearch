@@ -4,6 +4,9 @@ import { Observable, of } from 'rxjs'
 import { catchError, map, shareReplay } from 'rxjs/operators'
 import ExtraAssets from '../../assets/data/extra-assets.json'
 
+/** Why a plate is in the public domain. */
+export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication'
+
 /** One plate's entry in the credits file, keyed there by card id. */
 export interface PlateCredit {
   artist: string
@@ -11,10 +14,14 @@ export interface PlateCredit {
   work?: string
   /** A year, a span of years, or what is known instead: `c. 1800`, `before 1851` */
   year: string
-  /** The page of the scan the picture was cut from */
+  /** What the source is called: "Wikimedia Commons", or a library */
+  source: string
+  /** The scan's own page at that source: the page the picture was cut from */
   page: string
-  /** Why the plate is in the public domain */
-  ground: string
+  ground: PlateGround
+  /** For the `artist` ground: the artist who died last, and when */
+  last?: string
+  died?: number
   /** Scientific names of other species drawn on the same plate */
   also?: string[]
 }
@@ -54,6 +61,22 @@ export const PLATE_PACK = new InjectionToken<PlatePack>('the plates the site has
 /** "John Gould · The Birds of Europe · 1837": names, titles and years, so the same in every language. */
 export const creditLine = (credit: PlateCredit): string =>
   [credit.artist, credit.work, credit.year].filter(Boolean).join(' · ')
+
+/**
+ * The grounds in words. Like `Source` and `Also on the plate`, these are rows of the `Other`
+ * translation sheet that come with the plates themselves: the site has no plate without them.
+ */
+export const GROUND_TEXT: Record<PlateGround, string> = {
+  artist: 'Public domain: the artist died more than 100 years ago',
+  'before-1870': 'Public domain: made before 1870, and the source states that its artist died more than 100 years ago',
+  'us-before-1929': 'Public domain: published in the United States before 1929',
+  'old-publication': 'Public domain: published more than 140 years ago, and the source states that its author ' +
+    'died more than 70 years ago',
+}
+
+/** "(Edward Lear, 1888)" after the `artist` ground, nothing after the others. */
+export const groundDetail = (credit: PlateCredit): string =>
+  credit.ground === 'artist' && credit.last ? ` (${credit.last}, ${credit.died})` : ''
 
 /**
  * Whether there is a plate for a card, and what its credit is: the one question the card's page asks.

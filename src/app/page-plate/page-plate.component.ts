@@ -1,6 +1,6 @@
 import { AfterViewInit, Component, ElementRef, Input, OnChanges, OnDestroy, ViewChild, inject, signal } from '@angular/core'
 import { TranslatePipe } from '../translate.pipe'
-import { Plate, creditLine } from './page-plates.service'
+import { GROUND_TEXT, Plate, creditLine, groundDetail } from './page-plates.service'
 
 /**
  * A card's plate on the card's page: the picture with its credit under it. The picture is asked for
@@ -34,6 +34,12 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
 
   get credit(): string {
     return creditLine(this.plate.credit)
+  }
+
+  /** Why the plate may be shown, in the reader's language; nothing for a ground the page has no words for. */
+  get ground(): string {
+    const text = GROUND_TEXT[this.plate.credit.ground]
+    return text ? this.words(text) + groundDetail(this.plate.credit) : ''
   }
 
   // Through the pipe's `transform()` and not `| translate`: the pipe is pure, and on a card's own

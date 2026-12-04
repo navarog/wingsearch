@@ -26,7 +26,7 @@
 figcaption {
     display: flex;
     flex-wrap: wrap;
-    gap: 2px 12px;
+    gap: 2px;
     margin-top: 8px;
     font-family: Jost, sans-serif;
     font-size: 13px;
@@ -39,6 +39,8 @@ figcaption {
         color: #4a4139;
     }
 
+    .source,
+    .ground,
     .also {
         flex-basis: 100%;
     }
