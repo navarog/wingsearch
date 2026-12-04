@@ -4,6 +4,7 @@ import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { BirdCardDetailComponent } from './bird-card-detail.component'
 import { IconizePipe } from '../../iconize.pipe'
+import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
 import { TranslatePipe } from '../../translate.pipe'
 import { birdCards } from '../../store/card-data'
@@ -29,7 +30,7 @@ describe('BirdCardDetailComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [BirdCardDetailComponent, IconizePipe, SafePipe, TranslatePipe],
+      declarations: [BirdCardDetailComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe],
       providers: [
         provideMockStore({ initialState: { app: { bonusCards: [], birdCards: [], expansion: {}, translatedContent: {} } } }),
         { provide: MAT_DIALOG_DATA, useValue: data },
