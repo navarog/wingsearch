@@ -20,6 +20,7 @@ import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { SearchComponent } from './search.component'
 import { CookiesService } from '../cookies.service'
 import { AnalyticsService } from '../analytics.service'
+import { AnalyticsEventDirective } from '../analytics-event.directive'
 import { bonusCardSearch, changeLanguage, resetLanguage, search } from '../store/app.actions'
 import { LANGUAGES, defaultQuery } from '../store/view-address'
 import { FakeAddressBar } from '../view-address.fake'
@@ -150,10 +151,8 @@ describe('SearchComponent', () => {
       component.eggs = { min: 2, max: 4 }
       component.onEggsChange()
 
-      expect(bar.entries).toEqual([
-        '', '?nest=cavity,ground,platform,wild,none', '?find=heron&nest=cavity,ground,platform,wild,none',
-        '?find=heron&nest=cavity,ground,platform,wild,none&eggs=2-4',
-      ])
+      // The click keeps the bowl nests and takes the other five away.
+      expect(bar.entries).toEqual(['', '?nest=bowl', '?find=heron&nest=bowl', '?find=heron&nest=bowl&eggs=2-4'])
     })
 
     it('stores the sets when the visitor switches one, and the address stays plain', () => {
@@ -284,7 +283,7 @@ describe('SearchComponent', () => {
 
       bar.back()
 
-      expect(component.query.nest.bowl).toBe(false)
+      expect(component.query.nest).toEqual({ bowl: true, cavity: false, ground: false, none: false, platform: false, wild: false })
       expect(component.query.eggs).toEqual({ min: 0, max: 6 })
       expect(component.eggs).toEqual({ min: 0, max: 6 })
       expect(lastSearch()).toEqual({ ...component.query, type: search.type })
@@ -304,7 +303,7 @@ describe('SearchComponent', () => {
     it('do not search again for an entry with the same view, so a card closed with Back leaves the list as it was', () => {
       open()
       component.toggleNest('bowl')
-      bar.routerWrites('?nest=cavity,ground,platform,wild,none')
+      bar.routerWrites('?nest=bowl')
       const searches = dispatched(search.type).length
 
       bar.back()
@@ -346,17 +345,20 @@ describe('SearchComponent', () => {
 describe('SearchComponent template', () => {
   let fixture: ComponentFixture<SearchComponent>
   let toggle: HTMLElement
+  let cookies: jasmine.SpyObj<CookiesService>
+  let sendEvent: jasmine.Spy
 
   beforeEach(() => {
-    const cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie', 'hasConsent'])
+    cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie', 'hasConsent'])
     cookies.getCookie.and.returnValue('')
+    sendEvent = jasmine.createSpy('sendEvent')
     TestBed.configureTestingModule({
       imports: [
         NoopAnimationsModule, FormsModule, ReactiveFormsModule, MatAutocompleteModule, MatButtonModule,
         MatChipsModule, MatExpansionModule, MatFormFieldModule, MatInputModule, MatIconModule,
         MatSelectModule, MatTooltipModule, NgxSliderModule,
       ],
-      declarations: [SearchComponent, TranslatePipe],
+      declarations: [SearchComponent, TranslatePipe, AnalyticsEventDirective],
       providers: [
         provideMockStore({ initialState: { app: {
           activeBonusCards: [], bonusCards: [], translatedContent: {},
@@ -364,11 +366,11 @@ describe('SearchComponent template', () => {
         } } }),
         { provide: CookiesService, useValue: cookies },
         { provide: MatDialog, useValue: {} },
-        { provide: AnalyticsService, useValue: { pageAddress: () => {} } },
+        { provide: AnalyticsService, useValue: { pageAddress: () => {}, sendEvent } },
         { provide: ADDRESS_BAR, useValue: new FakeAddressBar() },
         { provide: Router, useValue: { events: NEVER } },
       ],
-      // app-stats and the analytics directive are not under test.
+      // app-stats is not under test.
       schemas: [NO_ERRORS_SCHEMA],
     })
     fixture = TestBed.createComponent(SearchComponent)
@@ -560,6 +562,278 @@ describe('SearchComponent template', () => {
       keydown(clear, 'Enter')
 
       expect(document.activeElement).toBe(clear)
+    })
+  })
+
+  // The rows of filter buttons: what a click does, what the row then shows, and what the keyboard
+  // and a screen reader get. Rendered, because the buttons and their state are the template's.
+  describe('the rows of filter buttons', () => {
+    const POWERS = ['brown power', 'pink power', 'white power', 'teal power', 'yellow power']
+    const FOODS = ['invertebrate', 'seed', 'fruit', 'fish', 'rodent', 'nectar', 'wild (food)', 'no-food']
+    const NESTS = ['bowl nest', 'cavity nest', 'ground nest', 'platform nest', 'wild nest', 'no nest']
+    const BEAKS = ['beak pointing left', 'beak pointing right']
+    const PACKS = [
+      'Additional Asian Avians promo pack', 'British Birds promo pack', 'Birds of Canada promo pack',
+      'Birds of Continental Europe promo pack', 'Birds of New Zealand promo pack', 'Birds of U.S.A. promo pack',
+    ]
+
+    const component = () => fixture.componentInstance
+    const button = (name: string) =>
+      fixture.nativeElement.querySelector(`[role="button"][aria-label="${name}"]`) as HTMLElement
+    const click = (...names: string[]) => names.forEach(name => {
+      button(name).click()
+      fixture.detectChanges()
+    })
+    const where = (names: string[], test: (button: HTMLElement) => boolean) => names.filter(name => test(button(name)))
+    /** The buttons a screen reader hears as switched on. */
+    const pressed = (names: string[]) => where(names, each => each.getAttribute('aria-pressed') === 'true')
+    /** The buttons with the mark of a value that is switched on. */
+    const marked = (names: string[]) => where(names, each => each.classList.contains('chosen'))
+    /** The buttons drawn faint. */
+    const faint = (names: string[]) => where(names, each => each.classList.contains('inactive'))
+    /** The button at a row's end that takes the row's filter away, when the row has one. */
+    const wayBack = (name: string) => fixture.nativeElement.querySelector(`button[aria-label="${name}"]`) as HTMLElement
+    const WAYS_BACK = ['Show all power colors', 'Show all foods', 'Show all nest types', 'Show all beak directions']
+    const key = (target: HTMLElement, name: 'Enter' | ' ', init: KeyboardEventInit = {}) => {
+      const event = new KeyboardEvent('keydown', { key: name, cancelable: true, bubbles: true, ...init })
+      target.dispatchEvent(event)
+      fixture.detectChanges()
+      return event
+    }
+
+    it('are buttons the keyboard reaches, each named after what it shows', () => {
+      for (const name of [...POWERS, ...FOODS, ...NESTS, ...BEAKS, ...PACKS]) {
+        expect(button(name)).withContext(name).not.toBeNull()
+        expect(button(name).getAttribute('tabindex')).withContext(name).toBe('0')
+        // The picture says nothing a second time.
+        expect(button(name).querySelector('img').getAttribute('alt')).withContext(name).toBe('')
+      }
+      expect(fixture.nativeElement.querySelectorAll('.filter-row [role="button"], .packs [role="button"]').length).toBe(27)
+    })
+
+    it('start with every power, nest and beak in the list, no food asked for, nothing marked and no way back to show', () => {
+      expect(pressed(POWERS)).toEqual(POWERS)
+      expect(pressed(NESTS)).toEqual(NESTS)
+      expect(pressed(BEAKS)).toEqual(BEAKS)
+      expect(pressed(FOODS)).toEqual([])
+      expect(marked([...POWERS, ...FOODS, ...NESTS, ...BEAKS])).toEqual([])
+      expect(faint([...POWERS, ...NESTS, ...BEAKS])).toEqual([])
+      expect(WAYS_BACK.filter(name => wayBack(name))).toEqual([])
+    })
+
+    it('keep only the power colour that was clicked, mark it and draw the others faint', () => {
+      click('yellow power')
+
+      expect(component().query.colors).toEqual({ brown: false, pink: false, white: false, teal: false, yellow: true })
+      expect(pressed(POWERS)).toEqual(['yellow power'])
+      expect(marked(POWERS)).toEqual(['yellow power'])
+      expect(faint(POWERS)).toEqual(['brown power', 'pink power', 'white power', 'teal power'])
+      // The other rows are as they were.
+      expect(pressed(NESTS)).toEqual(NESTS)
+      expect(marked(NESTS)).toEqual([])
+    })
+
+    it('add a second colour with the next click, and take a colour away with a click on one that is on', () => {
+      click('yellow power', 'pink power')
+      expect(pressed(POWERS)).toEqual(['pink power', 'yellow power'])
+      expect(marked(POWERS)).toEqual(['pink power', 'yellow power'])
+
+      click('yellow power')
+      expect(pressed(POWERS)).toEqual(['pink power'])
+    })
+
+    it('show every colour again when the last one is switched off, and nothing is marked then', () => {
+      click('yellow power', 'yellow power')
+
+      expect(component().query.colors).toEqual(defaultQuery().colors)
+      expect(pressed(POWERS)).toEqual(POWERS)
+      expect(marked(POWERS)).toEqual([])
+      expect(wayBack('Show all power colors')).toBeNull()
+    })
+
+    it('do the same for the nests', () => {
+      click('ground nest')
+      expect(component().query.nest).toEqual({ bowl: false, cavity: false, ground: true, none: false, platform: false, wild: false })
+      expect(pressed(NESTS)).toEqual(['ground nest'])
+      expect(marked(NESTS)).toEqual(['ground nest'])
+
+      click('platform nest')
+      expect(pressed(NESTS)).toEqual(['ground nest', 'platform nest'])
+
+      click('ground nest', 'platform nest')
+      expect(component().query.nest).toEqual(defaultQuery().nest)
+    })
+
+    it('keep the beak that was clicked, are left with neither when it is switched off, and show both after the way back', () => {
+      click('beak pointing left')
+      expect(component().query.beak).toEqual({ left: true, right: false })
+      expect(marked(BEAKS)).toEqual(['beak pointing left'])
+
+      click('beak pointing left')
+      expect(component().query.beak).toEqual({ left: false, right: false })
+      expect(pressed(BEAKS)).toEqual([])
+      expect(faint(BEAKS)).toEqual(BEAKS)
+
+      wayBack('Show all beak directions').click()
+      fixture.detectChanges()
+      expect(component().query.beak).toEqual({ left: true, right: true })
+      expect(wayBack('Show all beak directions')).toBeNull()
+    })
+
+    it('have a way back at the end of each row that filters, and only there', () => {
+      click('yellow power')
+      expect(WAYS_BACK.filter(name => wayBack(name))).toEqual(['Show all power colors'])
+
+      click('fish', 'platform nest', 'beak pointing right')
+      expect(WAYS_BACK.filter(name => wayBack(name))).toEqual(WAYS_BACK)
+
+      for (const name of WAYS_BACK) {
+        wayBack(name).click()
+        fixture.detectChanges()
+      }
+      expect(WAYS_BACK.filter(name => wayBack(name))).toEqual([])
+      expect(component().query).toEqual(defaultQuery())
+    })
+
+    it('go back to everything in one step from a row with several values, without touching another row', () => {
+      click('yellow power', 'pink power', 'brown power', 'ground nest')
+      wayBack('Show all power colors').click()
+      fixture.detectChanges()
+
+      expect(component().query.colors).toEqual(defaultQuery().colors)
+      expect(pressed(NESTS)).toEqual(['ground nest'])
+    })
+
+    it('put the focus on the row\'s first button when the way back is used, since that button goes', () => {
+      // Nothing in a closed panel can take the focus.
+      fixture.nativeElement.querySelector('mat-expansion-panel-header').click()
+      fixture.detectChanges()
+      click('teal power')
+      const back = wayBack('Show all power colors')
+      back.focus()
+      back.click()
+      fixture.detectChanges()
+
+      expect(document.activeElement).toBe(button('brown power'))
+    })
+
+    it('tell a screen reader the three states of a food: not asked for, must have, must not have', () => {
+      expect(button('fish').getAttribute('aria-pressed')).toBe('false')
+
+      click('fish')
+      expect(component().query.food.fish).toBe(1)
+      expect(button('fish').getAttribute('aria-pressed')).toBe('true')
+      expect(marked(FOODS)).toEqual(['fish'])
+      expect(faint(FOODS)).toEqual(FOODS.filter(name => name !== 'fish'))
+
+      click('fish')
+      expect(component().query.food.fish).toBe(2)
+      expect(button('fish')).toBeNull()
+      expect(button('fish excluded').getAttribute('aria-pressed')).toBe('true')
+      expect(button('fish excluded').classList.contains('exclude')).toBe(true)
+      expect(button('fish excluded').classList.contains('chosen')).toBe(false)
+
+      click('fish excluded')
+      expect(component().query.food.fish).toBe(0)
+      expect(button('fish').getAttribute('aria-pressed')).toBe('false')
+      expect(wayBack('Show all foods')).toBeNull()
+    })
+
+    // A player's own sets: one click for each box, as it was.
+    it('switch one promo pack with one click, which carries its mark from the start', () => {
+      expect(marked(PACKS)).toEqual(PACKS)
+
+      click('British Birds promo pack')
+
+      expect(component().query.promoPack).toEqual({ ...defaultQuery().promoPack, promoUK: false })
+      expect(pressed(PACKS)).toEqual(PACKS.filter(name => name !== 'British Birds promo pack'))
+      expect(marked(PACKS)).toEqual(PACKS.filter(name => name !== 'British Birds promo pack'))
+      expect(faint(PACKS)).toEqual(['British Birds promo pack'])
+      expect(cookies.setCookie).toHaveBeenCalledWith('expansion.promoUK', '0', 365)
+
+      click('British Birds promo pack')
+      expect(component().query.promoPack).toEqual(defaultQuery().promoPack)
+    })
+
+    it('leave out the colours and the food no switched-on set has, and still keep one colour on a click', () => {
+      // The base game alone: no teal or yellow power in it, and no nectar.
+      component().expansionChange(['core'])
+      click(...PACKS)
+      expect(pressed(PACKS)).toEqual([])
+
+      expect(button('teal power')).toBeNull()
+      expect(button('yellow power')).toBeNull()
+      expect(button('nectar')).toBeNull()
+      expect(wayBack('Show all power colors')).toBeNull()
+
+      click('pink power')
+      expect(component().query.colors).toEqual({ brown: false, pink: true, white: false, teal: false, yellow: false })
+
+      // With the three colours on screen all on, the two without a button are on again as well.
+      click('brown power', 'white power')
+      expect(component().query.colors).toEqual(defaultQuery().colors)
+    })
+
+    it('are pressed by Enter and by Space, once for each press, and Space does not scroll the page', () => {
+      const enter = key(button('yellow power'), 'Enter')
+      expect(pressed(POWERS)).toEqual(['yellow power'])
+      expect(enter.defaultPrevented).toBe(true)
+
+      const space = key(button('ground nest'), ' ')
+      expect(pressed(NESTS)).toEqual(['ground nest'])
+      expect(space.defaultPrevented).toBe(true)
+
+      // A key that is held down repeats; the button was pressed once.
+      key(button('pink power'), 'Enter')
+      key(button('pink power'), 'Enter', { repeat: true })
+      expect(pressed(POWERS)).toEqual(['pink power', 'yellow power'])
+
+      key(button('fish'), ' ')
+      key(button('beak pointing left'), 'Enter')
+      key(button('British Birds promo pack'), ' ')
+      expect(component().query.food.fish).toBe(1)
+      expect(component().query.beak).toEqual({ left: true, right: false })
+      expect(component().query.promoPack.promoUK).toBe(false)
+    })
+
+    // What Analytics hears of a click is the event and the label each button has always sent (five
+    // of the promo packs have always sent an empty label), from the keyboard as from the mouse, and
+    // nothing for the way back.
+    it('tell Analytics what they always told it, and nothing new', () => {
+      const told = () => sendEvent.calls.allArgs().map(([name, parameters]) => `${name}/${parameters.event_label}`)
+
+      click(...POWERS)
+      expect(told()).toEqual(['brown', 'pink', 'white', 'teal', 'yellow'].map(label => `Toggle power/${label}`))
+
+      sendEvent.calls.reset()
+      click(...FOODS)
+      expect(told()).toEqual(
+        ['invertebrate', 'seed', 'fruit', 'fish', 'rodent', 'nectar', 'wild', 'no-food'].map(label => `Toggle food/${label}`))
+
+      sendEvent.calls.reset()
+      click(...NESTS)
+      expect(told()).toEqual(['bowl', 'cavity', 'ground', 'platform', 'wild', 'none'].map(label => `Toggle nest/${label}`))
+
+      sendEvent.calls.reset()
+      click(...BEAKS)
+      expect(told()).toEqual(['Toggle beak/left', 'Toggle beak/right'])
+
+      sendEvent.calls.reset()
+      click(...PACKS)
+      expect(told()).toEqual(['promoAsia', '', '', '', '', ''].map(label => `Toggle pack/${label}`))
+
+      sendEvent.calls.reset()
+      key(button('yellow power'), 'Enter')
+      expect(told()).toEqual(['Toggle power/yellow'])
+
+      sendEvent.calls.reset()
+      click('platform nest')
+      sendEvent.calls.reset()
+      for (const name of WAYS_BACK.filter(each => wayBack(each))) {
+        wayBack(name).click()
+        fixture.detectChanges()
+      }
+      expect(told()).toEqual([])
     })
   })
 })
