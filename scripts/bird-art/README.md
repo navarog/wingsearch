@@ -129,14 +129,14 @@ a command. The file is named after the card's id, which comes from the site's ow
 - **What is read and said of a file is bounded.** Packed text inside a PNG is unpacked up to
   256 kB a text and 1 MB a file; what is left packed is counted, and row 5 is then for the eye.
   Of the kinds of part a file carries, twelve are named and the others counted.
+- **The decoder is confined where the system allows it**: see the sandbox, above. The script
+  itself narrows what reaches the decoder (PNG or JPEG by its first bytes, a header it could
+  follow, a size under the limits) and what the decoder can reach (no server).
 - **The stored picture carries nothing of the sent file** but its pixels: it is encoded anew from
   them, and the colour profile the encoder adds is taken out, so the file holds the picture and
   its transparency and nothing else. `test/bird-art.test.mjs` holds every picture of the pack to
   that.
 
-- **The decoder is confined where the system allows it**: see the sandbox, above. The script
-  itself narrows what reaches the decoder (PNG or JPEG by its first bytes, a header it could
-  follow, a size under the limits) and what the decoder can reach (no server).
 ## What is done to the picture
 
 1. A transparent ground is kept. A ground of one plain colour is taken out from the edges inwards,

@@ -726,76 +726,6 @@ test.describe('the commands, on pictures the test draws', () => {
     })
   })
 
-  test('the browser the script works in can ask no server for anything', async () => {
-    // "A server" is one this test starts on the same machine and counts requests on: nothing
-    // leaves the machine whether the script's browser refuses the request or not.
-    const asked: string[] = []
-    const server = createServer((request, response) => {
-      asked.push(request.url)
-      response.end('answered')
-    })
-    await new Promise<void>(listening => server.listen(0, '127.0.0.1', listening))
-    try {
-      const url = `http://127.0.0.1:${(server.address() as AddressInfo).port}/`
-      const result = beside(`
-        import { openCodec } from './scripts/bird-art/browser.mjs'
-        const codec = await openCodec()
-        const fetched = await codec.page.evaluate(url => fetch(url).then(() => 'answered', () => 'refused'), process.argv[1])
-        const drawn = await codec.page.evaluate(url => new Promise(done => {
-          Object.assign(new Image(), { onload: () => done('answered'), onerror: () => done('refused'), src: url + 'picture.png' })
-        }), process.argv[1])
-        const closed = await codec.close().then(() => 'closed without a word', error => error.message)
-        console.log(JSON.stringify({ fetched, drawn, attempted: codec.attempted, closed }))`, url)
-      expect(result).toEqual({
-        fetched: 'refused', drawn: 'refused', attempted: [url, `${url}picture.png`],
-        closed: expect.stringContaining(`The browser tried to ask for ${url}`),
-      })
-      expect(asked).toEqual([])
-    } finally {
-      await new Promise(closed => server.close(closed))
-    }
-  })
-})
-
-// The script's numbers for what a card prints over its picture were measured on the built site.
-// This measures them again on the build under test, at both window sizes, so that a change to a
-// card's layout fails here and not in a maintainer's review of a picture.
-test('a card prints over its bird picture where the import script says it does', async ({ page }) => {
-  for (const [id, kind, tag, classes] of [
-    ['2', 'Bird', 'app-bird-card', { 'the habitat box': '.grey-square', 'the name box': '.title-border', 'the power': '.power-row' }],
-    ['2000', 'Hummingbird', 'app-hummingbird-card', {
-      'the group box': '.green-square', 'the name box': '.title-border', 'the two symbols': '.lower-column',
-    }],
-  ] as [string, string, string, Record<string, string>][]) {
-    await page.goto(`card/${id}`)
-    const wrapper = page.locator(`.card-detail-panel ${tag} .content-wrapper`)
-    await wrapper.waitFor()
-    await page.evaluate(() => document.fonts.ready)
-    const measured = await wrapper.evaluate((element, selectors) => {
-      const card = element.getBoundingClientRect()
-      const style = getComputedStyle(element)
-      const box = (selector: string) => {
-        const part = element.querySelector(selector).getBoundingClientRect()
-        return {
-          left: (part.left - card.left) / card.width, right: (part.right - card.left) / card.width,
-          top: (part.top - card.top) / card.height, bottom: (part.bottom - card.top) / card.height,
-        }
-      }
-      return {
-        shape: card.height / card.width, size: style.backgroundSize, position: style.backgroundPosition, picture: style.backgroundImage,
-        boxes: Object.fromEntries(Object.entries(selectors).map(([what, selector]) => [what, box(selector)])),
-        upperRow: box('.upper-row').bottom,
-        wingspan: element.querySelector('.wingspan-value')
-          ? { ...box('.wingspan-icon'), top: box('.wingspan-value').top } : null,
-      }
-    }, classes)
-
-    const window = SCRIPT.windows[kind]
-    expect(measured.picture, 'the picture is a background of the card').toContain(`/${id}.webp`)
-    expect(measured.shape).toBeCloseTo(624 / 400, 2)
-    expect(measured.size).toBe(`${Math.round(window.art.size * 100)}% auto`)
-    expect(measured.position).toBe(`${window.art.x * 100}% ${window.art.y * 100}%`)
-    // Half a percent of the card: two pixels of the 400 a panel's card is wide.
   test('the browser that reads a picture is in Chromium\'s sandbox where that starts; where not, the command says so', async ({ page }) => {
     test.skip(process.platform === 'win32', 'reads the machine\'s list of processes with ps')
     // Whether the sandbox starts on this machine at all, found out without the script.
@@ -878,6 +808,76 @@ test('a card prints over its bird picture where the import script says it does',
     })
   })
 
+  test('the browser the script works in can ask no server for anything', async () => {
+    // "A server" is one this test starts on the same machine and counts requests on: nothing
+    // leaves the machine whether the script's browser refuses the request or not.
+    const asked: string[] = []
+    const server = createServer((request, response) => {
+      asked.push(request.url)
+      response.end('answered')
+    })
+    await new Promise<void>(listening => server.listen(0, '127.0.0.1', listening))
+    try {
+      const url = `http://127.0.0.1:${(server.address() as AddressInfo).port}/`
+      const result = beside(`
+        import { openCodec } from './scripts/bird-art/browser.mjs'
+        const codec = await openCodec()
+        const fetched = await codec.page.evaluate(url => fetch(url).then(() => 'answered', () => 'refused'), process.argv[1])
+        const drawn = await codec.page.evaluate(url => new Promise(done => {
+          Object.assign(new Image(), { onload: () => done('answered'), onerror: () => done('refused'), src: url + 'picture.png' })
+        }), process.argv[1])
+        const closed = await codec.close().then(() => 'closed without a word', error => error.message)
+        console.log(JSON.stringify({ fetched, drawn, attempted: codec.attempted, closed }))`, url)
+      expect(result).toEqual({
+        fetched: 'refused', drawn: 'refused', attempted: [url, `${url}picture.png`],
+        closed: expect.stringContaining(`The browser tried to ask for ${url}`),
+      })
+      expect(asked).toEqual([])
+    } finally {
+      await new Promise(closed => server.close(closed))
+    }
+  })
+})
+
+// The script's numbers for what a card prints over its picture were measured on the built site.
+// This measures them again on the build under test, at both window sizes, so that a change to a
+// card's layout fails here and not in a maintainer's review of a picture.
+test('a card prints over its bird picture where the import script says it does', async ({ page }) => {
+  for (const [id, kind, tag, classes] of [
+    ['2', 'Bird', 'app-bird-card', { 'the habitat box': '.grey-square', 'the name box': '.title-border', 'the power': '.power-row' }],
+    ['2000', 'Hummingbird', 'app-hummingbird-card', {
+      'the group box': '.green-square', 'the name box': '.title-border', 'the two symbols': '.lower-column',
+    }],
+  ] as [string, string, string, Record<string, string>][]) {
+    await page.goto(`card/${id}`)
+    const wrapper = page.locator(`.card-detail-panel ${tag} .content-wrapper`)
+    await wrapper.waitFor()
+    await page.evaluate(() => document.fonts.ready)
+    const measured = await wrapper.evaluate((element, selectors) => {
+      const card = element.getBoundingClientRect()
+      const style = getComputedStyle(element)
+      const box = (selector: string) => {
+        const part = element.querySelector(selector).getBoundingClientRect()
+        return {
+          left: (part.left - card.left) / card.width, right: (part.right - card.left) / card.width,
+          top: (part.top - card.top) / card.height, bottom: (part.bottom - card.top) / card.height,
+        }
+      }
+      return {
+        shape: card.height / card.width, size: style.backgroundSize, position: style.backgroundPosition, picture: style.backgroundImage,
+        boxes: Object.fromEntries(Object.entries(selectors).map(([what, selector]) => [what, box(selector)])),
+        upperRow: box('.upper-row').bottom,
+        wingspan: element.querySelector('.wingspan-value')
+          ? { ...box('.wingspan-icon'), top: box('.wingspan-value').top } : null,
+      }
+    }, classes)
+
+    const window = SCRIPT.windows[kind]
+    expect(measured.picture, 'the picture is a background of the card').toContain(`/${id}.webp`)
+    expect(measured.shape).toBeCloseTo(624 / 400, 2)
+    expect(measured.size).toBe(`${Math.round(window.art.size * 100)}% auto`)
+    expect(measured.position).toBe(`${window.art.x * 100}% ${window.art.y * 100}%`)
+    // Half a percent of the card: two pixels of the 400 a panel's card is wide.
     const same = (found: Box, written: Box, what: string) => {
       for (const side of ['left', 'right', 'top', 'bottom']) {
         // The power runs to the card's lower edge in the script's numbers; the row itself ends above the footer.
