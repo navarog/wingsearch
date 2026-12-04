@@ -7,7 +7,8 @@ import { dateOf, keyOfDay, poolOf } from '../src/app/daily/daily-schedule'
 // few moves a player makes.
 
 type Bird = {
-  'Common name': string, 'Scientific name': string, id: number, Set: string, CardType: string, Color: string | null, Wingspan: string | number,
+  'Common name': string, 'Scientific name': string, id: number, Set: string, CardType: string,
+  Color: string | null, Wingspan: string | number,
 }
 const birds: Bird[] = JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'master.json'), 'utf8'))
 const pool = poolOf(birds as never)

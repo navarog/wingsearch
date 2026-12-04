@@ -291,6 +291,53 @@ test('the list links to the puzzle, and Back returns to the list as it was left'
   await expect(tiles(page).first()).toBeVisible()
 })
 
+// "See the whole card" opens the bird's page, which has ways out of its own: the way back in its
+// bar, Close, Escape and, where the screen has room beside the sheet, a click there. Each leaves the
+// card for the list, as it does for a card opened from the list; Back from the list is the card
+// again, and Back from the card the solved puzzle. Whichever way the card went, the list behind it
+// is let go of the width the page held it at: left held, the puzzle's page would be held at it.
+const waysOut = 'a card opened from the solved puzzle is left for the list by the page\'s own ways out, and by Back for the puzzle'
+test(waysOut, async ({ page }) => {
+  await openDaily(page)
+  await guess(page, NAME)
+  const cardPage = page.locator('.card-page')
+  const held = () => page.evaluate(() => document.body.style.width)
+  const ways: [string, () => Promise<unknown>][] = [
+    ['the way back in the bar', () => cardPage.getByRole('button', { name: 'All cards', exact: true }).click()],
+    ['Close', () => cardPage.getByRole('button', { name: 'Close' }).click()],
+    ['Escape', () => page.keyboard.press('Escape')],
+  ]
+  await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
+  const paper = await cardPage.locator('.sheet').boundingBox()
+  if (paper.x > 40) ways.push(['a click beside the sheet', () => page.mouse.click(paper.x / 2, 400)])
+  await page.goBack()
+
+  for (const [way, leave] of ways) {
+    await expect(reveal(page).locator('.result'), `at the puzzle before ${way}`).toHaveText('Solved in 1!')
+    await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
+    await expectPath(page, `card/${ANSWER.id}`)
+    await expect(cardPage.locator('h1')).toHaveText(NAME)
+    await expect(page.locator('mat-dialog-container')).toBeFocused()
+    expect(await held(), 'the list is held while the page is open').not.toBe('')
+
+    await leave()
+    await expectPath(page, '')
+    await expect(page.getByRole('dialog'), `the card after ${way}`).toHaveCount(0)
+    await expect(tiles(page).first()).toBeVisible()
+    await expect(page.locator('app-daily-page')).toHaveCount(0)
+    expect(await held(), `the list's width after ${way}`).toBe('')
+
+    await page.goBack()
+    await expectPath(page, `card/${ANSWER.id}`)
+    await expect(cardPage.locator('h1')).toHaveText(NAME)
+    await page.goBack()
+    await expectPath(page, 'daily')
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    expect(await held(), 'the list\'s width at the puzzle').toBe('')
+  }
+  await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
+})
+
 test('with storage refused the game is played, and the page says nothing can be kept', async ({ page }) => {
   await page.addInitScript(() => {
     Object.defineProperty(window, 'localStorage', {

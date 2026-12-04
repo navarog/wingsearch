@@ -255,7 +255,9 @@ board, and a second win makes a streak of two. Midnight is also passed at the en
 clocks go forward in the tests' zone, a day of 23 hours: the number changes at the visitor's
 midnight, which a count of 24-hour spans gets wrong for an hour. The list's link leads to the
 plain `/daily` from a filtered list, the solved page's link opens the bird's card, and Back
-returns to each as it was left. With `localStorage` refused the game is played and the page says nothing can be kept. A
+returns to each as it was left. The card is the bird's page, and the page's own ways out (the way
+back in its bar, Close, Escape, a click beside the sheet where there is room) lead to the list,
+from where Back is the card again and then the solved puzzle. With `localStorage` refused the game is played and the page says nothing can be kept. A
 new row's tiles and the reveal must be animating straight after a guess, and for a visitor who
 asked for reduced motion no animation or transition may be running at those moments. At the
 phone size one test shrinks the screen to what an on-screen keyboard leaves and requires the
