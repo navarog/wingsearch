@@ -87,6 +87,17 @@ list. It also checks the tile's focus ring (shown for the keyboard, not after a 
 of the controls that show only an icon: the language and expansion choices, the bonus-card field,
 the eight slider handles and the rulings' source links, in the dialogs and in the rulings view.
 
+[enter-in-search.spec.ts](enter-in-search.spec.ts) is about the search field, which sits inside
+the header of the filter panel, and the header opens or closes the panel on every Enter and Space
+that reaches it. The test types a name and presses Enter, with the panel closed and with it open:
+the panel's state, the list and the place of its first card must be what they were. At the desktop
+size the field keeps the focus; at the phone size, where the main pointer is a finger, it gives the
+focus up (which is what puts an on-screen keyboard away) and takes it back on a tap. Space in the
+field must type a space, Enter and Space on the field's clear button must clear the search and
+leave the panel alone, and the header itself must still open and close the panel from the keyboard
+(Tab to it, where it is tinted as the focused header always was, then Enter and Space) and on a
+click.
+
 [species-links.spec.ts](species-links.spec.ts) opens `/card/11` (American Robin) and checks the
 links under the card art: eBird, All About Birds and Wikipedia, each with its exact address and
 `target="_blank"` with `rel="noopener"`, and no request from the page to any of those three sites.
