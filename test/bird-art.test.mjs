@@ -158,6 +158,22 @@ test('the credit file is the index: its keys are the cards that have a picture, 
   assert.deepEqual(Object.keys(file.pictures).sort(), pictures.sort())
 })
 
+// Angular leaves a .gitkeep out of a build by itself only at the top of an assets folder, and
+// this one is two folders down. Without the line the build ships the empty file and the service
+// worker's list names it. (e2e/bird-art.spec.ts looks at the build itself; this says it sooner.)
+test('the build takes the pack\'s folder without the empty file that keeps it in the repository', () => {
+  assert.ok(existsSync(join(root, PACK_DIR, '.gitkeep')), 'the folder is kept by a .gitkeep')
+  const builds = Object.values(JSON.parse(readFileSync(join(root, 'angular.json'), 'utf8')).projects).map(project => project.architect.build)
+  for (const build of builds) {
+    const copied = [build.options, ...Object.values(build.configurations ?? {})].flatMap(options => options.assets ?? [])
+    const whole = copied.filter(entry => entry.input === 'src/assets' && entry.glob === '**/*')
+    assert.equal(whole.length, 1, 'one entry copies the assets folder whole')
+    assert.ok(whole[0].ignore.includes('**/.gitkeep'), 'that entry leaves out .gitkeep at any depth')
+    // And nothing else of the pack is left out: its pictures are .webp, its credit file is .json.
+    assert.deepEqual(whole[0].ignore.filter(pattern => /webp|json|birds-community|data\//.test(pattern)), [])
+  }
+})
+
 test('the README says, where it names the repository\'s licence, that the pack\'s pictures are not under it', () => {
   const licence = readFileSync(join(root, 'README.md'), 'utf8').split(/^## License$/m)[1] ?? ''
   assert.match(licence, /src\/assets\/cards\/birds-community\b[^.]*\bnot under it\./)

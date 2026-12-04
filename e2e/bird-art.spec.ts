@@ -871,6 +871,25 @@ test.describe('the commands, on pictures the test draws', () => {
   })
 })
 
+// Not the script but the build: the pack's folder is kept in the repository by an empty file,
+// which angular.json keeps out of the build by name (Angular leaves such a file out by itself
+// only at the top of an assets folder). What reaches the build is the pack's pictures and the
+// credit file, and nothing else.
+test('the pack reaches the build as its pictures and its credit file, without the file that keeps its folder', async ({ isMobile }) => {
+  test.skip(isMobile, 'the build is the same at both sizes')
+  expect(existsSync(join(ROOT, PACK, '.gitkeep')), 'the folder is kept by a .gitkeep').toBe(true)
+  const built = Object.keys(files(SITE))
+  expect(built.length).toBeGreaterThan(1000)
+  expect(built.filter(path => basename(path).startsWith('.git'))).toEqual([])
+  expect(readFileSync(join(SITE, 'ngsw.json'), 'utf8')).not.toContain('.gitkeep')
+  // The credit file is served as it is in the repository, and the folder holds one picture for each of its records.
+  const credits = readFileSync(join(ROOT, RECORDS))
+  expect(readFileSync(join(SITE, 'assets', 'data', 'community-art.json')).equals(credits)).toBe(true)
+  const folder = join('assets', 'cards', 'birds-community')
+  expect(built.filter(path => dirname(path) === folder).sort())
+    .toEqual(Object.keys(JSON.parse(credits.toString()).pictures).map(id => join(folder, `${id}.webp`)).sort())
+})
+
 // The script's numbers for what a card prints over its picture were measured on the built site.
 // This measures them again on the build under test, at both window sizes, so that a change to a
 // card's layout fails here and not in a maintainer's review of a picture.
