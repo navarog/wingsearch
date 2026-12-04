@@ -98,7 +98,9 @@ function readPng(bytes) {
     if (type === 'acTL') throw new Refusal('The file is an animated PNG; the form asks for one still picture.')
     if (type === 'tEXt' || type === 'zTXt' || type === 'iTXt') {
       const end = data.indexOf(0)
-      const keyword = data.toString('latin1', 0, Math.max(0, end))
+      // The keyword is the sender's bytes like everything else: at most the 79 the format allows,
+      // and printed in quotes with what is not plainly seen written out.
+      const keyword = show(data.toString('latin1', 0, Math.min(Math.max(0, end), 79)), 79)
       let text = Buffer.alloc(0)
       let packed = false
       if (type === 'tEXt') text = data.subarray(end + 1)
@@ -114,15 +116,15 @@ function readPng(bytes) {
         try {
           text = inflateSync(text, { maxOutputLength: LIMITS.text })
         } catch {
-          found.others.push(`a packed text "${keyword}" that does not unpack within ${number(LIMITS.text)} bytes (left packed)`)
+          found.others.push(`a packed text ${keyword} that does not unpack within ${number(LIMITS.text)} bytes (left packed)`)
           continue
         }
       }
-      found.texts.push({ where: `PNG text "${keyword}"`, text: printable(text.toString(type === 'iTXt' ? 'utf8' : 'latin1')) })
+      found.texts.push({ where: `PNG text ${keyword}`, text: printable(text.toString(type === 'iTXt' ? 'utf8' : 'latin1')) })
     } else if (type === 'eXIf') found.texts.push({ where: 'Exif', text: data.toString('latin1') })
     else if (type === 'caBX') found.others.push('content credentials (C2PA)')
     // Chunks a program wrote for itself: the second letter is lower case.
-    else if (/^[a-z][a-z]/.test(type)) found.others.push(`a private chunk "${type}"`)
+    else if (/^[a-z][a-z]/.test(type)) found.others.push(`a private chunk ${show(type)}`)
   }
   if (!ended) throw broken('it has no end')
   if (at < bytes.length) found.others.push(`${number(bytes.length - at)} bytes after the picture's end`)

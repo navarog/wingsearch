@@ -582,6 +582,49 @@ test('what the file carries besides the picture is read, and a mark of an AI too
   assert.deepEqual(inspect(jpegHeader(900, 1350, [[0xeb, 'JP\0\0c2pa']]), 'bird.jpg').carries, ['content credentials (C2PA)'])
 })
 
+test('what the file says about itself is printed in quotes, cut, and with nothing a terminal would act on', () => {
+  const escape = from(0x1b) + '[2J' + from(0x07)
+  const found = inspect(png(shape(4, 6), [
+    ['tEXt', `Soft${escape}ware\0x`], ['tEXt', `${'k'.repeat(5000)}\0x`], ['ab' + from(0x1b, 0x07), 'x'], ['zTXt', `${escape}\0\0not packed`],
+  ]), 'bird.png')
+  assert.deepEqual(found.carries, [
+    'PNG text "Soft\\u{1b}[2J\\u{7}ware"', `PNG text "${'k'.repeat(79)}"`, 'a private chunk "ab\\u{1b}\\u{7}"',
+    'a packed text "\\u{1b}[2J\\u{7}" that does not unpack within 262,144 bytes (left packed)',
+  ])
+  const inJpeg = inspect(jpegHeader(900, 1350, [[0xe5, `Tool${escape}\0data`]]), 'bird.jpg')
+  assert.deepEqual(inJpeg.carries, ['application data "Tool\\u{1b}[2J\\u{7}"'])
+  assert.ok(![...found.carries, ...inJpeg.carries].some(text => /[^\x20-\x7e]/.test(text)))
+})
+
+test('a file cut off anywhere, or with any one byte changed, is read or refused: the reader never faults', () => {
+  const files = [
+    [png(shape(3, 4), [['tEXt', 'Software\0Krita'], ['iTXt', 'XML:com.adobe.xmp\0\0\0\0\0<x/>'], ['zTXt', Buffer.concat([Buffer.from('k\0\0'), deflateSync(Buffer.from('text'))])]]), 'bird.png'],
+    [jpegHeader(900, 1350, [[0xe1, 'Exif\0\0MM'], [0xfe, 'a comment'], [0xeb, 'JP\0\0c2pa']]), 'bird.jpg'],
+  ]
+  let read = 0
+  let refused = 0
+  const attempt = (bytes, name) => {
+    try {
+      inspect(bytes, name)
+      read++
+    } catch (error) {
+      assert.ok(error instanceof Refusal, `${name}: ${error.stack}`)
+      refused++
+    }
+  }
+  for (const [whole, name] of files) {
+    for (let length = 0; length <= whole.length; length++) attempt(whole.subarray(0, length), name)
+    for (let at = 0; at < whole.length; at++) {
+      for (const value of [0x00, 0xff, whole[at] ^ 0x80]) {
+        const changed = Buffer.from(whole)
+        changed[at] = value
+        attempt(changed, name)
+      }
+    }
+  }
+  assert.ok(read > 100 && refused > 100, `${read} read, ${refused} refused`)
+})
+
 test('a packed text in the file is unpacked up to a limit and no further', () => {
   // 8 MB of zeros pack into a few kilobytes. It is left packed, and said.
   const bomb = Buffer.concat([Buffer.from('Comment\0\0', 'latin1'), deflateSync(Buffer.alloc(8 * 1024 * 1024))])
