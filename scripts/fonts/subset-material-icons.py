@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Makes src/assets/fonts/material-icons.woff2: Material Icons with only the icons the site uses.
 
-    tar -xzf "$(npm pack --silent material-icons@1.13.14)"
-    scripts/fonts/subset-material-icons.py package/iconfont/material-icons.woff2
+    dir=$(mktemp -d) && (cd "$dir" && tar -xzf "$(npm pack --silent material-icons@1.13.14)")
+    scripts/fonts/subset-material-icons.py "$dir/package/iconfont/material-icons.woff2"
 
 The icons are listed, one name per line, in src/assets/fonts/material-icons.list. The package's
 file has 2,189 icons in 128 kB; a page draws an icon by writing its name (<mat-icon>close</mat-icon>),

@@ -177,11 +177,19 @@ To add an icon, add its name to `material-icons.list` (the names are the ones in
 (`scripts/requirements.txt` pins them, and the script refuses other versions):
 
 ```sh
-tar -xzf "$(npm pack --silent material-icons@1.13.14)"    # unpacks into package/
-scripts/fonts/subset-material-icons.py package/iconfont/material-icons.woff2
+dir=$(mktemp -d) && (cd "$dir" && tar -xzf "$(npm pack --silent material-icons@1.13.14)")
+scripts/fonts/subset-material-icons.py "$dir/package/iconfont/material-icons.woff2"
 ```
 
-Run again, this gives the same file byte for byte. The script checks that it was given the
+The first line fetches the package into a temporary folder, so that nothing is left in the
+repository; run both from the repository's root. Run again, this gives the same file byte for
+byte. The script checks that it was given the
 package's file, writes `material-icons.woff2`, and puts the file's SHA-256 into the table above
 and the icons' names into the line above. With `--check` it writes nothing and says whether the
 file here is the one it would make.
+
+The file keeps its address when its content changes, and GitHub Pages lets a browser keep a file
+for ten minutes. So for up to ten minutes after a deploy that adds an icon, a browser that
+loaded the site just before it, and runs without the service worker, can show the new icon's
+name in letters. The service worker fetches a file again when its content is not the one the
+new version lists, so its visitors get the new font together with the new pages.

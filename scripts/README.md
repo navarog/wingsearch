@@ -150,12 +150,13 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 
 `subset-material-icons.py` makes `src/assets/fonts/material-icons.woff2`: Material Icons with
 only the icons listed in `src/assets/fonts/material-icons.list`, which are the ones the site
-draws. To add an icon, add its name to the list and run it on the package's file:
+draws. To add an icon, add its name to the list and run it on the package's file, from the
+repository's root (the package goes into a temporary folder, so nothing is left in the tree):
 
 ```bash
-tar -xzf "$(npm pack --silent material-icons@1.13.14)"    # unpacks into package/
-scripts/fonts/subset-material-icons.py package/iconfont/material-icons.woff2
-scripts/fonts/subset-material-icons.py --check package/iconfont/material-icons.woff2   # write nothing, compare
+dir=$(mktemp -d) && (cd "$dir" && tar -xzf "$(npm pack --silent material-icons@1.13.14)")
+scripts/fonts/subset-material-icons.py "$dir/package/iconfont/material-icons.woff2"
+scripts/fonts/subset-material-icons.py --check "$dir/package/iconfont/material-icons.woff2"   # write nothing, compare
 ```
 
 It needs the `fonttools` and `brotli` of `requirements.txt`, at exactly those versions, so that
