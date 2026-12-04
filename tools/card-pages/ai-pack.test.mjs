@@ -55,9 +55,13 @@ test('no text of the build names the pack or says "AI-made": not the page\'s scr
   for (const file of ['index.html', 'ngsw.json', 'assets/data/extra-assets.json'])
     assert.ok(texts.includes(file), `${file} is not in the build`)
   assert.ok(texts.some(file => /^main[-.\w]*\.js$/.test(file)), 'the build has no main script')
-  const found = texts.filter(file => {
+  // The first place in each file, with what stands round it, so that the failure shows the sentence.
+  const found = texts.flatMap(file => {
     const text = readFileSync(join(dist, file), 'utf8')
-    return NAMES_THE_PACK.test(text) || SAYS_AI_MADE.test(text)
+    const match = NAMES_THE_PACK.exec(text) || SAYS_AI_MADE.exec(text)
+    if (!match) return []
+    const round = text.slice(Math.max(0, match.index - 40), match.index + match[0].length + 40).replace(/\s+/g, ' ')
+    return [`${file} says "${match[0]}": ...${round}...`]
   })
-  assert.deepEqual(found.slice(0, 10), [])
+  assert.deepEqual(found.slice(0, 10), [], `${found.length} text files of the build name the pack or say "AI-made"`)
 })

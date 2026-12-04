@@ -129,12 +129,12 @@ const publicSources = walk(join(root, 'src'))
 
 test('nothing outside src/ai-pack reads a file of that folder', () => {
   // An import, a require or a url() whose address leads into the folder.
-  const reads = /(?:from|import|require\s*\(|url\s*\()\s*\(?\s*['"][^'"\n]*ai-pack/
+  const reads = /(?:from|import|require\s*\(|url\s*\()\s*\(?\s*['"`][^'"`\n]*ai-pack/
   const found = publicSources.flatMap(file => read(file).split('\n')
     .map((line, i) => reads.test(line) ? `${file}:${i + 1}: ${line.trim()}` : null).filter(Boolean))
   assert.deepEqual(found, [])
   for (const line of ['import \'./ai-pack/add\'', 'import { AI_PACK } from "../ai-pack/ai-pack"', 'const p = require(\'./ai-pack/pictures.json\')',
-    'await import(\'../ai-pack/main\')'])
+    'await import(\'../ai-pack/main\')', 'import(`./ai-pack/add`)', 'const p = require(`../ai-pack/pictures.json`)'])
     assert.match(line, reads, line)
 })
 
