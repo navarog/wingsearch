@@ -206,8 +206,10 @@ birds there. It used to offer AI-made pictures too, and the public build no long
 tests check that the select lists the two and that nothing on the page says "AI-made"; that a
 visitor whose browser still stores the choice of that pack (the `assetPack` cookie, set by hand,
 on the list's folder as the select wrote it) sees silhouettes, with no request for a picture of
-the pack and the stored choice gone, from the list and from a card's address; and that the address
-the pictures had answers 404. One more test is for a local build that has the pack. No workflow
+the pack and the stored choice gone, from the list and from a card's address; that the daily
+puzzle, which draws its birds in the chosen display and does not draw the list, shows silhouettes
+and asks for no picture of the pack either, with the stored choice gone once the visitor is at
+the list; and that the address the pictures had answers 404. One more test is for a local build that has the pack. No workflow
 builds one, so it only runs by hand:
 
 ```bash

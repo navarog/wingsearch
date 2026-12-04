@@ -33,6 +33,9 @@ export function wrongGuesses(count: number, number = TODAY): string[] {
   return birds.filter(bird => !bird.Set.startsWith('promo') && bird !== answer).slice(40, 40 + count).map(bird => bird['Common name'])
 }
 
+/** The card of a bird, by the name a player types. */
+export const birdNamed = (name: string) => birds.find(bird => bird['Common name'] === name)
+
 /** A moment of the day of puzzle No. `number`, in the tests' zone (UTC+1 in December). */
 export const at = (number = TODAY, time = '10:00:00') => new Date(`${dateOf(number)}T${time}+01:00`)
 

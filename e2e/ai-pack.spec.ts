@@ -1,6 +1,8 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
+import { puzzleNumber } from '../src/app/daily/daily-schedule'
+import { ZONE, answerOf, birdNamed, guess, openDaily, reveal, rows, wrongGuesses } from './daily'
 import { test, expect, openFilters, searchBox, tiles } from './fixtures'
 
 // The "Bird display" select, which the filter panel shows while the search text is `images`.
@@ -120,6 +122,47 @@ test.describe('the public site', () => {
     expect(await card.evaluate(element => getComputedStyle(element).backgroundImage)).toContain(`/assets/cards/birds/${OSPREY_ID}.webp`)
     expect(guard.requests.filter(url => PACK_PICTURE.test(url))).toEqual([])
     expect(await storedChoice(page)).toEqual([])
+  })
+
+  // The daily puzzle's page draws its birds in the chosen display too, and does not draw the list,
+  // which is what takes the stored choice away. So the choice is still stored while the puzzle is
+  // open. It names no file there, and it is gone once the visitor is at the list.
+  test.describe('at the daily puzzle', () => {
+    test.use(ZONE)
+
+    test('the puzzle draws silhouettes and asks for no picture of the pack, and the choice goes at the list',
+      async ({ page, baseURL, guard }) => {
+        // The puzzle's other tests hold the page's clock at a day of their own. This one plays the
+        // real day's bird, with the clock at the start of the hour: the stored choice is taken away
+        // by giving the cookie a date in the past by the page's clock, and the browser, which goes
+        // by its own, would keep a cookie that a page a week ahead had "deleted".
+        const now = new Date()
+        now.setMinutes(0, 0, 0)
+        const today = puzzleNumber(now, ZONE.timezoneId)
+        const inThePack = wrongGuesses(10, today).find(name => PACK_IDS.includes(String(birdNamed(name).id)))
+
+        await choseThePackBefore(page, baseURL)
+        await openDaily(page, now)
+        await guess(page, inThePack)
+        await guess(page, answerOf(today)['Common name'])
+        await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
+        await page.waitForLoadState('networkidle')
+
+        // Both guesses and the reveal: the silhouette, also of the bird the pack had a picture for.
+        const drawn = await page.locator('app-daily-row img.thumb, app-daily-reveal .plate img')
+          .evaluateAll((pictures: HTMLImageElement[]) => pictures.map(picture => picture.getAttribute('src')))
+        expect(drawn).toHaveLength(3)
+        expect(drawn.filter(picture => !/^assets\/cards\/birds\/\d+\.webp$/.test(picture))).toEqual([])
+        expect(await rows(page).last().locator('img.thumb').getAttribute('src')).toBe(`assets/cards/birds/${birdNamed(inThePack).id}.webp`)
+        expect(guard.requests.filter(url => PACK_PICTURE.test(url))).toEqual([])
+        expect((await storedChoice(page)).map(cookie => cookie.value)).toEqual(['diffusion'])
+
+        await page.getByRole('link', { name: 'All cards' }).click()
+        await expect(tiles(page)).toHaveCount(18)
+        await page.waitForLoadState('networkidle')
+        expect(guard.requests.filter(url => PACK_PICTURE.test(url))).toEqual([])
+        expect(await storedChoice(page)).toEqual([])
+      })
   })
 
   test('has no picture of the pack at the address it had', async ({ request }) => {
