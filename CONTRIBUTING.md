@@ -34,7 +34,7 @@ npm run start:ai-pack   # the dev server, with the pack as a third choice: "AI-m
 npm run build:ai-pack   # a production build with the pack, in dist/wingsearch-ai-pack
 ```
 
-Do not run either of them in a workflow, and do not copy a picture of that pack into another folder: `npm run test:data` and `npm run test:pages` fail on both.
+Do not run either of them in a workflow: `npm run test:data` fails on that. And do not copy a picture of that pack into another folder: `npm run test:data` fails on a copy anywhere under `src`, and `npm run test:pages` on one that reached the build.
 
 ## Submit a pull request
 1. Make your change, add tests, and make sure the tests still pass.
