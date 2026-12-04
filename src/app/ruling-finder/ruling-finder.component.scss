@@ -68,10 +68,31 @@
     }
 }
 
-.finder-results {
+.finder-results, .page-rulings {
     list-style: none;
     margin: 12px 0 0;
     padding: 0;
+}
+
+// The page of a card the question names. A bar like the status line's, in no colour: this is not a
+// judgement of how close the rulings under it are.
+.card-page {
+    margin: 20px 0 0;
+    padding: 8px 12px;
+    border-left: 4px solid #8a8a8a;
+    background-color: rgba(0, 0, 0, .04);
+    font-size: 15px;
+    line-height: 1.4;
+
+    .card-link {
+        margin-right: 0;
+        font-weight: 500;
+    }
+}
+
+// Straight under the status line when the question's words found nothing.
+.finder-status + .card-page {
+    margin-top: 12px;
 }
 
 // Typography follows the card dialog's `.rulings` block and the rulings view: Jost 300 at 18px, the

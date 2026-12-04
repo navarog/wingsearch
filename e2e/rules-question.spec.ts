@@ -151,6 +151,42 @@ test('when no ruling is close the page says so, and when nothing fits it shows n
   await expect(page).toHaveURL(/\/wingsearch\/rulings$/)
 })
 
+// Half the cards have no ruling written about them, only general ones, which do not hold the
+// card's name. Naming such a card used to show nothing of its page, and to say "name the card".
+test('a card the question names brings the rulings of its page, under a line of their own', async ({ page }) => {
+  await page.goto('./rulings')
+  await ask(page, 'Mallard')
+
+  // The words found nothing, and the page says so; it does not ask for a card to be named.
+  await expect(finder(page).getByRole('status')).toHaveText('No ruling on this site is close to this question.')
+  await expect(status(page)).toContainText('Try the words printed on the card.')
+  await expect(status(page)).not.toContainText('name the card')
+  await expect(rulings(page)).toHaveCount(0)
+
+  const line = finder(page).locator('.card-page')
+  await expect(line).toHaveText(/^\s*Your question names\s+Mallard\.\s+Its page has one ruling:\s*$/)
+  const onPage = finder(page).getByRole('list', { name: 'Rulings on the page of Mallard' }).locator('.ruling')
+  await expect(onPage).toHaveCount(1)
+  await expect(onPage.getByRole('heading')).not.toBeEmpty()
+  await expect(onPage.locator('.source')).toHaveCount(1)
+  const shown = await onPage.locator('.ruling-text').allInnerTexts()
+  expect(await finder(page).locator('.finder-body').evaluate(el => el.scrollWidth - el.clientWidth)).toBe(0)
+
+  // It is what the card's dialog lists, and the way back finds the question.
+  await line.getByRole('link', { name: 'Mallard' }).click()
+  await expect(page).toHaveURL(/\/wingsearch\/card\/\d+$/)
+  await expect(page.getByRole('dialog').locator('.card-content .title')).toHaveText('Mallard')
+  await expect(page.getByRole('dialog').locator('.rulings .ruling > span')).toHaveText(shown)
+  await page.goBack()
+  await expect(box(page)).toHaveValue('Mallard')
+  await expect(onPage).toHaveCount(1)
+
+  // A card with rulings of its own has them among the results, and gets no such line.
+  await ask(page, COWBIRD.question)
+  await expect(rulings(page).first().locator('.ruling-text')).toHaveText(COWBIRD.ruling)
+  await expect(finder(page).locator('.card-page')).toHaveCount(0)
+})
+
 test('a result leads to its card, and Back and closing the card both return to the question', async ({ page }) => {
   await page.goto('./')
   await entry(page).click()

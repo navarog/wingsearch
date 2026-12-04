@@ -32,57 +32,69 @@ as leaving it too. -->
   </p>
 
   @if (result(); as page) {
-    @if (page.hits.length) {
-      <ol class="finder-results" [class.nearest]="!page.close"
-        [attr.aria-label]="page.close ? 'Closest rulings' : 'Nearest rulings by wording'">
-        @for (hit of page.hits; track hit.entry.key) {
-          <li class="ruling">
-            <div class="ruling-header">
-              <!-- A ruling written about cards is headed by those cards; a general one by its own
-              heading, which some are written in icons. -->
-              <h3>
-                @if (hit.entry.general) {
-                  <span [innerHTML]="hit.entry.name | iconize"></span>
+    @for (group of groups(); track group.card?.id) {
+      <!-- A card the question names, when none of the rulings above is on its page: what its page
+      holds, as its dialog lists it. Not found by the question's words, and not called close. -->
+      @if (group.card; as card) {
+        <p class="card-page">
+          Your question names
+          <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
+            routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize"></a>.
+          {{ group.line }}
+        </p>
+      }
+      @if (group.entries.length) {
+        <ol [class.finder-results]="!group.card" [class.page-rulings]="group.card"
+          [class.nearest]="!group.card && !page.close" [attr.aria-label]="group.label">
+          @for (entry of group.entries; track entry.key) {
+            <li class="ruling">
+              <div class="ruling-header">
+                <!-- A ruling written about cards is headed by those cards; a general one by its own
+                heading, which some are written in icons. -->
+                <h3>
+                  @if (entry.general) {
+                    <span [innerHTML]="entry.name | iconize"></span>
+                  } @else {
+                    @for (card of entry.cards; track card.id) {
+                      <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
+                        routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize"></a>
+                    }
+                  }
+                </h3>
+                <!-- The source as the card's dialog gives it: a link out, or a note where it is a
+                rulebook, with the name the dialog gives it. -->
+                @if (entry.source.startsWith('http')) {
+                  <a class="source" appAnalyticsEvent="Ruling source" [eventLabel]="entry.id"
+                    [href]="entry.source" target="_blank" rel="noopener noreferrer"
+                    [attr.aria-label]="entry.source | rulingSource">
+                    <mat-icon svgIcon="externalLink"></mat-icon>
+                  </a>
                 } @else {
-                  @for (card of hit.entry.cards; track card.id) {
+                  <span class="source" tabindex="0" role="img" [matTooltip]="entry.source"
+                    [attr.aria-label]="entry.source | rulingSource">
+                    <mat-icon svgIcon="externalLink"></mat-icon>
+                  </span>
+                }
+              </div>
+              <div class="ruling-text" [innerHTML]="entry.text | iconize | safe" appLinkWatcher></div>
+              @if (entry.general && entry.cards.length) {
+                <div class="ruling-cards">
+                  <span class="label">Applies to:</span>
+                  @for (card of shownCards(entry); track card.id) {
                     <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
                       routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize"></a>
                   }
-                }
-              </h3>
-              <!-- The source as the card's dialog gives it: a link out, or a note where it is a
-              rulebook, with the name the dialog gives it. -->
-              @if (hit.entry.source.startsWith('http')) {
-                <a class="source" appAnalyticsEvent="Ruling source" [eventLabel]="hit.entry.id"
-                  [href]="hit.entry.source" target="_blank" rel="noopener noreferrer"
-                  [attr.aria-label]="hit.entry.source | rulingSource">
-                  <mat-icon svgIcon="externalLink"></mat-icon>
-                </a>
-              } @else {
-                <span class="source" tabindex="0" role="img" [matTooltip]="hit.entry.source"
-                  [attr.aria-label]="hit.entry.source | rulingSource">
-                  <mat-icon svgIcon="externalLink"></mat-icon>
-                </span>
+                  @if (entry.cards.length > CARD_LIMIT) {
+                    <button type="button" class="more" (click)="toggleCards(entry)">
+                      {{ hiddenCount(entry) ? '+' + hiddenCount(entry) + ' more cards' : 'Show fewer cards' }}
+                    </button>
+                  }
+                </div>
               }
-            </div>
-            <div class="ruling-text" [innerHTML]="hit.entry.text | iconize | safe" appLinkWatcher></div>
-            @if (hit.entry.general && hit.entry.cards.length) {
-              <div class="ruling-cards">
-                <span class="label">Applies to:</span>
-                @for (card of shownCards(hit.entry); track card.id) {
-                  <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
-                    routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize"></a>
-                }
-                @if (hit.entry.cards.length > CARD_LIMIT) {
-                  <button type="button" class="more" (click)="toggleCards(hit.entry)">
-                    {{ hiddenCount(hit.entry) ? '+' + hiddenCount(hit.entry) + ' more cards' : 'Show fewer cards' }}
-                  </button>
-                }
-              </div>
-            }
-          </li>
-        }
-      </ol>
+            </li>
+          }
+        </ol>
+      }
     }
   } @else {
     <div class="finder-intro">

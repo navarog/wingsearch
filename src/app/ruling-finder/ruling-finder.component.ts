@@ -6,6 +6,20 @@ import { BirdCard, BonusCard } from '../store/app.interfaces'
 import { RULINGS_PATH, State } from '../store/router'
 import { RulingEntry, RulingSearchResult, cardName, rulingFinder } from '../store/ruling-finder'
 
+/**
+ * One list of rulings on the page: the ones the question's words found, or the page of a card the
+ * question names.
+ */
+export interface RulingGroup {
+  /** The named card whose page this is; null for the rulings found by wording. */
+  card: BirdCard | BonusCard | null
+  /** What a screen reader calls the list. */
+  label: string
+  /** For a named card: what its page holds, in a few words. */
+  line: string
+  entries: RulingEntry[]
+}
+
 export const RULING_FINDER_TITLE_ID = 'ruling-finder-title'
 
 /**
@@ -96,7 +110,27 @@ export class RulingFinderComponent implements OnDestroy {
       + 'A ruling can be older than a newer reply from the publisher.'
     if (page.hits.length === 1) return 'This one is only the nearest by wording, and may be about something else.'
     if (page.hits.length) return `These ${page.hits.length} are only the nearest by wording, and may be about something else.`
-    return 'Try the words printed on the card, or name the card.'
+    // A card the question names was recognised, and its page follows: no telling the reader to name it.
+    return page.namedCards.length ? 'Try the words printed on the card.' : 'Try the words printed on the card, or name the card.'
+  })
+
+  /**
+   * The lists the page shows: the rulings the question's words found, then the page of each card it
+   * names when none of those rulings is on it (see `search` in store/ruling-finder.ts).
+   */
+  readonly groups = computed<RulingGroup[]>(() => {
+    const page = this.result()
+    if (!page) return []
+    const holds = (rulings: RulingEntry[]) => rulings.length > 1 ? `Its page has ${rulings.length} rulings:`
+      : rulings.length ? 'Its page has one ruling:' : 'Its page has no rulings.'
+    // Five bonus cards carry a marker before their name, which the link draws as an icon.
+    const plain = (card: BirdCard | BonusCard) => cardName(card).replace(/\[[^\]]*\]\s*/g, '')
+    const found = page.hits.map(hit => hit.entry)
+    return [
+      { card: null, label: page.close ? 'Closest rulings' : 'Nearest rulings by wording', line: '', entries: found },
+      ...page.cardPages.map(({ card, rulings }) =>
+        ({ card, label: `Rulings on the page of ${plain(card)}`, line: holds(rulings), entries: rulings })),
+    ]
   })
 
   /** The general rulings whose whole card list has been asked for, by `entry.key`. */

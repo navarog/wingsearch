@@ -9,8 +9,9 @@ import { ApplinkDirective } from '../applink.directive'
 import { IconizePipe } from '../iconize.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
 import { SafePipe } from '../safe.pipe'
+import { BirdCard } from '../store/app.interfaces'
 import { initialState } from '../store/app.reducer'
-import { rulingFinder } from '../store/ruling-finder'
+import { cardName, rulingFinder } from '../store/ruling-finder'
 import Fixture from '../store/ruling-finder.fixture.json'
 
 // The rules question page, rendered for real except for its Material parts: what it shows for a
@@ -33,6 +34,9 @@ describe('RulingFinderComponent', () => {
   }
   const status = (el: HTMLElement) => el.querySelector('.finder-status')
   const rulings = (el: HTMLElement) => Array.from(el.querySelectorAll<HTMLElement>('.finder-results > .ruling'))
+  // The page of a card the question names: its line, and the rulings under it.
+  const cardPages = (el: HTMLElement) => Array.from(el.querySelectorAll<HTMLElement>('.card-page'))
+  const pageRulings = (el: HTMLElement) => Array.from(el.querySelectorAll<HTMLElement>('.page-rulings > .ruling'))
   const words = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
 
   beforeEach(() => {
@@ -201,6 +205,74 @@ describe('RulingFinderComponent', () => {
     fixture.detectChanges()
     expect(words(region)).toBe('No ruling on this site is close to this question.')
     expect(el.querySelectorAll('[role="status"]').length).toBe(1)
+  })
+
+  // Half the cards have no ruling written about them, only general ones, and a general ruling does
+  // not hold the names of the cards it reaches. Naming such a card used to show none of its page,
+  // under a line that told the reader to name the card.
+  describe('for a card the question names', () => {
+    const card = (name: string) => initialState.birdCards.find(bird => bird['Common name'] === name)
+    const onPage = (bird: BirdCard) => [...bird.rulings, ...bird.additionalRulings].map(ruling =>
+      Object.assign(document.createElement('div'), { innerHTML: iconize.transform(ruling.text) }).innerHTML)
+    const texts = (shown: HTMLElement[]) => shown.map(ruling => ruling.querySelector('.ruling-text').innerHTML)
+
+    it('shows what its page holds, under a line of its own, when the words found none of it', () => {
+      const mallard = card('Mallard')
+      const el = open('Mallard')
+
+      expect(mallard.rulings.length).toBe(0)
+      expect(mallard.additionalRulings.length).toBe(1)
+      expect(rulings(el).length).toBe(0)
+      expect(words(status(el))).toBe('No ruling on this site is close to this question. Try the words printed on the card.')
+      expect(cardPages(el).map(words)).toEqual(['Your question names Mallard. Its page has one ruling:'])
+      expect(cardPages(el)[0].querySelector('a.card-link').getAttribute('href')).toBe(`/card/${mallard.id}`)
+      expect(el.querySelector('.page-rulings').getAttribute('aria-label')).toBe('Rulings on the page of Mallard')
+      expect(texts(pageRulings(el))).toEqual(onPage(mallard))
+      // A ruling there is shown as any other: its heading, its source, the cards it applies to.
+      expect(words(pageRulings(el)[0].querySelector('h3'))).toBe('Drawing cards')
+      expect(pageRulings(el)[0].querySelector('a.source').getAttribute('aria-label')).toMatch(/^Ruling source: /)
+      expect(pageRulings(el)[0].querySelectorAll('.ruling-cards a.card-link').length).toBe(8)
+      expect(el.querySelector('.page-rulings').classList).not.toContain('nearest')
+    })
+
+    it('shows it after the rulings the words did find, which stay what they were', () => {
+      const flycatcher = card('Acadian Flycatcher')
+      const el = open('Acadian Flycatcher')
+      const page = finder.search('Acadian Flycatcher')
+
+      expect(page.hits.length).toBe(1)
+      expect(page.hits[0].entry.cards.map(cardName)).not.toContain('Acadian Flycatcher')
+      expect(rulings(el).length).toBe(1)
+      expect(words(status(el))).toContain('This one is only the nearest by wording')
+      expect(cardPages(el).map(words)).toEqual(['Your question names Acadian Flycatcher. Its page has 2 rulings:'])
+      expect(texts(pageRulings(el))).toEqual(onPage(flycatcher))
+      // In the page's order: the results by wording, the line, the card's page.
+      const order = Array.from(el.querySelectorAll('.finder-status, .finder-results, .card-page, .page-rulings'))
+      expect(order.map(part => part.className.split(' ')[0])).toEqual(['finder-status', 'finder-results', 'card-page', 'page-rulings'])
+    })
+
+    it('says so when its page has no rulings', () => {
+      const bare = initialState.birdCards.find(bird => !bird.rulings.length && !bird.additionalRulings.length)
+      const el = open(`How does the ${bare['Common name']} work?`)
+
+      expect(cardPages(el).map(words)).toEqual([`Your question names ${bare['Common name']}. Its page has no rulings.`])
+      expect(el.querySelector('.page-rulings')).toBeNull()
+      expect(words(status(el))).not.toContain('name the card')
+    })
+
+    it('shows no page when a ruling of that card is among the results already', () => {
+      const el = open('Can the Bronzed Cowbird hold any eggs?')
+
+      expect(rulings(el).length).toBeGreaterThan(0)
+      expect(cardPages(el)).toEqual([])
+      expect(pageRulings(el)).toEqual([])
+    })
+
+    it('still tells a question that names no card to name it', () => {
+      const el = open('Which sleeves fit the bird cards?')
+      expect(words(status(el))).toContain('Try the words printed on the card, or name the card.')
+      expect(cardPages(el)).toEqual([])
+    })
   })
 
   it('searches at every letter, and writes the question into the address once the typing rests', fakeAsync(() => {

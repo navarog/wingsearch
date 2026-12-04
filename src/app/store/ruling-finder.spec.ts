@@ -2,8 +2,8 @@ import { appReducer, initialState } from './app.reducer'
 import * as appActions from './app.actions'
 import { BirdCard, BonusCard } from './app.interfaces'
 import {
-    buildRulingFinder, cardName, rulingFinder, tokens, CLOSE_LIMIT, NAMED_BOOST, NAMED_GENERAL_BOOST, NEAREST_FLOOR, NEAREST_LIMIT,
-    RulingEntry, RulingHit, RulingSearchResult
+    buildRulingFinder, cardName, rulingFinder, tokens, CARD_PAGE_LIMIT, CLOSE_LIMIT, NAMED_BOOST, NAMED_GENERAL_BOOST, NEAREST_FLOOR,
+    NEAREST_LIMIT, RulingEntry, RulingHit, RulingSearchResult
 } from './ruling-finder'
 import Fixture from './ruling-finder.fixture.json'
 import DeJson from '../../assets/data/i18n/de.json'
@@ -190,6 +190,87 @@ describe('the rulings a rules question finds', () => {
             })
         })
 
+        // A general ruling does not hold the names of the cards it reaches, and is moved up for a
+        // named card only when it already shares a word with the question. So for a card with no
+        // ruling of its own the words find little of its page: asked about by name alone, a ruling
+        // from its page was among the results for 8 of the 412 such cards, and 96 were told that no
+        // ruling is close and to name the card. The page of the card is what the reader named it for,
+        // so it comes with the results, as the card's dialog lists it, whenever they hold none of it.
+        describe('and the words find nothing of its page', () => {
+            const all: (BirdCard | BonusCard)[] = [...birds, ...bonuses]
+            const own = (card: BirdCard | BonusCard) => card.rulings || []
+            const general = (card: BirdCard | BonusCard) => (card as BirdCard).additionalRulings || []
+            // What the card's dialog lists: the rulings written about it, then the related ones.
+            const dialog = (card: BirdCard | BonusCard) =>
+                Array.from(new Set([...own(card), ...general(card)].map(ruling => `${ruling.id} ${ruling.text}`)))
+            const bare = (card: BirdCard | BonusCard) => cardName(card).replace(/\[[^\]]*\]\s*/g, '')
+            const generalOnly = all.filter(card => !own(card).length && general(card).length)
+            const none = all.filter(card => !own(card).length && !general(card).length)
+            const asking: [string, (name: string) => string][] = [
+                ['by its name alone', name => name],
+                ['in a question about nothing else', name => `How does the ${name} work?`],
+                ['in a question about something a ruling may hold', name => `Can the ${name} use its power twice?`],
+            ]
+
+            it('has 412 cards with only general rulings on their page, and 112 with none', () => {
+                expect(generalOnly.length).toBe(412)
+                expect(none.length).toBe(112)
+            })
+
+            asking.forEach(([how, question]) => {
+                it(`shows a ruling from the page of every card that has only general ones, asked about ${how}`, () => {
+                    let pages = 0
+                    generalOnly.forEach(card => {
+                        const page = finder.search(question(bare(card)))
+                        const among = page.hits.some(hit => hit.entry.cards.some(other => other.id === card.id))
+                        const cardPage = page.cardPages.find(shown => shown.card.id === card.id)
+                        // One or the other, never both: the page is for when the results hold none of it.
+                        expect(among).withContext(cardName(card)).toBe(!cardPage)
+                        if (!cardPage) return
+                        pages++
+                        expect(cardPage.rulings.map(entry => `${entry.id} ${entry.text}`)).withContext(cardName(card)).toEqual(dialog(card))
+                        expect(cardPage.rulings.every(entry => entry.cards.some(other => other.id === card.id)))
+                            .withContext(cardName(card)).toBeTrue()
+                    })
+                    // Not a rare case: without the page, most of these questions showed none of it.
+                    expect(pages).toBeGreaterThan(150)
+                })
+
+                it(`says that the page of a card without rulings has none, asked about ${how}`, () => {
+                    none.forEach(card => expect(finder.search(question(bare(card))).cardPages.map(page => [page.card.id, page.rulings]))
+                        .withContext(cardName(card)).toEqual([[card.id, []]]))
+                })
+            })
+
+            it('leaves the results what they were: the page is added, nothing is moved or called close for it', () => {
+                const page = finder.search('Acadian Flycatcher')
+                expect(page.close).toBeFalse()
+                expect(page.hits).toEqual(finder.rank('Acadian Flycatcher').hits.slice(0, page.hits.length))
+                expect(page.cardPages.map(shown => cardName(shown.card))).toEqual(['Acadian Flycatcher'])
+                expect(page.cardPages[0].rulings.map(entry => entry.name)).toEqual(['Rerolling dice', 'Resources'])
+            })
+
+            it('shows no page for a card whose ruling is among the results', () => {
+                const cowbird = finder.search('Can the Bronzed Cowbird hold any eggs?')
+                expect(cowbird.namedCards.map(cardName)).toEqual(['Bronzed Cowbird'])
+                expect(cowbird.cardPages).toEqual([])
+                // Nor for one with rulings of its own, asked about by name: they are the results.
+                const withOwn = all.filter(card => own(card).length)
+                expect(withOwn.length).toBe(284)
+                withOwn.forEach(card => expect(finder.search(bare(card)).cardPages).withContext(cardName(card)).toEqual([]))
+            })
+
+            it('shows a page for each named card in the order they are named, three at most', () => {
+                const names = ['Mallard', 'Acadian Flycatcher', 'Abbott\'s Booby', 'American Coot']
+                names.forEach(name => expect(finder.search(name).cardPages.length).withContext(name).toBe(1))
+                const page = finder.search(`${names[2]}, ${names[0]}, ${names[3]} and ${names[1]}`)
+
+                expect(CARD_PAGE_LIMIT).toBe(3)
+                expect(page.namedCards.map(cardName)).toEqual([names[2], names[0], names[3], names[1]])
+                expect(page.cardPages.map(shown => cardName(shown.card))).toEqual([names[2], names[0], names[3]])
+            })
+        })
+
         // The same words in both questions, so the same word score; only the first names the card.
         it('adds the same to every ruling written about the named card, whatever its words', () => {
             const avocet = finder.namedIn('American Avocet')[0]
@@ -357,8 +438,11 @@ describe('the rulings a rules question finds', () => {
         const germanFinder = german.finder
         // A page as a reader sees it: the rulings in order, and whether they are called close. Not by
         // `key`, which is a place in a corpus that every language sorts by its own card names.
-        const shown = (page: RulingSearchResult) =>
-            ({ close: page.close, rulings: page.hits.map(hit => `${hit.entry.id} ${hit.entry.text}`) })
+        const shown = (page: RulingSearchResult) => ({
+            close: page.close,
+            rulings: page.hits.map(hit => `${hit.entry.id} ${hit.entry.text}`),
+            cardPages: page.cardPages.map(cardPage => [cardPage.card.id, ...cardPage.rulings.map(entry => `${entry.id} ${entry.text}`)]),
+        })
 
         it('still finds a ruling by the card\'s English name, and shows the card under its translated one', () => {
             const page = germanFinder.search('Can the Bronzed Cowbird hold any eggs?')
@@ -435,6 +519,31 @@ describe('the rulings a rules question finds', () => {
                 [...Fixture.answered, ...Fixture.unanswered, ...Fixture.limits].forEach(item =>
                     expect(shown(site.finder.search(item.question))).withContext(item.question)
                         .toEqual(shown(finder.search(item.question))))
+            })
+
+            // The page of a named card is listed by the card's own lists, which no language reorders.
+            it('lists the page of a card without rulings of its own as in English, named in English or in this language', () => {
+                const cards: (BirdCard | BonusCard)[] = [...birds, ...bonuses]
+                const generalOnly = cards.filter(card =>
+                    !(card.rulings || []).length && ((card as BirdCard).additionalRulings || []).length)
+                const listed = (page: RulingSearchResult, card: number) => {
+                    const among = page.hits.some(hit => hit.entry.cards.some(other => other.id === card))
+                    const cardPage = page.cardPages.find(candidate => candidate.card.id === card)
+                    if (among) return 'among the results'
+                    return cardPage ? cardPage.rulings.map(entry => `${entry.id} ${entry.text}`).join('\n') : 'not shown'
+                }
+                const bare = (name: string) => name.replace(/\[[^\]]*\]\s*/g, '')
+                let byTranslatedName = 0
+
+                expect(generalOnly.length).toBe(412)
+                generalOnly.forEach(card => {
+                    const inEnglish = listed(finder.search(bare(cardName(card))), card.id)
+                    expect(inEnglish).withContext(cardName(card)).not.toBe('not shown')
+                    expect(listed(site.finder.search(bare(cardName(card))), card.id)).withContext(cardName(card)).toBe(inEnglish)
+                    if (listed(site.finder.search(bare(cardName(site.card(card.id)))), card.id) !== 'not shown') byTranslatedName++
+                })
+                // By its translated name too, but for a name two cards share or one left to the rules.
+                expect(byTranslatedName).toBeGreaterThanOrEqual(400)
             })
 
             it(`shows the same page for a card by its translated name as by its English one, for at least ${sameByName} of 284`, () => {

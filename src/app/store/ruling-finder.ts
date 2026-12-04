@@ -44,6 +44,13 @@ export interface RulingHit {
     close: boolean
 }
 
+/** The page of a card the question names, as far as rulings go. */
+export interface RulingCardPage {
+    card: BirdCard | BonusCard
+    /** The rulings on that page, in the order the card's dialog shows them: its own, then the general ones. */
+    rulings: RulingEntry[]
+}
+
 export interface RulingSearchResult {
     /**
      * True when the best hits are close to the question. False means nothing on the site is, and
@@ -53,6 +60,11 @@ export interface RulingSearchResult {
     hits: RulingHit[]
     /** The cards the question names, in the order it names them. */
     namedCards: (BirdCard | BonusCard)[]
+    /**
+     * The pages of the named cards that `hits` holds no ruling of, for the page to show under a line
+     * of their own (see `search`). `rulings` is empty for a card whose page has none.
+     */
+    cardPages: RulingCardPage[]
 }
 
 const K1 = 1.2
@@ -74,6 +86,8 @@ export const NEAREST_FLOOR = 0.2
 
 export const CLOSE_LIMIT = 10
 export const NEAREST_LIMIT = 3
+// How many named cards get their page shown. A question names one or two; this is for the pasted list.
+export const CARD_PAGE_LIMIT = 3
 
 const STOPWORDS = new Set((
     'a an and are as at be been but by can could do does did for from had has have how i if in into is it '
@@ -196,6 +210,16 @@ const buildIndex = (entries: RulingEntry[], birdCards: BirdCard[], bonusCards: B
         map.get(card.id).push(entry.key)
     }))
 
+    // A card's page as its dialog lists it: the rulings written about the card, then the general ones.
+    // By the card's own lists, not by place in `entries`, which follows the language's card order.
+    const ownByKey = new Map<string, RulingEntry>()
+    const generalByKey = new Map<string, RulingEntry>()
+    entries.forEach(entry => (entry.general ? generalByKey : ownByKey).set(tieKeys[entry.key], entry))
+    const pageOf = (card: BirdCard | BonusCard): RulingEntry[] => Array.from(new Set([
+        ...(card.rulings || []).map(ruling => ownByKey.get(rulingKey(ruling))),
+        ...((card as BirdCard).additionalRulings || []).map(ruling => generalByKey.get(rulingKey(ruling))),
+    ]))
+
     // Card names as a question would write them, in English and in the language in use. The English
     // names of every card come first, so a translated name can never take one of them. Longest
     // first in the pattern, so that a name holding another one would win; no English name does, a
@@ -301,19 +325,27 @@ const buildIndex = (entries: RulingEntry[], birdCards: BirdCard[], bonusCards: B
      * and any further close ones among the first ten. Otherwise at most three, the nearest by
      * wording, which the page says are not close; and none at all when no ruling shares enough words
      * with the question to be worth reading.
+     *
+     * And for a card the question names: its page, when none of those rulings is on it. Half the
+     * cards (412 of 808) have no ruling written about them, only general ones, and a general ruling
+     * does not hold the names of the cards it reaches: asked about by name alone, such a card showed
+     * a ruling from its page for 8 of the 412. The word search stays what it is, and says what it
+     * found; the card's page comes after it, under a line that says whose page it is.
      */
     const search = (question: string): RulingSearchResult => {
         const { hits, namedCards } = rank(question)
         const first = hits.slice(0, CLOSE_LIMIT)
         const close = first.slice(0, NEAREST_LIMIT).some(hit => hit.close)
         const worthReading = first.filter(hit => Math.max(hit.coverage, hit.ruleCoverage) >= NEAREST_FLOOR)
-        return {
-            close,
-            hits: close
-                ? worthReading.filter(hit => hit.close || first.indexOf(hit) < NEAREST_LIMIT)
-                : worthReading.slice(0, NEAREST_LIMIT),
-            namedCards,
-        }
+        const shown = close
+            ? worthReading.filter(hit => hit.close || first.indexOf(hit) < NEAREST_LIMIT)
+            : worthReading.slice(0, NEAREST_LIMIT)
+        const shownKeys = new Set(shown.map(hit => hit.entry.key))
+        const cardPages = namedCards
+            .map(card => ({ card, rulings: pageOf(card) }))
+            .filter(page => !page.rulings.some(entry => shownKeys.has(entry.key)))
+            .slice(0, CARD_PAGE_LIMIT)
+        return { close, hits: shown, namedCards, cardPages }
     }
 
     return { rank, search, namedIn }
