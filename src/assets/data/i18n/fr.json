@@ -5724,7 +5724,10 @@
     "Guesses per win": {
       "Translated": null
     },
-    "Your results and streak are kept in this browser only, whatever you answered about cookies.": {
+    "Your results and streak are kept in this browser, whatever you answered about cookies.": {
+      "Translated": null
+    },
+    "If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.": {
       "Translated": null
     },
     "This browser does not let the page keep anything, so your results and streak last only until the page is closed.": {

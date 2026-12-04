@@ -95,7 +95,11 @@ export const WORDS = {
   streak: 'Streak',
   bestStreak: 'Best streak',
   guessesPerWin: 'Guesses per win',
-  keptHere: 'Your results and streak are kept in this browser only, whatever you answered about cookies.',
+  keptHere: 'Your results and streak are kept in this browser, whatever you answered about cookies.',
+  // What Analytics is told, for a visitor who accepted: the six events of daily-page.component.ts.
+  // An event or a parameter more makes this sentence untrue; change the two together.
+  counted: 'If you accepted cookies, Google Analytics counts that you opened the day\'s puzzle, the number of each guess, '
+    + 'and whether you solved it, gave up or shared it. It is never sent a bird\'s name or anything you typed.',
   notKept: 'This browser does not let the page keep anything, so your results and streak last only until the page is closed.',
   clear: 'Clear my results',
   clearSure: 'Clear every result and the streak?',

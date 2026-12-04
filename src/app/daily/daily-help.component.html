@@ -8,6 +8,7 @@
     <p class="more">{{ w(words.helpDay) }}</p>
     <p class="more">{{ w(words.helpTwins) }}</p>
     <p class="more kept">{{ w(kept() ? words.keptHere : words.notKept) }}</p>
+    <p class="more counted">{{ w(words.counted) }}</p>
   </div>
   <div class="actions">
     <button type="button" class="done" autofocus (click)="close()">{{ w(welcome() ? words.helpStart : words.close) }}</button>

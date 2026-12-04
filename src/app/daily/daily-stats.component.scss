@@ -76,10 +76,14 @@ p {
     margin: 0;
 }
 
-.kept {
+.kept, .counted {
     font-size: 14px;
     line-height: 20px;
     color: daily.$quiet;
+}
+
+.counted {
+    margin-top: 6px;
 }
 
 .actions {

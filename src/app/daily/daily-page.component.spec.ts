@@ -525,7 +525,21 @@ describe('DailyPageComponent', () => {
       const sheet = element.querySelector('app-daily-stats')
       expect([...sheet.querySelectorAll('.figures dd')].map(figure => figure.textContent)).toEqual(['1', '1', '1', '1'])
       expect(sheet.querySelector('.kept').textContent)
-        .toBe('Your results and streak are kept in this browser only, whatever you answered about cookies.')
+        .toBe('Your results and streak are kept in this browser, whatever you answered about cookies.')
+    })
+
+    // The results are the browser's; what Analytics counts of a game, for a visitor who accepted, is
+    // said beside that, in the results sheet and in how to play. It names what the six events hold.
+    it('are not said to be kept "only" in the browser: both sheets say what Analytics counts', () => {
+      open()
+      const counted = 'If you accepted cookies, Google Analytics counts that you opened the day\'s puzzle, the number of each guess, '
+        + 'and whether you solved it, gave up or shared it. It is never sent a bird\'s name or anything you typed.'
+      for (const sheet of ['app-daily-stats', 'app-daily-help']) {
+        const said = [...element.querySelectorAll(`${sheet} .kept, ${sheet} .counted`)].map(line => line.textContent)
+        expect(said).withContext(sheet)
+          .toEqual(['Your results and streak are kept in this browser, whatever you answered about cookies.', counted])
+        expect(said.join(' ')).withContext(sheet).not.toContain('only')
+      }
     })
 
     it('are removed by "Clear my results", after a question', () => {
@@ -562,6 +576,7 @@ describe('DailyPageComponent', () => {
       page.openStats()
       fixture.detectChanges()
       expect(element.querySelector('app-daily-stats .kept').textContent).toContain('last only until the page is closed')
+      expect(element.querySelector('app-daily-stats .counted').textContent).toContain('Google Analytics counts')
     })
   })
 
