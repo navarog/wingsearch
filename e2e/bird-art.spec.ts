@@ -4,7 +4,7 @@ import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, 
 import { createServer } from 'node:http'
 import { AddressInfo } from 'node:net'
 import { tmpdir } from 'node:os'
-import { join, relative, resolve } from 'node:path'
+import { basename, dirname, join, relative, resolve } from 'node:path'
 import { crc32 } from 'node:zlib'
 import { Page, chromium } from '@playwright/test'
 import { test, expect } from './fixtures'
@@ -500,7 +500,14 @@ test.describe('the commands, on pictures the test draws', () => {
       expect(changed(before, files(place.checkout))).toEqual([])
 
       // A second picture for the bird that has one: the first stays, until the owner decides.
+      // The check already says so, before the review and not after it.
       const second = issue(place, { name: 'Someone Else' })
+      const has = 'Card 2, Acorn Woodpecker, has a community picture already (issue #12, by "Jane Example"): '
+        + 'the first stays unless you decide a swap, and an import needs --swap.'
+      const told = await check(place, other, second)
+      expect(told.code).toBe(0)
+      expect(told.out).toContain(has)
+      expect(sentOther.out).not.toContain('has a community picture already')
       const waiting = await bring(place, other, 31, second)
       expect(waiting.code).toBe(2)
       expect(waiting.err).toContain('Card 2, Acorn Woodpecker, has a picture already (issue #12, by "Jane Example").')
@@ -511,6 +518,7 @@ test.describe('the commands, on pictures the test draws', () => {
       expect(swapped.err).toBe('')
       expect(swapped.code).toBe(0)
       expect(swapped.out).toContain('Swapped: the picture of issue #12, by "Jane Example", and its record are gone.')
+      expect(swapped.out).not.toContain('has a community picture already')
       const after = files(place.checkout)
       expect(changed(before, after)).toEqual([join(PACK, '2.webp'), RECORDS])
       expect(records(place)).toEqual({
@@ -707,6 +715,30 @@ test.describe('the commands, on pictures the test draws', () => {
       }
       expect(changed(before, files(place.checkout)), 'a preview writes its one picture and nothing else').toEqual([])
       expect(readdirSync(place.inbox).sort()).toEqual(['picture.png', 'preview-2.png', 'preview-2000.png'])
+
+      // Not told where to write, it writes to a new folder of the temporary one and says where:
+      // not into the folder it was started in, which is the repository here, where "git add"
+      // would take a stranger's picture.
+      const here = () => readdirSync(ROOT).filter(name => /preview/i.test(name) && name.endsWith('.png'))
+      const inRoot = here()
+      const ran = await birdArt(['preview', picture, '--card', '2', '--build', SITE], place.checkout)
+      expect(ran.err).toBe('')
+      expect(ran.code).toBe(0)
+      const target = /^Preview of "picture\.png" on .*: (.+)$/m.exec(ran.out)?.[1]
+      expect(target, ran.out).toBeTruthy()
+      try {
+        expect(basename(target)).toBe('card-2.png')
+        expect(basename(dirname(target))).toMatch(/^bird-art-preview-/)
+        expect(resolve(dirname(dirname(target)))).toBe(resolve(tmpdir()))
+        expect(relative(ROOT, target).startsWith('..'), `${target} is outside the repository`).toBe(true)
+        expect(readFileSync(target).equals(readFileSync(join(place.inbox, 'preview-2.png')))).toBe(true)
+        // The folder is this user's alone.
+        if (process.platform !== 'win32') expect(statSync(dirname(target)).mode & 0o077).toBe(0)
+      } finally {
+        if (target && /^bird-art-preview-/.test(basename(dirname(target)))) rmSync(dirname(target), { recursive: true, force: true })
+      }
+      expect(here()).toEqual(inRoot)
+      expect(changed(before, files(place.checkout))).toEqual([])
     })
   })
 

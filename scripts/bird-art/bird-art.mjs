@@ -14,7 +14,8 @@
 // It ends with 0 when it did what was asked, with 1 when a row of the review failed (nothing is
 // written then), and with 2 when it refuses: a sentence says why.
 
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { mkdtempSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
 import { basename, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { parseArgs } from 'node:util'
@@ -307,6 +308,11 @@ export async function run(argv, { out = console.log, root: defaultRoot, open } =
       const { rows, image, changes } = await examine(codec, root, sent, card, { replacing: importing && options.swap ? card.id : undefined })
       rows[10] = form.row
       report(out, `Bird art: ${show(basename(picture))} for ${describeCard(card)}`, rows)
+      // Said with the check, so that it is known before the review and not when the import refuses.
+      if (existing && !(importing && options.swap)) {
+        out(`Card ${card.id}, ${card.name}, has a community picture already (issue #${existing.issue}, by ${show(existing.name)}): `
+          + 'the first stays unless you decide a swap, and an import needs --swap.')
+      }
       const failed = rowsWith(rows, 'fail')
       const eye = rowsWith(rows, 'eye')
       const standing = failed.filter(row => !accepted.includes(Number(row)))
@@ -352,7 +358,6 @@ export async function run(argv, { out = console.log, root: defaultRoot, open } =
     } catch {
       throw new Refusal(`There is no build of the site at ${build}. Make one with npm run build-pages, or say where it is with --build.`)
     }
-    const target = resolve(options.out || `bird-art-preview-${id}.png`)
     const bytes = readPicture(picture)
     const file = inspect(bytes, picture)
     return withCodec(async codec => {
@@ -361,7 +366,12 @@ export async function run(argv, { out = console.log, root: defaultRoot, open } =
       const image = ground.kind === 'plain' ? takeOutBackground(decoded, ground.colour).image : decoded
       const { drawOnCard } = await import('./browser.mjs')
       const webp = await codec.encode(fitToCard(image))
-      writeFileSync(target, await drawOnCard(codec, build, card, webp, 'image/webp'))
+      const onCard = await drawOnCard(codec, build, card, webp, 'image/webp')
+      // Without --out the preview goes to a new folder of the system's temporary one, which only
+      // this user can read: a stranger's picture is not left in the checkout, where the next
+      // "git add" would take it.
+      const target = options.out ? resolve(options.out) : join(mkdtempSync(join(tmpdir(), 'bird-art-preview-')), `card-${id}.png`)
+      writeFileSync(target, onCard)
       out(`Preview of ${show(basename(picture))} on ${describeCard(card)}: ${target}`)
       out(ground.kind === 'plain' ? `The plain background (${ground.colour.join(', ')}) was taken out, as the import would.`
         : ground.kind === 'uneven' ? 'The background is not one plain colour and was left in: the import would refuse this picture.'

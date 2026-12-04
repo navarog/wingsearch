@@ -52,7 +52,7 @@ Then `npm run test:data`, look at the diff (one `.webp`, one record), and open t
 |---|---|
 | `check <picture> --issue-body <file>` | Reads the form's answers from the issue's text, finds the card, and prints rows 1, 2, 3, 4, 5 and 10 of the review. Writes nothing. |
 | `import <picture> --issue <n> --issue-body <file>` | Runs the check; if no row fails, takes a plain background out, fits the picture to the pack's size, and writes the WebP and its record in one step. |
-| `preview <picture> --card <id>` | One PNG of the picture on that card as a panel of the built site draws it (`--build`, default `dist/wingsearch`; `--out`, default `bird-art-preview-<id>.png`). |
+| `preview <picture> --card <id>` | One PNG of the picture on that card as a panel of the built site draws it (`--build`, default `dist/wingsearch`; `--out`, else a new folder of the system's temporary one, which the command names: never the checkout). |
 | `remove <id>` | A take-down: the picture and its record go in one step. |
 | `rename <id> --name <text>` | Changes the name on the record; `--link <address>` or `--no-link` changes the link. The picture is not touched. |
 
