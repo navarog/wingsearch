@@ -42,7 +42,9 @@
                   "**/*.png",
                   "**/*.jpg",
                   "**/*.jpeg",
-                  "fonts/**"
+                  "**/.gitkeep",
+                  "fonts/**",
+                  "cards/birds-diffusion/**"
                 ]
               },
               {
@@ -52,6 +54,11 @@
               },
               {
                 "glob": "ogimage.jpg",
+                "input": "src/assets",
+                "output": "assets"
+              },
+              {
+                "glob": "fonts/*.txt",
                 "input": "src/assets",
                 "output": "assets"
               },
@@ -99,6 +106,44 @@
                 "browser": ""
               },
               "baseHref": "/wingsearch/"
+            },
+            "ai-pack": {
+              "browser": "src/ai-pack/main.ts",
+              "outputPath": {
+                "base": "dist/wingsearch-ai-pack",
+                "browser": ""
+              },
+              "assets": [
+                "src/favicon.ico",
+                {
+                  "glob": "**/*",
+                  "input": "src/assets",
+                  "output": "assets",
+                  "ignore": [
+                    "**/*.png",
+                    "**/*.jpg",
+                    "**/*.jpeg",
+                    "**/.gitkeep",
+                    "fonts/**"
+                  ]
+                },
+                {
+                  "glob": "icons/pwa/[0-9]*.png",
+                  "input": "src/assets",
+                  "output": "assets"
+                },
+                {
+                  "glob": "ogimage.jpg",
+                  "input": "src/assets",
+                  "output": "assets"
+                },
+                {
+                  "glob": "fonts/*.txt",
+                  "input": "src/assets",
+                  "output": "assets"
+                },
+                "src/manifest.webmanifest"
+              ]
             }
           },
           "defaultConfiguration": "production"
@@ -111,6 +156,9 @@
             },
             "development": {
               "buildTarget": "wingsearch:build:development"
+            },
+            "ai-pack": {
+              "buildTarget": "wingsearch:build:development,ai-pack"
             }
           },
           "defaultConfiguration": "development"

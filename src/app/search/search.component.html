@@ -1,7 +1,7 @@
 <div class="search-area" [class.expanded]="panel.expanded">
 <mat-expansion-panel #panel (window:resize)="onResize()">
   <mat-expansion-panel-header collapsedHeight="84px" expandedHeight="84px">
-    <mat-panel-title>
+    <mat-panel-title (keydown)="onKeyDown($event)">
       <mat-form-field appAnalyticsEvent="Main search" appearance="fill" (click)="$event.stopPropagation()">
         <mat-label>
           <picture>
@@ -9,8 +9,7 @@
           </picture>
           Search birds and bonus cards
         </mat-label>
-        <input matInput autocomplete="off" [(ngModel)]='query.main' (ngModelChange)="onQueryChange()"
-          (keydown)="onKeyDown($event)">
+        <input matInput autocomplete="off" [(ngModel)]='query.main' (ngModelChange)="onQueryChange()">
         @if (query.main) {
           <button mat-icon-button matSuffix aria-label="Clear"
             (click)="query.main=''; onQueryChange()">
@@ -52,6 +51,7 @@
         }
       }
       <input #bonusInput [matChipInputFor]="chipList" type="text" matInput [formControl]="bonusControl"
+        aria-label="Search birds by applicable bonus cards"
         [matAutocomplete]="auto" (matChipInputTokenEnd)="bonusControl.setValue(''); bonusInput.value = ''"
         (click)="openPanel()">
       @if (bonusControl.value || query.bonus.length) {
@@ -335,7 +335,7 @@
           <mat-label>Language</mat-label>
           <mat-select [(ngModel)]="language" (ngModelChange)="languageChange($event)" [panelWidth]="null">
             <mat-select-trigger>
-              <img src="assets/icons/i18n/{{language}}.webp">
+              <img src="assets/icons/i18n/{{language}}.webp" [alt]="currentLanguageDisplay()">
             </mat-select-trigger>
             @for (language of supportedLanguages; track language) {
               <mat-option class="language-option"
@@ -343,7 +343,7 @@
                 <span class="option-content">
                   <span class="option-icon">
                     <picture>
-                      <img src="assets/icons/i18n/{{language.value}}.webp">
+                      <img src="assets/icons/i18n/{{language.value}}.webp" alt="">
                     </picture>
                   </span>
                   {{language.display}}
@@ -361,7 +361,7 @@
             <mat-select-trigger>
               @for (expansion of selectedExpansions; track expansion) {
                 <picture>
-                  <img src="assets/icons/png/{{expansion}}.webp">
+                  <img src="assets/icons/png/{{expansion}}.webp" [alt]="expansionDisplay(expansion)">
                 </picture>
               }
             </mat-select-trigger>
@@ -371,7 +371,7 @@
                 <span class="option-content">
                   <span class="option-icon">
                     <picture>
-                      <img src="assets/icons/png/{{expansion.value}}.webp">
+                      <img src="assets/icons/png/{{expansion.value}}.webp" alt="">
                     </picture>
                   </span>
                   {{expansion.display}}

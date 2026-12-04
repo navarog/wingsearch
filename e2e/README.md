@@ -17,15 +17,111 @@ reload; that a search finds Osprey and clearing it
 restores the list, the brown-power filter removes it, a click opens the detail dialog, a
 `/card/182` deep link opens it too, and switching to German translates the cards. Through
 [fixtures.ts](fixtures.ts) every test also fails on an uncaught error, a console error, a failed
-or 4xx/5xx request for the site's own files, or a request to an analytics host that got past the
-block. The analytics hosts are aborted in every context; the accept test asserts the tag really
-tried to load, so the block is what stopped it.
+or 4xx/5xx request for the site's own files, or a request to any other host. Every request that
+leaves the site is refused in every context, so no test reaches another server, Google's font
+hosts included; the only ones a page may even attempt are the analytics tag's after Accept, and
+the accept test asserts the tag really tried to load, so the block is what stopped it.
+
+[own-origin.spec.ts](own-origin.spec.ts) is about the fonts, which the site serves itself. On a
+first visit, with the filter panel open and then on a card's page, every request made while the
+cookie banner waits must be to the site. Jost, Open Sans, Pangolin and Material Icons must each
+be declared by `@font-face` rules that name the site's own files, be fetched from there, and be
+what the browser actually painted the text with (its own account of the fonts it drew, the one
+DevTools shows as "Rendered Fonts"). In Polish and in Ukrainian the subset files for those
+letters must come from the site too, with no Open Sans or Pangolin text left to a system font.
+
+[ukrainian-letters.spec.ts](ukrainian-letters.spec.ts) is about the six letters Jost does not
+have, Є І Ї є і ї, which the site serves in two small files of its own. In Ukrainian it opens a
+bonus card with its note, a bird's note and the rulings with the birds they apply to, which
+between them set all six in Jost, and asks the browser what it painted: no text in Jost outside
+the footer may come from a system font, each letter of it, set alone in the same weight and
+style, must come from a web font (a failure names the letter and the font that drew it), and
+the two files must have been fetched from the site. In each of the other languages the same
+page must not ask for the two files at all. One more test is about the shapes. No outline of
+the six was drawn anew: І і Ї ї are Jost's I i Ï ï as they stand, and Є є are Jost's Э э turned
+half a turn. The test draws each of the six large at the lightest, the regular and the heaviest
+weight, upright and italic, draws the letter of Jost it was made from, turns that one where it
+was turned, and lays the one over the other. The site sets Jost no heavier than regular, so a
+letter that is wrong only in the heavy weights (Jost's С with the bar of Э is) would show in no
+picture of a page.
+
+[icons.spec.ts](icons.spec.ts) is about the icon font, which holds only the icons the site uses
+(`src/assets/fonts/material-icons.list`). A name the font does not have is drawn as its letters,
+so for every name in that list the browser must report one glyph, drawn from the site's Material
+Icons file, 24px wide; the letters of a listed name written backwards, as a control, must not
+come out as one glyph. A second test looks at the icons where they are: the open filter panel
+with a search typed and a bonus card chosen, and a card's dialog.
+
+[offline-fonts.spec.ts](offline-fonts.spec.ts) and [offline-pictures.spec.ts](offline-pictures.spec.ts)
+are the two specs that let the service worker register, and they are about a visitor who comes
+back without a connection.
+
+The fonts first. The worker must fetch the fonts of the first screen, and the one a card's dialog
+adds, by itself (the `first-screen-fonts` group of `ngsw-config.json`): the test registers the
+worker from a page that draws no text in a web font, waits for those files to be in its cache,
+and then checks that they are exactly the fonts the home page and a card opened from it load.
+That is what a visitor who already has the worker gets when a new version arrives behind a page
+still running the old one. Second, after a single visit to a card's page in Polish, every font
+file the page loaded must be in the worker's cache, the ones outside that group included
+(`src/app/offline-files.ts` hands them over).
+
+Then the pictures, and here the page is loaded without a connection. After one visit to the list
+the connection is cut and the page loaded again: the first screen, the open filter panel and a
+card opened from the list must come back with no failed request, no picture without a width of
+its own (which is what the browser draws as a broken picture), no font that failed to load, and
+the birds of the first screen answered by the worker. With the panel open the tiles are below
+the screen, so the test scrolls to the first one before it clicks, as a visitor has to. On the
+desktop screen that is far enough down for the list to make its next 18 cards ready, below the
+screen. No visit has shown those, so requests for their birds are the one kind that may fail
+there (the second test is about what such a card looks like). The scroll is a step of its own
+because a click alone scrolls too, and its dialog then pins the page: whether the list had heard
+of the scroll by then, and so asked for those birds, differed from run to run. It had when what
+Playwright does between the scroll and the click, a snapshot of the page for its trace above all,
+took longer than a frame, and the test then failed on pictures nobody had on screen.
+
+The second test registers the worker from
+a page that does not start the app, so that the worker has only what it fetched by itself (the
+`first-screen-pictures` group as well as the fonts and the page): those files must be exactly
+the ones `ngsw.json` lists, none of them a bird picture, a link-preview picture, a card's page
+or card data, and the worker must not have asked the server for one either. Then, without a
+connection, the same first screen, panel and card must be whole, with the birds' own pictures
+the only thing missing, and nothing broken in their place. The guard still applies: a test
+names the requests it expects to fail (`guard.mayFail`), which are the species links' list
+under an opened card, the worker's own look for a new version, and the birds: in the first
+test those of cards the visit did not show, in the second all of them. A cut connection is
+checked, not assumed: a file the worker does not keep is asked for and must not arrive.
 
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid, follows a link in one
 of its rulings to another card and walks the history: bird to bird, bird to bonus card, from a card
 opened straight from its address, and after closing the dialog. At every step the one open dialog
 must show the card the address names; Back from the first card must close it onto the list with the
 search kept, the scroll position kept and the tile that opened it focused.
+
+[consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
+with the cookie banner unanswered, at both sizes and at 320px wide, and checks that the point a
+tap at the centre of every control would hit belongs to that control: as the panel opens, and
+with each control scrolled to the bottom of the screen. It also checks the banner can still be
+answered, that a first visit still shows a card on the first screen, and that reopened from the
+footer at the end of the full list (with cards still loading) it is on screen.
+
+[keyboard-and-names.spec.ts](keyboard-and-names.spec.ts) uses the keyboard only: it types a card's
+name, presses Tab until that card's tile has the focus and opens it with Enter, then with Space, for a
+bird, a hummingbird and a bonus card. Each time the dialog must take the focus and be named after
+the card, Escape must close it and put the focus back on the tile, and Space must not scroll the
+list. It also checks the tile's focus ring (shown for the keyboard, not after a click) and the names
+of the controls that show only an icon: the language and expansion choices, the bonus-card field,
+the eight slider handles and the rulings' source links, in the dialogs and in the rulings view.
+
+[enter-in-search.spec.ts](enter-in-search.spec.ts) is about the search field, which sits inside
+the header of the filter panel, and the header opens or closes the panel on every Enter and Space
+that reaches it. The test types a name and presses Enter, with the panel closed and with it open:
+the panel's state, the list and the place of its first card must be what they were. At the desktop
+size the field keeps the focus; at the phone size, where the main pointer is a finger, it gives the
+focus up (which is what puts an on-screen keyboard away) and takes it back on a tap. Space in the
+field must type a space, Enter and Space on the field's clear button must clear the search and
+leave the panel alone, and the header itself must still open and close the panel from the keyboard
+(Tab to it, where it is tinted as the focused header always was, then Enter and Space) and on a
+click.
 
 [species-links.spec.ts](species-links.spec.ts) opens `/card/11` (American Robin) and checks the
 links under the card art: eBird, All About Birds and Wikipedia, each with its exact address and
@@ -50,6 +146,84 @@ chips appeared, on the phone it is below them; and twelve chips under the open f
 need 140px where the panel leaves 100px, end above the cards instead of on them. One removes the
 last chip with a tap on the phone and with the mouse on the wide screen: the mouse leaves the focus
 in the search box, the tap does not, because a phone opens its keyboard for a focused text box.
+
+[view-address.spec.ts](view-address.spec.ts) is about the view kept in the address. It filters the
+list and reloads; opens the copied address in a second browser profile and compares the figures
+and the cards in order; walks Back and Forward through filters, a search (one step however many
+letters) and a slider (one step however far it moves); goes Back from the first view and must be
+out of the site; opens a card from a filtered list, reloads on it, closes it and walks the
+history; opens `/card/182?…` both from the test server's `404.html` and from the card's own page
+as GitHub Pages serves it; opens broken and half-right addresses; and checks that a link changes
+nothing the visitor has stored and which language a link opens in. The last group is about
+Google Analytics: each test opens a browser profile of its own in which the analytics hosts are
+answered by a stand-in for the tag, and looks at every request made to them. There must be none
+before a choice and after Decline, and after Accept none may carry a parameter of the view, in
+the hit, in the request's address or in its Referer header, while the address bar holds one.
+
+The stand-in learns of the page in each way Google's tag can:
+
+- It uses the page address and the referrer the site gives it, and reads them itself otherwise.
+- As the tag does for a property with "Site search" on, it looks in the address bar itself for
+  `q`, `s`, `search`, `query` and `keyword` and reports what it finds as a search term, and there
+  must be none; that is why the search text is `find` in the address.
+- As the tag does for a property that counts changes of the address as page views, it remembers
+  the address bar when it starts, wraps `history.pushState` and `replaceState`, and listens for
+  `popstate` and `hashchange` in the plain way the tag does. After a wrapped call and on those
+  events it reports a page view of the address bar, with the address it knew before as the page
+  the visitor came from. Of a visitor's own changes of the address (a card opened and closed,
+  Back, Forward, a fragment typed by hand) it must hear none.
+- It reports a page view when the browser shows the page again from its back/forward cache
+  (`pageshow` with `persisted`): the address bar, and the referrer as the browser has it. The
+  tests send that event by hand, because the headless shell they run in never keeps a page in
+  that cache. On a filtered list the stand-in must read the plain address at that moment; in a
+  tab that was opened from a filtered list it must not hear the event at all.
+
+One test opens a ruling's card in a new tab from a filtered list, where the browser hands the new
+page the list's whole address as the page it came from. One tries the stand-in's ears on a page
+of the same host that is not the site (`robots.txt`), where every one of those ways is heard.
+And every test ends with a control that makes the stand-in speak, because a stand-in that stays
+silent proves nothing: an address with `?q=` and a view is opened, and the test writes to the
+history itself through the function the stand-in wrapped.
+
+[ai-pack.spec.ts](ai-pack.spec.ts) is about the "Bird display" select, which the filter panel shows
+while the search text is `images`. The public site offers the silhouettes and Robbie's hand-drawn
+birds there. It used to offer AI-made pictures too, and the public build no longer has them. The
+tests check that the select lists the two and that nothing on the page says "AI-made"; that a
+visitor whose browser still stores the choice of that pack (the `assetPack` cookie, set by hand,
+on the list's folder as the select wrote it) sees silhouettes, with no request for a picture of
+the pack and the stored choice gone, from the list and from a card's address; and that the address
+the pictures had answers 404. One more test is for a local build that has the pack. No workflow
+builds one, so it only runs by hand:
+
+```bash
+npx ng build --configuration production,ai-pack --output-hashing=bundles --base-href /wingsearch/
+cp dist/wingsearch-ai-pack/index.html dist/wingsearch-ai-pack/404.html
+E2E_SITE=dist/wingsearch-ai-pack E2E_AI_PACK=1 npx playwright test e2e/ai-pack.spec.ts
+```
+
+That is `npm run build:ai-pack` with the base path these tests serve under. There the third entry
+must read "AI-made (Stable Diffusion)", its dialog must say so and link to the scripts, and the
+cards must show the pack's pictures. Without `E2E_AI_PACK` the same build fails every test of the
+file, as a public build that had the pack would.
+
+[bird-art.spec.ts](bird-art.spec.ts) is not about the site: it runs the maintainer's tool for
+bird pictures that players send, `scripts/bird-art/bird-art.mjs`, which decodes and encodes
+with this browser and draws its preview on the card of the build under test. Every picture is a
+plain shape the test draws on a canvas when it runs, saved as PNG or JPEG in a temporary folder
+together with a copy of the card data; the commands write there and never into the repository.
+The shapes are on a white, a transparent and a gradient ground, reach into the part of the
+picture a card prints over, are too small or the wrong shape, lie on their side as a phone
+stores a photograph (with the camera's note to turn it), are a JPEG named `.png` or a broken
+file, are sent a second time after a resize and a re-save, carry metadata that must not reach
+the stored file, and come with a hostile name and link. One test starts a server on the same
+machine and has the tool's browser ask it for something: the request must be refused, the
+server must hear nothing, and the tool must end with an error. One looks at the tool's browser
+among the machine's processes: where Chromium's sandbox starts it must run in it, and where it
+does not the command must say so before the browser has the file, for a file its decoder cannot
+read as well. One is about the build and not the tool: the pack's folder must reach the build
+without its `.gitkeep`, and the credit file must be there. A last test, at both window sizes,
+measures what a card prints over its bird picture and holds the tool's numbers
+(`scripts/bird-art/card-window.mjs`) to the build.
 
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.
@@ -83,5 +257,18 @@ agree. A view that still differs is shot again, up to three times, and the close
 because the fitted text in a card occasionally settles one size smaller. Comparing a build with
 itself reports 0 of 12 views changed.
 
+Like the smoke tests, it refuses every request that leaves the site, so it reaches no other
+server. None of the twelve views accepts cookies, so a page has no reason to ask another host
+for anything, the analytics hosts included. When a page of either build does, the request is
+named under its view in the report and in `summary.md`, and the script ends with an error once
+the report is written: the pictures of that build lack whatever it asked for.
+[visual-diff.spec.ts](visual-diff.spec.ts) runs with the smoke tests and holds the script to
+that: it runs it on two small stand-in sites, one of which asks a second server the test starts
+on the same machine, and requires the error, the address in the report, and that the second
+server heard nothing. `VISUAL_DIFF_VIEWS=home-desktop,filters-phone` shoots only the views named,
+which is how that test keeps to one view. The test asks the machine for free ports, for the
+script and for the second server, so two runs of the smoke tests on one machine do not collide.
+
 On a pull request CI builds the base commit and the head, runs this, prints the table in the job
-summary and uploads the report as the `visual-diff` artifact. It never fails the build.
+summary and uploads the report as the `visual-diff` artifact. A changed view never fails the
+build, and neither does the error above: the job is `continue-on-error`.

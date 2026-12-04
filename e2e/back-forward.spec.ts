@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, searchBox, tiles } from './fixtures'
+import { test, expect, expectPath, searchBox, tiles } from './fixtures'
 
 // Back and Forward through cards, the way a player does it: open a card from the grid, follow a
 // link in one of its rulings to another card, then walk the history. The dialog has to show the
@@ -18,7 +18,7 @@ const dialog = (page: Page) => page.getByRole('dialog')
 
 /** The address is the card's, and the one dialog open shows that card, from its top. */
 async function expectCard(page: Page, card: { id: number, name: string }) {
-  await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${card.id}$`))
+  await expectPath(page, `card/${card.id}`)
   await expect(dialog(page)).toHaveCount(1)
   const title = dialog(page).locator('.card-content .title')
   await expect(title).toHaveText(card.name)
@@ -28,7 +28,7 @@ async function expectCard(page: Page, card: { id: number, name: string }) {
 }
 
 async function expectList(page: Page) {
-  await expect(page).toHaveURL(/\/wingsearch\/$/)
+  await expectPath(page, '')
   await expect(dialog(page)).toHaveCount(0)
 }
 
@@ -102,7 +102,7 @@ test('Back and Forward still follow the address after the dialog was closed', as
   await openFromGrid(page, KINGFISHER)
   await followRulingLink(page, MOORHEN.id)
   await expectCard(page, MOORHEN)
-  await dialog(page).getByRole('button', { name: 'Clear' }).click()
+  await dialog(page).getByRole('button', { name: 'Close' }).click()
   await expectList(page)
 
   await page.goBack()

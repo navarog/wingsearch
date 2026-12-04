@@ -1,8 +1,11 @@
+import { LOCAL_PACKS, LocalPack } from '../../store/local-packs'
 import { Component, inject } from '@angular/core'
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 
 export interface DialogData {
-  assetPack: 'robbie' | 'diffusion'
+  // The value of a pack in the "Bird display" select. A pack that only a local build has is one
+  // too, so this cannot be a list of names.
+  assetPack: string
 }
 
 @Component({
@@ -12,6 +15,11 @@ export interface DialogData {
   styleUrls: ['./asset-pack-dialog.component.scss']
 })
 export class AssetPackDialogComponent {
+  /** A pack that only a local build has says what it is in its own words (store/local-packs.ts). */
+  get localPack(): LocalPack | undefined {
+    return LOCAL_PACKS.find(pack => pack.value === this.data.assetPack)
+  }
+
   data = inject<DialogData>(MAT_DIALOG_DATA)
 
 }

@@ -1,5 +1,11 @@
 <app-search></app-search>
 
+<!-- In the page, not floating over it: a fixed bar lay over the bottom of the open filter panel,
+and on a phone over most of its lower half, so taps meant for the controls there landed on it. -->
+@if (displayConsent && !consentFloating) {
+  <app-consent (consentChange)="onConsentChange()"></app-consent>
+}
+
 <app-display></app-display>
 
 <footer>
@@ -35,6 +41,8 @@
 </div>
 </footer>
 
-@if (displayConsent) {
-  <app-consent (consentChange)="onConsentChange()"></app-consent>
+<!-- Reopened from the footer it floats in the corner, as it always did: the player has just asked for
+it, and in the page it would sit under the footer, which the infinite scroll keeps pushing down. -->
+@if (displayConsent && consentFloating) {
+  <app-consent class="floating" (consentChange)="onConsentChange()"></app-consent>
 }

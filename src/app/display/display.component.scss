@@ -6,6 +6,14 @@
     cursor: pointer;
     background-color: #f5f6f1;
     outline: unset;
+
+    // The tile is focusable and opens with Enter or Space, so show where the keyboard is. Only for
+    // keyboard focus: `:focus-visible` stays off when a click focuses the tile. Drawn inside the
+    // card, because `.card-tile` clips anything outside it.
+    &:focus-visible {
+        outline: 3px solid #33627a;
+        outline-offset: -3px;
+    }
 }
 
 // This was a `mat-grid-list`, which positions every tile from JavaScript: `ngAfterContentChecked`
@@ -71,6 +79,12 @@
 .card-tile {
     // `rowHeight="28:43"` -- 28 units wide for every 43 tall.
     aspect-ratio: 28 / 43;
+    // Never the element a reload restores the scroll position by. Chrome keeps the list in place by
+    // the element at the top of the screen, and inside a card that is text the fit and the fonts
+    // still move while the first cards are drawn: a list at 600px came back at 604px, 700px at 723px,
+    // and 300px at 294px on a phone. Anchored to the grid instead, every position checked came back
+    // exactly (e2e/back-forward.spec.ts).
+    overflow-anchor: none;
     display: flex;
     align-items: center;
     justify-content: center;

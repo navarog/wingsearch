@@ -18,6 +18,8 @@ export class AppComponent implements OnInit {
 
   title = 'wingsearch'
   displayConsent = false
+  /** Reopened from the footer, the banner floats in the corner; on a first visit it is part of the page. */
+  consentFloating = false
 
   constructor() {
     const registry = inject(MatIconRegistry)
@@ -40,6 +42,7 @@ export class AppComponent implements OnInit {
   /** The footer link: show the banner again so the choice can be changed. */
   openConsent() {
     this.displayConsent = true
+    this.consentFloating = true
   }
 
   t(text: string): string {

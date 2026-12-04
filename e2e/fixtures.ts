@@ -8,37 +8,60 @@ export const ANALYTICS = /google-analytics\.com|googletagmanager\.com|analytics\
 export interface SiteGuard {
   /** Requests to the analytics hosts that the browser attempted and the block stopped. */
   blockedAnalytics: string[]
+  /** Every request the browser attempted, to any host, in the order it was made. */
+  requests: string[]
+  /**
+   * Addresses of the site whose requests a test expects to fail: what a page asks for without
+   * a connection and the service worker has not kept. Empty unless a test adds to it.
+   */
+  mayFail: RegExp[]
 }
+
+/** True for an address the browser has to ask a server for (not `data:`, `blob:` or `about:`). */
+const fetched = (url: string) => /^(https?|wss?):/.test(url)
 
 /**
  * `page` here is the stock page plus a guard that fails the test, after it has run, on any of:
  * an uncaught exception; a console error from the site's own code; a request for one of the
  * site's own files that failed or came back 4xx/5xx; a request to an analytics host that
- * was not blocked. Third-party failures (the Material Icons stylesheet) are not the site's.
+ * was not blocked; a request to any other host at all.
+ *
+ * The site serves everything it shows, its fonts included, so the only requests that may leave
+ * it are the analytics tag's after a visitor accepts. Every request to another host is refused
+ * here: nothing a test does reaches Google Fonts or any other server, and a page that asks one
+ * fails its test.
  */
 export const test = base.extend<{ guard: SiteGuard }>({
   guard: [async ({ context, page, baseURL }, use) => {
     const origin = new URL(baseURL).origin
     const own = (url: string) => url.startsWith(origin)
     const problems: string[] = []
-    const guard: SiteGuard = { blockedAnalytics: [] }
+    const guard: SiteGuard = { blockedAnalytics: [], requests: [], mayFail: [] }
+    const expected = (url: string) => guard.mayFail.some(pattern => pattern.test(url))
     const leaked: string[] = []
+    const otherHosts: string[] = []
 
-    await context.route(ANALYTICS, route => route.abort('blockedbyclient'))
+    await context.route(url => fetched(url.href) && !own(url.href), route => route.abort('blockedbyclient'))
+    context.on('request', (request: Request) => {
+      const url = request.url()
+      if (!fetched(url)) return
+      guard.requests.push(url)
+      if (!own(url) && !ANALYTICS.test(url)) otherHosts.push(url)
+    })
     context.on('requestfailed', (request: Request) => {
       const url = request.url()
       if (ANALYTICS.test(url)) guard.blockedAnalytics.push(url)
       // ERR_ABORTED is the browser cancelling a load it no longer needs (an image whose card
       // a new search removed), not the server failing it.
-      else if (own(url) && request.failure()?.errorText !== 'net::ERR_ABORTED')
+      else if (own(url) && request.failure()?.errorText !== 'net::ERR_ABORTED' && !expected(url))
         problems.push(`request failed: ${url} (${request.failure()?.errorText})`)
     })
     context.on('requestfinished', (request: Request) => {
-      if (ANALYTICS.test(request.url())) leaked.push(request.url())
+      if (fetched(request.url()) && !own(request.url())) leaked.push(request.url())
     })
     context.on('response', response => {
       const url = response.url()
-      if (!own(url) || response.status() < 400) return
+      if (!own(url) || response.status() < 400 || expected(url)) return
       // A deep link is served by 404.html with status 404, exactly as on GitHub Pages. That
       // is how /card/<id> works, so it is not a failure; anything else 4xx is.
       if (response.request().isNavigationRequest() && response.status() === 404) return
@@ -55,12 +78,21 @@ export const test = base.extend<{ guard: SiteGuard }>({
 
     await use(guard)
 
-    expect(leaked, 'requests to analytics hosts that were not blocked').toEqual([])
+    expect(leaked, 'requests to another host that were not blocked').toEqual([])
+    expect(otherHosts, 'requests to a host that is neither the site nor its analytics').toEqual([])
     expect(problems, 'errors while the page was open').toEqual([])
   }, { auto: true }],
 })
 
 export { expect }
+
+/**
+ * The page is at this path of the site: '' for the list, 'card/27' for a card. The search text and
+ * the filters follow the path in the address (view-address.spec.ts checks what is written there), so
+ * a test that searched for its card on the way cannot expect the address to end with the path.
+ */
+export const expectPath = (page: Page, path: string) =>
+  expect(page).toHaveURL(url => url.pathname === `/wingsearch/${path}`)
 
 /** The search box in the panel header. */
 export const searchBox = (page: Page) => page.getByRole('textbox', { name: 'Search birds and bonus cards' })

@@ -1,0 +1,146 @@
+import { Locator, Page } from '@playwright/test'
+import { test, expect, expectPath, searchBox, openFilters, tiles } from './fixtures'
+
+// A player using only the keyboard can reach every card tile with Tab. Enter and Space have to
+// open it, the dialog has to take the focus and be named after the card, and closing it has to
+// put the focus back on the tile. Before this, a tile took the focus and did nothing with it.
+// The second half checks that controls which show only an icon say what they are.
+
+const BIRD = { id: 27, name: 'Belted Kingfisher' }
+const HUMMINGBIRD = { id: 2000, name: 'Amethyst Woodstar' }
+const BONUS = { id: 1000, name: 'Anatomist' }
+
+const dialog = (page: Page) => page.getByRole('dialog')
+const isFocused = (tile: Locator) => tile.evaluate(el => el === document.activeElement)
+
+/** Types the card's name into the search box, then presses Tab until its tile has the focus. */
+async function tabToTile(page: Page, name: string) {
+  await searchBox(page).focus()
+  await page.keyboard.type(name)
+  const tile = tiles(page).filter({ has: page.locator('.title', { hasText: new RegExp(`^\\s*${name}\\s*$`) }) })
+    .locator('mat-card')
+  await expect(tile).toBeVisible()
+  for (let i = 0; i < 40 && !await isFocused(tile); i++) await page.keyboard.press('Tab')
+  await expect(tile).toBeFocused()
+  return tile
+}
+
+/** The card's dialog is open, named after the card, and has the focus. */
+async function expectDialog(page: Page, card: { id: number, name: string }) {
+  await expectPath(page, `card/${card.id}`)
+  await expect(dialog(page)).toHaveCount(1)
+  await expect(dialog(page)).toHaveAccessibleName(card.name)
+  await expect.poll(() => dialog(page).evaluate(el => el.contains(document.activeElement))).toBe(true)
+  await expect(dialog(page).getByRole('button', { name: 'Close', exact: true })).toBeAttached()
+}
+
+async function closeWithEscape(page: Page, tile: Locator) {
+  await page.keyboard.press('Escape')
+  await expect(dialog(page)).toHaveCount(0)
+  await expectPath(page, '')
+  await expect(tile).toBeFocused()
+}
+
+for (const [kind, card] of [['bird', BIRD], ['hummingbird', HUMMINGBIRD], ['bonus card', BONUS]] as const) {
+  test(`Enter and Space open a ${kind} from its tile`, async ({ page }) => {
+    await page.goto('./')
+    const tile = await tabToTile(page, card.name)
+
+    await page.keyboard.press('Enter')
+    await expectDialog(page, card)
+    await closeWithEscape(page, tile)
+
+    const scrollY = await page.evaluate(() => window.scrollY)
+    await page.keyboard.press('Space')
+    await expectDialog(page, card)
+    await closeWithEscape(page, tile)
+    // Space opened the card; it did not also scroll the list.
+    expect(await page.evaluate(() => window.scrollY)).toBe(scrollY)
+
+    // A screen reader announces the tile as a button with the card's name, not as the whole card's text.
+    await expect(tile).toHaveRole('button')
+    await expect(tile).toHaveAccessibleName(card.name)
+  })
+}
+
+test('the focused tile shows a focus ring, and a clicked one does not', async ({ page }) => {
+  await page.goto('./')
+  const tile = await tabToTile(page, BIRD.name)
+  const outline = () => tile.evaluate(el => getComputedStyle(el).outlineStyle)
+  expect(await outline()).not.toBe('none')
+
+  await page.keyboard.press('Enter')
+  await closeWithEscape(page, tile)
+  await page.mouse.click(5, 5)
+  await tile.click()
+  await expect(dialog(page)).toHaveCount(1)
+  await page.goBack()
+  await expect(dialog(page)).toHaveCount(0)
+  expect(await outline()).toBe('none')
+})
+
+// Soft assertions, so a run on a build without the names reports each missing one, not the first.
+test('the filter panel names its icons, the bonus card field and the sliders', async ({ page }) => {
+  await page.goto('./')
+  await openFilters(page)
+  const panel = page.locator('mat-expansion-panel')
+
+  // Every picture in the panel says what it is, or is marked as decoration.
+  const unnamed = await panel.locator('img:not([alt])').evaluateAll(imgs => imgs.map(img => img.getAttribute('src')))
+  expect.soft(unnamed).toEqual([])
+
+  const language = page.getByRole('combobox', { name: 'Language' })
+  await expect.soft(language.getByRole('img', { name: 'English', exact: true })).toBeVisible()
+  const expansions = page.getByRole('combobox', { name: 'Expansions' })
+  for (const name of ['Base game', 'European expansion', 'Oceania expansion', 'Asia', 'Americas expansion'])
+    await expect.soft(expansions.getByRole('img', { name, exact: true })).toBeVisible()
+
+  await expect.soft(page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' })).toBeVisible()
+
+  const sliders = await panel.getByRole('slider').evaluateAll(els => els.map(el => el.getAttribute('aria-label')))
+  expect.soft(sliders).toEqual([
+    'Fewest eggs', 'Most eggs', 'Fewest points', 'Most points',
+    'Smallest wingspan', 'Largest wingspan', 'Lowest food cost', 'Highest food cost',
+  ])
+
+  // The open language list: each flag is beside its language's name, so it is decoration there.
+  await language.focus()
+  await page.keyboard.press('Enter')
+  const german = page.getByRole('option', { name: 'Deutsch' })
+  await expect.soft(german).toBeVisible()
+  await expect.soft(german.locator('img')).toHaveAttribute('alt', '')
+  await page.keyboard.press('Escape')
+})
+
+test('ruling source links say where the ruling was published', async ({ page }) => {
+  // Belted Kingfisher has a ruling from Facebook; Anatomist has rulings from the Stonemaier Games
+  // website and from BoardGameGeek.
+  await page.goto(`./card/${BIRD.id}`)
+  await expect.soft(dialog(page)).toHaveAccessibleName(BIRD.name)
+  const birdSources = dialog(page).locator('.ruling > a[href]')
+  expect.soft(await birdSources.count()).toBeGreaterThan(0)
+  for (const link of await birdSources.all())
+    await expect.soft(link).toHaveAccessibleName(/^Ruling source: \S/)
+  await expect.soft(dialog(page).getByRole('link', { name: 'Ruling source: Facebook' }).first()).toBeAttached()
+
+  await page.goto(`./card/${BONUS.id}`)
+  await expect.soft(dialog(page)).toHaveAccessibleName(BONUS.name)
+  await expect.soft(dialog(page).getByRole('link', { name: 'Ruling source: Stonemaier Games' }).first()).toBeAttached()
+  await expect.soft(dialog(page).getByRole('link', { name: 'Ruling source: BoardGameGeek' }).first()).toBeAttached()
+
+  // A source that is not a web page is an icon with a tooltip, named the same way. European Honey
+  // Buzzard's is the Oceania rulebook.
+  await page.goto('./card/120')
+  await expect.soft(dialog(page).getByRole('img', { name: 'Ruling source: Oceania Expansion rulebook' }).first())
+    .toBeAttached()
+})
+
+test('ruling panels in the list name their source links', async ({ page }) => {
+  await page.goto('./')
+  await openFilters(page)
+  await page.locator('.rulings-toggle').click()
+  const sources = page.locator('app-ruling-card .ruling-header > a')
+  await expect.soft(sources.first()).toBeVisible()
+  const names = await sources.evaluateAll(links => links.map(a => a.getAttribute('aria-label')))
+  expect.soft(names.filter(name => !/^Ruling source: \S/.test(name ?? ''))).toEqual([])
+})

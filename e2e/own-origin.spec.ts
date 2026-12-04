@@ -1,0 +1,178 @@
+import { Page } from '@playwright/test'
+import { test, expect, tiles, openFilters } from './fixtures'
+
+// The site serves its own fonts (src/_fonts.scss). Jost, Open Sans, Pangolin and Material Icons
+// used to come from Google's font host, so every visit told Google the visitor's address before
+// the cookie banner had been answered, and whatever the answer. The banner asks only whether
+// Google Analytics may count the visit; the note at the top of index.html goes further and says
+// that until the visitor accepts, nothing is requested from Google. With the fonts it was.
+//
+// The guard in fixtures.ts refuses and reports a request to another host in every test. These
+// tests look at the first visit itself and at the fonts: that the text really is drawn in each
+// family, from a file the site served.
+
+const FAMILIES = ['Jost', 'Open Sans', 'Pangolin', 'Material Icons']
+
+const banner = (page: Page) => page.getByRole('region', { name: 'May we count your visit?' })
+
+/** Waits until nothing is still arriving: the fonts the text on the page needs, then the network. */
+async function settled(page: Page) {
+  await page.evaluate(() => document.fonts.ready)
+  await page.waitForLoadState('networkidle')
+  await page.evaluate(() => document.fonts.ready)
+}
+
+/** The font files the page's style sheets declare, with the family each belongs to. */
+const declaredFonts = (page: Page) => page.evaluate(() => {
+  const faces: { family: string, url: string }[] = []
+  // A style sheet from another host cannot be read from the page, and must not be there at all.
+  const unreadable: string[] = []
+  const read = (sheet: CSSStyleSheet) => {
+    let rules: CSSRuleList
+    try {
+      rules = sheet.cssRules
+    } catch {
+      unreadable.push(sheet.href)
+      return
+    }
+    for (const rule of rules) {
+      if (rule instanceof CSSImportRule && rule.styleSheet) read(rule.styleSheet)
+      if (!(rule instanceof CSSFontFaceRule)) continue
+      const family = rule.style.getPropertyValue('font-family').replace(/^["']|["']$/g, '')
+      for (const match of rule.style.getPropertyValue('src').matchAll(/url\((["']?)(.*?)\1\)/g)) {
+        faces.push({ family, url: new URL(match[2], sheet.href || document.baseURI).href })
+      }
+    }
+  }
+  for (const sheet of document.styleSheets) read(sheet)
+  return { faces, unreadable }
+})
+
+/**
+ * For each font family the page's text asks for first, how many glyphs the browser drew from a
+ * web font (a file an @font-face named) and how many from a font of the system. This is the
+ * browser's own account of what it painted (DevTools' "Rendered Fonts"), not the stylesheet's wish.
+ */
+async function drawnFonts(page: Page): Promise<Record<string, { web: number, system: number }>> {
+  const families = await page.evaluate(() => {
+    const seen = new Set<string>()
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      const el = node.parentElement
+      if (!node.textContent.trim() || !el.getClientRects().length) continue
+      const family = getComputedStyle(el).fontFamily.split(',')[0].trim().replace(/^["']|["']$/g, '')
+      el.setAttribute('data-drawn-in', family)
+      seen.add(family)
+    }
+    return [...seen]
+  })
+  const cdp = await page.context().newCDPSession(page)
+  await cdp.send('DOM.enable')
+  await cdp.send('CSS.enable')
+  const { root } = await cdp.send('DOM.getDocument', { depth: 0 })
+  const drawn: Record<string, { web: number, system: number }> = {}
+  for (const family of families) {
+    const { nodeIds } = await cdp.send('DOM.querySelectorAll', { nodeId: root.nodeId, selector: `[data-drawn-in="${family}"]` })
+    drawn[family] = { web: 0, system: 0 }
+    for (const nodeId of nodeIds) {
+      const { fonts } = await cdp.send('CSS.getPlatformFontsForNode', { nodeId })
+      for (const font of fonts) drawn[family][font.isCustomFont ? 'web' : 'system'] += font.glyphCount
+    }
+  }
+  await cdp.detach()
+  return drawn
+}
+
+test('a first visit asks no other host for anything while the cookie banner waits', async ({ page, guard, baseURL }) => {
+  const site = new URL(baseURL).origin
+  await page.goto('./')
+  await expect(banner(page)).toBeVisible()
+  await expect(tiles(page)).toHaveCount(18)
+  // The filter panel holds the icons and most of the labels; the footer is set in Jost.
+  await openFilters(page)
+  await page.locator('footer').scrollIntoViewIfNeeded()
+  await settled(page)
+
+  // A card's own page, still without an answer. The open dialog hides the rest of the page from
+  // assistive technology, the banner with it, so the banner is found by its element here.
+  await page.goto('card/182')
+  await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText('Osprey')
+  await expect(page.locator('app-consent')).toBeVisible()
+  await settled(page)
+
+  const hosts = [...new Set(guard.requests.map(url => new URL(url).origin))]
+  test.info().annotations.push({ type: 'requests', description: `${guard.requests.length} requests, to ${hosts.join(', ')}` })
+  // It did ask for things: the page, its scripts and styles, the card data and art, the fonts.
+  expect(guard.requests.length).toBeGreaterThan(40)
+  expect(guard.requests.filter(url => /\.(woff2|otf)$/.test(url)).length).toBeGreaterThanOrEqual(FAMILIES.length)
+  expect(hosts, 'every host asked before the banner was answered').toEqual([site])
+  expect(guard.blockedAnalytics).toEqual([])
+})
+
+test('Jost, Open Sans, Pangolin and Material Icons are drawn from files the site serves', async ({ page, guard, baseURL }) => {
+  const answered = new Map<string, number>()
+  page.on('response', response => answered.set(response.url(), response.status()))
+
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  await openFilters(page)
+  await settled(page)
+
+  const { faces, unreadable } = await declaredFonts(page)
+  expect(unreadable, 'style sheets from another host').toEqual([])
+  expect(faces.filter(face => !face.url.startsWith(baseURL)), '@font-face files that are not the site\'s own').toEqual([])
+
+  const drawn = await drawnFonts(page)
+  for (const family of FAMILIES) {
+    const files = faces.filter(face => face.family === family).map(face => face.url)
+    expect(files.length, `@font-face rules for ${family}`).toBeGreaterThan(0)
+    const loaded = files.filter(url => guard.requests.includes(url))
+    expect(loaded.length, `files of ${family} the page asked for`).toBeGreaterThan(0)
+    for (const url of loaded) expect(answered.get(url), url).toBe(200)
+    // The text set in this family was painted with a web font, not with a system font standing in.
+    expect(drawn[family]?.web ?? 0, `glyphs of ${family} text drawn from a web font`).toBeGreaterThan(0)
+  }
+  // Open Sans and Pangolin have every character the English page sets in them.
+  expect(drawn['Open Sans'].system, 'Open Sans text drawn in a system font').toBe(0)
+  expect(drawn['Pangolin'].system, 'Pangolin text drawn in a system font').toBe(0)
+  // An icon is one glyph. In a system font it would be its name, spelt out.
+  const icons = await page.locator('mat-icon.material-icons').evaluateAll(els => els.filter(el => el.getClientRects().length).length)
+  expect(icons).toBeGreaterThan(0)
+  expect(drawn['Material Icons']).toEqual({ web: icons, system: 0 })
+})
+
+// A language whose letters are in another subset file than English: the file comes from the site
+// too, and the text does not fall back to a system font. Jost is not held to that here: the
+// footer is set in it and has a heart in it, which no text font has. Its text outside the footer
+// is held to it in ukrainian-letters.spec.ts.
+// The site reads the language cookie only once the banner has been answered, so this visitor has
+// declined: nothing may leave the site for them at all.
+for (const { language, name, subset } of [
+  { language: 'pl', name: 'Polish', subset: 'latin-ext' },
+  { language: 'uk', name: 'Ukrainian', subset: 'cyrillic' },
+]) {
+  test(`${name} text is drawn from the site's own ${subset} files`, async ({ page, context, guard, baseURL }) => {
+    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: language, url: baseURL }])
+    const translation = page.waitForResponse(response => response.url().endsWith(`assets/data/i18n/${language}.json`))
+    // The Anatomist bonus card over the grid: its name is in Pangolin and its text in Jost, and
+    // the birds behind it have their powers in Open Sans.
+    await page.goto('card/1000')
+    await translation
+    // The card in the dialog, not the other bonus cards in the carousel under it.
+    await expect(page.locator('.card-detail-panel .card-content > app-bonus-card')).toBeVisible()
+    await expect(tiles(page)).toHaveCount(18)
+    await settled(page)
+
+    const fontFiles = guard.requests.filter(url => /\.(woff2|otf)$/.test(url))
+    expect(fontFiles.filter(url => !url.startsWith(baseURL))).toEqual([])
+    for (const family of ['jost', 'open-sans']) {
+      expect(fontFiles.filter(url => url.includes(`/media/${family}-${subset}-`)), `the ${subset} file of ${family}`).not.toEqual([])
+    }
+    const drawn = await drawnFonts(page)
+    expect(drawn['Jost'].web).toBeGreaterThan(0)
+    expect(drawn['Open Sans'].web).toBeGreaterThan(0)
+    expect(drawn['Open Sans'].system, 'Open Sans text drawn in a system font').toBe(0)
+    expect(drawn['Pangolin'].web).toBeGreaterThan(0)
+    expect(drawn['Pangolin'].system, 'Pangolin text drawn in a system font').toBe(0)
+  })
+}
