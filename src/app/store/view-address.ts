@@ -232,7 +232,7 @@ const range = ({ min, max }: { min: number, max: number }) => min === max ? `${m
 
 /** The removed chips that still count: a phrase is plain text only while its words are in the search text. */
 const removedChips = (query: SearchQuery, phrases: string[] = query.asText ?? []) =>
-    query.main ? stillTyped(query.main, Array.from(new Set(phrases))) : []
+    query.main && phrases.length ? stillTyped(query.main, Array.from(new Set(phrases))) : []
 
 /**
  * The parameters that say `view`, in the order they are written; none for the visitor's own home view.
@@ -247,8 +247,9 @@ export const toParams = (view: AddressView, home: Home): [string, string][] => {
 
     if (query.main)
         params.set(TEXT, query.main)
-    if (removedChips(query).length)
-        params.set(PLAIN, removedChips(query).join(','))
+    const removed = removedChips(query)
+    if (removed.length)
+        params.set(PLAIN, removed.join(','))
     for (const { param, on, where, names } of SWITCHES) {
         if (Object.keys(names).some(key => !!where(query)[key] !== on))
             params.set(param, switchedOn(names, where(query)))
