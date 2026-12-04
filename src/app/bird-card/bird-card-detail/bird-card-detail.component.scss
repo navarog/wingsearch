@@ -1,125 +1,359 @@
-.detail-container {
-    display: flex;
+// The page of a bird or a hummingbird card. Three widths: from 1200px the card stands at 380px beside
+// the text; from 761px the same two columns, closer together; up to 760px one column (`PHONE` in the
+// component is the same number, because the template folds the tiles there).
+$paper: #f5f6f1;
+$ink: #4a4139;
+$dark: #3d362f;
+$soft: #74685e;
+$line: #c7c1b3;
+$link: #33627a;
+$head: CardenioModernBold, AmaticSCBold, sans-serif;
+// The widest a block of running text gets: about 75 characters of the text face at its size here.
+// The column beside the card is wider than that when the sheet has no plate.
+$measure: 540px;
+
+// The dialog's pane is the size of the window, and every box down to the page has to pass that height
+// on: a host element is `display: inline` by default, which passes on nothing.
+:host {
+    display: block;
+    height: 100%;
 }
 
-.mobile.detail-container {
-    flex-direction: column;
+// The page itself is what scrolls. The pane around it lets clicks through (`.card-detail-panel`), and
+// the page takes them back: the wheel has to work over the margins beside the sheet as well.
+.card-page.detail-container {
+    display: block;
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    pointer-events: auto;
 }
 
-.flex-content {
-    flex: 1 1 0;
-    display: flex;
-    align-items: center;
-    min-height: min-content;
-    min-width: min-content;
+// ---- the bar ----
+
+.page-bar {
+    position: sticky;
+    top: 0;
+    z-index: 5;
 }
 
-.right {
-    justify-content: flex-end;
+// ---- the sheet ----
+
+.sheet {
+    box-sizing: border-box;
+    max-width: 1152px;
+    margin: 24px auto 40px;
+    padding: 40px 44px 44px;
+    background-color: $paper;
+    border-radius: 14px;
+    box-shadow: 0 6px 30px rgba(20, 40, 40, 0.35);
+    display: grid;
+    grid-template-columns: 380px minmax(0, 1fr);
+    // The card spans the first two rows. The second takes what the card is taller by, so the name and
+    // the tiles stay together at the top.
+    grid-template-rows: auto 1fr;
+    column-gap: 44px;
+    align-items: start;
+    // No text colour here. The card takes the colour of some of its text from what is around it,
+    // and has to get what the dialog gave it; the parts with text of their own set theirs.
+
+    > * {
+        grid-column: 1 / -1;
+        min-width: 0;
+    }
 }
+
+// With a plate there is a third column for it, and the sheet is as much wider.
+.with-plate .sheet {
+    max-width: 1376px;
+    grid-template-columns: 380px minmax(0, 1fr) 320px;
+}
+
+.sheet > .rail {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+}
+
+.sheet > .head {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.sheet > .how {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.with-plate .sheet > .hero {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+}
+
+// A hummingbird card has no numbers, no power and no appendix entry, so beside the card there would be
+// its name and nothing else. Its bonus cards stand there instead.
+.sheet.hummingbird > .bonus {
+    grid-column: 2;
+    grid-row: 2;
+    padding-top: 26px;
+}
+
+// ---- the card, and the lines under its picture ----
 
 .card-wrapper {
-    max-width: 400px;
-    min-width: 250px;
-    width: 35vw;
-    // 2.5% of the card's height, which was an `offsetHeight` read piped through `cardHeight$`. The
-    // card is `35vw * 1.56` clamped the same way its width is, so the radius is `1.365vw` between
-    // 9.75px and 15.6px. (`offsetHeight` rounds to whole pixels, so the old value was 10.925px
-    // where 436.8px * 0.025 is 10.92px -- the CSS one is the accurate one.)
-    border-radius: clamp(9.75px, 1.365vw, 15.6px);
-    background-color: #f5f6f1;
+    width: 100%;
     padding: 0;
-    z-index: 1000;
-    pointer-events: auto;
+    // The wrapper is not a surface of its own on the page: the sheet is the paper, and the card casts
+    // the shadow.
+    background-color: transparent;
+    box-shadow: none;
+    border-radius: 0;
+    --mat-card-elevated-container-color: transparent;
+    --mat-card-elevated-container-elevation: none;
 }
 
 .card-content {
     width: 100%;
-    // `.card-wrapper` is a scrolling flex column (mat-card, `max-height: 90vh`) and the card is the
-    // only shrinkable item in it, so a bird with a long appendix used to squash the card itself:
-    // 400x624 collapsed to 400x390, its `min-height` floor, an aspect ratio of 1.03 instead of
-    // 1.56. Now the panel scrolls, which is what its `overflow-y: auto` is for -- and the card's
-    // height becomes a pure function of the viewport, which is what lets the radius above be CSS.
+    // The shape the card had in the dialog. The card component fills this box and sizes everything in
+    // it from the box's height, so the height must not come from the content.
+    aspect-ratio: 400 / 624;
     flex-shrink: 0;
-    height: 35vw * 1.56;
-    max-height: 400px * 1.56;
-    min-height: 250px * 1.56;
+    // 2.5% of the card's height, as the dialog had it.
+    border-radius: 3.9% / 2.5%;
+    overflow: hidden;
+    background-color: $paper;
+    box-shadow: 0 3px 14px rgba(40, 30, 20, 0.35);
 }
 
-.desktop {
-    .card-wrapper {
-        max-height: 90vh;
-        overflow-y: auto;
+// The species links are fetched when the first card is opened. They are a title and one line of links,
+// 74px high at every width (their own stylesheet has the two lines). Their place is held at that
+// height until they are known, and stays held for a card that was drawn before they were: neither
+// their arrival nor a card that turns out to have none moves anything below them.
+.rail.links-pending app-species-links,
+.rail.links-late app-species-links {
+    min-height: 74px;
+}
+
+// ---- the name and the tiles ----
+
+.head {
+    .name {
+        margin: 0;
+        font-family: $head;
+        font-size: 66px;
+        font-weight: normal;
+        line-height: 0.98;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+        color: $dark;
+        overflow-wrap: anywhere;
     }
 
-    .card-wrapper::-webkit-scrollbar-track {
-        box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
-        -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
-        background-color: #F5F5F5;
+    .native {
+        margin-top: 4px;
+        font-family: Jost, sans-serif;
+        font-size: 18px;
+        line-height: 1.3;
+        color: $soft;
     }
 
-    .card-wrapper::-webkit-scrollbar {
-        width: 6px;
-        background-color: #F5F5F5;
-    }
-
-    .card-wrapper::-webkit-scrollbar-thumb {
-        background-color: #666666;
-    }
-
-    .flex-content {
-        margin: auto;
+    .scientific {
+        margin: 2px 0 20px;
+        font-family: Yellowtail, cursive;
+        font-size: 30px;
+        line-height: 1.2;
+        color: $soft;
     }
 }
 
-.mobile {
-    .card-content {
-        height: 80vw * 1.56;
-    }
+// The folds a phone gets: one in place of the open tiles, and one over the related rulings.
+.fold,
+.related {
+    border: 1px solid $line;
+    border-radius: 10px;
+    background-color: #ebe9df;
 
-    .card-wrapper {
-        width: 80vw;
-        // The same 2.5%, against the mobile card height of `80vw * 1.56`.
-        border-radius: clamp(9.75px, 3.12vw, 15.6px);
-    }
-
-    .flex-content {
-        justify-content: center;
-        margin-top: 10%;
+    summary {
+        padding: 10px 14px;
+        font-family: Jost, sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        color: $link;
+        cursor: pointer;
     }
 }
 
-.negative-margin {
-    margin-top: calc(-10%);
+// ---- the power and the appendix entry ----
+
+.how {
+    padding-top: 26px;
 }
 
-.note {
+.power {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 0 -8px 20px;
+    padding: 20px 34px 22px 40px;
+    border: 1px solid $line;
+    border-radius: 6px;
+    font-family: "Open Sans", sans-serif;
+    font-variation-settings: "wdth" 75;
+    font-stretch: 75%;
+    font-size: 20px;
+    line-height: 1.32;
+    color: #2e2924;
+
+    // The card's own bands. Named here exactly as the card component names them, so the build serves
+    // each of them once.
+    &.brown,
+    &.pink,
+    &.teal,
+    &.yellow {
+        border: 0;
+        border-radius: 0;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+    }
+
+    &.brown {
+        background-image: url('../../../assets/powers/brown.webp');
+    }
+
+    &.pink {
+        background-image: url('../../../assets/powers/pink.webp');
+    }
+
+    &.teal {
+        background-image: url('../../../assets/powers/teal.webp');
+    }
+
+    &.yellow {
+        background-image: url('../../../assets/powers/yellow.webp');
+    }
+
+    .power-icons {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        flex: none;
+    }
+
+    .intro {
+        font-family: $head;
+        font-size: 1.05em;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+    }
+}
+
+h2 {
+    margin: 0 0 4px;
+    font-family: $head;
+    font-size: 27px;
+    font-weight: normal;
+    line-height: 1.15;
+    letter-spacing: 0.02em;
+    color: #666666;
+}
+
+// The texts: Jost at a size and a line length made for reading.
+.note,
+.rulings,
+.fan-art {
     font-family: Jost, sans-serif;
+    font-size: 17px;
     font-weight: 300;
-    font-style: italic;
-    padding: 0 5% 0%;
-    margin-bottom: 3%!important;
-    font-size: 18px;
+    line-height: 1.58;
+    letter-spacing: normal;
+    color: $ink;
 
-    h2 {
-        margin: 0px 0 6px;
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
-        text-align: center;
+    ::ng-deep a,
+    ::ng-deep [applink] {
+        color: $link;
+    }
+}
+
+.note > div {
+    max-width: $measure;
+}
+
+// ---- the bonus cards ----
+
+.bonus {
+    padding-top: 38px;
+}
+
+// ---- the rulings and the Fan Art Pack's line ----
+
+.rulings {
+    padding-top: 38px;
+
+    h2:not(:first-child) {
+        margin-top: 22px;
+    }
+
+    // As many columns as fit at 300px, and at most the number the template gives (the number of
+    // rulings, up to three). A column is never wider than a line made for reading.
+    .rules {
+        column-width: 300px;
+        column-gap: 44px;
+
+        &.alone {
+            max-width: $measure;
+        }
+    }
+
+    // The related rulings' fold. Its line is their heading, set as the other fold's line is, and
+    // their number.
+    .related {
+        &:not(:first-child) {
+            margin-top: 6px;
+        }
+
+        summary h2 {
+            display: inline;
+            margin: 0;
+            font: inherit;
+            letter-spacing: inherit;
+            color: inherit;
+        }
+
+        .rules {
+            padding: 2px 14px 0;
+        }
+    }
+
+    .ruling {
+        break-inside: avoid;
+        padding-bottom: 16px;
+
+        h3 {
+            margin: 0 0 2px;
+            font-family: Jost, sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            line-height: 1.5;
+            text-transform: uppercase;
+            color: $soft;
+        }
+
+        a {
+            margin-left: 6px;
+
+            mat-icon {
+                width: 12px;
+                height: 12px;
+            }
+        }
     }
 }
 
 .fan-art {
-    font-family: Jost, sans-serif;
-    font-weight: 300;
-    padding: 0 5% 0%;
-    margin-bottom: 3%!important;
-    font-size: 18px;
-
-    h2 {
-        margin: 12px 0 6px;
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
-        text-align: center;
-    }
+    padding-top: 22px;
+    max-width: $measure;
 
     // Italic like the flavour text printed on the card it comes from.
     .fan-art-flavor {
@@ -152,229 +386,112 @@
     }
 }
 
-.rulings {
-    font-family: Jost, sans-serif;
-    font-weight: 300;
-    padding: 0 5% 3%;
-    font-size: 18px;
+// ---- between a phone and a wide screen ----
 
-    h2 {
-        margin: 12px 0 0px;
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
-        text-align: center;
+@media (min-width: 761px) and (max-width: 1199px) {
+    .sheet {
+        margin: 20px 24px 32px;
+        padding: 32px 34px 36px;
+        grid-template-columns: clamp(260px, 36%, 330px) minmax(0, 1fr);
+        column-gap: 34px;
     }
 
-    .ruling {
-        a {
-            margin-left: 6px;
-
-            mat-icon {
-                width: 12px;
-                height: 12px;
-            }
-        }
+    // The plate has no column of its own here: it stands at the end, its credit beside it.
+    .with-plate .sheet {
+        grid-template-columns: clamp(260px, 36%, 330px) minmax(0, 1fr);
     }
 
-    .ruling:not(:first-child) {
-        margin-top: 10px;
+    .with-plate .sheet > .hero {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        max-width: 330px;
+        padding-top: 38px;
+    }
+
+    .head .name {
+        font-size: 56px;
+    }
+
+    .head .scientific {
+        font-size: 26px;
+        margin-bottom: 14px;
+    }
+
+    .power {
+        font-size: 18px;
     }
 }
 
-@media screen and (max-width: 800px) {
-    .note {
-        font-size: 16px;
+// A wide screen that is not wide enough for the widest sheet: the three columns, closer together.
+@media (min-width: 1200px) and (max-width: 1423px) {
+    .with-plate .sheet {
+        margin: 20px 24px 32px;
+        padding: 32px 34px 36px;
+        grid-template-columns: 330px minmax(0, 1fr) 270px;
+        column-gap: 34px;
     }
 
+    .with-plate .head .name {
+        font-size: 56px;
+    }
+}
+
+// ---- a phone ----
+
+@media (max-width: 760px) {
+    .sheet,
+    .with-plate .sheet {
+        display: block;
+        max-width: none;
+        margin: 0;
+        padding: 14px 16px 28px;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .card-wrapper {
+        width: min(88%, 400px);
+        margin: 0 auto;
+    }
+
+    // The card carries the name and the scientific name.
+    .head .native,
+    .head .scientific {
+        display: none;
+    }
+
+    .head {
+        padding-top: 8px;
+    }
+
+    .how {
+        padding-top: 22px;
+    }
+
+    .power {
+        margin: 0 -6px 18px;
+        padding: 14px 24px 16px 28px;
+        font-size: 17px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .note,
+    .rulings,
     .fan-art {
         font-size: 16px;
     }
 
+    .bonus,
     .rulings {
-        font-size: 16px;
-    }
-}
-
-button {
-    position: absolute;
-    top: 6px;
-    right: 6px;
-    pointer-events: auto;
-
-    mat-icon {
-        font-size: 36px;
-        width: 36px;
-        color: white;
-        opacity: 0.5;
-    }
-}
-
-.carousel-info {
-    flex: 1 1 0;
-    height: 90vh;
-}
-
-.carousel-wrapper {
-    height: 90vh;
-    flex: 1 1 0;
-    display: flex;
-    flex-direction: column;
-    pointer-events: auto;
-}
-
-.carousel-title {
-    font-size: 2vw;
-    line-height: calc(2vw + 2px);
-    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
-    color: #666666;
-    text-align: center;
-    margin-bottom: 0.4vw;
-    background-color: #f5f6f1;
-    padding: 1vw;
-    border-radius: 1vw;
-}
-
-.carousel {
-    flex: 1 1 0;
-    display: flex;
-    flex-direction: column;
-    overflow-y: auto;
-    overflow-x: hidden;
-    border-radius: 4px;
-}
-
-.bonus-card-wrapper {
-    // `window.innerWidth / 5 * 1.50` in CSS -- five carousel cards across, at the 1:1.5 the
-    // carousel draws them -- with the same 2.5% radius as the main card. This came from
-    // `bonusCardHeight$` via a fresh Observable built per item on every change detection pass.
-    height: 30vw;
-    border-radius: 0.75vw;
-    background-color: #f5f6f1;
-    transition: .2s;
-    // The carousel scrolls, so these keep the height the component gives them. Spelling that out
-    // matters now that the bonus card is a size container: a flex item's automatic minimum size
-    // comes from its contents, and a size container reports none, so without this the items would
-    // shrink to share the carousel's height instead of overflowing it.
-    flex-shrink: 0;
-}
-
-.bonus-card-wrapper:hover {
-    .bonus-card-stats {
-        display: flex;
-    }
-}
-
-.bonus-card-stats {
-    display: none;
-    position: absolute;
-    top: 30vh;
-    left: 50vw;
-    z-index: 1000;
-    color: #666666;
-    width: 16vw;
-    text-align: center;
-    flex-direction: column;
-    background-color: #f5f6f1;
-    padding: 1vw;
-    border-radius: 1vw;
-
-    .bonus-card-title {
-        font-family: Pangolin, sans-serif;
-        text-transform: uppercase;
-        font-size: 2.3vw;
-        line-height: calc(2.3vw + 2px);
-        margin-bottom: 0.4vw;
-        
-        .subtitle {
-            font-size: 0.8em;
-        }
+        padding-top: 24px;
     }
 
-    .bonus-card-vp-average {
-        font-size: 1.8vw;
-        line-height: calc(1.8vw + 2px);
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
-    }
-}
-
-.bonus-card-wrapper:not(:first-child) {
-    margin-top: -123%;
-}
-
-.bonus-card-wrapper:hover~.bonus-card-wrapper {
-    transform: translateY(82%)
-}
-
-.carousel::-webkit-scrollbar-track {
-    box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
-    -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
-    background-color: #F5F5F5;
-}
-
-.carousel::-webkit-scrollbar {
-    width: 6px;
-    background-color: #F5F5F5;
-}
-
-.carousel::-webkit-scrollbar-thumb {
-    background-color: #666666;
-}
-
-.mobile {
-    .carousel-title {
-        font-size: 2em;
-        line-height: calc(1em + 2px);
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
-        color: #666666;
-        text-align: center;
-        margin-bottom: 0.2em;
-        background-color: #f5f6f1;
-        padding: 0.5em;
-        border-radius: 1vw;
-    }
-
-    .carousel-wrapper {
-        height: unset;
-        margin-bottom: 5vh;
-        // The dialog pane is the whole viewport below 600px while the card inside it stays 80vw,
-        // so the carousel has to take the *card's* width rather than the pane's -- `flex: 1 1 0`
-        // would give it all 100vw. Everything the carousel sizes off its own width assumes 80vw:
-        // the cards' `124.8vw` height is `80vw * 1.56`, and the `-123%` that stacks them is a
-        // percentage of this width, so at 100vw each card covered the one before it completely
-        // and only the last was visible.
-        flex: 0 0 auto;
-        width: 80vw;
-    }
-    
-    .carousel {
-        flex: unset;
-        overflow-y: unset;
-        overflow-x: unset;
-    }
-
-    .bonus-card-wrapper {
-        // Mobile stacks the carousel under the card and matches the card's height, so this is the
-        // same expression `.card-content` gets, and only the top corners are rounded -- the stats
-        // strip below carries the bottom two.
-        height: clamp(390px, 124.8vw, 624px);
-        border-radius: clamp(9.75px, 3.12vw, 15.6px) clamp(9.75px, 3.12vw, 15.6px) 0 0;
-    }
-
-    .bonus-card-stats {
-        display: flex;
-        position: unset;
-        width: -webkit-fill-available;
-        background-color: #f5f6f1;
-        padding: 4px;
-        border-radius: 0 0 clamp(9.75px, 3.12vw, 15.6px) clamp(9.75px, 3.12vw, 15.6px);
-        font-size: 1.5em;
-
-        .bonus-card-vp-average {
-            font-size: unset;
-            line-height: unset;
-        }
-    }
-
-    .bonus-card-wrapper:hover~.bonus-card-wrapper {
-        transform: translateY(87%)
+    .with-plate .sheet > .hero {
+        display: block;
+        max-width: 400px;
+        margin: 24px auto 0;
     }
 }

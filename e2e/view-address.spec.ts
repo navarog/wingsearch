@@ -248,9 +248,9 @@ test('a link to a card with a view opens the card over the filtered list', async
   expect(await switchedOff(page, 'bowl')).toBe(true)
 })
 
-// GitHub Pages answers /card/<id> with the file card/<id>.html and status 200, which the test
-// server does not do (it falls back to 404.html, see pages-server.mjs). Here the card's own page
-// is what the browser gets, as on the live site, with the view after it.
+// GitHub Pages answers /card/<id> with the file card/<id>.html and status 200, and so does the
+// test server (see pages-server.mjs). This test does not rest on that: it hands the browser the
+// card's own page by name, as on the live site, with the view after it.
 test('the card page the build wrote opens the same way with a view after its address', async ({ page }) => {
   await page.route(url => url.pathname.endsWith(`/card/${OSPREY.id}`), async route => {
     const built = await route.fetch({ url: route.request().url().replace(/(\?.*)?$/, '.html') })
@@ -568,6 +568,19 @@ test.describe('what Analytics is told', () => {
 
   const events = (told: Told) => told.hits.map(hit => hit.get('en'))
 
+  /**
+   * The events without the list's own 'Scroll cards', which it sends when it takes its next cards.
+   * On a wide screen a list shorter than the window does that once when a card is opened over it,
+   * and did before a card was a page; where a test is about a card's events, it is left out and
+   * counted: never more than one for each load of the page.
+   */
+  const eventsOfCards = (told: Told) => {
+    const all = events(told)
+    expect(all.filter(name => name === 'Scroll cards').length, 'the list took its next cards more than once a load')
+      .toBeLessThanOrEqual(all.filter(name => name === 'page_view').length)
+    return all.filter(name => name !== 'Scroll cards')
+  }
+
   /** The changes of the address the stand-in heard of by itself: how it heard, and the address it then read. */
   const heard = (hits: URLSearchParams[]) => hits.filter(hit => hit.get('ep.heard')).map(hit => `${hit.get('ep.heard')} ${hit.get('dl')}`)
 
@@ -797,6 +810,130 @@ test.describe('what Analytics is told', () => {
       .filter((command: unknown[]) => command[0] === 'set').map((command: unknown[]) => JSON.stringify(command.slice(1))))
     expect(commands.slice(0, 3)).toEqual(['js', 'set', 'config'])
     expect(set).toEqual(['[{"site_language":"en"}]'])
+    await speaks(told, baseURL)
+    await leave(told)
+  })
+
+  // A card is opened, changed and closed in more ways than it is told of: Analytics hears of the
+  // tile that was pressed, with the card's name, as it always did, and of nothing else. A card
+  // reached by a ruling's link, by Back or by Forward sends no event, and neither does closing
+  // one. This walk uses only what a card had before it became a page, so it holds on a build from
+  // before the page as well, with the same list of events.
+  test('of a card is the event of the tile that opened it and nothing else, however the card is changed or closed', async ({ browser, baseURL }) => {
+    const told = await visitor(browser, baseURL, 'granted')
+    const KINGFISHER = { id: 27, name: 'Belted Kingfisher' }
+    const MOORHEN = 88
+    const view = '?find=kingfisher&habitat=wetland'
+    await told.page.goto(`./${view}`)
+    await expect.poll(() => events(told)).toEqual(['page_view'])
+    const tile = birdTile(told.page, KINGFISHER.name).locator('mat-card')
+
+    // Closed by its button.
+    await tile.click()
+    await settled(told.page, `card/${KINGFISHER.id}${view}`)
+    await dialog(told.page).getByRole('button', { name: 'Close' }).click()
+    await settled(told.page, view)
+    // Closed by Escape.
+    await tile.click()
+    await settled(told.page, `card/${KINGFISHER.id}${view}`)
+    await told.page.keyboard.press('Escape')
+    await settled(told.page, view)
+    // On to another card by a ruling's link, then through the history and out by Back.
+    await tile.click()
+    await settled(told.page, `card/${KINGFISHER.id}${view}`)
+    await dialog(told.page).locator(`[applink="/card/${MOORHEN}"]`).first().click()
+    await settled(told.page, `card/${MOORHEN}${view}`)
+    await told.page.goBack()
+    await settled(told.page, `card/${KINGFISHER.id}${view}`)
+    await told.page.goForward()
+    await settled(told.page, `card/${MOORHEN}${view}`)
+    await told.page.goBack()
+    await settled(told.page, `card/${KINGFISHER.id}${view}`)
+    await told.page.goBack()
+    await settled(told.page, view)
+    await expect(dialog(told.page)).toHaveCount(0)
+    // A hummingbird card, on a list of its own.
+    await told.page.goto('./?find=woodstar')
+    await tiles(told.page).filter({ hasText: 'Amethyst Woodstar' }).locator('mat-card').click()
+    await settled(told.page, 'card/2000?find=woodstar')
+    await dialog(told.page).getByRole('button', { name: 'Close' }).click()
+    await settled(told.page, '?find=woodstar')
+
+    const sent = ['page_view', 'Bird detail', 'Bird detail', 'Bird detail', 'page_view', 'Hummingbird detail']
+    await expect.poll(() => eventsOfCards(told)).toEqual(sent)
+    await told.page.waitForLoadState('networkidle')
+    expect(eventsOfCards(told)).toEqual(sent)
+    expect(told.hits.filter(hit => / detail$/.test(hit.get('en'))).map(hit => hit.get('ep.label')))
+      .toEqual([KINGFISHER.name, KINGFISHER.name, KINGFISHER.name, 'Amethyst Woodstar'])
+    expectNoView(told)
+    expect(heard(told.hits), 'changes of the address the stand-in heard of by itself').toEqual([])
+    await speaks(told, baseURL)
+    await leave(told)
+  })
+
+  // What a card's page has and its dialog had not: the way back in its bar, the card's name coming
+  // into the bar, the keys that scroll it, the two folds of a phone, the row of bonus cards, a click
+  // beside the sheet. None of it is an event, and a card's own address is reported without the
+  // view after it, as before.
+  test('of a card\'s page is nothing more: its bar, its folds, its row of bonus cards and the keys that scroll it send no event', async ({ browser, baseURL }) => {
+    const told = await visitor(browser, baseURL, 'granted')
+    const site = `${new URL(baseURL).protocol}//${new URL(baseURL).hostname}/wingsearch/`
+    const WOODPECKER = { id: 2, name: 'Acorn Woodpecker' }
+    const view = '?find=woodpecker&habitat=forest'
+    const cardPage = told.page.locator('.card-page')
+    const wayBack = cardPage.getByRole('button', { name: 'All cards', exact: true })
+    await told.page.goto(`./${view}`)
+    await expect.poll(() => events(told)).toEqual(['page_view'])
+    const tile = birdTile(told.page, WOODPECKER.name).locator('mat-card')
+
+    await tile.click()
+    await settled(told.page, `card/${WOODPECKER.id}${view}`)
+    // The keys that scroll, which bring the card's name into the bar.
+    await expect(told.page.locator('mat-dialog-container')).toBeFocused()
+    await told.page.keyboard.press('Space')
+    await expect(cardPage.locator('.bar-name')).toBeVisible()
+    await told.page.keyboard.press('Home')
+    await expect(cardPage.locator('.bar-name')).toBeHidden()
+    // The folds, where the page has them: the one over the tiles and the one over the related rulings.
+    const fold = cardPage.locator('details.fold summary')
+    if (await fold.count()) {
+      await fold.click()
+      await expect(cardPage.locator('.fold .tile').first()).toBeVisible()
+      await cardPage.locator('details.related summary').click()
+      await expect(cardPage.locator('.related .ruling').first()).toBeVisible()
+    }
+    // The row of bonus cards: a press on one, and the row scrolled.
+    const row = cardPage.locator('app-bonus-strip .strip')
+    await row.locator('li').first().click()
+    await row.evaluate(el => el.scrollTo({ left: 200 }))
+    // The way back.
+    await wayBack.click()
+    await settled(told.page, view)
+    await expect(dialog(told.page)).toHaveCount(0)
+
+    // Closed by a click beside the sheet, where the screen has room beside it.
+    await tile.click()
+    await settled(told.page, `card/${WOODPECKER.id}${view}`)
+    const paper = await cardPage.locator('.sheet').boundingBox()
+    if (paper.x > 40) await told.page.mouse.click(paper.x / 2, 400)
+    else await wayBack.click()
+    await settled(told.page, view)
+    await expect(dialog(told.page)).toHaveCount(0)
+
+    // The card's own address with the view after it, and the way back from there.
+    await told.page.goto(`card/${WOODPECKER.id}${view}`)
+    await settled(told.page, `card/${WOODPECKER.id}${view}`)
+    await wayBack.click()
+    await settled(told.page, view)
+    await expect(dialog(told.page)).toHaveCount(0)
+
+    const sent = ['page_view', 'Bird detail', 'Bird detail', 'page_view']
+    await expect.poll(() => eventsOfCards(told)).toEqual(sent)
+    await told.page.waitForLoadState('networkidle')
+    expect(eventsOfCards(told)).toEqual(sent)
+    expect(told.hits.filter(hit => hit.get('en') === 'page_view').map(hit => hit.get('dl'))).toEqual([site, `${site}card/${WOODPECKER.id}`])
+    expectNoView(told)
+    expect(heard(told.hits), 'changes of the address the stand-in heard of by itself').toEqual([])
     await speaks(told, baseURL)
     await leave(told)
   })

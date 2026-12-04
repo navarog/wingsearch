@@ -1,0 +1,20 @@
+<h2 id="bonus-strip-title">Compatible bonus cards <span class="subtitle">(Best point value)</span></h2>
+<ul class="strip" aria-labelledby="bonus-strip-title" [attr.tabindex]="scrolls ? 0 : null">
+  @for (bonus of cards; track bonus.id) {
+    <li>
+      <div class="bonus-card-wrapper">
+        <app-bonus-card [card]="bonus"></app-bonus-card>
+      </div>
+      <div class="bonus-card-title">{{bonus['Bonus card']}}</div>
+      <div class="bonus-card-vp-average">
+        {{bonus['VP Average']}}
+        <picture class="icon-picture">
+          <img class="icon-image" src="assets/icons/png/point.webp" alt="point" aria-hidden="true"
+            aria-label="point icon">
+        </picture>
+        on average
+      </div>
+      <div class="bonus-card-condition" [innerHTML]="bonus.Condition | iconize"></div>
+    </li>
+  }
+</ul>

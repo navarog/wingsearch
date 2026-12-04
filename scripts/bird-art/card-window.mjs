@@ -1,8 +1,9 @@
 // What a card prints over its bird picture, by card kind.
 //
-// Measured on the built site, on the card as a bird's panel shows it (400 x 624 px at 1280 x 800,
-// 312 x 487 px on a phone; the numbers are the same in percent at both). Each box is in fractions
-// of the card's width and height. e2e/bird-art.spec.ts measures the same boxes on the build under
+// Measured on the built site, on the card as a bird's page shows it (400 x 624 px, the size
+// browser.mjs holds it at for a preview; the page itself gives the card the width of its column,
+// and the numbers are the same in percent at every size). Each box is in fractions of the card's
+// width and height. e2e/bird-art.spec.ts measures the same boxes on the build under
 // test and fails when the card's layout has moved away from these numbers.
 //
 // A picture is painted by CSS as a background: its width is `size` times the card's width, its
@@ -10,7 +11,7 @@
 // (the free space times `x` and `y`). A hummingbird card paints the picture wider than the card
 // and from below its top edge, so the card cuts some of it off.
 
-/** The card of a detail panel: 1 wide, 1.56 tall. */
+/** The card a preview is drawn on: 1 wide, 1.56 tall. */
 export const CARD = { width: 400, height: 624 }
 
 /** The shape the form asks for and the pack stores: 2 wide by 3 tall. */

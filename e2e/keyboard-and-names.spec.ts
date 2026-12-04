@@ -113,10 +113,17 @@ test('the filter panel names its icons, the bonus card field and the sliders', a
 })
 
 test('ruling source links say where the ruling was published', async ({ page }) => {
+  // On a phone a bird's related rulings are folded under their heading, and a link in a closed fold
+  // has no name to ask for: the fold is opened first, as a reader of those rulings opens it.
+  const unfold = async () => {
+    for (const line of await dialog(page).locator('details.related:not([open]) > summary').all()) await line.click()
+  }
+
   // Belted Kingfisher has a ruling from Facebook; Anatomist has rulings from the Stonemaier Games
   // website and from BoardGameGeek.
   await page.goto(`./card/${BIRD.id}`)
   await expect.soft(dialog(page)).toHaveAccessibleName(BIRD.name)
+  await unfold()
   const birdSources = dialog(page).locator('.ruling > a[href]')
   expect.soft(await birdSources.count()).toBeGreaterThan(0)
   for (const link of await birdSources.all())
@@ -131,6 +138,8 @@ test('ruling source links say where the ruling was published', async ({ page }) 
   // A source that is not a web page is an icon with a tooltip, named the same way. European Honey
   // Buzzard's is the Oceania rulebook.
   await page.goto('./card/120')
+  await expect.soft(dialog(page)).toHaveAccessibleName('European Honey Buzzard')
+  await unfold()
   await expect.soft(dialog(page).getByRole('img', { name: 'Ruling source: Oceania Expansion rulebook' }).first())
     .toBeAttached()
 })
