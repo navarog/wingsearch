@@ -112,7 +112,13 @@
     border: 2px solid daily.$hit;
     background-color: daily.$hit-face;
 
-    .mark { background-color: daily.$hit; }
+    // The equals sign is Jost's: Cardenio Modern's is half the size of its other marks.
+    .mark {
+        background-color: daily.$hit;
+        font-family: Jost, sans-serif;
+        font-size: var(--tile-mark, 18px);
+        letter-spacing: 0;
+    }
 }
 
 :host(.part), :host(.close) {

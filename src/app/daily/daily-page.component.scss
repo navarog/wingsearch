@@ -35,6 +35,11 @@
     font-size: 15px;
 }
 
+// Jost has no arrows; Cardenio Modern, the face of the marks on the tiles, has.
+.back-arrow {
+    font-family: CardenioModernBold, sans-serif;
+}
+
 .title {
     grid-area: title;
     display: flex;

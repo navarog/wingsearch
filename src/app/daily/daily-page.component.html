@@ -1,6 +1,6 @@
 <main class="daily">
   <header class="head">
-    <a class="back" routerLink="/">← {{ w(words.allCards) }}</a>
+    <a class="back" routerLink="/"><span class="back-arrow" aria-hidden="true">←</span> {{ w(words.allCards) }}</a>
     <div class="title">
       <h1>{{ w(words.heading) }}</h1>
       <p class="number">{{ w(words.number, { n: number() }) }}</p>

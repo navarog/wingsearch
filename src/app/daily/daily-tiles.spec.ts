@@ -23,6 +23,8 @@ describe('daily tiles', () => {
     expect([...all.keys()].sort()).toEqual(['close', 'far', 'hit', 'miss', 'part'])
     expect(new Set(all.values()).size).toBe(5)
     expect(all.get('hit')).toBe(MARKS.hit)
+    // Characters the site's own fonts hold: Jost the equals sign, Cardenio Modern the rest. A tick is in neither.
+    expect(MARKS).toEqual({ hit: '=', part: '≈', miss: '×', up: '↑', down: '↓' })
     expect(all.get('part')).toBe(MARKS.part)
     expect(all.get('close')).toBe('↑')
     expect(all.get('far')).toBe('↑↑')

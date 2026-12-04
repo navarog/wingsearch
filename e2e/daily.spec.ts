@@ -413,6 +413,71 @@ test('on a phone with its keyboard up, the box, the birds it lists and the newes
   await guessWhenScrolled(sixth, 844)
 })
 
+/**
+ * The texts of the puzzle's page that the browser drew, in whole or in part, with a font the site
+ * did not serve: each with that font, by the browser's own account (the one DevTools shows as
+ * "Rendered Fonts"). The cookie question is the shell's and is left out, and so is what only a
+ * screen reader gets (a heading and the live region that are on the page and not on the screen).
+ */
+async function leftToTheDevice(page: Page): Promise<string[]> {
+  await page.evaluate(() => document.fonts.ready)
+  await page.evaluate(() => {
+    const walker = document.createTreeWalker(document.querySelector('app-daily-page'), NodeFilter.SHOW_TEXT)
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      const element = node.parentElement
+      if (node.textContent.trim() && element.getClientRects().length && !element.closest('.question, .visually-hidden'))
+        element.setAttribute('data-own-text', element.textContent.trim().slice(0, 40))
+    }
+  })
+  await page.evaluate(() => document.fonts.ready)
+  const cdp = await page.context().newCDPSession(page)
+  await cdp.send('DOM.enable')
+  await cdp.send('CSS.enable')
+  const { root } = await cdp.send('DOM.getDocument', { depth: 0 })
+  const { nodeIds } = await cdp.send('DOM.querySelectorAll', { nodeId: root.nodeId, selector: '[data-own-text]' })
+  expect(nodeIds.length, 'texts on the page').toBeGreaterThan(20)
+  const left: string[] = []
+  for (const nodeId of nodeIds) {
+    const { fonts } = await cdp.send('CSS.getPlatformFontsForNode', { nodeId })
+    const device = fonts.filter(font => !font.isCustomFont)
+    if (!device.length) continue
+    const { attributes } = await cdp.send('DOM.getAttributes', { nodeId })
+    const text = attributes[attributes.indexOf('data-own-text') + 1]
+    left.push(`"${text}": ${device.map(font => `${font.glyphCount} in ${font.familyName}`).join(', ')}`)
+  }
+  await cdp.detach()
+  await page.evaluate(() => document.querySelectorAll('[data-own-text]').forEach(element => element.removeAttribute('data-own-text')))
+  return left
+}
+
+// A character that none of the site's fonts holds is drawn by a font of the visitor's device, in
+// another shape and weight than its neighbours. The marks on the tiles are the game's main signal,
+// so each is a character a font of the site has; the same goes for every word on the page.
+test('every word and mark of the page is drawn in a font the site serves', async ({ page }) => {
+  await openDaily(page, at(), { keepHelp: true })
+  await expect(helpSheet(page)).toBeVisible()
+  expect(await leftToTheDevice(page), 'the how-to-play sheet over the empty board').toEqual([])
+  await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+
+  for (const name of wrongGuesses(5)) await guess(page, name)
+  await page.locator('button.hint').click()
+  await page.locator('button.hint').click()
+  await expect(page.locator('.hints li')).toHaveCount(2)
+  // The five marks, each on a tile or in the legend.
+  const marks = (await page.locator('app-daily-page .mark').allTextContents()).join('').replace(/\s/g, '')
+  expect([...new Set(marks)].sort()).toEqual(['=', '×', '≈', '↑', '↓'].sort())
+  expect(await leftToTheDevice(page), 'the board after five guesses and two hints').toEqual([])
+
+  await page.locator('.open-stats').click()
+  await expect(page.locator('app-daily-stats dialog')).toBeVisible()
+  expect(await leftToTheDevice(page), 'the results sheet').toEqual([])
+  await page.locator('app-daily-stats .done').click()
+
+  await guess(page, NAME)
+  await expect(reveal(page).locator('.result')).toHaveText('Solved in 6!')
+  expect(await leftToTheDevice(page), 'the solved page').toEqual([])
+})
+
 // What Google Analytics learns of the puzzle: six events, each with the puzzle's number and at most
 // one more whole number, and nothing else. The analytics hosts are answered by the stand-in for
 // the tag (analytics-stand-in.ts), so nothing reaches Google.

@@ -18,12 +18,17 @@ import { WORDS } from './daily-words'
  */
 export type TileState = 'hit' | 'part' | 'close' | 'far' | 'miss' | 'own'
 
-export const MARKS = { hit: '✓', part: '≈', miss: '×', up: '↑', down: '↓' }
+/**
+ * Each of these is a character one of the site's own fonts holds, so no mark is left to whatever
+ * font a visitor's device has: `=` is drawn in Jost, the other four in Cardenio Modern. No font of
+ * the site has a tick. `e2e/daily.spec.ts` asks the browser which font drew each.
+ */
+export const MARKS = { hit: '=', part: '≈', miss: '×', up: '↑', down: '↓' }
 
 export interface Tile {
   key: ClueKey
   state: TileState
-  /** The mark of the state: `✓`, `≈`, `↑`, `↓`, `↑↑`, `↓↓` or `×`; none for `own`. */
+  /** The mark of the state: `=`, `≈`, `↑`, `↓`, `↑↑`, `↓↓` or `×`; none for `own`. */
   mark: string
   /** The site's icons that show the value, as names of files in `assets/icons/png`. */
   icons: string[]

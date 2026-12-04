@@ -38,6 +38,8 @@ li {
 
     &.hit {
         background-color: daily.$hit;
+        font-family: Jost, sans-serif;
+        font-size: 20px;
     }
 
     &.near {
