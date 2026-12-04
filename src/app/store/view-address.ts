@@ -1,0 +1,387 @@
+import { Expansion, PromoPack, SearchQuery } from './app.interfaces'
+import BonusCards from '../../assets/data/bonus.json'
+
+/**
+ * The view -- the search text and every filter of the panel -- written to the address bar's query
+ * string and read back, so that a link shows the same list, a reload keeps it and Back undoes the last
+ * change. Pure functions, no Angular: ViewAddressService does the browser's side.
+ *
+ *     ?find=heron&kind=bird&habitat=wetland,-forest&nest=platform&eggs=2-4&expansion=base,european
+ *
+ * Only what differs from the site's defaults is written, so the plain address stays plain. A list names
+ * the values that are switched on (an empty value means none); in `habitat` and `food`, which have three
+ * states, a name means "must have" and `-name` "must not have". Anything unknown or broken is ignored.
+ *
+ * Two things are a visitor's own and not part of every view: the sets they own (the expansions and promo
+ * packs kept in cookies) and their language. `Home` holds them. The plain address means "my own sets, my
+ * language", for each visitor; any other address says its sets itself (none named means all of them), so
+ * it lists the same cards for whoever opens it.
+ */
+
+/** The site's languages, as the language cookie and the i18n files name them. */
+export const LANGUAGES = ['de', 'dk', 'en', 'es', 'fr', 'jp', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
+const DEFAULT_LANGUAGE = 'en'
+
+/** What the address describes: the search form's query and the language the site is shown in. */
+export interface AddressView {
+    query: SearchQuery
+    language: string
+}
+
+/** A visitor's own choices: what the plain address shows them. */
+export interface Home {
+    expansion: Expansion
+    promoPack: PromoPack
+    language: string
+}
+
+/** The search form as a first visit shows it. */
+export const defaultQuery = (): SearchQuery => ({
+    main: '',
+    bonus: [],
+    stats: {
+        habitat: {
+            forest: 0,
+            grassland: 0,
+            wetland: 0
+        },
+        birds: true,
+        hummingbirds: true,
+        bonuses: true,
+        // Off by default: the rulings view adds a second corpus to the results rather than filtering the
+        // cards, so a player who has not asked for it sees exactly what they saw before (issue #46).
+        rulings: false,
+    },
+    expansion: {
+        core: true,
+        european: true,
+        oceania: true,
+        asia: true,
+        americas: true,
+    },
+    promoPack: {
+        promoAsia: true,
+        promoCA: true,
+        promoEurope: true,
+        promoNZ: true,
+        promoUK: true,
+        promoUS: true
+    },
+    eggs: {
+        min: 0,
+        max: 6
+    },
+    points: {
+        min: 0,
+        max: 9
+    },
+    wingspan: {
+        min: 0,
+        max: 500
+    },
+    foodCost: {
+        min: 0,
+        max: 3
+    },
+    colors: {
+        brown: true,
+        pink: true,
+        white: true,
+        teal: true,
+        yellow: true
+    },
+    food: {
+        invertebrate: 0,
+        seed: 0,
+        fruit: 0,
+        fish: 0,
+        rodent: 0,
+        nectar: 0,
+        'no-food': 0,
+        'wild (food)': 0
+    },
+    nest: {
+        bowl: true,
+        cavity: true,
+        ground: true,
+        none: true,
+        platform: true,
+        wild: true
+    },
+    beak: {
+        left: true,
+        right: true
+    },
+    // Narrows rather than adds, and says nothing about which sets a player owns, so unlike the
+    // expansions and promo packs it is not kept in a cookie and Reset clears it.
+    fanArt: false
+})
+
+/** The values each slider can stand on, as the sliders in SearchComponent have them. */
+export const RANGE_STEPS = {
+    eggs: [0, 1, 2, 3, 4, 5, 6],
+    points: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    wingspan: [0, 30, 40, 50, 65, 75, 100, 500],
+    foodCost: [0, 1, 2, 3],
+}
+
+type Names = { [key: string]: string }
+
+// Filters whose values are each on or off: `where` finds the object in the query that holds them, and
+// `names` maps its keys to the words in the address. `on` is the default of every value in the group.
+const SWITCHES: { param: string, on: boolean, where: (query: SearchQuery) => { [key: string]: any }, names: Names }[] = [
+    { param: 'kind', on: true, where: query => query.stats, names: { birds: 'bird', hummingbirds: 'hummingbird', bonuses: 'bonus' } },
+    { param: 'rulings', on: false, where: query => query.stats, names: { rulings: 'on' } },
+    {
+        param: 'power', on: true, where: query => query.colors,
+        names: { brown: 'brown', pink: 'pink', white: 'white', teal: 'teal', yellow: 'yellow' },
+    },
+    {
+        param: 'nest', on: true, where: query => query.nest,
+        names: { bowl: 'bowl', cavity: 'cavity', ground: 'ground', platform: 'platform', wild: 'wild', none: 'none' },
+    },
+    { param: 'beak', on: true, where: query => query.beak, names: { left: 'left', right: 'right' } },
+    { param: 'fanart', on: false, where: query => query, names: { fanArt: 'on' } },
+    {
+        param: 'expansion', on: true, where: query => query.expansion,
+        names: { core: 'base', european: 'european', oceania: 'oceania', asia: 'asia', americas: 'americas' },
+    },
+    {
+        param: 'promo', on: true, where: query => query.promoPack,
+        names: { promoAsia: 'asia', promoCA: 'ca', promoEurope: 'europe', promoNZ: 'nz', promoUK: 'uk', promoUS: 'us' },
+    },
+]
+
+// Filters whose values have three states: 0 does not care, 1 must have, 2 must not have.
+const TRISTATES: { param: string, where: (query: SearchQuery) => { [key: string]: number }, names: Names }[] = [
+    { param: 'habitat', where: query => query.stats.habitat, names: { forest: 'forest', grassland: 'grassland', wetland: 'wetland' } },
+    {
+        param: 'food', where: query => query.food,
+        names: {
+            invertebrate: 'invertebrate', seed: 'seed', fruit: 'fruit', fish: 'fish', rodent: 'rodent', nectar: 'nectar',
+            'wild (food)': 'wild', 'no-food': 'none',
+        },
+    },
+]
+
+const RANGES: { param: string, field: keyof typeof RANGE_STEPS }[] = [
+    { param: 'eggs', field: 'eggs' },
+    { param: 'points', field: 'points' },
+    { param: 'wingspan', field: 'wingspan' },
+    { param: 'cost', field: 'foodCost' },
+]
+
+// The search text. Not `q`: Google's tag, where the Analytics property has "Site search" switched on, looks
+// in the address bar itself for `q`, `s`, `search`, `query` and `keyword` and sends what it finds there as
+// the visitor's search term, whatever page address it was given. No parameter of the view may have one of
+// those names (view-address.spec.ts holds the five), so that switching that setting on never sends a search.
+const TEXT = 'find'
+const BONUS = 'bonus'
+const LANGUAGE = 'lang'
+
+/** The order of the parameters in the address. */
+const ORDER = [
+    TEXT, 'kind', 'rulings', 'habitat', 'food', 'power', 'nest', 'beak', 'eggs', 'points', 'wingspan', 'cost', BONUS, 'fanart',
+    'expansion', 'promo', LANGUAGE,
+]
+
+/** Every parameter name the view owns. Any other parameter of an address is left exactly as it is. */
+export const VIEW_PARAMS: readonly string[] = ORDER
+
+const BONUS_IDS = new Set<number>(BonusCards.map(card => card.id))
+
+// Equal whatever order the keys were written in: the form rebuilds its objects as it goes.
+const canonical = (value: unknown) => JSON.stringify(value, (_key, part) =>
+    part && typeof part === 'object' && !Array.isArray(part)
+        ? Object.fromEntries(Object.entries(part).sort(([a], [b]) => a < b ? -1 : 1))
+        : part)
+
+const same = (a: unknown, b: unknown) => canonical(a) === canonical(b)
+
+/** The view a visitor gets from the plain address: nothing filtered, their own sets, their language. */
+export const homeView = (home: Home): AddressView => ({
+    query: { ...defaultQuery(), expansion: { ...home.expansion }, promoPack: { ...home.promoPack } },
+    language: home.language,
+})
+
+/**
+ * The top-level fields of the query (and `language`) in which two views differ. `toParams` compares
+ * with it, and it is how a run of changes to one control is told from a new step.
+ */
+export const changedFields = (a: AddressView, b: AddressView): string[] => {
+    const fields = Object.keys(defaultQuery()).filter(field => !same(a.query[field] ?? false, b.query[field] ?? false))
+    return a.language === b.language ? fields : [...fields, 'language']
+}
+
+/** The language a reader takes an address to be in when it does not say: a search text is English. */
+const assumedLanguage = (query: SearchQuery, home: Home) => query.main ? DEFAULT_LANGUAGE : home.language
+
+const switchedOn = (names: Names, values: { [key: string]: any }) =>
+    Object.keys(names).filter(key => values[key]).map(key => names[key]).join(',')
+
+const range = ({ min, max }: { min: number, max: number }) => min === max ? `${min}` : `${min}-${max}`
+
+/**
+ * The parameters that say `view`, in the order they are written; none for the visitor's own home view.
+ */
+export const toParams = (view: AddressView, home: Home): [string, string][] => {
+    if (!changedFields(view, homeView(home)).length)
+        return []
+
+    const { query } = view
+    const defaults = defaultQuery()
+    const params = new Map<string, string>()
+
+    if (query.main)
+        params.set(TEXT, query.main)
+    for (const { param, on, where, names } of SWITCHES) {
+        if (Object.keys(names).some(key => !!where(query)[key] !== on))
+            params.set(param, switchedOn(names, where(query)))
+    }
+    for (const { param, where, names } of TRISTATES) {
+        const said = Object.keys(names).filter(key => where(query)[key] === 1 || where(query)[key] === 2)
+            .map(key => (where(query)[key] === 2 ? '-' : '') + names[key])
+        if (said.length)
+            params.set(param, said.join(','))
+    }
+    for (const { param, field } of RANGES) {
+        if (!same(query[field], defaults[field]))
+            params.set(param, range(query[field]))
+    }
+    if (query.bonus.length)
+        params.set(BONUS, query.bonus.join(','))
+    if (view.language !== assumedLanguage(query, home))
+        params.set(LANGUAGE, view.language)
+
+    // Every set is on, nothing else is said, and still this is not the visitor's home: their own sets are
+    // fewer. Left unsaid, the address would be the plain one and give those back, so here the sets are
+    // spelled out in full.
+    if (!params.size) {
+        for (const { param, where, names } of SWITCHES.filter(group => group.param === 'expansion' || group.param === 'promo')) {
+            if (!same(where(query), where(homeView(home).query)))
+                params.set(param, switchedOn(names, where(query)))
+        }
+    }
+
+    return ORDER.filter(param => params.has(param)).map(param => [param, params.get(param)])
+}
+
+/** The words of a list parameter: lower case, no spaces, nothing empty. */
+const listed = (value: string) => value.split(',').map(word => word.trim().toLowerCase()).filter(word => word)
+
+/** The step closest to `value`; half-way between two, the lower one for a minimum and the higher for a maximum. */
+const closestStep = (value: number, steps: number[], preferHigher: boolean) =>
+    steps.reduce((best, step) => {
+        const closer = Math.abs(step - value) - Math.abs(best - value)
+        return closer < 0 || (closer === 0 && preferHigher) ? step : best
+    })
+
+/**
+ * `2-4`, or `3` for 3 to 3. A value the slider does not have goes to the closest one it has, so a number
+ * past either end is held at that end; the two may come in either order. Anything else is not a range.
+ */
+const parseRange = (value: string, steps: number[]): { min: number, max: number } | null => {
+    const match = /^\s*(\d+(?:\.\d+)?)\s*(?:-\s*(\d+(?:\.\d+)?)\s*)?$/.exec(value)
+    if (!match)
+        return null
+    const numbers = [Number(match[1]), Number(match[2] ?? match[1])].sort((a, b) => a - b)
+    return { min: closestStep(numbers[0], steps, false), max: closestStep(numbers[1], steps, true) }
+}
+
+/**
+ * The view an address asks for. `params` is the address's query string (or its URLSearchParams).
+ *
+ * An address that says nothing about the view gives the visitor's home view. One that does is complete in
+ * itself: whatever it leaves out is the site's default, all sets included. A parameter that cannot be
+ * read is left out, exactly as if it were not there; of a parameter given twice, the first counts.
+ */
+export const fromParams = (params: string | URLSearchParams, home: Home): AddressView => {
+    const given = typeof params === 'string' ? new URLSearchParams(params) : params
+    const query = defaultQuery()
+    let said = false
+
+    if (given.get(TEXT)) {
+        query.main = given.get(TEXT)
+        said = true
+    }
+    for (const { param, where, names } of SWITCHES) {
+        if (!given.has(param))
+            continue
+        const words = listed(given.get(param))
+        const known = Object.keys(names).filter(key => words.includes(names[key]))
+        // Words that name nothing we know (a typo, an old link) are not read as "none", which would
+        // empty the list.
+        if (words.length && !known.length)
+            continue
+        Object.keys(names).forEach(key => where(query)[key] = known.includes(key))
+        said = true
+    }
+    for (const { param, where, names } of TRISTATES) {
+        if (!given.has(param))
+            continue
+        for (const word of listed(given.get(param))) {
+            const key = Object.keys(names).find(name => names[name] === word.replace(/^-/, ''))
+            if (key && where(query)[key] === 0) {
+                where(query)[key] = word.startsWith('-') ? 2 : 1
+                said = true
+            }
+        }
+    }
+    for (const { param, field } of RANGES) {
+        const read = given.has(param) && parseRange(given.get(param), RANGE_STEPS[field])
+        if (read) {
+            query[field] = read
+            said = true
+        }
+    }
+    if (given.has(BONUS)) {
+        const ids = listed(given.get(BONUS)).filter(word => /^\d+$/.test(word)).map(Number).filter(id => BONUS_IDS.has(id))
+        if (ids.length) {
+            query.bonus = Array.from(new Set(ids))
+            said = true
+        }
+    }
+
+    const language = LANGUAGES.find(code => code === (given.get(LANGUAGE) ?? '').trim().toLowerCase())
+    if (!said && !language)
+        return homeView(home)
+    return { query, language: language ?? assumedLanguage(query, home) }
+}
+
+// Percent-encoded, except the characters that are safe in a query string and read better as themselves:
+// the comma between the values of a list, and `@ : $ ;`. The Angular router spells a query string the
+// same way (its `encodeUriQuery`), so the view's parameters and the router's own look alike.
+const encode = (text: string) => encodeURIComponent(text)
+    .replace(/%40/g, '@').replace(/%3A/gi, ':').replace(/%24/g, '$').replace(/%2C/gi, ',').replace(/%3B/gi, ';')
+
+/** The parameters as a query string, without the question mark. */
+export const serialize = (params: [string, string][]): string =>
+    params.map(([name, value]) => `${encode(name)}=${encode(value)}`).join('&')
+
+const decodeName = (pair: string) => {
+    const name = pair.split('=')[0].replace(/\+/g, '%20')
+    try {
+        return decodeURIComponent(name)
+    } catch {
+        return name
+    }
+}
+
+/** The pairs of a query string that are not the view's, as they are written. */
+const otherPairs = (search: string) =>
+    search.replace(/^\?/, '').split('&').filter(pair => pair && !VIEW_PARAMS.includes(decodeName(pair)))
+
+/**
+ * `search` (a `location.search`: empty, or starting with a question mark) without the view's parameters.
+ * Every other parameter stays, character for character: a campaign tag on a link is not ours to touch.
+ */
+export const searchWithoutView = (search: string): string => {
+    const others = otherPairs(search)
+    return others.length ? `?${others.join('&')}` : ''
+}
+
+/** `search` saying `params` for the view, after whatever else it holds. */
+export const searchWithView = (search: string, params: [string, string][]): string => {
+    const pairs = [...otherPairs(search), ...(params.length ? [serialize(params)] : [])]
+    return pairs.length ? `?${pairs.join('&')}` : ''
+}

@@ -1,5 +1,5 @@
 import { Locator, Page } from '@playwright/test'
-import { test, expect, searchBox, openFilters, tiles } from './fixtures'
+import { test, expect, expectPath, searchBox, openFilters, tiles } from './fixtures'
 
 // A player using only the keyboard can reach every card tile with Tab. Enter and Space have to
 // open it, the dialog has to take the focus and be named after the card, and closing it has to
@@ -27,7 +27,7 @@ async function tabToTile(page: Page, name: string) {
 
 /** The card's dialog is open, named after the card, and has the focus. */
 async function expectDialog(page: Page, card: { id: number, name: string }) {
-  await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${card.id}$`))
+  await expectPath(page, `card/${card.id}`)
   await expect(dialog(page)).toHaveCount(1)
   await expect(dialog(page)).toHaveAccessibleName(card.name)
   await expect.poll(() => dialog(page).evaluate(el => el.contains(document.activeElement))).toBe(true)
@@ -37,7 +37,7 @@ async function expectDialog(page: Page, card: { id: number, name: string }) {
 async function closeWithEscape(page: Page, tile: Locator) {
   await page.keyboard.press('Escape')
   await expect(dialog(page)).toHaveCount(0)
-  await expect(page).toHaveURL(/\/wingsearch\/$/)
+  await expectPath(page, '')
   await expect(tile).toBeFocused()
 }
 

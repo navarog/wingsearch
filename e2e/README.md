@@ -125,6 +125,44 @@ box and the card (compared as rectangles, not `scrollHeight`), no text the fit s
 fit two pixels larger, and the explanation and percentage must be at least 10px, except
 Forest Population Monitor's percentage on a phone, which has 8px of card left.
 
+[view-address.spec.ts](view-address.spec.ts) is about the view kept in the address. It filters the
+list and reloads; opens the copied address in a second browser profile and compares the figures
+and the cards in order; walks Back and Forward through filters, a search (one step however many
+letters) and a slider (one step however far it moves); goes Back from the first view and must be
+out of the site; opens a card from a filtered list, reloads on it, closes it and walks the
+history; opens `/card/182?…` both from the test server's `404.html` and from the card's own page
+as GitHub Pages serves it; opens broken and half-right addresses; and checks that a link changes
+nothing the visitor has stored and which language a link opens in. The last group is about
+Google Analytics: each test opens a browser profile of its own in which the analytics hosts are
+answered by a stand-in for the tag, and looks at every request made to them. There must be none
+before a choice and after Decline, and after Accept none may carry a parameter of the view, in
+the hit, in the request's address or in its Referer header, while the address bar holds one.
+
+The stand-in learns of the page in each way Google's tag can:
+
+- It uses the page address and the referrer the site gives it, and reads them itself otherwise.
+- As the tag does for a property with "Site search" on, it looks in the address bar itself for
+  `q`, `s`, `search`, `query` and `keyword` and reports what it finds as a search term, and there
+  must be none; that is why the search text is `find` in the address.
+- As the tag does for a property that counts changes of the address as page views, it remembers
+  the address bar when it starts, wraps `history.pushState` and `replaceState`, and listens for
+  `popstate` and `hashchange` in the plain way the tag does. After a wrapped call and on those
+  events it reports a page view of the address bar, with the address it knew before as the page
+  the visitor came from. Of a visitor's own changes of the address (a card opened and closed,
+  Back, Forward, a fragment typed by hand) it must hear none.
+- It reports a page view when the browser shows the page again from its back/forward cache
+  (`pageshow` with `persisted`): the address bar, and the referrer as the browser has it. The
+  tests send that event by hand, because the headless shell they run in never keeps a page in
+  that cache. On a filtered list the stand-in must read the plain address at that moment; in a
+  tab that was opened from a filtered list it must not hear the event at all.
+
+One test opens a ruling's card in a new tab from a filtered list, where the browser hands the new
+page the list's whole address as the page it came from. One tries the stand-in's ears on a page
+of the same host that is not the site (`robots.txt`), where every one of those ways is heard.
+And every test ends with a control that makes the stand-in speak, because a stand-in that stays
+silent proves nothing: an address with `?q=` and a view is opened, and the test writes to the
+history itself through the function the stand-in wrapped.
+
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.
 
