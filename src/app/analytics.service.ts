@@ -1,6 +1,7 @@
 import { DOCUMENT } from '@angular/common'
 import { Injectable, InjectionToken, inject } from '@angular/core'
 import { CookiesService } from './cookies.service'
+import { searchWithoutView } from './store/view-address'
 
 /** The GA4 property's measurement id. The page used to load the Universal Analytics id
  * `UA-177825186-1`, which reached this property only through a connected-site tag. */
@@ -48,6 +49,8 @@ export class AnalyticsService {
   private choice: ConsentChoice = null
   private loaded = false
   private language = 'en'
+  /** The page address Analytics was last given; null while it reads the address bar itself. */
+  private pageLocation: string | null = null
 
   /** Reads the stored choice, and starts analytics if the visitor accepted on an earlier visit. */
   start(language: string) {
@@ -85,8 +88,75 @@ export class AnalyticsService {
   }
 
   sendEvent(eventName: string, metaData = {}) {
-    if (this.active)
-      this.gtag('event', eventName, metaData)
+    if (!this.active)
+      return
+    this.pageAddress()
+    this.gtag('event', eventName, metaData)
+  }
+
+  /**
+   * Keeps the view out of what Analytics is told. The tag reads the address bar for every hit it
+   * sends, query string included, and since the view (search text, filters) is kept there, it would
+   * report what each visitor searched for. So once the address holds anything of the view, the tag
+   * is given the page address to use instead: the same address without the view's parameters, which
+   * is what the address was before the view was kept in it. Any other parameter, such as a campaign
+   * tag on a link, stays.
+   *
+   * `search` is the query string the address has, or is about to get. While the address has never
+   * held anything of the view nothing is pushed, so a visit that filters nothing sends exactly the
+   * commands it always did. The value is built the way the tag builds its own: no port, no fragment.
+   */
+  pageAddress(search: string = this.document.location.search) {
+    if (!this.active)
+      return
+    const own = searchWithoutView(search)
+    if (this.pageLocation === null && own === search)
+      return
+    const { protocol, hostname, pathname } = this.document.location
+    const address = `${protocol}//${hostname}${pathname}${own}`
+    if (address === this.pageLocation)
+      return
+    this.pageLocation = address
+    this.gtag('set', 'page_location', address)
+  }
+
+  /**
+   * The same for the page the visitor came from. A browser gives a page the whole address of the
+   * page of the same site that led to it, and the tag sends that with the page view. So a card
+   * opened in a new tab from a filtered list (a ruling's link to one of its cards), and every reload
+   * of that tab, would report the list's view. When the referrer is an address of this site with
+   * anything of the view in it, the tag is given the referrer without it: what the tag would have
+   * read before the view was kept in the address. Any other referrer is left to the tag, and then
+   * nothing is pushed.
+   */
+  private pageReferrer() {
+    const withoutView = this.referrerWithoutView()
+    if (withoutView !== null)
+      this.gtag('set', 'page_referrer', withoutView)
+  }
+
+  /**
+   * Whether the page the visitor came from is an address of this site with anything of the view in
+   * it. A script reads that address from the browser whatever it is given here, so where a script
+   * would report it by itself (a page shown again from the back/forward cache), ViewAddressService
+   * asks.
+   */
+  cameFromView(): boolean {
+    return this.referrerWithoutView() !== null
+  }
+
+  /** The referrer without the view, when it is an address of this site that holds one; null otherwise. */
+  private referrerWithoutView(): string | null {
+    let from: URL
+    try {
+      from = new URL(this.document.referrer)
+    } catch {
+      return null
+    }
+    const own = searchWithoutView(from.search)
+    if (from.origin !== this.document.location.origin || !from.pathname.startsWith(this.basePath()) || own === from.search)
+      return null
+    return `${from.origin}${from.pathname}${own}`
   }
 
   /**
@@ -110,13 +180,19 @@ export class AnalyticsService {
   private load() {
     const w = this.window()
     w[`ga-disable-${GA_MEASUREMENT_ID}`] = false
-    if (this.loaded)
+    if (this.loaded) {
+      // Accepted again after a Decline in the same visit: the address may have changed meanwhile.
+      this.pageAddress()
       return
+    }
     this.loaded = true
 
     w.dataLayer = w.dataLayer || []
     this.gtag('js', new Date())
     this.gtag('set', { site_language: this.language })
+    // Before `config`, which sends the page view.
+    this.pageAddress()
+    this.pageReferrer()
     this.gtag('config', GA_MEASUREMENT_ID)
     this.loadScript(GTAG_URL)
   }

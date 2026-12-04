@@ -213,7 +213,14 @@ const texts = [
   ...['master.json', 'bonus.json', 'hummingbirds.json', 'general.json', 'parameters.json'].map(f => read(path.join(DATA, f))),
   ...fs.readdirSync(path.join(DATA, 'i18n')).filter(f => f.endsWith('.json')).map(f => read(path.join(DATA, 'i18n', f))),
 ].join('\n');
-const code = pages.map(file => withoutComments(read(file))).join('\n');
+// One file writes names that are not a symbol's: src/app/store/view-address.ts holds the words of
+// the address bar (`?fanart=on`, `?promo=uk`), in quotes like every name, and two of them are also
+// the file names of symbols that nothing draws. A word of the address draws nothing, so that file
+// is left out of the text a symbol's name is looked for in. It is still read like every other file
+// for the addresses of pictures, and a test below fails if it ever writes one: the file would then
+// be a place the page gets a picture from, and has to come out of this list.
+const WORDS_OF_THE_ADDRESS = ['src/app/store/view-address.ts'];
+const code = pages.filter(file => !WORDS_OF_THE_ADDRESS.includes(rel(file))).map(file => withoutComments(read(file))).join('\n');
 const written = new Set(drawn().filter(use => !use.pattern.includes('*')).map(use => use.pattern));
 function named(file) {
   if (written.has(file)) return true;
@@ -238,6 +245,18 @@ test('a picture is left out of the list only for a reason', () => {
   for (const [file, why] of LEFT_TO_THE_VISIT) {
     assert.ok(served.includes(file) && reach.includes(file), `${file} (${why}) is no longer a picture the site draws: take it out of LEFT_TO_THE_VISIT`);
     assert.ok(!kept(file), `${file} is in the list now: take it out of LEFT_TO_THE_VISIT`);
+  }
+});
+
+test('a file whose names are not looked at for a symbol writes no picture', () => {
+  for (const name of WORDS_OF_THE_ADDRESS) {
+    const file = path.join(root, name);
+    assert.ok(pages.includes(file), `${name} is not a file of the site: take it out of WORDS_OF_THE_ADDRESS`);
+    const text = withoutComments(read(file));
+    const how = `${name} names a picture: take it out of WORDS_OF_THE_ADDRESS, so that its names count as the names of symbols`;
+    assert.deepEqual(pagePictures(text).map(use => use.pattern), [], how);
+    assert.deepEqual(addressPieces(text).map(use => use.piece), [], how);
+    assert.deepEqual(text.match(/\.(?:webp|svg|png|jpe?g|gif|avif)\b|\bmedia\//gi) ?? [], [], how);
   }
 });
 
