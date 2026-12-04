@@ -27,6 +27,12 @@ opened straight from its address, and after closing the dialog. At every step th
 must show the card the address names; Back from the first card must close it onto the list with the
 search kept, the scroll position kept and the tile that opened it focused.
 
+[consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
+with the cookie banner unanswered, at both sizes and at 320px wide, and checks that the point a
+tap at the centre of every control would hit belongs to that control: as the panel opens, and
+with each control scrolled to the bottom of the screen. It also checks the banner can still be
+answered, and that reopened from the footer it shows on screen without covering the link.
+
 [species-links.spec.ts](species-links.spec.ts) opens `/card/11` (American Robin) and checks the
 links under the card art: eBird, All About Birds and Wikipedia, each with its exact address and
 `target="_blank"` with `rel="noopener"`, and no request from the page to any of those three sites.
