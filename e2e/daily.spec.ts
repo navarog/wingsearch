@@ -571,6 +571,7 @@ for (const width of [320, 344, 360, 375, 390]) {
     await expect(helpSheet(page).getByRole('button', { name: 'Start guessing' })).toBeVisible()
     expect(await tooNarrow(page, width), 'with the how-to-play sheet open').toEqual([])
     await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+    await expect(helpSheet(page)).toBeHidden()
     expect(await tooNarrow(page, width), 'before the first guess').toEqual([])
 
     for (const name of widest) await guess(page, name)
