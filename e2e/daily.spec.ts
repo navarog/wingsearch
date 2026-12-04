@@ -230,6 +230,16 @@ test('the next day arrives while the page is open: a new bird, and the streak go
   expect(await figures(page)).toEqual([2, 2, 2, 2])
 })
 
+// The night the clocks go forward in the tests' zone (28 March 2027) makes a day of 23 hours. The
+// number is the date's, so it changes at the visitor's midnight and not 24 hours after the last one.
+test('a day of 23 hours has one number, and the next begins at the visitor\'s midnight', async ({ page }) => {
+  await openDaily(page, new Date('2027-03-28T23:50:00+02:00'))
+  await expect(page.locator('.number')).toHaveText('No. 114')
+  await page.clock.fastForward('20:00')
+  await expect(page.locator('.number')).toHaveText('No. 115')
+  await expect(page.locator('.new-day')).toHaveText('A new day, a new bird.')
+})
+
 test('the list links to the puzzle, and Back returns to the list as it was left', async ({ page }) => {
   await page.clock.install({ time: at() })
   await page.goto('./?find=heron')

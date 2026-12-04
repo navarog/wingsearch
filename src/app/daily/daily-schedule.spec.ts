@@ -79,6 +79,34 @@ describe('daily schedule: which day it is', () => {
     expect(nextMidnight(now)).toEqual(new Date(2027, 4, 18))
     expect(nextMidnight(new Date(2027, 11, 31, 23, 59, 59))).toEqual(new Date(2028, 0, 1))
   })
+
+  // The specs run in one time zone, often UTC, where the visitor's date and the UTC date are the
+  // same and a day is always 24 hours. So the page's own path (no zone given) is asked with a
+  // clock as a browser elsewhere has it: the moment is the true one, the date is the visitor's.
+  it('goes by the date the visitor\'s clock shows, not by the UTC date or the time that has passed', () => {
+    class ClockOf extends Date {
+      constructor(moment: string, private date: [number, number, number]) {
+        super(moment)
+      }
+      override getFullYear() {
+        return this.date[0]
+      }
+      override getMonth() {
+        return this.date[1] - 1
+      }
+      override getDate() {
+        return this.date[2]
+      }
+    }
+    // Auckland, half past midnight on 7 December: still the 6th in UTC.
+    expect(puzzleNumber(new ClockOf('2026-12-06T11:30:00Z', [2026, 12, 7]))).toBe(3)
+    // Honolulu, half past eleven at night on 6 December: already the 7th in UTC.
+    expect(puzzleNumber(new ClockOf('2026-12-07T09:30:00Z', [2026, 12, 6]))).toBe(2)
+    // Bratislava, ten past midnight after the day of 23 hours: the 115th date, less than 114 days after the first midnight.
+    expect(puzzleNumber(new ClockOf('2027-03-28T22:10:00Z', [2027, 3, 29]))).toBe(115)
+    // And half past midnight on the day of 25 hours: the 331st date, less than 330 days after it.
+    expect(puzzleNumber(new ClockOf('2027-10-30T22:30:00Z', [2027, 10, 31]))).toBe(331)
+  })
 })
 
 describe('daily schedule: which bird', () => {

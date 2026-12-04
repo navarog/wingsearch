@@ -174,9 +174,11 @@ request must be free of the day's bird (its picture is asked for only by the sol
 is lost after eight guesses and one is given up; a reload in the middle brings back the same rows
 and hint, and what `localStorage` holds must not contain a word of five letters, so no name. The
 next day arrives while the page is open (the clock is moved past midnight): a new number, an empty
-board, and a second win makes a streak of two. The list's link leads to the plain `/daily` from a
-filtered list, the solved page's link opens the bird's card, and Back returns to each as it was
-left. With `localStorage` refused the game is played and the page says nothing can be kept. A
+board, and a second win makes a streak of two. Midnight is also passed at the end of the day the
+clocks go forward in the tests' zone, a day of 23 hours: the number changes at the visitor's
+midnight, which a count of 24-hour spans gets wrong for an hour. The list's link leads to the
+plain `/daily` from a filtered list, the solved page's link opens the bird's card, and Back
+returns to each as it was left. With `localStorage` refused the game is played and the page says nothing can be kept. A
 new row's tiles and the reveal must be animating straight after a guess, and for a visitor who
 asked for reduced motion no animation or transition may be running at those moments. At the
 phone size one test shrinks the screen to what an on-screen keyboard leaves and requires the

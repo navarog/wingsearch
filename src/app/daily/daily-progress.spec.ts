@@ -187,6 +187,8 @@ describe('daily storage', () => {
     const progress = play(emptyProgress(), 30, 1, true)
     store.save(progress, 30)
     expect(area.length).toBe(1)
+    // The name is what a visitor's results are found by: under another name every streak starts again.
+    expect(STORAGE_KEY).toBe('wingsearch.daily')
     expect(area.getItem(STORAGE_KEY)).toBe(serializeProgress(progress, 30))
     expect(openProgressStore(() => area).load()).toEqual(progress)
     store.clear()
