@@ -1,0 +1,41 @@
+<!-- In the card's order: points, habitat, food cost, nest, egg limit, wingspan, beak direction, continents. -->
+<ul class="tiles">
+  <li class="tile">
+    <span class="number">{{card['Victory points']}}</span><span [innerHTML]="'[point]' | iconize"></span>
+  </li>
+  <li class="tile">
+    <span [innerHTML]="habitats | iconize"></span>
+  </li>
+  <li class="tile">
+    <span class="food" [innerHTML]="foodCost | iconize"></span>
+  </li>
+  <li class="tile">
+    <span [innerHTML]="nest | iconize"></span>
+  </li>
+  <li class="tile">
+    <span class="number">{{card['Egg limit']}}</span><span [innerHTML]="'[smallegg]' | iconize"></span>
+  </li>
+  <!-- The number over the arrow, as the card prints it. -->
+  <li class="tile wingspan">
+    <span class="number">{{wingspan}}</span><span class="arrow" [innerHTML]="'[wingspan]' | iconize"></span>
+  </li>
+  <li class="tile">
+    @if (beak) {
+      <span [innerHTML]="beak | iconize"></span>
+    } @else {
+      <!-- A beak that faces neither way: both symbols, faint as a filter that is switched off, and said in words. -->
+      <span class="neither" aria-hidden="true" [innerHTML]="'[beak_pointing_left][beak_pointing_right]' | iconize"></span>
+      <span class="visually-hidden">{{words('Beak direction')}}: {{words('Neither')}}</span>
+    }
+  </li>
+  <li class="tile">
+    <span class="number">{{continents.length}}</span>
+    <!-- The card's map: the grey map with the bird's continents laid over it. -->
+    <span class="map">
+      <img src="assets/icons/png/map.webp" alt="">
+      @for (continent of continents; track continent.icon) {
+        <img src="assets/icons/png/{{continent.icon}}.webp" [alt]="continent.name">
+      }
+    </span>
+  </li>
+</ul>

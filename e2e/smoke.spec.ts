@@ -112,8 +112,9 @@ test('clicking a card opens its detail dialog', async ({ page }) => {
 })
 
 test('loading /card/<id> from the address bar opens that card', async ({ page }) => {
-  // Through whatever the host does with a path that has no file of its own: today that is
-  // 404.html, as on GitHub Pages. The test only cares that the address bar works.
+  // Through whatever the host does with a path that has no file of its own: today that is the
+  // card's own page, card/<id>.html, as on GitHub Pages. The test only cares that the address
+  // bar works.
   await page.goto(`card/${OSPREY_ID}`)
   const dialog = page.getByRole('dialog')
   await expect(dialog).toBeVisible()

@@ -44,7 +44,11 @@ describe('DisplayComponent title', () => {
     TestBed.runInInjectionContext(() => new DisplayComponent()).ngOnInit()
   }
 
-  afterEach(() => title.setTitle(HOME_TITLE))
+  afterEach(() => {
+    title.setTitle(HOME_TITLE)
+    // These dialogs never close, so the width a page holds the list at is let go here.
+    document.body.style.removeProperty('width')
+  })
 
   it('keeps the card page title while the router resolves and the card is open', () => {
     start('Osprey – Wingspan bird card | Wingsearch')
@@ -72,6 +76,74 @@ describe('DisplayComponent title', () => {
     expect(title.getTitle()).toBe(HOME_TITLE)
     card$.next(undefined)
     expect(title.getTitle()).toBe(HOME_TITLE)
+  })
+})
+
+// While a page is open the window has no scrollbar of the list's (styles.scss), so the window is wider
+// by it. The list must not follow: it is held at the width it has, and let go when no page is open.
+describe('DisplayComponent, the list behind a card\'s page', () => {
+  const osprey = { id: 182, CardType: 'Bird', 'Common name': 'Osprey' }
+  const woodstar = { id: 2000, CardType: 'Hummingbird', 'Common name': 'Amethyst Woodstar' }
+  const anatomist = { id: 1000, CardType: 'Bonus', 'Bonus card': 'Anatomist' }
+  let card$: BehaviorSubject<unknown>
+  // The dialogs that are open, by their id, each with what ends it.
+  let open: Map<string, Subject<void>>
+  const close = (id: string) => {
+    const closed = open.get(id)
+    open.delete(id)
+    closed.next()
+    closed.complete()
+  }
+  const held = () => document.body.style.width
+
+  beforeEach(() => {
+    card$ = new BehaviorSubject<unknown>(undefined)
+    open = new Map()
+    TestBed.configureTestingModule({
+      providers: [
+        { provide: Store, useValue: { select: (s: unknown) => s === selectCard ? card$ : of([]), dispatch: () => {} } },
+        { provide: MatDialog, useValue: {
+          open: (_: unknown, config: { id: string }) => {
+            open.set(config.id, new Subject<void>())
+            return { afterClosed: () => open.get(config.id) }
+          },
+          // The app closes a dialog of another kind when it opens one; what ends it comes later.
+          closeAll: () => {},
+          getDialogById: (id: string) => open.has(id) ? { componentInstance: { showCard: () => {} } } : undefined,
+        } },
+        { provide: Router, useValue: { navigateByUrl: () => {}, events: NEVER } },
+        { provide: ActivatedRoute, useValue: {} },
+        { provide: AnalyticsService, useValue: { sendEvent: () => {} } },
+      ]
+    })
+    TestBed.runInInjectionContext(() => new DisplayComponent()).ngOnInit()
+  })
+
+  afterEach(() => document.body.style.removeProperty('width'))
+
+  it('is held at its width while a bird\'s page is open, and let go when the page has closed', () => {
+    expect(held()).toBe('')
+    card$.next(osprey)
+    expect(held()).toBe(`${document.body.getBoundingClientRect().width}px`)
+    close('0')
+    expect(held()).toBe('')
+  })
+
+  it('stays held from one page to a page of the other kind, until the last has closed', () => {
+    card$.next(osprey)
+    const width = held()
+    card$.next(woodstar)
+    close('0')
+    expect(held()).toBe(width)
+    close('2')
+    expect(held()).toBe('')
+  })
+
+  it('is left alone by a bonus card\'s dialog', () => {
+    card$.next(anatomist)
+    expect(held()).toBe('')
+    close('1')
+    expect(held()).toBe('')
   })
 })
 
@@ -113,7 +185,11 @@ describe('DisplayComponent leaving a card', () => {
     TestBed.runInInjectionContext(() => new DisplayComponent()).ngOnInit()
   })
 
-  afterEach(() => history.scrollRestoration = scrollRestoration)
+  afterEach(() => {
+    history.scrollRestoration = scrollRestoration
+    // Not every dialog here closes, so the width a page holds the list at is let go here.
+    document.body.style.removeProperty('width')
+  })
 
   it('goes back to the list when the card was opened from the list', () => {
     visit('/')

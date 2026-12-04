@@ -262,6 +262,31 @@ body {
     }
 }
 
+// A bird's or a hummingbird's page is the same dialog at the size of the window. Behind it the site's
+// own background stands in place of the dimmed list (the picture is the one `body` has, so it is not
+// fetched again), and the page is as wide as the overlay at every width.
+.card-detail-panel.card-page-panel {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+// Material pins the list behind a dialog and leaves its scrollbar standing as an empty track
+// (`overflow-y: scroll`), so that the list keeps its width. Behind a page that track stood directly
+// beside the page's own scrollbar. The page scrolls in the list's place, so while one is open the
+// window has the page's scrollbar only; `DisplayComponent.holdListWidth()` keeps the list's width.
+// Not tied to Material's own class: a page that takes the place of another dialog is open without it
+// (Material pins the list once, for the dialog that was open first, and lets go when that one closes).
+// Both ways, because the held list is wider than a window that was made narrower meanwhile.
+html:has(.card-page-panel) {
+    overflow: hidden;
+}
+
+.card-page-backdrop {
+    background-color: #9fd6cf;
+    background-image: url('assets/background.webp');
+    background-size: cover;
+}
+
 // The rules question dialog (src/app/ruling-finder). The pane is the overlay's, so it is sized here
 // and not in the component. It hangs from the top instead of sitting in the middle: its height
 // changes with every letter typed, and a centred pane would move the question box each time. The

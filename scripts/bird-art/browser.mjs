@@ -12,6 +12,7 @@
 import { chromium } from '@playwright/test'
 import { readFile } from 'node:fs/promises'
 import { extname, join, resolve, sep } from 'node:path'
+import { CARD } from './card-window.mjs'
 import { WORK } from './picture.mjs'
 import { bareWebp } from './webp.mjs'
 
@@ -166,6 +167,16 @@ const ORIGIN = 'http://wingsearch.invalid'
 const BASE = '/wingsearch/'
 const COMPONENTS = { Bird: 'app-bird-card', Hummingbird: 'app-hummingbird-card' }
 
+// The card is held at the size the numbers of card-window.mjs go with, whatever the page around it
+// gives it: a bird's card opens as a page, on which the card is as wide as its column (380px in a
+// window of 1280px), and the picture this draws is of the card, not of that page.
+const CARD_CSS = `
+.card-detail-panel .card-wrapper { width: ${CARD.width}px !important; min-width: 0 !important; max-width: none !important; }
+.card-detail-panel .card-content {
+  width: ${CARD.width}px !important; height: ${CARD.height}px !important; min-height: 0 !important; max-height: none !important;
+}
+`
+
 /**
  * One PNG of the card as a panel of the built site shows it, with `picture` (the bytes of a PNG
  * or WebP) in the place of the bird. The card is the site's own, drawn by the app from the build
@@ -203,6 +214,7 @@ export async function drawOnCard(codec, buildDir, card, picture, pictureType) {
     const page = await context.newPage()
     page.on('pageerror', error => errors.push(error.message))
     await page.goto(`${ORIGIN}${BASE}card/${card.id}`)
+    await page.addStyleTag({ content: CARD_CSS })
     const tag = COMPONENTS[card.kind]
     const host = page.locator(`.card-detail-panel .card-content > ${tag}`)
     await host.waitFor({ timeout: 30000 }).catch(() => {
