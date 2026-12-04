@@ -311,6 +311,36 @@ test('"Clear my results" asks first and forgets everything', async ({ page }) =>
   expect(await stored(page)).toBeNull()
 })
 
+// The tiles of a new row turn over and the reveal arrives; for a visitor who asked their device for
+// less motion, nothing on the page moves at all.
+test.describe('motion', () => {
+  /** The animations and transitions running in the puzzle's page at this moment. */
+  const moving = (page: Page) => page.evaluate(() => document.getAnimations().length)
+
+  test('a new row and the reveal move', async ({ page }) => {
+    await openDaily(page)
+    await guess(page, wrongGuesses(1)[0])
+    expect(await moving(page), 'animations straight after a guess').toBeGreaterThan(0)
+    await guess(page, NAME)
+    expect(await moving(page), 'animations straight after the last guess').toBeGreaterThan(0)
+  })
+
+  test('nothing moves for a visitor who asked for reduced motion', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    await openDaily(page)
+    await guess(page, wrongGuesses(1)[0])
+    expect(await moving(page), 'animations straight after a guess').toBe(0)
+    await page.locator('.open-stats').click()
+    expect(await moving(page), 'animations as the results sheet opens').toBe(0)
+    await page.locator('app-daily-stats .done').click()
+    await guess(page, NAME)
+    expect(await moving(page), 'animations straight after the last guess').toBe(0)
+    // The reveal is there at once, whole.
+    await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
+    expect(await reveal(page).locator('.plate').evaluate(plate => getComputedStyle(plate).opacity)).toBe('1')
+  })
+})
+
 test('on a phone with its keyboard up, the box, the birds it lists and the newest row are on screen', async ({ page, isMobile }) => {
   test.skip(!isMobile, 'the phone\'s layout')
   await openDaily(page)

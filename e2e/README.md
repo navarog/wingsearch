@@ -176,8 +176,10 @@ and hint, and what `localStorage` holds must not contain a word of five letters,
 next day arrives while the page is open (the clock is moved past midnight): a new number, an empty
 board, and a second win makes a streak of two. The list's link leads to the plain `/daily` from a
 filtered list, the solved page's link opens the bird's card, and Back returns to each as it was
-left. With `localStorage` refused the game is played and the page says nothing can be kept. At
-the phone size one test shrinks the screen to what an on-screen keyboard leaves and requires the
+left. With `localStorage` refused the game is played and the page says nothing can be kept. A
+new row's tiles and the reveal must be animating straight after a guess, and for a visitor who
+asked for reduced motion no animation or transition may be running at those moments. At the
+phone size one test shrinks the screen to what an on-screen keyboard leaves and requires the
 guess box, the first birds of its list and the newest row to be on it.
 
 Its last group is about Google Analytics, with the same stand-in, which hands on every parameter
