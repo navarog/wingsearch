@@ -31,7 +31,8 @@ search kept, the scroll position kept and the tile that opened it focused.
 with the cookie banner unanswered, at both sizes and at 320px wide, and checks that the point a
 tap at the centre of every control would hit belongs to that control: as the panel opens, and
 with each control scrolled to the bottom of the screen. It also checks the banner can still be
-answered, and that reopened from the footer it shows on screen without covering the link.
+answered, that a first visit still shows a card on the first screen, and that reopened from the
+footer at the end of the full list (with cards still loading) it is on screen.
 
 [species-links.spec.ts](species-links.spec.ts) opens `/card/11` (American Robin) and checks the
 links under the card art: eBird, All About Birds and Wikipedia, each with its exact address and

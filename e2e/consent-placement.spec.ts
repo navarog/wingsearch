@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, searchBox, tiles, openFilters } from './fixtures'
+import { test, expect, tiles, openFilters } from './fixtures'
 
 // The visit-counting question used to float in the bottom corner. On a first visit it lay over
 // the bottom of the open filter panel: at 1280x800 over the promo packs, the Fan Art Pack toggle
@@ -97,22 +97,34 @@ test('the question can be answered after scrolling past the panel', async ({ pag
   await expect(banner(page)).toHaveCount(0)
 })
 
-test('reopened from the footer, the question shows where it was asked for and covers nothing', async ({ page }) => {
+test('a first visit still shows the question and a card on the first screen, one clear of the other', async ({ page }) => {
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  await expect(banner(page)).toBeInViewport({ ratio: 1 })
+  const question = await banner(page).boundingBox()
+  const panel = await page.locator('mat-expansion-panel').boundingBox()
+  const card = await tiles(page).first().boundingBox()
+  expect(card.y, 'the first card starts on the first screen').toBeLessThan(page.viewportSize().height)
+  expect(question.y, 'the question starts below the search panel').toBeGreaterThanOrEqual(panel.y + panel.height)
+  expect(card.y, 'the first card starts below the question').toBeGreaterThanOrEqual(question.y + question.height)
+})
+
+test('reopened from the footer at the end of the full list, the question is on screen', async ({ page }) => {
   await page.goto('./')
   await banner(page).getByRole('button', { name: 'Decline' }).click()
   await expect(banner(page)).toHaveCount(0)
-  // A short result, so the footer is reachable without the list growing under the scroll.
-  await searchBox(page).fill('osprey')
-  await expect(tiles(page)).toHaveCount(1)
 
-  const settings = page.getByRole('button', { name: 'Cookie settings' })
-  await settings.click()
+  // The whole list, so reaching the footer makes the infinite scroll load more cards under it.
+  // A tap the moment the footer comes on screen: Playwright's own click waits for the link to stop
+  // moving, which it does not while cards keep loading above it.
+  await page.getByRole('button', { name: 'Cookie settings' }).evaluate((link: HTMLElement) => {
+    window.scrollTo(0, document.documentElement.scrollHeight)
+    link.click()
+  })
   await expect(banner(page)).toBeInViewport({ ratio: 1 })
-
-  const box = await settings.boundingBox()
-  const hitsItself = await page.evaluate(([x, y]) => {
-    const hit = document.elementFromPoint(x, y)
-    return !!hit?.closest('.cookie-settings')
-  }, [box.x + box.width / 2, box.y + box.height / 2])
-  expect(hitsItself, 'the Cookie settings link is not under the question').toBe(true)
+  // Still there once the loading the scroll set off has settled.
+  await page.waitForTimeout(1500)
+  await expect(banner(page)).toBeInViewport({ ratio: 1 })
+  await banner(page).getByRole('button', { name: 'Decline' }).click()
+  await expect(banner(page)).toHaveCount(0)
 })

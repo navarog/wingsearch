@@ -71,6 +71,12 @@
 .card-tile {
     // `rowHeight="28:43"` -- 28 units wide for every 43 tall.
     aspect-ratio: 28 / 43;
+    // Never the element a reload restores the scroll position by. Chrome keeps the list in place by
+    // the element at the top of the screen, and inside a card that is text the fit and the fonts
+    // still move while the first cards are drawn: a list at 600px came back at 604px, 700px at 723px,
+    // and 300px at 294px on a phone. Anchored to the grid instead, every position checked came back
+    // exactly (e2e/back-forward.spec.ts).
+    overflow-anchor: none;
     display: flex;
     align-items: center;
     justify-content: center;
