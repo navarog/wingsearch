@@ -90,12 +90,18 @@ export function checkName(name) {
   if (length > NAME_MAX) {
     throw new Refusal(`The name to credit is ${length} characters long; at most ${NAME_MAX} are taken: ${show(name)}.`)
   }
+  // Each kind is listed, and noted when the list is not empty. (Not `pattern.test(name)`: these
+  // patterns find every match, and such a pattern remembers where its last test ended, so the
+  // next name would be searched from there and a character before that place missed.)
   const notes = []
-  if (DIRECTION.test(name)) notes.push(`characters that change the direction of text (${listed(name, DIRECTION)})`)
+  const direction = listed(name, DIRECTION)
+  if (direction) notes.push(`characters that change the direction of text (${direction})`)
   const invisible = listed(name.replace(DIRECTION, ''), INVISIBLE)
   if (invisible) notes.push(`characters that are not seen (${invisible})`)
-  if (NO_MEANING.test(name)) notes.push(`characters without a fixed meaning (${listed(name, NO_MEANING)})`)
-  if (OTHER_SPACE.test(name)) notes.push(`spaces that are not the plain space (${listed(name, OTHER_SPACE)})`)
+  const noMeaning = listed(name, NO_MEANING)
+  if (noMeaning) notes.push(`characters without a fixed meaning (${noMeaning})`)
+  const otherSpace = listed(name, OTHER_SPACE)
+  if (otherSpace) notes.push(`spaces that are not the plain space (${otherSpace})`)
   if (/[<>]|\]\(/.test(name)) notes.push('characters of markup (< > or ](...)): the site must show them as written')
   return { name, length, notes }
 }

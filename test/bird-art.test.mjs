@@ -394,6 +394,12 @@ test('what a reader could be misled by in a name is said, for the eye', () => {
   assert.match(notes('Jane' + from(0xa0) + 'Example'), /not the plain space \(U\+00A0\)/)
   assert.match(notes('<script>alert(1)</script>'), /characters of markup/)
   assert.match(notes('[click](https://example.org)'), /characters of markup/)
+  // One name after another: what was found in a long name does not hide the same in a short one.
+  for (const code of [0x202e, 0x200b, 0xe000, 0xa0]) {
+    assert.notEqual(notes('A long name with it at the end' + from(code)), '')
+    assert.notEqual(notes(from(code) + 'B'), '', `U+${code.toString(16)} at the start of the next name`)
+    assert.notEqual(notes(from(code) + 'B'), '')
+  }
 })
 
 test('a stranger\'s text is printed in quotes, with what is not plainly seen written out', () => {
@@ -623,6 +629,25 @@ test('a file cut off anywhere, or with any one byte changed, is read or refused:
     }
   }
   assert.ok(read > 100 && refused > 100, `${read} read, ${refused} refused`)
+})
+
+test('a file with megabytes of text in it is read in the time it takes to read it once', () => {
+  // Nine megabytes of words that are nearly an image generator's settings, in 140 parts of a
+  // JPEG. A pattern that looked ahead through the text from every position took 18 seconds on
+  // 65 kB of this; the limit here is one that only a reader of that kind exceeds.
+  const words = 'Exif\0\0' + 'steps sampler seed '.repeat(3400)
+  const file = jpegHeader(900, 1350, Array.from({ length: 140 }, () => [0xe1, words]))
+  assert.ok(file.length > 9_000_000 && file.length < LIMITS.bytes)
+  const start = Date.now()
+  const found = inspect(file, 'words.jpg')
+  const took = Date.now() - start
+  assert.deepEqual(found.aiMarks, [])
+  assert.deepEqual(found.carries, ['Exif'])
+  assert.ok(took < 60_000, `it took ${took} ms`)
+  // The same words as the settings they are: found, wherever in the text each one is.
+  const settings = inspect(jpegHeader(900, 1350, [[0xe1, 'Exif\0\0Seed: 7'], [0xfe, 'Sampler: Euler'], [0xe1, 'Exif\0\0Steps: 20']]), 'settings.jpg')
+  assert.deepEqual(settings.aiMarks, ['the settings of an image generator (steps, sampler, seed)'])
+  assert.deepEqual(inspect(jpegHeader(900, 1350, [[0xfe, 'ten steps: 3 of them up; sampler: none']]), 'steps.jpg').aiMarks, [])
 })
 
 test('a packed text in the file is unpacked up to a limit and no further', () => {

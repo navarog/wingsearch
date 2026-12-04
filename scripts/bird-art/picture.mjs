@@ -171,10 +171,14 @@ function readJpeg(bytes) {
 
 // Marks of an AI image tool, as tools and standards write them into a file. Kept to words that
 // name such a tool or say it outright; a mark is a reason to ask, and no mark proves nothing.
+// The text they are tried on is the sender's and may be megabytes long, so each pattern is one
+// that is tried once from every position and gives up at once: none looks ahead through the
+// rest of the text. (One that did took 18 seconds on a file of 65 kB.)
 const AI_MARKS = [
   [/trainedAlgorithmicMedia/i, 'the IPTC source type "trainedAlgorithmicMedia" (made or changed by an AI model)'],
   [/stable[ _-]?diffusion|\bsdxl\b|automatic1111|comfyui|invokeai|novelai|dreamstudio|\bksampler\b/i, 'a Stable Diffusion tool'],
-  [/negative prompt|(?=[^]*\bsteps: ?\d)(?=[^]*\bsampler: )(?=[^]*\bseed: ?\d)/i, 'the settings of an image generator (steps, sampler, seed)'],
+  [[/negative prompt/i], 'the settings of an image generator (steps, sampler, seed)'],
+  [[/\bsteps: ?\d/i, /\bsampler: /i, /\bseed: ?\d/i], 'the settings of an image generator (steps, sampler, seed)'],
   [/midjourney/i, 'Midjourney'],
   [/dall[-. ]?e\b|openai|chatgpt/i, 'an OpenAI tool'],
   [/firefly/i, 'Adobe Firefly'],
@@ -206,7 +210,8 @@ export function inspect(bytes, fileName) {
   // The same text with its zero bytes taken out reads two-byte text (Exif comments) as well.
   const all = found.texts.map(part => part.text + '\n' + part.text.replace(/\0/g, '')).join('\n')
   found.bytes = bytes.length
-  found.aiMarks = AI_MARKS.filter(([pattern]) => pattern.test(all)).map(([, what]) => what)
+  // A mark is one pattern, or several that must all be in the text.
+  found.aiMarks = [...new Set(AI_MARKS.filter(([patterns]) => [patterns].flat().every(pattern => pattern.test(all))).map(([, what]) => what))]
   found.editors = [...new Set((all.match(EDITORS) || []).map(name => name.toLowerCase()))]
   found.carries = [...new Set(found.texts.map(part => part.where)), ...found.others]
   return found
