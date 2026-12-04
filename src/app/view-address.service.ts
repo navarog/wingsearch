@@ -138,7 +138,10 @@ export class ViewAddressService {
   show(view: AddressView, step = true) {
     const changed = changedFields(this.view, view)
     this.view = copy(view)
-    const control = changed.length === 1 && CONTINUOUS.includes(changed[0]) ? changed[0] : null
+    // A removed chip is forgotten when its words leave the search box (SearchComponent.onQueryChange):
+    // that is part of the typing that took them out, not a step of its own.
+    const moved = changed.includes('main') ? changed.filter(field => field !== 'asText') : changed
+    const control = moved.length === 1 && CONTINUOUS.includes(moved[0]) ? moved[0] : null
     const sameRun = control !== null && control === this.lastControl
     if (changed.length)
       this.lastControl = control

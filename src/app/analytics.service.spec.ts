@@ -280,6 +280,18 @@ describe('AnalyticsService', () => {
       expect(pageLocations()).toEqual([`${location.protocol}//${location.hostname}${location.pathname}`])
     })
 
+    // A removed chip (`plain`) is words of the visitor's search, like `find`.
+    it('is without the chips a visitor removed from a sentence', () => {
+      openAt('?find=cheap%20wetland%20birds&plain=wetland&utm_source=x')
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      analytics.accept()
+      analytics.sendEvent('Bird detail', { event_category: 'engagement' })
+
+      expect(pageLocations()).toEqual([`${page}?utm_source=x`])
+      expect(JSON.stringify(commands())).not.toMatch(/cheap|wetland|plain/)
+    })
+
     it('keeps the parameters that are not the view\'s, as they are written', () => {
       openAt('?utm_source=news+letter&find=heron&utm_medium=e%2Dmail')
       const analytics = TestBed.inject(AnalyticsService)

@@ -206,6 +206,16 @@ describe('SearchComponent', () => {
       expect(lastSearch()).toEqual({ ...component.query, type: search.type })
     })
 
+    // A sentence in the address (store/sentence-search.ts): the form takes the text as it was typed and the
+    // chips that were removed from it, and no filter of the panel, because a sentence never sets one.
+    it('starts with the sentence it carries and the chips that were removed from it, and no filter set', () => {
+      open('?find=cheap%20wetland%20birds%20that%20tuck&plain=wetland')
+
+      expect(component.query).toEqual({ ...defaultQuery(), main: 'cheap wetland birds that tuck', asText: ['wetland'] })
+      expect(lastSearch()).toEqual({ ...component.query, type: search.type })
+      expect(bar.writes).toEqual([])
+    })
+
     it('takes the bonus cards it names out of the ones on offer', () => {
       open('?bonus=1016,1000&expansion=base')
 
@@ -402,6 +412,43 @@ describe('SearchComponent', () => {
 
       expect(lastSearch().asText).toEqual([])
       expect(lastSearch().main).toBe('')
+      expect(bar.search()).toBe('')
+    })
+
+    // The view in the address (ViewAddressService): the sentence is the search text, as it was typed, and
+    // a removed chip is a step of its own beside it.
+    it('writes the sentence to the address as it was typed, and nothing for the filters it was read as', () => {
+      type('Cheap wetland birds, that tuck')
+
+      expect(bar.search()).toBe('?find=Cheap%20wetland%20birds,%20that%20tuck')
+    })
+
+    it('writes a removed chip to the address as a step of its own, which Back undoes and Forward repeats', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+
+      expect(bar.entries).toEqual([
+        '', '?find=cheap%20wetland%20birds%20that%20tuck', '?find=cheap%20wetland%20birds%20that%20tuck&plain=wetland',
+      ])
+
+      bar.back()
+
+      expect(component.query.asText).toEqual([])
+      expect(lastSearch().asText).toEqual([])
+      expect(lastSearch().main).toBe('cheap wetland birds that tuck')
+
+      bar.forward()
+
+      expect(lastSearch().asText).toEqual(['wetland'])
+    })
+
+    it('takes a forgotten chip out of the address with the letter that took its words out of the box', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+      component.readAsText('cheap', 0)
+      type('cheap forest birds that tuck')
+
+      expect(bar.search()).toBe('?find=cheap%20forest%20birds%20that%20tuck&plain=cheap')
     })
   })
 })

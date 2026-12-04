@@ -162,6 +162,37 @@ describe('ViewAddressService', () => {
       expect(bar.entries).toEqual(['', '?find=heron', '?find=heron&eggs=2-6', '', '?find=owl&fanart=on'])
     })
 
+    // A chip removed from a sentence (store/sentence-search.ts): its words are plain text from then on.
+    it('starts a new entry for a chip removed from a sentence, and Back hands the form the view with the chip', () => {
+      const address = open()
+      const moved: AddressView[] = []
+      address.moved.subscribe(view => moved.push(view))
+      for (const text of ['cheap wetland bird', 'cheap wetland birds'])
+        address.show(changed(address, view => view.query.main = text))
+      address.show(changed(address, view => view.query.asText = ['wetland']))
+
+      expect(bar.entries).toEqual(['', '?find=cheap%20wetland%20birds', '?find=cheap%20wetland%20birds&plain=wetland'])
+
+      bar.back()
+
+      expect(moved.map(view => [view.query.main, view.query.asText])).toEqual([['cheap wetland birds', []]])
+    })
+
+    // The form forgets a removed chip when its words leave the search box, in the same change as the
+    // letter that took them out. That is still typing, not a filter switched beside the text.
+    it('keeps typing one entry when a letter takes a removed chip\'s words out of the search', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.main = 'cheap wetland birds'))
+      address.show(changed(address, view => view.query.asText = ['wetland']))
+      address.show(changed(address, view => view.query.main = 'cheap wetland birds t'))
+      address.show(changed(address, view => { view.query.main = 'cheap wetlan birds t'; view.query.asText = [] }))
+      address.show(changed(address, view => view.query.main = 'cheap wetla birds t'))
+
+      expect(bar.entries).toEqual([
+        '', '?find=cheap%20wetland%20birds', '?find=cheap%20wetland%20birds&plain=wetland', '?find=cheap%20wetla%20birds%20t',
+      ])
+    })
+
     it('writes nothing when the address already says it', () => {
       const address = open('?fanart=on')
       address.show(address.current)
