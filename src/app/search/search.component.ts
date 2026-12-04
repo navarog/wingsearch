@@ -292,9 +292,10 @@ export class SearchComponent implements OnInit {
 
   // The search field and its clear button sit inside the panel's header, and the header opens or
   // closes the panel on every Enter and Space keydown that reaches it (and cancels the key, so
-  // the clear button never cleared). Both keys stop at the field, as its clicks do: Space types
-  // a space, Enter has nothing to start because the list already follows the typing, and on the
-  // clear button they press the button.
+  // the clear button never cleared). A key comes from the control that has the focus, never from
+  // the header's empty space, so both keys stop at the header's title, whatever in it they came
+  // from: Space types a space, Enter has nothing to start because the list already follows the
+  // typing, and on the clear button they press the button.
   onKeyDown(event: KeyboardEvent) {
     if (event.key !== ' ' && event.key !== 'Enter') {
       return

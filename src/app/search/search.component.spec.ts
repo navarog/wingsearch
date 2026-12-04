@@ -215,6 +215,20 @@ describe('SearchComponent template', () => {
       }
     })
 
+    // Nothing else in the header can take the focus today: the count chips are click-only. The keys
+    // stop at the header's title all the same, so a control that one day can is covered.
+    it('keeps Enter and Space from anywhere else in the title away from the header', () => {
+      const stats = fixture.nativeElement.querySelector('mat-panel-title app-stats') as HTMLElement
+      expect(stats).withContext('the count chips are in the header from 600px up').not.toBeNull()
+
+      for (const key of ['Enter', ' '] as const) {
+        const event = keydown(stats, key)
+
+        expect(expanded()).toBe('false')
+        expect(event.defaultPrevented).toBe(false)
+      }
+    })
+
     it('still opens and closes the panel on Enter, on Space and on a click on the header itself', () => {
       expect(keydown(header, 'Enter').defaultPrevented).toBe(true)
       expect(expanded()).toBe('true')
