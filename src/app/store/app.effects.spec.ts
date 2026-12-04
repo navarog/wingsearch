@@ -2,10 +2,14 @@ import { TestBed } from '@angular/core/testing'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { provideHttpClient } from '@angular/common/http'
 import { Actions, ROOT_EFFECTS_INIT } from '@ngrx/effects'
-import { ReplaySubject, firstValueFrom } from 'rxjs'
+import { Router } from '@angular/router'
+import { NEVER, ReplaySubject, firstValueFrom } from 'rxjs'
 import { AppEffects } from './app.effects'
+import { AnalyticsService } from '../analytics.service'
 import { CookiesService } from '../cookies.service'
-import { changeLanguage } from './app.actions'
+import { FakeAddressBar } from '../view-address.fake'
+import { ADDRESS_BAR } from '../view-address.service'
+import { changeLanguage, resetLanguage } from './app.actions'
 
 // `loadLanguage$` is a class *field* whose initializer reads `this.actions$`. Under native
 // class fields -- what an ES2022 target emits -- field initializers run in declaration order,
@@ -18,16 +22,22 @@ describe('AppEffects', () => {
   let actions$: ReplaySubject<unknown>
   let http: HttpTestingController
   let cookieJar: { [key: string]: string }
+  // The address the page was opened with; a test that wants one with parameters sets it first.
+  let bar: FakeAddressBar
 
   beforeEach(() => {
     actions$ = new ReplaySubject(1)
     cookieJar = {}
+    bar = new FakeAddressBar()
 
     TestBed.configureTestingModule({
       providers: [
         AppEffects,
         CookiesService,
         { provide: Actions, useValue: actions$ },
+        { provide: ADDRESS_BAR, useValue: bar },
+        { provide: Router, useValue: { events: NEVER } },
+        { provide: AnalyticsService, useValue: { pageAddress: () => {} } },
         provideHttpClient(),
         provideHttpClientTesting(),
       ]
@@ -96,5 +106,70 @@ describe('AppEffects', () => {
     http.expectOne('assets/data/i18n/fr.json').flush({ birds: {} })
 
     expect((await dispatched as unknown as { language: string }).language).toBe('fr')
+  })
+
+  // The view in the address (ViewAddressService): a link's language and sets are the ones to load.
+  it('takes the language and the sets from an address that names them, not from the cookies', async () => {
+    cookieJar.consent = '1'
+    cookieJar.language = 'de'
+    cookieJar['expansion.oceania'] = '0'
+    bar.entries = ['?expansion=base,oceania&promo=uk&lang=fr']
+
+    const effects = TestBed.inject(AppEffects)
+    const dispatched = firstValueFrom(effects.loadLanguage$)
+    actions$.next({ type: ROOT_EFFECTS_INIT })
+
+    http.expectOne('assets/data/i18n/fr.json').flush({ birds: {} })
+
+    const action = await dispatched as unknown as {
+      language: string, expansion: { [key: string]: boolean }, promoPack: { [key: string]: boolean }
+    }
+    expect(action.language).toBe('fr')
+    expect(action.expansion).toEqual({ core: true, european: false, oceania: true, asia: false, americas: false })
+    expect(action.promoPack.promoUK).toBe(true)
+    expect(action.promoPack.promoUS).toBe(false)
+  })
+
+  it('stays in English for an address with an English search, whatever the language cookie says', async () => {
+    cookieJar.consent = '1'
+    cookieJar.language = 'de'
+    bar.entries = ['?q=osprey']
+
+    const effects = TestBed.inject(AppEffects)
+    actions$.next({ type: ROOT_EFFECTS_INIT })
+
+    expect(await firstValueFrom(effects.loadLanguage$)).toEqual({ type: '[App] English' })
+  })
+
+  // Back and Forward between views in two languages ask for one language while the other is loading.
+  it('drops a language file still on its way when the visitor goes back to English', () => {
+    const effects = TestBed.inject(AppEffects)
+    const dispatched: unknown[] = []
+    effects.loadLanguage$.subscribe(action => dispatched.push(action))
+    // @ts-ignore -- changeLanguage's payload type is wider than the fields the effect reads.
+    actions$.next(changeLanguage({ language: 'fr' }))
+    const request = http.expectOne('assets/data/i18n/fr.json')
+
+    // @ts-ignore
+    actions$.next(resetLanguage({}))
+
+    expect(request.cancelled).toBe(true)
+    expect(dispatched).toEqual([])
+  })
+
+  it('applies only the last of two languages asked for in a row', () => {
+    const effects = TestBed.inject(AppEffects)
+    const dispatched: { language: string }[] = []
+    effects.loadLanguage$.subscribe(action => dispatched.push(action as unknown as { language: string }))
+    // @ts-ignore
+    actions$.next(changeLanguage({ language: 'fr' }))
+    const first = http.expectOne('assets/data/i18n/fr.json')
+    // @ts-ignore
+    actions$.next(changeLanguage({ language: 'de' }))
+
+    expect(first.cancelled).toBe(true)
+    http.expectOne('assets/data/i18n/de.json').flush({ birds: {} })
+
+    expect(dispatched.map(action => action.language)).toEqual(['de'])
   })
 })

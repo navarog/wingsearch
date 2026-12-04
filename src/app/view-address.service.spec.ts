@@ -1,0 +1,371 @@
+import { TestBed } from '@angular/core/testing'
+import { DefaultUrlSerializer, NavigationEnd, NavigationSkipped, NavigationStart, Router } from '@angular/router'
+import { Subject } from 'rxjs'
+import { AnalyticsService } from './analytics.service'
+import { CookiesService } from './cookies.service'
+import { AddressView, defaultQuery } from './store/view-address'
+import { FakeAddressBar } from './view-address.fake'
+import { ADDRESS_BAR, ViewAddressService } from './view-address.service'
+import { ViewUrlStrategy } from './view-url-strategy'
+
+// When the view goes into the address, and how: the rules a visitor meets as Back and Forward. What
+// is written is store/view-address.spec.ts; the browser tests (e2e/view-address.spec.ts) check the
+// same rules with a real address bar and the real router.
+describe('ViewAddressService', () => {
+  let bar: FakeAddressBar
+  let cookieJar: { [name: string]: string }
+  let routerEvents: Subject<unknown>
+  let analytics: jasmine.SpyObj<AnalyticsService>
+
+  /** The service, as a page opened at `search` builds it. */
+  function open(search = ''): ViewAddressService {
+    bar = new FakeAddressBar(search)
+    TestBed.configureTestingModule({
+      providers: [
+        { provide: ADDRESS_BAR, useValue: bar },
+        { provide: CookiesService, useValue: {
+          getCookie: (name: string) => cookieJar[name] || '',
+          hasConsent: () => !!cookieJar.consent,
+        } },
+        { provide: AnalyticsService, useValue: analytics },
+        { provide: Router, useValue: { events: routerEvents } },
+      ],
+    })
+    return TestBed.inject(ViewAddressService)
+  }
+
+  /** The view the visitor is looking at after `change`: what SearchComponent hands over. */
+  const changed = (address: ViewAddressService, change: (view: AddressView) => void): AddressView => {
+    const view = address.current
+    change(view)
+    return view
+  }
+
+  const navigationEnds = () => routerEvents.next(new NavigationEnd(1, '/', '/'))
+
+  beforeEach(() => {
+    cookieJar = {}
+    routerEvents = new Subject()
+    analytics = jasmine.createSpyObj('AnalyticsService', ['pageAddress'])
+  })
+
+  describe('opening the page', () => {
+    it('at the plain address shows nothing filtered, and writes nothing', () => {
+      const address = open()
+      navigationEnds()
+
+      expect(address.current).toEqual({ query: defaultQuery(), language: 'en' })
+      expect(bar.writes).toEqual([])
+    })
+
+    it('at the plain address shows the sets and the language the visitor keeps in cookies', () => {
+      cookieJar = { consent: 'granted', language: 'de', 'expansion.oceania': '0', 'expansion.promoUK': '0' }
+      const address = open()
+      navigationEnds()
+
+      expect(address.current.language).toBe('de')
+      expect(address.current.query.expansion).toEqual({ core: true, european: true, oceania: false, asia: true, americas: true })
+      expect(address.current.query.promoPack.promoUK).toBe(false)
+      expect(address.home.expansion.oceania).toBe(false)
+      expect(bar.writes).toEqual([])
+    })
+
+    it('does not take a language cookie that was stored without an answer to the banner', () => {
+      cookieJar = { language: 'de' }
+
+      expect(open().current.language).toBe('en')
+    })
+
+    it('with parameters shows what they say, whatever the cookies hold', () => {
+      cookieJar = { consent: 'granted', language: 'de', 'expansion.oceania': '0' }
+      const address = open('?nest=platform&lang=fr')
+
+      expect(address.current.query.nest).toEqual({ bowl: false, cavity: false, ground: false, none: false, platform: true, wild: false })
+      expect(address.current.query.expansion.oceania).toBe(true)
+      expect(address.current.language).toBe('fr')
+      // What the visitor keeps is still theirs.
+      expect(address.home.expansion.oceania).toBe(false)
+      expect(address.home.language).toBe('de')
+    })
+
+    it('tidies the address in place once the router has settled, and not before', () => {
+      open('?beak=LEFT&nest=burrow&utm_source=x&eggs=4-2')
+      expect(bar.writes).toEqual([])
+
+      navigationEnds()
+
+      expect(bar.writes).toEqual([['replace', '?utm_source=x&beak=left&eggs=2-4']])
+      expect(bar.entries).toEqual(['?utm_source=x&beak=left&eggs=2-4'])
+    })
+
+    it('hands out copies of the view, so the form can change its own', () => {
+      const address = open('?q=owl')
+      address.current.query.main = 'changed'
+
+      expect(address.current.query.main).toBe('owl')
+    })
+  })
+
+  describe('a change of view', () => {
+    it('is a new history entry for every filter', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.nest.bowl = false))
+      address.show(changed(address, view => view.query.colors.brown = false))
+      address.show(changed(address, view => view.query.stats.habitat.wetland = 1))
+
+      expect(bar.writes.map(([how]) => how)).toEqual(['push', 'push', 'push'])
+      expect(bar.entries).toEqual([
+        '',
+        '?nest=cavity,ground,platform,wild,none',
+        '?power=pink,white,teal,yellow&nest=cavity,ground,platform,wild,none',
+        '?habitat=wetland&power=pink,white,teal,yellow&nest=cavity,ground,platform,wild,none',
+      ])
+    })
+
+    it('is one entry for a search however many letters it has', () => {
+      const address = open()
+      for (const text of ['h', 'he', 'her', 'hero', 'heron'])
+        address.show(changed(address, view => view.query.main = text))
+
+      expect(bar.writes.map(([how]) => how)).toEqual(['push', 'replace', 'replace', 'replace', 'replace'])
+      expect(bar.entries).toEqual(['', '?q=heron'])
+    })
+
+    it('is one entry for consecutive moves of one slider, and a new one for the next slider', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.eggs = { min: 1, max: 6 }))
+      address.show(changed(address, view => view.query.eggs = { min: 2, max: 6 }))
+      address.show(changed(address, view => view.query.eggs = { min: 2, max: 4 }))
+      address.show(changed(address, view => view.query.points = { min: 0, max: 5 }))
+
+      expect(bar.entries).toEqual(['', '?eggs=2-4', '?eggs=2-4&points=0-5'])
+    })
+
+    it('starts a new entry for a search after a filter, and for a search continued after one', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.main = 'he'))
+      address.show(changed(address, view => view.query.fanArt = true))
+      address.show(changed(address, view => view.query.main = 'her'))
+      address.show(changed(address, view => view.query.main = 'hero'))
+
+      expect(bar.entries).toEqual(['', '?q=he', '?q=he&fanart=on', '?q=hero&fanart=on'])
+    })
+
+    it('starts a new entry when two things change at once, as Reset does', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.main = 'heron'))
+      address.show(changed(address, view => view.query.eggs = { min: 2, max: 6 }))
+      address.show({ query: defaultQuery(), language: 'en' })
+      address.show(changed(address, view => { view.query.main = 'owl'; view.query.fanArt = true }))
+
+      expect(bar.entries).toEqual(['', '?q=heron', '?q=heron&eggs=2-6', '', '?q=owl&fanart=on'])
+    })
+
+    it('writes nothing when the address already says it', () => {
+      const address = open('?fanart=on')
+      address.show(address.current)
+
+      expect(bar.writes).toEqual([])
+    })
+
+    it('keeps the parameters that are not the view\'s', () => {
+      const address = open('?utm_source=newsletter')
+      address.show(changed(address, view => view.query.fanArt = true))
+      address.show(changed(address, view => view.query.fanArt = false))
+
+      expect(bar.entries).toEqual(['?utm_source=newsletter', '?utm_source=newsletter&fanart=on', '?utm_source=newsletter'])
+    })
+
+    it('tells Analytics the address before it is written', () => {
+      const address = open()
+      analytics.pageAddress.and.callFake(() => expect(bar.search()).toBe(''))
+      address.show(changed(address, view => view.query.fanArt = true))
+
+      expect(analytics.pageAddress).toHaveBeenCalledOnceWith('?fanart=on')
+      expect(bar.search()).toBe('?fanart=on')
+    })
+  })
+
+  describe('the visitor\'s own sets and language', () => {
+    it('leave the plain address plain when they change', () => {
+      const address = open()
+      address.home.expansion = { ...address.home.expansion, oceania: false }
+      address.show(changed(address, view => view.query.expansion.oceania = false))
+
+      expect(bar.writes).toEqual([])
+    })
+
+    it('are written out beside a filter', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.fanArt = true))
+      address.home.expansion = { ...address.home.expansion, oceania: false }
+      address.show(changed(address, view => view.query.expansion.oceania = false))
+
+      expect(bar.entries).toEqual(['', '?fanart=on', '?fanart=on&expansion=base,european,asia,americas'])
+    })
+
+    it('a change of language is written in place, not as a step', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.main = 'Fischadler'))
+      address.home.language = 'de'
+      address.show(changed(address, view => view.language = 'de'), false)
+
+      expect(bar.entries).toEqual(['', '?q=Fischadler&lang=de'])
+
+      // And typing on after it is a new step.
+      address.show(changed(address, view => view.query.main = 'Fischadle'))
+
+      expect(bar.entries).toEqual(['', '?q=Fischadler&lang=de', '?q=Fischadle&lang=de'])
+    })
+
+    it('a language needs no parameter while nothing is searched for', () => {
+      const address = open()
+      address.home.language = 'de'
+      address.show(changed(address, view => view.language = 'de'), false)
+
+      expect(bar.writes).toEqual([])
+    })
+  })
+
+  describe('Back and Forward', () => {
+    let address: ViewAddressService
+    let moved: AddressView[]
+
+    beforeEach(() => {
+      address = open()
+      moved = []
+      address.moved.subscribe(view => moved.push(view))
+      address.show(changed(address, view => view.query.nest.bowl = false))
+      address.show(changed(address, view => view.query.fanArt = true))
+    })
+
+    it('show the view of the entry they reach', () => {
+      bar.back()
+
+      expect(moved.length).toBe(1)
+      expect(moved[0].query.fanArt).toBe(false)
+      expect(moved[0].query.nest.bowl).toBe(false)
+      expect(address.current).toEqual(moved[0])
+
+      bar.back()
+
+      expect(moved[1]).toEqual({ query: defaultQuery(), language: 'en' })
+
+      bar.forward()
+      bar.forward()
+
+      expect(moved[3].query.fanArt).toBe(true)
+      expect(bar.writes.length).withContext('reading an entry writes nothing').toBe(2)
+    })
+
+    it('say nothing when the entry they reach has the same view, as a card over the list does', () => {
+      bar.routerWrites('')
+      navigationEnds()
+      bar.back()
+      bar.forward()
+
+      expect(moved).toEqual([])
+    })
+
+    it('end a run of typing: the next letter is a new entry', () => {
+      address.show(changed(address, view => view.query.main = 'he'))
+      address.show(changed(address, view => view.query.main = 'her'))
+      bar.back()
+      bar.forward()
+      address.show(changed(address, view => view.query.main = 'hero'))
+
+      expect(bar.entries.slice(-2)).toEqual([
+        '?q=her&nest=cavity,ground,platform,wild,none&fanart=on', '?q=hero&nest=cavity,ground,platform,wild,none&fanart=on',
+      ])
+    })
+
+    it('read a plain entry as the sets the visitor has now, not the ones they had when it was made', () => {
+      address.home.expansion = { ...address.home.expansion, asia: false }
+      bar.back()
+      bar.back()
+
+      expect(moved[1].query.expansion.asia).toBe(false)
+    })
+  })
+
+  describe('a card', () => {
+    // The router pushes /card/<id> and, on closing, /: addresses of its own, without the view.
+    it('gets the view put back on the entry the router made, in place', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.fanArt = true))
+      bar.routerWrites('')
+      expect(bar.search()).toBe('')
+
+      navigationEnds()
+
+      expect(bar.entries).toEqual(['', '?fanart=on', '?fanart=on'])
+      expect(bar.writes[bar.writes.length - 1]).toEqual(['replace', '?fanart=on'])
+    })
+
+    it('gets it back after Back and Forward too, which the router answers by writing the address again', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.fanArt = true))
+      bar.routerWrites('')
+      navigationEnds()
+      bar.back()
+      bar.routerWrites('', 'replace')
+      routerEvents.next(new NavigationEnd(2, '/', '/'))
+
+      expect(bar.entries).toEqual(['', '?fanart=on', '?fanart=on'])
+      expect(bar.index).toBe(1)
+    })
+
+    it('gets it back when the router decides there is nothing to do', () => {
+      const address = open('?fanart=on')
+      bar.routerWrites('', 'replace')
+      routerEvents.next(new NavigationSkipped(1, '/', ''))
+
+      expect(bar.search()).toBe('?fanart=on')
+      expect(address.current.query.fanArt).toBe(true)
+    })
+
+    it('is not touched while the navigation is still under way', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.fanArt = true))
+      bar.routerWrites('')
+      routerEvents.next(new NavigationStart(1, '/card/5'))
+
+      expect(bar.search()).toBe('')
+    })
+
+    it('has Analytics told the page address after every navigation', () => {
+      open()
+      navigationEnds()
+
+      expect(analytics.pageAddress).toHaveBeenCalledOnceWith()
+    })
+  })
+})
+
+describe('ViewUrlStrategy', () => {
+  const urls = new DefaultUrlSerializer()
+  const strategy = new ViewUrlStrategy()
+  const routed = (url: string) => urls.serialize(strategy.extract(urls.parse(url)))
+
+  it('takes the view out of the address the router routes on', () => {
+    expect(routed('/card/182?q=heron&nest=bowl,cavity&eggs=2-4&lang=de')).toBe('/card/182')
+    expect(routed('/?fanart=on')).toBe('/')
+  })
+
+  it('leaves the path, the fragment and the parameters of others', () => {
+    expect(routed('/card/182?utm_source=x&q=heron&fbclid=y#rulings')).toBe('/card/182?utm_source=x&fbclid=y#rulings')
+  })
+
+  it('hands back the very same address when there is nothing of the view in it', () => {
+    const url = urls.parse('/card/182?utm_source=x')
+
+    expect(strategy.extract(url)).toBe(url)
+  })
+
+  it('lets the router write its own address, without the view', () => {
+    const url = urls.parse('/card/182')
+
+    expect(strategy.merge(url)).toBe(url)
+    expect(strategy.shouldProcessUrl()).toBe(true)
+  })
+})

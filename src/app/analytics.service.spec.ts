@@ -226,6 +226,144 @@ describe('AnalyticsService', () => {
     })
   })
 
+  // The view (search text, filters) is kept in the address, and the tag reports the address with
+  // every hit. These run against the test page's real address, put back afterwards.
+  describe('the page address', () => {
+    const opened = location.pathname + location.search
+    const openAt = (search: string) => history.replaceState(history.state, '', location.pathname + search)
+    const page = `${location.protocol}//${location.hostname}${location.pathname}`
+    const pageLocations = () => commands().filter(c => c[0] === 'set' && c[1] === 'page_location').map(c => c[2])
+
+    afterEach(() => history.replaceState(history.state, '', opened))
+
+    it('is left to the tag on a visit that never filters: the commands are the ones it always sent', () => {
+      openAt('')
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      analytics.accept()
+      analytics.pageAddress()
+      analytics.sendEvent('Scroll cards', { event_category: 'engagement' })
+
+      expect(commands().map(c => c[0])).toEqual(['js', 'set', 'config', 'event'])
+      expect(pageLocations()).toEqual([])
+    })
+
+    it('is left to the tag for a link with a campaign tag and no view', () => {
+      openAt('?utm_source=newsletter')
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      analytics.accept()
+      analytics.sendEvent('Scroll cards', {})
+
+      expect(pageLocations()).toEqual([])
+    })
+
+    it('is given without the view when the page was opened with one, before the page view is sent', () => {
+      openAt('?q=heron&nest=bowl,cavity&eggs=2-4&lang=de')
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      analytics.accept()
+
+      const cmds = commands()
+      expect(cmds.map(c => c[0])).toEqual(['js', 'set', 'set', 'config'])
+      expect(cmds[2]).toEqual(['set', 'page_location', page])
+      expect(JSON.stringify(cmds)).not.toContain('heron')
+    })
+
+    it('is built the way the tag builds its own: no port, no fragment', () => {
+      openAt('?fanart=on#rulings')
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      analytics.accept()
+
+      expect(location.port).not.toBe('')
+      expect(pageLocations()).toEqual([`${location.protocol}//${location.hostname}${location.pathname}`])
+    })
+
+    it('keeps the parameters that are not the view\'s, as they are written', () => {
+      openAt('?utm_source=news+letter&q=heron&utm_medium=e%2Dmail')
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      analytics.accept()
+
+      expect(pageLocations()).toEqual([`${page}?utm_source=news+letter&utm_medium=e%2Dmail`])
+    })
+
+    it('is given as soon as the address is about to hold the view, and only when it changes', () => {
+      openAt('')
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      analytics.accept()
+      analytics.pageAddress('?fanart=on')
+      analytics.pageAddress('?fanart=on&nest=bowl')
+      analytics.pageAddress('?q=h&fanart=on&nest=bowl')
+
+      expect(pageLocations()).toEqual([page])
+    })
+
+    it('is given before every event, so an event never reports the view', () => {
+      openAt('')
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      analytics.accept()
+      // The address changed with nobody telling the service.
+      openAt('?q=heron')
+      analytics.sendEvent('Bird detail', { event_category: 'engagement' })
+
+      const cmds = commands()
+      expect(cmds.slice(-2)).toEqual([
+        ['set', 'page_location', page],
+        ['event', 'Bird detail', { event_category: 'engagement' }],
+      ])
+      expect(JSON.stringify(cmds)).not.toContain('heron')
+    })
+
+    it('stays given for the rest of the visit, and follows the address', () => {
+      openAt('?fanart=on')
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      analytics.accept()
+      openAt('')
+      analytics.pageAddress()
+      openAt('?utm_source=x')
+      analytics.pageAddress()
+      analytics.sendEvent('Scroll cards', {})
+
+      expect(pageLocations()).toEqual([page, `${page}?utm_source=x`])
+    })
+
+    it('is not given to anyone before an answer, or after Decline', () => {
+      openAt('?q=heron')
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      analytics.pageAddress()
+      analytics.pageAddress('?q=heron&fanart=on')
+
+      expect(win.dataLayer).toBeUndefined()
+
+      analytics.decline()
+      analytics.pageAddress()
+      analytics.sendEvent('Scroll cards', {})
+
+      expect(win.dataLayer).toBeUndefined()
+    })
+
+    it('is given on accepting again after a Decline, during which the address took a view', () => {
+      openAt('')
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      analytics.accept()
+      analytics.decline()
+      openAt('?q=heron')
+      analytics.pageAddress()
+      expect(pageLocations()).toEqual([])
+
+      analytics.accept()
+
+      expect(pageLocations()).toEqual([page])
+    })
+  })
+
   describe('preferences', () => {
     it('are not stored before the banner is answered, and are after either answer', () => {
       cookies.setCookie('language', 'de', 1, false, '/')

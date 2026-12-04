@@ -1,7 +1,10 @@
-import { Component, OnInit, ViewChild, inject } from '@angular/core'
+import { ChangeDetectorRef, Component, OnInit, ViewChild, inject } from '@angular/core'
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import { search, bonusCardSearch, changeLanguage, resetLanguage, changeAssetPack } from '../store/app.actions'
-import { AppState, BonusCard } from '../store/app.interfaces'
+import { AppState, BonusCard, SearchQuery } from '../store/app.interfaces'
+import { AddressView, RANGE_STEPS, defaultQuery } from '../store/view-address'
+import { ViewAddressService } from '../view-address.service'
 import { Observable } from 'rxjs'
 import { Options } from '@angular-slider/ngx-slider'
 import { FormControl } from '@angular/forms'
@@ -25,36 +28,21 @@ export class SearchComponent implements OnInit {
   private cookies = inject(CookiesService)
   dialog = inject(MatDialog)
   private analytics = inject(AnalyticsService)
+  private address = inject(ViewAddressService)
+  private changeDetector = inject(ChangeDetectorRef)
 
   constructor() {
     const store = this.store
-    const cookies = this.cookies
 
     this.filteredBonusCards = this.store.select(({ app }) => app.activeBonusCards)
     this.bonusCards = this.store.select(({ app }) => app.bonusCards)
     this.rulingCards = this.store.select(({ app }) => app.displayedStats.rulingCards)
     this.fanArtCards = this.store.select(({ app }) => app.displayedStats.fanArtCards)
-    this.query = {
-      ...this.query,
-      expansion: {
-        core: cookies.getCookie('expansion.core') !== '0',
-        european: cookies.getCookie('expansion.european') !== '0',
-        oceania: cookies.getCookie('expansion.oceania') !== '0',
-        asia: cookies.getCookie('expansion.asia') !== '0',
-        americas: cookies.getCookie('expansion.americas') !== '0',
-      },
-      promoPack: {
-        promoAsia: cookies.getCookie('expansion.promoAsia') !== '0',
-        promoCA: cookies.getCookie('expansion.promoCA') !== '0',
-        promoEurope: cookies.getCookie('expansion.promoEurope') !== '0',
-        promoNZ: cookies.getCookie('expansion.promoNZ') !== '0',
-        promoUK: cookies.getCookie('expansion.promoUK') !== '0',
-        promoUS: cookies.getCookie('expansion.promoUS') !== '0',
-      }
-    }
-
-    this.selectedExpansions = Object.entries(this.query.expansion).reduce((acc, entry) => entry[1] ? [...acc, entry[0]] : acc, [])
+    // The view the address asks for: on the plain address, nothing filtered and the sets and
+    // language the visitor keeps in cookies.
+    this.take(this.address.current)
     store.dispatch(search(this.query))
+    this.address.moved.pipe(takeUntilDestroyed()).subscribe(view => this.onMoved(view))
   }
 
   readonly supportedLanguages = [
@@ -86,86 +74,8 @@ export class SearchComponent implements OnInit {
     { value: 'diffusion', display: 'Stable Diffusion'}
   ]
 
-  query = {
-    main: '',
-    bonus: [],
-    stats: {
-      habitat: {
-        forest: 0,
-        grassland: 0,
-        wetland: 0
-      },
-      birds: true,
-      hummingbirds: true,
-      bonuses: true,
-      // Off by default: the rulings view adds a second corpus to the results rather than filtering the
-      // cards, so a player who has not asked for it sees exactly what they saw before (issue #46).
-      rulings: false,
-    },
-    expansion: {
-      core: true,
-      european: true,
-      oceania: true,
-      asia: true,
-      americas: true,
-    },
-    promoPack: {
-      promoAsia: true,
-      promoCA: true,
-      promoEurope: true,
-      promoNZ: true,
-      promoUK: true,
-      promoUS: true
-    },
-    eggs: {
-      min: 0,
-      max: 6
-    },
-    points: {
-      min: 0,
-      max: 9
-    },
-    wingspan: {
-      min: 0,
-      max: 500
-    },
-    foodCost: {
-      min: 0,
-      max: 3
-    },
-    colors: {
-      brown: true,
-      pink: true,
-      white: true,
-      teal: true,
-      yellow: true
-    },
-    food: {
-      invertebrate: 0,
-      seed: 0,
-      fruit: 0,
-      fish: 0,
-      rodent: 0,
-      nectar: 0,
-      'no-food': 0,
-      'wild (food)': 0
-    },
-    nest: {
-      bowl: true,
-      cavity: true,
-      ground: true,
-      none: true,
-      platform: true,
-      wild: true
-    },
-    beak: {
-      left: true,
-      right: true
-    },
-    // Narrows rather than adds, and says nothing about which sets a player owns, so unlike the
-    // expansions and promo packs it is not kept in a cookie and Reset clears it.
-    fanArt: false
-  }
+  // The form as a first visit shows it; the constructor puts the address's view in its place.
+  query: SearchQuery = defaultQuery()
 
   bonusControl = new FormControl()
 
@@ -182,21 +92,21 @@ export class SearchComponent implements OnInit {
     showTicksValues: true,
     ariaLabel: 'Fewest eggs',
     ariaLabelHigh: 'Most eggs',
-    stepsArray: Array.from(Array(7).keys()).map(key => ({ value: key }))
+    stepsArray: RANGE_STEPS.eggs.map(value => ({ value }))
   }
 
   pointOptions: Options = {
     showTicksValues: true,
     ariaLabel: 'Fewest points',
     ariaLabelHigh: 'Most points',
-    stepsArray: Array.from(Array(10).keys()).map(key => ({ value: key }))
+    stepsArray: RANGE_STEPS.points.map(value => ({ value }))
   }
 
   wingspanOptions: Options = {
     showTicksValues: true,
     ariaLabel: 'Smallest wingspan',
     ariaLabelHigh: 'Largest wingspan',
-    stepsArray: [0, 30, 40, 50, 65, 75, 100, 500].map(key => ({ value: key })),
+    stepsArray: RANGE_STEPS.wingspan.map(value => ({ value })),
     translate: value => {
       if (value === 0) { return 'min' }
       else if (value === 500) { return 'max' }
@@ -208,28 +118,14 @@ export class SearchComponent implements OnInit {
     showTicksValues: true,
     ariaLabel: 'Lowest food cost',
     ariaLabelHigh: 'Highest food cost',
-    stepsArray: Array.from(Array(4).keys()).map(key => ({ value: key })),
+    stepsArray: RANGE_STEPS.foodCost.map(value => ({ value })),
   }
 
-  eggs = {
-    min: 0,
-    max: 6
-  }
-
-  points = {
-    min: 0,
-    max: 9
-  }
-
-  wingspan = {
-    min: 0,
-    max: 500
-  }
-
-  foodCost = {
-    min: 0,
-    max: 3
-  }
+  // What the sliders are bound to; copied into the query when a handle is let go.
+  eggs = { ...this.query.eggs }
+  points = { ...this.query.points }
+  wingspan = { ...this.query.wingspan }
+  foodCost = { ...this.query.foodCost }
 
   language = 'en'
   selectedExpansions = ['core', 'european', 'oceania', 'asia', 'americas']
@@ -277,13 +173,42 @@ export class SearchComponent implements OnInit {
   ngOnInit(): void {
     this.canFitStats = window.innerWidth >= 600
     this.bonusControl.valueChanges.subscribe(() => this.onBonusChange())
-    if (this.cookies.hasConsent())
-      this.language = this.cookies.getCookie('language') || this.language
     this.assetPack = this.cookies.getCookie('assetPack') || this.assetPack
   }
 
   onQueryChange() {
     this.store.dispatch(search(this.query))
+    this.address.show({ query: this.query, language: this.language })
+  }
+
+  /** Puts a view the address asks for into the form. */
+  private take({ query, language }: AddressView) {
+    this.query = query
+    this.eggs = { ...query.eggs }
+    this.points = { ...query.points }
+    this.wingspan = { ...query.wingspan }
+    this.foodCost = { ...query.foodCost }
+    this.selectedExpansions = Object.entries(query.expansion).reduce((acc, entry) => entry[1] ? [...acc, entry[0]] : acc, [])
+    this.language = language
+  }
+
+  /** Back or Forward reached an entry with another view: show it, without adding an entry. */
+  private onMoved(view: AddressView) {
+    const language = this.language
+    this.take(view)
+    this.store.dispatch(search(this.query))
+    this.onBonusChange()
+    if (this.language !== language)
+      this.showLanguage(this.language)
+    // Not an event of this component's template, so nothing else tells Angular to draw it again.
+    this.changeDetector.markForCheck()
+  }
+
+  private showLanguage(language: string) {
+    if (language === 'en')
+      this.store.dispatch(resetLanguage({ expansion: this.query.expansion }))
+    else
+      this.store.dispatch(changeLanguage({ language, expansion: this.query.expansion, promoPack: this.query.promoPack }))
   }
 
   onBonusChange() {
@@ -312,31 +237,11 @@ export class SearchComponent implements OnInit {
   }
 
   clearFilter() {
-    this.eggs = { min: 0, max: 6 }
-    this.points = { min: 0, max: 9 }
-    this.wingspan = { min: 0, max: 500 }
-    this.foodCost = { min: 0, max: 3 }
-    this.query = {
-      ...this.query,
-      main: '',
-      bonus: [],
-      stats: {
-        habitat: { forest: 0, grassland: 0, wetland: 0 },
-        birds: true,
-        hummingbirds: true,
-        bonuses: true,
-        rulings: false
-      },
-      eggs: { ...this.eggs },
-      points: { ...this.points },
-      wingspan: { ...this.wingspan },
-      foodCost: { ...this.foodCost },
-      colors: { brown: true, pink: true, white: true, teal: true, yellow: true },
-      food: { invertebrate: 0, seed: 0, fruit: 0, fish: 0, rodent: 0, nectar: 0, 'wild (food)': 0, 'no-food': 0 },
-      nest: { bowl: true, cavity: true, ground: true, none: true, platform: true, wild: true },
-      beak: { left: true, right: true },
-      fanArt: false
-    }
+    // Everything but the sets, which say what the player owns rather than what they are looking for.
+    this.take({
+      query: { ...defaultQuery(), expansion: this.query.expansion, promoPack: this.query.promoPack },
+      language: this.language,
+    })
     this.bonusControl.setValue('')
     this.onBonusChange()
     this.onQueryChange()
@@ -380,14 +285,18 @@ export class SearchComponent implements OnInit {
   }
 
   togglePack(promoPack: string) {
+    const on = !this.query.promoPack[promoPack]
     this.query = {
       ...this.query,
       promoPack: {
-        ...this.query.promoPack, [promoPack]: !this.query.promoPack[promoPack]
+        ...this.query.promoPack, [promoPack]: on
       }
     }
 
-    Object.entries(this.query.promoPack).forEach(entry =>
+    // The cookies keep the visitor's own packs with this one switched, not the view's: when the
+    // view came from a link, its other packs are the link's and are not the visitor's to keep.
+    this.address.home.promoPack = { ...this.address.home.promoPack, [promoPack]: on }
+    Object.entries(this.address.home.promoPack).forEach(entry =>
       this.cookies.setCookie(`expansion.${entry[0]}`, entry[1] ? '1' : '0', 365)
     )
 
@@ -420,15 +329,17 @@ export class SearchComponent implements OnInit {
   }
 
   languageChange(language: string) {
-    if (language === 'en') {
+    if (language === 'en')
       this.cookies.deleteCookie('language')
-      this.store.dispatch(resetLanguage({ expansion: this.query.expansion }))
-    } else {
+    else
       this.cookies.setCookie('language', language, 180)
-      this.store.dispatch(changeLanguage({ language, expansion: this.query.expansion, promoPack: this.query.promoPack }))
-    }
+    this.showLanguage(language)
 
     this.analytics.setLanguage(language)
+
+    // The visitor's own choice from here on, and not a step that Back should undo.
+    this.address.home.language = language
+    this.address.show({ query: this.query, language }, false)
   }
 
   openLanguageDialog() {
@@ -461,6 +372,7 @@ export class SearchComponent implements OnInit {
   }
 
   expansionChange(selectedExpansions: string[]) {
+    const before = this.query.expansion
     this.query = {
       ...this.query,
       // @ts-ignore
@@ -470,7 +382,12 @@ export class SearchComponent implements OnInit {
       }
     }
 
-    Object.entries(this.query.expansion).forEach(entry =>
+    // As in togglePack: only what the visitor has just switched goes into what they keep.
+    const own = { ...this.address.home.expansion }
+    Object.keys(before).filter(name => before[name] !== this.query.expansion[name])
+      .forEach(name => own[name] = this.query.expansion[name])
+    this.address.home.expansion = own
+    Object.entries(own).forEach(entry =>
       this.cookies.setCookie(`expansion.${entry[0]}`, entry[1] ? '1' : '0', 365)
     )
 
