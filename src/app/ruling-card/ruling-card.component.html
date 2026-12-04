@@ -5,12 +5,13 @@
     <h2 [innerHTML]="(card.name || ('Official ruling' | translate)) | iconize"></h2>
     @if (card.source.startsWith('http')) {
       <a appAnalyticsEvent="Ruling source" [eventLabel]="card.id"
-        [href]="card.source" target="_blank" rel="noopener noreferrer">
+        [href]="card.source" target="_blank" rel="noopener noreferrer"
+        [attr.aria-label]="card.source | rulingSource">
         <mat-icon svgIcon="externalLink"></mat-icon>
       </a>
     }
     @if (!card.source.startsWith('http')) {
-      <a [matTooltip]="card.source">
+      <a [matTooltip]="card.source" role="img" [attr.aria-label]="card.source | rulingSource">
         <mat-icon svgIcon="externalLink"></mat-icon>
       </a>
     }

@@ -126,6 +126,12 @@ export class DisplayComponent implements OnInit {
     return isRulingCard(card)
   }
 
+  // Focus goes to the dialog itself, not to a control in it: a screen reader then reads the dialog's
+  // name (the card's, from the hidden heading at the top of each detail template), and nothing in
+  // the dialog shows a focus ring after a mouse click. Leaving focus where it was put it on the tile
+  // behind the dialog, which MatDialog hides from screen readers while the dialog is open. On close
+  // MatDialog puts the focus back on the tile that opened the card. `aria-modal` stays at
+  // MatDialog's `false`: it already marks everything outside the dialog `aria-hidden`.
   openBirdDialog(card: BirdCard) {
     this.dialog.open(BirdCardDetailComponent, {
       data: { card },
@@ -135,7 +141,8 @@ export class DisplayComponent implements OnInit {
       width: '80vw',
       maxWidth: '80vw',
       id: this.BIRD_DIALOG_ID,
-      autoFocus: false,
+      autoFocus: 'dialog',
+      ariaLabelledBy: 'bird-dialog-title',
     }).afterClosed().subscribe(() => {
       if (!this.dialog.getDialogById(this.HUMMINGBIRD_DIALOG_ID)
           && !this.dialog.getDialogById(this.BONUS_DIALOG_ID))
@@ -152,7 +159,8 @@ export class DisplayComponent implements OnInit {
       width: '80vw',
       maxWidth: '80vw',
       id: this.BONUS_DIALOG_ID,
-      autoFocus: false,
+      autoFocus: 'dialog',
+      ariaLabelledBy: 'bonus-dialog-title',
     }).afterClosed().subscribe(() => {
       if (!this.dialog.getDialogById(this.BIRD_DIALOG_ID)
           && !this.dialog.getDialogById(this.HUMMINGBIRD_DIALOG_ID))
@@ -169,7 +177,8 @@ export class DisplayComponent implements OnInit {
       width: '80vw',
       maxWidth: '80vw',
       id: this.HUMMINGBIRD_DIALOG_ID,
-      autoFocus: false,
+      autoFocus: 'dialog',
+      ariaLabelledBy: 'hummingbird-dialog-title',
     }).afterClosed().subscribe(() => {
       if (!this.dialog.getDialogById(this.BIRD_DIALOG_ID)
           && !this.dialog.getDialogById(this.BONUS_DIALOG_ID))
