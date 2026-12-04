@@ -141,8 +141,10 @@ export class DisplayComponent implements OnInit {
 
   // A bird's or a hummingbird's page: the dialog, the size of the window, with the site's background
   // behind it in place of the dimmed list. The size is the overlay's own (`100%`), not the window's
-  // (`100vw`), which is wider than the overlay by the width of the list's scrollbar.
+  // (`100vw`).
   private openPage(card: BirdCard, id: string) {
+    const pages = [this.BIRD_DIALOG_ID, this.HUMMINGBIRD_DIALOG_ID]
+    this.holdListWidth()
     this.dialog.open(BirdCardDetailComponent, {
       data: { card },
       panelClass: ['card-detail-panel', 'card-page-panel'],
@@ -155,10 +157,31 @@ export class DisplayComponent implements OnInit {
       autoFocus: 'dialog',
       ariaLabelledBy: 'bird-dialog-title',
     }).afterClosed().subscribe(() => {
-      if ([this.BIRD_DIALOG_ID, this.HUMMINGBIRD_DIALOG_ID, this.BONUS_DIALOG_ID]
-          .every(other => other === id || !this.dialog.getDialogById(other)))
+      if (pages.every(other => other === id || !this.dialog.getDialogById(other)))
+        this.releaseListWidth()
+      if ([...pages, this.BONUS_DIALOG_ID].every(other => other === id || !this.dialog.getDialogById(other)))
         this.router.navigate(['/'])
     })
+  }
+
+  // While a page is open the window's scrollbar is the page's: the list gives its own up
+  // (`styles.scss`), where a dialog leaves it standing as an empty track, which stood beside the
+  // page's. The window is then wider by that scrollbar, and the list, left alone, would be laid out
+  // again that much wider, every card's text fitted anew, when a page opens and once more when it
+  // closes: over three seconds each with the whole list scrolled in, against under half a second.
+  // So the list is held at the width it has until the page has closed and its scrollbar is back.
+  private holdListWidth() {
+    const body = document.body
+    if (!body.style.width)
+      body.style.width = `${body.getBoundingClientRect().width}px`
+  }
+
+  // The scrollbar has to be back before the list is let go: a browser finds out that a window needs
+  // one by laying the page out without it first, and that pass is the whole list at the wider width
+  // again unless the list is still held. Asking for a measure is what makes the browser do it now.
+  private releaseListWidth() {
+    document.documentElement.getBoundingClientRect()
+    document.body.style.removeProperty('width')
   }
 
   openBonusDialog(card: BonusCard) {
