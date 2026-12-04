@@ -176,18 +176,26 @@ export class SearchComponent implements OnInit {
 
   canFitStats: boolean
 
+  // ariaLabel/ariaLabelHigh name the two handles of each range; without them ngx-slider names
+  // them "ngx-slider" and "ngx-slider-max".
   eggOptions: Options = {
     showTicksValues: true,
+    ariaLabel: 'Fewest eggs',
+    ariaLabelHigh: 'Most eggs',
     stepsArray: Array.from(Array(7).keys()).map(key => ({ value: key }))
   }
 
   pointOptions: Options = {
     showTicksValues: true,
+    ariaLabel: 'Fewest points',
+    ariaLabelHigh: 'Most points',
     stepsArray: Array.from(Array(10).keys()).map(key => ({ value: key }))
   }
 
   wingspanOptions: Options = {
     showTicksValues: true,
+    ariaLabel: 'Smallest wingspan',
+    ariaLabelHigh: 'Largest wingspan',
     stepsArray: [0, 30, 40, 50, 65, 75, 100, 500].map(key => ({ value: key })),
     translate: value => {
       if (value === 0) { return 'min' }
@@ -198,6 +206,8 @@ export class SearchComponent implements OnInit {
 
   foodCostOptions: Options = {
     showTicksValues: true,
+    ariaLabel: 'Lowest food cost',
+    ariaLabelHigh: 'Highest food cost',
     stepsArray: Array.from(Array(4).keys()).map(key => ({ value: key })),
   }
 
@@ -434,6 +444,16 @@ export class SearchComponent implements OnInit {
       this.store.dispatch(changeAssetPack({ assetPack }))
       this.dialog.open(AssetPackDialogComponent, { closeOnNavigation: true, maxWidth: 'min(700px, 80vw)', data: {assetPack} })
     }
+  }
+
+  // The text alternatives of the icons in the language and expansion choices: the same names the
+  // open list prints beside each icon.
+  currentLanguageDisplay() {
+    return this.supportedLanguages.find(l => l.value === this.language)?.display ?? this.language
+  }
+
+  expansionDisplay(value: string) {
+    return this.supportedExpansions.find(e => e.value === value)?.display ?? value
   }
 
   currentAssetPackDisplay() {

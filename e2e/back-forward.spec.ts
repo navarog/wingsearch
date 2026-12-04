@@ -102,7 +102,7 @@ test('Back and Forward still follow the address after the dialog was closed', as
   await openFromGrid(page, KINGFISHER)
   await followRulingLink(page, MOORHEN.id)
   await expectCard(page, MOORHEN)
-  await dialog(page).getByRole('button', { name: 'Clear' }).click()
+  await dialog(page).getByRole('button', { name: 'Close' }).click()
   await expectList(page)
 
   await page.goBack()

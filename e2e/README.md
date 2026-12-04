@@ -48,6 +48,14 @@ opened straight from its address, and after closing the dialog. At every step th
 must show the card the address names; Back from the first card must close it onto the list with the
 search kept, the scroll position kept and the tile that opened it focused.
 
+[keyboard-and-names.spec.ts](keyboard-and-names.spec.ts) uses the keyboard only: it types a card's
+name, presses Tab until that card's tile has the focus and opens it with Enter, then with Space, for a
+bird, a hummingbird and a bonus card. Each time the dialog must take the focus and be named after
+the card, Escape must close it and put the focus back on the tile, and Space must not scroll the
+list. It also checks the tile's focus ring (shown for the keyboard, not after a click) and the names
+of the controls that show only an icon: the language and expansion choices, the bonus-card field,
+the eight slider handles and the rulings' source links, in the dialogs and in the rulings view.
+
 [species-links.spec.ts](species-links.spec.ts) opens `/card/11` (American Robin) and checks the
 links under the card art: eBird, All About Birds and Wikipedia, each with its exact address and
 `target="_blank"` with `rel="noopener"`, and no request from the page to any of those three sites.
