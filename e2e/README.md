@@ -72,8 +72,8 @@ opened straight from its address, and after closing the dialog. At every step th
 must show the card the address names; Back from the first card must close it onto the list with the
 search kept, the scroll position kept and the tile that opened it focused.
 
-[rules-question.spec.ts](rules-question.spec.ts) covers the rules question page at `/rulings`: the
-link on the list opens it over the list; a question shows its ruling with the card link and the
+[rules-question.spec.ts](rules-question.spec.ts) covers the rules question page at `/rulings`, with the question in the
+address as `?ask=`: the link on the list opens it over the list; a question shows its ruling with the card link and the
 source link exactly as the card's dialog has them; the address reloaded shows the same question and
 results; a question no ruling is close to says so, and one that shares nothing shows nothing; a
 card named in the question brings the rulings of its page under a line of their own, the same
@@ -158,6 +158,13 @@ The stand-in learns of the page in each way Google's tag can:
   tests send that event by hand, because the headless shell they run in never keeps a page in
   that cache. On a filtered list the stand-in must read the plain address at that moment; in a
   tab that was opened from a filtered list it must not hear the event at all.
+
+Three more tests walk the rules question page in the same way, because its question
+(`/rulings?ask=…`) is kept in the address by the same code as the view: after Accept (the typing,
+a result's card and its closing, Back and Forward, a page shown again, a fragment, a ruling's
+source), for a visitor who accepted earlier and opens a link with a question, and for a result's
+card opened in a new tab. They fail if a request to an analytics host holds `ask=` or a word of
+the question.
 
 One test opens a ruling's card in a new tab from a filtered list, where the browser hands the new
 page the list's whole address as the page it came from. One tries the stand-in's ears on a page
