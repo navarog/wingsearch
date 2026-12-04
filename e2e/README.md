@@ -36,8 +36,11 @@ behind whichever dialog is open; a result followed straight after the last lette
 address has caught up, still leaves the whole question behind it (a tap on the phone); the way back
 from a card finds the results as far down as they were, the card lists open and the focus on the
 link that was followed; Tab stays inside the dialog and Escape returns the focus to the link; the
-card search holds its query and results before, during and after; and in German the card links
-take the German names while the rulings stay English.
+card search holds its query and results before, during and after; in German the card links take
+the German names while the rulings stay English; and on a first visit, with the cookie banner
+unanswered, the link starts below the banner and the first card below the link, at both sizes and
+at 900px wide, where a link pulled up into the room under the search panel would lie over the
+banner's buttons.
 
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
 with the cookie banner unanswered, at both sizes and at 320px wide, and checks that the point a

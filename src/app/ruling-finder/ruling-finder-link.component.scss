@@ -34,10 +34,10 @@
 }
 
 // From 850px the search panel keeps 300px of the illustration free under it (100px when it is
-// open). The link goes into the foot of that space, so the cards start where they always did.
+// open). The link goes into the foot of that space, so the cards start where they always did: its
+// own 36px and this margin are the 52px that app.component.scss pulls it up by.
 @media screen and (min-width: 850px) {
     :host {
-        margin-top: -52px;
         margin-bottom: 16px;
     }
 }

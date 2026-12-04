@@ -48,6 +48,45 @@ test('the list links to the rules question page, which opens over it', async ({ 
   await expect(tiles(page)).toHaveCount(18)
 })
 
+// On a first visit the cookie question is in the page under the search panel, which is where the
+// link is. From 850px the link is pulled up into the room the panel keeps free; pulled up with the
+// question in that room, it would lie over the question's buttons on a screen up to about 1000px wide.
+async function expectLinkClearOfCookieQuestion(page: Page) {
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  const question = page.getByRole('region', { name: 'May we count your visit?' })
+  await expect(question).toBeInViewport({ ratio: 1 })
+  await expect(entry(page)).toBeInViewport({ ratio: 1 })
+
+  const asked = await question.boundingBox()
+  const link = await entry(page).boundingBox()
+  const card = await tiles(page).first().boundingBox()
+  expect(link.y, 'the link starts below the question').toBeGreaterThanOrEqual(asked.y + asked.height)
+  expect(card.y, 'the first card starts below the link').toBeGreaterThanOrEqual(link.y + link.height)
+  expect(card.y, 'the first card starts on the first screen').toBeLessThan(page.viewportSize().height)
+
+  // Answered, the link is still there, between the panel and the cards.
+  await question.getByRole('button', { name: 'Decline' }).click()
+  await expect(question).toHaveCount(0)
+  await expect(entry(page)).toBeInViewport({ ratio: 1 })
+  const panel = await page.locator('mat-expansion-panel').boundingBox()
+  const after = await entry(page).boundingBox()
+  expect(after.y, 'the link starts below the search panel').toBeGreaterThanOrEqual(panel.y + panel.height)
+  expect((await tiles(page).first().boundingBox()).y, 'the first card starts below the link').toBeGreaterThanOrEqual(after.y + after.height)
+}
+
+test('on a first visit the link and the cookie question are clear of each other', async ({ page }) => {
+  await expectLinkClearOfCookieQuestion(page)
+})
+
+test.describe('at 900px wide', () => {
+  test.use({ viewport: { width: 900, height: 800 } })
+
+  test('on a first visit the link and the cookie question are clear of each other', async ({ page }) => {
+    await expectLinkClearOfCookieQuestion(page)
+  })
+})
+
 test('a question shows the closest rulings, each with its card and its source', async ({ page }) => {
   await page.goto('./rulings')
   await ask(page, COWBIRD.question)
