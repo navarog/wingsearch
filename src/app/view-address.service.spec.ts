@@ -77,6 +77,22 @@ describe('ViewAddressService', () => {
       expect(open().current.language).toBe('en')
     })
 
+    // Danish was `dk` and Japanese `jp` until the site took the languages' own codes, and a cookie
+    // from then lasts 180 days from the visitor's last choice.
+    it('reads a language cookie that holds a code the site once used', () => {
+      cookieJar = { consent: 'granted', language: 'dk' }
+      const address = open()
+
+      expect(address.home.language).toBe('da')
+      expect(address.current.language).toBe('da')
+    })
+
+    it('takes a language cookie that names no language of the site as English', () => {
+      cookieJar = { consent: 'granted', language: 'xx' }
+
+      expect(open().current.language).toBe('en')
+    })
+
     it('with parameters shows what they say, whatever the cookies hold', () => {
       cookieJar = { consent: 'granted', language: 'de', 'expansion.oceania': '0' }
       const address = open('?nest=platform&lang=fr')

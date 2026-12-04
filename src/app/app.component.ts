@@ -3,6 +3,7 @@ import { MatIconRegistry } from '@angular/material/icon'
 import { DomSanitizer } from '@angular/platform-browser'
 import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
+import { DEFAULT_LANGUAGE, languageCode } from './store/languages'
 import { TranslatePipe } from './translate.pipe'
 
 @Component({
@@ -30,8 +31,8 @@ export class AppComponent implements OnInit {
 
   ngOnInit(): void {
     // The language cookie is only ever written once the banner has been answered, so reading it
-    // here needs no separate check.
-    this.analytics.start(this.cookies.getCookie('language') || 'en')
+    // here needs no separate check. An old cookie may still hold a code the site once used.
+    this.analytics.start(languageCode(this.cookies.getCookie('language')) || DEFAULT_LANGUAGE)
     this.displayConsent = this.analytics.consent === null
   }
 

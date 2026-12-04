@@ -1,8 +1,9 @@
 import { DefaultUrlSerializer } from '@angular/router'
 import { SearchQuery } from './app.interfaces'
 import BonusCards from '../../assets/data/bonus.json'
+import { LANGUAGE_CODES } from './languages'
 import {
-    AddressView, Home, LANGUAGES, RANGE_STEPS, VIEW_PARAMS, changedFields, defaultQuery, fromParams, homeView, searchWithView,
+    AddressView, Home, RANGE_STEPS, VIEW_PARAMS, changedFields, defaultQuery, fromParams, homeView, searchWithView,
     searchWithoutView, serialize, toParams,
 } from './view-address'
 
@@ -300,6 +301,19 @@ describe('the view in the address', () => {
             expect(address(view(() => {}, 'fr'), everything())).toBe('lang=fr')
             expect(fromParams('lang=fr', everything())).toEqual(view(() => {}, 'fr'))
         })
+
+        // Danish was `dk` and Japanese `jp` until the site took the languages' own codes. Links from
+        // then are still about: they open in the language they name, and are written with today's code.
+        it('reads a code the site once used for a language, and writes today\'s', () => {
+            expect(fromParams('lang=dk', everything()).language).toBe('da')
+            expect(fromParams('lang=jp', everything()).language).toBe('ja')
+            expect(fromParams('find=Fiskehejre&lang=DK', mine()).language).toBe('da')
+            expect(address(fromParams('find=カワウ&lang=jp', everything()))).toBe('find=%E3%82%AB%E3%83%AF%E3%82%A6&lang=ja')
+            expect(address(fromParams('lang=dk', everything()))).toBe('lang=da')
+            // The old codes name nothing else: `dk` is not a second language beside `da`.
+            expect(LANGUAGE_CODES).not.toContain('dk')
+            expect(LANGUAGE_CODES).not.toContain('jp')
+        })
     })
 
     describe('random views', () => {
@@ -312,7 +326,7 @@ describe('the view in the address', () => {
         }
         const next = random(20261204)
         const chance = (share: number) => next() < share
-        const pick = <T>(from: T[]): T => from[Math.floor(next() * from.length)]
+        const pick = <T>(from: readonly T[]): T => from[Math.floor(next() * from.length)]
         const texts = [
             'heron', 'great blue heron', 'Fischadler', ' owl ', 'a&b=c', 'x+y', '100%', '#1', 'a,b;c:d@e$f', '?find=', 'ミサゴ', 'żółw',
             'українська', '"quoted" \'text\'', '-forest', 'tab\there', '/card/5', '%20', '%E0%A4%A', '\u{1F426}', '<b>', '  ',
@@ -329,7 +343,7 @@ describe('the view in the address', () => {
             const home = everything()
             if (chance(0.5))
                 sets(home, 0.7)
-            home.language = chance(0.5) ? 'en' : pick(LANGUAGES)
+            home.language = chance(0.5) ? 'en' : pick(LANGUAGE_CODES)
             return home
         }
 
@@ -370,7 +384,7 @@ describe('the view in the address', () => {
                 switches(query.promoPack as unknown as { [key: string]: boolean }, 0.6)
             }
             if (chance(0.3))
-                shown.language = pick(LANGUAGES)
+                shown.language = pick(LANGUAGE_CODES)
             return shown
         }
 

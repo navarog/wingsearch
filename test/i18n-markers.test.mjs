@@ -88,7 +88,7 @@ const faults = (text, english, symbols) => {
 // say. A line goes when its text is corrected in the workbook: a line whose text no longer has
 // the fault fails the test.
 const KNOWN = {
-  dk: {
+  da: {
     // Acorn Woodpecker, "(hvis muligt]", and Emu, "(rundet op]": an aside closed with the
     // wrong bracket.
     'birds 2 Power text': halfOfAPair('muligt].'),

@@ -18,7 +18,7 @@ const MASTER: Row[] = data('master.json')
 const BIRDS: Card[] = MASTER.map(named)
 const HUMMINGBIRDS: Card[] = data('hummingbirds.json').map(named)
 // The languages of the language select, without English.
-const LANGUAGES = ['de', 'dk', 'es', 'fr', 'jp', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
+const LANGUAGES = ['de', 'da', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
 // So many cards to a test: the tests run side by side, and one that fails names few cards.
 const CHUNK = 101
 

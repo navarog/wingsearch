@@ -25,7 +25,7 @@ export interface AppState {
     translatedContent: { [key: string]: { Translated: string } }
     parameters: { [key: string]: {Value: unknown} }
     assetPack: string
-    // The site's own language code ('en', 'de', 'dk', ...), for anything that has to pick a file or
+    // The site's own language code ('en', 'de', 'da', ...), for anything that has to pick a file or
     // a URL by language rather than read a translated string -- the species links in the card dialog.
     language: string
 }

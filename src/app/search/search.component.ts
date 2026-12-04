@@ -4,6 +4,7 @@ import { Store } from '@ngrx/store'
 import { search, bonusCardSearch, changeLanguage, resetLanguage, changeAssetPack } from '../store/app.actions'
 import { AppState, BonusCard, SearchQuery } from '../store/app.interfaces'
 import { AddressView, RANGE_STEPS, defaultQuery } from '../store/view-address'
+import { LANGUAGES } from '../store/languages'
 import { ViewAddressService } from '../view-address.service'
 import { Observable } from 'rxjs'
 import { Options } from '@angular-slider/ngx-slider'
@@ -50,20 +51,8 @@ export class SearchComponent implements OnInit {
     this.address.moved.pipe(takeUntilDestroyed()).subscribe(view => this.onMoved(view))
   }
 
-  readonly supportedLanguages = [
-    { value: 'de', display: 'Deutsch' },
-    { value: 'dk', display: 'dansk' },
-    { value: 'en', display: 'English' },
-    { value: 'es', display: 'Español' },
-    { value: 'fr', display: 'Français' },
-    { value: 'jp', display: '日本語' },
-    { value: 'lt', display: 'lietuvių' },
-    { value: 'nl', display: 'Nederlands' },
-    { value: 'pl', display: 'Polski' },
-    { value: 'pt', display: 'Português' },
-    { value: 'tr', display: 'Türkçe' },
-    { value: 'uk', display: 'українська' },
-  ]
+  // The site's languages, each under its own name (i18n/languages.json).
+  readonly supportedLanguages = LANGUAGES.map(language => ({ value: language.code, display: language.name }))
 
   readonly supportedExpansions = [
     { value: 'core', display: 'Base game' },

@@ -2,7 +2,9 @@
 
 If you own the game in another language that is not fully translated (or you have found a typo) and want to contribute, I'd really appreciate that. To make the whole process the easiest, please follow the next steps.
 
-* If the language is already partially translated, simply download the corresponding file from above. If not, copy the file [`template.xlsx`](template.xlsx) and name it according to the respective [ISO 639-1 2-letter language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) (e.g. for German it would be `de.xlsx`) and save it in this folder.
+* If the language is already partially translated, simply download the corresponding file from above. If not, copy the file [`template.xlsx`](template.xlsx) and name it according to the respective [ISO 639-1 2-letter language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) (e.g. for German it would be `de.xlsx`) and save it in this folder. The code is the language's, not the country's: Danish is `da.xlsx`, not `dk.xlsx`, and Japanese is `ja.xlsx`, not `jp.xlsx`. It is the code a browser knows the language by, so it is also what the site tells a screen reader the text is in and what the cards are sorted by.
+
+* The site's languages are listed in [`languages.json`](languages.json): the code, the language's own name as the site's select shows it, its English name and the direction it is written in. A new language needs a line there as well as its file, and a flag picture named after the same code in `src/assets/icons/i18n`.
 
 * Every file has a row for every card in the game, including the promo packs and the hummingbirds, so there is nothing to copy over from the template — find the bird you want by its English name and fill in the row. Blank rows are simply shown in English, so translating any subset is fine; work through as much or as little as you like. If a new expansion has come out and you cannot find its birds, open an issue and I will refresh the files.
 

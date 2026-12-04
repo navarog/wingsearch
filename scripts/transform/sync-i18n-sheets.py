@@ -130,7 +130,7 @@ def last_row(ws, id_col):
     """The last row that actually holds a card.
 
     Not `ws.max_row`, which counts rows that exist only because they carry formatting:
-    jp.xlsx's Birds sheet has 553 of those past its last bird, and appending after them
+    ja.xlsx's Birds sheet has 553 of those past its last bird, and appending after them
     leaves a block of blank rows in the middle of the sheet, which the pipeline then reads
     as 553 cards with no id.
     """

@@ -5,10 +5,10 @@ import { nameSuggester } from './name-suggest'
 import Fixture from './typo-search.fixture.json'
 import Controls from './typo-search.controls.json'
 import DeJson from '../../assets/data/i18n/de.json'
-import DkJson from '../../assets/data/i18n/dk.json'
+import DaJson from '../../assets/data/i18n/da.json'
 import EsJson from '../../assets/data/i18n/es.json'
 import FrJson from '../../assets/data/i18n/fr.json'
-import JpJson from '../../assets/data/i18n/jp.json'
+import JaJson from '../../assets/data/i18n/ja.json'
 import LtJson from '../../assets/data/i18n/lt.json'
 import NlJson from '../../assets/data/i18n/nl.json'
 import PlJson from '../../assets/data/i18n/pl.json'
@@ -55,7 +55,7 @@ const formQuery = (main: string, overrides: Partial<SearchQuery> = {}): SearchQu
 })
 
 const payloads = {
-    de: DeJson, dk: DkJson, es: EsJson, fr: FrJson, jp: JpJson, lt: LtJson,
+    de: DeJson, da: DaJson, es: EsJson, fr: FrJson, ja: JaJson, lt: LtJson,
     nl: NlJson, pl: PlJson, tr: TrJson, uk: UkJson,
 }
 
@@ -235,7 +235,7 @@ describe('name suggestions', () => {
             const english = searchIn('de', 'osprey')
             // Japanese names are not found by the text search at all (FlexSearch 0.6's tokenizer drops
             // them), so a correctly typed one is an exact name match here rather than a search hit.
-            const japanese = searchIn('jp', 'カワウ')
+            const japanese = searchIn('ja', 'カワウ')
 
             expect(english.suggestionsFor).toBeNull()
             expect(resultIds(japanese)).toEqual([GREAT_CORMORANT])
@@ -243,7 +243,7 @@ describe('name suggestions', () => {
         })
 
         it('calls it a guess as soon as the name is not exact', () => {
-            expect(searchIn('jp', 'カワウウ').suggestionsFor).toBe('カワウウ')
+            expect(searchIn('ja', 'カワウウ').suggestionsFor).toBe('カワウウ')
         })
 
         it('is recomputed when the language changes, like the rest of the result', () => {

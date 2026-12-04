@@ -29,9 +29,9 @@ describe('species links', () => {
       ])
     })
 
-    it('maps the site language onto the Wikipedia edition and escapes the title', () => {
-      expect(speciesLinks({ w: 'ムクドリ' }, 'jp')[0].href).toBe('https://ja.wikipedia.org/wiki/%E3%83%A0%E3%82%AF%E3%83%89%E3%83%AA')
-      expect(speciesLinks({ w: 'Vandrefalk' }, 'dk')[0].href).toBe('https://da.wikipedia.org/wiki/Vandrefalk')
+    it('links to the Wikipedia edition of the site\'s language and escapes the title', () => {
+      expect(speciesLinks({ w: 'ムクドリ' }, 'ja')[0].href).toBe('https://ja.wikipedia.org/wiki/%E3%83%A0%E3%82%AF%E3%83%89%E3%83%AA')
+      expect(speciesLinks({ w: 'Vandrefalk' }, 'da')[0].href).toBe('https://da.wikipedia.org/wiki/Vandrefalk')
     })
 
     it('labels an English fallback article as English, except on the English site', () => {

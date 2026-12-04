@@ -30,9 +30,6 @@ export interface SpeciesLink {
   hreflang?: string
 }
 
-// The site's language codes are not all Wikipedia's.
-const WIKIPEDIA_EDITION: Record<string, string> = { dk: 'da', jp: 'ja' }
-
 const wikipedia = (edition: string, title: string): string =>
   `https://${edition}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`
 
@@ -46,7 +43,7 @@ export function speciesLinks(entry: SpeciesEntry | undefined, language: string):
   if (entry.a)
     links.push({ label: 'All About Birds', href: `https://www.allaboutbirds.org/guide/${encodeURIComponent(entry.a)}` })
   if (entry.w)
-    links.push({ label: 'Wikipedia', href: wikipedia(WIKIPEDIA_EDITION[language] || language, entry.w) })
+    links.push({ label: 'Wikipedia', href: wikipedia(language, entry.w) })
   else if (entry.en)
     links.push({
       label: language === 'en' ? 'Wikipedia' : 'Wikipedia (English)',

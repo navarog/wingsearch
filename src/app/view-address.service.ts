@@ -5,6 +5,7 @@ import { filter } from 'rxjs/operators'
 import { AnalyticsService } from './analytics.service'
 import { onBackOrForward, onShownAgain, ownHistory } from './browser-history'
 import { CookiesService } from './cookies.service'
+import { DEFAULT_LANGUAGE, languageCode } from './store/languages'
 import { AddressView, Home, changedFields, fromParams, searchWithView, searchWithoutView, toParams } from './store/view-address'
 
 /** The address bar, as far as the view needs it. A token so that specs can put a fake in its place. */
@@ -91,7 +92,9 @@ export class ViewAddressService {
       promoUK: this.cookies.getCookie('expansion.promoUK') !== '0',
       promoUS: this.cookies.getCookie('expansion.promoUS') !== '0',
     },
-    language: (this.cookies.hasConsent() && this.cookies.getCookie('language')) || 'en',
+    // By its code, or by a code the site once used for it: a cookie from when Danish was `dk` and
+    // Japanese `jp` is still that language. A value that names no language of the site is English.
+    language: (this.cookies.hasConsent() && languageCode(this.cookies.getCookie('language'))) || DEFAULT_LANGUAGE,
   }
 
   private view = fromParams(this.bar.search(), this.home)

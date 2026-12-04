@@ -21,7 +21,8 @@ import { SearchComponent } from './search.component'
 import { CookiesService } from '../cookies.service'
 import { AnalyticsService } from '../analytics.service'
 import { bonusCardSearch, changeLanguage, resetLanguage, search } from '../store/app.actions'
-import { LANGUAGES, defaultQuery } from '../store/view-address'
+import { defaultQuery } from '../store/view-address'
+import { LANGUAGE_CODES } from '../store/languages'
 import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
 
@@ -139,7 +140,7 @@ describe('SearchComponent', () => {
     it('offers the languages the address knows', () => {
       open()
 
-      expect(component.supportedLanguages.map(language => language.value)).toEqual(LANGUAGES)
+      expect(component.supportedLanguages.map(language => language.value)).toEqual(LANGUAGE_CODES)
     })
 
     it('puts every change into the address', () => {
