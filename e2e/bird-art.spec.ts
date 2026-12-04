@@ -33,10 +33,16 @@ interface Box { what?: string, left: number, right: number, top: number, bottom:
 interface Window { art: { size: number, x: number, y: number }, hidden: Box[], marks: Box[], nameRow: number, below: number }
 
 // The script's own words for the form, and its numbers for the cards, so that nothing is written down twice.
-const SCRIPT: { labels: Record<string, string>, licences: string[], statements: string[], windows: Record<string, Window> } = beside(`
+interface Script {
+  labels: Record<string, string>, licences: string[], statements: string[], windows: Record<string, Window>, noSandbox: string
+}
+const SCRIPT: Script = beside(`
+  import { NO_SANDBOX } from './scripts/bird-art/bird-art.mjs'
   import { LABELS, LICENCES, STATEMENTS } from './scripts/bird-art/form.mjs'
   import { WINDOWS } from './scripts/bird-art/card-window.mjs'
-  console.log(JSON.stringify({ labels: LABELS, licences: Object.keys(LICENCES), statements: STATEMENTS, windows: WINDOWS }))`)
+  console.log(JSON.stringify({
+    labels: LABELS, licences: Object.keys(LICENCES), statements: STATEMENTS, windows: WINDOWS, noSandbox: NO_SANDBOX,
+  }))`)
 
 const sha256 = (bytes: Buffer) => createHash('sha256').update(bytes).digest('hex')
 
@@ -210,8 +216,10 @@ function withChunks(png: Buffer, chunks: [string, string][]) {
 
 /** One process of the script's browser, as the machine lists it. */
 interface Seen { type: string, unconfined: boolean, seccomp: string | null }
-/** One check: how it ended, how often and where it said the browser was not confined, and the browser it had open. */
-interface Opened { code: number, said: number, last: boolean, sandboxed: boolean, seen: Seen[] }
+/** One check: how it ended, how often and where it said the browser was not confined, how much it said, and the browser it had open. */
+interface Opened {
+  code: number | null, refused: string | null, said: number, first: boolean, lines: number, sandboxed: boolean, seen: Seen[]
+}
 
 const near = (pixel: number[], colour: number[], within = 14) =>
   colour.every((value, channel) => Math.abs(pixel[channel] - value) <= within)
@@ -434,7 +442,8 @@ test.describe('the commands, on pictures the test draws', () => {
         const ran = await bring(place, picture, 1, body)
         expect(ran.err).toMatch(says)
         expect(ran.code, ran.err).toBe(2)
-        expect(ran.out, 'no review of a file that is not a picture').toBe('')
+        // Nothing but, where Chromium's sandbox does not start, the line that says so, for the file the browser was handed.
+        expect(ran.out.replace(SCRIPT.noSandbox + '\n', ''), 'no review of a file that is not a picture').toBe('')
         expect(changed(before, files(place.checkout))).toEqual([])
       }
       const jpeg = await draw(page, place, 'really-a-jpeg.png', { ground: 'white', type: 'image/jpeg', quality: 0.9 })
@@ -809,15 +818,23 @@ test.describe('the commands, on pictures the test draws', () => {
 
     await inPlace(async place => {
       const picture = await draw(page, place, 'picture.png')
-      // Two checks in a process of their own: one with the browser as the script opens it, one
-      // with the browser opened without its sandbox. While each is open, the browser's processes
-      // are read from the machine's list: every process that descends from this one.
-      const { runs, line }: { runs: Opened[], line: string } = beside(`
+      // The same picture with its data overwritten: the header is whole, so the browser is
+      // opened and handed the file, and its decoder cannot read it.
+      const spoilt = join(place.inbox, 'spoilt.png')
+      const bytes = readFileSync(picture)
+      const data = bytes.indexOf('IDAT', 0, 'latin1')
+      bytes.fill(0x55, data + 4, data + 4 + bytes.readUInt32BE(data - 4))
+      writeFileSync(spoilt, bytes)
+      // Three checks in a process of their own: one with the browser as the script opens it, and
+      // two with the browser opened without its sandbox, of which the second is given the file
+      // that does not decode. While each is open, the browser's processes are read from the
+      // machine's list: every process that descends from this one.
+      const { runs }: { runs: Opened[] } = beside(`
         import { execFileSync } from 'node:child_process'
         import { readFileSync } from 'node:fs'
         import { NO_SANDBOX, run } from './scripts/bird-art/bird-art.mjs'
         import { openCodec } from './scripts/bird-art/browser.mjs'
-        const [picture, body, checkout] = process.argv.slice(1)
+        const [picture, spoilt, body, checkout] = process.argv.slice(1)
         function processes() {
           const listed = execFileSync('ps', ['-e', '-ww', '-o', 'pid=,ppid=,args='], { encoding: 'utf8', maxBuffer: 1 << 28 })
           const all = listed.split('\\n').map(text => /^\\s*(\\d+)\\s+(\\d+)\\s+(.*)$/.exec(text)).filter(Boolean)
@@ -836,45 +853,59 @@ test.describe('the commands, on pictures the test draws', () => {
           })
         }
         const runs = []
-        for (const options of [undefined, { sandbox: false }]) {
+        for (const [options, file] of [[undefined, picture], [{ sandbox: false }, picture], [{ sandbox: false }, spoilt]]) {
           const lines = []
           let state
-          const code = await run(['check', picture, '--issue-body', body, '--checkout', checkout], {
+          const ended = await run(['check', file, '--issue-body', body, '--checkout', checkout], {
             out: text => lines.push(text),
             open: async () => {
               const codec = await openCodec(options)
               state = { sandboxed: codec.sandboxed, seen: processes() }
               return codec
             },
-          })
-          runs.push({ code, said: lines.filter(text => text === NO_SANDBOX).length, last: lines.at(-1) === NO_SANDBOX, ...state })
+          }).then(code => ({ code, refused: null }), error => ({ code: null, refused: error.message }))
+          const said = lines.filter(text => text === NO_SANDBOX).length
+          runs.push({ ...ended, said, first: lines[0] === NO_SANDBOX, lines: lines.length, ...state })
         }
-        console.log(JSON.stringify({ runs, line: NO_SANDBOX }))`, picture, issue(place), place.checkout)
+        console.log(JSON.stringify({ runs }))`, picture, spoilt, issue(place), place.checkout)
 
-      const [asOpened, without] = runs
+      const [asOpened, without, undecoded] = runs
       for (const one of runs) {
-        expect(one.code).toBe(0)
         expect(one.seen.map(process => process.type), 'the browser and the process that decodes are among them')
           .toEqual(expect.arrayContaining(['browser', 'renderer']))
       }
+      expect([asOpened.refused, asOpened.code, without.refused, without.code]).toEqual([null, 0, null, 0])
       // As the script opens it: in the sandbox exactly where the sandbox starts.
       expect(asOpened.sandboxed).toBe(starts)
       expect(asOpened.seen.filter(process => process.unconfined), 'processes started with --no-sandbox')
         .toEqual(starts ? [] : asOpened.seen)
-      expect([asOpened.said, asOpened.last]).toEqual(starts ? [0, false] : [1, true])
+      expect([asOpened.said, asOpened.first]).toEqual(starts ? [0, false] : [1, true])
       if (starts && process.platform === 'linux') {
         expect(asOpened.seen.filter(process => process.type === 'renderer').map(process => process.seccomp)).toEqual(['2'])
       }
-      // Opened without it, the browser says so of itself and the command ends on that line, once.
+      // Opened without it, the browser says so of itself, and the command says it once, before
+      // anything else: before the browser has the file.
       expect(without.sandboxed).toBe(false)
       expect(without.seen.filter(process => !process.unconfined)).toEqual([])
-      expect([without.said, without.last]).toEqual([1, true])
-      expect(line).toMatch(/ran without Chromium's sandbox/)
+      expect([without.said, without.first]).toEqual([1, true])
+      expect(without.lines).toBeGreaterThan(1)
+      // The file the decoder cannot read was handed to a decoder that was not confined. The
+      // command refuses the file, and the line is all it has said: it is the file the line is for.
+      expect(undecoded.refused).toMatch(/begins as a PNG and cannot be decoded as one/)
+      expect(undecoded.sandboxed).toBe(false)
+      expect(undecoded.seen.filter(process => !process.unconfined)).toEqual([])
+      expect([undecoded.said, undecoded.first, undecoded.lines]).toEqual([1, true, 1])
+      expect(SCRIPT.noSandbox).toMatch(/runs without Chromium's sandbox/)
 
-      // The command as the maintainer runs it says the same as the browser it opened.
+      // The command as the maintainer runs it says the same as the browser it opened, for the
+      // picture and for the file that is refused.
       const ran = await check(place, picture, issue(place))
       expect(ran.err).toBe('')
-      expect(ran.out.trimEnd().endsWith(line)).toBe(!starts)
+      expect(ran.out.startsWith(SCRIPT.noSandbox + '\n')).toBe(!starts)
+      const refused = await check(place, spoilt, issue(place))
+      expect(refused.code).toBe(2)
+      expect(refused.err).toMatch(/begins as a PNG and cannot be decoded as one/)
+      expect(refused.out).toBe(starts ? '' : SCRIPT.noSandbox + '\n')
     })
   })
 

@@ -18,7 +18,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { crc32, deflateSync } from 'node:zlib'
-import { run } from '../scripts/bird-art/bird-art.mjs'
+import { NO_SANDBOX, run } from '../scripts/bird-art/bird-art.mjs'
 import { ASKED_SHAPE, WINDOWS, clearZone, onPicture, shownPart } from '../scripts/bird-art/card-window.mjs'
 import {
   LABELS, LICENCES, NAME_MAX, LINK_MAX, Refusal, STATEMENTS, checkDate, checkLink, checkName, findCard, loadCards, parseIssueBody, show,
@@ -1184,4 +1184,68 @@ test('a command refuses before it opens a picture when the form or the card is w
   addPicture(dir, 2, webp(), RECORD, { replace: true })
   await assert.rejects(withBody({}, 'import', picture, '--issue', '9', '--swap'), /would unpack to 30,000 x 30,000 pixels/)
   await assert.rejects(withBody({}, 'preview', picture, '--card', '2', '--build', dir), /There is no build of the site/)
+})
+
+test('that the browser is not in its sandbox is said before the browser is handed the file, whatever becomes of the file there', async t => {
+  // No browser is started here: the command is given a stand-in that says whether it is
+  // confined and does with the file what the test tells it to. e2e/bird-art.spec.ts has the
+  // same with the browser itself.
+  const dir = checkout(t)
+  const body = join(dir, 'body.md')
+  const picture = join(dir, 'picture.png')
+  writeFileSync(body, issueBody())
+  writeFileSync(picture, png(shape(30, 45)))
+  const tried = async (sandboxed, decode, ...argv) => {
+    const said = []
+    let opened = 0
+    let saidBefore
+    let closed = 0
+    const open = async () => {
+      opened++
+      return {
+        sandboxed,
+        decode: async () => {
+          saidBefore = [...said]
+          return decode()
+        },
+        close: async () => { closed++ },
+      }
+    }
+    const ended = await run(argv.length ? argv : ['check', picture, '--issue-body', body], { root: dir, out: line => said.push(line), open })
+      .then(code => ({ code }), error => ({ error }))
+    return { ...ended, said, saidBefore, opened, closed }
+  }
+  const undecodable = () => { throw Object.assign(new Error('the browser could not decode the picture'), { code: 'UNDECODABLE' }) }
+  const fault = () => { throw new TypeError('a fault of the script\'s') }
+  const otherSize = () => ({ natural: { width: 31, height: 45 }, width: 31, height: 45, data: new Uint8ClampedArray(31 * 45 * 4) })
+  const ends = [
+    [undecodable, error => error instanceof Refusal && /begins as a PNG and cannot be decoded as one/.test(error.message)],
+    [fault, error => error instanceof TypeError],
+    [otherSize, error => error instanceof Refusal && /header says 30 x 45 pixels and the picture decodes to 31 x 45/.test(error.message)],
+  ]
+  for (const [decode, expected] of ends) {
+    // Not confined: the line is the first thing said, it is said once, and it was said when the file was handed over.
+    const without = await tried(false, decode)
+    assert.ok(expected(without.error), String(without.error))
+    assert.deepEqual(without.said, [NO_SANDBOX])
+    assert.deepEqual(without.saidBefore, [NO_SANDBOX])
+    assert.deepEqual([without.opened, without.closed], [1, 1])
+    // Confined: nothing is said of it.
+    const within = await tried(true, decode)
+    assert.ok(expected(within.error), String(within.error))
+    assert.deepEqual(within.said, [])
+    assert.equal(within.closed, 1)
+  }
+  // The preview hands the file over too.
+  mkdirSync(join(dir, 'build'))
+  writeFileSync(join(dir, 'build', 'index.html'), '')
+  const preview = await tried(false, undecodable, 'preview', picture, '--card', '2', '--build', join(dir, 'build'))
+  assert.ok(preview.error instanceof Refusal)
+  assert.deepEqual(preview.said, [NO_SANDBOX])
+  // A file that is refused by its header is not handed over: no browser is opened, and nothing is said of one.
+  writeFileSync(picture, jpegHeader(900, 1350))
+  const refused = await tried(false, fault)
+  assert.match(refused.error.message, /named as a PNG, but its content is JPEG/)
+  assert.deepEqual([refused.opened, refused.said], [0, []])
+  assert.match(NO_SANDBOX, /without Chromium's sandbox/)
 })

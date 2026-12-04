@@ -242,9 +242,9 @@ function report(out, title, rows) {
 
 const rowsWith = (rows, verdict) => Object.keys(ROWS).filter(row => rows[row]?.verdict === verdict)
 
-/** What a command says after its work when the browser that read the picture was not confined. */
-export const NO_SANDBOX = 'The browser that read the picture ran without Chromium\'s sandbox, which does not start on this machine: '
-  + 'a fault in its decoder would not have been confined.'
+/** What a command says before it hands the picture to a browser that is not confined. */
+export const NO_SANDBOX = 'The browser that reads the picture runs without Chromium\'s sandbox, which does not start on this machine: '
+  + 'a fault in its decoder is not confined.'
 
 /**
  * Runs one command. Returns the exit code; writes what it has to say through `out`. `open` opens
@@ -272,9 +272,11 @@ export async function run(argv, { out = console.log, root: defaultRoot, open } =
   const withCodec = async work => {
     const codec = await (open ?? (await import('./browser.mjs')).openCodec)()
     try {
-      const code = await work(codec)
+      // Said before the browser is handed the file, so that it has been said whatever becomes of
+      // the file there. A file the decoder cannot read is refused, a fault ends the command, and
+      // those are the files the line is for; said after the work, it was not said for them.
       if (!codec.sandboxed) out(NO_SANDBOX)
-      return code
+      return await work(codec)
     } finally {
       await codec.close()
     }

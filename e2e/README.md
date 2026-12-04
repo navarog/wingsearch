@@ -197,10 +197,11 @@ the stored file, and come with a hostile name and link. One test starts a server
 machine and has the tool's browser ask it for something: the request must be refused, the
 server must hear nothing, and the tool must end with an error. One looks at the tool's browser
 among the machine's processes: where Chromium's sandbox starts it must run in it, and where it
-does not the command must say so. One is about the build and not the tool: the pack's folder
-must reach the build without its `.gitkeep`, and the credit file must be there. A last test, at
-both window sizes, measures what a card prints over its bird picture and holds the tool's
-numbers (`scripts/bird-art/card-window.mjs`) to the build.
+does not the command must say so before the browser has the file, for a file its decoder cannot
+read as well. One is about the build and not the tool: the pack's folder must reach the build
+without its `.gitkeep`, and the credit file must be there. A last test, at both window sizes,
+measures what a card prints over its bird picture and holds the tool's numbers
+(`scripts/bird-art/card-window.mjs`) to the build.
 
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.

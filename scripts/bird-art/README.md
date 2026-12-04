@@ -26,8 +26,10 @@ was attempted.
 decoded by the browser, and the sandbox is what would confine a fault in a decoder: without it,
 such a fault runs as the person at the keyboard. Where the sandbox does not start (as root, in
 most containers, on a system that does not let a program make namespaces of its own) the browser
-is started without it, and `check`, `import` and `preview` end with a line that says so. Read a
-stranger's file on a machine where that line does not appear.
+is started without it, and `check`, `import` and `preview` say so in their first line, before
+the browser is handed the file. So the line is there whatever becomes of the file: for a picture
+that is reviewed, and for a file the browser cannot decode, which the command then refuses.
+Read a stranger's file on a machine where that line does not appear.
 
 ## One submission
 
