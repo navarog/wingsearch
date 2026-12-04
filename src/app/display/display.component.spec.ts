@@ -5,6 +5,7 @@ import { MatDialog } from '@angular/material/dialog'
 import { ActivatedRoute, NavigationEnd, Router } from '@angular/router'
 import { BehaviorSubject, NEVER, Subject, of } from 'rxjs'
 import { DisplayComponent, HOME_TITLE } from './display.component'
+import { TO_THE_LIST } from '../bird-card/card-page-bar/card-page-bar.component'
 import { selectCard } from '../store/router'
 import { AnalyticsService } from '../analytics.service'
 import { RouterTestingModule } from '@angular/router/testing'
@@ -143,6 +144,17 @@ describe('DisplayComponent leaving a card', () => {
     closed[1].next()
 
     expect(navigateByUrl).toHaveBeenCalledOnceWith('/rulings')
+  })
+
+  // "All cards", in the bar of a bird's page, says where it leads. Close and Escape go back to the
+  // question; this goes to the list.
+  it('goes to the list from "All cards", also when the card was opened from a rules question', () => {
+    visit('/rulings')
+    card$.next(osprey)
+    visit('/card/182')
+    ;(closed[0] as Subject<unknown>).next(TO_THE_LIST)
+
+    expect(navigateByUrl).toHaveBeenCalledOnceWith('/')
   })
 
   // Back from a card: `closeAll()` closes the dialog because the address no longer names a card.

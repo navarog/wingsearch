@@ -418,6 +418,31 @@ test('"All cards" on a card\'s address with a view after it leads to exactly tha
   expect({ names: await names(), birds: await birdCount(page) }).toEqual(list)
 })
 
+// A card can also be opened from a result of the rules question page. Close, Escape and Back then
+// return to the question (rules-question.spec.ts); "All cards" says where it leads, and leads there.
+test('"All cards" on a card opened from a rules question leads to the list, and Back from there to the card and the question',
+  async ({ page }) => {
+    const COWBIRD = { id: 52, name: 'Bronzed Cowbird' }
+    const finder = page.getByRole('dialog', { name: 'Rules questions' })
+    await page.goto('./rulings?ask=Can%20the%20Bronzed%20Cowbird%20hold%20any%20eggs%3F')
+    await finder.locator('.finder-results > .ruling').first().getByRole('heading').getByRole('link', { name: COWBIRD.name }).click()
+    await shown(page, COWBIRD)
+
+    await allCards(page).click()
+    await expect(dialog(page)).toHaveCount(0)
+    await expectPath(page, '')
+    await expect(tiles(page).first()).toBeVisible()
+    // The list is free again: no dialog holds it still.
+    await expect(page.locator('html')).not.toHaveClass(/cdk-global-scrollblock/)
+
+    await page.goBack()
+    await shown(page, COWBIRD)
+    await page.goBack()
+    await expectPath(page, 'rulings')
+    await expect(finder).toHaveCount(1)
+    await expect(finder.getByRole('textbox', { name: 'Ask a rules question' })).toHaveValue('Can the Bronzed Cowbird hold any eggs?')
+  })
+
 test('a click beside the sheet goes back to the list, and letting go of a dragged selection there does not', async ({ page, isMobile }) => {
   test.skip(isMobile, 'on a phone the sheet is as wide as the screen')
   await open(page, WOODPECKER)
