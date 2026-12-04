@@ -19,7 +19,7 @@ import { PackIndex, guessPicture, revealPicture } from './daily-picture'
 import { Progress, SENT, STORAGE_KEY, emptyProgress, hasPlayed, openProgressStore, statsOf } from './daily-progress'
 import { DailyRevealComponent } from './daily-reveal.component'
 import { DailyRowComponent } from './daily-row.component'
-import { nextMidnight, puzzleNumber, scheduleKey } from './daily-schedule'
+import { nextBird, puzzleNumber, scheduleKey } from './daily-schedule'
 import { shareText } from './daily-share'
 import { DailyStatsComponent } from './daily-stats.component'
 import { ownTiles, rowSpoken, tilesOf } from './daily-tiles'
@@ -81,7 +81,7 @@ export class DailyPageComponent {
   /** False where the browser refuses to keep anything. */
   readonly kept = signal(this.keeper.kept)
 
-  /** The number of the puzzle the visitor's clock says it is, and the minutes to their next midnight. */
+  /** The number of the puzzle the visitor's clock says it is, and the minutes until the next one. */
   readonly number = signal(puzzleNumber(new Date()))
   readonly minutesLeft = signal(0)
   /** The day changed while the page was open. */
@@ -204,7 +204,7 @@ export class DailyPageComponent {
   private tick() {
     const now = new Date()
     const number = puzzleNumber(now)
-    this.minutesLeft.set(Math.max(1, Math.ceil((nextMidnight(now).getTime() - now.getTime()) / 60000)))
+    this.minutesLeft.set(Math.max(1, Math.ceil((nextBird(now).getTime() - now.getTime()) / 60000)))
     if (number === this.number())
       return
     // Midnight has passed with the page open: the new day's bird, and nothing left over from the old game.

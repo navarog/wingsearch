@@ -31,10 +31,10 @@ describe('DailyPageComponent', () => {
     birdCards.filter(card => inPool(card) && scheduleKey(card) !== scheduleKey(answer(number))).slice(0, count)
   const names = () => sent.map(([name]) => name)
 
-  /** Opens the page at noon of the day of puzzle No. `number`. */
-  function open({ accepted = true, number = TODAY, hour = 12 } = {}) {
+  /** Opens the page at noon of the day of puzzle No. `number` (No. 0 is the day before the first). */
+  function open({ accepted = true, number = TODAY, hour = 12, minute = 0 } = {}) {
     const [year, month, day] = dateOf(number).split('-').map(Number)
-    jasmine.clock().mockDate(new Date(year, month - 1, day, hour))
+    jasmine.clock().mockDate(new Date(year, month - 1, day, hour, minute))
     counting = signal(accepted)
     TestBed.resetTestingModule()
     TestBed.configureTestingModule({
@@ -479,6 +479,22 @@ describe('DailyPageComponent', () => {
       jasmine.clock().tick(61 * 60 * 1000)
       fixture.detectChanges()
       expect(element.querySelector('app-daily-reveal .next').textContent).toBe('Next bird in 13 h 59 min')
+    })
+
+    // The day before the first day shows No. 1, and the first day does too: the page does not
+    // promise a new bird for the midnight between them.
+    it('counts down to the end of the first day when the clock is before it', () => {
+      open({ number: 0, hour: 23, minute: 54 })
+      expect(element.querySelector('.number').textContent).toBe('No. 1')
+      guess(answer(1))
+      expect(element.querySelector('app-daily-reveal .next').textContent).toBe('Next bird in 24 h 6 min')
+      jasmine.clock().tick(8 * 60 * 1000)
+      fixture.detectChanges()
+      // Past midnight, on the first day: still No. 1, still solved, and the same moment ahead.
+      expect(element.querySelector('.number').textContent).toBe('No. 1')
+      expect(element.querySelector('.new-day')).toBeNull()
+      expect(element.querySelector('app-daily-reveal .result').textContent).toBe('Solved in 1!')
+      expect(element.querySelector('app-daily-reveal .next').textContent).toBe('Next bird in 23 h 58 min')
     })
 
     // A clock set back a day shows that day's puzzle as it was left: solved, with nothing to guess.

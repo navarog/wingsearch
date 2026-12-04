@@ -66,8 +66,16 @@ export const puzzleNumber = (now: Date, zone?: string): number => numberOn(calen
 /** The calendar date of a puzzle, as `2026-12-05`. */
 export const dateOf = (number: number): string => new Date((dayCount(FIRST_DAY) + number - 1) * DAY_MS).toISOString().slice(0, 10)
 
-/** The visitor's next midnight, which is when the next bird arrives. */
-export const nextMidnight = (now: Date): Date => new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1)
+/**
+ * When the next bird arrives: at the visitor's next midnight. A clock before the first day is the
+ * one exception. It shows No. 1, which is the first day's bird too, so the midnight that begins
+ * the first day brings no new bird: the next one arrives when the first day ends.
+ */
+export function nextBird(now: Date): Date {
+  const midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1)
+  const second = new Date(FIRST_DAY.year, FIRST_DAY.month - 1, FIRST_DAY.day + 1)
+  return midnight < second ? second : midnight
+}
 
 /** 32 bits of a string (an FNV-1a pass, then MurmurHash3's finaliser): even enough to rank birds by. */
 export function hash32(text: string): number {

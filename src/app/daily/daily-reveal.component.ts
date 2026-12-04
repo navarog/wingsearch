@@ -30,7 +30,7 @@ export class DailyRevealComponent {
   /** The day's bird's own seven values, for a game that did not find them. */
   readonly tiles = input.required<Tile[]>()
   readonly hints = input(0)
-  /** Minutes until the visitor's next midnight. */
+  /** Minutes until the next bird: the visitor's next midnight, or the end of the first day before it. */
   readonly minutesLeft = input.required<number>()
   /** The game ended while the page was open, so the reveal arrives with a movement. */
   readonly arriving = input(false)

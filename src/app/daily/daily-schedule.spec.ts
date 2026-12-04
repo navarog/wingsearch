@@ -2,7 +2,7 @@ import { birdCards } from '../store/card-data'
 import HummingbirdCards from '../../assets/data/hummingbirds.json'
 import Pinned from './daily-schedule.pinned.json'
 import {
-  ADDED_LATER, FIRST_DAY, KNOWN_AS, calendarDay, dateOf, inPool, keyOfDay, nextMidnight, numberOn, pinOf, poolOf, puzzleNumber,
+  ADDED_LATER, FIRST_DAY, KNOWN_AS, calendarDay, dateOf, inPool, keyOfDay, nextBird, numberOn, pinOf, poolOf, puzzleNumber,
   schedule, scheduleKey,
 } from './daily-schedule'
 
@@ -76,8 +76,21 @@ describe('daily schedule: which day it is', () => {
   it('reads the browser\'s own clock when no zone is given, and knows its next midnight', () => {
     const now = new Date(2027, 4, 17, 21, 40)
     expect(calendarDay(now)).toEqual({ year: 2027, month: 5, day: 17 })
-    expect(nextMidnight(now)).toEqual(new Date(2027, 4, 18))
-    expect(nextMidnight(new Date(2027, 11, 31, 23, 59, 59))).toEqual(new Date(2028, 0, 1))
+    expect(nextBird(now)).toEqual(new Date(2027, 4, 18))
+    expect(nextBird(new Date(2027, 11, 31, 23, 59, 59))).toEqual(new Date(2028, 0, 1))
+  })
+
+  // A clock before the first day shows No. 1, and so does the first day. The midnight between
+  // them brings no new bird, so the countdown does not promise one: it runs to the first day's end.
+  it('brings the next bird at the end of the first day for a clock that is before it', () => {
+    const second = new Date(2026, 11, 6)
+    expect(nextBird(new Date(2026, 11, 4, 23, 56))).toEqual(second)
+    expect(nextBird(new Date(2026, 10, 20, 8))).toEqual(second)
+    // On the first day itself, and from then on, it is the visitor's next midnight.
+    expect(nextBird(new Date(2026, 11, 5, 0, 2))).toEqual(second)
+    expect(nextBird(new Date(2026, 11, 6, 0, 0))).toEqual(new Date(2026, 11, 7))
+    for (const now of [new Date(2026, 11, 4, 23, 56), new Date(2026, 11, 5, 12), new Date(2026, 11, 6, 12), new Date(2028, 1, 29, 12)])
+      expect(puzzleNumber(nextBird(now))).toBe(puzzleNumber(now) + 1)
   })
 
   // The specs run in one time zone, often UTC, where the visitor's date and the UTC date are the
