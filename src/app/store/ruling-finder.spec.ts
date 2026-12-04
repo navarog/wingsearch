@@ -2,7 +2,8 @@ import { appReducer, initialState } from './app.reducer'
 import * as appActions from './app.actions'
 import { BirdCard, BonusCard } from './app.interfaces'
 import {
-    buildRulingFinder, cardName, rulingFinder, tokens, CLOSE_LIMIT, NEAREST_LIMIT, RulingEntry, RulingSearchResult
+    buildRulingFinder, cardName, rulingFinder, tokens, CLOSE_LIMIT, NAMED_BOOST, NAMED_GENERAL_BOOST, NEAREST_LIMIT,
+    RulingEntry, RulingSearchResult
 } from './ruling-finder'
 import Fixture from './ruling-finder.fixture.json'
 import DeJson from '../../assets/data/i18n/de.json'
@@ -144,14 +145,72 @@ describe('the rulings a rules question finds', () => {
             })
         })
 
+        // The fixture's questions are short and say little besides the card and the point, so word
+        // matching alone already gets them right. A player's question is rarely that tidy: it tells
+        // the whole turn, and the words of the telling match other cards' rulings better than the
+        // named card's. These three do that to every card that has rulings of its own (284). Without
+        // the named-card boost one of its rulings is first for 163, 153 and 65 of them.
+        describe('and is mostly about something else', () => {
+            const telling: [string, (name: string) => string, number, number][] = [
+                ['a turn', name => `In our last game someone played ${name} and then gained food from the birdfeeder `
+                    + 'and laid eggs on another bird in the same turn. Was that allowed?', 281, 281],
+                ['scoring', name => `Quick question about ${name}: when the round ends, do the cards tucked under a bird `
+                    + 'and the food cached on it score points?', 281, 283],
+                ['activation', name => `My friend says the power of ${name} can be used twice when the action cube moves `
+                    + 'along the row and passes it. Is he right?', 247, 273],
+            ]
+            const own = new Map<number, Set<number>>()
+            finder.entries.filter(entry => !entry.general).forEach(entry => entry.cards.forEach(card =>
+                own.set(card.id, (own.get(card.id) || new Set<number>()).add(entry.key))))
+            const cards: (BirdCard | BonusCard)[] = [...birds, ...bonuses].filter(card => own.has(card.id))
+
+            it('has 284 cards to ask about', () => {
+                expect(cards.length).toBe(284)
+            })
+
+            telling.forEach(([what, question, first, three]) => {
+                it(`puts a ruling of the named card first for at least ${first}, and among the first three for ${three}: ${what}`, () => {
+                    const ranks = cards.map(card => {
+                        const hits = finder.rank(question(cardName(card).replace(/\[[^\]]*\]\s*/g, ''))).hits
+                        return hits.findIndex(hit => own.get(card.id).has(hit.entry.key))
+                    })
+                    expect(ranks.filter(rank => rank === 0).length).toBeGreaterThanOrEqual(first)
+                    expect(ranks.filter(rank => rank >= 0 && rank < 3).length).toBeGreaterThanOrEqual(three)
+                })
+            })
+        })
+
+        it('adds the same to every ruling written about the named card, whatever its words', () => {
+            const avocet = finder.namedIn('American Avocet')[0]
+            const withName = finder.rank('Does the American Avocet trigger at the end of the round?').hits
+            const without = finder.rank('Does it trigger at the end of the round?').hits
+            const ownRulings = finder.entries.filter(entry => !entry.general && entry.cards.some(card => card.id === avocet.id))
+
+            expect(ownRulings.length).toBeGreaterThan(0)
+            ownRulings.forEach(entry => {
+                const scored = withName.find(hit => hit.entry.key === entry.key)
+                const plain = without.find(hit => hit.entry.key === entry.key)
+                // The name's own words count as well, which is why this is "at least".
+                expect(scored.score - (plain ? plain.score : 0)).withContext(entry.id).toBeGreaterThanOrEqual(NAMED_BOOST)
+            })
+        })
+
         it('moves a general ruling on that card\'s page up, and counts the card\'s name as held', () => {
-            // "Action" is a general ruling on American Avocet's page; its text does not name the card.
+            const avocet = finder.namedIn('American Avocet')[0]
+            const onPage = (entry: RulingEntry) => entry.cards.some(card => card.id === avocet.id)
+            // Most general rulings do not name the cards they reach, so the name adds no words to them.
+            const unnamed = (entry: RulingEntry) => entry.general && !/american|avocet/i.test(entry.name + entry.text)
             const withName = finder.rank('Can the American Avocet lay an egg on another player\'s bird?').hits
-                .find(hit => hit.entry.general && hit.entry.name === 'Action')
             const without = finder.rank('Can it lay an egg on another player\'s bird?').hits
-                .find(hit => hit.entry.general && hit.entry.name === 'Action')
-            expect(withName.score).toBeGreaterThan(without.score)
-            expect(withName.coverage).toBe(1)
+            const same = (hit: { entry: RulingEntry }) => without.find(other => other.entry.key === hit.entry.key)
+
+            const general = withName.find(hit => unnamed(hit.entry) && onPage(hit.entry))
+            expect(general.score - same(general).score).toBeCloseTo(NAMED_GENERAL_BOOST, 6)
+            expect(general.coverage).toBeGreaterThanOrEqual(same(general).coverage)
+
+            const elsewhere = withName.find(hit => unnamed(hit.entry) && !onPage(hit.entry))
+            expect(elsewhere.score).toBeCloseTo(same(elsewhere).score, 6)
+            expect(elsewhere.coverage).toBeLessThan(same(elsewhere).coverage)
         })
     })
 
