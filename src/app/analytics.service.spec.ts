@@ -456,6 +456,24 @@ describe('AnalyticsService', () => {
       analytics.sendEvent('Scroll cards', {})
       expect(win.dataLayer).toBeUndefined()
     })
+
+    // A script reads the page a visitor came from by itself wherever it reports one on its own, so
+    // ViewAddressService asks before it lets a script hear of a page shown again.
+    it('is known to be a view of this site, or not, whatever the visitor answered', () => {
+      const analytics = TestBed.inject(AnalyticsService)
+      for (const [address, held] of [
+        [`${site}/?find=tuck&rulings=on`, true],
+        [`${site}/card/270?utm_source=newsletter&nest=bowl`, true],
+        [`${site}/card/3`, false],
+        [`${site}/?utm_source=newsletter`, false],
+        ['https://www.example.org/?find=heron&nest=bowl', false],
+        ['', false],
+      ] as [string, boolean][]) {
+        cameFrom(address)
+        expect(analytics.cameFromView()).withContext(address).toBe(held)
+      }
+      expect(win.dataLayer).toBeUndefined()
+    })
   })
 
   describe('preferences', () => {

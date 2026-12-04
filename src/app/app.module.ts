@@ -1,3 +1,4 @@
+import { PlatformLocation } from '@angular/common'
 import { BrowserModule } from '@angular/platform-browser'
 import { ReactiveFormsModule, FormsModule } from '@angular/forms'
 import { provideHttpClient } from '@angular/common/http'
@@ -53,6 +54,7 @@ import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
 import { LenientUrlSerializer, ViewUrlStrategy } from './view-url-strategy'
+import { SitePlatformLocation } from './browser-history'
 
 @NgModule({
   declarations: [
@@ -119,6 +121,9 @@ import { LenientUrlSerializer, ViewUrlStrategy } from './view-url-strategy'
     { provide: UrlHandlingStrategy, useClass: ViewUrlStrategy },
     // A card's address is still the card's when the query string after it is broken.
     { provide: UrlSerializer, useClass: LenientUrlSerializer },
+    // The router writes its addresses with the browser's own history functions, and hears Back and
+    // Forward before any script the page loads later.
+    { provide: PlatformLocation, useClass: SitePlatformLocation },
   ],
   bootstrap: [AppComponent]
   // `entryComponents` was removed with ViewEngine: Ivy resolves dialog components from the

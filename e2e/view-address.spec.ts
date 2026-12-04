@@ -435,19 +435,28 @@ test.describe('the language', () => {
 test.describe('what Analytics is told', () => {
   const TAG = 'https://www.googletagmanager.com/gtag/js?id=G-G2MRDF5R18'
 
-  // Runs in the page in place of gtag.js: takes the commands the site queued and queues from then
-  // on, and sends a hit for every page view and event. It also stands where a tag that follows the
-  // history would stand, and reports every address a wrapped history function is handed. And it
-  // does what the tag does for a property with "Site search" switched on: when it starts it looks
-  // in the address bar itself, whatever page address it was given, for the names Google reads as
-  // a search, and reports what it finds as a search term. Its hits name a property that does not
-  // exist, so one that got past the route below would count nowhere.
+  // Runs in the page in place of gtag.js, and learns of the page in each way Google's tag can:
+  // - It takes the commands the site queued and queues from then on, and sends a hit for every
+  //   page view and event, with the page address and the referrer it was given, or else the ones
+  //   it reads itself.
+  // - As the tag does for a property with "Site search" switched on, it looks in the address bar
+  //   itself when it starts, whatever page address it was given, for the names Google reads as a
+  //   search, and reports what it finds as a search term.
+  // - As the tag does for a property that counts changes of the address as page views, it
+  //   remembers the address bar when it starts, wraps the two history functions, and listens for
+  //   Back and Forward and for a change of the fragment, in the plain way the tag listens. After
+  //   a wrapped call and on each of those events it reports a page view of the address bar as it
+  //   is then, with the address it knew before as the page the visitor came from.
+  // - As the tag can, it reports a page view when the browser shows the page again from its
+  //   back/forward cache: the address bar, and the referrer as the browser has it.
+  // Each hit of the last two kinds says in `ep.heard` how the stand-in heard of the change. Its hits
+  // name a property that does not exist, so one that got past the route below would count nowhere.
   const STAND_IN = `(() => {
     const given = {}
-    const send = (name, extra) => {
-      const address = 'page_location' in given ? given.page_location
+    const send = (name, extra, address, cameFrom) => {
+      if (address === undefined) address = 'page_location' in given ? given.page_location
         : location.protocol + '//' + location.hostname + location.pathname + location.search
-      const cameFrom = 'page_referrer' in given ? given.page_referrer : document.referrer
+      if (cameFrom === undefined) cameFrom = 'page_referrer' in given ? given.page_referrer : document.referrer
       const hit = new URLSearchParams({ v: '2', tid: 'G-STANDIN000', en: name, dl: address, dr: cameFrom, dt: document.title,
         ul: given.site_language || '', ...extra })
       fetch('https://www.google-analytics.com/g/collect?' + hit, { method: 'POST', mode: 'no-cors', keepalive: true }).catch(() => {})
@@ -471,13 +480,24 @@ test.describe('what Analytics is told', () => {
     queue.forEach(run)
     const push = queue.push.bind(queue)
     queue.push = (...commands) => { commands.forEach(run); return push(...commands) }
+    let known = location.href
+    const moved = how => {
+      const now = location.href
+      send('page_view', { 'ep.heard': how }, now, known)
+      known = now
+    }
     for (const method of ['pushState', 'replaceState']) {
       const original = history[method]
-      history[method] = function (state, unused, url) {
-        send('history', { 'ep.method': method, 'ep.url': String(url) })
-        return original.apply(this, arguments)
+      history[method] = function () {
+        original.apply(this, arguments)
+        moved(method)
       }
     }
+    window.addEventListener('popstate', () => moved('popstate'))
+    window.addEventListener('hashchange', () => moved('hashchange'))
+    window.addEventListener('pageshow', event => {
+      if (event.persisted) send('page_view', { 'ep.heard': 'bfcache' }, location.href, document.referrer)
+    })
   })()`
 
   interface Told {
@@ -539,7 +559,7 @@ test.describe('what Analytics is told', () => {
       expect(referrer, 'the Referer header of a request to an analytics host').not.toContain('?')
     }
     for (const hit of told.hits) {
-      const name = `${hit.get('en')} ${hit.get('ep.method') || ''}`
+      const name = `${hit.get('en')} ${hit.get('ep.heard') || ''}`
       for (const [key, value] of hit) {
         expect(value, `${name}: ${key}`).not.toMatch(VIEW)
       }
@@ -547,6 +567,65 @@ test.describe('what Analytics is told', () => {
   }
 
   const events = (told: Told) => told.hits.map(hit => hit.get('en'))
+
+  /** The changes of the address the stand-in heard of by itself: how it heard, and the address it then read. */
+  const heard = (hits: URLSearchParams[]) => hits.filter(hit => hit.get('ep.heard')).map(hit => `${hit.get('ep.heard')} ${hit.get('dl')}`)
+
+  /** The browser shows the page again from its back/forward cache: here the event alone, sent by hand. */
+  const shownAgain = (page: Page) => page.evaluate(() => {
+    window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }))
+    return location.search
+  })
+
+  /**
+   * The control every test here ends with: a stand-in that stays silent proves nothing. The visitor,
+   * with Accept stored, opens an address that has both a search under one of Google's names and a
+   * view, and the test itself then writes to the history through the function the stand-in wrapped.
+   * The stand-in reports the search it read in the address bar, and after the write a page view with
+   * the address it started with, view included, as the page before: what the site's own writes would
+   * bring if they went the same way.
+   */
+  async function speaks(told: Told, baseURL: string) {
+    await told.context.clearCookies()
+    await told.context.addCookies([{ name: 'consent', value: 'granted', url: baseURL }])
+    const from = told.hits.length
+    const since = () => told.hits.slice(from)
+    await told.page.goto('./?q=boat&find=heron')
+    await settled(told.page, '?q=boat&find=heron')
+    await expect.poll(() => since().map(hit => hit.get('ep.search_term')).filter(term => term !== null), 'the search the stand-in read')
+      .toEqual(['boat'])
+    const start = told.page.url()
+    await told.page.evaluate(() => history.pushState(null, '', '?seen=yes'))
+    await expect.poll(() => since().filter(hit => hit.get('ep.heard')).map(hit => [hit.get('ep.heard'), hit.get('dl'), hit.get('dr')]),
+      'the write the stand-in heard').toEqual([['pushState', new URL('?seen=yes', start).href, start]])
+  }
+
+  // The stand-in's ears, tried on a page of the site's host that is not the site: nothing there
+  // ends an event or writes with other functions, so each way it can hear of a change is heard.
+  test('is heard by the stand-in in every way a tag can hear, on a page where the site is not in the way', async ({ browser, baseURL }) => {
+    const told = await visitor(browser, baseURL)
+    await told.page.goto('./robots.txt')
+    const start = told.page.url()
+    await told.page.evaluate(STAND_IN)
+    await told.page.evaluate(() => history.pushState(null, '', '?find=heron'))
+    await told.page.evaluate(() => history.replaceState(null, '', '?find=owl'))
+    await told.page.goBack()
+    await expect.poll(() => told.page.url()).toBe(start)
+    await told.page.evaluate(() => { location.hash = 'top' })
+    await told.page.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })))
+
+    await expect.poll(() => told.hits.length).toBe(6)
+    expect(told.hits.map(hit => [hit.get('ep.heard'), hit.get('dl'), hit.get('dr')])).toEqual([
+      ['pushState', `${start}?find=heron`, start],
+      ['replaceState', `${start}?find=owl`, `${start}?find=heron`],
+      ['popstate', start, `${start}?find=owl`],
+      // A change of the fragment is both to a browser: a step in the history and a new fragment.
+      ['popstate', `${start}#top`, start],
+      ['hashchange', `${start}#top`, `${start}#top`],
+      ['bfcache', `${start}#top`, ''],
+    ])
+    await leave(told)
+  })
 
   test('is nothing at all before a choice and after Decline, whatever the address holds', async ({ browser, baseURL }) => {
     const told = await visitor(browser, baseURL)
@@ -567,10 +646,11 @@ test.describe('what Analytics is told', () => {
     await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none')
     await told.page.waitForLoadState('networkidle')
     expect(told.attempts).toEqual([])
+    await speaks(told, baseURL)
     await leave(told)
   })
 
-  test('after Accept on a filtered view has no view in it: the page view, the events, a card, Back and Forward',
+  test('after Accept on a filtered view has no view in it: the page view, the events, a card, Back and Forward, a page shown again',
     async ({ browser, baseURL }) => {
       const told = await visitor(browser, baseURL)
       const site = `${new URL(baseURL).protocol}//${new URL(baseURL).hostname}/wingsearch/`
@@ -600,18 +680,26 @@ test.describe('what Analytics is told', () => {
       await told.page.goBack()
       await settled(told.page, '?find=osprey&food=fish')
       await told.page.goForward()
+      await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none')
+      // The page is shown again from the back/forward cache: the address has no view while the
+      // scripts of the page hear of it, and has it back right after.
+      expect(await shownAgain(told.page), 'the query string while the event was passed round').toBe('')
+      await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none')
+      // A change of the fragment, which a visitor can make by hand.
+      await told.page.evaluate(() => { location.hash = 'top' })
+      await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none#top')
       await toggle(told.page, 'ground')
       await expect.poll(() => events(told).filter(name => name === 'Toggle nest').length).toBe(2)
 
       expectNoView(told)
       for (const hit of told.hits) expect(new URL(hit.get('dl')).search, `${hit.get('en')}: the page address`).toBe('')
-      // The router's own addresses did pass through the history functions a tag could watch, as
-      // they always have; the view never did.
-      const watched = told.hits.filter(hit => hit.get('en') === 'history').map(hit => hit.get('ep.url'))
-      expect(watched).toContain(`/wingsearch/card/${OSPREY.id}`)
-      expect(watched.filter(url => url.includes('?'))).toEqual([])
+      // Of all those changes of the address the stand-in heard of one by itself, the page shown
+      // again, and read the plain address then. The site's own writes, the router's among them, do
+      // not pass through the functions it wrapped, and Back, Forward and the fragment end at the site.
+      expect(heard(told.hits)).toEqual([`bfcache ${new URL(baseURL).origin}/wingsearch/`])
       // The address each event was sent from is the one it would have had before: the list's.
       expect(told.hits.filter(hit => hit.get('en') === 'Toggle nest').map(hit => hit.get('dl'))).toEqual([site, site])
+      await speaks(told, baseURL)
       await leave(told)
     })
 
@@ -625,14 +713,31 @@ test.describe('what Analytics is told', () => {
     // The card's address, with the campaign tag a link may carry and nothing of the view.
     expect(told.hits.find(hit => hit.get('en') === 'page_view').get('dl')).toBe(`${site}card/${OSPREY.id}?utm_source=test`)
 
+    // The stand-in started with the view in the address bar. Closing the card is a write of the
+    // router's, and Back and Forward cross the card.
     await dialog(told.page).getByRole('button', { name: 'Close' }).click()
     await settled(told.page, '?find=osprey&habitat=wetland')
+    await told.page.goBack()
+    await settled(told.page, `card/${OSPREY.id}?utm_source=test&find=osprey&habitat=wetland`)
+    await expect(dialog(told.page)).toHaveCount(1)
+    await told.page.goForward()
+    await settled(told.page, '?find=osprey&habitat=wetland')
+    await expect(dialog(told.page)).toHaveCount(0)
     await openFilters(told.page)
     await toggle(told.page, 'brown power')
     await expect.poll(() => events(told)).toContain('Toggle power')
+    expect(told.hits.find(hit => hit.get('en') === 'Toggle power').get('dl')).toBe(site)
+    // A reload: the stand-in starts again, on the filtered list this time (which is empty now: the
+    // Osprey's power is brown).
+    await told.page.reload()
+    await expect.poll(() => address(told.page)).toMatch(/^\?find=osprey&habitat=wetland&power=[a-z,]+$/)
+    await expect.poll(() => events(told).filter(name => name === 'page_view').length).toBe(2)
 
     expectNoView(told)
-    expect(told.hits.find(hit => hit.get('en') === 'Toggle power').get('dl')).toBe(site)
+    expect(heard(told.hits), 'changes of the address the stand-in heard of by itself').toEqual([])
+    expect(told.hits.filter(hit => hit.get('en') === 'page_view').map(hit => hit.get('dl')))
+      .toEqual([`${site}card/${OSPREY.id}?utm_source=test`, site])
+    await speaks(told, baseURL)
     await leave(told)
   })
 
@@ -659,10 +764,20 @@ test.describe('what Analytics is told', () => {
       await tab.reload()
       await expect(dialog(tab)).toHaveCount(1)
       await expect.poll(() => pageViews().length).toBe(2)
+      // The tab is shown again from the back/forward cache. A tag names the page the visitor first
+      // came from with the page view it sends then, and reads it from the browser, where it is
+      // the filtered list: so the scripts of the page do not hear of it at all.
+      await shownAgain(tab)
+      await dialog(tab).getByRole('button', { name: 'Close' }).click()
+      await openFilters(tab)
+      await toggle(tab, 'bowl')
+      await expect.poll(() => events(told)).toContain('Toggle nest')
 
       expectNoView(told)
+      expect(heard(told.hits), 'changes of the address the stand-in heard of by itself').toEqual([])
       // What the tag is told is what it read before the view was kept in the address: the list's own address.
       expect(pageViews().map(hit => hit.get('dr'))).toEqual([list, list])
+      await speaks(told, baseURL)
       await leave(told)
     })
 
@@ -681,6 +796,7 @@ test.describe('what Analytics is told', () => {
       .filter((command: unknown[]) => command[0] === 'set').map((command: unknown[]) => JSON.stringify(command.slice(1))))
     expect(commands.slice(0, 3)).toEqual(['js', 'set', 'config'])
     expect(set).toEqual(['[{"site_language":"en"}]'])
+    await speaks(told, baseURL)
     await leave(told)
   })
 })

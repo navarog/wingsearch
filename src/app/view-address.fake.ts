@@ -10,6 +10,7 @@ export class FakeAddressBar implements AddressBar {
   /** Every write, in order: how it was written and what. */
   writes: ['push' | 'replace', string][] = []
   private listeners: (() => void)[] = []
+  private shown: (() => boolean)[] = []
 
   constructor(search = '') {
     this.entries = [search]
@@ -29,6 +30,18 @@ export class FakeAddressBar implements AddressBar {
 
   onBack(listener: () => void) {
     this.listeners.push(listener)
+  }
+
+  onShownAgain(listener: () => boolean) {
+    this.shown.push(listener)
+  }
+
+  /**
+   * The browser shows the page again as it was left. Answers what a script that listens after the
+   * site finds in the address bar at that moment, or null when the event did not reach it.
+   */
+  shownAgain(): string | null {
+    return this.shown.every(listener => listener()) ? this.search() : null
   }
 
   back() {

@@ -1,4 +1,4 @@
-import { TestBed } from '@angular/core/testing'
+import { TestBed, fakeAsync, tick } from '@angular/core/testing'
 import { DefaultUrlSerializer, NavigationEnd, NavigationSkipped, NavigationStart, Router } from '@angular/router'
 import { Subject } from 'rxjs'
 import { AnalyticsService } from './analytics.service'
@@ -46,7 +46,8 @@ describe('ViewAddressService', () => {
   beforeEach(() => {
     cookieJar = {}
     routerEvents = new Subject()
-    analytics = jasmine.createSpyObj('AnalyticsService', ['pageAddress'])
+    analytics = jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'cameFromView'])
+    analytics.cameFromView.and.returnValue(false)
   })
 
   describe('opening the page', () => {
@@ -393,6 +394,85 @@ describe('ViewAddressService', () => {
 
       expect(analytics.pageAddress).toHaveBeenCalledOnceWith()
     })
+  })
+
+  // The visitor went to another site and came Back, and the browser had kept the page (its
+  // back/forward cache). Scripts on the page are told, and a tag may report a page view of the
+  // address bar as it is at that moment, whatever page address it was given.
+  describe('a page the browser shows again as it was left', () => {
+    it('has no view in its address while other scripts hear of it, and has it back right after', fakeAsync(() => {
+      const address = open('?utm_source=newsletter')
+      address.show(changed(address, view => view.query.main = 'heron'))
+      address.show(changed(address, view => view.query.fanArt = true))
+      const entries = bar.entries.length
+
+      expect(bar.shownAgain()).toBe('?utm_source=newsletter')
+      tick()
+
+      expect(bar.search()).toBe('?utm_source=newsletter&find=heron&fanart=on')
+      expect(address.current.query.main).toBe('heron')
+      expect(bar.entries.length).withContext('no step is added for it').toBe(entries)
+      expect(bar.writes.slice(-2)).toEqual([
+        ['replace', '?utm_source=newsletter'], ['replace', '?utm_source=newsletter&find=heron&fanart=on'],
+      ])
+    }))
+
+    it('is left as it is when its address holds no view', fakeAsync(() => {
+      open('?utm_source=newsletter')
+
+      expect(bar.shownAgain()).toBe('?utm_source=newsletter')
+      tick()
+
+      expect(bar.writes).toEqual([])
+    }))
+
+    it('is kept from the other scripts when the browser refuses to change the address', fakeAsync(() => {
+      const address = open()
+      address.show(changed(address, view => view.query.fanArt = true))
+      spyOn(bar, 'write').and.throwError('The operation is insecure.')
+
+      expect(bar.shownAgain()).toBeNull()
+      tick()
+
+      expect(bar.search()).toBe('?fanart=on')
+    }))
+
+    it('is kept from them when the browser drops the change without a word', fakeAsync(() => {
+      const address = open()
+      address.show(changed(address, view => view.query.fanArt = true))
+      spyOn(bar, 'write')
+
+      expect(bar.shownAgain()).toBeNull()
+      tick()
+
+      expect(bar.search()).toBe('?fanart=on')
+    }))
+
+    // A tag names the page the visitor first came from with such a page view, and reads it from
+    // the browser: a card opened in a new tab from a filtered list came from that list.
+    it('is kept from them when the page the visitor first came from is a view of this site', fakeAsync(() => {
+      const address = open()
+      analytics.cameFromView.and.returnValue(true)
+
+      expect(bar.shownAgain()).withContext('at the plain address').toBeNull()
+
+      address.show(changed(address, view => view.query.fanArt = true))
+      expect(bar.shownAgain()).withContext('at a view').toBeNull()
+      tick()
+
+      expect(bar.writes).withContext('the address is not touched for it').toEqual([['push', '?fanart=on']])
+    }))
+
+    it('ends a run of typing: the next letter is a new entry', fakeAsync(() => {
+      const address = open()
+      address.show(changed(address, view => view.query.main = 'he'))
+      address.show(changed(address, view => view.query.main = 'her'))
+      bar.shownAgain()
+      tick()
+      address.show(changed(address, view => view.query.main = 'hero'))
+
+      expect(bar.entries).toEqual(['', '?find=her', '?find=hero'])
+    }))
   })
 })
 

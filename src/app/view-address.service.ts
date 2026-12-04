@@ -3,15 +3,9 @@ import { NavigationCancel, NavigationEnd, NavigationError, NavigationSkipped, Ro
 import { Subject } from 'rxjs'
 import { filter } from 'rxjs/operators'
 import { AnalyticsService } from './analytics.service'
+import { onBackOrForward, onShownAgain, ownHistory } from './browser-history'
 import { CookiesService } from './cookies.service'
-import { AddressView, Home, changedFields, fromParams, searchWithView, toParams } from './store/view-address'
-
-// The browser's own two functions, taken when this file is first run: before any script the page
-// loads later (the Analytics tag, after Accept) could have put its own in their place. The view is
-// written to the address through these and through nothing else, so a script that watches
-// `history.pushState` is never handed a view.
-const pushState = history.pushState
-const replaceState = history.replaceState
+import { AddressView, Home, changedFields, fromParams, searchWithView, searchWithoutView, toParams } from './store/view-address'
 
 /** The address bar, as far as the view needs it. A token so that specs can put a fake in its place. */
 export interface AddressBar {
@@ -19,8 +13,13 @@ export interface AddressBar {
   search(): string
   /** Puts `search` in the address: as a new history entry, or in place of the current one. */
   write(search: string, how: 'push' | 'replace'): void
-  /** Calls `listener` when the visitor has gone Back or Forward. */
+  /** Calls `listener` when the visitor has gone Back or Forward. No other script hears of it afterwards. */
   onBack(listener: () => void): void
+  /**
+   * Calls `listener` when the browser shows the page again as the visitor left it, before any other
+   * script hears of it. The others hear of it only if the listener answers true.
+   */
+  onShownAgain(listener: () => boolean): void
 }
 
 export const ADDRESS_BAR = new InjectionToken<AddressBar>('ADDRESS_BAR', {
@@ -29,13 +28,16 @@ export const ADDRESS_BAR = new InjectionToken<AddressBar>('ADDRESS_BAR', {
     search: () => location.search,
     write: (search, how) => {
       const url = location.pathname + search + location.hash
+      // Written with the browser's own functions (ownHistory), so a script that has wrapped the two
+      // on `history` is never called with a view in the address bar.
       if (how === 'push')
-        pushState.call(history, null, '', url)
+        ownHistory.push(null, url)
       else
         // The router keeps its own state on every entry it made.
-        replaceState.call(history, history.state, '', url)
+        ownHistory.replace(history.state, url)
     },
-    onBack: listener => window.addEventListener('popstate', listener),
+    onBack: listener => onBackOrForward(window, listener),
+    onShownAgain: listener => onShownAgain(window, listener),
   }),
 })
 
@@ -57,6 +59,11 @@ const copy = (view: AddressView): AddressView => structuredClone(view)
  *   `/` without it; after every navigation the view is put back on the entry the router made.
  * - **A visitor's own sets and language** (`home`) are what the plain address shows. They change only
  *   when the visitor changes them; a link's sets and language last for the views that say them.
+ * - **Other scripts.** A script on the page (the Analytics tag, after Accept) can follow the address:
+ *   it can wrap the history functions, listen for Back and Forward, and read the address bar when the
+ *   browser shows the page again as it was left. None of the three shows it a view: the site writes
+ *   with the browser's own functions, Back and Forward end here, and the address is without the view
+ *   while a page that is shown again is announced (`browser-history.ts`).
  */
 @Injectable({
   providedIn: 'root'
@@ -97,7 +104,10 @@ export class ViewAddressService {
   readonly moved = this.movedTo.asObservable()
 
   constructor() {
+    // This service is built while the page starts, after the router and before a tag can be on the
+    // page, so Back and Forward reach the router, then this, and nothing after it.
     this.bar.onBack(() => this.read())
+    this.bar.onShownAgain(() => this.shownAgain())
     // However a navigation ended, the router may have written its own address over the entry.
     this.router.events
       .pipe(filter(event => event instanceof NavigationEnd || event instanceof NavigationCancel
@@ -142,6 +152,35 @@ export class ViewAddressService {
     this.analytics.pageAddress()
     if (changedFields(before, this.view).length)
       this.movedTo.next(this.current)
+  }
+
+  /**
+   * The browser shows the page again as the visitor left it: they went to another site and came
+   * Back, and the browser had kept the page. A script on the page hears of that, and a tag may
+   * report a page view of the address bar as it is at that moment, with the page the visitor first
+   * came from. So the address is without the view while the others hear of it, and has it back right
+   * after. Answers false when they must not hear of it at all: the browser would not change the
+   * address, or the page the visitor first came from is a view of this site, which nothing can take
+   * out of what the browser tells a script.
+   */
+  private shownAgain(): boolean {
+    this.lastControl = null
+    if (this.analytics.cameFromView())
+      return false
+    const search = this.bar.search()
+    const plain = searchWithoutView(search)
+    if (plain === search)
+      return true
+    try {
+      this.bar.write(plain, 'replace')
+    } catch {
+      // Refused, as in write() below.
+    }
+    // A browser may also drop the change without a word.
+    if (this.bar.search() !== plain)
+      return false
+    setTimeout(() => this.write('replace'))
+    return true
   }
 
   private write(how: 'push' | 'replace') {

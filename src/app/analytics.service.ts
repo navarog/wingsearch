@@ -130,16 +130,33 @@ export class AnalyticsService {
    * nothing is pushed.
    */
   private pageReferrer() {
+    const withoutView = this.referrerWithoutView()
+    if (withoutView !== null)
+      this.gtag('set', 'page_referrer', withoutView)
+  }
+
+  /**
+   * Whether the page the visitor came from is an address of this site with anything of the view in
+   * it. A script reads that address from the browser whatever it is given here, so where a script
+   * would report it by itself (a page shown again from the back/forward cache), ViewAddressService
+   * asks.
+   */
+  cameFromView(): boolean {
+    return this.referrerWithoutView() !== null
+  }
+
+  /** The referrer without the view, when it is an address of this site that holds one; null otherwise. */
+  private referrerWithoutView(): string | null {
     let from: URL
     try {
       from = new URL(this.document.referrer)
     } catch {
-      return
+      return null
     }
     const own = searchWithoutView(from.search)
     if (from.origin !== this.document.location.origin || !from.pathname.startsWith(this.basePath()) || own === from.search)
-      return
-    this.gtag('set', 'page_referrer', `${from.origin}${from.pathname}${own}`)
+      return null
+    return `${from.origin}${from.pathname}${own}`
   }
 
   /**
