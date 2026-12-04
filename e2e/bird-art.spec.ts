@@ -6,7 +6,7 @@ import { AddressInfo } from 'node:net'
 import { tmpdir } from 'node:os'
 import { join, relative, resolve } from 'node:path'
 import { crc32 } from 'node:zlib'
-import { Page } from '@playwright/test'
+import { Page, chromium } from '@playwright/test'
 import { test, expect } from './fixtures'
 
 // scripts/bird-art/bird-art.mjs is the maintainer's tool for a bird picture a player sent: it
@@ -207,6 +207,11 @@ function withChunks(png: Buffer, chunks: [string, string][]) {
   })
   return Buffer.concat([png.subarray(0, 33), ...made, png.subarray(33)])
 }
+
+/** One process of the script's browser, as the machine lists it. */
+interface Seen { type: string, unconfined: boolean, seccomp: string | null }
+/** One check: how it ended, how often and where it said the browser was not confined, and the browser it had open. */
+interface Opened { code: number, said: number, last: boolean, sandboxed: boolean, seen: Seen[] }
 
 const near = (pixel: number[], colour: number[], within = 14) =>
   colour.every((value, channel) => Math.abs(pixel[channel] - value) <= within)
@@ -791,6 +796,88 @@ test('a card prints over its bird picture where the import script says it does',
     expect(measured.size).toBe(`${Math.round(window.art.size * 100)}% auto`)
     expect(measured.position).toBe(`${window.art.x * 100}% ${window.art.y * 100}%`)
     // Half a percent of the card: two pixels of the 400 a panel's card is wide.
+  test('the browser that reads a picture is in Chromium\'s sandbox where that starts; where not, the command says so', async ({ page }) => {
+    test.skip(process.platform === 'win32', 'reads the machine\'s list of processes with ps')
+    // Whether the sandbox starts on this machine at all, found out without the script.
+    const starts = await chromium.launch({ chromiumSandbox: true }).then(async browser => {
+      try {
+        return await (await browser.newPage()).evaluate(() => true)
+      } finally {
+        await browser.close()
+      }
+    }, () => false)
+
+    await inPlace(async place => {
+      const picture = await draw(page, place, 'picture.png')
+      // Two checks in a process of their own: one with the browser as the script opens it, one
+      // with the browser opened without its sandbox. While each is open, the browser's processes
+      // are read from the machine's list: every process that descends from this one.
+      const { runs, line }: { runs: Opened[], line: string } = beside(`
+        import { execFileSync } from 'node:child_process'
+        import { readFileSync } from 'node:fs'
+        import { NO_SANDBOX, run } from './scripts/bird-art/bird-art.mjs'
+        import { openCodec } from './scripts/bird-art/browser.mjs'
+        const [picture, body, checkout] = process.argv.slice(1)
+        function processes() {
+          const listed = execFileSync('ps', ['-e', '-ww', '-o', 'pid=,ppid=,args='], { encoding: 'utf8', maxBuffer: 1 << 28 })
+          const all = listed.split('\\n').map(text => /^\\s*(\\d+)\\s+(\\d+)\\s+(.*)$/.exec(text)).filter(Boolean)
+            .map(([, pid, parent, args]) => ({ pid, parent, args }))
+          const under = pid => all.filter(one => one.parent === pid).flatMap(one => [one, ...under(one.pid)])
+          // The browser is the process under this one that was given the rule about host names;
+          // the processes it started are under it, the one that decodes among them.
+          const mine = under(String(process.pid))
+          const browser = mine.find(one => one.args.includes('--host-resolver-rules') && !one.args.includes('--type='))
+          return [browser, ...under(browser.pid)].map(one => {
+            let seccomp = null
+            // Linux's own account of the process: 2 when system calls are filtered, which the sandbox does to a renderer.
+            try { seccomp = /^Seccomp:\\s*(\\d)/m.exec(readFileSync('/proc/' + one.pid + '/status', 'utf8'))?.[1] ?? null } catch {}
+            const type = /--type=([\\w-]+)/.exec(one.args)?.[1] ?? 'browser'
+            return { type, unconfined: one.args.includes('--no-sandbox'), seccomp }
+          })
+        }
+        const runs = []
+        for (const options of [undefined, { sandbox: false }]) {
+          const lines = []
+          let state
+          const code = await run(['check', picture, '--issue-body', body, '--checkout', checkout], {
+            out: text => lines.push(text),
+            open: async () => {
+              const codec = await openCodec(options)
+              state = { sandboxed: codec.sandboxed, seen: processes() }
+              return codec
+            },
+          })
+          runs.push({ code, said: lines.filter(text => text === NO_SANDBOX).length, last: lines.at(-1) === NO_SANDBOX, ...state })
+        }
+        console.log(JSON.stringify({ runs, line: NO_SANDBOX }))`, picture, issue(place), place.checkout)
+
+      const [asOpened, without] = runs
+      for (const one of runs) {
+        expect(one.code).toBe(0)
+        expect(one.seen.map(process => process.type), 'the browser and the process that decodes are among them')
+          .toEqual(expect.arrayContaining(['browser', 'renderer']))
+      }
+      // As the script opens it: in the sandbox exactly where the sandbox starts.
+      expect(asOpened.sandboxed).toBe(starts)
+      expect(asOpened.seen.filter(process => process.unconfined), 'processes started with --no-sandbox')
+        .toEqual(starts ? [] : asOpened.seen)
+      expect([asOpened.said, asOpened.last]).toEqual(starts ? [0, false] : [1, true])
+      if (starts && process.platform === 'linux') {
+        expect(asOpened.seen.filter(process => process.type === 'renderer').map(process => process.seccomp)).toEqual(['2'])
+      }
+      // Opened without it, the browser says so of itself and the command ends on that line, once.
+      expect(without.sandboxed).toBe(false)
+      expect(without.seen.filter(process => !process.unconfined)).toEqual([])
+      expect([without.said, without.last]).toEqual([1, true])
+      expect(line).toMatch(/ran without Chromium's sandbox/)
+
+      // The command as the maintainer runs it says the same as the browser it opened.
+      const ran = await check(place, picture, issue(place))
+      expect(ran.err).toBe('')
+      expect(ran.out.trimEnd().endsWith(line)).toBe(!starts)
+    })
+  })
+
     const same = (found: Box, written: Box, what: string) => {
       for (const side of ['left', 'right', 'top', 'bottom']) {
         // The power runs to the card's lower edge in the script's numbers; the row itself ends above the footer.

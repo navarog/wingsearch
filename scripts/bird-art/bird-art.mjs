@@ -241,8 +241,15 @@ function report(out, title, rows) {
 
 const rowsWith = (rows, verdict) => Object.keys(ROWS).filter(row => rows[row]?.verdict === verdict)
 
-/** Runs one command. Returns the exit code; writes what it has to say through `out`. */
-export async function run(argv, { out = console.log, root: defaultRoot } = {}) {
+/** What a command says after its work when the browser that read the picture was not confined. */
+export const NO_SANDBOX = 'The browser that read the picture ran without Chromium\'s sandbox, which does not start on this machine: '
+  + 'a fault in its decoder would not have been confined.'
+
+/**
+ * Runs one command. Returns the exit code; writes what it has to say through `out`. `open` opens
+ * the browser, for a test that opens it another way.
+ */
+export async function run(argv, { out = console.log, root: defaultRoot, open } = {}) {
   const [command, ...rest] = argv
   const { values: options, positionals } = parseArgs({
     args: rest,
@@ -262,10 +269,11 @@ export async function run(argv, { out = console.log, root: defaultRoot } = {}) {
   // The browser is only opened by the commands that look at a picture, and only once a refusal
   // that needs no picture is out of the way.
   const withCodec = async work => {
-    const { openCodec } = await import('./browser.mjs')
-    const codec = await openCodec()
+    const codec = await (open ?? (await import('./browser.mjs')).openCodec)()
     try {
-      return await work(codec)
+      const code = await work(codec)
+      if (!codec.sandboxed) out(NO_SANDBOX)
+      return code
     } finally {
       await codec.close()
     }

@@ -21,6 +21,13 @@ also needs a build of the site (`npm run build-pages`).
 that no host name resolves, every request a page attempts is refused, and a command fails if one
 was attempted.
 
+**The browser runs in Chromium's sandbox where that starts.** A picture from a stranger is
+decoded by the browser, and the sandbox is what would confine a fault in a decoder: without it,
+such a fault runs as the person at the keyboard. Where the sandbox does not start (as root, in
+most containers, on a system that does not let a program make namespaces of its own) the browser
+is started without it, and `check`, `import` and `preview` end with a line that says so. Read a
+stranger's file on a machine where that line does not appear.
+
 ## One submission
 
 Get the issue's text and the upload yourself; the script never fetches. The address of the upload
@@ -127,6 +134,9 @@ a command. The file is named after the card's id, which comes from the site's ow
   its transparency and nothing else. `test/bird-art.test.mjs` holds every picture of the pack to
   that.
 
+- **The decoder is confined where the system allows it**: see the sandbox, above. The script
+  itself narrows what reaches the decoder (PNG or JPEG by its first bytes, a header it could
+  follow, a size under the limits) and what the decoder can reach (no server).
 ## What is done to the picture
 
 1. A transparent ground is kept. A ground of one plain colour is taken out from the edges inwards,

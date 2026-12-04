@@ -20,9 +20,30 @@ export const QUALITY = 0.85
 
 const NO_HOST = '--host-resolver-rules=MAP * ~NOTFOUND'
 
-async function launch() {
+/**
+ * Starts the browser with Chromium's own sandbox where that starts. Playwright starts Chromium
+ * without it unless asked. No page of this browser can ask a server for anything either way; the
+ * sandbox is what confines a fault in a decoder, which would otherwise run as the person at the
+ * keyboard, on the machine that holds the repository. Where the sandbox does not start (as root,
+ * in most containers, on a system that does not let a program make namespaces of its own) the
+ * browser is started without it, and `sandboxed` says so for the command to print.
+ */
+async function launch(sandbox) {
+  if (sandbox) {
+    let browser
+    try {
+      browser = await chromium.launch({ args: [NO_HOST], chromiumSandbox: true })
+      // A browser that starts and cannot run a page is no use either.
+      const page = await browser.newPage()
+      await page.evaluate('1')
+      await page.close()
+      return { browser, sandboxed: true }
+    } catch {
+      await browser?.close().catch(() => {})
+    }
+  }
   try {
-    return await chromium.launch({ args: [NO_HOST] })
+    return { browser: await chromium.launch({ args: [NO_HOST] }), sandboxed: false }
   } catch (error) {
     throw new Error(`Cannot start Chromium (${error.message.split('\n')[0]}). `
       + 'It is the browser the smoke tests and the build use: npx playwright install chromium')
@@ -80,8 +101,8 @@ async function encodeInPage({ base64, width, height, type, quality }) {
  * lists every request a page tried to make (there should be none), and `close` fails if it is not
  * empty.
  */
-export async function openCodec() {
-  const browser = await launch()
+export async function openCodec({ sandbox = true } = {}) {
+  const { browser, sandboxed } = await launch(sandbox)
   const context = await browser.newContext({ serviceWorkers: 'block', offline: true })
   const attempted = []
   await context.route('**/*', route => {
@@ -93,6 +114,8 @@ export async function openCodec() {
     browser,
     page,
     attempted,
+    /** Whether the browser runs in Chromium's sandbox. `sandbox: false` is for the test of what is said when it does not. */
+    sandboxed,
     /** `bytes` of the given type to pixels, no larger than `box` (WORK unless told otherwise). */
     async decode(bytes, type, box = WORK) {
       return (await this.decodeAll([bytes], type, box))[0]
