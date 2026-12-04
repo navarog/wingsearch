@@ -1,4 +1,5 @@
 import { BrowserContext, Page } from '@playwright/test'
+import { DAILY_TITLE } from '../src/app/daily/daily-route'
 import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuesses } from './daily'
 import { test, expect, tiles, openFilters, SiteGuard } from './fixtures'
 
@@ -214,6 +215,8 @@ test.describe('the daily puzzle', () => {
     const response = await openDaily(page)
     expect(response.status(), 'the answer to /daily without a connection').toBe(200)
     expect(response.fromServiceWorker(), 'answered by the service worker').toBe(true)
+    // The worker answers with the list's page, whose title is the list's; the app puts the puzzle's there.
+    await expect(page).toHaveTitle(DAILY_TITLE)
 
     await guess(page, wrongGuesses(1)[0])
     await guess(page, answerOf()['Common name'])

@@ -1,3 +1,4 @@
+import { Location } from '@angular/common'
 import { TestBed, ComponentFixture } from '@angular/core/testing'
 import { NO_ERRORS_SCHEMA } from '@angular/core'
 import { Title } from '@angular/platform-browser'
@@ -169,5 +170,49 @@ describe('AppComponent', () => {
       expect(isDailyUrl('/card/5')).toBe(false)
       expect(isDailyUrl('/')).toBe(false)
     })
+  })
+})
+
+// A visitor who has the service worker gets the list's page, with the list's title, for every
+// address of the site. So a shell that starts at the puzzle's address sets the puzzle's title
+// itself: no navigation comes to do it, the address is the puzzle's from the start.
+describe('AppComponent, started at an address', () => {
+  afterEach(() => TestBed.inject(Title).setTitle(HOME_TITLE))
+
+  /** Builds the shell with the address already `path` and the tab's title `served`. */
+  function startAt(path: string, served: string) {
+    const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
+    Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
+    TestBed.configureTestingModule({
+      imports: [RouterTestingModule],
+      declarations: [AppComponent],
+      providers: [
+        { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
+        { provide: AnalyticsService, useValue: analytics },
+        { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    TestBed.inject(Title).setTitle(served)
+    TestBed.inject(Location).go(path)
+    const load = spyOn(AppComponent.prototype, 'loadDaily')
+    const fixture = TestBed.createComponent(AppComponent)
+    fixture.detectChanges()
+    return { fixture, load }
+  }
+
+  it('has the puzzle\'s tab title and fetches its code at /daily, with no navigation to tell it', () => {
+    const { fixture, load } = startAt('/daily', HOME_TITLE)
+    expect(fixture.componentInstance.onDaily()).toBe(true)
+    expect(TestBed.inject(Title).getTitle()).toBe(DAILY_TITLE)
+    expect(load).toHaveBeenCalledTimes(1)
+    expect(fixture.nativeElement.querySelector('app-search')).toBeNull()
+  })
+
+  it('leaves the title it was served with at a card\'s address, and fetches nothing of the puzzle', () => {
+    const { fixture, load } = startAt('/card/182', 'Osprey | Wingsearch')
+    expect(fixture.componentInstance.onDaily()).toBe(false)
+    expect(TestBed.inject(Title).getTitle()).toBe('Osprey | Wingsearch')
+    expect(load).not.toHaveBeenCalled()
   })
 })
