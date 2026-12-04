@@ -104,7 +104,7 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Show less| Collapses that list of cards once it has been expanded |
 | Fan Art Pack| The name of the Wingspan Fan Art Pack, the publisher's pack of 255 alternate-art bird cards. Labels the filter for those birds and the section about a bird's Fan Art card. Use the name the pack is sold under in your language, if it has one |
 | Birds with a Fan Art Pack card| Tooltip of that filter |
-| Beak direction| Introduces the two beak directions below, shown when a bird's Fan Art card faces a different way from its regular card |
+| Beak direction| Introduces the two beak directions below, shown when a bird's Fan Art card faces a different way from its regular card. On a card's page it is also read out to a screen reader, with `Neither`, for a bird whose beak faces neither way |
 | Fan Art card| The bird's card in the Fan Art Pack |
 | Regular card| The bird's card in the base game or the expansion it comes from |
 | Neither| Stands in for the beak icon when a card's beak points neither left nor right |
@@ -118,6 +118,8 @@ Some languages (such as Spanish) may use different wording for the bonus cards A
 | Showing the closest names instead.| Second half of that note |
 | Learn more about this bird| Introduces the links under the card in its detail view, to the bird's pages on eBird, All About Birds and Wikipedia |
 | Wikipedia (English)| Label of the Wikipedia link when there is no article in your language and the link goes to the English one |
+| The card in words| On a phone, the line on a card's page that opens and closes the row of tiles with what the card says, in the card's own symbols: its points, habitat, food cost, nest, egg limit, wingspan, beak direction and continents |
+| All cards| Button at the top of a card's page that leads back to the list of cards |
 | Filter understood| Read to screen reader users before the label of a chip under the search box, as in `Filter understood: Wetland. Remove.` |
 | Remove| Read after the label of such a chip: what pressing it does |
 | Searched for| Introduces the words of a search that were looked up in the card text. The words follow it in quotes |
@@ -143,6 +145,8 @@ The seven Fan Art rows are not printed on a card either: they label the site's o
 The five cookie banner rows label the banner a first-time visitor sees and the footer link that brings it back.
 
 The `Learn more about this bird` and `Wikipedia (English)` rows are not printed on a card either: they label the links from a bird's detail view to its pages on eBird, All About Birds and Wikipedia. Please translate them like any other label.
+
+`The card in words` and `All cards` label a card's own page, which opens when a card is chosen from the list. The tiles on that page have no words of their own: they are drawn with the card's symbols.
 
 The rows from `Filter understood` down belong to the chips under the search box. When a search finds nothing as plain text, the site reads it as a sentence: `cheap wetland birds that tuck cards` becomes the chips `food cost ≤ 1` and `Wetland` and a text search for `tuck`. Two things to know when you fill them in:
 
