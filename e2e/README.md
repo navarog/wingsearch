@@ -94,7 +94,9 @@ Google Analytics: each test opens a browser profile of its own in which the anal
 answered by a stand-in for the tag, written to report the page address the way the real tag
 does, and looks at every request made to them. There must be none before a choice and after
 Decline, and after Accept none may carry a parameter of the view, in the hit, in the request's
-address or in its Referer header, while the address bar holds one.
+address or in its Referer header, while the address bar holds one. One of them opens a ruling's
+card in a new tab from a filtered list, where the browser hands the new page the list's whole
+address as the page it came from.
 
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.

@@ -121,6 +121,28 @@ export class AnalyticsService {
   }
 
   /**
+   * The same for the page the visitor came from. A browser gives a page the whole address of the
+   * page of the same site that led to it, and the tag sends that with the page view. So a card
+   * opened in a new tab from a filtered list (a ruling's link to one of its cards), and every reload
+   * of that tab, would report the list's view. When the referrer is an address of this site with
+   * anything of the view in it, the tag is given the referrer without it: what the tag would have
+   * read before the view was kept in the address. Any other referrer is left to the tag, and then
+   * nothing is pushed.
+   */
+  private pageReferrer() {
+    let from: URL
+    try {
+      from = new URL(this.document.referrer)
+    } catch {
+      return
+    }
+    const own = searchWithoutView(from.search)
+    if (from.origin !== this.document.location.origin || !from.pathname.startsWith(this.basePath()) || own === from.search)
+      return
+    this.gtag('set', 'page_referrer', `${from.origin}${from.pathname}${own}`)
+  }
+
+  /**
    * `'granted'` or `'denied'` from this banner. The old banner stored `'1'` from a single
    * "I understand" button, which told the visitor analytics was on and offered no way to say
    * no; that is not taken as a yes, so those visitors are asked once more. Their stored
@@ -153,6 +175,7 @@ export class AnalyticsService {
     this.gtag('set', { site_language: this.language })
     // Before `config`, which sends the page view.
     this.pageAddress()
+    this.pageReferrer()
     this.gtag('config', GA_MEASUREMENT_ID)
     this.loadScript(GTAG_URL)
   }

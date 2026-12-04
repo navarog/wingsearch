@@ -364,6 +364,100 @@ describe('AnalyticsService', () => {
     })
   })
 
+  // A browser gives a page the whole address of the page of the same site that led to it, and the
+  // tag sends that with the page view: a card opened in a new tab from a filtered list would report
+  // the list's view. These put an address where the test page's own referrer is read.
+  describe('the page the visitor came from', () => {
+    const site = location.origin
+    const cameFrom = (address: string) => Object.defineProperty(document, 'referrer', { configurable: true, get: () => address })
+    const referrers = () => commands().filter(c => c[0] === 'set' && c[1] === 'page_referrer').map(c => c[2])
+    const accept = () => {
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      analytics.accept()
+      return analytics
+    }
+
+    afterEach(() => {
+      delete (document as any).referrer
+      document.querySelector('base[data-spec]')?.remove()
+    })
+
+    it('is given without the view when it is a page of this site that held one, before the page view is sent', () => {
+      cameFrom(`${site}/?q=tuck&rulings=on`)
+      accept()
+
+      const cmds = commands()
+      expect(cmds.map(c => c[0])).toEqual(['js', 'set', 'set', 'config'])
+      expect(cmds[2]).toEqual(['set', 'page_referrer', `${site}/`])
+      expect(JSON.stringify(cmds)).not.toContain('tuck')
+    })
+
+    it('keeps its path and the parameters that are not the view\'s, as they are written', () => {
+      cameFrom(`${site}/card/270?utm_source=news+letter&q=moorhen&rulings=on`)
+      accept()
+
+      expect(referrers()).toEqual([`${site}/card/270?utm_source=news+letter`])
+    })
+
+    it('is given once: the page a visitor came from does not change while they stay', () => {
+      cameFrom(`${site}/?nest=bowl`)
+      const analytics = accept()
+      analytics.sendEvent('Scroll cards', {})
+      analytics.decline()
+      analytics.accept()
+      analytics.sendEvent('Scroll cards', {})
+
+      expect(referrers()).toEqual([`${site}/`])
+    })
+
+    for (const [what, address] of [
+      ['there is none', ''],
+      ['it is a page of this site that held no view', `${site}/card/3`],
+      ['it is a page of this site with a campaign tag and no view', `${site}/?utm_source=newsletter`],
+      ['it is a page of another site, whatever its address holds', 'https://www.example.org/?q=heron&nest=bowl'],
+    ]) {
+      it(`is left to the tag when ${what}: the commands are the ones it always sent`, () => {
+        cameFrom(address)
+        accept()
+
+        expect(commands().map(c => c[0])).toEqual(['js', 'set', 'config'])
+        expect(referrers()).toEqual([])
+      })
+    }
+
+    // The site lives under a path of a host it shares with others. What those keep in their own
+    // addresses is not this site's view, and is left as the tag reads it.
+    it('is left to the tag when it is a page of the same host outside this site', () => {
+      const base = document.createElement('base')
+      base.href = '/wingsearch/'
+      base.dataset['spec'] = ''
+      document.head.appendChild(base)
+      // Stored beforehand, so that nothing here writes a cookie on the path the base names.
+      document.cookie = 'consent=granted; path=/'
+
+      cameFrom(`${site}/elsewhere/?q=heron`)
+      TestBed.inject(AnalyticsService).start('en')
+      expect(referrers()).toEqual([])
+
+      delete win.dataLayer
+      cameFrom(`${site}/wingsearch/card/3?q=heron`)
+      freshService().start('en')
+      expect(referrers()).toEqual([`${site}/wingsearch/card/3`])
+    })
+
+    it('is not given to anyone before an answer, or after Decline', () => {
+      cameFrom(`${site}/?q=tuck&rulings=on`)
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      expect(win.dataLayer).toBeUndefined()
+
+      analytics.decline()
+      analytics.sendEvent('Scroll cards', {})
+      expect(win.dataLayer).toBeUndefined()
+    })
+  })
+
   describe('preferences', () => {
     it('are not stored before the banner is answered, and are after either answer', () => {
       cookies.setCookie('language', 'de', 1, false, '/')

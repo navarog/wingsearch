@@ -418,20 +418,22 @@ test.describe('the language', () => {
 // host: there may be none before a choice or after Decline, and after Accept none may carry
 // anything of the view. The hosts are answered here, by a stand-in for the tag that reports the
 // address the way the real one was measured to (the page address it was given, or else the
-// address bar with its query string), so nothing reaches Google.
+// address bar with its query string) and the page the visitor came from likewise (the one it was
+// given, or else the browser's), so nothing reaches Google.
 test.describe('what Analytics is told', () => {
   const TAG = 'https://www.googletagmanager.com/gtag/js?id=G-G2MRDF5R18'
 
   // Runs in the page in place of gtag.js: takes the commands the site queued and queues from then
   // on, and sends a hit for every page view and event. It also stands where a tag that follows the
-  // history would stand, and reports every address a wrapped history function is handed.
+  // history would stand, and reports every address a wrapped history function is handed. Its hits
+  // name a property that does not exist, so one that got past the route below would count nowhere.
   const STAND_IN = `(() => {
     const given = {}
-    let id = ''
     const send = (name, extra) => {
       const address = 'page_location' in given ? given.page_location
         : location.protocol + '//' + location.hostname + location.pathname + location.search
-      const hit = new URLSearchParams({ v: '2', tid: id, en: name, dl: address, dr: document.referrer, dt: document.title,
+      const cameFrom = 'page_referrer' in given ? given.page_referrer : document.referrer
+      const hit = new URLSearchParams({ v: '2', tid: 'G-STANDIN000', en: name, dl: address, dr: cameFrom, dt: document.title,
         ul: given.site_language || '', ...extra })
       fetch('https://www.google-analytics.com/g/collect?' + hit, { method: 'POST', mode: 'no-cors', keepalive: true }).catch(() => {})
     }
@@ -439,7 +441,7 @@ test.describe('what Analytics is told', () => {
       const [what, first, second] = Array.from(command)
       if (what === 'set' && typeof first === 'string') given[first] = second
       else if (what === 'set') Object.assign(given, first)
-      else if (what === 'config') { id = first; send('page_view', {}) }
+      else if (what === 'config') send('page_view', {})
       else if (what === 'event') {
         const { event_category: category = '', event_label: label = '' } = second || {}
         send(first, { 'ep.category': category, 'ep.label': label })
@@ -618,6 +620,36 @@ test.describe('what Analytics is told', () => {
     await expect(tiles(told.page)).toHaveCount(18)
     await tiles(told.page).first().locator('mat-card').click()
     await expect(dialog(told.page)).toHaveCount(1)
+  // A ruling lists its cards as links, the only links of the site that open another of its pages
+  // in a new tab. The browser hands that tab the whole address of the list it was opened from, and
+  // the tag reports the page a visitor came from with the page view.
+  test('after a ruling\'s card is opened in a new tab from a filtered list has no view in it, not as the page it came from either',
+    async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL, 'granted')
+      const list = `${new URL(baseURL).origin}/wingsearch/`
+      await told.page.goto('./?q=tuck&rulings=on')
+      const link = told.page.locator('app-ruling-card a[href*="/card/"]').first()
+      await expect(link).toBeVisible()
+      await expect.poll(() => events(told)).toContain('page_view')
+      const before = told.hits.length
+      const pageViews = () => told.hits.slice(before).filter(hit => hit.get('en') === 'page_view')
+
+      const [tab] = await Promise.all([told.context.waitForEvent('page'), link.click({ modifiers: ['ControlOrMeta'] })])
+      tab.on('pageerror', error => told.errors.push(error.message))
+      await expect(dialog(tab)).toHaveCount(1)
+      expect(await tab.evaluate(() => document.referrer)).toBe(`${list}?q=tuck&rulings=on`)
+      await expect.poll(() => pageViews().length).toBe(1)
+      // A reload keeps the page the tab came from.
+      await tab.reload()
+      await expect(dialog(tab)).toHaveCount(1)
+      await expect.poll(() => pageViews().length).toBe(2)
+
+      expectNoView(told)
+      // What the tag is told is what it read before the view was kept in the address: the list's own address.
+      expect(pageViews().map(hit => hit.get('dr'))).toEqual([list, list])
+      await leave(told)
+    })
+
     await dialog(told.page).getByRole('button', { name: 'Close' }).click()
     await expect(dialog(told.page)).toHaveCount(0)
     await expect.poll(() => events(told)).toContain('page_view')
