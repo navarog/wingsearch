@@ -6,6 +6,7 @@ import { Observable } from 'rxjs'
 import { Options } from '@angular-slider/ngx-slider'
 import { FormControl } from '@angular/forms'
 import { MatAutocompleteSelectedEvent, MatAutocompleteTrigger } from '@angular/material/autocomplete'
+import { hasModifierKey } from '@angular/cdk/keycodes'
 import { CookiesService } from '../cookies.service'
 import { MatDialog } from '@angular/material/dialog'
 import { LanguageDialogComponent } from './language-dialog/language-dialog.component'
@@ -290,9 +291,25 @@ export class SearchComponent implements OnInit {
     this.store.dispatch(bonusCardSearch({ bonus: this.query.bonus, bonusfield: this.bonusControl.value, expansion: this.query.expansion }))
   }
 
+  // The search field and its clear button sit inside the panel's header, and the header opens or
+  // closes the panel on every Enter and Space keydown that reaches it (and cancels the key, so
+  // the clear button never cleared). A key comes from the control that has the focus, never from
+  // the header's empty space, so both keys stop at the header's title, whatever in it they came
+  // from: Space types a space, Enter has nothing to start because the list already follows the
+  // typing, and on the clear button they press the button.
   onKeyDown(event: KeyboardEvent) {
-    if (event.key === ' ') {
-      event.stopPropagation()
+    if (event.key !== ' ' && event.key !== 'Enter') {
+      return
+    }
+    event.stopPropagation()
+    // Where the main pointer is a finger, an on-screen keyboard lies over the list, and its
+    // Enter key means "show me": the field gives up the focus, which puts the keyboard away.
+    // Only the plain Enter, the one the header used to act on. Not Enter with Shift, Ctrl, Alt
+    // or Meta held, which did nothing before. Not an Enter that belongs to an input method,
+    // where it picks a candidate: that one is marked as composing, or carries keyCode 229.
+    if (event.key === 'Enter' && event.target instanceof HTMLInputElement && !hasModifierKey(event)
+      && !event.isComposing && event.keyCode !== 229 && window.matchMedia('(pointer: coarse)').matches) {
+      event.target.blur()
     }
   }
 
