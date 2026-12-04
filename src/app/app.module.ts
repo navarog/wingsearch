@@ -46,6 +46,8 @@ import { LanguageDialogComponent } from './search/language-dialog/language-dialo
 import { AssetPackDialogComponent } from './search/asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsEventDirective } from './analytics-event.directive'
 import { ApplinkDirective } from './applink.directive'
+import { PressToOpenDirective } from './press-to-open.directive'
+import { RulingSourcePipe } from './ruling-source.pipe'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
@@ -73,6 +75,8 @@ import { RulingFinderLinkComponent } from './ruling-finder/ruling-finder-link.co
     AssetPackDialogComponent,
     AnalyticsEventDirective,
     ApplinkDirective,
+    PressToOpenDirective,
+    RulingSourcePipe,
     FitTextDirective,
     SafePipe,
     SpeciesLinksComponent,

@@ -6,6 +6,14 @@
     cursor: pointer;
     background-color: #f5f6f1;
     outline: unset;
+
+    // The tile is focusable and opens with Enter or Space, so show where the keyboard is. Only for
+    // keyboard focus: `:focus-visible` stays off when a click focuses the tile. Drawn inside the
+    // card, because `.card-tile` clips anything outside it.
+    &:focus-visible {
+        outline: 3px solid #33627a;
+        outline-offset: -3px;
+    }
 }
 
 // This was a `mat-grid-list`, which positions every tile from JavaScript: `ngAfterContentChecked`

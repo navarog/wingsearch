@@ -51,6 +51,7 @@
         }
       }
       <input #bonusInput [matChipInputFor]="chipList" type="text" matInput [formControl]="bonusControl"
+        aria-label="Search birds by applicable bonus cards"
         [matAutocomplete]="auto" (matChipInputTokenEnd)="bonusControl.setValue(''); bonusInput.value = ''"
         (click)="openPanel()">
       @if (bonusControl.value || query.bonus.length) {
@@ -334,7 +335,7 @@
           <mat-label>Language</mat-label>
           <mat-select [(ngModel)]="language" (ngModelChange)="languageChange($event)" [panelWidth]="null">
             <mat-select-trigger>
-              <img src="assets/icons/i18n/{{language}}.webp">
+              <img src="assets/icons/i18n/{{language}}.webp" [alt]="currentLanguageDisplay()">
             </mat-select-trigger>
             @for (language of supportedLanguages; track language) {
               <mat-option class="language-option"
@@ -342,7 +343,7 @@
                 <span class="option-content">
                   <span class="option-icon">
                     <picture>
-                      <img src="assets/icons/i18n/{{language.value}}.webp">
+                      <img src="assets/icons/i18n/{{language.value}}.webp" alt="">
                     </picture>
                   </span>
                   {{language.display}}
@@ -360,7 +361,7 @@
             <mat-select-trigger>
               @for (expansion of selectedExpansions; track expansion) {
                 <picture>
-                  <img src="assets/icons/png/{{expansion}}.webp">
+                  <img src="assets/icons/png/{{expansion}}.webp" [alt]="expansionDisplay(expansion)">
                 </picture>
               }
             </mat-select-trigger>
@@ -370,7 +371,7 @@
                 <span class="option-content">
                   <span class="option-icon">
                     <picture>
-                      <img src="assets/icons/png/{{expansion.value}}.webp">
+                      <img src="assets/icons/png/{{expansion.value}}.webp" alt="">
                     </picture>
                   </span>
                   {{expansion.display}}
