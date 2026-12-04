@@ -51,7 +51,8 @@ const copy = (view: AddressView): AddressView => structuredClone(view)
  *
  * - **Steps.** Every change of a filter is a history entry of its own. A run of changes to one
  *   continuous control is one: the first letter of a search adds an entry and the following letters
- *   replace it, and so do consecutive moves of the same slider. Back and Forward end a run.
+ *   replace it, and so do consecutive moves of the same slider. Back and Forward end a run, and so
+ *   does opening or closing a card.
  * - **Cards.** The router knows nothing of the view (ViewUrlStrategy) and writes `/card/<id>` and
  *   `/` without it; after every navigation the view is put back on the entry the router made.
  * - **A visitor's own sets and language** (`home`) are what the plain address shows. They change only
@@ -88,6 +89,8 @@ export class ViewAddressService {
 
   private view = fromParams(this.bar.search(), this.home)
   private lastControl: string | null = null
+  /** Where the router is, as it writes it: `/` or `/card/<id>`. */
+  private routerUrl: string | null = null
   private movedTo = new Subject<AddressView>()
 
   /** The view the address asks for after a Back or Forward that changed it. */
@@ -99,7 +102,15 @@ export class ViewAddressService {
     this.router.events
       .pipe(filter(event => event instanceof NavigationEnd || event instanceof NavigationCancel
         || event instanceof NavigationError || event instanceof NavigationSkipped))
-      .subscribe(() => {
+      .subscribe(event => {
+        if (event instanceof NavigationEnd) {
+          // A card opened or closed is a step of its own: a search typed on afterwards is the next
+          // one. (The first navigation is the page opening, and a link to the card that is already
+          // open goes nowhere: neither ends a run.)
+          if (this.routerUrl !== null && event.urlAfterRedirects !== this.routerUrl)
+            this.lastControl = null
+          this.routerUrl = event.urlAfterRedirects
+        }
         this.write('replace')
         this.analytics.pageAddress()
       })
@@ -138,6 +149,11 @@ export class ViewAddressService {
     if (search === this.bar.search())
       return
     this.analytics.pageAddress(search)
-    this.bar.write(search, how)
+    try {
+      this.bar.write(search, how)
+    } catch {
+      // A browser may refuse: there are limits on how often a page may change its address. The list
+      // on screen is right all the same, and the next change writes the whole view again.
+    }
   }
 }

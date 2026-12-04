@@ -6,7 +6,7 @@ import { CookiesService } from './cookies.service'
 import { AddressView, defaultQuery } from './store/view-address'
 import { FakeAddressBar } from './view-address.fake'
 import { ADDRESS_BAR, ViewAddressService } from './view-address.service'
-import { ViewUrlStrategy } from './view-url-strategy'
+import { LenientUrlSerializer, ViewUrlStrategy } from './view-url-strategy'
 
 // When the view goes into the address, and how: the rules a visitor meets as Back and Forward. What
 // is written is store/view-address.spec.ts; the browser tests (e2e/view-address.spec.ts) check the
@@ -176,6 +176,20 @@ describe('ViewAddressService', () => {
       expect(bar.entries).toEqual(['?utm_source=newsletter', '?utm_source=newsletter&fanart=on', '?utm_source=newsletter'])
     })
 
+    it('survives a browser that refuses to change the address, and writes the whole view with the next change', () => {
+      const address = open()
+      const write = spyOn(bar, 'write').and.throwError('The operation is insecure.')
+
+      expect(() => address.show(changed(address, view => view.query.fanArt = true))).not.toThrow()
+      expect(address.current.query.fanArt).toBe(true)
+      expect(bar.search()).toBe('')
+
+      write.and.callThrough()
+      address.show(changed(address, view => view.query.nest.bowl = false))
+
+      expect(bar.search()).toBe('?nest=cavity,ground,platform,wild,none&fanart=on')
+    })
+
     it('tells Analytics the address before it is written', () => {
       const address = open()
       analytics.pageAddress.and.callFake(() => expect(bar.search()).toBe(''))
@@ -333,6 +347,33 @@ describe('ViewAddressService', () => {
       expect(bar.search()).toBe('')
     })
 
+    it('ends a run of typing when it is opened or closed: a search typed on afterwards is a new entry', () => {
+      const address = open()
+      navigationEnds()
+      address.show(changed(address, view => view.query.main = 'os'))
+      address.show(changed(address, view => view.query.main = 'osp'))
+      bar.routerWrites('')
+      routerEvents.next(new NavigationEnd(2, '/card/182', '/card/182'))
+      bar.routerWrites('')
+      routerEvents.next(new NavigationEnd(3, '/', '/'))
+      address.show(changed(address, view => view.query.main = 'ospr'))
+
+      // The list, the card, the list after the card, and the search typed on.
+      expect(bar.entries).toEqual(['', '?q=osp', '?q=osp', '?q=osp', '?q=ospr'])
+    })
+
+    it('does not end a run when the router stays where it is: the page opening, a link to the open card', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.main = 'o'))
+      navigationEnds()
+      address.show(changed(address, view => view.query.main = 'os'))
+      routerEvents.next(new NavigationEnd(2, '/', '/'))
+      routerEvents.next(new NavigationSkipped(3, '/', ''))
+      address.show(changed(address, view => view.query.main = 'osp'))
+
+      expect(bar.entries).toEqual(['', '?q=osp'])
+    })
+
     it('has Analytics told the page address after every navigation', () => {
       open()
       navigationEnds()
@@ -367,5 +408,26 @@ describe('ViewUrlStrategy', () => {
 
     expect(strategy.merge(url)).toBe(url)
     expect(strategy.shouldProcessUrl()).toBe(true)
+  })
+})
+
+describe('LenientUrlSerializer', () => {
+  const urls = new LenientUrlSerializer()
+  const plain = new DefaultUrlSerializer()
+
+  it('routes an address on its path alone when its query string cannot be read', () => {
+    expect(() => plain.parse('/card/182?q=%')).toThrow()
+    expect(urls.serialize(urls.parse('/card/182?q=%'))).toBe('/card/182')
+    expect(urls.serialize(urls.parse('/card/182?q=heron&utm_source=%E0%A4%A#rulings'))).toBe('/card/182')
+    expect(urls.serialize(urls.parse('/?q=%'))).toBe('/')
+  })
+
+  it('reads every other address as the router always did', () => {
+    for (const url of ['/', '/card/182', '/card/182?q=heron%20x&nest=bowl,cavity#rulings', '/?utm_source=news+letter'])
+      expect(urls.serialize(urls.parse(url))).toBe(plain.serialize(plain.parse(url)))
+  })
+
+  it('still refuses an address whose path it cannot read, as the router always did', () => {
+    expect(() => urls.parse('/card/%')).toThrow()
   })
 })

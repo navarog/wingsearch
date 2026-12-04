@@ -20,7 +20,7 @@ import { EffectsModule } from '@ngrx/effects'
 import { StoreModule } from '@ngrx/store'
 import { StoreDevtoolsModule } from '@ngrx/store-devtools'
 import { StoreRouterConnectingModule, routerReducer } from '@ngrx/router-store'
-import { UrlHandlingStrategy } from '@angular/router'
+import { UrlHandlingStrategy, UrlSerializer } from '@angular/router'
 
 import { AppRoutingModule } from './app-routing.module'
 import { AppComponent } from './app.component'
@@ -52,7 +52,7 @@ import { RulingSourcePipe } from './ruling-source.pipe'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
-import { ViewUrlStrategy } from './view-url-strategy'
+import { LenientUrlSerializer, ViewUrlStrategy } from './view-url-strategy'
 
 @NgModule({
   declarations: [
@@ -117,6 +117,8 @@ import { ViewUrlStrategy } from './view-url-strategy'
     { provide: MAT_SELECT_CONFIG, useValue: { hideSingleSelectionIndicator: true } },
     // The view kept in the address (search text, filters) is not part of what the router routes on.
     { provide: UrlHandlingStrategy, useClass: ViewUrlStrategy },
+    // A card's address is still the card's when the query string after it is broken.
+    { provide: UrlSerializer, useClass: LenientUrlSerializer },
   ],
   bootstrap: [AppComponent]
   // `entryComponents` was removed with ViewEngine: Ivy resolves dialog components from the

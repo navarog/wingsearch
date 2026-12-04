@@ -310,6 +310,12 @@ test('an address that is broken or half right shows what it can, without an erro
   await page.goto('./?q=%E0%A4%A&nest=%')
   await expect(searchBox(page)).toBeVisible()
   await expect(tiles(page).first()).toBeVisible()
+
+  // Nor does one cost a card its page: the router cannot read this address, and used to go to the
+  // list instead.
+  await page.goto(`card/${OSPREY.id}?nest=platform&q=%`)
+  await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
+  await expect.poll(() => address(page)).toBe(`card/${OSPREY.id}?q=%25&nest=platform`)
 })
 
 test.describe('what the visitor has stored', () => {
@@ -614,12 +620,6 @@ test.describe('what Analytics is told', () => {
     await leave(told)
   })
 
-  test('on a visit that filters nothing is given no page address: the tag reads the plain one itself', async ({ browser, baseURL }) => {
-    const told = await visitor(browser, baseURL, 'granted')
-    await told.page.goto('./')
-    await expect(tiles(told.page)).toHaveCount(18)
-    await tiles(told.page).first().locator('mat-card').click()
-    await expect(dialog(told.page)).toHaveCount(1)
   // A ruling lists its cards as links, the only links of the site that open another of its pages
   // in a new tab. The browser hands that tab the whole address of the list it was opened from, and
   // the tag reports the page a visitor came from with the page view.
@@ -650,6 +650,12 @@ test.describe('what Analytics is told', () => {
       await leave(told)
     })
 
+  test('on a visit that filters nothing is given no page address: the tag reads the plain one itself', async ({ browser, baseURL }) => {
+    const told = await visitor(browser, baseURL, 'granted')
+    await told.page.goto('./')
+    await expect(tiles(told.page)).toHaveCount(18)
+    await tiles(told.page).first().locator('mat-card').click()
+    await expect(dialog(told.page)).toHaveCount(1)
     await dialog(told.page).getByRole('button', { name: 'Close' }).click()
     await expect(dialog(told.page)).toHaveCount(0)
     await expect.poll(() => events(told)).toContain('page_view')
