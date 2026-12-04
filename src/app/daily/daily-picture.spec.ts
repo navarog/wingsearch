@@ -35,7 +35,7 @@ describe('daily pictures', () => {
   // daily-reveal.component.html has no place for one yet. Add it under the picture for
   // `picture().pack === 'plates'`, then change this spec to expect the pack.
   it('has no plates in this build yet, so the reveal owes no plate a credit', () => {
-    expect(Object.keys(ExtraAssets).sort()).toEqual(['diffusion', 'robbie'])
+    expect(Object.keys(ExtraAssets).sort()).toEqual(['robbie'])
     expect((ExtraAssets as PackIndex)[PLATES]).toBeUndefined()
   })
 })

@@ -200,6 +200,27 @@ after it. The way from a filtered list to the puzzle, on to the bird's card and 
 and is not heard by the stand-in as a change of the address. Each of these ends by making the
 stand-in speak.
 
+[ai-pack.spec.ts](ai-pack.spec.ts) is about the "Bird display" select, which the filter panel shows
+while the search text is `images`. The public site offers the silhouettes and Robbie's hand-drawn
+birds there. It used to offer AI-made pictures too, and the public build no longer has them. The
+tests check that the select lists the two and that nothing on the page says "AI-made"; that a
+visitor whose browser still stores the choice of that pack (the `assetPack` cookie, set by hand,
+on the list's folder as the select wrote it) sees silhouettes, with no request for a picture of
+the pack and the stored choice gone, from the list and from a card's address; and that the address
+the pictures had answers 404. One more test is for a local build that has the pack. No workflow
+builds one, so it only runs by hand:
+
+```bash
+npx ng build --configuration production,ai-pack --output-hashing=bundles --base-href /wingsearch/
+cp dist/wingsearch-ai-pack/index.html dist/wingsearch-ai-pack/404.html
+E2E_SITE=dist/wingsearch-ai-pack E2E_AI_PACK=1 npx playwright test e2e/ai-pack.spec.ts
+```
+
+That is `npm run build:ai-pack` with the base path these tests serve under. There the third entry
+must read "AI-made (Stable Diffusion)", its dialog must say so and link to the scripts, and the
+cards must show the pack's pictures. Without `E2E_AI_PACK` the same build fails every test of the
+file, as a public build that had the pack would.
+
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.
 
