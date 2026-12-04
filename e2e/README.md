@@ -82,6 +82,11 @@ under an opened card, the worker's own look for a new version, and in the second
 birds. A cut connection is checked, not assumed: a file the worker does not keep is asked for
 and must not arrive.
 
+The third test is the daily puzzle with that same worker, one that has only what it fetched by
+itself: without a connection `/daily` must be answered by the worker with status 200, and a game
+is played to its end. The pictures of the two guessed birds and of the reveal cannot arrive, and
+each must then not be drawn at all, with the reveal's plate keeping its shape.
+
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid, follows a link in one
 of its rulings to another card and walks the history: bird to bird, bird to bonus card, from a card
 opened straight from its address, and after closing the dialog. At every step the one open dialog

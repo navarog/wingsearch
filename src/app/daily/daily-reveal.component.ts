@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, ElementRef, computed, input, output, viewChild } from '@angular/core'
+import { ChangeDetectionStrategy, Component, ElementRef, computed, input, output, signal, viewChild } from '@angular/core'
 import { RouterLink } from '@angular/router'
 import { BirdCard } from '../store/app.interfaces'
 import { ClueRow, GUESS_LIMIT } from './daily-clues'
@@ -56,6 +56,11 @@ export class DailyRevealComponent {
   readonly next = computed(() => ({ h: Math.floor(this.minutesLeft() / 60), m: this.minutesLeft() % 60 }))
   /** The card's own flavour text, in the site's language where the card data has it. */
   readonly flavour = computed(() => String(this.answer()['Flavor text'] ?? '').trim())
+  /**
+   * The picture did not arrive: without a connection the service worker has only the birds this
+   * browser has been shown. The plate stays, empty, as a card of the list is drawn without its bird.
+   */
+  readonly pictureLost = signal(false)
 
   /** Puts the keyboard and a screen reader at the result. */
   focus() {

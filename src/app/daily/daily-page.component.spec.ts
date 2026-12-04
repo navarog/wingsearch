@@ -163,6 +163,24 @@ describe('DailyPageComponent', () => {
     expect(element.querySelector('.said').textContent).toContain(`Solved in 3! Today's bird: ${bird['Common name']}.`)
   })
 
+  // Without a connection the service worker has only the birds this browser has been shown.
+  it('draws nothing in the place of a picture that does not arrive, beside a guess or in the reveal', () => {
+    open()
+    guess(wrong(1)[0], answer())
+    for (const selector of ['app-daily-row img.thumb', 'app-daily-reveal .plate img']) {
+      const picture = element.querySelector<HTMLImageElement>(selector)
+      expect(getComputedStyle(picture).visibility).withContext(selector).toBe('visible')
+      picture.dispatchEvent(new Event('error'))
+      fixture.detectChanges()
+      expect(getComputedStyle(picture).visibility).withContext(`${selector}, lost`).toBe('hidden')
+      // Its room is kept, so nothing on the page moves.
+      expect(getComputedStyle(picture).display).withContext(selector).not.toBe('none')
+      picture.dispatchEvent(new Event('load'))
+      fixture.detectChanges()
+      expect(getComputedStyle(picture).visibility).withContext(`${selector}, arrived after all`).toBe('visible')
+    }
+  })
+
   it('shows a lost game and a given-up game the same reveal, with the bird\'s own values', () => {
     open()
     guess(...wrong(8))

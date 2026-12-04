@@ -26,6 +26,11 @@
     width: 40px;
     height: auto;
     border-radius: 3px;
+
+    // A picture that did not arrive keeps its room and shows nothing, not the browser's broken picture.
+    &.lost {
+        visibility: hidden;
+    }
 }
 
 .who {

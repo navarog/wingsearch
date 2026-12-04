@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, input } from '@angular/core'
+import { ChangeDetectionStrategy, Component, input, signal } from '@angular/core'
 import { DailyTileComponent } from './daily-tile.component'
 import { Tile } from './daily-tiles'
 
@@ -25,4 +25,9 @@ export class DailyRowComponent {
   readonly note = input('')
   /** The row has just been guessed: its tiles turn over one after another. */
   readonly fresh = input(false)
+  /**
+   * The picture did not arrive: without a connection the service worker has only the birds this
+   * browser has been shown. Nothing is drawn in its place, as on a card of the list.
+   */
+  readonly pictureLost = signal(false)
 }

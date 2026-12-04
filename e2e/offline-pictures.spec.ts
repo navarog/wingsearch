@@ -1,4 +1,5 @@
 import { BrowserContext, Page } from '@playwright/test'
+import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuesses } from './daily'
 import { test, expect, tiles, openFilters, SiteGuard } from './fixtures'
 
 // A visitor who comes back without a connection. With offline-fonts.spec.ts these are the specs
@@ -187,4 +188,51 @@ test(BY_ITSELF, async ({ page, context, guard, baseURL }) => {
   await expectWholeFirstScreen(page, lost)
   expect(birds.length, 'bird pictures that could not be loaded').toBeGreaterThanOrEqual(12)
   expect(guard.blockedAnalytics).toEqual([])
+})
+
+// "Guess today's bird" is a page of its own and its code is not in the first load: the worker
+// fetches it by itself, like the other scripts. So a visitor who has the worker and has never
+// opened the puzzle can open it and play it without a connection. The birds' own pictures are
+// only the ones this browser has been shown; beside a guess and in the reveal a picture may be
+// missing, and then nothing is drawn in its place, as on a card of the list.
+test.describe('the daily puzzle', () => {
+  test.use(ZONE)
+
+  const PLAYED = 'opens and is played without a connection, with nothing broken where a bird\'s picture is missing'
+  test(PLAYED, async ({ page, context, guard, baseURL }) => {
+    test.setTimeout(150_000)
+    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+    const upFront = await fetchedUpFront(page, baseURL)
+    // The worker with what it fetched by itself and nothing else: no page of the app was opened.
+    await page.goto('robots.txt')
+    await page.evaluate(() => navigator.serviceWorker.register('ngsw-worker.js'))
+    await expect.poll(() => keptFiles(page, baseURL), { timeout: 90_000 }).toEqual(upFront)
+
+    await goOffline(page, context, guard)
+    const lost = lostRequests(context, guard, baseURL)
+    guard.mayFail.push(/\/assets\/cards\/birds\/\d+\.webp$/)
+    const response = await openDaily(page)
+    expect(response.status(), 'the answer to /daily without a connection').toBe(200)
+    expect(response.fromServiceWorker(), 'answered by the service worker').toBe(true)
+
+    await guess(page, wrongGuesses(1)[0])
+    await guess(page, answerOf()['Common name'])
+    await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
+    await expect(rows(page)).toHaveCount(2)
+
+    // The two birds' pictures are not kept: nobody has been shown them here. Each is asked for,
+    // does not arrive, and is not drawn; the reveal's plate keeps its shape.
+    const pictures = page.locator('app-daily-row img.thumb, app-daily-reveal .plate img')
+    await expect(pictures).toHaveCount(3)
+    await expect.poll(() => pictures.evaluateAll((all: HTMLImageElement[]) => all.every(picture => picture.complete))).toBe(true)
+    const drawn = await pictures.evaluateAll((all: HTMLImageElement[]) =>
+      all.map(picture => `${picture.naturalWidth > 0 ? 'arrived' : 'missing'}, ${getComputedStyle(picture).visibility}`))
+    expect(drawn, 'the pictures of the two guesses and of the reveal').toEqual(Array(3).fill('missing, hidden'))
+    // The reveal arrives with a movement; its plate is measured once that has ended.
+    await expect.poll(() => page.evaluate(() => document.getAnimations().length), { message: 'movements still running' }).toBe(0)
+    const plate = await reveal(page).locator('.plate').boundingBox()
+    expect(plate.height / plate.width, 'the shape of the empty plate').toBeCloseTo(684 / 446, 1)
+    expect(lost, 'requests that failed without a connection').toEqual([])
+    expect(guard.blockedAnalytics).toEqual([])
+  })
 })

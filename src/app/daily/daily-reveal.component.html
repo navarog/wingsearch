@@ -2,7 +2,8 @@
   <h2 id="daily-reveal-title" class="result" tabindex="-1" #heading>{{ title() }}</h2>
 
   <div class="plate">
-    <img [src]="picture().url" [alt]="w(words.picture, { name: answer()['Common name'] })" width="446" height="684">
+    <img [class.lost]="pictureLost()" [src]="picture().url" [alt]="w(words.picture, { name: answer()['Common name'] })"
+      width="446" height="684" (error)="pictureLost.set(true)" (load)="pictureLost.set(false)">
   </div>
 
   <div class="about">

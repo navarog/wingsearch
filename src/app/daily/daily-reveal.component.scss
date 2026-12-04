@@ -29,6 +29,11 @@
         display: block;
         width: 100%;
         height: auto;
+
+        // Not the browser's broken picture and the words under it: the bird's name is right below.
+        &.lost {
+            visibility: hidden;
+        }
     }
 }
 
