@@ -22,10 +22,12 @@
 set -euo pipefail
 
 PACKS=(robbie diffusion)
-LOCAL_ONLY=(diffusion)
 
 assets="$(cd "$(dirname "$0")/../../src/assets" && pwd)"
 out="${1:-$assets/data/extra-assets.json}"
+
+# The packs of PACKS that only a local build has, and where their index goes.
+LOCAL_ONLY=(diffusion)
 local_out="${2:-$assets/../ai-pack/pictures.json}"
 
 # The index of the packs named, as one JSON object.

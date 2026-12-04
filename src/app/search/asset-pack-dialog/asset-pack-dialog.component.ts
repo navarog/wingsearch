@@ -1,6 +1,6 @@
+import { LOCAL_PACKS, LocalPack } from '../../store/local-packs'
 import { Component, inject } from '@angular/core'
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
-import { LOCAL_PACKS, LocalPack } from '../../store/local-packs'
 
 export interface DialogData {
   // The value of a pack in the "Bird display" select. A pack that only a local build has is one
