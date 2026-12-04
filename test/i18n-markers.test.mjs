@@ -155,6 +155,9 @@ test('the site still reads no goal, so the Goals sheet is still left out here', 
   const sources = readdirSync(new URL('src/app/', root), { recursive: true })
     .filter(name => /\.(ts|html)$/.test(name) && !/\.spec\.ts$/.test(name))
   assert.ok(sources.length > 50, `found only ${sources.length} files under src/app`)
-  const readers = sources.filter(name => /\.goals\b|\[['"]goals['"]\]|goals\.json/.test(read(`src/app/${name}`)))
+  // The word in the code itself, however the goals are reached (`payload.goals`, `{ goals }`,
+  // goals.json): two comments speak of goals, and comments are taken out first.
+  const code = source => source.replace(/\/\*[\s\S]*?\*\/|<!--[\s\S]*?-->/g, '').replace(/\/\/.*$/gm, '')
+  const readers = sources.filter(name => /\bgoals\b/i.test(code(read(`src/app/${name}`))))
   assert.deepEqual(readers, [], 'these read goals now: add the Goals sheet to the check in this file')
 })
