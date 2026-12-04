@@ -4524,6 +4524,12 @@
     "Wikipedia (English)": {
       "Translated": null
     },
+    "The card in words": {
+      "Translated": "La carta en palabras"
+    },
+    "All cards": {
+      "Translated": null
+    },
     "Guess today's bird": {
       "Translated": null
     },
@@ -4537,9 +4543,6 @@
       "Translated": null
     },
     "No. {n}": {
-      "Translated": null
-    },
-    "All cards": {
       "Translated": null
     },
     "How to play": {

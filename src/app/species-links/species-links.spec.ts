@@ -5,14 +5,13 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
-import { HummingbirdCardDetailComponent } from '../hummingbird-card/hummingbird-card-detail/hummingbird-card-detail.component'
 import { IconizePipe } from '../iconize.pipe'
 import { SafePipe } from '../safe.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
 import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
-import { SpeciesLinksComponent } from './species-links.component'
+import { SpeciesLinksComponent, fitLine } from './species-links.component'
 import { speciesLinks } from './species-links.service'
 import EnglishSpecies from '../../assets/data/species/en.json'
 import GermanSpecies from '../../assets/data/species/de.json'
@@ -47,6 +46,59 @@ describe('species links', () => {
     })
   })
 
+  // The links are one line at every width, because the page holds the place of one line for them.
+  describe('fitLine()', () => {
+    let line: HTMLElement
+    const width = () => {
+      const text = document.createRange()
+      text.selectNodeContents(line)
+      return text.getBoundingClientRect().width
+    }
+
+    beforeEach(() => {
+      line = document.createElement('div')
+      line.style.cssText = 'width: 220px; height: 24px; font: 16px/24px sans-serif; white-space: nowrap'
+      line.innerHTML = '<a>eBird</a> <a>All About Birds</a> <a>Wikipedia (English)</a>'
+      document.body.appendChild(line)
+    })
+
+    afterEach(() => line.remove())
+
+    it('sets a line that is longer than its box in smaller letters, on one line', () => {
+      expect(width()).toBeGreaterThan(220)
+      fitLine(line)
+
+      expect(width()).toBeLessThanOrEqual(220)
+      expect(parseFloat(line.style.fontSize)).toBeLessThan(16)
+      // No smaller than it has to be: a pixel more would not fit.
+      const fitted = parseFloat(line.style.fontSize)
+      line.style.fontSize = `${fitted + 1}px`
+      expect(width()).toBeGreaterThan(220)
+      // And as high as before, so that nothing under it moves.
+      line.style.fontSize = `${fitted}px`
+      expect(line.getBoundingClientRect().height).toBe(24)
+    })
+
+    it('leaves a line that fits at the size the stylesheet gives it, and goes back to that size when there is room again', () => {
+      line.style.width = '600px'
+      fitLine(line)
+      expect(line.style.fontSize).toBe('')
+
+      line.style.width = '220px'
+      fitLine(line)
+      expect(line.style.fontSize).not.toBe('')
+      line.style.width = '600px'
+      fitLine(line)
+      expect(line.style.fontSize).toBe('')
+    })
+
+    it('stops at letters that can still be read when a line cannot fit at all', () => {
+      line.style.width = '20px'
+      fitLine(line)
+      expect(line.style.fontSize).toBe('9px')
+    })
+  })
+
   describe('in the card dialogs', () => {
     let http: HttpTestingController
     let store: MockStore<{ app: AppState }>
@@ -59,6 +111,8 @@ describe('species links', () => {
           provideHttpClient(),
           provideHttpClientTesting(),
           { provide: MAT_DIALOG_DATA, useValue: { card: bird } },
+          // The page reads its words through the pipe's `transform()`.
+          TranslatePipe,
         ],
         // The card art, Material and the icon registry are not what is under test here.
         schemas: [NO_ERRORS_SCHEMA],
@@ -116,15 +170,48 @@ describe('species links', () => {
       expect(links(fixture).map(l => l.href)).toContain('https://de.wikipedia.org/wiki/Wanderdrossel')
     })
 
-    it('shows links in the hummingbird dialog too', () => {
+    it('shows links on a hummingbird card\'s page too', () => {
       const woodstar = card('Amethyst Woodstar')
       expect(woodstar.CardType).toBe('Hummingbird')
-      const fixture = open(HummingbirdCardDetailComponent, woodstar)
+      const fixture = open(BirdCardDetailComponent, woodstar)
       http.expectOne('assets/data/species/en.json').flush(EnglishSpecies)
       fixture.detectChanges()
 
       // A South American bird, so no All About Birds page.
       expect(links(fixture).map(l => l.text)).toEqual(['eBird', 'Wikipedia'])
+    })
+
+    // The page holds 74px for the links until they are known. A card that was drawn before they were
+    // keeps that place, whether or not it has links, because giving it up would move everything under
+    // the card; a card reached once the file is here knows at once, and one without links has no place.
+    it('holds the links\' place for a card that was drawn before they were known, and for no other', () => {
+      const rail = (fixture: ComponentFixture<unknown>) => (fixture.nativeElement as HTMLElement).querySelector('.rail')
+      const wren = card('Rufous-Naped Wren')
+      const fixture = open(BirdCardDetailComponent, wren)
+      expect(Array.from(rail(fixture).classList)).toEqual(['rail', 'links-pending'])
+
+      http.expectOne('assets/data/species/en.json').flush(EnglishSpecies)
+      fixture.detectChanges()
+      expect(Array.from(rail(fixture).classList)).toEqual(['rail', 'links-late'])
+      expect(rail(fixture).querySelector('.species-links')).toBeNull()
+
+      fixture.componentInstance.showCard(card('American Robin'))
+      fixture.detectChanges()
+      expect(Array.from(rail(fixture).classList)).toEqual(['rail'])
+      expect(links(fixture).length).toBe(3)
+
+      fixture.componentInstance.showCard(wren)
+      fixture.detectChanges()
+      expect(Array.from(rail(fixture).classList)).toEqual(['rail'])
+      expect(rail(fixture).querySelector('.species-links')).toBeNull()
+    })
+
+    it('holds the place as well when the file cannot be fetched', () => {
+      const fixture = open(BirdCardDetailComponent, card('American Robin'))
+      http.expectOne('assets/data/species/en.json').flush(null, { status: 504, statusText: 'Gateway Timeout' })
+      fixture.detectChanges()
+
+      expect(Array.from((fixture.nativeElement as HTMLElement).querySelector('.rail').classList)).toEqual(['rail', 'links-late'])
     })
 
     it('shows nothing rather than failing when the file cannot be fetched', () => {

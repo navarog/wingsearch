@@ -1,0 +1,637 @@
+import { Locator, Page } from '@playwright/test'
+import { test, expect, expectPath, searchBox, tiles, birdCount } from './fixtures'
+
+// The page of a bird or a hummingbird card. It is the card's dialog at the size of the window:
+// a bar that stays at the top, and under it a sheet with the card, its name and numbers, the
+// power and the appendix entry, the bonus cards, the rulings. back-forward.spec.ts,
+// keyboard-and-names.spec.ts and view-address.spec.ts hold what the dialog did before (the
+// address, Back and Forward, the focus, the view in the address); this file holds what the page
+// adds: the first request, the first screen, a phone, the bar, the keyboard, the way back.
+
+const WOODPECKER = { id: 2, name: 'Acorn Woodpecker' }
+const KINGFISHER = { id: 27, name: 'Belted Kingfisher' }
+const MOORHEN = { id: 88, name: 'Common Moorhen' }
+// A short column of text beside the card: its bonus cards stand right under the card and its links.
+const WOODCOCK = { id: 13, name: 'American Woodcock' }
+// One of the three birds the site has no species links for.
+const PIPIT = { id: 264, name: 'Australasian Pipit' }
+// Thirteen rulings and a Fan Art card: every part a page can have, and one of the longest pages.
+const VULTURE = { id: 237, name: 'Turkey Vulture' }
+const WOODSTAR = { id: 2000, name: 'Amethyst Woodstar' }
+const ANATOMIST = { id: 1000, name: 'Anatomist' }
+
+const dialog = (page: Page) => page.getByRole('dialog')
+/** The page: what scrolls. */
+const scroller = (page: Page) => page.locator('.card-page')
+const bar = (page: Page) => page.locator('.card-page app-card-page-bar')
+const sheet = (page: Page) => page.locator('.card-page .sheet')
+const allCards = (page: Page) => bar(page).getByRole('button', { name: 'All cards', exact: true })
+const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')
+
+// What the Acorn Woodpecker's tiles are drawn with, by the names of their symbols: points, habitat,
+// food cost, nest, egg limit, wingspan, beak direction and the continents on the card's map.
+const WOODPECKER_TILES = [['point'], ['forest'], ['seed', 'seed', 'seed'], ['cavity'], ['smallegg'], ['wingspan'],
+  ['beak_pointing_right'], ['North America', 'Central America']]
+const symbols = (tile: Locator) => tile.evaluateAll(all =>
+  all.map(el => Array.from(el.querySelectorAll('img')).map(img => img.alt).filter(Boolean)))
+
+/** The card's page is open and complete: the card is drawn, the fonts are in, the species links have arrived. */
+async function shown(page: Page, card: { id: number, name: string }) {
+  await expectPath(page, `card/${card.id}`)
+  await expect(dialog(page)).toHaveAccessibleName(card.name)
+  await expect(sheet(page).locator('.card-content .title')).toHaveText(card.name)
+  await expect(sheet(page).locator('.rail.links-pending')).toHaveCount(0)
+  await page.evaluate(() => document.fonts.ready)
+}
+
+async function open(page: Page, card: { id: number, name: string }) {
+  await page.goto(`card/${card.id}`)
+  await shown(page, card)
+}
+
+const box = async (locator: Locator) => {
+  const found = await locator.first().boundingBox()
+  expect(found, `${locator} is drawn`).not.toBeNull()
+  return found
+}
+
+/** How many characters each line of a text holds, as the browser broke it. */
+const lineLengths = (text: Locator) => text.evaluate(el => {
+  const lines = new Map<number, number>()
+  const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
+  const range = document.createRange()
+  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+    for (let i = 0; i < node.textContent.length; i++) {
+      range.setStart(node, i)
+      range.setEnd(node, i + 1)
+      const rect = range.getClientRects()[0]
+      if (!rect) continue
+      const line = Math.round(rect.top)
+      lines.set(line, (lines.get(line) || 0) + 1)
+    }
+  }
+  return [...lines.entries()].sort(([a], [b]) => a - b).map(([, length]) => length)
+})
+
+// ---- the first request ----
+
+test('a card\'s address is answered with the card\'s own page, and the app then lays its page over the list', async ({ page }) => {
+  const response = await page.goto(`card/${WOODPECKER.id}`)
+  // What a visitor who follows a link, a crawler and a link preview are sent: the card's own file
+  // with status 200, as GitHub Pages answers the address, not the page for an unknown address.
+  expect(response.status()).toBe(200)
+  const served = await response.text()
+  expect(served).toContain('<title>Acorn Woodpecker – Wingspan bird card | Wingsearch</title>')
+  expect(served).toMatch(/<article class="card-summary"[^>]*>\s*<h1>Acorn Woodpecker<\/h1>/)
+
+  await shown(page, WOODPECKER)
+  await expect(page.locator('.card-summary')).toHaveCount(0)
+  await expect(page).toHaveTitle('Acorn Woodpecker – Wingspan bird card | Wingsearch')
+  await expect(sheet(page).locator('h1')).toHaveText(WOODPECKER.name)
+
+  // "All cards" leads to the list, which a visitor who came by a link has not seen yet.
+  await allCards(page).click()
+  await expect(dialog(page)).toHaveCount(0)
+  await expectPath(page, '')
+  await expect(tiles(page).first()).toBeVisible()
+})
+
+test('a card\'s address shows the card in words to a browser that runs no script', async ({ browser, baseURL }) => {
+  const context = await browser.newContext({ baseURL, javaScriptEnabled: false })
+  await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => route.abort('blockedbyclient'))
+  const page = await context.newPage()
+  const response = await page.goto(`card/${WOODPECKER.id}`)
+  expect(response.status()).toBe(200)
+  await expect(page.locator('.card-summary h1')).toHaveText(WOODPECKER.name)
+  await expect(page.locator('.card-summary')).toContainText('Gain 1 seed from the birdfeeder')
+  await context.close()
+})
+
+test('an address that names no card is answered as an unknown address, and shows the list', async ({ page }) => {
+  const response = await page.goto('card/99999')
+  expect(response.status()).toBe(404)
+  await expect(tiles(page).first()).toBeVisible()
+  await expect(dialog(page)).toHaveCount(0)
+})
+
+// ---- a wide screen ----
+
+for (const [width, height] of [[1280, 800], [1920, 1080]]) {
+  test(`at ${width}x${height} the first screen holds the card, the name, the numbers, the power and the start of the appendix entry`,
+    async ({ page, isMobile }) => {
+      test.skip(isMobile, 'a wide screen')
+      await page.setViewportSize({ width, height })
+      await open(page, WOODPECKER)
+
+      const card = await box(sheet(page).locator('.card-content'))
+      const name = await box(sheet(page).locator('h1'))
+      const numbers = await box(sheet(page).locator('app-card-tiles'))
+      const power = await box(sheet(page).locator('.how > .power'))
+      const entry = await box(sheet(page).locator('.note > div'))
+      for (const [what, part] of Object.entries({ card, name, numbers, power }))
+        expect(part.y + part.height, `the ${what} ends on the first screen`).toBeLessThanOrEqual(height)
+      // The appendix entry has begun: its heading and three of its lines.
+      const lineHeight = await sheet(page).locator('.note > div').evaluate(el => parseFloat(getComputedStyle(el).lineHeight))
+      expect(entry.y + 3 * lineHeight, 'three lines of the appendix entry').toBeLessThanOrEqual(height)
+
+      // The numbers stand open, in the card's own symbols.
+      await expect(sheet(page).locator('details')).toHaveCount(0)
+      expect(await symbols(sheet(page).locator('app-card-tiles .tile'))).toEqual(WOODPECKER_TILES)
+      for (const tile of await sheet(page).locator('app-card-tiles .tile').all()) await expect(tile).toBeVisible()
+
+      // The text is beside the card, in a column made for reading: wider than the 360px the dialog
+      // gave it, and a line of the appendix entry is neither a newspaper column nor the width of
+      // the window.
+      expect(power.x, 'the power stands beside the card').toBeGreaterThan(card.x + card.width)
+      expect(entry.width).toBeGreaterThan(480)
+      expect(entry.width).toBeLessThan(600)
+      const lines = await lineLengths(sheet(page).locator('.note > div'))
+      const full = lines.slice(0, -1)
+      expect(full.length, 'the appendix entry runs over several lines').toBeGreaterThan(2)
+      const average = full.reduce((sum, length) => sum + length, 0) / full.length
+      expect(average, `characters to a line (${lines.join(', ')})`).toBeGreaterThan(55)
+      expect(average, `characters to a line (${lines.join(', ')})`).toBeLessThanOrEqual(80)
+
+      // The site has no plate for this card, and the sheet has no column kept for one: the text
+      // column ends where the sheet's own padding begins.
+      await expect(sheet(page).locator('app-page-plate')).toHaveCount(0)
+      const columns = await sheet(page).evaluate(el => getComputedStyle(el).gridTemplateColumns.trim().split(/\s+/).length)
+      expect(columns).toBe(2)
+      const paper = await sheet(page).evaluate(el => {
+        const rect = el.getBoundingClientRect()
+        return { right: rect.right - parseFloat(getComputedStyle(el).paddingRight), width: rect.width }
+      })
+      expect(Math.abs(numbers.x + numbers.width - paper.right), 'the numbers reach the sheet\'s right-hand edge').toBeLessThan(1)
+      expect(paper.width, 'the sheet').toBeLessThanOrEqual(width)
+    })
+}
+
+test('a hummingbird card has the same page: the card, its name, and its bonus cards beside it', async ({ page, isMobile }) => {
+  await open(page, WOODSTAR)
+  await expect(sheet(page).locator('app-hummingbird-card')).toHaveCount(1)
+  await expect(sheet(page).locator('h1')).toHaveText(WOODSTAR.name)
+  // The card prints no number and no power, so the page has no tile, no fold and no power.
+  await expect(sheet(page).locator('app-card-tiles, details, .how')).toHaveCount(0)
+  await expect(sheet(page).locator('app-bonus-strip li').first()).toBeVisible()
+  if (!isMobile) {
+    const card = await box(sheet(page).locator('.card-content'))
+    const strip = await box(sheet(page).locator('app-bonus-strip'))
+    expect(strip.x, 'the bonus cards stand beside the card').toBeGreaterThan(card.x + card.width)
+    expect(strip.y, 'and not under it').toBeLessThan(card.y + card.height)
+  }
+})
+
+// The card draws some of its text in the colour of what is around it. The sheet has an ink of its
+// own for its texts, and that must not reach the card: it is drawn as the list and the link
+// previews draw it.
+test('the card on the page takes its text colour from the dialog, not from the sheet', async ({ page }) => {
+  await open(page, WOODPECKER)
+  const colour = (selector: string) => page.locator(selector).first().evaluate(el => getComputedStyle(el).color)
+  expect(await colour('.card-page .sheet .card-content')).toBe(await colour('.card-page'))
+  expect(await colour('.card-page .sheet .note')).not.toBe(await colour('.card-page'))
+})
+
+test('a bonus card keeps its dialog', async ({ page }) => {
+  await page.goto(`card/${ANATOMIST.id}`)
+  await expect(dialog(page)).toHaveAccessibleName(ANATOMIST.name)
+  await expect(page.locator('.card-page, app-card-page-bar')).toHaveCount(0)
+  await expect(page.locator('.card-detail-panel')).not.toHaveClass(/card-page-panel/)
+})
+
+// ---- a phone ----
+
+test('on a phone nothing reaches past the screen sideways, the bonus cards scroll inside their own row and the bar stays on top',
+  async ({ page, isMobile }) => {
+    test.skip(!isMobile, 'a phone')
+    await open(page, WOODPECKER)
+    const widths = await scroller(page).evaluate(el => ({
+      page: [el.scrollWidth, el.clientWidth], window: [document.documentElement.scrollWidth, window.innerWidth],
+    }))
+    expect(widths.page[0], 'the page is as wide as its content').toBe(widths.page[1])
+    expect(widths.window[0]).toBe(widths.window[1])
+
+    // The row of bonus cards is wider than the screen and scrolls by itself; the page stays put.
+    const row = sheet(page).locator('app-bonus-strip .strip')
+    await row.scrollIntoViewIfNeeded()
+    const [content, room] = await row.evaluate(el => [el.scrollWidth, el.clientWidth])
+    expect(content, 'the row of bonus cards is wider than the screen').toBeGreaterThan(room)
+    expect(room).toBeLessThanOrEqual(widths.window[1])
+    await row.evaluate(el => el.scrollTo({ left: 400 }))
+    await expect.poll(() => row.evaluate(el => el.scrollLeft)).toBeGreaterThan(100)
+    expect(await scroller(page).evaluate(el => [el.scrollLeft, window.scrollX])).toEqual([0, 0])
+    // A keyboard reaches the row, which is what lets it be scrolled without a finger.
+    await expect(row).toHaveAttribute('tabindex', '0')
+
+    // The bar is at the top of the screen wherever the page is, and over the sheet.
+    await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
+    await expect.poll(() => scroller(page).evaluate(el => el.scrollTop)).toBeGreaterThan(800)
+    expect((await box(bar(page))).y).toBe(0)
+    expect(await page.evaluate(() => !!document.elementFromPoint(innerWidth / 2, 20)?.closest('app-card-page-bar'))).toBe(true)
+  })
+
+test('on a phone the card\'s numbers are under one line, which opens and closes from the keyboard', async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'a phone')
+  await open(page, WOODPECKER)
+  const fold = sheet(page).locator('details.fold')
+  const line = fold.locator('summary')
+  await expect(line).toHaveText('The card in words')
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
+  await expect(fold.locator('.tile').first()).toBeHidden()
+  // Under the fold comes the power: the fold is one line high.
+  expect((await box(fold)).height).toBeLessThan(60)
+
+  await line.focus()
+  await page.keyboard.press('Enter')
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(true)
+  expect(await symbols(fold.locator('.tile'))).toEqual(WOODPECKER_TILES)
+  for (const tile of await fold.locator('.tile').all()) await expect(tile).toBeVisible()
+  await expect(fold.locator('.tile').nth(0)).toHaveText('5')
+  await expect(fold.locator('.tile').nth(5)).toHaveText('46 cm')
+
+  await page.keyboard.press('Space')
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
+})
+
+test('on a phone the related rulings are under their heading and their number, which opens from the keyboard',
+  async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'a phone')
+  await open(page, WOODPECKER)
+  const fold = sheet(page).locator('.rulings details.related')
+  const line = fold.locator('summary')
+  // The line is the heading the part has on a wide screen, and how many rulings are under it.
+  await expect(line).toHaveText('Additional related rulings (3)')
+  await expect(line.getByRole('heading', { level: 2 })).toHaveText('Additional related rulings')
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
+  await expect(fold.locator('.ruling').first()).toBeHidden()
+  expect((await box(fold)).height).toBeLessThan(60)
+  // The card's own ruling stands open above the fold, and the Fan Art line comes right under it.
+  await expect(sheet(page).locator('.rulings > .rules .ruling')).toHaveCount(1)
+  await expect(sheet(page).locator('.rulings > .rules .ruling')).toBeVisible()
+  const closed = { fold: await box(fold), fanArt: await box(sheet(page).locator('.fan-art')) }
+  expect(closed.fanArt.y - (closed.fold.y + closed.fold.height), 'from the fold to the Fan Art line').toBeLessThan(40)
+
+  await line.focus()
+  await page.keyboard.press('Enter')
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(true)
+  await expect(fold.locator('.ruling')).toHaveCount(3)
+  for (const ruling of await fold.locator('.ruling').all()) await expect(ruling).toBeVisible()
+  // Each general ruling under its own heading; two of these three share one.
+  await expect(fold.locator('.ruling h3')).toHaveText(['Caching', 'Rerolling dice', 'Rerolling dice'])
+  // Nothing in the open fold reaches past it.
+  const frame = await box(fold)
+  for (const ruling of await fold.locator('.ruling').all()) {
+    const inside = await box(ruling)
+    expect(inside.x).toBeGreaterThanOrEqual(frame.x)
+    expect(inside.x + inside.width).toBeLessThanOrEqual(frame.x + frame.width)
+  }
+
+  await page.keyboard.press('Space')
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
+})
+
+test('on a wide screen the related rulings stand open under their heading', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'a wide screen')
+  await open(page, WOODPECKER)
+  await expect(sheet(page).locator('.rulings details')).toHaveCount(0)
+  await expect(sheet(page).locator('.rulings > h2')).toHaveText(['Official rulings', 'Additional related rulings'])
+  for (const ruling of await sheet(page).locator('.rulings .ruling').all()) await expect(ruling).toBeVisible()
+  await expect(sheet(page).locator('.rulings .ruling')).toHaveCount(4)
+})
+
+// ---- nothing jumps ----
+
+// Layout shifts as the browser itself reports them, from the first byte on: the pictures of the
+// card, the fonts, the species links (fetched when the first card is opened) and the bonus cards
+// all arrive after the page is first drawn. The links are held back here as a slow connection
+// holds them, so that the card is certainly drawn before they are known. The widths are the ones
+// where the card is narrowest (a phone 320px wide, a window just wider than a phone's layout) and
+// widest (600px), because the links' line is as wide as the card: on a narrow card it used to
+// break in two, and on a wide one a hummingbird's two links stood beside their title. The cards
+// are a bird with a long text beside the card, one with a short text (its bonus cards are next
+// under the links), a hummingbird card, and at the two usual sizes a bird that has no links.
+const LINKS_PLACE = 74
+type LayoutShift = PerformanceEntry & { value: number, hadRecentInput: boolean, sources: { node: Node }[] }
+for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [761, 800], [900, 800], [1280, 800]]) {
+  test(`nothing in a card's page moves while its pictures, its fonts and its links arrive, ${width}px wide`,
+    async ({ page, isMobile }) => {
+    test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')
+    await page.setViewportSize({ width, height })
+    await page.addInitScript(() => {
+      const shifts: { value: number, inPage: boolean, what: string }[] = []
+      Object.assign(window, { shifts })
+      new PerformanceObserver(list => {
+        for (const entry of list.getEntries() as LayoutShift[]) {
+          if (entry.hadRecentInput) continue
+          for (const source of entry.sources || []) {
+            const node = source.node instanceof Element ? source.node : source.node?.parentElement
+            shifts.push({
+              value: entry.value,
+              // A node that is gone by now cannot be placed, and is counted as the page's.
+              inPage: !node || !!node.closest('.cdk-overlay-container'),
+              what: node ? `${node.tagName.toLowerCase()}.${node.className}` : '(gone)',
+            })
+          }
+        }
+      }).observe({ type: 'layout-shift', buffered: true })
+    })
+    let arrive = () => {}
+    await page.route('**/assets/data/species/*.json', async route => {
+      await new Promise<void>(done => arrive = done)
+      await route.continue()
+    })
+    const place = () => sheet(page).locator('.rail app-species-links').evaluate(el => el.getBoundingClientRect().height)
+
+    for (const card of [KINGFISHER, WOODCOCK, WOODSTAR, ...(width === 390 || width === 1280 ? [PIPIT] : [])]) {
+      await page.goto(`card/${card.id}`)
+      // The card is drawn and the links are not known yet: their place is held.
+      await expect(sheet(page).locator('.card-content .title')).toHaveText(card.name)
+      await expect(sheet(page).locator('.rail.links-pending')).toHaveCount(1)
+      expect(await place(), `the place held for the links of ${card.name}`).toBe(LINKS_PLACE)
+      await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+
+      arrive()
+      await shown(page, card)
+      if (card === PIPIT) await expect(sheet(page).locator('app-species-links a')).toHaveCount(0)
+      else await expect(sheet(page).locator('app-species-links a').first()).toBeVisible()
+      await expect(sheet(page).locator('app-bonus-strip li').first()).toBeVisible()
+      await page.waitForLoadState('networkidle')
+      await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+      // The links take exactly the place that was held, and so does their absence.
+      expect(await place(), `the place of the links of ${card.name}`).toBe(LINKS_PLACE)
+      const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts)
+      expect(shifts.filter(shift => shift.inPage), `layout shifts inside the page of ${card.name}`).toEqual([])
+    }
+  })
+}
+
+// The links are a title and one line, whatever the width, so that the place held for them is theirs.
+// A line that is longer than the card is wide is set in smaller letters: the three links of most
+// birds on the narrowest cards, and in another language a "Wikipedia (English)" on wider ones too.
+for (const [width, height] of [[320, 640], [390, 844], [761, 800], [1280, 800]]) {
+  test(`the species links are a title and one line of links under the card, ${width}px wide`,
+    async ({ page, context, baseURL, isMobile }) => {
+    test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')
+    await page.setViewportSize({ width, height })
+    // A visitor who has answered the cookie question: only such a visitor has a language of their own.
+    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+    const row = sheet(page).locator('.species-links')
+    const measured = () => row.evaluate(el => {
+      const card = el.closest('.card-wrapper').querySelector('.card-content').getBoundingClientRect()
+      const rect = (part: Element) => part.getBoundingClientRect()
+      const links = [...el.querySelectorAll('a')].map(rect)
+      return {
+        height: rect(el).height,
+        // One line: every link starts at the same height, each after the one before.
+        tops: new Set(links.map(link => Math.round(link.top))).size,
+        inOrder: links.every((link, i) => !i || link.left >= links[i - 1].right),
+        inside: links[0].left >= card.left && links[links.length - 1].right <= card.right + 0.5,
+        title: rect(el.querySelector('.title')).bottom <= links[0].top + 0.5,
+        letters: parseFloat(getComputedStyle(el.querySelector('.links')).fontSize),
+        full: parseFloat(getComputedStyle(el).fontSize),
+      }
+    })
+    const oneLine = { height: LINKS_PLACE, tops: 1, inOrder: true, inside: true, title: true }
+
+    await open(page, KINGFISHER)
+    await expect(row.getByRole('link')).toHaveText(['eBird', 'All About Birds', 'Wikipedia'])
+    const english = await measured()
+    expect(english).toMatchObject(oneLine)
+    // Smaller letters only where the card is too narrow for the line, and never unreadably small.
+    if (width === 320 || width === 761) expect(english.letters).toBeLessThan(english.full)
+    else expect(english.letters).toBe(english.full)
+    expect(english.letters).toBeGreaterThanOrEqual(13)
+
+    // The longest line the site has: three links, the last of them "Wikipedia (English)".
+    await context.addCookies([{ name: 'language', value: 'dk', url: baseURL }])
+    const FLYCATCHER = { id: 573, name: 'Acadian Flycatcher' }
+    await page.goto(`card/${FLYCATCHER.id}`)
+    await expectPath(page, `card/${FLYCATCHER.id}`)
+    await expect(row.getByRole('link')).toHaveText(['eBird', 'All About Birds', 'Wikipedia (English)'])
+    await page.evaluate(() => document.fonts.ready)
+    const danish = await measured()
+    expect(danish).toMatchObject(oneLine)
+    expect(danish.letters).toBeGreaterThanOrEqual(11)
+  })
+}
+
+// ---- the bar ----
+
+test('the bar names the card only while the page\'s own heading is out of view, and nothing in the bar moves', async ({ page, isMobile }) => {
+  await open(page, VULTURE)
+  const name = bar(page).locator('.bar-name')
+  // On a wide screen the heading is the page's own. On a phone the card carries the name, and the
+  // heading is the name printed on it.
+  const heading = isMobile ? sheet(page).locator('.card-content .title-border') : sheet(page).locator('h1')
+  const places = () => bar(page).evaluate(el => [...el.children].map(child => {
+    const rect = child.getBoundingClientRect()
+    return [rect.left, rect.right, rect.top, rect.bottom]
+  }))
+  const frames = () => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+
+  await expect(name).toHaveText(VULTURE.name)
+  await expect(name).toBeHidden()
+  // A screen reader has the name from the heading; the bar's copy is for the eye.
+  await expect(name).toHaveAttribute('aria-hidden', 'true')
+  const atTop = await places()
+  expect(atTop).toHaveLength(3)
+
+  // The last four pixels of the heading still show under the bar: no name yet.
+  const under = (await box(bar(page))).height
+  const at = await box(heading)
+  await scroller(page).evaluate((el, by) => el.scrollBy(0, by), at.y + at.height - under - 4)
+  await frames()
+  await expect(name).toBeHidden()
+  // Four pixels further the heading is gone, and the bar has the name.
+  await scroller(page).evaluate(el => el.scrollBy(0, 8))
+  await expect(name).toBeVisible()
+  await expect(name).toHaveCSS('opacity', '1')
+  expect(await places(), 'nothing in the bar has moved').toEqual(atTop)
+
+  await scroller(page).evaluate(el => el.scrollTo(0, 0))
+  await expect(name).toBeHidden()
+  expect(await places()).toEqual(atTop)
+})
+
+test('for a visitor who asked for less motion the name comes into the bar at once and the page opens without an animation',
+  async ({ page }) => {
+    await open(page, VULTURE)
+    const name = bar(page).locator('.bar-name')
+    const durations = () => name.evaluate(el => getComputedStyle(el).transitionDuration.split(', ').map(parseFloat))
+    expect(Math.max(...await durations()), 'the name fades in').toBeGreaterThan(0)
+
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    expect(Math.max(...await durations())).toBe(0)
+    await scroller(page).evaluate(el => el.scrollTo(0, 600))
+    await expect(name).toBeVisible()
+    await expect(name).toHaveCSS('opacity', '1')
+
+    // Opened anew with the setting on: the dialog itself opens without its animation, which is
+    // Angular Material's doing.
+    await page.reload()
+    await shown(page, VULTURE)
+    await expect(page.locator('mat-dialog-container')).toHaveClass(/_mat-animation-noopable/)
+  })
+
+// ---- the keyboard, and the way back ----
+
+test('the keyboard scrolls the page, reaches "All cards" first, and the way back ends on the tile', async ({ page }) => {
+  await page.goto('./')
+  await searchBox(page).fill(VULTURE.name)
+  const tile = tiles(page).filter({ has: page.locator('.title', { hasText: VULTURE.name }) }).locator('mat-card')
+  await tile.focus()
+  await page.keyboard.press('Enter')
+  await shown(page, VULTURE)
+  // The focus is on the dialog itself, which is what makes a screen reader say the card's name.
+  await expect(page.locator('mat-dialog-container')).toBeFocused()
+
+  // From there the keys that scroll a page scroll this one.
+  const top = () => scroller(page).evaluate(el => el.scrollTop)
+  await page.keyboard.press('Space')
+  await expect.poll(top).toBeGreaterThan(300)
+  await page.keyboard.press('Shift+Space')
+  await expect.poll(top).toBe(0)
+  await page.keyboard.press('End')
+  await expect.poll(() => scroller(page).evaluate(el => Math.round(el.scrollTop + el.clientHeight - el.scrollHeight))).toBe(0)
+  await page.keyboard.press('Home')
+  await expect.poll(top).toBe(0)
+  await page.keyboard.press('ArrowDown')
+  await expect.poll(top).toBeGreaterThan(0)
+  expect(await page.evaluate(() => window.scrollY), 'the list behind the page has not moved').toBe(0)
+
+  // The first stop of Tab is the way back.
+  await page.keyboard.press('Tab')
+  await expect(allCards(page)).toBeFocused()
+  await page.keyboard.press('Enter')
+  await expect(dialog(page)).toHaveCount(0)
+  await expectPath(page, '')
+  await expect(searchBox(page)).toHaveValue(VULTURE.name)
+  await expect(tile).toBeFocused()
+
+  // Escape and Back close it the same way.
+  await page.keyboard.press('Enter')
+  await shown(page, VULTURE)
+  await page.keyboard.press('Escape')
+  await expect(dialog(page)).toHaveCount(0)
+  await expect(tile).toBeFocused()
+  await page.keyboard.press('Enter')
+  await shown(page, VULTURE)
+  await page.goBack()
+  await expect(dialog(page)).toHaveCount(0)
+  await expect(tile).toBeFocused()
+})
+
+test('"All cards" returns to the list at the place and the tile the card was opened from', async ({ page }) => {
+  await page.goto('./')
+  await expect(tiles(page).first()).toBeVisible()
+  await page.evaluate(() => window.scrollTo(0, 600))
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(600)
+  // A tile already on screen, so that clicking it does not scroll the list first.
+  const index = await tiles(page).evaluateAll(els => els.findIndex(el => el.getBoundingClientRect().top > 80))
+  const tile = tiles(page).nth(index).locator('mat-card')
+  await tile.click()
+  await expect(dialog(page)).toHaveCount(1)
+  await expect(allCards(page)).toBeVisible()
+
+  await allCards(page).click()
+  await expect(dialog(page)).toHaveCount(0)
+  await expectPath(page, '')
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(600)
+  await expect(tile).toBeFocused()
+})
+
+test('"All cards" on a card\'s address with a view after it leads to exactly that list', async ({ page }) => {
+  const VIEW = '?find=woodpecker&habitat=forest'
+  const names = () => tiles(page).locator('.title').allTextContents()
+  await page.goto(`./${VIEW}`)
+  await expect(tiles(page).first()).toBeVisible()
+  const list = { names: await names(), birds: await birdCount(page) }
+  expect(list.names.map(name => name.trim())).toContain(WOODPECKER.name)
+
+  await page.goto(`card/${WOODPECKER.id}${VIEW}`)
+  await shown(page, WOODPECKER)
+  expect(address(page)).toBe(`card/${WOODPECKER.id}${VIEW}`)
+  await allCards(page).click()
+  await expect(dialog(page)).toHaveCount(0)
+  await expect.poll(() => address(page)).toBe(VIEW)
+  await expect(searchBox(page)).toHaveValue('woodpecker')
+  expect({ names: await names(), birds: await birdCount(page) }).toEqual(list)
+})
+
+test('a click beside the sheet goes back to the list, and a selection dragged across the sheet\'s edge does not',
+  async ({ page, isMobile }) => {
+  test.skip(isMobile, 'on a phone the sheet is as wide as the screen')
+  await open(page, WOODPECKER)
+  const paper = await box(sheet(page))
+  expect(paper.x, 'there is room beside the sheet').toBeGreaterThan(40)
+  const entry = await box(sheet(page).locator('.note > div'))
+  const selected = () => page.evaluate(() => getSelection().toString().length)
+  // A page that closes is not gone at once: it leaves after its animation, and the address follows.
+  // So a look straight after the drag sees the page whether it is closing or not; this one waits.
+  const staysOpen = async () => {
+    await page.waitForTimeout(600)
+    await expect(dialog(page)).toHaveCount(1)
+    await expectPath(page, `card/${WOODPECKER.id}`)
+  }
+
+  // A selection of the appendix entry, dragged out of the sheet and let go beside it.
+  await page.mouse.move(entry.x + 200, entry.y + 10)
+  await page.mouse.down()
+  await page.mouse.move(paper.x + paper.width + 20, entry.y + 40, { steps: 5 })
+  await page.mouse.up()
+  expect(await selected(), 'characters selected by the drag out of the sheet').toBeGreaterThan(20)
+  await staysOpen()
+
+  // And the other way: begun in the margin beside the sheet, which is how a paragraph is often
+  // selected, and let go on the text. The browser reports a click on the page for this one too.
+  await page.mouse.click(entry.x + 5, entry.y + 5)
+  expect(await selected()).toBe(0)
+  await page.mouse.move(paper.x - 30, entry.y + 10)
+  await page.mouse.down()
+  await page.mouse.move(entry.x + 300, entry.y + 60, { steps: 8 })
+  await page.mouse.up()
+  expect(await selected(), 'characters selected by the drag into the sheet').toBeGreaterThan(100)
+  await staysOpen()
+
+  await page.mouse.click(paper.x / 2, 400)
+  await expect(dialog(page)).toHaveCount(0)
+  await expectPath(page, '')
+})
+
+// ---- what the page says ----
+
+test('the headings of a card\'s page come in order and none is empty', async ({ page }) => {
+  await open(page, VULTURE)
+  const headings = await dialog(page).locator('h1, h2, h3, h4, h5, h6').evaluateAll(els => els.map(el => ({
+    level: Number(el.tagName[1]),
+    // A heading may be written in the game's symbols, each of which has its name as a text.
+    text: (el.textContent + ' ' + [...el.querySelectorAll('img')].map(img => img.alt).join(' ')).trim(),
+  })))
+  expect(headings[0]).toEqual({ level: 1, text: VULTURE.name })
+  expect(headings.filter(heading => heading.level === 1)).toHaveLength(1)
+  expect(headings.filter(heading => !heading.text), 'headings without a text').toEqual([])
+  headings.slice(1).forEach((heading, i) =>
+    expect(heading.level - headings[i].level, `"${heading.text}" after "${headings[i].text}"`).toBeLessThanOrEqual(1))
+  const parts = headings.filter(heading => heading.level === 2).map(heading => heading.text.replace(/\s+/g, ' '))
+  expect(parts).toEqual(['Appendix entry', 'Compatible bonus cards (Best point value)', 'Official rulings', 'Additional related rulings',
+    'Fan Art Pack'])
+})
+
+test('a card reached from a ruling of another is drawn anew: its own eggs, its own numbers', async ({ page }) => {
+  await open(page, KINGFISHER)
+  const eggs = () => sheet(page).locator('.card-content .eggs .egg').count()
+  expect(await eggs()).toBe(4)
+  await dialog(page).locator(`[applink="/card/${MOORHEN.id}"]`).first().click()
+  await shown(page, MOORHEN)
+  await expect(sheet(page).locator('h1')).toHaveText(MOORHEN.name)
+  // The card kept the previous bird's eggs when the open dialog was handed the next bird.
+  expect(await eggs()).toBe(6)
+  expect(await scroller(page).evaluate(el => el.scrollTop), 'the page starts at its top').toBe(0)
+})
+
+test('the site has no plate, and a card\'s page asks for none', async ({ page, guard }) => {
+  await open(page, WOODPECKER)
+  await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
+  await page.waitForLoadState('networkidle')
+  await expect(page.locator('app-page-plate')).toHaveCount(0)
+  expect(guard.requests.filter(url => /plates/.test(url)), 'requests about plates').toEqual([])
+})

@@ -3390,6 +3390,12 @@
     "Wikipedia (English)": {
       "Translated": null
     },
+    "The card in words": {
+      "Translated": "Korta \u017eod\u017eiais"
+    },
+    "All cards": {
+      "Translated": null
+    },
     "Guess today's bird": {
       "Translated": null
     },
@@ -3403,9 +3409,6 @@
       "Translated": null
     },
     "No. {n}": {
-      "Translated": null
-    },
-    "All cards": {
       "Translated": null
     },
     "How to play": {

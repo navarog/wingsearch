@@ -62,9 +62,10 @@ export const test = base.extend<{ guard: SiteGuard }>({
     context.on('response', response => {
       const url = response.url()
       if (!own(url) || response.status() < 400 || expected(url)) return
-      // An address the build has no page for is served by 404.html with status 404, exactly as
-      // on GitHub Pages, and the app then routes on the address. That is not a failure; anything
-      // else 4xx is.
+      // An address the site has no file for is served by 404.html with status 404, exactly as on
+      // GitHub Pages, and the app then routes on the address bar. That is not a failure; anything
+      // else 4xx is. (A card's address and the daily puzzle's have a file, card/<id>.html and
+      // daily.html, and are answered with 200.)
       if (response.request().isNavigationRequest() && response.status() === 404) return
       problems.push(`HTTP ${response.status()}: ${url}`)
     })

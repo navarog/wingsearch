@@ -1,0 +1,6 @@
+<button type="button" class="back" matDialogClose><span aria-hidden="true">‹</span> {{words('All cards')}}</button>
+<!-- A screen reader has the name from the page's heading, which is also the dialog's name. -->
+<span class="bar-name" [class.shown]="named" aria-hidden="true">{{name}}</span>
+<button mat-icon-button matDialogClose class="close" aria-label="Close">
+  <mat-icon>close</mat-icon>
+</button>

@@ -41,7 +41,6 @@ import { AnalyticsService } from './analytics.service'
 import { ConsentComponent } from './consent/consent.component'
 import { BirdCardDetailComponent } from './bird-card/bird-card-detail/bird-card-detail.component'
 import { BonusCardDetailComponent } from './bonus-card/bonus-card-detail/bonus-card-detail.component'
-import { HummingbirdCardDetailComponent } from './hummingbird-card/hummingbird-card-detail/hummingbird-card-detail.component'
 import { AppEffects } from './store/app.effects'
 import { TranslatePipe } from './translate.pipe'
 import { LanguageDialogComponent } from './search/language-dialog/language-dialog.component'
@@ -54,6 +53,10 @@ import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
 import { DailyLinkComponent } from './daily/daily-link.component'
+import { PagePlateComponent } from './page-plate/page-plate.component'
+import { CardPageBarComponent } from './bird-card/card-page-bar/card-page-bar.component'
+import { CardTilesComponent } from './bird-card/card-tiles/card-tiles.component'
+import { BonusStripComponent } from './bonus-card/bonus-strip/bonus-strip.component'
 import { LenientUrlSerializer, ViewUrlStrategy } from './view-url-strategy'
 import { SitePlatformLocation } from './browser-history'
 
@@ -72,7 +75,6 @@ import { SitePlatformLocation } from './browser-history'
     ConsentComponent,
     BirdCardDetailComponent,
     BonusCardDetailComponent,
-    HummingbirdCardDetailComponent,
     TranslatePipe,
     LanguageDialogComponent,
     AssetPackDialogComponent,
@@ -84,6 +86,10 @@ import { SitePlatformLocation } from './browser-history'
     SafePipe,
     SpeciesLinksComponent,
     DailyLinkComponent,
+    PagePlateComponent,
+    CardPageBarComponent,
+    CardTilesComponent,
+    BonusStripComponent,
   ],
   imports: [
     BrowserModule,
@@ -129,6 +135,6 @@ import { SitePlatformLocation } from './browser-history'
   ],
   bootstrap: [AppComponent]
   // `entryComponents` was removed with ViewEngine: Ivy resolves dialog components from the
-  // `open()` call site, so the four dialogs need no separate declaration.
+  // `open()` call site, so the dialogs need no separate declaration.
 })
 export class AppModule { }
