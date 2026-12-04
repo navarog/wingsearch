@@ -3,8 +3,8 @@ import { DAILY_TITLE } from '../src/app/daily/daily-route'
 import { numberOn } from '../src/app/daily/daily-schedule'
 import { Told, heard, leave, visitor } from './analytics-stand-in'
 import {
-  TODAY, ZONE, answerOf, at, drawn, figures, guess, guessBox, helpSheet, openDaily, reveal, rows, stored, tabTo, wrongGuessThat,
-  wrongGuesses,
+  TODAY, ZONE, answerOf, at, atRest, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows, stored, tabTo,
+  wrongGuessThat, wrongGuesses,
 } from './daily'
 import { test, expect, expectPath, searchBox, tiles } from './fixtures'
 
@@ -158,7 +158,7 @@ test('eight wrong guesses end the game: the bird is shown, with its clues and wi
   expect(text.length).toBe(10)
 
   await reveal(page).locator('button.results').click()
-  expect(await figures(page)).toEqual([1, 0, 0, 0])
+  await expectFigures(page, [1, 0, 0, 0])
 })
 
 test('giving up asks first, and then shows the bird', async ({ page }) => {
@@ -180,7 +180,7 @@ test('giving up asks first, and then shows the bird', async ({ page }) => {
   await expect(reveal(page).locator('.name')).toHaveText(NAME)
   await expect(reveal(page).locator('.values app-daily-tile')).toHaveCount(7)
   await reveal(page).locator('button.results').click()
-  expect(await figures(page)).toEqual([1, 0, 0, 0])
+  await expectFigures(page, [1, 0, 0, 0])
 })
 
 test('a reload keeps the game, hints included, and what the browser keeps names no bird', async ({ page }) => {
@@ -236,7 +236,7 @@ test('the next day arrives while the page is open: a new bird, and the streak go
   await guess(page, answerOf(TODAY + 1)['Common name'])
   await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
   await reveal(page).locator('button.results').click()
-  expect(await figures(page)).toEqual([2, 2, 2, 2])
+  await expectFigures(page, [2, 2, 2, 2])
 })
 
 // The night the clocks go forward in the tests' zone (28 March 2027) makes a day of 23 hours. The
@@ -358,7 +358,7 @@ test('with storage refused the game is played, and the page says nothing can be 
   await guess(page, NAME)
   await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
   await reveal(page).locator('button.results').click()
-  expect(await figures(page)).toEqual([1, 1, 1, 1])
+  await expectFigures(page, [1, 1, 1, 1])
   await expect(page.locator('app-daily-stats .kept')).toHaveText(notKept)
   await page.locator('app-daily-stats .done').click()
 
@@ -372,40 +372,59 @@ test('"Clear my results" asks first and forgets everything', async ({ page }) =>
   await openDaily(page)
   await guess(page, NAME)
   await reveal(page).locator('button.results').click()
-  expect(await figures(page)).toEqual([1, 1, 1, 1])
+  await expectFigures(page, [1, 1, 1, 1])
   await expect(page.locator('app-daily-stats .kept'))
     .toHaveText('Your results and streak are kept in this browser, whatever you answered about cookies.')
   await expect(page.locator('app-daily-stats .counted')).toContainText('If you accepted cookies, Google Analytics counts')
   await page.locator('app-daily-stats .clear').click()
   await page.locator('app-daily-stats .clear-no').click()
-  expect(await figures(page)).toEqual([1, 1, 1, 1])
+  await expectFigures(page, [1, 1, 1, 1])
   await page.locator('app-daily-stats .clear').click()
   await page.locator('app-daily-stats .clear-yes').click()
   await expect(page.locator('app-daily-stats .note')).toHaveText('Cleared.')
-  expect(await figures(page)).toEqual([0, 0, 0, 0])
+  await expectFigures(page, [0, 0, 0, 0])
   expect(await stored(page)).toBeNull()
 })
 
 // The tiles of a new row turn over and the reveal arrives; for a visitor who asked their device for
 // less motion, nothing on the page moves at all.
 test.describe('motion', () => {
-  /** The animations and transitions running in the puzzle's page at this moment. */
+  /** The animations and transitions on the page at this moment, the ones that wait for their turn among them. */
   const moving = (page: Page) => page.evaluate(() => document.getAnimations().length)
+
+  /**
+   * From here on the page writes down every animation and transition that starts in it. A look at
+   * what is moving "straight after a guess" can come too late, since a row has turned over within
+   * a second, and can come between two movements; what has started stays written down.
+   */
+  const noteMotion = (page: Page) => page.evaluate(() => {
+    const started: string[] = (window as unknown as { started: string[] }).started = []
+    // A component's stylesheet may give its animations a name with the component's mark before it.
+    document.addEventListener('animationstart', event => started.push(event.animationName.split('_').pop()), true)
+    document.addEventListener('transitionrun', event => started.push(`a transition of ${event.propertyName}`), true)
+  })
+  const started = (page: Page) => page.evaluate(() => (window as unknown as { started: string[] }).started)
 
   test('a new row and the reveal move', async ({ page }) => {
     await openDaily(page)
+    await noteMotion(page)
     await guess(page, wrongGuesses(1)[0])
-    expect(await moving(page), 'animations straight after a guess').toBeGreaterThan(0)
+    // The row's seven tiles turn over, one after another.
+    await expect.poll(() => started(page), { message: 'what moved after a guess' }).toEqual(Array(7).fill('turn'))
     await guess(page, NAME)
-    expect(await moving(page), 'animations straight after the last guess').toBeGreaterThan(0)
+    // The last row turns over too, the picture rises, the words appear and the result bounces.
+    await expect.poll(async () => [...new Set((await started(page)).slice(7))].sort(), { message: 'what moved after the last guess' })
+      .toEqual(['appear', 'cheer', 'rise', 'turn'])
   })
 
   test('nothing moves for a visitor who asked for reduced motion', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' })
     await openDaily(page)
+    await noteMotion(page)
     await guess(page, wrongGuesses(1)[0])
     expect(await moving(page), 'animations straight after a guess').toBe(0)
     await page.locator('.open-stats').click()
+    await expect(page.locator('app-daily-stats dialog')).toBeVisible()
     expect(await moving(page), 'animations as the results sheet opens').toBe(0)
     await page.locator('app-daily-stats .done').click()
     await guess(page, NAME)
@@ -413,6 +432,9 @@ test.describe('motion', () => {
     // The reveal is there at once, whole.
     await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
     expect(await reveal(page).locator('.plate').evaluate(plate => getComputedStyle(plate).opacity)).toBe('1')
+    // And nothing started and ended between those looks.
+    await drawn(page)
+    expect(await started(page), 'what started to move during the game').toEqual([])
   })
 })
 
@@ -424,7 +446,11 @@ test('on a phone with its keyboard up, the box, the birds it lists and the newes
   const height = 470
   await page.setViewportSize({ width: 390, height })
   await guessBox(page).tap()
+  // The page brings the box to the top of the screen as it takes the focus, and draws the list of
+  // birds a moment after the last letter: both are waited for before anything is measured.
+  await expect(guessBox(page)).toBeFocused()
   await page.keyboard.type('gre')
+  await drawn(page)
   const onScreen = async (selector: string) => {
     const { top, bottom } = await page.locator(selector).first().evaluate(element => {
       const box = element.getBoundingClientRect()
@@ -550,6 +576,8 @@ for (const width of [320, 344, 360, 375, 390]) {
     for (const name of widest) await guess(page, name)
     await page.evaluate(() => document.fonts.ready)
     await expect(page.locator('.labels-tiles span')).toHaveText(['Habitat', 'Food', 'Nest', 'Wingspan', 'Points', 'Eggs', 'Power'])
+    // The newest row's tiles are still turning over; the board is measured once they lie flat.
+    await atRest(page)
     // The newest row is the first.
     const printed = (clue: string) => rows(page).locator(`.${clue} .text`).allTextContents().then(all => all.map(text => text.trim()))
     expect((await printed('power')).slice(-5), 'the five words of a power').toEqual(['white', 'yellow', 'teal', 'pink', 'brown'])
@@ -565,7 +593,8 @@ for (const width of [320, 344, 360, 375, 390]) {
 
     await guess(page, NAME)
     await expect(reveal(page).locator('.result')).toHaveText('Solved in 8!')
-    await expect(reveal(page).locator('.plate')).toHaveCSS('opacity', '1')
+    // The reveal arrives with a movement, and its result line is for a moment larger than it stays.
+    await atRest(page)
     expect(await tooNarrow(page, width), 'on the solved page').toEqual([])
     await reveal(page).locator('button.results').click()
     await expect(page.locator('app-daily-stats .done')).toBeVisible()

@@ -260,9 +260,13 @@ back in its bar, Close, Escape and, in a window on a desk, a click beside the sh
 list, from where Back is the card again and then the solved puzzle. The click beside the sheet is
 at a place and not on an element, so it waits for nothing by itself: a dialog opens at four fifths
 of its size and grows, and the test waits until it has before it measures where the sheet begins.
-With `localStorage` refused the game is played and the page says nothing can be kept. A
-new row's tiles and the reveal must be animating straight after a guess, and for a visitor who
-asked for reduced motion no animation or transition may be running at those moments. At the
+With `localStorage` refused the game is played and the page says nothing can be kept. The page is
+made to write down every animation and transition that starts in it: after a guess the seven
+tiles of the new row must have turned over, after the last guess the reveal's movements must have
+started as well, and for a visitor who asked for reduced motion nothing may start through a whole
+game. The tests that measure the tiles or the reveal do so once no movement is running (`atRest`
+in daily.ts): a tile that is turning over is not as high as it will be, and the result line is
+for a moment larger than it stays. At the
 phone size one test shrinks the screen to what an on-screen keyboard leaves and requires the
 guess box, the first birds of its list and the newest row to be on it; it then scrolls down to
 the older rows, as a player does to read them, guesses again, and requires the new row whole

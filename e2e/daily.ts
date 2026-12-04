@@ -81,8 +81,18 @@ export async function guess(page: Page, name: string) {
  */
 export const drawn = (page: Page) => page.evaluate(() => new Promise<void>(done => requestAnimationFrame(() => setTimeout(done))))
 
-/** The four figures of the results sheet, which has to be open: played, won, streak, best streak. */
-export const figures = (page: Page) => page.locator('app-daily-stats .figures dd').allTextContents().then(all => all.map(Number))
+/**
+ * Waits until nothing on the page is moving: a new row's tiles have turned over, the reveal has
+ * arrived. What is measured while it moves is not where, or as large as, it will be.
+ */
+export const atRest = (page: Page) =>
+  expect.poll(() => page.evaluate(() => document.getAnimations().length), { message: 'movements still running on the page' }).toBe(0)
+
+/** The results sheet is open and shows these four figures: played, won, streak, best streak. */
+export async function expectFigures(page: Page, figures: [number, number, number, number]) {
+  await expect(page.locator('app-daily-stats dialog')).toBeVisible()
+  await expect(page.locator('app-daily-stats .figures dd')).toHaveText(figures.map(String))
+}
 
 /** What the browser keeps for the puzzle, as text. */
 export const stored = (page: Page) => page.evaluate(() => localStorage.getItem('wingsearch.daily'))
