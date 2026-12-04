@@ -315,9 +315,12 @@ function fontFaces() {
 const hasGlyph = (faces, c) => faces.some(f => (!f.ranges || f.ranges.some(([a, b]) => c >= a && c <= b)) && codePoints(f.file).has(c));
 
 // The subsets Google's stylesheet offered for each family when the fonts moved here (3 December
-// 2026). Dropping one would send a script back to a system font.
+// 2026). Dropping one would send a script back to a system font. Jost has one more, `ukrainian`,
+// which is the site's own: the six letters Jost lacks (test/jost-ukrainian.test.mjs holds the two
+// files to that). It stands first, so that the `cyrillic` face, whose range covers those letters
+// too, is asked before it.
 const SUBSETS = {
-  Jost: { styles: ['normal', 'italic'], subsets: ['cyrillic', 'latin-ext', 'latin'] },
+  Jost: { styles: ['normal', 'italic'], subsets: ['ukrainian', 'cyrillic', 'latin-ext', 'latin'] },
   'Open Sans': { styles: ['normal', 'italic'],
     subsets: ['cyrillic-ext', 'cyrillic', 'greek-ext', 'greek', 'hebrew', 'math', 'symbols', 'vietnamese', 'latin-ext', 'latin'] },
   Pangolin: { styles: ['normal'], subsets: ['cyrillic-ext', 'cyrillic', 'vietnamese', 'latin-ext', 'latin'] },
@@ -329,6 +332,8 @@ const SUBSETS = {
 // system font, and one that gains a code point makes visitors download a file for nothing, and
 // neither shows in any other check: the files and their order stay the same.
 const RANGES = {
+  // Not Google's: the six code points of the site's own `ukrainian` faces of Jost.
+  ukrainian: { ranges: 4, codePoints: 6, sha256: 'ec176a6384899c71' },
   cyrillic: { ranges: 5, codePoints: 102, sha256: '2ced24687f1593bd' },
   'latin-ext': { ranges: 17, codePoints: 1166, sha256: '96e4bb806db77c8b' },
   latin: { ranges: 19, codePoints: 387, sha256: 'be76e48cf21b7ed9' },
@@ -379,9 +384,11 @@ test('Jost, Open Sans and Pangolin keep every subset, each under its own unicode
 });
 
 // Letters of the Latin and Cyrillic alphabets that the text families cannot draw, so that a
-// browser takes them from a system font. Jost has no Ukrainian letters; that was so when Google
-// served it, too. An addition here means a letter is drawn in another face than its neighbours.
-const NO_GLYPH = { Jost: 'ЄІЇєії', 'Open Sans': '', Pangolin: '' };
+// browser takes them from a system font. There are none. Jost's own files have no Є І Ї є і ї,
+// and until the `ukrainian` faces a browser took those six from a system font; that was so when
+// Google served Jost, too. An addition here means a letter is drawn in another face than its
+// neighbours.
+const NO_GLYPH = { Jost: '', 'Open Sans': '', Pangolin: '' };
 
 test('every Latin and Cyrillic letter of every language has a glyph in Jost, Open Sans and Pangolin', () => {
   const data = path.join(root, 'src/assets/data');

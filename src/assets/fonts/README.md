@@ -22,6 +22,8 @@ address, and the font file carries the credit and the address.
 | `jost-latin-wght-italic.woff2` | Jost Italic, weights 100 to 900, latin | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-wght-italic.woff2` | `0cadc07f42c10553256ae8fd50fe5eb8b09afe79443f68f50a977fdfc8d25ea8` |
 | `jost-latin-ext-wght-italic.woff2` | Jost Italic, weights 100 to 900, latin-ext | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-ext-wght-italic.woff2` | `11391200629cbca418e8725426a9b8b3487de41079ad0425597b7ef6a34e3d27` |
 | `jost-cyrillic-wght-italic.woff2` | Jost Italic, weights 100 to 900, cyrillic | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-cyrillic-wght-italic.woff2` | `013098b0c5cd02ba9df0f917d2f9131c0c1ed2552ec878b56e5ad3c41691f734` |
+| `jost-ukrainian-wght-normal.woff2` | Jost, weights 100 to 900, the letters Є І Ї є і ї, made from Jost's own glyphs | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-wght-normal.woff2` and `files/jost-cyrillic-wght-normal.woff2`, put together | `39c6091c8346f09a115ce61aabb296f0ae0017ac8f1ad5336f0115ca2d2625a9` |
+| `jost-ukrainian-wght-italic.woff2` | Jost Italic, weights 100 to 900, the letters Є І Ї є і ї, made from Jost's own glyphs | Owen Earl | OFL-1.1 | `Jost-OFL.txt` | https://github.com/indestructible-type/Jost | `@fontsource-variable/jost` 5.3.0 | `files/jost-latin-wght-italic.woff2` and `files/jost-cyrillic-wght-italic.woff2`, put together | `b2516835ff6e1919b35412ac7d8e46e568d68c1a2b3740d5313f7aed15471423` |
 | `open-sans-latin-wdth75-400-normal.woff2` | Open Sans Condensed, latin | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-latin-wdth-normal.woff2`, instanced | `741a42fea36222cae697af43a867008b7d0ed8b3c3fe39959ff5164bf2260754` |
 | `open-sans-latin-ext-wdth75-400-normal.woff2` | Open Sans Condensed, latin-ext | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-latin-ext-wdth-normal.woff2`, instanced | `54a519636341fddc6bff44cdbd206d630d92cfeaa1432f7955ee803d05a2d62e` |
 | `open-sans-vietnamese-wdth75-400-normal.woff2` | Open Sans Condensed, vietnamese | Steve Matteson | OFL-1.1 | `OpenSans-OFL.txt` | https://github.com/googlefonts/opensans | `@fontsource-variable/open-sans` 5.3.0 | `files/open-sans-vietnamese-wdth-normal.woff2`, instanced | `8c6e4cc7fdbced1715e6bffc44920632b1d51cbd3c4a2b1fc5a154cd2bf964c2` |
@@ -59,7 +61,9 @@ What each one is used for:
 - **Yellowtail**: the scientific names on bird and hummingbird cards. It replaces Thirsty Rough
   Light, a commercial font whose licence does not allow publishing the file here.
 - **Jost**: the running text: notes and rulings in the card dialogs, the text of bonus cards,
-  the species links and the footer.
+  the species links and the footer. Jost has no Є І Ї є і ї; the two `jost-ukrainian` files
+  hold those six letters, made from Jost's own glyphs (see "The six Ukrainian letters of Jost"
+  below).
 - **Open Sans**, condensed to width 75: the power text and the flavour text on bird cards.
 - **Pangolin**: the card counts, the labels of the search form and the names of bonus cards.
 - **Material Icons**: the icons in the search form and on the close button of a card's dialog.
@@ -88,13 +92,15 @@ licence test reads what is served.
 each with Google's `unicode-range`, so a browser downloads only the subsets whose characters a
 page sets. Jost has three subsets (latin, latin-ext, cyrillic), Pangolin five (those and
 vietnamese, cyrillic-ext), Open Sans ten (those five and greek, greek-ext, hebrew, math, symbols).
+Jost has a fourth here, `ukrainian`, which is the site's own and not Google's.
 The ranges are Google's, read from the production build of the site as it was. For three subsets
 (latin-ext, math, symbols) Google's range is a few code points wider than the range in the
 package's own stylesheet, which is why the packages' stylesheets are not used.
 
 - **Jost, Pangolin**: the packages' files, unchanged. Nine of the eleven are files the site's
   pages requested from Google in one of its twelve languages, and those nine are byte for byte
-  what Google served.
+  what Google served. (The two `jost-ukrainian` files are not package files; they are described in
+  their own section below.)
 - **Material Icons** comes from `material-icons`, not from `@fontsource/material-icons`: the file
   is the same in both, but the Fontsource package labels it OFL-1.1, and the font is published
   under the Apache License 2.0, which is the licence `material-icons` carries. The package's
@@ -143,6 +149,72 @@ done
 When Google publishes a new version of one of these fonts, nothing here changes by itself. To
 take it, repeat the steps with the newer package, and compare the subsets and `unicode-range`s of
 the package's stylesheet with `src/_fonts.scss`.
+
+## The six Ukrainian letters of Jost
+
+Jost 3.710 has the Russian alphabet, but not the letters Ukrainian adds to it that the site's
+text uses: Є І Ї є і ї. In Ukrainian text set in Jost, a browser took those six from a font of
+the visitor's system, so words had letters of another shape and weight in the middle. The two
+`jost-ukrainian` files hold exactly those six letters, in Jost's own shapes, with Jost's weight
+axis.
+
+**No outline in them was drawn anew.** A script copies or turns outlines that are in Jost: it
+reads Jost's own files, takes six of their glyphs and writes them out under the six code points,
+four as they stand and two turned half a turn. The script holds no outline of its own, so every
+point of the six letters is a point of a Jost glyph, where Jost has it or turned:
+
+- **І і Ї ї** are Jost's Latin I i Ï ï, unchanged: the same outlines, widths and variations.
+- **Є є** are Jost's Э э turned half a turn: the whole letter, bowl and bar, in every master of
+  the weight axis. No outline is drawn anew and no point is rounded. The letter turns about the
+  middle of its height, keeps the width Jost gave Э э, and stands so that its round side is
+  where the round side of Jost's С с is.
+  - Up to the regular weight this is Jost's С с with a bar: there Jost's Э is its С turned half
+    a turn, to within 3 thousandths of the font size, with a bar added.
+  - In the heavier weights it is not. Jost thins and opens the bowl of Э to make room for the
+    bar, by up to 32 thousandths at weight 900, and Є є have that bowl. С с with the same bar
+    would close up: at weight 900 the bar would be thicker than the opening it stands in.
+  - є is as wide as э, which is not always as wide as с. Below the regular weight э is a little
+    wider (4 thousandths at weight 300, 10 at weight 100), and in the italic above it too (up to
+    3 thousandths, at weight 900).
+- **One thing is added**: a kerning pair for two Ї and for two ї in a row. The dots of Jost's ï
+  reach past the letter's own width, which no Latin word notices; in «її» (her, its) the two
+  inner dots would run into one. The pair sets them about a third as far apart as the two dots
+  of one ї.
+- **«ії» is left as Jost spaces i and ï.** At the weights the site sets Jost in, 300 and 400,
+  the dot of і stands 38 to 66 thousandths from the first dot of ї, which is more than the pair
+  gives «її». From weight 600 up the two dots touch. Nothing on the site is that heavy; text
+  that is would want a pair here too.
+
+`src/_fonts.scss` declares the two files as faces of Jost under a `unicode-range` of only those
+six code points (`U+0404, U+0406-0407, U+0454, U+0456-0457`), so a page in another language
+never asks for them. The letters of a word then come from two files, and a browser does not
+kern across files. For І і Ї ї nothing is lost: Jost has no kerning pair for I, i, Ï or ï. Є and
+є do without pairs of the kind Jost has for С and с, the letters nearest to them in shape (Тс,
+Гс, Ус and others, 15 to 100 thousandths of the font size).
+
+This is a modified version of the font. The licence (OFL-1.1, `Jost-OFL.txt`) allows that, on
+the conditions that the copyright notice and the licence stay with the files, that they are
+not given another licence, and that a reserved font name is not used; Jost reserves none. The
+files keep the copyright notice and the licence address in their name table, and are named
+"Jost Ukrainian Letters" there, with a description of what was changed, so that nobody takes
+them for the designer's own files.
+
+They are made by [scripts/fonts/jost-ukrainian.py](../../../scripts/fonts/jost-ukrainian.py)
+from the same package files as above. In an empty folder, with fontTools 4.69.1 and brotli
+1.2.1, this gives the same two files byte for byte:
+
+```sh
+mkdir -p pkg && tar -xzf "$(npm pack --silent @fontsource-variable/jost@5.3.0)" -C pkg
+python3 <the repository>/scripts/fonts/jost-ukrainian.py pkg/package/files .
+```
+
+The first command needs the package registry. With `--offline`, `npm pack` takes the package
+from npm's local cache instead, when it is there.
+
+If a later Jost has these letters itself, drop the two files and their two rules: the rules
+stand before the `cyrillic` ones so that the designer's own letters would already be the ones
+drawn, and `test/jost-ukrainian.test.mjs` fails as soon as another Jost file has a glyph for one
+of them.
 
 ## The icon font
 

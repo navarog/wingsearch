@@ -11,6 +11,14 @@
 // wins, so keep the order. The files, their licences and where each one comes from are in
 // src/assets/fonts/README.md.
 //
+// One thing here is not Google's: the two `ukrainian` faces of Jost. Jost has no Є І Ї є і ї, so
+// in Ukrainian text those six letters used to come from a font of the visitor's system, in
+// another shape and weight than their neighbours. The two files hold only those letters, made
+// from Jost's own glyphs (scripts/fonts/jost-ukrainian.py), under a range of only those six
+// code points, so a page in any other language never asks for them. They stand before the
+// `cyrillic` rule on purpose: its range covers the six code points too, and the later rule is
+// asked first, so if a later Jost brings these letters itself, the designer's own are drawn.
+//
 // styles.scss loads this module first, so these rules open the built stylesheet. That is where
 // the three text families already were, and the icon rules used to sit inline in index.html
 // before every other rule: `.material-icons` must not move behind a rule of the same weight.
@@ -43,6 +51,16 @@
 
 // Jost, italic
 
+// ukrainian: Є І Ї є і ї, which Jost's own files do not have
+@font-face {
+    font-family: Jost;
+    font-style: italic;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('assets/fonts/jost-ukrainian-wght-italic.woff2') format('woff2');
+    unicode-range: U+0404, U+0406-0407, U+0454, U+0456-0457;
+}
+
 // cyrillic
 @font-face {
     font-family: Jost;
@@ -74,6 +92,16 @@
 }
 
 // Jost, upright
+
+// ukrainian: Є І Ї є і ї, which Jost's own files do not have
+@font-face {
+    font-family: Jost;
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('assets/fonts/jost-ukrainian-wght-normal.woff2') format('woff2');
+    unicode-range: U+0404, U+0406-0407, U+0454, U+0456-0457;
+}
 
 // cyrillic
 @font-face {
