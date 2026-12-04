@@ -1,6 +1,6 @@
 <dialog #sheet aria-labelledby="daily-help-title" (click)="onClick($event)" (close)="closed.emit()">
   <div class="inside">
-    <h2 id="daily-help-title">{{ w(words.howToPlay) }}</h2>
+    <h2 id="daily-help-title">{{ w(words.howToPlayName, { name }) }}</h2>
     <p>{{ w(words.helpGoal, { limit }) }}</p>
     <p>{{ w(words.helpTiles) }}</p>
     <app-daily-legend />

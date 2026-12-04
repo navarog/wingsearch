@@ -5,7 +5,7 @@ import { DAILY_PATH } from './daily/daily-route'
 
 const routes: Routes = [
   {path: 'card/:id', component: AppComponent},
-  // "Guess today's bird". Like a card's route it draws nothing itself: AppComponent shows the
+  // Birdle, the daily puzzle. Like a card's route it draws nothing itself: AppComponent shows the
   // puzzle in place of the list while the address is this one.
   {path: DAILY_PATH, component: AppComponent},
 ]

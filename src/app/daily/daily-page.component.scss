@@ -40,13 +40,9 @@
     font-family: CardenioModernBold, sans-serif;
 }
 
+// The puzzle's name, and under it one line: what the puzzle is, and the number of the day's puzzle.
 .title {
     grid-area: title;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: center;
-    gap: 0 12px;
     text-align: center;
 
     h1 {
@@ -58,10 +54,20 @@
         letter-spacing: 0;
     }
 
-    .number {
+    .under {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0 12px;
+    }
+
+    .what, .number {
         margin: 0;
         font-size: 16px;
         line-height: 24px;
+    }
+
+    .number {
         color: daily.$quiet;
     }
 }
@@ -366,6 +372,15 @@
         grid-template-columns: 1fr auto 1fr;
         grid-template-areas: 'back title tools';
         padding: 10px 16px;
+    }
+
+    // Beside the name where there is room for it, on the name's baseline; under it where not.
+    .title {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: center;
+        gap: 0 12px;
     }
 
     .title h1 {

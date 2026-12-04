@@ -8,10 +8,13 @@
  * This file imports nothing, so that test can read it as it is.
  */
 export const WORDS = {
+  // The line under the puzzle's name, which says what the puzzle is. The name itself is not here:
+  // it is `DAILY_NAME` of daily-route.ts, the same in every language.
   heading: 'Guess today\'s bird',
   number: 'No. {n}',
   allCards: 'All cards',
   howToPlay: 'How to play',
+  howToPlayName: 'How to play {name}',
   results: 'Your results',
   resultsShort: 'Results',
   close: 'Close',

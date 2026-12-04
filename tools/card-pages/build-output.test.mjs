@@ -68,11 +68,28 @@ test('the daily puzzle has a page of its own, with its own title, address and de
   assert.equal(unescape(first(daily, /<title>([^<]*)<\/title>/)), DAILY_TITLE)
   assert.ok(daily.includes(`<link rel="canonical" href="${DAILY_URL}">`), 'canonical')
   assert.ok(daily.includes(`<meta property="og:url" content="${DAILY_URL}">`), 'og:url')
-  assert.match(daily, /<app-root>\s*<article class="card-summary" lang="en">\s*<h1>Guess today&#39;s bird<\/h1>/)
+  assert.match(daily, /<app-root>\s*<article class="card-summary" lang="en">\s*<h1>Birdle<\/h1>\s*<p>Guess today&#39;s bird<\/p>/)
+  assert.equal(unescape(first(daily, /<meta property="og:title" content="([^"]*)">/)), DAILY_TITLE)
   assert.equal(daily.split('<title>').length - 1, 1)
   assert.equal(daily.split('<meta name="description"').length - 1, 1)
   assert.equal(daily.split('<meta property="og:description"').length - 1, 1)
   assert.notEqual(first(daily, /<meta name="description" content="([^"]*)">/), first(shell, /<meta name="description" content="([^"]*)">/))
+})
+
+// The puzzle is called Birdle, and what it is the site says in its own words. "Wordle" is another
+// publisher's name: the site prints it nowhere, in no language, and no link preview holds it. So
+// every file of the build that is text is looked through: the pages, the scripts, the styles, the
+// card data, the language files and the files beside them.
+test('no file of the built site spells out the name of another publisher\'s game', () => {
+  const TEXT = /\.(html|js|css|json|xml|txt|webmanifest|svg)$/
+  const files = readdirSync(dist, { recursive: true, withFileTypes: true })
+    .filter(entry => entry.isFile() && TEXT.test(entry.name))
+    .map(entry => join(entry.parentPath, entry.name))
+  assert.ok(files.length > cards.length + 30, `only ${files.length} files looked through`)
+  for (const name of ['index.html', DAILY_FILE, 'ngsw.json', join('assets', 'data', 'i18n', 'de.json'), join('card', '2.html')])
+    assert.ok(files.includes(join(dist, name)), `${name} was not looked through`)
+  assert.ok(files.some(file => file.endsWith('.js') && readFileSync(file, 'utf8').includes('app-daily-page')), 'the puzzle\'s script')
+  assert.deepEqual(files.filter(file => /wordle/i.test(readFileSync(file, 'utf8'))).map(file => file.slice(dist.length + 1)), [])
 })
 
 // Which bird is the day's is worked out in the visitor's browser. The page that is served, and so

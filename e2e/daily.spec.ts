@@ -8,7 +8,7 @@ import {
 } from './daily'
 import { test, expect, expectPath, openFilters, searchBox, tiles } from './fixtures'
 
-// "Guess today's bird", the daily puzzle at /daily: played through the way a visitor plays it, at
+// Birdle, the daily puzzle at /daily: played through the way a visitor plays it, at
 // both sizes, with the page's clock held at a day so the bird is known. The guard of fixtures.ts
 // is on every page, so each test also fails on an error, a failed request or a request to another
 // host.
@@ -18,6 +18,8 @@ test.use(ZONE)
 const ANSWER = answerOf()
 const NAME = ANSWER['Common name']
 const SQUARES = /^(🟩|🟨|⬛){7}$/u
+/** The link on the list, as a screen reader names it: the puzzle's name, what it is, and what the link does. */
+const LINK = 'Birdle Guess today\'s bird Play'
 const ADDRESS = 'https://navarog.github.io/wingsearch/daily'
 
 /** The bird's own picture, in any of the picture packs: the one request that tells which bird it is. */
@@ -29,17 +31,26 @@ async function shared(page: Page): Promise<string[]> {
   return (await page.evaluate(() => navigator.clipboard.readText())).split('\n')
 }
 
-test('the built page answers with its own title and status 200', async ({ page }) => {
+// The puzzle's name where a visitor meets it on its own page: the tab, the page as it is served
+// (which is what a link preview and a search engine read) and the page's head, with the line under
+// the name that says what it is. The list's link, the help and the shared text are further down.
+test('the built page answers with status 200 and is called Birdle: in the tab, as it is served and at its head', async ({ page }) => {
   const response = await openDaily(page)
   expect(response.status()).toBe(200)
-  expect(await response.text()).toContain(`<title>${DAILY_TITLE}</title>`)
+  const served = await response.text()
+  expect(DAILY_TITLE).toBe('Birdle – a daily Wingspan puzzle | Wingsearch')
+  expect(served).toContain(`<title>${DAILY_TITLE}</title>`)
+  expect(served).toContain(`<meta property="og:title" content="${DAILY_TITLE}">`)
+  expect(served).toMatch(/<h1>Birdle<\/h1>\s*<p>Guess today&#39;s bird<\/p>/)
   await expect(page).toHaveTitle(DAILY_TITLE)
+  await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
+  await expect(page.locator('app-daily-page .what')).toHaveText('Guess today\'s bird')
   await expect(page.locator('.number')).toHaveText(`No. ${TODAY}`)
 })
 
 test('a first visit is shown how to play, and the cookie question is on the page', async ({ page }) => {
   await openDaily(page, at(), { keepHelp: true })
-  await expect(helpSheet(page).getByRole('heading', { name: 'How to play' })).toBeVisible()
+  await expect(helpSheet(page).getByRole('heading', { name: 'How to play Birdle', exact: true })).toBeVisible()
   await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
   await expect(helpSheet(page)).toBeHidden()
 
@@ -123,7 +134,11 @@ test('a whole game is won by keyboard alone, from the first key to the share but
   await expect(reveal(page).locator('button.share')).toBeFocused()
   await page.keyboard.press('Enter')
   const text = await shared(page)
-  expect(text[0]).toBe(`Wingsearch · Guess today's bird No. ${TODAY} · 3/8`)
+  // The text begins as such puzzles are shared, with the puzzle's name, its number and the count.
+  // Then it is what the page says is shared, and nothing more: the squares and the link.
+  await expect(reveal(page).locator('.says'))
+    .toHaveText('What is shared: the squares, the number of the puzzle and the link. No names and no clues.')
+  expect(text[0]).toBe(`Birdle #${TODAY} 3/8`)
   expect(text.slice(1, 4).every(line => SQUARES.test(line)), text.join(' / ')).toBe(true)
   expect(text[3]).toBe('🟩'.repeat(7))
   expect(text.slice(4)).toEqual([ADDRESS])
@@ -154,7 +169,7 @@ test('eight wrong guesses end the game: the bird is shown, with its clues and wi
 
   await reveal(page).locator('button.share').click()
   const text = await shared(page)
-  expect(text[0]).toBe(`Wingsearch · Guess today's bird No. ${TODAY} · X/8`)
+  expect(text[0]).toBe(`Birdle #${TODAY} X/8`)
   expect(text.length).toBe(10)
 
   await reveal(page).locator('button.results').click()
@@ -256,8 +271,8 @@ test('the list links to the puzzle, and Back returns to the list as it was left'
   await expect(tiles(page).first()).toBeVisible()
   const listed = await tiles(page).locator('.title').allTextContents()
 
-  await page.getByRole('link', { name: /Guess today's bird/ }).click()
-  await expect(page.locator('app-daily-page h1')).toHaveText('Guess today\'s bird')
+  await page.getByRole('link', { name: LINK, exact: true }).click()
+  await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
   // The puzzle's address is the one people share: it carries nothing of the list's search.
   await expectPath(page, 'daily')
   expect(new URL(page.url()).search).toBe('')
@@ -732,8 +747,8 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       expect(await shared(), 'what the link and the question share under the open filter panel').toBe('nothing')
 
       // The link leads to the puzzle, where the question is still to be answered.
-      await page.getByRole('link', { name: /Guess today's bird/ }).click()
-      await expect(page.locator('app-daily-page h1')).toHaveText('Guess today\'s bird')
+      await page.getByRole('link', { name: LINK, exact: true }).click()
+      await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
       await expectPath(page, 'daily')
       await expect(question(page)).toHaveCount(1)
     })
@@ -1030,7 +1045,7 @@ test.describe('what Analytics is told', () => {
     await expect.poll(() => said(told)).toEqual(['page_view'])
 
     // The link on the list is a link: no event of its own. The puzzle counts its own showing.
-    await page.getByRole('link', { name: /Guess today's bird/ }).click()
+    await page.getByRole('link', { name: LINK, exact: true }).click()
     await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
     await expect.poll(() => said(told)).toEqual(['page_view', `puzzle_view puzzle_number=${TODAY}`])
     await guess(page, NAME)

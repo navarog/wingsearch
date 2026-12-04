@@ -2,7 +2,7 @@ import { GUESS_LIMIT } from './daily-clues'
 import { hash32 } from './daily-schedule'
 
 /**
- * What "Guess today's bird" remembers, and where: one entry of the browser's `localStorage`,
+ * What Birdle remembers, and where: one entry of the browser's `localStorage`,
  * `wingsearch.daily`, as readable JSON. The entry is never sent anywhere (what Analytics is told of
  * a game after Accept, six events with whole numbers, is `DailyPageComponent`'s matter). It is kept
  * whatever the visitor answered the cookie question, because it is the visitor's own game and not

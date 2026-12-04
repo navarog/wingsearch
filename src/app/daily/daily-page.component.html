@@ -2,8 +2,11 @@
   <header class="head">
     <a class="back" routerLink="/"><span class="back-arrow" aria-hidden="true">←</span> {{ w(words.allCards) }}</a>
     <div class="title">
-      <h1>{{ w(words.heading) }}</h1>
-      <p class="number">{{ w(words.number, { n: number() }) }}</p>
+      <h1>{{ name }}</h1>
+      <div class="under">
+        <p class="what">{{ w(words.heading) }}</p>
+        <p class="number">{{ w(words.number, { n: number() }) }}</p>
+      </div>
     </div>
     <div class="tools">
       <button type="button" class="open-help" (click)="openHelp()">{{ w(words.howToPlay) }}</button>
@@ -12,7 +15,7 @@
   </header>
 
   <div class="columns">
-    <section class="board" [attr.aria-label]="w(words.heading)">
+    <section class="board" [attr.aria-label]="name">
       @if (!kept()) {
         <p class="notice not-kept">{{ w(words.notKept) }}</p>
       }

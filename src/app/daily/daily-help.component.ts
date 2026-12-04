@@ -2,11 +2,12 @@ import { ChangeDetectionStrategy, Component, ElementRef, input, output, signal, 
 import { GUESS_LIMIT } from './daily-clues'
 import { HINT_AFTER } from './daily-game'
 import { DailyLegendComponent } from './daily-legend.component'
+import { DAILY_NAME } from './daily-route'
 import { useWords } from './daily-translate'
 import { WORDS } from './daily-words'
 
 /**
- * How to play, as a sheet over the page: shown by itself to a visitor who has not played here yet,
+ * How to play Birdle, as a sheet over the page: shown by itself to a visitor who has not played here yet,
  * and from the button in the page's head after that. It is the browser's own modal dialog, so the
  * keyboard stays inside it and Escape closes it.
  */
@@ -24,6 +25,7 @@ export class DailyHelpComponent {
 
   readonly w = useWords()
   readonly words = WORDS
+  readonly name = DAILY_NAME
   readonly limit = GUESS_LIMIT
   readonly hintAfter = HINT_AFTER
   /** Opened by itself for a newcomer: the button then says "Start guessing". */

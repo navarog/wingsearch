@@ -242,10 +242,14 @@ added (its bar, its two folds, its row of bonus cards, the keys that scroll it, 
 sheet, a card's own address) and must hear nothing more. Both leave out the list's own
 `Scroll cards`, which a list shorter than the window sends once when a card is opened over it.
 
-[daily.spec.ts](daily.spec.ts) plays "Guess today's bird" at `/daily`, with the page's clock held
-at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does). A
+[daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/daily`, with the page's clock held
+at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does). The
+page must be called Birdle where a visitor meets it: in the tab, in the page as it is served, at
+its head with the line "Guess today's bird" under the name, on the how-to-play sheet and on the
+list's link. A
 game is won with the keyboard alone, from Enter on the how-to-play sheet to Enter on the share
-button, and the clipboard must then hold the squares, the puzzle's number and the page's address
+button, and the clipboard must then hold the puzzle's name with its number and the count
+(`Birdle #8 3/8`), the squares and the page's address, which is what the page says is shared,
 and no bird's name; until the game is over the address, the title, the page's text and every
 request must be free of the day's bird (its picture is asked for only by the solved page). A game
 is lost after eight guesses and one is given up; a reload in the middle brings back the same rows

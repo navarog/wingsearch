@@ -213,7 +213,7 @@ commands on shapes it draws when it runs.
 ## [daily/](daily/) — the daily puzzle's schedule and words
 
 `pin-schedule.mjs` writes `src/app/daily/daily-schedule.pinned.json`: the bird of each of the
-next 1700 puzzles of "Guess today's bird", as a number per day and not as a name, which
+next 1700 puzzles of Birdle, as a number per day and not as a name, which
 `daily-schedule.spec.ts` holds the schedule to. Run it when the card data gains or loses a bird
 (after giving a new bird its date in `ADDED_LATER` of `daily-schedule.ts`). It refuses to move a
 day that players have seen or will see within 30 days; `--check` writes nothing.

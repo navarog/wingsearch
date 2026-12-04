@@ -1,7 +1,7 @@
 import { BirdCard } from '../store/app.interfaces'
 
 /**
- * The clues of "Guess today's bird": what a guessed bird is compared with the day's bird on, and how.
+ * The clues of Birdle: what a guessed bird is compared with the day's bird on, and how.
  *
  * Seven clues, in the order the tiles are drawn. Two are sets (habitat, food): a match when the sets
  * are the same, partly when they share something. Two are one value (nest, power colour): a match or

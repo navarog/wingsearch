@@ -55,13 +55,42 @@ test('the daily puzzle\'s templates hold no sentence of their own', () => {
   }
 })
 
-// Decision: no name that imitates another daily game. The heading is "Guess today's bird".
-test('the puzzle is called "Guess today\'s bird" wherever it is named', () => {
+// The puzzle is called Birdle. A name is the same in every language: it is no row of the sheets,
+// so no translation can change it, and a sentence that holds it has the place `{name}` for it.
+// "Guess today's bird", the line that says what Birdle is, is a row like any other.
+test('the puzzle is called Birdle where it names itself, and the name is no row of the translation', () => {
+  const route = read('src/app/daily/daily-route.ts')
+  assert.match(route, /export const DAILY_NAME = 'Birdle'\n/)
+  assert.match(route, /export const DAILY_TITLE = 'Birdle – a daily Wingspan puzzle \| Wingsearch'\n/)
+  assert.match(read('tools/card-pages/card-pages.mjs'), /export const DAILY_NAME = 'Birdle'\n/)
+
   assert.equal(strings[0], 'Guess today\'s bird')
-  const named = [read('src/app/daily/daily-route.ts'), read('src/app/daily/daily-share.ts'), read('tools/card-pages/card-pages.mjs')]
-  for (const text of named) assert.match(text, /Guess today\\?'s bird/)
-  const all = readdirSync(join(root, 'src/app/daily')).map(name => read(`src/app/daily/${name}`)).join('\n')
-  assert.doesNotMatch(all, /wordle|birdle|wingdle/i)
+  assert.ok(strings.includes('How to play {name}'), 'the help is headed with a place for the name')
+  assert.deepEqual(strings.filter(string => /birdle/i.test(string)), [], 'a sentence that spells the name out')
+  for (const language of languages) {
+    const other = JSON.parse(read(`src/assets/data/i18n/${language}`)).other
+    const spelt = Object.entries(other).filter(row => /birdle/i.test(row.join(' ')))
+    assert.deepEqual(spelt, [], `${language} has a row that spells the name out`)
+  }
+
+  // The three templates that show the name take it from the constant, not from a sentence.
+  assert.match(read('src/app/daily/daily-page.component.html'), /<h1>\{\{ name \}\}<\/h1>/)
+  assert.match(read('src/app/daily/daily-link.component.html'), /<span class="name">\{\{ name \}\}<\/span>/)
+  assert.match(read('src/app/daily/daily-help.component.html'), /w\(words\.howToPlayName, \{ name \}\)/)
+})
+
+// "Wordle" is another publisher's name. The site says what the puzzle is in its own words and
+// prints that name nowhere, in no language. (tools/card-pages/build-output.test.mjs looks through
+// the built site as well.)
+test('nothing the site is built from spells out the name of another publisher\'s game', () => {
+  const TEXT = /\.(ts|html|scss|css|json|webmanifest|txt|svg|xml|mjs|js)$/
+  const under = dir => readdirSync(join(root, dir), { withFileTypes: true, recursive: true })
+    .filter(entry => entry.isFile() && TEXT.test(entry.name))
+    .map(entry => join(entry.parentPath, entry.name))
+  const files = [...under('src'), join(root, 'tools/card-pages/card-pages.mjs'), join(root, 'tools/card-pages/card-previews.mjs')]
+  assert.ok(files.length > 150, `only ${files.length} files looked through`)
+  assert.ok(files.some(file => file.endsWith('de.json')) && files.some(file => file.endsWith('daily-words.ts')))
+  assert.deepEqual(files.filter(file => /wordle/i.test(readFileSync(file, 'utf8'))).map(file => file.slice(root.length + 1)), [])
 })
 
 // The schedule file is read by Node as it is (scripts/daily/pin-schedule.mjs), so it may import

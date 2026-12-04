@@ -86,10 +86,13 @@ describe('DailyPageComponent', () => {
     localStorage.removeItem(STORAGE_KEY)
   })
 
-  it('is headed "Guess today\'s bird" and shows the number of the visitor\'s day', () => {
+  it('is headed with its name, says under it what it is, and shows the number of the visitor\'s day', () => {
     open()
-    expect(element.querySelector('h1').textContent).toBe('Guess today\'s bird')
+    expect(element.querySelector('h1').textContent).toBe('Birdle')
+    expect(element.querySelector('.what').textContent).toBe('Guess today\'s bird')
     expect(element.querySelector('.number').textContent).toBe('No. 8')
+    expect(element.querySelector('.board').getAttribute('aria-label')).toBe('Birdle')
+    expect(element.querySelector('app-daily-help h2').textContent).toBe('How to play Birdle')
     expect(element.querySelector('.count').textContent).toBe('Guess 1 of 8')
   })
 

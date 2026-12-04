@@ -18,6 +18,7 @@ import { birdFinder } from './daily-names'
 import { PackIndex, guessPicture, revealPicture } from './daily-picture'
 import { Progress, SENT, STORAGE_KEY, emptyProgress, hasPlayed, openProgressStore, statsOf } from './daily-progress'
 import { DailyRevealComponent } from './daily-reveal.component'
+import { DAILY_NAME } from './daily-route'
 import { DailyRowComponent } from './daily-row.component'
 import { nextBird, puzzleNumber, scheduleKey } from './daily-schedule'
 import { shareText } from './daily-share'
@@ -32,7 +33,7 @@ const OPTIONS = 8
 const UNDER_BOX = 8
 
 /**
- * "Guess today's bird": the page at `/daily`.
+ * Birdle, "Guess today's bird": the page at `/daily`.
  *
  * Everything it shows is worked out from the card data, the visitor's clock and what the browser
  * keeps under one key (`daily-progress.ts`). The day's bird is on the page only once the game is
@@ -65,6 +66,7 @@ export class DailyPageComponent {
   private readonly injector = inject(Injector)
   readonly w = useWords()
   readonly words = WORDS
+  readonly name = DAILY_NAME
   readonly limit = GUESS_LIMIT
   readonly clues = CLUES
 

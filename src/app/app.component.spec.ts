@@ -104,7 +104,7 @@ describe('AppComponent', () => {
     })
   })
 
-  // "Guess today's bird" is a page of its own at /daily: the shell shows it in place of the search
+  // Birdle, the daily puzzle, is a page of its own at /daily: the shell shows it in place of the search
   // panel and the list, and fetches its code when the address first asks for it.
   describe('the daily puzzle', () => {
     let router: Router
@@ -163,7 +163,7 @@ describe('AppComponent', () => {
     })
 
     it('names no bird in its title', () => {
-      expect(DAILY_TITLE).toBe('Guess today\'s bird – a daily Wingspan puzzle | Wingsearch')
+      expect(DAILY_TITLE).toBe('Birdle – a daily Wingspan puzzle | Wingsearch')
       expect(isDailyUrl('/daily')).toBe(true)
       expect(isDailyUrl('/daily?x=1')).toBe(true)
       expect(isDailyUrl('/dailyx')).toBe(false)

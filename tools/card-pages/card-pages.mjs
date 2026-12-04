@@ -315,7 +315,7 @@ export function renderPage(shell, info) {
   return html
 }
 
-// "Guess today's bird" (src/app/daily) is a route of the app like a card's, and it gets a file for
+// Birdle, the daily puzzle (src/app/daily), is a route of the app like a card's, and it gets a file for
 // the same reason: without one, Pages answers /daily from 404.html with status 404, no search
 // engine lists it and a shared link previews as nothing. Pages serves daily.html for /daily.
 //
@@ -324,7 +324,8 @@ export function renderPage(shell, info) {
 // it away. The preview keeps the site's own picture.
 export const DAILY_FILE = 'daily.html'
 export const DAILY_URL = SITE + 'daily'
-export const DAILY_TITLE = 'Guess today\'s bird – a daily Wingspan puzzle | Wingsearch'
+export const DAILY_NAME = 'Birdle'
+export const DAILY_TITLE = 'Birdle – a daily Wingspan puzzle | Wingsearch'
 export const DAILY_DESCRIPTION = 'A new Wingspan bird to guess every day. Each guess shows how its habitat, food, nest, '
   + 'wingspan, points, eggs and power colour compare with the bird of the day.'
 
@@ -342,7 +343,8 @@ export function renderDailyPage(shell) {
   ].map(tag => '  ' + tag).join('\n')
   const summary = [
     '<article class="card-summary" lang="en">',
-    '<h1>Guess today&#39;s bird</h1>',
+    `<h1>${escapeHtml(DAILY_NAME)}</h1>`,
+    '<p>Guess today&#39;s bird</p>',
     `<p>${description}</p>`,
     '<p>Eight guesses, the same bird for everyone, and a new one at your midnight.</p>',
     '<p><a href="./">Search all Wingspan cards</a></p>',

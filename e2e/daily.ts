@@ -57,7 +57,7 @@ export const helpSheet = (page: Page) => page.locator('app-daily-help dialog')
 export async function openDaily(page: Page, now = at(), { keepHelp = false, path = 'daily' } = {}) {
   await page.clock.install({ time: now })
   const response = await page.goto(path)
-  await expect(page.locator('app-daily-page h1')).toHaveText('Guess today\'s bird')
+  await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
   if (!keepHelp && await helpSheet(page).evaluate((sheet: HTMLDialogElement) => sheet.open))
     await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
   return response

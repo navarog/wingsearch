@@ -224,7 +224,7 @@ test(BY_ITSELF, async ({ page, context, guard, baseURL }) => {
   expect(guard.blockedAnalytics).toEqual([])
 })
 
-// "Guess today's bird" is a page of its own and its code is not in the first load: the worker
+// Birdle, the daily puzzle, is a page of its own and its code is not in the first load: the worker
 // fetches it by itself, like the other scripts. So a visitor who has the worker and has never
 // opened the puzzle can open it and play it without a connection. The birds' own pictures are
 // only the ones this browser has been shown; beside a guess and in the reveal a picture may be

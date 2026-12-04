@@ -10,7 +10,7 @@ import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import {
   SITE, loadCards, describeCard, renderPage, renderSitemap, renderRobots, escapeHtml, markersToWords, cardUrl,
-  PREVIEW, previewFile, previewUrl, renderDailyPage, DAILY_URL, DAILY_TITLE, DAILY_DESCRIPTION,
+  PREVIEW, previewFile, previewUrl, renderDailyPage, DAILY_URL, DAILY_NAME, DAILY_TITLE, DAILY_DESCRIPTION,
 } from './card-pages.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
@@ -152,7 +152,10 @@ test('the daily puzzle has a page with its own head tags, and it names no bird',
   assert.match(html, /<meta property="og:url" content="https:\/\/navarog\.github\.io\/wingsearch\/daily">/)
   assert.ok(html.includes(`<meta name="description" content="${escapeHtml(DAILY_DESCRIPTION)}">`), 'description')
   assert.ok(html.includes(`<meta property="og:description" content="${escapeHtml(DAILY_DESCRIPTION)}">`), 'og:description')
-  assert.match(html, /<app-root>\s*<article class="card-summary" lang="en">\s*<h1>Guess today&#39;s bird<\/h1>/)
+  // The puzzle's name heads the page and its link preview, and the line under it says what it is.
+  assert.match(html, /<app-root>\s*<article class="card-summary" lang="en">\s*<h1>Birdle<\/h1>\s*<p>Guess today&#39;s bird<\/p>/)
+  assert.ok(DAILY_TITLE.startsWith('Birdle – '), 'the title begins with the name')
+  assert.ok(html.includes(`<meta property="og:title" content="${escapeHtml(DAILY_TITLE)}">`), 'og:title')
   // The link preview keeps the site's picture: a picture of the day's bird would give it away.
   assert.match(html, /<meta property="og:image" content="https:\/\/navarog\.github\.io\/wingsearch\/assets\/ogimage\.jpg">/)
   assert.doesNotMatch(html, /\/preview\//)
@@ -170,6 +173,7 @@ test('the daily puzzle has a page with its own head tags, and it names no bird',
 test('the puzzle\'s title and address in the app are those of its built page', () => {
   const route = readFileSync(join(root, 'src', 'app', 'daily', 'daily-route.ts'), 'utf8')
   assert.equal(route.match(/export const DAILY_TITLE = '((?:[^'\\]|\\.)*)'/)[1].replace(/\\'/g, "'"), DAILY_TITLE)
+  assert.equal(route.match(/export const DAILY_NAME = '([^']*)'/)[1], DAILY_NAME)
   assert.equal(SITE + route.match(/export const DAILY_PATH = '([^']*)'/)[1], DAILY_URL)
   const share = readFileSync(join(root, 'src', 'app', 'daily', 'daily-share.ts'), 'utf8')
   assert.equal(share.match(/export const DAILY_URL = '([^']*)'/)[1], DAILY_URL)

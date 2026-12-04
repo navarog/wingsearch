@@ -26,6 +26,12 @@
         height: 20px;
     }
 
+    // The puzzle's name, set apart from the line that says what it is.
+    .name {
+        color: #1f1f1f;
+        font-weight: 600;
+    }
+
     .action {
         color: #33691e;
         text-decoration: underline;
