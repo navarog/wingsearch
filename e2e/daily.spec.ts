@@ -494,14 +494,16 @@ test('on a small phone the question and both answers are whole on the sheet, whe
   expect(room, 'how far the sheet scrolls').toBeGreaterThan(0)
   await clear.tap()
   await expect(page.locator('app-daily-stats .clear-no')).toBeFocused()
-  const cut = await page.evaluate(() => {
+  // An answer with the focus is drawn with a ring around it, 3px wide and 2px off the button.
+  const RING = 5
+  const cut = await page.evaluate(ring => {
     const sheet = document.querySelector('app-daily-stats dialog')
     const edge = sheet.getBoundingClientRect()
     return [...sheet.querySelectorAll('.actions .sure, .actions button')]
-      .filter(part => part.getBoundingClientRect().top < edge.top || part.getBoundingClientRect().bottom > edge.bottom)
+      .filter(part => part.getBoundingClientRect().top < edge.top || part.getBoundingClientRect().bottom + ring > edge.bottom)
       .map(part => part.textContent.trim())
-  })
-  expect(cut, 'past the sheet\'s edge').toEqual([])
+  }, RING)
+  expect(cut, 'past the sheet\'s edge, or with no room for the ring').toEqual([])
 })
 
 // The tiles of a new row turn over and the reveal arrives; for a visitor who asked their device for
