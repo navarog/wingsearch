@@ -23,7 +23,9 @@ import { ASKED_SHAPE, WINDOWS, clearZone, onPicture, shownPart } from '../script
 import {
   LABELS, LICENCES, NAME_MAX, LINK_MAX, Refusal, STATEMENTS, checkDate, checkLink, checkName, findCard, loadCards, parseIssueBody, show,
 } from '../scripts/bird-art/form.mjs'
-import { ABOUT, PACK_DIR, RECORD_FILE, addPicture, checkPack, pictureFile, readRecords, sha256, writeRecords } from '../scripts/bird-art/pack.mjs'
+import {
+  ABOUT, PACK_DIR, RECORD_FILE, addPicture, changeCredit, checkPack, pictureFile, readRecords, sha256, writeRecords,
+} from '../scripts/bird-art/pack.mjs'
 import {
   LIMITS, NEAR, SAME, STORED, background, distance, drawn, fitToCard, inspect, mirrored, scaleDown, sizeAndShape, takeOutBackground,
   thumbnail, underPrint,
@@ -265,6 +267,33 @@ test('a record is written with its fields in one order, the ids in order, and no
   refuses(() => addPicture(dir, 2, webp(), RECORD), /Card 2 has a picture already/)
 })
 
+test('a record the pack\'s check would find wrong is refused before the picture or the record is written', t => {
+  const dir = checkout(t)
+  addPicture(dir, 2, webp(), RECORD)
+  const before = readFileSync(join(dir, RECORD_FILE), 'utf8')
+  const redstart = { ...RECORD, bird: 'American Redstart', scientific: 'Setophaga ruticilla' }
+  const wrong = {
+    'a link longer than is stored': [{ link: 'https://example.org/' + 'a'.repeat(200) }, /its link would not be taken: The link is 220 characters long/],
+    'a link that is not as a browser writes it': [{ link: 'https://example.org/' + from(0x159) }, /its link is not written as a browser reads it/],
+    'a name with a line break': [{ name: 'two\nlines' }, /its name would not be taken/],
+    'another licence': [{ licence: 'CC-BY-NC-4.0' }, /its licence is "CC-BY-NC-4.0"/],
+    'an issue that is no number': [{ issue: '7' }, /its issue is "7"/],
+    'a day that is none': [{ date: '2026-02-30' }, /its date would not be taken/],
+    'another bird than the card': [{ bird: 'Acorn Woodpecker' }, /card 10 is American Redstart/],
+    'no changes named': [{ changes: undefined }, /it has no "changes"/],
+  }
+  for (const [name, [changes, says]] of Object.entries(wrong)) {
+    refuses(() => addPicture(dir, 10, webp(), { ...redstart, ...changes }), new RegExp(`would not hold together, so nothing was written:\\s+Record 10: .*${says.source}`))
+    assert.equal(existsSync(pictureFile(dir, 10)), false, `${name}: no picture was written`)
+    assert.equal(readFileSync(join(dir, RECORD_FILE), 'utf8'), before, `${name}: the credit file is as it was`)
+  }
+  // The same for a change to a record that is there.
+  refuses(() => changeCredit(dir, 2, { name: 'two\nlines' }), /would not hold together, so nothing was written/)
+  refuses(() => changeCredit(dir, 2, { link: 'https://example.org/' + 'a'.repeat(200) }), /would not hold together, so nothing was written/)
+  assert.equal(readFileSync(join(dir, RECORD_FILE), 'utf8'), before)
+  assert.deepEqual(checkPack(dir), [])
+})
+
 test('remove takes the picture and its record out in one step, and rename changes the name and nothing else', async t => {
   const dir = checkout(t)
   addPicture(dir, 2, webp(), RECORD)
@@ -285,6 +314,16 @@ test('remove takes the picture and its record out in one step, and rename change
   await assert.rejects(command('rename', '3', '--name', 'Nobody'), /Card 3 has no picture/)
   await assert.rejects(command('rename', '2'), /Say what to change/)
   assert.equal(readRecords(dir).pictures[2].name, 'J. E.')
+  // A link that is short as typed and too long as it would be stored is refused before anything
+  // is written; one that fits is stored as a browser writes it, and the pack holds together.
+  const before = readFileSync(join(dir, RECORD_FILE), 'utf8')
+  await assert.rejects(command('rename', '2', '--link', 'https://example.org/' + from(0x30ad).repeat(40)),
+    error => error instanceof Refusal && /380 as a browser writes it/.test(error.message))
+  assert.equal(readFileSync(join(dir, RECORD_FILE), 'utf8'), before)
+  assert.equal(await command('rename', '2', '--link', 'https://example.org/um' + from(0x11b) + 'lkyn' + from(0x11b) + '/'), 0)
+  assert.equal(readRecords(dir).pictures[2].link, 'https://example.org/um%C4%9Blkyn%C4%9B/')
+  assert.deepEqual(checkPack(dir), [])
+  assert.equal(await command('rename', '2', '--link', 'https://example.org/new'), 0)
   // What a reader could be misled by is said, and the name is kept as typed.
   said.length = 0
   const turned = 'Jane' + from(0x202e) + 'Doe'
@@ -452,6 +491,27 @@ test('the link is one plain https address, as a browser reads it', () => {
   assert.equal(other.href, 'https://xn--e1afmkfd.example/')
   assert.match(other.notes.join(), /not in plain Latin letters/)
   assert.match(checkLink('https://example.org:8443/').notes.join(), /names a port \(8443\)/)
+})
+
+test('the limit on a link is on what is stored, which a letter outside the plain Latin ones makes longer', () => {
+  // A browser writes such a letter as six or nine characters. What is stored is that form, so
+  // that is the one the limit holds; the pack's check reads the stored form with this function.
+  const czech = 'https://example.org/um' + from(0x11b) + 'lkyn' + from(0x11b) + '/'
+  assert.equal(checkLink(czech).href, 'https://example.org/um%C4%9Blkyn%C4%9B/')
+  refuses(() => checkLink(czech + from(0x159).repeat(40)), /The link is 69 characters long as typed and 279 as a browser writes it .* at most 200 are taken/)
+  refuses(() => checkLink('https://example.org/' + from(0x30ad).repeat(40)), /60 characters long as typed and 380 as a browser writes it/)
+  // The same in the site's name: 196 typed, and 6 more once the name is written in plain letters.
+  const named = 'https://' + from(0xe9) + '.example/'
+  refuses(() => checkLink(named + 'a'.repeat(178)), /196 characters long as typed and 202 as a browser writes it/)
+  assert.equal(checkLink(named + 'a'.repeat(176)).href.length, 200)
+  assert.equal(checkLink('https://example.org/' + from(0x159).repeat(30)).href.length, 200)
+  // Whatever is taken is stored in a form that is taken again and comes back unchanged.
+  for (const link of [czech, czech + '?q=' + from(0x159) + '#' + from(0x10d), named + 'a'.repeat(176), 'HTTPS://Example.ORG/Jane?a=1#b',
+    'https://example.org', 'https://' + from(0x43f, 0x440, 0x438, 0x43c, 0x435, 0x440) + '.example/%7e/' + from(0x4e2d)]) {
+    const { href } = checkLink(link)
+    assert.ok(href.length <= LINK_MAX, href)
+    assert.deepEqual(checkLink(href).href, href, `${link} as stored`)
+  }
 })
 
 test('the date is a day, and not one that has not come', () => {
@@ -897,6 +957,12 @@ test('a command refuses before it opens a picture when the form or the card is w
   await assert.rejects(withBody({ answers: { bird: 'Dodo' } }, 'check', picture), /no card of the site goes by that name/)
   await assert.rejects(withBody({ answers: { name: 'x'.repeat(81) } }, 'check', picture), /at most 80/)
   await assert.rejects(withBody({ answers: { link: 'http://example.org' } }, 'check', picture), /does not begin with https/)
+  // A link in other letters that would be stored longer than the limit: said by the check, and an import writes nothing.
+  const long = 'https://example.org/um' + from(0x11b) + 'lkyn' + from(0x11b) + '/' + from(0x159).repeat(40)
+  await assert.rejects(withBody({ answers: { link: long } }, 'check', picture), /69 characters long as typed and 279 as a browser writes it/)
+  await assert.rejects(withBody({ answers: { link: long } }, 'import', picture, '--issue', '7'), /279 as a browser writes it/)
+  assert.deepEqual(readRecords(dir).pictures, {})
+  assert.deepEqual(readdirSync(join(dir, PACK_DIR)).filter(name => name.endsWith('.webp')), [])
   await assert.rejects(withBody({}, 'check', picture, '--card', '3'), /must be the same card/)
   await assert.rejects(withBody({}, 'check', picture, '--card', '2; rm -rf'), /A card id is a whole number/)
   await assert.rejects(command('check', picture), /--issue-body/)

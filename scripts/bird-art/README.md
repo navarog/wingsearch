@@ -102,7 +102,9 @@ a command. The file is named after the card's id, which comes from the site's ow
   (`\u{202e}`), and it is text: whatever shows it must not read it as Markdown or HTML.
 - **The link** is optional: one `https` address of at most **200 characters**, with a host
   name, without a user name or password, without spaces, quotes, `<`, `>` or backslashes. It is
-  stored as a browser reads it.
+  stored as a browser reads it, and the 200 are counted on that form: a browser writes a letter
+  outside the plain Latin ones as six or nine characters, so an address in other letters is
+  longer once stored than as typed, and the script says both numbers when it refuses one.
 - **The answers** are read from the form's own headings, each exactly once and in the form's
   order, so a heading typed into a free-text answer is refused and cannot pass for another field.
   The five statements must be the form's, word for word, and ticked.

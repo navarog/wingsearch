@@ -108,7 +108,10 @@ export function checkName(name) {
 
 /**
  * The link for the name: one plain https address. Returns it as a browser reads it (`href`), so
- * what is stored is what a click would open.
+ * what is stored is what a click would open. That form is the one the limit is for: a browser
+ * writes a letter outside the plain Latin ones as six or nine characters, so an address of 70
+ * typed characters can be 280 long once stored. The stored form is itself a link this function
+ * takes and returns unchanged, which is what lets the pack's check run it on a record.
  */
 export function checkLink(link) {
   if (typeof link !== 'string' || !link) throw new Refusal('The link is empty.')
@@ -134,12 +137,27 @@ export function checkLink(link) {
   if (!host.includes('.') || /^[\d.]+$/.test(host) || host.startsWith('[') || host.endsWith('.')) {
     throw new Refusal(`The link does not name a site (${show(host)}): ${show(link)}.`)
   }
+  const { href } = url
+  if (href.length > LINK_MAX) {
+    throw new Refusal(`The link is ${[...link].length} characters long as typed and ${href.length} as a browser writes it `
+      + `(a letter outside the plain Latin ones counts several times); at most ${LINK_MAX} are taken: ${show(link)}.`)
+  }
+  // What is stored must be a link that is taken, and must stay as it is when it is read again.
+  if (href !== link) {
+    let again
+    try {
+      again = checkLink(href)
+    } catch (error) {
+      throw new Refusal(`The link cannot be stored as a browser writes it (${show(href, LINK_MAX)}): ${error.message}`)
+    }
+    if (again.href !== href) throw new Refusal(`The link does not stay the same when a browser reads it twice: ${show(link)}.`)
+  }
   const notes = []
   if (/(^|\.)xn--/.test(host)) {
     notes.push(`the site's name is not in plain Latin letters; a browser reads it as ${host}`)
   }
   if (url.port) notes.push(`it names a port (${url.port})`)
-  return { href: url.href, host, notes }
+  return { href, host, notes }
 }
 
 /** A day as the record keeps it: YYYY-MM-DD, a real day, and not after today. */

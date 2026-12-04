@@ -116,28 +116,7 @@ export function checkPack(root) {
       say('it is not a record.')
       continue
     }
-    const keys = Object.keys(record)
-    for (const key of REQUIRED) if (!keys.includes(key)) say(`it has no "${key}".`)
-    for (const key of keys) if (![...REQUIRED, ...OPTIONAL].includes(key)) say(`it has a field the record does not know, "${key}".`)
-
-    const card = cards.get(id)
-    if (!card) say('no bird or hummingbird card of the site has this id.')
-    else if (record.bird !== card.name || record.scientific !== card.scientific) {
-      say(`it is for ${JSON.stringify(record.bird)} (${JSON.stringify(record.scientific)}), but card ${id} is ${card.name} (${card.scientific}). `
-        + 'Card ids move when a card is added to the data: the picture belongs with the bird the record names.')
-    }
-    if (!RECORD_LICENCES.includes(record.licence)) say(`its licence is ${JSON.stringify(record.licence)}, not one of ${RECORD_LICENCES.join(' and ')}.`)
-    if (!Number.isInteger(record.issue) || record.issue < 1) say(`its issue is ${JSON.stringify(record.issue)}, not a positive whole number.`)
-    if (typeof record.changes !== 'string' || !record.changes.trim()) say('it does not say what was changed.')
-    for (const [what, check, value] of [['name', checkName, record.name], ['date', checkDate, record.date],
-      ...(keys.includes('link') ? [['link', checkLink, record.link]] : [])]) {
-      try {
-        const result = check(value)
-        if (what === 'link' && result.href !== value) say(`its link is not written as a browser reads it (${result.href}).`)
-      } catch (error) {
-        say(`its ${what} would not be taken: ${error.message}`)
-      }
-    }
+    problems.push(...recordProblems(id, record, cards))
 
     const path = pictureFile(root, id)
     if (!existsSync(path)) {
@@ -159,6 +138,51 @@ export function checkPack(root) {
   return problems
 }
 
+/**
+ * What is wrong with one record as a record, whatever its picture is: its fields, its bird, its
+ * licence, its issue, its name, date and link. checkPack runs it on what is on disk, and the
+ * commands that write run it on what they are about to write, so that nothing is written that
+ * the check would then find wrong.
+ */
+function recordProblems(id, record, cards) {
+  const problems = []
+  const say = text => problems.push(`Record ${id}: ${text}`)
+  const keys = Object.keys(record)
+  for (const key of REQUIRED) if (!keys.includes(key)) say(`it has no "${key}".`)
+  for (const key of keys) if (![...REQUIRED, ...OPTIONAL].includes(key)) say(`it has a field the record does not know, "${key}".`)
+
+  const card = cards.get(String(id))
+  if (!card) say('no bird or hummingbird card of the site has this id.')
+  else if (record.bird !== card.name || record.scientific !== card.scientific) {
+    say(`it is for ${JSON.stringify(record.bird)} (${JSON.stringify(record.scientific)}), but card ${id} is ${card.name} (${card.scientific}). `
+      + 'Card ids move when a card is added to the data: the picture belongs with the bird the record names.')
+  }
+  if (!RECORD_LICENCES.includes(record.licence)) say(`its licence is ${JSON.stringify(record.licence)}, not one of ${RECORD_LICENCES.join(' and ')}.`)
+  if (!Number.isInteger(record.issue) || record.issue < 1) say(`its issue is ${JSON.stringify(record.issue)}, not a positive whole number.`)
+  if (typeof record.changes !== 'string' || !record.changes.trim()) say('it does not say what was changed.')
+  for (const [what, check, value] of [['name', checkName, record.name], ['date', checkDate, record.date],
+    ...(keys.includes('link') ? [['link', checkLink, record.link]] : [])]) {
+    try {
+      const result = check(value)
+      if (what === 'link' && result.href !== value) say(`its link is not written as a browser reads it (${result.href}).`)
+    } catch (error) {
+      say(`its ${what} would not be taken: ${error.message}`)
+    }
+  }
+  return problems
+}
+
+/**
+ * A record as it will be written (a field without a value is not written), refused if the pack's
+ * check would find it wrong. Nothing has been written when it throws.
+ */
+function soundRecord(root, id, record) {
+  const whole = Object.fromEntries(Object.entries(record).filter(([, value]) => value !== undefined))
+  const problems = recordProblems(id, whole, new Map(loadCards(root).map(card => [String(card.id), card])))
+  if (problems.length) throw new Refusal(`The record would not hold together, so nothing was written:\n  ${problems.join('\n  ')}`)
+  return whole
+}
+
 /** Stops a command that writes when the pack does not hold together as it stands. */
 export function requireSoundPack(root) {
   const problems = checkPack(root)
@@ -174,11 +198,12 @@ export function requireSoundPack(root) {
 export function addPicture(root, id, bytes, record, { replace = false } = {}) {
   const { pictures } = readRecords(root)
   if (Object.hasOwn(pictures, String(id)) && !replace) throw new Refusal(`Card ${id} has a picture already.`)
+  const whole = soundRecord(root, id, { ...record, sha256: sha256(bytes) })
   mkdirSync(join(root, PACK_DIR), { recursive: true })
   const path = pictureFile(root, id)
   writeFileSync(path + '.new', bytes)
   renameSync(path + '.new', path)
-  writeRecords(root, { ...pictures, [id]: { ...record, sha256: sha256(bytes) } })
+  writeRecords(root, { ...pictures, [id]: whole })
 }
 
 /** Takes a card's picture and its record out in one step. Returns the record that went. */
@@ -203,6 +228,7 @@ export function changeCredit(root, id, { name, link }) {
   if (name !== undefined) changed.name = name
   if (link === null) delete changed.link
   else if (link !== undefined) changed.link = link
-  writeRecords(root, { ...pictures, [id]: changed })
-  return { before: record, after: changed }
+  const whole = soundRecord(root, id, changed)
+  writeRecords(root, { ...pictures, [id]: whole })
+  return { before: record, after: whole }
 }
