@@ -5,9 +5,11 @@
 // build that is deployed:
 //
 // 1. One job runs the browser tests, as `--shard=<its number>/<the number of shards>`, and no
-//    job runs them any other way.
+//    job runs them any other way. The number of shards is the number of jobs in the matrix,
+//    which GitHub works out (`strategy.job-total`), or a number written out, which must then be
+//    the length of the list.
 // 2. Its shards are 1, 2, 3 and so on with none left out, and they are all the job's matrix has
-//    (the command takes the number of shards from the number of jobs in the matrix).
+//    (a second key would multiply the jobs, and with them the number the command divides by).
 // 3. A red shard does not cancel the others.
 // 4. It tests the build job's build: that job uploads dist/wingsearch after the check on its
 //    content, hidden files included, and the shards download it into the folder the tests serve.
@@ -27,7 +29,11 @@ import { readFileSync } from 'node:fs'
 
 const FILE = '.github/workflows/ci.yml'
 const SITE = 'dist/wingsearch'
-const SHARD = '--shard=${{ matrix.shard }}/${{ strategy.job-total }}'
+// A shard's argument up to the slash, and the number of shards as GitHub works it out.
+const SHARD = '--shard=${{ matrix.shard }}'
+const TOTAL = '${{ strategy.job-total }}'
+const literal = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+const COMMAND = new RegExp(`^npm run test:e2e -- ${literal(SHARD)}/(${literal(TOTAL)}|\\d+)$`)
 
 const indentOf = line => line.match(/^ */)[0].length
 
@@ -94,8 +100,9 @@ function problems(text) {
 
   // 1. The command.
   const runs = job.steps.filter(runsTheTests)
-  if (runs.length !== 1 || key(runs[0], 'run') !== `npm run test:e2e -- ${SHARD}`)
-    found.push(`"${name}" must run the tests once, as "npm run test:e2e -- ${SHARD}"`)
+  const total = runs.length === 1 && key(runs[0], 'run')?.match(COMMAND)?.[1]
+  if (!total)
+    found.push(`"${name}" must run the tests once, as "npm run test:e2e -- ${SHARD}/${TOTAL}", or with the number of shards written out after the slash`)
 
   // 2. The shards.
   const shards = (job.matrix.shard || '').replace(/^\[|\]$/g, '').split(',').map(item => item.trim()).filter(Boolean)
@@ -103,6 +110,8 @@ function problems(text) {
     found.push(`the matrix of "${name}" must have the key "shard" and no other: the command divides by the number of jobs in the matrix`)
   else if (shards.length < 2 || shards.some((shard, i) => shard !== String(i + 1)))
     found.push(`the shards of "${name}" must be 1 to their number with none left out, and they are [${shards.join(', ')}]`)
+  else if (total && total !== TOTAL && Number(total) !== shards.length)
+    found.push(`"${name}" divides the tests by ${total} and has ${shards.length} shards: the two must be one number, as they are with ${TOTAL} after the slash`)
 
   // 3. One red shard and the others.
   if (job.failFast !== 'false') found.push(`"${name}" must have "fail-fast: false", or the first red shard cancels the others`)
@@ -146,12 +155,33 @@ function problems(text) {
 
 const workflow = readFileSync(FILE, 'utf8')
 
+// Two jobs of another kind, as a later change may add them: one of a single step, and one that
+// calls another workflow and has no steps of its own.
+const MORE_JOBS = `
+  notify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: echo deployed
+
+  elsewhere:
+    uses: ./.github/workflows/other.yml
+`
+
 test('the line reader finds the jobs, what they need and their steps', () => {
-  const jobs = jobsOf(workflow)
-  for (const [name, needs] of [['build', []], ['browser-tests', ['build']], ['deploy', ['build', 'browser-tests']]])
-    assert.deepEqual(jobs[name]?.needs, needs, `what "${name}" needs`)
-  for (const [name, job] of Object.entries(jobs)) assert.ok(job.steps.length > 1, `${name}: no steps found`)
-  assert.deepEqual(jobs['browser-tests'].matrix, { shard: workflow.match(/^ {8}shard: (\[.*\])$/m)[1] })
+  // Only the three jobs the check is about are read here, so a job added beside them changes nothing.
+  for (const text of [workflow, workflow + MORE_JOBS]) {
+    const jobs = jobsOf(text)
+    for (const [name, needs] of [['build', []], ['browser-tests', ['build']], ['deploy', ['build', 'browser-tests']]]) {
+      assert.deepEqual(jobs[name]?.needs, needs, `what "${name}" needs`)
+      assert.ok(jobs[name].steps.length > 0, `${name}: no steps found`)
+    }
+    assert.deepEqual(jobs['browser-tests'].matrix, { shard: workflow.match(/^ {8}shard: (\[.*\])$/m)[1] })
+  }
+  const more = jobsOf(workflow + MORE_JOBS)
+  assert.deepEqual([more.notify.needs, more.notify.steps, more.elsewhere.needs, more.elsewhere.steps],
+    [['deploy'], ['      - run: echo deployed'], [], []])
   // `needs` written as a list of its own, and as one name.
   const other = jobsOf('jobs:\n  a:\n    needs:\n      - b\n      - c\n    steps:\n      - run: x\n  d:\n    needs: a\n    steps:\n      - run: y\n')
   assert.deepEqual([other.a.needs, other.d.needs, other.a.steps, other.d.steps], [['b', 'c'], ['a'], ['      - run: x'], ['      - run: y']])
@@ -159,6 +189,7 @@ test('the line reader finds the jobs, what they need and their steps', () => {
 
 test('the browser tests run as shards that are the whole suite, on the build that is deployed', () => {
   assert.deepEqual(problems(workflow), [])
+  assert.deepEqual(problems(workflow + MORE_JOBS), [])
 })
 
 test('the check on the shards finds what it is there for', () => {
@@ -173,26 +204,48 @@ test('the check on the shards finds what it is there for', () => {
     assert.equal(found.length, 1, `${from} -> ${to}:\n${found.join('\n')}`)
     assert.match(found[0], pattern)
   }
-  const shards = workflow.match(/^ {8}shard: \[(.*)\]$/m)[1].split(', ')
   // A step with the blank line after it, by its name.
   const step = name => workflow.match(new RegExp(`^ {6}- name: ${name}\\n(?: {8,}.*\\n)+\\n?`, 'm'))[0]
   const download = step('Download the site build')
   const tests = step('Browser smoke tests')
+  // The list of shards as the workflow has it, and the workflow with another list. The changes
+  // below are made from the list's own length, so they hold for a longer and a shorter list.
+  const shards = workflow.match(/^ {8}shard: \[(.*)\]$/m)[1].split(', ')
+  const count = shards.length
+  const listed = list => [/^( {8}shard: )\[.*\]$/m, `$1[${list.join(', ')}]`]
+  // The command's argument, the workflow with another number of shards after its slash, and
+  // whether the workflow has that number written out (true) or leaves it to GitHub.
+  const argument = workflow.match(/--shard=.*$/m)[0]
+  const dividedBy = total => [argument, `${SHARD}/${total}`]
+  const written = !argument.endsWith(TOTAL)
 
   // A shard left out, in the middle and at the start of the list; one shard; a number past the end.
-  one(/^( {8}shard: )\[1, 2, /m, '$1[1, ', /with none left out/)
-  one(/^( {8}shard: )\[1, /m, '$1[', /with none left out/)
-  one(/^( {8}shard: )\[.*\]$/m, '$1[1]', /with none left out/)
-  one(/^( {8}shard: \[.*)\]$/m, `$1, ${shards.length + 2}]`, /with none left out/)
-  // The last one left out is still a whole list, one shorter: the command divides by its length.
-  assert.deepEqual(changed(/^( {8}shard: \[.*), \d+\]$/m, '$1]'), [])
+  one(...listed(shards.filter((_, i) => i !== 1)), /with none left out/)
+  one(...listed(shards.slice(1)), /with none left out/)
+  one(...listed([1]), /with none left out/)
+  one(...listed([...shards, count + 2]), /with none left out/)
+  // One shard fewer and one more are whole lists again. Where GitHub counts the jobs the command
+  // divides by the new length and nothing is wrong; a number written out is now the wrong number.
+  for (const list of [shards.slice(0, -1), [...shards, count + 1]]) {
+    if (list.length < 2) one(...listed(list), /with none left out/)
+    else if (written) one(...listed(list), /divides the tests by/)
+    else assert.deepEqual(changed(...listed(list)), [])
+  }
   // A second key in the matrix multiplies the jobs, and with them the number the command divides by.
   one(/^( {8})(shard: \[.*\])$/m, '$1$2\n$1os: [ubuntu-latest, windows-latest]', /and no other/)
-  // The number of shards written out, which the list can then disagree with; no shard at all;
-  // Playwright's own command in place of the script.
-  one('/${{ strategy.job-total }}', `/${shards.length}`, /must run the tests once, as/)
-  one(` -- ${SHARD}`, '', /must run the tests once, as/)
-  one(`npm run test:e2e -- ${SHARD}`, `npx playwright test ${SHARD}`, /must run the tests once, as/)
+
+  // The number of shards after the slash: written out it must be the length of the list (one
+  // more, and the last part of the tests is never run; one fewer, and the last shard has no
+  // part), and either way of writing the right number passes. Something else that GitHub
+  // works out is not the number of shards.
+  one(...dividedBy(count + 1), /divides the tests by/)
+  one(...dividedBy(count - 1), /divides the tests by/)
+  assert.deepEqual(changed(...dividedBy(written ? TOTAL : count)), [])
+  one(...dividedBy('${{ strategy.job-index }}'), /must run the tests once, as/)
+  // No shard at all; Playwright's own command in place of the script; a command that cannot fail.
+  one(` -- ${argument}`, '', /must run the tests once, as/)
+  one(`npm run test:e2e -- ${argument}`, `npx playwright test ${argument}`, /must run the tests once, as/)
+  one(argument, `${argument} || true`, /must run the tests once, as/)
   // The tests in the build job as well, the whole suite there; and in no job.
   one(/^( {6})(- name: Test card pages)$/m, '$1- name: Browser smoke tests\n$1  run: npm run test:e2e\n\n$1$2', /it is build and browser-tests/)
   one(tests, '', /here it is none/)
