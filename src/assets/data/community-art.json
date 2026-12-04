@@ -1,0 +1,4 @@
+{
+  "about": "Credits of the bird pictures that players sent, in assets/cards/birds-community, by card id. Each picture is its artist's, under the licence named here, and not under the licence of the rest of the repository. Written by scripts/bird-art/bird-art.mjs; do not edit by hand.",
+  "pictures": {}
+}

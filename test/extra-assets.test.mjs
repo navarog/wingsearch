@@ -26,9 +26,14 @@ const publicIndex = JSON.parse(readFileSync(indexPath, 'utf8'))
 const localIndex = JSON.parse(readFileSync(localIndexPath, 'utf8'))
 const index = { ...publicIndex, ...localIndex }
 
-// Every cards/birds-<pack> directory is an art pack; cards/birds itself is the default.
+// The pictures players sent, cards/birds-community, are not in this index. Their credit file,
+// community-art.json, says which cards have one, and test/bird-art.test.mjs holds that file and
+// the folder to each other. The folder may be empty, which no pack of this index may be.
+const INDEXED_ELSEWHERE = ['birds-community']
+
+// Every other cards/birds-<pack> directory is an art pack; cards/birds itself is the default.
 const packsOnDisk = readdirSync(cards)
-    .filter(name => name.startsWith('birds-') && statSync(join(cards, name)).isDirectory())
+    .filter(name => name.startsWith('birds-') && !INDEXED_ELSEWHERE.includes(name) && statSync(join(cards, name)).isDirectory())
     .map(name => name.slice('birds-'.length))
     .sort()
 

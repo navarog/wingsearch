@@ -229,6 +229,25 @@ must read "AI-made (Stable Diffusion)", its dialog must say so and link to the s
 cards must show the pack's pictures. Without `E2E_AI_PACK` the same build fails every test of the
 file, as a public build that had the pack would.
 
+[bird-art.spec.ts](bird-art.spec.ts) is not about the site: it runs the maintainer's tool for
+bird pictures that players send, `scripts/bird-art/bird-art.mjs`, which decodes and encodes
+with this browser and draws its preview on the card of the build under test. Every picture is a
+plain shape the test draws on a canvas when it runs, saved as PNG or JPEG in a temporary folder
+together with a copy of the card data; the commands write there and never into the repository.
+The shapes are on a white, a transparent and a gradient ground, reach into the part of the
+picture a card prints over, are too small or the wrong shape, lie on their side as a phone
+stores a photograph (with the camera's note to turn it), are a JPEG named `.png` or a broken
+file, are sent a second time after a resize and a re-save, carry metadata that must not reach
+the stored file, and come with a hostile name and link. One test starts a server on the same
+machine and has the tool's browser ask it for something: the request must be refused, the
+server must hear nothing, and the tool must end with an error. One looks at the tool's browser
+among the machine's processes: where Chromium's sandbox starts it must run in it, and where it
+does not the command must say so before the browser has the file, for a file its decoder cannot
+read as well. One is about the build and not the tool: the pack's folder must reach the build
+without its `.gitkeep`, and the credit file must be there. A last test, at both window sizes,
+measures what a card prints over its bird picture and holds the tool's numbers
+(`scripts/bird-art/card-window.mjs`) to the build.
+
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
 In CI they run after the build, and the deploy job cannot start when they fail.
 
