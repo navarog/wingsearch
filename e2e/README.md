@@ -296,9 +296,9 @@ To see that the shards together are the whole suite, list the tests of each and 
 the list of all (after a build; the lists are made from it):
 
 ```bash
-npx playwright test --list | grep ' › ' | sort > all.txt
-for i in 1 2 3 4 5 6; do npx playwright test --list --shard=$i/6; done | grep ' › ' | sort > shards.txt
-cmp all.txt shards.txt && echo "$(wc -l < all.txt) tests, each in one shard"
+npx playwright test --list | grep ' › ' | sort > /tmp/all.txt
+for i in 1 2 3 4 5 6; do npx playwright test --list --shard=$i/6; done | grep ' › ' | sort > /tmp/shards.txt
+cmp /tmp/all.txt /tmp/shards.txt && echo "$(wc -l < /tmp/all.txt) tests, each in one shard"
 ```
 
 The parts are equal in tests, not in time: the tests of one file stand together in the list,
