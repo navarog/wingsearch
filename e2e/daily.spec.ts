@@ -386,6 +386,88 @@ test('"Clear my results" asks first and forgets everything', async ({ page }) =>
   expect(await stored(page)).toBeNull()
 })
 
+// The question takes the place of the button that asked it, and its answers go when it is answered:
+// each time the focus would be left on the page's body. So it is moved, and read here after every key.
+test('"Clear my results" by keyboard alone: the focus is on a control after every key', async ({ page }) => {
+  /** What has the focus: the tag and the first class of `document.activeElement`. */
+  const focusIs = (wanted: string, after: string) => expect.poll(() => page.evaluate(() => {
+    const active = document.activeElement
+    return active ? active.tagName.toLowerCase() + (active.classList.length ? '.' + active.classList[0] : '') : 'nothing'
+  }), { message: `what has the focus after ${after}` }).toBe(wanted)
+  const press = async (key: string, wanted: string, after = key) => {
+    await page.keyboard.press(key)
+    await focusIs(wanted, after)
+  }
+  const sheet = page.locator('app-daily-stats dialog')
+
+  await openDaily(page)
+  await guess(page, NAME)
+  await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
+  await reveal(page).locator('button.results').focus()
+  await focusIs('button.results', 'the focus was put on "Your results"')
+
+  // A sheet gives the focus back to the button that opened it.
+  await press('Enter', 'button.done', 'Enter on "Your results"')
+  await expect(sheet).toBeVisible()
+  await press('Escape', 'button.results')
+  await expect(sheet).toBeHidden()
+  await press('Enter', 'button.done', 'Enter on "Your results", again')
+  await press('Shift+Tab', 'button.clear')
+
+  // The question: the focus is on its safe answer, and both answers are in a group that it names.
+  await press('Enter', 'button.clear-no', 'Enter on "Clear my results"')
+  const question = page.getByRole('group', { name: 'Clear every result and the streak?' })
+  await expect(question.getByRole('button')).toHaveText(['Yes, clear', 'Keep them'])
+  await press('Enter', 'button.clear', 'Enter on "Keep them"')
+  await expect(question).toHaveCount(0)
+  await expectFigures(page, [1, 1, 1, 1])
+
+  await press('Enter', 'button.clear-no', 'Enter on "Clear my results", again')
+  await press('Shift+Tab', 'button.clear-yes')
+  await press('Enter', 'button.clear', 'Enter on "Yes, clear"')
+  await expect(page.locator('app-daily-stats .note')).toHaveText('Cleared.')
+  expect(await stored(page)).toBeNull()
+
+  // "Your results" went with the cleared game, so the sheet cannot give the focus back to it. The
+  // other button that opens the sheet takes it: "Results" in the page's head, which is always there.
+  await press('Escape', 'button.open-stats')
+  await expect(sheet).toBeHidden()
+  await expect(reveal(page)).toHaveCount(0)
+  await press('Enter', 'button.done', 'Enter on "Results"')
+  await press('Escape', 'button.open-stats')
+})
+
+// On a screen this small the results sheet is higher than the screen and scrolls. The question is
+// two lines where the button was one, so asked with the button at the sheet's lower edge its answers
+// opened under that edge. The focus goes to an answer, and the sheet scrolls to what takes the focus.
+test('on a small phone the question and both answers are whole on the sheet, wherever it was scrolled to', async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'the phone\'s layout')
+  await page.setViewportSize({ width: 320, height: 568 })
+  await openDaily(page)
+  await guess(page, NAME)
+  await reveal(page).locator('button.results').click()
+  await expectFigures(page, [1, 1, 1, 1])
+  const clear = page.locator('app-daily-stats .clear')
+  const room = await clear.evaluate(button => {
+    const sheet = button.closest('dialog')
+    const most = sheet.scrollHeight - sheet.clientHeight
+    // What a finger does: the sheet moved until the button's lower edge is the sheet's.
+    sheet.scrollTop -= sheet.getBoundingClientRect().bottom - button.getBoundingClientRect().bottom
+    return most
+  })
+  expect(room, 'how far the sheet scrolls').toBeGreaterThan(0)
+  await clear.tap()
+  await expect(page.locator('app-daily-stats .clear-no')).toBeFocused()
+  const cut = await page.evaluate(() => {
+    const sheet = document.querySelector('app-daily-stats dialog')
+    const edge = sheet.getBoundingClientRect()
+    return [...sheet.querySelectorAll('.actions .sure, .actions button')]
+      .filter(part => part.getBoundingClientRect().top < edge.top || part.getBoundingClientRect().bottom > edge.bottom)
+      .map(part => part.textContent.trim())
+  })
+  expect(cut, 'past the sheet\'s edge').toEqual([])
+})
+
 // The tiles of a new row turn over and the reveal arrives; for a visitor who asked their device for
 // less motion, nothing on the page moves at all.
 test.describe('motion', () => {

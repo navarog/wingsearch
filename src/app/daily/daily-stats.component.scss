@@ -102,6 +102,9 @@ p {
 
 .clear, .clear-no, .clear-yes {
     @include daily.button;
+    // The focus moves between these as the question is asked and answered, and on a small screen the
+    // sheet scrolls to show the one that takes it: with room under it, not flush to the sheet's edge.
+    scroll-margin-bottom: 20px;
 }
 
 .done {

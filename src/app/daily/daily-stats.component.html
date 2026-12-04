@@ -1,4 +1,4 @@
-<dialog #sheet aria-labelledby="daily-stats-title" (click)="onClick($event)">
+<dialog #sheet aria-labelledby="daily-stats-title" (click)="onClick($event)" (close)="onClosed()">
   <div class="inside">
     <h2 id="daily-stats-title">{{ w(words.results) }}</h2>
 
@@ -22,13 +22,13 @@
     <p class="kept">{{ w(kept() ? words.keptHere : words.notKept) }}</p>
     <p class="counted">{{ w(words.counted) }}</p>
 
-    <div class="actions">
+    <div class="actions" [attr.role]="asking() ? 'group' : null" [attr.aria-labelledby]="asking() ? 'daily-clear-sure' : null">
       @if (asking()) {
-        <span class="sure">{{ w(words.clearSure) }}</span>
+        <span class="sure" id="daily-clear-sure">{{ w(words.clearSure) }}</span>
         <button type="button" class="clear-yes" (click)="clear()">{{ w(words.clearYes) }}</button>
-        <button type="button" class="clear-no" (click)="asking.set(false)">{{ w(words.clearNo) }}</button>
+        <button type="button" class="clear-no" #keep (click)="keepThem()">{{ w(words.clearNo) }}</button>
       } @else {
-        <button type="button" class="clear" (click)="asking.set(true); done.set(false)">{{ w(words.clear) }}</button>
+        <button type="button" class="clear" #clearButton (click)="ask()">{{ w(words.clear) }}</button>
         <button type="button" class="done" autofocus (click)="close()">{{ w(words.close) }}</button>
       }
     </div>

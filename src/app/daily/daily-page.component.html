@@ -7,7 +7,7 @@
     </div>
     <div class="tools">
       <button type="button" class="open-help" (click)="openHelp()">{{ w(words.howToPlay) }}</button>
-      <button type="button" class="open-stats" (click)="openStats()">{{ w(words.resultsShort) }}</button>
+      <button type="button" class="open-stats" #statsButton (click)="openStats()">{{ w(words.resultsShort) }}</button>
     </div>
   </header>
 
@@ -115,5 +115,7 @@
 
   <p class="visually-hidden said" role="status" aria-live="polite">{{ said() }}</p>
   <app-daily-help [kept]="kept()" (closed)="onHelpClosed()" />
-  <app-daily-stats [stats]="stats()" [kept]="kept()" (cleared)="clearStats()" />
+  <!-- Closed after a game was cleared from the solved page, the sheet's own button is gone: the
+  focus goes to the other button that opens the sheet, which is always on the page. -->
+  <app-daily-stats [stats]="stats()" [kept]="kept()" (cleared)="clearStats()" (openerGone)="statsButton.focus()" />
 </main>

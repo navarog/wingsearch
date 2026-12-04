@@ -1,4 +1,6 @@
-import { ChangeDetectionStrategy, Component, ElementRef, computed, input, output, signal, viewChild } from '@angular/core'
+import {
+  ChangeDetectionStrategy, Component, ElementRef, Injector, afterNextRender, computed, inject, input, output, signal, viewChild,
+} from '@angular/core'
 import { Stats } from './daily-progress'
 import { useWords } from './daily-translate'
 import { WORDS } from './daily-words'
@@ -18,6 +20,8 @@ export class DailyStatsComponent {
   /** False where the browser refuses to keep anything: the sheet then says the streak cannot be kept. */
   readonly kept = input(true)
   readonly cleared = output<void>()
+  /** The sheet has closed and the button that opened it is no longer on the page: the focus has nowhere to return to. */
+  readonly openerGone = output<void>()
 
   readonly w = useWords()
   readonly words = WORDS
@@ -27,13 +31,20 @@ export class DailyStatsComponent {
   readonly most = computed(() => Math.max(1, ...this.stats().spread))
 
   private readonly sheet = viewChild.required<ElementRef<HTMLDialogElement>>('sheet')
+  private readonly keep = viewChild<ElementRef<HTMLButtonElement>>('keep')
+  private readonly clearButton = viewChild<ElementRef<HTMLButtonElement>>('clearButton')
+  private readonly injector = inject(Injector)
+  /** What had the focus when the sheet was opened. The browser gives the focus back to it when the sheet closes. */
+  private opener: Element | null = null
 
   open() {
     this.asking.set(false)
     this.done.set(false)
     const sheet = this.sheet().nativeElement
-    if (!sheet.open)
+    if (!sheet.open) {
+      this.opener = sheet.ownerDocument.activeElement
       sheet.showModal()
+    }
   }
 
   close() {
@@ -45,9 +56,40 @@ export class DailyStatsComponent {
       this.close()
   }
 
+  /**
+   * The sheet has closed, by its button, by Escape or by a click beside it. "Your results" on the
+   * solved page goes with a cleared game, and a button that is gone cannot take the focus back.
+   *
+   * The browser sends this event a moment after the sheet has closed, and a key pressed in that
+   * moment is handled first. So the sheet may be open again by now, with a new opener: nothing is
+   * forgotten here, and a sheet that is open is not one that has just closed.
+   */
+  onClosed() {
+    if (!this.sheet().nativeElement.open && this.opener && !this.opener.isConnected)
+      this.openerGone.emit()
+  }
+
+  /** The question takes the place of the button that was pressed, so the focus goes to its safe answer. */
+  ask() {
+    this.asking.set(true)
+    this.done.set(false)
+    afterNextRender(() => this.keep()?.nativeElement.focus(), { injector: this.injector })
+  }
+
+  keepThem() {
+    this.asking.set(false)
+    this.backToButton()
+  }
+
   clear() {
     this.asking.set(false)
     this.done.set(true)
     this.cleared.emit()
+    this.backToButton()
+  }
+
+  /** The answers go with the question: the focus returns to the button that asked it. */
+  private backToButton() {
+    afterNextRender(() => this.clearButton()?.nativeElement.focus(), { injector: this.injector })
   }
 }
