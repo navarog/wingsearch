@@ -92,6 +92,11 @@ The measure of row 2 is per card kind, from the built site: the name row of a bi
 card reaches 19.8%, so "keep the top fifth clear" holds on both. The numbers are in
 `card-window.mjs`, and `e2e/bird-art.spec.ts` measures them again on every build.
 
+A pass in row 2 says that nothing of the drawing is under what the card prints. It does not say
+that the guidelines' top fifth was kept clear: the name box of a bird card covers the left of
+the top only, so a drawing that begins a tenth of the way down, to the right of that box, passes.
+That is what the card shows, and it is less than the guidelines ask of an artist.
+
 `import --accept 2,4,5` lets a look by the maintainer overrule those three rows and no other:
 row 2 after looking at the preview, row 4 when a close picture is not the same one, row 5 when
 the artist has explained the mark. The size, the shape and the background are not a matter of

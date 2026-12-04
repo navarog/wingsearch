@@ -5,7 +5,7 @@ import { createServer } from 'node:http'
 import { AddressInfo } from 'node:net'
 import { tmpdir } from 'node:os'
 import { basename, dirname, join, relative, resolve } from 'node:path'
-import { crc32 } from 'node:zlib'
+import { crc32, deflateSync } from 'node:zlib'
 import { Page, chromium } from '@playwright/test'
 import { test, expect } from './fixtures'
 
@@ -584,6 +584,27 @@ test.describe('the commands, on pictures the test draws', () => {
       })
       expect(marked.out).toContain('Failed: row 5. Nothing was written.')
       expect(changed(before, files(place.checkout))).toEqual([])
+
+      // The same words where a tool that signs its pictures puts them: a PNG's content credentials.
+      writeFileSync(join(place.inbox, 'signed.png'), withChunks(readFileSync(join(place.inbox, 'unmarked.png')), [
+        ['caBX', 'jumb c2pa digitalSourceType http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia'],
+      ]))
+      const signed = await check(place, join(place.inbox, 'signed.png'), redstart)
+      expect(signed.code).toBe(1)
+      expect(row(signed, 5)).toEqual({ verdict: 'FAIL', text: expect.stringContaining('trainedAlgorithmicMedia') })
+
+      // More packed text than the script unpacks: what it did not read it cannot vouch for, and it says so.
+      const packed = Buffer.concat([Buffer.from('Comment\0\0', 'latin1'), deflateSync(Buffer.alloc(200_000, 'a'))]).toString('latin1')
+      writeFileSync(join(place.inbox, 'packed.png'), withChunks(readFileSync(join(place.inbox, 'unmarked.png')),
+        Array.from({ length: 12 }, (): [string, string] => ['zTXt', packed])))
+      const unread = await check(place, join(place.inbox, 'packed.png'), redstart)
+      expect(unread.err).toBe('')
+      expect(unread.code).toBe(0)
+      expect(row(unread, 5)).toEqual({
+        verdict: 'for the eye', text: expect.stringMatching(/^no mark of an AI tool in what was read, and not all of the file's text was read/),
+      })
+      expect(row(unread, 5).text).toMatch(/\d+ more packed texts \(left packed/)
+      expect(changed(before, files(place.checkout))).toEqual([])
       expect(packProblems(place.checkout)).toEqual([])
     })
   })
@@ -632,6 +653,8 @@ test.describe('the commands, on pictures the test draws', () => {
         [{ link: 'https://example.org/"onmouseover="alert(1)' }, /not one plain address/],
         [{ link: 'https://example.org/?b=<script>' }, /not one plain address/],
         [{ link: `https://example.org/${'a'.repeat(200)}` }, /at most 200/],
+        // 60 characters as typed, and 260 as they would be stored.
+        [{ link: `https://example.org/${'ř'.repeat(40)}` }, /60 characters long as typed and 260 as a browser writes it/],
         [{ bird: '../../../etc/passwd' }, /no card of the site goes by that name/],
         [{ bird: 'Dodo' }, /no card of the site goes by that name/],
         [{ licence: 'CC BY-NC 4.0' }, /The licence is not one of the two/],
@@ -667,6 +690,21 @@ test.describe('the commands, on pictures the test draws', () => {
         bird: 'Acorn Woodpecker', scientific: 'Melanerpes formicivorus', name: 'J. E.', link: 'https://example.org/je',
         licence: 'CC-BY-4.0', date: '2026-12-01', issue: 12, changes: 'resized, WebP', sha256: imported[join(PACK, '2.webp')],
       })
+      // A link in other letters is stored as a browser writes it, and the pack still holds together.
+      const accented = await birdArt(['rename', '2', '--link', 'https://example.org/umělkyně/obrázky'], place.checkout)
+      expect(accented.err).toBe('')
+      expect(accented.code).toBe(0)
+      expect(records(place)[2].link).toBe('https://example.org/um%C4%9Blkyn%C4%9B/obr%C3%A1zky')
+      expect(packProblems(place.checkout)).toEqual([])
+      // One that is too long once stored is refused, and nothing is written.
+      const beforeLong = files(place.checkout)
+      const long = await birdArt(['rename', '2', '--link', `https://example.org/${'キ'.repeat(40)}`], place.checkout)
+      expect(long.code).toBe(2)
+      expect(long.err).toMatch(/60 characters long as typed and 380 as a browser writes it/)
+      expect(changed(beforeLong, files(place.checkout))).toEqual([])
+      expect(packProblems(place.checkout)).toEqual([])
+      expect((await birdArt(['rename', '2', '--link', 'https://example.org/je'], place.checkout)).code).toBe(0)
+
       const unnamed = await birdArt(['rename', '2', '--name', 'two\nlines'], place.checkout)
       expect(unnamed.code).toBe(2)
       expect(unnamed.err).toContain('line break or a control character')
