@@ -8,7 +8,7 @@
   [class.arriving]="arriving()" (mousedown)="onPress($event)" (mouseup)="onRelease($event)" (click)="onClick($event)">
   <!-- The name is in the bar only while the page's own heading is out of view. -->
   <app-card-page-bar class="page-bar" [name]="data.card['Common name']" [named]="nameInBar()"
-    [fromQuestion]="!!data.fromQuestion"></app-card-page-bar>
+    [fromQuestion]="!!data.fromQuestion" [wayBack]="data.wayBack"></app-card-page-bar>
 
   <article class="sheet" [class.hummingbird]="hummingbird" [attr.aria-busy]="arriving() ? 'true' : null">
     <!-- The card as the app draws it. What stands under the picture is a line each, inside the card's
