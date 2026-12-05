@@ -424,7 +424,7 @@ test.describe('the language', () => {
 // given, or else the browser's), so nothing reaches Google.
 test.describe('what Analytics is told', () => {
   // The names the site keeps in the address: the view's, and the rules question's (`ask`).
-  const VIEW = /[?&](find|kind|rulings|habitat|food|power|nest|beak|eggs|points|wingspan|cost|bonus|fanart|expansion|promo|lang|ask)=/
+  const VIEW = /[?&](find|plain|kind|rulings|habitat|food|power|nest|beak|eggs|points|wingspan|cost|bonus|fanart|expansion|promo|lang|ask)=/
 
   /**
    * No request to an analytics host says anything of the view: not in its own address, not in the
@@ -669,6 +669,99 @@ test.describe('what Analytics is told', () => {
       expect(heard(told.hits), 'changes of the address the stand-in heard of by itself').toEqual([])
       // What the tag is told is what it read before the view was kept in the address: the list's own address.
       expect(pageViews().map(hit => hit.get('dr'))).toEqual([list, list])
+      await speaks(told, baseURL)
+      await leave(told)
+    })
+
+  // A search can be a whole sentence (sentence-search.spec.ts): it is read as filters, shown as chips
+  // under the search box, and a chip the visitor removes is written to the address beside the text, as
+  // `plain`. Both are the visitor's own words. No word of them may be in anything sent.
+  const SENTENCE = 'cheap wetland birds that tuck cards'
+  const SENTENCE_FIND = '?find=cheap%20wetland%20birds%20that%20tuck%20cards'
+  const WORDS = /cheap|wetland|tuck|plain/i
+
+  function expectNoWords(told: Told) {
+    for (const url of told.attempts) expect(decodeURIComponent(url), 'a request to an analytics host').not.toMatch(WORDS)
+    for (const hit of told.hits) {
+      for (const [key, value] of hit) expect(value, `${hit.get('en')} ${hit.get('ep.heard') || ''}: ${key}`).not.toMatch(WORDS)
+    }
+  }
+
+  test('after Accept, with a sentence typed and a chip removed from it, has no word of the search in it', async ({ browser, baseURL }) => {
+    const told = await visitor(browser, baseURL)
+    const site = `${new URL(baseURL).protocol}//${new URL(baseURL).hostname}/wingsearch/`
+    const wetland = told.page.getByRole('button', { name: 'Filter understood: Wetland. Remove.', exact: true })
+    await told.page.goto('./')
+    await banner(told.page).getByRole('button', { name: 'Accept' }).click()
+    await expect.poll(() => events(told)).toContain('page_view')
+
+    // Typed with the tag on the page, letter by letter, then one chip removed and a filter switched.
+    await told.page.locator('mat-panel-title mat-form-field').click()
+    await told.page.keyboard.type(SENTENCE)
+    await expect(wetland).toBeVisible()
+    await settled(told.page, SENTENCE_FIND)
+    await expect.poll(() => events(told)).toContain('Main search')
+    await wetland.click()
+    await expect(wetland).toHaveCount(0)
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await openFilters(told.page)
+    await toggle(told.page, 'bowl')
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland&nest=cavity,ground,platform,wild,none`)
+    await expect.poll(() => events(told)).toContain('Toggle nest')
+
+    // A card, Back and Forward across the removed chip, a page shown again, a reload.
+    await birdTile(told.page, 'Common Teal').locator('mat-card').click()
+    await expect(dialog(told.page)).toHaveCount(1)
+    await told.page.goBack()
+    await expect(dialog(told.page)).toHaveCount(0)
+    await told.page.goBack()
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await told.page.goBack()
+    await settled(told.page, SENTENCE_FIND)
+    await expect(wetland).toBeVisible()
+    await told.page.goForward()
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await expect(wetland).toHaveCount(0)
+    expect(await shownAgain(told.page), 'the query string while the event was passed round').toBe('')
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await told.page.reload()
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await expect.poll(() => events(told).filter(name => name === 'page_view').length).toBe(3)
+
+    expectNoView(told)
+    expectNoWords(told)
+    for (const hit of told.hits) expect(new URL(hit.get('dl')).search, `${hit.get('en')}: the page address`).toBe('')
+    // The one change of the address the stand-in heard of by itself is the page shown again, and it
+    // read the plain address then.
+    expect(heard(told.hits)).toEqual([`bfcache ${new URL(baseURL).origin}/wingsearch/`])
+    expect(told.hits.filter(hit => hit.get('en') === 'page_view' && !hit.get('ep.heard')).map(hit => hit.get('dl'))).toEqual([site, site])
+    await speaks(told, baseURL)
+    await leave(told)
+  })
+
+  // As for any filtered list: the browser hands a tab opened from the list the list's whole address as
+  // the page it came from, here with the sentence and the removed chip in it.
+  test('after a ruling\'s card is opened in a new tab from a sentence\'s list has no word of the sentence as the page it came from',
+    async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL, 'granted')
+      const list = `${new URL(baseURL).origin}/wingsearch/`
+      await told.page.goto(`./${SENTENCE_FIND}&plain=wetland&rulings=on`)
+      const link = told.page.locator('app-ruling-card a[href*="/card/"]').first()
+      await expect(link).toBeVisible()
+      await expect.poll(() => events(told)).toContain('page_view')
+      const before = told.hits.length
+      const pageViews = () => told.hits.slice(before).filter(hit => hit.get('en') === 'page_view')
+
+      const [tab] = await Promise.all([told.context.waitForEvent('page'), link.click({ modifiers: ['ControlOrMeta'] })])
+      tab.on('pageerror', error => told.errors.push(error.message))
+      await expect(dialog(tab)).toHaveCount(1)
+      expect(await tab.evaluate(() => document.referrer)).toBe(`${list}${SENTENCE_FIND}&plain=wetland&rulings=on`)
+      await expect.poll(() => pageViews().length).toBe(1)
+
+      expectNoView(told)
+      expectNoWords(told)
+      expect(heard(told.hits), 'changes of the address the stand-in heard of by itself').toEqual([])
+      expect(pageViews().map(hit => hit.get('dr'))).toEqual([list])
       await speaks(told, baseURL)
       await leave(told)
     })

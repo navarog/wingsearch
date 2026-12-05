@@ -1,5 +1,6 @@
 import { Locator, Page } from '@playwright/test'
 import { test, expect, expectPath, searchBox, tiles, birdCount } from './fixtures'
+import { type Frame, watchThePage } from './page-watch'
 
 // The page of a bird or a hummingbird card. It is the card's dialog at the size of the window:
 // a bar that stays at the top, and under it a sheet with the card, its name, what the card says
@@ -41,12 +42,16 @@ const WOODPECKER_TILES = [['point'], ['forest'], ['seed', 'seed', 'seed'], ['cav
 const symbols = (tile: Locator) => tile.evaluateAll(all =>
   all.map(el => Array.from(el.querySelectorAll('img')).map(img => img.alt).filter(Boolean)))
 
-/** The card's page is open and complete: the card is drawn, the fonts are in, the species links have arrived. */
+/**
+ * The card's page is open and complete: the card is drawn, the fonts are in, the species links have
+ * arrived, and the page shows what it holds (it holds that back until the symbols and the fonts are here).
+ */
 async function shown(page: Page, card: { id: number, name: string }) {
   await expectPath(page, `card/${card.id}`)
   await expect(dialog(page)).toHaveAccessibleName(card.name)
   await expect(sheet(page).locator('.card-content .title')).toHaveText(card.name)
   await expect(sheet(page).locator('.rail.links-pending')).toHaveCount(0)
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
 }
 
@@ -370,7 +375,7 @@ test.describe('the fold at 1000px wide', () => {
 })
 
 /** Where a card's page holds some words: each innermost element that has them, where it is, and whether it can be seen. */
-const places = (page: Page, words: string) => sheet(page).getByText(words).evaluateAll(holders => holders.map(el => ({
+const whereItSays = (page: Page, words: string) => sheet(page).getByText(words).evaluateAll(holders => holders.map(el => ({
   onCard: !!el.closest('.card-content'),
   lastRowOfFold: !!el.closest('details.fold') && el.closest('li') === el.closest('ul')?.lastElementChild
     && el.closest('app-card-tiles') === el.closest('details.fold').lastElementChild,
@@ -382,13 +387,13 @@ const places = (page: Page, words: string) => sheet(page).getByText(words).evalu
 test('a card\'s power is on its page once beside the drawn card: the last row under the closed fold, and no box', async ({ page }) => {
   await open(page, BOOBY)
   const ON_CARD = { onCard: true, lastRowOfFold: false, seen: true }
-  expect(await places(page, BOOBY_POWER), 'as the page opens').toEqual([ON_CARD, { onCard: false, lastRowOfFold: true, seen: false }])
+  expect(await whereItSays(page, BOOBY_POWER), 'as the page opens').toEqual([ON_CARD, { onCard: false, lastRowOfFold: true, seen: false }])
   await expect(sheet(page).locator('.how .power, .sheet > .power')).toHaveCount(0)
   // The reader sees the words once: on the card.
   await expect(sheet(page).getByText(BOOBY_POWER).filter({ visible: true })).toHaveCount(1)
 
   await sheet(page).locator('details.fold summary').click()
-  expect(await places(page, BOOBY_POWER), 'with the fold open').toEqual([ON_CARD, { onCard: false, lastRowOfFold: true, seen: true }])
+  expect(await whereItSays(page, BOOBY_POWER), 'with the fold open').toEqual([ON_CARD, { onCard: false, lastRowOfFold: true, seen: true }])
   const row = sheet(page).locator('details.fold .tiles > li').last()
   await expect(row).toHaveText(`WHEN PLAYED: ${BOOBY_POWER}`)
   // The symbol that stands beside this power on the card stands before its words here.
@@ -480,67 +485,235 @@ test('on a wide screen the related rulings stand open under their heading', asyn
 
 // ---- nothing jumps ----
 
-// Layout shifts as the browser itself reports them, from the first byte on: the pictures of the
-// card, the fonts, the species links (fetched when the first card is opened) and the bonus cards
-// all arrive after the page is first drawn. The links are held back here as a slow connection
-// holds them, so that the card is certainly drawn before they are known. The widths are the ones
-// where the card is narrowest (a phone 320px wide, a window just wider than a phone's layout) and
-// widest (600px), because the links' line is as wide as the card: on a narrow card it used to
-// break in two, and on a wide one a hummingbird's two links stood beside their title. The cards
-// are a bird with a long text beside the card, one with a short text (its bonus cards are next
-// under the links), a hummingbird card, and at the two usual sizes a bird that has no links.
+// A card's page is put together from files that arrive after it is first drawn: the symbols of the
+// card and of the tiles, the fonts, and the species links (fetched when the first card is opened).
+// They are held back here as a slow connection holds them, so that the page is certainly drawn
+// before they come: for the first card the symbols, for the second the fonts, for the others both,
+// until whatever is not held has arrived and the page has had frames to show itself in; and for
+// every card the links, until the page shows what it holds. The page is held to three things:
+//
+// - While a symbol or a font is on its way, nothing of what the sheet holds is drawn, nor the words
+//   of the way back in the bar. A symbol takes its room only when its file arrives and pushes what
+//   stands beside it, and a text is set anew when its font comes, so what was drawn before would be
+//   seen moving. The page writes this down itself, frame by frame from when it came into the
+//   document, and no frame may show the sheet's content with a picture or a font outstanding. A
+//   page gives up waiting after three seconds; later frames are not held to this, and what moves
+//   then is found by the other two. The place of the links is held all the while.
+// - Once the page shows what it holds, every element in it stays where it is while the links
+//   arrive: the place and size of each before are compared with those after.
+// - The browser reports no layout shift inside the page, from the first byte on.
+//
+// The browser's report alone is not enough. It leaves out the first move of an element that was
+// first drawn as the dialog began to fade in, and holds that element's later moves (measured in the
+// test browser on the built site: with the fade taken away, the first move is reported too). While
+// the page drew its content at once, that was every element of it, and the report only showed what
+// moved twice, which is a matter of which files happen to arrive in different frames.
+//
+// The widths are the ones where the card is narrowest (a phone 320px wide, a window just wider than
+// a phone's layout) and widest (600px), because the links' line is as wide as the card: on a narrow
+// card it used to break in two, and on a wide one a hummingbird's two links stood beside their
+// title. The cards are a bird with a long text beside the card, one with a short text (its bonus
+// cards are next under the links), a hummingbird card, and at the two usual sizes a bird that has
+// no links.
 const LINKS_PLACE = 74
-type LayoutShift = PerformanceEntry & { value: number, hadRecentInput: boolean, sources: { node: Node }[] }
+type Place = { element: number, what: string, x: number, y: number, width: number, height: number }
+/** How long a page waits for its symbols and its fonts, in milliseconds (`WHOLE_WITHIN` in the component). */
+const PAGE_WAITS = 3000
+
+/** Answers the requests for an address only when let go, and all that were waiting then together. */
+async function holdBack(page: Page, address: string | RegExp) {
+  let waiting: (() => void)[] | null = null
+  await page.route(address, async route => {
+    if (waiting) await new Promise<void>(done => waiting.push(done))
+    await route.continue()
+  })
+  return {
+    hold: () => { waiting = [] },
+    letGo: () => {
+      waiting?.forEach(done => done())
+      waiting = null
+    },
+  }
+}
+
+/** Every element of the open page that is drawn, with its place. An element keeps its number from one call to the next. */
+const places = (page: Page): Promise<Place[]> => page.evaluate(() => {
+  const kept = window as unknown as { numbers?: Map<Element, number> }
+  const numbers = kept.numbers ??= new Map<Element, number>()
+  return Array.from(document.querySelectorAll('.cdk-overlay-container *'))
+    .filter(el => el.checkVisibility({ visibilityProperty: true }))
+    .map(el => {
+      if (!numbers.has(el)) numbers.set(el, numbers.size)
+      const { x, y, width, height } = el.getBoundingClientRect()
+      const name = `${el.tagName.toLowerCase()}.${typeof el.className === 'string' ? el.className : ''}`
+      return { element: numbers.get(el), what: name, x, y, width, height }
+    })
+    .filter(place => place.width > 0 || place.height > 0)
+})
+
+/** The elements that are not where they were, or not the size they were. */
+function moved(before: Place[], after: Place[]) {
+  const now = new Map(after.map(place => [place.element, place]))
+  const at = (place: Place) => `${place.x},${place.y} ${place.width}x${place.height}`
+  return before.filter(was => now.has(was.element) && at(was) !== at(now.get(was.element)))
+    .map(was => `${was.what}: ${at(was)} -> ${at(now.get(was.element))}`)
+}
+
+const twoFrames = (page: Page) =>
+  page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+
 for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [761, 800], [900, 800], [1280, 800]]) {
   test(`nothing in a card's page moves while its pictures, its fonts and its links arrive, ${width}px wide`,
     async ({ page, isMobile }) => {
     test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')
     await page.setViewportSize({ width, height })
-    await page.addInitScript(() => {
-      const shifts: { value: number, inPage: boolean, what: string }[] = []
-      Object.assign(window, { shifts })
-      new PerformanceObserver(list => {
-        for (const entry of list.getEntries() as LayoutShift[]) {
-          if (entry.hadRecentInput) continue
-          for (const source of entry.sources || []) {
-            const node = source.node instanceof Element ? source.node : source.node?.parentElement
-            shifts.push({
-              value: entry.value,
-              // A node that is gone by now cannot be placed, and is counted as the page's.
-              inPage: !node || !!node.closest('.cdk-overlay-container'),
-              what: node ? `${node.tagName.toLowerCase()}.${node.className}` : '(gone)',
-            })
-          }
-        }
-      }).observe({ type: 'layout-shift', buffered: true })
-    })
-    let arrive = () => {}
-    await page.route('**/assets/data/species/*.json', async route => {
-      await new Promise<void>(done => arrive = done)
-      await route.continue()
-    })
+    await page.addInitScript(watchThePage)
+    const symbols = await holdBack(page, '**/assets/icons/png/**')
+    const fonts = await holdBack(page, /\/media\/[^/]+\.(woff2?|otf|ttf)$/)
+    const links = await holdBack(page, '**/assets/data/species/*.json')
     const place = () => sheet(page).locator('.rail app-species-links').evaluate(el => el.getBoundingClientRect().height)
 
     for (const card of [KINGFISHER, WOODCOCK, WOODSTAR, ...(width === 390 || width === 1280 ? [PIPIT] : [])]) {
-      await page.goto(`card/${card.id}`)
-      // The card is drawn and the links are not known yet: their place is held.
+      const held = { symbols: card !== WOODCOCK, fonts: card !== KINGFISHER }
+      if (held.symbols) symbols.hold()
+      if (held.fonts) fonts.hold()
+      links.hold()
+      // Not until `load`, which waits for the symbols.
+      await page.goto(`card/${card.id}`, { waitUntil: 'commit' })
+      // The card is in the page and the links are not known yet: their place is held.
       await expect(sheet(page).locator('.card-content .title')).toHaveText(card.name)
       await expect(sheet(page).locator('.rail.links-pending')).toHaveCount(1)
       expect(await place(), `the place held for the links of ${card.name}`).toBe(LINKS_PLACE)
-      await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+      // Without its symbols or its fonts the page shows the bar and the empty sheet. What is not held
+      // back arrives, and four frames pass, in which a page that did not wait would show itself.
+      await expect(scroller(page)).toBeVisible()
+      await page.waitForFunction(({ symbols, fonts }) => {
+        const frames = (window as unknown as { frames: Frame[] }).frames
+        const here = frames.findIndex(frame => (symbols || frame.pictures === 0) && (fonts || (!frame.fonts && frame.faces > 0)))
+        return here >= 0 && frames.length > here + 4
+      }, held)
+      // The frames look at the sheet's parts and at the way back. A part deeper in the sheet that made
+      // itself visible again would be drawn through them, so while the page is held back nothing
+      // inside the sheet may be drawn at all.
+      const through = await page.evaluate(() => {
+        const page = document.querySelector('.card-page.arriving')
+        return page && Array.from(page.querySelectorAll('.sheet *, app-card-page-bar .back'))
+          .filter(el => el.checkVisibility({ visibilityProperty: true }))
+          .map(el => `${el.tagName.toLowerCase()}.${typeof el.className === 'string' ? el.className : ''}`)
+      })
+      expect(through ?? [], `what of ${card.name} is drawn while its page is held back`).toEqual([])
 
-      arrive()
+      symbols.letGo()
+      fonts.letGo()
+      await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+      await expect(sheet(page).locator('.card-content')).toBeVisible()
+      await expect(allCards(page)).toBeVisible()
+      await expect(sheet(page).locator('app-bonus-strip li').first()).toBeVisible()
+      // The dialog opens with an animation that scales it, and every place in it with it.
+      await page.evaluate(() => Promise.all(document.getAnimations().map(animation => animation.finished.catch(() => null))))
+      await twoFrames(page)
+      expect(await place(), `the place held for the links of ${card.name}, once the page is shown`).toBe(LINKS_PLACE)
+      const frames = await page.evaluate(() => (window as unknown as { frames: Frame[] }).frames)
+      expect(frames.filter(frame => frame.shown).length, `frames in which ${card.name} is shown`).toBeGreaterThan(0)
+      expect(frames.filter(frame => frame.shown && (frame.pictures > 0 || frame.fonts) && frame.after < PAGE_WAITS),
+        `frames in which ${card.name} was shown while a symbol or a font was on its way`).toEqual([])
+      const before = await places(page)
+
+      links.letGo()
       await shown(page, card)
       if (card === PIPIT) await expect(sheet(page).locator('app-species-links a')).toHaveCount(0)
       else await expect(sheet(page).locator('app-species-links a').first()).toBeVisible()
-      await expect(sheet(page).locator('app-bonus-strip li').first()).toBeVisible()
       await page.waitForLoadState('networkidle')
-      await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+      await twoFrames(page)
       // The links take exactly the place that was held, and so does their absence.
       expect(await place(), `the place of the links of ${card.name}`).toBe(LINKS_PLACE)
+      expect(moved(before, await places(page)), `what moved in the page of ${card.name} when its links arrived`).toEqual([])
       const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts)
       expect(shifts.filter(shift => shift.inPage), `layout shifts inside the page of ${card.name}`).toEqual([])
     }
+  })
+}
+
+// A card opened from the list is held to the first of those three as well. The list has loaded the
+// symbols and the faces of its cards, so such a page is held for a few frames. The first one of a
+// visit asks for one face more, the italic one, which the list sets nothing in, and waits for it.
+test('a card opened from the list is not shown either while a font it asks for is on its way', async ({ page }) => {
+  await page.addInitScript(watchThePage)
+  const fonts = await holdBack(page, /\/media\/[^/]+\.(woff2?|otf|ttf)$/)
+  const links = await holdBack(page, '**/assets/data/species/*.json')
+  await page.goto('./')
+  await searchBox(page).fill(KINGFISHER.name)
+  const tile = tiles(page).filter({ has: page.locator('.title', { hasText: KINGFISHER.name }) }).locator('mat-card')
+  await expect(tile).toBeVisible()
+  await page.waitForLoadState('networkidle')
+  await page.evaluate(() => document.fonts.ready)
+
+  fonts.hold()
+  links.hold()
+  await tile.click()
+  await expect(scroller(page)).toBeVisible()
+  await page.waitForFunction(() => (window as unknown as { frames: Frame[] }).frames.length > 4)
+  fonts.letGo()
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+  await expect(allCards(page)).toBeVisible()
+  await twoFrames(page)
+  const frames = await page.evaluate(() => (window as unknown as { frames: Frame[] }).frames)
+  expect(frames.filter(frame => frame.shown).length, 'frames in which the page is shown').toBeGreaterThan(0)
+  expect(frames.filter(frame => frame.shown && (frame.pictures > 0 || frame.fonts) && frame.after < PAGE_WAITS),
+    'frames in which the page was shown while a symbol or a font was on its way').toEqual([])
+
+  links.letGo()
+  await shown(page, KINGFISHER)
+})
+
+// A visitor who reads the site in another language. The address of a card is answered with the page
+// of the English card, and the same card comes a second time, in the visitor's language, when the
+// language file has arrived. A page that is shown by then is not taken away for it: its words change
+// where they stand. The language file is held back here until the page shows what it holds, and the
+// faces the Polish words ask for, which no English word did, some frames longer.
+const KINGFISHER_IN_POLISH = 'Rybaczek Popielaty'
+for (const [width, height] of [[390, 844], [1280, 800]]) {
+  test(`a card's page stays shown when the visitor's language arrives after it, ${width}px wide`,
+    async ({ page, context, baseURL, isMobile }) => {
+    test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the other on the desktop')
+    await page.setViewportSize({ width, height })
+    // A visitor who has answered the cookie question: only such a visitor has a language of their own.
+    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'pl', url: baseURL }])
+    await page.addInitScript(watchThePage)
+    const language = await holdBack(page, '**/assets/data/i18n/*.json')
+    const fonts = await holdBack(page, /\/media\/[^/]+\.(woff2?|otf|ttf)$/)
+    const name = sheet(page).locator('.card-content .title')
+
+    language.hold()
+    await page.goto(`card/${KINGFISHER.id}`, { waitUntil: 'commit' })
+    await expect(name).toHaveText(KINGFISHER.name)
+    await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+    await expect(allCards(page)).toBeVisible()
+    await twoFrames(page)
+    // The page is shown, in English. From this frame on it has to stay.
+    const since = await page.evaluate(() => (window as unknown as { frames: Frame[] }).frames.length)
+
+    fonts.hold()
+    language.letGo()
+    await expect(name).toHaveText(KINGFISHER_IN_POLISH)
+    await page.evaluate(() => new Promise<void>(done => {
+      let left = 6
+      const frame = () => left-- ? requestAnimationFrame(frame) : done()
+      frame()
+    }))
+    fonts.letGo()
+    await page.waitForLoadState('networkidle')
+    await page.evaluate(() => document.fonts.ready)
+    await twoFrames(page)
+
+    await expectPath(page, `card/${KINGFISHER.id}`)
+    await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+    await expect(dialog(page)).toHaveAccessibleName(KINGFISHER_IN_POLISH)
+    const frames = await page.evaluate(() => (window as unknown as { frames: Frame[] }).frames)
+    expect(frames.length, 'the page was watched to the end').toBeLessThan(600)
+    expect(frames.length, 'frames since the page was shown').toBeGreaterThan(since + 6)
+    expect(frames.slice(since).filter(frame => !frame.shown).map(frame => `${Math.round(frame.after)} ms`),
+      'frames in which the sheet was empty again after the page had been shown, by when they came').toEqual([])
   })
 }
 
@@ -1067,6 +1240,32 @@ test('a card reached from a ruling of another is drawn anew: its own eggs, its o
   // The card kept the previous bird's eggs when the open dialog was handed the next bird.
   expect(await eggs()).toBe(6)
   expect(await scroller(page).evaluate(el => el.scrollTop), 'the page starts at its top').toBe(0)
+})
+
+// While the next card is held back, the way back and everything in the sheet are not shown, and what
+// is not shown cannot keep the keyboard focus: the browser hands it to the document, outside the page,
+// where the keys that scroll do nothing. The page gives it to the dialog for that time, and back.
+test('the keyboard focus stays in the page when the page moves to another card', async ({ page }) => {
+  await open(page, KINGFISHER)
+  await dialog(page).locator(`[applink="/card/${MOORHEN.id}"]`).first().click()
+  await shown(page, MOORHEN)
+
+  // On the way back in the bar, which every card has.
+  await allCards(page).focus()
+  await page.goBack()
+  await shown(page, KINGFISHER)
+  await expect(allCards(page)).toBeFocused()
+
+  // On a link in the sheet, which the next card may not have: on the link, or with the dialog.
+  const link = sheet(page).locator('app-species-links a').first()
+  await link.focus()
+  await expect(link).toBeFocused()
+  await page.goForward()
+  await shown(page, MOORHEN)
+  expect(await page.evaluate(() => {
+    const focus = document.activeElement
+    return focus.closest('mat-dialog-container') ? 'in the page' : focus.tagName.toLowerCase()
+  }), 'where the focus is').toBe('in the page')
 })
 
 // The site has a historical plate for the Belted Kingfisher. It is on the page only for a visitor
