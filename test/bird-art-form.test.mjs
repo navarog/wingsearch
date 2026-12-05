@@ -1,7 +1,7 @@
 // The "Bird art" issue form, .github/ISSUE_TEMPLATE/bird-art.yml: the form a player sends a
 // picture of a bird with.
 //
-// GitHub checks a form only once the file is on the default branch, and nothing here asks
+// GitHub offers a form only once the file is on the default branch, and nothing here asks
 // GitHub. What can be held without it is held:
 //
 //   1. the file is read (scripts/bird-art/issue-form.mjs has a reader for the small part of YAML
@@ -212,6 +212,7 @@ test('each thing GitHub\'s documentation says it refuses in a form is found', ()
     'no body': [f => delete f.body, /the required key `body` is missing/],
     'an empty body': [f => { f.body = [] }, /body cannot be empty/],
     'a name that is not text': [f => { f.name = true }, /`name` must be text that is not empty/],
+    'a name of three characters': [f => { f.name = 'Bug' }, /`name` must be more than 3 characters, or the form is not shown/],
     'a description of spaces': [f => { f.description = '  ' }, /`description` must be text that is not empty/],
     'a title that is a number': [f => { f.title = 1 }, /`title` must be text/],
     'a key the form does not have': [f => { f.hello = 'world' }, /`hello` is not a key of a form/],

@@ -3473,8 +3473,8 @@ What is here is the form, where the pictures go, and the only way in.
 - **The picture goes into a text box, not into an upload field.**
   GitHub's documentation of form fields (read on 4 December 2026) lists a field of the kind `upload`;
   the form does not use it,
-  because a form that GitHub does not take is not shown at all,
-  and nothing in the repository can try a form on GitHub.
+  because nothing in the repository can try a form on GitHub,
+  and what GitHub does with a form that has a kind of field it does not take was not read anywhere (at worst the form is not offered at all).
   A text box takes a dragged file in every form,
   and `uploads()` in `form.mjs` finds the address GitHub writes for it (`https://github.com/user-attachments/…`),
   which row 10 of the review prints and nothing ever fetches.

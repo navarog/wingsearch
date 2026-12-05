@@ -1,16 +1,18 @@
 // The "Bird art" issue form as a file: read, held to what GitHub documents for issue forms, and
 // compared with what form.mjs reads from an issue's text.
 //
-// GitHub checks a form only when the file is on the default branch, and shows what it found
-// wrong to whoever opens "New issue" there. Nothing here asks GitHub: the rules below are the
-// ones of three pages of GitHub's documentation, as they were read on 4 December 2026:
+// GitHub offers a form only once the file is on the default branch, and it is GitHub that says
+// whether the file is a form. Nothing here asks GitHub: the rules below are the ones of four
+// pages of GitHub's documentation, as they were read on 4 December 2026:
 //
 //   [S] Syntax for issue forms: the keys at the top of a form
 //   [F] Syntax for GitHub's form schema: the kinds of field, their attributes and validations
 //   [E] Common validation errors when creating issue forms
+//   [T] Configuring issue templates for your repository: the form's name, the chooser
 //
 // Those pages call issue forms a public preview that may change, so a form that passes here may
-// still be refused there. test/bird-art-form.test.mjs runs all of this in `npm run test:data`.
+// still be refused there; what GitHub does with a form it refuses was not read on them.
+// test/bird-art-form.test.mjs runs all of this in `npm run test:data`.
 
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
@@ -234,6 +236,8 @@ export function schemaProblems(form) {
   for (const key of ['name', 'description', 'title', 'type']) {
     if (Object.hasOwn(form, key) && !isText(form[key])) say(`\`${key}\` must be text that is not empty [E]`)
   }
+  // [T] "The name field must be more than 3 characters. If it's not, the template won't be shown when creating an issue."
+  if (isText(form.name) && [...form.name.trim()].length <= 3) say('`name` must be more than 3 characters, or the form is not shown [T]')
   for (const key of ['labels', 'assignees', 'projects']) {
     if (!Object.hasOwn(form, key)) continue
     const items = Array.isArray(form[key]) ? form[key] : [form[key]]

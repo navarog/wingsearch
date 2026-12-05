@@ -204,8 +204,9 @@ one-line fields with exactly those ids, and why no field has the id of a paramet
 for itself (`title`, `labels`, `template` and the others).
 
 **The picture goes into a text box.** GitHub's documentation of form fields (read on 4 December
-2026) also lists a field of the kind `upload`; the form does not use it, because a form with a
-kind of field GitHub does not take is not shown at all, and nothing here could try it on GitHub.
+2026) also lists a field of the kind `upload`; the form does not use it, because nothing here
+could try it on GitHub, and what GitHub does with a form that has a kind of field it does not
+take was not read anywhere: at worst the form is not offered at all.
 A text box takes files in every form, and the address GitHub writes for one is what `uploads()`
 in `form.mjs` finds. Changing the field to `upload` is a change on both sides: the kind in
 `FIELDS`, and what `uploads()` looks for, once a real issue shows what GitHub writes for such a
