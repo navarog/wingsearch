@@ -392,6 +392,87 @@ test('a second tap at the place a button had when the panel opened presses that 
   }
 })
 
+// A hand does not jump from one button to the next: it moves the mouse across the rows between
+// them. A row's tooltip comes up under the middle of what it is on as soon as the mouse is there,
+// stays while the mouse is on the tooltip itself, and takes the clicks where it lies. A click on
+// a button puts the row's tooltip away only once the tooltip has come up all the way, which takes
+// it 150 ms; the click of a quick hand is earlier than that, and so is Playwright's, which sends
+// the move and the press together. So the tooltip is still up when the mouse moves on.
+// While the tooltips were on the groups of buttons they stood under the middle of the buttons, over
+// the buttons of the row below: the mouse arrived on the dark box and the second click did nothing.
+for (const [first, second, afterFirst, afterBoth, birds] of [
+  ['yellow power', 'ground nest', '?power=yellow', '?power=yellow&nest=ground',
+    BIRDS.filter(bird => colorOf(bird) === 'yellow' && bird['Nest type'] === 'ground').length],
+  ['pink power', 'platform nest', '?power=pink', '?power=pink&nest=platform',
+    BIRDS.filter(bird => colorOf(bird) === 'pink' && bird['Nest type'] === 'platform').length],
+  ['fish', 'ground nest', '?food=fish', '?food=fish&nest=ground',
+    BIRDS.filter(bird => bird.Fish && bird['Nest type'] === 'ground').length],
+] as [string, string, string, string, number][]) {
+  test(`a mouse moved from "${first}" down to "${second}" presses both`, async ({ page }, testInfo) => {
+    test.skip(testInfo.project.name !== 'desktop', 'a mouse, at 1280x800')
+    const middle = async (name: string) => {
+      const box = await button(page, name).boundingBox()
+      return { x: box.x + box.width / 2, y: box.y + box.height / 2 }
+    }
+    // In a straight line, 10px at a time, and the page draws twice between two steps: every row on
+    // the way hears the mouse, and has put its tooltip up before the mouse has left it.
+    const glide = async (from: { x: number, y: number }, to: { x: number, y: number }) => {
+      const steps = Math.max(2, Math.round(Math.hypot(to.x - from.x, to.y - from.y) / 10))
+      for (let step = 1; step <= steps; step++) {
+        await page.mouse.move(from.x + (to.x - from.x) * step / steps, from.y + (to.y - from.y) * step / steps)
+        await page.evaluate(() => new Promise(drawn => requestAnimationFrame(() => requestAnimationFrame(drawn))))
+      }
+    }
+    await openPanel(page)
+    const [here, there] = [await middle(first), await middle(second)]
+
+    await page.mouse.click(here.x, here.y)
+    await expect.poll(() => address(page)).toBe(afterFirst)
+    await expect(page.locator('mat-tooltip-component')).toBeVisible()
+
+    await glide(here, there)
+    await page.mouse.down()
+    await page.mouse.up()
+
+    await expect.poll(() => address(page)).toBe(afterBoth)
+    await expect.poll(() => figure(page, 'birds')).toBe(birds)
+  })
+}
+
+// The button at a row's end is inside the row, and has a tooltip of its own. With the mouse on it
+// only its own shows: the row's would stand beside it and say what the row's buttons do.
+test('the way back shows its own tooltip, and the row its own, never the two together', async ({ page }, testInfo) => {
+  test.skip(testInfo.project.name !== 'desktop', 'a tooltip comes up under a mouse')
+  const tips = () => page.locator('mat-tooltip-component').allTextContents().then(all => all.map(text => text.trim()))
+  await openPanel(page)
+
+  for (const [name, back, row] of [
+    ['yellow power', 'Show all power colors', 'Toggle birds with a specific power color'],
+    ['fish', 'Show all foods', 'Toggle birds with a specific food cost'],
+    ['ground nest', 'Show all nest types', 'Toggle birds with a specific nest type'],
+  ]) {
+    await button(page, name).click()
+    await expect.poll(tips, `the mouse on "${name}"`).toEqual([row])
+
+    await button(page, back).hover()
+    await expect.poll(tips, `the mouse on "${back}"`).toEqual([back])
+
+    // Off the row altogether and on to it again at a button: the row's own, as before.
+    await page.mouse.move(5, 5)
+    await expect.poll(tips).toEqual([])
+    await button(page, name).hover()
+    await expect.poll(tips, `the mouse on "${name}" again`).toEqual([row])
+    await page.mouse.move(5, 5)
+    await expect.poll(tips).toEqual([])
+
+    // From outside the row straight onto the way back: the row hears the mouse first.
+    await button(page, back).hover()
+    await expect.poll(tips, `the mouse straight on "${back}"`).toEqual([back])
+    await page.mouse.move(5, 5)
+    await expect.poll(tips).toEqual([])
+  }
+})
+
 // Below 600px the chips are inside the panel, above the rows. Whatever the list holds, they take
 // the same room, so no first click moves the buttons under it. (From 600px up they are in the
 // panel's header, which has one height.)

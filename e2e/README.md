@@ -201,10 +201,14 @@ before the click changed, which must open the lists they opened then. It taps tw
 two buttons had when the panel opened (on the phone with a touch) and expects both filters: the
 count chips stand above the rows on a phone, and the rows must not move when the first tap makes
 the list short. At widths from 320px to 599px it holds the chips to one height and every row
-button to its place under the full list, a short one and one without a bird. The last group is a
-first visit with the cookie banner unanswered: at 1280x800, 1000x800 and 390x844, and then at
-widths from 320px to 1400px, the middle of every button and of every way back must belong to it,
-and no way back may lie over the middle of another control.
+button to its place under the full list, a short one and one without a bird. At 1280x800 it
+moves a mouse from a button of one row down to a button of another, 10px at a time, and presses
+both (yellow and the ground nest, pink and the platform nest, fish and the ground nest): a row's
+tooltip takes the clicks where it lies, and must not lie over the buttons the mouse is on its way
+to. It also checks that the way back shows its own tooltip and never the row's beside it. The last
+group is a first visit with the cookie banner unanswered: at 1280x800, 1000x800 and 390x844, and
+then at widths from 320px to 1400px, the middle of every button and of every way back must belong
+to it, and no way back may lie over the middle of another control.
 
 [keyboard-and-names.spec.ts](keyboard-and-names.spec.ts) uses the keyboard only: it types a card's
 name, presses Tab until that card's tile has the focus and opens it with Enter, then with Space, for a

@@ -80,10 +80,15 @@
        - food has three states for each value (does not matter, must have, must not have);
        - the promo packs are a player's own sets, each its own switch, and so each is pressed and
          carries its mark from the start.
-       A row that filters shows a button at its end that takes its filter away. -->
-  <div class="flex-mgt20 justify-content-unset filter-row">
-    <div class="choices" role="group" aria-label="Toggle birds with a specific power color"
-      matTooltip="Toggle birds with a specific power color">
+       A row that filters shows a button at its end that takes its filter away.
+       A row's tooltip is on the row, which is as wide as its column, and not on its group of
+       buttons: a tooltip stands under the middle of what it is on and takes the clicks where it
+       lies, and under the middle of the buttons it lay over the buttons of the next row. The
+       button at a row's end has a tooltip of its own, and puts the row's away while the mouse is
+       on it, so that the two never show together. -->
+  <div class="flex-mgt20 justify-content-unset filter-row" matTooltip="Toggle birds with a specific power color"
+    #powerTip="matTooltip">
+    <div class="choices" role="group" aria-label="Toggle birds with a specific power color">
       @for (color of offeredPowers(); track color) {
         <span appAnalyticsEvent="Toggle power" [eventLabel]="color" class="pointer shrink" role="button" tabindex="0"
           [attr.aria-label]="color + ' power'" [attr.aria-pressed]="!!query.colors[color] && powerFilters()"
@@ -98,15 +103,15 @@
     <span class="row-clear">
       @if (powerFilters()) {
         <button type="button" aria-label="Show all power colors" matTooltip="Show all power colors"
-          (click)="clearRow('colors', $event)">
+          (mouseenter)="powerTip.hide(0)" (click)="clearRow('colors', $event)">
           <mat-icon>close</mat-icon>
         </button>
       }
     </span>
   </div>
-  <div class="flex-mgt20 justify-content-unset filter-row">
-    <div class="choices" role="group" aria-label="Toggle birds with a specific food cost"
-      matTooltip="Toggle birds with a specific food cost">
+  <div class="flex-mgt20 justify-content-unset filter-row" matTooltip="Toggle birds with a specific food cost"
+    #foodTip="matTooltip">
+    <div class="choices" role="group" aria-label="Toggle birds with a specific food cost">
       @for (button of offeredFoods(); track button.food) {
         <span appAnalyticsEvent="Toggle food" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0"
           [attr.aria-label]="query.food[button.food] === 2 ? button.food + ' excluded' : button.food"
@@ -125,7 +130,7 @@
     <span class="row-clear">
       @if (foodFilters()) {
         <button type="button" aria-label="Show all foods" matTooltip="Show all foods"
-          (click)="clearRow('food', $event)">
+          (mouseenter)="foodTip.hide(0)" (click)="clearRow('food', $event)">
           <mat-icon>close</mat-icon>
         </button>
       }
@@ -133,9 +138,9 @@
   </div>
   <div class="row">
     <div class="flex-column">
-      <div class="flex-mgt20 justify-content-unset filter-row">
-        <div class="choices" role="group" aria-label="Toggle birds with a specific nest type"
-          matTooltip="Toggle birds with a specific nest type">
+      <div class="flex-mgt20 justify-content-unset filter-row" matTooltip="Toggle birds with a specific nest type"
+        #nestTip="matTooltip">
+        <div class="choices" role="group" aria-label="Toggle birds with a specific nest type">
           @for (button of nestButtons; track button.nest) {
             <span appAnalyticsEvent="Toggle nest" [eventLabel]="button.nest" class="pointer shrink" role="button" tabindex="0"
               [attr.aria-label]="button.name" [attr.aria-pressed]="!!query.nest[button.nest] && nestFilters()"
@@ -153,7 +158,7 @@
         <span class="row-clear">
           @if (nestFilters()) {
             <button type="button" aria-label="Show all nest types" matTooltip="Show all nest types"
-              (click)="clearRow('nest', $event)">
+              (mouseenter)="nestTip.hide(0)" (click)="clearRow('nest', $event)">
               <mat-icon>close</mat-icon>
             </button>
           }
