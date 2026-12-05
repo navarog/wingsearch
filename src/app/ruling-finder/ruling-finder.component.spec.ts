@@ -4,7 +4,7 @@ import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog'
 import { provideLocationMocks } from '@angular/common/testing'
 import { Router, RouterModule, provideRouter } from '@angular/router'
 import { provideMockStore } from '@ngrx/store/testing'
-import { REST_DELAY, RulingFinderComponent, RulingFinderData } from './ruling-finder.component'
+import { EVERY_LINE, REST_DELAY, RulingFinderComponent, RulingFinderData, lineFor } from './ruling-finder.component'
 import { ApplinkDirective } from '../applink.directive'
 import { IconizePipe } from '../iconize.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
@@ -310,6 +310,139 @@ describe('RulingFinderComponent', () => {
       component.showQuestion('Which sleeves fit the bird cards?')
       expect(said()).toBe('No ruling on this site is close to this question.')
       component.ngOnDestroy()
+    })
+  })
+
+  // What the line says changes when the typing rests, and a press on a result is such a rest. A
+  // line that took the room of its words moved every ruling under it at that moment, from under
+  // the press: by its whole height at a question's first rest, by a line of text when it said a
+  // longer or a shorter sentence than before. Its place has one height now, whatever it says.
+  describe('the place of the line above the results', () => {
+    const place = (el: HTMLElement) => el.querySelector<HTMLElement>('.finder-line')
+    const room = (el: HTMLElement) => Array.from(el.querySelectorAll<HTMLElement>('.finder-room'))
+    const height = (el: HTMLElement) => place(el).getBoundingClientRect().height
+    const top = (el: Element) => el.getBoundingClientRect().top
+    // Narrow enough that the page's lines differ in how many lines of text they take.
+    const openNarrow = (question: string) => {
+      const el = open(question)
+      el.style.width = '300px'
+      return el
+    }
+    // A question for each kind of line: close rulings, only the nearest, nothing at all, a card's page.
+    const questions = ['Can the Bronzed Cowbird hold any eggs?', 'eggs', 'How many players can play with the Asia expansion in Flock mode?',
+      'Which sleeves fit the bird cards?', 'Mallard']
+
+    it('lays every line the page can say in the place, as the page would say it', () => {
+      const lines = EVERY_LINE.map(line => `${line.outcome} ${line.caveat}`)
+      expect(new Set(lines).size).toBe(lines.length)
+
+      // Whatever a question finds, at any word of it, the line for it is one of them.
+      const asked = [...Fixture.answered, ...Fixture.unanswered, ...Fixture.limits].map(item => item.question).concat(questions)
+      const said = new Set<string>()
+      asked.forEach(question => question.split(' ').forEach((_, index, all) => {
+        const page = finder.search(all.slice(0, index + 1).join(' '))
+        const line = lineFor(page.close, page.hits.length, page.namedCards.length > 0)
+        said.add(`${line.outcome} ${line.caveat}`)
+      }))
+      expect(said.size).toBeGreaterThan(8)
+      said.forEach(line => expect(lines).withContext(line).toContain(line))
+
+      // And the place holds each of them in the words and the letters of the line itself.
+      questions.forEach(question => {
+        const el = open(question)
+        expect(room(el).map(words)).withContext(question).toEqual(lines)
+        expect(room(el).map(words)).withContext(question).toContain(words(status(el)))
+        const strong = getComputedStyle(status(el).querySelector('strong')).fontWeight
+        room(el).forEach((line, index) => {
+          expect(words(line.querySelector('strong'))).toBe(EVERY_LINE[index].outcome)
+          expect(getComputedStyle(line.querySelector('strong')).fontWeight).toBe(strong)
+          for (const property of ['fontFamily', 'fontSize', 'lineHeight', 'paddingTop', 'paddingBottom', 'paddingLeft',
+            'paddingRight', 'borderLeftWidth'] as const)
+            expect(getComputedStyle(line)[property]).withContext(property).toBe(getComputedStyle(status(el))[property])
+        })
+      })
+    })
+
+    it('is as tall for one line as for another: as tall as the tallest of them', () => {
+      const heights = questions.map(question => {
+        const el = openNarrow(question)
+        const natural = room(el).map(line => line.getBoundingClientRect().height)
+        // The lines themselves are not of one height at this width, or this would show nothing.
+        expect(new Set(natural).size).withContext(question).toBeGreaterThan(1)
+        expect(height(el)).withContext(question).toBe(Math.max(...natural))
+        // The line fills its place, bar and ground, and its words are not cut.
+        expect(status(el).getBoundingClientRect().height).withContext(question).toBe(height(el))
+        expect(status(el).scrollHeight).withContext(question).toBeLessThanOrEqual(status(el).clientHeight)
+        return height(el)
+      })
+      expect(new Set(heights).size).toBe(1)
+      expect(heights[0]).toBeGreaterThan(0)
+    })
+
+    it('is there from the first letter, so that the first thing the page says moves nothing', fakeAsync(() => {
+      const el = openNarrow('')
+      fixture.componentInstance.onInput('Can the Bronzed Cowbird hold any eggs?')
+      fixture.detectChanges()
+      expect(words(status(el))).toBe('')
+      const before = { height: height(el), first: top(rulings(el)[0]) }
+      expect(before.height).toBeGreaterThan(0)
+
+      tick(REST_DELAY)
+      fixture.detectChanges()
+      expect(words(status(el))).toContain('closest rulings')
+      expect({ height: height(el), first: top(rulings(el)[0]) }).toEqual(before)
+
+      // Nor does the next thing it says, of a question that it says a shorter line of.
+      fixture.componentInstance.onInput('How many players can play with the Asia expansion in Flock mode?')
+      fixture.detectChanges()
+      const typed = top(rulings(el)[0])
+      tick(REST_DELAY)
+      fixture.detectChanges()
+      expect(words(status(el))).toContain('only the nearest by wording')
+      expect(top(rulings(el)[0])).toBe(typed)
+      expect(height(el)).toBe(before.height)
+    }))
+
+    // The other way round it was the examples that moved: the line kept the room of what it had
+    // said until the empty box rested, and a press on an example is a rest too.
+    it('takes no room without a question, and gives its room up as soon as the box is emptied', fakeAsync(() => {
+      const el = openNarrow('')
+      const examples = () => top(el.querySelector('.examples'))
+      const opened = examples()
+      expect(height(el)).toBe(0)
+
+      fixture.componentInstance.onInput('Can the Bronzed Cowbird hold any eggs?')
+      tick(REST_DELAY)
+      fixture.detectChanges()
+      expect(height(el)).toBeGreaterThan(0)
+
+      fixture.componentInstance.onInput('')
+      fixture.detectChanges()
+      expect(height(el)).toBe(0)
+      expect(examples()).toBe(opened)
+      // What the line said is still in the page until the empty box has rested, out of sight, as before.
+      expect(words(status(el))).toContain('closest rulings')
+      expect(status(el).classList).toContain('waiting')
+      expect(getComputedStyle(place(el)).overflow).toBe('hidden')
+
+      tick(REST_DELAY)
+      fixture.detectChanges()
+      expect(words(status(el))).toBe('')
+      expect(height(el)).toBe(0)
+      expect(examples()).toBe(opened)
+    }))
+
+    it('keeps the lines that give it its height out of sight and from a screen reader', () => {
+      const el = open('Can the Bronzed Cowbird hold any eggs?')
+
+      expect(room(el).length).toBe(EVERY_LINE.length)
+      room(el).forEach(line => {
+        expect(getComputedStyle(line).visibility).toBe('hidden')
+        expect(line.getAttribute('aria-hidden')).toBe('true')
+        expect(line.querySelector('[role]')).toBeNull()
+      })
+      expect(el.querySelectorAll('[role="status"]').length).toBe(1)
+      expect(getComputedStyle(status(el)).visibility).toBe('visible')
     })
   })
 

@@ -240,7 +240,8 @@ the rules question page (a question shows its ruling with the card link and the 
 a shared link,
 the two ways of saying nothing fits,
 the page of a card the question names,
-the line above the results waiting for the typing to rest,
+the line above the results waiting for the typing to rest and moving nothing under it when it speaks,
+a result pressed straight after the last letter,
 Back and close from a result's card with the question and the reader's place kept,
 the keyboard,
 and the card search before,
@@ -305,7 +306,8 @@ and the daily puzzle (see "The daily puzzle").
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
 the two folds and the row of bonus cards on a phone,
-that nothing moves while the page loads (also at the widths where the card is narrowest and widest, with the species links held back),
+that nothing moves while the page loads (also at the widths where the card is narrowest and widest, with the symbols, the fonts and the species links held back),
+that a page that is shown stays shown when the visitor's language arrives after it,
 that the species links are one line at every width,
 when the bar names the card,
 the keyboard,
@@ -322,6 +324,7 @@ then,
 with the historical plates chosen,
 the page of every card that has one,
 which also holds each plate to its shape and each credit to the room the page keeps for it.
+`e2e/readable-text.spec.ts` holds the page's own text to 4.5 to 1 against its ground (see "Grey text, and what switched off looks like").
 Every test also fails on an uncaught error,
 a console error,
 a failed request for the site's own files,
@@ -1203,22 +1206,63 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   on leaving the box,
   on a touch of the results,
   on an example and on a question from the address.
-  While a letter is newer than that the line has the class `waiting`: out of sight by `opacity`, with its words and its room kept, so nothing is announced and the rulings under it do not move.
+  While a letter is newer than that the line has the class `waiting`: out of sight by `opacity`, with its words kept, so nothing is announced.
   `e2e/rules-question.spec.ts` types a question letter by letter and requires every change of the sentence and of the bar to come 350 ms or more after a letter.
-  **Known, and not mended: a press on a result within 0.4 s of the last letter can miss its link.**
-  A press on a result is a rest, and the results move at every rest that changes the line's height.
-  Before a question's first rest the line has no words and takes no room; the rest brings it, and the results move down by the whole line (58px at 1280x800, 100px at 390x844).
-  At a later rest they move by one line of text (21px) when the line's sentence is longer or shorter than at the rest before:
-  while letters are typed the line keeps the old sentence's room,
-  and the rest puts the new sentence in.
-  Either way the link can be gone from under the pointer before the press ends.
-  With a mouse nothing opens then, because the click goes to the nearest element that holds both ends of the press, which is not the link; the next press opens the card.
-  A tap is placed where the finger lifts,
-  so a finger opens what has come under it,
-  which can be another card or a ruling's source in a new tab (measured with the touch Chromium emulates at 390x844; not on a phone, and not in Safari, which may place such a tap differently).
-  The browser test of a result followed straight after the last letter therefore lets the question rest once before its last word,
-  on words for which the line is as tall as for the whole question,
+- **The line's place has one height whatever the line says, so nothing under it moves when the typing rests.**
+  A press on a result is a rest, and the page draws what the rest changed in the next frame, while the press is still held.
+  The line used to take the room of its words:
+  none before a question's first rest,
+  which then moved the results down by the whole line (58px at 1280x800, 100px at 390x844, 121px at 320px wide),
+  and a line of text more or less (21px) at a later rest whose sentence was longer or shorter than the one before.
+  A result pressed within 0.4 s of the last letter was therefore gone from under the pointer before the press ended:
+  with a mouse nothing opened,
+  and a finger opened what had come under it,
+  which was another card,
+  a ruling's source in a new tab,
+  or nothing.
+  Now `.finder-line` is a grid of one cell that holds the line and,
+  out of sight,
+  every line the page can say (`EVERY_LINE` in the component, drawn as `.finder-room`: `visibility: hidden`, `aria-hidden`),
+  so the browser makes the cell as tall as the tallest of them at the width in use:
+  58px at 768,
+  1280 and 1920px wide,
+  100px at 390px,
+  121px at 320px.
+  No height is written anywhere, so a wider or narrower dialog, or another font, needs nothing.
+  A line shorter than its place stands in the middle of it (`align-content: center`;
+  a browser from before early 2024 does not know that for a paragraph and leaves the words at the top of the same place,
+  which was not tried in one).
+  The place is there from the first letter in the box (`.held`),
+  while the line itself is still out of sight,
+  and is given up at once when the box is emptied:
+  the line keeps its last words until the empty box has rested,
+  and with their room kept the examples moved up at that rest,
+  from under a press on one of them.
+  **A sentence the line can say has to come from `lineFor()` and be one of `EVERY_LINE`**,
+  or the place is not tall enough for it and the results move again when it is said;
+  `ruling-finder.component.spec.ts` asks every question of the fixture word by word and fails on a line that is not among them,
+  and holds the hidden lines to the letters and the box of the line itself.
+  What the room costs: a page whose line is shorter than the tallest begins lower than it did.
+  At 390x844 the first ruling of a question no ruling is close to is 21px lower and the page of a named card 42px lower;
+  at 1280x800 only the page of a named card moved,
+  by 21px;
+  a page of close rulings is where it was at both sizes (pages of three, five and ten were measured).
+  And while a question's first words are typed the rulings are already where they will stand, 100px lower at 390x844 than they used to be until the rest.
+  `e2e/rules-question.spec.ts` presses a result straight after the last letter with a press that is held 60 ms,
+  a mouse at 1280x800 and a finger at 390x844,
+  on a question that has not rested,
+  on one that rested on its first two words and on one that rested before its last word,
   and checks on the way back that the link is where it was pressed.
+  It holds the page's clock for that, so that the press comes before the 400 ms are over however slow the machine is: a press that comes after them is no rest, and shows nothing.
+  A second test looks at the page at every change and every frame while questions are typed,
+  rested and emptied,
+  at 320,
+  390,
+  768,
+  1280 and 1920px wide,
+  and requires one place each for the first ruling of a list,
+  for where the results begin and for the examples.
+  The touch is the one Chromium emulates: none of this was tried on a phone, or in another browser (Safari may place a tap differently).
 - **The address is brought up to date when the box is left** (`blur`), and when the results are touched (`pointerdown`: a phone can leave the cursor in the box when a link is tapped).
   A result followed inside the 400 ms would otherwise leave the old address behind it, and that entry is where Back and closing the card return to.
 - **The reader's place survives a card.**
@@ -1626,6 +1670,82 @@ A bonus card keeps its dialog.
   - No `prefetch` group of `ngsw-config.json` may reach a plate or the credits,
     and the pictures are a `freshness` data group and not hashed files (`test/card-page.test.mjs` holds both on the addresses; see "The historical plates" for why).
     The specs use a stand-in pack of two plates through the `PLATE_PACK` token.
+- **The page shows what it holds once, when it is whole.**
+  A symbol is an `<img>` that takes its room only when its file arrives, and a text is set anew when its font comes (every face is `font-display: swap`) and fitted anew after that (`FitTextDirective`).
+  On a page drawn before those files were here,
+  every arrival pushed what stood beside it:
+  with the symbols held back until the page was drawn,
+  259 elements of the Belted Kingfisher's page were somewhere else afterwards at 1280px,
+  the beak on the card 58px further down.
+  So `BirdCardDetailComponent.holdUntilWhole()` keeps the class `arriving` on the scroller until every `<img>` in the sheet has loaded or failed and `document.fonts.ready` has resolved,
+  and two frames more,
+  in which the texts are fitted.
+  With that class,
+  what the sheet holds and the bar's "All cards" are laid out but `visibility: hidden` (not `display: none`: a font is only asked for by a text that is laid out),
+  so a visitor sees the bar and the empty sheet,
+  and then the page as it will stay (Close is not held back: it is there from the start, drawn as soon as the icon font is).
+  One thing still changes a page that is shown: the words of another language, when they arrive after it (below).
+  A page opened from the list whose files are all here is held for two or three frames.
+  It waits like any other for a file the visit has not loaded yet:
+  the first card of a visit for Jost's italic face,
+  which the list sets nothing in,
+  and any card for a symbol that nothing before it has drawn.
+  With every answer held for 0.6 s,
+  the first card could be read 0.8 s after it was opened and a later card with a new symbol after 0.7 s,
+  against under 0.1 s for a card with nothing to wait for (one run each, in the test browser at 390px).
+  A returning visitor's service worker has that face and the symbols, in `first-screen-fonts` and `first-screen-pictures`; how long the wait is with the worker was not measured.
+  After `WHOLE_WITHIN` (3 s) the page shows what it has, so that a file that never answers does not keep a card from being read.
+  A card has one such limit, however often it is handed to the page.
+  **In another language the same card comes twice**:
+  a card's address is opened with the English card,
+  and `DisplayComponent` hands `showCard()` the same card again,
+  translated,
+  when the language file has arrived (the page tells it by the card's id).
+  A page that is still held back goes on waiting, now for the symbols and the faces its translated words ask for, within the limit it began with.
+  A page that is already shown is not taken away for it: its words change where they stand, and what moves then moves in sight, as everything did before pages were held back.
+  The page does not wait for the language file itself.
+  That is left open:
+  it would be one more thing to wait for within the same limit,
+  and it would need to be told when the file has failed,
+  or every card of such a visit would be held for the three seconds.
+  **While the next card is held back the keyboard focus is with the dialog.**
+  What is not shown cannot keep the focus:
+  with it on "All cards" or on a link of the sheet,
+  the browser handed it to the document when the page moved to another card,
+  where the keys that scroll do nothing.
+  `keepFocus()` gives it to the dialog's container for that time,
+  as when a page opens,
+  and the page gives it back when it is shown,
+  if what had it is still in the page and the visitor has not moved it since.
+  Not waited for: the bird's picture and the other backgrounds, which take no room, and the plate's picture and the species links, whose places are held.
+  **A part added to the sheet that arrives after the page is shown needs its place held, as the links have theirs.**
+  `e2e/card-page.spec.ts` holds the symbols back for one card,
+  the fonts for the next and both for the others,
+  and the links for all of them:
+  the page writes down every frame,
+  none may show the sheet's content while a symbol or a font is outstanding (frames later than the page's three seconds are not held to this: what moves then is found by the other two rules),
+  nothing inside the sheet may be drawn while the page is held back,
+  and nothing may move when the links come.
+  It holds a card opened from the list to the same frames, with the fonts held back.
+  It opens a card's address in Polish with the language file held back until the page is shown,
+  and then the faces the Polish words ask for:
+  once the page is shown,
+  no later frame may be without the sheet's content.
+  And it moves an open page to another card with the focus on "All cards", which must have it afterwards, and with the focus on a link of the sheet, after which it must be in the page.
+  It compares the place of every element before the links and after,
+  because the browser's layout-shift entries are not enough alone:
+  they leave out the first move of an element that was first drawn as the dialog began to fade in,
+  and hold its later moves (measured on the built site; with the fade taken away, the first is reported too).
+  While the page drew its content at once that was every element in it, which is why the same test, reading those entries only, failed only now and then on a page where things moved at every load.
+  What the page writes down, frames and layout shifts, is `e2e/page-watch.ts`, and the plates' test of a credit that arrives late (`e2e/plates.spec.ts`) reads its layout shifts from it as well.
+  A shift of something that is gone by the time the browser reports it counts as the page's only when it happened once the page was in the document.
+  The plain summary a card's address is served with moves when the stylesheet arrives,
+  the app takes it away when it starts,
+  and the browser's report can come after that:
+  counted as the page's,
+  it failed both tests now and then.
+  Which pictures and fonts are waited for, a file that fails, the three seconds, the card that comes again and where the focus goes are held by `bird-card-detail.component.spec.ts`.
+  The cards in the list and the bonus card's dialog are still put together in sight; nothing holds them back.
 - **Under the card is where a line is added.**
   `.card-wrapper` holds `.card-content` (the card) and then `<app-species-links>`;
   a line of another kind goes between the two,
@@ -1650,7 +1770,10 @@ A bonus card keeps its dialog.
   and giving the place up then moved everything under the card by 74px.
   A card reached once the file is here knows at once and has no place if it has no links.
   A line added under the card that arrives late needs the same.
-  `e2e/card-page.spec.ts` measures layout shift inside the page with the links held back, at the widths where the card is narrowest and widest as well as the two usual ones, and allows none.
+  `e2e/card-page.spec.ts` holds the links back until the page is shown,
+  at the widths where the card is narrowest and widest as well as the two usual ones,
+  and requires every element of the page to be where it was once they have arrived,
+  and no layout shift inside the page.
 - **Analytics hears nothing new.**
   `Bird detail` and `Hummingbird detail` are sent by the tile that was pressed, as they always were; the page, its bar, its two folds and its row of bonus cards send no event.
   `e2e/view-address.spec.ts` holds both with the stand-in: the list of events of one walk is the same on a build from before the page.
@@ -2029,6 +2152,51 @@ If it does, the field keeps the focus there and the keyboard stays up, and the `
 
 The nesting itself, a text field inside a button, is still there.
 Taking the field out of the header is a visible change of its own.
+
+### Grey text, and what switched off looks like
+
+The page's own text is held to 4.5 to 1 against its ground, and to 3 to 1 for type of 24px and more (18.66px in bold) and for a symbol of the icon font.
+`e2e/readable-text.spec.ts` holds it there on the views it opens:
+the list on a first visit,
+a search that finds nothing,
+the filter panel with its switches off and on,
+the list of expansions with one switched off,
+a bonus card and a bird's page.
+Nothing else is held by it: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
+`e2e/contrast.ts` is the measure: for every text, its colour and each ground under it, at the strength the elements above give them.
+The strength is where the faint text came from.
+A filter that was switched off was `opacity: 0.5` on its words and its picture together, which made the `#666666` of its number a grey no stylesheet names, 2 to 1 on the panel.
+So:
+
+- **`opacity` never goes on something that holds text.**
+  Where a switch has a picture,
+  the picture is at half strength and the words keep their colour:
+  a count in the stats bar (`.inactive` and `.ignore` in `stats.component.scss`) and an expansion in its list.
+  The rulings switch and the Fan Art Pack's are a symbol and words,
+  so the colour says it:
+  `$switched-on`,
+  `$switched-off` and `$switched-off-symbol` in `search.component.scss`,
+  the off pair the lightest greys that reach 4.5 and 3 to 1 on the panel,
+  and on 2.5 to 1 away from off.
+  An expansion's name is a second sign beside its picture,
+  because the list has no checkbox and a pale picture hardly shows that it is faded:
+  `#666666` when off,
+  `$switched-on` when selected,
+  2.2 to 1 apart.
+  The spec holds 2 to 1 between off and on in all three places.
+- **The ground is not always the panel's.**
+  The panel's header is `#dbdcd8` while the keyboard is on it, which it is after the panel was opened from the keyboard, and an option of a select is `#e4e4e4` while it is the one the keyboard is on.
+  `#666666` is 4.17 to 1 on that header, which is why the counts are `#606060`.
+- **Not held to the line:**
+  the faces of the cards,
+  which follow the printed cards,
+  and text on a picture,
+  with two exceptions that the spec measures from the pixels of a screenshot taken with the letters hidden:
+  the power on a bird's page and the cookie question.
+  The footer's text is not looked at.
+  Two places are known to be under 3 to 1 and are left as they are: the site's name over the background, and the white cross that closes a bonus card.
+- **The reader follows a text's ancestors only.**
+  A ground that something else darkens (the layer Material lays over a chip with the keyboard on it, the shadow of an open list) is not seen; for such a place look at the pixels.
 
 ### Cookies, consent, and preferences
 

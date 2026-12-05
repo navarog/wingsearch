@@ -1,6 +1,7 @@
 import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, birdCount, openFilters } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
+import { Shift, watchThePage } from './page-watch'
 
 // The historical plates in the real build (src/app/plates/, src/app/page-plate/, scripts/plates/):
 // one more option of the "Bird display" select, which the filter panel shows only while the search
@@ -945,38 +946,13 @@ test('on a phone the page\'s plate is put in when its place comes into view, and
 // given at once, with the page, is held by two specs outside the browser tests, of PagePlates
 // (src/app/plates/plates.spec.ts) and of the page (bird-card-detail.component.spec.ts); a
 // stylesheet that gave the place its height late would pass them and this test.
-type LayoutShift = PerformanceEntry & { value: number, hadRecentInput: boolean, sources: { node: Node }[] }
-type Shift = { value: number, inPage: boolean, what: string }
 for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800], [1424, 900], [1920, 1080]]) {
   test(`nothing in a card's page moves when the credit of its plate arrives after the page is drawn, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {
       test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the others on the desktop')
       await page.setViewportSize({ width, height })
       await withPlates(context, baseURL)
-      await page.addInitScript(() => {
-        const shifts: Shift[] = []
-        const note = (entries: PerformanceEntry[]) => {
-          for (const entry of entries as LayoutShift[]) {
-            if (entry.hadRecentInput) continue
-            for (const source of entry.sources || []) {
-              const node = source.node instanceof Element ? source.node : source.node?.parentElement
-              shifts.push({
-                value: entry.value,
-                inPage: !node || !!node.closest('.cdk-overlay-container'),
-                what: node ? `${node.tagName.toLowerCase()}.${node.className}` : '(gone)',
-              })
-            }
-          }
-        }
-        const observer = new PerformanceObserver(list => note(list.getEntries()))
-        observer.observe({ type: 'layout-shift', buffered: true })
-        // The shifts since the last time this was asked, those the browser has not handed over yet
-        // included, and the list is empty again.
-        Object.assign(window, { shiftsSince: () => {
-          note(observer.takeRecords())
-          return shifts.splice(0)
-        } })
-      })
+      await page.addInitScript(watchThePage)
       const shiftsSince = () => page.evaluate(() => (window as unknown as { shiftsSince: () => Shift[] }).shiftsSince())
       let arrive = () => {}
       await page.route(CREDITS, async route => {

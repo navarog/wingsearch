@@ -148,7 +148,7 @@ with the text beside the card and no more than 80 characters to a line.
 A hummingbird card gets the same page without the numbers, and a bonus card its dialog.
 On a phone nothing may reach past the screen, the row of bonus cards must scroll inside itself, the bar must stay at the top, and the fold must open and close from the keyboard.
 The related rulings are under a fold of their own there, whose line is their heading and their number; on a wide screen they stand open.
-Nothing inside the page may move while it loads (the browser's own layout-shift entries, which must be none),
+Nothing inside the page may move while it loads,
 at 320,
 360,
 390,
@@ -157,10 +157,31 @@ at 320,
 900 and 1280px wide,
 for a bird with a long text beside its card,
 one with a short text,
-a hummingbird card and a bird that has no species links;
-the links' file is held back until the card is drawn,
-as a slow connection holds it,
-and the place kept for the links must be 74px before and after.
+a hummingbird card and a bird that has no species links.
+The symbols (for the first card),
+the fonts (for the second),
+both (for the others) and the links' file (for all) are held back as a slow connection holds them,
+so that the page is drawn before they come:
+in no frame may anything of what the sheet holds be drawn,
+nor "All cards" in the bar,
+while a symbol or a font is on its way (a page gives up waiting after three seconds, and frames later than that are not held to this rule: what moves then is found by the next two);
+while the page is held back nothing inside the sheet may be drawn at all;
+once the page shows what it holds,
+every element in it must keep its place and its size while the links arrive;
+the place kept for the links must be 74px before and after;
+and the browser's own layout-shift entries inside the page must be none (they are not enough alone:
+the browser leaves out the first move of an element that was first drawn as the dialog began to fade in).
+The page writes the frames and the layout shifts down itself ([page-watch.ts](page-watch.ts), which the plates' test of a credit that arrives late reads too).
+A shift of something that is gone when the browser reports it counts as the page's only when it happened once the page was in the document:
+the summary a card's address is served with moves when the stylesheet arrives and is taken away when the app starts.
+A card opened from the list, with the fonts held back, is held to the same frames: the first card of a visit asks for one face the list has not loaded, the italic one.
+In another language the same card comes a second time,
+translated,
+when the language file has arrived:
+with a card's address opened in Polish,
+the language file held back until the page is shown and the faces the Polish words ask for held back after it,
+no frame may be without the sheet's content once the page is shown.
+When an open page moves to another card, the focus that was on "All cards" must be there afterwards, and the focus that was on a link of the sheet must still be in the page.
 The links themselves must be a title and one line inside the card's width, in English and with the longest line another language has.
 The bar names the card only once the page's heading has left the screen (on a phone, the name printed on the card), without moving anything, and without a transition when reduced motion is asked for.
 From the keyboard, Space, Shift+Space, End, Home and the arrows scroll the page, Tab reaches "All cards", and Enter there, Escape and Back each return to the list with the focus on the tile.
@@ -263,11 +284,21 @@ change only 350 ms or more after a letter;
 a result's card opens,
 and Back and closing it both return to the question,
 with the page pinned behind whichever dialog is open;
-a result followed straight after the last letter,
+a result pressed straight after the last letter,
 before the address has caught up,
-still leaves the whole question behind it (a tap on the phone),
-on a question that has rested once before its last word,
-because the first rest of a question moves the results down by the line it brings and a press that causes it can miss the link;
+opens its own card and leaves the whole question behind it,
+with a press that is held 60 ms (a finger on the phone) and the page's clock held by the test,
+so that the press comes before the question has rested by itself on any machine,
+on a question that has not rested,
+on one that rested on its first two words and on one that rested before its last word;
+nothing under the line above the results moves when the typing rests,
+whatever the line then says,
+looked at on every frame while questions are typed,
+rested and emptied,
+at both sizes and at 320,
+768 and 1920px wide;
+the lines that give the line's place its height are hidden from a screen reader,
+which finds the one line the page shows;
 the way back from a card finds the results as far down as they were,
 the card lists open and the focus on the link that was followed;
 Tab stays inside the dialog and Escape returns the focus to the link;
@@ -284,7 +315,9 @@ with the banner still unanswered,
 the point a press would hit at the middle and just inside each end of the link,
 of the banner's two buttons and of every control of the rules question page,
 empty and with a question's rulings,
-belongs to that control (the ends as well, because two things that overlap by a part can each still own their middle).
+belongs to that control (the ends as well, because two things that overlap by a part can each still own their middle),
+and the same for the line above the results,
+which is no control but has a place of its own.
 
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
 with the cookie banner unanswered,
@@ -337,6 +370,36 @@ no text the fit shrank may still fit two pixels larger,
 and the explanation and percentage must be at least 10px,
 except Forest Population Monitor's percentage on a phone,
 which has 8px of card left.
+
+[readable-text.spec.ts](readable-text.spec.ts) is about the page's own text standing out from its ground:
+4.5 to 1,
+and 3 to 1 for type of 24px and more (18.66px in bold) and for a symbol of the icon font.
+[contrast.ts](contrast.ts) is the reader: for every text its colour and the ground of each element it stands in, at the strength those elements give them.
+A switched-off filter used to be drawn at half strength, words and picture together, and a reading of `color` alone does not show that.
+The tests open the list on a first visit,
+a search that finds nothing,
+the filter panel with its switches off and on (also at 700px wide, and with the header darkened by the keyboard and by the pointer),
+the list of expansions with one switched off,
+a bonus card and a bird's page,
+and fail on any text on a plain ground that is under its line.
+They also hold "off" to looking off:
+the picture of a count and of an expansion at half strength,
+and 2 to 1 between the off and the on colour of the rulings switch,
+of the Fan Art Pack's,
+and of an expansion's name.
+
+What it does not judge.
+The tests hold only the views they open: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
+The reader cannot work out a ground that is a picture,
+so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden):
+the power on a bird's page and the cookie question.
+The footer's text is not looked at.
+The reader follows a text's own ancestors,
+so it does not see a ground that something else darkens:
+the layer Material lays over a chip while the keyboard is on it,
+or the shadow of an open list on what lies beside it.
+The faces of the cards are left out, because they follow the printed cards.
+Two places are known to be under 3 to 1 and are not in the test: the site's name over the background, and the white cross that closes a bonus card.
 
 [plates.spec.ts](plates.spec.ts) covers the historical plates,
 which are the last option of the "Bird display" select;

@@ -1,3 +1,11 @@
+// The rulings switch and the Fan Art Pack's are a symbol of the icon font and words, in one colour,
+// so the colour alone says whether they are on. Text needs 4.5 to 1 and a symbol 3 to 1, on the
+// panel's #f5f6f1 (it is white under 850px, where each has more): these are the lightest greys that
+// reach that, and switched on is as far from switched off as it was, 2.5 to 1 between the two.
+$switched-on: #333333;
+$switched-off: #707070;
+$switched-off-symbol: #8e8e8e;
+
 @media screen and (min-width: 850px) {
     .search-area {
         // The room kept under the panel for the background illustration. The row of chips stands in
@@ -98,7 +106,7 @@ mat-panel-title {
     align-items: center;
     font-family: Pangolin, sans-serif;
     font-size: 20px;
-    color: #666666;
+    color: $switched-on;
 
     mat-icon {
         font-size: 24px;
@@ -122,7 +130,7 @@ mat-panel-title {
     gap: 4px;
     font-family: Pangolin, sans-serif;
     font-size: 18px;
-    color: #666666;
+    color: $switched-on;
 
     mat-icon {
         font-size: 24px;
@@ -225,9 +233,18 @@ mat-select-trigger {
 }
 
 // `.mat-selected` is another v15 casualty. While it never matched, every option was dimmed --
-// including the selected ones this is meant to distinguish.
+// including the selected ones this is meant to distinguish. Only the picture is dimmed: the name
+// with it was 2 to 1. #666666 is the lightest grey that is 4.5 to 1 on the option the keyboard is
+// on, which is #e4e4e4. A selected name is $switched-on, 2.2 to 1 from that: the list has no
+// checkbox, and a picture that is pale by itself (the European owl) hardly shows that it is faded.
 .expansion-option:not(.mdc-list-item--selected) {
-    opacity: 0.5;
+    .option-icon {
+        opacity: 0.5;
+    }
+
+    .option-content {
+        color: #666666;
+    }
 }
 
 .expansion-option {
@@ -243,7 +260,7 @@ mat-select-trigger {
     .option-content {
         font-family: CardenioModernBold, AmaticSCBold, sans-serif;
         font-size: 16px;
-        color: #555555;
+        color: $switched-on;
     }
 
     .option-icon {
@@ -323,6 +340,17 @@ mat-select-trigger {
 
 .inactive {
   opacity: 0.5;
+}
+
+// Not for the two switches above: half strength is right for a picture and made their words 2 to 1.
+.rulings-toggle.inactive,
+.fan-art-toggle.inactive {
+    opacity: 1;
+    color: $switched-off;
+
+    mat-icon {
+        color: $switched-off-symbol;
+    }
 }
 
 .exclude {
