@@ -274,6 +274,8 @@ and the daily puzzle (see "The daily puzzle").
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
 the fold over what the card says at both sizes (closed when the page opens, the power in words as its last row and nowhere else beside the drawn card),
+that with the cookie question unanswered the fold's line takes a press at its middle and just inside each end at 1280,
+1000 and 390px,
 the two folds and the row of bonus cards on a phone,
 that nothing moves while the page loads (also at the widths where the card is narrowest and widest, with the species links held back),
 that the species links are one line at every width,
@@ -591,6 +593,7 @@ Things that hold this together:
 [tools/card-pages/build-output.test.mjs](tools/card-pages/build-output.test.mjs) checks the build:
 a page for every card id and no other,
 each naming its card and its own preview picture,
+every bird's page saying its power in words once with the words of its kind (nothing is folded in that file: it is what a crawler and a reader without JavaScript get),
 `rulings.html` named after the route in `router.ts`,
 unique titles and descriptions,
 the sitemap listing exactly those URLs,

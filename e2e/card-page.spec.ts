@@ -294,6 +294,81 @@ test('what the card says is under one line, which opens and closes from the keyb
   await expect(power).toBeHidden()
 })
 
+// On a first visit the cookie question is part of the list and waits there while a card is opened
+// from a tile. The page lies over it. The fold's line is a control at every width now (from 761px
+// the tiles stood open and there was no line to press), so at each size it has to take a press of
+// its own, at its middle and just inside both ends, and that press has to open it.
+async function expectFoldTakesItsPress(page: Page) {
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeInViewport({ ratio: 1 })
+  await tiles(page).first().locator('mat-card').click()
+  await shown(page, BOOBY)
+
+  const fold = sheet(page).locator('details.fold')
+  await expect(fold.locator('summary')).toBeInViewport({ ratio: 1 })
+  const pressed = await misses(page, '.card-page details.fold summary')
+  expect(pressed.checked, 'the line of the fold').toBe(1)
+  expect(pressed.misses, 'a press the fold\'s line would miss').toEqual([])
+  // The press itself, where a mouse or a finger lands: the middle of the line.
+  const line = await box(fold.locator('summary'))
+  await page.mouse.click(line.x + line.width / 2, line.y + line.height / 2)
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(true)
+  await expect(fold.locator('.tiles > li').last()).toHaveText(`WHEN PLAYED: ${BOOBY_POWER}`)
+  // Open, the line is where it was and closes the fold again.
+  expect((await misses(page, '.card-page details.fold summary')).misses, 'with the fold open').toEqual([])
+  await page.mouse.click(line.x + line.width / 2, line.y + line.height / 2)
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
+
+  // The power's box went from under the fold, and on a phone everything after it moved up by the
+  // box's height. Each link, button and fold line of the page, brought into view, still takes a
+  // press at its middle: on this card, and on one that has every part a page can have.
+  const booby = await missedInPage(page)
+  expect(booby.checked, `links, buttons and fold lines of ${BOOBY.name}'s page`).toBeGreaterThanOrEqual(5)
+  expect(booby.missed, `a press ${BOOBY.name}'s page would miss`).toEqual([])
+  await open(page, VULTURE)
+  const vulture = await missedInPage(page)
+  expect(vulture.checked, `links, buttons and fold lines of ${VULTURE.name}'s page`).toBeGreaterThan(booby.checked)
+  expect(vulture.missed, `a press ${VULTURE.name}'s page would miss`).toEqual([])
+  // The cookie question is still there to answer, behind the page.
+  await expect(page.locator('app-consent button')).toHaveCount(2)
+}
+
+/**
+ * The links, buttons and fold lines of the open page that would not take a press at their middle,
+ * each brought into view first. A link broken over two lines is pressed on its first line.
+ */
+function missedInPage(page: Page): Promise<{ checked: number, missed: string[] }> {
+  return page.evaluate(() => {
+    const describe = (el: Element) => (el.getAttribute('aria-label') || el.textContent.trim().replace(/\s+/g, ' ').slice(0, 30))
+      + ` <${el.tagName.toLowerCase()} class="${el.className}">`
+    const missed: string[] = []
+    let checked = 0
+    for (const el of Array.from(document.querySelectorAll('.card-page a, .card-page button, .card-page summary'))) {
+      if (!el.checkVisibility()) continue
+      el.scrollIntoView({ block: 'center', inline: 'center', behavior: 'instant' })
+      const at = el.getClientRects()[0]
+      if (!at || !at.width || !at.height) continue
+      checked++
+      const hit = document.elementFromPoint(at.left + at.width / 2, at.top + at.height / 2)
+      if (!hit || !(el === hit || el.contains(hit))) missed.push(`${describe(el)}, hit: ${hit ? describe(hit) : 'nothing'}`)
+    }
+    return { checked, missed }
+  })
+}
+
+test('with the cookie question unanswered, the line over what the card says takes its own press', async ({ page }) => {
+  await expectFoldTakesItsPress(page)
+})
+
+test.describe('the fold at 1000px wide', () => {
+  test.use({ viewport: { width: 1000, height: 800 } })
+
+  test('with the cookie question unanswered, the line over what the card says takes its own press', async ({ page }) => {
+    await expectFoldTakesItsPress(page)
+  })
+})
+
 /** Where a card's page holds some words: each innermost element that has them, where it is, and whether it can be seen. */
 const places = (page: Page, words: string) => sheet(page).getByText(words).evaluateAll(holders => holders.map(el => ({
   onCard: !!el.closest('.card-content'),

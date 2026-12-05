@@ -155,6 +155,12 @@ in that row and out of sight until the fold is opened,
 with no box of its own,
 on a bird of a fan-designed pack as well,
 and in German the row must say what the German card says.
+On a first visit,
+with the cookie question unanswered and a card opened from the list,
+the fold's line must take a press at its middle and just inside each end,
+at 1280,
+1000 and 390px,
+and the press must open it.
 On a phone nothing may reach past the screen, the row of bonus cards must scroll inside itself and the bar must stay at the top.
 The related rulings are under a fold of their own there, whose line is their heading and their number; on a wide screen they stand open.
 Nothing inside the page may move while it loads (the browser's own layout-shift entries, which must be none),
