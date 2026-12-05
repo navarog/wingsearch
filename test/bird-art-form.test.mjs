@@ -378,6 +378,23 @@ const ASKS_FOR_MORE = new RegExp([
   'how (?:did |do )?(?:you|they|the artist|it|the picture|a picture|pictures|the file) (?:was |were |is |are )?(?:made?|make|drew|drawn|painted)',
 ].join('|'), 'i')
 
+/**
+ * Sections of README.md about another part of the site, which use one of those words for something
+ * else: a passage of an old book is "proved letter for letter against the scan". They are not
+ * searched, and each is held to saying nothing of the pictures that players send. A new section of
+ * that kind is added here by its heading; a sentence about the players' pictures is never put
+ * into one.
+ */
+const OTHER_PARTS_OF_THE_README = ['The bird side of a card\'s page']
+const ABOUT_SENT_PICTURES = /birds-community|community-art|bird-art|issue form|players? (?:sen[dt]|who send)|sen[dt]s? (?:a|an|the|their|your) (?:picture|drawing|painting)/i
+
+/** README.md in two: what is searched for such words, and its sections about other parts of the site. */
+function readmeInTwo(readme) {
+  const sections = readme.split(/^(?=## )/m)
+  const other = sections.filter(section => OTHER_PARTS_OF_THE_README.some(heading => section.startsWith(`## ${heading}\n`)))
+  return { searched: sections.filter(section => !other.includes(section)).join(''), other }
+}
+
 test('on whether a picture is the artist\'s own and made by hand, the three ticked statements are all that is asked', () => {
   // The owner's ruling: the artist ticks the boxes and the judging is the maintainer's. So the form has
   // no field for it, and no sentence of the form, of CONTRIBUTING.md, of the README or of the tool's
@@ -386,10 +403,14 @@ test('on whether a picture is the artist\'s own and made by hand, the three tick
   assert.ok(!Object.keys(FIELDS).includes('how'))
   const text = file => readFileSync(join(root, file), 'utf8')
   const folder = join('scripts', 'bird-art')
+  const readme = readmeInTwo(text('README.md'))
+  for (const section of readme.other) {
+    assert.doesNotMatch(section, ABOUT_SENT_PICTURES, `README.md, "${section.split('\n')[0].slice(3)}": a section that is not searched speaks of the pictures players send`)
+  }
   const read = {
     [FORM_FILE]: text(FORM_FILE),
     'CONTRIBUTING.md': text('CONTRIBUTING.md'),
-    'README.md': text('README.md'),
+    'README.md': readme.searched,
     'CLAUDE.md, "Bird art sent by players"': text('CLAUDE.md').split(/^### Bird art sent by players$/m)[1]?.split(/^## /m)[0] ?? '',
     // The other two files of tests, for the texts they expect of the tool.
     'test/bird-art.test.mjs': text(join('test', 'bird-art.test.mjs')),
@@ -417,6 +438,17 @@ test('on whether a picture is the artist\'s own and made by hand, the three tick
   ]) assert.match(had, ASKS_FOR_MORE, had)
   // And not the words that are about something else: the kinds of JPEG, a program's name, the site's own pack.
   for (const other of ['a progressive picture', 'sketchbook', 'hand-drawn pictures', 'approved', 'improve the Service']) assert.doesNotMatch(other, ASKS_FOR_MORE, other)
+  // README.md is searched whole but for the sections named above, and a section is left out by its heading alone.
+  const made = readmeInTwo(`# Site\nA\n## Bird pictures\nB\n## ${OTHER_PARTS_OF_THE_README[0]}\nproved against the scan\n## License\nC\n### ${OTHER_PARTS_OF_THE_README[0]}\nD\n`)
+  assert.equal(made.searched, `# Site\nA\n## Bird pictures\nB\n## License\nC\n### ${OTHER_PARTS_OF_THE_README[0]}\nD\n`)
+  assert.deepEqual(made.other, [`## ${OTHER_PARTS_OF_THE_README[0]}\nproved against the scan\n`])
+  assert.ok(readme.searched.includes('The bird pictures that players sent'), 'the part of README.md about the players\' pictures is searched')
+  // What a section that is left out may not hold.
+  for (const about of ['the pictures in src/assets/cards/birds-community', 'community-art.json', 'scripts/bird-art', 'the issue form', 'pictures that players sent',
+    'a player sends a picture', 'send your drawing']) assert.match(about, ABOUT_SENT_PICTURES, about)
+  for (const not of ['The pictures in src/assets/bird-side are parts of pages of books', 'a plate by J. G. Keulemans', 'the descriptions of the pictures']) {
+    assert.doesNotMatch(not, ABOUT_SENT_PICTURES, not)
+  }
 })
 
 test('the documents quote no label that the form had before', () => {
