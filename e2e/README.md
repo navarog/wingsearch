@@ -1131,6 +1131,71 @@ That is `npm run build:ai-pack` with the base path these tests serve under.
 There the last entry must read "AI-made (Stable Diffusion)", its dialog must say so and link to the scripts, and the cards must show the pack's pictures.
 Without `E2E_AI_PACK` the same build fails every test of the file, as a public build that had the pack would.
 
+[bird-side.spec.ts](bird-side.spec.ts) is about "The bird", the part a few birds' pages end with (see [scripts/bird-side](../scripts/bird-side/README.md)).
+It takes its birds from the list the site ships.
+On each page,
+with every small "i" opened once,
+every text must be a statement with exactly the words of its lines in `record/FACTS.tsv`,
+a text of `record/PAGE-TEXTS.tsv` (a passage, where it stands, a picture's description and its lines, a ruler's numbers) or a label of `labels.txt`,
+and every line of the record must be shown;
+a text that is none of them fails,
+and one test plants such a text to see the check find it.
+The parts must come in their order under one heading, a bar must be as wide as its number says, and what is only drawn must be hidden from a screen reader.
+At the widths where the layout changes (320 to 760px on the phone, 761 to 1536px on the desktop) nothing may reach past the sheet or lie on something else,
+the numbers under a ruler must stand apart,
+and on the phone every "i" and every outward link must be a finger's size with no two areas overlapping.
+An outward link must stand on the line of the text before it.
+One test starts a browser of its own with the reader's text size at 20 and at 24px (`--blink-settings=defaultFontSize`, which a page cannot set) and holds the same at 320, 360 and 390px.
+From the keyboard,
+Enter and Space on an "i" must open a dialog named after its statement with "Close" first,
+Tab must stay in it,
+the keys that scroll must reach its text,
+which never passes under "Close",
+and Escape must close the box and not the page,
+with the focus back on the "i".
+On a first visit,
+with the cookie question unanswered,
+every "i" and every outward link,
+brought to the foot of the screen,
+must be what lies at its own middle,
+and a box must open and close by a press,
+at 1280,
+1000 and 390px.
+(A card's page is drawn in the browser's top layer,
+because the CDK opens its overlay as a popover,
+so the question,
+which is part of the list behind,
+cannot lie over it whatever its `z-index`;
+the test is there for what is added to the page itself.)
+A selection dragged with the mouse out of a box's text and let go beside the box,
+or begun beside the box and let go on its text,
+must leave the box open,
+and a whole press beside the box must still close it.
+A picture must be asked for only when its place comes near, and its place must have its shape before.
+The part must ask for no font file that the same page asks for without it (the page is loaded once with the part's file refused), but the ones the test pins by name.
+With cookies accepted, nothing the bird side does may add a command for the analytics tag.
+With the historical plates chosen and the file of credits held back until the page is drawn,
+every part of the sheet must begin where it began once the credit is there:
+at the widths of each layout in English,
+and in every language on a screen 320px wide,
+where a credit is narrowest.
+The credit must be inside the room the page held for it, and below 1200px that room must be the room of the plate's narrowest column.
+A card's page holds back what its sheet holds until its symbols and its fonts are here, and the part's file arrives before that moment or after it.
+With the symbols and the fonts held back, the page writes down every frame, and none may draw anything of the part while the page is held back.
+With the part's file held back until the page is shown and at rest,
+every element drawn before must be where it was and as wide once the part is there;
+only the sheet,
+and under 1200px the plate with its credit,
+may be taller,
+and the browser may report no layout shift inside the page.
+Both are run on every bird that has the part, with the historical plates chosen and not.
+Every text of the part,
+and of every box behind a small "i",
+must reach the line the page's own text is held to (4.5 to 1 against its ground, 3 to 1 for large type; `contrast.ts`),
+and none may stand on a picture.
+On paper (`print` media) the page must be let go of its scroller, so that a printer has all of it.
+And a bird without a bird side must ask for nothing of it.
+
 [bird-art.spec.ts](bird-art.spec.ts) is not about the site:
 it runs the maintainer's tool for bird pictures that players send,
 `scripts/bird-art/bird-art.mjs`,

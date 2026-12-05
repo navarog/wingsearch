@@ -1,0 +1,96 @@
+{
+ "about": "The books, as their title pages and the Internet Archive's records give them. cite = the short name a page uses for the work; published and place = the year and town of the copy that was scanned (the ground for the United States); record_says = the rights statement of the Archive's record, where it has one; others = other hands in the book.",
+ "works": {
+  "coues1903": {
+   "cite": "Coues",
+   "author": "Elliott Coues",
+   "title": "Key to North American Birds",
+   "year": "1903",
+   "imprint": "Boston: Dana Estes and Company, 1903",
+   "year_from": "the title page as the scan’s text layer has it (vol. 1, leaf 11: “BOSTON: DANA ESTES AND COMPANY. 1903.”; the page after it: “Copyright, 1903, By Dana Estes & Co.”); the record gives 1890",
+   "scan_by": "American Museum of Natural History Library (sponsor: Biodiversity Heritage Library)",
+   "published": 1903,
+   "place": "Boston",
+   "record_says": "possible-copyright-status: NOT_IN_COPYRIGHT",
+   "others": "the figures by other hands carry “L. A. Fuertes”, “Sheppard del. Nichols sc.” and “From Brehm” in their captions"
+  },
+  "saunders1899": {
+   "cite": "Saunders",
+   "author": "Howard Saunders",
+   "title": "An Illustrated Manual of British Birds",
+   "year": "1899",
+   "imprint": "London: Gurney (so the record), 1899",
+   "year_from": "the record",
+   "scan_by": "American Museum of Natural History Library (sponsor: Biodiversity Heritage Library)",
+   "published": 1899,
+   "place": "London",
+   "record_says": "possible-copyright-status: NOT_IN_COPYRIGHT"
+  },
+  "buller1873": {
+   "cite": "Buller",
+   "author": "Walter Lawry Buller",
+   "title": "A History of the Birds of New Zealand",
+   "year": "1873",
+   "imprint": "London: John Van Voorst, 1873",
+   "year_from": "the record",
+   "scan_by": "Smithsonian Libraries (sponsor: Biodiversity Heritage Library)",
+   "published": 1873,
+   "place": "London",
+   "record_says": null,
+   "others": "the record also names J. G. Keulemans (1842-1912) for plates that are not used here. The observer Buller transcribes, “Mr. Potts”, wrote in the Transactions of the New Zealand Institute, 1869 and 1870 (Buller’s footnote)"
+  },
+  "cassin1856": {
+   "cite": "Cassin",
+   "author": "John Cassin",
+   "title": "Illustrations of the Birds of California, Texas, Oregon, British and Russian America",
+   "year": "1853–55",
+   "imprint": "Philadelphia: J. B. Lippincott & Co. This copy is the issue of 1862: its title page ends “1853 to 1855. Philadelphia: J. B. Lippincott & Co. 18()2.” in the scan’s text layer (leaf 13; the picture of that leaf was not fetched), and the record gives 1862",
+   "year_from": "the title page as the scan’s text layer has it (leaf 13: “1853 TO 1855. PHILADELPHIA: J. B. LIPPINCOTT & CO. 18()2.”); copyright entered 1855 (leaf 14)",
+   "scan_by": "University of Pittsburgh Library System",
+   "published": 1862,
+   "place": "Philadelphia",
+   "record_says": null,
+   "published_note": "this copy is the issue of 1862; the parts came out in 1853 to 1855 and copyright was entered in 1855",
+   "others": "the words quoted are Dr A. L. Heermann’s, of 1853, which Cassin transcribes"
+  },
+  "beal1911": {
+   "cite": "Beal",
+   "author": "F. E. L. Beal",
+   "title": "Food of the Woodpeckers of the United States",
+   "year": "1911",
+   "imprint": "Washington: U.S. Department of Agriculture, Biological Survey, Bulletin 37, 1911",
+   "year_from": "the record",
+   "scan_by": "U.S. Department of Agriculture, National Agricultural Library",
+   "published": 1911,
+   "place": "Washington",
+   "record_says": "“The contributing institution believes that this item is not in copyright.”",
+   "others": "Plate IV is signed “Louis Agassiz Fuertes”; “Breuker & Kessler Co. Lith. Phila.” below it is the printer’s imprint"
+  },
+  "ridgway1914": {
+   "cite": "Ridgway",
+   "author": "Robert Ridgway",
+   "title": "The Birds of North and Middle America, part VI",
+   "year": "1914",
+   "imprint": "Washington: Government Printing Office, 1914 (Bulletin of the United States National Museum, no. 50)",
+   "year_from": "the title page as the scan’s text layer has it (leaf 6: “WASHINGTON: GOVERNMENT PRINTING OFFICE, 1914”; the page after it: issued April 8, 1914); the record gives 1901, the year of part I",
+   "scan_by": "Cornell University Library",
+   "published": 1914,
+   "place": "Washington",
+   "record_says": null,
+   "others": "the record also names Herbert Friedmann (1900-1987), who wrote later parts of the work and nothing in part VI"
+  },
+  "buller1888": {
+   "cite": "Buller",
+   "author": "Walter Lawry Buller",
+   "title": "A History of the Birds of New Zealand, second edition, vol. 2",
+   "year": "1888",
+   "imprint": "London: published by the author (the record: “London : [Buller]”), 1888",
+   "year_from": "the record",
+   "scan_by": "Naturalis Biodiversity Center (sponsor: BHL Europe)",
+   "published": 1888,
+   "place": "London",
+   "record_says": "possible-copyright-status: Public domain. The BHL considers that this work is no longer under copyright protection.",
+   "others": "the record also names J. G. Keulemans (1842-1912); the plate after p. 10 is lettered “J. G. Keulemans del. & lith.” and “Judd & Co. Limited, imp.”"
+  }
+ }
+}

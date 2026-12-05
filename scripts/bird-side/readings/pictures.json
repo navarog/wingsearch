@@ -1,0 +1,95 @@
+{
+ "about": "What a second reader of the pictures said of each line that describes or credits a picture. The reader was a language model. It was shown the picture, the plate or page around it, its lettering enlarged, and the words; nothing else of the work. `agrees` is whether every claim of the words holds against what is seen and read there. A line of a page that is not in this list, word for word, counts as not read, and test/bird-side.test.mjs fails.",
+ "readings": [
+  {
+   "figure": "buller1888-plate-wrybill",
+   "kind": "alt",
+   "text": "A small grey and white shore bird with a long black bill and a dark band on its breast, standing on sand before a rock.",
+   "agrees": true,
+   "remark": "The crop shows one bird, brownish grey above and white below, with a long thin black bill, a dark scaly band across the breast and dark grey legs, stepping on pebbly sand at the water's edge in front of a weed-covered rock; every claim holds. It leaves out the two orange feet of a second bird that stand on the rock at the top left edge of the crop, which a blind visitor would probably want to hear about (the note covers it).",
+   "reader": "a language model that was shown the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "buller1888-plate-wrybill",
+   "kind": "credit",
+   "text": "Part of a plate by J. G. Keulemans, in Buller, 1888.",
+   "agrees": true,
+   "remark": "The small lettering under the plate at the left reads \"J.G.KEULEMANS DELt & LITH\" (the t small and raised), so the name and its spelling are right, and the page does show only the lower part of the plate. The printer's line at the right, \"JUDD & Cº LIMITED, IMP\", is not mentioned, which is an omission and not an error.",
+   "reader": "a language model that was shown the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "buller1888-plate-wrybill",
+   "kind": "note",
+   "text": "The orange feet at the top are another bird’s: the plate shows two.",
+   "agrees": true,
+   "remark": "The whole plate shows two birds: above, standing on the rock, a brown-backed bird with black face and breast and orange legs, lettered \"SAND PLOVER. THINORNIS NOVÆ ZEALANDIÆ.\"; below, the grey bird, lettered \"WRY-BILLED PLOVER. ANARHYNCHUS FRONTALIS.\". The two orange feet at the top of the crop are the feet of the upper bird.",
+   "reader": "a language model that was shown the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "coues-fig460",
+   "kind": "alt",
+   "text": "An old black-and-white picture from the book: two falcons on a rock, the nearer one facing us, the other behind it, seen from the side.",
+   "agrees": true,
+   "remark": "The picture is an uncoloured engraving of two falcons: the nearer one sits on a rock ledge at the lower right, body turned to the right and head turned full face to the viewer; the other sits on a higher rock behind it to the left, seen from the side and a little from behind, head in profile. Every claim holds; strictly only the head of the nearer bird faces us, and the bushes in the right background are not mentioned.",
+   "reader": "a language model that was shown the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "coues-fig460",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 669. The book took the cut from Brehm and does not name who drew it.",
+   "agrees": true,
+   "remark": "The caption reads \"FIG. 460. — Peregrine Falcon, or Duck Hawk, ⅓ nat. size. (From Brehm.)\" (the fraction is tiny; I read it as one third) and names no draughtsman or engraver, so both claims hold for the caption. I can vouch only for this caption and picture, not for the rest of the book; there are loose strokes on the rock at the lower left that might be a signature, but I cannot read any name in them (see the answer to the extra question).",
+   "reader": "a language model that was shown the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "cassin-plate2",
+   "kind": "alt",
+   "text": "An old coloured plate: two black, white and red woodpeckers on the trunk of a tree.",
+   "agrees": true,
+   "remark": "The coloured plate shows two woodpeckers with red crowns and black bodies clinging to one tree trunk: one upright in the middle, seen from behind, with white patches on wing and rump; one at the lower left, half behind the trunk, with a white breast streaked black. Every claim holds. It leaves out that the forehead and throat of both birds are pale yellow, not white, and that a vine with green leaves hangs around the trunk.",
+   "reader": "a language model that was shown the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "cassin-plate2",
+   "kind": "credit",
+   "text": "Plate 2 of Cassin, 1853–55: drawn by Geo. G. White, put on stone by W. E. Hitchcock, printed and coloured by J. T. Bowen.",
+   "agrees": true,
+   "remark": "The lettering reads \"Geo.G.White,del\" at the left, \"Drawn on stone by W.E.Hitchcock\" in the middle and \"Lith.Printed & Col.d by J.T.Bowen,Philad.a\" at the right (the d and the a small and raised), with \"Cassin's Illustrations\" and \"Plate 2\" above the picture. The three names, their spelling and their roles are as the credit gives them.",
+   "reader": "a language model that was shown the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 1
+  },
+  {
+   "figure": "coues-fig409",
+   "kind": "alt",
+   "text": "An old black-and-white drawing of the head of a woodpecker, seen from the side.",
+   "agrees": true,
+   "remark": "The picture shows the head and neck of a bird in profile, facing right, with a long straight pointed bill, in black line work; nothing the text says is missing from the picture and nothing in it is wrong. That the bird is a woodpecker is borne out by the caption: “Fig. 409. — Californian Woodpecker, nat. size.” Small points only: the neck is shown as well as the head, and the paper behind the drawing looks cream, not white.",
+   "reader": "a language model that was shown the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 2
+  },
+  {
+   "figure": "coues-fig409",
+   "kind": "credit",
+   "text": "From Coues, 1903, p. 596. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name.",
+   "agrees": true,
+   "remark": "The caption under the drawing reads: “FIG. 409. — Californian Woodpecker, nat. size. (Ad. nat. del. E. C. (Bill at a minimum.)”, with “E. C.” standing at the start of the second line and no written-out name of a drawer anywhere in it. The quoted words “Ad. nat. del. E. C.” are there letter for letter, and their meaning, the book, the year and the page follow from the facts taken as given. The text only says that the letters match the initials of Elliott Coues and that the caption gives no name; it does not state as certain that Coues made the drawing, so nothing goes beyond what is seen, read or given.",
+   "reader": "a language model that was shown the picture, the plate or page around it, the lettering enlarged, and these words; nothing else of the work",
+   "on": "2026-12-04",
+   "round": 3
+  }
+ ]
+}
