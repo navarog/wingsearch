@@ -412,9 +412,18 @@ test('the files uploaded under "Your picture" are found by GitHub\'s address for
   assert.deepEqual(read(`![a](${UPLOADED})\n![a](${UPLOADED})\n![b](${UPLOADED.replace('1b9d', '2c8e')})`), [UPLOADED, UPLOADED.replace('1b9d', '2c8e')])
   // Text without an upload, and an address that is not GitHub's for an uploaded file.
   for (const picture of ['I will send it by email.', '![bird](https://example.org/bird.png)', '![bird](http://github.com/user-attachments/assets/1)',
-    '![bird](https://github.com.example.org/user-attachments/assets/1)', '![bird](https://github.com/someone/repo/blob/main/bird.png)']) {
+    '![bird](https://github.com.example.org/user-attachments/assets/1)', '![bird](https://github.com/someone/repo/blob/main/bird.png)',
+    // An address that begins as an upload's and that a browser reads as another part of github.com.
+    '![bird](https://github.com/user-attachments/../someone/repo/raw/main/bird.png)',
+    '![bird](https://github.com/user-attachments/assets/../../someone/repo/raw/main/bird.png)',
+    '![bird](https://github.com/user-attachments/%2e%2e/someone/repo/raw/main/bird.png)',
+    '![bird](https://github.com/user-attachments/%2E%2e/someone/bird.png)',
+    '![bird](https://github.com/user-attachments/./assets/1)']) {
     assert.deepEqual(read(picture), [], picture)
   }
+  // A file's name with a dot or a written-out space in it is still its address.
+  const named = 'https://github.com/user-attachments/files/123456/my%20bird.v2.png'
+  assert.deepEqual(read(`[my bird.v2.png](${named})`), [named])
   assert.deepEqual(uploads(''), [])
 })
 

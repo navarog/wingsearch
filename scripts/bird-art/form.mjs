@@ -61,8 +61,21 @@ export const BIRD_MAX = 200
 // "About anonymized URLs" says such files are "hosted under github.com/user-attachments/".
 const UPLOAD = /https:\/\/github\.com\/user-attachments\/[A-Za-z0-9/_~%.-]*[A-Za-z0-9/_~%-]/g
 
+/**
+ * Whether an address is the one it looks like. A browser reads `..` in a path, also written
+ * `%2e%2e`, as a step up, so an address that begins as an upload's can be one of another part of
+ * github.com; such an address is not what a browser makes of it, and is not taken for an upload.
+ */
+function asWritten(address) {
+  try {
+    return new URL(address).href === address
+  } catch {
+    return false
+  }
+}
+
 /** The addresses of the files that were uploaded into an answer, each once, in the answer's order. */
-export const uploads = answer => [...new Set(answer.match(UPLOAD) || [])]
+export const uploads = answer => [...new Set((answer.match(UPLOAD) || []).filter(asWritten))]
 
 // Characters that change the direction of the text around them.
 const DIRECTION = /[\u061C\u200E\u200F\u202A-\u202E\u2066-\u2069]/gu

@@ -137,8 +137,9 @@ a command. The file is named after the card's id, which comes from the site's ow
   reason to refuse, because the bird's name is what the form requires.
 - **The picture's box and the notes** are free text. The script takes nothing from them but the
   addresses that begin with `https://github.com/user-attachments/` and are made of the plain
-  characters such an address has; it prints them and never fetches them. The words of the notes
-  are counted, not printed: read them in the issue.
+  characters such an address has; it prints them and never fetches them. An address with a `..`
+  in its path, also written `%2e%2e`, is not taken: a browser reads it as another part of
+  github.com. The words of the notes are counted, not printed: read them in the issue.
 - **The picture** is PNG or JPEG by its first bytes, and its name must say the same. It is at
   most **10 MB** (the form's limit) and is refused from its header, before anything decodes it,
   when it would unpack to more than **40 million pixels** or 12,000 on a side. Animated PNGs are

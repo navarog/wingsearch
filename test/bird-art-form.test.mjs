@@ -295,7 +295,7 @@ test('the form has the title and the label its issues are found by', () => {
   assert.equal(form.title, 'Bird art: ')
   assert.deepEqual(form.labels, ['bird art'])
   assert.ok(form.description.length <= 200, 'the chooser shows the description: one sentence')
-  // The form is the only file of its folder but for a config.yml, and one that is there leaves the blank issue.
+  // The folder has no config.yml. One that is added must leave an issue without a form possible.
   const folder = join(root, dirname(FORM_FILE))
   for (const file of readdirSync(folder)) {
     if (/^config\.ya?ml$/.test(file)) {
