@@ -48,16 +48,25 @@ mat-card-actions {
 }
 
 .body {
-    display: flex;
     // MDC's `mat-card` has no padding of its own (v9's `.mat-card` had 16px), and this text
     // is a bare div rather than a `mat-card-content`, so nothing else supplies one.
     padding: 16px;
+}
 
-    img {
-        max-width: 55px;
-    }
+#consent-heading {
+    display: block;
+}
+
+// What is counted whatever the answer. It stands above the falcon and so has the card's whole
+// width: the picture is 148px tall from the card's foot, and the sentence under this one and the
+// two buttons are never less than that (the sentence's least height below sees to it).
+.counted {
+    margin: 2px 0 8px;
 }
 
 .text {
+    margin: 0;
     padding-right: 82px;
+    // The falcon's 148px less the buttons' row (40px) and the 16px above it.
+    min-height: 92px;
 }

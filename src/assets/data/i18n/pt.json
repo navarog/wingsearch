@@ -5684,6 +5684,18 @@
     },
     "Back to {name}": {
       "Translated": null
+    },
+    "May Google Analytics count your visit too?": {
+      "Translated": "O Google Analytics tamb\u00e9m pode contar sua visita?"
+    },
+    "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
+      "Translated": "Cada visita \u00e9 contada sem cookies pelo GoatCounter: o site de onde voc\u00ea veio e o seu pa\u00eds."
+    },
+    "It also counts the kind of page you open and each Birdle game started and finished.": {
+      "Translated": "Ele tamb\u00e9m conta o tipo de p\u00e1gina que voc\u00ea abre e cada partida de Birdle iniciada e terminada."
+    },
+    "Every game is counted without cookies when it starts and when it ends, with the puzzle's number and nothing of your guesses.": {
+      "Translated": null
     }
   },
   "parameters": {

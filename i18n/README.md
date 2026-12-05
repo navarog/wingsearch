@@ -111,7 +111,10 @@ Write a code exactly as the table, or the English text of the same card, has it,
 | Regular card| The bird's card in the base game or the expansion it comes from |
 | Neither| Stands in for the beak icon when a card's beak points neither left nor right |
 | The beak filter uses the regular card.| Explains that the site's beak filter goes by the regular card's direction, not the Fan Art card's |
-| May we count your visit?| Heading of the cookie banner a first-time visitor sees |
+| May we count your visit?| Heading of the cookie banner a first-time visitor sees, on a copy of the site that counts nothing without cookies. The published site shows the next row in its place |
+| May Google Analytics count your visit too?| Heading of the cookie banner a first-time visitor sees while the site counts visits without cookies. The question is then about Google Analytics alone, which is what `too` says. Keep the name Google Analytics |
+| Every visit is counted without cookies by GoatCounter: the site you came from and your country.| What is counted of every visit, whatever the visitor answers: the banner's first paragraph, and a line in the page footer above `Cookie settings`. Keep the name GoatCounter, and keep it a site and a country: no page and no person is counted |
+| It also counts the kind of page you open and each Birdle game started and finished.| Follows the sentence above once the site also counts page views. `The kind of page` is one of four: the list, a card, the rules question page, Birdle. Keep the name Birdle |
 | If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.| The banner's explanation. Keep both halves: what accepting turns on, and that the settings are saved whatever the visitor chooses |
 | Accept| The banner's button that turns analytics on |
 | Decline| The banner's button that leaves analytics off. Use a word as short and as neutral as the one for `Accept`: neither choice should look like the expected one |
@@ -179,6 +182,10 @@ The rows from `Guess today's bird` to `Start guessing` are the page of Birdle, t
 * `Guess today's bird` is the line under the name that says what Birdle is. Please translate it plainly, as a description of what one does, and not after the name of another daily game.
 
 Until a row is translated the site shows the English sentence, so the page works in every language from the start.
+
+One more row of Birdle's stands further down the sheet, after the rows about counting without cookies: `Every game is counted without cookies when it starts and when it ends, with the puzzle's number and nothing of your guesses.` It stands in the how-to-play and results sheets, before the sentence about Google Analytics, once the site counts Birdle's games.
+
+The three rows about counting without cookies (`May Google Analytics count your visit too?` and the two sentences after it in the table above) say exactly what the site sends, so please keep each fact as it is: every visit, no cookies, the site the visitor came from, the country, and in the second sentence the kind of page and Birdle's games. They say nothing of who can see the counts, and a translation should not either.
 
 `The card in words` and `All cards` label a card's own page, which opens when a card is chosen from the list. The tiles on that page have no words of their own: they are drawn with the card's symbols.
 

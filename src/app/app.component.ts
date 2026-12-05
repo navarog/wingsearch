@@ -8,6 +8,7 @@ import { NavigationEnd, Router } from '@angular/router'
 import { filter } from 'rxjs/operators'
 import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
+import { CountService, countLine, pageKind } from './count.service'
 import { DAILY_TITLE, SHELL_WORDS, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { TranslatePipe } from './translate.pipe'
@@ -21,6 +22,7 @@ import { TranslatePipe } from './translate.pipe'
 export class AppComponent implements OnInit {
   private cookies = inject(CookiesService)
   private analytics = inject(AnalyticsService)
+  private count = inject(CountService)
   private translate = inject(TranslatePipe)
   private router = inject(Router)
   private dialog = inject(MatDialog)
@@ -56,9 +58,16 @@ export class AppComponent implements OnInit {
       this.tabTitle.setTitle(DAILY_TITLE)
       this.loadDaily()
     }
+    // The visit is counted for the page this load opened, whether or not the router finds a route
+    // for the address; a page opened after that is a view. The count is told the kind of page,
+    // one of four words, and never the address.
+    this.count.visit(pageKind(inject(Location).path()))
     this.router.events
       .pipe(filter(event => event instanceof NavigationEnd), takeUntilDestroyed())
-      .subscribe((event: NavigationEnd) => this.showDaily(isDailyUrl(event.urlAfterRedirects)))
+      .subscribe((event: NavigationEnd) => {
+        this.showDaily(isDailyUrl(event.urlAfterRedirects))
+        this.count.page(pageKind(event.urlAfterRedirects))
+      })
   }
 
   /** The address has become, or stopped being, the daily puzzle's. */
@@ -104,6 +113,14 @@ export class AppComponent implements OnInit {
   openConsent() {
     this.displayConsent = true
     this.consentFloating = true
+  }
+
+  /**
+   * What is counted of every visit, in the footer for good: the cookie question says it too, but
+   * only to a visitor who has not answered yet. Nothing where nothing is counted.
+   */
+  counted(): string {
+    return countLine(this.count, text => this.t(text))
   }
 
   t(text: string): string {

@@ -106,6 +106,10 @@ export const WORDS = {
   // An event or a parameter more makes this sentence untrue; change the two together.
   counted: 'If you accepted cookies, Google Analytics counts that you opened the day\'s puzzle, the number of each guess, '
     + 'and whether you solved it, gave up or shared it. It is never sent a bird\'s name or anything you typed.',
+  // What the count without cookies is told of a game, for every visitor: the two requests of
+  // CountService.birdle. Shown only while the site has a views address (see count.service.ts).
+  countedAll: 'Every game is counted without cookies when it starts and when it ends, with the puzzle\'s number and nothing '
+    + 'of your guesses.',
   notKept: 'This browser does not let the page keep anything, so your results and streak last only until the page is closed.',
   clear: 'Clear my results',
   clearSure: 'Clear every result and the streak?',

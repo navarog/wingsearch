@@ -6207,6 +6207,18 @@
     },
     "Back to {name}": {
       "Translated": null
+    },
+    "May Google Analytics count your visit too?": {
+      "Translated": "Czy Google Analytics te\u017c mo\u017ce policzy\u0107 Twoj\u0105 wizyt\u0119?"
+    },
+    "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
+      "Translated": "Ka\u017cda wizyta jest liczona bez plik\u00f3w cookie przez GoatCounter: witryna, z kt\u00f3rej przychodzisz, i Tw\u00f3j kraj."
+    },
+    "It also counts the kind of page you open and each Birdle game started and finished.": {
+      "Translated": "Liczony jest te\u017c rodzaj otwieranej strony oraz ka\u017cda rozpocz\u0119ta i zako\u0144czona gra w Birdle."
+    },
+    "Every game is counted without cookies when it starts and when it ends, with the puzzle's number and nothing of your guesses.": {
+      "Translated": null
     }
   },
   "parameters": {

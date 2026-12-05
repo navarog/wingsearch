@@ -42,6 +42,13 @@ footer {
             text-decoration: unset;
         }
 
+        // What is counted of every visit, above the button that opens the question about the rest.
+        // No wider than the lines above it, so that it does not widen the footer's text.
+        .counted {
+            display: inline-block;
+            max-width: 34em;
+        }
+
         .cookie-settings {
             padding: 0;
             border: none;

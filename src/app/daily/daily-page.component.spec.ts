@@ -8,6 +8,7 @@ import { provideRouter } from '@angular/router'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { Observable, Subject, of } from 'rxjs'
 import { AnalyticsService } from '../analytics.service'
+import { CountService } from '../count.service'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { BirdCardComponent } from '../bird-card/bird-card.component'
 import { CardPageData, cardPageDialog } from '../bird-card/card-page-dialog'
@@ -43,6 +44,8 @@ describe('DailyPageComponent', () => {
   let element: HTMLElement
   let counting: WritableSignal<boolean>
   let sent: [string, Record<string, number>][]
+  /** What the count without cookies was told of a game: every call, with everything it was handed. */
+  let games: unknown[][]
   let store: MockStore
   let location: Location
   /** Every card's page that was opened, oldest first. */
@@ -68,7 +71,7 @@ describe('DailyPageComponent', () => {
    * for a visitor whose "Bird display" is `display`.
    */
   function open({ accepted = true, number = TODAY, hour = 12, minute = 0, display = DEFAULT_ASSET_PACK,
-    entry = null as Record<string, unknown> | null } = {}) {
+    entry = null as Record<string, unknown> | null, countsGames = false } = {}) {
     const [year, month, day] = dateOf(number).split('-').map(Number)
     jasmine.clock().mockDate(new Date(year, month - 1, day, hour, minute))
     counting = signal(accepted)
@@ -114,6 +117,11 @@ describe('DailyPageComponent', () => {
             if (counting()) sent.push([name, values])
           },
         } },
+        // The count without cookies: whether this build counts games, and what the page tells it.
+        { provide: CountService, useValue: {
+          countsVisits: countsGames, countsViews: countsGames,
+          birdle: (...told: unknown[]) => games.push(told),
+        } },
       ],
     })
     store = TestBed.inject(MockStore)
@@ -147,6 +155,7 @@ describe('DailyPageComponent', () => {
     localStorage.removeItem(STORAGE_KEY)
     jasmine.clock().install()
     sent = []
+    games = []
     entriesOfTheTab = null
   })
 
@@ -895,6 +904,177 @@ describe('DailyPageComponent', () => {
       expect(all).not.toContain(bird['Common name'])
       expect(all).not.toContain(String(bird.id))
       expect(new Set(names())).toEqual(new Set(['puzzle_view', 'puzzle_start', 'puzzle_guess', 'puzzle_solved']))
+    })
+  })
+
+  // The count without cookies (CountService) is told two things of a game, for every visitor
+  // whatever they answered: that it began, at its first guess, and that it ended. Each with the
+  // puzzle's number and nothing else. The page keeps "once" from the game's own record; nothing
+  // is stored for it.
+  describe('what the count without cookies is told', () => {
+    for (const accepted of [false, true])
+      describe(accepted ? 'for a visitor who accepted' : 'for a visitor who did not accept', () => {
+        it('a game won in three: its start at the first guess and its end, once each', () => {
+          open({ accepted })
+          expect(games).toEqual([])
+          guess(wrong(1)[0])
+          expect(games).toEqual([['start', 8]])
+          guess(wrong(2)[1])
+          expect(games).toEqual([['start', 8]])
+          guess(answer())
+          expect(games).toEqual([['start', 8], ['finish', 8]])
+        })
+
+        it('a game won at the first guess: both', () => {
+          open({ accepted })
+          guess(answer())
+          expect(games).toEqual([['start', 8], ['finish', 8]])
+        })
+
+        it('a game lost after eight guesses, and a game given up: one end each', () => {
+          open({ accepted })
+          guess(...wrong(8))
+          expect(page.game().result).toBe('lost')
+          expect(games).toEqual([['start', 8], ['finish', 8]])
+          fixture.destroy()
+          localStorage.removeItem(STORAGE_KEY)
+          games = []
+
+          open({ accepted })
+          guess(...wrong(2))
+          page.giveUp()
+          expect(page.game().result).toBe('gave')
+          expect(games).toEqual([['start', 8], ['finish', 8]])
+          // Asked again, a game that is over ends no second time.
+          page.giveUp()
+          guess(answer())
+          expect(games).toEqual([['start', 8], ['finish', 8]])
+        })
+
+        it('nothing when the page is loaded again in the middle of a game or on a finished one', () => {
+          open({ accepted })
+          guess(wrong(1)[0])
+          fixture.destroy()
+          open({ accepted })
+          expect(games).toEqual([['start', 8]])
+          guess(wrong(2)[1])
+          expect(games).toEqual([['start', 8]])
+          guess(answer())
+          fixture.destroy()
+          open({ accepted })
+          expect(element.querySelector('app-daily-reveal .result').textContent).toBe('Solved in 3!')
+          expect(games).toEqual([['start', 8], ['finish', 8]])
+        })
+
+        it('nothing for opening the page, the results or how to play, for a hint or for sharing', async () => {
+          open({ accepted })
+          start()
+          page.openStats()
+          page.openHelp()
+          expect(games).toEqual([])
+          guess(...wrong(3))
+          page.showHint()
+          guess(answer())
+          const before = [...games]
+          spyOn(navigator.clipboard, 'writeText').and.resolveTo()
+          await page.share()
+          page.openStats()
+          fixture.detectChanges()
+          expect(games).toEqual(before)
+          expect(games).toEqual([['start', 8], ['finish', 8]])
+        })
+      })
+
+    it('is handed the word and the number the page shows, and nothing of the bird, the guesses or how the game went', () => {
+      const plays = [
+        () => guess(...wrong(2, 31), answer(31)),
+        () => guess(...wrong(8, 31)),
+        () => { guess(wrong(1, 31)[0]); page.giveUp() },
+      ]
+      for (const play of plays) {
+        open({ number: 31 })
+        play()
+        expect(element.querySelector('.number').textContent).toBe('No. 31')
+        // The same two calls whether the game was won in three, lost or given up.
+        expect(games).toEqual([['start', 31], ['finish', 31]])
+        fixture.destroy()
+        localStorage.removeItem(STORAGE_KEY)
+        games = []
+      }
+    })
+
+    it('is told the same whether or not Analytics is, and Analytics is told what it was', () => {
+      open({ accepted: true })
+      guess(...wrong(2), answer())
+      const withAnalytics = [...games]
+      expect(names()).toEqual(['puzzle_view', 'puzzle_start', 'puzzle_guess', 'puzzle_guess', 'puzzle_guess', 'puzzle_solved'])
+      fixture.destroy()
+      localStorage.removeItem(STORAGE_KEY)
+      games = []
+      sent = []
+
+      open({ accepted: false })
+      guess(...wrong(2), answer())
+      expect(games).toEqual(withAnalytics)
+      expect(sent).toEqual([])
+    })
+
+    it('keeps nothing in the browser for it: the record of a visitor who did not accept has no mark of what was sent', () => {
+      open({ accepted: false })
+      guess(...wrong(2), answer())
+      expect(games.length).toBe(2)
+      expect(localStorage.getItem(STORAGE_KEY)).not.toContain('"e"')
+      expect(Object.keys(localStorage).filter(key => /count|goat|daily/i.test(key))).toEqual([STORAGE_KEY])
+    })
+
+    it('is told where the browser refuses storage, too', () => {
+      spyOn(Storage.prototype, 'setItem').and.throwError(new DOMException('denied', 'SecurityError'))
+      open({ accepted: false })
+      guess(...wrong(2), answer())
+      expect(games).toEqual([['start', 8], ['finish', 8]])
+    })
+
+    it('is not told again of a game that is played again on the same page after the results were cleared', () => {
+      open({ accepted: false })
+      guess(wrong(1)[0], answer())
+      expect(games).toEqual([['start', 8], ['finish', 8]])
+      page.clearStats()
+      fixture.detectChanges()
+      guess(wrong(1)[0], answer())
+      expect(page.game().result).toBe('won')
+      expect(games).toEqual([['start', 8], ['finish', 8]])
+    })
+
+    it('is told of the next day\'s game by its own number when the day turns while the page is open', () => {
+      open({ accepted: false, hour: 23, minute: 59 })
+      guess(answer())
+      expect(games).toEqual([['start', 8], ['finish', 8]])
+      jasmine.clock().tick(2 * 60 * 1000)
+      fixture.detectChanges()
+      expect(page.number()).toBe(9)
+      guess(wrong(1, 9)[0])
+      expect(games).toEqual([['start', 8], ['finish', 8], ['start', 9]])
+    })
+
+    // Both sheets say what is counted of a game. The sentence about the count without cookies
+    // is there only while this build counts games, and the sheets are what they were otherwise.
+    it('is spoken of in the results and in how to play only where games are counted', () => {
+      const kept = 'Your results and streak are kept in this browser, whatever you answered about cookies.'
+      const analytics = 'If you accepted cookies, Google Analytics counts that you opened the day\'s puzzle, the number of each guess, '
+        + 'and whether you solved it, gave up or shared it. It is never sent a bird\'s name or anything you typed.'
+      const all = 'Every game is counted without cookies when it starts and when it ends, with the puzzle\'s number and nothing of your guesses.'
+      const said = (sheet: string) => [...element.querySelectorAll(`${sheet} .kept, ${sheet} .counted`)].map(line => line.textContent.trim())
+
+      open({ countsGames: false })
+      for (const sheet of ['app-daily-stats', 'app-daily-help']) {
+        expect(said(sheet)).withContext(sheet).toEqual([kept, analytics])
+        expect(element.querySelector(sheet).textContent).withContext(sheet).not.toContain('without cookies')
+      }
+      fixture.destroy()
+
+      open({ countsGames: true })
+      for (const sheet of ['app-daily-stats', 'app-daily-help'])
+        expect(said(sheet)).withContext(sheet).toEqual([kept, all, analytics])
     })
   })
 
