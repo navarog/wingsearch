@@ -1320,8 +1320,8 @@ A bonus card keeps its dialog.
     which is why a frame's height is a whole number of those,
     and a bird has up to 1.25% of the width more room than its margins,
     above and below together).
-    For every visitor that is 1.0 kB of the bundle, gzipped: 0.4 kB of heights, and 0.6 kB of code that reads them and lays the picture.
-    The boxes in the place of the heights would have been 1.8 kB, written as plainly as numbers can be.
+    For every visitor that is 0.9 kB of the bundle, gzipped: 0.4 kB of heights, and 0.5 kB of code that reads them and lays the picture.
+    The boxes in the place of the heights would have been 1.7 kB, written as plainly as numbers can be.
     The boxes are `assets/data/plate-boxes.json`,
     fetched with the credits by a visitor who has chosen the plates (`PagePlates`),
     and a plate is drawn once its credit and its box are both there;
