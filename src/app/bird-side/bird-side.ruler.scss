@@ -26,6 +26,12 @@
             font: 400 1.375rem/1 $text;
             letter-spacing: 0;
         }
+
+        // The room before the "i": a fifth of the number's size, in the text's face.
+        .tie {
+            font-size: 0.66em;
+            letter-spacing: 0;
+        }
     }
 
     .whose {

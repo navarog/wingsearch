@@ -305,7 +305,9 @@ open a dialog named after its statement with "Close" first, Tab must stay in it,
 scroll must reach its text, which never passes under "Close", and Escape must close the box and
 not the page, with the focus back on the "i". On a first visit, with the cookie question
 unanswered, the controls must take their own presses at 1280, 1000 and 390px. A picture must be
-asked for only when its place comes near, and its place must have its shape before. With
+asked for only when its place comes near, and its place must have its shape before. The part
+must ask for no font file that the same page asks for without it (the page is loaded once with
+the part's file refused), but the ones the test pins by name. With
 cookies accepted, nothing the bird side does may add a command for the analytics tag. On paper
 (`print` media) the page must be let go of its scroller, so that a printer has all of it. And a
 bird without a bird side must ask for nothing of it.

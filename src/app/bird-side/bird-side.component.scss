@@ -75,7 +75,11 @@ a {
     font-style: italic;
 }
 
+// The space that ties an "i" to its statement is set in the text's face wherever it stands. After a
+// number it stood in the title's face, which has no such space, and a browser fetched the title's
+// second face for that one sign.
 .tie {
+    font-family: $text;
     white-space: nowrap;
 }
 

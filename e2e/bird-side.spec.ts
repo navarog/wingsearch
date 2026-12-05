@@ -405,6 +405,46 @@ test('a picture of the bird side is asked for when its place comes near, and not
   }
 })
 
+// The fonts are files of the site, and a visitor pays for each. The part is set in the faces the page
+// has loaded already. A sign that a face lacks sends the browser to the next face of the list: the
+// space before the "i" of a number did that, and the title's second face (42 kB) was fetched for it.
+// What the part's own words still cost is pinned here by name.
+const FONTS_OF_ITS_OWN: Record<string, string[]> = {
+  // "⅓" in the lettering of the book's figure: this file's range holds the sign and the file does not,
+  // so a font of the device draws it (test/fonts.test.mjs pins the signs).
+  'Falco peregrinus': ['open-sans-symbols-wdth75-400-italic.woff2'],
+}
+
+test('the bird side asks for no font that the page without it does not ask for, but the pinned ones', async ({ page, guard, isMobile }) => {
+  test.skip(isMobile, 'the faces are the same on a phone')
+  const fonts = () => [...new Set(guard.requests.filter(url => /\.(woff2?|otf|ttf)$/.test(url)).map(url => url.split('/').pop()))].sort()
+  // The same page when the part's file cannot be had is the page without the part.
+  let held = false
+  guard.mayFail.push(/\/assets\/data\/bird-side\//)
+  await page.route('**/assets/data/bird-side/*.json', route => held ? route.abort() : route.continue())
+
+  for (const { id, bird, name } of BIRDS) {
+    held = true
+    guard.requests.length = 0
+    await page.goto(`card/${id}`)
+    await expect(page.locator('.card-page .sheet .card-content .title')).toHaveText(name)
+    await page.waitForLoadState('networkidle')
+    await page.evaluate(() => document.fonts.ready)
+    await expect(side(page)).toHaveCount(0)
+    const without = fonts()
+
+    held = false
+    guard.requests.length = 0
+    await open(page, id)
+    await page.waitForLoadState('networkidle')
+    await page.evaluate(() => document.fonts.ready)
+    const withIt = fonts()
+
+    expect(without.length, `${name}: the page loads fonts`).toBeGreaterThan(3)
+    expect(withIt.filter(font => !without.includes(font)), `${name}: fonts asked for by the bird side alone`).toEqual(FONTS_OF_ITS_OWN[bird] ?? [])
+  }
+})
+
 test('with the cookie question answered with Accept, the bird side tells analytics nothing', async ({ page, context, guard, baseURL }) => {
   await context.addCookies([{ name: 'consent', value: 'granted', url: baseURL }])
   const { id } = BIRDS[0]
