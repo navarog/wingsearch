@@ -1,7 +1,10 @@
 <figure class="plate">
-  <div #frame class="frame">
+  <!-- Where the pack says where its birds are, the frame has the shape of this plate's bird and the
+       picture is laid in it so that the bird fills it up to the margin (plate-frame.ts); what the
+       frame cuts off is the empty part of the picture. Its height is known from the start. -->
+  <div #frame class="frame" [style.aspect-ratio]="shape">
     @if (plate.credit && picture(); as address) {
-      <img [src]="address" [alt]="name + ': ' + credit" width="446" height="684" decoding="async">
+      <img [src]="address" [alt]="name + ': ' + credit" width="446" height="684" decoding="async" [style]="placed">
     }
   </div>
   <!-- The credit's place is there before the credit is: where the plate has a column of its own the

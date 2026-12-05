@@ -59,6 +59,11 @@ and they are why the coverage figure now includes component files.
 `src/app/bird-card/card-tiles/card-tiles.component.spec.ts` holds the tiles under that fold and the power in words as their last row,
 `src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data,
 and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page").
+`src/app/page-plate/plate-frame.spec.ts` holds the frame of that plate:
+the rule for its height,
+where the picture lies in it,
+the heights and the boxes that are written for the pack the site ships,
+and what the page is told and draws with a stand-in pack that says where its birds are.
 `search.component.spec.ts` also renders the real search template, to cover the toggle's keyboard handling.
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
 The sentence search (see "Reading a search as a sentence") has three:
@@ -149,6 +154,14 @@ every word the page hands to the translation is a row of `other` in every langua
 with the fold's line translated in all eleven and the tiles handing over no word of their own,
 and no group the worker fetches by itself reaches a plate or the plates' credits,
 and the plates' pictures are kept as a data group and not as hashed files (see "A bird's page").
+`test/plate-boxes.test.mjs` holds the two files a card's page frames its plate with to the pictures (see "The page frames the bird" under "The historical plates"):
+it reads every picture of the pack again,
+from the file's own bytes,
+and fails on a box that is not the box of its picture's drawn pixels,
+on a frame's height that is not what the rule gives for its box,
+and on a rule that the script and the page no longer share;
+and it runs `scripts/plates/plate-boxes.mjs` on a folder of three plates,
+on changed files and on files that are no plate.
 `test/plates.test.mjs` holds the historical plates together (see "The historical plates"):
 pictures,
 records,
@@ -324,7 +337,21 @@ an empty heading or a heading with nothing under it;
 then,
 with the historical plates chosen,
 the page of every card that has one,
-which also holds each plate to its shape and each credit to the room the page keeps for it.
+which also holds the frame of each plate to its bird (in the middle, up to the margin, and no taller than the bird takes) and each credit to the room the page keeps for it.
+`e2e/plate-frame.spec.ts` holds the frame of the page's plate on the build:
+that the boxes a build ships are the boxes of what a browser draws of each picture;
+that the bird fills its frame up to the margin at 1280x800,
+1000x800 and 390x844,
+for the three widest and the three narrowest birds of the pack and three between,
+by where the picture lies and by the pixels of a screenshot,
+with nothing scrolling sideways;
+that nothing in the page moves when the boxes and the credit arrive after the page is drawn,
+in either order;
+who asks for the file of boxes;
+a page whose boxes cannot be had;
+and,
+with the cookie question unanswered,
+that everything under the frame of the widest plate takes a tap at its middle at those three sizes.
 `e2e/readable-text.spec.ts` holds the page's own text to 4.5 to 1 against its ground (see "Grey text, and what switched off looks like").
 Every test also fails on an uncaught error,
 a console error,
@@ -1657,11 +1684,55 @@ A bonus card keeps its dialog.
   With one the sheet has a third column for it (1376px at most) from 1200px, and below that the plate stands at the end of the page.
   - **The answer comes in two steps, so that nothing moves.**
     At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
-    `app-page-plate` holds the picture's place at the plate's shape (446:684) and puts the `<img>` in only when the credit is there and that place comes into view:
+    `app-page-plate` holds the picture's place,
+    a frame of the shape of what the plate shows (next point),
+    and puts the `<img>` in only when the credit is there and that place comes into view:
     a picture is never shown without its credit.
     The file is the one the card above is painted with,
     so while the page's plate follows the choice it is downloaded for the card either way;
     putting the `<img>` in late would save a download only on a page that showed a plate to a visitor whose cards show silhouettes.
+  - **The frame has the shape of the bird, not of the picture.**
+    A plate's picture is the card's picture box,
+    446 by 684 pixels,
+    and the cutter lays the bird into the part of it that the card leaves free:
+    no bird is wider than 355 or taller than 340 of those pixels,
+    and the rest of the file is transparent.
+    On the card that is right; on the page the picture was drawn whole, and the bird filled between a sixth and two fifths of its frame (the Greater Roadrunner, the widest bird of the pack, a sixth).
+    So the frame takes the shape of the box around the picture's drawn pixels,
+    with a margin of 5% of the frame's width on each of the four sides,
+    and the picture is drawn larger than the frame,
+    which cuts the empty part off ([src/app/page-plate/plate-frame.ts](src/app/page-plate/plate-frame.ts) has the rule, and `placing()` there says where the picture lies).
+    A frame is never lower than half its width,
+    and never taller than the picture's own shape,
+    which is the frame every plate had:
+    a bird that is wider than the first has more room above and below,
+    and one that is narrower than the second has more room at its sides.
+    **The frame's height is in the bundle, and the boxes are a file.**
+    The page has to draw the frame at its height before any file is there, or everything under the frame would move when the height came.
+    So the heights are in the bundle,
+    one character for each plate,
+    in the order of the card ids (`src/app/page-plate/plate-frames.json`;
+    the character's code is the height in eightieths of the frame's width,
+    which is why a frame's height is a whole number of those,
+    and a bird has up to 1.25% of the width more room than its margins,
+    above and below together).
+    For every visitor that is 0.9 kB of the bundle, gzipped: 0.4 kB of heights, and 0.5 kB of code that reads them and lays the picture.
+    The boxes in the place of the heights would have been 1.5 kB (four numbers a plate, in the order of the card ids, gzipped by themselves).
+    The boxes are `assets/data/plate-boxes.json`,
+    fetched with the credits by a visitor who has chosen the plates (`PagePlates`),
+    and a plate is drawn once its credit and its box are both there;
+    where the boxes cannot be fetched the answer turns to `null` and the place is given up,
+    as for the credits.
+    A pack that does not say where its birds are (the specs' stand-in packs) has its pictures drawn whole, in the picture's shape.
+    **The picture is drawn larger than before**,
+    by a factor of 1.1 to 1.9,
+    and it has no more pixels than it had:
+    in the 270px column an eighth more CSS pixels than the file has at the most,
+    in the 320px column a third more,
+    and on a phone 358px wide half as many again.
+    The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
+    A second, larger file for the page is not built.
+    The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **Where the plate has a column of its own, the room of its credit is held too** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`).
     That column is often the tallest of the three (in English on 245 of the 357 cards the pack first had, at 1200px),
     and the credit arrives after the page is drawn,
@@ -3174,6 +3245,19 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   on the site's white ground the part reads as white,
   and on any other ground it would be a hole.
   The folder's README says how each book's plates were cut and what was seen.
+- **The page frames the bird**, and for that every picture is measured.
+  `node scripts/plates/plate-boxes.mjs` reads each picture of the pack and writes `src/assets/data/plate-boxes.json`,
+  the box around the pixels of each picture that are not fully transparent (left, top, width, height),
+  and `src/app/page-plate/plate-frames.json`,
+  the height of each plate's frame on a card's page (see "A bird's page" for the rule and for why there are two files).
+  **Run it after the import whenever a picture is added, taken out or cut again**; `--check` writes nothing, and `npm run test:data` fails until the two files are what the pictures give.
+  It needs Node and nothing else.
+  Which pixels are drawn is read from the file's own bytes by `scripts/plates/webp-alpha.mjs`,
+  a reader of the alpha of a WebP file (the container, and the lossless image that the alpha is stored as),
+  because the repository has no library that reads a WebP and the data tests run before a browser is installed.
+  `test/plate-boxes.test.mjs` reads every picture with it, and `e2e/plate-frame.spec.ts` asks a browser for the same boxes on every build, so a picture the reader reads wrongly fails there.
+  The import itself is unchanged and knows nothing of the boxes.
+  No picture is written, redrawn or changed: the box is measured, nothing else.
 - **Every value a credit shows is quoted from a fetched file.**
   The files of Wikimedia Commons,
   renditions and file pages,
@@ -3254,6 +3338,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   listed there they add a hash line each to `ngsw.json`,
   which every visitor's worker downloads (272 kB against 208 kB, measured when the pack had 414 plates).
   They are a `freshness` data group instead, cached as they are seen (up to 800 entries, 180 days) and served from that cache when the network has not answered within 4 s.
+  The file of boxes is a file of the lazy group, like the file of credits: one line of `ngsw.json`, fetched for nobody ahead of time and kept once a visit has asked for it (`test/plate-boxes.test.mjs`).
 - **The strings** are in `scripts/plates/strings.json`.
   `scripts/plates/add-strings.py` adds the missing ones to the template's `Other` sheet,
   runs `sync-i18n-sheets.py`,
@@ -3296,14 +3381,19 @@ and write nothing in the tree:
 `extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index,
 `species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request,
 `docs-lines.test.mjs` runs `docs/sentence-lines.mjs` on this file and `e2e/README.md`,
-and `plates.test.mjs` runs `plates/import-plates.py`,
+`plates.test.mjs` runs `plates/import-plates.py`,
 plain Python with no package to install,
-on the committed record and on changed copies in a temp folder);
+on the committed record and on changed copies in a temp folder,
+and `plate-boxes.test.mjs` runs `plates/plate-boxes.mjs`,
+which needs Node and nothing else,
+on the committed pictures and on copies in a temp folder);
 the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app,
-with one addition:
+with two additions:
 the two scripts in `fonts/` make three font files,
 which are committed too:
-the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site").
+the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site");
+and `plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/app/page-plate/plate-frames.json`,
+which is part of the bundle (see "A bird's page").
 
 Source spreadsheets in [scripts/transform/](scripts/transform/),
 transformed by Jupyter notebooks that **write straight into `src/assets/data/`** (there is no `scripts/generated/` step, whatever old docs say):
