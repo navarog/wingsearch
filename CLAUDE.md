@@ -242,7 +242,8 @@ the rules question page (a question shows its ruling with the card link and the 
 a shared link,
 the two ways of saying nothing fits,
 the page of a card the question names,
-the line above the results waiting for the typing to rest,
+the line above the results waiting for the typing to rest and moving nothing under it when it speaks,
+a result pressed straight after the last letter,
 Back and close from a result's card with the question and the reader's place kept,
 the keyboard,
 and the card search before,
@@ -1198,22 +1199,63 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   on leaving the box,
   on a touch of the results,
   on an example and on a question from the address.
-  While a letter is newer than that the line has the class `waiting`: out of sight by `opacity`, with its words and its room kept, so nothing is announced and the rulings under it do not move.
+  While a letter is newer than that the line has the class `waiting`: out of sight by `opacity`, with its words kept, so nothing is announced.
   `e2e/rules-question.spec.ts` types a question letter by letter and requires every change of the sentence and of the bar to come 350 ms or more after a letter.
-  **Known, and not mended: a press on a result within 0.4 s of the last letter can miss its link.**
-  A press on a result is a rest, and the results move at every rest that changes the line's height.
-  Before a question's first rest the line has no words and takes no room; the rest brings it, and the results move down by the whole line (58px at 1280x800, 100px at 390x844).
-  At a later rest they move by one line of text (21px) when the line's sentence is longer or shorter than at the rest before:
-  while letters are typed the line keeps the old sentence's room,
-  and the rest puts the new sentence in.
-  Either way the link can be gone from under the pointer before the press ends.
-  With a mouse nothing opens then, because the click goes to the nearest element that holds both ends of the press, which is not the link; the next press opens the card.
-  A tap is placed where the finger lifts,
-  so a finger opens what has come under it,
-  which can be another card or a ruling's source in a new tab (measured with the touch Chromium emulates at 390x844; not on a phone, and not in Safari, which may place such a tap differently).
-  The browser test of a result followed straight after the last letter therefore lets the question rest once before its last word,
-  on words for which the line is as tall as for the whole question,
+- **The line's place has one height whatever the line says, so nothing under it moves when the typing rests.**
+  A press on a result is a rest, and the page draws what the rest changed in the next frame, while the press is still held.
+  The line used to take the room of its words:
+  none before a question's first rest,
+  which then moved the results down by the whole line (58px at 1280x800, 100px at 390x844, 121px at 320px wide),
+  and a line of text more or less (21px) at a later rest whose sentence was longer or shorter than the one before.
+  A result pressed within 0.4 s of the last letter was therefore gone from under the pointer before the press ended:
+  with a mouse nothing opened,
+  and a finger opened what had come under it,
+  which was another card,
+  a ruling's source in a new tab,
+  or nothing.
+  Now `.finder-line` is a grid of one cell that holds the line and,
+  out of sight,
+  every line the page can say (`EVERY_LINE` in the component, drawn as `.finder-room`: `visibility: hidden`, `aria-hidden`),
+  so the browser makes the cell as tall as the tallest of them at the width in use:
+  58px at 768,
+  1280 and 1920px wide,
+  100px at 390px,
+  121px at 320px.
+  No height is written anywhere, so a wider or narrower dialog, or another font, needs nothing.
+  A line shorter than its place stands in the middle of it (`align-content: center`;
+  a browser from before early 2024 does not know that for a paragraph and leaves the words at the top of the same place,
+  which was not tried in one).
+  The place is there from the first letter in the box (`.held`),
+  while the line itself is still out of sight,
+  and is given up at once when the box is emptied:
+  the line keeps its last words until the empty box has rested,
+  and with their room kept the examples moved up at that rest,
+  from under a press on one of them.
+  **A sentence the line can say has to come from `lineFor()` and be one of `EVERY_LINE`**,
+  or the place is not tall enough for it and the results move again when it is said;
+  `ruling-finder.component.spec.ts` asks every question of the fixture word by word and fails on a line that is not among them,
+  and holds the hidden lines to the letters and the box of the line itself.
+  What the room costs: a page whose line is shorter than the tallest begins lower than it did.
+  At 390x844 the first ruling of a question no ruling is close to is 21px lower and the page of a named card 42px lower;
+  at 1280x800 only the page of a named card moved,
+  by 21px;
+  a page of close rulings is where it was at both sizes (pages of three, five and ten were measured).
+  And while a question's first words are typed the rulings are already where they will stand, 100px lower at 390x844 than they used to be until the rest.
+  `e2e/rules-question.spec.ts` presses a result straight after the last letter with a press that is held 60 ms,
+  a mouse at 1280x800 and a finger at 390x844,
+  on a question that has not rested,
+  on one that rested on its first two words and on one that rested before its last word,
   and checks on the way back that the link is where it was pressed.
+  It holds the page's clock for that, so that the press comes before the 400 ms are over however slow the machine is: a press that comes after them is no rest, and shows nothing.
+  A second test looks at the page at every change and every frame while questions are typed,
+  rested and emptied,
+  at 320,
+  390,
+  768,
+  1280 and 1920px wide,
+  and requires one place each for the first ruling of a list,
+  for where the results begin and for the examples.
+  The touch is the one Chromium emulates: none of this was tried on a phone, or in another browser (Safari may place a tap differently).
 - **The address is brought up to date when the box is left** (`blur`), and when the results are touched (`pointerdown`: a phone can leave the cursor in the box when a link is tapped).
   A result followed inside the 400 ms would otherwise leave the old address behind it, and that entry is where Back and closing the card return to.
 - **The reader's place survives a card.**
