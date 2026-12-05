@@ -1,0 +1,720 @@
+import { BrowserContext, Page } from '@playwright/test'
+import { test, expect, expectPath, pressesMissed, searchBox, birdTile, openFilters } from './fixtures'
+import { events, leave, visitor } from './analytics-stand-in'
+import { flatPicture } from './made-up-plate.mjs'
+import { type Shift, watchThePage } from './page-watch'
+
+// The "Fan art" part of a bird's page (src/app/fan-art). Every bird's and every hummingbird's page
+// has it, at one place, under one heading: Robbie's drawing where he has drawn the bird, the
+// pictures players sent, what the Fan Art Pack adds to the card, or the sentence that there is
+// nothing yet; and last, always, the way to send a picture.
+//
+// The players' pack is empty, so a player's picture here is made up: the test answers the request
+// for the file of records and for the picture itself, with a record of somebody who does not exist
+// and a picture of one flat colour that is made when the test asks for it. Neither is a file.
+// No test follows the link to the form: every request that leaves the site is refused (fixtures.ts).
+
+interface Card { id: number, name: string }
+// Robbie has drawn it. The Fan Art Pack has no card of it; the historical plates have one.
+const REDSTART: Card = { id: 10, name: 'American Redstart' }
+// A card of the Fan Art Pack whose beak faces the other way, and nothing else. An apostrophe in the name.
+const BOOBY: Card = { id: 263, name: 'Abbott\'s Booby' }
+// The bird that gets the made-up player's picture. A letter outside the plain Latin ones; a plate.
+const KERERU: Card = { id: 300, name: 'Kererū' }
+// Nothing: no drawing, no card in the pack, no plate.
+const WIGEON: Card = { id: 618, name: 'Chiloé Wigeon' }
+// Robbie's drawing, a card in the pack and a plate: with a made-up picture, every kind of thing at once.
+const WOODPECKER: Card = { id: 2, name: 'Acorn Woodpecker' }
+const WOODSTAR: Card = { id: 2000, name: 'Amethyst Woodstar' }
+const ANATOMIST: Card = { id: 1000, name: 'Anatomist' }
+
+const FORM = 'https://github.com/navarog/wingsearch/issues/new'
+const NOTE = 'You need a GitHub account. The picture must be your own work and not made with AI.'
+const ROBBIE_CREDIT = 'Drawn by Robbie with the help from nightpool'
+
+// ---- a made-up picture of a player ----
+
+const FILE = /\/assets\/data\/community-art\.json$/
+const PICTURE = /\/assets\/cards\/birds-community\/\d+\.webp$/
+type Made = Record<string, string | number | undefined>
+const record = (card: Card, more: Made = {}): Made => ({
+  bird: card.name, scientific: 'Made up', name: 'Jane Example', link: 'https://example.org/jane', licence: 'CC-BY-4.0',
+  date: '2026-12-01', issue: 12, changes: 'resized, WebP', sha256: '0'.repeat(64), ...more,
+})
+/** Answers the page's requests for the players' records and pictures with made-up ones, by card id. */
+async function players(page: Page, pictures: Record<number, Made>) {
+  await page.route(FILE, route => route.fulfill({ json: { about: 'made up for a test', pictures } }))
+  // The size the import stores a player's picture at, in one colour.
+  await page.route(PICTURE, route => route.fulfill({ contentType: 'image/webp', body: flatPicture(680, 1020, [91, 127, 154, 255]) }))
+}
+
+// ---- the page ----
+
+const dialog = (page: Page) => page.getByRole('dialog')
+const scroller = (page: Page) => page.locator('.card-page')
+const sheet = (page: Page) => page.locator('.card-page .sheet')
+const part = (page: Page) => page.locator('.card-page .sheet > app-fan-art')
+/** The picture the card at the top of the page is painted with, as the address in its style. */
+const cardArt = (page: Page) => sheet(page).locator('.card-content .content-wrapper').first()
+  .evaluate((el: HTMLElement) => /assets\/cards\/[^"')]+/.exec(el.style.backgroundImage)?.[0])
+
+/** A visitor who has answered the cookie question, with whatever else they have stored. */
+const returning = (context: BrowserContext, baseURL: string, more: Record<string, string> = {}) =>
+  context.addCookies(Object.entries({ consent: 'denied', ...more }).map(([name, value]) => ({ name, value, url: baseURL })))
+
+/** The card's page is open and shows what it holds. */
+async function shown(page: Page, card: Card) {
+  await expectPath(page, `card/${card.id}`)
+  await expect(sheet(page).locator('.card-content .title')).toHaveText(card.name)
+  await expect(sheet(page).locator('.rail.links-pending')).toHaveCount(0)
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+  await page.evaluate(() => document.fonts.ready)
+}
+
+async function open(page: Page, card: Card) {
+  await page.goto(`card/${card.id}`)
+  await shown(page, card)
+}
+
+/** Brings the part on screen, as a reader scrolls to it, and waits for its pictures: they are asked for when they come near. */
+async function reach(page: Page) {
+  await part(page).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }))
+  await expect.poll(() => part(page).locator('img').evaluateAll((all: HTMLImageElement[]) =>
+    all.every(picture => picture.complete && picture.naturalWidth > 0)), { message: 'the part\'s pictures have arrived' }).toBe(true)
+}
+
+/**
+ * The part as it is drawn: what it holds, its pictures and its links, and where everything in it
+ * stands, counted from the part's own corner. A box as wide as the part is written as that, because
+ * the part is as wide as the sheet, and the sheet is wider on a page that has a plate beside it.
+ */
+const drawn = (page: Page) => part(page).evaluate(el => {
+  const corner = el.getBoundingClientRect()
+  const tenth = (n: number) => Math.round(n * 10) / 10
+  return {
+    html: el.innerHTML,
+    text: (el as HTMLElement).innerText.replace(/\s+/g, ' ').trim(),
+    pictures: Array.from(el.querySelectorAll('img:not(.icon-image)')).map((picture: HTMLImageElement) => ({
+      src: picture.getAttribute('src'), alt: picture.alt, file: `${picture.naturalWidth}x${picture.naturalHeight}`,
+      width: tenth(picture.getBoundingClientRect().width), height: tenth(picture.getBoundingClientRect().height),
+    })),
+    links: Array.from(el.querySelectorAll('a')).map(link => ({
+      says: link.textContent.trim(), href: link.getAttribute('href'), target: link.target, rel: link.rel,
+    })),
+    places: Array.from(el.querySelectorAll('*')).map(inside => {
+      const box = inside.getBoundingClientRect()
+      const wide = Math.abs(box.width - corner.width) < 0.5 ? 'as wide as the part' : tenth(box.width)
+      return `${inside.tagName.toLowerCase()}.${inside.getAttribute('class') ?? ''} `
+        + `${tenth(box.left - corner.left)},${tenth(box.top - corner.top)} ${wide} x ${tenth(box.height)}`
+    }),
+  }
+})
+
+/** What the part's `<section>` holds, in order: the class of each thing under the heading. */
+const order = (page: Page) => part(page).locator('section > *').evaluateAll(all => all.map(el => el.className || el.tagName))
+
+/** The link to the form, taken apart: the page, the names of its parameters in their order, and each value as the form reads it. */
+const submit = (page: Page) => part(page).locator('.submit a')
+const formLink = async (page: Page) => {
+  const href = await submit(page).getAttribute('href')
+  const url = new URL(href)
+  return { href, page: url.origin + url.pathname, names: [...url.searchParams.keys()], ...Object.fromEntries(url.searchParams), hash: url.hash }
+}
+
+// ---- four birds, each with "Bird display" on the silhouettes and on another choice ----
+
+// What each of the four has, and what its card is painted with under each choice. The part is the
+// same under all three: the choice is about the cards.
+const FOUR: { card: Card, what: string, made?: boolean, order: string[], art: Record<string, string>, expects: (page: Page) => Promise<void> }[] = [
+  {
+    card: REDSTART, what: 'a bird Robbie has drawn',
+    order: ['H2', 'pictures', 'submit', 'submit-note'],
+    art: { silhouette: 'assets/cards/birds/10.webp', robbie: 'assets/cards/birds-robbie/10.webp', plates: 'assets/cards/birds-plates/10.webp' },
+    expects: async page => {
+      const { pictures, links, text } = await drawn(page)
+      expect(pictures).toEqual([expect.objectContaining({
+        src: 'assets/cards/birds-robbie/10.webp', alt: 'American Redstart, fan art by Robbie', file: '671x1028' })])
+      await expect(part(page).locator('figcaption')).toHaveText(ROBBIE_CREDIT)
+      expect(links[0]).toEqual({ says: 'nightpool', href: 'https://github.com/nightpool', target: '_blank', rel: 'noopener noreferrer' })
+      expect(text).not.toContain('No fan art')
+    },
+  },
+  {
+    card: BOOBY, what: 'a bird of the Fan Art Pack',
+    order: ['H2', 'fan-art', 'submit', 'submit-note'],
+    art: { silhouette: 'assets/cards/birds/263.webp', robbie: 'assets/cards/birds/263.webp', plates: 'assets/cards/birds/263.webp' },
+    expects: async page => {
+      const { pictures, text } = await drawn(page)
+      // The site has no picture of the pack's card.
+      expect(pictures).toEqual([])
+      await expect(part(page).locator('.fan-art h3')).toHaveText('Fan Art Pack')
+      await expect(part(page).locator('.fan-art-flavor')).toHaveText('Kasey cut this Abbott\'s Booby from construction paper and toilet paper.')
+      await expect(part(page).locator('.fan-art-beak .direction')).toHaveText([/^Fan Art card/, /^Regular card/])
+      await expect(part(page).locator('.fan-art-beak .direction img')).toHaveCount(2)
+      await expect(part(page).locator('.fan-art-beak-note')).toHaveText('The beak filter uses the regular card.')
+      expect(text).not.toContain('No fan art')
+    },
+  },
+  {
+    card: KERERU, what: 'a bird with a player\'s picture (made up)', made: true,
+    order: ['H2', 'pictures', 'submit', 'submit-note'],
+    art: { silhouette: 'assets/cards/birds/300.webp', robbie: 'assets/cards/birds/300.webp', plates: 'assets/cards/birds-plates/300.webp' },
+    expects: async page => {
+      const { pictures, links, text } = await drawn(page)
+      expect(pictures).toEqual([expect.objectContaining({
+        src: 'assets/cards/birds-community/300.webp', alt: 'Kererū, fan art by Jane Example', file: '680x1020' })])
+      await expect(part(page).locator('figcaption .by')).toHaveText('By Jane Example')
+      await expect(part(page).locator('figcaption .terms')).toHaveText('CC BY 4.0 · adapted to fit the card')
+      expect(links.slice(0, 2)).toEqual([
+        { says: 'Jane Example', href: 'https://example.org/jane', target: '_blank', rel: 'noopener noreferrer nofollow ugc' },
+        { says: 'CC BY 4.0', href: 'https://creativecommons.org/licenses/by/4.0/', target: '_blank', rel: 'noopener noreferrer license' },
+      ])
+      expect(text).not.toContain('No fan art')
+    },
+  },
+  {
+    card: WIGEON, what: 'a bird with nothing',
+    order: ['H2', 'none', 'submit', 'submit-note'],
+    art: { silhouette: 'assets/cards/birds/618.webp', robbie: 'assets/cards/birds/618.webp', plates: 'assets/cards/birds/618.webp' },
+    expects: async page => {
+      expect((await drawn(page)).pictures).toEqual([])
+      await expect(part(page).locator('.none')).toHaveText('No fan art for this bird yet.')
+    },
+  },
+]
+
+for (const { card, what, made, order: parts, art, expects } of FOUR) {
+  test(`${what}, ${card.name}: the part holds what the bird has, and is the same whatever "Bird display" is set to`,
+    async ({ page, context, baseURL }) => {
+      if (made) await players(page, { [card.id]: record(card) })
+      const under: Record<string, Awaited<ReturnType<typeof drawn>>> = {}
+      for (const choice of ['silhouette', 'robbie', 'plates']) {
+        await context.clearCookies()
+        await returning(context, baseURL, choice === 'silhouette' ? {} : { assetPack: choice })
+        await open(page, card)
+        // The choice is in force: the card at the top is painted with the chosen pack's picture where the pack has one.
+        expect(await cardArt(page), `the card's picture with ${choice} chosen`).toBe(art[choice])
+        // One part, under one heading that is a heading of the page's outline, with the way to send a picture last.
+        await expect(part(page)).toHaveCount(1)
+        await expect(part(page).getByRole('heading', { level: 2 })).toHaveText('Fan art')
+        expect(await order(page)).toEqual(parts)
+        await reach(page)
+        await expects(page)
+        await expect(submit(page)).toHaveText('Submit your art')
+        await expect(part(page).locator('.submit-note')).toHaveText(NOTE)
+        under[choice] = await drawn(page)
+      }
+      for (const choice of ['robbie', 'plates']) {
+        expect(under[choice].html, `what the part holds with ${choice} chosen`).toBe(under.silhouette.html)
+        expect(under[choice].pictures, `the part's pictures with ${choice} chosen`).toEqual(under.silhouette.pictures)
+        expect(under[choice].links, `the part's links with ${choice} chosen`).toEqual(under.silhouette.links)
+        expect(under[choice].places, `where everything in the part stands with ${choice} chosen`).toEqual(under.silhouette.places)
+      }
+    })
+}
+
+test('the part stays as it is when the choice is changed in the "Bird display" list during a visit', async ({ page, context, baseURL }) => {
+  await returning(context, baseURL)
+  // From the list, by the card's tile, as a visitor opens a card.
+  const visit = async () => {
+    await searchBox(page).fill(REDSTART.name)
+    await expect(birdTile(page, REDSTART.name)).toHaveCount(1)
+    await birdTile(page, REDSTART.name).click()
+    await shown(page, REDSTART)
+    await reach(page)
+    const seen = { art: await cardArt(page), part: await drawn(page) }
+    await page.goBack()
+    await expect(dialog(page)).toHaveCount(0)
+    return seen
+  }
+  await page.goto('')
+  const before = await visit()
+  expect(before.art).toBe('assets/cards/birds/10.webp')
+
+  await searchBox(page).fill('images')
+  await openFilters(page)
+  await page.locator('.assetPack-select mat-select').click()
+  await expect(page.getByRole('option', { name: 'Robbie\'s birds', exact: true })).toHaveCount(1)
+  await page.getByRole('option', { name: 'Robbie\'s birds', exact: true }).click()
+  const note = dialog(page).filter({ hasText: 'You just selected a hidden asset pack!' })
+  await expect(note.getByRole('button', { name: 'Close' })).toHaveCount(1)
+  await note.getByRole('button', { name: 'Close' }).click()
+  await expect(note).toHaveCount(0)
+
+  const after = await visit()
+  expect(after.art, 'the card follows the choice').toBe('assets/cards/birds-robbie/10.webp')
+  expect(after.part, 'the part does not').toEqual(before.part)
+})
+
+// ---- every kind of card ----
+
+test('a bird with a drawing, a player\'s picture and a card in the pack has them in that order, and several pictures stand in one row',
+  async ({ page, context, baseURL, isMobile }) => {
+    await returning(context, baseURL)
+    await players(page, { [WOODPECKER.id]: record(WOODPECKER) })
+    await open(page, WOODPECKER)
+    expect(await order(page)).toEqual(['H2', 'pictures', 'fan-art', 'submit', 'submit-note'])
+    await reach(page)
+    const { pictures } = await drawn(page)
+    expect(pictures.map(picture => picture.src)).toEqual(['assets/cards/birds-robbie/2.webp', 'assets/cards/birds-community/2.webp'])
+    await expect(part(page).locator('figcaption .by')).toHaveText([ROBBIE_CREDIT, 'By Jane Example'])
+    await expect(part(page).locator('.fan-art h3')).toHaveText('Fan Art Pack')
+    // Each picture in a place of its own shape, no wider than 220px and no wider than the page's column.
+    const column = (await part(page).boundingBox()).width
+    const frames = await part(page).locator('.frame').evaluateAll(all => all.map(el => el.getBoundingClientRect().toJSON()))
+    expect(frames).toHaveLength(2)
+    for (const [i, frame] of frames.entries()) {
+      expect(frame.width).toBeLessThanOrEqual(Math.min(220, column) + 0.5)
+      expect(frame.height / frame.width, 'the place has the shape of the picture\'s file').toBeCloseTo([1028 / 671, 1020 / 680][i], 1)
+    }
+    // Side by side where the row has room for two, which a phone 390px wide does not have.
+    if (!isMobile) expect(Math.abs(frames[0].top - frames[1].top)).toBeLessThan(1)
+    expect(frames[1].left >= frames[0].right || frames[1].top >= frames[0].bottom, 'the two places do not lie on each other').toBe(true)
+  })
+
+test('a hummingbird card\'s page has the part too, and a bonus card has none', async ({ page, context, baseURL }) => {
+  await returning(context, baseURL)
+  await open(page, WOODSTAR)
+  await expect(part(page).getByRole('heading', { level: 2 })).toHaveText('Fan art')
+  expect(await order(page)).toEqual(['H2', 'none', 'submit', 'submit-note'])
+  expect(await formLink(page)).toMatchObject({ title: 'Bird art: Amethyst Woodstar', bird: 'Amethyst Woodstar', card: '2000' })
+
+  await page.goto(`card/${ANATOMIST.id}`)
+  await expect(dialog(page)).toHaveAccessibleName(ANATOMIST.name)
+  await expect(page.locator('app-fan-art')).toHaveCount(0)
+  await expect(dialog(page)).not.toContainText('Submit your art')
+})
+
+test('a player\'s name is shown as the text it is, and without a link where the record has none', async ({ page, context, baseURL }) => {
+  await returning(context, baseURL)
+  const name = '<b>Jane</b> [seed] <img src=x onerror=alert(1)> & {artist}'
+  await players(page, { [WIGEON.id]: record(WIGEON, { name, link: undefined, licence: 'CC0-1.0' }) })
+  await open(page, WIGEON)
+  await reach(page)
+  await expect(part(page).locator('figcaption .by')).toHaveText(`By ${name}`)
+  await expect(part(page).locator('figcaption .by a, figcaption b, figcaption img')).toHaveCount(0)
+  await expect(part(page).locator('figcaption .terms')).toHaveText('CC0 1.0 · adapted to fit the card')
+  expect((await drawn(page)).pictures[0].alt).toBe(`Chiloé Wigeon, fan art by ${name}`)
+})
+
+// ---- the way to send a picture ----
+
+test('the link opens the site\'s issue form with the bird\'s English name and the card\'s id, and nothing of the visitor',
+  async ({ page, context, baseURL }) => {
+    await returning(context, baseURL)
+    // A name with an apostrophe.
+    await open(page, BOOBY)
+    expect(await formLink(page)).toEqual({
+      href: `${FORM}?template=bird-art.yml&title=Bird%20art%3A%20Abbott%27s%20Booby&bird=Abbott%27s%20Booby&card=263`,
+      page: FORM, names: ['template', 'title', 'bird', 'card'],
+      template: 'bird-art.yml', title: 'Bird art: Abbott\'s Booby', bird: 'Abbott\'s Booby', card: '263', hash: '',
+    })
+    expect(decodeURIComponent((await formLink(page)).href)).toBe(`${FORM}?template=bird-art.yml&title=Bird art: Abbott's Booby&bird=Abbott's Booby&card=263`)
+    // It opens in a tab of its own, tells the form's site nothing of this page, and says to a screen reader where it leads.
+    await expect(submit(page)).toHaveAttribute('target', '_blank')
+    expect((await submit(page).getAttribute('rel')).split(' ')).toEqual(expect.arrayContaining(['noopener', 'noreferrer']))
+    await expect(submit(page)).toHaveAccessibleName('Submit your art (opens GitHub in a new tab)')
+    await expect(part(page).getByRole('link', { name: /GitHub/ })).toHaveCount(1)
+    // Under it, the one small line.
+    await expect(part(page).locator('.submit + .submit-note')).toHaveText(NOTE)
+
+    // Names with a letter outside the plain Latin ones.
+    await open(page, KERERU)
+    expect(await formLink(page)).toMatchObject({
+      href: `${FORM}?template=bird-art.yml&title=Bird%20art%3A%20Kerer%C5%AB&bird=Kerer%C5%AB&card=300`,
+      title: 'Bird art: Kererū', bird: 'Kererū', card: '300',
+    })
+    await open(page, WIGEON)
+    expect(decodeURIComponent((await formLink(page)).href)).toBe(`${FORM}?template=bird-art.yml&title=Bird art: Chiloé Wigeon&bird=Chiloé Wigeon&card=618`)
+  })
+
+test('the link is the same in another language, from a filtered list and with another pack chosen', async ({ page, context, baseURL }) => {
+  await returning(context, baseURL, { language: 'de', assetPack: 'plates' })
+  await page.goto(`card/${WOODPECKER.id}?find=specht&habitat=forest&lang=de`)
+  // The page is in German once the language file is there: the card then carries its German name.
+  await expect(sheet(page).locator('.card-content .title')).toHaveText('Eichelspecht')
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+  expect(await formLink(page)).toEqual({
+    href: `${FORM}?template=bird-art.yml&title=Bird%20art%3A%20Acorn%20Woodpecker&bird=Acorn%20Woodpecker&card=2`,
+    page: FORM, names: ['template', 'title', 'bird', 'card'],
+    template: 'bird-art.yml', title: 'Bird art: Acorn Woodpecker', bird: 'Acorn Woodpecker', card: '2', hash: '',
+  })
+  // The picture's text is for the reader, and names the bird as their card does.
+  await reach(page)
+  expect((await drawn(page)).pictures[0].alt).toBe('Eichelspecht, fan art by Robbie')
+})
+
+// The link leaves the site, and the site counts nothing for it: no event when it is pressed, and
+// nothing new in what a page view says. Pressed here with the press kept from going anywhere.
+test('pressing the links of the part tells Analytics nothing', async ({ browser, baseURL }) => {
+  const told = await visitor(browser, baseURL, 'granted')
+  const { page } = told
+  await players(page, { [WOODPECKER.id]: record(WOODPECKER) })
+  await open(page, WOODPECKER)
+  await expect.poll(() => events(told)).toEqual(['page_view'])
+  await reach(page)
+
+  // Whatever listens on a link hears the press; the browser is kept from following it.
+  await page.evaluate(() => addEventListener('click', event => {
+    if ((event.target as Element).closest('app-fan-art a')) event.preventDefault()
+  }))
+  const links = part(page).locator('a')
+  await expect(links).toHaveCount(4)
+  for (const link of await links.all()) await link.click()
+  // An event the site sends is with the stand-in in the same task as the press. This waits all the same.
+  await page.waitForTimeout(500)
+  expect(events(told), 'what Analytics was told of').toEqual(['page_view'])
+  expect(told.hits.map(hit => [...hit.keys()].filter(key => key.startsWith('ep')).join()), 'parameters of the page view').toEqual([''])
+  // Nothing of the part is in what was sent: not the form, not a player's name.
+  expect(told.attempts.filter(url => /github|issues|Jane|bird-art/i.test(url))).toEqual([])
+  expect(page.context().pages()).toHaveLength(1)
+  await leave(told)
+})
+
+// ---- a first visit ----
+
+// With the cookie question unanswered. The question stands in the list, behind the page of a card,
+// and the part's links are controls like any other: each has to take a press at its middle and just
+// inside both ends.
+for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
+  test(`on a first visit at ${width}x${height} every link of the part takes its own presses`, async ({ page, isMobile }) => {
+    test.skip(isMobile !== (width === 390), 'this size is the other project\'s')
+    await page.setViewportSize({ width, height })
+    await players(page, { [WOODPECKER.id]: record(WOODPECKER) })
+    await open(page, WOODPECKER)
+    // The question is unanswered: it stands in the list, which a screen reader is not shown while a page is open.
+    await expect(page.getByRole('button', { name: 'Accept', includeHidden: true })).toHaveCount(1)
+    await reach(page)
+    await expect(part(page).locator('a')).toHaveCount(4)
+    const { tried, missed } = await pressesMissed(page, '.card-page app-fan-art a')
+    expect(missed).toEqual([])
+    expect(tried).toBe(12)
+    // Tall enough for a finger where a finger presses it.
+    const link = await submit(page).boundingBox()
+    expect(link.height).toBeGreaterThanOrEqual(44)
+  })
+}
+
+// ---- nothing lies over anything, and the page's parts keep their order ----
+
+/**
+ * What is wrong with where things stand on the open page: the parts of the sheet out of their
+ * order or on each other, anything of the "Fan art" part on anything else of it or reaching out of
+ * it, a picture's place that is not the picture's shape, a text cut off, the page scrolling sideways.
+ */
+const misplaced = (page: Page, expected: string[]) => page.evaluate(expected => {
+  const found: string[] = []
+  const paper = document.querySelector('.card-page .sheet')
+  const scroller = document.querySelector('.card-page')
+  const box = (el: Element) => el.getBoundingClientRect()
+  const name = (el: Element) => `${el.tagName.toLowerCase()}${el.className && typeof el.className === 'string' ? '.' + el.className.trim().split(/\s+/).join('.') : ''}`
+  const overlap = (a: DOMRect, b: DOMRect) => Math.min(a.right, b.right) - Math.max(a.left, b.left) > 0.5
+    && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 0.5
+
+  if (scroller.scrollWidth > scroller.clientWidth) found.push(`the page is ${scroller.scrollWidth}px wide in ${scroller.clientWidth}px`)
+  if (document.documentElement.scrollWidth > innerWidth) found.push('the window scrolls sideways')
+
+  // The parts of the sheet: in the page's order, none on another.
+  const parts = Array.from(paper.children).filter(el => box(el).height > 0)
+  const names = parts.map(el => el.tagName === 'APP-FAN-ART' ? 'fan art' : el.classList[0])
+  if (names.join() !== expected.join()) found.push(`the parts are ${names.join(', ')}; expected ${expected.join(', ')}`)
+  parts.forEach((a, i) => parts.slice(i + 1).forEach(b => {
+    if (overlap(box(a), box(b))) found.push(`${name(a)} lies on ${name(b)}`)
+  }))
+  // A part that is as wide as the sheet begins where the one before it ends, or lower.
+  const full = parts.filter(el => box(el).width > box(paper).width * 0.8)
+  full.forEach((el, i) => {
+    if (i && box(el).top < box(full[i - 1]).bottom - 0.5) found.push(`${name(el)} begins above the end of ${name(full[i - 1])}`)
+  })
+
+  const art = paper.querySelector(':scope > app-fan-art')
+  if (!art) return [...found, 'the page has no "Fan art" part']
+  const frame = box(art)
+  if (frame.left < box(paper).left - 0.5 || frame.right > box(paper).right + 0.5) found.push('the part reaches out of the sheet')
+  // Everything in the part is inside it.
+  for (const el of art.querySelectorAll('*')) {
+    const at = box(el)
+    if (!at.width && !at.height) continue
+    if (at.left < frame.left - 1 || at.right > frame.right + 1 || at.top < frame.top - 1 || at.bottom > frame.bottom + 1)
+      found.push(`${name(el)} reaches out of the part`)
+    // A box that holds text shows all of it.
+    if (el.scrollWidth > el.clientWidth + 1 && getComputedStyle(el).overflowX !== 'visible') found.push(`${name(el)} cuts its text off`)
+  }
+  // The things of the part, one under the other; the pictures of a row beside or under each other.
+  const things = Array.from(art.querySelectorAll('section > h2, .pictures > li, section > .fan-art, section > .none, section > .submit, section > .submit-note'))
+  things.forEach((a, i) => things.slice(i + 1).forEach(b => {
+    if (overlap(box(a), box(b))) found.push(`${name(a)} lies on ${name(b)}`)
+    if (!(a.tagName === 'LI' && b.tagName === 'LI') && box(b).top < box(a).bottom - 0.5) found.push(`${name(b)} begins above the end of ${name(a)}`)
+  }))
+  // A picture: in a place of its own shape, with its credit under it and nothing of the credit on anything else of it.
+  for (const piece of art.querySelectorAll('.piece')) {
+    const place = box(piece.querySelector('.frame'))
+    const picture = piece.querySelector('img')
+    const credit = piece.querySelector('figcaption')
+    if (place.width > 220.5) found.push(`a picture's place is ${place.width}px wide`)
+    if (picture && Math.abs(place.height / place.width - picture.naturalHeight / picture.naturalWidth) > 0.02)
+      found.push('a picture\'s place is not the picture\'s shape')
+    if (box(credit).top < place.bottom - 0.5) found.push('a credit lies on its picture')
+    const lines = Array.from(credit.children)
+    lines.forEach((a, i) => lines.slice(i + 1).forEach(b => { if (overlap(box(a), box(b))) found.push('two lines of a credit lie on each other') }))
+    if (!credit.textContent.trim()) found.push('a picture without a credit')
+  }
+  // What the Fan Art Pack adds: its lines one under the other.
+  const lines = Array.from(art.querySelectorAll('.fan-art > *'))
+  lines.forEach((a, i) => lines.slice(i + 1).forEach(b => { if (overlap(box(a), box(b))) found.push(`${name(a)} lies on ${name(b)}`) }))
+  return found
+}, expected)
+
+/**
+ * What a press on each link of the part would hit instead of it, line by line: a long name runs
+ * over several lines, and the box around all of them holds room that is not the link's. Tried at
+ * the middle of each line of the link and just inside both of its ends.
+ */
+const linePressesMissed = (page: Page): Promise<{ tried: number, missed: string[] }> => page.evaluate(() => {
+  const missed: string[] = []
+  let tried = 0
+  for (const link of Array.from(document.querySelectorAll('.card-page app-fan-art a'))) {
+    link.scrollIntoView({ block: 'center', behavior: 'instant' })
+    for (const line of Array.from(link.getClientRects()).filter(rect => rect.width > 8 && rect.height > 0)) {
+      const y = line.top + line.height / 2
+      for (const x of [line.left + line.width / 2, line.left + 4, line.right - 4]) {
+        tried++
+        const hit = document.elementFromPoint(x, y)
+        if (!hit || !link.contains(hit))
+          missed.push(`"${link.textContent.trim().slice(0, 30)}" at ${Math.round(x)}, ${Math.round(y)} would hit `
+            + (hit ? `<${hit.tagName.toLowerCase()} class="${hit.className}">` : 'nothing'))
+      }
+    }
+  }
+  return { tried, missed }
+})
+
+// The parts a bird's page has, in the page's order, and a hummingbird's. With the plates chosen the
+// plate is one part more, after the fan art.
+const BIRD_PARTS = ['rail', 'head', 'how', 'bonus', 'rulings', 'fan art']
+const HUMMINGBIRD_PARTS = ['rail', 'head', 'bonus', 'fan art']
+// A name of the longest kind the import takes, in one word: it has to break inside the picture's width.
+const LONG = { name: `${'Wilhelmina'.repeat(4)} ${'Featherstonehaugh'.repeat(3)}`.slice(0, 80), link: 'https://example.org/a-long-name' }
+
+for (const width of [320, 390, 768, 1280, 1920]) {
+  test(`at ${width}px nothing of the part lies on anything, and the page's parts keep their order`, async ({ page, context, baseURL, isMobile }) => {
+    test.skip(isMobile !== width < 760, 'this width is the other project\'s')
+    test.setTimeout(120_000)
+    await page.setViewportSize({ width, height: width < 760 ? 844 : width === 1920 ? 1080 : 800 })
+    expect(LONG.name.length, 'the longest name the import takes').toBe(80)
+    await players(page, { [WOODPECKER.id]: record(WOODPECKER, LONG), [KERERU.id]: record(KERERU), [WOODSTAR.id]: record(WOODSTAR, LONG) })
+    const cases: [Card, string, string[]][] = [
+      [WOODPECKER, 'silhouette', BIRD_PARTS], [REDSTART, 'silhouette', BIRD_PARTS], [BOOBY, 'silhouette', BIRD_PARTS],
+      [KERERU, 'silhouette', BIRD_PARTS], [WIGEON, 'silhouette', BIRD_PARTS], [WOODSTAR, 'silhouette', HUMMINGBIRD_PARTS],
+      // With a plate on the page as well.
+      [WOODPECKER, 'plates', [...BIRD_PARTS, 'hero']], [WOODSTAR, 'plates', [...HUMMINGBIRD_PARTS, 'hero']],
+      [REDSTART, 'robbie', BIRD_PARTS],
+    ]
+    for (const [card, choice, parts] of cases) {
+      await context.clearCookies()
+      await returning(context, baseURL, choice === 'silhouette' ? {} : { assetPack: choice })
+      await open(page, card)
+      // On a phone the related rulings are folded; they are looked at open, which is when the page is longest.
+      await sheet(page).locator('details').evaluateAll((folds: HTMLDetailsElement[]) => folds.forEach(fold => fold.open = true))
+      await reach(page)
+      expect(await misplaced(page, parts), `${card.name} with ${choice} chosen`).toEqual([])
+      const { tried, missed } = await linePressesMissed(page)
+      expect(missed, `${card.name}: presses on the part's links`).toEqual([])
+      expect(tried).toBeGreaterThanOrEqual(3)
+    }
+  })
+}
+
+// ---- nothing moves ----
+
+/**
+ * Where every element of the sheet stands, counted from the sheet's own corner, so that scrolling
+ * changes nothing. Only what is drawn: an element without a size, or one kept for screen readers
+ * in a box of one pixel, has no place of its own. `without` leaves the "Fan art" part out.
+ */
+const places = (page: Page, without = false) => page.evaluate(without => {
+  const paper = document.querySelector('.card-page .sheet')
+  const corner = paper.getBoundingClientRect()
+  const tenth = (n: number) => Math.round(n * 10) / 10
+  const drawn = Array.from(paper.querySelectorAll('*'))
+    .filter(el => !(without && el.closest('app-fan-art')) && !el.closest('.visually-hidden'))
+    .map(el => [el, el.getBoundingClientRect()] as const)
+    .filter(([, at]) => at.width > 1 && at.height > 1)
+  return Object.fromEntries(drawn.map(([el, at], i) => [`${i} ${el.tagName.toLowerCase()}.${el.getAttribute('class') ?? ''}`,
+    `${tenth(at.left - corner.left)},${tenth(at.top - corner.top)} ${tenth(at.width)}x${tenth(at.height)}`]))
+}, without)
+const cardPlace = (page: Page) => sheet(page).locator('.card-content').evaluate(el => {
+  const corner = document.querySelector('.card-page .sheet').getBoundingClientRect()
+  const at = el.getBoundingClientRect()
+  return [at.left - corner.left, at.top - corner.top, at.width, at.height].map(n => Math.round(n * 10) / 10).join(' ')
+})
+const shifts = (page: Page) => page.evaluate(() => (window as unknown as { shifts: Shift[] }).shifts.filter(shift => shift.inPage))
+
+test('nothing on the page moves when the part\'s pictures arrive', async ({ page, context, baseURL }, testInfo) => {
+  await returning(context, baseURL)
+  await page.addInitScript(watchThePage)
+  await page.route(FILE, route => route.fulfill({ json: { pictures: { [WOODPECKER.id]: record(WOODPECKER) } } }))
+  // Both pictures are held back until the test lets them go: Robbie's drawing, which is a file of
+  // the site, and the player's, which is made up. The silhouettes are chosen, so the card at the
+  // top is painted with neither.
+  let release: () => void
+  const released = new Promise<void>(done => release = done)
+  const asked: string[] = []
+  await page.route(/\/assets\/cards\/birds-(robbie|community)\/2\.webp$/, async route => {
+    asked.push(route.request().url().replace(/^.*\/assets\//, 'assets/'))
+    await released
+    if (/community/.test(route.request().url())) await route.fulfill({ contentType: 'image/webp', body: flatPicture(680, 1020, [91, 127, 154, 255]) })
+    else await route.continue()
+  })
+
+  await open(page, WOODPECKER)
+  expect(await cardArt(page)).toBe('assets/cards/birds/2.webp')
+  // The page is shown without waiting for them: their places are there, empty, at the pictures' shape.
+  const before = { card: await cardPlace(page), all: await places(page) }
+  await part(page).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }))
+  await expect.poll(() => asked.length, { message: 'both pictures are asked for once the part is on screen' }).toBe(2)
+  expect(await part(page).locator('img').evaluateAll((all: HTMLImageElement[]) => all.map(picture => picture.complete))).toEqual([false, false])
+  expect(await places(page), 'with the part on screen and its pictures on their way').toEqual(before.all)
+
+  release()
+  await reach(page)
+  const after = { card: await cardPlace(page), all: await places(page) }
+  expect(after.all, 'once the pictures have arrived').toEqual(before.all)
+  expect(after.card, 'the card at the top').toBe(before.card)
+  expect(await shifts(page), 'layout shifts inside the page').toEqual([])
+  // Each picture was asked for once.
+  expect(asked.sort()).toEqual(['assets/cards/birds-community/2.webp', 'assets/cards/birds-robbie/2.webp'])
+  testInfo.annotations.push({ type: 'measured', description: `the card stands at ${before.card} of the sheet before the pictures and at ${after.card} after; `
+    + `${Object.keys(before.all).length} elements compared` })
+})
+
+test('the page waits for the file of the players\' pictures, so that the part is drawn once', async ({ page, context, baseURL }) => {
+  await returning(context, baseURL)
+  await page.addInitScript(watchThePage)
+  let release: () => void
+  const released = new Promise<void>(done => release = done)
+  let asked = 0
+  await page.route(FILE, async route => {
+    asked++
+    await released
+    await route.fulfill({ json: { pictures: { [WIGEON.id]: record(WIGEON) } } })
+  })
+  await page.route(PICTURE, route => route.fulfill({ contentType: 'image/webp', body: flatPicture(680, 1020, [91, 127, 154, 255]) }))
+
+  await page.goto(`card/${WIGEON.id}`)
+  // Everything else the page waits for is here: the fonts, and the symbols of the sheet. The page is still held back.
+  await expect(sheet(page).locator('.card-content .title')).toHaveText(WIGEON.name)
+  await expect.poll(() => asked).toBe(1)
+  await page.evaluate(() => document.fonts.ready)
+  await expect.poll(() => sheet(page).locator('img').evaluateAll((all: HTMLImageElement[]) => all.every(picture => picture.complete))).toBe(true)
+  await expect(page.locator('.card-page.arriving')).toHaveCount(1)
+  await expect(part(page).locator('.none'), 'the page does not say "nothing yet" before it knows').toHaveCount(0)
+
+  release()
+  await shown(page, WIGEON)
+  // The part is shown as it stays: with the picture's place, and without ever having said that there is nothing.
+  expect(await order(page)).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
+  const first = await places(page)
+  await reach(page)
+  expect(await places(page), 'once the picture has arrived').toEqual(first)
+  expect(await shifts(page), 'layout shifts inside the page').toEqual([])
+  expect(asked, 'the file is asked for once').toBe(1)
+})
+
+test('when the file of the players\' pictures does not answer, the page is shown without it and nothing above the part moves when it comes',
+  async ({ page, context, baseURL }) => {
+    await returning(context, baseURL)
+    let release: () => void
+    const released = new Promise<void>(done => release = done)
+    await page.route(FILE, async route => {
+      await released
+      await route.fulfill({ json: { pictures: {} } })
+    })
+    await page.goto(`card/${WIGEON.id}`)
+    // The page's own limit is three seconds; then it shows what it has.
+    await expect(page.locator('.card-page.arriving')).toHaveCount(0, { timeout: 15_000 })
+    await shown(page, WIGEON)
+    // The heading and the way to send a picture are there, and the page does not say that there is nothing: it does not know.
+    expect(await order(page)).toEqual(['H2', 'submit', 'submit-note'])
+    const before = await places(page, true)
+    expect(Object.keys(before).length).toBeGreaterThan(100)
+
+    release()
+    await expect(part(page).locator('.none')).toHaveText('No fan art for this bird yet.')
+    expect(await order(page)).toEqual(['H2', 'none', 'submit', 'submit-note'])
+    // The part is the last of this page, so what its new line pushes down is its own link and nothing else.
+    expect(await places(page, true)).toEqual(before)
+  })
+
+test('a picture that does not arrive leaves its place and its credit, and no broken picture', async ({ page, context, baseURL, guard }) => {
+  await returning(context, baseURL)
+  guard.mayFail.push(/\/assets\/cards\/birds-robbie\/10\.webp$/)
+  await page.route(/\/assets\/cards\/birds-robbie\/10\.webp$/, route => route.fulfill({ status: 404, body: '' }))
+  await open(page, REDSTART)
+  await part(page).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }))
+  await expect(part(page).locator('.piece img')).toHaveCount(0)
+  const frame = await part(page).locator('.frame').boundingBox()
+  expect(frame.height / frame.width).toBeCloseTo(1028 / 671, 1)
+  await expect(part(page).locator('figcaption')).toHaveText(ROBBIE_CREDIT)
+  await expect(submit(page)).toHaveText('Submit your art')
+})
+
+// ---- the pictures are asked for late ----
+
+test('a picture of the part is asked for when a reader comes near it, and once', async ({ page, context, baseURL, guard, isMobile }) => {
+  test.skip(!isMobile, 'on a phone the part is far below the first screen')
+  await returning(context, baseURL)
+  await open(page, WOODPECKER)
+  const drawing = () => guard.requests.filter(url => /\/assets\/cards\/birds-robbie\/2\.webp$/.test(url)).length
+  const picture = part(page).locator('.piece img')
+  await expect(picture).toHaveAttribute('loading', 'lazy')
+  await expect(picture).toHaveAttribute('width', '671')
+  await expect(picture).toHaveAttribute('height', '1028')
+  // How far below the screen the picture's place begins, with the page at its top.
+  const below = (await part(page).locator('.frame').boundingBox()).y - 844
+  test.info().annotations.push({ type: 'measured', description: `the picture's place begins ${Math.round(below)}px below the first screen` })
+  // A browser asks for such a picture some way before it is reached; how far is the browser's own
+  // matter (Chromium: up to 2500px on a slow connection). Further away than that, it has not asked.
+  if (below > 3000) {
+    await page.waitForTimeout(500)
+    expect(drawing(), 'requests for the drawing with the page at its top').toBe(0)
+  }
+  await reach(page)
+  expect(drawing(), 'requests for the drawing once it is on screen').toBe(1)
+})
+
+// ---- the page as it is written at build time ----
+
+test('a bird\'s address shows the part as text, with its credits and the same link, to a browser that runs no script', async ({ browser, baseURL, page }) => {
+  const context = await browser.newContext({ baseURL, javaScriptEnabled: false })
+  await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => route.abort('blockedbyclient'))
+  const plain = await context.newPage()
+  const summary = plain.locator('.card-summary')
+  await returning(page.context(), baseURL)
+
+  for (const [card, says] of [
+    [REDSTART, ROBBIE_CREDIT],
+    [BOOBY, 'Fan Art Pack Kasey cut this Abbott\'s Booby from construction paper and toilet paper. '
+      + 'Beak direction: Fan Art card right, regular card left. The beak filter uses the regular card.'],
+    [KERERU, 'No fan art for this bird yet.'],
+    [WIGEON, 'No fan art for this bird yet.'],
+    [WOODSTAR, 'No fan art for this bird yet.'],
+  ] as [Card, string][]) {
+    expect((await plain.goto(`card/${card.id}`)).status()).toBe(200)
+    await expect(summary.getByRole('heading', { level: 2 })).toHaveText('Fan art')
+    const text = (await summary.innerText()).replace(/\s+/g, ' ')
+    expect(text).toContain(`Fan art ${says} Submit your art (opens GitHub in a new tab) ${NOTE} Search all Wingspan cards`)
+    // The link is the one the app's page has for the card.
+    const link = summary.getByRole('link', { name: 'Submit your art' })
+    await expect(link).toHaveCount(1)
+    await expect(link).toHaveAttribute('target', '_blank')
+    await expect(link).toHaveAttribute('rel', 'noopener noreferrer')
+    await open(page, card)
+    expect(await link.getAttribute('href'), card.name).toBe((await formLink(page)).href)
+    // The page written at build time is text: it asks for no picture of the part.
+    await expect(summary.locator('img')).toHaveCount(0)
+  }
+  expect((await plain.goto(`card/${ANATOMIST.id}`)).status()).toBe(200)
+  await expect(summary).not.toContainText('Fan art')
+  await context.close()
+})
