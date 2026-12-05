@@ -1,5 +1,6 @@
+import { NgTemplateOutlet } from '@angular/common'
 import {
-  Component, Directive, ElementRef, TemplateRef, computed, contentChildren, effect, inject, input,
+  Component, Directive, ElementRef, NgModule, TemplateRef, computed, contentChildren, effect, inject, input,
 } from '@angular/core'
 import { MatDialogClose } from '@angular/material/dialog'
 import { MatTooltip } from '@angular/material/tooltip'
@@ -253,5 +254,13 @@ export class SentenceComponent {
   }
 }
 
-/** Everything above, for the module and for a spec that draws a template. */
+/** Everything above, for a spec that draws a template. */
 export const WORDS = [WordsDirective, NameDirective, TipDirective, EnglishDirective, SentencePartDirective, SentenceComponent]
+
+/**
+ * Everything above, for the app's module and for a component that is a module of its own
+ * (`standalone`, as the daily puzzle's are): it imports this, and its template then says a text and
+ * marks English as every other template does.
+ */
+@NgModule({ imports: [NgTemplateOutlet], declarations: WORDS, exports: WORDS })
+export class WordsModule {}

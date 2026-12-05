@@ -1,0 +1,52 @@
+<section class="reveal {{ result() }}" [class.arriving]="arriving()" aria-labelledby="daily-reveal-title">
+  <h2 id="daily-reveal-title" class="result" tabindex="-1" #heading [appEnglish]="w.english(titleWords())">{{ title() }}</h2>
+
+  <div class="plate">
+    <img [class.lost]="pictureLost()" [src]="picture().url" [alt]="w(words.picture, { name: answer()['Common name'] })"
+      [appEnglish]="w.english(words.picture)" width="446" height="684" (error)="pictureLost.set(true)" (load)="pictureLost.set(false)">
+  </div>
+
+  <div class="about">
+    <p class="kicker" [appEnglish]="w.english(words.todaysBird)">{{ w(words.todaysBird) }}</p>
+    <p class="name" [appEnglish]="englishOnly(answer(), 'Common name')">{{ answer()['Common name'] }}</p>
+    <p class="latin">{{ answer()['Scientific name'] }}</p>
+    @if (flavour()) {
+      <p class="flavour" [appEnglish]="englishOnly(answer(), 'Flavor text')">{{ flavour() }}</p>
+    }
+
+    @if (result() !== 'won') {
+      <div class="values">
+        @for (tile of tiles(); track tile.key) {
+          <app-daily-tile [tile]="tile" [appEnglish]="tile.english" />
+        }
+      </div>
+    }
+
+    <div class="actions">
+      <button type="button" class="share" (click)="share.emit()" [appEnglish]="w.english(words.share)">{{ w(words.share) }}</button>
+      <a class="card" [routerLink]="['/card', answer().id]" [appEnglish]="w.english(words.seeCard)">{{ w(words.seeCard) }}</a>
+      <button type="button" class="results" (click)="results.emit()" [appEnglish]="w.english(words.results)">{{ w(words.results) }}</button>
+    </div>
+    <p class="share-note" role="status" [appEnglish]="shareNoteEnglish()">{{ shareNote() }}</p>
+    @if (shareFallback()) {
+      <textarea class="share-text" readonly rows="6" [attr.aria-label]="w(words.shareText)" [appEnglish]="shareTextEnglish()"
+        (focus)="$any($event.target).select()">{{ shareFallback() }}</textarea>
+    }
+
+    <div class="shared">
+      <div class="squares" aria-hidden="true">
+        <span class="score">{{ score() }}</span>
+        @for (row of rows(); track $index) {
+          <span class="line">
+            @for (clue of clues; track clue) {
+              <span class="square {{ row[clue].verdict }}"></span>
+            }
+          </span>
+        }
+      </div>
+      <p class="says" [appEnglish]="w.english(words.shareSays)">{{ w(words.shareSays) }}</p>
+    </div>
+
+    <p class="next" [appEnglish]="w.english(words.nextBird)">{{ w(words.nextBird, next()) }}</p>
+  </div>
+</section>

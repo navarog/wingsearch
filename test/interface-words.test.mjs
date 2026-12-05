@@ -5,23 +5,29 @@
 //
 // A template says a text with `appWords="…"`, `appAlt="…"`, `appLabel="…"`, `appTip="…"` or
 // `appSentence="…"` (src/app/words.directive.ts), or hands it to its component's `words('…')`
-// where it needs a plain string. Code marks a text it keeps in a table with `phrase('…')`. This
-// test reads the templates and the code of src/app and fails on a text written any other way:
+// where it needs a plain string. Code marks a text it keeps in a table with `phrase('…')`, or the
+// whole table with `satisfies Phrases` (src/app/phrase.ts). The daily puzzle's templates say the
+// texts of such a table with their component's `w(…)` inside `{{ }}`, and the element then says
+// whether the text is English: `[appEnglish]="w.english(…)"`, with the same text. This test reads
+// the templates and the code of src/app and fails on a text written any other way:
 //
 //   in a template   text between tags; a text in `alt`, `aria-label`, `title`, `placeholder`,
 //                   `label` or `matTooltip`; a quoted text inside `{{ }}` or inside a binding of
 //                   one of those; a quoted text in `[fill]` (a name: it has to be in NAMES);
 //                   a word in `before` or `after`; `| translate`; `words()` inside `{{ }}`
-//                   (appWords marks English, it cannot)
+//                   (appWords marks English, it cannot); `w()` inside `{{ }}` in an element
+//                   that does not say `[appEnglish]="w.english(…)"` of the same text
 //   in code         a string that reads like a phrase (two words with a space between), and a
-//                   string given to a property called label, title, text, display, ...
+//                   string given to a property called label, title, text, display, ...; in a
+//                   table that `satisfies Phrases`, a value that is not a plain string
 //
 // What is allowed to stay outside is listed by name below, with the reason. An entry that no
 // longer matches anything fails too, so the lists do not outlive what they were for.
 //
 // The rule for code is a heuristic. It does not see a text of one word outside such a property,
 // a text put together from pieces, or which table a binding like `[appWords]="pack.display"`
-// reads; the tables it reads today are marked with `phrase()`.
+// reads, or which text a string that the code has put together holds (the page then marks it
+// itself); the tables it reads today are marked with `phrase()` or `satisfies Phrases`.
 //
 // Run with `npm run test:data`.
 import { test } from 'node:test';
@@ -50,6 +56,10 @@ const NOT_WORDS = {
   'Wingsearch - Wingspan cards search': 'the tab\'s title, which is English in every language (HOME_TITLE, the title of index.html)',
   'Scroll cards': 'the name of an event sent to analytics, never shown',
   '(pointer: coarse)': 'a media query',
+  '(pointer: fine)': 'a media query',
+  'Birdle – a daily Wingspan puzzle | Wingsearch': 'the tab\'s title on the puzzle\'s page (DAILY_TITLE): the names Birdle and Wingsearch, '
+    + 'which are the same in every language and are in no sheet, and between them words that stay English as the list\'s title does, '
+    + 'because the Analytics tag reads the title and one that followed the language would tell it the language',
   'at once': 'a state of the species links, never shown',
   'Stonemaier Games': 'the name of a site',
   'eBird': 'the name of a site',
@@ -162,7 +172,15 @@ function readTemplate(source) {
   }
   // Text between tags. The text of a <mat-icon> is the name of an icon, not a word.
   const noTags = s.replace(/<mat-icon\b[^>]*>[\s\S]*?<\/mat-icon>/g, blank).replace(/<\/?[a-zA-Z][^>]*>/g, m => '\u0002' + blank(m).slice(1));
-  for (const inner of noTags.matchAll(/\{\{([\s\S]*?)\}\}/g)) expression(inner[1], inner.index, { inText: true });
+  const elementAt = elementsOf(s);
+  for (const inner of noTags.matchAll(/\{\{([\s\S]*?)\}\}/g)) {
+    expression(inner[1], inner.index, { inText: true });
+    // A text of a table, said with the component's `w()`: the element says whether it is English.
+    const said = saidWith(inner[1]);
+    if (said.length && clean(elementAt(inner.index).get('[appEnglish]') ?? '') !== `w.english(${said.join(', ')})`)
+      for (const text of said) fault(inner.index, text, 'w() inside {{ }} in an element that does not say whether the text is English: '
+        + `[appEnglish]="w.english(${said.join(', ')})"`);
+  }
   const text = noTags.replace(/\{\{[\s\S]*?\}\}/g, m => '\u0001'.repeat(m.length));
   for (const run of text.matchAll(/[^\u0001\u0002{}]+/g)) {
     const words = clean(run[0].replace(/&ngsp;|&nbsp;/g, ' '));
@@ -170,6 +188,48 @@ function readTemplate(source) {
       fault(run.index + (run[0].length - run[0].trimStart().length), words, 'text between tags');
   }
   return { keys, bare };
+}
+
+const VOID = /^(area|base|br|col|embed|hr|img|input|link|meta|source|track|wbr)$/;
+
+/**
+ * For a place in a template, the attributes of the element it stands in, as written. The tags are
+ * followed with a stack, which is enough for templates that close what they open.
+ */
+function elementsOf(source) {
+  const tags = [];
+  for (const match of source.matchAll(/<\/([a-zA-Z][\w-]*)\s*>|<([a-zA-Z][\w-]*)((?:\s+[^\s"'<>/=]+(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s"'<>]+))?)*)\s*(\/?)>/g)) {
+    if (match[1]) { tags.push({ index: match.index, close: true }); continue; }
+    const attributes = new Map([...match[3].matchAll(/\s+([^\s"'<>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'))?/g)].map(found => [found[1], found[2] ?? found[3] ?? '']));
+    tags.push({ index: match.index, close: false, alone: !!match[4] || VOID.test(match[2]), attributes });
+  }
+  return index => {
+    const open = [];
+    for (const tag of tags) {
+      if (tag.index > index) break;
+      if (tag.close) open.pop();
+      else if (!tag.alone) open.push(tag.attributes);
+    }
+    return open[open.length - 1] ?? new Map();
+  };
+}
+
+/** The first argument of each call of the puzzle's `w(…)` in a template expression, as written. */
+function saidWith(code) {
+  const said = [];
+  for (const call of code.matchAll(/(?<![\w.$])w\(/g)) {
+    let depth = 0;
+    let at = call.index + call[0].length;
+    const from = at;
+    for (; at < code.length; at++) {
+      const character = code[at];
+      if ('([{'.includes(character)) depth++;
+      else if (')]}'.includes(character)) { if (depth === 0) break; depth--; }
+      else if (character === ',' && depth === 0) break;
+    }
+    said.push(clean(code.slice(from, at)));
+  }
+  return said;
 }
 
 // Calls whose strings are never text: selectors, events, storage, errors.
@@ -189,7 +249,22 @@ function readCode(file, source) {
   const onlyStrings = node => ts.isParenthesizedExpression(node) ? onlyStrings(node.expression)
     : ts.isBinaryExpression(node) && node.operatorToken.kind === ts.SyntaxKind.PlusToken ? onlyStrings(node.left) && onlyStrings(node.right)
       : ts.isStringLiteralLike(node);
+  // A string, or strings joined with `+`: the text they come to.
+  const constantText = node => ts.isParenthesizedExpression(node) ? constantText(node.expression)
+    : ts.isStringLiteralLike(node) ? node.text
+      : ts.isBinaryExpression(node) && node.operatorToken.kind === ts.SyntaxKind.PlusToken
+        && constantText(node.left) !== null && constantText(node.right) !== null ? constantText(node.left) + constantText(node.right) : null;
+  // A table that says of itself that every string in it is a text handed to the lookup.
+  const table = node => {
+    if (ts.isObjectLiteralExpression(node))
+      return node.properties.forEach(property => ts.isPropertyAssignment(property) ? table(property.initializer)
+        : bare.push({ line: lineOf(property), text: clean(property.getText()), why: 'a table of Phrases holds texts and tables of texts only' }));
+    const text = constantText(node);
+    if (text === null) bare.push({ line: lineOf(node), text: clean(node.getText()), why: 'a value of a table of Phrases that is not a plain string' });
+    else keys.push({ line: lineOf(node), text: clean(text) });
+  };
   const visit = node => {
+    if (ts.isSatisfiesExpression(node) && node.type.getText() === 'Phrases') { table(node.expression); return; }
     // The values of an enum are values of the card data, which the code compares with it.
     if (ts.isImportDeclaration(node) || ts.isTypeNode(node) || ts.isDecorator(node) || ts.isThrowStatement(node)
       || ts.isInterfaceDeclaration(node) || ts.isTypeAliasDeclaration(node) || ts.isEnumDeclaration(node)) return;
@@ -290,6 +365,11 @@ test('the reader finds a text written in each way a template or the code can wri
   assert.deepEqual(template('@if (phone) {\n  <summary>The card in words</summary>\n} @else {\n  <b>Wide</b>\n}'), ['The card in words', 'Wide']);
   assert.deepEqual(template('@let heading = phone ? \'Short heading\' : \'A longer heading\';'), ['Short heading', 'A longer heading']);
   assert.deepEqual(template('<span appWords="Applies to" after=" cards:"></span>'), ['cards:']);
+  assert.deepEqual(template('<p class="what">{{ w(words.heading) }}</p>'), ['words.heading']);
+  assert.deepEqual(template('<p [appEnglish]="w.english(words.played)">{{ w(words.won) }}</p>'), ['words.won']);
+  assert.deepEqual(template('<div [appEnglish]="w.english(words.heading)"><p>{{ w(words.heading) }}</p></div>'), ['words.heading']);
+  assert.deepEqual(template('<p [appEnglish]="w.english(words.heading)">x</p>\n<p>{{ w(kept() ? words.keptHere : words.notKept, { n: 1 }) }}</p>'),
+    ['kept() ? words.keptHere : words.notKept', 'x']);
   // And these are not: a text handed to the lookup, a name, a field of the data, a value, an icon.
   for (const fine of [
     '<h2 appWords="Official rulings"></h2>',
@@ -302,6 +382,12 @@ test('the reader finds a text written in each way a template or the code can wri
     '<h1 [class.phone]="layout === \'mobile\'">{{data.card[\'Common name\']}}</h1>',
     '<!-- A comment is not text. -->\n<mat-icon>close</mat-icon> <span>+{{hidden}}</span> <span>“{{ typed }}”.</span>',
     '<img src="assets/icons/png/{{nest}}.webp" alt="{{card[\'Nest type\']}}" [alt]="card.Set">',
+    '<p class="what" [appEnglish]="w.english(words.heading)">{{ w(words.heading) }}</p>',
+    '<p [appEnglish]="w.english(words.number)">{{ w(words.number, { n: number() }) }}</p>',
+    '<a routerLink="/" [appEnglish]="w.english(words.allCards)"><span aria-hidden="true">←</span> {{ w(words.allCards) }}</a>',
+    '<button [appEnglish]="w.english(on() ? words.helpStart : words.close)">{{ w(on() ? words.helpStart : words.close) }}</button>',
+    '<img src="x.webp">\n<span [appEnglish]="w.english(words.clue[clue])">{{ w(words.clue[clue]) }}</span>',
+    '<ul [attr.aria-label]="w(words.hints)"><li [appEnglish]="english()[$index]">{{ hint }}</li></ul>',
   ])
     assert.deepEqual(template(fine), [], fine);
   assert.deepEqual(readTemplate('<h2 appWords="Official rulings"></h2><i [appWords]="on ? \'Show less\' : more"></i>'
@@ -323,6 +409,13 @@ test('the reader finds a text written in each way a template or the code can wri
     assert.deepEqual(code(fine), [], fine);
   assert.deepEqual(readCode('planted.ts', 'const a = phrase(\'Asia\'); const b = this.words(\'Most eggs\')').keys.map(found => found.text),
     ['Asia', 'Most eggs']);
+  // A table of texts: every string of it is handed to the lookup when the table says so, and is a text outside it otherwise.
+  const words = '{ heading: \'Guess the bird\', verdict: { hit: \'A match.\' }, long: \'One half, \' + \'and the other.\' }';
+  assert.deepEqual(code(`const WORDS = ${words}`), ['Guess the bird', 'One half,', 'and the other.']);
+  assert.deepEqual(code(`const WORDS = ${words} satisfies Phrases`), []);
+  assert.deepEqual(readCode('planted.ts', `const WORDS = ${words} satisfies Phrases`).keys.map(found => found.text),
+    ['Guess the bird', 'A match.', 'One half, and the other.']);
+  assert.deepEqual(code('const WORDS = { heading: `Guess ${name}`, ...more } satisfies Phrases'), ['`Guess ${name}`', '...more']);
 });
 
 test('no text of the interface is written outside the lookup', () => {

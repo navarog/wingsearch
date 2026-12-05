@@ -1,0 +1,7 @@
+<ul>
+  <li [appEnglish]="w.english(words.legendHit)"><span class="mark hit" aria-hidden="true">{{ marks.hit }}</span> {{ w(words.legendHit) }}</li>
+  <li [appEnglish]="w.english(words.legendPart)"><span class="mark near" aria-hidden="true">{{ marks.part }}</span> {{ w(words.legendPart) }}</li>
+  <li [appEnglish]="w.english(words.legendClose)"><span class="mark near" aria-hidden="true">{{ marks.up }} {{ marks.down }}</span> {{ w(words.legendClose) }}</li>
+  <li [appEnglish]="w.english(words.legendFar)"><span class="mark" aria-hidden="true">{{ marks.up }}{{ marks.up }} {{ marks.down }}{{ marks.down }}</span> {{ w(words.legendFar) }}</li>
+  <li [appEnglish]="w.english(words.legendMiss)"><span class="mark" aria-hidden="true">{{ marks.miss }}</span> {{ w(words.legendMiss) }}</li>
+</ul>

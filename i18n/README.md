@@ -151,7 +151,17 @@ The five cookie banner rows label the banner a first-time visitor sees and the f
 
 The two `Learn more about this bird` and `Wikipedia (English)` rows are not printed on a card either: they label the links from a bird's detail view to its pages on eBird, All About Birds and Wikipedia. Please translate them like any other label.
 
-The rows from `Historical plates` on belong to the historical plates: the public-domain pictures from old bird books that a visitor can choose in place of the silhouettes, the note that opens when they are chosen, the credit under a plate on a card's own page, and the list of all credits. Artists' names, book titles, years and the names of a library and of a source in a credit are not translated; only these labels and sentences are. In the row with `{plates}` and `{birds}`, keep those two words and their braces exactly as they are: the site puts the two numbers in their place, wherever your sentence has them. The same goes for `{institution}` and `{source}`, where the site puts the two names: `Biodiversity Heritage Library, via Wikimedia Commons`.
+The rows from `Historical plates` to `{artist} died in {year}.` belong to the historical plates: the public-domain pictures from old bird books that a visitor can choose in place of the silhouettes, the note that opens when they are chosen, the credit under a plate on a card's own page, and the list of all credits. Artists' names, book titles, years and the names of a library and of a source in a credit are not translated; only these labels and sentences are. In the row with `{plates}` and `{birds}`, keep those two words and their braces exactly as they are: the site puts the two numbers in their place, wherever your sentence has them. The same goes for `{institution}` and `{source}`, where the site puts the two names: `Biodiversity Heritage Library, via Wikimedia Commons`.
+
+The rows from `Guess today's bird` to `Start guessing` are the page of Birdle, the site's daily puzzle (`/birdle`): the line under its name, its buttons, the sentences that say how a guess compares with the bird of the day, the results sheet and the how-to-play sheet. A few things to know when translating them:
+
+* A word in braces, such as `{n}` in `Guess {n} of {limit}` or `{set}` in `Today's bird is from: {set}`, is filled in by the site. Keep it exactly as it is, braces included, wherever it belongs in your sentence.
+* The one-word rows in small letters (`forest`, `seed`, `bowl`, `brown`, `no nest`, `any food` …) are read out by a screen reader inside a sentence like `Habitat: forest, wetland. A match.`, and the five colours are also printed on a small tile, so keep them short.
+* `Habitat`, `Food`, `Nest`, `Wingspan`, `Points`, `Eggs` and `Power` head seven narrow columns. About eight letters fit on a phone.
+* The puzzle is called Birdle. That is a name: it stays as it is in every language and has no row. Where a sentence holds it, as `How to play {name}` does, `{name}` stands for it.
+* `Guess today's bird` is the line under the name that says what Birdle is. Please translate it plainly, as a description of what one does, and not after the name of another daily game.
+
+Until a row is translated the site shows the English sentence, so the page works in every language from the start.
 
 `The card in words` and `All cards` label a card's own page, which opens when a card is chosen from the list. The tiles on that page have no words of their own: they are drawn with the card's symbols.
 
@@ -166,14 +176,15 @@ The rows above are the ones with a note of their own. The sheet goes on: **every
 | `Created with 🖤 by {name}` to `Great Tit` | The foot of the page: who made the site, whose data and fonts it uses, and that it is not an official app |
 | `Appendix entry` to `Related rulings` | The headings on a card's page, and what a screen reader says for the link to where a ruling was published |
 | `smallegg` to `Birds of New Zealand / Ngā Manu o Aotearoa` | What a screen reader says for the pictures on a bird card: the eggs, the map of continents, the marks of an expansion or a promo pack |
-| `Close` to `{points} {point} on average` | A bonus card's dialog and the row of bonus cards on a bird's page |
+| `Back to the question` | Button at the top of a card's page that was opened from a result of the rules question page. It leads back to the question, where `All cards` leads back to the list |
+| `Compatible bonus cards` to `{points} {point} on average` | A bonus card's dialog and the row of bonus cards on a bird's page |
+| `1 hint` and `{n} hints` | Birdle again: the one line of words in the text a player shares, which says how many hints were taken. The rest of that text is the name, figures, squares and the page's address |
 | `{group} hummingbirds` to `{benefit} benefit` | What a screen reader says for the pictures on a hummingbird card |
 | `Rules question? {action\|Find the closest rulings}` to `Rulings on the page of {card}` | The rules question page: the link to it under the search panel, what the page says it does, and what it says about the rulings it found. The rulings themselves and the three example questions stay English |
 | `You just selected a hidden asset pack! 🥚` to `Many thanks in advance!` | Two small dialogs: the one about the picture packs, and the one that asks for help with the translations |
 | `flocking` to `Highest food cost` | The search and the filter panel: the labels, the hints under the fields, the tooltips, and what a screen reader says for each button and slider |
 | `Filter out all bonuses` to `Filter birds that can live in a specific habitat` | The counts of cards beside the search field |
-| `anatomist` to `wetland` | The names of the symbols in a card's text, for a screen reader. The other symbols are rows further up (`seed`, `fish`, `egg`, `point`), and so is `{name} icon`, the words the site puts round each name |
-| `Back to the question` | Button at the top of a card's page that was opened from a result of the rules question page. It leads back to the question, where `All cards` leads back to the list |
+| `anatomist` to `topaz` | The names of the symbols in a card's text, for a screen reader. The other symbols are rows further up (`forest`, `seed`, `fish`, `egg`, `point`), and so is `{name} icon`, the words the site puts round each name |
 
 Three things to know about them:
 

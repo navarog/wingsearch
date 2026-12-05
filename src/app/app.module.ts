@@ -43,9 +43,7 @@ import { BirdCardDetailComponent } from './bird-card/bird-card-detail/bird-card-
 import { BonusCardDetailComponent } from './bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { AppEffects } from './store/app.effects'
 import { TranslatePipe } from './translate.pipe'
-import {
-  EnglishDirective, NameDirective, SentenceComponent, SentencePartDirective, TipDirective, WordsDirective,
-} from './words.directive'
+import { WordsModule } from './words.directive'
 import { LanguageDialogComponent } from './search/language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './search/asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsEventDirective } from './analytics-event.directive'
@@ -56,6 +54,7 @@ import { RulingSourcePipe } from './ruling-source.pipe'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
+import { DailyLinkComponent } from './daily/daily-link.component'
 import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { PagePlateComponent } from './page-plate/page-plate.component'
 import { CardPageBarComponent } from './bird-card/card-page-bar/card-page-bar.component'
@@ -91,17 +90,12 @@ import { SitePlatformLocation } from './browser-history'
     FitTextDirective,
     SafePipe,
     SpeciesLinksComponent,
+    DailyLinkComponent,
     PlateCreditsDialogComponent,
     PagePlateComponent,
     CardPageBarComponent,
     CardTilesComponent,
     BonusStripComponent,
-    WordsDirective,
-    NameDirective,
-    TipDirective,
-    EnglishDirective,
-    SentencePartDirective,
-    SentenceComponent,
     RulingFinderComponent,
     RulingFinderLinkComponent,
   ],
@@ -123,6 +117,7 @@ import { SitePlatformLocation } from './browser-history'
     MatTooltipModule,
     NgxSliderModule,
     ReactiveFormsModule,
+    WordsModule,
     StoreModule.forRoot({ app: appReducer, router: routerReducer }, {}),
     StoreRouterConnectingModule.forRoot(),
     StoreDevtoolsModule.instrument({ maxAge: 25, logOnly: environment.production }),
