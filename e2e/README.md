@@ -659,6 +659,7 @@ The way from a filtered list to the puzzle, on to the bird's card and Back sends
 Each of these ends by making the stand-in speak.
 
 [daily-languages.spec.ts](daily-languages.spec.ts) plays the puzzle in German, a language that has none of its sentences yet.
+The tests answer the request for the German file themselves, with the build's own file and every row of the puzzle empty, so that they stay what they are on the day a translation arrives.
 Everything the page says in English must say that it is English (`lang="en" dir="ltr"`): "How to play", the board, a row with its seven tiles, the results and the solved page.
 The test walks every run of text on the page and allows only these to be unmarked: the puzzle's name, a bird's German name, the Latin name, the German sentence about the bird and the score.
 A bird the German file does not name is listed and shown by its English name, which says so.
@@ -667,11 +668,12 @@ the puzzle's name,
 figures,
 squares and the address,
 in a box that is named in English and says so.
-A second test answers the request for the German file with three of the puzzle's rows filled in:
+A second test fills four of the puzzle's rows in:
 those are shown in German and unmarked,
-and the text's one line of words,
+the text's one line of words,
 about a hint,
-is the German one.
+is the German one,
+and the tab's title has German words between the puzzle's name and the site's.
 The last test is a counted visit in German with the stand-in.
 While the game is on,
 no request holds a name of the day's bird or asks for its picture,

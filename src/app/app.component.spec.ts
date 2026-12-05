@@ -7,8 +7,8 @@ import { RouterTestingModule } from '@angular/router/testing'
 import { AppComponent } from './app.component'
 import { CookiesService } from './cookies.service'
 import { AnalyticsService, ConsentChoice } from './analytics.service'
-import { provideMockStore } from '@ngrx/store/testing'
-import { DAILY_TITLE, isDailyUrl } from './daily/daily-route'
+import { MockStore, provideMockStore } from '@ngrx/store/testing'
+import { DAILY_TITLE, SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { TranslatePipe } from './translate.pipe'
 import { WORDS } from './words.directive'
@@ -223,11 +223,12 @@ describe('AppComponent, started at an address', () => {
 })
 
 // The two texts the shell shows when the puzzle's code cannot be fetched are rows of the
-// translators' sheet, like the puzzle's own: English shown in another language says so.
+// translators' sheet, like the puzzle's own: English shown in another language says so. So are the
+// words of the puzzle's tab title between its two names.
 describe('AppComponent, in another language', () => {
   afterEach(() => TestBed.inject(Title).setTitle(HOME_TITLE))
 
-  it('marks what it says of a puzzle that cannot be fetched as English where the language lacks it, and keeps the title', async () => {
+  it('marks what it says of a puzzle that cannot be fetched as English where the language lacks it, and words the title', async () => {
     const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
     Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
     TestBed.configureTestingModule({
@@ -242,7 +243,7 @@ describe('AppComponent, in another language', () => {
       schemas: [NO_ERRORS_SCHEMA],
     })
     const router = TestBed.inject(Router)
-    router.resetConfig([{ path: 'birdle', component: AppComponent }])
+    router.resetConfig([{ path: 'birdle', component: AppComponent }, { path: '', component: AppComponent }])
     const fixture = TestBed.createComponent(AppComponent)
     spyOn(fixture.componentInstance, 'loadDaily')
     await router.navigateByUrl('/birdle')
@@ -255,7 +256,23 @@ describe('AppComponent, in another language', () => {
     expect([failed.getAttribute('lang'), failed.getAttribute('dir')]).toEqual(['en', 'ltr'])
     expect(retry.textContent).toBe('Noch einmal')
     expect(retry.hasAttribute('lang')).toBe(false)
-    // The tag reads the title: it is the same in every language.
+    // The language has no row for the title's words: the tab has the English title, which is
+    // the two names with the row's own words between them.
     expect(TestBed.inject(Title).getTitle()).toBe(DAILY_TITLE)
+    expect(dailyTitle(SHELL_WORDS.title)).toBe(DAILY_TITLE)
+
+    // A language file that has the row arrives: the names stay, the words are the language's.
+    const german = { 'a daily Wingspan puzzle': { Translated: 'ein tägliches Wingspan-Rätsel' } }
+    TestBed.inject(MockStore).setState({ app: { language: 'de', translatedContent: german } })
+    fixture.detectChanges()
+    expect(TestBed.inject(Title).getTitle()).toBe('Birdle – ein tägliches Wingspan-Rätsel | Wingsearch')
+
+    // Away from the puzzle the tab has the list's title, and a later language file leaves it alone.
+    await router.navigateByUrl('/')
+    fixture.detectChanges()
+    expect(TestBed.inject(Title).getTitle()).toBe(HOME_TITLE)
+    TestBed.inject(MockStore).setState({ app: { language: 'de', translatedContent: {} } })
+    fixture.detectChanges()
+    expect(TestBed.inject(Title).getTitle()).toBe(HOME_TITLE)
   })
 })

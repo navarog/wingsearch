@@ -185,6 +185,7 @@ The rows above are the ones with a note of their own. The sheet goes on: **every
 | `flocking` to `Highest food cost` | The search and the filter panel: the labels, the hints under the fields, the tooltips, and what a screen reader says for each button and slider |
 | `Filter out all bonuses` to `Filter birds that can live in a specific habitat` | The counts of cards beside the search field |
 | `anatomist` to `topaz` | The names of the symbols in a card's text, for a screen reader. The other symbols are rows further up (`forest`, `seed`, `fish`, `egg`, `point`), and so is `{name} icon`, the words the site puts round each name |
+| `a daily Wingspan puzzle` | The words in the title of Birdle's page in the browser's tab, between the two names: `Birdle – a daily Wingspan puzzle \| Wingsearch`. The names stay as they are |
 
 Three things to know about them:
 
@@ -192,7 +193,7 @@ Three things to know about them:
 * **Many rows are never seen, only heard.** `brown power`, `Toggle brown power`, `forest`, `no-food` and `{name} icon` are what a screen reader says for a picture or for a button that shows only a picture. Some are written the way the picture's file is named (`smallegg`, `no-food`); translate them as the plain words they stand for ("small egg", "no food").
 * **A name stays a name.** People, fonts and sites (Navarog, Jost, eBird, Wikipedia, Stonemaier Games) are not rows, and neither are the names of the languages in the site's select, which each language writes its own way. The packs' and expansions' names are rows, in case the game has them in your language; leave a row blank where it does not.
 
-The official rulings, the Fan Art cards' flavour text and the page's title in the browser's tab stay in English in every language.
+The official rulings, the Fan Art cards' flavour text and the titles of the list and of a card's page in the browser's tab stay in English in every language.
 
 #### Adding a text to the site
 

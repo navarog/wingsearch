@@ -49,6 +49,8 @@ const NAMES = [
   'Navarog', 'TawnyFrogmouth', 'nightpool', 'matej.cief@gmail.com',
   'Cardenio Modern', 'Nils Cordes', 'Jost*', 'Owen Earl', 'Open Sans', 'Steve Matteson', 'Pangolin', 'Kevin Burke',
   'Amatic SC', 'Vernon Adams', 'Ben Nathan', 'Thomas Jockin', 'Yellowtail', 'Astigmatic',
+  // The daily puzzle's name and the site's: a name is the same in every language and is in no sheet.
+  'Birdle', 'Wingsearch',
 ];
 
 // Texts in the code that are not said to a visitor in the site's language, each with its reason.
@@ -57,9 +59,6 @@ const NOT_WORDS = {
   'Scroll cards': 'the name of an event sent to analytics, never shown',
   '(pointer: coarse)': 'a media query',
   '(pointer: fine)': 'a media query',
-  'Birdle – a daily Wingspan puzzle | Wingsearch': 'the tab\'s title on the puzzle\'s page (DAILY_TITLE): the names Birdle and Wingsearch, '
-    + 'which are the same in every language and are in no sheet, and between them words that stay English as the list\'s title does, '
-    + 'because the Analytics tag reads the title and one that followed the language would tell it the language',
   'at once': 'a state of the species links, never shown',
   'Stonemaier Games': 'the name of a site',
   'eBird': 'the name of a site',
@@ -418,12 +417,27 @@ test('the reader finds a text written in each way a template or the code can wri
   assert.deepEqual(code('const WORDS = { heading: `Guess ${name}`, ...more } satisfies Phrases'), ['`Guess ${name}`', '...more']);
 });
 
+// A title is names with words between them, `Birdle – a daily Wingspan puzzle | Wingsearch`. It is
+// no text of its own when each part is a name or a text the code hands to the lookup elsewhere.
+const namesAndTexts = (text, texts = KEYS) => {
+  const parts = text.split(/ [–|] /);
+  return parts.length > 1 && parts.some(part => texts.has(part)) && parts.every(part => NAMES.includes(part) || texts.has(part));
+};
+
+test('a string of names with a text of the lookup between them is no text of its own, and any other string is', () => {
+  const texts = new Set(['a daily Wingspan puzzle']);
+  assert.equal(namesAndTexts('Birdle – a daily Wingspan puzzle | Wingsearch', texts), true);
+  for (const not of ['Birdle – a puzzle of the day | Wingsearch', 'Birdle | Wingsearch', 'a daily Wingspan puzzle', 'Osprey – a daily Wingspan puzzle'])
+    assert.equal(namesAndTexts(not, texts), false, not);
+});
+
 test('no text of the interface is written outside the lookup', () => {
   const used = new Set();
   const outside = [];
   for (const { file, bare } of READ) {
     for (const { line, text, why } of bare) {
       if (file.endsWith('.ts') && text in NOT_WORDS) { used.add(text); continue; }
+      if (file.endsWith('.ts') && namesAndTexts(text)) continue;
       outside.push(`${file}:${line}  "${text}"  (${why})`);
     }
   }

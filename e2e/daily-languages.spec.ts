@@ -1,7 +1,9 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
-import { DAILY_TITLE } from '../src/app/daily/daily-route'
+import { BrowserContext } from '@playwright/test'
+import { DAILY_TITLE, SHELL_WORDS } from '../src/app/daily/daily-route'
+import { WORDS } from '../src/app/daily/daily-words'
 import { leave, visitor } from './analytics-stand-in'
 import { TODAY, ZONE, answerOf, birdNamed, guessBox, helpSheet, openDaily, reveal, rows, stored, wrongGuesses } from './daily'
 import { test, expect } from './fixtures'
@@ -10,7 +12,8 @@ import { test, expect } from './fixtures'
 // has yet, so in German they are shown in English, and each says so of itself (`lang="en"
 // dir="ltr"`) as English does everywhere else on the site; a bird's German name does not. And the
 // translation tells nobody which bird it is: not the request for the language file, not the
-// address, not the title, not an event.
+// address, not the title, not an event. The tab's title is the puzzle's name and the site's with
+// words between them, and those words are a row as well.
 
 test.use(ZONE)
 
@@ -26,6 +29,26 @@ const UNNAMED = wrongGuesses(8).map(birdNamed).find(bird => !inGerman(bird))
 const THIRD = wrongGuesses(8).map(birdNamed).find(bird => bird !== NAMED && bird !== UNNAMED)
 
 const ENGLISH = '[lang="en"][dir="ltr"]'
+/** The words of the tab's title between the puzzle's name and the site's. */
+const TITLE_WORDS = SHELL_WORDS.title
+
+/** Every sentence of the puzzle: the strings of its two tables. */
+const strings = (table: object): string[] => Object.values(table).flatMap(value => typeof value === 'string' ? [value] : strings(value))
+const SENTENCES = [...strings(SHELL_WORDS), ...strings(WORDS)]
+
+/**
+ * German as the puzzle has it today: the build's own German file with no sentence of the puzzle
+ * translated, and then with `rows` filled in as a translator would. The file is answered here so
+ * that these tests stay what they are on the day a translation of the puzzle arrives.
+ */
+const germanWith = (context: BrowserContext, rows: { [text: string]: string } = {}) =>
+  context.route('**/assets/data/i18n/de.json', async route => {
+    const response = await route.fetch()
+    const file = await response.json()
+    for (const text of SENTENCES) file.other[text] = { Translated: null }
+    for (const [text, Translated] of Object.entries(rows)) file.other[text] = { Translated }
+    await route.fulfill({ response, json: file })
+  })
 const escaped = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
 /** The site in German, for a visitor who has answered the cookie question (the language cookie is read only then). */
@@ -65,15 +88,17 @@ const refuseToCopy = (page: Page) => page.addInitScript(() => {
 })
 
 const marked = 'in German the puzzle says which of its words are English: on the board, in "How to play", in the results and where the bird is shown'
-test(marked, async ({ page, baseURL }) => {
+test(marked, async ({ page, context, baseURL }) => {
+  await germanWith(context)
   await inGermanFor(page, baseURL)
   await refuseToCopy(page)
   await openDaily(page, undefined, { keepHelp: true })
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
-  // No sentence of the puzzle is in the German file as the build ships it.
-  expect(Object.keys(german.other).length).toBeGreaterThan(300)
-  for (const text of ['Guess today\'s bird', 'How to play {name}', 'Start guessing', 'Guess {n} of {limit}', 'The text to share'])
-    expect(german.other[text], `the row "${text}"`).toEqual({ Translated: null })
+  // The words of the tab's title are a row too; without a German text for them the title is the English one.
+  await expect(page).toHaveTitle(DAILY_TITLE)
+  // Every sentence of the puzzle is a row of the German file, and the tables are read whole.
+  expect(SENTENCES.length).toBeGreaterThan(100)
+  expect(SENTENCES.filter(text => !(text in german.other)), 'sentences without a row').toEqual([])
 
   // "How to play": the heading, every paragraph, the key to the marks and the button.
   await expect(helpSheet(page).locator('h2')).toHaveText('How to play Birdle')
@@ -164,22 +189,18 @@ test(marked, async ({ page, baseURL }) => {
 })
 
 test('a sentence of the puzzle the language has is shown in it and is not called English, in the text to share too', async ({
-  page, baseURL,
+  page, context, baseURL,
 }) => {
-  // The German file with three of the puzzle's rows filled in, as a translator would.
-  await page.route('**/assets/data/i18n/de.json', async route => {
-    const response = await route.fetch()
-    const file = await response.json()
-    file.other['Guess'] = { Translated: 'Raten' }
-    file.other['Guess {n}'] = { Translated: 'Versuch {n}' }
-    file.other['1 hint'] = { Translated: '1 Tipp' }
-    await route.fulfill({ response, json: file })
+  await germanWith(context, {
+    [TITLE_WORDS]: 'ein tägliches Wingspan-Rätsel', [WORDS.guessButton]: 'Raten', [WORDS.guessNumber]: 'Versuch {n}', [WORDS.shareHint]: '1 Tipp',
   })
   await inGermanFor(page, baseURL)
   await refuseToCopy(page)
   await openDaily(page)
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
 
+  // The tab's title keeps its two names, and the words between them are the language's.
+  await expect(page).toHaveTitle('Birdle – ein tägliches Wingspan-Rätsel | Wingsearch')
   await expect(page.locator('.go')).toHaveText('Raten')
   await expect(page.locator('.go')).not.toHaveAttribute('lang')
   await expect(page.locator('.count')).toHaveAttribute('lang', 'en')
@@ -202,6 +223,7 @@ test('a sentence of the puzzle the language has is shown in it and is not called
 test('in German as in English, nothing says which bird it is before the game is over', async ({ browser, baseURL }) => {
   const told = await visitor(browser, baseURL, 'granted', ZONE)
   const { page, context } = told
+  await germanWith(context)
   await context.addCookies([{ name: 'language', value: 'de', url: baseURL }])
   const requests: string[] = []
   context.on('request', request => requests.push(decodeURIComponent(request.url())))

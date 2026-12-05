@@ -321,6 +321,7 @@ of "How to play",
 of the results and of the solved page says that it is English,
 a bird's German name and a sentence the language has say nothing,
 the text to share has its one line of words in the language where the language has it,
+the tab's title has its words in the language and keeps its two names,
 and nothing says which bird it is before the game is over (no request, the language file's included, not the address, the title or an event).
 Every test also fails on an uncaught error,
 a console error,
@@ -1192,8 +1193,9 @@ There is no compile-time locale build.
   and on a translation that lost one of its text's places.
   What may stay outside is in that file by name:
   people,
-  fonts and sites (`NAMES`),
-  and the few strings of the code that are not said to a visitor (`NOT_WORDS`: the tab's two titles, an analytics event's name, a media query).
+  fonts and sites,
+  the daily puzzle's name and the site's own (`NAMES`),
+  and the few strings of the code that are not said to a visitor (`NOT_WORDS`: the list's tab title, an analytics event's name, a media query).
   Its rule for code is a heuristic (a string of two words, or one given to a property called `label`, `display`, ...);
   it does not follow a text put together from pieces,
   so **write a text as one string,
@@ -1656,7 +1658,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   `AppComponent.loadDaily()` imports `daily-page.component` when the address is the puzzle's,
   and everything of the game hangs off that import:
   the components are standalone and nothing in `app.module.ts` names them.
-  What the list's first load holds of the puzzle is the link, the name, the title and four words (`daily-route.ts`).
+  What the list's first load holds of the puzzle is the link, the name, the title and five texts (`daily-route.ts`).
   Because one chunk is now loaded on demand, the builder splits the first load into two script files (a shared chunk, preloaded from `index.html`, and `main`).
   `build-output.test.mjs` fails if a page names the puzzle's chunk up front.
   The service worker does fetch the chunk by itself (`/*.js` of its `app` group), which is what lets `/birdle` open without a connection.
@@ -1816,11 +1818,14 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   It is the puzzle's name, the number, the count, the squares and the address, and one line of words when hints were taken (`1 hint`, `{n} hints`).
   That line goes through the lookup: a language that has the row shares it in its own words, any other in English.
   Where the text is shown to be copied by hand, its box is marked as English when its name and that line are.
-  **The tab's title is English in every language** (`DAILY_TITLE`, in `NOT_WORDS` of the test with the reason),
-  as every title of the site is:
-  the tag sends the title with every page view,
-  so a title in the visitor's language would tell Analytics the language.
-  Changing that is a decision for the owner.
+  **The tab's title keeps its two names and takes the words between them from the lookup.**
+  `dailyTitle()` in `daily-route.ts` puts the row `a daily Wingspan puzzle` (`SHELL_WORDS.title`) between the puzzle's name and the site's,
+  and `AppComponent` sets it,
+  and sets it again when a language file arrives.
+  `DAILY_TITLE` is that title in English, which the built page has and which the tab has in a language without the row.
+  It is the one title of the site that can follow the language: the list's and a card's are English in every language.
+  The tag sends the title with a page view, so once a language has the row, a counted visit to the puzzle in that language tells Analytics the language by its title.
+  The test takes a string made of names and of a text of the lookup, joined by a dash or a bar, as no text of its own, which is what lets `DAILY_TITLE` stand in the code.
   `daily-english.spec.ts` and `e2e/daily-languages.spec.ts` hold all of this.
 - **The built page** is `birdle.html`,
   written by `tools/card-pages/card-pages.mjs` beside the card pages:
