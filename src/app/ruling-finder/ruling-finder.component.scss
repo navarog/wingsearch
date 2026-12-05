@@ -1,0 +1,249 @@
+// The dialog's surface. The pane around it is sized in styles.scss (`.ruling-finder-panel`), because
+// it belongs to the overlay and not to this component; `max-height: inherit` hands that limit down
+// through the dialog container, so the results scroll and the question stays where it is.
+:host {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    height: 100%;
+    max-height: inherit;
+    padding: 16px 24px 0;
+    border-radius: 8px;
+    background-color: #f5f6f1;
+    box-shadow: 0 11px 15px -7px rgba(0, 0, 0, .2), 0 24px 38px 3px rgba(0, 0, 0, .14), 0 9px 46px 8px rgba(0, 0, 0, .12);
+    color: rgba(0, 0, 0, .87);
+}
+
+.finder-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    h2 {
+        margin: 0;
+        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-size: 34px;
+        line-height: 40px;
+        color: #666666;
+    }
+}
+
+.finder-close {
+    margin-right: -12px;
+    color: #666666;
+}
+
+// 16px, not the 15px of the card search: below 16px Safari on a phone zooms the page into a field
+// when it is focused.
+.finder-field {
+    width: 100%;
+    margin: 4px 0 6px;
+    font-size: 16px;
+}
+
+.finder-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    // Out to the surface's edge, so the scrollbar is the dialog's and not a strip inside it.
+    margin: 0 -24px;
+    padding: 6px 24px 20px;
+}
+
+.finder-status {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.4;
+    transition: opacity .12s;
+
+    &.close, &.none {
+        padding: 8px 12px;
+        border-left: 4px solid #33691e;
+        background-color: rgba(0, 0, 0, .04);
+    }
+
+    // The same words would be easy to miss if only they changed, so the bar changes with them.
+    &.none {
+        border-left-color: #a35a00;
+    }
+
+    // While the question is being typed the line is about an older one. It goes out of sight and
+    // keeps its room, so the rulings under it stay where they are.
+    &.waiting {
+        opacity: 0;
+    }
+}
+
+.finder-results, .page-rulings {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+}
+
+// The page of a card the question names. A bar like the status line's, in no colour: this is not a
+// judgement of how close the rulings under it are.
+.card-page {
+    margin: 20px 0 0;
+    padding: 8px 12px;
+    border-left: 4px solid #8a8a8a;
+    background-color: rgba(0, 0, 0, .04);
+    font-size: 15px;
+    line-height: 1.4;
+
+    .card-link {
+        margin-right: 0;
+        font-weight: 500;
+    }
+}
+
+// Straight under the status line when the question's words found nothing.
+.finder-status + .card-page {
+    margin-top: 12px;
+}
+
+// Typography follows the card dialog's `.rulings` block and the rulings view: Jost 300 at 18px, the
+// heading in CardenioModern.
+.ruling {
+    padding: 12px 0 14px;
+    border-top: 1px solid rgba(0, 0, 0, .14);
+    font-family: Jost, sans-serif;
+    font-weight: 300;
+    font-size: 18px;
+    // The card dialog sets these paragraphs on the page's 20px lines. Here they are read one after
+    // another, several lines each, so they get a little more room.
+    line-height: 1.3;
+}
+
+.nearest .ruling {
+    border-top-style: dashed;
+}
+
+.ruling-header {
+    display: flex;
+    align-items: baseline;
+
+    h3 {
+        margin: 0;
+        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    // The icon is 12px, as in the card dialog; the padding is what a finger gets to aim at.
+    .source {
+        flex: none;
+        display: inline-flex;
+        padding: 8px;
+        margin: -8px -8px -8px -2px;
+        cursor: pointer;
+
+        mat-icon {
+            width: 12px;
+            height: 12px;
+        }
+    }
+}
+
+.ruling-text {
+    margin-top: 6px;
+}
+
+.ruling-cards {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #666666;
+
+    .label {
+        text-transform: uppercase;
+        font-size: 14px;
+        letter-spacing: 0.04em;
+        margin-right: 4px;
+    }
+}
+
+.card-link {
+    color: #33691e;
+    cursor: pointer;
+    margin-right: 4px;
+    text-decoration: none;
+
+    &:hover {
+        text-decoration: underline;
+    }
+
+    // A comma between the links, drawn rather than written: the list is a run of anchors, and a
+    // literal comma in the template would end up inside one of them.
+    &:not(:last-of-type)::after {
+        content: ",";
+        color: #666666;
+    }
+}
+
+.more, .examples button {
+    font: inherit;
+    color: #33691e;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    text-align: left;
+    text-decoration: underline;
+}
+
+.finder-intro {
+    font-size: 15px;
+    line-height: 1.5;
+
+    p {
+        margin: 0 0 12px;
+    }
+
+    .examples-label {
+        margin-bottom: 4px;
+        color: #666666;
+    }
+}
+
+.examples {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    button {
+        padding: 6px 0;
+        font-family: Jost, sans-serif;
+        font-size: 17px;
+    }
+}
+
+@media screen and (max-width: 599px) {
+    // The pane fills the screen here, so the surface is the screen: no corners, no shadow.
+    :host {
+        padding: 10px 16px 0;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .finder-header h2 {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    .finder-close {
+        margin-right: -8px;
+    }
+
+    .finder-body {
+        margin: 0 -16px;
+        padding: 6px 16px 20px;
+    }
+
+    .ruling {
+        font-size: 16px;
+    }
+
+    .ruling-header h3 {
+        font-size: 18px;
+    }
+}
