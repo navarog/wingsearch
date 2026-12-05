@@ -23,10 +23,15 @@
     }
 }
 
+// The credit. Its box is there before the credit is, and where the plate has a column of its own
+// the page gives it the room of the longest credit (`--caption-room`), so that the column is as tall
+// before the file of credits has arrived as after, and nothing under it moves.
 figcaption {
     display: flex;
     flex-wrap: wrap;
+    align-content: flex-start;
     gap: 2px;
+    min-height: var(--caption-room, 0);
     margin-top: 8px;
     font-family: Jost, sans-serif;
     font-size: 13px;
@@ -41,8 +46,29 @@ figcaption {
 
     .source,
     .ground,
-    .also {
+    .also,
+    .note {
         flex-basis: 100%;
+    }
+
+    .note {
+        margin-top: 4px;
+    }
+
+    // The way to the list of every plate's credit: a button, drawn as the caption's link is.
+    .all {
+        margin-top: 4px;
+        padding: 0;
+        border: 0;
+        background: none;
+        font: inherit;
+        color: #33627a;
+        cursor: pointer;
+
+        &:hover,
+        &:focus-visible {
+            text-decoration: underline;
+        }
     }
 
     a {

@@ -1,0 +1,40 @@
+@if (rows$ | async; as rows) {
+  <h2 matDialogTitle>{{'Plate credits' | translate}} <span class="count">({{rows.length}})</span></h2>
+
+  <div matDialogContent class="plate-credits">
+    <p>
+      {{'The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.' | translate}}
+    </p>
+    <p>
+      {{'The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.' | translate}}
+    </p>
+    <p>
+      {{'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, or where its page says that the plate shows another bird.' | translate}}
+    </p>
+    <ul>
+      @for (row of rows; track row.id) {
+        <li>
+          <span class="bird">{{row.name}}</span>
+          <span class="credit">{{row.line}}</span>
+          @if (row.scan) {
+            <span class="source">{{words('Scan')}}:
+              {{scan(row)[0]}}<a [href]="row.page" target="_blank" rel="noopener noreferrer"
+                >{{row.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{scan(row)[1]}}</span>
+          } @else {
+            <span class="source">{{words('Source')}}:
+              <a [href]="row.page" target="_blank" rel="noopener noreferrer"
+                >{{row.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
+          }
+          <span class="ground">{{row.ground | translate}}{{row.detail}}</span>
+          @if (row.also) {
+            <span class="ground">{{'Also on the plate' | translate}}: <i>{{row.also.join(', ')}}</i></span>
+          }
+        </li>
+      }
+    </ul>
+  </div>
+
+  <div matDialogActions>
+    <button mat-button matDialogClose><b>Close</b></button>
+  </div>
+}

@@ -1,4 +1,7 @@
-<div class="content-wrapper" [style]="getBirdSilhouette() | async">
+<!-- One subscription for the card: the picture and, on a plate, the printed beak direction
+     both follow the chosen pack. -->
+@let assetPack = assetPack$ | async;
+<div class="content-wrapper" [style]="getBirdSilhouette(assetPack)">
   <div class="upper-row">
     <div class="grey-square">
       <div class="habitats">
@@ -40,7 +43,10 @@
           </picture>
         }
       </div>
-      @if (showBeakDirection) {
+      @if (plateShown(assetPack)) {
+        <span class="beak printed" [class.neither]="printedBeak.neither" [innerHTML]="printedBeak.icons | iconize"
+          [attr.title]="'Beak direction' | translate"></span>
+      } @else if (showBeakDirection) {
         <span [innerHTML]="getBeakDirectionIcon() | iconize" class="beak"></span>
       }
     </div>

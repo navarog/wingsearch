@@ -52,10 +52,13 @@ import { RulingSourcePipe } from './ruling-source.pipe'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
+import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { PagePlateComponent } from './page-plate/page-plate.component'
 import { CardPageBarComponent } from './bird-card/card-page-bar/card-page-bar.component'
 import { CardTilesComponent } from './bird-card/card-tiles/card-tiles.component'
 import { BonusStripComponent } from './bonus-card/bonus-strip/bonus-strip.component'
+import { RulingFinderComponent } from './ruling-finder/ruling-finder.component'
+import { RulingFinderLinkComponent } from './ruling-finder/ruling-finder-link.component'
 import { LenientUrlSerializer, ViewUrlStrategy } from './view-url-strategy'
 import { SitePlatformLocation } from './browser-history'
 
@@ -84,10 +87,13 @@ import { SitePlatformLocation } from './browser-history'
     FitTextDirective,
     SafePipe,
     SpeciesLinksComponent,
+    PlateCreditsDialogComponent,
     PagePlateComponent,
     CardPageBarComponent,
     CardTilesComponent,
     BonusStripComponent,
+    RulingFinderComponent,
+    RulingFinderLinkComponent,
   ],
   imports: [
     BrowserModule,
