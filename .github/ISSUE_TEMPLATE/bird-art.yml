@@ -4,7 +4,8 @@
 # of the fields, their labels and their order, the two licences and the three statements are a
 # contract with that script: test/bird-art-form.test.mjs fails when one side is changed without
 # the other. The descriptions, the placeholders and the text at the top can be changed freely,
-# apart from the numbers in the picture's description, which are the script's limits.
+# apart from two things in the picture's description: its numbers, which are the script's limits,
+# and a way to add the file without dragging it, because a phone has no dragging.
 #
 # A link can fill two fields, by their ids: bird and card.
 # (.../issues/new?template=bird-art.yml&bird=Acorn+Woodpecker&card=2)
@@ -52,7 +53,7 @@ body:
     id: picture
     attributes:
       label: "Your picture"
-      description: "The picture goes into this text box: drag your file onto it or paste it, and wait until a line with its address appears. One PNG or JPEG file of at most 10 MB, upright, 2 wide by 3 tall, at least 900 by 1350 pixels. The background is transparent or one plain colour. Keep the top fifth and the bottom quarter clear: the card prints the bird's name and its power there."
+      description: "The picture goes into this text box: drag your file onto it, paste it, or use the box's own control for adding a file where it has one, and wait until a line with its address appears. One PNG or JPEG file of at most 10 MB, upright, 2 wide by 3 tall, at least 900 by 1350 pixels. The background is transparent or one plain colour. Keep the top fifth and the bottom quarter clear: the card prints the bird's name and its power there."
       placeholder: "Drag your picture into this box."
     validations:
       required: true

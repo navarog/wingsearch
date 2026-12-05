@@ -470,6 +470,8 @@ test('the picture goes into a text box that takes files, and its words name the 
   assert.equal(picture.attributes.render, undefined, 'the box takes files')
   const words = picture.attributes.description
   assert.match(words, /goes into this text box/)
+  // Dragging and pasting are not all it names: a phone has no dragging, and a visitor there adds a file with a control.
+  assert.match(words, /\bdrag\b.*\bpaste\b.*\bor use the box's own control for adding a file\b/, 'a way to add the file without dragging it')
   assert.match(words, /PNG or JPEG/)
   assert.ok(words.includes(`at most ${LIMITS.bytes / 2 ** 20} MB`), 'the largest file')
   assert.ok(words.includes(`at least ${LIMITS.minWidth} by ${LIMITS.minHeight} pixels`), 'the smallest picture')

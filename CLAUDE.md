@@ -3906,7 +3906,12 @@ What is here is the form, where the pictures go, and the only way in.
   The script reads the text of the issue the form makes: a `###` heading for each field's label, in the form's order.
   The ids of the fields, their labels, their order, their kinds and which must be filled in are `FIELDS` in `form.mjs`, the two licences `LICENCES` and the three boxes `STATEMENTS`.
   `test/bird-art-form.test.mjs` fails when one side differs from the other, so **a heading that is renamed or a field that is added goes into both files in one commit**.
-  The descriptions and the text at the top of the form can be changed freely, apart from the numbers in the picture's description, which the test holds to the script's limits.
+  The descriptions and the text at the top of the form can be changed freely,
+  apart from two things in the picture's description that the test holds:
+  its numbers,
+  which are the script's limits,
+  and a way to add the file without dragging it,
+  because a phone has no dragging.
   What the form asks is the owner's ruling and the same test holds it:
   the bird and the card's number,
   the picture,
