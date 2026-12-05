@@ -362,12 +362,15 @@ With the file of credits held back instead,
 the page must hold the plate's place with no picture in it,
 and when the credit arrives nothing in the page may move:
 the parts of the sheet are measured before and after,
-and the browser's own layout-shift entries must be none,
+and from the moment the credit is let through the browser must report no layout shift inside the page,
 at 390,
 900,
 1200,
 1280,
 1424 and 1920px.
+What moves while the page itself loads is not this test's matter:
+it waits for the page's pictures and fonts and empties the browser's list of shifts just before it lets the credit through,
+and [card-page.spec.ts](card-page.spec.ts) holds the load.
 From 1200px the plate has a column of its own and the page holds the room of the longest credit there,
 so the longest credits are opened in every language that has words for them,
 in a column 270px and 320px wide,
@@ -391,6 +394,42 @@ its source and the link to its scan,
 and no row for a plate that is held back,
 `ngsw.json` lists no plate,
 and no test makes a request to a Wikimedia host.
+
+With the cookie question unanswered,
+one test walks everything the pack adds or moves,
+at 1280×800,
+900×800 and 390×844:
+the "Bird display" field with the Fan Art toggle and Reset beside it,
+the three options,
+a pack's note with Close and "Plate credits",
+the list of credits with its first two links and Close,
+the cards of the list's first page that show a plate and the printed-direction marker on each,
+the page's plate,
+the link to the scan's page and "Plate credits" under it,
+and the question's own two buttons,
+under the open panel and again at the end.
+For each part it asks the browser what a press would land on,
+at the part's middle and 4px inside either end,
+where the part stands and again scrolled to the lower edge of the window,
+and then presses the part at its middle,
+with the mouse or,
+on the phone,
+with a finger.
+The page itself says where each press landed, by a listener that hears a click before anything else does.
+A press on a link to a scan's page or on one of the question's buttons is stopped once it has been heard,
+because the first would open another site and the second would answer the question;
+every other press goes on to do what it does,
+and the test checks that it did.
+At the end no cookie is written, no second tab is open and the question is still there.
+The two wide sizes run in the desktop project and the phone's size in the phone project.
+The dialogs and the select's list are drawn in the browser's top layer,
+which the question is not in,
+so nothing done to the question's place in the page can lay it over them;
+there the walk guards against whatever is put into that layer after them.
+After a press with the mouse the test moves the mouse away:
+left on Reset it keeps Reset's tooltip up,
+and that tooltip is drawn over the "Bird display" field and takes a press at the field's middle (known, and not mended).
+With `E2E_PICTURES=<folder>` the walk leaves a picture of each of its states in that folder.
 
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address.
 It filters the list and reloads;

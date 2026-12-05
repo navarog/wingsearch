@@ -144,6 +144,7 @@ a plate that is held back has a reason and no picture,
 what was kept of the first import is unchanged,
 no plate the review dropped is shipped,
 the numbers the folder's README and this file give for the pack are the records',
+what the two say of the Emu's page is what the held list quotes of it,
 and the feature's strings are in every language file.
 It also runs `scripts/plates/import-plates.py`,
 which is the rule:
@@ -231,6 +232,13 @@ with one request for its file,
 the card's,
 and the longest credits inside the page at 390 and 320px;
 a library named with the citation it asks for;
+with the cookie question unanswered,
+at 1280,
+900 and 390px,
+every part the pack adds or moves taking a press of its own,
+at its middle and just inside either end,
+as it stands and at the lower edge of the window,
+with no cookie written and the question still there at the end;
 and a made-up plate from a book in a library,
 whose credit names the library that scanned it and that source).
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
@@ -2073,7 +2081,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `search.component.spec.ts` and the first test of `e2e/plates.spec.ts` are the ones that would need to say so.
 - **The page's plate follows the same choice.**
   The page of a card was built to show a plate to every visitor, whatever pictures they had chosen for the cards.
-  With the pack's data that would have put a plate on the page of 357 cards for everyone and fetched the credits file on the first of them, while the pack is hidden and off by default everywhere else.
+  With the pack's data that would have put a plate on the page of every card that has one,
+  for every visitor,
+  and fetched the credits file on the first of them,
+  while the pack is hidden and off by default everywhere else.
   So `PagePlates.plateOf()` asks `pageShowsPlate(assetPack)` (in `asset-packs.ts`): a plate on the page for a visitor who has chosen the plates, and for nobody else.
   The other way,
   a plate on every card's page whatever the choice,
@@ -2101,7 +2112,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   artist · work · year (41 of the 357 show no work:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
-  which is all most of the 41 have),
+  which is all most of them have),
   one line for where the scan is from,
   the ground in words,
   any second species on the plate,
@@ -2122,7 +2133,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     where it names nobody,
     "Source: Wikimedia Commons".
     Either way it is one line, and the source's name is the link to the scan's own page, in a new tab.
-    Most of the fifteen names are libraries and museums; two are not (a website about birds on two plates, an auction house on one), which is why the list says "or other holder".
+    Most of the names are libraries and museums; some are not (a website about birds, an auction house), which is why the list says "or other holder".
     The name is the one the page writes, so the French national library's digital library is "Gallica Digital Library" on two plates and "Bibliothèque nationale de France" on a third.
     "via" is a translatable string with `{institution}` and `{source}` where the names go (`SCAN_VIA`, `scanWords()` in `plates.service.ts`),
     because the link stands in the middle of the sentence in some languages;
@@ -2225,10 +2236,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
   46 are held back:
-  8 whose file was changed after the scan was made (the page says so: in its file history for seven, in its "Other versions" field for card 303),
+  8 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
   1 whose file carries a copyright notice,
   36 whose page states CC BY or CC BY-SA,
-  and 1 whose page says that the plate shows another bird than the card's (the Emu's, card 286: a plate of the King Island emu).
+  and 1 whose page says that the plate shows another bird than the card's (the Emu's,
+  card 286:
+  its page says the plate is "of (Dromaius parvulus) which is now a synonym of the Kangaroo Island Emu (Dromaius baudinianus)",
+  and that "the specimen was later shown to come from King Island instead").
   On the site a bird whose plate is held back is a bird without a plate.
 - **The grounds say what must be true, the record says where it was read.**
   `artist`: everyone the source names as an artist died more than 100 years ago (1925 or earlier), not only the artist the credit prints.

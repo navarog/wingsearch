@@ -961,6 +961,10 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         why(/^The page states a licence that the pack cannot credit yet\.$/), why(/^The plate shows another bird than the card's\./),
         Object.values(manifest).filter(credit => credit.scan).length,
     ], 'scripts/plates/README.md')
+    // Both texts name the one plate whose page says it in another field than its file history.
+    const otherVersions = Object.keys(held).filter(id => held[id].why.includes('"Other versions" field'))
+    const named = readme.match(/in its file history or, for card (\d+), in its "Other versions" field/)
+    assert.deepEqual(named?.slice(1), otherVersions, 'scripts/plates/README.md, the plate whose page says it in "Other versions"')
 
     const front = read('README.md').match(/The (\d+) plates are in the public domain;.* A further (\d+) plates have a record and are held back,/)
     assert.ok(front, 'README.md no longer has the sentences with the pack\'s numbers')
@@ -971,6 +975,60 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const noted = notes.match(/(\d+) public-domain plates from old bird books \((\d+) birds, (\d+) hummingbirds\) in `assets\/cards\/birds-plates\/<id>\.webp`, ([\d.]+) MB/)
     assert.ok(noted, 'CLAUDE.md no longer has the sentence with the pack\'s numbers')
     assert.deepEqual(noted.slice(1), [total, total - hummingbirds, hummingbirds].map(String).concat(megabytes), 'CLAUDE.md')
+
+    // The other numbers of that section, each counted here as its sentence means it. Which way a card
+    // faces is read as the beak filter reads it: a card with two birds that face left faces left, and a
+    // card that faces neither way is opposite to no plate.
+    const side = faces => /^L+$/.test(faces) ? 'L' : /^R+$/.test(faces) ? 'R' : null
+    const credits = Object.values(manifest)
+    const kept = Object.values(plates)
+    const sentences = [
+        ['how many plates are held back', /Another (\d+) plates have a record and are held back/, [Object.keys(held).length]],
+        ['how many credits show no work', /artist · work · year \((\d+) of the (\d+) show no work:/,
+            [credits.filter(credit => !credit.work).length, total]],
+        ['how many credits name who the scan comes from', /\(`scan` in `plates\.json`, (\d+) of the (\d+)\)/,
+            [credits.filter(credit => credit.scan).length, total]],
+        ['which way the survey read the plates', /it calls (\d+) of the (\d+) opposite to the printed card and (\d+) unclear,/, [
+            kept.filter(plate => side(plate.plateFaces) && side(plate.printedFaces) && side(plate.plateFaces) !== side(plate.printedFaces)).length,
+            total,
+            kept.filter(plate => plate.plateFaces === 'U').length,
+        ]],
+        ['how many plates have a record', /The (\d+) plates that have a record were picked by the plate survey/, [Object.keys(everything).length]],
+        ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
+        ['why plates are held back', new RegExp('(\\d+) are held back: (\\d+) whose file was changed after the scan was made '
+            + '\\(the page says so, in its file history or, for card (\\d+), in its "Other versions" field\\), '
+            + '(\\d+) whose file carries a copyright notice, (\\d+) whose page states CC BY or CC BY-SA, '
+            + 'and (\\d+) whose page says that the plate shows another bird than the card\'s'), [
+            Object.keys(held).length, why(/^The file is not the scan as it was made\./), ...otherVersions.map(Number),
+            why(/^The file's embedded data names .* copyright/), why(/^The page states a licence that the pack cannot credit yet\.$/),
+            why(/^The plate shows another bird than the card's\./),
+        ]],
+    ]
+    for (const [what, sentence, counted] of sentences) {
+        const typed = notes.match(sentence)
+        assert.ok(typed, `CLAUDE.md no longer has the sentence that says ${what}`)
+        assert.deepEqual(typed.slice(1).map(Number), counted, `CLAUDE.md, ${what}`)
+    }
+    // "CC BY or CC BY-SA": the licences those pages state are of these two kinds, and both are there.
+    const licences = Object.values(held).map(entry => entry.licence).filter(Boolean)
+    assert.deepEqual(licences.filter(licence => !/^CC-BY(-SA)?-\d/.test(licence)), [])
+    for (const kind of [/^CC-BY-\d/, /^CC-BY-SA-\d/]) assert.ok(licences.some(licence => kind.test(licence)), `no plate is held back for ${kind}`)
+})
+
+// The README and the project notes say what the Emu's page says of its plate, and say it in the page's
+// own words: the two passages that the Emu's line of decisions.json quotes. The first of them is that
+// line's `words`, which scripts/plates/check-fetched.py finds on the fetched page.
+test('what the README and the project notes say of the Emu\'s page is what its line of the held list quotes', () => {
+    const emu = held['286']
+    assert.equal(emu?.bird, 'Emu', 'the Emu\'s plate is no longer held back: the two texts say it is, and why')
+    const quoted = [...emu.why.matchAll(/"([^"]+)"/g)].map(passage => passage[1])
+    assert.equal(quoted.length, 2)
+    assert.equal(quoted[0], emu.words)
+    for (const path of ['scripts/plates/README.md', 'CLAUDE.md']) {
+        const said = read(path).replace(/\s+/g, ' ').match(/card 286: its page says the plate is "([^"]+)", and that "([^"]+)"\)/)
+        assert.ok(said, `${path} no longer says what the Emu's page says of its plate`)
+        assert.deepEqual(said.slice(1), quoted, path)
+    }
 })
 
 // The offline cache. Listing the plates in the service worker's asset group would put a hash line

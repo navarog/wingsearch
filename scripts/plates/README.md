@@ -212,7 +212,9 @@ A plate that should not be shown for now keeps its record. It gets one line unde
 today: the file was changed after the scan was made (the page says so, in its file history or, for
 card 303, in its "Other versions" field), the file carries a copyright notice, the page states a
 licence that asks for credit, and the page says that the plate shows another bird than the card's
-(the Emu's plate, card 286, which its page calls a plate of the King Island emu):
+(the Emu's plate, card 286: its page says the plate is "of (Dromaius parvulus) which is now a
+synonym of the Kangaroo Island Emu (Dromaius baudinianus)", and that "the specimen was later shown
+to come from King Island instead"):
 
 ```json
 "186": { "bird": "Peregrine Falcon", "why": "The file is not the scan as it was made. …", "words": "clean edges" }
