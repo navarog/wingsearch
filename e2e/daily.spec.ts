@@ -150,9 +150,14 @@ test('a whole game is won by keyboard alone, from the first key to the share but
   await expect(result).toHaveText('Solved in 3!')
   await expect(result).toBeFocused()
   await expect(reveal(page).locator('.name')).toHaveText(NAME)
-  await expect(reveal(page).locator('.plate img')).toHaveAttribute('alt', `Picture of ${NAME}`)
-  await expect(reveal(page).locator('.plate img')).toHaveJSProperty('complete', true)
+  // The bird is drawn as its card, the list's own, and only now is its picture asked for.
+  await expect(reveal(page).locator('.card app-bird-card .title')).toHaveText(NAME)
+  await expect.poll(() => guard.requests.filter(url => pictureOf(ANSWER).test(url)).length, { message: 'requests for the bird\'s picture' })
+    .toBe(1)
 
+  // The card is the first stop after the result, and the share button the next.
+  await page.keyboard.press('Tab')
+  await expect(reveal(page).getByRole('button', { name: `Open the card of ${NAME}` })).toBeFocused()
   await page.keyboard.press('Tab')
   await expect(reveal(page).locator('button.share')).toBeFocused()
   await page.keyboard.press('Enter')
@@ -304,10 +309,10 @@ test('the list links to the puzzle, and Back returns to the list as it was left'
   await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
   await guess(page, NAME)
 
-  // From the solved page to the bird's whole card, and back to the solved page.
-  await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
-  await expectPath(page, `card/${ANSWER.id}`)
+  // From the solved page to the bird's page, which opens over the puzzle, and back to the solved page.
+  await reveal(page).getByRole('button', { name: `Open the card of ${NAME}` }).click()
   await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText(NAME)
+  await expectPath(page, 'birdle')
   await page.goBack()
   await expectPath(page, 'birdle')
   await expect(page.getByRole('dialog')).toHaveCount(0)
@@ -329,66 +334,13 @@ test('the list links to the puzzle, and Back returns to the list as it was left'
   await expect(tiles(page).first()).toBeVisible()
 })
 
-// "See the whole card" opens the bird's page, which has ways out of its own: the way back in its
-// bar, Close, Escape and, where the screen has room beside the sheet, a click there. Each leaves the
-// card for the list, as it does for a card opened from the list; Back from the list is the card
-// again, and Back from the card the solved puzzle. Whichever way the card went, the list behind it
-// is let go of the width the page held it at: left held, the puzzle's page would be held at it.
-const waysOut = 'a card opened from the solved puzzle is left for the list by the page\'s own ways out, and by Back for the puzzle'
-test(waysOut, async ({ page, isMobile }) => {
-  await openDaily(page)
-  await guess(page, NAME)
-  const cardPage = page.locator('.card-page')
-  const held = () => page.evaluate(() => document.body.style.width)
-  const ways: [string, () => Promise<unknown>][] = [
-    ['the way back in the bar', () => cardPage.getByRole('button', { name: 'All cards', exact: true }).click()],
-    ['Close', () => cardPage.getByRole('button', { name: 'Close' }).click()],
-    ['Escape', () => page.keyboard.press('Escape')],
-  ]
-  // On a phone the sheet is as wide as the screen and there is nothing beside it to click on. The
-  // sheet is measured where it lies now, on the page that has opened, and the click is halfway
-  // between the window's edge and the sheet's.
-  if (!isMobile) ways.push(['a click beside the sheet', async () => {
-    const paper = await cardPage.locator('.sheet').boundingBox()
-    expect(paper.x, 'the room beside the sheet').toBeGreaterThan(40)
-    await page.mouse.click(paper.x / 2, 400)
-  }])
-
-  for (const [way, leave] of ways) {
-    await expect(reveal(page).locator('.result'), `at the puzzle before ${way}`).toHaveText('Solved in 1!')
-    await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
-    await expectPath(page, `card/${ANSWER.id}`)
-    await expect(cardPage.locator('h1')).toHaveText(NAME)
-    await expect(page.locator('mat-dialog-container')).toBeFocused()
-    // A dialog opens at four fifths of its size and grows for 150 ms. Until it has, the sheet's
-    // edge is further in than it will be, and a click halfway to it lands on the sheet.
-    await expect(page.locator('.mat-mdc-dialog-surface')).toHaveCSS('transform', 'none')
-    expect(await held(), 'the list is held while the page is open').not.toBe('')
-
-    await leave()
-    await expectPath(page, '')
-    await expect(page.getByRole('dialog'), `the card after ${way}`).toHaveCount(0)
-    await expect(tiles(page).first()).toBeVisible()
-    await expect(page.locator('app-daily-page')).toHaveCount(0)
-    expect(await held(), `the list's width after ${way}`).toBe('')
-
-    await page.goBack()
-    await expectPath(page, `card/${ANSWER.id}`)
-    await expect(cardPage.locator('h1')).toHaveText(NAME)
-    await page.goBack()
-    await expectPath(page, 'birdle')
-    await expect(page.getByRole('dialog')).toHaveCount(0)
-    expect(await held(), 'the list\'s width at the puzzle').toBe('')
-  }
-  await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
-})
-
 // The historical plates are a "Bird display" a visitor chooses, and the puzzle draws its birds in
-// the chosen display, in the reveal as beside a guess. The reveal has no place for a plate's
+// the chosen display, on the reveal's card as beside a guess. A card has no place for a plate's
 // credit; the bird's page has. So on a day whose bird has a plate, a visitor who chose nothing is
 // sent nothing of the plates, from the first load to the bird's own page: no plate's file, and
-// not the file of the plates' credits. A visitor who chose the plates sees the plate in the
-// reveal, and "See the whole card" leads to the page where it stands with its credit.
+// not the file of the plates' credits. A visitor who chose the plates sees the plate on the
+// reveal's card, as on a card of the list, and the card opens the page where the plate stands
+// with its credit.
 test.describe('on a day whose bird has a historical plate', () => {
   const PLATES: Record<string, unknown> =
     JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'extra-assets.json'), 'utf8')).plates
@@ -402,18 +354,25 @@ test.describe('on a day whose bird has a historical plate', () => {
   const silhouette = (bird: { id: number }) => `assets/cards/birds/${bird.id}.webp`
   const plate = (bird: { id: number }) => `assets/cards/birds-plates/${bird.id}.webp`
 
-  /** Plays the day to its end in three guesses, and answers with the reveal's picture once it is loaded. */
+  /**
+   * Plays the day to its end in three guesses, and answers with the picture the reveal's card is
+   * painted with, once the page has asked for all it shows. The card paints its bird as a
+   * background, as a card of the list does.
+   */
   async function solve(page: Page) {
     await openDaily(page, at(DAY))
     await guess(page, WITH_PLATE)
     await guess(page, WITHOUT)
     await guess(page, BIRD['Common name'])
     await expect(reveal(page).locator('.result')).toHaveText('Solved in 3!')
-    const picture = reveal(page).locator('.plate img')
-    await expect.poll(() => picture.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true)
-    await expect(picture).not.toHaveClass(/lost/)
-    return picture
+    const card = reveal(page).locator('.card app-bird-card')
+    await expect(card.locator('.title')).toHaveText(BIRD['Common name'])
+    await page.waitForLoadState('networkidle')
+    const painted = await card.locator('.content-wrapper').evaluate(wrapper => getComputedStyle(wrapper).backgroundImage)
+    return new URL(painted.replace(/^url\("(.*)"\)$/, '$1')).pathname.replace(/^\/wingsearch\//, '')
   }
+  /** The reveal's card, as the button it is. */
+  const openCard = (page: Page) => reveal(page).getByRole('button', { name: `Open the card of ${BIRD['Common name']}` })
   /** The pictures beside the guesses, newest first. */
   const thumbs = (page: Page) => rows(page).locator('img.thumb')
     .evaluateAll((pictures: HTMLImageElement[]) => pictures.map(picture => picture.getAttribute('src')))
@@ -422,12 +381,11 @@ test.describe('on a day whose bird has a historical plate', () => {
     page, guard,
   }) => {
     expect(DAY, 'a day of the first thirty whose bird has a plate').toBeGreaterThan(0)
-    const picture = await solve(page)
-    await expect(picture).toHaveAttribute('src', silhouette(BIRD))
+    expect(await solve(page)).toBe(silhouette(BIRD))
     expect(await thumbs(page)).toEqual([BIRD, birdNamed(WITHOUT), birdNamed(WITH_PLATE)].map(silhouette))
 
-    await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
-    await expectPath(page, `card/${BIRD.id}`)
+    await openCard(page).click()
+    await expectPath(page, 'birdle')
     const dialog = page.getByRole('dialog')
     await expect(dialog.locator('app-bird-card .title')).toHaveText(BIRD['Common name'])
     await expect(dialog.getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
@@ -440,21 +398,22 @@ test.describe('on a day whose bird has a historical plate', () => {
     expect(guard.requests.filter(url => url.endsWith('/' + silhouette(BIRD))).length).toBeGreaterThan(0)
   })
 
-  test('a visitor who chose the historical plates sees the plate in the reveal, and its credit on the bird\'s page', async ({
-    page, context, baseURL,
+  test('a visitor who chose the historical plates sees the plate on the reveal\'s card, and its credit on the bird\'s page', async ({
+    page, context, baseURL, guard,
   }) => {
     const { hostname } = new URL(baseURL)
     await context.addCookies(Object.entries({ consent: 'denied', assetPack: 'plates' })
       .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
-    const picture = await solve(page)
-    await expect(picture).toHaveAttribute('src', plate(BIRD))
-    expect(await picture.evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight])).toEqual([446, 684])
+    expect(await solve(page)).toBe(plate(BIRD))
+    // The plate's file arrived, and the card says which way the printed card faces, as a card of the list does.
+    expect(guard.requests.filter(url => url.endsWith('/' + plate(BIRD))).length).toBeGreaterThan(0)
+    await expect(reveal(page).locator('.card app-bird-card .beak.printed')).toHaveCount(1)
     // Beside a guess: the plate of a bird that has one, the silhouette of one that has none.
     expect(await thumbs(page)).toEqual([plate(BIRD), silhouette(birdNamed(WITHOUT)), plate(birdNamed(WITH_PLATE))])
     await expect(reveal(page).locator('figcaption, .credit')).toHaveCount(0)
 
-    await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
-    await expectPath(page, `card/${BIRD.id}`)
+    await openCard(page).click()
+    await expectPath(page, 'birdle')
     const whole = page.getByRole('dialog').locator('app-page-plate')
     await whole.locator('.frame').scrollIntoViewIfNeeded()
     await expect(whole.getByRole('img')).toHaveAttribute('src', new RegExp(`${plate(BIRD)}$`))
@@ -725,7 +684,7 @@ test.describe('motion', () => {
     expect(await moving(page), 'animations straight after the last guess').toBe(0)
     // The reveal is there at once, whole.
     await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
-    expect(await reveal(page).locator('.plate').evaluate(plate => getComputedStyle(plate).opacity)).toBe('1')
+    expect(await reveal(page).locator('.card').evaluate(card => getComputedStyle(card).opacity)).toBe('1')
     // And nothing started and ended between those looks.
     await drawn(page)
     expect(await started(page), 'what started to move during the game').toEqual([])
@@ -1011,7 +970,8 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       await page.setViewportSize({ width, height })
       const ON_THE_PAGE = `app-daily-page :is(${CONTROLS})`
       const HEAD = ['a.back', 'button.open-help', 'button.open-stats']
-      const ROW = 'div.row'
+      // A guess's row is a stop of its own and holds one button, which opens the bird's card.
+      const ROW = ['div.row', 'button.open']
       /** In this state of the page, the controls `selector` finds are exactly `wanted`, and each takes a tap at its middle. */
       const everyTap = async (state: string, selector: string, wanted: string[]) => {
         await atRest(page)
@@ -1044,20 +1004,31 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       for (const name of wrongGuesses(3)) await guess(page, name)
       await expect(page.locator('button.hint')).toBeVisible()
       await everyTap('three guesses', ON_THE_PAGE, [...HEAD, 'input', 'button.go', 'button.hint', 'button.give-up',
-        ROW, ROW, ROW, ...ASKED])
+        ...ROW, ...ROW, ...ROW, ...ASKED])
 
       await page.locator('button.hint').click()
       await expect(page.locator('.hints li')).toHaveCount(1)
       await page.locator('.give-up').click()
       await expect(page.locator('.give-no')).toBeFocused()
       await everyTap('a hint and the give-up question', ON_THE_PAGE, [...HEAD, 'input', 'button.go', 'button.give-no', 'button.give-yes',
-        ROW, ROW, ROW, ...ASKED])
+        ...ROW, ...ROW, ...ROW, ...ASKED])
       await page.locator('.give-no').click()
       await expect(page.locator('.sure')).toHaveCount(0)
 
       await guess(page, NAME)
       await expect(reveal(page).locator('.result')).toHaveText('Solved in 4!')
-      await everyTap('the solved page', ON_THE_PAGE, [...HEAD, 'button.share', 'a.card', 'button.results', ROW, ROW, ROW, ROW, ...ASKED])
+      // The day's bird's card is one button, before the words beside it.
+      await everyTap('the solved page', ON_THE_PAGE, [...HEAD, 'div.card', 'button.share', 'button.results',
+        ...ROW, ...ROW, ...ROW, ...ROW, ...ASKED])
+
+      // A bird's card over the puzzle: its bar's way back and Close, and then the puzzle as it was.
+      await rows(page).last().locator('button.open').click()
+      await expect(page.locator('.card-page-panel app-card-page-bar .back')).toHaveText(/Back to Birdle/)
+      await expect(page.locator('.mat-mdc-dialog-surface')).toHaveCSS('transform', 'none')
+      await everyTap('a card over the puzzle', '.card-page-panel app-card-page-bar button', ['button.back', 'button.mdc-icon-button'])
+      await page.locator('.card-page-panel app-card-page-bar .back').click()
+      await expect(page.locator('.card-page-panel')).toHaveCount(0)
+      await expect(question(page)).toBeVisible()
 
       await reveal(page).locator('button.results').click()
       await expect(page.locator('app-daily-stats dialog')).toBeVisible()
@@ -1304,10 +1275,11 @@ test.describe('what Analytics is told', () => {
       `puzzle_guess puzzle_number=${TODAY} guess_number=1`, `puzzle_solved puzzle_number=${TODAY} guesses=1`]
     await expect.poll(() => said(told)).toEqual(game)
 
-    // The link to the bird's card, the card open, and Back: nothing is sent, so the bird is not named.
-    await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
+    // The bird's card pressed, its page open over the puzzle, and Back: nothing is sent, so the bird is not named.
+    await reveal(page).getByRole('button', { name: `Open the card of ${NAME}` }).click()
     await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText(NAME)
     await page.goBack()
+    await expect(page.getByRole('dialog')).toHaveCount(0)
     await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
     await page.goBack()
     await expect(searchBox(page)).toHaveValue('heron')
