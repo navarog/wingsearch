@@ -6,10 +6,10 @@
       {{'The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.' | translate}}
     </p>
     <p>
-      {{'The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.' | translate}}
+      {{'The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.' | translate}}
     </p>
     <p>
-      {{'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, or where its page says that the plate shows another bird.' | translate}}
+      {{'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, or where the bird stands in a painted scene.' | translate}}
     </p>
     <ul>
       @for (row of rows; track row.id) {
@@ -26,6 +26,9 @@
                 >{{row.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
           }
           <span class="ground">{{row.ground | translate}}{{row.detail}}</span>
+          @for (fact of facts(row); track fact) {
+            <span class="ground fact">{{fact}}</span>
+          }
           @if (row.also) {
             <span class="ground">{{'Also on the plate' | translate}}: <i>{{row.also.join(', ')}}</i></span>
           }

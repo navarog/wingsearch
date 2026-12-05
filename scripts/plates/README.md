@@ -12,20 +12,23 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 | `fetched.tsv` | every file that was fetched for the pack: its address, the time of the request, its size and its SHA-256 |
 | `check-fetched.py` | finds every file of that table, and every passage a record quotes, in a folder that holds the fetched files |
 | `import-plates.py` | checks every record and its picture, and writes the credits the site shows |
-| `decisions.json` | `held`: the plates that have a record and are held back, each with the reason. And the hand review of the plates the plate survey proposed: which were left out and why, which credits the survey had wrong, who each scan's Artist field names |
+| `cut-plate.py` | cuts a scan to the card: the cutter every picture of the pack was cut with. `--check` cuts them all again and compares |
+| `requirements.txt` | the three packages the cutter needs, pinned; nothing else in this folder needs a package |
+| `decisions.json` | `held`: the plates that have a record and are held back, each with the reason. And the hand review of the plates the plate survey proposed: which were left out and why, which credits the survey had wrong, who each scan's Artist field names; under `again`, the birds it left out that have a plate from another scan |
 | `strings.json` | the interface strings of the feature, with a note for translators on each |
 | `add-strings.py` | adds those strings to the translation workbooks |
 
 ## What the pack holds
 
-The pack holds 357 plates: 334 birds and 23 hummingbirds. 46 more have a record and are held back:
-8 whose file was changed after the scan was made, 1 whose file carries a copyright notice,
-36 whose page states a licence that asks for credit, and 1 whose page says that the plate shows
-another bird. 141 credits name who the scan comes from.
+<!-- numbers -->
+The pack holds 419 plates: 396 birds and 23 hummingbirds; 357 are files of Wikimedia Commons and 62 are leaves of books at the Internet Archive. 58 more have a record and are held back: 8 whose file was changed after the scan was made, 1 whose file carries a copyright notice, 36 whose page states a licence that asks for credit, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, and 5 whose bird stands in a painted scene. 203 credits name who the scan comes from.
+<!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
 
-Every picture is a scan from Wikimedia Commons, cut to the card. The scans and their file pages
+Every picture is a scan, cut to the card, and the pack has two sources.
+
+**Files of Wikimedia Commons.** The scans and their file pages
 were fetched on 4 December 2026, each file once, one request at a time and at least five seconds
 apart, by a program that names this repository to the server in every request. What was asked for
 is pages of `commons.wikimedia.org` and renditions of the files on `upload.wikimedia.org`, each by
@@ -35,12 +38,23 @@ fetch of the same renditions; every rendition in the table is byte for byte the 
 was cut from ("Where the first 403 plates come from", below). So the table says what each file was
 when it was fetched on 4 December, not that this was the only time anyone asked for it.
 
+**Leaves of books at the Internet Archive.** For each book the table has its record at the Archive
+(`https://archive.org/metadata/<item>`), for each plate the picture of its leaf as the Archive's
+book reader serves it 960 pixels wide, and for some volumes the text of the scan, where a record
+quotes a title page. They were fetched on 4 and 5 December 2026, one request at a time and at
+least three seconds apart, by a program that tells the Archive this repository and the AI model
+that is asking. The table lists the files the records rest on, each with the time of the request
+that the copy the record quotes came from. The records of three of the books had been asked for
+once before and were asked for again; every other file was fetched once. Finding the books took
+other requests, which are not in the table.
+
 ## What a plate needs
 
 A plate can come from any source that is in the public domain and that gives the same record. A
-file on Wikimedia Commons is one such source; a book in a library, with the leaf the plate is on,
-is another. The record is ours: it is written into `records.json`, and the import reads it from
-there, not from a page of the source.
+file on Wikimedia Commons is one such source; a book at the Internet Archive, with the leaf the
+plate is on, is the other the pack has ("A plate from a book at the Internet Archive", below). The
+record is ours: it is written into `records.json`, and the import reads it from there, not from a
+page of the source.
 
 One entry per plate, by card id:
 
@@ -51,12 +65,13 @@ One entry per plate, by card id:
 | `source.name`, `source.page` | what the source is called, and the address of its page for the plate. For a book: the book's record |
 | `scan.page` | the address of the scan's own page. For a book: the leaf. For a file on Wikimedia Commons the file page is both, and `scan.file` and `scan.original` are the file's name and address |
 | `scan.by`, `scan.cite` | the library, museum or other holder the scan comes from, where the scan's page names one (below); and the citation it asks for, which the credit then prints in the place of the name |
-| `ground` | why the plate is in the public domain: one of the four grounds below |
+| `ground` | why the plate is in the public domain: one of the five grounds below |
 | `evidence` | what the ground rests on, and `evidence.read`: where that was read |
-| `fetched` | the two files the plate was fetched as, by address and SHA-256: the scan's page, and the rendition the picture is cut from. Both are rows of `fetched.tsv` |
+| `fetched` | the two files the plate rests on, by address and SHA-256: the scan's page, and the rendition the picture is cut from. Both are rows of `fetched.tsv`. For a plate from a book the page is the book's record, one row that the plates of the book share |
 | `read` | where each thing the site shows was read, in the words of a fetched page (below) |
-| `pageSays` | the source's page in its own words: who it names as the artist (`artist`), its dates (`date`, `publicationDate`), and its licence or public-domain statement (`licence`); where it links the artists to people with life dates, their names and years of death (`people`) |
+| `pageSays` | the source's page in its own words: who it names as the artist (`artist`), its dates (`date`, `publicationDate`), and its licence or public-domain statement (`licence`); where it links the artists to people with life dates, their names and years of death (`people`). For a book: the fields of its record, and `rights: "none"` in the place of `licence` where the record has no field about rights |
 | `also` | other species plainly visible on the plate, by scientific name |
+| `cut` | the settings the picture was cut with, where it was not cut with none ("The cut", below) |
 | `picture` | size and SHA-256 of `src/assets/cards/birds-plates/<id>.webp` |
 | `grade`, `speciesCheck`, `plateFaces`, `printedFaces` | notes of the plate survey on the plates it picked; nothing reads them |
 
@@ -111,26 +126,90 @@ And the French national library is named twice: "Gallica Digital Library", its d
 the two plates whose pages say "This file comes from Gallica Digital Library", and "Bibliothèque
 nationale de France" on the one whose page names the library and its department.
 
-## The four grounds
+## A plate from a book at the Internet Archive
+
+The record of such a plate is the same record, read from other files:
+
+- `source.page` is the book's page at the Archive (`https://archive.org/details/<item>`), and
+  `scan.page`, which the credit links to, is the leaf in the book reader
+  (`…/page/n<leaf>/mode/1up`).
+- `scan.by` is the library the scan comes from: the `contributor` field of the book's record,
+  whole and in its spelling. The credit reads "Scan: Smithsonian Libraries, via Internet Archive".
+- `fetched.page` is the book's record (`https://archive.org/metadata/<item>`). The plates of one
+  book share it, so `fetched.tsv` has it once, as a `book` row without a card; `fetched.rendition`
+  is the picture of the leaf, the plate's own row. That picture's address has a query, the only
+  kind of address in the table that may.
+- `read` quotes three kinds of place. An entry with a `field` quotes that field of the book's
+  record, whole: the title for the work, the contributor for the library, the publisher for where
+  the book came out, the volume or the date for the year. An entry with an address under `in`
+  quotes the text of the scan, for a year that only the volume's title page gives.
+  `check-fetched.py` finds both. An entry with `"on": "plate"` quotes words printed on the plate
+  itself: the line under the picture that says who drew it and who put it on stone, and, under
+  `name`, the name the plate prints for its bird, which is what ties the plate to the card. Those
+  were read on the fetched picture, and no script reads them: `check-fetched.py` counts them and
+  says so.
+- The work is printed as the record's title writes it, in the credit's capitals: "Birds of Asia"
+  without an article, because that is the record's title.
+- `pageSays.licence` is what the record states about rights, and `pageSays.licenceField` the
+  field it stands in. "Public domain. The BHL considers that this work is no longer under copyright
+  protection.", "Not in copyright" and `NOT_IN_COPYRIGHT` are such statements; "no known copyright
+  restrictions" alone is not. Where the record has no field about rights at all, the record says
+  `"rights": "none"` and has no `licence`, and the credit says so ("Two facts beside a ground",
+  below). `check-fetched.py` holds both to the fetched record.
+
+The years of death of the artists these plates print (John and Elizabeth Gould, Edward Lear,
+Henry Constantine Richter, William Matthew Hart, John Gerrard Keulemans) are quoted from the
+people's own pages on Wikimedia Commons, which the table already had.
+
+## The five grounds
 
 The ground says what must be true. The record says where that was read.
 
-| `ground` | what must be true | what the record has to hold |
-|---|---|---|
-| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
-| `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
-| `us-before-1929` | the plate was published in the United States before 1929 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"` |
-| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
+| `ground` | what must be true | plates | what the record has to hold |
+|---|---|---|---|
+| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 372 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
+| `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 17 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
+| `us-before-1929` | the plate was published in the United States before 1929 | 22 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field |
+| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 2 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
+| `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 6 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page), and the same year in `evidence.latest` |
 
-On every ground the source itself has to say that the plate is in the public domain
-(`pageSays.licence`). The years are fixed numbers, not "100 years before today": a rule that
-loosens by itself every January is one nobody decided.
+**`printed-by-1849` is arithmetic, and it is there for plates whose artist's year of death was
+read nowhere.** Someone whose plate was in print in 1849 was by then no younger than 16, and nobody
+is known to have lived past 122: 1849 − 16 + 122 = 1955. So the artist died in 1955 at the latest,
+more than 70 years ago, whoever the artist was. The import has the three numbers (`PRINTED_BY`,
+`PAINTER_DEAD_BY`), and the credit prints the two years. The ground asks for one year that was
+read, not "c. 1840" and not a span: the six plates are from Temminck's *Nouveau recueil* (1838),
+Des Murs' *Iconographie ornithologique* (1849) and Spix's *Avium species novae* (its second volume,
+1825, and the first in the edition of 1838).
+
+On every ground but one the source itself has to say that the plate is in the public domain
+(`pageSays.licence`). The one: a book whose record states no rights at all (`pageSays.rights`),
+which the grounds that rest on years that were read allow (`artist`, `us-before-1929`,
+`printed-by-1849`) and the two that rest on the source's word about its author do not. The years
+are fixed numbers, not "100 years before today": a rule that loosens by itself every January is
+one nobody decided.
 
 A source states that an author died long enough ago in its own way. Wikimedia Commons does it with
 a tag (`PD-old-100`, `PD-old-70`), a library with a sentence ("died more than 70 years ago"). The
 import takes either. `pageSays.licence` holds a page's public-domain marks and licences by the
 names of their tags; the tags Commons uses for its own housekeeping are not licences and are left
 out.
+
+### Two facts beside a ground
+
+A credit says why its plate is in the public domain: the ground in words, after the artist, the
+work and the year. Two things can be true of a plate that a reader of that ground should be told,
+and the credit then says each in a sentence of its own, under the plate and in the list of credits:
+
+| in the record | the credit adds | plates |
+|---|---|---|
+| `pageSays.rights`: `"none"` | "The source states no rights in its record of the book." The plate stands on the years that were read, and on nothing the source says. Cassin's *Illustrations* (Philadelphia, 1862), whose record at the Archive has no field about rights | 6 |
+| `evidence.painter`: `{"who": …, "died": …}` beside a ground that rests on a year | "Louis Agassiz Fuertes died in 1927." The ground holds as it is written (published in the United States before 1929), and the credit does not leave out that the painter died less than 100 years ago. `read.died` quotes the words that give the year | 0: the one record that has it is held back |
+
+Both are fields, not free text: the import refuses `rights` that is anything but `"none"`, or that
+stands beside a statement of rights, or under a ground that rests on the source's word; and a
+painter without a year, or whose year no quoted words give. The sentences are strings of the
+`Other` sheet like the grounds.
 
 **The `artist` ground counts everyone the source names as an artist,** not only the artist the
 credit prints. What a record accounts for by itself is the page's Artist field. A page can name
@@ -152,7 +231,12 @@ the names are accounted for:
   written down. For the plates from the survey that is `decisions.json`: its `artists` section by
   the exact field ("J and E Gould E Lear", or a printing firm beside the artists), or the card's
   own `credit` entry when the artist is named elsewhere on the page. Each person's year of death
-  is quoted there too, from the field itself or from the person's page.
+  is quoted there too, from the field itself or from the person's page;
+- `"printed"`: the names are those the plate itself prints under the picture ("J. Gould and H.C.
+  Richter del. et lith."), which is how a plate from a book names its artists. `read.artist`
+  quotes that line, marked `"on": "plate"`, `pageSays.people` has everyone it names with the year
+  of death, and `read.died` quotes each year. The printer the line also names ("Hullmandel &
+  Walton Imp.") printed the stone and is not counted as an artist.
 
 Where a named person's year of death is stated by no fetched page, the plate goes by its
 publication date (`old-publication`) if that is early enough, and is left out if not.
@@ -165,7 +249,7 @@ such plates are held back until the site can credit a licence.
 
 The record has room for one: `licence` (`name` and `url`) in the place of `ground`, and the import
 has a list, `ALLOWED_LICENCES`, which is empty. **Adding a licence to that list is not what
-allowing it takes.** A credit is written from a ground, and the site has words for the four
+allowing it takes.** A credit is written from a ground, and the site has words for the five
 grounds and nothing else. A plate under a licence needs, in the credit under the page's plate and in the
 list of credits, in every language: the author the licence asks to be named, the licence's name
 with a link to its text, the link to the source, and "adapted" where the scan was cut to the card.
@@ -190,32 +274,88 @@ the other packs.
 It refuses, naming the plate and the field, when a record lacks what its ground needs (the table
 above), when a credit has no artist, no date, no source or no page of the scan, when a value the
 site shows has no words under `read`, when a record does not name its two fetched files, when a
+plate from a book does not name the book's page, a leaf of that book, the library its scan comes
+from, the book's record and a picture of one of its leaves, when a fact beside a ground is not
+whole, when the settings of a cut are not ones the cutter has, when a
 card id no longer belongs to the bird the plate was picked for, when one scan is used for two
 birds, when a picture is missing, is not the one the record describes, or is not cut to the card,
 when a page states a licence that asks for credit, and when the pack holds a picture without a
 record.
 
 To add a plate: fetch its scan and the scan's page, add their rows to `fetched.tsv`, cut the scan
-to the card (446 by 684, WebP with transparency; nothing redrawn, recoloured, flipped or
-retouched), write its record into `records.json` with the picture's size and SHA-256 and the
-page's words for everything the credit shows, and run the import with the folder the picture is
-in:
+to the card with `cut-plate.py` (446 by 684, WebP with transparency; nothing redrawn, recoloured,
+mirrored or retouched), look at the cut, write its record into `records.json` with the picture's
+size and SHA-256, the settings of the cut and the page's words for everything the credit shows,
+and run the import with the folder the picture is in:
 
 ```bash
+scripts/plates/cut-plate.py <scan> <folder>/<id>.webp [--turn 90] [--box left,top,right,bottom]
 scripts/plates/import-plates.py --pictures <folder with <id>.webp>
 ```
+
+## The cut
+
+`cut-plate.py` is the plate survey's cutter, less two options the pack never used (a mirror image
+and a frame of another size). It is plain code: it finds the paper's colour, keeps what is clearly
+darker or more saturated than the paper, drops small things (a caption, a plate number, specks),
+and scales what is left into the card's picture box. No model is in it, and no pixel is redrawn,
+recoloured or mirrored: a pixel of the scan is kept or left out. It needs numpy, pillow and scipy
+in the versions `requirements.txt` pins, because another version may round a pixel another way.
+
+```bash
+scripts/plates/cut-plate.py --check <folder with the fetched files> --jobs 8
+```
+
+cuts every picture again from the file its record names and compares the bytes: the 403 of the
+first import and every plate from a book, held back or not. With `PLATES_FETCHED=<folder>` the data
+test runs it.
+
+A page of a book is not a file someone cropped to the plate: it has a caption, a plate number,
+margins, and in some books more. What a record's `cut` may set, and what was set for each book:
+
+| book | how its plates were cut |
+|---|---|
+| Audubon, *The Birds of America*, octavo edition (1840–44) | as they are: the caption and the plate number under the picture are small and are dropped. Two plates are bound sideways and were turned a quarter turn (`turn`), each the way it is bound |
+| Gould, *The Birds of Europe* (1837) | as they are. Fourteen plates are bound sideways and were turned a quarter turn |
+| Gould, *The Birds of Australia*, *The Birds of Great Britain*, *Birds of Asia*, *A Century of Birds from the Himalaya Mountains* | as they are |
+| Cassin, *Illustrations of the Birds of California, Texas, Oregon, British and Russian America* (1862) | the plates are printed on a tint block, whose edge the cutter takes for a drawn line. Five were cut from a box set just inside the block (`box`, in pixels of the page); the sixth is bound sideways, was turned, and needed no box |
+| Temminck, *Nouveau recueil de planches coloriées d'oiseaux*; Des Murs, *Iconographie ornithologique*; Spix, *Avium species novae* | as they are |
+| *The Book of Birds* (one plate, held back) | the page has four pictures: a box around the one of the card's bird |
+
+`threshold`, `minArea` and `holeArea` are the cutter's own three numbers; no plate needed another
+value than the cutter's own.
+
+**Every cut was looked at**, at the card's size, on white, which is the ground the site puts a
+plate on, and on a dark ground, which shows paper that was left in. Three things were seen:
+
+- A white bird on white paper is cut away with the paper. Where what is left no longer reads as
+  the bird (a white egret, gull or swan; a duck or a hawk whose white breast is gone, so that its
+  legs stand apart from it), the plate is held back, for the reason the hand review left such
+  plates out of the first import. Where only part of the bird is white and the rest still reads
+  (the head of the Bald Eagle, the flanks of the eiders), the plate is in the pack: on the site's
+  white ground the missing part reads as white.
+- A plate whose drawing runs to the edge of the page ends there in a straight line. Those are in
+  the pack as they are.
+- A plate whose bird stands in a painted scene has no paper behind the bird to tell from it. Five
+  such plates were cut as a trial (one each from Audubon's water birds, Gould's *Australia*,
+  Buller's *History of the Birds of New Zealand*, Sharpe's *Monograph of the Paradiseidae* and *The
+  Book of Birds*), and they and every other plate of that kind are held back until it is decided
+  whether the site shows them.
 
 ## Holding a plate back, and bringing it back
 
 A plate that should not be shown for now keeps its record. It gets one line under `held` in
-`decisions.json`, with the reason and the page's words the reason rests on. There are four reasons
-today: the file was changed after the scan was made (the page says so, in its file history or, for
-card 303, in its "Other versions" field), the file carries a copyright notice, the page states a
-licence that asks for credit, and the page says that the plate shows another bird than the card's
-(the Emu's plate, card 286, which its page calls a plate of the King Island emu):
+`decisions.json`, with the reason and what the reason rests on: the page's words (`words`), the
+licence the page states (`licence`), or what a look at the cut showed (`seen`). There are six
+reasons today: the file was changed after the scan was made (the page says so, in its file history
+or, for card 303, in its "Other versions" field), the file carries a copyright notice, the page
+states a licence that asks for credit, the page says that the plate shows another bird than the
+card's (the Emu's plate, card 286, which its page calls a plate of the King Island emu), the cut
+loses a pale bird with the paper, and the bird stands in a painted scene ("The cut", above):
 
 ```json
 "186": { "bird": "Peregrine Falcon", "why": "The file is not the scan as it was made. …", "words": "clean edges" }
+"484": { "bird": "Ivory Gull", "why": "The cut loses the bird. …", "seen": "a white gull on white paper: the cut keeps its legs and the rock and loses the bird" }
 ```
 
 The next run of the import takes its picture out of the pack, and with it the credit and the
@@ -232,8 +372,9 @@ Do not edit a credit in `plates.json` by hand. `test/plates.test.mjs` (`npm run 
 the pictures, `records.json`, `fetched.tsv`, `plates.json`, `extra-assets.json` and
 `decisions.json` to each other, in both directions, with the hash of every picture; it runs the
 import on the committed record, on records changed so that each rule in turn is broken, on a plate
-that is held back and brought back, and on a made-up plate from a book in a library. With
-`PLATES_FETCHED=<folder>` it also runs `check-fetched.py` on that folder.
+that is held back and brought back, and on two made-up plates from a book at the Internet Archive,
+one of them with both facts beside its ground. With `PLATES_FETCHED=<folder>` it also runs
+`check-fetched.py` and `cut-plate.py --check` on that folder.
 
 ## Where the first 403 plates come from
 
@@ -242,12 +383,14 @@ repository. For each bird it searched Wikimedia Commons for a public-domain natu
 of that species, graded what it found ("good" or "usable"), re-checked the licence of each pick
 and cut the scan to the card. The cutting is plain code: colour distance from the paper, cropping,
 resizing. Nothing is redrawn, recoloured, flipped or retouched, and no picture here was made or
-edited by an AI model. `records.json` names the survey's commit.
+edited by an AI model. `records.json` names the survey's commit. The plates from books at the
+Internet Archive are not the survey's: they were found by a search of the Archive's bird books for
+the birds that had no plate, and cut here.
 
 The survey's picks are where the list of files comes from; its reading of the pages is not what
 the records rest on. Every one of the 403 renditions and file pages is in `fetched.tsv` as it was
 fetched on 4 December 2026. Each rendition is byte for byte the file the survey cut, and the
-survey's code, unchanged, cuts the pack's exact picture from it. Each record was then brought up
+survey's cutter, which is `cut-plate.py` here, cuts the pack's exact picture from it. Each record was then brought up
 to its page as fetched: titles lost an author's name the survey had put before them, years the
 survey had worked out gave way to the page's own date, and a year of death no file page states is
 quoted from the person's own page on Wikimedia Commons. `test/plates.test.mjs` holds what was kept
@@ -273,7 +416,13 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
   retouched or restored copy (6); a pale bird lost with the paper (5); the wrong or a doubtful
   species (2); a plate that reads badly at card size (2); a licence ground the file page does not
   show (2); a photograph of an album page with no artist and no date (1). No plate listed here may
-  be in the pack.
+  be in the pack, and a bird listed here has a record only under `again`.
+- `again`: the birds under `drop` that have a plate after all, from a book at the Internet
+  Archive. What was dropped was a file of Wikimedia Commons; the record is of another scan of the
+  plate, or of another plate. Each entry says why the reason for the drop does not hold for it
+  (the library's scan keeps no paper in its cut; the octavo edition gives the species a plate of
+  its own; the leaf is as the library scanned it and no retouched copy), or that it holds again
+  and the plate is held back.
 - `regrade`: "good" picks that are only "usable".
 - `credit`: credits corrected against the file page: a book, a year, an artist, a ground.
 - `artists`: who a scan's Artist field names, for the `artist` ground (above), the name to print,
@@ -285,8 +434,8 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
 ## The strings
 
 The option's name, the text of the note that opens when it is chosen,
-the credit's words, the three paragraphs of the list of credits and the four grounds are in
-`strings.json`, under `strings`. `add-strings.py` appends any that are missing to the `Other` sheet
+the credit's words, the three paragraphs of the list of credits, the five grounds and the two
+sentences a ground can have beside it are in `strings.json`, under `strings`. `add-strings.py` appends any that are missing to the `Other` sheet
 of `i18n/template.xlsx`, runs `scripts/transform/sync-i18n-sheets.py` to copy them into every
 language's workbook, and regenerates `src/assets/data/i18n/*.json`. It adds nothing that is
 already there, so it can be run again after `master` has changed a workbook; `--check` only
@@ -307,5 +456,5 @@ shown a row nothing uses. The script only adds. So: take the twelve workbooks an
 files as the default branch has them, and run the script again.
 
 `{plates}` and `{birds}` in a string are where the site puts a number, `{institution}` and
-`{source}` where it puts a name. A translation may move them and must keep both;
-`test/plates.test.mjs` fails on one that does not.
+`{source}` where it puts a name, `{artist}` and `{year}` a name and a year of death. A translation
+may move them and must keep both; `test/plates.test.mjs` fails on one that does not.

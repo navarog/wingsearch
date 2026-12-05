@@ -2,13 +2,14 @@ import { AfterViewInit, Component, ElementRef, Input, OnChanges, OnDestroy, View
 import { MatDialog } from '@angular/material/dialog'
 import { TranslatePipe } from '../translate.pipe'
 import { openPlateCredits } from '../plates/plate-credits-dialog.component'
-import { GROUND_TEXT, SCAN_VIA, creditLine, groundDetail, scanWords } from '../plates/plates.service'
+import { GROUND_TEXT, SCAN_VIA, creditLine, groundDetail, groundFacts, scanWords } from '../plates/plates.service'
 import { Plate } from './page-plates.service'
 
 /**
  * A card's plate on the card's page: the picture with its credit under it. The credit is the
  * artist, the work and the year, who the scan comes from where its page says, the source's name
- * as the link to the scan's page, and the ground on which the plate is in the public domain.
+ * as the link to the scan's page, and the ground on which the plate is in the public domain, with
+ * the facts that ground has beside it for this plate.
  *
  * The picture is put in when its place comes into view and not before: on a phone it is at the
  * end of the page. While a page has a plate only for a visitor who chose the plates, the card
@@ -59,6 +60,11 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
   get ground(): string {
     const text = GROUND_TEXT[this.plate.credit.ground]
     return text ? this.words(text) + groundDetail(this.plate.credit) : ''
+  }
+
+  /** What the ground has beside it: that the source states no rights, the year an artist died. None for most plates. */
+  get facts(): string[] {
+    return groundFacts(this.plate.credit, text => this.words(text))
   }
 
   // Through the pipe's `transform()` and not `| translate`: the pipe is pure, and on a card's own
