@@ -921,6 +921,19 @@ at the widths of each layout in English,
 and in every language on a screen 320px wide,
 where a credit is narrowest.
 The credit must be inside the room the page held for it, and below 1200px that room must be the room of the plate's narrowest column.
+A card's page holds back what its sheet holds until its symbols and its fonts are here, and the part's file arrives before that moment or after it.
+With the symbols and the fonts held back, the page writes down every frame, and none may draw anything of the part while the page is held back.
+With the part's file held back until the page is shown and at rest,
+every element drawn before must be where it was and as wide once the part is there;
+only the sheet,
+and under 1200px the plate with its credit,
+may be taller,
+and the browser may report no layout shift inside the page.
+Both are run on every bird that has the part, with the historical plates chosen and not.
+Every text of the part,
+and of every box behind a small "i",
+must reach the line the page's own text is held to (4.5 to 1 against its ground, 3 to 1 for large type; `contrast.ts`),
+and none may stand on a picture.
 On paper (`print` media) the page must be let go of its scroller, so that a printer has all of it.
 And a bird without a bird side must ask for nothing of it.
 

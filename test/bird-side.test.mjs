@@ -229,3 +229,17 @@ test('under a plate the bird side has the room of the plate’s narrowest column
   }, 'below 1200px a page that goes on with the bird side holds the room the plate’s column has from 1200 to 1423px')
   assert.ok(under['.with-plate .sheet:has(> .bird-side) > .hero'] > 100)
 })
+
+// The part is set in the page's own inks and faces, which the page's stylesheet names and the part's
+// writes a second time (a component's stylesheet cannot read another's). When the page's soft brown
+// was made a shade darker, to be read on every ground of the page, the part kept the brown it had:
+// two browns on one page, a step apart. So each ink the two stylesheets both name is held to the
+// page's value here.
+test('the inks and the heading face of the bird side are the page’s own', () => {
+  const named = file => Object.fromEntries([...read(file).matchAll(/^\$([a-z-]+):\s*([^;]+);/gm)].map(([, name, value]) => [name, value.trim()]))
+  const page = named('src/app/bird-card/bird-card-detail/bird-card-detail.component.scss')
+  const part = named('src/app/bird-side/_ink.scss')
+  const shared = Object.keys(part).filter(name => name in page)
+  assert.deepEqual(shared, ['paper', 'ink', 'dark', 'soft', 'line', 'link', 'head'], 'what the part’s stylesheet names as the page does')
+  assert.deepEqual(Object.fromEntries(shared.map(name => [name, part[name]])), Object.fromEntries(shared.map(name => [name, page[name]])))
+})

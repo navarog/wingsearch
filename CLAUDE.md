@@ -210,6 +210,7 @@ one for each thing the record is there to catch;
 a planted fault that the check does not find fails.
 It also fails when the generator would write another file than the one committed.
 And it holds the room the page keeps for a plate's credit above the part to the room of the plate's narrowest column, to the pixel.
+And it holds the part's inks and its heading face to the ones the page's stylesheet names.
 
 The public build holds nothing of the AI-made picture pack, and these tests keep it so (see "The AI-made pack is for a local build only").
 `test/ai-pack.test.mjs` reads the source:
@@ -350,6 +351,9 @@ when a picture is asked for,
 which fonts the part alone asks for,
 that analytics is told nothing,
 that with the historical plates chosen nothing under a page's plate moves when the plate's credit arrives,
+that nothing of the part is drawn while its page is held back,
+that nothing drawn is at another place when the part arrives after its page is shown,
+that every text of the part and of its boxes stands out from its ground as the page's own text has to,
 and the page on paper.
 `e2e/readable-text.spec.ts` holds the page's own text to 4.5 to 1 against its ground (see "Grey text, and what switched off looks like").
 Every test also fails on an uncaught error,
@@ -1751,6 +1755,7 @@ A bonus card keeps its dialog.
   if what had it is still in the page and the visitor has not moved it since.
   Not waited for: the bird's picture and the other backgrounds, which take no room, and the plate's picture and the species links, whose places are held.
   **A part added to the sheet that arrives after the page is shown needs its place held, as the links have theirs.**
+  The bird side is the one part that has none, because it is the last part of the sheet (see "The bird side of a bird's page").
   `e2e/card-page.spec.ts` holds the symbols back for one card,
   the fonts for the next and both for the others,
   and the links for all of them:
@@ -1906,6 +1911,33 @@ Three birds have it (Wrybill, Peregrine Falcon, Acorn Woodpecker); every other c
 - **Bars are numbers.**
   A bar's width is its number as a share of the ruler's end, which is the first of the generator's fixed ends that holds every bar; the check recomputes each from the statement beside it.
   The ruler's numbers are for the eye (`aria-hidden`); the statements beside the bars say the same to a screen reader.
+- **The part is held back with the page, and comes without a place held for it.**
+  A page holds back what its sheet holds until the card's symbols and the page's fonts are here (see "A bird's page"),
+  and the part is a part of the sheet:
+  when its file arrives while the page is held back,
+  it is laid out and not shown,
+  and shown with the rest.
+  Nothing in the part's stylesheets may set `visibility`, or a part of it would be drawn through that.
+  When its file arrives after the page is shown, the part comes in at the end of the sheet.
+  That is the order for a card opened from the list: in each of 30 such openings in the test browser the file came 0.1 to 0.3 s after the page's first frame, and the page was shown by then.
+  Its place is not held, as the species links' is: how tall the part is, is in the file, and it is some thousands of pixels.
+  It is the last part of the sheet, so nothing moves for it: the sheet ends later, and nothing else changes.
+  Below 1200px, with the historical plates chosen, the plate's credit also gets its room at that moment (next point), which is empty paper under the credit's lines.
+  **A part added after the bird side, or the bird side moved up the sheet, would move with its arrival.**
+  The page does not wait for the part's file.
+  `e2e/bird-side.spec.ts` holds both orders on every bird that has the part,
+  with the historical plates chosen and not:
+  with the symbols and the fonts held back,
+  no frame may draw anything of the part while the page is held back;
+  with the part's file held back until the page is shown,
+  every element drawn before is compared with itself after,
+  and only the sheet,
+  and under 1200px the plate with its credit,
+  may be taller.
+- **Its inks are the page's.**
+  `_ink.scss` writes the page's colours and its heading face a second time, because a component's stylesheet cannot read another's.
+  `test/bird-side.test.mjs` holds each to the page's value: when the page's soft brown was made a shade darker, the part kept the old one until the test was there.
+  The faintest text of the part is that brown on the sheet's paper, 5.05 to 1.
 - **Under a plate, the room of the plate's credit is held.**
   With the historical plates chosen, a bird's plate stands above the part below 1200px, and its credit arrives with a file that is fetched after the page is drawn (see "A bird's page").
   The part moved down as far as the credit is tall when it came.
@@ -2351,6 +2383,7 @@ the filter panel with its switches off and on,
 the list of expansions with one switched off,
 a bonus card and a bird's page.
 Nothing else is held by it: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
+The bird side of a bird's page is held to the same line by its own spec, `e2e/bird-side.spec.ts`, with every box behind a small "i" opened.
 `e2e/contrast.ts` is the measure: for every text, its colour and each ground under it, at the strength the elements above give them.
 The strength is where the faint text came from.
 A filter that was switched off was `opacity: 0.5` on its words and its picture together, which made the `#666666` of its number a grey no stylesheet names, 2 to 1 on the panel.

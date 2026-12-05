@@ -2,6 +2,8 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page, chromium } from '@playwright/test'
 import { test, expect, expectPath } from './fixtures'
+import { type PaintedText, paintedTexts } from './contrast'
+import { type Shift, watchThePage } from './page-watch'
 
 // "The bird" on a card's page: what old books say about the bird itself, after what the card says.
 // A few birds have it. Every sentence, number and picture line of it has a record in the repository
@@ -38,6 +40,8 @@ const side = (page: Page) => page.locator('app-bird-side')
 async function open(page: Page, id: number) {
   await page.goto(`card/${id}`)
   await expect(side(page).locator('.p-sources')).toBeAttached()
+  // A page holds back what its sheet holds until its symbols and its fonts are here.
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
 }
 
@@ -673,6 +677,232 @@ test('in every language, the credit of a plate that the bird side follows is ins
       const at = `${name} at 320px in ${language}`
       expect(after.parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
       expect(after.lines, `${at}: the credit is no taller than the room held for it`).toBeLessThanOrEqual(after.room + 0.5)
+    }
+  }
+})
+
+// ---- the page is shown once, whole ----
+
+// A card's page holds back what its sheet holds until the card's symbols and the page's fonts are
+// here, and then shows it as it will stay (`holdUntilWhole()` in bird-card-detail.component.ts). The
+// page's own tests of that (e2e/card-page.spec.ts) open no bird that has this part. The bird side is
+// a part of the sheet whose file is asked for when the page opens, so it comes at one of two
+// moments, and each is held here, on every bird that has the part, with the historical plates
+// chosen and not.
+//
+// - While the page is still held back. Then nothing of the part may be drawn before the rest of
+//   the sheet is: the page writes down, frame by frame, whether it is held back, whether the part
+//   is in the document and how many of the part's elements are drawn.
+// - After the page is shown. The part's place cannot be held for it, as the place of the species
+//   links is: how tall the part is, is in the file. It is the last part of the sheet, so nothing
+//   has to move for it. Every element that was drawn before the part came is compared with itself
+//   after: none may be at another place or of another width, and none shorter. What may be taller
+//   is the sheet, which ends later, and under 1200px the plate with its credit, whose room the page
+//   holds once the part is under it (the last rules of bird-card-detail.component.scss): empty
+//   paper under the credit's lines. And the browser may report no layout shift inside the page.
+//
+// The third moment, a plate's credit that arrives after the page is shown with the part, is the
+// test above this section.
+
+/** Answers the requests for an address only when let go, and all that were waiting then together. */
+async function holdBack(page: Page, address: string | RegExp) {
+  let waiting: (() => void)[] | null = null
+  await page.route(address, async route => {
+    if (waiting) await new Promise<void>(done => waiting.push(done))
+    await route.continue()
+  })
+  return {
+    hold: () => { waiting = [] },
+    letGo: () => {
+      waiting?.forEach(done => done())
+      waiting = null
+    },
+  }
+}
+
+/** A visitor who has answered the cookie question with No, with the historical plates chosen or not. */
+async function visitor(context: BrowserContext, baseURL: string, plates: boolean) {
+  const { hostname } = new URL(baseURL)
+  await context.clearCookies()
+  await context.addCookies([['consent', 'denied'], ...(plates ? [['assetPack', 'plates']] : [])]
+    .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
+}
+
+/** One frame of a card's page: whether the page is held back, whether the bird side is in it, how many of its elements are drawn. */
+type SideFrame = { held: boolean, side: boolean, drawn: number }
+const sideFrames = (page: Page) => page.evaluate(() => (window as unknown as { sideFrames: SideFrame[] }).sideFrames)
+
+/** Runs in the page before anything of it does, and writes every frame of a card's page down as `window.sideFrames`. */
+const watchTheSide = () => {
+  const frames: SideFrame[] = []
+  Object.assign(window, { sideFrames: frames })
+  const look = () => {
+    const page = document.querySelector('.card-page')
+    if (page) {
+      const part = page.querySelector('app-bird-side')
+      frames.push({
+        held: page.classList.contains('arriving'),
+        side: !!part,
+        drawn: part ? [part, ...part.querySelectorAll('*')].filter(el => el.checkVisibility({ visibilityProperty: true })).length : 0,
+      })
+    }
+    if (frames.length < 900) requestAnimationFrame(look)
+  }
+  requestAnimationFrame(look)
+}
+
+test('while a page is held back for its symbols and its fonts, nothing of the bird side is drawn', async ({ page, context, baseURL }) => {
+  test.slow()
+  await page.addInitScript(watchTheSide)
+  const symbols = await holdBack(page, '**/assets/icons/png/**')
+  const fonts = await holdBack(page, /\/media\/[^/]+\.(woff2?|otf|ttf)$/)
+  for (const plates of [false, true]) {
+    await visitor(context, baseURL, plates)
+    for (const { id, name } of plates ? WITH_PLATE : BIRDS) {
+      const at = `${name}${plates ? ', with the historical plates chosen' : ''}`
+      const together = (frames: SideFrame[]) => frames.filter(frame => frame.held && frame.side)
+      let frames: SideFrame[] = []
+      // A page gives up waiting after three seconds and shows what it has. On a machine that is busy
+      // enough the part's file can come later than that, and then the page is opened once more.
+      for (let again = 0; again < 3 && !together(frames).length; again++) {
+        symbols.hold()
+        fonts.hold()
+        // Not until `load`, which waits for the symbols.
+        await page.goto(`card/${id}`, { waitUntil: 'commit' })
+        await expect(side(page).locator('.p-sources')).toBeAttached()
+        // Four frames with the part in the document, in which a part that did not wait would show itself.
+        await page.waitForFunction(() => {
+          const frames = (window as unknown as { sideFrames: { side: boolean }[] }).sideFrames
+          const here = frames.findIndex(frame => frame.side)
+          return here >= 0 && frames.length > here + 4
+        })
+        symbols.letGo()
+        fonts.letGo()
+        await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+        await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+        frames = await sideFrames(page)
+      }
+      expect(together(frames).length, `${at}: frames in which the page was held back with the part in it`).toBeGreaterThan(0)
+      expect(frames.filter(frame => frame.held && frame.drawn > 0).length,
+        `${at}: frames in which something of the part was drawn while the page was held back`).toBe(0)
+      // And the first frame that shows the page shows the part with it.
+      expect(frames.find(frame => !frame.held && frame.side)?.drawn, `${at}: elements of the part drawn once the page is shown`).toBeGreaterThan(100)
+    }
+  }
+})
+
+type Place = { element: number, what: string, kind: 'sheet' | 'plate' | 'part' | '', x: number, y: number, width: number, height: number }
+
+/** Every element of the open page that is drawn, with its place. An element keeps its number from one call to the next. */
+const places = (page: Page): Promise<Place[]> => page.evaluate(() => {
+  const kept = window as unknown as { sidePlaces?: Map<Element, number> }
+  const numbers = kept.sidePlaces ??= new Map<Element, number>()
+  return Array.from(document.querySelectorAll('.cdk-overlay-container *'))
+    .filter(el => el.checkVisibility({ visibilityProperty: true }))
+    .map(el => {
+      if (!numbers.has(el)) numbers.set(el, numbers.size)
+      const { x, y, width, height } = el.getBoundingClientRect()
+      const kind = el.matches('.card-page > .sheet') ? 'sheet' as const
+        : el.matches('app-page-plate, app-page-plate > figure, app-page-plate figcaption') ? 'plate' as const
+          : el.closest('app-bird-side') ? 'part' as const : '' as const
+      return { element: numbers.get(el), what: `${el.tagName.toLowerCase()}.${typeof el.className === 'string' ? el.className : ''}`, kind, x, y, width, height }
+    })
+    .filter(place => place.width > 0 || place.height > 0)
+})
+
+/** The places once they have stopped changing: two readings in a row that are the same. */
+async function placesAtRest(page: Page) {
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+  await expect(page.locator('.card-page .rail.links-pending')).toHaveCount(0)
+  await page.evaluate(() => document.fonts.ready)
+  // The dialog opens with an animation that scales it, and every place in it with it.
+  await page.evaluate(() => Promise.all(document.getAnimations().map(animation => animation.finished.catch(() => null))))
+  let last = ''
+  let found: Place[] = []
+  await expect.poll(async () => {
+    found = await places(page)
+    const now = JSON.stringify(found)
+    const same = now === last
+    last = now
+    return same
+  }, 'the page comes to rest').toBe(true)
+  return found
+}
+
+test('when the bird side arrives after its page is shown, nothing that was drawn is at another place', async ({ page, context, baseURL }) => {
+  test.slow()
+  await page.addInitScript(watchThePage)
+  const file = await holdBack(page, '**/assets/data/bird-side/*.json')
+  const { width } = page.viewportSize()
+  for (const plates of [false, true]) {
+    await visitor(context, baseURL, plates)
+    for (const { id, name } of plates ? WITH_PLATE : BIRDS) {
+      const at = `${name}${plates ? ', with the historical plates chosen' : ''}`
+      file.hold()
+      await page.goto(`card/${id}`, { waitUntil: 'commit' })
+      // The page is shown and complete, but for the part: its file has been asked for and has not come.
+      await expect(page.locator('.card-page .sheet .card-content .title')).toHaveText(name)
+      if (plates) await expect(page.locator('.card-page app-page-plate figcaption .credit')).not.toBeEmpty()
+      const before = await placesAtRest(page)
+      await expect(side(page)).toHaveCount(0)
+      expect(before.length, `${at}: elements drawn before the part came`).toBeGreaterThan(200)
+
+      file.letGo()
+      await expect(side(page).locator('.p-sources')).toBeAttached()
+      const after = await placesAtRest(page)
+      expect(after.filter(place => place.kind === 'part').length, `${at}: elements of the part drawn`).toBeGreaterThan(100)
+
+      const now = new Map(after.map(place => [place.element, place]))
+      const say = (was: Place, is: Place) => `${was.what}: ${was.x},${was.y} ${was.width}x${was.height} -> ${is.x},${is.y} ${is.width}x${is.height}`
+      const changed = before.filter(was => now.has(was.element)).map(was => ({ was, is: now.get(was.element) }))
+      const elsewhere = changed.filter(({ was, is }) => was.x !== is.x || was.y !== is.y || was.width !== is.width || is.height < was.height)
+      expect(elsewhere.map(({ was, is }) => say(was, is)), `${at}: what is at another place, or smaller, since the part came`).toEqual([])
+      // What ends later: the sheet, and under 1200px the plate with its credit, for the room held under it.
+      const taller = changed.filter(({ was, is }) => is.height > was.height)
+      const may = (kind: Place['kind']) => kind === 'sheet' || (kind === 'plate' && plates && width < 1200)
+      expect(taller.filter(({ was }) => !may(was.kind)).map(({ was, is }) => say(was, is)), `${at}: what is taller since the part came`).toEqual([])
+      expect(taller.filter(({ was }) => was.kind === 'sheet'), `${at}: the sheet ends later`).toHaveLength(1)
+
+      const shifts = await page.evaluate(() => (window as unknown as { shifts: Shift[] }).shifts)
+      expect(shifts.filter(shift => shift.inPage), `${at}: layout shifts inside the page`).toEqual([])
+    }
+  }
+})
+
+// ---- the texts can be read ----
+
+// The page's own text is held to 4.5 to 1 against its ground, and to 3 to 1 for large type
+// (e2e/contrast.ts has the measure, and says what it cannot see). e2e/readable-text.spec.ts holds
+// the views it opens to that, and the bird's page it opens has no bird side. So the part is held to
+// the same line here: every text under "The bird", and every text of every box behind a small "i".
+// None of them stands on a picture, where the measure would have nothing to say.
+test('every text of the bird side stands out from its ground as the page’s own text has to', async ({ page, context, baseURL }) => {
+  test.slow()
+  await visitor(context, baseURL, false)
+  const say = (text: PaintedText) => `${text.where} "${text.text}": ${text.color} on ${text.ground} is `
+    + `${text.ratio?.toFixed(2)} to 1, and ${text.size}px needs ${text.line}`
+  for (const { id, name } of BIRDS) {
+    await open(page, id)
+    // A text half-way through a fade measures fainter than it is.
+    await expect.poll(() => page.evaluate(() => document.getAnimations().filter(a => a.playState === 'running').length)).toBe(0)
+    const texts = await paintedTexts(page, { root: 'app-bird-side' })
+    expect(texts.length, `${name}: texts of the part`).toBeGreaterThan(100)
+
+    const box = side(page).locator('dialog')
+    const buttons = side(page).locator('button.i')
+    const boxes: PaintedText[] = []
+    for (let k = 0; k < await buttons.count(); k++) {
+      await buttons.nth(k).evaluate((button: HTMLButtonElement) => button.click())
+      await expect(box.locator('.pop-body')).toBeVisible()
+      boxes.push(...await paintedTexts(page, { root: 'app-bird-side dialog' }))
+      await box.evaluate((dialog: HTMLDialogElement) => dialog.close())
+      await expect(box).toBeHidden()
+    }
+    expect(boxes.length, `${name}: texts of the boxes`).toBeGreaterThan(await buttons.count() * 3)
+
+    for (const [what, read] of [['the part', texts], ['the boxes', boxes]] as const) {
+      expect(read.filter(text => text.ratio === null).map(say), `${name}: texts of ${what} that stand on a picture`).toEqual([])
+      expect(read.filter(text => text.ratio < text.line).map(say), `${name}: texts of ${what} that are under their line`).toEqual([])
     }
   }
 })
