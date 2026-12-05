@@ -2154,3 +2154,11 @@ What is here is where they go, and the only way in.
 - `eslint.config.js` (flat config, angular-eslint) mirrors what tslint enforced: `semi: never`, single quotes, `max-len` 140 with regex literals exempt, `eqeqeq`.
   Directive selectors must be `app`-prefixed camelCase (`appLinkWatcher`, `appFitText`), components `app`-prefixed kebab-case.
   Four rules are off on purpose and each carries the reason inline — read those before turning one on.
+- This file and `e2e/README.md` are written one sentence a line,
+  and a sentence of more than 200 characters one part a line,
+  so that two pull requests that add to the same paragraph change different lines and can be merged one after the other.
+  A new spec or test gets a line of its own,
+  beside the lines about the same part of the site and not at the end of its paragraph:
+  two pull requests that each add a line at the same place still conflict.
+  After a change to either file run `npm run docs:lines`, which puts the lines right and changes no word.
+  `test/docs-lines.test.mjs` fails, with the line and that command, when a file is not in that form.
