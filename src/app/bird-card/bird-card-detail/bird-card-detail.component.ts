@@ -8,12 +8,11 @@ import { map, take } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard, isHummingbirdCard } from '../../store/app.interfaces'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
 import { beakDirectionIcons, fanArtBeakDiffers, hasFanArtCard } from '../../store/fan-art'
-import { POWER_TITLES, powerIcons } from '../../store/card-words'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
 import { SpeciesLinksService } from '../../species-links/species-links.service'
 import { TranslatePipe } from '../../translate.pipe'
 
-/** Up to this width the page is one column and the card's numbers are folded under one line. */
+/** Up to this width the page is one column, and the rulings a card shares with others are folded under one line. */
 export const PHONE = '(max-width: 760px)'
 
 /** The keys that scroll a page, and how far each goes: a share of the window's height, or to an end. */
@@ -136,19 +135,6 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // bird by replacing `data`, so anything worked out once would describe the previous card.
   get hummingbird(): boolean {
     return isHummingbirdCard(this.data.card)
-  }
-
-  get powerTitle(): string {
-    return this.words(POWER_TITLES[this.data.card.Color])
-  }
-
-  get powerIcons(): string {
-    return powerIcons(this.data.card)
-  }
-
-  // The card's own rule: on a coloured power the symbols are drawn in their dark and glowing forms.
-  get powerOnColor(): boolean {
-    return this.data.card.Color !== 'white'
   }
 
   get hasFanArtCard(): boolean {

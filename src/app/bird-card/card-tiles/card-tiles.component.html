@@ -38,4 +38,14 @@
       }
     </span>
   </li>
+  <!-- Last, across the whole row: the power as the card words it. Its opening words say what kind
+       of power it is, and are what a screen reader says first. -->
+  @if (power) {
+    <li class="power">
+      @if (powerIcons) {
+        <span class="power-icons" [innerHTML]="powerIcons | iconize"></span>
+      }
+      <span class="power-text"><strong class="kind">{{powerTitle}}: </strong><span [innerHTML]="power | iconize"></span></span>
+    </li>
+  }
 </ul>

@@ -895,12 +895,14 @@ test.describe('what Analytics is told', () => {
     await expect(cardPage.locator('.bar-name')).toBeVisible()
     await told.page.keyboard.press('Home')
     await expect(cardPage.locator('.bar-name')).toBeHidden()
-    // The folds, where the page has them: the one over the tiles and the one over the related rulings.
-    const fold = cardPage.locator('details.fold summary')
-    if (await fold.count()) {
-      await fold.click()
-      await expect(cardPage.locator('.fold .tile').first()).toBeVisible()
-      await cardPage.locator('details.related summary').click()
+    // The folds: the one over what the card says, and where the page has it (a phone) the one over
+    // the related rulings.
+    await cardPage.locator('details.fold summary').click()
+    await expect(cardPage.locator('.fold .tile').first()).toBeVisible()
+    await expect(cardPage.locator('.fold .power')).toBeVisible()
+    const related = cardPage.locator('details.related summary')
+    if (await related.count()) {
+      await related.click()
       await expect(cardPage.locator('.related .ruling').first()).toBeVisible()
     }
     // The row of bonus cards: a press on one, and the row scrolled.

@@ -56,6 +56,7 @@ which a compiler-flag default silently broke during the Angular 22 upgrade (see 
 the two component specs are the first to render or construct a component outside the store,
 and they are why the coverage figure now includes component files.
 `bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place),
+`src/app/bird-card/card-tiles/card-tiles.component.spec.ts` holds the tiles under that fold and the power in words as their last row,
 `src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data,
 and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page").
 `search.component.spec.ts` also renders the real search template, to cover the toggle's keyboard handling.
@@ -270,6 +271,7 @@ every line of such a credit and of its row taking a tap at its middle at 1280,
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
+the fold over what the card says at both sizes (closed when the page opens, the power in words as its last row and nowhere else beside the drawn card),
 the two folds and the row of bonus cards on a phone,
 that nothing moves while the page loads (also at the widths where the card is narrowest and widest, with the species links held back),
 that the species links are one line at every width,
@@ -1191,8 +1193,8 @@ A bonus card keeps its dialog.
   and so is one begun in the margin beside the sheet and let go on the text.
 - **The sheet is a grid of parts, and an empty part is not rendered, heading and all.**
   `.rail` (the card, and under it the species links),
-  `.head` (the name, native and scientific names, the tiles),
-  `.how` (the power, the appendix entry),
+  `.head` (the name, native and scientific names, the fold over what the card says),
+  `.how` (the appendix entry),
   `app-bonus-strip`,
   `.rulings`,
   `.fan-art`,
@@ -1220,7 +1222,26 @@ A bonus card keeps its dialog.
   and `card-words.spec.ts` checks every bird's food cost against the way the card component writes it.
   The symbols and numbers are sized in `cqw` of the row (`container-type: inline-size`),
   because a tile is a quarter of its row at every width and the widest food cost (five symbols) has to fit a tile 84px wide on a phone.
-  On a phone the tiles are inside a `<details>` under the line "The card in words", closed at first: the card above says the same.
+  The tiles are inside a `<details class="fold">` under the line "The card in words", closed when the page opens, at every width: the card beside or above them says the same.
+- **The power is on the page once beside the drawn card: the last row under that fold.**
+  It used to stand in a box of its own under the tiles (`.how > .power`), so every reader saw it twice, on the card and under it.
+  It is now the last `<li>` of the tiles' list (`.power`, as wide as the four tiles together):
+  the words the card opens its power with (`POWER_TITLES`, rows the sheets have, which say what kind of power it is) and its text from the card data,
+  so the row adds no string and follows the language as the card does.
+  The row is on the tiles' paper for every kind of power: the words say the kind, no colour does.
+  The tiles stood open beside the card from 761px until then, and are under the fold there too, because the page is to say nothing of the card twice.
+  A bird without a power has no such row, and a hummingbird's page has no fold.
+  The fold is one element that stays while the page moves to the next card, so a reader who opened it finds it open on the card a ruling's link leads to.
+  That the drawn card shows the whole power was measured before the box was taken away,
+  on every bird with a power:
+  at 320,
+  390,
+  761 and 1280px in English,
+  at 320 and 390px in the other eleven languages,
+  and with the historical plates chosen;
+  no power reached past its band,
+  and the smallest letters were 10px (Japanese and Portuguese, on a phone 320px wide).
+  `e2e/every-card.spec.ts` holds every bird's row to saying what its drawn card says.
 - **The bar names the card only while the page's heading is out of view.**
   An `IntersectionObserver` rooted in the scroller,
   with the bar's height taken off the top,

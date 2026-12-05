@@ -134,11 +134,20 @@ and with scripts switched off the summary is what stays;
 an address of no card gets `404.html` and the list.
 At 1280x800 and 1920x1080 the first screen must hold the card,
 the name,
-the eight tiles,
-the power and the first lines of the appendix entry,
+the closed fold over what the card says and the first lines of the appendix entry,
 with the text beside the card and no more than 80 characters to a line.
 A hummingbird card gets the same page without the numbers, and a bonus card its dialog.
-On a phone nothing may reach past the screen, the row of bonus cards must scroll inside itself, the bar must stay at the top, and the fold must open and close from the keyboard.
+At both sizes the fold over what the card says must be closed when the page opens and must open and close from the keyboard;
+open,
+it must hold the eight tiles and under them,
+as its last row,
+the power in words.
+The power must be on the page once beside the drawn card,
+in that row and out of sight until the fold is opened,
+with no box of its own,
+on a bird of a fan-designed pack as well,
+and in German the row must say what the German card says.
+On a phone nothing may reach past the screen, the row of bonus cards must scroll inside itself and the bar must stay at the top.
 The related rulings are under a fold of their own there, whose line is their heading and their number; on a wide screen they stand open.
 Nothing inside the page may move while it loads (the browser's own layout-shift entries, which must be none),
 at 320,
@@ -188,10 +197,12 @@ after Escape the list must be at the same place with its scrollbar back and the 
 The same must hold for a page reached from a bonus card's dialog through a ruling's link, and a bonus card's dialog must leave the list's scrollbar standing as every dialog did.
 It runs on the desktop only: a phone draws its scrollbars over the page.
 
-[every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card, in English, at both sizes (on the phone with both folds open).
+[every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card,
+in English,
+at both sizes (with the fold over what the card says open, and on the phone the related rulings' fold too).
 On each page nothing may reach sideways past the sheet or past its own box (a tile,
 a bonus card's place,
-the power,
+the power's row,
 the appendix entry,
 the rulings and their fold,
 the links under the card,
@@ -199,6 +210,7 @@ the Fan Art line),
 no picture may be broken,
 the bird's own included,
 no heading may be empty and no heading may have nothing under it.
+The power the drawn card shows must be in words once beside the card, as the last row under the fold, saying what the card says; a card without a power has no such row.
 The cards are opened one after another in one page, the way Back and Forward move between cards, and a failure names the card.
 Then,
 in each of the other eleven languages,

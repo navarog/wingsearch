@@ -27,8 +27,10 @@
     </div>
 
     <!-- The name, which is also the dialog's name (DisplayComponent opens it with aria-labelledby on
-         this id), and the card's numbers. On a phone the card above carries the name, so the heading
-         is for screen readers only there, and the numbers are folded under one line. -->
+         this id). On a phone the card above carries the name, so the heading is for screen readers
+         only there. Under it, what the card says: its numbers and, last, its power in words. The
+         card itself shows all of that, so it is under one line, closed when the page opens, at
+         every width, and the page says nothing of the card twice. -->
     <div class="head">
       <h1 id="bird-dialog-title" class="name" [class.visually-hidden]="phone">{{data.card['Common name']}}</h1>
       @if (data.card['Native name']) {
@@ -36,36 +38,19 @@
       }
       <div class="scientific">{{data.card['Scientific name']}}</div>
       @if (!hummingbird) {
-        @if (phone) {
-          <details class="fold">
-            <summary>{{words('The card in words')}}</summary>
-            <app-card-tiles [card]="data.card"></app-card-tiles>
-          </details>
-        } @else {
+        <details class="fold">
+          <summary>{{words('The card in words')}}</summary>
           <app-card-tiles [card]="data.card"></app-card-tiles>
-        }
+        </details>
       }
     </div>
 
-    @if ((data.card.Color && data.card['Power text']) || data.card.Note) {
+    @if (data.card.Note) {
       <div class="how">
-        @if (data.card.Color && data.card['Power text']) {
-          <div class="power" [ngClass]="data.card.Color.toLowerCase()">
-            @if (powerIcons) {
-              <span class="power-icons" [innerHTML]="powerIcons | iconize"></span>
-            }
-            <span class="power-text">
-              <span class="intro">{{powerTitle}}: </span>
-              <span [innerHTML]="data.card['Power text'] | iconize:powerOnColor:powerOnColor"></span>
-            </span>
-          </div>
-        }
-        @if (data.card.Note) {
-          <div class="note">
-            <h2>Appendix entry</h2>
-            <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher></div>
-          </div>
-        }
+        <div class="note">
+          <h2>Appendix entry</h2>
+          <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher></div>
+        </div>
       </div>
     }
 
