@@ -4,7 +4,9 @@
 $paper: #f5f6f1;
 $ink: #4a4139;
 $dark: #3d362f;
-$soft: #74685e;
+// 4.5 to 1 on the folds' ground too (#ebe9df), where the rulings' headings stand on a phone; the
+// #74685e this was is 4.44 there. The row of bonus cards and the plate's credit write the same brown.
+$soft: #73675d;
 $line: #c7c1b3;
 $link: #33627a;
 $head: CardenioModernBold, AmaticSCBold, sans-serif;
@@ -223,7 +225,8 @@ $measure: 540px;
     font-stretch: 75%;
     font-size: 20px;
     line-height: 1.32;
-    color: #2e2924;
+    // The darkest of the bands is the brown one, and this is 4.5 to 1 on it (#2e2924 was 4.0).
+    color: #231f1b;
 
     // The card's own bands. Named here exactly as the card component names them, so the build serves
     // each of them once.
