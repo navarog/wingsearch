@@ -129,9 +129,9 @@ function main() {
   }
 
   const heights = Object.values(boxes).map(frameHeight)
-  console.error(`${heights.length} boxes ${values.check ? 'are what the pictures give' : 'measured and written'}: `
-    + `${heights.filter(height => height === LEAST).length} frames at the lowest step, `
-    + `${heights.filter(height => height === GREATEST).length} at the tallest`)
+  console.error(`${heights.length} boxes ${values.check ? 'are what the pictures give' : 'measured and written'}. `
+    + `Frames at the lowest step: ${heights.filter(height => height === LEAST).length}, `
+    + `at the tallest: ${heights.filter(height => height === GREATEST).length}.`)
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
