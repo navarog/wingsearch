@@ -997,7 +997,8 @@ for (const [width, height, column] of [[1200, 800, 270], [1424, 900, 320]]) {
   test(`the room held for a credit beside the card is enough for the longest credits in every language, in a column ${column}px wide`,
     async ({ page, context, baseURL, request, isMobile }) => {
       test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
-      test.setTimeout(360_000)
+      // 3.3 s for each page it opens, which is what 360 s were while the list had eleven cards.
+      test.setTimeout(LONGEST.length * WORDED.length * 3_300)
       await page.setViewportSize({ width, height })
       const found: string[] = []
       for (const language of WORDED) {
