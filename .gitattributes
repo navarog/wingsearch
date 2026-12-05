@@ -8,3 +8,8 @@ src/assets/data/**/*.json text eol=lf
 # Spreadsheets are zip archives. Never diff or normalize them, whatever a translator's core.autocrlf
 # happens to be set to.
 *.xlsx binary
+
+# CLAUDE.md and e2e/README.md are held to one sentence a line by scripts/docs/sentence-lines.mjs,
+# which refuses a file with Windows line ends. Pin them to LF so that no checkout gives it one.
+CLAUDE.md text eol=lf
+e2e/README.md text eol=lf

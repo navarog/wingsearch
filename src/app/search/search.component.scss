@@ -445,14 +445,51 @@ button {
     margin: 0 6px;
 }
 
+// The closed field shows the chosen pack's name whole. The longest name in the site's languages
+// is "Historische Bildtafeln", 131px at this size, and the arrow takes 10px. 144px is also the
+// width of the expansions' field above it.
 .assetPack-wrapper {
-    max-width: 94px;
+    width: 144px;
+    max-width: 144px;
+    // The two-line rule below asks how wide this box came out.
+    container: asset-pack / inline-size;
 
     mat-form-field {
+        width: 100%;
         max-width: 100%;
     }
 
     .mat-select-value {
       color: rgba(0, 0, 0, 0.65);
+    }
+}
+
+// On a phone the field shares a line with the Fan Art toggle, and on a 320px screen that line has
+// 0.8px to spare beside the 94px the field always had. So there the field asks for those 94px
+// and takes what the line has left, up to its 144px: the line does not break, and nothing else in
+// the panel moves. On a 390px screen that is the whole 144px.
+@media screen and (max-width: 460px) {
+    .assetPack-wrapper {
+        flex: 1 1 94px;
+        width: auto;
+    }
+}
+
+// Where that leaves the field narrower than 144px, a long name goes on two lines instead of being
+// cut. The field keeps room for two lines whatever the name, and gives the second the room of its
+// own empty hint line (16px under the underline; a line of the name is 1.125em, 15.75px), so its
+// box in the row is exactly as tall as before.
+@container asset-pack (max-width: 143.9px) {
+    .assetPack-select {
+        margin-bottom: -1.125em;
+
+        ::ng-deep .mat-mdc-select-value,
+        ::ng-deep .mat-mdc-select-value-text {
+            white-space: normal;
+        }
+
+        ::ng-deep .mat-mdc-select-value {
+            min-height: 2.25em;
+        }
     }
 }

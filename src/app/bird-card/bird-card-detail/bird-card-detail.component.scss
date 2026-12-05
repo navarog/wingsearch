@@ -93,9 +93,20 @@ $measure: 540px;
     grid-row: 2;
 }
 
+// The plate's column is often the tallest of the three, and its credit arrives after the page is
+// drawn (the file of credits is fetched when the first plate is shown). So the credit's room is held
+// from the start, at the height of the longest credit this column has in any language: without that
+// the first rows grew when the credit came, and everything under them moved down. A hummingbird
+// card's credit has no sentence about the beak and is as much shorter. e2e/plates.spec.ts holds the
+// longest credits to these numbers; a credit that outgrows one fails there.
 .with-plate .sheet > .hero {
     grid-column: 3;
     grid-row: 1 / span 2;
+    --caption-room: 223px;
+}
+
+.with-plate .sheet.hummingbird > .hero {
+    --caption-room: 123px;
 }
 
 // A hummingbird card has no numbers, no power and no appendix entry, so beside the card there would be
@@ -404,16 +415,19 @@ h2 {
         column-gap: 34px;
     }
 
-    // The plate has no column of its own here: it stands at the end, its credit beside it.
+    // The plate has no column of its own here: it stands at the end, its credit under it.
     .with-plate .sheet {
         grid-template-columns: clamp(260px, 36%, 330px) minmax(0, 1fr);
     }
 
-    .with-plate .sheet > .hero {
+    // Nothing stands under it there, so its credit needs no room held.
+    .with-plate .sheet > .hero,
+    .with-plate .sheet.hummingbird > .hero {
         grid-column: 1 / -1;
         grid-row: auto;
         max-width: 330px;
         padding-top: 38px;
+        --caption-room: 0px;
     }
 
     .head .name {
@@ -441,6 +455,15 @@ h2 {
 
     .with-plate .head .name {
         font-size: 56px;
+    }
+
+    // The column is 270px wide here, and the same credits take more lines.
+    .with-plate .sheet > .hero {
+        --caption-room: 244px;
+    }
+
+    .with-plate .sheet.hummingbird > .hero {
+        --caption-room: 142px;
     }
 }
 
@@ -497,9 +520,11 @@ h2 {
         padding-top: 24px;
     }
 
-    .with-plate .sheet > .hero {
+    .with-plate .sheet > .hero,
+    .with-plate .sheet.hummingbird > .hero {
         display: block;
         max-width: 400px;
         margin: 24px auto 0;
+        --caption-room: 0px;
     }
 }

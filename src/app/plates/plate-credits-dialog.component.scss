@@ -1,0 +1,58 @@
+.count {
+    font-weight: 400;
+    color: #666666;
+}
+
+.plate-credits {
+    font-family: Jost, sans-serif;
+    font-size: 15px;
+    color: #333333;
+
+    p {
+        margin: 0 0 12px;
+    }
+
+    ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    li {
+        display: flex;
+        flex-direction: column;
+        padding: 8px 0;
+        border-top: 1px solid #e0ddd4;
+    }
+
+    .bird {
+        font-weight: 500;
+    }
+
+    .ground {
+        font-weight: 300;
+        color: #555555;
+    }
+
+    .source {
+        font-weight: 300;
+    }
+
+    a {
+        color: #33627a;
+        font-weight: 400;
+        text-decoration: none;
+
+        &:hover,
+        &:focus-visible {
+            text-decoration: underline;
+        }
+
+        mat-icon {
+            width: 11px;
+            height: 11px;
+            margin-left: 3px;
+            vertical-align: baseline;
+        }
+    }
+}

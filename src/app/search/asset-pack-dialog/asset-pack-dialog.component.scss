@@ -1,0 +1,12 @@
+// The way to the credits list reads as a link, in the colour of the credit under a card, whose
+// button opens the same list. (The links in the other packs' texts are the browser's own blue.)
+// A button because it opens a dialog and goes nowhere.
+.credits {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #33627a;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+}
