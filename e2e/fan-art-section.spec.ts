@@ -51,7 +51,6 @@ async function players(page: Page, pictures: Record<number, Made>) {
 // ---- the page ----
 
 const dialog = (page: Page) => page.getByRole('dialog')
-const scroller = (page: Page) => page.locator('.card-page')
 const sheet = (page: Page) => page.locator('.card-page .sheet')
 const part = (page: Page) => page.locator('.card-page .sheet > app-fan-art')
 /** The picture the card at the top of the page is painted with, as the address in its style. */
@@ -588,11 +587,15 @@ test('nothing on the page moves when the part\'s pictures arrive', async ({ page
     + `${Object.keys(before.all).length} elements compared` })
 })
 
+// How long a card's page keeps itself back for a file at most (`WHOLE_WITHIN` in the page's component).
+const WHOLE_WITHIN = 3000
+
 test('the page waits for the file of the players\' pictures, so that the part is drawn once', async ({ page, context, baseURL }) => {
+  test.setTimeout(120_000)
   await returning(context, baseURL)
   await page.addInitScript(watchThePage)
   let release: () => void
-  const released = new Promise<void>(done => release = done)
+  let released: Promise<void>
   let asked = 0
   await page.route(FILE, async route => {
     asked++
@@ -601,24 +604,54 @@ test('the page waits for the file of the players\' pictures, so that the part is
   })
   await page.route(PICTURE, route => route.fulfill({ contentType: 'image/webp', body: flatPicture(680, 1020, [91, 127, 154, 255]) }))
 
-  await page.goto(`card/${WIGEON.id}`)
-  // Everything else the page waits for is here: the fonts, and the symbols of the sheet. The page is still held back.
-  await expect(sheet(page).locator('.card-content .title')).toHaveText(WIGEON.name)
-  await expect.poll(() => asked).toBe(1)
-  await page.evaluate(() => document.fonts.ready)
-  await expect.poll(() => sheet(page).locator('img').evaluateAll((all: HTMLImageElement[]) => all.every(picture => picture.complete))).toBe(true)
-  await expect(page.locator('.card-page.arriving')).toHaveCount(1)
-  await expect(part(page).locator('.none'), 'the page does not say "nothing yet" before it knows').toHaveCount(0)
+  // The file is held until everything else the page waits for, the fonts and the symbols of the sheet,
+  // has been there for half a second, and what the page shows then is read in the page, from the
+  // frames it wrote down. Nothing here goes by this test's own clock: the page gives a file three
+  // seconds, and a machine that is slow enough takes longer than that for the steps of a test. On a
+  // load where the three seconds were over before the file was let go, the page showed itself
+  // without the file, as it should, and the load says nothing: it is done again, three times at most.
+  let held: { after: number, shown: boolean, none: number }
+  let first: number
+  for (let load = 1; load <= 3; load++) {
+    asked = 0
+    released = new Promise<void>(done => release = done)
+    await page.goto(`card/${WIGEON.id}`)
+    const whole = await page.waitForFunction(() => {
+      const watch = window as unknown as { frames: { after: number, shown: boolean }[], whole?: number }
+      const paper = document.querySelector('.card-page .sheet')
+      const here = !!paper?.querySelector('.card-content .title')?.textContent.trim() && document.fonts.status === 'loaded'
+        && Array.from(paper.querySelectorAll('img')).every(picture => picture.complete) && watch.frames?.length > 0
+      if (!here) {
+        watch.whole = undefined
+        return null
+      }
+      watch.whole ??= performance.now()
+      if (performance.now() - watch.whole < 500) return null
+      const frame = watch.frames.at(-1)
+      return { after: frame.after, shown: frame.shown, none: paper.querySelectorAll('app-fan-art .none').length }
+    }, null, { polling: 'raf', timeout: 60_000 })
+    held = await whole.jsonValue()
+    release()
+    await shown(page, WIGEON)
+    first = await page.evaluate(() => (window as unknown as { frames: { after: number, shown: boolean }[] }).frames.find(frame => frame.shown).after)
+    // Shown before its three seconds were over: it was the file's answer that showed the page.
+    if (first < WHOLE_WITHIN - 100) break
+  }
+  expect(first, 'three loads, and on each the page\'s three seconds were over before the file could be let go').toBeLessThan(WHOLE_WITHIN - 100)
+  expect(asked, 'the file is asked for once').toBe(1)
+  expect(held.shown, `the page shows what it holds ${Math.round(held.after)} ms after it came, with the players' file still on its way`).toBe(false)
+  expect(held.none, 'the page does not say "nothing yet" before it knows').toBe(0)
+  expect(first, 'the page is shown once the file has answered').toBeGreaterThanOrEqual(held.after)
 
-  release()
-  await shown(page, WIGEON)
   // The part is shown as it stays: with the picture's place, and without ever having said that there is nothing.
   expect(await order(page)).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
-  const first = await places(page)
+  const before = await places(page)
   await reach(page)
-  expect(await places(page), 'once the picture has arrived').toEqual(first)
+  expect(await places(page), 'once the picture has arrived').toEqual(before)
   expect(await shifts(page), 'layout shifts inside the page').toEqual([])
   expect(asked, 'the file is asked for once').toBe(1)
+  test.info().annotations.push({ type: 'measured', description: `everything but the players' file had been there for half a second ${Math.round(held.after)} ms `
+    + `after the page came, and the page was still held back; it was shown ${Math.round(first)} ms after it came, once the file had answered` })
 })
 
 test('when the file of the players\' pictures does not answer, the page is shown without it and nothing above the part moves when it comes',
