@@ -49,6 +49,13 @@ describe('DailyPageComponent', () => {
   let pages: OpenedPage[]
   /** While set, a dialog of the list's is still closing: the stand-in says "all closed" only when this does. */
   let listCardClosing: Subject<void> | null
+  let entriesOfTheTab: jasmine.Spy | null
+  /**
+   * How many entries the tab's history has. A card that the visitor closes goes Back when there is
+   * an entry to go back to, and the browser the specs run in has as many as the specs before this
+   * one happened to add, so every page here is opened in a tab that says how many it has.
+   */
+  const tabHas = (entries: number) => (entriesOfTheTab ??= spyOnProperty(History.prototype, 'length', 'get')).and.returnValue(entries)
 
   const named = (name: string) => birdCards.find(card => card['Common name'] === name)
   const answer = (number = TODAY) => answerOf(birdCards, number)
@@ -67,6 +74,8 @@ describe('DailyPageComponent', () => {
     counting = signal(accepted)
     pages = []
     listCardClosing = null
+    // Entries before the one the page is on, as a tab has that came here from the list.
+    tabHas(3)
     const dialog = {
       open: (component: unknown, config: MatDialogConfig<CardPageData>) => {
         const closed = new Subject<void>()
@@ -138,6 +147,7 @@ describe('DailyPageComponent', () => {
     localStorage.removeItem(STORAGE_KEY)
     jasmine.clock().install()
     sent = []
+    entriesOfTheTab = null
   })
 
   afterEach(() => {
@@ -356,9 +366,6 @@ describe('DailyPageComponent', () => {
       fixture.detectChanges()
       return event
     }
-    /** The tab has entries before the one it is on, as it has once a card was opened from the puzzle. */
-    const tabHasHistory = (entries = 3) => spyOnProperty(History.prototype, 'length', 'get').and.returnValue(entries)
-
     it('gives a guess\'s row one button, the bird\'s picture, named after the bird, with the name as its label', () => {
       open()
       const [first, second] = wrong(2)
@@ -427,7 +434,6 @@ describe('DailyPageComponent', () => {
     })
 
     it('goes Back once when the visitor closes the card, and puts the keyboard on the row\'s button', () => {
-      tabHasHistory()
       open()
       start()
       const [first, second] = wrong(2)
@@ -444,7 +450,6 @@ describe('DailyPageComponent', () => {
     })
 
     it('closes the card on Back without going back again, and opens it again on Forward', () => {
-      tabHasHistory()
       open()
       start()
       const [first, second] = wrong(2)
@@ -477,7 +482,7 @@ describe('DailyPageComponent', () => {
       // The keyboard is the card's: the guess box did not take it.
       expect(document.activeElement).not.toBe(element.querySelector('#daily-guess'))
       // A tab whose history begins on this entry has nowhere to go back to: the mark is taken off.
-      spyOnProperty(History.prototype, 'length', 'get').and.returnValue(1)
+      tabHas(1)
       pages[0].close()
       fixture.detectChanges()
       expect(location.back).not.toHaveBeenCalled()
@@ -517,7 +522,6 @@ describe('DailyPageComponent', () => {
     })
 
     it('makes the reveal\'s card one button, named as a row\'s, that opens the bird\'s page by a click, Enter and Space', () => {
-      tabHasHistory()
       open()
       start()
       const bird = answer()
@@ -570,7 +574,7 @@ describe('DailyPageComponent', () => {
 
     // A link in the card leads to another card, which the list opens; Back from there comes here
     // while the list's dialog is still closing.
-    it('waits for a card of the list\'s that is still closing, and opens nothing if the entry is left meanwhile', () => {
+    it('waits for a card of the list\'s that is still closing', () => {
       open()
       const [first] = wrong(1)
       guess(first)
@@ -580,13 +584,20 @@ describe('DailyPageComponent', () => {
       expect(pages.length).toBe(0)
       listCardClosing.next()
       expect(pages.map(({ config }) => config.data.card)).toEqual([first])
+    })
 
-      pages[0].close()
+    it('opens nothing if the card\'s entry is left while it waits', () => {
+      open()
+      const [first] = wrong(1)
+      guess(first)
       listCardClosing = new Subject<void>()
       buttonOf(first).click()
+      expect(mark()).toEqual({ [CARD_MARK]: first.id })
       location.back()
+      expect(mark()).toBeNull()
       listCardClosing.next()
-      expect(pages.length).toBe(1)
+      fixture.detectChanges()
+      expect(pages.length).toBe(0)
     })
 
     it('hands the open card over again in the language that arrives', () => {
@@ -608,7 +619,6 @@ describe('DailyPageComponent', () => {
 
     // A link in the card leads to another card: the address is the list's then, and the puzzle is taken down.
     it('lets go of the window at once when it is taken down with a card open, and does not go back', () => {
-      tabHasHistory()
       open()
       const [first] = wrong(1)
       guess(first)
@@ -627,7 +637,6 @@ describe('DailyPageComponent', () => {
     })
 
     it('sends nothing for a card that is opened or closed', () => {
-      tabHasHistory()
       open()
       const [first] = wrong(1)
       guess(first, answer())
