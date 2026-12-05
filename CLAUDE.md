@@ -3047,7 +3047,7 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   How near is the browser's own matter,
   and it is not "once the part is scrolled to":
   Chromium asked for Robbie's drawing with the page still at its top,
-  its place some 900px below a phone's first screen and some 1100px below at 1280×800.
+  its place some 800px below a phone's first screen and some 1100px below at 1280×800.
   So the files (4.4 to 14.9 kB each) are a download on most pages that have one; what `lazy` holds is that the page is shown without them.
   A picture that does not arrive is taken out of its place, which stays, empty, with its credit.
   A picture does not open larger: that would be a control of its own.

@@ -509,9 +509,11 @@ const linePressesMissed = (page: Page): Promise<{ tried: number, missed: string[
   return { tried, missed }
 })
 
-// The parts a bird's page has, in the page's order, and a hummingbird's. With the plates chosen the
-// plate is one part more, after the fan art.
-const BIRD_PARTS = ['rail', 'head', 'how', 'bonus', 'rulings', 'fan art']
+// The parts a bird's page has, in the page's order, and a hummingbird's. `how` is the appendix entry,
+// which the Acorn Woodpecker and Abbott's Booby have and the other birds here do not. With the plates
+// chosen the plate is one part more, after the fan art.
+const BIRD_PARTS = ['rail', 'head', 'bonus', 'rulings', 'fan art']
+const WITH_ENTRY = ['rail', 'head', 'how', 'bonus', 'rulings', 'fan art']
 const HUMMINGBIRD_PARTS = ['rail', 'head', 'bonus', 'fan art']
 // A name of the longest kind the import takes, in one word: it has to break inside the picture's width.
 const LONG = { name: `${'Wilhelmina'.repeat(4)} ${'Featherstonehaugh'.repeat(3)}`.slice(0, 80), link: 'https://example.org/a-long-name' }
@@ -524,17 +526,18 @@ for (const width of [320, 390, 768, 1280, 1920]) {
     expect(LONG.name.length, 'the longest name the import takes').toBe(80)
     await players(page, { [WOODPECKER.id]: record(WOODPECKER, LONG), [KERERU.id]: record(KERERU), [WOODSTAR.id]: record(WOODSTAR, LONG) })
     const cases: [Card, string, string[]][] = [
-      [WOODPECKER, 'silhouette', BIRD_PARTS], [REDSTART, 'silhouette', BIRD_PARTS], [BOOBY, 'silhouette', BIRD_PARTS],
+      [WOODPECKER, 'silhouette', WITH_ENTRY], [REDSTART, 'silhouette', BIRD_PARTS], [BOOBY, 'silhouette', WITH_ENTRY],
       [KERERU, 'silhouette', BIRD_PARTS], [WIGEON, 'silhouette', BIRD_PARTS], [WOODSTAR, 'silhouette', HUMMINGBIRD_PARTS],
       // With a plate on the page as well.
-      [WOODPECKER, 'plates', [...BIRD_PARTS, 'hero']], [WOODSTAR, 'plates', [...HUMMINGBIRD_PARTS, 'hero']],
+      [WOODPECKER, 'plates', [...WITH_ENTRY, 'hero']], [WOODSTAR, 'plates', [...HUMMINGBIRD_PARTS, 'hero']],
       [REDSTART, 'robbie', BIRD_PARTS],
     ]
     for (const [card, choice, parts] of cases) {
       await context.clearCookies()
       await returning(context, baseURL, choice === 'silhouette' ? {} : { assetPack: choice })
       await open(page, card)
-      // On a phone the related rulings are folded; they are looked at open, which is when the page is longest.
+      // What the card says is folded, and on a phone the related rulings are too; both are looked at
+      // open, which is when the page is longest.
       await sheet(page).locator('details').evaluateAll((folds: HTMLDetailsElement[]) => folds.forEach(fold => fold.open = true))
       await reach(page)
       expect(await misplaced(page, parts), `${card.name} with ${choice} chosen`).toEqual([])
@@ -824,7 +827,7 @@ test('a picture that does not arrive leaves its place and its credit, and no bro
 
 // The pictures are `loading="lazy"`, so when one is asked for is the browser's own matter: Chromium
 // asks for a picture that is within a screen or two of what is shown, which on this page is before
-// any scrolling (the place begins some 900px below a phone's first screen). So this does not hold
+// any scrolling (the place begins some 800px below a phone's first screen). So this does not hold
 // that the picture is asked for late. It holds what the site says: the picture is lazy, its place
 // has the file's size from the start, the page is shown without it, and it is asked for once.
 test('a picture of the part is left to the browser, with its size written on it, and is asked for once', async ({ page, context, baseURL, guard, isMobile }) => {
