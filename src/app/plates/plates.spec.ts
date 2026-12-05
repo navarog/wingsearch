@@ -17,13 +17,27 @@ import { TranslatePipe } from '../translate.pipe'
 import { PagePlateComponent } from '../page-plate/page-plate.component'
 import { PagePlates, Plate } from '../page-plate/page-plates.service'
 import { PlateCreditsDialogComponent } from './plate-credits-dialog.component'
-import { GROUND_TEXT, PlateCredit, PlateCredits, SCAN_VIA, creditLine, groundDetail, scanWords } from './plates.service'
+import {
+  GROUND_TEXT, LICENCE_LINE, PlateCredit, PlateCredits, PlateLicence, SAME_LICENCE, SCAN_VIA, creditLine, groundDetail,
+  licenceName, licenceWords, scanWords,
+} from './plates.service'
 import PlatesFile from '../../assets/data/plates.json'
 
 const MANIFEST = 'assets/data/plates.json'
 const credits = PlatesFile.plates as unknown as PlateCredits
 const card = (name: string): BirdCard => initialState.birdCards.find(c => c['Common name'] === name)
 const state = (assetPack: string, extra: Partial<AppState> = {}) => ({ app: { ...initialState, assetPack, ...extra } })
+// The line of a plate whose scan is under a licence that asks for credit, as both places print it.
+const LICENSED_LINE = 'Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0.'
+// A plate that does not exist: a museum's photograph under a licence that asks for the same licence, and no ground.
+const SHARED_ALIKE: PlateCredit = {
+  artist: 'Ann Example', work: 'A Made-Up History of Shore Birds', year: '1862', source: 'Example Museum', scan: 'Example Museum',
+  page: 'https://museum.example/objects/123/plate-12',
+  licence: {
+    name: 'CC BY-SA', version: '4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/', author: 'Pat Sample, Example Museum',
+    sameLicence: true,
+  },
+}
 
 describe('historical plates', () => {
   let http: HttpTestingController
@@ -95,6 +109,60 @@ describe('historical plates', () => {
       const lost = ['{institution}, über', 'über {source}', '{institution}, über {quelle}', '{source} {source} {institution}', '']
       for (const broken of lost)
         expect(scanWords(scanned, broken)).withContext(broken).toEqual(['Biodiversity Heritage Library, via ', ''])
+    })
+
+    // The line of a licence is a sentence around a link too: the licence's name, which leads to its text.
+    describe('licenceWords()', () => {
+      const licence: PlateLicence = {
+        name: 'CC BY', version: '2.0', url: 'https://creativecommons.org/licenses/by/2.0/', author: 'Biodiversity Heritage Library',
+      }
+
+      it('names the licence by its short name and version', () => {
+        expect(licenceName(licence)).toBe('CC BY 2.0')
+        expect(licenceName(SHARED_ALIKE.licence)).toBe('CC BY-SA 4.0')
+      })
+
+      it('puts whom the licence asks to be named, and that the plate was cut, around the licence\'s name', () => {
+        expect(licenceWords(licence, LICENCE_LINE, SAME_LICENCE))
+          .toEqual(['Adapted (cut to the card) from a scan by Biodiversity Heritage Library under ', '.'])
+        // A language puts the two names where its sentence needs them.
+        expect(licenceWords(licence, 'Lizenz des Scans: {licence}, von {author}. Bearbeitet (zugeschnitten).', SAME_LICENCE))
+          .toEqual(['Lizenz des Scans: ', ', von Biodiversity Heritage Library. Bearbeitet (zugeschnitten).'])
+      })
+
+      it('says that the cut picture is under the same licence where the licence asks for that, and only there', () => {
+        expect(licenceWords(SHARED_ALIKE.licence, LICENCE_LINE, SAME_LICENCE)).toEqual([
+          'Adapted (cut to the card) from a scan by Pat Sample, Example Museum under ',
+          '. This cut picture is offered under the same licence.',
+        ])
+        expect(licenceWords(SHARED_ALIKE.licence, LICENCE_LINE, 'Dieses Bild steht unter derselben Lizenz.')[1])
+          .toBe('. Dieses Bild steht unter derselben Lizenz.')
+        expect(licenceWords(licence, LICENCE_LINE, SAME_LICENCE).join('')).not.toContain('same licence')
+      })
+
+      // The credit a licence asks for is not left short of the licence or of the name.
+      it('does not use a translation that has lost the licence or the name', () => {
+        const lost = ['Lizenz: {licence}', 'Dank an {author}', '{licence} {licence} {author}', '{lizenz}, {author}', '']
+        for (const broken of lost)
+          expect(licenceWords(licence, broken, SAME_LICENCE)).withContext(broken)
+            .toEqual(['Adapted (cut to the card) from a scan by Biodiversity Heritage Library under ', '.'])
+      })
+
+      it('prints a name as it is written, whatever is in it', () => {
+        expect(licenceWords({ ...licence, author: 'A $& B {licence} $1' }, LICENCE_LINE, SAME_LICENCE)[0])
+          .toBe('Adapted (cut to the card) from a scan by A $& B {licence} $1 under ')
+      })
+
+      it('finds every licence of the manifest among the two the site owner allowed, with the address of its text', () => {
+        const texts: Record<string, string> = {
+          'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/',
+          'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
+        }
+        const licensed = Object.values(credits).filter(credit => credit.licence)
+        expect(licensed.length).toBeGreaterThan(0)
+        expect(licensed.filter(credit => texts[licenceName(credit.licence)] !== credit.licence.url)).toEqual([])
+        expect(licensed.filter(credit => !credit.licence.author?.trim())).toEqual([])
+      })
     })
 
     // A ground says what is true of the plate. Where that was read is the record's business, and
@@ -245,6 +313,82 @@ describe('historical plates', () => {
       expect(links[0].href).toBe(credits[condor.id].page)
       expect(links[0].target).toBe('_blank')
       expect(links[0].rel).toBe('noopener noreferrer')
+    })
+
+    // A plate whose scan is under a licence that asks for credit: the licence's name, which is the
+    // link to its text, whom it asks to be named, and that the picture is not the scan as it was.
+    // The line stands after the one with the link to the scan's page and before the ground.
+    it('credits a plate whose scan is under a licence as the licence asks', () => {
+      const avocet = card('American Avocet')
+      expect(credits[avocet.id].licence).toEqual({
+        name: 'CC BY', version: '2.0', url: 'https://creativecommons.org/licenses/by/2.0/', author: 'Biodiversity Heritage Library',
+      })
+      const el = show(avocet, PlatesFile, false)
+
+      expect(caption(el)).toEqual([
+        'John James Audubon · The Birds of America · 1843',
+        'Scan: Biodiversity Heritage Library, via Wikimedia Commons',
+        LICENSED_LINE,
+        'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago',
+      ])
+      const links = Array.from(el.querySelectorAll<HTMLAnchorElement>('figcaption a'))
+      expect(links.map(text)).toEqual(['Wikimedia Commons', 'CC BY 2.0'])
+      expect(links[0].href).toBe(credits[avocet.id].page)
+      expect(links[1].href).toBe('https://creativecommons.org/licenses/by/2.0/')
+      expect(links[1].target).toBe('_blank')
+      expect(links[1].rel).toBe('noopener noreferrer')
+      expect(links[1].closest('span').className).toBe('licence')
+    })
+
+    it('has no line about a licence under a plate whose scan has none', () => {
+      const el = show(card('American Robin'))
+
+      expect(credits[card('American Robin').id].licence).toBeUndefined()
+      expect(el.querySelector('figcaption .licence')).toBeNull()
+      expect(text(el.querySelector('figcaption'))).not.toMatch(/Licence|Adapted|CC BY/)
+    })
+
+    // No plate of the pack rests on a licence alone, or is under a licence that asks for the same
+    // licence, so this one is made up. It has no ground, and nothing is printed in a ground's place.
+    it('credits a plate that rests on a licence alone, and says where the cut picture is under the same licence', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: SHARED_ALIKE } }, false)
+
+      expect(caption(el)).toEqual([
+        'Ann Example · A Made-Up History of Shore Birds · 1862',
+        'Scan: Example Museum, via Example Museum',
+        'Adapted (cut to the card) from a scan by Pat Sample, Example Museum under CC BY-SA 4.0. '
+          + 'This cut picture is offered under the same licence.',
+      ])
+      expect(el.querySelector('figcaption .ground')).toBeNull()
+      expect(text(el.querySelector('figcaption'))).not.toContain('Public domain')
+      const licence = el.querySelector<HTMLAnchorElement>('figcaption .licence a')
+      expect(text(licence)).toBe('CC BY-SA 4.0')
+      expect(licence.href).toBe('https://creativecommons.org/licenses/by-sa/4.0/')
+    })
+
+    it('follows a late language file in the line about the licence, in the order that language has', () => {
+      const el = show(card('American Avocet'), PlatesFile, false)
+      const line = () => text(el.querySelector('figcaption .licence'))
+      const again = () => {
+        fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
+        fixture.detectChanges()
+      }
+      expect(line()).toBe(LICENSED_LINE)
+
+      store.setState(state(PLATES, { translatedContent: {
+        [LICENCE_LINE]: { Translated: 'Bearbeitet: auf die Karte zugeschnitten. Dank an {author}, Lizenz des Scans: {licence}' },
+      } }))
+      again()
+
+      expect(line()).toBe('Bearbeitet: auf die Karte zugeschnitten. Dank an Biodiversity Heritage Library, Lizenz des Scans: CC BY 2.0')
+      // The link is the licence's name and nothing more, wherever the sentence has it.
+      expect(text(el.querySelector('figcaption .licence a'))).toBe('CC BY 2.0')
+
+      // A translation that has lost the place of the name: the English words, with the licence and the name.
+      store.setState(state(PLATES, { translatedContent: { [LICENCE_LINE]: { Translated: 'Lizenz des Scans: {licence}' } } }))
+      again()
+      expect(line()).toBe(LICENSED_LINE)
     })
 
     it('names a library with the citation it asks for', () => {
@@ -513,6 +657,79 @@ describe('historical plates', () => {
       const grounds = rows(open()).map(row => text(row.querySelector('.ground')))
 
       expect(grounds.filter(ground => !ground.startsWith('Public domain: '))).toEqual([])
+    })
+
+    // The second place a licence is credited, in the words of the first: the licence's name as the
+    // link to its text, whom it asks to be named, and that the picture was cut to the card.
+    it('credits a licence in the rows whose scan is under one, in the words of the credit under the plate, and in no other', () => {
+      const all = rows(open())
+      const row = (name: string) => all.find(found => text(found.querySelector('.bird')) === name)
+
+      const avocet = row('American Avocet')
+      expect(Array.from(avocet.querySelectorAll('span')).map(text)).toEqual([
+        'American Avocet',
+        'John James Audubon · The Birds of America · 1843',
+        'Scan: Biodiversity Heritage Library, via Wikimedia Commons',
+        LICENSED_LINE,
+        'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago',
+      ])
+      const link = avocet.querySelector<HTMLAnchorElement>('.licence a')
+      expect(text(link)).toBe('CC BY 2.0')
+      expect(link.href).toBe('https://creativecommons.org/licenses/by/2.0/')
+      expect(link.target).toBe('_blank')
+      expect(link.rel).toBe('noopener noreferrer')
+
+      expect(row('American Robin').querySelector('.licence')).toBeNull()
+      const licensed = Object.values(credits).filter(credit => credit.licence).length
+      expect(licensed).toBeGreaterThan(0)
+      expect(all.filter(found => found.querySelector('.licence')).length).toBe(licensed)
+      // One link to the licence's text in such a row, beside the one to the scan's page.
+      expect(all.filter(found => found.querySelector('.licence') && found.querySelectorAll('a').length !== 2)).toEqual([])
+    })
+
+    it('says above the rows what a licence\'s credit names and what was done to the picture', () => {
+      const paragraphs = Array.from(open().querySelectorAll('.plate-credits > p')).map(text)
+
+      expect(paragraphs.length).toBe(4)
+      expect(paragraphs[2]).toBe('Where the page of a scan states a licence that asks for credit, the credit names the licence, '
+        + 'with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card '
+        + 'from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.')
+    })
+
+    it('lists a plate that rests on a licence alone without a ground, and with the sentence about the same licence', () => {
+      configure(SILHOUETTES, [PlateCreditsDialogComponent])
+      const fixture = TestBed.createComponent(PlateCreditsDialogComponent)
+      fixture.detectChanges()
+      http.expectOne(MANIFEST).flush({ plates: { [card('American Robin').id]: SHARED_ALIKE } })
+      fixture.detectChanges()
+      const [only] = rows(fixture.nativeElement)
+
+      expect(Array.from(only.querySelectorAll('span')).map(text)).toEqual([
+        'American Robin',
+        'Ann Example · A Made-Up History of Shore Birds · 1862',
+        'Scan: Example Museum, via Example Museum',
+        'Adapted (cut to the card) from a scan by Pat Sample, Example Museum under CC BY-SA 4.0. '
+          + 'This cut picture is offered under the same licence.',
+      ])
+      expect(only.querySelector('.ground')).toBeNull()
+    })
+
+    it('follows a language file that arrives after the list is drawn, in the line about the licence', () => {
+      configure(SILHOUETTES, [PlateCreditsDialogComponent])
+      const fixture = TestBed.createComponent(PlateCreditsDialogComponent)
+      fixture.detectChanges()
+      http.expectOne(MANIFEST).flush(PlatesFile)
+      fixture.detectChanges()
+      const avocet = rows(fixture.nativeElement).find(row => text(row.querySelector('.bird')) === 'American Avocet')
+      expect(text(avocet.querySelector('.licence'))).toBe(LICENSED_LINE)
+
+      store.setState(state(SILHOUETTES, { translatedContent: {
+        [LICENCE_LINE]: { Translated: 'Licencja skanu: {licence}, podziękowania dla {author}. Zmieniono: przycięto do karty.' },
+      } }))
+      fixture.detectChanges()
+
+      expect(text(avocet.querySelector('.licence')))
+        .toBe('Licencja skanu: CC BY 2.0, podziękowania dla Biodiversity Heritage Library. Zmieniono: przycięto do karty.')
     })
 
     it('follows the cards\' order and names, which are the site language\'s', () => {

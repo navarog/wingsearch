@@ -83,6 +83,9 @@ the credit under the page's plate (the line that names who a scan comes from and
 with and without a holder,
 in a language's own order,
 and after a late language file;
+the line that names a scan's licence,
+whom it asks to be named and that the picture was cut,
+on a plate that is also in the public domain and on one that rests on its licence alone;
 the sentence about the beak on a bird's page and not on a hummingbird's),
 the credits list,
 the printed beak direction on a card that shows a plate,
@@ -137,6 +140,8 @@ credits and index agree in both directions and by hash,
 the credits are what the records give,
 every record names its two rows of the fetch table and the table has no row it cannot account for,
 what a credit shows is in the words its record quotes,
+a credit under a licence names one the site owner allowed,
+the address of its text and whom the page says to name,
 a person whom a record's own quotes name as the maker of the picture,
 with life dates,
 is counted in its ground,
@@ -149,8 +154,11 @@ It also runs `scripts/plates/import-plates.py`,
 which is the rule:
 on the committed record,
 on records changed so that each rule in turn is broken (the message has to name the field),
+a licence with NC or ND,
+a licence that is not listed and a page whose statement of a licence is unclear or names two among them,
 on a plate that is held back by one line and brought back by taking the line out,
-and on a made-up plate from a book in a library with a picture made by the test.
+on a made-up plate from a book in a library with a picture made by the test,
+and on a made-up plate that rests on a ShareAlike licence alone.
 With `PLATES_FETCHED=<folder>` it runs `scripts/plates/check-fetched.py` on a folder that holds the fetched files.
 
 The public build holds nothing of the AI-made picture pack, and these tests keep it so (see "The AI-made pack is for a local build only").
@@ -233,6 +241,21 @@ and the longest credits inside the page at 390 and 320px;
 a library named with the citation it asks for;
 and a made-up plate from a book in a library,
 whose credit names the library that scanned it and that source).
+`e2e/plates-licence.spec.ts` holds a plate whose scan is under a licence that asks for credit:
+the line that names whom the licence asks to be named and the licence,
+under the page's plate and in the plate's row of the credits list,
+with the licence's name a link to the licence's own address;
+that link followed,
+in a browser profile of the test's own where the address is answered by the test,
+with nothing leaving the site before the press;
+a made-up plate that rests on a licence alone,
+whose credit names no ground and says that the cut picture is under the same licence;
+nothing in the page moving when such a credit,
+the longest there is,
+arrives after the page is drawn;
+a press at the middle of the link on a first visit,
+with the cookie question unanswered;
+and nothing of the pack asked for on such a bird's page with the silhouettes chosen.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
@@ -1202,19 +1225,27 @@ A bonus card keeps its dialog.
     so while the page's plate follows the choice it is downloaded for the card either way;
     putting the `<img>` in late would save a download only on a page that showed a plate to a visitor whose cards show silhouettes.
   - **Where the plate has a column of its own, the room of its credit is held too** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`).
-    That column is often the tallest of the three (in English on 245 of the 357 cards at 1200px),
+    That column is often the tallest of the three (in English on 245 of the 357 cards the pack had when that was counted, at 1200px),
     and the credit arrives after the page is drawn,
     so without the room the bonus cards and the rulings under the first rows moved down when it came.
     The room is the height of the longest credit in any language:
-    244px in the 270px column (1200 to 1423px) and 223px in the 320px one,
-    and 142 and 123px on a hummingbird's page,
+    282px in the 270px column (1200 to 1423px) and 263px in the 320px one,
+    and 201 and 182px on a hummingbird's page,
     whose credit has no sentence about a beak.
-    A usual credit is 40 to 60px shorter, and that much paper stays empty under it.
+    The longest credits are those of the plates whose scan is under a licence that asks for credit: they have a line more than the others, two lines of text (38px) in either column.
+    The room is the same for every plate,
+    so a credit without that line stands in a room made for one with it:
+    in English at 1200px a bird's credit without the line is 167 to 225px tall and a hummingbird's 123px,
+    which leaves 38 and 59px more empty under it than the 244 and 142px held before these plates came.
+    A room for each kind of credit would need the list of the licensed plates before the credits file is there.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
     Below 1200px the plate is the last part of the page and no room is held.
   - **The credit under the picture** is the artist,
     the work and the year;
     one line for where the scan is from (`Scan:` with the holder the scan's page names, then the source, or `Source:` alone; the source's name is the link to the scan's page);
+    where the scan is under a licence that asks for credit,
+    one line that says the picture was cut to the card and names whom the licence asks to be named and the licence,
+    whose name is the link to its text (`LICENCE_LINE`; see "The historical plates");
     the ground on which the plate is in the public domain (`GROUND_TEXT`);
     the other species on the plate;
     on a bird's page the sentence that the plate may face the other way than the printed card;
@@ -2047,10 +2078,11 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
-357 public-domain plates from old bird books (334 birds, 23 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-11.2 MB,
+392 public-domain plates from old bird books (356 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+12.3 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records).
-Another 46 plates have a record and are held back ("A plate can be held back" below).
+The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
+Another 11 plates have a record and are held back ("A plate can be held back" below).
 Chosen,
 a bird that has a plate is painted with it in the list and on its card,
 and the bird's page shows the plate whole with its credit under it;
@@ -2073,7 +2105,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `search.component.spec.ts` and the first test of `e2e/plates.spec.ts` are the ones that would need to say so.
 - **The page's plate follows the same choice.**
   The page of a card was built to show a plate to every visitor, whatever pictures they had chosen for the cards.
-  With the pack's data that would have put a plate on the page of 357 cards for everyone and fetched the credits file on the first of them, while the pack is hidden and off by default everywhere else.
+  With the pack's data that would have put a plate on the page of every card that has one for everyone and fetched the credits file on the first of them,
+  while the pack is hidden and off by default everywhere else.
   So `PagePlates.plateOf()` asks `pageShowsPlate(assetPack)` (in `asset-packs.ts`): a plate on the page for a visitor who has chosen the plates, and for nobody else.
   The other way,
   a plate on every card's page whatever the choice,
@@ -2095,14 +2128,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts and the dialog's title are as they were.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (109 kB, 9 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (127 kB, 11 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (41 of the 357 show no work:
+  artist · work · year (41 of the 392 show no work:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
   which is all most of the 41 have),
   one line for where the scan is from,
+  where the scan is under a licence that asks for credit one line for that (see "A licence that asks for credit"),
   the ground in words,
   any second species on the plate,
   on a bird's page the sentence about the beak,
@@ -2114,10 +2148,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   its icon in the icon font and its string are gone,
   and the credit has one place.
   `PlateCreditsDialogComponent` is the list, every plate with the same things and the link, generated from the manifest; the button in the pack's note opens it too.
-  Above its rows the list says what the pictures are, where the scans come from and how they were fetched, and why a plate can be held back; `test/plates.test.mjs` holds the pack to those sentences.
+  Above its rows the list says what the pictures are,
+  where the scans come from and how they were fetched,
+  what the credit of a scan under a licence holds and what was done to such a picture,
+  and why a plate can be held back;
+  `test/plates.test.mjs` holds the pack to those sentences.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 141 of the 357),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 176 of the 392),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -2149,7 +2187,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   A plate is shown as it was drawn and is never flipped.
   Which way a plate faces is only known from the survey's automatic reading (`plateFaces` in `scripts/plates/records.json`),
   which nobody checked by hand:
-  it calls 110 of the 357 opposite to the printed card and 106 unclear,
+  it calls 117 of the 392 opposite to the printed card and 120 unclear,
   the survey itself calls these calls noisy,
   and a look at 56 plates found at least 4 read the wrong way,
   in both directions.
@@ -2180,22 +2218,21 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the two files the plate was fetched as (`fetched`),
   the ground on which the plate is in the public domain,
   what that ground rests on and where it was read (`evidence`),
+  the licence of the scan where its page states one that asks for credit (`licence`),
   the words of a fetched page for each thing the site shows (`read`),
   the source's page in its own words (`pageSays`),
   and the picture's hash.
   `scripts/plates/import-plates.py` reads the records, the list of plates that are held back, the pictures and the card data, **and nothing else**: no network, no page of any source, no survey folder.
-  It refuses a record that lacks what its ground needs, or that shows a value without the page's words for it, naming the field, and writes `plates.json` and the index.
+  It refuses a record that lacks what its ground or its licence needs, or that shows a value without the page's words for it, naming the field, and writes `plates.json` and the index.
   The pack is not "Wikimedia Commons only":
   a plate from a book in a library passes with the same record (the book's record as the source's page, the leaf as the scan's),
   and `test/plates.test.mjs` shows it with a made-up one.
-  Only the four public-domain grounds are accepted;
-  a record with a `licence` in the place of a `ground` is refused,
-  and so is a plate whose page states a licence that asks for credit beside its public-domain mark.
-  Listing a licence in the script's `ALLOWED_LICENCES` is not what allowing one takes:
-  the site has words for the four grounds only,
-  so a plate under a licence first needs its author,
-  the licence's name and link and "adapted" in the credit,
-  in the list and in every language (the folder's README has the list).
+  A plate passes on one of the four public-domain grounds,
+  on a licence the script's `ALLOWED_LICENCES` lists,
+  or on both;
+  a plate whose page states a licence that asks for credit,
+  and whose record has none,
+  is refused (next point).
   The 403 plates that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
   `scripts/plates/decisions.json` is the hand review of those plates (51 left out for good,
@@ -2205,6 +2242,52 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the list of plates that are held back;
   the import reads that list and nothing else of the file,
   the test holds the records to the rest.
+- **A licence that asks for credit.**
+  The site owner allowed plates under CC BY and CC BY-SA on 4 December 2026,
+  on three conditions:
+  the credit in both places (under the page's plate and in the credits list),
+  "adapted" in the credit where the picture was cut,
+  and nothing under a licence with NC or ND or under a licence that is not clear.
+  A record can therefore hold a `licence`: its short name, its version, the address of its text and the `author` the licence asks to be named.
+  It stands beside a `ground` where the page states both, a public-domain mark for the plate and a licence for the scan, and in the place of one where the page states the licence alone.
+  `ALLOWED_LICENCES` lists licences by version,
+  CC BY 2.0 and CC BY-SA 4.0 today,
+  and a licence joins it only once its text has been read:
+  the folder's README says what each of the two asks and where the credit meets it.
+  The import refuses,
+  each with a message that names the field:
+  a licence that is not listed;
+  any licence with NC or ND,
+  in the record or on the page;
+  a record without the name,
+  the version,
+  the address or the author;
+  an address that is not the licence's own;
+  a page that states a licence the record lacks,
+  another than the record's,
+  more than one,
+  or one without its version;
+  and a licence or an author that no quoted words of the page name (`read.licence`, `read.licenceAuthor`).
+  The 35 plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2.0, of plates that are in the public domain themselves.
+  The author their credit names is that library, in the words of each page's Credit field and Flickr review; the artist stays in the credit's first line.
+  **The licence's line** is `LICENCE_LINE` in `plates.service.ts`,
+  "Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0.",
+  with the licence's name as the link to its text.
+  It is the same line under the page's plate and in the plate's row of the credits list (`licenceWords()` writes both),
+  and a translatable string with `{licence}` and `{author}` where the names go,
+  like the scan's line;
+  a translation that has lost one of the two places is not used.
+  "Adapted" is said of every licensed plate and means cut to the card and nothing else: no picture is redrawn, recoloured, flipped or retouched, and the list's third paragraph says so.
+  **CC BY-SA** asks that a changed picture is offered under the same licence.
+  Such a credit ends with the sentence that the cut picture is offered under the same licence (`SAME_LICENCE`, for a credit with `sameLicence` in `plates.json`),
+  and the repository's README says for the files that a picture cut from a scan under a Creative Commons licence is under that licence and not under the repository's.
+  No plate of the pack is under CC BY-SA today: the one candidate (card 32) is held back because its page does not say clearly whom the licence asks to be named.
+  The tests show such a credit with a made-up plate (`e2e/made-up-licensed-plate.mjs`), which also rests on its licence alone.
+  **Public domain first.**
+  Where the records hold a public-domain scan of the same plate, the licensed one stays held back.
+  They hold none for these 35, and nobody searched the sources for another scan.
+  The pack's note and the list's first paragraph still say "all in the public domain".
+  That is true while every plate has a ground: `test/plates.test.mjs` fails on the first plate of the pack that rests on a licence alone, and the two sentences are then reworded.
 - **Every value a credit shows is quoted from a fetched file.**
   The pictures' renditions and their file pages were fetched on 4 December 2026,
   each once (the pictures themselves were cut on 3 December from an earlier fetch of the same bytes, which the folder's README says and each record's hashes hold),
@@ -2212,7 +2295,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the time,
   its size and its SHA-256,
   the pages of people and books a record quotes included.
-  A record names its two rows and quotes, under `read`, the page's words for the artist, the work, the date, each year of death and where the scan comes from.
+  A record names its two rows and quotes, under `read`, the page's words for the artist, the work, the date, each year of death, where the scan comes from, and the licence and whom it asks to be named.
   What no fetched page states is not shown:
   no work,
   "before" the artist's year of death where the page's date is a catalogue's bracket,
@@ -2224,10 +2307,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   It keeps its record, and one line under `held` in `decisions.json` names it with the reason and the page's words the reason rests on.
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  46 are held back:
+  11 are held back:
   8 whose file was changed after the scan was made (the page says so: in its file history for seven, in its "Other versions" field for card 303),
   1 whose file carries a copyright notice,
-  36 whose page states CC BY or CC BY-SA,
+  1 whose page states a licence without saying clearly whom it asks to be named (the Black Vulture's, card 32, under CC BY-SA 4.0),
   and 1 whose page says that the plate shows another bird than the card's (the Emu's, card 286: a plate of the King Island emu).
   On the site a bird whose plate is held back is a bird without a plate.
 - **The grounds say what must be true, the record says where it was read.**
@@ -2273,7 +2356,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   "Source",
   "Also on the plate",
   the sentence about the beak,
-  the credits list's three paragraphs and the four grounds) is translated in German,
+  three of the credits list's four paragraphs and the four grounds) is translated in German,
   Danish,
   Spanish,
   French,
@@ -2284,7 +2367,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   except where the word is the same as the English one ("Scan" in German and Dutch, "via" in four languages);
   no native speaker has read those translations.
   Lithuanian and Turkish show them in English.
-  Names of artists, works, libraries and sources are not translated.
+  The three strings about a licence (the credit's line, the sentence about the same licence and the list's third paragraph) came later and without translations:
+  every language shows them in English until its translators have them.
+  Names of artists, works, libraries, sources and licences are not translated.
   A string that is reworded leaves the workbooks only by taking them as `master` has them and running the script again, which is how the pack's note was changed.
   `test/plates.test.mjs` fails if one of the old switch's two strings comes back into a language file.
 

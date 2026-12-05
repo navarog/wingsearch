@@ -12,6 +12,12 @@ which the plate is in the public domain, what that ground rests on, where each t
 shows was read, and the page's own words. The source can be any that gives such a record: a file
 page on Wikimedia Commons, or a book in a library with the leaf the plate is on.
 
+A plate can also be under a licence that asks for credit ("licence" in the record): in the place of
+a ground, or beside one where the page of a scan states both, a public-domain mark for the plate
+and a licence for the scan. The record then names the licence, its version, the address of its text
+and whom it asks to be named, and quotes the page for the licence and for that name. Only the
+licences of ALLOWED_LICENCES pass, and a page whose statement is not clear keeps its plate out.
+
 A plate can be held back: it keeps its record, and scripts/plates/decisions.json names it under
 "held" with the reason. A plate that is held back has no picture in the pack, no credit and no
 place in the index, and this script takes its picture out of the pack if it finds it there. To
@@ -21,7 +27,8 @@ picture (--pictures); the record still pins the picture's size and SHA-256.
 This script reads the records, the list of plates that are held back, the pictures and the card
 data (to see that a card id still belongs to the bird the plate was picked for), and nothing else.
 It asks no server for anything and needs no page of any source at hand: what a page said is in the
-record. A record that lacks what its ground needs is refused, and the message names the field.
+record. A record that lacks what its ground or its licence needs is refused, and the message names
+the field.
 
 What it writes:
     src/assets/data/plates.json     the credits the app shows, by card id
@@ -66,16 +73,30 @@ US_PUBLISHED_BEFORE = 1929       # 'us-before-1929'
 OLD_PUBLICATION_LATEST = 1885    # 'old-publication': published more than 140 years ago
 GROUNDS = ('artist', 'before-1870', 'us-before-1929', 'old-publication')
 
-# Licences that ask for credit and that the site owner has allowed. None yet: until one is listed
-# here, a record that rests on a licence and not on one of the four grounds is refused, and so is a
-# plate whose page states such a licence beside its public-domain mark.
-# Listing a licence here is not all it takes. A credit is written from a ground (credit() below),
-# and the site has words for the four grounds only: a plate under a licence also needs its author,
-# the licence's name and link and "adapted" where it was cut, in the credit, in the list of credits
-# and in every language, and tests for all of that.
-ALLOWED_LICENCES = ()
-# A tag of a licence that asks for credit, as Wikimedia Commons names them (CC-BY-2.0, CC-BY-SA-4.0).
-ASKS_FOR_CREDIT = re.compile(r'CC-BY[\w.-]*')
+# Licences that ask for credit and that the site owner has allowed (4 December 2026): Creative
+# Commons Attribution, with or without ShareAlike. Never NonCommercial or NoDerivatives, and no plate
+# whose licence is not clear. They are listed by version, as the pages of the pack's scans state them,
+# and nothing else is: another version is another text, which somebody reads before it is listed.
+# Each has the address of its text, which the credit links, and "sameLicence" where the licence asks
+# that a changed picture is offered under the same licence (the site then says so in the credit).
+ALLOWED_LICENCES = {
+    ('CC BY', '2.0'): {'url': 'https://creativecommons.org/licenses/by/2.0/'},
+    ('CC BY-SA', '4.0'): {'url': 'https://creativecommons.org/licenses/by-sa/4.0/', 'sameLicence': True},
+}
+# A Creative Commons licence that asks for credit, as a page names it: with a tag or a short name
+# (CC-BY-2.0, cc-by-sa-4.0, CC BY 2.0) or in words (Creative Commons Attribution-Share Alike 4.0
+# International). The parts after BY and the version are read by licences_in().
+LICENCE_TAG = re.compile(r'\bCC[- ]BY((?:[- ](?:NC|ND|SA)\b)*)(?:[- ](\d\.\d)\b)?', re.I)
+LICENCE_WORDS = re.compile(r'Creative Commons Attribution((?:[- ]?(?:Non-?Commercial|No-?Deriv(?:ative)?s?|Share[- ]?Alike))*)'
+                           r'(?:[- ](\d\.\d)\b)?', re.I)
+# The parts a licence's name can have after BY, by how a tag or a page's words begin them.
+LICENCE_PARTS = (('NC', ('nc', 'non')), ('ND', ('nd', 'no-d', 'nod')), ('SA', ('sa', 'share')))
+KEPT_OUT = ('NC', 'ND')
+# What a licensed plate's record has besides its credit, each with what the message says is missing.
+LICENCE_FIELDS = (('name', 'the licence\'s short name, as ALLOWED_LICENCES lists it'),
+                  ('version', 'the licence\'s version'),
+                  ('url', 'the address of the licence\'s text'),
+                  ('author', 'whom the licence asks to be named, in the words of the scan\'s page'))
 
 # What a source's own statement has to say, in the words sources use. Commons says it with a tag
 # (PD-old-100, PD-old-70); a library says it in a sentence.
@@ -89,7 +110,7 @@ COMMONS_ORIGINAL = re.compile(r'https://upload\.wikimedia\.org/wikipedia/commons
 ADDRESS = re.compile(r'https://\S+')
 SHA256 = re.compile(r'[0-9a-f]{64}')
 # What the site shows about a plate, and the record's entry that says where it was read.
-READ = ('artist', 'work', 'date', 'died', 'also', 'scanBy')
+READ = ('artist', 'work', 'date', 'died', 'also', 'scanBy', 'licence', 'licenceAuthor')
 
 
 def latest_year(date):
@@ -127,18 +148,11 @@ def text(value):
 
 def ground_problems(record):
     """What the record's ground still needs, each naming the field."""
-    ground, licence = record.get('ground'), record.get('licence')
+    ground = record.get('ground')
     evidence, says = record.get('evidence') or {}, record.get('pageSays') or {}
     statement, date = text(says.get('licence')), text(record.get('date'))
-    if licence is not None:
-        name = text(licence.get('name')) if isinstance(licence, dict) else text(licence)
-        if ground is not None:
-            return ['"ground" and "licence": a plate rests on one or the other, not on both']
-        if name not in ALLOWED_LICENCES:
-            return [f'"licence": {name or "a licence"} asks for credit, and no such licence is allowed yet. Only the four '
-                    f'public-domain grounds are ({", ".join(GROUNDS)}); the site owner allows a licence by listing it '
-                    f'in ALLOWED_LICENCES']
-        return [] if text(licence.get('url')) else ['"licence.url": the address of the licence\'s text']
+    if ground is None and record.get('licence') is not None:
+        return []    # the plate rests on its licence alone: licence_problems()
     if ground not in GROUNDS:
         return [f'"ground": {ground!r} is none of {", ".join(GROUNDS)}']
 
@@ -194,6 +208,100 @@ def ground_problems(record):
     return found
 
 
+def squash(words):
+    """Words without their spaces: a page breaks its lines where it likes."""
+    return re.sub(r'\s+', '', words)
+
+
+def licences_in(words):
+    """Every Creative Commons licence that asks for credit named in the words: [short name, version or None]."""
+    found = []
+    for pattern in (LICENCE_TAG, LICENCE_WORDS):
+        for match in pattern.finditer(words):
+            said = [word.lower() for word in re.findall(r'Non-?Commercial|No-?Deriv|Share[- ]?Alike|NC|ND|SA', match.group(1), re.I)]
+            parts = [part for part, begins in LICENCE_PARTS if any(word.startswith(begins) for word in said)]
+            licence = ['-'.join(['CC BY'] + parts), match.group(2)]
+            if licence not in found:
+                found.append(licence)
+    return found
+
+
+def kept_out(licence):
+    """Whether the licence keeps commercial use back (NC) or allows no changed picture (ND)."""
+    return any(part in KEPT_OUT for part in licence[0].split('-')[1:])
+
+
+def title(licence):
+    return ' '.join(part for part in licence if part)
+
+
+def licence_problems(record, held=False):
+    """What the plate's licence still needs, each naming the field, and what keeps a licence out.
+
+    A licence that asks for credit is in the record ("licence") with its short name, its version, the
+    address of its text and whom it asks to be named; "read" quotes the page for the licence and for
+    that name. The licence has to be one the site owner allowed, and the page has to state that one
+    licence and no other. A plate that is held back may be held for what its page states."""
+    licence, read = record.get('licence'), record.get('read') or {}
+    stated = licences_in(text((record.get('pageSays') or {}).get('licence')))
+    barred = [title(named) for named in stated if kept_out(named)]
+    if barred and not held:
+        return [f'"pageSays.licence": the page states {", ".join(barred)}. A licence that keeps commercial use back (NC) '
+                f'or allows no changed picture (ND) stays out of the pack; hold the plate back ("held" in decisions.json)']
+    if licence is None:
+        if stated and not held:
+            return [f'"pageSays.licence": the page states {", ".join(map(title, stated))}, a licence that asks for credit, and '
+                    f'the record has no "licence". Give it the licence\'s name, version, address and whom it asks to be '
+                    f'named, or hold the plate back ("held" in decisions.json)']
+        return []
+    if not isinstance(licence, dict):
+        return ['"licence": ' + '; '.join(f'"{field}", {what}' for field, what in LICENCE_FIELDS)]
+    found = [f'"licence.{field}": {what}' for field, what in LICENCE_FIELDS if not text(licence.get(field))]
+    if found:
+        return found
+
+    mine = [licence['name'].strip(), licence['version'].strip()]
+    listed = ', '.join(title(allowed) for allowed in ALLOWED_LICENCES)
+    if any(kept_out(named) for named in licences_in(title(mine))):
+        return [f'"licence": {title(mine)} keeps commercial use back (NC) or allows no changed picture (ND). Such a licence '
+                f'stays out of the pack, whatever else the record says']
+    allowed = ALLOWED_LICENCES.get(tuple(mine))
+    if allowed is None:
+        return [f'"licence": {title(mine)} is not a licence the site owner has allowed, which are {listed}. A licence is '
+                f'allowed by version, by listing it in ALLOWED_LICENCES once its text has been read']
+    if licence['url'].strip() != allowed['url']:
+        found.append(f'"licence.url": the text of {title(mine)} is at {allowed["url"]}')
+
+    # What the page states: this licence, with its version, and no other licence that asks for credit.
+    if not held:
+        if not stated:
+            found.append(f'"pageSays.licence": the source\'s own statement of {title(mine)}')
+        elif any(named[1] is None for named in stated):
+            found.append(f'"pageSays.licence": the page states {", ".join(map(title, stated))} and gives no version. Which '
+                         f'licence the plate is under is not clear, and such a plate stays out of the pack')
+        elif stated != [mine]:
+            found.append(f'"pageSays.licence": the page states {", ".join(map(title, stated))}, and the record says '
+                         f'{title(mine)}. A page that states another licence, or more than one, does not say clearly '
+                         f'which one the plate is under, and such a plate stays out of the pack')
+
+    # The page's words for the licence, and for whom it asks to be named.
+    quoted = [text(entry.get('words')) for entry in read.get('licence') or [] if isinstance(entry, dict)]
+    named = [name for words in quoted for name in licences_in(words)]
+    if quoted and all(quoted):
+        others = [title(name) for name in named if name != mine]
+        if others:
+            found.append(f'"read.licence": the quoted words name {", ".join(others)}, and the record says {title(mine)}. '
+                         f'Words that name another licence, or none with its version, do not say clearly which one the '
+                         f'plate is under')
+        elif mine not in named:
+            found.append(f'"read.licence": the words of the page that name {title(mine)}, with its version')
+    credited = [text(entry.get('words')) for entry in read.get('licenceAuthor') or [] if isinstance(entry, dict)]
+    if credited and all(credited) and not any(squash(licence['author']) in squash(words) for words in credited):
+        found.append(f'"read.licenceAuthor": the words of the page that name {licence["author"].strip()}, whom the record '
+                     f'says the licence asks to be named')
+    return found
+
+
 def fetched_problems(record):
     """The two files the plate was fetched as: the page and the rendition the picture was cut from."""
     found, fetched = [], record.get('fetched') or {}
@@ -212,7 +320,8 @@ def read_problems(record):
     """Where each thing the site shows was read: an entry for everything shown, and nothing for what is not."""
     found, read = [], record.get('read') or {}
     shown = {'artist': True, 'date': True, 'work': 'work' in record, 'died': record.get('ground') == 'artist',
-             'also': 'also' in record, 'scanBy': 'by' in (record.get('scan') or {})}
+             'also': 'also' in record, 'scanBy': 'by' in (record.get('scan') or {}),
+             'licence': record.get('licence') is not None, 'licenceAuthor': record.get('licence') is not None}
     for name in READ:
         entries = read.get(name)
         if shown[name] and not (isinstance(entries, list) and entries
@@ -266,13 +375,10 @@ def record_problems(key, record, cards, picture, held=False):
             found.append('"scan.original": the address of the file on Wikimedia Commons')
 
     statement = text((record.get('pageSays') or {}).get('licence'))
-    if not PUBLIC_DOMAIN.search(statement) and record.get('licence') is None:
+    if not PUBLIC_DOMAIN.search(statement) and (record.get('ground') is not None or record.get('licence') is None):
         found.append('"pageSays.licence": the source\'s own statement that the plate is in the public domain')
-    asked = [tag for tag in ASKS_FOR_CREDIT.findall(statement) if tag not in ALLOWED_LICENCES]
-    if asked and not held:
-        found.append(f'"pageSays.licence": the page states {", ".join(asked)}, a licence that asks for credit, and the pack '
-                     f'cannot credit a licence yet; hold the plate back ("held" in decisions.json)')
     found += ground_problems(record)
+    found += licence_problems(record, held)
     found += fetched_problems(record)
     found += read_problems(record)
 
@@ -295,7 +401,7 @@ def record_problems(key, record, cards, picture, held=False):
 
 def credit(record):
     """The plate's entry in plates.json: what the site shows."""
-    evidence = record.get('evidence') or {}
+    evidence, ground = record.get('evidence') or {}, record.get('ground')
     entry = {
         'artist': record['artist'],
         'work': record.get('work'),
@@ -303,12 +409,26 @@ def credit(record):
         'source': record['source']['name'],
         'scan': record['scan'].get('cite') or record['scan'].get('by'),
         'page': record['scan']['page'],
-        'ground': record['ground'],
-        'last': evidence.get('last') if record['ground'] == 'artist' else None,
-        'died': evidence.get('died') if record['ground'] == 'artist' else None,
+        'ground': ground,
+        'last': evidence.get('last') if ground == 'artist' else None,
+        'died': evidence.get('died') if ground == 'artist' else None,
+        'licence': licence_credit(record),
         'also': record.get('also'),
     }
     return {name: value for name, value in entry.items() if value is not None}
+
+
+def licence_credit(record):
+    """What the site shows of a plate's licence: its name with its version, the address of its text, whom it
+    asks to be named, and whether the picture, changed as it is by being cut, is offered under the same licence."""
+    licence = record.get('licence')
+    if licence is None:
+        return None
+    name, version = licence['name'].strip(), licence['version'].strip()
+    entry = {'name': name, 'version': version, 'url': licence['url'].strip(), 'author': licence['author'].strip()}
+    if ALLOWED_LICENCES[(name, version)].get('sameLicence'):
+        entry['sameLicence'] = True
+    return entry
 
 
 def one_per_line(mapping):
@@ -318,17 +438,24 @@ def one_per_line(mapping):
 
 def manifest_text(records):
     return ('{\n "about": "Credits of the historical plates in assets/cards/birds-plates, by card id. \\"scan\\" is the '
-            'institution that made the scan, where the scan\'s page names one. '
+            'institution that made the scan, where the scan\'s page names one. \\"licence\\" is the licence that '
+            'the scan\'s page states and that asks for credit, with whom it asks to be named; the picture was cut to the '
+            'card, so it is an adapted one. '
             'Written by scripts/plates/import-plates.py from scripts/plates/records.json; do not edit by hand.",\n'
             f' "plates": {one_per_line({key: credit(record) for key, record in records.items()})}\n}}\n')
 
 
 def summary(record):
-    evidence, ground = record.get('evidence') or {}, record['ground']
+    evidence, ground, licence = record.get('evidence') or {}, record.get('ground'), licence_credit(record)
+    under = f"{licence['name']} {licence['version']}, credit to {licence['author']}, adapted" if licence else ''
+    if ground is None:
+        return under
     if ground == 'artist':
-        return f"{evidence['last']} died in {evidence['died']} (names: {evidence['names']})"
-    place = f", in the {evidence['publishedIn']}" if evidence.get('publishedIn') else ''
-    return f"latest year {evidence['latest']}{place}"
+        rests = f"artist: {evidence['last']} died in {evidence['died']} (names: {evidence['names']})"
+    else:
+        place = f", in the {evidence['publishedIn']}" if evidence.get('publishedIn') else ''
+        rests = f"{ground}: latest year {evidence['latest']}{place}"
+    return f'{rests} | {under}' if under else rests
 
 
 def main():
@@ -387,7 +514,7 @@ def main():
             line = ' · '.join(filter(None, (record['artist'], record.get('work'), record['date'])))
             scan = record['scan'].get('cite') or record['scan'].get('by')
             source = f"{scan}, via {record['source']['name']}" if scan else record['source']['name']
-            print(f"{key} {record['bird']} | {line} | {source} | {record['ground']}: {summary(record)}")
+            print(f"{key} {record['bird']} | {line} | {source} | {summary(record)}")
         for key, entry in held.items():
             print(f"{key} {everything[key]['bird']} | held back: {entry['why']}")
     elif args.check:
@@ -407,8 +534,12 @@ def main():
         if not args.out:
             subprocess.run([str(REPO / 'scripts/images/index-extra-assets.sh')], check=True)
 
-    grounds = [record['ground'] for record in records.values()]
+    grounds = [record.get('ground') for record in records.values()]
+    licences = [title(list(key)) for record in records.values() if record.get('licence') for key in ALLOWED_LICENCES
+                if [record['licence']['name'].strip(), record['licence']['version'].strip()] == list(key)]
     print(f"{len(records)} plates pass: " + ', '.join(f'{grounds.count(ground)} {ground}' for ground in GROUNDS)
+          + f"; {len(licences)} under a licence that asks for credit"
+          + ''.join(f', {licences.count(name)} {name}' for name in dict.fromkeys(licences))
           + f"; {sum(len(picture) for picture in data.values())} bytes of pictures; {len(held)} held back", file=sys.stderr)
 
 

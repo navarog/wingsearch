@@ -5465,6 +5465,15 @@
     },
     "Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago": {
       "Translated": "Domaine public : publi\u00e9e il y a plus de 140 ans, et la source indique le d\u00e9c\u00e8s de l'auteur il y a plus de 70 ans"
+    },
+    "Adapted (cut to the card) from a scan by {author} under {licence}.": {
+      "Translated": null
+    },
+    "This cut picture is offered under the same licence.": {
+      "Translated": null
+    },
+    "Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.": {
+      "Translated": null
     }
   },
   "parameters": {

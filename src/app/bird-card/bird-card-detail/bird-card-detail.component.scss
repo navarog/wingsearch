@@ -89,16 +89,18 @@ $measure: 540px;
 // drawn (the file of credits is fetched when the first plate is shown). So the credit's room is held
 // from the start, at the height of the longest credit this column has in any language: without that
 // the first rows grew when the credit came, and everything under them moved down. A hummingbird
-// card's credit has no sentence about the beak and is as much shorter. e2e/plates.spec.ts holds the
-// longest credits to these numbers; a credit that outgrows one fails there.
+// card's credit has no sentence about the beak and is as much shorter. The longest credits are
+// those of plates whose scan is under a licence, which have a line more than the others, two lines
+// tall. e2e/plates.spec.ts holds the longest credits to these numbers; a credit that outgrows one
+// fails there.
 .with-plate .sheet > .hero {
     grid-column: 3;
     grid-row: 1 / span 2;
-    --caption-room: 223px;
+    --caption-room: 263px;
 }
 
 .with-plate .sheet.hummingbird > .hero {
-    --caption-room: 123px;
+    --caption-room: 182px;
 }
 
 // A hummingbird card has no numbers, no power and no appendix entry, so beside the card there would be
@@ -451,11 +453,11 @@ h2 {
 
     // The column is 270px wide here, and the same credits take more lines.
     .with-plate .sheet > .hero {
-        --caption-room: 244px;
+        --caption-room: 282px;
     }
 
     .with-plate .sheet.hummingbird > .hero {
-        --caption-room: 142px;
+        --caption-room: 201px;
     }
 }
 

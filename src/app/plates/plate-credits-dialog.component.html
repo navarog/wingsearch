@@ -9,6 +9,9 @@
       {{'The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.' | translate}}
     </p>
     <p>
+      {{'Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.' | translate}}
+    </p>
+    <p>
       {{'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, or where its page says that the plate shows another bird.' | translate}}
     </p>
     <ul>
@@ -25,7 +28,13 @@
               <a [href]="row.page" target="_blank" rel="noopener noreferrer"
                 >{{row.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
           }
-          <span class="ground">{{row.ground | translate}}{{row.detail}}</span>
+          @if (row.licence; as licence) {
+            <span class="licence">{{licenceLine(row)[0]}}<a [href]="licence.url" target="_blank" rel="noopener noreferrer"
+              >{{licenceName(licence)}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceLine(row)[1]}}</span>
+          }
+          @if (row.ground) {
+            <span class="ground">{{row.ground | translate}}{{row.detail}}</span>
+          }
           @if (row.also) {
             <span class="ground">{{'Also on the plate' | translate}}: <i>{{row.also.join(', ')}}</i></span>
           }

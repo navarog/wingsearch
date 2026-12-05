@@ -1269,6 +1269,15 @@
     },
     "Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago": {
       "Translated": "\u30d1\u30d6\u30ea\u30c3\u30af\u30c9\u30e1\u30a4\u30f3\uff1a140\u5e74\u4ee5\u4e0a\u524d\u306b\u51fa\u7248\u3055\u308c\u3001\u51fa\u5178\u306b\u8457\u8005\u306e\u6ca1\u5f8c70\u5e74\u4ee5\u4e0a\u304c\u7d4c\u904e\u3068\u8a18\u8f09"
+    },
+    "Adapted (cut to the card) from a scan by {author} under {licence}.": {
+      "Translated": null
+    },
+    "This cut picture is offered under the same licence.": {
+      "Translated": null
+    },
+    "Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.": {
+      "Translated": null
     }
   },
   "parameters": {
