@@ -6,7 +6,10 @@ import { AnalyticsService } from './analytics.service'
 import { onBackOrForward, onShownAgain, ownHistory } from './browser-history'
 import { CookiesService } from './cookies.service'
 import { isDailyUrl } from './daily/daily-route'
-import { AddressView, Home, changedFields, fromParams, searchWithView, searchWithoutView, toParams } from './store/view-address'
+import { isRulingsUrl } from './store/router'
+import {
+  AddressView, Home, QUESTION, changedFields, fromParams, questionIn, searchWithView, searchWithoutView, toParams
+} from './store/view-address'
 
 /** The address bar, as far as the view needs it. A token so that specs can put a fake in its place. */
 export interface AddressBar {
@@ -60,6 +63,9 @@ const copy = (view: AddressView): AddressView => structuredClone(view)
  *   `/` without it; after every navigation the view is put back on the entry the router made.
  * - **A visitor's own sets and language** (`home`) are what the plain address shows. They change only
  *   when the visitor changes them; a link's sets and language last for the views that say them.
+ * - **The rules question** (`/rulings?ask=…`) is written here too, though it is not part of the view:
+ *   in place, on that page's entry only. The router does not know it any more than it knows the view.
+ *   It goes the view's way so that everything in the next point holds for it without a line of its own.
  * - **Other scripts.** A script on the page (the Analytics tag, after Accept) can follow the address:
  *   it can wrap the history functions, listen for Back and Forward, and read the address bar when the
  *   browser shows the page again as it was left. None of the three shows it a view: the site writes
@@ -97,12 +103,23 @@ export class ViewAddressService {
 
   private view = fromParams(this.bar.search(), this.home)
   private lastControl: string | null = null
-  /** Where the router is, as it writes it: `/` or `/card/<id>`. */
+  /** Where the router is, as it writes it: `/`, `/card/<id>` or `/rulings`. */
   private routerUrl: string | null = null
   private movedTo = new Subject<AddressView>()
+  /** The question the address asks, or is about to: empty on every page but the rules question page. */
+  private asked = questionIn(this.bar.search())
+  /** Back or Forward reached an entry with another question; said once the router has settled. */
+  private otherQuestion = false
+  private questionMovedTo = new Subject<string>()
 
   /** The view the address asks for after a Back or Forward that changed it. */
   readonly moved = this.movedTo.asObservable()
+
+  /**
+   * The question after a Back or Forward from one entry of the rules question page to another, which
+   * the router does not see as a move at all.
+   */
+  readonly questionMoved = this.questionMovedTo.asObservable()
 
   constructor() {
     // This service is built while the page starts, after the router and before a tag can be on the
@@ -121,6 +138,9 @@ export class ViewAddressService {
           if (this.routerUrl !== null && event.urlAfterRedirects !== this.routerUrl)
             this.lastControl = null
           this.routerUrl = event.urlAfterRedirects
+          // A question belongs to the rules question page: an entry of any other page holds none.
+          if (!this.onRulesPage())
+            this.asked = ''
           // The daily puzzle is not a view of the list, and its address is the one people share:
           // it carries nothing of the list's search or filters. The list's own entry in the
           // history keeps them, so Back shows the list as it was left.
@@ -129,7 +149,30 @@ export class ViewAddressService {
         }
         this.write('replace')
         this.analytics.pageAddress()
+        if (this.otherQuestion && this.onRulesPage())
+          this.questionMovedTo.next(this.asked)
+        this.otherQuestion = false
       })
+  }
+
+  /**
+   * The question the address asks on the rules question page, empty when it asks none: as the page
+   * was opened with it, as Back or Forward found it, or as `ask` last set it.
+   */
+  get question(): string {
+    return this.asked
+  }
+
+  /**
+   * Puts the question of the rules question page in the address, in place of the entry that is
+   * there: a question is one entry however often it is changed. Asked while the router is still on
+   * its way to that page (a card closed by its button, which goes back to the question it was opened
+   * from), it is written when the router arrives.
+   */
+  ask(question: string) {
+    this.asked = question
+    if (this.onRulesPage())
+      this.write('replace')
   }
 
   /** The view the address asks for. The first one is the address the page was opened with. */
@@ -155,9 +198,26 @@ export class ViewAddressService {
     const before = this.view
     this.view = fromParams(this.bar.search(), this.home)
     this.lastControl = null
+    // Read here, before the router has moved: by the time it says which page this is, the question
+    // of that entry is known.
+    const question = questionIn(this.bar.search())
+    this.otherQuestion = question !== this.asked
+    this.asked = question
     this.analytics.pageAddress()
     if (changedFields(before, this.view).length)
       this.movedTo.next(this.current)
+  }
+
+  private onRulesPage(): boolean {
+    return isRulingsUrl(this.routerUrl)
+  }
+
+  /**
+   * The question as the address says it. While the page is still opening the router has not said
+   * where it is, and the address keeps the question it came with.
+   */
+  private questionParams(): [string, string][] {
+    return this.asked && (this.routerUrl === null || this.onRulesPage()) ? [[QUESTION, this.asked]] : []
   }
 
   /**
@@ -190,7 +250,7 @@ export class ViewAddressService {
   }
 
   private write(how: 'push' | 'replace') {
-    const search = searchWithView(this.bar.search(), toParams(this.view, this.home))
+    const search = searchWithView(this.bar.search(), [...this.questionParams(), ...toParams(this.view, this.home)])
     if (search === this.bar.search())
       return
     this.analytics.pageAddress(search)

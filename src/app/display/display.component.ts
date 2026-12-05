@@ -4,12 +4,13 @@ import { Store } from '@ngrx/store'
 import {
   BirdCard, BonusCard, RulingCard, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
 } from '../store/app.interfaces'
-import { selectCard, State } from '../store/router'
+import { isRulingsUrl, selectCard, State } from '../store/router'
 import { Observable } from 'rxjs'
 import { filter } from 'rxjs/operators'
 import { MatDialog } from '@angular/material/dialog'
 import { scroll } from '../store/app.actions'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
+import { TO_THE_LIST } from '../bird-card/card-page-bar/card-page-bar.component'
 import { BonusCardDetailComponent } from '../bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { AnalyticsService } from '../analytics.service'
 import { ActivatedRoute, NavigationEnd, Router } from '@angular/router'
@@ -48,6 +49,11 @@ export class DisplayComponent implements OnInit {
   // The first card the app showed: on a card page, the one whose title the HTML was served with.
   private landingCardId: number | undefined
 
+  // The page a card was opened from, which is where closing its dialog goes back to: the list, or
+  // the rules question page whose results linked to the card. It is the router's address, which
+  // holds no question; RulingFinderLinkComponent puts the question the reader left back.
+  private returnUrl = '/'
+
   constructor() {
     this.cards$ = this.store.select(({ app }) => app.displayedCards)
     this.scrollDisabled$ = this.store.select(({ app }) => app.scrollDisabled)
@@ -60,12 +66,17 @@ export class DisplayComponent implements OnInit {
     // mode is stored per history entry, so card entries are made 'manual' (the dialog keeps the
     // list's position) and the list's own entry stays 'auto', which is what keeps the position
     // through a reload or a Back from another site. Set on NavigationEnd, once the entry is current.
+    // The rules question page pins the page behind its dialog in the same way, so its entry is
+    // 'manual' too.
     // Both subscriptions end with the component: the list is taken off the page while the daily
     // puzzle is shown (AppComponent) and drawn anew afterwards, and a list that is gone must not go
     // on opening dialogs.
     this.router.events.pipe(filter(event => event instanceof NavigationEnd), takeUntilDestroyed()).subscribe((event: NavigationEnd) => {
+      const url = event.urlAfterRedirects
+      const onCard = url.startsWith('/card/')
       if ('scrollRestoration' in history)
-        history.scrollRestoration = event.urlAfterRedirects.startsWith('/card/') ? 'manual' : 'auto'
+        history.scrollRestoration = onCard || isRulingsUrl(url) ? 'manual' : 'auto'
+      if (!onCard) this.returnUrl = url
     })
   }
 
@@ -115,11 +126,11 @@ export class DisplayComponent implements OnInit {
   }
 
   // A card's dialog was closed. By the person, the address still names the card, and closing is
-  // leaving it for the list. By the address moving off the card (Back to the daily puzzle that
-  // linked to it), the visitor is already where they meant to go, and going to the list from
-  // here would take them away from it again.
+  // leaving it. By `closeAll()` above, the address has already moved off the card (Back), and going
+  // anywhere from here would undo that: Back to a rules question used to end on the list, and Back
+  // to the daily puzzle that linked to the card would.
   private leaveCard() {
-    if (this.router.url.startsWith('/card/')) this.router.navigate(['/'])
+    if (this.selectedCardType !== null) this.router.navigateByUrl(this.returnUrl)
   }
 
   isBirdCard(card: BirdCard | BonusCard | RulingCard): card is BirdCard {
@@ -169,11 +180,15 @@ export class DisplayComponent implements OnInit {
       id,
       autoFocus: 'dialog',
       ariaLabelledBy: 'bird-dialog-title',
-    }).afterClosed().subscribe(() => {
+    }).afterClosed().subscribe(how => {
       if (pages.every(other => other === id || !this.dialog.getDialogById(other)))
         this.releaseListWidth()
-      if ([...pages, this.BONUS_DIALOG_ID].every(other => other === id || !this.dialog.getDialogById(other)))
-        this.leaveCard()
+      if (![...pages, this.BONUS_DIALOG_ID].every(other => other === id || !this.dialog.getDialogById(other)))
+        return
+      // "All cards" in the page's bar leads to the list, as it says, also from a card that was opened
+      // from a rules question. Closed in any other way, the card goes back to where it was opened.
+      if (how === TO_THE_LIST) this.router.navigateByUrl('/')
+      else this.leaveCard()
     })
   }
 

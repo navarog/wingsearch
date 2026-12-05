@@ -125,7 +125,9 @@ phone, the name printed on the card), without moving anything, and without a tra
 reduced motion is asked for. From the keyboard, Space, Shift+Space, End, Home and the arrows
 scroll the page, Tab reaches "All cards", and Enter there, Escape and Back each return to the
 list with the focus on the tile. "All cards" returns to the place the list was left at, and to
-exactly the filtered list a card was opened from; a click beside the sheet closes the page, and
+exactly the filtered list a card was opened from; from a card opened from a result of the rules
+question page it leads to the list as well, where Back is the card again and then the question,
+while Escape and a click beside the sheet return to the question and its rulings; a click beside the sheet closes the page, and
 a selection dragged across the sheet's edge does not, whether it began on the text or beside the
 sheet. The headings must come in order, a ruling's
 link must draw the next card anew, and no request may be made for a plate, which the site does
@@ -154,6 +156,30 @@ entry; the hummingbird cards are translated in no language. And at 320, 360, 761
 1199, 1200 and 1920px wide, the cards with the widest food cost, three habitats, the longest
 wingspan, the most continents, the longest name, the longest word, the most rulings, the
 longest power and the longest appendix entry.
+
+[rules-question.spec.ts](rules-question.spec.ts) covers the rules question page at `/rulings`, with the question in the
+address as `?ask=`: the link on the list opens it over the list; a question shows its ruling with the card link and the
+source link exactly as the card's dialog has them; the address reloaded shows the same question and
+results; a question no ruling is close to says so, and one that shares nothing shows nothing; a
+card named in the question brings the rulings of its page under a line of their own, the same
+rulings its dialog lists; typed letter by letter, the rulings change between the letters while
+what the page says about them, and its bar, change only 350 ms or more after a letter; a
+result's card opens, and Back and closing it both return to the question, with the page pinned
+behind whichever dialog is open; a result followed straight after the last letter, before the
+address has caught up, still leaves the whole question behind it (a tap on the phone), on a
+question that has rested once before its last word, because the first rest of a question moves
+the results down by the line it brings and a press that causes it can miss the link; the way back
+from a card finds the results as far down as they were, the card lists open and the focus on the
+link that was followed; Tab stays inside the dialog and Escape returns the focus to the link; the
+card search holds its query and results before, during and after; in German the card links take
+the German names while the rulings stay English; and on a first visit, with the cookie banner
+unanswered, the link starts below the banner and the first card below the link, at both sizes and
+at 900px wide, where a link pulled up into the room under the search panel would lie over the
+banner's buttons; and at the same three widths, with the banner still unanswered, the point a
+press would hit at the middle and just inside each end of the link, of the banner's two buttons
+and of every control of the rules question page, empty and with a question's rulings, belongs to
+that control (the ends as well, because two things that overlap by a part can each still own
+their middle).
 
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
 with the cookie banner unanswered, at both sizes and at 320px wide, and checks that the point a
@@ -224,6 +250,13 @@ tests) learns of the page in each way Google's tag can:
   tests send that event by hand, because the headless shell they run in never keeps a page in
   that cache. On a filtered list the stand-in must read the plain address at that moment; in a
   tab that was opened from a filtered list it must not hear the event at all.
+
+Three more tests walk the rules question page in the same way, because its question
+(`/rulings?ask=…`) is kept in the address by the same code as the view: after Accept (the typing,
+a result's card and its closing, Back and Forward, a page shown again, a fragment, a ruling's
+source), for a visitor who accepted earlier and opens a link with a question, and for a result's
+card opened in a new tab. They fail if a request to an analytics host holds `ask=` or a word of
+the question.
 
 One test opens a ruling's card in a new tab from a filtered list, where the browser hands the new
 page the list's whole address as the page it came from. One tries the stand-in's ears on a page
@@ -362,10 +395,10 @@ In CI they run after the build, and the deploy job cannot start when they fail.
 
 [pages-server.mjs](pages-server.mjs) is the server: files under `/wingsearch/` only, `index.html`
 for directories, for a path without a file and without an extension the file of that name with
-`.html` after it and status 200 (which is how Pages answers `/card/<id>` and `/birdle`, with the
-pages `tools/card-pages` writes), and `404.html` with status 404 for any other path without a
-file, which still opens the app. `node e2e/pages-server.mjs dist/wingsearch 4173` serves a build
-by hand.
+`.html` after it and status 200 (which is how Pages answers `/card/<id>`, `/rulings` and
+`/birdle`, with the pages `tools/card-pages` writes), and `404.html` with status 404 for any
+other path without a file, which still opens the app. `node e2e/pages-server.mjs dist/wingsearch
+4173` serves a build by hand.
 
 ## Visual comparison
 

@@ -10,7 +10,9 @@ import assert from 'node:assert/strict'
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
 import { join, dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { SITE, PREVIEW, DAILY_FILE, DAILY_URL, DAILY_TITLE, cardUrl, loadCards, previewFile, previewUrl } from './card-pages.mjs'
+import {
+  SITE, PREVIEW, RULINGS_FILE, RULINGS_URL, DAILY_FILE, DAILY_URL, DAILY_TITLE, cardUrl, loadCards, previewFile, previewUrl,
+} from './card-pages.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
 const dist = resolve(root, process.env.PAGES_DIR || join('dist', 'wingsearch'))
@@ -32,6 +34,8 @@ const pages = cards.map(card => {
 // The daily puzzle's page, /birdle. Empty when missing, like a card page.
 const daily = existsSync(join(dist, DAILY_FILE)) ? read(DAILY_FILE) : ''
 const first = (html, pattern) => (html.match(pattern) || [])[1] ?? ''
+// The rules question page, /rulings. Empty when missing, like a card page.
+const rulings = existsSync(join(dist, RULINGS_FILE)) ? read(RULINGS_FILE) : ''
 
 const unescape = text => text.replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
 
@@ -55,10 +59,26 @@ test('each page names its card in the title, the heading and the canonical URL',
 })
 
 test('titles and descriptions are unique', () => {
-  const titles = pages.map(p => first(p.html, /<title>([^<]*)<\/title>/))
+  const all = [...pages.map(p => p.html), rulings, shell]
+  const titles = all.map(html => first(html, /<title>([^<]*)<\/title>/))
   assert.equal(new Set(titles).size, titles.length)
-  const descriptions = pages.map(p => first(p.html, /<meta name="description" content="([^"]*)">/))
+  const descriptions = all.map(html => first(html, /<meta name="description" content="([^"]*)">/))
   assert.equal(new Set(descriptions).size, descriptions.length)
+})
+
+// /rulings is a route of the app. Pages serves rulings.html for it with status 200; without the
+// file the address would be answered by 404.html with status 404, as every card once was.
+test('the rules question page is a real page: its own title, canonical URL and summary', () => {
+  assert.ok(rulings, `${RULINGS_FILE} exists`)
+  assert.match(first(rulings, /<title>([^<]*)<\/title>/), /^Rules questions/)
+  assert.ok(rulings.includes(`<link rel="canonical" href="${RULINGS_URL}">`), 'canonical')
+  assert.ok(rulings.includes(`<meta property="og:url" content="${RULINGS_URL}">`), 'og:url')
+  assert.match(rulings, /<app-root>\s*<article class="card-summary" lang="en">\s*<h1>Wingspan rules questions<\/h1>/)
+  assert.equal(rulings.split('<title>').length - 1, 1)
+  assert.equal(rulings.split('<meta name="description"').length - 1, 1)
+  // The file is named after the route the app declares, so the address and the file cannot drift.
+  const router = readFileSync(join(root, 'src', 'app', 'store', 'router.ts'), 'utf8')
+  assert.equal(`${router.match(/export const RULINGS_PATH = '([^']*)'/)[1]}.html`, RULINGS_FILE)
 })
 
 // /birdle is a route of the app. Pages serves birdle.html for it with status 200; without the file
@@ -113,10 +133,10 @@ test('the daily puzzle\'s page names no bird and no card\'s preview picture', ()
   }
 })
 
-test('the sitemap lists exactly the home page, the daily puzzle and every card page', () => {
+test('the sitemap lists exactly the home page, the rules question page, the daily puzzle and every card page', () => {
   assert.ok(existsSync(join(dist, 'sitemap.xml')), 'sitemap.xml exists')
   const locs = [...read('sitemap.xml').matchAll(/<loc>([^<]*)<\/loc>/g)].map(m => m[1])
-  assert.deepEqual(locs, [SITE, DAILY_URL, ...cards.map(c => cardUrl(c.id))])
+  assert.deepEqual(locs, [SITE, RULINGS_URL, DAILY_URL, ...cards.map(c => cardUrl(c.id))])
   assert.ok(locs.every(u => u.startsWith('https://navarog.github.io/wingsearch/')))
 })
 
@@ -128,7 +148,9 @@ test('robots.txt points at the sitemap', () => {
 // Every relative src/href resolves against <base href>, exactly as the browser resolves it.
 test('no page links to a file the build does not have', () => {
   const checked = new Set()
-  for (const { card, html } of [...pages, { card: { id: 'index' }, html: shell }, { card: { id: 'birdle' }, html: daily }]) {
+  for (const { card, html } of [
+    ...pages, { card: { id: 'index' }, html: shell }, { card: { id: 'rulings' }, html: rulings }, { card: { id: 'birdle' }, html: daily },
+  ]) {
     for (const [, ref] of html.matchAll(/\s(?:src|href)="([^"]*)"/g)) {
       if (/^(https?:|data:|#|mailto:)/.test(ref)) continue
       const path = new URL(ref, 'https://example.invalid' + base).pathname
@@ -150,6 +172,7 @@ test('each page loads the same scripts and stylesheets as index.html', () => {
   const expected = assets(shell)
   assert.ok(expected.some(ref => /^main-.*\.js$/.test(ref)), 'index.html loads main-*.js')
   for (const { card, html } of pages) assert.deepEqual(assets(html), expected, `${card.id}`)
+  assert.deepEqual(assets(rulings), expected, RULINGS_FILE)
   assert.deepEqual(assets(daily), expected, DAILY_FILE)
 })
 
@@ -179,7 +202,7 @@ test('the service worker manifest knows index.html and none of the card pages', 
   const ngsw = JSON.parse(read('ngsw.json'))
   const urls = [...Object.keys(ngsw.hashTable), ...ngsw.assetGroups.flatMap(g => g.urls)]
   assert.ok(urls.some(u => u.endsWith('/index.html')))
-  assert.deepEqual(urls.filter(u => /\/card\/|\/preview\/|sitemap\.xml|robots\.txt|birdle\.html|daily\.html/.test(u)), [])
+  assert.deepEqual(urls.filter(u => /\/card\/|\/preview\/|sitemap\.xml|robots\.txt|rulings\.html|birdle\.html|daily\.html/.test(u)), [])
 })
 
 // What the worker must have for the puzzle to open without a connection: its code, which is a

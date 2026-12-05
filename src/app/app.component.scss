@@ -80,6 +80,32 @@ app-consent {
     }
 }
 
+// The links to the rules question page and to the daily puzzle, side by side where the screen has
+// room for both and one under the other where it has not (a phone).
+.list-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+// Their row goes into the foot of that same room (ruling-finder-link.component.scss and
+// daily-link.component.scss), but only when it follows the panel directly. On a first visit the
+// question is in the room, and links pulled up behind it would lie over the question's buttons on
+// a screen 850 to about 1000px wide. There the row follows the question in the flow, which in
+// English is where it sits after the answer as well.
+//
+// Pulled up, a link gives up the 12px it keeps above itself: the 52px are its height and the 16px
+// under it, so the cards start where they did before there was a link.
+@media screen and (min-width: 850px) {
+    app-search + .list-links {
+        margin-top: -52px;
+
+        > * {
+            margin-top: 0;
+        }
+    }
+}
+
 // Reopened from the footer: floating in the corner, as before. Below the CDK overlay's 1000, so a
 // card dialog still covers it, and above any card that raises a child (bird-card's `isolation`).
 app-consent.floating {
@@ -88,16 +114,6 @@ app-consent.floating {
     right: 5px;
     margin: 0;
     z-index: 100;
-}
-
-// The link to the daily puzzle goes into the foot of that same room, but only when it follows the
-// panel directly. On a first visit the question is in the room, and a link pulled up behind it
-// would lie on the question in a window 850 to 910px wide, and on its first button up to 874px.
-// There it follows the question in the flow.
-@media screen and (min-width: 850px) {
-    app-search + app-daily-link {
-        margin-top: -52px;
-    }
 }
 
 // The room the daily puzzle's page takes while its code is on the way, so the footer does not

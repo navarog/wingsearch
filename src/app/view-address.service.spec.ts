@@ -509,6 +509,244 @@ describe('ViewAddressService', () => {
   })
 })
 
+// The question of the rules question page (`/rulings?ask=…`) is a visitor's own words in the address,
+// as the search text is. It is written here and nowhere else, so that what keeps the view from a
+// script that follows the address keeps the question from it too.
+describe('ViewAddressService, for the rules question', () => {
+  let bar: FakeAddressBar
+  let routerEvents: Subject<unknown>
+  let analytics: jasmine.SpyObj<AnalyticsService>
+  let navigations: number
+
+  const PINK = '?ask=pink%20power'
+
+  function open(search = ''): ViewAddressService {
+    bar = new FakeAddressBar(search)
+    routerEvents = new Subject()
+    navigations = 0
+    analytics = jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'cameFromView'])
+    analytics.cameFromView.and.returnValue(false)
+    TestBed.configureTestingModule({
+      providers: [
+        { provide: ADDRESS_BAR, useValue: bar },
+        { provide: CookiesService, useValue: { getCookie: () => '', hasConsent: () => false } },
+        { provide: AnalyticsService, useValue: analytics },
+        { provide: Router, useValue: { events: routerEvents } },
+      ],
+    })
+    return TestBed.inject(ViewAddressService)
+  }
+
+  /** The router has arrived at `url`. */
+  const arrive = (url: string) => routerEvents.next(new NavigationEnd(++navigations, url, url))
+  /** The router goes to `url`, with an entry of its own: an address without the question or the view. */
+  const go = (url: string, others = '') => {
+    bar.routerWrites(others)
+    arrive(url)
+  }
+
+  it('is the one the page was opened with, before the router has said which page this is', () => {
+    const address = open('?ask=Can+I+look+through+the+discard+pile%3F&utm_source=x')
+
+    expect(address.question).toBe('Can I look through the discard pile?')
+    expect(bar.writes).toEqual([])
+  })
+
+  it('is none on a page opened without one, and is not read from `q`', () => {
+    expect(open('?find=heron').question).toBe('')
+    TestBed.resetTestingModule()
+    expect(open('?q=pink+power').question).toBe('')
+  })
+
+  it('stays in the address when the router has settled on the rules question page', () => {
+    const address = open(PINK)
+    arrive('/rulings')
+
+    expect(address.question).toBe('pink power')
+    expect(bar.entries).toEqual([PINK])
+  })
+
+  it('is taken out of the address of any other page', () => {
+    const address = open('?ask=pink%20power&fanart=on')
+    arrive('/card/182')
+
+    expect(address.question).toBe('')
+    expect(bar.entries).toEqual(['?fanart=on'])
+  })
+
+  it('is written in place of the entry that is there, however often it changes', () => {
+    const address = open()
+    arrive('/')
+    go('/rulings')
+    address.ask('p')
+    address.ask('pink')
+    address.ask('pink power')
+
+    expect(address.question).toBe('pink power')
+    expect(bar.entries).toEqual(['', PINK])
+    expect(bar.writes).toEqual([['replace', '?ask=p'], ['replace', '?ask=pink'], ['replace', PINK]])
+  })
+
+  it('is taken out again when the box is emptied', () => {
+    const address = open(PINK)
+    arrive('/rulings')
+    address.ask('')
+
+    expect(bar.entries).toEqual([''])
+  })
+
+  it('has Analytics told the address before it is written', () => {
+    const address = open()
+    arrive('/rulings')
+    analytics.pageAddress.calls.reset()
+    analytics.pageAddress.and.callFake(() => expect(bar.search()).toBe(''))
+    address.ask('pink power')
+
+    expect(analytics.pageAddress).toHaveBeenCalledOnceWith(PINK)
+    expect(bar.search()).toBe(PINK)
+  })
+
+  it('is written after the parameters of others and before the view, and a change of view keeps it', () => {
+    const address = open('?utm_source=x&find=Osprey')
+    arrive('/')
+    go('/rulings', '?utm_source=x')
+    address.ask('pink power')
+    expect(bar.search()).toBe('?utm_source=x&ask=pink%20power&find=Osprey')
+
+    const view = address.current
+    view.language = 'de'
+    address.show(view, false)
+    expect(bar.search()).toBe('?utm_source=x&ask=pink%20power&find=Osprey&lang=de')
+    expect(address.question).toBe('pink power')
+  })
+
+  it('is not written on any other page', () => {
+    const address = open()
+    arrive('/card/182')
+    address.ask('pink power')
+
+    expect(bar.writes).toEqual([])
+  })
+
+  it('leaves the address when the router goes to a card, and the card\'s entry gets none', () => {
+    const address = open(PINK)
+    arrive('/rulings')
+    go('/card/182')
+
+    expect(address.question).toBe('')
+    expect(bar.entries).toEqual([PINK, ''])
+  })
+
+  // A card closed by its button: the router goes back to `/rulings`, an address of its own without
+  // the question, and the page asks for the question it had before the router has arrived.
+  it('asked while the router is still on its way to the page, is written when it arrives', () => {
+    const address = open(PINK)
+    arrive('/rulings')
+    go('/card/182')
+    bar.routerWrites('')
+    address.ask('pink power')
+    expect(bar.search()).toBe('')
+
+    arrive('/rulings')
+
+    expect(bar.entries).toEqual([PINK, '', PINK])
+    expect(bar.writes).toEqual([['replace', PINK]])
+  })
+
+  describe('Back and Forward', () => {
+    let address: ViewAddressService
+    let moved: string[]
+
+    beforeEach(() => {
+      address = open(PINK)
+      moved = []
+      address.questionMoved.subscribe(question => moved.push(question))
+      arrive('/rulings')
+    })
+
+    it('read the question of the entry they reach, before the router has moved', () => {
+      go('/card/182')
+      bar.back()
+
+      expect(address.question).toBe('pink power')
+    })
+
+    it('have the question put back on the entry, which the router answers by writing its own address', () => {
+      go('/card/182')
+      bar.back()
+      bar.routerWrites('', 'replace')
+      arrive('/rulings')
+      expect(bar.entries).toEqual([PINK, ''])
+
+      bar.forward()
+      bar.routerWrites('', 'replace')
+      arrive('/card/182')
+      expect(bar.entries).toEqual([PINK, ''])
+      expect(address.question).toBe('')
+    })
+
+    it('tell Analytics the address of the entry at once, as for a view', () => {
+      go('/card/182')
+      analytics.pageAddress.calls.reset()
+      bar.back()
+
+      expect(analytics.pageAddress).toHaveBeenCalledOnceWith()
+    })
+
+    // Two entries of the page that differ only in the question. The page never leaves two behind (a
+    // question is written in place of its entry); should the history hold them all the same, the
+    // router has nothing to do, so nothing but this says that the question is another.
+    it('say so when they reach another question on the same page, once the router has settled', () => {
+      bar.routerWrites(PINK)
+      address.ask('brown power')
+      bar.back()
+      expect(moved).toEqual([])
+
+      routerEvents.next(new NavigationSkipped(++navigations, '/rulings', ''))
+
+      expect(moved).toEqual(['pink power'])
+      expect(address.question).toBe('pink power')
+    })
+
+    it('say nothing when the question is the same, or when the entry is another page\'s', () => {
+      bar.routerWrites(PINK)
+      bar.back()
+      routerEvents.next(new NavigationSkipped(++navigations, '/rulings', ''))
+      go('/')
+      bar.back()
+      bar.forward()
+      arrive('/')
+
+      expect(moved).toEqual([])
+    })
+  })
+
+  // What a tag would report as a page view of the address bar, were it left as it is.
+  describe('a page the browser shows again as it was left', () => {
+    it('has no question in its address while other scripts hear of it, and has it back right after', fakeAsync(() => {
+      const address = open('?utm_source=newsletter&ask=pink%20power')
+      arrive('/rulings')
+
+      expect(bar.shownAgain()).toBe('?utm_source=newsletter')
+      tick()
+
+      expect(bar.search()).toBe('?utm_source=newsletter&ask=pink%20power')
+      expect(address.question).toBe('pink power')
+      expect(bar.entries.length).toBe(1)
+    }))
+
+    it('is kept from the other scripts when the browser refuses to change the address', fakeAsync(() => {
+      open(PINK)
+      arrive('/rulings')
+      spyOn(bar, 'write').and.throwError('refused')
+
+      expect(bar.shownAgain()).toBeNull()
+      tick()
+      expect(bar.search()).toBe(PINK)
+    }))
+  })
+})
+
 describe('ViewUrlStrategy', () => {
   const urls = new DefaultUrlSerializer()
   const strategy = new ViewUrlStrategy()
@@ -517,6 +755,14 @@ describe('ViewUrlStrategy', () => {
   it('takes the view out of the address the router routes on', () => {
     expect(routed('/card/182?find=heron&nest=bowl,cavity&eggs=2-4&lang=de')).toBe('/card/182')
     expect(routed('/?fanart=on')).toBe('/')
+  })
+
+  // So the router never writes the question, and the page a card closes onto is `/rulings`.
+  it('takes the rules question out of it too', () => {
+    expect(routed('/rulings?ask=Can%20I%20look%20through%20the%20discard%20pile%3F')).toBe('/rulings')
+    expect(routed('/rulings?utm_source=x&ask=pink+power&find=heron')).toBe('/rulings?utm_source=x')
+    // `q` is not the site's: it stays as whoever wrote it left it.
+    expect(routed('/rulings?q=pink')).toBe('/rulings?q=pink')
   })
 
   it('leaves the path, the fragment and the parameters of others', () => {
