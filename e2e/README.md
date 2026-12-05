@@ -263,7 +263,12 @@ and the plates with the longest credits at 320,
 1423,
 1424 and 1920px.
 Such a page has one part more,
-and beyond the checks above the plate's place must have a plate's shape,
+and beyond the checks above the plate's frame must have the shape of its bird:
+between twice as wide as tall and the picture's own shape,
+with the bird (the box of the picture's drawn pixels, from the build's `assets/data/plate-boxes.json`) in its middle,
+a margin of a twentieth of the frame's width on the two sides where the bird is nearest,
+and no more than that and half a step of the frame's height on the other two,
+unless the frame is the lowest or the tallest there is;
 its picture must load,
 its credit must stand under it with no empty line,
 and where the page holds a room for the credit the credit must fit it.
@@ -502,6 +507,38 @@ its source and the link to its scan,
 and no row for a plate that is held back,
 `ngsw.json` lists no plate,
 and no test makes a request to a host of Wikimedia or of the Internet Archive.
+
+[plate-frame.spec.ts](plate-frame.spec.ts) is about the frame of the plate on a card's page, which has the shape of the bird and not of the picture (`src/app/page-plate/plate-frame.ts`).
+A browser reads every plate of the build and the box of its pixels that are not fully transparent has to be the box the build ships for it,
+which `scripts/plates/plate-boxes.mjs` measured from the file's bytes without a browser.
+At 1280x800,
+1000x800 and 390x844,
+for the three widest birds of the pack,
+the three narrowest,
+a wide one,
+a tall one and a hummingbird's,
+the frame must have the height the rule gives for the bird,
+the picture must be whole and in its own shape,
+and the bird must stand in the middle with its margin,
+by where the picture lies in the frame and again by the pixels of a screenshot of the frame that are not white;
+nothing may scroll sideways and the credit must begin right under the frame.
+With the file of boxes and the file of credits both held back,
+the frame must have its height before either is there,
+and nothing in the page may move when the first arrives,
+when the second does and when the picture is drawn,
+with the boxes last on two pages and the credits last on two.
+What a card on the page does inside itself is left out there: a card fits its own text when its symbols arrive, and `fit-text.spec.ts` and `card-page.spec.ts` hold that.
+The file of boxes is asked for once,
+with the credits,
+by the first page that shows a plate,
+and by no page of a visitor who has chosen nothing or another pack,
+nor by the list;
+a page whose boxes cannot be had has no plate and is whole without it.
+And with the cookie question unanswered,
+on the page of the widest plate,
+where everything under the frame has moved the most,
+every line of the credit,
+its link and its button take a tap at their middle at the same three sizes.
 
 [typo-search.spec.ts](typo-search.spec.ts) checks the note above the cards when a misspelt name is guessed.
 [sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck cards` and checks the chips under the search box:

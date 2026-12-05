@@ -1,10 +1,12 @@
+import { HttpClient } from '@angular/common/http'
 import { Injectable, inject } from '@angular/core'
 import { Store } from '@ngrx/store'
-import { Observable, of } from 'rxjs'
-import { distinctUntilChanged, map, startWith, switchMap } from 'rxjs/operators'
+import { Observable, combineLatest, of } from 'rxjs'
+import { catchError, distinctUntilChanged, map, shareReplay, startWith, switchMap } from 'rxjs/operators'
 import { PLATE_PACK, PlateCredit, PlatesService } from '../plates/plates.service'
 import { AppState } from '../store/app.interfaces'
 import { pageShowsPlate } from '../store/asset-packs'
+import { PlateBox, heightAt } from './plate-frame'
 
 /**
  * A card's plate: the picture and who made it. The page never shows the one without the other, so
@@ -14,33 +16,84 @@ import { pageShowsPlate } from '../store/asset-packs'
 export interface Plate {
   picture: string
   credit: PlateCredit | null
+  /**
+   * The frame the page draws the picture in, where the pack says where its birds are. A pack that
+   * does not (the specs' stand-ins) has none, and its pictures are drawn whole.
+   */
+  frame?: PlateFrame
 }
+
+/**
+ * The frame of a plate on the page (plate-frame.ts): its height, which is known from the start
+ * and never changes, so that nothing on the page moves, and the box of the bird in the picture,
+ * which arrives with the credit (`null` until then; no picture is drawn before it either).
+ */
+export interface PlateFrame {
+  /** In eightieths of the frame's width. */
+  height: number
+  box: PlateBox | null
+}
+
+type PlateBoxes = Record<string, PlateBox>
 
 /**
  * Whether a card's page shows a plate, and what its credit is: the one question the page asks.
  * The answer is `null` for a card the pack has no plate for and for a visitor who has not chosen
  * the plates (`pageShowsPlate`), at once and with no request. Otherwise it is the plate, first
  * without its credit and then, once the credits are here, with it, or `null` if the file has no
- * credit for the card or cannot be fetched.
+ * credit for the card or cannot be fetched. Where the pack frames its birds the same holds for
+ * the file of boxes: it is asked for with the credits, and a plate without its box is no plate.
  */
 @Injectable({ providedIn: 'root' })
 export class PagePlates {
   private store = inject<Store<{ app: AppState }>>(Store)
+  private http = inject(HttpClient)
   private credits = inject(PlatesService)
   private pack = inject(PLATE_PACK)
+
+  private file: Observable<PlateBoxes> | null = null
 
   plateOf(id: number): Observable<Plate | null> {
     if (!this.pack.cards[id])
       return of(null)
     const picture = this.pack.picture(id)
+    const height = this.frameHeight(id)
+    const framed = (box: PlateBox | null) => height === null ? {} : { frame: { height, box } }
     return this.store.select(({ app }) => pageShowsPlate(app.assetPack)).pipe(
       distinctUntilChanged(),
       switchMap(shown => shown
-        ? this.credits.credits().pipe(
-          map((credits): Plate | null => credits[id] ? { picture, credit: credits[id] } : null),
-          startWith<Plate | null>({ picture, credit: null }),
+        ? combineLatest([this.credits.credits(), height === null ? of(null) : this.boxes()]).pipe(
+          map(([credits, boxes]): Plate | null =>
+            credits[id] && (!boxes || boxes[id]) ? { picture, credit: credits[id], ...framed(boxes?.[id]) } : null),
+          startWith<Plate | null>({ picture, credit: null, ...framed(null) }),
         )
         : of(null)),
+    )
+  }
+
+  /**
+   * The height of a card's frame, from the pack's text of heights, which is in the bundle: the
+   * page asks before any file is here. `null` for a pack that has no such text, or whose text is
+   * not one character for each of its cards: a text that is out of step with the cards would
+   * give every card after the gap another card's frame.
+   */
+  private frameHeight(id: number): number | null {
+    const { frames, boxes, cards } = this.pack
+    // The keys of an object that are whole numbers come in the order of the numbers.
+    const ids = Object.keys(cards)
+    return frames && boxes && frames.length === ids.length ? heightAt(frames, ids.indexOf(String(id))) : null
+  }
+
+  /** Every box, by card id. Like the credits: fetched when the first plate is shown and kept for the session. */
+  private boxes(): Observable<PlateBoxes> {
+    return this.file ??= this.http.get<{ boxes: PlateBoxes }>(this.pack.boxes).pipe(
+      map(file => file?.boxes ?? {}),
+      // Forgetting the failure lets the next card ask again.
+      catchError(() => {
+        this.file = null
+        return of({} as PlateBoxes)
+      }),
+      shareReplay(1),
     )
   }
 }
