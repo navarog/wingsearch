@@ -2279,7 +2279,7 @@ So:
   `#666666` when off,
   `$switched-on` when selected,
   2.2 to 1 apart.
-  The spec holds 2 to 1 between off and on in all three places.
+  The spec holds 2 to 1 between off and on in each of the three that the build draws: the Fan Art Pack's switch only while the site has that filter (see "The Fan Art Pack").
 - **The ground is not always the panel's.**
   The panel's header is `#dbdcd8` while the keyboard is on it, which it is after the panel was opened from the keyboard, and an option of a select is `#e4e4e4` while it is the one the keyboard is on.
   `#666666` is 4.17 to 1 on that header, which is why the counts are `#606060`.
