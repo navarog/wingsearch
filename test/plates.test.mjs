@@ -481,8 +481,9 @@ test('what a credit shows is in the words its record quotes', () => {
             assert.ok(wordsOf(plate, 'also').some(words => plain(words).includes(plain(species))), `${id}: ${species}`)
         // The licence, and whom it asks to be named: both in the page's words.
         if (plate.licence !== undefined) {
-            assert.ok(wordsOf(plate, 'licence').some(words => LICENCES[titleOf(plate.licence)].states.test(words)),
-                `${id}: ${titleOf(plate.licence)} is not in ${JSON.stringify(wordsOf(plate, 'licence'))}`)
+            // Every passage quoted for the licence states it: one that named a port would be another licence.
+            assert.ok(wordsOf(plate, 'licence').length > 0 && wordsOf(plate, 'licence').every(words => LICENCES[titleOf(plate.licence)].states.test(words)),
+                `${id}: ${titleOf(plate.licence)} is not what each of ${JSON.stringify(wordsOf(plate, 'licence'))} states`)
             assert.ok(wordsOf(plate, 'licenceAuthor').some(words => words.includes(plate.licence.author)),
                 `${id}: "${plate.licence.author}" is not in the words quoted`)
         } else {
