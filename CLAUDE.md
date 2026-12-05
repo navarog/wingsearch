@@ -316,6 +316,7 @@ then,
 with the historical plates chosen,
 the page of every card that has one,
 which also holds each plate to its shape and each credit to the room the page keeps for it.
+`e2e/readable-text.spec.ts` holds the page's own text to 4.5 to 1 against its ground (see "Grey text, and what switched off looks like").
 Every test also fails on an uncaught error,
 a console error,
 a failed request for the site's own files,
@@ -2143,6 +2144,51 @@ If it does, the field keeps the focus there and the keyboard stays up, and the `
 
 The nesting itself, a text field inside a button, is still there.
 Taking the field out of the header is a visible change of its own.
+
+### Grey text, and what switched off looks like
+
+The page's own text is held to 4.5 to 1 against its ground, and to 3 to 1 for type of 24px and more (18.66px in bold) and for a symbol of the icon font.
+`e2e/readable-text.spec.ts` holds it there on the views it opens:
+the list on a first visit,
+a search that finds nothing,
+the filter panel with its switches off and on,
+the list of expansions with one switched off,
+a bonus card and a bird's page.
+Nothing else is held by it: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
+`e2e/contrast.ts` is the measure: for every text, its colour and each ground under it, at the strength the elements above give them.
+The strength is where the faint text came from.
+A filter that was switched off was `opacity: 0.5` on its words and its picture together, which made the `#666666` of its number a grey no stylesheet names, 2 to 1 on the panel.
+So:
+
+- **`opacity` never goes on something that holds text.**
+  Where a switch has a picture,
+  the picture is at half strength and the words keep their colour:
+  a count in the stats bar (`.inactive` and `.ignore` in `stats.component.scss`) and an expansion in its list.
+  The rulings switch and the Fan Art Pack's are a symbol and words,
+  so the colour says it:
+  `$switched-on`,
+  `$switched-off` and `$switched-off-symbol` in `search.component.scss`,
+  the off pair the lightest greys that reach 4.5 and 3 to 1 on the panel,
+  and on 2.5 to 1 away from off.
+  An expansion's name is a second sign beside its picture,
+  because the list has no checkbox and a pale picture hardly shows that it is faded:
+  `#666666` when off,
+  `$switched-on` when selected,
+  2.2 to 1 apart.
+  The spec holds 2 to 1 between off and on in all three places.
+- **The ground is not always the panel's.**
+  The panel's header is `#dbdcd8` while the keyboard is on it, which it is after the panel was opened from the keyboard, and an option of a select is `#e4e4e4` while it is the one the keyboard is on.
+  `#666666` is 4.17 to 1 on that header, which is why the counts are `#606060`.
+- **Not held to the line:**
+  the faces of the cards,
+  which follow the printed cards,
+  and text on a picture,
+  with two exceptions that the spec measures from the pixels of a screenshot taken with the letters hidden:
+  the power on a bird's page and the cookie question.
+  The footer's text is not looked at.
+  Two places are known to be under 3 to 1 and are left as they are: the site's name over the background, and the white cross that closes a bonus card.
+- **The reader follows a text's ancestors only.**
+  A ground that something else darkens (the layer Material lays over a chip with the keyboard on it, the shadow of an open list) is not seen; for such a place look at the pixels.
 
 ### Cookies, consent, and preferences
 
