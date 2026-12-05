@@ -21,7 +21,7 @@
 # works from any directory)
 set -euo pipefail
 
-PACKS=(robbie diffusion)
+PACKS=(robbie diffusion plates)
 
 assets="$(cd "$(dirname "$0")/../../src/assets" && pwd)"
 out="${1:-$assets/data/extra-assets.json}"

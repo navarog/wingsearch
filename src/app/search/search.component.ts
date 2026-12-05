@@ -16,6 +16,8 @@ import { MatDialog } from '@angular/material/dialog'
 import { LanguageDialogComponent } from './language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsService } from '../analytics.service'
+import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
+import { TranslatePipe } from '../translate.pipe'
 
 @Component({
   standalone: false,
@@ -32,6 +34,7 @@ export class SearchComponent implements OnInit {
   private analytics = inject(AnalyticsService)
   private address = inject(ViewAddressService)
   private changeDetector = inject(ChangeDetectorRef)
+  private translate = inject(TranslatePipe)
 
   constructor() {
     const store = this.store
@@ -73,9 +76,12 @@ export class SearchComponent implements OnInit {
     { value: 'americas', display: 'Americas expansion' },
   ]
 
+  // The "Bird display" select, which the form shows only while the search text is `images`. The
+  // names are translated by `assetPackName`; only the plates' is in the translation sheets.
   readonly assetPacks = [
-    { value: 'silhouette', display: 'Silhouettes' },
+    { value: SILHOUETTES, display: 'Silhouettes' },
     { value: 'robbie', display: 'Robbie\'s birds' },
+    { value: PLATES, display: 'Historical plates' },
     ...LOCAL_PACKS, // packs that only a local build has; the public site has none (store/local-packs.ts)
   ]
 
@@ -134,7 +140,7 @@ export class SearchComponent implements OnInit {
 
   language = 'en'
   selectedExpansions = ['core', 'european', 'oceania', 'asia', 'americas']
-  assetPack = 'silhouette'
+  assetPack = DEFAULT_ASSET_PACK
 
   @ViewChild(MatAutocompleteTrigger)
   autocomplete: MatAutocompleteTrigger
@@ -383,15 +389,18 @@ export class SearchComponent implements OnInit {
     this.dialog.open(LanguageDialogComponent, { closeOnNavigation: true, maxWidth: 'min(700px, 80vw)' })
   }
 
+  // Remembered like the language: only a choice that differs from the default is stored, so the
+  // default can change later for everyone who never chose. Every pack but the silhouettes says
+  // what it is in a dialog.
   assetPackChange(assetPack: string) {
-    if (assetPack === 'silhouette') {
+    this.assetPack = assetPack
+    if (assetPack === DEFAULT_ASSET_PACK)
       this.cookies.deleteCookie('assetPack')
-      this.store.dispatch(changeAssetPack({ assetPack }))
-    } else {
+    else
       this.cookies.setCookie('assetPack', assetPack, 180)
-      this.store.dispatch(changeAssetPack({ assetPack }))
+    this.store.dispatch(changeAssetPack({ assetPack }))
+    if (assetPack !== SILHOUETTES)
       this.dialog.open(AssetPackDialogComponent, { closeOnNavigation: true, maxWidth: 'min(700px, 80vw)', data: {assetPack} })
-    }
   }
 
   // The text alternatives of the icons in the language and expansion choices: the same names the
@@ -406,6 +415,14 @@ export class SearchComponent implements OnInit {
 
   currentAssetPackDisplay() {
     return this.assetPacks.find(a => a.value === this.assetPack).display
+  }
+
+  // A pack's name in the site's language, for the closed field and for the list. A method and not
+  // `| translate` in the template: that pipe is pure, so it does not run again when the language
+  // file arrives or the language is changed, and the select can be on screen through both (a page
+  // opened at `?find=images` draws it before the file is there).
+  assetPackName(display: string): string {
+    return this.translate.transform(display)
   }
 
   expansionChange(selectedExpansions: string[]) {

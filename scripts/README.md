@@ -10,6 +10,8 @@ check that it still reproduces the committed `extra-assets.json`. [bird-art/](bi
 not run by a build either, but it is covered by the tests, which run it on pictures they draw
 themselves.
 
+[docs/](docs/) is run by a data test as well, on the two guide files.
+
 Python 3.12, dependencies in [requirements.txt](requirements.txt):
 
 ```bash
@@ -149,6 +151,22 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 | `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack the site has) and `src/ai-pack/pictures.json` (the pack only a local build has) from the `.webp` files; checked in CI by `test/extra-assets.test.mjs` |
 | `ai-bird-art/` | made the AI-generated pictures in `src/assets/cards/birds-diffusion/`, which the public site does not have (a local build does: `npm run start:ai-pack`); has its own `requirements.txt` |
 
+## [plates/](plates/) — the historical plates
+
+The art pack behind "Historical plates" in the "Bird display" select: public-domain plates from
+old bird books, one per bird that has one. [plates/README.md](plates/README.md) has the detail.
+
+| | |
+|---|---|
+| `records.json` | the record of every plate: its credit, the source and its page, the scan's page and who the scan comes from, the two files it was fetched as, the ground on which it is in the public domain, what that rests on, the words of a fetched page for each thing the site shows, and the picture's hash |
+| `fetched.tsv` | every file that was fetched for the pack: address, time, size and SHA-256 |
+| `check-fetched.py` | given a folder that holds the fetched files, finds every row of the table and every passage a record quotes. No network request |
+| `import-plates.py` | checks every record and its picture and refuses a plate whose record lacks what its ground needs or the page's words for what it shows; writes `src/assets/data/plates.json`, then runs `images/index-extra-assets.sh`. Reads nothing but the record, the list of plates held back, the pictures and the card data. No network request |
+| `decisions.json` | `held`: the plates that have a record and are held back, each with the reason; the import takes their pictures out. And the hand review of the plates the plate survey proposed: plates left out and why, regrades, corrected credits, who each scan's Artist field names |
+| `strings.json`, `add-strings.py` | the feature's interface strings with the translations that came with them, and the script that adds both to the translation workbooks; safe to run again |
+
+`test/plates.test.mjs` holds pictures, records, the fetch table, credits and index to each other in CI, and runs the import there.
+
 ## [fonts/](fonts/) — the icon font, and the letters Jost does not have
 
 `subset-material-icons.py` makes `src/assets/fonts/material-icons.woff2`: Material Icons with
@@ -177,6 +195,14 @@ same pinned fontTools and brotli it gives the same two files byte for byte, and
 `test/fonts.test.mjs` compares the committed files with the SHA-256 their README rows carry.
 What each letter is made of, the licence's conditions and the two commands are in
 [src/assets/fonts/README.md](../src/assets/fonts/README.md).
+
+## [docs/](docs/) — the lines of the two guide files
+
+`sentence-lines.mjs` rewrites `CLAUDE.md` and `e2e/README.md` one sentence a line, and a
+sentence of more than 200 characters one part a line, so that two pull requests that add to
+the same paragraph change different lines and git can merge both. It changes line breaks and
+nothing else: run it with `npm run docs:lines` after a change to either file.
+`test/docs-lines.test.mjs` runs it in CI and fails when it would change a file.
 
 ## [search/](search/) — the typo set
 
