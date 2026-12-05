@@ -143,11 +143,30 @@ and with scripts switched off the summary is what stays;
 an address of no card gets `404.html` and the list.
 At 1280x800 and 1920x1080 the first screen must hold the card,
 the name,
-the eight tiles,
-the power and the first lines of the appendix entry,
+the closed fold over what the card says and the first lines of the appendix entry,
 with the text beside the card and no more than 80 characters to a line.
 A hummingbird card gets the same page without the numbers, and a bonus card its dialog.
-On a phone nothing may reach past the screen, the row of bonus cards must scroll inside itself, the bar must stay at the top, and the fold must open and close from the keyboard.
+At both sizes the fold over what the card says must be closed when the page opens and must open and close from the keyboard;
+open,
+it must hold the eight tiles and under them,
+as its last row,
+the power in words.
+The power must be on the page once beside the drawn card,
+in that row and out of sight until the fold is opened,
+with no box of its own,
+on a bird of a fan-designed pack as well,
+and in German the row must say what the German card says.
+On a first visit,
+with the cookie question unanswered and a card opened from the list,
+the fold's line must take a press at its middle and just inside each end,
+at 1280,
+1000 and 390px,
+and the press must open it;
+every link,
+button and fold line of the page,
+brought into view,
+must take a press at its middle too.
+On a phone nothing may reach past the screen, the row of bonus cards must scroll inside itself and the bar must stay at the top.
 The related rulings are under a fold of their own there, whose line is their heading and their number; on a wide screen they stand open.
 Nothing inside the page may move while it loads,
 at 320,
@@ -172,6 +191,11 @@ every element in it must keep its place and its size while the links arrive;
 the place kept for the links must be 74px before and after;
 and the browser's own layout-shift entries inside the page must be none (they are not enough alone:
 the browser leaves out the first move of an element that was first drawn as the dialog began to fade in).
+At the end of each load of a bird that has a power the test opens the fold over what the card says:
+the symbols of the power's row were waited for with the rest while the fold was closed,
+so every one of them must be there in the frame that first draws the row,
+nothing may be asked for a symbol or a font after that,
+and the row and its parts must be in the same place some frames later.
 The page writes the frames and the layout shifts down itself ([page-watch.ts](page-watch.ts), which the plates' test of a credit that arrives late reads too).
 A shift of something that is gone when the browser reports it counts as the page's only when it happened once the page was in the document:
 the summary a card's address is served with moves when the stylesheet arrives and is taken away when the app starts.
@@ -218,10 +242,12 @@ after Escape the list must be at the same place with its scrollbar back and the 
 The same must hold for a page reached from a bonus card's dialog through a ruling's link, and a bonus card's dialog must leave the list's scrollbar standing as every dialog did.
 It runs on the desktop only: a phone draws its scrollbars over the page.
 
-[every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card, in English, at both sizes (on the phone with both folds open).
+[every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card,
+in English,
+at both sizes (with the fold over what the card says open, and on the phone the related rulings' fold too).
 On each page nothing may reach sideways past the sheet or past its own box (a tile,
 a bonus card's place,
-the power,
+the power's row,
 the appendix entry,
 the rulings and their fold,
 the links under the card,
@@ -229,6 +255,7 @@ the Fan Art line),
 no picture may be broken,
 the bird's own included,
 no heading may be empty and no heading may have nothing under it.
+The power the drawn card shows must be in words once beside the card, as the last row under the fold, saying what the card says; a card without a power has no such row.
 The cards are opened one after another in one page, the way Back and Forward move between cards, and a failure names the card.
 Then,
 in each of the other eleven languages,
@@ -396,9 +423,8 @@ and of an expansion's name.
 
 What it does not judge.
 The tests hold only the views they open: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
-The reader cannot work out a ground that is a picture,
-so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden):
-the power on a bird's page and the cookie question.
+The reader cannot work out a ground that is a picture, so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden): the cookie question.
+On a bird's page the test opens the folds, and the power in words, the last row under "The card in words", is on plain paper and is read like any other text.
 The footer's text is not looked at.
 The reader follows a text's own ancestors,
 so it does not see a ground that something else darkens:

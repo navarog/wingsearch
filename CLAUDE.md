@@ -56,6 +56,7 @@ which a compiler-flag default silently broke during the Angular 22 upgrade (see 
 the two component specs are the first to render or construct a component outside the store,
 and they are why the coverage figure now includes component files.
 `bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place),
+`src/app/bird-card/card-tiles/card-tiles.component.spec.ts` holds the tiles under that fold and the power in words as their last row,
 `src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data,
 and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page").
 `src/app/page-plate/plate-frame.spec.ts` holds the frame of that plate:
@@ -322,6 +323,11 @@ and that the button moves nothing in a row.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
+the fold over what the card says at both sizes (closed when the page opens, the power in words as its last row and nowhere else beside the drawn card),
+that with the cookie question unanswered the fold's line takes a press at its middle and just inside each end at 1280,
+1000 and 390px,
+and every link,
+button and fold line of the page a press at its middle,
 the two folds and the row of bonus cards on a phone,
 that nothing moves while the page loads (also at the widths where the card is narrowest and widest, with the symbols, the fonts and the species links held back),
 that a page that is shown stays shown when the visitor's language arrives after it,
@@ -655,6 +661,7 @@ Things that hold this together:
 [tools/card-pages/build-output.test.mjs](tools/card-pages/build-output.test.mjs) checks the build:
 a page for every card id and no other,
 each naming its card and its own preview picture,
+every bird's page saying its power in words once with the words of its kind (nothing is folded in that file: it is what a crawler and a reader without JavaScript get),
 `rulings.html` named after the route in `router.ts`,
 unique titles and descriptions,
 the sitemap listing exactly those URLs,
@@ -1612,8 +1619,8 @@ A bonus card keeps its dialog.
   and so is one begun in the margin beside the sheet and let go on the text.
 - **The sheet is a grid of parts, and an empty part is not rendered, heading and all.**
   `.rail` (the card, and under it the species links),
-  `.head` (the name, native and scientific names, the tiles),
-  `.how` (the power, the appendix entry),
+  `.head` (the name, native and scientific names, the fold over what the card says),
+  `.how` (the appendix entry),
   `app-bonus-strip`,
   `.rulings`,
   `.fan-art`,
@@ -1641,7 +1648,26 @@ A bonus card keeps its dialog.
   and `card-words.spec.ts` checks every bird's food cost against the way the card component writes it.
   The symbols and numbers are sized in `cqw` of the row (`container-type: inline-size`),
   because a tile is a quarter of its row at every width and the widest food cost (five symbols) has to fit a tile 84px wide on a phone.
-  On a phone the tiles are inside a `<details>` under the line "The card in words", closed at first: the card above says the same.
+  The tiles are inside a `<details class="fold">` under the line "The card in words", closed when the page opens, at every width: the card beside or above them says the same.
+- **The power is on the page once beside the drawn card: the last row under that fold.**
+  It used to stand in a box of its own under the tiles (`.how > .power`), so every reader saw it twice, on the card and under it.
+  It is now the last `<li>` of the tiles' list (`.power`, as wide as the four tiles together):
+  the words the card opens its power with (`POWER_TITLES`, rows the sheets have, which say what kind of power it is) and its text from the card data,
+  so the row adds no string and follows the language as the card does.
+  The row is on the tiles' paper for every kind of power: the words say the kind, no colour does.
+  The tiles stood open beside the card from 761px until then, and are under the fold there too, because the page is to say nothing of the card twice.
+  A bird without a power has no such row, and a hummingbird's page has no fold.
+  The fold is one element that stays while the page moves to the next card, so a reader who opened it finds it open on the card a ruling's link leads to.
+  That the drawn card shows the whole power was measured before the box was taken away,
+  on every bird with a power:
+  at 320,
+  390,
+  761 and 1280px in English,
+  at 320 and 390px in the other eleven languages,
+  and with the historical plates chosen;
+  no power reached past its band,
+  and the smallest letters were 10px (Japanese and Portuguese, on a phone 320px wide).
+  `e2e/every-card.spec.ts` holds every bird's row to saying what its drawn card says.
 - **The bar names the card only while the page's heading is out of view.**
   An `IntersectionObserver` rooted in the scroller,
   with the bar's height taken off the top,
@@ -1795,6 +1821,12 @@ A bonus card keeps its dialog.
   and the page gives it back when it is shown,
   if what had it is still in the page and the visitor has not moved it since.
   Not waited for: the bird's picture and the other backgrounds, which take no room, and the plate's picture and the species links, whose places are held.
+  **What is under a closed fold is waited for too.**
+  The tiles and the power in words are in the sheet while their fold is closed, and a browser asks for their symbols all the same, so they are among the `<img>` the page waits for.
+  A reader who opens the fold gets its rows whole.
+  `e2e/card-page.spec.ts` opens the fold at the end of each load of a bird with a power and requires every symbol of the power's row in the frame that first draws it,
+  no request for a symbol or a font after that,
+  and the row in its place some frames later.
   **A part added to the sheet that arrives after the page is shown needs its place held, as the links have theirs.**
   `e2e/card-page.spec.ts` holds the symbols back for one card,
   the fonts for the next and both for the others,
@@ -2339,8 +2371,9 @@ So:
   the faces of the cards,
   which follow the printed cards,
   and text on a picture,
-  with two exceptions that the spec measures from the pixels of a screenshot taken with the letters hidden:
-  the power on a bird's page and the cookie question.
+  with one exception that the spec measures from the pixels of a screenshot taken with the letters hidden:
+  the cookie question.
+  The power in words on a bird's page is on no picture: it is the last row under the fold, on the tiles' paper whatever its kind, and is held to the line like any other text.
   The footer's text is not looked at.
   Two places are known to be under 3 to 1 and are left as they are: the site's name over the background, and the white cross that closes a bonus card.
 - **The reader follows a text's ancestors only.**
