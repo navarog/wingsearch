@@ -6,7 +6,7 @@ import ExtraAssets from '../../assets/data/extra-assets.json'
 import { PLATES } from '../store/asset-packs'
 
 /** Why a plate is in the public domain. `scripts/plates/import-plates.py` decides which applies. */
-export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication'
+export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication' | 'printed-by-1849'
 
 /**
  * A licence that asks for credit, where the page of a plate's scan states one. The site owner
@@ -32,7 +32,7 @@ export interface PlateCredit {
   work?: string
   /** A year, a span of years, or what is known instead: `c. 1800`, `before 1851`, `18th century` */
   year: string
-  /** What the source is called: "Wikimedia Commons", or a library */
+  /** What the source is called: "Wikimedia Commons", "Internet Archive", or a library */
   source: string
   /** Who the scan comes from, where the scan's page names them: a library, a museum, or the citation one asks for */
   scan?: string
@@ -40,9 +40,19 @@ export interface PlateCredit {
   page: string
   /** Why the plate is in the public domain. A plate that rests on its licence alone has none. */
   ground?: PlateGround
-  /** For the `artist` ground: the artist who died last, and when */
+  /**
+   * For the `artist` ground: the artist who died last, and when. Beside a ground that rests on a
+   * year: the artist who is known to have died less than 100 years ago, which the credit then says.
+   */
   last?: string
   died?: number
+  /**
+   * `none` where the source's record of the book says nothing about rights at all; `notice` where
+   * all it says of rights is a copyright notice of long ago, of the year in `noticeYear`. The
+   * credit says either.
+   */
+  rights?: 'none' | 'notice'
+  noticeYear?: number
   /** The licence the scan's page states, beside the ground or in its place */
   licence?: PlateLicence
   /** Scientific names of other species drawn on the same plate */
@@ -85,7 +95,25 @@ export const GROUND_TEXT: Record<PlateGround, string> = {
   'us-before-1929': 'Public domain: published in the United States before 1929',
   'old-publication': 'Public domain: published more than 140 years ago, and the source states that its author ' +
     'died more than 70 years ago',
+  // The year of the artist's death was read nowhere, and the year of printing settles it: someone in
+  // print by 1849 was 16 or older then, and nobody is known to have lived past 122 (1849 - 16 + 122).
+  'printed-by-1849': 'Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than ' +
+    '70 years ago',
 }
+
+/**
+ * The facts a ground can have beside it, each a sentence of its own after the ground and a key of
+ * the `Other` translation sheet. The first: the plate is from a book whose record at the source
+ * says nothing about rights, so the plate stands on the years that were read and on nothing the
+ * source says. The second is the same kind of record with one line about rights in it, a
+ * copyright notice of long ago ("Copyright 1855 by John Cassin"): the credit does not call that
+ * "no rights", it says what the record holds; the year goes where the braces are. The third: the
+ * ground rests on a year of publication, and the artist is known to have died less than 100 years
+ * ago; the name and the year go where the braces are.
+ */
+export const RIGHTS_NONE = 'The source states no rights in its record of the book.'
+export const RIGHTS_NOTICE = 'The source notes a copyright of {year} in its record of the book and says nothing else about rights.'
+export const ARTIST_DIED = '{artist} died in {year}.'
 
 /** "John Gould · The Birds of Europe · 1837": names, titles and years, so the same in every language. */
 export const creditLine = (credit: PlateCredit): string =>
@@ -140,9 +168,32 @@ export const groundDetail = (credit: PlateCredit): string =>
   credit.ground === 'artist' && credit.last ? ` (${credit.last}, ${credit.died})` : ''
 
 /**
- * The credits of the historical plates. About 109 kB (9 kB gzipped), so like the species links the
- * file is not in the bundle: it is fetched the first time something shows a credit, which is a
- * card's page that shows its plate or the credits list, and kept for the session.
+ * The sentences that follow a plate's ground, in the reader's language: "Louis Agassiz Fuertes
+ * died in 1927." beside a ground that rests on a year, and what the source's record of the book
+ * says about rights where it gives no statement of them: nothing, or a copyright notice of long
+ * ago. None for most plates. `words` is the translation; one that has lost the place of the name
+ * or of a year is not used, because the sentence would lose it.
+ */
+export const groundFacts = (credit: PlateCredit, words: (text: string) => string): string[] => {
+  const facts: string[] = []
+  if (credit.ground !== 'artist' && credit.last && credit.died) {
+    const translated = words(ARTIST_DIED)
+    const whole = translated.split('{artist}').length === 2 && translated.split('{year}').length === 2
+    facts.push((whole ? translated : ARTIST_DIED).replace('{artist}', credit.last).replace('{year}', String(credit.died)))
+  }
+  if (credit.rights === 'none')
+    facts.push(words(RIGHTS_NONE))
+  if (credit.rights === 'notice' && credit.noticeYear) {
+    const translated = words(RIGHTS_NOTICE)
+    facts.push((translated.split('{year}').length === 2 ? translated : RIGHTS_NOTICE).replace('{year}', String(credit.noticeYear)))
+  }
+  return facts
+}
+
+/**
+ * The credits of the historical plates. Like the species links the file is not in the bundle: it
+ * is fetched the first time something shows a credit, which is a card's page that shows its plate
+ * or the credits list, and kept for the session.
  */
 @Injectable({ providedIn: 'root' })
 export class PlatesService {

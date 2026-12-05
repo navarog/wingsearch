@@ -5,8 +5,8 @@ import { Observable, combineLatest } from 'rxjs'
 import { map } from 'rxjs/operators'
 import { AppState } from '../store/app.interfaces'
 import {
-  GROUND_TEXT, LICENCE_LINE, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, creditLine, groundDetail, licenceName,
-  licenceWords, scanWords,
+  GROUND_TEXT, LICENCE_LINE, PlateCredit, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, creditLine, groundDetail,
+  groundFacts, licenceName, licenceWords, scanWords,
 } from './plates.service'
 import { TranslatePipe } from '../translate.pipe'
 
@@ -20,6 +20,8 @@ export interface PlateCreditRow {
   ground?: string
   /** " (Edward Lear, 1888)" or nothing */
   detail: string
+  /** The credit itself, for the sentences its ground has beside it */
+  credit: PlateCredit
   /** What the source is called, and the scan's page there */
   source: string
   page: string
@@ -33,9 +35,9 @@ export interface PlateCreditRow {
 /**
  * The credits list, "Plate credits": every historical plate with its artist, work, year, who made
  * the scan where its page says, its source with a link to the scan's page, the licence of the scan
- * where its page states one that asks for credit, and the ground on which it is public domain.
- * Built from `assets/data/plates.json`, the manifest `test/plates.test.mjs`
- * holds to the pictures, so a plate cannot ship without appearing here.
+ * where its page states one that asks for credit, and the ground on which it is public domain,
+ * with the facts that ground has beside it. Built from `assets/data/plates.json`, the manifest
+ * `test/plates.test.mjs` holds to the pictures, so a plate cannot ship without appearing here.
  */
 @Component({
   standalone: false,
@@ -74,6 +76,11 @@ export class PlateCreditsDialogComponent {
     return licenceWords(row.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE))
   }
 
+  /** What a row's ground has beside it, as under a card's plate: what the record of the book says of rights, the year an artist died. */
+  facts(row: PlateCreditRow): string[] {
+    return groundFacts(row.credit, text => this.words(text))
+  }
+
   // In the cards' own order, which is alphabetical in the site's language.
   readonly rows$: Observable<PlateCreditRow[]> = combineLatest([
     this.plates.credits(),
@@ -89,6 +96,7 @@ export class PlateCreditsDialogComponent {
           line: creditLine(credit),
           ground: GROUND_TEXT[credit.ground],
           detail: groundDetail(credit),
+          credit,
           source: credit.source,
           page: credit.page,
           scan: credit.scan,

@@ -28,6 +28,9 @@
       @if (ground) {
         <span class="ground">{{ground}}</span>
       }
+      @for (fact of facts; track fact) {
+        <span class="ground fact">{{fact}}</span>
+      }
       @if (plate.credit.also?.length) {
         <span class="also">{{words('Also on the plate')}}: <i>{{plate.credit.also.join(', ')}}</i></span>
       }

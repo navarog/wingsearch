@@ -5725,11 +5725,11 @@
     "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
       "Translated": "Ilustracje ptak\u00f3w to ryciny z dawnych ksi\u0105\u017cek o ptakach, wszystkie w domenie publicznej. Ka\u017cd\u0105 przyci\u0119to do karty ze skanu i poza tym pokazano tak, jak zosta\u0142a narysowana."
     },
-    "The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.": {
-      "Translated": "Skany to pliki z Wikimedia Commons. Je\u015bli strona pliku wymienia bibliotek\u0119, muzeum lub inn\u0105 instytucj\u0119, od kt\u00f3rej pochodzi skan, informacja o \u017ar\u00f3dle te\u017c j\u0105 wymienia. Repozytorium strony zawiera wykaz wszystkich plik\u00f3w z adresem i sum\u0105 kontroln\u0105, w postaci pobranej 4 grudnia 2026 r. programem, kt\u00f3ry podaje serwerowi, jaki projekt o nie prosi."
+    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
+      "Translated": "Skany to pliki z Wikimedia Commons albo strony ksi\u0105\u017cek z Internet Archive. Je\u015bli strona pliku wymienia bibliotek\u0119, muzeum lub inn\u0105 instytucj\u0119, od kt\u00f3rej pochodzi skan, informacja o \u017ar\u00f3dle te\u017c j\u0105 wymienia; w przypadku ksi\u0105\u017cki z Internet Archive jest to biblioteka, kt\u00f3r\u0105 opis ksi\u0105\u017cki podaje tam jako dostawc\u0119 skanu. Repozytorium strony zawiera wykaz wszystkich plik\u00f3w z adresem i sum\u0105 kontroln\u0105, w postaci pobranej 4 lub 5 grudnia 2026 r. programem, kt\u00f3ry przedstawia si\u0119 serwerowi."
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, or where its page says that the plate shows another bird.": {
-      "Translated": "Rycina jest wstrzymana, a jej ptak zachowuje sylwetk\u0119, gdy plik zmieniono po wykonaniu skanu, gdy plik zawiera not\u0119 o prawach autorskich, gdy jego strona podaje licencj\u0119, kt\u00f3rej ta strona nie potrafi jeszcze prawid\u0142owo oznaczy\u0107, albo gdy jego strona m\u00f3wi, \u017ce rycina przedstawia innego ptaka."
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.": {
+      "Translated": "Rycina jest wstrzymana, a jej ptak zachowuje sylwetk\u0119, gdy plik zmieniono po wykonaniu skanu, gdy plik zawiera niedawn\u0105 not\u0119 o prawach autorskich, gdy jego strona podaje licencj\u0119, kt\u00f3rej ta strona nie potrafi jeszcze prawid\u0142owo oznaczy\u0107, gdy jego strona m\u00f3wi, \u017ce rycina przedstawia innego ptaka, albo gdy przy przycinaniu do karty jasny ptak znika razem z papierem. Ryciny z ksi\u0105\u017cek z Internet Archive, na kt\u00f3rych ptak stoi na tle namalowanej sceny, s\u0105 na razie wstrzymane."
     },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Domena publiczna: od \u015bmierci autora ryciny min\u0119\u0142o ponad 100 lat"
@@ -5742,6 +5742,18 @@
     },
     "Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago": {
       "Translated": "Domena publiczna: opublikowano ponad 140 lat temu, a wed\u0142ug \u017ar\u00f3d\u0142a od \u015bmierci autora min\u0119\u0142o ponad 70 lat"
+    },
+    "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": {
+      "Translated": "Domena publiczna: wydrukowano najp\u00f3\u017aniej w 1849 roku, wi\u0119c autor ryciny nie m\u00f3g\u0142 umrze\u0107 po 1955 roku, czyli od jego \u015bmierci min\u0119\u0142o ponad 70 lat"
+    },
+    "The source states no rights in its record of the book.": {
+      "Translated": "\u0179r\u00f3d\u0142o nie podaje \u017cadnych praw w swoim opisie ksi\u0105\u017cki."
+    },
+    "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": {
+      "Translated": "\u0179r\u00f3d\u0142o odnotowuje w swoim opisie ksi\u0105\u017cki prawo autorskie z {year} roku i nie podaje nic wi\u0119cej o prawach."
+    },
+    "{artist} died in {year}.": {
+      "Translated": "{artist} \u2013 rok \u015bmierci: {year}."
     },
     "Adapted (cut to the card) from a scan by {author} under {licence}.": {
       "Translated": null
