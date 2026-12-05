@@ -2089,6 +2089,10 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
     The puzzle's page is then taken down with its card still open,
     so `leave()` lets go of the window at once (the dialog is opened with a scroll strategy of its own for that),
     and on the way Back `followEntry()` waits for `afterAllClosed` before it opens the card again.
+  - **What the page links to does what it does on the list.**
+    A ruling's link to another card is followed, as above.
+    The species links and a ruling's source open a tab of their own.
+    For a visitor who chose the historical plates the credit's button opens the list of credits over the card; a step of the history closes that list by Material's own doing and the card by the puzzle's.
   - **The button takes no room.**
     `.open` in `daily-row.component.scss` is the picture's column and the row's padding around it, by negative margins, so every box of a row is where it was before there was a button.
     On a phone it is 52px wide and as high as the row.

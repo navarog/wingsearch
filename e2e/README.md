@@ -897,6 +897,10 @@ where the list's page shows it with the window held once;
 Back returns to the card over the puzzle and Back again to the puzzle,
 with nothing held.
 A promo bird and a bird without a wingspan open like any other.
+With the historical plates chosen the credit's button opens the list of plate credits over the card:
+Escape closes the list alone and gives the keyboard back to the button,
+and Back closes the list and the card.
+Every link of the page to another site must open a tab of its own.
 
 [daily-wingspan.spec.ts](daily-wingspan.spec.ts) is the number in the wingspan's tile.
 At 320,

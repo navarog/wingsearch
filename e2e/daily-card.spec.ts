@@ -579,3 +579,52 @@ test('a bird of a promo pack and a flightless bird open their cards like any oth
   }
   await expect(rows(page)).toHaveCount(2)
 })
+
+// What a card's page holds that leads somewhere, when the page is open over the puzzle. A ruling's
+// link to another card is followed above. The links to other sites open a tab of their own, as on
+// the list. And for a visitor who chose the historical plates, the plate's credit has a button to
+// the list of every credit, which opens over the card.
+test('with the plates chosen the list of plate credits opens over the card: Escape closes the list alone, and Back closes both', async ({
+  page, context, baseURL,
+}) => {
+  const data = (file: string) => JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', file), 'utf8'))
+  const plates: Record<string, unknown> = data('extra-assets.json').plates
+  const cards: { id: number, 'Common name': string, Set: string }[] = data('master.json')
+  const bird = cards.find(card => plates[card.id] && !card.Set.startsWith('promo') && card['Common name'] !== NAME)['Common name']
+  const { hostname } = new URL(baseURL)
+  await context.addCookies(Object.entries({ consent: 'denied', assetPack: 'plates' })
+    .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
+  await openDaily(page)
+  await guess(page, bird)
+  await opener(page, bird).click()
+  await expectCard(page, bird)
+
+  const dialogs = page.locator('mat-dialog-container')
+  const credits = cardPage(page).locator('app-page-plate figcaption').getByRole('button', { name: 'Plate credits' })
+  await credits.click()
+  await expect(dialogs).toHaveCount(2)
+  await expect(dialogs.nth(1).locator('h1, h2').first()).toHaveText(/^Plate credits/)
+  // The list is no step of the history: the tab is on the card's entry.
+  expect(await place(page)).toMatchObject({ at: 1, of: 2, mark: birdNamed(bird).id, address: '/wingsearch/birdle' })
+  await page.keyboard.press('Escape')
+  await expect(dialogs).toHaveCount(1)
+  await expectCard(page, bird)
+  await expect(credits).toBeFocused()
+  expect(await place(page)).toMatchObject({ at: 1, of: 2, mark: birdNamed(bird).id })
+
+  // The links to other sites: each opens a tab of its own and hands that site nothing of this one.
+  const outside = await cardPage(page).locator('a[href^="http"]').evaluateAll((links: HTMLAnchorElement[]) =>
+    links.map(link => `${new URL(link.href).host} ${link.target} ${link.rel}`))
+  expect(outside.length).toBeGreaterThan(0)
+  for (const link of outside) expect(link).toMatch(/ _blank noopener noreferrer$/)
+
+  // Back with the list open closes the list and the card, and the keyboard is on the row's button.
+  await credits.click()
+  await expect(dialogs).toHaveCount(2)
+  await page.goBack()
+  await expect(dialogs).toHaveCount(0)
+  expect(await place(page)).toMatchObject({ at: 0, of: 2, mark: null, address: '/wingsearch/birdle' })
+  await expect(opener(page, bird)).toBeFocused()
+  expect(await page.evaluate(() => document.documentElement.classList.contains('cdk-global-scrollblock')), 'the page is held').toBe(false)
+  await expect(rows(page)).toHaveCount(1)
+})
