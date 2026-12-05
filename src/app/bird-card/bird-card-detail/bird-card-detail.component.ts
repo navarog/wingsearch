@@ -1,5 +1,6 @@
 import {
-  AfterViewChecked, ChangeDetectorRef, Component, ElementRef, OnDestroy, OnInit, ViewChild, inject, signal
+  AfterViewChecked, ChangeDetectorRef, Component, ElementRef, Injector, NgZone, OnDestroy, OnInit, ViewChild,
+  afterNextRender, inject, signal
 } from '@angular/core'
 import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog'
 import { Store } from '@ngrx/store'
@@ -16,6 +17,12 @@ import { TranslatePipe } from '../../translate.pipe'
 
 /** Up to this width the page is one column and the card's numbers are folded under one line. */
 export const PHONE = '(max-width: 760px)'
+
+/**
+ * How long a page waits for its symbols and fonts before it shows what it has, in milliseconds: as long
+ * as a browser keeps a text back for a font that is on its way.
+ */
+export const WHOLE_WITHIN = 3000
 
 /** The keys that scroll a page, and how far each goes: a share of the window's height, or to an end. */
 const SCROLL_KEYS: Record<string, number> = {
@@ -48,6 +55,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private species = inject(SpeciesLinksService)
   private birdSides = inject(BirdSideService)
   private dialogRef = inject(MatDialogRef, { optional: true })
+  private injector = inject(Injector)
+  private zone = inject(NgZone)
 
   // The whole page: it is what scrolls, at every width.
   @ViewChild('content', { read: ElementRef })
@@ -78,12 +87,27 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
    */
   readonly links = signal<'pending' | 'at once' | 'late'>('pending')
 
+  /**
+   * Whether the sheet's content and the bar's way back are still held back. A page is put on screen
+   * once, whole. Its symbols are files of their own and so are its fonts, and they arrive after the page
+   * is drawn, one by one: a symbol takes its room only then and pushes what stands beside it (the beak
+   * on the card went down by the height of the eggs, a tile's number went sideways by its symbol), and
+   * a text is set anew when its font comes and fitted anew after that. So all of it is laid out but not
+   * shown until those files are here, and then shown as it will stay. See `holdUntilWhole()`.
+   */
+  readonly arriving = signal(true)
+
   private readonly media = window.matchMedia(PHONE)
   private readonly onMedia = () => {
     this.phone = this.media.matches
     this.changeDetector.markForCheck()
   }
   private linksAnswer: Subscription | null = null
+  // Which card the sheet is being held back for, so that the files of one card do not show the next.
+  private held = 0
+  private givingUp: ReturnType<typeof setTimeout> | null = null
+  // What had the keyboard focus when the sheet was hidden for the next card. See `keepFocus()`.
+  private focusKept: HTMLElement | null = null
   private heading: Element | null = null
   private headingWatcher: IntersectionObserver | null = null
   private keys: { from: HTMLElement, listener: (event: KeyboardEvent) => void } | null = null
@@ -102,6 +126,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     this.linksAnswer?.unsubscribe()
     this.headingWatcher?.disconnect()
     this.keys?.from.removeEventListener('keydown', this.keys.listener)
+    this.held++
+    clearTimeout(this.givingUp)
   }
 
   // How `DisplayComponent` moves an open page to another card. The component is OnPush, and assigning
@@ -109,13 +135,18 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // kept the previous card whenever the change came from the address (Back, Forward) rather than from
   // a click inside the page, which marks it as a side effect. Only the card changes: a page that was
   // opened from a rules question still leads back to it from the next card.
+  //
+  // The card can also be the one the page already shows: when the language file arrives, the store
+  // makes every card anew in that language, and on a card's own address that is after the page was
+  // opened with the English card.
   showCard(card: BirdCard) {
+    const again = card.id === this.data.card.id
     this.data = { ...this.data, card }
-    this.show()
+    this.show(again)
     this.changeDetector.markForCheck()
   }
 
-  private show() {
+  private show(again = false) {
     this.cards = [this.data.card]
     this.initBonuses()
     this.plate$ = this.plates.plateOf(this.data.card.id)
@@ -129,6 +160,89 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
       .subscribe(() => this.links.set(asked ? 'late' : 'at once'))
     asked = true
     this.content?.nativeElement.scroll(0, 0)
+    this.holdUntilWhole(again)
+  }
+
+  // Holds the sheet's content back until the card's symbols and the page's fonts have arrived, and then
+  // two frames more, in which the cards fit their texts to the faces and the symbols that have come
+  // (`FitTextDirective` fits on the frame after either). A file that fails counts as arrived. A page
+  // whose files are all here is held for those frames only. That is most pages opened from the list,
+  // not all: the first of a visit also waits for Jost's italic face, which the list sets nothing in,
+  // and any card for a symbol that no card before it has drawn.
+  // After `WHOLE_WITHIN` the page shows what it has: a file that never answers must not keep a card
+  // from being read. The bird's own picture and the other backgrounds are not waited for: they take no
+  // room, so nothing moves when they come. Neither are the species links, whose place is held.
+  //
+  // `again` is the card the page already has, come in the visitor's language. A page that is shown is
+  // not taken away for it: its words change where they stand, as they did before pages were held back.
+  // A page that is still held goes on waiting, now for the symbols and the faces its new words ask
+  // for, and within the limit it began with: a card has one limit, however often it comes.
+  private holdUntilWhole(again: boolean) {
+    if (again && !this.arriving())
+      return
+    const held = ++this.held
+    const show = () => {
+      if (held === this.held)
+        this.showNow()
+    }
+    const frame = () => new Promise<void>(done => requestAnimationFrame(() => done()))
+    this.zone.runOutsideAngular(() => {
+      if (!again) {
+        this.keepFocus()
+        this.arriving.set(true)
+        clearTimeout(this.givingUp)
+        this.givingUp = setTimeout(() => this.showNow(), WHOLE_WITHIN)
+      }
+      // Once the card is in the document: a face is asked for when a text that needs it is laid out.
+      afterNextRender(() => {
+        const sheet = this.content?.nativeElement.querySelector('.sheet')
+        if (!sheet || held !== this.held)
+          return
+        sheet.getBoundingClientRect()
+        // Not the plate's picture: its place is held at the plate's shape.
+        const pictures = Array.from(sheet.querySelectorAll('img'))
+          .filter(picture => !picture.complete && !picture.closest('app-page-plate'))
+        const arrived = (picture: HTMLImageElement) => new Promise<void>(done => {
+          picture.addEventListener('load', () => done(), { once: true })
+          picture.addEventListener('error', () => done(), { once: true })
+        })
+        Promise.all([document.fonts?.ready, ...pictures.map(arrived)]).then(frame).then(frame).then(show, show)
+      }, { injector: this.injector })
+    })
+  }
+
+  // Shows the page, and sees to it that nothing still waited for shows it a second time.
+  private showNow() {
+    this.held++
+    clearTimeout(this.givingUp)
+    this.givingUp = null
+    this.arriving.set(false)
+    const kept = this.focusKept
+    this.focusKept = null
+    if (!kept)
+      return
+    // Once the page is drawn again: what is not shown cannot take the focus. And only if the focus is
+    // where it was put, so that it is not taken from wherever the visitor has moved it since.
+    afterNextRender(() => {
+      const dialog = this.content?.nativeElement.closest<HTMLElement>('mat-dialog-container')
+      if (kept.isConnected && document.activeElement === dialog)
+        kept.focus({ preventScroll: true })
+    }, { injector: this.injector })
+  }
+
+  // What is not shown cannot keep the keyboard focus: the browser hands it to the document, outside the
+  // page, where the keys that scroll do nothing and a screen reader has lost its place. So while the
+  // next card is held back the focus is with the dialog itself, as it is when a page opens, and what had
+  // it gets it back when the page is shown, if it is still in the page (the way back in the bar is; a
+  // link of the card before may not be).
+  private keepFocus() {
+    const page = this.content?.nativeElement
+    const dialog = page?.closest<HTMLElement>('mat-dialog-container')
+    const active = document.activeElement
+    if (!dialog || !(active instanceof HTMLElement) || !page.contains(active) || !active.closest('.sheet, .back'))
+      return
+    this.focusKept = active
+    dialog.focus({ preventScroll: true })
   }
 
   // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again

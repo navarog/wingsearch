@@ -148,7 +148,7 @@ with the text beside the card and no more than 80 characters to a line.
 A hummingbird card gets the same page without the numbers, and a bonus card its dialog.
 On a phone nothing may reach past the screen, the row of bonus cards must scroll inside itself, the bar must stay at the top, and the fold must open and close from the keyboard.
 The related rulings are under a fold of their own there, whose line is their heading and their number; on a wide screen they stand open.
-Nothing inside the page may move while it loads (the browser's own layout-shift entries, which must be none),
+Nothing inside the page may move while it loads,
 at 320,
 360,
 390,
@@ -157,10 +157,31 @@ at 320,
 900 and 1280px wide,
 for a bird with a long text beside its card,
 one with a short text,
-a hummingbird card and a bird that has no species links;
-the links' file is held back until the card is drawn,
-as a slow connection holds it,
-and the place kept for the links must be 74px before and after.
+a hummingbird card and a bird that has no species links.
+The symbols (for the first card),
+the fonts (for the second),
+both (for the others) and the links' file (for all) are held back as a slow connection holds them,
+so that the page is drawn before they come:
+in no frame may anything of what the sheet holds be drawn,
+nor "All cards" in the bar,
+while a symbol or a font is on its way (a page gives up waiting after three seconds, and frames later than that are not held to this rule: what moves then is found by the next two);
+while the page is held back nothing inside the sheet may be drawn at all;
+once the page shows what it holds,
+every element in it must keep its place and its size while the links arrive;
+the place kept for the links must be 74px before and after;
+and the browser's own layout-shift entries inside the page must be none (they are not enough alone:
+the browser leaves out the first move of an element that was first drawn as the dialog began to fade in).
+The page writes the frames and the layout shifts down itself ([page-watch.ts](page-watch.ts), which the plates' test of a credit that arrives late reads too).
+A shift of something that is gone when the browser reports it counts as the page's only when it happened once the page was in the document:
+the summary a card's address is served with moves when the stylesheet arrives and is taken away when the app starts.
+A card opened from the list, with the fonts held back, is held to the same frames: the first card of a visit asks for one face the list has not loaded, the italic one.
+In another language the same card comes a second time,
+translated,
+when the language file has arrived:
+with a card's address opened in Polish,
+the language file held back until the page is shown and the faces the Polish words ask for held back after it,
+no frame may be without the sheet's content once the page is shown.
+When an open page moves to another card, the focus that was on "All cards" must be there afterwards, and the focus that was on a link of the sheet must still be in the page.
 The links themselves must be a title and one line inside the card's width, in English and with the longest line another language has.
 The bar names the card only once the page's heading has left the screen (on a phone, the name printed on the card), without moving anything, and without a transition when reduced motion is asked for.
 From the keyboard, Space, Shift+Space, End, Home and the arrows scroll the page, Tab reaches "All cards", and Enter there, Escape and Back each return to the list with the focus on the tile.
@@ -263,11 +284,21 @@ change only 350 ms or more after a letter;
 a result's card opens,
 and Back and closing it both return to the question,
 with the page pinned behind whichever dialog is open;
-a result followed straight after the last letter,
+a result pressed straight after the last letter,
 before the address has caught up,
-still leaves the whole question behind it (a tap on the phone),
-on a question that has rested once before its last word,
-because the first rest of a question moves the results down by the line it brings and a press that causes it can miss the link;
+opens its own card and leaves the whole question behind it,
+with a press that is held 60 ms (a finger on the phone) and the page's clock held by the test,
+so that the press comes before the question has rested by itself on any machine,
+on a question that has not rested,
+on one that rested on its first two words and on one that rested before its last word;
+nothing under the line above the results moves when the typing rests,
+whatever the line then says,
+looked at on every frame while questions are typed,
+rested and emptied,
+at both sizes and at 320,
+768 and 1920px wide;
+the lines that give the line's place its height are hidden from a screen reader,
+which finds the one line the page shows;
 the way back from a card finds the results as far down as they were,
 the card lists open and the focus on the link that was followed;
 Tab stays inside the dialog and Escape returns the focus to the link;
@@ -284,7 +315,9 @@ with the banner still unanswered,
 the point a press would hit at the middle and just inside each end of the link,
 of the banner's two buttons and of every control of the rules question page,
 empty and with a question's rulings,
-belongs to that control (the ends as well, because two things that overlap by a part can each still own their middle).
+belongs to that control (the ends as well, because two things that overlap by a part can each still own their middle),
+and the same for the line above the results,
+which is no control but has a place of its own.
 
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
 with the cookie banner unanswered,
@@ -337,6 +370,36 @@ no text the fit shrank may still fit two pixels larger,
 and the explanation and percentage must be at least 10px,
 except Forest Population Monitor's percentage on a phone,
 which has 8px of card left.
+
+[readable-text.spec.ts](readable-text.spec.ts) is about the page's own text standing out from its ground:
+4.5 to 1,
+and 3 to 1 for type of 24px and more (18.66px in bold) and for a symbol of the icon font.
+[contrast.ts](contrast.ts) is the reader: for every text its colour and the ground of each element it stands in, at the strength those elements give them.
+A switched-off filter used to be drawn at half strength, words and picture together, and a reading of `color` alone does not show that.
+The tests open the list on a first visit,
+a search that finds nothing,
+the filter panel with its switches off and on (also at 700px wide, and with the header darkened by the keyboard and by the pointer),
+the list of expansions with one switched off,
+a bonus card and a bird's page,
+and fail on any text on a plain ground that is under its line.
+They also hold "off" to looking off:
+the picture of a count and of an expansion at half strength,
+and 2 to 1 between the off and the on colour of the rulings switch,
+of the Fan Art Pack's,
+and of an expansion's name.
+
+What it does not judge.
+The tests hold only the views they open: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
+The reader cannot work out a ground that is a picture,
+so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden):
+the power on a bird's page and the cookie question.
+The footer's text is not looked at.
+The reader follows a text's own ancestors,
+so it does not see a ground that something else darkens:
+the layer Material lays over a chip while the keyboard is on it,
+or the shadow of an open list on what lies beside it.
+The faces of the cards are left out, because they follow the printed cards.
+Two places are known to be under 3 to 1 and are not in the test: the site's name over the background, and the white cross that closes a bonus card.
 
 [plates.spec.ts](plates.spec.ts) covers the historical plates,
 which are the last option of the "Bird display" select;
@@ -439,6 +502,146 @@ its source and the link to its scan,
 and no row for a plate that is held back,
 `ngsw.json` lists no plate,
 and no test makes a request to a host of Wikimedia or of the Internet Archive.
+
+[typo-search.spec.ts](typo-search.spec.ts) checks the note above the cards when a misspelt name is guessed.
+[sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck cards` and checks the chips under the search box:
+that each is a button named `Filter understood: Wetland. Remove.`,
+at least 44px tall on the phone and in view under the box;
+that removing one leaves the other,
+searches the removed words as plain text and moves the focus;
+that Delete removes one from the keyboard;
+and that a search which already finds cards gets no chips.
+Two tests are about where the row stands:
+on the wide screen the first row of cards is where it was before the chips appeared,
+on the phone it is below them;
+and twelve chips under the open filter panel,
+which need 140px where the panel leaves 100px,
+end above the cards instead of on them.
+Two more are the row beside the link to the rules question page,
+for a visitor who has answered the banner,
+at the project's size and at 900px wide:
+with the panel closed the link is under the row,
+and from 850px neither it nor the first card moves when chips appear;
+with the panel open twelve chips push the link and the cards down and the link stays 12px under the row;
+in both,
+every chip and the link take a press at the middle and just inside each end.
+One removes the last chip with a tap on the phone and with the mouse on the wide screen:
+the mouse leaves the focus in the search box,
+the tap does not,
+because a phone opens its keyboard for a focused text box.
+
+The second half of that file is the sentence beside the rest of the search form.
+In the address:
+typed letter by letter the sentence is one step of the history and is written as `find`,
+as it was typed,
+with no filter of the panel beside it;
+the copied address shows the same cards and the same chips in a second browser profile;
+a removed chip is written as `plain`,
+survives a reload,
+travels with the link,
+comes back with Back and goes again with Forward;
+and Back and Forward step through a sentence,
+a filter switched beside it and a card,
+with the chips following.
+Enter in the field leaves the chips, the list, the address and the filter panel as they were, and Space and Enter on a chip remove it without opening or closing the panel.
+A misspelt name alone is still guessed and gets no chips, from a link too, and beside a filter word the chip, the note and the card stand one above the other.
+A link with a sentence and panel filters shows the cards that fit both and sets no control, and a filter that contradicts the sentence leaves the list empty under the chips.
+The word `images` alone still shows the "Bird display" select and no chips.
+Two tests go from a sentence to the daily puzzle:
+by the link on the list,
+after a chip was removed,
+the puzzle's address holds nothing of the search and nothing a game types there is written to it,
+and Back finds the sentence,
+the chip that was kept,
+the removed one still removed and the same cards,
+at an address that names no bird of the game;
+and a link to the puzzle that carries a sentence opens the puzzle at its plain address,
+with no chip.
+What Analytics is told is in [view-address.spec.ts](view-address.spec.ts): two of its tests type or open a sentence with a removed chip and fail if a word of it reaches the stand-in for the tag.
+
+[chips-first-visit.spec.ts](chips-first-visit.spec.ts) is the chips on a first visit, with the cookie banner unanswered.
+From 850px wide the banner stands in the room under the closed panel, which is where the row of chips is, and it used to lie over the right end of the row.
+The file sets its own window sizes (850x800, 900x700, 1024x768, 1280x800, 1366x768, 1440x900 and 390x844) and runs each in both projects.
+It types a sentence of six chips,
+one of five,
+one with a note after the chips and one whose note holds a word too long for any row,
+and asks for each what a click at the middle and at the cross of every chip,
+at the middle of every note and at the middle of the banner's two buttons would hit;
+the row and the banner may share no room,
+and no chip or note may reach out of the row or of the window.
+Then it removes the last of six chips with a real click on its cross and answers the banner.
+A second test does the same with the filter panel open,
+each point scrolled to the lower edge of the window,
+and a third (from 850px) holds the banner,
+the rules link and the first card to where they were before the first chip appeared.
+A fourth is the link to the rules question page,
+which on a first visit follows the form instead of standing in the foot of its room:
+with each of those sentences and one of sixteen chips,
+and then with the panel open,
+it has to start below the row and below the banner,
+above the list,
+and take a press at its middle and just inside each end.
+The banner has to be whole inside the window as well: its buttons are at its left, and a row that kept its width would push its right half out while the buttons stayed in reach.
+
+[chips-and-links.spec.ts](chips-and-links.spec.ts) is the chips beside the two links under the search panel, to the rules question page and to the daily puzzle.
+From 850px wide those links are pulled up into the foot of the room under the closed panel, which is where the chips stand; while the chips show anything the links follow the form in the flow instead.
+The file sets its own widths (320, 360, 390, 414, 600 and 760px in the phone project, 849, 850, 1000, 1199, 1280 and 1440px in the desktop one),
+each on a first visit and after the banner was declined.
+With nothing typed,
+one chip,
+six chips,
+a row that holds only notes (one of them "Not used") and sixteen chips,
+no chip,
+note,
+button of the banner or link may share room with another,
+no link with the row or with the banner,
+and the list and the first card start below them all.
+Every chip is pressed at its middle and at its cross,
+every note and each button of the banner at its middle,
+and each link at thirteen points:
+its middle,
+the middle of each edge,
+the four corners of its drawn shape and the four corners of its box.
+A link is a pill and a browser's hit test follows the rounding, so at the corners of the box the press has to land in the link's own element, which is to say on nothing that lies over it.
+While the row shows anything the row of links may have no negative margin.
+A second group (from 850px) holds the links and the first card to where they were with nothing typed,
+for the three sentences whose row fits the room,
+on a first visit and after Decline,
+and then opens the filter panel,
+where for a visitor who has answered one line of chips pushes the links and the list down and lies on neither.
+A last test makes the links stand one under the other at 850 and 1280px, as they do on a phone, and holds the same: the room the chips leave the links does not rest on their row being one line.
+
+[question-leaves.spec.ts](question-leaves.spec.ts) is the moment the banner leaves the search form:
+Accept,
+Decline,
+and the footer's "Cookie settings" before an answer,
+after which it floats in the corner.
+From 850px wide the room under the closed panel is then the 300px every other visitor has, with the two links in its foot, and the list has to be at its place in one step.
+For one build it slid there: the cards jumped up to the panel and came down again over 225 ms.
+The tests read where the list starts in every frame from the click until it has stood still for thirty frames,
+with nothing typed and with a sentence of six chips,
+at 1280x800,
+1024x768 and 1920x1080 (in the desktop project) and once on the phone.
+Every frame has to show the list where it was or where it rests,
+never above where it was on a wide window,
+with nothing animating on the row of chips;
+at rest it is 300px under the closed panel,
+and where a visitor who has answered finds it after a reload.
+After the footer's link, answering the floating banner must move nothing.
+On the site without the row of chips the first card does not move on a wide window (616px at 1280x800,
+613.1 at 1024x768,
+641.2 at 1920x1080:
+the banner and the link under it take what the room takes),
+and on the phone it goes from 373 to 152 in one step.
+That is the English banner, 200px tall.
+The German one is 240px,
+so on the German site the list starts 40px lower and goes up by that when the banner leaves,
+with and without the row of chips;
+the same is asked there at 1280x800,
+by the banner's own height:
+one step up,
+by exactly what it is taller,
+for the answer and for the footer's link.
 
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address.
 It filters the list and reloads;

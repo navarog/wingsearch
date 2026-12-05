@@ -43,6 +43,7 @@ import { BirdCardDetailComponent } from './bird-card/bird-card-detail/bird-card-
 import { BonusCardDetailComponent } from './bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { AppEffects } from './store/app.effects'
 import { TranslatePipe } from './translate.pipe'
+import { UnderstoodComponent } from './search/understood/understood.component'
 import { LanguageDialogComponent } from './search/language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './search/asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsEventDirective } from './analytics-event.directive'
@@ -68,6 +69,7 @@ import { SitePlatformLocation } from './browser-history'
   declarations: [
     AppComponent,
     SearchComponent,
+    UnderstoodComponent,
     DisplayComponent,
     BonusCardOptionComponent,
     BirdCardComponent,

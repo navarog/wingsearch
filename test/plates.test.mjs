@@ -215,6 +215,78 @@ test('the first 403 plates are the files and the pictures the first import had, 
     for (const [id, plate] of first) assert.equal(plate.scan.page, plate.source.page, id)
 })
 
+// ---- The plates found by the bird's name ----------------------------------------------------------
+//
+// A file of Wikimedia Commons that is not of the first import was found later, by the bird's name, and
+// the survey made no check of its species and no reading of its picture. What ties such a plate to its
+// card is its own page: the record quotes, under "read.name", words of the file page that give the
+// card's scientific name, and check-fetched.py finds them on the page as it was fetched. A file can be
+// named after an older name of the bird (Conurus monachus for the Monk Parakeet); the quote is of the
+// page's words for today's name.
+const foundByName = Object.keys(everything).filter(id => everything[id].source.name === COMMONS && !FIRST_IMPORT.includes(id))
+const nameProblems = records => foundByName.flatMap(id => {
+    const [plate, found] = [records[id], []]
+    const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
+    if (!ofThePage.some(entry => entry.words.includes(plate.scientific)))
+        found.push(`${id} ${plate.bird}: "read.name" quotes no words of the file page that give ${plate.scientific}`)
+    if (plate.scan.page !== plate.source.page) found.push(`${id}: the file page is both the source's page and the scan's`)
+    if (!['good', 'usable'].includes(plate.grade)) found.push(`${id}: the note made when the plate was found, good or usable`)
+    for (const field of ['speciesCheck', 'plateFaces', 'printedFaces'])
+        if (field in plate) found.push(`${id}: ${field} is a note of the survey, which did not read this plate`)
+    return found
+})
+
+test('a plate found by the bird\'s name quotes its own page for the name of the card\'s bird', () => {
+    assert.ok(foundByName.length > 0)
+    // In the pack or held back, the rule is the same: the problems are looked for in every record.
+    assert.deepEqual(nameProblems(everything), [])
+    assert.ok(foundByName.some(id => id in plates), 'no plate found by the bird\'s name is in the pack')
+
+    // And the rule can fail: the quote taken out, a quote that gives another name, and words that are
+    // said to be printed on the plate, which no script can find on a page.
+    const [id] = foundByName
+    const changed = change => { const records = structuredClone(everything); change(records[id]); return nameProblems(records).join('\n') }
+    assert.match(changed(plate => { delete plate.read.name }), new RegExp(`^${id} .*quotes no words of the file page`))
+    assert.match(changed(plate => { plate.read.name = [{ field: 'Description', words: 'Passer domesticus' }] }), /quotes no words of the file page/)
+    assert.match(changed(plate => { plate.read.name = plate.read.name.map(entry => ({ ...entry, on: 'plate' })) }), /quotes no words of the file page/)
+    assert.match(changed(plate => { plate.plateFaces = 'L' }), /plateFaces is a note of the survey/)
+})
+
+// A file of Wikimedia Commons can be uploaded again under its name, and its page then lists more than one
+// version, each with the uploader's words for it. The hand review read those entries for the first import
+// and held back the plates whose current version is not the scan as it was made. Nobody reviewed the plates
+// found by the bird's name by hand. So one of them whose file has more than one version ("pageSays.versions",
+// which check-fetched.py counts on the fetched page) is held back, by a line that quotes what the entry of
+// the current version says. Pesquet's Parrot (card 322) is such a plate: "higher resolution, color,
+// brightness". To show a plate of this kind, this rule has to be changed first, on purpose.
+const versionProblems = (records, heldBack) => foundByName.flatMap(id => {
+    const versions = records[id].pageSays.versions ?? 1
+    if (versions === 1) return []
+    const line = heldBack[id]
+    if (line?.words && /^The file is not the scan as it was made\. The page says so in the file history's entry for the current version/.test(line.why)
+        && line.why.includes(`"${line.words}"`)) return []
+    return [`${id} ${records[id].bird}: the file has ${versions} versions, and the plate is not held back with the words of the current version's entry`]
+})
+
+test('a plate found by the bird\'s name whose file was uploaded again is held back, with the words of the newer version', () => {
+    assert.deepEqual(versionProblems(everything, held), [])
+    for (const id of foundByName)
+        assert.ok(everything[id].pageSays.versions === undefined || everything[id].pageSays.versions > 1, `${id}: "pageSays.versions" is for more than one`)
+
+    // And the rule can fail: a second version on a plate of the pack, a held line taken out, a held line
+    // for another reason, and one that does not quote the entry.
+    const shown = foundByName.find(id => id in plates)
+    const twice = structuredClone(everything)
+    twice[shown].pageSays.versions = 2
+    assert.match(versionProblems(twice, held).join('\n'), new RegExp(`^${shown} .*the file has 2 versions, and the plate is not held back`))
+    const line = { why: 'The file is not the scan as it was made. The page says so in the file history\'s entry for the current version, '
+        + 'of 12:00, 9 May 2013: "colour and contrast". Held back until a file that was not changed is found.', words: 'colour and contrast' }
+    assert.deepEqual(versionProblems(twice, { ...held, [shown]: line }), [])
+    assert.match(versionProblems(twice, { ...held, [shown]: { why: 'The page states a licence that the pack cannot credit yet.', licence: 'CC-BY-2.0' } }).join('\n'), /is not held back with the words/)
+    assert.match(versionProblems(twice, { ...held, [shown]: { ...line, words: 'another entry' } }).join('\n'), /is not held back with the words/)
+    assert.match(versionProblems(twice, { ...held, [shown]: { why: line.why } }).join('\n'), /is not held back with the words/)
+})
+
 // ---- The fetch table ------------------------------------------------------------------------------
 //
 // Every file a plate rests on was fetched, and scripts/plates/fetched.tsv has a row for each: the card,
@@ -1303,11 +1375,16 @@ test('the cutter asks no server for anything and holds nothing that makes or cha
     assert.match(source, /^TURNS = \{90: Image\.ROTATE_270, 180: Image\.ROTATE_180, 270: Image\.ROTATE_90\}$/m)
     const settings = Object.values(everything).filter(plate => plate.cut)
     assert.ok(settings.length > 0)
-    for (const plate of settings) assert.equal(plate.source.name, ARCHIVE, `${plate.bird}: only a plate from a book has settings`)
+    // The plate survey cut the first plates with the cutter's own numbers, from the scan as it is. A plate that was
+    // cut later can have settings, whichever source it is from: a leaf of a book, or a file found by the bird's name.
+    for (const id of FIRST_IMPORT) assert.equal(everything[id].cut, undefined, `${id} ${everything[id].bird}: a plate of the first import has no settings`)
+    for (const source of [ARCHIVE, COMMONS])
+        assert.ok(settings.some(plate => plate.source.name === source), `no plate from ${source} has settings`)
 })
 
 // With the folder that holds the fetched files at hand, and the cutter's three packages, every
-// picture of the record is cut again and compared: the 403 of the first import and those from the books.
+// picture of the record is cut again and compared: the 403 of the first import, those from the books and
+// those found by the bird's name.
 const canCut = hasPython && spawnSync(python, ['-c', 'import numpy, PIL, scipy']).status === 0
 test('every picture is what the cutter makes of the fetched file with the record\'s settings', {
     skip: (!process.env.PLATES_FETCHED && 'set PLATES_FETCHED to the folder that holds the fetched files')
@@ -1466,6 +1543,74 @@ test('what the list of all credits says about the pack is true of it', () => {
     // back for its scene is from such a book. The sentence says nothing of the files of Wikimedia Commons, and
     // the pack shows plates of that source whose bird stands in a vignette of ground, water and sky.
     assert.deepEqual(Object.keys(held).filter(id => reasons[5].test(held[id].why) && everything[id].source.name !== ARCHIVE), [])
+})
+
+// What check-fetched.py makes of the file history of a file page of Wikimedia Commons, shown on a folder the
+// test makes: a made-up file page that holds the words a record of the pack quotes, and a file history of one
+// version or of two. A record that says nothing of versions passes on the page with one and is refused on
+// the page with two; it passes there once it says two, and is refused when it says another number than the
+// page's. Before this check a record could come into the pack with its file's history unread: Pesquet's
+// Parrot's (card 322) said nothing, and its page lists two versions, the current one with the words "higher
+// resolution, color, brightness".
+test('a record that says nothing of a second version of its file is refused when the fetched page lists two', needsPython, () => {
+    const folder = mkdtempSync(join(tmpdir(), 'plates-history-'))
+    try {
+        const id = foundByName.find(id => id in plates && everything[id].pageSays.versions === undefined)
+        const plate = structuredClone(everything[id])
+        // What the record quotes from its own page; a quote from another page has no page here.
+        plate.read = Object.fromEntries(Object.entries(plate.read).map(([name, entries]) => [name, entries.filter(entry => !entry.in && !entry.on)]))
+        const quoted = Object.values(plate.read).flat().map(entry => entry.words)
+        assert.ok(quoted.length > 0)
+        const escaped = words => words.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        const entry = n => `<tr><td>${n ? '' : 'current'}</td><td class="${n ? '' : 'filehistory-selected'}">12:00, ${9 - n} May 2013</td>`
+            + `<td>1,927 × 2,306</td><td>${n ? 'the first upload' : 'higher resolution, color, brightness'}</td></tr>`
+        const filePage = (versions, history = true) => Buffer.from(`<!DOCTYPE html><html><body><p>${quoted.map(escaped).join('</p><p>')}</p>`
+            + (history ? '<h2 id="filehistory">File history</h2><table class="wikitable filehistory">'
+                + '<tr><th></th><th>Date/Time</th><th>Dimensions</th><th>Comment</th></tr>'
+                + `${Array.from({ length: versions }, (_, n) => entry(n)).join('\n')}</table>` : '') + '</body></html>')
+        const rendition = Buffer.from('the rendition of a file, for this test')
+        mkdirSync(join(folder, 'files'))
+        writeFileSync(join(folder, 'files/rendition'), rendition)
+        const check = (page, says, heldBack = {}) => {
+            writeFileSync(join(folder, 'files/page'), page)
+            const changed = structuredClone(plate)
+            changed.fetched.page.sha256 = sha256(page)
+            changed.fetched.rendition.sha256 = sha256(rendition)
+            if (says === undefined) delete changed.pageSays.versions
+            else changed.pageSays.versions = says
+            const row = (what, file, data) => [id, what, changed.fetched[file].address, '2026-12-05T00:00:00Z', data.length, sha256(data)].join('\t')
+            writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
+                row('rendition', 'rendition', rendition), row('page', 'page', page), ''].join('\n'))
+            writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [id]: changed } }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: heldBack }))
+            return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
+                '--decisions', join(folder, 'decisions.json'), '--table', join(folder, 'fetched.tsv')], { cwd: root, encoding: 'utf8' })
+        }
+
+        // One version, and the record says nothing of versions: it passes, and the history was counted.
+        const once = check(filePage(1))
+        assert.equal(once.status, 0, once.stderr)
+        assert.match(once.stdout, /1 file histories list the number of versions their records say\.\n$/)
+
+        // Two versions, and the record says nothing: refused, by the field's name.
+        const unread = check(filePage(2))
+        assert.notEqual(unread.status, 0, 'a second version of the file went unnoticed')
+        assert.match(unread.stderr, new RegExp(`^${id} pageSays\\.versions: the file history of the fetched page lists 2 version\\(s\\) and the record says nothing of a second one; `
+            + '.*\\n1 problem\\(s\\)\\.\\n$'))
+
+        // The record says two: it passes. And the words a held line quotes of the newer version are found on the page.
+        const read = check(filePage(2), 2, { [id]: { bird: plate.bird, why: 'for this test', words: 'higher resolution, color, brightness' } })
+        assert.equal(read.status, 0, read.stderr)
+        assert.match(check(filePage(2), 2, { [id]: { bird: plate.bird, why: 'for this test', words: 'colours and contrasts' } }).stderr,
+            new RegExp(`^decisions\\.json held ${id}: the page does not say 'colours and contrasts'`))
+
+        // Another number than the page's, either way, and a page without the list.
+        assert.match(check(filePage(2), 3).stderr, /pageSays\.versions: the file history of the fetched page lists 2 version\(s\) and the record says 3;/)
+        assert.match(check(filePage(1), 2).stderr, /pageSays\.versions: the file history of the fetched page lists 1 version\(s\) and the record says 2;/)
+        assert.match(check(filePage(1, false)).stderr, /pageSays\.versions: the fetched page has no file history to count/)
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
 })
 
 // The READMEs and the project notes say how many plates the pack holds and how many are held
