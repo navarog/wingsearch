@@ -3475,9 +3475,9 @@ What is here is the form, where the pictures go, and the only way in.
   the form does not use it,
   because nothing in the repository can try a form on GitHub,
   and what GitHub does with a form that has a kind of field it does not take was not read anywhere (at worst the form is not offered at all).
-  A text box takes a dragged file in every form,
-  and `uploads()` in `form.mjs` finds the address GitHub writes for it (`https://github.com/user-attachments/…`),
-  which row 10 of the review prints and nothing ever fetches.
+  The same documentation says that a text box of a form takes files and that an uploaded file is kept under `https://github.com/user-attachments/`;
+  `uploads()` in `form.mjs` finds such an address in the answer,
+  and row 10 of the review prints it and nothing ever fetches it.
   A change to `upload` is a change of the kind in `FIELDS` and of what `uploads()` looks for, after a real issue has shown what GitHub writes for such a field.
 - **The repository has no YAML library, so the form is written in a small part of YAML**: text in double quotes, one item of a list a line, `|` for text of several lines.
   `scripts/bird-art/issue-form.mjs` reads exactly that part and refuses the rest with the line (a `yes` or an `on` without quotes,
