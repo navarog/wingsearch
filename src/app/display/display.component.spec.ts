@@ -308,6 +308,88 @@ describe('DisplayComponent leaving a card', () => {
   })
 })
 
+// The same for each kind of card, and for a card of one kind opened over a card of another. The
+// daily puzzle's solved page links to its bird's card, and the list is not on the page while the
+// puzzle is: the list drawn for that card has heard of no page before it. So closing the card leads
+// to the list, and Back to the puzzle, which closes the card because the address has left it, leads
+// nowhere from here.
+describe('DisplayComponent, a card of each kind that has closed', () => {
+  const osprey = { id: 182, CardType: 'Bird', 'Common name': 'Osprey' }
+  const woodstar = { id: 2000, CardType: 'Hummingbird', 'Common name': 'Amethyst Woodstar' }
+  const anatomist = { id: 1000, CardType: 'Bonus', 'Bonus card': 'Anatomist' }
+  const kinds: [string, unknown, string][] = [
+    ['a bird\'s page', osprey, '0'], ['a hummingbird\'s page', woodstar, '2'], ['a bonus card\'s dialog', anatomist, '1'],
+  ]
+  let card$: BehaviorSubject<unknown>
+  let open: Map<string, Subject<void>>
+  let navigateByUrl: jasmine.Spy
+  const close = (id: string) => {
+    const closed = open.get(id)
+    open.delete(id)
+    closed.next()
+    closed.complete()
+  }
+
+  beforeEach(() => {
+    card$ = new BehaviorSubject<unknown>(undefined)
+    open = new Map()
+    navigateByUrl = jasmine.createSpy('navigateByUrl')
+    TestBed.configureTestingModule({
+      providers: [
+        { provide: Store, useValue: { select: (s: unknown) => s === selectCard ? card$ : of([]), dispatch: () => {} } },
+        { provide: MatDialog, useValue: {
+          open: (_: unknown, config: { id: string }) => {
+            open.set(config.id, new Subject<void>())
+            return { afterClosed: () => open.get(config.id) }
+          },
+          closeAll: () => {},
+          getDialogById: (id: string) => open.has(id) ? { componentInstance: { showCard: () => {} } } : undefined,
+        } },
+        // No address is heard of: the list as it is drawn for a card that the puzzle linked to.
+        { provide: Router, useValue: { navigateByUrl, events: NEVER } },
+        { provide: ActivatedRoute, useValue: {} },
+        { provide: AnalyticsService, useValue: { sendEvent: () => {} } },
+      ]
+    })
+    TestBed.runInInjectionContext(() => new DisplayComponent()).ngOnInit()
+  })
+
+  afterEach(() => document.body.style.removeProperty('width'))
+
+  for (const [kind, card, id] of kinds) {
+    it(`leads to the list when ${kind} is closed by the visitor`, () => {
+      card$.next(card)
+      close(id)
+      expect(navigateByUrl.calls.allArgs()).toEqual([['/']])
+    })
+
+    it(`leads nowhere when ${kind} closes because the address has left the card`, () => {
+      card$.next(card)
+      card$.next(undefined)
+      close(id)
+      expect(navigateByUrl).not.toHaveBeenCalled()
+    })
+  }
+
+  it('leads nowhere when a bonus card closes under a page that is still open', () => {
+    card$.next(anatomist)
+    card$.next(osprey)
+    close('1')
+    expect(navigateByUrl).not.toHaveBeenCalled()
+    close('0')
+    expect(navigateByUrl.calls.allArgs()).toEqual([['/']])
+  })
+
+  it('leads nowhere when a page closes under a bonus card that is still open', () => {
+    card$.next(osprey)
+    card$.next(anatomist)
+    close('0')
+    expect(navigateByUrl).not.toHaveBeenCalled()
+    close('1')
+    expect(navigateByUrl.calls.allArgs()).toEqual([['/']])
+  })
+})
+
 // Only the note above the grid: whether it appears, and what it says. NO_ERRORS_SCHEMA keeps the card
 // components and the infinite scroll directive out of it, so nothing here renders a card.
 describe('DisplayComponent suggestion note', () => {

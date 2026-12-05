@@ -1,8 +1,15 @@
-import { Component, OnInit, inject } from '@angular/core'
+import { Location } from '@angular/common'
+import { Component, OnInit, Type, inject, signal } from '@angular/core'
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
+import { MatDialog } from '@angular/material/dialog'
 import { MatIconRegistry } from '@angular/material/icon'
-import { DomSanitizer } from '@angular/platform-browser'
+import { DomSanitizer, Title } from '@angular/platform-browser'
+import { NavigationEnd, Router } from '@angular/router'
+import { filter } from 'rxjs/operators'
 import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
+import { DAILY_TITLE, SHELL_WORDS, isDailyUrl } from './daily/daily-route'
+import { HOME_TITLE } from './display/display.component'
 import { TranslatePipe } from './translate.pipe'
 
 @Component({
@@ -15,17 +22,71 @@ export class AppComponent implements OnInit {
   private cookies = inject(CookiesService)
   private analytics = inject(AnalyticsService)
   private translate = inject(TranslatePipe)
+  private router = inject(Router)
+  private dialog = inject(MatDialog)
+  private tabTitle = inject(Title)
 
   title = 'wingsearch'
   displayConsent = false
   /** Reopened from the footer, the banner floats in the corner; on a first visit it is part of the page. */
   consentFloating = false
 
+  /**
+   * Whether the address is the daily puzzle's. Then the page is the puzzle, in place of the search
+   * panel and the list, and not a layer over them: the page scrolls as a page does, which is what
+   * keeps the guess box in sight above a phone's keyboard, a first visit to it does not draw the
+   * list behind it, and the cookie question can be answered on it. Read from the address at once,
+   * because the router has not looked at it yet when the first screen is drawn.
+   */
+  readonly onDaily = signal(isDailyUrl(inject(Location).path()))
+  /** The puzzle's page, once its code has arrived. It is not in the list's first load. */
+  readonly dailyPage = signal<Type<unknown> | null>(null)
+  readonly dailyFailed = signal(false)
+  readonly dailyWords = SHELL_WORDS
+
   constructor() {
     const registry = inject(MatIconRegistry)
     const sanitizer = inject(DomSanitizer)
 
     registry.addSvgIcon('externalLink', sanitizer.bypassSecurityTrustResourceUrl('assets/icons/svg/external-link.svg'))
+
+    if (this.onDaily()) {
+      // The service worker answers /birdle with the list's page, title and all: a visitor who has
+      // been here before and opens the puzzle's address gets the puzzle's title from here.
+      this.tabTitle.setTitle(DAILY_TITLE)
+      this.loadDaily()
+    }
+    this.router.events
+      .pipe(filter(event => event instanceof NavigationEnd), takeUntilDestroyed())
+      .subscribe((event: NavigationEnd) => this.showDaily(isDailyUrl(event.urlAfterRedirects)))
+  }
+
+  /** The address has become, or stopped being, the daily puzzle's. */
+  private showDaily(daily: boolean) {
+    if (daily === this.onDaily())
+      return
+    this.onDaily.set(daily)
+    if (daily) {
+      // A card's dialog that Back or Forward left behind belongs to the list.
+      this.dialog.closeAll()
+      this.loadDaily()
+    }
+    // The puzzle's own page is served with its own title (tools/card-pages); inside the app the
+    // tab follows the page the same way.
+    this.tabTitle.setTitle(daily ? DAILY_TITLE : HOME_TITLE)
+    // Either page starts at its top: the list is drawn anew, and the link to the puzzle is there.
+    window.scrollTo(0, 0)
+  }
+
+  /** Fetches the puzzle's code and styles. They arrive once and stay for the visit. */
+  loadDaily() {
+    if (this.dailyPage())
+      return
+    this.dailyFailed.set(false)
+    import('./daily/daily-page.component').then(
+      module => this.dailyPage.set(module.DailyPageComponent),
+      () => this.dailyFailed.set(true),
+    )
   }
 
   ngOnInit(): void {

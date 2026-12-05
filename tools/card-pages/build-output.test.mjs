@@ -10,7 +10,9 @@ import assert from 'node:assert/strict'
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
 import { join, dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { SITE, PREVIEW, RULINGS_FILE, RULINGS_URL, cardUrl, loadCards, previewFile, previewUrl } from './card-pages.mjs'
+import {
+  SITE, PREVIEW, RULINGS_FILE, RULINGS_URL, DAILY_FILE, DAILY_URL, DAILY_TITLE, cardUrl, loadCards, previewFile, previewUrl,
+} from './card-pages.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
 const dist = resolve(root, process.env.PAGES_DIR || join('dist', 'wingsearch'))
@@ -29,6 +31,8 @@ const pages = cards.map(card => {
   const file = join('card', `${card.id}.html`)
   return { card, html: existsSync(join(dist, file)) ? read(file) : '' }
 })
+// The daily puzzle's page, /birdle. Empty when missing, like a card page.
+const daily = existsSync(join(dist, DAILY_FILE)) ? read(DAILY_FILE) : ''
 const first = (html, pattern) => (html.match(pattern) || [])[1] ?? ''
 // The rules question page, /rulings. Empty when missing, like a card page.
 const rulings = existsSync(join(dist, RULINGS_FILE)) ? read(RULINGS_FILE) : ''
@@ -77,10 +81,62 @@ test('the rules question page is a real page: its own title, canonical URL and s
   assert.equal(`${router.match(/export const RULINGS_PATH = '([^']*)'/)[1]}.html`, RULINGS_FILE)
 })
 
-test('the sitemap lists exactly the home page, the rules question page and every card page', () => {
+// /birdle is a route of the app. Pages serves birdle.html for it with status 200; without the file
+// the address is answered from 404.html with status 404, as every card's address once was.
+test('the daily puzzle has a page of its own, with its own title, address and description', () => {
+  assert.ok(daily, `${DAILY_FILE} exists`)
+  assert.equal(unescape(first(daily, /<title>([^<]*)<\/title>/)), DAILY_TITLE)
+  assert.ok(daily.includes(`<link rel="canonical" href="${DAILY_URL}">`), 'canonical')
+  assert.ok(daily.includes(`<meta property="og:url" content="${DAILY_URL}">`), 'og:url')
+  assert.match(daily, /<app-root>\s*<article class="card-summary" lang="en">\s*<h1>Birdle<\/h1>\s*<p>Guess today&#39;s bird<\/p>/)
+  assert.equal(unescape(first(daily, /<meta property="og:title" content="([^"]*)">/)), DAILY_TITLE)
+  // The address is /birdle. Nothing is kept for /daily, where the puzzle was while it was being
+  // built: without a file, Pages answers that address from 404.html, as any address the site
+  // does not have.
+  assert.equal(DAILY_URL, 'https://navarog.github.io/wingsearch/birdle')
+  assert.ok(!existsSync(join(dist, 'daily.html')), 'the build has a page for /daily')
+  assert.ok(!read('sitemap.xml').includes('/wingsearch/daily'), 'the sitemap lists /daily')
+  assert.equal(daily.split('<title>').length - 1, 1)
+  assert.equal(daily.split('<meta name="description"').length - 1, 1)
+  assert.equal(daily.split('<meta property="og:description"').length - 1, 1)
+  assert.notEqual(first(daily, /<meta name="description" content="([^"]*)">/), first(shell, /<meta name="description" content="([^"]*)">/))
+})
+
+// The puzzle is called Birdle, and what it is the site says in its own words. "Wordle" is another
+// publisher's name: the site prints it nowhere, in no language, and no link preview holds it. So
+// every file of the build that is text is looked through: the pages, the scripts, the styles, the
+// card data, the language files and the files beside them.
+test('no file of the built site spells out the name of another publisher\'s game', () => {
+  const TEXT = /\.(html|js|css|json|xml|txt|webmanifest|svg)$/
+  const files = readdirSync(dist, { recursive: true, withFileTypes: true })
+    .filter(entry => entry.isFile() && TEXT.test(entry.name))
+    .map(entry => join(entry.parentPath, entry.name))
+  assert.ok(files.length > cards.length + 30, `only ${files.length} files looked through`)
+  for (const name of ['index.html', DAILY_FILE, 'ngsw.json', join('assets', 'data', 'i18n', 'de.json'), join('card', '2.html')])
+    assert.ok(files.includes(join(dist, name)), `${name} was not looked through`)
+  assert.ok(files.some(file => file.endsWith('.js') && readFileSync(file, 'utf8').includes('app-daily-page')), 'the puzzle\'s script')
+  assert.deepEqual(files.filter(file => /wordle/i.test(readFileSync(file, 'utf8'))).map(file => file.slice(dist.length + 1)), [])
+})
+
+// Which bird is the day's is worked out in the visitor's browser. The page that is served, and so
+// its link preview, is the same every day and must not be able to say.
+test('the daily puzzle\'s page names no bird and no card\'s preview picture', () => {
+  assert.equal(first(daily, /<meta property="og:image" content="([^"]*)">/), `${SITE}assets/ogimage.jpg`)
+  assert.doesNotMatch(daily, /\/preview\/|\/card\//)
+  // Everything of the page that is not the shell's own: the head tags and the summary.
+  const shellLines = new Set(shell.split('\n'))
+  const added = unescape(daily.split('\n').filter(line => !shellLines.has(line)).join('\n')).toLowerCase()
+  assert.ok(added.includes('guess today'), 'the page has its own lines')
+  for (const card of cards.filter(c => c['Common name'])) {
+    assert.ok(!added.includes(card['Common name'].toLowerCase()), `${DAILY_FILE} names ${card['Common name']}`)
+    assert.ok(!added.includes(card['Scientific name'].toLowerCase()), `${DAILY_FILE} names ${card['Scientific name']}`)
+  }
+})
+
+test('the sitemap lists exactly the home page, the rules question page, the daily puzzle and every card page', () => {
   assert.ok(existsSync(join(dist, 'sitemap.xml')), 'sitemap.xml exists')
   const locs = [...read('sitemap.xml').matchAll(/<loc>([^<]*)<\/loc>/g)].map(m => m[1])
-  assert.deepEqual(locs, [SITE, RULINGS_URL, ...cards.map(c => cardUrl(c.id))])
+  assert.deepEqual(locs, [SITE, RULINGS_URL, DAILY_URL, ...cards.map(c => cardUrl(c.id))])
   assert.ok(locs.every(u => u.startsWith('https://navarog.github.io/wingsearch/')))
 })
 
@@ -92,7 +148,9 @@ test('robots.txt points at the sitemap', () => {
 // Every relative src/href resolves against <base href>, exactly as the browser resolves it.
 test('no page links to a file the build does not have', () => {
   const checked = new Set()
-  for (const { card, html } of [...pages, { card: { id: 'index' }, html: shell }, { card: { id: 'rulings' }, html: rulings }]) {
+  for (const { card, html } of [
+    ...pages, { card: { id: 'index' }, html: shell }, { card: { id: 'rulings' }, html: rulings }, { card: { id: 'birdle' }, html: daily },
+  ]) {
     for (const [, ref] of html.matchAll(/\s(?:src|href)="([^"]*)"/g)) {
       if (/^(https?:|data:|#|mailto:)/.test(ref)) continue
       const path = new URL(ref, 'https://example.invalid' + base).pathname
@@ -115,6 +173,20 @@ test('each page loads the same scripts and stylesheets as index.html', () => {
   assert.ok(expected.some(ref => /^main-.*\.js$/.test(ref)), 'index.html loads main-*.js')
   for (const { card, html } of pages) assert.deepEqual(assets(html), expected, `${card.id}`)
   assert.deepEqual(assets(rulings), expected, RULINGS_FILE)
+  assert.deepEqual(assets(daily), expected, DAILY_FILE)
+})
+
+// The puzzle's code is not in the list's first load: the page fetches it when it is opened. So
+// the shell must not load, or ask the browser to fetch ahead, the file that holds it.
+test('no page loads the daily puzzle\'s code up front', () => {
+  const scripts = readdirSync(dist).filter(name => name.endsWith('.js'))
+  const puzzle = scripts.filter(name => read(name).includes('app-daily-page'))
+  assert.equal(puzzle.length, 1, `the puzzle's page is in one file of its own: ${puzzle}`)
+  assert.ok(!shell.includes(puzzle[0]), `index.html names ${puzzle[0]}`)
+  assert.ok(!daily.includes(puzzle[0]), `${DAILY_FILE} names ${puzzle[0]}`)
+  // The file the shell starts with reaches it only through an import() that runs when asked.
+  const main = scripts.find(name => /^main-.*\.js$/.test(name))
+  assert.match(read(main), new RegExp(`import\\("\\./${puzzle[0].replace('.', '\\.')}"\\)`))
 })
 
 test('404.html is still the app shell, so unknown paths still load the app', () => {
@@ -123,12 +195,28 @@ test('404.html is still the app shell, so unknown paths still load the app', () 
 
 // The service worker answers every navigation with its cached index.html. The card pages must not
 // be in its manifest: 808 prefetched copies of the shell would be pointless, and it is the shell
-// in ngsw.json that has to match the one this build deploys.
+// in ngsw.json that has to match the one this build deploys. The daily puzzle's page is the same
+// case: /birdle is a navigation, so the worker answers it from index.html, with or without a
+// connection, and the app shows the puzzle from the address.
 test('the service worker manifest knows index.html and none of the card pages', () => {
   const ngsw = JSON.parse(read('ngsw.json'))
   const urls = [...Object.keys(ngsw.hashTable), ...ngsw.assetGroups.flatMap(g => g.urls)]
   assert.ok(urls.some(u => u.endsWith('/index.html')))
-  assert.deepEqual(urls.filter(u => /\/card\/|\/preview\/|sitemap\.xml|robots\.txt|rulings\.html/.test(u)), [])
+  assert.deepEqual(urls.filter(u => /\/card\/|\/preview\/|sitemap\.xml|robots\.txt|rulings\.html|birdle\.html|daily\.html/.test(u)), [])
+})
+
+// What the worker must have for the puzzle to open without a connection: its code, which is a
+// script of the build like any other and so in the group the worker fetches by itself, and a
+// navigation to /birdle not being one of the addresses the worker leaves to the network.
+test('the service worker fetches the daily puzzle\'s code by itself and answers /birdle as a navigation', () => {
+  const ngsw = JSON.parse(read('ngsw.json'))
+  const puzzle = readdirSync(dist).filter(name => name.endsWith('.js') && read(name).includes('app-daily-page'))
+  const app = ngsw.assetGroups.find(group => group.name === 'app')
+  assert.equal(app.installMode, 'prefetch')
+  assert.ok(app.urls.includes(`${base}${puzzle[0]}`), `${puzzle[0]} is not in the worker's app group`)
+  const navigable = url => ngsw.navigationUrls.every(({ positive, regex }) => new RegExp(regex).test(url) === positive)
+  assert.ok(navigable(`${base}birdle`), '/birdle is not an address the worker answers from index.html')
+  assert.ok(navigable(`${base}card/5`), 'a card is, as before')
 })
 
 // The link-preview pictures (card-previews.mjs). The limits: Facebook takes up to 8 MB a picture,

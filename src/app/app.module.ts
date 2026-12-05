@@ -52,6 +52,7 @@ import { RulingSourcePipe } from './ruling-source.pipe'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
+import { DailyLinkComponent } from './daily/daily-link.component'
 import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { PagePlateComponent } from './page-plate/page-plate.component'
 import { BirdSideComponent } from './bird-side/bird-side.component'
@@ -88,6 +89,7 @@ import { SitePlatformLocation } from './browser-history'
     FitTextDirective,
     SafePipe,
     SpeciesLinksComponent,
+    DailyLinkComponent,
     PlateCreditsDialogComponent,
     PagePlateComponent,
     BirdSideComponent,
