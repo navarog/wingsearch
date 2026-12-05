@@ -21,6 +21,8 @@ const BIRDS: Card[] = MASTER.map(named)
 const HUMMINGBIRDS: Card[] = data('hummingbirds.json').map(named)
 // The cards that have a historical plate: the keys of the file of credits.
 const WITH_PLATE: Card[] = [...BIRDS, ...HUMMINGBIRDS].filter(card => card.id in data('plates.json').plates)
+// Where the bird is in each plate's picture of 446 by 684 pixels: left, top, width, height. The page frames the bird.
+const BOXES: Record<string, number[]> = data('plate-boxes.json').boxes
 // The languages of the language select, without English.
 const LANGUAGES = ['de', 'dk', 'es', 'fr', 'jp', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
 // So many cards to a test: the tests run side by side, and one that fails names few cards.
@@ -31,8 +33,10 @@ const CHUNK = 101
  * and returns what is wrong with it. All of it runs in the page: 747 cards are too many to be
  * asked about one question at a time.
  */
-const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page.evaluate(async ({ id, name, openFold, plate }) => {
-  const SKIPPED = 'app-bird-card, app-hummingbird-card, app-bonus-card'
+const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page.evaluate(async ({ id, name, openFold, plate, box }) => {
+  // The picture of the page's plate is drawn larger than its frame, which cuts it: the frame is
+  // held to its place like every other box, and the picture to its frame further down.
+  const SKIPPED = 'app-bird-card, app-hummingbird-card, app-bonus-card, app-page-plate .frame img'
   const frame = () => new Promise(done => requestAnimationFrame(done))
   const describe = (el: Element) => `${el.tagName.toLowerCase()}${el.className && typeof el.className === 'string'
     ? '.' + el.className.trim().split(/\s+/).join('.') : ''}`
@@ -112,8 +116,8 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
     ['.note', 'the appendix entry'], ['.power', 'the power'], ['.fan-art', 'the Fan Art line'], ['.head', 'the name\'s column'],
     ['.rail', 'the card\'s column'], ['app-page-plate', 'the plate\'s place'], ['app-page-plate figcaption', 'the plate\'s credit']])
     for (const box of paper.querySelectorAll(selector)) within(box, what)
-  // The plate: there exactly when the plates are chosen, drawn at a plate's shape, its credit under it
-  // and no taller than the room the page holds for it where the plate has a column of its own.
+  // The plate: there exactly when the plates are chosen, in a frame of the shape of its bird, its credit
+  // under it and no taller than the room the page holds for it where the plate has a column of its own.
   const hero = paper.querySelector('app-page-plate')
   if (!!hero !== plate) found.push(plate ? 'the page has no plate' : 'the page has a plate that was not chosen')
   if (hero) {
@@ -121,7 +125,31 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
     const caption = hero.querySelector('figcaption')
     const captionBox = caption.getBoundingClientRect()
     const held = parseFloat(getComputedStyle(caption).minHeight) || 0
-    if (Math.abs(frameBox.height / frameBox.width - 684 / 446) > 0.02) found.push('the plate\'s place is not a plate\'s shape')
+    // The frame: between twice as wide as tall and the picture's own shape. In it the bird, which
+    // is the box of the picture's drawn pixels: in the middle, with a margin of a twentieth of the
+    // frame's width on the two sides where it is nearest, and no more than that and half a step
+    // of the frame's height (an eightieth of its width) on the other two, unless the frame is the
+    // lowest or the tallest there is.
+    const line = hero.querySelector('.frame')
+    const [width, height] = [line.clientWidth, line.clientHeight]
+    const inner = { left: frameBox.left + line.clientLeft, top: frameBox.top + line.clientTop, width, height }
+    const shape = inner.height / inner.width
+    if (shape < 0.5 - 0.005 || shape > 684 / 446 + 0.005) found.push(`the plate's frame is ${inner.width} by ${inner.height}`)
+    const picture = whole().getBoundingClientRect()
+    const pixel = picture.width / 446
+    if (Math.abs(picture.height / 684 - pixel) > 0.002) found.push('the plate is pulled out of shape')
+    const sides = [picture.left + box[0] * pixel - inner.left, inner.left + inner.width - picture.left - (box[0] + box[2]) * pixel]
+    const ends = [picture.top + box[1] * pixel - inner.top, inner.top + inner.height - picture.top - (box[1] + box[3]) * pixel]
+    const margin = inner.width / 20
+    const spaces = [...sides, ...ends].map(space => Math.round(space * 10) / 10).join(', ')
+    const said = `${spaces}px around the bird in a frame ${inner.width}px wide`
+    if (Math.abs(sides[0] - sides[1]) > 0.5 || Math.abs(ends[0] - ends[1]) > 0.5)
+      found.push(`the plate's bird is not in the middle: ${said}`)
+    if (Math.abs(Math.min(sides[0], ends[0]) - margin) > 0.5)
+      found.push(`the plate's bird does not fill its frame up to the margin: ${said}`)
+    const most = Math.max(sides[0], ends[0])
+    if (shape > 0.5 + 0.005 && shape < 122 / 80 - 0.005 && (sides[0] > margin + 0.5 || most > margin + inner.width / 160 + 0.5))
+      found.push(`the plate's frame is taller than its bird takes: ${said}`)
     if (captionBox.top < frameBox.bottom) found.push('the plate\'s credit lies over the plate')
     if (held && captionBox.height > held + 0.5) found.push(`the plate's credit is ${Math.round(captionBox.height)}px tall in ${held}px`)
     for (const line of caption.querySelectorAll('.credit, .source, .ground'))
@@ -153,7 +181,7 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
       found.push(`nothing under the heading "${heading.textContent.trim()}"`)
   }
   return found.map(problem => `${name} (${id}): ${problem}`)
-}, { ...card, openFold, plate })
+}, { ...card, openFold, plate, box: plate ? BOXES[card.id] : null })
 
 /** Opens the first card from its address, as a visitor with the banner answered, and waits for the page. */
 async function start(page: Page, card: Card) {

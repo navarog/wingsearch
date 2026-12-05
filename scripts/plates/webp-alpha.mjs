@@ -5,10 +5,9 @@
 // this much of one: which pixels of a plate are drawn. A plate's file is what Pillow writes for a
 // picture with transparency (a `VP8X` file: the colours as lossy `VP8 ` data, the alpha beside
 // them in an `ALPH` chunk), and its alpha is stored without loss, as an image in WebP's lossless
-// format. So this file is a reader of that format and of the few bytes around it, written from
-// the format's two specifications (RFC 9649, "WebP Image Format": the container, section 2.7,
-// and the lossless bitstream, section 3). It reads no colour of a lossy picture and writes
-// nothing.
+// format. So this file is a reader of that format and of the few bytes around it, written to
+// the format's specification (RFC 9649, "WebP Image Format": its container and its lossless
+// bitstream). It reads no colour of a lossy picture and writes nothing.
 //
 // What it reads: a `VP8X` file with an `ALPH` chunk (stored plainly or as a lossless image, with
 // any of the four filters), a lossless file (`VP8L`), and a lossy file without alpha, every pixel
