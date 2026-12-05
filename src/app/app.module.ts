@@ -53,6 +53,7 @@ import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
 import { DailyLinkComponent } from './daily/daily-link.component'
+import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { PagePlateComponent } from './page-plate/page-plate.component'
 import { CardPageBarComponent } from './bird-card/card-page-bar/card-page-bar.component'
 import { CardTilesComponent } from './bird-card/card-tiles/card-tiles.component'
@@ -88,6 +89,7 @@ import { SitePlatformLocation } from './browser-history'
     SafePipe,
     SpeciesLinksComponent,
     DailyLinkComponent,
+    PlateCreditsDialogComponent,
     PagePlateComponent,
     CardPageBarComponent,
     CardTilesComponent,

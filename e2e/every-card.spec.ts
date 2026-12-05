@@ -6,7 +6,9 @@ import { test, expect } from './fixtures'
 // both sizes: nothing may reach past its box sideways, no picture may be broken, no heading may be
 // empty and no part may be a heading with nothing under it. Then the cards with the longest
 // strings are opened in each of the other languages, and the cards with the widest values at the
-// widths where a page has least room. card-page.spec.ts holds how one page behaves.
+// widths where a page has least room. Last, the same for a visitor who has chosen the historical
+// plates: the page of every card that has a plate, which then has one part more.
+// card-page.spec.ts holds how one page behaves, and plates.spec.ts the plate on it.
 
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
 const data = (file: string) => JSON.parse(readFileSync(`${SITE}/assets/data/${file}`, 'utf8'))
@@ -17,6 +19,8 @@ const named = (card: Row): Card => ({ id: Number(card.id), name: String(card['Co
 const MASTER: Row[] = data('master.json')
 const BIRDS: Card[] = MASTER.map(named)
 const HUMMINGBIRDS: Card[] = data('hummingbirds.json').map(named)
+// The cards that have a historical plate: the keys of the file of credits.
+const WITH_PLATE: Card[] = [...BIRDS, ...HUMMINGBIRDS].filter(card => card.id in data('plates.json').plates)
 // The languages of the language select, without English.
 const LANGUAGES = ['de', 'dk', 'es', 'fr', 'jp', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
 // So many cards to a test: the tests run side by side, and one that fails names few cards.
@@ -27,7 +31,7 @@ const CHUNK = 101
  * and returns what is wrong with it. All of it runs in the page: 747 cards are too many to be
  * asked about one question at a time.
  */
-const visit = (page: Page, card: Card, openFold: boolean) => page.evaluate(async ({ id, name, openFold }) => {
+const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page.evaluate(async ({ id, name, openFold, plate }) => {
   const SKIPPED = 'app-bird-card, app-hummingbird-card, app-bonus-card'
   const frame = () => new Promise(done => requestAnimationFrame(done))
   const describe = (el: Element) => `${el.tagName.toLowerCase()}${el.className && typeof el.className === 'string'
@@ -47,11 +51,22 @@ const visit = (page: Page, card: Card, openFold: boolean) => page.evaluate(async
       && sheet().querySelector('h1')?.textContent === name
       && !sheet().querySelector('.rail.links-pending')
       && [...sheet().querySelectorAll('img')].every(img => img.complete)
+      // With the plates chosen: the credit under the page's plate has arrived.
+      && (!plate || !!sheet().querySelector('app-page-plate figcaption .credit'))
   }
   const since = performance.now()
   while (!ready()) {
     if (performance.now() - since > 15000) return [`the page of ${name} was not complete after 15 s`]
     await frame()
+  }
+  // The page's plate is put in when its place comes into view, which on a phone is at the page's end.
+  const whole = () => sheet().querySelector<HTMLImageElement>('app-page-plate img')
+  if (plate) {
+    sheet().querySelector('app-page-plate .frame').scrollIntoView({ block: 'nearest' })
+    while (!whole()?.complete) {
+      if (performance.now() - since > 15000) return [`the plate on the page of ${name} was not there after 15 s`]
+      await frame()
+    }
   }
   // On a phone the tiles and the related rulings are folded; both are looked at open.
   const fold = sheet().querySelector<HTMLDetailsElement>('details.fold')
@@ -95,8 +110,23 @@ const visit = (page: Page, card: Card, openFold: boolean) => page.evaluate(async
   for (const [selector, what] of [['.tile', 'its tile'], ['app-bonus-strip li', 'its bonus card\'s place'], ['.rules', 'the rulings'],
     ['details.related', 'the related rulings\' fold'], ['.species-links', 'the links under the card'],
     ['.note', 'the appendix entry'], ['.power', 'the power'], ['.fan-art', 'the Fan Art line'], ['.head', 'the name\'s column'],
-    ['.rail', 'the card\'s column']])
+    ['.rail', 'the card\'s column'], ['app-page-plate', 'the plate\'s place'], ['app-page-plate figcaption', 'the plate\'s credit']])
     for (const box of paper.querySelectorAll(selector)) within(box, what)
+  // The plate: there exactly when the plates are chosen, drawn at a plate's shape, its credit under it
+  // and no taller than the room the page holds for it where the plate has a column of its own.
+  const hero = paper.querySelector('app-page-plate')
+  if (!!hero !== plate) found.push(plate ? 'the page has no plate' : 'the page has a plate that was not chosen')
+  if (hero) {
+    const frameBox = hero.querySelector('.frame').getBoundingClientRect()
+    const caption = hero.querySelector('figcaption')
+    const captionBox = caption.getBoundingClientRect()
+    const held = parseFloat(getComputedStyle(caption).minHeight) || 0
+    if (Math.abs(frameBox.height / frameBox.width - 684 / 446) > 0.02) found.push('the plate\'s place is not a plate\'s shape')
+    if (captionBox.top < frameBox.bottom) found.push('the plate\'s credit lies over the plate')
+    if (held && captionBox.height > held + 0.5) found.push(`the plate's credit is ${Math.round(captionBox.height)}px tall in ${held}px`)
+    for (const line of caption.querySelectorAll('.credit, .source, .ground'))
+      if (!line.textContent.trim()) found.push('an empty line in the plate\'s credit')
+  }
   if (fold?.open && paper.querySelectorAll('.fold .tile').length !== 8) found.push('the open fold does not hold eight tiles')
 
   // Pictures: the ones in the text, and the ones that are backgrounds (the bird itself is one).
@@ -123,7 +153,7 @@ const visit = (page: Page, card: Card, openFold: boolean) => page.evaluate(async
       found.push(`nothing under the heading "${heading.textContent.trim()}"`)
   }
   return found.map(problem => `${name} (${id}): ${problem}`)
-}, { ...card, openFold })
+}, { ...card, openFold, plate })
 
 /** Opens the first card from its address, as a visitor with the banner answered, and waits for the page. */
 async function start(page: Page, card: Card) {
@@ -236,6 +266,52 @@ test.describe('the cards with the widest values, at the widths where a page has 
       await start(page, cards[0])
       const problems: string[] = []
       for (const card of cards) problems.push(...await visit(page, card, isMobile))
+      expect(problems).toEqual([])
+    })
+  }
+})
+
+// A visitor who has chosen the historical plates in the "Bird display" list gets one part more on
+// the page of every card that has a plate: the plate whole, with its credit under it. Every such
+// page is opened in English at both sizes, and the plates with the longest credits at the other
+// widths: a phone 320px wide, the widths around 1200px where the plate gets a column of its own,
+// and around 1424px where that column is at its widest.
+test.describe('with the historical plates chosen, the page of every card that has a plate', () => {
+  test.beforeEach(async ({ context, baseURL }) => {
+    await context.addCookies([
+      { name: 'consent', value: 'denied', url: baseURL },
+      { name: 'assetPack', value: 'plates', url: baseURL },
+    ])
+  })
+
+  test('more than 300 cards have a plate, birds and hummingbird cards', () => {
+    expect(WITH_PLATE.length).toBeGreaterThan(300)
+    expect(WITH_PLATE.some(card => card.id < 2000) && WITH_PLATE.some(card => card.id >= 2000)).toBe(true)
+  })
+
+  for (let from = 0; from < WITH_PLATE.length; from += CHUNK) {
+    const cards = WITH_PLATE.slice(from, from + CHUNK)
+    test(`plates ${from + 1} to ${from + cards.length}: nothing past its box, no broken picture, the credit in its room`,
+      async ({ page, isMobile }) => {
+        test.setTimeout(10 * 60_000)
+        await start(page, cards[0])
+        const problems: string[] = []
+        for (const card of cards) problems.push(...await visit(page, card, isMobile, true))
+        expect(problems).toEqual([])
+      })
+  }
+
+  // The longest credits: the long name of a library, a second species, a library's citation, and a hummingbird's.
+  const LONGEST = [497, 593, 95, 110, 692, 2002].map(id => WITH_PLATE.find(card => card.id === id))
+  const WIDTHS = [[320, 640], [360, 740], [761, 800], [1024, 768], [1199, 800], [1200, 800], [1423, 800], [1424, 900], [1920, 1080]]
+  for (const [width, height] of WIDTHS) {
+    test(`${width}px wide: the plates with the longest credits`, async ({ page, isMobile }) => {
+      test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')
+      expect(LONGEST.filter(card => !card), 'a card of the list has no plate any more').toEqual([])
+      await page.setViewportSize({ width, height })
+      await start(page, LONGEST[0])
+      const problems: string[] = []
+      for (const card of LONGEST) problems.push(...await visit(page, card, isMobile, true))
       expect(problems).toEqual([])
     })
   }

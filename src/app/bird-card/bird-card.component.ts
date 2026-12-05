@@ -1,10 +1,10 @@
 import { Component, OnInit, Input, inject } from '@angular/core'
 import { Observable } from 'rxjs'
-import { map } from 'rxjs/operators'
 import { Store } from '@ngrx/store'
 import { BirdCard, AppState, ExpansionType, PackType } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
-import EasterEggAssets from '../../assets/data/extra-assets.json'
+import { cardArtUrl, showsPlate } from '../store/asset-packs'
+import { beakDirectionIcons } from '../store/fan-art'
 
 @Component({
   standalone: false,
@@ -105,16 +105,27 @@ export class BirdCardComponent implements OnInit {
     return '3.1cqh'
   }
 
-  getBirdSilhouette() {
-    return this.assetPack$.pipe(
-      map(packName => {
-        if (EasterEggAssets[packName] && EasterEggAssets[packName][this.card.id]) {
-          return `background-image: url(assets/cards/birds-${packName}/${this.card.id}.webp)`
-        } else {
-          return `background-image: url(assets/cards/birds/${this.card.id}.webp)`
-        }
-      })
-    )
+  /** The card's picture, as the style of its wrapper: the chosen pack's where it has this bird, else the silhouette. */
+  getBirdSilhouette(assetPack: string): string {
+    return `background-image: url(${cardArtUrl(assetPack, this.card.id)})`
+  }
+
+  /**
+   * A historical plate is shown as it was drawn, and about half of them face the other way than the
+   * printed card, whose direction is what the beak goals count. So a card that shows a plate also
+   * shows the printed direction, in the grid as well as in the detail dialog.
+   */
+  plateShown(assetPack: string): boolean {
+    return showsPlate(assetPack, this.card.id)
+  }
+
+  /**
+   * The printed direction for a card that shows a plate. A bird that faces neither way gets both
+   * icons struck through rather than no icon, because the plate beside it does face some way.
+   */
+  get printedBeak(): { icons: string, neither: boolean } {
+    const icons = beakDirectionIcons(this.card['Beak direction'])
+    return { icons: icons || '[beak_pointing_left][beak_pointing_right]', neither: !icons }
   }
 
   displayName(card: BirdCard): string {
