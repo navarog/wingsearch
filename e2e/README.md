@@ -298,7 +298,8 @@ under one heading, a bar must be as wide as its number says, and what is only dr
 hidden from a screen reader. At the widths where the layout changes (320 to 760px on the phone,
 761 to 1536px on the desktop) nothing may reach past the sheet or lie on something else, the
 numbers under a ruler must stand apart, and on the phone every "i" and every outward link must
-be a finger's size with no two areas overlapping. One test starts a browser of its own with the
+be a finger's size with no two areas overlapping. An outward link must stand on the line of the
+text before it. One test starts a browser of its own with the
 reader's text size at 20 and at 24px (`--blink-settings=defaultFontSize`, which a page cannot
 set) and holds the same at 320, 360 and 390px. From the keyboard, Enter and Space on an "i" must
 open a dialog named after its statement with "Close" first, Tab must stay in it, the keys that

@@ -286,15 +286,21 @@
         }
     }
 
-    // A finger's size for a link that leaves the site. With large text on a narrow phone its words
-    // are longer than the line, and then they break; the mark stays beside the last of them.
+    // A finger's size for a link that leaves the site: room above and below its line, as much as
+    // makes its box 44px tall, and its words on the line of the text before them. With large text
+    // on a narrow phone its words are longer than the line, and then they break; the mark stays
+    // beside the last of them.
     .out {
         display: inline-flex;
         align-items: center;
         align-items: last baseline;
+        box-sizing: border-box;
         max-width: 100%;
         min-height: 44px;
-        vertical-align: middle;
+        // Half of what a line lacks to 44px; 8px for a browser that does not know the unit.
+        padding: 8px 0;
+        padding: max(0px, (44px - 1lh) / 2) 0;
+        vertical-align: baseline;
         white-space: normal;
 
         mat-icon {

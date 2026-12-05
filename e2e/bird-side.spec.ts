@@ -128,6 +128,19 @@ const layout = (page: Page, phone: boolean) => page.evaluate(phone => {
   for (const row of root.querySelectorAll('.namelist > li'))
     if (over(row.querySelector('.y').getBoundingClientRect(), row.querySelector('.nm').getBoundingClientRect())) wrong.push(`a year lies over its name: “${name(row)}”`)
 
+  // a link that leaves the site stands on the line of the text before it
+  const lines = (el: Element) => { const range = document.createRange(); range.selectNodeContents(el); return [...range.getClientRects()].filter(line => line.width > 0) }
+  for (const link of root.querySelectorAll<HTMLElement>('a.out')) {
+    const before = link.previousElementSibling
+    if (link.closest('dialog') || !link.getClientRects().length || !before) continue
+    const [text, own] = [lines(before.matches('a.out') ? before.querySelector('span') : before).pop(), lines(link.querySelector('span'))[0]]
+    // on one line: the link's box begins where the text ends, and the two share some height
+    const box = link.getBoundingClientRect()
+    const sameLine = text && own && box.left > text.right - 2 && Math.min(text.bottom, box.bottom) - Math.max(text.top, box.top) > 4
+    if (sameLine && Math.abs(text.bottom - own.bottom) > 1)
+      wrong.push(`the link “${name(link)}” stands ${Math.round(own.bottom - text.bottom)}px under the line of the text before it`)
+  }
+
   // every "i": whole, and clear of every other
   const buttons = [...root.querySelectorAll<HTMLElement>('button.i')]
   const rings = buttons.map(button => button.getBoundingClientRect())
