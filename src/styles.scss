@@ -287,6 +287,39 @@ html:has(.card-page-panel) {
     background-size: cover;
 }
 
+// The rules question dialog (src/app/ruling-finder). The pane is the overlay's, so it is sized here
+// and not in the component. It hangs from the top instead of sitting in the middle: its height
+// changes with every letter typed, and a centred pane would move the question box each time. The
+// auto margin is what holds it up; the overlay centres whatever space is left over.
+//
+// Two classes, because the CDK's own `.cdk-overlay-pane { max-height: 100% }` is injected after this
+// file and wins at equal specificity. Without the limit the dialog grew past the bottom of the
+// screen once the results were longer than it, with the page pinned behind it and nothing to scroll.
+// The limit is handed down by `max-height: inherit` to the component, whose results then scroll.
+.cdk-overlay-pane.ruling-finder-panel {
+    width: min(760px, calc(100vw - 32px));
+    max-height: 88vh;
+    margin-top: 6vh;
+    margin-bottom: auto;
+
+    // Opened from a link with a question in it, the dialog itself takes the focus, so that the
+    // results are not hidden under a phone's keyboard. It is the whole surface: a ring round it
+    // marks nothing, which is why Material's own dialogs have none either.
+    .cdk-dialog-container {
+        outline: 0;
+    }
+}
+
+// Below 600px it is the whole screen, like a page, as the card dialogs' pane is the whole width.
+@media screen and (max-width: 599px) {
+    .cdk-overlay-pane.ruling-finder-panel {
+        width: 100vw;
+        height: 100%;
+        max-height: none;
+        margin-top: 0;
+    }
+}
+
 .mat-mdc-dialog-content.detail-container {
     height: 100vh;
     max-height: unset;
