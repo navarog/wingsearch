@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing'
-import { ChangeDetectorRef, NO_ERRORS_SCHEMA } from '@angular/core'
+import { ChangeDetectorRef, Component, ElementRef, NO_ERRORS_SCHEMA } from '@angular/core'
 import { Router } from '@angular/router'
 import { NEVER } from 'rxjs'
 import { FormsModule, ReactiveFormsModule } from '@angular/forms'
@@ -18,6 +18,7 @@ import { TranslatePipe } from '../translate.pipe'
 import { MatDialog } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { SearchComponent } from './search.component'
+import { UnderstoodComponent } from './understood/understood.component'
 import { CookiesService } from '../cookies.service'
 import { AnalyticsService } from '../analytics.service'
 import { bonusCardSearch, changeAssetPack, changeLanguage, resetLanguage, search } from '../store/app.actions'
@@ -68,6 +69,9 @@ describe('SearchComponent', () => {
         { provide: ADDRESS_BAR, useValue: bar },
         { provide: Router, useValue: { events: NEVER } },
         { provide: ChangeDetectorRef, useValue: changeDetector },
+        // Not rendered, so there is no host element to inject: the component only looks in it for
+        // the chip to focus next.
+        { provide: ElementRef, useValue: new ElementRef(document.createElement('div')) },
       ],
     })
     store = TestBed.inject(MockStore)
@@ -204,6 +208,16 @@ describe('SearchComponent', () => {
       expect(component.selectedExpansions).toEqual(['core', 'european'])
       expect(component.language).toBe('de')
       expect(lastSearch()).toEqual({ ...component.query, type: search.type })
+    })
+
+    // A sentence in the address (store/sentence-search.ts): the form takes the text as it was typed and the
+    // chips that were removed from it, and no filter of the panel, because a sentence never sets one.
+    it('starts with the sentence it carries and the chips that were removed from it, and no filter set', () => {
+      open('?find=cheap%20wetland%20birds%20that%20tuck&plain=wetland')
+
+      expect(component.query).toEqual({ ...defaultQuery(), main: 'cheap wetland birds that tuck', asText: ['wetland'] })
+      expect(lastSearch()).toEqual({ ...component.query, type: search.type })
+      expect(bar.writes).toEqual([])
     })
 
     it('takes the bonus cards it names out of the ones on offer', () => {
@@ -456,7 +470,113 @@ describe('SearchComponent', () => {
       expect(cookies.deleteCookie).not.toHaveBeenCalled()
     })
   })
+
+  // The chips under the search box (see sentence-search.ts). Removing one never touches a filter of
+  // the form: it only tells the reducer to leave those words to the text search.
+  describe('a chip removed from a sentence', () => {
+    const type = (text: string) => {
+      component.query.main = text
+      component.onQueryChange()
+    }
+
+    beforeEach(() => open())
+
+    it('starts with no phrase turned back into text', () => {
+      expect(lastSearch().asText).toEqual([])
+    })
+
+    it('searches again with the chip\'s words as plain text, and the form as it was', () => {
+      type('cheap wetland birds that tuck')
+      const before = lastSearch()
+      component.readAsText('wetland', 1)
+
+      expect(lastSearch().asText).toEqual(['wetland'])
+      expect({ ...lastSearch(), asText: [] }).toEqual({ ...before, asText: [] })
+      expect(component.query.main).toBe('cheap wetland birds that tuck')
+    })
+
+    it('keeps it as text while its words are still in the box', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+      component.readAsText('cheap', 0)
+      type('cheap wetland birds that tuck cards')
+
+      expect(lastSearch().asText).toEqual(['wetland', 'cheap'])
+    })
+
+    it('forgets it once its words are edited away', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+      component.readAsText('cheap', 0)
+      type('cheap forest birds that tuck')
+
+      expect(lastSearch().asText).toEqual(['cheap'])
+    })
+
+    it('forgets all of them when the box is cleared', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+      type('')
+      type('wetland birds under 30cm')
+
+      expect(lastSearch().asText).toEqual([])
+    })
+
+    it('forgets them on Reset', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+      component.clearFilter()
+
+      expect(lastSearch().asText).toEqual([])
+      expect(lastSearch().main).toBe('')
+      expect(bar.search()).toBe('')
+    })
+
+    // The view in the address (ViewAddressService): the sentence is the search text, as it was typed, and
+    // a removed chip is a step of its own beside it.
+    it('writes the sentence to the address as it was typed, and nothing for the filters it was read as', () => {
+      type('Cheap wetland birds, that tuck')
+
+      expect(bar.search()).toBe('?find=Cheap%20wetland%20birds,%20that%20tuck')
+    })
+
+    it('writes a removed chip to the address as a step of its own, which Back undoes and Forward repeats', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+
+      expect(bar.entries).toEqual([
+        '', '?find=cheap%20wetland%20birds%20that%20tuck', '?find=cheap%20wetland%20birds%20that%20tuck&plain=wetland',
+      ])
+
+      bar.back()
+
+      expect(component.query.asText).toEqual([])
+      expect(lastSearch().asText).toEqual([])
+      expect(lastSearch().main).toBe('cheap wetland birds that tuck')
+
+      bar.forward()
+
+      expect(lastSearch().asText).toEqual(['wetland'])
+    })
+
+    it('takes a forgotten chip out of the address with the letter that took its words out of the box', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+      component.readAsText('cheap', 0)
+      type('cheap forest birds that tuck')
+
+      expect(bar.search()).toBe('?find=cheap%20forest%20birds%20that%20tuck&plain=cheap')
+    })
+  })
 })
+
+// What the page hands to the search form: the question of a first visit.
+@Component({
+  selector: 'app-page-with-question',
+  template: '<app-search class="with-question"><section class="handed-in">May we count your visit?</section></app-search>',
+  standalone: false,
+})
+class PageWithQuestionComponent {}
 
 // Rendered for real this time, because the keyboard handling lives in the template: the toggle is a
 // span with role="button", so Enter and Space both have to be wired up by hand.
@@ -473,8 +593,9 @@ describe('SearchComponent template', () => {
         MatChipsModule, MatExpansionModule, MatFormFieldModule, MatInputModule, MatIconModule,
         MatSelectModule, MatTooltipModule, NgxSliderModule,
       ],
-      declarations: [SearchComponent, TranslatePipe],
+      declarations: [SearchComponent, UnderstoodComponent, TranslatePipe, PageWithQuestionComponent],
       providers: [
+        TranslatePipe,
         provideMockStore({ initialState: { app: {
           activeBonusCards: [], bonusCards: [], translatedContent: {},
           displayedStats: { rulingCards: 0, fanArtCards: 255 },
@@ -766,6 +887,173 @@ describe('SearchComponent template', () => {
       keydown(clear, 'Enter')
 
       expect(document.activeElement).toBe(clear)
+    })
+  })
+
+  // The chips under the search box. The mock store stands in for the reducer: it says how the box was
+  // read, before and after a chip is removed.
+  describe('the chips of a sentence', () => {
+    const CHEAP = { words: 'cheap', label: [{ key: 'food cost' }, { text: '≤ 1' }] }
+    const WETLAND = { words: 'wetland', label: [{ key: 'Wetland' }] }
+    const reading = (chips: typeof CHEAP[]) => ({ app: {
+      activeBonusCards: [], bonusCards: [], translatedContent: {},
+      displayedStats: { rulingCards: 0, fanArtCards: 255 },
+      understood: chips && { chips, text: 'tuck', either: false, unused: '' },
+    } })
+    const chips = (): HTMLButtonElement[] => Array.from(fixture.nativeElement.querySelectorAll('button.understood-chip'))
+    const show = (understood: typeof CHEAP[]) => {
+      TestBed.inject(MockStore).setState(reading(understood))
+      fixture.detectChanges()
+    }
+    // Removes the chip at `index`; the store then answers with what is left.
+    const remove = async (index: number, left: typeof CHEAP[]) => {
+      chips()[index].focus()
+      chips()[index].click()
+      show(left)
+      await fixture.whenStable()
+    }
+
+    beforeEach(() => {
+      // Focus only moves in a document.
+      document.body.appendChild(fixture.nativeElement)
+      fixture.componentInstance.query.main = 'cheap wetland birds that tuck'
+    })
+
+    afterEach(() => fixture.nativeElement.remove())
+
+    it('are not there until the search is read as a sentence', () => {
+      expect(chips()).toEqual([])
+
+      show([CHEAP, WETLAND])
+
+      expect(chips().length).toBe(2)
+    })
+
+    // The page pulls the two links that follow the form up into the room the form keeps under its
+    // panel, and that room is the row's too. The page's stylesheet cannot see into the form, so the
+    // form says on itself whether its row shows anything, and the links follow it in the flow then.
+    it('are told of on the form itself, for as long as the row shows anything', () => {
+      const form: HTMLElement = fixture.nativeElement
+      expect(form.classList).not.toContain('with-chips')
+
+      show([CHEAP, WETLAND])
+      expect(form.classList).toContain('with-chips')
+      expect(form.querySelector('app-understood .understood')).toBeTruthy()
+
+      show(null)
+      expect(form.classList).not.toContain('with-chips')
+      expect(form.querySelector('app-understood .understood')).toBeNull()
+    })
+
+    it('are told of when the row holds no chip and only a note about the words', () => {
+      const form: HTMLElement = fixture.nativeElement
+      const note = (understood: { chips: typeof CHEAP[], text: string, either: boolean, unused: string }) => {
+        TestBed.inject(MockStore).setState({ app: { ...reading(null).app, understood } })
+        fixture.detectChanges()
+      }
+
+      note({ chips: [], text: 'white stork', either: false, unused: 'eggs' })
+      expect(form.classList).toContain('with-chips')
+      expect(form.querySelectorAll('app-understood .understood-note').length).toBe(2)
+
+      // A reading with nothing to say draws no row, and the form says nothing.
+      note({ chips: [], text: '', either: false, unused: '' })
+      expect(form.classList).not.toContain('with-chips')
+      expect(form.querySelector('app-understood .understood')).toBeNull()
+    })
+
+    it('sit outside the panel header, which is a button itself', () => {
+      show([CHEAP, WETLAND])
+
+      expect(chips()[0].closest('mat-expansion-panel-header')).toBeNull()
+      expect(chips()[0].closest('mat-expansion-panel')).toBeNull()
+    })
+
+    it('turn their words into plain text when removed', () => {
+      show([CHEAP, WETLAND])
+      chips()[1].click()
+
+      expect(fixture.componentInstance.query.asText).toEqual(['wetland'])
+    })
+
+    it('pass the focus to the chip that takes the removed one\'s place', async () => {
+      show([CHEAP, WETLAND])
+      await remove(0, [WETLAND])
+
+      expect(document.activeElement).toBe(chips()[0])
+    })
+
+    it('pass the focus to the chip before when the last one is removed', async () => {
+      show([CHEAP, WETLAND])
+      await remove(1, [CHEAP])
+
+      expect(document.activeElement).toBe(chips()[0])
+    })
+
+    it('pass the focus to the search box when none is left', async () => {
+      show([WETLAND])
+      await remove(0, null)
+
+      expect(chips()).toEqual([])
+      expect(document.activeElement).toBe(fixture.nativeElement.querySelector('mat-panel-title input'))
+    })
+
+    it('leave the search box alone when a finger removed the last one: a phone would open its keyboard', async () => {
+      show([WETLAND])
+      chips()[0].focus()
+      chips()[0].dispatchEvent(new PointerEvent('pointerdown', { pointerType: 'touch', bubbles: true }))
+      chips()[0].click()
+      show(null)
+      await fixture.whenStable()
+
+      expect(chips()).toEqual([])
+      expect(fixture.componentInstance.query.asText).toEqual(['wetland'])
+      expect(document.activeElement).not.toBe(fixture.nativeElement.querySelector('mat-panel-title input'))
+    })
+
+    it('still pass the focus to the next chip after a tap', async () => {
+      show([CHEAP, WETLAND])
+      chips()[0].focus()
+      chips()[0].dispatchEvent(new PointerEvent('pointerdown', { pointerType: 'touch', bubbles: true }))
+      chips()[0].click()
+      show([WETLAND])
+      await fixture.whenStable()
+
+      expect(document.activeElement).toBe(chips()[0])
+    })
+  })
+
+  // On a first visit the page hands the form its question about counting the visit. Laid out by the
+  // page it stood over the right end of the row of chips and took the clicks meant for a chip there.
+  // The form gives both their place under the panel, so they have to be children of one box, in the
+  // order they are read in: the row, then the question.
+  describe('what the page hands to the form', () => {
+    let page: ComponentFixture<PageWithQuestionComponent>
+    let below: HTMLElement
+
+    beforeEach(() => {
+      page = TestBed.createComponent(PageWithQuestionComponent)
+      page.detectChanges()
+      below = page.nativeElement.querySelector('.search-area > .below-panel')
+    })
+
+    it('stands under the panel, in one box with the row of chips and after it', () => {
+      expect(below).toBeTruthy()
+      expect(Array.from(below.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood', 'section'])
+      expect(below.previousElementSibling.tagName.toLowerCase()).toBe('mat-expansion-panel')
+    })
+
+    it('is outside the panel and its header, which is a button itself', () => {
+      const handedIn = page.nativeElement.querySelector('.handed-in')
+
+      expect(handedIn.closest('mat-expansion-panel')).toBeNull()
+      expect(handedIn.closest('mat-expansion-panel-header')).toBeNull()
+    })
+
+    it('leaves the box holding only the row when the page hands in nothing', () => {
+      const own: HTMLElement = fixture.nativeElement.querySelector('.search-area > .below-panel')
+
+      expect(Array.from(own.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood'])
     })
   })
 })
