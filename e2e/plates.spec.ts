@@ -1139,8 +1139,9 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
       `${name}: where the press at ${place(at)} landed`).toMatchObject({ own: true })
     checked.pressed++
     // The mouse goes on, as a visitor's does. Left on Reset or on the Fan Art toggle it keeps
-    // their tooltip up, and Reset's is drawn over the "Bird display" field (known, and another
-    // matter than the question: the tooltip goes when the mouse does).
+    // their tooltip up. With Reset at the lower edge of the window its tooltip has no room under
+    // it and is drawn above it, over the "Bird display" field, where it takes the field's presses
+    // (known, and another matter than the question: the tooltip goes when the mouse does).
     if (!hasTouch) {
       await page.mouse.move(0, 0)
       await expect(page.locator('mat-tooltip-component')).toHaveCount(0)

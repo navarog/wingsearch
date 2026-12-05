@@ -428,7 +428,10 @@ so nothing done to the question's place in the page can lay it over them;
 there the walk guards against whatever is put into that layer after them.
 After a press with the mouse the test moves the mouse away:
 left on Reset it keeps Reset's tooltip up,
-and that tooltip is drawn over the "Bird display" field and takes a press at the field's middle (known, and not mended).
+and with Reset at the lower edge of the window that tooltip has no room under it,
+is drawn above it,
+over the "Bird display" field,
+and takes a press at the field's middle (known, and not mended).
 With `E2E_PICTURES=<folder>` the walk leaves a picture of each of its states in that folder.
 
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address.
