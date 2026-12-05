@@ -21,8 +21,8 @@ import { crc32, deflateSync } from 'node:zlib'
 import { NO_SANDBOX, run } from '../scripts/bird-art/bird-art.mjs'
 import { ASKED_SHAPE, WINDOWS, clearZone, onPicture, shownPart } from '../scripts/bird-art/card-window.mjs'
 import {
-  LABELS, LICENCES, NAME_MAX, LINK_MAX, Refusal, STATEMENTS, checkDate, checkLink, checkName, findCard, loadCards, parseIssueBody, show,
-  uploads,
+  LABELS, LICENCES, NAME_MAX, LINK_MAX, NOT_ASKED_ANY_MORE, Refusal, STATEMENTS, checkDate, checkLink, checkName, findCard, loadCards,
+  parseIssueBody, show, uploads,
 } from '../scripts/bird-art/form.mjs'
 import {
   ABOUT, PACK_DIR, RECORD_FILE, RECORD_LICENCES, addPicture, changeCredit, checkPack, pictureFile, readRecords, sha256, writeRecords,
@@ -133,7 +133,6 @@ function issueBody(changes = {}) {
     bird: 'Acorn Woodpecker (Melanerpes formicivorus)',
     card: '_No response_',
     picture: `![picture.png](${UPLOADED})`,
-    how: 'Watercolour on paper, scanned. From my own photos.',
     name: 'Jane Example',
     link: '_No response_',
     licence: Object.keys(LICENCES)[0],
@@ -209,6 +208,18 @@ test('where a document says what "Wingsearch only" allows, it says no more than 
     assert.doesNotMatch(words, /nobody else (?:may|can) use|lets nobody else|use it at all|does not change that/i, where)
     assert.match(words, /GitHub/, `${where} names GitHub`)
     assert.match(words, /\bfork/, `${where} names the fork`)
+  }
+  // GitHub's own grant holds for everything that is put on GitHub, whichever choice was made. The
+  // two documents an artist and a maintainer read quote it, in the words of GitHub's Terms of
+  // Service, section D.4, as they stood in a copy of 4 December 2026.
+  const grant = '"You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content '
+    + 'as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, '
+    + 'developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates."'
+  for (const where of ['CONTRIBUTING.md, "Sending your own picture"', 'the tool\'s README, "The two licences"']) {
+    const words = said[where].replace(/\s+/g, ' ')
+    assert.ok(words.includes(grant), `${where} quotes GitHub's own grant word for word`)
+    assert.match(words, /\bD\.4\b/, `${where} says where the words stand`)
+    assert.match(words, /4 December 2026/, `${where} says when they were read`)
   }
 })
 
@@ -397,8 +408,7 @@ test('remove takes the picture and its record out in one step, and rename change
 
 test('the answers are read from the issue\'s text as the form writes it', () => {
   assert.deepEqual(parseIssueBody(issueBody()), {
-    bird: 'Acorn Woodpecker (Melanerpes formicivorus)', pictures: [UPLOADED],
-    how: 'Watercolour on paper, scanned. From my own photos.', name: 'Jane Example', link: '', licence: 'CC-BY-4.0', ticked: 3,
+    bird: 'Acorn Woodpecker (Melanerpes formicivorus)', pictures: [UPLOADED], name: 'Jane Example', link: '', licence: 'CC-BY-4.0', ticked: 3,
   })
   const other = parseIssueBody(issueBody({ answers: { licence: Object.keys(LICENCES)[1], link: 'https://example.org/jane' } }).replace(/\n/g, '\r\n'))
   assert.equal(other.licence, 'Wingsearch-only')
@@ -408,8 +418,47 @@ test('the answers are read from the issue\'s text as the form writes it', () => 
   assert.deepEqual(RECORD_LICENCES, Object.values(LICENCES))
   // A ticked box is read with a small x as well.
   assert.equal(parseIssueBody(issueBody().replaceAll('- [X]', '- [x]')).ticked, 3)
-  // The notes on how it was made are the artist's to leave out.
-  assert.equal(parseIssueBody(issueBody({ answers: { how: '_No response_' } })).how, '')
+})
+
+test('a heading and a box are read blind to which apostrophe is written, and to nothing else', () => {
+  // The form's file has the straight apostrophe. An editor, a keyboard or GitHub may write the typographic one.
+  const straight = issueBody({ answers: { card: '2' } })
+  assert.equal(straight.match(/'/g).length, 2, 'one in a heading ("bird\'s") and one in a box ("I\'m 13 or over")')
+  const curly = straight.replaceAll('\'', '\u2019')
+  assert.deepEqual(parseIssueBody(curly), parseIssueBody(straight))
+  // One of the two changed and the other left.
+  assert.deepEqual(parseIssueBody(straight.replace('bird\'s', 'bird\u2019s')), parseIssueBody(straight))
+  assert.deepEqual(parseIssueBody(straight.replace('I\'m', 'I\u2019m')), parseIssueBody(straight))
+  // A box that is not ticked is named as the form has it.
+  refuses(() => parseIssueBody(issueBody({ unticked: [2] }).replaceAll('\'', '\u2019')), /^This box is not ticked: "I'm 13 or over"\./)
+  // Nothing else is the same as an apostrophe: another quotation mark, a grave accent, a letter, or none at all.
+  for (const other of ['\u2018', '\u02bc', '`', '\u00b4', '"', '']) {
+    refuses(() => parseIssueBody(straight.replace('bird\'s', `bird${other}s`)), /has no heading "Number of the bird's page on Wingsearch"/)
+    refuses(() => parseIssueBody(straight.replace('I\'m', `I${other}m`)), /are not the form's 3, word for word/)
+  }
+  // And an answer is kept as it was typed, whichever apostrophe it holds.
+  assert.equal(parseIssueBody(issueBody({ answers: { name: 'Jane O\u2019Example' } })).name, 'Jane O\u2019Example')
+})
+
+test('an issue that still carries a heading the form no longer has is read like any other, and nothing under that heading is read', () => {
+  const [old] = NOT_ASKED_ANY_MORE
+  assert.ok(!Object.values(LABELS).includes(old), 'the form has no field of that name')
+  const plain = parseIssueBody(issueBody())
+  const other = UPLOADED.replace('1b9d', '2c8e')
+  const under = `### ${old}\n\nOn paper.\n\n![more](${other})\n`
+  // Where the form had it, after the picture: its words and its file are not the picture's.
+  const was = issueBody().replace('### Name to show with the picture', `${under}\n### Name to show with the picture`)
+  assert.ok(was.includes(under))
+  assert.deepEqual(parseIssueBody(was), plain)
+  assert.deepEqual(parseIssueBody(was).pictures, [UPLOADED])
+  // Anywhere else, left empty, or twice: the same.
+  assert.deepEqual(parseIssueBody(issueBody() + '\n' + under), plain)
+  assert.deepEqual(parseIssueBody(`### ${old}\n\n_No response_\n\n` + issueBody()), plain)
+  assert.deepEqual(parseIssueBody(was + '\n' + under), plain)
+  // It hides nothing that is asked: a heading of the form under it is still a heading, and is counted.
+  refuses(() => parseIssueBody(was.replace('On paper.', 'On paper.\n\n### Licence\n\n' + Object.keys(LICENCES)[1])), /has the heading "Licence" 2 times/)
+  // Without the rule the old heading's file would be a second picture of the issue.
+  assert.deepEqual(parseIssueBody(was.replace(`### ${old}`, '### My notes')).pictures, [UPLOADED, other])
 })
 
 test('the card\'s number is read as a number or as the address of the card\'s page, and is not a reason to refuse', () => {
@@ -478,12 +527,10 @@ test('a missing tick, a missing or another licence, or a changed box is refused,
 })
 
 test('an answer cannot pass itself off as another field', () => {
-  // A heading of the form inside the free text, with a licence or ticks of its own under it.
+  // A heading of the form inside the free text of the picture's box, with a licence or ticks of its own under it.
   const smuggled = 'Ink.\n\n### Licence\n\n' + Object.keys(LICENCES)[1]
-  refuses(() => parseIssueBody(issueBody({ answers: { how: smuggled } })), /has the heading "Licence" 2 times/)
+  refuses(() => parseIssueBody(issueBody({ answers: { picture: smuggled } })), /has the heading "Licence" 2 times/)
   const ticks = 'Ink.\n\n### Your statements\n\n' + STATEMENTS.map(statement => `- [X] ${statement}`).join('\n')
-  refuses(() => parseIssueBody(issueBody({ answers: { how: ticks }, unticked: [1] })), /has the heading "Your statements" 2 times/)
-  // The picture's box is free text as well.
   refuses(() => parseIssueBody(issueBody({ answers: { picture: `![bird](${UPLOADED})\n\n### Name to show with the picture\n\nSomeone Else` } })),
     /has the heading "Name to show with the picture" 2 times/)
   refuses(() => parseIssueBody(issueBody({ answers: { picture: ticks }, unticked: [1] })), /has the heading "Your statements" 2 times/)
@@ -497,7 +544,7 @@ test('an answer cannot pass itself off as another field', () => {
   refuses(() => parseIssueBody('x'.repeat(100_001)), /longer than 100000 bytes/)
   refuses(() => parseIssueBody('Please add my picture, I allow it.'), /has no heading/)
   // Other headings in the free text are the artist's own and change nothing.
-  assert.equal(parseIssueBody(issueBody({ answers: { how: '### My tools\n\nInk.\n\n#### Licence\n\nnone' } })).licence, 'CC-BY-4.0')
+  assert.equal(parseIssueBody(issueBody({ answers: { picture: `![bird](${UPLOADED})\n\n### My tools\n\nInk.\n\n#### Licence\n\nnone` } })).licence, 'CC-BY-4.0')
 })
 
 // ---------------------------------------------------------------------------------------------
@@ -757,8 +804,8 @@ test('what the file carries besides the picture is read, and a mark of an AI too
   assert.deepEqual(inspect(jpegHeader(900, 1350, [[0xfe, 'made with Firefly']]), 'bird.jpg').aiMarks, ['Adobe Firefly'])
   assert.deepEqual(inspect(jpegHeader(900, 1350, [[0xeb, 'JP\0\0c2pa']]), 'bird.jpg').carries, ['content credentials (C2PA)'])
 
-  // Content credentials are where a tool that signs its pictures says how they were made. They
-  // are read in a PNG as they are in a JPEG.
+  // Content credentials are where a tool that signs its pictures names itself. They are read in
+  // a PNG as they are in a JPEG.
   const signed = 'jumb\0c2pa.assertions digitalSourceType: http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia softwareAgent: OpenAI'
   const marks = ['the IPTC source type "trainedAlgorithmicMedia" (made or changed by an AI model)', 'an OpenAI tool']
   for (const found of [carries([['caBX', signed]]), inspect(jpegHeader(900, 1350, [[0xeb, 'JP\0\0' + signed]]), 'bird.jpg')]) {

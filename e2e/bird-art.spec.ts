@@ -114,7 +114,7 @@ const packProblems = (checkout: string): string[] => beside(`
   console.log(JSON.stringify(checkPack(process.argv[1])))`, checkout)
 
 interface Answers {
-  bird?: string, card?: string, picture?: string, how?: string, name?: string, link?: string, licence?: string, statements?: string
+  bird?: string, card?: string, picture?: string, name?: string, link?: string, licence?: string, statements?: string
 }
 
 /** The address GitHub gives a file that was dragged into a text box of an issue; the script prints it and never asks for it. */
@@ -126,7 +126,6 @@ function issue(place: Place, answers: Answers = {}, unticked: number[] = []) {
     bird: 'Acorn Woodpecker (Melanerpes formicivorus)',
     card: '_No response_',
     picture: `![picture](${UPLOADED})`,
-    how: 'Gouache on paper, from my own photos.',
     name: 'Jane Example',
     link: '_No response_',
     licence: SCRIPT.licences[0],
@@ -254,12 +253,11 @@ test.describe('the commands, on pictures the test draws', () => {
       })
       expect(row(checked, 4)).toEqual({ verdict: 'pass', text: 'the site has no picture to compare with' })
       expect(row(checked, 5)).toEqual({
-        verdict: 'pass', text: 'no mark of an AI tool, which proves nothing; the file carries nothing but the picture',
+        verdict: 'pass', text: 'no mark of an AI tool, which settles nothing; the file carries nothing but the picture',
       })
       expect(row(checked, 10)).toEqual({
         verdict: 'pass',
-        text: 'CC-BY-4.0; 3 boxes ticked; name "Jane Example" (12 characters); no link; '
-          + `picture in the issue "${UPLOADED}"; notes on how it was made (37 characters)`,
+        text: `CC-BY-4.0; 3 boxes ticked; name "Jane Example" (12 characters); no link; picture in the issue "${UPLOADED}"`,
       })
       expect(checked.out).toContain('Nothing failed.\nFor the eye: row 3.')
       expect(changed(before, files(place.checkout)), 'a check writes nothing').toEqual([])
@@ -294,10 +292,8 @@ test.describe('the commands, on pictures the test draws', () => {
   test('a shape on a transparent ground is kept as it was sent, and a record without --date takes today and says so', async ({ page }) => {
     await inPlace(async place => {
       const picture = await draw(page, place, 'avocet.png')
-      // The form's second licence, the card's number as a link fills it in, and no notes.
-      const body = issue(place, {
-        bird: 'American Avocet', card: '3', link: 'https://example.org/jane', licence: SCRIPT.licences[1], how: '_No response_',
-      })
+      // The form's second licence, and the card's number as a link fills it in.
+      const body = issue(place, { bird: 'American Avocet', card: '3', link: 'https://example.org/jane', licence: SCRIPT.licences[1] })
       const today = [new Date().toISOString().slice(0, 10)]
       const imported = await bring(place, picture, 3, body)
       today.push(new Date().toISOString().slice(0, 10))
@@ -307,7 +303,7 @@ test.describe('the commands, on pictures the test draws', () => {
       expect(row(imported, 10)).toEqual({
         verdict: 'pass',
         text: 'Wingsearch-only; 3 boxes ticked; name "Jane Example" (12 characters); link "https://example.org/jane"; '
-          + `picture in the issue "${UPLOADED}"; no notes on how it was made`,
+          + `picture in the issue "${UPLOADED}"`,
       })
       expect(imported.out).toContain('Nothing failed.\n')
       expect(imported.out).not.toContain('For the eye')
@@ -567,7 +563,7 @@ test.describe('the commands, on pictures the test draws', () => {
       expect(carrying.code).toBe(0)
       expect(row(carrying, 5)).toEqual({
         verdict: 'pass',
-        text: 'no mark of an AI tool, which proves nothing; the file carries PNG text "Software", PNG text "Comment", Exif, '
+        text: 'no mark of an AI tool, which settles nothing; the file carries PNG text "Software", PNG text "Comment", Exif, '
           + 'PNG text "XML:com.adobe.xmp"; it names krita',
       })
       const stored = readFileSync(join(place.checkout, PACK, '2.webp'))
@@ -603,7 +599,7 @@ test.describe('the commands, on pictures the test draws', () => {
       const marked = await bring(place, join(place.inbox, 'marked.png'), 10, redstart)
       expect(marked.code).toBe(1)
       expect(row(marked, 5)).toEqual({
-        verdict: 'FAIL', text: expect.stringMatching(/^the file names the settings of an image generator \(steps, sampler, seed\): ask how the picture was made/),
+        verdict: 'FAIL', text: expect.stringMatching(/^the file names the settings of an image generator \(steps, sampler, seed\): for the maintainer's look \(/),
       })
       expect(marked.out).toContain('Failed: row 5. Nothing was written.')
       expect(changed(before, files(place.checkout))).toEqual([])
@@ -646,7 +642,7 @@ test.describe('the commands, on pictures the test draws', () => {
         return path
       }
       const complete = {
-        bird: 'Acorn Woodpecker', card: '2', picture: `![woodpecker.png](${UPLOADED})`, how: 'Gouache on paper, scanned.',
+        bird: 'Acorn Woodpecker', card: '2', picture: `![woodpecker.png](${UPLOADED})`,
         name: 'Jane Example', link: 'https://example.org/jane', licence: SCRIPT.licences[1], statements: [true, true, true],
       }
       const before = files(place.checkout)
@@ -658,9 +654,13 @@ test.describe('the commands, on pictures the test draws', () => {
       expect(row(reviewed, 10)).toEqual({
         verdict: 'pass',
         text: 'Wingsearch-only; 3 boxes ticked; name "Jane Example" (12 characters); link "https://example.org/jane"; '
-          + `picture in the issue "${UPLOADED}"; notes on how it was made (26 characters)`,
+          + `picture in the issue "${UPLOADED}"`,
       })
       expect(reviewed.out).toContain('Nothing failed.\n')
+      // The same issue written with the typographic apostrophe, in the heading and in the box that hold one, is the same issue.
+      const curly = await check(place, picture, made(complete, text => text.replaceAll('\'', '\u2019')))
+      expect([curly.err, curly.code]).toEqual(['', 0])
+      expect(row(curly, 10)).toEqual(row(reviewed, 10))
 
       // Refused in a sentence that can be quoted in the issue, before the picture is opened.
       const open = await check(place, picture, made({ ...complete, statements: [true, false, true] }))
@@ -732,7 +732,7 @@ test.describe('the commands, on pictures the test draws', () => {
         [{ licence: 'CC BY-NC 4.0' }, /The licence is not one of the two the form offers: "CC BY-NC 4\.0"/],
         [{ licence: 'CC0 1.0 (public domain)' }, /The licence is not one of the two the form offers/],
         [{ licence: '_No response_' }, /No licence is chosen/],
-        [{ how: `Ink.\n\n### Licence\n\n${SCRIPT.licences[0]}` }, /has the heading "Licence" 2 times/],
+        [{ picture: `![picture](${UPLOADED})\n\nInk.\n\n### Licence\n\n${SCRIPT.licences[0]}` }, /has the heading "Licence" 2 times/],
         [{ picture: `![picture](${UPLOADED})\n\n### Name to show with the picture\n\nSomeone Else` }, /has the heading "Name to show with the picture" 2 times/],
         // The form's card number is another bird than the form's name: 2 is the Acorn Woodpecker.
         [{ card: '2' }, /the form's card number says card 2, Acorn Woodpecker .* They must be the same card/],

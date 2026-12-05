@@ -28,7 +28,7 @@ import { fileURLToPath } from 'node:url'
 import { crc32, deflateSync } from 'node:zlib'
 import { run } from '../scripts/bird-art/bird-art.mjs'
 import * as script from '../scripts/bird-art/form.mjs'
-import { FIELDS, LABELS, LICENCES, NAME_MAX, Refusal, STATEMENTS, parseIssueBody } from '../scripts/bird-art/form.mjs'
+import { FIELDS, LABELS, LICENCES, NAME_MAX, NOT_ASKED_ANY_MORE, Refusal, STATEMENTS, parseIssueBody } from '../scripts/bird-art/form.mjs'
 import {
   FORM_FILE, FormFault, configProblems, contractProblems, fieldsOf, issueText, readForm, readYaml, reference, schemaProblems,
 } from '../scripts/bird-art/issue-form.mjs'
@@ -368,14 +368,74 @@ test('the tool\'s files and the form name no document that is not in the reposit
 test('what must be filled in is the bird, the picture, the name, the licence and the three boxes, and nothing else', () => {
   const required = Object.entries(fieldsOf(form)).filter(([, one]) => one.required).map(([id]) => id)
   assert.deepEqual(required, ['bird', 'picture', 'name', 'licence', 'statements'])
-  assert.deepEqual(Object.keys(fieldsOf(form)), ['bird', 'card', 'picture', 'how', 'name', 'link', 'licence', 'statements'])
+  assert.deepEqual(Object.keys(fieldsOf(form)), ['bird', 'card', 'picture', 'name', 'link', 'licence', 'statements'])
+})
+
+/** Words with which an artist is asked for more than the three statements, or a maintainer is told to ask. */
+const ASKS_FOR_MORE = new RegExp([
+  '\\bsketch(?:es)?\\b', 'progress\\b', 'earlier (?:stage|state|version)', '\\bstages?\\b', 'time-?lapse', '\\bproofs?\\b', '\\bprov(?:e|es|ed|ing)\\b',
+  '\\bevidence\\b', 'explain(?:s|ed)? (?:the|a|its|their) mark', 'reason to ask',
+  'how (?:did |do )?(?:you|they|the artist|it|the picture|a picture|pictures|the file) (?:was |were |is |are )?(?:made?|make|drew|drawn|painted)',
+].join('|'), 'i')
+
+test('on whether a picture is the artist\'s own and made by hand, the three ticked statements are all that is asked', () => {
+  // The owner's ruling: the artist ticks the boxes and the judging is the maintainer's. So the form has
+  // no field for it, and no sentence of the form, of CONTRIBUTING.md, of the README or of the tool's
+  // files asks an artist for more, or tells the maintainer to ask.
+  assert.deepEqual(form.body.filter(element => element.type === 'textarea').map(element => element.id), ['picture'], 'one text box: the picture\'s')
+  assert.ok(!Object.keys(FIELDS).includes('how'))
+  const text = file => readFileSync(join(root, file), 'utf8')
+  const folder = join('scripts', 'bird-art')
+  const read = {
+    [FORM_FILE]: text(FORM_FILE),
+    'CONTRIBUTING.md': text('CONTRIBUTING.md'),
+    'README.md': text('README.md'),
+    'CLAUDE.md, "Bird art sent by players"': text('CLAUDE.md').split(/^### Bird art sent by players$/m)[1]?.split(/^## /m)[0] ?? '',
+    // The other two files of tests, for the texts they expect of the tool.
+    'test/bird-art.test.mjs': text(join('test', 'bird-art.test.mjs')),
+    'e2e/bird-art.spec.ts': text(join('e2e', 'bird-art.spec.ts')),
+    ...Object.fromEntries(readdirSync(join(root, folder)).map(file => [join(folder, file), text(join(folder, file))])),
+  }
+  assert.ok(Object.keys(read).length >= 15)
+  // The one place that names what is no longer asked is the script's list of headings it reads over.
+  const reader = join(folder, 'form.mjs')
+  for (const heading of NOT_ASKED_ANY_MORE) {
+    assert.match(heading, ASKS_FOR_MORE, heading)
+    assert.equal(read[reader].split(heading).length, 2, `${reader} names "${heading}" once`)
+    read[reader] = read[reader].replace(heading, '')
+  }
+  for (const [where, words] of Object.entries(read)) {
+    assert.ok(words.length > 100, where)
+    const found = words.replace(/\s+/g, ' ').match(new RegExp(`.{0,40}(?:${ASKS_FOR_MORE.source}).{0,40}`, 'i'))
+    assert.equal(found?.[0], undefined, where)
+  }
+  // The pattern finds the sentences the form and the documents had.
+  for (const had of [
+    'a photo of the work in progress if you have one', 'a few words on how you made it, if you like', 'ask how the picture was made',
+    'the artist\'s notes on how the picture was made', 'A mark is a reason to ask; no mark proves nothing', 'when the artist has explained the mark',
+    'a sketch of an earlier stage', 'any proof',
+  ]) assert.match(had, ASKS_FOR_MORE, had)
+  // And not the words that are about something else: the kinds of JPEG, a program's name, the site's own pack.
+  for (const other of ['a progressive picture', 'sketchbook', 'hand-drawn pictures', 'approved', 'improve the Service']) assert.doesNotMatch(other, ASKS_FOR_MORE, other)
+})
+
+test('the documents quote no label that the form had before', () => {
+  // A label is quoted across a line break as well, so the lines are joined before they are searched.
+  const folder = join(root, 'scripts', 'bird-art')
+  const files = [...readdirSync(folder).map(file => join(folder, file)), join(root, FORM_FILE), join(root, 'CONTRIBUTING.md'), join(root, 'CLAUDE.md'),
+    join(root, 'e2e', 'README.md'), join(root, 'e2e', 'bird-art.spec.ts')]
+  for (const file of files) {
+    const words = readFileSync(file, 'utf8').replace(/\s+/g, ' ')
+    for (const old of ['Card number on Wingsearch', 'Name to credit']) assert.ok(!words.includes(old), `${file.slice(root.length)} quotes "${old}"`)
+  }
+  assert.ok('The form\'s own "Card\nnumber on Wingsearch" is read the same way'.replace(/\s+/g, ' ').includes('Card number on Wingsearch'))
 })
 
 test('the picture goes into a text box that takes files, and its words name the files the script takes', () => {
   const picture = field(form, 'picture')
   assert.equal(picture.type, 'textarea')
   // GitHub: with `render`, "the text area will not expand for file attachments".
-  for (const id of ['picture', 'how']) assert.equal(field(form, id).attributes.render, undefined, `${id} takes files`)
+  assert.equal(picture.attributes.render, undefined, 'the box takes files')
   const words = picture.attributes.description
   assert.match(words, /goes into this text box/)
   assert.match(words, /PNG or JPEG/)
@@ -428,7 +488,7 @@ test('the top of the form says what happens next, what the picture must be, and 
   assert.doesNotMatch(JSON.stringify(form), /\b(?:within|days?|weeks?|hours?|soon|quickly|shortly)\b/i)
   // The only other markdown is this one: everything else takes an answer.
   assert.deepEqual(form.body.map(element => element.type),
-    ['markdown', 'input', 'input', 'textarea', 'textarea', 'input', 'input', 'dropdown', 'checkboxes'])
+    ['markdown', 'input', 'input', 'textarea', 'input', 'input', 'dropdown', 'checkboxes'])
 })
 
 test('the form links to the site\'s own repository and to the licence\'s deed, and to nothing else', () => {
@@ -467,9 +527,12 @@ test('a change on the form\'s side alone is found', () => {
     'a field added': [f => f.body.splice(5, 0, { type: 'input', id: 'email', attributes: { label: 'Your email' } }),
       /the form has a field `email` \("Your email"\) that the script does not read/],
     'a field added without an id': [f => f.body.push({ type: 'textarea', attributes: { label: 'Anything else?' } }),
-      /the form has a field `\(the field without an id, 9\)` \("Anything else\?"\) that the script does not read/],
-    'a field taken out': [f => f.body.splice(f.body.indexOf(field(f, 'how')), 1),
-      /the script reads a field `how` \("How did you make it\?"\) that the form does not have/],
+      /the form has a field `\(the field without an id, 8\)` \("Anything else\?"\) that the script does not read/],
+    'a field taken out': [f => f.body.splice(f.body.indexOf(field(f, 'link')), 1),
+      /the script reads a field `link` \("Link for your name"\) that the form does not have/],
+    'the text box that was taken out put back': [f => f.body.splice(f.body.indexOf(field(f, 'name')), 0,
+      { type: 'textarea', id: 'how', attributes: { label: NOT_ASKED_ANY_MORE[0] }, validations: { required: false } }),
+    /the form has a field `how` \(".*"\) that the script does not read/],
     'an id renamed': [f => { field(f, 'card').id = 'card-id' }, /the script reads a field `card` .* that the form does not have/],
     'two fields in the other order': [f => {
       const [at, to] = [f.body.indexOf(field(f, 'name')), f.body.indexOf(field(f, 'link'))]
@@ -502,12 +565,14 @@ test('a change on the script\'s side alone is found', () => {
     'a heading renamed': [s => { s.FIELDS.name.label = 'Credit' }, /the field `name` has the label "Name to show with the picture" in the form and "Credit" in the script/],
     'a field added': [s => { s.FIELDS.email = { label: 'Your email', type: 'input', required: false } },
       /the script reads a field `email` \("Your email"\) that the form does not have/],
-    'a field taken out': [s => delete s.FIELDS.how, /the form has a field `how` \("How did you make it\?"\) that the script does not read/],
+    'a field taken out': [s => delete s.FIELDS.link, /the form has a field `link` \("Link for your name"\) that the script does not read/],
+    'the text box that was taken out put back': [s => { s.FIELDS.how = { label: NOT_ASKED_ANY_MORE[0], type: 'textarea', required: false } },
+      /the script reads a field `how` \(".*"\) that the form does not have/],
     'two fields in the other order': [s => {
       const { name, link, ...rest } = s.FIELDS
       s.FIELDS = { link, name, ...rest }
     }, /the form has its fields in the order .*name, link.*, and the script reads them in the order link, name/],
-    'a kind changed': [s => { s.FIELDS.how.type = 'input' }, /the field `how` is textarea in the form and input in the script/],
+    'a kind changed': [s => { s.FIELDS.link.type = 'textarea' }, /the field `link` is input in the form and textarea in the script/],
     'the card required': [s => { s.FIELDS.card.required = true }, /the field `card` can be left empty in the form, and the script reads it as one that must be/],
     'a licence reworded': [s => { s.LICENCES = { 'CC BY 4.0': 'CC-BY-4.0', [Object.keys(LICENCES)[1]]: 'Wingsearch-only' } }, /and the script takes \["CC BY 4\.0",/],
     'a licence taken out': [s => { s.LICENCES = { [Object.keys(LICENCES)[0]]: 'CC-BY-4.0' } }, /the form offers the licences/],
@@ -533,7 +598,6 @@ const COMPLETE = {
   bird: 'Acorn Woodpecker',
   card: '2',
   picture: `![acorn-woodpecker.png](${UPLOADED})`,
-  how: 'Gouache on paper, scanned.',
   name: 'Jane Example',
   link: 'https://example.org/jane',
   licence: Object.keys(LICENCES)[1],
@@ -544,15 +608,12 @@ const refuses = (work, says) => assert.throws(work, error => error instanceof Re
 
 test('an issue as the form makes it is read by the script, field for field', () => {
   assert.deepEqual(parseIssueBody(issueText(form, COMPLETE)), {
-    bird: 'Acorn Woodpecker', card: 2, pictures: [UPLOADED], how: 'Gouache on paper, scanned.', name: 'Jane Example',
-    link: 'https://example.org/jane', licence: 'Wingsearch-only', ticked: 3,
+    bird: 'Acorn Woodpecker', card: 2, pictures: [UPLOADED], name: 'Jane Example', link: 'https://example.org/jane', licence: 'Wingsearch-only', ticked: 3,
   })
   // What may be left empty is left empty: GitHub writes "_No response_" there.
   const least = issueText(form, { bird: 'Acorn Woodpecker', picture: COMPLETE.picture, name: 'Jane Example', licence: Object.keys(LICENCES)[0], statements: [true, true, true] })
-  assert.equal(least.match(/^_No response_$/gm).length, 3)
-  assert.deepEqual(parseIssueBody(least), {
-    bird: 'Acorn Woodpecker', pictures: [UPLOADED], how: '', name: 'Jane Example', link: '', licence: 'CC-BY-4.0', ticked: 3,
-  })
+  assert.equal(least.match(/^_No response_$/gm).length, 2)
+  assert.deepEqual(parseIssueBody(least), { bird: 'Acorn Woodpecker', pictures: [UPLOADED], name: 'Jane Example', link: '', licence: 'CC-BY-4.0', ticked: 3 })
   // The headings of the text are the form's labels, in the form's order, and the script's.
   assert.deepEqual(least.match(/^### .*$/gm), Object.values(LABELS).map(label => `### ${label}`))
 })
@@ -567,7 +628,7 @@ test('an issue without all three boxes, without a licence, or changed by hand is
   const text = issueText(form, COMPLETE)
   // By hand: a heading renamed or taken out, a box reworded, a licence typed in, two fields put the other way round, another text altogether.
   refuses(() => parseIssueBody(text.replace('### Name to show with the picture', '### Credit')), /has no heading "Name to show with the picture": it was not made with the form, or it was changed/)
-  refuses(() => parseIssueBody(text.replace(/### How did you make it\?\n\n.*\n\n/, '')), /has no heading "How did you make it\?"/)
+  refuses(() => parseIssueBody(text.replace(/### Link for your name\n\n.*\n\n/, '')), /has no heading "Link for your name"/)
   refuses(() => parseIssueBody(text.replace('- [X] It is not AI-generated', '- [X] It is AI-generated')), /are not the form's 3, word for word: the text was changed/)
   refuses(() => parseIssueBody(text.replace(Object.keys(LICENCES)[1], 'All rights reserved')), /The licence is not one of the two the form offers: "All rights reserved"/)
   const parts = text.split(/(?=^### )/m)
@@ -636,7 +697,7 @@ test('the maintainer\'s check on three made-up issues: a complete one, one with 
   assert.match(complete.said, /"acorn-woodpecker\.png" for card 2, Acorn Woodpecker \(Melanerpes formicivorus\), a bird card/)
   const row10 = /^10 {2}Licence and statements +(pass|FAIL|for the eye) +(.*)$/m.exec(complete.said)
   assert.deepEqual(row10?.slice(1), ['pass', 'Wingsearch-only; 3 boxes ticked; name "Jane Example" (12 characters); link "https://example.org/jane"; '
-    + `picture in the issue "${UPLOADED}"; notes on how it was made (26 characters)`])
+    + `picture in the issue "${UPLOADED}"`])
   assert.match(complete.said, /Nothing failed\./)
   assert.deepEqual(readdirSync(join(dir, PACK_DIR)), [], 'a check writes nothing')
 
@@ -653,11 +714,22 @@ test('the maintainer\'s check on three made-up issues: a complete one, one with 
 
   // And what is for the eye in the answers is said so: a card number that is not one, a
   // picture's box without a file, a second file.
-  const notes = await check(issueText(form, { ...COMPLETE, card: 'the woodpecker one', picture: 'I will send it by email.', how: '' }))
+  const notes = await check(issueText(form, { ...COMPLETE, card: 'the woodpecker one', picture: 'I will send it by email.' }))
   assert.equal(notes.code, 0)
-  assert.match(notes.said, /^10 {2}Licence and statements +for the eye +.*no file uploaded under "Your picture"; no notes on how it was made; /m)
+  assert.match(notes.said, /^10 {2}Licence and statements +for the eye +.*no file uploaded under "Your picture"; the form's card number/m)
   assert.match(notes.said, /the form's card number, "the woodpecker one", is not a number and was not used; the form asks for one picture: see which file the issue means$/m)
   const two = await check(issueText(form, { ...COMPLETE, picture: `${COMPLETE.picture}\n![other](${UPLOADED.replace('1b9d', '2c8e')})` }))
   assert.match(two.said, /^10 .* for the eye +.*2 files uploaded under "Your picture"; .*see which file the issue means$/m)
+
+  // An issue that still carries the heading the form no longer has, with a file under it, and
+  // one written with the typographic apostrophe: each is the complete issue to the check.
+  const old = issueText(form, COMPLETE).replace('### Name to show', `### ${NOT_ASKED_ANY_MORE[0]}\n\nOn paper.\n\n![more](${UPLOADED.replace('1b9d', '2c8e')})\n\n### Name to show`)
+  const curly = issueText(form, COMPLETE).replaceAll('\'', '\u2019')
+  assert.notEqual(curly, issueText(form, COMPLETE))
+  for (const text of [old, curly]) {
+    const same = await check(text)
+    assert.equal(same.code, 0, String(same.error))
+    assert.equal(same.said, complete.said)
+  }
   assert.ok(existsSync(picture))
 })

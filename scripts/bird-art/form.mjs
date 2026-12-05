@@ -20,7 +20,6 @@ export const FIELDS = {
   bird: { label: 'Which bird?', type: 'input', required: true },
   card: { label: 'Number of the bird\'s page on Wingsearch', type: 'input', required: false },
   picture: { label: 'Your picture', type: 'textarea', required: true },
-  how: { label: 'How did you make it?', type: 'textarea', required: false },
   name: { label: 'Name to show with the picture', type: 'input', required: true },
   link: { label: 'Link for your name', type: 'input', required: false },
   licence: { label: 'Licence', type: 'dropdown', required: true },
@@ -29,6 +28,19 @@ export const FIELDS = {
 
 /** The heading of each field in an issue's text. */
 export const LABELS = Object.fromEntries(Object.entries(FIELDS).map(([id, field]) => [id, field.label]))
+
+/**
+ * A heading the form had while it was being written and no longer has. An issue that still
+ * carries it is read like any other, and what stands under it is not read.
+ */
+export const NOT_ASKED_ANY_MORE = ['How did you make it?']
+
+/**
+ * A heading and a box are compared blind to which apostrophe is written: the straight one of the
+ * form's file, or the typographic one (U+2019) that an editor or a keyboard may put in its place.
+ * Nothing else is taken for the same: every other character has to be the form's.
+ */
+const plainApostrophe = text => text.replace(/\u2019/g, '\'')
 
 /**
  * The two choices of the form's licence field, and what the credit record calls them. The second
@@ -210,18 +222,24 @@ export function checkDate(text, today = new Date()) {
  * The answers in the text of an issue made with the form. The form's headings must each be there
  * once, in the form's order: a heading that is missing, twice there or out of place means the text
  * was changed by hand or a field holds a heading of its own, and the text is refused rather than
- * guessed at.
+ * guessed at. A heading the form no longer has (NOT_ASKED_ANY_MORE) is read over, with what
+ * stands under it.
  */
 export function parseIssueBody(text) {
   if (Buffer.byteLength(text) > BODY_MAX) throw new Refusal(`The issue's text is longer than ${BODY_MAX} bytes.`)
   const lines = text.replace(/\r\n?/g, '\n').split('\n')
   const keys = Object.keys(LABELS)
-  const byLabel = new Map(keys.map(key => [LABELS[key], key]))
-  const found = []
+  const byLabel = new Map(keys.map(key => [plainApostrophe(LABELS[key]), key]))
+  const dropped = new Set(NOT_ASKED_ANY_MORE.map(plainApostrophe))
+  // Every heading that ends the answer before it: the form's own, and one no longer asked, which has no key.
+  const marks = []
   lines.forEach((line, index) => {
-    const key = line.startsWith('### ') && byLabel.get(line.slice(4).trim())
-    if (key) found.push({ key, index })
+    if (!line.startsWith('### ')) return
+    const heading = plainApostrophe(line.slice(4).trim())
+    if (byLabel.has(heading)) marks.push({ key: byLabel.get(heading), index })
+    else if (dropped.has(heading)) marks.push({ index })
   })
+  const found = marks.filter(mark => mark.key)
   for (const key of keys) {
     const count = found.filter(heading => heading.key === key).length
     if (count === 0) throw new Refusal(`The issue's text has no heading "${LABELS[key]}": it was not made with the form, or it was changed.`)
@@ -233,8 +251,9 @@ export function parseIssueBody(text) {
     throw new Refusal('The issue\'s text has the form\'s headings in another order than the form: it was changed.')
   }
   const answers = {}
-  found.forEach(({ key, index }, position) => {
-    const end = position + 1 < found.length ? found[position + 1].index : lines.length
+  marks.forEach(({ key, index }, position) => {
+    if (!key) return
+    const end = position + 1 < marks.length ? marks[position + 1].index : lines.length
     const answer = lines.slice(index + 1, end).join('\n').trim()
     answers[key] = answer === NO_ANSWER ? '' : answer
   })
@@ -265,7 +284,7 @@ export function parseIssueBody(text) {
 
   // The three boxes, word for word, each ticked. GitHub writes a ticked box as "- [X]".
   const ticks = answers.statements.split('\n').filter(line => line.trim()).map(line => /^- \[([ xX])\] (.*)$/.exec(line.trim()))
-  if (ticks.length !== STATEMENTS.length || ticks.some((tick, i) => !tick || tick[2].trim() !== STATEMENTS[i])) {
+  if (ticks.length !== STATEMENTS.length || ticks.some((tick, i) => !tick || plainApostrophe(tick[2].trim()) !== plainApostrophe(STATEMENTS[i]))) {
     throw new Refusal(`The boxes under "${LABELS.statements}" are not the form's ${STATEMENTS.length}, word for word: the text was changed.`)
   }
   const missing = STATEMENTS.filter((statement, i) => ticks[i][1] === ' ')
@@ -279,7 +298,6 @@ export function parseIssueBody(text) {
     ...(cardNumber ? { card: Number(cardNumber[1]) } : cardText ? { cardNotRead: cardText } : {}),
     // Where the picture is, as far as the text says: the files uploaded under "Your picture".
     pictures: uploads(answers.picture),
-    how: answers.how,
     name,
     link,
     licence: LICENCES[licenceText],

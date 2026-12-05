@@ -3633,19 +3633,26 @@ What is here is the form, where the pictures go, and the only way in.
   What the form asks is the owner's ruling and the same test holds it:
   the bird and the card's number,
   the picture,
-  notes on how it was made,
   the name and a link,
   a licence that is a choice of exactly two with none chosen beforehand,
   and three boxes that are each required,
   "I made this myself",
   "It is not AI-generated" and "I'm 13 or over" (nothing else is said of age and no age is asked).
   An issue without all three boxes, without a licence or with a text the form did not make is refused in a sentence that can be quoted in the issue.
+  **On whether a picture is the artist's own and made by hand the form asks for the three ticked statements and for nothing else**, by the owner's ruling: the judging is the maintainer's.
+  The form had one more text box while it was being written; an issue that still carries its heading (`NOT_ASKED_ANY_MORE` in `form.mjs`) is read like any other and nothing under that heading is read.
+  `test/bird-art-form.test.mjs` fails on a word,
+  in the form,
+  in the tool's files,
+  in the tests' expected texts or in CONTRIBUTING.md,
+  that asks an artist for more than the statements or tells the maintainer to ask.
+  A heading and a box are read blind to which apostrophe is written, the straight one of the form's file or the typographic one, and to nothing else.
   **No label of a one-line field or of a text box may read as a request for a secret or for payment data.**
   GitHub refuses a form for a "forbidden word" in such a label and its documentation names only `password`,
   so the list the test holds the labels to (`card`, `credit`, `key` and the like) is the repository's own caution and not GitHub's.
   That is why the field with the id `card` is called "Number of the bird's page on Wingsearch" and the name's field "Name to show with the picture";
   if GitHub refuses the form with that error all the same,
-  those six labels are the place to look.
+  those labels are the place to look.
 - **A link fills two fields of the form by their ids, `bird` and `card`** (`.../issues/new?template=bird-art.yml&bird=Acorn+Woodpecker&card=2`).
   So those two are one-line fields with exactly those ids, and no field may take the id of a parameter GitHub reads from that address for itself (`title`, `labels`, `template`).
   The card's number may be left empty, and it never stands against the bird's name: where both are given they must be the same card.
@@ -3690,6 +3697,7 @@ What is here is the form, where the pictures go, and the only way in.
   The file is still in a public repository:
   GitHub's Terms of Service (D.5) give its users the right to view such a repository and to fork it on GitHub,
   and make whoever commits another person's work answerable for its being allowed there.
+  Section D.4 of the same terms is GitHub's own grant for everything that is put on GitHub; CONTRIBUTING.md and the tool's README quote it, and `test/bird-art.test.mjs` holds them to its words.
   So no document says that nobody else can do anything with the file, and `test/bird-art.test.mjs` holds them to naming the fork.
   It is taken off the site when the artist asks (`remove`); the repository's history keeps the copy it has.
   The script, the pack's check in `test/bird-art.test.mjs` and the form's test each refuse a third value.
