@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
+import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, tiles, openFilters, searchBox } from './fixtures'
 
 // The icon font holds only the icons the site uses (src/assets/fonts/material-icons.list, and
@@ -95,7 +96,10 @@ test('the icons of the search form and of a card\'s dialog are each one glyph of
   await expect(page.locator('mat-chip-row')).toHaveCount(1)
   const inPanel = await shown()
   // The six places this test was written against are still looked at; a seventh may join them.
-  expect(inPanel).toEqual(expect.arrayContaining(['cancel', 'close', 'filter_alt', 'gavel', 'help_outline', 'palette']))
+  // One of the six is the Fan Art Pack switch, which is drawn only while the site has that filter.
+  expect(inPanel).toEqual(expect.arrayContaining(['cancel', 'close', 'filter_alt', 'gavel', 'help_outline',
+    ...(FAN_ART_FILTER ? ['palette'] : [])]))
+  if (!FAN_ART_FILTER) expect(inPanel).not.toContain('palette')
 
   // A bird's dialog: its close button.
   await page.goto('card/182')

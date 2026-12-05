@@ -1,4 +1,5 @@
 import { Page } from '@playwright/test'
+import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, tiles, openFilters, searchBox } from './fixtures'
 import { PaintedText, contrast, onPictures, paintedTexts, rgb } from './contrast'
 
@@ -6,7 +7,8 @@ import { PaintedText, contrast, onPictures, paintedTexts, rgb } from './contrast
 // a symbol of the icon font (contrast.ts has the measure). A switched-off filter used to be drawn at
 // half strength, words and picture together, which left its number at 2 to 1: the habitat counts as
 // the page opens, the rulings switch, the Fan Art Pack's, the name of an expansion that is switched
-// off. These tests read what the browser painted, on the views named in their titles, and fail on any
+// off. (The Fan Art Pack's switch is drawn only while the site has that filter,
+// src/app/store/fan-art-filter.ts: it is read here when it is there, and must not be there otherwise.) These tests read what the browser painted, on the views named in their titles, and fail on any
 // text of the page's own that is under its line. Each runs at 1280x800 and at 390x844. A view they
 // do not open is not held: the rules question page and what the historical plates add to a visit,
 // for two.
@@ -25,6 +27,10 @@ const faint = (texts: PaintedText[]) => texts.filter(text => !text.face && text.
 
 const at = (texts: PaintedText[], place: string) => texts.filter(text => text.where.includes(place))
 const symbol = (texts: PaintedText[], name: string) => texts.filter(text => text.icon && text.text.endsWith(name))
+
+// The switches of the panel that are a symbol and words, and their symbols.
+const SWITCHES = FAN_ART_FILTER ? ['rulings-toggle', 'fan-art-toggle'] : ['rulings-toggle']
+const SYMBOLS = FAN_ART_FILTER ? ['gavel', 'palette'] : ['gavel']
 
 /** Nothing is still fading or sliding: a text half-way through a fade measures fainter than it is. */
 async function settled(page: Page) {
@@ -49,12 +55,13 @@ async function expectSwitchedOffReadable(page: Page) {
   await settled(page)
   const texts = await paintedTexts(page, { root: 'mat-expansion-panel' })
 
-  // What this is about is on the page: the three habitats nobody has filtered by, and the two switches.
+  // What this is about is on the page: the three habitats nobody has filtered by, and the switches.
   expect(at(texts, 'stats-entry.inactive'), 'habitat counts that are switched off').toHaveLength(3)
   expect(at(texts, 'rulings-toggle.inactive'), 'the rulings switch, off').toHaveLength(1)
-  expect(at(texts, 'fan-art-toggle.inactive'), 'the Fan Art Pack switch, off').toHaveLength(1)
-  expect(at(texts, 'fan-art-count'), 'the count beside it').toHaveLength(1)
-  expect([...symbol(texts, 'gavel'), ...symbol(texts, 'palette')], 'the two symbols').toHaveLength(2)
+  expect(at(texts, 'fan-art-toggle.inactive'), 'the Fan Art Pack switch, off').toHaveLength(FAN_ART_FILTER ? 1 : 0)
+  expect(at(texts, 'fan-art-count'), 'the count beside it').toHaveLength(FAN_ART_FILTER ? 1 : 0)
+  expect(SYMBOLS.flatMap(name => symbol(texts, name)), 'the switches\' symbols').toHaveLength(SYMBOLS.length)
+  expect(symbol(texts, 'palette'), 'the Fan Art Pack switch\'s symbol').toHaveLength(FAN_ART_FILTER ? 1 : 0)
   expect(faint(texts)).toEqual([])
   return texts
 }
@@ -66,7 +73,7 @@ test('switched off, the counts and the two switches of the filter panel can be r
   // From 600px the counts stand in the panel's header, and the keyboard that opened the panel is
   // still on it: the header is darker then, and that is the ground the counts were just held to.
   if (await page.locator('mat-expansion-panel-header app-stats').count())
-    expect(at(texts, 'stats-entry.inactive')[0].ground).not.toBe(at(texts, 'fan-art-toggle')[0].ground)
+    expect(at(texts, 'stats-entry.inactive')[0].ground).not.toBe(at(texts, 'rulings-toggle')[0].ground)
 })
 
 test.describe('at 700px wide, where the panel is white and the counts are in its header', () => {
@@ -92,7 +99,7 @@ test('switched off still looks switched off beside switched on', async ({ page, 
   await stat(page, GRASSLAND).click()
   await stat(page, BONUSES).click()
   await page.locator('.rulings-toggle').click()
-  await page.locator('.fan-art-toggle').click()
+  if (FAN_ART_FILTER) await page.locator('.fan-art-toggle').click()
   await expect(page.locator('app-ruling-card').first()).toBeAttached()
   await settled(page)
   expect(await strength(page, FOREST), 'a habitat birds must have').toBe('1')
@@ -104,13 +111,13 @@ test('switched off still looks switched off beside switched on', async ({ page, 
   expect(at(on, 'app-ruling-card').length, 'texts of the rulings in the list').toBeGreaterThan(50)
   expect(faint(on)).toEqual([])
 
-  // The two switches have no picture, only a colour. On and off are as far apart as two greys can
+  // The switches have no picture, only a colour. On and off are as far apart as two greys can
   // be told apart at a glance: 2 to 1 between them, measured the way text is measured against a ground.
-  for (const place of ['rulings-toggle', 'fan-art-toggle']) {
+  for (const place of SWITCHES) {
     const [was, is] = [at(off, place)[0], at(on, place)[0]]
     expect(contrast(rgb(was.color), rgb(is.color)), `${place}: off (${was.color}) beside on (${is.color})`).toBeGreaterThanOrEqual(2)
   }
-  for (const name of ['gavel', 'palette']) {
+  for (const name of SYMBOLS) {
     const [was, is] = [symbol(off, name)[0], symbol(on, name)[0]]
     expect(contrast(rgb(was.color), rgb(is.color)), `${name}: off (${was.color}) beside on (${is.color})`).toBeGreaterThanOrEqual(2)
   }

@@ -55,6 +55,13 @@ which a compiler-flag default silently broke during the Angular 22 upgrade (see 
 `bird-card-detail.component.spec.ts` and `search.component.spec.ts` cover the Fan Art Pack filter and detail section;
 the two component specs are the first to render or construct a component outside the store,
 and they are why the coverage figure now includes component files.
+The Fan Art Pack filter is hidden behind a flag (see "The Fan Art Pack"),
+and a spec that is about the filter says which way it tries it:
+`tryFanArtFilter(true)` for what the filter does while the site has it,
+`tryFanArtFilter(false)` for the site without it,
+and `tryFanArtFilter()` afterwards,
+which puts the flag's own value back.
+So both states are held whatever the flag says, and no spec changes when the flag does.
 `bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place),
 `src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data,
 and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page").
@@ -143,6 +150,14 @@ and American Wigeon's beak,
 which counts both ways),
 each with the text it replaced,
 and looks for the same kinds of slip in all 150 cards of the six packs.
+`test/fan-art-filter.test.mjs` holds the flag that hides the Fan Art Pack filter to being one line and no setting (see "The Fan Art Pack"):
+the file that holds it reads nothing,
+only a Karma spec calls `tryFanArtFilter`,
+each of the filter's four doors asks the flag,
+the switch's template is under the flag's `@if`,
+and the card data's three columns,
+the strings in every language file,
+the switch's analytics event and its icon are still there.
 `test/card-page.test.mjs` holds two things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
 with the fold's line translated in all eleven and the tiles handing over no word of their own,
@@ -317,6 +332,18 @@ with the historical plates chosen,
 the page of every card that has one,
 which also holds each plate to its shape and each credit to the room the page keeps for it.
 `e2e/readable-text.spec.ts` holds the page's own text to 4.5 to 1 against its ground (see "Grey text, and what switched off looks like").
+`e2e/fan-art-filter.spec.ts` reads the flag of the Fan Art Pack filter and holds the build to the state it says (see "The Fan Art Pack").
+Hidden:
+the open panel has no switch,
+no room for one,
+no Tab stop and no word of it,
+at five widths;
+a link,
+a card's link,
+Back and Forward and the typed words `fan art` each narrow nothing,
+and the address is put right where it stands;
+and on a first visit the foot of the panel takes its own presses.
+Shown: the switch with its count, the address and the typed phrase.
 Every test also fails on an uncaught error,
 a console error,
 a failed request for the site's own files,
@@ -728,6 +755,7 @@ a beak direction,
 the Fan Art Pack — and the words left over.
 It is a vocabulary table and a few patterns for numbers: plain functions, no model, no network, no dependency (17.3 kB minified, 6.8 kB gzipped on its own).
 `searchSentence` in the reducer turns a reading into a result.
+The Fan Art Pack's phrase is one it knows only while the site has that filter (see "The Fan Art Pack"): while the filter is hidden, `fan art` is two words for the text search like any others.
 
 - **It only ever fills a page that was empty.**
   The order in `applySearch` is the text search, then the closest names for the whole query, then the sentence, and each runs only when the one before found nothing.
@@ -2707,6 +2735,54 @@ The Fan Art Pack is a product Stonemaier sells: 255 alternate-art cards, one per
 `wingspan-card-list.xlsx` records it on the regular bird's row (`Fan Art Pack?`, `Fan Art flavor text`, `Fan art beak direction`), so it ships in `master.json` and there is no separate card.
 Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
 
+- **The filter is hidden.**
+  `FAN_ART_FILTER` in [src/app/store/fan-art-filter.ts](src/app/store/fan-art-filter.ts) is `false` since 5 December 2026.
+  The site has no picture of any Fan Art card, so a visitor who pressed the switch to see fan art saw the list get shorter and nothing else.
+  The flag stands in front of the filter's four doors,
+  and each asks it through `fanArtFilter()`:
+  the switch in the panel (`hasFanArtFilter`, an `@if` around it: no row, no room, no Tab stop and no word for a screen reader),
+  the address,
+  the sentence search (the phrase is not in the vocabulary, in English or as a translator wrote the label),
+  and the reducer (a query with `fanArt: true` is not narrowed).
+  **Set it to `true` and the filter is back as it was; nothing else has to change.**
+  It is not a setting: no address, cookie, stored value or typed word changes it, and `test/fan-art-filter.test.mjs` holds the file to reading nothing.
+  - **An address is the one place a visitor can have the filter saved**: a link, a bookmark, a tab the browser restores, an entry of the history.
+    The site stores no query (its cookies are the language, the picture pack, the sets and the cookie answer, and the daily puzzle keeps its results in `localStorage`).
+    `fanart` is still one of `VIEW_PARAMS`,
+    so such an address is read as the same view without the filter (`fromParams`),
+    and the write that follows every navigation puts it right where it stands,
+    without a new entry:
+    `?find=heron&fanart=on` becomes `?find=heron`,
+    on a card's address too,
+    and after Back or Forward to an entry made while the switch was there.
+    The parameter still counts as something the address says, so the filter alone (`?fanart=on`) opens with every set on, as any address that says anything does.
+    `toParams` writes a view that asks for the filter as the view without it.
+  - **`fan art` typed into the search box is two words.**
+    No card has both and no name is close, so the list is empty, as for any such words, and no chip says a filter was understood.
+    In a sentence that has a filter to stand on the words are searched like any others: `wetland fan art` is the five wetland birds with `art` in a name, and `fan` is named as not used.
+  - **Tests follow the flag in two ways.**
+    A Karma spec sets the state it is about with `tryFanArtFilter()`, which nothing but a spec calls.
+    A browser test imports the constant and runs the tests of the state the build has;
+    the tests of the other state are skipped,
+    so the browser tests of the filter shown run only on a build made with the flag set,
+    which CI does not make.
+  - **In the panel** the switch's row goes and nothing takes its place.
+    From 461px the open panel is 42px shorter and Reset stands 42px further up;
+    the nest symbols and the four sliders share the left-hand column's height,
+    so each slider stands 10.5px closer to what is above it.
+    Up to 460px the right-hand column is a row that wraps.
+    At 390px Reset goes up beside the promo packs (the panel is 35px shorter, and the packs stand 2.5px lower, in the middle of a line that is now as tall as Reset).
+    At 375px and narrower Reset does not fit beside the packs and keeps the line it shared with the switch,
+    at its right end (`margin-left: auto`; alone on a line of that row it would stand at the left, where it never was),
+    so nothing moves there and the switch's place is empty.
+  - **What the flag does not hide**:
+    the card data's three columns and `fan-art.ts`,
+    the strings and their rows in the language files and the workbooks,
+    the switch's analytics event (`Toggle fan art`) and its icon in the icon font,
+    `displayedStats.fanArtCards`,
+    which nothing shows meanwhile,
+    and the "Fan Art Pack" part of a bird's page (below),
+    which says what the Fan Art card is like and filters nothing.
 - The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest: bonus cards pass, hummingbirds do not.
   Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it.
   `displayedStats.fanArtCards` is the count on its toggle.
@@ -2750,11 +2826,15 @@ which on a 320px screen is 95px:
 there a container query lets the name go on two lines,
 the second in the room of the field's empty hint line,
 so the field's box in the row is as tall as with a short name and nothing beside or under it moves.
+That rule is the field's only beside the Fan Art toggle (`.fan-art-wrapper + .assetPack-wrapper`):
+while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px on every screen,
+with the name on one line,
+and shares its line with Reset.
 `e2e/plates.spec.ts` holds each pack's name,
 in every language that has one,
 to being whole at 1280,
 390 and 320px,
-the Fan Art toggle,
+the Fan Art toggle (while it is drawn),
 Reset and the panel to standing where they stand with "Silhouettes" chosen,
 and the field's box at 320px to being as tall as at 390px,
 where the name has one line.
