@@ -1522,10 +1522,18 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // The other numbers of that section, each counted here as its sentence means it. Which way a card
     // faces is read as the beak filter reads it: a card with two birds that face left faces left, and a
     // card that faces neither way is opposite to no plate. The survey read the plates it picked, which
-    // are the plates whose record has its reading.
+    // are the plates whose record has its reading. Some of the numbers are written as a word ("six
+    // plates have it"), which is read as its number. A string is the same as the English one in the
+    // languages whose translations (strings.json) bring no text for it.
     const side = faces => /^L+$/.test(faces) ? 'L' : /^R+$/.test(faces) ? 'R' : null
     const credits = Object.values(manifest)
     const readings = Object.values(plates).filter(plate => plate.plateFaces !== undefined)
+    const WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',
+        'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty']
+    const number = typed => /^\d+$/.test(typed) ? Number(typed) : WORDS.indexOf(typed.toLowerCase())
+    const scannedBy = name => credits.filter(credit => credit.scan === name).length
+    const worker = json('ngsw-config.json').dataGroups.find(group => group.name === 'plates').cacheConfig
+    const sameAsEnglish = string => Object.entries(listed.translations).filter(([language, texts]) => language !== 'about' && !texts[string]).length
     const sentences = [
         ['where the plates come from', /(\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive \(/,
             [from(COMMONS), from(ARCHIVE)]],
@@ -1550,12 +1558,36 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             why(/^The file's embedded data names .* copyright/), why(/^The page states a licence that the pack cannot credit yet\.$/),
             why(/^The plate shows another bird than the card's\./), why(/^The cut loses the bird\./), why(/^The plate is a painted scene\./),
         ]],
+        ['how many plates were cut as a trial', /(\w+) such plates from books were cut to see what the cutter makes of them,/,
+            [why(/^The plate is a painted scene\./)]],
+        ['on how many plates the French national library has which name',
+            /"Gallica Digital Library" on (\w+) plates and "Bibliothèque nationale de France" on a third\./, [scannedBy('Gallica Digital Library')]],
+        ['how many plates say that the source notes a copyright', /the (\w+) plates of Cassin's \*Illustrations\*, whose record at the Internet Archive/,
+            [credits.filter(credit => credit.rights === 'notice' && credit.work.startsWith('Illustrations of the Birds')).length]],
+        ['how many plates have the fifth ground', /not "c\."; (\w+) plates have it\./, [credits.filter(credit => credit.ground === 'printed-by-1849').length]],
+        ['how many of those are from Spix\'s book', /\(For the (\w+) from Spix's \*Avium species novae\*/,
+            [credits.filter(credit => credit.ground === 'printed-by-1849' && credit.work === 'Avium species novae').length]],
+        ['how many dropped birds have a record after all', /(\w+) of the birds the review left out have a record after all,/,
+            [Object.keys(decisions.again).filter(id => id !== 'about').length]],
+        ['how the service worker keeps the plates', /\(up to (\d+) entries, (\d+) days\) and served from that cache when the network has not answered within (\d+) s\./,
+            [worker.maxSize, parseInt(worker.maxAge), parseInt(worker.timeout)]],
+        ['how large the credits file is', /`assets\/data\/plates\.json` \((\d+) kB, \d+ kB gzipped\) is not in the bundle\./,
+            [Math.round(readFileSync(join(root, 'src/assets/data/plates.json')).length / 1000)]],
+        ['in how many languages "via" is the English word', /\("Scan" in German and Dutch, "via" in (\w+) languages\)/, [sameAsEnglish('{institution}, via {source}')]],
     ]
     for (const [what, sentence, counted] of sentences) {
         const typed = notes.match(sentence)
         assert.ok(typed, `CLAUDE.md no longer has the sentence that says ${what}`)
-        assert.deepEqual(typed.slice(1).map(Number), counted, `CLAUDE.md, ${what}`)
+        assert.deepEqual(typed.slice(1).map(number), counted, `CLAUDE.md, ${what}`)
     }
+    // "On a third": the library's other name is on one plate.
+    assert.equal(scannedBy('Bibliothèque nationale de France'), 1)
+    // "The six plates of Cassin's Illustrations": no plate of another book says that the source notes a copyright.
+    assert.deepEqual(credits.filter(credit => credit.rights === 'notice' && !credit.work.startsWith('Illustrations of the Birds')), [])
+    // "180 days" and "within 4 s": the worker's settings are written in days and in seconds.
+    assert.match(`${worker.maxAge} ${worker.timeout}`, /^\d+d \d+s$/)
+    // "Scan" in German and Dutch: the two languages whose translations bring no word for it.
+    assert.deepEqual(Object.keys(listed.translations).filter(language => language !== 'about' && !listed.translations[language].Scan), ['de', 'nl'])
     // "All of them files of Wikimedia Commons": the credits that show no work.
     assert.deepEqual(Object.keys(manifest).filter(id => !manifest[id].work && plates[id].source.name !== COMMONS), [])
     // "CC BY or CC BY-SA": the licences those pages state are of these two kinds, and both are there.
