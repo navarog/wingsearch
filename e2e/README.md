@@ -158,10 +158,15 @@ card named in the question brings the rulings of its page under a line of their 
 rulings its dialog lists; typed letter by letter, the rulings change between the letters while
 what the page says about them, and its bar, change only 350 ms or more after a letter; a
 result's card opens, and Back and closing it both return to the question, with the page pinned
-behind whichever dialog is open; a result followed straight after the last letter, before the
-address has caught up, still leaves the whole question behind it (a tap on the phone), on a
-question that has rested once before its last word, because the first rest of a question moves
-the results down by the line it brings and a press that causes it can miss the link; the way back
+behind whichever dialog is open; a result pressed straight after the last letter, before the
+address has caught up, opens its own card and leaves the whole question behind it, with a press
+that is held 60 ms (a finger on the phone) and the page's clock held by the test, so that the
+press comes before the question has rested by itself on any machine, on a question that has not
+rested, on one that rested on its first two words and on one that rested before its last word;
+nothing under the line above the results moves when the typing rests, whatever the line then
+says, looked at on every frame while questions are typed, rested and emptied, at both sizes and
+at 320, 768 and 1920px wide; the lines that give the line's place its height are hidden from a
+screen reader, which finds the one line the page shows; the way back
 from a card finds the results as far down as they were, the card lists open and the focus on the
 link that was followed; Tab stays inside the dialog and Escape returns the focus to the link; the
 card search holds its query and results before, during and after; in German the card links take
