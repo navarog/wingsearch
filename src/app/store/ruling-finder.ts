@@ -155,11 +155,17 @@ export const buildRulingEntries = (birdCards: BirdCard[], bonusCards: BonusCard[
         const key = rulingKey(ruling)
         const existing = byKey.get(key)
         if (existing) existing.cards.push(card)
-        else byKey.set(key, { key: 0, id: ruling.id, name: null, text: ruling.text, source: ruling.source, cards: [card], general: false })
+        else byKey.set(key, {
+            key: 0, id: ruling.id, name: null, text: ruling.text, source: ruling.source,
+            modelDrafted: ruling.modelDrafted, cards: [card], general: false,
+        })
     }))
 
     const general: RulingEntry[] = buildRulingCards(birdCards, bonusCards).map(ruling =>
-        ({ key: 0, id: ruling.id, name: ruling.name, text: ruling.text, source: ruling.source, cards: ruling.cards, general: true }))
+        ({
+            key: 0, id: ruling.id, name: ruling.name, text: ruling.text, source: ruling.source,
+            modelDrafted: ruling.modelDrafted, cards: ruling.cards, general: true,
+        }))
 
     return [...Array.from(byKey.values()), ...general].map((entry, key) => ({ ...entry, key }))
 }

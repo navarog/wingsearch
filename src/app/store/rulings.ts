@@ -49,6 +49,9 @@ export const buildRulingCards = (birdCards: BirdCard[], bonusCards: BonusCard[])
             name: generalNames[key],
             text: ruling.text,
             source: ruling.source,
+            // What the note beside the ruling says of its text. It goes with the text: the data test
+            // holds every row of one text to one answer.
+            modelDrafted: ruling.modelDrafted,
             cards: [card],
             CardType: CardType.Ruling,
         })
@@ -72,6 +75,7 @@ export const buildRulingCards = (birdCards: BirdCard[], bonusCards: BonusCard[])
             name: generalNames[key],
             text: ruling.text,
             source: ruling.source,
+            modelDrafted: ruling.modelDrafted,
             cards: [],
             CardType: CardType.Ruling,
         })

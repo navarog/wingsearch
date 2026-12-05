@@ -197,6 +197,10 @@ export interface Ruling {
     id: string
     text: string
     source: string
+    // True where the repository's records show that the text was drafted with a language model
+    // (scripts/rulings/drafted.py has the grounds). The note beside the ruling says so. Absent or
+    // false says nothing either way: no record shows who worded that text.
+    modelDrafted?: boolean
 }
 
 /**

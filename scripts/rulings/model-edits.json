@@ -1,0 +1,585 @@
+{
+ "_README": [
+  "Rows of rulings.tsv whose present text was first committed in a commit that names a language",
+  "model as co-author, and that neither proposals.json nor curation.json accounts for: a text",
+  "edited in a review, a row split in two, a ruling promoted from a card to a general one.",
+  "drafted.py reads this file as its third ground for saying that a text was drafted with a",
+  "language model (its docstring has all three), and writes it: `drafted.py --record`.",
+  "",
+  "`text` is the first 16 hex digits of the SHA-256 of the row's text as the file holds it. A",
+  "record stands for that text only: when the text is edited, the record no longer fits, and",
+  "`drafted.py --check` fails until the file is written again or the record is taken out.",
+  "`on` is the row's card, or its heading for a general ruling.",
+  "Never add a record by hand for a text that a person wrote alone."
+ ],
+ "rows": [
+  {
+   "id": "02d",
+   "on": "Greater Prairie-Chicken",
+   "text": "5772ade039055e3d",
+   "commit": "700336c16e",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20191203b",
+   "on": "Photographer",
+   "text": "a5fd0d36eebc8d4b",
+   "commit": "700336c16e",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "02g",
+   "on": "Rerolling dice",
+   "text": "58a0a67eace9198e",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20201104b",
+   "on": "Common Blackbird",
+   "text": "730cb695bf210384",
+   "commit": "dd80710eda",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190309",
+   "on": "House Wren",
+   "text": "12890f96ecad2a3c",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190128",
+   "on": "House Wren",
+   "text": "bc021ff5975b76f8",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190203",
+   "on": "Brewer's Blackbird",
+   "text": "c5553d530ecc7a7a",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190203",
+   "on": "Bushtit",
+   "text": "c5553d530ecc7a7a",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20231204",
+   "on": "Common Grackle",
+   "text": "1fcc0102cad9e70a",
+   "commit": "c711ffb4b8",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190203",
+   "on": "Common Grackle",
+   "text": "c5553d530ecc7a7a",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190203",
+   "on": "Dickcissel",
+   "text": "c5553d530ecc7a7a",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190203",
+   "on": "Red-Winged Blackbird",
+   "text": "c5553d530ecc7a7a",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190203",
+   "on": "Yellow-Headed Blackbird",
+   "text": "c5553d530ecc7a7a",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190309",
+   "on": "Downy Woodpecker",
+   "text": "063219d97c81fe0c",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190309",
+   "on": "Eastern Bluebird",
+   "text": "063219d97c81fe0c",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190309",
+   "on": "Great Blue Heron",
+   "text": "063219d97c81fe0c",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190309",
+   "on": "Great Egret",
+   "text": "063219d97c81fe0c",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190309",
+   "on": "Mountain Bluebird",
+   "text": "063219d97c81fe0c",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190309",
+   "on": "Red-Eyed Vireo",
+   "text": "063219d97c81fe0c",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190309",
+   "on": "Ruby-Crowned Kinglet",
+   "text": "387e172310cb1a95",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190309",
+   "on": "Savannah Sparrow",
+   "text": "063219d97c81fe0c",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190309",
+   "on": "Tufted Titmouse",
+   "text": "387e172310cb1a95",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190311",
+   "on": "American Oystercatcher",
+   "text": "b6f246614b1c9e9d",
+   "commit": "dd80710eda",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20191126a",
+   "on": "Snow Bunting",
+   "text": "da16700b7badf5b5",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20201203",
+   "on": "Lesser Whitethroat",
+   "text": "55e8ebd6d2134709",
+   "commit": "f4eaa628b7",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20201011",
+   "on": "Site Selection Expert",
+   "text": "7e7a1ad5aea2f8d4",
+   "commit": "6e48ede535",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20210199b",
+   "on": "Tūī",
+   "text": "b85f232154bfe39d",
+   "commit": "6e48ede535",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20200125",
+   "on": "Nest Box Builder",
+   "text": "30e57d8b38bcd4de",
+   "commit": "c47d8deb2c",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20200125",
+   "on": "Platform Builder",
+   "text": "30e57d8b38bcd4de",
+   "commit": "c47d8deb2c",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20200423",
+   "on": "Acorn Woodpecker",
+   "text": "0046801e31d11e29",
+   "commit": "6de8a92d9a",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20200423",
+   "on": "Steller's Jay",
+   "text": "0046801e31d11e29",
+   "commit": "6de8a92d9a",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20210124",
+   "on": "Common Chaffinch",
+   "text": "d38be84de77e2664",
+   "commit": "6de8a92d9a",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20231204",
+   "on": "Wilson's Storm Petrel",
+   "text": "2198f224053f3894",
+   "commit": "c711ffb4b8",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20231204",
+   "on": "Great Crested Grebe",
+   "text": "7183566578020675",
+   "commit": "c711ffb4b8",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20260208b",
+   "on": "Great Kiskadee",
+   "text": "d3260c972cc7306d",
+   "commit": "dd80710eda",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20260208b",
+   "on": "Tropical Kingbird",
+   "text": "d3260c972cc7306d",
+   "commit": "dd80710eda",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20260208b",
+   "on": "Lineated Woodpecker",
+   "text": "d3260c972cc7306d",
+   "commit": "dd80710eda",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20200405b",
+   "on": "Cetti's Warbler",
+   "text": "6d9d0480b51c8de5",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20220914",
+   "on": "Cetti's Warbler",
+   "text": "13abb0596386448d",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20220914",
+   "on": "Greylag Goose",
+   "text": "13abb0596386448d",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20201206b",
+   "on": "Chimney Swift",
+   "text": "c022323d5d547492",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20201010b",
+   "on": "Eurasian Nuthatch",
+   "text": "6d276f4264a45412",
+   "commit": "1d853451e2",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20201010b",
+   "on": "Sandhill Crane",
+   "text": "3b9f9e69fc61c236",
+   "commit": "6de8a92d9a",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20201010b",
+   "on": "Black-Bellied Whistling-Duck",
+   "text": "3b9f9e69fc61c236",
+   "commit": "6de8a92d9a",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20201010b",
+   "on": "Canada Goose",
+   "text": "3b9f9e69fc61c236",
+   "commit": "6de8a92d9a",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "02c",
+   "on": "Lesser Prairie-Chicken",
+   "text": "5772ade039055e3d",
+   "commit": "700336c16e",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "02c",
+   "on": "Prairie Falcon",
+   "text": "5772ade039055e3d",
+   "commit": "700336c16e",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20191203c",
+   "on": "Violet Cuckoo",
+   "text": "1045e3beb1833a35",
+   "commit": "700336c16e",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20191203c",
+   "on": "Violet-Green Swallow",
+   "text": "63b69f185ea14ead",
+   "commit": "700336c16e",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20201020b",
+   "on": "Bushtit",
+   "text": "5c3e5fef6d89d66a",
+   "commit": "4db817e1ec",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20260319",
+   "on": "Gray Catbird",
+   "text": "42a1386653b53586",
+   "commit": "4db817e1ec",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20260319",
+   "on": "Northern Mockingbird",
+   "text": "42a1386653b53586",
+   "commit": "4db817e1ec",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20200108",
+   "on": "Gray Catbird",
+   "text": "54e59e5a93184bb4",
+   "commit": "4db817e1ec",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20190307",
+   "on": "Gray Catbird",
+   "text": "01b0469fab6e8e29",
+   "commit": "4db817e1ec",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20260713b",
+   "on": "Great Kiskadee",
+   "text": "a2cafef540594fc0",
+   "commit": "4db817e1ec",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20260520",
+   "on": "Red-Wattled Lapwing",
+   "text": "f9de5ff066945fae",
+   "commit": "4db817e1ec",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20210417b",
+   "on": "Superb Lyrebird",
+   "text": "604151c347fd57a7",
+   "commit": "4db817e1ec",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20210417b",
+   "on": "Tūī",
+   "text": "604151c347fd57a7",
+   "commit": "4db817e1ec",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20260520b",
+   "on": "End of turn",
+   "text": "f386fff5271c7f75",
+   "commit": "4db817e1ec",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20231228",
+   "on": "Wingspan of flightless birds",
+   "text": "e8fea46f690d1a3d",
+   "commit": "4db817e1ec",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20210830b",
+   "on": "When Played",
+   "text": "df397bc95db09653",
+   "commit": "7716171ad3",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20210830c",
+   "on": "Ties",
+   "text": "a4910c5eb9d0cdb9",
+   "commit": "7716171ad3",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20210830d",
+   "on": "Laying eggs with bird powers",
+   "text": "df0f6659653fd795",
+   "commit": "7716171ad3",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20200504",
+   "on": "Rolling dice outside the birdfeeder",
+   "text": "3981649ed5ec2071",
+   "commit": "7716171ad3",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20220429",
+   "on": "Drawing cards",
+   "text": "4ebbd859933c2d85",
+   "commit": "7716171ad3",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20220429b",
+   "on": "Drawing cards",
+   "text": "66fef80f34057abe",
+   "commit": "7716171ad3",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20260503",
+   "on": "Caching",
+   "text": "28449a46a23995e0",
+   "commit": "7716171ad3",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20250928",
+   "on": "Red Knot",
+   "text": "ea14fa7011080302",
+   "commit": "4db817e1ec",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20221210",
+   "on": "Crested Ibis",
+   "text": "3d45c4c46dd9b98c",
+   "commit": "6e48ede535",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20250225",
+   "on": "Crested Ibis",
+   "text": "091fd89ccc183547",
+   "commit": "7716171ad3",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  },
+  {
+   "id": "20200423b",
+   "on": "Food cost of bird powers",
+   "text": "c3ba0e0aee47fe54",
+   "commit": "7716171ad3",
+   "date": "2026-08-30",
+   "coauthor": "Claude Opus 5"
+  }
+ ]
+}
