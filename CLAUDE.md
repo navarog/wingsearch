@@ -154,6 +154,7 @@ is counted in its ground,
 a plate from a book that prints neither name of its card has a line that says what ties it to the bird,
 and quotes the name where the line says so,
 a file of Wikimedia Commons that was found later by the bird's name quotes the words of its own page that give the card's scientific name,
+and is held back where its file was uploaded again,
 a credit says what the record of a book holds about rights exactly where that record gives no statement of them,
 a plate that is held back has a reason and no picture,
 what was kept of the first import is unchanged,
@@ -173,6 +174,7 @@ with the record of a made-up book:
 a plate's record that says the source states no rights passes while the fetched record says nothing of rights,
 and is refused when a copyright notice stands in the words of any of its fields,
 until the plate's record quotes it.
+It runs it again with a made-up file page of Wikimedia Commons: a record that says nothing of a second version of its file is refused when the page's file history lists two.
 With `PLATES_FETCHED=<folder>` it runs `check-fetched.py` on a folder that holds the fetched files and,
 where numpy,
 pillow and scipy are installed in the versions the cutter pins,
@@ -2320,12 +2322,12 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
-436 public-domain plates from old bird books (413 birds, 23 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+435 public-domain plates from old bird books (412 birds, 23 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 13.2 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 436 of the 747 bird and hummingbird cards (58.4%).
-374 are files of Wikimedia Commons and 62 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
-Another 60 plates have a record and are held back ("A plate can be held back" below).
+a plate for 435 of the 747 bird and hummingbird cards (58.2%).
+373 are files of Wikimedia Commons and 62 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+Another 61 plates have a record and are held back ("A plate can be held back" below).
 Chosen,
 a bird that has a plate is painted with it in the list and on its card,
 and the bird's page shows the plate whole with its credit under it;
@@ -2371,10 +2373,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts and the dialog's title are as they were.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (134 kB, 12 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (133 kB, 12 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (41 of the 436 show no work,
+  artist · work · year (41 of the 435 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -2394,7 +2396,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Above its rows the list says what the pictures are, where the scans come from and how they were fetched, and why a plate can be held back; `test/plates.test.mjs` holds the pack to those sentences.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 210 of the 436),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 210 of the 435),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -2528,6 +2530,15 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   so each of those records quotes under `read.name` the words of its own file page that give the card's scientific name (a file can be named after an older one,
   *Conurus monachus* for the Monk Parakeet),
   and the test fails on one that does not.
+  **A file of Wikimedia Commons can be uploaded again under its name**, and its page lists every version with the uploader's words for it.
+  The hand review read those entries for the first import.
+  For the plates found by the bird's name nobody did, and their records were first written without a word of versions.
+  Pesquet's Parrot's file (card 322) has two,
+  the current one entered with "higher resolution, color, brightness",
+  so that plate is held back from the start,
+  as the plates of the first import with such words are.
+  `check-fetched.py` now counts the versions in the file history of every fetched file page against the record's `pageSays.versions`,
+  and the test fails on a plate found by the bird's name whose file has more than one version and that is not held back with the words of the current version's entry.
   `scripts/plates/decisions.json` is the hand review of those plates (51 left out for good,
   each with its reason;
   corrected credits;
@@ -2645,8 +2656,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   or what a look at the cut showed (`seen`).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
-  60 are held back:
-  8 whose file was changed after the scan was made (the page says so: in its file history for seven, in its "Other versions" field for card 303),
+  61 are held back:
+  9 whose file was changed after the scan was made (the page says so: in its file history for eight, in its "Other versions" field for card 303),
   2 whose file carries a copyright notice in its embedded data (one of 2012, and one that names the library that gave the scan with "all rights reserved", in data that dates itself to 2012),
   37 whose page states CC BY or CC BY-SA,
   1 whose page says that the plate shows another bird than the card's (the Emu's, card 286: a plate of the King Island emu),

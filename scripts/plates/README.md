@@ -21,7 +21,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 436 plates: 413 birds and 23 hummingbirds; 374 are files of Wikimedia Commons and 62 are leaves of books at the Internet Archive. 60 more have a record and are held back: 8 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 37 whose page states a licence that asks for credit, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, and 5 whose bird stands in a painted scene. 210 credits name who the scan comes from.
+The pack holds 435 plates: 412 birds and 23 hummingbirds; 373 are files of Wikimedia Commons and 62 are leaves of books at the Internet Archive. 61 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 37 whose page states a licence that asks for credit, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, and 5 whose bird stands in a painted scene. 210 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -216,7 +216,7 @@ The ground says what must be true. The record says where that was read.
 | `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 386 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 18 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 22 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
-| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 4 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
+| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 3 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 6 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page), and the same year in `evidence.latest` |
 
 **`printed-by-1849` is arithmetic, and it is there for plates whose artist's year of death was
@@ -407,7 +407,7 @@ setting mends:
 |---|---|---|
 | Red Avadavat (416), Roadside Hawk (667) | `box` | the sheet holds more than the plate: a second print pasted beside the bird (416), a ruled frame and lettering round the picture (667) |
 | Ferruginous Pygmy-Owl (625), Spectacled Owl (683) | `threshold` 22 and 30 | pale parts of the bird that the usual 38 takes for paper |
-| Pesquet's Parrot (322), Barred Antshrike (607), Smooth-Billed Ani (678) | `holeArea` 0.0008, 0.0006, 0.0008 | the cutter fills a small gap that the drawing closes in; a smaller number leaves the paper between a bird and its perch open |
+| Pesquet's Parrot (322, which is held back), Barred Antshrike (607), Smooth-Billed Ani (678) | `holeArea` 0.0008, 0.0006, 0.0008 | the cutter fills a small gap that the drawing closes in; a smaller number leaves the paper between a bird and its perch open |
 | Rufous Hornero (670) | `holeArea` 1e-07 | no gap is filled at all. The number stands for none: the import takes no 0 here, and at the size of this scan the cutter makes the same picture, byte for byte, from 0 and from any number this small |
 | Ocellated Turkey (654), Spotted Puffbird (685) | `holeArea` 0.02 | the other way: a pale part of the bird that the drawing closes in is kept as picture |
 
@@ -525,10 +525,11 @@ not rely on it: a card that shows a plate always shows the printed direction bes
 
 ## The plates found by the bird's name
 
-Nineteen records are of files of Wikimedia Commons that the survey did not pick: 17 plates of
-the pack and the two that are held back from the start (the Many-Colored Fruit-Dove's, card 312,
-whose page states CC BY 2.0 beside its public-domain mark, and the Common Crane's, card 500,
-whose file carries a copyright notice). They are for birds that had no plate.
+Nineteen records are of files of Wikimedia Commons that the survey did not pick: 16 plates of
+the pack and three that are held back from the start (the Many-Colored Fruit-Dove's, card 312,
+whose page states CC BY 2.0 beside its public-domain mark, the Common Crane's, card 500, whose
+file carries a copyright notice, and Pesquet's Parrot's, card 322, whose file was uploaded a
+second time: "The file histories were read", below). They are for birds that had no plate.
 
 **How they were found.** By the bird's name, on 4 and 5 December 2026: the page of the category that
 Wikimedia Commons keeps under the card's scientific name (`Category:<Genus species>`) and under
@@ -548,6 +549,24 @@ the record quotes is the page's new name. `test/plates.test.mjs` fails on such a
 the quote. That the page is right about the bird is still the page's word, as it is for the
 first 403.
 
+**The file histories were read.** A file of Wikimedia Commons can be uploaded again under its
+name, and its page lists every version with the uploader's words for it. Eighteen of the nineteen
+files have one version, the upload itself. Pesquet's Parrot's (card 322) has two: the first of
+23 April 2013, 514 by 866 pixels, and the current one of 24 April 2013, 1,927 by 2,306 pixels, from
+another uploader, with the words "higher resolution, color, brightness". The page does not say
+whether that is a better scan in the first one's place or a scan whose colour and brightness
+were changed. The pack holds a plate back on such words (seven of the first import: "light
+levels, colour balance", "colors and contrasts" and the like), so this plate is held back too.
+None of the nineteen pages has an "Other versions" field or a category for retouched pictures.
+Two things keep a file's history from going unread again. `check-fetched.py` counts the versions
+in the file history of every fetched file page and refuses a record whose `pageSays.versions`
+says another number (a record gives the number where there is more than one). And
+`test/plates.test.mjs` fails on a plate found by the bird's name whose file has more than one
+version, unless it is held back by a line that quotes the entry of the current version: the hand
+review read those entries for the first import, and nobody reviewed these plates by hand. A
+newer version that changes nothing of the picture (a quarter turn, say) would need that rule
+changed first, on purpose.
+
 **The cut.** The pictures were cut on 5 December 2026 by `cut-plate.py`, from the renditions in
 the table; ten of the nineteen with settings, which are in the record's `cut` ("The cut", above),
 and `cut-plate.py --check` makes each of them again, byte for byte. Each cut was looked at
@@ -555,7 +574,8 @@ beside its scan twice, the second time by a reader who had only the scan, the cu
 on record for the bird. A plate is here only where both looks took the cut for the whole bird
 and the plate for the card's bird; where a look found a fault, the plate was cut again with
 other settings of the same cutter and looked at again from the start, or left out. Then a script
-searched each of the seventeen pictures of the pack for paper kept as picture (opaque pixels of
+searched each of the seventeen pictures that were cut for the pack (the sixteen it shows and
+Pesquet's Parrot's) for paper kept as picture (opaque pixels of
 the page's own colour), and every patch of 40 pixels and more was read against the scan,
 enlarged; for the Red Avadavat, which was searched later, every patch of 27 pixels and more. The
 patches that are bare paper are the five listed under "The cut"; the others are a bird's own
