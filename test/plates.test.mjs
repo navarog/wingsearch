@@ -215,6 +215,43 @@ test('the first 403 plates are the files and the pictures the first import had, 
     for (const [id, plate] of first) assert.equal(plate.scan.page, plate.source.page, id)
 })
 
+// ---- The plates found by the bird's name ----------------------------------------------------------
+//
+// A file of Wikimedia Commons that is not of the first import was found later, by the bird's name, and
+// the survey made no check of its species and no reading of its picture. What ties such a plate to its
+// card is its own page: the record quotes, under "read.name", words of the file page that give the
+// card's scientific name, and check-fetched.py finds them on the page as it was fetched. A file can be
+// named after an older name of the bird (Conurus monachus for the Monk Parakeet); the quote is of the
+// page's words for today's name.
+const foundByName = Object.keys(everything).filter(id => everything[id].source.name === COMMONS && !FIRST_IMPORT.includes(id))
+const nameProblems = records => foundByName.flatMap(id => {
+    const [plate, found] = [records[id], []]
+    const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
+    if (!ofThePage.some(entry => entry.words.includes(plate.scientific)))
+        found.push(`${id} ${plate.bird}: "read.name" quotes no words of the file page that give ${plate.scientific}`)
+    if (plate.scan.page !== plate.source.page) found.push(`${id}: the file page is both the source's page and the scan's`)
+    if (!['good', 'usable'].includes(plate.grade)) found.push(`${id}: the note made when the plate was found, good or usable`)
+    for (const field of ['speciesCheck', 'plateFaces', 'printedFaces'])
+        if (field in plate) found.push(`${id}: ${field} is a note of the survey, which did not read this plate`)
+    return found
+})
+
+test('a plate found by the bird\'s name quotes its own page for the name of the card\'s bird', () => {
+    assert.ok(foundByName.length > 0)
+    assert.deepEqual(nameProblems(everything), [])
+    // Some of them are in the pack and some are held back, and the rule is the same for both.
+    assert.ok(foundByName.some(id => id in plates) && foundByName.some(id => id in held))
+
+    // And the rule can fail: the quote taken out, a quote that gives another name, and words that are
+    // said to be printed on the plate, which no script can find on a page.
+    const [id] = foundByName
+    const changed = change => { const records = structuredClone(everything); change(records[id]); return nameProblems(records).join('\n') }
+    assert.match(changed(plate => { delete plate.read.name }), new RegExp(`^${id} .*quotes no words of the file page`))
+    assert.match(changed(plate => { plate.read.name = [{ field: 'Description', words: 'Passer domesticus' }] }), /quotes no words of the file page/)
+    assert.match(changed(plate => { plate.read.name = plate.read.name.map(entry => ({ ...entry, on: 'plate' })) }), /quotes no words of the file page/)
+    assert.match(changed(plate => { plate.plateFaces = 'L' }), /plateFaces is a note of the survey/)
+})
+
 // ---- The fetch table ------------------------------------------------------------------------------
 //
 // Every file a plate rests on was fetched, and scripts/plates/fetched.tsv has a row for each: the card,
@@ -1303,11 +1340,16 @@ test('the cutter asks no server for anything and holds nothing that makes or cha
     assert.match(source, /^TURNS = \{90: Image\.ROTATE_270, 180: Image\.ROTATE_180, 270: Image\.ROTATE_90\}$/m)
     const settings = Object.values(everything).filter(plate => plate.cut)
     assert.ok(settings.length > 0)
-    for (const plate of settings) assert.equal(plate.source.name, ARCHIVE, `${plate.bird}: only a plate from a book has settings`)
+    // The plate survey cut the first plates with the cutter's own numbers, from the scan as it is. A plate that was
+    // cut later can have settings, whichever source it is from: a leaf of a book, or a file found by the bird's name.
+    for (const id of FIRST_IMPORT) assert.equal(everything[id].cut, undefined, `${id} ${everything[id].bird}: a plate of the first import has no settings`)
+    for (const source of [ARCHIVE, COMMONS])
+        assert.ok(settings.some(plate => plate.source.name === source), `no plate from ${source} has settings`)
 })
 
 // With the folder that holds the fetched files at hand, and the cutter's three packages, every
-// picture of the record is cut again and compared: the 403 of the first import and those from the books.
+// picture of the record is cut again and compared: the 403 of the first import, those from the books and
+// those found by the bird's name.
 const canCut = hasPython && spawnSync(python, ['-c', 'import numpy, PIL, scipy']).status === 0
 test('every picture is what the cutter makes of the fetched file with the record\'s settings', {
     skip: (!process.env.PLATES_FETCHED && 'set PLATES_FETCHED to the folder that holds the fetched files')
