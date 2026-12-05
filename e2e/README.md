@@ -275,6 +275,8 @@ before Japanese took the code `ja` (`?lang=jp`) opens in Japanese, and a cookie 
 took `da` (`language=dk`) shows Danish, each from the one file under today's code. In Turkish a
 card's page sets a Turkish name in Turkish capitals (the dotted `İ`) and an English name, which
 says it is English, in English ones; `innerText` is the text as it is drawn, capitals included.
+The two words under the wingspan slider, `min` and `max`, which the Turkish file does not have,
+are in English capitals there too.
 
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address. It filters the
 list and reloads; opens the copied address in a second browser profile and compares the figures

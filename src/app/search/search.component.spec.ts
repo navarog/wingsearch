@@ -13,7 +13,7 @@ import { MatInputModule } from '@angular/material/input'
 import { MatIconModule } from '@angular/material/icon'
 import { MatSelectModule } from '@angular/material/select'
 import { MatTooltipModule } from '@angular/material/tooltip'
-import { NgxSliderModule } from '@angular-slider/ngx-slider'
+import { LabelType, NgxSliderModule } from '@angular-slider/ngx-slider'
 import { TranslatePipe } from '../translate.pipe'
 import { WORDS } from '../words.directive'
 import { MatDialog } from '@angular/material/dialog'
@@ -63,7 +63,6 @@ describe('SearchComponent', () => {
     TestBed.configureTestingModule({
       providers: [
         provideMockStore({ initialState: { app: { displayedStats: { rulingCards: 0, fanArtCards: 0 }, translatedContent: {} } } }),
-        TranslatePipe,
         { provide: CookiesService, useValue: cookies },
         { provide: MatDialog, useValue: dialog },
         { provide: AnalyticsService, useValue: analytics },
@@ -350,6 +349,43 @@ describe('SearchComponent', () => {
 
   // The historical plates are one more value of the "Bird display" select, beside the silhouettes
   // and the hand-drawn birds.
+  // The two ends of the wingspan slider are words in capitals. A browser makes capitals by the
+  // rules of the language the page says it is in, so a stylesheet that made them set the English
+  // `min` as `MİN` on the Turkish site, whose file has no word for it.
+  describe('the ends of the wingspan slider', () => {
+    const tick = (value: number) => component.wingspanOptions().translate(value, LabelType.TickValue)
+    const show = (language: string, translatedContent: { [key: string]: { Translated: string } }) =>
+      store.setState({ app: { displayedStats: { rulingCards: 0, fanArtCards: 0 }, translatedContent, language } })
+
+    it('are in capitals under the slider, and as they are written where a handle reads them out', () => {
+      open()
+
+      expect([tick(0), tick(500)]).toEqual(['MIN', 'MAX'])
+      expect(component.wingspanOptions().translate(0, LabelType.Low)).toBe('min')
+      expect(component.wingspanOptions().translate(500, LabelType.High)).toBe('max')
+      expect(tick(100)).toBe('100')
+    })
+
+    it('keep English capitals in a language that has no word for them', () => {
+      open()
+      show('tr', {})
+
+      expect([tick(0), tick(500)]).toEqual(['MIN', 'MAX'])
+    })
+
+    it('take the language\'s capitals once the language has a word', () => {
+      open()
+      show('tr', { min: { Translated: 'en az' }, max: { Translated: 'azami' } })
+
+      expect([tick(0), tick(500)]).toEqual(['EN AZ', 'AZAMİ'])
+      expect(component.wingspanOptions().translate(500, LabelType.High)).toBe('azami')
+
+      // One translated and one not: each in the capitals of the language it is in.
+      show('tr', { max: { Translated: 'azami' } })
+      expect([tick(0), tick(500)]).toEqual(['MIN', 'AZAMİ'])
+    })
+  })
+
   describe('the bird display choice', () => {
     const packs = () => (store.dispatch as jasmine.Spy).calls.allArgs().map(args => args[0])
       .filter(action => action.type === changeAssetPack.type).map(action => action.assetPack)

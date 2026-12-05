@@ -353,11 +353,12 @@ mat-select-trigger {
         background: #cecece;
     }
 
+    // No `text-transform: uppercase`: the ticks are numbers, and the two words among them are
+    // handed over in capitals (search.component.ts), made by the rules of the language each is in.
     .custom-slider .ngx-slider .ngx-slider-tick-value {
         top: unset;
         color: #666666;
         font-family: Pangolin;
-        text-transform: uppercase;
     }
 
     .custom-slider .ngx-slider .ngx-slider-tick.ngx-slider-selected {

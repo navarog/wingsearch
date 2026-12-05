@@ -7,7 +7,7 @@ import { AddressView, RANGE_STEPS, defaultQuery } from '../store/view-address'
 import { LANGUAGES } from '../store/languages'
 import { ViewAddressService } from '../view-address.service'
 import { Observable } from 'rxjs'
-import { Options } from '@angular-slider/ngx-slider'
+import { LabelType, Options } from '@angular-slider/ngx-slider'
 import { FormControl } from '@angular/forms'
 import { MatAutocompleteSelectedEvent, MatAutocompleteTrigger } from '@angular/material/autocomplete'
 import { hasModifierKey } from '@angular/cdk/keycodes'
@@ -106,17 +106,27 @@ export class SearchComponent implements OnInit {
     stepsArray: RANGE_STEPS.points.map(value => ({ value }))
   }))
 
+  // The two ends of the wingspan slider are words, and under the slider they stand in capitals.
+  // The capitals are made here and not by the stylesheet: a browser makes capitals by the rules of
+  // the language the page says it is in, and a word the language has no text for is English. On
+  // the Turkish site `text-transform: uppercase` set `min` as `MİN`. The slider draws a tick's
+  // text as plain text, so the tick cannot be marked as English the way an element of a template
+  // is; the word is set in the capitals of the language it is in instead. The handles read the
+  // word out as it is written.
   readonly wingspanOptions = computed<Options>(() => {
-    const [least, most] = [this.words('min'), this.words('max')]
+    const ends = new Map([[0, phrase('min')], [500, phrase('max')]].map(([value, text]: [number, string]) => {
+      const word = this.words(text)
+      return [value, { word, capitals: word.toLocaleUpperCase(this.translate.inEnglish(text) ? 'en' : this.translate.language()) }]
+    }))
     return {
       showTicksValues: true,
       ariaLabel: this.words('Smallest wingspan'),
       ariaLabelHigh: this.words('Largest wingspan'),
       stepsArray: RANGE_STEPS.wingspan.map(value => ({ value })),
-      translate: value => {
-        if (value === 0) { return least }
-        else if (value === 500) { return most }
-        else { return value.toString() }
+      translate: (value, label) => {
+        const end = ends.get(value)
+        if (!end) { return value.toString() }
+        return label === LabelType.TickValue ? end.capitals : end.word
       }
     }
   })

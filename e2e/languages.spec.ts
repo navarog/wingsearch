@@ -1,3 +1,4 @@
+import { Locator } from '@playwright/test'
 import { test, expect, tiles, birdTile, searchBox, openFilters } from './fixtures'
 
 // The languages, in a browser. The page says which language it is shown in (`<html lang>` and
@@ -84,4 +85,24 @@ test('a name is set in the capitals of the language it is in', async ({ page, co
   await expect(name).toHaveAttribute('dir', 'ltr')
   await expect(page.locator('.bar-name')).toHaveAttribute('lang', 'en')
   expect(await drawn()).toBe('AMAZON KINGFISHER')
+})
+
+test('an English word under a slider keeps English capitals on the Turkish site', async ({ page, context, baseURL }) => {
+  // The two ends of the wingspan slider are words set in capitals, and the Turkish file has a word
+  // for neither. The slider draws them as plain text, which cannot say it is English, so capitals
+  // made by the stylesheet followed the page's language: `MİN`.
+  await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'tr', url: baseURL }])
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  await expect(page.locator('html')).toHaveAttribute('lang', 'tr')
+  await openFilters(page)
+
+  const slider = page.locator('ngx-slider').filter({ has: page.getByRole('slider', { name: 'Smallest wingspan' }) })
+  const ticks = slider.locator('.ngx-slider-tick-value')
+  await expect(ticks.first()).toBeVisible()
+  const drawn = (tick: Locator) => tick.evaluate((el: HTMLElement) => el.innerText.trim())
+  expect(await drawn(ticks.first())).toBe('MIN')
+  expect(await drawn(ticks.last())).toBe('MAX')
+  // The numbers between them are as they were.
+  expect(await drawn(ticks.nth(1))).toMatch(/^\d+$/)
 })
