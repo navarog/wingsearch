@@ -186,6 +186,15 @@ box and the card (compared as rectangles, not `scrollHeight`), no text the fit s
 fit two pixels larger, and the explanation and percentage must be at least 10px, except
 Forest Population Monitor's percentage on a phone, which has 8px of card left.
 
+[languages.spec.ts](languages.spec.ts) is about the languages. The page says which one it is shown
+in: `<html lang>` and `<html dir>` are English's at the start, German's after a switch and
+English's again, and on the English site no element says a language of its own. In German a text
+the language file has is unmarked and one it has not says `lang="en" dir="ltr"`. A link from
+before Japanese took the code `ja` (`?lang=jp`) opens in Japanese, and a cookie from before Danish
+took `da` (`language=dk`) shows Danish, each from the one file under today's code. In Turkish a
+card's page sets a Turkish name in Turkish capitals (the dotted `İ`) and an English name, which
+says it is English, in English ones; `innerText` is the text as it is drawn, capitals included.
+
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address. It filters the
 list and reloads; opens the copied address in a second browser profile and compares the figures
 and the cards in order; walks Back and Forward through filters, a search (one step however many
