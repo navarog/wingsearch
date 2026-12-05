@@ -668,8 +668,8 @@ describe('ViewAddressService, for the rules question', () => {
     expect(bar.entries).toEqual([PINK, ''])
   })
 
-  // A card closed by its button: the router goes back to `/rulings`, an address of its own without
-  // the question, and the page asks for the question it had before the router has arrived.
+  // The router on its way to `/rulings`, an address of its own without the question, and a question
+  // asked before it has arrived. (A closed card went this way until a card was left by a step back.)
   it('asked while the router is still on its way to the page, is written when it arrives', () => {
     const address = open(PINK)
     arrive('/rulings')

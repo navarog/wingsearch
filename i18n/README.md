@@ -121,7 +121,8 @@ Write a code exactly as the table, or the English text of the same card, has it,
 | Learn more about this bird| Introduces the links under the card in its detail view, to the bird's pages on eBird, All About Birds and Wikipedia |
 | Wikipedia (English)| Label of the Wikipedia link when there is no article in your language and the link goes to the English one |
 | The card in words| On a phone, the line on a card's page that opens and closes the row of tiles with what the card says, in the card's own symbols: its points, habitat, food cost, nest, egg limit, wingspan, beak direction and continents |
-| All cards| Button at the top of a card's page that leads back to the list of cards |
+| Loading…| On a card's page, the line under the card's name on the empty page while the page waits for its pictures and fonts. It shows only when the wait is longer than half a second, and is read out once to a screen reader. Keep the three dots |
+| All cards| Link at the top of Birdle's page that leads to the list of cards |
 | Historical plates| Name of the historical plates in the "Bird display" list, which the filter panel shows while the search text is `images`. Choosing it shows a plate from an old bird book on each bird that has one, in place of the grey silhouette |
 | These pictures are plates from old bird books, all in the public domain. Open a bird to see its plate whole, with its credit under it.| First paragraph of the note that opens when the historical plates are chosen |
 | {plates} of the {birds} birds have a plate. The others keep their silhouette.| Second paragraph of that note. The site puts the two numbers in: keep `{plates}` and `{birds}` exactly as they are, wherever the sentence needs them |
@@ -180,7 +181,7 @@ The rows from `Guess today's bird` to `Start guessing` are the page of Birdle, t
 
 Until a row is translated the site shows the English sentence, so the page works in every language from the start.
 
-`The card in words` and `All cards` label a card's own page, which opens when a card is chosen from the list. The tiles on that page have no words of their own: they are drawn with the card's symbols.
+`The card in words` and `Loading…` label a card's own page, which opens when a card is chosen from the list. The tiles on that page have no words of their own: they are drawn with the card's symbols. The × at the top of that page is named `Close` for a screen reader, which is one of Birdle's rows: a row stands in the sheet once, so it is one translation for both places.
 
 The rows from `Filter understood` down belong to the chips under the search box, and the chips also use thirteen rows that stand further up, among Birdle's, because the puzzle has the same words: `invertebrate`, `seed`, `fish`, `fruit`, `rodent`, `nectar`, `no nest`, `no power`, `Base game`, `European expansion`, `Oceania expansion`, `Asia` and `Americas expansion`. A row stands in the sheet once, so each of those thirteen is one translation for both places. When a search finds nothing as plain text, the site reads it as a sentence: `cheap wetland birds that tuck cards` becomes the chips `food cost ≤ 1` and `Wetland` and a text search for `tuck`. Three things to know when you fill them in:
 

@@ -2,13 +2,14 @@ import { TestBed, ComponentFixture } from '@angular/core/testing'
 import { ChangeDetectorRef, NO_ERRORS_SCHEMA } from '@angular/core'
 import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
-import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog'
+import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { BirdCardDetailComponent, WHOLE_WITHIN } from './bird-card-detail.component'
 import { IconizePipe } from '../../iconize.pipe'
 import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
 import { TranslatePipe } from '../../translate.pipe'
+import { WayBackService } from '../../way-back.service'
 import { PLATE_PACK, PlatePack } from '../../plates/plates.service'
 import { initialState } from '../../store/app.reducer'
 import { BirdCard } from '../../store/app.interfaces'
@@ -24,13 +25,13 @@ describe('BirdCardDetailComponent', () => {
   let fixture: ComponentFixture<BirdCardDetailComponent>
   let store: MockStore
   let http: HttpTestingController
-  let closed: jasmine.Spy
+  // The wish to leave the card, which is all the page does about closing: it closes nothing itself.
+  let left: jasmine.Spy
   // What MAT_DIALOG_DATA hands the component; `open` fills it in before creating one.
-  const data: { card: BirdCard, fromQuestion?: boolean } = { card: null }
+  const data: { card: BirdCard } = { card: null }
 
-  const open = (card: BirdCard, phone = false, fromQuestion?: boolean): HTMLElement => {
+  const open = (card: BirdCard, phone = false): HTMLElement => {
     data.card = card
-    data.fromQuestion = fromQuestion
     fixture = TestBed.createComponent(BirdCardDetailComponent)
     fixture.detectChanges()
     if (phone) {
@@ -43,7 +44,7 @@ describe('BirdCardDetailComponent', () => {
   }
 
   const configure = (pack?: PlatePack, assetPack = 'silhouette') => {
-    closed = jasmine.createSpy('close')
+    left = jasmine.createSpy('leave')
     TestBed.configureTestingModule({
       declarations: [BirdCardDetailComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe],
       providers: [
@@ -53,7 +54,7 @@ describe('BirdCardDetailComponent', () => {
         provideHttpClient(),
         provideHttpClientTesting(),
         { provide: MAT_DIALOG_DATA, useValue: data },
-        { provide: MatDialogRef, useValue: { close: closed } },
+        { provide: WayBackService, useValue: { leave: left } },
         // The page reads its words through the pipe's `transform()`.
         TranslatePipe,
         ...(pack ? [{ provide: PLATE_PACK, useValue: pack }] : []),
@@ -124,30 +125,16 @@ describe('BirdCardDetailComponent', () => {
   })
 
   // The bar is left unrendered here, so what it is told is read from its element.
-  describe('the way back in the bar', () => {
-    const told = (el: HTMLElement) => (el.querySelector('app-card-page-bar') as HTMLElement & { fromQuestion: boolean }).fromQuestion
+  it('tells the bar the card\'s name and nothing of where the card was opened from', () => {
+    const el = open(byName('Bronzed Cowbird'))
+    const bar = el.querySelector('app-card-page-bar') as HTMLElement & { name: string, fromQuestion?: boolean }
 
-    it('is told that the card was opened from a rules question, and still after the page has moved to the next card', () => {
-      const el = open(byName('Bronzed Cowbird'), false, true)
-      expect(told(el)).toBe(true)
-
-      // A ruling's link on the page leads to another bird: `DisplayComponent` hands the open page the card.
-      fixture.componentInstance.showCard(byName('Brown-Headed Cowbird'))
-      fixture.detectChanges()
-      expect(el.querySelector('h1').textContent).toBe('Brown-Headed Cowbird')
-      expect(told(el)).toBe(true)
-    })
-
-    it('is told nothing of a question for a card that was opened from the list, before and after the next card', () => {
-      const el = open(byName('Bronzed Cowbird'), false, false)
-      expect(told(el)).toBe(false)
-      fixture.componentInstance.showCard(byName('Brown-Headed Cowbird'))
-      fixture.detectChanges()
-      expect(told(el)).toBe(false)
-
-      // And for a page that is told nothing at all.
-      expect(told(open(byName('Bronzed Cowbird')))).toBe(false)
-    })
+    expect(bar.name).toBe('Bronzed Cowbird')
+    expect(bar.fromQuestion).toBeUndefined()
+    // A ruling's link on the page leads to another bird: `DisplayComponent` hands the open page the card.
+    fixture.componentInstance.showCard(byName('Brown-Headed Cowbird'))
+    fixture.detectChanges()
+    expect(bar.name).toBe('Brown-Headed Cowbird')
   })
 
   it('translates its labels through the Other sheet', () => {
@@ -537,18 +524,22 @@ describe('BirdCardDetailComponent', () => {
     // keys that scroll the page do nothing.
     describe('the keyboard focus, when the page moves to another card', () => {
       let container: HTMLElement
-      let back: HTMLButtonElement
+      let cross: HTMLButtonElement
+      let link: HTMLAnchorElement
 
-      // The page inside a dialog's container, which is what has the focus when a page opens, and the
-      // way back in the bar, which is not rendered here.
+      // The page inside a dialog's container, which is what has the focus when a page opens; the
+      // cross of the bar, which is not rendered here; and a link in the sheet.
       const inDialog = (el: HTMLElement) => {
         container = document.createElement('mat-dialog-container')
         container.tabIndex = -1
         el.parentNode.insertBefore(container, el)
         container.appendChild(el)
-        back = document.createElement('button')
-        back.className = 'back'
-        el.querySelector('app-card-page-bar').appendChild(back)
+        cross = document.createElement('button')
+        cross.className = 'close'
+        el.querySelector('app-card-page-bar').appendChild(cross)
+        link = document.createElement('a')
+        link.href = '#'
+        el.querySelector('.sheet').appendChild(link)
       }
       const shownWith = async (card: BirdCard) => {
         const el = open(card)
@@ -565,24 +556,21 @@ describe('BirdCardDetailComponent', () => {
 
       afterEach(() => container?.remove())
 
-      it('is with the dialog while the next card is held back, and returns to the way back when the page is shown', async () => {
+      it('is with the dialog while the next card is held back, and returns to what had it when the page is shown', async () => {
         const el = await shownWith(byName('Acorn Woodpecker'))
-        back.focus()
-        expect(document.activeElement).toBe(back)
+        link.focus()
+        expect(document.activeElement).toBe(link)
 
         await next(el, byName('Turkey Vulture'))
         expect(document.activeElement).toBe(container)
 
         pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
         expect(await whole(el)).toBe(true)
-        expect(document.activeElement).toBe(back)
+        expect(document.activeElement).toBe(link)
       })
 
       it('stays with the dialog when what had it is no longer in the page', async () => {
         const el = await shownWith(byName('Acorn Woodpecker'))
-        const link = document.createElement('a')
-        link.href = '#'
-        el.querySelector('.sheet').appendChild(link)
         link.focus()
         expect(document.activeElement).toBe(link)
 
@@ -597,29 +585,80 @@ describe('BirdCardDetailComponent', () => {
 
       it('is left where the visitor has moved it while the next card was held back', async () => {
         const el = await shownWith(byName('Acorn Woodpecker'))
-        const close = document.createElement('button')
-        el.querySelector('app-card-page-bar').appendChild(close)
-        back.focus()
+        link.focus()
 
         await next(el, byName('Turkey Vulture'))
-        close.focus()
+        cross.focus()
 
         pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
         expect(await whole(el)).toBe(true)
-        expect(document.activeElement).toBe(close)
+        expect(document.activeElement).toBe(cross)
       })
 
-      it('is left alone when it is on something that stays shown, or outside the page', async () => {
+      // The bar is not held back, so its cross is shown all the while and keeps the focus it has.
+      it('stays on the cross of the bar, which is never held back', async () => {
         const el = await shownWith(byName('Acorn Woodpecker'))
-        const close = document.createElement('button')
-        el.querySelector('app-card-page-bar').appendChild(close)
-        close.focus()
+        cross.focus()
 
         await next(el, byName('Turkey Vulture'))
-        expect(document.activeElement).toBe(close)
+        expect(document.activeElement).toBe(cross)
         pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
         expect(await whole(el)).toBe(true)
-        expect(document.activeElement).toBe(close)
+        expect(document.activeElement).toBe(cross)
+      })
+
+      it('is left alone when it is outside the page', async () => {
+        const el = await shownWith(byName('Acorn Woodpecker'))
+        const outside = document.createElement('button')
+        container.parentNode.appendChild(outside)
+        outside.focus()
+
+        await next(el, byName('Turkey Vulture'))
+        expect(document.activeElement).toBe(outside)
+        pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+        expect(await whole(el)).toBe(true)
+        expect(document.activeElement).toBe(outside)
+        outside.remove()
+      })
+    })
+
+    // The sign is left unrendered here: what it is told is read from its element. It is in the page
+    // exactly while the sheet is held back; when it speaks is its own (card-page-sign.component.spec.ts).
+    describe('the sign of a page that waits', () => {
+      const sign = (el: HTMLElement) => el.querySelector('app-card-page-sign') as HTMLElement & { name: string }
+
+      it('is in the page with the card\'s name while the sheet is held back, and gone when the page is shown', async () => {
+        const el = open(byName('Acorn Woodpecker'))
+        expect(held(el)).toBe(true)
+        expect(el.querySelectorAll('app-card-page-sign').length).toBe(1)
+        expect(sign(el).name).toBe('Acorn Woodpecker')
+        // Beside the page, not in it: it lies over the page and takes no room in what scrolls.
+        expect(sign(el).closest('.card-page')).toBeNull()
+
+        pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+        expect(await whole(el)).toBe(true)
+        expect(sign(el)).toBeNull()
+      })
+
+      it('is there again, with the next card\'s name, while the next card is held back', async () => {
+        const el = open(byName('Acorn Woodpecker'))
+        pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+        expect(await whole(el)).toBe(true)
+
+        fixture.componentInstance.showCard(byName('Turkey Vulture'))
+        expect(held(el)).toBe(true)
+        expect(sign(el).name).toBe('Turkey Vulture')
+        pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+        expect(await whole(el)).toBe(true)
+        expect(sign(el)).toBeNull()
+      })
+
+      it('goes when the page gives up waiting', () => {
+        const el = open(byName('Acorn Woodpecker'))
+        expect(sign(el)).not.toBeNull()
+        jasmine.clock().tick(WHOLE_WITHIN)
+        expect(held(el)).toBe(false)
+        expect(sign(el)).toBeNull()
       })
     })
 
@@ -646,31 +685,31 @@ describe('BirdCardDetailComponent', () => {
       target.dispatchEvent(new MouseEvent('click', { bubbles: true }))
     }
 
-    it('goes back to the list on a click beside the sheet', () => {
+    it('asks to leave the card on a click beside the sheet', () => {
       const el = open(byName('Acorn Woodpecker'))
       click(el.querySelector('.card-page'))
-      expect(closed).toHaveBeenCalledTimes(1)
+      expect(left).toHaveBeenCalledTimes(1)
     })
 
     it('does nothing on a click in the sheet', () => {
       const el = open(byName('Acorn Woodpecker'))
       click(el.querySelector('.note'))
-      expect(closed).not.toHaveBeenCalled()
+      expect(left).not.toHaveBeenCalled()
     })
 
     it('does nothing when a selection of text is dragged out of the sheet and let go beside it', () => {
       const el = open(byName('Acorn Woodpecker'))
       click(el.querySelector('.card-page'), el.querySelector('.note'), el.querySelector('.card-page'))
-      expect(closed).not.toHaveBeenCalled()
+      expect(left).not.toHaveBeenCalled()
     })
 
     it('does nothing when a selection is begun beside the sheet and let go on the text', () => {
       const el = open(byName('Acorn Woodpecker'))
       click(el.querySelector('.card-page'), el.querySelector('.card-page'), el.querySelector('.note'))
-      expect(closed).not.toHaveBeenCalled()
-      // And the next plain click beside the sheet still closes the page.
+      expect(left).not.toHaveBeenCalled()
+      // And the next plain click beside the sheet still leaves the card.
       click(el.querySelector('.card-page'))
-      expect(closed).toHaveBeenCalledTimes(1)
+      expect(left).toHaveBeenCalledTimes(1)
     })
   })
 

@@ -57,6 +57,7 @@ import { DailyLinkComponent } from './daily/daily-link.component'
 import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { PagePlateComponent } from './page-plate/page-plate.component'
 import { CardPageBarComponent } from './bird-card/card-page-bar/card-page-bar.component'
+import { CardPageSignComponent } from './bird-card/card-page-sign/card-page-sign.component'
 import { CardTilesComponent } from './bird-card/card-tiles/card-tiles.component'
 import { BonusStripComponent } from './bonus-card/bonus-strip/bonus-strip.component'
 import { RulingFinderComponent } from './ruling-finder/ruling-finder.component'
@@ -94,6 +95,7 @@ import { SitePlatformLocation } from './browser-history'
     PlateCreditsDialogComponent,
     PagePlateComponent,
     CardPageBarComponent,
+    CardPageSignComponent,
     CardTilesComponent,
     BonusStripComponent,
     RulingFinderComponent,

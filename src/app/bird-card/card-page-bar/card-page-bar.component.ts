@@ -1,22 +1,10 @@
 import { Component, Input, inject } from '@angular/core'
 import { TranslatePipe } from '../../translate.pipe'
+import { WayBackService } from '../../way-back.service'
 
 /**
- * What the page is closed with by "All cards". `DisplayComponent` then goes to the list; closed in
- * any other way, a card goes back to where it was opened from.
- */
-export const TO_THE_LIST = 'list'
-
-/**
- * What the way back reads on a card that was opened from a rules question. English in every
- * language and not a row of the translation sheets, like every string of the page it leads to
- * (see "The rules question page" in CLAUDE.md).
- */
-export const BACK_TO_THE_QUESTION = 'Back to the question'
-
-/**
- * The bar that stays at the top of a card's page: the way back, the card's name once the page's own
- * heading has left the screen, and Close.
+ * The bar that stays at the top of a card's page: the card's name once the page's own heading has
+ * left the screen, and at its right end the cross that leaves the card.
  */
 @Component({
   standalone: false,
@@ -26,9 +14,7 @@ export const BACK_TO_THE_QUESTION = 'Back to the question'
 })
 export class CardPageBarComponent {
   private translate = inject(TranslatePipe)
-
-  readonly toTheList = TO_THE_LIST
-  readonly backToTheQuestion = BACK_TO_THE_QUESTION
+  private wayBack = inject(WayBackService)
 
   @Input()
   name: string
@@ -37,12 +23,11 @@ export class CardPageBarComponent {
   @Input()
   named = false
 
-  /**
-   * Whether the card was opened from a rules question. The way back then leads to the question, as
-   * Close does, and says so; from any other card it leads to the list.
-   */
-  @Input()
-  fromQuestion = false
+  // Back to where the visitor came from: the list, a rules question, the daily puzzle, another
+  // card. Escape, a click beside the sheet and the browser's Back lead to the same place.
+  leave() {
+    this.wayBack.leave()
+  }
 
   // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again
   // when the language file arrives, and on a card's own address the page is drawn before it has.

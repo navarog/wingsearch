@@ -1,0 +1,80 @@
+import { Location } from '@angular/common'
+import { Injectable, inject } from '@angular/core'
+import { NavigationCancel, NavigationEnd, NavigationError, NavigationSkipped, Router } from '@angular/router'
+import { filter } from 'rxjs/operators'
+import { ownHistory } from './browser-history'
+
+/**
+ * How long a step back may go unheard before the card is left for the list instead, in
+ * milliseconds. A browser that has nothing behind the entry after all (it keeps a limited number of
+ * entries, and a visitor can clear them) goes nowhere and says nothing.
+ */
+export const NOWHERE_AFTER = 1000
+
+/**
+ * Where a card leads when the visitor closes it: back to where they came from.
+ *
+ * A card is open exactly while the address names it, and only the address closes it
+ * (`DisplayComponent`). So the cross of a card, Escape and a click beside it do not close anything
+ * themselves: they ask to leave, here, and leaving is a move of the address.
+ *
+ * - **A card that was opened on the site** (from the list, from a rules question, from the daily
+ *   puzzle, from another card) is left by the browser's own step back. The entry behind it is the
+ *   page it was opened from, with its search, its question or its game, and the browser's Back
+ *   leads there too: the two cannot disagree, and no entry is added, so Back never comes to the
+ *   card that was just closed.
+ * - **A card the visit started on** (a link, a search engine, a new tab) has nothing of the site
+ *   behind it. It is left for the list, which takes the card's place in the history: Back is then
+ *   what it was before the card was closed, the page the visitor came to the site from.
+ *
+ * Which of the two a card is, is a mark on its entry of the history (`ownHistory.fromSite()`), so
+ * it is known after a reload as well.
+ */
+@Injectable({
+  providedIn: 'root'
+})
+export class WayBackService {
+  private router = inject(Router)
+  private location = inject(Location)
+
+  // From a wish to leave until the address has moved: a second press, or a key that is held, must
+  // not go a second step back.
+  private leaving = false
+  private nowhere: ReturnType<typeof setTimeout> | null = null
+
+  constructor() {
+    // Through Angular's `Location`: Back and Forward end at the site (`browser-history.ts`), and a
+    // listener of its own on the window would hear nothing.
+    this.location.subscribe(() => this.heard())
+    this.router.events
+      .pipe(filter(event => event instanceof NavigationEnd || event instanceof NavigationCancel
+        || event instanceof NavigationError || event instanceof NavigationSkipped))
+      .subscribe(() => {
+        this.heard()
+        this.leaving = false
+      })
+  }
+
+  /** Leaves the card the address names. Does nothing while the address names no card. */
+  leave() {
+    if (this.leaving || !this.router.url.startsWith('/card/'))
+      return
+    this.leaving = true
+    if (!ownHistory.fromSite())
+      return this.toTheList()
+    this.location.back()
+    this.nowhere = setTimeout(() => this.toTheList(), NOWHERE_AFTER)
+  }
+
+  // The list, in the card's place: the view the address holds stays in it (ViewAddressService), so
+  // a link to a card with a search after it leads to that search.
+  private toTheList() {
+    this.heard()
+    this.router.navigateByUrl('/', { replaceUrl: true })
+  }
+
+  private heard() {
+    clearTimeout(this.nowhere)
+    this.nowhere = null
+  }
+}

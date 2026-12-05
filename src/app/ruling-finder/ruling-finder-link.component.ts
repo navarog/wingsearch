@@ -65,13 +65,11 @@ export class RulingFinderLinkComponent implements OnDestroy {
 
   /** The router is at `url`: the rules question page with the question its address asks, or another page. */
   private moved(url: string) {
-    const fromCard = this.url.startsWith('/card/')
     this.url = url
     if (!isRulingsUrl(url)) return this.show(null)
-    // A card closed by its button goes back to the page it was opened from, and that is an address
-    // the router writes: `/rulings`, without the question. It is the question the reader left, so it
-    // goes back into the address. (Back from the card finds the entry with its question in it.)
-    if (!this.address.question && fromCard && this.place?.question) this.address.ask(this.place.question)
+    // On the way back from a card this is the entry the card was opened from, with its question in
+    // it: a card is left by a step back, by its cross and by Escape as by the browser's Back
+    // (WayBackService), so the router never writes this page's address from a card.
     this.show(this.address.question)
   }
 
@@ -97,8 +95,8 @@ export class RulingFinderLinkComponent implements OnDestroy {
 
   private open() {
     if (this.ref || this.question === null) return
-    // The same question as when the address took the dialog away: Back from a card, or the card
-    // closed. Any other way here starts at the top.
+    // The same question as when the address took the dialog away: the way back from a card, by
+    // Back or by closing the card. Any other way here starts at the top.
     const place = this.place?.question === this.question ? this.place : undefined
     this.place = null
     const ref = this.ref = this.dialog.open<void, RulingFinderData, RulingFinderComponent>(RulingFinderComponent, {

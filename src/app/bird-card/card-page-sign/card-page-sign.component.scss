@@ -1,0 +1,57 @@
+// What the empty sheet of a card's page says while the page waits for its files. The colours are the
+// page's ink and its soft brown, which reach 4.5 to 1 on the sheet's paper.
+$ink: #4a4139;
+$soft: #73675d;
+
+// A third of the way down the window, over the sheet, and no part of the page's layout. It takes no
+// press, so the page under it scrolls and is left as it is without the sign.
+:host {
+    position: absolute;
+    top: 33%;
+    left: 0;
+    right: 0;
+    // A name that takes many lines in a low window ends inside the page's box all the same, and
+    // the status line under the sign cannot make that box any taller.
+    max-height: 60%;
+    overflow: hidden;
+    padding: 0 24px;
+    pointer-events: none;
+}
+
+// Not seen until the animation's delay is over (the delay is set in the template, from
+// `SAYS_SO_AFTER`). It comes slowly at first: a sign that the page takes away a tenth of a second
+// after it began has not reached a tenth of its strength, so a page that arrives just after the half
+// second does not flash its sign.
+.sign {
+    margin: 0;
+    text-align: center;
+    font: 400 20px/1.3 system-ui, sans-serif;
+    color: $ink;
+    opacity: 0;
+    animation: sign 0.4s ease-in forwards;
+}
+
+.sign-name {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+.sign-line {
+    display: block;
+    margin-top: 4px;
+    font-size: 15px;
+    color: $soft;
+}
+
+@keyframes sign {
+    to {
+        opacity: 1;
+    }
+}
+
+// For a visitor who asked for less motion it does not fade: it is there when the half second is over.
+@media (prefers-reduced-motion: reduce) {
+    .sign {
+        animation-duration: 1ms;
+    }
+}

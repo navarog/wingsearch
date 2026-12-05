@@ -2,7 +2,7 @@ import {
   AfterViewChecked, ChangeDetectorRef, Component, ElementRef, Injector, NgZone, OnDestroy, OnInit, ViewChild,
   afterNextRender, inject, signal
 } from '@angular/core'
-import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog'
+import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { Store } from '@ngrx/store'
 import { combineLatest, Observable, Subscription } from 'rxjs'
 import { map, take } from 'rxjs/operators'
@@ -13,6 +13,7 @@ import { POWER_TITLES, powerIcons } from '../../store/card-words'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
 import { SpeciesLinksService } from '../../species-links/species-links.service'
 import { TranslatePipe } from '../../translate.pipe'
+import { WayBackService } from '../../way-back.service'
 
 /** Up to this width the page is one column and the card's numbers are folded under one line. */
 export const PHONE = '(max-width: 760px)'
@@ -30,8 +31,10 @@ const SCROLL_KEYS: Record<string, number> = {
 
 /**
  * The page of a bird or a hummingbird card: the card, and what it says, laid out over the whole window.
- * `DisplayComponent` opens it as a dialog the size of the window, over the list, so it is still closed by
- * Escape and by Back, and the list behind it keeps its place.
+ * `DisplayComponent` opens it as a dialog the size of the window, over the list, so the list behind it
+ * keeps its place. The page does not close itself: its cross, Escape and a click beside the sheet leave
+ * the card for where the visitor came from (WayBackService), as the browser's Back does, and the
+ * address they end at closes the page.
  */
 @Component({
   standalone: false,
@@ -42,8 +45,6 @@ const SCROLL_KEYS: Record<string, number> = {
 export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDestroy {
   data = inject<{
     card: BirdCard;
-    // Whether the card was opened from a rules question, which is where the bar's way back then leads.
-    fromQuestion?: boolean;
 }>(MAT_DIALOG_DATA)
   private store = inject<Store<{
     app: AppState;
@@ -52,7 +53,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private translate = inject(TranslatePipe)
   private plates = inject(PagePlates)
   private species = inject(SpeciesLinksService)
-  private dialogRef = inject(MatDialogRef, { optional: true })
+  private wayBack = inject(WayBackService)
   private injector = inject(Injector)
   private zone = inject(NgZone)
 
@@ -84,12 +85,16 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   readonly links = signal<'pending' | 'at once' | 'late'>('pending')
 
   /**
-   * Whether the sheet's content and the bar's way back are still held back. A page is put on screen
-   * once, whole. Its symbols are files of their own and so are its fonts, and they arrive after the page
+   * Whether the sheet's content is still held back. A page is put on screen once, whole. Its symbols are files of their own and so are its fonts, and they arrive after the page
    * is drawn, one by one: a symbol takes its room only then and pushes what stands beside it (the beak
    * on the card went down by the height of the eggs, a tile's number went sideways by its symbol), and
    * a text is set anew when its font comes and fitted anew after that. So all of it is laid out but not
    * shown until those files are here, and then shown as it will stay. See `holdUntilWhole()`.
+   *
+   * The bar is not held back. Its cross is set in a font the device has, so it is drawn with the bar
+   * from the first frame, and a page that waits can be left. And while the sheet is held back the page
+   * has its sign in it (`app-card-page-sign`), which says what is coming once the wait is half a
+   * second long.
    */
   readonly arriving = signal(true)
 
@@ -129,8 +134,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // How `DisplayComponent` moves an open page to another card. The component is OnPush, and assigning
   // `data` from outside is not an input binding, so nothing would mark the view for a check: the page
   // kept the previous card whenever the change came from the address (Back, Forward) rather than from
-  // a click inside the page, which marks it as a side effect. Only the card changes: a page that was
-  // opened from a rules question still leads back to it from the next card.
+  // a click inside the page, which marks it as a side effect.
   //
   // The card can also be the one the page already shows: when the language file arrives, the store
   // makes every card anew in that language, and on a card's own address that is after the page was
@@ -227,14 +231,14 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
 
   // What is not shown cannot keep the keyboard focus: the browser hands it to the document, outside the
   // page, where the keys that scroll do nothing and a screen reader has lost its place. So while the
-  // next card is held back the focus is with the dialog itself, as it is when a page opens, and what had
-  // it gets it back when the page is shown, if it is still in the page (the way back in the bar is; a
-  // link of the card before may not be).
+  // next card is held back a focus that was in the sheet is with the dialog itself, as it is when a
+  // page opens, and what had it gets it back when the page is shown, if it is still in the page (a link
+  // of the card before may not be). The bar is not held back, so a focus on its cross stays there.
   private keepFocus() {
     const page = this.content?.nativeElement
     const dialog = page?.closest<HTMLElement>('mat-dialog-container')
     const active = document.activeElement
-    if (!dialog || !(active instanceof HTMLElement) || !page.contains(active) || !active.closest('.sheet, .back'))
+    if (!dialog || !(active instanceof HTMLElement) || !page.contains(active) || !active.closest('.sheet'))
       return
     this.focusKept = active
     dialog.focus({ preventScroll: true })
@@ -306,8 +310,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     )
   }
 
-  // Around the sheet the page shows the site's background, and a click there goes back to the list, as
-  // a click beside the card always did. The button has to be pressed there and let go there as well: a
+  // Around the sheet the page shows the site's background, and a click there leaves the card, as a
+  // click beside the card always did. The button has to be pressed there and let go there as well: a
   // click on the page is also what a browser reports when a selection of text is dragged out of the
   // sheet and let go beside it, and when one is begun beside the sheet and let go on the text.
   onPress(event: MouseEvent) {
@@ -321,7 +325,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
 
   onClick(event: MouseEvent) {
     if (this.pressedOnBackground && this.releasedOnBackground && event.target === event.currentTarget)
-      this.dialogRef?.close()
+      this.wayBack.leave()
     this.pressedOnBackground = this.releasedOnBackground = false
   }
 

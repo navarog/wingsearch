@@ -2,6 +2,9 @@ $ink: #4a4139;
 $line: #c7c1b3;
 $bar: 52px;
 $bar-phone: 48px;
+// The cross is set in a font the device has, and in no font of the site: it is drawn with the bar,
+// whatever file is late, and nothing of it changes when a font arrives.
+$plain: system-ui, sans-serif;
 
 :host {
     box-sizing: border-box;
@@ -14,28 +17,6 @@ $bar-phone: 48px;
     background-color: #f5f6f1;
     border-bottom: 1px solid $line;
     color: $ink;
-}
-
-.back {
-    flex: none;
-    font: 400 16px/1.5 Jost, sans-serif;
-    color: $ink;
-    background-color: #ffffff;
-    border: 1px solid $line;
-    border-radius: 18px;
-    padding: 3px 14px 3px 10px;
-    white-space: nowrap;
-    cursor: pointer;
-
-    &:hover {
-        border-color: #74685e;
-    }
-}
-
-// The words of the way back are set anew when their font comes, a pixel or two from where they
-// were. So it is shown with the sheet's content, once the fonts are here (`arriving` is the page's).
-:host-context(.arriving) .back {
-    visibility: hidden;
 }
 
 .bar-name {
@@ -70,7 +51,13 @@ $bar-phone: 48px;
 .close {
     flex: none;
 
-    mat-icon {
+    // The cross stands in the box an icon has in such a button, 24px each way.
+    .cross {
+        display: block;
+        width: 24px;
+        height: 24px;
+        font: 400 30px/24px $plain;
+        text-align: center;
         color: $ink;
     }
 }
@@ -82,11 +69,6 @@ $bar-phone: 48px;
         height: $bar-phone;
         gap: 10px;
         padding: 0 4px 0 10px;
-    }
-
-    .back {
-        font-size: 14px;
-        padding: 2px 10px 2px 8px;
     }
 
     .bar-name {

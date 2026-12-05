@@ -5,6 +5,7 @@ import { Observable } from 'rxjs'
 import { first, flatMap, tap } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard } from '../../store/app.interfaces'
 import { compatibleBirdIdsFor, RelatedBonusCard, relatedBonusCards } from '../../store/carousel-bonuses'
+import { WayBackService } from '../../way-back.service'
 
 @Component({
   standalone: false,
@@ -20,6 +21,7 @@ export class BonusCardDetailComponent implements OnInit {
     app: AppState;
 }>>(Store)
   private changeDetector = inject(ChangeDetectorRef)
+  private wayBack = inject(WayBackService)
 
   @ViewChild('cardWrapper', { read: ElementRef })
   cardWrapper: ElementRef
@@ -49,6 +51,11 @@ export class BonusCardDetailComponent implements OnInit {
     this.data = { card }
     this.initBonuses()
     this.changeDetector.markForCheck()
+  }
+
+  // Back to where the visitor came from, which closes the dialog: see WayBackService.
+  leave() {
+    this.wayBack.leave()
   }
 
   initBonuses() {

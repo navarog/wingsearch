@@ -3,7 +3,8 @@
 //
 // - Its words. Every string the page hands to the translation is a row of the `Other` sheet in
 //   every language's workbook, so a translator is shown it; and the fold's line on a phone,
-//   "The card in words", is translated in all eleven.
+//   "The card in words", is translated in all eleven. The bar hands over one, the name of its
+//   cross, and the sign of a page that waits one, its line.
 // - Its plate. Where the site has a historical plate for a card and the visitor has chosen the
 //   plates, the page shows it at its end, and asks for the picture only when it comes into view
 //   (page-plate.spec.ts). The service worker must not fetch plates ahead of time either: they are
@@ -24,17 +25,22 @@ const other = language => JSON.parse(read(`src/assets/data/i18n/${language}.json
 
 // ---- the words ----
 
-// What the page draws its words with: `words('…')` in a template of the page, and the power's
-// opening words, which the page takes from a table by the power's colour.
+// What the page draws its words with: `words('…')` in a template of the page, the power's
+// opening words, which the page takes from a table by the power's colour, and the line of the sign
+// a page shows while it waits, which the sign takes from a constant.
+const BAR = 'src/app/bird-card/card-page-bar/card-page-bar.component.html';
+const SIGN = 'src/app/bird-card/card-page-sign/card-page-sign.component.html';
 const TEMPLATES = [
   'src/app/bird-card/bird-card-detail/bird-card-detail.component.html',
-  'src/app/bird-card/card-page-bar/card-page-bar.component.html',
+  BAR,
+  SIGN,
   'src/app/bird-card/card-tiles/card-tiles.component.html',
 ];
 const PLATE_TEMPLATE = 'src/app/page-plate/page-plate.component.html';
 const wordsOf = file => [...read(file).matchAll(/words\('((?:[^'\\]|\\.)+)'\)/g)].map(([, text]) => text.replace(/\\'/g, '\''));
 const powerTitles = [...read('src/app/store/card-words.ts').match(/POWER_TITLES[^=]*=\s*\{([^}]+)\}/)[1].matchAll(/'([A-Z ]+)'/g)].map(([, text]) => text);
-const WORDS = [...new Set([...TEMPLATES.flatMap(wordsOf), ...powerTitles])];
+const signLine = read('src/app/bird-card/card-page-sign/card-page-sign.component.ts').match(/export const LOADING = '((?:[^'\\]|\\.)+)'/)?.[1];
+const WORDS = [...new Set([...TEMPLATES.flatMap(wordsOf), ...powerTitles, signLine])];
 
 // The words of a plate's credit: the ones its template hands over, and the grounds, which it takes
 // from a table. A ground's text can be written as two strings joined by `+`.
@@ -49,7 +55,7 @@ const hasPlates = 'plates' in JSON.parse(read('src/assets/data/extra-assets.json
 
 test('the page takes its words from the translation, and the test finds them', () => {
   assert.ok(LANGUAGES.length === 11, `eleven languages beside English, found ${LANGUAGES.length}`);
-  for (const word of ['The card in words', 'All cards', 'Beak direction', 'Neither', 'Fan Art Pack', 'WHEN ACTIVATED', 'GAME END'])
+  for (const word of ['The card in words', 'Close', 'Loading…', 'Beak direction', 'Neither', 'Fan Art Pack', 'WHEN ACTIVATED', 'GAME END'])
     assert.ok(WORDS.includes(word), `"${word}" is no longer among the page's words: ${WORDS.join(' | ')}`);
   for (const word of ['Source', 'Also on the plate', 'Public domain: the artist died more than 100 years ago',
     'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago'])
@@ -63,6 +69,29 @@ test('the page takes its words from the translation, and the test finds them', (
   for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {
     assert.doesNotMatch(read(file), /\|\s*translate\b/, `${file}: the pipe is pure and does not run again when the language file arrives; use words()`);
   }
+});
+
+// The bar has one control, the cross, and one word, its name for a screen reader. The two ways back
+// it used to have are gone, words and all: "All cards" is still a row, because the daily puzzle's
+// page has a link of that name, and "Back to the question" never was one.
+test('the bar hands over the name of its cross and no other word', () => {
+  assert.deepEqual(wordsOf(BAR), ['Close']);
+  const plain = read(BAR).replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, '').replace(/\{\{[\s\S]*?\}\}/g, '');
+  assert.equal(plain.replace(/\s+/g, ''), '×', 'what the bar\'s template prints beside the card\'s name is the cross');
+  for (const file of TEMPLATES)
+    assert.doesNotMatch(read(file).replace(/<!--[\s\S]*?-->/g, ''), /All cards|Back to the question/, `${file} still has a way back in words`);
+});
+
+// The sign's line is the one string this page added to the sheets. It is drawn while the page
+// waits, which on a card's own address is before the language file can be here, so it is read
+// through the component and not through the pipe; and a screen reader is told it, so it is a text
+// of the page like any other.
+test('the sign of a page that waits has its line from the translation, and no other word', () => {
+  assert.equal(signLine, 'Loading…');
+  const template = read(SIGN).replace(/<!--[\s\S]*?-->/g, '');
+  assert.match(template, /\{\{\s*loading\s*\}\}/, 'the sign draws its line from the component\'s `loading`');
+  const plain = template.replace(/<[^>]*>/g, '').replace(/\{\{[\s\S]*?\}\}/g, '');
+  assert.doesNotMatch(plain, /\p{L}/u, `a word written into the sign's template: ${plain.replace(/\s+/g, ' ').trim()}`);
 });
 
 // The tiles are the card's symbols and numbers. The site has no translated word for what they are,

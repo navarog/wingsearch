@@ -19,6 +19,8 @@ $measure: 540px;
 :host {
     display: block;
     height: 100%;
+    // What the empty sheet says while the page waits (`app-card-page-sign`) is placed in this box.
+    position: relative;
 }
 
 // The page itself is what scrolls. The pane around it lets clicks through (`.card-detail-panel`), and
@@ -69,7 +71,7 @@ $measure: 540px;
 // Until the card's symbols and the page's fonts are here the sheet is paper with nothing on it. Its
 // content is laid out all the same and has its room: what arrives changes places inside the sheet,
 // and none of that is seen. `visibility`, not `display`: the fonts are only asked for by a text that
-// is laid out. The bar hides its way back by the same class, in its own stylesheet.
+// is laid out. The bar is shown at once: its cross is set in a font the device has.
 .arriving .sheet > * {
     visibility: hidden;
 }
