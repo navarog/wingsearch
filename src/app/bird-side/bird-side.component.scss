@@ -1,0 +1,289 @@
+// The bird side of a card's page: its frame, a statement with its "i", the box behind an "i", and the
+// pieces every part uses (a short block, a picture in its mat). The way things are set (big numbers,
+// short blocks, hairlines between blocks, a small spaced line over a block, a picture in a mat beside
+// its words) is the block's; colours, faces and rhythm are the page's.
+//
+// The block's styles are four files, by subject, because the build holds a stylesheet to a size:
+// this one, the six parts (bird-side.parts.scss), the numbers and the ruler (bird-side.ruler.scss)
+// and what changes on a narrower screen (bird-side.narrow.scss), which has to come last.
+//
+// Type is in rem and the three break points are in em, so both follow the reader's own text size:
+// with the browser's text at 20 or 24px the block is laid out as on a narrower screen and nothing is
+// cut. A phone here is up to 47.5em, which at the usual 16px is the page's own 760px.
+@use 'ink' as *;
+
+:host {
+    display: block;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid $line;
+    color: $ink;
+    font: 300 1.25rem/1.5 $text;
+    letter-spacing: normal;
+    // A word longer than its line (a scientific name beside a year, at a large text size) breaks
+    // rather than running out of the sheet.
+    overflow-wrap: anywhere;
+}
+
+a {
+    color: $link;
+}
+
+.kicker {
+    margin: 0;
+    font: 600 0.8125rem/1.4 $text;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $soft;
+}
+
+.from {
+    margin: 4px 0 0;
+    font: 400 0.9375rem/1.45 $text;
+    color: $soft;
+}
+
+.intro {
+    max-width: 34em;
+    margin: 10px 0 0;
+    font: 400 1.25rem/1.45 $text;
+}
+
+.part {
+    margin-top: 44px;
+    padding-top: 26px;
+    border-top: 1px solid $line;
+
+    &.first {
+        margin-top: 18px;
+        padding-top: 0;
+        border-top: 0;
+    }
+
+    .title {
+        margin: 0 0 14px;
+        font: 2.25rem/1.05 $head;
+        letter-spacing: 0.03em;
+        text-transform: uppercase;
+        color: $dark;
+    }
+}
+
+// ---- a statement and its "i" ----
+
+.q {
+    font-style: italic;
+}
+
+.tie {
+    white-space: nowrap;
+}
+
+.i {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    margin: 0;
+    padding: 0;
+    vertical-align: 2px;
+    border: 1px solid $soft;
+    border-radius: 50%;
+    background: transparent;
+    color: $soft;
+    font: italic 600 15px/1 $text;
+    cursor: pointer;
+
+    // The letter is drawn here: the button's name is the statement it belongs to.
+    &::before {
+        content: 'i';
+    }
+
+    // The ring is 24px; a finger gets 44.
+    &::after {
+        content: '';
+        position: absolute;
+        inset: -11px;
+    }
+
+    &:hover,
+    &:focus-visible {
+        border-color: $ink;
+        background: $ink;
+        color: $paper;
+        outline: none;
+    }
+
+    &:focus-visible {
+        box-shadow: 0 0 0 3px rgba(51, 98, 122, 0.45);
+    }
+}
+
+// ---- the box behind an "i" ----
+
+.pop {
+    box-sizing: border-box;
+    width: min(560px, calc(100vw - 28px));
+    max-height: calc(100vh - 40px);
+    max-height: calc(100dvh - 40px);
+    padding: 0;
+    border: 1px solid $line;
+    border-radius: 12px;
+    background: $white;
+    color: $ink;
+    box-shadow: 0 10px 40px rgba(20, 40, 40, 0.35);
+    font: 300 1.0625rem/1.5 $text;
+
+    // "Close" above, the text under it; only the text scrolls.
+    &[open] {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &::backdrop {
+        background: rgba(40, 30, 20, 0.38);
+    }
+
+    .pop-head {
+        flex: none;
+        display: flex;
+        justify-content: flex-end;
+        padding: 14px 16px 6px 22px;
+    }
+
+    .shut {
+        min-height: 32px;
+        padding: 3px 14px;
+        border: 1px solid $line;
+        border-radius: 16px;
+        background: $paper;
+        color: $ink;
+        font: 400 0.9375rem/1.4 $text;
+        cursor: pointer;
+
+        &:hover,
+        &:focus-visible {
+            border-color: $soft;
+        }
+    }
+
+    .pop-body {
+        flex: 1 1 auto;
+        min-height: 0;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding: 0 22px 18px;
+    }
+
+    .kicker {
+        margin-bottom: 6px;
+    }
+
+    blockquote {
+        margin: 0 0 6px;
+        padding: 0 0 0 14px;
+        border-left: 3px solid $line;
+        font: italic 300 1.0625rem/1.5 $text;
+    }
+
+    .src {
+        margin: 0 0 14px;
+        font: 400 0.9375rem/1.45 $text;
+        color: $soft;
+    }
+
+    .conv,
+    .looked {
+        margin: 0 0 12px;
+        font: 400 0.9375rem/1.45 $text;
+    }
+}
+
+// A link that leaves the site, with the site's mark for it.
+.out {
+    white-space: nowrap;
+
+    mat-icon {
+        width: 0.75em;
+        height: 0.75em;
+        margin-left: 0.2em;
+        vertical-align: baseline;
+    }
+
+    // Two links side by side are two.
+    & + & {
+        margin-left: 0.9em;
+    }
+}
+
+.big {
+    margin: 0;
+    font: 400 1.5rem/1.36 $text;
+    color: $dark;
+}
+
+.more {
+    margin: 6px 0 0;
+    font: 300 1.1875rem/1.45 $text;
+}
+
+figure {
+    margin: 0;
+
+    &.hero {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+    }
+}
+
+.mat {
+    padding: 10px;
+    border: 1px solid $line;
+    border-radius: 12px;
+    background: $white;
+    box-shadow: 0 4px 16px rgba(40, 30, 20, 0.14);
+
+    // The picture's place, at the picture's shape (the template gives it), before the picture is here.
+    .place {
+        border-radius: 6px;
+        overflow: hidden;
+    }
+
+    img {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+}
+
+figcaption {
+    margin-top: 8px;
+    font: 400 0.875rem/1.45 $text;
+    color: $soft;
+
+    .cap {
+        display: block;
+        font: italic 400 0.9375rem/1.4 $text;
+        color: $ink;
+    }
+}
+
+// ---- short blocks ----
+
+.blocks {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    gap: 0 44px;
+    margin-top: 8px;
+}
+
+.blk {
+    padding: 14px 0;
+    border-top: 1px solid $line;
+
+    .big {
+        font-size: 1.375rem;
+    }
+}

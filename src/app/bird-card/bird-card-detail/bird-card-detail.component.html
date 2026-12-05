@@ -126,6 +126,12 @@
     @if (plate) {
       <app-page-plate class="hero" [plate]="plate" [name]="data.card['Common name']"></app-page-plate>
     }
+
+    <!-- The bird side: what old books say about the bird itself, after everything the card says. Only
+         the few birds the site has it for have this part; for every other the page ends above. -->
+    @if (side$ | async; as side) {
+      <app-bird-side class="bird-side" [side]="side" [name]="data.card['Common name']"></app-bird-side>
+    }
   </article>
 </div>
 

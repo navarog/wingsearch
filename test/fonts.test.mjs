@@ -417,6 +417,37 @@ test('every Latin and Cyrillic letter of every language has a glyph in Jost, Ope
   }
 });
 
+// The bird side of a few cards' pages (scripts/bird-side) prints the words of old books, set in Jost
+// with Open Sans after it. These are the characters of its pages that neither family has in any
+// file, so that a browser takes them from a font of the device: one Greek letter with its breathing
+// and accent, a fraction, and the signs for female and male. A character added here is one more
+// that is drawn in another face than its neighbours.
+const BIRD_SIDE_NO_GLYPH = 'ἕ⅓♀♂';
+
+test('the pages of the bird side use no character that Jost and Open Sans both lack, but the pinned ones', () => {
+  const dir = path.join(root, 'src/assets/data/bird-side');
+  const pages = fs.readdirSync(dir).filter(f => f.endsWith('.json') && f !== 'index.json');
+  assert.ok(pages.length >= 3, 'the pages of the bird side');
+  const used = new Map(); // character -> a file that uses it
+  const walk_ = (node, file) => {
+    if (typeof node === 'string') {
+      for (const ch of node) if (ch.codePointAt(0) > 0x7e && !/\s/u.test(ch) && !used.has(ch)) used.set(ch, file);
+    } else if (node && typeof node === 'object') {
+      for (const value of Object.values(node)) walk_(value, file);
+    }
+  };
+  for (const file of pages) walk_(JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')), file);
+  assert.ok(used.size > 10, `only ${used.size} characters found`);
+
+  const faces = fontFaces();
+  for (const style of ['normal', 'italic']) {
+    const mine = faces.filter(f => (f.family === 'Jost' || f.family === 'Open Sans') && f.style === style);
+    const missing = [...used.keys()].filter(ch => !hasGlyph(mine, ch.codePointAt(0))).sort();
+    assert.deepEqual(missing.map(ch => `${ch} (${used.get(ch)})`), [...BIRD_SIDE_NO_GLYPH].sort().map(ch => `${ch} (${used.get(ch)})`),
+      `Jost and Open Sans, ${style}: characters of the bird side without a glyph`);
+  }
+});
+
 // ---- The service worker and the fonts ----
 
 // Most fonts are in the worker's lazy group: kept once a page has asked for them through the

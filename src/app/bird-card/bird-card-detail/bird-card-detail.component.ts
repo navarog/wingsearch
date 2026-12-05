@@ -10,6 +10,7 @@ import { compatibleBonusCards } from '../../store/carousel-bonuses'
 import { beakDirectionIcons, fanArtBeakDiffers, hasFanArtCard } from '../../store/fan-art'
 import { POWER_TITLES, powerIcons } from '../../store/card-words'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
+import { BirdSide, BirdSideService } from '../../bird-side/bird-side.service'
 import { SpeciesLinksService } from '../../species-links/species-links.service'
 import { TranslatePipe } from '../../translate.pipe'
 
@@ -43,6 +44,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private translate = inject(TranslatePipe)
   private plates = inject(PagePlates)
   private species = inject(SpeciesLinksService)
+  private birdSides = inject(BirdSideService)
   private dialogRef = inject(MatDialogRef, { optional: true })
 
   // The whole page: it is what scrolls, at every width.
@@ -52,6 +54,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   phone = false
   bonusCards$: Observable<BonusCard[]>
   plate$: Observable<Plate | null>
+  /** What old books say about the bird itself, for the few birds the site has it for. */
+  side$: Observable<BirdSide | null>
 
   /**
    * The card, as a list of one. The template draws the card component once per item, keyed by the
@@ -112,6 +116,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     this.cards = [this.data.card]
     this.initBonuses()
     this.plate$ = this.plates.plateOf(this.data.card.id)
+    this.side$ = this.birdSides.sideOf(this.data.card['Scientific name'])
     this.linksAnswer?.unsubscribe()
     this.links.set('pending')
     // The answer comes while this line runs when the language's file is already here, which is every
