@@ -8,32 +8,39 @@
     @include daily.panel;
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: 'result' 'plate' 'about';
+    grid-template-areas: 'result' 'card' 'about';
     gap: 12px;
     padding: 16px;
     font-family: Jost, sans-serif;
     color: daily.$ink;
 }
 
-// The bird's picture is a whole card's face: the bird on the card's own paper.
-.plate {
-    grid-area: plate;
+// The bird's card, in the shape and on the paper of a card of the list. The card component fills
+// this box and sizes everything in it from the box's height, so the height comes from the width
+// and never from what the card holds: nothing under the card moves while its picture, its symbols
+// and its fonts arrive. On a phone it is as wide as leaves the result, the card and the share
+// button on one screen.
+.card {
+    grid-area: card;
     justify-self: center;
-    width: min(46vw, 200px);
-    border-radius: 12px;
+    box-sizing: border-box;
+    width: min(60vw, 250px);
+    aspect-ratio: 28 / 43;
+    border-radius: 3.9% / 2.5%;
     overflow: hidden;
-    background-color: #f7f7f3;
+    background-color: #f5f6f1;
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
 
-    img {
-        display: block;
-        width: 100%;
-        height: auto;
+    // Inside the card, as on a card of the list: the box clips what is outside it.
+    &:focus-visible {
+        outline: 3px solid #0b57d0;
+        outline-offset: -3px;
+    }
 
-        // Not the browser's broken picture and the words under it: the bird's name is right below.
-        &.lost {
-            visibility: hidden;
-        }
+    // Under the pointer the card's shadow deepens; nothing changes its size or its place.
+    &:hover {
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
     }
 }
 
@@ -113,7 +120,7 @@ p {
     font-size: 17px;
 }
 
-.card, .results {
+.results {
     @include daily.button;
     min-height: 44px;
 }
@@ -188,8 +195,8 @@ p {
 
 @media (min-width: 700px) {
     .reveal {
-        grid-template-columns: 260px minmax(0, 1fr);
-        grid-template-areas: 'plate result' 'plate about';
+        grid-template-columns: 280px minmax(0, 1fr);
+        grid-template-areas: 'card result' 'card about';
         grid-template-rows: auto 1fr;
         gap: 8px 28px;
         padding: 24px 28px;
@@ -203,8 +210,9 @@ p {
         align-self: start;
     }
 
-    .plate {
-        width: 260px;
+    .card {
+        align-self: start;
+        width: 280px;
     }
 
     .values {
@@ -227,11 +235,11 @@ p {
     }
 }
 
-// The reveal arrives: the picture rises into place, and a solved game's title gets a short bounce,
+// The reveal arrives: the card rises into place, and a solved game's title gets a short bounce,
 // which is the applause. A game that was lost or given up arrives without it. Nothing moves for a
 // visitor who asked for that.
 @media (prefers-reduced-motion: no-preference) {
-    .arriving .plate {
+    .arriving .card {
         animation: rise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
     }
 

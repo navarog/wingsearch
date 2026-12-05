@@ -24,9 +24,10 @@
       }
 
       @if (game().result; as result) {
-        <app-daily-reveal [answer]="game().answer" [picture]="answerPicture()" [result]="result" [rows]="game().rows"
+        <app-daily-reveal [answer]="game().answer" [opens]="answerOpens()" [result]="result" [rows]="game().rows"
           [tiles]="answerTiles()" [hints]="game().hints" [minutesLeft]="minutesLeft()" [arriving]="arriving()"
-          [shareNote]="shareNote()" [shareFallback]="shareFallback()" (share)="share()" (results)="openStats()" />
+          [shareNote]="shareNote()" [shareFallback]="shareFallback()" (share)="share()" (results)="openStats()"
+          (open)="showCard(game().answer.id, true)" />
       } @else {
         <div class="guess" #guessBox>
           <label for="daily-guess">{{ w(words.guessLabel) }}</label>
@@ -94,7 +95,8 @@
           @for (row of rows(); track row.id) {
             <li>
               <app-daily-row [label]="row.label" [name]="row.name" [picture]="row.picture" [tiles]="row.tiles"
-                [spoken]="row.spoken" [note]="row.note" [fresh]="row.id === freshRow()" />
+                [spoken]="row.spoken" [note]="row.note" [fresh]="row.id === freshRow()"
+                [bird]="row.id" [opens]="row.opens" (open)="showCard(row.id)" />
             </li>
           }
         </ol>
