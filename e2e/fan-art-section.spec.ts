@@ -61,13 +61,31 @@ const cardArt = (page: Page) => sheet(page).locator('.card-content .content-wrap
 const returning = (context: BrowserContext, baseURL: string, more: Record<string, string> = {}) =>
   context.addCookies(Object.entries({ consent: 'denied', ...more }).map(([name, value]) => ({ name, value, url: baseURL })))
 
-/** The card's page is open and shows what it holds. */
+/**
+ * Whether the page is drawn at its own size. A dialog scales in while it opens, and a page opened
+ * from the list, whose files are all there, is shown before that is over: every box in it then
+ * measures a little less than it is laid out. So: nothing between the page and its pane is
+ * animating, and the page is drawn as wide as it is laid out.
+ */
+const atItsSize = (page: Page) => page.evaluate(() => {
+  const scroller = document.querySelector<HTMLElement>('.card-page')
+  const pane = scroller?.closest('.cdk-overlay-pane')
+  if (!scroller || !pane) return 'there is no page'
+  for (let el: Element = scroller; el && el !== pane.parentElement; el = el.parentElement) {
+    if (el.getAnimations().some(animation => animation.playState === 'running')) return 'the dialog is still opening'
+  }
+  const wide = scroller.getBoundingClientRect().width
+  return Math.abs(wide - scroller.offsetWidth) < 0.01 ? 'at its size' : `drawn ${wide}px wide, laid out ${scroller.offsetWidth}px wide`
+})
+
+/** The card's page is open, shows what it holds and has stopped growing. */
 async function shown(page: Page, card: Card) {
   await expectPath(page, `card/${card.id}`)
   await expect(sheet(page).locator('.card-content .title')).toHaveText(card.name)
   await expect(sheet(page).locator('.rail.links-pending')).toHaveCount(0)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
+  await expect.poll(() => atItsSize(page), { message: 'the page is drawn at its own size' }).toBe('at its size')
 }
 
 async function open(page: Page, card: Card) {
