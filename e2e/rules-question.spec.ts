@@ -1,4 +1,4 @@
-import { Page } from '@playwright/test'
+import { Locator, Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, birdTile } from './fixtures'
 
 // The rules question page: a question in plain words, and the closest rulings the site holds, each
@@ -23,6 +23,8 @@ const finder = (page: Page) => page.getByRole('dialog', { name: 'Rules questions
 const box = (page: Page) => finder(page).getByRole('textbox', { name: 'Ask a rules question' })
 // The line above the results; its first sentence is the status a screen reader is told.
 const status = (page: Page) => finder(page).locator('.finder-status')
+// The lines the page can say, laid out of sight in the line's place so that it has one height.
+const room = (page: Page) => finder(page).locator('.finder-room')
 const rulings = (page: Page) => finder(page).locator('.finder-results > .ruling')
 // The address with the question in it, as the site writes it: percent-encoded, but for the comma and `@ : $ ;`.
 const written = (question: string) => encodeURIComponent(question)
@@ -145,6 +147,11 @@ async function expectEveryControlTakesItsPress(page: Page) {
   const asked = await misses(page, PAGE_CONTROLS)
   expect(asked.checked, 'the box and its two buttons, and the links and buttons of the rulings').toBeGreaterThan(10)
   expect(asked.misses, 'controls a press would miss with a question\'s rulings on the page').toEqual([])
+  // The line above the results is no control, but it has a place of its own on the page, and
+  // nothing may lie over that either.
+  const line = await misses(page, 'app-ruling-finder .finder-status')
+  expect(line.checked, 'the line above the results').toBe(1)
+  expect(line.misses, 'places on the line that belong to something else').toEqual([])
 
   // The question is still there to answer. Not asked for by its role: behind an open dialog the
   // page is hidden from a screen reader, and the question with it.
@@ -354,58 +361,245 @@ test('a result leads to its card, and Back and closing the card both return to t
   await expect(page.locator('html')).not.toHaveClass(/cdk-global-scrollblock/)
 })
 
+// A press as a finger or a mouse button makes it: down, held for 60 ms, up. Playwright's own click
+// and tap are over within a frame, and the page draws what a press changed in the frame after it:
+// what moves under a press moves between its two halves. With a mouse the click then goes to the
+// nearest element that holds both ends of the press; a tap is placed where the finger lifts.
+// `hold` lets the 60 ms pass.
+async function press(page: Page, target: Locator, finger: boolean, hold: () => Promise<void>) {
+  // A link in running text can be broken over two lines: its first line, a little way in.
+  const at = await target.evaluate(el => {
+    const line = el.getClientRects()[0]
+    return { x: line.left + Math.min(20, line.width / 2), y: line.top + line.height / 2 }
+  })
+  if (finger) {
+    const touch = await page.context().newCDPSession(page)
+    await touch.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [at] })
+    await hold()
+    await touch.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+    await touch.detach()
+  } else {
+    await page.mouse.move(at.x, at.y)
+    await page.mouse.down()
+    await hold()
+    await page.mouse.up()
+  }
+}
+
 // The address follows the typing 400 ms late. A result followed sooner than that used to leave the
 // old address behind it, and the way back from the card opened the question as it stood before.
 //
-// The question is let rest once before its last word, and the result is followed straight after
-// that word. A press on a result is a rest, and the results move at every rest that changes the
-// height of the line above them: by the whole line at a question's first rest (58px at 1280x800,
-// 100px at 390x844), and by one line of text (21px) at a later rest when the line's sentence is
-// longer or shorter than at the rest before. The link can then be gone from under the pointer by
-// the time the press ends. On a question that had never rested it was, unless both halves of the
-// press came within one frame; they did in most runs of this test and not in all, and a finger
-// never is that quick. A mouse then opens nothing. A tap is placed where the finger lifts and
-// opens what has come under it, which can be another card or a ruling's source in a new tab
-// (measured with the touch Chromium emulates; not on a phone, and not in Safari). That is the
-// page's to mend, in a change of its own.
+// A press on a result is a rest of the question: the page then says what the question found, in
+// the line above the results. That line used to take the room of its words, so the results moved
+// when it changed: down by the whole line at a question's first rest (58px at 1280x800, 100px at
+// 390x844), and by one line of text (21px) at a later rest when the sentence was longer or shorter
+// than the one before. The link was then gone from under the press before the press ended. A mouse
+// opened nothing; a finger opened what had come under it, which could be another card or a
+// ruling's source in a new tab. The line's place now has one height whatever it says, so the link
+// is pressed where it stays.
 //
-// Here the link stays where it was because the first rest is on words for which the line is as
-// tall as for the whole question (START below). A rest is not enough by itself: after one on the
-// question's first two words the line is one line of text shorter, and the press moves the link.
-test('a result followed straight after the last letter leaves the whole question behind it', async ({ page }, testInfo) => {
-  const card = () => rulings(page).first().getByRole('heading').getByRole('link', { name: COWBIRD.name })
-  // A finger on a phone: there a tap can leave the cursor in the box.
-  const follow = () => testInfo.project.use.hasTouch ? card().tap() : card().click()
-  const START = COWBIRD.question.replace(/ eggs\?$/, '')
-  // Where the link was when it was pressed.
-  let pressed: { x: number, y: number, width: number, height: number }
-  const typeAndFollow = async () => {
-    await ask(page, START)
-    // Not ask(): that waits for the address, and this must be quicker than the address.
-    await box(page).fill(COWBIRD.question)
-    pressed = await card().boundingBox()
-    await follow()
-    await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${COWBIRD.id}$`))
-    await expect(page.getByRole('dialog').locator('.card-content .title')).toHaveText(COWBIRD.name)
-  }
-  const expectQuestion = async () => {
-    await expect(page).toHaveURL(address(COWBIRD.question))
-    await expect(box(page)).toHaveValue(COWBIRD.question)
-    await expect(rulings(page).first().locator('.ruling-text')).toHaveText(COWBIRD.ruling)
-    // What the page says of the whole question takes the room it had for the question without its
-    // last word, so the press moved nothing. If this fails, the press was a race again.
-    expect(await card().boundingBox(), 'where the link is, against where it was pressed').toEqual(pressed)
-  }
+// What the question was when it last rested, before the press:
+const BEFORE_THE_PRESS: [string, string | null][] = [
+  // Nothing: the whole question comes at once, as a paste brings it, or typing without a pause.
+  // The page has said nothing yet.
+  ['has not rested', null],
+  // Words of which the page says a shorter sentence than of the whole question.
+  ['rested on its first two words', 'Can the'],
+  // Words of which the page says the same as of the whole question, but for the number.
+  ['rested before its last word', COWBIRD.question.replace(/ eggs\?$/, '')],
+]
+for (const [state, start] of BEFORE_THE_PRESS) {
+  test(`a result pressed straight after the last letter of a question that ${state} opens its card and leaves the whole question behind it`,
+    async ({ page }, testInfo) => {
+      const card = () => rulings(page).first().getByRole('heading').getByRole('link', { name: COWBIRD.name })
+      // Where the link was when it was pressed.
+      let pressed: { x: number, y: number, width: number, height: number }
+      // The page's clock is the test's. From the last letter to the end of the press only as much
+      // time passes on the page as the test lets pass: 100 ms in which the page draws the
+      // question's results, and the 60 ms of the press. So the 400 ms after which a question
+      // rests by itself are never over before the press, however busy the machine is, and the
+      // press is the rest, as it is for a player who is quicker than 0.4 s.
+      let hour = 8
+      await page.clock.install({ time: new Date(Date.UTC(2026, 0, 1, hour)) })
+      const typeAndFollow = async () => {
+        // The question as it stood before, rested and in the address.
+        if (start) await ask(page, start)
+        else {
+          await box(page).fill('')
+          await expect(page).toHaveURL(/\/wingsearch\/rulings$/)
+          await expect(status(page)).not.toHaveClass(/waiting/)
+        }
+        await page.clock.pauseAt(new Date(Date.UTC(2026, 0, 1, ++hour)))
+        await box(page).fill(COWBIRD.question)
+        await page.clock.runFor(100)
+        await expect(status(page)).toHaveClass(/waiting/)
+        pressed = await card().boundingBox()
+        await press(page, card(), !!testInfo.project.use.hasTouch, () => page.clock.runFor(60))
+        await page.clock.resume()
+        await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${COWBIRD.id}$`))
+        await expect(page.getByRole('dialog').locator('.card-content .title')).toHaveText(COWBIRD.name)
+      }
+      const expectQuestion = async () => {
+        await expect(page).toHaveURL(address(COWBIRD.question))
+        await expect(box(page)).toHaveValue(COWBIRD.question)
+        await expect(rulings(page).first().locator('.ruling-text')).toHaveText(COWBIRD.ruling)
+        // The page now says what the whole question found, and the link is where it was pressed.
+        await expect(status(page)).not.toHaveClass(/waiting/)
+        expect(await card().boundingBox(), 'where the link is, against where it was pressed').toEqual(pressed)
+      }
 
+      await page.goto('./rulings')
+      await typeAndFollow()
+      await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
+      await expectQuestion()
+
+      // And with the whole question already in the address, changed and typed again.
+      await typeAndFollow()
+      await page.goBack()
+      await expectQuestion()
+    })
+}
+
+interface Seen {
+  /** What follows the line in the page's scroller: the introduction, or a question's results. */
+  intro: boolean
+  /** The top of whatever follows the line; null when nothing does. */
+  begins: number | null
+  /** The rulings on the page in a few words: how many, and how the first begins. */
+  rulings: string
+  /** The top of the first ruling, and of the examples the introduction offers. */
+  first: number | null
+  examples: number | null
+  /** Whether the line is out of sight, waiting for the typing to rest, and all it says. */
+  waiting: boolean
+  said: string
+}
+
+// Nothing under the line above the results moves when the typing rests, whatever the line then
+// says: the line's place is as tall for one sentence as for another, from the first letter in the
+// box. After every change of the page, and on every frame, the page is looked at as it is drawn:
+// where the results begin, where the first ruling is, where the examples of the introduction are.
+async function expectNothingMovesWhenTheTypingRests(page: Page) {
+  const NONE = 'No ruling on this site is close to this question.'
+  const said = finder(page).getByRole('status')
   await page.goto('./rulings')
-  await typeAndFollow()
-  await page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true }).click()
-  await expectQuestion()
+  await expect(box(page)).toBeFocused()
+  await page.evaluate(() => document.fonts.ready)
+  await finder(page).evaluate(dialog => {
+    const seen: Seen[] = (window as any).seen = []
+    const body = dialog.querySelector('.finder-body')
+    const top = (el: Element) => el ? el.getBoundingClientRect().top : null
+    const look = () => {
+      const rulings = body.querySelectorAll('.ruling')
+      seen.push({
+        intro: !!body.querySelector('.finder-intro'),
+        begins: top(body.children[1]),
+        rulings: `${rulings.length} ${rulings[0]?.textContent.trim().slice(0, 60) ?? ''}`,
+        first: top(rulings[0]),
+        examples: top(body.querySelector('.examples')),
+        waiting: !!body.querySelector('.finder-status.waiting'),
+        said: body.querySelector('.finder-status').textContent.trim().replace(/\s+/g, ' '),
+      })
+    }
+    new MutationObserver(look).observe(dialog, { childList: true, characterData: true, attributes: true, subtree: true })
+    const frame = () => { look(); requestAnimationFrame(frame) }
+    frame()
+  })
+  const rested = async (says: string | RegExp) => {
+    await expect(status(page)).not.toHaveClass(/waiting/)
+    await expect(said).toHaveText(says)
+  }
 
-  // And with the whole question already in the address, changed and typed again.
-  await typeAndFollow()
-  await page.goBack()
-  await expectQuestion()
+  // Letter by letter, with a rest on the first two words, of which the page says its shortest line.
+  await box(page).pressSequentially('Can the', { delay: 20 })
+  await rested(NONE)
+  await box(page).pressSequentially(' Bronzed Cowbird hold any eggs?', { delay: 20 })
+  await rested(/^The \d closest rulings, best match first\.$/)
+  // Then one question after another, each of which the page says another line of: three rulings
+  // that are only the nearest, a card's page, and ten close rulings, which is its longest line.
+  await box(page).fill(UNSETTLED)
+  await rested(NONE)
+  await expect(status(page)).toContainText('These 3 are only the nearest by wording')
+  await box(page).fill('Mallard')
+  await rested(NONE)
+  await expect(status(page)).toContainText('Try the words printed on the card.')
+  await box(page).fill('eggs')
+  await rested('The 10 closest rulings, best match first.')
+  // And the box emptied: the introduction comes back, and the empty box rests.
+  await box(page).fill('')
+  await expect(finder(page).locator('.examples')).toBeVisible()
+  await expect(page).toHaveURL(/\/wingsearch\/rulings$/)
+  await rested('')
+
+  const seen: Seen[] = await page.evaluate(() => (window as any).seen)
+  const places = (values: number[]) => [...new Set(values.filter(value => value !== null))]
+  const asked = seen.filter(entry => !entry.intro)
+  const empty = seen.filter(entry => entry.intro)
+
+  // The walk saw what it is about: the rulings of four questions before and after the question
+  // rested, five different lines, and the emptied box before it rested.
+  const before = new Set(asked.filter(entry => entry.waiting && entry.first !== null).map(entry => entry.rulings))
+  const after = new Set(asked.filter(entry => !entry.waiting && entry.first !== null).map(entry => entry.rulings))
+  const both = [...after].filter(rulings => before.has(rulings))
+  expect(both.length, 'lists of rulings seen before and after a rest').toBeGreaterThanOrEqual(4)
+  expect(new Set(asked.filter(entry => !entry.waiting).map(entry => entry.said)).size, 'lines the page said').toBeGreaterThanOrEqual(5)
+  expect(empty.some(entry => entry.waiting), 'the emptied box was seen before it rested').toBe(true)
+
+  // Where the results begin is one place, from the first letter to the last answer.
+  expect(places(asked.map(entry => entry.begins)), 'where the results began while questions were typed and rested').toHaveLength(1)
+  // And the first ruling of each list is where it was before the question rested.
+  for (const rulings of after) {
+    const first = places(asked.filter(entry => entry.rulings === rulings).map(entry => entry.first))
+    expect(first, `where the first of these rulings was: ${rulings}`).toHaveLength(1)
+  }
+  // With no question in the box the line has no place: the examples are where they were when the
+  // page was opened, at once and not only when the empty box has rested.
+  expect(places(empty.map(entry => entry.examples)), 'where the examples were, before the first letter and after the last').toHaveLength(1)
+}
+
+test('nothing under the line above the results moves when the typing rests, whatever the line then says', async ({ page }) => {
+  await expectNothingMovesWhenTheTypingRests(page)
+})
+
+// The line is longest in lines of text where the page is narrowest, and the dialog is not the
+// whole screen from 600px.
+for (const [width, height] of [[320, 568], [768, 1024], [1920, 1080]]) {
+  test.describe(`at ${width}px wide`, () => {
+    test.use({ viewport: { width, height } })
+
+    test('nothing under the line above the results moves when the typing rests, whatever the line then says', async ({ page }) => {
+      await expectNothingMovesWhenTheTypingRests(page)
+    })
+  })
+}
+
+// The lines that give the place its height are for the eye only. A screen reader is told one
+// line, the one the page shows, and finds no other when it reads the page.
+test('the lines that keep the line\'s place are nothing to a screen reader', async ({ page }) => {
+  await page.goto('./rulings')
+  await ask(page, COWBIRD.question)
+  expect(await room(page).count(), 'lines laid in the place').toBeGreaterThan(5)
+  for (const line of await room(page).all()) {
+    await expect(line).toBeHidden()
+    await expect(line).toHaveAttribute('aria-hidden', 'true')
+  }
+  await expect(finder(page).getByRole('status')).toHaveCount(1)
+  await expect(finder(page).getByRole('status')).toHaveText(/^The \d+ closest rulings, best match first\.$/)
+
+  // What a screen reader finds on the page: the line it shows, once, and none of the others.
+  const close = await finder(page).ariaSnapshot()
+  expect(close.match(/closest rulings, best match first\./g), close).toHaveLength(1)
+  expect(close.match(/not an answer to your question/g), close).toHaveLength(1)
+  expect(close).not.toContain('No ruling on this site')
+  expect(close).not.toContain('nearest by wording')
+  expect(close).not.toContain('Try the words')
+
+  await ask(page, UNSETTLED)
+  const none = await finder(page).ariaSnapshot()
+  expect(none.match(/No ruling on this site is close to this question\./g), none).toHaveLength(1)
+  expect(none.match(/only the nearest by wording/g), none).toHaveLength(1)
+  expect(none).not.toContain('closest ruling')
+  expect(none).not.toContain('not an answer')
 })
 
 // The card's dialog replaces this one, which is built again on the way back. The list keeps its

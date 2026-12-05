@@ -3,7 +3,7 @@ import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog'
 import { Store } from '@ngrx/store'
 import { BirdCard, BonusCard } from '../store/app.interfaces'
 import { State } from '../store/router'
-import { RulingEntry, RulingSearchResult, cardName, rulingFinder } from '../store/ruling-finder'
+import { CLOSE_LIMIT, NEAREST_LIMIT, RulingEntry, RulingSearchResult, cardName, rulingFinder } from '../store/ruling-finder'
 import { ViewAddressService } from '../view-address.service'
 
 /**
@@ -47,6 +47,44 @@ export interface RulingFinderData {
 // address is there by the time anybody copies it or follows a link.
 export const REST_DELAY = 400
 
+/** What the line above the results says: the status a screen reader is told, then what to make of it. */
+export interface RulingFinderLine {
+  outcome: string
+  caveat: string
+}
+
+/**
+ * The line for a page of `hits` rulings that is close to its question or not; `named` is whether
+ * the question names a card, which only matters when there is no ruling to show.
+ */
+export function lineFor(close: boolean, hits: number, named: boolean): RulingFinderLine {
+  if (close) return {
+    outcome: hits === 1 ? 'The closest ruling.' : `The ${hits} closest rulings, best match first.`,
+    // The line that keeps a ruling from being read as an answer.
+    caveat: 'Rulings this site already holds, not an answer to your question. '
+      + 'A ruling can be older than a newer reply from the publisher.',
+  }
+  return {
+    outcome: 'No ruling on this site is close to this question.',
+    caveat: hits === 1 ? 'This one is only the nearest by wording, and may be about something else.'
+      : hits ? `These ${hits} are only the nearest by wording, and may be about something else.`
+      // A card the question names was recognised, and its page follows: no telling the reader to name it.
+      : named ? 'Try the words printed on the card.' : 'Try the words printed on the card, or name the card.',
+  }
+}
+
+/**
+ * Every line the page can say. The template lays them all in the line's place, out of sight, so
+ * that the place is as tall as the tallest of them at the width in use: the line then has one
+ * height whatever it says, and no ruling under it moves when it changes (see the stylesheet).
+ */
+export const EVERY_LINE: RulingFinderLine[] = [
+  ...Array.from({ length: CLOSE_LIMIT }, (_, index) => lineFor(true, index + 1, false)),
+  ...Array.from({ length: NEAREST_LIMIT }, (_, index) => lineFor(false, index + 1, false)),
+  lineFor(false, 0, true),
+  lineFor(false, 0, false),
+]
+
 /**
  * The rules question page: a question in plain words, and under it the rulings the site holds that
  * come closest to it (see store/ruling-finder.ts). Nothing here is written by the app: a result is
@@ -74,6 +112,7 @@ export class RulingFinderComponent implements OnDestroy {
   private host: HTMLElement = inject(ElementRef).nativeElement
 
   readonly titleId = RULING_FINDER_TITLE_ID
+  readonly EVERY_LINE = EVERY_LINE
   // The widest general ruling reaches 315 cards; the rest are behind a button, as in the rulings view.
   readonly CARD_LIMIT = 8
 
@@ -112,25 +151,17 @@ export class RulingFinderComponent implements OnDestroy {
     return question ? this.finder().search(question) : null
   })
 
-  /** What the question found, in one sentence. Empty while there is no question. */
-  readonly outcome = computed(() => {
+  /** What the page says of what the rested question found, or null while there is none. */
+  private readonly line = computed<RulingFinderLine | null>(() => {
     const page = this.verdict()
-    if (!page) return ''
-    if (!page.close) return 'No ruling on this site is close to this question.'
-    return page.hits.length === 1 ? 'The closest ruling.' : `The ${page.hits.length} closest rulings, best match first.`
+    return page ? lineFor(page.close, page.hits.length, page.namedCards.length > 0) : null
   })
 
+  /** What the question found, in one sentence. Empty while there is no question. */
+  readonly outcome = computed(() => this.line()?.outcome ?? '')
+
   /** What to make of it: the line that keeps a ruling from being read as an answer. */
-  readonly caveat = computed(() => {
-    const page = this.verdict()
-    if (!page) return ''
-    if (page.close) return 'Rulings this site already holds, not an answer to your question. '
-      + 'A ruling can be older than a newer reply from the publisher.'
-    if (page.hits.length === 1) return 'This one is only the nearest by wording, and may be about something else.'
-    if (page.hits.length) return `These ${page.hits.length} are only the nearest by wording, and may be about something else.`
-    // A card the question names was recognised, and its page follows: no telling the reader to name it.
-    return page.namedCards.length ? 'Try the words printed on the card.' : 'Try the words printed on the card, or name the card.'
-  })
+  readonly caveat = computed(() => this.line()?.caveat ?? '')
 
   /**
    * The lists the page shows: the rulings the question's words found, then the page of each card it
