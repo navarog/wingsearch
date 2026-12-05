@@ -1,0 +1,419 @@
+{
+ "bird": "Anarhynchus frontalis",
+ "name": "Wrybill",
+ "works": [
+  "buller1873",
+  "buller1888"
+ ],
+ "hero": {
+  "figure": "buller1888-plate-wrybill",
+  "alt": "A small grey and white shore bird with a long black bill and a dark band on its breast, standing on sand before a rock.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap88"
+  },
+  "credit": "Part of a plate by J. G. Keulemans, in Buller, 1888.",
+  "note": "The orange feet at the top are another bird’s: the plate shows two."
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "Its bill curves to the right.",
+    "on": [
+     "right",
+     "always"
+    ]
+   },
+   "more": {
+    "id": "ff1b",
+    "say": "Even at an early stage the bend can be seen, though it is slight. It is always turned to the right.",
+    "on": [
+     "always"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "When it runs, its legs, seen from the side, seem to spin like the spokes of a wheel.",
+    "on": [
+     "wheel"
+    ]
+   },
+   "more": {
+    "id": "ff2q",
+    "quote": "wheel",
+    "from": "their little black legs",
+    "to": "spokes of a wheel."
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "A writer in the book thought its shut bill would make a tube.",
+    "on": [
+     "syringe"
+    ]
+   },
+   "more": {
+    "id": "ff3b",
+    "say": "Water and insects, the writer thought, could be drawn up through it.",
+    "on": [
+     "syringe"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "In 1862 a Mr. Gray wrote that the bent bill was only a fault, and that most of these birds had straight bills.",
+    "on": [
+     "deform"
+    ]
+   },
+   "more": {
+    "id": "ff4b",
+    "say": "The book says his words about straight bills seem to have been a guess.",
+    "on": [
+     "deform"
+    ]
+   }
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "delapouite/flying-beetle",
+    "word": {
+     "id": "eat1",
+     "word": "scoop",
+     "from": "insects",
+     "to": "insects"
+    }
+   },
+   {
+    "icon": "delapouite/caterpillar",
+    "word": {
+     "id": "eat2",
+     "word": "scoop",
+     "from": "their larvæ",
+     "to": "their larvæ"
+    }
+   },
+   {
+    "icon": "delapouite/shrimp",
+    "word": {
+     "id": "eat3",
+     "word": "food88",
+     "from": "minute crustaceans",
+     "to": "minute crustaceans"
+    }
+   }
+  ],
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "It runs fast round the stones and pushes its bill in sideways at every step.",
+     "on": [
+      "scoop"
+     ]
+    },
+    "more": {
+     "id": "eatb1b",
+     "say": "That is how it gets at the insects hiding there.",
+     "on": [
+      "scoop"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb2",
+     "say": "The tip of its bill is strong enough to push between and under stones.",
+     "on": [
+      "thrust"
+     ]
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "len"
+  },
+  "bars": [
+   {
+    "label": "Its bill, along the bend",
+    "num": {
+     "id": "bill",
+     "number": "bill"
+    }
+   }
+  ],
+  "wingspan": {
+   "id": "span",
+   "none": "No book we have read gives its wingspan.",
+   "looked": "Buller, 1873, pp. 216–219: gives the folded wing (“wing, from flexure, 4·75”), not the spread of both wings. Buller, 1888, vol. 2, pp. 9–10: none. Wikidata, item Q901136, read on 4 December 2026 at 20:23 UTC: no wingspan."
+  },
+  "weight": {
+   "id": "weight",
+   "none": "No book we have read gives its weight.",
+   "looked": "Buller, 1873, pp. 216–219, and Buller, 1888, vol. 2, pp. 9–10: none. Wikidata, item Q901136, read on 4 December 2026 at 20:23 UTC: one mass, 11.4 gram, marked as a weight at birth; none of a grown bird."
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "The grown male is dark grey above and pure white below.",
+     "on": [
+      "look"
+     ]
+    },
+    "more": {
+     "id": "look1b",
+     "say": "A broad band of velvety black crosses the top of his breast.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "The female looks much like the male, but her band is much narrower and a duller black.",
+     "on": [
+      "female"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "places": [
+   {
+    "kind": "lives",
+    "word": {
+     "id": "map1",
+     "word": "spread88",
+     "from": "in both the North and South Islands",
+     "to": "in both the North and South Islands"
+    }
+   },
+   {
+    "kind": "breeds",
+    "word": {
+     "id": "map2",
+     "word": "where",
+     "from": "the Plains of Canterbury",
+     "to": "the Plains of Canterbury",
+     "also": [
+      "young10"
+     ]
+    },
+    "why": {
+     "id": "map2w",
+     "say": "a young bird, probably about ten days out of the egg, was got on the bed of the Rakaia, a river that crosses these plains",
+     "on": [
+      "young10",
+      "where"
+     ]
+    }
+   },
+   {
+    "kind": "winters",
+    "word": {
+     "id": "map3",
+     "word": "north88",
+     "from": "in the Bay of Plenty",
+     "to": "in the Bay of Plenty"
+    },
+    "why": {
+     "id": "map3w",
+     "quote": "north88",
+     "from": "particularly plentiful",
+     "to": "winter months"
+    }
+   }
+  ],
+  "which": {
+   "id": "which",
+   "say": "The 1873 book names a river, the Rakaia, which crosses the Plains of Canterbury. The two islands and the bay are named in the newer edition of the book (1888).",
+   "on": [
+    "where",
+    "spread88",
+    "north88"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It lives along the shores of both islands of New Zealand.",
+     "on": [
+      "spread88"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "You mostly meet it in small flocks.",
+     "on": [
+      "food88"
+     ]
+    },
+    "more": {
+     "id": "liv2b",
+     "say": "That is on the smooth ocean beach, or on the broad sandbanks and pebbly beds at the mouths of tidal rivers.",
+     "on": [
+      "food88"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "It usually lays its eggs among the pebbles of a river bed, never far from water.",
+     "on": [
+      "nest"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv4",
+     "say": "A writer in the book supposes it lives nowhere but in New Zealand.",
+     "on": [
+      "beds"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "The old book calls it the Wry-billed Plover.",
+     "on": [
+      "north88",
+      "H:s2"
+     ]
+    },
+    "more": {
+     "id": "nam2",
+     "say": "It gets its name from the odd build of its bill, which curves to the right.",
+     "on": [
+      "named",
+      "namedby"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "nam3",
+     "say": "The book gives its native name as Ngutupare.",
+     "on": [
+      "native"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "nam4",
+     "say": "Quoy and Gaimard first made it known to science. They got it on the French expedition of 1826–29.",
+     "on": [
+      "first"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its scientific names in the book’s list, by year",
+  "list": [
+   {
+    "year": {
+     "id": "syn0y",
+     "word": "syn0",
+     "from": "1830",
+     "to": "1830"
+    },
+    "names": [
+     {
+      "id": "syn0",
+      "word": "syn0",
+      "from": "Anarhynchus frontalis",
+      "to": "Anarhynchus frontalis"
+     }
+    ]
+   },
+   {
+    "year": {
+     "id": "syn1y",
+     "word": "syn1",
+     "from": "1847",
+     "to": "1847"
+    },
+    "names": [
+     {
+      "id": "syn1",
+      "word": "syn1",
+      "from": "Thinornis? frontalis",
+      "to": "Thinornis? frontalis"
+     }
+    ]
+   },
+   {
+    "year": {
+     "id": "syn2y",
+     "word": "syn2",
+     "from": "1857",
+     "to": "1857"
+    },
+    "names": [
+     {
+      "id": "syn2",
+      "word": "syn2",
+      "from": "Anarhynchus albifrons",
+      "to": "Anarhynchus albifrons"
+     }
+    ]
+   },
+   {
+    "year": {
+     "id": "syn3y",
+     "word": "syn3",
+     "from": "1862",
+     "to": "1862"
+    },
+    "names": [
+     {
+      "id": "syn3",
+      "word": "syn3",
+      "from": "Charadrius frontalis",
+      "to": "Charadrius frontalis"
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "The book contradicts itself on the breast band. P. 216 (its own description, not quoted on the page): the band is generally widest on the left side. P. 219–220 (entry `band`, proved): “far more conspicuous on the right hand side”, “about one third narrower … on the left side”. Neither is on the page.",
+  "“Breeds” for the Plains of Canterbury rests on a young bird, “probably some ten days” out of the egg, that “was obtained on the shingly bed of the Rakaia”, a river the book says is one of those that “intersect the Plains of Canterbury” (entries `young10`, `where`). The book does not say who got it, does not say it was got on the plains themselves, and does not use the word “breeds” of Canterbury. A second reader found the first wording of the note under the label wider than the book; it now says only what the book says.",
+  "The three writers’ words (Potts, as Buller transcribes him) are printed as “a writer in the book”; the ⓘ names him.",
+  "The caterpillar stands for “their larvæ” and the shrimp for “minute crustaceans”: near fits from the open icon set, not pictures of what this bird eats.",
+  "The first edition’s list of names, line 5 (“Hand-l. of B. ii. p. 17” in the text layer, “iii. p. 17” in the print and in the second edition), is left out.",
+  "Fun fact 1: “always turned to the right” is said in the book of the young bird (“At this early stage”); the page now says “always” of that early stage only, and of the grown bird only “curves to the right”.",
+  "Three passages begin with “It”, “They” or “its” (entries `wheel`, `food88`, `nest`): that they speak of this bird rests on the account’s own heading, which the proof holds for each; the passage alone does not show it.",
+  "The name “Wry-billed” is not explained as a word (“wry”: no source read for it); the page says what the book says, that the name comes from the build of the bill.",
+  "“Shingle-beds” is given as “pebbly beds” and “I presume” as “supposes”: the site’s own plain words for the book’s.",
+  "“Pure white below” (the grown male) stands only with the line under it, which gives the black band across the breast; the two are one block.",
+  "“Winters” stands for the book’s “particularly plentiful during the spring and winter months”: the label says less than the book, not more, but it drops the spring. The book’s words stand under the place.",
+  "Fun fact 3 is a surmise of the writer’s (“would form a tube … could be drawn up”); the page keeps it as one (“thought … would”, “the writer thought, could”).",
+  "“Edition” stays in the small line under the places; it is not explained.",
+  "“Tidal rivers”: the book says “our tidal rivers”, its own country’s. The page leaves “our” out; the line stands after the line on both islands. “Tidal” is not explained."
+ ]
+}

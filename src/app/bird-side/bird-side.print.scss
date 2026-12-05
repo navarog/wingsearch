@@ -1,0 +1,103 @@
+// The bird side on paper.
+@media print {
+    // The page around it. A card's page is a dialog the size of the window with its own scroller, so
+    // a printer is given its first screen and nothing else; that is how every other card's page
+    // prints. The bird side is at the end of the page and is there to be read, so where a page has it
+    // the dialog, its scroller and the pinned list behind them are let go on paper, and the page runs
+    // over as many sheets as it needs. These rules are about elements outside the component, so they
+    // are global (`::ng-deep`), and they are here and not in the site's stylesheet so that they exist
+    // only once a bird side has been drawn: the site's stylesheet, and the part of it that is written
+    // into every page, stay as they were. `!important` because Material and the CDK write several of
+    // these inline or in stylesheets that come later.
+    ::ng-deep html:has(app-bird-side) {
+        position: static !important;
+        height: auto !important;
+        overflow: visible !important;
+
+        body {
+            width: auto !important;
+            height: auto !important;
+        }
+
+        // The list behind the page, and the bar that leads back to it.
+        .flycatcher,
+        .cdk-overlay-backdrop,
+        .card-page .page-bar {
+            display: none !important;
+        }
+
+        .cdk-overlay-container,
+        .cdk-global-overlay-wrapper,
+        .cdk-overlay-pane,
+        .mat-mdc-dialog-container,
+        .mat-mdc-dialog-inner-container,
+        .mat-mdc-dialog-surface,
+        .mat-mdc-dialog-component-host,
+        .card-page {
+            position: static !important;
+            display: block !important;
+            width: auto !important;
+            height: auto !important;
+            max-height: none !important;
+            overflow: visible !important;
+        }
+
+        // The wrapper is in the browser's top layer, where an element is placed against the window
+        // whatever its `position`: from the top of the first sheet, as wide as the sheet.
+        .cdk-global-overlay-wrapper {
+            position: absolute !important;
+            inset: 0 auto auto 0 !important;
+            width: 100% !important;
+            margin: 0 !important;
+        }
+
+        .card-page .sheet {
+            margin: 0 auto;
+            box-shadow: none;
+
+            // A heading is not left alone at the foot of a sheet.
+            h2 {
+                break-after: avoid;
+            }
+        }
+    }
+
+    // A sheet's end never falls inside a fact, a picture with its lines, a number, a ruler or a line
+    // of a list, and a heading is not left alone at the foot of a sheet.
+    .facts > li,
+    .blk,
+    figure,
+    .nb,
+    .r-row,
+    .foodbar,
+    .tile,
+    .places > li,
+    .means > li,
+    .namelist > li,
+    .p-sources li,
+    .ruler,
+    .key {
+        break-inside: avoid;
+    }
+
+    .title,
+    .kicker,
+    .kind {
+        break-after: avoid;
+    }
+
+    // A browser leaves backgrounds out on paper, and the bars are backgrounds.
+    .seg > span,
+    .sw,
+    .r-track,
+    .r-bar,
+    .r-span {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    // The small "i" opens a box, which paper cannot.
+    .tie {
+        display: none !important;
+    }
+}

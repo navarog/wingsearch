@@ -1,0 +1,291 @@
+// The parts of the bird side, each with what only it has: the fun facts, what it eats, where it
+// lives, the name, the sources. The numbers and the ruler are in bird-side.ruler.scss.
+@use 'ink' as *;
+
+// ---- fun facts, beside the picture ----
+
+.p-fun {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 400px;
+    column-gap: 44px;
+    align-items: start;
+
+    > .title {
+        grid-column: 1;
+    }
+}
+
+.facts {
+    grid-column: 1;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: fact;
+
+    > li {
+        counter-increment: fact;
+        display: grid;
+        grid-template-columns: 3.375rem minmax(0, 1fr);
+        column-gap: 12px;
+        padding: 16px 0;
+        border-top: 1px solid $line;
+
+        &:first-child {
+            padding-top: 4px;
+            border-top: 0;
+        }
+
+        &::before {
+            content: counter(fact);
+            font: 3.75rem/0.9 $head;
+            color: $soft;
+            text-align: center;
+        }
+    }
+}
+
+// ---- what it eats ----
+
+.tiles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 0 0 6px;
+    padding: 0;
+    list-style: none;
+}
+
+.tile {
+    flex: 0 1 11.875rem;
+    min-width: 9.375rem;
+    padding: 14px 12px 12px;
+    border: 1px solid $line;
+    border-radius: 12px;
+    background: $white;
+    text-align: center;
+
+    svg {
+        display: block;
+        width: 76px;
+        height: 76px;
+        margin: 0 auto 8px;
+        fill: $dark;
+    }
+
+    .word {
+        font: 400 1.3125rem/1.25 $text;
+        color: $dark;
+    }
+
+    // The "i" stands under the word, in the middle of the tile.
+    .tie {
+        display: block;
+        margin-top: 6px;
+        font-size: 0;
+        line-height: 0;
+        white-space: normal;
+    }
+}
+
+.note {
+    margin: 8px 0 0;
+    font: 400 0.9375rem/1.45 $text;
+    color: $soft;
+}
+
+.looknote {
+    margin: 16px 0 0;
+}
+
+.foodbar {
+    margin: 0 0 18px;
+}
+
+.seg {
+    display: flex;
+    gap: 2px;
+    height: 28px;
+    margin-top: 6px;
+
+    span {
+        display: block;
+        border-radius: 4px;
+    }
+}
+
+.veg {
+    background: $veg;
+}
+
+.animal {
+    background: $animal;
+}
+
+.key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 28px;
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+    font: 400 1.1875rem/1.3 $text;
+}
+
+.sw {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    margin-right: 8px;
+    border-radius: 3px;
+    vertical-align: -1px;
+}
+
+.num {
+    font: 400 1.3125rem/1.2 $text;
+    font-variant-numeric: tabular-nums;
+    color: $dark;
+}
+
+// ---- where it lives ----
+
+.p-lives {
+    .kicker {
+        margin-bottom: 8px;
+    }
+
+    .blocks {
+        margin-top: 18px;
+    }
+}
+
+.legend {
+    max-width: 34em;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    > li {
+        padding: 10px 0;
+        border-top: 1px solid $line;
+
+        &:first-child {
+            padding-top: 0;
+            border-top: 0;
+        }
+    }
+
+    .kind {
+        font: 400 1.375rem/1.3 $text;
+        color: $dark;
+    }
+
+    .places {
+        margin: 2px 0 0;
+        padding: 0 0 0 22px;
+        list-style: none;
+        font: 300 1.1875rem/1.4 $text;
+    }
+
+    // Why a place stands under this word, where the book does not say it in so many words.
+    .as {
+        display: block;
+        font: 400 0.9375rem/1.35 $text;
+        color: $soft;
+    }
+}
+
+.means-label {
+    margin-top: 16px;
+}
+
+.means {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font: 400 0.9375rem/1.45 $text;
+    color: $soft;
+}
+
+.which {
+    margin: 10px 0 0;
+    font: 400 1rem/1.45 $text;
+    color: $soft;
+}
+
+// ---- the name ----
+
+.p-names {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 44px;
+    align-items: start;
+
+    > .title {
+        grid-column: 1 / -1;
+    }
+
+    .blocks {
+        grid-template-columns: minmax(0, 1fr);
+        margin-top: 0;
+    }
+}
+
+.namelist {
+    margin: 6px 0 0;
+    padding: 0;
+    list-style: none;
+
+    > li {
+        display: grid;
+        grid-template-columns: 7.75rem minmax(0, 1fr);
+        column-gap: 14px;
+        align-items: baseline;
+        padding: 10px 0;
+        border-top: 1px solid $line;
+    }
+
+    .y {
+        font: 2.125rem/1 $head;
+        letter-spacing: 0.02em;
+        color: $soft;
+    }
+
+    .nm {
+        font: 400 1.25rem/1.35 $text;
+        color: $dark;
+    }
+
+    .one {
+        display: block;
+
+        &.sci {
+            font-style: italic;
+        }
+    }
+
+    .who {
+        display: block;
+        font: 400 0.9375rem/1.3 $text;
+        color: $soft;
+    }
+}
+
+// ---- sources ----
+
+.p-sources {
+    .title {
+        font-size: 1.625rem;
+    }
+
+    ul {
+        max-width: 60em;
+        margin: 0;
+        padding-left: 20px;
+        font: 400 0.9375rem/1.5 $text;
+        color: $ink;
+    }
+
+    li {
+        margin-bottom: 5px;
+    }
+}
