@@ -240,6 +240,15 @@ With the pictures held back until the page is shown, nothing may move when they 
 The page must not be shown before the players' file has answered;
 with a file that never answers it must be shown after its three seconds,
 and when the file then comes nothing outside the part may move.
+With such a file the first card opened from the list must be held for those three seconds and the three cards opened after it for less than half of them,
+by the page's own clock,
+with one request for the file in the whole visit;
+when the file then comes,
+the page that is open must say what it brought.
+After a file that could not be fetched,
+a page that goes on to another card by a ruling's link must ask for the file again and say what it holds on that card,
+and on the first card again after Back,
+with the part still the one the page was made with.
 A picture that does not arrive must leave its place and its credit standing and no broken picture.
 On the phone a picture below the screen must be asked for once.
 And the page a card's address is served with, with scripts switched off, must show the part as text with the same link.

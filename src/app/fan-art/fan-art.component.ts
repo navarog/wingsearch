@@ -1,5 +1,4 @@
-import { Component, Input, inject, signal } from '@angular/core'
-import { toSignal } from '@angular/core/rxjs-interop'
+import { Component, Input, OnChanges, inject, signal } from '@angular/core'
 import { BirdCard } from '../store/app.interfaces'
 import { beakDirectionIcons, fanArtBeakDiffers, hasFanArtCard } from '../store/fan-art'
 import { TranslatePipe } from '../translate.pipe'
@@ -21,6 +20,10 @@ import {
  * The page shows itself once that file has answered (`BirdCardDetailComponent.holdUntilWhole()`), so
  * the part is drawn once, as it stays. A picture's place has the picture's shape from the start, and
  * the pictures are asked for when they come near the screen.
+ *
+ * The part is made once for a page and handed every card the page moves to. So it reads what is
+ * known of the file now, not what was known when it was made: a file that could not be fetched for
+ * the first card and came for a later one is the file from then on.
  */
 @Component({
   standalone: false,
@@ -28,19 +31,26 @@ import {
   templateUrl: './fan-art.component.html',
   styleUrls: ['./fan-art.component.scss']
 })
-export class FanArtComponent {
+export class FanArtComponent implements OnChanges {
   private translate = inject(TranslatePipe)
+  private communityArt = inject(CommunityArtService)
 
   @Input()
   card: BirdCard
 
-  /** The players' file: nothing while it is on its way, `null` when it could not be fetched. */
-  private readonly community = toSignal(inject(CommunityArtService).art())
+  /** The players' file as it is known now: nothing while it is on its way, `null` when it could not be fetched. */
+  private readonly community = this.communityArt.answer
 
   /** The pictures that did not arrive: such a place stays, empty, with its credit. */
   private readonly lost = signal<ReadonlySet<string>>(new Set())
 
   readonly helper = ROBBIE_HELPER
+
+  // Every card the part is handed asks for the file. The service has one request for a visit, so
+  // this is a request only for the first card and for a card after a request that failed.
+  ngOnChanges() {
+    this.communityArt.art().subscribe()
+  }
 
   get pictures(): FanArtPicture[] {
     return fanArtPictures(this.card.id, this.community())

@@ -26,6 +26,9 @@ const WIGEON: Card = { id: 618, name: 'Chiloé Wigeon' }
 // Robbie's drawing, a card in the pack and a plate: with a made-up picture, every kind of thing at once.
 const WOODPECKER: Card = { id: 2, name: 'Acorn Woodpecker' }
 const WOODSTAR: Card = { id: 2000, name: 'Amethyst Woodstar' }
+// A card of the Fan Art Pack with a ruling that links to the Common Moorhen's card, which has nothing.
+const KINGFISHER: Card = { id: 27, name: 'Belted Kingfisher' }
+const MOORHEN: Card = { id: 88, name: 'Common Moorhen' }
 const ANATOMIST: Card = { id: 1000, name: 'Anatomist' }
 
 const FORM = 'https://github.com/navarog/wingsearch/issues/new'
@@ -695,6 +698,113 @@ test('when the file of the players\' pictures does not answer, the page is shown
     expect(await order(page)).toEqual(['H2', 'none', 'submit', 'submit-note'])
     // The part is the last of this page, so what its new line pushes down is its own link and nothing else.
     expect(await places(page, true)).toEqual(before)
+  })
+
+// One request for the file serves a whole visit. A request that did not answer used to hold every
+// card's page of the visit for the page's three seconds, because each page waited for the same request.
+test('a players\' file that does not answer holds the first page of a visit and none after it', async ({ page, context, baseURL }) => {
+  test.setTimeout(120_000)
+  await returning(context, baseURL)
+  let release: () => void
+  const released = new Promise<void>(done => release = done)
+  let asked = 0
+  await page.route(FILE, async route => {
+    asked++
+    await released
+    await route.fulfill({ json: { pictures: {} } })
+  })
+  // How long a card's page keeps what it holds back, by the page's own clock: from the press on the
+  // card's tile to the first frame in which the page is there and not held back.
+  const heldFor = async (card: Card) => {
+    await searchBox(page).fill(card.name)
+    await expect(birdTile(page, card.name)).toHaveCount(1)
+    await page.evaluate(() => {
+      const watch = window as unknown as { heldFor?: number }
+      watch.heldFor = undefined
+      document.addEventListener('click', () => {
+        const pressed = performance.now()
+        const look = () => {
+          const scroller = document.querySelector('.card-page')
+          if (scroller && !scroller.classList.contains('arriving')) watch.heldFor = performance.now() - pressed
+          else requestAnimationFrame(look)
+        }
+        requestAnimationFrame(look)
+      }, { capture: true, once: true })
+    })
+    await birdTile(page, card.name).click()
+    const held = await page.waitForFunction(() => (window as unknown as { heldFor?: number }).heldFor, null, { timeout: 30_000 })
+    await shown(page, card)
+    return Math.round(await held.jsonValue())
+  }
+  const toTheList = async () => {
+    await page.goBack()
+    await expect(dialog(page)).toHaveCount(0)
+  }
+
+  await page.goto('')
+  // The first page of the visit asks for the file and gives it the page's three seconds.
+  const first = await heldFor(WIGEON)
+  expect(first, 'the first page waits for the file as long as a page waits for anything').toBeGreaterThanOrEqual(WHOLE_WITHIN - 100)
+  expect(await order(page)).toEqual(['H2', 'submit', 'submit-note'])
+  await toTheList()
+
+  // The request is still out. It has had its time: the pages after it are not held for it.
+  const later: number[] = []
+  for (const card of [BOOBY, REDSTART, KERERU]) {
+    later.push(await heldFor(card))
+    expect(asked, 'one request for the visit').toBe(1)
+    await expect(part(page).locator('.none'), 'the page does not say "nothing yet" before it knows').toHaveCount(0)
+    if (card !== KERERU) await toTheList()
+  }
+  for (const held of later)
+    expect(held, `the pages after the first were held for ${later.join(', ')} ms`).toBeLessThan(WHOLE_WITHIN / 2)
+
+  // The request went on, and the page that is open says what it brought.
+  release()
+  await expect(part(page).locator('.none')).toHaveText('No fan art for this bird yet.')
+  expect(asked, 'one request for the visit').toBe(1)
+  test.info().annotations.push({ type: 'measured', description: `with the players' file not answering, the first page of the visit was held for ${first} ms `
+    + `and the three after it for ${later.join(', ')} ms` })
+})
+
+// A page goes from card to card without being made again (a ruling's link, Back and Forward), and
+// so does its "Fan art" part. The part used to keep the answer it was made with: after a file that
+// could not be fetched, the next card asked again and got the file, and the part still showed nothing of it.
+test('after a players\' file that could not be fetched, the cards an open page goes on to say what the file holds once it has come',
+  async ({ page, context, baseURL, guard }) => {
+    await returning(context, baseURL)
+    guard.mayFail.push(FILE)
+    let asked = 0
+    await page.route(FILE, route => ++asked === 1
+      ? route.fulfill({ status: 503, body: '' })
+      : route.fulfill({ json: { pictures: { [KINGFISHER.id]: record(KINGFISHER) } } }))
+    await page.route(PICTURE, route => route.fulfill({ contentType: 'image/webp', body: flatPicture(680, 1020, [91, 127, 154, 255]) }))
+
+    await open(page, KINGFISHER)
+    // What the site knows without the file is shown, and nothing is said of the players' pictures.
+    expect(await order(page)).toEqual(['H2', 'fan-art', 'submit', 'submit-note'])
+    expect(asked).toBe(1)
+    // A mark on the part, to see that the cards that follow are shown by the same one.
+    await part(page).evaluate(el => el.setAttribute('data-made-for', 'the first card'))
+
+    const link = dialog(page).locator(`[applink="/card/${MOORHEN.id}"]`)
+    expect(await link.count(), 'a ruling of the card links to the other card').toBeGreaterThan(0)
+    await link.first().click()
+    await shown(page, MOORHEN)
+    await expect(part(page)).toHaveAttribute('data-made-for', 'the first card')
+    expect(asked, 'the next card asks for the file again').toBe(2)
+    await expect(part(page).locator('.none')).toHaveText('No fan art for this bird yet.')
+    expect(await order(page)).toEqual(['H2', 'none', 'submit', 'submit-note'])
+
+    // Back, on the card the file could not be fetched for: it has its player's picture now.
+    await page.goBack()
+    await shown(page, KINGFISHER)
+    await expect(part(page)).toHaveAttribute('data-made-for', 'the first card')
+    expect(await order(page)).toEqual(['H2', 'pictures', 'fan-art', 'submit', 'submit-note'])
+    await reach(page)
+    await expect(part(page).locator('figcaption .by')).toHaveText('By Jane Example')
+    expect((await drawn(page)).pictures.map(picture => [picture.src, picture.file])).toEqual([['assets/cards/birds-community/27.webp', '680x1020']])
+    expect(asked, 'the file that came is not asked for again').toBe(2)
   })
 
 test('a picture that does not arrive leaves its place and its credit, and no broken picture', async ({ page, context, baseURL, guard }) => {

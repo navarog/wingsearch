@@ -12,8 +12,9 @@ import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
 import { TranslatePipe } from '../../translate.pipe'
 import { PLATE_PACK, PlatePack } from '../../plates/plates.service'
-import { CommunityArtService } from '../../fan-art/community-art.service'
-import { CommunityArt } from '../../fan-art/fan-art'
+import { fakeCommunityArt } from '../../fan-art/community-art.fake'
+import { ANSWER_WITHIN, CommunityArtService } from '../../fan-art/community-art.service'
+import { COMMUNITY_ART, CommunityArt } from '../../fan-art/fan-art'
 import { FanArtComponent } from '../../fan-art/fan-art.component'
 import { initialState } from '../../store/app.reducer'
 import { BirdCard } from '../../store/app.interfaces'
@@ -52,7 +53,8 @@ describe('BirdCardDetailComponent', () => {
   // The file of the players' pictures has answered, and holds none, unless a spec says otherwise.
   const NO_PICTURES: CommunityArt = { pictures: {} }
 
-  const configure = (pack?: PlatePack, assetPack = 'silhouette', players: Observable<CommunityArt | null> = of(NO_PICTURES)) => {
+  // `players` is what the file answers a page with; with `null` the file is fetched, by the service itself.
+  const configure = (pack?: PlatePack, assetPack = 'silhouette', players: Observable<CommunityArt | null> | null = of(NO_PICTURES)) => {
     closed = jasmine.createSpy('close')
     TestBed.configureTestingModule({
       declarations: [BirdCardDetailComponent, FanArtComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe],
@@ -66,7 +68,7 @@ describe('BirdCardDetailComponent', () => {
         { provide: MatDialogRef, useValue: { close: closed } },
         // The page reads its words through the pipe's `transform()`.
         TranslatePipe,
-        { provide: CommunityArtService, useValue: { art: () => players } },
+        ...(players ? [{ provide: CommunityArtService, useValue: fakeCommunityArt(players) }] : []),
         ...(pack ? [{ provide: PLATE_PACK, useValue: pack }] : []),
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -727,6 +729,59 @@ describe('BirdCardDetailComponent', () => {
       jasmine.clock().tick(WHOLE_WITHIN)
       expect(held(silent)).toBe(false)
       expect(silent.querySelector('app-fan-art .none')).toBeNull()
+    })
+
+    // One request for the file serves the whole visit. Without a limit of its own, a request that
+    // does not answer held every card of the visit for the page's three seconds.
+    it('does not hold a later card of the visit for a players\' file that has had its time and has not answered', async () => {
+      // One length, so that the first page of a visit is not shown sooner for the file.
+      expect(ANSWER_WITHIN).toBe(WHOLE_WITHIN)
+      jasmine.clock().mockDate()
+      TestBed.resetTestingModule()
+      configure(undefined, 'silhouette', null)
+      const el = open(byName('Kererū'))
+      const request = http.expectOne(COMMUNITY_ART)
+      pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      await frames(4)
+      expect(held(el)).toBe(true)
+      jasmine.clock().tick(WHOLE_WITHIN)
+      expect(held(el)).toBe(false)
+
+      // A bird that has no fan art, so that the part has something to say once the file is there.
+      fixture.componentInstance.showCard(byName('Chiloé Wigeon'))
+      expect(held(el)).toBe(true)
+      pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      // No more time than a timer of no length takes.
+      jasmine.clock().tick(1)
+      expect(await whole(el)).toBe(true)
+      http.expectNone(COMMUNITY_ART)
+      expect(el.querySelector('app-fan-art .none')).toBeNull()
+
+      // The request went on, and the part says what it brought.
+      expect(request.cancelled).toBe(false)
+      request.flush(NO_PICTURES)
+      expect(held(el)).toBe(false)
+      expect(el.querySelector('app-fan-art .none').textContent).toBe('No fan art for this bird yet.')
+    })
+
+    it('asks for the players\' file again on the next card when it could not be fetched, and that card says what it brought', async () => {
+      TestBed.resetTestingModule()
+      configure(undefined, 'silhouette', null)
+      const el = open(byName('Kererū'))
+      http.expectOne(COMMUNITY_ART).flush('', { status: 503, statusText: 'Service Unavailable' })
+      pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      expect(await whole(el)).toBe(true)
+      expect(el.querySelector('app-fan-art .none')).toBeNull()
+
+      // The page moves to another card and is not made again, and neither is the part.
+      fixture.componentInstance.showCard(byName('Chiloé Wigeon'))
+      expect(held(el)).toBe(true)
+      pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      await frames(4)
+      expect(held(el)).toBe(true)
+      http.expectOne(COMMUNITY_ART).flush(NO_PICTURES)
+      expect(await whole(el)).toBe(true)
+      expect(el.querySelector('app-fan-art .none').textContent).toBe('No fan art for this bird yet.')
     })
   })
 

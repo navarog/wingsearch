@@ -60,8 +60,10 @@ the address of the form for every card,
 the pictures a card has there and their order,
 the credits,
 the part being the same for every choice of "Bird display",
-and a file of the players' pictures that is late,
-cannot be fetched or holds a record the site cannot credit.
+a file of the players' pictures that is late,
+cannot be fetched or holds a record the site cannot credit,
+a request for that file that does not answer (what a page that waits is told, and when),
+and the part on a card its page goes on to after a file that could not be fetched.
 `bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place),
 `src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data,
 and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page").
@@ -361,7 +363,10 @@ nothing of the part over anything else at five widths and the page's parts in th
 that nothing moves when the pictures arrive,
 with the card's place measured;
 the page waiting for the players' file,
-a file that never answers and a picture that does not arrive;
+a file that never answers,
+which holds the first page of a visit and none after it,
+an open page that goes on to another card after a file that could not be fetched,
+and a picture that does not arrive;
 and the part as text on the page a card's address is served with.
 `e2e/card-page-scrollbar.spec.ts` is the one spec that runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
 `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
@@ -1844,6 +1849,15 @@ A bonus card keeps its dialog.
   the "Fan art" part draws those pictures from it and says from it that a bird has none,
   so a page shown before the file had answered would change under the reader.
   Every card after the first of a visit has the answer at once, and a file that cannot be fetched is an answer too.
+  **A request that does not answer is waited for once in a visit.**
+  One request serves the visit, so without a limit of its own a request that never answered held every card's page for the three seconds (3.0 s each for four cards of one visit, against 0.1 to 0.2 s).
+  `CommunityArtService.art()`,
+  which is what a page waits for,
+  therefore answers with nothing once the request has been out for `ANSWER_WITHIN`,
+  the page's own three seconds (`bird-card-detail.component.spec.ts` holds the two numbers to each other),
+  counted from when the request went out and not from when a page began to wait.
+  The first page of such a visit is held for its three seconds and the pages after it are not held for the file at all.
+  The request goes on, and the part shows what it brings when it comes (see "The Fan art part of a bird's page").
   Not waited for: the bird's picture and the other backgrounds, which take no room, and the plate's picture, the pictures of the "Fan art" part and the species links, whose places are held.
   **A part added to the sheet that arrives after the page is shown needs its place held, as the links have theirs.**
   `e2e/card-page.spec.ts` holds the symbols back for one card,
@@ -2963,12 +2977,20 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   The link opens a tab of its own with `rel="noopener noreferrer"`, so GitHub is not told which page it came from, and its name for a screen reader says that it opens GitHub in a new tab.
   It sends no event: nothing in the part carries `appAnalyticsEvent`, and `e2e/fan-art-section.spec.ts` presses every link of the part with the stand-in for the tag listening.
 - **The players' file is fetched once a visit** (`CommunityArtService`), when the first bird's page opens, and the page waits for it before it shows itself (see "A bird's page").
-  A file that cannot be fetched is asked for again by the next page.
-  Until it has answered,
+  A file that cannot be fetched is asked for again by the next card, whether that card opens a page of its own or the open page goes on to it (a ruling's link, Back and Forward).
+  **The part reads what is known of the file now** (`CommunityArtService.answer`, a signal), not what was known when the part was made.
+  A page goes from card to card without being made again,
+  and so does its part;
+  while the part kept the answer it was made with,
+  a page whose first card could not fetch the file showed no player's picture and no "No fan art for this bird yet." on any card after it,
+  though the file had been fetched for them.
+  Until the file has answered,
   and when it could not be fetched,
   the part does not say that a bird has nothing;
   after the page's three seconds the page is shown without the answer,
   and when the file then arrives the part changes in sight and what is under it moves.
+  A request that has not answered within those three seconds is not waited for by any later page of the visit (see "A bird's page"),
+  so on each of those pages the part can change in sight in the same way when the file comes.
   The pack holds one picture a bird today (the record file is keyed by card id),
   so "several" is Robbie's drawing and a player's;
   the part draws a list,

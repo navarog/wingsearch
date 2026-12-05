@@ -1,5 +1,5 @@
 import { TestBed, ComponentFixture } from '@angular/core/testing'
-import { ChangeDetectorRef, NO_ERRORS_SCHEMA } from '@angular/core'
+import { NO_ERRORS_SCHEMA } from '@angular/core'
 import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
@@ -11,7 +11,8 @@ import { TranslatePipe } from '../translate.pipe'
 import { initialState } from '../store/app.reducer'
 import { BirdCard } from '../store/app.interfaces'
 import { addLocalPack } from '../store/local-packs'
-import { CommunityArtService } from './community-art.service'
+import { fakeCommunityArt } from './community-art.fake'
+import { ANSWER_WITHIN, CommunityArtService } from './community-art.service'
 import {
   COMMUNITY_ART, CommunityArt, CommunityRecord, PICTURE_TEXT, PLAYER_CREDIT, ROBBIE_CREDIT, around, englishName, fanArtPictures,
   filled, oldestFirst, submitArtUrl, withPlaces,
@@ -214,6 +215,99 @@ describe('CommunityArtService', () => {
       expect(await answer).withContext(JSON.stringify(body)).toBeNull()
     }
   })
+
+  // The "Fan art" part is made once for an open page and reads this, so it has to be the last answer and not the first.
+  it('says what is known of the file now: nothing, then that it could not be fetched, then the file a later request brought', async () => {
+    expect(service.answer()).toBeUndefined()
+    const failed = firstValueFrom(service.art())
+    expect(service.answer()).toBeUndefined()
+    http.expectOne(COMMUNITY_ART).flush('', { status: 503, statusText: 'Service Unavailable' })
+    expect(await failed).toBeNull()
+    expect(service.answer()).toBeNull()
+
+    const again = firstValueFrom(service.art())
+    expect(service.answer()).toBeNull()
+    http.expectOne(COMMUNITY_ART).flush(pack([WIGEON]))
+    expect((await again).pictures[WIGEON.id].name).toBe('Jane Example')
+    expect(service.answer()).toBe(await again)
+  })
+
+  describe('with a request that does not answer', () => {
+    // What a page that waits is told, and when.
+    let told: (CommunityArt | null)[]
+    const wait = () => service.art().subscribe(answer => told.push(answer))
+
+    beforeEach(() => {
+      told = []
+      jasmine.clock().install()
+      jasmine.clock().mockDate()
+    })
+
+    afterEach(() => jasmine.clock().uninstall())
+
+    it('tells a page that waits nothing once the request has been out for the limit, and lets the request go on', () => {
+      wait()
+      const request = http.expectOne(COMMUNITY_ART)
+      jasmine.clock().tick(ANSWER_WITHIN - 1)
+      expect(told).toEqual([])
+      jasmine.clock().tick(1)
+      expect(told).toEqual([null])
+      expect(request.cancelled).toBe(false)
+      expect(service.answer()).toBeUndefined()
+
+      // The file comes after all: the part has it, and so has the next page, at once.
+      request.flush(pack([WIGEON]))
+      expect(service.answer().pictures[WIGEON.id].name).toBe('Jane Example')
+      wait()
+      expect(told).toEqual([null, service.answer()])
+    })
+
+    it('does not keep a later page waiting for it, and does not ask a second time', () => {
+      wait()
+      const request = http.expectOne(COMMUNITY_ART)
+      jasmine.clock().tick(ANSWER_WITHIN)
+      expect(told).toEqual([null])
+
+      for (const later of [0, 1000, 60_000]) {
+        jasmine.clock().tick(later)
+        wait()
+        expect(told.length).withContext(`${later} ms later, before a timer can run`).toBe(1)
+        jasmine.clock().tick(1)
+        expect(told).withContext(`${later} ms later`).toEqual([null, null])
+        told.pop()
+      }
+      http.expectNone(COMMUNITY_ART)
+      request.flush(EMPTY)
+    })
+
+    it('counts the limit from when the request went out, not from when a page began to wait', () => {
+      wait()
+      const request = http.expectOne(COMMUNITY_ART)
+      jasmine.clock().tick(ANSWER_WITHIN - 1000)
+      wait()
+      jasmine.clock().tick(999)
+      expect(told).toEqual([])
+      jasmine.clock().tick(1)
+      expect(told).toEqual([null, null])
+      request.flush(EMPTY)
+    })
+
+    it('gives the request that follows one that failed the limit anew', () => {
+      wait()
+      http.expectOne(COMMUNITY_ART).flush('', { status: 503, statusText: 'Service Unavailable' })
+      expect(told).toEqual([null])
+      jasmine.clock().tick(ANSWER_WITHIN * 2)
+
+      wait()
+      const second = http.expectOne(COMMUNITY_ART)
+      jasmine.clock().tick(ANSWER_WITHIN - 1)
+      expect(told).toEqual([null])
+      jasmine.clock().tick(1)
+      expect(told).toEqual([null, null])
+      second.flush(EMPTY)
+      expect(service.answer()).toEqual(EMPTY)
+    })
+  })
 })
 
 describe('FanArtComponent', () => {
@@ -223,14 +317,17 @@ describe('FanArtComponent', () => {
 
   const state = (more: object = {}) => ({ app: { translatedContent: {}, language: 'en', assetPack: 'silhouette', ...more } })
 
-  const configure = (players: Observable<CommunityArt | null> = of(EMPTY), assetPack = 'silhouette') => {
+  // `players` is what the file answers with; with `null` the file is fetched, by the service itself.
+  const configure = (players: Observable<CommunityArt | null> | null = of(EMPTY), assetPack = 'silhouette') => {
     sent = jasmine.createSpy('sendEvent')
     TestBed.configureTestingModule({
       declarations: [FanArtComponent, IconizePipe, TranslatePipe, AnalyticsEventDirective],
       providers: [
         provideMockStore({ initialState: state({ assetPack }) }),
         TranslatePipe,
-        { provide: CommunityArtService, useValue: { art: () => players } },
+        provideHttpClient(),
+        provideHttpClientTesting(),
+        ...(players ? [{ provide: CommunityArtService, useValue: fakeCommunityArt(players) }] : []),
         { provide: AnalyticsService, useValue: { sendEvent: sent } },
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -240,14 +337,13 @@ describe('FanArtComponent', () => {
 
   const show = (card: BirdCard): HTMLElement => {
     fixture = TestBed.createComponent(FanArtComponent)
-    fixture.componentInstance.card = card
+    fixture.componentRef.setInput('card', card)
     fixture.detectChanges()
     return fixture.nativeElement
   }
-  // The same component, handed the next card, as the page hands it over.
+  // The same component, handed the next card, as the page hands it over: through its input.
   const next = (card: BirdCard): HTMLElement => {
-    fixture.componentInstance.card = card
-    fixture.debugElement.injector.get(ChangeDetectorRef).markForCheck()
+    fixture.componentRef.setInput('card', card)
     fixture.detectChanges()
     return fixture.nativeElement
   }
@@ -375,6 +471,46 @@ describe('FanArtComponent', () => {
     expect(order(show(WIGEON))).toEqual(['H2', 'submit', 'submit-note'])
     // What the site knows without the file is still shown.
     expect(order(next(REDSTART))).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
+  })
+
+  it('asks for the players\' file itself, once for the cards it is handed, and shows what the file brings when it comes', () => {
+    configure(null)
+    const http = TestBed.inject(HttpTestingController)
+    const el = show(WIGEON)
+    const request = http.expectOne(COMMUNITY_ART)
+    expect(order(el)).toEqual(['H2', 'submit', 'submit-note'])
+
+    next(REDSTART)
+    http.expectNone(COMMUNITY_ART)
+    request.flush(pack([WIGEON]))
+    fixture.detectChanges()
+    expect(order(next(WIGEON))).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
+    expect(order(next(byName('Kererū')))).toEqual(['H2', 'none', 'submit', 'submit-note'])
+    http.verify()
+  })
+
+  // The part is made once for an open page, which moves from card to card. It used to keep the
+  // answer it was made with: after a request that failed, no later card of that page had a player's
+  // picture or the sentence that there is none, though the file had been fetched for it.
+  it('shows, on a card the open page moves to, the file that came after a request that failed', () => {
+    configure(null)
+    const http = TestBed.inject(HttpTestingController)
+    const el = show(BOOBY)
+    http.expectOne(COMMUNITY_ART).flush('', { status: 503, statusText: 'Service Unavailable' })
+    fixture.detectChanges()
+    expect(order(el)).toEqual(['H2', 'fan-art', 'submit', 'submit-note'])
+
+    // The next card asks again, and this time the file comes.
+    expect(order(next(byName('Kererū')))).toEqual(['H2', 'submit', 'submit-note'])
+    http.expectOne(COMMUNITY_ART).flush(pack([WIGEON]))
+    fixture.detectChanges()
+    expect(order(el)).toEqual(['H2', 'none', 'submit', 'submit-note'])
+
+    next(WIGEON)
+    expect(el.querySelector('.piece img').getAttribute('src')).toBe('assets/cards/birds-community/618.webp')
+    expect(text(el.querySelector('figcaption .by'))).toBe('By Jane Example')
+    expect(order(next(BOOBY))).toEqual(['H2', 'fan-art', 'submit', 'submit-note'])
+    http.verify()
   })
 
   it('follows the page to the next card', () => {
