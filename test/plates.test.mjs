@@ -830,7 +830,7 @@ const REFUSED = [
         delete plate.evidence
         plate.licence = { name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/' }
         plate.pageSays.licence = 'This file is licensed under the Creative Commons Attribution 4.0 International license.'
-    }), /"licence": CC BY 4\.0 asks for credit, and no such licence is allowed yet\. Only the four public-domain grounds are/],
+    }), /"licence": CC BY 4\.0 asks for credit, and no such licence is allowed yet\. Only the five public-domain grounds are/],
     ['a licence beside a ground', changed(ONE, plate => { plate.licence = { name: 'CC0', url: 'https://creativecommons.org/publicdomain/zero/1.0/' } }),
         /"ground" and "licence": a plate rests on one or the other, not on both/],
 

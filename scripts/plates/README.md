@@ -321,6 +321,7 @@ margins, and in some books more. What a record's `cut` may set, and what was set
 | Cassin, *Illustrations of the Birds of California, Texas, Oregon, British and Russian America* (1862) | the plates are printed on a tint block, whose edge the cutter takes for a drawn line. Five were cut from a box set just inside the block (`box`, in pixels of the page); the sixth is bound sideways, was turned, and needed no box |
 | Temminck, *Nouveau recueil de planches coloriées d'oiseaux*; Des Murs, *Iconographie ornithologique*; Spix, *Avium species novae* | as they are |
 | *The Book of Birds* (one plate, held back) | the page has four pictures: a box around the one of the card's bird |
+| Fisher, *The Hawks and Owls of the United States*; Sharpe, *Monograph of the Paradiseidae*; Buller, *A History of the Birds of New Zealand* (one plate each, all three held back) | as they are |
 
 `threshold`, `minArea` and `holeArea` are the cutter's own three numbers; no plate needed another
 value than the cutter's own.

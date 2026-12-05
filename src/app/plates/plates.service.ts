@@ -130,9 +130,9 @@ export const groundFacts = (credit: PlateCredit, words: (text: string) => string
 }
 
 /**
- * The credits of the historical plates. About 109 kB (9 kB gzipped), so like the species links the
- * file is not in the bundle: it is fetched the first time something shows a credit, which is a
- * card's page that shows its plate or the credits list, and kept for the session.
+ * The credits of the historical plates. Like the species links the file is not in the bundle: it
+ * is fetched the first time something shows a credit, which is a card's page that shows its plate
+ * or the credits list, and kept for the session.
  */
 @Injectable({ providedIn: 'root' })
 export class PlatesService {

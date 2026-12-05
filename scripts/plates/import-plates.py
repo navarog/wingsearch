@@ -79,10 +79,10 @@ GROUNDS = ('artist', 'before-1870', 'us-before-1929', 'old-publication', 'printe
 NEED_THE_SOURCES_WORD = ('before-1870', 'old-publication')
 
 # Licences that ask for credit and that the site owner has allowed. None yet: until one is listed
-# here, a record that rests on a licence and not on one of the four grounds is refused, and so is a
+# here, a record that rests on a licence and not on one of the five grounds is refused, and so is a
 # plate whose page states such a licence beside its public-domain mark.
 # Listing a licence here is not all it takes. A credit is written from a ground (credit() below),
-# and the site has words for the four grounds only: a plate under a licence also needs its author,
+# and the site has words for the five grounds only: a plate under a licence also needs its author,
 # the licence's name and link and "adapted" where it was cut, in the credit, in the list of credits
 # and in every language, and tests for all of that.
 ALLOWED_LICENCES = ()
@@ -161,7 +161,7 @@ def ground_problems(record):
         if ground is not None:
             return ['"ground" and "licence": a plate rests on one or the other, not on both']
         if name not in ALLOWED_LICENCES:
-            return [f'"licence": {name or "a licence"} asks for credit, and no such licence is allowed yet. Only the four '
+            return [f'"licence": {name or "a licence"} asks for credit, and no such licence is allowed yet. Only the five '
                     f'public-domain grounds are ({", ".join(GROUNDS)}); the site owner allows a licence by listing it '
                     f'in ALLOWED_LICENCES']
         return [] if text(licence.get('url')) else ['"licence.url": the address of the licence\'s text']
