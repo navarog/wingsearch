@@ -484,6 +484,16 @@ Enter in the field leaves the chips, the list, the address and the filter panel 
 A misspelt name alone is still guessed and gets no chips, from a link too, and beside a filter word the chip, the note and the card stand one above the other.
 A link with a sentence and panel filters shows the cards that fit both and sets no control, and a filter that contradicts the sentence leaves the list empty under the chips.
 The word `images` alone still shows the "Bird display" select and no chips.
+Two tests go from a sentence to the daily puzzle:
+by the link on the list,
+after a chip was removed,
+the puzzle's address holds nothing of the search and nothing a game types there is written to it,
+and Back finds the sentence,
+the chip that was kept,
+the removed one still removed and the same cards,
+at an address that names no bird of the game;
+and a link to the puzzle that carries a sentence opens the puzzle at its plain address,
+with no chip.
 What Analytics is told is in [view-address.spec.ts](view-address.spec.ts): two of its tests type or open a sentence with a removed chip and fail if a word of it reaches the stand-in for the tag.
 
 [chips-first-visit.spec.ts](chips-first-visit.spec.ts) is the chips on a first visit, with the cookie banner unanswered.
@@ -510,12 +520,40 @@ above the list,
 and take a press at its middle and just inside each end.
 The banner has to be whole inside the window as well: its buttons are at its left, and a row that kept its width would push its right half out while the buttons stayed in reach.
 
+[chips-and-links.spec.ts](chips-and-links.spec.ts) is the chips beside the two links under the search panel, to the rules question page and to the daily puzzle.
+From 850px wide those links are pulled up into the foot of the room under the closed panel, which is where the chips stand; while the chips show anything the links follow the form in the flow instead.
+The file sets its own widths (320, 360, 390, 414, 600 and 760px in the phone project, 849, 850, 1000, 1199, 1280 and 1440px in the desktop one),
+each on a first visit and after the banner was declined.
+With nothing typed,
+one chip,
+six chips,
+a row that holds only notes (one of them "Not used") and sixteen chips,
+no chip,
+note,
+button of the banner or link may share room with another,
+no link with the row or with the banner,
+and the list and the first card start below them all.
+Every chip is pressed at its middle and at its cross,
+every note and each button of the banner at its middle,
+and each link at thirteen points:
+its middle,
+the middle of each edge,
+the four corners of its drawn shape and the four corners of its box.
+A link is a pill and a browser's hit test follows the rounding, so at the corners of the box the press has to land in the link's own element, which is to say on nothing that lies over it.
+While the row shows anything the row of links may have no negative margin.
+A second group (from 850px) holds the links and the first card to where they were with nothing typed,
+for the three sentences whose row fits the room,
+on a first visit and after Decline,
+and then opens the filter panel,
+where for a visitor who has answered one line of chips pushes the links and the list down and lies on neither.
+A last test makes the links stand one under the other at 850 and 1280px, as they do on a phone, and holds the same: the room the chips leave the links does not rest on their row being one line.
+
 [question-leaves.spec.ts](question-leaves.spec.ts) is the moment the banner leaves the search form:
 Accept,
 Decline,
 and the footer's "Cookie settings" before an answer,
 after which it floats in the corner.
-From 850px wide the room under the closed panel is then the 300px every other visitor has, with the rules link in its foot, and the list has to be at its place in one step.
+From 850px wide the room under the closed panel is then the 300px every other visitor has, with the two links in its foot, and the list has to be at its place in one step.
 For one build it slid there: the cards jumped up to the panel and came down again over 225 ms.
 The tests read where the list starts in every frame from the click until it has stood still for thirty frames,
 with nothing typed and with a sentence of six chips,

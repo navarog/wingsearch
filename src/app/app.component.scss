@@ -100,9 +100,13 @@ app-search app-consent {
 // Pulled up, a link gives up the 12px it keeps above itself: the 52px are its height and the 16px
 // under it, so the cards start where they did before there was a link.
 //
-// The form has a row of its own in that room (how a sentence was read), so the form is told how much
-// of the room's foot is taken, and keeps the row out of it: the 52px the links are pulled up by, and
-// 12px of air above them.
+// The form has a row of its own in that room (how a sentence was read). While that row shows
+// anything the links are not pulled up: their row follows the form, and so the chips, in the flow,
+// 12px under it. Nothing is kept free for the links then, so the two cannot lie on each other
+// however many lines the chips or the links take.
+// `--room-foot` tells the form how much of the room is the links' either way: the 52px they are
+// pulled up by, and those 12px. It is not the height of their row. The form makes the room that
+// much shorter for its own row, so the cards start where they start with nothing typed.
 @media screen and (min-width: 850px) {
     app-search:not(.with-question) {
         --room-foot: 64px;
@@ -114,6 +118,10 @@ app-search app-consent {
         > * {
             margin-top: 0;
         }
+    }
+
+    app-search.with-chips:not(.with-question) + .list-links {
+        margin-top: 12px;
     }
 }
 

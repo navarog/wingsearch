@@ -7,7 +7,7 @@
     }
   }
 </p>
-@if (read && (read.chips.length || read.text || read.unused)) {
+@if (shown) {
   <div class="understood">
     <!-- A real button each: one tap, or Enter, Space, Delete or Backspace, removes it. The name is an
          aria-label because text hidden inside the button is read with a gap before its full stop. -->

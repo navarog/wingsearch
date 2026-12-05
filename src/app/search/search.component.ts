@@ -19,12 +19,16 @@ import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.
 import { AnalyticsService } from '../analytics.service'
 import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { TranslatePipe } from '../translate.pipe'
+import { showsRow } from './understood/understood.component'
 
 @Component({
   standalone: false,
   selector: 'app-search',
   templateUrl: './search.component.html',
-  styleUrls: ['./search.component.scss']
+  styleUrls: ['./search.component.scss'],
+  // While the row of chips shows anything, what follows the form follows the row: the page's shell
+  // does not pull the links up into the room under the panel then (app.component.scss).
+  host: { '[class.with-chips]': 'showsRow()' }
 })
 export class SearchComponent implements OnInit {
   private store = inject<Store<{
@@ -100,6 +104,7 @@ export class SearchComponent implements OnInit {
   fanArtCards: Observable<number>
   // How the reducer read the search box as a sentence, or null when it did not (see sentence-search.ts).
   understood: Observable<Understood>
+  readonly showsRow = this.store.selectSignal(({ app }) => showsRow(app.understood))
 
   canFitStats: boolean
 

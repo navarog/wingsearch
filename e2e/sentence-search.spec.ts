@@ -1,4 +1,5 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
+import { ZONE, answerOf, at, guess, helpSheet, reveal, wrongGuesses } from './daily'
 import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters, pressesMissed } from './fixtures'
 
 // A search read as a sentence (src/app/store/sentence-search.ts) in the real build: the chips under
@@ -128,11 +129,13 @@ test('chips that need more room than the open filter panel leaves push the cards
 })
 
 // The link to the rules question page shares the room under the panel with the row. For a visitor who
-// has answered the cookie question it is pulled up into the foot of that room, from 850px wide, so the
-// row keeps the foot free: pulled up behind a row that fills the room, the link lay over the last chips
-// (with the panel open the room is 100px, and one row of chips and the link are already more). Tried
-// at the project's size and at a width between 850 and 1100px; chips-first-visit.spec.ts has the same
-// with the question unanswered, where the link follows the form instead.
+// has answered the cookie question it is pulled up into the foot of that room, from 850px wide, while
+// the row shows nothing. While the row shows anything the link follows the form in the flow, 12px under
+// the row: pulled up behind a row that fills the room, it lay over the last chips (with the panel open
+// the room is 100px, and one row of chips and the link are already more). Tried at the project's size
+// and at a width between 850 and 1100px; chips-first-visit.spec.ts has the same with the question
+// unanswered, where the link follows the form whatever the row shows, and chips-and-links.spec.ts
+// holds the row beside both links of that place, the one to the daily puzzle too, at more widths.
 for (const size of [null, { width: 900, height: 700 }]) {
   test.describe(`the row of chips and the rules link, for a visitor who has answered${size ? ', at 900px wide' : ''}`, () => {
     if (size) test.use({ viewport: size })
@@ -191,8 +194,8 @@ for (const size of [null, { width: 900, height: 700 }]) {
       await expect.poll(() => page.locator('app-understood').evaluate(el => el.getAnimations().length)).toBe(0)
 
       const { row: chips, link: under } = await expectOneUnderTheOther(page, 12)
-      // The distance the link keeps from what is above it wherever it is in the flow. From 850px it is
-      // the foot the row leaves free, less what the link is pulled up by.
+      // The distance the link keeps from what is above it wherever it is in the flow, which from 850px
+      // is where it is while the row shows anything.
       expect(round(under.y - (chips.y + chips.height)), 'between the row and the link').toBe(12)
     })
   })
@@ -384,6 +387,82 @@ test.describe('a sentence and the address', () => {
       await expect(tiles(page)).toHaveCount(1)
       expect(await shown(page)).toEqual(removed)
     })
+
+  // The daily puzzle (daily.spec.ts) is a page of its own, at the address people share, and it is no
+  // view of the list: its address holds nothing of a search. The list's entry in the history keeps the
+  // sentence and the removed chip, so the way back finds both, and the list's address has heard
+  // nothing of the game that was played in between.
+  test.describe('and the daily puzzle', () => {
+    test.use(ZONE)
+
+    test('the puzzle\'s address has nothing of the sentence, and Back finds the sentence, its chips and its cards again',
+      async ({ page, guard }) => {
+        const bird = answerOf()['Common name']
+        const [wrong] = wrongGuesses(1)
+        await page.clock.install({ time: at() })
+        await page.goto('./')
+        await searchBox(page).fill(SENTENCE)
+        await expect(tiles(page)).toHaveCount(17)
+        const sentence = await shown(page)
+        expect(sentence.chips).toEqual(['Filter understood: food cost ≤ 1. Remove.', 'Filter understood: Wetland. Remove.'])
+        await chip(page, 'Wetland').click()
+        await expect(tiles(page)).toHaveCount(1)
+        await expect.poll(() => address(page)).toBe(`${FIND}&plain=wetland`)
+        const left = await shown(page)
+        expect(left.chips).toEqual(['Filter understood: food cost ≤ 1. Remove.'])
+
+        // To the puzzle by its link on the list: no `find` and no `plain` in its address, and no chip on its page.
+        await page.getByRole('link', { name: 'Birdle Guess today\'s bird Play', exact: true }).click()
+        await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
+        await expect.poll(() => address(page)).toBe('birdle')
+        await expect(row(page)).toHaveCount(0)
+        await expect(tiles(page)).toHaveCount(0)
+
+        // A game, a wrong guess and the right one: nothing typed there is written to the address.
+        await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+        await guess(page, wrong)
+        expect(address(page)).toBe('birdle')
+        await guess(page, bird)
+        await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
+        expect(address(page)).toBe('birdle')
+
+        // Back: the list as it was left, with the sentence in the box, the chip that was kept, the
+        // chip that was removed still removed, and an address that names no bird of the game.
+        await page.goBack()
+        await expect(searchBox(page)).toHaveValue(SENTENCE)
+        await expect.poll(() => address(page)).toBe(`${FIND}&plain=wetland`)
+        await expect(tiles(page)).toHaveCount(1)
+        expect(await shown(page)).toEqual(left)
+        await expect(page.locator('app-daily-page')).toHaveCount(0)
+        for (const name of [bird, wrong]) expect(decodeURIComponent(page.url())).not.toContain(name.split(' ')[0])
+
+        // One more step back is the sentence before the chip was removed, and Forward twice is the
+        // puzzle as it was left, at its own address.
+        await page.goBack()
+        await expect.poll(() => address(page)).toBe(FIND)
+        await expect(tiles(page)).toHaveCount(17)
+        expect(await shown(page)).toEqual(sentence)
+        await page.goForward()
+        await expect.poll(() => address(page)).toBe(`${FIND}&plain=wetland`)
+        await page.goForward()
+        await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
+        expect(address(page)).toBe('birdle')
+        await expect(row(page)).toHaveCount(0)
+
+        // No request of the visit carried the search in its query, or a word of it (the path of a
+        // picture may hold one: the site has a symbol named wetland).
+        expect(guard.requests.filter(url => /find|plain|cheap|wetland|tuck/i.test(decodeURIComponent(new URL(url).search)))).toEqual([])
+      })
+
+    test('a link to the puzzle that carries a sentence opens the puzzle at its plain address, with no chip', async ({ page }) => {
+      await page.clock.install({ time: at() })
+      await page.goto(`birdle${FIND}&plain=wetland`)
+      await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
+      await expect.poll(() => address(page)).toBe('birdle')
+      await expect(row(page)).toHaveCount(0)
+      await expect(tiles(page)).toHaveCount(0)
+    })
+  })
 
   test('Back and Forward step through a sentence, a filter beside it and a card, and the chips follow', async ({ page }) => {
     await page.goto('./')

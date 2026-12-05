@@ -135,6 +135,9 @@ and no group the worker fetches by itself reaches a bird picture,
 a link-preview picture,
 a card's page or the card data (see "What the service worker keeps for a visit without a connection").
 `test/i18n-markers.test.mjs` holds the language files to the symbols the site has pictures of (see "Internationalization").
+`test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
+and the language file made from it,
+to having each key once and every row the chips of a sentence read (see "Internationalization").
 `test/fan-card-corrections.test.mjs` pins nine fields of the fan-designed promo packs that were corrected against the publisher's card files (eight slips of punctuation,
 and American Wigeon's beak,
 which counts both ways),
@@ -245,6 +248,10 @@ that with the cookie banner unanswered every control of the open filter panel ta
 and so does every chip of a sentence,
 at its middle and at its cross,
 with the banner beside the row and never over it,
+that the chips,
+the banner's buttons and the two links under the search panel never lie over one another and the list starts below them all (`e2e/chips-and-links.spec.ts`,
+at twelve widths,
+before the banner is answered and after),
 that the list goes to its place in one step when the banner is answered or sent to the corner by the footer's link,
 and the view in the address (a reload,
 a copied address in a second browser,
@@ -863,16 +870,39 @@ From 850px up the room the panel used to keep below it as a margin (`--room-belo
 so the first row of cards does not move when chips appear,
 and chips that need more than the room push the cards down.
 They were positioned absolutely into the margin before, and the third row covered the cards.
-**The foot of that room is the rules link's** (see "The rules question page").
-For a visitor who has answered the cookie question `app.component.scss` pulls the link up into the room by the link's own 52px,
-and tells the form how much of the room that takes:
-`--room-foot`,
-64px,
-which is those 52 and the 12px the link keeps above it wherever it is in the flow.
-The row holds that much of its least height free, as padding.
-So under the closed panel a row can be 236px tall before anything moves, and under the open panel, where the room is 100px, one row of chips (52px) already pushes the link and the cards down, by 16px.
-Without it the pulled-up link lay 4px into a row of chips under the open panel, and over the last chips of a row that filled the room.
-Below 850px the row is in the flow and pushes the link and the cards down.
+**The foot of that room is the two links'**: the link to the rules question page and the link to the daily puzzle, in one row (`.list-links`; see "The rules question page" and "The daily puzzle").
+For a visitor who has answered the cookie question `app.component.scss` pulls that row up into the room by 52px, a link's 36px and the 16px under it, while the form's row shows nothing.
+**While the row shows anything the links are not pulled up: they follow the form, and so the chips, in the flow**, 12px under it.
+Nothing is kept free for the links then, so chips and links cannot lie on each other however many lines either takes.
+The shell's stylesheet cannot see into the form,
+so the form says on itself whether its row shows anything,
+with the class `with-chips` (`showsRow()` in `understood.component.ts` is the one answer, for the row and for the form).
+`--room-foot`, 64px, is what the shell tells the form of the links: the 52px they are pulled up by and those 12px.
+It is not the height of their row.
+The row's least height is the room less that foot whether it shows anything or not, and an empty row has the foot as padding, which is what the links are pulled up into.
+A least height that changed when the first chip appeared would slide over 225 ms, as it does with the panel.
+So the cards start where they did when chips appear:
+under the closed panel a row can be 236px tall before anything moves,
+and under the open panel,
+where the room is 100px,
+one row of chips (52px) already pushes the links and the cards down,
+by 16px.
+Before the puzzle's link came the one link was pulled up whatever the row showed, into a foot the row kept free under its chips; that rested on the foot being as tall as what was pulled into it.
+Below 850px the row is in the flow and pushes the links and the cards down.
+`e2e/chips-and-links.spec.ts` holds the chips,
+the question's two buttons and the two links to places of their own at twelve widths from 320 to 1440px,
+on a first visit and after the question was declined,
+with nothing typed,
+one chip,
+six chips,
+a "Not used" note and sixteen chips:
+none lies over another,
+each link takes a press at its middle,
+at the middle of each edge and at the corners of its shape,
+nothing lies over the corners of its box,
+and the list starts below all of them;
+from 850px the links and the first card are where they were before the chips appeared,
+also with the links made to stand one under the other.
 They live in their own component because their styles took `search.component.scss` past the 6 kB at which the build warns about a component stylesheet.
 The row's own box is styled there too, as `:host` rules of `understood.component.scss`: its least height, the foot it keeps free, its place in the grid of a first visit and the `room-opens` keyframes.
 They were in the form's stylesheet until the form gained the rules of the "Bird display" select's field and the build warned about it again.
@@ -890,12 +920,12 @@ however many there are and however long,
 because they are not in its column.
 Nothing moves when the first chip appears:
 the room is as tall as the question there,
-the rules link follows the form in the flow (it is not pulled up while the form holds the question, or it would lie over the question's buttons on a window 850 to about 1000px wide),
-and only a row taller than the question pushes the link and the cards down.
-The English question's 236px (it is 200px tall) and the link's 64px are the 300px the room is for everyone else,
+the row of links follows the form in the flow (it is not pulled up while the form holds the question, or it would lie over the question's buttons on a window 850 to about 1000px wide),
+and only a row taller than the question pushes the links and the cards down.
+The English question's 236px (it is 200px tall) and the links' 64px are the 300px the room is for everyone else,
 so the cards start 616px down the page at 1280×800 for a first visit and for a visitor who has answered alike.
 A translated question can be taller (the German one is 240px), and the cards of such a first visit start that much lower.
-**When the question leaves the form** (it is answered, or the footer's Cookie settings is opened before it is) the room is the 300px again with the link in its foot,
+**When the question leaves the form** (it is answered, or the footer's Cookie settings is opened before it is) the room is the 300px again with the links in its foot,
 and the cards are where every other visitor has them in one step:
 that is where they were with the English question,
 and 40px further up with the German one.
@@ -1221,8 +1251,9 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   From 850px the row sits in the foot of the space the search panel keeps free,
   and the cards start where they always did:
   `app-search:not(.with-question) + .list-links` in `app.component.scss` pulls the row up by a link's own height and the margin under it,
-  and tells the form how much of the space that takes,
-  so that the form's row of chips stays out of it (`--room-foot`; see "Reading a search as a sentence").
+  and only while the form's row of chips shows nothing:
+  while that row shows anything the links follow the form in the flow,
+  so that chips and links cannot lie on each other (the form says so with `with-chips`; see "Reading a search as a sentence").
   That rule asks for a form that holds no question,
   because on a first visit the cookie question is in that space,
   as content of the form (see "Cookies, consent, and preferences");
@@ -1327,9 +1358,15 @@ There is no compile-time locale build.
   the dialog is drawn before the language file is there and its card component is kept,
   so a visitor who reads the site in German gets the German card with `of cards` in English (measured on a local build, in every run; not fixed).
   Every other string that goes through `| translate` has no translation in any language file today, so nothing shows there yet; when one of them is translated, look at where it is drawn.
-- The chip labels of the sentence search are `Other` rows too (44 of them, from `Filter understood` down),
-  and what a translator writes for one is also what the search box understands in that language — see "Reading a search as a sentence".
-  All 44 are untranslated in every language today.
+- The chip labels of the sentence search are `Other` rows too:
+  the rows from `Filter understood` down,
+  and thirteen rows further up that the daily puzzle reads as well (six foods, `no nest`, `no power` and the five sets).
+  What a translator writes for one is also what the search box understands in that language — see "Reading a search as a sentence".
+  A row stands in the sheet once, so each of the thirteen is one translation for both places: the puzzle's `fish` is the chip's and the search box's.
+  `test/sentence-search-rows.test.mjs` reads the workbooks and the language files and fails on a key that stands twice in an `Other` sheet,
+  which a sheet that got those words from two sides would have,
+  and on a workbook or a language file that lacks one of the chips' rows.
+  None of the chips' rows is translated in any language today.
 - Card text embeds icon markers like `[forest]`, `[wetland]`, `[card]`; `IconizePipe` expands them into `<picture>` elements pointing at `assets/icons/png/<name>.webp`, with `dark`/`glow` variant maps.
   (The directory really is called `icons/png` and holds `.webp` files — see "The app serves WebP only" below.)
   Translators must preserve these markers — see [i18n/README.md](i18n/README.md) for the full icon table and sheet-by-sheet field docs.
@@ -1759,7 +1796,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   so the cards start where they did:
   `app-search:not(.with-question) + .list-links` in `app.component.scss` pulls the row up by a link's height and the 16px under it,
   and takes away the 12px a link keeps above itself (without that the cards started 12px lower once the question was answered).
-  On a first visit the cookie question is in that room, and the row follows the question in the flow instead: pulled up behind the question, a link would lie on it.
+  While the search form shows chips under its panel the row is not pulled up: it follows the form in the flow, 12px under the chips (see "Reading a search as a sentence").
+  On a first visit the cookie question is in that room, as content of the form, and the row follows the form in the flow instead: pulled up behind the question, a link would lie on it.
   So in a window from 850px wide the cards start, on a first visit, where they start once the question is answered, and nothing moves at the answer.
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
   `e2e/daily.spec.ts` holds a first visit at three sizes of the window:
@@ -2035,17 +2073,17 @@ The things worth knowing before touching it:
   `e2e/chips-first-visit.spec.ts` does the same for the chips of a sentence (see "Reading a search as a sentence").
   **Answering it takes it out of the form, and so does opening Cookie settings before answering.**
   From 850px the room under the closed panel is then the 300px it is for every other visitor,
-  with the rules link in its foot,
-  which is what the English question and the link under it took (a taller, translated question took more, and the list goes up by the difference);
+  with the two links in its foot,
+  which is what the English question and the links under it took (a taller, translated question took more, and the list goes up by the difference);
   the list is at its place in one step,
   as it was when the question was a sibling of the form.
-  On a phone the link and the list go up to the panel in one step.
+  On a phone the links and the list go up to the panel in one step.
   The room slides only with the panel (that section says how the row's `min-height` sees to it),
   and `e2e/question-leaves.spec.ts` reads the list's place in every frame after the answer and after the footer's link.
   **A control added under the panel goes into `.below-panel`**, where the form's layout keeps it clear of the question, and gets a test of that kind with the question unanswered.
-  The rules link is the one thing under the panel that is not in there:
+  The row of the two links is the one thing under the panel that is not in there:
   it follows the form,
-  and `--room-foot` is how the form keeps its row out of the link's place (see "Reading a search as a sentence").
+  pulled up into the room only while the form's row of chips shows nothing (see "Reading a search as a sentence").
 - `TranslatePipe` keeps its lookup in a signal.
   The banner is usually on screen before the language file arrives and calls `transform()` from a method, so a plain field left it in English.
 

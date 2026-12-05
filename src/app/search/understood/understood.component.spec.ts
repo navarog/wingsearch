@@ -3,7 +3,7 @@ import { MatIconModule } from '@angular/material/icon'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { TranslatePipe } from '../../translate.pipe'
 import { Understood } from '../../store/app.interfaces'
-import { UnderstoodComponent } from './understood.component'
+import { UnderstoodComponent, showsRow } from './understood.component'
 
 // The row of chips under the search box, rendered for real: what a chip is called, how it is removed.
 describe('UnderstoodComponent', () => {
@@ -153,6 +153,25 @@ describe('UnderstoodComponent', () => {
     show({ chips: [], text: '', either: false, unused: '' })
 
     expect(element().querySelector('.understood')).toBeNull()
+  })
+
+  // The search form asks the same question of the same reading, to say on itself whether its row
+  // shows anything (search.component.ts): the answer has to be the row's own.
+  it('answers whether it shows anything as it draws: for a chip, for a note, and not for nothing', () => {
+    const readings: Understood[] = [
+      null,
+      READ,
+      { chips: [READ.chips[1]], text: '', either: false, unused: '' },
+      { chips: [], text: 'heron egret', either: true, unused: '' },
+      { chips: [], text: '', either: false, unused: 'zzz' },
+      { chips: [], text: '', either: false, unused: '' },
+    ]
+
+    for (const read of readings) {
+      show(read)
+      expect(showsRow(read)).toBe(!!element().querySelector('.understood'))
+    }
+    expect(readings.map(showsRow)).toEqual([false, true, true, true, true, false])
   })
 
   it('translates the labels and its own words through the Other sheet', () => {

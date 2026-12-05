@@ -2,6 +2,9 @@ import { Component, EventEmitter, Input, Output, inject } from '@angular/core'
 import { Understood } from '../../store/app.interfaces'
 import { TranslatePipe } from '../../translate.pipe'
 
+/** Whether the row has anything to show for a reading: a chip, or a note about the words. */
+export const showsRow = (read: Understood): boolean => !!read && !!(read.chips.length || read.text || read.unused)
+
 /**
  * How a search that found nothing was read as a sentence (see sentence-search.ts): one chip for each
  * phrase that became a filter, then the words that went to the text search. Removing a chip leaves its
@@ -17,6 +20,10 @@ export class UnderstoodComponent {
   private translate = inject(TranslatePipe)
 
   @Input() read: Understood
+
+  get shown(): boolean {
+    return showsRow(this.read)
+  }
 
   // The words of the chip that was removed, its place in the row, and whether a finger removed it.
   @Output() removed = new EventEmitter<{ words: string, index: number, touch: boolean }>()

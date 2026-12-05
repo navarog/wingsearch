@@ -929,6 +929,39 @@ describe('SearchComponent template', () => {
       expect(chips().length).toBe(2)
     })
 
+    // The page pulls the two links that follow the form up into the room the form keeps under its
+    // panel, and that room is the row's too. The page's stylesheet cannot see into the form, so the
+    // form says on itself whether its row shows anything, and the links follow it in the flow then.
+    it('are told of on the form itself, for as long as the row shows anything', () => {
+      const form: HTMLElement = fixture.nativeElement
+      expect(form.classList).not.toContain('with-chips')
+
+      show([CHEAP, WETLAND])
+      expect(form.classList).toContain('with-chips')
+      expect(form.querySelector('app-understood .understood')).toBeTruthy()
+
+      show(null)
+      expect(form.classList).not.toContain('with-chips')
+      expect(form.querySelector('app-understood .understood')).toBeNull()
+    })
+
+    it('are told of when the row holds no chip and only a note about the words', () => {
+      const form: HTMLElement = fixture.nativeElement
+      const note = (understood: { chips: typeof CHEAP[], text: string, either: boolean, unused: string }) => {
+        TestBed.inject(MockStore).setState({ app: { ...reading(null).app, understood } })
+        fixture.detectChanges()
+      }
+
+      note({ chips: [], text: 'white stork', either: false, unused: 'eggs' })
+      expect(form.classList).toContain('with-chips')
+      expect(form.querySelectorAll('app-understood .understood-note').length).toBe(2)
+
+      // A reading with nothing to say draws no row, and the form says nothing.
+      note({ chips: [], text: '', either: false, unused: '' })
+      expect(form.classList).not.toContain('with-chips')
+      expect(form.querySelector('app-understood .understood')).toBeNull()
+    })
+
     it('sit outside the panel header, which is a button itself', () => {
       show([CHEAP, WETLAND])
 
