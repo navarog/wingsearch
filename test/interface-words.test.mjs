@@ -60,13 +60,6 @@ const NOT_WORDS = {
   'Can I look through the discard pile?': 'an example question to the English rulings, as above',
 };
 
-// The words of a plate's credit are the plates' own and arrive with them: the site has no plate
-// yet, nobody is shown these, and test/card-page.test.mjs asks for their rows from the day
-// extra-assets.json has a `plates` entry. The grounds on which a plate is in the public domain
-// are a table of the plates' service, which the plate's component hands to the lookup.
-const PLATE_FILES = /^src\/app\/page-plate\//;
-const PLATE_GROUND = /^Public domain: /;
-
 // The names of the fields of the card data (`'Common name'`, `'Power text'`): the code names a
 // field in quotes wherever it reads one, and a field's name is never shown.
 const FIELDS = new Set(['master', 'hummingbirds', 'bonus'].flatMap(name =>
@@ -275,7 +268,6 @@ const SYMBOLS = [...new Set(MARKED_IN.flatMap(file => [...read(file).matchAll(/\
 const SYMBOL_WORDS = '{name} icon';
 
 const other = code => JSON.parse(read(`src/assets/data/i18n/${code}.json`)).other;
-const hasPlates = 'plates' in JSON.parse(read('src/assets/data/extra-assets.json'));
 const placesOf = text => [...text.matchAll(/\{(\w+)(?:\|[^{}]*)?\}/g)].map(([, name]) => name).sort();
 
 // ---- the tests ----
@@ -339,7 +331,6 @@ test('no text of the interface is written outside the lookup', () => {
   for (const { file, bare } of READ) {
     for (const { line, text, why } of bare) {
       if (file.endsWith('.ts') && text in NOT_WORDS) { used.add(text); continue; }
-      if (file.endsWith('.ts') && PLATE_FILES.test(file) && PLATE_GROUND.test(text)) continue;
       outside.push(`${file}:${line}  "${text}"  (${why})`);
     }
   }
@@ -367,7 +358,6 @@ test('every text handed to the lookup is a row of the Other sheet in every langu
   for (const code of LANGUAGES) {
     const rows = other(code);
     for (const [text, where] of KEYS) {
-      if (!hasPlates && where.every(place => PLATE_FILES.test(place))) continue;
       if (!(text in rows)) missing.push(`${code}: "${text}"  (${where[0]})`);
     }
   }

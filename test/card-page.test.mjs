@@ -4,12 +4,12 @@
 // - Its words. Every string the page hands to the translation is a row of the `Other` sheet in
 //   every language's workbook, so a translator is shown it; and the fold's line on a phone,
 //   "The card in words", is translated in all eleven.
-// - Its plate. Where the site has a historical plate for a card, the page shows it at its end,
-//   and asks for the picture only when it comes into view (page-plate.spec.ts). The service worker
-//   must not fetch plates ahead of time either: they are a picture for each card, like the birds'
-//   own, and are kept once a visit has shown them. The site has no plate yet, so this is held on
-//   the addresses the page would ask for, with a stand-in pack of two cards. The words of a
-//   plate's credit are rows that come with the plates: they are asked for once the site has one.
+// - Its plate. Where the site has a historical plate for a card and the visitor has chosen the
+//   plates, the page shows it at its end, and asks for the picture only when it comes into view
+//   (page-plate.spec.ts). The service worker must not fetch plates ahead of time either: they are
+//   a picture for each card, like the birds' own, and are kept once a visit has shown them. This
+//   is held on the addresses the page asks for, for a bird and a hummingbird card. The words of a
+//   plate's credit are rows that come with the plates: they are asked for while the site has one.
 // Run with `npm run test:data`.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -41,9 +41,9 @@ const powerTitles = [...read('src/app/store/card-words.ts').match(/POWER_TITLES[
 const WORDS = [...new Set([...TEMPLATES.flatMap(wordsOf), ...powerTitles])];
 
 // The words of a plate's credit: the ones its template hands over, and the grounds, which it takes
-// from a table. A ground's text can be written as two strings joined by `+`.
-const plateService = read('src/app/page-plate/page-plates.service.ts');
-const grounds = [...plateService.match(/GROUND_TEXT[^=]*=\s*\{([\s\S]+?)\n\}/)[1].matchAll(/:\s*((?:'(?:[^'\\]|\\.)*'\s*\+?\s*)+)/g)]
+// from a table whose texts are marked `phrase('…')`.
+const plateService = read('src/app/plates/plates.service.ts');
+const grounds = [...plateService.match(/GROUND_TEXT[^=]*=\s*\{([\s\S]+?)\n\}/)[1].matchAll(/:\s*(?:phrase\()?((?:'(?:[^'\\]|\\.)*'\s*\+?\s*)+)/g)]
   .map(([, joined]) => [...joined.matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(([, part]) => part).join(''));
 const PLATE_WORDS = [...new Set([...wordsOf(PLATE_TEMPLATE), ...grounds])];
 // Whether the site has plates: the entry of extra-assets.json the page reads.
@@ -125,9 +125,9 @@ const matcher = patterns => file => patterns.reduce((is, p) =>
   p.startsWith('!') ? is && !patternToRegex(p.slice(1)).test(file) : is || patternToRegex(p).test(file), false);
 
 // The addresses the page asks for, read from the one place that writes them.
-const service = read('src/app/page-plate/page-plates.service.ts');
-const pack = service.match(/const PACK = '([^']+)'/)?.[1];
-const pictureOf = id => '/' + service.match(/picture: id => `([^`]+)`/)[1].replace('${PACK}', pack).replace('${id}', id);
+const service = plateService;
+const pack = read('src/app/store/asset-packs.ts').match(/export const PLATES = '([^']+)'/)?.[1];
+const pictureOf = id => '/' + service.match(/picture: id => `([^`]+)`/)[1].replace('${PLATES}', pack).replace('${id}', id);
 const credits = '/' + service.match(/credits: '([^']+)'/)[1];
 // A stand-in pack of two cards: a bird and a hummingbird card.
 const STAND_IN = [pictureOf(2), pictureOf(2000), credits];
@@ -137,16 +137,28 @@ test('the plate\'s addresses are the ones the test holds', () => {
   assert.deepEqual(STAND_IN, ['/assets/cards/birds-plates/2.webp', '/assets/cards/birds-plates/2000.webp', '/assets/data/plates.json']);
 });
 
+// "Kept" is one of two things. A group of files the worker fetches on request (`lazy`) keeps a file
+// once a request for it has passed through the worker, and lists every file with its hash in
+// ngsw.json, which every visitor's worker downloads. A data group keeps an answer as it is seen and
+// lists nothing. The plates' pictures are a data group for that reason (a line for each of several
+// hundred pictures that most visitors never ask for), and must then be in no group of files, or
+// the lines would be there all the same.
 test('the service worker fetches no plate and no credit ahead of time, and keeps them once a visit has asked for them', () => {
-  const { assetGroups } = JSON.parse(read('ngsw-config.json'));
+  const { assetGroups, dataGroups = [] } = JSON.parse(read('ngsw-config.json'));
   const ahead = assetGroups.filter(group => group.installMode === 'prefetch');
   const onRequest = assetGroups.filter(group => group.installMode === 'lazy');
   assert.ok(ahead.length && onRequest.length, 'ngsw-config.json has groups of both kinds');
   for (const file of STAND_IN) {
     for (const group of ahead)
       assert.equal(matcher(group.resources.files)(file), false, `the ${group.name} group would fetch ${file} for every visitor`);
-    assert.ok(onRequest.some(group => matcher(group.resources.files)(file)), `no group keeps ${file} once it has been shown`);
+    const asFile = onRequest.some(group => matcher(group.resources.files)(file));
+    const asData = dataGroups.some(group => matcher(group.urls)(file));
+    assert.ok(asFile || asData, `no group keeps ${file} once it has been shown`);
+    assert.ok(!(asFile && asData), `${file} is in a group of files and in a data group: the first answers, and lists it in ngsw.json`);
   }
+  // The pictures are kept as data, the file of credits as a file: one line in ngsw.json, not hundreds.
+  assert.ok(dataGroups.some(group => matcher(group.urls)(STAND_IN[0])), 'the plates\' pictures are no longer a data group');
+  assert.ok(onRequest.some(group => matcher(group.resources.files)(credits)), 'the file of credits is no longer kept as a file');
   // The control: the same reading does find what the worker fetches by itself.
   assert.ok(ahead.some(group => matcher(group.resources.files)('/assets/icons/png/point.webp')), 'the matcher finds nothing at all');
 });

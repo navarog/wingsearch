@@ -1,0 +1,655 @@
+import { ChangeDetectorRef, NO_ERRORS_SCHEMA } from '@angular/core'
+import { ComponentFixture, TestBed } from '@angular/core/testing'
+import { provideHttpClient } from '@angular/common/http'
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
+import { MAT_DIALOG_DATA, MatDialog } from '@angular/material/dialog'
+import { MockStore, provideMockStore } from '@ngrx/store/testing'
+import { Observable } from 'rxjs'
+import { BirdCardComponent } from '../bird-card/bird-card.component'
+import { HummingbirdCardComponent } from '../hummingbird-card/hummingbird-card.component'
+import { IconizePipe } from '../iconize.pipe'
+import { RulingSourcePipe } from '../ruling-source.pipe'
+import { SafePipe } from '../safe.pipe'
+import { initialState } from '../store/app.reducer'
+import { AppState, BirdCard } from '../store/app.interfaces'
+import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES, pageShowsPlate } from '../store/asset-packs'
+import { TranslatePipe } from '../translate.pipe'
+import { WORDS } from '../words.directive'
+import { PagePlateComponent } from '../page-plate/page-plate.component'
+import { PagePlates, Plate } from '../page-plate/page-plates.service'
+import { PlateCreditsDialogComponent } from './plate-credits-dialog.component'
+import { GROUND_TEXT, PlateCredit, PlateCredits, SCAN_VIA, creditLine, groundDetail, scanWords } from './plates.service'
+import PlatesFile from '../../assets/data/plates.json'
+
+const MANIFEST = 'assets/data/plates.json'
+const credits = PlatesFile.plates as unknown as PlateCredits
+const card = (name: string): BirdCard => initialState.birdCards.find(c => c['Common name'] === name)
+const state = (assetPack: string, extra: Partial<AppState> = {}) => ({ app: { ...initialState, assetPack, ...extra } })
+
+describe('historical plates', () => {
+  let http: HttpTestingController
+  let store: MockStore<{ app: AppState }>
+  let dialog: jasmine.SpyObj<MatDialog>
+
+  const configure = (assetPack: string, declarations: unknown[] = [], data?: { card: BirdCard }) => {
+    dialog = jasmine.createSpyObj('MatDialog', ['open'])
+    TestBed.configureTestingModule({
+      declarations: [...declarations, ...WORDS, IconizePipe, RulingSourcePipe, SafePipe],
+      providers: [
+        provideMockStore({ initialState: state(assetPack) }),
+        provideHttpClient(),
+        provideHttpClientTesting(),
+        { provide: MatDialog, useValue: dialog },
+        { provide: MAT_DIALOG_DATA, useValue: data },
+        // The cards inject the pipe as a service, for the power titles.
+        TranslatePipe,
+      ],
+      // Material, the icon registry, the fitted text and the carousel are not what is under test here.
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    http = TestBed.inject(HttpTestingController)
+    store = TestBed.inject(MockStore)
+  }
+
+  // Not every spec here configures a test bed: the ones about plain functions ask the server for
+  // nothing, and in Jasmine's random order they may run before any spec that does.
+  afterEach(() => {
+    http?.verify()
+    http = undefined
+  })
+
+  describe('creditLine() and groundDetail()', () => {
+    const plate: PlateCredit = {
+      artist: 'John Gould', work: 'The Birds of Europe', year: '1837', source: 'Wikimedia Commons', page: 'https://example.org',
+      ground: 'artist', last: 'Edward Lear', died: 1888,
+    }
+
+    it('joins artist, work and year, and leaves out a work that is not known', () => {
+      expect(creditLine(plate)).toBe('John Gould · The Birds of Europe · 1837')
+      expect(creditLine({ ...plate, work: undefined })).toBe('John Gould · 1837')
+    })
+
+    it('names the artist who died last after the ground that rests on it, and nothing after the others', () => {
+      expect(groundDetail(plate)).toBe(' (Edward Lear, 1888)')
+      expect(groundDetail({ ...plate, ground: 'before-1870', last: undefined, died: undefined })).toBe('')
+    })
+
+    it('has words for every ground the manifest uses', () => {
+      const used = new Set(Object.values(credits).map(credit => credit.ground))
+      expect([...used].filter(ground => !GROUND_TEXT[ground])).toEqual([])
+    })
+
+    // The line that names who made the scan is a sentence around a link, so it is handed out in the
+    // two pieces that stand before and after the link.
+    it('puts the institution and the source where a language wants them, around the source\'s name', () => {
+      const scanned = { ...plate, scan: 'Biodiversity Heritage Library' }
+
+      expect(scanWords(scanned, SCAN_VIA)).toEqual(['Biodiversity Heritage Library, via ', ''])
+      expect(scanWords(scanned, '{institution}（{source}経由）')).toEqual(['Biodiversity Heritage Library（', '経由）'])
+      expect(scanWords(scanned, 'Aus {source}, gescannt von {institution}'))
+        .toEqual(['Aus ', ', gescannt von Biodiversity Heritage Library'])
+    })
+
+    it('does not use a translation of that line that has lost one of the two names', () => {
+      const scanned = { ...plate, scan: 'Biodiversity Heritage Library' }
+
+      const lost = ['{institution}, über', 'über {source}', '{institution}, über {quelle}', '{source} {source} {institution}', '']
+      for (const broken of lost)
+        expect(scanWords(scanned, broken)).withContext(broken).toEqual(['Biodiversity Heritage Library, via ', ''])
+    })
+
+    // A ground says what is true of the plate. Where that was read is the record's business, and
+    // the credit names the source beside the ground, whichever source it is.
+    it('names no source in the words of a ground', () => {
+      for (const words of Object.values(GROUND_TEXT)) {
+        expect(words).toMatch(/^Public domain: /)
+        expect(words).not.toMatch(/Commons|Wikimedia|Archive/)
+      }
+    })
+  })
+
+  // The one question a card's page asks: is there a plate to show, and what is its credit.
+  describe('PagePlates', () => {
+    const robin = card('American Robin')
+    const booby = card('Abbott\'s Booby')
+    const picture = (id: number) => `assets/cards/birds-plates/${id}.webp`
+    let seen: (Plate | null)[]
+    const watch = (id: number) => {
+      seen = []
+      return TestBed.inject(PagePlates).plateOf(id).subscribe(plate => seen.push(plate))
+    }
+
+    it('answers none, and asks the server for nothing, while the plates are not the chosen pictures', () => {
+      configure(SILHOUETTES)
+      watch(robin.id)
+
+      http.expectNone(MANIFEST)
+      expect(seen).toEqual([null])
+    })
+
+    // American Robin has a hand-drawn card too, so with that pack chosen it shows a picture that is not a plate.
+    it('answers none while another pack is chosen, or one this build does not have', () => {
+      for (const pack of ['robbie', 'no such pack']) {
+        TestBed.resetTestingModule()
+        configure(pack)
+        watch(robin.id)
+
+        http.expectNone(MANIFEST)
+        expect(seen).withContext(pack).toEqual([null])
+      }
+    })
+
+    // First the plate's place, at once, so that the page is laid out with it from its first frame;
+    // then the plate with its credit.
+    it('answers with the plate\'s place at once and with its credit when the file is here, which is fetched once', () => {
+      configure(PLATES)
+      watch(robin.id)
+      expect(seen).toEqual([{ picture: picture(robin.id), credit: null }])
+      http.expectOne(MANIFEST).flush(PlatesFile)
+      expect(seen[1]).toEqual({ picture: picture(robin.id), credit: credits[robin.id] })
+
+      const owl = card('Barn Owl').id
+      watch(owl)
+      http.expectNone(MANIFEST)
+      expect(seen[seen.length - 1]).toEqual({ picture: picture(owl), credit: credits[owl] })
+    })
+
+    it('answers none for a card that keeps its silhouette, and fetches nothing for it', () => {
+      configure(PLATES)
+      watch(booby.id)
+
+      http.expectNone(MANIFEST)
+      expect(seen).toEqual([null])
+    })
+
+    it('follows the choice', () => {
+      configure(SILHOUETTES)
+      watch(robin.id)
+      store.setState(state(PLATES))
+      http.expectOne(MANIFEST).flush(PlatesFile)
+      store.setState(state(SILHOUETTES))
+
+      expect(seen).toEqual([
+        null, { picture: picture(robin.id), credit: null }, { picture: picture(robin.id), credit: credits[robin.id] }, null,
+      ])
+    })
+
+    it('answers none when the file cannot be fetched, and asks again the next time', () => {
+      configure(PLATES)
+      watch(robin.id)
+      http.expectOne(MANIFEST).flush(null, { status: 504, statusText: 'Gateway Timeout' })
+      expect(seen[seen.length - 1]).toBeNull()
+
+      watch(robin.id)
+      http.expectOne(MANIFEST).flush(PlatesFile)
+      expect(seen[seen.length - 1].credit).toEqual(credits[robin.id])
+    })
+
+    // `pageShowsPlate` is the one place that decides who is shown a plate on a card's page.
+    it('shows a plate on a card\'s page to a visitor who chose the plates, and to nobody else', () => {
+      expect(pageShowsPlate(PLATES)).toBe(true)
+      for (const pack of [SILHOUETTES, DEFAULT_ASSET_PACK, 'robbie', 'no such pack', undefined])
+        expect(pageShowsPlate(pack)).withContext(String(pack)).toBe(false)
+    })
+  })
+
+  // The plate on a card's page, with the credits the site ships: what stands under the picture.
+  describe('on a card\'s page', () => {
+    let fixture: ComponentFixture<PagePlateComponent>
+    const show = (bird: BirdCard, file: unknown = PlatesFile, beakNote = true): HTMLElement => {
+      configure(PLATES, [PagePlateComponent])
+      let plate: Plate | null
+      TestBed.inject(PagePlates).plateOf(bird.id).subscribe(answer => plate = answer)
+      http.expectOne(MANIFEST).flush(file)
+      fixture = TestBed.createComponent(PagePlateComponent)
+      fixture.componentRef.setInput('plate', plate)
+      fixture.componentRef.setInput('name', bird['Common name'])
+      fixture.componentRef.setInput('beakNote', beakNote)
+      fixture.detectChanges()
+      return fixture.nativeElement
+    }
+    const text = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
+    const caption = (el: HTMLElement) => Array.from(el.querySelectorAll('figcaption > span')).map(text)
+
+    it('credits the plate under it: artist, work, year, the source with a link to the scan, and the ground', () => {
+      const el = show(card('American Robin'))
+
+      expect(text(el.querySelector('figcaption .credit'))).toBe('John Gould, Elizabeth Gould and Edward Lear · The Birds of Europe · 1837')
+      // The page of this scan names nobody the scan comes from, so the line is the source's alone.
+      expect(credits[card('American Robin').id].scan).toBeUndefined()
+      expect(text(el.querySelector('figcaption .source'))).toBe('Source: Wikimedia Commons')
+      expect(text(el.querySelector('figcaption'))).not.toContain('Scan')
+      expect(text(el.querySelector('figcaption .ground')))
+        .toBe('Public domain: the artist died more than 100 years ago (Edward Lear, 1888)')
+      const scan = el.querySelector<HTMLAnchorElement>('figcaption a')
+      expect(text(scan)).toBe('Wikimedia Commons')
+      expect(scan.href).toBe('https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIMigratory_Ouzel.jpg')
+      expect(scan.target).toBe('_blank')
+      expect(scan.rel).toBe('noopener noreferrer')
+    })
+
+    // Where the scan's page names who the scan comes from, the credit names them first and the
+    // source after them, in one line, and the source's name is still the link.
+    it('names who the scan comes from and the source in one line, where the scan\'s page names them', () => {
+      const condor = card('California Condor')
+      expect(credits[condor.id].scan).toBe('Biodiversity Heritage Library')
+      const el = show(condor, PlatesFile, false)
+
+      expect(caption(el)).toEqual([
+        'John James Audubon · The Birds of America · 1840',
+        'Scan: Biodiversity Heritage Library, via Wikimedia Commons',
+        'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago',
+      ])
+      expect(text(el.querySelector('figcaption'))).not.toContain('Source')
+      const links = Array.from(el.querySelectorAll<HTMLAnchorElement>('figcaption a'))
+      expect(links.map(text)).toEqual(['Wikimedia Commons'])
+      expect(links[0].href).toBe(credits[condor.id].page)
+      expect(links[0].target).toBe('_blank')
+      expect(links[0].rel).toBe('noopener noreferrer')
+    })
+
+    it('names a library with the citation it asks for', () => {
+      const el = show(card('Toco Toucan'))
+
+      expect(text(el.querySelector('figcaption .source')))
+        .toBe('Scan: Typ 805L.34, Houghton Library, Harvard University, via Wikimedia Commons')
+    })
+
+    it('says on a bird\'s page that the plate may face the other way, and nothing of it on a card that prints no beak', () => {
+      const el = show(card('American Robin'))
+      expect(text(el.querySelector('figcaption .note')))
+        .toBe('The plate may face the other way than the printed card. The beak icon shows the printed direction.')
+
+      TestBed.resetTestingModule()
+      const hermit = card('Minute Hermit')
+      expect(hermit.CardType).toBe('Hummingbird')
+      const other = show(hermit, PlatesFile, false)
+      expect(text(other.querySelector('figcaption .credit'))).toContain('A Monograph of the Trochilidae')
+      expect(other.querySelector('figcaption .note')).toBeNull()
+      expect(text(other.querySelector('figcaption'))).not.toContain('beak icon')
+    })
+
+    it('names the other species drawn on a shared plate', () => {
+      const el = show(card('Kea'))
+
+      expect(text(el.querySelector('figcaption .also'))).toBe('Also on the plate: Nestor meridionalis')
+    })
+
+    it('leaves out a work the record does not hold, and guesses nothing in its place', () => {
+      const noWork = Object.keys(credits).find(id => !credits[id].work)
+      const el = show(initialState.birdCards.find(c => c.id === Number(noWork)))
+
+      expect(text(el.querySelector('figcaption .credit'))).toBe(`${credits[noWork].artist} · ${credits[noWork].year}`)
+    })
+
+    // The pack is not "Wikimedia Commons only". A plate from a book in a library: the source's
+    // name is the library's, and the link goes to the leaf.
+    it('credits a plate from another source with that source\'s name and the scan\'s page there', () => {
+      const leaf = 'https://archive.org/details/madeuphistoryofshorebirds/page/n123'
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: {
+        artist: 'Ann Example', work: 'A Made-Up History of Shore Birds', year: '1862', source: 'Internet Archive', page: leaf,
+        ground: 'artist', last: 'Ann Example', died: 1890,
+      } } }, false)
+
+      expect(caption(el)).toEqual([
+        'Ann Example · A Made-Up History of Shore Birds · 1862',
+        'Source: Internet Archive',
+        'Public domain: the artist died more than 100 years ago (Ann Example, 1890)',
+      ])
+      expect(el.querySelector<HTMLAnchorElement>('figcaption a').href).toBe(leaf)
+      expect(text(el)).not.toContain('Wikimedia')
+    })
+
+    // The same plate where the book's record names the library that scanned it.
+    it('names the library that scanned a book before the source the scan was read at', () => {
+      const leaf = 'https://archive.org/details/madeuphistoryofshorebirds/page/n123'
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: {
+        artist: 'Ann Example', work: 'A Made-Up History of Shore Birds', year: '1862', source: 'Internet Archive',
+        scan: 'Example Town Library', page: leaf, ground: 'artist', last: 'Ann Example', died: 1890,
+      } } })
+
+      expect(text(el.querySelector('figcaption .source'))).toBe('Scan: Example Town Library, via Internet Archive')
+      expect(text(el.querySelector('figcaption a'))).toBe('Internet Archive')
+      expect(el.querySelector<HTMLAnchorElement>('figcaption a').href).toBe(leaf)
+    })
+
+    it('opens the list of all credits', () => {
+      const el = show(card('American Robin'))
+      const button = el.querySelector<HTMLButtonElement>('figcaption button.all')
+      expect(text(button)).toBe('Plate credits')
+      expect(button.type).toBe('button')
+      button.click()
+
+      expect(dialog.open).toHaveBeenCalledTimes(1)
+      expect(dialog.open.calls.mostRecent().args[0]).toBe(PlateCreditsDialogComponent)
+    })
+
+    // While the file of credits is on its way the page holds the plate's place, so that nothing
+    // moves when it arrives, and shows no picture: a plate is never shown without its credit. The
+    // credit's own place is held too, at the room the page gives it (`--caption-room`: the height
+    // of the longest credit, where the plate has a column of its own with other parts under it).
+    it('holds the plate\'s place and the room of its credit, with no picture and no words, until the credit is here', async () => {
+      configure(PLATES, [PagePlateComponent])
+      const robin = card('American Robin')
+      fixture = TestBed.createComponent(PagePlateComponent)
+      fixture.componentRef.setInput('plate', { picture: 'assets/cards/birds/2.webp?plate-without-credit', credit: null })
+      fixture.componentRef.setInput('name', robin['Common name'])
+      fixture.nativeElement.style.width = '320px'
+      fixture.nativeElement.style.setProperty('--caption-room', '300px')
+      fixture.detectChanges()
+      const el: HTMLElement = fixture.nativeElement
+
+      const frame = el.querySelector<HTMLElement>('.frame')
+      expect(Math.round(frame.offsetHeight / frame.offsetWidth * 100)).toBe(Math.round(684 / 446 * 100))
+      const whole = el.getBoundingClientRect().height
+      // In view, and still no picture asked for.
+      frame.scrollIntoView()
+      for (let i = 0; i < 5; i++)
+        await new Promise(resolve => requestAnimationFrame(resolve))
+      fixture.detectChanges()
+      expect(el.querySelector('img')).toBeNull()
+      expect(text(el.querySelector('figcaption'))).toBe('')
+      expect(el.querySelector('figcaption').getBoundingClientRect().height).toBe(300)
+
+      // The credit arrives: the words, and the picture, in the same place.
+      const height = frame.getBoundingClientRect().height
+      fixture.componentRef.setInput('plate', { picture: 'assets/cards/birds/2.webp?plate-without-credit', credit: credits[robin.id] })
+      fixture.detectChanges()
+      for (let i = 0; i < 200 && !el.querySelector('img'); i++) {
+        await new Promise(resolve => setTimeout(resolve, 25))
+        fixture.detectChanges()
+      }
+      expect(el.querySelector('img').getAttribute('src')).toBe('assets/cards/birds/2.webp?plate-without-credit')
+      expect(text(el.querySelector('figcaption .credit'))).toContain('The Birds of Europe')
+      expect(frame.getBoundingClientRect().height).toBe(height)
+      // The credit stands at the top of the room that was held, and the whole is as tall as before.
+      expect(el.querySelector('figcaption').getBoundingClientRect().height).toBe(300)
+      expect(el.getBoundingClientRect().height).toBe(whole)
+      const lines = Array.from(el.querySelectorAll<HTMLElement>('figcaption > *'))
+      expect(lines[0].getBoundingClientRect().top).toBeCloseTo(el.querySelector('figcaption').getBoundingClientRect().top, 0)
+      expect(lines[lines.length - 1].getBoundingClientRect().bottom - lines[0].getBoundingClientRect().top).toBeLessThan(200)
+
+      // Where the page holds no room (the plate is the last part of the page), the credit is as tall as its words.
+      fixture.nativeElement.style.removeProperty('--caption-room')
+      expect(el.querySelector('figcaption').getBoundingClientRect().height).toBeLessThan(200)
+      window.scrollTo(0, 0)
+    })
+
+    // On a card's own address the page is open from the first moment, and the credits file can
+    // be there before the language file. Words that went through the pure `translate` pipe stayed
+    // as they were drawn, in English.
+    it('follows a language file that arrives after the credit is drawn', () => {
+      const el = show(card('American Robin'))
+      expect(text(el.querySelector('figcaption button.all'))).toBe('Plate credits')
+
+      store.setState(state(PLATES, { translatedContent: {
+        'Plate credits': { Translated: 'Nachweise der Bildtafeln' },
+        Source: { Translated: 'Quelle' },
+        'Public domain: the artist died more than 100 years ago': {
+          Translated: 'Gemeinfrei: Wer die Tafel schuf, starb vor mehr als 100 Jahren',
+        },
+      } }))
+      fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
+      fixture.detectChanges()
+
+      expect(text(el.querySelector('figcaption button.all'))).toBe('Nachweise der Bildtafeln')
+      expect(text(el.querySelector('figcaption .source'))).toBe('Quelle: Wikimedia Commons')
+      expect(text(el.querySelector('figcaption .ground')))
+        .toBe('Gemeinfrei: Wer die Tafel schuf, starb vor mehr als 100 Jahren (Edward Lear, 1888)')
+      // Names, titles and years are the same in every language.
+      expect(text(el.querySelector('figcaption .credit'))).toBe('John Gould, Elizabeth Gould and Edward Lear · The Birds of Europe · 1837')
+    })
+
+    it('follows a late language file in the line that names who the scan comes from, in the order that language has', () => {
+      const el = show(card('California Condor'))
+      const line = () => text(el.querySelector('figcaption .source'))
+      const again = () => {
+        fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
+        fixture.detectChanges()
+      }
+      expect(line()).toBe('Scan: Biodiversity Heritage Library, via Wikimedia Commons')
+
+      store.setState(state(PLATES, { translatedContent: {
+        Scan: { Translated: 'スキャン' },
+        [SCAN_VIA]: { Translated: '{institution}（{source}経由）' },
+      } }))
+      again()
+
+      expect(line()).toBe('スキャン: Biodiversity Heritage Library（Wikimedia Commons経由）')
+      // The link is the source's name and nothing more, wherever the sentence has it.
+      expect(text(el.querySelector('figcaption .source a'))).toBe('Wikimedia Commons')
+
+      // A translation that has lost the place of a name: the English words, with both names.
+      store.setState(state(PLATES, { translatedContent: {
+        Scan: { Translated: 'Scan' },
+        [SCAN_VIA]: { Translated: '{institution}, über' },
+      } }))
+      again()
+      expect(line()).toBe('Scan: Biodiversity Heritage Library, via Wikimedia Commons')
+    })
+  })
+
+
+  describe('the credits list', () => {
+    const open = (extra: Partial<AppState> = {}): HTMLElement => {
+      configure(SILHOUETTES, [PlateCreditsDialogComponent])
+      store.setState(state(SILHOUETTES, extra))
+      const fixture = TestBed.createComponent(PlateCreditsDialogComponent)
+      fixture.detectChanges()
+      http.expectOne(MANIFEST).flush(PlatesFile)
+      fixture.detectChanges()
+      return fixture.nativeElement
+    }
+    const rows = (el: HTMLElement) => Array.from(el.querySelectorAll('li'))
+    const text = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
+
+    // Whether or not the plates are the chosen pictures: the list can be read before choosing them.
+    it('lists every plate in the manifest, once, with the plates off as well', () => {
+      const el = open()
+
+      expect(rows(el).length).toBe(Object.keys(credits).length)
+      expect(text(el.querySelector('h2'))).toBe(`Plate credits (${Object.keys(credits).length})`)
+      expect(new Set(rows(el).map(row => text(row.querySelector('.bird')))).size).toBe(rows(el).length)
+    })
+
+    it('gives each plate its bird, artist, work, year, source with the link to the scan, and ground', () => {
+      const robin = rows(open()).find(row => text(row.querySelector('.bird')) === 'American Robin')
+
+      expect(text(robin.querySelector('.credit'))).toBe('John Gould, Elizabeth Gould and Edward Lear · The Birds of Europe · 1837')
+      expect(text(robin.querySelector('.source'))).toBe('Source: Wikimedia Commons')
+      expect(text(robin.querySelector('.ground')))
+        .toBe('Public domain: the artist died more than 100 years ago (Edward Lear, 1888)')
+      expect(text(robin.querySelector('a'))).toBe('Wikimedia Commons')
+      expect(robin.querySelector('a').href).toBe('https://commons.wikimedia.org/wiki/File:GouldBirdsEuropeIIMigratory_Ouzel.jpg')
+      expect(robin.querySelector('a').target).toBe('_blank')
+      expect(robin.querySelector('a').rel).toBe('noopener noreferrer')
+    })
+
+    it('names a source and links to a scan in every row', () => {
+      const links = rows(open()).map(row => row.querySelector<HTMLAnchorElement>('.source a'))
+
+      expect(links.filter(link => !link || !text(link) || !/^https:\/\//.test(link.href))).toEqual([])
+    })
+
+    // The same line as in the credit under a card: who made the scan where its page says, and the source.
+    it('names who made the scan in the rows whose credit does, and in no other', () => {
+      const all = rows(open())
+      const line = (name: string) => text(all.find(row => text(row.querySelector('.bird')) === name).querySelector('.source'))
+
+      expect(line('California Condor')).toBe('Scan: Biodiversity Heritage Library, via Wikimedia Commons')
+      expect(line('Toco Toucan')).toBe('Scan: Typ 805L.34, Houghton Library, Harvard University, via Wikimedia Commons')
+      expect(line('American Robin')).toBe('Source: Wikimedia Commons')
+      const withScan = Object.values(credits).filter(credit => credit.scan).length
+      expect(withScan).toBeGreaterThan(0)
+      expect(withScan).toBeLessThan(all.length)
+      expect(all.filter(row => text(row.querySelector('.source')).startsWith('Scan: ')).length).toBe(withScan)
+      expect(all.filter(row => text(row.querySelector('.source')).startsWith('Source: ')).length).toBe(all.length - withScan)
+      // One link a row: the source's name, to the scan's page.
+      expect(all.filter(row => row.querySelectorAll('.source a').length !== 1)).toEqual([])
+    })
+
+    it('follows a language file that arrives after the list is drawn, in that line', () => {
+      configure(SILHOUETTES, [PlateCreditsDialogComponent])
+      const fixture = TestBed.createComponent(PlateCreditsDialogComponent)
+      fixture.detectChanges()
+      http.expectOne(MANIFEST).flush(PlatesFile)
+      fixture.detectChanges()
+      const all = rows(fixture.nativeElement)
+      const line = (name: string) => text(all.find(row => text(row.querySelector('.bird')) === name).querySelector('.source'))
+
+      store.setState(state(SILHOUETTES, { translatedContent: {
+        Scan: { Translated: 'Skan' },
+        Source: { Translated: 'Źródło' },
+        [SCAN_VIA]: { Translated: '{institution}, za pośrednictwem {source}' },
+      } }))
+      fixture.detectChanges()
+
+      expect(line('California Condor')).toBe('Skan: Biodiversity Heritage Library, za pośrednictwem Wikimedia Commons')
+      expect(line('American Robin')).toBe('Źródło: Wikimedia Commons')
+    })
+
+    it('states a ground for every plate', () => {
+      const grounds = rows(open()).map(row => text(row.querySelector('.ground')))
+
+      expect(grounds.filter(ground => !ground.startsWith('Public domain: '))).toEqual([])
+    })
+
+    it('follows the cards\' order and names, which are the site language\'s', () => {
+      const robin = card('American Robin')
+      const renamed = initialState.birdCards.map(c => c.id === robin.id ? { ...c, 'Common name': 'Wanderdrossel' } : c).reverse()
+      const el = open({ birdCards: renamed })
+      const names = rows(el).map(row => text(row.querySelector('.bird')))
+
+      expect(names).toContain('Wanderdrossel')
+      expect(names).not.toContain('American Robin')
+      expect(names).toEqual(renamed.filter(c => credits[c.id]).map(c => c['Common name']))
+    })
+  })
+
+  describe('on the cards', () => {
+    const render = <T>(component: new (...args: unknown[]) => T, bird: BirdCard, assetPack: string,
+                       inputs: Record<string, unknown> = {}): { el: HTMLElement, fixture: ComponentFixture<T> } => {
+      configure(assetPack, [component])
+      const fixture = TestBed.createComponent(component)
+      fixture.componentRef.setInput('card', bird)
+      Object.entries(inputs).forEach(([name, value]) => fixture.componentRef.setInput(name, value))
+      fixture.detectChanges()
+      return { el: fixture.nativeElement, fixture }
+    }
+    const art = (el: HTMLElement) => el.querySelector<HTMLElement>('.content-wrapper').style.backgroundImage
+    const beak = (el: HTMLElement) => Array.from(el.querySelectorAll('.beak img')).map(img => img.getAttribute('alt'))
+
+    it('paints the plate on a bird that has one and the silhouette on one that has not', () => {
+      const robin = card('American Robin')
+      expect(art(render(BirdCardComponent, robin, PLATES).el)).toContain(`assets/cards/birds-plates/${robin.id}.webp`)
+
+      TestBed.resetTestingModule()
+      const booby = card('Abbott\'s Booby')
+      expect(art(render(BirdCardComponent, booby, PLATES).el)).toContain(`assets/cards/birds/${booby.id}.webp`)
+    })
+
+    it('paints the silhouette while the plates are off', () => {
+      const robin = card('American Robin')
+
+      expect(art(render(BirdCardComponent, robin, SILHOUETTES).el)).toContain(`assets/cards/birds/${robin.id}.webp`)
+    })
+
+    it('follows the choice without being recreated', () => {
+      const robin = card('American Robin')
+      const { el, fixture } = render(BirdCardComponent, robin, SILHOUETTES)
+      store.setState(state(PLATES))
+      fixture.detectChanges()
+
+      expect(art(el)).toContain(`assets/cards/birds-plates/${robin.id}.webp`)
+      expect(beak(el)).toEqual(['beak_pointing_right'])
+    })
+
+    // Every card on the screen is checked on every pass. The picture used to be bound through a new
+    // observable on each check, which the async pipe subscribed to again each time, and the marker
+    // added a second pipe; a card now reads the chosen pack once.
+    it('subscribes to the chosen pack once, however often it is checked, and follows a new bird and the choice', () => {
+      configure(SILHOUETTES, [BirdCardComponent])
+      let subscriptions = 0
+      const select = store.select.bind(store) as (selector: (s: { app: AppState }) => unknown) => Observable<unknown>
+      spyOn(store, 'select').and.callFake(((selector: (s: { app: AppState }) => unknown) => {
+        const selected = select(selector)
+        // The chosen pack is not the only word a card reads from the store (the lookup reads the
+        // language), so the selector is known by what it answers, not by answering a word.
+        return selector(state('a pack')) !== 'a pack' ? selected : new Observable(subscriber => {
+          subscriptions++
+          return selected.subscribe(subscriber)
+        })
+      }) as never)
+      const fixture = TestBed.createComponent(BirdCardComponent)
+      const robin = card('American Robin')
+      const owl = card('Barn Owl')
+      fixture.componentRef.setInput('card', robin)
+      fixture.detectChanges()
+      fixture.detectChanges()
+      expect(art(fixture.nativeElement)).toContain(`assets/cards/birds/${robin.id}.webp`)
+
+      // The detail dialog is reused for the next bird by replacing its card.
+      fixture.componentRef.setInput('card', owl)
+      fixture.detectChanges()
+      expect(art(fixture.nativeElement)).toContain(`assets/cards/birds/${owl.id}.webp`)
+
+      store.setState(state(PLATES))
+      fixture.detectChanges()
+      expect(art(fixture.nativeElement)).toContain(`assets/cards/birds-plates/${owl.id}.webp`)
+      expect(subscriptions).toBe(1)
+    })
+
+    // The grid shows no beak icon otherwise; the detail dialog always has.
+    it('shows the printed beak direction on a card that shows a plate, and only there', () => {
+      const robin = card('American Robin')
+      expect(robin['Beak direction']).toBe('R')
+      expect(beak(render(BirdCardComponent, robin, PLATES).el)).toEqual(['beak_pointing_right'])
+
+      TestBed.resetTestingModule()
+      expect(beak(render(BirdCardComponent, robin, SILHOUETTES).el)).toEqual([])
+
+      TestBed.resetTestingModule()
+      expect(beak(render(BirdCardComponent, card('Abbott\'s Booby'), PLATES).el)).toEqual([])
+    })
+
+    it('strikes through both directions for a bird whose printed card faces neither way', () => {
+      const owl = card('Barn Owl')
+      expect(owl['Beak direction']).toBe('N')
+      const { el } = render(BirdCardComponent, owl, PLATES)
+
+      expect(beak(el)).toEqual(['beak_pointing_left', 'beak_pointing_right'])
+      expect(el.querySelector('.beak').classList).toContain('neither')
+    })
+
+    it('counts a card with two birds facing left as facing left', () => {
+      const grebe = card('Great Crested Grebe')
+      expect(grebe['Beak direction']).toBe('LL')
+      const { el } = render(BirdCardComponent, grebe, PLATES)
+
+      expect(beak(el)).toEqual(['beak_pointing_left'])
+      expect(el.querySelector('.beak').classList).not.toContain('neither')
+    })
+
+    it('leaves the detail dialog\'s own beak icon as it was while the plates are off', () => {
+      const { el } = render(BirdCardComponent, card('American Robin'), SILHOUETTES, { showBeakDirection: true })
+
+      expect(beak(el)).toEqual(['beak_pointing_right'])
+      expect(el.querySelector('.beak').classList).not.toContain('printed')
+    })
+
+    it('gives a hummingbird card the printed direction too, which it otherwise never shows', () => {
+      const hermit = card('Minute Hermit')
+      expect(hermit['Beak direction']).toBe('L')
+      const shown = render(HummingbirdCardComponent, hermit, PLATES).el
+      expect(art(shown)).toContain(`assets/cards/birds-plates/${hermit.id}.webp`)
+      expect(beak(shown)).toEqual(['beak_pointing_left'])
+
+      TestBed.resetTestingModule()
+      const off = render(HummingbirdCardComponent, hermit, SILHOUETTES).el
+      expect(art(off)).toContain(`assets/cards/birds/${hermit.id}.webp`)
+      expect(beak(off)).toEqual([])
+    })
+  })
+})

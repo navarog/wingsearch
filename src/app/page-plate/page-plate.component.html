@@ -1,18 +1,37 @@
 <figure class="plate">
   <div #frame class="frame">
-    @if (picture(); as address) {
+    @if (plate.credit && picture(); as address) {
       <img [src]="address" [alt]="name + ': ' + credit" width="446" height="684" decoding="async">
     }
   </div>
+  <!-- The credit's place is there before the credit is: where the plate has a column of its own the
+       page holds the room of the longest credit (the `caption-room` the page sets), so that nothing
+       under the column moves when the file of credits arrives. -->
   <figcaption>
-    <span class="credit">{{credit}}</span>
-    <span class="source"><span appWords="Source" after=": "></span><a [href]="plate.credit.page" target="_blank" rel="noopener noreferrer"
-      >{{plate.credit.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
-    @if (ground) {
-      <span class="ground" [appEnglish]="groundInEnglish">{{ground}}</span>
-    }
-    @if (plate.credit.also?.length) {
-      <span class="also"><span appWords="Also on the plate" after=": "></span><i>{{plate.credit.also.join(', ')}}</i></span>
+    @if (plate.credit) {
+      <span class="credit">{{credit}}</span>
+      <!-- One line for where the scan is from. Where its page names who the scan comes from, that
+           name comes first and the source's name, which is the link to the page, after it. -->
+      @if (plate.credit.scan) {
+        <span class="source"><span [appEnglish]="scanInEnglish">{{scanLead}}</span><a
+          [href]="plate.credit.page" target="_blank" rel="noopener noreferrer"
+          >{{plate.credit.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>@if (scan[1]) {<span
+          [appEnglish]="scanInEnglish">{{scan[1]}}</span>}</span>
+      } @else {
+        <span class="source"><span appWords="Source" after=": "></span><a [href]="plate.credit.page" target="_blank" rel="noopener noreferrer"
+          >{{plate.credit.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
+      }
+      @if (ground) {
+        <span class="ground" [appEnglish]="groundInEnglish">{{ground}}</span>
+      }
+      @if (plate.credit.also?.length) {
+        <span class="also"><span appWords="Also on the plate" after=": "></span><i>{{plate.credit.also.join(', ')}}</i></span>
+      }
+      @if (beakNote) {
+        <span class="note"
+          appWords="The plate may face the other way than the printed card. The beak icon shows the printed direction."></span>
+      }
+      <button type="button" class="all" (click)="openCredits()" appWords="Plate credits"></button>
     }
   </figcaption>
 </figure>

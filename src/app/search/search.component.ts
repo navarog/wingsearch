@@ -17,6 +17,7 @@ import { MatDialog } from '@angular/material/dialog'
 import { LanguageDialogComponent } from './language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsService } from '../analytics.service'
+import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { TranslatePipe, phrase } from '../translate.pipe'
 
 @Component({
@@ -65,9 +66,13 @@ export class SearchComponent implements OnInit {
     { value: 'americas', display: phrase('Americas expansion') },
   ]
 
+  // The "Bird display" select, which the form shows only while the search text is `images`. The
+  // template says each name with `appWords`, which follows a language file that arrives after the
+  // select is drawn (a page opened at `?find=images` draws it before the file is there).
   readonly assetPacks = [
-    { value: 'silhouette', display: phrase('Silhouettes') },
+    { value: SILHOUETTES, display: phrase('Silhouettes') },
     { value: 'robbie', display: phrase('Robbie\'s birds') },
+    { value: PLATES, display: phrase('Historical plates') },
     ...LOCAL_PACKS, // packs that only a local build has; the public site has none (store/local-packs.ts)
   ]
 
@@ -131,7 +136,7 @@ export class SearchComponent implements OnInit {
 
   language = 'en'
   selectedExpansions = ['core', 'european', 'oceania', 'asia', 'americas']
-  assetPack = 'silhouette'
+  assetPack = DEFAULT_ASSET_PACK
 
   @ViewChild(MatAutocompleteTrigger)
   autocomplete: MatAutocompleteTrigger
@@ -380,15 +385,18 @@ export class SearchComponent implements OnInit {
     this.dialog.open(LanguageDialogComponent, { closeOnNavigation: true, maxWidth: 'min(700px, 80vw)' })
   }
 
+  // Remembered like the language: only a choice that differs from the default is stored, so the
+  // default can change later for everyone who never chose. Every pack but the silhouettes says
+  // what it is in a dialog.
   assetPackChange(assetPack: string) {
-    if (assetPack === 'silhouette') {
+    this.assetPack = assetPack
+    if (assetPack === DEFAULT_ASSET_PACK)
       this.cookies.deleteCookie('assetPack')
-      this.store.dispatch(changeAssetPack({ assetPack }))
-    } else {
+    else
       this.cookies.setCookie('assetPack', assetPack, 180)
-      this.store.dispatch(changeAssetPack({ assetPack }))
+    this.store.dispatch(changeAssetPack({ assetPack }))
+    if (assetPack !== SILHOUETTES)
       this.dialog.open(AssetPackDialogComponent, { closeOnNavigation: true, maxWidth: 'min(700px, 80vw)', data: {assetPack} })
-    }
   }
 
   /** A text of the interface as a plain string, for a binding that takes one. */

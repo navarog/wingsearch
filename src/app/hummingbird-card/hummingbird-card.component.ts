@@ -1,10 +1,10 @@
 import { Component, OnInit, Input, inject } from '@angular/core'
 import { Observable } from 'rxjs'
-import { map } from 'rxjs/operators'
 import { Store } from '@ngrx/store'
 import { BirdCard, AppState, GroupType, BenefitType, englishOnly } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
-import EasterEggAssets from '../../assets/data/extra-assets.json'
+import { cardArtUrl, showsPlate } from '../store/asset-packs'
+import { beakDirectionIcons } from '../store/fan-art'
 
 @Component({
   standalone: false,
@@ -41,16 +41,18 @@ export class HummingbirdCardComponent implements OnInit {
       })
   }
 
-  getBirdSilhouette() {
-    return this.assetPack$.pipe(
-      map(packName => {
-        if (EasterEggAssets[packName] && EasterEggAssets[packName][this.card.id]) {
-          return `background-image: url(assets/cards/birds-${packName}/${this.card.id}.webp)`
-        } else {
-          return `background-image: url(assets/cards/birds/${this.card.id}.webp)`
-        }
-      })
-    )
+  /** The card's picture, as the style of its wrapper: the chosen pack's where it has this bird, else the silhouette. */
+  getBirdSilhouette(assetPack: string): string {
+    return `background-image: url(${cardArtUrl(assetPack, this.card.id)})`
+  }
+
+  /** See BirdCardComponent: a plate may face the other way than the printed card. */
+  plateShown(assetPack: string): boolean {
+    return showsPlate(assetPack, this.card.id)
+  }
+
+  get printedBeakIcons(): string {
+    return beakDirectionIcons(this.card['Beak direction'])
   }
 
   displayName(card: BirdCard): string {

@@ -25,12 +25,12 @@ They write straight into [src/assets/data](./src/assets/data/) — commit that J
 
 ## Bird pictures
 
-The public site shows the birds as silhouettes ([src/assets/cards/birds](./src/assets/cards/birds)) or as Robbie's hand-drawn pictures ([src/assets/cards/birds-robbie](./src/assets/cards/birds-robbie)). The choice is the "Bird display" select, which the filter panel shows while the search text is `images`.
+The public site shows the birds as silhouettes ([src/assets/cards/birds](./src/assets/cards/birds)), as Robbie's hand-drawn pictures ([src/assets/cards/birds-robbie](./src/assets/cards/birds-robbie)) or as plates from old bird books that are in the public domain ([src/assets/cards/birds-plates](./src/assets/cards/birds-plates), see [scripts/plates](./scripts/plates/README.md)). The choice is the "Bird display" select, which the filter panel shows while the search text is `images`.
 
 The repository also holds a pack of AI-made pictures ([src/assets/cards/birds-diffusion](./src/assets/cards/birds-diffusion), made with Stable Diffusion by the scripts in [scripts/images/ai-bird-art](./scripts/images/ai-bird-art)). It is for local builds only. Stonemaier Games' [page of fan projects](https://stonemaiergames.com/games/wingspan/wingspan-fan-creations/), which lists this site, says: "No AI-generated content of any kind is allowed." So the build that is published leaves the pack out: none of its pictures, and no entry in the select. To see it on your own machine:
 
 ```bash
-npm run start:ai-pack   # the dev server, with the pack as a third choice: "AI-made (Stable Diffusion)"
+npm run start:ai-pack   # the dev server, with the pack as one more choice: "AI-made (Stable Diffusion)"
 npm run build:ai-pack   # a production build with the pack, in dist/wingsearch-ai-pack
 ```
 

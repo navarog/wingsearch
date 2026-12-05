@@ -6664,6 +6664,54 @@
     "All cards": {
       "Translated": null
     },
+    "Historical plates": {
+      "Translated": "Historische platen"
+    },
+    "These pictures are plates from old bird books, all in the public domain. Open a bird to see its plate whole, with its credit under it.": {
+      "Translated": "Deze afbeeldingen zijn platen uit oude vogelboeken, allemaal in het publieke domein. Open een vogel om de hele plaat te zien, met de bronvermelding eronder."
+    },
+    "{plates} of the {birds} birds have a plate. The others keep their silhouette.": {
+      "Translated": "{plates} van de {birds} vogels hebben een plaat. De andere houden hun silhouet."
+    },
+    "Plate credits": {
+      "Translated": "Bronvermelding platen"
+    },
+    "Scan": {
+      "Translated": null
+    },
+    "{institution}, via {source}": {
+      "Translated": null
+    },
+    "Source": {
+      "Translated": "Bron"
+    },
+    "Also on the plate": {
+      "Translated": "Ook op de plaat"
+    },
+    "The plate may face the other way than the printed card. The beak icon shows the printed direction.": {
+      "Translated": "De plaat kan de andere kant op kijken dan de gedrukte kaart. Het snavelpictogram toont de gedrukte richting."
+    },
+    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
+      "Translated": "De vogelafbeeldingen zijn platen uit oude vogelboeken, allemaal in het publieke domein. Elke plaat is uit een scan op kaartformaat gesneden en wordt verder getoond zoals ze getekend is."
+    },
+    "The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.": {
+      "Translated": "De scans zijn bestanden van Wikimedia Commons. Waar de pagina van een bestand de bibliotheek, het museum of een andere houder noemt waar de scan vandaan komt, noemt de bronvermelding die ook. De repository van de site vermeldt elk bestand met adres en controlegetal, zoals het op 4 december 2026 is opgehaald door een programma dat de server vertelt welk project erom vraagt."
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, or where its page says that the plate shows another bird.": {
+      "Translated": "Een plaat wordt achtergehouden, en de vogel houdt zijn silhouet, als het bestand na het scannen is bewerkt, als het bestand een auteursrechtvermelding draagt, als de pagina een licentie noemt die deze site nog niet kan vermelden, of als de pagina zegt dat de plaat een andere vogel toont."
+    },
+    "Public domain: the artist died more than 100 years ago": {
+      "Translated": "Publiek domein: de kunstenaar is meer dan 100 jaar geleden overleden"
+    },
+    "Public domain: made before 1870, and the source states that its artist died more than 100 years ago": {
+      "Translated": "Publiek domein: gemaakt v\u00f3\u00f3r 1870, en volgens de bron is de kunstenaar meer dan 100 jaar geleden overleden"
+    },
+    "Public domain: published in the United States before 1929": {
+      "Translated": "Publiek domein: v\u00f3\u00f3r 1929 in de Verenigde Staten gepubliceerd"
+    },
+    "Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago": {
+      "Translated": "Publiek domein: meer dan 140 jaar geleden gepubliceerd, en volgens de bron is de auteur meer dan 70 jaar geleden overleden"
+    },
     "Created with \ud83d\udda4 by {name}": {
       "Translated": null
     },
