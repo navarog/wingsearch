@@ -242,6 +242,7 @@ that the species links are one line at every width,
 when the bar names the card,
 the keyboard,
 the ways back to the list,
+the way back to the question from a card that was opened from one,
 and that a visitor who has not chosen the historical plates gets no plate on the page and that none is asked for.
 `e2e/card-page-scrollbar.spec.ts` is the one spec that runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
 `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
@@ -873,11 +874,22 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   `leaveCard()` navigates only when the person closed the dialog:
   when `closeAll()` closed it the address has already moved on,
   and navigating from there used to be harmless only because the list was the one place to be.
-  One way out does not go back there:
-  "All cards" in the bar of a bird's or a hummingbird's page says where it leads,
-  so the bar closes the page with a word of its own (`TO_THE_LIST`),
-  and `DisplayComponent` goes to the list when it hears it.
-  The close button, Escape, a click beside the sheet and Back return to the question; Back from the list that "All cards" led to is the card again, and the question behind it.
+  **The way back in the bar of a bird's or a hummingbird's page goes there too, and says so.**
+  `openPage()` tells the page whether it was opened from a rules question (`fromQuestion`:
+  whether `returnUrl` is that page's at that moment;
+  `returnUrl` cannot change while a page is open,
+  and `showCard()` keeps what the page was told).
+  On such a card the bar reads "Back to the question" and closes the page as the close button does,
+  so the bar,
+  the close button,
+  Escape,
+  a click beside the sheet and Back all return to the question,
+  and the list is one press further,
+  by the question's own Close.
+  On any other card the bar reads "All cards" and closes the page with a word of its own (`TO_THE_LIST`), on which `DisplayComponent` goes to the list.
+  The words change with the place because a control that read "All cards" and opened the question would be a false label.
+  "Back to the question" is English in every language and not a row of the sheets, like every string of the page it leads to.
+  A page that is loaded anew (a reload, a link) knows nothing of a question: it reads "All cards" and leads to the list, and the question is still behind it for Back.
 - **English strings, on purpose not in the translation sheets.**
   The rulings are English in every language, like the headings above them in the card dialogs.
   The card links carry the names of the language in use, and the search knows a card by both names.
@@ -1183,6 +1195,7 @@ A bonus card keeps its dialog.
   Every string the page hands over is a row of the `Other` sheet (`test/card-page.test.mjs` reads the templates and fails otherwise;
   the words of a plate's credit are the plates' own rows,
   see the plate below).
+  The bar's "Back to the question" is not handed over at all: it is English in every language, like the rules question page it leads to (see "The rules question page").
   The headings the dialog always had in English ("Appendix entry", "Official rulings", "Compatible bonus cards") are still English.
 - **The plate is one question**: `PagePlates.plateOf(id)` ([src/app/page-plate/](src/app/page-plate/)) answers with a picture and its credit, or `null`.
   **It follows the "Bird display" choice**:
