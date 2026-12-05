@@ -6,8 +6,10 @@ import { PaintedText, contrast, onPictures, paintedTexts, rgb } from './contrast
 // a symbol of the icon font (contrast.ts has the measure). A switched-off filter used to be drawn at
 // half strength, words and picture together, which left its number at 2 to 1: the habitat counts as
 // the page opens, the rulings switch, the Fan Art Pack's, the name of an expansion that is switched
-// off. These tests read what the browser painted, on the views a visitor meets, and fail on any text
-// of the page's own that is under its line. Each runs at 1280x800 and at 390x844.
+// off. These tests read what the browser painted, on the views named in their titles, and fail on any
+// text of the page's own that is under its line. Each runs at 1280x800 and at 390x844. A view they
+// do not open is not held: the rules question page and what the historical plates add to a visit,
+// for two.
 //
 // Not held to the line here: the faces of the cards, which follow the printed cards, and text on a
 // picture. Two places on a picture are held all the same, by the pixels under their letters: the

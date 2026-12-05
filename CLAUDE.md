@@ -1437,11 +1437,14 @@ Taking the field out of the header is a visible change of its own.
 ### Grey text, and what switched off looks like
 
 The page's own text is held to 4.5 to 1 against its ground, and to 3 to 1 for type of 24px and more (18.66px in bold) and for a symbol of the icon font.
-`e2e/readable-text.spec.ts` holds it there on the views a visitor meets,
-and `e2e/contrast.ts` is the measure:
-for every text,
-its colour and each ground under it,
-at the strength the elements above give them.
+`e2e/readable-text.spec.ts` holds it there on the views it opens:
+the list on a first visit,
+a search that finds nothing,
+the filter panel with its switches off and on,
+the list of expansions with one switched off,
+a bonus card and a bird's page.
+Nothing else is held by it: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
+`e2e/contrast.ts` is the measure: for every text, its colour and each ground under it, at the strength the elements above give them.
 The strength is where the faint text came from.
 A filter that was switched off was `opacity: 0.5` on its words and its picture together, which made the `#666666` of its number a grey no stylesheet names, 2 to 1 on the panel.
 So:

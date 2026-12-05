@@ -339,6 +339,7 @@ of the Fan Art Pack's,
 and of an expansion's name.
 
 What it does not judge.
+The tests hold only the views they open: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
 The reader cannot work out a ground that is a picture,
 so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden):
 the power on a bird's page and the cookie question.
