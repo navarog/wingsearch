@@ -1,8 +1,9 @@
 # Bird art sent by players
 
 `bird-art.mjs` is the maintainer's tool for a picture of a bird that a player sent through the
-"Bird art" issue form. It makes the part of the review that can be measured, and it is the only
-way a picture gets into the community pack:
+"Bird art" issue form (`.github/ISSUE_TEMPLATE/bird-art.yml`, see "The form" below). It makes the
+part of the review that can be measured, and it is the only way a picture gets into the
+community pack:
 
 - `src/assets/cards/birds-community/<card id>.webp`, the picture as the site serves it;
 - `src/assets/data/community-art.json`, its credit record, by card id.
@@ -34,8 +35,9 @@ Read a stranger's file on a machine where that line does not appear.
 ## One submission
 
 Get the issue's text and the upload yourself; the script never fetches. The address of the upload
-is in the issue's text and is a stranger's data: it should begin with
-`https://github.com/user-attachments/assets/`.
+is in the issue's text, under "Your picture", and is a stranger's data: it should begin with
+`https://github.com/user-attachments/assets/`. Row 10 of `check` prints the address it found
+there, or says that the box holds no upload or more than one.
 
 ```bash
 gh issue view 123 --json body --jq .body > /tmp/issue-123.md
@@ -61,7 +63,10 @@ Then `npm run test:data`, look at the diff (one `.webp`, one record), and open t
 
 Options of `check` and `import`: `--card <id>` says which card when the form's name is misspelt
 or two cards share it (it never overrules a name the site knows); `--title <text>` is the
-issue's title, read only for a `card <id>` or a `.../card/<id>` in it. Of `import` alone:
+issue's title, read only for a `card <id>` or a `.../card/<id>` in it. The form's own "Card
+number on Wingsearch" is read the same way and comes after `--card` and before the title: it
+picks between two cards of one name, and a number that names another bird than "Which bird?"
+is refused. Of `import` alone:
 `--date YYYY-MM-DD`, the day the form was sent (today if left out, and the script says so);
 `--swap`, see below; `--accept 2,4,5`, see the rows. `--checkout <dir>` makes any command read
 and write another checkout than the one the script is in, which is how the tests keep out of
@@ -79,7 +84,8 @@ record out and puts the new ones in, in the same step.
 A submission is reviewed in ten rows. The script makes six of them and keeps their numbers. The
 other four are for a person, or rest on the artist's statements, and the script says nothing
 about them: the right species (6), not a copy or tracing of the card's art (7), not copied from
-another artist or from someone else's photograph (8), own work, no AI tool, and age (9).
+another artist or from someone else's photograph (8), own work and no AI tool (9), for which the
+artist's notes on how the picture was made are there when they gave any.
 
 | Row | The script measures | pass / FAIL / for the eye |
 |---|---|---|
@@ -88,7 +94,7 @@ another artist or from someone else's photograph (8), own work, no AI tool, and 
 | 3 Background | The four corners: transparent, one plain colour (within 6 levels of 255), or neither | transparent passes; a plain colour is taken out and is for the eye; neither FAILs |
 | 4 Not sent before | The picture against every bird picture in the checkout (the cards' own, every pack under `src/assets/cards`, this pack), also flipped | FAIL under 4.5 apart, for the eye under 6.5 |
 | 5 Marks in the file | What the file carries beside the picture: text, Exif, XMP, content credentials, bytes after the picture's end | FAIL when it names an AI tool or a generator's settings; for the eye when part of the file's text was left packed and so was not read; an editor's name is only printed |
-| 10 Licence and statements | The licence is one of the two, all five statements are ticked, the name and the link can be taken | refused (exit 2) when not; "for the eye" when the name or the link holds something a reader could be misled by |
+| 10 Licence and statements | The licence is one of the two, all three boxes are ticked, the name and the link can be taken; it prints the licence, the address of the file under "Your picture" and whether notes were given | refused (exit 2) when not, with a sentence that can be quoted in the issue; "for the eye" when the name or the link holds something a reader could be misled by, when the picture's box does not hold exactly one upload, or when the form's card number is not a number or is another card than `--card` |
 
 The measure of row 2 is per card kind, from the built site: the name row of a bird card ends at
 15.7% of the height of a 2:3 picture and its power begins at 74.1%; the name box of a hummingbird
@@ -123,8 +129,16 @@ a command. The file is named after the card's id, which comes from the site's ow
   longer once stored than as typed, and the script says both numbers when it refuses one.
 - **The answers** are read from the form's own headings, each exactly once and in the form's
   order, so a heading typed into a free-text answer is refused and cannot pass for another field.
-  The five statements must be the form's, word for word, and ticked. The answer to "Which bird?"
-  is at most 200 characters, and an issue's text at most 100,000 bytes.
+  The three boxes must be the form's, word for word, and ticked, and the licence one of the
+  form's two options, word for word. The answer to "Which bird?" is at most 200 characters, and
+  an issue's text at most 100,000 bytes.
+- **The card's number** is a number of up to six digits (`2`, `#2`) or an address that ends in
+  `/card/<number>`. Anything else in that field is not used and is named in row 10; it is not a
+  reason to refuse, because the bird's name is what the form requires.
+- **The picture's box and the notes** are free text. The script takes nothing from them but the
+  addresses that begin with `https://github.com/user-attachments/` and are made of the plain
+  characters such an address has; it prints them and never fetches them. The words of the notes
+  are counted, not printed: read them in the issue.
 - **The picture** is PNG or JPEG by its first bytes, and its name must say the same. It is at
   most **10 MB** (the form's limit) and is refused from its header, before anything decodes it,
   when it would unpack to more than **40 million pixels** or 12,000 on a side. Animated PNGs are
@@ -157,8 +171,83 @@ a command. The file is named after the card's id, which comes from the site's ow
 2. The picture is scaled down to fit 680 x 1020 (2:3; the largest pictures of the other packs are
    683 wide) without stretching or cutting; a picture that is not quite 2:3 gets clear margins.
 3. It is written as a lossy WebP with transparency (quality 0.85) and its record: `bird`,
-   `scientific`, `name`, `link` (if any), `licence` (`CC-BY-4.0` or `CC0-1.0`), `date`, `issue`,
-   `changes` (what steps 1 to 3 did) and the `sha256` of the stored file.
+   `scientific`, `name`, `link` (if any), `licence` (`CC-BY-4.0` or `Wingsearch-only`, see "The
+   two licences"), `date`, `issue`, `changes` (what steps 1 to 3 did) and the `sha256` of the
+   stored file.
+
+## The form
+
+`.github/ISSUE_TEMPLATE/bird-art.yml` is what a player fills in, and `form.mjs` reads the text of
+the issue it makes. The two are one contract, written down once on each side: the ids of the
+fields, their labels (which become the `###` headings of the issue), their order, their kinds
+and which must be filled in are `FIELDS` in `form.mjs`; the two licences are `LICENCES` and the
+three boxes `STATEMENTS`. `test/bird-art-form.test.mjs` fails when one side is changed without
+the other, in a sentence that names the field. The descriptions, the placeholders and the text
+at the top of the form are not part of the contract, apart from the numbers in the picture's
+description, which the test holds to the script's limits.
+
+| Field (id) | Kind | Must be filled in | What the script does with it |
+|---|---|---|---|
+| Which bird? (`bird`) | one line | yes | the card is found by this name |
+| Card number on Wingsearch (`card`) | one line | no | picks between two cards of one name; never stands against the name |
+| Your picture (`picture`) | text box | yes | the upload's address is printed in row 10 |
+| How did you make it? (`how`) | text box | no | row 10 says whether there are notes, and how many files came with them |
+| Name to credit (`name`) | one line | yes | the record's `name`, exactly as typed |
+| Link for your name (`link`) | one line | no | the record's `link` |
+| Licence (`licence`) | a choice of two | yes | the record's `licence` |
+| Your statements (`statements`) | three boxes | each | refused unless all three are ticked |
+
+**A link can fill `bird` and `card`**: GitHub's documentation says that a field's id is its name
+in the address of a new issue
+(`.../issues/new?template=bird-art.yml&bird=Acorn+Woodpecker&card=2`). That is why those two are
+one-line fields with exactly those ids, and why no field has the id of a parameter GitHub reads
+for itself (`title`, `labels`, `template` and the others).
+
+**The picture goes into a text box.** GitHub's documentation of form fields (read on 4 December
+2026) also lists a field of the kind `upload`; the form does not use it, because a form with a
+kind of field GitHub does not take is not shown at all, and nothing here could try it on GitHub.
+A text box takes files in every form, and the address GitHub writes for one is what `uploads()`
+in `form.mjs` finds. Changing the field to `upload` is a change on both sides: the kind in
+`FIELDS`, and what `uploads()` looks for, once a real issue shows what GitHub writes for such a
+field.
+
+`issue-form.mjs` is the test's reader of the form. The repository has no YAML library, so the
+form is written in a small part of YAML (text in double quotes, one item of a list a line, `|`
+for text of several lines) and the reader refuses everything else, with the line: a word such
+as `yes` or `on` without quotes, which YAML reads as a truth value, is refused and not guessed
+at. It also holds what GitHub documents of issue forms (the keys of a form, the kinds of field
+and what each may have, ids and labels that must be unique), and it makes the text of an issue
+as the form makes one, for the tests.
+
+**Not checked, because it needs the form on GitHub:** whether GitHub takes the form and how it
+draws it, whether a link's `bird` and `card` arrive in their fields, and the text GitHub writes
+into the issue for a file dragged into a text box.
+
+## The two licences
+
+The form offers two, and the record's `licence` says which was chosen. Under both the picture
+stays the artist's, and neither puts it under the repository's own licence.
+
+- **`CC-BY-4.0`**: Creative Commons Attribution 4.0 International
+  (https://creativecommons.org/licenses/by/4.0/). Anyone may copy, change and share the picture
+  for any purpose, with credit to the artist. The site may show it anywhere, changed or not, as
+  long as the credit, the licence's name and its link are shown with it and a change is said
+  (`changes` in the record is that sentence). It cannot be taken back; a take-down still takes
+  the picture off the site.
+- **`Wingsearch-only`**: not a licence that has a text. It is the artist's permission, given by
+  choosing "Wingsearch only" in a public issue (the record's `issue`), for exactly this: Wingsearch
+  may fit the picture to the card (what `import` does, and nothing more), show it on the site
+  with the credit, and keep the file in this repository. The site may not use it for anything
+  else: not in a link-preview picture that goes to other sites, not in another project, not
+  changed beyond the fitting. Nobody else may use it at all, and a fork or a copy of the
+  repository does not change that. It is taken off the site when the artist asks (`remove`).
+  Whatever shows such a picture shows the credit and says that the picture is the artist's and
+  is used with permission: it must not print the name of a licence, because there is none.
+
+The record has the same fields for both, so nothing that reads the file has to change; what
+shows a picture reads `licence` to know which words go with the credit. A take-down removes the
+picture and its record from the repository's files. The repository's history keeps the copy it
+has, and so does every clone made before.
 
 ## What it does not see
 
@@ -179,12 +268,18 @@ a command. The file is named after the card's id, which comes from the site's ow
   the preview is for that.
 - **The exact text GitHub writes for a form: not checked** against a real issue. The script reads
   `### <label>` headings, `_No response_` for an empty answer and `- [X]` for a ticked box, and
-  refuses with the missing heading's name when the text is not like that.
+  refuses with the missing heading's name when the text is not like that. The same holds for a
+  file dragged into the picture's box: the script looks for an address under
+  `https://github.com/user-attachments/`, which is where GitHub's documentation says uploads are
+  kept, and says "no file uploaded" when it finds none.
 
 ## Tests
 
 `test/bird-art.test.mjs` (`npm run test:data`) holds picture, record and the site's card data to
 each other, and tests everything that needs no browser: the answers, the name, the link, the
-card, the file's header. `e2e/bird-art.spec.ts` (`npm run test:e2e`, after a build) runs the
-commands on plain shapes it draws when it runs, in a temporary folder. No picture file is
-committed for either.
+card, the file's header. `test/bird-art-form.test.mjs` (the same command) holds the form: to
+what GitHub documents of issue forms, to what was asked of it, and to `form.mjs`; it also runs
+`check` on three made-up issues, a complete one, one with a box left open and one changed by
+hand. `e2e/bird-art.spec.ts` (`npm run test:e2e`, after a build) runs the commands on plain
+shapes it draws when it runs, in a temporary folder. No picture file is committed for any of
+them.
