@@ -1048,6 +1048,8 @@ test.describe('what Analytics is told', () => {
     const found = (page: Page) => finder(page).locator('.finder-results > .ruling')
     const cardDialog = (page: Page) => page.locator('mat-dialog-container')
     const closeCard = (page: Page) => cardDialog(page).getByRole('button', { name: 'Close', exact: true }).click()
+    // The way back in the bar of a card's page, as it reads on a card that was opened from a question.
+    const backToQuestion = (page: Page) => cardDialog(page).getByRole('button', { name: 'Back to the question', exact: true })
     const asks = (question: string) => `ask=${encodeURIComponent(question)}`
 
     /** The page shows what `question` found, and the address says the question, after the parameters of `others`. */
@@ -1115,6 +1117,12 @@ test.describe('what Analytics is told', () => {
         await expect.poll(() => address(page)).toBe(card.path)
         await closeCard(page)
         await asked(page, TYPED)
+        // The card again, left by the way back in its bar: the same write of the router's, with
+        // the question put back after it.
+        await card.link.click()
+        await expect.poll(() => address(page)).toBe(card.path)
+        await backToQuestion(page).click()
+        await asked(page, TYPED)
         await page.goBack()
         await expect.poll(() => address(page)).toBe(card.path)
         await expect(cardDialog(page)).toHaveCount(1)
@@ -1141,6 +1149,10 @@ test.describe('what Analytics is told', () => {
         // Of all those changes of the address the stand-in heard of one by itself, the page shown
         // again, and read the address without the question then.
         expect(heard(told.hits)).toEqual([`bfcache ${new URL(baseURL).origin}/wingsearch/rulings`])
+        // The way back in the card's bar sent no event of its own: every event of the walk is one
+        // the list or the rules question page sends.
+        expect(events(told).filter(name => !['page_view', 'Scroll cards', 'Rules questions', 'Rules question', 'Ruling source'].includes(name)),
+          'events that are not the list\'s or the rules question page\'s').toEqual([])
         // The address each event of the page was sent from is the page's, and no more.
         const own = ['Rules question', 'Ruling source']
         expect(told.hits.filter(hit => own.includes(hit.get('en'))).map(hit => [hit.get('en'), hit.get('dl')]))
