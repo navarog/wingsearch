@@ -4,7 +4,7 @@ import { Store } from '@ngrx/store'
 import { Observable, combineLatest } from 'rxjs'
 import { map } from 'rxjs/operators'
 import { AppState } from '../store/app.interfaces'
-import { GROUND_TEXT, PlatesService, SCAN_VIA, creditLine, groundDetail, scanWords } from './plates.service'
+import { GROUND_TEXT, PlateCredit, PlatesService, SCAN_VIA, creditLine, groundDetail, groundFacts, scanWords } from './plates.service'
 import { TranslatePipe } from '../translate.pipe'
 
 export interface PlateCreditRow {
@@ -17,6 +17,8 @@ export interface PlateCreditRow {
   ground: string
   /** " (Edward Lear, 1888)" or nothing */
   detail: string
+  /** The credit itself, for the sentences its ground has beside it */
+  credit: PlateCredit
   /** What the source is called, and the scan's page there */
   source: string
   page: string
@@ -28,8 +30,9 @@ export interface PlateCreditRow {
 /**
  * The credits list, "Plate credits": every historical plate with its artist, work, year, who made
  * the scan where its page says, its source with a link to the scan's page, and the ground on which
- * it is public domain. Built from `assets/data/plates.json`, the manifest `test/plates.test.mjs`
- * holds to the pictures, so a plate cannot ship without appearing here.
+ * it is public domain, with the facts that ground has beside it. Built from
+ * `assets/data/plates.json`, the manifest `test/plates.test.mjs` holds to the pictures, so a plate
+ * cannot ship without appearing here.
  */
 @Component({
   standalone: false,
@@ -55,6 +58,11 @@ export class PlateCreditsDialogComponent {
     return scanWords(row, this.words(SCAN_VIA))
   }
 
+  /** What a row's ground has beside it, as under a card's plate: what the record of the book says of rights, the year an artist died. */
+  facts(row: PlateCreditRow): string[] {
+    return groundFacts(row.credit, text => this.words(text))
+  }
+
   // In the cards' own order, which is alphabetical in the site's language.
   readonly rows$: Observable<PlateCreditRow[]> = combineLatest([
     this.plates.credits(),
@@ -70,6 +78,7 @@ export class PlateCreditsDialogComponent {
           line: creditLine(credit),
           ground: GROUND_TEXT[credit.ground],
           detail: groundDetail(credit),
+          credit,
           source: credit.source,
           page: credit.page,
           scan: credit.scan,

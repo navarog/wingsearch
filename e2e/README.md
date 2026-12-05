@@ -385,9 +385,40 @@ On a phone the page's plate is put in only when its place comes into view, and i
 A credit whose record names no work leaves it out, a hummingbird's has no sentence about a beak, and a library that asks to be cited with a shelf mark is named that way.
 On a 390px and a 320px screen, in Polish, Dutch, Japanese and Spanish, the longest credits must lie under their plate and inside the page, with every line inside the credit and nothing over the link.
 One test serves a made-up plate in the place of a real one:
-the credit that `scripts/plates/import-plates.py` writes for a plate from a book in a library ([made-up-plate.mjs](made-up-plate.mjs);
+the credit that `scripts/plates/import-plates.py` writes for a plate from a book at the Internet Archive ([made-up-plate.mjs](made-up-plate.mjs);
 `test/plates.test.mjs` runs the import on its record) and a picture of one flat colour made by the test.
 The card and the page must show that picture, and its credit and the credits list must name the library that scanned the book and the source, and link to the leaf.
+A second made-up plate has what no plate of the pack has today,
+a ground that rests on the year of publication beside a painter who died less than 100 years ago:
+its credit and its row in the list must say when he died and that the source states no rights,
+each in a sentence of its own after the ground,
+in English and in German.
+
+The plates from books at the Internet Archive are opened as the build ships them,
+in English and in German,
+one for each way such a credit says why its plate is in the public domain:
+the Rufous Owl (the artists the plate prints died more than 100 years ago),
+the House Crow (in print by 1849,
+which is the ground whose words are arithmetic) and the Acorn Woodpecker (published in the United States before 1929,
+from a book whose record holds nothing about rights but a copyright notice of 1855,
+which the credit says in a sentence after the ground,
+with the year).
+Each page must show the plate whole,
+loaded from the site,
+with the library the book's record names,
+the Archive as the link to the leaf,
+and the ground with what it has beside it;
+the bird's row in the list must say the same.
+The Acorn Woodpecker's credit also follows a late language file, and its page is opened with nothing chosen, where it must have no plate.
+With the cookie question unanswered,
+at 1280x800,
+1000x800 and 390x844,
+every line of that credit,
+its link and its button,
+and every line of the bird's row in the list are hit at their middle,
+line by line,
+and each must be what is there;
+the question must still be on the page afterwards.
 
 On the Coal Tit, which has six eggs, the beak marker touches neither the eggs, the wingspan nor the power text.
 On the Barn Owl, which faces neither way, it is both beak icons, faded, under a stroke at least 2px thick.
@@ -399,7 +430,7 @@ who its scan comes from where the credit names one,
 its source and the link to its scan,
 and no row for a plate that is held back,
 `ngsw.json` lists no plate,
-and no test makes a request to a Wikimedia host.
+and no test makes a request to a host of Wikimedia or of the Internet Archive.
 
 [typo-search.spec.ts](typo-search.spec.ts) checks the note above the cards when a misspelt name is guessed.
 [sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck cards` and checks the chips under the search box:
