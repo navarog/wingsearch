@@ -145,8 +145,9 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
       found.push('the power is not the last row under the fold')
     if (said(row.querySelector('.power-text')) !== said(onCard)) found.push('the power\'s row does not say what the card says')
     if (row.scrollWidth > row.clientWidth) found.push('the power\'s words reach past their row')
-    const [box, frame] = [row.getBoundingClientRect(), fold.getBoundingClientRect()]
-    if (!box.height || box.bottom > frame.bottom + 0.5) found.push('the power\'s row is not inside the open fold')
+    // A page without the fold is named by the two lines about it, and not by an error of this reading.
+    const [box, frame] = [row.getBoundingClientRect(), fold?.getBoundingClientRect()]
+    if (!frame || !box.height || box.bottom > frame.bottom + 0.5) found.push('the power\'s row is not inside the open fold')
   }
 
   // Pictures: the ones in the text, and the ones that are backgrounds (the bird itself is one).
