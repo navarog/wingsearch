@@ -1694,6 +1694,13 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         ['how many plates from Wikimedia Commons the survey picked and how many were found later',
             /(\d+) of the plates from Wikimedia Commons that have a record were picked by the plate survey [^.]*\. The other (\d+) were found later by the bird's name,/,
             [FIRST_IMPORT.length, foundByName.length]],
+        ['how many versions the file of Pesquet\'s Parrot has', /Pesquet's Parrot's file \(card (\d+)\) has (\w+),/,
+            Object.keys(everything).filter(id => everything[id].bird === 'Pesquet\'s Parrot').flatMap(id => [Number(id), everything[id].pageSays.versions])],
+        ['how many files found by the bird\'s name were cut with one of the cutter\'s numbers set',
+            /for (\w+) of the files found by the bird's name, one of the cutter's own numbers \(`threshold`[^)]*`holeArea`/,
+            [foundByName.filter(id => ['threshold', 'holeArea'].some(setting => setting in (everything[id].cut ?? {}))).length]],
+        ['when the pictures were cut', /\(the pictures of the first (\d+) were cut on 3 December [^;]*; those of the (\d+) files found later were cut on 5 December/,
+            [FIRST_IMPORT.length, foundByName.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
         ['why plates are held back', new RegExp('(\\d+) are held back: (\\d+) whose file was changed after the scan was made '
             + '\\(the page says so, in its file history or, for card (\\d+), in its "Other versions" field\\), '
