@@ -4,7 +4,8 @@
         // it rather than above it, so the cards do not move when the row appears. It is a least
         // height, not a fixed one: chips that need more than the room (under the open filter panel,
         // where the room is 100px and the rules link has its foot, already one row of them) push the
-        // cards down instead of covering them.
+        // cards down instead of covering them. What the row does with the room is in its own
+        // stylesheet (understood.component.scss): this one is at the size at which the build warns.
         --room-below: 300px;
     }
 
@@ -18,21 +19,6 @@
         background-color: #f5f6f1;
     }
 
-    app-understood {
-        max-width: 700px;
-        min-height: var(--room-below);
-        margin: 0 auto;
-        // The foot of the room can be taken by what follows the form: app.component.scss pulls the
-        // rules link up into it and says here how much that is. The least height holds the foot too,
-        // so the cards start where they did, and a row that needs more than the rest of the room
-        // pushes the link and the cards down. Nothing when the form holds the question: the link
-        // follows the form then.
-        box-sizing: border-box;
-        padding-bottom: var(--room-foot, 0px);
-        // In step with the panel, which opens over the same time.
-        transition: min-height 225ms cubic-bezier(0.4, 0, 0.2, 1);
-    }
-
     // A first visit, with the panel closed: the cookie question stands in the room under the panel,
     // 20px below it at the right edge of the window, where it stood before there was a row of chips.
     // On a window narrower than about 1400px that place is partly under the panel's own column, which
@@ -42,41 +28,13 @@
     // The room is no least height then. It is as tall as the question, which is what it came to when
     // the question was pulled up into it and the cards followed the question, or as the row where
     // that is taller.
-    :host(.with-question) .search-area:not(.expanded) {
-        .below-panel {
-            display: grid;
-            // The panel's left margin, the panel's column, what is left over, the question.
-            grid-template-columns: calc((100% - 700px) / 2) minmax(0, 700px) minmax(8px, 1fr) max-content;
-            // 15px and the question's own 5px are the 20px it keeps from the panel.
-            grid-template-rows: 15px auto;
-            align-items: start;
-        }
-
-        app-understood {
-            grid-area: 1 / 2 / 3 / 3;
-            // The keyword, and not 0. The moment the question is answered, or is taken out of the
-            // form by the footer's "Cookie settings", the row has the room's 300px again as its
-            // least height. A transition runs from one length to another and never from a keyword,
-            // so the room is there in one step. From 0 the transition above played: the cards
-            // jumped up to the panel and slid down again.
-            min-height: auto;
-            margin: 0;
-        }
-    }
-}
-
-// The one slide the keyword above would have cost: on a first visit the panel opens and the room
-// under it grows from nothing to its 100px, in step with the panel as above. It starts when the panel
-// of a form that holds the question opens and at no other moment: the rule is outside the width's
-// query, so a window that is made wider does not start it (below 850px it runs from nothing to
-// nothing), the panel is closed when the page starts, and a form is never handed the question later.
-:host(.with-question) .search-area.expanded app-understood {
-    animation: room-opens 225ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-@keyframes room-opens {
-    from {
-        min-height: 0;
+    :host(.with-question) .search-area:not(.expanded) .below-panel {
+        display: grid;
+        // The panel's left margin, the panel's column, what is left over, the question.
+        grid-template-columns: calc((100% - 700px) / 2) minmax(0, 700px) minmax(8px, 1fr) max-content;
+        // 15px and the question's own 5px are the 20px it keeps from the panel.
+        grid-template-rows: 15px auto;
+        align-items: start;
     }
 }
 
