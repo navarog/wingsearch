@@ -1,0 +1,435 @@
+@use 'daily';
+
+:host {
+    display: block;
+}
+
+.daily {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 8px 12px 32px;
+    font-family: Jost, sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    color: daily.$ink;
+}
+
+.head {
+    @include daily.panel;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas: 'back tools' 'title title';
+    align-items: center;
+    gap: 4px 12px;
+    padding: 8px 12px 10px;
+}
+
+.back {
+    grid-area: back;
+    justify-self: start;
+    min-height: 32px;
+    line-height: 32px;
+    color: daily.$link;
+    font-size: 15px;
+}
+
+// Jost has no arrows; Cardenio Modern, the face of the marks on the tiles, has.
+.back-arrow {
+    font-family: CardenioModernBold, sans-serif;
+}
+
+// The puzzle's name, and under it one line: what the puzzle is, and the number of the day's puzzle.
+.title {
+    grid-area: title;
+    text-align: center;
+
+    h1 {
+        margin: 0;
+        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-size: 40px;
+        line-height: 40px;
+        font-weight: normal;
+        letter-spacing: 0;
+    }
+
+    .under {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0 12px;
+    }
+
+    .what, .number {
+        margin: 0;
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .number {
+        color: daily.$quiet;
+    }
+}
+
+.tools {
+    grid-area: tools;
+    display: flex;
+    gap: 8px;
+}
+
+// The page's smaller buttons: the two in its head, and those under the guess box.
+.tools button, .moves button, .sure button {
+    @include daily.button;
+    min-height: 36px;
+    padding: 0 12px;
+    font-size: 14px;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.board {
+    display: grid;
+    // One column of the board's own width. Left to itself the column is as wide as the widest thing
+    // in it wants to be, which is the guess box with its field at full length: 336px, on any screen.
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    min-width: 0;
+    align-content: start;
+    // The seven tiles of every row and their labels share these columns from 900px.
+    --tiles-width: 540px;
+}
+
+.notice {
+    @include daily.panel;
+    margin: 0;
+    padding: 8px 12px;
+    font-size: 15px;
+    line-height: 22px;
+}
+
+.not-kept {
+    border-left: 4px solid #8a3b00;
+}
+
+// The guess box stays at the top of the screen while the rows scroll under it, so on a phone it is
+// in reach with the keyboard open. A new row is added right under it; where the page was scrolled
+// past that place, the page brings the row back into sight (`showNewestRow`).
+.guess {
+    @include daily.panel;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    padding: 8px 12px 10px;
+    background-color: #ffffff;
+
+    label {
+        display: block;
+        font-size: 13px;
+        line-height: 18px;
+        color: daily.$quiet;
+    }
+}
+
+.field {
+    position: relative;
+    display: flex;
+    gap: 8px;
+
+    input {
+        flex: 1;
+        min-width: 0;
+        box-sizing: border-box;
+        height: 44px;
+        padding: 0 12px;
+        border: 1px solid #767676;
+        border-radius: 8px;
+        background-color: #ffffff;
+        color: daily.$ink;
+        font: inherit;
+        // 16px and no less: a smaller field makes a phone zoom the page when it takes the focus.
+        font-size: 17px;
+
+        &:focus-visible {
+            outline: 3px solid #0b57d0;
+            outline-offset: 1px;
+        }
+
+        &::placeholder {
+            color: #6b6b6b;
+        }
+    }
+
+    .go {
+        @include daily.button-main;
+        min-height: 44px;
+
+        &[disabled] {
+            border-color: daily.$line;
+            background-color: #e4e4e4;
+            color: #595959;
+        }
+    }
+}
+
+.options {
+    position: absolute;
+    top: 48px;
+    left: 0;
+    right: 0;
+    z-index: 6;
+    box-sizing: border-box;
+    max-height: min(352px, 60vh);
+    margin: 0;
+    padding: 4px 0;
+    overflow-y: auto;
+    border: 1px solid #767676;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+    list-style: none;
+
+    li {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0 10px;
+        min-height: 40px;
+        padding: 8px 12px;
+        box-sizing: border-box;
+        cursor: pointer;
+
+        &.active {
+            background-color: #dcebd6;
+            box-shadow: inset 4px 0 0 daily.$link;
+        }
+
+        &.none {
+            color: daily.$quiet;
+            cursor: default;
+        }
+    }
+}
+
+.option-also {
+    font-size: 13px;
+    color: daily.$quiet;
+}
+
+.moves {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 12px;
+    margin-top: 8px;
+    font-size: 14px;
+    line-height: 20px;
+
+    .count {
+        font-weight: 500;
+    }
+
+    .hint-later {
+        color: daily.$quiet;
+    }
+
+    .give-up {
+        margin-left: auto;
+    }
+}
+
+.sure {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 10px;
+    margin-top: 8px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.hints {
+    margin: 8px 0 0;
+    padding: 6px 10px;
+    border-left: 4px solid daily.$near;
+    background-color: daily.$near-face;
+    list-style: none;
+    font-size: 15px;
+    line-height: 22px;
+}
+
+.start {
+    @include daily.panel;
+    margin: 0;
+    padding: 20px 16px;
+    text-align: center;
+    color: #3d3d3d;
+}
+
+// The names of the seven clues, over the columns of the tiles.
+.labels {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 8px;
+    padding: 0 8px;
+    margin-top: 4px;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.88);
+    font-size: 9.5px;
+    line-height: 16px;
+    font-weight: 500;
+    color: #2b2b2b;
+    white-space: nowrap;
+}
+
+.labels-tiles {
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 4px;
+    text-align: center;
+}
+
+.rows {
+    display: grid;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.side {
+    display: grid;
+    gap: 12px;
+    align-content: start;
+    min-width: 0;
+}
+
+.legend {
+    @include daily.panel;
+    padding: 12px 16px 14px;
+
+    h2 {
+        margin: 0 0 8px;
+        font: 500 15px/20px Jost, sans-serif;
+        letter-spacing: 0;
+    }
+}
+
+// The cookie question, where the shell hands it over: at the left under the board on a phone, in
+// the side column on a wide screen. Its own margins are for its place under the search panel.
+.question {
+    display: flex;
+    justify-content: center;
+}
+
+// Below 380px a tile is narrower than what stands over it and in it at the usual sizes: the name
+// "Wingspan" over the tiles, the word "brown" in the power's tile and, from 363px down, a wingspan
+// of three figures. There each takes its size from the tile, so a name never reaches the next
+// name, and a word or a number is never broken in two. On a screen 320px wide, the narrowest the
+// page is made for, that is 8px for the names, 7.9px for the word and 11.1px for the numbers.
+@media (max-width: 379px) {
+    .board {
+        // A row's tile: a seventh of what the screen's width leaves after the page's padding
+        // (2 × 12px), the row's (2 × 8px), the picture (40px), the gap beside it (8px) and the
+        // six gaps between the tiles (6 × 4px).
+        --tile-wide: calc((100vw - 112px) / 7);
+        // What a tile has for its text: its width less, on either side, its border (2px where
+        // it is heaviest) and its padding (2px).
+        --tile-room: calc(var(--tile-wide) - 8px);
+        // The widest number, 200, is 1.86 times as wide as its letters are high, and the widest
+        // word, brown, 2.65 times.
+        --tile-text: min(15px, calc(var(--tile-room) / 1.95));
+        --tile-word: min(10px, calc(var(--tile-room) / 2.75));
+    }
+
+    // The widest two neighbours, "Wingspan" and "Points", are together 7.11 times as wide as
+    // their letters are high. Each centred over its tile, they stand apart by the gap between
+    // two tiles, 4px, and what this leaves of a tile's width.
+    .labels {
+        font-size: min(9.5px, calc(var(--tile-wide) / 3.7));
+    }
+
+    // Centred also where a name is wider than its tile: left alone, such a name begins at the
+    // tile's edge and reaches into the next name with all of its extra width.
+    .labels-tiles span {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+@media (min-width: 700px) {
+    .daily {
+        padding: 12px 16px 40px;
+    }
+
+    .head {
+        grid-template-columns: 1fr auto 1fr;
+        grid-template-areas: 'back title tools';
+        padding: 10px 16px;
+    }
+
+    // Beside the name where there is room for it, on the name's baseline; under it where not.
+    .title {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: center;
+        gap: 0 12px;
+    }
+
+    .title h1 {
+        font-size: 48px;
+        line-height: 48px;
+    }
+
+    .tools {
+        justify-self: end;
+    }
+
+    .guess {
+        padding: 12px 16px;
+    }
+
+    .board {
+        --tile-height: 66px;
+        --tile-icon: 20px;
+        --tile-text: 18px;
+        --tile-word: 12px;
+        --tile-mark: 20px;
+    }
+
+    .labels {
+        font-size: 13px;
+        line-height: 20px;
+    }
+}
+
+@media (min-width: 900px) {
+    .labels {
+        grid-template-columns: minmax(0, 1fr) var(--tiles-width);
+        gap: 12px;
+        padding: 0 12px;
+    }
+
+    .labels-tiles {
+        gap: 6px;
+    }
+}
+
+@media (min-width: 1180px) {
+    .columns {
+        grid-template-columns: minmax(0, 1fr) 320px;
+        gap: 20px;
+    }
+
+    .side {
+        position: sticky;
+        top: 12px;
+    }
+}

@@ -1,0 +1,18 @@
+<span class="face {{ tile().key }}">
+  @if (tile().swatch) {
+    <span class="swatch {{ tile().swatch }}"></span>
+  }
+  @if (tile().icons.length) {
+    <span class="icons">
+      @for (icon of tile().icons; track icon) {
+        <img src="assets/icons/png/{{ icon }}.webp" alt="">
+      }
+    </span>
+  }
+  @if (tile().text) {
+    <span class="text">{{ tile().text }}</span>
+  }
+</span>
+@if (tile().mark) {
+  <span class="mark" aria-hidden="true">{{ tile().mark }}</span>
+}
