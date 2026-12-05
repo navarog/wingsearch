@@ -1326,6 +1326,9 @@ Three birds have it (Wrybill, Peregrine Falcon, Acorn Woodpecker); every other c
   `data-label`),
   which is how the tests read the page;
   `test/bird-side.test.mjs` reads the template too and fails on a word written in it or a text drawn outside a mark.
+  It also fails on a text the template sets by a binding (`[textContent]`, `[innerHTML]`),
+  and on a word a stylesheet of the part writes with `content`:
+  the letter of the "i" and the number of a fun fact are the two a stylesheet may write.
 - **A label is the site's own word and says nothing about a bird.**
   `scripts/bird-side/labels.txt` is the list, in page order, for a person to read; a label that is not in it fails the test, so a sentence cannot become a label unseen.
   Each is a row of the `Other` sheet and goes through `words()`, like the rest of the page.

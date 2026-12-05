@@ -18,7 +18,9 @@
 //                 the picture, a number of a ruler.
 //   a label       the site's own words: a line of labels.txt and a row of every language file.
 //
-// A text that is none of the three is a text outside every mark. A bar is as wide as its number says.
+// A text that is none of the three is a text outside every mark. The template writes no word and sets
+// no text by a binding, and a stylesheet of the part writes none with `content`: the page's file is the
+// one place a text comes from. A bar is as wide as its number says.
 // The data is the data that proof/proof.py proved against the scans (data/proved.json). Every picture
 // and icon is the file its list names, and every outside file has the address, the SHA-256 and the time
 // of its fetching on record.
@@ -33,13 +35,21 @@ import { APP, AXIS_ENDS, FACT_COLUMNS, RECORD, TEXT_COLUMNS, inputs, make } from
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const HERE = 'scripts/bird-side'
 export const PICTURES = 'src/assets/bird-side'
-export const TEMPLATE = 'src/app/bird-side/bird-side.component.html'
+export const STYLES = 'src/app/bird-side'
+export const TEMPLATE = `${STYLES}/bird-side.component.html`
 const LANGUAGES = 'src/assets/data/i18n'
 
 /** What may stand on a page outside every mark: the marks of a quotation, of a cut, and punctuation. */
 export const LOOSE = /^[\s“”…·(),.;:—–-]*$/u
 /** The marks a made text can stand under, and the attribute each has on the page. */
 export const MARKS = ['source', 'alt', 'passage', 'credit', 'whose', 'conv', 'numlabel', 'looked', 'axis']
+/**
+ * What a stylesheet of the part may put on the page with `content`: nothing (a box that is only
+ * drawn), the letter of the small "i", and the number of a fun fact.
+ */
+const WRITTEN_BY_A_STYLESHEET = new Set(["''", 'none', 'normal', "'i'", 'counter(fact)'])
+/** The bindings that set an element's text without `{{ }}`, where neither test would read it in the template. */
+const SETS_TEXT = ['textContent', 'innerText', 'innerHTML', 'outerHTML']
 /** The hosts a link of the bird side may lead to. */
 const LINKS = [/^https:\/\/archive\.org\/details\/[\w.-]+(\/page\/[\w-]+\/mode\/1up)?$/, /^https:\/\/game-icons\.net$/,
   /^https:\/\/creativecommons\.org\/licenses\/by\/3\.0\/$/]
@@ -170,6 +180,7 @@ export function templateProblems(html) {
       for (const a of attributes.matchAll(/(\[?[\w.-]+\]?)="([^"]*)"/g)) {
         const [, name, value] = a
         const bare = name.replace(/^\[(attr\.)?|\]$/g, '')
+        if (SETS_TEXT.includes(bare)) out.push(`the template sets the text of <${opens}> with ${name}: a text of the page is drawn with {{ }} inside its mark`)
         if (!['alt', 'aria-label', 'title', 'placeholder'].includes(bare)) continue
         if (!SPOKEN[name]?.includes(value)) out.push(`the template gives <${opens}> the ${bare} “${value}”, which is no statement, made text or label of the page’s file`)
       }
@@ -190,6 +201,18 @@ export function templateProblems(html) {
     } else if (whole.startsWith('<!--') || whole.startsWith('@') || whole === '}') {
       continue
     }
+  }
+  return out
+}
+
+/** What does not hold of a stylesheet of the part: a word it writes on the page itself. */
+export function stylesheetProblems(name, scss) {
+  const out = []
+  const rules = scss.replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|\s)\/\/.*$/gm, '$1')
+  for (const [, written] of rules.matchAll(/(?<![\w-])content\s*:\s*([^;}]*)/g)) {
+    const value = written.trim().replace(/"/g, "'")
+    if (!WRITTEN_BY_A_STYLESHEET.has(value))
+      out.push(`${name} writes “${short(value)}” on the page with \`content\`: a text of the page is a statement, a made text or a label, and comes from the page’s file`)
   }
   return out
 }
@@ -462,8 +485,9 @@ export function problems(t = tree()) {
     if (missing.length) out.push(`${LANGUAGES}/${name} has no row for ${missing.length} label(s), the first “${short(missing[0])}”: add the row to the Other sheet of i18n/template.xlsx, run scripts/transform/sync-i18n-sheets.py, then the language notebook`)
   }
 
-  // ---- the template ----
+  // ---- the template and the stylesheets ----
   out.push(...templateProblems(t.read(TEMPLATE)))
+  for (const name of t.list(STYLES).filter(file => file.endsWith('.scss'))) out.push(...stylesheetProblems(`${STYLES}/${name}`, t.read(`${STYLES}/${name}`)))
   return out
 }
 

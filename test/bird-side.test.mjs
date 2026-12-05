@@ -10,7 +10,7 @@
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import test from 'node:test'
-import { MARKS, PICTURES, TEMPLATE, problems, tree } from '../scripts/bird-side/check.mjs'
+import { MARKS, PICTURES, STYLES, TEMPLATE, problems, tree } from '../scripts/bird-side/check.mjs'
 import { APP, RECORD, inputs, make, widthOf } from '../scripts/bird-side/make.mjs'
 
 const HERE = 'scripts/bird-side'
@@ -169,6 +169,12 @@ const PLANTED = [
   ['a label drawn through the pipe',
     { [TEMPLATE]: read(TEMPLATE).replace('{{words(s.fun.title.label)}}', '{{s.fun.title.label | translate}}') },
     /the template uses `\| translate`/],
+  ['a text set by a binding of the template',
+    { [TEMPLATE]: read(TEMPLATE).replace('<ol class="facts">', '<p [textContent]="s.bird"></p><ol class="facts">') },
+    /the template sets the text of <p> with \[textContent\]/],
+  ['a word written by a stylesheet',
+    { [`${STYLES}/bird-side.parts.scss`]: read(`${STYLES}/bird-side.parts.scss`).replace('content: counter(fact);', "content: 'Fact ' counter(fact);") },
+    /bird-side\.parts\.scss writes “'Fact ' counter\(fact\)” on the page/],
 ]
 
 for (const [what, changed, says] of PLANTED) {

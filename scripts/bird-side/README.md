@@ -51,7 +51,8 @@ the repository and then on faults it plants itself, one for each thing the recor
 statement without a line, a line without a statement, a changed word, a text outside every mark, a text
 changed under each kind of mark, a description of a picture, a bar wider than its number, a note that
 says what is not so, a picture or an icon that is not the recorded file, an outside file without the
-time of its fetching, and more). A planted fault that the check does not find fails the test.
+time of its fetching, a word written into the template, a text set by a binding, a word a stylesheet
+writes with `content`, and more). A planted fault that the check does not find fails the test.
 `e2e/bird-side.spec.ts` holds the page as a browser draws it to the same record.
 
 The proof against the scans is the one step that needs the books:
