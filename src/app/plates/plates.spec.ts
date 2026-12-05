@@ -22,8 +22,12 @@ import {
   scanWords,
 } from './plates.service'
 import PlatesFile from '../../assets/data/plates.json'
+import BoxesFile from '../../assets/data/plate-boxes.json'
 
 const MANIFEST = 'assets/data/plates.json'
+// Where the bird is in each plate's picture, which a card's page asks for with the credits to frame
+// the bird (src/app/page-plate/plate-frame.spec.ts is about the frame).
+const BOXES = 'assets/data/plate-boxes.json'
 const credits = PlatesFile.plates as unknown as PlateCredits
 const card = (name: string): BirdCard => initialState.birdCards.find(c => c['Common name'] === name)
 const state = (assetPack: string, extra: Partial<AppState> = {}) => ({ app: { ...initialState, assetPack, ...extra } })
@@ -209,9 +213,10 @@ describe('historical plates', () => {
     const booby = card('Abbott\'s Booby')
     const picture = (id: number) => `assets/cards/birds-plates/${id}.webp`
     let seen: (Plate | null)[]
+    // The picture and the credit of each answer. Its frame is left to plate-frame.spec.ts.
     const watch = (id: number) => {
       seen = []
-      return TestBed.inject(PagePlates).plateOf(id).subscribe(plate => seen.push(plate))
+      return TestBed.inject(PagePlates).plateOf(id).subscribe(plate => seen.push(plate && { picture: plate.picture, credit: plate.credit }))
     }
 
     it('answers none, and asks the server for nothing, while the plates are not the chosen pictures', () => {
@@ -219,6 +224,7 @@ describe('historical plates', () => {
       watch(robin.id)
 
       http.expectNone(MANIFEST)
+      http.expectNone(BOXES)
       expect(seen).toEqual([null])
     })
 
@@ -240,12 +246,14 @@ describe('historical plates', () => {
       configure(PLATES)
       watch(robin.id)
       expect(seen).toEqual([{ picture: picture(robin.id), credit: null }])
+      http.expectOne(BOXES).flush(BoxesFile)
       http.expectOne(MANIFEST).flush(PlatesFile)
       expect(seen[1]).toEqual({ picture: picture(robin.id), credit: credits[robin.id] })
 
       const owl = card('Barn Owl').id
       watch(owl)
       http.expectNone(MANIFEST)
+      http.expectNone(BOXES)
       expect(seen[seen.length - 1]).toEqual({ picture: picture(owl), credit: credits[owl] })
     })
 
@@ -261,6 +269,7 @@ describe('historical plates', () => {
       configure(SILHOUETTES)
       watch(robin.id)
       store.setState(state(PLATES))
+      http.expectOne(BOXES).flush(BoxesFile)
       http.expectOne(MANIFEST).flush(PlatesFile)
       store.setState(state(SILHOUETTES))
 
@@ -272,10 +281,12 @@ describe('historical plates', () => {
     it('answers none when the file cannot be fetched, and asks again the next time', () => {
       configure(PLATES)
       watch(robin.id)
+      http.expectOne(BOXES).flush(BoxesFile)
       http.expectOne(MANIFEST).flush(null, { status: 504, statusText: 'Gateway Timeout' })
       expect(seen[seen.length - 1]).toBeNull()
 
       watch(robin.id)
+      http.expectNone(BOXES)
       http.expectOne(MANIFEST).flush(PlatesFile)
       expect(seen[seen.length - 1].credit).toEqual(credits[robin.id])
     })
@@ -295,6 +306,7 @@ describe('historical plates', () => {
       configure(PLATES, [PagePlateComponent])
       let plate: Plate | null
       TestBed.inject(PagePlates).plateOf(bird.id).subscribe(answer => plate = answer)
+      http.expectOne(BOXES).flush(BoxesFile)
       http.expectOne(MANIFEST).flush(file)
       fixture = TestBed.createComponent(PagePlateComponent)
       fixture.componentRef.setInput('plate', plate)
