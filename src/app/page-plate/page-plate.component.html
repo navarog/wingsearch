@@ -4,9 +4,9 @@
       <img [src]="address" [alt]="name + ': ' + credit" width="446" height="684" decoding="async">
     }
   </div>
-  <!-- The credit's place is there before the credit is: where the plate has a column of its own the
+  <!-- The credit's place is there before the credit is: where something stands under the plate the
        page holds the room of the longest credit (the `caption-room` the page sets), so that nothing
-       under the column moves when the file of credits arrives. -->
+       under it moves when the file of credits arrives. -->
   <figcaption>
     @if (plate.credit) {
       <span class="credit">{{credit}}</span>

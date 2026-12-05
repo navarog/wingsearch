@@ -687,7 +687,9 @@ test('on a phone the page\'s plate is put in when its place comes into view, and
 // arrives after the page is drawn. The plate's place is there from the start, and where the plate
 // has a column of its own (from 1200px) the room of its credit is too: that column is often the
 // tallest of the three, and without the room the bonus cards and the rulings under it moved down
-// when the credit came. Below 1200px the plate is the last part of the page, and nothing is under it.
+// when the credit came. Below 1200px the plate comes after everything the card says. On most pages
+// nothing is under it there and no room is held; a page that goes on with the bird side holds the
+// room of the 270px column there too (e2e/bird-side.spec.ts).
 type LayoutShift = PerformanceEntry & { value: number, hadRecentInput: boolean, sources: { node: Node }[] }
 for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800], [1424, 900], [1920, 1080]]) {
   test(`nothing in a card's page moves when the credit of its plate arrives after the page is drawn, ${width}px wide`,

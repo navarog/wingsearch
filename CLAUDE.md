@@ -172,6 +172,7 @@ and then on a list of faults it plants in memory,
 one for each thing the record is there to catch;
 a planted fault that the check does not find fails.
 It also fails when the generator would write another file than the one committed.
+And it holds the room the page keeps for a plate's credit above the part to the room of the plate's narrowest column, to the pixel.
 
 The public build holds nothing of the AI-made picture pack, and these tests keep it so (see "The AI-made pack is for a local build only").
 `test/ai-pack.test.mjs` reads the source:
@@ -282,6 +283,7 @@ a drag with the mouse out of the box and into it,
 when a picture is asked for,
 which fonts the part alone asks for,
 that analytics is told nothing,
+that with the historical plates chosen nothing under a page's plate moves when the plate's credit arrives,
 and the page on paper.
 Every test also fails on an uncaught error,
 a console error,
@@ -1224,7 +1226,10 @@ A bonus card keeps its dialog.
   the pictures are `assets/cards/birds-plates/<id>.webp` and the credits `assets/data/plates.json`,
   fetched when the first plate is shown (`PlatesService`, which the credits list reads too).
   Without a plate the part is left out and the sheet is two columns (1152px at most).
-  With one the sheet has a third column for it (1376px at most) from 1200px, and below that the plate stands at the end of the page.
+  With one the sheet has a third column for it (1376px at most) from 1200px,
+  and below that the plate stands after everything the card says:
+  at the end of the page,
+  or before the bird side on a page that has one.
   - **The answer comes in two steps, so that nothing moves.**
     At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
     `app-page-plate` holds the picture's place at the plate's shape (446:684) and puts the `<img>` in only when the credit is there and that place comes into view:
@@ -1242,7 +1247,8 @@ A bonus card keeps its dialog.
     whose credit has no sentence about a beak.
     A usual credit is 40 to 60px shorter, and that much paper stays empty under it.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
-    Below 1200px the plate is the last part of the page and no room is held.
+    Below 1200px the plate comes after everything the card says, and on a page that ends there no room is held.
+    A page that goes on with the bird side holds the room of the 270px column there too, at every width (see "The bird side of a bird's page").
   - **The credit under the picture** is the artist,
     the work and the year;
     one line for where the scan is from (`Scan:` with the holder the scan's page names, then the source, or `Source:` alone; the source's name is the link to the scan's page);
@@ -1379,6 +1385,21 @@ Three birds have it (Wrybill, Peregrine Falcon, Acorn Woodpecker); every other c
 - **Bars are numbers.**
   A bar's width is its number as a share of the ruler's end, which is the first of the generator's fixed ends that holds every bar; the check recomputes each from the statement beside it.
   The ruler's numbers are for the eye (`aria-hidden`); the statements beside the bars say the same to a screen reader.
+- **Under a plate, the room of the plate's credit is held.**
+  With the historical plates chosen, a bird's plate stands above the part below 1200px, and its credit arrives with a file that is fetched after the page is drawn (see "A bird's page").
+  The part moved down as far as the credit is tall when it came.
+  So on a sheet that has the part (`.sheet:has(> .bird-side)`) the page holds the credit's room below 1200px as well: the room of the plate's narrowest column, the 270px one, at every width.
+  That is enough for every credit, because below 1200px a credit is nowhere narrower than 288px and the same words in a wider box take no more lines.
+  It does not rest on the height of the plate's frame.
+  The two numbers are that column's own, written a second time at the end of `bird-card-detail.component.scss`.
+  `test/bird-side.test.mjs` fails when they differ, so **a plate import that raises the column's room raises the room there in the same commit**.
+  Under a shorter credit the rest of the room is empty paper above the part.
+  While the file of credits is still to come the whole room is empty.
+  When the file cannot be fetched the plate's place is given up, as on every page, and the part moves up by the plate's height and the room.
+  `e2e/bird-side.spec.ts` holds the credit back,
+  lets it go and requires every part of the sheet to begin where it began:
+  at the widths of each layout in English,
+  and at the narrowest credit of each layout in every language.
 - **On paper.**
   A card's page is a dialog the size of the window with a scroller in it, so a printer gets its first screen; that is still so for a page without the part.
   Where a page has it,
@@ -2300,7 +2321,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     because the link stands in the middle of the sentence in some languages;
     a translation that has lost one of the two places is not used.
     The library that asks to be cited with a shelf mark (card 692) is named that way: its record has the citation, and the credit prints it in the place of the name.
-  - **On a phone** the plate and its credit are the last part of the page, as wide as the page less its margins (358px on a 390px screen, 288px on a 320px one).
+  - **On a phone** the plate and its credit come after everything the card says (the last part of the page, but for a page with the bird side),
+    as wide as the page less its margins (358px on a 390px screen, 288px on a 320px one).
     `e2e/plates.spec.ts` opens the longest credits in Polish,
     Dutch,
     Japanese and Spanish at 390 and 320px and requires every line inside the credit,

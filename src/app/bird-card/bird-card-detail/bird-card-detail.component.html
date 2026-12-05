@@ -121,8 +121,9 @@
       </div>
     }
 
-    <!-- The plate, where the site has one for this card: beside the name on a wide screen, at the end
-         of the page on a phone. Without one the part is left out and the sheet is narrower. -->
+    <!-- The plate, where the site has one for this card: beside the name on a wide screen, after
+         everything the card says on a narrower one. Without one the part is left out and the sheet
+         is narrower. -->
     @if (plate) {
       <app-page-plate class="hero" [plate]="plate" [name]="data.card['Common name']" [beakNote]="!hummingbird"></app-page-plate>
     }

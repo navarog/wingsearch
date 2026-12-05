@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page, chromium } from '@playwright/test'
 import { test, expect, expectPath } from './fixtures'
@@ -556,6 +556,112 @@ test('on paper a page with the bird side runs over as many sheets as it needs, a
   const kept = await side(page).locator('.facts > li, .blk, figure, .nb, .ruler, .r-row, .tile, .namelist > li, .p-sources li')
     .evaluateAll(all => all.filter(el => getComputedStyle(el).breakInside !== 'avoid').length)
   expect(kept).toBe(0)
+})
+
+// The historical plates are a choice of "Bird display" (e2e/plates.spec.ts holds them). A visitor who
+// has chosen them gets a bird's plate on its page: from 1200px in a column of its own, and below
+// that after everything the card says, where the bird side then stands under it. The plate's credit
+// is in a file that is fetched with the first plate a visitor is shown, so on a card's own address it
+// arrives after the page is drawn. Where something stands under the plate, the room of the credit
+// has to be there before the credit is, or everything under it moves down as far as the credit is
+// tall. The page holds that room from 1200px for every plate. Below 1200px it holds it on a page that
+// goes on with the bird side: the room of the narrowest column a plate has (from 1200 to 1423px),
+// which is enough for a credit that is nowhere narrower than in that column. Some of a credit's
+// words follow the language and take more lines in one than in another, so the narrowest credit of
+// each layout is also held to its room in every language of the site.
+const PLATES: Record<string, unknown> = JSON.parse(repo('src/assets/data/plates.json')).plates
+const WITH_PLATE = BIRDS.filter(({ id }) => id in PLATES)
+const OTHER_LANGUAGES = readdirSync(join(__dirname, '..', 'src/assets/data/i18n')).map(file => file.replace(/\.json$/, ''))
+
+test('with the historical plates chosen, nothing under the plate of a bird’s page moves when the plate’s credit arrives', async ({
+  page, context, baseURL, isMobile,
+}) => {
+  test.slow()
+  expect(WITH_PLATE.map(bird => bird.name), 'the birds that have a plate and a bird side').toContain('Wrybill')
+  const { hostname } = new URL(baseURL)
+  await context.addCookies(Object.entries({ consent: 'denied', assetPack: 'plates' })
+    .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
+  // The file of credits is held back until the test lets it go.
+  let held = false
+  let arrive = () => {}
+  await page.route(/\/assets\/data\/plates\.json$/, async route => {
+    await new Promise<void>(done => { arrive = done; held = true })
+    held = false
+    await route.continue()
+  })
+  const plate = page.locator('.card-page .sheet app-page-plate')
+  const twoFrames = () => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+  /** Where every part of the sheet begins, from the sheet's own top, and the plate's credit: its room, its lines, its width. */
+  const sheet = () => page.locator('.card-page .sheet').evaluate(paper => {
+    const top = paper.getBoundingClientRect().top
+    const tenth = (n: number) => Math.round(n * 10) / 10
+    const caption = paper.querySelector('app-page-plate figcaption')
+    const box = caption.getBoundingClientRect()
+    const frame = paper.querySelector('app-page-plate .frame').getBoundingClientRect()
+    const part = paper.querySelector('app-bird-side').getBoundingClientRect()
+    return {
+      parts: [...paper.children].map(el => `${el.tagName.toLowerCase()} at ${tenth(el.getBoundingClientRect().top - top)}`),
+      room: parseFloat(getComputedStyle(caption).minHeight) || 0,
+      lines: tenth(Math.max(box.top, ...[...caption.children].map(line => line.getBoundingClientRect().bottom)) - box.top),
+      wide: tenth(box.width),
+      // The plate's place, the credit's place and the bird side, one under the other.
+      apart: frame.bottom <= box.top + 0.5 && (box.bottom <= part.top + 0.5 || part.left >= box.right || part.bottom <= frame.top),
+    }
+  })
+  /** The page of a bird as it is while the credit is still to come, then with the credit. */
+  const withAndWithout = async (id: number, width: number, height: number, language = 'en') => {
+    await page.setViewportSize({ width, height })
+    // The species links are asked for in the language the page is in, so their file having come
+    // says that the page has its language: a language's own file arrives after the page is drawn.
+    const links = page.waitForResponse(answer => answer.url().endsWith(`/assets/data/species/${language}.json`))
+    await page.goto(`card/${id}`)
+    await (await links).finished()
+    // The page is complete but for the credit: the plate's place is there with no picture in it.
+    await expect(side(page).locator('.p-sources')).toBeAttached()
+    await expect(page.locator('.card-page .rail.links-pending')).toHaveCount(0)
+    await expect(plate.locator('.frame')).toHaveCount(1)
+    await expect(plate.locator('figcaption')).toBeEmpty()
+    await expect(plate.locator('img')).toHaveCount(0)
+    await expect.poll(() => held, 'the page has asked for the file of credits').toBe(true)
+    await page.evaluate(() => document.fonts.ready)
+    await twoFrames()
+    const before = await sheet()
+    arrive()
+    await expect(plate.locator('figcaption .credit')).not.toBeEmpty()
+    await page.evaluate(() => document.fonts.ready)
+    await twoFrames()
+    return { before, after: await sheet() }
+  }
+
+  const widths = isMobile ? [[320, 640], [390, 844], [760, 900]] : [[761, 800], [900, 800], [1199, 800], [1200, 800], [1280, 800]]
+  for (const { id, name } of WITH_PLATE) {
+    // The plate's narrowest column, at 1200px: the room the page holds there, and how wide the credit is.
+    const column = (await withAndWithout(id, 1200, 800)).after
+    expect(column.room, `${name}: the room held for the credit in the plate's narrowest column`).toBeGreaterThan(100)
+    for (const [width, height] of widths) {
+      const { before, after } = await withAndWithout(id, width, height)
+      const at = `${name} at ${width}px`
+      expect(after.parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
+      expect(before.apart && after.apart, `${at}: the plate, its credit and the bird side stand clear of each other`).toBe(true)
+      expect(after.lines, `${at}: the credit is no taller than the room held for it`).toBeLessThanOrEqual(after.room + 0.5)
+      if (width < 1200) {
+        // What makes that room enough for every credit: it is the narrowest column's, and the credit is no narrower here.
+        expect(after.room, `${at}: the room held is the room of the plate's narrowest column`).toBe(column.room)
+        expect(after.wide, `${at}: the credit is at least as wide as in that column`).toBeGreaterThanOrEqual(column.wide)
+      }
+    }
+  }
+  // In the other languages, where the credit is narrowest in this layout.
+  const [narrowest, height] = widths[0]
+  for (const language of OTHER_LANGUAGES) {
+    await context.addCookies([{ name: 'language', value: language, domain: hostname, path: '/wingsearch' }])
+    for (const { id, name } of WITH_PLATE) {
+      const { before, after } = await withAndWithout(id, narrowest, height, language)
+      const at = `${name} at ${narrowest}px in ${language}`
+      expect(after.parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
+      expect(after.lines, `${at}: the credit is no taller than the room held for it`).toBeLessThanOrEqual(after.room + 0.5)
+    }
+  }
 })
 
 test('a bird without a bird side has the page it always had', async ({ page, guard }) => {

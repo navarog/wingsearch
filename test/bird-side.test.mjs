@@ -206,3 +206,26 @@ test('the script that adds the labels to the workbooks finds what it builds on',
   // Every line of labels.txt that is not empty and not a comment is a label, there as here.
   assert.match(script, /\[line\.strip\(\) for line in f if line\.strip\(\) and not line\.startswith\('#'\)\]/)
 })
+
+// A bird's page that has the bird side goes on under its plate below 1200px, so the page holds the
+// room of the plate's credit there as it does where the plate has a column of its own: the room of
+// the narrowest column (from 1200 to 1423px). The numbers are written twice in the page's stylesheet,
+// once for that column and once for the pages that go on. A plate import that raises the column's
+// number and not the other leaves the bird side to move again by the difference, for the longest
+// credits only, which no page of today may show: so the two are held together here.
+// e2e/bird-side.spec.ts measures the page itself.
+test('under a plate the bird side has the room of the plate’s narrowest column held, to the pixel', () => {
+  const sheet = read('src/app/bird-card/bird-card-detail/bird-card-detail.component.scss').replace(/^\s*\/\/.*$/gm, '')
+  const rooms = media => {
+    const block = sheet.split(/^@media /m).map(part => part.trim()).find(part => part.startsWith(media))
+    assert.ok(block, `the page's stylesheet has no rules for ${media}`)
+    return [...block.matchAll(/^\s*([^{}@]+?)\s*\{\s*--caption-room:\s*([\d.]+)px;\s*\}/gm)].map(([, selector, room]) => [selector, Number(room)])
+  }
+  const column = Object.fromEntries(rooms('(min-width: 1200px) and (max-width: 1423px)'))
+  const under = Object.fromEntries(rooms('(max-width: 1199px)'))
+  assert.deepEqual(under, {
+    '.with-plate .sheet:has(> .bird-side) > .hero': column['.with-plate .sheet > .hero'],
+    '.with-plate .sheet.hummingbird:has(> .bird-side) > .hero': column['.with-plate .sheet.hummingbird > .hero'],
+  }, 'below 1200px a page that goes on with the bird side holds the room the plate’s column has from 1200 to 1423px')
+  assert.ok(under['.with-plate .sheet:has(> .bird-side) > .hero'] > 100)
+})

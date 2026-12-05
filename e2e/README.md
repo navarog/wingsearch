@@ -525,6 +525,11 @@ and a whole press beside the box must still close it.
 A picture must be asked for only when its place comes near, and its place must have its shape before.
 The part must ask for no font file that the same page asks for without it (the page is loaded once with the part's file refused), but the ones the test pins by name.
 With cookies accepted, nothing the bird side does may add a command for the analytics tag.
+With the historical plates chosen and the file of credits held back until the page is drawn,
+every part of the sheet must begin where it began once the credit is there:
+at the widths of each layout in English,
+and at the narrowest credit of each layout in every language.
+The credit must be inside the room the page held for it, and below 1200px that room must be the room of the plate's narrowest column.
 On paper (`print` media) the page must be let go of its scroller, so that a printer has all of it.
 And a bird without a bird side must ask for nothing of it.
 
