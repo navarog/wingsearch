@@ -268,12 +268,13 @@ stays the artist's, and neither puts it under the repository's own licence.
   repository, the right to view it and to fork it on GitHub, and they make whoever puts another
   person's work into such a repository answerable for its being allowed there. And section D.4
   of the same copy holds for everything put on GitHub, the picture an artist uploads into the
-  issue as much as the file in the repository:
-  "You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates."
-  The form's
-  sentence about this choice says that the file is kept in the site's public repository;
-  whether that is said plainly enough is for the site's owner to rule. The picture is taken off
-  the site when the artist asks (`remove`).
+  issue as much as the file in the repository: "You grant GitHub and our Affiliates the right to
+  store, host, archive, parse, display, and make copies of Your Content as necessary to provide,
+  develop, and improve the Service, including by training AI Features, and for the purpose of
+  training, developing, and improving artificial intelligence and machine learning models and
+  technologies of our Affiliates." The form's sentence about this choice says that the file is
+  kept in the site's public repository; whether that is said plainly enough is for the site's
+  owner to rule. The picture is taken off the site when the artist asks (`remove`).
   Whatever shows such a picture shows the credit and says that the picture is the artist's and
   is used with permission: it must not print the name of a licence, because there is none.
 
