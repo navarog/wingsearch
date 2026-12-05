@@ -11,6 +11,8 @@ not run by a build either, but it is covered by the tests, which run it on pictu
 themselves. And [bird-side/](bird-side/)
 has a generator and a check that CI runs, to hold a part of a few birds' pages to its record.
 
+[docs/](docs/) is run by a data test as well, on the two guide files.
+
 Python 3.12, dependencies in [requirements.txt](requirements.txt):
 
 ```bash
@@ -194,6 +196,14 @@ same pinned fontTools and brotli it gives the same two files byte for byte, and
 `test/fonts.test.mjs` compares the committed files with the SHA-256 their README rows carry.
 What each letter is made of, the licence's conditions and the two commands are in
 [src/assets/fonts/README.md](../src/assets/fonts/README.md).
+
+## [docs/](docs/) — the lines of the two guide files
+
+`sentence-lines.mjs` rewrites `CLAUDE.md` and `e2e/README.md` one sentence a line, and a
+sentence of more than 200 characters one part a line, so that two pull requests that add to
+the same paragraph change different lines and git can merge both. It changes line breaks and
+nothing else: run it with `npm run docs:lines` after a change to either file.
+`test/docs-lines.test.mjs` runs it in CI and fails when it would change a file.
 
 ## [search/](search/) — the typo set
 
