@@ -6,6 +6,7 @@ import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { BirdCardDetailComponent, WHOLE_WITHIN } from './bird-card-detail.component'
 import { CardTilesComponent } from '../card-tiles/card-tiles.component'
+import { CardPageData } from '../card-page-dialog'
 import { IconizePipe } from '../../iconize.pipe'
 import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
@@ -27,11 +28,12 @@ describe('BirdCardDetailComponent', () => {
   let http: HttpTestingController
   let closed: jasmine.Spy
   // What MAT_DIALOG_DATA hands the component; `open` fills it in before creating one.
-  const data: { card: BirdCard, fromQuestion?: boolean } = { card: null }
+  const data: CardPageData = { card: null }
 
-  const open = (card: BirdCard, phone = false, fromQuestion?: boolean): HTMLElement => {
+  const open = (card: BirdCard, phone = false, fromQuestion?: boolean, wayBack?: () => string): HTMLElement => {
     data.card = card
     data.fromQuestion = fromQuestion
+    data.wayBack = wayBack
     fixture = TestBed.createComponent(BirdCardDetailComponent)
     fixture.detectChanges()
     if (phone) {
@@ -149,6 +151,20 @@ describe('BirdCardDetailComponent', () => {
 
       // And for a page that is told nothing at all.
       expect(told(open(byName('Bronzed Cowbird')))).toBe(false)
+    })
+
+    // The daily puzzle opens a card with the words of its way back.
+    it('hands the bar the words of the way back it was opened with, and still after the page has moved to the next card', () => {
+      const handed = (el: HTMLElement) => (el.querySelector('app-card-page-bar') as HTMLElement & { wayBack?: () => string }).wayBack
+      const words = () => 'Back to Birdle'
+      const el = open(byName('Bronzed Cowbird'), false, undefined, words)
+      expect(handed(el)).toBe(words)
+      expect(told(el)).toBe(false)
+      fixture.componentInstance.showCard(byName('Brown-Headed Cowbird'))
+      fixture.detectChanges()
+      expect(handed(el)).toBe(words)
+
+      expect(handed(open(byName('Bronzed Cowbird')))).toBeUndefined()
     })
   })
 

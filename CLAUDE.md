@@ -311,6 +311,15 @@ with the cookie question unanswered,
 every line of such a credit and of its row taking a tap at its middle at 1280,
 1000 and 390px),
 and the daily puzzle (see "The daily puzzle").
+`e2e/daily-card.spec.ts` holds a bird's card opened over the puzzle,
+from a row's button and from the reveal's card:
+the ways in,
+the ways out and the history entry each of them ends on,
+a page loaded again with the card open,
+that nothing the card adds tells one day from another or the day's bird from any other bird before the game is over,
+and that the button moves nothing in a row.
+`e2e/daily-wingspan.spec.ts` holds the number in the wingspan's tile to the line of the points' and the eggs'.
+`e2e/daily-reveal.spec.ts` holds the card in the reveal to the list's card of the same bird, its size at four widths, the text a game shares, and the page standing still while the reveal arrives.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
@@ -1517,9 +1526,11 @@ not a routed component.
 navigating on close back to the last address that was not a card (the list, or the rules question the card was opened from),
 and only when it was the visitor who closed the card (`leaveCard()`):
 a card that closed because the address had already left it,
-as on Back to a rules question or to the daily puzzle whose solved page linked to it,
+as on Back to a rules question or to the daily puzzle,
 stays where the address is.
-A card opened from the daily puzzle leads to the list when it is closed:
+A card opened from the daily puzzle is not one of these dialogs: the puzzle opens it over itself, at the puzzle's address (see "The daily puzzle").
+A link in such a card to another card leaves the puzzle for that card's address,
+and that card leads to the list when it is closed:
 the list is not on the page while the puzzle is,
 so the list that is drawn for that card has heard of no address before the card's.
 A bird and a hummingbird card open the same component, `BirdCardDetailComponent`, as a dialog the size of the window (see "A bird's page"); a bonus card opens the smaller dialog it always had.
@@ -2056,7 +2067,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   `ADDED_LATER` (a date more than 30 days ahead) for a new bird,
   then `scripts/daily/pin-schedule.mjs`.
   The visitor's expansion settings do not change the bird, or anything else on the page.
-- **The answer is nowhere before the game is over**: not in the address, the title, the built page, a request (its picture is asked for by the reveal only) or an event.
+- **The answer is nowhere before the game is over**: not in the address, the title, the built page, a request (its picture and its card's symbols are asked for by the reveal only) or an event.
+  Nor can the page be asked: a history entry that names the day's bird opens no card until the game is over (see "A guessed bird's card" below).
   In `localStorage` a guess is a hash of the scientific name (`guessMark`), so the day's bird is not readable there either.
   The guess box is not the site's search: nothing typed is dispatched to the store or written to the address.
 - **The clues and their numbers** (`daily-clues.ts`): eight guesses, "close" within 10 cm, 1 point, 1 egg, hints offered after the third and the fifth guess (`daily-game.ts`).
@@ -2074,6 +2086,23 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   A character that no font of the site holds is drawn by whatever the visitor's device has,
   in another shape and weight;
   `e2e/daily.spec.ts` asks the browser which font drew every text of the page and fails on one the site did not serve.
+- **The wingspan's number stands on the line of the points' and the eggs'.**
+  A tile's symbols stand in a box and its number under it.
+  The wings are five times as wide as they are high, and their box was as low as they are, which put the number 5 to 6px above its two neighbours'.
+  `.wingspan .icons` in `daily-tile.component.scss` now has the height of the feather's and the egg's box as its least,
+  with the wings in its middle,
+  and the tile's face has a pixel less above and below,
+  so the tile is as high as it was and no row is higher.
+  The tile prints the number alone, as it did.
+  The card writes `61cm` as one word in a face whose small letters are small capitals;
+  set that way,
+  or smaller,
+  the unit does not fit the tile of a phone beside a number of the size its neighbours have (a wingspan of three figures has 24px of room at 320px and 34px at 390px).
+  `e2e/daily-wingspan.spec.ts` holds the three numbers to one line and the three tiles to one height,
+  to half a pixel,
+  at 320,
+  390 and 1280px,
+  for each thing the tile can say and with a wingspan of three figures.
 - **A question that takes a button's place takes the focus too.**
   "Give up" and "Clear my results" are each replaced by a question with two answers, and the answers go again when one is chosen; left alone, the focus drops to the page's body each time.
   It goes to the safe answer ("Keep guessing", "Keep them") and afterwards to the guess box or back to "Clear my results", and each question is a group named by its sentence.
@@ -2119,24 +2148,77 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and two neighbouring names at least 4px apart,
   the gap between two tiles.
 - **Pictures** (`daily-picture.ts`):
-  beside a guess and in the reveal,
+  beside a guess,
   the bird in the visitor's chosen "Bird display":
   that pack's picture where the pack has one of the bird,
   the silhouette otherwise,
   as the list's tiles do it.
+  The reveal has no picture of its own: it draws the day's bird's card (below), which is painted by the same choice (`cardArtUrl` in `asset-packs.ts`).
   **The puzzle sends a historical plate to nobody who has not chosen the plates** (see "The historical plates"):
   with nothing chosen,
   or another pack,
   no plate's file is asked for and not `plates.json`,
   on a day whose bird has a plate too.
-  `revealPicture()` asks `pageShowsPlate()` in `asset-packs.ts`, the place that decides who is shown a plate on a card's page, and for everyone else names what a guess names.
-  With the plates chosen the reveal shows the bird's plate without its credit,
-  as a tile of the list does:
-  the reveal has no place for a credit,
-  and "See the whole card" leads to the bird's page,
-  where the plate stands with its credit under it.
-  The plate whole with its credit in the reveal itself, from `PagePlates.plateOf(id)`, would be a change of its own.
+  With the plates chosen the reveal's card is painted with the bird's plate and prints the beak's direction under it,
+  as a tile of the list does,
+  without the plate's credit:
+  the credit is on the bird's page,
+  which the card opens.
   `daily-picture.spec.ts` holds the rule to this build's own index, for every bird the pack has, and `e2e/daily.spec.ts` plays the first day whose bird has a plate both ways.
+- **A guessed bird's card opens over the puzzle**, from the one button of its row.
+  The button holds the bird's picture and the name beside it is its `<label>`,
+  so a press on either opens the card and the keyboard stops there once;
+  a screen reader hears "Open the card of" and the bird's name,
+  and the seven tiles are not part of it.
+  What opens is the page the list opens for a card (see "A bird's page"):
+  `BirdCardDetailComponent`,
+  with the dialog's settings from `cardPageDialog()` in `src/app/bird-card/card-page-dialog.ts`,
+  which `DisplayComponent.openPage()` reads too.
+  The puzzle's components are standalone and the card's page is the app module's, so the page is made by its class (`MatDialog.open`) and no template of the puzzle names it.
+  The way back in the page's bar reads "Back to Birdle" (`wayBack` of `CardPageData`, a row with the place `{name}`) and closes the page as Close does.
+  The page has no step to the bird before or after, here as on the list.
+  - **The address stays `/birdle`, and the card is a history entry of its own.**
+    `showCard()` in `daily-page.component.ts` adds an entry with the same address whose state names the bird (`CARD_MARK`).
+    It goes through Angular's `Location`, which ends at the browser's own two functions, and it hears of Back and Forward through `Location` as well (see "View in the address" for why nothing else may).
+    Back closes the card, Forward opens it again, and one more Back leaves the puzzle.
+    Close, Escape, the bar's way back and a click beside the sheet go Back (`cardClosed()`), so every way out ends on the puzzle's entry and none leaves an entry behind.
+    In a tab whose history begins on the card's entry there is nothing to go back to, and the mark is taken off that entry.
+    A page loaded again on the card's entry shows the puzzle with the card open, because a browser keeps an entry's state; the game is in `localStorage` either way.
+    The card's own address, `/card/<id>`, is the list's: the puzzle is not on the page there, and a page loaded again on it would show the list.
+    Nothing of the card is in the address, so a script that reads the address does not learn which bird was opened.
+  - **The mark opens only a bird the page shows**: a bird of today's rows, or the day's bird once the game is over (`shown()`).
+    The mark of another day, of a bird that was not guessed or of the day's bird before the end opens nothing, and the page is then what it is with any other mark, request for request.
+  - **Closing gives the keyboard back** to the row's button, or to the reveal's card where the card was opened there (`FROM_REVEAL` in the entry's state).
+    The puzzle is as it was left: the guesses, what was typed in the box and how far the page was scrolled.
+  - **The puzzle's dialog and the list's must not overlap in time**, as with the rules question (see "The rules question page").
+    A ruling's link in the card to another card leaves for `/card/<id>`, where the list opens that card.
+    The puzzle's page is then taken down with its card still open,
+    so `leave()` lets go of the window at once (the dialog is opened with a scroll strategy of its own for that),
+    and on the way Back `followEntry()` waits for `afterAllClosed` before it opens the card again.
+  - **What the page links to does what it does on the list.**
+    A ruling's link to another card is followed, as above.
+    The species links and a ruling's source open a tab of their own.
+    For a visitor who chose the historical plates the credit's button opens the list of credits over the card; a step of the history closes that list by Material's own doing and the card by the puzzle's.
+  - **The button takes no room.**
+    `.open` in `daily-row.component.scss` is the picture's column and the row's padding around it, by negative margins, so every box of a row is where it was before there was a button.
+    On a phone it is 52px wide and as high as the row.
+    The sign that the name can be pressed is a thin line under it, which is heavier under the pointer and while the button has the keyboard; neither changes a size.
+    `e2e/daily-card.spec.ts` takes the button out of the layout at 320, 390, 768, 1280 and 1920px and requires every box of every row to stay where it is.
+  - **Analytics hears nothing of it**: no event, and none of the ways a tag can hear of a page (`e2e/daily.spec.ts` walks each with the stand-in).
+- **The reveal draws the day's bird as its card**: `BirdCardComponent`, the list's own, made by its class with `NgComponentOutlet` when the game is over and not before.
+  The whole card is one button (`role="button"`, Enter and Space, named as a row's button is) and opens the bird's page over the puzzle as a row does.
+  It stands where the bird's picture stood, and the link "See the whole card", which led to the card's address, is gone: the card is that way.
+  The words around it are as they were (the result, "Today's bird", the two names, the flavour text, the bird's values after a lost game, Share, the squares, the countdown),
+  and so is the text a game shares.
+  **The card's box gives it what a tile of the list gives its card** (`.card` in `daily-reveal.component.scss`):
+  the shape 28:43,
+  a place of its own,
+  against which the card puts its wingspan's symbol,
+  and the size and colour of text a card takes from around it where it sets none.
+  Without the last two the symbol stood beside the card and the eggs a few pixels higher than on the list.
+  Below 700px the card is 60% of the screen wide and at most 250px (192px at 320px, 234px at 390px), and from 700px it is 280px, beside the words.
+  Its height comes from its width alone, so nothing under it moves while its picture, its symbols and its fonts arrive.
+  `e2e/daily-reveal.spec.ts` lays it over the list's card of the same bird at the same size and holds every part to its place, to half a pixel.
 - **Storage** (`daily-progress.ts`):
   one `localStorage` entry,
   `wingsearch.daily`,
@@ -2165,7 +2247,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   the results sheet and the how-to-play sheet say where the results are kept and,
   in `counted` of `daily-words.ts`,
   what Analytics counts of a game for a visitor who accepted.
-  Nothing on the page carries `appAnalyticsEvent`; the reveal's link to the card sends nothing.
+  Nothing on the page carries `appAnalyticsEvent`; a card opened over the puzzle, from a row or from the reveal, sends nothing.
 - **Words** (`daily-words.ts`):
   every sentence goes through `TranslatePipe` and is a row of the `Other` sheets (`scripts/daily/add-strings.py`);
   none is translated yet,
@@ -2752,7 +2834,8 @@ is fetched on first use,
 and they lead to other sites).
 `/card/<id>` opens as it does with a connection: the worker answers the address from its `index.html`.
 So does `/birdle`, and the puzzle is played to its end: its code is one of the scripts the worker fetches by itself.
-Its pictures of birds are `<img>`s, so each hides itself when it does not arrive (`pictureLost` in the row and the reveal), and the reveal keeps the picture's place as an empty card.
+The picture of a bird beside a guess is an `<img>`, which hides itself when it does not arrive (`pictureLost` in the row).
+The reveal's card is a card of the list: its symbols are among those the worker fetches by itself, and without its bird's picture it is drawn without the bird, with nothing in its place.
 
 [test/offline-pictures.test.mjs](test/offline-pictures.test.mjs) holds the list to the source.
 It reads every address of a picture that a template,
