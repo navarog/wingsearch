@@ -177,7 +177,8 @@ banner's buttons; and at the same three widths, with the banner still unanswered
 press would hit at the middle and just inside each end of the link, of the banner's two buttons
 and of every control of the rules question page, empty and with a question's rulings, belongs to
 that control (the ends as well, because two things that overlap by a part can each still own
-their middle).
+their middle), and the same for the line above the results, which is no control but has a place
+of its own.
 
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
 with the cookie banner unanswered, at both sizes and at 320px wide, and checks that the point a
