@@ -14,6 +14,8 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 | `import-plates.py` | checks every record and its picture, and writes the credits the site shows |
 | `cut-plate.py` | cuts a scan to the card: the cutter every picture of the pack was cut with. `--check` cuts them all again and compares |
 | `requirements.txt` | the three packages the cutter needs, pinned; nothing else in this folder needs a package |
+| `plate-boxes.mjs` | measures where the bird is in every picture and writes the two files a card's page frames its plate with. `--check` writes nothing |
+| `webp-alpha.mjs` | reads which pixels of a WebP picture are drawn, from the file's own bytes; `plate-boxes.mjs` measures with it |
 | `decisions.json` | `held`: the plates that have a record and are held back, each with the reason. And the hand review of the plates the plate survey proposed: which were left out and why, which credits the survey had wrong, who each scan's Artist field names; under `again`, the birds it left out that have a plate from another scan |
 | `strings.json` | the interface strings of the feature, with a note for translators on each |
 | `add-strings.py` | adds those strings to the translation workbooks |
@@ -21,7 +23,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 454 plates: 418 birds and 36 hummingbirds; 392 are files of Wikimedia Commons and 62 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 23 more have a record and are held back: 8 whose file was changed after the scan was made, 1 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, and 5 whose bird stands in a painted scene. 238 credits name who the scan comes from.
+The pack holds 470 plates: 434 birds and 36 hummingbirds; 408 are files of Wikimedia Commons and 62 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 26 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, and 5 whose bird stands in a painted scene. 245 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -37,6 +39,10 @@ times are in it. The pictures themselves were cut a day earlier, by the plate su
 fetch of the same renditions; every rendition in the table is byte for byte the file its picture
 was cut from ("Where the first 403 plates come from", below). So the table says what each file was
 when it was fetched on 4 December, not that this was the only time anyone asked for it.
+That is the first 403 records. Nineteen more are of files that were found later, by the bird's
+name ("The plates found by the bird's name", below): their file pages and renditions were fetched
+in the same way on 4 December 2026, one rendition on 5 December, each once, and their pictures
+were cut here on 5 December from those very files.
 
 **Leaves of books at the Internet Archive.** For each book the table has its record at the Archive
 (`https://archive.org/metadata/<item>`), for each plate the picture of its leaf from the Archive's
@@ -78,7 +84,7 @@ One entry per plate, by card id:
 | `also` | other species plainly visible on the plate, by scientific name |
 | `cut` | the settings the picture was cut with, where it was not cut with none ("The cut", below) |
 | `picture` | size and SHA-256 of `src/assets/cards/birds-plates/<id>.webp` |
-| `grade`, `speciesCheck`, `plateFaces`, `printedFaces` | notes of the plate survey on the plates it picked; nothing reads them |
+| `grade`, `speciesCheck`, `plateFaces`, `printedFaces` | notes of the plate survey on the plates it picked; nothing reads them. A plate found later by the bird's name has a `grade` only, the note made when it was found, and a plate from a book has none of the four |
 
 ## Every value the site shows is quoted from a fetched page
 
@@ -102,6 +108,10 @@ entry for every person the source names as an artist. The credit prints a title 
 capitals and a date in its own form ("1827–1838" for "between 1827 and 1838"); it adds nothing the
 words do not say. Where a page's date is the bracket of a catalogue and not the year of the
 plate, the credit says "before" the artist's year of death and not a year somebody worked out.
+
+A file of Wikimedia Commons that was found by the bird's name quotes one thing more, under
+`name`: the words of its page that give the card's scientific name ("The plates found by the
+bird's name", below).
 
 The import refuses a record that shows a value without such an entry, naming the field, and a
 record whose entry does not hold the value: every name of the artist line, the title (unless the
@@ -207,10 +217,10 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 392 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
-| `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 17 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
+| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 406 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
+| `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 18 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 22 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
-| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 17 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
+| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 18 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 6 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page), and the same year in `evidence.latest` |
 
 **`printed-by-1849` is arithmetic, and it is there for plates whose artist's year of death was
@@ -407,13 +417,18 @@ picture is offered under the same licence." The repository's README says under "
 plates are not under the repository's own licence. No plate of the pack is under CC BY-SA today;
 `test/plates.test.mjs` shows the rule on a made-up one.
 
-**One plate is still held for its licence.** The page of the Black Vulture's plate (card 32)
+**Two plates are still held for a licence.** The page of the Black Vulture's plate (card 32)
 states CC BY-SA 4.0 in the words "I, the copyright holder of this work, hereby publish it under
 the following license". It names that holder nowhere but as the account that put the file there,
 its source field says that the file comes from Gallica Digital Library, and its permission field
 says that the file is free of known restrictions under copyright law. So the page does not say
 whom the licence asks to be named, and its statements do not fit each other: a plate with an
 unclear licence, which stays out. Its line under `held` says so.
+The Many-Colored Fruit-Dove's plate (card 312) is one of the plates found by the bird's name
+(below). Its page states CC BY 2.0 beside its public-domain mark, and its record was written
+while the pack could credit no licence: it holds neither `licence` nor the page's words for the
+licence and for whom it asks to be named. The plate is held back until its record holds them, as
+the records of the 35 do, and its line under `held` says so.
 
 **Public domain first.** Before a plate under a licence is added, look for a public-domain scan of
 the same plate, and take that one. The import cannot look: it sees one record per card. For the 35
@@ -453,7 +468,12 @@ and run the import with the folder the picture is in:
 ```bash
 scripts/plates/cut-plate.py <scan> <folder>/<id>.webp [--turn 90] [--box left,top,right,bottom]
 scripts/plates/import-plates.py --pictures <folder with <id>.webp>
+node scripts/plates/plate-boxes.mjs
 ```
+
+The last line measures the pack's pictures for the frame a card's page draws around the bird
+("The frame on a card's page" below). It is run after every import that adds a picture, takes one
+out or brings a picture that was cut again; `npm run test:data` fails until it has been.
 
 ## The cut
 
@@ -469,8 +489,8 @@ scripts/plates/cut-plate.py --check <folder with the fetched files> --jobs 8
 ```
 
 cuts every picture again from the file its record names and compares the bytes: the 403 of the
-first import and every plate from a book, held back or not. With `PLATES_FETCHED=<folder>` the data
-test runs it.
+first import, every plate from a book and every plate found by the bird's name, held back or not.
+With `PLATES_FETCHED=<folder>` the data test runs it.
 
 A page of a book is not a file someone cropped to the plate: it has a caption, a plate number,
 margins, and in some books more. What a record's `cut` may set, and what was set for each book:
@@ -485,8 +505,22 @@ margins, and in some books more. What a record's `cut` may set, and what was set
 | *The Book of Birds* (one plate, held back) | the page has four pictures: a box around the one of the card's bird |
 | Fisher, *The Hawks and Owls of the United States*; Sharpe, *Monograph of the Paradiseidae*; Buller, *A History of the Birds of New Zealand* (one plate each, all three held back) | as they are |
 
-`threshold`, `minArea` and `holeArea` are the cutter's own three numbers; no plate needed another
-value than the cutter's own.
+`threshold`, `minArea` and `holeArea` are the cutter's own three numbers. No plate of the first
+import and no plate from a book needed another value than the cutter's own.
+
+A file of Wikimedia Commons that was found by the bird's name is a scan as someone uploaded it:
+a whole leaf with its lettering, a sheet with two prints pasted on it, or a picture already
+cropped to the bird. Nine of the nineteen were cut as they are, with the cutter's own numbers.
+What was set for the other ten, each because a look at the first cut found a fault that the
+setting mends:
+
+| plate | what was set | why |
+|---|---|---|
+| Red Avadavat (416), Roadside Hawk (667) | `box` | the sheet holds more than the plate: a second print pasted beside the bird (416), a ruled frame and lettering round the picture (667) |
+| Ferruginous Pygmy-Owl (625), Spectacled Owl (683) | `threshold` 22 and 30 | pale parts of the bird that the usual 38 takes for paper |
+| Pesquet's Parrot (322, which is held back), Barred Antshrike (607), Smooth-Billed Ani (678) | `holeArea` 0.0008, 0.0006, 0.0008 | the cutter fills a small gap that the drawing closes in; a smaller number leaves the paper between a bird and its perch open |
+| Rufous Hornero (670) | `holeArea` 1e-07 | no gap is filled at all. The number stands for none: the import takes no 0 here, and at the size of this scan the cutter makes the same picture, byte for byte, from 0 and from any number this small |
+| Ocellated Turkey (654), Spotted Puffbird (685) | `holeArea` 0.02 | the other way: a pale part of the bird that the drawing closes in is kept as picture |
 
 **Every cut was looked at**, at the card's size, on white, which is the ground the site puts a
 plate on, and on a dark ground, which shows paper that was left in. Three things were seen:
@@ -521,19 +555,94 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   shows a bird in its scene at all, it does, but whether the plates from books whose scene fills
   the page are taken in too, and the list of credits says only that those are held back for now.
 
+The plates found by the bird's name were looked at in the same way, each twice, and their
+pictures were then searched for paper kept as picture ("The plates found by the bird's name",
+below). What is known of them and kept:
+
+- Four pictures keep a bit of bare paper where the drawing closes it in, each under 100 pixels
+  of the 446 by 684: between the two legs of the Variable Oystercatcher (card 544, 42 pixels),
+  between the feet of the Blue-Headed Parrot (613, 46) and of the Spectacled Owl (683, 43), and
+  in the fork of a twig beside the Roadside Hawk (667, two bits of 94 and 53). On the site's
+  white ground they do not show.
+- The Roadside Hawk's branches end in a straight line where the plate's ruled frame was, and
+  the sand under the Variable Oystercatcher is ragged at the right, where its wash fades into
+  the paper.
+- Two plates show another plumage than the one the card's name or picture brings to mind. The
+  Barred Antshrike's (607) is the female, rufous and unbarred (the sheet is lettered "N° 2. Le
+  Rousset"); the barred male is not on it. The Red Avadavat's sheet (416) has two prints, and
+  the record is of the large one, by Seligmann after Edwards: a brown bird with a yellow belly
+  and white spots, the hen or a young bird, not the red cock.
+
+## The frame on a card's page
+
+A picture of the pack is the card's picture box, 446 by 684 pixels, and the cutter lays the bird
+into the part of that box the card leaves free: the bird is 355 pixels wide or 340 tall, never
+more, and the rest of the file is transparent. The card paints the picture as it is. A card's page
+shows the plate a second time, beside or under the card, and there it frames the bird and not the
+whole picture: the frame has the shape of the box around the bird, with a margin, and the picture
+is drawn larger than the frame, which cuts the empty part off. `src/app/page-plate/plate-frame.ts`
+has the rule, and `CLAUDE.md` ("A bird's page") says why it is what it is.
+
+```bash
+node scripts/plates/plate-boxes.mjs            # measure every picture of the pack, write both files
+node scripts/plates/plate-boxes.mjs --check    # measure, write nothing, fail if a file is not what was measured
+```
+
+It writes two files and changes nothing else. No picture is written, and none is redrawn,
+recoloured or retouched: a picture is measured, nothing else.
+
+| | |
+|---|---|
+| `src/assets/data/plate-boxes.json` | for every plate, by card id, the box around the pixels of its picture that are not fully transparent: left, top, width and height, in pixels of the picture. A pixel that is almost transparent counts: the edge of a cut is soft. The site fetches the file with the credits, for a visitor who has chosen the plates |
+| `src/app/page-plate/plate-frames.json` | for every plate, in the order of the card ids, the height of its frame as one character: the character's code is the height in eightieths of the frame's width, from 40 (`(`, twice as wide as tall) to 122 (`z`, the last step under the picture's own shape). It is in the site's bundle, because the page has to draw the frame at its height before any file has arrived |
+
+The height is the lowest step at which the bird, as wide as the frame less a margin of 5% of the
+frame's width on each side, has that margin above and below it as well. The script has its own
+copy of this rule, because it cannot read the page's TypeScript; `test/plate-boxes.test.mjs` holds
+the two copies to each other and to both files, and reads every picture of the pack again, so a
+number that is not its picture's fails `npm run test:data`.
+
+The script needs Node and nothing else: no package, no browser, no request to anything. Which
+pixels of a picture are drawn is read by `webp-alpha.mjs` from the file's own bytes. A plate's
+file is what Pillow writes for a picture with transparency: the colours as lossy data, and beside
+them, in a chunk of its own, the alpha, stored without loss as an image in WebP's lossless format.
+`webp-alpha.mjs` is a reader of that chunk and of the lossless format, written to the format's
+specification (RFC 9649); it reads no colour of a lossy picture. What it was tried on when it was
+written, each time against what ImageMagick (libwebp 1.2.4) reads from the same file, pixel for
+pixel:
+
+- every picture of the pack, which are all of one kind (the alpha compressed, no filter);
+- 139 pictures made for the trial from five plates and from ImageMagick's built-in patterns:
+  the alpha stored plainly and compressed, at two qualities; lossless files at three efforts and
+  three qualities, with every transform the format has, with a colour cache and with several
+  sets of codes; alphas of two, four and twelve levels; pictures of one pixel; and a lossy
+  picture without alpha, every pixel of which is drawn;
+- twelve files whose alpha was written by hand with each of the format's three filters, which
+  no encoder at hand would choose.
+
+Those pictures are not in the repository. What holds the reader in CI is `test/plate-boxes.test.mjs`
+(every picture of the pack against the committed boxes, and the three filters on a few bytes the
+test puts together) and `e2e/plate-frame.spec.ts`, where a browser reads every picture of a build
+and has to find the same box: a picture the reader reads wrongly fails there.
+
 ## Holding a plate back, and bringing it back
 
 A plate that should not be shown for now keeps its record. It gets one line under `held` in
 `decisions.json`, with the reason and what the reason rests on: the page's words (`words`), the
 licence the page states (`licence`), or what a look at the cut showed (`seen`). There are six
 reasons today: the file was changed after the scan was made (the page says so, in its file history
-or, for card 303, in its "Other versions" field), the file carries a copyright notice (of 2012, in
-the file's embedded data; the notice of 1855 in the record of Cassin's book is another matter, see
-"What a ground can have beside it"), the page states a licence without saying clearly whom it asks
-to be named (card 32, above), the page says that the plate shows another bird than the card's (the
-Emu's plate, card 286, which its page calls a plate of the King Island emu), the cut loses a pale
-bird with the paper, and, for a plate from a book, the bird stands in a painted scene ("The cut",
-above):
+or, for card 303, in its "Other versions" field), the file carries a copyright notice in its
+embedded data (two plates: the Savannah Sparrow's, card 216, names a photographer with "©2012",
+and the Common Crane's, card 500, names the library that gave the scan as the holder of a
+copyright with "all rights reserved", in data that dates itself to 2 November 2012; the notice of 1855 in the record of Cassin's book is
+another matter, see "What a ground can have beside it"), the page states a licence that the pack
+does not credit yet (two plates: the Black Vulture's, card 32, above, whose page does not say
+clearly whom the licence asks to be named, and the Many-Colored Fruit-Dove's, card 312, which was
+found by the bird's name and whose record, written while the pack could credit no licence, does
+not hold the credit), the page says
+that the plate shows another bird than the card's (the Emu's plate, card 286, which its page calls
+a plate of the King Island emu), the cut loses a pale bird with the paper, and, for a plate from a
+book, the bird stands in a painted scene ("The cut", above):
 
 ```json
 "186": { "bird": "Peregrine Falcon", "why": "The file is not the scan as it was made. …", "words": "clean edges" }
@@ -584,6 +693,68 @@ hash.
 plate. The survey calls these calls noisy (of 409 scans it read twice, 99 came out opposite), and a
 look at 56 of the plates found at least 4 read the wrong way, in both directions. The site does
 not rely on it: a card that shows a plate always shows the printed direction beside it.
+
+## The plates found by the bird's name
+
+Nineteen records are of files of Wikimedia Commons that the survey did not pick: 16 plates of
+the pack and three that are held back from the start (the Many-Colored Fruit-Dove's, card 312,
+whose page states CC BY 2.0 beside its public-domain mark, the Common Crane's, card 500, whose
+file carries a copyright notice, and Pesquet's Parrot's, card 322, whose file was uploaded a
+second time: "The file histories were read", below). They are for birds that had no plate.
+
+**How they were found.** By the bird's name, on 4 and 5 December 2026: the page of the category that
+Wikimedia Commons keeps under the card's scientific name (`Category:<Genus species>`) and under
+each older name on record for the species, the subcategories of such a page that are named for
+illustrations or for a plate book, and the pages of the files those list. Each was asked for by
+its own address, one request at a time and at least five seconds apart: no search and no API.
+The pages that led to a file are not in `fetched.tsv`; the table has the file page and the
+rendition of each of the nineteen records, each fetched once.
+
+**What ties a plate to its bird is a name that was read,** not how the bird looks. Every one of
+the nineteen records quotes, under `read.name`, the words of the plate's own file page that give
+the card's scientific name, and `check-fetched.py` finds them there. Seven of the files are from
+one collection, the *Iconographia Zoologica* of the University of Amsterdam, whose pages give an
+old and a new Latin name in fields of their own; four of those files are named after the old one
+(*Estrilda amandava*, *Conurus monachus*, *Astur magnirostris*, *Syrnium torquatum*), and what
+the record quotes is the page's new name. `test/plates.test.mjs` fails on such a record without
+the quote. That the page is right about the bird is still the page's word, as it is for the
+first 403.
+
+**The file histories were read.** A file of Wikimedia Commons can be uploaded again under its
+name, and its page lists every version with the uploader's words for it. Eighteen of the nineteen
+files have one version, the upload itself. Pesquet's Parrot's (card 322) has two: the first of
+23 April 2013, 514 by 866 pixels, and the current one of 24 April 2013, 1,927 by 2,306 pixels, from
+another uploader, with the words "higher resolution, color, brightness". The page does not say
+whether that is a better scan in the first one's place or a scan whose colour and brightness
+were changed. The pack holds a plate back on such words (seven of the first import: "light
+levels, colour balance", "colors and contrasts" and the like), so this plate is held back too.
+None of the nineteen pages has an "Other versions" field or a category for retouched pictures.
+Two things keep a file's history from going unread again. `check-fetched.py` counts the versions
+in the file history of every fetched file page and refuses a record whose `pageSays.versions`
+says another number (a record gives the number where there is more than one). And
+`test/plates.test.mjs` fails on a plate found by the bird's name whose file has more than one
+version, unless it is held back by a line that quotes the entry of the current version: the hand
+review read those entries for the first import, and nobody reviewed these plates by hand. A
+newer version that changes nothing of the picture (a quarter turn, say) would need that rule
+changed first, on purpose.
+
+**The cut.** The pictures were cut on 5 December 2026 by `cut-plate.py`, from the renditions in
+the table; ten of the nineteen with settings, which are in the record's `cut` ("The cut", above),
+and `cut-plate.py --check` makes each of them again, byte for byte. Each cut was looked at
+beside its scan twice, the second time by a reader who had only the scan, the cut and the names
+on record for the bird. A plate is here only where both looks took the cut for the whole bird
+and the plate for the card's bird; where a look found a fault, the plate was cut again with
+other settings of the same cutter and looked at again from the start, or left out. Then a script
+searched each of the seventeen pictures that were cut for the pack (the sixteen it shows and
+Pesquet's Parrot's) for paper kept as picture (opaque pixels of
+the page's own colour), and every patch of 40 pixels and more was read against the scan,
+enlarged; for the Red Avadavat, which was searched later, every patch of 27 pixels and more. The
+patches that are bare paper are the five listed under "The cut"; the others are a bird's own
+white or pale parts, or a pale perch.
+
+**What these records do not have.** `speciesCheck`, `plateFaces` and `printedFaces` are notes of
+the survey, and nobody made those readings for these plates. `grade` is the note made when the
+plate was found, in the survey's two words.
 
 ## The hand review
 

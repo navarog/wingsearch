@@ -3,6 +3,7 @@ import { Injectable, InjectionToken, inject } from '@angular/core'
 import { Observable, of } from 'rxjs'
 import { catchError, map, shareReplay } from 'rxjs/operators'
 import ExtraAssets from '../../assets/data/extra-assets.json'
+import PlateFrames from '../page-plate/plate-frames.json'
 import { PLATES } from '../store/asset-packs'
 
 /** Why a plate is in the public domain. `scripts/plates/import-plates.py` decides which applies. */
@@ -68,12 +69,21 @@ export interface PlatePack {
   picture: (id: number) => string
   /** `{ plates: { "<id>": PlateCredit } }` */
   credits: string
+  /**
+   * How tall the frame of each card's plate is on the card's page (`page-plate/plate-frame.ts`):
+   * one character for each card of `cards`, in the order of their ids. In the bundle, because the
+   * page has to know it before any file is here. A pack without it shows each picture whole.
+   */
+  frames?: string
+  /** `{ boxes: { "<id>": [left, top, width, height] } }`: where the bird is in each picture. Fetched with the credits. */
+  boxes?: string
 }
 
 /**
  * The plates the site has. The index is the `plates` entry of `extra-assets.json`, the pictures are
  * `assets/cards/birds-plates/<id>.webp` and the credits `assets/data/plates.json`. The specs put a
- * stand-in pack of two plates in its place.
+ * stand-in pack of two plates in its place. The frames' heights and the file of boxes are written
+ * by `scripts/plates/plate-boxes.mjs`.
  */
 export const PLATE_PACK = new InjectionToken<PlatePack>('the plates the site has', {
   providedIn: 'root',
@@ -81,6 +91,8 @@ export const PLATE_PACK = new InjectionToken<PlatePack>('the plates the site has
     cards: (ExtraAssets as Record<string, Record<string, unknown>>)[PLATES] ?? {},
     picture: id => `assets/cards/birds-${PLATES}/${id}.webp`,
     credits: 'assets/data/plates.json',
+    frames: PlateFrames.heights,
+    boxes: 'assets/data/plate-boxes.json',
   }),
 })
 

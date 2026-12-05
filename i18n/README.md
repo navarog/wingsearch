@@ -116,6 +116,8 @@ Write a code exactly as the table, or the English text of the same card, has it,
 | Accept| The banner's button that turns analytics on |
 | Decline| The banner's button that leaves analytics off. Use a word as short and as neutral as the one for `Accept`: neither choice should look like the expected one |
 | Cookie settings| Link in the page footer that brings the banner back so the choice can be changed |
+| No card matches| First half of the note above the cards when a search finds nothing and the closest card names are shown instead. The search text follows it in quotes |
+| Showing the closest names instead.| Second half of that note |
 | Learn more about this bird| Introduces the links under the card in its detail view, to the bird's pages on eBird, All About Birds and Wikipedia |
 | Wikipedia (English)| Label of the Wikipedia link when there is no article in your language and the link goes to the English one |
 | The card in words| On a phone, the line on a card's page that opens and closes the row of tiles with what the card says, in the card's own symbols: its points, habitat, food cost, nest, egg limit, wingspan, beak direction and continents |
@@ -143,6 +145,23 @@ Write a code exactly as the table, or the English text of the same card, has it,
 | Adapted (cut to the card) from a scan by {author} under {licence}.| The line of a plate whose scan is under a licence that asks for credit, in the credit under a plate and in the list of all credits: `Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0.` The site puts the licence's name in, which is the link to the licence's text, and the name the licence asks for: keep `{licence}` and `{author}` exactly as they are, wherever the sentence needs them |
 | This cut picture is offered under the same licence.| Follows that line where the licence asks that a changed picture is offered under the same licence (a ShareAlike licence) |
 | Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.| Third paragraph of the list of all credits: what the credit of a plate under a licence names, and what was done to its picture |
+| Filter understood| Read to screen reader users before the label of a chip under the search box, as in `Filter understood: Wetland. Remove.` |
+| Remove| Read after the label of such a chip: what pressing it does |
+| Searched for| Introduces the words of a search that were looked up in the card text. The words follow it in quotes |
+| Searched for any of| The same, when the cards shown have at least one of the words rather than all of them |
+| Not used| Introduces the words of a search that no card has, which were therefore left out |
+| Forest, Grassland, Wetland| Chip for a habitat |
+| eats| Goes before a food on a chip: `eats fish` |
+| no| Goes before a food the bird must not need: `no fish` |
+| not| Goes before anything else that is excluded: `not Forest`, `not Oceania expansion`, `not predator` |
+| only| Goes before a habitat when the bird lives nowhere else: `only Forest` |
+| fish, seed, invertebrate, fruit, rodent, nectar, wild food| The foods, as they follow `eats` or `no` |
+| platform nest, cavity nest, bowl nest, ground nest, star nest, no nest| Chip for a nest type. `star nest` is the wild nest, drawn as a star |
+| brown power, pink power, white power, teal power, yellow power, no power| Chip for the colour of a bird's power, or for a bird without one |
+| Base game, European expansion, Oceania expansion, Asia, Americas expansion| Chip for an expansion |
+| predator, flocking, hummingbirds| Chips for predators, flocking birds and the hummingbird cards |
+| beak facing left, beak facing right| Chip for the direction a bird's beak points |
+| points, eggs, food cost| Goes before a number on a chip: `points ≥ 5`, `eggs = 6`, `food cost ≤ 1` |
 
 `Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
 
@@ -152,7 +171,7 @@ The five cookie banner rows label the banner a first-time visitor sees and the f
 
 The two `Learn more about this bird` and `Wikipedia (English)` rows are not printed on a card either: they label the links from a bird's detail view to its pages on eBird, All About Birds and Wikipedia. Please translate them like any other label.
 
-The rows from `Historical plates` to `{artist} died in {year}.` belong to the historical plates: the public-domain pictures from old bird books that a visitor can choose in place of the silhouettes, the note that opens when they are chosen, the credit under a plate on a card's own page, and the list of all credits. Artists' names, book titles, years and the names of a library and of a source in a credit are not translated; only these labels and sentences are. In the row with `{plates}` and `{birds}`, keep those two words and their braces exactly as they are: the site puts the two numbers in their place, wherever your sentence has them. The same goes for `{institution}` and `{source}`, where the site puts the two names: `Biodiversity Heritage Library, via Wikimedia Commons`. And for `{author}` and `{licence}`, where the site puts whom a licence asks to be named and the licence's name, which is not translated either: `CC BY 2.0`. The three rows about a licence, from `Adapted (cut to the card) from a scan by {author} under {licence}.` on, belong to the historical plates too; in the sheet they stand after the rows of Birdle, because they were added later.
+The rows from `Historical plates` to `{artist} died in {year}.` belong to the historical plates: the public-domain pictures from old bird books that a visitor can choose in place of the silhouettes, the note that opens when they are chosen, the credit under a plate on a card's own page, and the list of all credits. Artists' names, book titles, years and the names of a library and of a source in a credit are not translated; only these labels and sentences are. In the row with `{plates}` and `{birds}`, keep those two words and their braces exactly as they are: the site puts the two numbers in their place, wherever your sentence has them. The same goes for `{institution}` and `{source}`, where the site puts the two names: `Biodiversity Heritage Library, via Wikimedia Commons`. And for `{author}` and `{licence}`, where the site puts whom a licence asks to be named and the licence's name, which is not translated either: `CC BY 2.0`. The three rows about a licence, from `Adapted (cut to the card) from a scan by {author} under {licence}.` on, belong to the historical plates too; in the sheet they are the last three rows, below the rows of the chips under the search box, because they were added later.
 
 The rows from `Guess today's bird` to `Start guessing` are the page of Birdle, the site's daily puzzle (`/birdle`): the line under its name, its buttons, the sentences that say how a guess compares with the bird of the day, the results sheet and the how-to-play sheet. A few things to know when translating them:
 
@@ -165,6 +184,12 @@ The rows from `Guess today's bird` to `Start guessing` are the page of Birdle, t
 Until a row is translated the site shows the English sentence, so the page works in every language from the start.
 
 `The card in words` and `All cards` label a card's own page, which opens when a card is chosen from the list. The tiles on that page have no words of their own: they are drawn with the card's symbols.
+
+The rows from `Filter understood` down belong to the chips under the search box, and the chips also use thirteen rows that stand further up, among Birdle's, because the puzzle has the same words: `invertebrate`, `seed`, `fish`, `fruit`, `rodent`, `nectar`, `no nest`, `no power`, `Base game`, `European expansion`, `Oceania expansion`, `Asia` and `Americas expansion`. A row stands in the sheet once, so each of those thirteen is one translation for both places. When a search finds nothing as plain text, the site reads it as a sentence: `cheap wetland birds that tuck cards` becomes the chips `food cost ≤ 1` and `Wetland` and a text search for `tuck`. Three things to know when you fill them in:
+
+* Each chip label is a few words on a small button, so keep it short.
+* **What you write for a chip is also what the search box understands in your language.** If the `Wetland` row says `Feuchtgebiet`, a player who types `Feuchtgebiet` gets the wetland filter. So use the word a player would type, in lower case unless your language capitalises it. The English words keep working in every language. The five power titles at the top of this sheet are read the same way: `WHEN ACTIVATED` in your language is understood as the brown power.
+* The thirteen shared rows are read the same way. What you write for Birdle's `fish` is read out on the puzzle's page, as in `Food: fish, seed.`, stands on a chip after `eats` or `no`, and is the word the search box understands for that food. So write the plain word a player would type.
 
 Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken.
 

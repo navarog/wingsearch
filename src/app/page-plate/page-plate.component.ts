@@ -6,6 +6,7 @@ import {
   GROUND_TEXT, LICENCE_LINE, SAME_LICENCE, SCAN_VIA, creditLine, groundDetail, groundFacts, licenceName, licenceWords, scanWords,
 } from '../plates/plates.service'
 import { Plate } from './page-plates.service'
+import { STEPS, placing } from './plate-frame'
 
 /**
  * A card's plate on the card's page: the picture with its credit under it. The credit is the
@@ -17,9 +18,14 @@ import { Plate } from './page-plates.service'
  * The picture is put in when its place comes into view and not before: on a phone it is at the
  * end of the page. While a page has a plate only for a visitor who chose the plates, the card
  * above it is painted with the same file, so this saves no download; it would on a page that
- * showed a plate to a visitor whose cards show silhouettes. The place has the picture's shape from
- * the start, so nothing moves when it arrives; it is held while the file of credits is still on
- * its way too, and no picture is put in until the credit is here.
+ * showed a plate to a visitor whose cards show silhouettes. The place has its shape from the
+ * start, so nothing moves when the picture arrives; it is held while the file of credits is still
+ * on its way too, and no picture is put in until the credit is here.
+ *
+ * The shape is the shape of what the plate shows (`plate-frame.ts`): a plate's picture is the
+ * card's picture box with the bird in a part of it, and drawn whole the bird stood small in a tall
+ * white frame. The frame's height comes with the plate from the first moment; where the bird is
+ * in the picture comes with the credit, and the picture is then laid so that the bird fills the frame.
  */
 @Component({
   standalone: false,
@@ -52,6 +58,20 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
 
   get credit(): string {
     return creditLine(this.plate.credit)
+  }
+
+  /** The frame's shape, as wide to tall. Nothing where the pack has none for it: the stylesheet's is the whole picture's. */
+  get shape(): string | null {
+    return this.plate.frame ? `${STEPS} / ${this.plate.frame.height}` : null
+  }
+
+  /** Where the picture lies in the frame, in percent of the frame. Nothing for a picture that is drawn whole. */
+  get placed(): Record<string, string> | null {
+    const frame = this.plate.frame
+    if (!frame?.box)
+      return null
+    const { left, top, width, height } = placing(frame.box, frame.height)
+    return { position: 'absolute', left: `${left}%`, top: `${top}%`, width: `${width}%`, height: `${height}%` }
   }
 
   /** The words before and after the source's name in the line that names who the scan comes from. */
