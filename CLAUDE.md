@@ -204,9 +204,10 @@ A green suite plus a green AOT build **does not** mean the page works — the up
 The browser smoke tests in [e2e/](e2e/README.md) close that gap:
 Playwright loads the `build-pages` output under `/wingsearch/`,
 served the way GitHub Pages serves it (`e2e/pages-server.mjs`:
-a card's address answered from `card/<id>.html` and the rules question page's from `rulings.html`,
-with status 200,
-and the `404.html` fallback with status 404 included),
+a path without an extension from its `.html` file with status 200,
+which is how `/card/<id>`,
+`/rulings` and `/birdle` are served,
+and `404.html` with status 404 for any other path without a file),
 at 1280×800 and 390×844,
 and checks cards render,
 the cookie banner (nothing reaches an analytics host before an answer; Accept requests the GA4 tag once, Decline requests nothing),
@@ -267,7 +268,8 @@ in two languages;
 and,
 with the cookie question unanswered,
 every line of such a credit and of its row taking a tap at its middle at 1280,
-1000 and 390px).
+1000 and 390px),
+and the daily puzzle (see "The daily puzzle").
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
@@ -496,11 +498,12 @@ After `ng build`, `build-pages` (and `build-preview`) run [tools/card-pages/card
   Pages serves `card/<id>.html` for the extensionless `/card/<id>` with status 200 (checked: the live `/wingsearch/index` answers 200 from `index.html`),
   so existing links keep their URL and no redirect is involved.
   Do **not** switch to `card/<id>/index.html`: Pages answers a directory URL without its trailing slash with a redirect to the slashed one, so every existing link would bounce.
-- **`rulings.html`** — the same for the one other route, `/rulings` (see "The rules question page"): the shell with its own title, description and canonical URL, and two sentences inside `<app-root>`.
+- **`rulings.html`** — the same for the route `/rulings` (see "The rules question page"): the shell with its own title, description and canonical URL, and two sentences inside `<app-root>`.
   One file serves every question, because the question is read from the address (`?ask=`) by the app.
   `RulingFinderLinkComponent` puts `HOME_TITLE` back when the person leaves the page, as `DisplayComponent` does for a card.
   It keeps the site's picture: there is nothing card-shaped to draw.
-- **`sitemap.xml`** — the home page, the rules question page and every card page, absolute URLs under `https://navarog.github.io/wingsearch/`.
+- **`birdle.html`** — the same for the daily puzzle's route (see "The daily puzzle"), with no card in it and the site's general preview picture.
+- **`sitemap.xml`** — the home page, the rules question page, the daily puzzle and every card page, absolute URLs under `https://navarog.github.io/wingsearch/`.
 - **`robots.txt`** — allows everything and names the sitemap.
   Crawlers only read `robots.txt` at the root of a host,
   and `navarog.github.io/robots.txt` is not this repo's to write,
@@ -936,10 +939,13 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   The card links carry the names of the language in use, and the search knows a card by both names.
 - **The link costs a line on a phone.**
   Below 850px it is a 48px row between the search panel and the cards.
-  From 850px it sits in the foot of the space the search panel keeps free,
+  It shares its row with the link to the daily puzzle (`.list-links` in `app.component.html`, see "The daily puzzle"):
+  the two are side by side from 589px,
+  and below that the puzzle's link is a second row under it.
+  From 850px the row sits in the foot of the space the search panel keeps free,
   and the cards start where they always did:
-  `app-search + app-ruling-finder-link` in `app.component.scss` pulls it up by its own height and margin.
-  That rule asks for the link to follow the panel directly,
+  `app-search + .list-links` in `app.component.scss` pulls the row up by a link's own height and the margin under it.
+  That rule asks for the row to follow the panel directly,
   because on a first visit the cookie question is in that space (see "Cookies, consent, and preferences");
   a link pulled up behind the question would lie over its Accept button on a screen 850 to about 1000px wide.
   With the question there the link follows it in the flow,
@@ -1106,7 +1112,14 @@ and a row holding only the English name that identifies it is indistinguishable 
 not a routed component.
 `selectCard` in [src/app/store/router.ts](src/app/store/router.ts) resolves the route param against the card arrays;
 `DisplayComponent` subscribes and opens/updates/closes dialogs with fixed dialog ids (`'0'` bird, `'1'` bonus, `'2'` hummingbird),
-navigating on close back to the last address that was not a card (the list, or the rules question the card was opened from).
+navigating on close back to the last address that was not a card (the list, or the rules question the card was opened from),
+and only when it was the visitor who closed the card (`leaveCard()`):
+a card that closed because the address had already left it,
+as on Back to a rules question or to the daily puzzle whose solved page linked to it,
+stays where the address is.
+A card opened from the daily puzzle leads to the list when it is closed:
+the list is not on the page while the puzzle is,
+so the list that is drawn for that card has heard of no address before the card's.
 A bird and a hummingbird card open the same component, `BirdCardDetailComponent`, as a dialog the size of the window (see "A bird's page"); a bonus card opens the smaller dialog it always had.
 A card of the same kind as the open one goes to the open dialog's `showCard()`,
 which replaces `data`,
@@ -1443,6 +1456,199 @@ Nothing is added for it on screen.
   the whole Chromium in its new headless mode (`channel: 'chromium'`, without `--disable-back-forward-cache`, from a server that does not answer `no-store`) does keep one,
   and that is how a real return was measured.
 
+### The daily puzzle, Birdle (`/birdle`)
+
+Birdle, "Guess today's bird": one bird a day, guessed by name, each guess answered with seven tiles (habitat, food, nest, wingspan, points, eggs, power colour) that compare it with the day's bird.
+Everything is in [src/app/daily/](src/app/daily/); the files are small and each says at its top what it decides.
+
+- **Its name is Birdle, and a name is not translated.**
+  `DAILY_NAME` in `daily-route.ts` heads the page,
+  the list's link,
+  the tab's title,
+  the how-to-play sheet and the shared text (`Birdle #12 3/8`, then the squares and the page's address);
+  `tools/card-pages/card-pages.mjs` has the same constant for the built page and its link preview,
+  and `card-pages.test.mjs` holds the two to each other.
+  The name is not a row of the `Other` sheets and nothing hands it to the translation: a sentence that holds it has the place `{name}` for it (`How to play {name}`), so it is the same in every language.
+  Under or beside the name the line "Guess today's bird" says in plain words what the puzzle is, and that line is a row like any other.
+  The site prints the name of no other publisher's game, in any language: `test/daily-words.test.mjs` searches everything the site is built from for "Wordle", and `build-output.test.mjs` the built site.
+- **The address is `/birdle`** (`DAILY_PATH` in `daily-route.ts`).
+  People share it, so it does not change.
+  The folder, the files, the classes, the constants and the `localStorage` entry keep the word `daily`, from before the puzzle had a name.
+  `/daily`,
+  where the puzzle was while it was being built,
+  was never public and nothing is kept for it:
+  Pages answers it from `404.html`,
+  the router finds no route for it and says so in the console (`NG04002`),
+  and the app shows the list at the site's own address,
+  which is what any address does that the site has no page and no route for.
+  `e2e/daily.spec.ts` holds that for `/daily` and for an address nobody ever had, and `build-output.test.mjs` that the build has no `daily.html`.
+- **A view of its own, not a dialog over the list.**
+  `birdle` is a route that renders `AppComponent`, like `card/:id` and `rulings`; `AppComponent.onDaily` then draws the puzzle in place of the search panel and the list.
+  A page scrolls as a page does,
+  which is what keeps the guess box above a phone's keyboard;
+  a visitor who opens a shared link does not load and draw the list behind it;
+  and the cookie question can be answered on it (the shell hands its `<app-consent>` to the page as a template, and the page puts it beside the board).
+  The link to it is `DailyLinkComponent`, between the search panel and the cards, in one row with the link to the rules question page (`.list-links` in `app.component.html`, the rules link first).
+  The two stand side by side in a window from 589px wide and one under the other in a narrower one, so on a phone they are two rows of 48px and the cards start 96px lower than without them.
+  From 850px the row sits in the empty room under the closed panel,
+  so the cards start where they did:
+  `app-search + .list-links` in `app.component.scss` pulls the row up by a link's height and the 16px under it,
+  and takes away the 12px a link keeps above itself (without that the cards started 12px lower once the question was answered).
+  On a first visit the cookie question is in that room, and the row follows the question in the flow instead: pulled up behind the question, a link would lie on it.
+  So in a window from 850px wide the cards start, on a first visit, where they start once the question is answered, and nothing moves at the answer.
+  On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
+  `e2e/daily.spec.ts` holds a first visit at three sizes of the window:
+  with the question unanswered the two links,
+  the question's two buttons and every control of the puzzle's page take a tap at their middle.
+  It also holds the row: one row that takes no room from the cards at 1280 and 850px, before the answer and after it, and two rows at 390px.
+  It names the controls of each state of the puzzle's page, so **a control added to the puzzle's page fails there until it is named.**
+- **Not in the first load.**
+  `AppComponent.loadDaily()` imports `daily-page.component` when the address is the puzzle's,
+  and everything of the game hangs off that import:
+  the components are standalone and nothing in `app.module.ts` names them.
+  What the list's first load holds of the puzzle is the link, the name, the title and four words (`daily-route.ts`).
+  Because one chunk is now loaded on demand, the builder splits the first load into two script files (a shared chunk, preloaded from `index.html`, and `main`).
+  `build-output.test.mjs` fails if a page names the puzzle's chunk up front.
+  The service worker does fetch the chunk by itself (`/*.js` of its `app` group), which is what lets `/birdle` open without a connection.
+- **The day is the visitor's own calendar day** (`daily-schedule.ts`): No. 1 is 5 December 2026, counted in whole calendar dates, never by dividing a time span.
+  So a visitor further east has a bird up to about a day before one further west; that is the price of a new bird at everyone's own midnight.
+  A clock before the first day shows No. 1, and the countdown on the solved page then runs to the end of the first day (`nextBird`): the midnight that begins the first day brings no new bird.
+- **The bird of a day** comes from a shuffle of the pool (base game and the four expansions;
+  promo-pack birds can be guessed and are never the answer;
+  no hummingbirds) that is keyed by **scientific name**,
+  because ids are positional.
+  `daily-schedule.pinned.json` holds 1700 days as hashes,
+  and `daily-schedule.spec.ts` fails when a data change moves any of them,
+  with the way out in its message:
+  `KNOWN_AS` for a corrected name,
+  `ADDED_LATER` (a date more than 30 days ahead) for a new bird,
+  then `scripts/daily/pin-schedule.mjs`.
+  The visitor's expansion settings do not change the bird, or anything else on the page.
+- **The answer is nowhere before the game is over**: not in the address, the title, the built page, a request (its picture is asked for by the reveal only) or an event.
+  In `localStorage` a guess is a hash of the scientific name (`guessMark`), so the day's bird is not readable there either.
+  The guess box is not the site's search: nothing typed is dispatched to the store or written to the address.
+- **The clues and their numbers** (`daily-clues.ts`): eight guesses, "close" within 10 cm, 1 point, 1 egg, hints offered after the third and the fifth guess (`daily-game.ts`).
+  They come from playing every bird of the pool with modelled players; change one only with that simulation run again.
+  Two birds share all seven clues (Mountain Chickadee, Red-Breasted Nuthatch): a row that matches on everything and is not the bird says so.
+- **A tile never says it by colour alone** (`daily-tiles.ts`):
+  each state has its own mark (`=`, `≈`, `↑`/`↓`, `↑↑`/`↓↓`, `×`),
+  border and band,
+  and a sentence for a screen reader;
+  a row is one Tab stop named by its seven sentences,
+  and a live region reads the newest.
+  The marks are text in the site's own fonts (`=` in Jost, the others in Cardenio Modern, as is the arrow of the link back to the list):
+  this repository adds no drawn icons,
+  and no font of the site has a tick.
+  A character that no font of the site holds is drawn by whatever the visitor's device has,
+  in another shape and weight;
+  `e2e/daily.spec.ts` asks the browser which font drew every text of the page and fails on one the site did not serve.
+- **A question that takes a button's place takes the focus too.**
+  "Give up" and "Clear my results" are each replaced by a question with two answers, and the answers go again when one is chosen; left alone, the focus drops to the page's body each time.
+  It goes to the safe answer ("Keep guessing", "Keep them") and afterwards to the guess box or back to "Clear my results", and each question is a group named by its sentence.
+  A sheet gives the focus back to the button that opened it,
+  and "Your results" on the solved page goes with a cleared game:
+  the results sheet then tells the page (`openerGone`),
+  which puts the focus on "Results" in its head,
+  the other button that opens the sheet.
+  A browser tells of a closed `<dialog>` when it next draws the page,
+  after a key that was already waiting,
+  so by then the sheet may be open again:
+  `onClosed` forgets nothing and looks whether the sheet is closed.
+  **A question left unanswered is put away before the sheet is shown again.**
+  Escape and a click beside the sheet close it with the question still in it,
+  and a browser gives the focus to a control the `<dialog>` holds at the moment it is shown:
+  shown as it was left,
+  that was "Yes, clear",
+  which the next drawing took away,
+  and the focus with it.
+  So `open()` draws the sheet (`detectChanges()`) before `showModal()`, and the focus is on "Close" as at every other opening.
+  `daily-stats.component.spec.ts` holds both orders, and `e2e/daily.spec.ts` walks the question with keys, answered and left unanswered, and reads what has the focus after each.
+- **Made for screens from 320px wide.**
+  The board is one grid column of the board's own width:
+  left to itself the column was as wide as the guess box wanted to be,
+  336px,
+  and the page was wider than a screen of 320 or 344px,
+  which a phone then draws zoomed out,
+  everything smaller than it was made.
+  Below 380px a row's tile is narrower than the name "Wingspan" over it, the word "brown" in the power's tile and, from 363px down, a wingspan of three figures.
+  There the names,
+  the word and the numbers take their size from the tile (`--tile-wide` in `daily-page.component.scss`,
+  worked out from the screen's width and the paddings and gaps of a row:
+  change one of those and that sum with it),
+  and a name is centred over its tile also where it is wider than the tile.
+  On a screen 320px wide that is 8px for the names, 7.9px for the word and 11.1px for the numbers; from 380px up nothing is another size than it was.
+  `e2e/daily.spec.ts` holds it at 320,
+  344,
+  360,
+  375 and 390px,
+  with the widest of everything a tile prints on the board:
+  the page no wider than the screen in each of its states,
+  nothing printed in a tile broken in two or wider than the room a tile has,
+  and two neighbouring names at least 4px apart,
+  the gap between two tiles.
+- **Pictures** (`daily-picture.ts`):
+  beside a guess and in the reveal,
+  the bird in the visitor's chosen "Bird display":
+  that pack's picture where the pack has one of the bird,
+  the silhouette otherwise,
+  as the list's tiles do it.
+  **The puzzle sends a historical plate to nobody who has not chosen the plates** (see "The historical plates"):
+  with nothing chosen,
+  or another pack,
+  no plate's file is asked for and not `plates.json`,
+  on a day whose bird has a plate too.
+  `revealPicture()` asks `pageShowsPlate()` in `asset-packs.ts`, the place that decides who is shown a plate on a card's page, and for everyone else names what a guess names.
+  With the plates chosen the reveal shows the bird's plate without its credit,
+  as a tile of the list does:
+  the reveal has no place for a credit,
+  and "See the whole card" leads to the bird's page,
+  where the plate stands with its credit under it.
+  The plate whole with its credit in the reveal itself, from `PagePlates.plateOf(id)`, would be a change of its own.
+  `daily-picture.spec.ts` holds the rule to this build's own index, for every bird the pack has, and `e2e/daily.spec.ts` plays the first day whose bird has a plate both ways.
+- **Storage** (`daily-progress.ts`):
+  one `localStorage` entry,
+  `wingsearch.daily`,
+  readable JSON,
+  kept whatever the cookie answer (the results sheet says so and has "Clear my results"; it does not say "only in this browser", because a game's events go to Analytics after Accept).
+  Today's game and the two days before are kept whole; older days keep only what the statistics need.
+  With storage refused the game is kept in memory and the page says the streak cannot be kept.
+- **Analytics is told six events and nothing else**,
+  through `AnalyticsService.sendEvent`:
+  `puzzle_view`,
+  `puzzle_start`,
+  `puzzle_guess` (`guess_number`),
+  `puzzle_solved` (`guesses`),
+  `puzzle_gave_up`,
+  `puzzle_share`,
+  each with `puzzle_number`.
+  Whole numbers only; no bird, nothing typed, no hint, no statistics.
+  Each is sent once per puzzle per browser (the bits of `DayRecord.e`),
+  so a reload of the solved page sends none again,
+  and only a game whose start was counted is counted to its end:
+  a game begun before Accept sends nothing after it,
+  or the share of games solved would be wrong.
+  Adding a parameter or an event is a decision for the owner,
+  not a refactor,
+  and it makes a sentence on the page untrue:
+  the results sheet and the how-to-play sheet say where the results are kept and,
+  in `counted` of `daily-words.ts`,
+  what Analytics counts of a game for a visitor who accepted.
+  Nothing on the page carries `appAnalyticsEvent`; the reveal's link to the card sends nothing.
+- **Words** (`daily-words.ts`):
+  every sentence goes through `TranslatePipe` and is a row of the `Other` sheets (`scripts/daily/add-strings.py`);
+  none is translated yet,
+  so every language shows English there.
+  `{n}`-style places are filled after the translation.
+  The flavour text in the reveal is the card's own `Flavor text`, in the site's language where the card data has it.
+- **The built page** is `birdle.html`,
+  written by `tools/card-pages/card-pages.mjs` beside the card pages:
+  its own title,
+  description and canonical address,
+  the site's general preview picture,
+  in the sitemap,
+  and no bird in it.
+  `HOME_TITLE`'s counterpart is `DAILY_TITLE` in `daily-route.ts`, and `test:pages` holds the two to each other.
+
 ### Species links in the card dialog
 
 Under the card, a bird's and a hummingbird's page links to the real species: eBird, All About Birds where the guide has a page, and Wikipedia in the site's language (else English, labelled so).
@@ -1520,6 +1726,7 @@ Preferences persisted as cookies:
 `language`,
 `assetPack`,
 and `expansion.<core|european|oceania|asia|americas|promoAsia|promoCA|promoEurope|promoNZ|promoUK|promoUS>` (`'0'` means off; *absent* means on, hence the `!== '0'` checks).
+The daily puzzle's results are the one thing kept outside cookies: `localStorage`, whatever the banner's answer (see "The daily puzzle").
 Initial state is read from cookies in two places — `initialState` in the reducer and `ViewAddressService.home`,
 which `AppEffects` and the `SearchComponent` constructor both go through (see "View in the address") — keep them in sync when adding a preference.
 
@@ -1945,6 +2152,8 @@ The links to eBird and Wikipedia under an opened card are not drawn unless a car
 is fetched on first use,
 and they lead to other sites).
 `/card/<id>` opens as it does with a connection: the worker answers the address from its `index.html`.
+So does `/birdle`, and the puzzle is played to its end: its code is one of the scripts the worker fetches by itself.
+Its pictures of birds are `<img>`s, so each hides itself when it does not arrive (`pictureLost` in the row and the reveal), and the reveal keeps the picture's place as an empty card.
 
 [test/offline-pictures.test.mjs](test/offline-pictures.test.mjs) holds the list to the source.
 It reads every address of a picture that a template,
@@ -2103,6 +2312,10 @@ What keeps them out of the site, and in a local build:
   the value made the select throw as soon as it was shown (`currentAssetPackDisplay()`);
   the cards were never the problem,
   since the index has no such pack and they fall back to the silhouette.
+  The daily puzzle's page does not draw the search form,
+  so there the cookie stays until the visitor is at the list;
+  the puzzle's pictures fall back the same way (`daily-picture.ts`),
+  and `e2e/ai-pack.spec.ts` plays a game with the stored choice to hold it.
 - **The proof is by content.**
   `tools/card-pages/ai-pack.test.mjs`,
   part of `npm run test:pages`,
