@@ -7,12 +7,13 @@
 
 mat-card {
     border-radius: 10px;
-    // 347px, not the 315px this was, because v9's `.mat-card` had `padding: 16px` and nothing
-    // here sets `box-sizing`, so `max-width: 315px` described the *content* box and the card
-    // measured 347px on screen. Restoring the 16px inset below (MDC's card has none) inside a
-    // 315px box would instead have taken it out of the text, which is what turned the banner
-    // from four lines into five.
-    max-width: 347px;
+    // 460px since the question has a line of its own about the count without cookies (it was
+    // 347px). At the old width that line took three lines of text, and four in the longest
+    // languages, and the question grew by as much: on a first visit it stands in the room under
+    // the search panel, so the cards started 70 to 90px further down. At this width the line is
+    // two lines in every language of the site, the sentence under it at most four, and the
+    // question is one height in all of them.
+    max-width: 460px;
     background: unset;
     background-image: url('../../assets/falcon.webp');
     // The falcon's size when the banner was four lines tall, pinned to the bottom corner. With
@@ -67,6 +68,7 @@ mat-card-actions {
 .text {
     margin: 0;
     padding-right: 82px;
-    // The falcon's 148px less the buttons' row (40px) and the 16px above it.
-    min-height: 92px;
+    // The falcon's 148px less the buttons' row (48px) and the 16px above it: the line above
+    // this sentence never reaches down to the picture.
+    min-height: 84px;
 }

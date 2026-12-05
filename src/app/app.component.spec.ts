@@ -285,7 +285,9 @@ describe('AppComponent and the count without cookies', () => {
     spyOn(AppComponent.prototype, 'loadDaily')
     const router = TestBed.inject(Router)
     router.resetConfig([
-      { path: 'birdle', component: AppComponent }, { path: 'rulings', component: AppComponent }, { path: 'card/:id', component: AppComponent },
+      { path: 'birdle', component: AppComponent },
+      { path: 'rulings', component: AppComponent },
+      { path: 'card/:id', component: AppComponent },
     ])
     const fixture = TestBed.createComponent(AppComponent)
     fixture.detectChanges()

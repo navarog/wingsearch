@@ -8,6 +8,9 @@ const VISITS = 'https://visits.count.invalid/count'
 const VIEWS = 'https://views.count.invalid/count'
 /** A word no page of the site holds, put wherever a visitor's own words can stand. */
 const WORD = 'zzyzxq'
+/** An address of the site with that word in every place an address has. */
+const WORDY = `https://navarog.github.io/wingsearch/${WORD}/card/12`
+  + `?find=${WORD}&q=${WORD}&plain=${WORD}&ask=${WORD}&other=${WORD}#${WORD}`
 
 interface Sent {
   url: string
@@ -526,10 +529,10 @@ describe('CountService', () => {
   })
 
   describe('what it reads and writes', () => {
-    it('touches nothing of the browser but the host, the origin, the referrer, whether the page is in sight and whether the browser is automated', () => {
+    it('touches nothing of the browser but the host, the origin, the referrer, whether the page is seen and whether it is a robot', () => {
       const { count, reads, trespasses, pass, show } = browse({
         visible: false, views: VIEWS,
-        address: `https://navarog.github.io/wingsearch/${WORD}/card/12?find=${WORD}&q=${WORD}&plain=${WORD}&ask=${WORD}&other=${WORD}#${WORD}`,
+        address: WORDY,
         referrer: `https://www.example.com/${WORD}?${WORD}#${WORD}`,
       })
 
@@ -554,7 +557,7 @@ describe('CountService', () => {
     it('sends nothing of the page\'s address or of the page the visitor came from but that page\'s host', () => {
       const { count, sent, pass } = browse({
         views: VIEWS,
-        address: `https://navarog.github.io/wingsearch/${WORD}/card/12?find=${WORD}&q=${WORD}&plain=${WORD}&ask=${WORD}&other=${WORD}#${WORD}`,
+        address: WORDY,
         referrer: `https://www.example.com/${WORD}?${WORD}#${WORD}`,
       })
 
@@ -587,11 +590,12 @@ describe('pageKind', () => {
     expect(pageKind(`/card/182#${WORD}`)).toBe('card')
     expect(pageKind(`/rulings?ask=${WORD}`)).toBe('rulings')
     expect(pageKind(`/birdle?${WORD}`)).toBe('birdle')
-    expect(pageKind(`/?find=card&plain=birdle`)).toBe('list')
+    expect(pageKind('/?find=card&plain=birdle')).toBe('list')
   })
 
   it('calls an address the router has no page for the list, which is what the site shows there', () => {
-    for (const url of ['/card', '/card/', '/card/182/more', '/rulings/more', '/daily', `/${WORD}`, `/${WORD}/card/182`, '/cards/182', '/birdles'])
+    const none = ['/card', '/card/', '/card/182/more', '/rulings/more', '/daily', `/${WORD}`, `/${WORD}/card/182`, '/cards/182', '/birdles']
+    for (const url of none)
       expect(pageKind(url)).withContext(url).toBe('list')
   })
 

@@ -1062,8 +1062,10 @@ describe('DailyPageComponent', () => {
       const kept = 'Your results and streak are kept in this browser, whatever you answered about cookies.'
       const analytics = 'If you accepted cookies, Google Analytics counts that you opened the day\'s puzzle, the number of each guess, '
         + 'and whether you solved it, gave up or shared it. It is never sent a bird\'s name or anything you typed.'
-      const all = 'Every game is counted without cookies when it starts and when it ends, with the puzzle\'s number and nothing of your guesses.'
-      const said = (sheet: string) => [...element.querySelectorAll(`${sheet} .kept, ${sheet} .counted`)].map(line => line.textContent.trim())
+      const all = 'Every game is counted without cookies when it starts and when it ends, with the puzzle\'s number and nothing '
+        + 'of your guesses.'
+      const said = (sheet: string) =>
+        [...element.querySelectorAll(`${sheet} .kept, ${sheet} .counted`)].map(line => line.textContent.trim())
 
       open({ countsGames: false })
       for (const sheet of ['app-daily-stats', 'app-daily-help']) {
