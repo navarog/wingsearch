@@ -1,22 +1,41 @@
+import { BlockScrollStrategy } from '@angular/cdk/overlay'
 import { Location } from '@angular/common'
-import { WritableSignal, signal } from '@angular/core'
+import { provideLocationMocks } from '@angular/common/testing'
+import { NO_ERRORS_SCHEMA, WritableSignal, signal } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
+import { MatDialog, MatDialogConfig } from '@angular/material/dialog'
 import { provideRouter } from '@angular/router'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
+import { Observable, Subject, of } from 'rxjs'
 import { AnalyticsService } from '../analytics.service'
+import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
+import { BirdCardComponent } from '../bird-card/bird-card.component'
+import { CardPageData, cardPageDialog } from '../bird-card/card-page-dialog'
+import { IconizePipe } from '../iconize.pipe'
 import { BirdCard, isBirdCard } from '../store/app.interfaces'
 import { initialState } from '../store/app.reducer'
 import { DEFAULT_ASSET_PACK, PLATES, hasPlate } from '../store/asset-packs'
 import { birdCards } from '../store/card-data'
 import { TranslatePipe } from '../translate.pipe'
 import { answerOf, guessable } from './daily-game'
-import { DailyPageComponent } from './daily-page.component'
+import { CARD_DIALOG, CARD_MARK, DailyPageComponent, FROM_REVEAL } from './daily-page.component'
 import { STORAGE_KEY } from './daily-progress'
 import { dateOf, inPool, keyOfDay, poolOf, scheduleKey } from './daily-schedule'
 
+/** A card's page as the stand-in for `MatDialog` opened it: what it was opened with, and its own two methods. */
+interface OpenedPage {
+  component: unknown
+  config: MatDialogConfig<CardPageData>
+  instance: { data: CardPageData, showCard: jasmine.Spy }
+  close: jasmine.Spy
+  open: boolean
+}
+
 // The page itself, drawn for real against the card data, with the clock held and Analytics
 // replaced by a list of what it was sent. The browser's storage is the test browser's own, and is
-// emptied of the page's one key around each spec.
+// emptied of the page's one key around each spec. The address and the history are Angular's
+// stand-ins, so nothing is written to the address of the page the specs run in, and a card's page
+// is opened by a stand-in for `MatDialog` that keeps what it was asked for.
 describe('DailyPageComponent', () => {
   const TODAY = 8
   let fixture: ComponentFixture<DailyPageComponent>
@@ -25,6 +44,11 @@ describe('DailyPageComponent', () => {
   let counting: WritableSignal<boolean>
   let sent: [string, Record<string, number>][]
   let store: MockStore
+  let location: Location
+  /** Every card's page that was opened, oldest first. */
+  let pages: OpenedPage[]
+  /** While set, a dialog of the list's is still closing: the stand-in says "all closed" only when this does. */
+  let listCardClosing: Subject<void> | null
 
   const named = (name: string) => birdCards.find(card => card['Common name'] === name)
   const answer = (number = TODAY) => answerOf(birdCards, number)
@@ -36,16 +60,44 @@ describe('DailyPageComponent', () => {
    * Opens the page at noon of the day of puzzle No. `number` (No. 0 is the day before the first),
    * for a visitor whose "Bird display" is `display`.
    */
-  function open({ accepted = true, number = TODAY, hour = 12, minute = 0, display = DEFAULT_ASSET_PACK } = {}) {
+  function open({ accepted = true, number = TODAY, hour = 12, minute = 0, display = DEFAULT_ASSET_PACK,
+    entry = null as Record<string, unknown> | null } = {}) {
     const [year, month, day] = dateOf(number).split('-').map(Number)
     jasmine.clock().mockDate(new Date(year, month - 1, day, hour, minute))
     counting = signal(accepted)
+    pages = []
+    listCardClosing = null
+    const dialog = {
+      open: (component: unknown, config: MatDialogConfig<CardPageData>) => {
+        const closed = new Subject<void>()
+        const opened: OpenedPage = {
+          component, config, open: true,
+          instance: { data: config.data, showCard: jasmine.createSpy('showCard').and.callFake(card => opened.instance.data.card = card) },
+          close: jasmine.createSpy('close').and.callFake(() => {
+            if (!opened.open) return
+            opened.open = false
+            closed.next()
+            closed.complete()
+          }),
+        }
+        pages.push(opened)
+        return { componentInstance: opened.instance, close: opened.close, afterClosed: () => closed.asObservable() }
+      },
+      get afterAllClosed(): Observable<void> {
+        return listCardClosing ?? of(undefined)
+      },
+    }
     TestBed.resetTestingModule()
     TestBed.configureTestingModule({
       imports: [DailyPageComponent],
+      // The reveal draws the bird with the list's own card, which belongs to the list's module.
+      declarations: [BirdCardComponent, IconizePipe, TranslatePipe],
+      schemas: [NO_ERRORS_SCHEMA],
       providers: [
         provideMockStore({ initialState: { app: { ...initialState, assetPack: display } } }),
         provideRouter([]),
+        provideLocationMocks(),
+        { provide: MatDialog, useValue: dialog },
         TranslatePipe,
         { provide: AnalyticsService, useValue: {
           counting,
@@ -57,6 +109,10 @@ describe('DailyPageComponent', () => {
     })
     store = TestBed.inject(MockStore)
     spyOn(store, 'dispatch').and.callThrough()
+    location = TestBed.inject(Location)
+    // The history entry the page is loaded on: the puzzle's address, with what the entry's state holds.
+    location.replaceState('/birdle', '', entry)
+    spyOn(location, 'back').and.callThrough()
     fixture = TestBed.createComponent(DailyPageComponent)
     page = fixture.componentInstance
     element = fixture.nativeElement
@@ -127,9 +183,12 @@ describe('DailyPageComponent', () => {
     page.showHint()
     fixture.detectChanges()
     expect(holds()).toBe(false)
+    // No card of the list's is made before the end, the day's bird's least of all.
+    expect(element.querySelector('app-bird-card')).toBeNull()
     expect(localStorage.getItem(STORAGE_KEY)).not.toContain(bird['Common name'])
     guess(bird)
     expect(holds()).toBe(true)
+    expect(element.querySelectorAll('app-bird-card').length).toBe(1)
     expect(element.querySelector('app-daily-reveal .name').textContent).toBe(bird['Common name'])
   })
 
@@ -152,7 +211,10 @@ describe('DailyPageComponent', () => {
     expect(element.querySelector('.count').textContent).toBe('Guess 3 of 8')
   })
 
-  it('reveals the bird with the card\'s own flavour text, a link to its card and the result', () => {
+  /** The picture a card of the list's is painted with, as its component writes it. */
+  const paintedWith = (card: Element) => card.querySelector<HTMLElement>('.content-wrapper').style.backgroundImage
+
+  it('reveals the bird as its card, with the card\'s own flavour text and the result', () => {
     open()
     const bird = answer()
     guess(...wrong(2), bird)
@@ -160,24 +222,32 @@ describe('DailyPageComponent', () => {
     expect(reveal.querySelector('.result').textContent).toBe('Solved in 3!')
     expect(reveal.querySelector('.flavour').textContent).toBe(bird['Flavor text'])
     expect(bird['Flavor text'].length).toBeGreaterThan(20)
+    // The card is the list's own component, drawn for the day's bird.
+    const card = reveal.querySelector('.card app-bird-card')
+    expect(card.querySelector('.title').textContent.trim()).toBe(bird['Common name'])
+    expect(card.querySelector('.scientific').textContent).toBe(bird['Scientific name'])
+    expect(card.querySelector('.wingspan-value').textContent).toBe(`${bird.Wingspan}cm`)
+    expect(card.querySelectorAll('.egg').length).toBe(bird['Egg limit'])
     // The day's bird has a historical plate, and this visitor has not chosen the plates.
     expect(hasPlate(bird.id)).toBe(true)
-    expect(reveal.querySelector('.plate img').getAttribute('src')).toBe(`assets/cards/birds/${bird.id}.webp`)
-    expect(reveal.querySelector('.plate img').getAttribute('alt')).toBe(`Picture of ${bird['Common name']}`)
-    const link = reveal.querySelector('a.card')
-    expect(link.getAttribute('href')).toBe(`/card/${bird.id}`)
-    // The link carries no Analytics event of its own, so a bird's name is not sent from this page.
+    expect(paintedWith(card)).toBe(`url("assets/cards/birds/${bird.id}.webp")`)
+    // The card is the one way to the bird's page: the reveal has no link, and so nothing with an address in it.
+    expect(reveal.querySelector('a')).toBeNull()
+    expect(reveal.querySelectorAll('button, [role=button]').length).toBe(3)
+    // Nothing on the page carries an Analytics event of its own, so a bird's name is not sent from this page.
     expect(element.querySelector('[appAnalyticsEvent], [appanalyticsevent]')).toBeNull()
     expect(element.querySelector('#daily-guess')).toBeNull()
     expect(element.querySelector('.said').textContent).toContain(`Solved in 3! Today's bird: ${bird['Common name']}.`)
   })
 
-  // The plates are a display a visitor chooses, and the reveal shows what a guess shows.
+  // The plates are a display a visitor chooses, and the reveal's card shows what a card of the list shows.
   it('reveals the bird as its plate to a visitor who chose the plates, and as a silhouette to one who chose none', () => {
     const bird = answer()
     const [withPlate, withoutPlate] = [true, false].map(has => wrong(400).find(card => hasPlate(card.id) === has))
-    const drawn = () => ['app-daily-reveal .plate img', 'app-daily-row img.thumb']
-      .flatMap(selector => [...element.querySelectorAll(selector)].map(picture => picture.getAttribute('src')))
+    const drawn = () => [
+      paintedWith(element.querySelector('app-daily-reveal .card app-bird-card')).replace(/^url\("(.*)"\)$/, '$1'),
+      ...[...element.querySelectorAll('app-daily-row img.thumb')].map(picture => picture.getAttribute('src')),
+    ]
 
     open({ display: PLATES })
     guess(withPlate, withoutPlate, bird)
@@ -195,22 +265,23 @@ describe('DailyPageComponent', () => {
     expect(drawn()).toEqual([bird.id, bird.id, withoutPlate.id, withPlate.id].map(id => `assets/cards/birds/${id}.webp`))
   })
 
-  // Without a connection the service worker has only the birds this browser has been shown.
-  it('draws nothing in the place of a picture that does not arrive, beside a guess or in the reveal', () => {
+  // Without a connection the service worker has only the birds this browser has been shown. The
+  // reveal's card paints its bird as a background, as a card of the list does, so a picture that
+  // does not arrive leaves nothing broken there by itself.
+  it('draws nothing in the place of a picture that does not arrive beside a guess', () => {
     open()
     guess(wrong(1)[0], answer())
-    for (const selector of ['app-daily-row img.thumb', 'app-daily-reveal .plate img']) {
-      const picture = element.querySelector<HTMLImageElement>(selector)
-      expect(getComputedStyle(picture).visibility).withContext(selector).toBe('visible')
-      picture.dispatchEvent(new Event('error'))
-      fixture.detectChanges()
-      expect(getComputedStyle(picture).visibility).withContext(`${selector}, lost`).toBe('hidden')
-      // Its room is kept, so nothing on the page moves.
-      expect(getComputedStyle(picture).display).withContext(selector).not.toBe('none')
-      picture.dispatchEvent(new Event('load'))
-      fixture.detectChanges()
-      expect(getComputedStyle(picture).visibility).withContext(`${selector}, arrived after all`).toBe('visible')
-    }
+    const picture = element.querySelector<HTMLImageElement>('app-daily-row img.thumb')
+    expect(getComputedStyle(picture).visibility).toBe('visible')
+    picture.dispatchEvent(new Event('error'))
+    fixture.detectChanges()
+    expect(getComputedStyle(picture).visibility).withContext('lost').toBe('hidden')
+    // Its room is kept, so nothing on the page moves.
+    expect(getComputedStyle(picture).display).not.toBe('none')
+    picture.dispatchEvent(new Event('load'))
+    fixture.detectChanges()
+    expect(getComputedStyle(picture).visibility).withContext('arrived after all').toBe('visible')
+    expect(element.querySelector('app-daily-reveal img.thumb, app-daily-reveal .card > img')).toBeNull()
   })
 
   it('shows a lost game and a given-up game the same reveal, with the bird\'s own values', () => {
@@ -270,6 +341,308 @@ describe('DailyPageComponent', () => {
     expect(element.querySelector('.said').textContent).toContain('Same clues, another bird.')
     guess(named('Mountain Chickadee'))
     expect(page.game().result).toBe('won')
+  })
+
+  describe('a bird\'s card over the puzzle', () => {
+    const rowOf = (bird: BirdCard) => [...element.querySelectorAll('app-daily-row')]
+      .find(row => row.querySelector('.name').textContent === bird['Common name'])
+    const buttonOf = (bird: BirdCard) => rowOf(bird).querySelector<HTMLButtonElement>('button.open')
+    const revealCard = () => element.querySelector<HTMLElement>('app-daily-reveal .card')
+    const mark = () => location.getState() as Record<string, unknown> | null
+    /** Presses a key on the reveal's card, as a keyboard does. */
+    const key = (name: string, repeat = false) => {
+      const event = new KeyboardEvent('keydown', { key: name, bubbles: true, cancelable: true, repeat })
+      revealCard().dispatchEvent(event)
+      fixture.detectChanges()
+      return event
+    }
+    /** The tab has entries before the one it is on, as it has once a card was opened from the puzzle. */
+    const tabHasHistory = (entries = 3) => spyOnProperty(History.prototype, 'length', 'get').and.returnValue(entries)
+
+    it('gives a guess\'s row one button, the bird\'s picture, named after the bird, with the name as its label', () => {
+      open()
+      const [first, second] = wrong(2)
+      guess(first, second)
+      for (const bird of [first, second]) {
+        const row = rowOf(bird)
+        const buttons = row.querySelectorAll('button, a, [role=button]')
+        expect(buttons.length).withContext('one control in a row').toBe(1)
+        const button = buttons[0] as HTMLButtonElement
+        expect(button.tagName).toBe('BUTTON')
+        expect(button.type).toBe('button')
+        expect(button.getAttribute('aria-label')).toBe(`Open the card of ${bird['Common name']}`)
+        // The picture is in the button and says nothing of its own: the button is named already.
+        expect(button.querySelector('img.thumb').getAttribute('alt')).toBe('')
+        // The name is the button's label, so a press on it presses the button.
+        const name = row.querySelector<HTMLLabelElement>('label.name')
+        expect(name.textContent).toBe(bird['Common name'])
+        expect(name.control).toBe(button)
+        // The clues are no part of it.
+        expect(button.querySelector('app-daily-tile')).toBeNull()
+        expect(name.querySelector('app-daily-tile')).toBeNull()
+        expect(row.querySelectorAll('.tiles app-daily-tile').length).toBe(7)
+      }
+      expect(buttonOf(first).id).not.toBe(buttonOf(second).id)
+    })
+
+    it('opens the page the list opens for a card, on a history entry of its own, and leaves the address alone', () => {
+      open()
+      const [first, second] = wrong(2)
+      guess(first, second)
+      const address = location.path()
+      buttonOf(first).click()
+      fixture.detectChanges()
+      expect(pages.length).toBe(1)
+      const { component, config } = pages[0]
+      expect(component).toBe(BirdCardDetailComponent)
+      // What the list opens a card's page with, under an id of its own.
+      const { data, ...asTheList } = cardPageDialog(CARD_DIALOG, { card: first })
+      expect(config).toEqual(jasmine.objectContaining(asTheList))
+      expect(data.card).toBe(first)
+      expect(config.data.card).toBe(first)
+      expect(config.data.fromQuestion).toBeUndefined()
+      expect(config.data.wayBack()).toBe('Back to Birdle')
+      expect(config.scrollStrategy instanceof BlockScrollStrategy).toBe(true)
+      // The address is the puzzle's still; the entry is told by its mark.
+      expect(location.path()).toBe(address)
+      expect(mark()).toEqual({ [CARD_MARK]: first.id })
+      // One entry was added: one step Back is the puzzle without a card.
+      location.back()
+      expect(mark()).toBeNull()
+      expect(location.path()).toBe(address)
+      expect(pages[0].open).toBe(false)
+    })
+
+    it('opens the card by a press on the bird\'s name too', () => {
+      open()
+      const [first, second] = wrong(2)
+      guess(first, second)
+      rowOf(second).querySelector<HTMLElement>('label.name').click()
+      fixture.detectChanges()
+      expect(pages.map(({ config }) => config.data.card)).toEqual([second])
+      // A second press while the card is open opens no second card and adds no entry.
+      page.showCard(first.id)
+      expect(pages.length).toBe(1)
+      expect(mark()).toEqual({ [CARD_MARK]: second.id })
+    })
+
+    it('goes Back once when the visitor closes the card, and puts the keyboard on the row\'s button', () => {
+      tabHasHistory()
+      open()
+      start()
+      const [first, second] = wrong(2)
+      guess(first, second)
+      buttonOf(first).click()
+      fixture.detectChanges()
+      // Close, Escape, the way back in the card's bar and a click beside the sheet all close the dialog.
+      pages[0].close()
+      fixture.detectChanges()
+      expect(location.back).toHaveBeenCalledTimes(1)
+      expect(mark()).toBeNull()
+      expect(document.activeElement).toBe(buttonOf(first))
+      expect(page.game().guesses).toEqual([first, second])
+    })
+
+    it('closes the card on Back without going back again, and opens it again on Forward', () => {
+      tabHasHistory()
+      open()
+      start()
+      const [first, second] = wrong(2)
+      guess(first, second)
+      buttonOf(second).click()
+      fixture.detectChanges()
+      location.back()
+      fixture.detectChanges()
+      expect(pages[0].close).toHaveBeenCalledTimes(1)
+      // The one call is the test's own: the page did not go back a second time.
+      expect(location.back).toHaveBeenCalledTimes(1)
+      expect(document.activeElement).toBe(buttonOf(second))
+      location.forward()
+      fixture.detectChanges()
+      expect(pages.length).toBe(2)
+      expect(pages[1].config.data.card).toBe(second)
+      expect(pages[1].open).toBe(true)
+      expect(mark()).toEqual({ [CARD_MARK]: second.id })
+    })
+
+    it('shows the card again on a page that is loaded on the card\'s entry, with the game as it was', () => {
+      open()
+      const [first, second] = wrong(2)
+      guess(first, second)
+      fixture.destroy()
+      open({ entry: { [CARD_MARK]: first.id, navigationId: 1 } })
+      expect(pages.map(({ config }) => config.data.card)).toEqual([first])
+      expect(page.game().guesses).toEqual([first, second])
+      expect(element.querySelectorAll('app-daily-row').length).toBe(2)
+      // The keyboard is the card's: the guess box did not take it.
+      expect(document.activeElement).not.toBe(element.querySelector('#daily-guess'))
+      // A tab whose history begins on this entry has nowhere to go back to: the mark is taken off.
+      spyOnProperty(History.prototype, 'length', 'get').and.returnValue(1)
+      pages[0].close()
+      fixture.detectChanges()
+      expect(location.back).not.toHaveBeenCalled()
+      expect(mark()).toBeNull()
+      expect(document.activeElement).toBe(buttonOf(first))
+    })
+
+    it('opens nothing for a mark that names no bird of today\'s rows', () => {
+      const stranger = wrong(5)[4]
+      open({ entry: { [CARD_MARK]: stranger.id } })
+      guess(...wrong(2))
+      expect(pages.length).toBe(0)
+      page.showCard(stranger.id)
+      expect(pages.length).toBe(0)
+      for (const entry of [{ [CARD_MARK]: 'x' }, { [CARD_MARK]: 1.5 }, { [CARD_MARK]: null }, {}]) {
+        fixture.destroy()
+        open({ entry })
+        expect(pages.length).withContext(JSON.stringify(entry)).toBe(0)
+      }
+    })
+
+    // Until the game is over the day's bird is a bird like any that was not guessed.
+    it('does not open the day\'s bird\'s card before the game is over, whatever asks for it', () => {
+      const bird = answer()
+      open({ entry: { [CARD_MARK]: bird.id, [FROM_REVEAL]: true } })
+      guess(...wrong(2))
+      expect(pages.length).toBe(0)
+      const before = mark()
+      page.showCard(bird.id)
+      page.showCard(bird.id, true)
+      expect(pages.length).toBe(0)
+      expect(mark()).toEqual(before)
+      location.go('/birdle', '', { [CARD_MARK]: bird.id })
+      location.back()
+      location.forward()
+      expect(pages.length).toBe(0)
+    })
+
+    it('makes the reveal\'s card one button, named as a row\'s, that opens the bird\'s page by a click, Enter and Space', () => {
+      tabHasHistory()
+      open()
+      start()
+      const bird = answer()
+      const other = wrong(1)[0]
+      guess(other, bird)
+      const card = revealCard()
+      expect(card.getAttribute('role')).toBe('button')
+      expect(card.getAttribute('tabindex')).toBe('0')
+      expect(card.getAttribute('aria-label')).toBe(`Open the card of ${bird['Common name']}`)
+      expect(card.getAttribute('aria-label')).toBe(buttonOf(bird).getAttribute('aria-label'))
+      // Nothing inside the card is a control of its own.
+      expect(card.querySelector('a, button, [tabindex]')).toBeNull()
+
+      card.click()
+      fixture.detectChanges()
+      expect(pages.length).toBe(1)
+      expect(pages[0].config.data.card).toBe(bird)
+      expect(pages[0].config.data.wayBack()).toBe('Back to Birdle')
+      expect(mark()).toEqual({ [CARD_MARK]: bird.id, [FROM_REVEAL]: true })
+      pages[0].close()
+      fixture.detectChanges()
+      expect(mark()).toBeNull()
+      // The keyboard is back on the card, not on the button of the bird's row.
+      expect(document.activeElement).toBe(card)
+
+      for (const name of ['Enter', ' ']) {
+        const event = key(name)
+        // Space would scroll the puzzle behind the page it opens.
+        expect(event.defaultPrevented).withContext(name).toBe(true)
+        expect(pages.at(-1).open).withContext(name).toBe(true)
+        expect(pages.at(-1).config.data.card).toBe(bird)
+        pages.at(-1).close()
+        fixture.detectChanges()
+        expect(document.activeElement).withContext(name).toBe(card)
+      }
+      expect(pages.length).toBe(3)
+      // A key that is held down presses once.
+      key('Enter', true)
+      expect(pages.length).toBe(3)
+      // The bird's own row opens the same card, and gets the keyboard back itself.
+      buttonOf(bird).click()
+      fixture.detectChanges()
+      expect(pages.at(-1).config.data.card).toBe(bird)
+      expect(mark()).toEqual({ [CARD_MARK]: bird.id })
+      pages.at(-1).close()
+      fixture.detectChanges()
+      expect(document.activeElement).toBe(buttonOf(bird))
+      expect(page.game().result).toBe('won')
+    })
+
+    // A link in the card leads to another card, which the list opens; Back from there comes here
+    // while the list's dialog is still closing.
+    it('waits for a card of the list\'s that is still closing, and opens nothing if the entry is left meanwhile', () => {
+      open()
+      const [first] = wrong(1)
+      guess(first)
+      listCardClosing = new Subject<void>()
+      buttonOf(first).click()
+      fixture.detectChanges()
+      expect(pages.length).toBe(0)
+      listCardClosing.next()
+      expect(pages.map(({ config }) => config.data.card)).toEqual([first])
+
+      pages[0].close()
+      listCardClosing = new Subject<void>()
+      buttonOf(first).click()
+      location.back()
+      listCardClosing.next()
+      expect(pages.length).toBe(1)
+    })
+
+    it('hands the open card over again in the language that arrives', () => {
+      open()
+      const [first] = wrong(1)
+      guess(first)
+      buttonOf(first).click()
+      fixture.detectChanges()
+      expect(pages[0].instance.showCard).not.toHaveBeenCalled()
+      const translated = initialState.birdCards.map(card => ({ ...card, 'Common name': `${card['Common name']} (pl)` }))
+      store.setState({ app: { ...initialState, birdCards: translated } })
+      fixture.detectChanges()
+      expect(pages[0].instance.showCard).toHaveBeenCalledOnceWith(translated.find(card => card.id === first.id))
+      expect(pages[0].config.data.wayBack()).toBe('Back to Birdle')
+      // The same cards again are no news.
+      fixture.detectChanges()
+      expect(pages[0].instance.showCard).toHaveBeenCalledTimes(1)
+    })
+
+    // A link in the card leads to another card: the address is the list's then, and the puzzle is taken down.
+    it('lets go of the window at once when it is taken down with a card open, and does not go back', () => {
+      tabHasHistory()
+      open()
+      const [first] = wrong(1)
+      guess(first)
+      buttonOf(first).click()
+      fixture.detectChanges()
+      expect(document.body.style.width).not.toBe('')
+      const strategy = pages[0].config.scrollStrategy
+      spyOn(strategy, 'disable').and.callThrough()
+      fixture.destroy()
+      expect(pages[0].close).toHaveBeenCalledTimes(1)
+      expect(strategy.disable).toHaveBeenCalledTimes(1)
+      expect(document.body.style.width).toBe('')
+      expect(location.back).not.toHaveBeenCalled()
+      // The entry keeps its mark: Back from the other card returns to this one.
+      expect(mark()).toEqual({ [CARD_MARK]: first.id })
+    })
+
+    it('sends nothing for a card that is opened or closed', () => {
+      tabHasHistory()
+      open()
+      const [first] = wrong(1)
+      guess(first, answer())
+      const before = JSON.stringify(sent)
+      buttonOf(first).click()
+      pages.at(-1).close()
+      revealCard().click()
+      location.back()
+      location.forward()
+      pages.at(-1).close()
+      fixture.detectChanges()
+      expect(pages.length).toBe(3)
+      expect(JSON.stringify(sent)).toBe(before)
+      expect(store.dispatch).not.toHaveBeenCalled()
+    })
   })
 
   describe('the guess box', () => {
