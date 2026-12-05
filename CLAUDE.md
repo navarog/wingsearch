@@ -40,7 +40,7 @@ Use this rather than `build-local` + `http-server`, which serve at base href `/`
 
 ### Tests
 
-`src/app/store/app.reducer.spec.ts` holds 93 characterization specs covering text search,
+`src/app/store/app.reducer.spec.ts` holds characterization specs covering text search,
 every attribute filter,
 the bonus-card filter branch,
 pagination,
@@ -129,6 +129,11 @@ and no group the worker fetches by itself reaches a bird picture,
 a link-preview picture,
 a card's page or the card data (see "What the service worker keeps for a visit without a connection").
 `test/i18n-markers.test.mjs` holds the language files to the symbols the site has pictures of (see "Internationalization").
+`test/fan-card-corrections.test.mjs` pins nine fields of the fan-designed promo packs that were corrected against the publisher's card files (eight slips of punctuation,
+and American Wigeon's beak,
+which counts both ways),
+each with the text it replaced,
+and looks for the same kinds of slip in all 150 cards of the six packs.
 `test/card-page.test.mjs` holds two things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
 with the fold's line translated in all eleven and the tiles handing over no word of their own,
@@ -642,7 +647,12 @@ not FlexSearch (0.6 has no edit distance; its phonetic encoders reached 25–53%
 Because it only runs when the result would otherwise be empty,
 it cannot change what a working query returns,
 and `typo-search.spec.ts` holds it to that:
-101 control queries must return exactly what they returned before suggestions existed (`typo-search.controls.json`, a frozen snapshot — never regenerate it to make the spec pass),
+101 control queries must return exactly what they returned before suggestions existed (`typo-search.controls.json`,
+a frozen snapshot — never regenerate it to make the spec pass;
+when a change of a card's text moves one,
+because the index is of words,
+that one entry is changed by hand in the commit that changes the text,
+and the file's note says so),
 and the hit rate on 1152 generated misspellings (`typo-search.fixture.json`, from `scripts/search/typo-fixture.mjs`) must not fall.
 An exact name match (an English name on a translated site, any Japanese name, which the text search does not find at all) is shown without the note.
 
