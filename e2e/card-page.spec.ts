@@ -384,57 +384,63 @@ function moved(before: Place[], after: Place[]) {
 const twoFrames = (page: Page) =>
   page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
 
+/**
+ * Runs in the page before anything of it does. It writes down every layout shift the browser reports,
+ * and, frame by frame from when a card's page is in the document, whether the page shows what it holds.
+ */
+const watchThePage = () => {
+  const shifts: { value: number, inPage: boolean, what: string }[] = []
+  const frames: Frame[] = []
+  Object.assign(window, { shifts, frames })
+  // From when the card's page is in the document. Before that the address shows the card's plain
+  // summary, which Angular takes away when it starts and which is no part of the page.
+  let pageSince = Infinity
+  const watcher = new MutationObserver(() => {
+    if (!document.querySelector('.card-page')) return
+    pageSince = performance.now()
+    watcher.disconnect()
+    // From here on, frame by frame: whether a part of the sheet or the way back is drawn, how many
+    // pictures of the sheet have not arrived, whether a font is on its way and how many have come.
+    const look = () => {
+      const page = document.querySelector('.card-page')
+      if (!page || frames.length === 600) return
+      frames.push({
+        after: performance.now() - pageSince,
+        shown: Array.from(page.querySelectorAll('.sheet > *, app-card-page-bar .back'))
+          .some(el => el.checkVisibility({ visibilityProperty: true })),
+        pictures: Array.from(page.querySelectorAll<HTMLImageElement>('.sheet img')).filter(picture => !picture.complete).length,
+        fonts: document.fonts.status === 'loading',
+        faces: Array.from(document.fonts).filter(face => face.status === 'loaded').length,
+      })
+      requestAnimationFrame(look)
+    }
+    requestAnimationFrame(look)
+  })
+  watcher.observe(document, { childList: true, subtree: true })
+  new PerformanceObserver(list => {
+    for (const entry of list.getEntries() as LayoutShift[]) {
+      if (entry.hadRecentInput) continue
+      for (const source of entry.sources || []) {
+        const node = source.node instanceof Element ? source.node : source.node?.parentElement
+        shifts.push({
+          value: entry.value,
+          // A node that is gone by now cannot be placed. It is counted as the page's when it moved
+          // once the page was there: the browser hands its report over late, and by then the summary
+          // that moved before the page was drawn is gone too.
+          inPage: node ? !!node.closest('.cdk-overlay-container') : entry.startTime >= pageSince,
+          what: node ? `${node.tagName.toLowerCase()}.${node.className}` : '(gone)',
+        })
+      }
+    }
+  }).observe({ type: 'layout-shift', buffered: true })
+}
+
 for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [761, 800], [900, 800], [1280, 800]]) {
   test(`nothing in a card's page moves while its pictures, its fonts and its links arrive, ${width}px wide`,
     async ({ page, isMobile }) => {
     test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')
     await page.setViewportSize({ width, height })
-    await page.addInitScript(() => {
-      const shifts: { value: number, inPage: boolean, what: string }[] = []
-      const frames: Frame[] = []
-      Object.assign(window, { shifts, frames })
-      // From when the card's page is in the document. Before that the address shows the card's plain
-      // summary, which Angular takes away when it starts and which is no part of the page.
-      let pageSince = Infinity
-      const watcher = new MutationObserver(() => {
-        if (!document.querySelector('.card-page')) return
-        pageSince = performance.now()
-        watcher.disconnect()
-        // From here on, frame by frame: whether a part of the sheet or the way back is drawn, how many
-        // pictures of the sheet have not arrived, whether a font is on its way and how many have come.
-        const look = () => {
-          const page = document.querySelector('.card-page')
-          if (!page || frames.length === 600) return
-          frames.push({
-            after: performance.now() - pageSince,
-            shown: Array.from(page.querySelectorAll('.sheet > *, app-card-page-bar .back'))
-              .some(el => el.checkVisibility({ visibilityProperty: true })),
-            pictures: Array.from(page.querySelectorAll<HTMLImageElement>('.sheet img')).filter(picture => !picture.complete).length,
-            fonts: document.fonts.status === 'loading',
-            faces: Array.from(document.fonts).filter(face => face.status === 'loaded').length,
-          })
-          requestAnimationFrame(look)
-        }
-        requestAnimationFrame(look)
-      })
-      watcher.observe(document, { childList: true, subtree: true })
-      new PerformanceObserver(list => {
-        for (const entry of list.getEntries() as LayoutShift[]) {
-          if (entry.hadRecentInput) continue
-          for (const source of entry.sources || []) {
-            const node = source.node instanceof Element ? source.node : source.node?.parentElement
-            shifts.push({
-              value: entry.value,
-              // A node that is gone by now cannot be placed. It is counted as the page's when it moved
-              // once the page was there: the browser hands its report over late, and by then the summary
-              // that moved before the page was drawn is gone too.
-              inPage: node ? !!node.closest('.cdk-overlay-container') : entry.startTime >= pageSince,
-              what: node ? `${node.tagName.toLowerCase()}.${node.className}` : '(gone)',
-            })
-          }
-        }
-      }).observe({ type: 'layout-shift', buffered: true })
-    })
+    await page.addInitScript(watchThePage)
     const symbols = await holdBack(page, '**/assets/icons/png/**')
     const fonts = await holdBack(page, /\/media\/[^/]+\.(woff2?|otf|ttf)$/)
     const links = await holdBack(page, '**/assets/data/species/*.json')
@@ -459,6 +465,16 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
         const here = frames.findIndex(frame => (symbols || frame.pictures === 0) && (fonts || (!frame.fonts && frame.faces > 0)))
         return here >= 0 && frames.length > here + 4
       }, held)
+      // The frames look at the sheet's parts and at the way back. A part deeper in the sheet that made
+      // itself visible again would be drawn through them, so while the page is held back nothing
+      // inside the sheet may be drawn at all.
+      const through = await page.evaluate(() => {
+        const page = document.querySelector('.card-page.arriving')
+        return page && Array.from(page.querySelectorAll('.sheet *, app-card-page-bar .back'))
+          .filter(el => el.checkVisibility({ visibilityProperty: true }))
+          .map(el => `${el.tagName.toLowerCase()}.${typeof el.className === 'string' ? el.className : ''}`)
+      })
+      expect(through ?? [], `what of ${card.name} is drawn while its page is held back`).toEqual([])
 
       symbols.letGo()
       fonts.letGo()
@@ -488,6 +504,89 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
       const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts)
       expect(shifts.filter(shift => shift.inPage), `layout shifts inside the page of ${card.name}`).toEqual([])
     }
+  })
+}
+
+// A card opened from the list is held to the first of those three as well. The list has loaded the
+// symbols and the faces of its cards, so such a page is held for a few frames. The first one of a
+// visit asks for one face more, the italic one, which the list sets nothing in, and waits for it.
+test('a card opened from the list is not shown either while a font it asks for is on its way', async ({ page }) => {
+  await page.addInitScript(watchThePage)
+  const fonts = await holdBack(page, /\/media\/[^/]+\.(woff2?|otf|ttf)$/)
+  const links = await holdBack(page, '**/assets/data/species/*.json')
+  await page.goto('./')
+  await searchBox(page).fill(KINGFISHER.name)
+  const tile = tiles(page).filter({ has: page.locator('.title', { hasText: KINGFISHER.name }) }).locator('mat-card')
+  await expect(tile).toBeVisible()
+  await page.waitForLoadState('networkidle')
+  await page.evaluate(() => document.fonts.ready)
+
+  fonts.hold()
+  links.hold()
+  await tile.click()
+  await expect(scroller(page)).toBeVisible()
+  await page.waitForFunction(() => (window as unknown as { frames: Frame[] }).frames.length > 4)
+  fonts.letGo()
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+  await expect(allCards(page)).toBeVisible()
+  await twoFrames(page)
+  const frames = await page.evaluate(() => (window as unknown as { frames: Frame[] }).frames)
+  expect(frames.filter(frame => frame.shown).length, 'frames in which the page is shown').toBeGreaterThan(0)
+  expect(frames.filter(frame => frame.shown && (frame.pictures > 0 || frame.fonts) && frame.after < PAGE_WAITS),
+    'frames in which the page was shown while a symbol or a font was on its way').toEqual([])
+
+  links.letGo()
+  await shown(page, KINGFISHER)
+})
+
+// A visitor who reads the site in another language. The address of a card is answered with the page
+// of the English card, and the same card comes a second time, in the visitor's language, when the
+// language file has arrived. A page that is shown by then is not taken away for it: its words change
+// where they stand. The language file is held back here until the page shows what it holds, and the
+// faces the Polish words ask for, which no English word did, some frames longer.
+const KINGFISHER_IN_POLISH = 'Rybaczek Popielaty'
+for (const [width, height] of [[390, 844], [1280, 800]]) {
+  test(`a card's page stays shown when the visitor's language arrives after it, ${width}px wide`,
+    async ({ page, context, baseURL, isMobile }) => {
+    test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the other on the desktop')
+    await page.setViewportSize({ width, height })
+    // A visitor who has answered the cookie question: only such a visitor has a language of their own.
+    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'pl', url: baseURL }])
+    await page.addInitScript(watchThePage)
+    const language = await holdBack(page, '**/assets/data/i18n/*.json')
+    const fonts = await holdBack(page, /\/media\/[^/]+\.(woff2?|otf|ttf)$/)
+    const name = sheet(page).locator('.card-content .title')
+
+    language.hold()
+    await page.goto(`card/${KINGFISHER.id}`, { waitUntil: 'commit' })
+    await expect(name).toHaveText(KINGFISHER.name)
+    await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+    await expect(allCards(page)).toBeVisible()
+    await twoFrames(page)
+    // The page is shown, in English. From this frame on it has to stay.
+    const since = await page.evaluate(() => (window as unknown as { frames: Frame[] }).frames.length)
+
+    fonts.hold()
+    language.letGo()
+    await expect(name).toHaveText(KINGFISHER_IN_POLISH)
+    await page.evaluate(() => new Promise<void>(done => {
+      let left = 6
+      const frame = () => left-- ? requestAnimationFrame(frame) : done()
+      frame()
+    }))
+    fonts.letGo()
+    await page.waitForLoadState('networkidle')
+    await page.evaluate(() => document.fonts.ready)
+    await twoFrames(page)
+
+    await expectPath(page, `card/${KINGFISHER.id}`)
+    await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+    await expect(dialog(page)).toHaveAccessibleName(KINGFISHER_IN_POLISH)
+    const frames = await page.evaluate(() => (window as unknown as { frames: Frame[] }).frames)
+    expect(frames.length, 'the page was watched to the end').toBeLessThan(600)
+    expect(frames.length, 'frames since the page was shown').toBeGreaterThan(since + 6)
+    expect(frames.slice(since).filter(frame => !frame.shown).map(frame => `${Math.round(frame.after)} ms`),
+      'frames in which the sheet was empty again after the page had been shown, by when they came').toEqual([])
   })
 }
 
@@ -1014,6 +1113,32 @@ test('a card reached from a ruling of another is drawn anew: its own eggs, its o
   // The card kept the previous bird's eggs when the open dialog was handed the next bird.
   expect(await eggs()).toBe(6)
   expect(await scroller(page).evaluate(el => el.scrollTop), 'the page starts at its top').toBe(0)
+})
+
+// While the next card is held back, the way back and everything in the sheet are not shown, and what
+// is not shown cannot keep the keyboard focus: the browser hands it to the document, outside the page,
+// where the keys that scroll do nothing. The page gives it to the dialog for that time, and back.
+test('the keyboard focus stays in the page when the page moves to another card', async ({ page }) => {
+  await open(page, KINGFISHER)
+  await dialog(page).locator(`[applink="/card/${MOORHEN.id}"]`).first().click()
+  await shown(page, MOORHEN)
+
+  // On the way back in the bar, which every card has.
+  await allCards(page).focus()
+  await page.goBack()
+  await shown(page, KINGFISHER)
+  await expect(allCards(page)).toBeFocused()
+
+  // On a link in the sheet, which the next card may not have: on the link, or with the dialog.
+  const link = sheet(page).locator('app-species-links a').first()
+  await link.focus()
+  await expect(link).toBeFocused()
+  await page.goForward()
+  await shown(page, MOORHEN)
+  expect(await page.evaluate(() => {
+    const focus = document.activeElement
+    return focus.closest('mat-dialog-container') ? 'in the page' : focus.tagName.toLowerCase()
+  }), 'where the focus is').toBe('in the page')
 })
 
 // The site has a historical plate for the Belted Kingfisher. It is on the page only for a visitor

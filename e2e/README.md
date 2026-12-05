@@ -156,12 +156,21 @@ both (for the others) and the links' file (for all) are held back as a slow conn
 so that the page is drawn before they come:
 in no frame may anything of what the sheet holds be drawn,
 nor "All cards" in the bar,
-while a symbol or a font is on its way;
+while a symbol or a font is on its way (a page gives up waiting after three seconds, and frames later than that are not held to this rule: what moves then is found by the next two);
+while the page is held back nothing inside the sheet may be drawn at all;
 once the page shows what it holds,
 every element in it must keep its place and its size while the links arrive;
 the place kept for the links must be 74px before and after;
 and the browser's own layout-shift entries inside the page must be none (they are not enough alone:
 the browser leaves out the first move of an element that was first drawn as the dialog began to fade in).
+A card opened from the list, with the fonts held back, is held to the same frames: the first card of a visit asks for one face the list has not loaded, the italic one.
+In another language the same card comes a second time,
+translated,
+when the language file has arrived:
+with a card's address opened in Polish,
+the language file held back until the page is shown and the faces the Polish words ask for held back after it,
+no frame may be without the sheet's content once the page is shown.
+When an open page moves to another card, the focus that was on "All cards" must be there afterwards, and the focus that was on a link of the sheet must still be in the page.
 The links themselves must be a title and one line inside the card's width, in English and with the longest line another language has.
 The bar names the card only once the page's heading has left the screen (on a phone, the name printed on the card), without moving anything, and without a transition when reduced motion is asked for.
 From the keyboard, Space, Shift+Space, End, Home and the arrows scroll the page, Tab reaches "All cards", and Enter there, Escape and Back each return to the list with the focus on the tile.

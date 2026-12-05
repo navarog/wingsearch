@@ -272,6 +272,7 @@ a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
 the two folds and the row of bonus cards on a phone,
 that nothing moves while the page loads (also at the widths where the card is narrowest and widest, with the symbols, the fonts and the species links held back),
+that a page that is shown stays shown when the visitor's language arrives after it,
 that the species links are one line at every width,
 when the bar names the card,
 the keyboard,
@@ -1296,22 +1297,60 @@ A bonus card keeps its dialog.
   what the sheet holds and the bar's "All cards" are laid out but `visibility: hidden` (not `display: none`: a font is only asked for by a text that is laid out),
   so a visitor sees the bar and the empty sheet,
   and then the page as it will stay (Close is not held back: it is there from the start, drawn as soon as the icon font is).
-  A page opened from the list has its files already and is held for the two frames.
+  One thing still changes a page that is shown: the words of another language, when they arrive after it (below).
+  A page opened from the list whose files are all here is held for two or three frames.
+  It waits like any other for a file the visit has not loaded yet:
+  the first card of a visit for Jost's italic face,
+  which the list sets nothing in,
+  and any card for a symbol that nothing before it has drawn.
+  With every answer held for 0.6 s,
+  the first card could be read 0.8 s after it was opened and a later card with a new symbol after 0.7 s,
+  against under 0.1 s for a card with nothing to wait for (one run each, in the test browser at 390px).
+  A returning visitor's service worker has that face and the symbols, in `first-screen-fonts` and `first-screen-pictures`; how long the wait is with the worker was not measured.
   After `WHOLE_WITHIN` (3 s) the page shows what it has, so that a file that never answers does not keep a card from being read.
+  A card has one such limit, however often it is handed to the page.
+  **In another language the same card comes twice**:
+  a card's address is opened with the English card,
+  and `DisplayComponent` hands `showCard()` the same card again,
+  translated,
+  when the language file has arrived (the page tells it by the card's id).
+  A page that is still held back goes on waiting, now for the symbols and the faces its translated words ask for, within the limit it began with.
+  A page that is already shown is not taken away for it: its words change where they stand, and what moves then moves in sight, as everything did before pages were held back.
+  The page does not wait for the language file itself.
+  That is left open:
+  it would be one more thing to wait for within the same limit,
+  and it would need to be told when the file has failed,
+  or every card of such a visit would be held for the three seconds.
+  **While the next card is held back the keyboard focus is with the dialog.**
+  What is not shown cannot keep the focus:
+  with it on "All cards" or on a link of the sheet,
+  the browser handed it to the document when the page moved to another card,
+  where the keys that scroll do nothing.
+  `keepFocus()` gives it to the dialog's container for that time,
+  as when a page opens,
+  and the page gives it back when it is shown,
+  if what had it is still in the page and the visitor has not moved it since.
   Not waited for: the bird's picture and the other backgrounds, which take no room, and the plate's picture and the species links, whose places are held.
   **A part added to the sheet that arrives after the page is shown needs its place held, as the links have theirs.**
   `e2e/card-page.spec.ts` holds the symbols back for one card,
   the fonts for the next and both for the others,
   and the links for all of them:
   the page writes down every frame,
-  none may show the sheet's content while a symbol or a font is outstanding,
+  none may show the sheet's content while a symbol or a font is outstanding (frames later than the page's three seconds are not held to this: what moves then is found by the other two rules),
+  nothing inside the sheet may be drawn while the page is held back,
   and nothing may move when the links come.
+  It holds a card opened from the list to the same frames, with the fonts held back.
+  It opens a card's address in Polish with the language file held back until the page is shown,
+  and then the faces the Polish words ask for:
+  once the page is shown,
+  no later frame may be without the sheet's content.
+  And it moves an open page to another card with the focus on "All cards", which must have it afterwards, and with the focus on a link of the sheet, after which it must be in the page.
   It compares the place of every element before the links and after,
   because the browser's layout-shift entries are not enough alone:
   they leave out the first move of an element that was first drawn as the dialog began to fade in,
   and hold its later moves (measured on the built site; with the fade taken away, the first is reported too).
   While the page drew its content at once that was every element in it, which is why the same test, reading those entries only, failed only now and then on a page where things moved at every load.
-  Which pictures and fonts are waited for, a file that fails and the three seconds are held by `bird-card-detail.component.spec.ts`.
+  Which pictures and fonts are waited for, a file that fails, the three seconds, the card that comes again and where the focus goes are held by `bird-card-detail.component.spec.ts`.
   The cards in the list and the bonus card's dialog are still put together in sight; nothing holds them back.
 - **Under the card is where a line is added.**
   `.card-wrapper` holds `.card-content` (the card) and then `<app-species-links>`;
