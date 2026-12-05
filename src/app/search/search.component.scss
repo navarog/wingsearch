@@ -531,10 +531,18 @@ button {
 // 0.8px to spare beside the 94px the field always had. So there the field asks for those 94px
 // and takes what the line has left, up to its 144px: the line does not break, and nothing else in
 // the panel moves. On a 390px screen that is the whole 144px.
+// While the toggle is not drawn (store/fan-art-filter.ts) the field keeps its 144px and starts the
+// line that Reset ends, and Reset stays at the right end of whichever line it is on: alone on a
+// line it would stand at the left, where it never was.
 @media screen and (max-width: 460px) {
-    .assetPack-wrapper {
+    .fan-art-wrapper + .assetPack-wrapper {
         flex: 1 1 94px;
         width: auto;
+    }
+
+    .flex-column.justify-end > .flex-mgt10 + button,
+    .flex-column.justify-end > .flex-mgt10 + .assetPack-wrapper + button {
+        margin-left: auto;
     }
 }
 
