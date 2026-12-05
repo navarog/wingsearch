@@ -142,23 +142,29 @@
   </div>
 </ng-template>
 
-<!-- One ruling: a general ruling's heading, where it has one, the text, and where it was published. -->
+<!-- One ruling: a general ruling's heading, where it has one, the text, where it was published, and
+     the note that the text is a summary. -->
 <ng-template #rule let-ruling>
   <div class="ruling">
     @if (ruling.name) {
       <h3 [innerHTML]="ruling.name | iconize"></h3>
     }
     <span [innerHTML]="ruling.text | iconize | safe" appLinkWatcher></span>
-    @if (ruling.source.startsWith('http')) {
-      <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
-        [attr.aria-label]="ruling.source | rulingSource">
-        <mat-icon svgIcon="externalLink"></mat-icon>
-      </a>
-    }
-    @if (!ruling.source.startsWith('http')) {
-      <a [matTooltip]="ruling.source" role="img" [attr.aria-label]="ruling.source | rulingSource">
-        <mat-icon svgIcon="externalLink"></mat-icon>
-      </a>
-    }
+    <!-- The source's icon and the mark of the note keep to one line: the mark is what the text is,
+         and its source once more. -->
+    <span class="marks">
+      @if (ruling.source.startsWith('http')) {
+        <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
+          [attr.aria-label]="ruling.source | rulingSource">
+          <mat-icon svgIcon="externalLink"></mat-icon>
+        </a>
+      }
+      @if (!ruling.source.startsWith('http')) {
+        <a [matTooltip]="ruling.source" role="img" [attr.aria-label]="ruling.source | rulingSource">
+          <mat-icon svgIcon="externalLink"></mat-icon>
+        </a>
+      }
+      <app-ruling-note [ruling]="ruling"></app-ruling-note>
+    </span>
   </div>
 </ng-template>

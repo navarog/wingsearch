@@ -1,0 +1,162 @@
+// The mark beside a ruling and the box it shows. The mark stands in a line of text (a card's page, a
+// bonus card's dialog) or in a row beside a heading (the list's panel, the rules question page), and
+// in neither does it make the line taller: its margins take back what it is taller than the line.
+// The brown of the headings beside it: 4.5 to 1 on the page, the panel and the folds' ground.
+$mark: #73675d;
+$ink: #4a4139;
+$link: #33627a;
+
+:host {
+    display: inline-block;
+    vertical-align: middle;
+    flex: none;
+    // The text of a ruling is set light and wide; the note's own type is set below.
+    line-height: 1;
+}
+
+// Beside a heading, in a row that is set on the heading's baseline.
+:host(.in-row) {
+    align-self: center;
+}
+
+.mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 24px;
+    height: 24px;
+    margin: -4px 0 -4px 2px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: $mark;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+
+    mat-icon {
+        width: 16px;
+        height: 16px;
+        font-size: 16px;
+        line-height: 16px;
+    }
+
+    &:hover,
+    &[aria-expanded="true"] {
+        color: $ink;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $link;
+        outline-offset: -2px;
+    }
+}
+
+// A finger gets 44 by 44 pixels to aim at. The mark stays at the left of them, beside the source's
+// icon and in the middle of its line, and the rest reaches to the right and down, where a ruling
+// has room under its last line: 3px over the line and 17px under it, so the line is no taller.
+@media (max-width: 599px), (pointer: coarse) {
+    .mark {
+        align-items: flex-start;
+        justify-content: flex-start;
+        width: 44px;
+        height: 44px;
+        margin: -3px 0 -17px;
+        padding: 7px 0 0 6px;
+        border-radius: 8px;
+    }
+
+    // Beside a heading the row is as tall as the heading, and the mark is in the middle of it.
+    :host(.in-row) .mark {
+        align-items: center;
+        margin: -12px 0;
+        padding-top: 0;
+    }
+}
+
+.box {
+    // A popover is in the middle of the window unless told otherwise.
+    position: fixed;
+    inset: auto;
+    margin: 0;
+    box-sizing: border-box;
+    width: max-content;
+    max-width: min(300px, calc(100vw - 16px));
+    padding: 10px 14px 12px;
+    border: 1px solid #c7c1b3;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+    color: $ink;
+    font-family: Jost, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.4;
+    letter-spacing: normal;
+    text-align: left;
+    text-transform: none;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    cursor: auto;
+
+    // Where the browser has no popover the box is drawn by this class alone.
+    &:not(.shown) {
+        display: none;
+    }
+
+    &.shown {
+        display: block;
+        z-index: 1100;
+    }
+
+    &:focus {
+        outline: none;
+    }
+
+    p {
+        margin: 0;
+    }
+
+    .title {
+        margin-bottom: 2px;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #5e554c;
+    }
+
+    .origin {
+        margin-top: 8px;
+    }
+
+    // The whole line is as tall as a finger needs where a finger is what presses it.
+    .original {
+        color: $link;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+
+        mat-icon {
+            width: 11px;
+            height: 11px;
+            margin-left: 4px;
+            vertical-align: baseline;
+        }
+
+        &:focus-visible {
+            outline: 2px solid $link;
+            outline-offset: 2px;
+            border-radius: 2px;
+        }
+    }
+}
+
+@media (max-width: 599px), (pointer: coarse) {
+    .box .original {
+        display: inline-block;
+        padding: 12px 0;
+        margin: -12px 0;
+    }
+}

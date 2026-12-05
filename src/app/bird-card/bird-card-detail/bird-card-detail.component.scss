@@ -372,6 +372,11 @@ h2 {
                 height: 12px;
             }
         }
+
+        // The source's icon and the note's mark go to the next line together, or not at all.
+        .marks {
+            white-space: nowrap;
+        }
     }
 }
 

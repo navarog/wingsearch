@@ -89,6 +89,8 @@ as leaving it too. -->
                     <mat-icon svgIcon="externalLink"></mat-icon>
                   </span>
                 }
+                <!-- What the text is. Its link is the same source, and is counted as the icon's is. -->
+                <app-ruling-note class="in-row" [ruling]="entry" [counted]="true"></app-ruling-note>
               </div>
               <div class="ruling-text" [innerHTML]="entry.text | iconize | safe" appLinkWatcher></div>
               @if (entry.general && entry.cards.length) {
