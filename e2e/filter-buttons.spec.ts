@@ -557,7 +557,7 @@ test('the keyboard reaches every button: Tab moves to it, Space and Enter press 
   await expect(button(page, 'Birds of U.S.A. promo pack')).toHaveAttribute('aria-pressed', 'false')
 })
 
-test('a screen reader hears a named group of buttons in each row, and "pressed" of exactly the buttons that carry the mark', async ({ page }) => {
+test('a screen reader hears a named group of buttons in each row, and "pressed" of the buttons that filter', async ({ page }) => {
   await openPanel(page)
   const groups: [string, string[]][] = [
     ['Toggle birds with a specific power color', POWER_NAMES],
