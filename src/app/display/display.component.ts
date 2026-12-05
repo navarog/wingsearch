@@ -164,7 +164,9 @@ export class DisplayComponent implements OnInit {
     const pages = [this.BIRD_DIALOG_ID, this.HUMMINGBIRD_DIALOG_ID]
     this.holdListWidth()
     this.dialog.open(BirdCardDetailComponent, {
-      data: { card },
+      // The page is told whether it was opened from a rules question: the way back in its bar then
+      // reads "Back to the question" and closes the page as Close does.
+      data: { card, fromQuestion: isRulingsUrl(this.returnUrl) },
       panelClass: ['card-detail-panel', 'card-page-panel'],
       backdropClass: 'card-page-backdrop',
       closeOnNavigation: false,
@@ -179,8 +181,9 @@ export class DisplayComponent implements OnInit {
         this.releaseListWidth()
       if (![...pages, this.BONUS_DIALOG_ID].every(other => other === id || !this.dialog.getDialogById(other)))
         return
-      // "All cards" in the page's bar leads to the list, as it says, also from a card that was opened
-      // from a rules question. Closed in any other way, the card goes back to where it was opened.
+      // "All cards" in the page's bar leads to the list, as it says. Closed in any other way, the card
+      // goes back to where it was opened from. On a card that was opened from a rules question the
+      // bar has no "All cards": its way back names the question and closes the page the other way.
       if (how === TO_THE_LIST) this.router.navigateByUrl('/')
       else this.leaveCard()
     })

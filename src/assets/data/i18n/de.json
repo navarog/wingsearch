@@ -5621,11 +5621,11 @@
     "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
       "Translated": "Die Vogelbilder sind Tafeln aus alten Vogelb\u00fcchern und alle gemeinfrei. Jede wurde aus einem Scan auf das Kartenformat zugeschnitten und wird sonst so gezeigt, wie sie gezeichnet wurde."
     },
-    "The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.": {
-      "Translated": "Die Scans sind Dateien von Wikimedia Commons. Wo die Seite einer Datei die Bibliothek, das Museum oder eine andere Stelle nennt, von der der Scan stammt, nennt sie auch der Nachweis. Das Repository der Website f\u00fchrt jede Datei mit Adresse und Pr\u00fcfsumme auf, so wie sie am 4. Dezember 2026 von einem Programm abgerufen wurde, das dem Server sagt, welches Projekt anfragt."
+    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
+      "Translated": "Die Scans sind Dateien von Wikimedia Commons oder Seiten von B\u00fcchern im Internet Archive. Wo die Seite einer Datei die Bibliothek, das Museum oder eine andere Stelle nennt, von der der Scan stammt, nennt sie auch der Nachweis; bei einem Buch im Internet Archive ist es die Bibliothek, die der Datensatz des Buches dort als beitragende Einrichtung nennt. Das Repository der Website f\u00fchrt jede Datei mit Adresse und Pr\u00fcfsumme auf, so wie sie am 4. oder 5. Dezember 2026 von einem Programm abgerufen wurde, das sich dem Server zu erkennen gibt."
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, or where its page says that the plate shows another bird.": {
-      "Translated": "Eine Tafel wird zur\u00fcckgehalten, und ihr Vogel beh\u00e4lt seine Silhouette, wenn die Datei nach dem Scannen ver\u00e4ndert wurde, wenn die Datei einen Urheberrechtsvermerk tr\u00e4gt, wenn ihre Seite eine Lizenz angibt, die diese Website noch nicht nachweisen kann, oder wenn ihre Seite sagt, dass die Tafel einen anderen Vogel zeigt."
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.": {
+      "Translated": "Eine Tafel wird zur\u00fcckgehalten, und ihr Vogel beh\u00e4lt seine Silhouette, wenn die Datei nach dem Scannen ver\u00e4ndert wurde, wenn die Datei einen neueren Urheberrechtsvermerk tr\u00e4gt, wenn ihre Seite eine Lizenz angibt, die diese Website noch nicht nachweisen kann, wenn ihre Seite sagt, dass die Tafel einen anderen Vogel zeigt, oder wenn beim Zuschneiden auf die Karte ein heller Vogel mit dem Papier verloren geht. Tafeln aus B\u00fcchern im Internet Archive, deren Vogel in einer gemalten Szene steht, werden vorerst zur\u00fcckgehalten."
     },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Gemeinfrei: Wer die Tafel schuf, starb vor mehr als 100 Jahren"
@@ -5638,6 +5638,18 @@
     },
     "Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago": {
       "Translated": "Gemeinfrei: vor mehr als 140 Jahren ver\u00f6ffentlicht; laut Quelle starb, wer das Werk schuf, vor mehr als 70 Jahren"
+    },
+    "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": {
+      "Translated": "Gemeinfrei: sp\u00e4testens 1849 gedruckt; wer die Tafel schuf, kann also nicht nach 1955 gestorben sein, und das ist mehr als 70 Jahre her"
+    },
+    "The source states no rights in its record of the book.": {
+      "Translated": "Die Quelle macht in ihrem Datensatz zu dem Buch keine Angabe zu Rechten."
+    },
+    "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": {
+      "Translated": "Die Quelle vermerkt in ihrem Datensatz zu dem Buch ein Copyright von {year} und macht sonst keine Angabe zu Rechten."
+    },
+    "{artist} died in {year}.": {
+      "Translated": "{artist} starb {year}."
     },
     "The bird": {
       "Translated": null
