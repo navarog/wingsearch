@@ -1,10 +1,19 @@
 import { Component, ElementRef, OnDestroy, afterNextRender, computed, inject, signal } from '@angular/core'
 import { DIALOG_DATA, DialogRef } from '@angular/cdk/dialog'
 import { Store } from '@ngrx/store'
-import { BirdCard, BonusCard } from '../store/app.interfaces'
+import { BirdCard, BonusCard, englishOnly, isBonusCard } from '../store/app.interfaces'
 import { State } from '../store/router'
 import { RulingEntry, RulingSearchResult, cardName, rulingFinder } from '../store/ruling-finder'
+import { Fill, TranslatePipe, phrase } from '../translate.pipe'
 import { ViewAddressService } from '../view-address.service'
+
+/** A text of the page and what fills its places: what the template hands to the lookup. */
+export interface Said {
+  words: string
+  fill?: Fill
+}
+
+const NOTHING: Said = { words: '' }
 
 /**
  * One list of rulings on the page: the ones the question's words found, or the page of a card the
@@ -15,8 +24,8 @@ export interface RulingGroup {
   card: BirdCard | BonusCard | null
   /** What a screen reader calls the list. */
   label: string
-  /** For a named card: what its page holds, in a few words. */
-  line: string
+  /** For a named card: the sentence that names it and says what its page holds. */
+  line: Said
   entries: RulingEntry[]
 }
 
@@ -57,8 +66,9 @@ export const REST_DELAY = 400
  * which is what a shared link, Back and Forward carry. ViewAddressService writes it there, as it
  * writes the view, and so keeps it from any other script on the page.
  *
- * The strings are English and not in the translation sheets: the rulings exist in English only, in
- * every language of the site, like the headings above them in the card dialogs.
+ * The page's own words go through the lookup, like every text of the site, and are rows of the
+ * translation sheets. The rulings exist in English only, in every language of the site, and say so
+ * (`appEnglish`); the example questions are questions to those rulings and stay English with them.
  */
 @Component({
   standalone: false,
@@ -72,6 +82,7 @@ export class RulingFinderComponent implements OnDestroy {
   private ref = inject<DialogRef<void>>(DialogRef)
   private data = inject<RulingFinderData>(DIALOG_DATA)
   private host: HTMLElement = inject(ElementRef).nativeElement
+  private translate = inject(TranslatePipe)
 
   readonly titleId = RULING_FINDER_TITLE_ID
   // The widest general ruling reaches 315 cards; the rest are behind a button, as in the rulings view.
@@ -79,6 +90,10 @@ export class RulingFinderComponent implements OnDestroy {
 
   // The first questions anybody asks here. Each is settled by the first ruling it shows: one about
   // a card, one about a rule that many cards share, one about the game itself.
+  readonly moreCards = phrase('+{count} more cards')
+  readonly fewerCards = phrase('Show fewer cards')
+
+  // English in every language: a question is asked of the rulings as it is written here.
   readonly examples = [
     'Can the Bronzed Cowbird hold any eggs?',
     'Does a bird with a star nest count for a goal that asks for a bowl nest?',
@@ -113,23 +128,30 @@ export class RulingFinderComponent implements OnDestroy {
   })
 
   /** What the question found, in one sentence. Empty while there is no question. */
-  readonly outcome = computed(() => {
+  readonly outcome = computed<Said>(() => {
     const page = this.verdict()
-    if (!page) return ''
-    if (!page.close) return 'No ruling on this site is close to this question.'
-    return page.hits.length === 1 ? 'The closest ruling.' : `The ${page.hits.length} closest rulings, best match first.`
+    if (!page) return NOTHING
+    if (!page.close) return { words: phrase('No ruling on this site is close to this question.') }
+    return page.hits.length === 1 ? { words: phrase('The closest ruling.') }
+      : { words: phrase('The {count} closest rulings, best match first.'), fill: { count: page.hits.length } }
   })
 
   /** What to make of it: the line that keeps a ruling from being read as an answer. */
-  readonly caveat = computed(() => {
+  readonly caveat = computed<Said>(() => {
     const page = this.verdict()
-    if (!page) return ''
-    if (page.close) return 'Rulings this site already holds, not an answer to your question. '
-      + 'A ruling can be older than a newer reply from the publisher.'
-    if (page.hits.length === 1) return 'This one is only the nearest by wording, and may be about something else.'
-    if (page.hits.length) return `These ${page.hits.length} are only the nearest by wording, and may be about something else.`
+    if (!page) return NOTHING
+    if (page.close) return {
+      // One text, so that a translation can order its two sentences as it likes.
+      // eslint-disable-next-line max-len
+      words: phrase('Rulings this site already holds, not an answer to your question. A ruling can be older than a newer reply from the publisher.'),
+    }
+    if (page.hits.length === 1) return { words: phrase('This one is only the nearest by wording, and may be about something else.') }
+    if (page.hits.length) return {
+      words: phrase('These {count} are only the nearest by wording, and may be about something else.'), fill: { count: page.hits.length },
+    }
     // A card the question names was recognised, and its page follows: no telling the reader to name it.
-    return page.namedCards.length ? 'Try the words printed on the card.' : 'Try the words printed on the card, or name the card.'
+    return page.namedCards.length ? { words: phrase('Try the words printed on the card.') }
+      : { words: phrase('Try the words printed on the card, or name the card.') }
   })
 
   /**
@@ -139,15 +161,22 @@ export class RulingFinderComponent implements OnDestroy {
   readonly groups = computed<RulingGroup[]>(() => {
     const page = this.result()
     if (!page) return []
-    const holds = (rulings: RulingEntry[]) => rulings.length > 1 ? `Its page has ${rulings.length} rulings:`
-      : rulings.length ? 'Its page has one ruling:' : 'Its page has no rulings.'
+    // Each a whole sentence with the card's place in it: how many rulings there are changes more
+    // than a number in most languages.
+    const holds = (rulings: RulingEntry[]): Said => rulings.length > 1
+      ? { words: phrase('Your question names {card}. Its page has {count} rulings:'), fill: { count: rulings.length } }
+      : rulings.length ? { words: phrase('Your question names {card}. Its page has one ruling:') }
+        : { words: phrase('Your question names {card}. Its page has no rulings.') }
     // Five bonus cards carry a marker before their name, which the link draws as an icon.
     const plain = (card: BirdCard | BonusCard) => cardName(card).replace(/\[[^\]]*\]\s*/g, '')
     const found = page.hits.map(hit => hit.entry)
+    const label = page.close ? this.translate.transform('Closest rulings') : this.translate.transform('Nearest rulings by wording')
     return [
-      { card: null, label: page.close ? 'Closest rulings' : 'Nearest rulings by wording', line: '', entries: found },
-      ...page.cardPages.map(({ card, rulings }) =>
-        ({ card, label: `Rulings on the page of ${plain(card)}`, line: holds(rulings), entries: rulings })),
+      { card: null, label, line: NOTHING, entries: found },
+      ...page.cardPages.map(({ card, rulings }) => ({
+        card, label: this.translate.transform('Rulings on the page of {card}', { card: plain(card) }),
+        line: holds(rulings), entries: rulings,
+      })),
     ]
   })
 
@@ -234,6 +263,11 @@ export class RulingFinderComponent implements OnDestroy {
 
   cardName(card: BirdCard | BonusCard): string {
     return cardName(card)
+  }
+
+  /** Whether the card's name is the English one, because the language's file has none for it. */
+  nameInEnglish(card: BirdCard | BonusCard): boolean {
+    return englishOnly(card, isBonusCard(card) ? 'Bonus card' : 'Common name')
   }
 
   shownCards(entry: RulingEntry): (BirdCard | BonusCard)[] {

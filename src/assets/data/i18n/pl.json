@@ -5836,6 +5836,75 @@
     "{benefit} benefit": {
       "Translated": null
     },
+    "Rules question? {action|Find the closest rulings}": {
+      "Translated": null
+    },
+    "Rules questions": {
+      "Translated": null
+    },
+    "Ask a rules question": {
+      "Translated": null
+    },
+    "Clear": {
+      "Translated": null
+    },
+    "In plain words, in English. Name the card if it is about one.": {
+      "Translated": null
+    },
+    "Type a question about the rules of Wingspan. This page looks through the {total} rulings collected on this site and shows the closest ones, each with its cards and its source. It does not write an answer of its own.": {
+      "Translated": null
+    },
+    "For example:": {
+      "Translated": null
+    },
+    "+{count} more cards": {
+      "Translated": null
+    },
+    "Show fewer cards": {
+      "Translated": null
+    },
+    "No ruling on this site is close to this question.": {
+      "Translated": null
+    },
+    "The closest ruling.": {
+      "Translated": null
+    },
+    "The {count} closest rulings, best match first.": {
+      "Translated": null
+    },
+    "Rulings this site already holds, not an answer to your question. A ruling can be older than a newer reply from the publisher.": {
+      "Translated": null
+    },
+    "This one is only the nearest by wording, and may be about something else.": {
+      "Translated": null
+    },
+    "These {count} are only the nearest by wording, and may be about something else.": {
+      "Translated": null
+    },
+    "Try the words printed on the card.": {
+      "Translated": null
+    },
+    "Try the words printed on the card, or name the card.": {
+      "Translated": null
+    },
+    "Your question names {card}. Its page has {count} rulings:": {
+      "Translated": null
+    },
+    "Your question names {card}. Its page has one ruling:": {
+      "Translated": null
+    },
+    "Your question names {card}. Its page has no rulings.": {
+      "Translated": null
+    },
+    "Closest rulings": {
+      "Translated": null
+    },
+    "Nearest rulings by wording": {
+      "Translated": null
+    },
+    "Rulings on the page of {card}": {
+      "Translated": null
+    },
     "You just selected a hidden asset pack! \ud83e\udd5a": {
       "Translated": null
     },
@@ -5861,9 +5930,6 @@
       "Translated": null
     },
     "Search birds and bonus cards": {
-      "Translated": null
-    },
-    "Clear": {
       "Translated": null
     },
     "Use card name or description": {

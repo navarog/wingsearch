@@ -186,6 +186,8 @@ describe('DisplayComponent leaving a card', () => {
         { provide: Router, useValue: { navigateByUrl, events: events$ } },
         { provide: ActivatedRoute, useValue: {} },
         { provide: AnalyticsService, useValue: { sendEvent: () => {} } },
+        // The lookup the component asks for the words of its note.
+        TranslatePipe,
       ]
     })
     TestBed.runInInjectionContext(() => new DisplayComponent()).ngOnInit()

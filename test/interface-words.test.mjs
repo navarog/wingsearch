@@ -55,6 +55,9 @@ const NOT_WORDS = {
   'eBird': 'the name of a site',
   'All About Birds': 'the name of a site',
   'Wikipedia': 'the name of a site',
+  'Can the Bronzed Cowbird hold any eggs?': 'an example question to the rulings, which are English: it is asked as it is written',
+  'Does a bird with a star nest count for a goal that asks for a bowl nest?': 'an example question to the English rulings, as above',
+  'Can I look through the discard pile?': 'an example question to the English rulings, as above',
 };
 
 // The words of a plate's credit are the plates' own and arrive with them: the site has no plate
@@ -190,11 +193,21 @@ function readCode(file, source) {
   const lineOf = node => tree.getLineAndCharacterOfPosition(node.getStart()).line + 1;
   const textOf = node => ts.isStringLiteralLike(node) ? node.text
     : ts.isTemplateExpression(node) ? [node.head.text, ...node.templateSpans.map(span => span.literal.text)].join(' … ') : null;
+  const onlyStrings = node => ts.isParenthesizedExpression(node) ? onlyStrings(node.expression)
+    : ts.isBinaryExpression(node) && node.operatorToken.kind === ts.SyntaxKind.PlusToken ? onlyStrings(node.left) && onlyStrings(node.right)
+      : ts.isStringLiteralLike(node);
   const visit = node => {
     // The values of an enum are values of the card data, which the code compares with it.
     if (ts.isImportDeclaration(node) || ts.isTypeNode(node) || ts.isDecorator(node) || ts.isThrowStatement(node)
       || ts.isInterfaceDeclaration(node) || ts.isTypeAliasDeclaration(node) || ts.isEnumDeclaration(node)) return;
     if (ts.isExportDeclaration(node) && node.moduleSpecifier) return;
+    // A string that is cut into a list where it stands (`'a an and the'.split(' ')`) is a list of
+    // the code's own, however much it reads like a phrase.
+    if (ts.isCallExpression(node) && ts.isPropertyAccessExpression(node.expression) && node.expression.name.text === 'split'
+      && onlyStrings(node.expression.expression)) {
+      node.arguments.forEach(visit);
+      return;
+    }
     if (ts.isCallExpression(node) || ts.isNewExpression(node)) {
       const callee = node.expression.getText();
       const callName = callee.replace(/^this\./, '');
@@ -306,12 +319,14 @@ test('the reader finds a text written in each way a template or the code can wri
   assert.deepEqual(code('const heading = on ? \'Additional related rulings\' : \'Related rulings\''), ['Additional related rulings', 'Related rulings']);
   assert.deepEqual(code('const packs = [{ value: \'silhouette\', display: \'Silhouettes\' }]'), ['Silhouettes']);
   assert.deepEqual(code('const label = `Ruling source: ${where}`'), ['Ruling source: …']);
+  assert.deepEqual(code('const first = (\'Showing the closest \' + kind).split(\' \')[0]'), ['Showing the closest']);
   for (const fine of [
     'const heading = on ? phrase(\'Additional related rulings\') : phrase(\'Related rulings\')',
     'const packs = [{ value: \'silhouette\', display: phrase(\'Silhouettes\') }]',
     'const name = this.words(\'Most eggs\') + this.translate.transform(\'Fewest eggs\')',
     'import { a } from \'./some file\'\nconst b = card[\'Common name\'] === \'Barn Owl\'\nthrow new Error(\'no such card\')',
     'const el = document.querySelector(\'.card-content .title-border\')',
+    'const STOPWORDS = new Set((\'a an and are\' + \' the their then\').split(\' \'))',
   ])
     assert.deepEqual(code(fine), [], fine);
   assert.deepEqual(readCode('planted.ts', 'const a = phrase(\'Asia\'); const b = this.words(\'Most eggs\')').keys.map(found => found.text),

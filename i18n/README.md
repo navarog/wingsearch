@@ -146,6 +146,7 @@ The rows above are the ones with a note of their own. The sheet goes on: **every
 | `smallegg` to `Birds of New Zealand / Ngā Manu o Aotearoa` | What a screen reader says for the pictures on a bird card: the eggs, the map of continents, the marks of an expansion or a promo pack |
 | `Close` to `{points} {point} on average` | A bonus card's dialog and the row of bonus cards on a bird's page |
 | `{group} hummingbirds` to `{benefit} benefit` | What a screen reader says for the pictures on a hummingbird card |
+| `Rules question? {action\|Find the closest rulings}` to `Rulings on the page of {card}` | The rules question page: the link to it under the search panel, what the page says it does, and what it says about the rulings it found. The rulings themselves and the three example questions stay English |
 | `You just selected a hidden asset pack! 🥚` to `Many thanks in advance!` | Two small dialogs: the one about the picture packs, and the one that asks for help with the translations |
 | `flocking` to `Highest food cost` | The search and the filter panel: the labels, the hints under the fields, the tooltips, and what a screen reader says for each button and slider |
 | `Filter out all bonuses` to `Filter birds that can live in a specific habitat` | The counts of cards beside the search field |
