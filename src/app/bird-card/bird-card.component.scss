@@ -154,6 +154,55 @@
             }
     }
 
+    // The printed beak direction on a card that shows a plate. It sits in the strip under the
+    // picture, beside the eggs and not under them: a bird with five or six eggs fills the column,
+    // and in the grid a fourth item below them ran into the power band. The strip is always free:
+    // every plate is laid out inside one box of the card canvas, which the card paints down to
+    // 62.3% of its height, and this row ends at 69.7%. Two icons (a bird facing both ways, or
+    // neither) sit side by side, so the marker is one icon tall on every card.
+    .left-column {
+        position: relative;
+    }
+
+    .beak.printed {
+        position: absolute;
+        left: 115%;
+        bottom: 0.8cqh;
+        display: flex;
+        font-size: 4.6cqh;
+        line-height: 1;
+
+        ::ng-deep picture {
+            flex: 0 0 auto;
+            display: block;
+        }
+
+        ::ng-deep img {
+            display: block;
+            height: 1em;
+            bottom: 0;
+        }
+    }
+
+    // A bird that faces neither way: both icons, faded, with a stroke through them. The stroke is
+    // not faded with them and is at least 2px thick: in the grid a thin, faded one could not be
+    // seen, and two beak icons without it read as "both ways", the opposite of what is meant.
+    .beak.neither {
+        ::ng-deep img {
+            opacity: 0.45;
+        }
+
+        &::after {
+            content: '';
+            position: absolute;
+            left: -8%;
+            right: -8%;
+            top: 42%;
+            border-top: max(0.8cqh, 2px) solid #4a4139;
+            transform: rotate(-25deg);
+        }
+    }
+
     .right-column {
         height: 90%;
         width: 18%;

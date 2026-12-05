@@ -76,6 +76,19 @@ and the two specs in `src/app/ruling-finder/` render that page's template and dr
 A spec that builds `SearchComponent`,
 `AppEffects` or `ViewAddressService` must provide `ADDRESS_BAR` (`FakeAddressBar` in `src/app/view-address.fake.ts`),
 or it writes to the address of the page the specs run in.
+`src/app/plates/plates.spec.ts` and `src/app/store/asset-packs.spec.ts` cover the historical plates:
+that a card's page has a plate only for a visitor who has chosen them and that nothing is fetched otherwise,
+the plate's place and the room of its credit held until the credit is there,
+the credit under the page's plate (the line that names who a scan comes from and its source,
+with and without a holder,
+in a language's own order,
+and after a late language file;
+the sentence about the beak on a bird's page and not on a hummingbird's),
+the credits list,
+the printed beak direction on a card that shows a plate,
+and that a card subscribes to the chosen pack once;
+`search.component.spec.ts` covers the "Bird display" select that offers them,
+and `src/app/search/asset-pack-dialog/asset-pack-dialog.component.spec.ts` the note that opens when a pack is chosen there.
 
 These specs deliberately **pin current behaviour, including where it is wrong**.
 Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change.
@@ -115,7 +128,30 @@ a card's page or the card data (see "What the service worker keeps for a visit w
 `test/card-page.test.mjs` holds two things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
 with the fold's line translated in all eleven and the tiles handing over no word of their own,
-and no group the worker fetches by itself reaches a plate or the plates' credits (see "A bird's page").
+and no group the worker fetches by itself reaches a plate or the plates' credits,
+and the plates' pictures are kept as a data group and not as hashed files (see "A bird's page").
+`test/plates.test.mjs` holds the historical plates together (see "The historical plates"):
+pictures,
+records,
+credits and index agree in both directions and by hash,
+the credits are what the records give,
+every record names its two rows of the fetch table and the table has no row it cannot account for,
+what a credit shows is in the words its record quotes,
+a person whom a record's own quotes name as the maker of the picture,
+with life dates,
+is counted in its ground,
+a plate that is held back has a reason and no picture,
+what was kept of the first import is unchanged,
+no plate the review dropped is shipped,
+the numbers the folder's README and this file give for the pack are the records',
+and the feature's strings are in every language file.
+It also runs `scripts/plates/import-plates.py`,
+which is the rule:
+on the committed record,
+on records changed so that each rule in turn is broken (the message has to name the field),
+on a plate that is held back by one line and brought back by taking the line out,
+and on a made-up plate from a book in a library with a picture made by the test.
+With `PLATES_FETCHED=<folder>` it runs `scripts/plates/check-fetched.py` on a folder that holds the fetched files.
 
 The public build holds nothing of the AI-made picture pack, and these tests keep it so (see "The AI-made pack is for a local build only").
 `test/ai-pack.test.mjs` reads the source:
@@ -171,7 +207,32 @@ and the view in the address (a reload,
 a copied address in a second browser,
 Back and Forward through filters,
 a card over a filtered list,
-and nothing of the view or of a rules question in any request to an analytics host).
+and nothing of the view or of a rules question in any request to an analytics host),
+and the historical plates (with nothing chosen,
+or another pack chosen:
+no plate on a card or on its page and no credits file requested;
+chosen in the "Bird display" list,
+in two languages:
+the plate on a bird that has one and,
+on its page,
+the plate whole with its credit under it,
+with the library the scan comes from named before the source where the scan's page names one,
+the silhouette and a page without a plate for a bird that has no plate or whose plate is held back,
+and the pack's note with its count and its way to the credits list,
+which names where each scan comes from in the same words;
+the select's names and the credit's words following the language when it is changed in the panel or its file arrives after they are drawn;
+the select's closed field showing each pack's name whole at 1280,
+390 and 320px;
+nothing in the page moving when the credit arrives after the page is drawn,
+at six widths,
+and the room held for it being enough for the longest credits in every language;
+on a phone the page's plate put in only when its place comes into view,
+with one request for its file,
+the card's,
+and the longest credits inside the page at 390 and 320px;
+a library named with the citation it asks for;
+and a made-up plate from a book in a library,
+whose credit names the library that scanned it and that source).
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
@@ -181,13 +242,17 @@ that the species links are one line at every width,
 when the bar names the card,
 the keyboard,
 the ways back to the list,
-and that no plate is asked for.
+and that a visitor who has not chosen the historical plates gets no plate on the page and that none is asked for.
 `e2e/card-page-scrollbar.spec.ts` is the one spec that runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
 `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
 of the cards with the longest strings in each other language and of the cards with the widest values at more widths between 320px and 1920px,
 and fails on anything that reaches sideways past its box,
 a broken picture,
-an empty heading or a heading with nothing under it.
+an empty heading or a heading with nothing under it;
+then,
+with the historical plates chosen,
+the page of every card that has one,
+which also holds each plate to its shape and each credit to the room the page keeps for it.
 Every test also fails on an uncaught error,
 a console error,
 a failed request for the site's own files,
@@ -464,6 +529,12 @@ Things that hold this together:
     which used to drop them to its 7px minimum whenever Jost was loaded;
     48 of the 61 bonus pictures showed that.
     `card-previews.test.mjs` now requires the longest bonus card's smallest text to be at least 11px.
+  - **The pictures show the silhouettes whatever the site's default bird pictures are.**
+    The renderer sets the `assetPack` cookie to `silhouette` itself and fails if a card asks for an art pack.
+    Without that,
+    changing `DEFAULT_ASSET_PACK` (see "The historical plates") would redraw every preview of a bird that has a plate;
+    tried with the default set to plates,
+    all 808 came out byte for byte the same.
   - 808 pictures take ~33 s with four pages on four cores.
     **English only**,
     like the pages:
@@ -897,6 +968,25 @@ There is no compile-time locale build.
   then run `scripts/transform/sync-i18n-sheets.py`,
   which propagates it into every language's `Other` sheet (before that existed, ten of the eleven were nine rows behind the template and no translator had ever been shown them).
   (One existing key, `of cards`, contains a non-breaking space; the pipe normalizes NBSP and friends to plain spaces when it builds its lookup, so don't "fix" the spreadsheet.)
+
+  **The pipe is pure.**
+  `| translate` in a template runs once for a string and not again when the language file arrives or the language is changed.
+  Text that can be on screen at such a moment has to read its words through a component method that calls `transform()`, which follows the pipe's signal.
+  The cookie banner, the footer's "Cookie settings" and a bird card's power title do.
+  So do the names of the "Bird display" select (`SearchComponent.assetPackName()`) and the credit under a page's plate (`PagePlateComponent.words()`),
+  which went through the pipe at first:
+  the select kept "Historical plates" after a change to German,
+  and the credit kept its English words under a German card whenever the credits file was there before the language file.
+  The strings that have a translation and still go through the pipe are those of the plates' pack note and credits list (all but the list's line that names where a scan comes from and its source,
+  which has a `words()` of its own),
+  which are drawn after a click,
+  in front of everything else,
+  and a bonus card's `(x% of cards)`.
+  In the list and in a dialog's carousel it follows the language, because a language change makes new card objects and those cards are drawn anew.
+  **In the dialog of a bonus card's own address it does not**:
+  the dialog is drawn before the language file is there and its card component is kept,
+  so a visitor who reads the site in German gets the German card with `of cards` in English (measured on a local build, in every run; not fixed).
+  Every other string that goes through `| translate` has no translation in any language file today, so nothing shows there yet; when one of them is translated, look at where it is drawn.
 - Card text embeds icon markers like `[forest]`, `[wetland]`, `[card]`; `IconizePipe` expands them into `<picture>` elements pointing at `assets/icons/png/<name>.webp`, with `dark`/`glow` variant maps.
   (The directory really is called `icons/png` and holds `.webp` files — see "The app serves WebP only" below.)
   Translators must preserve these markers — see [i18n/README.md](i18n/README.md) for the full icon table and sheet-by-sheet field docs.
@@ -1091,28 +1181,48 @@ A bonus card keeps its dialog.
 - **Its words go through `words()`, never `| translate`.**
   The pipe is pure and is not run again when the language file arrives, which on a card's own address is after the page is drawn.
   Every string the page hands over is a row of the `Other` sheet (`test/card-page.test.mjs` reads the templates and fails otherwise;
-  the words of a plate's credit are the one exception,
+  the words of a plate's credit are the plates' own rows,
   see the plate below).
   The headings the dialog always had in English ("Appendix entry", "Official rulings", "Compatible bonus cards") are still English.
 - **The plate is one question**: `PagePlates.plateOf(id)` ([src/app/page-plate/](src/app/page-plate/)) answers with a picture and its credit, or `null`.
-  Which cards have one is the `plates` entry of `extra-assets.json`,
+  **It follows the "Bird display" choice**:
+  the answer is `null` for every card,
+  with nothing requested,
+  unless the visitor has chosen the historical plates (`pageShowsPlate()` in `asset-packs.ts` is the one place that decides it; see "The historical plates").
+  Which cards have a plate is the `plates` entry of `extra-assets.json`,
   the pictures are `assets/cards/birds-plates/<id>.webp` and the credits `assets/data/plates.json`,
-  fetched when the first card with a plate is opened.
-  **The site has no plate yet**: there is no such entry, so the answer is `null` for every card at once, nothing is requested, the part is left out and the sheet is two columns (1152px at most).
-  With a plate the sheet has a third column for it (1376px at most) from 1200px, and below that the plate stands at the end of the page.
-  `app-page-plate` holds the picture's place at the plate's shape (446:684) and puts the `<img>` in only when that place comes into view, so a visitor who does not scroll to it does not download it.
-  It never looks at the "Bird display" choice: the plate is part of the page, not the card's art.
-  A picture without a credit is not shown.
-  The credit under it is the artist,
-  the work and the year,
-  `Source:` with the source's name as the link to the scan's page,
-  the ground on which the plate is in the public domain (`GROUND_TEXT`),
-  and the other species on the plate.
-  Those words (`Source`, `Also on the plate`, the four grounds) are not rows this page added: they are the plates' own, and arrive with them.
-  `test/card-page.test.mjs` asks for them in every language from the day `extra-assets.json` has a `plates` entry.
-  No `prefetch` group of `ngsw-config.json` may reach a plate or the credits;
-  `test/card-page.test.mjs` holds that on the addresses,
-  and the specs use a stand-in pack of two plates through the `PLATE_PACK` token.
+  fetched when the first plate is shown (`PlatesService`, which the credits list reads too).
+  Without a plate the part is left out and the sheet is two columns (1152px at most).
+  With one the sheet has a third column for it (1376px at most) from 1200px, and below that the plate stands at the end of the page.
+  - **The answer comes in two steps, so that nothing moves.**
+    At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
+    `app-page-plate` holds the picture's place at the plate's shape (446:684) and puts the `<img>` in only when the credit is there and that place comes into view:
+    a picture is never shown without its credit.
+    The file is the one the card above is painted with,
+    so while the page's plate follows the choice it is downloaded for the card either way;
+    putting the `<img>` in late would save a download only on a page that showed a plate to a visitor whose cards show silhouettes.
+  - **Where the plate has a column of its own, the room of its credit is held too** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`).
+    That column is often the tallest of the three (in English on 245 of the 357 cards at 1200px),
+    and the credit arrives after the page is drawn,
+    so without the room the bonus cards and the rulings under the first rows moved down when it came.
+    The room is the height of the longest credit in any language:
+    244px in the 270px column (1200 to 1423px) and 223px in the 320px one,
+    and 142 and 123px on a hummingbird's page,
+    whose credit has no sentence about a beak.
+    A usual credit is 40 to 60px shorter, and that much paper stays empty under it.
+    `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
+    Below 1200px the plate is the last part of the page and no room is held.
+  - **The credit under the picture** is the artist,
+    the work and the year;
+    one line for where the scan is from (`Scan:` with the holder the scan's page names, then the source, or `Source:` alone; the source's name is the link to the scan's page);
+    the ground on which the plate is in the public domain (`GROUND_TEXT`);
+    the other species on the plate;
+    on a bird's page the sentence that the plate may face the other way than the printed card;
+    and a "Plate credits" button to the list of every credit.
+    `src/app/plates/plates.service.ts` is the one home of the credit's type and of these helpers, for the page and for the list.
+  - No `prefetch` group of `ngsw-config.json` may reach a plate or the credits,
+    and the pictures are a `freshness` data group and not hashed files (`test/card-page.test.mjs` holds both on the addresses; see "The historical plates" for why).
+    The specs use a stand-in pack of two plates through the `PLATE_PACK` token.
 - **Under the card is where a line is added.**
   `.card-wrapper` holds `.card-content` (the card) and then `<app-species-links>`;
   a line of another kind goes between the two,
@@ -1836,16 +1946,40 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
 ### Asset packs (hidden feature)
 
 Default art is `silhouette` (`assets/cards/birds/<id>.webp`).
-The public site has one alternative pack,
-Robbie's hand-drawn birds in `assets/cards/birds-robbie/`;
+The public site has two alternative packs:
+Robbie's hand-drawn birds in `assets/cards/birds-robbie/` and the historical plates in `assets/cards/birds-plates/` (which have a section of their own below);
 `src/assets/data/extra-assets.json` indexes which ids a pack actually covers,
 and `getBirdSilhouette()` falls back to the silhouette when a pack lacks the id.
-A second pack, `src/assets/cards/birds-diffusion/`, is AI-made and only a local build has it (next section); its index is `src/ai-pack/pictures.json`.
+A third pack, `src/assets/cards/birds-diffusion/`, is AI-made and only a local build has it (next section); its index is `src/ai-pack/pictures.json`.
 Regenerate both indexes with `scripts/images/index-extra-assets.sh` after adding art;
 it rebuilds every pack listed in its `PACKS` from the `.webp` files,
 and writes the packs of its `LOCAL_ONLY` to the second file.
 Until it was fixed it dropped the first file of the listing, which kept the hand-drawn American Redstart (id 10) out of the index, and it knew only `robbie`, so a run would have deleted `diffusion`.
-The pack selector is only rendered when the search box contains exactly `images` (see `search.component.html`).
+The pack selector, the "Bird display" select, is only rendered when the search box contains exactly `images` (see `search.component.html`).
+The search text is kept in the address (see "View in the address"),
+so a page opened or loaded again at `?find=images` draws the select at once,
+before the language file is there,
+which is why its names are read through `assetPackName()` and not `| translate` (see "Internationalization").
+The pack itself is not in the address.
+On the public site it lists Silhouettes, Robbie's birds and Historical plates, in that order; a pack that only a local build has comes after them.
+Choosing any but the silhouettes opens `AssetPackDialogComponent`, which says what the pack is and, for every pack, that it is not the game's art.
+The field is 144px wide (`.assetPack-wrapper`), which shows the longest name there is whole ("Historische Bildtafeln", 131px); at 94px it cut every name but "Silhouettes" short.
+Up to 460px of screen it takes what the row has left beside the Fan Art toggle (`flex: 1 1 94px`),
+which on a 320px screen is 95px:
+there a container query lets the name go on two lines,
+the second in the room of the field's empty hint line,
+so the field's box in the row is as tall as with a short name and nothing beside or under it moves.
+`e2e/plates.spec.ts` holds each pack's name,
+in every language that has one,
+to being whole at 1280,
+390 and 320px,
+the Fan Art toggle,
+Reset and the panel to standing where they stand with "Silhouettes" chosen,
+and the field's box at 320px to being as tall as at 390px,
+where the name has one line.
+
+`src/app/store/asset-packs.ts` is the one place that knows where a card's art is (`cardArtUrl`) and which pack a visitor gets before choosing (`DEFAULT_ASSET_PACK`).
+`SearchComponent` deletes the `assetPack` cookie rather than writing it when the choice equals the default, so the cookie only ever records a deliberate other choice.
 
 ### The AI-made pack is for a local build only
 
@@ -1910,14 +2044,264 @@ What keeps them out of the site, and in a local build:
   The caches of the version before, with the pictures it had kept, are deleted the next time the worker starts.
   A visitor who never chose the pack sees no difference at any point.
 
+### The historical plates
+
+One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
+357 public-domain plates from old bird books (334 birds, 23 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+11.2 MB,
+listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records).
+Another 46 plates have a record and are held back ("A plate can be held back" below).
+Chosen,
+a bird that has a plate is painted with it in the list and on its card,
+and the bird's page shows the plate whole with its credit under it;
+every other card keeps its silhouette and its page has no plate.
+With the silhouettes or another pack chosen, nothing of the pack is requested and no page has a plate.
+While the pack was being built it had a switch of its own in the filter panel.
+That is gone, and the panel is the one the site had before the plates.
+The credits' service and the credits list are in [src/app/plates/](src/app/plates/),
+the plate of a card's page in [src/app/page-plate/](src/app/page-plate/) (see "A bird's page"),
+tooling in [scripts/plates/](scripts/plates/README.md).
+
+- **It is the `assetPack` state, not a new one.**
+  Choosing "Historical plates" sets `assetPack` to `plates` through the same action and cookie as the other packs, and choosing "Silhouettes" sets it back.
+  It is a display option, not a filter: it is not in `SearchQuery`, Reset leaves it alone, and it changes no result.
+  Like every preference it is only stored once the cookie banner has been answered, either way; until then the choice lasts as long as the page does.
+- **Off by default,** by `DEFAULT_ASSET_PACK`.
+  Turning it on for everyone is that one constant;
+  the cookie logic and the link previews (pinned to the silhouettes in `card-previews.mjs`) already allow for it,
+  `asset-packs.spec.ts`,
+  `search.component.spec.ts` and the first test of `e2e/plates.spec.ts` are the ones that would need to say so.
+- **The page's plate follows the same choice.**
+  The page of a card was built to show a plate to every visitor, whatever pictures they had chosen for the cards.
+  With the pack's data that would have put a plate on the page of 357 cards for everyone and fetched the credits file on the first of them, while the pack is hidden and off by default everywhere else.
+  So `PagePlates.plateOf()` asks `pageShowsPlate(assetPack)` (in `asset-packs.ts`): a plate on the page for a visitor who has chosen the plates, and for nobody else.
+  The other way,
+  a plate on every card's page whatever the choice,
+  is that one function answering `true`;
+  the pack's note,
+  the first tests of `e2e/plates.spec.ts` and `e2e/card-page.spec.ts` and the specs of `PagePlates` would then need to say so,
+  and so would the link previews:
+  their renderer sets the silhouettes and fails on any request for an art pack while a card is drawn,
+  which the page's request for its plate is (tried: `build-pages` stops at the first card with a plate, "a preview was drawn with an art pack").
+- **The pack's note.**
+  For the plates,
+  `AssetPackDialogComponent` says what the pictures are,
+  that a bird's page shows its plate whole with the credit under it,
+  how many birds have one and that the others keep their silhouette,
+  and has a "Plate credits" button to the full list.
+  The two numbers are counted, from `extra-assets.json` and the cards in the store, and not typed.
+  The sentence is one translatable string with `{plates}` and `{birds}` where the numbers go,
+  so that a language can put them in its own order;
+  `test/plates.test.mjs` fails on a translation that loses one.
+  The other packs' texts and the dialog's title are as they were.
+- **The credit is under the plate on the bird's page.**
+  `assets/data/plates.json` (109 kB, 9 kB gzipped) is not in the bundle.
+  `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
+  The credit is the caption of `app-page-plate` (see "A bird's page"):
+  artist · work · year (41 of the 357 show no work:
+  one is shown only where the record quotes a fetched page for the title,
+  and the pack makes no title out of a page's citation of a book or a journal,
+  which is all most of the 41 have),
+  one line for where the scan is from,
+  the ground in words,
+  any second species on the plate,
+  on a bird's page the sentence about the beak,
+  and a "Plate credits" button to the list.
+  It is not on the tiles of the list, and not on the card.
+  **The pack had an info button under the card for this** (`app-plate-credit`, a credit that opened over the card) while a card opened in a dialog;
+  the page has room for the credit in plain sight,
+  so the button,
+  its icon in the icon font and its string are gone,
+  and the credit has one place.
+  `PlateCreditsDialogComponent` is the list, every plate with the same things and the link, generated from the manifest; the button in the pack's note opens it too.
+  Above its rows the list says what the pictures are, where the scans come from and how they were fetched, and why a plate can be held back; `test/plates.test.mjs` holds the pack to those sentences.
+  - **Where the scan comes from.**
+    Where the page of a scan names the library,
+    museum or other holder the scan comes from (`scan` in `plates.json`, 141 of the 357),
+    the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
+    where it names nobody,
+    "Source: Wikimedia Commons".
+    Either way it is one line, and the source's name is the link to the scan's own page, in a new tab.
+    Most of the fifteen names are libraries and museums; two are not (a website about birds on two plates, an auction house on one), which is why the list says "or other holder".
+    The name is the one the page writes, so the French national library's digital library is "Gallica Digital Library" on two plates and "Bibliothèque nationale de France" on a third.
+    "via" is a translatable string with `{institution}` and `{source}` where the names go (`SCAN_VIA`, `scanWords()` in `plates.service.ts`),
+    because the link stands in the middle of the sentence in some languages;
+    a translation that has lost one of the two places is not used.
+    The library that asks to be cited with a shelf mark (card 692) is named that way: its record has the citation, and the credit prints it in the place of the name.
+  - **On a phone** the plate and its credit are the last part of the page, as wide as the page less its margins (358px on a 390px screen, 288px on a 320px one).
+    `e2e/plates.spec.ts` opens the longest credits in Polish,
+    Dutch,
+    Japanese and Spanish at 390 and 320px and requires every line inside the credit,
+    the credit under the plate and inside the page,
+    and nothing over the link.
+    The link can run over two lines after a library's name, so a check that nothing lies over it has to look at each line's box and not at the middle of the box around both.
+  - **The words** are read through the component's `words()`,
+    not `| translate`:
+    a card's own address opens the page at once,
+    and the credits file is smaller than a language file,
+    so it can be there first.
+    The pack's note and the credits list are drawn after a click,
+    in front of everything else,
+    and keep the pipe,
+    except for the list's line that names where the scan comes from and the source,
+    which goes through a `words()` of its own so that it reads as the credit's does.
+- **Beak direction.**
+  A plate is shown as it was drawn and is never flipped.
+  Which way a plate faces is only known from the survey's automatic reading (`plateFaces` in `scripts/plates/records.json`),
+  which nobody checked by hand:
+  it calls 110 of the 357 opposite to the printed card and 106 unclear,
+  the survey itself calls these calls noisy,
+  and a look at 56 plates found at least 4 read the wrong way,
+  in both directions.
+  The beak filter and the bonus cards count the printed direction.
+  So every card that shows a plate,
+  whatever the reading says,
+  also shows the printed direction as a beak icon under the picture,
+  beside the eggs (`.beak.printed`; both icons, struck through, for a bird that faces neither way),
+  in the grid and on the card of the bird's page,
+  and the credit under the page's plate says so in words.
+  It is not under the eggs,
+  where the beak icon of a card on its page goes when it shows no plate:
+  a bird with five or six eggs fills that column,
+  and in the grid the marker ran 6px into the power band on the plates of such birds (40 when it was measured).
+  The strip it stands in is free on every plate because the survey lays each one out in the same box of the card canvas,
+  which the card paints down to 62.3% of its height while the row ends at 69.7%;
+  a plate drawn outside that box would run under the marker.
+  `Beak direction` and the beak filter are untouched.
+  The other treatment,
+  leaving such plates out,
+  was an option of the first import and was not used:
+  because it goes by that unchecked reading it would drop some plates that agree with the card and keep some that do not.
+- **A plate is a picture and a record, and the import is the rule.**
+  `scripts/plates/records.json` holds one record per plate:
+  the credit (artist, work, date),
+  the source's name and the address of its page,
+  the address of the scan's page and who the scan comes from,
+  the two files the plate was fetched as (`fetched`),
+  the ground on which the plate is in the public domain,
+  what that ground rests on and where it was read (`evidence`),
+  the words of a fetched page for each thing the site shows (`read`),
+  the source's page in its own words (`pageSays`),
+  and the picture's hash.
+  `scripts/plates/import-plates.py` reads the records, the list of plates that are held back, the pictures and the card data, **and nothing else**: no network, no page of any source, no survey folder.
+  It refuses a record that lacks what its ground needs, or that shows a value without the page's words for it, naming the field, and writes `plates.json` and the index.
+  The pack is not "Wikimedia Commons only":
+  a plate from a book in a library passes with the same record (the book's record as the source's page, the leaf as the scan's),
+  and `test/plates.test.mjs` shows it with a made-up one.
+  Only the four public-domain grounds are accepted;
+  a record with a `licence` in the place of a `ground` is refused,
+  and so is a plate whose page states a licence that asks for credit beside its public-domain mark.
+  Listing a licence in the script's `ALLOWED_LICENCES` is not what allowing one takes:
+  the site has words for the four grounds only,
+  so a plate under a licence first needs its author,
+  the licence's name and link and "adapted" in the credit,
+  in the list and in every language (the folder's README has the list).
+  The 403 plates that have a record were picked by the plate survey (a separate folder, not in this repository);
+  what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
+  `scripts/plates/decisions.json` is the hand review of those plates (51 left out for good,
+  each with its reason;
+  corrected credits;
+  who each scan's Artist field names and where each year of death was read),
+  and the list of plates that are held back;
+  the import reads that list and nothing else of the file,
+  the test holds the records to the rest.
+- **Every value a credit shows is quoted from a fetched file.**
+  The pictures' renditions and their file pages were fetched on 4 December 2026,
+  each once (the pictures themselves were cut on 3 December from an earlier fetch of the same bytes, which the folder's README says and each record's hashes hold),
+  and `scripts/plates/fetched.tsv` lists every file with its address,
+  the time,
+  its size and its SHA-256,
+  the pages of people and books a record quotes included.
+  A record names its two rows and quotes, under `read`, the page's words for the artist, the work, the date, each year of death and where the scan comes from.
+  What no fetched page states is not shown:
+  no work,
+  "before" the artist's year of death where the page's date is a catalogue's bracket,
+  no name for where a scan comes from where the page gives only an address.
+  `scripts/plates/check-fetched.py <folder>` finds every row's file and every quoted passage in a folder that holds the fetched files (they are not in the repository),
+  and with `PLATES_FETCHED=<folder>` the data test runs it.
+  **A new record needs both**: the rows and the quotes; the import refuses it otherwise.
+- **A plate can be held back.**
+  It keeps its record, and one line under `held` in `decisions.json` names it with the reason and the page's words the reason rests on.
+  The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
+  Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
+  46 are held back:
+  8 whose file was changed after the scan was made (the page says so: in its file history for seven, in its "Other versions" field for card 303),
+  1 whose file carries a copyright notice,
+  36 whose page states CC BY or CC BY-SA,
+  and 1 whose page says that the plate shows another bird than the card's (the Emu's, card 286: a plate of the King Island emu).
+  On the site a bird whose plate is held back is a bird without a plate.
+- **The grounds say what must be true, the record says where it was read.**
+  `artist`: everyone the source names as an artist died more than 100 years ago (1925 or earlier), not only the artist the credit prints.
+  **What is accounted for is the page's Artist field**,
+  and beyond it whoever the hand review names:
+  a person named elsewhere on the page (the engravers in the Date field of card 4, the author of the book in the Description of card 310) is not counted by the record itself.
+  One such person mattered:
+  the Toco Toucan's page (card 692) names John Gould in its Artist field and says in its Description that the illustration is by Edward Lear,
+  so the review credits Lear and counts both.
+  `test/plates.test.mjs` now fails on a record whose own quotes name a maker of the picture,
+  with life dates,
+  who is not counted;
+  it reads only what a record quotes,
+  so a page that names an illustrator in words no record quotes is still for a reader to find.
+  `evidence.names` says how the names are accounted for:
+  `one` (the source names one artist),
+  `linked` (its page links every name to life dates, kept in `pageSays.people`) or `review` (someone looked; `evidence.read` says where that is written, for the survey's plates `decisions.json`).
+  `before-1870` and `old-publication` need the year and the source's own statement that the author died more than 100,
+  or 70,
+  years ago (a `PD-old-100` or `PD-old` tag on Commons, a sentence elsewhere);
+  `us-before-1929` needs the year and `publishedIn`.
+  Where a named person's death year is stated by no fetched page, the plate goes by its publication date (`old-publication`) or is left out.
+  Card ids are positional, so a regenerated `master.json` that shifts them fails the test and makes the import refuse.
+- **Nothing asks Wikimedia for anything.**
+  The pictures are the site's own files and the credit is a plain link.
+  No script, test or build step makes a request to a Wikimedia host, and `e2e/plates.spec.ts` fails if the page does.
+- **Offline.**
+  The plates are excluded from the service worker's asset group:
+  listed there they add a hash line each to `ngsw.json`,
+  which every visitor's worker downloads (272 kB against 208 kB, measured when the pack had 414 plates).
+  They are a `freshness` data group instead, cached as they are seen (up to 800 entries, 180 days) and served from that cache when the network has not answered within 4 s.
+- **The strings** are in `scripts/plates/strings.json`.
+  `scripts/plates/add-strings.py` adds the missing ones to the template's `Other` sheet,
+  runs `sync-i18n-sheets.py`,
+  writes the translations that `strings.json` brings into the workbooks' empty cells (it never changes a cell that has a text) and regenerates the language files;
+  it can be run again on a newer `master`.
+  Every string of the pack (the option's name,
+  the two sentences of the pack's note,
+  "Plate credits",
+  "Scan",
+  the line that names where the scan comes from and the source,
+  "Source",
+  "Also on the plate",
+  the sentence about the beak,
+  the credits list's three paragraphs and the four grounds) is translated in German,
+  Danish,
+  Spanish,
+  French,
+  Japanese,
+  Dutch,
+  Polish,
+  Portuguese and Ukrainian,
+  except where the word is the same as the English one ("Scan" in German and Dutch, "via" in four languages);
+  no native speaker has read those translations.
+  Lithuanian and Turkish show them in English.
+  Names of artists, works, libraries and sources are not translated.
+  A string that is reworded leaves the workbooks only by taking them as `master` has them and running the script again, which is how the pack's note was changed.
+  `test/plates.test.mjs` fails if one of the old switch's two strings comes back into a language file.
+
 ## Data pipeline
 
-`scripts/` is maintainer tooling in three groups — `transform/` (spreadsheets → JSON),
+`scripts/` is maintainer tooling in groups — `transform/` (spreadsheets → JSON),
 `rulings/` (the official-rulings pipeline),
-`images/` (card art) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
-**None of it runs during a build or in CI** (one exception:
-`extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index;
-it writes nothing in the tree);
+`species/` (the species links),
+`images/` (card art),
+`plates/` (the historical plates pack) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
+**None of it runs during a build or in CI** (the exceptions are data tests that run a script to hold it to something,
+and write nothing in the tree:
+`extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index,
+`species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request,
+and `plates.test.mjs` runs `plates/import-plates.py`,
+plain Python with no package to install,
+on the committed record and on changed copies in a temp folder);
 the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app,
 with one addition:
 the two scripts in `fonts/` make three font files,
