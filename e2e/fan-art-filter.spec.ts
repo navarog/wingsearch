@@ -178,7 +178,9 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     // A bird's page still says what the Fan Art card is like: that is not the filter.
     await expect(page.getByRole('dialog').locator('.fan-art')).toHaveCount(1)
 
-    await page.getByRole('dialog').getByRole('button', { name: 'Close' }).click()
+    const close = page.getByRole('dialog').getByRole('button', { name: 'Close' })
+    await expect(close).toHaveCount(1)
+    await close.click()
     await settled(page, '?nest=platform')
     expect(await list(page)).toEqual(platform)
   })
@@ -195,7 +197,9 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await page.evaluate(() => history.pushState(null, '', './?find=heron&fanart=on'))
     await page.evaluate(() => history.pushState(null, '', './?fanart=on'))
     await openFilters(page)
-    await page.getByRole('img', { name: 'Toggle bowl', exact: true }).click()
+    const bowl = page.getByRole('img', { name: 'Toggle bowl', exact: true })
+    await expect(bowl).toHaveCount(1)
+    await bowl.click()
     await expect.poll(() => address(page)).toMatch(/^\?nest=/)
     const afterwards = address(page)
     const narrowed = await list(page)
@@ -271,6 +275,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     expect(await figures(page)).toEqual(without.figures)
 
     await openFilters(page)
+    await expect(reset(page)).toHaveCount(1)
     await reset(page).click()
     await settled(page, '')
     await expect.poll(() => figures(page)).toEqual(plain.figures)
@@ -282,7 +287,8 @@ test.describe('hidden, the Fan Art Pack filter', () => {
   // first visit the cookie question is under the panel: each control of the panel's foot still
   // takes a press at its middle, at the two usual sizes and at a width between them.
   for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
-    test(`leaves the foot of the open panel to its own presses on a first visit, at ${width}x${height}`, async ({ page, context, isMobile }) => {
+    const size = `${width}x${height}`
+    test(`leaves the foot of the open panel to its own presses on a first visit, at ${size}`, async ({ page, context, isMobile }) => {
       test.skip(isMobile !== (width < 600), 'a phone\'s widths in the phone project, the desktop\'s in the desktop project')
       await context.clearCookies()
       await page.setViewportSize({ width, height })
@@ -341,6 +347,7 @@ test.describe('shown, the Fan Art Pack filter', () => {
   test('narrows the list to those birds, says so in the address, and Reset clears it', async ({ page }) => {
     const plain = await shownAt(page, '')
     await openFilters(page)
+    await expect(fanArtSwitch(page)).toHaveCount(1)
     await fanArtSwitch(page).click()
     await settled(page, '?fanart=on')
     await expect(fanArtSwitch(page)).toHaveAttribute('aria-pressed', 'true')
@@ -350,12 +357,13 @@ test.describe('shown, the Fan Art Pack filter', () => {
     // Bonus cards pass, hummingbirds do not, and the birds are the pack's 255.
     expect(narrowed.slice(0, 3)).toEqual([plain.figures[0], '0', '255'])
 
-    // A link opens the same, and Back undoes the switch.
+    // A link opens the same, and Reset clears the filter.
     await page.reload()
     await settled(page, '?fanart=on')
     expect(await figures(page)).toEqual(narrowed)
     await openFilters(page)
     await expect(fanArtSwitch(page)).toHaveAttribute('aria-pressed', 'true')
+    await expect(reset(page)).toHaveCount(1)
     await reset(page).click()
     await settled(page, '')
     await expect.poll(() => figures(page)).toEqual(plain.figures)
