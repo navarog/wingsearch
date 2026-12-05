@@ -583,7 +583,9 @@ function assertComesBack(name, text, width) {
 }
 
 for (const file of FILES) {
-  test(`${file}: wrapped at a width, the text comes back to the same lines`, () => {
+  test(`${file}: wrapped at a width, the text comes back to the same lines`, t => {
+    // A file the script refuses fails the first test, which says why, and that test only.
+    if (refusal(file, read(file))) return t.skip('the script refuses the file: see the test that holds it to its form')
     const text = sentenceLines(read(file))
     for (const width of [100, 72, 40]) assertComesBack(file, text, width)
   })
