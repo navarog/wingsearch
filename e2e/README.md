@@ -220,7 +220,12 @@ leaves the other, searches the removed words as plain text and moves the focus; 
 one from the keyboard; and that a search which already finds cards gets no chips. Two tests are
 about where the row stands: on the wide screen the first row of cards is where it was before the
 chips appeared, on the phone it is below them; and twelve chips under the open filter panel, which
-need 140px where the panel leaves 100px, end above the cards instead of on them. One removes the
+need 140px where the panel leaves 100px, end above the cards instead of on them. Two more are the
+row beside the link to the rules question page, for a visitor who has answered the banner, at the
+project's size and at 900px wide: with the panel closed the link is under the row, and from 850px
+neither it nor the first card moves when chips appear; with the panel open twelve chips push the
+link and the cards down and the link stays 12px under the row; in both, every chip and the link
+take a press at the middle and just inside each end. One removes the
 last chip with a tap on the phone and with the mouse on the wide screen: the mouse leaves the focus
 in the search box, the tap does not, because a phone opens its keyboard for a focused text box.
 
@@ -250,23 +255,28 @@ of the banner's two buttons would hit; the row and the banner may share no room,
 note may reach out of the row or of the window. Then it removes the last of six chips with a real
 click on its cross and answers the banner. A second test does the same with the filter panel
 open, each point scrolled to the lower edge of the window, and a third (from 850px) holds the
-banner and the first card to where they were before the first chip appeared. The banner has to be
+banner, the rules link and the first card to where they were before the first chip appeared. A
+fourth is the link to the rules question page, which on a first visit follows the form instead of
+standing in the foot of its room: with each of those sentences and one of sixteen chips, and then
+with the panel open, it has to start below the row and below the banner, above the list, and take
+a press at its middle and just inside each end. The banner has to be
 whole inside the window as well: its buttons are at its left, and a row that kept its width would
 push its right half out while the buttons stayed in reach.
 
 [question-leaves.spec.ts](question-leaves.spec.ts) is the moment the banner leaves the search
 form: Accept, Decline, and the footer's "Cookie settings" before an answer, after which it floats
-in the corner. From 850px wide the room under the closed panel is then taller than the banner
-was, so the list starts lower, and it has to get there in one step. For one build it slid there:
-the cards jumped up to the panel and came down again over 225 ms. The tests read where the list
-starts in every frame from the click until it has stood still for thirty frames, with nothing
-typed and with a sentence of six chips, at 1280x800, 1024x768 and 1920x1080 (in the desktop
-project) and once on the phone. Every frame has to show the list where it was or where it rests,
-never above where it was on a wide window, with nothing animating on the row of chips; at rest it
-is 300px under the closed panel, and where a visitor who has answered finds it after a reload.
-After the footer's link, answering the floating banner must move nothing. On the site before the
-search read sentences the first card went from 552 to 616px at 1280x800, from 549.1 to 613.1 at
-1024x768, from 577.2 to 641.2 at 1920x1080 and from 325 to 104 on the phone, one step each.
+in the corner. From 850px wide the room under the closed panel is then the 300px every other
+visitor has, with the rules link in its foot, and the list has to be at its place in one step. For
+one build it slid there: the cards jumped up to the panel and came down again over 225 ms. The
+tests read where the list starts in every frame from the click until it has stood still for thirty
+frames, with nothing typed and with a sentence of six chips, at 1280x800, 1024x768 and 1920x1080
+(in the desktop project) and once on the phone. Every frame has to show the list where it was or
+where it rests, never above where it was on a wide window, with nothing animating on the row of
+chips; at rest it is 300px under the closed panel, and where a visitor who has answered finds it
+after a reload. After the footer's link, answering the floating banner must move nothing. On the
+site without the row of chips the first card does not move on a wide window (616px at 1280x800,
+613.1 at 1024x768, 641.2 at 1920x1080: the banner and the link under it take what the room takes),
+and on the phone it goes from 373 to 152 in one step.
 
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address. It filters the
 list and reloads; opens the copied address in a second browser profile and compares the figures

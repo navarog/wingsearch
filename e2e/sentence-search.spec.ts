@@ -1,5 +1,5 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
-import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters, pressesMissed } from './fixtures'
 
 // A search read as a sentence (src/app/store/sentence-search.ts) in the real build: the chips under
 // the search box, what they are called, and what removing one does. The second half is the sentence
@@ -107,12 +107,15 @@ test('a row of chips stands in the room under the panel on a wide screen, and ab
   expect(chips.y + chips.height).toBeLessThanOrEqual(after)
 })
 
+// Twelve chips, which find three birds.
+const TWELVE = 'forest birds from the base game with a brown power and a bowl nest that eat seeds and fruit'
+  + ' worth at least 2 points with at least 3 eggs facing left under 40cm that cost at least 1 food and are not predators'
+
 test('chips that need more room than the open filter panel leaves push the cards down', async ({ page }) => {
   await page.goto('./')
   await openFilters(page)
   // Twelve chips are three rows at 700px, 140px in all, and the room under the open panel is 100px.
-  await searchBox(page).fill('forest birds from the base game with a brown power and a bowl nest that eat seeds and fruit'
-    + ' worth at least 2 points with at least 3 eggs facing left under 40cm that cost at least 1 food and are not predators')
+  await searchBox(page).fill(TWELVE)
   await expect(row(page).locator('button')).toHaveCount(12)
   await expect(tiles(page)).toHaveCount(3)
 
@@ -123,6 +126,77 @@ test('chips that need more room than the open filter panel leaves push the cards
     return first.y - (chips.y + chips.height)
   }).toBeGreaterThanOrEqual(0)
 })
+
+// The link to the rules question page shares the room under the panel with the row. For a visitor who
+// has answered the cookie question it is pulled up into the foot of that room, from 850px wide, so the
+// row keeps the foot free: pulled up behind a row that fills the room, the link lay over the last chips
+// (with the panel open the room is 100px, and one row of chips and the link are already more). Tried
+// at the project's size and at a width between 850 and 1100px; chips-first-visit.spec.ts has the same
+// with the question unanswered, where the link follows the form instead.
+for (const size of [null, { width: 900, height: 700 }]) {
+  test.describe(`the row of chips and the rules link, for a visitor who has answered${size ? ', at 900px wide' : ''}`, () => {
+    if (size) test.use({ viewport: size })
+
+    const link = (page: Page) => page.locator('app-ruling-finder-link a')
+    const round = (n: number) => Math.round(n * 10) / 10
+
+    async function answered(page: Page) {
+      await page.goto('./')
+      await expect(tiles(page)).toHaveCount(18)
+      await page.getByRole('region', { name: 'May we count your visit?' }).getByRole('button', { name: 'Decline' }).click()
+      await expect(page.locator('app-consent')).toHaveCount(0)
+      await page.evaluate(() => document.fonts.ready)
+    }
+
+    /** The row, the link and the list one under the other, and every chip and the link taking its own presses. */
+    async function expectOneUnderTheOther(page: Page, chips: number) {
+      const boxes = {
+        row: await row(page).boundingBox(), link: await link(page).boundingBox(), list: await page.locator('app-display').boundingBox(),
+      }
+      expect(boxes.link.y, 'the link starts below the row').toBeGreaterThanOrEqual(boxes.row.y + boxes.row.height)
+      expect(boxes.list.y, 'the list starts below the link').toBeGreaterThanOrEqual(boxes.link.y + boxes.link.height)
+      const pressed = await pressesMissed(page, 'app-understood .understood-chip, app-ruling-finder-link a')
+      expect(pressed.tried, 'the middle and both ends of every chip and of the link').toBe(3 * (chips + 1))
+      expect(pressed.missed, 'presses that would miss').toEqual([])
+      return boxes
+    }
+
+    test('with the panel closed the link is under the row, and from 850px nothing moves when chips appear', async ({ page }) => {
+      await answered(page)
+      const before = { link: await link(page).boundingBox(), card: (await tiles(page).first().boundingBox()).y }
+
+      await searchBox(page).fill(SENTENCE)
+      await expect(row(page).locator('button')).toHaveCount(2)
+      await expect(tiles(page)).toHaveCount(17)
+      await settled(page)
+      const { row: chips, link: after } = await expectOneUnderTheOther(page, 2)
+
+      if (page.viewportSize().width >= 850) {
+        expect(after, 'the link, in the foot of the room').toEqual(before.link)
+        expect((await tiles(page).first().boundingBox()).y, 'where the first card starts').toBe(before.card)
+      } else {
+        // In the flow: the row pushed the link down by its own height.
+        expect(round(after.y - before.link.y), 'how far the link went down').toBe(round(chips.height))
+      }
+    })
+
+    test('with the panel open a row of chips pushes the link and the cards down, the link 12px under the row', async ({ page }) => {
+      await answered(page)
+      await openFilters(page)
+      await searchBox(page).fill(TWELVE)
+      await expect(row(page).locator('button')).toHaveCount(12)
+      await expect(tiles(page)).toHaveCount(3)
+      await settled(page)
+      // The room under the panel changes height over 225ms as the panel does.
+      await expect.poll(() => page.locator('app-understood').evaluate(el => el.getAnimations().length)).toBe(0)
+
+      const { row: chips, link: under } = await expectOneUnderTheOther(page, 12)
+      // The distance the link keeps from what is above it wherever it is in the flow. From 850px it is
+      // the foot the row leaves free, less what the link is pulled up by.
+      expect(round(under.y - (chips.y + chips.height)), 'between the row and the link').toBe(12)
+    })
+  })
+}
 
 test('removing a chip searches its words as plain text and leaves the other chip', async ({ page }) => {
   await page.goto('./')

@@ -77,11 +77,19 @@ app-consent {
 }
 
 // The rules link goes into the foot of that same room (ruling-finder-link.component.scss), but only
-// when it follows the panel directly. On a first visit the question is in the room, and a link pulled
+// when the form holds no question. On a first visit the question is in the room, and a link pulled
 // up behind it would lie over the question's buttons on a screen 850 to about 1000px wide. There it
-// follows the question in the flow, which in English is where it sits after the answer as well.
+// follows the form, and so the question, in the flow, which in English is where it sits after the
+// answer as well.
+// The form has a row of its own in that room (how a sentence was read), so the form is told how much
+// of the room's foot is taken, and keeps the row out of it: the 52px the link is pulled up by, and
+// the 12px the link keeps above it wherever it is in the flow.
 @media screen and (min-width: 850px) {
-    app-search + app-ruling-finder-link {
+    app-search:not(.with-question) {
+        --room-foot: 64px;
+    }
+
+    app-search:not(.with-question) + app-ruling-finder-link {
         margin-top: -52px;
     }
 }

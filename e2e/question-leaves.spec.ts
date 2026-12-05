@@ -2,21 +2,24 @@ import { Page } from '@playwright/test'
 import { test, expect, searchBox, tiles } from './fixtures'
 
 // On a first visit the visit-counting question stands in the search form, and from 850px wide the room
-// under the closed panel is then as tall as the question. It leaves the form when the visitor answers
-// it, and when they open "Cookie settings" in the footer before answering (it then floats in the corner
-// of the window). From that moment the room is the 300px every other visitor has, which is more than
-// the question took, so the list starts lower than it did.
+// under the closed panel is then as tall as the question, with the link to the rules question page
+// under it. The question leaves the form when the visitor answers it, and when they open "Cookie
+// settings" in the footer before answering (it then floats in the corner of the window). From that
+// moment the room is the 300px every other visitor has, with the link in its foot.
 //
-// It has to get there in one step. For one build it did not: the least height of the row of chips,
-// which slides when the panel opens and closes, went from nothing to 300px and slid too, so the cards
-// jumped up to the panel and came down again over 225ms (at 1280x800 the first card stood at 552px,
-// then at 320, 335, 369, and thirteen frames later at 616).
+// The list has to be at its place in one step. For one build it was not: the least height of the row
+// of chips, which slides when the panel opens and closes, went from nothing to 300px and slid too, so
+// the cards jumped up to the panel and came down again over 225ms (at 1280x800, before the link was
+// there, the first card stood at 552px, then at 320, 335, 369, and thirteen frames later at 616).
 //
-// These tests read where the list starts in every frame from the click until it rests. On the site as
-// it was before the search read sentences, measured on a build of it in this browser, the first card
-// went in one step from 552 to 616px at 1280x800, from 549.1 to 613.1 at 1024x768, from 577.2 to 641.2
-// at 1920x1080, and on a phone (390x844, where the question stands between the panel and the list)
-// from 325 to 104; by the footer's link the same. The first card starts 20px under the list's top.
+// These tests read where the list starts in every frame from the click until it rests. On the site
+// without the row of chips, measured on a build of it in this browser, the first card does not move at
+// all on a wide window: the question and the link under it take what the room and the link in its foot
+// take after the answer (616px at 1280x800, 613.1 at 1024x768, 641.2 at 1920x1080, by either button
+// and by the footer's link). That is with the question 200px tall, as this browser draws it; "never
+// above where it was" below rests on the question and the link under it taking no more than the room.
+// On a phone (390x844), where the question and the link stand between the panel and the list, the
+// first card goes up in one step, from 373 to 152. The first card starts 20px under the list's top.
 
 const WIDE = [[1280, 800], [1024, 768], [1920, 1080]]
 const PHONE = [390, 844]
@@ -69,6 +72,10 @@ const listTop = (page: Page) => page.locator('app-display')
 /** Where the search panel ends, on the same scale. */
 const underPanel = (page: Page) => page.locator('mat-expansion-panel')
   .evaluate(panel => Math.round((panel.getBoundingClientRect().bottom + scrollY) * 10) / 10)
+
+/** Where the link to the rules question page ends, on the same scale. */
+const underLink = (page: Page) => page.locator('app-ruling-finder-link')
+  .evaluate(link => Math.round((link.getBoundingClientRect().bottom + scrollY) * 10) / 10)
 
 /** Reads where the list starts once a frame, from the next click on. */
 const watch = (page: Page) => page.evaluate(() => {
@@ -127,7 +134,7 @@ for (const [width, height] of WIDE) {
       const search = typed ? 'six chips under the panel' : 'nothing typed'
 
       for (const answer of ['Accept', 'Decline']) {
-        test(`${answer}, ${search}: the list goes down to its place in one step and is never above where it was`, async ({ page }) => {
+        test(`${answer}, ${search}: the list is at its place in one step and never above where it was`, async ({ page }) => {
           await firstVisit(page, typed)
           await watch(page)
           await banner(page).getByRole('button', { name: answer }).click()
@@ -139,10 +146,9 @@ for (const [width, height] of WIDE) {
           expect(Math.min(...seen.after), 'the highest the list stood after the answer').toBeGreaterThanOrEqual(seen.before)
           expect(seen.sliding, 'what slid on the row of chips').toEqual([])
 
-          // At rest it is where the panel's room puts it, as on the site before this row existed, and
-          // where a visitor who has answered finds it.
+          // At rest it is where the panel's room puts it, as on the site without this row, and where a
+          // visitor who has answered finds it.
           expect(rest, 'the list, under the closed panel and its room').toBe(await underPanel(page) + ROOM)
-          expect(rest, 'lower than with the question, which took less than the room').toBeGreaterThan(seen.before)
           expect(await answeredVisitor(page, typed), 'the list of a visitor who has answered').toBe(rest)
         })
       }
@@ -178,9 +184,9 @@ test.describe('a first visit on a phone: the question leaves the search form', (
   test.use({ viewport: { width: PHONE[0], height: PHONE[1] } })
   test.skip(({ isMobile }) => !isMobile, 'a phone')
 
-  // The question stands between the panel and the list there, in the flow, so the list goes up by the
-  // room the question took: in one step, as it always did.
-  test('Decline, nothing typed: the list goes up to the panel in one step', async ({ page }) => {
+  // The question stands between the panel and the rules link there, in the flow, so the link and the
+  // list go up by the room the question took: in one step, as they always did.
+  test('Decline, nothing typed: the list goes up to the panel and the link under it in one step', async ({ page }) => {
     await firstVisit(page, '')
     const question = await banner(page).boundingBox()
     await watch(page)
@@ -192,7 +198,8 @@ test.describe('a first visit on a phone: the question leaves the search form', (
     expect(seen.before, 'the list started under the question').toBeGreaterThanOrEqual(question.y + question.height)
     expect(between(seen), `where the list started on the way from ${seen.before} to ${rest}px`).toEqual([])
     expect(seen.sliding, 'what slid on the row of chips').toEqual([])
-    expect(rest, 'the list, directly under the panel').toBe(await underPanel(page))
+    expect(rest, 'the list, directly under the rules link').toBe(await underLink(page))
+    expect(rest, 'and the link 12px under the panel, 36px tall').toBe(await underPanel(page) + 48)
     expect(await answeredVisitor(page, ''), 'the list of a visitor who has answered').toBe(rest)
   })
 })

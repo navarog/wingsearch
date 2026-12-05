@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, searchBox, tiles, openFilters } from './fixtures'
+import { test, expect, searchBox, tiles, openFilters, pressesMissed } from './fixtures'
 
 // On a first visit the visit-counting question is part of the page, and from 850px wide it stands in
 // the room under the closed search panel, at the right. That room is also where the chips of a search
@@ -10,6 +10,11 @@ import { test, expect, searchBox, tiles, openFilters } from './fixtures'
 // at one where they do not and on a phone. For every chip they ask what a click at its middle and a
 // click at its cross would hit, and the same for the notes beside the chips and for the question's
 // two buttons. They also hold the two boxes apart as boxes, whatever is in them.
+//
+// The link to the rules question page stands under the form. For a visitor who has answered it is
+// pulled up into the foot of the room under the panel; pulled up on a first visit it lay over the
+// question, and over the last chips of a tall row. So with the question unanswered it follows the form,
+// and the last test here holds it under the row and under the question, taking its own presses.
 
 const SIZES = [[850, 800], [900, 700], [1024, 768], [1280, 800], [1366, 768], [1440, 900], [390, 844]]
 
@@ -24,6 +29,12 @@ const SENTENCES = [
   },
 ]
 const WITH_CARDS = 'cheap wetland birds that tuck cards'
+// Sixteen chips: on a window 850px wide a row taller than the question beside it.
+const MANY = {
+  typed: 'cheap forest and wetland birds from oceania or european with a bowl or cavity nest worth at least 5 points '
+    + 'under 50cm with more than 2 eggs that don\'t eat fish or rodents, not predators, brown or pink powers, beak facing left',
+  chips: 16, notes: 1,
+}
 
 const banner = (page: Page) => page.getByRole('region', { name: 'May we count your visit?' })
 const chips = (page: Page) => page.locator('app-understood .understood-chip')
@@ -49,6 +60,20 @@ async function type(page: Page, sentence: { typed: string, chips: number, notes:
   await expect(chips(page)).toHaveCount(sentence.chips)
   await expect(notes(page)).toHaveCount(sentence.notes)
   await settled(page)
+}
+
+/** The rules link is under the row and under the question, above the list, and a press on it is its own. */
+async function expectLinkUnderTheForm(page: Page, when: string) {
+  const pressed = await pressesMissed(page, 'app-ruling-finder-link a')
+  expect(pressed.tried, `points tried on the rules link ${when}`).toBe(3)
+  expect(pressed.missed, `presses on the rules link that would miss ${when}`).toEqual([])
+  const link = await page.locator('app-ruling-finder-link a').boundingBox()
+  const row = await page.locator('app-understood .understood').boundingBox()
+  const question = await banner(page).boundingBox()
+  const list = await page.locator('app-display').boundingBox()
+  expect(link.y, `the link starts below the row ${when}`).toBeGreaterThanOrEqual(row.y + row.height)
+  expect(link.y, `the link starts below the question ${when}`).toBeGreaterThanOrEqual(question.y + question.height)
+  expect(list.y, `the list starts below the link ${when}`).toBeGreaterThanOrEqual(link.y + link.height)
 }
 
 interface Look {
@@ -162,15 +187,34 @@ for (const [width, height] of SIZES) {
       expect(question.y, 'the question starts below the row').toBeGreaterThanOrEqual(row.y + row.height)
     })
 
+    test('the rules link follows the form: under the row and under the question, and takes its own presses', async ({ page }) => {
+      await firstVisit(page)
+      for (const sentence of [...SENTENCES, MANY]) {
+        await type(page, sentence)
+        await expectLinkUnderTheForm(page, `with "${sentence.typed}"`)
+      }
+      await openFilters(page)
+      await settled(page)
+      await expectLinkUnderTheForm(page, 'with the filter panel open')
+      // The chips and the question lost nothing to it.
+      const seen = await look(page, true)
+      expect(seen.tried).toBe(2 * MANY.chips + MANY.notes + 2)
+      expect(seen.missed, 'clicks that would miss once each is scrolled to').toEqual([])
+    })
+
     if (width >= 850)
-      test('nothing moves when the first chip appears: not the question, not the cards', async ({ page }) => {
+      test('nothing moves when the first chip appears: not the question, not the rules link, not the cards', async ({ page }) => {
         await firstVisit(page)
-        const before = { question: await banner(page).boundingBox(), card: (await tiles(page).first().boundingBox()).y }
+        const link = page.locator('app-ruling-finder-link a')
+        const before = {
+          question: await banner(page).boundingBox(), link: await link.boundingBox(), card: (await tiles(page).first().boundingBox()).y,
+        }
         await searchBox(page).fill(WITH_CARDS)
         await expect(chips(page)).toHaveCount(2)
         await expect(tiles(page)).toHaveCount(17)
         await settled(page)
         expect(await banner(page).boundingBox(), 'the question, with the row beside it').toEqual(before.question)
+        expect(await link.boundingBox(), 'the rules link, under the question').toEqual(before.link)
         expect((await tiles(page).first().boundingBox()).y, 'where the first card starts').toBe(before.card)
         // The row starts where the panel does, as it does for a visitor who has answered.
         const panel = await page.locator('mat-expansion-panel').boundingBox()
