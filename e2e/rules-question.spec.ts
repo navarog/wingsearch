@@ -463,7 +463,8 @@ for (const [state, start] of BEFORE_THE_PRESS) {
 interface Seen {
   /** What follows the line in the page's scroller: the introduction, or a question's results. */
   intro: boolean
-  /** The top of whatever follows the line; null when nothing does. */
+  /** How tall the line's place is, and the top of whatever follows it; null when nothing does. */
+  place: number
   begins: number | null
   /** The rulings on the page in a few words: how many, and how the first begins. */
   rulings: string
@@ -493,6 +494,7 @@ async function expectNothingMovesWhenTheTypingRests(page: Page) {
       const rulings = body.querySelectorAll('.ruling')
       seen.push({
         intro: !!body.querySelector('.finder-intro'),
+        place: body.children[0].getBoundingClientRect().height,
         begins: top(body.children[1]),
         rulings: `${rulings.length} ${rulings[0]?.textContent.trim().slice(0, 60) ?? ''}`,
         first: top(rulings[0]),
@@ -545,8 +547,11 @@ async function expectNothingMovesWhenTheTypingRests(page: Page) {
   expect(new Set(asked.filter(entry => !entry.waiting).map(entry => entry.said)).size, 'lines the page said').toBeGreaterThanOrEqual(5)
   expect(empty.some(entry => entry.waiting), 'the emptied box was seen before it rested').toBe(true)
 
-  // Where the results begin is one place, from the first letter to the last answer.
+  // Where the results begin is one place, from the first letter to the last answer, because the
+  // line's place is of one height.
   expect(places(asked.map(entry => entry.begins)), 'where the results began while questions were typed and rested').toHaveLength(1)
+  expect(places(asked.map(entry => entry.place)), 'how tall the line\'s place was while questions were typed and rested').toHaveLength(1)
+  expect(asked[0].place).toBeGreaterThan(0)
   // And the first ruling of each list is where it was before the question rested.
   for (const rulings of after) {
     const first = places(asked.filter(entry => entry.rulings === rulings).map(entry => entry.first))
@@ -555,6 +560,7 @@ async function expectNothingMovesWhenTheTypingRests(page: Page) {
   // With no question in the box the line has no place: the examples are where they were when the
   // page was opened, at once and not only when the empty box has rested.
   expect(places(empty.map(entry => entry.examples)), 'where the examples were, before the first letter and after the last').toHaveLength(1)
+  expect(places(empty.map(entry => entry.place)), 'how tall the line\'s place was with no question in the box').toEqual([0])
 }
 
 test('nothing under the line above the results moves when the typing rests, whatever the line then says', async ({ page }) => {
