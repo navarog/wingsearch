@@ -16,8 +16,12 @@ import { test, expect, searchBox, tiles } from './fixtures'
 // without the row of chips, measured on a build of it in this browser, the first card does not move at
 // all on a wide window: the question and the link under it take what the room and the link in its foot
 // take after the answer (616px at 1280x800, 613.1 at 1024x768, 641.2 at 1920x1080, by either button
-// and by the footer's link). That is with the question 200px tall, as this browser draws it; "never
-// above where it was" below rests on the question and the link under it taking no more than the room.
+// and by the footer's link). That is with the question 200px tall, as this browser draws the English
+// one; "never above where it was" below rests on the question and the link under it taking no more
+// than the room. A translated question can be taller (the German one is 240px), and the list of such a
+// first visit starts that much lower and goes up by it when the question leaves: 636 to 596px at
+// 1280x800 in German, with and without the row of chips. That step has to be one step too, and the
+// tests on the German site hold it.
 // On a phone (390x844), where the question and the link stand between the panel and the list, the
 // first card goes up in one step, from 373 to 152. The first card starts 20px under the list's top.
 
@@ -179,6 +183,57 @@ for (const [width, height] of WIDE) {
     }
   })
 }
+
+test.describe('a first visit on the German site at 1280x800, where the question is taller: it leaves the search form', () => {
+  test.use({ viewport: { width: 1280, height: 800 } })
+  test.skip(({ isMobile }) => isMobile, 'a wide window, in the desktop project')
+
+  // Found by its place and not by its words, which are a translator's to change.
+  const question = (page: Page) => page.locator('app-search app-consent mat-card')
+  /** What the English question measures, which with the link under it is exactly what the room takes. */
+  const FITS = 200
+
+  /** A first visit to the German site, once the question is the German one. Hands back how tall it is. */
+  async function germanFirstVisit(page: Page) {
+    await page.goto('./?lang=de')
+    await expect(tiles(page)).toHaveCount(18)
+    await page.evaluate(() => document.fonts.ready)
+    const tall = () => question(page).evaluate(card => Math.round(card.getBoundingClientRect().height * 10) / 10)
+    await expect.poll(tall, 'the German question is taller than the English one, which is what these tests are about')
+      .toBeGreaterThan(FITS)
+    await shows(page, '')
+    return tall()
+  }
+
+  /** One step, by exactly what the question was taller than the room leaves it, and nothing sliding. */
+  function expectOneStepUp(seen: Seen, tall: number, under: number) {
+    const rest = seen.after[seen.after.length - 1]
+    expect(between(seen), `where the list started on the way from ${seen.before} to ${rest}px`).toEqual([])
+    expect(seen.sliding, 'what slid on the row of chips').toEqual([])
+    expect(rest, 'the list, under the closed panel and its room').toBe(under + ROOM)
+    expect(Math.round((seen.before - rest) * 10) / 10, 'how far up the list went, which is what the question was taller').toBe(tall - FITS)
+  }
+
+  test('the answer: the list goes up by what the question was taller, in one step', async ({ page }) => {
+    const tall = await germanFirstVisit(page)
+    await watch(page)
+    await question(page).getByRole('button').last().click()
+    await expect(page.locator('app-consent')).toHaveCount(0)
+    expectOneStepUp(await rested(page), tall, await underPanel(page))
+  })
+
+  test('"Cookie settings" before an answer: the same', async ({ page }) => {
+    const tall = await germanFirstVisit(page)
+    await watch(page)
+    await page.locator('footer .cookie-settings').evaluate((link: HTMLElement) => {
+      window.scrollTo(0, document.documentElement.scrollHeight)
+      link.click()
+    })
+    await expect(page.locator('app-consent.floating')).toBeVisible()
+    await expect(page.locator('app-search app-consent')).toHaveCount(0)
+    expectOneStepUp(await rested(page), tall, await underPanel(page))
+  })
+})
 
 test.describe('a first visit on a phone: the question leaves the search form', () => {
   test.use({ viewport: { width: PHONE[0], height: PHONE[1] } })

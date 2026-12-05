@@ -276,7 +276,11 @@ chips; at rest it is 300px under the closed panel, and where a visitor who has a
 after a reload. After the footer's link, answering the floating banner must move nothing. On the
 site without the row of chips the first card does not move on a wide window (616px at 1280x800,
 613.1 at 1024x768, 641.2 at 1920x1080: the banner and the link under it take what the room takes),
-and on the phone it goes from 373 to 152 in one step.
+and on the phone it goes from 373 to 152 in one step. That is the English banner, 200px tall. The
+German one is 240px, so on the German site the list starts 40px lower and goes up by that when the
+banner leaves, with and without the row of chips; the same is asked there at 1280x800, by the
+banner's own height: one step up, by exactly what it is taller, for the answer and for the
+footer's link.
 
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address. It filters the
 list and reloads; opens the copied address in a second browser profile and compares the figures
