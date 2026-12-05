@@ -125,6 +125,15 @@ that name, the check fails until the spec follows.
   with a language model, and the second readings in `readings/` were made by a language model that was
   given only the words and what they rest on. No person has read them all. The words given as a book's
   are the book's own, and that is proved by a script.
+- **What the short lines beside a passage say about the book.** Whose words a passage is ("Words of
+  T. H. Potts, as Buller transcribes him."), which form of the bird the book speaks of, what a number is
+  of ("Length, of a good-sized female"), how a book is cited and on what ground a picture is in the
+  public domain. They come from the free fields of the data files (`of`, `by`, `label`), from
+  `works.json` and from `pictures.json`. The test holds each to its line of `record/PAGE-TEXTS.tsv`, so
+  none can change unseen; but `proof.py` does not prove these fields (its head says so), and
+  `readings/` holds no second reading of them. They were written with a language model, like the plain
+  sentences. A person who changes one reads it against the heading the passage stands under and the
+  page of the scan.
 - **The differences between a scan's text layer and the picture of its page.** They were read on the
   picture; each data file says which were found.
 - **That a picture is the part of the page its record names.** The check holds the file to the recorded
