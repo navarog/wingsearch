@@ -571,7 +571,10 @@ const twoFrames = (page: Page) =>
 async function expectPowerRowWhole(page: Page, name: string) {
   const fold = sheet(page).locator('details.fold')
   await expect(fold.locator('summary')).toBeVisible()
-  await expect(fold.locator('.tiles > li.power')).toBeHidden()
+  // In the page, and not drawn: a fold without the row would otherwise be found only by what reads it below.
+  const underFold = fold.locator('.tiles > li.power')
+  await expect(underFold, `the power's row of ${name}, under its fold`).toHaveCount(1)
+  await expect(underFold, `the power's row of ${name} while its fold is closed`).toBeHidden()
   const asked: string[] = []
   const note = (request: Request) => {
     if (/\/assets\/icons\/|\/media\/[^/]+\.(woff2?|otf|ttf)$/.test(request.url())) asked.push(request.url())
