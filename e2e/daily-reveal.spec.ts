@@ -67,6 +67,18 @@ test('the reveal draws the day\'s bird as the card the list draws for it', async
     text: (element as HTMLElement).innerText.replace(/\s+/g, ' ').trim(),
     painted: getComputedStyle(element.querySelector('.content-wrapper')).backgroundImage,
     symbols: [...element.querySelectorAll('img')].map(picture => `${picture.getAttribute('src')} ${picture.complete && picture.naturalWidth > 0}`),
+    // The text a card takes from the box it stands in, where it sets none of its own.
+    inherits: ['color', 'font-family', 'font-size', 'font-weight', 'font-style', 'line-height', 'letter-spacing', 'text-align']
+      .map(name => `${name}: ${getComputedStyle(element).getPropertyValue(name)}`),
+    // Where every part stands on the card: its box, counted from the card's corner.
+    places: [...element.querySelectorAll('*')].map(part => {
+      const [frame, box] = [element.getBoundingClientRect(), part.getBoundingClientRect()]
+      return {
+        part: `${part.tagName.toLowerCase()}.${part.getAttribute('class') ?? ''}${part.getAttribute('src') ? ` ${part.getAttribute('src')}` : ''}`,
+        left: box.left - frame.left, top: box.top - frame.top, width: box.width, height: box.height,
+      }
+    }),
+    size: { width: element.getBoundingClientRect().width, height: element.getBoundingClientRect().height },
   }))
   const inTheReveal = await drawn(card(page).locator('app-bird-card'))
   // What the card says: the bird's values, in the card's own words.
@@ -89,8 +101,30 @@ test('the reveal draws the day\'s bird as the card the list draws for it', async
   await expect(birdTile(list, NAME)).toHaveCount(1)
   await expect(tiles(list)).toHaveCount(1)
   await list.waitForLoadState('networkidle')
-  const onTheList = await drawn(birdTile(list, NAME).locator('app-bird-card'))
-  expect(inTheReveal).toEqual(onTheList)
+  // The tile is made as large as the reveal's card (a tile is two pixels taller than the card in
+  // it), so that the two cards can be laid one over the other.
+  const { width, height } = inTheReveal.size
+  await list.addStyleTag({ content: `.card-grid { grid-template-columns: ${width}px !important }
+    .card-tile { aspect-ratio: auto !important; height: ${height + 2}px !important }` })
+  const tile = birdTile(list, NAME).locator('app-bird-card')
+  await expect.poll(() => tile.evaluate(element => element.getBoundingClientRect().height)).toBeCloseTo(height, 1)
+  await list.evaluate(() => document.fonts.ready)
+  await list.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(done, 100)))))
+  const onTheList = await drawn(tile)
+  expect({ ...inTheReveal, places: [] }).toEqual({ ...onTheList, places: [] })
+  // And every part at its place, to half a pixel. The card puts its wingspan's symbol against the
+  // nearest box above it that has a place of its own, and counts the room between some of its
+  // parts in the text size of the box it stands in: in a box that gave it neither, as a tile
+  // does, the symbol stood beside the card and the eggs a few pixels higher than on the list.
+  expect(inTheReveal.places.map(place => place.part)).toEqual(onTheList.places.map(place => place.part))
+  const moved = inTheReveal.places.flatMap((place, index) => (['left', 'top', 'width', 'height'] as const)
+    .filter(side => Math.abs(place[side] - onTheList.places[index][side]) > 0.5)
+    .map(side => `${place.part}: ${side} ${place[side].toFixed(1)} in the reveal, ${onTheList.places[index][side].toFixed(1)} on the list`))
+  expect(moved, 'parts of the card that are not where the list\'s card has them').toEqual([])
+  // Every symbol is on the card.
+  const beside = inTheReveal.places.filter(place => place.part.startsWith('img.') && (place.left < -0.5 || place.top < -0.5
+    || place.left + place.width > width + 0.5 || place.top + place.height > height + 0.5)).map(place => place.part)
+  expect(beside, 'symbols that reach out of the card').toEqual([])
   await list.close()
 })
 

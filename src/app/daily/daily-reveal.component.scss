@@ -31,6 +31,14 @@
     background-color: #f5f6f1;
     box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
     cursor: pointer;
+    // What a tile of the list gives the card it holds. A place of its own: the card puts its
+    // wingspan's symbol against the nearest box above it that has one, and without it the symbol
+    // stood beside the card. And the text a card takes from around it where it sets none: its
+    // colour, and the size that the room between its parts is counted in.
+    position: relative;
+    color: #000;
+    font: 400 14px/20px Roboto, 'Helvetica Neue', sans-serif;
+    letter-spacing: normal;
 
     // Inside the card, as on a card of the list: the box clips what is outside it.
     &:focus-visible {
