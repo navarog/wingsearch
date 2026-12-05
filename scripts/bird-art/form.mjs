@@ -18,10 +18,10 @@ export class Refusal extends Error {}
 // differ, whichever side was changed. A link to the form can fill `bird` and `card`, by these ids.
 export const FIELDS = {
   bird: { label: 'Which bird?', type: 'input', required: true },
-  card: { label: 'Card number on Wingsearch', type: 'input', required: false },
+  card: { label: 'Number of the bird\'s page on Wingsearch', type: 'input', required: false },
   picture: { label: 'Your picture', type: 'textarea', required: true },
   how: { label: 'How did you make it?', type: 'textarea', required: false },
-  name: { label: 'Name to credit', type: 'input', required: true },
+  name: { label: 'Name to show with the picture', type: 'input', required: true },
   link: { label: 'Link for your name', type: 'input', required: false },
   licence: { label: 'Licence', type: 'dropdown', required: true },
   statements: { label: 'Your statements', type: 'checkboxes', required: true },
@@ -59,6 +59,7 @@ export const BIRD_MAX = 200
 
 // A file as GitHub writes it into a text box it was dragged into: its address. GitHub's page
 // "About anonymized URLs" says such files are "hosted under github.com/user-attachments/".
+// A dot at the end is not taken with the address: it ends the sentence the address stands in.
 const UPLOAD = /https:\/\/github\.com\/user-attachments\/[A-Za-z0-9/_~%.-]*[A-Za-z0-9/_~%-]/g
 
 /**
@@ -74,8 +75,15 @@ function asWritten(address) {
   }
 }
 
+/**
+ * Whether an address names a file. One that ends in a slash names a folder: that is what is left
+ * of `.../assets/..` or `.../assets/1/.` once the dots at its end are not taken with it, and it
+ * is not an upload either.
+ */
+const namesFile = address => !address.endsWith('/')
+
 /** The addresses of the files that were uploaded into an answer, each once, in the answer's order. */
-export const uploads = answer => [...new Set((answer.match(UPLOAD) || []).filter(asWritten))]
+export const uploads = answer => [...new Set((answer.match(UPLOAD) || []).filter(asWritten).filter(namesFile))]
 
 // Characters that change the direction of the text around them.
 const DIRECTION = /[\u061C\u200E\u200F\u202A-\u202E\u2066-\u2069]/gu

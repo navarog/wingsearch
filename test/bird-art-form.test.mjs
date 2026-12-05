@@ -30,7 +30,7 @@ import { run } from '../scripts/bird-art/bird-art.mjs'
 import * as script from '../scripts/bird-art/form.mjs'
 import { FIELDS, LABELS, LICENCES, NAME_MAX, Refusal, STATEMENTS, parseIssueBody } from '../scripts/bird-art/form.mjs'
 import {
-  FORM_FILE, FormFault, contractProblems, fieldsOf, issueText, readForm, readYaml, reference, schemaProblems,
+  FORM_FILE, FormFault, configProblems, contractProblems, fieldsOf, issueText, readForm, readYaml, reference, schemaProblems,
 } from '../scripts/bird-art/issue-form.mjs'
 import { ABOUT, PACK_DIR, RECORD_FILE } from '../scripts/bird-art/pack.mjs'
 import { LIMITS } from '../scripts/bird-art/picture.mjs'
@@ -298,10 +298,32 @@ test('the form has the title and the label its issues are found by', () => {
   // The folder has no config.yml. One that is added must leave an issue without a form possible.
   const folder = join(root, dirname(FORM_FILE))
   for (const file of readdirSync(folder)) {
-    if (/^config\.ya?ml$/.test(file)) {
-      assert.notEqual(readYaml(readFileSync(join(folder, file), 'utf8')).blank_issues_enabled, false, 'an issue without a form stays possible')
-    }
+    if (/^config\.ya?ml$/.test(file)) assert.deepEqual(configProblems(readFileSync(join(folder, file), 'utf8')), [], file)
   }
+})
+
+test('a config.yml beside the form: one that switches off issues without a form is found, and one this reader cannot read is said to be that', () => {
+  const written = (blank, url) => [
+    ...(blank === undefined ? [] : [`blank_issues_enabled: ${blank}`]),
+    'contact_links:',
+    '  - name: GitHub Community Support',
+    `    url: ${url}`,
+    '    about: "Please ask and answer questions here."',
+    '',
+  ].join('\n')
+  const inQuotes = '"https://github.com/orgs/community/discussions"'
+  assert.deepEqual(configProblems(written(true, inQuotes)), [])
+  assert.deepEqual(configProblems(written(undefined, inQuotes)), [])
+  assert.deepEqual(configProblems(written(false, inQuotes)),
+    ['config.yml switches off issues without a form (blank_issues_enabled: false); such an issue must stay possible'])
+  // The example of GitHub's own page writes the address without quotes. That is ordinary YAML, which the
+  // small reader does not take: the sentence names the line and says that the reader is this repository's.
+  const [said, ...more] = configProblems(written(true, 'https://github.com/orgs/community/discussions'))
+  assert.deepEqual(more, [])
+  assert.match(said, /^config\.yml could not be read here \(line 4: text that is more than plain words has to be in quotes: https:\/\/github\.com\/orgs\/community\/discussions\)\./)
+  assert.match(said, /this repository's reader, not GitHub's.*in double quotes \(url: "https:\/\/example\.org\/"\)/)
+  // And so with the switch off: what cannot be read is not judged.
+  assert.match(configProblems(written(false, 'https://example.org/'))[0], /could not be read here \(line 4: /)
 })
 
 test('a link can fill the bird and the card: both are one-line fields with the ids `bird` and `card`', () => {
@@ -316,6 +338,31 @@ test('a link can fill the bird and the card: both are one-line fields with the i
   // Neither is filled in by the form itself: a `value` would stand in the field of a visitor who came without the link.
   assert.equal(field(form, 'bird').attributes.value, undefined)
   assert.equal(field(form, 'card').attributes.value, undefined)
+})
+
+// GitHub refuses a form in which the label of a one-line field or of a text box holds a "forbidden
+// word": "some words commonly used by attackers are not permitted", so that nobody is asked for
+// private information or credentials in a public issue. Its page names one such word, "password",
+// and gives no list. So this list is not GitHub's. It is this repository's caution: the words a
+// request for a secret or for payment data is made of. "Card number on Wingsearch" and "Name to
+// credit" were two labels of this form, and whether GitHub takes them was never known.
+const READS_AS_A_REQUEST = /\b(?:pass(?:word|phrase|code)?s?|pwd|secrets?|tokens?|credentials?|keys?|pins?|log-?ins?|cards?|credit|debit|cvv|cvc|bank|iban|ssn|social security)\b/i
+
+test('no label of a one-line field or a text box reads as a request for a secret or for payment data', () => {
+  const asked = one => ['input', 'textarea'].includes(one.type)
+  const labels = form.body.filter(asked).map(one => one.attributes.label)
+  assert.equal(labels.length, Object.values(FIELDS).filter(asked).length, 'every one-line field and text box is looked at')
+  for (const label of labels) assert.doesNotMatch(label, READS_AS_A_REQUEST, label)
+  // The two labels the form had are found, and so is the one word GitHub's page names.
+  for (const label of ['Card number on Wingsearch', 'Name to credit', 'Password', 'Your API key', 'Login']) assert.match(label, READS_AS_A_REQUEST, label)
+})
+
+test('the tool\'s files and the form name no document that is not in the repository', () => {
+  // "The guidelines" was a file of an earlier plan. What a player is asked stands in the form and in CONTRIBUTING.md.
+  const folder = join(root, 'scripts', 'bird-art')
+  const files = [...readdirSync(folder).map(file => join(folder, file)), join(root, FORM_FILE), join(root, 'CONTRIBUTING.md')]
+  assert.ok(files.length >= 10)
+  for (const file of files) assert.doesNotMatch(readFileSync(file, 'utf8'), /guidelines?/i, file.slice(root.length))
 })
 
 test('what must be filled in is the bird, the picture, the name, the licence and the three boxes, and nothing else', () => {
@@ -416,7 +463,7 @@ test('the form and the script that reads its issues agree: fields, labels, order
 test('a change on the form\'s side alone is found', () => {
   const changes = {
     'a heading renamed': [f => { field(f, 'name').attributes.label = 'Credit' },
-      /the field `name` has the label "Credit" in the form and "Name to credit" in the script/],
+      /the field `name` has the label "Credit" in the form and "Name to show with the picture" in the script/],
     'a field added': [f => f.body.splice(5, 0, { type: 'input', id: 'email', attributes: { label: 'Your email' } }),
       /the form has a field `email` \("Your email"\) that the script does not read/],
     'a field added without an id': [f => f.body.push({ type: 'textarea', attributes: { label: 'Anything else?' } }),
@@ -452,7 +499,7 @@ test('a change on the form\'s side alone is found', () => {
 
 test('a change on the script\'s side alone is found', () => {
   const changes = {
-    'a heading renamed': [s => { s.FIELDS.name.label = 'Credit' }, /the field `name` has the label "Name to credit" in the form and "Credit" in the script/],
+    'a heading renamed': [s => { s.FIELDS.name.label = 'Credit' }, /the field `name` has the label "Name to show with the picture" in the form and "Credit" in the script/],
     'a field added': [s => { s.FIELDS.email = { label: 'Your email', type: 'input', required: false } },
       /the script reads a field `email` \("Your email"\) that the form does not have/],
     'a field taken out': [s => delete s.FIELDS.how, /the form has a field `how` \("How did you make it\?"\) that the script does not read/],
@@ -519,7 +566,7 @@ test('an issue without all three boxes, without a licence, or changed by hand is
   refuses(() => parseIssueBody(issueText(form, { ...COMPLETE, licence: '' })), /^No licence is chosen\./)
   const text = issueText(form, COMPLETE)
   // By hand: a heading renamed or taken out, a box reworded, a licence typed in, two fields put the other way round, another text altogether.
-  refuses(() => parseIssueBody(text.replace('### Name to credit', '### Credit')), /has no heading "Name to credit": it was not made with the form, or it was changed/)
+  refuses(() => parseIssueBody(text.replace('### Name to show with the picture', '### Credit')), /has no heading "Name to show with the picture": it was not made with the form, or it was changed/)
   refuses(() => parseIssueBody(text.replace(/### How did you make it\?\n\n.*\n\n/, '')), /has no heading "How did you make it\?"/)
   refuses(() => parseIssueBody(text.replace('- [X] It is not AI-generated', '- [X] It is AI-generated')), /are not the form's 3, word for word: the text was changed/)
   refuses(() => parseIssueBody(text.replace(Object.keys(LICENCES)[1], 'All rights reserved')), /The licence is not one of the two the form offers: "All rights reserved"/)

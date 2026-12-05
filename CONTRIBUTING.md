@@ -40,10 +40,10 @@ Do not run either of them in a workflow: `npm run test:data` fails on that. And 
 
 A picture of a bird that you made yourself is sent with the ["Bird art" form](https://github.com/navarog/wingsearch/issues/new?template=bird-art.yml). It opens an issue, so it needs a GitHub account, and everything in it is public. The form asks for:
 
-- the bird, and the number of its card if you know it;
+- the bird, and the number of its page on Wingsearch (the number at the end of the page's address) if you know it;
 - the picture, dragged into the form's text box: one PNG or JPEG file of at most 10 MB, upright, 2 wide by 3 tall, at least 900 by 1350 pixels, on a transparent or plain background, with the top fifth and the bottom quarter clear, because the card prints the bird's name and its power there;
-- the name to credit, and a link for it if you like;
-- one of two licences: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), under which anyone may use the picture with credit to you, or "Wingsearch only", which lets Wingsearch fit the picture to the card, show it with your credit and keep its file in this public repository, and lets nobody else do anything with it;
+- the name to show with the picture, and a link for it if you like;
+- one of two licences: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), under which anyone may use the picture with credit to you, or "Wingsearch only", which lets Wingsearch fit the picture to the card, show it with your credit and keep its file in this repository, and allows nothing else (the repository is public, so the file can be seen on GitHub and is copied when someone forks the repository there, as with any public repository);
 - three statements, all of them needed: "I made this myself", "It is not AI-generated", "I'm 13 or over";
 - a few words on how you made it, if you like.
 

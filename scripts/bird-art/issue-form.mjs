@@ -173,6 +173,28 @@ export function readYaml(text) {
 /** The form as it is in a checkout. */
 export const readForm = root => readYaml(readFileSync(join(root, FORM_FILE), 'utf8'))
 
+/**
+ * What is wrong with a config.yml beside the form, in sentences. The folder has none; one that is
+ * added must leave an issue without a form possible. It is read with the reader above, which
+ * takes a part of YAML only: GitHub's own example of such a file has `url: https://...` without
+ * quotes, which is ordinary YAML and is refused here. That says nothing of what GitHub makes of
+ * the file, so the sentence says whose reader stopped and how the file is written for it.
+ */
+export function configProblems(text) {
+  let config
+  try {
+    config = readYaml(text)
+  } catch (fault) {
+    if (!(fault instanceof FormFault)) throw fault
+    return [`config.yml could not be read here (${fault.message}). That is this repository's reader, not GitHub's: it takes a small part of YAML, `
+      + 'in which every text that is more than plain words stands in double quotes (url: "https://example.org/"). Written that way, the file can be checked.']
+  }
+  // [T] With `blank_issues_enabled: false`, people without write access "will only see the configured templates".
+  return config.blank_issues_enabled === false
+    ? ['config.yml switches off issues without a form (blank_issues_enabled: false); such an issue must stay possible']
+    : []
+}
+
 // ---------------------------------------------------------------------------------------------
 // What GitHub documents
 

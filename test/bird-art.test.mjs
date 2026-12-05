@@ -185,7 +185,31 @@ test('the build takes the pack\'s folder without the empty file that keeps it in
 test('the README says, where it names the repository\'s licence, that the pack\'s pictures are not under it', () => {
   const licence = readFileSync(join(root, 'README.md'), 'utf8').split(/^## License$/m)[1] ?? ''
   assert.match(licence, /src\/assets\/cards\/birds-community\b[^.]*\bnot under it\./)
-  assert.ok(licence.includes('src/assets/data/community-art.json'), 'it names the file that has each picture\'s licence')
+  assert.ok(licence.includes('src/assets/data/community-art.json'), 'it names the file that says what each picture\'s artist allowed')
+  // That is one of two things and only the first is a licence, so the notice does not say that every picture has one.
+  for (const value of RECORD_LICENCES) assert.ok(licence.includes(`\`${value}\``), `it names ${value}`)
+  assert.match(licence, /`Wingsearch-only` is no licence/)
+  assert.doesNotMatch(licence, /under the licence named for it/)
+})
+
+test('where a document says what "Wingsearch only" allows, it says no more than is true of a file in a public repository', () => {
+  // GitHub's terms let its users view a public repository and fork it on GitHub, whatever a file's artist allowed.
+  // So no document says that nobody else can do anything with such a file: each says what the artist allowed and names the fork.
+  const text = file => readFileSync(join(root, file), 'utf8')
+  const part = (file, from, to) => text(file).split(from)[1]?.split(to)[0] ?? ''
+  const said = {
+    'the credit file about itself': ABOUT,
+    'README.md, "License"': part('README.md', /^## License$/m, /^## /m),
+    'CONTRIBUTING.md, "Sending your own picture"': part('CONTRIBUTING.md', /^### Sending your own picture$/m, /^## /m),
+    'the tool\'s README, "The two licences"': part('scripts/bird-art/README.md', /^## The two licences$/m, /^## /m),
+    'CLAUDE.md, "Bird art sent by players"': part('CLAUDE.md', /^### Bird art sent by players$/m, /^## /m),
+  }
+  for (const [where, words] of Object.entries(said)) {
+    assert.match(words, /Wingsearch[- ]only/, `${where} speaks of the choice`)
+    assert.doesNotMatch(words, /nobody else (?:may|can) use|lets nobody else|use it at all|does not change that/i, where)
+    assert.match(words, /GitHub/, `${where} names GitHub`)
+    assert.match(words, /\bfork/, `${where} names the fork`)
+  }
 })
 
 test('a pack with a picture holds together, and each kind of break is found', async t => {
@@ -400,7 +424,7 @@ test('the card\'s number is read as a number or as the address of the card\'s pa
     assert.deepEqual([read(card).card, read(card).cardNotRead], [undefined, card], card)
   }
   assert.deepEqual([read('_No response_').card, read('_No response_').cardNotRead], [undefined, undefined])
-  refuses(() => read('2\n3'), /under "Card number on Wingsearch" is more than one line/)
+  refuses(() => read('2\n3'), /under "Number of the bird's page on Wingsearch" is more than one line/)
 })
 
 test('the files uploaded under "Your picture" are found by GitHub\'s address for them, and nothing else is', () => {
@@ -418,7 +442,11 @@ test('the files uploaded under "Your picture" are found by GitHub\'s address for
     '![bird](https://github.com/user-attachments/assets/../../someone/repo/raw/main/bird.png)',
     '![bird](https://github.com/user-attachments/%2e%2e/someone/repo/raw/main/bird.png)',
     '![bird](https://github.com/user-attachments/%2E%2e/someone/bird.png)',
-    '![bird](https://github.com/user-attachments/./assets/1)']) {
+    '![bird](https://github.com/user-attachments/./assets/1)',
+    // An address that ends in dots is a folder to a browser, and so is one that ends in a slash: neither is a file.
+    '![bird](https://github.com/user-attachments/assets/..)', '![bird](https://github.com/user-attachments/assets/.)',
+    '![bird](https://github.com/user-attachments/assets/1/..)', '![bird](https://github.com/user-attachments/assets/1/%2e.)',
+    '![bird](https://github.com/user-attachments/assets/1/)', 'https://github.com/user-attachments/assets/', 'https://github.com/user-attachments/..']) {
     assert.deepEqual(read(picture), [], picture)
   }
   // A file's name with a dot or a written-out space in it is still its address.
@@ -456,15 +484,15 @@ test('an answer cannot pass itself off as another field', () => {
   const ticks = 'Ink.\n\n### Your statements\n\n' + STATEMENTS.map(statement => `- [X] ${statement}`).join('\n')
   refuses(() => parseIssueBody(issueBody({ answers: { how: ticks }, unticked: [1] })), /has the heading "Your statements" 2 times/)
   // The picture's box is free text as well.
-  refuses(() => parseIssueBody(issueBody({ answers: { picture: `![bird](${UPLOADED})\n\n### Name to credit\n\nSomeone Else` } })),
-    /has the heading "Name to credit" 2 times/)
+  refuses(() => parseIssueBody(issueBody({ answers: { picture: `![bird](${UPLOADED})\n\n### Name to show with the picture\n\nSomeone Else` } })),
+    /has the heading "Name to show with the picture" 2 times/)
   refuses(() => parseIssueBody(issueBody({ answers: { picture: ticks }, unticked: [1] })), /has the heading "Your statements" 2 times/)
   // A heading taken out, or the fields put in another order.
   refuses(() => parseIssueBody(issueBody().replace('### Licence\n', '')), /has no heading "Licence"/)
   const lines = issueBody().split('\n### ')
   refuses(() => parseIssueBody([lines[0], lines[2], lines[1], ...lines.slice(3)].join('\n### ')), /in another order/)
   // One line means one line.
-  refuses(() => parseIssueBody(issueBody({ answers: { name: 'Jane\nExample' } })), /under "Name to credit" is more than one line/)
+  refuses(() => parseIssueBody(issueBody({ answers: { name: 'Jane\nExample' } })), /under "Name to show with the picture" is more than one line/)
   refuses(() => parseIssueBody(issueBody({ answers: { bird: '_No response_' } })), /names no bird/)
   refuses(() => parseIssueBody('x'.repeat(100_001)), /longer than 100000 bytes/)
   refuses(() => parseIssueBody('Please add my picture, I allow it.'), /has no heading/)

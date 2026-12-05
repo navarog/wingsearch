@@ -3467,6 +3467,12 @@ What is here is the form, where the pictures go, and the only way in.
   "I made this myself",
   "It is not AI-generated" and "I'm 13 or over" (nothing else is said of age and no age is asked).
   An issue without all three boxes, without a licence or with a text the form did not make is refused in a sentence that can be quoted in the issue.
+  **No label of a one-line field or of a text box may read as a request for a secret or for payment data.**
+  GitHub refuses a form for a "forbidden word" in such a label and its documentation names only `password`,
+  so the list the test holds the labels to (`card`, `credit`, `key` and the like) is the repository's own caution and not GitHub's.
+  That is why the field with the id `card` is called "Number of the bird's page on Wingsearch" and the name's field "Name to show with the picture";
+  if GitHub refuses the form with that error all the same,
+  those six labels are the place to look.
 - **A link fills two fields of the form by their ids, `bird` and `card`** (`.../issues/new?template=bird-art.yml&bird=Acorn+Woodpecker&card=2`).
   So those two are one-line fields with exactly those ids, and no field may take the id of a parameter GitHub reads from that address for itself (`title`, `labels`, `template`).
   The card's number may be left empty, and it never stands against the bird's name: where both are given they must be the same card.
@@ -3487,6 +3493,11 @@ What is here is the form, where the pictures go, and the only way in.
   It also holds what GitHub documents of issue forms (the keys of a form, the kinds of field and what each may have, ids and labels that must be unique),
   and makes the text of an issue as the form makes one,
   for the tests.
+  A `config.yml` added to that folder is read by the same reader (`configProblems()`),
+  so it is written in that part too:
+  GitHub's own example has `url: https://...` without quotes,
+  which the reader refuses,
+  and the test then says that the reader is the repository's and how the file is written for it.
   **Not checked,
   because it needs the form on GitHub:**
   whether GitHub takes the form and how it draws it,
@@ -3502,8 +3513,11 @@ What is here is the form, where the pictures go, and the only way in.
   and for nothing else.
   So whatever shows such a picture prints no licence's name beside it and says that the picture is the artist's and is used with permission;
   the site uses it on its own pages only (not in a link-preview picture, which other sites show);
-  nobody else may use it,
-  and a fork does not change that.
+  the artist gave nobody else a permission.
+  The file is still in a public repository:
+  GitHub's Terms of Service (D.5) give its users the right to view such a repository and to fork it on GitHub,
+  and make whoever commits another person's work answerable for its being allowed there.
+  So no document says that nobody else can do anything with the file, and `test/bird-art.test.mjs` holds them to naming the fork.
   It is taken off the site when the artist asks (`remove`); the repository's history keeps the copy it has.
   The script, the pack's check in `test/bird-art.test.mjs` and the form's test each refuse a third value.
 - **Everything from the form is a stranger's data.**

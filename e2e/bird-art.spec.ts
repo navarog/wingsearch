@@ -669,8 +669,8 @@ test.describe('the commands, on pictures the test draws', () => {
       const unlicensed = await check(place, picture, made({ ...complete, licence: '' }))
       expect(unlicensed.err).toBe('No licence is chosen. The picture can only be used under one of the two the form offers.\n')
       expect([unlicensed.code, unlicensed.out]).toEqual([2, ''])
-      const byHand = await check(place, picture, made(complete, text => text.replace('### Name to credit', '### Credit')))
-      expect(byHand.err).toBe('The issue\'s text has no heading "Name to credit": it was not made with the form, or it was changed.\n')
+      const byHand = await check(place, picture, made(complete, text => text.replace('### Name to show with the picture', '### Credit')))
+      expect(byHand.err).toBe('The issue\'s text has no heading "Name to show with the picture": it was not made with the form, or it was changed.\n')
       expect([byHand.code, byHand.out]).toEqual([2, ''])
       const otherBox = (text: string) => text.replace('- [X] It is not AI-generated', '- [X] It is AI-generated')
       const reworded = await check(place, picture, made(complete, otherBox))
@@ -717,7 +717,7 @@ test.describe('the commands, on pictures the test draws', () => {
       const after = files(place.checkout)
       const refused: [Answers | number[], RegExp][] = [
         [{ name: 'x'.repeat(81) }, /The name to credit is 81 characters long; at most 80/],
-        [{ name: 'Jane\nExample' }, /under "Name to credit" is more than one line/],
+        [{ name: 'Jane\nExample' }, /under "Name to show with the picture" is more than one line/],
         [{ name: `Jane${String.fromCodePoint(0x1b)}[31m` }, /line break or a control character/],
         [{ link: 'javascript:alert(1)' }, /does not begin with https/],
         [{ link: 'http://example.org/' }, /does not begin with https/],
@@ -733,7 +733,7 @@ test.describe('the commands, on pictures the test draws', () => {
         [{ licence: 'CC0 1.0 (public domain)' }, /The licence is not one of the two the form offers/],
         [{ licence: '_No response_' }, /No licence is chosen/],
         [{ how: `Ink.\n\n### Licence\n\n${SCRIPT.licences[0]}` }, /has the heading "Licence" 2 times/],
-        [{ picture: `![picture](${UPLOADED})\n\n### Name to credit\n\nSomeone Else` }, /has the heading "Name to credit" 2 times/],
+        [{ picture: `![picture](${UPLOADED})\n\n### Name to show with the picture\n\nSomeone Else` }, /has the heading "Name to show with the picture" 2 times/],
         // The form's card number is another bird than the form's name: 2 is the Acorn Woodpecker.
         [{ card: '2' }, /the form's card number says card 2, Acorn Woodpecker .* They must be the same card/],
         [{ card: '999999' }, /no bird or hummingbird card with the id "999999" \(from the form's card number\)/],

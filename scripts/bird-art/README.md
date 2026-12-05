@@ -139,7 +139,9 @@ a command. The file is named after the card's id, which comes from the site's ow
   addresses that begin with `https://github.com/user-attachments/` and are made of the plain
   characters such an address has; it prints them and never fetches them. An address with a `..`
   in its path, also written `%2e%2e`, is not taken: a browser reads it as another part of
-  github.com. The words of the notes are counted, not printed: read them in the issue.
+  github.com. Nor is one that ends in a slash, which is also what is left of an address that
+  ends in dots: it names a folder and no file. The words of the notes are counted, not printed:
+  read them in the issue.
 - **The picture** is PNG or JPEG by its first bytes, and its name must say the same. It is at
   most **10 MB** (the form's limit) and is refused from its header, before anything decodes it,
   when it would unpack to more than **40 million pixels** or 12,000 on a side. Animated PNGs are
@@ -190,10 +192,10 @@ description, which the test holds to the script's limits.
 | Field (id) | Kind | Must be filled in | What the script does with it |
 |---|---|---|---|
 | Which bird? (`bird`) | one line | yes | the card is found by this name |
-| Card number on Wingsearch (`card`) | one line | no | picks between two cards of one name; never stands against the name |
+| Number of the bird's page on Wingsearch (`card`) | one line | no | picks between two cards of one name; never stands against the name |
 | Your picture (`picture`) | text box | yes | the upload's address is printed in row 10 |
 | How did you make it? (`how`) | text box | no | row 10 says whether there are notes, and how many files came with them |
-| Name to credit (`name`) | one line | yes | the record's `name`, exactly as typed |
+| Name to show with the picture (`name`) | one line | yes | the record's `name`, exactly as typed |
 | Link for your name (`link`) | one line | no | the record's `link` |
 | Licence (`licence`) | a choice of two | yes | the record's `licence` |
 | Your statements (`statements`) | three boxes | each | refused unless all three are ticked |
@@ -203,6 +205,14 @@ in the address of a new issue
 (`.../issues/new?template=bird-art.yml&bird=Acorn+Woodpecker&card=2`). That is why those two are
 one-line fields with exactly those ids, and why no field has the id of a parameter GitHub reads
 for itself (`title`, `labels`, `template` and the others).
+
+**No label reads as a request for a secret or for payment data.** GitHub refuses a form in
+which the label of a one-line field or of a text box holds a "forbidden word"; its documentation
+names one, "password", and gives no list. So the six labels of those fields keep clear of the
+words such a request is made of (`card`, `credit`, `key` and the like; the list is in the test
+and is this repository's caution, not GitHub's). That is why the field with the id `card` is
+called "Number of the bird's page on Wingsearch" and not "Card number". If GitHub refuses the
+form with that error all the same, those six labels are the first place to look.
 
 **The picture goes into a text box.** GitHub's documentation of form fields (read on 4 December
 2026) also lists a field of the kind `upload`; the form does not use it, because nothing here
@@ -221,6 +231,12 @@ as `yes` or `on` without quotes, which YAML reads as a truth value, is refused a
 at. It also holds what GitHub documents of issue forms (the keys of a form, the kinds of field
 and what each may have, ids and labels that must be unique), and it makes the text of an issue
 as the form makes one, for the tests.
+
+The folder has no `config.yml`. One that is added is read by the same small reader
+(`configProblems()`): the test fails when the file switches off issues without a form, and also
+when the reader cannot read it. GitHub's own example of such a file has `url: https://...`
+without quotes, which is ordinary YAML and is refused here; the test's sentence then says that
+the reader is this repository's and not GitHub's. Write the file's texts in double quotes.
 
 **Not checked, because it needs the form on GitHub:** whether GitHub takes the form and how it
 draws it, whether a link's `bird` and `card` arrive in their fields, and the text GitHub writes
@@ -242,8 +258,14 @@ stays the artist's, and neither puts it under the repository's own licence.
   may fit the picture to the card (what `import` does, and nothing more), show it on the site
   with the credit, and keep the file in this repository. The site may not use it for anything
   else: not in a link-preview picture that goes to other sites, not in another project, not
-  changed beyond the fitting. Nobody else may use it at all, and a fork or a copy of the
-  repository does not change that. It is taken off the site when the artist asks (`remove`).
+  changed beyond the fitting. The artist gave nobody else a permission. One thing follows from
+  where the file is kept, and it is GitHub's rule and not the artist's word: GitHub's Terms of
+  Service (section D.5, in a copy of 4 December 2026) give its users, for every public
+  repository, the right to view it and to fork it on GitHub, and they make whoever puts another
+  person's work into such a repository answerable for its being allowed there. The form's
+  sentence about this choice says that the file is kept in the site's public repository;
+  whether that is said plainly enough is for the site's owner to rule. The picture is taken off
+  the site when the artist asks (`remove`).
   Whatever shows such a picture shows the credit and says that the picture is the artist's and
   is used with permission: it must not print the name of a licence, because there is none.
 

@@ -34,5 +34,5 @@ The site uses open fonts. [Cardenio Modern](http://nilscordes.com/?page_id=564&l
 ## License
 This project is licensed under the terms of the [GNU GPLv3  license](LICENSE.md).
 
-The bird pictures that players sent, in [src/assets/cards/birds-community](src/assets/cards/birds-community), are not under it. Each stays its artist's, under the licence named for it in [src/assets/data/community-art.json](src/assets/data/community-art.json).
+The bird pictures that players sent, in [src/assets/cards/birds-community](src/assets/cards/birds-community), are not under it. Each stays its artist's, and what its artist allowed is named for it in [src/assets/data/community-art.json](src/assets/data/community-art.json). `CC-BY-4.0` is the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) licence. `Wingsearch-only` is no licence: the artist allowed Wingsearch to show the picture with its credit and to keep the file in this repository, and nothing else. What GitHub's terms give its users for every public repository, to view it and to fork it on GitHub, holds for those files too.
 

@@ -33,8 +33,9 @@ export const ABOUT = 'Credits of the bird pictures that players sent, in assets/
   + 'Each picture is its artist\'s and is not under the licence of the rest of the repository. '
   + 'The licence of a record says what its artist allowed. CC-BY-4.0: anyone may use the picture under the Creative Commons '
   + 'Attribution 4.0 International licence, https://creativecommons.org/licenses/by/4.0/. Wingsearch-only: the artist allowed '
-  + 'Wingsearch to show the picture with the credit and to keep its file in this repository, and allowed nothing else; '
-  + 'nobody else may use such a picture, and a copy or a fork of this repository does not change that. '
+  + 'Wingsearch to show the picture with the credit and to keep its file in this repository, and allowed nothing else. '
+  + 'The repository is public, so GitHub\'s users can view the file and fork the repository on GitHub, as GitHub\'s terms have it for '
+  + 'every public repository. '
   + 'Written by scripts/bird-art/bird-art.mjs; do not edit by hand.'
 
 const REQUIRED = ['bird', 'scientific', 'name', 'licence', 'date', 'issue', 'changes', 'sha256']
