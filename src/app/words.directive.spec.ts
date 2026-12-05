@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component } from '@angular/core'
+import { ChangeDetectionStrategy, Component, signal } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { MatDialogModule } from '@angular/material/dialog'
 import { MatTooltip } from '@angular/material/tooltip'
@@ -6,6 +6,8 @@ import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { IconizePipe } from './iconize.pipe'
 import { TranslatePipe } from './translate.pipe'
 import { ENGLISH_TIP, WORDS } from './words.directive'
+
+const closest = (count: number) => ({ words: 'The {count} closest rulings, best match first.', fill: { count } })
 
 // A stand-in page that says a text in each of the ways a template can. It is OnPush, as every
 // component of the app is, and nothing in it changes when the language file arrives: only the
@@ -31,9 +33,15 @@ import { ENGLISH_TIP, WORDS } from './words.directive'
     </p>
     <p class="unknown" appSentence="{nobody} by {name}" [fill]="{ name: 'Owen Earl' }"></p>
     <span class="symbols" [innerHTML]="'[forest] or [wetland].' | iconize"></span>
+    <p class="status" role="status" [appWords]="outcome().words" [fill]="outcome().fill"></p>
+    <img class="counted" [appAlt]="outcome().words" [appLabel]="outcome().words" [fill]="outcome().fill">
   `,
 })
-class PageComponent { }
+class PageComponent {
+  // A line that is handed its text and its numbers anew whenever the page works them out, as the
+  // line above the results of the rules question page is each time the typing rests.
+  readonly outcome = signal(closest(4))
+}
 
 const GERMAN = {
   'Official rulings': { Translated: 'Offizielle Regelklärungen' },
@@ -199,6 +207,44 @@ describe('the words of the interface', () => {
 
   it('leave a place that names nothing as it is written', () => {
     expect(one('.unknown').textContent).toBe('{nobody} by Owen Earl')
+  })
+
+  // A line with `role="status"` is told to a screen reader when it changes, and a text node put in
+  // place of another is a change, also when both hold the same words. So are an attribute set
+  // again to what it was and a mark put on a second time.
+  describe('handed the same words again', () => {
+    const changes = (selector: string) => {
+      const seen = new MutationObserver(() => {})
+      seen.observe(one(selector), { childList: true, characterData: true, attributes: true, subtree: true })
+      return seen
+    }
+    const hand = async (count: number) => {
+      fixture.componentInstance.outcome.set(closest(count))
+      await fixture.whenStable()
+    }
+
+    for (const [site, language] of [['on the English site', 'en'], ['in a language that has none of them', 'de']])
+      it(`leave the text, the names and the mark untouched ${site}`, async () => {
+        await show(language, {})
+        const [line, picture] = [changes('.status'), changes('.counted')]
+
+        await hand(4)
+
+        expect(one('.status').textContent).toBe('The 4 closest rulings, best match first.')
+        expect(line.takeRecords()).toEqual([])
+        expect(picture.takeRecords()).toEqual([])
+      })
+
+    it('write other words when they are handed over', async () => {
+      const [line, picture] = [changes('.status'), changes('.counted')]
+
+      await hand(5)
+
+      expect(one('.status').textContent).toBe('The 5 closest rulings, best match first.')
+      expect(one('.counted').getAttribute('alt')).toBe('The 5 closest rulings, best match first.')
+      expect(line.takeRecords().length).toBeGreaterThan(0)
+      expect(picture.takeRecords().map(record => record.attributeName).sort()).toEqual(['alt', 'aria-label'])
+    })
   })
 })
 

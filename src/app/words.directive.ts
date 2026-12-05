@@ -46,12 +46,26 @@ export function markEnglish(element: Element, part: string, english: boolean) {
   parts.set(element, noted)
   noted.set(part, english)
   if ([...noted.values()].every(Boolean)) {
-    element.setAttribute('lang', 'en')
-    element.setAttribute('dir', 'ltr')
+    write(element, 'lang', 'en')
+    write(element, 'dir', 'ltr')
   } else {
-    element.removeAttribute('lang')
-    element.removeAttribute('dir')
+    write(element, 'lang', null)
+    write(element, 'dir', null)
   }
+}
+
+/**
+ * Sets an attribute, or takes it off (`null`), where it is not that already. An attribute that is
+ * set again to what it was is still a change to whoever watches the element, and so is a text that
+ * is written again: a line with `role="status"` is told to a screen reader at every change.
+ */
+function write(element: Element, attribute: string, value: string | null) {
+  if (element.getAttribute(attribute) === value)
+    return
+  if (value === null)
+    element.removeAttribute(attribute)
+  else
+    element.setAttribute(attribute, value)
 }
 
 /**
@@ -75,7 +89,12 @@ export class WordsDirective {
     const element: HTMLElement = inject(ElementRef).nativeElement
     const lookup = inject(TranslatePipe)
     effect(() => {
-      element.textContent = this.before() + lookup.transform(this.text(), this.fill()) + this.after()
+      const words = this.before() + lookup.transform(this.text(), this.fill()) + this.after()
+      // Only where the words are other words: a template can hand over the same text and the same
+      // values in a new object (the rules question page does, each time the typing rests), and
+      // writing them again would put a new text node in place of the one that is there.
+      if (element.textContent !== words)
+        element.textContent = words
       markEnglish(element, 'text', lookup.inEnglish(this.text()))
     })
   }
@@ -108,9 +127,9 @@ export class NameDirective {
     effect(() => {
       const [alt, label, fill] = [this.alt(), this.label(), this.fill()]
       if (alt !== undefined)
-        element.setAttribute('alt', lookup.transform(alt, fill))
+        write(element, 'alt', lookup.transform(alt, fill))
       if (label !== undefined) {
-        element.setAttribute('aria-label', lookup.transform(label, fill))
+        write(element, 'aria-label', lookup.transform(label, fill))
         if (closes)
           closes.ariaLabel = lookup.transform(label, fill)
       }
