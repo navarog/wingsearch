@@ -20,20 +20,18 @@
 // or cut again; `npm run test:data` fails until it has been. It measures and writes those two
 // files and changes nothing else: no picture is written, and none is read but the pack's.
 //
-// The repository has no library that reads a WebP, and it has a browser: the Chromium of
-// @playwright/test, which scripts/bird-art uses the same way. A picture is handed to a page as
-// bytes and comes back as four numbers. The browser is started so that no host name resolves,
-// every request a page attempts is refused, and the script fails if there was one.
+// It needs Node and nothing else: no package, no browser, no network. Which pixels of a picture
+// are drawn is read from the file's own bytes by webp-alpha.mjs, beside this file.
 //
 //   --pictures <folder>   measure the <id>.webp of another folder     (the tests use these three
-//   --boxes <file>        the file of boxes to write or to check        to try the script on made-up
+//   --boxes <file>        the file of boxes to write or to check        to try the script on other
 //   --frames <file>       the file of frame heights to write or check   pictures and changed files)
 
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { parseArgs } from 'node:util'
-import { openCodec } from '../bird-art/browser.mjs'
+import { drawnBox } from './webp-alpha.mjs'
 
 // The rule for a frame's height, as src/app/page-plate/plate-frame.ts has it for the page, where
 // it is explained. It is written down twice because a script cannot read the page's TypeScript;
@@ -61,38 +59,6 @@ const ABOUT = 'Where the bird is in each picture of the historical plates (asset
   + 'that is not fully transparent. A card\'s page draws the plate so that this box fills the plate\'s frame. '
   + 'Measured by scripts/plates/plate-boxes.mjs; do not edit by hand.'
 
-// Runs in the page: each picture's bytes to its size and the box around its pixels that are not fully transparent.
-async function measureInPage(pictures) {
-  const results = []
-  for (const base64 of pictures) {
-    const bytes = Uint8Array.from(atob(base64), char => char.charCodeAt(0))
-    let bitmap
-    try {
-      bitmap = await createImageBitmap(new Blob([bytes], { type: 'image/webp' }))
-    } catch (error) {
-      results.push({ error: String(error && error.message || error) })
-      continue
-    }
-    const { width, height } = bitmap
-    const context = new OffscreenCanvas(width, height).getContext('2d', { willReadFrequently: true })
-    context.drawImage(bitmap, 0, 0)
-    bitmap.close()
-    const pixels = context.getImageData(0, 0, width, height).data
-    let left = width, top = height, right = -1, bottom = -1
-    for (let y = 0; y < height; y++) {
-      for (let x = 0; x < width; x++) {
-        if (!pixels[(y * width + x) * 4 + 3]) continue
-        if (x < left) left = x
-        if (x > right) right = x
-        if (y < top) top = y
-        if (y > bottom) bottom = y
-      }
-    }
-    results.push({ width, height, box: right < 0 ? null : [left, top, right - left + 1, bottom - top + 1] })
-  }
-  return results
-}
-
 /** The pictures of a folder, `<id>.webp`, in the order of their ids. */
 function picturesIn(folder) {
   return readdirSync(folder).filter(name => /^[1-9]\d*\.webp$/.test(name))
@@ -100,27 +66,21 @@ function picturesIn(folder) {
 }
 
 /** The box of every picture, by card id. Fails on a picture that is not a plate's size or has nothing drawn in it. */
-export async function measure(folder) {
-  const ids = picturesIn(folder)
-  const codec = await openCodec()
+export function measure(folder) {
   const boxes = {}
   const problems = []
-  try {
-    // Some at a time: a call hands the pictures to the page as text.
-    for (let start = 0; start < ids.length; start += 40) {
-      const some = ids.slice(start, start + 40)
-      const measured = await codec.page.evaluate(measureInPage, some.map(id => readFileSync(join(folder, `${id}.webp`)).toString('base64')))
-      measured.forEach((result, i) => {
-        const id = some[i]
-        if (result.error) problems.push(`${id}.webp: the browser could not read the picture (${result.error})`)
-        else if (result.width !== PICTURE.width || result.height !== PICTURE.height)
-          problems.push(`${id}.webp: ${result.width} by ${result.height}, not a plate's ${PICTURE.width} by ${PICTURE.height}`)
-        else if (!result.box) problems.push(`${id}.webp: every pixel is transparent`)
-        else boxes[id] = result.box
-      })
+  for (const id of picturesIn(folder)) {
+    let read
+    try {
+      read = drawnBox(readFileSync(join(folder, `${id}.webp`)))
+    } catch (error) {
+      problems.push(`${id}.webp: the picture cannot be read: ${error.message}`)
+      continue
     }
-  } finally {
-    await codec.close()
+    if (read.width !== PICTURE.width || read.height !== PICTURE.height)
+      problems.push(`${id}.webp: ${read.width} by ${read.height}, not a plate's ${PICTURE.width} by ${PICTURE.height}`)
+    else if (!read.box) problems.push(`${id}.webp: every pixel is transparent`)
+    else boxes[id] = read.box
   }
   if (problems.length) throw new Error(problems.join('\n'))
   return boxes
@@ -137,7 +97,7 @@ export function framesFileText(boxes) {
   return JSON.stringify({ heights: String.fromCharCode(...Object.values(boxes).map(frameHeight)) }) + '\n'
 }
 
-async function main() {
+function main() {
   const { values } = parseArgs({
     options: {
       check: { type: 'boolean', default: false },
@@ -146,7 +106,7 @@ async function main() {
       frames: { type: 'string', default: FRAMES },
     },
   })
-  const boxes = await measure(values.pictures)
+  const boxes = measure(values.pictures)
   const texts = [[values.boxes, boxesText(boxes)], [values.frames, framesFileText(boxes)]]
 
   if (values.check) {
@@ -175,8 +135,10 @@ async function main() {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  main().catch(error => {
+  try {
+    main()
+  } catch (error) {
     console.error(error.message)
     process.exit(1)
-  })
+  }
 }
