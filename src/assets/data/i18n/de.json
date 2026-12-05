@@ -5591,6 +5591,54 @@
     "All cards": {
       "Translated": null
     },
+    "Historical plates": {
+      "Translated": "Historische Bildtafeln"
+    },
+    "These pictures are plates from old bird books, all in the public domain. Open a bird to see its plate whole, with its credit under it.": {
+      "Translated": "Diese Bilder sind Tafeln aus alten Vogelb\u00fcchern und alle gemeinfrei. \u00d6ffne einen Vogel, um seine Tafel ganz zu sehen; der Nachweis steht darunter."
+    },
+    "{plates} of the {birds} birds have a plate. The others keep their silhouette.": {
+      "Translated": "{plates} der {birds} V\u00f6gel haben eine Tafel. Die anderen behalten ihre Silhouette."
+    },
+    "Plate credits": {
+      "Translated": "Nachweise der Bildtafeln"
+    },
+    "Scan": {
+      "Translated": null
+    },
+    "{institution}, via {source}": {
+      "Translated": "{institution}, \u00fcber {source}"
+    },
+    "Source": {
+      "Translated": "Quelle"
+    },
+    "Also on the plate": {
+      "Translated": "Auch auf der Tafel"
+    },
+    "The plate may face the other way than the printed card. The beak icon shows the printed direction.": {
+      "Translated": "Die Tafel kann in die andere Richtung zeigen als die gedruckte Karte. Das Schnabelsymbol zeigt die gedruckte Richtung."
+    },
+    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
+      "Translated": "Die Vogelbilder sind Tafeln aus alten Vogelb\u00fcchern und alle gemeinfrei. Jede wurde aus einem Scan auf das Kartenformat zugeschnitten und wird sonst so gezeigt, wie sie gezeichnet wurde."
+    },
+    "The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.": {
+      "Translated": "Die Scans sind Dateien von Wikimedia Commons. Wo die Seite einer Datei die Bibliothek, das Museum oder eine andere Stelle nennt, von der der Scan stammt, nennt sie auch der Nachweis. Das Repository der Website f\u00fchrt jede Datei mit Adresse und Pr\u00fcfsumme auf, so wie sie am 4. Dezember 2026 von einem Programm abgerufen wurde, das dem Server sagt, welches Projekt anfragt."
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, or where its page says that the plate shows another bird.": {
+      "Translated": "Eine Tafel wird zur\u00fcckgehalten, und ihr Vogel beh\u00e4lt seine Silhouette, wenn die Datei nach dem Scannen ver\u00e4ndert wurde, wenn die Datei einen Urheberrechtsvermerk tr\u00e4gt, wenn ihre Seite eine Lizenz angibt, die diese Website noch nicht nachweisen kann, oder wenn ihre Seite sagt, dass die Tafel einen anderen Vogel zeigt."
+    },
+    "Public domain: the artist died more than 100 years ago": {
+      "Translated": "Gemeinfrei: Wer die Tafel schuf, starb vor mehr als 100 Jahren"
+    },
+    "Public domain: made before 1870, and the source states that its artist died more than 100 years ago": {
+      "Translated": "Gemeinfrei: vor 1870 entstanden; laut Quelle starb, wer die Tafel schuf, vor mehr als 100 Jahren"
+    },
+    "Public domain: published in the United States before 1929": {
+      "Translated": "Gemeinfrei: vor 1929 in den Vereinigten Staaten ver\u00f6ffentlicht"
+    },
+    "Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago": {
+      "Translated": "Gemeinfrei: vor mehr als 140 Jahren ver\u00f6ffentlicht; laut Quelle starb, wer das Werk schuf, vor mehr als 70 Jahren"
+    },
     "The bird": {
       "Translated": null
     },

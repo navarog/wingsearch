@@ -203,6 +203,11 @@ async function compose({ text, nameMax, nameMin, fitNameSource }) {
 
 const COMPONENTS = { Bird: 'app-bird-card', Hummingbird: 'app-hummingbird-card', Bonus: 'app-bonus-card' }
 
+// The value of the app's `assetPack` cookie that means the silhouettes (SILHOUETTES in
+// src/app/store/asset-packs.ts), and what a card drawn with any other pack asks for.
+export const PREVIEW_ASSET_PACK = 'silhouette'
+const OTHER_ART = /\/assets\/cards\/birds-[^/]+\//
+
 // Opens one page on the build and returns a function that draws a card on it. `warmup` cards are
 // drawn once first and thrown away: a face loads when text first uses it (Jost 300 italic, Open
 // Sans italic), and a card drawn while one was loading would be fitted in the fallback.
@@ -215,6 +220,9 @@ async function openRenderer(browser, outDir, warmup = []) {
     locale: 'en-US',
   })
   await serveFromDisk(context, outDir)
+  // A preview shows the printed card's silhouette, whichever bird pictures the site shows a visitor
+  // by default: the choice is a cookie, and this one says silhouettes.
+  await context.addCookies([{ name: 'assetPack', value: PREVIEW_ASSET_PACK, url: ORIGIN + BASE }])
   const page = await context.newPage()
   const errors = []
   page.on('pageerror', e => errors.push(e.message))
@@ -222,6 +230,7 @@ async function openRenderer(browser, outDir, warmup = []) {
   context.on('requestfinished', request => {
     const url = request.url()
     if (!url.startsWith(ORIGIN + '/') && !url.startsWith('data:')) errors.push(`request left the build: ${url}`)
+    if (OTHER_ART.test(url)) errors.push(`a preview was drawn with an art pack: ${url}`)
   })
   await page.goto(`${ORIGIN}${BASE}`)
   await page.addStyleTag({ content: DIALOG_CSS + FRAME_CSS })
