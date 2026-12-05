@@ -57,6 +57,8 @@ import { PagePlateComponent } from './page-plate/page-plate.component'
 import { CardPageBarComponent } from './bird-card/card-page-bar/card-page-bar.component'
 import { CardTilesComponent } from './bird-card/card-tiles/card-tiles.component'
 import { BonusStripComponent } from './bonus-card/bonus-strip/bonus-strip.component'
+import { RulingFinderComponent } from './ruling-finder/ruling-finder.component'
+import { RulingFinderLinkComponent } from './ruling-finder/ruling-finder-link.component'
 import { LenientUrlSerializer, ViewUrlStrategy } from './view-url-strategy'
 import { SitePlatformLocation } from './browser-history'
 
@@ -90,6 +92,8 @@ import { SitePlatformLocation } from './browser-history'
     CardPageBarComponent,
     CardTilesComponent,
     BonusStripComponent,
+    RulingFinderComponent,
+    RulingFinderLinkComponent,
   ],
   imports: [
     BrowserModule,

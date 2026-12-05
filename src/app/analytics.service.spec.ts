@@ -270,6 +270,21 @@ describe('AnalyticsService', () => {
       expect(JSON.stringify(cmds)).not.toContain('heron')
     })
 
+    // The rules question page keeps its question in the address as the list keeps the view.
+    it('is given without the question of the rules question page, before the page view is sent', () => {
+      openAt('?ask=Can%20I%20look%20through%20the%20discard%20pile%3F')
+      const analytics = TestBed.inject(AnalyticsService)
+      analytics.start('en')
+      analytics.accept()
+      analytics.pageAddress('?ask=Does%20a%20star%20nest%20count%3F')
+      analytics.sendEvent('Ruling source', { event_category: 'engagement' })
+
+      const cmds = commands()
+      expect(cmds.map(c => c[0])).toEqual(['js', 'set', 'set', 'config', 'event'])
+      expect(cmds[2]).toEqual(['set', 'page_location', page])
+      expect(JSON.stringify(cmds)).not.toMatch(/ask=|discard|star|nest/)
+    })
+
     it('is built the way the tag builds its own: no port, no fragment', () => {
       openAt('?fanart=on#rulings')
       const analytics = TestBed.inject(AnalyticsService)
@@ -405,6 +420,15 @@ describe('AnalyticsService', () => {
       expect(JSON.stringify(cmds)).not.toContain('tuck')
     })
 
+    // A result's card opened in a new tab: the page it came from is the question's address.
+    it('is given without the question when it is the rules question page', () => {
+      cameFrom(`${site}/rulings?ask=Can%20I%20look%20through%20the%20discard%20pile%3F`)
+      accept()
+
+      expect(referrers()).toEqual([`${site}/rulings`])
+      expect(JSON.stringify(commands())).not.toMatch(/ask=|discard/)
+    })
+
     it('keeps its path and the parameters that are not the view\'s, as they are written', () => {
       cameFrom(`${site}/card/270?utm_source=news+letter&find=moorhen&rulings=on`)
       accept()
@@ -476,6 +500,8 @@ describe('AnalyticsService', () => {
       for (const [address, held] of [
         [`${site}/?find=tuck&rulings=on`, true],
         [`${site}/card/270?utm_source=newsletter&nest=bowl`, true],
+        [`${site}/rulings?ask=Does+a+star+nest+count`, true],
+        [`${site}/rulings`, false],
         [`${site}/card/3`, false],
         [`${site}/?utm_source=newsletter`, false],
         ['https://www.example.org/?find=heron&nest=bowl', false],
