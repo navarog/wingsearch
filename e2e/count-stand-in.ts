@@ -56,6 +56,11 @@ export interface Counted {
   hits: URLSearchParams[]
   /** Requests to any other host. They are refused. */
   others: string[]
+  /**
+   * Requests to the site itself that are not a GET. The site only reads its own files: a count
+   * sent to an empty address would be a POST to the page's own.
+   */
+  written: string[]
   /** Uncaught errors in the page, and what it wrote to the console as an error. */
   errors: string[]
   consoleErrors: string[]
@@ -108,7 +113,7 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
   const served = new URL(local)
   const context = await browser.newContext({ ...device(), serviceWorkers: worker ? 'allow' : 'block', ...more, baseURL: shownAt })
   const told: Counted = {
-    page: null, context, counts: [], google: [], hits: [], others: [], errors: [], consoleErrors: [],
+    page: null, context, counts: [], google: [], hits: [], others: [], written: [], errors: [], consoleErrors: [],
     said: () => told.counts.map(({ to, fields }) => [to, ...Object.entries(fields).map(([name, value]) => `${name}=${value}`)].join(' ')),
     plain: () => told.said().map(count => count.replace(/ b=153$/, '')),
   }
@@ -151,6 +156,7 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
     if (made !== undefined) return route.fulfill({ contentType: 'text/html; charset=utf-8', body: made })
     // The site's own files, from the local server that serves the build.
     if (url.origin === shown.origin && url.pathname.startsWith(shown.pathname.replace(/\/$/, ''))) {
+      if (route.request().method() !== 'GET') told.written.push(`${route.request().method()} ${address}`)
       const response = await route.fetch({ url: served.origin + url.pathname + url.search, maxRedirects: 0 })
       const html = !asBuilt && (response.headers()['content-type'] || '').startsWith('text/html')
       return route.fulfill({ response, ...(html ? { body: withAddresses(await response.text(), visits, views) } : {}) })
@@ -171,6 +177,7 @@ export async function counted(browser: Browser, local: string, visit: Visit = {}
 export async function leave(told: Counted) {
   expect(told.errors, 'uncaught errors in the page').toEqual([])
   expect(told.others, 'requests to a host that is neither the site, the counter nor Google').toEqual([])
+  expect(told.written, 'requests to the site itself that are not a GET').toEqual([])
   await told.context.close()
 }
 
