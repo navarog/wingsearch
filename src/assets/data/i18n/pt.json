@@ -399,7 +399,7 @@
     "38": {
       "English name": "Black-Headed Gull",
       "Common name": null,
-      "Power text": "Roube 1 [wild] do estoque de outro jogador e coloque-o em seu estoque pessoal. Esse jogador ganha 1 [dice] do comedouro.",
+      "Power text": "Roube 1 [wild] do estoque de outro jogador e coloque-o em seu estoque pessoal. Esse jogador ganha 1 [die] do comedouro.",
       "Flavor text": null,
       "Note": "A comida que o outro jogador ganhar n\u00e3o precisa ser do mesmo tipo que foi roubado.",
       "Anatomist": "X",
@@ -905,7 +905,7 @@
     "84": {
       "English name": "Common Kingfisher",
       "Common name": null,
-      "Power text": "Roube 1 [wild] do estoque de outro jogador e estoque-o nesta carta. Esse jogador ganha 1 [dice] do comedouro.",
+      "Power text": "Roube 1 [wild] do estoque de outro jogador e estoque-o nesta carta. Esse jogador ganha 1 [die] do comedouro.",
       "Flavor text": null,
       "Note": "A comida que o outro jogador ganhar n\u00e3o precisa ser do mesmo tipo que foi roubado.",
       "Anatomist": null,
@@ -1158,7 +1158,7 @@
     "107": {
       "English name": "Eleonora's Falcon",
       "Common name": null,
-      "Power text": "Role todos os dados que n\u00e3o estejam no comedouro. Se algum for [rodnet], bote 1 [egg] nesta ave.",
+      "Power text": "Role todos os dados que n\u00e3o estejam no comedouro. Se algum for [rodent], bote 1 [egg] nesta ave.",
       "Flavor text": null,
       "Note": null,
       "Anatomist": null,
@@ -1182,7 +1182,7 @@
       "Common name": null,
       "Power text": "Quando outro jogador realizar a a\u00e7\u00e3o \"ganhar comida\", ganhe 1 [wild] do comedouro no final do turno dele.",
       "Flavor text": null,
-      "Note": "Se todos os dados do comedouro mostrarem a mesma face, voc\u00ea pode reinici\u00e1-lo antes de ganhar o [tipo de comida espec\u00edfico]. Se o comedouro n\u00e3o tiver nenhuma comida do [tipo de comida espec\u00edfico], voc\u00ea n\u00e3o ganha nada.",
+      "Note": "Se todos os dados do comedouro mostrarem a mesma face, voc\u00ea pode reinici\u00e1-lo antes de ganhar o tipo de comida espec\u00edfico. Se o comedouro n\u00e3o tiver nenhuma comida do tipo de comida espec\u00edfico, voc\u00ea n\u00e3o ganha nada.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -1213,7 +1213,7 @@
     "112": {
       "English name": "Eurasian Jay",
       "Common name": null,
-      "Power text": "Roube 1 [wild] do estoque de outro jogador e estoque-o nesta carta. Esse jogador ganha 1 [dice] do comedouro.",
+      "Power text": "Roube 1 [wild] do estoque de outro jogador e estoque-o nesta carta. Esse jogador ganha 1 [die] do comedouro.",
       "Flavor text": null,
       "Note": "A comida que o outro jogador ganhar n\u00e3o precisa ser do mesmo tipo que foi roubado.",
       "Anatomist": null,
@@ -1270,7 +1270,7 @@
       "Common name": null,
       "Power text": "Quando outro jogador realizar a a\u00e7\u00e3o \"ganhar comida\", ganhe 1 [wild] do comedouro no final do turno dele.",
       "Flavor text": null,
-      "Note": "Se todos os dados do comedouro mostrarem a mesma face, voc\u00ea pode reinici\u00e1-lo antes de ganhar o [tipo de comida espec\u00edfico]. Se o comedouro n\u00e3o tiver nenhuma comida do [tipo de comida espec\u00edfico], voc\u00ea n\u00e3o ganha nada.",
+      "Note": "Se todos os dados do comedouro mostrarem a mesma face, voc\u00ea pode reinici\u00e1-lo antes de ganhar o tipo de comida espec\u00edfico. Se o comedouro n\u00e3o tiver nenhuma comida do tipo de comida espec\u00edfico, voc\u00ea n\u00e3o ganha nada.",
       "Anatomist": null,
       "Cartographer": "X",
       "Historian": null,
@@ -1334,7 +1334,7 @@
     "123": {
       "English name": "European Turtle Dove",
       "Common name": null,
-      "Power text": "Compre 1 nova carta b\u00f4nus. Ent\u00e3o ganhe 1 [dice] do comedouro, bote 1 [egg] em qualquer ave, ou compre 1 [card].",
+      "Power text": "Compre 1 nova carta b\u00f4nus. Ent\u00e3o ganhe 1 [die] do comedouro, bote 1 [egg] em qualquer ave, ou compre 1 [card].",
       "Flavor text": null,
       "Note": null,
       "Anatomist": null,
@@ -1488,7 +1488,7 @@
     "137": {
       "English name": "Great Tit",
       "Common name": null,
-      "Power text": "Reinicie o comedouro. Se o fizer, ganhe 1 [dice] do comedouro ap\u00f3s ele ser reiniciado.",
+      "Power text": "Reinicie o comedouro. Se o fizer, ganhe 1 [die] do comedouro ap\u00f3s ele ser reiniciado.",
       "Flavor text": null,
       "Note": null,
       "Anatomist": null,
@@ -1763,7 +1763,7 @@
     "163": {
       "English name": "Little Owl",
       "Common name": null,
-      "Power text": "Roube 1 [wild] do estoque de outro jogador e estoque-o nesta carta. Esse jogador ganha 1 [dice] do comedouro.",
+      "Power text": "Roube 1 [wild] do estoque de outro jogador e estoque-o nesta carta. Esse jogador ganha 1 [die] do comedouro.",
       "Flavor text": null,
       "Note": "A comida que o outro jogador ganhar n\u00e3o precisa ser do mesmo tipo que foi roubado.",
       "Anatomist": null,
@@ -2005,7 +2005,7 @@
     "185": {
       "English name": "Parrot Crossbill",
       "Common name": null,
-      "Power text": "Remova 1 [dice] qualquer do comedouro, ent\u00e3o ganhe 1 [seed] do estoque.",
+      "Power text": "Remova 1 [die] qualquer do comedouro, ent\u00e3o ganhe 1 [seed] do estoque.",
       "Flavor text": null,
       "Note": "Voc\u00ea ganha [seed] um independente da face do dado de voc\u00ea remover do comedouro.",
       "Anatomist": "X",
@@ -2126,7 +2126,7 @@
     "197": {
       "English name": "Red-Backed Shrike",
       "Common name": null,
-      "Power text": "Roube 1 [wild] do estoque de outro jogador e estoque-o nesta carta. Esse jogador ganha 1 [dice] do comedouro.",
+      "Power text": "Roube 1 [wild] do estoque de outro jogador e estoque-o nesta carta. Esse jogador ganha 1 [die] do comedouro.",
       "Flavor text": null,
       "Note": "A comida que o outro jogador ganhar n\u00e3o precisa ser do mesmo tipo que foi roubado.",
       "Anatomist": "X",
@@ -2610,9 +2610,9 @@
     "244": {
       "English name": "White-Backed Woodpecker",
       "Common name": null,
-      "Power text": "Ganhe 1 [dice] do comedouro.",
+      "Power text": "Ganhe 1 [die] do comedouro.",
       "Flavor text": null,
-      "Note": "Se todos os dados do comedouro mostrarem a mesma face, voc\u00ea pode reinici\u00e1-lo antes de ganhar o [dice].",
+      "Note": "Se todos os dados do comedouro mostrarem a mesma face, voc\u00ea pode reinici\u00e1-lo antes de ganhar o [die].",
       "Anatomist": "X",
       "Cartographer": null,
       "Historian": null,
@@ -3523,7 +3523,7 @@
     "328": {
       "English name": "Rainbow Lorikeet",
       "Common name": null,
-      "Power text": "Descarte 1 [nectar] para o espa\u00e7o \u201cn\u00e9ctar gasto\u201d de seu [forest]. Se o fizer, ganhe 2 [dice] do comedouro.",
+      "Power text": "Descarte 1 [nectar] para o espa\u00e7o \u201cn\u00e9ctar gasto\u201d de seu [forest]. Se o fizer, ganhe 2 [die] do comedouro.",
       "Flavor text": null,
       "Note": null,
       "Anatomist": null,
@@ -3578,7 +3578,7 @@
     "333": {
       "English name": "Red-Winged Parrot",
       "Common name": null,
-      "Power text": "D\u00ea 1 [nectar] de seu estoque pessoal para outro jogador. Se o fizer, bote 2 [egg] nesta ave ou ganhe 2 [dice] do comedouro.",
+      "Power text": "D\u00ea 1 [nectar] de seu estoque pessoal para outro jogador. Se o fizer, bote 2 [egg] nesta ave ou ganhe 2 [die] do comedouro.",
       "Flavor text": null,
       "Note": null,
       "Anatomist": "X",
