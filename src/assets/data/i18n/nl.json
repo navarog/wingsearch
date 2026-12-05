@@ -6694,11 +6694,11 @@
     "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
       "Translated": "De vogelafbeeldingen zijn platen uit oude vogelboeken, allemaal in het publieke domein. Elke plaat is uit een scan op kaartformaat gesneden en wordt verder getoond zoals ze getekend is."
     },
-    "The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.": {
-      "Translated": "De scans zijn bestanden van Wikimedia Commons. Waar de pagina van een bestand de bibliotheek, het museum of een andere houder noemt waar de scan vandaan komt, noemt de bronvermelding die ook. De repository van de site vermeldt elk bestand met adres en controlegetal, zoals het op 4 december 2026 is opgehaald door een programma dat de server vertelt welk project erom vraagt."
+    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
+      "Translated": "De scans zijn bestanden van Wikimedia Commons of pagina's van boeken bij het Internet Archive. Waar de pagina van een bestand de bibliotheek, het museum of een andere houder noemt waar de scan vandaan komt, noemt de bronvermelding die ook; bij een boek van het Internet Archive is dat de bibliotheek die de beschrijving van het boek daar als bijdrager noemt. De repository van de site vermeldt elk bestand met adres en controlegetal, zoals het op 4 of 5 december 2026 is opgehaald door een programma dat zich bij de server bekendmaakt."
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, or where its page says that the plate shows another bird.": {
-      "Translated": "Een plaat wordt achtergehouden, en de vogel houdt zijn silhouet, als het bestand na het scannen is bewerkt, als het bestand een auteursrechtvermelding draagt, als de pagina een licentie noemt die deze site nog niet kan vermelden, of als de pagina zegt dat de plaat een andere vogel toont."
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.": {
+      "Translated": "Een plaat wordt achtergehouden, en de vogel houdt zijn silhouet, als het bestand na het scannen is bewerkt, als het bestand een recente auteursrechtvermelding draagt, als de pagina een licentie noemt die deze site nog niet kan vermelden, als de pagina zegt dat de plaat een andere vogel toont, of als bij het uitsnijden op kaartformaat een lichte vogel met het papier verloren gaat. Platen uit boeken bij het Internet Archive waarvan de vogel in een geschilderd tafereel staat, worden voorlopig achtergehouden."
     },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Publiek domein: de kunstenaar is meer dan 100 jaar geleden overleden"
@@ -6711,6 +6711,18 @@
     },
     "Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago": {
       "Translated": "Publiek domein: meer dan 140 jaar geleden gepubliceerd, en volgens de bron is de auteur meer dan 70 jaar geleden overleden"
+    },
+    "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": {
+      "Translated": "Publiek domein: uiterlijk in 1849 gedrukt, dus de kunstenaar kan niet na 1955 zijn overleden, en dat is meer dan 70 jaar geleden"
+    },
+    "The source states no rights in its record of the book.": {
+      "Translated": "De bron vermeldt geen rechten in haar beschrijving van het boek."
+    },
+    "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": {
+      "Translated": "De bron vermeldt in haar beschrijving van het boek een copyright van {year} en verder niets over rechten."
+    },
+    "{artist} died in {year}.": {
+      "Translated": "{artist} is in {year} overleden."
     },
     "Guess today's bird": {
       "Translated": null

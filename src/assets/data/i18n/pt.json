@@ -5202,11 +5202,11 @@
     "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
       "Translated": "As imagens das aves s\u00e3o pranchas de livros antigos de aves, todas em dom\u00ednio p\u00fablico. Cada uma foi recortada para a carta a partir de uma digitaliza\u00e7\u00e3o e, de resto, \u00e9 mostrada como foi desenhada."
     },
-    "The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.": {
-      "Translated": "As digitaliza\u00e7\u00f5es s\u00e3o arquivos do Wikimedia Commons. Quando a p\u00e1gina de um arquivo indica a biblioteca, o museu ou outra entidade de onde vem a digitaliza\u00e7\u00e3o, o cr\u00e9dito tamb\u00e9m indica. O reposit\u00f3rio do site lista cada arquivo com seu endere\u00e7o e sua soma de verifica\u00e7\u00e3o, tal como foi baixado em 4 de dezembro de 2026 por um programa que informa ao servidor qual projeto est\u00e1 pedindo."
+    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
+      "Translated": "As digitaliza\u00e7\u00f5es s\u00e3o arquivos do Wikimedia Commons ou p\u00e1ginas de livros do Internet Archive. Quando a p\u00e1gina de um arquivo indica a biblioteca, o museu ou outra entidade de onde vem a digitaliza\u00e7\u00e3o, o cr\u00e9dito tamb\u00e9m indica; em um livro do Internet Archive, \u00e9 a biblioteca que o registro do livro indica ali como contribuidora. O reposit\u00f3rio do site lista cada arquivo com seu endere\u00e7o e sua soma de verifica\u00e7\u00e3o, tal como foi baixado em 4 ou 5 de dezembro de 2026 por um programa que se identifica ao servidor."
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, or where its page says that the plate shows another bird.": {
-      "Translated": "Uma prancha fica de fora, e sua ave mant\u00e9m a silhueta, quando o arquivo foi alterado depois da digitaliza\u00e7\u00e3o, quando o arquivo traz um aviso de direitos autorais, quando sua p\u00e1gina indica uma licen\u00e7a que este site ainda n\u00e3o consegue creditar ou quando sua p\u00e1gina diz que a prancha mostra outra ave."
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.": {
+      "Translated": "Uma prancha fica de fora, e sua ave mant\u00e9m a silhueta, quando o arquivo foi alterado depois da digitaliza\u00e7\u00e3o, quando o arquivo traz um aviso recente de direitos autorais, quando sua p\u00e1gina indica uma licen\u00e7a que este site ainda n\u00e3o consegue creditar, quando sua p\u00e1gina diz que a prancha mostra outra ave ou quando o recorte para a carta faz uma ave clara desaparecer junto com o papel. As pranchas de livros do Internet Archive cuja ave est\u00e1 dentro de uma cena pintada ficam de fora por enquanto."
     },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Dom\u00ednio p\u00fablico: quem fez a prancha morreu h\u00e1 mais de 100 anos"
@@ -5219,6 +5219,18 @@
     },
     "Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago": {
       "Translated": "Dom\u00ednio p\u00fablico: publicada h\u00e1 mais de 140 anos, e a fonte indica que o autor morreu h\u00e1 mais de 70 anos"
+    },
+    "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": {
+      "Translated": "Dom\u00ednio p\u00fablico: impressa at\u00e9 1849, de modo que quem a fez n\u00e3o pode ter morrido depois de 1955, ou seja, h\u00e1 mais de 70 anos"
+    },
+    "The source states no rights in its record of the book.": {
+      "Translated": "A fonte n\u00e3o indica direitos em seu registro do livro."
+    },
+    "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": {
+      "Translated": "A fonte registra um copyright de {year} em seu registro do livro e n\u00e3o indica mais nada sobre direitos."
+    },
+    "{artist} died in {year}.": {
+      "Translated": "{artist} morreu em {year}."
     },
     "Guess today's bird": {
       "Translated": null
