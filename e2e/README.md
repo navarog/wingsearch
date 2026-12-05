@@ -326,12 +326,17 @@ the solved page) and fails on a font the site did not serve: a character that no
 fonts holds, as a tick is, would be drawn by whatever the visitor's device has.
 
 One group is a first visit, with the cookie question on the page and not answered, at 1280×800,
-960×800 and 390×844. On the list the link to the puzzle and the question's two buttons are each
-hit at their middle (the check [consent-placement.spec.ts](consent-placement.spec.ts) makes for
-the filter panel), as the page stands, scrolled to the screen's lower edge and with the filter
-panel open, and the link and the question must share no part of the screen. That is also done at
-850×800: from 850px the question lies in the room under the closed panel, where the link goes
-once the question is answered, and 850px is where the two are nearest. On the puzzle's page every
+960×800 and 390×844. On the list the links to the rules question page and to the puzzle, which
+share a row, and the question's two buttons are each hit at their middle (the check
+[consent-placement.spec.ts](consent-placement.spec.ts) makes for the filter panel), as the page
+stands, scrolled to the screen's lower edge and with the filter panel open, and neither link may
+share a part of the screen with the question. That is also done at 850×800: from 850px the
+question lies in the room under the closed panel, where the links go once the question is
+answered, and 850px is where they are nearest. The row itself is held at 1280×800, 850×800 and
+390×844, with the question unanswered, once it is answered and on a later visit: in a window on
+a desk the two links are one row and the first card starts where it starts with the row taken
+away, before the answer and after it; on the phone the puzzle's link is 48px under the rules
+link and the cards start 96px lower than without the two. On the puzzle's page every
 link, button, field, row of clues and listed bird is hit at its middle in each state of a game
 (the how-to-play sheet, the empty board, the list of birds, three guesses, a hint and the give-up
 question, the solved page, the results sheet and its question), and each state's controls must be
