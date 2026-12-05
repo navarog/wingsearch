@@ -1,0 +1,478 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { BrowserContext, Page, chromium } from '@playwright/test'
+import { test, expect, expectPath } from './fixtures'
+
+// "The bird" on a card's page: what old books say about the bird itself, after what the card says.
+// A few birds have it. Every sentence, number and picture line of it has a record in the repository
+// (scripts/bird-side/record), and test/bird-side.test.mjs holds the pages' files to that record. These
+// tests hold the page as a browser draws it to the same record, and to what a page of the site owes
+// its visitor: nothing reaches sideways, nothing lies over something else, the small "i" after a
+// statement works from the keyboard and under a finger, and no other host is asked for anything.
+//
+// The birds are taken from the list the site ships, so a bird that is added is tested without a line
+// here.
+
+const repo = (file: string) => readFileSync(join(__dirname, '..', file), 'utf8')
+const table = (file: string) => {
+  const [head, ...lines] = repo(file).split('\n').filter(Boolean)
+  const columns = head.split('\t')
+  return lines.map(line => Object.fromEntries(line.split('\t').map((cell, k) => [columns[k], cell])))
+}
+const CARDS: { id: number, 'Common name': string, 'Scientific name': string }[] = JSON.parse(repo('src/assets/data/master.json'))
+const BIRDS = Object.keys(JSON.parse(repo('src/assets/data/bird-side/index.json')).birds).map(bird => {
+  const card = CARDS.find(c => c['Scientific name'] === bird)
+  return { bird, id: card.id, name: card['Common name'] }
+})
+const FACTS = table('scripts/bird-side/record/FACTS.tsv')
+const TEXTS = table('scripts/bird-side/record/PAGE-TEXTS.tsv')
+const LABELS = repo('scripts/bird-side/labels.txt').split('\n').filter(line => line.trim() && !line.startsWith('#'))
+
+/** The marks a made text stands under: `data-<mark>` holds the key of its line in PAGE-TEXTS.tsv. */
+const MARKS = ['source', 'passage', 'credit', 'whose', 'conv', 'numlabel', 'looked', 'axis']
+/** What may stand outside every mark: the marks of a quotation and of a cut, and punctuation. */
+const LOOSE = '^[\\s“”…·(),.;:—–-]*$'
+
+const side = (page: Page) => page.locator('app-bird-side')
+
+async function open(page: Page, id: number) {
+  await page.goto(`card/${id}`)
+  await expect(side(page).locator('.p-sources')).toBeAttached()
+  await page.evaluate(() => document.fonts.ready)
+}
+
+/** Everything the bird side shows, with every box opened once: by mark, and what is outside every mark. */
+const drawn = (page: Page) => page.evaluate(async ({ marks, loose }) => {
+  const root = document.querySelector<HTMLElement>('app-bird-side')
+  const dialog = root.querySelector('dialog')
+  const LOOSE = new RegExp(loose, 'u')
+  const all = ['fact', 'label', 'card', ...marks].map(mark => `[data-${mark}]`).join(', ')
+  const out = { facts: [] as string[], texts: [] as string[], labels: [] as string[], strays: [] as string[], card: [] as string[] }
+  const take = (from: HTMLElement) => {
+    for (const el of from.querySelectorAll<HTMLElement>('[data-fact]')) out.facts.push(`${el.dataset.fact}\t${el.textContent}`)
+    for (const mark of marks)
+      for (const el of from.querySelectorAll<HTMLElement>(`[data-${mark}]`)) out.texts.push(`${mark}\t${el.dataset[mark]}\t${el.textContent}`)
+    // A picture's description: the place's own until the picture is there, then the picture's.
+    for (const el of from.querySelectorAll<HTMLElement>('[data-place]'))
+      out.texts.push(`alt\t${el.dataset.place}\t${el.getAttribute('aria-label') ?? el.querySelector('img')?.alt ?? ''}`)
+    for (const el of from.querySelectorAll<HTMLElement>('[data-label]')) out.labels.push(el.textContent)
+    for (const el of from.querySelectorAll<HTMLElement>('[data-card]')) out.card.push(el.textContent)
+    const walker = document.createTreeWalker(from, NodeFilter.SHOW_TEXT)
+    for (let node = walker.nextNode(); node; node = walker.nextNode())
+      if (!node.parentElement.closest(all) && !LOOSE.test(node.textContent)) out.strays.push(node.textContent.trim())
+    for (const el of from.querySelectorAll('[aria-label], [title], [placeholder]')) {
+      const said = el.getAttribute('aria-label') ?? el.getAttribute('title') ?? el.getAttribute('placeholder')
+      // What a screen reader is told and a reader does not see is a text of the page too.
+      if (el.matches('button.i, dialog')) out.labels.push(said.slice(0, said.indexOf(': ')))
+      else if (el.matches('[data-place]')) continue
+      else out.labels.push(said)
+    }
+  }
+  take(root)
+  const frame = () => new Promise(resolve => requestAnimationFrame(resolve))
+  for (const button of root.querySelectorAll<HTMLButtonElement>('button.i')) {
+    button.click()
+    await frame()
+    if (!dialog.open || !dialog.querySelector('.pop-body')) out.strays.push(`the box of “${button.getAttribute('aria-label')}” did not open`)
+    if (dialog.getAttribute('aria-label') !== button.getAttribute('aria-label')) out.strays.push(`the box of “${button.getAttribute('aria-label')}” has another name`)
+    take(dialog)
+    const closed = new Promise(resolve => dialog.addEventListener('close', resolve, { once: true }))
+    dialog.close()
+    await closed
+  }
+  return out
+}, { marks: MARKS, loose: LOOSE })
+
+/**
+ * What is wrong with the layout of the bird side as it stands: something that reaches past the sheet,
+ * a page that scrolls sideways, an "i" that is cut or lies on another, numbers of a ruler on each
+ * other, a bar's row whose parts overlap. On a phone also: a finger's area under 44px, or two that
+ * overlap.
+ */
+const layout = (page: Page, phone: boolean) => page.evaluate(phone => {
+  const wrong: string[] = []
+  const root = document.querySelector<HTMLElement>('app-bird-side')
+  const scroller = document.querySelector('.card-page')
+  const sheet = document.querySelector('.sheet')
+  const pad = parseFloat(getComputedStyle(sheet).paddingLeft)
+  const inside = { left: sheet.getBoundingClientRect().left + pad - 0.5, right: sheet.getBoundingClientRect().right - pad + 0.5 }
+  const name = (el: Element) => (el.getAttribute('aria-label') ?? el.textContent).trim().slice(0, 50) || el.className
+  const words = (el: Element) => { const range = document.createRange(); range.selectNodeContents(el); return range.getBoundingClientRect() }
+  const over = (a: DOMRect, b: DOMRect) => Math.min(a.right, b.right) - Math.max(a.left, b.left) > 0.5 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 0.5
+
+  if (scroller.scrollWidth > scroller.clientWidth) wrong.push(`the page scrolls sideways: ${scroller.scrollWidth}px in ${scroller.clientWidth}px`)
+  if (document.documentElement.scrollWidth > window.innerWidth) wrong.push('the window scrolls sideways')
+  for (const el of root.querySelectorAll<HTMLElement>('*')) {
+    if (el.closest('dialog') || !el.getClientRects().length) continue
+    const box = el.getBoundingClientRect()
+    if (box.left < inside.left || box.right > inside.right) wrong.push(`“${name(el)}” (${el.tagName.toLowerCase()}.${el.className}) reaches past the sheet`)
+  }
+  // the numbers under a ruler, and the unit after them
+  for (const axis of root.querySelectorAll('.r-axis')) {
+    const numbers = [...axis.querySelectorAll('.t'), axis.querySelector('.r-val')].map(words)
+    for (let k = 1; k < numbers.length; k++)
+      if (numbers[k].left < numbers[k - 1].right + 1) wrong.push(`two numbers of a ruler touch: ${Math.round(numbers[k - 1].right)} and ${Math.round(numbers[k].left)}`)
+  }
+  // a row of a ruler: the name, the bar's track and the number stand clear of each other
+  for (const row of root.querySelectorAll('.r-row')) {
+    const cells = [...row.children].filter(cell => cell.getClientRects().length).map(cell => cell.getBoundingClientRect())
+    for (let a = 0; a < cells.length; a++)
+      for (let b = a + 1; b < cells.length; b++)
+        if (over(cells[a], cells[b])) wrong.push(`the parts of a ruler’s row overlap: “${name(row)}”`)
+  }
+  // the picture stands clear of the facts beside or under it
+  const hero = root.querySelector('figure.hero')?.getBoundingClientRect()
+  const list = root.querySelector('.facts')?.getBoundingClientRect()
+  if (hero && list && over(hero, list)) wrong.push('the picture lies over the fun facts')
+  // the year and the names of the list of names
+  for (const row of root.querySelectorAll('.namelist > li'))
+    if (over(row.querySelector('.y').getBoundingClientRect(), row.querySelector('.nm').getBoundingClientRect())) wrong.push(`a year lies over its name: “${name(row)}”`)
+
+  // every "i": whole, and clear of every other
+  const buttons = [...root.querySelectorAll<HTMLElement>('button.i')]
+  const rings = buttons.map(button => button.getBoundingClientRect())
+  rings.forEach((ring, k) => {
+    if (Math.abs(ring.width - 24) > 0.5 || Math.abs(ring.height - 24) > 0.5) wrong.push(`the “i” of “${name(buttons[k])}” is not a whole ring`)
+    for (let j = k + 1; j < rings.length; j++) if (over(ring, rings[j])) wrong.push(`two “i” lie on each other: “${name(buttons[k])}” and “${name(buttons[j])}”`)
+  })
+  if (phone) {
+    // a finger's area: the ring's own 44px, a link's box
+    const targets = [...buttons, ...root.querySelectorAll<HTMLElement>('a.out')].filter(el => !el.closest('dialog') && el.getClientRects().length)
+    const areas = targets.map(el => {
+      const box = el.getBoundingClientRect()
+      if (!el.matches('button.i')) return box
+      const reach = getComputedStyle(el, '::after')
+      const [width, height] = [parseFloat(reach.width), parseFloat(reach.height)]
+      return new DOMRect(box.left + box.width / 2 - width / 2, box.top + box.height / 2 - height / 2, width, height)
+    })
+    areas.forEach((area, k) => {
+      if (area.height < 44 || targets[k].matches('button.i') && area.width < 44)
+        wrong.push(`the finger’s area of “${name(targets[k])}” is ${Math.round(area.width)}×${Math.round(area.height)}px`)
+      for (let j = k + 1; j < areas.length; j++)
+        if (over(area, areas[j])) wrong.push(`two fingers’ areas overlap: “${name(targets[k])}” and “${name(targets[j])}”`)
+    })
+  }
+  return [...new Set(wrong)]
+}, phone)
+
+test('every text under “The bird” is a statement, a made text or a label, and is the text on record', async ({ page }) => {
+  for (const { bird, id, name } of BIRDS) {
+    await open(page, id)
+    const on = await drawn(page)
+    const where = `${name} (card/${id})`
+
+    expect(on.strays, `${where}: texts outside every mark`).toEqual([])
+    // Every statement the page shows has its lines, with these words, and every line is shown.
+    expect([...new Set(on.facts)].sort(), `${where}: statements against FACTS.tsv`)
+      .toEqual([...new Set(FACTS.filter(row => row.bird === bird).map(row => `${row.fact}\t${row.shown}`))].sort())
+    // Every other text is a line of PAGE-TEXTS.tsv, and every line is shown: the passages and where they
+    // stand, whose words they are, the figures behind the numbers, the pictures' lines, the rulers' numbers.
+    expect([...new Set(on.texts)].sort(), `${where}: made texts against PAGE-TEXTS.tsv`)
+      .toEqual([...new Set(TEXTS.filter(row => row.bird === bird).map(row => `${row.mark}\t${row.key}\t${row.text}`))].sort())
+    // What is left is the site's own words, each a line of the list of labels.
+    expect([...new Set(on.labels)].filter(label => !LABELS.includes(label)), `${where}: labels that are not in labels.txt`).toEqual([])
+    expect(new Set(on.card), `${where}: the bird’s own bar is named as its card names it`).toEqual(new Set([name]))
+
+    // The parts in their order, under one heading that follows the page's own.
+    expect(await page.locator('.card-page :is(h1, h2, h3, h4)').evaluateAll(headings => headings
+      .filter(h => h.closest('app-bird-side') || h.tagName === 'H1').map(h => `${h.tagName} ${h.textContent.trim()}`)), where)
+      .toEqual([`H1 ${name}`, 'H2 The bird', 'H3 Fun facts', 'H3 What it eats', 'H3 How it’s built', 'H3 Where it lives', 'H3 The name', 'H3 Sources'])
+    expect(await page.locator('.sheet > *').last().evaluate(part => part.tagName), `${where}: the bird side is the last part`).toBe('APP-BIRD-SIDE')
+
+    // A bar is as wide as its number says: the number as the page shows it, of the ruler's end.
+    const bars = await side(page).locator('[data-bar]').evaluateAll(all => all.map((bar: HTMLElement) => ({
+      entry: bar.dataset.bar, end: Number(bar.dataset.end), share: bar.getBoundingClientRect().width / bar.parentElement.getBoundingClientRect().width,
+    })))
+    expect(bars.length, where).toBeGreaterThan(2)
+    for (const bar of bars) {
+      const shown = FACTS.find(row => row.bird === bird && row.kind === 'number' && row.entry === bar.entry).shown
+      const amount = Number(/(\d+(?:\.\d+)?)\s*(cm|%)$/.exec(shown)[1])
+      expect(Math.abs(bar.share - amount / bar.end), `${where}: the bar of ${bar.entry} (${shown} of ${bar.end})`).toBeLessThanOrEqual(0.006)
+    }
+
+    // What is only drawn is hidden from a screen reader, and each "i" has a name of its own.
+    expect(await side(page).locator('svg, .r-axis, mat-icon').evaluateAll(all => all.filter(el => !el.closest('[aria-hidden="true"]')).length), where).toBe(0)
+    const names = await side(page).locator('button.i').evaluateAll(all => all.map(button => button.getAttribute('aria-label')))
+    expect(new Set(names).size, `${where}: the names of the “i”`).toBe(names.length)
+  }
+})
+
+test('the check of the texts finds a text that is outside every mark', async ({ page }) => {
+  await open(page, BIRDS[0].id)
+  await side(page).locator('.facts li').first().evaluate(fact => fact.appendChild(document.createTextNode('It is the only bird of its kind.')))
+
+  expect((await drawn(page)).strays).toEqual(['It is the only bird of its kind.'])
+})
+
+test('nothing of the bird side reaches sideways or lies on something else, at the widths where its layout changes', async ({ page, isMobile }) => {
+  // The break points are 760, 900 and 1000px; the sheet is at its widest from 1240px.
+  const widths = isMobile ? [320, 360, 390, 414, 600, 760] : [761, 900, 901, 1000, 1001, 1199, 1280, 1536]
+  const height = page.viewportSize().height
+  for (const { id, name } of BIRDS) {
+    await open(page, id)
+    for (const width of widths) {
+      await page.setViewportSize({ width, height })
+      expect(await layout(page, isMobile), `${name} at ${width}px`).toEqual([])
+    }
+    await page.setViewportSize({ width: widths[0], height })
+  }
+})
+
+test('with the reader’s text at 20 and 24px the bird side is whole on a narrow phone', async ({ baseURL, isMobile }) => {
+  test.skip(!isMobile, 'a phone’s widths')
+  test.slow()
+  // The text size a reader sets in the browser. A page cannot set it, so the browser is started with it.
+  for (const size of [20, 24]) {
+    const browser = await chromium.launch({ args: [`--blink-settings=defaultFontSize=${size}`] })
+    try {
+      const context = await browser.newContext({ baseURL, viewport: { width: 320, height: 700 }, isMobile: true, hasTouch: true, serviceWorkers: 'block' })
+      await alone(context, baseURL)
+      const page = await context.newPage()
+      for (const { id, name } of BIRDS) {
+        await open(page, id)
+        expect(await page.evaluate(() => getComputedStyle(document.documentElement).fontSize), 'the text size took').toBe(`${size}px`)
+        for (const width of [320, 360, 390]) {
+          await page.setViewportSize({ width, height: 700 })
+          expect(await layout(page, true), `${name} at ${width}px, text ${size}px`).toEqual([])
+        }
+        await page.setViewportSize({ width: 320, height: 700 })
+        // A long box at that size: "Close" stays above the text, and the text scrolls under nothing.
+        await side(page).locator('button.i').first().evaluate((button: HTMLElement) => button.click())
+        expect(await boxLayout(page), `${name}: the box at 320px, text ${size}px`).toEqual([])
+      }
+    } finally {
+      await browser.close()
+    }
+  }
+})
+
+/** A context of a browser this file started itself asks no other host for anything either. */
+async function alone(context: BrowserContext, baseURL: string) {
+  const origin = new URL(baseURL).origin
+  await context.route(url => /^(https?|wss?):/.test(url.href) && !url.href.startsWith(origin), route => route.abort('blockedbyclient'))
+}
+
+/** What is wrong with the open box: it reaches past the window, or its text can pass under "Close". */
+const boxLayout = (page: Page) => page.evaluate(async () => {
+  const wrong: string[] = []
+  await new Promise(resolve => requestAnimationFrame(resolve))
+  const dialog = document.querySelector('app-bird-side dialog')
+  const box = dialog.getBoundingClientRect()
+  const head = dialog.querySelector('.pop-head').getBoundingClientRect()
+  const close = dialog.querySelector('button.shut').getBoundingClientRect()
+  const body = dialog.querySelector('.pop-body')
+  if (!body) return ['the box did not open']
+  if (box.left < 0 || box.top < 0 || box.right > window.innerWidth || box.bottom > window.innerHeight) wrong.push('the box reaches past the window')
+  if (close.bottom > head.bottom + 0.5 || close.left < box.left || close.right > box.right) wrong.push('“Close” is not whole in the head of the box')
+  body.scrollTop = body.scrollHeight
+  const text = body.getBoundingClientRect()
+  if (text.top < head.bottom - 0.5) wrong.push('the text of the box reaches under “Close”')
+  if (getComputedStyle(body).overflowY !== 'auto' || body.scrollWidth > body.clientWidth) wrong.push('the text of the box does not scroll up and down only')
+  if (text.bottom > box.bottom + 0.5) wrong.push('the text of the box reaches past the box')
+  return wrong
+})
+
+test('the small “i” opens its box from the keyboard, the box keeps Escape to itself, and the focus comes back', async ({ page }) => {
+  const { id, name } = BIRDS[0]
+  await open(page, id)
+  const button = side(page).getByRole('button', { name: 'Where this is from: Its bill curves to the right.' })
+  await button.focus()
+  await page.keyboard.press('Enter')
+
+  // A dialog named after the statement, with "Close" first; the rest of the page cannot be reached.
+  const box = page.getByRole('dialog', { name: 'Where this is from: Its bill curves to the right.' })
+  await expect(box).toBeVisible()
+  await expect(box.getByRole('button', { name: 'Close' })).toBeFocused()
+  await expect(box.locator('blockquote')).toHaveCount(2)
+  expect(await boxLayout(page)).toEqual([])
+  // Tab stays in the box: "Close", the links to the scans, and round again.
+  const links = await box.getByRole('link').count()
+  for (let k = 0; k < links; k++) {
+    await page.keyboard.press('Tab')
+    await expect(box.getByRole('link').nth(k)).toBeFocused()
+  }
+  // A link to the scan leaves the site as the site's other outward links do.
+  await expect(box.getByRole('link').first()).toHaveAttribute('target', '_blank')
+  await expect(box.getByRole('link').first()).toHaveAttribute('rel', 'noopener noreferrer')
+  await expect(box.getByRole('link').first()).toHaveAttribute('href', /^https:\/\/archive\.org\/details\//)
+
+  // Escape closes the box and not the page behind it.
+  await page.keyboard.press('Escape')
+  await expect(box).toBeHidden()
+  await expectPath(page, `card/${id}`)
+  await expect(page.locator('.card-page .sheet .card-content .title')).toHaveText(name)
+  await expect(button).toBeFocused()
+
+  // Space opens it too, and "Close" closes it.
+  await page.keyboard.press('Space')
+  await expect(box).toBeVisible()
+  await page.keyboard.press('Enter')
+  await expect(box).toBeHidden()
+  await expect(button).toBeFocused()
+
+  // The longest box: the keys that scroll reach its text, which never passes under "Close".
+  const longest = await side(page).locator('button.i').evaluateAll(async (buttons: HTMLElement[]) => {
+    const dialog = document.querySelector<HTMLDialogElement>('app-bird-side dialog')
+    let best = { at: 0, height: 0 }
+    for (const [at, button] of buttons.entries()) {
+      button.click()
+      await new Promise(resolve => requestAnimationFrame(resolve))
+      const height = dialog.querySelector('.pop-body').scrollHeight
+      if (height > best.height) best = { at, height }
+      const closed = new Promise(resolve => dialog.addEventListener('close', resolve, { once: true }))
+      dialog.close()
+      await closed
+    }
+    return best.at
+  })
+  // In a low window, so that the box is longer than the window on a wide screen too.
+  await page.setViewportSize({ width: page.viewportSize().width, height: 420 })
+  await side(page).locator('button.i').nth(longest).focus()
+  await page.keyboard.press('Enter')
+  const text = page.locator('app-bird-side dialog .pop-body')
+  await expect(text).toBeVisible()
+  expect(await text.evaluate(body => body.scrollHeight > body.clientHeight), 'the longest box is longer than the window').toBe(true)
+  await page.keyboard.press('End')
+  await expect.poll(() => text.evaluate(body => Math.round(body.scrollTop + body.clientHeight - body.scrollHeight))).toBe(0)
+  expect(await boxLayout(page)).toEqual([])
+  await page.keyboard.press('Escape')
+  await expect(page.locator('.card-page')).toBeVisible()
+})
+
+test('on a first visit, with the cookie question unanswered, every control of the bird side takes its own press', async ({ page, guard, isMobile }) => {
+  // The widths at which the cookie question stands in another place of the page behind.
+  for (const width of isMobile ? [390] : [1280, 1000]) {
+    await page.setViewportSize({ width, height: page.viewportSize().height })
+    for (const { id, name } of BIRDS) {
+      await open(page, id)
+      expect(await page.evaluate(() => document.cookie), 'the question is unanswered').not.toContain('consent')
+      // The first and the last "i", and a link of the sources: each is what lies at its own middle.
+      const controls = [side(page).locator('button.i').first(), side(page).locator('button.i').last(), side(page).locator('.p-sources a.out').first()]
+      for (const control of controls) {
+        await control.scrollIntoViewIfNeeded()
+        expect(await control.evaluate(el => {
+          const box = el.getBoundingClientRect()
+          const hit = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2)
+          return el === hit || el.contains(hit)
+        }), `${name} at ${width}px: ${await control.evaluate(el => el.getAttribute('aria-label') ?? el.textContent)}`).toBe(true)
+      }
+      // A press on an "i" opens its box, and a press on "Close" closes it.
+      const button = side(page).locator('button.i').first()
+      await (isMobile ? button.tap() : button.click())
+      const box = page.getByRole('dialog', { name: await button.getAttribute('aria-label') })
+      await expect(box).toBeVisible()
+      const close = box.getByRole('button', { name: 'Close' })
+      if (isMobile) expect((await close.boundingBox()).height, 'a finger’s size').toBeGreaterThanOrEqual(44)
+      await (isMobile ? close.tap() : close.click())
+      await expect(box).toBeHidden()
+      // A press beside the box closes the box, and the page stays.
+      await (isMobile ? button.tap() : button.click())
+      await expect(box).toBeVisible()
+      await page.mouse.click(5, 5)
+      await expect(box).toBeHidden()
+      await expect(page.locator('.card-page .sheet')).toBeVisible()
+      await expectPath(page, `card/${id}`)
+    }
+  }
+  // Nothing was asked of another host: the fixture fails the test on any such request, and none
+  // was even attempted.
+  const origin = new URL(page.url()).origin
+  expect(guard.requests.filter(url => !url.startsWith(origin))).toEqual([])
+})
+
+test('a picture of the bird side is asked for when its place comes near, and nothing moves when it arrives', async ({ page, guard }) => {
+  const pictures = () => guard.requests.filter(url => /\/assets\/bird-side\//.test(url)).map(url => url.split('/').pop())
+  for (const { id, name } of BIRDS) {
+    guard.requests.length = 0
+    await open(page, id)
+    await page.waitForLoadState('networkidle')
+    // The page is at its top, where the card is: no picture of the bird side has been asked for.
+    expect(pictures(), `${name}: asked for before the page was scrolled`).toEqual([])
+
+    const places = side(page).locator('[data-place]')
+    for (let k = 0; k < await places.count(); k++) {
+      const place = places.nth(k)
+      const figure = await place.getAttribute('data-place')
+      const before = await place.evaluate(el => { const box = el.getBoundingClientRect(); return [Math.round(box.width), Math.round(box.height)] })
+      await place.scrollIntoViewIfNeeded()
+      const picture = place.locator('img')
+      await expect.poll(() => picture.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0).catch(() => false), `${name}: ${figure} is drawn`).toBe(true)
+      expect(pictures()).toContain(`${figure}.webp`)
+      // The place had the picture's shape before the picture was there.
+      expect(await place.evaluate(el => { const box = el.getBoundingClientRect(); return [Math.round(box.width), Math.round(box.height)] }), `${name}: ${figure}`).toEqual(before)
+      expect((await picture.getAttribute('alt')).length, `${name}: ${figure} says what it shows`).toBeGreaterThan(30)
+    }
+  }
+})
+
+test('with the cookie question answered with Accept, the bird side tells analytics nothing', async ({ page, context, guard, baseURL }) => {
+  await context.addCookies([{ name: 'consent', value: 'granted', url: baseURL }])
+  const { id } = BIRDS[0]
+  await open(page, id)
+  await page.waitForLoadState('networkidle')
+  // What the site itself has said to the tag for this page: the commands of a page that was opened.
+  const said = () => page.evaluate(() => ((window as unknown as { dataLayer?: unknown[] }).dataLayer ?? []).length)
+  const before = await said()
+  expect(before, 'the visitor accepted, so the tag is started').toBeGreaterThan(0)
+
+  // Everything a reader can do with the bird side: open a box, follow nothing, close it, see a picture.
+  const button = side(page).locator('button.i').first()
+  await button.scrollIntoViewIfNeeded()
+  await button.click()
+  await expect(page.locator('app-bird-side dialog .pop-body')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await side(page).locator('[data-place]').first().scrollIntoViewIfNeeded()
+  await side(page).locator('.p-sources').scrollIntoViewIfNeeded()
+  await expect(side(page).locator('[data-place] img').first()).toBeVisible()
+
+  expect(await said(), 'no command was given to the tag for any of it').toBe(before)
+  // The only other host the page turned to is the analytics tag's, which these tests refuse.
+  const origin = new URL(page.url()).origin
+  const outside = guard.requests.filter(url => !url.startsWith(origin))
+  expect(outside.every(url => /googletagmanager\.com|google-analytics\.com|analytics\.google\.com/.test(url)), outside.join(' ')).toBe(true)
+  expect(outside.filter(url => /bird-side|bird_side|Where%20this/i.test(url))).toEqual([])
+})
+
+test('on paper a page with the bird side runs over as many sheets as it needs, and no sheet ends inside a fact', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'paper has one width')
+  const { id } = BIRDS[0]
+  await open(page, id)
+  const tall = () => page.evaluate(() => {
+    const scroller = document.querySelector('.card-page')
+    return {
+      whole: scroller.scrollHeight, shown: scroller.clientHeight, scrolls: getComputedStyle(scroller).overflowY,
+      pinned: getComputedStyle(document.documentElement).position,
+    }
+  })
+  // On a screen the page is a window's height and scrolls, with the list pinned behind it.
+  const screen = await tall()
+  expect(screen.whole).toBeGreaterThan(screen.shown)
+  expect(screen.pinned).toBe('fixed')
+
+  // For paper the pictures are asked for at once, and nothing is left to scroll: the page is as tall
+  // as all of it, so a printer has all of it.
+  await page.evaluate(() => window.dispatchEvent(new Event('beforeprint')))
+  await page.emulateMedia({ media: 'print' })
+  await expect(side(page).locator('[data-place] img')).toHaveCount(await side(page).locator('[data-place]').count())
+  const paper = await tall()
+  expect(paper.whole).toBe(paper.shown)
+  // A box that scrolls is not cut at the end of a sheet, so the page must not be one on paper.
+  expect(paper.scrolls).toBe('visible')
+  expect(paper.pinned).toBe('static')
+  await expect(page.locator('.card-page .page-bar')).toBeHidden()
+  await expect(side(page).locator('button.i').first()).toBeHidden()
+  // What must stay whole on one sheet says so.
+  const kept = await side(page).locator('.facts > li, .blk, figure, .nb, .ruler, .r-row, .tile, .namelist > li, .p-sources li')
+    .evaluateAll(all => all.filter(el => getComputedStyle(el).breakInside !== 'avoid').length)
+  expect(kept).toBe(0)
+})
+
+test('a bird without a bird side has the page it always had', async ({ page, guard }) => {
+  const other = CARDS.find(card => !BIRDS.some(b => b.id === card.id) && card.id > 2)
+  await page.goto(`card/${other.id}`)
+  await expect(page.locator('.card-page .sheet .card-content .title')).toHaveText(other['Common name'])
+  await page.waitForLoadState('networkidle')
+
+  await expect(side(page)).toHaveCount(0)
+  expect(guard.requests.filter(url => /bird-side/.test(url)), 'nothing of the bird side is asked for').toEqual([])
+})

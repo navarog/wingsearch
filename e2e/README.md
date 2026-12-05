@@ -287,6 +287,29 @@ must read "AI-made (Stable Diffusion)", its dialog must say so and link to the s
 cards must show the pack's pictures. Without `E2E_AI_PACK` the same build fails every test of the
 file, as a public build that had the pack would.
 
+[bird-side.spec.ts](bird-side.spec.ts) is about "The bird", the part a few birds' pages end with
+(see [scripts/bird-side](../scripts/bird-side/README.md)). It takes its birds from the list the
+site ships. On each page, with every small "i" opened once, every text must be a statement with
+exactly the words of its lines in `record/FACTS.tsv`, a text of `record/PAGE-TEXTS.tsv` (a
+passage, where it stands, a picture's description and its lines, a ruler's numbers) or a label
+of `labels.txt`, and every line of the record must be shown; a text that is none of them fails,
+and one test plants such a text to see the check find it. The parts must come in their order
+under one heading, a bar must be as wide as its number says, and what is only drawn must be
+hidden from a screen reader. At the widths where the layout changes (320 to 760px on the phone,
+761 to 1536px on the desktop) nothing may reach past the sheet or lie on something else, the
+numbers under a ruler must stand apart, and on the phone every "i" and every outward link must
+be a finger's size with no two areas overlapping. One test starts a browser of its own with the
+reader's text size at 20 and at 24px (`--blink-settings=defaultFontSize`, which a page cannot
+set) and holds the same at 320, 360 and 390px. From the keyboard, Enter and Space on an "i" must
+open a dialog named after its statement with "Close" first, Tab must stay in it, the keys that
+scroll must reach its text, which never passes under "Close", and Escape must close the box and
+not the page, with the focus back on the "i". On a first visit, with the cookie question
+unanswered, the controls must take their own presses at 1280, 1000 and 390px. A picture must be
+asked for only when its place comes near, and its place must have its shape before. With
+cookies accepted, nothing the bird side does may add a command for the analytics tag. On paper
+(`print` media) the page must be let go of its scroller, so that a printer has all of it. And a
+bird without a bird side must ask for nothing of it.
+
 [bird-art.spec.ts](bird-art.spec.ts) is not about the site: it runs the maintainer's tool for
 bird pictures that players send, `scripts/bird-art/bird-art.mjs`, which decodes and encodes
 with this browser and draws its preview on the card of the build under test. Every picture is a
