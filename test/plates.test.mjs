@@ -95,9 +95,20 @@ const ARCHIVE = 'Internet Archive'
 const painterOf = plate => plate.ground === 'artist' ? undefined : plate.evidence.painter
 // The licences the site owner allowed, by version, with the address of each one's text. NC and ND
 // are not among them and never will be; another version is listed once its text has been read.
+// "states" is how a page's words name each. What stands after the version is part of the licence:
+// a port (cc-by-2.0-de, "Attribution 2.0 Germany") is the licence as one country's law has it,
+// which is another text, and "Generic", "Unported" and "International" name the text that is none.
+const NO_PORT = String.raw`(?![\w,-])(?!\s+(?!Generic\b|Unported\b|International\b)[A-Z])`
 const LICENCES = {
-    'CC BY 2.0': { url: 'https://creativecommons.org/licenses/by/2.0/', states: /Attribution 2\.0|cc-by-2\.0/i },
-    'CC BY-SA 4.0': { url: 'https://creativecommons.org/licenses/by-sa/4.0/', states: /Attribution-Share ?Alike 4\.0|cc-by-sa-4\.0/i, sameLicence: true },
+    'CC BY 2.0': {
+        url: 'https://creativecommons.org/licenses/by/2.0/',
+        states: new RegExp(String.raw`(?:[Aa]ttribution 2\.0|[Cc][Cc]-[Bb][Yy]-2\.0)${NO_PORT}`),
+    },
+    'CC BY-SA 4.0': {
+        url: 'https://creativecommons.org/licenses/by-sa/4.0/',
+        states: new RegExp(String.raw`(?:[Aa]ttribution-[Ss]hare ?[Aa]like 4\.0|[Cc][Cc]-[Bb][Yy]-[Ss][Aa]-4\.0)${NO_PORT}`),
+        sameLicence: true,
+    },
 }
 const titleOf = licence => `${licence.name} ${licence.version}`
 const licenceOf = plate => ({
@@ -1073,7 +1084,7 @@ const REFUSED = [
         changed(LICENSED, plate => { plate.read.licence = [{ field: 'Licensing', words: 'This file is licensed under the Creative Commons Attribution license.' }] }),
         /"read\.licence": the quoted words name CC BY, and the record says CC BY 2\.0\. Words that name another licence, or none with its version/],
     ['contradiction: the page states two licences', changed(LICENSED, plate => { plate.pageSays.licence += ' | CC-BY-SA-4.0' }),
-        /"pageSays\.licence": the page states CC BY 2\.0, CC BY-SA 4\.0, and the record says CC BY 2\.0\. A page that states another licence, or more than one, does not say clearly/],
+        /"pageSays\.licence": the page states CC BY 2\.0, CC BY-SA 4\.0, and the record says CC BY 2\.0\. A page that states another licence, or a second one beside it, does not say clearly/],
     ['contradiction: the page states another licence than the record', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-SA-4.0') }),
         /"pageSays\.licence": the page states CC BY-SA 4\.0, and the record says CC BY 2\.0\./],
     ['contradiction: the words quoted name a second licence', changed(LICENSED, plate => {
@@ -1081,6 +1092,26 @@ const REFUSED = [
     }), /"read\.licence": the quoted words name CC BY-SA 4\.0, and the record says CC BY 2\.0\./],
     ['a licence the page does not state', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0 | ', '') }),
         /"pageSays\.licence": the source's own statement of CC BY 2\.0/],
+    // What stands after the version is part of the licence. A port is the licence as one country's law
+    // has it: another text at another address, and none is listed. The credit would link the wrong text.
+    ['a port: the tag of the page names CC BY 2.0 as Germany has it', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-2.0-DE') }),
+        /"pageSays\.licence": the page states CC BY 2\.0 DE, and the record says CC BY 2\.0\. .* stays out of the pack\. A ported licence is the licence as the law of one country has it: another text at another address, and ALLOWED_LICENCES lists none/],
+    ['a port: the words quoted name it', changed(LICENSED, plate => {
+        plate.read.licence = [{ field: 'Licensing', words: 'This file is licensed under the Creative Commons Attribution 2.0 Germany license.' }]
+    }), /"read\.licence": the quoted words name CC BY 2\.0 Germany, and the record says CC BY 2\.0\. .*\. A ported licence is the licence as the law of one country has it/],
+    ['a port: the record names it too', underLicence((licence, plate) => {
+        licence.version = '2.0 DE'
+        licence.url = 'https://creativecommons.org/licenses/by/2.0/de/'
+        plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-2.0-DE')
+    }), /"licence": CC BY 2\.0 DE is not a licence the site owner has allowed, which are CC BY 2\.0, CC BY-SA 4\.0\./],
+    ['a port: the page states it by the address of its text', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'https://creativecommons.org/licenses/by/2.0/fr/') }),
+        /"pageSays\.licence": the page states CC BY 2\.0 FR, and the record says CC BY 2\.0\./],
+    // One tag that offers several versions states the record's where that is among them (the test
+    // after this list shows one that passes), and its first otherwise.
+    ['a tag that offers several versions, and the record\'s is not among them', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-2.5,1.0') }),
+        /"pageSays\.licence": the page states CC BY 2\.5, and the record says CC BY 2\.0\./],
+    ['licence: the one to name is a part of the name the page gives', underLicence(licence => { licence.author = 'Library' }),
+        /"read\.licenceAuthor": the words of the page that name Library, whom the record says the licence asks to be named: the name whole, and not a part of a longer name/],
 
     // The picture and the card.
     ['a picture that is not the one of the record', changed(ONE, plate => { plate.picture.sha256 = plate.picture.sha256.replace(/^./, c => c === '0' ? '1' : '0') }),
@@ -1120,6 +1151,13 @@ const REFUSED = [
         /"pageSays\.licence": the page states CC BY-SA 4\.0, a licence that asks for credit, and the record has no "licence"/],
     ['a licensed plate whose record lost the licence', changed(LICENSED, plate => { delete plate.licence; delete plate.read.licence; delete plate.read.licenceAuthor }),
         /"pageSays\.licence": the page states CC BY 2\.0, a licence that asks for credit, and the record has no "licence"/],
+    ['a page that states a ported licence, and a record without the licence', changed(ONE, plate => { plate.pageSays.licence += ' | CC-BY-SA-3.0-DE' }),
+        /"pageSays\.licence": the page states CC BY-SA 3\.0 DE, a licence that asks for credit, and the record has no "licence"/],
+    // A licence can be stated by the address of its text and nothing else, as a library's record does.
+    ['a page that states a licence by its address, and a record without the licence', changed(ONE, plate => { plate.pageSays.licence += ' | https://creativecommons.org/licenses/by/2.0/' }),
+        /"pageSays\.licence": the page states CC BY 2\.0, a licence that asks for credit, and the record has no "licence"/],
+    ['a page that states an NC licence by its address', changed(ONE, plate => { plate.pageSays.licence += ' | http://creativecommons.org/licenses/by-nc/2.0/' }),
+        /"pageSays\.licence": the page states CC BY-NC 2\.0\. A licence that keeps commercial use back/],
 
     // What the first import refused, each as the hand review recorded it (scripts/plates/decisions.json,
     // "credit" and "drop"): the reason those plates stand on another ground, or are left out.
@@ -1159,6 +1197,20 @@ test('the import refuses a record that lacks what its ground or its licence need
         assert.match(runs[i].stderr, /nothing written\.\n$/, what)
         assert.equal(runs[i].stdout, '', what)
     })
+})
+
+// A file of Wikimedia Commons can be offered under several versions of one licence at once, which its
+// page states with one tag and one sentence. Such a page states the record's version where that is
+// among them. No plate of the pack has such a page, so a licensed plate's record is changed into one.
+test('one tag that offers several versions of a licence states the record\'s version, where that is among them', needsPython, async () => {
+    const offered = changed(LICENSED, plate => {
+        plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-2.5,2.0,1.0')
+        plate.read.licence = [{ field: 'Licensing', words: 'This file is licensed under the Creative Commons Attribution 2.5 Generic, 2.0 Generic and 1.0 Generic license.' }]
+    })
+    assert.match(offered[LICENSED].pageSays.licence, /CC-BY-2\.5,2\.0,1\.0/)
+    const run = await runImport(offered)
+    assert.equal(run.code, 0, run.stderr)
+    assert.match(run.stderr, /^1 plates pass: .*; 1 under a licence that asks for credit, 1 CC BY 2\.0; /m)
 })
 
 // Leaving a plate out and bringing it back is one line in decisions.json ("held") and one run of the
@@ -1602,7 +1654,7 @@ test('what the list of all credits says about the pack is true of it', () => {
     const reasons = [
         /^The file is not the scan as it was made\./,
         /^The file's embedded data names .* copyright/,
-        /^The page states a licence that the pack cannot credit yet\./,
+        /^The page states a licence without saying clearly whom it asks to be named\./,
         /^The plate shows another bird than the card's\./,
         /^The cut loses the bird\./,
         /^The plate is a painted scene\./,
@@ -1656,7 +1708,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         total, total - hummingbirds, hummingbirds, from(COMMONS), from(ARCHIVE),
         licensed.length, under('CC BY 2.0'), under('CC BY-SA 4.0'), Object.keys(held).length,
         why(/^The file is not the scan as it was made\./), why(/^The file's embedded data names .* copyright/),
-        why(/^The page states a licence that the pack cannot credit yet\./), why(/^The plate shows another bird than the card's\./),
+        why(/^The page states a licence without saying clearly whom it asks to be named\./), why(/^The plate shows another bird than the card's\./),
         why(/^The cut loses the bird\./), why(/^The plate is a painted scene\./),
         Object.values(manifest).filter(credit => credit.scan).length,
     ], 'scripts/plates/README.md')

@@ -170,7 +170,10 @@ which is the rule:
 on the committed record,
 on records changed so that each rule in turn is broken (the message has to name the field),
 a licence with NC or ND,
-a licence that is not listed and a page whose statement of a licence is unclear or names two among them,
+a licence that is not listed,
+a ported one,
+and a page whose statement of a licence is unclear or names two among them,
+on a licensed plate whose page is changed into one that offers several versions of the licence with one tag,
 on a plate that is held back by one line and brought back by taking the line out,
 on two made-up plates from a book at the Internet Archive with a picture made by the test,
 one of them with two of the facts a ground can have beside it,
@@ -2638,7 +2641,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   pillow and scipy in the versions of `scripts/plates/requirements.txt`,
   which is why the data test runs it only with `PLATES_FETCHED` set and skips it where they are missing.
   **Every cut has to be looked at**: a white bird on white paper is cut away with the paper, and a bird in a painted scene has no paper behind it.
-  Ten plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Pacific Sea-Eagle's shoulders):
+  At least thirteen plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Pacific Sea-Eagle's shoulders, the Maned Duck's flanks),
+  ten of the plates from books and three of those under a licence:
   on the site's white ground the part reads as white,
   and on any other ground it would be a hole.
   The folder's README says how each book's plates were cut and what was seen.
@@ -2665,9 +2669,18 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   an address that is not the licence's own;
   a page that states a licence the record lacks,
   another than the record's,
-  more than one,
+  a second one beside it,
   or one without its version;
-  and a licence or an author that no quoted words of the page name (`read.licence`, `read.licenceAuthor`).
+  and a licence or an author that no quoted words of the page name (`read.licence`, `read.licenceAuthor`),
+  the author as a whole name and not as a part of a longer one.
+  **What stands after a licence's version is part of the licence.**
+  A port is the licence as the law of one country has it (`CC-BY-2.0-DE`, "Creative Commons Attribution 2.0 Germany", `…/licenses/by/2.0/de/`):
+  another text at another address,
+  so it is not the listed licence and none is listed;
+  "Generic",
+  "Unported" and "International" name the text that is no port.
+  One tag that offers several versions (`CC-BY-SA-4.0,3.0,2.5,2.0,1.0`) states the record's version where that is among them.
+  The rule reads Creative Commons BY licences, by their tag, their name in words or the address of their text, and no other licence that asks for credit.
   The 35 plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2.0, of plates that are in the public domain themselves.
   The author their credit names is that library, in the words of each page's Credit field and Flickr review; the artist stays in the credit's first line.
   **The licence's line** is `LICENCE_LINE` in `plates.service.ts`,

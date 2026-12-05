@@ -324,8 +324,15 @@ pack's scans state them. Nothing else passes:
 | CC BY 2.0 | `https://creativecommons.org/licenses/by/2.0/` | credit |
 | CC BY-SA 4.0 | `https://creativecommons.org/licenses/by-sa/4.0/` | credit, and that a changed picture is offered under the same licence |
 
-Another version is another text: read it, then list it, with the address of its text. The texts
-were read on 5 December 2026, as they were fetched by the program that fetched the scans:
+Another version is another text: read it, then list it, with the address of its text. So is a
+port, the licence as the law of one country has it (`CC-BY-2.0-DE`, "Creative Commons Attribution
+2.0 Germany", `…/licenses/by/2.0/de/`): what stands after a licence's version is read as part of
+the licence, "Generic", "Unported" and "International" are the names of the text that is no port,
+and no port is listed. The rule reads Creative Commons BY licences, by their tag, their name in
+words or the address of their text, and no other licence: one that asks for credit and is not of
+that family (the GNU Free Documentation License, the Free Art License, the "Attribution" tag of
+Wikimedia Commons) is for whoever writes the record to see. The texts were read on 5 December
+2026, as they were fetched by the program that fetched the scans:
 
 | address | fetched (UTC) | bytes | SHA-256 |
 |---|---|---|---|
@@ -337,7 +344,9 @@ were read on 5 December 2026, as they were fetched by the program that fetched t
 **What the record holds.** `licence`, with the licence's `name` and `version`, the `url` of its
 text and the `author` it asks to be named; `read.licence`, the page's words that state the licence
 with its version; and `read.licenceAuthor`, the page's words that name that author. The name is
-taken from the page and has to be in the quoted words as it is printed:
+taken from the page and has to be in the quoted words as it is printed, whole: "Library" is not
+the name in "the Biodiversity Heritage Library", because a word with a capital stands before it.
+That the page gives no fuller name elsewhere is for whoever writes the record:
 
 ```json
 "licence": { "name": "CC BY", "version": "2.0", "url": "https://creativecommons.org/licenses/by/2.0/", "author": "Biodiversity Heritage Library" },
@@ -357,12 +366,19 @@ added the site's two sentences "all in the public domain" have to be reworded wi
 (`test/plates.test.mjs` fails until then).
 
 **What the import refuses.** A `licence` without its name, version, address or author, or without
-the page's words for the licence and for the author; an author who is not in the words quoted; a
-licence or a version that `ALLOWED_LICENCES` does not list; any licence with NC or ND, in the
-record or on the page; an address that is not that of the licence's text; a page that names a
-licence without its version, that states another licence than the record's, or more than one; and
-a page that states a licence that asks for credit while the record has none. Each message names
-the field, and `test/plates.test.mjs` shows each refusal on a changed copy of a record.
+the page's words for the licence and for the author; an author who is not in the words quoted, or
+only as a part of a longer name; a licence, a version or a port that `ALLOWED_LICENCES` does not
+list; any licence with NC or ND, in the record or on the page; an address that is not that of the
+licence's text; a page that names a licence without its version, that states another licence than
+the record's, or a second one beside it; and a page that states a licence that asks for credit
+while the record has none. Each message names the field, and `test/plates.test.mjs` shows each
+refusal on a changed copy of a record.
+
+One tag that offers several versions of one licence is not a second licence. Wikimedia Commons
+writes `CC-BY-SA-4.0,3.0,2.5,2.0,1.0` for a file that is offered under each of them, and in words
+"3.0 Unported, 2.5 Generic, 2.0 Generic and 1.0 Generic". Such a page states the record's version
+where that is among them, and the first of them otherwise. No page of the pack has such a tag;
+the test shows the rule on a changed copy of a record.
 
 **What the site shows.** The credit under the plate and the plate's row in the list of credits
 have the same line, after the line with the link to the scan's page:
@@ -485,7 +501,10 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   and collar of the Red-Breasted Merganser (199), the neck of the Grey Heron (142), the ruff and
   the wing patch of the Andean Condor (604), the neck stripes of the Lineated Woodpeckers (644),
   the head and neck of the Orinoco Goose (657) and the thigh patch of the Great Cormorant (393).
-  On a ground that is not white each of these would show a hole.
+  On a ground that is not white each of these would show a hole. The ten are plates from books.
+  Of the 35 plates under a licence, laid on a coloured ground, three are of that kind too: the
+  flanks and breast of the Maned Duck (311), the neck of the Pink-Eared Duck (324) and the neck
+  and the white of the tail of the Great Hornbill (394).
 - A plate whose drawing runs to the edge of the page ends there in a straight line. Those are in
   the pack as they are.
 - A plate whose bird stands in a painted scene has no paper behind the bird to tell from it. Five

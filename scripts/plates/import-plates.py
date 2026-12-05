@@ -107,11 +107,32 @@ ALLOWED_LICENCES = {
     ('CC BY-SA', '4.0'): {'url': 'https://creativecommons.org/licenses/by-sa/4.0/', 'sameLicence': True},
 }
 # A Creative Commons licence that asks for credit, as a page names it: with a tag or a short name
-# (CC-BY-2.0, cc-by-sa-4.0, CC BY 2.0) or in words (Creative Commons Attribution-Share Alike 4.0
-# International). The parts after BY and the version are read by licences_in().
+# (CC-BY-2.0, cc-by-sa-4.0, CC BY 2.0), in words (Creative Commons Attribution-Share Alike 4.0
+# International) or by the address of its text (https://creativecommons.org/licenses/by/2.0/). The
+# parts after BY, the version and what stands after the version are read by licences_in(). No other
+# licence is read: one that asks for credit and is not a Creative Commons BY licence (the GNU Free
+# Documentation License, the Free Art License, the "Attribution" tag of Wikimedia Commons) is for
+# whoever writes the record to see.
 LICENCE_TAG = re.compile(r'\bCC[- ]BY((?:[- ](?:NC|ND|SA)\b)*)(?:[- ](\d\.\d)\b)?', re.I)
 LICENCE_WORDS = re.compile(r'Creative Commons Attribution((?:[- ]?(?:Non-?Commercial|No-?Deriv(?:ative)?s?|Share[- ]?Alike))*)'
                            r'(?:[- ](\d\.\d)\b)?', re.I)
+LICENCE_ADDRESS = re.compile(r'creativecommons\.org/licenses/by((?:-(?:nc|nd|sa))*)/(\d\.\d)\b', re.I)
+# What stands after a licence's version is part of which licence it is.
+# A port is the licence as the law of one country has it: another text, at another address. A tag
+# names it by a code (CC-BY-2.0-DE, CC BY 3.0 US), words by a name (Creative Commons Attribution 2.0
+# Germany), an address by a folder (.../by/2.0/de/). "Generic", "Unported" and "International" are
+# the names of the text that is no port. Whatever else stands there is taken as it is written, and
+# makes another licence of it than any that ALLOWED_LICENCES lists: none is listed with a port, and
+# listing one means reading its text and giving the rule the two names a page can write it by.
+# One tag or one sentence can offer several versions (Wikimedia Commons writes
+# CC-BY-SA-4.0,3.0,2.5,2.0,1.0, and in words "3.0 Unported, 2.5 Generic, 2.0 Generic and 1.0
+# Generic"): the file is offered under each of them, so such a tag states the record's version where
+# that is among them, and its first otherwise.
+AFTER_A_NAME = re.compile(r'-(?P<code>[A-Za-z][\w-]*)'
+                          r'|(?P<name>(?:\s+(?!Licen[cs]e\b|Deed\b|Public\b|Attribution\b|Creative\b)[A-Z][\w\'&-]*)+)')
+AFTER_AN_ADDRESS = re.compile(r'/(?!deed\b|legalcode\b)(?P<code>[A-Za-z]{2,})\b')
+NO_PORT = ('generic', 'unported', 'international')
+NEXT_VERSION = re.compile(r'(?:,\s?|,?\s(?:and|or)\s)(\d\.\d)\b')
 # The parts a licence's name can have after BY, by how a tag or a page's words begin them.
 LICENCE_PARTS = (('NC', ('nc', 'non')), ('ND', ('nd', 'no-d', 'nod')), ('SA', ('sa', 'share')))
 KEPT_OUT = ('NC', 'ND')
@@ -289,19 +310,40 @@ def ground_problems(record):
     return found
 
 
-def squash(words):
-    """Words without their spaces: a page breaks its lines where it likes."""
-    return re.sub(r'\s+', '', words)
+def port_at(words, at, pattern):
+    """The port that stands in the words from `at` on, and where it ends: (None, at) where there is none."""
+    match = pattern.match(words, at)
+    if not match:
+        return None, at
+    code, name = match.groupdict().get('code'), match.groupdict().get('name')
+    if code:
+        return (None if code.lower() in NO_PORT else code.upper()), match.end()
+    rest = name.split()
+    while rest and rest[0].lower() in NO_PORT:
+        rest = rest[1:]
+    return ' '.join(rest) or None, match.end()
 
 
-def licences_in(words):
-    """Every Creative Commons licence that asks for credit named in the words: [short name, version or None]."""
+def licences_in(words, mine=None):
+    """Every Creative Commons licence that asks for credit named in the words: [short name, version or None].
+
+    A port is part of the version ("2.0 DE", "2.0 Germany"), so a ported licence is another licence
+    than the one without. A tag or a sentence that offers several versions names the version of
+    `mine`, the record's licence, where that is among them, and its first otherwise."""
     found = []
-    for pattern in (LICENCE_TAG, LICENCE_WORDS):
+    for pattern, after in ((LICENCE_TAG, AFTER_A_NAME), (LICENCE_WORDS, AFTER_A_NAME), (LICENCE_ADDRESS, AFTER_AN_ADDRESS)):
         for match in pattern.finditer(words):
             said = [word.lower() for word in re.findall(r'Non-?Commercial|No-?Deriv|Share[- ]?Alike|NC|ND|SA', match.group(1), re.I)]
             parts = [part for part, begins in LICENCE_PARTS if any(word.startswith(begins) for word in said)]
-            licence = ['-'.join(['CC BY'] + parts), match.group(2)]
+            name, version, versions = '-'.join(['CC BY'] + parts), match.group(2), []
+            at = match.end()
+            while version:
+                port, at = port_at(words, at, after)
+                versions.append(' '.join(filter(None, [version, port])))
+                more = NEXT_VERSION.match(words, at)
+                version, at = (more.group(1), more.end()) if more else (None, at)
+            offered = mine and mine[0] == name and mine[1] in versions
+            licence = [name, mine[1] if offered else versions[0] if versions else None]
             if licence not in found:
                 found.append(licence)
     return found
@@ -310,6 +352,28 @@ def licences_in(words):
 def kept_out(licence):
     """Whether the licence keeps commercial use back (NC) or allows no changed picture (ND)."""
     return any(part in KEPT_OUT for part in licence[0].split('-')[1:])
+
+
+def ported(licence):
+    """Whether more than a version stands after the licence's name: a port, or whatever else the page wrote there."""
+    return ' ' in (licence[1] or '')
+
+
+def names(words, name):
+    """Whether the words hold the name whole: in whole words, and not as a part of a longer name.
+
+    A page breaks its lines where it likes, so any white space stands between the name's words. A
+    word with a capital directly before or after the name makes a longer name of it ("Library" in
+    "the Biodiversity Heritage Library" is not that library's name)."""
+    for match in re.finditer(r'\s+'.join(re.escape(part) for part in name.split()), words):
+        before, after = words[:match.start()], words[match.end():]
+        inside_a_word = re.search(r'\w$', before) or re.match(r'\w', after)
+        word_before, letter_after = re.search(r'(\S+)\s+$', before), re.match(r'\s+(\S)', after)
+        longer = ((word_before and word_before.group(1)[0].isupper() and word_before.group(1)[-1].isalnum())
+                  or (letter_after and letter_after.group(1).isupper()))
+        if not inside_a_word and not longer:
+            return True
+    return False
 
 
 def title(licence):
@@ -354,6 +418,10 @@ def licence_problems(record, held=False):
         found.append(f'"licence.url": the text of {title(mine)} is at {allowed["url"]}')
 
     # What the page states: this licence, with its version, and no other licence that asks for credit.
+    # (One tag that offers several versions states the record's, where that is among them.)
+    another_text = ('. A ported licence is the licence as the law of one country has it: another text at another '
+                    'address, and ALLOWED_LICENCES lists none')
+    stated = licences_in(text((record.get('pageSays') or {}).get('licence')), mine)
     if not held:
         if not stated:
             found.append(f'"pageSays.licence": the source\'s own statement of {title(mine)}')
@@ -362,24 +430,25 @@ def licence_problems(record, held=False):
                          f'licence the plate is under is not clear, and such a plate stays out of the pack')
         elif stated != [mine]:
             found.append(f'"pageSays.licence": the page states {", ".join(map(title, stated))}, and the record says '
-                         f'{title(mine)}. A page that states another licence, or more than one, does not say clearly '
-                         f'which one the plate is under, and such a plate stays out of the pack')
+                         f'{title(mine)}. A page that states another licence, or a second one beside it, does not say '
+                         f'clearly which one the plate is under, and such a plate stays out of the pack'
+                         + (another_text if any(map(ported, stated)) else ''))
 
     # The page's words for the licence, and for whom it asks to be named.
     quoted = [text(entry.get('words')) for entry in read.get('licence') or [] if isinstance(entry, dict)]
-    named = [name for words in quoted for name in licences_in(words)]
+    named = [name for words in quoted for name in licences_in(words, mine)]
     if quoted and all(quoted):
-        others = [title(name) for name in named if name != mine]
+        others = [name for name in named if name != mine]
         if others:
-            found.append(f'"read.licence": the quoted words name {", ".join(others)}, and the record says {title(mine)}. '
-                         f'Words that name another licence, or none with its version, do not say clearly which one the '
-                         f'plate is under')
+            found.append(f'"read.licence": the quoted words name {", ".join(map(title, others))}, and the record says '
+                         f'{title(mine)}. Words that name another licence, or none with its version, do not say clearly '
+                         f'which one the plate is under' + (another_text if any(map(ported, others)) else ''))
         elif mine not in named:
             found.append(f'"read.licence": the words of the page that name {title(mine)}, with its version')
     credited = [text(entry.get('words')) for entry in read.get('licenceAuthor') or [] if isinstance(entry, dict)]
-    if credited and all(credited) and not any(squash(licence['author']) in squash(words) for words in credited):
+    if credited and all(credited) and not any(names(words, licence['author']) for words in credited):
         found.append(f'"read.licenceAuthor": the words of the page that name {licence["author"].strip()}, whom the record '
-                     f'says the licence asks to be named')
+                     f'says the licence asks to be named: the name whole, and not a part of a longer name')
     return found
 
 
