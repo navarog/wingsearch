@@ -164,6 +164,7 @@ old bird books, one per bird that has one. [plates/README.md](plates/README.md) 
 | `import-plates.py` | checks every record and its picture and refuses a plate whose record lacks what its ground needs or the page's words for what it shows; writes `src/assets/data/plates.json`, then runs `images/index-extra-assets.sh`. Reads nothing but the record, the list of plates held back, the pictures and the card data. No network request |
 | `decisions.json` | `held`: the plates that have a record and are held back, each with the reason; the import takes their pictures out. And the hand review of the plates the plate survey proposed: plates left out and why, regrades, corrected credits, who each scan's Artist field names |
 | `strings.json`, `add-strings.py` | the feature's interface strings with the translations that came with them, and the script that adds both to the translation workbooks; safe to run again |
+| `plate-boxes.mjs`, `webp-alpha.mjs` | measures where the bird is in every picture of the pack, from the file's own bytes, and writes `src/assets/data/plate-boxes.json` and `src/app/page-plate/plate-frames.json`, with which a card's page frames the bird. Node only: no package, no browser, no network request. Run after the import; `test/plate-boxes.test.mjs` holds both files to the pictures |
 
 `test/plates.test.mjs` holds pictures, records, the fetch table, credits and index to each other in CI, and runs the import there.
 

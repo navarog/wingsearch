@@ -14,6 +14,8 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 | `import-plates.py` | checks every record and its picture, and writes the credits the site shows |
 | `cut-plate.py` | cuts a scan to the card: the cutter every picture of the pack was cut with. `--check` cuts them all again and compares |
 | `requirements.txt` | the three packages the cutter needs, pinned; nothing else in this folder needs a package |
+| `plate-boxes.mjs` | measures where the bird is in every picture and writes the two files a card's page frames its plate with. `--check` writes nothing |
+| `webp-alpha.mjs` | reads which pixels of a WebP picture are drawn, from the file's own bytes; `plate-boxes.mjs` measures with it |
 | `decisions.json` | `held`: the plates that have a record and are held back, each with the reason. And the hand review of the plates the plate survey proposed: which were left out and why, which credits the survey had wrong, who each scan's Artist field names; under `again`, the birds it left out that have a plate from another scan |
 | `strings.json` | the interface strings of the feature, with a note for translators on each |
 | `add-strings.py` | adds those strings to the translation workbooks |
@@ -362,7 +364,12 @@ and run the import with the folder the picture is in:
 ```bash
 scripts/plates/cut-plate.py <scan> <folder>/<id>.webp [--turn 90] [--box left,top,right,bottom]
 scripts/plates/import-plates.py --pictures <folder with <id>.webp>
+node scripts/plates/plate-boxes.mjs
 ```
+
+The last line measures the pack's pictures for the frame a card's page draws around the bird
+("The frame on a card's page" below). It is run after every import that adds a picture, takes one
+out or brings a picture that was cut again; `npm run test:data` fails until it has been.
 
 ## The cut
 
@@ -458,6 +465,58 @@ below). What is known of them and kept:
   Rousset"); the barred male is not on it. The Red Avadavat's sheet (416) has two prints, and
   the record is of the large one, by Seligmann after Edwards: a brown bird with a yellow belly
   and white spots, the hen or a young bird, not the red cock.
+
+## The frame on a card's page
+
+A picture of the pack is the card's picture box, 446 by 684 pixels, and the cutter lays the bird
+into the part of that box the card leaves free: the bird is 355 pixels wide or 340 tall, never
+more, and the rest of the file is transparent. The card paints the picture as it is. A card's page
+shows the plate a second time, beside or under the card, and there it frames the bird and not the
+whole picture: the frame has the shape of the box around the bird, with a margin, and the picture
+is drawn larger than the frame, which cuts the empty part off. `src/app/page-plate/plate-frame.ts`
+has the rule, and `CLAUDE.md` ("A bird's page") says why it is what it is.
+
+```bash
+node scripts/plates/plate-boxes.mjs            # measure every picture of the pack, write both files
+node scripts/plates/plate-boxes.mjs --check    # measure, write nothing, fail if a file is not what was measured
+```
+
+It writes two files and changes nothing else. No picture is written, and none is redrawn,
+recoloured or retouched: a picture is measured, nothing else.
+
+| | |
+|---|---|
+| `src/assets/data/plate-boxes.json` | for every plate, by card id, the box around the pixels of its picture that are not fully transparent: left, top, width and height, in pixels of the picture. A pixel that is almost transparent counts: the edge of a cut is soft. The site fetches the file with the credits, for a visitor who has chosen the plates |
+| `src/app/page-plate/plate-frames.json` | for every plate, in the order of the card ids, the height of its frame as one character: the character's code is the height in eightieths of the frame's width, from 40 (`(`, twice as wide as tall) to 122 (`z`, the last step under the picture's own shape). It is in the site's bundle, because the page has to draw the frame at its height before any file has arrived |
+
+The height is the lowest step at which the bird, as wide as the frame less a margin of 5% of the
+frame's width on each side, has that margin above and below it as well. The script has its own
+copy of this rule, because it cannot read the page's TypeScript; `test/plate-boxes.test.mjs` holds
+the two copies to each other and to both files, and reads every picture of the pack again, so a
+number that is not its picture's fails `npm run test:data`.
+
+The script needs Node and nothing else: no package, no browser, no request to anything. Which
+pixels of a picture are drawn is read by `webp-alpha.mjs` from the file's own bytes. A plate's
+file is what Pillow writes for a picture with transparency: the colours as lossy data, and beside
+them, in a chunk of its own, the alpha, stored without loss as an image in WebP's lossless format.
+`webp-alpha.mjs` is a reader of that chunk and of the lossless format, written to the format's
+specification (RFC 9649); it reads no colour of a lossy picture. What it was tried on when it was
+written, each time against what ImageMagick (libwebp 1.2.4) reads from the same file, pixel for
+pixel:
+
+- every picture of the pack, which are all of one kind (the alpha compressed, no filter);
+- 139 pictures made for the trial from five plates and from ImageMagick's built-in patterns:
+  the alpha stored plainly and compressed, at two qualities; lossless files at three efforts and
+  three qualities, with every transform the format has, with a colour cache and with several
+  sets of codes; alphas of two, four and twelve levels; pictures of one pixel; and a lossy
+  picture without alpha, every pixel of which is drawn;
+- twelve files whose alpha was written by hand with each of the format's three filters, which
+  no encoder at hand would choose.
+
+Those pictures are not in the repository. What holds the reader in CI is `test/plate-boxes.test.mjs`
+(every picture of the pack against the committed boxes, and the three filters on a few bytes the
+test puts together) and `e2e/plate-frame.spec.ts`, where a browser reads every picture of a build
+and has to find the same box: a picture the reader reads wrongly fails there.
 
 ## Holding a plate back, and bringing it back
 
