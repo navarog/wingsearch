@@ -183,3 +183,20 @@ for (const [what, changed, says] of PLANTED) {
 test('every kind of mark has a planted fault', () => {
   for (const mark of MARKS) assert.ok(PLANTED.some(([what]) => what === `a text changed under the mark ${mark}`), mark)
 })
+
+// scripts/bird-side/add-labels.py puts the labels into the translation workbooks. It cannot run here
+// (it needs the spreadsheet packages), so this holds it to the two scripts it builds on and to reading
+// the labels as the check does: a script that was moved, or a function it calls that was renamed,
+// fails here and not on the day a label is added.
+test('the script that adds the labels to the workbooks finds what it builds on', () => {
+  const script = read(`${HERE}/add-labels.py`)
+  const loaded = [...script.matchAll(/load\(os\.path\.join\((TRANSFORM|SCRIPTS), ((?:'[^']+'(?:, )?)+)\)/g)]
+    .map(([, from, parts]) => ['scripts', ...(from === 'TRANSFORM' ? ['transform'] : []), ...parts.split(', ').map(p => p.slice(1, -1))].join('/'))
+  assert.deepEqual(loaded, ['scripts/transform/sync-i18n-sheets.py', 'scripts/plates/add-strings.py'])
+  assert.match(read('scripts/plates/add-strings.py'), /^def add_to_template\(sync, strings, check\):$/m)
+  for (const name of ['TEMPLATE', 'resolve_formulas', 'header_row', 'as_key', 'last_row', 'restore_parts'])
+    assert.match(read('scripts/transform/sync-i18n-sheets.py'), new RegExp(`^(def ${name}\\(|${name} = )`, 'm'), name)
+  assert.ok(fs.existsSync(new URL('../scripts/transform/run.py', import.meta.url)))
+  // Every line of labels.txt that is not empty and not a comment is a label, there as here.
+  assert.match(script, /\[line\.strip\(\) for line in f if line\.strip\(\) and not line\.startswith\('#'\)\]/)
+})

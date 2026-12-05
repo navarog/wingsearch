@@ -24,6 +24,7 @@ visitor that is not in the record. A visitor sees the passage behind the small "
 | `pictures.json` | the pictures in `src/assets/bird-side/`: which box of which fetched page picture each is, its size and SHA-256, why it is in the public domain |
 | `icons.json`, `icons/` | the food icons as they were fetched from the game-icons collection (CC BY 3.0, `icons/license.txt`), each with its author, its address, the time it was fetched and the path the page draws |
 | `labels.txt` | the site's own words on that part of the page: headings, the names of columns and buttons, what the page says about itself. Everything else a visitor reads is a statement or a text made from the lists |
+| `add-labels.py` | adds the rows of `labels.txt` that the translation workbooks lack, and makes the language files again (needs the transform group of `scripts/requirements.txt`) |
 | `readings/` | the second readings: of every plain sentence against its passages, of every line about a picture against the picture, of every "read for it, and not found" note against the pages it names |
 | `record/FACTS.tsv` | **the record**: every statement of every page, one line for each passage it rests on, with the passage, the book, the page, the files and their SHA-256, the link to the page in the scan |
 | `record/PAGE-TEXTS.tsv` | every other text of a page that is not a label, with what it is made from |
@@ -100,10 +101,12 @@ after it was proved fails `npm run test:data` until it is proved again.
    nothing else, and the answer is recorded in `readings/plain-sentences.json`; the same for every line
    that describes or credits a picture (`readings/pictures.json`) and for every "read for it, and not
    found" note (`readings/not-found.json`). A sentence that is changed by one letter counts as not read.
-7. **The labels.** A word of the page's frame that is not yet in `labels.txt` goes there, into the
-   `Other` sheet of `i18n/template.xlsx`, and from there into every language's workbook and JSON
-   (`scripts/transform/sync-i18n-sheets.py`, then the language notebook). A label names a part or says
-   what the page did; it says nothing about a bird. The books' words are not translated.
+7. **The labels.** A word of the page's frame that is not yet in `labels.txt` goes there, and
+   `scripts/bird-side/add-labels.py` then adds its row to the `Other` sheet of `i18n/template.xlsx`, to
+   every language's workbook and to every language file. It only adds, so it can be run again: when
+   another branch has changed the workbooks, take that branch's workbooks and language files and run it
+   once more. A label names a part or says what the page did; it says nothing about a bird. The books'
+   words are not translated.
 8. `node scripts/bird-side/make.mjs`, then `npm run test:data`. Then `npm run build-pages && npm run
    test:e2e`: the browser tests take their birds from `index.json`, so the new bird is tested without a
    line of its own.

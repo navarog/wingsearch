@@ -218,7 +218,8 @@ the app reads (`src/assets/data/bird-side/`) and the record of every statement (
 and `check.mjs` holds the pages to that record. Both run in CI, inside `npm run test:data`
 (`test/bird-side.test.mjs`), with no package and no request. `proof/proof.py` proves the passages
 letter for letter against the scans; that one needs the books, which are not in the repository, and
-is run by hand. **Every statement needs its record**: [bird-side/README.md](bird-side/README.md) has
+is run by hand. So is `add-labels.py`, which adds the rows of `labels.txt` to the translation workbooks
+and needs the spreadsheet packages. **Every statement needs its record**: [bird-side/README.md](bird-side/README.md) has
 the rule and how a bird is added.
 
 ## [bird-art/](bird-art/) — pictures players sent
