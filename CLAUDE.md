@@ -4,9 +4,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Wingsearch is a client-side search app for the Wingspan board game card collection, published as a PWA at https://navarog.github.io/wingsearch/. There is no backend — all card data ships as JSON bundled into the app, and all searching/filtering happens in the NgRx reducer.
+Wingsearch is a client-side search app for the Wingspan board game card collection, published as a PWA at https://navarog.github.io/wingsearch/.
+There is no backend — all card data ships as JSON bundled into the app, and all searching/filtering happens in the NgRx reducer.
 
-Angular 22 + NgRx 22 + Angular Material, TypeScript 6.0, SCSS. Node 22 / npm 10 (see `engines` and `.nvmrc`, pinned to v22.23.2). Upgraded from Angular 9 / Node 14 on 2026-08-30 in one hand-written step — see "The Angular 22 upgrade" below for what that means for anything you read in an older commit.
+Angular 22 + NgRx 22 + Angular Material, TypeScript 6.0, SCSS.
+Node 22 / npm 10 (see `engines` and `.nvmrc`, pinned to v22.23.2).
+Upgraded from Angular 9 / Node 14 on 2026-08-30 in one hand-written step — see "The Angular 22 upgrade" below for what that means for anything you read in an older commit.
 
 ## Commands
 
@@ -18,6 +21,7 @@ npm run test:ci        # specs in headless Chrome, non-interactive (what CI runs
 npm run test:data      # node --test checks that need the filesystem (CI runs these too)
 npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
+npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence a line (see "Conventions")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -29,193 +33,930 @@ Docker alternative (avoids installing Node 22 locally): `docker compose up` serv
 
 ### Verifying a change looks right in production
 
-`npm run preview` builds with the real `/wingsearch/` base href into `.preview/wingsearch/` and serves the *parent* directory, so the app is reachable at **http://localhost:8080/wingsearch/** and behaves exactly as it does live. Use this rather than `build-local` + `http-server`, which serve at base href `/` and therefore cannot reproduce subpath asset or routing bugs. `npm run serve-preview` re-serves an existing build without rebuilding.
+`npm run preview` builds with the real `/wingsearch/` base href into `.preview/wingsearch/` and serves the *parent* directory,
+so the app is reachable at **http://localhost:8080/wingsearch/** and behaves exactly as it does live.
+Use this rather than `build-local` + `http-server`, which serve at base href `/` and therefore cannot reproduce subpath asset or routing bugs.
+`npm run serve-preview` re-serves an existing build without rebuilding.
 
 ### Tests
 
-`src/app/store/app.reducer.spec.ts` holds 93 characterization specs covering text search, every attribute filter, the bonus-card filter branch, pagination, the `setLanguage`/`resetLanguage` round trip, what a language change does to an active bonus filter, and the rulings view (~91% statement coverage of the store). `src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels. `src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`; it exists because the one effect is a class field initialized from a constructor parameter property, which a compiler-flag default silently broke during the Angular 22 upgrade (see below). `src/app/store/fan-art.spec.ts`, `bird-card-detail.component.spec.ts` and `search.component.spec.ts` cover the Fan Art Pack filter and detail section; the two component specs are the first to render or construct a component outside the store, and they are why the coverage figure now includes component files. `bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place), `src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data, and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page"). `search.component.spec.ts` also renders the real search template, to cover the toggle's keyboard handling. `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`. `src/app/ruling-source.pipe.spec.ts` checks that every site the rulings cite has a spoken name (see "Routing and card detail"). `src/app/offline-files.spec.ts` covers handing the files a first visit has loaded to the service worker (see "What the service worker keeps for a visit without a connection"). `src/app/store/view-address.spec.ts` and `src/app/view-address.service.spec.ts` cover the view kept in the address, and the rules question kept there with it: what is written and read, and when (see "View in the address"). `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address: the writes that go through the browser's own history functions, and Back, Forward and a page shown again ending at the site. `src/app/store/ruling-finder.spec.ts` holds the rules question search to its fixture, in every language of the site (see "The rules question page"), and the two specs in `src/app/ruling-finder/` render that page's template and drive its opening and closing. A spec that builds `SearchComponent`, `AppEffects` or `ViewAddressService` must provide `ADDRESS_BAR` (`FakeAddressBar` in `src/app/view-address.fake.ts`), or it writes to the address of the page the specs run in. `src/app/plates/plates.spec.ts` and `src/app/store/asset-packs.spec.ts` cover the historical plates: that a card's page has a plate only for a visitor who has chosen them and that nothing is fetched otherwise, the plate's place and the room of its credit held until the credit is there, the credit under the page's plate (the line that names who a scan comes from and its source, with and without a holder, in a language's own order, and after a late language file; the ground, and the sentences a ground can have beside it for a plate, with the name and the year where a language puts them and after a late language file; the sentence about the beak on a bird's page and not on a hummingbird's), the credits list, whose rows say the same, the printed beak direction on a card that shows a plate, and that a card subscribes to the chosen pack once; `search.component.spec.ts` covers the "Bird display" select that offers them, and `src/app/search/asset-pack-dialog/asset-pack-dialog.component.spec.ts` the note that opens when a pack is chosen there.
+`src/app/store/app.reducer.spec.ts` holds 93 characterization specs covering text search,
+every attribute filter,
+the bonus-card filter branch,
+pagination,
+the `setLanguage`/`resetLanguage` round trip,
+what a language change does to an active bonus filter,
+and the rulings view (~91% statement coverage of the store).
+`src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels.
+`src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`;
+it exists because the one effect is a class field initialized from a constructor parameter property,
+which a compiler-flag default silently broke during the Angular 22 upgrade (see below).
+`src/app/store/fan-art.spec.ts`,
+`bird-card-detail.component.spec.ts` and `search.component.spec.ts` cover the Fan Art Pack filter and detail section;
+the two component specs are the first to render or construct a component outside the store,
+and they are why the coverage figure now includes component files.
+`bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place),
+`src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data,
+and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page").
+`search.component.spec.ts` also renders the real search template, to cover the toggle's keyboard handling.
+`src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
+`src/app/ruling-source.pipe.spec.ts` checks that every site the rulings cite has a spoken name (see "Routing and card detail").
+`src/app/offline-files.spec.ts` covers handing the files a first visit has loaded to the service worker (see "What the service worker keeps for a visit without a connection").
+`src/app/store/view-address.spec.ts` and `src/app/view-address.service.spec.ts` cover the view kept in the address,
+and the rules question kept there with it:
+what is written and read,
+and when (see "View in the address").
+`src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
+the writes that go through the browser's own history functions,
+and Back,
+Forward and a page shown again ending at the site.
+`src/app/store/ruling-finder.spec.ts` holds the rules question search to its fixture,
+in every language of the site (see "The rules question page"),
+and the two specs in `src/app/ruling-finder/` render that page's template and drive its opening and closing.
+A spec that builds `SearchComponent`,
+`AppEffects` or `ViewAddressService` must provide `ADDRESS_BAR` (`FakeAddressBar` in `src/app/view-address.fake.ts`),
+or it writes to the address of the page the specs run in.
+`src/app/plates/plates.spec.ts` and `src/app/store/asset-packs.spec.ts` cover the historical plates:
+that a card's page has a plate only for a visitor who has chosen them and that nothing is fetched otherwise,
+the plate's place and the room of its credit held until the credit is there,
+the credit under the page's plate (the line that names who a scan comes from and its source,
+with and without a holder,
+in a language's own order,
+and after a late language file;
+the ground,
+and the sentences a ground can have beside it for a plate,
+with the name and the year where a language puts them and after a late language file;
+the sentence about the beak on a bird's page and not on a hummingbird's),
+the credits list,
+whose rows say the same,
+the printed beak direction on a card that shows a plate,
+and that a card subscribes to the chosen pack once;
+`search.component.spec.ts` covers the "Bird display" select that offers them,
+and `src/app/search/asset-pack-dialog/asset-pack-dialog.component.spec.ts` the note that opens when a pack is chosen there.
 
-These specs deliberately **pin current behaviour, including where it is wrong**. Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change. Don't "fix" a failing spec by loosening the assertion — work out which side is wrong first.
+These specs deliberately **pin current behaviour, including where it is wrong**.
+Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change.
+Don't "fix" a failing spec by loosening the assertion — work out which side is wrong first.
 
-`test/*.test.mjs` holds checks that are not Karma specs and run under `node --test` (`npm run test:data`), as their own CI step. `test/extra-assets.test.mjs` is one because it has to list directories, which a spec in the browser cannot: it asserts that the packs' indexes (`extra-assets.json`, and `src/ai-pack/pictures.json` for the pack that only a local build has) list exactly the `.webp` files in each `cards/birds-<pack>` directory, in both directions, and that `scripts/images/index-extra-assets.sh` regenerates them unchanged and still runs with one of its lists empty. `test/fonts.test.mjs` is the same kind of check for the fonts: every file in `src/assets/fonts` has a row in that folder's README with an allowed licence, its licence text and its SHA-256; nothing in `src` loads a stylesheet or a font from another host, and that check is itself run against the ways such a line can be written; Jost, Open Sans and Pangolin keep every subset, each under the `unicode-range` Google's stylesheet gave it; every Latin and Cyrillic letter the language files use has a glyph in all three (for Jost that takes the site's own two `ukrainian` files); and `ngsw-config.json` has the service worker fetch the first screen's fonts with every version (see "Fonts are files of the site"). `test/icon-font.test.mjs` holds the icon font to the list of icons beside it: every icon a template asks for is in the list, every listed icon is used, and the file holds exactly the list. `test/jost-ukrainian.test.mjs` holds Jost's two `ukrainian` files to the six letters Jost lacks and nothing else, under a `unicode-range` of only those six, and to saying in their own name table that they are a changed Jost and what was changed. `test/offline-pictures.test.mjs` does the same for the pictures the service worker fetches by itself (the `first-screen-pictures` group of `ngsw-config.json`): every picture a template, a component or a stylesheet can draw is in the group, every such address is written in one piece (one put together with `+` cannot be followed), every line of the group names a file, nothing in it is drawn by nothing, and no group the worker fetches by itself reaches a bird picture, a link-preview picture, a card's page or the card data (see "What the service worker keeps for a visit without a connection"). `test/i18n-markers.test.mjs` holds the language files to the symbols the site has pictures of (see "Internationalization"). `test/card-page.test.mjs` holds two things about a bird's page that are about files beside the app: every word the page hands to the translation is a row of `other` in every language file, with the fold's line translated in all eleven and the tiles handing over no word of their own, and no group the worker fetches by itself reaches a plate or the plates' credits, and the plates' pictures are kept as a data group and not as hashed files (see "A bird's page"). `test/plates.test.mjs` holds the historical plates together (see "The historical plates"): pictures, records, credits and index agree in both directions and by hash, the credits are what the records give, every plate is a file of Wikimedia Commons or a leaf of a book at the Internet Archive, every record names its two rows of the fetch table and the table has no row it cannot account for (a book's record is one row that its plates share, and only the picture of a leaf may have a query in its address), what a credit shows is in the words its record quotes, a person whom a record's own quotes name as the maker of the picture, with life dates, is counted in its ground, a plate from a book that prints neither name of its card has a line that says what ties it to the bird, and quotes the name where the line says so, a credit says what the record of a book holds about rights exactly where that record gives no statement of them, a plate that is held back has a reason and no picture, what was kept of the first import is unchanged, no plate the review dropped is shipped and a bird it dropped has a record only for another scan that the review names, the cutter asks no server for anything and mirrors nothing, the numbers the folder's README and this file give for the pack are the records', and the feature's strings are in every language file. It also runs `scripts/plates/import-plates.py`, which is the rule: on the committed record, on records changed so that each rule in turn is broken (the message has to name the field), on a plate that is held back by one line and brought back by taking the line out, and on two made-up plates from a book at the Internet Archive with a picture made by the test, one of them with two of the facts a ground can have beside it. It runs `scripts/plates/check-fetched.py` on a folder it makes, with the record of a made-up book: a plate's record that says the source states no rights passes while the fetched record says nothing of rights, and is refused when a copyright notice stands in the words of any of its fields, until the plate's record quotes it. With `PLATES_FETCHED=<folder>` it runs `check-fetched.py` on a folder that holds the fetched files and, where numpy, pillow and scipy are installed in the versions the cutter pins, `scripts/plates/cut-plate.py --check`, which cuts every picture again from its scan and compares the bytes.
+`test/*.test.mjs` holds checks that are not Karma specs and run under `node --test` (`npm run test:data`), as their own CI step.
+`test/extra-assets.test.mjs` is one because it has to list directories,
+which a spec in the browser cannot:
+it asserts that the packs' indexes (`extra-assets.json`,
+and `src/ai-pack/pictures.json` for the pack that only a local build has) list exactly the `.webp` files in each `cards/birds-<pack>` directory,
+in both directions,
+and that `scripts/images/index-extra-assets.sh` regenerates them unchanged and still runs with one of its lists empty.
+`test/fonts.test.mjs` is the same kind of check for the fonts:
+every file in `src/assets/fonts` has a row in that folder's README with an allowed licence,
+its licence text and its SHA-256;
+nothing in `src` loads a stylesheet or a font from another host,
+and that check is itself run against the ways such a line can be written;
+Jost,
+Open Sans and Pangolin keep every subset,
+each under the `unicode-range` Google's stylesheet gave it;
+every Latin and Cyrillic letter the language files use has a glyph in all three (for Jost that takes the site's own two `ukrainian` files);
+and `ngsw-config.json` has the service worker fetch the first screen's fonts with every version (see "Fonts are files of the site").
+`test/icon-font.test.mjs` holds the icon font to the list of icons beside it: every icon a template asks for is in the list, every listed icon is used, and the file holds exactly the list.
+`test/jost-ukrainian.test.mjs` holds Jost's two `ukrainian` files to the six letters Jost lacks and nothing else,
+under a `unicode-range` of only those six,
+and to saying in their own name table that they are a changed Jost and what was changed.
+`test/offline-pictures.test.mjs` does the same for the pictures the service worker fetches by itself (the `first-screen-pictures` group of `ngsw-config.json`):
+every picture a template,
+a component or a stylesheet can draw is in the group,
+every such address is written in one piece (one put together with `+` cannot be followed),
+every line of the group names a file,
+nothing in it is drawn by nothing,
+and no group the worker fetches by itself reaches a bird picture,
+a link-preview picture,
+a card's page or the card data (see "What the service worker keeps for a visit without a connection").
+`test/i18n-markers.test.mjs` holds the language files to the symbols the site has pictures of (see "Internationalization").
+`test/card-page.test.mjs` holds two things about a bird's page that are about files beside the app:
+every word the page hands to the translation is a row of `other` in every language file,
+with the fold's line translated in all eleven and the tiles handing over no word of their own,
+and no group the worker fetches by itself reaches a plate or the plates' credits,
+and the plates' pictures are kept as a data group and not as hashed files (see "A bird's page").
+`test/plates.test.mjs` holds the historical plates together (see "The historical plates"):
+pictures,
+records,
+credits and index agree in both directions and by hash,
+the credits are what the records give,
+every plate is a file of Wikimedia Commons or a leaf of a book at the Internet Archive,
+every record names its two rows of the fetch table and the table has no row it cannot account for (a book's record is one row that its plates share,
+and only the picture of a leaf may have a query in its address),
+what a credit shows is in the words its record quotes,
+a person whom a record's own quotes name as the maker of the picture,
+with life dates,
+is counted in its ground,
+a plate from a book that prints neither name of its card has a line that says what ties it to the bird,
+and quotes the name where the line says so,
+a credit says what the record of a book holds about rights exactly where that record gives no statement of them,
+a plate that is held back has a reason and no picture,
+what was kept of the first import is unchanged,
+no plate the review dropped is shipped and a bird it dropped has a record only for another scan that the review names,
+the cutter asks no server for anything and mirrors nothing,
+the numbers the folder's README and this file give for the pack are the records',
+and the feature's strings are in every language file.
+It also runs `scripts/plates/import-plates.py`,
+which is the rule:
+on the committed record,
+on records changed so that each rule in turn is broken (the message has to name the field),
+on a plate that is held back by one line and brought back by taking the line out,
+and on two made-up plates from a book at the Internet Archive with a picture made by the test,
+one of them with two of the facts a ground can have beside it.
+It runs `scripts/plates/check-fetched.py` on a folder it makes,
+with the record of a made-up book:
+a plate's record that says the source states no rights passes while the fetched record says nothing of rights,
+and is refused when a copyright notice stands in the words of any of its fields,
+until the plate's record quotes it.
+With `PLATES_FETCHED=<folder>` it runs `check-fetched.py` on a folder that holds the fetched files and,
+where numpy,
+pillow and scipy are installed in the versions the cutter pins,
+`scripts/plates/cut-plate.py --check`,
+which cuts every picture again from its scan and compares the bytes.
 
-The public build holds nothing of the AI-made picture pack, and these tests keep it so (see "The AI-made pack is for a local build only"). `test/ai-pack.test.mjs` reads the source: no copy of one of the pack's pictures elsewhere under `src`, what `angular.json` copies with and without the `ai-pack` configuration, that nothing outside `src/ai-pack` reads that folder, that only the two `*:ai-pack` scripts turn the switch on, and that no workflow names the switch or the pack and the Pages artifact is `dist/wingsearch`, uploaded after `test:pages`. It reads a workflow's steps by their indentation, in either way such a list is written, and fails on a file where it cannot find the upload among them; it does not see a command that changes the build after `test:pages` without naming its folder. `tools/card-pages/ai-pack.test.mjs` is the proof on the build, by content (part of `npm run test:pages`). `src/app/store/local-packs.spec.ts` covers the select's list, the dialog and the visitor whose stored choice is a pack the build does not have; `src/ai-pack/ai-pack.spec.ts` what the local build's pack says about itself. `e2e/ai-pack.spec.ts` checks the same in a browser, and has one test for a local build that only runs with `E2E_AI_PACK` set.
+The public build holds nothing of the AI-made picture pack, and these tests keep it so (see "The AI-made pack is for a local build only").
+`test/ai-pack.test.mjs` reads the source:
+no copy of one of the pack's pictures elsewhere under `src`,
+what `angular.json` copies with and without the `ai-pack` configuration,
+that nothing outside `src/ai-pack` reads that folder,
+that only the two `*:ai-pack` scripts turn the switch on,
+and that no workflow names the switch or the pack and the Pages artifact is `dist/wingsearch`,
+uploaded after `test:pages`.
+It reads a workflow's steps by their indentation,
+in either way such a list is written,
+and fails on a file where it cannot find the upload among them;
+it does not see a command that changes the build after `test:pages` without naming its folder.
+`tools/card-pages/ai-pack.test.mjs` is the proof on the build, by content (part of `npm run test:pages`).
+`src/app/store/local-packs.spec.ts` covers the select's list,
+the dialog and the visitor whose stored choice is a pack the build does not have;
+`src/ai-pack/ai-pack.spec.ts` what the local build's pack says about itself.
+`e2e/ai-pack.spec.ts` checks the same in a browser, and has one test for a local build that only runs with `E2E_AI_PACK` set.
 
 Angular schematics are configured with `skipTests: true`, so generated components come without specs.
 
-The Karma specs do not render the app shell. A green suite plus a green AOT build **does not** mean the page works — the upgrade below produced exactly that state while serving a blank page. The browser smoke tests in [e2e/](e2e/README.md) close that gap: Playwright loads the `build-pages` output under `/wingsearch/`, served the way GitHub Pages serves it (`e2e/pages-server.mjs`: a card's address answered from `card/<id>.html` and the rules question page's from `rulings.html`, with status 200, and the `404.html` fallback with status 404 included), at 1280×800 and 390×844, and checks cards render, the cookie banner (nothing reaches an analytics host before an answer; Accept requests the GA4 tag once, Decline requests nothing), search, a filter, the card dialog, a `/card/<id>` deep link, a language switch, the closest-name note for a misspelt search, the species links in a bird's dialog (the addresses, a new tab, and no request to those sites), Back/Forward between cards (the dialog shows the card the address names, the list keeps its scroll position and focus returns to the tile), the keyboard and screen-reader names (Enter and Space open each kind of card from its tile, the dialog takes the focus and is named after the card, and the icon-only controls have names), the rules question page (a question shows its ruling with the card link and the source link, a shared link, the two ways of saying nothing fits, the page of a card the question names, the line above the results waiting for the typing to rest, Back and close from a result's card with the question and the reader's place kept, the keyboard, and the card search before, during and after), that with the cookie banner unanswered every control of the open filter panel takes its own taps, and the view in the address (a reload, a copied address in a second browser, Back and Forward through filters, a card over a filtered list, and nothing of the view or of a rules question in any request to an analytics host), and the historical plates (with nothing chosen, or another pack chosen: no plate on a card or on its page and no credits file requested; chosen in the "Bird display" list, in two languages: the plate on a bird that has one and, on its page, the plate whole with its credit under it, with the library the scan comes from named before the source where the scan's page names one, the silhouette and a page without a plate for a bird that has no plate or whose plate is held back, and the pack's note with its count and its way to the credits list, which names where each scan comes from in the same words; the select's names and the credit's words following the language when it is changed in the panel or its file arrives after they are drawn; the select's closed field showing each pack's name whole at 1280, 390 and 320px; nothing in the page moving when the credit arrives after the page is drawn, at six widths, and the room held for it being enough for the longest credits in every language; on a phone the page's plate put in only when its place comes into view, with one request for its file, the card's, and the longest credits inside the page at 390 and 320px; a library named with the citation it asks for; a made-up plate from a book at the Internet Archive, whose credit names the library that scanned it and that source, and a second one whose credit says when its painter died and that the source states no rights; three plates from books as the build ships them, one for each way such a credit says why its plate is in the public domain, on the page and in the bird's row of the list, in two languages; and, with the cookie question unanswered, every line of such a credit and of its row taking a tap at its middle at 1280, 1000 and 390px). `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"): a visitor's first request for a card's address, what the first screen holds at 1280×800 and 1920×1080, the two folds and the row of bonus cards on a phone, that nothing moves while the page loads (also at the widths where the card is narrowest and widest, with the species links held back), that the species links are one line at every width, when the bar names the card, the keyboard, the ways back to the list, and that a visitor who has not chosen the historical plates gets no plate on the page and that none is asked for. `e2e/card-page-scrollbar.spec.ts` is the one spec that runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width. `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English, of the cards with the longest strings in each other language and of the cards with the widest values at more widths between 320px and 1920px, and fails on anything that reaches sideways past its box, a broken picture, an empty heading or a heading with nothing under it; then, with the historical plates chosen, the page of every card that has one, which also holds each plate to its shape and each credit to the room the page keeps for it. Every test also fails on an uncaught error, a console error, a failed request for the site's own files, or a request to any other host: `e2e/fixtures.ts` refuses every request that leaves the site, so no test reaches another server, and the only ones a page may even attempt are the analytics tag's after Accept. `e2e/own-origin.spec.ts` checks the fonts (a first visit asks no other host for anything while the banner waits, and each of Jost, Open Sans, Pangolin and Material Icons is drawn from a file the site served, in Polish and Ukrainian too), `e2e/ukrainian-letters.spec.ts` checks that in Ukrainian no text set in Jost outside the footer is left to a system font (the footer has a heart in it, which no text font has), that each of the six letters the site adds is drawn as the letter of Jost it was made from (`І і Ї ї` as its `I i Ï ï`, `Є є` as its `Э э` turned half a turn), and that no other language downloads the two files that see to it, `e2e/icons.spec.ts` checks that every icon in the icon font's list comes out as one glyph of that font and not as its name spelt out, and `e2e/offline-fonts.spec.ts` and `e2e/offline-pictures.spec.ts`, the two specs that let the service worker register, are about a visit without a connection: the worker fetches the fonts of the first screen and of a card's dialog by itself and after one visit has kept every font the page loaded; and after one visit the first screen, the open filter panel and a card opened from the list come back with every picture and no failed request, which they also do when the worker has only what it fetched by itself (then without the birds' own pictures, and with nothing broken in their place). In CI they run in a job of their own, `browser-tests`, on the site the build job built, split over shards that run side by side; the deploy needs every shard, so it cannot run when one of them fails (see "Deployment"). Locally:
+The Karma specs do not render the app shell.
+A green suite plus a green AOT build **does not** mean the page works — the upgrade below produced exactly that state while serving a blank page.
+The browser smoke tests in [e2e/](e2e/README.md) close that gap:
+Playwright loads the `build-pages` output under `/wingsearch/`,
+served the way GitHub Pages serves it (`e2e/pages-server.mjs`:
+a card's address answered from `card/<id>.html` and the rules question page's from `rulings.html`,
+with status 200,
+and the `404.html` fallback with status 404 included),
+at 1280×800 and 390×844,
+and checks cards render,
+the cookie banner (nothing reaches an analytics host before an answer; Accept requests the GA4 tag once, Decline requests nothing),
+search,
+a filter,
+the card dialog,
+a `/card/<id>` deep link,
+a language switch,
+the closest-name note for a misspelt search,
+the species links in a bird's dialog (the addresses, a new tab, and no request to those sites),
+Back/Forward between cards (the dialog shows the card the address names, the list keeps its scroll position and focus returns to the tile),
+the keyboard and screen-reader names (Enter and Space open each kind of card from its tile, the dialog takes the focus and is named after the card, and the icon-only controls have names),
+the rules question page (a question shows its ruling with the card link and the source link,
+a shared link,
+the two ways of saying nothing fits,
+the page of a card the question names,
+the line above the results waiting for the typing to rest,
+Back and close from a result's card with the question and the reader's place kept,
+the keyboard,
+and the card search before,
+during and after),
+that with the cookie banner unanswered every control of the open filter panel takes its own taps,
+and the view in the address (a reload,
+a copied address in a second browser,
+Back and Forward through filters,
+a card over a filtered list,
+and nothing of the view or of a rules question in any request to an analytics host),
+and the historical plates (with nothing chosen,
+or another pack chosen:
+no plate on a card or on its page and no credits file requested;
+chosen in the "Bird display" list,
+in two languages:
+the plate on a bird that has one and,
+on its page,
+the plate whole with its credit under it,
+with the library the scan comes from named before the source where the scan's page names one,
+the silhouette and a page without a plate for a bird that has no plate or whose plate is held back,
+and the pack's note with its count and its way to the credits list,
+which names where each scan comes from in the same words;
+the select's names and the credit's words following the language when it is changed in the panel or its file arrives after they are drawn;
+the select's closed field showing each pack's name whole at 1280,
+390 and 320px;
+nothing in the page moving when the credit arrives after the page is drawn,
+at six widths,
+and the room held for it being enough for the longest credits in every language;
+on a phone the page's plate put in only when its place comes into view,
+with one request for its file,
+the card's,
+and the longest credits inside the page at 390 and 320px;
+a library named with the citation it asks for;
+a made-up plate from a book at the Internet Archive,
+whose credit names the library that scanned it and that source,
+and a second one whose credit says when its painter died and that the source states no rights;
+three plates from books as the build ships them,
+one for each way such a credit says why its plate is in the public domain,
+on the page and in the bird's row of the list,
+in two languages;
+and,
+with the cookie question unanswered,
+every line of such a credit and of its row taking a tap at its middle at 1280,
+1000 and 390px).
+`e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
+a visitor's first request for a card's address,
+what the first screen holds at 1280×800 and 1920×1080,
+the two folds and the row of bonus cards on a phone,
+that nothing moves while the page loads (also at the widths where the card is narrowest and widest, with the species links held back),
+that the species links are one line at every width,
+when the bar names the card,
+the keyboard,
+the ways back to the list,
+and that a visitor who has not chosen the historical plates gets no plate on the page and that none is asked for.
+`e2e/card-page-scrollbar.spec.ts` is the one spec that runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
+`e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
+of the cards with the longest strings in each other language and of the cards with the widest values at more widths between 320px and 1920px,
+and fails on anything that reaches sideways past its box,
+a broken picture,
+an empty heading or a heading with nothing under it;
+then,
+with the historical plates chosen,
+the page of every card that has one,
+which also holds each plate to its shape and each credit to the room the page keeps for it.
+Every test also fails on an uncaught error,
+a console error,
+a failed request for the site's own files,
+or a request to any other host:
+`e2e/fixtures.ts` refuses every request that leaves the site,
+so no test reaches another server,
+and the only ones a page may even attempt are the analytics tag's after Accept.
+`e2e/own-origin.spec.ts` checks the fonts (a first visit asks no other host for anything while the banner waits,
+and each of Jost,
+Open Sans,
+Pangolin and Material Icons is drawn from a file the site served,
+in Polish and Ukrainian too),
+`e2e/ukrainian-letters.spec.ts` checks that in Ukrainian no text set in Jost outside the footer is left to a system font (the footer has a heart in it, which no text font has),
+that each of the six letters the site adds is drawn as the letter of Jost it was made from (`І і Ї ї` as its `I i Ï ï`, `Є є` as its `Э э` turned half a turn),
+and that no other language downloads the two files that see to it,
+`e2e/icons.spec.ts` checks that every icon in the icon font's list comes out as one glyph of that font and not as its name spelt out,
+and `e2e/offline-fonts.spec.ts` and `e2e/offline-pictures.spec.ts`,
+the two specs that let the service worker register,
+are about a visit without a connection:
+the worker fetches the fonts of the first screen and of a card's dialog by itself and after one visit has kept every font the page loaded;
+and after one visit the first screen,
+the open filter panel and a card opened from the list come back with every picture and no failed request,
+which they also do when the worker has only what it fetched by itself (then without the birds' own pictures, and with nothing broken in their place).
+In CI they run in a job of their own,
+`browser-tests`,
+on the site the build job built,
+split over shards that run side by side;
+the deploy needs every shard,
+so it cannot run when one of them fails (see "Deployment").
+Locally:
 
 ```bash
 npm run build-pages && npm run test:e2e
 ```
 
-Reintroducing the upgrade's class-field bug in `AppEffects`, or renaming the root component's selector (which the Karma suite does not notice), turns them all red with the error in the output. Still serve the real artifact and look at it before shipping anything that touches bootstrap, module providers, or a compiler flag — the tests check behaviour, not looks:
+Reintroducing the upgrade's class-field bug in `AppEffects`, or renaming the root component's selector (which the Karma suite does not notice), turns them all red with the error in the output.
+Still serve the real artifact and look at it before shipping anything that touches bootstrap, module providers, or a compiler flag — the tests check behaviour, not looks:
 
 ```bash
 npm run preview   # then http://localhost:8080/wingsearch/
 ```
 
-**Visual comparison.** On a pull request CI also builds the base commit and the head and runs `e2e/visual-diff.mjs`, which screenshots twelve fixed views in both, in the same browser, and prints the changed-pixel share per view in the job summary, with side-by-side images in the `visual-diff` artifact. It reports and never fails the build. Like the smoke tests it refuses every request that leaves the site, so it reaches no other server; none of its views accepts cookies, so a page that asks another host for anything is named in the report and the script ends with an error (the job is `continue-on-error`, so that does not block a merge either; the smoke tests are what block). `e2e/visual-diff.spec.ts` runs the script on two stand-in sites to hold it to that. No baseline images are committed, because shots from two machines differ in font rendering before anything has changed. To run it locally, build the base in a second worktree — the commands are in [e2e/README.md](e2e/README.md).
+**Visual comparison.**
+On a pull request CI also builds the base commit and the head and runs `e2e/visual-diff.mjs`,
+which screenshots twelve fixed views in both,
+in the same browser,
+and prints the changed-pixel share per view in the job summary,
+with side-by-side images in the `visual-diff` artifact.
+It reports and never fails the build.
+Like the smoke tests it refuses every request that leaves the site,
+so it reaches no other server;
+none of its views accepts cookies,
+so a page that asks another host for anything is named in the report and the script ends with an error (the job is `continue-on-error`,
+so that does not block a merge either;
+the smoke tests are what block).
+`e2e/visual-diff.spec.ts` runs the script on two stand-in sites to hold it to that.
+No baseline images are committed, because shots from two machines differ in font rendering before anything has changed.
+To run it locally, build the base in a second worktree — the commands are in [e2e/README.md](e2e/README.md).
 
 ## The Angular 22 upgrade
 
-Angular 9 → 22, NgRx 10 → 22, TypeScript 3.8 → 6.0, Node 14 → 22, tslint → eslint, webpack → esbuild, done by hand on 2026-08-30 (branch `upgrade/angular`). The sequential `ng update` chain was not used and could not be: the CLI it installs to run the first hop already refuses to start on Node 14, and v15's Material MDC migration only emits the `legacy-*` imports that v17 deleted, so the MDC work was manual either way.
+Angular 9 → 22, NgRx 10 → 22, TypeScript 3.8 → 6.0, Node 14 → 22, tslint → eslint, webpack → esbuild, done by hand on 2026-08-30 (branch `upgrade/angular`).
+The sequential `ng update` chain was not used and could not be:
+the CLI it installs to run the first hop already refuses to start on Node 14,
+and v15's Material MDC migration only emits the `legacy-*` imports that v17 deleted,
+so the MDC work was manual either way.
 
-What this costs you when reading older material: anything written before this date about the toolchain — Node 14, npm 6, `lockfileVersion 1`, `tslint.json`, `src/polyfills.ts`, `src/test.ts`, `platformBrowserDynamic`, `browserslist`, `mat.core()`, `mat-chip-list` — is describing a stack that no longer exists. The lockfile is deliberately rewritten at lockfileVersion 3; the old warning not to touch it is void.
+What this costs you when reading older material:
+anything written before this date about the toolchain — Node 14,
+npm 6,
+`lockfileVersion 1`,
+`tslint.json`,
+`src/polyfills.ts`,
+`src/test.ts`,
+`platformBrowserDynamic`,
+`browserslist`,
+`mat.core()`,
+`mat-chip-list` — is describing a stack that no longer exists.
+The lockfile is deliberately rewritten at lockfileVersion 3; the old warning not to touch it is void.
 
-Deliberately kept out of the upgrade commit so that each is reviewable on its own. Landed since, as follow-ups on the same branch: `inject()` instead of constructor DI (`ng generate @angular/core:inject`, which also let `useDefineForClassFields` go back to the default — see below), and `@if`/`@for` instead of `*ngIf`/`*ngFor` (`ng generate @angular/core:control-flow`; every template, one commit, `prefer-control-flow` blocking afterwards). Still open: standalone components (every declarable carries `standalone: false`), `strict`/`strictTemplates`, and flexsearch 0.8's `Document` API (pinned at exactly 0.6.32 because 0.8 changes what the search returns). The lint rules covering the not-yet-done migrations are switched off in `eslint.config.js` with a note saying so; turn each back on in the commit that does the migration.
+Deliberately kept out of the upgrade commit so that each is reviewable on its own.
+Landed since,
+as follow-ups on the same branch:
+`inject()` instead of constructor DI (`ng generate @angular/core:inject`, which also let `useDefineForClassFields` go back to the default — see below),
+and `@if`/`@for` instead of `*ngIf`/`*ngFor` (`ng generate @angular/core:control-flow`; every template, one commit, `prefer-control-flow` blocking afterwards).
+Still open:
+standalone components (every declarable carries `standalone: false`),
+`strict`/`strictTemplates`,
+and flexsearch 0.8's `Document` API (pinned at exactly 0.6.32 because 0.8 changes what the search returns).
+The lint rules covering the not-yet-done migrations are switched off in `eslint.config.js` with a note saying so; turn each back on in the commit that does the migration.
 
 Two things bite anyone repeating this kind of change:
 
-- **`useDefineForClassFields`.** An ES2022 target defaults it to `true`, which emits native class fields, which run *before* the constructor body rather than after it. `AppEffects.loadLanguage$ = createEffect(() => this.actions$.pipe(...))` therefore read an `undefined` constructor parameter property and threw during bootstrap — a blank page and one console line, with the build and all 119 specs green. The `inject()` migration removed the hazard rather than working around it (native fields initialize in declaration order, and the DI fields are declared first), so the flag is back at the modern default and `tsconfig.json` no longer pins it. `app.effects.spec.ts` constructs the effect for real and fails if the field order regresses.
-- **`--output-path` on the command line.** `angular.json` sets `outputPath` to `{base, browser: ""}` so `index.html` lands flat, which is what `404.html` copying and the Pages artifact path expect. Passing `--output-path` as a *string* resets `browser` to its default and buries the build in a `browser/` subdirectory. That is why `build-preview` uses a `preview` configuration rather than a flag, and why `build-pages` no longer passes one at all.
+- **`useDefineForClassFields`.**
+  An ES2022 target defaults it to `true`, which emits native class fields, which run *before* the constructor body rather than after it.
+  `AppEffects.loadLanguage$ = createEffect(() => this.actions$.pipe(...))` therefore read an `undefined` constructor parameter property and threw during bootstrap — a blank page and one console line,
+  with the build and all 119 specs green.
+  The `inject()` migration removed the hazard rather than working around it (native fields initialize in declaration order, and the DI fields are declared first),
+  so the flag is back at the modern default and `tsconfig.json` no longer pins it.
+  `app.effects.spec.ts` constructs the effect for real and fails if the field order regresses.
+- **`--output-path` on the command line.**
+  `angular.json` sets `outputPath` to `{base, browser: ""}` so `index.html` lands flat, which is what `404.html` copying and the Pages artifact path expect.
+  Passing `--output-path` as a *string* resets `browser` to its default and buries the build in a `browser/` subdirectory.
+  That is why `build-preview` uses a `preview` configuration rather than a flag, and why `build-pages` no longer passes one at all.
 
-Measured against the Angular 9 baseline: **production build 81s → ~22s** (esbuild), `npm ci` ~20s, specs 119 → 124 at the same runtime. Bundle size barely moved — `main.js` gzips to 536 kB against the old 556 kB, about 3.5% — because the bundle is mostly card JSON, not framework. The `~338 kB` the CLI prints is its own brotli estimate and is not comparable to that gzip figure. `dist/wingsearch` is 97M, of which 87M is card art copied verbatim from `src/assets`; the fonts and CSS-referenced images that `--resourcesOutputPath=assets/generated` used to place under `assets/` now sit in `media/` (5.8M), still duplicating files that the wholesale `assets` copy also ships. Deduplicating that is Track D work, not upgrade work.
+Measured against the Angular 9 baseline: **production build 81s → ~22s** (esbuild), `npm ci` ~20s, specs 119 → 124 at the same runtime.
+Bundle size barely moved — `main.js` gzips to 536 kB against the old 556 kB, about 3.5% — because the bundle is mostly card JSON, not framework.
+The `~338 kB` the CLI prints is its own brotli estimate and is not comparable to that gzip figure.
+`dist/wingsearch` is 97M,
+of which 87M is card art copied verbatim from `src/assets`;
+the fonts and CSS-referenced images that `--resourcesOutputPath=assets/generated` used to place under `assets/` now sit in `media/` (5.8M),
+still duplicating files that the wholesale `assets` copy also ships.
+Deduplicating that is Track D work, not upgrade work.
 
 ### Putting the Material 9 look back on the MDC components
 
-MDC did not just restyle the components, it changed what they *are*, and the app's whole visual identity is the v9 one. What [src/styles.scss](src/styles.scss) does about that, and the two cascade rules that decide how:
+MDC did not just restyle the components, it changed what they *are*, and the app's whole visual identity is the v9 one.
+What [src/styles.scss](src/styles.scss) does about that, and the two cascade rules that decide how:
 
-- **Typography.** The M2 config now carries Roboto's own stack and MDC's letter-spacing (0.5px on body, 1.25px on buttons); v9 asked for `Roboto, "Helvetica Neue", sans-serif` with `letter-spacing: normal` at every level. Nothing in this app ever loads Roboto — no `@font-face` declares it — so the *second* name is the face every Material label actually renders in, and Material's current default stops at `sans-serif`, which on a Mac is the wider Helvetica. `$wingsearch-typography` restores both; the `@each` after it is only there because the config carries a bare `font-family` key alongside the per-level maps.
-- **The form fields.** Every field in the app was `appearance="standard"`: a bare underline, flush left, `font-size: inherit` with a 1.125 line-height, subscript at 75% of that. MDC deleted that appearance, so they are `fill` — a *box*, inset 16px, a fixed 56px tall, hard-coded 16/24 text and 12/20 subscript. Every label therefore sat 16px right of its own underline and printed a size larger than the field's text. The block that undoes it is v9's own numbers in em of the field's font size, which is why they hold for both the 15px field in the panel header and the 14px ones in the body. Two MDC facts inside it are worth knowing before touching a select: it reads its own trigger typography tokens (16px/24px) rather than inheriting the field's, and the dropdown arrow lives in a fixed 24px box that ends up setting the field's height.
-- **Material's component CSS is injected after `styles.scss`, so an equal-specificity rule of ours loses.** There are two ways through and the choice is not cosmetic. Setting **the token the framework declaration reads** always wins, because custom properties resolve per element rather than per rule — that is how the dialog's content padding and the form field's hover/focus state layer are dealt with. Raising **specificity** works where there is no token (`mat-form-field.mat-mdc-form-field` for `font-size: inherit`). What does *not* work is re-declaring the property at the same specificity, which is why `.mat-mdc-form-field-focus-overlay { background-color: transparent }` left a grey box round the language select for a build.
-- **A CSS-wide keyword in a custom property is not what you meant.** `--mat-form-field-container-text-size: inherit` makes the *custom property* inherit — 16px from `html` — not `font-size: inherit`. Where the value has to be relative, the declaration has to be real.
-- Two component-level v9 restorations that are not CSS: `iconPositionEnd` on the Reset button's `mat-icon`, because MDC's button template projects icons *before* the label, and `MAT_SELECT_CONFIG` with `hideSingleSelectionIndicator` in `app.module.ts`, because a single-selection option gained a trailing checkmark in v15 and the language and asset-pack lists are already keyed by flag and artwork.
+- **Typography.**
+  The M2 config now carries Roboto's own stack and MDC's letter-spacing (0.5px on body, 1.25px on buttons);
+  v9 asked for `Roboto, "Helvetica Neue", sans-serif` with `letter-spacing: normal` at every level.
+  Nothing in this app ever loads Roboto — no `@font-face` declares it — so the *second* name is the face every Material label actually renders in,
+  and Material's current default stops at `sans-serif`,
+  which on a Mac is the wider Helvetica.
+  `$wingsearch-typography` restores both; the `@each` after it is only there because the config carries a bare `font-family` key alongside the per-level maps.
+- **The form fields.**
+  Every field in the app was `appearance="standard"`: a bare underline, flush left, `font-size: inherit` with a 1.125 line-height, subscript at 75% of that.
+  MDC deleted that appearance, so they are `fill` — a *box*, inset 16px, a fixed 56px tall, hard-coded 16/24 text and 12/20 subscript.
+  Every label therefore sat 16px right of its own underline and printed a size larger than the field's text.
+  The block that undoes it is v9's own numbers in em of the field's font size, which is why they hold for both the 15px field in the panel header and the 14px ones in the body.
+  Two MDC facts inside it are worth knowing before touching a select:
+  it reads its own trigger typography tokens (16px/24px) rather than inheriting the field's,
+  and the dropdown arrow lives in a fixed 24px box that ends up setting the field's height.
+- **Material's component CSS is injected after `styles.scss`, so an equal-specificity rule of ours loses.**
+  There are two ways through and the choice is not cosmetic.
+  Setting **the token the framework declaration reads** always wins,
+  because custom properties resolve per element rather than per rule — that is how the dialog's content padding and the form field's hover/focus state layer are dealt with.
+  Raising **specificity** works where there is no token (`mat-form-field.mat-mdc-form-field` for `font-size: inherit`).
+  What does *not* work is re-declaring the property at the same specificity,
+  which is why `.mat-mdc-form-field-focus-overlay { background-color: transparent }` left a grey box round the language select for a build.
+- **A CSS-wide keyword in a custom property is not what you meant.**
+  `--mat-form-field-container-text-size: inherit` makes the *custom property* inherit — 16px from `html` — not `font-size: inherit`.
+  Where the value has to be relative, the declaration has to be real.
+- Two component-level v9 restorations that are not CSS:
+  `iconPositionEnd` on the Reset button's `mat-icon`,
+  because MDC's button template projects icons *before* the label,
+  and `MAT_SELECT_CONFIG` with `hideSingleSelectionIndicator` in `app.module.ts`,
+  because a single-selection option gained a trailing checkmark in v15 and the language and asset-pack lists are already keyed by flag and artwork.
 
-Since none of this is covered by a spec — the suite does not render the shell — measure it. Every number above was checked against the live v9 site with CDP alongside `npm run preview`, not eyeballed.
+Since none of this is covered by a spec — the suite does not render the shell — measure it.
+Every number above was checked against the live v9 site with CDP alongside `npm run preview`, not eyeballed.
 
 ## Deployment
 
-`.github/workflows/ci.yml` owns the build. Every PR and every push to master installs from the lockfile, lints, runs the specs, builds and runs `test:pages` on the build (the `build` job), and then runs the browser smoke tests against that build in a job of their own, `browser-tests`; pull requests also get the visual comparison against their base. The browser tests run as shards, side by side: the job's `shard` list says how many, each shard downloads the site the build job uploaded (the `wingsearch-site` artifact, the folder that job also hands to Pages) and runs its part of the tests with `--shard`, and a red shard uploads its report as `playwright-report-shard-<n>`. They were one step of the build job until 4 Dec 2026, when that step had grown to 10 min 41 s and, with the tests of one more pull request, the job no longer ended inside its 20 minutes. `test/ci-browser-shards.test.mjs` holds the workflow to what makes the shards the whole suite: the list is 1 to its length with none left out, the command divides by that length, the shards test the build job's build, the deploy needs them all, and nothing lets a red shard pass or a shard skip its tests (no `continue-on-error` on the shards or on their test step, no `if` on that step, and no `always()` or other status function in the deploy's `if`, with which a job runs after a job it needs has failed). **For more shards, add a number to the list and change nothing else.** On master the `deploy` job runs as soon as the build job and every shard have passed, so **a push to master goes live some minutes later** (the build job, then the slowest shard, then the deploy): nothing in the workflow waits for an approval. Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s. The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked). Every run also uploads the built site as a downloadable artifact for local inspection.
+`.github/workflows/ci.yml` owns the build.
+Every PR and every push to master installs from the lockfile,
+lints,
+runs the specs,
+builds and runs `test:pages` on the build (the `build` job),
+and then runs the browser smoke tests against that build in a job of their own,
+`browser-tests`;
+pull requests also get the visual comparison against their base.
+The browser tests run as shards,
+side by side:
+the job's `shard` list says how many,
+each shard downloads the site the build job uploaded (the `wingsearch-site` artifact, the folder that job also hands to Pages) and runs its part of the tests with `--shard`,
+and a red shard uploads its report as `playwright-report-shard-<n>`.
+They were one step of the build job until 4 Dec 2026, when that step had grown to 10 min 41 s and, with the tests of one more pull request, the job no longer ended inside its 20 minutes.
+`test/ci-browser-shards.test.mjs` holds the workflow to what makes the shards the whole suite:
+the list is 1 to its length with none left out,
+the command divides by that length,
+the shards test the build job's build,
+the deploy needs them all,
+and nothing lets a red shard pass or a shard skip its tests (no `continue-on-error` on the shards or on their test step,
+no `if` on that step,
+and no `always()` or other status function in the deploy's `if`,
+with which a job runs after a job it needs has failed).
+**For more shards, add a number to the list and change nothing else.**
+On master the `deploy` job runs as soon as the build job and every shard have passed,
+so **a push to master goes live some minutes later** (the build job, then the slowest shard, then the deploy):
+nothing in the workflow waits for an approval.
+Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
+The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).
+Every run also uploads the built site as a downloadable artifact for local inspection.
 
-Lint is blocking as of 2026-08-30, when the 172-violation backlog was cleared. 159 of those were `ng lint --fix`; the 13 judgement calls are described in the commit that cleared them.
+Lint is blocking as of 2026-08-30, when the 172-violation backlog was cleared.
+159 of those were `ng lint --fix`; the 13 judgement calls are described in the commit that cleared them.
 
-Running Claude itself from CI — `@claude` on the issues, a scheduled rulings refresh — is scoped out in [.github/AUTOMATION.md](.github/AUTOMATION.md) and **not installed**: there is no `claude.yml`, and the blocker is which AWS account owns the Bedrock role, not the workflow. Read that file before adding one; a public repo means anyone can start the run, and the docs' own hazards apply here.
+Running Claude itself from CI — `@claude` on the issues,
+a scheduled rulings refresh — is scoped out in [.github/AUTOMATION.md](.github/AUTOMATION.md) and **not installed**:
+there is no `claude.yml`,
+and the blocker is which AWS account owns the Bedrock role,
+not the workflow.
+Read that file before adding one; a public repo means anyone can start the run, and the docs' own hazards apply here.
 
 ### A real page for every card
 
-The app is a single-page app, and Pages used to answer every `/card/<id>` link from `404.html` — with **status 404**, so no search engine indexed a card and a shared link previewed as the home page. After `ng build`, `build-pages` (and `build-preview`) run [tools/card-pages/card-pages.mjs](tools/card-pages/card-pages.mjs), which writes:
+The app is a single-page app, and Pages used to answer every `/card/<id>` link from `404.html` — with **status 404**, so no search engine indexed a card and a shared link previewed as the home page.
+After `ng build`, `build-pages` (and `build-preview`) run [tools/card-pages/card-pages.mjs](tools/card-pages/card-pages.mjs), which writes:
 
-- **`card/<id>.html` for every card** — 707 birds, 40 hummingbirds, 61 bonus cards; the arrays `selectCard` resolves `/card/:id` against. Each is the built `index.html` with its own `<title>`, description, canonical URL and `og:`/`twitter:` tags, and a plain-HTML summary of the card inside `<app-root>`. Pages serves `card/<id>.html` for the extensionless `/card/<id>` with status 200 (checked: the live `/wingsearch/index` answers 200 from `index.html`), so existing links keep their URL and no redirect is involved. Do **not** switch to `card/<id>/index.html`: Pages answers a directory URL without its trailing slash with a redirect to the slashed one, so every existing link would bounce.
-- **`rulings.html`** — the same for the one other route, `/rulings` (see "The rules question page"): the shell with its own title, description and canonical URL, and two sentences inside `<app-root>`. One file serves every question, because the question is read from the address (`?ask=`) by the app. `RulingFinderLinkComponent` puts `HOME_TITLE` back when the person leaves the page, as `DisplayComponent` does for a card. It keeps the site's picture: there is nothing card-shaped to draw.
+- **`card/<id>.html` for every card** — 707 birds, 40 hummingbirds, 61 bonus cards; the arrays `selectCard` resolves `/card/:id` against.
+  Each is the built `index.html` with its own `<title>`, description, canonical URL and `og:`/`twitter:` tags, and a plain-HTML summary of the card inside `<app-root>`.
+  Pages serves `card/<id>.html` for the extensionless `/card/<id>` with status 200 (checked: the live `/wingsearch/index` answers 200 from `index.html`),
+  so existing links keep their URL and no redirect is involved.
+  Do **not** switch to `card/<id>/index.html`: Pages answers a directory URL without its trailing slash with a redirect to the slashed one, so every existing link would bounce.
+- **`rulings.html`** — the same for the one other route, `/rulings` (see "The rules question page"): the shell with its own title, description and canonical URL, and two sentences inside `<app-root>`.
+  One file serves every question, because the question is read from the address (`?ask=`) by the app.
+  `RulingFinderLinkComponent` puts `HOME_TITLE` back when the person leaves the page, as `DisplayComponent` does for a card.
+  It keeps the site's picture: there is nothing card-shaped to draw.
 - **`sitemap.xml`** — the home page, the rules question page and every card page, absolute URLs under `https://navarog.github.io/wingsearch/`.
-- **`robots.txt`** — allows everything and names the sitemap. Crawlers only read `robots.txt` at the root of a host, and `navarog.github.io/robots.txt` is not this repo's to write, so this file decides nothing; the sitemap reaches search engines by being submitted to them.
+- **`robots.txt`** — allows everything and names the sitemap.
+  Crawlers only read `robots.txt` at the root of a host,
+  and `navarog.github.io/robots.txt` is not this repo's to write,
+  so this file decides nothing;
+  the sitemap reaches search engines by being submitted to them.
 
 Things that hold this together:
 
-- **Angular empties `<app-root>` when it boots**, so the summary is what a crawler, a link preview or a reader without JavaScript sees, and what a person sees for the moment before the bundle runs (~300 ms locally); after boot the page is exactly the home page with the card open over it, as before: a bird's or a hummingbird's page, or a bonus card's dialog. The summary is styled by `.card-summary` in `styles.scss`.
-- **It is a copy of the shell, not a prerender.** Nothing runs the app on a server, so nothing in the app has to be server-safe. The generator refuses (throws) if `index.html` loses the `<title>`, the description tags or an empty `<app-root>` it rewrites.
-- **The data comes from the build's own `assets/data`**, i.e. what the build ships. Card ids are positional (see "Card IDs are positional"), so the URLs inherit their stability: a regenerated `master.json` that shifts ids also moves every sitemap URL and every indexed page. `i18n.spec.ts` fails on such a shift until the translation sheets are re-synced, which is the moment to notice it.
-- **The service worker is unaffected.** The card pages are not in `ngsw.json` (`test:pages` checks), and once the worker is installed it answers a `/card/<id>` navigation from its cached `index.html`, exactly as it did when the URL came through `404.html`. The per-card head tags matter only to clients without the worker, which is every crawler.
-- **English only.** Language is a cookie, not a URL, so there is one page per card. Every page also inlines the build's ~56 kB of critical CSS, which is most of the 46.8 MiB the 808 pages add to `dist/wingsearch` (6.4 MiB gzipped).
-- **Every card page has its own link-preview picture.** After `card-pages.mjs`, `build-pages` and `build-preview` run [tools/card-pages/card-previews.mjs](tools/card-pages/card-previews.mjs), which writes `preview/<id>.jpg` (1200×630) for every card; the page's `og:image` and `twitter:image` name it, with its size, type and alt text. The card in it is drawn by the app: the script opens the build in headless Chromium (the smoke tests' browser, so **`build-pages` now needs `npx playwright install chromium`**, and CI installs it before the build), opens each card's dialog with the card held at 365×570, and copies the card component onto a frame with the site name and "Unofficial fan site". Every request is answered from the build directory and anything else is refused, so the build asks no other host for anything and no analytics hit can be sent. The card fonts (Jost, Open Sans, Pangolin) are files of the build like everything else; if they do not load, the build fails rather than drawing 808 pictures in a fallback face. Things to know before touching it:
-  - **It reads the app's DOM**: `.card-detail-panel .card-content > app-bird-card` (and the hummingbird and bonus components), and `.cdk-overlay-container`. Renaming those fails the build with a message naming the card; it does not silently produce wrong pictures. It also copies the text styles the card inherits at `.card-content`, so a text colour set between the dialog and the card changes the pictures: a bird's page sets none above its card for that reason (see "A bird's page").
-  - **Each card goes by way of the home page** (`/` then `/card/<id>`, both as popstate). Going straight from one bird to the next reuses the open dialog; that used to leave the OnPush dialog showing the previous bird (see "Routing and card detail"), and the detour also keeps every picture drawn from a freshly opened dialog.
-  - **JPEG at quality 60 on a flat background**, to stay under 40 MB for 808 pictures: 36.4 MB measured, largest 53.4 kB (quality 75: 44.8 MB). Not every unfurler reads WebP, and PNG came to ~190 kB a picture. `test:pages` checks that every page names an existing 1200×630 JPEG of at most 80 kB, 40 MB in all, and `card-previews.test.mjs` checks the text fits on the longest name, the longest power text and the longest bonus cards.
-  - **The pictures use the app's own text fitting.** The bonus cards' explanation and `(x% of cards)` lines are sized by `FitTextDirective` (see "Cards size their own typography"), which used to drop them to its 7px minimum whenever Jost was loaded; 48 of the 61 bonus pictures showed that. `card-previews.test.mjs` now requires the longest bonus card's smallest text to be at least 11px.
-  - **The pictures show the silhouettes whatever the site's default bird pictures are.** The renderer sets the `assetPack` cookie to `silhouette` itself and fails if a card asks for an art pack. Without that, changing `DEFAULT_ASSET_PACK` (see "The historical plates") would redraw every preview of a bird that has a plate; tried with the default set to plates, all 808 came out byte for byte the same.
-  - 808 pictures take ~33 s with four pages on four cores. **English only**, like the pages: following the language would need a page per language (the language is a cookie, which a crawler never sends), the `language` cookie set in the renderer's context, translated frame strings, and about 36 MB per language.
-- **The tab title.** A card page is served with that card's title, and the app itself never set one, so `DisplayComponent` puts `HOME_TITLE` back once the person closes the dialog or moves to another card — the title the tab always had before. `HOME_TITLE` must equal `src/index.html`'s `<title>`; `test:pages` checks it, and `display.component.spec.ts` pins when it is restored.
+- **Angular empties `<app-root>` when it boots**,
+  so the summary is what a crawler,
+  a link preview or a reader without JavaScript sees,
+  and what a person sees for the moment before the bundle runs (~300 ms locally);
+  after boot the page is exactly the home page with the card open over it,
+  as before:
+  a bird's or a hummingbird's page,
+  or a bonus card's dialog.
+  The summary is styled by `.card-summary` in `styles.scss`.
+- **It is a copy of the shell, not a prerender.**
+  Nothing runs the app on a server, so nothing in the app has to be server-safe.
+  The generator refuses (throws) if `index.html` loses the `<title>`, the description tags or an empty `<app-root>` it rewrites.
+- **The data comes from the build's own `assets/data`**, i.e. what the build ships.
+  Card ids are positional (see "Card IDs are positional"), so the URLs inherit their stability: a regenerated `master.json` that shifts ids also moves every sitemap URL and every indexed page.
+  `i18n.spec.ts` fails on such a shift until the translation sheets are re-synced, which is the moment to notice it.
+- **The service worker is unaffected.**
+  The card pages are not in `ngsw.json` (`test:pages` checks),
+  and once the worker is installed it answers a `/card/<id>` navigation from its cached `index.html`,
+  exactly as it did when the URL came through `404.html`.
+  The per-card head tags matter only to clients without the worker, which is every crawler.
+- **English only.**
+  Language is a cookie, not a URL, so there is one page per card.
+  Every page also inlines the build's ~56 kB of critical CSS, which is most of the 46.8 MiB the 808 pages add to `dist/wingsearch` (6.4 MiB gzipped).
+- **Every card page has its own link-preview picture.**
+  After `card-pages.mjs`,
+  `build-pages` and `build-preview` run [tools/card-pages/card-previews.mjs](tools/card-pages/card-previews.mjs),
+  which writes `preview/<id>.jpg` (1200×630) for every card;
+  the page's `og:image` and `twitter:image` name it,
+  with its size,
+  type and alt text.
+  The card in it is drawn by the app:
+  the script opens the build in headless Chromium (the smoke tests' browser, so **`build-pages` now needs `npx playwright install chromium`**, and CI installs it before the build),
+  opens each card's dialog with the card held at 365×570,
+  and copies the card component onto a frame with the site name and "Unofficial fan site".
+  Every request is answered from the build directory and anything else is refused, so the build asks no other host for anything and no analytics hit can be sent.
+  The card fonts (Jost, Open Sans, Pangolin) are files of the build like everything else; if they do not load, the build fails rather than drawing 808 pictures in a fallback face.
+  Things to know before touching it:
+  - **It reads the app's DOM**: `.card-detail-panel .card-content > app-bird-card` (and the hummingbird and bonus components), and `.cdk-overlay-container`.
+    Renaming those fails the build with a message naming the card; it does not silently produce wrong pictures.
+    It also copies the text styles the card inherits at `.card-content`,
+    so a text colour set between the dialog and the card changes the pictures:
+    a bird's page sets none above its card for that reason (see "A bird's page").
+  - **Each card goes by way of the home page** (`/` then `/card/<id>`, both as popstate).
+    Going straight from one bird to the next reuses the open dialog;
+    that used to leave the OnPush dialog showing the previous bird (see "Routing and card detail"),
+    and the detour also keeps every picture drawn from a freshly opened dialog.
+  - **JPEG at quality 60 on a flat background**, to stay under 40 MB for 808 pictures: 36.4 MB measured, largest 53.4 kB (quality 75: 44.8 MB).
+    Not every unfurler reads WebP, and PNG came to ~190 kB a picture.
+    `test:pages` checks that every page names an existing 1200×630 JPEG of at most 80 kB,
+    40 MB in all,
+    and `card-previews.test.mjs` checks the text fits on the longest name,
+    the longest power text and the longest bonus cards.
+  - **The pictures use the app's own text fitting.**
+    The bonus cards' explanation and `(x% of cards)` lines are sized by `FitTextDirective` (see "Cards size their own typography"),
+    which used to drop them to its 7px minimum whenever Jost was loaded;
+    48 of the 61 bonus pictures showed that.
+    `card-previews.test.mjs` now requires the longest bonus card's smallest text to be at least 11px.
+  - **The pictures show the silhouettes whatever the site's default bird pictures are.**
+    The renderer sets the `assetPack` cookie to `silhouette` itself and fails if a card asks for an art pack.
+    Without that,
+    changing `DEFAULT_ASSET_PACK` (see "The historical plates") would redraw every preview of a bird that has a plate;
+    tried with the default set to plates,
+    all 808 came out byte for byte the same.
+  - 808 pictures take ~33 s with four pages on four cores.
+    **English only**,
+    like the pages:
+    following the language would need a page per language (the language is a cookie, which a crawler never sends),
+    the `language` cookie set in the renderer's context,
+    translated frame strings,
+    and about 36 MB per language.
+- **The tab title.**
+  A card page is served with that card's title,
+  and the app itself never set one,
+  so `DisplayComponent` puts `HOME_TITLE` back once the person closes the dialog or moves to another card — the title the tab always had before.
+  `HOME_TITLE` must equal `src/index.html`'s `<title>`; `test:pages` checks it, and `display.component.spec.ts` pins when it is restored.
 
-[tools/card-pages/build-output.test.mjs](tools/card-pages/build-output.test.mjs) checks the build: a page for every card id and no other, each naming its card and its own preview picture, `rulings.html` named after the route in `router.ts`, unique titles and descriptions, the sitemap listing exactly those URLs, no relative link to a missing file, the same bundles as `index.html`, `404.html` still the shell. It fails rather than skips when there is no build. `PAGES_DIR=.preview/wingsearch npm run test:pages` checks a preview build instead. Note `npm run preview` serves with http-server, which answers an unknown path under `/wingsearch/` with an empty 404 instead of `wingsearch/404.html`; Pages serves the project's `404.html`.
+[tools/card-pages/build-output.test.mjs](tools/card-pages/build-output.test.mjs) checks the build:
+a page for every card id and no other,
+each naming its card and its own preview picture,
+`rulings.html` named after the route in `router.ts`,
+unique titles and descriptions,
+the sitemap listing exactly those URLs,
+no relative link to a missing file,
+the same bundles as `index.html`,
+`404.html` still the shell.
+It fails rather than skips when there is no build.
+`PAGES_DIR=.preview/wingsearch npm run test:pages` checks a preview build instead.
+Note `npm run preview` serves with http-server, which answers an unknown path under `/wingsearch/` with an empty 404 instead of `wingsearch/404.html`; Pages serves the project's `404.html`.
 
-The site used to be published by committing a production build into `docs/` (`npm run build-prod` + a "Publish changes" commit) and pointing Pages at that directory. Both the directory and the script are gone as of the first Actions deploy (run 33307156204, 2026-08-30) — never re-add a committed build artifact. Old commits still contain `docs/`, so `git log`/`git blame` over that path will turn up ~2300 files of generated output; ignore them.
+The site used to be published by committing a production build into `docs/` (`npm run build-prod` + a "Publish changes" commit) and pointing Pages at that directory.
+Both the directory and the script are gone as of the first Actions deploy (run 33307156204, 2026-08-30) — never re-add a committed build artifact.
+Old commits still contain `docs/`, so `git log`/`git blame` over that path will turn up ~2300 files of generated output; ignore them.
 
 ## Architecture
 
 ### One reducer does everything
 
-[src/app/store/app.reducer.ts](src/app/store/app.reducer.ts) holds essentially all business logic. There are no feature stores and only one non-trivial effect.
+[src/app/store/app.reducer.ts](src/app/store/app.reducer.ts) holds essentially all business logic.
+There are no feature stores and only one non-trivial effect.
 
-The `search` action carries the *entire* query object (`SearchQuery` in `app.interfaces.ts`: text, selected bonus cards, expansions, promo packs, habitat/type toggles, egg/point/wingspan/food-cost ranges, colors, food, nest, beak direction) — [src/app/search/search.component.ts](src/app/search/search.component.ts) owns that object as mutable component state and re-dispatches the whole thing on every control change. The reducer runs it through `applySearch`, which is the whole pipeline and is also what the two language handlers call (see below), and stores the query it ran in `state.query`. The steps are:
+The `search` action carries the *entire* query object (`SearchQuery` in `app.interfaces.ts`:
+text,
+selected bonus cards,
+expansions,
+promo packs,
+habitat/type toggles,
+egg/point/wingspan/food-cost ranges,
+colors,
+food,
+nest,
+beak direction) — [src/app/search/search.component.ts](src/app/search/search.component.ts) owns that object as mutable component state and re-dispatches the whole thing on every control change.
+The reducer runs it through `applySearch`, which is the whole pipeline and is also what the two language handlers call (see below), and stores the query it ran in `state.query`.
+The steps are:
 
 1. Runs the FlexSearch text query across bird fields (`Common name`, `Scientific name`, `Power text`) and bonus fields (`Bonus card`, `Condition`, `VP`), unioning results.
 2. Falls back to the full card list when the query is empty.
 3. If bonus cards are selected as filters, drops all bonus cards from the result and keeps only birds satisfying every selected bonus predicate; otherwise appends matching bonus cards.
 4. Applies the remaining attribute filters in sequence — habitat first, then the card-type toggles, which are deliberately two passes because the rulings view needs the set between them (see below).
 5. Prepends matching rulings when `query.stats.rulings` is on.
-6. If the result is empty and the text query matched nothing at all (no bird or ruling text, and no bonus card text — which is only searched when no bonus card is selected, so with one selected a query matching only bonus-card text counts as matching nothing), shows the closest card *names* instead and sets `state.suggestionsFor` to the query, which `DisplayComponent` turns into a "No card matches … Showing the closest names instead." note. Steps 3–5 are `narrowResults`, run again over those guesses so a guess is never a card the filters exclude: the 60 closest names are filtered, then cut to 6, so filtering out the very closest does not leave the page empty.
+6. If the result is empty and the text query matched nothing at all (no bird or ruling text,
+   and no bonus card text — which is only searched when no bonus card is selected,
+   so with one selected a query matching only bonus-card text counts as matching nothing),
+   shows the closest card *names* instead and sets `state.suggestionsFor` to the query,
+   which `DisplayComponent` turns into a "No card matches … Showing the closest names instead." note.
+   Steps 3–5 are `narrowResults`,
+   run again over those guesses so a guess is never a card the filters exclude:
+   the 60 closest names are filtered,
+   then cut to 6,
+   so filtering out the very closest does not leave the page empty.
 7. Recomputes `displayedStats` and re-paginates.
 
-Step 6 is in [src/app/store/name-suggest.ts](src/app/store/name-suggest.ts): edit distance over every run of words in each card's name in the current language and its English name, not FlexSearch (0.6 has no edit distance; its phonetic encoders reached 25–53% on the typo set). Because it only runs when the result would otherwise be empty, it cannot change what a working query returns, and `typo-search.spec.ts` holds it to that: 101 control queries must return exactly what they returned before suggestions existed (`typo-search.controls.json`, a frozen snapshot — never regenerate it to make the spec pass), and the hit rate on 1152 generated misspellings (`typo-search.fixture.json`, from `scripts/search/typo-fixture.mjs`) must not fall. An exact name match (an English name on a translated site, any Japanese name, which the text search does not find at all) is shown without the note.
+Step 6 is in [src/app/store/name-suggest.ts](src/app/store/name-suggest.ts):
+edit distance over every run of words in each card's name in the current language and its English name,
+not FlexSearch (0.6 has no edit distance; its phonetic encoders reached 25–53% on the typo set).
+Because it only runs when the result would otherwise be empty,
+it cannot change what a working query returns,
+and `typo-search.spec.ts` holds it to that:
+101 control queries must return exactly what they returned before suggestions existed (`typo-search.controls.json`, a frozen snapshot — never regenerate it to make the spec pass),
+and the hit rate on 1152 generated misspellings (`typo-search.fixture.json`, from `scripts/search/typo-fixture.mjs`) must not fall.
+An exact name match (an English name on a translated site, any Japanese name, which the text search does not find at all) is shown without the note.
 
-Pagination is manual: `SLICE_WINDOW = 18`. Results are split into `displayedCards` (rendered) and `displayedCardsHidden` (rest); `ngx-infinite-scroll` in [src/app/display/display.component.ts](src/app/display/display.component.ts) dispatches `scroll` to move the next 18 across, and `scrollDisabled` flips true when the hidden list empties.
+Pagination is manual: `SLICE_WINDOW = 18`.
+Results are split into `displayedCards` (rendered) and `displayedCardsHidden` (rest);
+`ngx-infinite-scroll` in [src/app/display/display.component.ts](src/app/display/display.component.ts) dispatches `scroll` to move the next 18 across,
+and `scrollDisabled` flips true when the hidden list empties.
 
-Step 1 goes through a lazy wrapper. `birdCardsSearch`/`bonusCardsSearch` in [src/app/store/cards-search.ts](src/app/store/cards-search.ts) no longer return a FlexSearch index — they return an object with a `search` method that builds one on first use, because `initialState` is a module-level const and constructing the bird index is 24–43 ms of synchronous work (747 cards, three fields, `Power text` at `resolution: 9` doing nearly all of it) that used to run before Angular bootstrapped, for a first view that consults no index at all. Two details make it work:
+Step 1 goes through a lazy wrapper.
+`birdCardsSearch`/`bonusCardsSearch` in [src/app/store/cards-search.ts](src/app/store/cards-search.ts) no longer return a FlexSearch index — they return an object with a `search` method that builds one on first use,
+because `initialState` is a module-level const and constructing the bird index is 24–43 ms of synchronous work (747 cards,
+three fields,
+`Power text` at `resolution: 9` doing nearly all of it) that used to run before Angular bootstrapped,
+for a first view that consults no index at all.
+Two details make it work:
 
-- **The empty-query short-circuit is the point, not the laziness.** `SearchComponent`'s constructor dispatches `search` with an empty query immediately, and the reducer runs that through both indexes, so deferring alone would have bought nothing. FlexSearch answers `[]` for a falsy query on every field of both indexes, so the wrapper answers `[]` itself — the same answer, not an approximation.
-- **That startup empty query is also the warm-up cue.** It schedules construction via `requestIdleCallback`, or a 1 s `setTimeout` where that doesn't exist (Safari before 17.4). Without warming the first keystroke costs 48–82 ms; with it, 8–10 ms, the same as when the index was built at load.
+- **The empty-query short-circuit is the point, not the laziness.**
+  `SearchComponent`'s constructor dispatches `search` with an empty query immediately, and the reducer runs that through both indexes, so deferring alone would have bought nothing.
+  FlexSearch answers `[]` for a falsy query on every field of both indexes, so the wrapper answers `[]` itself — the same answer, not an approximation.
+- **That startup empty query is also the warm-up cue.**
+  It schedules construction via `requestIdleCallback`, or a 1 s `setTimeout` where that doesn't exist (Safari before 17.4).
+  Without warming the first keystroke costs 48–82 ms; with it, 8–10 ms, the same as when the index was built at load.
 
-Measured in headless Chrome at 1400×1000, first card in the DOM went 199–206 ms → 159–171 ms with no change to FCP. A language change replaces both wrappers with cold ones, and because `setLanguage`/`resetLanguage` re-run the stored query through them, an empty query re-arms the idle warm-up there too.
+Measured in headless Chrome at 1400×1000, first card in the DOM went 199–206 ms → 159–171 ms with no change to FCP.
+A language change replaces both wrappers with cold ones, and because `setLanguage`/`resetLanguage` re-run the stored query through them, an empty query re-arms the idle warm-up there too.
 
 ### Why the language handlers re-run the search
 
-Four bonus cards — Anatomist, Cartographer, Historian, Photographer — match on the bird's *name*, so the flag is per-language data: every `i18n/*.json` carries its own `Anatomist`/`Cartographer`/`Historian`/`Photographer` value per bird, and `translateBirds` overwrites the English one (absent means the bird stops qualifying). A language change therefore changes *which birds match a bonus filter*, and a text query means something different against the translated index.
+Four bonus cards — Anatomist,
+Cartographer,
+Historian,
+Photographer — match on the bird's *name*,
+so the flag is per-language data:
+every `i18n/*.json` carries its own `Anatomist`/`Cartographer`/`Historian`/`Photographer` value per bird,
+and `translateBirds` overwrites the English one (absent means the bird stops qualifying).
+A language change therefore changes *which birds match a bonus filter*, and a text query means something different against the translated index.
 
-Both handlers used to translate the previous result set card by card, so an active bonus filter kept listing whichever birds qualified in the language you came from (issue #38, and the abandoned PR #44 against a 2022 tree). They now build the translated card arrays and indexes and hand them to `applySearch` with `{ ...state.query, expansion: action.expansion }` — the action's expansion wins so the `ROOT_EFFECTS_INIT` path, which reads it from the cookies, still applies. That is what `AppState.query` exists for. Consequences worth knowing:
+Both handlers used to translate the previous result set card by card,
+so an active bonus filter kept listing whichever birds qualified in the language you came from (issue #38, and the abandoned PR #44 against a 2022 tree).
+They now build the translated card arrays and indexes and hand them to `applySearch` with `{ ...state.query, expansion: action.expansion }` — the action's expansion wins so the `ROOT_EFFECTS_INIT` path,
+which reads it from the cookies,
+still applies.
+That is what `AppState.query` exists for.
+Consequences worth knowing:
 
-- `state.query` starts as `UNFILTERED_QUERY`, deliberately more permissive than the search form's own defaults (open ranges instead of 0–6 eggs, 0–9 points, 0–500 wingspan, 0–3 food) so it can never drift out of step with the form and start excluding cards. It is only ever the starting value: `SearchComponent`'s constructor dispatches the real form state synchronously during bootstrap, which strictly precedes the effect's HTTP response.
-- Results now follow the query into the new language, so a text search for `Osprey` no longer matches anything in the German index when you switch, rather than freezing the English match set. (Osprey still shows — as Fischadler — because the name suggestions of step 6 know English names in every language and an exact one is shown without the note; the text search itself goes empty.) That is deliberate — the old set was already inconsistent with the search box and changed silently on the next keystroke.
-- `resetLanguage` no longer re-sorts, because it restores the module-level English arrays, which are already in English order. Card order after it therefore matches a fresh English load exactly (hummingbirds after the birds rather than merged in among them).
+- `state.query` starts as `UNFILTERED_QUERY`,
+  deliberately more permissive than the search form's own defaults (open ranges instead of 0–6 eggs,
+  0–9 points,
+  0–500 wingspan,
+  0–3 food) so it can never drift out of step with the form and start excluding cards.
+  It is only ever the starting value: `SearchComponent`'s constructor dispatches the real form state synchronously during bootstrap, which strictly precedes the effect's HTTP response.
+- Results now follow the query into the new language, so a text search for `Osprey` no longer matches anything in the German index when you switch, rather than freezing the English match set.
+  (Osprey still shows — as Fischadler — because the name suggestions of step 6 know English names in every language and an exact one is shown without the note; the text search itself goes empty.)
+  That is deliberate — the old set was already inconsistent with the search box and changed silently on the next keystroke.
+- `resetLanguage` no longer re-sorts, because it restores the module-level English arrays, which are already in English order.
+  Card order after it therefore matches a fresh English load exactly (hummingbirds after the birds rather than merged in among them).
 
 ### The rulings view
 
-Issue #46: the rules of the game the detail dialogs show per card, searchable from the ruling end. The gavel toggle (off by default, in the search form's right-hand column) adds them to the result list; nothing else about the search changes.
+Issue #46: the rules of the game the detail dialogs show per card, searchable from the ruling end.
+The gavel toggle (off by default, in the search form's right-hand column) adds them to the result list; nothing else about the search changes.
 
-[src/app/store/rulings.ts](src/app/store/rulings.ts) inverts the corpus. Cards carry their rulings (`rulings` written about that card, `additionalRulings` fanned out by `general_map.py`), and each of the 58 general rulings therefore repeats on many cards: grouping them back gives **57 distinct rulings out of 2028 attachments**. Details that bite:
+[src/app/store/rulings.ts](src/app/store/rulings.ts) inverts the corpus.
+Cards carry their rulings (`rulings` written about that card, `additionalRulings` fanned out by `general_map.py`),
+and each of the 58 general rulings therefore repeats on many cards:
+grouping them back gives **57 distinct rulings out of 2028 attachments**.
+Details that bite:
 
-- **Only the general rulings are in it.** The 411 card-specific ones are already on their card, in its detail dialog, which is where a player looking that bird up will find them; in a flat list they buried the 57 rules a rulings view exists to answer. So the corpus is `additionalRulings` only — `card.rulings` is deliberately not read here — and every ruling card therefore has a `name`.
+- **Only the general rulings are in it.**
+  The 411 card-specific ones are already on their card,
+  in its detail dialog,
+  which is where a player looking that bird up will find them;
+  in a flat list they buried the 57 rules a rulings view exists to answer.
+  So the corpus is `additionalRulings` only — `card.rulings` is deliberately not read here — and every ruling card therefore has a `name`.
 
 - The corpus is built from the cards, so it reads whatever `card-data.ts` resolved — see the data-pipeline section for why a bird stores a row index rather than the ruling.
-- **A ruling is identified by id *and* text, never id alone.** Three ids (`20201003`, `20201116a`, `20210199a`) carry more than one general row (two, two and three), and `20201116a`'s two rows have *identical* text under two headings — so the corpus has 57 rulings for 58 rows, and that one's headings are joined (`End of Round Reference / Game end`) instead of one silently winning. Headings are not unique either: eleven of them cover between two and four rulings, which is what the corpus is sorted by (then by the first card each reaches).
-- **Six general rulings reach no card** (goal-tile scoring, end-of-round order). They become ruling cards with `cards: []`, immune to every set filter, narrowable only by text.
-- **Not in `AppState`.** `rulingCorpus` memoizes on the bird array's identity in a `WeakMap`. Building is ~1.4 ms warm but ~9.5 ms on a cold JIT — the same order as the bird index `cards-search.ts` goes to some length to defer — and `initialState` is evaluated during initial script evaluation, so a view that is off by default would otherwise be paid for by every session. Keying on the array means `setLanguage` rebuilds for free and `resetLanguage` lands back on the English corpus it already had.
-- **Inclusion is a union, not a filter**: a ruling shows if its own text/heading matches the query *or* it is attached to a card that survived. So typing a bird name surfaces its rulings and typing rule words surfaces the rulings, without the player having to know which they did.
-- **Two different card sets.** Membership is judged against the result *before* the card-type toggles, so switching birds/bonuses/hummingbirds all off gives a rulings-only view rather than nothing. Each ruling's own "applies to" list is narrowed only by expansion/promo, so a ruling covering 63 birds still says so instead of listing the one bird you typed — but an Americas ruling disappears with Americas unchecked.
-- Rulings are **prepended**. With ~800 cards, appending would put them 45 scroll pages down.
+- **A ruling is identified by id *and* text, never id alone.**
+  Three ids (`20201003`, `20201116a`, `20210199a`) carry more than one general row (two, two and three),
+  and `20201116a`'s two rows have *identical* text under two headings — so the corpus has 57 rulings for 58 rows,
+  and that one's headings are joined (`End of Round Reference / Game end`) instead of one silently winning.
+  Headings are not unique either: eleven of them cover between two and four rulings, which is what the corpus is sorted by (then by the first card each reaches).
+- **Six general rulings reach no card** (goal-tile scoring, end-of-round order).
+  They become ruling cards with `cards: []`, immune to every set filter, narrowable only by text.
+- **Not in `AppState`.**
+  `rulingCorpus` memoizes on the bird array's identity in a `WeakMap`.
+  Building is ~1.4 ms warm but ~9.5 ms on a cold JIT — the same order as the bird index `cards-search.ts` goes to some length to defer — and `initialState` is evaluated during initial script evaluation,
+  so a view that is off by default would otherwise be paid for by every session.
+  Keying on the array means `setLanguage` rebuilds for free and `resetLanguage` lands back on the English corpus it already had.
+- **Inclusion is a union, not a filter**: a ruling shows if its own text/heading matches the query *or* it is attached to a card that survived.
+  So typing a bird name surfaces its rulings and typing rule words surfaces the rulings, without the player having to know which they did.
+- **Two different card sets.**
+  Membership is judged against the result *before* the card-type toggles, so switching birds/bonuses/hummingbirds all off gives a rulings-only view rather than nothing.
+  Each ruling's own "applies to" list is narrowed only by expansion/promo,
+  so a ruling covering 63 birds still says so instead of listing the one bird you typed — but an Americas ruling disappears with Americas unchecked.
+- Rulings are **prepended**.
+  With ~800 cards, appending would put them 45 scroll pages down.
 
-`RulingCardComponent` renders each as a full-width panel (`grid-column: 1 / -1`) above the card grid rather than in a 28:43 tile, and opens no dialog — there is no `/ruling/:id` route. Headings go through `IconizePipe` like the body, because some of them are written in icons.
+`RulingCardComponent` renders each as a full-width panel (`grid-column: 1 / -1`) above the card grid rather than in a 28:43 tile, and opens no dialog — there is no `/ruling/:id` route.
+Headings go through `IconizePipe` like the body, because some of them are written in icons.
 
-`app.reducer.spec.ts` pins `TOTAL_RULINGS = 57`, the joined name, and the 6 card-less ones. Those numbers move whenever `rulings.tsv` or a general predicate changes, exactly like `rulings.spec.ts`'s per-ruling counts — update both in the same commit and say why.
+`app.reducer.spec.ts` pins `TOTAL_RULINGS = 57`, the joined name, and the 6 card-less ones.
+Those numbers move whenever `rulings.tsv` or a general predicate changes, exactly like `rulings.spec.ts`'s per-ruling counts — update both in the same commit and say why.
 
 ### The rules question page
 
-`/rulings`: a question typed in plain words, and under it the rulings the site holds that come closest to it, best first. Not the rulings view above. That one adds rulings to the card search's result by the search's own text matching; this one ranks every ruling against a sentence and shows nothing else. **Nothing on it is written by the app**: a result is a ruling's stored text, the cards it is filed under (links to `/card/<id>`) and its source as the card dialogs link it. An offline experiment on the publisher's FAQ threads settled that before any of this was built: no generated answer on the site, a search that shows existing rulings, yes.
+`/rulings`: a question typed in plain words, and under it the rulings the site holds that come closest to it, best first.
+Not the rulings view above.
+That one adds rulings to the card search's result by the search's own text matching; this one ranks every ruling against a sentence and shows nothing else.
+**Nothing on it is written by the app**: a result is a ruling's stored text, the cards it is filed under (links to `/card/<id>`) and its source as the card dialogs link it.
+An offline experiment on the publisher's FAQ threads settled that before any of this was built: no generated answer on the site, a search that shows existing rulings, yes.
 
 [src/app/store/ruling-finder.ts](src/app/store/ruling-finder.ts) is the search:
 
-- **468 documents, indexed in the browser.** The 411 rulings written about named cards (`card.rulings`, grouped by id and text because a row can be filed under up to nine cards; this is the half `rulings.ts` deliberately leaves out) and the 57 general ones from `buildRulingCards`. Nothing is shipped for it and nothing is built at startup: the rulings are collected when the page is first opened (its introduction names their number), and the index is built in idle time once the page is open (`warm()`, by `requestIdleCallback` or a 1 s `setTimeout`, as `cards-search.ts` warms the card index), or by the first question if that comes sooner. Both are memoized on the bird array like `rulingCorpus`. With the CPU slowed four times the first letter typed takes 26–59 ms to the next frame when the index was warmed, and 78–123 ms when the letter had to build it (seven loads at each of the two sizes).
-- **Okapi BM25 (k1 1.2, b 0.75) over a ruling's words and its cards' English names, plus a boost for a named card.** `namedIn` finds card names in the question, in English and in the language in use; case, hyphens, apostrophes, diacritics and a plural are ignored, and "Bird Feeder" is the bonus card only beside the word "bonus". **A card named in the language in use is read as its English name**: the translated name's words leave the question and the English ones take their place, so `Kolkrabe` finds exactly what `Common Raven` finds (the rulings are English, and without this the name was recognised and its rulings then dropped for sharing no word with the question). Names and words keep the letters of every script, so a Ukrainian or Japanese name is a name too; when only `a-z` counted, a Ukrainian name with one Latin letter in it was the name `a`. A translated name made only of words the rulings themselves use is not a name (German `Star`, the Common Starling; Dutch `Keep`, the Brambling), unless they are words of the card's own English name (`Rosella`). A ruling written about a named card gets `NAMED_BOOST`; a general ruling on that card's page gets `NAMED_GENERAL_BOOST` if it already shares a word. The fixture cannot show what this is for, because its questions are short; `ruling-finder.spec.ts` therefore asks three long tellings about each of the 284 cards that have rulings, where the boost is the difference between 281, 281 and 247 cards whose own ruling comes first and 163, 153 and 65.
-- **The same page in every language.** Two rulings with the same score are ordered by id and text, not by their place in the corpus: the corpus follows the cards, which every language sorts by its own names, and a shared link has to show the same rulings whatever the reader's language. `ruling-finder.spec.ts` asks every fixture question in all eleven languages and requires the English page, and asks about each of the 284 cards by its translated name.
-- **Tried and left out**, each because it moved at most two of 154 forum questions: counting card names twice, a list of player synonyms, folding near-identical rulings into one, other values of k1 and b. Adding the cards' power text made the fixture worse. A fuller stemmer (`cache`/`cached`, `bonus`/`bonuses`) put the ruling first for three more of the 154 and one fixture question out of the first ten. Do not add one of these back without measuring it.
-- **A named card brings its page.** 412 of the 808 cards have no ruling written about them, only general ones, and a general ruling does not hold the names of the cards it reaches (it reaches up to 315) and is boosted for a named card only when it already shares a word. Asked about by name alone, such a card had a ruling from its page among the results for 8 of the 412. So `search` also returns `cardPages`: for each card the question names (the first `CARD_PAGE_LIMIT`), when none of the shown rulings is on its page, that page as the card's dialog lists it, `rulings` then `additionalRulings`. The page shows it after the results, under "Your question names … Its page has … rulings:", or says the page has none. It is a list, not a judgement: nothing is ranked or called close for it, and the results by wording stay what they were. Giving every general ruling of a named card the boost instead was not done, because it would have called a ruling close for sharing nothing with the question but the card. `ruling-finder.spec.ts` asks about every one of the 412 three ways and requires one or the other, never both: a ruling of the card's page among the results, or the page.
-- **"Close" is a share of words, never "answers".** `coverage` is the share of the question's words a ruling holds, `ruleCoverage` the share of the ruling's words the question holds, both weighted by rarity. A ruling is close at 0.7 of the first or 0.45 of the second. The page is close when one of its first three rulings is; it then shows those three and any further close one among the first ten. Otherwise it says that no ruling is close and shows at most three as "the nearest by wording". Neither page shows a ruling whose shares are both under 0.2: the second and third of a close page can share one word with the question, and under "the closest rulings" they read as if they had something to say. At 0.65 two of the fixture's unanswerable questions turn close.
-- **The known hole is pinned, not hidden.** A ruling can hold every word of a question and be about something else; the fixture's three `limits` are such questions, and the spec asserts the page calls them close. The line above the results ("not an answer to your question") is the answer to that, which is why it must stay.
-- **The fixture is written for the spec**: `ruling-finder.fixture.json`, 70 questions each with the ruling that settles it, 21 that no ruling settles, 3 limits. Its hit rates (first for 61, first three for 68, first ten for all 70; none of the 21 close) are floors in the spec. Add to it only questions you wrote: the forum threads the rulings came from are other people's comments, and a question copied from one would also be a test the ruling passes by sharing its source's wording.
+- **468 documents, indexed in the browser.**
+  The 411 rulings written about named cards (`card.rulings`,
+  grouped by id and text because a row can be filed under up to nine cards;
+  this is the half `rulings.ts` deliberately leaves out) and the 57 general ones from `buildRulingCards`.
+  Nothing is shipped for it and nothing is built at startup:
+  the rulings are collected when the page is first opened (its introduction names their number),
+  and the index is built in idle time once the page is open (`warm()`, by `requestIdleCallback` or a 1 s `setTimeout`, as `cards-search.ts` warms the card index),
+  or by the first question if that comes sooner.
+  Both are memoized on the bird array like `rulingCorpus`.
+  With the CPU slowed four times the first letter typed takes 26–59 ms to the next frame when the index was warmed, and 78–123 ms when the letter had to build it (seven loads at each of the two sizes).
+- **Okapi BM25 (k1 1.2, b 0.75) over a ruling's words and its cards' English names, plus a boost for a named card.**
+  `namedIn` finds card names in the question,
+  in English and in the language in use;
+  case,
+  hyphens,
+  apostrophes,
+  diacritics and a plural are ignored,
+  and "Bird Feeder" is the bonus card only beside the word "bonus".
+  **A card named in the language in use is read as its English name**:
+  the translated name's words leave the question and the English ones take their place,
+  so `Kolkrabe` finds exactly what `Common Raven` finds (the rulings are English, and without this the name was recognised and its rulings then dropped for sharing no word with the question).
+  Names and words keep the letters of every script, so a Ukrainian or Japanese name is a name too; when only `a-z` counted, a Ukrainian name with one Latin letter in it was the name `a`.
+  A translated name made only of words the rulings themselves use is not a name (German `Star`, the Common Starling; Dutch `Keep`, the Brambling),
+  unless they are words of the card's own English name (`Rosella`).
+  A ruling written about a named card gets `NAMED_BOOST`; a general ruling on that card's page gets `NAMED_GENERAL_BOOST` if it already shares a word.
+  The fixture cannot show what this is for,
+  because its questions are short;
+  `ruling-finder.spec.ts` therefore asks three long tellings about each of the 284 cards that have rulings,
+  where the boost is the difference between 281,
+  281 and 247 cards whose own ruling comes first and 163,
+  153 and 65.
+- **The same page in every language.**
+  Two rulings with the same score are ordered by id and text,
+  not by their place in the corpus:
+  the corpus follows the cards,
+  which every language sorts by its own names,
+  and a shared link has to show the same rulings whatever the reader's language.
+  `ruling-finder.spec.ts` asks every fixture question in all eleven languages and requires the English page, and asks about each of the 284 cards by its translated name.
+- **Tried and left out**,
+  each because it moved at most two of 154 forum questions:
+  counting card names twice,
+  a list of player synonyms,
+  folding near-identical rulings into one,
+  other values of k1 and b.
+  Adding the cards' power text made the fixture worse.
+  A fuller stemmer (`cache`/`cached`, `bonus`/`bonuses`) put the ruling first for three more of the 154 and one fixture question out of the first ten.
+  Do not add one of these back without measuring it.
+- **A named card brings its page.**
+  412 of the 808 cards have no ruling written about them,
+  only general ones,
+  and a general ruling does not hold the names of the cards it reaches (it reaches up to 315) and is boosted for a named card only when it already shares a word.
+  Asked about by name alone, such a card had a ruling from its page among the results for 8 of the 412.
+  So `search` also returns `cardPages`:
+  for each card the question names (the first `CARD_PAGE_LIMIT`),
+  when none of the shown rulings is on its page,
+  that page as the card's dialog lists it,
+  `rulings` then `additionalRulings`.
+  The page shows it after the results, under "Your question names … Its page has … rulings:", or says the page has none.
+  It is a list, not a judgement: nothing is ranked or called close for it, and the results by wording stay what they were.
+  Giving every general ruling of a named card the boost instead was not done, because it would have called a ruling close for sharing nothing with the question but the card.
+  `ruling-finder.spec.ts` asks about every one of the 412 three ways and requires one or the other, never both: a ruling of the card's page among the results, or the page.
+- **"Close" is a share of words, never "answers".**
+  `coverage` is the share of the question's words a ruling holds, `ruleCoverage` the share of the ruling's words the question holds, both weighted by rarity.
+  A ruling is close at 0.7 of the first or 0.45 of the second.
+  The page is close when one of its first three rulings is; it then shows those three and any further close one among the first ten.
+  Otherwise it says that no ruling is close and shows at most three as "the nearest by wording".
+  Neither page shows a ruling whose shares are both under 0.2:
+  the second and third of a close page can share one word with the question,
+  and under "the closest rulings" they read as if they had something to say.
+  At 0.65 two of the fixture's unanswerable questions turn close.
+- **The known hole is pinned, not hidden.**
+  A ruling can hold every word of a question and be about something else; the fixture's three `limits` are such questions, and the spec asserts the page calls them close.
+  The line above the results ("not an answer to your question") is the answer to that, which is why it must stay.
+- **The fixture is written for the spec**: `ruling-finder.fixture.json`, 70 questions each with the ruling that settles it, 21 that no ruling settles, 3 limits.
+  Its hit rates (first for 61, first three for 68, first ten for all 70; none of the 21 close) are floors in the spec.
+  Add to it only questions you wrote:
+  the forum threads the rulings came from are other people's comments,
+  and a question copied from one would also be a test the ruling passes by sharing its source's wording.
 
 [src/app/ruling-finder/](src/app/ruling-finder/) is the page:
 
-- **A dialog over the list, driven by the address alone.** `RulingFinderLinkComponent` (the link under the search panel) keeps the dialog open exactly while the router's address is `/rulings`, with the question the address asks. A click on the link, a shared link, Back and Forward are therefore one path, and closing the dialog is navigating to `/`.
-- **The question is `?ask=`, and `ViewAddressService` keeps it, not the router.** The page hands it over with `ask()` 400 ms after the typing rests (Safari allows 100 history changes in 30 seconds), and it is written in place of the entry that is there. It is not part of the view, but it is one of `VIEW_PARAMS`, so the router never sees it (`ViewUrlStrategy`) and whatever keeps the view from another script on the page keeps the question from it by the same code (see "View in the address"). Not `q`: that is the first name Google's tag reads from the address bar as a site search. **Do not navigate with the router to change the question.** The one time the router writes this page's address is a card closed by its button (`/rulings`, without the question), and `RulingFinderLinkComponent` then puts the question the reader left back. Back or Forward between two entries of the page with different questions is no move to the router; `ViewAddressService.questionMoved` says it.
-- **The CDK's `Dialog`, not `MatDialog`.** `DisplayComponent` calls `MatDialog.closeAll()` whenever the address stops naming a card, which would close this one too. `MatDialog` is built on the CDK service, so the focus trap, Escape, the backdrop and the return of focus are the same. The pane is sized in `styles.scss`, by `.cdk-overlay-pane.ruling-finder-panel`: with the one class the CDK's own `max-height: 100%`, injected later, won, and a long page ran off the bottom of a screen that cannot scroll (see "Putting the Material 9 look back" for the cascade rule). It hangs from the top because its height changes at every letter and a centred pane would move the box.
-- **The two dialogs must not overlap in time.** The block scroll strategy pins the page only if nobody has; a second dialog opened over a first pins nothing, and the page is free once the first closes. So the link component subscribes in its constructor, which is before `DisplayComponent` subscribes in `ngOnInit`: on the way to a card the question's dialog is gone before the card's opens. On the way Back it waits for `Dialog.afterAllClosed`. `e2e/rules-question.spec.ts` checks the page is pinned on both sides.
-- **The rulings follow the letters; what the page says about them waits until the typing rests.** A half-typed word is a word no ruling holds, so judged at every letter the line above the results went from "the closest rulings" to "no ruling is close" and back eight times while one question was typed, each time with the other bar and each time told to a screen reader (`role="status"`). The line, its bar and the dashed "only the nearest" look are now about `rested`, the question as it stood when `rest()` last ran: `REST_DELAY` (400 ms) after the last letter, the same timer that writes the address, and at once on Enter, on leaving the box, on a touch of the results, on an example and on a question from the address. While a letter is newer than that the line has the class `waiting`: out of sight by `opacity`, with its words and its room kept, so nothing is announced and the rulings under it do not move. `e2e/rules-question.spec.ts` types a question letter by letter and requires every change of the sentence and of the bar to come 350 ms or more after a letter. **Known, and not mended: a press on a result within 0.4 s of the last letter can miss its link.** A press on a result is a rest, and the results move at every rest that changes the line's height. Before a question's first rest the line has no words and takes no room; the rest brings it, and the results move down by the whole line (58px at 1280x800, 100px at 390x844). At a later rest they move by one line of text (21px) when the line's sentence is longer or shorter than at the rest before: while letters are typed the line keeps the old sentence's room, and the rest puts the new sentence in. Either way the link can be gone from under the pointer before the press ends. With a mouse nothing opens then, because the click goes to the nearest element that holds both ends of the press, which is not the link; the next press opens the card. A tap is placed where the finger lifts, so a finger opens what has come under it, which can be another card or a ruling's source in a new tab (measured with the touch Chromium emulates at 390x844; not on a phone, and not in Safari, which may place such a tap differently). The browser test of a result followed straight after the last letter therefore lets the question rest once before its last word, on words for which the line is as tall as for the whole question, and checks on the way back that the link is where it was pressed.
-- **The address is brought up to date when the box is left** (`blur`), and when the results are touched (`pointerdown`: a phone can leave the cursor in the box when a link is tapped). A result followed inside the 400 ms would otherwise leave the old address behind it, and that entry is where Back and closing the card return to.
-- **The reader's place survives a card.** The dialog is closed for the card and built again on the way back. When the address takes it away, `RulingFinderLinkComponent` asks it for its `place()` (how far down the results, which card link had the focus, which card lists were open) and hands that back when the same question returns, as the list keeps its scroll position and gives the focus back to the tile. Closed by the person, or opened on another question, it starts at the top.
-- **Closing a card goes back to where it was opened from.** `DisplayComponent.returnUrl` is the last address of the router's that was not a card, so a card opened from a result closes onto `/rulings`, where the question the reader left is put back (see above). `leaveCard()` navigates only when the person closed the dialog: when `closeAll()` closed it the address has already moved on, and navigating from there used to be harmless only because the list was the one place to be. One way out does not go back there: "All cards" in the bar of a bird's or a hummingbird's page says where it leads, so the bar closes the page with a word of its own (`TO_THE_LIST`), and `DisplayComponent` goes to the list when it hears it. The close button, Escape, a click beside the sheet and Back return to the question; Back from the list that "All cards" led to is the card again, and the question behind it.
-- **English strings, on purpose not in the translation sheets.** The rulings are English in every language, like the headings above them in the card dialogs. The card links carry the names of the language in use, and the search knows a card by both names.
-- **The link costs a line on a phone.** Below 850px it is a 48px row between the search panel and the cards. From 850px it sits in the foot of the space the search panel keeps free, and the cards start where they always did: `app-search + app-ruling-finder-link` in `app.component.scss` pulls it up by its own height and margin. That rule asks for the link to follow the panel directly, because on a first visit the cookie question is in that space (see "Cookies, consent, and preferences"); a link pulled up behind the question would lie over its Accept button on a screen 850 to about 1000px wide. With the question there the link follows it in the flow, on every width, and `e2e/rules-question.spec.ts` checks the two are clear of each other at 1280, 900 and 390px, and at the same widths, with the question still unanswered, that a press at the middle and just inside each end of the link, of the question's two buttons and of every control of the page the link opens lands on that control. The ends are pressed as well because the pulled-up link and the question each still owned their middle: it was the link's end that lay under Accept.
-- **Analytics is not told the question.** It is in the address, and the tag is given this page's address without it, as it is given the list's without the view. `e2e/view-address.spec.ts` walks the page with its stand-in for the tag (a link with a question, the typing, a result's card and its closing, Back and Forward, a page shown again, a result's card in a new tab) and fails if a request to an analytics host holds `ask=` or a word of the question. The page's own events do not hold it either: `Rules questions`, `Rules question`, `Ruling source` with the ruling's id, `Ruling card link` with the card's name. The last is sent only for a click that does not move this tab (Ctrl or Cmd held): on a plain click the router closes the dialog, and with it the link's listener, before the listener runs.
+- **A dialog over the list, driven by the address alone.**
+  `RulingFinderLinkComponent` (the link under the search panel) keeps the dialog open exactly while the router's address is `/rulings`, with the question the address asks.
+  A click on the link, a shared link, Back and Forward are therefore one path, and closing the dialog is navigating to `/`.
+- **The question is `?ask=`, and `ViewAddressService` keeps it, not the router.**
+  The page hands it over with `ask()` 400 ms after the typing rests (Safari allows 100 history changes in 30 seconds), and it is written in place of the entry that is there.
+  It is not part of the view,
+  but it is one of `VIEW_PARAMS`,
+  so the router never sees it (`ViewUrlStrategy`) and whatever keeps the view from another script on the page keeps the question from it by the same code (see "View in the address").
+  Not `q`: that is the first name Google's tag reads from the address bar as a site search.
+  **Do not navigate with the router to change the question.**
+  The one time the router writes this page's address is a card closed by its button (`/rulings`, without the question), and `RulingFinderLinkComponent` then puts the question the reader left back.
+  Back or Forward between two entries of the page with different questions is no move to the router; `ViewAddressService.questionMoved` says it.
+- **The CDK's `Dialog`, not `MatDialog`.**
+  `DisplayComponent` calls `MatDialog.closeAll()` whenever the address stops naming a card, which would close this one too.
+  `MatDialog` is built on the CDK service, so the focus trap, Escape, the backdrop and the return of focus are the same.
+  The pane is sized in `styles.scss`,
+  by `.cdk-overlay-pane.ruling-finder-panel`:
+  with the one class the CDK's own `max-height: 100%`,
+  injected later,
+  won,
+  and a long page ran off the bottom of a screen that cannot scroll (see "Putting the Material 9 look back" for the cascade rule).
+  It hangs from the top because its height changes at every letter and a centred pane would move the box.
+- **The two dialogs must not overlap in time.**
+  The block scroll strategy pins the page only if nobody has; a second dialog opened over a first pins nothing, and the page is free once the first closes.
+  So the link component subscribes in its constructor, which is before `DisplayComponent` subscribes in `ngOnInit`: on the way to a card the question's dialog is gone before the card's opens.
+  On the way Back it waits for `Dialog.afterAllClosed`.
+  `e2e/rules-question.spec.ts` checks the page is pinned on both sides.
+- **The rulings follow the letters; what the page says about them waits until the typing rests.**
+  A half-typed word is a word no ruling holds,
+  so judged at every letter the line above the results went from "the closest rulings" to "no ruling is close" and back eight times while one question was typed,
+  each time with the other bar and each time told to a screen reader (`role="status"`).
+  The line,
+  its bar and the dashed "only the nearest" look are now about `rested`,
+  the question as it stood when `rest()` last ran:
+  `REST_DELAY` (400 ms) after the last letter,
+  the same timer that writes the address,
+  and at once on Enter,
+  on leaving the box,
+  on a touch of the results,
+  on an example and on a question from the address.
+  While a letter is newer than that the line has the class `waiting`: out of sight by `opacity`, with its words and its room kept, so nothing is announced and the rulings under it do not move.
+  `e2e/rules-question.spec.ts` types a question letter by letter and requires every change of the sentence and of the bar to come 350 ms or more after a letter.
+  **Known, and not mended: a press on a result within 0.4 s of the last letter can miss its link.**
+  A press on a result is a rest, and the results move at every rest that changes the line's height.
+  Before a question's first rest the line has no words and takes no room; the rest brings it, and the results move down by the whole line (58px at 1280x800, 100px at 390x844).
+  At a later rest they move by one line of text (21px) when the line's sentence is longer or shorter than at the rest before:
+  while letters are typed the line keeps the old sentence's room,
+  and the rest puts the new sentence in.
+  Either way the link can be gone from under the pointer before the press ends.
+  With a mouse nothing opens then, because the click goes to the nearest element that holds both ends of the press, which is not the link; the next press opens the card.
+  A tap is placed where the finger lifts,
+  so a finger opens what has come under it,
+  which can be another card or a ruling's source in a new tab (measured with the touch Chromium emulates at 390x844; not on a phone, and not in Safari, which may place such a tap differently).
+  The browser test of a result followed straight after the last letter therefore lets the question rest once before its last word,
+  on words for which the line is as tall as for the whole question,
+  and checks on the way back that the link is where it was pressed.
+- **The address is brought up to date when the box is left** (`blur`), and when the results are touched (`pointerdown`: a phone can leave the cursor in the box when a link is tapped).
+  A result followed inside the 400 ms would otherwise leave the old address behind it, and that entry is where Back and closing the card return to.
+- **The reader's place survives a card.**
+  The dialog is closed for the card and built again on the way back.
+  When the address takes it away,
+  `RulingFinderLinkComponent` asks it for its `place()` (how far down the results, which card link had the focus, which card lists were open) and hands that back when the same question returns,
+  as the list keeps its scroll position and gives the focus back to the tile.
+  Closed by the person, or opened on another question, it starts at the top.
+- **Closing a card goes back to where it was opened from.**
+  `DisplayComponent.returnUrl` is the last address of the router's that was not a card, so a card opened from a result closes onto `/rulings`, where the question the reader left is put back (see above).
+  `leaveCard()` navigates only when the person closed the dialog:
+  when `closeAll()` closed it the address has already moved on,
+  and navigating from there used to be harmless only because the list was the one place to be.
+  One way out does not go back there:
+  "All cards" in the bar of a bird's or a hummingbird's page says where it leads,
+  so the bar closes the page with a word of its own (`TO_THE_LIST`),
+  and `DisplayComponent` goes to the list when it hears it.
+  The close button, Escape, a click beside the sheet and Back return to the question; Back from the list that "All cards" led to is the card again, and the question behind it.
+- **English strings, on purpose not in the translation sheets.**
+  The rulings are English in every language, like the headings above them in the card dialogs.
+  The card links carry the names of the language in use, and the search knows a card by both names.
+- **The link costs a line on a phone.**
+  Below 850px it is a 48px row between the search panel and the cards.
+  From 850px it sits in the foot of the space the search panel keeps free,
+  and the cards start where they always did:
+  `app-search + app-ruling-finder-link` in `app.component.scss` pulls it up by its own height and margin.
+  That rule asks for the link to follow the panel directly,
+  because on a first visit the cookie question is in that space (see "Cookies, consent, and preferences");
+  a link pulled up behind the question would lie over its Accept button on a screen 850 to about 1000px wide.
+  With the question there the link follows it in the flow,
+  on every width,
+  and `e2e/rules-question.spec.ts` checks the two are clear of each other at 1280,
+  900 and 390px,
+  and at the same widths,
+  with the question still unanswered,
+  that a press at the middle and just inside each end of the link,
+  of the question's two buttons and of every control of the page the link opens lands on that control.
+  The ends are pressed as well because the pulled-up link and the question each still owned their middle: it was the link's end that lay under Accept.
+- **Analytics is not told the question.**
+  It is in the address, and the tag is given this page's address without it, as it is given the list's without the view.
+  `e2e/view-address.spec.ts` walks the page with its stand-in for the tag (a link with a question,
+  the typing,
+  a result's card and its closing,
+  Back and Forward,
+  a page shown again,
+  a result's card in a new tab) and fails if a request to an analytics host holds `ask=` or a word of the question.
+  The page's own events do not hold it either: `Rules questions`, `Rules question`, `Ruling source` with the ruling's id, `Ruling card link` with the card's name.
+  The last is sent only for a click that does not move this tab (Ctrl or Cmd held): on a plain click the router closes the dialog, and with it the link's listener, before the listener runs.
 
 ### Card model and the CardType discriminator
 
-Bird cards, hummingbird cards, and bonus cards live in the same arrays and are distinguished by a `CardType` field (`'Bird' | 'Hummingbird' | 'Bonus'`, plus `'Ruling'` for the synthetic cards above) via the type guards in [src/app/store/app.interfaces.ts](src/app/store/app.interfaces.ts) (`isBirdCard`, `isHummingbirdCard`, `isBirdOrHummingbirdCard`, `isBonusCard`). Hummingbirds share the `BirdCard` interface but the notebook synthesizes their missing fields (0 VP, no nest, all three habitats, etc.). `state.birdCards` is always birds **and** hummingbirds concatenated — most filter code must therefore branch on the guards rather than assuming a shape.
+Bird cards,
+hummingbird cards,
+and bonus cards live in the same arrays and are distinguished by a `CardType` field (`'Bird' | 'Hummingbird' | 'Bonus'`,
+plus `'Ruling'` for the synthetic cards above) via the type guards in [src/app/store/app.interfaces.ts](src/app/store/app.interfaces.ts) (`isBirdCard`,
+`isHummingbirdCard`,
+`isBirdOrHummingbirdCard`,
+`isBonusCard`).
+Hummingbirds share the `BirdCard` interface but the notebook synthesizes their missing fields (0 VP, no nest, all three habitats, etc.).
+`state.birdCards` is always birds **and** hummingbirds concatenated — most filter code must therefore branch on the guards rather than assuming a shape.
 
-The reducer is full of `// @ts-ignore`: the JSON imports are typed structurally by `resolveJsonModule` and don't line up with the hand-written interfaces. Match the existing style rather than trying to fix the typing wholesale.
+The reducer is full of `// @ts-ignore`: the JSON imports are typed structurally by `resolveJsonModule` and don't line up with the hand-written interfaces.
+Match the existing style rather than trying to fix the typing wholesale.
 
 ### Card IDs are positional and load-bearing
 
-The Python pipeline assigns `id` from *sorted row position* (`master.index + 2`, hummingbirds `index + 20`). Those ids are used as:
+The Python pipeline assigns `id` from *sorted row position* (`master.index + 2`, hummingbirds `index + 20`).
+Those ids are used as:
 
 - URL segments (`/card/:id`)
 - keys in every `src/assets/data/i18n/*.json` file (`birds`, `bonuses`, `goals` are keyed by id string)
@@ -223,309 +964,1616 @@ The Python pipeline assigns `id` from *sorted row position* (`master.index + 2`,
 - keys in `bonusSearchMap` (bonus ids 1000–1060)
 - FlexSearch document ids
 
-So **inserting a bird into `wingspan-card-list.xlsx` shifts ids of later birds** and silently desynchronizes translations, artwork, and links. Regenerating data means checking all of those.
+So **inserting a bird into `wingspan-card-list.xlsx` shifts ids of later birds** and silently desynchronizes translations, artwork, and links.
+Regenerating data means checking all of those.
 
 ### Bonus card predicates
 
-[src/app/store/bonus-search-map.ts](src/app/store/bonus-search-map.ts) maps each bonus card id to a `BonusMatch(isPercentage, callbackfn)`. `callbackfn` decides whether a bird qualifies; `isPercentage` says whether the card shows a "% of cards" figure. `dynamicPercentage(birds, expansion)` recomputes each bonus card's `%` against only the *currently enabled expansions*, so bonus cards are re-mapped through it wherever they're emitted (search, language change, and the `selectCard` router selector). Adding a bonus card requires a new entry here — cards without one will throw on filter.
+[src/app/store/bonus-search-map.ts](src/app/store/bonus-search-map.ts) maps each bonus card id to a `BonusMatch(isPercentage, callbackfn)`.
+`callbackfn` decides whether a bird qualifies; `isPercentage` says whether the card shows a "% of cards" figure.
+`dynamicPercentage(birds, expansion)` recomputes each bonus card's `%` against only the *currently enabled expansions*,
+so bonus cards are re-mapped through it wherever they're emitted (search, language change, and the `selectCard` router selector).
+Adding a bonus card requires a new entry here — cards without one will throw on filter.
 
 ### Internationalization
 
-Runtime translation, not Angular i18n. There is no compile-time locale build.
+Runtime translation, not Angular i18n.
+There is no compile-time locale build.
 
-- `AppEffects` ([src/app/store/app.effects.ts](src/app/store/app.effects.ts)) reacts to `ROOT_EFFECTS_INIT` and `changeLanguage`, reads the `language` cookie, HTTP-fetches `assets/data/i18n/<lang>.json`, and dispatches `[App] Set language`.
-- `setLanguage` in the reducer merges translated fields over the English card (blank cells fall through to English via the `englishBirdCardsMap`/`englishBonusCardsMap` lookups), **re-sorts** cards with `localeCompare` for that locale, **rebuilds both FlexSearch indexes**, and **re-runs the stored query** (see "Why the language handlers re-run the search"). `resetLanguage` restores the English arrays and re-runs the query too.
-- `TranslatePipe` translates static UI strings from the `other` sheet. It's both declared as a pipe and provided as a service, and components inject it directly (e.g. `bird-card.component.ts` for power titles). A missing or blank key falls back to the English string, so adding a `| translate` string breaks nothing — but nobody will ever translate it unless the row is also added to the `Other` sheet of `i18n/template.xlsx`. Add it there in the same commit, then run `scripts/transform/sync-i18n-sheets.py`, which propagates it into every language's `Other` sheet (before that existed, ten of the eleven were nine rows behind the template and no translator had ever been shown them). (One existing key, `of cards`, contains a non-breaking space; the pipe normalizes NBSP and friends to plain spaces when it builds its lookup, so don't "fix" the spreadsheet.)
+- `AppEffects` ([src/app/store/app.effects.ts](src/app/store/app.effects.ts)) reacts to `ROOT_EFFECTS_INIT` and `changeLanguage`,
+  reads the `language` cookie,
+  HTTP-fetches `assets/data/i18n/<lang>.json`,
+  and dispatches `[App] Set language`.
+- `setLanguage` in the reducer merges translated fields over the English card (blank cells fall through to English via the `englishBirdCardsMap`/`englishBonusCardsMap` lookups),
+  **re-sorts** cards with `localeCompare` for that locale,
+  **rebuilds both FlexSearch indexes**,
+  and **re-runs the stored query** (see "Why the language handlers re-run the search").
+  `resetLanguage` restores the English arrays and re-runs the query too.
+- `TranslatePipe` translates static UI strings from the `other` sheet.
+  It's both declared as a pipe and provided as a service, and components inject it directly (e.g. `bird-card.component.ts` for power titles).
+  A missing or blank key falls back to the English string,
+  so adding a `| translate` string breaks nothing — but nobody will ever translate it unless the row is also added to the `Other` sheet of `i18n/template.xlsx`.
+  Add it there in the same commit,
+  then run `scripts/transform/sync-i18n-sheets.py`,
+  which propagates it into every language's `Other` sheet (before that existed, ten of the eleven were nine rows behind the template and no translator had ever been shown them).
+  (One existing key, `of cards`, contains a non-breaking space; the pipe normalizes NBSP and friends to plain spaces when it builds its lookup, so don't "fix" the spreadsheet.)
 
-  **The pipe is pure.** `| translate` in a template runs once for a string and not again when the language file arrives or the language is changed. Text that can be on screen at such a moment has to read its words through a component method that calls `transform()`, which follows the pipe's signal. The cookie banner, the footer's "Cookie settings" and a bird card's power title do. So do the names of the "Bird display" select (`SearchComponent.assetPackName()`) and the credit under a page's plate (`PagePlateComponent.words()`), which went through the pipe at first: the select kept "Historical plates" after a change to German, and the credit kept its English words under a German card whenever the credits file was there before the language file. The strings that have a translation and still go through the pipe are those of the plates' pack note and credits list (all but the list's line that names where a scan comes from and its source, which has a `words()` of its own), which are drawn after a click, in front of everything else, and a bonus card's `(x% of cards)`. In the list and in a dialog's carousel it follows the language, because a language change makes new card objects and those cards are drawn anew. **In the dialog of a bonus card's own address it does not**: the dialog is drawn before the language file is there and its card component is kept, so a visitor who reads the site in German gets the German card with `of cards` in English (measured on a local build, in every run; not fixed). Every other string that goes through `| translate` has no translation in any language file today, so nothing shows there yet; when one of them is translated, look at where it is drawn.
-- Card text embeds icon markers like `[forest]`, `[wetland]`, `[card]`; `IconizePipe` expands them into `<picture>` elements pointing at `assets/icons/png/<name>.webp`, with `dark`/`glow` variant maps. (The directory really is called `icons/png` and holds `.webp` files — see "The app serves WebP only" below.) Translators must preserve these markers — see [i18n/README.md](i18n/README.md) for the full icon table and sheet-by-sheet field docs. **The pipe draws whatever name is in the brackets**, so a misspelt marker (`[dice]` for `[die]`) is a broken picture on the card, and every other square bracket is printed as a letter: the two around anything that is not a marker (a translated name, a word with a capital or a space), and the one of a marker that lost its other bracket (`[die`, `[die)`). `test/i18n-markers.test.mjs` holds every text of the Birds, Bonuses and Other sheets of every language file to two rules: a marker names a file in `src/assets/icons/png`, and every other square bracket is one of a pair, of which a text has no more than the English text of the same field (the English appendix entries of some Asia birds print `[specified food type]`, and a translation may too). The full-width brackets a Japanese keyboard types count as brackets there. It holds the English card data to the first rule and to the pairs. A failure is corrected in the workbook and the JSON is made again. Texts that break the second rule and wait for their translators are pinned by name in the test's `KNOWN`; a pin whose text no longer has the fault fails, so it goes with the correction. The Goals sheet is left out, because the site reads no goal and those sheets name symbols that have no picture (`[duet-token]`, `[beak-left]`); the test fails once something under `src/app` reads goals, which is the day to settle those names. Whether a translation has the *same* symbols as its English text is not checked: a language may need a symbol twice where English names it once.
-- `parameters` (from the i18n file, falling back to `src/assets/data/parameters.json`) are per-language feature flags, e.g. `Show bonus cards match symbols`, which appends `[anatomist]`-style icons to bird names. Read as a plain truthy value, so any non-empty cell turns it on; Spanish is the only language that does. The `Parameters` sheet went undocumented for translators until the field tables in `i18n/README.md` grew a section for it.
+  **The pipe is pure.**
+  `| translate` in a template runs once for a string and not again when the language file arrives or the language is changed.
+  Text that can be on screen at such a moment has to read its words through a component method that calls `transform()`, which follows the pipe's signal.
+  The cookie banner, the footer's "Cookie settings" and a bird card's power title do.
+  So do the names of the "Bird display" select (`SearchComponent.assetPackName()`) and the credit under a page's plate (`PagePlateComponent.words()`),
+  which went through the pipe at first:
+  the select kept "Historical plates" after a change to German,
+  and the credit kept its English words under a German card whenever the credits file was there before the language file.
+  The strings that have a translation and still go through the pipe are those of the plates' pack note and credits list (all but the list's line that names where a scan comes from and its source,
+  which has a `words()` of its own),
+  which are drawn after a click,
+  in front of everything else,
+  and a bonus card's `(x% of cards)`.
+  In the list and in a dialog's carousel it follows the language, because a language change makes new card objects and those cards are drawn anew.
+  **In the dialog of a bonus card's own address it does not**:
+  the dialog is drawn before the language file is there and its card component is kept,
+  so a visitor who reads the site in German gets the German card with `of cards` in English (measured on a local build, in every run; not fixed).
+  Every other string that goes through `| translate` has no translation in any language file today, so nothing shows there yet; when one of them is translated, look at where it is drawn.
+- Card text embeds icon markers like `[forest]`, `[wetland]`, `[card]`; `IconizePipe` expands them into `<picture>` elements pointing at `assets/icons/png/<name>.webp`, with `dark`/`glow` variant maps.
+  (The directory really is called `icons/png` and holds `.webp` files — see "The app serves WebP only" below.)
+  Translators must preserve these markers — see [i18n/README.md](i18n/README.md) for the full icon table and sheet-by-sheet field docs.
+  **The pipe draws whatever name is in the brackets**,
+  so a misspelt marker (`[dice]` for `[die]`) is a broken picture on the card,
+  and every other square bracket is printed as a letter:
+  the two around anything that is not a marker (a translated name, a word with a capital or a space),
+  and the one of a marker that lost its other bracket (`[die`, `[die)`).
+  `test/i18n-markers.test.mjs` holds every text of the Birds,
+  Bonuses and Other sheets of every language file to two rules:
+  a marker names a file in `src/assets/icons/png`,
+  and every other square bracket is one of a pair,
+  of which a text has no more than the English text of the same field (the English appendix entries of some Asia birds print `[specified food type]`, and a translation may too).
+  The full-width brackets a Japanese keyboard types count as brackets there.
+  It holds the English card data to the first rule and to the pairs.
+  A failure is corrected in the workbook and the JSON is made again.
+  Texts that break the second rule and wait for their translators are pinned by name in the test's `KNOWN`; a pin whose text no longer has the fault fails, so it goes with the correction.
+  The Goals sheet is left out,
+  because the site reads no goal and those sheets name symbols that have no picture (`[duet-token]`, `[beak-left]`);
+  the test fails once something under `src/app` reads goals,
+  which is the day to settle those names.
+  Whether a translation has the *same* symbols as its English text is not checked: a language may need a symbol twice where English names it once.
+- `parameters` (from the i18n file, falling back to `src/assets/data/parameters.json`) are per-language feature flags,
+  e.g. `Show bonus cards match symbols`,
+  which appends `[anatomist]`-style icons to bird names.
+  Read as a plain truthy value, so any non-empty cell turns it on; Spanish is the only language that does.
+  The `Parameters` sheet went undocumented for translators until the field tables in `i18n/README.md` grew a section for it.
 
-  That flag was also a live trap. In every workbook but two it was written as the *formula* `=FALSE()` (Spanish: `=TRUE()`), and openpyxl keeps a formula while discarding the value Excel cached for it — so any tool that opened one of these files and saved it would silently turn Spanish's icons off. `sync-i18n-sheets.py` resolves every formula to its cached value before saving, which is why the flag cells are now plain booleans. If you write your own tooling against these workbooks, load them with `data_only=True` or you will lose it again.
+  That flag was also a live trap.
+  In every workbook but two it was written as the *formula* `=FALSE()` (Spanish: `=TRUE()`),
+  and openpyxl keeps a formula while discarding the value Excel cached for it — so any tool that opened one of these files and saved it would silently turn Spanish's icons off.
+  `sync-i18n-sheets.py` resolves every formula to its cached value before saving, which is why the flag cells are now plain booleans.
+  If you write your own tooling against these workbooks, load them with `data_only=True` or you will lose it again.
 
 ### The spreadsheets drift from the card ids, and nothing used to notice
 
-The translation workbooks are keyed by card id and maintained by hand, so they do not follow when a
-regenerated `master.json` renumbers a bird. That failure is completely silent: the file is valid,
-every id in it exists, and the app cheerfully shows one bird's translation under another bird's name.
-It had been doing exactly that for five Oceania birds in all eleven languages for as long as Oceania
-has been in the app (`Kākāpō` sorts after `Korimako` in the card data and before it in the sheets).
+The translation workbooks are keyed by card id and maintained by hand, so they do not follow when a regenerated `master.json` renumbers a bird.
+That failure is completely silent: the file is valid, every id in it exists, and the app cheerfully shows one bird's translation under another bird's name.
+It had been doing exactly that for five Oceania birds in all eleven languages for as long as Oceania has been in the app (`Kākāpō` sorts after `Korimako` in the card data and before it in the sheets).
 
 Two things guard it now:
 
-- [scripts/transform/sync-i18n-sheets.py](scripts/transform/sync-i18n-sheets.py) syncs the Birds and
-  Bonuses sheets of every workbook against `src/assets/data`: it moves a row to the id whose card
-  carries its English name, rewrites the identification columns from the data, adds a row for every
-  card that has none and any column the sheet lacks, and never touches a translation. `Other` and
-  `Parameters` have no counterpart in the data, so missing rows there are copied from the template.
-  `--check` reports drift and exits non-zero; it is idempotent, so a second run is a clean no-op. Run
-  it after regenerating card data. It is maintainer tooling — like everything in `scripts/`, it never
-  runs in CI.
-- `src/app/store/i18n.spec.ts` asserts, for all eleven committed language files, that the
-  `English name` stored against each id is the name that id actually has in the card data. This is
-  the one thing about these files that no other spec can catch, and it runs in CI, which the script
-  does not.
+- [scripts/transform/sync-i18n-sheets.py](scripts/transform/sync-i18n-sheets.py) syncs the Birds and Bonuses sheets of every workbook against `src/assets/data`:
+  it moves a row to the id whose card carries its English name,
+  rewrites the identification columns from the data,
+  adds a row for every card that has none and any column the sheet lacks,
+  and never touches a translation.
+  `Other` and `Parameters` have no counterpart in the data, so missing rows there are copied from the template.
+  `--check` reports drift and exits non-zero; it is idempotent, so a second run is a clean no-op.
+  Run it after regenerating card data.
+  It is maintainer tooling — like everything in `scripts/`, it never runs in CI.
+- `src/app/store/i18n.spec.ts` asserts, for all eleven committed language files, that the `English name` stored against each id is the name that id actually has in the card data.
+  This is the one thing about these files that no other spec can catch, and it runs in CI, which the script does not.
 
-`English name` is kept in the generated JSON (the notebook drops `Expansion` and `Scientific name`)
-precisely so that check is possible, and so a diff of a generated language file is readable.
+`English name` is kept in the generated JSON (the notebook drops `Expansion` and `Scientific name`) precisely so that check is possible, and so a diff of a generated language file is readable.
 
-The notebook also drops rows with nothing translated in them. Post-sync every sheet has all 747
-cards, and a row holding only the English name that identifies it is indistinguishable from no row at
-all — the merge skips nulls field by field — so shipping them cost ~850KB across the eleven files and
-changed nothing on screen.
+The notebook also drops rows with nothing translated in them.
+Post-sync every sheet has all 747 cards,
+and a row holding only the English name that identifies it is indistinguishable from no row at all — the merge skips nulls field by field — so shipping them cost ~850KB across the eleven files and changed nothing on screen.
 
 ### Routing and card detail
 
-`app-routing.module.ts` defines a single route `card/:id` (served as a real file per card, see "A real page for every card") that renders `AppComponent` itself — the detail view is a Material dialog, not a routed component. `selectCard` in [src/app/store/router.ts](src/app/store/router.ts) resolves the route param against the card arrays; `DisplayComponent` subscribes and opens/updates/closes dialogs with fixed dialog ids (`'0'` bird, `'1'` bonus, `'2'` hummingbird), navigating on close back to the last address that was not a card (the list, or the rules question the card was opened from). A bird and a hummingbird card open the same component, `BirdCardDetailComponent`, as a dialog the size of the window (see "A bird's page"); a bonus card opens the smaller dialog it always had. A card of the same kind as the open one goes to the open dialog's `showCard()`, which replaces `data`, scrolls the dialog back to the top (the dialog's content scrolls, not the card) and marks the OnPush view for a check: assigning `data` from outside is not an input binding, so before that method existed Back and Forward between two birds moved the address and the store while the dialog kept the previous bird (a click inside the dialog, such as a ruling link, marked it as a side effect, which is why stepping forward worked). `DisplayComponent` also sets `history.scrollRestoration` on every `NavigationEnd`: `'manual'` on a card entry, `'auto'` on the list's. The page is pinned behind an open dialog, so the browser saves 0 for every card entry, and restoring that on Forward made the dialog record the top of the list as the place to return to. The mode is stored per history entry, which is why it is not simply `'manual'` everywhere: that also lost the list's position on a reload and on Back from another site. `e2e/back-forward.spec.ts` covers both. **Keyboard and names.** A tile is a `mat-card` with a `routerLink`, which makes it focusable but listens only for clicks, so `PressToOpenDirective` clicks it on Enter and Space and gives it `role="button"`; the tile's `aria-label` is the card name, because a button's name would otherwise be every word on the card. The dialogs open with `autoFocus: 'dialog'` (focus on the container, so nothing shows a ring after a mouse click, and MatDialog's `restoreFocus` takes it back to the tile) and `ariaLabelledBy` a heading of each detail template, which follows `showCard()`: visually hidden in the bonus card's dialog, the page's own `h1` on a bird's page (hidden there on a phone, where the card carries the name). `aria-modal` is left at MatDialog's `false` on purpose: MatDialog already sets `aria-hidden` on everything outside the dialog. The rulings' icon-only source links are named by `RulingSourcePipe` ("Ruling source: BoardGameGeek"); a site added to `rulings.tsv` needs an entry there, and `ruling-source.pipe.spec.ts` fails until it has one. `ApplinkDirective` intercepts clicks on `applink="/card/<id>"` attributes injected into ruling text by the data pipeline, turning them into router navigations.
+`app-routing.module.ts` defines a single route `card/:id` (served as a real file per card, see "A real page for every card") that renders `AppComponent` itself — the detail view is a Material dialog,
+not a routed component.
+`selectCard` in [src/app/store/router.ts](src/app/store/router.ts) resolves the route param against the card arrays;
+`DisplayComponent` subscribes and opens/updates/closes dialogs with fixed dialog ids (`'0'` bird, `'1'` bonus, `'2'` hummingbird),
+navigating on close back to the last address that was not a card (the list, or the rules question the card was opened from).
+A bird and a hummingbird card open the same component, `BirdCardDetailComponent`, as a dialog the size of the window (see "A bird's page"); a bonus card opens the smaller dialog it always had.
+A card of the same kind as the open one goes to the open dialog's `showCard()`,
+which replaces `data`,
+scrolls the dialog back to the top (the dialog's content scrolls, not the card) and marks the OnPush view for a check:
+assigning `data` from outside is not an input binding,
+so before that method existed Back and Forward between two birds moved the address and the store while the dialog kept the previous bird (a click inside the dialog,
+such as a ruling link,
+marked it as a side effect,
+which is why stepping forward worked).
+`DisplayComponent` also sets `history.scrollRestoration` on every `NavigationEnd`: `'manual'` on a card entry, `'auto'` on the list's.
+The page is pinned behind an open dialog, so the browser saves 0 for every card entry, and restoring that on Forward made the dialog record the top of the list as the place to return to.
+The mode is stored per history entry, which is why it is not simply `'manual'` everywhere: that also lost the list's position on a reload and on Back from another site.
+`e2e/back-forward.spec.ts` covers both.
+**Keyboard and names.**
+A tile is a `mat-card` with a `routerLink`,
+which makes it focusable but listens only for clicks,
+so `PressToOpenDirective` clicks it on Enter and Space and gives it `role="button"`;
+the tile's `aria-label` is the card name,
+because a button's name would otherwise be every word on the card.
+The dialogs open with `autoFocus: 'dialog'` (focus on the container,
+so nothing shows a ring after a mouse click,
+and MatDialog's `restoreFocus` takes it back to the tile) and `ariaLabelledBy` a heading of each detail template,
+which follows `showCard()`:
+visually hidden in the bonus card's dialog,
+the page's own `h1` on a bird's page (hidden there on a phone, where the card carries the name).
+`aria-modal` is left at MatDialog's `false` on purpose: MatDialog already sets `aria-hidden` on everything outside the dialog.
+The rulings' icon-only source links are named by `RulingSourcePipe` ("Ruling source: BoardGameGeek");
+a site added to `rulings.tsv` needs an entry there,
+and `ruling-source.pipe.spec.ts` fails until it has one.
+`ApplinkDirective` intercepts clicks on `applink="/card/<id>"` attributes injected into ruling text by the data pipeline, turning them into router navigations.
 
-The bonus card's dialog contributes no surface of its own — the card art is the dialog — so `.card-detail-panel` is `pointer-events: none` and the card, the carousel and the close button turn it back on individually. That is what lets a click anywhere else in the panel reach the backdrop and navigate back, and it is the constraint on anything added to that dialog: a full-width wrapper that takes pointer events would silently stop the click-outside-to-close. A bird's page is the other case: its scroller covers the whole pane and has to take pointer events, so it closes itself on a click on its own background (next section). Below 600px the pane is widened to the viewport (`styles.scss`, `!important` because `MatDialog` writes the config's width inline) while the card keeps its own `80vw`, which is what puts the close button in a corner of the viewport rather than on the card's own corner.
+The bonus card's dialog contributes no surface of its own — the card art is the dialog — so `.card-detail-panel` is `pointer-events: none` and the card,
+the carousel and the close button turn it back on individually.
+That is what lets a click anywhere else in the panel reach the backdrop and navigate back,
+and it is the constraint on anything added to that dialog:
+a full-width wrapper that takes pointer events would silently stop the click-outside-to-close.
+A bird's page is the other case: its scroller covers the whole pane and has to take pointer events, so it closes itself on a click on its own background (next section).
+Below 600px the pane is widened to the viewport (`styles.scss`, `!important` because `MatDialog` writes the config's width inline) while the card keeps its own `80vw`,
+which is what puts the close button in a corner of the viewport rather than on the card's own corner.
 
 ### A bird's page
 
-A bird's or a hummingbird's card opens as a page: the card as the app draws it, and beside and under it what the card says, at the size of the window. It holds what the dialog held and nothing new about the bird. A bonus card keeps its dialog.
+A bird's or a hummingbird's card opens as a page: the card as the app draws it, and beside and under it what the card says, at the size of the window.
+It holds what the dialog held and nothing new about the bird.
+A bonus card keeps its dialog.
 
-- **It is still the dialog.** `DisplayComponent.openPage()` opens `BirdCardDetailComponent` (one component for both kinds; the hummingbird's own is gone) with `MatDialog` at the overlay's size, panel classes `card-detail-panel card-page-panel` and the site's background as its backdrop (`.card-page-backdrop`, the picture `body` already has). So the address, Back and Forward, `closeAll()`, the page pinned behind it, the return of the focus to the tile and the tab title are the code they were, and their tests did not change. The size is `100%`, the overlay's. **While a page is open the window has one scrollbar, the page's.** Material pins the list behind a dialog and leaves the list's scrollbar standing as an empty track, which stood directly beside the page's own in every browser that draws scrollbars as part of the window (Chrome and Edge on Windows and Linux); `html:has(.card-page-panel)` in `styles.scss` takes it away. The window is then wider by that scrollbar, and the list would be laid out again that much wider, every card's text fitted anew, when a page opens and again when it closes: with all 808 cards scrolled in that took over three seconds each way, against under half a second. So `openPage()` holds `body` at the width it has (an inline `width`) and lets go in `afterClosed`, after asking for a measure, which is what makes the browser put the list's scrollbar back while the list is still held. The rule is not tied to Material's own class, because a page reached from a bonus card's dialog through a ruling's link is open without it (Material pins the list once, for the dialog that was open first). Playwright starts Chromium with `--hide-scrollbars`, so no other test and no screenshot sees a scrollbar; `e2e/card-page-scrollbar.spec.ts` starts it without.
-- **The page scrolls, not the dialog.** `.detail-container.card-page` (the `matDialogContent`) covers the pane and is the one scroller at every width; `app-card-page-bar` is `position: sticky` in it. Three things follow. The pane lets clicks through (`.card-detail-panel`), so the scroller turns pointer events back on, or the wheel does nothing beside the sheet. The focus is on the dialog's container, which does not scroll, and a browser sends the scrolling keys to what has the focus, so the component hands Space, Page Up/Down, the arrows, Home and End on to the scroller (`forwardScrollKeys`). And a click beside the sheet no longer reaches the backdrop: the scroller closes the page itself, and only when the button was pressed and let go on its own background too (`onPress`, `onRelease`), because a browser reports a click on the nearest element that holds both ends of a drag: a selection dragged out of the sheet and let go beside it is a click on the scroller, and so is one begun in the margin beside the sheet and let go on the text.
-- **The sheet is a grid of parts, and an empty part is not rendered, heading and all.** `.rail` (the card, and under it the species links), `.head` (the name, native and scientific names, the tiles), `.how` (the power, the appendix entry), `app-bonus-strip`, `.rulings`, `.fan-art`, and the plate. Two columns from 761px (the card's is 380px from 1200px, `clamp(260px, 36%, 330px)` below), one column up to 760px (`PHONE` in the component; the same number is in the four stylesheets). A hummingbird card has no numbers, power or appendix entry, so its bonus cards stand beside the card instead. Running text is held to `$measure` (540px, about 75 characters a line at the text's size): without a plate the column beside the card is wider than reads well. On a phone the related rulings (the general ones a card shares with others, which 643 of the 707 birds have) are folded in a `<details class="related">`, closed at first: its line is the heading the part has on a wide screen with the number of rulings after it, so it adds no word. The card's own rulings stay open above it. A test that asks for something inside that fold on a phone has to open it first (`e2e/keyboard-and-names.spec.ts` does, for the names of the source links).
-- **The card component is made anew for every card.** The template draws it from a list of one, tracked by the card's id. `BirdCardComponent` works out the habitats, the eggs and the wingspan once, when it is made; handed the next bird through its input, it kept the previous bird's.
-- **No text colour above the card.** The card takes the colour of some of its text from what is around it, and in the dialog that was Material's `rgba(0, 0, 0, 0.54)`. A colour on the sheet changed the card on the page and, through `card-previews.mjs`, every link-preview picture; the parts with text of their own set their own. `e2e/card-page.spec.ts` compares the card's colour with the dialog's.
-- **The tiles** (`app-card-tiles`): points, habitat, food cost, nest, egg limit, wingspan, beak direction, continents. Each is the card's own symbols and numbers and **no word**: the site has no translated word for what they are, so a label under a tile would be a new row that every language shows in English. The wingspan is the number over the card's arrow, and a beak that faces neither way is both beak symbols drawn faint, with `Beak direction: Neither` (two rows the sheets had) for a screen reader. [src/app/store/card-words.ts](src/app/store/card-words.ts) writes the values as text with `[icon]` markers for `IconizePipe`, and `card-words.spec.ts` checks every bird's food cost against the way the card component writes it. The symbols and numbers are sized in `cqw` of the row (`container-type: inline-size`), because a tile is a quarter of its row at every width and the widest food cost (five symbols) has to fit a tile 84px wide on a phone. On a phone the tiles are inside a `<details>` under the line "The card in words", closed at first: the card above says the same.
-- **The bar names the card only while the page's heading is out of view.** An `IntersectionObserver` rooted in the scroller, with the bar's height taken off the top, watches the `h1`; on a phone the `h1` is for screen readers only, so what is watched there is the name printed on the card (`.card-content .title-border`). The name's place in the bar is always laid out and only its `opacity` and `visibility` change, so nothing moves when it appears; with reduced motion it has no transition. The watched element is looked up again after every pass, because the card component is replaced with the card.
-- **Its words go through `words()`, never `| translate`.** The pipe is pure and is not run again when the language file arrives, which on a card's own address is after the page is drawn. Every string the page hands over is a row of the `Other` sheet (`test/card-page.test.mjs` reads the templates and fails otherwise; the words of a plate's credit are the plates' own rows, see the plate below). The headings the dialog always had in English ("Appendix entry", "Official rulings", "Compatible bonus cards") are still English.
-- **The plate is one question**: `PagePlates.plateOf(id)` ([src/app/page-plate/](src/app/page-plate/)) answers with a picture and its credit, or `null`. **It follows the "Bird display" choice**: the answer is `null` for every card, with nothing requested, unless the visitor has chosen the historical plates (`pageShowsPlate()` in `asset-packs.ts` is the one place that decides it; see "The historical plates"). Which cards have a plate is the `plates` entry of `extra-assets.json`, the pictures are `assets/cards/birds-plates/<id>.webp` and the credits `assets/data/plates.json`, fetched when the first plate is shown (`PlatesService`, which the credits list reads too). Without a plate the part is left out and the sheet is two columns (1152px at most). With one the sheet has a third column for it (1376px at most) from 1200px, and below that the plate stands at the end of the page.
-  - **The answer comes in two steps, so that nothing moves.** At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up. `app-page-plate` holds the picture's place at the plate's shape (446:684) and puts the `<img>` in only when the credit is there and that place comes into view: a picture is never shown without its credit. The file is the one the card above is painted with, so while the page's plate follows the choice it is downloaded for the card either way; putting the `<img>` in late would save a download only on a page that showed a plate to a visitor whose cards show silhouettes.
-  - **Where the plate has a column of its own, the room of its credit is held too** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`). That column is often the tallest of the three (in English on 245 of the 357 cards the pack first had, at 1200px), and the credit arrives after the page is drawn, so without the room the bonus cards and the rulings under the first rows moved down when it came. The room is the height of the longest credit in any language: 282px on a bird's page, in the 270px column (1200 to 1423px) and in the 320px one alike, and 142 and 123px on a hummingbird's page, whose credit has no sentence about a beak. The longest are the credits of the six plates from Cassin's *Illustrations*, 281.8px in both columns (in the wide one in German and Japanese only): the book's title takes three lines, and after the ground comes the sentence about the copyright notice in the source's record of the book. Before those plates the room was 244 and 223px, and it was 264px while their credit said in a shorter sentence that the source states no rights. A usual credit is 80 to 115px shorter (on every eighth plate of the pack, in English and German, the middle one left 78px in the narrow column and 96px in the wide one), and that much paper stays empty under it. `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised. Below 1200px the plate is the last part of the page and no room is held.
-  - **The credit under the picture** is the artist, the work and the year; one line for where the scan is from (`Scan:` with the holder the scan's page names, then the source, or `Source:` alone; the source's name is the link to the scan's page); the ground on which the plate is in the public domain (`GROUND_TEXT`); the other species on the plate; on a bird's page the sentence that the plate may face the other way than the printed card; and a "Plate credits" button to the list of every credit. `src/app/plates/plates.service.ts` is the one home of the credit's type and of these helpers, for the page and for the list.
-  - No `prefetch` group of `ngsw-config.json` may reach a plate or the credits, and the pictures are a `freshness` data group and not hashed files (`test/card-page.test.mjs` holds both on the addresses; see "The historical plates" for why). The specs use a stand-in pack of two plates through the `PLATE_PACK` token.
-- **Under the card is where a line is added.** `.card-wrapper` holds `.card-content` (the card) and then `<app-species-links>`; a line of another kind goes between the two, inside `.card-wrapper`, and is then as wide as the card: 380px from 1200px (330px beside a plate up to 1423px), 260 to 330px from 761px, and on a phone 88% of the screen less its 32px of padding, at most 400px (315px on a screen 390px wide). **The species links are a title and one line of links at every width, 74px in all**, because the page holds exactly that for them until they are known (`.rail.links-pending`). They used to wrap: on a card narrower than about 300px (a phone 320 or 360px wide, a window of 761 to about 1000px) the three links broke into two lines and everything under the card moved 28px when the file arrived, and on a card 400px wide a hummingbird's two links stood beside their title and gave 28px up. `SpeciesLinksComponent` now sets a line that is longer than the card is wide in smaller letters (`fitLine`, at once and not in a later frame, so the line is never drawn at the larger size first): 13.5px on a phone 320px wide, 14px at 761px, the stylesheet's 15 or 16px wherever the line fits, and 11px for the longest line there is (a "Wikipedia (English)" after the other two, in another language, on the narrowest card). A card that was drawn before its links were known keeps the place whether or not it turns out to have links (`.rail.links-late`): three birds have none, and so has every card when the file cannot be fetched, and giving the place up then moved everything under the card by 74px. A card reached once the file is here knows at once and has no place if it has no links. A line added under the card that arrives late needs the same. `e2e/card-page.spec.ts` measures layout shift inside the page with the links held back, at the widths where the card is narrowest and widest as well as the two usual ones, and allows none.
-- **Analytics hears nothing new.** `Bird detail` and `Hummingbird detail` are sent by the tile that was pressed, as they always were; the page, its bar, its two folds and its row of bonus cards send no event. `e2e/view-address.spec.ts` holds both with the stand-in: the list of events of one walk is the same on a build from before the page.
+- **It is still the dialog.**
+  `DisplayComponent.openPage()` opens `BirdCardDetailComponent` (one component for both kinds; the hummingbird's own is gone) with `MatDialog` at the overlay's size,
+  panel classes `card-detail-panel card-page-panel` and the site's background as its backdrop (`.card-page-backdrop`, the picture `body` already has).
+  So the address, Back and Forward, `closeAll()`, the page pinned behind it, the return of the focus to the tile and the tab title are the code they were, and their tests did not change.
+  The size is `100%`, the overlay's.
+  **While a page is open the window has one scrollbar, the page's.**
+  Material pins the list behind a dialog and leaves the list's scrollbar standing as an empty track,
+  which stood directly beside the page's own in every browser that draws scrollbars as part of the window (Chrome and Edge on Windows and Linux);
+  `html:has(.card-page-panel)` in `styles.scss` takes it away.
+  The window is then wider by that scrollbar,
+  and the list would be laid out again that much wider,
+  every card's text fitted anew,
+  when a page opens and again when it closes:
+  with all 808 cards scrolled in that took over three seconds each way,
+  against under half a second.
+  So `openPage()` holds `body` at the width it has (an inline `width`) and lets go in `afterClosed`,
+  after asking for a measure,
+  which is what makes the browser put the list's scrollbar back while the list is still held.
+  The rule is not tied to Material's own class,
+  because a page reached from a bonus card's dialog through a ruling's link is open without it (Material pins the list once, for the dialog that was open first).
+  Playwright starts Chromium with `--hide-scrollbars`, so no other test and no screenshot sees a scrollbar; `e2e/card-page-scrollbar.spec.ts` starts it without.
+- **The page scrolls, not the dialog.**
+  `.detail-container.card-page` (the `matDialogContent`) covers the pane and is the one scroller at every width; `app-card-page-bar` is `position: sticky` in it.
+  Three things follow.
+  The pane lets clicks through (`.card-detail-panel`), so the scroller turns pointer events back on, or the wheel does nothing beside the sheet.
+  The focus is on the dialog's container,
+  which does not scroll,
+  and a browser sends the scrolling keys to what has the focus,
+  so the component hands Space,
+  Page Up/Down,
+  the arrows,
+  Home and End on to the scroller (`forwardScrollKeys`).
+  And a click beside the sheet no longer reaches the backdrop:
+  the scroller closes the page itself,
+  and only when the button was pressed and let go on its own background too (`onPress`, `onRelease`),
+  because a browser reports a click on the nearest element that holds both ends of a drag:
+  a selection dragged out of the sheet and let go beside it is a click on the scroller,
+  and so is one begun in the margin beside the sheet and let go on the text.
+- **The sheet is a grid of parts, and an empty part is not rendered, heading and all.**
+  `.rail` (the card, and under it the species links),
+  `.head` (the name, native and scientific names, the tiles),
+  `.how` (the power, the appendix entry),
+  `app-bonus-strip`,
+  `.rulings`,
+  `.fan-art`,
+  and the plate.
+  Two columns from 761px (the card's is 380px from 1200px, `clamp(260px, 36%, 330px)` below), one column up to 760px (`PHONE` in the component; the same number is in the four stylesheets).
+  A hummingbird card has no numbers, power or appendix entry, so its bonus cards stand beside the card instead.
+  Running text is held to `$measure` (540px, about 75 characters a line at the text's size): without a plate the column beside the card is wider than reads well.
+  On a phone the related rulings (the general ones a card shares with others, which 643 of the 707 birds have) are folded in a `<details class="related">`,
+  closed at first:
+  its line is the heading the part has on a wide screen with the number of rulings after it,
+  so it adds no word.
+  The card's own rulings stay open above it.
+  A test that asks for something inside that fold on a phone has to open it first (`e2e/keyboard-and-names.spec.ts` does, for the names of the source links).
+- **The card component is made anew for every card.**
+  The template draws it from a list of one, tracked by the card's id.
+  `BirdCardComponent` works out the habitats, the eggs and the wingspan once, when it is made; handed the next bird through its input, it kept the previous bird's.
+- **No text colour above the card.**
+  The card takes the colour of some of its text from what is around it, and in the dialog that was Material's `rgba(0, 0, 0, 0.54)`.
+  A colour on the sheet changed the card on the page and, through `card-previews.mjs`, every link-preview picture; the parts with text of their own set their own.
+  `e2e/card-page.spec.ts` compares the card's colour with the dialog's.
+- **The tiles** (`app-card-tiles`): points, habitat, food cost, nest, egg limit, wingspan, beak direction, continents.
+  Each is the card's own symbols and numbers and **no word**: the site has no translated word for what they are, so a label under a tile would be a new row that every language shows in English.
+  The wingspan is the number over the card's arrow, and a beak that faces neither way is both beak symbols drawn faint, with `Beak direction: Neither` (two rows the sheets had) for a screen reader.
+  [src/app/store/card-words.ts](src/app/store/card-words.ts) writes the values as text with `[icon]` markers for `IconizePipe`,
+  and `card-words.spec.ts` checks every bird's food cost against the way the card component writes it.
+  The symbols and numbers are sized in `cqw` of the row (`container-type: inline-size`),
+  because a tile is a quarter of its row at every width and the widest food cost (five symbols) has to fit a tile 84px wide on a phone.
+  On a phone the tiles are inside a `<details>` under the line "The card in words", closed at first: the card above says the same.
+- **The bar names the card only while the page's heading is out of view.**
+  An `IntersectionObserver` rooted in the scroller,
+  with the bar's height taken off the top,
+  watches the `h1`;
+  on a phone the `h1` is for screen readers only,
+  so what is watched there is the name printed on the card (`.card-content .title-border`).
+  The name's place in the bar is always laid out and only its `opacity` and `visibility` change, so nothing moves when it appears; with reduced motion it has no transition.
+  The watched element is looked up again after every pass, because the card component is replaced with the card.
+- **Its words go through `words()`, never `| translate`.**
+  The pipe is pure and is not run again when the language file arrives, which on a card's own address is after the page is drawn.
+  Every string the page hands over is a row of the `Other` sheet (`test/card-page.test.mjs` reads the templates and fails otherwise;
+  the words of a plate's credit are the plates' own rows,
+  see the plate below).
+  The headings the dialog always had in English ("Appendix entry", "Official rulings", "Compatible bonus cards") are still English.
+- **The plate is one question**: `PagePlates.plateOf(id)` ([src/app/page-plate/](src/app/page-plate/)) answers with a picture and its credit, or `null`.
+  **It follows the "Bird display" choice**:
+  the answer is `null` for every card,
+  with nothing requested,
+  unless the visitor has chosen the historical plates (`pageShowsPlate()` in `asset-packs.ts` is the one place that decides it; see "The historical plates").
+  Which cards have a plate is the `plates` entry of `extra-assets.json`,
+  the pictures are `assets/cards/birds-plates/<id>.webp` and the credits `assets/data/plates.json`,
+  fetched when the first plate is shown (`PlatesService`, which the credits list reads too).
+  Without a plate the part is left out and the sheet is two columns (1152px at most).
+  With one the sheet has a third column for it (1376px at most) from 1200px, and below that the plate stands at the end of the page.
+  - **The answer comes in two steps, so that nothing moves.**
+    At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
+    `app-page-plate` holds the picture's place at the plate's shape (446:684) and puts the `<img>` in only when the credit is there and that place comes into view:
+    a picture is never shown without its credit.
+    The file is the one the card above is painted with,
+    so while the page's plate follows the choice it is downloaded for the card either way;
+    putting the `<img>` in late would save a download only on a page that showed a plate to a visitor whose cards show silhouettes.
+  - **Where the plate has a column of its own, the room of its credit is held too** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`).
+    That column is often the tallest of the three (in English on 245 of the 357 cards the pack first had, at 1200px),
+    and the credit arrives after the page is drawn,
+    so without the room the bonus cards and the rulings under the first rows moved down when it came.
+    The room is the height of the longest credit in any language:
+    282px on a bird's page,
+    in the 270px column (1200 to 1423px) and in the 320px one alike,
+    and 142 and 123px on a hummingbird's page,
+    whose credit has no sentence about a beak.
+    The longest are the credits of the six plates from Cassin's *Illustrations*,
+    281.8px in both columns (in the wide one in German and Japanese only):
+    the book's title takes three lines,
+    and after the ground comes the sentence about the copyright notice in the source's record of the book.
+    Before those plates the room was 244 and 223px, and it was 264px while their credit said in a shorter sentence that the source states no rights.
+    A usual credit is 80 to 115px shorter (on every eighth plate of the pack, in English and German, the middle one left 78px in the narrow column and 96px in the wide one),
+    and that much paper stays empty under it.
+    `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
+    Below 1200px the plate is the last part of the page and no room is held.
+  - **The credit under the picture** is the artist,
+    the work and the year;
+    one line for where the scan is from (`Scan:` with the holder the scan's page names, then the source, or `Source:` alone; the source's name is the link to the scan's page);
+    the ground on which the plate is in the public domain (`GROUND_TEXT`);
+    the other species on the plate;
+    on a bird's page the sentence that the plate may face the other way than the printed card;
+    and a "Plate credits" button to the list of every credit.
+    `src/app/plates/plates.service.ts` is the one home of the credit's type and of these helpers, for the page and for the list.
+  - No `prefetch` group of `ngsw-config.json` may reach a plate or the credits,
+    and the pictures are a `freshness` data group and not hashed files (`test/card-page.test.mjs` holds both on the addresses; see "The historical plates" for why).
+    The specs use a stand-in pack of two plates through the `PLATE_PACK` token.
+- **Under the card is where a line is added.**
+  `.card-wrapper` holds `.card-content` (the card) and then `<app-species-links>`;
+  a line of another kind goes between the two,
+  inside `.card-wrapper`,
+  and is then as wide as the card:
+  380px from 1200px (330px beside a plate up to 1423px),
+  260 to 330px from 761px,
+  and on a phone 88% of the screen less its 32px of padding,
+  at most 400px (315px on a screen 390px wide).
+  **The species links are a title and one line of links at every width, 74px in all**, because the page holds exactly that for them until they are known (`.rail.links-pending`).
+  They used to wrap:
+  on a card narrower than about 300px (a phone 320 or 360px wide, a window of 761 to about 1000px) the three links broke into two lines and everything under the card moved 28px when the file arrived,
+  and on a card 400px wide a hummingbird's two links stood beside their title and gave 28px up.
+  `SpeciesLinksComponent` now sets a line that is longer than the card is wide in smaller letters (`fitLine`, at once and not in a later frame, so the line is never drawn at the larger size first):
+  13.5px on a phone 320px wide,
+  14px at 761px,
+  the stylesheet's 15 or 16px wherever the line fits,
+  and 11px for the longest line there is (a "Wikipedia (English)" after the other two, in another language, on the narrowest card).
+  A card that was drawn before its links were known keeps the place whether or not it turns out to have links (`.rail.links-late`):
+  three birds have none,
+  and so has every card when the file cannot be fetched,
+  and giving the place up then moved everything under the card by 74px.
+  A card reached once the file is here knows at once and has no place if it has no links.
+  A line added under the card that arrives late needs the same.
+  `e2e/card-page.spec.ts` measures layout shift inside the page with the links held back, at the widths where the card is narrowest and widest as well as the two usual ones, and allows none.
+- **Analytics hears nothing new.**
+  `Bird detail` and `Hummingbird detail` are sent by the tile that was pressed, as they always were; the page, its bar, its two folds and its row of bonus cards send no event.
+  `e2e/view-address.spec.ts` holds both with the stand-in: the list of events of one walk is the same on a build from before the page.
 
 ### View in the address
 
-The search text and every filter of the panel are kept in the query string, so a link shows the same list, a reload keeps it and Back undoes the last change: `?find=heron&kind=bird&habitat=wetland,-forest&nest=platform&eggs=2-4&expansion=base,european`. Nothing is added for it on screen.
+The search text and every filter of the panel are kept in the query string,
+so a link shows the same list,
+a reload keeps it and Back undoes the last change:
+`?find=heron&kind=bird&habitat=wetland,-forest&nest=platform&eggs=2-4&expansion=base,european`.
+Nothing is added for it on screen.
 
-- **[src/app/store/view-address.ts](src/app/store/view-address.ts) writes and reads it** (pure functions; `view-address.spec.ts` holds a round trip per field and over random views with a fixed seed). Defaults are left out; a list names what is switched on (empty means none), and in `habitat` and `food` a name means "must have" and `-name` "must not". Unknown or broken parameters are ignored; a number a slider does not have goes to its nearest tick, so one past the end is held at the end. Parameters that are not the view's (a campaign tag) are kept as written. **The search text is `find`, not `q`.** Where an Analytics property has "Site search" switched on, Google's tag looks in the address bar itself when it starts, whatever page address it was given, for `q`, `s`, `search`, `query` and `keyword`, and sends what it finds as the visitor's search term (measured offline with a tag that has that module; the tag served for this site's property on 4 Dec 2026 had none). So no parameter of the view may take one of those five names: `view-address.spec.ts` holds them and fails if one does, and a `q` on a link is not read and stays as written. **A new field of `SearchQuery` needs an entry there**: the spec walks the query and fails until every value has a place in the address.
-- **[src/app/view-address.service.ts](src/app/view-address.service.ts) decides when.** Every filter change is a Back step. Typing is one step (the first letter adds an entry, the rest replace it), and so are consecutive moves of one slider, because a slider reports every arrow key. Back, Forward and a card opened or closed end such a run. Back and Forward put the entry's view into the form (`SearchComponent.onMoved`) without searching again when the view is the same, which is what keeps the list as it was when a card is closed with Back.
-- **The router does not know the view.** `ViewUrlStrategy` takes the view's parameters out of what the router routes on, so it still writes `/card/<id>` and `/` and nothing else, and the service puts the view back on the entry after each navigation. Without it a ruling's link to the card that is already open (the card data has 314 of them) counts as a new address and adds a history entry. The card pages, canonicals and sitemap are untouched: a card's address with a view after it is served by the same file. `LenientUrlSerializer` beside it routes an address on its path alone when the router cannot read its query string (`/card/182?find=%`, a link cut short); the router's own reader throws on that, and the router then went to the list and lost the card.
-- **The rules question goes the same way.** `/rulings?ask=…` holds what a visitor typed on the rules question page. It is not part of the view (no field of `SearchQuery` holds it, and it is written on that page's entry only), but it is one of `VIEW_PARAMS` (`QUESTION`) and `ViewAddressService.ask()` writes it, so every point below about Analytics and other scripts holds for it without a line of its own. See "The rules question page".
-- **The plain address is each visitor's own**: nothing filtered, the sets and the language they keep in cookies. Any other address is complete in itself, and sets it does not name are all on, so a link lists the same cards for whoever opens it. A link never changes the cookies: `ViewAddressService.home` holds the visitor's own sets and language, and `SearchComponent` writes cookies from it, changed only by what the visitor switches themself.
-- **`lang` is written only where the list depends on it**: beside a search text that is not in English (a text finds names in one language), or when the view's language is not the visitor's own. A link with filters alone opens in the reader's language, since the four name-based bonus cards score on the names printed on the reader's own cards. The picture pack is not in the address.
-- **Analytics is not told the view.** The tag reads the address bar, query string included, for every hit (measured with the real tag run against a local build with every outside request answered locally). So once the address holds anything of the view, `AnalyticsService.pageAddress` gives the tag `page_location`: the same address without the view's parameters, set before `config` and before every event. The page the visitor came from is the same matter: a browser gives a page the whole address of the page of the same site that led to it, and the tag sends that with the page view, so a ruling's link to a card opened in a new tab from a filtered list reported the list's view (and so did every reload of that tab). `pageReferrer` gives the tag `page_referrer` without the view when the referrer is an address of this site that holds one. It looks at this site's addresses only: a page elsewhere on the same host is left as the tag reads it. A visit that never filters sends exactly the commands it always did.
-- **A tag that follows the address is not shown the view either.** For a property that counts changes of the address as page views (Enhanced measurement, "Page changes based on browser history events"), Google's tag does more than use the address it is given. It remembers the address bar when it starts, puts functions of its own in place of `history.pushState` and `replaceState`, and listens on the window for `popstate` and `hashchange`, in the plain way (no third argument). After a call of a function it wrapped, and on `popstate`, it sends a page view of the address bar as it is then, and names the address it knew before as the page the visitor came from. It can also send one when the browser shows a page again from its back/forward cache (`pageshow` with `persisted`), with the address bar and `document.referrer`. The tag served for this site's property on 4 Dec 2026 does none of this; it was read in the copy of a tag of another property, and that copy was run offline against local builds. [src/app/browser-history.ts](src/app/browser-history.ts) keeps the view from such a script in three ways:
-  - **Everything the site writes to the address goes through the browser's own two functions**, taken when the bundle loads (`ownHistory`): the view (`ADDRESS_BAR`) and the router's `/card/<id>` and `/` (`SitePlatformLocation`, provided as `PlatformLocation` in `app.module.ts`). So a function a script has put on `history` since is never called by the site. **Do not call `history.pushState` or `history.replaceState` anywhere else.**
-  - **Back, Forward and a change of the fragment end at the site.** `ViewAddressService` ends the event (`stopImmediatePropagation`) once the router and the service have had it. This rests on the order in which the listeners are called, and browsers differ there: for an event of the window itself Chromium calls them in the order they were added, capturing or not (measured in Chromium 159; the DOM standard has the capturing ones first). The site's two are capturing and are added while the page starts, the router's first, because the service asks for the router before it listens; a tag can only be added later, so it is behind them either way. **A `popstate` or `hashchange` listener added anywhere else in the app hears nothing.** Go through Angular's `Location`, as Material's dialogs do, or through `ViewAddressService.moved`.
-  - **While a page that comes back from the back/forward cache is announced, the address is without the view**; the view is back in the next task. If the browser will not change the address, or if the page was first reached from a view of this site (the browser hands a script that address as `document.referrer`, and nothing can change it), the announcement ends at the site instead and no other script hears it.
+- **[src/app/store/view-address.ts](src/app/store/view-address.ts) writes and reads it** (pure functions; `view-address.spec.ts` holds a round trip per field and over random views with a fixed seed).
+  Defaults are left out; a list names what is switched on (empty means none), and in `habitat` and `food` a name means "must have" and `-name` "must not".
+  Unknown or broken parameters are ignored; a number a slider does not have goes to its nearest tick, so one past the end is held at the end.
+  Parameters that are not the view's (a campaign tag) are kept as written.
+  **The search text is `find`, not `q`.**
+  Where an Analytics property has "Site search" switched on,
+  Google's tag looks in the address bar itself when it starts,
+  whatever page address it was given,
+  for `q`,
+  `s`,
+  `search`,
+  `query` and `keyword`,
+  and sends what it finds as the visitor's search term (measured offline with a tag that has that module; the tag served for this site's property on 4 Dec 2026 had none).
+  So no parameter of the view may take one of those five names: `view-address.spec.ts` holds them and fails if one does, and a `q` on a link is not read and stays as written.
+  **A new field of `SearchQuery` needs an entry there**: the spec walks the query and fails until every value has a place in the address.
+- **[src/app/view-address.service.ts](src/app/view-address.service.ts) decides when.**
+  Every filter change is a Back step.
+  Typing is one step (the first letter adds an entry, the rest replace it), and so are consecutive moves of one slider, because a slider reports every arrow key.
+  Back, Forward and a card opened or closed end such a run.
+  Back and Forward put the entry's view into the form (`SearchComponent.onMoved`) without searching again when the view is the same,
+  which is what keeps the list as it was when a card is closed with Back.
+- **The router does not know the view.**
+  `ViewUrlStrategy` takes the view's parameters out of what the router routes on,
+  so it still writes `/card/<id>` and `/` and nothing else,
+  and the service puts the view back on the entry after each navigation.
+  Without it a ruling's link to the card that is already open (the card data has 314 of them) counts as a new address and adds a history entry.
+  The card pages, canonicals and sitemap are untouched: a card's address with a view after it is served by the same file.
+  `LenientUrlSerializer` beside it routes an address on its path alone when the router cannot read its query string (`/card/182?find=%`, a link cut short);
+  the router's own reader throws on that,
+  and the router then went to the list and lost the card.
+- **The rules question goes the same way.**
+  `/rulings?ask=…` holds what a visitor typed on the rules question page.
+  It is not part of the view (no field of `SearchQuery` holds it, and it is written on that page's entry only),
+  but it is one of `VIEW_PARAMS` (`QUESTION`) and `ViewAddressService.ask()` writes it,
+  so every point below about Analytics and other scripts holds for it without a line of its own.
+  See "The rules question page".
+- **The plain address is each visitor's own**: nothing filtered, the sets and the language they keep in cookies.
+  Any other address is complete in itself, and sets it does not name are all on, so a link lists the same cards for whoever opens it.
+  A link never changes the cookies: `ViewAddressService.home` holds the visitor's own sets and language, and `SearchComponent` writes cookies from it, changed only by what the visitor switches themself.
+- **`lang` is written only where the list depends on it**: beside a search text that is not in English (a text finds names in one language), or when the view's language is not the visitor's own.
+  A link with filters alone opens in the reader's language, since the four name-based bonus cards score on the names printed on the reader's own cards.
+  The picture pack is not in the address.
+- **Analytics is not told the view.**
+  The tag reads the address bar, query string included, for every hit (measured with the real tag run against a local build with every outside request answered locally).
+  So once the address holds anything of the view,
+  `AnalyticsService.pageAddress` gives the tag `page_location`:
+  the same address without the view's parameters,
+  set before `config` and before every event.
+  The page the visitor came from is the same matter:
+  a browser gives a page the whole address of the page of the same site that led to it,
+  and the tag sends that with the page view,
+  so a ruling's link to a card opened in a new tab from a filtered list reported the list's view (and so did every reload of that tab).
+  `pageReferrer` gives the tag `page_referrer` without the view when the referrer is an address of this site that holds one.
+  It looks at this site's addresses only: a page elsewhere on the same host is left as the tag reads it.
+  A visit that never filters sends exactly the commands it always did.
+- **A tag that follows the address is not shown the view either.**
+  For a property that counts changes of the address as page views (Enhanced measurement, "Page changes based on browser history events"), Google's tag does more than use the address it is given.
+  It remembers the address bar when it starts,
+  puts functions of its own in place of `history.pushState` and `replaceState`,
+  and listens on the window for `popstate` and `hashchange`,
+  in the plain way (no third argument).
+  After a call of a function it wrapped, and on `popstate`, it sends a page view of the address bar as it is then, and names the address it knew before as the page the visitor came from.
+  It can also send one when the browser shows a page again from its back/forward cache (`pageshow` with `persisted`), with the address bar and `document.referrer`.
+  The tag served for this site's property on 4 Dec 2026 does none of this; it was read in the copy of a tag of another property, and that copy was run offline against local builds.
+  [src/app/browser-history.ts](src/app/browser-history.ts) keeps the view from such a script in three ways:
+  - **Everything the site writes to the address goes through the browser's own two functions**,
+    taken when the bundle loads (`ownHistory`):
+    the view (`ADDRESS_BAR`) and the router's `/card/<id>` and `/` (`SitePlatformLocation`, provided as `PlatformLocation` in `app.module.ts`).
+    So a function a script has put on `history` since is never called by the site.
+    **Do not call `history.pushState` or `history.replaceState` anywhere else.**
+  - **Back, Forward and a change of the fragment end at the site.**
+    `ViewAddressService` ends the event (`stopImmediatePropagation`) once the router and the service have had it.
+    This rests on the order in which the listeners are called,
+    and browsers differ there:
+    for an event of the window itself Chromium calls them in the order they were added,
+    capturing or not (measured in Chromium 159; the DOM standard has the capturing ones first).
+    The site's two are capturing and are added while the page starts,
+    the router's first,
+    because the service asks for the router before it listens;
+    a tag can only be added later,
+    so it is behind them either way.
+    **A `popstate` or `hashchange` listener added anywhere else in the app hears nothing.**
+    Go through Angular's `Location`, as Material's dialogs do, or through `ViewAddressService.moved`.
+  - **While a page that comes back from the back/forward cache is announced, the address is without the view**; the view is back in the next task.
+    If the browser will not change the address,
+    or if the page was first reached from a view of this site (the browser hands a script that address as `document.referrer`, and nothing can change it),
+    the announcement ends at the site instead and no other script hears it.
 
-  What it costs: a tag of that kind gets from this site the page views the site sends itself, one for each load, and none of its own for a card opened or closed or for Back and Forward, which it would send on a site that kept nothing in the address. With the tag served today nothing changes. `e2e/view-address.spec.ts` answers the analytics hosts with a stand-in that learns of the page in each of these ways (and reads the address bar for those five names, as the tag does with Site search on), fails if any request to them carries a view parameter or a search term or if the stand-in hears of a change of the address, and ends every test by making the stand-in speak. The headless shell the tests run in never keeps a page in the back/forward cache (`BackForwardCacheDisabledForDelegate`), so the tests send `pageshow` by hand; the whole Chromium in its new headless mode (`channel: 'chromium'`, without `--disable-back-forward-cache`, from a server that does not answer `no-store`) does keep one, and that is how a real return was measured.
+  What it costs:
+  a tag of that kind gets from this site the page views the site sends itself,
+  one for each load,
+  and none of its own for a card opened or closed or for Back and Forward,
+  which it would send on a site that kept nothing in the address.
+  With the tag served today nothing changes.
+  `e2e/view-address.spec.ts` answers the analytics hosts with a stand-in that learns of the page in each of these ways (and reads the address bar for those five names,
+  as the tag does with Site search on),
+  fails if any request to them carries a view parameter or a search term or if the stand-in hears of a change of the address,
+  and ends every test by making the stand-in speak.
+  The headless shell the tests run in never keeps a page in the back/forward cache (`BackForwardCacheDisabledForDelegate`),
+  so the tests send `pageshow` by hand;
+  the whole Chromium in its new headless mode (`channel: 'chromium'`, without `--disable-back-forward-cache`, from a server that does not answer `no-store`) does keep one,
+  and that is how a real return was measured.
 
 ### Species links in the card dialog
 
-Under the card, a bird's and a hummingbird's page links to the real species: eBird, All About Birds where the guide has a page, and Wikipedia in the site's language (else English, labelled so). [src/app/species-links/](src/app/species-links/) renders the row; it renders nothing for a card without links, so an unmapped bird looks exactly as before.
+Under the card, a bird's and a hummingbird's page links to the real species: eBird, All About Birds where the guide has a page, and Wikipedia in the site's language (else English, labelled so).
+[src/app/species-links/](src/app/species-links/) renders the row; it renders nothing for a card without links, so an unmapped bird looks exactly as before.
 
-- **Not in the bundle.** The data is `src/assets/data/species/<language>.json`, one per site language (~51 kB, 15–20 kB gzipped each), fetched by `SpeciesLinksService` the first time a dialog opens and kept for the session; `/assets/**` puts it in the service worker's lazy group. Split by language because one file with every edition's Wikipedia titles was 224 kB, against 33 kB without them. A failed fetch shows no links and is retried by the next dialog.
-- **Keyed by `Scientific name`, not `id`,** because ids are positional (see below). A card whose scientific name changes loses its links until `scripts/species/species-links.py` is re-run, and `test/species-links.test.mjs` fails until it is.
-- The language comes from `AppState.language`, which `setLanguage`/`resetLanguage` set; it exists only for this. The two UI strings are in the `Other` sheet.
-- **A split species is the trap.** Matching by scientific name is right 96% of the time and silently wrong when eBird has split a species since the card was printed and the printed name went with the other half: *Tyto alba* is now the Western Barn Owl, not found in North America, so the core-set Barn Owl is overridden to American Barn Owl. Every such decision is in `scripts/species/overrides.json` with its reason; three birds whose card does not say which half it is get **no links at all** rather than a guess. Wikipedia has mostly followed the splits, which is why those three get no Wikipedia link either.
+- **Not in the bundle.**
+  The data is `src/assets/data/species/<language>.json`,
+  one per site language (~51 kB, 15–20 kB gzipped each),
+  fetched by `SpeciesLinksService` the first time a dialog opens and kept for the session;
+  `/assets/**` puts it in the service worker's lazy group.
+  Split by language because one file with every edition's Wikipedia titles was 224 kB, against 33 kB without them.
+  A failed fetch shows no links and is retried by the next dialog.
+- **Keyed by `Scientific name`, not `id`,** because ids are positional (see below).
+  A card whose scientific name changes loses its links until `scripts/species/species-links.py` is re-run, and `test/species-links.test.mjs` fails until it is.
+- The language comes from `AppState.language`, which `setLanguage`/`resetLanguage` set; it exists only for this.
+  The two UI strings are in the `Other` sheet.
+- **A split species is the trap.**
+  Matching by scientific name is right 96% of the time and silently wrong when eBird has split a species since the card was printed and the printed name went with the other half:
+  *Tyto alba* is now the Western Barn Owl,
+  not found in North America,
+  so the core-set Barn Owl is overridden to American Barn Owl.
+  Every such decision is in `scripts/species/overrides.json` with its reason; three birds whose card does not say which half it is get **no links at all** rather than a guess.
+  Wikipedia has mostly followed the splits, which is why those three get no Wikipedia link either.
 
 ### The search field sits inside the filter panel's header
 
-`mat-expansion-panel-header` in `search.component.html` holds the search field, its clear button and, from 600px up, the count chips. The header is a button: it opens or closes the panel on a click and on **every Enter and Space keydown that reaches it**, its own or one from anything inside it, and it cancels the key as it does, so the control the key was meant for never acts on it. That is how a visitor who typed a name and pressed Enter got the filters opened over the result, and why the clear button could not be pressed from the keyboard at all (it opened the panel and cleared nothing).
+`mat-expansion-panel-header` in `search.component.html` holds the search field, its clear button and, from 600px up, the count chips.
+The header is a button:
+it opens or closes the panel on a click and on **every Enter and Space keydown that reaches it**,
+its own or one from anything inside it,
+and it cancels the key as it does,
+so the control the key was meant for never acts on it.
+That is how a visitor who typed a name and pressed Enter got the filters opened over the result,
+and why the clear button could not be pressed from the keyboard at all (it opened the panel and cleared nothing).
 
-So nothing inside the header may let its clicks or those two keys through. The keys stop at `mat-panel-title` (`onKeyDown`), for everything in it at once: a key comes from the control that has the focus, never from the header's empty space. Clicks cannot be stopped there, because a click on that empty space is how the panel is opened, so each control stops its own: the field's `mat-form-field` in the template, the count chips in `StatsComponent`. The chips cannot take the keyboard focus; a click on one leaves the focus on the header, as a click on the header does. So an Enter or Space pressed after a click on a chip still opens the panel, as it always did; that goes away only when the chips become controls of their own, which take the focus themselves. **A control added to the header has to go inside the title and stop its own clicks**, or it will open the panel.
+So nothing inside the header may let its clicks or those two keys through.
+The keys stop at `mat-panel-title` (`onKeyDown`), for everything in it at once: a key comes from the control that has the focus, never from the header's empty space.
+Clicks cannot be stopped there,
+because a click on that empty space is how the panel is opened,
+so each control stops its own:
+the field's `mat-form-field` in the template,
+the count chips in `StatsComponent`.
+The chips cannot take the keyboard focus; a click on one leaves the focus on the header, as a click on the header does.
+So an Enter or Space pressed after a click on a chip still opens the panel, as it always did; that goes away only when the chips become controls of their own, which take the focus themselves.
+**A control added to the header has to go inside the title and stop its own clicks**, or it will open the panel.
 
-Enter in the field does nothing on a desktop, because the list already follows the typing. Where the main pointer is a finger (`(pointer: coarse)`) the field also gives up the focus, which is what puts an on-screen keyboard away so that the list shows. A tablet with a hardware keyboard and no mouse is such a device too, by what that media query means (tried in a desktop browser set to a touch screen, not on a tablet): there Enter takes the focus out of the field as well, and a tap, or Shift+Tab and then Tab, brings it back. Only the plain Enter does this, the one the header used to act on: Enter with Shift, Ctrl, Alt or Meta held does nothing, as before, and an Enter that belongs to an input method (`isComposing`, or `keyCode` 229) is left alone, because it picks a candidate. `search.component.spec.ts` and `e2e/enter-in-search.spec.ts` hold all of this, the header's own Enter, Space and click included. A headless browser has no on-screen keyboard, so the tests see the focus go, not the keyboard. Not checked on a phone: whether Android marks its keyboard's Enter as composing while the word just typed is still underlined. If it does, the field keeps the focus there and the keyboard stays up, and the `isComposing` half of that test is the place to look.
+Enter in the field does nothing on a desktop, because the list already follows the typing.
+Where the main pointer is a finger (`(pointer: coarse)`) the field also gives up the focus, which is what puts an on-screen keyboard away so that the list shows.
+A tablet with a hardware keyboard and no mouse is such a device too,
+by what that media query means (tried in a desktop browser set to a touch screen, not on a tablet):
+there Enter takes the focus out of the field as well,
+and a tap,
+or Shift+Tab and then Tab,
+brings it back.
+Only the plain Enter does this,
+the one the header used to act on:
+Enter with Shift,
+Ctrl,
+Alt or Meta held does nothing,
+as before,
+and an Enter that belongs to an input method (`isComposing`, or `keyCode` 229) is left alone,
+because it picks a candidate.
+`search.component.spec.ts` and `e2e/enter-in-search.spec.ts` hold all of this, the header's own Enter, Space and click included.
+A headless browser has no on-screen keyboard, so the tests see the focus go, not the keyboard.
+Not checked on a phone: whether Android marks its keyboard's Enter as composing while the word just typed is still underlined.
+If it does, the field keeps the focus there and the keyboard stays up, and the `isComposing` half of that test is the place to look.
 
-The nesting itself, a text field inside a button, is still there. Taking the field out of the header is a visible change of its own.
+The nesting itself, a text field inside a button, is still there.
+Taking the field out of the header is a visible change of its own.
 
 ### Cookies, consent, and preferences
 
-`CookiesService.setCookie` is a no-op until the cookie banner has been answered, either way: `hasConsent()` is true for a `consent` cookie of `granted`, `denied`, or the old banner's `1`. Preferences persisted as cookies: `language`, `assetPack`, and `expansion.<core|european|oceania|asia|americas|promoAsia|promoCA|promoEurope|promoNZ|promoUK|promoUS>` (`'0'` means off; *absent* means on, hence the `!== '0'` checks). Initial state is read from cookies in two places — `initialState` in the reducer and `ViewAddressService.home`, which `AppEffects` and the `SearchComponent` constructor both go through (see "View in the address") — keep them in sync when adding a preference.
+`CookiesService.setCookie` is a no-op until the cookie banner has been answered, either way: `hasConsent()` is true for a `consent` cookie of `granted`, `denied`, or the old banner's `1`.
+Preferences persisted as cookies:
+`language`,
+`assetPack`,
+and `expansion.<core|european|oceania|asia|americas|promoAsia|promoCA|promoEurope|promoNZ|promoUK|promoUS>` (`'0'` means off; *absent* means on, hence the `!== '0'` checks).
+Initial state is read from cookies in two places — `initialState` in the reducer and `ViewAddressService.home`,
+which `AppEffects` and the `SearchComponent` constructor both go through (see "View in the address") — keep them in sync when adding a preference.
 
-Google Analytics is not in `index.html`. [src/app/analytics.service.ts](src/app/analytics.service.ts) owns it and the decision: until `consent=granted` it requests nothing from Google and pushes nothing to `dataLayer`, and on accept it loads the GA4 id `G-G2MRDF5R18` with the standard gtag snippet. The things worth knowing before touching it:
+Google Analytics is not in `index.html`.
+[src/app/analytics.service.ts](src/app/analytics.service.ts) owns it and the decision:
+until `consent=granted` it requests nothing from Google and pushes nothing to `dataLayer`,
+and on accept it loads the GA4 id `G-G2MRDF5R18` with the standard gtag snippet.
+The things worth knowing before touching it:
 
-- **`consent=1` is not a yes.** It is what the old one-button "I understand" banner stored, which offered no way to decline, so those visitors are asked once more; it still counts as an answer for saving preferences. The choice is written on the base path (`/wingsearch/`), not the page's directory — the old cookie, written without a path, could land on `/wingsearch/card`, so `getCookies` returns every copy and the reader prefers a `granted`/`denied` one.
-- **gtag commands must be pushed as an `arguments` object.** gtag.js runs a `dataLayer` entry as a command only if it is one; a plain array is read as a call to a method named by its first element and dropped silently. The Angular 22 upgrade turned it into a rest-parameter array and every engagement event was lost until this was found. A spec pins it.
-- **Specs must never load the real script.** It is appended through the `GTAG_LOADER` token, which specs replace with a spy; the real one would make the test browser fetch gtag.js from Google.
-- **The banner is part of the page, not a layer over it.** It used to be `position: fixed` in the bottom corner, where on a first visit it lay over the bottom of the open filter panel (on a phone, over the language and expansion choices, the packs and Reset) and took the taps meant for them. On a first visit it is now rendered in the flow under `app-search` (on a wide screen pulled up into the closed panel's empty 300px bottom margin with a `:has()` rule, so cards still show on the first screen). Reopened from the footer's Cookie settings it floats in the corner as before: in the flow it would sit under the footer, which the infinite scroll keeps pushing below the screen. `e2e/consent-placement.spec.ts` hit-tests the centre of every panel control at 1280, 390 and 320 px wide, checks a card is on the first screen, and reopens the banner at the end of the full list; floating the first-visit banner again turns it red.
-- `TranslatePipe` keeps its lookup in a signal. The banner is usually on screen before the language file arrives and calls `transform()` from a method, so a plain field left it in English.
+- **`consent=1` is not a yes.**
+  It is what the old one-button "I understand" banner stored, which offered no way to decline, so those visitors are asked once more; it still counts as an answer for saving preferences.
+  The choice is written on the base path (`/wingsearch/`),
+  not the page's directory — the old cookie,
+  written without a path,
+  could land on `/wingsearch/card`,
+  so `getCookies` returns every copy and the reader prefers a `granted`/`denied` one.
+- **gtag commands must be pushed as an `arguments` object.** gtag.js runs a `dataLayer` entry as a command only if it is one;
+  a plain array is read as a call to a method named by its first element and dropped silently.
+  The Angular 22 upgrade turned it into a rest-parameter array and every engagement event was lost until this was found.
+  A spec pins it.
+- **Specs must never load the real script.**
+  It is appended through the `GTAG_LOADER` token, which specs replace with a spy; the real one would make the test browser fetch gtag.js from Google.
+- **The banner is part of the page, not a layer over it.**
+  It used to be `position: fixed` in the bottom corner,
+  where on a first visit it lay over the bottom of the open filter panel (on a phone, over the language and expansion choices, the packs and Reset) and took the taps meant for them.
+  On a first visit it is now rendered in the flow under `app-search` (on a wide screen pulled up into the closed panel's empty 300px bottom margin with a `:has()` rule,
+  so cards still show on the first screen).
+  Reopened from the footer's Cookie settings it floats in the corner as before: in the flow it would sit under the footer, which the infinite scroll keeps pushing below the screen.
+  `e2e/consent-placement.spec.ts` hit-tests the centre of every panel control at 1280,
+  390 and 320 px wide,
+  checks a card is on the first screen,
+  and reopens the banner at the end of the full list;
+  floating the first-visit banner again turns it red.
+- `TranslatePipe` keeps its lookup in a signal.
+  The banner is usually on screen before the language file arrives and calls `transform()` from a method, so a plain field left it in English.
 
 ### Cards size their own typography with container queries
 
-The three card components (`bird-card`, `hummingbird-card`, `bonus-card`) used to be handed a `cardHeight$` measured in JavaScript: `DisplayComponent` read `offsetHeight` off a `#cardElement` in `ngAfterViewInit`, each detail dialog computed one from `window.innerWidth`, the template held the whole card behind `@if (cardHeight$ | async; as cardHeight)`, and every font size was an inline `cardHeight * k`. All of that is gone. `.content-wrapper` is now a `container-type: size` container and each of those lengths is the same number in `cqh` — `cardHeight * 0.042` is `4.2cqh`, because `cqh` is 1% of the container's height and that height is exactly what `cardHeight` measured.
+The three card components (`bird-card`, `hummingbird-card`, `bonus-card`) used to be handed a `cardHeight$` measured in JavaScript:
+`DisplayComponent` read `offsetHeight` off a `#cardElement` in `ngAfterViewInit`,
+each detail dialog computed one from `window.innerWidth`,
+the template held the whole card behind `@if (cardHeight$ | async; as cardHeight)`,
+and every font size was an inline `cardHeight * k`.
+All of that is gone.
+`.content-wrapper` is now a `container-type: size` container and each of those lengths is the same number in `cqh` — `cardHeight * 0.042` is `4.2cqh`,
+because `cqh` is 1% of the container's height and that height is exactly what `cardHeight` measured.
 
 Three things make it work, and each is load-bearing:
 
-- **`size`, not `inline-size`.** `cqw` would need one aspect ratio, and there isn't one: the grid fixes cards at 28:43 (1.5357) while the detail dialogs use `35vw * 1.56`. Converting through `cqw` would shift one context by 1.5%. `cqh` needs no ratio at all.
-- **`:host { display: block; height: 100% }`.** A component host is `display: inline` by default, so a child's `height: 100%` cannot resolve — this is what the inline `height.px` was standing in for. `container-type: size` is only legal because the height comes from the host filling a parent the grid, the dialog, or the carousel has already sized; it must never depend on the contents.
-- **`flex-shrink: 0` on anything wrapping a size container.** `container-type: size` implies `contain: size`, and a size container reports no content-based minimum, so a flex item around one becomes freely shrinkable. This silently collapsed the bonus-card carousel (240px → 204px) until the three `.bonus-card-wrapper` rules said so explicitly.
+- **`size`, not `inline-size`.**
+  `cqw` would need one aspect ratio, and there isn't one: the grid fixes cards at 28:43 (1.5357) while the detail dialogs use `35vw * 1.56`.
+  Converting through `cqw` would shift one context by 1.5%.
+  `cqh` needs no ratio at all.
+- **`:host { display: block; height: 100% }`.**
+  A component host is `display: inline` by default, so a child's `height: 100%` cannot resolve — this is what the inline `height.px` was standing in for.
+  `container-type: size` is only legal because the height comes from the host filling a parent the grid, the dialog, or the carousel has already sized; it must never depend on the contents.
+- **`flex-shrink: 0` on anything wrapping a size container.**
+  `container-type: size` implies `contain: size`, and a size container reports no content-based minimum, so a flex item around one becomes freely shrinkable.
+  This silently collapsed the bonus-card carousel (240px → 204px) until the three `.bonus-card-wrapper` rules said so explicitly.
 
-Percentage *heights* inside a card want one definite parent, not a chain. `.footer-right`'s expansion badge was a `height: 40%` on the `<img>`, resolved against a `<picture>` whose own height was definite only by stretching as a flex item — and per the report in issue #103, Safari 26.2 stopped honouring that second level, so the img fell back to its 256×256 intrinsic size and crushed the flavor text beside it. The badge is sized on the `<picture>` now (`height: 40%; aspect-ratio: 1/1`, exact because all 15 `assets/icons/png/expansion-indicators/*.webp` are square) with the img a plain `height: 100%` of a box that is sized outright. Both are `display: block`: an `<img>` left inline sits on the strut baseline, so it overflows the box that sizes it by an amount that tracks the card's font size rather than the badge, which is why the same badge used to sit 1.6px into a 56px dialog footer and 8px into a 30px grid footer. Anything else in a card that reads a percentage of its parent's height is worth checking against the same two rules.
+Percentage *heights* inside a card want one definite parent, not a chain.
+`.footer-right`'s expansion badge was a `height: 40%` on the `<img>`,
+resolved against a `<picture>` whose own height was definite only by stretching as a flex item — and per the report in issue #103,
+Safari 26.2 stopped honouring that second level,
+so the img fell back to its 256×256 intrinsic size and crushed the flavor text beside it.
+The badge is sized on the `<picture>` now (`height: 40%; aspect-ratio: 1/1`,
+exact because all 15 `assets/icons/png/expansion-indicators/*.webp` are square) with the img a plain `height: 100%` of a box that is sized outright.
+Both are `display: block`:
+an `<img>` left inline sits on the strut baseline,
+so it overflows the box that sizes it by an amount that tracks the card's font size rather than the badge,
+which is why the same badge used to sit 1.6px into a 56px dialog footer and 8px into a 30px grid footer.
+Anything else in a card that reads a percentage of its parent's height is worth checking against the same two rules.
 
-`FitTextDirective` lost its `maxFontSize` input. It now clears its own inline size, reads the ceiling back from `getComputedStyle().fontSize` (already resolved from `cqh`), and binary-searches down from there only if the text overflows — if the stylesheet's size fits, the `cqh` value is left in place and keeps tracking the card by itself. It refits from a `ResizeObserver` on its **parent**, watching `contentRect.width`: shrinking text can change the element's own box but never the parent's width, so the observer cannot feed itself. The bucketed ceilings that do come from TypeScript (`powerFontSize`, `flavorFontSize`, `descriptionFontSize`) are bound as CSS custom properties, not `font-size`, so the directive can own `el.style.fontSize` without change detection clobbering the fit.
+`FitTextDirective` lost its `maxFontSize` input.
+It now clears its own inline size,
+reads the ceiling back from `getComputedStyle().fontSize` (already resolved from `cqh`),
+and binary-searches down from there only if the text overflows — if the stylesheet's size fits,
+the `cqh` value is left in place and keeps tracking the card by itself.
+It refits from a `ResizeObserver` on its **parent**, watching `contentRect.width`: shrinking text can change the element's own box but never the parent's width, so the observer cannot feed itself.
+The bucketed ceilings that do come from TypeScript (`powerFontSize`, `flavorFontSize`, `descriptionFontSize`) are bound as CSS custom properties,
+not `font-size`,
+so the directive can own `el.style.fontSize` without change detection clobbering the fit.
 
-What "fits" means is the part that bit. It used to be `scrollHeight <= clientHeight`, and that is wrong twice over. Scrollable overflow includes each glyph's whole ascent and descent, which in Jost and Open Sans is taller than the `font-size + 1px` lines used here, so with Jost loaded the bonus cards' explanation and percentage failed at every size and ended at 7px. Which size a card got then depended on whether the font had arrived before the fit ran: on master, the same Anatomist dialog was 17/21px on a first visit and 17/7px from the grid. And it misses overflow at the *top* of a box that centres its content (the bonus title, the bird power row), so text there could spill over the box above. A text now fits when (1) its box with `height` and `max-height` lifted is no taller than the box with them, which compares line boxes and nothing else; (2) it is no wider than its box; and (3) its box ends inside its parent, because a bonus card's percentage has no height of its own, only the room the scoring lines leave on the card. On top of the width observer it refits when `document.fonts` reports `loadingdone` and when an `<img>` inside its parent loads (an icon has no size until then, and the scoring lines' feathers arriving late pushed the percentage off the card), at most once per frame. [e2e/fit-text.spec.ts](e2e/fit-text.spec.ts) opens five bonus cards on a first visit, after a reload and from the grid and requires the same sizes each time, every line inside its box by rectangles, and nothing shrunk more than needed. Range rectangles and line counting were tried as the measure and are wrong on the scoring lines (icons, mixed line heights); a slack on `scrollHeight` depends on the font.
+What "fits" means is the part that bit.
+It used to be `scrollHeight <= clientHeight`, and that is wrong twice over.
+Scrollable overflow includes each glyph's whole ascent and descent,
+which in Jost and Open Sans is taller than the `font-size + 1px` lines used here,
+so with Jost loaded the bonus cards' explanation and percentage failed at every size and ended at 7px.
+Which size a card got then depended on whether the font had arrived before the fit ran: on master, the same Anatomist dialog was 17/21px on a first visit and 17/7px from the grid.
+And it misses overflow at the *top* of a box that centres its content (the bonus title, the bird power row), so text there could spill over the box above.
+A text now fits when (1) its box with `height` and `max-height` lifted is no taller than the box with them,
+which compares line boxes and nothing else;
+(2) it is no wider than its box;
+and (3) its box ends inside its parent,
+because a bonus card's percentage has no height of its own,
+only the room the scoring lines leave on the card.
+On top of the width observer it refits when `document.fonts` reports `loadingdone` and when an `<img>` inside its parent loads (an icon has no size until then,
+and the scoring lines' feathers arriving late pushed the percentage off the card),
+at most once per frame.
+[e2e/fit-text.spec.ts](e2e/fit-text.spec.ts) opens five bonus cards on a first visit,
+after a reload and from the grid and requires the same sizes each time,
+every line inside its box by rectangles,
+and nothing shrunk more than needed.
+Range rectangles and line counting were tried as the measure and are wrong on the scoring lines (icons, mixed line heights); a slack on `scrollHeight` depends on the font.
 
-The detail views are off measured heights too. In the bonus card's dialog the card wrapper's radius is `clamp(9.75px, 1.365vw, 15.6px)` (2.5% of a card that is `35vw * 1.56` clamped the way its width is; `3.12vw` on mobile, where the card is `80vw * 1.56`), and the carousel item is `30vw` tall with a `0.75vw` radius — `window.innerWidth / 5 * 1.50` written in CSS. On a bird's page the card is as wide as its column and `aspect-ratio: 400 / 624`, the shape it had in the dialog, with a radius of `3.9% / 2.5%`. **Nothing in the app measures a card's size in JavaScript any more.** That conversion needed one behavioural fix: `.card-content` is the only shrinkable item in a `mat-card` that is `display: flex; flex-direction: column` with `max-height: 90vh`, so a bird with a long appendix squashed the card itself to its `min-height` floor (400×624 → 400×390, aspect 1.03 instead of 1.56) instead of scrolling the panel. `flex-shrink: 0` restores the aspect ratio and makes the height a pure function of the viewport; the panel scrolls, which is what its `overflow-y: auto` was always for. The page keeps the `flex-shrink: 0` on its card for the same reason.
+The detail views are off measured heights too.
+In the bonus card's dialog the card wrapper's radius is `clamp(9.75px, 1.365vw, 15.6px)` (2.5% of a card that is `35vw * 1.56` clamped the way its width is;
+`3.12vw` on mobile,
+where the card is `80vw * 1.56`),
+and the carousel item is `30vw` tall with a `0.75vw` radius — `window.innerWidth / 5 * 1.50` written in CSS.
+On a bird's page the card is as wide as its column and `aspect-ratio: 400 / 624`, the shape it had in the dialog, with a radius of `3.9% / 2.5%`.
+**Nothing in the app measures a card's size in JavaScript any more.**
+That conversion needed one behavioural fix:
+`.card-content` is the only shrinkable item in a `mat-card` that is `display: flex; flex-direction: column` with `max-height: 90vh`,
+so a bird with a long appendix squashed the card itself to its `min-height` floor (400×624 → 400×390, aspect 1.03 instead of 1.56) instead of scrolling the panel.
+`flex-shrink: 0` restores the aspect ratio and makes the height a pure function of the viewport; the panel scrolls, which is what its `overflow-y: auto` was always for.
+The page keeps the `flex-shrink: 0` on its card for the same reason.
 
-The grid is plain CSS grid for the same reason. `mat-grid-list` positioned every tile from JavaScript — `ngAfterContentChecked` ran `_layoutTiles()` over the whole tile list on every change detection pass — so scrolling the full 808-card result in re-measured 808 tiles per pass. `.card-grid` is `display: grid` with `gap: 16px` and a `repeat(n, minmax(0, 1fr))` per breakpoint, the breakpoints being exactly `min(floor(innerWidth / 165), 6)` (a media query and `window.innerWidth` both measure the viewport including its scrollbar, so the column counts are unchanged). `.card-tile` is `aspect-ratio: 28 / 43`, which is 2.1% shorter than `rowHeight="28:43"` actually produced: Material derived the height from the un-guttered column width and then subtracted the gutter share, so a 218.33px-wide tile came out 342.44px instead of 335.29px. Note the 165px in those breakpoints is not a real minimum — the formula ignores the gaps, so crossing 990px *shrinks* the cards, from 183px at 5 columns to 150px at 6. That quirk is preserved, not fixed.
+The grid is plain CSS grid for the same reason.
+`mat-grid-list` positioned every tile from JavaScript — `ngAfterContentChecked` ran `_layoutTiles()` over the whole tile list on every change detection pass — so scrolling the full 808-card result in re-measured 808 tiles per pass.
+`.card-grid` is `display: grid` with `gap: 16px` and a `repeat(n, minmax(0, 1fr))` per breakpoint,
+the breakpoints being exactly `min(floor(innerWidth / 165), 6)` (a media query and `window.innerWidth` both measure the viewport including its scrollbar, so the column counts are unchanged).
+`.card-tile` is `aspect-ratio: 28 / 43`,
+which is 2.1% shorter than `rowHeight="28:43"` actually produced:
+Material derived the height from the un-guttered column width and then subtracted the gutter share,
+so a 218.33px-wide tile came out 342.44px instead of 335.29px.
+Note the 165px in those breakpoints is not a real minimum — the formula ignores the gaps, so crossing 990px *shrinks* the cards, from 183px at 5 columns to 150px at 6.
+That quirk is preserved, not fixed.
 
-One caveat on comparisons: the old measured heights were integer `offsetHeight`, so the new fractional values differ by a fraction of a pixel (289 → 12.138px before, 289.297 → 12.1505px now; a radius of 10.925px where 436.8px × 0.025 is 10.92px). Screenshot diffs against a pre-container-query build show sub-pixel antialiasing, not a regression.
+One caveat on comparisons:
+the old measured heights were integer `offsetHeight`,
+so the new fractional values differ by a fraction of a pixel (289 → 12.138px before, 289.297 → 12.1505px now; a radius of 10.925px where 436.8px × 0.025 is 10.92px).
+Screenshot diffs against a pre-container-query build show sub-pixel antialiasing, not a regression.
 
 ### The app serves WebP only
 
-Every image the app requests is a `.webp`. There are no `<source>` fallbacks and no `.no-webpalpha` rules left; the `<picture>` elements that remain are wrappers kept because their classes (`.icon-picture`, `.egg`, `.nest`, `.habitat-wrapper`) are what the SCSS styles. The justification is not "WebP is popular enough" but that Angular 22 compiles this app for `baseline widely available on 2026-05-07` — minimum Chrome 119, Firefox 119, Safari 17, iOS 17 — and **no browser in that set lacks WebP** (Safari gained it in 14, in 2020). A raster fallback could only ever be reached by a browser that cannot execute the bundle.
+Every image the app requests is a `.webp`.
+There are no `<source>` fallbacks and no `.no-webpalpha` rules left;
+the `<picture>` elements that remain are wrappers kept because their classes (`.icon-picture`, `.egg`, `.nest`, `.habitat-wrapper`) are what the SCSS styles.
+The justification is not "WebP is popular enough" but that Angular 22 compiles this app for `baseline widely available on 2026-05-07` — minimum Chrome 119,
+Firefox 119,
+Safari 17,
+iOS 17 — and **no browser in that set lacks WebP** (Safari gained it in 14, in 2020).
+A raster fallback could only ever be reached by a browser that cannot execute the bundle.
 
-Consequently `angular.json` ships **no `.png`/`.jpg` at all** except an explicit allowlist: `icons/pwa/[0-9]*.png` (the manifest and `apple-touch-icon` want PNG) and `ogimage.jpg` (social crawlers are not browsers and do not all read WebP). So:
+Consequently `angular.json` ships **no `.png`/`.jpg` at all** except an explicit allowlist:
+`icons/pwa/[0-9]*.png` (the manifest and `apple-touch-icon` want PNG) and `ogimage.jpg` (social crawlers are not browsers and do not all read WebP).
+So:
 
-- **Adding a raster image and referencing it from a template will 404.** Convert to WebP (`scripts/images/webp.sh`), or add it to the allowlist if some non-browser consumer truly needs it.
-- The `.png`/`.jpg` files still in `src/assets` are kept deliberately as the lossless masters the WebP was derived from (card art WebP is lossy VP8). They are simply not shipped. Deleting them would gain nothing — git history holds the blobs either way, so a clone is no smaller — and would lose the ability to re-encode.
+- **Adding a raster image and referencing it from a template will 404.**
+  Convert to WebP (`scripts/images/webp.sh`), or add it to the allowlist if some non-browser consumer truly needs it.
+- The `.png`/`.jpg` files still in `src/assets` are kept deliberately as the lossless masters the WebP was derived from (card art WebP is lossy VP8).
+  They are simply not shipped.
+  Deleting them would gain nothing — git history holds the blobs either way, so a clone is no smaller — and would lose the ability to re-encode.
 
-This took `dist/wingsearch` from 97M to 26M and `ngsw.json` from 324 kB to 205 kB. It did **not** make the page lighter for current visitors: `<picture>` was already handing them the WebP, and the `.no-webpalpha` CSS fallbacks had been dead since `8d16d71 Remove Modernizr` deleted the only thing that set that class. The one real download saved is the bonus-card expansion indicators, which had no WebP variant in the SCSS at all.
+This took `dist/wingsearch` from 97M to 26M and `ngsw.json` from 324 kB to 205 kB.
+It did **not** make the page lighter for current visitors:
+`<picture>` was already handing them the WebP,
+and the `.no-webpalpha` CSS fallbacks had been dead since `8d16d71 Remove Modernizr` deleted the only thing that set that class.
+The one real download saved is the bonus-card expansion indicators, which had no WebP variant in the SCSS at all.
 
 ### Raster sizes are capped to what the layout actually paints
 
-No icon is drawn larger than about 60 CSS px: `.icon-image` is `1em` (`1.5em` in a few places), `.pack-image` is 30px, `.power-image` 80px, and `.wingspan-icon` is `15cqw` of a card that is never wider than 400px (`.card-wrapper` in the detail dialogs). Several masters were nonetheless 1000px+, which cost bytes on the wire and ~50× the decoded bitmap in memory with 18 cards on screen.
+No icon is drawn larger than about 60 CSS px:
+`.icon-image` is `1em` (`1.5em` in a few places),
+`.pack-image` is 30px,
+`.power-image` 80px,
+and `.wingspan-icon` is `15cqw` of a card that is never wider than 400px (`.card-wrapper` in the detail dialogs).
+Several masters were nonetheless 1000px+, which cost bytes on the wire and ~50× the decoded bitmap in memory with 18 cards on screen.
 
-`scripts/images/cap-icon-size.sh` re-encodes any icon over **256px on its longest edge** from its PNG master at that cap — 1.4× headroom over the worst case (wingspan at DPR 3) and 3×+ over everything else. It only rewrites files that exceed the cap *and* actually get smaller (`none.webp` is 267×101, and re-encoding it grows the file), so re-running it is a no-op and the diff stays reviewable. Verified indistinguishable from the originals at 60 px / DPR 3.
+`scripts/images/cap-icon-size.sh` re-encodes any icon over **256px on its longest edge** from its PNG master at that cap — 1.4× headroom over the worst case (wingspan at DPR 3) and 3×+ over everything else.
+It only rewrites files that exceed the cap *and* actually get smaller (`none.webp` is 267×101, and re-encoding it grows the file), so re-running it is a no-op and the diff stays reviewable.
+Verified indistinguishable from the originals at 60 px / DPR 3.
 
-The footer illustration is the same rule for a non-icon: it is `max-width: 400px`, so it ships as `tit-400.webp` and `tit-800.webp` behind a `srcset`/`sizes="400px"` rather than the 1964px master (137 kB → 18 kB at DPR 1), and it is `loading="lazy"` because nothing sees it without scrolling.
+The footer illustration is the same rule for a non-icon:
+it is `max-width: 400px`,
+so it ships as `tit-400.webp` and `tit-800.webp` behind a `srcset`/`sizes="400px"` rather than the 1964px master (137 kB → 18 kB at DPR 1),
+and it is `loading="lazy"` because nothing sees it without scrolling.
 
 ### Two asset pipelines: `assets/` and `media/`
 
-Every file has exactly one URL, and which one depends on who references it. This is not a style preference — get it wrong and the same bytes are downloaded twice.
+Every file has exactly one URL, and which one depends on who references it.
+This is not a style preference — get it wrong and the same bytes are downloaded twice.
 
-- **Referenced from a template or from TypeScript** → it is served from `assets/…`, copied there wholesale by the `assets` entry in `angular.json`, and resolved at runtime against `<base href="/wingsearch/">`.
-- **Referenced from a stylesheet `url()`** → the builder rebases it and emits it to `media/<name>` instead. `assets/` and `media/` are then two URLs, two cache entries, two downloads.
+- **Referenced from a template or from TypeScript** → it is served from `assets/…`,
+  copied there wholesale by the `assets` entry in `angular.json`,
+  and resolved at runtime against `<base href="/wingsearch/">`.
+- **Referenced from a stylesheet `url()`** → the builder rebases it and emits it to `media/<name>` instead.
+  `assets/` and `media/` are then two URLs, two cache entries, two downloads.
 
-So a file needed by *both* a stylesheet and a template must not be named in a `url()`. The bonus card's expansion indicator is the worked example: `bonus-card.component.scss` keeps the `background-size`/`background-position` but the url itself is bound from the component (`expansionIndicator`), because bird cards already fetch those five files via `<img src="assets/icons/png/expansion-indicators/<set>.webp">`. A style-attribute `url()` resolves against the document base URL, so the bound form picks up `<base href>` exactly as an `<img src>` does.
+So a file needed by *both* a stylesheet and a template must not be named in a `url()`.
+The bonus card's expansion indicator is the worked example:
+`bonus-card.component.scss` keeps the `background-size`/`background-position` but the url itself is bound from the component (`expansionIndicator`),
+because bird cards already fetch those five files via `<img src="assets/icons/png/expansion-indicators/<set>.webp">`.
+A style-attribute `url()` resolves against the document base URL, so the bound form picks up `<base href>` exactly as an `<img src>` does.
 
 Two consequences that have already bitten once each:
 
-- **Never prefetch or preload a stylesheet-owned asset by its `assets/` path.** `index.html` used to `<link rel="prefetch">` all three fonts from `assets/fonts/`, which warmed a URL `@font-face` never requests — Cardenio and ThirstyRough were downloaded twice and SiliciBold (307 kB) downloaded once for nothing, ~490 kB wasted on every first visit. The fonts are consequently *excluded* from the wholesale asset copy (`"ignore": [… "fonts/**"]`): `@font-face` is their only possible consumer, so shipping a second copy can only invite the same mistake back. The one thing of that folder that is copied is the licence texts (`fonts/*.txt`, its own entry in `angular.json`).
-- **`ngsw-config.json` must cover `/media/**` as well as `/assets/**`.** It didn't, so the service worker cached 824 kB of files the app never asks for while the fonts and backgrounds it does ask for stayed uncached — the PWA lost its title font and backgrounds offline.
+- **Never prefetch or preload a stylesheet-owned asset by its `assets/` path.**
+  `index.html` used to `<link rel="prefetch">` all three fonts from `assets/fonts/`,
+  which warmed a URL `@font-face` never requests — Cardenio and ThirstyRough were downloaded twice and SiliciBold (307 kB) downloaded once for nothing,
+  ~490 kB wasted on every first visit.
+  The fonts are consequently *excluded* from the wholesale asset copy (`"ignore": [… "fonts/**"]`):
+  `@font-face` is their only possible consumer,
+  so shipping a second copy can only invite the same mistake back.
+  The one thing of that folder that is copied is the licence texts (`fonts/*.txt`, its own entry in `angular.json`).
+- **`ngsw-config.json` must cover `/media/**` as well as `/assets/**`.**
+  It didn't, so the service worker cached 824 kB of files the app never asks for while the fonts and backgrounds it does ask for stayed uncached — the PWA lost its title font and backgrounds offline.
 
-`media/` holds 47 files, 990,328 bytes (measured on the build that first shipped the two `ukrainian` files of Jost): 37 fonts (722,064 bytes), which have no copy under `assets/` because of the exclusion above, and 10 pictures that only stylesheets reference (268,264 bytes). The pictures' `assets/` twins still ship, unrequested; that is ~270 kB of artifact and no download, and it is left alone on purpose, because excluding them would turn a future `<img src="assets/background.webp">` into a production 404.
+`media/` holds 47 files,
+990,328 bytes (measured on the build that first shipped the two `ukrainian` files of Jost):
+37 fonts (722,064 bytes),
+which have no copy under `assets/` because of the exclusion above,
+and 10 pictures that only stylesheets reference (268,264 bytes).
+The pictures' `assets/` twins still ship,
+unrequested;
+that is ~270 kB of artifact and no download,
+and it is left alone on purpose,
+because excluding them would turn a future `<img src="assets/background.webp">` into a production 404.
 
 ### Fonts are files of the site
 
-Every font the site shows is a file in [src/assets/fonts](src/assets/fonts/README.md), declared by an `@font-face` of the site's own. No page, and no build, asks another host for a font. Jost, Open Sans, Pangolin and Material Icons used to come from Google Fonts: the builder inlined Google's stylesheet at build time, so a visitor's browser went straight to Google's font host for the files, before the cookie banner had been answered. The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the site's own and are declared in `styles.scss` as before.
+Every font the site shows is a file in [src/assets/fonts](src/assets/fonts/README.md), declared by an `@font-face` of the site's own.
+No page, and no build, asks another host for a font.
+Jost,
+Open Sans,
+Pangolin and Material Icons used to come from Google Fonts:
+the builder inlined Google's stylesheet at build time,
+so a visitor's browser went straight to Google's font host for the files,
+before the cookie banner had been answered.
+The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the site's own and are declared in `styles.scss` as before.
 
-- **[src/_fonts.scss](src/_fonts.scss) is Google's stylesheet with the addresses changed**, plus two faces of the site's own (next point): the same 31 faces in the same order (Jost in 3 subsets × upright and italic, Open Sans in 10 × 2, Pangolin in 5), each with the `unicode-range` Google gave it, plus Material Icons and the `.material-icons` class `<mat-icon>` relies on. `styles.scss` pulls it in first, so the rules sit where Google's did in the built stylesheet. **Order matters**: where two ranges overlap the browser takes the face declared last, so do not sort the rules. The ranges are Google's, not the npm packages': for three subsets (latin-ext, math, symbols) the packages' own stylesheets are a few code points narrower.
-- **Jost has no `Є І Ї є і ї`, so the site adds them.** Jost 3.710 covers Russian but not the letters Ukrainian adds, and in Ukrainian text a browser took those six from a system font: letters of another shape and weight in the middle of words (Liberation Sans in the test browser). `jost-ukrainian-wght-normal.woff2` and `-italic.woff2` hold exactly those six, made from Jost's own glyphs by [scripts/fonts/jost-ukrainian.py](scripts/fonts/jost-ukrainian.py): `І і Ї ї` are its Latin `I i Ï ï` unchanged, and `Є є` are its `Э э` turned half a turn, bowl and bar together, in every master. **No outline is drawn anew** and no point is rounded: the script holds no outline of its own, it copies or turns outlines that are in Jost. Do not make them from `С с` plus the bar instead: that is the same letter only up to the regular weight. Above it Jost thins and opens the bowl of `Э` to make room for the bar, and `С` with that bar closes up (at weight 900 the bar is thicker than the opening it stands in). The site sets Jost at 300 and 400, so nothing on screen would show the difference, which is why `e2e/ukrainian-letters.spec.ts` compares each made letter with the letter of Jost it comes from at the lightest, the regular and the heaviest weight. The one addition is a kerning pair for `її` and `ЇЇ`, whose dots otherwise run together; `ії` is left as Jost spaces `i` and `ï`, which is enough at 300 and 400 and not from 600 up. They are declared as two more faces of Jost with a `unicode-range` of only those six code points, **before** the `cyrillic` faces, whose range also covers them: the later rule is asked first, so if a later Jost has the letters itself, the designer's own are drawn (and `test/jost-ukrainian.test.mjs` then says the two files can go). A range that narrow means no other language ever downloads them; `e2e/ukrainian-letters.spec.ts` checks both halves. It is a modified version of the font, which the OFL allows (Jost reserves no font name); the files are named "Jost Ukrainian Letters" inside and keep the copyright notice. Letters from two files are not kerned against each other, which costs `І і Ї ї` nothing (Jost has no pairs for `I i Ï ï`) and costs `Є є` the pairs Jost has for `С с`.
-- **The files come from npm packages** (`@fontsource-variable/jost`, `@fontsource-variable/open-sans`, `@fontsource/pangolin`, `material-icons`), copied into the repository rather than depended on, like the fonts that were already here. The README in that folder has, for every file, the designer, licence, package, version, the file's name in the package and its SHA-256, and the commands that reproduce all of them. Jost and Pangolin are the packages' files unchanged; nine of those eleven are files the site's pages asked Google for, and those nine are byte for byte what Google served. **Open Sans is not a package file**: the site sets it at width 75, the package has the whole width axis in one file, and Google serves a fixed instance, so the twenty files here are instances cut with `fonttools varLib.instancer` (`wdth=75 wght=400`). For the four of them the site's pages asked Google for, the outlines, metrics, character maps and hinting are byte for byte Google's.
-- **The icon font holds only the icons the site uses.** `material-icons.woff2` is not the package's file either. The package's file has 2,189 icons in 128,352 bytes, which was 40% of the font bytes of a first visit; [scripts/fonts/subset-material-icons.py](scripts/fonts/subset-material-icons.py) cuts it down to the icons named in `src/assets/fonts/material-icons.list` (six, 1,300 bytes), with their outlines and metrics copied as they are, so each is drawn exactly as before. A `<mat-icon>` names its icon in text and the font turns the name into the glyph, so **an icon that is not in the file does not fail loudly: the visitor sees letters and gaps where the icon should be.** To add an icon, add its name to the list and run the script on the package's file (the two commands are in that folder's README); it writes the font, and the font's SHA-256 and icon names into the README. `test/icon-font.test.mjs` fails when a template asks for a name that is not in the list, or takes the name at run time (which no check can follow: write each name in the template), when a listed icon is no longer used, and when the file does not hold exactly the list. It reads the text of a `<mat-icon>` (one that closes itself too), its `fontIcon`, and an element with a plain `class="material-icons"`; the font reached any other way (the class put on at run time, the family named in a style or in a stylesheet other than `_fonts.scss`) is reported as it stands. It cannot see a stylesheet giving an icon's element a `content`, a class name put together in code, or an icon a library draws in a template of its own: Angular Material's stepper does, and its icons would have to go into the list by hand. The font's address does not change with its content, so after a deploy that adds an icon a browser without the service worker can show the name in letters for up to the ten minutes Pages lets it keep the old file; the service worker fetches a changed file again. An `svgIcon` (the external-link arrow) is a picture of its own and has nothing to do with the font. The font is under the Apache License 2.0, which asks that a changed file says so: the README says it, and the file says it in its own name table, because the file is served without the README. `scripts/requirements.txt` pins fontTools and brotli so that the same list gives the same bytes; the script refuses other versions.
-- **`test/fonts.test.mjs` holds all of that in place**: a font file without a README row, a row whose SHA-256 does not match, a subset gone missing, a `unicode-range` that differs from Google's by one code point (its `RANGES` holds a count and a hash per subset), a `@font-face` or stylesheet on another host anywhere in `src`, a letter of one of the site's languages without a glyph, or a `first-screen-fonts` group that names a file no `@font-face` declares each fail `npm run test:data`. A gap would be pinned in its `NO_GLYPH`, not hidden; there is none now (Jost's own files have no `Є І Ї є і ї`, and the two `ukrainian` files supply them).
-- **A returning visitor without a connection.** Google's files used to survive in the browser's own cache for a year; the site's own files get ten minutes from GitHub Pages, so the service worker has to hold them, and two things see to that. (1) `ngsw-config.json` has a `first-screen-fonts` group, `prefetch`, placed before the lazy `/media/**` group, naming the seven fonts the first screen of the English home page loads (193 kB) and the one a card's dialog adds, Jost italic (31 kB). The worker fetches those itself with every version of the site. That is what a visitor who already has the worker needs: the first visit after a deploy still runs the old version while the worker downloads the new one, and the worker downloads only what its `prefetch` groups name, so without the group the next visit, if it was offline, had the new stylesheet and none of the fonts it asks for. A new visitor's browser already has the first seven in its cache when the worker installs, so those cost them nothing (measured: seven font files at the server, as without the group). The eighth is a download the worker adds to a first visit, so that a card opened without a connection has its notes in the site's face and not in the device's. `e2e/offline-fonts.spec.ts` fails if the first screen or the first card's dialog starts to load a font the group lacks, or the group names one they no longer load. (2) Every other font (the other italics, the subsets another language uses) is in the lazy group, which keeps a file only once a request for it has passed through the worker, and a first visit loads its fonts before the worker exists. So [src/app/offline-files.ts](src/app/offline-files.ts) asks for the loaded files again when the worker takes control (`controllerchange`), which costs no download: the answers come from the browser's cache and the worker keeps them. It collects them with a `PerformanceObserver`, not `performance.getEntriesByType('resource')`, because that list stops at 250 entries. The pictures are kept in the same two ways (see the next section). Putting every font in the `prefetch` group instead would have every visitor download every subset: 722 kB of fonts, where a first visit to the English home page uses 193 kB. What is left open: a visitor who already has the worker and reads the site in another language gets that language's subsets only on the first online visit that runs the new version.
-- **The licence texts are served with the fonts.** The Open Font License and the Apache License both ask that a copy of the licence goes wherever the font goes, and a visitor's browser is such a place, so `angular.json` copies `src/assets/fonts/*.txt` to `assets/fonts/` in the build (40 kB, six texts). Seven families and six texts: Cardenio Modern is CC BY 4.0, which asks for the credit and for the licence's text or its address, and the font file carries the credit and the address. Nothing on the page links to them; that would be a design decision. [tools/card-pages/font-licences.test.mjs](tools/card-pages/font-licences.test.mjs), part of `npm run test:pages`, checks on the build that every font file it serves has a row in the folder's README, that each family's text is there byte for byte, and that `assets/fonts/` holds nothing else. Every `.txt` in that folder is served, which is why the icon list beside the icon font is `material-icons.list`.
-- **Adding or updating a font**: put the file in `src/assets/fonts` with its licence text, add its README row (with its SHA-256, which the test compares with the file), and declare it in `_fonts.scss`. Never point a stylesheet at another host, and never let a script fetch font files from one; take them from a package.
+- **[src/_fonts.scss](src/_fonts.scss) is Google's stylesheet with the addresses changed**,
+  plus two faces of the site's own (next point):
+  the same 31 faces in the same order (Jost in 3 subsets × upright and italic, Open Sans in 10 × 2, Pangolin in 5),
+  each with the `unicode-range` Google gave it,
+  plus Material Icons and the `.material-icons` class `<mat-icon>` relies on.
+  `styles.scss` pulls it in first, so the rules sit where Google's did in the built stylesheet.
+  **Order matters**: where two ranges overlap the browser takes the face declared last, so do not sort the rules.
+  The ranges are Google's, not the npm packages': for three subsets (latin-ext, math, symbols) the packages' own stylesheets are a few code points narrower.
+- **Jost has no `Є І Ї є і ї`, so the site adds them.**
+  Jost 3.710 covers Russian but not the letters Ukrainian adds,
+  and in Ukrainian text a browser took those six from a system font:
+  letters of another shape and weight in the middle of words (Liberation Sans in the test browser).
+  `jost-ukrainian-wght-normal.woff2` and `-italic.woff2` hold exactly those six,
+  made from Jost's own glyphs by [scripts/fonts/jost-ukrainian.py](scripts/fonts/jost-ukrainian.py):
+  `І і Ї ї` are its Latin `I i Ï ï` unchanged,
+  and `Є є` are its `Э э` turned half a turn,
+  bowl and bar together,
+  in every master.
+  **No outline is drawn anew** and no point is rounded: the script holds no outline of its own, it copies or turns outlines that are in Jost.
+  Do not make them from `С с` plus the bar instead: that is the same letter only up to the regular weight.
+  Above it Jost thins and opens the bowl of `Э` to make room for the bar, and `С` with that bar closes up (at weight 900 the bar is thicker than the opening it stands in).
+  The site sets Jost at 300 and 400,
+  so nothing on screen would show the difference,
+  which is why `e2e/ukrainian-letters.spec.ts` compares each made letter with the letter of Jost it comes from at the lightest,
+  the regular and the heaviest weight.
+  The one addition is a kerning pair for `її` and `ЇЇ`, whose dots otherwise run together; `ії` is left as Jost spaces `i` and `ï`, which is enough at 300 and 400 and not from 600 up.
+  They are declared as two more faces of Jost with a `unicode-range` of only those six code points,
+  **before** the `cyrillic` faces,
+  whose range also covers them:
+  the later rule is asked first,
+  so if a later Jost has the letters itself,
+  the designer's own are drawn (and `test/jost-ukrainian.test.mjs` then says the two files can go).
+  A range that narrow means no other language ever downloads them; `e2e/ukrainian-letters.spec.ts` checks both halves.
+  It is a modified version of the font, which the OFL allows (Jost reserves no font name); the files are named "Jost Ukrainian Letters" inside and keep the copyright notice.
+  Letters from two files are not kerned against each other, which costs `І і Ї ї` nothing (Jost has no pairs for `I i Ï ï`) and costs `Є є` the pairs Jost has for `С с`.
+- **The files come from npm packages** (`@fontsource-variable/jost`, `@fontsource-variable/open-sans`, `@fontsource/pangolin`, `material-icons`),
+  copied into the repository rather than depended on,
+  like the fonts that were already here.
+  The README in that folder has, for every file, the designer, licence, package, version, the file's name in the package and its SHA-256, and the commands that reproduce all of them.
+  Jost and Pangolin are the packages' files unchanged; nine of those eleven are files the site's pages asked Google for, and those nine are byte for byte what Google served.
+  **Open Sans is not a package file**:
+  the site sets it at width 75,
+  the package has the whole width axis in one file,
+  and Google serves a fixed instance,
+  so the twenty files here are instances cut with `fonttools varLib.instancer` (`wdth=75 wght=400`).
+  For the four of them the site's pages asked Google for, the outlines, metrics, character maps and hinting are byte for byte Google's.
+- **The icon font holds only the icons the site uses.**
+  `material-icons.woff2` is not the package's file either.
+  The package's file has 2,189 icons in 128,352 bytes,
+  which was 40% of the font bytes of a first visit;
+  [scripts/fonts/subset-material-icons.py](scripts/fonts/subset-material-icons.py) cuts it down to the icons named in `src/assets/fonts/material-icons.list` (six, 1,300 bytes),
+  with their outlines and metrics copied as they are,
+  so each is drawn exactly as before.
+  A `<mat-icon>` names its icon in text and the font turns the name into the glyph,
+  so **an icon that is not in the file does not fail loudly:
+  the visitor sees letters and gaps where the icon should be.**
+  To add an icon,
+  add its name to the list and run the script on the package's file (the two commands are in that folder's README);
+  it writes the font,
+  and the font's SHA-256 and icon names into the README.
+  `test/icon-font.test.mjs` fails when a template asks for a name that is not in the list,
+  or takes the name at run time (which no check can follow: write each name in the template),
+  when a listed icon is no longer used,
+  and when the file does not hold exactly the list.
+  It reads the text of a `<mat-icon>` (one that closes itself too),
+  its `fontIcon`,
+  and an element with a plain `class="material-icons"`;
+  the font reached any other way (the class put on at run time, the family named in a style or in a stylesheet other than `_fonts.scss`) is reported as it stands.
+  It cannot see a stylesheet giving an icon's element a `content`,
+  a class name put together in code,
+  or an icon a library draws in a template of its own:
+  Angular Material's stepper does,
+  and its icons would have to go into the list by hand.
+  The font's address does not change with its content,
+  so after a deploy that adds an icon a browser without the service worker can show the name in letters for up to the ten minutes Pages lets it keep the old file;
+  the service worker fetches a changed file again.
+  An `svgIcon` (the external-link arrow) is a picture of its own and has nothing to do with the font.
+  The font is under the Apache License 2.0, which asks that a changed file says so: the README says it, and the file says it in its own name table, because the file is served without the README.
+  `scripts/requirements.txt` pins fontTools and brotli so that the same list gives the same bytes; the script refuses other versions.
+- **`test/fonts.test.mjs` holds all of that in place**:
+  a font file without a README row,
+  a row whose SHA-256 does not match,
+  a subset gone missing,
+  a `unicode-range` that differs from Google's by one code point (its `RANGES` holds a count and a hash per subset),
+  a `@font-face` or stylesheet on another host anywhere in `src`,
+  a letter of one of the site's languages without a glyph,
+  or a `first-screen-fonts` group that names a file no `@font-face` declares each fail `npm run test:data`.
+  A gap would be pinned in its `NO_GLYPH`, not hidden; there is none now (Jost's own files have no `Є І Ї є і ї`, and the two `ukrainian` files supply them).
+- **A returning visitor without a connection.**
+  Google's files used to survive in the browser's own cache for a year; the site's own files get ten minutes from GitHub Pages, so the service worker has to hold them, and two things see to that.
+  (1) `ngsw-config.json` has a `first-screen-fonts` group,
+  `prefetch`,
+  placed before the lazy `/media/**` group,
+  naming the seven fonts the first screen of the English home page loads (193 kB) and the one a card's dialog adds,
+  Jost italic (31 kB).
+  The worker fetches those itself with every version of the site.
+  That is what a visitor who already has the worker needs:
+  the first visit after a deploy still runs the old version while the worker downloads the new one,
+  and the worker downloads only what its `prefetch` groups name,
+  so without the group the next visit,
+  if it was offline,
+  had the new stylesheet and none of the fonts it asks for.
+  A new visitor's browser already has the first seven in its cache when the worker installs, so those cost them nothing (measured: seven font files at the server, as without the group).
+  The eighth is a download the worker adds to a first visit, so that a card opened without a connection has its notes in the site's face and not in the device's.
+  `e2e/offline-fonts.spec.ts` fails if the first screen or the first card's dialog starts to load a font the group lacks, or the group names one they no longer load.
+  (2) Every other font (the other italics, the subsets another language uses) is in the lazy group,
+  which keeps a file only once a request for it has passed through the worker,
+  and a first visit loads its fonts before the worker exists.
+  So [src/app/offline-files.ts](src/app/offline-files.ts) asks for the loaded files again when the worker takes control (`controllerchange`),
+  which costs no download:
+  the answers come from the browser's cache and the worker keeps them.
+  It collects them with a `PerformanceObserver`, not `performance.getEntriesByType('resource')`, because that list stops at 250 entries.
+  The pictures are kept in the same two ways (see the next section).
+  Putting every font in the `prefetch` group instead would have every visitor download every subset: 722 kB of fonts, where a first visit to the English home page uses 193 kB.
+  What is left open: a visitor who already has the worker and reads the site in another language gets that language's subsets only on the first online visit that runs the new version.
+- **The licence texts are served with the fonts.**
+  The Open Font License and the Apache License both ask that a copy of the licence goes wherever the font goes,
+  and a visitor's browser is such a place,
+  so `angular.json` copies `src/assets/fonts/*.txt` to `assets/fonts/` in the build (40 kB, six texts).
+  Seven families and six texts: Cardenio Modern is CC BY 4.0, which asks for the credit and for the licence's text or its address, and the font file carries the credit and the address.
+  Nothing on the page links to them; that would be a design decision.
+  [tools/card-pages/font-licences.test.mjs](tools/card-pages/font-licences.test.mjs),
+  part of `npm run test:pages`,
+  checks on the build that every font file it serves has a row in the folder's README,
+  that each family's text is there byte for byte,
+  and that `assets/fonts/` holds nothing else.
+  Every `.txt` in that folder is served, which is why the icon list beside the icon font is `material-icons.list`.
+- **Adding or updating a font**: put the file in `src/assets/fonts` with its licence text, add its README row (with its SHA-256, which the test compares with the file), and declare it in `_fonts.scss`.
+  Never point a stylesheet at another host, and never let a script fetch font files from one; take them from a package.
 
 ### What the service worker keeps for a visit without a connection
 
-The site is an installable app and players use it at a table. `ngsw-config.json` has the worker fetch the page, its scripts and its styles by itself (`app`), and puts everything under `assets/` and `media/` in a `lazy` group: a file there is kept only once a request for it has passed through the worker. A first visit loads everything before the worker exists, so after one visit the worker had not one picture. A visitor who came back without a connection got the cards with every symbol, every icon of the filter panel and the background as broken pictures: 116 failed requests on the home page. A second visit with a connection cured the first screen and nothing else: a card's dialog still asked in vain for two pictures and its italic font, and the cards further down the list had broken symbols. **For ten minutes after a visit none of this shows**, because that is how long GitHub Pages lets the browser's own cache answer; look at it with that cache emptied.
+The site is an installable app and players use it at a table.
+`ngsw-config.json` has the worker fetch the page,
+its scripts and its styles by itself (`app`),
+and puts everything under `assets/` and `media/` in a `lazy` group:
+a file there is kept only once a request for it has passed through the worker.
+A first visit loads everything before the worker exists, so after one visit the worker had not one picture.
+A visitor who came back without a connection got the cards with every symbol, every icon of the filter panel and the background as broken pictures: 116 failed requests on the home page.
+A second visit with a connection cured the first screen and nothing else:
+a card's dialog still asked in vain for two pictures and its italic font,
+and the cards further down the list had broken symbols.
+**For ten minutes after a visit none of this shows**, because that is how long GitHub Pages lets the browser's own cache answer; look at it with that cache emptied.
 
 Two things keep the pictures now, the same two as for the fonts:
 
-- **The worker fetches the pictures any screen of cards is drawn with by itself**: the `first-screen-pictures` group, `prefetch`, placed before the lazy group. It holds every symbol under `assets/icons/` that something draws (food, nests, habitats, points, the expansion marks, the flags), the two card backs the filter panel shows, the footer's picture in both sizes, and the stylesheets' pictures in `media/` (the page and footer backgrounds, the five power colours): 115 files, 769 kB, on the build that first had the group. A first visit downloads few of them, because the page has just loaded most and the worker's requests are answered from the browser's cache: measured at the server, the worker's own requests went from 58 kB to 189 kB at 1280×800 and to 161 kB at 390×844 (21 pictures the first visit had not loaded, and the dialog's font). A visitor who already has the worker gets the list with the next version, and their next visit, if it is without a connection, has every symbol; that is what the list is for, and why the hand-over below is not enough.
-- **Not in the list, on purpose.** The birds' own pictures (`assets/cards/birds*/`, one per card, 1.1 MB in the regular art alone), the link-preview pictures, the card pages and the card data: a visitor keeps the birds their own visits have shown. The cookie question's two pictures (112 kB): only a visitor who has not answered sees them. And seven symbols that are in the folder and that nothing draws, which are the `!` lines of the group.
-- **What the page has loaded is handed to the worker**: [src/app/offline-files.ts](src/app/offline-files.ts) asks again for every file under `assets/` and `media/` that the page loaded before the worker took control. That is how the worker comes by the birds of the cards on screen, the language file of a visitor who reads the site in another language, and the cookie question's pictures. It costs no download, and only works while the page is open and the browser's cache still has the files, which is why the symbols are not left to it. A file that is still arriving when the worker takes control is asked for again once it has arrived: the page asked for it before the worker was there, and the browser reports a file only when it is complete, so the page goes on listening and tells such a file by when its request started. Before that, a visit whose pictures took longer than the worker to arrive left them out: with a local server that held each answer back 60 ms, 8 to 16 of the first screen's 18 birds, in ten visits of ten.
+- **The worker fetches the pictures any screen of cards is drawn with by itself**: the `first-screen-pictures` group, `prefetch`, placed before the lazy group.
+  It holds every symbol under `assets/icons/` that something draws (food, nests, habitats, points, the expansion marks, the flags),
+  the two card backs the filter panel shows,
+  the footer's picture in both sizes,
+  and the stylesheets' pictures in `media/` (the page and footer backgrounds, the five power colours):
+  115 files,
+  769 kB,
+  on the build that first had the group.
+  A first visit downloads few of them,
+  because the page has just loaded most and the worker's requests are answered from the browser's cache:
+  measured at the server,
+  the worker's own requests went from 58 kB to 189 kB at 1280×800 and to 161 kB at 390×844 (21 pictures the first visit had not loaded, and the dialog's font).
+  A visitor who already has the worker gets the list with the next version,
+  and their next visit,
+  if it is without a connection,
+  has every symbol;
+  that is what the list is for,
+  and why the hand-over below is not enough.
+- **Not in the list, on purpose.**
+  The birds' own pictures (`assets/cards/birds*/`, one per card, 1.1 MB in the regular art alone),
+  the link-preview pictures,
+  the card pages and the card data:
+  a visitor keeps the birds their own visits have shown.
+  The cookie question's two pictures (112 kB): only a visitor who has not answered sees them.
+  And seven symbols that are in the folder and that nothing draws, which are the `!` lines of the group.
+- **What the page has loaded is handed to the worker**:
+  [src/app/offline-files.ts](src/app/offline-files.ts) asks again for every file under `assets/` and `media/` that the page loaded before the worker took control.
+  That is how the worker comes by the birds of the cards on screen, the language file of a visitor who reads the site in another language, and the cookie question's pictures.
+  It costs no download, and only works while the page is open and the browser's cache still has the files, which is why the symbols are not left to it.
+  A file that is still arriving when the worker takes control is asked for again once it has arrived:
+  the page asked for it before the worker was there,
+  and the browser reports a file only when it is complete,
+  so the page goes on listening and tells such a file by when its request started.
+  Before that,
+  a visit whose pictures took longer than the worker to arrive left them out:
+  with a local server that held each answer back 60 ms,
+  8 to 16 of the first screen's 18 birds,
+  in ten visits of ten.
 
-What a visitor without a connection sees where something is missing: a card whose bird was never shown is drawn without its bird and with nothing in its place, because the bird is a background of the card and not an `<img>`. The links to eBird and Wikipedia under an opened card are not drawn unless a card was opened with a connection before (their list, `assets/data/species/<language>.json`, is fetched on first use, and they lead to other sites). `/card/<id>` opens as it does with a connection: the worker answers the address from its `index.html`.
+What a visitor without a connection sees where something is missing:
+a card whose bird was never shown is drawn without its bird and with nothing in its place,
+because the bird is a background of the card and not an `<img>`.
+The links to eBird and Wikipedia under an opened card are not drawn unless a card was opened with a connection before (their list,
+`assets/data/species/<language>.json`,
+is fetched on first use,
+and they lead to other sites).
+`/card/<id>` opens as it does with a connection: the worker answers the address from its `index.html`.
 
-[test/offline-pictures.test.mjs](test/offline-pictures.test.mjs) holds the list to the source. It reads every address of a picture that a template, a component or a stylesheet writes; where part of the address is filled in when the page runs (`{{habitat}}`, `${this.card.Set}`, the `$1` of `IconizePipe`), the picture can be any file the rest of the address fits, and all of those must be in the list. An address that is put together from pieces when the page runs (`'assets/cards/' + name + '.webp'`, or `url($picture)` in a stylesheet) cannot be followed, so the test fails on it: **write a picture's address as one string**, with `{{ }}` or `${ }` for the part that changes. What the test cannot see: an address none of whose pieces names `assets/`, an address that arrives in data when the page runs (the card data holds none), and a picture a library draws from a template or a stylesheet of its own. So:
+[test/offline-pictures.test.mjs](test/offline-pictures.test.mjs) holds the list to the source.
+It reads every address of a picture that a template,
+a component or a stylesheet writes;
+where part of the address is filled in when the page runs (`{{habitat}}`, `${this.card.Set}`, the `$1` of `IconizePipe`),
+the picture can be any file the rest of the address fits,
+and all of those must be in the list.
+An address that is put together from pieces when the page runs (`'assets/cards/' + name + '.webp'`, or `url($picture)` in a stylesheet) cannot be followed,
+so the test fails on it:
+**write a picture's address as one string**,
+with `{{ }}` or `${ }` for the part that changes.
+What the test cannot see:
+an address none of whose pieces names `assets/`,
+an address that arrives in data when the page runs (the card data holds none),
+and a picture a library draws from a template or a stylesheet of its own.
+So:
 
-- **A new symbol in `assets/icons/` needs nothing until the list reaches its cap**: the group takes the folder whole. A symbol that is put there and that nothing draws fails the test until it has a `!` line, so that nobody downloads it. A symbol counts as drawn when its name is written where the page gets names from, a word in quotes in a component among them. `src/app/store/view-address.ts` is left out of that search (`WORDS_OF_THE_ADDRESS` in the test): its words are parameters of the address, and two of them, `fanart` and `promo`, are also the file names of symbols that nothing draws. The test fails if that file ever writes a picture's address. The cap is `MOST_BYTES` in the test, 800,000 bytes, and it is there to be noticed: the list was 768,777 bytes when it was written, which leaves room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two. A symbol that is drawn cannot be left out of the list, so past the cap either raise it on purpose or move a large picture that is not a symbol (the footer's) to `LEFT_TO_THE_VISIT`.
-- **A picture anywhere else** (a new background in a stylesheet, an `<img>` in a template) fails the test until it has a line in the group, or an entry in the test's `LEFT_TO_THE_VISIT` with the reason. The list's size is capped because the worker of every visitor fetches the whole list: what the page has just loaded is answered by the browser's cache, and the rest is a download. For a visitor whose worker did not have the list yet that was 21 pictures (100 kB at 1280×800, 73 kB at 390×844); at worst it is all of it. A later version costs nothing for a picture that has not changed: the worker copies it from its store of the version before.
+- **A new symbol in `assets/icons/` needs nothing until the list reaches its cap**: the group takes the folder whole.
+  A symbol that is put there and that nothing draws fails the test until it has a `!` line, so that nobody downloads it.
+  A symbol counts as drawn when its name is written where the page gets names from, a word in quotes in a component among them.
+  `src/app/store/view-address.ts` is left out of that search (`WORDS_OF_THE_ADDRESS` in the test):
+  its words are parameters of the address,
+  and two of them,
+  `fanart` and `promo`,
+  are also the file names of symbols that nothing draws.
+  The test fails if that file ever writes a picture's address.
+  The cap is `MOST_BYTES` in the test,
+  800,000 bytes,
+  and it is there to be noticed:
+  the list was 768,777 bytes when it was written,
+  which leaves room for one more expansion's two symbols at the Americas' sizes (28 kB) and not for two.
+  A symbol that is drawn cannot be left out of the list, so past the cap either raise it on purpose or move a large picture that is not a symbol (the footer's) to `LEFT_TO_THE_VISIT`.
+- **A picture anywhere else** (a new background in a stylesheet, an `<img>` in a template) fails the test until it has a line in the group, or an entry in the test's `LEFT_TO_THE_VISIT` with the reason.
+  The list's size is capped because the worker of every visitor fetches the whole list: what the page has just loaded is answered by the browser's cache, and the rest is a download.
+  For a visitor whose worker did not have the list yet that was 21 pictures (100 kB at 1280×800, 73 kB at 390×844); at worst it is all of it.
+  A later version costs nothing for a picture that has not changed: the worker copies it from its store of the version before.
 - A line of the group that fits no file fails too; Angular's builder would drop it without a word.
 
-[e2e/offline-pictures.spec.ts](e2e/offline-pictures.spec.ts) loads the built site without a connection (see [e2e/README.md](e2e/README.md)). Three things to know when measuring any of this by hand: Playwright's request routing (`context.route`, which every test here uses) switches the browser's HTTP cache off, so the tests show what the worker has and never what a visit costs; the cost needs a server that answers as Pages does (`Cache-Control: max-age=600`, `ETag`), counted at the server; and the worker treats `127.0.0.1` and `localhost` as local addresses and fetches its lists at once, where on the live host it first waits until it has been idle for five seconds. A visit that ends before that leaves the worker without the page itself (its `app` group waits the same way, and did before the pictures were listed), and then nothing loads without a connection. A name such as `wingsearch.localhost` is not local to the worker and is still a secure context to Chromium, which is how the live order was tried: the same requests and bytes, the lists complete about six seconds after the cards were on screen.
+[e2e/offline-pictures.spec.ts](e2e/offline-pictures.spec.ts) loads the built site without a connection (see [e2e/README.md](e2e/README.md)).
+Three things to know when measuring any of this by hand:
+Playwright's request routing (`context.route`, which every test here uses) switches the browser's HTTP cache off,
+so the tests show what the worker has and never what a visit costs;
+the cost needs a server that answers as Pages does (`Cache-Control: max-age=600`, `ETag`),
+counted at the server;
+and the worker treats `127.0.0.1` and `localhost` as local addresses and fetches its lists at once,
+where on the live host it first waits until it has been idle for five seconds.
+A visit that ends before that leaves the worker without the page itself (its `app` group waits the same way, and did before the pictures were listed), and then nothing loads without a connection.
+A name such as `wingsearch.localhost` is not local to the worker and is still a secure context to Chromium,
+which is how the live order was tried:
+the same requests and bytes,
+the lists complete about six seconds after the cards were on screen.
 
 What is left open: the birds of cards a visitor has not seen yet; in Safari none of it was measured.
 
 ### The Fan Art Pack
 
-Not to be confused with the asset packs below. The Fan Art Pack is a product Stonemaier sells: 255 alternate-art cards, one per bird, for birds of the base game, European, Oceania and Asia. `wingspan-card-list.xlsx` records it on the regular bird's row (`Fan Art Pack?`, `Fan Art flavor text`, `Fan art beak direction`), so it ships in `master.json` and there is no separate card. Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
+Not to be confused with the asset packs below.
+The Fan Art Pack is a product Stonemaier sells: 255 alternate-art cards, one per bird, for birds of the base game, European, Oceania and Asia.
+`wingspan-card-list.xlsx` records it on the regular bird's row (`Fan Art Pack?`, `Fan Art flavor text`, `Fan art beak direction`), so it ships in `master.json` and there is no separate card.
+Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
 
-- The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest: bonus cards pass, hummingbirds do not. Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it. `displayedStats.fanArtCards` is the count on its toggle.
-- The bird detail shows the Fan Art flavour text, and both beak directions where they score differently: 40 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.
-- The beak filter keeps reading the regular card's `Beak direction` whether the Fan Art filter is on or not. A player may own the Fan Art card and still be holding the regular one; the detail says which way each faces.
-- The flavour text exists in English only. The i18n workbooks have no column for it.
-- `OnPush` is Angular 22's default, so the detail dialog's derived values are getters over `data.card`: `DisplayComponent` reuses an open dialog by replacing `data`, and anything computed once in `ngOnInit` would describe the previous bird.
+- The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest: bonus cards pass, hummingbirds do not.
+  Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it.
+  `displayedStats.fanArtCards` is the count on its toggle.
+- The bird detail shows the Fan Art flavour text,
+  and both beak directions where they score differently:
+  40 birds,
+  judged by left/right the way the beak filter reads a card,
+  so the Great Crested Grebe's `LL` → `L` does not count.
+- The beak filter keeps reading the regular card's `Beak direction` whether the Fan Art filter is on or not.
+  A player may own the Fan Art card and still be holding the regular one; the detail says which way each faces.
+- The flavour text exists in English only.
+  The i18n workbooks have no column for it.
+- `OnPush` is Angular 22's default,
+  so the detail dialog's derived values are getters over `data.card`:
+  `DisplayComponent` reuses an open dialog by replacing `data`,
+  and anything computed once in `ngOnInit` would describe the previous bird.
 
 ### Asset packs (hidden feature)
 
-Default art is `silhouette` (`assets/cards/birds/<id>.webp`). The public site has two alternative packs: Robbie's hand-drawn birds in `assets/cards/birds-robbie/` and the historical plates in `assets/cards/birds-plates/` (which have a section of their own below); `src/assets/data/extra-assets.json` indexes which ids a pack actually covers, and `getBirdSilhouette()` falls back to the silhouette when a pack lacks the id. A third pack, `src/assets/cards/birds-diffusion/`, is AI-made and only a local build has it (next section); its index is `src/ai-pack/pictures.json`. Regenerate both indexes with `scripts/images/index-extra-assets.sh` after adding art; it rebuilds every pack listed in its `PACKS` from the `.webp` files, and writes the packs of its `LOCAL_ONLY` to the second file. Until it was fixed it dropped the first file of the listing, which kept the hand-drawn American Redstart (id 10) out of the index, and it knew only `robbie`, so a run would have deleted `diffusion`. The pack selector, the "Bird display" select, is only rendered when the search box contains exactly `images` (see `search.component.html`). The search text is kept in the address (see "View in the address"), so a page opened or loaded again at `?find=images` draws the select at once, before the language file is there, which is why its names are read through `assetPackName()` and not `| translate` (see "Internationalization"). The pack itself is not in the address. On the public site it lists Silhouettes, Robbie's birds and Historical plates, in that order; a pack that only a local build has comes after them. Choosing any but the silhouettes opens `AssetPackDialogComponent`, which says what the pack is and, for every pack, that it is not the game's art. The field is 144px wide (`.assetPack-wrapper`), which shows the longest name there is whole ("Historische Bildtafeln", 131px); at 94px it cut every name but "Silhouettes" short. Up to 460px of screen it takes what the row has left beside the Fan Art toggle (`flex: 1 1 94px`), which on a 320px screen is 95px: there a container query lets the name go on two lines, the second in the room of the field's empty hint line, so the field's box in the row is as tall as with a short name and nothing beside or under it moves. `e2e/plates.spec.ts` holds each pack's name, in every language that has one, to being whole at 1280, 390 and 320px, the Fan Art toggle, Reset and the panel to standing where they stand with "Silhouettes" chosen, and the field's box at 320px to being as tall as at 390px, where the name has one line.
+Default art is `silhouette` (`assets/cards/birds/<id>.webp`).
+The public site has two alternative packs:
+Robbie's hand-drawn birds in `assets/cards/birds-robbie/` and the historical plates in `assets/cards/birds-plates/` (which have a section of their own below);
+`src/assets/data/extra-assets.json` indexes which ids a pack actually covers,
+and `getBirdSilhouette()` falls back to the silhouette when a pack lacks the id.
+A third pack, `src/assets/cards/birds-diffusion/`, is AI-made and only a local build has it (next section); its index is `src/ai-pack/pictures.json`.
+Regenerate both indexes with `scripts/images/index-extra-assets.sh` after adding art;
+it rebuilds every pack listed in its `PACKS` from the `.webp` files,
+and writes the packs of its `LOCAL_ONLY` to the second file.
+Until it was fixed it dropped the first file of the listing, which kept the hand-drawn American Redstart (id 10) out of the index, and it knew only `robbie`, so a run would have deleted `diffusion`.
+The pack selector, the "Bird display" select, is only rendered when the search box contains exactly `images` (see `search.component.html`).
+The search text is kept in the address (see "View in the address"),
+so a page opened or loaded again at `?find=images` draws the select at once,
+before the language file is there,
+which is why its names are read through `assetPackName()` and not `| translate` (see "Internationalization").
+The pack itself is not in the address.
+On the public site it lists Silhouettes, Robbie's birds and Historical plates, in that order; a pack that only a local build has comes after them.
+Choosing any but the silhouettes opens `AssetPackDialogComponent`, which says what the pack is and, for every pack, that it is not the game's art.
+The field is 144px wide (`.assetPack-wrapper`), which shows the longest name there is whole ("Historische Bildtafeln", 131px); at 94px it cut every name but "Silhouettes" short.
+Up to 460px of screen it takes what the row has left beside the Fan Art toggle (`flex: 1 1 94px`),
+which on a 320px screen is 95px:
+there a container query lets the name go on two lines,
+the second in the room of the field's empty hint line,
+so the field's box in the row is as tall as with a short name and nothing beside or under it moves.
+`e2e/plates.spec.ts` holds each pack's name,
+in every language that has one,
+to being whole at 1280,
+390 and 320px,
+the Fan Art toggle,
+Reset and the panel to standing where they stand with "Silhouettes" chosen,
+and the field's box at 320px to being as tall as at 390px,
+where the name has one line.
 
-`src/app/store/asset-packs.ts` is the one place that knows where a card's art is (`cardArtUrl`) and which pack a visitor gets before choosing (`DEFAULT_ASSET_PACK`). `SearchComponent` deletes the `assetPack` cookie rather than writing it when the choice equals the default, so the cookie only ever records a deliberate other choice.
+`src/app/store/asset-packs.ts` is the one place that knows where a card's art is (`cardArtUrl`) and which pack a visitor gets before choosing (`DEFAULT_ASSET_PACK`).
+`SearchComponent` deletes the `assetPack` cookie rather than writing it when the choice equals the default, so the cookie only ever records a deliberate other choice.
 
 ### The AI-made pack is for a local build only
 
-`src/assets/cards/birds-diffusion/` holds pictures made with Stable Diffusion, and the public site must not have them: Stonemaier Games' page of fan projects, which lists the site, says "No AI-generated content of any kind is allowed" (read 4 Dec 2026). The pictures and the scripts that made them (`scripts/images/ai-bird-art/`) stay in the repository. What keeps them out of the site, and in a local build:
+`src/assets/cards/birds-diffusion/` holds pictures made with Stable Diffusion,
+and the public site must not have them:
+Stonemaier Games' page of fan projects,
+which lists the site,
+says "No AI-generated content of any kind is allowed" (read 4 Dec 2026).
+The pictures and the scripts that made them (`scripts/images/ai-bird-art/`) stay in the repository.
+What keeps them out of the site, and in a local build:
 
-- **The switch is the `ai-pack` build configuration, and nothing else**: `npm run start:ai-pack` (dev server) and `npm run build:ai-pack` (a production build into `dist/wingsearch-ai-pack`, never `dist/wingsearch`). It does two things. It starts the app at `src/ai-pack/main.ts` in place of `src/main.ts`, and it copies the pictures, which the build options leave out (`cards/birds-diffusion/**` in the `ignore` of the asset copy). A configuration and not an environment variable, because to be on it has to be named in a file of the repository, and a test can read those. A configuration replaces a list whole, so its `assets` repeats the list of the build options without that one line; `test/ai-pack.test.mjs` fails when the two drift apart, so **a change to the copied assets goes into both lists**.
-- **`src/ai-pack/` is everything the public build must not reach**: the entry file, the pack's name and dialog text (`ai-pack.ts`) and its index (`pictures.json`). The entry imports `add.ts`, which hands the pack to `addLocalPack()` ([src/app/store/local-packs.ts](src/app/store/local-packs.ts)), and then `main.ts`; the order of those two imports is what puts the pack there before the app starts. Adding a pack puts its entry into the list the select is built from and its ids into the index object the cards read, so the select, the cards and the cookie need no code of their own for it, and the dialog prints the pack's own note and links. **Nothing outside that folder may import from it.** `tsconfig.app.json` names the entry so that every build type-checks it; the bundle only holds what the build's own entry reaches.
-- **In the public build the pack is a value the site does not know.** A visitor who chose it while the site had it still has `assetPack=diffusion` in a cookie. `SearchComponent.ngOnInit` puts a stored value that is not in the select's list back to the default, in the store as well, and deletes the cookie: on the page's own folder and on the base path, because the select wrote it at the list's address and a visit can start at a card's. Left in place, the value made the select throw as soon as it was shown (`currentAssetPackDisplay()`); the cards were never the problem, since the index has no such pack and they fall back to the silhouette.
-- **The proof is by content.** `tools/card-pages/ai-pack.test.mjs`, part of `npm run test:pages`, takes the SHA-256 of every picture of the pack in the repository and fails if a file of the build has one of them, whatever its name or folder, or if a path or a text of the build (the bundle, `ngsw.json`, the data) names the pack. It runs in the job that deploys, before the artifact is uploaded, and the artifact is the build's folder and nothing else of the repository. A picture that was encoded again would get past it.
-- **A visitor whose service worker has the site as it was** (tried on a local server on 4 Dec 2026, with a build from before this change and then one from after it at the same address): the worker keeps each version of the site in caches of its own, and a new version takes over only the files its own `ngsw.json` lists, so no picture of the pack is carried along. The first load after the update is still the page of the version before, from the worker's cache. For a visitor who had chosen the pack that page asks for the pack's pictures as before: the ones the worker had kept are shown, the others answer 404 and their cards are drawn without a bird, with nothing broken in their place and no error thrown. The next load is the new page: silhouettes, and the cookie gone. The caches of the version before, with the pictures it had kept, are deleted the next time the worker starts. A visitor who never chose the pack sees no difference at any point.
+- **The switch is the `ai-pack` build configuration,
+  and nothing else**:
+  `npm run start:ai-pack` (dev server) and `npm run build:ai-pack` (a production build into `dist/wingsearch-ai-pack`, never `dist/wingsearch`).
+  It does two things.
+  It starts the app at `src/ai-pack/main.ts` in place of `src/main.ts`, and it copies the pictures, which the build options leave out (`cards/birds-diffusion/**` in the `ignore` of the asset copy).
+  A configuration and not an environment variable, because to be on it has to be named in a file of the repository, and a test can read those.
+  A configuration replaces a list whole,
+  so its `assets` repeats the list of the build options without that one line;
+  `test/ai-pack.test.mjs` fails when the two drift apart,
+  so **a change to the copied assets goes into both lists**.
+- **`src/ai-pack/` is everything the public build must not reach**: the entry file, the pack's name and dialog text (`ai-pack.ts`) and its index (`pictures.json`).
+  The entry imports `add.ts`,
+  which hands the pack to `addLocalPack()` ([src/app/store/local-packs.ts](src/app/store/local-packs.ts)),
+  and then `main.ts`;
+  the order of those two imports is what puts the pack there before the app starts.
+  Adding a pack puts its entry into the list the select is built from and its ids into the index object the cards read,
+  so the select,
+  the cards and the cookie need no code of their own for it,
+  and the dialog prints the pack's own note and links.
+  **Nothing outside that folder may import from it.**
+  `tsconfig.app.json` names the entry so that every build type-checks it; the bundle only holds what the build's own entry reaches.
+- **In the public build the pack is a value the site does not know.**
+  A visitor who chose it while the site had it still has `assetPack=diffusion` in a cookie.
+  `SearchComponent.ngOnInit` puts a stored value that is not in the select's list back to the default,
+  in the store as well,
+  and deletes the cookie:
+  on the page's own folder and on the base path,
+  because the select wrote it at the list's address and a visit can start at a card's.
+  Left in place,
+  the value made the select throw as soon as it was shown (`currentAssetPackDisplay()`);
+  the cards were never the problem,
+  since the index has no such pack and they fall back to the silhouette.
+- **The proof is by content.**
+  `tools/card-pages/ai-pack.test.mjs`,
+  part of `npm run test:pages`,
+  takes the SHA-256 of every picture of the pack in the repository and fails if a file of the build has one of them,
+  whatever its name or folder,
+  or if a path or a text of the build (the bundle, `ngsw.json`, the data) names the pack.
+  It runs in the job that deploys, before the artifact is uploaded, and the artifact is the build's folder and nothing else of the repository.
+  A picture that was encoded again would get past it.
+- **A visitor whose service worker has the site as it was** (tried on a local server on 4 Dec 2026, with a build from before this change and then one from after it at the same address):
+  the worker keeps each version of the site in caches of its own,
+  and a new version takes over only the files its own `ngsw.json` lists,
+  so no picture of the pack is carried along.
+  The first load after the update is still the page of the version before, from the worker's cache.
+  For a visitor who had chosen the pack that page asks for the pack's pictures as before:
+  the ones the worker had kept are shown,
+  the others answer 404 and their cards are drawn without a bird,
+  with nothing broken in their place and no error thrown.
+  The next load is the new page: silhouettes, and the cookie gone.
+  The caches of the version before, with the pictures it had kept, are deleted the next time the worker starts.
+  A visitor who never chose the pack sees no difference at any point.
 
 ### The historical plates
 
-One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`. 419 public-domain plates from old bird books (396 birds, 23 hummingbirds) in `assets/cards/birds-plates/<id>.webp`, 12.8 MB, listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records): a plate for 419 of the 747 bird and hummingbird cards (56.1%). 357 are files of Wikimedia Commons and 62 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below). Another 58 plates have a record and are held back ("A plate can be held back" below). Chosen, a bird that has a plate is painted with it in the list and on its card, and the bird's page shows the plate whole with its credit under it; every other card keeps its silhouette and its page has no plate. With the silhouettes or another pack chosen, nothing of the pack is requested and no page has a plate. While the pack was being built it had a switch of its own in the filter panel. That is gone, and the panel is the one the site had before the plates. The credits' service and the credits list are in [src/app/plates/](src/app/plates/), the plate of a card's page in [src/app/page-plate/](src/app/page-plate/) (see "A bird's page"), tooling in [scripts/plates/](scripts/plates/README.md).
+One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
+419 public-domain plates from old bird books (396 birds, 23 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+12.8 MB,
+listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
+a plate for 419 of the 747 bird and hummingbird cards (56.1%).
+357 are files of Wikimedia Commons and 62 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+Another 58 plates have a record and are held back ("A plate can be held back" below).
+Chosen,
+a bird that has a plate is painted with it in the list and on its card,
+and the bird's page shows the plate whole with its credit under it;
+every other card keeps its silhouette and its page has no plate.
+With the silhouettes or another pack chosen, nothing of the pack is requested and no page has a plate.
+While the pack was being built it had a switch of its own in the filter panel.
+That is gone, and the panel is the one the site had before the plates.
+The credits' service and the credits list are in [src/app/plates/](src/app/plates/),
+the plate of a card's page in [src/app/page-plate/](src/app/page-plate/) (see "A bird's page"),
+tooling in [scripts/plates/](scripts/plates/README.md).
 
-- **It is the `assetPack` state, not a new one.** Choosing "Historical plates" sets `assetPack` to `plates` through the same action and cookie as the other packs, and choosing "Silhouettes" sets it back. It is a display option, not a filter: it is not in `SearchQuery`, Reset leaves it alone, and it changes no result. Like every preference it is only stored once the cookie banner has been answered, either way; until then the choice lasts as long as the page does.
-- **Off by default,** by `DEFAULT_ASSET_PACK`. Turning it on for everyone is that one constant; the cookie logic and the link previews (pinned to the silhouettes in `card-previews.mjs`) already allow for it, `asset-packs.spec.ts`, `search.component.spec.ts` and the first test of `e2e/plates.spec.ts` are the ones that would need to say so.
-- **The page's plate follows the same choice.** The page of a card was built to show a plate to every visitor, whatever pictures they had chosen for the cards. With the pack's data that would have put a plate on the page of every card that has one (357 then) for everyone and fetched the credits file on the first of them, while the pack is hidden and off by default everywhere else. So `PagePlates.plateOf()` asks `pageShowsPlate(assetPack)` (in `asset-packs.ts`): a plate on the page for a visitor who has chosen the plates, and for nobody else. The other way, a plate on every card's page whatever the choice, is that one function answering `true`; the pack's note, the first tests of `e2e/plates.spec.ts` and `e2e/card-page.spec.ts` and the specs of `PagePlates` would then need to say so, and so would the link previews: their renderer sets the silhouettes and fails on any request for an art pack while a card is drawn, which the page's request for its plate is (tried: `build-pages` stops at the first card with a plate, "a preview was drawn with an art pack").
-- **The pack's note.** For the plates, `AssetPackDialogComponent` says what the pictures are, that a bird's page shows its plate whole with the credit under it, how many birds have one and that the others keep their silhouette, and has a "Plate credits" button to the full list. The two numbers are counted, from `extra-assets.json` and the cards in the store, and not typed. The sentence is one translatable string with `{plates}` and `{birds}` where the numbers go, so that a language can put them in its own order; `test/plates.test.mjs` fails on a translation that loses one. The other packs' texts and the dialog's title are as they were.
-- **The credit is under the plate on the bird's page.** `assets/data/plates.json` (127 kB, 11 kB gzipped) is not in the bundle. `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does. The credit is the caption of `app-page-plate` (see "A bird's page"): artist · work · year (41 of the 419 show no work, all of them files of Wikimedia Commons: one is shown only where the record quotes a fetched page for the title, and the pack makes no title out of a page's citation of a book or a journal, which is all most of the 41 have), one line for where the scan is from, the ground in words and after it the facts that ground has beside it for this plate ("The ground is said plate by plate" below), any second species on the plate, on a bird's page the sentence about the beak, and a "Plate credits" button to the list. It is not on the tiles of the list, and not on the card. **The pack had an info button under the card for this** (`app-plate-credit`, a credit that opened over the card) while a card opened in a dialog; the page has room for the credit in plain sight, so the button, its icon in the icon font and its string are gone, and the credit has one place. `PlateCreditsDialogComponent` is the list, every plate with the same things and the link, generated from the manifest; the button in the pack's note opens it too. Above its rows the list says what the pictures are, where the scans come from and how they were fetched, and why a plate can be held back; `test/plates.test.mjs` holds the pack to those sentences.
-  - **Where the scan comes from.** Where the page of a scan names the library, museum or other holder the scan comes from (`scan` in `plates.json`, 203 of the 419), the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons"; where it names nobody, "Source: Wikimedia Commons". A plate from a book at the Internet Archive always has the name: it is the library the book's record names as its contributor ("Scan: Smithsonian Libraries, via Internet Archive"), and the link is to the leaf in the Archive's book reader. Either way it is one line, and the source's name is the link to the scan's own page, in a new tab. Most of the names are libraries and museums; two are not (a website about birds on two plates, an auction house on one), which is why the list says "or other holder". The name is the one the page writes, so the French national library's digital library is "Gallica Digital Library" on two plates and "Bibliothèque nationale de France" on a third. "via" is a translatable string with `{institution}` and `{source}` where the names go (`SCAN_VIA`, `scanWords()` in `plates.service.ts`), because the link stands in the middle of the sentence in some languages; a translation that has lost one of the two places is not used. The library that asks to be cited with a shelf mark (card 692) is named that way: its record has the citation, and the credit prints it in the place of the name.
-  - **On a phone** the plate and its credit are the last part of the page, as wide as the page less its margins (358px on a 390px screen, 288px on a 320px one). `e2e/plates.spec.ts` opens the longest credits in Polish, Dutch, Japanese and Spanish at 390 and 320px and requires every line inside the credit, the credit under the plate and inside the page, and nothing over the link. The link can run over two lines after a library's name, so a check that nothing lies over it has to look at each line's box and not at the middle of the box around both.
-  - **The words** are read through the component's `words()`, not `| translate`: a card's own address opens the page at once, and the credits file is smaller than a language file, so it can be there first. The pack's note and the credits list are drawn after a click, in front of everything else, and keep the pipe, except for the list's line that names where the scan comes from and the source and the facts beside a ground, which go through a `words()` of its own so that they read as the credit's do.
-  - **The ground is said plate by plate.** After the artist, the work and the year the credit says why this plate is in the public domain: one of five sentences (`GROUND_TEXT`), with the artist who died last and the year after the `artist` ground. Three things can be true of a plate that a reader of its ground should be told, and each is then a sentence of its own after the ground, under the plate and in the list (`groundFacts()` in `plates.service.ts`, from fields of the credit): "The source states no rights in its record of the book." (`rights: "none"`: the record of the book says nothing about rights at all, so that the plate stands on the years that were read and on nothing the source says), "The source notes a copyright of 1855 in its record of the book and says nothing else about rights." (`rights: "notice"` with `noticeYear`: the six plates of Cassin's *Illustrations*, whose record at the Internet Archive has no field about rights and one line of whose description is "Copyright 1855 by John Cassin"; they stand on the year and the place that were read), and "Louis Agassiz Fuertes died in 1927." (`last` and `died` beside a ground that rests on a year: the plate is in the public domain because it was published in the United States before 1929, and the credit does not leave out that its painter died less than 100 years ago). No plate of the pack has the first or the third today: no record of the pack says nothing about rights at all, the one record with such a painter is held back, and the made-up plate of the tests shows both. **The six plates said "The source states no rights" until the line in the description was read**: the check read the names of the record's fields and not their words. The sentences have `{year}`, and `{artist}` and `{year}`, where the year and the name go, and a translation that has lost a place is not used. The year of a plate is not said again in the ground: it is in the first line of the credit.
-- **Beak direction.** A plate is shown as it was drawn and is never flipped. Which way a plate faces is only known from the survey's automatic reading (`plateFaces` in `scripts/plates/records.json`), which nobody checked by hand: it calls 110 of the 357 plates it read opposite to the printed card and 106 unclear, the survey itself calls these calls noisy, and a look at 56 plates found at least 4 read the wrong way, in both directions. The plates from books at the Internet Archive have no reading at all. The beak filter and the bonus cards count the printed direction. So every card that shows a plate, whatever the reading says, also shows the printed direction as a beak icon under the picture, beside the eggs (`.beak.printed`; both icons, struck through, for a bird that faces neither way), in the grid and on the card of the bird's page, and the credit under the page's plate says so in words. It is not under the eggs, where the beak icon of a card on its page goes when it shows no plate: a bird with five or six eggs fills that column, and in the grid the marker ran 6px into the power band on the plates of such birds (40 when it was measured). The strip it stands in is free on every plate because the cutter lays each one out in the same box of the card canvas, which the card paints down to 62.3% of its height while the row ends at 69.7%; a plate drawn outside that box would run under the marker. `Beak direction` and the beak filter are untouched. The other treatment, leaving such plates out, was an option of the first import and was not used: because it goes by that unchecked reading it would drop some plates that agree with the card and keep some that do not.
-- **A plate is a picture and a record, and the import is the rule.** `scripts/plates/records.json` holds one record per plate: the credit (artist, work, date), the source's name and the address of its page, the address of the scan's page and who the scan comes from, the two files the plate was fetched as (`fetched`), the ground on which the plate is in the public domain, what that ground rests on and where it was read (`evidence`), the words of a fetched page for each thing the site shows (`read`), the source's page in its own words (`pageSays`), the settings its picture was cut with where it has any (`cut`), and the picture's hash. `scripts/plates/import-plates.py` reads the records, the list of plates that are held back, the pictures and the card data, **and nothing else**: no network, no page of any source, no survey folder. It refuses a record that lacks what its ground needs, that shows a value without the page's words for it, or whose quoted words do not hold the value (the names of the artist line, the title, every year of the date, the library; for a book also the name its plate prints and, on `us-before-1929`, a place in the United States in the words of the record's publisher field), naming the field, and writes `plates.json` and the index. Two things it cannot hold, because it reads the record and nothing else: that the quoted words are on the page (`check-fetched.py` does, with the fetched files at hand), and that a painter who died less than 100 years ago is named beside a ground that rests on a year (`evidence.painter` is for whoever writes the record). The pack has two sources, files of Wikimedia Commons and leaves of books at the Internet Archive, and a plate from another source passes with the same record; `test/plates.test.mjs` runs the import on two made-up plates from a book. Only the five public-domain grounds are accepted; a record with a `licence` in the place of a `ground` is refused, and so is a plate whose page states a licence that asks for credit beside its public-domain mark. Listing a licence in the script's `ALLOWED_LICENCES` is not what allowing one takes: the site has words for the five grounds only, so a plate under a licence first needs its author, the licence's name and link and "adapted" in the credit, in the list and in every language (the folder's README has the list). The 403 plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository); what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test. `scripts/plates/decisions.json` is the hand review of those plates (51 left out for good, each with its reason; corrected credits; who each scan's Artist field names and where each year of death was read), and the list of plates that are held back; the import reads that list and nothing else of the file, the test holds the records to the rest. Nineteen of the birds the review left out have a record after all, of another scan or another plate, from a book at the Internet Archive; `again` in that file names each with why the reason for the drop does not hold for it, or that it does and the plate is held back, and the test fails on a dropped bird with a record that is not there.
-- **A plate from a book at the Internet Archive** has the same record, read from other files. The source's page is the book's page there and the scan's page, which the credit links to, is the leaf in the book reader. `fetched.page` is the book's record (`https://archive.org/metadata/<item>`), one row of the table that the plates of a book share (a `book` row, without a card), and `fetched.rendition` the picture of the leaf from the book reader (its address asks for a width of 960 pixels and the reader answers with the next size it has: the files are 1,011 to 1,887 pixels wide, none 960). `read` quotes three kinds of place: a field of the book's record, whole (the title, the contributor, the publisher, the date); the text of a scan, for a year that only a volume's title page gives and for the heading or the list of names of a plate's account; and, marked `"on": "plate"`, words printed on the plate itself: the line that says who drew it and who put it on stone, and the name the plate prints for its bird, which is what ties the plate to the card. `check-fetched.py` finds the first two in the fetched files; the third was read on the fetched picture when the record was written, and no script reads it, which the script says with a count. **An old book prints old names.** Where the words a plate prints hold neither the card's English name nor its scientific name (35 of the plates from books that have a record), `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands; for 16 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume, and a second book for cards 305 and 466). `test/plates.test.mjs` fails on such a plate without a line and on a line that says a name is quoted where none is; that the old name is the card's bird is still a judgement, written down there. `evidence.names` is `printed` for these plates: the artists are those the plate prints, each with a year of death quoted from a fetched page. What the record states about rights is `pageSays.licence` with the field it stands in. Where it gives no such statement, `pageSays.rights` says what it does hold: `"none"` where it says nothing about rights at all, `"notice"` where all it says is a copyright notice, which is then quoted under `pageSays.copyrightNotice` with its field and its year. Only a ground that rests on years that were read allows either, and a notice is taken only beside `us-before-1929` and only of a year before 1929, where it cannot matter; beside another ground the import says that it is for the site owner to rule on. **`check-fetched.py` reads the words of a book's record, not only the names of its fields**: every field of the fetched record that speaks of rights, by its name or by its words, has to be one the plate's record quotes. The import reads no fetched file and cannot know, so a new record is done when both pass it. The fifth ground, `printed-by-1849`, is for plates whose artist's year of death was read nowhere: someone in print by 1849 was 16 or older then and nobody is known to have lived past 122, so the artist died by 1955, more than 70 years ago (the numbers are `PRINTED_BY` and `PAINTER_DEAD_BY` in the import, and the credit prints the two years). It asks for one year that was read, not a span and not "c."; six plates have it. (For the two from Spix's *Avium species novae* the record of the volume names an illustrator with his dates, "Schmidt, Matthias, 1749-1823", and the title page an engraver "M. Schmid"; whether they are one man is not settled, so the year is not counted.)
-- **The pictures are cut by `scripts/plates/cut-plate.py`**, the survey's cutter, in the repository so that a picture can be made again from its scan: it finds the paper's colour, keeps what is clearly darker or more saturated, drops small things (a caption, a plate number) and scales what is left into the card's picture box. A pixel of the scan is kept or left out; none is redrawn, recoloured or mirrored, and no model is in it. A record's `cut` holds what was set for a plate: a quarter turn for a plate bound sideways, a box for a page that holds more than the plate (Cassin's tint blocks). `cut-plate.py --check <folder>` cuts every picture that has a record again from the fetched files and compares the bytes; it needs numpy, pillow and scipy in the versions of `scripts/plates/requirements.txt`, which is why the data test runs it only with `PLATES_FETCHED` set and skips it where they are missing. **Every cut has to be looked at**: a white bird on white paper is cut away with the paper, and a bird in a painted scene has no paper behind it. Ten plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Pacific Sea-Eagle's shoulders): on the site's white ground the part reads as white, and on any other ground it would be a hole. The folder's README says how each book's plates were cut and what was seen.
-- **Every value a credit shows is quoted from a fetched file.** The files of Wikimedia Commons, renditions and file pages, were fetched on 4 December 2026, each once (the pictures themselves were cut on 3 December from an earlier fetch of the same bytes, which the folder's README says and each record's hashes hold), the leaves and records of the books at the Internet Archive on 4 and 5 December, and `scripts/plates/fetched.tsv` lists every file with its address, the time, its size and its SHA-256, the pages of people and books a record quotes included. A record names its two rows and quotes, under `read`, the page's words for the artist, the work, the date, each year of death and where the scan comes from. What no fetched page states is not shown: no work, "before" the artist's year of death where the page's date is a catalogue's bracket, no name for where a scan comes from where the page gives only an address. `scripts/plates/check-fetched.py <folder>` finds every row's file and every quoted passage in a folder that holds the fetched files (they are not in the repository), and with `PLATES_FETCHED=<folder>` the data test runs it. **A new record needs both**: the rows and the quotes; the import refuses it otherwise.
-- **A plate can be held back.** It keeps its record, and one line under `held` in `decisions.json` names it with the reason and what the reason rests on: the page's words, the licence the page states, or what a look at the cut showed (`seen`). The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those. Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins. 58 are held back: 8 whose file was changed after the scan was made (the page says so: in its file history for seven, in its "Other versions" field for card 303), 1 whose file carries a copyright notice (of 2012, in the file's embedded data), 36 whose page states CC BY or CC BY-SA, 1 whose page says that the plate shows another bird than the card's (the Emu's, card 286: a plate of the King Island emu), 7 whose cut loses a pale bird with the paper, and 5 whose bird stands in a painted scene. The last are a trial: five such plates from books were cut to see what the cutter makes of them, and they and every other plate from a book at the Internet Archive whose scene fills the page stay out until it is decided whether the site shows them. **The pack is not without birds in a scene**: the first import has at least 22 plates, files of Wikimedia Commons, whose bird stands in a vignette of ground, water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl), so the list of credits says only that the plates from books are held back for now. On the site a bird whose plate is held back is a bird without a plate.
-- **The grounds say what must be true, the record says where it was read.** `artist`: everyone the source names as an artist died more than 100 years ago (1925 or earlier), not only the artist the credit prints. **What is accounted for is the page's Artist field**, and beyond it whoever the hand review names: a person named elsewhere on the page (the engravers in the Date field of card 4, the author of the book in the Description of card 310) is not counted by the record itself. One such person mattered: the Toco Toucan's page (card 692) names John Gould in its Artist field and says in its Description that the illustration is by Edward Lear, so the review credits Lear and counts both. `test/plates.test.mjs` now fails on a record whose own quotes name a maker of the picture, with life dates, who is not counted; it reads only what a record quotes, so a page that names an illustrator in words no record quotes is still for a reader to find. `evidence.names` says how the names are accounted for: `one` (the source names one artist), `linked` (its page links every name to life dates, kept in `pageSays.people`), `review` (someone looked; `evidence.read` says where that is written, for the survey's plates `decisions.json`) or `printed` (the names the plate itself prints, for a plate from a book). `before-1870` and `old-publication` need the year and the source's own statement that the author died more than 100, or 70, years ago (a `PD-old-100` or `PD-old` tag on Commons, a sentence elsewhere); `us-before-1929` needs the year and `publishedIn`, and for a book the record's publisher field quoted for the place; `printed-by-1849` needs one year, 1849 or earlier, quoted from the volume. Where a named person's death year is stated by no fetched page, the plate goes by its publication date (`old-publication`) or is left out. Card ids are positional, so a regenerated `master.json` that shifts them fails the test and makes the import refuse.
-- **Nothing asks Wikimedia or the Internet Archive for anything.** The pictures are the site's own files and the credit is a plain link. No script, test or build step makes a request to a host of either, and `e2e/plates.spec.ts` fails if the page does.
-- **Offline.** The plates are excluded from the service worker's asset group: listed there they add a hash line each to `ngsw.json`, which every visitor's worker downloads (272 kB against 208 kB, measured when the pack had 414 plates). They are a `freshness` data group instead, cached as they are seen (up to 800 entries, 180 days) and served from that cache when the network has not answered within 4 s.
-- **The strings** are in `scripts/plates/strings.json`. `scripts/plates/add-strings.py` adds the missing ones to the template's `Other` sheet, runs `sync-i18n-sheets.py`, writes the translations that `strings.json` brings into the workbooks' empty cells (it never changes a cell that has a text) and regenerates the language files; it can be run again on a newer `master`. Every string of the pack (the option's name, the two sentences of the pack's note, "Plate credits", "Scan", the line that names where the scan comes from and the source, "Source", "Also on the plate", the sentence about the beak, the credits list's three paragraphs, the five grounds and the three sentences a ground can have beside it) is translated in German, Danish, Spanish, French, Japanese, Dutch, Polish, Portuguese and Ukrainian, except where the word is the same as the English one ("Scan" in German and Dutch, "via" in four languages); no native speaker has read those translations. Lithuanian and Turkish show them in English. Names of artists, works, libraries and sources are not translated. A string that is reworded leaves the workbooks only by taking them as `master` has them and running the script again, which is how the pack's note and the third paragraph of the credits list were changed. `test/plates.test.mjs` fails if one of the old switch's two strings comes back into a language file.
+- **It is the `assetPack` state, not a new one.**
+  Choosing "Historical plates" sets `assetPack` to `plates` through the same action and cookie as the other packs, and choosing "Silhouettes" sets it back.
+  It is a display option, not a filter: it is not in `SearchQuery`, Reset leaves it alone, and it changes no result.
+  Like every preference it is only stored once the cookie banner has been answered, either way; until then the choice lasts as long as the page does.
+- **Off by default,** by `DEFAULT_ASSET_PACK`.
+  Turning it on for everyone is that one constant;
+  the cookie logic and the link previews (pinned to the silhouettes in `card-previews.mjs`) already allow for it,
+  `asset-packs.spec.ts`,
+  `search.component.spec.ts` and the first test of `e2e/plates.spec.ts` are the ones that would need to say so.
+- **The page's plate follows the same choice.**
+  The page of a card was built to show a plate to every visitor, whatever pictures they had chosen for the cards.
+  With the pack's data that would have put a plate on the page of every card that has one (357 then) for everyone and fetched the credits file on the first of them,
+  while the pack is hidden and off by default everywhere else.
+  So `PagePlates.plateOf()` asks `pageShowsPlate(assetPack)` (in `asset-packs.ts`): a plate on the page for a visitor who has chosen the plates, and for nobody else.
+  The other way,
+  a plate on every card's page whatever the choice,
+  is that one function answering `true`;
+  the pack's note,
+  the first tests of `e2e/plates.spec.ts` and `e2e/card-page.spec.ts` and the specs of `PagePlates` would then need to say so,
+  and so would the link previews:
+  their renderer sets the silhouettes and fails on any request for an art pack while a card is drawn,
+  which the page's request for its plate is (tried: `build-pages` stops at the first card with a plate, "a preview was drawn with an art pack").
+- **The pack's note.**
+  For the plates,
+  `AssetPackDialogComponent` says what the pictures are,
+  that a bird's page shows its plate whole with the credit under it,
+  how many birds have one and that the others keep their silhouette,
+  and has a "Plate credits" button to the full list.
+  The two numbers are counted, from `extra-assets.json` and the cards in the store, and not typed.
+  The sentence is one translatable string with `{plates}` and `{birds}` where the numbers go,
+  so that a language can put them in its own order;
+  `test/plates.test.mjs` fails on a translation that loses one.
+  The other packs' texts and the dialog's title are as they were.
+- **The credit is under the plate on the bird's page.**
+  `assets/data/plates.json` (127 kB, 11 kB gzipped) is not in the bundle.
+  `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
+  The credit is the caption of `app-page-plate` (see "A bird's page"):
+  artist · work · year (41 of the 419 show no work,
+  all of them files of Wikimedia Commons:
+  one is shown only where the record quotes a fetched page for the title,
+  and the pack makes no title out of a page's citation of a book or a journal,
+  which is all most of the 41 have),
+  one line for where the scan is from,
+  the ground in words and after it the facts that ground has beside it for this plate ("The ground is said plate by plate" below),
+  any second species on the plate,
+  on a bird's page the sentence about the beak,
+  and a "Plate credits" button to the list.
+  It is not on the tiles of the list, and not on the card.
+  **The pack had an info button under the card for this** (`app-plate-credit`, a credit that opened over the card) while a card opened in a dialog;
+  the page has room for the credit in plain sight,
+  so the button,
+  its icon in the icon font and its string are gone,
+  and the credit has one place.
+  `PlateCreditsDialogComponent` is the list, every plate with the same things and the link, generated from the manifest; the button in the pack's note opens it too.
+  Above its rows the list says what the pictures are, where the scans come from and how they were fetched, and why a plate can be held back; `test/plates.test.mjs` holds the pack to those sentences.
+  - **Where the scan comes from.**
+    Where the page of a scan names the library,
+    museum or other holder the scan comes from (`scan` in `plates.json`, 203 of the 419),
+    the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
+    where it names nobody,
+    "Source: Wikimedia Commons".
+    A plate from a book at the Internet Archive always has the name:
+    it is the library the book's record names as its contributor ("Scan: Smithsonian Libraries, via Internet Archive"),
+    and the link is to the leaf in the Archive's book reader.
+    Either way it is one line, and the source's name is the link to the scan's own page, in a new tab.
+    Most of the names are libraries and museums; two are not (a website about birds on two plates, an auction house on one), which is why the list says "or other holder".
+    The name is the one the page writes, so the French national library's digital library is "Gallica Digital Library" on two plates and "Bibliothèque nationale de France" on a third.
+    "via" is a translatable string with `{institution}` and `{source}` where the names go (`SCAN_VIA`, `scanWords()` in `plates.service.ts`),
+    because the link stands in the middle of the sentence in some languages;
+    a translation that has lost one of the two places is not used.
+    The library that asks to be cited with a shelf mark (card 692) is named that way: its record has the citation, and the credit prints it in the place of the name.
+  - **On a phone** the plate and its credit are the last part of the page, as wide as the page less its margins (358px on a 390px screen, 288px on a 320px one).
+    `e2e/plates.spec.ts` opens the longest credits in Polish,
+    Dutch,
+    Japanese and Spanish at 390 and 320px and requires every line inside the credit,
+    the credit under the plate and inside the page,
+    and nothing over the link.
+    The link can run over two lines after a library's name, so a check that nothing lies over it has to look at each line's box and not at the middle of the box around both.
+  - **The words** are read through the component's `words()`,
+    not `| translate`:
+    a card's own address opens the page at once,
+    and the credits file is smaller than a language file,
+    so it can be there first.
+    The pack's note and the credits list are drawn after a click,
+    in front of everything else,
+    and keep the pipe,
+    except for the list's line that names where the scan comes from and the source and the facts beside a ground,
+    which go through a `words()` of its own so that they read as the credit's do.
+  - **The ground is said plate by plate.**
+    After the artist,
+    the work and the year the credit says why this plate is in the public domain:
+    one of five sentences (`GROUND_TEXT`),
+    with the artist who died last and the year after the `artist` ground.
+    Three things can be true of a plate that a reader of its ground should be told,
+    and each is then a sentence of its own after the ground,
+    under the plate and in the list (`groundFacts()` in `plates.service.ts`, from fields of the credit):
+    "The source states no rights in its record of the book."
+    (`rights: "none"`: the record of the book says nothing about rights at all, so that the plate stands on the years that were read and on nothing the source says),
+    "The source notes a copyright of 1855 in its record of the book and says nothing else about rights."
+    (`rights: "notice"` with `noticeYear`:
+    the six plates of Cassin's *Illustrations*,
+    whose record at the Internet Archive has no field about rights and one line of whose description is "Copyright 1855 by John Cassin";
+    they stand on the year and the place that were read),
+    and "Louis Agassiz Fuertes died in 1927."
+    (`last` and `died` beside a ground that rests on a year:
+    the plate is in the public domain because it was published in the United States before 1929,
+    and the credit does not leave out that its painter died less than 100 years ago).
+    No plate of the pack has the first or the third today:
+    no record of the pack says nothing about rights at all,
+    the one record with such a painter is held back,
+    and the made-up plate of the tests shows both.
+    **The six plates said "The source states no rights" until the line in the description was read**: the check read the names of the record's fields and not their words.
+    The sentences have `{year}`, and `{artist}` and `{year}`, where the year and the name go, and a translation that has lost a place is not used.
+    The year of a plate is not said again in the ground: it is in the first line of the credit.
+- **Beak direction.**
+  A plate is shown as it was drawn and is never flipped.
+  Which way a plate faces is only known from the survey's automatic reading (`plateFaces` in `scripts/plates/records.json`),
+  which nobody checked by hand:
+  it calls 110 of the 357 plates it read opposite to the printed card and 106 unclear,
+  the survey itself calls these calls noisy,
+  and a look at 56 plates found at least 4 read the wrong way,
+  in both directions.
+  The plates from books at the Internet Archive have no reading at all.
+  The beak filter and the bonus cards count the printed direction.
+  So every card that shows a plate,
+  whatever the reading says,
+  also shows the printed direction as a beak icon under the picture,
+  beside the eggs (`.beak.printed`; both icons, struck through, for a bird that faces neither way),
+  in the grid and on the card of the bird's page,
+  and the credit under the page's plate says so in words.
+  It is not under the eggs,
+  where the beak icon of a card on its page goes when it shows no plate:
+  a bird with five or six eggs fills that column,
+  and in the grid the marker ran 6px into the power band on the plates of such birds (40 when it was measured).
+  The strip it stands in is free on every plate because the cutter lays each one out in the same box of the card canvas,
+  which the card paints down to 62.3% of its height while the row ends at 69.7%;
+  a plate drawn outside that box would run under the marker.
+  `Beak direction` and the beak filter are untouched.
+  The other treatment,
+  leaving such plates out,
+  was an option of the first import and was not used:
+  because it goes by that unchecked reading it would drop some plates that agree with the card and keep some that do not.
+- **A plate is a picture and a record, and the import is the rule.**
+  `scripts/plates/records.json` holds one record per plate:
+  the credit (artist, work, date),
+  the source's name and the address of its page,
+  the address of the scan's page and who the scan comes from,
+  the two files the plate was fetched as (`fetched`),
+  the ground on which the plate is in the public domain,
+  what that ground rests on and where it was read (`evidence`),
+  the words of a fetched page for each thing the site shows (`read`),
+  the source's page in its own words (`pageSays`),
+  the settings its picture was cut with where it has any (`cut`),
+  and the picture's hash.
+  `scripts/plates/import-plates.py` reads the records, the list of plates that are held back, the pictures and the card data, **and nothing else**: no network, no page of any source, no survey folder.
+  It refuses a record that lacks what its ground needs,
+  that shows a value without the page's words for it,
+  or whose quoted words do not hold the value (the names of the artist line,
+  the title,
+  every year of the date,
+  the library;
+  for a book also the name its plate prints and,
+  on `us-before-1929`,
+  a place in the United States in the words of the record's publisher field),
+  naming the field,
+  and writes `plates.json` and the index.
+  Two things it cannot hold,
+  because it reads the record and nothing else:
+  that the quoted words are on the page (`check-fetched.py` does, with the fetched files at hand),
+  and that a painter who died less than 100 years ago is named beside a ground that rests on a year (`evidence.painter` is for whoever writes the record).
+  The pack has two sources,
+  files of Wikimedia Commons and leaves of books at the Internet Archive,
+  and a plate from another source passes with the same record;
+  `test/plates.test.mjs` runs the import on two made-up plates from a book.
+  Only the five public-domain grounds are accepted;
+  a record with a `licence` in the place of a `ground` is refused,
+  and so is a plate whose page states a licence that asks for credit beside its public-domain mark.
+  Listing a licence in the script's `ALLOWED_LICENCES` is not what allowing one takes:
+  the site has words for the five grounds only,
+  so a plate under a licence first needs its author,
+  the licence's name and link and "adapted" in the credit,
+  in the list and in every language (the folder's README has the list).
+  The 403 plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
+  what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
+  `scripts/plates/decisions.json` is the hand review of those plates (51 left out for good,
+  each with its reason;
+  corrected credits;
+  who each scan's Artist field names and where each year of death was read),
+  and the list of plates that are held back;
+  the import reads that list and nothing else of the file,
+  the test holds the records to the rest.
+  Nineteen of the birds the review left out have a record after all,
+  of another scan or another plate,
+  from a book at the Internet Archive;
+  `again` in that file names each with why the reason for the drop does not hold for it,
+  or that it does and the plate is held back,
+  and the test fails on a dropped bird with a record that is not there.
+- **A plate from a book at the Internet Archive** has the same record, read from other files.
+  The source's page is the book's page there and the scan's page, which the credit links to, is the leaf in the book reader.
+  `fetched.page` is the book's record (`https://archive.org/metadata/<item>`),
+  one row of the table that the plates of a book share (a `book` row, without a card),
+  and `fetched.rendition` the picture of the leaf from the book reader (its address asks for a width of 960 pixels and the reader answers with the next size it has:
+  the files are 1,011 to 1,887 pixels wide,
+  none 960).
+  `read` quotes three kinds of place:
+  a field of the book's record,
+  whole (the title, the contributor, the publisher, the date);
+  the text of a scan,
+  for a year that only a volume's title page gives and for the heading or the list of names of a plate's account;
+  and,
+  marked `"on": "plate"`,
+  words printed on the plate itself:
+  the line that says who drew it and who put it on stone,
+  and the name the plate prints for its bird,
+  which is what ties the plate to the card.
+  `check-fetched.py` finds the first two in the fetched files; the third was read on the fetched picture when the record was written, and no script reads it, which the script says with a count.
+  **An old book prints old names.**
+  Where the words a plate prints hold neither the card's English name nor its scientific name (35 of the plates from books that have a record),
+  `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
+  for 16 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume, and a second book for cards 305 and 466).
+  `test/plates.test.mjs` fails on such a plate without a line and on a line that says a name is quoted where none is; that the old name is the card's bird is still a judgement, written down there.
+  `evidence.names` is `printed` for these plates: the artists are those the plate prints, each with a year of death quoted from a fetched page.
+  What the record states about rights is `pageSays.licence` with the field it stands in.
+  Where it gives no such statement,
+  `pageSays.rights` says what it does hold:
+  `"none"` where it says nothing about rights at all,
+  `"notice"` where all it says is a copyright notice,
+  which is then quoted under `pageSays.copyrightNotice` with its field and its year.
+  Only a ground that rests on years that were read allows either,
+  and a notice is taken only beside `us-before-1929` and only of a year before 1929,
+  where it cannot matter;
+  beside another ground the import says that it is for the site owner to rule on.
+  **`check-fetched.py` reads the words of a book's record,
+  not only the names of its fields**:
+  every field of the fetched record that speaks of rights,
+  by its name or by its words,
+  has to be one the plate's record quotes.
+  The import reads no fetched file and cannot know, so a new record is done when both pass it.
+  The fifth ground,
+  `printed-by-1849`,
+  is for plates whose artist's year of death was read nowhere:
+  someone in print by 1849 was 16 or older then and nobody is known to have lived past 122,
+  so the artist died by 1955,
+  more than 70 years ago (the numbers are `PRINTED_BY` and `PAINTER_DEAD_BY` in the import, and the credit prints the two years).
+  It asks for one year that was read, not a span and not "c."; six plates have it.
+  (For the two from Spix's *Avium species novae* the record of the volume names an illustrator with his dates,
+  "Schmidt, Matthias, 1749-1823",
+  and the title page an engraver "M. Schmid";
+  whether they are one man is not settled,
+  so the year is not counted.)
+- **The pictures are cut by `scripts/plates/cut-plate.py`**,
+  the survey's cutter,
+  in the repository so that a picture can be made again from its scan:
+  it finds the paper's colour,
+  keeps what is clearly darker or more saturated,
+  drops small things (a caption, a plate number) and scales what is left into the card's picture box.
+  A pixel of the scan is kept or left out; none is redrawn, recoloured or mirrored, and no model is in it.
+  A record's `cut` holds what was set for a plate: a quarter turn for a plate bound sideways, a box for a page that holds more than the plate (Cassin's tint blocks).
+  `cut-plate.py --check <folder>` cuts every picture that has a record again from the fetched files and compares the bytes;
+  it needs numpy,
+  pillow and scipy in the versions of `scripts/plates/requirements.txt`,
+  which is why the data test runs it only with `PLATES_FETCHED` set and skips it where they are missing.
+  **Every cut has to be looked at**: a white bird on white paper is cut away with the paper, and a bird in a painted scene has no paper behind it.
+  Ten plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Pacific Sea-Eagle's shoulders):
+  on the site's white ground the part reads as white,
+  and on any other ground it would be a hole.
+  The folder's README says how each book's plates were cut and what was seen.
+- **Every value a credit shows is quoted from a fetched file.**
+  The files of Wikimedia Commons,
+  renditions and file pages,
+  were fetched on 4 December 2026,
+  each once (the pictures themselves were cut on 3 December from an earlier fetch of the same bytes, which the folder's README says and each record's hashes hold),
+  the leaves and records of the books at the Internet Archive on 4 and 5 December,
+  and `scripts/plates/fetched.tsv` lists every file with its address,
+  the time,
+  its size and its SHA-256,
+  the pages of people and books a record quotes included.
+  A record names its two rows and quotes, under `read`, the page's words for the artist, the work, the date, each year of death and where the scan comes from.
+  What no fetched page states is not shown:
+  no work,
+  "before" the artist's year of death where the page's date is a catalogue's bracket,
+  no name for where a scan comes from where the page gives only an address.
+  `scripts/plates/check-fetched.py <folder>` finds every row's file and every quoted passage in a folder that holds the fetched files (they are not in the repository),
+  and with `PLATES_FETCHED=<folder>` the data test runs it.
+  **A new record needs both**: the rows and the quotes; the import refuses it otherwise.
+- **A plate can be held back.**
+  It keeps its record,
+  and one line under `held` in `decisions.json` names it with the reason and what the reason rests on:
+  the page's words,
+  the licence the page states,
+  or what a look at the cut showed (`seen`).
+  The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
+  Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
+  58 are held back:
+  8 whose file was changed after the scan was made (the page says so: in its file history for seven, in its "Other versions" field for card 303),
+  1 whose file carries a copyright notice (of 2012, in the file's embedded data),
+  36 whose page states CC BY or CC BY-SA,
+  1 whose page says that the plate shows another bird than the card's (the Emu's, card 286: a plate of the King Island emu),
+  7 whose cut loses a pale bird with the paper,
+  and 5 whose bird stands in a painted scene.
+  The last are a trial:
+  five such plates from books were cut to see what the cutter makes of them,
+  and they and every other plate from a book at the Internet Archive whose scene fills the page stay out until it is decided whether the site shows them.
+  **The pack is not without birds in a scene**:
+  the first import has at least 22 plates,
+  files of Wikimedia Commons,
+  whose bird stands in a vignette of ground,
+  water and sky that the survey's cutter kept (the American Oystercatcher, the Common Kingfisher, the Snowy Owl),
+  so the list of credits says only that the plates from books are held back for now.
+  On the site a bird whose plate is held back is a bird without a plate.
+- **The grounds say what must be true, the record says where it was read.**
+  `artist`: everyone the source names as an artist died more than 100 years ago (1925 or earlier), not only the artist the credit prints.
+  **What is accounted for is the page's Artist field**,
+  and beyond it whoever the hand review names:
+  a person named elsewhere on the page (the engravers in the Date field of card 4, the author of the book in the Description of card 310) is not counted by the record itself.
+  One such person mattered:
+  the Toco Toucan's page (card 692) names John Gould in its Artist field and says in its Description that the illustration is by Edward Lear,
+  so the review credits Lear and counts both.
+  `test/plates.test.mjs` now fails on a record whose own quotes name a maker of the picture,
+  with life dates,
+  who is not counted;
+  it reads only what a record quotes,
+  so a page that names an illustrator in words no record quotes is still for a reader to find.
+  `evidence.names` says how the names are accounted for:
+  `one` (the source names one artist),
+  `linked` (its page links every name to life dates, kept in `pageSays.people`),
+  `review` (someone looked; `evidence.read` says where that is written, for the survey's plates `decisions.json`) or `printed` (the names the plate itself prints, for a plate from a book).
+  `before-1870` and `old-publication` need the year and the source's own statement that the author died more than 100,
+  or 70,
+  years ago (a `PD-old-100` or `PD-old` tag on Commons, a sentence elsewhere);
+  `us-before-1929` needs the year and `publishedIn`,
+  and for a book the record's publisher field quoted for the place;
+  `printed-by-1849` needs one year,
+  1849 or earlier,
+  quoted from the volume.
+  Where a named person's death year is stated by no fetched page, the plate goes by its publication date (`old-publication`) or is left out.
+  Card ids are positional, so a regenerated `master.json` that shifts them fails the test and makes the import refuse.
+- **Nothing asks Wikimedia or the Internet Archive for anything.**
+  The pictures are the site's own files and the credit is a plain link.
+  No script, test or build step makes a request to a host of either, and `e2e/plates.spec.ts` fails if the page does.
+- **Offline.**
+  The plates are excluded from the service worker's asset group:
+  listed there they add a hash line each to `ngsw.json`,
+  which every visitor's worker downloads (272 kB against 208 kB, measured when the pack had 414 plates).
+  They are a `freshness` data group instead, cached as they are seen (up to 800 entries, 180 days) and served from that cache when the network has not answered within 4 s.
+- **The strings** are in `scripts/plates/strings.json`.
+  `scripts/plates/add-strings.py` adds the missing ones to the template's `Other` sheet,
+  runs `sync-i18n-sheets.py`,
+  writes the translations that `strings.json` brings into the workbooks' empty cells (it never changes a cell that has a text) and regenerates the language files;
+  it can be run again on a newer `master`.
+  Every string of the pack (the option's name,
+  the two sentences of the pack's note,
+  "Plate credits",
+  "Scan",
+  the line that names where the scan comes from and the source,
+  "Source",
+  "Also on the plate",
+  the sentence about the beak,
+  the credits list's three paragraphs,
+  the five grounds and the three sentences a ground can have beside it) is translated in German,
+  Danish,
+  Spanish,
+  French,
+  Japanese,
+  Dutch,
+  Polish,
+  Portuguese and Ukrainian,
+  except where the word is the same as the English one ("Scan" in German and Dutch, "via" in four languages);
+  no native speaker has read those translations.
+  Lithuanian and Turkish show them in English.
+  Names of artists, works, libraries and sources are not translated.
+  A string that is reworded leaves the workbooks only by taking them as `master` has them and running the script again,
+  which is how the pack's note and the third paragraph of the credits list were changed.
+  `test/plates.test.mjs` fails if one of the old switch's two strings comes back into a language file.
 
 ## Data pipeline
 
-`scripts/` is maintainer tooling in groups — `transform/` (spreadsheets → JSON), `rulings/` (the official-rulings pipeline), `species/` (the species links), `images/` (card art), `plates/` (the historical plates pack) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md). **None of it runs during a build or in CI** (the exceptions are data tests that run a script to hold it to something, and write nothing in the tree: `extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index, `species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request, and `plates.test.mjs` runs `plates/import-plates.py`, plain Python with no package to install, on the committed record and on changed copies in a temp folder); the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app, with one addition: the two scripts in `fonts/` make three font files, which are committed too: the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site").
+`scripts/` is maintainer tooling in groups — `transform/` (spreadsheets → JSON),
+`rulings/` (the official-rulings pipeline),
+`species/` (the species links),
+`images/` (card art),
+`plates/` (the historical plates pack) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
+**None of it runs during a build or in CI** (the exceptions are data tests that run a script to hold it to something,
+and write nothing in the tree:
+`extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index,
+`species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request,
+`docs-lines.test.mjs` runs `docs/sentence-lines.mjs` on this file and `e2e/README.md`,
+and `plates.test.mjs` runs `plates/import-plates.py`,
+plain Python with no package to install,
+on the committed record and on changed copies in a temp folder);
+the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app,
+with one addition:
+the two scripts in `fonts/` make three font files,
+which are committed too:
+the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site").
 
-Source spreadsheets in [scripts/transform/](scripts/transform/), transformed by Jupyter notebooks that **write straight into `src/assets/data/`** (there is no `scripts/generated/` step, whatever old docs say):
+Source spreadsheets in [scripts/transform/](scripts/transform/),
+transformed by Jupyter notebooks that **write straight into `src/assets/data/`** (there is no `scripts/generated/` step, whatever old docs say):
 
-- [scripts/transform/json-transformer.ipynb](scripts/transform/json-transformer.ipynb) reads `wingspan-card-list.xlsx` (sheets `Birds`, `Hummingbirds`, `Goals`), `wingspan-note-list.xlsx` (sheets `Bonus`, `Birds` for native names/notes, `Parameters`), and `rulings/rulings.tsv`; assigns ids; converts LaTeX-ish ruling markup (`\textbf{}`, `\textit{}`, quotes) into HTML with `applink` attributes; attaches per-card `rulings` and `additionalRulings` (see "General rulings" below); and emits `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `goals.json`, `parameters.json`.
+- [scripts/transform/json-transformer.ipynb](scripts/transform/json-transformer.ipynb) reads `wingspan-card-list.xlsx` (sheets `Birds`, `Hummingbirds`, `Goals`),
+  `wingspan-note-list.xlsx` (sheets `Bonus`, `Birds` for native names/notes, `Parameters`),
+  and `rulings/rulings.tsv`;
+  assigns ids;
+  converts LaTeX-ish ruling markup (`\textbf{}`, `\textit{}`, quotes) into HTML with `applink` attributes;
+  attaches per-card `rulings` and `additionalRulings` (see "General rulings" below);
+  and emits `master.json`,
+  `hummingbirds.json`,
+  `bonus.json`,
+  `general.json`,
+  `goals.json`,
+  `parameters.json`.
 - [scripts/transform/language-to-json.ipynb](scripts/transform/language-to-json.ipynb) converts every `i18n/*.xlsx` (except `template.xlsx`) into `src/assets/data/i18n/<lang>.json`.
 
-Run either without Jupyter via `scripts/transform/run.py <notebook-name>`, which execs its code cells in order — that is how `rulings/refresh.sh` regenerates the data. Both notebooks resolve every path from the repo root, so they behave identically from Jupyter, from `run.py`, and from any cwd inside the checkout; don't reintroduce cwd-relative paths.
+Run either without Jupyter via `scripts/transform/run.py <notebook-name>`, which execs its code cells in order — that is how `rulings/refresh.sh` regenerates the data.
+Both notebooks resolve every path from the repo root, so they behave identically from Jupyter, from `run.py`, and from any cwd inside the checkout; don't reintroduce cwd-relative paths.
 
-`json-transformer.ipynb` is verified to regenerate all six JSON files **byte-identically** from the committed spreadsheets under pandas 3.0.1 (re-checked 2026-08-31, when `additionalRulings` became row references). If you change it, re-verify that way before committing regenerated data: `git show HEAD:src/assets/data/<f>.json` into a temp dir, run the notebook, `cmp` each file. Beware chained assignment — pandas 3 copy-on-write makes `df['col'].loc[mask] = x` a silent no-op, which previously would have blanked `Nest type` on the 8 brood parasites. Use `df.loc[mask, 'col'] = x`.
+`json-transformer.ipynb` is verified to regenerate all six JSON files **byte-identically** from the committed spreadsheets under pandas 3.0.1 (re-checked 2026-08-31,
+when `additionalRulings` became row references).
+If you change it, re-verify that way before committing regenerated data: `git show HEAD:src/assets/data/<f>.json` into a temp dir, run the notebook, `cmp` each file.
+Beware chained assignment — pandas 3 copy-on-write makes `df['col'].loc[mask] = x` a silent no-op, which previously would have blanked `Nest type` on the 8 brood parasites.
+Use `df.loc[mask, 'col'] = x`.
 
-Note `scripts/transform/wingspan-bonuscard-list.xlsx` is *not* read by the notebook — bonus card data comes from `wingspan-note-list.xlsx`. Only `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `extra-assets.json`, and `parameters.json` are consumed by the app; `goals.json` is generated but currently unused at runtime.
+Note `scripts/transform/wingspan-bonuscard-list.xlsx` is *not* read by the notebook — bonus card data comes from `wingspan-note-list.xlsx`.
+Only `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `extra-assets.json`, and `parameters.json` are consumed by the app; `goals.json` is generated but currently unused at runtime.
 
-`general.json` is the general rulings, keyed by **row position** (not by id — three ids appear more than once), and it is the only copy of their text. A bird's `additionalRulings` is a list of those row indices, and [src/app/store/card-data.ts](src/app/store/card-data.ts) resolves them back into ruling objects before anything else sees a card, so every consumer downstream — the detail dialogs, the rulings view, `rulings.spec.ts` — still sees the objects it always did. **Read master.json through `card-data.ts`, never directly**, or you will pin indices instead of rulings. The Python side has the same pair: `corpus.general_rows()` and `corpus.general_for(card, rows)`.
+`general.json` is the general rulings, keyed by **row position** (not by id — three ids appear more than once), and it is the only copy of their text.
+A bird's `additionalRulings` is a list of those row indices,
+and [src/app/store/card-data.ts](src/app/store/card-data.ts) resolves them back into ruling objects before anything else sees a card,
+so every consumer downstream — the detail dialogs,
+the rulings view,
+`rulings.spec.ts` — still sees the objects it always did.
+**Read master.json through `card-data.ts`, never directly**, or you will pin indices instead of rulings.
+The Python side has the same pair: `corpus.general_rows()` and `corpus.general_for(card, rows)`.
 
-Inlining the text instead cost 628 KB of master.json and 74 KB gzipped, because gzip's 32 KB window cannot see one copy of a ruling from the next — and GitHub Pages serves gzip, not brotli, even when a client offers brotli (brotli's larger window already deduped them, so it only saved 6 KB). It is also 696 KB less JavaScript to parse on every cold start, and 58 ruling objects in memory instead of 2028.
+Inlining the text instead cost 628 KB of master.json and 74 KB gzipped,
+because gzip's 32 KB window cannot see one copy of a ruling from the next — and GitHub Pages serves gzip,
+not brotli,
+even when a client offers brotli (brotli's larger window already deduped them, so it only saved 6 KB).
+It is also 696 KB less JavaScript to parse on every cold start, and 58 ruling objects in memory instead of 2028.
 
 ### General rulings (`additionalRulings`)
 
-A ruling row in `scripts/rulings/rulings.tsv` with no card name is *general* and fans out to many birds. That fan-out is two gates, not one:
+A ruling row in `scripts/rulings/rulings.tsv` with no card name is *general* and fans out to many birds.
+That fan-out is two gates, not one:
 
-1. **Candidates** — a regex per ruling id in [scripts/rulings/general_map.py](scripts/rulings/general_map.py). Deliberately broad; a false positive is recoverable here, a false negative is not.
-2. **Decision** — [scripts/rulings/applicability.json](scripts/rulings/applicability.json), per-card verdicts with reasons, generated by `scripts/rulings/audit.py` (Claude on Bedrock, run by hand, ~$3.50 for a full pass) and corrected by hand in `applicability-overrides.json`, which the generator never overwrites.
+1. **Candidates** — a regex per ruling id in [scripts/rulings/general_map.py](scripts/rulings/general_map.py).
+   Deliberately broad; a false positive is recoverable here, a false negative is not.
+2. **Decision** — [scripts/rulings/applicability.json](scripts/rulings/applicability.json),
+   per-card verdicts with reasons,
+   generated by `scripts/rulings/audit.py` (Claude on Bedrock, run by hand, ~$3.50 for a full pass) and corrected by hand in `applicability-overrides.json`,
+   which the generator never overwrites.
 
-`rulings` — the name the notebook imports — is both gates combined, so the notebook needs no changes. **Only a high-confidence `does_not_apply` removes a ruling**; anything the model was unsure of stays attached and is queued under `uncertain`, so hedging cannot silently delete content. Delete the JSON and behaviour reverts to regex-only.
+`rulings` — the name the notebook imports — is both gates combined, so the notebook needs no changes.
+**Only a high-confidence `does_not_apply` removes a ruling**; anything the model was unsure of stays attached and is queued under `uncertain`, so hedging cannot silently delete content.
+Delete the JSON and behaviour reverts to regex-only.
 
-Never put the audit — or any other model-calling stage — in the build path. The committed JSON is what the build reads, which keeps CI hermetic, deterministic and free. `src/app/store/rulings.spec.ts` pins per-ruling attachment counts, keyed by the ruling `id` that every entry in `rulings`/`additionalRulings` carries, so regenerating `master.json` or editing a predicate fails CI instead of quietly changing what players read; update the counts in the same commit and say why.
+Never put the audit — or any other model-calling stage — in the build path.
+The committed JSON is what the build reads, which keeps CI hermetic, deterministic and free.
+`src/app/store/rulings.spec.ts` pins per-ruling attachment counts,
+keyed by the ruling `id` that every entry in `rulings`/`additionalRulings` carries,
+so regenerating `master.json` or editing a predicate fails CI instead of quietly changing what players read;
+update the counts in the same commit and say why.
 
-[scripts/rulings/domain-knowledge.md](scripts/rulings/domain-knowledge.md) is the substantive background — how rulings reach a card, which sources are trustworthy, known failure modes, and the rules for judging applicability. It is fed to the model as prompt context, so **an error in it is a prompt bug that produces wrong rulings**, not just stale docs. Read it before touching any of this.
+[scripts/rulings/domain-knowledge.md](scripts/rulings/domain-knowledge.md) is the substantive background — how rulings reach a card,
+which sources are trustworthy,
+known failure modes,
+and the rules for judging applicability.
+It is fed to the model as prompt context, so **an error in it is a prompt bug that produces wrong rulings**, not just stale docs.
+Read it before touching any of this.
 
 ### Refreshing the rulings
 
-[scripts/rulings/refresh.sh](scripts/rulings/refresh.sh) is the whole pipeline in one command. It needs Bedrock credentials (`export AWS_PROFILE=...`) and Node 22 for the last stage, and it never pushes, deploys or commits — the working tree diff is the review.
+[scripts/rulings/refresh.sh](scripts/rulings/refresh.sh) is the whole pipeline in one command.
+It needs Bedrock credentials (`export AWS_PROFILE=...`) and Node 22 for the last stage, and it never pushes, deploys or commits — the working tree diff is the review.
 
 ```bash
 scripts/rulings/refresh.sh --dry-run     # report what every stage would do, call nothing
@@ -533,7 +2581,11 @@ scripts/rulings/refresh.sh               # the full pass
 scripts/rulings/refresh.sh --no-curate   # append new rulings but leave existing pages alone
 ```
 
-Six stages, each incremental and safe to re-run — a thread already judged is not paid for twice, a ruling already in the TSV is not appended twice, a card whose ruling list has not changed is not re-curated. With nothing new upstream the whole run is a free no-op, so `--dry-run` is the cheap way to see where things stand:
+Six stages,
+each incremental and safe to re-run — a thread already judged is not paid for twice,
+a ruling already in the TSV is not appended twice,
+a card whose ruling list has not changed is not re-curated.
+With nothing new upstream the whole run is a free no-op, so `--dry-run` is the cheap way to see where things stand:
 
 1. `fetch_stonemaier.py` — new comments from the FAQ pages into `stonemaier-comments.json`.
 2. `propose.py` — judge unseen threads into `proposals.json`.
@@ -542,34 +2594,144 @@ Six stages, each incremental and safe to re-run — a thread already judged is n
 5. `transform/run.py json-transformer` — regenerate `src/assets/data`.
 6. `npm run test:ci`.
 
-Two things make this safe to automate. First, **`proposals.json` and `curation.json` are review queues, not caches**: only high-confidence output is applied, and anything the model hedged on stays queued as pending for a human, so hedging can never silently publish or delete a ruling. Second, `curate.py` wraps the model in deterministic gates — it may be wrong about ordering, but a plan that drops a ruling, invents an id, or emits markup the renderer cannot handle (anything beyond `\textbf`/`\textit`, an unknown `[icon]` marker, curly quotes) is rejected before it reaches the TSV.
+Two things make this safe to automate.
+First,
+**`proposals.json` and `curation.json` are review queues,
+not caches**:
+only high-confidence output is applied,
+and anything the model hedged on stays queued as pending for a human,
+so hedging can never silently publish or delete a ruling.
+Second,
+`curate.py` wraps the model in deterministic gates — it may be wrong about ordering,
+but a plan that drops a ruling,
+invents an id,
+or emits markup the renderer cannot handle (anything beyond `\textbf`/`\textit`, an unknown `[icon]` marker, curly quotes) is rejected before it reaches the TSV.
 
-Curation edits `rulings.tsv` in place, and per-card display order *is* TSV row order (the notebook's `groupby().apply()` preserves it), so a reorder is a row reorder. Merging drops the absorbed rows' source URLs, which is why `propose.py` derives "already applied" from citations **unioned with** `curation.json`'s `superseded` list — from citations alone, every merged ruling would be re-appended on the next run, forever.
+Curation edits `rulings.tsv` in place, and per-card display order *is* TSV row order (the notebook's `groupby().apply()` preserves it), so a reorder is a row reorder.
+Merging drops the absorbed rows' source URLs,
+which is why `propose.py` derives "already applied" from citations **unioned with** `curation.json`'s `superseded` list — from citations alone,
+every merged ruling would be re-appended on the next run,
+forever.
 
-After a run: read the TSV diff, then the queues (`proposals.json` entries with `"review": "pending"`, `curation.json` plans with `confidence != high` or a non-empty `warnings`). If `rulings.spec.ts` failed, a general ruling's fan-out changed — update the pinned counts in the same commit and say why.
+After a run: read the TSV diff, then the queues (`proposals.json` entries with `"review": "pending"`, `curation.json` plans with `confidence != high` or a non-empty `warnings`).
+If `rulings.spec.ts` failed, a general ruling's fan-out changed — update the pinned counts in the same commit and say why.
 
 ### Species mapping
 
-`scripts/species/species-links.py` regenerates the species links from three inputs: Cornell's eBird taxonomy CSV (not committed; its URL and SHA-256 are in `ebird-match.json`), `wikidata.json` (one SPARQL query, committed, CC0; refreshing it needs `--fetch-wikidata --user-agent "<who you are, how to reach you>"`, because the script carries no User-Agent of its own and Wikimedia asks scripts to name their operator) and `allaboutbirds-guide-pages.txt` (which guide pages exist, from the Internet Archive's CDX index, because the guide itself sits behind a bot challenge). `ebird-match.json` is the review record: per card, the species, how it was matched and, for hand decisions, why. Run it whenever card data is regenerated, and when Cornell publishes a new taxonomy, with `--old-taxonomy` to list every card whose species concept changed. `EBIRD_TAXONOMY=<csv> npm run test:data` checks every code against the file.
+`scripts/species/species-links.py` regenerates the species links from three inputs:
+Cornell's eBird taxonomy CSV (not committed; its URL and SHA-256 are in `ebird-match.json`),
+`wikidata.json` (one SPARQL query,
+committed,
+CC0;
+refreshing it needs `--fetch-wikidata --user-agent "<who you are, how to reach you>"`,
+because the script carries no User-Agent of its own and Wikimedia asks scripts to name their operator) and `allaboutbirds-guide-pages.txt` (which guide pages exist,
+from the Internet Archive's CDX index,
+because the guide itself sits behind a bot challenge).
+`ebird-match.json` is the review record: per card, the species, how it was matched and, for hand decisions, why.
+Run it whenever card data is regenerated, and when Cornell publishes a new taxonomy, with `--old-taxonomy` to list every card whose species concept changed.
+`EBIRD_TAXONOMY=<csv> npm run test:data` checks every code against the file.
 
 ### Image tooling
 
-In [scripts/images/](scripts/images/); requires ImageMagick / cwebp / OpenCV and operates on the gitignored `new_assets/`: `psd-to-png.sh`, `organize-birds.py` (fuzzy-matches filenames to card names and renames to `<id>.png`), `process-silhouettes.py`, `flip-horizontal.sh`, `webp.sh` (bulk PNG/JPG → WebP), `index-extra-assets.sh` (regenerates `extra-assets.json` from directory listings), `ai-bird-art/`.
+In [scripts/images/](scripts/images/);
+requires ImageMagick / cwebp / OpenCV and operates on the gitignored `new_assets/`:
+`psd-to-png.sh`,
+`organize-birds.py` (fuzzy-matches filenames to card names and renames to `<id>.png`),
+`process-silhouettes.py`,
+`flip-horizontal.sh`,
+`webp.sh` (bulk PNG/JPG → WebP),
+`index-extra-assets.sh` (regenerates `extra-assets.json` from directory listings),
+`ai-bird-art/`.
 
 ### Bird art sent by players
 
-Players will be able to send a picture of a bird through an issue form. The form, and the place where a visitor sees the pictures, come in changes of their own; nothing shows them yet. What is here is where they go, and the only way in.
+Players will be able to send a picture of a bird through an issue form.
+The form, and the place where a visitor sees the pictures, come in changes of their own; nothing shows them yet.
+What is here is where they go, and the only way in.
 
-- **The pack is `src/assets/cards/birds-community/<card id>.webp` and `src/assets/data/community-art.json`**, `{ about, pictures: { "<id>": record } }`. **The credit file is the record and the index at once**: a card has a community picture exactly when its id is a key of `pictures`. It is not in `extra-assets.json` on purpose (that file is part of the bundle, and `extra-assets.test.mjs` leaves this folder out by name): whatever shows such a picture must show its credit, so it has this file in hand, and a second list could only disagree with it. A record is `bird`, `scientific`, `name`, an optional `link`, `licence` (`CC-BY-4.0` or `CC0-1.0`; each picture stays its artist's and is not under the repository's licence), `date`, `issue`, `changes` and the `sha256` of the served file.
-- **Never edit the file or the folder by hand.** [scripts/bird-art/bird-art.mjs](scripts/bird-art/bird-art.mjs) writes both in one step (`import`, `remove`, `rename`) and never overwrites: a bird that has a picture keeps it unless `--swap` is given. `test/bird-art.test.mjs` fails on a picture without a record, a record without its picture, a hash that is not the file's, a stored file that is not a 680×1020 WebP holding nothing but the picture, and a record whose `bird` is not the card with that id. The last is the positional ids again (see "Card IDs are positional"): regenerated card data that shifts ids fails there until each picture is moved to the id of the bird its record names.
-- **The app does not read the file yet.** It ships as `assets/data/community-art.json` and no page asks for it. The folder's `.gitkeep` is kept out of the build by `angular.json` (the `**/.gitkeep` line, in the build options' list of assets and in the copy of that list the `ai-pack` configuration has): Angular leaves a `.gitkeep` out by itself only at the top of an assets folder. `test/bird-art.test.mjs` reads both lists, and `e2e/bird-art.spec.ts` looks for the file in the build.
-- **Everything from the form is a stranger's data.** The name is stored exactly as typed (refused only when empty, over 80 characters, or holding a line break or a control character), and it is text: **whatever renders it must not read it as Markdown or HTML**, so no `innerHTML` and no `IconizePipe`. The link (`https` only, 200 characters as it is stored, which is as a browser writes it: a letter outside the plain Latin ones counts six or nine) belongs in an `href` and nowhere else. Nothing from the form becomes part of a path or a command; the file is named after the card id, which comes from the site's own data. The picture is PNG or JPEG by its content, is refused from its header above 40 million pixels, and is stored encoded anew, so nothing of the sent file but its pixels reaches the site. The header is read the way a decoder walks it (`picture.mjs`), because a file can be made to show a simpler reader one size and the decoder another; a change to that reader needs the made-up files in `test/bird-art.test.mjs` to stay refused.
-- **The script uses the browser as its codec.** The repository has no library that reads a JPEG or writes a WebP; the Chromium of `@playwright/test` does both (`scripts/bird-art/browser.mjs`), started so that no host name resolves, with every request refused and the command failing if one was attempted, and in Chromium's sandbox where that starts (Playwright leaves it off unless asked; where it does not start the command says so in its first line, before the browser is handed the file, so the line is there for a file that is refused once the decoder has had it too). That is why the commands are tested in a Playwright spec, `e2e/bird-art.spec.ts`, and why `preview` needs a build. The tests' pictures are plain shapes they draw when they run: **no picture file is committed as a fixture**, and none may be.
-- **What a card prints over its picture is in `scripts/bird-art/card-window.mjs`**, measured on the built site per card kind: the name row of a bird card ends 15.7% down a 2:3 picture and its power begins at 74.1%; the name box of a hummingbird card reaches 19.8%, and the card's lower edge cuts the picture at 89.1%. `e2e/bird-art.spec.ts` measures the same boxes on the build under test, so a change to a card's layout (`.grey-square`, `.title-border`, `.power-row`, the wingspan, `.green-square`, `.lower-column`, or the `background-size` and `background-position` of `.content-wrapper`) fails there; change the numbers in the same commit.
-- [scripts/bird-art/README.md](scripts/bird-art/README.md) has the commands, the rows of the review the script makes, and what it cannot see: a redrawn copy, a picture from an AI tool that was saved again, and what taking out a plain background leaves behind.
+- **The pack is `src/assets/cards/birds-community/<card id>.webp` and `src/assets/data/community-art.json`**, `{ about, pictures: { "<id>": record } }`.
+  **The credit file is the record and the index at once**: a card has a community picture exactly when its id is a key of `pictures`.
+  It is not in `extra-assets.json` on purpose (that file is part of the bundle, and `extra-assets.test.mjs` leaves this folder out by name):
+  whatever shows such a picture must show its credit,
+  so it has this file in hand,
+  and a second list could only disagree with it.
+  A record is `bird`,
+  `scientific`,
+  `name`,
+  an optional `link`,
+  `licence` (`CC-BY-4.0` or `CC0-1.0`; each picture stays its artist's and is not under the repository's licence),
+  `date`,
+  `issue`,
+  `changes` and the `sha256` of the served file.
+- **Never edit the file or the folder by hand.**
+  [scripts/bird-art/bird-art.mjs](scripts/bird-art/bird-art.mjs) writes both in one step (`import`, `remove`, `rename`) and never overwrites: a bird that has a picture keeps it unless `--swap` is given.
+  `test/bird-art.test.mjs` fails on a picture without a record,
+  a record without its picture,
+  a hash that is not the file's,
+  a stored file that is not a 680×1020 WebP holding nothing but the picture,
+  and a record whose `bird` is not the card with that id.
+  The last is the positional ids again (see "Card IDs are positional"): regenerated card data that shifts ids fails there until each picture is moved to the id of the bird its record names.
+- **The app does not read the file yet.**
+  It ships as `assets/data/community-art.json` and no page asks for it.
+  The folder's `.gitkeep` is kept out of the build by `angular.json` (the `**/.gitkeep` line, in the build options' list of assets and in the copy of that list the `ai-pack` configuration has):
+  Angular leaves a `.gitkeep` out by itself only at the top of an assets folder.
+  `test/bird-art.test.mjs` reads both lists, and `e2e/bird-art.spec.ts` looks for the file in the build.
+- **Everything from the form is a stranger's data.**
+  The name is stored exactly as typed (refused only when empty, over 80 characters, or holding a line break or a control character),
+  and it is text:
+  **whatever renders it must not read it as Markdown or HTML**,
+  so no `innerHTML` and no `IconizePipe`.
+  The link (`https` only, 200 characters as it is stored, which is as a browser writes it: a letter outside the plain Latin ones counts six or nine) belongs in an `href` and nowhere else.
+  Nothing from the form becomes part of a path or a command; the file is named after the card id, which comes from the site's own data.
+  The picture is PNG or JPEG by its content, is refused from its header above 40 million pixels, and is stored encoded anew, so nothing of the sent file but its pixels reaches the site.
+  The header is read the way a decoder walks it (`picture.mjs`),
+  because a file can be made to show a simpler reader one size and the decoder another;
+  a change to that reader needs the made-up files in `test/bird-art.test.mjs` to stay refused.
+- **The script uses the browser as its codec.**
+  The repository has no library that reads a JPEG or writes a WebP;
+  the Chromium of `@playwright/test` does both (`scripts/bird-art/browser.mjs`),
+  started so that no host name resolves,
+  with every request refused and the command failing if one was attempted,
+  and in Chromium's sandbox where that starts (Playwright leaves it off unless asked;
+  where it does not start the command says so in its first line,
+  before the browser is handed the file,
+  so the line is there for a file that is refused once the decoder has had it too).
+  That is why the commands are tested in a Playwright spec, `e2e/bird-art.spec.ts`, and why `preview` needs a build.
+  The tests' pictures are plain shapes they draw when they run: **no picture file is committed as a fixture**, and none may be.
+- **What a card prints over its picture is in `scripts/bird-art/card-window.mjs`**,
+  measured on the built site per card kind:
+  the name row of a bird card ends 15.7% down a 2:3 picture and its power begins at 74.1%;
+  the name box of a hummingbird card reaches 19.8%,
+  and the card's lower edge cuts the picture at 89.1%.
+  `e2e/bird-art.spec.ts` measures the same boxes on the build under test,
+  so a change to a card's layout (`.grey-square`,
+  `.title-border`,
+  `.power-row`,
+  the wingspan,
+  `.green-square`,
+  `.lower-column`,
+  or the `background-size` and `background-position` of `.content-wrapper`) fails there;
+  change the numbers in the same commit.
+- [scripts/bird-art/README.md](scripts/bird-art/README.md) has the commands,
+  the rows of the review the script makes,
+  and what it cannot see:
+  a redrawn copy,
+  a picture from an AI tool that was saved again,
+  and what taking out a plain background leaves behind.
 
 ## Conventions
 
-- Semicolons are omitted in TypeScript. Store files use 4-space indentation; components use 2-space.
+- Semicolons are omitted in TypeScript.
+  Store files use 4-space indentation; components use 2-space.
 - Card fields are accessed by their human-readable spreadsheet names (`card['Egg limit']`, `card['Nest type']`, `card['Victory points']`) — bracket notation with spaces is normal here.
-- `eslint.config.js` (flat config, angular-eslint) mirrors what tslint enforced: `semi: never`, single quotes, `max-len` 140 with regex literals exempt, `eqeqeq`. Directive selectors must be `app`-prefixed camelCase (`appLinkWatcher`, `appFitText`), components `app`-prefixed kebab-case. Four rules are off on purpose and each carries the reason inline — read those before turning one on.
+- `eslint.config.js` (flat config, angular-eslint) mirrors what tslint enforced: `semi: never`, single quotes, `max-len` 140 with regex literals exempt, `eqeqeq`.
+  Directive selectors must be `app`-prefixed camelCase (`appLinkWatcher`, `appFitText`), components `app`-prefixed kebab-case.
+  Four rules are off on purpose and each carries the reason inline — read those before turning one on.
+- This file and `e2e/README.md` are written one sentence a line,
+  and a sentence of more than 200 characters one part a line,
+  so that two pull requests that add to the same paragraph change different lines and can be merged one after the other.
+  A new spec or test gets a line of its own,
+  beside the lines about the same part of the site and not at the end of its paragraph:
+  two pull requests that each add a line at the same place still conflict.
+  After a change to either file run `npm run docs:lines`, which puts the lines right and changes no word.
+  `test/docs-lines.test.mjs` fails, with the line and that command, when a file is not in that form.
