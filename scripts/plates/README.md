@@ -550,8 +550,8 @@ first 403.
 
 **The cut.** The pictures were cut on 5 December 2026 by `cut-plate.py`, from the renditions in
 the table; ten of the nineteen with settings, which are in the record's `cut` ("The cut", above),
-and `cut-plate.py --check` makes each of them again, byte for byte. Each cut was compared with
-its scan by eye twice, the second time by a reader who had only the scan, the cut and the names
+and `cut-plate.py --check` makes each of them again, byte for byte. Each cut was looked at
+beside its scan twice, the second time by a reader who had only the scan, the cut and the names
 on record for the bird. A plate is here only where both looks took the cut for the whole bird
 and the plate for the card's bird; where a look found a fault, the plate was cut again with
 other settings of the same cutter and looked at again from the start, or left out. Then a script
