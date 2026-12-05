@@ -58,7 +58,8 @@ export class DailyRevealComponent {
   readonly flavour = computed(() => String(this.answer()['Flavor text'] ?? '').trim())
   /**
    * The picture did not arrive: without a connection the service worker has only the birds this
-   * browser has been shown. The plate stays, empty, as a card of the list is drawn without its bird.
+   * browser has been shown. The picture's place stays, empty, as a card of the list is drawn without
+   * its bird.
    */
   readonly pictureLost = signal(false)
 

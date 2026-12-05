@@ -6,6 +6,7 @@ import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { AnalyticsService } from '../analytics.service'
 import { BirdCard, isBirdCard } from '../store/app.interfaces'
 import { initialState } from '../store/app.reducer'
+import { DEFAULT_ASSET_PACK, PLATES, hasPlate } from '../store/asset-packs'
 import { birdCards } from '../store/card-data'
 import { TranslatePipe } from '../translate.pipe'
 import { answerOf, guessable } from './daily-game'
@@ -31,8 +32,11 @@ describe('DailyPageComponent', () => {
     birdCards.filter(card => inPool(card) && scheduleKey(card) !== scheduleKey(answer(number))).slice(0, count)
   const names = () => sent.map(([name]) => name)
 
-  /** Opens the page at noon of the day of puzzle No. `number` (No. 0 is the day before the first). */
-  function open({ accepted = true, number = TODAY, hour = 12, minute = 0 } = {}) {
+  /**
+   * Opens the page at noon of the day of puzzle No. `number` (No. 0 is the day before the first),
+   * for a visitor whose "Bird display" is `display`.
+   */
+  function open({ accepted = true, number = TODAY, hour = 12, minute = 0, display = DEFAULT_ASSET_PACK } = {}) {
     const [year, month, day] = dateOf(number).split('-').map(Number)
     jasmine.clock().mockDate(new Date(year, month - 1, day, hour, minute))
     counting = signal(accepted)
@@ -40,7 +44,7 @@ describe('DailyPageComponent', () => {
     TestBed.configureTestingModule({
       imports: [DailyPageComponent],
       providers: [
-        provideMockStore({ initialState: { app: initialState } }),
+        provideMockStore({ initialState: { app: { ...initialState, assetPack: display } } }),
         provideRouter([]),
         TranslatePipe,
         { provide: AnalyticsService, useValue: {
@@ -156,6 +160,8 @@ describe('DailyPageComponent', () => {
     expect(reveal.querySelector('.result').textContent).toBe('Solved in 3!')
     expect(reveal.querySelector('.flavour').textContent).toBe(bird['Flavor text'])
     expect(bird['Flavor text'].length).toBeGreaterThan(20)
+    // The day's bird has a historical plate, and this visitor has not chosen the plates.
+    expect(hasPlate(bird.id)).toBe(true)
     expect(reveal.querySelector('.plate img').getAttribute('src')).toBe(`assets/cards/birds/${bird.id}.webp`)
     expect(reveal.querySelector('.plate img').getAttribute('alt')).toBe(`Picture of ${bird['Common name']}`)
     const link = reveal.querySelector('a.card')
@@ -164,6 +170,29 @@ describe('DailyPageComponent', () => {
     expect(element.querySelector('[appAnalyticsEvent], [appanalyticsevent]')).toBeNull()
     expect(element.querySelector('#daily-guess')).toBeNull()
     expect(element.querySelector('.said').textContent).toContain(`Solved in 3! Today's bird: ${bird['Common name']}.`)
+  })
+
+  // The plates are a display a visitor chooses, and the reveal shows what a guess shows.
+  it('reveals the bird as its plate to a visitor who chose the plates, and as a silhouette to one who chose none', () => {
+    const bird = answer()
+    const [withPlate, withoutPlate] = [true, false].map(has => wrong(400).find(card => hasPlate(card.id) === has))
+    const drawn = () => ['app-daily-reveal .plate img', 'app-daily-row img.thumb']
+      .flatMap(selector => [...element.querySelectorAll(selector)].map(picture => picture.getAttribute('src')))
+
+    open({ display: PLATES })
+    guess(withPlate, withoutPlate, bird)
+    // The reveal, then the rows, newest first: a plate for each bird that has one.
+    expect(drawn()).toEqual([
+      `assets/cards/birds-plates/${bird.id}.webp`,
+      `assets/cards/birds-plates/${bird.id}.webp`,
+      `assets/cards/birds/${withoutPlate.id}.webp`,
+      `assets/cards/birds-plates/${withPlate.id}.webp`,
+    ])
+
+    localStorage.removeItem(STORAGE_KEY)
+    open()
+    guess(withPlate, withoutPlate, bird)
+    expect(drawn()).toEqual([bird.id, bird.id, withoutPlate.id, withPlate.id].map(id => `assets/cards/birds/${id}.webp`))
   })
 
   // Without a connection the service worker has only the birds this browser has been shown.

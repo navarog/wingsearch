@@ -1,10 +1,12 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { DAILY_TITLE } from '../src/app/daily/daily-route'
 import { numberOn } from '../src/app/daily/daily-schedule'
 import { Told, heard, leave, visitor } from './analytics-stand-in'
 import {
-  CONTROLS, TODAY, ZONE, answerOf, at, atRest, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows, stored,
-  tabTo, taps, wrongGuessThat, wrongGuesses,
+  CONTROLS, TODAY, ZONE, answerOf, at, atRest, birdNamed, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows,
+  stored, tabTo, taps, wrongGuessThat, wrongGuesses,
 } from './daily'
 import { test, expect, expectPath, openFilters, searchBox, tiles } from './fixtures'
 
@@ -379,6 +381,85 @@ test(waysOut, async ({ page, isMobile }) => {
     expect(await held(), 'the list\'s width at the puzzle').toBe('')
   }
   await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
+})
+
+// The historical plates are a "Bird display" a visitor chooses, and the puzzle draws its birds in
+// the chosen display, in the reveal as beside a guess. The reveal has no place for a plate's
+// credit; the bird's page has. So on a day whose bird has a plate, a visitor who chose nothing is
+// sent nothing of the plates, from the first load to the bird's own page: no plate's file, and
+// not the file of the plates' credits. A visitor who chose the plates sees the plate in the
+// reveal, and "See the whole card" leads to the page where it stands with its credit.
+test.describe('on a day whose bird has a historical plate', () => {
+  const PLATES: Record<string, unknown> =
+    JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'extra-assets.json'), 'utf8')).plates
+  const hasPlate = (bird: { id: number }) => !!PLATES[bird.id]
+  /** The first such day of the puzzle's first weeks. */
+  const DAY = Array.from({ length: 30 }, (_, index) => index + 1).find(number => hasPlate(answerOf(number)))
+  const BIRD = answerOf(DAY)
+  const WITH_PLATE = wrongGuessThat(hasPlate, DAY)
+  const WITHOUT = wrongGuessThat(bird => !hasPlate(bird), DAY)
+  const OF_THE_PLATES = /\/assets\/cards\/birds-plates\/|\/assets\/data\/plates\.json/
+  const silhouette = (bird: { id: number }) => `assets/cards/birds/${bird.id}.webp`
+  const plate = (bird: { id: number }) => `assets/cards/birds-plates/${bird.id}.webp`
+
+  /** Plays the day to its end in three guesses, and answers with the reveal's picture once it is loaded. */
+  async function solve(page: Page) {
+    await openDaily(page, at(DAY))
+    await guess(page, WITH_PLATE)
+    await guess(page, WITHOUT)
+    await guess(page, BIRD['Common name'])
+    await expect(reveal(page).locator('.result')).toHaveText('Solved in 3!')
+    const picture = reveal(page).locator('.plate img')
+    await expect.poll(() => picture.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true)
+    await expect(picture).not.toHaveClass(/lost/)
+    return picture
+  }
+  /** The pictures beside the guesses, newest first. */
+  const thumbs = (page: Page) => rows(page).locator('img.thumb')
+    .evaluateAll((pictures: HTMLImageElement[]) => pictures.map(picture => picture.getAttribute('src')))
+
+  test('a visitor who chose no display is sent no plate and no credits, from the first load to the bird\'s page', async ({
+    page, guard,
+  }) => {
+    expect(DAY, 'a day of the first thirty whose bird has a plate').toBeGreaterThan(0)
+    const picture = await solve(page)
+    await expect(picture).toHaveAttribute('src', silhouette(BIRD))
+    expect(await thumbs(page)).toEqual([BIRD, birdNamed(WITHOUT), birdNamed(WITH_PLATE)].map(silhouette))
+
+    await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
+    await expectPath(page, `card/${BIRD.id}`)
+    const dialog = page.getByRole('dialog')
+    await expect(dialog.locator('app-bird-card .title')).toHaveText(BIRD['Common name'])
+    await expect(dialog.getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
+    await page.locator('.card-page').evaluate(scroller => scroller.scrollTo(0, scroller.scrollHeight))
+    await expect(dialog.locator('app-page-plate')).toHaveCount(0)
+    await page.waitForLoadState('networkidle')
+
+    expect(guard.requests.filter(url => OF_THE_PLATES.test(url)), 'requests for a plate or for the plates\' credits').toEqual([])
+    // The same list does hold the day's bird as the reveal drew it, so it is the list to look in.
+    expect(guard.requests.filter(url => url.endsWith('/' + silhouette(BIRD))).length).toBeGreaterThan(0)
+  })
+
+  test('a visitor who chose the historical plates sees the plate in the reveal, and its credit on the bird\'s page', async ({
+    page, context, baseURL,
+  }) => {
+    const { hostname } = new URL(baseURL)
+    await context.addCookies(Object.entries({ consent: 'denied', assetPack: 'plates' })
+      .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
+    const picture = await solve(page)
+    await expect(picture).toHaveAttribute('src', plate(BIRD))
+    expect(await picture.evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight])).toEqual([446, 684])
+    // Beside a guess: the plate of a bird that has one, the silhouette of one that has none.
+    expect(await thumbs(page)).toEqual([plate(BIRD), silhouette(birdNamed(WITHOUT)), plate(birdNamed(WITH_PLATE))])
+    await expect(reveal(page).locator('figcaption, .credit')).toHaveCount(0)
+
+    await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
+    await expectPath(page, `card/${BIRD.id}`)
+    const whole = page.getByRole('dialog').locator('app-page-plate')
+    await whole.locator('.frame').scrollIntoViewIfNeeded()
+    await expect(whole.getByRole('img')).toHaveAttribute('src', new RegExp(`${plate(BIRD)}$`))
+    await expect(whole.locator('figcaption .credit')).toHaveText(/\S/)
+  })
 })
 
 test('with storage refused the game is played, and the page says nothing can be kept', async ({ page }) => {

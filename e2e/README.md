@@ -96,7 +96,7 @@ The third test is the daily puzzle with that same worker, one that has only what
 itself: without a connection `/birdle` must be answered by the worker with status 200, the tab
 must have the puzzle's title (the worker answers with the list's page, whose title is the list's),
 and a game is played to its end. The pictures of the two guessed birds and of the reveal cannot arrive, and
-each must then not be drawn at all, with the reveal's plate keeping its shape.
+each must then not be drawn at all, with the picture's place in the reveal keeping its shape.
 
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid, follows a link in one
 of its rulings to another card and walks the history: bird to bird, bird to bonus card, from a card
@@ -354,6 +354,12 @@ back in its bar, Close, Escape and, in a window on a desk, a click beside the sh
 list, from where Back is the card again and then the solved puzzle. The click beside the sheet is
 at a place and not on an element, so it waits for nothing by itself: a dialog opens at four fifths
 of its size and grows, and the test waits until it has before it measures where the sheet begins.
+The first day whose bird has a historical plate is played twice. By a visitor who chose no "Bird
+display": the reveal and the guesses are silhouettes, and from the first load to the bird's own
+page nothing is asked for under `assets/cards/birds-plates/` and `assets/data/plates.json` is not
+asked for. By a visitor who chose the historical plates: the reveal's picture is the plate's
+file, loaded, a guessed bird that has a plate is drawn with it and one that has none as a
+silhouette, and "See the whole card" leads to the page where the plate has its credit.
 With `localStorage` refused the game is played and the page says nothing can be kept. The
 question of "Clear my results" is answered with keys alone, and what has the focus
 (`document.activeElement`) is read after every key: the question's safe answer when it is asked,
