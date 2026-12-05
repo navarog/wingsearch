@@ -2299,6 +2299,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 and write nothing in the tree:
 `extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index,
 `species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request,
+`docs-lines.test.mjs` runs `docs/sentence-lines.mjs` on this file and `e2e/README.md`,
 and `plates.test.mjs` runs `plates/import-plates.py`,
 plain Python with no package to install,
 on the committed record and on changed copies in a temp folder);
