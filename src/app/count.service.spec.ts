@@ -82,7 +82,9 @@ function browse({ host = LIVE_HOST, address = `https://${host}/wingsearch/`, ref
     navigator: only('navigator', { webdriver }),
     get parent() { return framed ? ({} as Window) : window },
     fetch: (url: string, init: RequestInit) => {
-      const asked = new URL(url)
+      // An address without a host is a request to the page's own, as a browser makes it: it is
+      // written down like any other, so that a count sent to an empty address is seen.
+      const asked = new URL(url, address)
       sent.push({ url, to: asked.origin + asked.pathname, fields: Object.fromEntries(asked.searchParams), init, at: now })
       if (fails === 'throws')
         throw new TypeError('Failed to fetch')
