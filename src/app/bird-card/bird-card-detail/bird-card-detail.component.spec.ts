@@ -4,7 +4,7 @@ import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
-import { BirdCardDetailComponent } from './bird-card-detail.component'
+import { BirdCardDetailComponent, WHOLE_WITHIN } from './bird-card-detail.component'
 import { IconizePipe } from '../../iconize.pipe'
 import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
@@ -310,6 +310,144 @@ describe('BirdCardDetailComponent', () => {
 
       expect(el.querySelector('summary').textContent.trim()).toBe('Die Karte in Worten')
       expect(el.querySelector('.power .intro').textContent).toBe('Bei Aktivierung: ')
+    })
+  })
+
+  describe('shown when it is whole', () => {
+    // A symbol is a file of its own. Here none arrives by itself: what the test browser makes of the
+    // addresses is kept from the page, and the spec says when a picture has come, or has failed.
+    const quiet = (event: Event) => {
+      if (event.isTrusted && event.target instanceof HTMLImageElement)
+        event.stopImmediatePropagation()
+    }
+    const pictures = (el: HTMLElement) => Array.from(el.querySelectorAll<HTMLImageElement>('.sheet img'))
+    const frames = async (count: number) => {
+      for (let i = 0; i < count; i++)
+        await new Promise(done => requestAnimationFrame(done))
+    }
+    // The page as it is drawn: whether it still holds its content back.
+    const held = (el: HTMLElement) => {
+      fixture.detectChanges()
+      return el.querySelector('.card-page').classList.contains('arriving')
+    }
+    // Whether it is shown within some frames. The page's own limit is on a clock that stands still here.
+    const whole = async (el: HTMLElement) => {
+      for (let i = 0; i < 30 && held(el); i++)
+        await frames(1)
+      return !held(el)
+    }
+    // The fonts, which are here unless a spec says otherwise: those of the test page are not waited for.
+    let fonts: jasmine.Spy
+
+    beforeEach(() => {
+      spyOnProperty(HTMLImageElement.prototype, 'complete', 'get').and.returnValue(false)
+      fonts = spyOnProperty(document, 'fonts', 'get').and.returnValue({ ready: Promise.resolve() } as unknown as FontFaceSet)
+      document.addEventListener('load', quiet, true)
+      document.addEventListener('error', quiet, true)
+      jasmine.clock().install()
+    })
+
+    afterEach(() => {
+      jasmine.clock().uninstall()
+      document.removeEventListener('load', quiet, true)
+      document.removeEventListener('error', quiet, true)
+    })
+
+    it('holds what the sheet has back until every symbol in it has arrived', async () => {
+      const el = open(byName('Acorn Woodpecker'))
+      const symbols = pictures(el)
+
+      // The power and the appendix entry are written with symbols.
+      expect(symbols.length).toBeGreaterThan(1)
+      expect(held(el)).toBe(true)
+      expect(el.querySelector('.sheet').getAttribute('aria-busy')).toBe('true')
+      // Laid out all the same: the fonts are asked for by a text that has its place.
+      expect(el.querySelector('h1').textContent).toBe('Acorn Woodpecker')
+
+      // All but one have come: still held, however many frames pass.
+      symbols.slice(1).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      await frames(4)
+      expect(held(el)).toBe(true)
+
+      symbols[0].dispatchEvent(new Event('load'))
+      expect(await whole(el)).toBe(true)
+      expect(el.querySelector('.sheet').hasAttribute('aria-busy')).toBe(false)
+    })
+
+    it('holds it back until the fonts are here as well', async () => {
+      let fontsHere: () => void
+      const ready = new Promise<void>(done => fontsHere = done)
+      fonts.and.returnValue({ ready } as unknown as FontFaceSet)
+      const el = open(byName('Acorn Woodpecker'))
+
+      pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      await frames(4)
+      expect(held(el)).toBe(true)
+
+      fontsHere()
+      expect(await whole(el)).toBe(true)
+    })
+
+    it('counts a symbol that fails as arrived', async () => {
+      const el = open(byName('Acorn Woodpecker'))
+
+      pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('error')))
+      expect(await whole(el)).toBe(true)
+    })
+
+    it('shows what it has when a symbol does not arrive in time', () => {
+      const el = open(byName('Acorn Woodpecker'))
+
+      jasmine.clock().tick(WHOLE_WITHIN - 1)
+      expect(held(el)).toBe(true)
+      jasmine.clock().tick(1)
+      expect(held(el)).toBe(false)
+    })
+
+    it('holds the next card back anew', async () => {
+      const el = open(byName('Acorn Woodpecker'))
+      pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      expect(await whole(el)).toBe(true)
+
+      fixture.componentInstance.showCard(byName('Turkey Vulture'))
+      expect(held(el)).toBe(true)
+      expect(el.querySelector('h1').textContent).toBe('Turkey Vulture')
+      await frames(4)
+      expect(held(el)).toBe(true)
+
+      pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      expect(await whole(el)).toBe(true)
+    })
+
+    it('does not show the next card for the symbols or the time of a card that was left before it was whole', async () => {
+      const el = open(byName('Acorn Woodpecker'))
+      const first = pictures(el)
+      jasmine.clock().tick(1000)
+
+      fixture.componentInstance.showCard(byName('Turkey Vulture'))
+      expect(held(el)).toBe(true)
+
+      first.forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      await frames(4)
+      expect(held(el)).toBe(true)
+      // The first card's time is up, the second card's is not.
+      jasmine.clock().tick(WHOLE_WITHIN - 1)
+      expect(held(el)).toBe(true)
+      jasmine.clock().tick(1)
+      expect(held(el)).toBe(false)
+    })
+
+    it('does not wait for the plate\'s picture, whose place is held', async () => {
+      const el = open(byName('Acorn Woodpecker'))
+      const plate = document.createElement('app-page-plate')
+      plate.appendChild(document.createElement('img'))
+      el.querySelector('.sheet').appendChild(plate)
+
+      // Asked anew, with the plate's picture in the sheet and not arrived.
+      fixture.componentInstance.showCard(byName('Turkey Vulture'))
+      expect(held(el)).toBe(true)
+      pictures(el).filter(picture => !picture.closest('app-page-plate')).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      expect(await whole(el)).toBe(true)
     })
   })
 

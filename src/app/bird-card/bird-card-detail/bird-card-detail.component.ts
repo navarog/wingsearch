@@ -1,5 +1,6 @@
 import {
-  AfterViewChecked, ChangeDetectorRef, Component, ElementRef, OnDestroy, OnInit, ViewChild, inject, signal
+  AfterViewChecked, ChangeDetectorRef, Component, ElementRef, Injector, NgZone, OnDestroy, OnInit, ViewChild,
+  afterNextRender, inject, signal
 } from '@angular/core'
 import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog'
 import { Store } from '@ngrx/store'
@@ -15,6 +16,12 @@ import { TranslatePipe } from '../../translate.pipe'
 
 /** Up to this width the page is one column and the card's numbers are folded under one line. */
 export const PHONE = '(max-width: 760px)'
+
+/**
+ * How long a page waits for its symbols and fonts before it shows what it has, in milliseconds: as long
+ * as a browser keeps a text back for a font that is on its way.
+ */
+export const WHOLE_WITHIN = 3000
 
 /** The keys that scroll a page, and how far each goes: a share of the window's height, or to an end. */
 const SCROLL_KEYS: Record<string, number> = {
@@ -44,6 +51,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private plates = inject(PagePlates)
   private species = inject(SpeciesLinksService)
   private dialogRef = inject(MatDialogRef, { optional: true })
+  private injector = inject(Injector)
+  private zone = inject(NgZone)
 
   // The whole page: it is what scrolls, at every width.
   @ViewChild('content', { read: ElementRef })
@@ -72,12 +81,25 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
    */
   readonly links = signal<'pending' | 'at once' | 'late'>('pending')
 
+  /**
+   * Whether the sheet's content and the bar's way back are still held back. A page is put on screen
+   * once, whole. Its symbols are files of their own and so are its fonts, and they arrive after the page
+   * is drawn, one by one: a symbol takes its room only then and pushes what stands beside it (the beak
+   * on the card went down by the height of the eggs, a tile's number went sideways by its symbol), and
+   * a text is set anew when its font comes and fitted anew after that. So all of it is laid out but not
+   * shown until those files are here, and then shown as it will stay. See `holdUntilWhole()`.
+   */
+  readonly arriving = signal(true)
+
   private readonly media = window.matchMedia(PHONE)
   private readonly onMedia = () => {
     this.phone = this.media.matches
     this.changeDetector.markForCheck()
   }
   private linksAnswer: Subscription | null = null
+  // Which card the sheet is being held back for, so that the files of one card do not show the next.
+  private held = 0
+  private givingUp: ReturnType<typeof setTimeout> | null = null
   private heading: Element | null = null
   private headingWatcher: IntersectionObserver | null = null
   private keys: { from: HTMLElement, listener: (event: KeyboardEvent) => void } | null = null
@@ -96,6 +118,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     this.linksAnswer?.unsubscribe()
     this.headingWatcher?.disconnect()
     this.keys?.from.removeEventListener('keydown', this.keys.listener)
+    this.held++
+    clearTimeout(this.givingUp)
   }
 
   // How `DisplayComponent` moves an open page to another card. The component is OnPush, and assigning
@@ -121,6 +145,45 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
       .subscribe(() => this.links.set(asked ? 'late' : 'at once'))
     asked = true
     this.content?.nativeElement.scroll(0, 0)
+    this.holdUntilWhole()
+  }
+
+  // Holds the sheet's content back until the card's symbols and the page's fonts have arrived, and then
+  // two frames more, in which the cards fit their texts to the faces and the symbols that have come
+  // (`FitTextDirective` fits on the frame after either). A file that fails counts as arrived. A page
+  // whose files are all here, which is every page opened from the list, is held for those frames only.
+  // After `WHOLE_WITHIN` the page shows what it has: a file that never answers must not keep a card
+  // from being read. The bird's own picture and the other backgrounds are not waited for: they take no
+  // room, so nothing moves when they come. Neither are the species links, whose place is held.
+  private holdUntilWhole() {
+    const held = ++this.held
+    const show = () => {
+      if (held !== this.held)
+        return
+      clearTimeout(this.givingUp)
+      this.arriving.set(false)
+    }
+    const frame = () => new Promise<void>(done => requestAnimationFrame(() => done()))
+    this.arriving.set(true)
+    clearTimeout(this.givingUp)
+    this.zone.runOutsideAngular(() => {
+      this.givingUp = setTimeout(show, WHOLE_WITHIN)
+      // Once the card is in the document: a face is asked for when a text that needs it is laid out.
+      afterNextRender(() => {
+        const sheet = this.content?.nativeElement.querySelector('.sheet')
+        if (!sheet || held !== this.held)
+          return
+        sheet.getBoundingClientRect()
+        // Not the plate's picture: its place is held at the plate's shape.
+        const pictures = Array.from(sheet.querySelectorAll('img'))
+          .filter(picture => !picture.complete && !picture.closest('app-page-plate'))
+        const arrived = (picture: HTMLImageElement) => new Promise<void>(done => {
+          picture.addEventListener('load', () => done(), { once: true })
+          picture.addEventListener('error', () => done(), { once: true })
+        })
+        Promise.all([document.fonts?.ready, ...pictures.map(arrived)]).then(frame).then(frame).then(show, show)
+      }, { injector: this.injector })
+    })
   }
 
   // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again

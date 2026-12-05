@@ -107,12 +107,17 @@ to a line. A hummingbird card gets the same page without the numbers, and a bonu
 dialog. On a phone nothing may reach past the screen, the row of bonus cards must scroll inside
 itself, the bar must stay at the top, and the fold must open and close from the keyboard. The
 related rulings are under a fold of their own there, whose line is their heading and their
-number; on a wide screen they stand open. Nothing inside the page may move while it loads (the
-browser's own layout-shift entries, which must be none), at 320, 360, 390, 600, 761, 900 and
-1280px wide, for a bird with a long text beside its card, one with a short text, a hummingbird
-card and a bird that has no species links; the links' file is held back until the card is
-drawn, as a slow connection holds it, and the place kept for the links must be 74px before
-and after. The links themselves must be a title and one line inside the card's width, in
+number; on a wide screen they stand open. Nothing inside the page may move while it loads, at
+320, 360, 390, 600, 761, 900 and 1280px wide, for a bird with a long text beside its card, one
+with a short text, a hummingbird card and a bird that has no species links. The symbols (for
+the first card), the fonts (for the second), both (for the others) and the links' file (for all)
+are held back as a slow connection holds them, so that the page is drawn before they come: in no
+frame may anything of what the sheet holds be drawn, nor "All cards" in the bar, while a
+symbol or a font is on its way; once the page shows what it holds, every element in it must keep
+its place and its size while the links arrive; the place kept for the links must be 74px before
+and after; and the browser's own layout-shift entries inside the page must be none (they are not
+enough alone: the browser leaves out the first move of an element that was first drawn as the
+dialog began to fade in). The links themselves must be a title and one line inside the card's width, in
 English and with the longest line another language has. The bar names the card only once the page's heading has left the screen (on a
 phone, the name printed on the card), without moving anything, and without a transition when
 reduced motion is asked for. From the keyboard, Space, Shift+Space, End, Home and the arrows

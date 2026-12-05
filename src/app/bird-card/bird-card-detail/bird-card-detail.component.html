@@ -1,12 +1,15 @@
 <!-- The page of a bird or a hummingbird card. The whole of it scrolls: the bar stays at the top, and around
      the sheet the site's background shows, where a click goes back to the list. -->
 @let plate = plate$ | async;
+<!-- `arriving`: what the sheet holds, and the bar's way back, are laid out at once and shown when the
+     card's symbols and the page's fonts are here, so that the page is seen once, as it will stay
+     (`holdUntilWhole()` in the component). -->
 <div #content matDialogContent class="detail-container card-page" [class.phone]="phone" [class.with-plate]="!!plate"
-  (mousedown)="onPress($event)" (mouseup)="onRelease($event)" (click)="onClick($event)">
+  [class.arriving]="arriving()" (mousedown)="onPress($event)" (mouseup)="onRelease($event)" (click)="onClick($event)">
   <!-- The name is in the bar only while the page's own heading is out of view. -->
   <app-card-page-bar class="page-bar" [name]="data.card['Common name']" [named]="nameInBar()"></app-card-page-bar>
 
-  <article class="sheet" [class.hummingbird]="hummingbird">
+  <article class="sheet" [class.hummingbird]="hummingbird" [attr.aria-busy]="arriving() ? 'true' : null">
     <!-- The card as the app draws it. What stands under the picture is a line each, inside the card's
          wrapper: the links to the species, and room for more lines above them. The links' place is
          held until they are known, and for a card that was drawn before they were. -->
