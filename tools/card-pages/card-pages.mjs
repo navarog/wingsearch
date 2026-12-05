@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Writes a real HTML page for every card into a production build, one for the rules question page,
-// plus sitemap.xml and robots.txt.
+// one for the daily puzzle, plus sitemap.xml and robots.txt.
 //
 //   node tools/card-pages/card-pages.mjs dist/wingsearch
 //
@@ -356,6 +356,53 @@ export function renderRulingsPage(shell) {
   return html
 }
 
+// Birdle, the daily puzzle (src/app/daily), is a route of the app like a card's, and it gets a file for
+// the same reason: without one, Pages answers /birdle from 404.html with status 404, no search
+// engine lists it and a shared link previews as nothing. Pages serves birdle.html for /birdle.
+//
+// The page is the same every day, and it names no bird: which bird is the day's is worked out in
+// the visitor's browser from their own date, so neither this file nor its link preview can give
+// it away. The preview keeps the site's own picture.
+export const DAILY_FILE = 'birdle.html'
+export const DAILY_URL = SITE + 'birdle'
+export const DAILY_NAME = 'Birdle'
+export const DAILY_TITLE = 'Birdle – a daily Wingspan puzzle | Wingsearch'
+export const DAILY_DESCRIPTION = 'A new Wingspan bird to guess every day. Each guess shows how its habitat, food, nest, '
+  + 'wingspan, points, eggs and power colour compare with the bird of the day.'
+
+export function renderDailyPage(shell) {
+  const title = escapeHtml(DAILY_TITLE)
+  const description = escapeHtml(DAILY_DESCRIPTION)
+  const url = escapeHtml(DAILY_URL)
+  const head = [
+    `<link rel="canonical" href="${url}">`,
+    `<meta property="og:type" content="website">`,
+    `<meta property="og:site_name" content="Wingsearch">`,
+    `<meta property="og:title" content="${title}">`,
+    `<meta property="og:url" content="${url}">`,
+    `<meta name="twitter:card" content="summary_large_image">`,
+  ].map(tag => '  ' + tag).join('\n')
+  const summary = [
+    '<article class="card-summary" lang="en">',
+    `<h1>${escapeHtml(DAILY_NAME)}</h1>`,
+    '<p>Guess today&#39;s bird</p>',
+    `<p>${description}</p>`,
+    '<p>Eight guesses, the same bird for everyone, and a new one at your midnight.</p>',
+    '<p><a href="./">Search all Wingspan cards</a></p>',
+    '</article>',
+  ].join('\n')
+
+  let html = shell
+  html = replaceOnce(html, /<title>[^<]*<\/title>/, `<title>${title}</title>`, '<title>')
+  html = replaceOnce(html, /<meta name="description" content="[^"]*">/,
+    `<meta name="description" content="${description}">`, 'meta description')
+  html = replaceOnce(html, /<meta property="og:description" content="[^"]*"\s*\/?>/,
+    `<meta property="og:description" content="${description}">`, 'og:description')
+  html = replaceOnce(html, /<\/head>/, head + '\n</head>', '</head>')
+  html = replaceOnce(html, /<app-root><\/app-root>/, `<app-root>\n${summary}\n</app-root>`, 'empty <app-root>')
+  return html
+}
+
 export function renderSitemap(urls) {
   return '<?xml version="1.0" encoding="UTF-8"?>\n'
     + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -395,7 +442,8 @@ export function generate(outDir) {
   }
 
   writeFileSync(join(outDir, RULINGS_FILE), renderRulingsPage(shell))
-  writeFileSync(join(outDir, 'sitemap.xml'), renderSitemap([SITE, RULINGS_URL, ...cards.map(c => cardUrl(c.id))]))
+  writeFileSync(join(outDir, DAILY_FILE), renderDailyPage(shell))
+  writeFileSync(join(outDir, 'sitemap.xml'), renderSitemap([SITE, RULINGS_URL, DAILY_URL, ...cards.map(c => cardUrl(c.id))]))
   writeFileSync(join(outDir, 'robots.txt'), renderRobots())
   return cards.length
 }
@@ -408,5 +456,5 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   }
   const started = Date.now()
   const count = generate(outDir)
-  console.log(`card-pages: wrote ${count} card pages, ${RULINGS_FILE}, sitemap.xml and robots.txt in ${Date.now() - started} ms`)
+  console.log(`card-pages: wrote ${count} card pages, ${RULINGS_FILE}, ${DAILY_FILE}, sitemap.xml and robots.txt in ${Date.now() - started} ms`)
 }

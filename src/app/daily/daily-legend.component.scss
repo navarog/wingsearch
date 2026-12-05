@@ -1,0 +1,50 @@
+@use 'daily';
+
+:host {
+    display: block;
+}
+
+ul {
+    display: grid;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: Jost, sans-serif;
+    font-size: 15px;
+    line-height: 22px;
+    color: daily.$ink;
+}
+
+li {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 10px;
+}
+
+// The band of a tile, as the tiles draw it (daily-tile.component.scss).
+.mark {
+    padding: 0 2px;
+    border-radius: 4px;
+    background-color: daily.$miss;
+    color: #ffffff;
+    font-family: CardenioModernBold, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 22px;
+    text-align: center;
+    white-space: nowrap;
+    align-self: start;
+
+    &.hit {
+        background-color: daily.$hit;
+        font-family: Jost, sans-serif;
+        font-size: 20px;
+    }
+
+    &.near {
+        background-color: daily.$near;
+        background-image: repeating-linear-gradient(135deg, rgba(0, 0, 0, 0.1) 0 3px, transparent 3px 7px);
+        color: daily.$ink;
+    }
+}

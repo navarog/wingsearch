@@ -16,7 +16,8 @@ then or after a reload;
 that a search finds Osprey and clearing it restores the list,
 the brown-power filter removes it,
 a click opens the detail dialog,
-a `/card/182` deep link opens it too,
+a `/card/182` deep link opens it too (from the card's own page, status 200),
+an address with no page of its own still opens the app from `404.html`,
 and switching to German translates the cards.
 Through [fixtures.ts](fixtures.ts) every test also fails on an uncaught error, a console error, a failed or 4xx/5xx request for the site's own files, or a request to any other host.
 Every request that leaves the site is refused in every context,
@@ -115,6 +116,13 @@ and the birds:
 in the first test those of cards the visit did not show,
 in the second all of them.
 A cut connection is checked, not assumed: a file the worker does not keep is asked for and must not arrive.
+
+The third test is the daily puzzle with that same worker,
+one that has only what it fetched by itself:
+without a connection `/birdle` must be answered by the worker with status 200,
+the tab must have the puzzle's title (the worker answers with the list's page, whose title is the list's),
+and a game is played to its end.
+The pictures of the two guessed birds and of the reveal cannot arrive, and each must then not be drawn at all, with the picture's place in the reveal keeping its shape.
 
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid,
 follows a link in one of its rulings to another card and walks the history:
@@ -554,7 +562,7 @@ in the hit,
 in the request's address or in its Referer header,
 while the address bar holds one.
 
-The stand-in learns of the page in each way Google's tag can:
+The stand-in ([analytics-stand-in.ts](analytics-stand-in.ts), shared with the daily puzzle's tests) learns of the page in each way Google's tag can:
 
 - It uses the page address and the referrer the site gives it, and reads them itself otherwise.
 - As the tag does for a property with "Site search" on,
@@ -603,6 +611,141 @@ It uses only what a card had before it was a page, so it gives the same list on 
 The other uses what the page added (its bar, its two folds, its row of bonus cards, the keys that scroll it, the click beside the sheet, a card's own address) and must hear nothing more.
 Both leave out the list's own `Scroll cards`, which a list shorter than the window sends once when a card is opened over it.
 
+[daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/birdle`, with the page's clock held at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does).
+The page must be called Birdle where a visitor meets it:
+in the tab,
+in the page as it is served,
+at its head with the line "Guess today's bird" under the name,
+on the how-to-play sheet and on the list's link.
+`/daily`,
+where the puzzle was while it was being built,
+must do what an address nobody ever had does:
+the host answers with `404.html` and status 404,
+the app shows the list at the site's own address,
+and the router's one line in the console about an address without a route is the only error,
+which the test names as expected (`guard.maySay` in fixtures.ts).
+A game is won with the keyboard alone,
+from Enter on the how-to-play sheet to Enter on the share button,
+and the clipboard must then hold the puzzle's name with its number and the count (`Birdle #8 3/8`),
+the squares and the page's address,
+which is what the page says is shared,
+and no bird's name;
+until the game is over the address,
+the title,
+the page's text and every request must be free of the day's bird (its picture is asked for only by the solved page).
+A game is lost after eight guesses and one is given up; a reload in the middle brings back the same rows and hint, and what `localStorage` holds must not contain a word of five letters, so no name.
+The next day arrives while the page is open (the clock is moved past midnight): a new number, an empty board, and a second win makes a streak of two.
+Midnight is also passed at the end of the day the clocks go forward in the tests' zone,
+a day of 23 hours:
+the number changes at the visitor's midnight,
+which a count of 24-hour spans gets wrong for an hour.
+The list's link leads to the plain `/birdle` from a filtered list, the solved page's link opens the bird's card, and Back returns to each as it was left.
+The card is the bird's page,
+and the page's own ways out (the way back in its bar, Close, Escape and, in a window on a desk, a click beside the sheet) lead to the list,
+from where Back is the card again and then the solved puzzle.
+The click beside the sheet is at a place and not on an element,
+so it waits for nothing by itself:
+a dialog opens at four fifths of its size and grows,
+and the test waits until it has before it measures where the sheet begins.
+The first day whose bird has a historical plate is played twice.
+By a visitor who chose no "Bird display":
+the reveal and the guesses are silhouettes,
+and from the first load to the bird's own page nothing is asked for under `assets/cards/birds-plates/` and `assets/data/plates.json` is not asked for.
+By a visitor who chose the historical plates:
+the reveal's picture is the plate's file,
+loaded,
+a guessed bird that has a plate is drawn with it and one that has none as a silhouette,
+and "See the whole card" leads to the page where the plate has its credit.
+With `localStorage` refused the game is played and the page says nothing can be kept.
+The question of "Clear my results" is answered with keys alone,
+and what has the focus (`document.activeElement`) is read after every key:
+the question's safe answer when it is asked,
+the button again after either answer and,
+once the sheet is closed after a cleared game,
+"Results" in the page's head,
+because the button that opened the sheet went with the game.
+The question is also left without an answer,
+by Escape and by a click beside the sheet,
+from each of the two buttons that open the sheet:
+opened again,
+the sheet has no question and the focus is on "Close",
+and two presses with nothing between them close it again and clear nothing.
+On a screen of 320×568 the sheet scrolls,
+and asked with the button at the sheet's lower edge the question and both answers must be whole on the sheet;
+the question left without an answer is tried there too.
+The page is made to write down every animation and transition that starts in it:
+after a guess the seven tiles of the new row must have turned over,
+after the last guess the reveal's movements must have started as well,
+and for a visitor who asked for reduced motion nothing may start through a whole game.
+The tests that measure the tiles or the reveal do so once no movement is running (`atRest` in daily.ts):
+a tile that is turning over is not as high as it will be,
+and the result line is for a moment larger than it stays.
+At the phone size one test shrinks the screen to what an on-screen keyboard leaves and requires the guess box,
+the first birds of its list and the newest row to be on it;
+it then scrolls down to the older rows,
+as a player does to read them,
+guesses again,
+and requires the new row whole under the box,
+with the keyboard up and on the whole screen.
+At 320,
+344,
+360,
+375 and 390px wide the board is filled with the widest of everything a tile prints (a bird of each colour of power, the two widest wingspans),
+and in each state of the page,
+from the how-to-play sheet to the results sheet,
+the page must be no wider than the screen,
+every button,
+row and tile must end on it,
+two neighbouring names of clues must stand at least the gap between two tiles apart,
+and every word and number of a tile must be on one line and no wider than the room a tile has.
+One test asks the browser which font drew every text of the page (the how-to-play sheet, a board with all five marks, the results sheet, the solved page) and fails on a font the site did not serve:
+a character that none of the site's fonts holds,
+as a tick is,
+would be drawn by whatever the visitor's device has.
+
+One group is a first visit, with the cookie question on the page and not answered, at 1280×800, 960×800 and 390×844.
+On the list the links to the rules question page and to the puzzle,
+which share a row,
+and the question's two buttons are each hit at their middle (the check [consent-placement.spec.ts](consent-placement.spec.ts) makes for the filter panel),
+as the page stands,
+scrolled to the screen's lower edge and with the filter panel open,
+and neither link may share a part of the screen with the question.
+That is also done at 850×800: from 850px the question lies in the room under the closed panel, where the links go once the question is answered, and 850px is where they are nearest.
+The row itself is held at 1280×800,
+850×800 and 390×844,
+with the question unanswered,
+once it is answered and on a later visit:
+in a window on a desk the two links are one row and the first card starts where it starts with the row taken away,
+before the answer and after it;
+on the phone the puzzle's link is 48px under the rules link and the cards start 96px lower than without the two.
+On the puzzle's page every link,
+button,
+field,
+row of clues and listed bird is hit at its middle in each state of a game (the how-to-play sheet,
+the empty board,
+the list of birds,
+three guesses,
+a hint and the give-up question,
+the solved page,
+the results sheet and its question),
+and each state's controls must be exactly the ones the test names,
+so a control added to the page fails here until it is named.
+
+Its last group is about Google Analytics, with the same stand-in, which hands on every parameter of an event (`epn.<name>` for a number, as the tag writes it).
+Nothing may be asked of an analytics host before a choice or after Decline, through a whole game.
+After Accept the hits must be exactly the six events of the puzzle,
+each once,
+each with the puzzle's number and at most one more whole number,
+the page's own address and title,
+and no field that holds a bird's name or anything typed;
+a reload of the solved page adds a page view and nothing else,
+and typing,
+the two sheets,
+a hint and a second share add nothing.
+A game that began before Accept is not counted after it.
+The way from a filtered list to the puzzle, on to the bird's card and Back sends no hit and is not heard by the stand-in as a change of the address.
+Each of these ends by making the stand-in speak.
+
 [ai-pack.spec.ts](ai-pack.spec.ts) is about the "Bird display" select, which the filter panel shows while the search text is `images`.
 The public site offers the silhouettes, Robbie's hand-drawn birds and the historical plates there.
 It used to offer AI-made pictures too, and the public build no longer has them.
@@ -610,6 +753,10 @@ The tests check that the select lists those three and that nothing on the page s
 that a visitor whose browser still stores the choice of that pack (the `assetPack` cookie, set by hand, on the list's folder as the select wrote it) sees silhouettes,
 with no request for a picture of the pack and the stored choice gone,
 from the list and from a card's address;
+that the daily puzzle,
+which draws its birds in the chosen display and does not draw the list,
+shows silhouettes and asks for no picture of the pack either,
+with the stored choice gone once the visitor is at the list;
 and that the address the pictures had answers 404.
 One more test is for a local build that has the pack.
 No workflow builds one, so it only runs by hand:
@@ -682,8 +829,11 @@ or let a shard pass without running its tests.
 [pages-server.mjs](pages-server.mjs) is the server:
 files under `/wingsearch/` only,
 `index.html` for directories,
-for a path without a file the file of that name with `.html` after it and status 200 (which is how Pages answers `/card/<id>`, with the card's own page, and `/rulings`, with `rulings.html`),
-and `404.html` with status 404 for any other path without a file.
+for a path without a file and without an extension the file of that name with `.html` after it and status 200 (which is how Pages answers `/card/<id>`,
+`/rulings` and `/birdle`,
+with the pages `tools/card-pages` writes),
+and `404.html` with status 404 for any other path without a file,
+which still opens the app.
 `node e2e/pages-server.mjs dist/wingsearch 4173` serves a build by hand.
 
 ## Visual comparison

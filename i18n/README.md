@@ -168,14 +168,25 @@ The five cookie banner rows label the banner a first-time visitor sees and the f
 
 The two `Learn more about this bird` and `Wikipedia (English)` rows are not printed on a card either: they label the links from a bird's detail view to its pages on eBird, All About Birds and Wikipedia. Please translate them like any other label.
 
-The rows from `Historical plates` down to `{artist} died in {year}.` belong to the historical plates: the public-domain pictures from old bird books that a visitor can choose in place of the silhouettes, the note that opens when they are chosen, the credit under a plate on a card's own page, and the list of all credits. Artists' names, book titles, years and the names of a library and of a source in a credit are not translated; only these labels and sentences are. In the row with `{plates}` and `{birds}`, keep those two words and their braces exactly as they are: the site puts the two numbers in their place, wherever your sentence has them. The same goes for `{institution}` and `{source}`, where the site puts the two names: `Biodiversity Heritage Library, via Wikimedia Commons`.
+The rows from `Historical plates` to `{artist} died in {year}.` belong to the historical plates: the public-domain pictures from old bird books that a visitor can choose in place of the silhouettes, the note that opens when they are chosen, the credit under a plate on a card's own page, and the list of all credits. Artists' names, book titles, years and the names of a library and of a source in a credit are not translated; only these labels and sentences are. In the row with `{plates}` and `{birds}`, keep those two words and their braces exactly as they are: the site puts the two numbers in their place, wherever your sentence has them. The same goes for `{institution}` and `{source}`, where the site puts the two names: `Biodiversity Heritage Library, via Wikimedia Commons`.
+
+The rows from `Guess today's bird` to `Start guessing` are the page of Birdle, the site's daily puzzle (`/birdle`): the line under its name, its buttons, the sentences that say how a guess compares with the bird of the day, the results sheet and the how-to-play sheet. A few things to know when translating them:
+
+* A word in braces, such as `{n}` in `Guess {n} of {limit}` or `{set}` in `Today's bird is from: {set}`, is filled in by the site. Keep it exactly as it is, braces included, wherever it belongs in your sentence.
+* The one-word rows in small letters (`forest`, `seed`, `bowl`, `brown`, `no nest`, `any food` …) are read out by a screen reader inside a sentence like `Habitat: forest, wetland. A match.`, and the five colours are also printed on a small tile, so keep them short.
+* `Habitat`, `Food`, `Nest`, `Wingspan`, `Points`, `Eggs` and `Power` head seven narrow columns. About eight letters fit on a phone.
+* The puzzle is called Birdle. That is a name: it stays as it is in every language and has no row. Where a sentence holds it, as `How to play {name}` does, `{name}` stands for it.
+* `Guess today's bird` is the line under the name that says what Birdle is. Please translate it plainly, as a description of what one does, and not after the name of another daily game.
+
+Until a row is translated the site shows the English sentence, so the page works in every language from the start.
 
 `The card in words` and `All cards` label a card's own page, which opens when a card is chosen from the list. The tiles on that page have no words of their own: they are drawn with the card's symbols.
 
-The rows from `Filter understood` down belong to the chips under the search box. When a search finds nothing as plain text, the site reads it as a sentence: `cheap wetland birds that tuck cards` becomes the chips `food cost ≤ 1` and `Wetland` and a text search for `tuck`. Two things to know when you fill them in:
+The rows from `Filter understood` down belong to the chips under the search box, and the chips also use thirteen rows that stand further up, among Birdle's, because the puzzle has the same words: `invertebrate`, `seed`, `fish`, `fruit`, `rodent`, `nectar`, `no nest`, `no power`, `Base game`, `European expansion`, `Oceania expansion`, `Asia` and `Americas expansion`. A row stands in the sheet once, so each of those thirteen is one translation for both places. When a search finds nothing as plain text, the site reads it as a sentence: `cheap wetland birds that tuck cards` becomes the chips `food cost ≤ 1` and `Wetland` and a text search for `tuck`. Three things to know when you fill them in:
 
 * Each chip label is a few words on a small button, so keep it short.
 * **What you write for a chip is also what the search box understands in your language.** If the `Wetland` row says `Feuchtgebiet`, a player who types `Feuchtgebiet` gets the wetland filter. So use the word a player would type, in lower case unless your language capitalises it. The English words keep working in every language. The five power titles at the top of this sheet are read the same way: `WHEN ACTIVATED` in your language is understood as the brown power.
+* The thirteen shared rows are read the same way. What you write for Birdle's `fish` is read out on the puzzle's page, as in `Food: fish, seed.`, stands on a chip after `eats` or `no`, and is the word the search box understands for that food. So write the plain word a player would type.
 
 Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken.
 
