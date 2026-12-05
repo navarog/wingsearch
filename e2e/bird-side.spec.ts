@@ -384,10 +384,10 @@ test('on a first visit, with the cookie question unanswered, every control of th
       if (isMobile) expect((await close.boundingBox()).height, 'a finger’s size').toBeGreaterThanOrEqual(44)
       await (isMobile ? close.tap() : close.click())
       await expect(box).toBeHidden()
-      // A press beside the box closes the box, and the page stays.
+      // A press beside the box closes the box, and the page stays. On a phone it is a finger's.
       await (isMobile ? button.tap() : button.click())
       await expect(box).toBeVisible()
-      await page.mouse.click(5, 5)
+      await (isMobile ? page.touchscreen.tap(5, 5) : page.mouse.click(5, 5))
       await expect(box).toBeHidden()
       await expect(page.locator('.card-page .sheet')).toBeVisible()
       await expectPath(page, `card/${id}`)
@@ -397,6 +397,38 @@ test('on a first visit, with the cookie question unanswered, every control of th
   // was even attempted.
   const origin = new URL(page.url()).origin
   expect(guard.requests.filter(url => !url.startsWith(origin))).toEqual([])
+})
+
+// A browser reports a click on the nearest element that holds both ends of a drag. For a selection
+// dragged out of the box's text and let go beside the box that element is the dialog, which is also
+// what a press beside the box lands on.
+test('a drag that begins in the box and ends beside it, or the other way round, leaves the box open', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'a drag is the mouse’s; a finger’s moves the page')
+  await open(page, 357)
+  const button = side(page).locator('button.i').first()
+  await button.click()
+  const box = page.getByRole('dialog', { name: await button.getAttribute('aria-label') })
+  await expect(box).toBeVisible()
+  const words = await box.locator('blockquote').first().boundingBox()
+  const inside = { x: words.x + 40, y: words.y + words.height / 2 }
+  const beside = { x: 5, y: 5 }
+  const drag = async (from: { x: number, y: number }, to: { x: number, y: number }) => {
+    await page.mouse.move(from.x, from.y)
+    await page.mouse.down()
+    await page.mouse.move(to.x, to.y, { steps: 8 })
+    await page.mouse.up()
+  }
+
+  await drag(inside, beside)
+  await expect(box).toBeVisible()
+  expect(await page.evaluate(() => getSelection().toString().length), 'the drag selected words of the box').toBeGreaterThan(0)
+  await drag(beside, inside)
+  await expect(box).toBeVisible()
+  // A whole press beside the box still closes it, and only it.
+  await page.mouse.click(beside.x, beside.y)
+  await expect(box).toBeHidden()
+  await expect(page.locator('.card-page .sheet')).toBeVisible()
+  await expectPath(page, 'card/357')
 })
 
 test('a picture of the bird side is asked for when its place comes near, and nothing moves when it arrives', async ({ page, guard }) => {

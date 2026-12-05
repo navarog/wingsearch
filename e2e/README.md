@@ -518,6 +518,10 @@ so the question,
 which is part of the list behind,
 cannot lie over it whatever its `z-index`;
 the test is there for what is added to the page itself.)
+A selection dragged with the mouse out of a box's text and let go beside the box,
+or begun beside the box and let go on its text,
+must leave the box open,
+and a whole press beside the box must still close it.
 A picture must be asked for only when its place comes near, and its place must have its shape before.
 The part must ask for no font file that the same page asks for without it (the page is loaded once with the part's file refused), but the ones the test pins by name.
 With cookies accepted, nothing the bird side does may add a command for the analytics tag.

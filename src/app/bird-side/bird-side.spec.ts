@@ -100,6 +100,11 @@ describe('BirdSideComponent', () => {
   // The browser tells of a closing in a task of its own.
   const closed = (dialog: HTMLDialogElement) =>
     new Promise<void>(resolve => dialog.addEventListener('close', () => resolve(), { once: true }))
+  // What a press of the mouse or of a finger is made of: the button down, the button up, the click.
+  const pressOn = (target: Element) => {
+    for (const type of ['mousedown', 'mouseup', 'click'])
+      target.dispatchEvent(new MouseEvent(type, { bubbles: true }))
+  }
 
   beforeEach(() => {
     TestBed.configureTestingModule({
@@ -280,17 +285,43 @@ describe('BirdSideComponent', () => {
     dialog.querySelector('button.shut').dispatchEvent(new KeyboardEvent('keydown', { key: 'a', bubbles: true }))
     expect(heard.keys).toBe(1)
 
-    // A click on the box's own ground is a click beside it: the backdrop is the dialog itself.
-    dialog.querySelector('.pop-body').dispatchEvent(new MouseEvent('click', { bubbles: true }))
+    // A press on the box's own ground is a press beside it: the backdrop is the dialog itself.
+    pressOn(dialog.querySelector('.pop-body'))
     expect(dialog.open).toBe(true)
     const done = closed(dialog)
-    dialog.dispatchEvent(new MouseEvent('click', { bubbles: true }))
+    pressOn(dialog)
     await done
     expect(dialog.open).toBe(false)
     expect(heard.clicks).toBe(0)
 
     document.body.removeEventListener('keydown', onKey)
     document.body.removeEventListener('click', onClick)
+  })
+
+  it('leaves the box open when a press only began or only ended beside it', async () => {
+    const el = draw(Wrybill as unknown as BirdSide)
+    buttons(el)[1].click()
+    fixture.detectChanges()
+    const dialog = box(el)
+    const text = dialog.querySelector('.pop-body')
+    const fire = (target: Element, type: string) => target.dispatchEvent(new MouseEvent(type, { bubbles: true }))
+
+    // A selection dragged out of the text and let go beside the box. A browser reports such a click
+    // on the nearest element that holds both ends of the drag, and that is the dialog.
+    fire(text, 'mousedown')
+    fire(dialog, 'mouseup')
+    fire(dialog, 'click')
+    expect(dialog.open).toBe(true)
+    // One begun beside the box and let go on its text.
+    fire(dialog, 'mousedown')
+    fire(text, 'mouseup')
+    fire(dialog, 'click')
+    expect(dialog.open).toBe(true)
+    // A drag is forgotten with its click: the next whole press beside the box closes it.
+    const done = closed(dialog)
+    pressOn(dialog)
+    await done
+    expect(dialog.open).toBe(false)
   })
 
   it('hands the keys that scroll from "Close" to the text of the box, and no other key', () => {

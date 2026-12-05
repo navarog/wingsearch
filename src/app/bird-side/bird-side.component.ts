@@ -39,6 +39,9 @@ export class BirdSideComponent implements OnChanges, AfterViewChecked, OnDestroy
   /** The statement whose box is open. */
   readonly opened = signal<Statement | null>(null)
   private opener: HTMLElement | null = null
+  // Whether the press and the release that a click is made of were beside the box.
+  private pressedBeside = false
+  private releasedBeside = false
 
   /**
    * The pictures whose place has come near the screen. A picture is asked for then and not before: the
@@ -147,11 +150,25 @@ export class BirdSideComponent implements OnChanges, AfterViewChecked, OnDestroy
     text.scrollTo({ top: Number.isFinite(share) ? text.scrollTop + share * text.clientHeight : share > 0 ? text.scrollHeight : 0 })
   }
 
-  // A click beside the box closes it: the dialog itself is what a click on its backdrop lands on.
-  // It ends here, so that the page behind does not take it for a click on its own background.
+  // A press beside the box closes it: the dialog itself is what a press on its backdrop lands on.
+  // The button has to go down there and come up there as well. A browser reports a click on the
+  // nearest element that holds both ends of a drag, so a selection dragged out of the box's text and
+  // let go beside the box is a click on the dialog too, and so is one begun beside it and let go on
+  // the text. The page of a card keeps its own background from the same thing in the same way.
+  onBoxPress(event: MouseEvent) {
+    this.pressedBeside = event.target === this.box.nativeElement
+    this.releasedBeside = false
+  }
+
+  onBoxRelease(event: MouseEvent) {
+    this.releasedBeside = event.target === this.box.nativeElement
+  }
+
+  // The click ends here, so that the page behind does not take it for a click on its own background.
   onBoxClick(event: MouseEvent) {
     event.stopPropagation()
-    if (event.target === this.box.nativeElement)
+    if (this.pressedBeside && this.releasedBeside && event.target === this.box.nativeElement)
       this.close()
+    this.pressedBeside = this.releasedBeside = false
   }
 }

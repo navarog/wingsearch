@@ -78,7 +78,12 @@ and the two specs in `src/app/ruling-finder/` render that page's template and dr
 the parts and their order,
 no text outside a statement,
 a made text or a label,
-the box behind a small "i" (its name, "Close" first, Escape and a click beside it kept to itself, the focus given back, a box opened again before the browser has told of its closing),
+the box behind a small "i" (its name,
+"Close" first,
+Escape and a press beside it kept to itself,
+a drag out of the box or into it leaving it open,
+the focus given back,
+a box opened again before the browser has told of its closing),
 a picture's place and when the picture is put in,
 and that the labels follow the language.
 A spec that builds `SearchComponent`,
@@ -273,6 +278,7 @@ every text against the record with every small "i" opened,
 the layout at the widths where it changes and with the reader's text at 20 and 24px,
 the box from the keyboard,
 the presses on a first visit,
+a drag with the mouse out of the box and into it,
 when a picture is asked for,
 which fonts the part alone asks for,
 that analytics is told nothing,
@@ -1352,6 +1358,9 @@ Three birds have it (Wrybill, Peregrine Falcon, Acorn Woodpecker); every other c
   The browser tells of a closing in a later task, so `onClosed()` leaves a box alone that was opened again meanwhile.
   Escape's `keydown` is stopped at the box, or Material hears it on the document and closes the whole page.
   A click on the backdrop lands on the dialog element itself, which is how the box knows a click beside it.
+  Only a press that began there and ended there closes the box (`onBoxPress`, `onBoxRelease`):
+  a browser reports a selection dragged out of the box's text and let go beside the box as a click on the dialog too,
+  as it does on the page of a card.
   And "Close" stands above the text and outside what scrolls, so the keys that scroll are handed to the text from there.
   The page is used again for the next bird, so `ngOnChanges` closes a box that belongs to the bird before.
 - **Each "i" has a name of its own and a finger's area.**

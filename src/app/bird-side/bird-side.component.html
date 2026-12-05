@@ -239,7 +239,8 @@
 <!-- The box behind a small "i": the passage a statement rests on, in the book's exact words, where it
      stands, and the page in the scan. One box serves every statement. "Close" is its first control and
      stands above what scrolls, so no line passes under it. -->
-<dialog #box class="pop" (close)="onClosed()" (keydown)="onBoxKey($event)" (click)="onBoxClick($event)">
+<dialog #box class="pop" (close)="onClosed()" (keydown)="onBoxKey($event)"
+  (mousedown)="onBoxPress($event)" (mouseup)="onBoxRelease($event)" (click)="onBoxClick($event)">
   <div class="pop-head"><button type="button" class="shut" (click)="close()" data-label>{{words(s.box.close.label)}}</button></div>
   @if (opened(); as o) {
     <div #body class="pop-body">
