@@ -335,29 +335,35 @@ describe('BirdSideComponent', () => {
     expect(dialog.getAttribute('aria-label')).toBe(second.getAttribute('aria-label'))
   })
 
-  it('shows what was read for, where nothing was found, and the book\'s own figure behind a number', () => {
-    const el = draw(Wrybill as unknown as BirdSide)
-    const open = (name: string) => {
+  it('shows what was read for, where nothing was found, and the book\'s own figure behind a number and not behind a sentence', () => {
+    const open = (el: HTMLElement, name: string) => {
       buttons(el).find(b => b.getAttribute('aria-label') === `Where this is from: ${name}`).click()
       fixture.detectChanges()
       return box(el)
     }
+    const el = draw(Wrybill as unknown as BirdSide)
 
-    const none = open('No book we have read gives its weight.')
+    const none = open(el, 'No book we have read gives its weight.')
     expect(none.querySelector('.kicker').textContent).toBe('Read for it, and not found')
     expect(none.querySelector('[data-looked]').textContent).toBe(Wrybill.built.cells[2].statement.info.looked.text)
     expect(none.querySelector('blockquote')).toBeNull()
     none.close()
 
-    const figure = open('20.3 cm')
+    const figure = open(el, '20.3 cm')
     expect(figure.querySelector('[data-conv]').textContent)
       .toBe('The book’s own figure: 8 inches. 1 inch = 2.54 cm, so 8 × 2.54 = 20.3 cm.')
     expect(figure.querySelector('.conv [data-numlabel]').textContent).toBe('Total length')
     figure.close()
+    fixture.nativeElement.remove()
 
-    // The same passage behind a plain sentence shows no figure: the sentence is not a number.
-    const sentence = open('Its bill curves to the right.')
+    // A plain sentence that rests on the passage of a number shows the passage and no figure: the
+    // sentence is not a number. The falcon's page has such a sentence.
+    const falcon = draw(Peregrine as unknown as BirdSide)
+    expect(Peregrine.passages.len.figure.text).toContain('19.00 inches')
+    const sentence = open(falcon, 'Its size varies a great deal. Males…')
+    expect(sentence.querySelector('[data-passage]').textContent).toBe(Peregrine.passages.len.words.text)
     expect(sentence.querySelector('[data-conv]')).toBeNull()
+    expect(sentence.querySelector('.conv')).toBeNull()
   })
 
   it('closes a box that belongs to the bird before when the page moves to the next bird', () => {
