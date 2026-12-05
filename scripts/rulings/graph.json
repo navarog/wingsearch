@@ -19539,7 +19539,7 @@
    "kind": "bird",
    "set": "promoAsia",
    "color": "brown",
-   "power": "Draw any number of [card] from the tray with total wingspan less than 45cm and tuck them behind this bird. You may refill the tray before doing so.",
+   "power": "Draw any number of [card] from the tray with total wingspan less than 45 cm and tuck them behind this bird. You may refill the tray before doing so.",
    "habitats": [
     "Forest",
     "Grassland",
@@ -19798,7 +19798,7 @@
    "kind": "bird",
    "set": "promoCA",
    "color": "brown",
-   "power": "Draw 3 [card] from the deck. Tuck 1 with wingspan less than 100cm (if available) behind this bird; return the other cards, in any order, to the top of the deck.",
+   "power": "Draw 3 [card] from the deck. Tuck 1 with wingspan less than 100 cm (if available) behind this bird; return the other cards, in any order, to the top of the deck.",
    "habitats": [
     "Grassland",
     "Wetland"
@@ -23122,7 +23122,7 @@
    "kind": "bird",
    "set": "promoUS",
    "color": "brown",
-   "power": "Tuck 1 [card] from the tray with wingspan less than 65cm behind this bird, or cache 1 [rodent] from the birdfeeder on this bird, if available.",
+   "power": "Tuck 1 [card] from the tray with wingspan less than 65 cm behind this bird, or cache 1 [rodent] from the birdfeeder on this bird, if available.",
    "habitats": [
     "Grassland"
    ],
