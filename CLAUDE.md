@@ -3301,6 +3301,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   so it is not the listed licence and none is listed;
   "Generic",
   "Unported" and "International" name the text that is no port.
+  A port's code is also read after a space in small letters,
+  which is how Wikimedia Commons writes the short name of a port (`CC BY-SA 3.0 de`),
+  where the statement ends with it,
+  and in brackets (`CC BY 2.0 (DE)`).
   One tag that offers several versions (`CC-BY-SA-4.0,3.0,2.5,2.0,1.0`) states the record's version where that is among them.
   The rule reads Creative Commons BY licences, by their tag, their name in words or the address of their text, and no other licence that asks for credit.
   The 35 plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2.0, of plates that are in the public domain themselves.

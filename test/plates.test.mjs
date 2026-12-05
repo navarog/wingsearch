@@ -98,7 +98,12 @@ const painterOf = plate => plate.ground === 'artist' ? undefined : plate.evidenc
 // "states" is how a page's words name each. What stands after the version is part of the licence:
 // a port (cc-by-2.0-de, "Attribution 2.0 Germany") is the licence as one country's law has it,
 // which is another text, and "Generic", "Unported" and "International" name the text that is none.
+// A port's code can also stand after a space in small letters, which is how Wikimedia Commons writes
+// a port's short name ("CC BY-SA 3.0 de"), or in brackets ("CC BY 2.0 (DE)"); two small letters are
+// a code where the statement ends with them or "license", "licence" or "deed" follows.
 const NO_PORT = String.raw`(?![\w,-])(?!\s+(?!Generic\b|Unported\b|International\b)[A-Z])`
+    + String.raw`(?!\s*\((?!(?:Generic|Unported|International)\))[A-Za-z][\w-]*\))`
+    + String.raw`(?!\s+[a-z]{2}(?![\w-])\s*(?:$|[|,;.)\]"]|licen[cs]e\b|deed\b))`
 const LICENCES = {
     'CC BY 2.0': {
         url: 'https://creativecommons.org/licenses/by/2.0/',
@@ -1179,6 +1184,14 @@ const REFUSED = [
     }), /"licence": CC BY 2\.0 DE is not a licence the site owner has allowed, which are CC BY 2\.0, CC BY-SA 4\.0\./],
     ['a port: the page states it by the address of its text', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'https://creativecommons.org/licenses/by/2.0/fr/') }),
         /"pageSays\.licence": the page states CC BY 2\.0 FR, and the record says CC BY 2\.0\./],
+    // Wikimedia Commons writes the short name of a port with a space and small letters ("CC BY-SA 3.0 de"),
+    // and a code can stand in brackets.
+    ['a port: the words quoted are the short name Wikimedia Commons gives one', changed(LICENSED, plate => { plate.read.licence = [{ field: 'Licensing', words: 'CC BY 2.0 de' }] }),
+        /"read\.licence": the quoted words name CC BY 2\.0 DE, and the record says CC BY 2\.0\. .*\. A ported licence is the licence as the law of one country has it/],
+    ['a port: the page states it by that short name', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC BY 2.0 de') }),
+        /"pageSays\.licence": the page states CC BY 2\.0 DE, and the record says CC BY 2\.0\./],
+    ['a port: its code stands in brackets', changed(LICENSED, plate => { plate.read.licence = [{ field: 'Licensing', words: 'This file is licensed under CC BY 2.0 (DE).' }] }),
+        /"read\.licence": the quoted words name CC BY 2\.0 DE, and the record says CC BY 2\.0\./],
     // One tag that offers several versions states the record's where that is among them (the test
     // after this list shows one that passes), and its first otherwise.
     ['a tag that offers several versions, and the record\'s is not among them', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-2.5,1.0') }),
@@ -1284,6 +1297,21 @@ test('one tag that offers several versions of a licence states the record\'s ver
     const run = await runImport(offered)
     assert.equal(run.code, 0, run.stderr)
     assert.match(run.stderr, /^1 plates pass: .*; 1 under a licence that asks for credit, 1 CC BY 2\.0; /m)
+})
+
+// Two small letters after a version are a port's code where the statement ends with them ("CC BY 2.0 de", which
+// the list above shows refused). In running words they are a word, and "(Generic)" names the text that is no port.
+test('two small letters in running words after a licence\'s version are not a port, and neither is "Generic" in brackets', needsPython, async () => {
+    for (const words of ['It was confirmed to be licensed under the terms of the cc-by-2.0 in 2012.', 'This file is licensed under the cc-by-2.0 (Generic).']) {
+        assert.match(words, LICENCES['CC BY 2.0'].states, words)
+        const run = await runImport(changed(LICENSED, plate => { plate.read.licence = [{ field: 'Licensing', words }] }))
+        assert.equal(run.code, 0, `${words}: ${run.stderr}`)
+        assert.match(run.stderr, /^1 plates pass: .*; 1 under a licence that asks for credit, 1 CC BY 2\.0; /m)
+    }
+    // And the test's own reading of a quoted passage agrees with the import's on the ports of the list above.
+    for (const words of ['CC BY 2.0 de', 'CC BY 2.0 de | CC-PD-Mark', 'This file is licensed under CC BY 2.0 (DE).', 'cc-by-2.0 de license', 'CC BY 2.0 DE',
+        'Creative Commons Attribution 2.0 Germany', 'cc-by-2.0-de'])
+        assert.doesNotMatch(words.replace(/CC BY 2\.0/, 'cc-by-2.0'), LICENCES['CC BY 2.0'].states, words)
 })
 
 // Leaving a plate out and bringing it back is one line in decisions.json ("held") and one run of the

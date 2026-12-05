@@ -120,7 +120,11 @@ LICENCE_ADDRESS = re.compile(r'creativecommons\.org/licenses/by((?:-(?:nc|nd|sa)
 # What stands after a licence's version is part of which licence it is.
 # A port is the licence as the law of one country has it: another text, at another address. A tag
 # names it by a code (CC-BY-2.0-DE, CC BY 3.0 US), words by a name (Creative Commons Attribution 2.0
-# Germany), an address by a folder (.../by/2.0/de/). "Generic", "Unported" and "International" are
+# Germany), an address by a folder (.../by/2.0/de/). Wikimedia Commons writes the short name of a
+# port with a space and small letters (CC BY-SA 3.0 de), and a code can stand in brackets
+# (CC BY 2.0 (DE)). Two small letters are a code where the statement ends with them, or where the
+# word "license", "licence" or "deed" follows: in running words they can be a word ("in 2012").
+# "Generic", "Unported" and "International" are
 # the names of the text that is no port. Whatever else stands there is taken as it is written, and
 # makes another licence of it than any that ALLOWED_LICENCES lists: none is listed with a port, and
 # listing one means reading its text and giving the rule the two names a page can write it by.
@@ -129,6 +133,8 @@ LICENCE_ADDRESS = re.compile(r'creativecommons\.org/licenses/by((?:-(?:nc|nd|sa)
 # Generic"): the file is offered under each of them, so such a tag states the record's version where
 # that is among them, and its first otherwise.
 AFTER_A_NAME = re.compile(r'-(?P<code>[A-Za-z][\w-]*)'
+                          r'|\s*\((?P<bracket>[A-Za-z][\w-]*)\)'
+                          r'|\s+(?P<small>[a-z]{2})(?![\w-])(?=\s*(?:$|[|,;.)\]"]|licen[cs]e\b|deed\b))'
                           r'|(?P<name>(?:\s+(?!Licen[cs]e\b|Deed\b|Public\b|Attribution\b|Creative\b)[A-Z][\w\'&-]*)+)')
 AFTER_AN_ADDRESS = re.compile(r'/(?!deed\b|legalcode\b)(?P<code>[A-Za-z]{2,})\b')
 NO_PORT = ('generic', 'unported', 'international')
@@ -315,7 +321,8 @@ def port_at(words, at, pattern):
     match = pattern.match(words, at)
     if not match:
         return None, at
-    code, name = match.groupdict().get('code'), match.groupdict().get('name')
+    said = match.groupdict()
+    code, name = said.get('code') or said.get('bracket') or said.get('small'), said.get('name')
     if code:
         return (None if code.lower() in NO_PORT else code.upper()), match.end()
     rest = name.split()

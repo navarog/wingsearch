@@ -338,7 +338,12 @@ Another version is another text: read it, then list it, with the address of its 
 port, the licence as the law of one country has it (`CC-BY-2.0-DE`, "Creative Commons Attribution
 2.0 Germany", `…/licenses/by/2.0/de/`): what stands after a licence's version is read as part of
 the licence, "Generic", "Unported" and "International" are the names of the text that is no port,
-and no port is listed. The rule reads Creative Commons BY licences, by their tag, their name in
+and no port is listed. A port's code is also read after a space in small letters, which is how
+Wikimedia Commons writes the short name of a port ("CC BY-SA 3.0 de"), and in brackets
+("CC BY 2.0 (DE)"). Two small letters are a code where the statement ends with them or where
+"license", "licence" or "deed" follows; in running words they can be a word ("in 2012") and are
+left alone. A country's name in small letters ("attribution 2.0 germany") is not read.
+The rule reads Creative Commons BY licences, by their tag, their name in
 words or the address of their text, and no other licence: one that asks for credit and is not of
 that family (the GNU Free Documentation License, the Free Art License, the "Attribution" tag of
 Wikimedia Commons) is for whoever writes the record to see. The texts were read on 5 December
