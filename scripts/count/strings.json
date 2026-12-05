@@ -3,7 +3,7 @@
   "strings": {
     "May Google Analytics count your visit too?": "Heading of the cookie question while the site counts visits without cookies. The question is then about Google Analytics alone, which is what `too` says. Keep the name Google Analytics",
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": "What is counted of every visit whatever the visitor answers: the first paragraph of the cookie question, and a line in the footer above `Cookie settings`. Keep the name GoatCounter, and keep it a site and a country: no page and no person is counted",
-    "It also counts the kind of page you open and each Birdle game started and finished.": "Follows the sentence above once the site also counts page views. `The kind of page` is one of four: the list, a card, the rules question page, Birdle. Keep the name Birdle",
+    "It also counts the kind of page you open and each {name} game started and finished.": "Follows the sentence above once the site also counts page views. `The kind of page` is one of four: the list, a card, the rules question page, the daily puzzle. `{name}` is where the puzzle's name, Birdle, is put, which is the same in every language: keep the place",
     "Every game is counted without cookies when it starts and when it ends, with the puzzle's number and nothing of your guesses.": "In Birdle's how-to-play and results sheets, before the sentence about Google Analytics, once the site counts Birdle's games. Like every sentence of Birdle it has no translation yet"
   },
   "translations": {
@@ -11,47 +11,47 @@
     "de": {
       "May Google Analytics count your visit too?": "Darf Google Analytics deinen Besuch auch zählen?",
       "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": "Jeder Besuch wird ohne Cookies von GoatCounter gezählt: die Website, von der du kommst, und dein Land.",
-      "It also counts the kind of page you open and each Birdle game started and finished.": "Gezählt werden auch die Art der Seite, die du öffnest, und jede begonnene und beendete Birdle-Partie."
+      "It also counts the kind of page you open and each {name} game started and finished.": "Gezählt werden auch die Art der Seite, die du öffnest, und jede begonnene und beendete {name}-Partie."
     },
     "dk": {
       "May Google Analytics count your visit too?": "Må Google Analytics også tælle dit besøg?",
       "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": "Hvert besøg tælles uden cookies af GoatCounter: det websted, du kom fra, og dit land.",
-      "It also counts the kind of page you open and each Birdle game started and finished.": "Der tælles også, hvilken slags side du åbner, og hvert Birdle-spil, der startes og afsluttes."
+      "It also counts the kind of page you open and each {name} game started and finished.": "Der tælles også, hvilken slags side du åbner, og hvert {name}-spil, der startes og afsluttes."
     },
     "es": {
       "May Google Analytics count your visit too?": "¿Puede Google Analytics contar también tu visita?",
       "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": "Cada visita se cuenta sin cookies con GoatCounter: el sitio desde el que llegaste y tu país.",
-      "It also counts the kind of page you open and each Birdle game started and finished.": "También se cuenta el tipo de página que abres y cada partida de Birdle empezada y terminada."
+      "It also counts the kind of page you open and each {name} game started and finished.": "También se cuenta el tipo de página que abres y cada partida de {name} empezada y terminada."
     },
     "fr": {
       "May Google Analytics count your visit too?": "Google Analytics peut-il aussi compter votre visite ?",
       "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": "Chaque visite est comptée sans cookies par GoatCounter : le site d'où vous venez et votre pays.",
-      "It also counts the kind of page you open and each Birdle game started and finished.": "Il compte aussi le type de page que vous ouvrez et chaque partie de Birdle commencée et terminée."
+      "It also counts the kind of page you open and each {name} game started and finished.": "Il compte aussi le type de page que vous ouvrez et chaque partie de {name} commencée et terminée."
     },
     "jp": {
       "May Google Analytics count your visit too?": "Google アナリティクスでも訪問をカウントしてよろしいですか？",
       "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": "すべての訪問は GoatCounter が Cookie を使わずにカウントします。対象は、どのサイトから来たかと、アクセス元の国です。",
-      "It also counts the kind of page you open and each Birdle game started and finished.": "開いたページの種類と、Birdle のゲームの開始と終了もカウントします。"
+      "It also counts the kind of page you open and each {name} game started and finished.": "開いたページの種類と、{name} のゲームの開始と終了もカウントします。"
     },
     "nl": {
       "May Google Analytics count your visit too?": "Mag Google Analytics je bezoek ook tellen?",
       "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": "Elk bezoek wordt zonder cookies geteld door GoatCounter: de site waar je vandaan kwam en je land.",
-      "It also counts the kind of page you open and each Birdle game started and finished.": "Het telt ook welk soort pagina je opent en elk Birdle-spel dat wordt gestart en beëindigd."
+      "It also counts the kind of page you open and each {name} game started and finished.": "Het telt ook welk soort pagina je opent en elk {name}-spel dat wordt gestart en beëindigd."
     },
     "pl": {
       "May Google Analytics count your visit too?": "Czy Google Analytics też może policzyć Twoją wizytę?",
       "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": "Każda wizyta jest liczona bez plików cookie przez GoatCounter: witryna, z której przychodzisz, i Twój kraj.",
-      "It also counts the kind of page you open and each Birdle game started and finished.": "Liczony jest też rodzaj otwieranej strony oraz każda rozpoczęta i zakończona gra w Birdle."
+      "It also counts the kind of page you open and each {name} game started and finished.": "Liczony jest też rodzaj otwieranej strony oraz każda rozpoczęta i zakończona gra w {name}."
     },
     "pt": {
       "May Google Analytics count your visit too?": "O Google Analytics também pode contar sua visita?",
       "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": "Cada visita é contada sem cookies pelo GoatCounter: o site de onde você veio e o seu país.",
-      "It also counts the kind of page you open and each Birdle game started and finished.": "Ele também conta o tipo de página que você abre e cada partida de Birdle iniciada e terminada."
+      "It also counts the kind of page you open and each {name} game started and finished.": "Ele também conta o tipo de página que você abre e cada partida de {name} iniciada e terminada."
     },
     "uk": {
       "May Google Analytics count your visit too?": "Чи може Google Analytics також врахувати ваш візит?",
       "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": "Кожен візит рахується без cookie сервісом GoatCounter: сайт, з якого ви прийшли, і ваша країна.",
-      "It also counts the kind of page you open and each Birdle game started and finished.": "Також рахується тип сторінки, яку ви відкриваєте, і кожна розпочата й завершена гра Birdle."
+      "It also counts the kind of page you open and each {name} game started and finished.": "Також рахується тип сторінки, яку ви відкриваєте, і кожна розпочата й завершена гра {name}."
     }
   }
 }

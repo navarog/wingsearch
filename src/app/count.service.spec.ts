@@ -674,14 +674,28 @@ describe('what the pages say about the count', () => {
   })
 
   it('adds the sentence about pages and Birdle only where views are counted', () => {
-    expect(said(true, true)).toBe(`<${COUNT_WORDS.visits}> <${COUNT_WORDS.views}>`)
+    const views = 'It also counts the kind of page you open and each Birdle game started and finished.'
+    expect(said(true, true)).toBe(`<${COUNT_WORDS.visits}> <${views}>`)
+  })
+
+  // Birdle is a name: no row of the sheets spells it, and the sentence has a place for it.
+  it('puts the puzzle\'s name in after the translation', () => {
+    const german = (text: string) => text === COUNT_WORDS.views ? 'Auch die Art der Seite und jede {name}-Partie.' : text
+    expect(countLine({ countsVisits: true, countsViews: true } as CountService, german))
+      .toBe(`${COUNT_WORDS.visits} Auch die Art der Seite und jede Birdle-Partie.`)
+  })
+
+  it('does not use a translation that has lost the place of the name: it would not say whose games are counted', () => {
+    const lost = (text: string) => text === COUNT_WORDS.views ? 'Auch die Art der Seite und jede Partie.' : text
+    expect(countLine({ countsVisits: true, countsViews: true } as CountService, lost))
+      .toBe(`${COUNT_WORDS.visits} ${COUNT_WORDS.views.replace('{name}', 'Birdle')}`)
   })
 
   it('holds the sentences whole', () => {
     expect(COUNT_WORDS).toEqual({
       heading: 'May Google Analytics count your visit too?',
       visits: 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.',
-      views: 'It also counts the kind of page you open and each Birdle game started and finished.',
+      views: 'It also counts the kind of page you open and each {name} game started and finished.',
     })
   })
 })

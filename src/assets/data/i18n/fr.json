@@ -5937,8 +5937,8 @@
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
       "Translated": "Chaque visite est compt\u00e9e sans cookies par GoatCounter : le site d'o\u00f9 vous venez et votre pays."
     },
-    "It also counts the kind of page you open and each Birdle game started and finished.": {
-      "Translated": "Il compte aussi le type de page que vous ouvrez et chaque partie de Birdle commenc\u00e9e et termin\u00e9e."
+    "It also counts the kind of page you open and each {name} game started and finished.": {
+      "Translated": "Il compte aussi le type de page que vous ouvrez et chaque partie de {name} commenc\u00e9e et termin\u00e9e."
     },
     "Every game is counted without cookies when it starts and when it ends, with the puzzle's number and nothing of your guesses.": {
       "Translated": null

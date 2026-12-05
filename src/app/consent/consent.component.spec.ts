@@ -155,11 +155,11 @@ describe('ConsentComponent and the count without cookies', () => {
     const { heading, line } = show({ countsVisits: true, countsViews: true }, {
       [COUNT_WORDS.heading]: 'Darf Google Analytics deinen Besuch auch zählen?',
       [COUNT_WORDS.visits]: 'Jeder Besuch wird gezählt.',
-      [COUNT_WORDS.views]: 'Auch die Art der Seite.',
+      [COUNT_WORDS.views]: 'Auch die Art der Seite und jede {name}-Partie.',
     })
 
     expect(heading).toBe('Darf Google Analytics deinen Besuch auch zählen?')
-    expect(line).toBe('Jeder Besuch wird gezählt. Auch die Art der Seite.')
+    expect(line).toBe('Jeder Besuch wird gezählt. Auch die Art der Seite und jede Birdle-Partie.')
   })
 
   it('offers no link and no word about looking at the counts', () => {

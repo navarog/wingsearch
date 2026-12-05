@@ -1,6 +1,6 @@
 import { DOCUMENT } from '@angular/common'
 import { Injectable, InjectionToken, inject } from '@angular/core'
-import { isDailyUrl } from './daily/daily-route'
+import { DAILY_NAME, isDailyUrl } from './daily/daily-route'
 import { isRulingsUrl } from './store/router'
 
 /** The published site's host. Under any other name (a local build, a preview, a copy somebody else publishes) nothing is sent. */
@@ -256,16 +256,30 @@ export class CountService {
 /**
  * What the pages say about this count, as rows of the translation sheets. `heading` is the cookie
  * question's while visits are counted: the question is then about Google Analytics alone, since
- * the count above is not asked about. `views` follows `visits` only while a views address is set.
+ * the count above is not asked about. `views` follows `visits` only while a views address is set;
+ * `{name}` in it is the place of the puzzle's name, which is a name and no row of the sheets.
  * A change to what is sent makes one of these untrue; change the two together.
  */
 export const COUNT_WORDS = {
   heading: 'May Google Analytics count your visit too?',
   visits: 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.',
-  views: 'It also counts the kind of page you open and each Birdle game started and finished.',
+  views: 'It also counts the kind of page you open and each {name} game started and finished.',
 }
 
-/** The sentences a page shows about the count, in the site's language, or nothing when nothing is counted. */
-export const countLine = (count: CountService, translate: (text: string) => string): string =>
-  !count.countsVisits ? ''
-    : [COUNT_WORDS.visits, ...(count.countsViews ? [COUNT_WORDS.views] : [])].map(translate).join(' ')
+/** The place of the puzzle's name in a sentence. */
+const NAME = '{name}'
+
+/**
+ * The sentences a page shows about the count, in the site's language, or nothing when nothing is
+ * counted. The puzzle's name is put in after the translation; a translation that has lost the
+ * place for it would not say whose games are counted, and is not used.
+ */
+export function countLine(count: CountService, translate: (text: string) => string): string {
+  if (!count.countsVisits) return ''
+  const said = [translate(COUNT_WORDS.visits)]
+  if (count.countsViews) {
+    const views = translate(COUNT_WORDS.views)
+    said.push((views.includes(NAME) ? views : COUNT_WORDS.views).replace(NAME, DAILY_NAME))
+  }
+  return said.join(' ')
+}

@@ -343,7 +343,8 @@ describe('AppComponent and the count without cookies', () => {
   it('adds the kinds of pages and Birdle\'s games to the footer\'s line only where they are counted', () => {
     const { footer } = startAt('', true, true)
 
-    expect(footer.querySelector('.counted').textContent.trim()).toBe(`${COUNT_WORDS.visits} ${COUNT_WORDS.views}`)
+    const views = 'It also counts the kind of page you open and each Birdle game started and finished.'
+    expect(footer.querySelector('.counted').textContent.trim()).toBe(`${COUNT_WORDS.visits} ${views}`)
   })
 
   it('has no such line where nothing is counted, and the footer is the one it was', () => {
