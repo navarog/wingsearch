@@ -633,6 +633,33 @@ describe('SearchComponent template', () => {
       expect(options().map(option => option.querySelector('[lang]')?.getAttribute('lang') ?? null)).toEqual([null, null, null])
     })
 
+    // The closed field's name is measured as plain text (where its lines are, whether it is cut),
+    // so it stands in the trigger with no element round it, and the trigger carries the mark.
+    it('writes the closed field\'s name as the trigger\'s own text, and marks it there where it is English', async () => {
+      languageFile({ 'Historical plates': { Translated: 'Historische Bildtafeln' } }, 'de')
+      type('images')
+      await settle()
+      const trigger = () => select().querySelector('mat-select-trigger')
+
+      await optionNames()
+      options()[1].click()
+      fixture.detectChanges()
+      await settle()
+      expect(fieldName()).toBe('Robbie\'s birds')
+      expect(trigger().children.length).toBe(0)
+      expect(trigger().childNodes.length).toBe(1)
+      expect([trigger().getAttribute('lang'), trigger().getAttribute('dir')]).toEqual(['en', 'ltr'])
+
+      await optionNames()
+      options()[2].click()
+      fixture.detectChanges()
+      await settle()
+      expect(fieldName()).toBe('Historische Bildtafeln')
+      expect(trigger().children.length).toBe(0)
+      expect(trigger().childNodes.length).toBe(1)
+      expect([trigger().getAttribute('lang'), trigger().getAttribute('dir')]).toEqual([null, null])
+    })
+
     // The select can be on screen before the language file is there (a page opened at
     // `?find=images` draws it at once) and while the language is changed in the same panel. A
     // name that went through the pure `translate` pipe stayed as it was drawn.
