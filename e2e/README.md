@@ -143,11 +143,30 @@ and with scripts switched off the summary is what stays;
 an address of no card gets `404.html` and the list.
 At 1280x800 and 1920x1080 the first screen must hold the card,
 the name,
-the eight tiles,
-the power and the first lines of the appendix entry,
+the closed fold over what the card says and the first lines of the appendix entry,
 with the text beside the card and no more than 80 characters to a line.
 A hummingbird card gets the same page without the numbers, and a bonus card its dialog.
-On a phone nothing may reach past the screen, the row of bonus cards must scroll inside itself, the bar must stay at the top, and the fold must open and close from the keyboard.
+At both sizes the fold over what the card says must be closed when the page opens and must open and close from the keyboard;
+open,
+it must hold the eight tiles and under them,
+as its last row,
+the power in words.
+The power must be on the page once beside the drawn card,
+in that row and out of sight until the fold is opened,
+with no box of its own,
+on a bird of a fan-designed pack as well,
+and in German the row must say what the German card says.
+On a first visit,
+with the cookie question unanswered and a card opened from the list,
+the fold's line must take a press at its middle and just inside each end,
+at 1280,
+1000 and 390px,
+and the press must open it;
+every link,
+button and fold line of the page,
+brought into view,
+must take a press at its middle too.
+On a phone nothing may reach past the screen, the row of bonus cards must scroll inside itself and the bar must stay at the top.
 The related rulings are under a fold of their own there, whose line is their heading and their number; on a wide screen they stand open.
 Nothing inside the page may move while it loads,
 at 320,
@@ -172,6 +191,11 @@ every element in it must keep its place and its size while the links arrive;
 the place kept for the links must be 74px before and after;
 and the browser's own layout-shift entries inside the page must be none (they are not enough alone:
 the browser leaves out the first move of an element that was first drawn as the dialog began to fade in).
+At the end of each load of a bird that has a power the test opens the fold over what the card says:
+the symbols of the power's row were waited for with the rest while the fold was closed,
+so every one of them must be there in the frame that first draws the row,
+nothing may be asked for a symbol or a font after that,
+and the row and its parts must be in the same place some frames later.
 The page writes the frames and the layout shifts down itself ([page-watch.ts](page-watch.ts), which the plates' test of a credit that arrives late reads too).
 A shift of something that is gone when the browser reports it counts as the page's only when it happened once the page was in the document:
 the summary a card's address is served with moves when the stylesheet arrives and is taken away when the app starts.
@@ -218,10 +242,12 @@ after Escape the list must be at the same place with its scrollbar back and the 
 The same must hold for a page reached from a bonus card's dialog through a ruling's link, and a bonus card's dialog must leave the list's scrollbar standing as every dialog did.
 It runs on the desktop only: a phone draws its scrollbars over the page.
 
-[every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card, in English, at both sizes (on the phone with both folds open).
+[every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card,
+in English,
+at both sizes (with the fold over what the card says open, and on the phone the related rulings' fold too).
 On each page nothing may reach sideways past the sheet or past its own box (a tile,
 a bonus card's place,
-the power,
+the power's row,
 the appendix entry,
 the rulings and their fold,
 the links under the card,
@@ -229,6 +255,7 @@ the Fan Art line),
 no picture may be broken,
 the bird's own included,
 no heading may be empty and no heading may have nothing under it.
+The power the drawn card shows must be in words once beside the card, as the last row under the fold, saying what the card says; a card without a power has no such row.
 The cards are opened one after another in one page, the way Back and Forward move between cards, and a failure names the card.
 Then,
 in each of the other eleven languages,
@@ -396,9 +423,8 @@ and of an expansion's name.
 
 What it does not judge.
 The tests hold only the views they open: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
-The reader cannot work out a ground that is a picture,
-so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden):
-the power on a bird's page and the cookie question.
+The reader cannot work out a ground that is a picture, so text on a picture is judged only where a test asks for the pixels under it (a screenshot taken with the letters hidden): the cookie question.
+On a bird's page the test opens the folds, and the power in words, the last row under "The card in words", is on plain paper and is read like any other text.
 The footer's text is not looked at.
 The reader follows a text's own ancestors,
 so it does not see a ground that something else darkens:
@@ -997,6 +1023,71 @@ E2E_SITE=dist/wingsearch-ai-pack E2E_AI_PACK=1 npx playwright test e2e/ai-pack.s
 That is `npm run build:ai-pack` with the base path these tests serve under.
 There the last entry must read "AI-made (Stable Diffusion)", its dialog must say so and link to the scripts, and the cards must show the pack's pictures.
 Without `E2E_AI_PACK` the same build fails every test of the file, as a public build that had the pack would.
+
+[bird-side.spec.ts](bird-side.spec.ts) is about "The bird", the part a few birds' pages end with (see [scripts/bird-side](../scripts/bird-side/README.md)).
+It takes its birds from the list the site ships.
+On each page,
+with every small "i" opened once,
+every text must be a statement with exactly the words of its lines in `record/FACTS.tsv`,
+a text of `record/PAGE-TEXTS.tsv` (a passage, where it stands, a picture's description and its lines, a ruler's numbers) or a label of `labels.txt`,
+and every line of the record must be shown;
+a text that is none of them fails,
+and one test plants such a text to see the check find it.
+The parts must come in their order under one heading, a bar must be as wide as its number says, and what is only drawn must be hidden from a screen reader.
+At the widths where the layout changes (320 to 760px on the phone, 761 to 1536px on the desktop) nothing may reach past the sheet or lie on something else,
+the numbers under a ruler must stand apart,
+and on the phone every "i" and every outward link must be a finger's size with no two areas overlapping.
+An outward link must stand on the line of the text before it.
+One test starts a browser of its own with the reader's text size at 20 and at 24px (`--blink-settings=defaultFontSize`, which a page cannot set) and holds the same at 320, 360 and 390px.
+From the keyboard,
+Enter and Space on an "i" must open a dialog named after its statement with "Close" first,
+Tab must stay in it,
+the keys that scroll must reach its text,
+which never passes under "Close",
+and Escape must close the box and not the page,
+with the focus back on the "i".
+On a first visit,
+with the cookie question unanswered,
+every "i" and every outward link,
+brought to the foot of the screen,
+must be what lies at its own middle,
+and a box must open and close by a press,
+at 1280,
+1000 and 390px.
+(A card's page is drawn in the browser's top layer,
+because the CDK opens its overlay as a popover,
+so the question,
+which is part of the list behind,
+cannot lie over it whatever its `z-index`;
+the test is there for what is added to the page itself.)
+A selection dragged with the mouse out of a box's text and let go beside the box,
+or begun beside the box and let go on its text,
+must leave the box open,
+and a whole press beside the box must still close it.
+A picture must be asked for only when its place comes near, and its place must have its shape before.
+The part must ask for no font file that the same page asks for without it (the page is loaded once with the part's file refused), but the ones the test pins by name.
+With cookies accepted, nothing the bird side does may add a command for the analytics tag.
+With the historical plates chosen and the file of credits held back until the page is drawn,
+every part of the sheet must begin where it began once the credit is there:
+at the widths of each layout in English,
+and in every language on a screen 320px wide,
+where a credit is narrowest.
+The credit must be inside the room the page held for it, and below 1200px that room must be the room of the plate's narrowest column.
+A card's page holds back what its sheet holds until its symbols and its fonts are here, and the part's file arrives before that moment or after it.
+With the symbols and the fonts held back, the page writes down every frame, and none may draw anything of the part while the page is held back.
+With the part's file held back until the page is shown and at rest,
+every element drawn before must be where it was and as wide once the part is there;
+only the sheet,
+and under 1200px the plate with its credit,
+may be taller,
+and the browser may report no layout shift inside the page.
+Both are run on every bird that has the part, with the historical plates chosen and not.
+Every text of the part,
+and of every box behind a small "i",
+must reach the line the page's own text is held to (4.5 to 1 against its ground, 3 to 1 for large type; `contrast.ts`),
+and none may stand on a picture.
+On paper (`print` media) the page must be let go of its scroller, so that a printer has all of it.
+And a bird without a bird side must ask for nothing of it.
 
 [bird-art.spec.ts](bird-art.spec.ts) is not about the site:
 it runs the maintainer's tool for bird pictures that players send,
