@@ -52,7 +52,7 @@ body:
     id: picture
     attributes:
       label: "Your picture"
-      description: "The picture goes into this text box: drag your file onto the box or paste it (on a phone, use the box's own control for adding a file), and wait until a line with its address appears. One PNG or JPEG file of at most 10 MB, upright, 2 wide by 3 tall, at least 900 by 1350 pixels. The background is transparent or one plain colour. Keep the top fifth and the bottom quarter of the picture clear: the card prints the bird's name and its power there."
+      description: "The picture goes into this text box: drag your file onto the box, paste it, or use the box's own control for adding a file where it has one, and wait until a line with its address appears. One PNG or JPEG file of at most 10 MB, upright, 2 wide by 3 tall, at least 900 by 1350 pixels. The background is transparent or one plain colour. Keep the top fifth and the bottom quarter of the picture clear: the card prints the bird's name and its power there."
       placeholder: "Drag your picture into this box."
     validations:
       required: true
