@@ -544,16 +544,15 @@ h2 {
 // below 1200px too. It is the room of the narrowest column a plate has (270px wide, from 1200 to
 // 1423px), and that is enough for every credit here: below 1200px a credit is nowhere narrower than
 // in that column (288px on a screen 320px wide, 330px from 761px), and the same words in a wider
-// box take no more lines. The two numbers are that column's, above: a plate import that raises
-// them there raises them here, and test/bird-side.test.mjs fails until it does.
+// box take no more lines. The number is that column's, above: a plate import that raises it there
+// raises it here, and test/bird-side.test.mjs fails until it does.
 // e2e/bird-side.spec.ts measures that nothing under the plate moves. Under a shorter credit the
 // rest of the room is empty paper above the bird side.
+// One rule, for a bird's page: no hummingbird has the bird side. If one ever has, this rule holds
+// the bird's room on its page too, which is more than a hummingbird's credit needs. A rule of its
+// own for that page was here and took this file over the size at which the build warns.
 @media (max-width: 1199px) {
     .with-plate .sheet:has(> .bird-side) > .hero {
         --caption-room: 282px;
-    }
-
-    .with-plate .sheet.hummingbird:has(> .bird-side) > .hero {
-        --caption-room: 142px;
     }
 }

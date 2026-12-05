@@ -1944,8 +1944,10 @@ Three birds have it (Wrybill, Peregrine Falcon, Acorn Woodpecker); every other c
   So on a sheet that has the part (`.sheet:has(> .bird-side)`) the page holds the credit's room below 1200px as well: the room of the plate's narrowest column, the 270px one, at every width.
   That is enough for every credit, because below 1200px a credit is nowhere narrower than 288px and the same words in a wider box take no more lines.
   It does not rest on the height of the plate's frame.
-  The two numbers are that column's own, written a second time at the end of `bird-card-detail.component.scss`.
+  The number is that column's own for a bird's page, written a second time at the end of `bird-card-detail.component.scss`.
   `test/bird-side.test.mjs` fails when they differ, so **a plate import that raises the column's room raises the room there in the same commit**.
+  It is one rule: no hummingbird has the part, and one that had would get the bird's room on its page, which is more than a hummingbird's credit needs.
+  A second rule for that page was there and took the stylesheet over the size at which the build warns about a component's styles.
   Under a shorter credit the rest of the room is empty paper above the part.
   While the file of credits is still to come the whole room is empty.
   When the file cannot be fetched the plate's place is given up, as on every page, and the part moves up by the plate's height and the room.
