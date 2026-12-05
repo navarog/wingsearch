@@ -38,7 +38,13 @@ mat-card-actions {
     border: none;
     background: none;
     font: inherit;
-    color: darkgreen;
+    // A shade under `darkgreen` (#006400), which is 4.5 to 1 only on the lighter parts of the
+    // picture the question stands on. The picture has a darker patch at its lower left, which is
+    // where the choices are: how much of it shows depends on the question's size, and at the
+    // size it has now `darkgreen` on it was 4.47 to 1. This green is 4.5 to 1 and more on the
+    // darkest place of the picture that is as large as a choice's word, at every size the
+    // picture is drawn in.
+    color: #005a00;
     text-decoration: underline;
     text-decoration-style: dotted;
     cursor: pointer;
