@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { TODAY, ZONE, answerOf, at, atRest, guess, guessBox, openDaily, reveal, rows, wrongGuesses } from './daily'
+import { TODAY, ZONE, answerOf, at, atRest, drawn, guess, guessBox, openDaily, reveal, rows, wrongGuesses } from './daily'
 import { test, expect, birdTile, tiles } from './fixtures'
 
 // The reveal of a finished game draws the day's bird as its card: the component the list draws a
@@ -217,7 +217,10 @@ test('nothing of the card is on the page or asked for before the game is over', 
   for (const part of [ANSWER['Scientific name'], `/${ANSWER.id}.webp`, `card/${ANSWER.id}`, `daily-open-${ANSWER.id}`])
     expect(held, `"${part}" on the page before the end`).not.toContain(part)
   // The name is on the page only as a bird the box lists for the two letters typed, among others.
+  // The page puts that list away when it next draws, a moment after the box is emptied and not
+  // within the key: read before that, the page still holds the list of the two letters.
   await guessBox(page).fill('')
+  await drawn(page)
   expect(await page.locator('app-daily-page').evaluate(puzzle => puzzle.innerHTML)).not.toContain(NAME)
   expect(guard.requests.filter(url => ofTheBird.test(url)), 'requests for the day\'s bird\'s picture before the end').toEqual([])
   const before = guard.requests.length
