@@ -1,0 +1,131 @@
+import { NO_ERRORS_SCHEMA } from '@angular/core'
+import { ComponentFixture, TestBed } from '@angular/core/testing'
+import { MAT_DIALOG_DATA, MatDialog } from '@angular/material/dialog'
+import { provideMockStore } from '@ngrx/store/testing'
+import { AssetPackDialogComponent, DialogData, PLATE_COVERAGE } from './asset-pack-dialog.component'
+import { PlateCreditsDialogComponent } from '../../plates/plate-credits-dialog.component'
+import { initialState } from '../../store/app.reducer'
+import { AppState, BirdCard } from '../../store/app.interfaces'
+import { addLocalPack } from '../../store/local-packs'
+import { TranslatePipe } from '../../translate.pipe'
+import ExtraAssets from '../../../assets/data/extra-assets.json'
+import PlatesFile from '../../../assets/data/plates.json'
+
+// The dialog that opens when a pack other than the silhouettes is chosen in the "Bird display"
+// select. The other packs keep their texts; the historical plates get theirs.
+describe('AssetPackDialogComponent', () => {
+  let fixture: ComponentFixture<AssetPackDialogComponent>
+  let dialog: jasmine.SpyObj<MatDialog>
+
+  const OFFICIAL = 'Note that this asset pack is not an official art that comes with Wingspan.'
+  const card = (name: string): BirdCard => initialState.birdCards.find(c => c['Common name'] === name)
+  const text = () => (fixture.nativeElement.textContent as string).replace(/\s+/g, ' ').trim()
+  const paragraphs = () => Array.from(fixture.nativeElement.querySelectorAll('p') as NodeListOf<HTMLElement>)
+    .map(p => p.textContent.replace(/\s+/g, ' ').trim())
+
+  const open = (assetPack: DialogData['assetPack'], app: Partial<AppState> = {}) => {
+    dialog = jasmine.createSpyObj('MatDialog', ['open'])
+    TestBed.configureTestingModule({
+      declarations: [AssetPackDialogComponent, TranslatePipe],
+      providers: [
+        provideMockStore({ initialState: { app: { ...initialState, ...app } } }),
+        { provide: MatDialog, useValue: dialog },
+        { provide: MAT_DIALOG_DATA, useValue: { assetPack } },
+        // The dialog injects the pipe as a service, to put the numbers into a translated sentence.
+        TranslatePipe,
+      ],
+      // The dialog's Material parts are not what is under test here.
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    fixture = TestBed.createComponent(AssetPackDialogComponent)
+    fixture.detectChanges()
+  }
+
+  describe('for the historical plates', () => {
+    it('says what the pictures are, that they are public domain and where to find the credit of each', () => {
+      open('plates')
+
+      expect(paragraphs()[0]).toBe('These pictures are plates from old bird books, all in the public domain. '
+        + 'Open a bird to see its plate whole, with its credit under it.')
+    })
+
+    it('says how many birds have a plate, counted from the pack and the cards, and what the others show', () => {
+      open('plates')
+      const plates = Object.keys(ExtraAssets.plates).length
+      const birds = initialState.birdCards.length
+
+      // The index the cards read, the credits file and the sentence all give the same number.
+      expect(plates).toBe(Object.keys(PlatesFile.plates).length)
+      expect(plates).toBeGreaterThan(300)
+      expect(plates).toBeLessThan(birds)
+      expect(paragraphs()[1]).toBe(`${plates} of the ${birds} birds have a plate. The others keep their silhouette.`)
+    })
+
+    it('counts again for other cards: the numbers are not written into the sentence', () => {
+      const withPlate = [card('American Robin'), card('Barn Owl')]
+      const without = card('Abbott\'s Booby')
+      expect(ExtraAssets.plates[without.id]).toBeUndefined()
+      open('plates', { birdCards: [...withPlate, without] })
+
+      expect(paragraphs()[1]).toBe('2 of the 3 birds have a plate. The others keep their silhouette.')
+    })
+
+    it('puts the numbers where a translation wants them', () => {
+      open('plates', {
+        birdCards: [card('American Robin'), card('Abbott\'s Booby')],
+        translatedContent: { [PLATE_COVERAGE]: { Translated: 'Von {birds} Vögeln haben {plates} eine Tafel.' } },
+      })
+
+      expect(paragraphs()[1]).toBe('Von 2 Vögeln haben 1 eine Tafel.')
+    })
+
+    it('leads to the full credits list', () => {
+      open('plates')
+      const credits: HTMLButtonElement = fixture.nativeElement.querySelector('button.credits')
+
+      expect(credits.textContent.trim()).toBe('Plate credits')
+      expect(credits.type).toBe('button')
+      credits.click()
+      expect(dialog.open).toHaveBeenCalledTimes(1)
+      expect(dialog.open.calls.mostRecent().args[0]).toBe(PlateCreditsDialogComponent)
+    })
+
+    it('ends, like every pack, with the line that this is not the game\'s art', () => {
+      open('plates')
+
+      expect(fixture.nativeElement.querySelector('h3').textContent.trim()).toBe(OFFICIAL)
+      expect(text().startsWith('You just selected a hidden asset pack!')).toBe(true)
+    })
+  })
+
+  // The other packs read exactly as they did without the plates: Robbie's, and one that only a
+  // local build has, which brings its own note and links (store/local-packs.ts).
+  describe('for the other packs', () => {
+    it('keeps Robbie\'s text, without a word about plates', () => {
+      open('robbie')
+
+      expect(paragraphs()).toEqual(['This fan art is drawn by Robbie with the help from nightpool 👏'])
+      expect(fixture.nativeElement.querySelector('h3').textContent.trim()).toBe(OFFICIAL)
+      expect(fixture.nativeElement.querySelector('button.credits')).toBeNull()
+    })
+
+    it('keeps the text of a pack that only a local build has, without a word about plates', () => {
+      const remove = addLocalPack({
+        value: 'sketches',
+        display: 'Sketches (local)',
+        pictures: {},
+        note: 'These sketches are in this build only.',
+        links: [{ text: 'How they were made', href: 'https://example.org/sketches' }],
+      })
+      try {
+        open('sketches')
+
+        expect(paragraphs()).toEqual(['These sketches are in this build only. How they were made'])
+        expect(fixture.nativeElement.querySelector('h3').textContent.trim()).toBe(OFFICIAL)
+        expect(fixture.nativeElement.querySelector('button.credits')).toBeNull()
+      } finally {
+        remove()
+      }
+    })
+  })
+})

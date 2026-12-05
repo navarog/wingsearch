@@ -444,12 +444,12 @@
             <mat-label>Bird display</mat-label>
             <mat-select [(ngModel)]="assetPack" (ngModelChange)="assetPackChange($event)">
               <mat-select-trigger>
-                {{currentAssetPackDisplay()}}
+                {{assetPackName(currentAssetPackDisplay())}}
               </mat-select-trigger>
               @for (pack of assetPacks; track pack) {
                 <mat-option class="assetPack-option"
                   [value]="pack.value" appAnalyticsEvent="Toggle Asset Pack" [eventLabel]="pack.value">
-                  {{pack.display}}
+                  {{assetPackName(pack.display)}}
                 </mat-option>
               }
             </mat-select>

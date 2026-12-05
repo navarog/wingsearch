@@ -9,7 +9,7 @@ import { IconizePipe } from '../../iconize.pipe'
 import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
 import { TranslatePipe } from '../../translate.pipe'
-import { PLATE_PACK, PlatePack } from '../../page-plate/page-plates.service'
+import { PLATE_PACK, PlatePack } from '../../plates/plates.service'
 import { initialState } from '../../store/app.reducer'
 import { BirdCard } from '../../store/app.interfaces'
 
@@ -41,13 +41,13 @@ describe('BirdCardDetailComponent', () => {
     return fixture.nativeElement
   }
 
-  const configure = (pack?: PlatePack) => {
+  const configure = (pack?: PlatePack, assetPack = 'silhouette') => {
     closed = jasmine.createSpy('close')
     TestBed.configureTestingModule({
       declarations: [BirdCardDetailComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe],
       providers: [
         provideMockStore({ initialState: { app: {
-          bonusCards: [], birdCards: [], expansion: {}, translatedContent: {}, language: 'en',
+          bonusCards: [], birdCards: [], expansion: {}, translatedContent: {}, language: 'en', assetPack,
         } } }),
         provideHttpClient(),
         provideHttpClientTesting(),
@@ -373,27 +373,60 @@ describe('BirdCardDetailComponent', () => {
       http.expectNone(request => /plates/.test(request.url))
     })
 
-    it('stands at the end of the sheet with its credit where the site has one, for a bird and for a hummingbird card', () => {
+    it('stands at the end of the sheet with its credit for a visitor who chose the plates, for a bird and for a hummingbird card', () => {
       TestBed.resetTestingModule()
-      configure(STAND_IN)
+      configure(STAND_IN, 'plates')
 
       for (const name of ['Acorn Woodpecker', 'Amethyst Woodstar']) {
         const el = open(byName(name))
+        const part = () => fixture.debugElement.query(node => node.name === 'app-page-plate')
+        // The sheet has the plate's column from the first moment, before the credits are here, so
+        // that nothing moves when they arrive. The file is fetched once: the second card has its credit at once.
+        expect(el.querySelector('.card-page').classList).withContext(name).toContain('with-plate')
+        if (name === 'Acorn Woodpecker')
+          expect(part().properties['plate']).toEqual({ picture: `assets/cards/birds/${byName(name).id}.webp`, credit: null })
+
         http.match('stand-in/plates.json').forEach(request => request.flush(CREDITS))
         fixture.detectChanges()
 
         const plate = el.querySelector('.sheet > app-page-plate:last-child')
         expect(plate).withContext(name).not.toBeNull()
         expect(el.querySelector('.card-page').classList).toContain('with-plate')
-        expect(fixture.debugElement.query(node => node.name === 'app-page-plate').properties['plate']).toEqual({
+        expect(part().properties['plate']).toEqual({
           picture: `assets/cards/birds/${byName(name).id}.webp`, credit: CREDITS.plates[byName(name).id],
         })
+        // A bird card prints a beak, which the plate may not share; a hummingbird card prints none.
+        expect(part().properties['beakNote']).withContext(name).toBe(name === 'Acorn Woodpecker')
       }
+    })
+
+    it('is left out, and nothing is asked for, for a visitor who has not chosen the plates', () => {
+      for (const assetPack of ['silhouette', 'robbie']) {
+        TestBed.resetTestingModule()
+        configure(STAND_IN, assetPack)
+        const el = open(byName('Acorn Woodpecker'))
+
+        expect(el.querySelector('app-page-plate')).withContext(assetPack).toBeNull()
+        expect(el.querySelector('.card-page').classList).not.toContain('with-plate')
+        http.expectNone('stand-in/plates.json')
+      }
+    })
+
+    it('gives the place up when the credits cannot be fetched', () => {
+      TestBed.resetTestingModule()
+      configure(STAND_IN, 'plates')
+      const el = open(byName('Acorn Woodpecker'))
+      expect(el.querySelector('app-page-plate')).not.toBeNull()
+
+      http.expectOne('stand-in/plates.json').flush(null, { status: 504, statusText: 'Gateway Timeout' })
+      fixture.detectChanges()
+      expect(el.querySelector('app-page-plate')).toBeNull()
+      expect(el.querySelector('.card-page').classList).not.toContain('with-plate')
     })
 
     it('is left out for a card the pack has no plate for', () => {
       TestBed.resetTestingModule()
-      configure(STAND_IN)
+      configure(STAND_IN, 'plates')
       const el = open(byName('American Robin'))
 
       expect(el.querySelector('app-page-plate')).toBeNull()
