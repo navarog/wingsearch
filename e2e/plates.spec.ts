@@ -688,7 +688,17 @@ test('on a phone the page\'s plate is put in when its place comes into view, and
 // has a column of its own (from 1200px) the room of its credit is too: that column is often the
 // tallest of the three, and without the room the bonus cards and the rulings under it moved down
 // when the credit came. Below 1200px the plate is the last part of the page, and nothing is under it.
+//
+// What is held here is what the credit moves, so the browser's list of layout shifts is emptied
+// just before the credit is let through. What moves while the page itself loads is another
+// test's to hold (card-page.spec.ts, "nothing in a card's page moves while its pictures, its
+// fonts and its links arrive"), and on a busy machine something does now and then: the symbols
+// in a card's power text and in the page's own take their place when their pictures arrive. This
+// test used to read every shift since the page's first byte, and failed on those. The pictures
+// of the page are waited for as well, so that none of them arrives between the emptying and the
+// reading.
 type LayoutShift = PerformanceEntry & { value: number, hadRecentInput: boolean, sources: { node: Node }[] }
+type Shift = { value: number, inPage: boolean, what: string }
 for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800], [1424, 900], [1920, 1080]]) {
   test(`nothing in a card's page moves when the credit of its plate arrives after the page is drawn, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {
@@ -696,10 +706,9 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
       await page.setViewportSize({ width, height })
       await withPlates(context, baseURL)
       await page.addInitScript(() => {
-        const shifts: { value: number, inPage: boolean, what: string }[] = []
-        Object.assign(window, { shifts })
-        new PerformanceObserver(list => {
-          for (const entry of list.getEntries() as LayoutShift[]) {
+        const shifts: Shift[] = []
+        const note = (entries: PerformanceEntry[]) => {
+          for (const entry of entries as LayoutShift[]) {
             if (entry.hadRecentInput) continue
             for (const source of entry.sources || []) {
               const node = source.node instanceof Element ? source.node : source.node?.parentElement
@@ -710,8 +719,17 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
               })
             }
           }
-        }).observe({ type: 'layout-shift', buffered: true })
+        }
+        const observer = new PerformanceObserver(list => note(list.getEntries()))
+        observer.observe({ type: 'layout-shift', buffered: true })
+        // The shifts since the last time this was asked, those the browser has not handed over yet
+        // included, and the list is empty again.
+        Object.assign(window, { shiftsSince: () => {
+          note(observer.takeRecords())
+          return shifts.splice(0)
+        } })
       })
+      const shiftsSince = () => page.evaluate(() => (window as unknown as { shiftsSince: () => Shift[] }).shiftsSince())
       let arrive = () => {}
       await page.route(CREDITS, async route => {
         await new Promise<void>(done => arrive = done)
@@ -740,17 +758,22 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
         await expect(pagePlate(dialog).locator('.frame')).toHaveCount(1)
         await expect(credit(dialog)).toBeEmpty()
         await expect(pagePlate(dialog).locator('img')).toHaveCount(0)
+        // Every picture the page has asked for is there, and so are the fonts.
+        const arrived = (pictures: HTMLImageElement[]) => pictures.every(picture => picture.complete)
+        await expect.poll(() => dialog.locator('img').evaluateAll(arrived), `the pictures of card ${id}'s page have arrived`).toBe(true)
         await page.evaluate(() => document.fonts.ready)
         await twoFrames()
         const before = await parts()
+        // Until here the page was loading. From here on, whatever moves is moved by the credit.
+        await shiftsSince()
 
         arrive()
         await expect(credit(dialog).locator('.credit')).not.toBeEmpty()
         await twoFrames()
         const after = await parts()
         expect(after, `card ${id}: where the parts of the page are once the credit is there`).toEqual(before)
-        const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts)
-        expect(shifts.filter(shift => shift.inPage), `layout shifts inside the page of card ${id}`).toEqual([])
+        expect((await shiftsSince()).filter(shift => shift.inPage),
+          `layout shifts inside the page of card ${id} since the credit was let through`).toEqual([])
       }
     })
 }
