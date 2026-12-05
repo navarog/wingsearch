@@ -102,10 +102,10 @@ card reaches 19.8%, so "keep the top fifth clear" holds on both. The numbers are
 `card-window.mjs`, and `e2e/bird-art.spec.ts` measures them again on every build.
 
 A pass in row 2 says that nothing of the drawing is under what the card prints. It does not say
-that the guidelines' top fifth was kept clear. On a bird card the name box ends a tenth of the
+that the top fifth, which the form asks an artist to keep clear, was kept clear. On a bird card the name box ends a tenth of the
 way down the picture; only the habitat box, over the left quarter, reaches 15.7%. So a drawing
 that begins a tenth of the way down, to the right of the habitat box, passes. That is what the
-card shows, and it is less than the guidelines ask of an artist.
+card shows, and it is less than the form asks of an artist.
 
 `import --accept 2,4,5` lets a look by the maintainer overrule those three rows and no other:
 row 2 after looking at the preview, row 4 when a close picture is not the same one, row 5 when
