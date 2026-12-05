@@ -3011,6 +3011,11 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   A picture's place (`.frame`) has the shape of its file from the start (671×1028 for Robbie's drawings, 680×1020 for a player's picture, written in `fan-art.ts`),
   at most 220px wide and never wider than the page's column.
   The pictures are `loading="lazy"`, so a browser asks for one when its place comes near the screen, and `holdUntilWhole()` does not wait for them.
+  How near is the browser's own matter,
+  and it is not "once the part is scrolled to":
+  Chromium asked for Robbie's drawing with the page still at its top,
+  its place some 900px below a phone's first screen and some 1100px below at 1280×800.
+  So the files (4.4 to 14.9 kB each) are a download on most pages that have one; what `lazy` holds is that the page is shown without them.
   A picture that does not arrive is taken out of its place, which stays, empty, with its credit.
   A picture does not open larger: that would be a control of its own.
 - **Its words go through `words()`**, like the page's.

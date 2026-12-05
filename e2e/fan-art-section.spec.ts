@@ -820,10 +820,14 @@ test('a picture that does not arrive leaves its place and its credit, and no bro
   await expect(submit(page)).toHaveText('Submit your art')
 })
 
-// ---- the pictures are asked for late ----
+// ---- the pictures are left to the browser ----
 
-test('a picture of the part is asked for when a reader comes near it, and once', async ({ page, context, baseURL, guard, isMobile }) => {
-  test.skip(!isMobile, 'on a phone the part is far below the first screen')
+// The pictures are `loading="lazy"`, so when one is asked for is the browser's own matter: Chromium
+// asks for a picture that is within a screen or two of what is shown, which on this page is before
+// any scrolling (the place begins some 900px below a phone's first screen). So this does not hold
+// that the picture is asked for late. It holds what the site says: the picture is lazy, its place
+// has the file's size from the start, the page is shown without it, and it is asked for once.
+test('a picture of the part is left to the browser, with its size written on it, and is asked for once', async ({ page, context, baseURL, guard, isMobile }) => {
   await returning(context, baseURL)
   await open(page, WOODPECKER)
   const drawing = () => guard.requests.filter(url => /\/assets\/cards\/birds-robbie\/2\.webp$/.test(url)).length
@@ -832,16 +836,14 @@ test('a picture of the part is asked for when a reader comes near it, and once',
   await expect(picture).toHaveAttribute('width', '671')
   await expect(picture).toHaveAttribute('height', '1028')
   // How far below the screen the picture's place begins, with the page at its top.
-  const below = (await part(page).locator('.frame').boundingBox()).y - 844
-  test.info().annotations.push({ type: 'measured', description: `the picture's place begins ${Math.round(below)}px below the first screen` })
-  // A browser asks for such a picture some way before it is reached; how far is the browser's own
-  // matter (Chromium: up to 2500px on a slow connection). Further away than that, it has not asked.
-  if (below > 3000) {
-    await page.waitForTimeout(500)
-    expect(drawing(), 'requests for the drawing with the page at its top').toBe(0)
-  }
+  const below = (await part(page).locator('.frame').boundingBox()).y - (isMobile ? 844 : 800)
+  test.info().annotations.push({ type: 'measured', description: `the picture's place begins ${Math.round(below)}px below the first screen, `
+    + `and with the page at its top the drawing had been asked for ${drawing()} times` })
   await reach(page)
-  expect(drawing(), 'requests for the drawing once it is on screen').toBe(1)
+  // Scrolled away and back, it is not asked for again.
+  await page.locator('.card-page').evaluate(el => el.scrollTo({ top: 0, behavior: 'instant' }))
+  await reach(page)
+  expect(drawing(), 'requests for the drawing').toBe(1)
 })
 
 // ---- the page as it is written at build time ----

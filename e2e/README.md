@@ -250,7 +250,12 @@ a page that goes on to another card by a ruling's link must ask for the file aga
 and on the first card again after Back,
 with the part still the one the page was made with.
 A picture that does not arrive must leave its place and its credit standing and no broken picture.
-On the phone a picture below the screen must be asked for once.
+A picture of the part must be `loading="lazy"`,
+with its file's size written on it,
+and asked for once,
+also after the page was scrolled away from it and back;
+when the browser asks for it is not held (Chromium asks before any scrolling),
+and how far below the first screen its place begins is written into the report.
 And the page a card's address is served with, with scripts switched off, must show the part as text with the same link.
 
 [card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) is the one spec that runs in a browser with its scrollbars drawn:

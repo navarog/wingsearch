@@ -141,7 +141,7 @@ test('every link of the part leaves the site in a tab of its own, tells the othe
   assert.doesNotMatch(template, /\|\s*translate\b/, 'the pipe is pure and does not run again when the language file arrives; use words()')
 })
 
-test('a picture of the part is asked for late, has a text and has its place before it arrives', () => {
+test('a picture of the part is left to the browser to ask for, has a text and has its place before it arrives', () => {
   const pictures = [...template.matchAll(/<img\b[^>]*>/g)].map(([tag]) => tag)
   assert.equal(pictures.length, 1)
   assert.match(pictures[0], /loading="lazy"/)
@@ -149,6 +149,24 @@ test('a picture of the part is asked for late, has a text and has its place befo
   assert.match(pictures[0], /\[attr\.width\]="picture\.width"/)
   assert.match(pictures[0], /\[attr\.height\]="picture\.height"/)
   assert.match(template, /\[style\.aspect-ratio\]="picture\.width \+ ' \/ ' \+ picture\.height"/)
+})
+
+// ---- the licences ----
+
+// The part leaves out, without a word, a record whose licence it has no name and link for: a picture
+// is not shown without its credit. So a licence that the import starts to accept has to get its words
+// here first, or the first picture under it is shown nowhere and its bird's page says that it has none.
+test('the part has words for every licence a record can hold, and for no other', () => {
+  const held = [...RECORD_LICENCES].sort()
+  const add = 'give it a name and a link in LICENCES of src/app/fan-art/fan-art-words.ts and of tools/card-pages/card-pages.mjs'
+  assert.deepEqual(Object.keys(LICENCES).sort(), held, `the licences the import writes into a record are not those the part has words for; ${add}`)
+  assert.deepEqual(Object.keys(pages.LICENCES).sort(), held, `the same for the pages written at build time; ${add}`)
+  // The form's choices are written into a record as one of the import's list.
+  assert.deepEqual([...new Set(Object.values(FORM_LICENCES))].sort(), held, 'what the form\'s choices are called in a record')
+  for (const [licence, { name, href }] of Object.entries(LICENCES)) {
+    assert.ok(name.trim(), licence)
+    assert.match(href, /^https:\/\/[^\s"'<>]+$/, licence)
+  }
 })
 
 // ---- the words ----
