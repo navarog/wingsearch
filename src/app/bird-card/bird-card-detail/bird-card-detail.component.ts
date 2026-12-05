@@ -201,8 +201,9 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
         if (!sheet || held !== this.held)
           return
         sheet.getBoundingClientRect()
-        // Not the plate's picture, and not a picture of the "Fan art" part: the place of each is held
-        // at the picture's shape, and those of the part are only asked for when they come near the screen.
+        // Not the plate's picture, and not a picture of the "Fan art" part: the plate's place is held, a frame
+        // of the shape of what the plate shows, and the place of each picture of the part at the picture's
+        // shape; those of the part are only asked for when they come near the screen.
         const pictures = Array.from(sheet.querySelectorAll('img'))
           .filter(picture => !picture.complete && !picture.closest('app-page-plate, app-fan-art .piece'))
         const arrived = (picture: HTMLImageElement) => new Promise<void>(done => {
