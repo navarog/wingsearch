@@ -15,9 +15,13 @@
 // A line break inside a paragraph is a space to Markdown, so the page reads as before. Nothing
 // else is touched: no word, no code span, no link, and headings, fenced blocks, tables, quotes and
 // HTML are left exactly as they are. A line is only ever broken at a space that follows
-// punctuation, never inside a code span or a link, and lines are never joined across a blank
-// line. The same text always gives the same lines, and running the script on its own output
-// changes nothing.
+// punctuation, never inside a code span, a link or a tag, and lines are never joined across a
+// blank line. Only spaces and line breaks are ever taken out or put in: a no-break space or any
+// other character is part of the word it stands beside. The same text always gives the same
+// lines, and running the script on its own output changes nothing.
+//
+// A file with the conflict markers of a merge in it, or with Windows line ends, is not rewritten:
+// the script says which it is and ends with an error.
 //
 //   npm run docs:lines                                    # rewrite the two files
 //   node scripts/docs/sentence-lines.mjs --check          # change nothing; exit 1 and name the first line that would change
@@ -25,7 +29,7 @@
 //
 // test/docs-lines.test.mjs holds the two files to this form in `npm run test:data`.
 
-import { readFileSync, writeFileSync } from 'node:fs'
+import { readFileSync, realpathSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -83,6 +87,13 @@ const htmlSpan = text => HTML_SPANS.find(([opens, ends]) => opens.test(text) && 
 // Two spaces or a backslash at the end of a line are a line break the page shows.
 const hardBreak = line => / {2,}$/.test(line) || /\\$/.test(line)
 
+// Spaces are all the script ever takes from the ends of a line or of a part: a no-break space, or
+// any other white space that is not a space, belongs to the text.
+const trimmed = text => text.replace(/^ +| +$/g, '')
+const trimmedEnd = text => text.replace(/ +$/, '')
+// A line with nothing on it but spaces and tabs, which is how Markdown defines a blank line.
+const isBlank = line => /^[ \t]*$/.test(line)
+
 // Reads the text line by line and writes it out again: paragraphs in their sentences, everything
 // else as it is. Where it cannot tell what a line begins, it stops reading: that line and all
 // after it are written as they are, and `stopped` is the line's number.
@@ -96,8 +107,11 @@ const hardBreak = line => / {2,}$/.test(line) || /\\$/.test(line)
 // as not one only when every reading agrees on that, and otherwise the reader stops.
 function layOut(text) {
   // A file with other line endings is not ours to lay out.
-  if (text.includes('\r')) return { text, stopped: 1 }
+  if (text.includes('\r')) return { text, stopped: 1, prose: [] }
+  // A byte-order mark is not part of the first line's text, and stays where it is.
+  const mark = text.startsWith('\uFEFF') ? '\uFEFF' : ''
   const out = []
+  const prose = []         // for every line written: how far its paragraph's later lines are indented, or null for a line left as it is
   let para = null          // the paragraph being read: { first, rest, texts, raw, asIs }
   let fence = null         // inside a fenced block: { closes, least, most }
   let html = null          // inside HTML that a blank line does not end: { ends, least, most }
@@ -112,34 +126,41 @@ function layOut(text) {
     if (para.asIs) out.push(...para.raw)
     else {
       const parts = inParts(para.texts.join(' '))
+      prose.length = out.length
       out.push(para.first + parts[0], ...parts.slice(1).map(part => para.rest + part))
+      prose.push(...parts.map(() => para.rest.length))
     }
     para = null
   }
   const copy = line => { flush(); out.push(line) }
 
   const read = (line, number) => {
-    const words = line.trimStart()
-    const indent = line.length - words.length
+    const indent = /^ */.exec(line)[0].length
+    const words = line.slice(indent)
+    const empty = isBlank(line)
     const stop = () => { copy(line); stopped = number }
 
+    // Behind a tab nobody can say whether a line is still inside the list item its block is in.
+    const tabbed = !empty && /^ *\t/.test(line)
     if (fence) {
-      if (words !== '' && indent < fence.least) fence = null   // its list item has ended, and the block with it
-      else if (words !== '' && indent < fence.most) return stop()
+      if (tabbed && fence.most > 0) return stop()
+      if (!empty && indent < fence.least) fence = null   // its list item has ended, and the block with it
+      else if (!empty && indent < fence.most) return stop()
       else if (fence.closes.test(words) && indent <= fence.least + 3) return void (out.push(line), fence = null)
       else if (fence.closes.test(words) && indent <= fence.most + 3) return stop()
       else return void out.push(line)
     }
     if (html) {
-      if (words !== '' && indent < html.least) html = null
-      else if (words !== '' && indent < html.most) return stop()
+      if (tabbed && html.most > 0) return stop()
+      if (!empty && indent < html.least) html = null
+      else if (!empty && indent < html.most) return stop()
       else {
         out.push(line)
         if (html.ends.test(line)) { html = null; asIs = 'block' }
         return
       }
     }
-    if (words === '') {
+    if (empty) {
       copy(line)
       asIs = null
       return
@@ -161,7 +182,9 @@ function layOut(text) {
 
     if (line.includes('\t')) {
       // With a tab nobody can say how far a line is indented: it and its paragraph stay as they are.
-      if (fenceOf(inner) || htmlSpan(inner)) return stop()
+      // Behind tabs and list markers a fenced block or a comment may begin, or code: there it stops.
+      const bare = line.replace(/^[ \t]*(?:(?:[-+*]|\d{1,9}[.)])[ \t]+)*/, '')
+      if (fenceOf(bare) || htmlSpan(bare)) return stop()
       if (para) para.asIs = true
       copy(line)
       asIs = 'tab'
@@ -219,28 +242,29 @@ function layOut(text) {
         out.push(line)
         asIs = content.startsWith('<') ? 'html' : 'block'
         unsure = true
-      } else para = { first: line.slice(0, offset), rest: ' '.repeat(offset), texts: [content.trimEnd()], raw: [line], asIs: hardBreak(line) }
+      } else para = { first: line.slice(0, offset), rest: ' '.repeat(offset), texts: [trimmedEnd(content)], raw: [line], asIs: hardBreak(line) }
     } else if (opensBlock(words)) {
       // A heading, a quote, a row of a table, a link definition, an item with nothing in it.
       copy(line)
       if (!HEADING.test(words)) { asIs = 'block'; unsure = true }
     } else if (para) {
-      para.texts.push(words.trimEnd())
+      para.texts.push(trimmedEnd(words))
       para.raw.push(line)
       if (hardBreak(line)) para.asIs = true
     } else {
       const margin = line.slice(0, indent)
-      para = { first: margin, rest: margin, texts: [words.trimEnd()], raw: [line], asIs: hardBreak(line) }
+      para = { first: margin, rest: margin, texts: [trimmedEnd(words)], raw: [line], asIs: hardBreak(line) }
     }
   }
 
-  text.split('\n').forEach((line, i) => {
+  text.slice(mark.length).split('\n').forEach((line, i) => {
     if (stopped) out.push(line)
     else read(line, i + 1)
-    blankBefore = line.trim() === ''
+    blankBefore = isBlank(line)
   })
   flush()
-  return { text: out.join('\n'), stopped }
+  prose.length = out.length
+  return { text: mark + out.join('\n'), stopped, prose: Array.from(prose, rest => rest ?? null) }
 }
 
 /** The text in its lines: one sentence a line, a long sentence one part a line. */
@@ -249,11 +273,19 @@ export const sentenceLines = text => layOut(text).text
 /** The number of the line from which the text was left as it is, because the script could not tell what the line begins. Null if it read all of it. */
 export const unreadFrom = text => layOut(text).stopped
 
+/**
+ * For every line of the text as the script writes it: null for a line it leaves as it is (a
+ * heading, code, a table, a quote, HTML and whatever else is not laid out), and for a line of a
+ * paragraph it lays out, how many spaces the paragraph's later lines begin with.
+ */
+export const proseLines = text => layOut(text).prose
+
 // ---- Where a paragraph is broken ----
 
 // Words whose full stop ends no sentence even before a capital letter, a number or a code span.
 // (Before a small letter no full stop ends a sentence, so most abbreviations need no entry.)
-const ABBREVIATIONS = new Set(['cf', 'vs', 'viz', 'approx', 'ca', 'al'])
+// The titles are here because a name follows them, and a name begins with a capital.
+const ABBREVIATIONS = new Set(['cf', 'vs', 'viz', 'approx', 'ca', 'al', 'Dr', 'Mr', 'Mrs', 'Ms', 'Prof', 'St'])
 const CLOSERS = new Set([')', ']', '"', '\'', '”', '’', '*', '_'])
 
 /** A paragraph's text, given on one line, as the lines it is written in. */
@@ -265,13 +297,19 @@ export function inParts(text) {
     parts.push(...partsOf(text, whole, from, end))
     from = end
   }
-  const lines = parts.map(part => part.trim()).filter(Boolean)
+  const lines = parts.map(trimmed).filter(Boolean)
   // A line that would begin like a list item, a heading or the like stays on the line before it.
   for (let i = 1; i < lines.length; i++) {
     if (opensBlock(lines[i])) lines.splice(--i, 2, `${lines[i]} ${lines[i + 1]}`)
   }
   return lines.length ? lines : ['']
 }
+
+// What stands in angle brackets as one thing: an address (<https://…>, or anything without a
+// space), an HTML tag with its attributes, whose values may hold a full stop, a comma or a `>`,
+// a closing tag, and a comment.
+const ATTRIBUTE = /\s+[A-Za-z_:][\w.:-]*(?:\s*=\s*(?:[^\s"'=<>`]+|'[^']*'|"[^"]*"))?/.source
+const ANGLED = new RegExp(`^<(?:[^\\s<>]+|[A-Za-z][A-Za-z0-9-]*(?:${ATTRIBUTE})*\\s*/?|/[A-Za-z][A-Za-z0-9-]*\\s*|!--[^]*?--)>`)
 
 // For every character, whether it is inside something that is one thing and is never broken:
 // a code span, a link with its address, an address or a tag in angle brackets.
@@ -281,7 +319,7 @@ function wholes(text) {
     const end = text[i] === '\\' ? -1
       : text[i] === '`' ? codeSpanEnd(text, i)
       : text[i] === '[' ? linkEnd(text, i)
-      : text[i] === '<' ? i + (/^<[^\s<>]+>/.exec(text.slice(i))?.[0].length ?? 0)
+      : text[i] === '<' ? i + (ANGLED.exec(text.slice(i))?.[0].length ?? 0)
       : -1
     if (end > i) {
       whole.fill(1, i, end)
@@ -381,8 +419,12 @@ function partsOf(text, whole, from, to) {
     if (after < to) breaks.push({ at: after, depth: depth[i - from] })
   }
   const deepest = Math.max(0, ...breaks.map(b => b.depth))
+  // How long a stretch is as it will be read back: where it is broken, the spaces at the break
+  // become one, so every run of spaces counts as one. Counted as they stand, a sentence that is
+  // long only by a doubled space would be broken now and joined again by the next run.
+  const length = (start, end) => trimmed(text.slice(start, end)).replace(/ {2,}/g, ' ').length
   const split = (start, end, level) => {
-    if (level > deepest || text.slice(start, end).trim().length <= LONG) return [text.slice(start, end)]
+    if (level > deepest || length(start, end) <= LONG) return [text.slice(start, end)]
     const cuts = breaks.filter(b => b.depth === level && b.at > start && b.at < end).map(b => b.at)
     return [start, ...cuts].flatMap((cut, i) => split(cut, cuts[i] ?? end, level + 1))
   }
@@ -436,7 +478,29 @@ export function unreadComplaint(name, line) {
     + 'begin it at the margin or at the text of its list item, after a blank line, and not inside a quote or behind two list markers.'
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+/**
+ * What a person is told about a file the script will not rewrite, or null: one with Windows line
+ * ends, or one with the conflict markers of a merge in it. Between such markers stand two
+ * versions of a paragraph, and the script would take them for a quote and a piece of HTML and
+ * call the file in order.
+ */
+export function refusal(name, text) {
+  if (text.includes('\r')) return `${name} has carriage returns (Windows line ends), which the script leaves alone: save it with plain line ends.`
+  const marker = text.split('\n').findIndex(line => /^(<{7}|>{7})( |$)/.test(line))
+  if (marker < 0) return null
+  return `${name} line ${marker + 1} is a conflict marker of a merge. Settle every conflict in the file and take the markers out, then run \`${COMMAND}\`.`
+}
+
+// Run as a command, also when the path it was given leads here through a symbolic link.
+function runAsCommand() {
+  try {
+    return realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))
+  } catch {
+    return false
+  }
+}
+
+if (process.argv[1] && runAsCommand()) {
   const args = process.argv.slice(2)
   const check = args.includes('--check')
   const named = args.filter(arg => arg !== '--check')
@@ -444,6 +508,12 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   let failed = false
   for (const [name, file] of files) {
     const text = readFileSync(file, 'utf8')
+    const refused = refusal(name, text)
+    if (refused) {
+      console.error(refused)
+      failed = true
+      continue
+    }
     const change = firstChange(text)
     const unread = unreadFrom(text)
     if (!change) console.log(`${name}: one sentence a line already`)

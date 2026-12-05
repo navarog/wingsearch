@@ -12,23 +12,26 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { execFileSync, spawnSync } from 'node:child_process'
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { COMMAND, FILES, LONG, complaint, firstChange, inParts, sentenceLines, unreadComplaint, unreadFrom } from '../scripts/docs/sentence-lines.mjs'
+import { COMMAND, FILES, LONG, complaint, firstChange, inParts, proseLines, refusal, sentenceLines, unreadComplaint, unreadFrom } from '../scripts/docs/sentence-lines.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const SCRIPT = join(root, 'scripts', 'docs', 'sentence-lines.mjs')
 const read = file => readFileSync(join(root, file), 'utf8')
-const words = text => text.split(/\s+/).filter(Boolean)
+// What stands between spaces and line breaks, which are all the script may take out or put in:
+// a tab or a no-break space is part of a word here, so that losing one shows.
+const words = text => text.split(/[ \n]+/).filter(Boolean)
 
 // ---- The two files ----
 
 for (const file of FILES) {
   test(`${file} is written one sentence a line`, () => {
     const text = read(file)
-    assert.ok(!text.includes('\r'), `${file} has carriage returns, which the script leaves alone: save it with plain line ends`)
+    // Windows line ends, or the conflict markers of a merge: the script would call such a file in order.
+    assert.equal(refusal(file, text), null, refusal(file, text) ?? '')
     const change = firstChange(text)
     assert.equal(change, null, change && complaint(file, change))
     // Nor may the script have given up on a part of the file, which it then leaves as it is.
@@ -93,6 +96,76 @@ test('the script rewrites a file, and with --check only says what it would do', 
   }
 })
 
+test('a file with the conflict markers of a merge in it is refused, not called in order (made up)', () => {
+  // Written with repeat() so that this file has no line that begins like a marker itself.
+  const [ours, middle, theirs] = [`${'<'.repeat(7)} HEAD`, '='.repeat(7), `${'>'.repeat(7)} master`]
+  const text = `# A guide\n\nOne sentence.\n${ours}\nA second, as one side has it.\n${middle}\nA second, as the other has it.\n${theirs}\nA third.\n`
+  assert.match(refusal('a.md', text), /^a\.md line 4 is a conflict marker of a merge\.[^]*npm run docs:lines/)
+  assert.match(refusal('a.md', `One.\n\n${theirs}\n`), /^a\.md line 3 /)
+  assert.match(refusal('a.md', `One.\n${'<'.repeat(7)}\n`), /^a\.md line 2 /)
+  // A heading underlined with seven signs, and the signs in the middle of a line, are text.
+  assert.equal(refusal('a.md', `A heading\n${middle}\n\nSeven ${'<'.repeat(7)} in a line, and ${'>'.repeat(7)} too.\n`), null)
+
+  const dir = mkdtempSync(join(tmpdir(), 'docs-lines-'))
+  try {
+    const file = join(dir, 'guide.md')
+    writeFileSync(file, text)
+    for (const args of [['--check', file], [file]]) {
+      const run = spawnSync(process.execPath, [SCRIPT, ...args], { encoding: 'utf8' })
+      assert.equal(run.status, 1, args.join(' '))
+      assert.match(run.stderr, /guide\.md line 4 is a conflict marker/)
+      assert.doesNotMatch(run.stdout, /one sentence a line already|rewritten/)
+      assert.equal(readFileSync(file, 'utf8'), text, 'the file was written to')
+    }
+  } finally {
+    rmSync(dir, { recursive: true })
+  }
+})
+
+test('a file with Windows line ends is refused with that reason, and nothing else is said about it', () => {
+  assert.match(refusal('a.md', 'One. Two.\r\n'), /^a\.md has carriage returns/)
+  const dir = mkdtempSync(join(tmpdir(), 'docs-lines-'))
+  try {
+    const file = join(dir, 'guide.md')
+    writeFileSync(file, '# A guide\r\n\r\nOne sentence. Another one.\r\n')
+    for (const args of [['--check', file], [file]]) {
+      const run = spawnSync(process.execPath, [SCRIPT, ...args], { encoding: 'utf8' })
+      assert.equal(run.status, 1, args.join(' '))
+      assert.match(run.stderr, /guide\.md has carriage returns/)
+      assert.doesNotMatch(run.stderr, /cannot tell what this line begins/)
+      assert.equal(run.stdout, '')
+      assert.equal(readFileSync(file, 'utf8'), '# A guide\r\n\r\nOne sentence. Another one.\r\n')
+    }
+  } finally {
+    rmSync(dir, { recursive: true })
+  }
+})
+
+test('the command runs when its path leads to the script through a symbolic link', t => {
+  const dir = mkdtempSync(join(tmpdir(), 'docs-lines-'))
+  try {
+    try {
+      symlinkSync(join(root, 'scripts', 'docs'), join(dir, 'link'), 'dir')
+    } catch {
+      return t.skip('this machine does not let the test make a symbolic link')
+    }
+    const file = join(dir, 'guide.md')
+    writeFileSync(file, 'One sentence. Another one.\n')
+    const run = spawnSync(process.execPath, [join(dir, 'link', 'sentence-lines.mjs'), '--check', file], { encoding: 'utf8' })
+    assert.equal(run.status, 1, 'run through a link, the script did nothing')
+    assert.match(run.stderr, /line 1[^]*npm run docs:lines/)
+  } finally {
+    rmSync(dir, { recursive: true })
+  }
+})
+
+test('git checks the two files out with plain line ends on every machine', () => {
+  const attributes = read('.gitattributes').split('\n')
+  for (const file of FILES) {
+    assert.ok(attributes.includes(`${file} text eol=lf`), `.gitattributes has no line "${file} text eol=lf", so a checkout on Windows may give the file line ends the script refuses`)
+  }
+})
+
 // ---- Where a sentence ends ----
 
 // Each: a paragraph as one line, and the lines it is written in. Unless it says otherwise the
@@ -145,6 +218,15 @@ const SENTENCES = {
   'abbreviations before a number or a capital (made up: the files have none)': [
     'Puzzle No. 1 is on p. 4 of the plan by J. G. Keulemans et al. Then it is drawn approx. 5 times, cf. Jost vs. Open Sans. The end.',
     ['Puzzle No. 1 is on p. 4 of the plan by J. G. Keulemans et al. Then it is drawn approx. 5 times, cf. Jost vs. Open Sans.', 'The end.'],
+  ],
+  'a title before a name (made up: the files have none)': [
+    'Dr. Who met Mr. Smith, Mrs. Jones, Ms. Lee and Prof. Kay in St. Louis. Then they left. A title can be a name too: St. Elsewhere.',
+    ['Dr. Who met Mr. Smith, Mrs. Jones, Ms. Lee and Prof. Kay in St. Louis.', 'Then they left.', 'A title can be a name too: St. Elsewhere.'],
+  ],
+  'an HTML tag with attributes, a closing tag and a comment (made up: the files have none in a sentence)': [
+    'See <a href="x.html" title="First. Second, third > fourth">the page</a>. It has <img src=a.b.webp alt=\'One. Two\' /> in it. <!-- A note. Not a sentence, nor this. --> Then it ends. Here a < b. And c > d.',
+    // The comment stays on the line before it: a line that begins with < could begin a block of HTML.
+    ['See <a href="x.html" title="First. Second, third > fourth">the page</a>.', 'It has <img src=a.b.webp alt=\'One. Two\' /> in it. <!-- A note. Not a sentence, nor this. --> Then it ends.', 'Here a < b.', 'And c > d.'],
   ],
   'a full stop inside bold type, brackets and quotation marks': [
     '**Visual comparison.** On a pull request CI also builds the base commit. (That is deliberate.) "0 of 12 views changed" means those twelve screens are identical. It says "Showing the closest names instead." note.',
@@ -236,6 +318,47 @@ test('quotation marks hold their commas like brackets', () => {
     'and the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons" where the page of a scan names the library,',
     'museum or other holder the scan comes from.',
   ])
+})
+
+test('a sentence that is long only by a doubled space is not broken, so that a second run has nothing to join again', () => {
+  // The spaces at a break become one line break, and are read back as one space.
+  const exactly = `${'a, '.repeat((LONG - 2) / 3)}b.`
+  for (let comma = 0; comma < (LONG - 2) / 3; comma += 7) {
+    const parts = exactly.split(', ')
+    const doubled = `${parts.slice(0, comma + 1).join(', ')},  ${parts.slice(comma + 1).join(', ')}`
+    assert.equal(doubled.length, LONG + 1)
+    assert.deepEqual(inParts(doubled), [doubled], `a doubled space after comma ${comma + 1}`)
+    // One character more, and it is long however its spaces are counted: the same lines both times.
+    const longer = doubled.replace(/b\.$/, 'bc.')
+    const lines = inParts(longer)
+    assert.equal(lines.length, (LONG - 2) / 3 + 1)
+    assert.deepEqual(inParts(lines.join(' ')), lines)
+  }
+  // Whole pages, with a space doubled after every comma, colon, semicolon and full stop in turn.
+  const page = '- It opens or closes the panel on a click and on every Enter and Space keydown that reaches it, its own or one from anything inside it; '
+    + 'it cancels the key as it does (so the control the key was meant for never acts on it: the field, the clear button, the chips), and that is all. '
+    + 'A second sentence follows. And a third, which is short.\n'
+  for (let at = page.indexOf(' ', 2); at > 0; at = page.indexOf(' ', at + 2)) {
+    if (!',;:.'.includes(page[at - 1])) continue
+    const doubled = `${page.slice(0, at)} ${page.slice(at)}`
+    const once = sentenceLines(doubled)
+    assert.equal(sentenceLines(once), once, `a doubled space at ${at}: the second run changed the lines`)
+    assert.deepEqual(words(once), words(doubled))
+  }
+})
+
+test('only spaces and line breaks are taken out or put in: a no-break space and a byte-order mark stay where they are (made up)', () => {
+  const nbsp = '\u00A0', mark = '\uFEFF'
+  // After a sentence's end, before a line's end, and at the start of a line.
+  assert.deepEqual(inParts(`It ends. ${nbsp}Next one. And${nbsp}on.`), ['It ends.', `${nbsp}Next one.`, `And${nbsp}on.`])
+  const page = `A line that ends in a no-break space${nbsp}\nand goes on. Then a second sentence.\n\n${nbsp}A line that begins with one. And more.\n`
+  assert.equal(sentenceLines(page), `A line that ends in a no-break space${nbsp} and goes on.\nThen a second sentence.\n\n${nbsp}A line that begins with one.\nAnd more.\n`)
+  assert.deepEqual(words(sentenceLines(page)), words(page))
+  // The mark at the start of a file is kept once, and is no part of the first line's indentation.
+  assert.equal(sentenceLines(`${mark}One. Two.\n\n- Three. Four.\n`), `${mark}One.\nTwo.\n\n- Three.\n  Four.\n`)
+  assert.equal(sentenceLines(`${mark}# A heading. As it is.\n\nOne. Two.\n`), `${mark}# A heading. As it is.\n\nOne.\nTwo.\n`)
+  // A line of nothing but tabs and spaces is a blank line, as it is to Markdown.
+  assert.equal(sentenceLines('One. Two.\n \t \nThree. Four.\n'), 'One.\nTwo.\n \t \nThree.\nFour.\n')
 })
 
 // ---- Lines that would be something else ----
@@ -419,20 +542,24 @@ More.
 })
 
 // The text with its paragraphs wrapped at a width, as e2e/README.md used to be: a line is broken
-// at a single space, and the rest goes on indented as far as the text of its list item.
+// at a single space, and the rest goes on indented as far as the text of its list item. Only
+// the lines of paragraphs the script lays out are wrapped (it says which they are): a table, a
+// quote, HTML, a link definition, a paragraph with a hard break and code are never joined
+// again, so wrapping one would change the page.
 function wrapped(text, width) {
-  let fence = false
-  return text.split('\n').flatMap(line => {
-    if (/^ *(```|~~~)/.test(line)) fence = !fence
-    if (fence || /^ *(```|~~~|#)/.test(line)) return [line]
-    const indent = ' '.repeat((/^ *(?:[-+*]|\d+[.)]) +/.exec(line) ?? /^ */.exec(line))[0].length)
+  const rests = proseLines(text)
+  return text.split('\n').flatMap((line, n) => {
+    if (rests[n] === null) return [line]
+    const indent = ' '.repeat(rests[n])
     const lines = []
     let rest = line
     while (rest.length > width) {
       let at = -1
       for (let i = indent.length + 1; i < width; i++) {
-        // Not before a word that would begin a list item, a heading or the like on its new line.
-        if (rest[i] === ' ' && rest[i - 1] !== ' ' && rest[i + 1] !== ' ' && !/^([-+*>#|<=[`~]|\d+[.)])/.test(rest.slice(i + 1))) at = i
+        // Not before a word that would begin a list item, a heading or the like on its new line,
+        // and not behind a backslash, which would make the break one the page shows.
+        if (rest[i] === ' ' && rest[i - 1] !== ' ' && rest[i - 1] !== '\\' && rest[i + 1] !== ' '
+          && !/^([-+*>#|<=[`~]|\d+[.)])/.test(rest.slice(i + 1))) at = i
       }
       if (at < 0) break
       lines.push(rest.slice(0, at))
@@ -442,16 +569,63 @@ function wrapped(text, width) {
   }).join('\n')
 }
 
+// Fails with the first line that did not come back, and both versions of it.
+function assertComesBack(name, text, width) {
+  const narrow = wrapped(text, width)
+  assert.ok(narrow.split('\n').length > text.split('\n').length, `wrapping ${name} at ${width} changed nothing`)
+  const lines = text.split('\n')
+  const back = sentenceLines(narrow).split('\n')
+  const at = lines.findIndex((line, i) => line !== back[i])
+  assert.ok(at < 0 && back.length === lines.length, `${name} line ${at + 1}: with its paragraphs wrapped at ${width} characters and laid out again, the line reads\n`
+    + `    ${back[at]}\nand not, as it is written,\n    ${lines[at]}\n`
+    + 'The file may well be in form: this is about the script, which must give the same lines for the same text however it was wrapped.')
+  return narrow
+}
+
 for (const file of FILES) {
   test(`${file}: wrapped at a width, the text comes back to the same lines`, () => {
     const text = sentenceLines(read(file))
-    for (const width of [100, 72, 40]) {
-      const narrow = wrapped(text, width)
-      assert.ok(narrow.split('\n').length > text.split('\n').length, `wrapping at ${width} changed nothing`)
-      assert.equal(sentenceLines(narrow), text, `wrapped at ${width}`)
-    }
+    for (const width of [100, 72, 40]) assertComesBack(file, text, width)
   })
 }
+
+test('a page with everything the script leaves alone comes back too, and none of that is wrapped (made up: the two files have no such thing)', () => {
+  const long = 'which is here only so that the line is longer than the narrowest width the page is wrapped at'
+  const kept = [
+    `# A heading, ${long}. As it is.`,
+    `| a table | with a row, ${long} |`,
+    '|---|---|',
+    `| One. Two. | Three, ${long}. |`,
+    `> A quote of one line, ${long}. And a second sentence.`,
+    '<details>',
+    `<summary>HTML with a summary, ${long}. Two sentences.</summary>`,
+    '</details>',
+    `<img src="assets/a.b.webp" alt="A picture, ${long}. Two sentences.">`,
+    `[a definition]: https://example.org/a.b "A title, ${long}. Two sentences."`,
+    `A line that ends in two spaces, ${long}.  `,
+    'Is a break the page shows. So it stays.',
+    `    indented code, ${long}. Not a sentence.`,
+    `<!-- a comment, ${long}. Over`,
+    `two paragraphs, ${long}. Still the comment. -->`,
+    `- 2026. An item that begins like a numbered item, ${long}. As it is.`,
+    `code in a fenced block, ${long}. Code.`,
+  ]
+  const [heading, row, rule, cells, quote, details, summary, end, picture, definition, broken, shown, code, comment, over, item, fenced] = kept
+  const page = sentenceLines([
+    heading, '', `A paragraph, ${long}. And a second sentence, ${long}, with a comma.`, '',
+    row, rule, cells, '', quote, '', details, summary, end, '', picture, '', definition, '',
+    broken, shown, '', code, '', comment, '', over, '', item, '',
+    `- An item, ${long}. And its second sentence.`, `  - An item inside it, ${long}, with a comma. And more.`, '',
+    '```', fenced, '```', '', `The last paragraph, ${long}. The end.`, '',
+  ].join('\n'))
+  assert.equal(unreadFrom(page), null)
+  for (const line of kept) assert.ok(page.split('\n').includes(line), `the script changed a line it leaves alone: ${line}`)
+  assert.ok(page.includes('.\nAnd a second sentence, ') && page.includes('\n    And more.\n'), 'the paragraphs and the items were not laid out')
+  for (const width of [100, 72, 40]) {
+    const narrow = assertComesBack('the page', page, width).split('\n')
+    for (const line of kept) assert.ok(narrow.includes(line), `wrapped at ${width}, a line the script leaves alone was wrapped: ${line}`)
+  }
+})
 
 // ---- Where the script will not guess ----
 
@@ -467,6 +641,9 @@ test('a fenced block or a comment that the script is not sure of stops it, and t
     'a fence behind a numbered marker that may be none': 'Text.\n2. ```\n   code. Code.\n   ```\n',
     'a fence inside HTML': '<div>\n```\ncode. Code.\n```\n</div>\n',
     'a fence on a line with a tab': '-\t```\n\tcode. Code.\n\t```\n',
+    'a fence behind a tab, closed by a line without one': '\t```\ncode. Code.\n```\n',
+    'a line with a tab inside a fenced block of a list item': '- item\n\n  ```\n\tcode. Code.\n\n  more. More.\n  ```\n',
+    'a line with a tab inside a comment of a list item': '- item\n\n  <!-- one. Two.\n\tthree. Four.\n\n  five. Six. -->\n',
     'a comment behind a list marker': '- <!-- one. Two.\n\n  three. Four. -->\n',
     'a comment in an item of a quote': '> - quoted. Twice.\n\n      <!-- one. Two.\n\n      three. Four. -->\n',
   }
