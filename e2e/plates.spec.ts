@@ -1264,11 +1264,11 @@ test('before the cookie question is answered, the choice lasts for the visit onl
 // that show a plate with the printed beak direction on them, the page's plate with its credit, and
 // the question's own two buttons, under the open panel and again at the end. For each it asks the
 // browser what a press would land on, at the part's middle and just inside each of its four edges
-// (two things that overlap by a part can each still own their middle: the question pulled up over
-// the first row of cards lies over a strip along their upper edge), as the part stands and again
-// scrolled to the lower edge of the window, which is where scrolling down to it, or tabbing to
-// it, leaves it. Then it presses the part there for real, at its middle, with the mouse or with a
-// finger.
+// (two things that overlap by a part can each still own their middle: a question that stood too
+// low would lie over a strip along the upper edge of the first row of cards), as the part stands
+// and again scrolled to the lower edge of the window, which is where scrolling down to it, or
+// tabbing to it, leaves it. Then it presses the part there for real, at its middle, with the mouse
+// or with a finger.
 //
 // The page says where each press landed, by a listener that hears a click before anything else
 // does. Three kinds of press would end the walk, so that listener stops them once it has heard
