@@ -206,6 +206,43 @@ The headings must come in order,
 a ruling's link must draw the next card anew,
 and for a visitor who has not chosen the historical plates the page of a bird that has a plate must show none and ask for none.
 
+[fan-art-section.spec.ts](fan-art-section.spec.ts) is about the "Fan art" part of that page.
+The players' pictures in it are made up:
+the pack has none,
+so the test answers the request for the players' file with records of its own and the requests for their pictures with a flat colour it makes when it runs.
+Four birds are opened,
+one with Robbie's drawing,
+one with a card in the Fan Art Pack,
+one with a made-up picture from a player and one with nothing,
+each with the silhouettes,
+with Robbie's birds and with the historical plates chosen as "Bird display":
+the part must hold the same pictures,
+credits,
+headings and link each time,
+and the card at the top must follow the choice.
+The same must hold when the choice is changed in the select during the visit.
+A bird with Robbie's drawing and a player's picture must show both, Robbie's first, each in a place of its file's shape.
+A hummingbird's page must have the part and a bonus card's dialog must not.
+A player's name that is written as markup must be shown as the letters it is.
+The link's address is read letter for letter for a name with an apostrophe and for names with a letter outside the plain Latin ones,
+and must be the same in German,
+from a filtered list and with the plates chosen.
+Every link of the part is pressed with the stand-in for the analytics tag listening (the press is kept from opening anything), and the tag must hear of nothing.
+On a first visit,
+with the cookie question unanswered,
+at 1280x800,
+1000x800 and 390x844,
+every link of the part must take a press at the middle of each of its lines,
+and the link to the form must be 44px tall.
+At 320, 390, 768, 1280 and 1920px nothing of the part may lie on anything else of the page or reach out of the sheet, and the page's parts must stand in their order.
+With the pictures held back until the page is shown, nothing may move when they arrive: no layout shift, every element where it was, and the card's place is written into the report.
+The page must not be shown before the players' file has answered;
+with a file that never answers it must be shown after its three seconds,
+and when the file then comes nothing outside the part may move.
+A picture that does not arrive must leave its place and its credit standing and no broken picture.
+On the phone a picture below the screen must be asked for once.
+And the page a card's address is served with, with scripts switched off, must show the part as text with the same link.
+
 [card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) is the one spec that runs in a browser with its scrollbars drawn:
 Playwright starts Chromium with `--hide-scrollbars`,
 and this file starts it without (`launchOptions` at the top of the file, which gives it a browser of its own).

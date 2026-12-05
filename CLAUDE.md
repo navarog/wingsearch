@@ -55,6 +55,13 @@ which a compiler-flag default silently broke during the Angular 22 upgrade (see 
 `bird-card-detail.component.spec.ts` and `search.component.spec.ts` cover the Fan Art Pack filter and detail section;
 the two component specs are the first to render or construct a component outside the store,
 and they are why the coverage figure now includes component files.
+`src/app/fan-art/fan-art.spec.ts` covers the "Fan art" part of a bird's page (see "The Fan art part of a bird's page"):
+the address of the form for every card,
+the pictures a card has there and their order,
+the credits,
+the part being the same for every choice of "Bird display",
+and a file of the players' pictures that is late,
+cannot be fetched or holds a record the site cannot credit.
 `bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place),
 `src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data,
 and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page").
@@ -148,6 +155,13 @@ every word the page hands to the translation is a row of `other` in every langua
 with the fold's line translated in all eleven and the tiles handing over no word of their own,
 and no group the worker fetches by itself reaches a plate or the plates' credits,
 and the plates' pictures are kept as a data group and not as hashed files (see "A bird's page").
+`test/fan-art-section.test.mjs` holds the "Fan art" part of a bird's page to the files beside the app (see "The Fan art part of a bird's page"):
+the link to the issue form names the bird and the card and nothing else,
+for every card,
+and fills in fields the form has (the form's file where it is in the tree, the ids it is to have until then);
+every link of the part opens a tab of its own and nothing in the part is handed to Analytics;
+every string of the part is a row of every language file;
+and the pages written at build time have the app's link and say the part in the app's words.
 `test/plates.test.mjs` holds the historical plates together (see "The historical plates"):
 pictures,
 records,
@@ -306,6 +320,24 @@ the keyboard,
 the ways back to the list,
 the way back to the question from a card that was opened from one,
 and that a visitor who has not chosen the historical plates gets no plate on the page and that none is asked for.
+`e2e/fan-art-section.spec.ts` holds the "Fan art" part of that page (see "The Fan art part of a bird's page"):
+a bird with Robbie's drawing,
+one with a card in the Fan Art Pack,
+one with a made-up picture from a player and one with nothing,
+each with the silhouettes and with two other choices of "Bird display",
+where the part has to be the same;
+several pictures;
+the link's address for a name with an apostrophe and for one with a letter outside the plain Latin ones,
+the same in another language and from a filtered list;
+that pressing the part's links tells Analytics nothing;
+a first visit at three sizes of the window,
+with every link taking a press at the middle of each of its lines;
+nothing of the part over anything else at five widths and the page's parts in their order;
+that nothing moves when the pictures arrive,
+with the card's place measured;
+the page waiting for the players' file,
+a file that never answers and a picture that does not arrive;
+and the part as text on the page a card's address is served with.
 `e2e/card-page-scrollbar.spec.ts` is the one spec that runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
 `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
 of the cards with the longest strings in each other language and of the cards with the widest values at more widths between 320px and 1920px,
@@ -595,11 +627,17 @@ Things that hold this together:
     48 of the 61 bonus pictures showed that.
     `card-previews.test.mjs` now requires the longest bonus card's smallest text to be at least 11px.
   - **The pictures show the silhouettes whatever the site's default bird pictures are.**
-    The renderer sets the `assetPack` cookie to `silhouette` itself and fails if a card asks for an art pack.
+    The renderer sets the `assetPack` cookie to `silhouette` itself and fails if the card it copies into a picture is drawn with an art pack (`otherArt` in `card-previews.mjs`).
+    It looks at that card's own pictures and not at the requests of the page around it:
+    a bird's page asks for Robbie's drawing itself,
+    for its "Fan art" part,
+    whatever the choice,
+    and a renderer that refused every request for an art pack stopped the build at the first such bird.
     Without that,
     changing `DEFAULT_ASSET_PACK` (see "The historical plates") would redraw every preview of a bird that has a plate;
     tried with the default set to plates,
     all 808 came out byte for byte the same.
+    `card-previews.test.mjs` draws the preview of a bird that has one of Robbie's drawings and holds the card in it to the silhouette.
   - 808 pictures take ~33 s with four pages on four cores.
     **English only**,
     like the pages:
@@ -623,6 +661,14 @@ no relative link to a missing file,
 the same bundles as `index.html`,
 `404.html` still the shell.
 It fails rather than skips when there is no build.
+[tools/card-pages/fan-art.test.mjs](tools/card-pages/fan-art.test.mjs) holds the "Fan art" part of those pages (see "The Fan art part of a bird's page"):
+what the generator writes for a bird with Robbie's drawing,
+with a player's picture,
+with a card in the Fan Art Pack and with nothing,
+that a player's name is written as text and a link only where it is an `https` address,
+and on the build that every bird's and hummingbird's page has the part once,
+with its link,
+and no bonus card's page has it.
 `PAGES_DIR=.preview/wingsearch npm run test:pages` checks a preview build instead.
 Note `npm run preview` serves with http-server, which answers an unknown path under `/wingsearch/` with an empty 404 instead of `wingsearch/404.html`; Pages serves the project's `404.html`.
 
@@ -1575,7 +1621,7 @@ A bonus card keeps its dialog.
   `.how` (the power, the appendix entry),
   `app-bonus-strip`,
   `.rulings`,
-  `.fan-art`,
+  `app-fan-art` (the one part every page has; see "The Fan art part of a bird's page"),
   and the plate.
   Two columns from 761px (the card's is 380px from 1200px, `clamp(260px, 36%, 330px)` below), one column up to 760px (`PHONE` in the component; the same number is in the four stylesheets).
   A hummingbird card has no numbers, power or appendix entry, so its bonus cards stand beside the card instead.
@@ -1709,7 +1755,11 @@ A bonus card keeps its dialog.
   as when a page opens,
   and the page gives it back when it is shown,
   if what had it is still in the page and the visitor has not moved it since.
-  Not waited for: the bird's picture and the other backgrounds, which take no room, and the plate's picture and the species links, whose places are held.
+  **The page also waits for the file of the players' pictures** (`assets/data/community-art.json`, asked for once a visit):
+  the "Fan art" part draws those pictures from it and says from it that a bird has none,
+  so a page shown before the file had answered would change under the reader.
+  Every card after the first of a visit has the answer at once, and a file that cannot be fetched is an answer too.
+  Not waited for: the bird's picture and the other backgrounds, which take no room, and the plate's picture, the pictures of the "Fan art" part and the species links, whose places are held.
   **A part added to the sheet that arrives after the page is shown needs its place held, as the links have theirs.**
   `e2e/card-page.spec.ts` holds the symbols back for one card,
   the fonts for the next and both for the others,
@@ -2710,7 +2760,8 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
 - The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest: bonus cards pass, hummingbirds do not.
   Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it.
   `displayedStats.fanArtCards` is the count on its toggle.
-- The bird detail shows the Fan Art flavour text,
+- A bird's page shows the Fan Art flavour text,
+  under the small heading "Fan Art Pack" inside its "Fan art" part (next section),
   and both beak directions where they score differently:
   40 birds,
   judged by left/right the way the beak filter reads a card,
@@ -2724,6 +2775,81 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
   `DisplayComponent` reuses an open dialog by replacing `data`,
   and anything computed once in `ngOnInit` would describe the previous bird.
 
+### The Fan art part of a bird's page
+
+Every bird's and every hummingbird's page has one part headed "Fan art", after the rulings and before the plate: `app-fan-art`, in [src/app/fan-art/](src/app/fan-art/).
+A bonus card's dialog has none.
+It holds,
+in this order,
+whatever the bird has:
+Robbie's drawing with the credit the pack's note gives him;
+the pictures players sent (see "Bird art sent by players"),
+each with its sender's name,
+its licence and "adapted to fit the card",
+the oldest first;
+and what the Fan Art Pack adds to the card,
+under a small heading of its own (`h3`; the site has no picture of the pack's card).
+A bird with none of the three gets "No fan art for this bird yet."
+Last, always, comes the link "Submit your art" and one line under it about what sending a picture takes.
+
+- **It does not follow "Bird display".**
+  That choice is about the cards, and the card at the top of the page still follows it.
+  The part asks for no pack: `fanArtPictures(id, art)` in `fan-art.ts` is the one place that says which pictures a card has there, and nothing in the folder reads `assetPack`.
+  So a bird's page asks for `assets/cards/birds-robbie/<id>.webp` for a visitor who never chose that pack, when the picture's place comes near the screen.
+  A pack that only a local build has is not shown in the part.
+- **The link is the site's issue form with the bird filled in** (`submitArtUrl` in `fan-art-words.ts`):
+  `https://github.com/navarog/wingsearch/issues/new?template=bird-art.yml&title=Bird%20art%3A%20<name>&bird=<name>&card=<id>`.
+  GitHub fills a field of a form in from the parameter that has the field's id, so `bird` and `card` are the ids of two fields of `.github/ISSUE_TEMPLATE/bird-art.yml`.
+  `test/fan-art-section.test.mjs` holds the link to that file where it is in the tree, and to those two ids until it is.
+  **The name is the card's English name in every language** (`englishName`), so the address holds the card and nothing of the visitor: no language, no setting, no address of the page.
+  Every character but letters, digits and `-._~` is escaped, the apostrophe too (`escaped`; `encodeURIComponent` leaves `!'()*` as they are).
+  The link opens a tab of its own with `rel="noopener noreferrer"`, so GitHub is not told which page it came from, and its name for a screen reader says that it opens GitHub in a new tab.
+  It sends no event: nothing in the part carries `appAnalyticsEvent`, and `e2e/fan-art-section.spec.ts` presses every link of the part with the stand-in for the tag listening.
+- **The players' file is fetched once a visit** (`CommunityArtService`), when the first bird's page opens, and the page waits for it before it shows itself (see "A bird's page").
+  A file that cannot be fetched is asked for again by the next page.
+  Until it has answered,
+  and when it could not be fetched,
+  the part does not say that a bird has nothing;
+  after the page's three seconds the page is shown without the answer,
+  and when the file then arrives the part changes in sight and what is under it moves.
+  The pack holds one picture a bird today (the record file is keyed by card id),
+  so "several" is Robbie's drawing and a player's;
+  the part draws a list,
+  and more than one player's picture of a bird needs a change of the record file and of the import first.
+- **A stranger's name is text.**
+  A record's name goes through interpolation and nowhere else,
+  and its link into an `href` only when it is one `https` address (`linkOf`; the import already holds it to that, and the page looks again because the file is data).
+  A record whose licence the site has no words for is not shown: a picture never stands without its credit.
+  `test/fan-art-section.test.mjs` fails on an `innerHTML` in the part's template other than the beak symbols of the Fan Art Pack.
+- **Nothing moves when a picture arrives.**
+  A picture's place (`.frame`) has the shape of its file from the start (671×1028 for Robbie's drawings, 680×1020 for a player's picture, written in `fan-art.ts`),
+  at most 220px wide and never wider than the page's column.
+  The pictures are `loading="lazy"`, so a browser asks for one when its place comes near the screen, and `holdUntilWhole()` does not wait for them.
+  A picture that does not arrive is taken out of its place, which stays, empty, with its credit.
+  A picture does not open larger: that would be a control of its own.
+- **Its words go through `words()`**, like the page's.
+  Nine strings came with the part (`scripts/fan-art/add-strings.py` adds the rows to every workbook and makes the language files again;
+  `scripts/fan-art/list-strings.mjs` reads them from the template and `fan-art-words.ts`).
+  None is translated yet, so every language shows them in English.
+  The three sentences with a place in them (`{bird}`, `{artist}`, `{name}`) are filled in after the translation, and a translation that has lost a place is not used.
+  `fan-art-words.ts` imports nothing, so that the tests under `node --test` and the strings' script can read it as it is.
+- **The pages written at build time have the part as text** (`renderFanArt` in `tools/card-pages/card-pages.mjs`):
+  the heading,
+  one line of credit for each picture,
+  the Fan Art Pack's flavour text and beaks,
+  or the sentence that there is nothing,
+  and the same link.
+  The generator has its own copy of the words and of the link's function; `test/fan-art-section.test.mjs` holds the two to each other for every card.
+- **Offline.**
+  The players' file is in the service worker's lazy group,
+  like the species links' file:
+  on a visit without a connection that never had it,
+  the part shows Robbie's drawing where the worker has it,
+  the Fan Art Pack's note and the link,
+  and neither a player's picture nor the sentence that there is nothing.
+  A player's picture would be one more line of `ngsw.json` each, as files of the `assets` group.
+  `test/offline-pictures.test.mjs` pins that the folder has no picture yet (`NO_PICTURE_YET`); the pin fails with the first picture, which is the day to decide how the worker keeps them.
+
 ### Asset packs (hidden feature)
 
 Default art is `silhouette` (`assets/cards/birds/<id>.webp`).
@@ -2731,6 +2857,7 @@ The public site has two alternative packs:
 Robbie's hand-drawn birds in `assets/cards/birds-robbie/` and the historical plates in `assets/cards/birds-plates/` (which have a section of their own below);
 `src/assets/data/extra-assets.json` indexes which ids a pack actually covers,
 and `getBirdSilhouette()` falls back to the silhouette when a pack lacks the id.
+Robbie's drawing of a bird is also on that bird's page, in its "Fan art" part, whatever is chosen here (see "The Fan art part of a bird's page").
 A third pack, `src/assets/cards/birds-diffusion/`, is AI-made and only a local build has it (next section); its index is `src/ai-pack/pictures.json`.
 Regenerate both indexes with `scripts/images/index-extra-assets.sh` after adding art;
 it rebuilds every pack listed in its `PACKS` from the `.webp` files,
@@ -2867,10 +2994,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a plate on every card's page whatever the choice,
   is that one function answering `true`;
   the pack's note,
-  the first tests of `e2e/plates.spec.ts` and `e2e/card-page.spec.ts` and the specs of `PagePlates` would then need to say so,
-  and so would the link previews:
-  their renderer sets the silhouettes and fails on any request for an art pack while a card is drawn,
-  which the page's request for its plate is (tried: `build-pages` stops at the first card with a plate, "a preview was drawn with an art pack").
+  the first tests of `e2e/plates.spec.ts` and `e2e/card-page.spec.ts` and the specs of `PagePlates` would then need to say so.
+  The link previews would not: their renderer sets the silhouettes and fails only when the card it copies into a picture is drawn with an art pack, which the page's plate is not.
+  (While the renderer refused every request for an art pack, `build-pages` stopped at the first card with a plate; with the renderer as it is now this was not tried.)
 - **The pack's note.**
   For the plates,
   `AssetPackDialogComponent` says what the pictures are,
@@ -3395,7 +3521,8 @@ requires ImageMagick / cwebp / OpenCV and operates on the gitignored `new_assets
 ### Bird art sent by players
 
 Players will be able to send a picture of a bird through an issue form.
-The form, and the place where a visitor sees the pictures, come in changes of their own; nothing shows them yet.
+The form comes in a change of its own.
+A bird's page shows the pictures in its "Fan art" part (see "The Fan art part of a bird's page"); the pack holds none yet.
 What is here is where they go, and the only way in.
 
 - **The pack is `src/assets/cards/birds-community/<card id>.webp` and `src/assets/data/community-art.json`**, `{ about, pictures: { "<id>": record } }`.
@@ -3420,8 +3547,8 @@ What is here is where they go, and the only way in.
   a stored file that is not a 680×1020 WebP holding nothing but the picture,
   and a record whose `bird` is not the card with that id.
   The last is the positional ids again (see "Card IDs are positional"): regenerated card data that shifts ids fails there until each picture is moved to the id of the bird its record names.
-- **The app does not read the file yet.**
-  It ships as `assets/data/community-art.json` and no page asks for it.
+- **A bird's page reads the file.**
+  It ships as `assets/data/community-art.json`, and `CommunityArtService` fetches it once a visit, when the first bird's page opens; the list asks for nothing of the pack.
   The folder's `.gitkeep` is kept out of the build by `angular.json` (the `**/.gitkeep` line, in the build options' list of assets and in the copy of that list the `ai-pack` configuration has):
   Angular leaves a `.gitkeep` out by itself only at the top of an assets folder.
   `test/bird-art.test.mjs` reads both lists, and `e2e/bird-art.spec.ts` looks for the file in the build.
