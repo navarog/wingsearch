@@ -14,6 +14,17 @@
       }
     </p>
   }
+  @if (data.assetPack === 'plates') {
+    <p>
+      {{'These pictures are plates from old bird books, all in the public domain. Open a bird to see its plate whole, with its credit under it.' | translate}}
+    </p>
+    @if (coverage$ | async; as count) {
+      <p class="coverage">{{coverage(count)}}</p>
+    }
+    <p>
+      <button type="button" class="credits" (click)="openCredits()">{{'Plate credits' | translate}}</button>
+    </p>
+  }
 
   <h3>Note that this asset pack is not an official art that comes with Wingspan.</h3>
 </div>

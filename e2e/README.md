@@ -123,8 +123,8 @@ question page it leads to the list as well, where Back is the card again and the
 while Escape and a click beside the sheet return to the question and its rulings; a click beside the sheet closes the page, and
 a selection dragged across the sheet's edge does not, whether it began on the text or beside the
 sheet. The headings must come in order, a ruling's
-link must draw the next card anew, and no request may be made for a plate, which the site does
-not have.
+link must draw the next card anew, and for a visitor who has not chosen the historical plates
+the page of a bird that has a plate must show none and ask for none.
 
 [card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) is the one spec that runs in a
 browser with its scrollbars drawn: Playwright starts Chromium with `--hide-scrollbars`, and this
@@ -148,7 +148,12 @@ translated name, the longest single word in a name, the longest power and the lo
 entry; the hummingbird cards are translated in no language. And at 320, 360, 761, 900, 1024,
 1199, 1200 and 1920px wide, the cards with the widest food cost, three habitats, the longest
 wingspan, the most continents, the longest name, the longest word, the most rulings, the
-longest power and the longest appendix entry.
+longest power and the longest appendix entry. Last, the same walk
+for a visitor who has chosen the historical plates: the page of every card that has a plate, in
+English at both sizes, and the plates with the longest credits at 320, 360, 761, 1024, 1199,
+1200, 1423, 1424 and 1920px. Such a page has one part more, and beyond the checks above the
+plate's place must have a plate's shape, its picture must load, its credit must stand under it
+with no empty line, and where the page holds a room for the credit the credit must fit it.
 
 [rules-question.spec.ts](rules-question.spec.ts) covers the rules question page at `/rulings`, with the question in the
 address as `?ask=`: the link on the list opens it over the list; a question shows its ruling with the card link and the
@@ -212,6 +217,56 @@ box and the card (compared as rectangles, not `scrollHeight`), no text the fit s
 fit two pixels larger, and the explanation and percentage must be at least 10px, except
 Forest Population Monitor's percentage on a phone, which has 8px of card left.
 
+[plates.spec.ts](plates.spec.ts) covers the historical plates, which are the last option of the
+"Bird display" select; the filter panel shows that select only while the search text is `images`,
+and has no other control for the plates. With nothing chosen, four pages of the grid and the page
+of a bird that has a plate, scrolled to its end, request no plate picture and no credits file and
+show no plate, and the same holds with Robbie's pack chosen. Chosen in the list, in English and in
+German, the Common Grackle shows its plate (loaded from the site itself) with the printed beak
+direction beside it, and its page shows the plate whole in a place of its own with the credit
+under it: one line names the library the scan comes from and the source, whose name is the link
+to the scan, and the credit's button opens the list of every credit. The American Robin's credit,
+whose scan's page names nobody, has the source alone. Abbott's Booby, which has no plate, and the
+American Avocet, whose plate is held back, keep their silhouettes and their pages have no plate.
+The note that opens when the plates are chosen says, in both languages, what the pictures are and
+how many birds have one, with the numbers the build's own data gives, and its button opens the
+credits list. The select's names follow the language: after a German page is loaded again at the
+search for `images`, where the select is drawn before the language file is there, and after the
+language is changed in the open panel, the closed field and the list name the plates in that
+language. The closed field shows the name of each pack whole, in every language that has a name
+for the plates, at 1280, 390 and 320px (on two lines at 320px, where the row has no room for
+more), and with a long name chosen the Fan Art toggle, Reset and the panel stand where they stand
+with "Silhouettes". The field's box is as tall with two lines as it is on a 390px screen with one.
+
+On a card's own address, with the language file held back until the credit is on screen, the
+credit's words follow it, on a plate whose page names a library and on one whose page names
+nobody. With the file of credits held back instead, the page must hold the plate's place with no
+picture in it, and when the credit arrives nothing in the page may move: the parts of the sheet are
+measured before and after, and the browser's own layout-shift entries must be none, at 390, 900,
+1200, 1280, 1424 and 1920px. From 1200px the plate has a column of its own and the page holds the
+room of the longest credit there, so the longest credits are opened in every language that has
+words for them, in a column 270px and 320px wide, and none may be taller than that room. On a
+phone the page's plate is put in only when its place comes into view, and its file is asked for
+once, for the card. A credit whose record names
+no work leaves it out, a hummingbird's has no sentence about a beak, and a library that asks to be
+cited with a shelf mark is named that way. On a 390px and a 320px screen, in Polish, Dutch,
+Japanese and Spanish, the longest credits must lie under their plate and inside the page, with
+every line inside the credit and nothing over the link. One test serves a made-up plate in the
+place of a real one: the credit that `scripts/plates/import-plates.py` writes for a plate from a
+book in a library ([made-up-plate.mjs](made-up-plate.mjs); `test/plates.test.mjs` runs the import
+on its record) and a picture of one flat colour made by the test. The card and the page must show
+that picture, and its credit and the credits list must name the library that scanned the book and
+the source, and link to the leaf.
+
+On the Coal Tit, which has six eggs, the beak marker touches neither the eggs, the wingspan nor
+the power text. On the Barn Owl, which faces neither way, it is both beak icons, faded, under a
+stroke at least 2px thick. The choice survives a reload of the whole list both ways once the
+cookie question has been answered and lasts for the visit only before that, it changes no search
+result and Reset leaves it alone, the credits list says where the scans come from and why a plate
+can be held back and has a row for every plate in the manifest, with its artist, who its scan
+comes from where the credit names one, its source and the link to its scan, and no row for a plate
+that is held back, `ngsw.json` lists no plate, and no test makes a request to a Wikimedia host.
+
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address. It filters the
 list and reloads; opens the copied address in a second browser profile and compares the figures
 and the cards in order; walks Back and Forward through filters, a search (one step however many
@@ -267,9 +322,10 @@ sheet, a card's own address) and must hear nothing more. Both leave out the list
 `Scroll cards`, which a list shorter than the window sends once when a card is opened over it.
 
 [ai-pack.spec.ts](ai-pack.spec.ts) is about the "Bird display" select, which the filter panel shows
-while the search text is `images`. The public site offers the silhouettes and Robbie's hand-drawn
-birds there. It used to offer AI-made pictures too, and the public build no longer has them. The
-tests check that the select lists the two and that nothing on the page says "AI-made"; that a
+while the search text is `images`. The public site offers the silhouettes, Robbie's hand-drawn
+birds and the historical plates there. It used to offer AI-made pictures too, and the public build
+no longer has them. The tests check that the select lists those three and that nothing on the page
+says "AI-made"; that a
 visitor whose browser still stores the choice of that pack (the `assetPack` cookie, set by hand,
 on the list's folder as the select wrote it) sees silhouettes, with no request for a picture of
 the pack and the stored choice gone, from the list and from a card's address; and that the address
@@ -282,7 +338,7 @@ cp dist/wingsearch-ai-pack/index.html dist/wingsearch-ai-pack/404.html
 E2E_SITE=dist/wingsearch-ai-pack E2E_AI_PACK=1 npx playwright test e2e/ai-pack.spec.ts
 ```
 
-That is `npm run build:ai-pack` with the base path these tests serve under. There the third entry
+That is `npm run build:ai-pack` with the base path these tests serve under. There the last entry
 must read "AI-made (Stable Diffusion)", its dialog must say so and link to the scripts, and the
 cards must show the pack's pictures. Without `E2E_AI_PACK` the same build fails every test of the
 file, as a public build that had the pack would.
