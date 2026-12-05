@@ -91,15 +91,16 @@ describe('picture packs', () => {
             expect(LOCAL_PACKS).toEqual([])
         })
 
-        it('offers the silhouettes and the hand-drawn birds, and nothing else', () => {
+        it('offers the silhouettes, the hand-drawn birds and the historical plates, and nothing else', () => {
             expect(openForm().assetPacks).toEqual([
                 { value: 'silhouette', display: 'Silhouettes' },
                 { value: 'robbie', display: 'Robbie\'s birds' },
+                { value: 'plates', display: 'Historical plates' },
             ])
         })
 
-        it('has pictures for the hand-drawn birds only', () => {
-            expect(Object.keys(index)).toEqual(['robbie'])
+        it('has pictures for the hand-drawn birds and the historical plates only', () => {
+            expect(Object.keys(index)).toEqual(['robbie', 'plates'])
         })
 
         it('says nothing about the AI-made pictures in the dialog of the pack it has', () => {
@@ -186,13 +187,14 @@ describe('picture packs', () => {
         afterEach(() => {
             remove()
             expect(LOCAL_PACKS).toEqual([])
-            expect(Object.keys(index)).toEqual(['robbie'])
+            expect(Object.keys(index)).toEqual(['robbie', 'plates'])
         })
 
         it('offers the pack in the select, after the public ones', () => {
             expect(openForm().assetPacks.map(({ value, display }) => ({ value, display }))).toEqual([
                 { value: 'silhouette', display: 'Silhouettes' },
                 { value: 'robbie', display: 'Robbie\'s birds' },
+                { value: 'plates', display: 'Historical plates' },
                 { value: 'sketches', display: 'Sketches (local)' },
             ])
         })

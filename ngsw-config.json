@@ -67,9 +67,24 @@
       "resources": {
         "files": [
           "/assets/**",
+          "!/assets/cards/birds-plates/**",
           "/media/**",
           "/*.(eot|svg|cur|jpg|png|webp|gif|otf|ttf|woff|woff2|ani)"
         ]
+      }
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "plates",
+      "urls": [
+        "/assets/cards/birds-plates/**"
+      ],
+      "cacheConfig": {
+        "strategy": "freshness",
+        "maxSize": 800,
+        "maxAge": "180d",
+        "timeout": "4s"
       }
     }
   ]

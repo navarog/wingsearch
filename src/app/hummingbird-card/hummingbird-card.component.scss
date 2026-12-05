@@ -26,6 +26,20 @@
     flex-direction: column;
     height: 100%;
     justify-content: space-between;
+    position: relative;
+}
+
+// Under the benefit box, in the card's bottom margin, the size the bird card draws it.
+.beak {
+    position: absolute;
+    left: 8.5cqw;
+    bottom: 1.2cqh;
+    width: 11.7cqw;
+    line-height: 0;
+
+    ::ng-deep img {
+        width: 100%;
+    }
 }
 
 .upper-row {

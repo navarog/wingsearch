@@ -21,7 +21,8 @@ import { SearchComponent } from './search.component'
 import { UnderstoodComponent } from './understood/understood.component'
 import { CookiesService } from '../cookies.service'
 import { AnalyticsService } from '../analytics.service'
-import { bonusCardSearch, changeLanguage, resetLanguage, search } from '../store/app.actions'
+import { bonusCardSearch, changeAssetPack, changeLanguage, resetLanguage, search } from '../store/app.actions'
+import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { LANGUAGES, defaultQuery } from '../store/view-address'
 import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
@@ -36,6 +37,7 @@ describe('SearchComponent', () => {
   let bar: FakeAddressBar
   let cookieJar: { [name: string]: string }
   let component: SearchComponent
+  let dialog: jasmine.SpyObj<MatDialog>
 
   const dispatched = (type: string) => (store.dispatch as jasmine.Spy).calls.allArgs().map(args => args[0])
     .filter(action => action.type === type)
@@ -56,11 +58,13 @@ describe('SearchComponent', () => {
     cookies.hasConsent.and.callFake(() => !!cookieJar.consent)
     analytics = jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'setLanguage'])
     changeDetector = jasmine.createSpyObj('ChangeDetectorRef', ['markForCheck'])
+    dialog = jasmine.createSpyObj('MatDialog', ['open'])
     TestBed.configureTestingModule({
       providers: [
-        provideMockStore({ initialState: { app: { displayedStats: { rulingCards: 0, fanArtCards: 0 } } } }),
+        provideMockStore({ initialState: { app: { displayedStats: { rulingCards: 0, fanArtCards: 0 }, translatedContent: {} } } }),
+        TranslatePipe,
         { provide: CookiesService, useValue: cookies },
-        { provide: MatDialog, useValue: {} },
+        { provide: MatDialog, useValue: dialog },
         { provide: AnalyticsService, useValue: analytics },
         { provide: ADDRESS_BAR, useValue: bar },
         { provide: Router, useValue: { events: NEVER } },
@@ -354,6 +358,119 @@ describe('SearchComponent', () => {
     })
   })
 
+  // The historical plates are one more value of the "Bird display" select, beside the silhouettes
+  // and the hand-drawn birds.
+  describe('the bird display choice', () => {
+    const packs = () => (store.dispatch as jasmine.Spy).calls.allArgs().map(args => args[0])
+      .filter(action => action.type === changeAssetPack.type).map(action => action.assetPack)
+
+    it('offers the silhouettes first and the historical plates last', () => {
+      open()
+
+      expect(component.assetPacks).toEqual([
+        { value: 'silhouette', display: 'Silhouettes' },
+        { value: 'robbie', display: 'Robbie\'s birds' },
+        { value: 'plates', display: 'Historical plates' },
+      ])
+    })
+
+    it('is on the silhouettes for a visitor who has chosen nothing', () => {
+      open()
+
+      expect(component.assetPack).toBe('silhouette')
+      expect(component.currentAssetPackDisplay()).toBe('Silhouettes')
+    })
+
+    it('shows the plates when they are chosen, and remembers the choice on the device', () => {
+      open()
+      component.assetPackChange('plates')
+
+      expect(component.assetPack).toBe('plates')
+      expect(component.currentAssetPackDisplay()).toBe('Historical plates')
+      expect(packs()).toEqual(['plates'])
+      expect(cookies.setCookie).toHaveBeenCalledOnceWith('assetPack', 'plates', 180)
+    })
+
+    // Like the two other packs: the dialog says what the pictures are and that they are not the game's art.
+    it('opens the pack\'s dialog for the plates', () => {
+      open()
+      component.assetPackChange('plates')
+
+      expect(dialog.open).toHaveBeenCalledTimes(1)
+      expect(dialog.open.calls.mostRecent().args[0]).toBe(AssetPackDialogComponent)
+      expect(dialog.open.calls.mostRecent().args[1].data).toEqual({ assetPack: 'plates' })
+    })
+
+    it('goes back to the silhouettes when they are chosen again, forgets the choice and opens no dialog', () => {
+      open()
+      component.assetPackChange('plates')
+      component.assetPackChange('silhouette')
+
+      expect(component.assetPack).toBe('silhouette')
+      expect(packs()).toEqual(['plates', 'silhouette'])
+      expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('assetPack')
+      expect(dialog.open).toHaveBeenCalledTimes(1)
+    })
+
+    it('comes back with the plates for a visitor who chose them before', () => {
+      cookieJar = { assetPack: 'plates' }
+      open()
+
+      expect(component.assetPack).toBe('plates')
+    })
+
+    it('leaves the two other packs as they were: stored, dispatched, and announced', () => {
+      open()
+      component.assetPackChange('robbie')
+
+      expect(packs()).toEqual(['robbie'])
+      expect(cookies.setCookie).toHaveBeenCalledOnceWith('assetPack', 'robbie', 180)
+      expect(dialog.open).toHaveBeenCalledTimes(1)
+      expect(dialog.open.calls.mostRecent().args[0]).toBe(AssetPackDialogComponent)
+      expect(dialog.open.calls.mostRecent().args[1].data).toEqual({ assetPack: 'robbie' })
+
+      component.assetPackChange('silhouette')
+      expect(packs()).toEqual(['robbie', 'silhouette'])
+      expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('assetPack')
+      expect(dialog.open).toHaveBeenCalledTimes(1)
+    })
+
+    it('is one choice: the plates replace another pack rather than adding to it', () => {
+      open()
+      component.assetPackChange('robbie')
+      component.assetPackChange('plates')
+      component.assetPackChange('silhouette')
+
+      expect(packs()).toEqual(['robbie', 'plates', 'silhouette'])
+      expect(cookies.setCookie.calls.allArgs()).toEqual([['assetPack', 'robbie', 180], ['assetPack', 'plates', 180]])
+    })
+
+    it('names a pack in the site\'s language as soon as the language file says how, and in English until then', () => {
+      open()
+      expect(component.assetPackName('Historical plates')).toBe('Historical plates')
+
+      store.setState({ app: {
+        displayedStats: { rulingCards: 0, fanArtCards: 0 },
+        translatedContent: { 'Historical plates': { Translated: 'Historische Bildtafeln' } },
+      } })
+      expect(component.assetPackName('Historical plates')).toBe('Historische Bildtafeln')
+      expect(component.assetPackName('Silhouettes')).toBe('Silhouettes')
+    })
+
+    it('is not a filter: it changes no search, and Reset leaves it alone', () => {
+      open()
+      const searches = () => (store.dispatch as jasmine.Spy).calls.allArgs().filter(args => args[0].type === search.type).length
+      const before = searches()
+      component.assetPackChange('plates')
+      expect(searches()).toBe(before)
+
+      component.clearFilter()
+      expect(component.assetPack).toBe('plates')
+      expect(packs()).toEqual(['plates'])
+      expect(cookies.deleteCookie).not.toHaveBeenCalled()
+    })
+  })
+
   // The chips under the search box (see sentence-search.ts). Removing one never touches a filter of
   // the form: it only tells the reducer to leave those words to the text search.
   describe('a chip removed from a sentence', () => {
@@ -483,8 +600,9 @@ describe('SearchComponent template', () => {
           activeBonusCards: [], bonusCards: [], translatedContent: {},
           displayedStats: { rulingCards: 0, fanArtCards: 255 },
         } } }),
+        TranslatePipe,
         { provide: CookiesService, useValue: cookies },
-        { provide: MatDialog, useValue: {} },
+        { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open']) },
         { provide: AnalyticsService, useValue: { pageAddress: () => {} } },
         { provide: ADDRESS_BAR, useValue: new FakeAddressBar() },
         { provide: Router, useValue: { events: NEVER } },
@@ -529,6 +647,94 @@ describe('SearchComponent template', () => {
 
     expect(fixture.componentInstance.query.fanArt).toBe(true)
     expect(event.defaultPrevented).toBe(true)
+  })
+
+  // The plates have no control of their own in the panel. They are a value of the "Bird display"
+  // select, which is only there while the search text is `images`.
+  describe('the bird display select', () => {
+    const select = () => fixture.nativeElement.querySelector('.assetPack-select') as HTMLElement
+    const type = (text: string) => {
+      const input: HTMLInputElement = fixture.nativeElement.querySelector('mat-panel-title input')
+      input.value = text
+      input.dispatchEvent(new Event('input'))
+      fixture.detectChanges()
+    }
+    // ngModel hands the select its value a tick after it is drawn.
+    const settle = async () => {
+      await fixture.whenStable()
+      fixture.detectChanges()
+    }
+    // The open list is a popover of its own, outside the form field.
+    const options = () => Array.from(document.querySelectorAll<HTMLElement>('mat-option'))
+    const optionNames = async () => {
+      (select().querySelector('.mat-mdc-select-trigger') as HTMLElement).click()
+      fixture.detectChanges()
+      await settle()
+      return options().map(option => option.textContent.trim())
+    }
+    /** The name the closed field shows. */
+    const fieldName = () => select().querySelector('.mat-mdc-select-value-text').textContent.trim()
+    /** What the store holds once a language file has arrived (`{}` in English). */
+    const languageFile = (translatedContent: { [key: string]: { Translated: string } }) => {
+      TestBed.inject(MockStore).setState({ app: {
+        activeBonusCards: [], bonusCards: [], displayedStats: { rulingCards: 0, fanArtCards: 255 }, translatedContent,
+      } })
+      fixture.detectChanges()
+    }
+
+    it('leaves the panel without a switch or a credits button for the plates', () => {
+      expect(fixture.nativeElement.querySelector('.plates-toggle, .plates-credits, .plates-wrapper')).toBeNull()
+      expect(fixture.nativeElement.textContent).not.toMatch(/historical plates|(picture|plate) credits/i)
+    })
+
+    it('is not there until the search text is "images"', () => {
+      expect(select()).toBeNull()
+
+      type('images')
+      expect(select()).not.toBeNull()
+
+      type('image')
+      expect(select()).toBeNull()
+    })
+
+    it('lists the silhouettes first and the historical plates last', async () => {
+      type('images')
+      await settle()
+
+      expect(fieldName()).toBe('Silhouettes')
+      expect(await optionNames()).toEqual(['Silhouettes', 'Robbie\'s birds', 'Historical plates'])
+    })
+
+    it('names the plates in the site\'s language, and leaves the other names as they are', async () => {
+      languageFile({ 'Historical plates': { Translated: 'Historische Bildtafeln' } })
+      type('images')
+      await settle()
+
+      expect(await optionNames()).toEqual(['Silhouettes', 'Robbie\'s birds', 'Historische Bildtafeln'])
+    })
+
+    // The select can be on screen before the language file is there (a page opened at
+    // `?find=images` draws it at once) and while the language is changed in the same panel. A
+    // name that went through the pure `translate` pipe stayed as it was drawn.
+    it('follows the language while it is on screen, in the closed field and in the list', async () => {
+      type('images')
+      await settle()
+      await optionNames()
+      options()[2].click()
+      fixture.detectChanges()
+      await settle()
+      expect(fieldName()).toBe('Historical plates')
+
+      languageFile({ 'Historical plates': { Translated: 'Historische Bildtafeln' } })
+      expect(fieldName()).toBe('Historische Bildtafeln')
+      expect(await optionNames()).toEqual(['Silhouettes', 'Robbie\'s birds', 'Historische Bildtafeln'])
+
+      // Back to English with the list still open.
+      languageFile({})
+      expect(options().map(option => option.textContent.trim()))
+        .toEqual(['Silhouettes', 'Robbie\'s birds', 'Historical plates'])
+      expect(fieldName()).toBe('Historical plates')
+    })
   })
 
   // The search field and its clear button are inside the panel's header, and the header opens or
