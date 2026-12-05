@@ -156,11 +156,20 @@ and the place kept for the links must be 74px before and after.
 The links themselves must be a title and one line inside the card's width, in English and with the longest line another language has.
 The bar names the card only once the page's heading has left the screen (on a phone, the name printed on the card), without moving anything, and without a transition when reduced motion is asked for.
 From the keyboard, Space, Shift+Space, End, Home and the arrows scroll the page, Tab reaches "All cards", and Enter there, Escape and Back each return to the list with the focus on the tile.
-"All cards" returns to the place the list was left at,
-and to exactly the filtered list a card was opened from;
-from a card opened from a result of the rules question page it leads to the list as well,
-where Back is the card again and then the question,
-while Escape and a click beside the sheet return to the question and its rulings;
+"All cards" returns to the place the list was left at, and to exactly the filtered list a card was opened from.
+On a card opened from a result of the rules question page the way back reads "Back to the question" and returns to the question,
+its rulings and the link that was followed,
+by a press and from the keyboard;
+the list is then one press further,
+by the question's own Close.
+Back and Forward must walk the question,
+the card and the question the way back led to;
+a card reached from such a card through a ruling's link must lead back to the question as well;
+and after a reload the same card must read "All cards" and lead to the list,
+where Back is the card again and then the question.
+The longer words must stand where "All cards" stands and be drawn like it, with the card's name and Close beside them inside the screen, at 320px wide too.
+With the cookie question unanswered the way back and Close must each take their own press, at the middle and at both ends, at 1280, 1000 and 390px wide.
+Escape and a click beside the sheet return to the question and its rulings too;
 a click beside the sheet closes the page,
 and a selection dragged across the sheet's edge does not,
 whether it began on the text or beside the sheet.
@@ -474,7 +483,7 @@ The stand-in learns of the page in each way Google's tag can:
 
 Three more tests walk the rules question page in the same way,
 because its question (`/rulings?ask=…`) is kept in the address by the same code as the view:
-after Accept (the typing, a result's card and its closing, Back and Forward, a page shown again, a fragment, a ruling's source),
+after Accept (the typing, a result's card and its closing, by its close button and by the way back in its bar, Back and Forward, a page shown again, a fragment, a ruling's source),
 for a visitor who accepted earlier and opens a link with a question,
 and for a result's card opened in a new tab.
 They fail if a request to an analytics host holds `ask=` or a word of the question.
