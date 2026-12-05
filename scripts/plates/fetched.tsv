@@ -902,11 +902,14 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	book	https://archive.org/metadata/birdsAustraliav2Goul	2026-12-04T17:27:42Z	71545	85978776674573f0febba0ac6c8c0321385b383e3809180ab490c7f36a177c4c
 -	book	https://archive.org/metadata/birdsAustraliav3Goul	2026-12-04T17:25:42Z	6627	375bcb1bcb7e55e301e150b0bb7d58d501995cbc3301dd8d4917d9264bf2d5ee
 -	book	https://archive.org/metadata/birdsAustraliav4Goul	2026-12-04T17:26:20Z	72677	56bb6bbb518201ac4a27d5b60a688f77e27686ec52a63fc93962fe89a4a2739e
+-	book	https://ia803208.us.archive.org/35/items/birdsAustraliav4Goul/birdsAustraliav4Goul_hocr_searchtext.txt.gz	2026-12-04T17:26:35Z	120362	4ffd8095ccc82ccd32bb89c05c6e3b6ede6099b528e34ced2fcbc675db66540e
 -	book	https://archive.org/metadata/birdsAustraliav5Goul	2026-12-04T17:28:21Z	65069	b6c71564a73f502874367fc1dfb5956756d4bedb206e040bc07be186a500d0cf
 -	book	https://archive.org/metadata/birdsEuropeIGoul	2026-12-04T17:41:08Z	51222	b88931dd4ae70c688f910442a966f3dd7e9a837d1cc54be321785f52834cf281
 -	book	https://archive.org/metadata/birdsEuropeIIIGoul	2026-12-04T17:41:46Z	64458	04aa4fda4d2bf9e7e00c10e90bbc900337481540aa57644f41a7537c99337615
 -	book	https://archive.org/metadata/birdsEuropeIVGoul	2026-12-04T17:42:09Z	71907	237b9a01831a04666ea795b3cce998fbccfa029d1efa8961854a9d7e124fdc61
+-	book	https://ia600109.us.archive.org/32/items/birdsEuropeIVGoul/birdsEuropeIVGoul_hocr_searchtext.txt.gz	2026-12-04T17:42:16Z	148906	ce8879aa1c1fd6074858955c6393f37bd9949b1131b7821885646a5846a357e4
 -	book	https://archive.org/metadata/birdsEuropeVGoul	2026-12-04T17:42:26Z	71967	a77318acb352fb037f6ee909c352edecfab970470ea04cba32698434b1640684
+-	book	https://ia601900.us.archive.org/9/items/birdsEuropeVGoul/birdsEuropeVGoul_hocr_searchtext.txt.gz	2026-12-04T17:42:33Z	165715	ac2a9484a616cd77488faec7caa510c0aad93610f470d7424d1b982f34ea2a5c
 -	book	https://archive.org/metadata/birdsgreatbrita1goul	2026-12-04T17:47:42Z	62997	06811b16b71610dc6659ddb3b98e2a92d032637cb869bc1af2e5e3e276a1c53d
 -	book	https://archive.org/metadata/birdsgreatbrita2goul	2026-12-04T17:48:00Z	58389	2cc39a97de55e8ec330d9e389daf4952f2bdce32b08899dfb523f4d5c13965ab
 -	book	https://archive.org/metadata/birdsofamericafr01audu	2026-12-04T17:20:00Z	80967	7778bc107a15cbdb075ccb59719a137d9b3a1b3af694b5e0f695181703cb6170
@@ -929,6 +932,10 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	book	https://archive.org/metadata/Iconographieorn00DesMA	2026-12-04T18:03:35Z	81002	d70a96bdeb63bb9309cf2f5f5854dc5ba8c247d7a8fdb4419bbbf6bbf3485be5
 -	book	https://ia800107.us.archive.org/15/items/Iconographieorn00DesMA/Iconographieorn00DesMA_hocr_searchtext.txt.gz	2026-12-04T18:03:39Z	162035	ede87c6165ac7018329d4725cba8dcab223f07314a81a5edfecd8e10612d2004
 -	book	https://archive.org/metadata/illustrationsofb00cass	2026-12-04T19:05:00Z	80888	45e4277e75e5d1755f59fb204aca4a2b2c61253ba936f3813569a537c143b3e6
+-	book	https://ia902806.us.archive.org/3/items/illustrationsofb00cass/illustrationsofb00cass_hocr_searchtext.txt.gz	2026-12-05T02:24:21Z	306152	118d480aa658d808f7f4dce0e4e02473c94c1bb8c51a901b3bf3531b1d51f262
 -	book	https://archive.org/metadata/MonographParadiv1Shar	2026-12-04T17:49:53Z	49099	dbf707c51977d6dd40f0f5d5e93e8d303b5cdfb3c87b41a340c348eed34c1740
 -	book	https://archive.org/metadata/Nouveaurecueild1Temm	2026-12-04T18:01:30Z	109949	d590eed5c1e3c0212821eec5c0debad67b4463874618e59b1f34c4a4d8ce8eb1
+-	book	https://ia601403.us.archive.org/10/items/Nouveaurecueild1Temm/Nouveaurecueild1Temm_hocr_searchtext.txt.gz	2026-12-04T18:01:50Z	200472	b21a97c7cb8152e70bd6b89968416e1b2c917aa5af28e6c9878b7043a7bf0cdd
 -	book	https://archive.org/metadata/Nouveaurecueild2Temm	2026-12-04T18:02:20Z	100158	cde6289b8f79d438cbee8e13fd150c1b6d561c25bf9d32677b36427235979a33
+-	book	https://ia801403.us.archive.org/22/items/Nouveaurecueild2Temm/Nouveaurecueild2Temm_hocr_searchtext.txt.gz	2026-12-04T18:02:35Z	121952	eb33292a2311ba52dad37b0668f452f963d925bdbfbb3cd7599368189efa098a
+-	book	https://ia800605.us.archive.org/20/items/handbooktobirdso01gou/handbooktobirdso01gou_djvu.txt	2026-12-04T19:05:46Z	1220677	5e0a2f74d529d16105d2d572fc6debe40f8ccb74a27826ac874f15195169ea1b

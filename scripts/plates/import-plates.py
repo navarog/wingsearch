@@ -77,6 +77,17 @@ GROUNDS = ('artist', 'before-1870', 'us-before-1929', 'old-publication', 'printe
 # years that were read, and hold for a book whose record states no rights at all ("pageSays.rights":
 # "none"); the credit then says so.
 NEED_THE_SOURCES_WORD = ('before-1870', 'old-publication')
+# What a record of a book can say in the place of a statement of rights: nothing at all ("none"), or
+# nothing but a copyright notice of long ago ("notice": the record of Cassin's Illustrations holds
+# "Copyright 1855 by John Cassin" in its description). The credit says which. A notice is taken
+# beside one ground only, the one it cannot touch: a copyright of the United States from a year
+# before 1929 has run out. Beside any other ground it is for the site owner to rule on.
+RIGHTS = ('none', 'notice')
+NOTICE_BESIDE = 'us-before-1929'
+COPYRIGHT = re.compile(r'[Cc]opyright|\(c\)|©')
+# Where the books that stand on "published in the United States" were published, as their records
+# name the place. A book from another city of the United States adds its city here.
+PLACE_IN_THE_UNITED_STATES = re.compile(r'New York|Philadelphia|Washington|Boston')
 
 # Licences that ask for credit and that the site owner has allowed. None yet: until one is listed
 # here, a record that rests on a licence and not on one of the five grounds is refused, and so is a
@@ -149,6 +160,21 @@ def card_names():
 
 def text(value):
     return value.strip() if isinstance(value, str) else ''
+
+
+def plain(words):
+    """Words as they are compared: small letters, no quote marks, one space between them."""
+    return re.sub(r'\s+', ' ', re.sub(r'[\'"“”‘’]', '', words.lower().replace('æ', 'ae')))
+
+
+def quoted(record, name):
+    """The words a record quotes for one thing, as a list."""
+    entries = (record.get('read') or {}).get(name)
+    return [text(entry.get('words')) for entry in entries if isinstance(entry, dict)] if isinstance(entries, list) else []
+
+
+def from_a_book(record):
+    return (record.get('source') or {}).get('name') == ARCHIVE
 
 
 def ground_problems(record):
@@ -232,6 +258,9 @@ def ground_problems(record):
         found.append('"pageSays.licence": the source\'s statement that the author died more than 70 years ago')
     if ground == 'us-before-1929' and evidence.get('publishedIn') != 'United States':
         found.append('"evidence.publishedIn": "United States", with where that was read in "evidence.read"')
+    elif ground == 'us-before-1929' and from_a_book(record) and not PLACE_IN_THE_UNITED_STATES.search(' | '.join(quoted(record, 'publishedIn'))):
+        found.append('"read.publishedIn": the words of the record of the book that name where it was published, a place in the '
+                     'United States (New York, Philadelphia, Washington or Boston; another city is added to the import first)')
     if ground == 'printed-by-1849' and not re.fullmatch(r'\d{4}', date):
         found.append('"date": the one year the plate was in print, from the volume\'s title page')
     # A painter who is known to have died less than 100 years ago is said beside a ground that rests
@@ -296,6 +325,11 @@ def read_problems(record):
         found.append('"scan.by": empty; leave the field out where the page names no institution')
     if 'cite' in scan and not (text(scan['cite']) and 'by' in scan):
         found.append('"scan.cite": the citation the institution in "scan.by" asks for')
+    if not found:
+        found += shown_problems(record)
+    if from_a_book(record) and not any(isinstance(entry, dict) and entry.get('on') == 'plate' and text(entry.get('words'))
+                                       for entry in read.get('name') or [] if isinstance(read.get('name'), list)):
+        found.append('"read.name": the name the plate prints for its bird, marked "on": "plate"')
     if record.get('ground') == 'artist' and not found:
         if not any(entry.get('who') == evidence.get('last') and entry.get('died') == evidence.get('died')
                    and str(evidence.get('died')) in entry['words'] for entry in read['died']):
@@ -303,6 +337,56 @@ def read_problems(record):
         elif any(not isinstance(entry.get('died'), int) or entry['died'] > evidence['died'] for entry in read['died']):
             found.append('"evidence.last" and "evidence.died": not the person in "read.died" who died last')
     return found
+
+
+def shown_problems(record):
+    """What the credit shows is in the words the record quotes for it: each artist's name, the work, every year, the library."""
+    found = []
+    artist_words = plain(' | '.join(quoted(record, 'artist')))
+    for name in re.split(r', | and ', text(record.get('artist'))):
+        last = name.strip().split(' ')[-1]
+        if last not in ('artist', 'others') and plain(last) not in artist_words:
+            found.append(f'"read.artist": the words quoted do not name {name.strip()}, whom the credit names')
+    if 'work' in record:
+        entry = record['read']['work'][0]
+        # Where the hand review worded a title that the page gives in pieces, the entry says so ("wording").
+        if not entry.get('wording') and plain(text(record['work'])) not in plain(entry['words']):
+            found.append('"read.work": the words quoted do not hold the title the credit shows')
+    date, date_words = text(record.get('date')), ' | '.join(quoted(record, 'date'))
+    years = re.findall(r'\d{4}', date)
+    for i, year in enumerate(years):
+        # The end of a span may be written short on the page ("1849-87").
+        short = i > 0 and re.search(rf'{years[0]}\D{{1,3}}{year[2:]}(?!\d)', date_words)
+        if year not in date_words and not short:
+            found.append(f'"read.date": the words quoted do not give {year}, which the credit shows')
+    if not years and date not in date_words:
+        found.append(f'"read.date": the words quoted do not say {date!r}, which the credit shows')
+    scan = record.get('scan') or {}
+    for name in ('by', 'cite'):
+        if name in scan and not any(text(scan[name]) in words for words in quoted(record, 'scanBy')):
+            found.append(f'"read.scanBy": the words quoted do not hold "scan.{name}", which the credit shows')
+    for species in record.get('also') or []:
+        if isinstance(species, str) and not any(plain(species) in plain(words) for words in quoted(record, 'also')):
+            found.append(f'"read.also": the words quoted do not name {species}')
+    return found
+
+
+def notice_problems(record):
+    """A copyright notice in the record of a book: quoted with its field and its year, and beside the one ground it cannot touch."""
+    says = record.get('pageSays') or {}
+    notice = says.get('copyrightNotice')
+    if says.get('rights') != 'notice':
+        return [] if notice is None else ['"pageSays.copyrightNotice": a copyright notice goes with "pageSays.rights": "notice"']
+    if not (isinstance(notice, dict) and text(notice.get('field')) and text(notice.get('words')) and isinstance(notice.get('year'), int)):
+        return ['"pageSays.copyrightNotice": the copyright notice the record of the book holds, as {"field": ..., "words": ..., "year": ...}']
+    if not COPYRIGHT.search(notice['words']) or str(notice['year']) not in notice['words']:
+        return ['"pageSays.copyrightNotice": the words quoted are a copyright notice and give the year in "year"']
+    if record.get('ground') != NOTICE_BESIDE:
+        return [f'"pageSays.copyrightNotice": a copyright notice is taken beside the ground {NOTICE_BESIDE} only, where a copyright of a '
+                f'year before {US_PUBLISHED_BEFORE} has run out; beside {record.get("ground")} it is for the site owner to rule on']
+    if notice['year'] >= US_PUBLISHED_BEFORE:
+        return [f'"pageSays.copyrightNotice": a copyright of {notice["year"]}, which is not before {US_PUBLISHED_BEFORE}']
+    return []
 
 
 def record_problems(key, record, cards, picture, held=False):
@@ -345,14 +429,20 @@ def record_problems(key, record, cards, picture, held=False):
     says = record.get('pageSays') or {}
     statement = text(says.get('licence'))
     if 'rights' in says:
-        # The source's record states no rights at all. The plate then stands on the years that were read.
-        if says['rights'] != 'none' or statement:
-            found.append('"pageSays.rights": "none" where the source\'s record states no rights, and then no "pageSays.licence"')
+        # The source's record states no rights at all, or nothing about rights but a copyright notice of
+        # long ago. The plate then stands on the years that were read.
+        if says['rights'] not in RIGHTS or statement:
+            found.append('"pageSays.rights": "none" where the source\'s record states no rights, "notice" where all it says of '
+                         'rights is a copyright notice, and then no "pageSays.licence"')
+        elif not from_a_book(record):
+            found.append('"pageSays.rights": for the record of a book; a page of Wikimedia Commons states the plate\'s rights in "pageSays.licence"')
         elif record.get('ground') in NEED_THE_SOURCES_WORD:
             found.append(f'"pageSays.rights": the source states no rights, and the ground {record.get("ground")} rests on what the source says')
     elif not PUBLIC_DOMAIN.search(statement) and record.get('licence') is None:
         found.append('"pageSays.licence": the source\'s own statement that the plate is in the public domain '
-                     '(or "pageSays.rights": "none" where its record states no rights at all)')
+                     '(or "pageSays.rights": "none" where its record states no rights at all, "notice" where it holds a '
+                     'copyright notice and nothing else about rights)')
+    found += notice_problems(record)
     asked = [tag for tag in ASKS_FOR_CREDIT.findall(statement) if tag not in ALLOWED_LICENCES]
     if asked and not held:
         found.append(f'"pageSays.licence": the page states {", ".join(asked)}, a licence that asks for credit, and the pack '
@@ -396,8 +486,10 @@ def credit(record):
         # the painter who is known to have died less than 100 years ago.
         'last': evidence.get('last') if record['ground'] == 'artist' else (evidence.get('painter') or {}).get('who'),
         'died': evidence.get('died') if record['ground'] == 'artist' else (evidence.get('painter') or {}).get('died'),
-        # The source's record of the book states no rights: the credit says so.
+        # The source's record of the book states no rights, or nothing but a copyright notice of the
+        # year in "noticeYear": the credit says which.
         'rights': (record.get('pageSays') or {}).get('rights'),
+        'noticeYear': ((record.get('pageSays') or {}).get('copyrightNotice') or {}).get('year'),
         'also': record.get('also'),
     }
     return {name: value for name, value in entry.items() if value is not None}
@@ -421,7 +513,9 @@ def summary(record):
         return f"{evidence['last']} died in {evidence['died']} (names: {evidence['names']})"
     place = f", in the {evidence['publishedIn']}" if evidence.get('publishedIn') else ''
     painter = f"; {evidence['painter']['who']} died in {evidence['painter']['died']}" if evidence.get('painter') else ''
-    rights = '; the source states no rights' if (record.get('pageSays') or {}).get('rights') == 'none' else ''
+    says = record.get('pageSays') or {}
+    rights = {'none': '; the source states no rights',
+              'notice': f"; the source's record notes a copyright of {(says.get('copyrightNotice') or {}).get('year')} and nothing else about rights"}.get(says.get('rights'), '')
     return f"latest year {evidence['latest']}{place}{painter}{rights}"
 
 

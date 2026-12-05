@@ -4546,8 +4546,8 @@
     "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
       "Translated": "Scanningerne er filer fra Wikimedia Commons eller sider i b\u00f8ger hos Internet Archive. Hvor en fils side n\u00e6vner det bibliotek, det museum eller en anden indehaver, som scanningen kommer fra, n\u00e6vner krediteringen det ogs\u00e5; for en bog hos Internet Archive er det biblioteket, som bogens post d\u00e9r n\u00e6vner som bidragyder. Webstedets repository opf\u00f8rer hver fil med adresse og kontrolsum, s\u00e5dan som den blev hentet den 4. eller 5. december 2026 af et program, der giver sig til kende over for serveren."
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, or where the bird stands in a painted scene.": {
-      "Translated": "En planche holdes tilbage, og dens fugl beholder sin silhuet, hvis filen er \u00e6ndret, efter at scanningen blev lavet, hvis filen b\u00e6rer en ophavsretsnotits, hvis dens side angiver en licens, som dette websted endnu ikke kan kreditere, hvis dens side siger, at planchen viser en anden fugl, hvis en lys fugl g\u00e5r tabt sammen med papiret, n\u00e5r planchen sk\u00e6res til kortet, eller hvis fuglen st\u00e5r i en malet scene."
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.": {
+      "Translated": "En planche holdes tilbage, og dens fugl beholder sin silhuet, hvis filen er \u00e6ndret, efter at scanningen blev lavet, hvis filen b\u00e6rer en nyere ophavsretsnotits, hvis dens side angiver en licens, som dette websted endnu ikke kan kreditere, hvis dens side siger, at planchen viser en anden fugl, eller hvis en lys fugl g\u00e5r tabt sammen med papiret, n\u00e5r planchen sk\u00e6res til kortet. Plancher fra b\u00f8ger hos Internet Archive, hvor fuglen st\u00e5r i en malet scene, holdes indtil videre tilbage."
     },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Public domain: kunstneren d\u00f8de for mere end 100 \u00e5r siden"
@@ -4566,6 +4566,9 @@
     },
     "The source states no rights in its record of the book.": {
       "Translated": "Kilden angiver ingen rettigheder i sin post for bogen."
+    },
+    "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": {
+      "Translated": "Kilden noterer en ophavsret fra {year} i sin post for bogen og angiver ellers intet om rettigheder."
     },
     "{artist} died in {year}.": {
       "Translated": "{artist} d\u00f8de i {year}."

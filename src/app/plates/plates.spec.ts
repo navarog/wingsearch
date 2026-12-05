@@ -18,7 +18,8 @@ import { PagePlateComponent } from '../page-plate/page-plate.component'
 import { PagePlates, Plate } from '../page-plate/page-plates.service'
 import { PlateCreditsDialogComponent } from './plate-credits-dialog.component'
 import {
-  ARTIST_DIED, GROUND_TEXT, PlateCredit, PlateCredits, RIGHTS_NONE, SCAN_VIA, creditLine, groundDetail, groundFacts, scanWords,
+  ARTIST_DIED, GROUND_TEXT, PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE, SCAN_VIA, creditLine, groundDetail, groundFacts,
+  scanWords,
 } from './plates.service'
 import PlatesFile from '../../assets/data/plates.json'
 
@@ -106,14 +107,14 @@ describe('historical plates', () => {
         expect(words).toMatch(/^Public domain: /)
         expect(words).not.toMatch(/Commons|Wikimedia|Archive/)
       }
-      expect(RIGHTS_NONE).not.toMatch(/Commons|Wikimedia|Archive/)
+      for (const words of [RIGHTS_NONE, RIGHTS_NOTICE]) expect(words).not.toMatch(/Commons|Wikimedia|Archive/)
     })
   })
 
-  // Two things a reader of a plate's ground should be told, each a sentence of its own after the
-  // ground: that the source states no rights in its record of the book, so that the plate stands
-  // on the years that were read, and that the artist died less than 100 years ago where the ground
-  // is the year of publication.
+  // What a reader of a plate's ground should be told, each a sentence of its own after the ground:
+  // that the source states no rights in its record of the book, or nothing about rights but a
+  // copyright notice of long ago, so that the plate stands on the years that were read, and that
+  // the artist died less than 100 years ago where the ground is the year of publication.
   describe('groundFacts()', () => {
     const english = (words: string) => words
     const leaf = 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up'
@@ -143,9 +144,23 @@ describe('historical plates', () => {
           .withContext(ground).toEqual(['Ben Example died in 1927.'])
     })
 
+    // "Copyright 1855 by John Cassin" in the record of a book is not "no rights": the credit says
+    // what the record holds, with the year.
+    it('says that the source notes a copyright of long ago and nothing else, where the credit says so', () => {
+      expect(groundFacts({ ...published, rights: 'notice', noticeYear: 1855 }, english))
+        .toEqual(['The source notes a copyright of 1855 in its record of the book and says nothing else about rights.'])
+      // Never the sentence that the source states no rights, and no sentence without the year.
+      expect(groundFacts({ ...published, rights: 'notice' }, english)).toEqual([])
+      expect(groundFacts({ ...published, noticeYear: 1855 }, english)).toEqual([])
+    })
+
     it('says both, the artist first', () => {
       expect(groundFacts({ ...published, last: 'Ben Example', died: 1927, rights: 'none' }, english))
         .toEqual(['Ben Example died in 1927.', 'The source states no rights in its record of the book.'])
+      expect(groundFacts({ ...published, last: 'Ben Example', died: 1927, rights: 'notice', noticeYear: 1855 }, english)).toEqual([
+        'Ben Example died in 1927.',
+        'The source notes a copyright of 1855 in its record of the book and says nothing else about rights.',
+      ])
     })
 
     it('puts the name and the year where a language wants them, and does not use a translation that has lost one', () => {
@@ -158,16 +173,33 @@ describe('historical plates', () => {
         expect(into(broken)).withContext(broken).toEqual(['Ben Example died in 1927.'])
     })
 
-    // The credits the site ships: the six plates of the one book whose record has no field about rights.
+    it('puts the year of the notice where a language wants it, and does not use a translation that has lost it', () => {
+      const noted: PlateCredit = { ...published, rights: 'notice', noticeYear: 1855 }
+      const into = (translated: string) => groundFacts(noted, words => words === RIGHTS_NOTICE ? translated : words)
+
+      expect(into('書誌情報には{year}年の著作権表示があります。')).toEqual(['書誌情報には1855年の著作権表示があります。'])
+      for (const broken of ['Die Quelle vermerkt ein Copyright.', 'Copyright von {jahr}.', '{year} {year}', ''])
+        expect(into(broken)).withContext(broken)
+          .toEqual(['The source notes a copyright of 1855 in its record of the book and says nothing else about rights.'])
+    })
+
+    // The credits the site ships: the six plates of the one book whose record says nothing about
+    // rights but "Copyright 1855 by John Cassin".
     it('has a sentence for the shipped plates whose credit has one, and for no other', () => {
       const withFact = Object.keys(credits).filter(id => groundFacts(credits[id], english).length)
 
       expect(withFact.length).toBeGreaterThan(0)
-      expect(withFact.filter(id => credits[id].rights !== 'none' && !(credits[id].ground !== 'artist' && credits[id].died))).toEqual([])
-      expect(Object.keys(credits).filter(id => credits[id].rights === 'none' && !withFact.includes(id))).toEqual([])
-      // No rights stated is said only of a plate that stands on years that were read.
+      expect(withFact.filter(id => !credits[id].rights && !(credits[id].ground !== 'artist' && credits[id].died))).toEqual([])
+      expect(Object.keys(credits).filter(id => credits[id].rights && !withFact.includes(id))).toEqual([])
+      // Nothing stated about rights, or a notice alone, is said only of a plate that stands on
+      // years that were read; a notice only beside a year of publication in the United States,
+      // where a copyright of a year before 1929 has run out.
       const onYears = ['artist', 'us-before-1929', 'printed-by-1849']
       expect(Object.values(credits).filter(credit => credit.rights && !onYears.includes(credit.ground))).toEqual([])
+      const noted = Object.values(credits).filter(credit => credit.rights === 'notice' || credit.noticeYear)
+      expect(noted.length).toBeGreaterThan(0)
+      expect(noted.filter(credit => credit.rights !== 'notice' || credit.ground !== 'us-before-1929' || !(credit.noticeYear < 1929)))
+        .toEqual([])
     })
   })
 
@@ -396,9 +428,11 @@ describe('historical plates', () => {
       expect(el.querySelector('figcaption .fact')).toBeNull()
     })
 
-    it('says after the ground that the source states no rights, where the record of the book has none', () => {
+    // The record of Cassin's book holds one line about rights, "Copyright 1855 by John Cassin".
+    it('says after the ground that the source notes a copyright of 1855 and nothing else, where the record of the book does', () => {
       const woodpecker = card('Acorn Woodpecker')
-      expect(credits[woodpecker.id].rights).toBe('none')
+      expect(credits[woodpecker.id].rights).toBe('notice')
+      expect(credits[woodpecker.id].noticeYear).toBe(1855)
       const el = show(woodpecker, PlatesFile, false)
 
       expect(caption(el)).toEqual([
@@ -406,10 +440,28 @@ describe('historical plates', () => {
           + 'Illustrations of the Birds of California, Texas, Oregon, British and Russian America · 1862',
         'Scan: University of Pittsburgh Library System, via Internet Archive',
         'Public domain: published in the United States before 1929',
-        'The source states no rights in its record of the book.',
+        'The source notes a copyright of 1855 in its record of the book and says nothing else about rights.',
       ])
       expect(Array.from(el.querySelectorAll('figcaption .fact')).map(text))
-        .toEqual(['The source states no rights in its record of the book.'])
+        .toEqual(['The source notes a copyright of 1855 in its record of the book and says nothing else about rights.'])
+    })
+
+    it('follows a late language file in the sentence about the notice, and keeps the year', () => {
+      const woodpecker = card('Acorn Woodpecker')
+      const el = show(woodpecker, PlatesFile, false)
+      const facts = () => Array.from(el.querySelectorAll('figcaption .fact')).map(text)
+      const again = (translatedContent: AppState['translatedContent']) => {
+        store.setState(state(PLATES, { translatedContent }))
+        fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
+        fixture.detectChanges()
+      }
+
+      again({ [RIGHTS_NOTICE]: { Translated: 'Die Quelle vermerkt ein Copyright von {year} und sonst nichts zu Rechten.' } })
+      expect(facts()).toEqual(['Die Quelle vermerkt ein Copyright von 1855 und sonst nichts zu Rechten.'])
+
+      // A translation that has lost the place of the year: the English sentence, with the year.
+      again({ [RIGHTS_NOTICE]: { Translated: 'Die Quelle vermerkt ein Copyright.' } })
+      expect(facts()).toEqual(['The source notes a copyright of 1855 in its record of the book and says nothing else about rights.'])
     })
 
     it('says nothing after the ground of a plate whose source states that it is in the public domain', () => {
@@ -681,7 +733,8 @@ describe('historical plates', () => {
       expect(text(row('Acorn Woodpecker').querySelector('.source')))
         .toBe('Scan: University of Pittsburgh Library System, via Internet Archive')
       expect(text(row('Acorn Woodpecker').querySelector('.ground'))).toBe('Public domain: published in the United States before 1929')
-      expect(facts(row('Acorn Woodpecker'))).toEqual(['The source states no rights in its record of the book.'])
+      expect(facts(row('Acorn Woodpecker')))
+        .toEqual(['The source notes a copyright of 1855 in its record of the book and says nothing else about rights.'])
       expect(text(row('House Crow').querySelector('.ground')))
         .toBe('Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago')
       expect(facts(row('House Crow'))).toEqual([])

@@ -72,7 +72,13 @@ const COAL_TIT = { id: 76, scientific: 'Periparus ater' }
 const ARCHIVE = 'Internet Archive'
 // What a ground can have beside it, each a sentence of its own after the ground.
 const RIGHTS_NONE = 'The source states no rights in its record of the book.'
+const RIGHTS_NOTICE = 'The source notes a copyright of {year} in its record of the book and says nothing else about rights.'
 const ARTIST_DIED = '{artist} died in {year}.'
+type Say = (text: string) => string
+// A sentence beside a ground, in the words of a language.
+type Fact = (say: Say) => string
+const noticeOf = (year: number): Fact => say => say(RIGHTS_NOTICE).replace('{year}', String(year))
+const inEnglish = (facts: Fact[]) => facts.map(fact => fact(text => text))
 // The artists are those the plate itself prints, and the one who died last did so more than 100 years ago.
 const OWL = {
   id: 337,
@@ -80,7 +86,7 @@ const OWL = {
   scanBy: 'Smithsonian Libraries',
   ground: 'Public domain: the artist died more than 100 years ago',
   detail: ' (Henry Constantine Richter, 1902)',
-  facts: [] as string[],
+  facts: [] as Fact[],
   scan: 'https://archive.org/details/birdsAustraliav1Goul/page/n279/mode/1up',
 }
 // In print by 1849, by an artist whose year of death was read nowhere: the ground is arithmetic,
@@ -91,12 +97,15 @@ const CROW = {
   scanBy: 'Smithsonian Libraries',
   ground: 'Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago',
   detail: '',
-  facts: [] as string[],
+  facts: [] as Fact[],
   scan: 'https://archive.org/details/Nouveaurecueild2Temm/page/n207/mode/1up',
 }
 // Published in Philadelphia in 1862, in a book whose record at the Archive has no field about
-// rights: the plate stands on the year and the place, and the credit says that the source states
-// no rights. Its credit is also the longest of the pack: the book's title takes three lines.
+// rights and one line about them in its description, "Copyright 1855 by John Cassin": the plate
+// stands on the year and the place, and the credit says that the source notes a copyright of
+// 1855 and nothing else about rights. (It said "The source states no rights" until that line was
+// read in the fetched record.) Its credit is also the longest of the pack: the book's title
+// takes three lines, and the sentence two to four.
 const WOODPECKER = {
   id: 2,
   scientific: 'Melanerpes formicivorus',
@@ -107,7 +116,7 @@ const WOODPECKER = {
   source: ARCHIVE,
   ground: 'Public domain: published in the United States before 1929',
   detail: '',
-  facts: [RIGHTS_NONE],
+  facts: [noticeOf(1855)],
   scan: 'https://archive.org/details/illustrationsofb00cass/page/n23/mode/1up',
 }
 // Has a plate and a picture in Robbie's pack. The page of its scan names nobody who made the scan.
@@ -143,9 +152,9 @@ const LIST_ABOUT = [
     + 'site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program '
     + 'that names itself to the server.',
   'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, '
-    + 'where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, '
-    + 'where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird '
-    + 'with the paper, or where the bird stands in a painted scene.',
+    + 'where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, '
+    + 'where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird '
+    + 'with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.',
 ]
 const NOT_OFFICIAL = 'Note that this asset pack is not an official art that comes with Wingspan.'
 
@@ -598,19 +607,18 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
 // A card's own address shows its page from the first moment, and the credits file is smaller
 // than a language file, so it can be there first. The language file is held back here until the
 // credit is on screen, and the credit's words have to follow it.
-type Say = (text: string) => string
 for (const bird of [
   {
     ...GRACKLE, kind: 'a plate whose page names a library', line: (say: Say) => scanLine(say, GRACKLE.scanBy), word: SCAN_VIA,
-    source: 'Wikimedia Commons', facts: [] as string[],
+    source: 'Wikimedia Commons', facts: [] as Fact[],
   },
   {
     ...ROBIN, kind: 'a plate whose page names nobody', line: (say: Say) => sourceLine(say), word: 'Source',
-    source: 'Wikimedia Commons', facts: [] as string[],
+    source: 'Wikimedia Commons', facts: [] as Fact[],
   },
   {
-    ...WOODPECKER, kind: 'a plate from a book whose record states no rights',
-    line: (say: Say) => scanLine(say, WOODPECKER.scanBy, ARCHIVE), word: RIGHTS_NONE,
+    ...WOODPECKER, kind: 'a plate from a book whose record holds a copyright notice',
+    line: (say: Say) => scanLine(say, WOODPECKER.scanBy, ARCHIVE), word: RIGHTS_NOTICE,
   },
 ]) {
   test(`on a card's own address the credit follows a language file that arrives after it (${bird.kind})`,
@@ -629,7 +637,7 @@ for (const bird of [
 
       await page.goto(`card/${bird.id}`)
       const dialog = page.getByRole('dialog')
-      const lines = (say: Say) => [bird.credit, bird.line(say), say(bird.ground) + bird.detail, ...bird.facts.map(say)]
+      const lines = (say: Say) => [bird.credit, bird.line(say), say(bird.ground) + bird.detail, ...bird.facts.map(fact => fact(say))]
       await expect(facts(dialog)).toHaveText(lines(text => text))
       await expect(credit(dialog).locator('.note')).toHaveText(BEAK_NOTE)
       await expect(credit(dialog).getByRole('button')).toHaveText(CREDITS_NAME)
@@ -782,7 +790,7 @@ for (const language of ['en', 'de'] as const) {
       test.setTimeout(90_000)
       const words = await wordsOf(request, language)
       if (language !== 'en')
-        for (const text of [CROW.ground, RIGHTS_NONE]) expect(words(text), `the German for "${text}"`).not.toBe(text)
+        for (const text of [CROW.ground, RIGHTS_NOTICE]) expect(words(text), `the German for "${text}"`).not.toBe(text)
       const seen = watch(context)
       await withPlates(context, baseURL, language)
 
@@ -796,9 +804,10 @@ for (const language of ['en', 'de'] as const) {
         await expect(whole).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${bird.id}\\.webp$`))
         await expect.poll(() => whole.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(446)
 
-        const ground = [words(bird.ground) + bird.detail, ...bird.facts.map(words)]
+        const ground = [words(bird.ground) + bird.detail, ...bird.facts.map(fact => fact(words))]
         await expect(facts(dialog)).toHaveText([bird.credit, scanLine(words, bird.scanBy, ARCHIVE), ...ground])
-        await expect(credit(dialog).locator('.fact')).toHaveText(bird.facts.map(words))
+        await expect(credit(dialog).locator('.fact')).toHaveText(bird.facts.map(fact => fact(words)))
+        await expect(credit(dialog)).not.toContainText(/[{}]/)
         await expect(credit(dialog)).not.toContainText(`${words('Source')}:`)
         const leaf = credit(dialog).getByRole('link')
         await expect(leaf).toHaveText(ARCHIVE)
@@ -850,7 +859,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await tile.click()
       const dialog = page.getByRole('dialog')
       await expect(facts(dialog)).toHaveText([
-        WOODPECKER.credit, scanLine(text => text, WOODPECKER.scanBy, ARCHIVE), WOODPECKER.ground, RIGHTS_NONE])
+        WOODPECKER.credit, scanLine(text => text, WOODPECKER.scanBy, ARCHIVE), WOODPECKER.ground, ...inEnglish(WOODPECKER.facts)])
       await page.evaluate(() => document.fonts.ready)
 
       /** The parts under `root` that match, each scrolled into view, with the lines of it that a tap at their middle would miss. */
@@ -879,7 +888,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       // The list of every credit, and the bird's row in it.
       await credit(dialog).getByRole('button', { name: CREDITS_NAME }).click()
       const row = creditsList(page).locator('li').filter({ has: page.locator(`a[href="${WOODPECKER.scan}"]`) })
-      await expect(row.locator('.ground')).toHaveText([WOODPECKER.ground, RIGHTS_NONE])
+      await expect(row.locator('.ground')).toHaveText([WOODPECKER.ground, ...inEnglish(WOODPECKER.facts)])
       const inList = await missed(row, '.bird, .credit, .source, .source a, .ground')
       expect(inList.length, 'the parts of the row in the list').toBe(6)
       expect(inList.filter(part => !part.lines || part.missed.length), 'parts of the row a tap would miss').toEqual([])
@@ -1279,7 +1288,9 @@ test('the credits list names every plate, with its artist, who made its scan, it
   // which is the link to the leaf; and after its ground the sentence that ground has beside it.
   const fromABook = dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${WOODPECKER.names.en}$`) }) })
   await expect(fromABook.locator('.source')).toHaveText(scanLine(text => text, WOODPECKER.scanBy, ARCHIVE))
-  await expect(fromABook.locator('.ground')).toHaveText([WOODPECKER.ground, RIGHTS_NONE])
+  await expect(fromABook.locator('.ground')).toHaveText([WOODPECKER.ground, ...inEnglish(WOODPECKER.facts)])
+  await expect(fromABook.locator('.fact'))
+    .toHaveText('The source notes a copyright of 1855 in its record of the book and says nothing else about rights.')
   await expect(fromABook.getByRole('link')).toHaveAttribute('href', WOODPECKER.scan)
   // A plate that is held back is not in the list.
   await expect(dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${AVOCET.names.en}$`) }) })).toHaveCount(0)
@@ -1296,7 +1307,7 @@ test('the credits list names every plate, with its artist, who made its scan, it
     target: item.querySelector('a')?.getAttribute('target') ?? '',
   })))
   const written = Object.values(manifest) as {
-    artist: string, work?: string, year: string, source: string, scan?: string, page: string, rights?: string
+    artist: string, work?: string, year: string, source: string, scan?: string, page: string, rights?: string, noticeYear?: number
   }[]
   expect(rows.filter(r => !r.bird)).toEqual([])
   expect(rows.map(r => r.credit).sort()).toEqual(written.map(c => [c.artist, c.work, c.year].filter(Boolean).join(' · ')).sort())
@@ -1306,11 +1317,16 @@ test('the credits list names every plate, with its artist, who made its scan, it
   expect(written.filter(c => !c.scan).length, 'plates whose credit names nobody').toBeGreaterThan(0)
   expect(rows.map(r => r.line).sort()).toEqual(written.map(c => c.scan ? `Scan: ${c.scan}, via ${c.source}` : `Source: ${c.source}`).sort())
   expect(rows.map(r => r.href).sort()).toEqual(written.map(c => c.page).sort())
-  // Both sources are in the list, and the sentence about rights is in the rows whose credit has it and in no other.
+  // Both sources are in the list, and the sentence about rights is in the rows whose credit has it and in no other:
+  // that the source notes a copyright of long ago and nothing else, with the year, or that it states no rights.
   for (const source of ['Wikimedia Commons', ARCHIVE])
     expect(written.filter(c => c.source === source).length, `plates from ${source}`).toBeGreaterThan(50)
-  expect(written.filter(c => c.rights).length, 'plates whose source states no rights').toBeGreaterThan(0)
-  await expect(dialog.locator('li .fact', { hasText: RIGHTS_NONE })).toHaveCount(written.filter(c => c.rights).length)
+  const aboutRights = written.filter(c => c.rights)
+    .map(c => c.rights === 'notice' ? noticeOf(c.noticeYear)(text => text) : RIGHTS_NONE)
+  expect(aboutRights.length, 'plates whose source gives no statement of rights').toBeGreaterThan(0)
+  expect(aboutRights.join(' '), 'a notice without its year').not.toMatch(/[{}]|undefined/)
+  const said = (await dialog.locator('li .fact').allTextContents()).map(text => text.trim()).filter(text => / rights\.$/.test(text))
+  expect(said.sort()).toEqual(aboutRights.sort())
   expect(rows.filter(r => !r.ground.startsWith('Public domain: '))).toEqual([])
   expect(rows.filter(r => !r.href.startsWith('https://') || r.target !== '_blank')).toEqual([])
   expect(new Set(rows.map(r => r.href)).size, 'one scan per bird').toBe(count)

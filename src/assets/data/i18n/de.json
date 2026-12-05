@@ -5624,8 +5624,8 @@
     "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
       "Translated": "Die Scans sind Dateien von Wikimedia Commons oder Seiten von B\u00fcchern im Internet Archive. Wo die Seite einer Datei die Bibliothek, das Museum oder eine andere Stelle nennt, von der der Scan stammt, nennt sie auch der Nachweis; bei einem Buch im Internet Archive ist es die Bibliothek, die der Datensatz des Buches dort als beitragende Einrichtung nennt. Das Repository der Website f\u00fchrt jede Datei mit Adresse und Pr\u00fcfsumme auf, so wie sie am 4. oder 5. Dezember 2026 von einem Programm abgerufen wurde, das sich dem Server zu erkennen gibt."
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, or where the bird stands in a painted scene.": {
-      "Translated": "Eine Tafel wird zur\u00fcckgehalten, und ihr Vogel beh\u00e4lt seine Silhouette, wenn die Datei nach dem Scannen ver\u00e4ndert wurde, wenn die Datei einen Urheberrechtsvermerk tr\u00e4gt, wenn ihre Seite eine Lizenz angibt, die diese Website noch nicht nachweisen kann, wenn ihre Seite sagt, dass die Tafel einen anderen Vogel zeigt, wenn beim Zuschneiden auf die Karte ein heller Vogel mit dem Papier verloren geht oder wenn der Vogel in einer gemalten Szene steht."
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.": {
+      "Translated": "Eine Tafel wird zur\u00fcckgehalten, und ihr Vogel beh\u00e4lt seine Silhouette, wenn die Datei nach dem Scannen ver\u00e4ndert wurde, wenn die Datei einen neueren Urheberrechtsvermerk tr\u00e4gt, wenn ihre Seite eine Lizenz angibt, die diese Website noch nicht nachweisen kann, wenn ihre Seite sagt, dass die Tafel einen anderen Vogel zeigt, oder wenn beim Zuschneiden auf die Karte ein heller Vogel mit dem Papier verloren geht. Tafeln aus B\u00fcchern im Internet Archive, deren Vogel in einer gemalten Szene steht, werden vorerst zur\u00fcckgehalten."
     },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Gemeinfrei: Wer die Tafel schuf, starb vor mehr als 100 Jahren"
@@ -5644,6 +5644,9 @@
     },
     "The source states no rights in its record of the book.": {
       "Translated": "Die Quelle macht in ihrem Datensatz zu dem Buch keine Angabe zu Rechten."
+    },
+    "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": {
+      "Translated": "Die Quelle vermerkt in ihrem Datensatz zu dem Buch ein Copyright von {year} und macht sonst keine Angabe zu Rechten."
     },
     "{artist} died in {year}.": {
       "Translated": "{artist} starb {year}."

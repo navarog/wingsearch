@@ -28,8 +28,13 @@ export interface PlateCredit {
    */
   last?: string
   died?: number
-  /** `none` where the source's record of the book states no rights at all, which the credit then says */
-  rights?: 'none'
+  /**
+   * `none` where the source's record of the book says nothing about rights at all; `notice` where
+   * all it says of rights is a copyright notice of long ago, of the year in `noticeYear`. The
+   * credit says either.
+   */
+  rights?: 'none' | 'notice'
+  noticeYear?: number
   /** Scientific names of other species drawn on the same plate */
   also?: string[]
 }
@@ -77,13 +82,17 @@ export const GROUND_TEXT: Record<PlateGround, string> = {
 }
 
 /**
- * Two facts a ground can have beside it, each a sentence of its own after the ground and a key of
+ * The facts a ground can have beside it, each a sentence of its own after the ground and a key of
  * the `Other` translation sheet. The first: the plate is from a book whose record at the source
  * says nothing about rights, so the plate stands on the years that were read and on nothing the
- * source says. The second: the ground rests on a year of publication, and the artist is known to
- * have died less than 100 years ago; the name and the year go where the braces are.
+ * source says. The second is the same kind of record with one line about rights in it, a
+ * copyright notice of long ago ("Copyright 1855 by John Cassin"): the credit does not call that
+ * "no rights", it says what the record holds; the year goes where the braces are. The third: the
+ * ground rests on a year of publication, and the artist is known to have died less than 100 years
+ * ago; the name and the year go where the braces are.
  */
 export const RIGHTS_NONE = 'The source states no rights in its record of the book.'
+export const RIGHTS_NOTICE = 'The source notes a copyright of {year} in its record of the book and says nothing else about rights.'
 export const ARTIST_DIED = '{artist} died in {year}.'
 
 /** "John Gould · The Birds of Europe · 1837": names, titles and years, so the same in every language. */
@@ -113,9 +122,10 @@ export const groundDetail = (credit: PlateCredit): string =>
 
 /**
  * The sentences that follow a plate's ground, in the reader's language: "Louis Agassiz Fuertes
- * died in 1927." beside a ground that rests on a year, and that the source states no rights.
- * None for most plates. `words` is the translation; one that has lost the place of the name or
- * of the year is not used, because the sentence would lose it.
+ * died in 1927." beside a ground that rests on a year, and what the source's record of the book
+ * says about rights where it gives no statement of them: nothing, or a copyright notice of long
+ * ago. None for most plates. `words` is the translation; one that has lost the place of the name
+ * or of a year is not used, because the sentence would lose it.
  */
 export const groundFacts = (credit: PlateCredit, words: (text: string) => string): string[] => {
   const facts: string[] = []
@@ -126,6 +136,10 @@ export const groundFacts = (credit: PlateCredit, words: (text: string) => string
   }
   if (credit.rights === 'none')
     facts.push(words(RIGHTS_NONE))
+  if (credit.rights === 'notice' && credit.noticeYear) {
+    const translated = words(RIGHTS_NOTICE)
+    facts.push((translated.split('{year}').length === 2 ? translated : RIGHTS_NOTICE).replace('{year}', String(credit.noticeYear)))
+  }
   return facts
 }
 

@@ -62,7 +62,7 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
     return text ? this.words(text) + groundDetail(this.plate.credit) : ''
   }
 
-  /** What the ground has beside it: that the source states no rights, the year an artist died. None for most plates. */
+  /** What the ground has beside it: what the record of the book says of rights, the year an artist died. None for most plates. */
   get facts(): string[] {
     return groundFacts(this.plate.credit, text => this.words(text))
   }

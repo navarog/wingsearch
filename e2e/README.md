@@ -265,8 +265,8 @@ The plates from books at the Internet Archive are opened as the build ships them
 in German, one for each way such a credit says why its plate is in the public domain: the Rufous
 Owl (the artists the plate prints died more than 100 years ago), the House Crow (in print by 1849,
 which is the ground whose words are arithmetic) and the Acorn Woodpecker (published in the United
-States before 1929, from a book whose record states no rights, which the credit says in a sentence
-after the ground). Each page must show the plate whole, loaded from the site, with the library the
+States before 1929, from a book whose record holds nothing about rights but a copyright notice of
+1855, which the credit says in a sentence after the ground, with the year). Each page must show the plate whole, loaded from the site, with the library the
 book's record names, the Archive as the link to the leaf, and the ground with what it has beside
 it; the bird's row in the list must say the same. The Acorn Woodpecker's credit also follows a
 late language file, and its page is opened with nothing chosen, where it must have no plate. With

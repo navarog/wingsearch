@@ -58,7 +58,7 @@ export class PlateCreditsDialogComponent {
     return scanWords(row, this.words(SCAN_VIA))
   }
 
-  /** What a row's ground has beside it, as under a card's plate: that the source states no rights, the year an artist died. */
+  /** What a row's ground has beside it, as under a card's plate: what the record of the book says of rights, the year an artist died. */
   facts(row: PlateCreditRow): string[] {
     return groundFacts(row.credit, text => this.words(text))
   }

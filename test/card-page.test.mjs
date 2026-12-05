@@ -41,8 +41,8 @@ const WORDS = [...new Set([...TEMPLATES.flatMap(wordsOf), ...powerTitles])];
 const plateService = read('src/app/plates/plates.service.ts');
 const grounds = [...plateService.match(/GROUND_TEXT[^=]*=\s*\{([\s\S]+?)\n\}/)[1].matchAll(/:\s*((?:'(?:[^'\\]|\\.)*'\s*\+?\s*)+)/g)]
   .map(([, joined]) => [...joined.matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(([, part]) => part).join(''));
-// And the two sentences a ground can have beside it, which the credit takes from two constants.
-const facts = [...plateService.matchAll(/export const (?:RIGHTS_NONE|ARTIST_DIED) = '((?:[^'\\]|\\.)+)'/g)].map(([, text]) => text);
+// And the three sentences a ground can have beside it, which the credit takes from three constants.
+const facts = [...plateService.matchAll(/export const (?:RIGHTS_NONE|RIGHTS_NOTICE|ARTIST_DIED) = '((?:[^'\\]|\\.)+)'/g)].map(([, text]) => text);
 const PLATE_WORDS = [...new Set([...wordsOf(PLATE_TEMPLATE), ...grounds, ...facts])];
 // Whether the site has plates: the entry of extra-assets.json the page reads.
 const hasPlates = 'plates' in JSON.parse(read('src/assets/data/extra-assets.json'));
@@ -55,8 +55,9 @@ test('the page takes its words from the translation, and the test finds them', (
     'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago'])
     assert.ok(PLATE_WORDS.includes(word), `"${word}" is no longer among the words of a plate's credit: ${PLATE_WORDS.join(' | ')}`);
   assert.equal(grounds.length, 5, `the five grounds: ${grounds.join(' | ')}`);
-  assert.deepEqual(facts, ['The source states no rights in its record of the book.', '{artist} died in {year}.'],
-    'the two sentences a ground can have beside it');
+  assert.deepEqual(facts, ['The source states no rights in its record of the book.',
+    'The source notes a copyright of {year} in its record of the book and says nothing else about rights.', '{artist} died in {year}.'],
+    'the three sentences a ground can have beside it');
   // A word written into a template as plain text would be English for everyone. The headings the
   // dialog always had in English are the ones allowed to stay so.
   for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {

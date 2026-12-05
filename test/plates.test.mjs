@@ -28,7 +28,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { execFile, spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -98,6 +98,7 @@ const creditOf = plate => ({
     ...(plate.ground === 'artist' ? { last: plate.evidence.last, died: plate.evidence.died } : {}),
     ...(painterOf(plate) ? { last: painterOf(plate).who, died: painterOf(plate).died } : {}),
     ...(plate.pageSays.rights === undefined ? {} : { rights: plate.pageSays.rights }),
+    ...(plate.pageSays.copyrightNotice === undefined ? {} : { noticeYear: plate.pageSays.copyrightNotice.year }),
     ...(plate.also === undefined ? {} : { also: plate.also }),
 })
 
@@ -123,7 +124,11 @@ test('every credit names an artist, a date, the source, the scan\'s page and a g
         if (plate.ground === 'artist') assert.ok(plate.last?.trim() && plate.died <= 1925, `${id}: the artist ground without its year of death`)
         assert.equal(plate.last !== undefined, plate.died !== undefined, `${id}: a name without a year, or a year without a name`)
         if (plate.ground !== 'artist' && plate.last !== undefined) assert.ok(plate.died > 1925, `${id}: ${plate.last} died in ${plate.died}: the artist ground`)
-        assert.ok(plate.rights === undefined || plate.rights === 'none', `${id}: rights ${plate.rights}`)
+        // What the record of a book says of rights where it gives no statement of them: nothing, or a
+        // copyright notice of long ago, and then the credit has the year to print.
+        assert.ok(plate.rights === undefined || ['none', 'notice'].includes(plate.rights), `${id}: rights ${plate.rights}`)
+        assert.equal(plate.rights === 'notice', plate.noticeYear !== undefined, `${id}: a notice without its year, or a year without a notice`)
+        if (plate.noticeYear !== undefined) assert.ok(Number.isInteger(plate.noticeYear) && plate.noticeYear < 1929, `${id}: a notice of ${plate.noticeYear}`)
     }
 })
 
@@ -140,9 +145,12 @@ test('every plate is a file on Wikimedia Commons or a leaf of a book at the Inte
         // The library the scan comes from is the record's contributor, and the name printed on the plate ties it to the bird.
         assert.deepEqual(plate.read.scanBy, [{ field: 'contributor', words: plate.scan.by }], `${id}: who the scan comes from`)
         assert.ok(plate.read.name?.some(entry => entry.on === 'plate'), `${id}: the name the plate prints for its bird`)
-        // What the record of the book states about rights: a statement, with the field it stands in, or that it states none.
+        // What the record of the book states about rights: a statement, with the field it stands in, or that it states
+        // none, or that all it holds is a copyright notice, and then the notice in the record's own words.
         assert.equal(plate.pageSays.licence !== undefined, plate.pageSays.rights === undefined, `${id}: a statement of rights, or that there is none`)
         if (plate.pageSays.licence !== undefined) assert.ok(plate.pageSays.licenceField?.trim(), `${id}: the field the statement stands in`)
+        assert.ok(plate.pageSays.rights === undefined || ['none', 'notice'].includes(plate.pageSays.rights), `${id}: rights ${plate.pageSays.rights}`)
+        assert.equal(plate.pageSays.rights === 'notice', plate.pageSays.copyrightNotice !== undefined, `${id}: a notice and its words go together`)
     }
 })
 
@@ -524,6 +532,80 @@ test('every plate sits on the bird it was picked for', () => {
     }
 })
 
+// Which bird a plate shows is the first thing it shows. A plate from a book is tied to its card by the name it
+// prints, quoted under "read.name". Old books print old names, so for some plates those words hold neither the
+// card's English name nor its scientific name. Each of those has a line under "species" in decisions.json that says
+// which name ties it to the bird and where that name stands, and the line is held to the record here: where it says
+// that a name is quoted, the record quotes words of a text that is in the fetch table (check-fetched.py finds them
+// there); where it names an entry of Wikidata, that is the entry scripts/species/wikidata.json has for the card's
+// scientific name. Whether the old name is a name of the bird is for a reader; that the tie is written down, and
+// where, is what this holds.
+const speciesLines = Object.fromEntries(Object.entries(decisions.species).filter(([id]) => id !== 'about'))
+const printsItsCard = plate => {
+    const printed = plain(plate.read.name.filter(entry => entry.on === 'plate').map(entry => entry.words).join(' | '))
+    const hyphenless = text => plain(text).replaceAll('-', ' ')
+    return [plate.bird, plate.scientific].some(name => printed.includes(plain(name)) || hyphenless(printed).includes(hyphenless(name)))
+}
+const speciesProblems = (records, lines, rows) => {
+    const found = []
+    const needs = Object.keys(records).filter(id => fromABook(records[id]) && !printsItsCard(records[id]))
+    for (const id of needs) if (!(id in lines)) found.push(`${id}: the plate prints neither name of its card, and "species" has no line for it`)
+    for (const id of Object.keys(lines).filter(id => fromABook(records[id] ?? {}))) {
+        const [plate, line] = [records[id], lines[id]]
+        if (!needs.includes(id)) found.push(`${id}: a line for a plate that prints a name of its card`)
+        if (line.bird !== plate.bird) found.push(`${id}: the line is for ${line.bird}`)
+        if (!line.why?.includes(plate.scientific)) found.push(`${id}: the line does not name the card's scientific name`)
+        const fromAText = plate.read.name.filter(entry => entry.in !== undefined)
+        if (/quoted under read\.name/.test(line.why) !== fromAText.length > 0)
+            found.push(`${id}: the line says that a name is quoted under read.name exactly where the record quotes one from a text`)
+        for (const entry of fromAText)
+            if (!rows.some(row => row.address === entry.in && row.what === 'book')) found.push(`${id}: ${entry.in} is not a text of the fetch table`)
+        // The words a record gives as the plate's own are the plate's, and a remark about them stands beside them.
+        for (const entry of plate.read.name)
+            if (entry.on === 'plate' && /[()]/.test(entry.words) && /\b(gutter|scan|page)\b/.test(entry.words)) found.push(`${id}: a remark inside the plate's words`)
+    }
+    return found
+}
+
+test('a plate from a book that prints neither name of its card has a line that says what ties it to the bird', () => {
+    assert.deepEqual(speciesProblems(everything, speciesLines, table), [])
+    const lines = Object.keys(speciesLines).filter(id => fromABook(everything[id]))
+    assert.ok(lines.length > 0 && lines.length < Object.values(everything).filter(fromABook).length, 'some plates print their card\'s name, some do not')
+    assert.ok(lines.some(id => everything[id].read.name.some(entry => entry.in !== undefined)), 'no line rests on a quote from a text')
+
+    // A line that names an entry of Wikidata names the entry of the card's species.
+    const wikidata = json('scripts/species/wikidata.json').items
+    const named = Object.entries(speciesLines).flatMap(([id, line]) => [...line.why.matchAll(/Wikidata \((Q\d+)\)/g)].map(([, item]) => [id, item]))
+    assert.ok(named.length > 0)
+    for (const [id, item] of named)
+        assert.ok(wikidata[item]?.taxa.includes(everything[id].scientific), `${id}: ${item} is not Wikidata's entry for ${everything[id].scientific}`)
+
+    // The numbers the folder's README gives for these lines are counted here.
+    const said = read('scripts/plates/README.md').replace(/\s+/g, ' ')
+        .match(/Where they hold neither \((\d+) of the plates from books that have a record: .*? For (\d+) of them the name is not on the plate, .*? Of the lines, (\d+) also say that Wikidata/)
+    assert.ok(said, 'scripts/plates/README.md no longer has the paragraph about the names the plates print')
+    assert.deepEqual(said.slice(1).map(Number), [lines.length,
+        lines.filter(id => everything[id].read.name.some(entry => entry.in !== undefined)).length, new Set(named.map(([id]) => id)).size])
+
+    // And the rule can fail: a line taken out, a quote taken out, a quote from a file that is not in the table, a
+    // line for a plate that needs none, and a remark put into the plate's words.
+    const withQuote = lines.find(id => everything[id].read.name.some(entry => entry.in !== undefined))
+    const without = id => Object.fromEntries(Object.entries(speciesLines).filter(([key]) => key !== id))
+    assert.match(speciesProblems(everything, without(withQuote), table).join('\n'), new RegExp(`^${withQuote}: the plate prints neither name of its card`))
+    const unquoted = structuredClone(everything)
+    unquoted[withQuote].read.name = unquoted[withQuote].read.name.filter(entry => entry.in === undefined)
+    assert.match(speciesProblems(unquoted, speciesLines, table).join('\n'), new RegExp(`^${withQuote}: the line says that a name is quoted under read\\.name exactly where`))
+    const elsewhere = structuredClone(everything)
+    elsewhere[withQuote].read.name.find(entry => entry.in !== undefined).in = 'https://archive.org/stream/another/another_djvu.txt'
+    assert.match(speciesProblems(elsewhere, speciesLines, table).join('\n'), /another_djvu\.txt is not a text of the fetch table/)
+    const named_ = Object.keys(everything).find(id => fromABook(everything[id]) && printsItsCard(everything[id]))
+    assert.match(speciesProblems(everything, { ...speciesLines, [named_]: { bird: everything[named_].bird, why: everything[named_].scientific } }, table).join('\n'),
+        new RegExp(`^${named_}: a line for a plate that prints a name of its card`))
+    const remarked = structuredClone(everything)
+    remarked[withQuote].read.name.find(entry => entry.on === 'plate').words += ' (the Latin line is in the gutter)'
+    assert.match(speciesProblems(remarked, speciesLines, table).join('\n'), new RegExp(`^${withQuote}: a remark inside the plate's words`))
+})
+
 // A record quotes the page's words for what it shows, and those words can say who made the
 // picture: "a color illustration by Edward Lear (1812-1888)". A person a record's own quotes name
 // that way, with life dates, is an artist of the plate by the page's own words, so the record has
@@ -671,10 +753,25 @@ const BEFORE_1870 = some(plate => plate.ground === 'before-1870')
 const IN_THE_US = some(plate => plate.ground === 'us-before-1929')
 const OLD_PUBLICATION = some(plate => plate.ground === 'old-publication')
 // And of the plates from books at the Internet Archive: one whose artists are those the plate prints (two of them),
-// one of the ground that rests on the year of printing alone, and one whose book's record states no rights.
+// one of the ground that rests on the year of printing alone, one published in the United States whose book's
+// record states that it is in the public domain, and one whose book's record holds nothing about rights but a
+// copyright notice of long ago.
 const PRINTED = some(plate => plate.ground === 'artist' && plate.evidence.names === 'printed' && plate.pageSays.people.length > 1)
 const BY_1849 = some(plate => plate.ground === 'printed-by-1849')
-const NO_RIGHTS = some(plate => plate.pageSays.rights === 'none')
+const US_BOOK = some(plate => plate.ground === 'us-before-1929' && fromABook(plate) && plate.pageSays.licence !== undefined)
+const NOTICE = some(plate => plate.pageSays.rights === 'notice')
+// No plate of the pack rests on a record that says nothing about rights at all. The rule for one is shown on the
+// plate with a notice, made into one. (That its record does hold words about rights is what check-fetched.py
+// finds, in the fetched file; the import reads no fetched file.)
+const noRightsAtAll = plate => {
+    plate.pageSays.rights = 'none'
+    delete plate.pageSays.copyrightNotice
+}
+const NO_RIGHTS = NOTICE
+const withNoRights = change => changed(NOTICE, plate => {
+    noRightsAtAll(plate)
+    change(plate)
+})
 const TURNED = some(plate => plate.cut?.turn)
 const WITH_WORK = some(plate => plate.work !== undefined)
 const WITH_INSTITUTION = some(plate => plate.scan.by !== undefined)
@@ -782,15 +879,61 @@ const REFUSED = [
         /"read\.name": "on" says that the words are printed on the plate, and is "plate" or left out/],
 
     // A book whose record states no rights: the plate stands on the years that were read.
-    ['no rights, and a statement of rights beside it', changed(NO_RIGHTS, plate => { plate.pageSays.licence = 'NOT_IN_COPYRIGHT' }),
-        /"pageSays\.rights": "none" where the source's record states no rights, and then no "pageSays\.licence"/],
-    ['rights that are something else than none', changed(NO_RIGHTS, plate => { plate.pageSays.rights = 'unknown' }), /"pageSays\.rights": "none" where/],
-    ['no rights, on a ground that rests on the source\'s word', changed(NO_RIGHTS, plate => {
+    ['no rights, and a statement of rights beside it', withNoRights(plate => { plate.pageSays.licence = 'NOT_IN_COPYRIGHT' }),
+        /"pageSays\.rights": "none" where the source's record states no rights, "notice" where all it says of rights is a copyright notice, and then no "pageSays\.licence"/],
+    ['a notice, and a statement of rights beside it', changed(NOTICE, plate => { plate.pageSays.licence = 'NOT_IN_COPYRIGHT' }),
+        /"pageSays\.rights": "none" where the source's record states no rights, "notice" where/],
+    ['rights that are something else than none or a notice', withNoRights(plate => { plate.pageSays.rights = 'unknown' }), /"pageSays\.rights": "none" where/],
+    ['no rights, on a ground that rests on the source\'s word', withNoRights(plate => {
         plate.ground = 'before-1870'
         delete plate.evidence.publishedIn
     }), /"pageSays\.rights": the source states no rights, and the ground before-1870 rests on what the source says/],
-    ['neither a statement of rights nor the word that there is none', changed(NO_RIGHTS, plate => delete plate.pageSays.rights),
-        /"pageSays\.licence": the source's own statement that the plate is in the public domain \(or "pageSays\.rights": "none" where its record states no rights at all\)/],
+    ['neither a statement of rights nor the word that there is none', withNoRights(plate => delete plate.pageSays.rights),
+        /"pageSays\.licence": the source's own statement that the plate is in the public domain \(or "pageSays\.rights": "none" where its record states no rights at all, "notice" where it holds a copyright notice and nothing else about rights\)/],
+    ['a page of Wikimedia Commons said to state no rights', changed(ONE, plate => {
+        delete plate.pageSays.licence
+        plate.pageSays.rights = 'none'
+    }), /"pageSays\.rights": for the record of a book; a page of Wikimedia Commons states the plate's rights in "pageSays\.licence"/],
+
+    // A book whose record holds a copyright notice and nothing else about rights: the notice is quoted, with its
+    // year, and it is taken only where it cannot matter, beside publication in the United States before 1929.
+    ['a notice that is not quoted', changed(NOTICE, plate => delete plate.pageSays.copyrightNotice),
+        /"pageSays\.copyrightNotice": the copyright notice the record of the book holds, as \{"field": \.\.\., "words": \.\.\., "year": \.\.\.\}/],
+    ['a notice quoted without its field', changed(NOTICE, plate => delete plate.pageSays.copyrightNotice.field), /"pageSays\.copyrightNotice": the copyright notice the record of the book holds/],
+    ['a notice quoted beside the word that the record states no rights', changed(NOTICE, plate => { plate.pageSays.rights = 'none' }),
+        /"pageSays\.copyrightNotice": a copyright notice goes with "pageSays\.rights": "notice"/],
+    ['words that are no copyright notice', changed(NOTICE, plate => { plate.pageSays.copyrightNotice.words = 'Includes index, 1855' }),
+        /"pageSays\.copyrightNotice": the words quoted are a copyright notice and give the year in "year"/],
+    ['a notice whose words give another year', changed(NOTICE, plate => { plate.pageSays.copyrightNotice.year -= 1 }),
+        /"pageSays\.copyrightNotice": the words quoted are a copyright notice and give the year in "year"/],
+    ['a notice of 1930', changed(NOTICE, plate => { plate.pageSays.copyrightNotice = { field: 'description', words: 'Copyright 1930 by Ben Example', year: 1930 } }),
+        /"pageSays\.copyrightNotice": a copyright of 1930, which is not before 1929/],
+    ['a notice beside a ground that does not rest on publication in the United States', changed(BY_1849, plate => {
+        delete plate.pageSays.licence
+        delete plate.pageSays.licenceField
+        plate.pageSays.rights = 'notice'
+        plate.pageSays.copyrightNotice = { field: 'description', words: 'Copyright 1838 by Ben Example', year: 1838 }
+    }), /"pageSays\.copyrightNotice": a copyright notice is taken beside the ground us-before-1929 only, where a copyright of a year before 1929 has run out; beside printed-by-1849 it is for the site owner to rule on/],
+
+    // What a credit shows is in the words its record quotes for it, and a plate from a book quotes the name the
+    // plate prints and, on the ground of publication in the United States, the place the record of the book names.
+    ['a book published in the United States, with nothing quoted for the place', changed(US_BOOK, plate => delete plate.read.publishedIn),
+        /"read\.publishedIn": the words of the record of the book that name where it was published, a place in the United States/],
+    ['a book said to be published in the United States, whose quoted words say London',
+        changed(US_BOOK, plate => { for (const entry of plate.read.publishedIn) entry.words = 'London : Published by the author' }),
+        /"read\.publishedIn": the words of the record of the book that name where it was published, a place in the United States/],
+    ['a book without the name its plate prints', changed(US_BOOK, plate => delete plate.read.name), /"read\.name": the name the plate prints for its bird, marked "on": "plate"/],
+    ['a book whose name is quoted from a text only', changed(US_BOOK, plate => { for (const entry of plate.read.name) delete entry.on }),
+        /"read\.name": the name the plate prints for its bird, marked "on": "plate"/],
+    ['an artist\'s line that names nobody of the credit', changed(PRINTED, plate => { for (const entry of plate.read.artist) entry.words = 'Drawn from nature and on stone by nobody the credit names' }),
+        /"read\.artist": the words quoted do not name .+, whom the credit names/],
+    ['a date whose quoted words hold no year', changed(BY_1849, plate => { for (const entry of plate.read.date) entry.words = 'Paris, chez Levrault' }),
+        /"read\.date": the words quoted do not give \d{4}, which the credit shows/],
+    ['a date whose quoted words hold no year, on the ground of publication in the United States',
+        changed(US_BOOK, plate => { for (const entry of plate.read.date) entry.words = 'New York : published by the author' }),
+        /"read\.date": the words quoted do not give \d{4}, which the credit shows/],
+    ['a title that the quoted words do not hold', changed(US_BOOK, plate => { plate.work = 'Another Book of Birds' }), /"read\.work": the words quoted do not hold the title the credit shows/],
+    ['a library that the quoted words do not name', changed(US_BOOK, plate => { plate.scan.by = 'Another Library' }), /"read\.scanBy": the words quoted do not hold "scan\.by", which the credit shows/],
 
     // A painter who is known to have died less than 100 years ago, beside a ground that rests on a year.
     ['a painter without a year of death', changed(NO_RIGHTS, plate => { plate.evidence.painter = { who: 'Louis Agassiz Fuertes' } }),
@@ -1050,16 +1193,98 @@ test('a made-up plate with both facts beside its ground: the credit says who die
     }
 })
 
-// The pack's real plates with a fact beside their ground, held to the kind of record that may have one.
-test('a credit says that the source states no rights exactly where the record of the book has no field about rights', () => {
-    const noRights = Object.keys(plates).filter(id => plates[id].pageSays.rights === 'none')
-    assert.ok(noRights.length > 0, 'no plate of the pack rests on a record that states no rights')
-    for (const id of noRights) {
+// What check-fetched.py makes of what a book's record says about rights, shown on a folder the test makes: the
+// record of a made-up book (e2e/made-up-plate.mjs) and the picture of its leaf, with a fetch table of those two
+// rows. The plate's record says that the source states no rights. That passes while the fetched record says
+// nothing about rights. With "Copyright 1918 by Ben Example" as one line of its description it is refused, by the
+// words and not by the name of a field: the first form of the check read only the names, and passed the six
+// plates of Cassin's Illustrations, whose record holds "Copyright 1855 by John Cassin" in its description. It
+// passes again once the plate's record quotes the notice, and is refused if the record of the book says more.
+test('a record that says the source states no rights is refused when the fetched record of the book holds a copyright notice', needsPython, () => {
+    const folder = mkdtempSync(join(tmpdir(), 'plates-fetched-'))
+    try {
+        const book = (more = {}) => Buffer.from(JSON.stringify({ metadata: {
+            title: 'A made-up book of marsh birds', creator: 'Example, Ben, 1874-1927', date: '1918',
+            contributor: 'Example Town Library', publisher: 'Washington, D.C. : Example Society', ...more,
+        } }))
+        const leaf = Buffer.from('the picture of a leaf, for this test')
+        mkdirSync(join(folder, 'files'))
+        writeFileSync(join(folder, 'files/leaf'), leaf)
+        const check = (bookFile, change = () => {}) => {
+            writeFileSync(join(folder, 'files/book'), bookFile)
+            const plate = structuredClone(MADE_UP_FACTS_RECORD)
+            plate.fetched.page.sha256 = sha256(bookFile)
+            plate.fetched.rendition.sha256 = sha256(leaf)
+            change(plate)
+            const row = (id, what, file, data) => [id, what, plate.fetched[file].address, '2026-12-05T00:00:00Z', data.length, sha256(data)].join('\t')
+            writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
+                row(MADE_UP_ID, 'rendition', 'rendition', leaf), row('-', 'book', 'page', bookFile), ''].join('\n'))
+            writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [MADE_UP_ID]: plate } }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: {} }))
+            return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
+                '--decisions', join(folder, 'decisions.json'), '--table', join(folder, 'fetched.tsv')], { cwd: root, encoding: 'utf8' })
+        }
+        const notice = { field: 'description', words: 'Copyright 1918 by Ben Example', year: 1918 }
+        const quoting = plate => {
+            plate.pageSays.rights = 'notice'
+            plate.pageSays.copyrightNotice = notice
+        }
+        assert.equal(MADE_UP_FACTS_RECORD.pageSays.rights, 'none')
+
+        // The record of the book says nothing about rights, and the plate's record says so: it passes.
+        const silent = check(book({ description: ['Includes index'] }))
+        assert.equal(silent.status, 0, silent.stderr)
+        assert.match(silent.stdout, /^2 files are there with the size and SHA-256 of their rows; \d+ quoted passages are on the pages and in the records they name\./)
+
+        // The record of the book holds a copyright notice in its description, and the plate's record says "none".
+        const unquoted = check(book({ description: ['Includes index', notice.words] }))
+        assert.notEqual(unquoted.status, 0, 'a copyright notice in the record of the book went unnoticed')
+        assert.match(unquoted.stderr, new RegExp(`^${MADE_UP_ID} pageSays: the record of the book speaks of rights in words the plate's record does not quote, `
+            + `under 'description': 'Copyright 1918 by Ben Example' \\(https://archive\\.org/metadata/madeupbookofmarshbirds\\)\\n1 problem\\(s\\)\\.\\n$`))
+        // In any field, and as a field's only value.
+        for (const more of [{ notes: notice.words }, { description: '© 1918 Ben Example' }, { description: ['All rights reserved'] }, { rights: 'See the title page' },
+            { licenseurl: 'https://creativecommons.org/publicdomain/mark/1.0/' }, { 'possible-copyright-status': 'NOT_IN_COPYRIGHT' }])
+            assert.match(check(book(more)).stderr, /the record of the book speaks of rights in words the plate's record does not quote/, JSON.stringify(more))
+
+        // Quoted, it passes; quoted from a field that does not hold it, or with the record saying more, it does not.
+        const quoted = check(book({ description: ['Includes index', notice.words] }), quoting)
+        assert.equal(quoted.status, 0, quoted.stderr)
+        const elsewhere = check(book({ description: ['Includes index'], notes: notice.words }), quoting)
+        assert.match(elsewhere.stderr, new RegExp(`^${MADE_UP_ID} pageSays\\.copyrightNotice: the record has no 'description' that is 'Copyright 1918 by Ben Example'`))
+        const more = check(book({ description: ['Includes index', notice.words], rights: 'All rights reserved' }), quoting)
+        assert.match(more.stderr, /speaks of rights in words the plate's record does not quote, under 'rights': 'All rights reserved'/)
+        // And a notice that the plate's record quotes has to be in the fetched record.
+        const invented = check(book({ description: ['Includes index'] }), quoting)
+        assert.match(invented.stderr, /pageSays\.copyrightNotice: the record has no 'description' that is 'Copyright 1918 by Ben Example'/)
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+})
+
+// The pack's real plates with a fact beside their ground, held to the kind of record that may have one. The six
+// plates of Cassin's Illustrations are the ones: the record of the book has no field about rights, and one line of
+// its description is "Copyright 1855 by John Cassin". The credit says that, with the year, and not that the source
+// states no rights, which is what it said until a reader of the fetched record found the line.
+test('a credit says what the record of the book holds about rights exactly where that record gives no statement of them', () => {
+    const unstated = Object.keys(plates).filter(id => plates[id].pageSays.rights !== undefined)
+    assert.ok(unstated.length > 0, 'no plate of the pack rests on a record that gives no statement of rights')
+    for (const id of unstated) {
+        const says = plates[id].pageSays
         assert.equal(plates[id].source.name, ARCHIVE, id)
         assert.ok(['us-before-1929', 'printed-by-1849', 'artist'].includes(plates[id].ground), `${id}: ${plates[id].ground} rests on the source's word`)
-        assert.equal(manifest[id].rights, 'none', id)
+        assert.equal(manifest[id].rights, says.rights, id)
+        if (says.rights !== 'notice') continue
+        // A notice is quoted from a field of the record, gives its year, and stands beside publication in the
+        // United States before 1929 and nowhere else: a copyright of such a year has run out there.
+        assert.ok(says.copyrightNotice.field?.trim() && /copyright|©/i.test(says.copyrightNotice.words), `${id}: the notice`)
+        assert.ok(says.copyrightNotice.words.includes(String(says.copyrightNotice.year)), `${id}: the year of the notice`)
+        assert.equal(plates[id].ground, 'us-before-1929', id)
+        assert.ok(says.copyrightNotice.year < 1929 && says.copyrightNotice.year <= plates[id].evidence.latest, `${id}: a notice of ${says.copyrightNotice.year}`)
+        assert.equal(manifest[id].noticeYear, says.copyrightNotice.year, id)
     }
-    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].rights !== undefined), noRights)
+    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].rights !== undefined), unstated)
+    assert.ok(unstated.some(id => plates[id].pageSays.rights === 'notice'), 'no plate of the pack quotes a copyright notice')
+    assert.deepEqual(Object.keys(everything).filter(id => everything[id].pageSays.copyrightNotice !== undefined && everything[id].pageSays.rights !== 'notice'), [])
 })
 
 // The picture of a plate from a book is cut by scripts/plates/cut-plate.py, which is the cutter the
@@ -1164,7 +1389,7 @@ const places = text => (text.match(/\{[^{}]*\}/g) ?? []).sort()
 
 test('a translation keeps the places for the numbers and the names', () => {
     const withPlaces = strings.filter(string => places(string).length > 0)
-    assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{year}']], 'the strings with places')
+    assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{year}'], ['{artist}', '{year}']], 'the strings with places')
     for (const string of withPlaces) {
         for (const language of languages) {
             const translated = other[language][string]?.Translated
@@ -1214,11 +1439,11 @@ test('what the list of all credits says about the pack is true of it', () => {
     assert.deepEqual(table.filter(row => !/^2026-12-0[45]T/.test(row.log_time_utc)).map(row => row.address), [])
     assert.equal(new Set(table.map(row => row.address)).size, table.length, 'an address is in the table twice')
 
-    says('where the file was changed after the scan was made, where the file carries a copyright notice, '
+    says('where the file was changed after the scan was made, where the file carries a recent copyright notice, '
         + 'where its page states a licence that this site cannot credit yet, '
         + 'where its page says that the plate shows another bird, '
-        + 'where cutting the plate to the card loses a pale bird with the paper, '
-        + 'or where the bird stands in a painted scene.')
+        + 'or where cutting the plate to the card loses a pale bird with the paper. '
+        + 'Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.')
     const reasons = [
         /^The file is not the scan as it was made\./,
         /^The file's embedded data names .* copyright/,
@@ -1230,6 +1455,17 @@ test('what the list of all credits says about the pack is true of it', () => {
     assert.deepEqual(Object.keys(held).filter(id => !reasons.some(reason => reason.test(held[id].why))), [])
     for (const reason of reasons)
         assert.ok(Object.values(held).some(entry => reason.test(entry.why)), `no plate is held back for ${reason}`)
+    // "A recent copyright notice": the notice a plate is held back for is of a year from which a copyright can
+    // still run, and the one notice the pack shows a plate beside is of a year from which none can (the credit
+    // of such a plate says so, with the year).
+    for (const [id, entry] of Object.entries(held).filter(([, entry]) => reasons[1].test(entry.why)))
+        assert.ok(Number(/\d{4}/.exec(entry.words)?.[0]) >= 1929, `${id}: held back for a notice of ${entry.words}`)
+    for (const [id, plate] of Object.entries(plates))
+        if (plate.pageSays.copyrightNotice) assert.ok(plate.pageSays.copyrightNotice.year < 1929, `${id}: shown beside a notice of ${plate.pageSays.copyrightNotice.year}`)
+    // "Plates from books at the Internet Archive whose bird stands in a painted scene": every plate that is held
+    // back for its scene is from such a book. The sentence says nothing of the files of Wikimedia Commons, and
+    // the pack shows plates of that source whose bird stands in a vignette of ground, water and sky.
+    assert.deepEqual(Object.keys(held).filter(id => reasons[5].test(held[id].why) && everything[id].source.name !== ARCHIVE), [])
 })
 
 // The READMEs and the project notes say how many plates the pack holds and how many are held
