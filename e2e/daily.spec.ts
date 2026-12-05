@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { DAILY_TITLE } from '../src/app/daily/daily-route'
 import { numberOn } from '../src/app/daily/daily-schedule'
-import { Told, heard, leave, visitor } from './analytics-stand-in'
+import { Told, events, heard, leave, visitor } from './analytics-stand-in'
 import {
   CONTROLS, TODAY, ZONE, answerOf, at, atRest, birdNamed, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows,
   stored, tabTo, taps, wrongGuessThat, wrongGuesses,
@@ -1290,6 +1290,88 @@ test.describe('what Analytics is told', () => {
     for (const url of told.attempts) expect(decodeURIComponent(url)).not.toMatch(/find=|heron/)
     for (const referrer of told.referrers) expect(referrer).not.toContain('?')
     expectOnlyNumbers(told, [NAME, 'heron'])
+    await speaks(told)
+    await leave(told)
+  })
+
+  // A bird's card over the puzzle is one more entry of the history at the puzzle's own address, and
+  // no event. So a tag learns nothing of it in any way it can learn of a page: (a) the address it is
+  // given with each hit, (b) the address bar when it starts, (c) the history's two functions and
+  // Back and Forward, (d) a page shown again from the back/forward cache, (e) the page the visitor
+  // came from.
+  test('hears nothing of a card that is opened over the puzzle, in any way a tag can hear of a page', async ({ browser, baseURL }) => {
+    const told = await visitor(browser, baseURL, 'granted', ZONE)
+    const { page } = told
+    const [first, second] = wrongGuesses(2)
+    const card = page.locator('.card-page-panel')
+    const open = async (name: string) => {
+      await rows(page).getByRole('button', { name: `Open the card of ${name}`, exact: true }).click()
+      await expect(card.locator('h1')).toHaveText(name)
+    }
+    await openDaily(page)
+    await guess(page, first)
+    await guess(page, second)
+    const game = ['page_view', `puzzle_view puzzle_number=${TODAY}`, `puzzle_start puzzle_number=${TODAY}`,
+      `puzzle_guess puzzle_number=${TODAY} guess_number=1`, `puzzle_guess puzzle_number=${TODAY} guess_number=2`]
+    await expect.poll(() => said(told)).toEqual(game)
+
+    // (c) Opened by the row's button, closed by Escape, by Close and by the bar's way back; Back and Forward.
+    await open(first)
+    await page.keyboard.press('Escape')
+    await expect(card).toHaveCount(0)
+    await open(second)
+    await card.getByRole('button', { name: 'Close' }).click()
+    await expect(card).toHaveCount(0)
+    await open(first)
+    await card.getByRole('button', { name: 'Back to Birdle' }).click()
+    await expect(card).toHaveCount(0)
+    await page.goForward()
+    await expect(card.locator('h1')).toHaveText(first)
+    await page.goBack()
+    await expect(card).toHaveCount(0)
+    await page.goForward()
+    await expect(card.locator('h1')).toHaveText(first)
+    await quiet(page)
+    expect(said(told), 'after the cards').toEqual(game)
+
+    // (d) The browser shows the page again as it was left, with the card open: here the event alone, sent by hand.
+    const from = told.hits.length
+    await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true })))
+    await expect.poll(() => told.hits.slice(from).map(hit => hit.get('ep.heard'))).toEqual(['bfcache'])
+    // What a tag reads then is the puzzle's address, which holds nothing of the card, as it always did.
+    const again = new URL(told.hits[from].get('dl'))
+    expect([again.pathname, again.search, again.hash]).toEqual(['/wingsearch/birdle', '', ''])
+
+    // (b), (e) Loaded again with the card open: the tag starts anew, with the address bar and the referrer to read.
+    await page.reload()
+    await expect(card.locator('h1')).toHaveText(first)
+    await expect.poll(() => said(told, from + 1)).toEqual(['page_view'])
+    await page.keyboard.press('Escape')
+    await expect(card).toHaveCount(0)
+
+    // The end of the game, the day's bird's card from the reveal, and Back.
+    await guess(page, NAME)
+    await reveal(page).getByRole('button', { name: `Open the card of ${NAME}` }).click()
+    await expect(card.locator('h1')).toHaveText(NAME)
+    await page.goBack()
+    await expect(card).toHaveCount(0)
+    await quiet(page)
+    expect(said(told, from + 1)).toEqual(['page_view',
+      `puzzle_guess puzzle_number=${TODAY} guess_number=3`, `puzzle_solved puzzle_number=${TODAY} guesses=3`])
+
+    // (a) Every hit names the puzzle's own address and title; (c) the stand-in heard of no change of the address.
+    expect(heard(told.hits), 'changes of the address the stand-in heard of').toEqual([`bfcache ${again.href}`])
+    for (const hit of told.hits) {
+      const [address, cameFrom] = [new URL(hit.get('dl')), hit.get('dr')]
+      expect([address.pathname, address.search, address.hash], `${hit.get('en')}: the page`).toEqual(['/wingsearch/birdle', '', ''])
+      expect(cameFrom === '' || new URL(cameFrom).search === '', `${hit.get('en')}: the page before, ${cameFrom}`).toBe(true)
+      expect(hit.get('dt')).toBe(DAILY_TITLE)
+      // Not the mark, and no number that is a bird's id.
+      for (const [key, value] of hit) expect(value, `${hit.get('en')}: ${key}`).not.toMatch(/birdleCard|birdleReveal/)
+    }
+    for (const referrer of told.referrers) expect(referrer).not.toContain('?')
+    expectOnlyNumbers(told, [NAME, ANSWER['Scientific name'], first, second])
+    expect(events(told).filter(name => !/^(page_view|puzzle_(view|start|guess|solved))$/.test(name)), 'events that are not the puzzle\'s').toEqual([])
     await speaks(told)
     await leave(told)
   })
