@@ -399,6 +399,39 @@ describe('ViewAddressService', () => {
   // The visitor went to another site and came Back, and the browser had kept the page (its
   // back/forward cache). Scripts on the page are told, and a tag may report a page view of the
   // address bar as it is at that moment, whatever page address it was given.
+  // The daily puzzle's address is the one people share, and the puzzle is no view of the list.
+  describe('the daily puzzle', () => {
+    it('has nothing of the list\'s view in its address, and Back finds the list as it was left', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.fanArt = true))
+      // The link in the list: the router pushes /birdle.
+      bar.routerWrites('')
+      routerEvents.next(new NavigationEnd(2, '/birdle', '/birdle'))
+
+      expect(bar.entries).toEqual(['', '?fanart=on', ''])
+      expect(address.current).toEqual({ query: defaultQuery(), language: 'en' })
+
+      bar.back()
+      routerEvents.next(new NavigationEnd(3, '/', '/'))
+
+      expect(address.current.query.fanArt).toBe(true)
+      expect(bar.entries).toEqual(['', '?fanart=on', ''])
+    })
+
+    it('opened from a card over a filtered list, still has a plain address', () => {
+      const address = open('?find=heron')
+      navigationEnds()
+      bar.routerWrites('')
+      routerEvents.next(new NavigationEnd(2, '/card/182', '/card/182'))
+      expect(bar.search()).toBe('?find=heron')
+      bar.routerWrites('')
+      routerEvents.next(new NavigationEnd(3, '/birdle', '/birdle'))
+
+      expect(bar.search()).toBe('')
+      expect(address.current.query.main).toBe('')
+    })
+  })
+
   describe('a page the browser shows again as it was left', () => {
     it('has no view in its address while other scripts hear of it, and has it back right after', fakeAsync(() => {
       const address = open('?utm_source=newsletter')
