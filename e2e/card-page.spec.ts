@@ -871,6 +871,14 @@ test('after a reload such a card is a card opened by its address: "All cards", w
     await expectQuestion(page, rulings)
   })
 
+// A dialog opens with an animation that scales it, and every place in it with it. A page whose files
+// are there soon is shown while that is still running (a page opened from a question's result, at
+// 320px, in ten loads of ten), so a test that reads where something stands lets the animation end first.
+const atRest = async (page: Page) => {
+  await page.evaluate(() => Promise.all(document.getAnimations().map(animation => animation.finished.catch(() => null))))
+  await twoFrames(page)
+}
+
 // Same place, same arrow, same size: only the words differ, and they are longer. At 320px, the
 // narrowest screen the page is laid out for, the bar still holds them, the card's name and Close.
 test('"Back to the question" stands where "All cards" stands, at its size, and leaves the bar its name and its Close',
@@ -884,11 +892,13 @@ test('"Back to the question" stands where "All cards" stands, at its size, and l
     for (const width of [page.viewportSize().width, 320]) {
       await page.setViewportSize({ width, height: page.viewportSize().height })
       await open(page, COWBIRD)
+      await atRest(page)
       const list = { at: await box(allCards(page)), drawn: await drawn(allCards(page)), close: await box(close) }
 
       await ask(page)
       await result(page, COWBIRD).click()
       await shown(page, COWBIRD)
+      await atRest(page)
       const question = { at: await box(toQuestion(page)), drawn: await drawn(toQuestion(page)), close: await box(close) }
       expect({ x: question.at.x, y: question.at.y, height: question.at.height }, `where the way back stands, at ${width}px`)
         .toEqual({ x: list.at.x, y: list.at.y, height: list.at.height })
