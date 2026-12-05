@@ -1,5 +1,5 @@
 import { TestBed, ComponentFixture } from '@angular/core/testing'
-import { NO_ERRORS_SCHEMA } from '@angular/core'
+import { NO_ERRORS_SCHEMA, signal } from '@angular/core'
 import { MatDialogModule, MatDialogRef } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { BACK_TO_THE_QUESTION, CardPageBarComponent, TO_THE_LIST } from './card-page-bar.component'
@@ -15,10 +15,12 @@ describe('CardPageBarComponent', () => {
   let closed: jasmine.Spy
 
   const app = (translatedContent = {}) => ({ app: { translatedContent, language: 'en' } })
-  const bar = (fromQuestion: boolean): HTMLElement => {
+  const bar = (fromQuestion: boolean, wayBackWords?: () => string): HTMLElement => {
     fixture = TestBed.createComponent(CardPageBarComponent)
     fixture.componentRef.setInput('name', 'Bronzed Cowbird')
     fixture.componentRef.setInput('fromQuestion', fromQuestion)
+    if (wayBackWords)
+      fixture.componentRef.setInput('wayBack', wayBackWords)
     fixture.detectChanges()
     return fixture.nativeElement
   }
@@ -73,9 +75,32 @@ describe('CardPageBarComponent', () => {
     expect(closedWith()).toBe(how)
   })
 
+  // A card opened from the daily puzzle is handed the words of its way back, which name the puzzle.
+  it('reads the words it is handed, in the language they are in at the time, and closes the page as Close does', () => {
+    const words = signal('Back to Birdle')
+    const el = bar(false, () => words())
+
+    expect(el.querySelectorAll('button.back').length).toBe(1)
+    expect(said(wayBack(el))).toBe('Back to Birdle')
+    expect(el.textContent).not.toContain('All cards')
+    // The language file arrives after the bar is drawn.
+    words.set('Zurück zu Birdle')
+    fixture.detectChanges()
+    expect(said(wayBack(el))).toBe('Zurück zu Birdle')
+
+    wayBack(el).click()
+    expect(closed).toHaveBeenCalledTimes(1)
+    const how = closedWith()
+    expect(how).not.toBe(TO_THE_LIST)
+    close(el).click()
+    expect(closedWith()).toBe(how)
+    // The handed words win over the question's: the card was opened from one place.
+    expect(said(wayBack(bar(true, () => 'Back to Birdle')))).toBe('Back to Birdle')
+  })
+
   it('is the same button either way: the arrow, then the words, first in the bar', () => {
-    for (const fromQuestion of [false, true]) {
-      const el = bar(fromQuestion)
+    for (const [fromQuestion, handed] of [[false], [true], [false, () => 'Back to Birdle']] as [boolean, (() => string)?][]) {
+      const el = bar(fromQuestion, handed)
       const button = wayBack(el)
 
       expect(el.firstElementChild).toBe(button)

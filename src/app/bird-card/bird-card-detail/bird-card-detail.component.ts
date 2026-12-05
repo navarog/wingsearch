@@ -11,6 +11,7 @@ import { compatibleBonusCards } from '../../store/carousel-bonuses'
 import { POWER_TITLES, powerIcons } from '../../store/card-words'
 import { CommunityArtService } from '../../fan-art/community-art.service'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
+import { CardPageData } from '../card-page-dialog'
 import { SpeciesLinksService } from '../../species-links/species-links.service'
 import { TranslatePipe } from '../../translate.pipe'
 
@@ -40,11 +41,7 @@ const SCROLL_KEYS: Record<string, number> = {
   styleUrls: ['./bird-card-detail.component.scss']
 })
 export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDestroy {
-  data = inject<{
-    card: BirdCard;
-    // Whether the card was opened from a rules question, which is where the bar's way back then leads.
-    fromQuestion?: boolean;
-}>(MAT_DIALOG_DATA)
+  data = inject<CardPageData>(MAT_DIALOG_DATA)
   private store = inject<Store<{
     app: AppState;
 }>>(Store)

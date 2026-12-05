@@ -1,8 +1,8 @@
-import { ChangeDetectionStrategy, Component, ElementRef, computed, input, output, signal, viewChild } from '@angular/core'
-import { RouterLink } from '@angular/router'
+import { NgComponentOutlet } from '@angular/common'
+import { ChangeDetectionStrategy, Component, ElementRef, computed, input, output, viewChild } from '@angular/core'
+import { BirdCardComponent } from '../bird-card/bird-card.component'
 import { BirdCard } from '../store/app.interfaces'
 import { ClueRow, GUESS_LIMIT } from './daily-clues'
-import { BirdPicture } from './daily-picture'
 import { Result } from './daily-progress'
 import { DailyTileComponent } from './daily-tile.component'
 import { Tile } from './daily-tiles'
@@ -10,20 +10,27 @@ import { useWords } from './daily-translate'
 import { WORDS } from './daily-words'
 
 /**
- * The day's bird, once the game is over: its picture, its name, the card's own flavour text, a
- * link to the whole card, the result and the share button. This is the only place the page shows
- * which bird it was. A game that was lost or given up gets the same reveal without the applause.
+ * The day's bird, once the game is over: its card, its name, the card's own flavour text, the
+ * result and the share button. This is the only place the page shows which bird it was. A game
+ * that was lost or given up gets the same reveal without the applause.
+ *
+ * The card is the list's own (`BirdCardComponent`), so it is what the list shows for the bird: the
+ * picture of the visitor's "Bird display", the names and the power in the site's language, fitted
+ * the card's way. That component belongs to the list's module, which the puzzle's code cannot
+ * take in, so it is made by its class. It is one button: a press opens the card's page over the
+ * puzzle, as the button of a guess's row does, and under the same name.
  */
 @Component({
   selector: 'app-daily-reveal',
-  imports: [RouterLink, DailyTileComponent],
+  imports: [NgComponentOutlet, DailyTileComponent],
   templateUrl: './daily-reveal.component.html',
   styleUrls: ['./daily-reveal.component.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class DailyRevealComponent {
   readonly answer = input.required<BirdCard>()
-  readonly picture = input.required<BirdPicture>()
+  /** What the card is called as a button: "Open the card of Barn Owl", the name a row's button has. */
+  readonly opens = input.required<string>()
   readonly result = input.required<Result>()
   /** The rows of the game, oldest first: the reveal draws them small, as what the share text holds. */
   readonly rows = input.required<ClueRow[]>()
@@ -40,12 +47,17 @@ export class DailyRevealComponent {
 
   readonly share = output<void>()
   readonly results = output<void>()
+  /** The card was pressed. */
+  readonly open = output<void>()
 
   readonly w = useWords()
   readonly words = WORDS
   readonly clues = Object.keys(WORDS.clue)
 
+  readonly cardPart = BirdCardComponent
+
   private readonly heading = viewChild<ElementRef<HTMLElement>>('heading')
+  private readonly card = viewChild.required<ElementRef<HTMLElement>>('card')
 
   readonly title = computed(() => {
     const result = this.result()
@@ -56,15 +68,23 @@ export class DailyRevealComponent {
   readonly next = computed(() => ({ h: Math.floor(this.minutesLeft() / 60), m: this.minutesLeft() % 60 }))
   /** The card's own flavour text, in the site's language where the card data has it. */
   readonly flavour = computed(() => String(this.answer()['Flavor text'] ?? '').trim())
-  /**
-   * The picture did not arrive: without a connection the service worker has only the birds this
-   * browser has been shown. The picture's place stays, empty, as a card of the list is drawn without
-   * its bird.
-   */
-  readonly pictureLost = signal(false)
 
   /** Puts the keyboard and a screen reader at the result. */
   focus() {
     this.heading()?.nativeElement.focus()
+  }
+
+  /** Puts the keyboard back on the card, which its page was opened from; the page stays where it is. */
+  focusCard() {
+    this.card().nativeElement.focus({ preventScroll: true })
+  }
+
+  /** Enter and Space press the card, as they press a card of the list: once for each press of the key. */
+  press(event: Event) {
+    if ((event as KeyboardEvent).repeat)
+      return
+    // Space would otherwise scroll the puzzle behind the page it opens.
+    event.preventDefault()
+    this.open.emit()
   }
 }

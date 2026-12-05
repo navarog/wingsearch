@@ -1,9 +1,13 @@
 <div class="row" [class.fresh]="fresh()" tabindex="0" role="group" [attr.aria-label]="spoken()">
-  <img class="thumb" [class.lost]="pictureLost()" [src]="picture()" alt="" width="446" height="684" decoding="async"
-    (error)="pictureLost.set(true)" (load)="pictureLost.set(false)">
+  <!-- The row's one button: it holds the bird's picture, and the name beside it is its label, so a
+  press on either opens the bird's card and the keyboard stops here once. -->
+  <button type="button" class="open" #opener [id]="openId()" [attr.aria-label]="opens()" (click)="open.emit()">
+    <img class="thumb" [class.lost]="pictureLost()" [src]="picture()" alt="" width="446" height="684" decoding="async"
+      (error)="pictureLost.set(true)" (load)="pictureLost.set(false)">
+  </button>
   <div class="who">
     <span class="label">{{ label() }}</span>
-    <span class="name">{{ name() }}</span>
+    <label class="name" [attr.for]="openId()">{{ name() }}</label>
     @if (note()) {
       <span class="note">{{ note() }}</span>
     }
