@@ -1564,6 +1564,12 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             /"Gallica Digital Library" on (\w+) plates and "Bibliothèque nationale de France" on a third\./, [scannedBy('Gallica Digital Library')]],
         ['how many plates say that the source notes a copyright', /the (\w+) plates of Cassin's \*Illustrations\*, whose record at the Internet Archive/,
             [credits.filter(credit => credit.rights === 'notice' && credit.work.startsWith('Illustrations of the Birds')).length]],
+        ['how many plates say that the source states no rights, or when their painter died',
+            /(\w+) plates? of the pack ha(?:s|ve) the first or the third today:/,
+            [credits.filter(credit => credit.rights === 'none' || credit.ground !== 'artist' && credit.last && credit.died).length]],
+        ['how many records name a painter who died less than 100 years ago',
+            /no record of the pack says nothing about rights at all, the (\w+) records? with such a painter (?:is|are) held back,/,
+            [Object.values(everything).filter(plate => plate.evidence?.painter).length]],
         ['how many plates have the fifth ground', /not "c\."; (\w+) plates have it\./, [credits.filter(credit => credit.ground === 'printed-by-1849').length]],
         ['how many of those are from Spix\'s book', /\(For the (\w+) from Spix's \*Avium species novae\*/,
             [credits.filter(credit => credit.ground === 'printed-by-1849' && credit.work === 'Avium species novae').length]],
@@ -1580,6 +1586,8 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.ok(typed, `CLAUDE.md no longer has the sentence that says ${what}`)
         assert.deepEqual(typed.slice(1).map(number), counted, `CLAUDE.md, ${what}`)
     }
+    // "No record of the pack says nothing about rights at all", and a record with such a painter "is held back".
+    assert.deepEqual(Object.keys(plates).filter(id => plates[id].pageSays?.rights === 'none' || plates[id].evidence?.painter), [])
     // "On a third": the library's other name is on one plate.
     assert.equal(scannedBy('Bibliothèque nationale de France'), 1)
     // "The six plates of Cassin's Illustrations": no plate of another book says that the source notes a copyright.
