@@ -1691,7 +1691,7 @@ A bonus card keeps its dialog.
     and a bird has up to 1.25% of the width more room than its margins,
     above and below together).
     For every visitor that is 0.9 kB of the bundle, gzipped: 0.4 kB of heights, and 0.5 kB of code that reads them and lays the picture.
-    The boxes in the place of the heights would have been 1.7 kB, written as plainly as numbers can be.
+    The boxes in the place of the heights would have been 1.5 kB (four numbers a plate, in the order of the card ids, gzipped by themselves).
     The boxes are `assets/data/plate-boxes.json`,
     fetched with the credits by a visitor who has chosen the plates (`PagePlates`),
     and a plate is drawn once its credit and its box are both there;
@@ -1701,9 +1701,10 @@ A bonus card keeps its dialog.
     **The picture is drawn larger than before**,
     by a factor of 1.1 to 1.9,
     and it has no more pixels than it had:
-    in the 270px column a seventh more CSS pixels than the file has at the most,
+    in the 270px column an eighth more CSS pixels than the file has at the most,
     in the 320px column a third more,
     and on a phone 358px wide half as many again.
+    The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     A second, larger file for the page is not built.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **Where the plate has a column of its own, the room of its credit is held too** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`).
