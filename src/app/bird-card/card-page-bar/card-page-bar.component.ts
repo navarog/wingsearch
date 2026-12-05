@@ -44,6 +44,13 @@ export class CardPageBarComponent {
   @Input()
   fromQuestion = false
 
+  /**
+   * For a card that was opened from a place with a name of its own, the daily puzzle: what the way
+   * back reads, in the language in use. It then leads back there, as Close does.
+   */
+  @Input()
+  wayBack?: () => string
+
   // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again
   // when the language file arrives, and on a card's own address the page is drawn before it has.
   words(text: string): string {
