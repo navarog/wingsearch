@@ -72,7 +72,7 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
   // What the card says is folded at every width, and on a phone the related rulings are too; both
   // are looked at open.
   const fold = sheet().querySelector<HTMLDetailsElement>('details.fold')
-  for (const folded of sheet().querySelectorAll(openFold ? 'details' : 'details.fold')) {
+  for (const folded of sheet().querySelectorAll<HTMLDetailsElement>(openFold ? 'details' : 'details.fold')) {
     if (folded.open) continue
     folded.querySelector('summary').click()
     await frame()
@@ -247,9 +247,9 @@ test.describe('the cards with the longest strings, in each other language', () =
       const problems: string[] = []
       for (const card of cards) problems.push(...await visit(page, card, isMobile))
       expect(problems).toEqual([])
-      // The fold's line is in the reader's language.
+      // The fold's line is in the reader's language, at both sizes: the fold is there at every width.
       expect(line, `the ${language} file translates the fold's line`).toBeTruthy()
-      if (isMobile) await expect(page.locator('.card-page details.fold summary')).toHaveText(line)
+      await expect(page.locator('.card-page details.fold summary')).toHaveText(line)
     })
   }
 })

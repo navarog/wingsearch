@@ -548,6 +548,27 @@ describe('BirdCardDetailComponent', () => {
       expect(held(el)).toBe(false)
     })
 
+    // The power in words is the last row under "The card in words", which is closed when the page
+    // opens. What a closed fold holds is in the page all the same, and its symbols are asked for: the
+    // page waits for them too, so that the row is whole whenever the fold is opened.
+    it('waits for the symbols of the power\'s row too, under the fold that is still closed', async () => {
+      const el = open(byName('Acorn Woodpecker'))
+      const fold = el.querySelector<HTMLDetailsElement>('details.fold')
+      const row = Array.from(fold.querySelectorAll<HTMLImageElement>('.tiles > li.power img'))
+      expect(fold.open).toBe(false)
+      expect(row.length).toBeGreaterThan(0)
+
+      // Everything but the row's symbols has come: still held, however many frames pass.
+      pictures(el).filter(symbol => !row.includes(symbol)).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      await frames(4)
+      expect(held(el)).toBe(true)
+
+      row.forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      expect(await whole(el)).toBe(true)
+      // Showing the page does not open the fold.
+      expect(fold.open).toBe(false)
+    })
+
     // On a card's own address the page is opened with the English card, and the store hands the same
     // card over again, in the visitor's language, when the language file has arrived.
     describe('when its card comes again, in the visitor\'s language', () => {

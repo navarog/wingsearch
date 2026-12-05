@@ -1736,6 +1736,12 @@ A bonus card keeps its dialog.
   and the page gives it back when it is shown,
   if what had it is still in the page and the visitor has not moved it since.
   Not waited for: the bird's picture and the other backgrounds, which take no room, and the plate's picture and the species links, whose places are held.
+  **What is under a closed fold is waited for too.**
+  The tiles and the power in words are in the sheet while their fold is closed, and a browser asks for their symbols all the same, so they are among the `<img>` the page waits for.
+  A reader who opens the fold gets its rows whole.
+  `e2e/card-page.spec.ts` opens the fold at the end of each load of a bird with a power and requires every symbol of the power's row in the frame that first draws it,
+  no request for a symbol or a font after that,
+  and the row in its place some frames later.
   **A part added to the sheet that arrives after the page is shown needs its place held, as the links have theirs.**
   `e2e/card-page.spec.ts` holds the symbols back for one card,
   the fonts for the next and both for the others,

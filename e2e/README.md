@@ -190,6 +190,11 @@ every element in it must keep its place and its size while the links arrive;
 the place kept for the links must be 74px before and after;
 and the browser's own layout-shift entries inside the page must be none (they are not enough alone:
 the browser leaves out the first move of an element that was first drawn as the dialog began to fade in).
+At the end of each load of a bird that has a power the test opens the fold over what the card says:
+the symbols of the power's row were waited for with the rest while the fold was closed,
+so every one of them must be there in the frame that first draws the row,
+nothing may be asked for a symbol or a font after that,
+and the row and its parts must be in the same place some frames later.
 The page writes the frames and the layout shifts down itself ([page-watch.ts](page-watch.ts), which the plates' test of a credit that arrives late reads too).
 A shift of something that is gone when the browser reports it counts as the page's only when it happened once the page was in the document:
 the summary a card's address is served with moves when the stylesheet arrives and is taken away when the app starts.

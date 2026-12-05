@@ -1,4 +1,4 @@
-import { Locator, Page } from '@playwright/test'
+import { Locator, Page, Request } from '@playwright/test'
 import { test, expect, expectPath, searchBox, tiles, birdCount } from './fixtures'
 import { type Frame, watchThePage } from './page-watch'
 
@@ -368,6 +368,7 @@ test('with the cookie question unanswered, the line over what the card says take
 
 test.describe('the fold at 1000px wide', () => {
   test.use({ viewport: { width: 1000, height: 800 } })
+  test.skip(({ isMobile }) => isMobile, 'a window\'s width, which the desktop has: the phone would only run the same again')
 
   test('with the cookie question unanswered, the line over what the card says takes its own press', async ({ page }) => {
     await expectFoldTakesItsPress(page)
@@ -562,6 +563,53 @@ function moved(before: Place[], after: Place[]) {
 const twoFrames = (page: Page) =>
   page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
 
+/**
+ * Opens the fold over what the card says and holds its last row, the power in words, to being whole
+ * in the frame that first draws it: every symbol of the row is here, opening the fold asks for no
+ * symbol and no font, and some frames later the row and everything in it are where they were.
+ */
+async function expectPowerRowWhole(page: Page, name: string) {
+  const fold = sheet(page).locator('details.fold')
+  await expect(fold.locator('summary')).toBeVisible()
+  await expect(fold.locator('.tiles > li.power')).toBeHidden()
+  const asked: string[] = []
+  const note = (request: Request) => {
+    if (/\/assets\/icons\/|\/media\/[^/]+\.(woff2?|otf|ttf)$/.test(request.url())) asked.push(request.url())
+  }
+  page.on('request', note)
+  // Read in the page, on the next frame: after a press on the line that is the first frame with the row in it.
+  const read = (press: boolean) => fold.evaluate((el: HTMLDetailsElement, press) =>
+    new Promise<{ open: boolean, drawn: boolean, missing: string[], pictures: number, places: string[] }>(done => {
+      if (press) el.querySelector('summary').click()
+      requestAnimationFrame(() => {
+        const row = el.querySelector('.tiles > li.power')
+        const pictures = Array.from(row.querySelectorAll('img'))
+        done({
+          open: el.open,
+          drawn: row.checkVisibility({ visibilityProperty: true }),
+          pictures: pictures.length,
+          missing: pictures.filter(picture => !picture.complete || !picture.naturalWidth).map(picture => picture.alt),
+          places: [row, ...Array.from(row.querySelectorAll('*'))].map(part => {
+            const { x, y, width, height } = part.getBoundingClientRect()
+            return `${part.tagName.toLowerCase()}: ${x},${y} ${width}x${height}`
+          }),
+        })
+      })
+    }), press)
+
+  const first = await read(true)
+  expect(first.open && first.drawn, `the power's row of ${name} is drawn once its fold is open`).toBe(true)
+  expect(first.pictures, `symbols in the power's row of ${name}`).toBeGreaterThan(0)
+  expect(first.missing, `symbols of the power's row of ${name} that are not here in its first frame`).toEqual([])
+  await page.waitForLoadState('networkidle')
+  await page.evaluate(() => document.fonts.ready)
+  await twoFrames(page)
+  const later = await read(false)
+  expect(later.places, `where the power's row of ${name} and its parts are, some frames after the first`).toEqual(first.places)
+  expect(asked, `symbols and fonts asked for once the fold of ${name} was open`).toEqual([])
+  page.off('request', note)
+}
+
 for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [761, 800], [900, 800], [1280, 800]]) {
   test(`nothing in a card's page moves while its pictures, its fonts and its links arrive, ${width}px wide`,
     async ({ page, isMobile }) => {
@@ -630,6 +678,10 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
       expect(moved(before, await places(page)), `what moved in the page of ${card.name} when its links arrived`).toEqual([])
       const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts)
       expect(shifts.filter(shift => shift.inPage), `layout shifts inside the page of ${card.name}`).toEqual([])
+      // The power in words is the last row under the line "The card in words", and that fold was
+      // closed through all of the above. Its symbols are symbols of the sheet and were waited for
+      // with the rest, so the row is whole from the frame that first draws it and stays where it is.
+      if (card === KINGFISHER || card === PIPIT) await expectPowerRowWhole(page, card.name)
     }
   })
 }
