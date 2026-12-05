@@ -116,6 +116,8 @@ Write a code exactly as the table, or the English text of the same card, has it,
 | Accept| The banner's button that turns analytics on |
 | Decline| The banner's button that leaves analytics off. Use a word as short and as neutral as the one for `Accept`: neither choice should look like the expected one |
 | Cookie settings| Link in the page footer that brings the banner back so the choice can be changed |
+| No card matches| First half of the note above the cards when a search finds nothing and the closest card names are shown instead. The search text follows it in quotes |
+| Showing the closest names instead.| Second half of that note |
 | Learn more about this bird| Introduces the links under the card in its detail view, to the bird's pages on eBird, All About Birds and Wikipedia |
 | Wikipedia (English)| Label of the Wikipedia link when there is no article in your language and the link goes to the English one |
 | The card in words| On a phone, the line on a card's page that opens and closes the row of tiles with what the card says, in the card's own symbols: its points, habitat, food cost, nest, egg limit, wingspan, beak direction and continents |
@@ -140,6 +142,23 @@ Write a code exactly as the table, or the English text of the same card, has it,
 | The source states no rights in its record of the book.| A line after the ground of a plate, in its credit and in the list of all credits, where the plate comes from a book whose record at the source (a library's catalogue entry for the book) says nothing about rights |
 | The source notes a copyright of {year} in its record of the book and says nothing else about rights.| A line after the ground of a plate, in its credit and in the list of all credits, where the plate comes from a book whose record at the source (a library's catalogue entry for the book) says nothing about rights but a copyright notice of long ago: `Copyright 1855 by John Cassin`. The site puts the year in: keep `{year}` exactly as it is, wherever the sentence needs it |
 | {artist} died in {year}.| A line after the ground of a plate, in its credit and in the list of all credits, where the ground rests on a year of publication and the artist is known to have died less than 100 years ago. The site puts the name and the year in: keep `{artist}` and `{year}` exactly as they are, wherever the sentence needs them |
+| Filter understood| Read to screen reader users before the label of a chip under the search box, as in `Filter understood: Wetland. Remove.` |
+| Remove| Read after the label of such a chip: what pressing it does |
+| Searched for| Introduces the words of a search that were looked up in the card text. The words follow it in quotes |
+| Searched for any of| The same, when the cards shown have at least one of the words rather than all of them |
+| Not used| Introduces the words of a search that no card has, which were therefore left out |
+| Forest, Grassland, Wetland| Chip for a habitat |
+| eats| Goes before a food on a chip: `eats fish` |
+| no| Goes before a food the bird must not need: `no fish` |
+| not| Goes before anything else that is excluded: `not Forest`, `not Oceania expansion`, `not predator` |
+| only| Goes before a habitat when the bird lives nowhere else: `only Forest` |
+| fish, seed, invertebrate, fruit, rodent, nectar, wild food| The foods, as they follow `eats` or `no` |
+| platform nest, cavity nest, bowl nest, ground nest, star nest, no nest| Chip for a nest type. `star nest` is the wild nest, drawn as a star |
+| brown power, pink power, white power, teal power, yellow power, no power| Chip for the colour of a bird's power, or for a bird without one |
+| Base game, European expansion, Oceania expansion, Asia, Americas expansion| Chip for an expansion |
+| predator, flocking, hummingbirds| Chips for predators, flocking birds and the hummingbird cards |
+| beak facing left, beak facing right| Chip for the direction a bird's beak points |
+| points, eggs, food cost| Goes before a number on a chip: `points ≥ 5`, `eggs = 6`, `food cost ≤ 1` |
 
 `Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
 
@@ -162,6 +181,12 @@ The rows from `Guess today's bird` to `Start guessing` are the page of Birdle, t
 Until a row is translated the site shows the English sentence, so the page works in every language from the start.
 
 `The card in words` and `All cards` label a card's own page, which opens when a card is chosen from the list. The tiles on that page have no words of their own: they are drawn with the card's symbols.
+
+The rows from `Filter understood` down belong to the chips under the search box, and the chips also use thirteen rows that stand further up, among Birdle's, because the puzzle has the same words: `invertebrate`, `seed`, `fish`, `fruit`, `rodent`, `nectar`, `no nest`, `no power`, `Base game`, `European expansion`, `Oceania expansion`, `Asia` and `Americas expansion`. A row stands in the sheet once, so each of those thirteen is one translation for both places. When a search finds nothing as plain text, the site reads it as a sentence: `cheap wetland birds that tuck cards` becomes the chips `food cost ≤ 1` and `Wetland` and a text search for `tuck`. Three things to know when you fill them in:
+
+* Each chip label is a few words on a small button, so keep it short.
+* **What you write for a chip is also what the search box understands in your language.** If the `Wetland` row says `Feuchtgebiet`, a player who types `Feuchtgebiet` gets the wetland filter. So use the word a player would type, in lower case unless your language capitalises it. The English words keep working in every language. The five power titles at the top of this sheet are read the same way: `WHEN ACTIVATED` in your language is understood as the brown power.
+* The thirteen shared rows are read the same way. What you write for Birdle's `fish` is read out on the puzzle's page, as in `Food: fish, seed.`, stands on a chip after `eats` or `no`, and is the word the search box understands for that food. So write the plain word a player would type.
 
 Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken.
 

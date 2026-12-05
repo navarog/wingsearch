@@ -117,6 +117,31 @@ export const birdTile = (page: Page, name: string) =>
 export const birdCount = async (page: Page) =>
   Number((await page.locator('.stats-entry', { has: page.getByAltText('birds', { exact: true }) }).textContent()).trim())
 
+/**
+ * What a press on each control among `selector` would hit instead of it: tried at the middle of the
+ * control and just inside either end, because two things that overlap by a part can each still own
+ * their middle. Each control is first brought on screen, as a player scrolls to it.
+ */
+export const pressesMissed = (page: Page, selector: string): Promise<{ tried: number, missed: string[] }> =>
+  page.evaluate(selector => {
+    const name = (el: Element) => el.getAttribute('aria-label') || el.textContent.trim().replace(/\s+/g, ' ').slice(0, 40)
+    const missed: string[] = []
+    let tried = 0
+    for (const el of Array.from(document.querySelectorAll(selector))) {
+      el.scrollIntoView({ block: 'nearest', behavior: 'instant' })
+      const box = el.getBoundingClientRect()
+      const y = box.top + box.height / 2
+      for (const x of [box.left + box.width / 2, box.left + 4, box.right - 4]) {
+        tried++
+        const hit = document.elementFromPoint(x, y)
+        if (!hit || !el.contains(hit))
+          missed.push(`"${name(el)}" at ${Math.round(x)}, ${Math.round(y)} would hit `
+            + (hit ? `<${hit.tagName.toLowerCase()} class="${hit.className}">` : 'nothing'))
+      }
+    }
+    return { tried, missed }
+  }, selector)
+
 /** Opens the filter panel. Its header holds the search box, so this goes through the keyboard. */
 export async function openFilters(page: Page) {
   const header = page.locator('mat-expansion-panel-header')
