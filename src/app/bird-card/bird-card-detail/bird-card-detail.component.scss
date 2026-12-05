@@ -64,6 +64,14 @@ $measure: 540px;
     }
 }
 
+// Until the card's symbols and the page's fonts are here the sheet is paper with nothing on it. Its
+// content is laid out all the same and has its room: what arrives changes places inside the sheet,
+// and none of that is seen. `visibility`, not `display`: the fonts are only asked for by a text that
+// is laid out. The bar hides its way back by the same class, in its own stylesheet.
+.arriving .sheet > * {
+    visibility: hidden;
+}
+
 // With a plate there is a third column for it, and the sheet is as much wider.
 .with-plate .sheet {
     max-width: 1376px;
