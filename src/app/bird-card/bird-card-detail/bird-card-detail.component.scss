@@ -1,6 +1,6 @@
 // The page of a bird or a hummingbird card. Three widths: from 1200px the card stands at 380px beside
 // the text; from 761px the same two columns, closer together; up to 760px one column (`PHONE` in the
-// component is the same number, because the template folds the tiles there).
+// component is the same number, because the template folds the related rulings there).
 $paper: #f5f6f1;
 $ink: #4a4139;
 $dark: #3d362f;
@@ -53,7 +53,7 @@ $measure: 540px;
     display: grid;
     grid-template-columns: 380px minmax(0, 1fr);
     // The card spans the first two rows. The second takes what the card is taller by, so the name and
-    // the tiles stay together at the top.
+    // the fold stay together at the top.
     grid-template-rows: auto 1fr;
     column-gap: 44px;
     align-items: start;
@@ -157,7 +157,7 @@ $measure: 540px;
     min-height: 74px;
 }
 
-// ---- the name and the tiles ----
+// ---- the name and the fold ----
 
 .head {
     .name {
@@ -189,7 +189,8 @@ $measure: 540px;
     }
 }
 
-// The folds a phone gets: one in place of the open tiles, and one over the related rulings.
+// The folds: one over what the card says (its tiles and its power in words), at every width, and
+// on a phone one over the related rulings.
 .fold,
 .related {
     border: 1px solid $line;
@@ -206,70 +207,10 @@ $measure: 540px;
     }
 }
 
-// ---- the power and the appendix entry ----
+// ---- the appendix entry ----
 
 .how {
     padding-top: 26px;
-}
-
-.power {
-    display: flex;
-    align-items: flex-start;
-    gap: 8px;
-    margin: 0 -8px 20px;
-    padding: 20px 34px 22px 40px;
-    border: 1px solid $line;
-    border-radius: 6px;
-    font-family: "Open Sans", sans-serif;
-    font-variation-settings: "wdth" 75;
-    font-stretch: 75%;
-    font-size: 20px;
-    line-height: 1.32;
-    // The darkest of the bands is the brown one, and this is 4.5 to 1 on it (#2e2924 was 4.0).
-    color: #231f1b;
-
-    // The card's own bands. Named here exactly as the card component names them, so the build serves
-    // each of them once.
-    &.brown,
-    &.pink,
-    &.teal,
-    &.yellow {
-        border: 0;
-        border-radius: 0;
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: 100% 100%;
-    }
-
-    &.brown {
-        background-image: url('../../../assets/powers/brown.webp');
-    }
-
-    &.pink {
-        background-image: url('../../../assets/powers/pink.webp');
-    }
-
-    &.teal {
-        background-image: url('../../../assets/powers/teal.webp');
-    }
-
-    &.yellow {
-        background-image: url('../../../assets/powers/yellow.webp');
-    }
-
-    .power-icons {
-        display: flex;
-        flex-direction: column;
-        gap: 3px;
-        flex: none;
-    }
-
-    .intro {
-        font-family: $head;
-        font-size: 1.05em;
-        letter-spacing: 0.04em;
-        text-transform: uppercase;
-    }
 }
 
 h2 {
@@ -444,10 +385,6 @@ h2 {
         font-size: 26px;
         margin-bottom: 14px;
     }
-
-    .power {
-        font-size: 18px;
-    }
 }
 
 // A wide screen that is not wide enough for the widest sheet: the three columns, closer together.
@@ -504,12 +441,6 @@ h2 {
 
     .how {
         padding-top: 22px;
-    }
-
-    .power {
-        margin: 0 -6px 18px;
-        padding: 14px 24px 16px 28px;
-        font-size: 17px;
     }
 
     h2 {
