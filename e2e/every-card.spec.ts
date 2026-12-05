@@ -4,7 +4,8 @@ import { test, expect } from './fixtures'
 
 // Every bird and every hummingbird card has a page, and each one is opened here, in English, at
 // both sizes: nothing may reach past its box sideways, no picture may be broken, no heading may be
-// empty and no part may be a heading with nothing under it. Then the cards with the longest
+// empty, no part may be a heading with nothing under it, and the power the drawn card shows is in
+// words once beside it, as the last row under the fold. Then the cards with the longest
 // strings are opened in each of the other languages, and the cards with the widest values at the
 // widths where a page has least room. Last, the same for a visitor who has chosen the historical
 // plates: the page of every card that has a plate, which then has one part more.
@@ -80,9 +81,10 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
     if (performance.now() - since > 15000) return [`the fan art on the page of ${name} was not there after 15 s`]
     await frame()
   }
-  // On a phone the tiles and the related rulings are folded; both are looked at open.
+  // What the card says is folded at every width, and on a phone the related rulings are too; both
+  // are looked at open.
   const fold = sheet().querySelector<HTMLDetailsElement>('details.fold')
-  for (const folded of openFold ? sheet().querySelectorAll('details') : []) {
+  for (const folded of sheet().querySelectorAll<HTMLDetailsElement>(openFold ? 'details' : 'details.fold')) {
     if (folded.open) continue
     folded.querySelector('summary').click()
     await frame()
@@ -121,7 +123,7 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
   }
   for (const [selector, what] of [['.tile', 'its tile'], ['app-bonus-strip li', 'its bonus card\'s place'], ['.rules', 'the rulings'],
     ['details.related', 'the related rulings\' fold'], ['.species-links', 'the links under the card'],
-    ['.note', 'the appendix entry'], ['.power', 'the power'], ['.fan-art', 'the Fan Art line'], ['app-fan-art', 'the fan art'],
+    ['.note', 'the appendix entry'], ['.tiles > .power', 'the power\'s row'], ['.fan-art', 'the Fan Art line'], ['app-fan-art', 'the fan art'],
     ['app-fan-art .piece', 'a picture of the fan art and its credit'], ['.head', 'the name\'s column'],
     ['.rail', 'the card\'s column'], ['app-page-plate', 'the plate\'s place'], ['app-page-plate figcaption', 'the plate\'s credit']])
     for (const box of paper.querySelectorAll(selector)) within(box, what)
@@ -184,6 +186,25 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
     if (!picture) found.push('a place of the fan art without its picture')
     else if (Math.abs(place.height / place.width - picture.naturalHeight / picture.naturalWidth) > 0.02)
       found.push('a place of the fan art is not its picture\'s shape')
+  }
+
+  // The power: what the drawn card says, in words once beside the card, as the last row under the
+  // fold. A hummingbird card has no power, and its page has no fold. (That the fold is closed when
+  // a page opens is held in card-page.spec.ts: here one page is moved from card to card, and the
+  // fold stays as the test left it.)
+  const said = (el: Element) => (el.textContent + ' ' + [...el.querySelectorAll('img')].map(img => img.alt).join(' '))
+    .replace(/\s+/g, ' ').trim().toLowerCase()
+  const onCard = paper.querySelector('.card-content .power-row .text')
+  const rows = [...paper.querySelectorAll('.power')].filter(row => !row.closest('.card-content'))
+  if (rows.length !== (onCard ? 1 : 0)) found.push(`the power is beside the card ${rows.length} times`)
+  for (const row of rows) {
+    if (!fold || row !== fold.querySelector('.tiles')?.lastElementChild || fold.lastElementChild !== row.closest('app-card-tiles'))
+      found.push('the power is not the last row under the fold')
+    if (said(row.querySelector('.power-text')) !== said(onCard)) found.push('the power\'s row does not say what the card says')
+    if (row.scrollWidth > row.clientWidth) found.push('the power\'s words reach past their row')
+    // A page without the fold is named by the two lines about it, and not by an error of this reading.
+    const [box, frame] = [row.getBoundingClientRect(), fold?.getBoundingClientRect()]
+    if (!frame || !box.height || box.bottom > frame.bottom + 0.5) found.push('the power\'s row is not inside the open fold')
   }
 
   // Pictures: the ones in the text, and the ones that are backgrounds (the bird itself is one).
@@ -284,9 +305,9 @@ test.describe('the cards with the longest strings, in each other language', () =
       const problems: string[] = []
       for (const card of cards) problems.push(...await visit(page, card, isMobile))
       expect(problems).toEqual([])
-      // The fold's line is in the reader's language.
+      // The fold's line is in the reader's language, at both sizes: the fold is there at every width.
       expect(line, `the ${language} file translates the fold's line`).toBeTruthy()
-      if (isMobile) await expect(page.locator('.card-page details.fold summary')).toHaveText(line)
+      await expect(page.locator('.card-page details.fold summary')).toHaveText(line)
     })
   }
 })

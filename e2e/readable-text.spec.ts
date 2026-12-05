@@ -12,10 +12,10 @@ import { PaintedText, contrast, onPictures, paintedTexts, rgb } from './contrast
 // for two.
 //
 // Not held to the line here: the faces of the cards, which follow the printed cards, and text on a
-// picture. Two places on a picture are held all the same, by the pixels under their letters: the
-// power on a bird's page and the cookie question. The footer's text is on a picture too and is not
-// looked at. Two things on a picture are known to be under 3 to 1 and are left as they are: the
-// site's name over the background, and the white cross that closes a bonus card.
+// picture. One place on a picture is held all the same, by the pixels under its letters: the cookie
+// question. The footer's text is on a picture too and is not looked at. Two things on a picture are
+// known to be under 3 to 1 and are left as they are: the site's name over the background, and the
+// white cross that closes a bonus card.
 
 const say = (text: PaintedText) => `${text.where} "${text.text}": ${text.color} on ${text.ground} is `
   + `${text.ratio.toFixed(2)} to 1, and ${text.size}px${text.icon ? ' of the icon font' : ''} needs ${text.line}`
@@ -198,23 +198,29 @@ test('an opened bonus card, its note and its rulings', async ({ page, baseURL })
   expect(faint(texts)).toEqual([])
 })
 
-test("a bird's page: its power on the brown band, and the headings of its rulings", async ({ page, baseURL }) => {
+test("a bird's page: its power in words under the fold, and the headings of its rulings", async ({ page, baseURL }) => {
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
-  // Osprey: a brown power, the darkest of the bands, and rulings it shares with other birds, each
-  // under a heading.
+  // Osprey: a brown power, and rulings it shares with other birds, each under a heading.
   await page.goto('card/182')
-  await expect(page.locator('.card-page .power.brown')).toBeVisible()
+  await expect(page.locator('.card-page details.fold summary')).toBeVisible()
   await expect(page.locator('app-species-links a').first()).toBeVisible()
-  // On a phone the tiles and the related rulings are folded away; a visitor opens them.
+  // What the card says is folded away, and on a phone the related rulings are too; a visitor opens them.
   await page.evaluate(() => document.querySelectorAll('details').forEach(fold => { fold.open = true }))
+  await expect(page.locator('.card-page .tiles > li.power')).toBeVisible()
   await settled(page)
 
-  const texts = await paintedTexts(page, { root: '.cdk-overlay-container', mark: true })
-  const power = at(texts, 'power-text').concat(at(texts, 'span.intro')).filter(text => !text.face)
-  expect(power.length, 'texts of the power beside the card').toBeGreaterThanOrEqual(3)
-  expect(power.map(text => text.ground), 'the band is a picture').toEqual(power.map(() => null))
-  await onPictures(page, texts, text => power.includes(text))
-  expect(power.map(text => text.ratio), 'the band was measured under each').not.toContain(null)
+  const texts = await paintedTexts(page, { root: '.cdk-overlay-container' })
+  // Beside the drawn card the power stands once, in words: the last row under the fold, the words of
+  // its kind and then its text. The row is on the tiles' paper whatever the kind of the power, so it
+  // is read like any other text of the page and no band is under it.
+  const power = at(texts, 'app-card-tiles').filter(text => /strong\.kind|span\.power-text/.test(text.where))
+  // The Osprey's text has a symbol in it, so it is two runs of words.
+  expect(power.map(text => text.text.slice(0, 14)), 'the kind of the power, then its text')
+    .toEqual(['WHEN ACTIVATED', 'All players ga', 'from the suppl'])
+  expect(power.map(text => text.face), 'not on the face of a card').toEqual([null, null, null])
+  expect(power.map(text => text.ground), 'on paper, not on a picture').not.toContain(null)
+  expect(Math.min(...power.map(text => text.ratio)), 'the row on its paper').toBeGreaterThanOrEqual(4.5)
+  expect(texts.filter(text => !text.face && text.ground === null), 'nothing of the page beside the cards is on a picture').toEqual([])
 
   const headings = at(texts, 'div.ruling h3')
   expect(headings.length, 'headings of the rulings').toBeGreaterThan(0)
