@@ -933,13 +933,18 @@ test('on a phone the page\'s plate is put in when its place comes into view, and
 // when the credit came. Below 1200px the plate is the last part of the page, and nothing is under it.
 //
 // What is held here is what the credit moves, so the browser's list of layout shifts is emptied
-// just before the credit is let through. What moves while the page itself loads is another
-// test's to hold (card-page.spec.ts, "nothing in a card's page moves while its pictures, its
-// fonts and its links arrive"), and on a busy machine something does now and then: the symbols
-// in a card's power text and in the page's own take their place when their pictures arrive. This
-// test used to read every shift since the page's first byte, and failed on those. The pictures
-// of the page are waited for as well, so that none of them arrives between the emptying and the
-// reading.
+// just before the credit is let through. This test used to read every shift since the page's
+// first byte, and on a busy machine it failed on what the page itself moves while it loads: the
+// symbols in a card's power text and in the page's own take their place when their pictures
+// arrive. The pictures of the page are waited for as well, so that none of them arrives between
+// the emptying and the reading.
+//
+// So no browser test holds what moves while a page that has a plate loads. card-page.spec.ts
+// ("nothing in a card's page moves while its pictures, its fonts and its links arrive") holds the
+// load of a page without one: it opens its pages with nothing chosen. That the plate's place is
+// given at once, with the page, is held by two specs outside the browser tests, of PagePlates
+// (src/app/plates/plates.spec.ts) and of the page (bird-card-detail.component.spec.ts); a
+// stylesheet that gave the place its height late would pass them and this test.
 type LayoutShift = PerformanceEntry & { value: number, hadRecentInput: boolean, sources: { node: Node }[] }
 type Shift = { value: number, inPage: boolean, what: string }
 for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800], [1424, 900], [1920, 1080]]) {
@@ -1258,10 +1263,12 @@ test('before the cookie question is answered, the choice lasts for the visit onl
 // toggle and Reset beside it, the three options, the pack's note, the list of credits, the cards
 // that show a plate with the printed beak direction on them, the page's plate with its credit, and
 // the question's own two buttons, under the open panel and again at the end. For each it asks the
-// browser what a press would land on, at the part's middle and just inside either end (two things
-// that overlap by a part can each still own their middle), as the part stands and again scrolled
-// to the lower edge of the window, which is where scrolling down to it, or tabbing to it, leaves
-// it. Then it presses the part there for real, at its middle, with the mouse or with a finger.
+// browser what a press would land on, at the part's middle and just inside each of its four edges
+// (two things that overlap by a part can each still own their middle: the question pulled up over
+// the first row of cards lies over a strip along their upper edge), as the part stands and again
+// scrolled to the lower edge of the window, which is where scrolling down to it, or tabbing to
+// it, leaves it. Then it presses the part there for real, at its middle, with the mouse or with a
+// finger.
 //
 // The page says where each press landed, by a listener that hears a click before anything else
 // does. Three kinds of press would end the walk, so that listener stops them once it has heard
@@ -1274,8 +1281,11 @@ interface Walk {
   /** Where the last press landed. */
   landed: { own: boolean, on: string } | null
 }
-/** A point of a part (its middle, or just inside one of its ends) and what a press there would land on. */
-interface Hit { x: number, y: number, middle: boolean, onScreen: boolean, own: boolean, on: string }
+/**
+ * A point of a part and what a press there would land on: its middle, a point just inside its left
+ * or its right end at the same height (`across`), or one just inside its upper or its lower edge.
+ */
+interface Hit { x: number, y: number, middle: boolean, across: boolean, onScreen: boolean, own: boolean, on: string }
 
 /** With `E2E_PICTURES=<folder>` the walk leaves a picture of each of its states there. */
 const PICTURES = process.env.E2E_PICTURES
@@ -1315,20 +1325,25 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
 
   /**
    * What a press on `part` would land on, where the part is now or scrolled to the lower edge of
-   * the window: at its middle and just inside its left and its right end. A link in running text
-   * can be broken over two lines, and the middle of the box around both is on neither, so such a
-   * link is tried line by line.
+   * the window: at its middle, 4px inside its left end, its right end and its upper edge, and 8px
+   * inside its lower edge. 8px there, because a button of Material's takes presses 6px above and
+   * below its own box: Reset stands right under the "Bird display" field, and the lowest 6px of
+   * the field's empty hint line are Reset's by that. A link in running text can be broken over
+   * two lines, and the middle of the box around both is on neither, so such a link is tried line
+   * by line, and across each line only: the letters of the lines above and below it reach into a
+   * line's own box.
    */
   const hits = (part: Locator, toTheLowerEdge: boolean): Promise<Hit[]> => part.evaluate((el, toTheLowerEdge) => {
     const { describe } = (window as unknown as { walk: Walk }).walk
     if (toTheLowerEdge) el.scrollIntoView({ block: 'end', behavior: 'instant' })
-    const lines = getComputedStyle(el).display === 'inline'
-      ? [...el.getClientRects()].filter(line => line.width && line.height)
-      : [el.getBoundingClientRect()]
+    const inline = getComputedStyle(el).display === 'inline'
+    const lines = inline ? [...el.getClientRects()].filter(line => line.width && line.height) : [el.getBoundingClientRect()]
     return lines.flatMap(line => {
-      const y = line.top + line.height / 2
-      const inset = Math.min(4, line.width / 4)
-      return [line.left + line.width / 2, line.left + inset, line.right - inset].map((x, point) => {
+      const [midX, midY] = [line.left + line.width / 2, line.top + line.height / 2]
+      const [inset, insetBelow] = [(side: number) => Math.min(4, side / 4), Math.min(8, line.height / 4)]
+      const points = [[midX, midY], [line.left + inset(line.width), midY], [line.right - inset(line.width), midY]]
+      if (!inline) points.push([midX, line.top + inset(line.height)], [midX, line.bottom - insetBelow])
+      return points.map(([x, y], point) => {
         const at = document.elementFromPoint(x, y)
         // On screen: in the window, by a whole pixel (asked about a point in the window's last row
         // of pixels, the middle of a part that is half below the screen, the browser answers that
@@ -1341,7 +1356,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
           const shown = inner.parentElement.getBoundingClientRect()
           onScreen = x >= shown.left && x <= shown.right && y >= shown.top && y <= shown.bottom
         }
-        return { x, y, middle: point === 0, onScreen, own: !!at && el.contains(at), on: describe(at) }
+        return { x, y, middle: point === 0, across: point < 3, onScreen, own: !!at && el.contains(at), on: describe(at) }
       })
     })
   }, toTheLowerEdge)
@@ -1354,13 +1369,18 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
     for (const hit of standing) expect(hit.own, `${name}, as it stands: a press at ${place(hit)} lands on ${hit.on}`).toBe(true)
     if (standing.length) checked.asItStands++
   }
-  /** `part` scrolled to the lower edge of the window: every point is on screen and a press there is its own. Returns its middle. */
+  /**
+   * `part` scrolled to the lower edge of the window: its middle and its two ends are on screen, and
+   * a press at each of its points that is on screen is its own (the upper edge of a part taller
+   * than the window is above it). Returns its middle.
+   */
   const reachAtTheLowerEdge = async (part: Locator, name: string) => {
     const lowered = await hits(part, true)
     expect(lowered.length, `${name} has a box`).toBeGreaterThan(0)
     for (const hit of lowered) {
-      expect(hit.onScreen, `${name}, scrolled to the lower edge of the window: ${place(hit)} is not on screen`).toBe(true)
-      expect(hit.own, `${name}, scrolled to the lower edge of the window: a press at ${place(hit)} lands on ${hit.on}`).toBe(true)
+      const where = `${name}, scrolled to the lower edge of the window`
+      if (hit.across) expect(hit.onScreen, `${where}: ${place(hit)} is not on screen`).toBe(true)
+      if (hit.onScreen) expect(hit.own, `${where}: a press at ${place(hit)} lands on ${hit.on}`).toBe(true)
     }
     checked.atTheLowerEdge++
     return lowered.find(hit => hit.middle)
@@ -1386,10 +1406,12 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
     // their tooltip up. With Reset at the lower edge of the window its tooltip has no room under
     // it and is drawn above it, over the "Bird display" field, where it takes the field's presses
     // (known, and another matter than the question: the tooltip goes when the mouse does).
-    if (!hasTouch) {
-      await page.mouse.move(0, 0)
-      await expect(page.locator('mat-tooltip-component')).toHaveCount(0)
-    }
+    if (!hasTouch) await page.mouse.move(0, 0)
+    // A tap brings such a tooltip up as well, for a tenth of a second: the browser sends a
+    // mouse's events after a tap, and the tests' phone has a desktop's user agent, by which
+    // Material shows a tooltip to a mouse (with a phone's user agent a tap brings none). The
+    // tooltip is on the page before the press is heard, so the walk goes on when none is left.
+    await expect(page.locator('mat-tooltip-component')).toHaveCount(0)
   }
   const picture = async (state: string) => {
     if (!PICTURES) return

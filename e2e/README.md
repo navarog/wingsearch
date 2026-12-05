@@ -385,9 +385,13 @@ at 390,
 1200,
 1280,
 1424 and 1920px.
-What moves while the page itself loads is not this test's matter:
-it waits for the page's pictures and fonts and empties the browser's list of shifts just before it lets the credit through,
-and [card-page.spec.ts](card-page.spec.ts) holds the load.
+What moves while the page itself loads is not this test's matter: it waits for the page's pictures and fonts and empties the browser's list of shifts just before it lets the credit through.
+So no browser test holds what moves while a page that has a plate loads.
+[card-page.spec.ts](card-page.spec.ts) holds the load of a page without one, because it opens its pages with nothing chosen.
+That the plate's place is given at once,
+with the page,
+is held by two specs outside the browser tests (`src/app/plates/plates.spec.ts` and `bird-card-detail.component.spec.ts`);
+a stylesheet that gave the place its height late would pass them and this test.
 From 1200px the plate has a column of its own and the page holds the room of the longest credit there,
 so the longest credits are opened in every language that has words for them,
 in a column 270px and 320px wide,
@@ -457,12 +461,22 @@ the link to the scan's page and "Plate credits" under it,
 and the question's own two buttons,
 under the open panel and again at the end.
 For each part it asks the browser what a press would land on,
-at the part's middle and 4px inside either end,
+at the part's middle,
+4px inside its left end,
+its right end and its upper edge and 8px inside its lower edge,
 where the part stands and again scrolled to the lower edge of the window,
 and then presses the part at its middle,
 with the mouse or,
 on the phone,
 with a finger.
+The edges are asked about because two things that overlap by a part can each still own their middle:
+the question laid over a strip along the top of the first row of cards takes the presses there and none at a card's middle.
+8px and not 4px at the lower edge,
+because a button of Material's takes presses 6px above and below its own box:
+Reset stands right under the "Bird display" field,
+and the lowest 6px of the field's empty hint line are Reset's by that.
+A link in running text is asked about across each of its lines only.
+What the five points do not see is an overlap at a corner, which reaches the middle of no edge, and a strip along an edge that ends before the point there.
 The page itself says where each press landed, by a listener that hears a click before anything else does.
 A press on a link to a scan's page or on one of the question's buttons is stopped once it has been heard,
 because the first would open another site and the second would answer the question;
@@ -480,6 +494,12 @@ and with Reset at the lower edge of the window that tooltip has no room under it
 is drawn above it,
 over the "Bird display" field,
 and takes a press at the field's middle (known, and not mended).
+A tap brings a tooltip up as well,
+for a tenth of a second:
+the browser sends a mouse's events after a tap,
+and the tests' phone has a desktop's user agent,
+by which Material shows a tooltip to a mouse (with a phone's user agent a tap brings none).
+After either kind of press the walk goes on when no tooltip is left.
 With `E2E_PICTURES=<folder>` the walk leaves a picture of each of its states in that folder.
 
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address.

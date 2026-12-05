@@ -261,8 +261,8 @@ a library named with the citation it asks for;
 with the cookie question unanswered,
 at 1280,
 900 and 390px,
-every part the pack adds or moves taking a press of its own,
-at its middle and just inside either end,
+every part the pack adds or moves taking a press at its middle,
+and nothing lying over its middle or over a point just inside one of its four edges,
 as it stands and at the lower edge of the window,
 with no cookie written and the question still there at the end;
 a made-up plate from a book at the Internet Archive,
