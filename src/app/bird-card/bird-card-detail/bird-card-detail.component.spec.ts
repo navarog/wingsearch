@@ -298,6 +298,16 @@ describe('BirdCardDetailComponent', () => {
       expect(el.querySelector('app-bird-card')).toBe(second)
     })
 
+    it('tells the bar whether the name is English, because the bar sets it in capitals', () => {
+      const bar = (el: HTMLElement) => el.querySelector('app-card-page-bar') as unknown as { english: boolean }
+      const el = open({ ...byName('Acorn Woodpecker'), translated: ['Common name'] })
+      expect(bar(el).english).toBe(false)
+
+      fixture.componentInstance.showCard(byName('Common Moorhen'))
+      fixture.detectChanges()
+      expect(bar(el).english).toBe(true)
+    })
+
     it('takes its words from the Other sheet when it arrives after the page was drawn', () => {
       const el = open(byName('Acorn Woodpecker'), true)
       store.setState({ app: {

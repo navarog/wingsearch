@@ -14,6 +14,14 @@ export class CardPageBarComponent {
   @Input()
   name: string
 
+  /**
+   * Whether the name is English inside another language: the cards have no name for it there. The
+   * name is set in capitals, and a browser makes capitals by the rules of the language the text is
+   * said to be in.
+   */
+  @Input()
+  english = false
+
   /** Whether the name is shown. It keeps its place either way, so showing it moves nothing. */
   @Input()
   named = false

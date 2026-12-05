@@ -4,7 +4,8 @@
 <div #content matDialogContent class="detail-container card-page" [class.phone]="phone" [class.with-plate]="!!plate"
   (mousedown)="onPress($event)" (mouseup)="onRelease($event)" (click)="onClick($event)">
   <!-- The name is in the bar only while the page's own heading is out of view. -->
-  <app-card-page-bar class="page-bar" [name]="data.card['Common name']" [named]="nameInBar()"></app-card-page-bar>
+  <app-card-page-bar class="page-bar" [name]="data.card['Common name']" [named]="nameInBar()"
+    [english]="englishOnly(data.card, 'Common name')"></app-card-page-bar>
 
   <article class="sheet" [class.hummingbird]="hummingbird">
     <!-- The card as the app draws it. What stands under the picture is a line each, inside the card's
