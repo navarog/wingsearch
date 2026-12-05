@@ -1,4 +1,5 @@
 import { Expansion, PromoPack, SearchQuery } from './app.interfaces'
+import { stillTyped } from './sentence-search'
 import BonusCards from '../../assets/data/bonus.json'
 
 /**
@@ -114,7 +115,9 @@ export const defaultQuery = (): SearchQuery => ({
     },
     // Narrows rather than adds, and says nothing about which sets a player owns, so unlike the
     // expansions and promo packs it is not kept in a cookie and Reset clears it.
-    fanArt: false
+    fanArt: false,
+    // Phrases of the search text that are plain text because their chip was removed (sentence-search.ts).
+    asText: []
 })
 
 /** The values each slider can stand on, as the sliders in SearchComponent have them. */
@@ -176,12 +179,16 @@ const RANGES: { param: string, field: keyof typeof RANGE_STEPS }[] = [
 // the visitor's search term, whatever page address it was given. No parameter of the view may have one of
 // those names (view-address.spec.ts holds the five), so that switching that setting on never sends a search.
 const TEXT = 'find'
+// The phrases of the search text whose chip was removed, so that they are searched as plain text and not
+// read as filters: `find=cheap%20wetland%20birds&plain=cheap`. They are words of the search text, so this
+// parameter is the visitor's search as much as `find` is, and is kept from Analytics the same way.
+const PLAIN = 'plain'
 const BONUS = 'bonus'
 const LANGUAGE = 'lang'
 
 /** The order of the parameters in the address. */
 const ORDER = [
-    TEXT, 'kind', 'rulings', 'habitat', 'food', 'power', 'nest', 'beak', 'eggs', 'points', 'wingspan', 'cost', BONUS, 'fanart',
+    TEXT, PLAIN, 'kind', 'rulings', 'habitat', 'food', 'power', 'nest', 'beak', 'eggs', 'points', 'wingspan', 'cost', BONUS, 'fanart',
     'expansion', 'promo', LANGUAGE,
 ]
 
@@ -224,7 +231,9 @@ export const homeView = (home: Home): AddressView => ({
  * with it, and it is how a run of changes to one control is told from a new step.
  */
 export const changedFields = (a: AddressView, b: AddressView): string[] => {
-    const fields = Object.keys(defaultQuery()).filter(field => !same(a.query[field] ?? false, b.query[field] ?? false))
+    // A field a query does not have (the Fan Art filter, the removed chips) is that field's default.
+    const defaults = defaultQuery()
+    const fields = Object.keys(defaults).filter(field => !same(a.query[field] ?? defaults[field], b.query[field] ?? defaults[field]))
     return a.language === b.language ? fields : [...fields, 'language']
 }
 
@@ -235,6 +244,10 @@ const switchedOn = (names: Names, values: { [key: string]: any }) =>
     Object.keys(names).filter(key => values[key]).map(key => names[key]).join(',')
 
 const range = ({ min, max }: { min: number, max: number }) => min === max ? `${min}` : `${min}-${max}`
+
+/** The removed chips that still count: a phrase is plain text only while its words are in the search text. */
+const removedChips = (query: SearchQuery, phrases: string[] = query.asText ?? []) =>
+    query.main && phrases.length ? stillTyped(query.main, Array.from(new Set(phrases))) : []
 
 /**
  * The parameters that say `view`, in the order they are written; none for the visitor's own home view.
@@ -249,6 +262,9 @@ export const toParams = (view: AddressView, home: Home): [string, string][] => {
 
     if (query.main)
         params.set(TEXT, query.main)
+    const removed = removedChips(query)
+    if (removed.length)
+        params.set(PLAIN, removed.join(','))
     for (const { param, on, where, names } of SWITCHES) {
         if (Object.keys(names).some(key => !!where(query)[key] !== on))
             params.set(param, switchedOn(names, where(query)))
@@ -319,6 +335,9 @@ export const fromParams = (params: string | URLSearchParams, home: Home): Addres
         query.main = given.get(TEXT)
         said = true
     }
+    // Read only beside the search text it is about: a phrase that is not in the text names no chip.
+    if (given.has(PLAIN))
+        query.asText = removedChips(query, listed(given.get(PLAIN)))
     for (const { param, where, names } of SWITCHES) {
         if (!given.has(param))
             continue

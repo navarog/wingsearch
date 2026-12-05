@@ -40,6 +40,16 @@ The first form of this check read the names of the fields and not their values, 
 is looked for in that file, which for such a book is the text of a scan (a title page, the heading
 of a plate's text).
 
+A file of Wikimedia Commons can be uploaded again under the same name, and its file page lists
+every version in its file history, each with the uploader's words for it. A record says how many
+versions the page lists where there are more than one ("pageSays.versions"), and this script counts
+them on the fetched page: a record that says nothing of a second version, or another number than
+the page's, is refused. What a newer version changed is for a reader to judge from the entry's
+words; a plate whose current version is not the scan as it was made is held back, with those words
+in its line under "held". The count is here because nothing else made anyone read the history: a
+record was written for the pack that said nothing of versions while its page listed two, the
+current one with the words "higher resolution, color, brightness".
+
 Words that a record quotes from the plate itself ("on": "plate": the line that names who drew it,
 the name under the bird) are printed in the picture and in no text. This script counts them and
 does not read them; they are for a reader with the picture at hand.
@@ -58,6 +68,7 @@ COLUMNS = ['card_id', 'what', 'address', 'log_time_utc', 'bytes', 'sha256']
 
 
 ARCHIVE_RECORD = 'https://archive.org/metadata/'
+COMMONS_FILE = 'https://commons.wikimedia.org/wiki/File:'
 # A field of a book's record that says something about rights: by its name, or by what it holds.
 ABOUT_RIGHTS = re.compile(r'copyright|rights|licen[cs]e|public domain|\(c\)|©', re.I)
 
@@ -74,6 +85,15 @@ def page_words(raw):
     page = re.sub(r'(?is)<(script|style)\b.*?</\1\s*>', ' ', page)
     tooltips = re.findall(r'(?is)\stitle="([^"]*)"', page)
     return html.unescape(re.sub(r'(?s)<[^>]*>', ' ', page) + ' ' + ' '.join(tooltips))
+
+
+def versions(raw):
+    """How many versions the file history of a file page of Wikimedia Commons lists, or None without the list."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    history = re.search(r'(?is)<table\b[^>]*\bclass="[^"]*\bfilehistory\b[^"]*"[^>]*>(.*?)</table\s*>', raw.decode('utf-8', 'replace'))
+    # A row of the list is a version; the row of headings has no cell of its own.
+    return len(re.findall(r'(?is)<tr\b[^>]*>\s*<td\b', history.group(1))) if history else None
 
 
 def squash(words):
@@ -205,11 +225,30 @@ def main():
                 problems.append(f'{key} pageSays: the record of the book speaks of rights in words the plate\'s record does not quote, '
                                 f'under {name!r}: {value!r} ({address})')
 
+    # The file history of a file page of Wikimedia Commons lists as many versions as the record says:
+    # one where it says nothing. So a file that was uploaded again cannot come into the pack unread.
+    histories = 0
+    for key, record in records.items():
+        address = record['fetched']['page']['address']
+        if not address.startswith(COMMONS_FILE) or address not in by_address:
+            continue
+        histories += 1
+        said = (record.get('pageSays') or {}).get('versions', 1)
+        listed = versions(by_address[address].read_bytes())
+        if listed is None:
+            problems.append(f'{key} pageSays.versions: the fetched page has no file history to count ({address})')
+        elif listed != said:
+            problems.append(f'{key} pageSays.versions: the file history of the fetched page lists {listed} version(s) and the record says '
+                            f'{said if "versions" in (record.get("pageSays") or {}) else "nothing of a second one"}; '
+                            f'a record gives the number where there is more than one, and whoever writes it reads what the entry of the '
+                            f'current version says ({address})')
+
     if problems:
         sys.exit('\n'.join(problems) + f'\n{len(problems)} problem(s).')
     print(f'{len(table)} files are there with the size and SHA-256 of their rows; '
           f'{checked} quoted passages are on the pages and in the records they name. '
-          f'{on_the_plates(records)} more are quoted from the plates themselves, which this does not read.')
+          f'{on_the_plates(records)} more are quoted from the plates themselves, which this does not read. '
+          f'{histories} file histories list the number of versions their records say.')
 
 
 if __name__ == '__main__':
