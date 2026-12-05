@@ -196,7 +196,8 @@ test('the row\'s button is large enough for a finger, shows where the keyboard i
 // The row's button and the name's label are new; the picture, the name and the seven tiles are
 // where they were. Held here without the build before: with the button's box taken away and the
 // picture placed as it used to be, in the row's grid itself, every box is where it is with the button.
-for (const [width, height, phone] of [[320, 700, true], [390, 844, true], [768, 900, false], [1280, 800, false], [1920, 1080, false]] as const) {
+const WIDTHS = [[320, 700, true], [390, 844, true], [768, 900, false], [1280, 800, false], [1920, 1080, false]] as const
+for (const [width, height, phone] of WIDTHS) {
   test(`at ${width}px the row's button takes no room: the picture, the name and the tiles are where they are without it`, async ({
     page, isMobile,
   }) => {
@@ -206,18 +207,21 @@ for (const [width, height, phone] of [[320, 700, true], [390, 844, true], [768, 
     for (const name of wrongGuesses(4)) await guess(page, name)
     await guessBox(page).blur()
     await atRest(page)
-    const cells = () => page.locator('ol.rows').evaluate(list => [...list.querySelectorAll('.row, img.thumb, .who, .label, .name, .tiles, app-daily-tile, app-daily-tile *')]
+    const PARTS = '.row, img.thumb, .who, .label, .name, .tiles, app-daily-tile, app-daily-tile *'
+    const cells = () => page.locator('ol.rows').evaluate((list, parts: string) => [...list.querySelectorAll(parts)]
       .map(element => {
         const { x, y, width, height } = element.getBoundingClientRect()
-        return `${element.tagName.toLowerCase()}.${element.classList[0] ?? ''} ${[x, y, width, height].map(number => Math.round(number * 100) / 100).join(' ')}`
-      }))
+        const box = [x, y, width, height].map(number => Math.round(number * 100) / 100).join(' ')
+        return `${element.tagName.toLowerCase()}.${element.classList[0] ?? ''} ${box}`
+      }), PARTS)
     const withButton = await cells()
     expect(withButton.length).toBeGreaterThan(4 * 20)
     await page.addStyleTag({ content: `
       app-daily-row .open { display: contents !important }
       app-daily-row .thumb { grid-area: thumb; align-self: center }` })
     expect(await cells()).toEqual(withButton)
-    expect(await page.evaluate(() => document.documentElement.scrollWidth), 'the page is no wider than the screen').toBeLessThanOrEqual(width)
+    const wide = await page.evaluate(() => document.documentElement.scrollWidth)
+    expect(wide, 'the page is no wider than the screen').toBeLessThanOrEqual(width)
   })
 }
 
@@ -448,7 +452,9 @@ test('the card of the same bird on two days with different answers is the same: 
   const tomorrow = await opened(second, TODAY + 1)
   expect(errors).toEqual([])
 
-  expect(today.place).toEqual({ at: today.place.at, of: today.place.at + 1, mark: birdNamed(bird).id, address: '/wingsearch/birdle', title: DAILY_TITLE })
+  expect(today.place).toEqual({
+    at: today.place.at, of: today.place.at + 1, mark: birdNamed(bird).id, address: '/wingsearch/birdle', title: DAILY_TITLE,
+  })
   expect(tomorrow.place.address).toBe(today.place.address)
   expect(tomorrow.place.title).toBe(today.place.title)
   expect(tomorrow.state).toBe(today.state)

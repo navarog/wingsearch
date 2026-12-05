@@ -73,7 +73,8 @@ for (const [width, height, phone] of [[320, 700, true], [390, 844, true], [1280,
       // The number is as large as its neighbours' and on one line; the symbols' boxes are one height.
       expect(wingspan.size, `${state}: the size of the wingspan's number`).toBe(points.size)
       expect(wingspan.lines, `${state}: "${wingspan.says}" on one line`).toBe(1)
-      expect([points.symbols, eggs.symbols], `${state}: the boxes of the feather, the egg and the wings`).toEqual([wingspan.symbols, wingspan.symbols])
+      expect([points.symbols, eggs.symbols], `${state}: the boxes of the feather, the egg and the wings`)
+        .toEqual([wingspan.symbols, wingspan.symbols])
     }
     expect((await stand(page)).wingspan.says).toMatch(/^\d{3}$/)
     await expect(rows(page)).toHaveCount(STATES.length)

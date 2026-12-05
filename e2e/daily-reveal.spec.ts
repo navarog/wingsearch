@@ -66,7 +66,8 @@ test('the reveal draws the day\'s bird as the card the list draws for it', async
     parts: element.innerHTML.replace(/ style="[^"]*"/g, '').replace(/<!--[^>]*-->/g, ''),
     text: (element as HTMLElement).innerText.replace(/\s+/g, ' ').trim(),
     painted: getComputedStyle(element.querySelector('.content-wrapper')).backgroundImage,
-    symbols: [...element.querySelectorAll('img')].map(picture => `${picture.getAttribute('src')} ${picture.complete && picture.naturalWidth > 0}`),
+    symbols: [...element.querySelectorAll('img')]
+      .map(picture => `${picture.getAttribute('src')} ${picture.complete && picture.naturalWidth > 0}`),
     // The text a card takes from the box it stands in, where it sets none of its own.
     inherits: ['color', 'font-family', 'font-size', 'font-weight', 'font-style', 'line-height', 'letter-spacing', 'text-align']
       .map(name => `${name}: ${getComputedStyle(element).getPropertyValue(name)}`),
@@ -74,7 +75,7 @@ test('the reveal draws the day\'s bird as the card the list draws for it', async
     places: [...element.querySelectorAll('*')].map(part => {
       const [frame, box] = [element.getBoundingClientRect(), part.getBoundingClientRect()]
       return {
-        part: `${part.tagName.toLowerCase()}.${part.getAttribute('class') ?? ''}${part.getAttribute('src') ? ` ${part.getAttribute('src')}` : ''}`,
+        part: [`${part.tagName.toLowerCase()}.${part.getAttribute('class') ?? ''}`, part.getAttribute('src')].filter(Boolean).join(' '),
         left: box.left - frame.left, top: box.top - frame.top, width: box.width, height: box.height,
       }
     }),
@@ -82,7 +83,7 @@ test('the reveal draws the day\'s bird as the card the list draws for it', async
   }))
   const inTheReveal = await drawn(card(page).locator('app-bird-card'))
   // What the card says: the bird's values, in the card's own words.
-  expect(inTheReveal.text).toContain(NAME.toUpperCase() === inTheReveal.text.slice(0, NAME.length).toUpperCase() ? inTheReveal.text.slice(0, NAME.length) : NAME)
+  expect(inTheReveal.text.toUpperCase()).toContain(NAME.toUpperCase())
   expect(inTheReveal.text).toContain(ANSWER['Scientific name'])
   expect(inTheReveal.text).toContain(`${ANSWER.Wingspan}cm`)
   expect(inTheReveal.painted).toContain(`/assets/cards/birds/${ANSWER.id}.webp`)
@@ -130,7 +131,9 @@ test('the reveal draws the day\'s bird as the card the list draws for it', async
 
 // How wide the card is, and that it is whole: 60% of a phone's screen and at most 250px (192px on
 // a screen 320px wide, 234px at 390px), and 280px from 700px, where it stands beside the words.
-const SIZES: [number, number, boolean, number][] = [[320, 700, true, 192], [390, 844, true, 234], [768, 900, false, 280], [1280, 800, false, 280]]
+const SIZES: [number, number, boolean, number][] = [
+  [320, 700, true, 192], [390, 844, true, 234], [768, 900, false, 280], [1280, 800, false, 280],
+]
 for (const [width, height, phone, wide] of SIZES) {
   for (const how of ['win', 'give-up'] as const) {
     test(`at ${width}px the card of a ${how} is whole, ${wide}px wide, with nothing over it and nothing under it`, async ({ page, isMobile }) => {
@@ -142,7 +145,8 @@ for (const [width, height, phone, wide] of SIZES) {
       await page.waitForLoadState('networkidle')
       await page.evaluate(() => document.fonts.ready)
 
-      expect(await page.evaluate(() => document.documentElement.scrollWidth), 'the page is no wider than the screen').toBeLessThanOrEqual(width)
+      const scrolls = await page.evaluate(() => document.documentElement.scrollWidth)
+      expect(scrolls, 'the page is no wider than the screen').toBeLessThanOrEqual(width)
       const box = await card(page).evaluate(element => {
         const { x, y, width, height } = element.getBoundingClientRect()
         return { x, y, width, height }
@@ -157,7 +161,8 @@ for (const [width, height, phone, wide] of SIZES) {
         const inside = (box: DOMRect) => box.left >= frame.left - 0.5 && box.right <= frame.right + 0.5
           && box.top >= frame.top - 0.5 && box.bottom <= frame.bottom + 0.5
         // Every part of the card that holds a text or a symbol is inside the card.
-        const out = [...element.querySelectorAll('.title-border, .grey-square, .left-column > *, .right-column > *, .power-row, .footer > *')]
+        const PARTS = '.title-border, .grey-square, .left-column > *, .right-column > *, .power-row, .footer > *'
+        const out = [...element.querySelectorAll(PARTS)]
           .filter(part => part.getBoundingClientRect().width && !inside(part.getBoundingClientRect()))
           .map(part => `${part.className} reaches out of the card`)
         // A text that does not fit its own box.
@@ -172,7 +177,8 @@ for (const [width, height, phone, wide] of SIZES) {
           const [x, y] = [now.left + now.width * column / 6, now.top + now.height * line / 8]
           if (y < 0 || y >= innerHeight) continue
           const hit = document.elementFromPoint(x, y)
-          if (!hit || !element.contains(hit)) covered.push(`${Math.round(x)},${Math.round(y)}: ${hit?.tagName.toLowerCase()}.${hit?.className}`)
+          if (!hit || !element.contains(hit))
+            covered.push(`${Math.round(x)},${Math.round(y)}: ${hit?.tagName.toLowerCase()}.${hit?.className}`)
         }
         // And the card is over nothing: no other part of the reveal shares a pixel with it.
         const under = [...element.closest('.reveal').querySelectorAll('.result, .about > *')].filter(part => {
@@ -219,7 +225,8 @@ test('nothing of the card is on the page or asked for before the game is over', 
   await guess(page, NAME)
   await expect(card(page).locator('app-bird-card .title')).toHaveText(NAME)
   await page.waitForLoadState('networkidle')
-  expect(guard.requests.slice(before).filter(url => ofTheBird.test(url)).length, 'requests for the bird\'s picture at the end').toBeGreaterThan(0)
+  const atTheEnd = guard.requests.slice(before).filter(url => ofTheBird.test(url))
+  expect(atTheEnd.length, 'requests for the bird\'s picture at the end').toBeGreaterThan(0)
 })
 
 // The reveal takes the guess box's place, and the card has its room from the first moment: its
