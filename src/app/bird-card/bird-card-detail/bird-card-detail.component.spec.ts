@@ -26,10 +26,11 @@ describe('BirdCardDetailComponent', () => {
   let http: HttpTestingController
   let closed: jasmine.Spy
   // What MAT_DIALOG_DATA hands the component; `open` fills it in before creating one.
-  const data: { card: BirdCard } = { card: null }
+  const data: { card: BirdCard, fromQuestion?: boolean } = { card: null }
 
-  const open = (card: BirdCard, phone = false): HTMLElement => {
+  const open = (card: BirdCard, phone = false, fromQuestion?: boolean): HTMLElement => {
     data.card = card
+    data.fromQuestion = fromQuestion
     fixture = TestBed.createComponent(BirdCardDetailComponent)
     fixture.detectChanges()
     if (phone) {
@@ -120,6 +121,33 @@ describe('BirdCardDetailComponent', () => {
     fixture.detectChanges()
 
     expect(fixture.nativeElement.querySelector('.fan-art-flavor')).not.toBeNull()
+  })
+
+  // The bar is left unrendered here, so what it is told is read from its element.
+  describe('the way back in the bar', () => {
+    const told = (el: HTMLElement) => (el.querySelector('app-card-page-bar') as HTMLElement & { fromQuestion: boolean }).fromQuestion
+
+    it('is told that the card was opened from a rules question, and still after the page has moved to the next card', () => {
+      const el = open(byName('Bronzed Cowbird'), false, true)
+      expect(told(el)).toBe(true)
+
+      // A ruling's link on the page leads to another bird: `DisplayComponent` hands the open page the card.
+      fixture.componentInstance.showCard(byName('Brown-Headed Cowbird'))
+      fixture.detectChanges()
+      expect(el.querySelector('h1').textContent).toBe('Brown-Headed Cowbird')
+      expect(told(el)).toBe(true)
+    })
+
+    it('is told nothing of a question for a card that was opened from the list, before and after the next card', () => {
+      const el = open(byName('Bronzed Cowbird'), false, false)
+      expect(told(el)).toBe(false)
+      fixture.componentInstance.showCard(byName('Brown-Headed Cowbird'))
+      fixture.detectChanges()
+      expect(told(el)).toBe(false)
+
+      // And for a page that is told nothing at all.
+      expect(told(open(byName('Bronzed Cowbird')))).toBe(false)
+    })
   })
 
   it('translates its labels through the Other sheet', () => {
