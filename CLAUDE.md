@@ -1990,7 +1990,13 @@ Three birds have it (Wrybill, Peregrine Falcon, Acorn Woodpecker); every other c
   and shown with the rest.
   Nothing in the part's stylesheets may set `visibility`, or a part of it would be drawn through that.
   When its file arrives after the page is shown, the part comes in at the end of the sheet.
-  That is the order for a card opened from the list: in each of 30 such openings in the test browser the file came 0.1 to 0.3 s after the page's first frame, and the page was shown by then.
+  Which of the two a visitor gets is a matter of how fast the file is.
+  A card opened from the list is held back as well,
+  for three frames at the least in the test browser,
+  and with a local server that was time enough for the part's file:
+  in each of 60 openings of the three birds from the list the part was in the page by the frame that showed the page (in 58 some frames before it, in 2 in that very frame),
+  so the part was shown with the page.
+  With the answer to the request for its file held for a second, the part came after the page in each of 30 more, by 4 to 60 frames.
   Its place is not held, as the species links' is: how tall the part is, is in the file, and it is some thousands of pixels.
   It is the last part of the sheet, so nothing moves for it: the sheet ends later, and nothing else changes.
   Below 1200px, with the historical plates chosen, the plate's credit also gets its room at that moment (next point), which is empty paper under the credit's lines.
@@ -2010,7 +2016,8 @@ Three birds have it (Wrybill, Peregrine Falcon, Acorn Woodpecker); every other c
   `test/bird-side.test.mjs` holds each to the page's value: when the page's soft brown was made a shade darker, the part kept the old one until the test was there.
   The faintest text of the part is that brown on the sheet's paper, 5.05 to 1.
 - **Under a plate, the room of the plate's credit is held.**
-  With the historical plates chosen, a bird's plate stands above the part below 1200px, and its credit arrives with a file that is fetched after the page is drawn (see "A bird's page").
+  With the historical plates chosen, a bird's plate stands above the part below 1200px, and its credit arrives after the page is drawn (see "A bird's page").
+  It waits for two files, the credits and the plates' boxes, and is drawn in one step once both are here, whichever comes last.
   The part moved down as far as the credit is tall when it came.
   So on a sheet that has the part (`.sheet:has(> .bird-side)`) the page holds the credit's room below 1200px as well: the room of the plate's narrowest column, the 270px one, at every width.
   That is enough for every credit, because below 1200px a credit is nowhere narrower than 288px and the same words in a wider box take no more lines.
@@ -2020,8 +2027,8 @@ Three birds have it (Wrybill, Peregrine Falcon, Acorn Woodpecker); every other c
   It is one rule: no hummingbird has the part, and one that had would get the bird's room on its page, which is more than a hummingbird's credit needs.
   A second rule for that page was there and took the stylesheet over the size at which the build warns about a component's styles.
   Under a shorter credit the rest of the room is empty paper above the part.
-  While the file of credits is still to come the whole room is empty.
-  When the file cannot be fetched the plate's place is given up, as on every page, and the part moves up by the plate's height and the room.
+  While either file is still to come the whole room is empty.
+  When either cannot be fetched the plate's place is given up, as on every page, and the part moves up by the plate's height and the room.
   `e2e/bird-side.spec.ts` holds the credit back,
   lets it go and requires every part of the sheet to begin where it began:
   at the widths of each layout in English,
