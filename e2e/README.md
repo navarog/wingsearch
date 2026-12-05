@@ -346,10 +346,15 @@ at 320,
 768,
 1280 and 1920px wide,
 and Reset follows the promo packs with no room between them;
+at every fourth width from 320 to 460px,
+where the foot of the panel is a row that wraps,
+Reset stands at the right end of its line and takes a press at its middle,
+with nothing typed and with the "Bird display" field in the row,
+which keeps its 144px;
 Tab from the Expansions list goes to Reset (with the search text `images`, to the "Bird display" select and then to Reset);
 a link that asks for the filter opens as the same list as without it,
 and its address is put right where it stands,
-with no new entry in the history (the filter alone is the plain address);
+with no new entry in the history (the filter alone is the plain address for the test's visitor, who has every set);
 the rest of a long link is kept (the text, the sets, a slider, a nest, the language) and nothing of it is stored;
 a card's link opens the card,
 and closing it shows the list without the filter;

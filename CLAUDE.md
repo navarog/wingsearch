@@ -368,6 +368,8 @@ the open panel has no switch,
 no room for one,
 no Tab stop and no word of it,
 at five widths;
+Reset ends its line at every width up to 460px,
+with the "Bird display" field in the row too;
 a link,
 a card's link,
 Back and Forward and the typed words `fan art` each narrow nothing,
@@ -2844,11 +2846,21 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     From 461px the open panel is 42px shorter and Reset stands 42px further up;
     the nest symbols and the four sliders share the left-hand column's height,
     so each slider stands 10.5px closer to what is above it.
-    Up to 460px the right-hand column is a row that wraps.
-    At 390px Reset goes up beside the promo packs (the panel is 35px shorter, and the packs stand 2.5px lower, in the middle of a line that is now as tall as Reset).
-    At 375px and narrower Reset does not fit beside the packs and keeps the line it shared with the switch,
-    at its right end (`margin-left: auto`; alone on a line of that row it would stand at the left, where it never was),
-    so nothing moves there and the switch's place is empty.
+    Up to 460px the right-hand column is a row that wraps, and Reset goes up beside the promo packs wherever it fits there.
+    It fits from 379 to 435px, so at 390px, and from 452 to 460px: the panel is 35px shorter, and the packs stand 2.5px lower, in the middle of a line that is now as tall as Reset.
+    It does not fit up to 378px, or from 436 to 451px, where the Expansions list and the packs share one line.
+    There Reset keeps the line it shared with the switch, at its right end, so nothing moves and the switch's place is empty.
+    `margin-left: auto` keeps it at the right end of whichever line it is on, because a lone item of that row stands at the left.
+    Reset stood there at some widths while the switch was drawn:
+    from 454 to 460px,
+    alone under the line of the packs and the switch,
+    and with `images` typed up to 417px,
+    alone under the switch and the "Bird display" field.
+    At those widths it now ends its line like everywhere else, which at 454 to 460px is 307 to 313px further right.
+    The widths were read in the test browser at every pixel from 320 to 470px and follow the fonts;
+    `e2e/fan-art-filter.spec.ts` holds the rule,
+    Reset at the right end of its line up to 460px,
+    and not the widths.
   - **What the flag does not hide**:
     the card data's three columns and `fan-art.ts`,
     the strings and their rows in the language files and the workbooks,
@@ -2902,8 +2914,9 @@ the second in the room of the field's empty hint line,
 so the field's box in the row is as tall as with a short name and nothing beside or under it moves.
 That rule is the field's only beside the Fan Art toggle (`.fan-art-wrapper + .assetPack-wrapper`):
 while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px on every screen,
-with the name on one line,
-and shares its line with Reset.
+with the name on one line.
+Up to 451px it starts the line that Reset ends.
+From 452 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 5px taller than with the toggle drawn.
 `e2e/plates.spec.ts` holds each pack's name,
 in every language that has one,
 to being whole at 1280,

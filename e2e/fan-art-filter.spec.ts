@@ -99,6 +99,49 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     })
   }
 
+  // Up to 460px the foot of the panel is a row that wraps, and what shares a line changes with the width:
+  // Reset beside the promo packs, or under them where it does not fit there, and the "Bird display" field
+  // before it when `images` is typed. A lone item of that row stands at the left, where Reset stood on some
+  // of these widths while the switch was drawn. Without the switch it ends its line on all of them.
+  test('keeps Reset at the right end of its line at every width up to 460px', async ({ page, isMobile }) => {
+    test.skip(!isMobile, 'a phone\'s widths in the phone project')
+    // 36 widths, twice: more than the usual time on a busy machine.
+    test.setTimeout(120_000)
+    await page.setViewportSize({ width: 320, height: 844 })
+    await page.goto('./')
+    await expect(tiles(page)).toHaveCount(18)
+    await openFilters(page)
+    await expect(reset(page)).toHaveCount(1)
+    const field = page.locator('.assetPack-wrapper')
+
+    for (const typed of ['', 'images']) {
+      await searchBox(page).fill(typed)
+      await expect(field).toHaveCount(typed ? 1 : 0)
+      for (let width = 320; width <= 460; width += 4) {
+        const at = `at ${width}px${typed ? ' with the "Bird display" field' : ''}`
+        await page.setViewportSize({ width, height: 844 })
+        const row = await reset(page).evaluate(button => {
+          button.scrollIntoView({ block: 'center', behavior: 'instant' })
+          const { left, right, top, bottom } = button.getBoundingClientRect()
+          return {
+            fromEdge: button.closest('mat-expansion-panel').getBoundingClientRect().right - right,
+            // What a press at its middle would land on.
+            pressed: button.contains(document.elementFromPoint((left + right) / 2, (top + bottom) / 2)),
+            pageWidth: document.documentElement.scrollWidth,
+            field: document.querySelector('.assetPack-wrapper')?.getBoundingClientRect().width,
+          }
+        })
+        expect(row.fromEdge, `from Reset to the panel's right edge ${at}`).toBeGreaterThanOrEqual(20)
+        expect(row.fromEdge, `from Reset to the panel's right edge ${at}`).toBeLessThanOrEqual(30)
+        expect(row.pressed, `a press at the middle of Reset lands on it ${at}`).toBe(true)
+        expect(row.pageWidth, `the page's width ${at}`).toBeLessThanOrEqual(width)
+        // The field keeps its width whatever it stands beside: it does not grow into an empty line.
+        if (typed)
+          expect(row.field, `the "Bird display" field's width ${at}`).toBeCloseTo(144, 0)
+      }
+    }
+  })
+
   test('leaves Tab from the Expansions list to go to Reset', async ({ page }) => {
     await page.goto('./')
     await expect(tiles(page)).toHaveCount(18)
