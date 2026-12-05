@@ -1,7 +1,7 @@
 import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, birdCount, openFilters } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
-import { Shift, watchThePage } from './page-watch'
+import { watchThePage } from './page-watch'
 
 // The historical plates in the real build (src/app/plates/, src/app/page-plate/, scripts/plates/):
 // one more option of the "Bird display" select, which the filter panel shows only while the search
@@ -932,21 +932,6 @@ test('on a phone the page\'s plate is put in when its place comes into view, and
 // has a column of its own (from 1200px) the room of its credit is too: that column is often the
 // tallest of the three, and without the room the bonus cards and the rulings under it moved down
 // when the credit came. Below 1200px the plate is the last part of the page, and nothing is under it.
-//
-// What is held here is what the credit moves, so the list of layout shifts the page keeps
-// (page-watch.ts) is emptied just before the credit is let through: what moves while the page
-// itself loads is not this test's matter. It used to read every shift since the page's first byte,
-// and while a page was still put together in sight it failed now and then on the card's own
-// symbols taking their place. A page now shows what it holds once its symbols and fonts are here;
-// the pictures and the fonts are waited for here as well, so that nothing of the page's own
-// arrives between the emptying and the reading.
-//
-// So no browser test holds what moves while a page that has a plate loads. card-page.spec.ts
-// ("nothing in a card's page moves while its pictures, its fonts and its links arrive") holds the
-// load of a page without one: it opens its pages with nothing chosen. That the plate's place is
-// given at once, with the page, is held by two specs outside the browser tests, of PagePlates
-// (src/app/plates/plates.spec.ts) and of the page (bird-card-detail.component.spec.ts); a
-// stylesheet that gave the place its height late would pass them and this test.
 for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800], [1424, 900], [1920, 1080]]) {
   test(`nothing in a card's page moves when the credit of its plate arrives after the page is drawn, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {
@@ -954,7 +939,6 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
       await page.setViewportSize({ width, height })
       await withPlates(context, baseURL)
       await page.addInitScript(watchThePage)
-      const shiftsSince = () => page.evaluate(() => (window as unknown as { shiftsSince: () => Shift[] }).shiftsSince())
       let arrive = () => {}
       await page.route(CREDITS, async route => {
         await new Promise<void>(done => arrive = done)
@@ -984,22 +968,17 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
         await expect(pagePlate(dialog).locator('.frame')).toHaveCount(1)
         await expect(credit(dialog)).toBeEmpty()
         await expect(pagePlate(dialog).locator('img')).toHaveCount(0)
-        // Every picture the page has asked for is there, and so are the fonts.
-        const arrived = (pictures: HTMLImageElement[]) => pictures.every(picture => picture.complete)
-        await expect.poll(() => dialog.locator('img').evaluateAll(arrived), `the pictures of card ${id}'s page have arrived`).toBe(true)
         await page.evaluate(() => document.fonts.ready)
         await twoFrames()
         const before = await parts()
-        // Until here the page was loading. From here on, whatever moves is moved by the credit.
-        await shiftsSince()
 
         arrive()
         await expect(credit(dialog).locator('.credit')).not.toBeEmpty()
         await twoFrames()
         const after = await parts()
         expect(after, `card ${id}: where the parts of the page are once the credit is there`).toEqual(before)
-        expect((await shiftsSince()).filter(shift => shift.inPage),
-          `layout shifts inside the page of card ${id} since the credit was let through`).toEqual([])
+        const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts)
+        expect(shifts.filter(shift => shift.inPage), `layout shifts inside the page of card ${id}`).toEqual([])
       }
     })
 }

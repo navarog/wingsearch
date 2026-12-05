@@ -13,8 +13,6 @@ export type Frame = { after: number, shown: boolean, pictures: number, fonts: bo
  * Runs in the page before anything of it does (`page.addInitScript(watchThePage)`). It writes down
  * every layout shift the browser reports, as `window.shifts`, and, frame by frame from when a card's
  * page is in the document, whether the page shows what it holds, as `window.frames`.
- * `window.shiftsSince()` hands over the shifts since it was last asked and leaves the list empty,
- * for a test of what one thing moves.
  *
  * A shift is the page's when what moved is inside the page. What moved can be gone by the time the
  * browser hands its report over, and then it cannot be placed: the plain summary a card's address is
@@ -51,8 +49,8 @@ export const watchThePage = () => {
     requestAnimationFrame(look)
   })
   watcher.observe(document, { childList: true, subtree: true })
-  const note = (entries: PerformanceEntry[]) => {
-    for (const entry of entries as LayoutShift[]) {
+  new PerformanceObserver(list => {
+    for (const entry of list.getEntries() as LayoutShift[]) {
       if (entry.hadRecentInput) continue
       for (const source of entry.sources || []) {
         const node = source.node instanceof Element ? source.node : source.node?.parentElement
@@ -66,13 +64,5 @@ export const watchThePage = () => {
         })
       }
     }
-  }
-  const observer = new PerformanceObserver(list => note(list.getEntries()))
-  observer.observe({ type: 'layout-shift', buffered: true })
-  // The shifts since the last time this was asked, those the browser has not handed over yet
-  // included, and the list is empty again.
-  Object.assign(window, { shiftsSince: () => {
-    note(observer.takeRecords())
-    return shifts.splice(0)
-  } })
+  }).observe({ type: 'layout-shift', buffered: true })
 }

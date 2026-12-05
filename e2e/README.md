@@ -447,19 +447,12 @@ With the file of credits held back instead,
 the page must hold the plate's place with no picture in it,
 and when the credit arrives nothing in the page may move:
 the parts of the sheet are measured before and after,
-and from the moment the credit is let through the browser must report no layout shift inside the page,
+and the browser's own layout-shift entries must be none,
 at 390,
 900,
 1200,
 1280,
 1424 and 1920px.
-What moves while the page itself loads is not this test's matter: it waits for the page's pictures and fonts and empties the browser's list of shifts just before it lets the credit through.
-So no browser test holds what moves while a page that has a plate loads.
-[card-page.spec.ts](card-page.spec.ts) holds the load of a page without one, because it opens its pages with nothing chosen.
-That the plate's place is given at once,
-with the page,
-is held by two specs outside the browser tests (`src/app/plates/plates.spec.ts` and `bird-card-detail.component.spec.ts`);
-a stylesheet that gave the place its height late would pass them and this test.
 From 1200px the plate has a column of its own and the page holds the room of the longest credit there,
 so the longest credits are opened in every language that has words for them,
 in a column 270px and 320px wide,
