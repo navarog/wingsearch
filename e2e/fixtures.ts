@@ -3,7 +3,16 @@ import { test as base, expect, Page, Request } from '@playwright/test'
 // Every site ships a Google Analytics tag with the real property id, and a local build would
 // send real hits. Every context blocks these hosts, and every test fails if a request to one
 // of them got through.
+//
+// The count without cookies (src/app/count.service.ts) is not on this list, and is no exception to
+// the guard below either: the site sends it under its published name alone, so a build served
+// here never asks the counter for anything, and a test in which it did would fail as for any
+// other host. The tests of the count show the build under that name and answer the counter with
+// a stand-in (count-stand-in.ts, count.spec.ts).
 export const ANALYTICS = /google-analytics\.com|googletagmanager\.com|analytics\.google\.com/
+
+/** Every host of the counter's: the tests' stand-ins for it, the real ones, and the host its own script is served from. */
+export const COUNTER = /^https?:\/\/(?:[a-z0-9-]+\.)*(?:count\.invalid|goatcounter\.com|zgo\.at)(?::\d+)?(?:\/|$)/
 
 export interface SiteGuard {
   /** Requests to the analytics hosts that the browser attempted and the block stopped. */
@@ -31,10 +40,10 @@ const fetched = (url: string) => /^(https?|wss?):/.test(url)
  * site's own files that failed or came back 4xx/5xx; a request to an analytics host that
  * was not blocked; a request to any other host at all.
  *
- * The site serves everything it shows, its fonts included, so the only requests that may leave
- * it are the analytics tag's after a visitor accepts. Every request to another host is refused
- * here: nothing a test does reaches Google Fonts or any other server, and a page that asks one
- * fails its test.
+ * The site serves everything it shows, its fonts included. The requests that may leave it are
+ * the analytics tag's after a visitor accepts, and, from the published site alone, the count
+ * without cookies. Every request to another host is refused here: nothing a test does reaches
+ * Google Fonts, the counter or any other server, and a page that asks one fails its test.
  */
 export const test = base.extend<{ guard: SiteGuard }>({
   guard: [async ({ context, page, baseURL }, use) => {
@@ -87,7 +96,7 @@ export const test = base.extend<{ guard: SiteGuard }>({
     await use(guard)
 
     expect(leaked, 'requests to another host that were not blocked').toEqual([])
-    expect(otherHosts, 'requests to a host that is neither the site nor its analytics').toEqual([])
+    expect(otherHosts, 'requests to a host that is neither the site nor Google Analytics (the counter\'s host among them)').toEqual([])
     expect(problems, 'errors while the page was open').toEqual([])
   }, { auto: true }],
 })

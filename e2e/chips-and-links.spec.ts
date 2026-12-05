@@ -38,7 +38,7 @@ const SENTENCES = [NOTHING, ONE, SIX, NOT_USED, SIXTEEN]
 /** The sentences whose row fits the room under the closed panel, and which list cards. */
 const FIT = [ONE, SIX, NOT_USED]
 
-const banner = (page: Page) => page.getByRole('region', { name: 'May we count your visit?' })
+const banner = (page: Page) => page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
 const chips = (page: Page) => page.locator('app-understood .understood-chip')
 const notes = (page: Page) => page.locator('app-understood .understood-note')
 

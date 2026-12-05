@@ -1,0 +1,192 @@
+import { Browser, BrowserContext, BrowserContextOptions, Page, Route } from '@playwright/test'
+import { STAND_IN, TAG, device } from './analytics-stand-in'
+import { ANALYTICS, COUNTER, expect } from './fixtures'
+
+// A stand-in for the counter (GoatCounter), for the tests of the count without cookies.
+//
+// The site counts only under its published name, so these tests show the build under that name:
+// the browser asks for https://navarog.github.io/wingsearch/…, and every such request is answered
+// here from the local server that serves the build. The live site is never asked. Requests to a
+// count address are answered here too, and written down with everything they carry; a request to
+// any other host is refused and listed. No request of a test leaves the machine.
+//
+// The page is handed stand-in count addresses in place of the two lines of the build
+// (`<meta name="count-visits">` and `<meta name="count-views">` in src/index.html), so that a test
+// can have the views address set, which the build ships empty. A test of the build as it ships
+// asks for the lines to be left alone (`asBuilt`): the real visits address is then in the page,
+// and the request to it ends here like any other.
+
+/** The published site. */
+export const LIVE_ORIGIN = 'https://navarog.github.io'
+export const LIVE = `${LIVE_ORIGIN}/wingsearch/`
+
+/** Stand-ins for the two count addresses. `.invalid` is a name no server can have. */
+export const VISITS = 'https://visits.count.invalid/count'
+export const VIEWS = 'https://views.count.invalid/count'
+/** The addresses of the real counter: the one the build ships, and the one its views line is for. */
+export const SHIPPED_VISITS = 'https://navarog-wingsearch.goatcounter.com/count'
+export const SHIPPED_VIEWS = 'https://navarog.goatcounter.com/count'
+
+export { COUNTER }
+
+/** A cookie the stand-in counter tries to set with every answer. A browser that kept it would show it. */
+export const COUNTER_COOKIE = 'counter-stand-in'
+
+export interface Count {
+  /** The address without its query: where the request went. */
+  to: string
+  url: string
+  method: string
+  /** The query, by name. */
+  fields: Record<string, string>
+  /** Every header the browser sent, names in small letters. */
+  headers: Record<string, string>
+  body: string | null
+  /** The service worker made the request (it passes on what the page asks for). */
+  fromWorker: boolean
+}
+
+export interface Counted {
+  page: Page
+  context: BrowserContext
+  /** Every request to a host of the counter's, in order. */
+  counts: Count[]
+  /** Every request to one of Google's hosts, and the hits Google's stand-in tag sent. */
+  google: string[]
+  hits: URLSearchParams[]
+  /** Requests to any other host. They are refused. */
+  others: string[]
+  /** Uncaught errors in the page, and what it wrote to the console as an error. */
+  errors: string[]
+  consoleErrors: string[]
+  /** What was counted, as `address field=value …` for each request. */
+  said(): string[]
+  /** The same without the mark of an automated browser, which every request of a test carries. */
+  plain(): string[]
+}
+
+export interface Visit {
+  /** The stored answer to the cookie question, if any. */
+  consent?: 'granted' | 'denied'
+  /** The views address the page is handed. Empty, as the build ships it, unless a test sets it. */
+  views?: string
+  /** The visits address the page is handed. */
+  visits?: string
+  /** Leave the two lines of the build as they are: the real visits address, and no views address. */
+  asBuilt?: boolean
+  /** The address the build is shown under. The published one unless a test says otherwise. */
+  shownAt?: string
+  /** What the counter does with a request: answer it (200), refuse it, answer with an error, or never answer. */
+  counter?: 'answers' | 'refuses' | 'errors' | 'hangs' | 'too-many'
+  /** Pages of other sites, by address: what the browser gets when it asks for one. */
+  pages?: Record<string, string>
+  /** Let the site's service worker register. */
+  worker?: boolean
+  more?: BrowserContextOptions
+}
+
+const line = (name: string, address: string) => `<meta name="${name}" content="${address}">`
+
+/** The page's two count lines, replaced. Throws when the page has none: the build changed. */
+export function withAddresses(html: string, visits: string, views: string): string {
+  let found = 0
+  const out = html
+    .replace(/<meta name="count-visits"[^>]*>/, () => { found++; return line('count-visits', visits) })
+    .replace(/<meta name="count-views"[^>]*>/, () => { found++; return line('count-views', views) })
+  if (found !== 2) throw new Error('the page does not have the two lines that hold the count addresses')
+  return out
+}
+
+/**
+ * A visitor in a browser of their own that sees the build under the published name (or `shownAt`),
+ * with the counter and Google answered here. `local` is the address the build is really served at.
+ */
+export async function counted(browser: Browser, local: string, visit: Visit = {}): Promise<Counted> {
+  const { consent, views = '', visits = VISITS, asBuilt = false, shownAt = LIVE, counter = 'answers', pages = {}, worker = false,
+    more = {} } = visit
+  const shown = new URL(shownAt)
+  const served = new URL(local)
+  const context = await browser.newContext({ ...device(), serviceWorkers: worker ? 'allow' : 'block', ...more, baseURL: shownAt })
+  const told: Counted = {
+    page: null, context, counts: [], google: [], hits: [], others: [], errors: [], consoleErrors: [],
+    said: () => told.counts.map(({ to, fields }) => [to, ...Object.entries(fields).map(([name, value]) => `${name}=${value}`)].join(' ')),
+    plain: () => told.said().map(count => count.replace(/ b=153$/, '')),
+  }
+  if (consent) await context.addCookies([{ name: 'consent', value: consent, url: shownAt }])
+
+  const count = async (route: Route) => {
+    const request = route.request()
+    const url = new URL(request.url())
+    told.counts.push({
+      to: url.origin + url.pathname, url: request.url(), method: request.method(),
+      fields: Object.fromEntries(url.searchParams), headers: await request.allHeaders(), body: request.postData(),
+      fromWorker: !!request.serviceWorker(),
+    })
+    if (counter === 'refuses') return route.abort('connectionrefused')
+    if (counter === 'errors') return route.fulfill({ status: 500, body: '' })
+    if (counter === 'too-many') return route.fulfill({ status: 429, headers: { 'Retry-After': '1' }, body: '' })
+    if (counter === 'hangs') return
+    // As the counter answers, and with a cookie of the stand-in's own: no cookie may come of it.
+    return route.fulfill({
+      status: 200, body: '',
+      headers: { 'Set-Cookie': `${COUNTER_COOKIE}=1; Path=/; Max-Age=3600; Secure; SameSite=None`, 'Access-Control-Allow-Origin': '*' },
+    })
+  }
+
+  await context.route(() => true, async route => {
+    const address = route.request().url()
+    if (!/^(https?|wss?):/.test(address)) return route.fallback()
+    const url = new URL(address)
+    if (COUNTER.test(address)) return count(route)
+    if (ANALYTICS.test(address)) {
+      told.google.push(address)
+      if (address === TAG) return route.fulfill({ contentType: 'text/javascript', body: STAND_IN })
+      if (address.startsWith('https://www.google-analytics.com/g/collect?')) {
+        told.hits.push(url.searchParams)
+        return route.fulfill({ status: 204, body: '' })
+      }
+      return route.abort('blockedbyclient')
+    }
+    const made = pages[url.origin + url.pathname]
+    if (made !== undefined) return route.fulfill({ contentType: 'text/html; charset=utf-8', body: made })
+    // The site's own files, from the local server that serves the build.
+    if (url.origin === shown.origin && url.pathname.startsWith(shown.pathname.replace(/\/$/, ''))) {
+      const response = await route.fetch({ url: served.origin + url.pathname + url.search, maxRedirects: 0 })
+      const html = !asBuilt && (response.headers()['content-type'] || '').startsWith('text/html')
+      return route.fulfill({ response, ...(html ? { body: withAddresses(await response.text(), visits, views) } : {}) })
+    }
+    told.others.push(address)
+    return route.abort('blockedbyclient')
+  })
+
+  told.page = await context.newPage()
+  told.page.on('pageerror', error => told.errors.push(error.message))
+  told.page.on('console', message => {
+    if (message.type() === 'error') told.consoleErrors.push(message.text())
+  })
+  return told
+}
+
+/** The end of a visit: nothing went wrong in the page, and it asked no host but the site, the counter and Google. */
+export async function leave(told: Counted) {
+  expect(told.errors, 'uncaught errors in the page').toEqual([])
+  expect(told.others, 'requests to a host that is neither the site, the counter nor Google').toEqual([])
+  await told.context.close()
+}
+
+/** What a browser keeps for a site, by name: every cookie of every host, and every store a page can write. */
+export async function kept(told: Counted) {
+  const cookies = (await told.context.cookies()).map(cookie => `${cookie.name}=${cookie.value} (${cookie.domain}${cookie.path})`).sort()
+  const stores = await told.page.evaluate(async () => ({
+    documentCookie: document.cookie,
+    localStorage: Object.keys(localStorage).sort(),
+    sessionStorage: Object.keys(sessionStorage).sort(),
+    indexedDB: (await indexedDB.databases()).map(database => database.name).sort(),
+    caches: (await caches.keys()).sort(),
+    workers: (await navigator.serviceWorker.getRegistrations()).map(registration => registration.scope).sort(),
+  }))
+  return { cookies, ...stores }
+}
+
+/** What a visitor who has kept nothing has: no cookie on any host and nothing in any store. */
+export const NOTHING = { cookies: [], documentCookie: '', localStorage: [], sessionStorage: [], indexedDB: [], caches: [], workers: [] }

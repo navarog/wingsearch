@@ -12,7 +12,7 @@ const OSPREY = { id: 182, name: 'Osprey' }
 const AVOCET = { id: 3, name: 'American Avocet' }
 
 const dialog = (page: Page) => page.getByRole('dialog')
-const banner = (page: Page) => page.getByRole('region', { name: 'May we count your visit?' })
+const banner = (page: Page) => page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
 
 /** The address without the site's own start: `?nest=bowl`, `card/182?nest=bowl`, or nothing. */
 const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')

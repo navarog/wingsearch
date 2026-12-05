@@ -472,7 +472,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      const question = page.getByRole('region', { name: 'May we count your visit?' })
+      const question = page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
       await expect(question).toBeVisible()
       // Nothing is kept before the question is answered, so the plates are chosen the way a visitor chooses them.
       await searchBox(page).fill('images')

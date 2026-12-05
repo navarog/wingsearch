@@ -31,6 +31,13 @@ The site can show a plate from an old bird book in place of the silhouette, and 
 ## Fonts
 The site uses open fonts. [Cardenio Modern](http://nilscordes.com/?page_id=564&lang=en) by Nils Cordes (CC BY 4.0), [Amatic SC](https://github.com/googlefonts/AmaticSC) by Vernon Adams, Ben Nathan and Thomas Jockin (SIL Open Font License 1.1), [Yellowtail](https://github.com/google/fonts/tree/main/apache/yellowtail) by Astigmatic (Apache License 2.0), [Jost](https://indestructibletype.com/Jost.html) by Owen Earl, [Open Sans](https://github.com/googlefonts/opensans) by Steve Matteson and [Pangolin](https://github.com/googlefonts/pangolin) by Kevin Burke (SIL Open Font License 1.1, all three) and [Material Icons](https://github.com/google/material-design-icons) by Google (Apache License 2.0) are in [src/assets/fonts](src/assets/fonts/README.md), with their licences. The site serves all of them itself: no page asks another host for a font.
 
+## What the site counts
+Every visit to the published site is counted without cookies by GoatCounter, for every visitor. When a page is first seen the site sends one small request: the path `/` and, for a visitor who came from another site, that site's host name. The counter also sees what any server sees of a request: the internet address, from which it takes the country, and the browser's name. Nothing of the address is sent (no search, no filter, no card and no rules question), no title, no cookie and no referrer header; the site keeps nothing in the browser for the count and loads no script of the counter's. The cookie question says so, and so does a line in the footer. A local build, or a copy under another name, sends nothing.
+
+Google Analytics is separate, and is asked about: nothing is requested from Google unless a visitor accepts.
+
+The count's two addresses are two lines of [src/index.html](src/index.html). Emptying `count-visits` switches the whole count off, and the pages then say nothing about it. `count-views` is empty: the site can also count the kind of page that is opened (the list, a card, the rules question page, Birdle) and each game of Birdle started and finished, and its pages say so once that line holds an address. That part is built and not switched on.
+
 ## License
 This project is licensed under the terms of the [GNU GPLv3  license](LICENSE.md).
 

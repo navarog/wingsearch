@@ -1,4 +1,5 @@
 import { Page } from '@playwright/test'
+import { LIVE, LIVE_ORIGIN, SHIPPED_VISITS, counted, leave } from './count-stand-in'
 import { test, expect, tiles, openFilters } from './fixtures'
 
 // The site serves its own fonts (src/_fonts.scss). Jost, Open Sans, Pangolin and Material Icons
@@ -10,10 +11,15 @@ import { test, expect, tiles, openFilters } from './fixtures'
 // The guard in fixtures.ts refuses and reports a request to another host in every test. These
 // tests look at the first visit itself and at the fonts: that the text really is drawn in each
 // family, from a file the site served.
+//
+// One request does leave the published site on a first visit, and says so on the page: the count
+// of the visit, to the counter (src/app/count.service.ts). The first test shows the build under
+// the published name for that, with the counter answered by a stand-in, and holds the first visit
+// to that one request: no script, no font and no picture of the counter's or of anybody else's.
 
 const FAMILIES = ['Jost', 'Open Sans', 'Pangolin', 'Material Icons']
 
-const banner = (page: Page) => page.getByRole('region', { name: 'May we count your visit?' })
+const banner = (page: Page) => page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
 
 /** Waits until nothing is still arriving: the fonts the text on the page needs, then the network. */
 async function settled(page: Page) {
@@ -83,8 +89,13 @@ async function drawnFonts(page: Page): Promise<Record<string, { web: number, sys
   return drawn
 }
 
-test('a first visit asks no other host for anything while the cookie banner waits', async ({ page, guard, baseURL }) => {
-  const site = new URL(baseURL).origin
+test('a first visit asks no other host for anything while the cookie banner waits, but the counter for the count of the visit', async ({ browser, baseURL }) => {
+  const told = await counted(browser, baseURL, { asBuilt: true })
+  const { page } = told
+  const requests: string[] = []
+  told.context.on('request', request => {
+    if (/^(https?|wss?):/.test(request.url())) requests.push(request.url())
+  })
   await page.goto('./')
   await expect(banner(page)).toBeVisible()
   await expect(tiles(page)).toHaveCount(18)
@@ -100,11 +111,36 @@ test('a first visit asks no other host for anything while the cookie banner wait
   await expect(page.locator('app-consent')).toBeVisible()
   await settled(page)
 
-  const hosts = [...new Set(guard.requests.map(url => new URL(url).origin))]
-  test.info().annotations.push({ type: 'requests', description: `${guard.requests.length} requests, to ${hosts.join(', ')}` })
+  const hosts = [...new Set(requests.map(url => new URL(url).origin))]
+  test.info().annotations.push({ type: 'requests', description: `${requests.length} requests, to ${hosts.join(', ')}` })
   // It did ask for things: the page, its scripts and styles, the card data and art, the fonts.
+  expect(requests.length).toBeGreaterThan(40)
+  expect(requests.filter(url => /\.(woff2|otf)$/.test(url)).length).toBeGreaterThanOrEqual(FAMILIES.length)
+  expect(hosts.sort(), 'every host asked before the banner was answered').toEqual([LIVE_ORIGIN, new URL(SHIPPED_VISITS).origin].sort())
+  // Of the counter, the count of each of the two pages that were loaded, and nothing else. Of Google, nothing.
+  const count = `${SHIPPED_VISITS}?p=%2F&b=153`
+  expect(requests.filter(url => !url.startsWith(LIVE)), 'every request that left the site').toEqual([count, count])
+  expect(told.counts.map(({ method, url }) => `${method} ${url}`)).toEqual([`POST ${count}`, `POST ${count}`])
+  expect(told.google).toEqual([])
+  await leave(told)
+})
+
+// The same visit on a build that is not the published site, which is every other test's: there the
+// count is not sent, and no host but the site's is asked for anything.
+test('on a build that is not the published site a first visit asks no other host for anything', async ({ page, guard, baseURL }) => {
+  const site = new URL(baseURL).origin
+  await page.goto('./')
+  await expect(banner(page)).toBeVisible()
+  await expect(tiles(page)).toHaveCount(18)
+  await openFilters(page)
+  await page.locator('footer').scrollIntoViewIfNeeded()
+  await settled(page)
+  await page.goto('card/182')
+  await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText('Osprey')
+  await settled(page)
+
+  const hosts = [...new Set(guard.requests.map(url => new URL(url).origin))]
   expect(guard.requests.length).toBeGreaterThan(40)
-  expect(guard.requests.filter(url => /\.(woff2|otf)$/.test(url)).length).toBeGreaterThanOrEqual(FAMILIES.length)
   expect(hosts, 'every host asked before the banner was answered').toEqual([site])
   expect(guard.blockedAnalytics).toEqual([])
 })

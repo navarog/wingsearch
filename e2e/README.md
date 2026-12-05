@@ -10,7 +10,9 @@ npm run test:e2e                 # Playwright, Chromium, desktop 1280x800 and ph
 ```
 
 [smoke.spec.ts](smoke.spec.ts) checks that cards render;
-that a first visit shows the cookie banner and sends nothing to an analytics host while it waits;
+that a first visit shows the cookie banner,
+with the line that says what is counted of every visit,
+and sends nothing to an analytics host while it waits;
 that accepting requests the GA4 tag exactly once (and once more on the next visit) and declining requests nothing,
 then or after a reload;
 that a search finds Osprey and clearing it restores the list,
@@ -26,9 +28,88 @@ Google's font hosts included;
 the only ones a page may even attempt are the analytics tag's after Accept,
 and the accept test asserts the tag really tried to load,
 so the block is what stopped it.
+The count without cookies is no exception to that:
+the site sends it under its published name alone,
+so a build served here asks the counter for nothing,
+and a test in which it did would fail as for any other host.
 
 [own-origin.spec.ts](own-origin.spec.ts) is about the fonts, which the site serves itself.
 On a first visit, with the filter panel open and then on a card's page, every request made while the cookie banner waits must be to the site.
+Its first test shows the build under the published name,
+as count.spec.ts does,
+because there one request does leave the site:
+the count of the visit,
+once for each page that is loaded,
+and nothing else to the counter or to any other host.
+
+[count.spec.ts](count.spec.ts) is about the count without cookies (`src/app/count.service.ts`):
+one request to the counter when a page is first seen,
+for every visitor,
+whatever they answered about Google Analytics.
+The site counts only under its published name,
+so [count-stand-in.ts](count-stand-in.ts) shows the build under that name:
+the browser asks for `https://navarog.github.io/wingsearch/…`,
+every such request is answered from the local server that serves the build,
+and a request to a count address is answered by the stand-in and written down with its method,
+its fields,
+every header and its body.
+The live site and the counter are never asked.
+The page is handed stand-in addresses in place of the two lines of the build (`<meta name="count-visits">` and `<meta name="count-views">`),
+so that a test can have the views address set,
+which the build ships empty;
+the tests of the build as it ships leave the lines alone.
+What is sent:
+a first visit is one `POST` to the visits address with the path `/` and the mark of an automated browser,
+with no body,
+no `Cookie` and no `Referer` header (a cookie for the counter's host is put into the browser first),
+and nothing is kept:
+the stand-in's answer tries to set a cookie,
+and a second test shows that the same answer does leave that cookie when a request asks for cookies to be kept.
+A visitor who declines and one who accepts are counted the same, field for field, with only the answer kept, and nothing of the count in what Google's tag is given.
+With a views address a walk through the list,
+cards,
+the rules question page and Birdle is exactly the views of the pages that were opened,
+and none for closing a card;
+seven cards opened within a quarter of a second leave no more than four requests in any second.
+The build as it ships sends the visit to the site's own address and nothing for a page view or a game of Birdle,
+every page it serves has the same two lines,
+and a request to the real address is refused before it leaves where no stand-in answers for it.
+Nothing is counted on a local address, under another name, inside a frame, with no visits address (the pages then say nothing of a count), or while the page is hidden.
+What is never sent:
+a made-up word in `find`,
+`q`,
+`plain`,
+`ask`,
+an unknown parameter,
+the fragment and an unknown path is in no request's address or headers;
+typing,
+filters,
+Back and Forward,
+a page shown again and the cookie question's answers add no request;
+and of the page a visitor came from the count holds the host,
+tried from a page of another site that hands on its whole address,
+from a sister site and from the site itself.
+A counter that refuses,
+answers with an error or with 429,
+or never answers leaves the page working,
+with no uncaught error and no rejection and nothing sent twice;
+the console holds exactly one "Failed to load resource" line for each refused or failed count and nothing else,
+which is the browser's own line and cannot be switched off,
+and none when the counter never answers.
+Two tests let the service worker register:
+the count then leaves through the worker with the same method,
+address and headers,
+and behind the worker a counter that cannot be reached is a 504 the worker answers with,
+one console line again.
+The last groups hold the words to what is sent (as shipped,
+with a views address,
+with no visits address,
+in three of the translated languages,
+and no link to the counter anywhere) and the question on a first visit at 1280x800,
+1000x800 and 390x844:
+its buttons and the two links under it each take a press at their middle and near both ends,
+the question is inside the window,
+and its line about the count ends above the falcon.
 Jost,
 Open Sans,
 Pangolin and Material Icons must each be declared by `@font-face` rules that name the site's own files,
@@ -890,6 +971,32 @@ by the bar's way back and by Back.
 Every hit must name the puzzle's plain address and its title, the stand-in must have heard of no change of the address, and no hit may hold a bird's name or the mark of the card's history entry.
 Each of these ends by making the stand-in speak.
 
+The group after it is about the count without cookies, with the counter's stand-in of count.spec.ts and a views address set, which the build ships empty.
+For a visitor who has not answered and for one who declined,
+a game that is won is one `wingsearch-birdle-start-<number>` at the first guess and one `wingsearch-birdle-finish-<number>` at the end,
+with the number the page shows:
+none for opening the page,
+for typing,
+for the two sheets,
+for a later guess,
+a hint,
+a share,
+or for a page loaded again in the middle of the game or after it.
+A game lost after eight guesses and a game given up, on the next day with the page left open, are each one start and one finish, under the new day's number.
+Every request is the path or one of those fixed names with the two marks the counter reads,
+and holds no bird,
+no typed letter,
+no number of guesses and no result;
+the browser keeps the game and,
+where one was given,
+the answer about cookies,
+and the game's record has no mark of anything sent.
+After Accept Google's tag gets its events as before and the count the same two.
+With storage refused the game is played and counted;
+after "Clear my results" the day's game played again on the same page is no second start or finish;
+and two browsers with one name are two starts and two finishes,
+each marked as an event and none with `ns`.
+
 [daily-card.spec.ts](daily-card.spec.ts) is a bird's card opened over the puzzle.
 A guess's row has one button,
 which holds the bird's picture and is named "Open the card of" and the bird;
@@ -1086,7 +1193,11 @@ A view that still differs is shot again, up to three times, and the closest pair
 Comparing a build with itself reports 0 of 12 views changed.
 
 Like the smoke tests, it refuses every request that leaves the site, so it reaches no other server.
-None of the twelve views accepts cookies, so a page has no reason to ask another host for anything, the analytics hosts included.
+None of the twelve views accepts cookies,
+and both builds are shown at a local address,
+where the count without cookies is not sent,
+so a page has no reason to ask another host for anything,
+the analytics hosts included.
 When a page of either build does,
 the request is named under its view in the report and in `summary.md`,
 and the script ends with an error once the report is written:

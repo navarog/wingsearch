@@ -36,7 +36,7 @@ const MANY = {
   chips: 16, notes: 1,
 }
 
-const banner = (page: Page) => page.getByRole('region', { name: 'May we count your visit?' })
+const banner = (page: Page) => page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
 const chips = (page: Page) => page.locator('app-understood .understood-chip')
 const notes = (page: Page) => page.locator('app-understood .understood-note')
 

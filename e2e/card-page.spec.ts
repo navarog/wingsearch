@@ -938,7 +938,7 @@ function misses(page: Page, selector: string): Promise<{ checked: number, misses
 async function expectBarTakesItsPresses(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeInViewport({ ratio: 1 })
+  await expect(page.getByRole('region', { name: 'May Google Analytics count your visit too?' })).toBeInViewport({ ratio: 1 })
   await page.getByRole('link', { name: /Rules question\?/ }).click()
   await finder(page).getByRole('button', { name: QUESTION, exact: true }).click()
   await expect(found(page).first()).toBeVisible()

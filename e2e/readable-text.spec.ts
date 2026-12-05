@@ -156,14 +156,14 @@ test('the list as it opens, the cookie question, a search that finds nothing', a
   // A first visit: the question is on the page.
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'May Google Analytics count your visit too?' })).toBeVisible()
   await settled(page)
   const opened = await paintedTexts(page, { mark: true })
   expect(opened.length).toBeGreaterThan(150)
-  // The question stands on a picture: its heading, its words and its two buttons are held to the
-  // pixels under them.
+  // The question stands on a picture: its heading, the line about the count without cookies, its
+  // words and its two buttons are held to the pixels under them.
   const question = at(opened, 'app-consent')
-  expect(question.length, 'texts of the cookie question').toBe(4)
+  expect(question.length, 'texts of the cookie question').toBe(5)
   expect(question.map(text => text.ground), 'the question is on a picture').toEqual(question.map(() => null))
   await onPictures(page, opened, text => question.includes(text))
   expect(question.map(text => text.ratio), 'the picture was measured under each').not.toContain(null)

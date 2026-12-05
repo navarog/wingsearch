@@ -146,7 +146,7 @@ for (const size of [null, { width: 900, height: 700 }]) {
     async function answered(page: Page) {
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      await page.getByRole('region', { name: 'May we count your visit?' }).getByRole('button', { name: 'Decline' }).click()
+      await page.getByRole('region', { name: 'May Google Analytics count your visit too?' }).getByRole('button', { name: 'Decline' }).click()
       await expect(page.locator('app-consent')).toHaveCount(0)
       await page.evaluate(() => document.fonts.ready)
     }

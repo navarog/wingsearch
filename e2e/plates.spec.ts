@@ -851,7 +851,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      const question = page.getByRole('region', { name: 'May we count your visit?' })
+      const question = page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
       await expect(question).toBeVisible()
       // Nothing is kept before the question is answered, so the plates are chosen the way a visitor chooses them.
       await choosePlates(page)
@@ -1174,7 +1174,7 @@ test('a bird that faces neither way shows both beak icons, faded, under a stroke
 // is only written once the cookie question has been answered, either way.
 test('the choice is remembered on the device, both ways', async ({ page, context }) => {
   await page.goto('./')
-  await page.getByRole('region', { name: 'May we count your visit?' }).getByRole('button', { name: 'Decline' }).click()
+  await page.getByRole('region', { name: 'May Google Analytics count your visit too?' }).getByRole('button', { name: 'Decline' }).click()
   await choosePlates(page)
   expect((await context.cookies()).find(cookie => cookie.name === 'assetPack')?.value).toBe('plates')
 
@@ -1200,7 +1200,7 @@ test('the choice is remembered on the device, both ways', async ({ page, context
 
 test('before the cookie question is answered, the choice lasts for the visit only', async ({ page, context }) => {
   await page.goto('./')
-  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'May Google Analytics count your visit too?' })).toBeVisible()
   await choosePlates(page)
   await searchBox(page).fill('')
   await expect(tiles(page)).toHaveCount(18)

@@ -65,6 +65,13 @@ the heights and the boxes that are written for the pack the site ships,
 and what the page is told and draws with a stand-in pack that says where its birds are.
 `search.component.spec.ts` also renders the real search template, to cover the toggle's keyboard handling.
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
+`src/app/count.service.spec.ts` holds the count without cookies to a stand-in browser that writes down everything the service reads and touches:
+the request,
+when it is sent and when not,
+the host a visitor came from,
+the names of a page view and of a game of Birdle,
+the limit of four requests a second,
+and what the question and the footer say with each of the two addresses set and empty (see "The count without cookies").
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
@@ -148,6 +155,12 @@ and American Wigeon's beak,
 which counts both ways),
 each with the text it replaced,
 and looks for the same kinds of slip in all 150 cards of the six packs.
+`test/count.test.mjs` holds the count without cookies as far as files show it:
+the two lines of `src/index.html` that hold the count addresses and that no other file names a host of the counter's,
+that no script comes from another host,
+what the service's code reads of the page and that it names no cookie and no store,
+and the four sentences about the count,
+which are rows of every language file and keep their names in every translation (see "The count without cookies").
 `test/card-page.test.mjs` holds two things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
 with the fold's line translated in all eleven and the tiles handing over no word of their own,
@@ -216,6 +229,10 @@ in either way such a list is written,
 and fails on a file where it cannot find the upload among them;
 it does not see a command that changes the build after `test:pages` without naming its folder.
 `tools/card-pages/ai-pack.test.mjs` is the proof on the build, by content (part of `npm run test:pages`).
+`tools/card-pages/count.test.mjs`,
+part of `npm run test:pages` too,
+holds every page of the build to the two lines of `src/index.html` that say where visits are counted,
+and every other file of the build to holding no such address.
 `src/app/store/local-packs.spec.ts` covers the select's list,
 the dialog and the visitor whose stored choice is a pack the build does not have;
 `src/ai-pack/ai-pack.spec.ts` what the local build's pack says about itself.
@@ -363,7 +380,30 @@ or a request to any other host:
 `e2e/fixtures.ts` refuses every request that leaves the site,
 so no test reaches another server,
 and the only ones a page may even attempt are the analytics tag's after Accept.
+The count without cookies is sent from the published site alone, so the build under test never attempts it.
+`e2e/count.spec.ts` shows the build under the published name,
+with the site's files answered from the local server and the counter by a stand-in (`e2e/count-stand-in.ts`),
+and holds the count:
+one request for a visit,
+the same for a visitor who has not answered,
+one who declined and one who accepted,
+with no cookie,
+no referrer and nothing kept;
+nothing of the address and nothing from use;
+the host a visitor came from;
+the page views and their limit of four a second with a views address,
+and nothing but the visit on the build as it ships;
+nothing at a local address,
+under another name,
+in a frame or while the page is hidden;
+a counter that fails;
+the count through the service worker;
+and the words about the count and the question's place on a first visit (see "The count without cookies").
+`e2e/daily.spec.ts` holds what the count is told of a game of Birdle.
 `e2e/own-origin.spec.ts` checks the fonts (a first visit asks no other host for anything while the banner waits,
+but,
+under the published name,
+the counter for the count of the visit,
 and each of Jost,
 Open Sans,
 Pangolin and Material Icons is drawn from a file the site served,
@@ -611,6 +651,7 @@ Things that hold this together:
   opens each card's dialog with the card held at 365×570,
   and copies the card component onto a frame with the site name and "Unofficial fan site".
   Every request is answered from the build directory and anything else is refused, so the build asks no other host for anything and no analytics hit can be sent.
+  No visit is counted either: the pictures are drawn under a name that is not the published site's, where the count without cookies sends nothing.
   The card fonts (Jost, Open Sans, Pangolin) are files of the build like everything else; if they do not load, the build fails rather than drawing 808 pictures in a fallback face.
   Things to know before touching it:
   - **It reads the app's DOM**: `.card-detail-panel .card-content > app-bird-card` (and the hummingbird and bonus components), and `.cdk-overlay-container`.
@@ -955,22 +996,25 @@ The form's stylesheet keeps how tall the room is (`--room-below`) and the grid (
 the form renders it in `.below-panel`,
 after the row (see "Cookies, consent, and preferences").
 From 850px, with the panel closed, `.below-panel` is then a grid: the panel's left margin, the panel's column (the row's), what is left over, and a column as wide as the question.
-So the row is as wide as the question's column leaves it (415px on a window 850px wide, 630px at 1280px, the panel's whole 700px from 1420px) and wraps its chips sooner;
+So the row is as wide as the question's column leaves it (302px on a window 850px wide, 517px at 1280px, the panel's whole 700px from 1646px) and wraps its chips sooner;
 no chip,
 cross or note can be under the question,
 however many there are and however long,
 because they are not in its column.
 Nothing moves when the first chip appears:
 the room is as tall as the question there,
-the row of links follows the form in the flow (it is not pulled up while the form holds the question, or it would lie over the question's buttons on a window 850 to about 1000px wide),
+the row of links follows the form in the flow (it is not pulled up while the form holds the question, or it would lie on the question on a window 850 to 1500px wide),
 and only a row taller than the question pushes the links and the cards down.
-The English question's 236px (it is 200px tall) and the links' 64px are the 300px the room is for everyone else,
-so the cards start 616px down the page at 1280×800 for a first visit and for a visitor who has answered alike.
-A translated question can be taller (the German one is 240px), and the cards of such a first visit start that much lower.
+The room for everyone else is 300px, which is a question 200px tall with its margin and the links' 64px.
+The question is 234px tall there,
+in every language of the site (see "Cookies, consent, and preferences" for its size),
+so the cards of a first visit start 650px down the page at 1280×800 and those of a visitor who has answered 616px.
+Until the question had its line about the count without cookies it was 200px tall in English, and the two started alike; in German it was 240px.
+With a views address the question has a sentence more and is 254px tall, 274px in German and Japanese, and the cards of a first visit start that much lower.
 **When the question leaves the form** (it is answered, or the footer's Cookie settings is opened before it is) the room is the 300px again with the links in its foot,
 and the cards are where every other visitor has them in one step:
-that is where they were with the English question,
-and 40px further up with the German one.
+34px further up,
+in every language.
 Only the panel's opening and closing slide the room.
 That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not `0`: a transition runs from one length to another and never from a keyword.
 With `0` there the room slid from nothing to 300px when the question left, and the cards jumped up to the panel and came down again over 225 ms.
@@ -996,10 +1040,8 @@ after Decline and after the footer's link,
 with nothing typed and with six chips,
 at 1280×800,
 1024×768 and 1920×1080 and on a phone,
-and on the German site,
-where the list goes up by what the question is taller:
-it may be where it was or where it rests and nowhere between,
-and nothing on the row may be animating.
+and on the German site.
+The list goes up by what the question was taller than the 200px the room has for it: it may be where it was or where it rests and nowhere between, and nothing on the row may be animating.
 
 `sentence-search.eval.spec.ts` measures all of this through the reducer on the 398 queries of `sentence-search.fixture.json`,
 each with the cards that answer it by grade,
@@ -1340,7 +1382,7 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   That rule asks for a form that holds no question,
   because on a first visit the cookie question is in that space,
   as content of the form (see "Cookies, consent, and preferences");
-  a link pulled up behind the question would lie over its Accept button on a screen 850 to about 1000px wide.
+  a link pulled up behind the question would lie on the question on a screen 850 to 1500px wide (on its Accept button, up to about 1000px, while the question was 347px wide).
   With the question there the link follows the form,
   and so the question,
   in the flow,
@@ -1918,6 +1960,7 @@ Nothing is added for it on screen.
   `pageReferrer` gives the tag `page_referrer` without the view when the referrer is an address of this site that holds one.
   It looks at this site's addresses only: a page elsewhere on the same host is left as the tag reads it.
   A visit that never filters sends exactly the commands it always did.
+  The count without cookies is not told the view either, and has nothing to be kept from: it is never handed an address (see "The count without cookies").
 - **A tag that follows the address is not shown the view either.**
   For a property that counts changes of the address as page views (Enhanced measurement, "Page changes based on browser history events"), Google's tag does more than use the address it is given.
   It remembers the address bar when it starts,
@@ -2006,12 +2049,14 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and takes away the 12px a link keeps above itself (without that the cards started 12px lower once the question was answered).
   While the search form shows chips under its panel the row is not pulled up: it follows the form in the flow, 12px under the chips (see "Reading a search as a sentence").
   On a first visit the cookie question is in that room, as content of the form, and the row follows the form in the flow instead: pulled up behind the question, a link would lie on it.
-  So in a window from 850px wide the cards start, on a first visit, where they start once the question is answered, and nothing moves at the answer.
+  The question is 34px taller than the room has for it,
+  so in a window from 850px wide the cards start that much lower on a first visit than once the question is answered,
+  and go up by it in one step at the answer (see "Reading a search as a sentence").
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
   `e2e/daily.spec.ts` holds a first visit at three sizes of the window:
   with the question unanswered the two links,
   the question's two buttons and every control of the puzzle's page take a tap at their middle.
-  It also holds the row: one row that takes no room from the cards at 1280 and 850px, before the answer and after it, and two rows at 390px.
+  It also holds the row: one row at 1280 and 850px, before the answer and after it, which takes no room from the cards once the question is answered, and two rows at 390px.
   It names the controls of each state of the puzzle's page, so **a control added to the puzzle's page fails there until it is named.**
 - **Not in the first load.**
   `AppComponent.loadDaily()` imports `daily-page.component` when the address is the puzzle's,
@@ -2216,6 +2261,12 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   in `counted` of `daily-words.ts`,
   what Analytics counts of a game for a visitor who accepted.
   Nothing on the page carries `appAnalyticsEvent`; a card opened over the puzzle, from a row or from the reveal, sends nothing.
+- **The count without cookies is told that a game began and that it ended**,
+  with the puzzle's number,
+  once a views address is set;
+  the build ships without one,
+  and then a game sends nothing (see "The count without cookies").
+  The two sheets say so in `countedAll` of `daily-words.ts`, before the sentence about Analytics, and only while games are counted.
 - **Words** (`daily-words.ts`):
   every sentence goes through `TranslatePipe` and is a row of the `Other` sheets (`scripts/daily/add-strings.py`);
   none is translated yet,
@@ -2395,10 +2446,31 @@ The things worth knowing before touching it:
   and reopens the banner at the end of the full list;
   floating the first-visit banner again turns it red.
   `e2e/chips-first-visit.spec.ts` does the same for the chips of a sentence (see "Reading a search as a sentence").
+  **The question is 460px wide at most** (`mat-card` in `consent.component.scss`).
+  It was 347px until it had a line of its own about the count without cookies (see "The count without cookies").
+  At 347px that line took three lines of text, four in the longest languages, and the question grew by as much.
+  At 460px the line is two lines in every language of the site and the sentence under it at most four,
+  so from 850px the question is one height in all of them:
+  234px,
+  where it was 200px in English and up to 240px in translation.
+  On a phone it is as wide as the screen leaves it (385px on a screen of 390px) and 234 to 290px tall by the language,
+  where it was 200 to 240px;
+  on a screen 320px wide it is 290 to 350px,
+  where it was 220 to 280px.
+  With a views address it has one sentence more: 254px from 850px (274px in German and Japanese) and 274 to 310px on a screen of 390px.
+  **The two choices are `#005a00` and not `darkgreen`.**
+  The picture the question stands on has a darker patch at its lower left,
+  where the choices are,
+  and how much of it shows follows the question's size:
+  on the wider question `darkgreen` on it was 4.47 to 1.
+  `#005a00` is 4.5 to 1 and more on the darkest place of the picture that is as large as a choice's word, at every size the picture is drawn in.
+  `e2e/count.spec.ts` holds every text of the question to the pixels under it at 1280×800, 1000×800 and 390×844, in English and German, with a views address and without.
   **Answering it takes it out of the form, and so does opening Cookie settings before answering.**
   From 850px the room under the closed panel is then the 300px it is for every other visitor,
   with the two links in its foot,
-  which is what the English question and the links under it took (a taller, translated question took more, and the list goes up by the difference);
+  which has 200px for the question;
+  the question is 234px tall there in every language,
+  and the list goes up by those 34px;
   the list is at its place in one step,
   as it was when the question was a sibling of the form.
   On a phone the links and the list go up to the panel in one step.
@@ -2410,6 +2482,128 @@ The things worth knowing before touching it:
   pulled up into the room only while the form's row of chips shows nothing (see "Reading a search as a sentence").
 - `TranslatePipe` keeps its lookup in a signal.
   The banner is usually on screen before the language file arrives and calls `transform()` from a method, so a plain field left it in English.
+
+### The count without cookies
+
+Every visit to the published site is counted,
+for every visitor,
+whatever they answered about Google Analytics:
+[src/app/count.service.ts](src/app/count.service.ts) sends one request to GoatCounter's `/count` address when a page is first seen.
+That request is the whole count: no script of the counter's is loaded, and Google's tag and this service know nothing of each other.
+
+- **The addresses are two lines of `src/index.html`, and stand nowhere else.**
+  `<meta name="count-visits">` holds this site's own counter, which counts visits: with its "Sessions" on, one browser name behind one internet address is one visit in eight hours.
+  `<meta name="count-views">` is for a second counter, one that several sites share and that counts every request it is sent: page views by kind, and Birdle's games.
+  **It ships empty, so nothing is sent for a page view or for a game.**
+  Putting `https://navarog.goatcounter.com/count` into it switches those on.
+  Emptying `count-visits` switches the whole count off, whatever the other line says, and the pages then say nothing about a count.
+  The lines are read once (`COUNT_ADDRESSES`).
+  The card pages, `rulings.html`, `birdle.html` and `404.html` are copies of the shell, so each has the same two lines.
+  `test/count.test.mjs` holds the source to it: the two lines, each empty or the one address it is for, and no host of the counter's named anywhere else under `src` or `tools`.
+  `tools/card-pages/count.test.mjs` holds the build: every page has the lines of `src/index.html`, and no script, stylesheet or data file holds an address.
+  A visitor whose service worker has the site gets the page of the version before on the first load after a deploy, so a changed line reaches them one load later.
+- **Only the published site counts.**
+  The service sends nothing unless the page's host name is `navarog.github.io` (`LIVE_HOST`):
+  a local build,
+  the dev server,
+  a preview,
+  the renderer of the link-preview pictures and a copy somebody else publishes count nothing,
+  and neither does a page inside a frame.
+  So no test of the suite can reach the counter by leaving something out: every test browser shows the build at a local address, and `e2e/fixtures.ts` would refuse the request and fail the test.
+  The tests of the count show the build under the published name, with every request answered on the machine (`e2e/count-stand-in.ts`).
+- **What is sent** is a `POST` without a body,
+  its fields in the address:
+  `p`,
+  which is `/` for a visit;
+  `r`,
+  on a visit,
+  the site the visitor came from;
+  `e=true` on a page view or a game;
+  and `b=153` from an automated browser (`navigator.webdriver`),
+  which the counter answers and does not count.
+  With a views address a page view is `wingsearch-view-list`, `-card`, `-rulings` or `-birdle`, and a game of Birdle is `wingsearch-birdle-start-<number>` and `wingsearch-birdle-finish-<number>`.
+  The names carry the site because the address is shared.
+  The request is made with `credentials: 'omit'` and `referrerPolicy: 'no-referrer'`: the browser sends no cookie with it, keeps none from the answer, and names no page in a `Referer` header.
+  What a browser adds by itself is the internet address it connects from (from which the counter takes the country),
+  its own name (`User-Agent`),
+  its languages,
+  and the header `Origin`,
+  which names the site's host.
+- **The service is never handed an address, a title or a card.**
+  `AppComponent` tells it the kind of page, one of four words (`pageKind`), and Birdle's page the puzzle's number.
+  Of the page's own address it reads the host name and the origin.
+  Of the page the visitor came from it keeps the host (`https://www.example.com`),
+  nothing where that is this site itself,
+  and the plain address of a sister site on the same host (`https://navarog.github.io/wyrmsearch/`).
+  It sets no cookie and writes to no store.
+  `count.service.spec.ts` hands it a stand-in browser that writes down every property the service reads and everything it touches,
+  and `e2e/count.spec.ts` puts a made-up word wherever a visitor's words can stand (`find`,
+  `q`,
+  `plain`,
+  `ask`,
+  an unknown parameter,
+  the fragment,
+  an unknown path,
+  the referring page's address) and looks for it in every request.
+  **Handing the service anything else, or adding a field, changes what the pages may truthfully say** (the last point).
+- **A visit is counted when the page is first seen**, once for each page that is loaded: a tab opened in the background is no visit until it is looked at (`visibilityState`).
+- **A page view is a route, never a keystroke.**
+  The page a load opens is a view, sent with the visit.
+  After that a card that is opened is one, another card again, and the list, the rules question page and Birdle are one each time they take the screen from another of the three.
+  A card that closes over the page it was opened from is none: that page never left.
+  Nothing typed, no filter and no step through the history of one page is a view, because none of them moves the router to another kind of page.
+  A card opened over Birdle is none either (it adds a history entry and no route), and an address `/card/<id>` that names no card is still counted as `card`.
+- **Birdle keeps "once" itself.**
+  `DailyPageComponent` tells the service at the first guess of a day's puzzle and in `finish()`,
+  which runs when a game ends while the page is open:
+  solved,
+  out of guesses or given up,
+  and the name does not say which.
+  A page loaded again draws the game from its record and calls neither.
+  The views address counts every request, so two players behind one internet address whose browsers have the same name are two games, which a counter that kept "once" itself would take for one.
+  Nothing is stored for it (the bits of `DayRecord.e` are Analytics' own), so a game is counted a second time where the browser refuses storage and the page is loaded and played again.
+  Results cleared and the day's game played again on the same page are not counted again (`uncounted`).
+- **Never more than four requests in a second.**
+  The counter takes four requests a second from one internet address and browser name and refuses the fifth, and a browser writes a refused request to the console.
+  `inTurn` lets four leave in any second and a tenth and sends the rest when there is room; past sixteen that wait, the newest are dropped.
+  It keeps the times in memory and nothing else.
+- **A counter that is down or blocked changes nothing for the visitor.**
+  The request is not awaited, its failure is caught and nothing is sent again.
+  The one trace is the browser's own:
+  for a count that is refused or answered with an error the console holds exactly one "Failed to load resource" line,
+  which no option of the request switches off,
+  and none for a counter that never answers.
+  `e2e/count.spec.ts` holds a refused counter, an error, a 429 and one that never answers to that, with no uncaught error and no rejection.
+- **Through the service worker the count leaves unchanged.**
+  The worker passes on every request that is not for one of its own files, a `POST` to another host among them.
+  On a visit the worker controls,
+  the count is therefore made by the worker,
+  with the same method,
+  address and headers (measured in `e2e/count.spec.ts`, where the first load's count comes from the page and the second's from the worker).
+  Behind the worker a counter that cannot be reached is a 504 the worker answers the page with, which is again one console line.
+- **The words follow the two lines, not the host.**
+  With a visits address the cookie question is about Google Analytics alone, and its heading says so: "May Google Analytics count your visit too?".
+  Its first paragraph is what is counted either way (`COUNT_WORDS.visits`), and the footer has the same sentence for good, above "Cookie settings", because the question is gone once it is answered.
+  With a views address a second sentence follows in both places (`COUNT_WORDS.views`), and Birdle's how-to-play and results sheets get one of their own (`countedAll` in `daily-words.ts`).
+  With no visits address the question has the heading it always had and no page speaks of a count.
+  **A visitor must never read that something is counted while it is not, nor the reverse.**
+  So no sentence about kinds of pages or about Birdle's games is drawn while `count-views` is empty, and a sentence that is drawn says only what the service sends.
+  A local build, which sends nothing, shows what the published site says, because it is the same build.
+  No page links to the counter, and no sentence offers a look at the numbers: the counts are the owner's.
+  The four sentences are rows of the `Other` sheets, from `scripts/count/strings.json` by `scripts/count/add-strings.py`, which works as the plates' script does.
+  The three of the question and the footer are translated in the nine languages that have the rest of the question translated,
+  by machine,
+  read by no native speaker;
+  Lithuanian and Turkish show them in English,
+  as they show the question's other paragraph.
+  Birdle's sentence is English in every language, like every sentence of Birdle.
+  The question and the footer read them through a method (`heading()`, `counted()`), not `| translate`, because both are on screen before the language file arrives.
+  The second sentence names Birdle,
+  and Birdle's name is no row of the sheets (see "The daily puzzle"):
+  its row has the place `{name}`,
+  `countLine()` puts the name in after the translation,
+  and a translation that has lost the place is not used.
+  `test/count.test.mjs` holds each translation to the names of its sentence (Google Analytics, GoatCounter, the place of Birdle's name).
 
 ### Cards size their own typography with container queries
 
