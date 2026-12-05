@@ -1,0 +1,16 @@
+<div class="row" [class.fresh]="fresh()" tabindex="0" role="group" [attr.aria-label]="spoken()">
+  <img class="thumb" [class.lost]="pictureLost()" [src]="picture()" alt="" width="446" height="684" decoding="async"
+    (error)="pictureLost.set(true)" (load)="pictureLost.set(false)">
+  <div class="who">
+    <span class="label">{{ label() }}</span>
+    <span class="name">{{ name() }}</span>
+    @if (note()) {
+      <span class="note">{{ note() }}</span>
+    }
+  </div>
+  <div class="tiles">
+    @for (tile of tiles(); track tile.key; let i = $index) {
+      <app-daily-tile [tile]="tile" [style.--i]="i" />
+    }
+  </div>
+</div>

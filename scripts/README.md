@@ -236,3 +236,19 @@ encodes the pictures: no Python, and no dependency the repository did not have. 
 works on local files and asks no server for anything. `test/bird-art.test.mjs` holds the pack's
 pictures, their records and the card data to each other, and `e2e/bird-art.spec.ts` runs the
 commands on shapes it draws when it runs.
+
+## [daily/](daily/) — the daily puzzle's schedule and words
+
+`pin-schedule.mjs` writes `src/app/daily/daily-schedule.pinned.json`: the bird of each of the
+next 1700 puzzles of Birdle, as a number per day and not as a name, which
+`daily-schedule.spec.ts` holds the schedule to. Run it when the card data gains or loses a bird
+(after giving a new bird its date in `ADDED_LATER` of `daily-schedule.ts`). It refuses to move a
+day that players have seen or will see within 30 days; `--check` writes nothing.
+
+`add-strings.py` puts the page's sentences into the `Other` sheet of `i18n/template.xlsx`, has
+`transform/sync-i18n-sheets.py` copy them into every language's workbook and regenerates the
+language JSON. `list-strings.mjs` is where it gets them: the sentences as the code has them
+(`src/app/daily/daily-words.ts`). It only adds rows and writes no translation, so to change or
+drop a sentence, take the workbooks and `src/assets/data/i18n/*.json` from `master` again and
+run it once more. `test/daily-words.test.mjs` fails while a sentence has no row. Both need
+Node 22.18 or newer, which runs the page's TypeScript as it is.

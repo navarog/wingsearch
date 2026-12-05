@@ -1,5 +1,5 @@
 import { DOCUMENT } from '@angular/common'
-import { Injectable, InjectionToken, inject } from '@angular/core'
+import { Injectable, InjectionToken, inject, signal } from '@angular/core'
 import { CookiesService } from './cookies.service'
 import { searchWithoutView } from './store/view-address'
 
@@ -52,6 +52,12 @@ export class AnalyticsService {
   /** The page address Analytics was last given; null while it reads the address bar itself. */
   private pageLocation: string | null = null
 
+  /**
+   * Whether events are being sent: the visitor has accepted. A signal, so that a page which counts
+   * its own showing (the daily puzzle) can do so from the moment the visitor accepts on it.
+   */
+  readonly counting = signal(false)
+
   /** Reads the stored choice, and starts analytics if the visitor accepted on an earlier visit. */
   start(language: string) {
     this.language = language || 'en'
@@ -79,6 +85,7 @@ export class AnalyticsService {
     // Google documents switching it off without a reload.
     this.window()[`ga-disable-${GA_MEASUREMENT_ID}`] = true
     this.deleteAnalyticsCookies()
+    this.counting.set(false)
   }
 
   setLanguage(language: string) {
@@ -183,6 +190,7 @@ export class AnalyticsService {
     if (this.loaded) {
       // Accepted again after a Decline in the same visit: the address may have changed meanwhile.
       this.pageAddress()
+      this.counting.set(true)
       return
     }
     this.loaded = true
@@ -195,6 +203,7 @@ export class AnalyticsService {
     this.pageReferrer()
     this.gtag('config', GA_MEASUREMENT_ID)
     this.loadScript(GTAG_URL)
+    this.counting.set(true)
   }
 
   /**

@@ -112,14 +112,23 @@ test('clicking a card opens its detail dialog', async ({ page }) => {
 })
 
 test('loading /card/<id> from the address bar opens that card', async ({ page }) => {
-  // Through whatever the host does with a path that has no file of its own: today that is the
-  // card's own page, card/<id>.html, as on GitHub Pages. The test only cares that the address
-  // bar works.
-  await page.goto(`card/${OSPREY_ID}`)
+  // Answered as GitHub Pages answers it: by the card's own page, card/<id>.html, with status 200.
+  const response = await page.goto(`card/${OSPREY_ID}`)
+  expect(response.status()).toBe(200)
   const dialog = page.getByRole('dialog')
   await expect(dialog).toBeVisible()
   await expect(dialog.locator('app-bird-card .title')).toHaveText('Osprey')
   await expect(page).toHaveURL(new RegExp(`/wingsearch/card/${OSPREY_ID}$`))
+})
+
+test('an address the build has no page for is answered by 404.html and still opens the app', async ({ page }) => {
+  // No card has this id, so there is no card/<id>.html: the host answers with 404.html, a copy of
+  // the shell, and status 404, and the app routes on the address. This is how every card's
+  // address was served before the build wrote a page for each.
+  const response = await page.goto('card/99999')
+  expect(response.status()).toBe(404)
+  await expect(tiles(page).first()).toBeVisible()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
 })
 
 test('switching the language translates the cards', async ({ page }) => {
