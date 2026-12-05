@@ -1,5 +1,5 @@
 {
- "about": "Credits of the historical plates in assets/cards/birds-plates, by card id. \"scan\" is the institution that made the scan, where the scan's page names one. Written by scripts/plates/import-plates.py from scripts/plates/records.json; do not edit by hand.",
+ "about": "Credits of the historical plates in assets/cards/birds-plates, by card id. \"scan\" is the institution that made the scan, where the scan's page names one. \"edited\" is what was left out of a plate for this site besides the paper around it. Written by scripts/plates/import-plates.py from scripts/plates/records.json; do not edit by hand.",
  "plates": {
  "2": {"artist": "George G. White and William E. Hitchcock", "work": "Illustrations of the Birds of California, Texas, Oregon, British and Russian America", "year": "1862", "source": "Internet Archive", "scan": "University of Pittsburgh Library System", "page": "https://archive.org/details/illustrationsofb00cass/page/n23/mode/1up", "ground": "us-before-1929", "rights": "notice", "noticeYear": 1855},
  "4": {"artist": "John James Audubon", "year": "1828–1836", "source": "Wikimedia Commons", "page": "https://commons.wikimedia.org/wiki/File:Botaurus_lentiginosus_(Audubon).jpg", "ground": "artist", "last": "John James Audubon", "died": 1851},

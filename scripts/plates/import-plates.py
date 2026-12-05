@@ -14,14 +14,21 @@ page on Wikimedia Commons, or a book in a library with the leaf the plate is on.
 at the Internet Archive names the book's record there as its page, and its picture is the leaf's own
 picture cut by scripts/plates/cut-plate.py with the settings under "cut".
 
+A plate whose bird stands in a painted scene can be shown with the scene left out. That is an edit
+of the plate, and it is said: scripts/plates/decisions.json lists every such plate under "scenes",
+the record of one that was brought in says what was left out ("edit": "scene"), and the credit
+then says "Edited for Wingsearch". The two go together: a plate that list brings in is refused
+without the record's word, and a record that says "edit" is refused unless the list brings its
+plate in. A cut that leaves a painted wash out by its colour ("cut.wash") is such an edit too.
+
 A plate can be held back: it keeps its record, and scripts/plates/decisions.json names it under
 "held" with the reason. A plate that is held back has no picture in the pack, no credit and no
 place in the index, and this script takes its picture out of the pack if it finds it there. To
 bring it back, take its line out of "held" and run this script with the folder that holds its
 picture (--pictures); the record still pins the picture's size and SHA-256.
 
-This script reads the records, the list of plates that are held back, the pictures and the card
-data (to see that a card id still belongs to the bird the plate was picked for), and nothing else.
+This script reads the records, the list of plates that are held back and the list of painted
+scenes, the pictures and the card data (to see that a card id still belongs to the bird the plate was picked for), and nothing else.
 It asks no server for anything and needs no page of any source at hand: what a page said is in the
 record. A record that lacks what its ground needs is refused, and the message names the field.
 
@@ -119,14 +126,32 @@ READ = ('artist', 'work', 'date', 'died', 'also', 'scanBy')
 # What a record may quote besides, as part of what its ground rests on: where the book was published,
 # and the name printed on the plate, which ties the plate to the bird.
 READ_BESIDES = ('publishedIn', 'name', 'rights')
+# What can be left out of a plate for this site besides the paper around the picture, as a record
+# says it under "edit": the painted scene the bird stands in. The site has words for each
+# (EDIT_TEXT in src/app/plates/plates.service.ts).
+EDITS = ('scene',)
+
+
+def places(value):
+    """Places on a page, as a record's cut names them: [[x, y], ...] in whole pixels."""
+    return (isinstance(value, list) and len(value) > 0
+            and all(isinstance(place, list) and len(place) == 2 and all(isinstance(n, int) and not isinstance(n, bool) and n >= 0 for n in place)
+                    for place in value))
+
+
 # The settings of a cut (scripts/plates/cut-plate.py): a quarter turn for a plate bound sideways, a
-# box of the page, and the cutter's own three numbers.
+# box of the page, the cutter's own three numbers, and for a bird in a painted scene the places in
+# a wash that is left out with the paper (with how near to its colours still counts) and the
+# places in a pale part of the bird that is kept.
 CUT = {'turn': lambda value: value in (90, 180, 270),
        'box': lambda value: isinstance(value, list) and len(value) == 4 and all(isinstance(n, int) and n >= 0 for n in value)
        and value[0] < value[2] and value[1] < value[3],
        'threshold': lambda value: isinstance(value, (int, float)) and 0 < value < 255,
        'minArea': lambda value: isinstance(value, float) and 0 < value < 1,
-       'holeArea': lambda value: isinstance(value, float) and 0 < value <= 1}
+       'holeArea': lambda value: isinstance(value, float) and 0 < value <= 1,
+       'wash': places,
+       'washTolerance': lambda value: isinstance(value, (int, float)) and not isinstance(value, bool) and 0 < value < 255,
+       'white': places}
 
 
 def latest_year(date):
@@ -389,7 +414,31 @@ def notice_problems(record):
     return []
 
 
-def record_problems(key, record, cards, picture, held=False):
+def edit_problems(record, scene):
+    """An edit is said, and only an edit: the record's word and the list of painted scenes go together.
+
+    `scene` is the plate's row under "scenes" in decisions.json where that list brings the plate in, else None."""
+    edit, cut = record.get('edit'), record.get('cut')
+    leaves_a_wash_out = isinstance(cut, dict) and 'wash' in cut
+    if edit is None:
+        if scene is not None:
+            return ['"edit": the plate is a painted scene that was brought in with its scene left out ("scenes" in decisions.json), '
+                    'and the record does not say so; its credit would not say that the plate was edited']
+        if leaves_a_wash_out:
+            return ['"edit": the cut leaves a painted wash out ("cut.wash"), so the record says what was left out ("edit": "scene") '
+                    'and the credit says that the plate was edited']
+        return []
+    if edit not in EDITS:
+        return [f'"edit": {edit!r} is not something the site has words for ({", ".join(EDITS)})']
+    if scene is None:
+        return ['"edit": the record says that the plate was edited, and "scenes" in decisions.json does not bring it in as a painted '
+                'scene whose scene was left out; a plate that was not edited does not say so']
+    if scene.get('leaf') != (record.get('scan') or {}).get('page'):
+        return ['"edit": "scenes" in decisions.json brings in another leaf for this card than the record\'s "scan.page"']
+    return []
+
+
+def record_problems(key, record, cards, picture, held=False, scene=None):
     """Everything that keeps this plate out, as sentences that name the field. `picture` is the file's bytes or None.
 
     A plate that is held back is checked like any other, but for its picture, which must not be there, and
@@ -457,6 +506,7 @@ def record_problems(key, record, cards, picture, held=False):
     cut = record.get('cut')
     if cut is not None and not (isinstance(cut, dict) and cut and all(name in CUT and CUT[name](value) for name, value in cut.items())):
         found.append(f'"cut": the settings the picture was cut with ({", ".join(CUT)}); leave the field out for a cut without any')
+    found += edit_problems(record, scene)
 
     pinned = record.get('picture') or {}
     if held:
@@ -491,6 +541,8 @@ def credit(record):
         'rights': (record.get('pageSays') or {}).get('rights'),
         'noticeYear': ((record.get('pageSays') or {}).get('copyrightNotice') or {}).get('year'),
         'also': record.get('also'),
+        # What was left out of the plate for this site: the credit says that it was edited.
+        'edited': record.get('edit'),
     }
     return {name: value for name, value in entry.items() if value is not None}
 
@@ -502,7 +554,8 @@ def one_per_line(mapping):
 
 def manifest_text(records):
     return ('{\n "about": "Credits of the historical plates in assets/cards/birds-plates, by card id. \\"scan\\" is the '
-            'institution that made the scan, where the scan\'s page names one. '
+            'institution that made the scan, where the scan\'s page names one. \\"edited\\" is what was left out of a plate '
+            'for this site besides the paper around it. '
             'Written by scripts/plates/import-plates.py from scripts/plates/records.json; do not edit by hand.",\n'
             f' "plates": {one_per_line({key: credit(record) for key, record in records.items()})}\n}}\n')
 
@@ -519,6 +572,12 @@ def summary(record):
     return f"latest year {evidence['latest']}{place}{painter}{rights}"
 
 
+def scenes_brought_in(decisions):
+    """The rows of "scenes" in decisions.json that bring a plate in, by card id."""
+    rows = (decisions.get('scenes') or {}).get('plates') or []
+    return {str(row.get('card')): row for row in rows if isinstance(row, dict) and row.get('state') == 'in'}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
     parser.add_argument('--check', action='store_true', help='write nothing; fail if plates.json would change')
@@ -531,8 +590,9 @@ def main():
     args = parser.parse_args()
 
     everything = json.loads(args.records.read_text())['plates']
-    held = {key: entry for key, entry in (json.loads(args.decisions.read_text()).get('held') or {}).items()
-            if isinstance(entry, dict)}
+    decisions = json.loads(args.decisions.read_text())
+    held = {key: entry for key, entry in (decisions.get('held') or {}).items() if isinstance(entry, dict)}
+    scenes = scenes_brought_in(decisions)
     records = {key: record for key, record in everything.items() if key not in held}
     target = args.out or ASSETS
     pack = target / PACK
@@ -550,7 +610,9 @@ def main():
         if key not in held:
             data[key] = path.read_bytes() if path else None
         problems += [f"{key} {record.get('bird', '')}: {problem}"
-                     for problem in record_problems(key, record, cards, data.get(key), held=key in held)]
+                     for problem in record_problems(key, record, cards, data.get(key), held=key in held, scene=scenes.get(key))]
+    problems += [f'{key} {row.get("bird", "")}: "scenes" in {args.decisions.name} brings the plate in, and there is no such record'
+                 for key, row in scenes.items() if key not in everything]
     by_scan = {}
     for key, record in everything.items():
         by_scan.setdefault((record.get('scan') or {}).get('page'), []).append(key)
@@ -575,7 +637,8 @@ def main():
             line = ' · '.join(filter(None, (record['artist'], record.get('work'), record['date'])))
             scan = record['scan'].get('cite') or record['scan'].get('by')
             source = f"{scan}, via {record['source']['name']}" if scan else record['source']['name']
-            print(f"{key} {record['bird']} | {line} | {source} | {record['ground']}: {summary(record)}")
+            edited = f" | edited: {record['edit']} left out" if record.get('edit') else ''
+            print(f"{key} {record['bird']} | {line} | {source} | {record['ground']}: {summary(record)}{edited}")
         for key, entry in held.items():
             print(f"{key} {everything[key]['bird']} | held back: {entry['why']}")
     elif args.check:
@@ -597,6 +660,7 @@ def main():
 
     grounds = [record['ground'] for record in records.values()]
     print(f"{len(records)} plates pass: " + ', '.join(f'{grounds.count(ground)} {ground}' for ground in GROUNDS)
+          + f"; {sum(1 for record in records.values() if record.get('edit'))} edited"
           + f"; {sum(len(picture) for picture in data.values())} bytes of pictures; {len(held)} held back", file=sys.stderr)
 
 

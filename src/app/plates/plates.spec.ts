@@ -18,8 +18,8 @@ import { PagePlateComponent } from '../page-plate/page-plate.component'
 import { PagePlates, Plate } from '../page-plate/page-plates.service'
 import { PlateCreditsDialogComponent } from './plate-credits-dialog.component'
 import {
-  ARTIST_DIED, GROUND_TEXT, PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE, SCAN_VIA, creditLine, groundDetail, groundFacts,
-  scanWords,
+  ARTIST_DIED, EDIT_TEXT, GROUND_TEXT, PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE, SCAN_VIA, creditLine, editWords,
+  groundDetail, groundFacts, scanWords,
 } from './plates.service'
 import PlatesFile from '../../assets/data/plates.json'
 
@@ -200,6 +200,45 @@ describe('historical plates', () => {
       expect(noted.length).toBeGreaterThan(0)
       expect(noted.filter(credit => credit.rights !== 'notice' || credit.ground !== 'us-before-1929' || !(credit.noticeYear < 1929)))
         .toEqual([])
+    })
+  })
+
+  // A plate whose painted scene was left out is not the plate as it was drawn, and its credit says
+  // so. Every other plate says nothing of the kind.
+  describe('editWords()', () => {
+    const english = (words: string) => words
+    const EDITED = 'Edited for Wingsearch: painted scene removed.'
+    const drawn: PlateCredit = {
+      artist: 'Ben Example', work: 'A Made-Up Book of Marsh Birds', year: '1848', source: 'Internet Archive',
+      scan: 'Example Town Library', page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+      ground: 'artist', last: 'Ben Example', died: 1890,
+    }
+
+    it('says that a plate was edited for the site, and what was left out, where the credit says so', () => {
+      expect(editWords({ ...drawn, edited: 'scene' }, english)).toBe(EDITED)
+      expect(EDIT_TEXT.scene).toBe(EDITED)
+    })
+
+    it('says nothing for a plate that was not edited, or for an edit the site has no words for', () => {
+      expect(editWords(drawn, english)).toBe('')
+      expect(editWords({ ...drawn, edited: 'recoloured' as PlateCredit['edited'] }, english)).toBe('')
+    })
+
+    it('says it in the reader\'s language', () => {
+      const german = (words: string) => words === EDITED ? 'Für Wingsearch bearbeitet: gemalte Szene entfernt.' : words
+      expect(editWords({ ...drawn, edited: 'scene' }, german)).toBe('Für Wingsearch bearbeitet: gemalte Szene entfernt.')
+    })
+
+    // The credits the site ships: the plates whose bird stood in a painted scene are from books at
+    // the Internet Archive, and they are the only ones that say they were edited.
+    it('has the sentence for the shipped plates that were edited, which are plates from books, and for no other', () => {
+      const edited = Object.keys(credits).filter(id => credits[id].edited)
+
+      expect(edited.length).toBeGreaterThan(0)
+      expect(edited.length).toBeLessThan(Object.keys(credits).length)
+      expect(edited.filter(id => editWords(credits[id], english) !== EDITED)).toEqual([])
+      expect(edited.filter(id => credits[id].source !== 'Internet Archive')).toEqual([])
+      expect(Object.keys(credits).filter(id => !credits[id].edited && editWords(credits[id], english))).toEqual([])
     })
   })
 
@@ -497,6 +536,52 @@ describe('historical plates', () => {
       ])
     })
 
+    // A made-up plate, so that the sentence is held whatever the pack has.
+    it('says under the artist\'s line that the plate was edited for Wingsearch, where the credit says so', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: {
+        artist: 'Ben Example', work: 'A Made-Up Book of Marsh Birds', year: '1848',
+        source: 'Internet Archive', scan: 'Example Town Library',
+        page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+        ground: 'artist', last: 'Ben Example', died: 1890, edited: 'scene',
+      } } }, false)
+
+      expect(caption(el)).toEqual([
+        'Ben Example · A Made-Up Book of Marsh Birds · 1848',
+        'Edited for Wingsearch: painted scene removed.',
+        'Scan: Example Town Library, via Internet Archive',
+        'Public domain: the artist died more than 100 years ago (Ben Example, 1890)',
+      ])
+      expect(text(el.querySelector('figcaption .edited'))).toBe('Edited for Wingsearch: painted scene removed.')
+    })
+
+    it('says nothing of an edit under a plate that is shown as it was drawn', () => {
+      const robin = card('American Robin')
+      expect(credits[robin.id].edited).toBeUndefined()
+      const el = show(robin)
+
+      expect(el.querySelector('figcaption .edited')).toBeNull()
+      expect(text(el.querySelector('figcaption'))).not.toContain('Edited')
+    })
+
+    it('follows a late language file in the sentence about the edit', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: {
+        artist: 'Ben Example', year: '1848', source: 'Internet Archive', scan: 'Example Town Library',
+        page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+        ground: 'artist', last: 'Ben Example', died: 1890, edited: 'scene',
+      } } }, false)
+      expect(text(el.querySelector('figcaption .edited'))).toBe('Edited for Wingsearch: painted scene removed.')
+
+      store.setState(state(PLATES, { translatedContent: {
+        [EDIT_TEXT.scene]: { Translated: 'Für Wingsearch bearbeitet: gemalte Szene entfernt.' },
+      } }))
+      fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
+      fixture.detectChanges()
+
+      expect(text(el.querySelector('figcaption .edited'))).toBe('Für Wingsearch bearbeitet: gemalte Szene entfernt.')
+    })
+
     it('follows a late language file in the sentences beside the ground, and keeps the name and the year', () => {
       const robin = card('American Robin')
       const el = show(robin, { plates: { [robin.id]: {
@@ -761,6 +846,35 @@ describe('historical plates', () => {
         '1927年にBen Exampleが死去。',
         'The source states no rights in its record of the book.',
       ])
+    })
+
+    // The same sentence as under a card's plate, in the rows whose plate was edited.
+    it('says in a row that its plate was edited for Wingsearch, where the credit says so, and in no other row', () => {
+      const all = rows(open())
+      const edited = Object.values(credits).filter(credit => credit.edited).length
+
+      expect(edited).toBeGreaterThan(0)
+      expect(all.filter(li => li.querySelector('.edited')).length).toBe(edited)
+      const said = all.filter(li => li.querySelector('.edited')).map(li => text(li.querySelector('.edited')))
+      expect(said.filter(words => words !== 'Edited for Wingsearch: painted scene removed.')).toEqual([])
+      const robin = all.find(li => text(li.querySelector('.bird')) === 'American Robin')
+      expect(robin.querySelector('.edited')).toBeNull()
+    })
+
+    it('says in a row that its plate was edited in the site\'s language, between the artist\'s line and the source', () => {
+      const robin = card('American Robin')
+      const translatedContent = { [EDIT_TEXT.scene]: { Translated: 'Für Wingsearch bearbeitet: gemalte Szene entfernt.' } }
+      const el = open({ translatedContent }, { plates: { [robin.id]: {
+        artist: 'Ben Example', work: 'A Made-Up Book of Marsh Birds', year: '1848',
+        source: 'Internet Archive', scan: 'Example Town Library',
+        page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
+        ground: 'artist', last: 'Ben Example', died: 1890, edited: 'scene',
+      } } })
+
+      expect(rows(el).length).toBe(1)
+      expect(Array.from(rows(el)[0].querySelectorAll('span')).map(span => span.className.split(' ')[0]))
+        .toEqual(['bird', 'credit', 'edited', 'source', 'ground'])
+      expect(text(rows(el)[0].querySelector('.edited'))).toBe('Für Wingsearch bearbeitet: gemalte Szene entfernt.')
     })
 
     it('follows the cards\' order and names, which are the site language\'s', () => {

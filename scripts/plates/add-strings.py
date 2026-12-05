@@ -8,8 +8,11 @@ i18n/*.xlsx and src/assets/data/i18n/*.json, take master's, and run this once mo
     scripts/plates/add-strings.py            # template, every language workbook, the language JSON
     scripts/plates/add-strings.py --check    # report what is missing, write nothing
 
-It does four things, each a no-op when already done:
+It does five things, each a no-op when already done:
 
+  0. takes out of the template's and every workbook's Other sheet the rows of the strings that
+     strings.json lists under "retired": sentences the pack once showed and that were reworded.
+     A reworded sentence is a new row, which a translator is offered anew;
   1. appends the strings of scripts/plates/strings.json that i18n/template.xlsx lacks to its Other
      sheet (the English text is the key; the Translated cell is left empty);
   2. runs scripts/transform/sync-i18n-sheets.py, which copies the template's new Other rows into
@@ -19,8 +22,8 @@ It does four things, each a no-op when already done:
      strings.json, is where a wording is improved;
   4. runs scripts/transform/run.py language-to-json, which regenerates src/assets/data/i18n/*.json.
 
-It only ever adds. A string that strings.json no longer lists goes away the way this docstring
-begins: from master's workbooks, which never had it.
+Steps 1 to 4 only ever add. A string that strings.json no longer lists leaves the workbooks by
+being named under "retired" there (step 0), and only so.
 
 A string nobody has translated is shown in English, so the site works in every language at once.
 Needs the transform group of scripts/requirements.txt (openpyxl, pandas, simplejson).
@@ -88,6 +91,40 @@ def add_to_template(sync, strings, check):
     return True
 
 
+def remove_retired(sync, path, retired, check):
+    """Takes the rows of the strings the pack no longer shows out of one workbook's Other sheet."""
+    import openpyxl
+    wb = openpyxl.load_workbook(path)
+    sync.resolve_formulas(wb, openpyxl.load_workbook(path, data_only=True), [])
+    ws = wb[SHEET]
+    header = sync.header_row(ws)
+    key_col = header[KEY_COLUMN]
+    gone = {sync.as_key(string) for string in retired}
+    rows = [r for r in range(2, ws.max_row + 1) if sync.as_key(ws.cell(row=r, column=key_col).value) in gone]
+    name = os.path.basename(path)
+    if not rows:
+        return False
+    print(f'{name}: {"would take out" if check else "taking out"} {len(rows)} row(s) of {SHEET} that the pack no longer shows')
+    for row in rows:
+        print(f'    {ws.cell(row=row, column=key_col).value!r}')
+    if check:
+        return True
+
+    for row in sorted(rows, reverse=True):
+        ws.delete_rows(row)
+    last = sync.last_row(ws, key_col)
+    for table in ws.tables.values():
+        start = table.ref.split(':')[0]
+        table.ref = f'{start}:{ws.cell(row=last, column=max(header.values())).coordinate}'
+        if table.autoFilter is not None:
+            table.autoFilter.ref = table.ref
+    with tempfile.NamedTemporaryFile(suffix='.xlsx', delete=False) as tmp:
+        wb.save(tmp.name)
+    sync.restore_parts(path, tmp.name)
+    shutil.move(tmp.name, path)
+    return True
+
+
 def add_translations(sync, language, texts, check):
     """Fills the empty Translated cells of one language workbook from strings.json."""
     import openpyxl
@@ -135,6 +172,9 @@ def main():
     with open(os.path.join(HERE, 'strings.json'), encoding='utf-8') as f:
         listed = json.load(f)
     strings = list(listed['strings'])
+    retired = list(listed.get('retired', {}).get('strings', []))
+    if set(retired) & set(strings):
+        raise SystemExit(f'strings.json lists as retired what it also lists as a string: {sorted(set(retired) & set(strings))}')
     translations = {language: texts for language, texts in listed.get('translations', {}).items() if language != 'about'}
     for language, texts in translations.items():
         unknown = [string for string in texts if string not in strings]
@@ -142,7 +182,12 @@ def main():
             raise SystemExit(f'strings.json translates into {language} what it does not list: {unknown}')
 
     sync = load_sync()
-    drift = add_to_template(sync, strings, args.check)
+    drift = False
+    if retired:
+        workbooks = sorted(name for name in os.listdir(sync.I18N) if name.endswith('.xlsx') and not name.startswith('~'))
+        for name in workbooks:
+            drift = remove_retired(sync, os.path.join(sync.I18N, name), retired, args.check) or drift
+    drift = add_to_template(sync, strings, args.check) or drift
 
     sync_script = [sys.executable, os.path.join(TRANSFORM, 'sync-i18n-sheets.py')]
     if args.check:

@@ -768,15 +768,20 @@ const writtenIn = folder => ({
         .map(name => [name, readFileSync(join(folder, 'out/cards/birds-plates', name))])),
 })
 
+// The painted scenes that were brought in, as decisions.json lists them: a record of the pack that says
+// it was edited passes the import only beside its row there.
+const scenesOf = records => ({ plates: decisions.scenes.plates.filter(row => row.state === 'in' && String(row.card) in records) })
+
 /**
  * Runs the import on these records in a folder of their own; `pictures` is where their pictures are,
- * and `heldBack` the plates its list of plates that are held back names.
+ * `heldBack` the plates its list of plates that are held back names, and `scenes` its list of painted
+ * scenes (the rows the committed list has for these records, where nothing else is given).
  */
-async function runImport(records, { pictures = packDir, mode = ['--list'], heldBack = {} } = {}) {
+async function runImport(records, { pictures = packDir, mode = ['--list'], heldBack = {}, scenes = scenesOf(records) } = {}) {
     const folder = mkdtempSync(join(tmpdir(), 'plates-'))
     try {
         writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: records }))
-        writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: heldBack }))
+        writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: heldBack, scenes }))
         const result = await run([...mode, '--records', join(folder, 'records.json'), '--decisions', join(folder, 'decisions.json'),
             '--pictures', pictures, '--out', join(folder, 'out')])
         return { ...result, written: result.code === 0 && mode.length === 0 ? writtenIn(folder) : undefined }
@@ -1034,8 +1039,10 @@ const REFUSED = [
     ['a book whose picture is not of one of its leaves', changed(PRINTED, plate => { plate.fetched.rendition.address = plates[NO_RIGHTS].fetched.rendition.address }),
         /"fetched\.rendition\.address": not a picture of a leaf of that book/],
 
-    // The settings of the cut: a quarter turn, a box of the page, the cutter's three numbers, and nothing else.
-    ['a cut turned by an eighth', changed(TURNED, plate => { plate.cut.turn = 45 }), /"cut": the settings the picture was cut with \(turn, box, threshold, minArea, holeArea\)/],
+    // The settings of the cut: a quarter turn, a box of the page, the cutter's three numbers, the places of a wash that is
+    // left out and of a pale part that is kept, and nothing else.
+    ['a cut turned by an eighth', changed(TURNED, plate => { plate.cut.turn = 45 }),
+        /"cut": the settings the picture was cut with \(turn, box, threshold, minArea, holeArea, wash, washTolerance, white\)/],
     ['a cut with a setting the cutter does not have', changed(TURNED, plate => { plate.cut.flip = true }), /"cut": the settings the picture was cut with/],
     ['a box that is no box', changed(TURNED, plate => { plate.cut.box = [10, 10, 5, 400] }), /"cut": the settings the picture was cut with/],
 
@@ -1134,9 +1141,10 @@ test('one line holds a plate back, the picture and the credit go, and taking the
     try {
         const [stays, moves] = [ONE, WITH_INSTITUTION]
         assert.notEqual(stays, moves)
-        writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [stays]: plates[stays], [moves]: plates[moves] } }))
+        const records = { [stays]: plates[stays], [moves]: plates[moves] }
+        writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: records }))
         const importWith = async (heldBack, mode = []) => {
-            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: heldBack }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: heldBack, scenes: scenesOf(records) }))
             return run([...mode, '--records', join(folder, 'records.json'), '--decisions', join(folder, 'decisions.json'),
                 '--pictures', packDir, '--out', join(folder, 'out')])
         }
@@ -1229,6 +1237,68 @@ test('a made-up plate from a book passes: the book\'s record, the leaf, and a pi
         const small = flatPicture(300, 300)
         const uncut = await runImport({ [MADE_UP_ID]: { ...madeUp, picture: { bytes: small.length, sha256: sha256(small) } } }, { pictures })
         assert.match(uncut.stderr, /the picture is \(300, 300\), not a WebP with transparency of \(446, 684\): it is not cut to the card/)
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// A plate whose bird stood in a painted scene is shown with the scene left out. That is an edit, and it is
+// said: the record says "edit", the list of painted scenes in decisions.json brings the plate in, and the
+// credit the import writes says "edited", which the site turns into "Edited for Wingsearch". The two go
+// together, shown here on the made-up plate: an edited plate whose record does not say so is refused, and so
+// is a record that says it of a plate that list does not bring in.
+test('an edited plate says so in its record and its credit, and a plate that was not edited cannot say it', needsPython, async () => {
+    const pictures = mkdtempSync(join(tmpdir(), 'plates-pictures-'))
+    try {
+        const picture = flatPicture()
+        writeFileSync(join(pictures, `${MADE_UP_ID}.webp`), picture)
+        const plain = { ...structuredClone(MADE_UP_RECORD), picture: { bytes: picture.length, sha256: sha256(picture) } }
+        const edited = { ...structuredClone(plain), edit: 'scene' }
+        const row = { card: Number(MADE_UP_ID), bird: plain.bird, leaf: plain.scan.page, state: 'in', batch: 1 }
+        const importOf = (plate, rows) => runImport({ [MADE_UP_ID]: plate }, { pictures, mode: [], scenes: { plates: rows } })
+
+        // Said in both places, it passes, and the credit carries the word.
+        const said = await importOf(edited, [row])
+        assert.equal(said.code, 0, said.stderr)
+        assert.deepEqual(said.written.credits, { [MADE_UP_ID]: { ...MADE_UP_CREDIT, edited: 'scene' } })
+        assert.match(said.stderr, /^1 plates pass: .*; 1 edited; /m)
+        // A plate that was not edited has no such word in its credit.
+        const unedited = await importOf(plain, [])
+        assert.equal(unedited.code, 0, unedited.stderr)
+        assert.deepEqual(unedited.written.credits, { [MADE_UP_ID]: MADE_UP_CREDIT })
+        assert.match(unedited.stderr, /^1 plates pass: .*; 0 edited; /m)
+
+        const refused = async (what, plate, rows, message) => {
+            const run = await importOf(plate, rows)
+            assert.notEqual(run.code, 0, `${what}: the import took it`)
+            assert.match(run.stderr, message, what)
+            assert.equal(run.written, undefined, what)
+        }
+        // An edited plate without the words.
+        await refused('a painted scene that was brought in, whose record does not say that it was edited', plain, [row],
+            /"edit": the plate is a painted scene that was brought in with its scene left out \("scenes" in decisions\.json\), and the record does not say so/)
+        await refused('a cut that leaves a wash out, in a record that does not say that the plate was edited',
+            { ...structuredClone(plain), cut: { wash: [[120, 80]] } }, [],
+            /"edit": the cut leaves a painted wash out \("cut\.wash"\), so the record says what was left out/)
+        // The words without an edit.
+        await refused('a record that says "edit" of a plate the list of painted scenes does not name', edited, [],
+            /"edit": the record says that the plate was edited, and "scenes" in decisions\.json does not bring it in/)
+        await refused('a record that says "edit" of a painted scene that was skipped', edited, [{ ...row, state: 'skipped', why: 'a reason, for this test' }],
+            /"edit": the record says that the plate was edited, and "scenes" in decisions\.json does not bring it in/)
+        await refused('a record that says "edit" of another leaf than the one that was brought in', edited,
+            [{ ...row, leaf: plain.scan.page.replace('n123', 'n124') }], /"edit": "scenes" in decisions\.json brings in another leaf for this card/)
+        // An edit the site has no words for.
+        await refused('an edit the site has no words for', { ...structuredClone(plain), edit: 'recoloured' }, [row],
+            /"edit": 'recoloured' is not something the site has words for \(scene\)/)
+        // A painted scene that the list brings in and that has no record.
+        const other = { ...row, card: 5, bird: 'American Coot' }
+        const noRecord = await importOf(edited, [row, other])
+        assert.match(noRecord.stderr, /^5 American Coot: "scenes" in decisions\.json brings the plate in, and there is no such record$/m)
+        // The places of a wash are whole pixels of the page.
+        for (const wash of [[], [[120]], [[120.5, 80]], [[-1, 80]], '120,80'])
+            await refused(`a wash at ${JSON.stringify(wash)}`, { ...structuredClone(edited), cut: { wash } }, [row], /"cut": the settings the picture was cut with/)
+        const washed = await importOf({ ...structuredClone(edited), cut: { wash: [[120, 80], [300, 90]], washTolerance: 30, white: [[200, 400]] } }, [row])
+        assert.equal(washed.code, 0, washed.stderr)
     } finally {
         rmSync(pictures, { recursive: true, force: true })
     }

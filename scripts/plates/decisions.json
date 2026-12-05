@@ -324,5 +324,13 @@
     "580": ["Sitta pygmaea"],
     "593": ["Piranga ludoviciana"],
     "703": ["Eudyptula minor"]
+  },
+  "scenes": {
+    "about": [
+      "The plates from books at the Internet Archive whose bird stands in a painted scene, each with its state.",
+      "The import reads this list: a plate that is 'in' was brought in with its scene left out, its record says",
+      "so (\"edit\": \"scene\") and its credit says that the plate was edited for Wingsearch; no other record may."
+    ],
+    "plates": []
   }
 }

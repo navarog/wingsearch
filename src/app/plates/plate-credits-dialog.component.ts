@@ -4,7 +4,9 @@ import { Store } from '@ngrx/store'
 import { Observable, combineLatest } from 'rxjs'
 import { map } from 'rxjs/operators'
 import { AppState } from '../store/app.interfaces'
-import { GROUND_TEXT, PlateCredit, PlatesService, SCAN_VIA, creditLine, groundDetail, groundFacts, scanWords } from './plates.service'
+import {
+  GROUND_TEXT, PlateCredit, PlatesService, SCAN_VIA, creditLine, editWords, groundDetail, groundFacts, scanWords,
+} from './plates.service'
 import { TranslatePipe } from '../translate.pipe'
 
 export interface PlateCreditRow {
@@ -28,9 +30,10 @@ export interface PlateCreditRow {
 }
 
 /**
- * The credits list, "Plate credits": every historical plate with its artist, work, year, who made
- * the scan where its page says, its source with a link to the scan's page, and the ground on which
- * it is public domain, with the facts that ground has beside it. Built from
+ * The credits list, "Plate credits": every historical plate with its artist, work, year, that it
+ * was edited for this site where it was, who made the scan where its page says, its source with a
+ * link to the scan's page, and the ground on which it is public domain, with the facts that ground
+ * has beside it. Built from
  * `assets/data/plates.json`, the manifest `test/plates.test.mjs` holds to the pictures, so a plate
  * cannot ship without appearing here.
  */
@@ -56,6 +59,11 @@ export class PlateCreditsDialogComponent {
   /** The words before and after the source's name in the line that names who made the scan. */
   scan(row: PlateCreditRow): [string, string] {
     return scanWords(row, this.words(SCAN_VIA))
+  }
+
+  /** That a row's plate was edited for this site, in the words its credit under the plate has; nothing for any other. */
+  edited(row: PlateCreditRow): string {
+    return editWords(row.credit, text => this.words(text))
   }
 
   /** What a row's ground has beside it, as under a card's plate: what the record of the book says of rights, the year an artist died. */

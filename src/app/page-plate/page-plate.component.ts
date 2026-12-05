@@ -2,14 +2,15 @@ import { AfterViewInit, Component, ElementRef, Input, OnChanges, OnDestroy, View
 import { MatDialog } from '@angular/material/dialog'
 import { TranslatePipe } from '../translate.pipe'
 import { openPlateCredits } from '../plates/plate-credits-dialog.component'
-import { GROUND_TEXT, SCAN_VIA, creditLine, groundDetail, groundFacts, scanWords } from '../plates/plates.service'
+import { GROUND_TEXT, SCAN_VIA, creditLine, editWords, groundDetail, groundFacts, scanWords } from '../plates/plates.service'
 import { Plate } from './page-plates.service'
 
 /**
  * A card's plate on the card's page: the picture with its credit under it. The credit is the
- * artist, the work and the year, who the scan comes from where its page says, the source's name
- * as the link to the scan's page, and the ground on which the plate is in the public domain, with
- * the facts that ground has beside it for this plate.
+ * artist, the work and the year, that the plate was edited for this site where it was, who the
+ * scan comes from where its page says, the source's name as the link to the scan's page, and the
+ * ground on which the plate is in the public domain, with the facts that ground has beside it for
+ * this plate.
  *
  * The picture is put in when its place comes into view and not before: on a phone it is at the
  * end of the page. While a page has a plate only for a visitor who chose the plates, the card
@@ -49,6 +50,11 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
 
   get credit(): string {
     return creditLine(this.plate.credit)
+  }
+
+  /** "Edited for Wingsearch: painted scene removed." for a plate that was edited, in the reader's language; nothing for any other. */
+  get edited(): string {
+    return editWords(this.plate.credit, text => this.words(text))
   }
 
   /** The words before and after the source's name in the line that names who the scan comes from. */

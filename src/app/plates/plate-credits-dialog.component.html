@@ -16,6 +16,9 @@
         <li>
           <span class="bird">{{row.name}}</span>
           <span class="credit">{{row.line}}</span>
+          @if (edited(row); as said) {
+            <span class="edited">{{said}}</span>
+          }
           @if (row.scan) {
             <span class="source">{{words('Scan')}}:
               {{scan(row)[0]}}<a [href]="row.page" target="_blank" rel="noopener noreferrer"

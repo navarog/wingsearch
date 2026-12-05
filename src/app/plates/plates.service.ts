@@ -8,6 +8,13 @@ import { PLATES } from '../store/asset-packs'
 /** Why a plate is in the public domain. `scripts/plates/import-plates.py` decides which applies. */
 export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication' | 'printed-by-1849'
 
+/**
+ * What was left out of a plate for this site besides the paper around the picture. `scene`: the
+ * bird stood in a painted scene, and the scene behind it is not shown. The import gives it to the
+ * plates whose record says so, and to no other.
+ */
+export type PlateEdit = 'scene'
+
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
   artist: string
@@ -37,6 +44,8 @@ export interface PlateCredit {
   noticeYear?: number
   /** Scientific names of other species drawn on the same plate */
   also?: string[]
+  /** The plate was edited for this site: what was left out of it. The credit says so. */
+  edited?: PlateEdit
 }
 
 export type PlateCredits = Record<string, PlateCredit>
@@ -80,6 +89,19 @@ export const GROUND_TEXT: Record<PlateGround, string> = {
   'printed-by-1849': 'Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than ' +
     '70 years ago',
 }
+
+/**
+ * What the credit of an edited plate says, under the artist's name and in the list of all credits:
+ * keys of the `Other` translation sheet. Wingsearch is the site's name and stays as it is. A plate
+ * that is not edited is shown as it was drawn, and its credit has no such line.
+ */
+export const EDIT_TEXT: Record<PlateEdit, string> = {
+  scene: 'Edited for Wingsearch: painted scene removed.',
+}
+
+/** That sentence in the reader's language, or nothing for a plate that was not edited. */
+export const editWords = (credit: Pick<PlateCredit, 'edited'>, words: (text: string) => string): string =>
+  credit.edited && EDIT_TEXT[credit.edited] ? words(EDIT_TEXT[credit.edited]) : ''
 
 /**
  * The facts a ground can have beside it, each a sentence of its own after the ground and a key of
