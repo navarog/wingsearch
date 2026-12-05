@@ -55,7 +55,8 @@ test('the command in the message is a script of package.json that runs the scrip
 // ---- The check can fail ----
 
 test('a sentence joined to the next, and a long line put in, are named with their line', () => {
-  const text = read('CLAUDE.md')
+  // The file as the script writes it, so that a file that is out of form fails one test, the first.
+  const text = sentenceLines(read('CLAUDE.md'))
   const lines = text.split('\n')
   // Two lines of one paragraph, each a whole sentence: joined, they are no longer a sentence a line.
   const at = lines.findIndex((line, i) => i > 0 && /^[A-Z`].*\.$/.test(line) && /^[A-Z`].*\.$/.test(lines[i + 1] ?? ''))
@@ -443,7 +444,7 @@ function wrapped(text, width) {
 
 for (const file of FILES) {
   test(`${file}: wrapped at a width, the text comes back to the same lines`, () => {
-    const text = read(file)
+    const text = sentenceLines(read(file))
     for (const width of [100, 72, 40]) {
       const narrow = wrapped(text, width)
       assert.ok(narrow.split('\n').length > text.split('\n').length, `wrapping at ${width} changed nothing`)
