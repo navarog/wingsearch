@@ -1458,7 +1458,8 @@ Three birds have it (Wrybill, Peregrine Falcon, Acorn Woodpecker); every other c
   `e2e/bird-side.spec.ts` holds the credit back,
   lets it go and requires every part of the sheet to begin where it began:
   at the widths of each layout in English,
-  and at the narrowest credit of each layout in every language.
+  and in every language on a screen 320px wide,
+  where a credit is narrowest.
 - **On paper.**
   A card's page is a dialog the size of the window with a scroller in it, so a printer gets its first screen; that is still so for a page without the part.
   Where a page has it,

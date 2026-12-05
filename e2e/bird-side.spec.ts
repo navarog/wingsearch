@@ -567,26 +567,22 @@ test('on paper a page with the bird side runs over as many sheets as it needs, a
 // tall. The page holds that room from 1200px for every plate. Below 1200px it holds it on a page that
 // goes on with the bird side: the room of the narrowest column a plate has (from 1200 to 1423px),
 // which is enough for a credit that is nowhere narrower than in that column. Some of a credit's
-// words follow the language and take more lines in one than in another, so the narrowest credit of
-// each layout is also held to its room in every language of the site.
+// words follow the language and take more lines in one than in another, so the narrowest credit
+// there is, on a screen 320px wide, is also held to its room in every language of the site.
 const PLATES: Record<string, unknown> = JSON.parse(repo('src/assets/data/plates.json')).plates
 const WITH_PLATE = BIRDS.filter(({ id }) => id in PLATES)
 const OTHER_LANGUAGES = readdirSync(join(__dirname, '..', 'src/assets/data/i18n')).map(file => file.replace(/\.json$/, ''))
 
-test('with the historical plates chosen, nothing under the plate of a bird’s page moves when the plate’s credit arrives', async ({
-  page, context, baseURL, isMobile,
-}) => {
-  test.slow()
-  expect(WITH_PLATE.map(bird => bird.name), 'the birds that have a plate and a bird side').toContain('Wrybill')
+/** A visitor who has chosen the plates, and the file of credits held back until `arrive()` lets it go. */
+async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL: string) {
   const { hostname } = new URL(baseURL)
-  await context.addCookies(Object.entries({ consent: 'denied', assetPack: 'plates' })
-    .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
-  // The file of credits is held back until the test lets it go.
-  let held = false
-  let arrive = () => {}
+  const cookie = (name: string, value: string) => context.addCookies([{ name, value, domain: hostname, path: '/wingsearch' }])
+  await cookie('consent', 'denied')
+  await cookie('assetPack', 'plates')
+  const file = { held: false, arrive: () => {} }
   await page.route(/\/assets\/data\/plates\.json$/, async route => {
-    await new Promise<void>(done => { arrive = done; held = true })
-    held = false
+    await new Promise<void>(done => { file.arrive = done; file.held = true })
+    file.held = false
     await route.continue()
   })
   const plate = page.locator('.card-page .sheet app-page-plate')
@@ -622,17 +618,25 @@ test('with the historical plates chosen, nothing under the plate of a bird’s p
     await expect(plate.locator('.frame')).toHaveCount(1)
     await expect(plate.locator('figcaption')).toBeEmpty()
     await expect(plate.locator('img')).toHaveCount(0)
-    await expect.poll(() => held, 'the page has asked for the file of credits').toBe(true)
+    await expect.poll(() => file.held, 'the page has asked for the file of credits').toBe(true)
     await page.evaluate(() => document.fonts.ready)
     await twoFrames()
     const before = await sheet()
-    arrive()
+    file.arrive()
     await expect(plate.locator('figcaption .credit')).not.toBeEmpty()
     await page.evaluate(() => document.fonts.ready)
     await twoFrames()
     return { before, after: await sheet() }
   }
+  return { withAndWithout, inLanguage: (language: string) => cookie('language', language) }
+}
 
+test('with the historical plates chosen, nothing under the plate of a bird’s page moves when the plate’s credit arrives', async ({
+  page, context, baseURL, isMobile,
+}) => {
+  test.slow()
+  expect(WITH_PLATE.map(bird => bird.name), 'the birds that have a plate and a bird side').toContain('Wrybill')
+  const { withAndWithout } = await plateWithLateCredit(page, context, baseURL)
   const widths = isMobile ? [[320, 640], [390, 844], [760, 900]] : [[761, 800], [900, 800], [1199, 800], [1200, 800], [1280, 800]]
   for (const { id, name } of WITH_PLATE) {
     // The plate's narrowest column, at 1200px: the room the page holds there, and how wide the credit is.
@@ -651,13 +655,22 @@ test('with the historical plates chosen, nothing under the plate of a bird’s p
       }
     }
   }
-  // In the other languages, where the credit is narrowest in this layout.
-  const [narrowest, height] = widths[0]
+})
+
+// The same in every other language of the site, where the credit is narrowest of all: on a screen
+// 320px wide. From 761px a credit under a plate is 330px wide, wider than there and wider than in
+// the plate's own column, where e2e/plates.spec.ts holds the longest credits in every language.
+test('in every language, the credit of a plate that the bird side follows is inside the room held for it, and nothing moves', async ({
+  page, context, baseURL, isMobile,
+}) => {
+  test.skip(!isMobile, 'a phone: the narrowest credit is on its narrowest screen')
+  test.setTimeout(240_000)
+  const { withAndWithout, inLanguage } = await plateWithLateCredit(page, context, baseURL)
   for (const language of OTHER_LANGUAGES) {
-    await context.addCookies([{ name: 'language', value: language, domain: hostname, path: '/wingsearch' }])
+    await inLanguage(language)
     for (const { id, name } of WITH_PLATE) {
-      const { before, after } = await withAndWithout(id, narrowest, height, language)
-      const at = `${name} at ${narrowest}px in ${language}`
+      const { before, after } = await withAndWithout(id, 320, 640, language)
+      const at = `${name} at 320px in ${language}`
       expect(after.parts, `${at}: where the parts of the page begin once the credit is there`).toEqual(before.parts)
       expect(after.lines, `${at}: the credit is no taller than the room held for it`).toBeLessThanOrEqual(after.room + 0.5)
     }

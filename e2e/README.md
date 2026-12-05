@@ -568,7 +568,8 @@ With cookies accepted, nothing the bird side does may add a command for the anal
 With the historical plates chosen and the file of credits held back until the page is drawn,
 every part of the sheet must begin where it began once the credit is there:
 at the widths of each layout in English,
-and at the narrowest credit of each layout in every language.
+and in every language on a screen 320px wide,
+where a credit is narrowest.
 The credit must be inside the room the page held for it, and below 1200px that room must be the room of the plate's narrowest column.
 On paper (`print` media) the page must be let go of its scroller, so that a printer has all of it.
 And a bird without a bird side must ask for nothing of it.
