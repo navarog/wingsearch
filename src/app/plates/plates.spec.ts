@@ -552,7 +552,8 @@ describe('historical plates', () => {
         page: 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up',
         ground: 'us-before-1929', last: 'Ben Example', died: 1927, rights: 'none',
       } } }, false)
-      const marks = () => Array.from(el.querySelectorAll('figcaption .fact')).map(fact => [fact.getAttribute('lang'), fact.getAttribute('dir')])
+      const marks = () => Array.from(el.querySelectorAll('figcaption .fact'))
+        .map(fact => [fact.getAttribute('lang'), fact.getAttribute('dir')])
       const again = (extra: Partial<AppState>) => {
         store.setState(state(PLATES, extra))
         fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
