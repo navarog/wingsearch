@@ -318,12 +318,21 @@ describe('DisplayComponent, a card of each kind that has closed', () => {
     })
   }
 
-  it('leads nowhere while a card of another kind is still open', () => {
+  it('leads nowhere when a bonus card closes under a page that is still open', () => {
     card$.next(anatomist)
     card$.next(osprey)
     close('1')
     expect(navigateByUrl).not.toHaveBeenCalled()
     close('0')
+    expect(navigateByUrl.calls.allArgs()).toEqual([['/']])
+  })
+
+  it('leads nowhere when a page closes under a bonus card that is still open', () => {
+    card$.next(osprey)
+    card$.next(anatomist)
+    close('0')
+    expect(navigateByUrl).not.toHaveBeenCalled()
+    close('1')
     expect(navigateByUrl.calls.allArgs()).toEqual([['/']])
   })
 })
