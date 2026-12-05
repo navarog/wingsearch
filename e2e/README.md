@@ -502,6 +502,146 @@ by which Material shows a tooltip to a mouse (with a phone's user agent a tap br
 After either kind of press the walk goes on when no tooltip is left.
 With `E2E_PICTURES=<folder>` the walk leaves a picture of each of its states in that folder.
 
+[typo-search.spec.ts](typo-search.spec.ts) checks the note above the cards when a misspelt name is guessed.
+[sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck cards` and checks the chips under the search box:
+that each is a button named `Filter understood: Wetland. Remove.`,
+at least 44px tall on the phone and in view under the box;
+that removing one leaves the other,
+searches the removed words as plain text and moves the focus;
+that Delete removes one from the keyboard;
+and that a search which already finds cards gets no chips.
+Two tests are about where the row stands:
+on the wide screen the first row of cards is where it was before the chips appeared,
+on the phone it is below them;
+and twelve chips under the open filter panel,
+which need 140px where the panel leaves 100px,
+end above the cards instead of on them.
+Two more are the row beside the link to the rules question page,
+for a visitor who has answered the banner,
+at the project's size and at 900px wide:
+with the panel closed the link is under the row,
+and from 850px neither it nor the first card moves when chips appear;
+with the panel open twelve chips push the link and the cards down and the link stays 12px under the row;
+in both,
+every chip and the link take a press at the middle and just inside each end.
+One removes the last chip with a tap on the phone and with the mouse on the wide screen:
+the mouse leaves the focus in the search box,
+the tap does not,
+because a phone opens its keyboard for a focused text box.
+
+The second half of that file is the sentence beside the rest of the search form.
+In the address:
+typed letter by letter the sentence is one step of the history and is written as `find`,
+as it was typed,
+with no filter of the panel beside it;
+the copied address shows the same cards and the same chips in a second browser profile;
+a removed chip is written as `plain`,
+survives a reload,
+travels with the link,
+comes back with Back and goes again with Forward;
+and Back and Forward step through a sentence,
+a filter switched beside it and a card,
+with the chips following.
+Enter in the field leaves the chips, the list, the address and the filter panel as they were, and Space and Enter on a chip remove it without opening or closing the panel.
+A misspelt name alone is still guessed and gets no chips, from a link too, and beside a filter word the chip, the note and the card stand one above the other.
+A link with a sentence and panel filters shows the cards that fit both and sets no control, and a filter that contradicts the sentence leaves the list empty under the chips.
+The word `images` alone still shows the "Bird display" select and no chips.
+Two tests go from a sentence to the daily puzzle:
+by the link on the list,
+after a chip was removed,
+the puzzle's address holds nothing of the search and nothing a game types there is written to it,
+and Back finds the sentence,
+the chip that was kept,
+the removed one still removed and the same cards,
+at an address that names no bird of the game;
+and a link to the puzzle that carries a sentence opens the puzzle at its plain address,
+with no chip.
+What Analytics is told is in [view-address.spec.ts](view-address.spec.ts): two of its tests type or open a sentence with a removed chip and fail if a word of it reaches the stand-in for the tag.
+
+[chips-first-visit.spec.ts](chips-first-visit.spec.ts) is the chips on a first visit, with the cookie banner unanswered.
+From 850px wide the banner stands in the room under the closed panel, which is where the row of chips is, and it used to lie over the right end of the row.
+The file sets its own window sizes (850x800, 900x700, 1024x768, 1280x800, 1366x768, 1440x900 and 390x844) and runs each in both projects.
+It types a sentence of six chips,
+one of five,
+one with a note after the chips and one whose note holds a word too long for any row,
+and asks for each what a click at the middle and at the cross of every chip,
+at the middle of every note and at the middle of the banner's two buttons would hit;
+the row and the banner may share no room,
+and no chip or note may reach out of the row or of the window.
+Then it removes the last of six chips with a real click on its cross and answers the banner.
+A second test does the same with the filter panel open,
+each point scrolled to the lower edge of the window,
+and a third (from 850px) holds the banner,
+the rules link and the first card to where they were before the first chip appeared.
+A fourth is the link to the rules question page,
+which on a first visit follows the form instead of standing in the foot of its room:
+with each of those sentences and one of sixteen chips,
+and then with the panel open,
+it has to start below the row and below the banner,
+above the list,
+and take a press at its middle and just inside each end.
+The banner has to be whole inside the window as well: its buttons are at its left, and a row that kept its width would push its right half out while the buttons stayed in reach.
+
+[chips-and-links.spec.ts](chips-and-links.spec.ts) is the chips beside the two links under the search panel, to the rules question page and to the daily puzzle.
+From 850px wide those links are pulled up into the foot of the room under the closed panel, which is where the chips stand; while the chips show anything the links follow the form in the flow instead.
+The file sets its own widths (320, 360, 390, 414, 600 and 760px in the phone project, 849, 850, 1000, 1199, 1280 and 1440px in the desktop one),
+each on a first visit and after the banner was declined.
+With nothing typed,
+one chip,
+six chips,
+a row that holds only notes (one of them "Not used") and sixteen chips,
+no chip,
+note,
+button of the banner or link may share room with another,
+no link with the row or with the banner,
+and the list and the first card start below them all.
+Every chip is pressed at its middle and at its cross,
+every note and each button of the banner at its middle,
+and each link at thirteen points:
+its middle,
+the middle of each edge,
+the four corners of its drawn shape and the four corners of its box.
+A link is a pill and a browser's hit test follows the rounding, so at the corners of the box the press has to land in the link's own element, which is to say on nothing that lies over it.
+While the row shows anything the row of links may have no negative margin.
+A second group (from 850px) holds the links and the first card to where they were with nothing typed,
+for the three sentences whose row fits the room,
+on a first visit and after Decline,
+and then opens the filter panel,
+where for a visitor who has answered one line of chips pushes the links and the list down and lies on neither.
+A last test makes the links stand one under the other at 850 and 1280px, as they do on a phone, and holds the same: the room the chips leave the links does not rest on their row being one line.
+
+[question-leaves.spec.ts](question-leaves.spec.ts) is the moment the banner leaves the search form:
+Accept,
+Decline,
+and the footer's "Cookie settings" before an answer,
+after which it floats in the corner.
+From 850px wide the room under the closed panel is then the 300px every other visitor has, with the two links in its foot, and the list has to be at its place in one step.
+For one build it slid there: the cards jumped up to the panel and came down again over 225 ms.
+The tests read where the list starts in every frame from the click until it has stood still for thirty frames,
+with nothing typed and with a sentence of six chips,
+at 1280x800,
+1024x768 and 1920x1080 (in the desktop project) and once on the phone.
+Every frame has to show the list where it was or where it rests,
+never above where it was on a wide window,
+with nothing animating on the row of chips;
+at rest it is 300px under the closed panel,
+and where a visitor who has answered finds it after a reload.
+After the footer's link, answering the floating banner must move nothing.
+On the site without the row of chips the first card does not move on a wide window (616px at 1280x800,
+613.1 at 1024x768,
+641.2 at 1920x1080:
+the banner and the link under it take what the room takes),
+and on the phone it goes from 373 to 152 in one step.
+That is the English banner, 200px tall.
+The German one is 240px,
+so on the German site the list starts 40px lower and goes up by that when the banner leaves,
+with and without the row of chips;
+the same is asked there at 1280x800,
+by the banner's own height:
+one step up,
+by exactly what it is taller,
+for the answer and for the footer's link.
+
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address.
 It filters the list and reloads;
 opens the copied address in a second browser profile and compares the figures and the cards in order;

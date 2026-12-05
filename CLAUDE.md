@@ -60,6 +60,12 @@ and they are why the coverage figure now includes component files.
 and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page").
 `search.component.spec.ts` also renders the real search template, to cover the toggle's keyboard handling.
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
+The sentence search (see "Reading a search as a sentence") has three:
+`sentence-search.spec.ts` for the parser as plain functions,
+`sentence-search.reducer.spec.ts` for what the reducer does with a reading,
+including its rule with the filter panel,
+and `sentence-search.eval.spec.ts`,
+which measures the search on 398 queries and holds it to floors.
 `src/app/ruling-source.pipe.spec.ts` checks that every site the rulings cite has a spoken name (see "Routing and card detail").
 `src/app/offline-files.spec.ts` covers handing the files a first visit has loaded to the service worker (see "What the service worker keeps for a visit without a connection").
 `src/app/store/view-address.spec.ts` and `src/app/view-address.service.spec.ts` cover the view kept in the address,
@@ -129,6 +135,9 @@ and no group the worker fetches by itself reaches a bird picture,
 a link-preview picture,
 a card's page or the card data (see "What the service worker keeps for a visit without a connection").
 `test/i18n-markers.test.mjs` holds the language files to the symbols the site has pictures of (see "Internationalization").
+`test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
+and the language file made from it,
+to having each key once and every row the chips of a sentence read (see "Internationalization").
 `test/fan-card-corrections.test.mjs` pins nine fields of the fan-designed promo packs that were corrected against the publisher's card files (eight slips of punctuation,
 and American Wigeon's beak,
 which counts both ways),
@@ -217,6 +226,13 @@ the card dialog,
 a `/card/<id>` deep link,
 a language switch,
 the closest-name note for a misspelt search,
+the chips of a search read as a sentence (each a named button,
+44px tall on the phone,
+removable by tap and by keyboard,
+never over the cards) and that sentence beside the rest of the form (in the address and in a link,
+with Enter,
+with a misspelt name,
+with the panel's filters and with the word `images`),
 the species links in a bird's dialog (the addresses, a new tab, and no request to those sites),
 Back/Forward between cards (the dialog shows the card the address names, the list keeps its scroll position and focus returns to the tile),
 the keyboard and screen-reader names (Enter and Space open each kind of card from its tile, the dialog takes the focus and is named after the card, and the icon-only controls have names),
@@ -230,6 +246,14 @@ the keyboard,
 and the card search before,
 during and after),
 that with the cookie banner unanswered every control of the open filter panel takes its own taps,
+and so does every chip of a sentence,
+at its middle and at its cross,
+with the banner beside the row and never over it,
+that the chips,
+the banner's buttons and the two links under the search panel never lie over one another and the list starts below them all (`e2e/chips-and-links.spec.ts`,
+at twelve widths,
+before the banner is answered and after),
+that the list goes to its place in one step when the banner is answered or sent to the corner by the footer's link,
 and the view in the address (a reload,
 a copied address in a second browser,
 Back and Forward through filters,
@@ -647,7 +671,13 @@ The steps are:
    the 60 closest names are filtered,
    then cut to 6,
    so filtering out the very closest does not leave the page empty.
-7. Recomputes `displayedStats` and re-paginates.
+7. If there is still nothing — no card text matched and no name was close — reads the query as a sentence (`cheap wetland birds that tuck cards`),
+   applies the phrases it knows as filters on top of the panel's,
+   sends the rest to the text search,
+   and sets `state.understood` to how it was read,
+   which the chips under the search box show.
+   See "Reading a search as a sentence" below.
+8. Recomputes `displayedStats` and re-paginates.
 
 Step 6 is in [src/app/store/name-suggest.ts](src/app/store/name-suggest.ts):
 edit distance over every run of words in each card's name in the current language and its English name,
@@ -686,6 +716,284 @@ Two details make it work:
 
 Measured in headless Chrome at 1400×1000, first card in the DOM went 199–206 ms → 159–171 ms with no change to FCP.
 A language change replaces both wrappers with cold ones, and because `setLanguage`/`resetLanguage` re-run the stored query through them, an empty query re-arms the idle warm-up there too.
+
+### Reading a search as a sentence
+
+The text search wants every typed word in one card, so `cheap wetland birds that tuck cards` found nothing: no card says `cheap`.
+[src/app/store/sentence-search.ts](src/app/store/sentence-search.ts) reads such a query as the phrases it knows — a habitat,
+an expansion,
+a nest type,
+a food and a food cost,
+a comparison on wingspan,
+points or eggs,
+a power colour,
+predators and flocking birds,
+hummingbirds,
+a beak direction,
+the Fan Art Pack — and the words left over.
+It is a vocabulary table and a few patterns for numbers: plain functions, no model, no network, no dependency (17.3 kB minified, 6.8 kB gzipped on its own).
+`searchSentence` in the reducer turns a reading into a result.
+
+- **It only ever fills a page that was empty.**
+  The order in `applySearch` is the text search, then the closest names for the whole query, then the sentence, and each runs only when the one before found nothing.
+  So a query that shows cards today shows exactly those cards, and gets no chips.
+  The price is that a query with a coincidental text hit is not read:
+  `wetland` alone still shows the 28 cards whose text says wetland,
+  not the wetland birds,
+  and `grassland only` and `star nest birds` are answered by the text search too.
+  Reading those would change what a working query returns, which this feature was told not to do.
+- **The filter panel always wins, and is never written to.**
+  A sentence does not move a control and does not touch `state.query`, which stays the query as the form dispatched it.
+  `narrowQuery` applies the phrases *on top of* the panel's state for that one search,
+  so the result is the intersection:
+  a panel set to forest and bowl nests keeps both through `cheap birds that tuck` (three birds) and shows its own 171 cards again once the sentence is deleted.
+  A phrase cannot switch on an expansion or a card type the panel has switched off,
+  and a phrase the panel contradicts (the panel excludes wetland, the sentence asks for it) gives an empty page with the chips still showing why.
+  Three things a sentence can ask for have no control in the panel — not a predator, not flocking, has or lacks a power — and go to `narrowResults` as its `keep` argument.
+- **Removing a chip turns its words back into text.**
+  `SearchQuery.asText` lists the phrases the player removed; the reader leaves their words to the text search, kept exactly as typed.
+  It takes a removed phrase out *after* the sentence is read,
+  not before:
+  read first,
+  `not oceania or european` is two negated chips,
+  and removing the one that carries the `not` leaves the other negated.
+  A phrase typed twice is one chip, because removal goes by the phrase's words.
+  `stillTyped` drops an entry as soon as its words leave the box, and Reset or clearing the box empties the list, so a removed chip cannot haunt a later search.
+- **In the address a sentence is the search text, and a removed chip is `plain`.**
+  The view in the address (see "View in the address") writes `query.main` as `find`,
+  as it was typed,
+  and nothing for the filters a sentence was read as,
+  because a sentence sets no control:
+  `?find=cheap%20wetland%20birds%20that%20tuck%20cards`.
+  A link therefore opens the same reading for whoever follows it, and panel filters in the same link narrow it as they do on screen.
+  `asText` is the one field the sentence search adds to `SearchQuery`,
+  and its place in the address is `plain`,
+  a list after `find` (`&plain=wetland,not%20oceania`);
+  without it a reload or a link brought every removed chip back.
+  It is read only beside a `find` that still holds its words (`stillTyped`), so a `plain` on its own, or one left in a link whose text was edited, is ignored.
+  Removing a chip is a Back step of its own.
+  When typing takes a removed chip's words out of the box the form forgets the chip in the same change,
+  and `ViewAddressService.show` counts that as the typing it is,
+  or each such letter added a history entry.
+  **`plain` is words of the visitor's search**,
+  so it is one of `VIEW_PARAMS` and is kept from Analytics with the rest of the view;
+  `e2e/view-address.spec.ts` types a sentence,
+  removes a chip and fails if a word of either reaches the stand-in tag.
+  A misspelt name alone (`?find=ospray`) is still answered by the name guess and `images` alone still only shows the pack select: neither is read as a sentence, from a link either.
+- **A card's name beats the vocabulary.**
+  `Forest Owlet`, `White Stork` and `Fish Crow` are made of filter words.
+  `nameIndex` holds every run of two or more words of a bird's name that has a telling word in it (longer than three letters and not grammar) and that neither starts nor ends on grammar or a word of one or two letters,
+  and a run the query contains is kept as text.
+  Without the telling-word rule `of the` (Andean Cock-of-the-Rock) was a card name; without the rule about the ends `and white` (Black-and-White Warbler) was, and `pink and white powers` showed nothing.
+  A whole name counts however it starts.
+  A run made only of filter words and grammar is not a name either: `giant fish eaters` are big birds that eat fish, though `giant fish` is two words of Giant Fish Owl.
+  A bonus card's name counts only whole, or `a large bird` would be one.
+- **A negation holds for its list, and only for a bare one.**
+  `not oceania or european`,
+  `without bowl or cavity nests`,
+  `no fish, rodents or seeds` and `neither fish nor rodents` leave out every item:
+  a negated phrase passes its `not` to the next phrase of the same kind when only `and`,
+  `or` or a comma stands between them,
+  with at most an article (`a`, `an`, `the`, `any`, `their`) or the noun (`birds`, `cards`, `ones`).
+  Read the other way, the page showed exactly the cards that were to be left out.
+  Every other word ends its reach (`carries`),
+  because the next item then says for itself how it is meant:
+  `with`,
+  a verb or `that` (`without a bowl nest and with a cavity nest`, `don't eat fish and eat rodents`; carried across those, the page showed the birds *without* the thing that was asked for),
+  a preposition said again after `and` or a comma (`not in the forest and in the wetland` wants the wetland),
+  and any word that is not filler at all (`not oceania but european`).
+  After `or` a repeated preposition stays in the list: `not from oceania or from europe` leaves out both.
+  Nor does a negation pass to another kind of thing (`not forest or bowl nests` wants bowl nests).
+  `FILLER` is the list a negation is looked for *across* to find its own item (`don't eat fish`),
+  and `sentence-search.spec.ts` tries every word of it between two items of every kind,
+  so a word added there has to be sorted into articles,
+  prepositions or the words that end a list.
+  A negated comparison is turned round (`not under 30cm` is 30 cm or more);
+  a negated exact number,
+  range or size word (`not worth 5 points`, `not cheap`) has no control in the panel and is named under `Not used`,
+  negation and all,
+  when the sentence has a filter or a card name beside it (`forest birds not worth 5 points`).
+  Typed alone it is not read and the page stays empty.
+- **A range is one phrase.**
+  `between 50 and 75 cm`, `50-75cm`, `50 to 75 cm` and `from 2 to 3 eggs` all set the panel's range with both ends included; the tokenizer turns a dash between two digits into `to`.
+  Read as two numbers, `wingspan 50-75cm` asked for 50 cm and 75 cm at once and showed the twelve `*` birds.
+  The unit may be written on both numbers or on the first alone (`between 30cm and 50cm`, `2 eggs to 4 eggs`, `30cm-50cm`, `30cm to 50`):
+  the tokenizer turns a dash after a number's unit into `to` as well,
+  and the spec tries every unit of `UNITS` in twenty spellings.
+  Two different units are two numbers (`5 points to 7 eggs`), and so are two numbers joined by a bare `and` (`30cm and 50cm`): `and` makes a range only after `between`.
+- **`ground` is the ground nest only in a list of nests** (`ground or cavity nests`, `bowl, ground or star nests`).
+  Alone it is in too many power texts.
+- **A text of more than 100 words is not read**, and a run of words is tried as a card name only up to the length of the longest name.
+  Before both, every run of the typed words was tried, which is cubic: a pasted page of 800 words froze the tab for ten seconds.
+  Now 100 words are read in under a millisecond and searched in about 8 ms (Node, warm), and 800 words cost what they cost before the feature.
+  A number stuck to its unit counts as two words.
+- **Leftover words are tried stem first.**
+  For each word:
+  the stem (`owls` → `owl`; the search matches the start of a word, so the stem finds what the word finds and its other forms),
+  then the word as typed,
+  then the cards' own word for it (`SYNONYMS`: `store` → `cache`, `migrate` → `move`).
+  The first text that finds cards wins, so a rewrite is never used where the plain words work.
+  A word that has a rewrite of its own skips the stem, because `stored` stems to `stor` and finds the storks.
+  After that:
+  a misspelled name among filters (`wetland ospray`, whole words only — `hunt` is not the start of Bunting),
+  then several kinds of bird at once (`herons egrets` shows both),
+  and only then,
+  and only when there is a phrase or a card name to stand on,
+  the words no card has are set aside and named in the note under the chips (`Not used: …`).
+  A negation the search cannot honour (`that don't lay eggs`) is named there with the words under it instead of being searched as if it were not negated,
+  and so is a lone leftover character (`cheap wetland birds 7`),
+  which is too short to search for.
+  With nothing to stand on — `that don't lay eggs` typed alone — the sentence is not read and the page stays empty, as before.
+- **The `*` wingspans.**
+  Twelve flightless birds are printed with `*` for a wingspan.
+  They pass every wingspan comparison, in the sentence because it sets the panel's own range and the panel passes them.
+  Any other place that judges a wingspan has to agree with that, including the truth labels the evaluation uses.
+- **Other languages get the site's own labels and nothing else.**
+  The English vocabulary is read in every language.
+  On top of it `sentenceReader` takes the `Other` sheet's translations:
+  the five power titles (`1x zwischen deinen Zügen` is the pink power),
+  and whatever a translator writes for a chip label,
+  which is then also what the search box understands in that language.
+  There is no hand-written vocabulary for another language.
+  Of the 50 translated power titles across the ten languages that have them, typed alone 29 are read as the colour and 21 already find cards as text, so the gate above leaves them alone.
+
+`state.understood` is `{ chips, text, either, unused }`.
+[UnderstoodComponent](src/app/search/understood/understood.component.ts) renders it:
+one real `button` per phrase,
+named by an `aria-label` (`Filter understood: Wetland. Remove.`; built from visually hidden text instead, the name came out as `Wetland . Remove.`),
+44px tall below 600px or on a coarse pointer,
+removable with a click,
+Enter,
+Space,
+Delete or Backspace,
+and a `role="status"` line that says what was understood.
+After a removal `SearchComponent` moves the focus to the chip that took its place,
+or to the search box when it was the last — unless a finger removed it (the chip reports a `pointerdown` of type `touch` before the click),
+because a phone opens its keyboard for a focused text box,
+over the result the tap was made to see.
+A click from the keyboard or a screen reader has no press before it and gets the focus move.
+
+The chips sit in `.search-area`, a wrapper around the expansion panel.
+From 850px up the room the panel used to keep below it as a margin (`--room-below`, 300px, or 100px with the filter panel open) is the chips' own `min-height`,
+so the first row of cards does not move when chips appear,
+and chips that need more than the room push the cards down.
+They were positioned absolutely into the margin before, and the third row covered the cards.
+**The foot of that room is the two links'**: the link to the rules question page and the link to the daily puzzle, in one row (`.list-links`; see "The rules question page" and "The daily puzzle").
+For a visitor who has answered the cookie question `app.component.scss` pulls that row up into the room by 52px, a link's 36px and the 16px under it, while the form's row shows nothing.
+**While the row shows anything the links are not pulled up: they follow the form, and so the chips, in the flow**, 12px under it.
+Nothing is kept free for the links then, so chips and links cannot lie on each other however many lines either takes.
+The shell's stylesheet cannot see into the form,
+so the form says on itself whether its row shows anything,
+with the class `with-chips` (`showsRow()` in `understood.component.ts` is the one answer, for the row and for the form).
+`--room-foot`, 64px, is what the shell tells the form of the links: the 52px they are pulled up by and those 12px.
+It is not the height of their row.
+The row's least height is the room less that foot whether it shows anything or not, and an empty row has the foot as padding, which is what the links are pulled up into.
+A least height that changed when the first chip appeared would slide over 225 ms, as it does with the panel.
+So the cards start where they did when chips appear:
+under the closed panel a row can be 236px tall before anything moves,
+and under the open panel,
+where the room is 100px,
+one row of chips (52px) already pushes the links and the cards down,
+by 16px.
+Before the puzzle's link came the one link was pulled up whatever the row showed, into a foot the row kept free under its chips; that rested on the foot being as tall as what was pulled into it.
+Below 850px the row is in the flow and pushes the links and the cards down.
+`e2e/chips-and-links.spec.ts` holds the chips,
+the question's two buttons and the two links to places of their own at twelve widths from 320 to 1440px,
+on a first visit and after the question was declined,
+with nothing typed,
+one chip,
+six chips,
+a "Not used" note and sixteen chips:
+none lies over another,
+each link takes a press at its middle,
+at the middle of each edge and at the corners of its shape,
+nothing lies over the corners of its box,
+and the list starts below all of them;
+from 850px the links and the first card are where they were before the chips appeared,
+also with the links made to stand one under the other.
+They live in their own component because their styles took `search.component.scss` past the 6 kB at which the build warns about a component stylesheet.
+The row's own box is styled there too, as `:host` rules of `understood.component.scss`: its least height, the foot it keeps free, its place in the grid of a first visit and the `room-opens` keyframes.
+They were in the form's stylesheet until the form gained the rules of the "Bird display" select's field and the build warned about it again.
+The form's stylesheet keeps how tall the room is (`--room-below`) and the grid (`.below-panel`); a rule for the row that has to know the form's state says so with `:host-context()`.
+
+**On a first visit the row shares that room with the cookie question, and the two are columns of one grid.**
+`AppComponent` hands the unanswered question to `app-search` as its content and sets `with-question` on it;
+the form renders it in `.below-panel`,
+after the row (see "Cookies, consent, and preferences").
+From 850px, with the panel closed, `.below-panel` is then a grid: the panel's left margin, the panel's column (the row's), what is left over, and a column as wide as the question.
+So the row is as wide as the question's column leaves it (415px on a window 850px wide, 630px at 1280px, the panel's whole 700px from 1420px) and wraps its chips sooner;
+no chip,
+cross or note can be under the question,
+however many there are and however long,
+because they are not in its column.
+Nothing moves when the first chip appears:
+the room is as tall as the question there,
+the row of links follows the form in the flow (it is not pulled up while the form holds the question, or it would lie over the question's buttons on a window 850 to about 1000px wide),
+and only a row taller than the question pushes the links and the cards down.
+The English question's 236px (it is 200px tall) and the links' 64px are the 300px the room is for everyone else,
+so the cards start 616px down the page at 1280×800 for a first visit and for a visitor who has answered alike.
+A translated question can be taller (the German one is 240px), and the cards of such a first visit start that much lower.
+**When the question leaves the form** (it is answered, or the footer's Cookie settings is opened before it is) the room is the 300px again with the links in its foot,
+and the cards are where every other visitor has them in one step:
+that is where they were with the English question,
+and 40px further up with the German one.
+Only the panel's opening and closing slide the room.
+That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not `0`: a transition runs from one length to another and never from a keyword.
+With `0` there the room slid from nothing to 300px when the question left, and the cards jumped up to the panel and came down again over 225 ms.
+The one slide the keyword costs,
+the room growing from nothing to 100px while the panel opens on a first visit,
+is the `room-opens` keyframes beside that rule;
+they are outside the width's media query so that a window made wider cannot start them.
+With the panel open, below 850px, and for the row of a visitor who has answered, `.below-panel` is a plain block and the question follows the row.
+A chip is at most as wide as the row and a long word in a label or a note breaks (`overflow-wrap: anywhere`), so nothing reaches out of the row sideways either.
+The question reopened from the footer floats over the corner of the window, as it does over the cards, and is not part of this.
+`e2e/chips-first-visit.spec.ts` types sentences with the question unanswered at six sizes from 850×800 to 1440×900 and at 390×844,
+and asks what a click at the middle and at the cross of every chip,
+at the middle of every note and of the question's two buttons would hit;
+it also holds the question whole inside the window,
+the question,
+the rules link and the first card where they were before the chips appeared,
+and the link under the row and under the question,
+taking its own presses,
+with sixteen chips too.
+`e2e/sentence-search.spec.ts` holds the row, the link and the list one under the other for a visitor who has answered, with the panel closed and open, at the two usual sizes and at 900px wide.
+`e2e/question-leaves.spec.ts` reads where the list starts in every frame after Accept,
+after Decline and after the footer's link,
+with nothing typed and with six chips,
+at 1280×800,
+1024×768 and 1920×1080 and on a phone,
+and on the German site,
+where the list goes up by what the question is taller:
+it may be where it was or where it rests and nowhere between,
+and nothing on the row may be animating.
+
+`sentence-search.eval.spec.ts` measures all of this through the reducer on the 398 queries of `sentence-search.fixture.json`,
+each with the cards that answer it by grade,
+against `sentence-search.controls.json`,
+the result every query gave before the feature (frozen: never regenerate it to make the spec pass). nDCG@10 on the 228 queries of the experiment the feature came from went 0.321 → 0.681,
+and the queries with nothing relevant in the first ten from 143 to 55;
+the table per query type is in the spec's header,
+and the floors below it are those figures rounded down.
+The last 42 queries (set `followup`) were written for the readings above that were wrong at first — negated lists and where they end,
+ranges,
+names made of filter words — and are held to showing exactly the birds that fit.
+It also holds the 117 queries that showed cards before, and the 101 control queries of the name suggestions, to exactly what they returned.
+**Every query in the fixture was written by a language model, none by a player**, so the figures say how the search does on what models think players type.
+The fixture's truth labels for power sentences came from model passes over the power texts and their generator is not in the repository; the fixture is the record.
+
+What it does not do:
+a sentence about what a power does is still a text search for its words (0.367 on 42 such queries),
+a vague wish (`good early game birds`) is not understood,
+and German and French sentences are no better than before (0.339 → 0.360 on 30).
+`forest or wetland birds` shows the birds of both habitats,
+not of either,
+and `fish or rodent eaters` the birds that eat both:
+the panel has no "either" for a habitat or a food,
+and a sentence only sets what the panel has.
+For nests and power colours `or` is an alternative, as in the panel.
+A negated list is carried over the nouns `birds`, `cards` and `ones` only: `no fish eaters or rodent eaters` asks for rodent eaters.
+And a filler word that is not in the stop list (`part`, `go`, `goes`, `found`, `placed`, `played`) is searched as text when no negation reaches across it,
+so `birds that are part of oceania` looks for `part` and finds nothing.
 
 ### Why the language handlers re-run the search
 
@@ -950,11 +1258,17 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   and below that the puzzle's link is a second row under it.
   From 850px the row sits in the foot of the space the search panel keeps free,
   and the cards start where they always did:
-  `app-search + .list-links` in `app.component.scss` pulls the row up by a link's own height and the margin under it.
-  That rule asks for the row to follow the panel directly,
-  because on a first visit the cookie question is in that space (see "Cookies, consent, and preferences");
+  `app-search:not(.with-question) + .list-links` in `app.component.scss` pulls the row up by a link's own height and the margin under it,
+  and only while the form's row of chips shows nothing:
+  while that row shows anything the links follow the form in the flow,
+  so that chips and links cannot lie on each other (the form says so with `with-chips`; see "Reading a search as a sentence").
+  That rule asks for a form that holds no question,
+  because on a first visit the cookie question is in that space,
+  as content of the form (see "Cookies, consent, and preferences");
   a link pulled up behind the question would lie over its Accept button on a screen 850 to about 1000px wide.
-  With the question there the link follows it in the flow,
+  With the question there the link follows the form,
+  and so the question,
+  in the flow,
   on every width,
   and `e2e/rules-question.spec.ts` checks the two are clear of each other at 1280,
   900 and 390px,
@@ -1052,6 +1366,15 @@ There is no compile-time locale build.
   the dialog is drawn before the language file is there and its card component is kept,
   so a visitor who reads the site in German gets the German card with `of cards` in English (measured on a local build, in every run; not fixed).
   Every other string that goes through `| translate` has no translation in any language file today, so nothing shows there yet; when one of them is translated, look at where it is drawn.
+- The chip labels of the sentence search are `Other` rows too:
+  the rows from `Filter understood` down,
+  and thirteen rows further up that the daily puzzle reads as well (six foods, `no nest`, `no power` and the five sets).
+  What a translator writes for one is also what the search box understands in that language — see "Reading a search as a sentence".
+  A row stands in the sheet once, so each of the thirteen is one translation for both places: the puzzle's `fish` is the chip's and the search box's.
+  `test/sentence-search-rows.test.mjs` reads the workbooks and the language files and fails on a key that stands twice in an `Other` sheet,
+  which a sheet that got those words from two sides would have,
+  and on a workbook or a language file that lacks one of the chips' rows.
+  None of the chips' rows is translated in any language today.
 - Card text embeds icon markers like `[forest]`, `[wetland]`, `[card]`; `IconizePipe` expands them into `<picture>` elements pointing at `assets/icons/png/<name>.webp`, with `dark`/`glow` variant maps.
   (The directory really is called `icons/png` and holds `.webp` files — see "The app serves WebP only" below.)
   Translators must preserve these markers — see [i18n/README.md](i18n/README.md) for the full icon table and sheet-by-sheet field docs.
@@ -1479,9 +1802,10 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   The two stand side by side in a window from 589px wide and one under the other in a narrower one, so on a phone they are two rows of 48px and the cards start 96px lower than without them.
   From 850px the row sits in the empty room under the closed panel,
   so the cards start where they did:
-  `app-search + .list-links` in `app.component.scss` pulls the row up by a link's height and the 16px under it,
+  `app-search:not(.with-question) + .list-links` in `app.component.scss` pulls the row up by a link's height and the 16px under it,
   and takes away the 12px a link keeps above itself (without that the cards started 12px lower once the question was answered).
-  On a first visit the cookie question is in that room, and the row follows the question in the flow instead: pulled up behind the question, a link would lie on it.
+  While the search form shows chips under its panel the row is not pulled up: it follows the form in the flow, 12px under the chips (see "Reading a search as a sentence").
+  On a first visit the cookie question is in that room, as content of the form, and the row follows the form in the flow instead: pulled up behind the question, a link would lie on it.
   So in a window from 850px wide the cards start, on a first visit, where they start once the question is answered, and nothing moves at the answer.
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
   `e2e/daily.spec.ts` holds a first visit at three sizes of the window:
@@ -1739,14 +2063,35 @@ The things worth knowing before touching it:
 - **The banner is part of the page, not a layer over it.**
   It used to be `position: fixed` in the bottom corner,
   where on a first visit it lay over the bottom of the open filter panel (on a phone, over the language and expansion choices, the packs and Reset) and took the taps meant for them.
-  On a first visit it is now rendered in the flow under `app-search` (on a wide screen pulled up into the closed panel's empty 300px bottom margin with a `:has()` rule,
-  so cards still show on the first screen).
+  On a first visit it is now content of `app-search`, which renders it in the flow under the panel, after the row of chips (`.below-panel`; see "Reading a search as a sentence").
+  On a wide screen with the panel closed it stands in the room the panel keeps under it,
+  at the right,
+  so cards still show on the first screen;
+  the row of chips has a column of its own there,
+  beside the question.
+  It used to be a sibling of `app-search`,
+  pulled up into that room with a negative margin and a `:has()` rule,
+  and then it lay over the right end of the row of chips on every window from 850px to about 1400px wide and took the clicks meant for a chip there.
   Reopened from the footer's Cookie settings it floats in the corner as before: in the flow it would sit under the footer, which the infinite scroll keeps pushing below the screen.
   `e2e/consent-placement.spec.ts` hit-tests the centre of every panel control at 1280,
   390 and 320 px wide,
   checks a card is on the first screen,
   and reopens the banner at the end of the full list;
   floating the first-visit banner again turns it red.
+  `e2e/chips-first-visit.spec.ts` does the same for the chips of a sentence (see "Reading a search as a sentence").
+  **Answering it takes it out of the form, and so does opening Cookie settings before answering.**
+  From 850px the room under the closed panel is then the 300px it is for every other visitor,
+  with the two links in its foot,
+  which is what the English question and the links under it took (a taller, translated question took more, and the list goes up by the difference);
+  the list is at its place in one step,
+  as it was when the question was a sibling of the form.
+  On a phone the links and the list go up to the panel in one step.
+  The room slides only with the panel (that section says how the row's `min-height` sees to it),
+  and `e2e/question-leaves.spec.ts` reads the list's place in every frame after the answer and after the footer's link.
+  **A control added under the panel goes into `.below-panel`**, where the form's layout keeps it clear of the question, and gets a test of that kind with the question unanswered.
+  The row of the two links is the one thing under the panel that is not in there:
+  it follows the form,
+  pulled up into the room only while the form's row of chips shows nothing (see "Reading a search as a sentence").
 - `TranslatePipe` keeps its lookup in a signal.
   The banner is usually on screen before the language file arrives and calls `transform()` from a method, so a plain field left it in English.
 

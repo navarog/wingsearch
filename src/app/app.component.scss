@@ -69,15 +69,18 @@ app-consent {
     margin: 5px 5px 16px 0;
 }
 
-// On a wide screen the closed panel keeps 300px of empty background under it (search.component.scss).
-// The question goes in that room rather than after it, so the cards stay where they were and the
-// first screen still shows some. 280px up leaves 20px below the panel and cannot reach it. With the
-// panel open that room is only 100px, so the question just follows the panel. A browser without
-// `:has` (Firefox before 121) leaves it after the room, which costs scrolling and covers nothing.
-@media screen and (min-width: 850px) {
-    app-search:has(mat-expansion-panel:not(.mat-expanded)) + app-consent {
-        margin-top: -280px;
-    }
+// On the list's page the search form lays it out, because the form has a row of its own under the
+// panel (how a sentence was read) and the two must not share room: see `.below-panel` in
+// search.component.scss. The question follows that row. On a wide screen, with the panel closed, it
+// stands beside the row instead, in the room the form keeps under the panel, so that the first screen
+// still shows cards: there the form is a grid, and `grid-area` puts the question in its last column,
+// under the 15px the grid keeps above it.
+// Nothing here asks for `:has`, so a browser without it (Firefox before 121) lays it out the same.
+app-search app-consent {
+    align-self: auto;
+    width: fit-content;
+    margin-left: auto;
+    grid-area: 2 / 4;
 }
 
 // The links to the rules question page and to the daily puzzle, side by side where the screen has
@@ -89,20 +92,36 @@ app-consent {
 }
 
 // Their row goes into the foot of that same room (ruling-finder-link.component.scss and
-// daily-link.component.scss), but only when it follows the panel directly. On a first visit the
+// daily-link.component.scss), but only when the form holds no question. On a first visit the
 // question is in the room, and links pulled up behind it would lie over the question's buttons on
-// a screen 850 to about 1000px wide. There the row follows the question in the flow, which in
-// English is where it sits after the answer as well.
+// a screen 850 to about 1000px wide. There the row follows the form, and so the question, in the
+// flow, which in English is where it sits after the answer as well.
 //
 // Pulled up, a link gives up the 12px it keeps above itself: the 52px are its height and the 16px
 // under it, so the cards start where they did before there was a link.
+//
+// The form has a row of its own in that room (how a sentence was read). While that row shows
+// anything the links are not pulled up: their row follows the form, and so the chips, in the flow,
+// 12px under it. Nothing is kept free for the links then, so the two cannot lie on each other
+// however many lines the chips or the links take.
+// `--room-foot` tells the form how much of the room is the links' either way: the 52px they are
+// pulled up by, and those 12px. It is not the height of their row. The form makes the room that
+// much shorter for its own row, so the cards start where they start with nothing typed.
 @media screen and (min-width: 850px) {
-    app-search + .list-links {
+    app-search:not(.with-question) {
+        --room-foot: 64px;
+    }
+
+    app-search:not(.with-question) + .list-links {
         margin-top: -52px;
 
         > * {
             margin-top: 0;
         }
+    }
+
+    app-search.with-chips:not(.with-question) + .list-links {
+        margin-top: 12px;
     }
 }
 
