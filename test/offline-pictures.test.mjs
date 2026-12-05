@@ -33,6 +33,11 @@ const LEFT_TO_THE_VISIT = new Map([
 // The pictures of the birds, in the regular art and in each pack: one per card. A visitor keeps
 // the ones their own visits have shown, and a card without its picture is drawn without one.
 const BIRD_PICTURE = /^\/assets\/cards\/birds[^/]*\//;
+// A folder of bird pictures that is drawn from and has no picture yet: the players' pack, which
+// the "Fan art" part of a bird's page shows (src/app/fan-art) and which is empty until the first
+// picture is taken in. An address that fits no file is a mistake everywhere else. This entry has
+// to go with the first picture: the test fails while the folder is named here and holds one.
+const NO_PICTURE_YET = new Set(['/assets/cards/birds-community/*.webp']);
 // The worker of every visitor fetches the whole list. What the page has just loaded is answered
 // by the browser's cache; the rest is a download, and at worst all of it is. So the list is
 // kept small: past this, raise the number on purpose or leave a large picture to the visit.
@@ -168,11 +173,19 @@ test('every picture a template, a component or a stylesheet can draw is fetched 
   assert.ok(uses.length > 40, 'no pictures found in src');
   const wrong = [];
   for (const use of uses) {
+    if (NO_PICTURE_YET.has(use.pattern)) {
+      if (use.files.length) wrong.push(`${use.pattern} has pictures now: take it out of NO_PICTURE_YET`);
+      else if (!BIRD_PICTURE.test(use.pattern)) wrong.push(`${use.pattern} is in NO_PICTURE_YET and is no folder of bird pictures`);
+      continue;
+    }
     if (use.files.length === 0) wrong.push(`${use.file}:${use.line} draws ${use.pattern}, and the build serves no such file`);
     for (const f of use.files) {
       if (kept(f) || takenOut(f) || BIRD_PICTURE.test(f) || LEFT_TO_THE_VISIT.has(f)) continue;
       wrong.push(`${use.file}:${use.line} can draw ${f}, which the worker does not fetch by itself: ${HOW}`);
     }
+  }
+  for (const pattern of NO_PICTURE_YET) {
+    if (!uses.some(use => use.pattern === pattern)) wrong.push(`${pattern} is in NO_PICTURE_YET and nothing draws it`);
   }
   assert.deepEqual([...new Set(wrong)], []);
 });

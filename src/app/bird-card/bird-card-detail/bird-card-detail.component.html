@@ -105,25 +105,10 @@
       </div>
     }
 
-    @if (hasFanArtCard) {
-      <!-- The Fan Art Pack's card for this bird is mechanically the same card, so what it adds is
-           its own flavour text, and on 40 birds a beak facing another way -- which matters to the
-           beak-direction goals. The flavour text exists in English only, whatever the language. -->
-      <div class="fan-art">
-        <h2>{{words('Fan Art Pack')}}</h2>
-        <div class="fan-art-flavor" lang="en">{{data.card['Fan Art flavor text']}}</div>
-        @if (fanArtBeakDiffers) {
-          <div class="fan-art-beak-label">{{words('Beak direction')}}</div>
-          <div class="fan-art-beak">
-            <span class="direction">{{words('Fan Art card')}}
-              <span class="icons" [innerHTML]="fanArtBeakIcons || words('Neither') | iconize"></span></span>
-            <span class="direction">{{words('Regular card')}}
-              <span class="icons" [innerHTML]="regularBeakIcons || words('Neither') | iconize"></span></span>
-          </div>
-          <div class="fan-art-beak-note">{{words('The beak filter uses the regular card.')}}</div>
-        }
-      </div>
-    }
+    <!-- Fan art: on every card's page, and the same whatever "Bird display" is set to. It holds the
+         pictures the site has of the bird, what the Fan Art Pack adds to the card, and the way to
+         send a picture. -->
+    <app-fan-art class="fan-art-part" [card]="data.card"></app-fan-art>
 
     <!-- The plate, where the site has one for this card: beside the name on a wide screen, at the end
          of the page on a phone. Without one the part is left out and the sheet is narrower. -->

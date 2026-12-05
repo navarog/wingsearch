@@ -56,6 +56,7 @@ import { SpeciesLinksComponent } from './species-links/species-links.component'
 import { DailyLinkComponent } from './daily/daily-link.component'
 import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { PagePlateComponent } from './page-plate/page-plate.component'
+import { FanArtComponent } from './fan-art/fan-art.component'
 import { CardPageBarComponent } from './bird-card/card-page-bar/card-page-bar.component'
 import { CardTilesComponent } from './bird-card/card-tiles/card-tiles.component'
 import { BonusStripComponent } from './bonus-card/bonus-strip/bonus-strip.component'
@@ -93,6 +94,7 @@ import { SitePlatformLocation } from './browser-history'
     DailyLinkComponent,
     PlateCreditsDialogComponent,
     PagePlateComponent,
+    FanArtComponent,
     CardPageBarComponent,
     CardTilesComponent,
     BonusStripComponent,

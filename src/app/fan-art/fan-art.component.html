@@ -1,0 +1,73 @@
+<!-- The "Fan art" part of a bird's page: the pictures, what the Fan Art Pack adds, and the way to send
+     a picture. The same for every choice of "Bird display". -->
+<section class="art">
+  <h2>{{words('Fan art')}}</h2>
+
+  @if (pictures.length) {
+    <ul class="pictures">
+      @for (picture of pictures; track picture.key) {
+        <li>
+          <!-- The place has the picture's own shape before the picture is there, and the picture is
+               asked for when it comes near the screen: nothing moves when it arrives. -->
+          <figure class="piece">
+            <div class="frame" [style.aspect-ratio]="picture.width + ' / ' + picture.height">
+              @if (shown(picture)) {
+                <img [src]="picture.src" [alt]="pictureText(picture)" [attr.width]="picture.width" [attr.height]="picture.height"
+                  loading="lazy" decoding="async" (error)="pictureLost(picture)">
+              }
+            </div>
+            <figcaption>
+              @if (picture.record) {
+                <!-- A player's picture. The name is its sender's text and is shown as text; the link
+                     is in an `href` and nowhere else. -->
+                <span class="by">{{player[0]}}@if (picture.link) {<a [href]="picture.link" target="_blank"
+                  rel="noopener noreferrer nofollow ugc">{{picture.record.name}}<mat-icon svgIcon="externalLink"
+                    aria-hidden="true"></mat-icon></a>} @else {<span class="name">{{picture.record.name}}</span>}{{player[1]}}</span>
+                <span class="terms"><a [href]="picture.licence.href" target="_blank" rel="noopener noreferrer license"
+                  >{{picture.licence.name}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>
+                  · {{words('adapted to fit the card')}}</span>
+              } @else {
+                <span class="by">{{robbie[0]}}<a [href]="helper.href" target="_blank" rel="noopener noreferrer"
+                  >{{helper.name}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{robbie[1]}}</span>
+              }
+            </figcaption>
+          </figure>
+        </li>
+      }
+    </ul>
+  }
+
+  @if (hasFanArtCard) {
+    <!-- The Fan Art Pack's card for this bird is mechanically the same card, so what it adds is
+         its own flavour text, and on 40 birds a beak facing another way -- which matters to the
+         beak-direction goals. The flavour text exists in English only, whatever the language.
+         The site has no picture of the pack's card. -->
+    <div class="fan-art">
+      <h3>{{words('Fan Art Pack')}}</h3>
+      <div class="fan-art-flavor" lang="en">{{card['Fan Art flavor text']}}</div>
+      @if (fanArtBeakDiffers) {
+        <div class="fan-art-beak-label">{{words('Beak direction')}}</div>
+        <div class="fan-art-beak">
+          <span class="direction">{{words('Fan Art card')}}
+            <span class="icons" [innerHTML]="fanArtBeakIcons || words('Neither') | iconize"></span></span>
+          <span class="direction">{{words('Regular card')}}
+            <span class="icons" [innerHTML]="regularBeakIcons || words('Neither') | iconize"></span></span>
+        </div>
+        <div class="fan-art-beak-note">{{words('The beak filter uses the regular card.')}}</div>
+      }
+    </div>
+  }
+
+  @if (none) {
+    <p class="none">{{words('No fan art for this bird yet.')}}</p>
+  }
+
+  <!-- The way to send a picture: the site's issue form, with this bird filled in. It leaves the
+       site, so it opens in a tab of its own and is told nothing of the page it came from. -->
+  <p class="submit">
+    <a [href]="submitUrl" target="_blank" rel="noopener noreferrer"
+      [attr.aria-label]="words('Submit your art') + ' (' + words('opens GitHub in a new tab') + ')'"
+      >{{words('Submit your art')}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>
+  </p>
+  <p class="submit-note">{{words('You need a GitHub account. The picture must be your own work and not made with AI.')}}</p>
+</section>

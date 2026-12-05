@@ -4,12 +4,16 @@ import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
+import { Observable, Subject, of } from 'rxjs'
 import { BirdCardDetailComponent, WHOLE_WITHIN } from './bird-card-detail.component'
 import { IconizePipe } from '../../iconize.pipe'
 import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
 import { TranslatePipe } from '../../translate.pipe'
 import { PLATE_PACK, PlatePack } from '../../plates/plates.service'
+import { CommunityArtService } from '../../fan-art/community-art.service'
+import { CommunityArt } from '../../fan-art/fan-art'
+import { FanArtComponent } from '../../fan-art/fan-art.component'
 import { initialState } from '../../store/app.reducer'
 import { BirdCard } from '../../store/app.interfaces'
 
@@ -19,7 +23,8 @@ const byName = (name: string) => birds.find(card => card['Common name'] === name
 
 // The page's own parts are under test: which of them a card gets, and in what order. The card itself,
 // the tiles, the bonus cards, the bar and the Material parts are left unrendered; the pipes are real,
-// because the texts are built out of them.
+// because the texts are built out of them, and so is the "Fan art" part, which holds what the Fan Art
+// Pack adds to a card (fan-art.spec.ts holds the rest of that part).
 describe('BirdCardDetailComponent', () => {
   let fixture: ComponentFixture<BirdCardDetailComponent>
   let store: MockStore
@@ -42,10 +47,13 @@ describe('BirdCardDetailComponent', () => {
     return fixture.nativeElement
   }
 
-  const configure = (pack?: PlatePack, assetPack = 'silhouette') => {
+  // The file of the players' pictures has answered, and holds none, unless a spec says otherwise.
+  const NO_PICTURES: CommunityArt = { pictures: {} }
+
+  const configure = (pack?: PlatePack, assetPack = 'silhouette', players: Observable<CommunityArt | null> = of(NO_PICTURES)) => {
     closed = jasmine.createSpy('close')
     TestBed.configureTestingModule({
-      declarations: [BirdCardDetailComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe],
+      declarations: [BirdCardDetailComponent, FanArtComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe],
       providers: [
         provideMockStore({ initialState: { app: {
           bonusCards: [], birdCards: [], expansion: {}, translatedContent: {}, language: 'en', assetPack,
@@ -56,6 +64,7 @@ describe('BirdCardDetailComponent', () => {
         { provide: MatDialogRef, useValue: { close: closed } },
         // The page reads its words through the pipe's `transform()`.
         TranslatePipe,
+        { provide: CommunityArtService, useValue: { art: () => players } },
         ...(pack ? [{ provide: PLATE_PACK, useValue: pack }] : []),
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -70,7 +79,9 @@ describe('BirdCardDetailComponent', () => {
     const booby = byName('Abbott\'s Booby')
     const el = open(booby)
 
-    expect(el.querySelector('.fan-art h2').textContent.trim()).toBe('Fan Art Pack')
+    // Under its own small heading, inside the part that every bird's page has.
+    expect(el.querySelector('app-fan-art h2').textContent.trim()).toBe('Fan art')
+    expect(el.querySelector('app-fan-art .fan-art h3').textContent.trim()).toBe('Fan Art Pack')
     expect(el.querySelector('.fan-art-flavor').textContent.trim()).toBe(booby['Fan Art flavor text'])
     expect(el.querySelector('.fan-art-flavor').textContent.trim())
       .toBe('Kasey cut this Abbott\'s Booby from construction paper and toilet paper.')
@@ -81,6 +92,8 @@ describe('BirdCardDetailComponent', () => {
 
     expect(byName('American Redstart')['Fan Art Pack?']).toBeFalsy()
     expect(el.querySelector('.fan-art')).toBeNull()
+    // The part itself is there for every bird.
+    expect(el.querySelector('app-fan-art h2').textContent.trim()).toBe('Fan art')
   })
 
   it('shows both beak directions when the Fan Art card faces another way', () => {
@@ -157,7 +170,7 @@ describe('BirdCardDetailComponent', () => {
     } })
     const el = open(byName('Abbott\'s Booby'))
 
-    expect(el.querySelector('.fan-art h2').textContent.trim()).toBe('translated heading')
+    expect(el.querySelector('.fan-art h3').textContent.trim()).toBe('translated heading')
   })
 
   describe('the parts of the page', () => {
@@ -167,11 +180,11 @@ describe('BirdCardDetailComponent', () => {
     const parts = (el: HTMLElement) => Array.from(el.querySelector('.sheet').children)
       .map(part => part.tagName.startsWith('APP-') ? part.tagName.toLowerCase() : part.className.split(' ')[0])
 
-    it('has the card, the name, the power and the appendix entry, the rulings and the Fan Art line, in that order', () => {
+    it('has the card, the name, the power and the appendix entry, the rulings and the fan art, in that order', () => {
       const el = open(byName('Acorn Woodpecker'))
 
       // The bonus cards come from the store, which has none here; the bar stands above the sheet.
-      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'fan-art'])
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art'])
       expect(el.querySelector('.card-page > app-card-page-bar')).not.toBeNull()
       expect(el.querySelector('.rail .card-wrapper > .card-content > app-bird-card')).not.toBeNull()
       expect(el.querySelector('.rail .card-wrapper > .card-content + app-species-links')).not.toBeNull()
@@ -193,7 +206,8 @@ describe('BirdCardDetailComponent', () => {
         'H3 Caching',
         'H3 Rerolling dice',
         'H3 Rerolling dice',
-        'H2 Fan Art Pack',
+        'H2 Fan art',
+        'H3 Fan Art Pack',
       ])
     })
 
@@ -231,7 +245,7 @@ describe('BirdCardDetailComponent', () => {
       expect(el.querySelectorAll('.rulings > .rules .ruling').length).toBe(woodpecker.rulings.length)
       expect(el.querySelectorAll('.rulings .ruling').length).toBe(woodpecker.rulings.length + woodpecker.additionalRulings.length)
       expect(headings(el).filter(heading => heading.startsWith('H2'))).toEqual([
-        'H2 Appendix entry', 'H2 Official rulings', 'H2 Additional related rulings', 'H2 Fan Art Pack',
+        'H2 Appendix entry', 'H2 Official rulings', 'H2 Additional related rulings', 'H2 Fan art',
       ])
 
       // A bird with no ruling of its own: the fold is the whole part, under the other heading.
@@ -266,6 +280,8 @@ describe('BirdCardDetailComponent', () => {
         expect(!!page.querySelector('.rulings')).toBe(!!(card.rulings?.length || card.additionalRulings?.length))
         expect(!!page.querySelector('.rulings h2')).toBe(!!page.querySelector('.rulings .ruling'))
         expect(!!page.querySelector('.fan-art')).toBe(!!card['Fan Art Pack?'])
+        // The fan art is the one part every card has, whatever it has to show there.
+        expect(page.querySelectorAll('.sheet > app-fan-art h2').length).toBe(1)
         expect(!!page.querySelector('.note')).toBe(!!card.Note)
       }
     })
@@ -275,11 +291,11 @@ describe('BirdCardDetailComponent', () => {
       expect(woodstar.CardType).toBe('Hummingbird')
       const el = open(woodstar)
 
-      expect(parts(el)).toEqual(['rail', 'head'])
+      expect(parts(el)).toEqual(['rail', 'head', 'app-fan-art'])
       expect(el.querySelector('.card-content > app-hummingbird-card')).not.toBeNull()
       expect(el.querySelector('app-bird-card')).toBeNull()
       expect(el.querySelector('app-card-tiles')).toBeNull()
-      expect(headings(el)).toEqual(['H1 Amethyst Woodstar'])
+      expect(headings(el)).toEqual(['H1 Amethyst Woodstar', 'H2 Fan art'])
       // On a phone there is nothing to fold either.
       expect(open(woodstar, true).querySelector('details')).toBeNull()
     })
@@ -634,6 +650,67 @@ describe('BirdCardDetailComponent', () => {
       expect(held(el)).toBe(true)
       pictures(el).filter(picture => !picture.closest('app-page-plate')).forEach(symbol => symbol.dispatchEvent(new Event('load')))
       expect(await whole(el)).toBe(true)
+    })
+
+    it('does not wait for a picture of the fan art, whose place is held', async () => {
+      const el = open(byName('Acorn Woodpecker'))
+      // Robbie has drawn this bird, and the picture is asked for only when it comes near the screen.
+      const art = Array.from(el.querySelectorAll<HTMLImageElement>('app-fan-art .piece img'))
+      expect(art.length).toBe(1)
+      expect(art[0].getAttribute('loading')).toBe('lazy')
+
+      pictures(el).filter(picture => !art.includes(picture)).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      expect(await whole(el)).toBe(true)
+    })
+
+    it('waits for the symbols of what the Fan Art Pack adds, as for every other symbol', async () => {
+      const el = open(byName('Abbott\'s Booby'))
+      const beaks = Array.from(el.querySelectorAll<HTMLImageElement>('app-fan-art .fan-art-beak img'))
+      expect(beaks.length).toBe(2)
+
+      pictures(el).filter(picture => !beaks.includes(picture)).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      await frames(4)
+      expect(held(el)).toBe(true)
+      beaks.forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      expect(await whole(el)).toBe(true)
+    })
+
+    // Which pictures players have sent is in a file that is fetched when the first page of a visit
+    // opens. The fan art is drawn from it, so a page shown before it has answered would change in sight.
+    it('holds it back until the file of the players\' pictures has answered, and then says what the bird has', async () => {
+      const players = new Subject<CommunityArt | null>()
+      TestBed.resetTestingModule()
+      configure(undefined, 'silhouette', players)
+      const el = open(byName('Kererū'))
+
+      pictures(el).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      await frames(4)
+      expect(held(el)).toBe(true)
+      // Not known yet, so not said.
+      expect(el.querySelector('app-fan-art .none')).toBeNull()
+
+      players.next(NO_PICTURES)
+      expect(await whole(el)).toBe(true)
+      expect(el.querySelector('app-fan-art .none').textContent).toBe('No fan art for this bird yet.')
+    })
+
+    it('counts a players\' file that cannot be fetched as an answer, and gives one that never answers up at the same limit', async () => {
+      TestBed.resetTestingModule()
+      configure(undefined, 'silhouette', of(null))
+      const failed = open(byName('Kererū'))
+      pictures(failed).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      expect(await whole(failed)).toBe(true)
+      expect(failed.querySelector('app-fan-art .none')).toBeNull()
+
+      TestBed.resetTestingModule()
+      configure(undefined, 'silhouette', new Subject<CommunityArt | null>())
+      const silent = open(byName('Kererū'))
+      pictures(silent).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      await frames(4)
+      expect(held(silent)).toBe(true)
+      jasmine.clock().tick(WHOLE_WITHIN)
+      expect(held(silent)).toBe(false)
+      expect(silent.querySelector('app-fan-art .none')).toBeNull()
     })
   })
 
