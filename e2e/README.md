@@ -396,7 +396,38 @@ measures what a card prints over its bird picture and holds the tool's numbers
 (`scripts/bird-art/card-window.mjs`) to the build.
 
 Set `E2E_PORT` to serve on another port (default 4173) and `E2E_SITE` to test another build.
-In CI they run after the build, and the deploy job cannot start when they fail.
+
+### In CI: shards, side by side
+
+In CI the tests run in a job of their own, `browser-tests`, once the build job has passed. The
+job runs as several copies at the same time, the shards (the `shard` list of the job in
+`.github/workflows/ci.yml` says how many: six when this was written). Each copy downloads the
+site the build job built and checked (the `wingsearch-site` artifact) into `dist/wingsearch`
+and runs its part of the tests on it, served as above:
+
+```bash
+npm run test:e2e -- --shard=2/6   # the second of six parts, as the second copy runs it
+```
+
+Playwright cuts the list of tests into parts of the same number of tests, so every test is
+in exactly one shard; a shard runs its tests two at a time, as the whole suite did. The deploy
+job needs the build job and every shard, so it cannot start when a browser test fails. A red
+shard does not stop the others, and uploads its report as `playwright-report-shard-<its number>`.
+
+To see that the shards together are the whole suite, list the tests of each and compare with
+the list of all (after a build; the lists are made from it):
+
+```bash
+npx playwright test --list | grep ' › ' | sort > /tmp/all.txt
+for i in 1 2 3 4 5 6; do npx playwright test --list --shard=$i/6; done | grep ' › ' | sort > /tmp/shards.txt
+cmp /tmp/all.txt /tmp/shards.txt && echo "$(wc -l < /tmp/all.txt) tests, each in one shard"
+```
+
+The parts are equal in tests, not in time: the tests of one file stand together in the list,
+so a file of slow tests makes its shard the slowest. `test/ci-browser-shards.test.mjs` holds the
+workflow to the numbers (the shards are 1 to their number with none left out, the deploy needs
+them all, and they test the build job's build) and to a red shard staying red: nothing in the
+workflow may let the deploy run after one, or let a shard pass without running its tests.
 
 [pages-server.mjs](pages-server.mjs) is the server: files under `/wingsearch/` only, `index.html`
 for directories, for a path without a file and without an extension the file of that name with
