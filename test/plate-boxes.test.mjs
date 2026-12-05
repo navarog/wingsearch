@@ -319,8 +319,8 @@ test('the boxes are a file that a visitor asks for with the credits, and the hei
   // The heights are read into the bundle from a file that is not among the files the site serves.
   assert.match(service, /^import PlateFrames from '\.\.\/page-plate\/plate-frames\.json'$/m)
   assert.ok(!FRAMES.startsWith('src/assets/'))
-  // Nothing else in the app reads the file of boxes into the bundle: it is 419 boxes that only a
-  // visitor who has chosen the plates needs.
+  // Nothing else in the app reads the file of boxes into the bundle: only a visitor who has chosen
+  // the plates needs the boxes.
   const walk = folder => readdirSync(join(root, folder), { withFileTypes: true }).flatMap(entry =>
     entry.isDirectory() ? walk(`${folder}/${entry.name}`) : [`${folder}/${entry.name}`])
   const readers = walk('src').filter(file => /\.ts$/.test(file) && !/\.spec\.ts$/.test(file) && /import [^\n]*plate-boxes\.json/.test(read(file)))
