@@ -359,16 +359,22 @@ test('on a first visit, with the cookie question unanswered, every control of th
     for (const { id, name } of BIRDS) {
       await open(page, id)
       expect(await page.evaluate(() => document.cookie), 'the question is unanswered').not.toContain('consent')
-      // The first and the last "i", and a link of the sources: each is what lies at its own middle.
-      const controls = [side(page).locator('button.i').first(), side(page).locator('button.i').last(), side(page).locator('.p-sources a.out').first()]
-      for (const control of controls) {
-        await control.scrollIntoViewIfNeeded()
-        expect(await control.evaluate(el => {
+      // Every "i" and every link that leaves the site: each is what lies at its own middle, also
+      // at the foot of the screen, where a question that floats would lie.
+      const pressed = await side(page).evaluate(root => {
+        const controls = [...root.querySelectorAll<HTMLElement>('button.i, a.out')].filter(el => !el.closest('dialog'))
+        const under: string[] = []
+        for (const el of controls) {
+          el.scrollIntoView({ block: 'end', behavior: 'instant' })
           const box = el.getBoundingClientRect()
           const hit = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2)
-          return el === hit || el.contains(hit)
-        }), `${name} at ${width}px: ${await control.evaluate(el => el.getAttribute('aria-label') ?? el.textContent)}`).toBe(true)
-      }
+          if (el !== hit && !el.contains(hit)) under.push(el.getAttribute('aria-label') ?? el.textContent.trim())
+        }
+        return { controls: controls.length, links: root.querySelectorAll('.p-sources a.out').length, under }
+      })
+      expect(pressed.controls, `${name} at ${width}px: the controls of the bird side`).toBeGreaterThan(20)
+      expect(pressed.links, `${name} at ${width}px: the links of the sources`).toBeGreaterThan(2)
+      expect(pressed.under, `${name} at ${width}px: controls that something else lies over at their middle`).toEqual([])
       // A press on an "i" opens its box, and a press on "Close" closes it.
       const button = side(page).locator('button.i').first()
       await (isMobile ? button.tap() : button.click())

@@ -305,7 +305,11 @@ set) and holds the same at 320, 360 and 390px. From the keyboard, Enter and Spac
 open a dialog named after its statement with "Close" first, Tab must stay in it, the keys that
 scroll must reach its text, which never passes under "Close", and Escape must close the box and
 not the page, with the focus back on the "i". On a first visit, with the cookie question
-unanswered, the controls must take their own presses at 1280, 1000 and 390px. A picture must be
+unanswered, every "i" and every outward link, brought to the foot of the screen, must be what
+lies at its own middle, and a box must open and close by a press, at 1280, 1000 and 390px. (A
+card's page is drawn in the browser's top layer, because the CDK opens its overlay as a popover,
+so the question, which is part of the list behind, cannot lie over it whatever its `z-index`;
+the test is there for what is added to the page itself.) A picture must be
 asked for only when its place comes near, and its place must have its shape before. The part
 must ask for no font file that the same page asks for without it (the page is loaded once with
 the part's file refused), but the ones the test pins by name. With
