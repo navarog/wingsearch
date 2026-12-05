@@ -1,0 +1,12 @@
+# What scripts/plates/cut-plate.py needs, and nothing else under scripts/plates does: the import
+# and check-fetched.py are plain Python. Install with:
+#
+#     python3 -m pip install -r scripts/plates/requirements.txt
+#
+# Pinned, and kept apart from scripts/requirements.txt, whose images group asks for another range
+# of numpy: with these three versions `cut-plate.py --check` cuts every picture of the pack byte
+# for byte again. Another version may round a pixel another way, and the check then fails on
+# pictures that nobody changed.
+numpy==2.5.5
+pillow==13.0.0
+scipy==1.18.1

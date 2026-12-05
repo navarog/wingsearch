@@ -24,6 +24,9 @@
       @if (ground) {
         <span class="ground" [appEnglish]="groundInEnglish">{{ground}}</span>
       }
+      @for (fact of facts; track fact.words) {
+        <span class="ground fact" [appEnglish]="fact.english">{{fact.words}}</span>
+      }
       @if (plate.credit.also?.length) {
         <span class="also"><span appWords="Also on the plate" after=": "></span><i>{{plate.credit.also.join(', ')}}</i></span>
       }

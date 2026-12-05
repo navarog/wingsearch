@@ -429,6 +429,22 @@ describe('appReducer', () => {
       expect(birds.length).toBe(29)
       birds.forEach(card => expect(card['Beak direction']).toBe('N'))
     })
+
+    // A card that counts as a bird facing left and as one facing right is `LR` in the data, and is
+    // listed under each direction. American Wigeon is such a card: the rules leaflet of its pack
+    // (`promoUS`) says it counts as both. The data had it as facing left only.
+    it('lists American Wigeon under left and under right, like the other cards that count as both', () => {
+      const left = names(search({ beak: { left: true, right: false } }))
+      const right = names(search({ beak: { left: false, right: true } }))
+      const neither = names(search({ beak: { left: false, right: false } }))
+      const both = ['American Wigeon', 'Common Loon', 'Great Spotted Kiwi', 'Little Grebe']
+
+      both.forEach(name => {
+        expect(left).withContext(`${name}, left`).toContain(name)
+        expect(right).withContext(`${name}, right`).toContain(name)
+        expect(neither).withContext(`${name}, neither`).not.toContain(name)
+      })
+    })
   })
 
   describe('Fan Art Pack filter', () => {

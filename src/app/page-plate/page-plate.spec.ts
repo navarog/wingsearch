@@ -178,7 +178,7 @@ describe('the plate of a card\'s page', () => {
     })
 
     it('has words for every ground a plate can be in the public domain on, and names the artist only where that is the ground', () => {
-      for (const ground of ['artist', 'before-1870', 'us-before-1929', 'old-publication'] as const)
+      for (const ground of ['artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849'] as const)
         expect(GROUND_TEXT[ground]).withContext(ground).toMatch(/^Public domain: /)
       expect(groundDetail(CREDITS.plates[2])).toBe(' (A. Painter, 1890)')
       expect(groundDetail(CREDITS.plates[2000])).toBe('')
@@ -225,6 +225,8 @@ describe('the plate of a card\'s page', () => {
       expect(el.querySelector('figcaption .source').textContent.trim()).toBe('Source: Wikimedia Commons')
       expect(el.querySelector('figcaption .ground').textContent.trim())
         .toBe('Public domain: the artist died more than 100 years ago (A. Painter, 1890)')
+      // This ground says it all: no sentence beside it.
+      expect(el.querySelector('figcaption .fact')).toBeNull()
       const link = el.querySelector<HTMLAnchorElement>('figcaption a')
       expect(link.textContent.trim()).toBe('Wikimedia Commons')
       expect(link.href).toBe('https://commons.wikimedia.org/wiki/File:Stand-in_plate_2.jpg')
@@ -264,6 +266,41 @@ describe('the plate of a card\'s page', () => {
       expect(el.querySelector('figcaption .ground').textContent.trim())
         .toBe('Public domain: made before 1870, and the source states that its artist died more than 100 years ago')
       expect(el.querySelector('figcaption .also').textContent.trim()).toBe('Also on the plate: Calliphlox mitchellii')
+    })
+
+    // What a ground can have beside it, each a line of its own after the ground and before
+    // whatever else the credit has.
+    it('says after the ground what the ground has beside it for this plate', () => {
+      const credit: PlateCredit = {
+        artist: 'C. Painter', work: 'Birds of a Stand-in Marsh', year: '1918', source: 'A Stand-in Archive', scan: 'A Stand-in Library',
+        page: 'https://archive.example/stand-in/leaf/45', ground: 'us-before-1929', last: 'C. Painter', died: 1927, rights: 'none',
+        also: ['Calliphlox mitchellii'],
+      }
+      const el = show({ picture: 'assets/cards/birds/2.webp?plate-facts', credit }, 'Acorn Woodpecker')
+
+      expect(Array.from(el.querySelectorAll('figcaption > span')).map(line => line.textContent.replace(/\s+/g, ' ').trim())).toEqual([
+        'C. Painter · Birds of a Stand-in Marsh · 1918',
+        'Scan: A Stand-in Library, via A Stand-in Archive',
+        'Public domain: published in the United States before 1929',
+        'C. Painter died in 1927.',
+        'The source states no rights in its record of the book.',
+        'Also on the plate: Calliphlox mitchellii',
+      ])
+    })
+
+    it('says after the ground that the record of the book holds a copyright notice of long ago, with its year', () => {
+      const credit: PlateCredit = {
+        artist: 'C. Painter', work: 'Birds of a Stand-in Marsh', year: '1862', source: 'A Stand-in Archive', scan: 'A Stand-in Library',
+        page: 'https://archive.example/stand-in/leaf/45', ground: 'us-before-1929', rights: 'notice', noticeYear: 1855,
+      }
+      const el = show({ picture: 'assets/cards/birds/2.webp?plate-notice', credit }, 'Acorn Woodpecker')
+
+      expect(Array.from(el.querySelectorAll('figcaption > span')).map(line => line.textContent.replace(/\s+/g, ' ').trim())).toEqual([
+        'C. Painter · Birds of a Stand-in Marsh · 1862',
+        'Scan: A Stand-in Library, via A Stand-in Archive',
+        'Public domain: published in the United States before 1929',
+        'The source notes a copyright of 1855 in its record of the book and says nothing else about rights.',
+      ])
     })
 
     it('waits again when the page moves on to another card\'s plate', async () => {

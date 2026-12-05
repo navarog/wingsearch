@@ -2,13 +2,15 @@ import { AfterViewInit, Component, ElementRef, Input, OnChanges, OnDestroy, View
 import { MatDialog } from '@angular/material/dialog'
 import { TranslatePipe } from '../translate.pipe'
 import { openPlateCredits } from '../plates/plate-credits-dialog.component'
-import { GROUND_TEXT, SCAN_VIA, creditLine, groundDetail, scanWords } from '../plates/plates.service'
+import { GROUND_TEXT, GroundFact, SCAN_VIA, creditLine, groundDetail, scanWords, shownGroundFacts } from '../plates/plates.service'
+import { DEFAULT_LANGUAGE } from '../store/languages'
 import { Plate } from './page-plates.service'
 
 /**
  * A card's plate on the card's page: the picture with its credit under it. The credit is the
  * artist, the work and the year, who the scan comes from where its page says, the source's name
- * as the link to the scan's page, and the ground on which the plate is in the public domain.
+ * as the link to the scan's page, and the ground on which the plate is in the public domain, with
+ * the facts that ground has beside it for this plate.
  *
  * The picture is put in when its place comes into view and not before: on a phone it is at the
  * end of the page. While a page has a plate only for a visitor who chose the plates, the card
@@ -78,6 +80,14 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
   get groundInEnglish(): boolean {
     const text = GROUND_TEXT[this.plate.credit.ground]
     return !!text && this.translate.inEnglish(text)
+  }
+
+  /**
+   * What the ground has beside it: what the record of the book says of rights, the year an artist
+   * died. None for most plates. Each with whether it is said in English inside another language.
+   */
+  get facts(): GroundFact[] {
+    return shownGroundFacts(this.plate.credit, text => this.words(text), this.translate.language() !== DEFAULT_LANGUAGE)
   }
 
   // The lookup's answer as a plain string, for the two lines that are put together here. It is read

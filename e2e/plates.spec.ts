@@ -1,6 +1,6 @@
 import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, birdCount, openFilters } from './fixtures'
-import { MADE_UP_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
+import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
 
 // The historical plates in the real build (src/app/plates/, src/app/page-plate/, scripts/plates/):
 // one more option of the "Bird display" select, which the filter panel shows only while the search
@@ -8,7 +8,8 @@ import { MADE_UP_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
 // and the bird's page shows the plate whole with its credit under it; a bird without one keeps its
 // silhouette and its page has no plate. With the silhouettes or another pack chosen nothing of the
 // pack is requested and no page has a plate. Each test runs at 1280x800 and at 390x844, and the
-// guard in fixtures.ts applies here too: no test reaches the sources the credits link to.
+// guard in fixtures.ts applies here too: no test reaches the sources the credits link to, which
+// are Wikimedia Commons and the Internet Archive.
 
 // Common Grackle has a plate, and the page of its scan names the library that made the scan;
 // Abbott's Booby has none. All are found by scientific name, which is the same in every language.
@@ -53,7 +54,9 @@ const BARBET = 376
 // The plates whose credit takes the most lines under the page's plate (measured over every plate
 // in every language, in a column 270px and 320px wide): the long name of a library, a second
 // species on the plate, a library's citation. And a hummingbird's, which has no sentence about a beak.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002]
+// Of the plates from books: one of the six from the book with the longest title, whose credit also
+// has a sentence after its ground and is the longest there is, and one with the longest ground.
+const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 401]
 // The languages that have words of their own for the credit.
 const WORDED = ['en', 'de', 'da', 'es', 'fr', 'ja', 'nl', 'pl', 'pt', 'uk']
 // The four of them whose words take the most room on a phone.
@@ -62,6 +65,60 @@ const WORDIEST = ['pl', 'nl', 'ja', 'es']
 const BARN_OWL = { id: 22, scientific: 'Tyto alba' }
 // Six eggs, the most a card has, and a plate.
 const COAL_TIT = { id: 76, scientific: 'Periparus ater' }
+// The plates from books at the Internet Archive. The record of a book names the library its scan
+// comes from, so every such credit has the line "Scan: <library>, via Internet Archive", and the
+// link is to the leaf in the Archive's book reader. One plate for each way such a credit says why
+// the plate is in the public domain.
+const ARCHIVE = 'Internet Archive'
+// What a ground can have beside it, each a sentence of its own after the ground.
+const RIGHTS_NONE = 'The source states no rights in its record of the book.'
+const RIGHTS_NOTICE = 'The source notes a copyright of {year} in its record of the book and says nothing else about rights.'
+const ARTIST_DIED = '{artist} died in {year}.'
+type Say = (text: string) => string
+// A sentence beside a ground, in the words of a language.
+type Fact = (say: Say) => string
+const noticeOf = (year: number): Fact => say => say(RIGHTS_NOTICE).replace('{year}', String(year))
+const inEnglish = (facts: Fact[]) => facts.map(fact => fact(text => text))
+// The artists are those the plate itself prints, and the one who died last did so more than 100 years ago.
+const OWL = {
+  id: 337,
+  credit: 'John Gould and Henry Constantine Richter · The Birds of Australia · 1848',
+  scanBy: 'Smithsonian Libraries',
+  ground: 'Public domain: the artist died more than 100 years ago',
+  detail: ' (Henry Constantine Richter, 1902)',
+  facts: [] as Fact[],
+  scan: 'https://archive.org/details/birdsAustraliav1Goul/page/n279/mode/1up',
+}
+// In print by 1849, by an artist whose year of death was read nowhere: the ground is arithmetic,
+// and the credit prints its two years.
+const CROW = {
+  id: 401,
+  credit: 'Nicolas Huet · Nouveau recueil de planches coloriées d\'oiseaux · 1838',
+  scanBy: 'Smithsonian Libraries',
+  ground: 'Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago',
+  detail: '',
+  facts: [] as Fact[],
+  scan: 'https://archive.org/details/Nouveaurecueild2Temm/page/n207/mode/1up',
+}
+// Published in Philadelphia in 1862, in a book whose record at the Archive has no field about
+// rights and one line about them in its description, "Copyright 1855 by John Cassin": the plate
+// stands on the year and the place, and the credit says that the source notes a copyright of
+// 1855 and nothing else about rights. (It said "The source states no rights" until that line was
+// read in the fetched record.) Its credit is also the longest of the pack: the book's title
+// takes three lines, and the sentence two to four.
+const WOODPECKER = {
+  id: 2,
+  scientific: 'Melanerpes formicivorus',
+  names: { en: 'Acorn Woodpecker', de: 'Eichelspecht' },
+  credit: 'George G. White and William E. Hitchcock · '
+    + 'Illustrations of the Birds of California, Texas, Oregon, British and Russian America · 1862',
+  scanBy: 'University of Pittsburgh Library System',
+  source: ARCHIVE,
+  ground: 'Public domain: published in the United States before 1929',
+  detail: '',
+  facts: [noticeOf(1855)],
+  scan: 'https://archive.org/details/illustrationsofb00cass/page/n23/mode/1up',
+}
 // Has a plate and a picture in Robbie's pack. The page of its scan names nobody who made the scan.
 const ROBIN = {
   id: 11,
@@ -89,29 +146,32 @@ const sourceLine = (say: (text: string) => string, source = 'Wikimedia Commons')
 const LIST_ABOUT = [
   'The bird pictures are plates from old bird books, all in the public domain. '
     + 'Each was cut to the card from a scan and is otherwise shown as it was drawn.',
-  'The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that '
-    + 'the scan comes from, the credit names it. The repository of this site lists every file with its address and its '
-    + 'checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.',
+  'The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names '
+    + 'the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet '
+    + 'Archive it is the library that the record of the book there names as its contributor. The repository of this '
+    + 'site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program '
+    + 'that names itself to the server.',
   'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, '
-    + 'where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, '
-    + 'or where its page says that the plate shows another bird.',
+    + 'where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, '
+    + 'where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird '
+    + 'with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.',
 ]
 const NOT_OFFICIAL = 'Note that this asset pack is not an official art that comes with Wingspan.'
 
 const PLATE = /\/assets\/cards\/birds-plates\/(\d+)\.webp$/
 const CREDITS = /\/assets\/data\/plates\.json$/
-// The scans live on Wikimedia Commons, and the site must never fetch from there: the pictures are
-// its own files and the credit is a plain link.
-const WIKIMEDIA = /(^|\.)(wikimedia\.org|wikipedia\.org|wikidata\.org)$/
+// The scans live on Wikimedia Commons and at the Internet Archive, and the site must never fetch
+// from either: the pictures are its own files and the credit is a plain link.
+const SOURCES = /(^|\.)(wikimedia\.org|wikipedia\.org|wikidata\.org|archive\.org)$/
 
-/** What the page asks for, as it asks: plate pictures (with the status they came back with), the credits file, Wikimedia. */
+/** What the page asks for, as it asks: plate pictures (with the status they came back with), the credits file, the sources. */
 function watch(context: BrowserContext) {
-  const seen = { plates: [] as string[], loaded: [] as number[], credits: [] as string[], wikimedia: [] as string[] }
+  const seen = { plates: [] as string[], loaded: [] as number[], credits: [] as string[], sources: [] as string[] }
   context.on('request', request => {
     const url = request.url()
     if (PLATE.test(url)) seen.plates.push(url)
     if (CREDITS.test(url)) seen.credits.push(url)
-    if (WIKIMEDIA.test(new URL(url).hostname)) seen.wikimedia.push(url)
+    if (SOURCES.test(new URL(url).hostname)) seen.sources.push(url)
   })
   context.on('response', response => {
     const plate = PLATE.exec(response.url())
@@ -130,7 +190,11 @@ const languageShown = (page: Page) => page.getByRole('combobox', { name: 'Langua
 const packDialog = (page: Page) => page.getByRole('dialog').filter({ hasText: 'You just selected a hidden asset pack!' })
 /** The list of every plate's credit. */
 const creditsList = (page: Page) => page.getByRole('dialog').filter({ has: page.locator('.plate-credits') })
-/** The plate on a card's page, the credit under it, and its three lines: who made it, where the scan is from, why it may be shown. */
+/**
+ * The plate on a card's page, the credit under it, and its lines: who made it, where the scan is
+ * from, why it may be shown, and after that whatever the ground has beside it for this plate
+ * (three lines for most plates).
+ */
 const pagePlate = (dialog: Locator) => dialog.locator('app-page-plate')
 const credit = (dialog: Locator) => pagePlate(dialog).locator('figcaption')
 const facts = (dialog: Locator) => credit(dialog).locator('.credit, .source, .ground')
@@ -227,11 +291,21 @@ test('with nothing chosen, nothing of the pack is requested, and the panel has n
   await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
   await expect(pagePlate(dialog)).toHaveCount(0)
   await expect(page.locator('.card-page.with-plate')).toHaveCount(0)
+  // And the page of a bird whose plate is from a book at the Internet Archive.
+  await page.keyboard.press('Escape')
+  await expect(dialog).toHaveCount(0)
+  const woodpecker = await find(page, WOODPECKER.scientific)
+  await expect(art(woodpecker)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${WOODPECKER.id}\\.webp`))
+  await woodpecker.click()
+  await expect(dialog.locator('app-bird-card .title')).toHaveText(WOODPECKER.names.en)
+  await expect(dialog.getByRole('navigation')).toBeVisible()
+  await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
+  await expect(pagePlate(dialog)).toHaveCount(0)
 
   await page.waitForLoadState('networkidle')
   expect(seen.plates, 'plate pictures requested with nothing chosen').toEqual([])
   expect(seen.credits, 'credits file requested with nothing chosen').toEqual([])
-  expect(seen.wikimedia).toEqual([])
+  expect(seen.sources).toEqual([])
 })
 
 test('the "Bird display" list offers the silhouettes first and the historical plates last', async ({ page }) => {
@@ -277,7 +351,7 @@ test('with another pack chosen, no plate picture and no credits file is requeste
   await page.waitForLoadState('networkidle')
   expect(seen.plates, 'plate pictures requested with another pack chosen').toEqual([])
   expect(seen.credits, 'credits file requested with another pack chosen').toEqual([])
-  expect(seen.wikimedia).toEqual([])
+  expect(seen.sources).toEqual([])
 })
 
 for (const language of ['en', 'de'] as const) {
@@ -370,7 +444,7 @@ for (const language of ['en', 'de'] as const) {
       expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird whose plate is held back')
         .not.toContain(String(AVOCET.id))
       expect(seen.credits.length, 'the credits file is fetched once').toBe(1)
-      expect(seen.wikimedia, 'requests the page made to Wikimedia').toEqual([])
+      expect(seen.sources, 'requests the page made to the sources of the scans').toEqual([])
     })
 }
 
@@ -533,10 +607,19 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
 // A card's own address shows its page from the first moment, and the credits file is smaller
 // than a language file, so it can be there first. The language file is held back here until the
 // credit is on screen, and the credit's words have to follow it.
-type Say = (text: string) => string
 for (const bird of [
-  { ...GRACKLE, kind: 'a plate whose page names a library', line: (say: Say) => scanLine(say, GRACKLE.scanBy), word: SCAN_VIA },
-  { ...ROBIN, kind: 'a plate whose page names nobody', line: (say: Say) => sourceLine(say), word: 'Source' },
+  {
+    ...GRACKLE, kind: 'a plate whose page names a library', line: (say: Say) => scanLine(say, GRACKLE.scanBy), word: SCAN_VIA,
+    source: 'Wikimedia Commons', facts: [] as Fact[],
+  },
+  {
+    ...ROBIN, kind: 'a plate whose page names nobody', line: (say: Say) => sourceLine(say), word: 'Source',
+    source: 'Wikimedia Commons', facts: [] as Fact[],
+  },
+  {
+    ...WOODPECKER, kind: 'a plate from a book whose record holds a copyright notice',
+    line: (say: Say) => scanLine(say, WOODPECKER.scanBy, ARCHIVE), word: RIGHTS_NOTICE,
+  },
 ]) {
   test(`on a card's own address the credit follows a language file that arrives after it (${bird.kind})`,
     async ({ page, context, baseURL, request }) => {
@@ -554,7 +637,7 @@ for (const bird of [
 
       await page.goto(`card/${bird.id}`)
       const dialog = page.getByRole('dialog')
-      const lines = (say: Say) => [bird.credit, bird.line(say), say(bird.ground) + bird.detail]
+      const lines = (say: Say) => [bird.credit, bird.line(say), say(bird.ground) + bird.detail, ...bird.facts.map(fact => fact(say))]
       await expect(facts(dialog)).toHaveText(lines(text => text))
       await expect(credit(dialog).locator('.note')).toHaveText(BEAK_NOTE)
       await expect(credit(dialog).getByRole('button')).toHaveText(CREDITS_NAME)
@@ -565,7 +648,7 @@ for (const bird of [
       await expect(dialog.locator('app-bird-card .title')).toHaveText(bird.names.de)
       await expect(facts(dialog)).toHaveText(lines(words))
       await expect(credit(dialog).locator('.note')).toHaveText(words(BEAK_NOTE))
-      await expect(credit(dialog).getByRole('link')).toHaveText('Wikimedia Commons')
+      await expect(credit(dialog).getByRole('link')).toHaveText(bird.source)
       await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
     })
 }
@@ -609,11 +692,11 @@ test('a library that asks to be named with its shelf mark is named so, before th
   await expect(credit(dialog).getByRole('link')).toHaveText('Wikimedia Commons')
 })
 
-// The record of a plate is the site's own, so a plate need not come from Wikimedia Commons. The
-// made-up plate of e2e/made-up-plate.mjs is from a book in a library: test/plates.test.mjs puts
+// The record of a plate is the site's own, so a plate need not be one the pack has. The made-up
+// plate of e2e/made-up-plate.mjs is from a book at the Internet Archive: test/plates.test.mjs puts
 // its record through the import, and this test serves what the import wrote, and a picture made
 // here, in the place of a real plate's.
-test('a plate from another source shows its picture; its credit names who scanned it and that source, with a link to the leaf', async ({
+test('a made-up plate from a book shows its picture; its credit names who scanned it and the source, with a link to the leaf', async ({
   page, context, baseURL,
 }) => {
   await withPlates(context, baseURL)
@@ -645,7 +728,7 @@ test('a plate from another source shows its picture; its credit names who scanne
   ])
   const leaf = credit(dialog).getByRole('link')
   await expect(leaf).toHaveText('Internet Archive')
-  await expect(leaf).toHaveAttribute('href', 'https://archive.org/details/madeuphistoryofshorebirds/page/n123')
+  await expect(leaf).toHaveAttribute('href', 'https://archive.org/details/madeuphistoryofshorebirds/page/n123/mode/1up')
   await expect(leaf).toHaveAttribute('target', '_blank')
 
   // The list of every credit names it the same way.
@@ -657,8 +740,168 @@ test('a plate from another source shows its picture; its credit names who scanne
   await expect(row.locator('.credit')).toHaveText('Ann Example · A Made-Up History of Shore Birds · 1862')
   await expect(row.locator('.source')).toHaveText('Scan: Example Town Library, via Internet Archive')
   await expect(row.getByRole('link')).toHaveText('Internet Archive')
-  await expect(row.getByRole('link')).toHaveAttribute('href', 'https://archive.org/details/madeuphistoryofshorebirds/page/n123')
+  await expect(row.getByRole('link')).toHaveAttribute('href', 'https://archive.org/details/madeuphistoryofshorebirds/page/n123/mode/1up')
 })
+
+// The second made-up plate has what no plate of the pack has today: a ground that rests on the
+// year of publication beside a painter who died less than 100 years ago. The credit says when he
+// died, and that the source states no rights, each in a sentence of its own, under the plate and
+// in the list, in the visitor's language.
+for (const language of ['en', 'de'] as const) {
+  test(`a made-up plate whose painter died less than 100 years ago: the credit says the year beside the ground (${language})`,
+    async ({ page, context, baseURL, request }) => {
+      const words = await wordsOf(request, language)
+      const died = words(ARTIST_DIED).replace('{artist}', 'Ben Example').replace('{year}', '1927')
+      if (language !== 'en')
+        for (const text of [ARTIST_DIED, RIGHTS_NONE]) expect(words(text), `the German for "${text}"`).not.toBe(text)
+      await withPlates(context, baseURL, language)
+      await page.route(CREDITS, route => route.fulfill({ json: { plates: { [MADE_UP_ID]: MADE_UP_FACTS_CREDIT } } }))
+      await page.route(new RegExp(`/assets/cards/birds-plates/${MADE_UP_ID}\\.webp$`),
+        route => route.fulfill({ contentType: 'image/webp', body: flatPicture() }))
+      const dialog = await openCard(page, Number(MADE_UP_ID))
+      await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
+
+      await expect(facts(dialog)).toHaveText([
+        'Ben Example · A Made-Up Book of Marsh Birds · 1918',
+        scanLine(words, 'Example Town Library', ARCHIVE),
+        words('Public domain: published in the United States before 1929'),
+        died,
+        words(RIGHTS_NONE),
+      ])
+      await expect(credit(dialog).locator('.fact')).toHaveText([died, words(RIGHTS_NONE)])
+      await expect(credit(dialog)).not.toContainText(/[{}]/)
+      await expect(credit(dialog).getByRole('link')).toHaveAttribute(
+        'href', 'https://archive.org/details/madeupbookofmarshbirds/page/n45/mode/1up')
+
+      await credit(dialog).getByRole('button', { name: words(CREDITS_NAME) }).click()
+      const row = creditsList(page).locator('li')
+      await expect(row).toHaveCount(1)
+      await expect(row.locator('.ground')).toHaveText(
+        [words('Public domain: published in the United States before 1929'), died, words(RIGHTS_NONE)])
+    })
+}
+
+// The plates from books at the Internet Archive, as the build ships them: one for each way such a
+// credit says why its plate is in the public domain. Under the plate on the bird's page and in the
+// bird's row of the list, the same words, in both languages.
+for (const language of ['en', 'de'] as const) {
+  test(`a plate from a book at the Internet Archive: its credit says why it is public domain, on its page and in the list (${language})`,
+    async ({ page, context, baseURL, request }) => {
+      test.setTimeout(90_000)
+      const words = await wordsOf(request, language)
+      if (language !== 'en')
+        for (const text of [CROW.ground, RIGHTS_NOTICE]) expect(words(text), `the German for "${text}"`).not.toBe(text)
+      const seen = watch(context)
+      await withPlates(context, baseURL, language)
+
+      for (const bird of [OWL, CROW, WOODPECKER]) {
+        const dialog = await openCard(page, bird.id)
+        await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
+        // The card is painted with the plate, and the page shows it whole: one of the site's own files.
+        await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${bird.id}\\.webp`))
+        await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
+        const whole = pagePlate(dialog).getByRole('img')
+        await expect(whole).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${bird.id}\\.webp$`))
+        await expect.poll(() => whole.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(446)
+
+        const ground = [words(bird.ground) + bird.detail, ...bird.facts.map(fact => fact(words))]
+        await expect(facts(dialog)).toHaveText([bird.credit, scanLine(words, bird.scanBy, ARCHIVE), ...ground])
+        await expect(credit(dialog).locator('.fact')).toHaveText(bird.facts.map(fact => fact(words)))
+        await expect(credit(dialog)).not.toContainText(/[{}]/)
+        await expect(credit(dialog)).not.toContainText(`${words('Source')}:`)
+        const leaf = credit(dialog).getByRole('link')
+        await expect(leaf).toHaveText(ARCHIVE)
+        await expect(leaf).toHaveAttribute('href', bird.scan)
+        await expect(leaf).toHaveAttribute('target', '_blank')
+        await expect(leaf).toHaveAttribute('rel', /\bnoopener\b/)
+
+        // Its row in the list of every credit.
+        await credit(dialog).getByRole('button', { name: words(CREDITS_NAME) }).click()
+        const row = creditsList(page).locator('li').filter({ has: page.locator(`a[href="${bird.scan}"]`) })
+        await expect(row).toHaveCount(1)
+        await row.scrollIntoViewIfNeeded()
+        await expect(row.locator('.credit')).toHaveText(bird.credit)
+        await expect(row.locator('.source')).toHaveText(scanLine(words, bird.scanBy, ARCHIVE))
+        await expect(row.locator('.ground')).toHaveText(ground)
+        await expect(row.getByRole('link')).toHaveText(ARCHIVE)
+        await expect(row.getByRole('link')).toHaveAttribute('target', '_blank')
+        await creditsList(page).getByRole('button', { name: 'Close' }).click()
+        await expect(creditsList(page)).toHaveCount(0)
+      }
+
+      await page.waitForLoadState('networkidle')
+      // The list behind each page is painted with plates too, so these three are among those that were loaded.
+      expect(seen.loaded).toEqual(expect.arrayContaining([OWL.id, CROW.id, WOODPECKER.id]))
+      expect(seen.credits.length, 'the credits file is fetched once for each page that was loaded').toBe(3)
+      expect(seen.sources, 'requests the page made to the sources of the scans').toEqual([])
+    })
+}
+
+// What these plates add to a page is words and a link: the lines of a credit, one of them new, and
+// the way to the leaf of the book. A visitor who has not answered the cookie question has the
+// question on the page too, so each of them is tried there: at 1280x800, at a width between 850 and
+// 1100px where the question is pulled up under the closed panel, and at 390x844. Every line of the
+// credit under the plate, its link and its button, and the lines of the bird's row in the list are
+// hit at their middle, line by line, and have to be what is there.
+for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
+  test(`with the cookie question unanswered, every line of a credit from a book takes a tap at its middle, ${width}px wide`,
+    async ({ page, context, isMobile }) => {
+      test.skip(isMobile !== width < 600, 'a phone\'s width on the phone, the others on the desktop')
+      await page.setViewportSize({ width, height })
+      await page.goto('./')
+      await expect(tiles(page)).toHaveCount(18)
+      const question = page.getByRole('region', { name: 'May we count your visit?' })
+      await expect(question).toBeVisible()
+      // Nothing is kept before the question is answered, so the plates are chosen the way a visitor chooses them.
+      await choosePlates(page)
+      const tile = await find(page, WOODPECKER.scientific)
+      await expect(art(tile)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${WOODPECKER.id}\\.webp`))
+      await tile.click()
+      const dialog = page.getByRole('dialog')
+      await expect(facts(dialog)).toHaveText([
+        WOODPECKER.credit, scanLine(text => text, WOODPECKER.scanBy, ARCHIVE), WOODPECKER.ground, ...inEnglish(WOODPECKER.facts)])
+      await page.evaluate(() => document.fonts.ready)
+
+      /** The parts under `root` that match, each scrolled into view, with the lines of it that a tap at their middle would miss. */
+      const missed = (root: Locator, selector: string) => root.evaluate((el, parts) => {
+        const found: { part: string, lines: number, missed: string[] }[] = []
+        for (const part of el.querySelectorAll(parts)) {
+          part.scrollIntoView({ block: 'center', behavior: 'instant' })
+          const lines = [...part.getClientRects()].filter(line => line.width > 0 && line.height > 0)
+          const missed = lines.map(line => {
+            const x = (line.left + line.right) / 2
+            const y = (line.top + line.bottom) / 2
+            const hit = document.elementFromPoint(x, y)
+            const on = hit && (part === hit || part.contains(hit))
+            return on && x >= 0 && y >= 0 && x < innerWidth && y < innerHeight
+              ? null : `${Math.round(x)},${Math.round(y)}: ${hit ? `${hit.tagName.toLowerCase()}.${hit.className}` : 'nothing'}`
+          }).filter(Boolean)
+          found.push({ part: part.textContent.replace(/\s+/g, ' ').trim().slice(0, 40), lines: lines.length, missed })
+        }
+        return found
+      }, selector)
+
+      const under = await missed(credit(dialog), '.credit, .source, .source a, .ground, .note, button.all')
+      expect(under.length, 'the parts of the credit under the plate').toBe(7)
+      expect(under.filter(part => !part.lines || part.missed.length), 'parts of the credit a tap would miss').toEqual([])
+
+      // The list of every credit, and the bird's row in it.
+      await credit(dialog).getByRole('button', { name: CREDITS_NAME }).click()
+      const row = creditsList(page).locator('li').filter({ has: page.locator(`a[href="${WOODPECKER.scan}"]`) })
+      await expect(row.locator('.ground')).toHaveText([WOODPECKER.ground, ...inEnglish(WOODPECKER.facts)])
+      const inList = await missed(row, '.bird, .credit, .source, .source a, .ground')
+      expect(inList.length, 'the parts of the row in the list').toBe(6)
+      expect(inList.filter(part => !part.lines || part.missed.length), 'parts of the row a tap would miss').toEqual([])
+      await creditsList(page).getByRole('button', { name: 'Close' }).click()
+      await expect(creditsList(page)).toHaveCount(0)
+
+      // The question is still there to answer once the page is closed, and nothing was kept.
+      await page.keyboard.press('Escape')
+      await expect(dialog).toHaveCount(0)
+      await expect(question).toBeVisible()
+      expect(await context.cookies()).toEqual([])
+    })
+}
 
 // On a phone the plate is the last part of the page. Its `<img>` is put in when its place comes
 // into view. The file is the one the card above is painted with, so the page asks for it once,
@@ -728,10 +971,11 @@ for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800],
       })
       const twoFrames = () => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
 
-      // A bird with a short text beside its card, the bird with the longest credit, one whose
-      // library is named by a citation, a hummingbird, and the Coppersmith Barbet: from 1424px the
-      // plate's column is wider and seldom the tallest, and on its page it is, by the most.
-      for (const id of [GRACKLE.id, 497, TOUCAN.id, WOODSTAR.id, BARBET]) {
+      // A bird with a short text beside its card, a bird with a long credit, the bird with the
+      // longest (a plate from a book, with a sentence after its ground), one whose library is named
+      // by a citation, a hummingbird, and the Coppersmith Barbet: from 1424px the plate's column is
+      // wider and seldom the tallest, and on its page it is, by the most.
+      for (const id of [GRACKLE.id, 497, WOODPECKER.id, TOUCAN.id, WOODSTAR.id, BARBET]) {
         await page.goto(`card/${id}`)
         const dialog = page.getByRole('dialog')
         // The page is complete but for the credit: the plate's place is held, with no picture in it.
@@ -762,7 +1006,7 @@ for (const [width, height, column] of [[1200, 800, 270], [1424, 900, 320]]) {
   test(`the room held for a credit beside the card is enough for the longest credits in every language, in a column ${column}px wide`,
     async ({ page, context, baseURL, request, isMobile }) => {
       test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
-      test.setTimeout(240_000)
+      test.setTimeout(360_000)
       await page.setViewportSize({ width, height })
       const found: string[] = []
       for (const language of WORDED) {
@@ -809,7 +1053,7 @@ for (const [width, height] of [[390, 844], [320, 568]]) {
           await page.evaluate(() => document.fonts.ready)
           await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
           if (id < 2000) await expect(credit(dialog).locator('.note')).toHaveText(words(BEAK_NOTE))
-          await expect(facts(dialog)).toHaveCount(3)
+          await expect(facts(dialog)).toHaveCount(manifest[id].rights ? 4 : 3)
           await expect(credit(dialog).locator('.also')).toHaveCount(manifest[id].also ? 1 : 0)
           await credit(dialog).getByRole('button').scrollIntoViewIfNeeded()
 
@@ -1040,6 +1284,14 @@ test('the credits list names every plate, with its artist, who made its scan, it
   const byArtist = dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${BITTERN.name}$`) }) })
   await expect(byArtist.locator('.source')).toHaveText(sourceLine(text => text))
   await expect(byArtist.locator('.ground')).toHaveText(BITTERN.ground + BITTERN.detail)
+  // A plate from a book at the Internet Archive: the library its record names, then the Archive,
+  // which is the link to the leaf; and after its ground the sentence that ground has beside it.
+  const fromABook = dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${WOODPECKER.names.en}$`) }) })
+  await expect(fromABook.locator('.source')).toHaveText(scanLine(text => text, WOODPECKER.scanBy, ARCHIVE))
+  await expect(fromABook.locator('.ground')).toHaveText([WOODPECKER.ground, ...inEnglish(WOODPECKER.facts)])
+  await expect(fromABook.locator('.fact'))
+    .toHaveText('The source notes a copyright of 1855 in its record of the book and says nothing else about rights.')
+  await expect(fromABook.getByRole('link')).toHaveAttribute('href', WOODPECKER.scan)
   // A plate that is held back is not in the list.
   await expect(dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${AVOCET.names.en}$`) }) })).toHaveCount(0)
 
@@ -1054,7 +1306,9 @@ test('the credits list names every plate, with its artist, who made its scan, it
     href: item.querySelector('a')?.getAttribute('href') ?? '',
     target: item.querySelector('a')?.getAttribute('target') ?? '',
   })))
-  const written = Object.values(manifest) as { artist: string, work?: string, year: string, source: string, scan?: string, page: string }[]
+  const written = Object.values(manifest) as {
+    artist: string, work?: string, year: string, source: string, scan?: string, page: string, rights?: string, noticeYear?: number
+  }[]
   expect(rows.filter(r => !r.bird)).toEqual([])
   expect(rows.map(r => r.credit).sort()).toEqual(written.map(c => [c.artist, c.work, c.year].filter(Boolean).join(' · ')).sort())
   expect(rows.map(r => r.source).sort()).toEqual(written.map(c => c.source).sort())
@@ -1063,6 +1317,16 @@ test('the credits list names every plate, with its artist, who made its scan, it
   expect(written.filter(c => !c.scan).length, 'plates whose credit names nobody').toBeGreaterThan(0)
   expect(rows.map(r => r.line).sort()).toEqual(written.map(c => c.scan ? `Scan: ${c.scan}, via ${c.source}` : `Source: ${c.source}`).sort())
   expect(rows.map(r => r.href).sort()).toEqual(written.map(c => c.page).sort())
+  // Both sources are in the list, and the sentence about rights is in the rows whose credit has it and in no other:
+  // that the source notes a copyright of long ago and nothing else, with the year, or that it states no rights.
+  for (const source of ['Wikimedia Commons', ARCHIVE])
+    expect(written.filter(c => c.source === source).length, `plates from ${source}`).toBeGreaterThan(50)
+  const aboutRights = written.filter(c => c.rights)
+    .map(c => c.rights === 'notice' ? noticeOf(c.noticeYear)(text => text) : RIGHTS_NONE)
+  expect(aboutRights.length, 'plates whose source gives no statement of rights').toBeGreaterThan(0)
+  expect(aboutRights.join(' '), 'a notice without its year').not.toMatch(/[{}]|undefined/)
+  const said = (await dialog.locator('li .fact').allTextContents()).map(text => text.trim()).filter(text => / rights\.$/.test(text))
+  expect(said.sort()).toEqual(aboutRights.sort())
   expect(rows.filter(r => !r.ground.startsWith('Public domain: '))).toEqual([])
   expect(rows.filter(r => !r.href.startsWith('https://') || r.target !== '_blank')).toEqual([])
   expect(new Set(rows.map(r => r.href)).size, 'one scan per bird').toBe(count)
@@ -1070,7 +1334,7 @@ test('the credits list names every plate, with its artist, who made its scan, it
   await page.waitForLoadState('networkidle')
   // The search text is still `images`, which matches no card, so the page behind the list shows no plate.
   expect(seen.plates, 'the list is text: it loads no picture').toEqual([])
-  expect(seen.wikimedia).toEqual([])
+  expect(seen.sources).toEqual([])
 })
 
 // ngsw.json is downloaded by every visitor's service worker. The plates are not in its list of
