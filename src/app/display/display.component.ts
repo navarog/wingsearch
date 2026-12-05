@@ -127,12 +127,12 @@ export class DisplayComponent implements OnInit {
   // click on the backdrop here, the card's own cross and a click beside a page's sheet in the
   // card's component. Leaving is a step back to where the card was opened from (WayBackService),
   // and the address that step ends at closes the card, or shows the card before it in the dialog
-  // that is open. A key that is held down is one wish, not one for every repeat of it.
+  // that is open.
   private leftByTheVisitor(card: MatDialogRef<unknown>) {
-    const escape = card.keydownEvents().pipe(filter(event => event.key === 'Escape' && !event.repeat && !hasModifierKey(event)))
+    const escape = card.keydownEvents().pipe(filter(event => event.key === 'Escape' && !hasModifierKey(event)))
     merge(card.backdropClick(), escape).subscribe(event => {
       event.preventDefault()
-      this.wayBack.leave()
+      this.wayBack.leave(event)
     })
   }
 

@@ -25,8 +25,8 @@ export class CardPageBarComponent {
 
   // Back to where the visitor came from: the list, a rules question, the daily puzzle, another
   // card. Escape, a click beside the sheet and the browser's Back lead to the same place.
-  leave() {
-    this.wayBack.leave()
+  leave(press: MouseEvent) {
+    this.wayBack.leave(press)
   }
 
   // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again

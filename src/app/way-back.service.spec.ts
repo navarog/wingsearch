@@ -73,6 +73,29 @@ describe('WayBackService', () => {
       expect(navigateByUrl).not.toHaveBeenCalled()
     })
 
+    // By the time the second press of a double press comes, the first may have led to the card
+    // before, which has its cross in the same place; and a key that is held down repeats.
+    it('takes the second press of a double press, and the repeats of a key, for the wish the first was', () => {
+      const press = (detail: number) => new MouseEvent('click', { detail })
+      const key = (repeat: boolean) => new KeyboardEvent('keydown', { key: 'Escape', repeat })
+
+      service.leave(press(1))
+      steppedBack('/card/4')
+      service.leave(press(2))
+      service.leave(press(3))
+      expect(back).toHaveBeenCalledTimes(1)
+
+      service.leave(key(false))
+      steppedBack('/card/2')
+      service.leave(key(true))
+      service.leave(key(true))
+      expect(back).toHaveBeenCalledTimes(2)
+
+      // A press from the keyboard (Enter or Space on the cross) counts no presses, and is a wish.
+      service.leave(press(0))
+      expect(back).toHaveBeenCalledTimes(3)
+    })
+
     // A second press of the cross, Escape straight after it, a click that follows a key.
     it('goes one step for a wish that is made twice before the address has moved', () => {
       service.leave()

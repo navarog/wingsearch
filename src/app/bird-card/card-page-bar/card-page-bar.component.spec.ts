@@ -63,13 +63,18 @@ describe('CardPageBarComponent', () => {
     expect(button.getAttribute('aria-label')).toBe('Close')
   })
 
-  it('asks to leave the card when the cross is pressed, once for each press', () => {
+  // With the press itself, by which the second press of a double press is told from a press of its own
+  // (way-back.service.spec.ts).
+  it('asks to leave the card when the cross is pressed, and says with which press', () => {
     const el = bar()
 
     cross(el).click()
     expect(left).toHaveBeenCalledTimes(1)
-    cross(el).click()
+    expect(left.calls.mostRecent().args[0]).toBeInstanceOf(MouseEvent)
+    const second = new MouseEvent('click', { detail: 2, bubbles: true })
+    cross(el).dispatchEvent(second)
     expect(left).toHaveBeenCalledTimes(2)
+    expect(left.calls.mostRecent().args[0]).toBe(second)
   })
 
   it('shows the card\'s name only when it is told to, and keeps it from a screen reader, which has the page\'s heading', () => {

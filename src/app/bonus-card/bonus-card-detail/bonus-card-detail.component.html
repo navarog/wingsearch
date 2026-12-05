@@ -57,7 +57,7 @@
   </div>
   <div class="flex-content right">
     @if (layout !== 'mobile') {
-      <div class="carousel-info" (click)="leave()"></div>
+      <div class="carousel-info" (click)="leave($event)"></div>
     }
     <div class="carousel-wrapper">
       <div class="carousel-title">Compatible bonus cards
@@ -90,6 +90,6 @@
 
 <!-- The dialog does not close itself: its cross asks to leave the card, as Escape and a click beside
      the card do, and the address that ends at closes it (WayBackService). -->
-<button mat-icon-button type="button" aria-label="Close" (click)="leave()">
+<button mat-icon-button type="button" aria-label="Close" (click)="leave($event)">
   <mat-icon>close</mat-icon>
 </button>

@@ -37,8 +37,8 @@ export class WayBackService {
   private router = inject(Router)
   private location = inject(Location)
 
-  // From a wish to leave until the address has moved: a second press, or a key that is held, must
-  // not go a second step back.
+  // From a wish to leave until the address has moved: a second wish in that time must not go a
+  // second step back.
   private leaving = false
   private nowhere: ReturnType<typeof setTimeout> | null = null
 
@@ -55,8 +55,17 @@ export class WayBackService {
       })
   }
 
-  /** Leaves the card the address names. Does nothing while the address names no card. */
-  leave() {
+  /**
+   * Leaves the card the address names. Does nothing while the address names no card.
+   *
+   * `by` is the press or the key the wish was made with, where there was one. The second press of
+   * a double press and the repeats of a key that is held down are the wish the first one was, and
+   * by the time they come the first may have led to the card before, which has its cross in the
+   * same place: counted, they went one card further than was asked.
+   */
+  leave(by?: Event) {
+    if (by instanceof MouseEvent && by.detail > 1 || by instanceof KeyboardEvent && by.repeat)
+      return
     if (this.leaving || !this.router.url.startsWith('/card/'))
       return
     this.leaving = true

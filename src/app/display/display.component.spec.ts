@@ -245,20 +245,14 @@ describe('DisplayComponent leaving a card', () => {
         expect(opened[0].config.data).toEqual({ card })
       })
 
+      // With the key itself, by which a key that is held down is told from one that is pressed
+      // (way-back.service.spec.ts).
       it('asks to leave on Escape, and keeps the key from anything else', () => {
         const escape = key({ key: 'Escape' })
         opened[0].keys.next(escape)
 
-        expect(leave).toHaveBeenCalledTimes(1)
+        expect(leave).toHaveBeenCalledOnceWith(escape)
         expect(escape.defaultPrevented).toBe(true)
-      })
-
-      it('asks once for an Escape that is held down', () => {
-        opened[0].keys.next(key({ key: 'Escape' }))
-        opened[0].keys.next(key({ key: 'Escape', repeat: true }))
-        opened[0].keys.next(key({ key: 'Escape', repeat: true }))
-
-        expect(leave).toHaveBeenCalledTimes(1)
       })
 
       it('leaves every other key alone, and Escape with a key held beside it', () => {
@@ -274,9 +268,10 @@ describe('DisplayComponent leaving a card', () => {
       })
 
       it('asks to leave on a click on the backdrop', () => {
-        opened[0].backdrop.next(new MouseEvent('click', { cancelable: true }))
+        const click = new MouseEvent('click', { cancelable: true })
+        opened[0].backdrop.next(click)
 
-        expect(leave).toHaveBeenCalledTimes(1)
+        expect(leave).toHaveBeenCalledOnceWith(click)
       })
 
       // The address has left the card (Back, or the step back that leaving is): `closeAll()` closes

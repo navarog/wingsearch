@@ -54,8 +54,8 @@ export class BonusCardDetailComponent implements OnInit {
   }
 
   // Back to where the visitor came from, which closes the dialog: see WayBackService.
-  leave() {
-    this.wayBack.leave()
+  leave(press: MouseEvent) {
+    this.wayBack.leave(press)
   }
 
   initBonuses() {

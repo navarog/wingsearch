@@ -325,7 +325,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
 
   onClick(event: MouseEvent) {
     if (this.pressedOnBackground && this.releasedOnBackground && event.target === event.currentTarget)
-      this.wayBack.leave()
+      this.wayBack.leave(event)
     this.pressedOnBackground = this.releasedOnBackground = false
   }
 

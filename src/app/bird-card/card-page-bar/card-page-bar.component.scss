@@ -63,16 +63,32 @@ $plain: system-ui, sans-serif;
 }
 
 @media (max-width: 760px) {
-    // The close button is 40px wide and takes touches over 48px: the 4px at the right keep that
-    // inside the screen, so that the page is not 2px wider than the screen.
     :host {
         height: $bar-phone;
         gap: 10px;
-        padding: 0 4px 0 10px;
+        padding: 0 6px 0 10px;
     }
 
     .bar-name {
         font-size: 19px;
         line-height: $bar-phone;
+    }
+
+    // In the lower bar the cross is a box of 44px, the least a finger's target should be, and takes
+    // touches over Material's 48px around the same middle. The bar's padding at the right keeps the
+    // middle of the cross where the close icon had its middle: 28px from the window's edge here, and
+    // 24px on a phone, where the touches then reach the edge and not past it (past it, the page was
+    // 2px wider than the screen).
+    .close {
+        --mat-icon-button-state-layer-size: 44px;
+        width: 44px;
+        height: 44px;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 599px) {
+    :host {
+        padding-right: 2px;
     }
 }
