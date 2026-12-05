@@ -90,6 +90,42 @@ describe('DailyStatsComponent', () => {
     expect(element.querySelector('[role=group]')).toBeNull()
   })
 
+  // The question can be left without an answer: Escape, or a click beside the sheet, closes the
+  // sheet with the question still in it. The browser gives the focus to a control the sheet holds
+  // at the moment it is shown, so nothing is drawn here between the press and the look.
+  it('puts a question that was left unanswered away before it is shown again', () => {
+    open()
+    press('clear')
+    sheet().close()
+    expect(button('clear-yes')).not.toBeNull()
+
+    button('opener').focus()
+    button('opener').click()
+    expect(sheet().open).toBeTrue()
+    expect([...sheet().querySelectorAll('button')].map(control => control.className)).toEqual(['clear', 'done'])
+    expect(focused()).toBe('done')
+
+    fixture.detectChanges()
+    expect(focused()).toBe('done')
+    expect(element.querySelector('[role=group]')).toBeNull()
+  })
+
+  // A second press in the same moment goes to what has the focus. Shown as it was left, that was
+  // "Yes, clear", for a question the visitor had not been shown again.
+  it('hands a second press in the same moment to "Close", not to an answer of the question it was left with', () => {
+    open()
+    press('clear')
+    sheet().close()
+
+    button('opener').focus()
+    button('opener').click();
+    (document.activeElement as HTMLElement).click()
+    fixture.detectChanges()
+    expect(host.cleared()).toBe(0)
+    expect(sheet().open).toBeFalse()
+    expect(element.querySelector('.note').textContent).toBe('')
+  })
+
   it('leaves the focus to the browser when the button that opened it is still on the page', async () => {
     open()
     press('done')

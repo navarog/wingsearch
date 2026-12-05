@@ -303,9 +303,13 @@ With `localStorage` refused the game is played and the page says nothing can be 
 question of "Clear my results" is answered with keys alone, and what has the focus
 (`document.activeElement`) is read after every key: the question's safe answer when it is asked,
 the button again after either answer and, once the sheet is closed after a cleared game, "Results"
-in the page's head, because the button that opened the sheet went with the game. On a screen of
+in the page's head, because the button that opened the sheet went with the game. The question is
+also left without an answer, by Escape and by a click beside the sheet, from each of the two
+buttons that open the sheet: opened again, the sheet has no question and the focus is on "Close",
+and two presses with nothing between them close it again and clear nothing. On a screen of
 320×568 the sheet scrolls, and asked with the button at the sheet's lower edge the question and
-both answers must be whole on the sheet. The page is
+both answers must be whole on the sheet; the question left without an answer is tried there too.
+The page is
 made to write down every animation and transition that starts in it: after a guess the seven
 tiles of the new row must have turned over, after the last guess the reveal's movements must have
 started as well, and for a visitor who asked for reduced motion nothing may start through a whole

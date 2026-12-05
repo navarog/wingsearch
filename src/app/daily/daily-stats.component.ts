@@ -1,5 +1,6 @@
 import {
-  ChangeDetectionStrategy, Component, ElementRef, Injector, afterNextRender, computed, inject, input, output, signal, viewChild,
+  ChangeDetectionStrategy, ChangeDetectorRef, Component, ElementRef, Injector, afterNextRender, computed, inject, input, output, signal,
+  viewChild,
 } from '@angular/core'
 import { Stats } from './daily-progress'
 import { useWords } from './daily-translate'
@@ -34,15 +35,25 @@ export class DailyStatsComponent {
   private readonly keep = viewChild<ElementRef<HTMLButtonElement>>('keep')
   private readonly clearButton = viewChild<ElementRef<HTMLButtonElement>>('clearButton')
   private readonly injector = inject(Injector)
+  private readonly view = inject(ChangeDetectorRef)
   /** What had the focus when the sheet was opened. The browser gives the focus back to it when the sheet closes. */
   private opener: Element | null = null
 
+  /**
+   * Shows the sheet as it is at every opening: no question asked, nothing said of a clearing.
+   *
+   * The question can be left without an answer, by Escape or by a click beside the sheet, and the
+   * closed sheet then still holds it and its two answers. The browser gives the focus to a control
+   * the sheet holds at the moment it is shown. So the sheet is drawn first: shown as it was left,
+   * the focus went to "Yes, clear", which the next drawing took away, and with it the focus.
+   */
   open() {
     this.asking.set(false)
     this.done.set(false)
     const sheet = this.sheet().nativeElement
     if (!sheet.open) {
       this.opener = sheet.ownerDocument.activeElement
+      this.view.detectChanges()
       sheet.showModal()
     }
   }

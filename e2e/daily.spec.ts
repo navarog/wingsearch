@@ -458,6 +458,16 @@ test('"Clear my results" by keyboard alone: the focus is on a control after ever
   await expect(question).toHaveCount(0)
   await expectFigures(page, [1, 1, 1, 1])
 
+  // Escape at the question leaves it without an answer. It is put away before the sheet is shown
+  // again, so the focus is on "Close" as at any other opening, not on an answer that then goes.
+  await press('Enter', 'button.clear-no', 'Enter on "Clear my results", to leave the question unanswered')
+  await press('Escape', 'button.results', 'Escape at the question')
+  await expect(sheet).toBeHidden()
+  await press('Enter', 'button.done', 'Enter on "Your results", the question left unanswered')
+  await expect(question).toHaveCount(0)
+  await expectFigures(page, [1, 1, 1, 1])
+  await press('Shift+Tab', 'button.clear')
+
   await press('Enter', 'button.clear-no', 'Enter on "Clear my results", again')
   await press('Shift+Tab', 'button.clear-yes')
   await press('Enter', 'button.clear', 'Enter on "Yes, clear"')
@@ -472,6 +482,89 @@ test('"Clear my results" by keyboard alone: the focus is on a control after ever
   await press('Enter', 'button.done', 'Enter on "Results"')
   await press('Escape', 'button.open-stats')
 })
+
+// The question can be left without an answer: Escape, or a click beside the sheet, closes the sheet
+// with the question still in it. The browser gives the focus to a control the sheet holds at the
+// moment it is shown. Shown as it was left, that was "Yes, clear", which the next drawing took
+// away: the sheet had no ring, Enter did nothing, and a second press that came at once cleared the
+// results. So the sheet is drawn without the question before it is shown.
+for (const small of [false, true]) {
+  const where = small ? ', on a small phone' : ''
+  test(`a question left unanswered is put away before the results sheet is shown again${where}`, async ({ page, isMobile }) => {
+    test.skip(small && !isMobile, 'the phone\'s layout')
+    if (small)
+      await page.setViewportSize({ width: 320, height: 568 })
+    const focused = () => page.evaluate(() => {
+      const active = document.activeElement
+      return active ? active.tagName.toLowerCase() + (active.classList.length ? '.' + active.classList[0] : '') : 'nothing'
+    })
+    const focusIs = (wanted: string, after: string) => expect.poll(focused, { message: `what has the focus after ${after}` }).toBe(wanted)
+    const sheet = page.locator('app-daily-stats dialog')
+    const question = page.getByRole('group', { name: 'Clear every result and the streak?' })
+    /** Opens the sheet from the button that has the focus, asks the question and leaves it there. */
+    const askAndLeave = async (leave: string) => {
+      await page.keyboard.press('Enter')
+      await focusIs('button.done', 'Enter on the button that opens the sheet')
+      await page.keyboard.press('Shift+Tab')
+      await page.keyboard.press('Enter')
+      await focusIs('button.clear-no', 'Enter on "Clear my results"')
+      if (leave === 'Escape') {
+        await page.keyboard.press('Escape')
+      } else {
+        const box = await sheet.boundingBox()
+        expect(Math.min(box.x, box.y), 'the room beside the sheet').toBeGreaterThan(5)
+        await page.mouse.click(5, 5)
+      }
+      await expect(sheet).toBeHidden()
+    }
+
+    await openDaily(page)
+    await guess(page, NAME)
+    await expect(reveal(page).locator('.result')).toHaveText('Solved in 1!')
+    for (const [opener, called] of [['button.results', '"Your results"'], ['button.open-stats', '"Results"']]) {
+      for (const leave of ['Escape', 'a click beside the sheet']) {
+        const after = `Enter on ${called}, the question left by ${leave}`
+        await page.locator(opener).focus()
+        await askAndLeave(leave)
+        await focusIs(opener, `${leave} at the question, opened from ${called}`)
+
+        await page.keyboard.press('Enter')
+        await focusIs('button.done', after)
+        await expect(question).toHaveCount(0)
+        await expect(sheet.getByRole('button')).toHaveText(['Clear my results', 'Close'])
+        await expectFigures(page, [1, 1, 1, 1])
+        // Enter is the press of "Close", as at every other opening.
+        await page.keyboard.press('Enter')
+        await expect(sheet).toBeHidden()
+        await focusIs(opener, `Enter on "Close", ${after}`)
+      }
+
+      // Two presses with nothing between them: the second goes to what has the focus as the sheet
+      // opens. That is "Close", so the sheet is closed again and nothing is cleared.
+      await askAndLeave('Escape')
+      await page.keyboard.press('Enter')
+      await page.keyboard.press('Enter')
+      await expect(sheet).toBeHidden()
+      await focusIs(opener, `two presses of Enter on ${called}, the question left unanswered`)
+      expect(await stored(page), 'what is kept after two presses of Enter').not.toBeNull()
+
+      // The same in one task, where no drawing can come between the two: a press of the button, and
+      // a press of whatever has the focus when the first returns.
+      await askAndLeave('Escape')
+      await page.locator(opener).evaluate((button: HTMLElement) => {
+        button.click();
+        (document.activeElement as HTMLElement).click()
+      })
+      await expect(sheet).toBeHidden()
+      expect(await stored(page), 'what is kept after two presses in one task').not.toBeNull()
+      await page.locator(opener).focus()
+      await page.keyboard.press('Enter')
+      await expectFigures(page, [1, 1, 1, 1])
+      await page.keyboard.press('Enter')
+      await expect(sheet).toBeHidden()
+    }
+  })
+}
 
 // On a screen this small the results sheet is higher than the screen and scrolls. The question is
 // two lines where the button was one, so asked with the button at the sheet's lower edge its answers
