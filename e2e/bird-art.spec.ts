@@ -113,18 +113,23 @@ const packProblems = (checkout: string): string[] => beside(`
   import { checkPack } from './scripts/bird-art/pack.mjs'
   console.log(JSON.stringify(checkPack(process.argv[1])))`, checkout)
 
-interface Answers { bird?: string, name?: string, link?: string, licence?: string, how?: string, statements?: string }
+interface Answers {
+  bird?: string, card?: string, picture?: string, how?: string, name?: string, link?: string, licence?: string, statements?: string
+}
+
+/** The address GitHub gives a file that was dragged into a text box of an issue; the script prints it and never asks for it. */
+const UPLOADED = 'https://github.com/user-attachments/assets/1b9d6bcd-bbfd-4b2d-9b5d-ab8dfbbd4bed'
 
 /** The text of an issue as the form writes it, saved in the inbox. Returns where it is. */
 function issue(place: Place, answers: Answers = {}, unticked: number[] = []) {
   const all = {
     bird: 'Acorn Woodpecker (Melanerpes formicivorus)',
-    picture: '![picture](https://github.com/user-attachments/assets/0)',
+    card: '_No response_',
+    picture: `![picture](${UPLOADED})`,
+    how: 'Gouache on paper, from my own photos.',
     name: 'Jane Example',
     link: '_No response_',
     licence: SCRIPT.licences[0],
-    how: 'Gouache on paper, from my own photos.',
-    sketch: '_No response_',
     statements: SCRIPT.statements.map((statement, index) => `- [${unticked.includes(index) ? ' ' : 'X'}] ${statement}`).join('\n'),
     ...answers,
   }
@@ -252,7 +257,9 @@ test.describe('the commands, on pictures the test draws', () => {
         verdict: 'pass', text: 'no mark of an AI tool, which proves nothing; the file carries nothing but the picture',
       })
       expect(row(checked, 10)).toEqual({
-        verdict: 'pass', text: 'CC-BY-4.0; 5 statements ticked; name "Jane Example" (12 characters); no link',
+        verdict: 'pass',
+        text: 'CC-BY-4.0; 3 boxes ticked; name "Jane Example" (12 characters); no link; '
+          + `picture in the issue "${UPLOADED}"; notes on how it was made (37 characters)`,
       })
       expect(checked.out).toContain('Nothing failed.\nFor the eye: row 3.')
       expect(changed(before, files(place.checkout)), 'a check writes nothing').toEqual([])
@@ -287,14 +294,21 @@ test.describe('the commands, on pictures the test draws', () => {
   test('a shape on a transparent ground is kept as it was sent, and a record without --date takes today and says so', async ({ page }) => {
     await inPlace(async place => {
       const picture = await draw(page, place, 'avocet.png')
-      const body = issue(place, { bird: 'American Avocet', link: 'https://example.org/jane', licence: SCRIPT.licences[1] })
+      // The form's second licence, the card's number as a link fills it in, and no notes.
+      const body = issue(place, {
+        bird: 'American Avocet', card: '3', link: 'https://example.org/jane', licence: SCRIPT.licences[1], how: '_No response_',
+      })
       const today = [new Date().toISOString().slice(0, 10)]
       const imported = await bring(place, picture, 3, body)
       today.push(new Date().toISOString().slice(0, 10))
       expect(imported.err).toBe('')
       expect(imported.code).toBe(0)
       expect(row(imported, 3)).toEqual({ verdict: 'pass', text: 'transparent; kept as sent' })
-      expect(row(imported, 10).text).toContain('CC0-1.0; 5 statements ticked')
+      expect(row(imported, 10)).toEqual({
+        verdict: 'pass',
+        text: 'Wingsearch-only; 3 boxes ticked; name "Jane Example" (12 characters); link "https://example.org/jane"; '
+          + `picture in the issue "${UPLOADED}"; no notes on how it was made`,
+      })
       expect(imported.out).toContain('Nothing failed.\n')
       expect(imported.out).not.toContain('For the eye')
       expect(imported.out).toMatch(/The record's date is \d{4}-\d\d-\d\d, today: give the day the form was sent with --date if it was another\./)
@@ -304,7 +318,7 @@ test.describe('the commands, on pictures the test draws', () => {
       expect(today).toContain(record.date)
       expect(record).toEqual({
         bird: 'American Avocet', scientific: 'Recurvirostra americana', name: 'Jane Example', link: 'https://example.org/jane',
-        licence: 'CC0-1.0', date: record.date, issue: 3, changes: 'resized, WebP', sha256: sha256(stored),
+        licence: 'Wingsearch-only', date: record.date, issue: 3, changes: 'resized, WebP', sha256: sha256(stored),
       })
       const seen = await look(page, stored, 'image/webp', [[0, 0], [679, 1019], [340, 479]])
       expect([seen.width, seen.height]).toEqual([680, 1020])
@@ -618,6 +632,55 @@ test.describe('the commands, on pictures the test draws', () => {
     })
   })
 
+  test('three issues as the form makes them: one complete, one with a box left open, one changed by hand', async ({ page }) => {
+    await inPlace(async place => {
+      const picture = await draw(page, place, 'woodpecker.png')
+      // The text is made from the form's own file (.github/ISSUE_TEMPLATE/bird-art.yml),
+      // the way GitHub makes an issue's text from the answers.
+      const made = (answers: object, byHand = (text: string) => text) => {
+        const text: string = beside(`
+          import { issueText, readForm } from './scripts/bird-art/issue-form.mjs'
+          console.log(JSON.stringify(issueText(readForm(process.cwd()), JSON.parse(process.argv[1]))))`, JSON.stringify(answers))
+        const path = join(place.inbox, `issue-${readdirSync(place.inbox).length}.md`)
+        writeFileSync(path, byHand(text))
+        return path
+      }
+      const complete = {
+        bird: 'Acorn Woodpecker', card: '2', picture: `![woodpecker.png](${UPLOADED})`, how: 'Gouache on paper, scanned.',
+        name: 'Jane Example', link: 'https://example.org/jane', licence: SCRIPT.licences[1], statements: [true, true, true],
+      }
+      const before = files(place.checkout)
+
+      const reviewed = await check(place, picture, made(complete))
+      expect(reviewed.err).toBe('')
+      expect(reviewed.code).toBe(0)
+      expect(reviewed.out).toContain('"woodpecker.png" for card 2, Acorn Woodpecker (Melanerpes formicivorus), a bird card')
+      expect(row(reviewed, 10)).toEqual({
+        verdict: 'pass',
+        text: 'Wingsearch-only; 3 boxes ticked; name "Jane Example" (12 characters); link "https://example.org/jane"; '
+          + `picture in the issue "${UPLOADED}"; notes on how it was made (26 characters)`,
+      })
+      expect(reviewed.out).toContain('Nothing failed.\n')
+
+      // Refused in a sentence that can be quoted in the issue, before the picture is opened.
+      const open = await check(place, picture, made({ ...complete, statements: [true, false, true] }))
+      expect(open.err).toBe('This box is not ticked: "It is not AI-generated". The picture can only be used when all 3 are.\n')
+      expect([open.code, open.out]).toEqual([2, ''])
+      const unlicensed = await check(place, picture, made({ ...complete, licence: '' }))
+      expect(unlicensed.err).toBe('No licence is chosen. The picture can only be used under one of the two the form offers.\n')
+      expect([unlicensed.code, unlicensed.out]).toEqual([2, ''])
+      const byHand = await check(place, picture, made(complete, text => text.replace('### Name to credit', '### Credit')))
+      expect(byHand.err).toBe('The issue\'s text has no heading "Name to credit": it was not made with the form, or it was changed.\n')
+      expect([byHand.code, byHand.out]).toEqual([2, ''])
+      const otherBox = (text: string) => text.replace('- [X] It is not AI-generated', '- [X] It is AI-generated')
+      const reworded = await check(place, picture, made(complete, otherBox))
+      expect(reworded.err).toBe('The boxes under "Your statements" are not the form\'s 3, word for word: the text was changed.\n')
+      expect([reworded.code, reworded.out]).toEqual([2, ''])
+
+      expect(changed(before, files(place.checkout))).toEqual([])
+    })
+  })
+
   test('a name and a link from a stranger are data: stored as typed, printed in quotes, never a path or a command', async ({ page }) => {
     await inPlace(async place => {
       const picture = await draw(page, place, 'picture.png')
@@ -666,9 +729,16 @@ test.describe('the commands, on pictures the test draws', () => {
         [{ link: `https://example.org/${'ř'.repeat(40)}` }, /60 characters long as typed and 260 as a browser writes it/],
         [{ bird: '../../../etc/passwd' }, /no card of the site goes by that name/],
         [{ bird: 'Dodo' }, /no card of the site goes by that name/],
-        [{ licence: 'CC BY-NC 4.0' }, /The licence is not one of the two/],
+        [{ licence: 'CC BY-NC 4.0' }, /The licence is not one of the two the form offers: "CC BY-NC 4\.0"/],
+        [{ licence: 'CC0 1.0 (public domain)' }, /The licence is not one of the two the form offers/],
+        [{ licence: '_No response_' }, /No licence is chosen/],
         [{ how: `Ink.\n\n### Licence\n\n${SCRIPT.licences[0]}` }, /has the heading "Licence" 2 times/],
-        [[2], /A required statement is not ticked/],
+        [{ picture: `![picture](${UPLOADED})\n\n### Name to credit\n\nSomeone Else` }, /has the heading "Name to credit" 2 times/],
+        // The form's card number is another bird than the form's name: 2 is the Acorn Woodpecker.
+        [{ card: '2' }, /the form's card number says card 2, Acorn Woodpecker .* They must be the same card/],
+        [{ card: '999999' }, /no bird or hummingbird card with the id "999999" \(from the form's card number\)/],
+        [[2], /This box is not ticked: "I'm 13 or over"\. The picture can only be used when all 3 are\./],
+        [[0, 1], /These boxes are not ticked: "I made this myself", "It is not AI-generated"\./],
       ]
       for (const [what, says] of refused) {
         const avocet = { bird: 'American Avocet' }

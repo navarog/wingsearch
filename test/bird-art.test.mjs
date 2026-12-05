@@ -22,9 +22,10 @@ import { NO_SANDBOX, run } from '../scripts/bird-art/bird-art.mjs'
 import { ASKED_SHAPE, WINDOWS, clearZone, onPicture, shownPart } from '../scripts/bird-art/card-window.mjs'
 import {
   LABELS, LICENCES, NAME_MAX, LINK_MAX, Refusal, STATEMENTS, checkDate, checkLink, checkName, findCard, loadCards, parseIssueBody, show,
+  uploads,
 } from '../scripts/bird-art/form.mjs'
 import {
-  ABOUT, PACK_DIR, RECORD_FILE, addPicture, changeCredit, checkPack, pictureFile, readRecords, sha256, writeRecords,
+  ABOUT, PACK_DIR, RECORD_FILE, RECORD_LICENCES, addPicture, changeCredit, checkPack, pictureFile, readRecords, sha256, writeRecords,
 } from '../scripts/bird-art/pack.mjs'
 import {
   LIMITS, NEAR, SAME, STORED, background, distance, drawn, fitToCard, inspect, mirrored, scaleDown, sizeAndShape, takeOutBackground,
@@ -123,16 +124,19 @@ function shape(width, height, { ground = [255, 255, 255, 255], colour = [40, 90,
   return { width, height, data }
 }
 
+/** The address GitHub gives a file that was dragged into a text box of an issue. */
+const UPLOADED = 'https://github.com/user-attachments/assets/1b9d6bcd-bbfd-4b2d-9b5d-ab8dfbbd4bed'
+
 /** The text of an issue as the form writes it, with any answer or tick changed. */
 function issueBody(changes = {}) {
   const answers = {
     bird: 'Acorn Woodpecker (Melanerpes formicivorus)',
-    picture: '![picture.png](https://github.com/user-attachments/assets/0)',
+    card: '_No response_',
+    picture: `![picture.png](${UPLOADED})`,
+    how: 'Watercolour on paper, scanned. From my own photos.',
     name: 'Jane Example',
     link: '_No response_',
     licence: Object.keys(LICENCES)[0],
-    how: 'Watercolour on paper, scanned. From my own photos.',
-    sketch: '_No response_',
     statements: STATEMENTS.map((statement, index) => `- [${(changes.unticked ?? []).includes(index) ? ' ' : 'X'}] ${statement}`).join('\n'),
     ...changes.answers,
   }
@@ -369,29 +373,71 @@ test('remove takes the picture and its record out in one step, and rename change
 
 test('the answers are read from the issue\'s text as the form writes it', () => {
   assert.deepEqual(parseIssueBody(issueBody()), {
-    bird: 'Acorn Woodpecker (Melanerpes formicivorus)', name: 'Jane Example', link: '', licence: 'CC-BY-4.0',
-    how: 'Watercolour on paper, scanned. From my own photos.', ticked: 5,
+    bird: 'Acorn Woodpecker (Melanerpes formicivorus)', pictures: [UPLOADED],
+    how: 'Watercolour on paper, scanned. From my own photos.', name: 'Jane Example', link: '', licence: 'CC-BY-4.0', ticked: 3,
   })
   const other = parseIssueBody(issueBody({ answers: { licence: Object.keys(LICENCES)[1], link: 'https://example.org/jane' } }).replace(/\n/g, '\r\n'))
-  assert.equal(other.licence, 'CC0-1.0')
+  assert.equal(other.licence, 'Wingsearch-only')
   assert.equal(other.link, 'https://example.org/jane')
-  assert.deepEqual(Object.values(LICENCES), ['CC-BY-4.0', 'CC0-1.0'])
+  // The two licences are the two a record can name, and there is no third.
+  assert.deepEqual(Object.values(LICENCES), ['CC-BY-4.0', 'Wingsearch-only'])
+  assert.deepEqual(RECORD_LICENCES, Object.values(LICENCES))
   // A ticked box is read with a small x as well.
-  assert.equal(parseIssueBody(issueBody().replaceAll('- [X]', '- [x]')).ticked, 5)
+  assert.equal(parseIssueBody(issueBody().replaceAll('- [X]', '- [x]')).ticked, 3)
+  // The notes on how it was made are the artist's to leave out.
+  assert.equal(parseIssueBody(issueBody({ answers: { how: '_No response_' } })).how, '')
 })
 
-test('a missing tick, another licence or a changed statement is refused', () => {
+test('the card\'s number is read as a number or as the address of the card\'s page, and is not a reason to refuse', () => {
+  const read = card => parseIssueBody(issueBody({ answers: { card } }))
+  for (const card of ['2', '#2', 'https://navarog.github.io/wingsearch/card/2', 'navarog.github.io/wingsearch/card/2',
+    'https://navarog.github.io/wingsearch/card/2/', 'https://navarog.github.io/wingsearch/card/2?find=heron&kind=bird']) {
+    assert.deepEqual([read(card).card, read(card).cardNotRead], [2, undefined], card)
+  }
+  // Anything else is handed on as it was typed and decides nothing: the name says which bird it is.
+  for (const card of ['card 2', '2 or 3', '0', '02', '1234567', 'the woodpecker', 'https://example.org/?x=/card/2', 'javascript:alert(1)/card/2',
+    `https://example.org/${'a/'.repeat(120)}card/2`]) {
+    assert.deepEqual([read(card).card, read(card).cardNotRead], [undefined, card], card)
+  }
+  assert.deepEqual([read('_No response_').card, read('_No response_').cardNotRead], [undefined, undefined])
+  refuses(() => read('2\n3'), /under "Card number on Wingsearch" is more than one line/)
+})
+
+test('the files uploaded under "Your picture" are found by GitHub\'s address for them, and nothing else is', () => {
+  const read = picture => parseIssueBody(issueBody({ answers: { picture } })).pictures
+  assert.deepEqual(read(`![my bird](${UPLOADED})`), [UPLOADED])
+  assert.deepEqual(read(`<img width="900" height="1350" alt="Image" src="${UPLOADED}" />`), [UPLOADED])
+  assert.deepEqual(read(`Here it is: ${UPLOADED}.`), [UPLOADED])
+  // The same file twice is one file; a second file is told.
+  assert.deepEqual(read(`![a](${UPLOADED})\n![a](${UPLOADED})\n![b](${UPLOADED.replace('1b9d', '2c8e')})`), [UPLOADED, UPLOADED.replace('1b9d', '2c8e')])
+  // Text without an upload, and an address that is not GitHub's for an uploaded file.
+  for (const picture of ['I will send it by email.', '![bird](https://example.org/bird.png)', '![bird](http://github.com/user-attachments/assets/1)',
+    '![bird](https://github.com.example.org/user-attachments/assets/1)', '![bird](https://github.com/someone/repo/blob/main/bird.png)']) {
+    assert.deepEqual(read(picture), [], picture)
+  }
+  assert.deepEqual(uploads(''), [])
+})
+
+test('a missing tick, a missing or another licence, or a changed box is refused, with a sentence that can be quoted', () => {
   for (let index = 0; index < STATEMENTS.length; index++) {
-    refuses(() => parseIssueBody(issueBody({ unticked: [index] })), /A required statement is not ticked/)
+    refuses(() => parseIssueBody(issueBody({ unticked: [index] })),
+      new RegExp(`^This box is not ticked: "${STATEMENTS[index]}"\\. The picture can only be used when all 3 are\\.$`))
   }
-  for (const licence of ['CC BY-NC 4.0', 'CC BY-SA 4.0', 'All rights reserved', 'CC BY 4.0', '', 'CC-BY-4.0']) {
-    refuses(() => parseIssueBody(issueBody({ answers: { licence } })), /The licence is not one of the two/)
+  refuses(() => parseIssueBody(issueBody({ unticked: [0, 2] })), /^These boxes are not ticked: "I made this myself", "I'm 13 or over"\. The picture can only/)
+  assert.deepEqual(STATEMENTS, ['I made this myself', 'It is not AI-generated', 'I\'m 13 or over'])
+  refuses(() => parseIssueBody(issueBody({ answers: { licence: '_No response_' } })), /^No licence is chosen\. The picture can only be used under one of the two the form offers\.$/)
+  for (const licence of ['CC BY-NC 4.0', 'CC BY-SA 4.0', 'All rights reserved', 'CC BY 4.0', 'CC-BY-4.0', 'Wingsearch-only',
+    'CC0 1.0 (Creative Commons public domain dedication)', 'CC BY 4.0 (Creative Commons Attribution 4.0 International)']) {
+    refuses(() => parseIssueBody(issueBody({ answers: { licence } })), /The licence is not one of the two the form offers/)
   }
-  const reworded = STATEMENTS.map((statement, index) => `- [X] ${index === 1 ? 'An AI image tool made part of it.' : statement}`).join('\n')
-  refuses(() => parseIssueBody(issueBody({ answers: { statements: reworded } })), /The statements are not the form's 5, word for word/)
-  const four = STATEMENTS.slice(0, 4).map(statement => `- [X] ${statement}`).join('\n')
-  refuses(() => parseIssueBody(issueBody({ answers: { statements: four } })), /The statements are not the form's 5/)
-  refuses(() => parseIssueBody(issueBody({ answers: { statements: 'I agree to everything.' } })), /The statements are not the form's 5/)
+  const reworded = STATEMENTS.map((statement, index) => `- [X] ${index === 1 ? 'It is AI-generated' : statement}`).join('\n')
+  refuses(() => parseIssueBody(issueBody({ answers: { statements: reworded } })), /The boxes under "Your statements" are not the form's 3, word for word/)
+  const two = STATEMENTS.slice(0, 2).map(statement => `- [X] ${statement}`).join('\n')
+  refuses(() => parseIssueBody(issueBody({ answers: { statements: two } })), /are not the form's 3/)
+  const four = [...STATEMENTS, 'I agree to everything'].map(statement => `- [X] ${statement}`).join('\n')
+  refuses(() => parseIssueBody(issueBody({ answers: { statements: four } })), /are not the form's 3/)
+  refuses(() => parseIssueBody(issueBody({ answers: { statements: 'I agree to everything.' } })), /are not the form's 3/)
+  refuses(() => parseIssueBody(issueBody({ answers: { statements: '_No response_' } })), /are not the form's 3/)
 })
 
 test('an answer cannot pass itself off as another field', () => {
@@ -400,6 +446,10 @@ test('an answer cannot pass itself off as another field', () => {
   refuses(() => parseIssueBody(issueBody({ answers: { how: smuggled } })), /has the heading "Licence" 2 times/)
   const ticks = 'Ink.\n\n### Your statements\n\n' + STATEMENTS.map(statement => `- [X] ${statement}`).join('\n')
   refuses(() => parseIssueBody(issueBody({ answers: { how: ticks }, unticked: [1] })), /has the heading "Your statements" 2 times/)
+  // The picture's box is free text as well.
+  refuses(() => parseIssueBody(issueBody({ answers: { picture: `![bird](${UPLOADED})\n\n### Name to credit\n\nSomeone Else` } })),
+    /has the heading "Name to credit" 2 times/)
+  refuses(() => parseIssueBody(issueBody({ answers: { picture: ticks }, unticked: [1] })), /has the heading "Your statements" 2 times/)
   // A heading taken out, or the fields put in another order.
   refuses(() => parseIssueBody(issueBody().replace('### Licence\n', '')), /has no heading "Licence"/)
   const lines = issueBody().split('\n### ')
@@ -412,21 +462,6 @@ test('an answer cannot pass itself off as another field', () => {
   // Other headings in the free text are the artist's own and change nothing.
   assert.equal(parseIssueBody(issueBody({ answers: { how: '### My tools\n\nInk.\n\n#### Licence\n\nnone' } })).licence, 'CC-BY-4.0')
 })
-
-test('the form\'s own words are the ones the script reads', { skip: !formFile() && 'the form is not in this checkout yet' }, () => {
-  // The script holds the form's labels, licences and statements. Once the form is in the
-  // repository (or BIRD_ART_FORM names it), each of them must be in it, letter for letter.
-  const form = readFileSync(formFile(), 'utf8')
-  const quoted = text => [text, JSON.stringify(text), `'${text.replaceAll('\'', '\'\'')}'`]
-  for (const text of [...Object.values(LABELS), ...Object.keys(LICENCES), ...STATEMENTS]) {
-    assert.ok(quoted(text).some(way => form.includes(way)), `the form does not have: ${text}`)
-  }
-})
-
-function formFile() {
-  const path = process.env.BIRD_ART_FORM || join(root, '.github', 'ISSUE_TEMPLATE', 'bird-art.yml')
-  return existsSync(path) ? path : null
-}
 
 // ---------------------------------------------------------------------------------------------
 // The name and the link
@@ -563,6 +598,9 @@ test('the card is found by the bird the form names', () => {
   assert.equal(id('Acorn Woodpecker', { title: 'Bird art: Acorn Woodpecker (card 2)' }), 2)
   assert.equal(id('Acorn Woodpecker, https://navarog.github.io/wingsearch/card/2'), 2)
   assert.equal(id('Acorn Woodpecker', { given: 2 }), 2)
+  // The form's own field for the card's number, which a link fills in.
+  assert.equal(id('Acorn Woodpecker', { written: 2 }), 2)
+  assert.equal(id('Amethyst Woodstar', { written: 2000 }), 2000)
 })
 
 test('an unknown or ambiguous bird is refused, and an id never overrules the name', () => {
@@ -573,6 +611,15 @@ test('an unknown or ambiguous bird is refused, and an id never overrules the nam
   refuses(() => findCard(cards, 'Acorn Woodpecker (Recurvirostra americana)'), /2 cards go by that name: 2 Acorn Woodpecker, a bird card; 3 American Avocet/)
   refuses(() => findCard(cards, 'Acorn Woodpecker', { given: 3 }), /--card says card 3, American Avocet.*must be the same card/)
   refuses(() => findCard(cards, 'Acorn Woodpecker', { title: 'Bird art: card 3' }), /the issue says card 3/)
+  // The form's card number is a stranger's word as well: it must be the card the name says, it
+  // does not stand alone, and the person running the script overrules it, not the name.
+  refuses(() => findCard(cards, 'Acorn Woodpecker', { written: 3 }), /the form's card number says card 3, American Avocet.*must be the same card/)
+  refuses(() => findCard(cards, 'Acorn Woodpecker', { written: 1000 }), /no bird or hummingbird card with the id "1000" \(from the form's card number\)/)
+  refuses(() => findCard(cards, 'my bird', { written: 2 }), /no card of the site goes by that name/)
+  assert.equal(findCard(cards, 'Acorn Woodpecker', { written: 3, given: 2 }).card.id, 2)
+  refuses(() => findCard(cards, 'Acorn Woodpecker', { written: 2, given: 3 }), /--card says card 3/)
+  // It is read before a number in the title.
+  assert.equal(findCard(cards, 'Acorn Woodpecker', { written: 2, title: 'Bird art: card 3' }).card.id, 2)
   refuses(() => findCard(cards, 'Acorn Woodpecker', { given: 1000 }), /no bird or hummingbird card with the id "1000"/)
   // An id from the issue alone, with a name the site does not know, is a stranger's word.
   refuses(() => findCard(cards, 'my bird, card 2'), /no card of the site goes by that name/)
@@ -1133,7 +1180,9 @@ test('a command refuses before it opens a picture when the form or the card is w
     writeFileSync(body, issueBody(changes))
     return command(...argv, '--issue-body', body)
   }
-  await assert.rejects(withBody({ unticked: [3] }, 'check', picture), /A required statement is not ticked: "I am 18 or older/)
+  await assert.rejects(withBody({ unticked: [2] }, 'check', picture), /This box is not ticked: "I'm 13 or over"/)
+  await assert.rejects(withBody({ answers: { licence: '_No response_' } }, 'check', picture), /No licence is chosen/)
+  await assert.rejects(withBody({ answers: { card: '3' } }, 'check', picture), /the form's card number says card 3, American Avocet.*must be the same card/)
   await assert.rejects(withBody({ answers: { licence: 'CC BY-NC 4.0' } }, 'check', picture), /The licence is not one of the two/)
   await assert.rejects(withBody({ answers: { bird: 'Dodo' } }, 'check', picture), /no card of the site goes by that name/)
   await assert.rejects(withBody({ answers: { name: 'x'.repeat(81) } }, 'check', picture), /at most 80/)

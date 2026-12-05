@@ -1,0 +1,102 @@
+# The "Bird art" form: a player sends a picture of a bird for its card on Wingsearch.
+#
+# scripts/bird-art/form.mjs reads the answers from the text of the issue this form makes. The ids
+# of the fields, their labels and their order, the two licences and the three statements are a
+# contract with that script: test/bird-art-form.test.mjs fails when one side is changed without
+# the other. The descriptions, the placeholders and the text at the top can be changed freely,
+# apart from the numbers in the picture's description, which are the script's limits.
+#
+# A link can fill two fields, by their ids: bird and card.
+# (.../issues/new?template=bird-art.yml&bird=Acorn+Woodpecker&card=2)
+#
+# The file is written in a small part of YAML, so that the test can read it without a YAML
+# library: text in double quotes, lists with one item a line, "|" for text of several lines.
+name: "Bird art"
+description: "Send a picture of a bird that you made yourself, to be shown with that bird on Wingsearch."
+title: "Bird art: "
+labels:
+  - "bird art"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sending a picture of a bird for Wingsearch.
+
+        What happens next:
+
+        1. The maintainer reviews your picture, with the help of an AI assistant.
+        2. You get an answer here, in this issue.
+        3. The picture is shown on Wingsearch only after it has passed the review.
+
+        The picture must show the bird of the card, be made by hand (drawn or painted, on paper or on a screen), and carry no watermark of another site.
+
+        **This issue is public, and so is everything you put into it. Please put nothing private here.**
+
+        More about what is asked and what happens to a picture: [Bird pictures, "Sending your own picture"](https://github.com/navarog/wingsearch/blob/master/CONTRIBUTING.md#sending-your-own-picture).
+  - type: input
+    id: bird
+    attributes:
+      label: "Which bird?"
+      description: "The bird's name as the card prints it. It is already filled in if you came here by a link from the bird's page on Wingsearch."
+      placeholder: "Acorn Woodpecker"
+    validations:
+      required: true
+  - type: input
+    id: card
+    attributes:
+      label: "Card number on Wingsearch"
+      description: "The number at the end of the address of the bird's page, for example 2 in navarog.github.io/wingsearch/card/2. It is already filled in if you came by such a link. Leave it empty if you do not know it."
+    validations:
+      required: false
+  - type: textarea
+    id: picture
+    attributes:
+      label: "Your picture"
+      description: "The picture goes into this text box: drag your file onto the box or paste it (on a phone, use the box's own control for adding a file), and wait until a line with its address appears. One PNG or JPEG file of at most 10 MB, upright, 2 wide by 3 tall, at least 900 by 1350 pixels. The background is transparent or one plain colour. Keep the top fifth and the bottom quarter of the picture clear: the card prints the bird's name and its power there."
+      placeholder: "Drag your picture into this box."
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: "How did you make it?"
+      description: "Optional. What you made it with (pencil, watercolour, a drawing program), and a photo of the work in progress if you have one: drag it into this box."
+    validations:
+      required: false
+  - type: input
+    id: name
+    attributes:
+      label: "Name to credit"
+      description: "Shown with the picture exactly as you write it here, at most 80 characters. A pen name or a handle is fine. It is public."
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: "Link for your name"
+      description: "Optional. One address that your name should lead to, for example your portfolio or your profile. It begins with https://"
+      placeholder: "https://"
+    validations:
+      required: false
+  - type: dropdown
+    id: licence
+    attributes:
+      label: "Licence"
+      description: "CC BY 4.0: the picture stays yours, and anyone may copy, change and share it for any purpose, even commercially, as long as they credit you; you cannot take this back (https://creativecommons.org/licenses/by/4.0/). Wingsearch only: the picture stays yours; Wingsearch may fit it to the card and show it with your credit, keeps its file in the site's public repository, and takes it off the site when you ask."
+      options:
+        - "CC BY 4.0 (anyone may use the picture, with credit to me)"
+        - "Wingsearch only (permission to show the picture on Wingsearch, with credit to me)"
+    validations:
+      required: true
+  - type: checkboxes
+    id: statements
+    attributes:
+      label: "Your statements"
+      description: "All three are needed: a picture cannot be used without them."
+      options:
+        - label: "I made this myself"
+          required: true
+        - label: "It is not AI-generated"
+          required: true
+        - label: "I'm 13 or over"
+          required: true

@@ -12,33 +12,39 @@ import { join } from 'node:path'
 export class Refusal extends Error {}
 
 // The form's own words: .github/ISSUE_TEMPLATE/bird-art.yml. GitHub writes each answer under a
-// heading with the field's label, so these are the contract between the form and this script.
-// test/bird-art.test.mjs compares them with the form file wherever that file is present.
-export const LABELS = {
-  bird: 'Which bird?',
-  picture: 'Your picture',
-  name: 'Name to credit',
-  link: 'Link for your name',
-  licence: 'Licence',
-  how: 'How did you make it?',
-  sketch: 'A sketch or an earlier stage',
-  statements: 'Your statements',
+// heading with the field's label, so this table is the contract between the form and this script:
+// the fields by their ids, in the form's order, each with its label, its kind and whether the form
+// lets it be left empty. test/bird-art-form.test.mjs reads the form file and fails when the two
+// differ, whichever side was changed. A link to the form can fill `bird` and `card`, by these ids.
+export const FIELDS = {
+  bird: { label: 'Which bird?', type: 'input', required: true },
+  card: { label: 'Card number on Wingsearch', type: 'input', required: false },
+  picture: { label: 'Your picture', type: 'textarea', required: true },
+  how: { label: 'How did you make it?', type: 'textarea', required: false },
+  name: { label: 'Name to credit', type: 'input', required: true },
+  link: { label: 'Link for your name', type: 'input', required: false },
+  licence: { label: 'Licence', type: 'dropdown', required: true },
+  statements: { label: 'Your statements', type: 'checkboxes', required: true },
 }
 
-/** The two choices of the form's licence field, and what the credit record calls them. */
+/** The heading of each field in an issue's text. */
+export const LABELS = Object.fromEntries(Object.entries(FIELDS).map(([id, field]) => [id, field.label]))
+
+/**
+ * The two choices of the form's licence field, and what the credit record calls them. The second
+ * is no licence to anyone else: it is the artist's permission to show the picture on Wingsearch
+ * with the credit and to keep its file in the site's repository (README.md, "The two licences").
+ */
 export const LICENCES = {
-  'CC BY 4.0 (Creative Commons Attribution 4.0 International)': 'CC-BY-4.0',
-  'CC0 1.0 (Creative Commons public domain dedication)': 'CC0-1.0',
+  'CC BY 4.0 (anyone may use the picture, with credit to me)': 'CC-BY-4.0',
+  'Wingsearch only (permission to show the picture on Wingsearch, with credit to me)': 'Wingsearch-only',
 }
 
+/** The form's three boxes. Each must be ticked. */
 export const STATEMENTS = [
-  'I made this picture myself. It is not copied or traced from the art on the Wingspan cards, from another artist\'s work, '
-    + 'or from someone else\'s photo. If it follows one photograph, that photograph is mine.',
-  'No AI image tool made, changed or enlarged any part of it.',
-  'I release this picture under the licence I chose above, and I know that this cannot be taken back.',
-  'I am 18 or older, or my parent or guardian has agreed to this submission.',
-  'I have read the [bird art guidelines](https://github.com/navarog/wingsearch/blob/master/BIRD-ART.md). I know that Wingsearch '
-    + 'may show the picture, resize it and take out a plain background to fit the card, stop showing it, or not use it.',
+  'I made this myself',
+  'It is not AI-generated',
+  'I\'m 13 or over',
 ]
 
 /** What GitHub writes for an optional field left empty. */
@@ -50,6 +56,13 @@ export const LINK_MAX = 200
 export const BODY_MAX = 100_000
 /** The longest answer to "Which bird?" and the longest title that are read, in characters. */
 export const BIRD_MAX = 200
+
+// A file as GitHub writes it into a text box it was dragged into: its address. GitHub's page
+// "About anonymized URLs" says such files are "hosted under github.com/user-attachments/".
+const UPLOAD = /https:\/\/github\.com\/user-attachments\/[A-Za-z0-9/_~%.-]*[A-Za-z0-9/_~%-]/g
+
+/** The addresses of the files that were uploaded into an answer, each once, in the answer's order. */
+export const uploads = answer => [...new Set(answer.match(UPLOAD) || [])]
 
 // Characters that change the direction of the text around them.
 const DIRECTION = /[\u061C\u200E\u200F\u202A-\u202E\u2066-\u2069]/gu
@@ -214,22 +227,43 @@ export function parseIssueBody(text) {
   if ([...bird].length > BIRD_MAX) {
     throw new Refusal(`The answer under "${LABELS.bird}" is ${[...bird].length} characters long; a bird's name is at most ${BIRD_MAX}: ${show(bird)}.`)
   }
+  // The card's number is the link's to fill, and a person may leave it empty or write it their
+  // own way. It is read when it is a number or the address of a card's page, and nothing else is
+  // looked for in it. An answer that is neither is not a reason to refuse the picture, since the
+  // name says which bird it is: it is handed on as it is, to be told to the person at the keyboard.
+  const cardText = oneLine('card')
+  const cardNumber = [...cardText].length <= BIRD_MAX
+    && (/^#?([1-9]\d{0,5})$/.exec(cardText) || /^(?:https:\/\/)?[\w.-]+(?:\/[\w.-]+)*\/card\/([1-9]\d{0,5})\/?(?:[?#]\S*)?$/.exec(cardText))
   const name = oneLine('name')
   const link = oneLine('link')
   const licenceText = oneLine('licence')
+  if (!licenceText) throw new Refusal('No licence is chosen. The picture can only be used under one of the two the form offers.')
   if (!Object.hasOwn(LICENCES, licenceText)) {
     throw new Refusal(`The licence is not one of the two the form offers: ${show(licenceText)}.`)
   }
 
-  // The five statements, word for word, each ticked. GitHub writes a ticked box as "- [X]".
+  // The three boxes, word for word, each ticked. GitHub writes a ticked box as "- [X]".
   const ticks = answers.statements.split('\n').filter(line => line.trim()).map(line => /^- \[([ xX])\] (.*)$/.exec(line.trim()))
   if (ticks.length !== STATEMENTS.length || ticks.some((tick, i) => !tick || tick[2].trim() !== STATEMENTS[i])) {
-    throw new Refusal(`The statements are not the form's ${STATEMENTS.length}, word for word: the text was changed.`)
+    throw new Refusal(`The boxes under "${LABELS.statements}" are not the form's ${STATEMENTS.length}, word for word: the text was changed.`)
   }
-  const missing = ticks.findIndex(tick => tick[1] === ' ')
-  if (missing >= 0) throw new Refusal(`A required statement is not ticked: "${STATEMENTS[missing].slice(0, 60)}...".`)
+  const missing = STATEMENTS.filter((statement, i) => ticks[i][1] === ' ')
+  if (missing.length) {
+    throw new Refusal(`${missing.length > 1 ? 'These boxes are' : 'This box is'} not ticked: ${missing.map(statement => `"${statement}"`).join(', ')}. `
+      + `The picture can only be used when all ${STATEMENTS.length} are.`)
+  }
 
-  return { bird, name, link, licence: LICENCES[licenceText], how: answers.how, ticked: ticks.length }
+  return {
+    bird,
+    ...(cardNumber ? { card: Number(cardNumber[1]) } : cardText ? { cardNotRead: cardText } : {}),
+    // Where the picture is, as far as the text says: the files uploaded under "Your picture".
+    pictures: uploads(answers.picture),
+    how: answers.how,
+    name,
+    link,
+    licence: LICENCES[licenceText],
+    ticked: ticks.length,
+  }
 }
 
 /** A name as it is compared: without accents, case and punctuation. */
@@ -277,11 +311,12 @@ export const describeCard = card => `card ${card.id}, ${card.name} (${card.scien
 
 /**
  * The card a submission is for. The form's answer is a name ("Acorn Woodpecker (Melanerpes
- * formicivorus)"); a card id may come with it, from the person running the script (`given`) or
- * written as "card <id>" or ".../card/<id>" in the answer or in the issue's title. An id never
- * stands alone against the name: where both are known they must be the same card.
+ * formicivorus)"); a card id may come with it: from the person running the script (`given`), else
+ * from the form's own field for it (`written`), else written as "card <id>" or ".../card/<id>" in
+ * the name's answer or in the issue's title. An id never stands alone against the name: where
+ * both are known they must be the same card.
  */
-export function findCard(cards, answer, { given, title = '' } = {}) {
+export function findCard(cards, answer, { given, written, title = '' } = {}) {
   // Both are a stranger's text and are searched with patterns: neither is read past BIRD_MAX.
   if ([...answer].length > BIRD_MAX) throw new Refusal(`The form's bird is ${[...answer].length} characters long; a bird's name is at most ${BIRD_MAX}.`)
   title = [...String(title)].slice(0, BIRD_MAX).join('')
@@ -295,9 +330,10 @@ export function findCard(cards, answer, { given, title = '' } = {}) {
 
   let id = given
   let from = '--card'
+  if (id == null && written != null) [id, from] = [written, 'the form\'s card number']
   if (id == null) {
-    const written = CARD_ID.exec(title) || CARD_ID.exec(answer)
-    if (written) [id, from] = [Number(written[1]), 'the issue']
+    const inText = CARD_ID.exec(title) || CARD_ID.exec(answer)
+    if (inText) [id, from] = [Number(inText[1]), 'the issue']
   }
   if (id != null) {
     const card = cards.find(candidate => candidate.id === Number(id))

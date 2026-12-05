@@ -20,7 +20,7 @@ import { basename, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { parseArgs } from 'node:util'
 import { clearZone } from './card-window.mjs'
-import { Refusal, checkDate, checkLink, checkName, describeCard, findCard, loadCards, parseIssueBody, show } from './form.mjs'
+import { LABELS, Refusal, checkDate, checkLink, checkName, describeCard, findCard, loadCards, parseIssueBody, show, uploads } from './form.mjs'
 import {
   COMPARE, NEAR, SAME, STORED, background, distance, drawn, fitToCard, frame, inspect, mirrored, readPicture, sizeAndShape,
   takeOutBackground, thumbnail, underPrint,
@@ -209,18 +209,30 @@ function readForm(root, options) {
   }
   const answers = parseIssueBody(text)
   const given = options.card === undefined ? undefined : cardId(options.card)
-  const { card, byName } = findCard(loadCards(root), answers.bird, { given, title: options.title })
+  const { card, byName } = findCard(loadCards(root), answers.bird, { given, written: answers.card, title: options.title })
   const name = checkName(answers.name)
   const link = answers.link ? checkLink(answers.link) : null
+  // What the issue's text says of the picture and of how it was made. Both are a stranger's
+  // free text: an address is printed only when it is one of GitHub's for an uploaded file.
+  const pictures = answers.pictures.length === 1 ? `picture in the issue ${show(answers.pictures[0], 200)}`
+    : answers.pictures.length ? `${answers.pictures.length} files uploaded under "${LABELS.picture}"` : `no file uploaded under "${LABELS.picture}"`
+  const more = uploads(answers.how).length
+  const how = answers.how
+    ? `notes on how it was made (${[...answers.how].length} characters` + (more ? `, ${more} ${more === 1 ? 'file' : 'files'} uploaded with them)` : ')')
+    : 'no notes on how it was made'
   const notes = [
     ...name.notes.map(note => `the name holds ${note}`),
     ...(link ? link.notes.map(note => `the link: ${note}`) : []),
     ...(byName ? [] : [`the form's bird, ${show(answers.bird)}, is not a name the site knows; the card is the one given with --card`]),
+    ...(answers.card !== undefined && answers.card !== card.id
+      ? [`the form's card number is ${answers.card}; the card is the one given with --card`] : []),
+    ...(answers.cardNotRead !== undefined ? [`the form's card number, ${show(answers.cardNotRead)}, is not a number and was not used`] : []),
+    ...(answers.pictures.length === 1 ? [] : ['the form asks for one picture: see which file the issue means']),
   ]
   const row = {
     verdict: notes.length ? 'eye' : 'pass',
-    text: `${answers.licence}; ${answers.ticked} statements ticked; name ${show(name.name)} (${name.length} characters); `
-      + (link ? `link ${show(link.href, 200)}` : 'no link') + (notes.length ? `; ${notes.join('; ')}` : ''),
+    text: `${answers.licence}; ${answers.ticked} boxes ticked; name ${show(name.name)} (${name.length} characters); `
+      + (link ? `link ${show(link.href, 200)}` : 'no link') + `; ${pictures}; ${how}` + (notes.length ? `; ${notes.join('; ')}` : ''),
   }
   return { card, row, record: { name: name.name, ...(link ? { link: link.href } : {}), licence: answers.licence } }
 }

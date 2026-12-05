@@ -36,6 +36,19 @@ npm run build:ai-pack   # a production build with the pack, in dist/wingsearch-a
 
 Do not run either of them in a workflow: `npm run test:data` fails on that. And do not copy a picture of that pack into another folder: `npm run test:data` fails on a copy anywhere under `src`, and `npm run test:pages` on one that reached the build.
 
+### Sending your own picture
+
+A picture of a bird that you made yourself is sent with the ["Bird art" form](https://github.com/navarog/wingsearch/issues/new?template=bird-art.yml). It opens an issue, so it needs a GitHub account, and everything in it is public. The form asks for:
+
+- the bird, and the number of its card if you know it;
+- the picture, dragged into the form's text box: one PNG or JPEG file of at most 10 MB, upright, 2 wide by 3 tall, at least 900 by 1350 pixels, on a transparent or plain background, with the top fifth and the bottom quarter clear, because the card prints the bird's name and its power there;
+- the name to credit, and a link for it if you like;
+- one of two licences: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), under which anyone may use the picture with credit to you, or "Wingsearch only", which lets Wingsearch fit the picture to the card, show it with your credit and keep its file in this public repository, and lets nobody else do anything with it;
+- three statements, all of them needed: "I made this myself", "It is not AI-generated", "I'm 13 or over";
+- a few words on how you made it, if you like.
+
+The picture must show the bird of the card, be made by hand (drawn or painted, on paper or on a screen) and carry no watermark of another site. The maintainer reviews it, with the help of an AI assistant, and answers in the issue; a picture is shown only after it has passed. It stays yours under either licence, and it is not under the licence of this repository. Ask in the issue and it is taken off the site and out of the repository's files; the repository's history, which is public, keeps the copy it has. What happens to a picture on the maintainer's side is in [scripts/bird-art](./scripts/bird-art/README.md).
+
 ## Submit a pull request
 1. Make your change, add tests, and make sure the tests still pass.
 1. Make sure to test the app locally.
