@@ -171,6 +171,9 @@ every element in it must keep its place and its size while the links arrive;
 the place kept for the links must be 74px before and after;
 and the browser's own layout-shift entries inside the page must be none (they are not enough alone:
 the browser leaves out the first move of an element that was first drawn as the dialog began to fade in).
+The page writes the frames and the layout shifts down itself ([page-watch.ts](page-watch.ts), which the plates' test of a credit that arrives late reads too).
+A shift of something that is gone when the browser reports it counts as the page's only when it happened once the page was in the document:
+the summary a card's address is served with moves when the stylesheet arrives and is taken away when the app starts.
 A card opened from the list, with the fonts held back, is held to the same frames: the first card of a visit asks for one face the list has not loaded, the italic one.
 In another language the same card comes a second time,
 translated,

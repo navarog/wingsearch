@@ -1363,6 +1363,13 @@ A bonus card keeps its dialog.
   they leave out the first move of an element that was first drawn as the dialog began to fade in,
   and hold its later moves (measured on the built site; with the fade taken away, the first is reported too).
   While the page drew its content at once that was every element in it, which is why the same test, reading those entries only, failed only now and then on a page where things moved at every load.
+  What the page writes down, frames and layout shifts, is `e2e/page-watch.ts`, and the plates' test of a credit that arrives late (`e2e/plates.spec.ts`) reads its layout shifts from it as well.
+  A shift of something that is gone by the time the browser reports it counts as the page's only when it happened once the page was in the document.
+  The plain summary a card's address is served with moves when the stylesheet arrives,
+  the app takes it away when it starts,
+  and the browser's report can come after that:
+  counted as the page's,
+  it failed both tests now and then.
   Which pictures and fonts are waited for, a file that fails, the three seconds, the card that comes again and where the focus goes are held by `bird-card-detail.component.spec.ts`.
   The cards in the list and the bonus card's dialog are still put together in sight; nothing holds them back.
 - **Under the card is where a line is added.**
