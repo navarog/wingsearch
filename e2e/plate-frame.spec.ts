@@ -289,6 +289,15 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await page.addInitScript(() => {
         const shifts: { value: number, inPage: boolean, inCard: boolean, what: string }[] = []
         Object.assign(window, { shifts })
+        // From when the card's page is in the document. Before that the address shows the card's
+        // plain summary, which moves when the stylesheet arrives and which Angular then takes away.
+        let pageSince = Infinity
+        const watcher = new MutationObserver(() => {
+          if (!document.querySelector('.card-page')) return
+          pageSince = performance.now()
+          watcher.disconnect()
+        })
+        watcher.observe(document, { childList: true, subtree: true })
         new PerformanceObserver(list => {
           for (const entry of list.getEntries() as LayoutShift[]) {
             if (entry.hadRecentInput) continue
@@ -296,8 +305,11 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
               const node = source.node instanceof Element ? source.node : source.node?.parentElement
               shifts.push({
                 value: entry.value,
-                inPage: !node || !!node.closest('.cdk-overlay-container'),
-                inCard: !!node?.closest('app-bird-card, app-hummingbird-card, app-bonus-card'),
+                // A node that is gone by now cannot be placed. It is the page's when it moved once the
+                // page was there, as in page-watch.ts: the report can come after the summary is gone.
+                inPage: node ? !!node.closest('.cdk-overlay-container') : entry.startTime >= pageSince,
+                // Inside a card, and not the card itself: a card that moves as a whole was moved by the page.
+                inCard: !!node?.parentElement?.closest('app-bird-card, app-hummingbird-card, app-bonus-card'),
                 what: node ? `${node.tagName.toLowerCase()}.${node.className}` : '(gone)',
               })
             }
