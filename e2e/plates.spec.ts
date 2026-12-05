@@ -933,12 +933,13 @@ test('on a phone the page\'s plate is put in when its place comes into view, and
 // tallest of the three, and without the room the bonus cards and the rulings under it moved down
 // when the credit came. Below 1200px the plate is the last part of the page, and nothing is under it.
 //
-// What is held here is what the credit moves, so the browser's list of layout shifts is emptied
-// just before the credit is let through. This test used to read every shift since the page's
-// first byte, and on a busy machine it failed on what the page itself moves while it loads: the
-// symbols in a card's power text and in the page's own take their place when their pictures
-// arrive. The pictures of the page are waited for as well, so that none of them arrives between
-// the emptying and the reading.
+// What is held here is what the credit moves, so the list of layout shifts the page keeps
+// (page-watch.ts) is emptied just before the credit is let through: what moves while the page
+// itself loads is not this test's matter. It used to read every shift since the page's first byte,
+// and while a page was still put together in sight it failed now and then on the card's own
+// symbols taking their place. A page now shows what it holds once its symbols and fonts are here;
+// the pictures and the fonts are waited for here as well, so that nothing of the page's own
+// arrives between the emptying and the reading.
 //
 // So no browser test holds what moves while a page that has a plate loads. card-page.spec.ts
 // ("nothing in a card's page moves while its pictures, its fonts and its links arrive") holds the
