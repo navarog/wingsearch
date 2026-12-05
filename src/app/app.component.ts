@@ -4,7 +4,6 @@ import { DomSanitizer } from '@angular/platform-browser'
 import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
 import { DEFAULT_LANGUAGE, languageCode } from './store/languages'
-import { TranslatePipe } from './translate.pipe'
 
 @Component({
   standalone: false,
@@ -15,7 +14,6 @@ import { TranslatePipe } from './translate.pipe'
 export class AppComponent implements OnInit {
   private cookies = inject(CookiesService)
   private analytics = inject(AnalyticsService)
-  private translate = inject(TranslatePipe)
 
   title = 'wingsearch'
   displayConsent = false
@@ -46,7 +44,4 @@ export class AppComponent implements OnInit {
     this.consentFloating = true
   }
 
-  t(text: string): string {
-    return this.translate.transform(text)
-  }
 }

@@ -15,6 +15,7 @@ import { MatSelectModule } from '@angular/material/select'
 import { MatTooltipModule } from '@angular/material/tooltip'
 import { NgxSliderModule } from '@angular-slider/ngx-slider'
 import { TranslatePipe } from '../translate.pipe'
+import { WORDS } from '../words.directive'
 import { MatDialog } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { SearchComponent } from './search.component'
@@ -65,6 +66,8 @@ describe('SearchComponent', () => {
         { provide: ADDRESS_BAR, useValue: bar },
         { provide: Router, useValue: { events: NEVER } },
         { provide: ChangeDetectorRef, useValue: changeDetector },
+        // The lookup: the sliders' names go through it.
+        TranslatePipe,
       ],
     })
     store = TestBed.inject(MockStore)
@@ -357,8 +360,9 @@ describe('SearchComponent template', () => {
         MatChipsModule, MatExpansionModule, MatFormFieldModule, MatInputModule, MatIconModule,
         MatSelectModule, MatTooltipModule, NgxSliderModule,
       ],
-      declarations: [SearchComponent, TranslatePipe],
+      declarations: [SearchComponent, ...WORDS],
       providers: [
+        TranslatePipe,
         provideMockStore({ initialState: { app: {
           activeBonusCards: [], bonusCards: [], translatedContent: {},
           displayedStats: { rulingCards: 0, fanArtCards: 255 },

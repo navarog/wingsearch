@@ -1,5 +1,4 @@
-import { Component, Input, inject } from '@angular/core'
-import { TranslatePipe } from '../../translate.pipe'
+import { Component, Input } from '@angular/core'
 
 /**
  * The bar that stays at the top of a card's page: the way back to the list, the card's name once the
@@ -12,18 +11,10 @@ import { TranslatePipe } from '../../translate.pipe'
   styleUrls: ['./card-page-bar.component.scss']
 })
 export class CardPageBarComponent {
-  private translate = inject(TranslatePipe)
-
   @Input()
   name: string
 
   /** Whether the name is shown. It keeps its place either way, so showing it moves nothing. */
   @Input()
   named = false
-
-  // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again
-  // when the language file arrives, and on a card's own address the page is drawn before it has.
-  words(text: string): string {
-    return this.translate.transform(text)
-  }
 }

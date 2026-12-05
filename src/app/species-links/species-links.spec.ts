@@ -11,6 +11,7 @@ import { RulingSourcePipe } from '../ruling-source.pipe'
 import { initialState } from '../store/app.reducer'
 import { AppState, BirdCard } from '../store/app.interfaces'
 import { TranslatePipe } from '../translate.pipe'
+import { WORDS } from '../words.directive'
 import { SpeciesLinksComponent, fitLine } from './species-links.component'
 import { speciesLinks } from './species-links.service'
 import EnglishSpecies from '../../assets/data/species/en.json'
@@ -36,9 +37,12 @@ describe('species links', () => {
 
     it('labels an English fallback article as English, except on the English site', () => {
       expect(speciesLinks({ en: 'Brolga' }, 'de')).toEqual([
-        { label: 'Wikipedia (English)', href: 'https://en.wikipedia.org/wiki/Brolga', hreflang: 'en' },
+        // `words`: this label is a text of the translators' sheet, where a site's name is not.
+        { label: 'Wikipedia (English)', words: true, href: 'https://en.wikipedia.org/wiki/Brolga', hreflang: 'en' },
       ])
-      expect(speciesLinks({ en: 'Brolga' }, 'en')[0].label).toBe('Wikipedia')
+      expect(speciesLinks({ en: 'Brolga' }, 'en')).toEqual([
+        { label: 'Wikipedia', href: 'https://en.wikipedia.org/wiki/Brolga', hreflang: undefined },
+      ])
     })
 
     it('gives nothing for a card with no entry', () => {
@@ -105,13 +109,13 @@ describe('species links', () => {
 
     const open = <T>(component: new (...args: unknown[]) => T, bird: BirdCard): ComponentFixture<T> => {
       TestBed.configureTestingModule({
-        declarations: [component, SpeciesLinksComponent, TranslatePipe, IconizePipe, SafePipe, RulingSourcePipe],
+        declarations: [component, SpeciesLinksComponent, IconizePipe, SafePipe, RulingSourcePipe, ...WORDS],
         providers: [
           provideMockStore({ initialState: { app: initialState } }),
           provideHttpClient(),
           provideHttpClientTesting(),
           { provide: MAT_DIALOG_DATA, useValue: { card: bird } },
-          // The page reads its words through the pipe's `transform()`.
+          // The lookup the page's words go through.
           TranslatePipe,
         ],
         // The card art, Material and the icon registry are not what is under test here.

@@ -1,6 +1,7 @@
 import { Component, Input, inject } from '@angular/core'
-import { BonusCard } from '../store/app.interfaces'
+import { BonusCard, englishOnly } from '../store/app.interfaces'
 import { MatDialog } from '@angular/material/dialog'
+import { TranslatePipe } from '../translate.pipe'
 
 @Component({
   standalone: false,
@@ -10,9 +11,21 @@ import { MatDialog } from '@angular/material/dialog'
 })
 export class BonusCardComponent {
   dialog = inject(MatDialog)
+  private translate = inject(TranslatePipe)
 
   @Input()
   card: BonusCard
+
+  readonly englishOnly = englishOnly
+
+  /** The words after the card's share of the birds, "(25% of cards)", in the site's language. */
+  get ofCards(): string {
+    return this.translate.transform('of cards')
+  }
+
+  get ofCardsInEnglish(): boolean {
+    return this.translate.inEnglish('of cards')
+  }
 
   getPointConditions(): { value: string, point: boolean }[][] {
     return this.card.VP ? this.card.VP.split(';').reduce((acc, condition) => {

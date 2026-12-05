@@ -25,7 +25,7 @@
     } @else {
       <!-- A beak that faces neither way: both symbols, faint as a filter that is switched off, and said in words. -->
       <span class="neither" aria-hidden="true" [innerHTML]="'[beak_pointing_left][beak_pointing_right]' | iconize"></span>
-      <span class="visually-hidden">{{words('Beak direction')}}: {{words('Neither')}}</span>
+      <span class="visually-hidden"><span appWords="Beak direction" after=": "></span><span appWords="Neither"></span></span>
     }
   </li>
   <li class="tile">
@@ -34,7 +34,7 @@
     <span class="map">
       <img src="assets/icons/png/map.webp" alt="">
       @for (continent of continents; track continent.icon) {
-        <img src="assets/icons/png/{{continent.icon}}.webp" [alt]="continent.name">
+        <img src="assets/icons/png/{{continent.icon}}.webp" [appAlt]="continent.name">
       }
     </span>
   </li>

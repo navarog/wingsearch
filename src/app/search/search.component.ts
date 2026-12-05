@@ -1,8 +1,8 @@
-import { ChangeDetectorRef, Component, OnInit, ViewChild, inject } from '@angular/core'
+import { ChangeDetectorRef, Component, OnInit, ViewChild, computed, inject } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import { search, bonusCardSearch, changeLanguage, resetLanguage, changeAssetPack } from '../store/app.actions'
-import { AppState, BonusCard, SearchQuery } from '../store/app.interfaces'
+import { AppState, BonusCard, SearchQuery, englishOnly } from '../store/app.interfaces'
 import { AddressView, RANGE_STEPS, defaultQuery } from '../store/view-address'
 import { LANGUAGES } from '../store/languages'
 import { ViewAddressService } from '../view-address.service'
@@ -17,6 +17,7 @@ import { MatDialog } from '@angular/material/dialog'
 import { LanguageDialogComponent } from './language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsService } from '../analytics.service'
+import { TranslatePipe, phrase } from '../translate.pipe'
 
 @Component({
   standalone: false,
@@ -33,6 +34,7 @@ export class SearchComponent implements OnInit {
   private analytics = inject(AnalyticsService)
   private address = inject(ViewAddressService)
   private changeDetector = inject(ChangeDetectorRef)
+  private translate = inject(TranslatePipe)
 
   constructor() {
     const store = this.store
@@ -54,17 +56,18 @@ export class SearchComponent implements OnInit {
   // The site's languages, each under its own name (i18n/languages.json).
   readonly supportedLanguages = LANGUAGES.map(language => ({ value: language.code, display: language.name }))
 
+  // `display` is a text of the translators' sheet: the template hands it to the lookup.
   readonly supportedExpansions = [
-    { value: 'core', display: 'Base game' },
-    { value: 'european', display: 'European expansion' },
-    { value: 'oceania', display: 'Oceania expansion' },
-    { value: 'asia', display: 'Asia' },
-    { value: 'americas', display: 'Americas expansion' },
+    { value: 'core', display: phrase('Base game') },
+    { value: 'european', display: phrase('European expansion') },
+    { value: 'oceania', display: phrase('Oceania expansion') },
+    { value: 'asia', display: phrase('Asia') },
+    { value: 'americas', display: phrase('Americas expansion') },
   ]
 
   readonly assetPacks = [
-    { value: 'silhouette', display: 'Silhouettes' },
-    { value: 'robbie', display: 'Robbie\'s birds' },
+    { value: 'silhouette', display: phrase('Silhouettes') },
+    { value: 'robbie', display: phrase('Robbie\'s birds') },
     ...LOCAL_PACKS, // packs that only a local build has; the public site has none (store/local-packs.ts)
   ]
 
@@ -81,39 +84,44 @@ export class SearchComponent implements OnInit {
   canFitStats: boolean
 
   // ariaLabel/ariaLabelHigh name the two handles of each range; without them ngx-slider names
-  // them "ngx-slider" and "ngx-slider-max".
-  eggOptions: Options = {
+  // them "ngx-slider" and "ngx-slider-max". The slider takes its words as plain strings in its
+  // options, so each set of options is made again when the language changes, and only then: a new
+  // object makes the slider build itself again.
+  readonly eggOptions = computed<Options>(() => ({
     showTicksValues: true,
-    ariaLabel: 'Fewest eggs',
-    ariaLabelHigh: 'Most eggs',
+    ariaLabel: this.words('Fewest eggs'),
+    ariaLabelHigh: this.words('Most eggs'),
     stepsArray: RANGE_STEPS.eggs.map(value => ({ value }))
-  }
+  }))
 
-  pointOptions: Options = {
+  readonly pointOptions = computed<Options>(() => ({
     showTicksValues: true,
-    ariaLabel: 'Fewest points',
-    ariaLabelHigh: 'Most points',
+    ariaLabel: this.words('Fewest points'),
+    ariaLabelHigh: this.words('Most points'),
     stepsArray: RANGE_STEPS.points.map(value => ({ value }))
-  }
+  }))
 
-  wingspanOptions: Options = {
-    showTicksValues: true,
-    ariaLabel: 'Smallest wingspan',
-    ariaLabelHigh: 'Largest wingspan',
-    stepsArray: RANGE_STEPS.wingspan.map(value => ({ value })),
-    translate: value => {
-      if (value === 0) { return 'min' }
-      else if (value === 500) { return 'max' }
-      else { return value.toString() }
+  readonly wingspanOptions = computed<Options>(() => {
+    const [least, most] = [this.words('min'), this.words('max')]
+    return {
+      showTicksValues: true,
+      ariaLabel: this.words('Smallest wingspan'),
+      ariaLabelHigh: this.words('Largest wingspan'),
+      stepsArray: RANGE_STEPS.wingspan.map(value => ({ value })),
+      translate: value => {
+        if (value === 0) { return least }
+        else if (value === 500) { return most }
+        else { return value.toString() }
+      }
     }
-  }
+  })
 
-  foodCostOptions: Options = {
+  readonly foodCostOptions = computed<Options>(() => ({
     showTicksValues: true,
-    ariaLabel: 'Lowest food cost',
-    ariaLabelHigh: 'Highest food cost',
+    ariaLabel: this.words('Lowest food cost'),
+    ariaLabelHigh: this.words('Highest food cost'),
     stepsArray: RANGE_STEPS.foodCost.map(value => ({ value })),
-  }
+  }))
 
   // What the sliders are bound to; copied into the query when a handle is let go.
   eggs = { ...this.query.eggs }
@@ -382,6 +390,13 @@ export class SearchComponent implements OnInit {
       this.dialog.open(AssetPackDialogComponent, { closeOnNavigation: true, maxWidth: 'min(700px, 80vw)', data: {assetPack} })
     }
   }
+
+  /** A text of the interface as a plain string, for a binding that takes one. */
+  words(text: string): string {
+    return this.translate.transform(text)
+  }
+
+  readonly englishOnly = englishOnly
 
   // The text alternatives of the icons in the language and expansion choices: the same names the
   // open list prints beside each icon.

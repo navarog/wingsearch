@@ -24,15 +24,19 @@ const other = language => JSON.parse(read(`src/assets/data/i18n/${language}.json
 
 // ---- the words ----
 
-// What the page draws its words with: `words('…')` in a template of the page, and the power's
-// opening words, which the page takes from a table by the power's colour.
+// What the page draws its words with: a text a template of the page hands to the lookup
+// (`appWords="…"` and the other ways of src/app/words.directive.ts, or `words('…')`), and the
+// power's opening words, which the page takes from a table by the power's colour.
 const TEMPLATES = [
   'src/app/bird-card/bird-card-detail/bird-card-detail.component.html',
   'src/app/bird-card/card-page-bar/card-page-bar.component.html',
   'src/app/bird-card/card-tiles/card-tiles.component.html',
 ];
 const PLATE_TEMPLATE = 'src/app/page-plate/page-plate.component.html';
-const wordsOf = file => [...read(file).matchAll(/words\('((?:[^'\\]|\\.)+)'\)/g)].map(([, text]) => text.replace(/\\'/g, '\''));
+const wordsOf = file => [
+  ...[...read(file).matchAll(/words\('((?:[^'\\]|\\.)+)'\)/g)].map(([, text]) => text.replace(/\\'/g, '\'')),
+  ...[...read(file).matchAll(/\sapp(?:Words|Alt|Label|Tip|Sentence)="([^"]+)"/g)].map(([, text]) => text),
+];
 const powerTitles = [...read('src/app/store/card-words.ts').match(/POWER_TITLES[^=]*=\s*\{([^}]+)\}/)[1].matchAll(/'([A-Z ]+)'/g)].map(([, text]) => text);
 const WORDS = [...new Set([...TEMPLATES.flatMap(wordsOf), ...powerTitles])];
 
@@ -53,10 +57,10 @@ test('the page takes its words from the translation, and the test finds them', (
     'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago'])
     assert.ok(PLATE_WORDS.includes(word), `"${word}" is no longer among the words of a plate's credit: ${PLATE_WORDS.join(' | ')}`);
   assert.equal(grounds.length, 4, `the four grounds: ${grounds.join(' | ')}`);
-  // A word written into a template as plain text would be English for everyone. The headings the
-  // dialog always had in English are the ones allowed to stay so.
+  // A word written into a template as plain text would be English for everyone
+  // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).
   for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {
-    assert.doesNotMatch(read(file), /\|\s*translate\b/, `${file}: the pipe is pure and does not run again when the language file arrives; use words()`);
+    assert.doesNotMatch(read(file), /\|\s*translate\b/, `${file}: the pipe is pure and does not run again when the language file arrives; say it with appWords`);
   }
 });
 

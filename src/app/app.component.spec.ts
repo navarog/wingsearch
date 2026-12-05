@@ -4,7 +4,9 @@ import { RouterTestingModule } from '@angular/router/testing'
 import { AppComponent } from './app.component'
 import { CookiesService } from './cookies.service'
 import { AnalyticsService, ConsentChoice } from './analytics.service'
+import { provideMockStore } from '@ngrx/store/testing'
 import { TranslatePipe } from './translate.pipe'
+import { WORDS } from './words.directive'
 
 // AppComponent's template is just the app-search / app-display / app-consent
 // shell, so NO_ERRORS_SCHEMA lets us assert on the component without pulling in
@@ -25,11 +27,12 @@ describe('AppComponent', () => {
 
     TestBed.configureTestingModule({
       imports: [RouterTestingModule],
-      declarations: [AppComponent],
+      declarations: [AppComponent, ...WORDS],
       providers: [
         { provide: CookiesService, useValue: cookies },
         { provide: AnalyticsService, useValue: analytics },
-        { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
+        provideMockStore({ initialState: { app: { translatedContent: {} } } }),
+        TranslatePipe,
       ],
       schemas: [NO_ERRORS_SCHEMA],
     })

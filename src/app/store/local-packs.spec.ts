@@ -9,6 +9,7 @@ import { CookiesService } from '../cookies.service'
 import { AssetPackDialogComponent } from '../search/asset-pack-dialog/asset-pack-dialog.component'
 import { SearchComponent } from '../search/search.component'
 import { TranslatePipe } from '../translate.pipe'
+import { WORDS } from '../words.directive'
 import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
 import { changeAssetPack } from './app.actions'
@@ -39,8 +40,7 @@ describe('picture packs', () => {
                 { provide: ADDRESS_BAR, useValue: new FakeAddressBar() },
                 { provide: Router, useValue: { events: NEVER } },
                 { provide: ChangeDetectorRef, useValue: jasmine.createSpyObj('ChangeDetectorRef', ['markForCheck']) },
-                // Not asked for by the form today. Here so that this spec does not have to change
-                // when a pack's name starts to go through the translations.
+                // The lookup: the packs' names go through it.
                 TranslatePipe,
             ],
         })
@@ -54,10 +54,10 @@ describe('picture packs', () => {
     /** What the dialog says for a pack, paragraph by paragraph, and its links: the words and the address. */
     function openDialog(assetPack: string): { paragraphs: string[], links: string[][], text: string } {
         TestBed.configureTestingModule({
-            declarations: [AssetPackDialogComponent, TranslatePipe],
+            declarations: [AssetPackDialogComponent, ...WORDS],
             providers: [
                 { provide: MAT_DIALOG_DATA, useValue: { assetPack } },
-                // As above: the dialog needs only its data today.
+                // The dialog's own words go through the lookup; a local pack's are the pack's.
                 provideMockStore({ initialState: { app: initialState } }),
                 { provide: MatDialog, useValue: {} },
                 TranslatePipe,

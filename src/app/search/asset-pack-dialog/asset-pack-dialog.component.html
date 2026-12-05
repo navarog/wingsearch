@@ -1,9 +1,9 @@
-<h2 matDialogTitle>You just selected a hidden asset pack! 🥚</h2>
+<h2 matDialogTitle appWords="You just selected a hidden asset pack! 🥚"></h2>
 
 <div matDialogContent>
   @if (data.assetPack === 'robbie') {
-    <p>
-      This fan art is drawn by Robbie with the help from <a href="https://github.com/nightpool" target="_blank" rel="noopener noreferrer">nightpool</a> 👏
+    <p appSentence="This fan art is drawn by Robbie with the help from {name} 👏">
+      <ng-template appPart="name"><a href="https://github.com/nightpool" target="_blank" rel="noopener noreferrer">nightpool</a></ng-template>
     </p>
   }
   @if (localPack; as pack) {
@@ -15,9 +15,9 @@
     </p>
   }
 
-  <h3>Note that this asset pack is not an official art that comes with Wingspan.</h3>
+  <h3 appWords="Note that this asset pack is not an official art that comes with Wingspan."></h3>
 </div>
 
 <div matDialogActions>
-  <button mat-button matDialogClose cdkFocusInitial><b>Close</b></button>
+  <button mat-button matDialogClose cdkFocusInitial><b appWords="Close"></b></button>
 </div>

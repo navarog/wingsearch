@@ -1,8 +1,7 @@
-import { Component, Input, inject } from '@angular/core'
+import { Component, Input } from '@angular/core'
 import { BirdCard } from '../../store/app.interfaces'
 import { continentsOf, foodCostIcons, habitatIcons, nestIcon, wingspanText } from '../../store/card-words'
 import { beakDirectionIcons } from '../../store/fan-art'
-import { TranslatePipe } from '../../translate.pipe'
 
 /**
  * What a bird's card says, a tile each, in the card's own symbols and numbers. On the card's page it
@@ -15,17 +14,8 @@ import { TranslatePipe } from '../../translate.pipe'
   styleUrls: ['./card-tiles.component.scss']
 })
 export class CardTilesComponent {
-  private translate = inject(TranslatePipe)
-
   @Input()
   card: BirdCard
-
-  // For the one thing a screen reader is told in words. Through the pipe's `transform()` and not
-  // `| translate`: the pipe is pure, so it would not run again when the language file arrives, and on a
-  // card's own address the page is drawn before it has.
-  words(text: string): string {
-    return this.translate.transform(text)
-  }
 
   get habitats(): string {
     return habitatIcons(this.card)

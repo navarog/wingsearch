@@ -42,6 +42,12 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
     return text ? this.words(text) + groundDetail(this.plate.credit) : ''
   }
 
+  /** Whether the ground is said in English although the site is shown in another language. */
+  get groundInEnglish(): boolean {
+    const text = GROUND_TEXT[this.plate.credit.ground]
+    return !!text && this.translate.inEnglish(text)
+  }
+
   // Through the pipe's `transform()` and not `| translate`: the pipe is pure, and on a card's own
   // address the page is drawn before the language file has arrived.
   words(text: string): string {

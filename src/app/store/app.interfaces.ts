@@ -100,6 +100,8 @@ export interface BirdCard {
     'Small Clutch Specialist': string | null
     'Endangered Species Protector': string | null
     CardType: CardType
+    /** In another language than English: the texts the language file has for this card (see `englishOnly`). */
+    translated?: string[]
 }
 
 export enum CardType {
@@ -228,7 +230,18 @@ export interface BonusCard {
     rulings: Ruling[]
     additionalRulings: Ruling[]
     CardType: CardType
+    /** In another language than English: the texts the language file has for this card (see `englishOnly`). */
+    translated?: string[]
 }
+
+/**
+ * Whether the site has a card's text (`'Common name'`, `'Power text'`, ...) in English only. A language
+ * file holds some of a card's texts and not others, and a text it lacks is shown in English; the
+ * element that shows it says so (`appEnglish`). On the English site this is true of every text, and
+ * nothing is marked there.
+ */
+export const englishOnly = (card: { translated?: string[] }, text: string): boolean =>
+    !card?.translated?.includes(text)
 
 export function isBonusCard(object: any): object is BonusCard {
     return object?.CardType === CardType.Bonus

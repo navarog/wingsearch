@@ -13,6 +13,7 @@ import { BonusCardDetailComponent } from '../bonus-card/bonus-card-detail/bonus-
 import { AnalyticsService } from '../analytics.service'
 import { ActivatedRoute, NavigationEnd, Router } from '@angular/router'
 import { Title } from '@angular/platform-browser'
+import { TranslatePipe } from '../translate.pipe'
 
 // The <title> of src/index.html. A card page (tools/card-pages) is served with that card's own
 // title instead; once the person moves off the card they landed on, the tab goes back to this.
@@ -31,11 +32,24 @@ export class DisplayComponent implements OnInit {
   private router = inject(Router)
   private route = inject(ActivatedRoute)
   private title = inject(Title)
+  private translate = inject(TranslatePipe)
 
   cards$: Observable<(BirdCard | BonusCard | RulingCard)[]>
   selectedCard$: Observable<BirdCard | BonusCard>
   scrollDisabled$: Observable<boolean>
   suggestionsFor$: Observable<string | null>
+
+  /**
+   * The note above cards that are a guess at what was typed: two texts of the translators' sheet
+   * round the visitor's own words, as one run of text.
+   */
+  note(typed: string): string {
+    return `${this.translate.transform('No card matches')} “${typed}”. ${this.translate.transform('Showing the closest names instead.')}`
+  }
+
+  get noteInEnglish(): boolean {
+    return this.translate.inEnglish('No card matches') && this.translate.inEnglish('Showing the closest names instead.')
+  }
 
   private readonly BIRD_DIALOG_ID = '0'
   private readonly BONUS_DIALOG_ID = '1'

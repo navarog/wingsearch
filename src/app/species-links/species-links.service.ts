@@ -3,6 +3,7 @@ import { Injectable, inject } from '@angular/core'
 import { Store } from '@ngrx/store'
 import { Observable, of } from 'rxjs'
 import { catchError, distinctUntilChanged, map, shareReplay, switchMap } from 'rxjs/operators'
+import { phrase } from '../phrase'
 import { AppState } from '../store/app.interfaces'
 
 /**
@@ -24,7 +25,10 @@ export interface SpeciesEntry {
 export type SpeciesFile = Record<string, SpeciesEntry>
 
 export interface SpeciesLink {
+  /** The link's text: a site's name, the same in every language, unless `words` says otherwise. */
   label: string
+  /** Whether the text is one of the translators' sheet, which the template then asks the lookup for. */
+  words?: boolean
   href: string
   /** The language of the page, when it is not the site's own */
   hreflang?: string
@@ -46,7 +50,7 @@ export function speciesLinks(entry: SpeciesEntry | undefined, language: string):
     links.push({ label: 'Wikipedia', href: wikipedia(language, entry.w) })
   else if (entry.en)
     links.push({
-      label: language === 'en' ? 'Wikipedia' : 'Wikipedia (English)',
+      ...(language === 'en' ? { label: 'Wikipedia' } : { label: phrase('Wikipedia (English)'), words: true }),
       href: wikipedia('en', entry.en),
       hreflang: language === 'en' ? undefined : 'en',
     })

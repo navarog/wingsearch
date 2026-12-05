@@ -4,18 +4,17 @@
       <mat-form-field appAnalyticsEvent="Main search" appearance="fill" (click)="$event.stopPropagation()">
         <mat-label>
           <picture>
-            <img class="input-image" src="assets/icons/png/flocking.webp" alt="flocking" aria-hidden="true">
-          </picture>
-          Search birds and bonus cards
+            <img class="input-image" src="assets/icons/png/flocking.webp" appAlt="flocking" aria-hidden="true">
+          </picture><span appWords="Search birds and bonus cards" before=" " after=" "></span>
         </mat-label>
         <input matInput autocomplete="off" [(ngModel)]='query.main' (ngModelChange)="onQueryChange()">
         @if (query.main) {
-          <button mat-icon-button matSuffix aria-label="Clear"
+          <button mat-icon-button matSuffix appLabel="Clear"
             (click)="query.main=''; onQueryChange()">
             <mat-icon>close</mat-icon>
           </button>
         }
-        <mat-hint>Use card name or description</mat-hint>
+        <mat-hint appWords="Use card name or description"></mat-hint>
       </mat-form-field>
       @if (canFitStats) {
         <app-stats [mobile]="false" [statsControls]="query.stats"
@@ -33,28 +32,27 @@
   <mat-form-field appAnalyticsEvent="Search by bonus cards" appearance="fill" class="long-field">
     <mat-label>
       <picture>
-        <img class="input-image" src="assets/cards/backgrounds/bonus-background.webp" alt="bonus background"
+        <img class="input-image" src="assets/cards/backgrounds/bonus-background.webp" appAlt="bonus background"
           aria-hidden="true">
-      </picture>
-      Search birds by applicable bonus cards
+      </picture><span appWords="Search birds by applicable bonus cards" before=" " after=" "></span>
     </mat-label>
-    <mat-hint>Use bonus card name or condition</mat-hint>
-    <mat-chip-grid #chipList aria-label="Bonus cards selection">
+    <mat-hint appWords="Use bonus card name or condition"></mat-hint>
+    <mat-chip-grid #chipList [attr.aria-label]="words('Bonus cards selection')">
       @for (bonus of bonusCards | async; track bonus) {
         @if (query.bonus.includes(bonus.id)) {
           <mat-chip-row class="custom-chip" [removable]="true"
             (removed)="removeBonus(bonus.id)">
-            {{ bonus['Bonus card'] }}
+            <span [appEnglish]="englishOnly(bonus, 'Bonus card')">{{ bonus['Bonus card'] }}</span>
             <mat-icon matChipRemove>cancel</mat-icon>
           </mat-chip-row>
         }
       }
       <input #bonusInput [matChipInputFor]="chipList" type="text" matInput [formControl]="bonusControl"
-        aria-label="Search birds by applicable bonus cards"
+        [attr.aria-label]="words('Search birds by applicable bonus cards')"
         [matAutocomplete]="auto" (matChipInputTokenEnd)="bonusControl.setValue(''); bonusInput.value = ''"
         (click)="openPanel()">
       @if (bonusControl.value || query.bonus.length) {
-        <button mat-icon-button matSuffix aria-label="Clear"
+        <button mat-icon-button matSuffix appLabel="Clear"
           (click)="bonusControl.setValue(''); bonusInput.value = ''; query.bonus=[]; onBonusChange(); onQueryChange()">
           <mat-icon>close</mat-icon>
         </button>
@@ -70,26 +68,26 @@
       }
     </mat-autocomplete>
   </mat-form-field>
-  <div class="flex-mgt20 justify-content-unset" matTooltip="Toggle birds with a specific power color">
+  <div class="flex-mgt20 justify-content-unset" appTip="Toggle birds with a specific power color">
     <span appAnalyticsEvent="Toggle power" eventLabel="brown" class="pointer shrink"
       [ngClass]="{inactive: !query.colors.brown}" (click)="togglePower('brown')">
       <picture>
         <img class="power-image" src="assets/icons/png/brown.webp" aria-hidden="false"
-          aria-label="Toggle brown power" alt="brown power">
+          appLabel="Toggle brown power" appAlt="brown power">
       </picture>
     </span>
     <span appAnalyticsEvent="Toggle power" eventLabel="pink" class="pointer shrink"
       [ngClass]="{inactive: !query.colors.pink}" (click)="togglePower('pink')">
       <picture>
         <img class="power-image" src="assets/icons/png/pink.webp" aria-hidden="false"
-          aria-label="Toggle pink power" alt="pink power">
+          appLabel="Toggle pink power" appAlt="pink power">
       </picture>
     </span>
     <span appAnalyticsEvent="Toggle power" eventLabel="white" class="pointer shrink"
       [ngClass]="{inactive: !query.colors.white}" (click)="togglePower('white')">
       <picture>
         <img class="power-image" src="assets/icons/png/white.webp" aria-hidden="false"
-          aria-label="Toggle white power" alt="white power">
+          appLabel="Toggle white power" appAlt="white power">
       </picture>
     </span>
     @if (tealColorEnabled()) {
@@ -98,7 +96,7 @@
         >
         <picture>
           <img class="power-image" src="assets/icons/png/teal.webp" aria-hidden="false"
-            aria-label="Toggle teal power" alt="teal power">
+            appLabel="Toggle teal power" appAlt="teal power">
         </picture>
       </span>
     }
@@ -108,12 +106,12 @@
         >
         <picture>
           <img class="power-image" src="assets/icons/png/yellow.webp" aria-hidden="false"
-            aria-label="Toggle yellow power" alt="yellow power">
+            appLabel="Toggle yellow power" appAlt="yellow power">
         </picture>
       </span>
     }
   </div>
-  <div class="flex-mgt20 justify-content-unset" matTooltip="Toggle birds with a specific food cost">
+  <div class="flex-mgt20 justify-content-unset" appTip="Toggle birds with a specific food cost">
     <span appAnalyticsEvent="Toggle food" eventLabel="invertebrate" class="pointer shrink"
             [ngClass]="{
               inactive: query.food.invertebrate === 0,
@@ -121,7 +119,7 @@
             }" (click)="toggleFood('invertebrate')">
       <picture>
         <img class="food-image" src="assets/icons/png/invertebrate.webp" aria-hidden="false"
-          aria-label="Toggle invertebrate" alt="invertebrate">
+          appLabel="Toggle invertebrate" appAlt="invertebrate">
       </picture>
     </span>
     <span appAnalyticsEvent="Toggle food" eventLabel="seed" class="pointer shrink"
@@ -130,8 +128,8 @@
               exclude: query.food.seed === 2
             }" (click)="toggleFood('seed')">
       <picture>
-        <img class="food-image" src="assets/icons/png/seed.webp" aria-hidden="false" aria-label="Toggle seed"
-          alt="seed">
+        <img class="food-image" src="assets/icons/png/seed.webp" aria-hidden="false" appLabel="Toggle seed"
+          appAlt="seed">
       </picture>
     </span>
     <span appAnalyticsEvent="Toggle food" eventLabel="fruit" class="pointer shrink"
@@ -140,8 +138,8 @@
               exclude: query.food.fruit === 2
             }" (click)="toggleFood('fruit')">
       <picture>
-        <img class="food-image" src="assets/icons/png/fruit.webp" aria-hidden="false" aria-label="Toggle fruit"
-          alt="fruit">
+        <img class="food-image" src="assets/icons/png/fruit.webp" aria-hidden="false" appLabel="Toggle fruit"
+          appAlt="fruit">
       </picture>
     </span>
     <span appAnalyticsEvent="Toggle food" eventLabel="fish" class="pointer shrink"
@@ -150,8 +148,8 @@
               exclude: query.food.fish === 2
             }" (click)="toggleFood('fish')">
       <picture>
-        <img class="food-image" src="assets/icons/png/fish.webp" aria-hidden="false" aria-label="Toggle fish"
-          alt="fish">
+        <img class="food-image" src="assets/icons/png/fish.webp" aria-hidden="false" appLabel="Toggle fish"
+          appAlt="fish">
       </picture>
     </span>
     <span appAnalyticsEvent="Toggle food" eventLabel="rodent" class="pointer shrink"
@@ -160,8 +158,8 @@
               exclude: query.food.rodent === 2
             }" (click)="toggleFood('rodent')">
       <picture>
-        <img class="food-image" src="assets/icons/png/rodent.webp" aria-hidden="false" aria-label="Toggle rodent"
-          alt="rodent">
+        <img class="food-image" src="assets/icons/png/rodent.webp" aria-hidden="false" appLabel="Toggle rodent"
+          appAlt="rodent">
       </picture>
     </span>
     @if (nectarEnabled()) {
@@ -172,8 +170,8 @@
             }" (click)="toggleFood('nectar')"
         >
         <picture>
-          <img class="food-image" src="assets/icons/png/nectar.webp" aria-hidden="false" aria-label="Toggle nectar"
-            alt="nectar">
+          <img class="food-image" src="assets/icons/png/nectar.webp" aria-hidden="false" appLabel="Toggle nectar"
+            appAlt="nectar">
         </picture>
       </span>
     }
@@ -184,7 +182,7 @@
             }" (click)="toggleFood('wild (food)')">
       <picture>
         <img class="food-image" src="assets/icons/png/wild.webp" aria-hidden="false"
-          aria-label="Toggle wild (food)" alt="wild (food)">
+          appLabel="Toggle wild (food)" appAlt="wild (food)">
       </picture>
     </span>
     <span appAnalyticsEvent="Toggle food" eventLabel="no-food" class="pointer shrink"
@@ -194,65 +192,65 @@
             }" (click)="toggleFood('no-food')">
       <picture>
         <img class="food-image" src="assets/icons/png/no-food.webp" aria-hidden="false"
-          aria-label="Toggle no-food" alt="no-food">
+          appLabel="Toggle no-food" appAlt="no-food">
       </picture>
     </span>
   </div>
   <div class="row">
     <div class="flex-column">
-      <div class="flex-mgt20 justify-content-unset" matTooltip="Toggle birds with a specific nest type">
+      <div class="flex-mgt20 justify-content-unset" appTip="Toggle birds with a specific nest type">
         <span appAnalyticsEvent="Toggle nest" eventLabel="bowl" class="pointer shrink"
           [ngClass]="{inactive: !query.nest.bowl}" (click)="toggleNest('bowl')">
           <picture>
             <img class="food-image" src="assets/icons/png/bowl.webp" aria-hidden="false"
-              aria-label="Toggle bowl" alt="bowl">
+              appLabel="Toggle bowl" appAlt="bowl">
           </picture>
         </span>
         <span appAnalyticsEvent="Toggle nest" eventLabel="cavity" class="pointer shrink"
           [ngClass]="{inactive: !query.nest.cavity}" (click)="toggleNest('cavity')">
           <picture>
             <img class="food-image" src="assets/icons/png/cavity.webp" aria-hidden="false"
-              aria-label="Toggle cavity" alt="cavity">
+              appLabel="Toggle cavity" appAlt="cavity">
           </picture>
         </span>
         <span appAnalyticsEvent="Toggle nest" eventLabel="ground" class="pointer shrink"
           [ngClass]="{inactive: !query.nest.ground}" (click)="toggleNest('ground')">
           <picture>
             <img class="food-image" src="assets/icons/png/ground.webp" aria-hidden="false"
-              aria-label="Toggle ground" alt="ground">
+              appLabel="Toggle ground" appAlt="ground">
           </picture>
         </span>
         <span appAnalyticsEvent="Toggle nest" eventLabel="platform" class="pointer shrink"
           [ngClass]="{inactive: !query.nest.platform}" (click)="toggleNest('platform')">
           <picture>
             <img class="food-image" src="assets/icons/png/platform.webp" aria-hidden="false"
-              aria-label="Toggle platform" alt="platform">
+              appLabel="Toggle platform" appAlt="platform">
           </picture>
         </span>
         <span appAnalyticsEvent="Toggle nest" eventLabel="wild" class="pointer shrink"
           [ngClass]="{inactive: !query.nest.wild}" (click)="toggleNest('wild')">
           <picture>
             <img class="food-image" src="assets/icons/png/star.webp" aria-hidden="false"
-              aria-label="Toggle wild" alt="wild">
+              appLabel="Toggle wild" appAlt="wild">
           </picture>
         </span>
         <span appAnalyticsEvent="Toggle nest" eventLabel="none" class="pointer shrink flex-center"
           [ngClass]="{inactive: !query.nest.none}" (click)="toggleNest('none')">
           <picture>
             <img class="food-image" src="assets/icons/png/none.webp" aria-hidden="false"
-              aria-label="Toggle none" alt="none">
+              appLabel="Toggle none" appAlt="none">
           </picture>
         </span>
       </div>
       <div class="flex-mgt10">
         <span appAnalyticsEvent="Slide eggs" class="slider-wrapper">
           <div class="custom-slider" style="max-width: 272px">
-            <ngx-slider [(value)]="eggs.min" [(highValue)]="eggs.max" [options]="eggOptions"
+            <ngx-slider [(value)]="eggs.min" [(highValue)]="eggs.max" [options]="eggOptions()"
             (userChangeEnd)="onEggsChange()"></ngx-slider>
           </div>
           <picture>
-            <img src="assets/icons/png/egg.webp" alt="egg" aria-hidden="false"
-              matTooltip="Filter by the egg capacity" aria-label="Select number of eggs"
+            <img src="assets/icons/png/egg.webp" appAlt="egg" aria-hidden="false"
+              appTip="Filter by the egg capacity" appLabel="Select number of eggs"
               style="max-height: 24px; width: auto; margin-left: 10px">
           </picture>
         </span>
@@ -260,12 +258,12 @@
       <div class="flex-mgt10">
         <span appAnalyticsEvent="Slide points" class="slider-wrapper">
           <div class="custom-slider" style="max-width: 400px">
-            <ngx-slider [(value)]="points.min" [(highValue)]="points.max" [options]="pointOptions"
+            <ngx-slider [(value)]="points.min" [(highValue)]="points.max" [options]="pointOptions()"
             (userChangeEnd)="onPointsChange()"></ngx-slider>
           </div>
           <picture>
-            <img src="assets/icons/png/point.webp" alt="point" aria-hidden="false"
-              matTooltip="Filter by the number of points" aria-label="Select number of points"
+            <img src="assets/icons/png/point.webp" appAlt="point" aria-hidden="false"
+              appTip="Filter by the number of points" appLabel="Select number of points"
               style="max-height: 34px; width: auto; margin-left: 10px">
           </picture>
         </span>
@@ -273,12 +271,12 @@
       <div class="flex-mgt10">
         <span appAnalyticsEvent="Slide wingspan" class="slider-wrapper">
           <div class="custom-slider" style="max-width: 400px">
-            <ngx-slider [(value)]="wingspan.min" [(highValue)]="wingspan.max" [options]="wingspanOptions"
+            <ngx-slider [(value)]="wingspan.min" [(highValue)]="wingspan.max" [options]="wingspanOptions()"
             (userChangeEnd)="onWingspanChange()"></ngx-slider>
           </div>
           <picture>
-            <img src="assets/icons/png/wingspan.webp" alt="wingspan" aria-hidden="false"
-              matTooltip="Filter by wingspan" aria-label="Select wingspan"
+            <img src="assets/icons/png/wingspan.webp" appAlt="wingspan" aria-hidden="false"
+              appTip="Filter by wingspan" appLabel="Select wingspan"
               style="max-height: 10px; width: auto; margin-left: 10px; margin-top: 10px">
           </picture>
         </span>
@@ -286,11 +284,11 @@
       <div class="flex-mgt10">
         <span appAnalyticsEvent="Slide foodCost" class="slider-wrapper">
           <div class="custom-slider" style="max-width: 400px">
-            <ngx-slider [(value)]="foodCost.min" [(highValue)]="foodCost.max" [options]="foodCostOptions"
+            <ngx-slider [(value)]="foodCost.min" [(highValue)]="foodCost.max" [options]="foodCostOptions()"
             (userChangeEnd)="onFoodCostChange()"></ngx-slider>
           </div>
-          <img src="assets/icons/svg/food-cost.svg" alt="food cost" aria-hidden="false"
-            matTooltip="Filter by food cost" aria-label="Select food cost"
+          <img src="assets/icons/svg/food-cost.svg" appAlt="food cost" aria-hidden="false"
+            appTip="Filter by food cost" appLabel="Select food cost"
             style="max-height: 70%; width: auto; margin-left: 10px; margin-top: 2px">
         </span>
       </div>
@@ -302,36 +300,36 @@
       <div class="rulings-wrapper">
         <span appAnalyticsEvent="Toggle rulings" class="pointer rulings-toggle"
           [ngClass]="{inactive: !query.stats.rulings}" (click)="toggleRulings()"
-          matTooltip="{{query.stats.rulings ? 'Hide' : 'Show'}} official rulings">
+          [appTip]="query.stats.rulings ? 'Hide official rulings' : 'Show official rulings'">
           {{rulingCards | async}}
           <mat-icon>gavel</mat-icon>
         </span>
       </div>
       <div class="beak-wrapper">
-        <div class="flex-row" matTooltip="Toggle birds with a specific beak type">
+        <div class="flex-row" appTip="Toggle birds with a specific beak type">
           <span appAnalyticsEvent="Toggle beak" eventLabel="left" class="pointer shrink"
             [ngClass]="{inactive: !query.beak.left}" (click)="toggleBeak('left')">
             <picture>
               <img class="beak-image" src="assets/icons/png/beak_pointing_left.webp" aria-hidden="false"
-                aria-label="Toggle left" alt="left">
+                appLabel="Toggle left" appAlt="left">
             </picture>
           </span>
           <span appAnalyticsEvent="Toggle beak" eventLabel="right" class="pointer shrink"
             [ngClass]="{inactive: !query.beak.right}" (click)="toggleBeak('right')">
             <picture>
               <img class="beak-image" src="assets/icons/png/beak_pointing_right.webp" aria-hidden="false"
-                aria-label="Toggle right" alt="right">
+                appLabel="Toggle right" appAlt="right">
             </picture>
           </span>
         </div>
       </div>
       <div class="language-wrapper">
-        <div appAnalyticsEvent="Show language support" matTooltip="More about language support"
+        <div appAnalyticsEvent="Show language support" appTip="More about language support"
           (click)="openLanguageDialog()">
           <mat-icon>help_outline</mat-icon>
         </div>
         <mat-form-field class="language-select">
-          <mat-label>Language</mat-label>
+          <mat-label appWords="Language"></mat-label>
           <mat-select [(ngModel)]="language" (ngModelChange)="languageChange($event)" [panelWidth]="null">
             <mat-select-trigger>
               <img src="assets/icons/i18n/{{language}}.webp" [alt]="currentLanguageDisplay()">
@@ -354,13 +352,13 @@
       </div>
       <div class="expansion-wrapper">
         <mat-form-field>
-          <mat-label>Expansions</mat-label>
+          <mat-label appWords="Expansions"></mat-label>
           <mat-select [(ngModel)]="selectedExpansions" (ngModelChange)="expansionChange($event)" multiple
             [panelWidth]="null">
             <mat-select-trigger>
               @for (expansion of selectedExpansions; track expansion) {
                 <picture>
-                  <img src="assets/icons/png/{{expansion}}.webp" [alt]="expansionDisplay(expansion)">
+                  <img src="assets/icons/png/{{expansion}}.webp" [appAlt]="expansionDisplay(expansion)">
                 </picture>
               }
             </mat-select-trigger>
@@ -372,8 +370,7 @@
                     <picture>
                       <img src="assets/icons/png/{{expansion.value}}.webp" alt="">
                     </picture>
-                  </span>
-                  {{expansion.display}}
+                  </span><span [appWords]="expansion.display" before=" "></span>
                 </span>
               </mat-option>
             }
@@ -385,42 +382,48 @@
           [ngClass]="{inactive: !query.promoPack.promoAsia}" (click)="togglePack('promoAsia')">
           <picture>
             <img class="pack-image" src="assets/icons/png/expansion-indicators/promo_asia.webp" aria-hidden="false"
-              aria-label="Toggle Additional Asian Avians" alt="Additional Asian Avians promo pack" matTooltip="Additional Asian Avians promo pack">
+              appLabel="Toggle {pack}" appAlt="{pack} promo pack" appTip="{pack} promo pack"
+              [fill]="{ pack: words('Additional Asian Avians') }">
           </picture>
         </span>
         <span appAnalyticsEvent="Toggle pack" eventLabel="" class="pointer shrink"
           [ngClass]="{inactive: !query.promoPack.promoUK}" (click)="togglePack('promoUK')">
           <picture>
             <img class="pack-image" src="assets/icons/png/expansion-indicators/promo_uk.webp" aria-hidden="false"
-              aria-label="Toggle British Birds" alt="British Birds promo pack" matTooltip="British Birds promo pack">
+              appLabel="Toggle {pack}" appAlt="{pack} promo pack" appTip="{pack} promo pack"
+              [fill]="{ pack: words('British Birds') }">
           </picture>
         </span>
         <span appAnalyticsEvent="Toggle pack" eventLabel="" class="pointer shrink"
           [ngClass]="{inactive: !query.promoPack.promoCA}" (click)="togglePack('promoCA')">
           <picture>
             <img class="pack-image" src="assets/icons/png/expansion-indicators/promo_ca.webp" aria-hidden="false"
-              aria-label="Toggle Birds of Canada" alt="Birds of Canada promo pack" matTooltip="Birds of Canada promo pack">
+              appLabel="Toggle {pack}" appAlt="{pack} promo pack" appTip="{pack} promo pack"
+              [fill]="{ pack: words('Birds of Canada') }">
           </picture>
         </span>
         <span appAnalyticsEvent="Toggle pack" eventLabel="" class="pointer shrink"
           [ngClass]="{inactive: !query.promoPack.promoEurope}" (click)="togglePack('promoEurope')">
           <picture>
             <img class="pack-image" src="assets/icons/png/expansion-indicators/promo_europe.webp" aria-hidden="false"
-              aria-label="Toggle Birds of Continental Europe" alt="Birds of Continental Europe promo pack" matTooltip="Birds of Continental Europe promo pack">
+              appLabel="Toggle {pack}" appAlt="{pack} promo pack" appTip="{pack} promo pack"
+              [fill]="{ pack: words('Birds of Continental Europe') }">
           </picture>
         </span>
         <span appAnalyticsEvent="Toggle pack" eventLabel="" class="pointer shrink"
           [ngClass]="{inactive: !query.promoPack.promoNZ}" (click)="togglePack('promoNZ')">
           <picture>
             <img class="pack-image" src="assets/icons/png/expansion-indicators/promo_nz.webp" aria-hidden="false"
-              aria-label="Toggle Birds of New Zealand" alt="Birds of New Zealand promo pack" matTooltip="Birds of New Zealand promo pack">
+              appLabel="Toggle {pack}" appAlt="{pack} promo pack" appTip="{pack} promo pack"
+              [fill]="{ pack: words('Birds of New Zealand') }">
           </picture>
         </span>
         <span appAnalyticsEvent="Toggle pack" eventLabel="" class="pointer shrink"
           [ngClass]="{inactive: !query.promoPack.promoUS}" (click)="togglePack('promoUS')">
           <picture>
             <img class="pack-image" src="assets/icons/png/expansion-indicators/promo_us.webp" aria-hidden="false"
-              aria-label="Toggle Birds of U.S.A." alt="Birds of U.S.A. promo pack" matTooltip="Birds of U.S.A. promo pack">
+              appLabel="Toggle {pack}" appAlt="{pack} promo pack" appTip="{pack} promo pack"
+              [fill]="{ pack: words('Birds of U.S.A.') }">
           </picture>
         </span>
       </div>
@@ -432,35 +435,33 @@
           [attr.aria-pressed]="!!query.fanArt" [ngClass]="{inactive: !query.fanArt}"
           (click)="toggleFanArt()" (keydown.enter)="toggleFanArt()"
           (keydown.space)="$event.preventDefault(); toggleFanArt()"
-          matTooltip="{{'Birds with a Fan Art Pack card' | translate}}">
-          <mat-icon>palette</mat-icon>
-          {{'Fan Art Pack' | translate}}
-          <span class="fan-art-count">{{fanArtCards | async}}</span>
+          appTip="Birds with a Fan Art Pack card">
+          <mat-icon>palette</mat-icon><span appWords="Fan Art Pack" before=" " after=" "></span><span class="fan-art-count">{{fanArtCards | async}}</span>
         </span>
       </div>
       @if (query.main.toLowerCase() === 'images') {
         <div class="assetPack-wrapper">
           <mat-form-field class="assetPack-select">
-            <mat-label>Bird display</mat-label>
+            <mat-label appWords="Bird display"></mat-label>
             <mat-select [(ngModel)]="assetPack" (ngModelChange)="assetPackChange($event)">
               <mat-select-trigger>
-                {{currentAssetPackDisplay()}}
+                <span [appWords]="currentAssetPackDisplay()"></span>
               </mat-select-trigger>
               @for (pack of assetPacks; track pack) {
                 <mat-option class="assetPack-option"
                   [value]="pack.value" appAnalyticsEvent="Toggle Asset Pack" [eventLabel]="pack.value">
-                  {{pack.display}}
+                  <span [appWords]="pack.display"></span>
                 </mat-option>
               }
             </mat-select>
           </mat-form-field>
         </div>
       }
-      <button appAnalyticsEvent="Reset filter" mat-raised-button color="primary" aria-label="Reset all filters"
-        (click)="clearFilter(); bonusInput.value = ''" matTooltip="Reset all filters (except expansions)">
+      <button appAnalyticsEvent="Reset filter" mat-raised-button color="primary" [attr.aria-label]="words('Reset all filters')"
+        (click)="clearFilter(); bonusInput.value = ''" appTip="Reset all filters (except expansions)">
         <!-- MDC's button template projects icons *before* the label unless they carry
              `iconPositionEnd`, so the funnel jumped to the left of the word on upgrade. -->
-        Reset <mat-icon iconPositionEnd>filter_alt</mat-icon>
+        <span appWords="Reset" after=" "></span><mat-icon iconPositionEnd>filter_alt</mat-icon>
       </button>
     </div>
   </div>

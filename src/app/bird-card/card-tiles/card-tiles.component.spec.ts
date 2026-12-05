@@ -3,6 +3,7 @@ import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { CardTilesComponent } from './card-tiles.component'
 import { IconizePipe } from '../../iconize.pipe'
 import { TranslatePipe } from '../../translate.pipe'
+import { WORDS } from '../../words.directive'
 import { birdCards } from '../../store/card-data'
 import { BirdCard } from '../../store/app.interfaces'
 
@@ -33,7 +34,7 @@ describe('CardTilesComponent', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [CardTilesComponent, IconizePipe],
+      declarations: [CardTilesComponent, IconizePipe, ...WORDS],
       providers: [provideMockStore({ initialState: { app: { translatedContent: {} } } }), TranslatePipe],
     })
     store = TestBed.inject(MockStore)

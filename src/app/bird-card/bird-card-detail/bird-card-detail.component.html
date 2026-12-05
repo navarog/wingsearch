@@ -29,7 +29,8 @@
          this id), and the card's numbers. On a phone the card above carries the name, so the heading
          is for screen readers only there, and the numbers are folded under one line. -->
     <div class="head">
-      <h1 id="bird-dialog-title" class="name" [class.visually-hidden]="phone">{{data.card['Common name']}}</h1>
+      <h1 id="bird-dialog-title" class="name" [class.visually-hidden]="phone"
+        [appEnglish]="englishOnly(data.card, 'Common name')">{{data.card['Common name']}}</h1>
       @if (data.card['Native name']) {
         <div class="native">{{data.card['Native name']}}</div>
       }
@@ -37,7 +38,7 @@
       @if (!hummingbird) {
         @if (phone) {
           <details class="fold">
-            <summary>{{words('The card in words')}}</summary>
+            <summary appWords="The card in words"></summary>
             <app-card-tiles [card]="data.card"></app-card-tiles>
           </details>
         } @else {
@@ -54,15 +55,16 @@
               <span class="power-icons" [innerHTML]="powerIcons | iconize"></span>
             }
             <span class="power-text">
-              <span class="intro">{{powerTitle}}: </span>
-              <span [innerHTML]="data.card['Power text'] | iconize:powerOnColor:powerOnColor"></span>
+              <span class="intro" [appEnglish]="powerTitleInEnglish">{{powerTitle}}: </span>
+              <span [innerHTML]="data.card['Power text'] | iconize:powerOnColor:powerOnColor"
+                [appEnglish]="englishOnly(data.card, 'Power text')"></span>
             </span>
           </div>
         }
         @if (data.card.Note) {
           <div class="note">
-            <h2>Appendix entry</h2>
-            <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher></div>
+            <h2 appWords="Appendix entry"></h2>
+            <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher [appEnglish]="englishOnly(data.card, 'Note')"></div>
           </div>
         }
       </div>
@@ -77,7 +79,7 @@
     @if (data.card.rulings?.length || data.card.additionalRulings?.length) {
       <div class="rulings">
         @if (data.card.rulings?.length) {
-          <h2>Official rulings</h2>
+          <h2 appWords="Official rulings"></h2>
           <div class="rules" [class.alone]="data.card.rulings.length === 1"
             [style.column-count]="columns(data.card.rulings.length)">
             @for (ruling of data.card.rulings; track $index) {
@@ -90,11 +92,11 @@
                heading and their number, so that what is about this card alone comes first. -->
           @if (phone) {
             <details class="related">
-              <summary><h2>{{relatedHeading}}</h2> ({{data.card.additionalRulings.length}})</summary>
+              <summary><h2 [appWords]="relatedHeading"></h2> ({{data.card.additionalRulings.length}})</summary>
               <ng-container [ngTemplateOutlet]="related"></ng-container>
             </details>
           } @else {
-            <h2>{{relatedHeading}}</h2>
+            <h2 [appWords]="relatedHeading"></h2>
             <ng-container [ngTemplateOutlet]="related"></ng-container>
           }
         }
@@ -106,17 +108,25 @@
            its own flavour text, and on 40 birds a beak facing another way -- which matters to the
            beak-direction goals. The flavour text exists in English only, whatever the language. -->
       <div class="fan-art">
-        <h2>{{words('Fan Art Pack')}}</h2>
-        <div class="fan-art-flavor" lang="en">{{data.card['Fan Art flavor text']}}</div>
+        <h2 appWords="Fan Art Pack"></h2>
+        <div class="fan-art-flavor" lang="en" dir="ltr">{{data.card['Fan Art flavor text']}}</div>
         @if (fanArtBeakDiffers) {
-          <div class="fan-art-beak-label">{{words('Beak direction')}}</div>
+          <div class="fan-art-beak-label" appWords="Beak direction"></div>
           <div class="fan-art-beak">
-            <span class="direction">{{words('Fan Art card')}}
-              <span class="icons" [innerHTML]="fanArtBeakIcons || words('Neither') | iconize"></span></span>
-            <span class="direction">{{words('Regular card')}}
-              <span class="icons" [innerHTML]="regularBeakIcons || words('Neither') | iconize"></span></span>
+            <span class="direction"><span appWords="Fan Art card" after=" "></span>
+              @if (fanArtBeakIcons) {
+                <span class="icons" [innerHTML]="fanArtBeakIcons | iconize"></span>
+              } @else {
+                <span class="icons" appWords="Neither"></span>
+              }</span>
+            <span class="direction"><span appWords="Regular card" after=" "></span>
+              @if (regularBeakIcons) {
+                <span class="icons" [innerHTML]="regularBeakIcons | iconize"></span>
+              } @else {
+                <span class="icons" appWords="Neither"></span>
+              }</span>
           </div>
-          <div class="fan-art-beak-note">{{words('The beak filter uses the regular card.')}}</div>
+          <div class="fan-art-beak-note" appWords="The beak filter uses the regular card."></div>
         }
       </div>
     }
@@ -142,17 +152,17 @@
 <ng-template #rule let-ruling>
   <div class="ruling">
     @if (ruling.name) {
-      <h3 [innerHTML]="ruling.name | iconize"></h3>
+      <h3 appEnglish [innerHTML]="ruling.name | iconize"></h3>
     }
-    <span [innerHTML]="ruling.text | iconize | safe" appLinkWatcher></span>
+    <span appEnglish [innerHTML]="ruling.text | iconize | safe" appLinkWatcher></span>
     @if (ruling.source.startsWith('http')) {
       <a [href]="ruling.source" target="_blank" rel="noopener noreferrer"
-        [attr.aria-label]="ruling.source | rulingSource">
+        appLabel="Ruling source: {source}" [fill]="{ source: ruling.source | rulingSource }">
         <mat-icon svgIcon="externalLink"></mat-icon>
       </a>
     }
     @if (!ruling.source.startsWith('http')) {
-      <a [matTooltip]="ruling.source" role="img" [attr.aria-label]="ruling.source | rulingSource">
+      <a [matTooltip]="ruling.source" matTooltipClass="words-in-english" role="img" appLabel="Ruling source: {source}" [fill]="{ source: ruling.source | rulingSource }">
         <mat-icon svgIcon="externalLink"></mat-icon>
       </a>
     }

@@ -9,6 +9,7 @@ import { IconizePipe } from '../../iconize.pipe'
 import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
 import { TranslatePipe } from '../../translate.pipe'
+import { WORDS } from '../../words.directive'
 import { PLATE_PACK, PlatePack } from '../../page-plate/page-plates.service'
 import { initialState } from '../../store/app.reducer'
 import { BirdCard } from '../../store/app.interfaces'
@@ -44,7 +45,7 @@ describe('BirdCardDetailComponent', () => {
   const configure = (pack?: PlatePack) => {
     closed = jasmine.createSpy('close')
     TestBed.configureTestingModule({
-      declarations: [BirdCardDetailComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe],
+      declarations: [BirdCardDetailComponent, IconizePipe, RulingSourcePipe, SafePipe, ...WORDS],
       providers: [
         provideMockStore({ initialState: { app: {
           bonusCards: [], birdCards: [], expansion: {}, translatedContent: {}, language: 'en',
@@ -53,7 +54,7 @@ describe('BirdCardDetailComponent', () => {
         provideHttpClientTesting(),
         { provide: MAT_DIALOG_DATA, useValue: data },
         { provide: MatDialogRef, useValue: { close: closed } },
-        // The page reads its words through the pipe's `transform()`.
+        // The lookup the page's words go through.
         TranslatePipe,
         ...(pack ? [{ provide: PLATE_PACK, useValue: pack }] : []),
       ],

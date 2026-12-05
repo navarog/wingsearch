@@ -3,8 +3,9 @@ import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { select, Store } from '@ngrx/store'
 import { Observable } from 'rxjs'
 import { first, flatMap, tap } from 'rxjs/operators'
-import { AppState, BirdCard, BonusCard } from '../../store/app.interfaces'
+import { AppState, BirdCard, BonusCard, englishOnly } from '../../store/app.interfaces'
 import { compatibleBirdIdsFor, RelatedBonusCard, relatedBonusCards } from '../../store/carousel-bonuses'
+import { TranslatePipe } from '../../translate.pipe'
 
 @Component({
   standalone: false,
@@ -20,6 +21,10 @@ export class BonusCardDetailComponent implements OnInit {
     app: AppState;
 }>>(Store)
   private changeDetector = inject(ChangeDetectorRef)
+  private translate = inject(TranslatePipe)
+
+  /** Whether a text of a card is the English one, because the language's file has none for it. */
+  readonly englishOnly = englishOnly
 
   @ViewChild('cardWrapper', { read: ElementRef })
   cardWrapper: ElementRef
@@ -65,6 +70,11 @@ export class BonusCardDetailComponent implements OnInit {
     this.cardWrapper?.nativeElement.scroll(0, 0)
     this.carousel?.nativeElement.scroll(0, 0)
     this.content?.nativeElement.scroll(0, 0)
+  }
+
+  /** A text of the interface in the site's language, where the template needs it as a string. */
+  words(text: string): string {
+    return this.translate.transform(text)
   }
 
   // The card and carousel sizes are pure CSS now; only the layout switch is left, and it has to

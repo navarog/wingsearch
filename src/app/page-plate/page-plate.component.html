@@ -6,13 +6,13 @@
   </div>
   <figcaption>
     <span class="credit">{{credit}}</span>
-    <span class="source">{{words('Source')}}: <a [href]="plate.credit.page" target="_blank" rel="noopener noreferrer"
+    <span class="source"><span appWords="Source" after=": "></span><a [href]="plate.credit.page" target="_blank" rel="noopener noreferrer"
       >{{plate.credit.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
     @if (ground) {
-      <span class="ground">{{ground}}</span>
+      <span class="ground" [appEnglish]="groundInEnglish">{{ground}}</span>
     }
     @if (plate.credit.also?.length) {
-      <span class="also">{{words('Also on the plate')}}: <i>{{plate.credit.also.join(', ')}}</i></span>
+      <span class="also"><span appWords="Also on the plate" after=": "></span><i>{{plate.credit.also.join(', ')}}</i></span>
     }
   </figcaption>
 </figure>

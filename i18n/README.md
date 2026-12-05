@@ -133,7 +133,41 @@ The last two rows are not printed on a card either: they label the links from a 
 
 `The card in words` and `All cards` label a card's own page, which opens when a card is chosen from the list. The tiles on that page have no words of their own: they are drawn with the card's symbols.
 
-Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken.
+Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken. Where the site shows such an English text inside your language, it tells a screen reader that the text is English, so that it is read out as English and not as a word of your language.
+
+#### The rest of the site's words
+
+The rows above are the ones with a note of their own. The sheet goes on: **every text of the site itself is a row**, so that the whole site can be read in your language and not only the cards. They are, in the sheet's order:
+
+| Rows | Where the site shows them |
+| ----------- | ----------- |
+| `Created with 🖤 by {name}` to `Great Tit` | The foot of the page: who made the site, whose data and fonts it uses, and that it is not an official app |
+| `Appendix entry` to `Related rulings` | The headings on a card's page, and what a screen reader says for the link to where a ruling was published |
+| `smallegg` to `Birds of New Zealand / Ngā Manu o Aotearoa` | What a screen reader says for the pictures on a bird card: the eggs, the map of continents, the marks of an expansion or a promo pack |
+| `Close` to `{points} {point} on average` | A bonus card's dialog and the row of bonus cards on a bird's page |
+| `{group} hummingbirds` to `{benefit} benefit` | What a screen reader says for the pictures on a hummingbird card |
+| `You just selected a hidden asset pack! 🥚` to `Many thanks in advance!` | Two small dialogs: the one about the picture packs, and the one that asks for help with the translations |
+| `flocking` to `Highest food cost` | The search and the filter panel: the labels, the hints under the fields, the tooltips, and what a screen reader says for each button and slider |
+| `Filter out all bonuses` to `Filter birds that can live in a specific habitat` | The counts of cards beside the search field |
+| `anatomist` to `wetland` | The names of the symbols in a card's text, for a screen reader. The other symbols are rows further up (`seed`, `fish`, `egg`, `point`), and so is `{name} icon`, the words the site puts round each name |
+
+Three things to know about them:
+
+* **A text in braces is a place, not a word.** `Toggle {pack}` is shown as `Toggle British Birds`: the site puts a name, a number or a link where the braces are. Keep each place exactly as it is written, braces and all, and put it where your language wants it: `{pack} umschalten` is as good as `Toggle {pack}`. A place with a bar in it, `Using {link|data} made by {name}`, is a link, and the words after the bar are the link's text: translate those and keep the name before the bar (`{link|Daten}`). `npm run test:data` names a translation that has lost or renamed a place.
+* **Many rows are never seen, only heard.** `brown power`, `Toggle brown power`, `forest`, `no-food` and `{name} icon` are what a screen reader says for a picture or for a button that shows only a picture. Some are written the way the picture's file is named (`smallegg`, `no-food`); translate them as the plain words they stand for ("small egg", "no food").
+* **A name stays a name.** People, fonts and sites (Navarog, Jost, eBird, Wikipedia, Stonemaier Games) are not rows, and neither are the names of the languages in the site's select, which each language writes its own way. The packs' and expansions' names are rows, in case the game has them in your language; leave a row blank where it does not.
+
+The official rulings, the Fan Art cards' flavour text and the page's title in the browser's tab stay in English in every language.
+
+#### Adding a text to the site
+
+For whoever changes the site, not for translators. A new text of the interface is said through the site's lookup (`appWords="…"` in a template and its like; `CLAUDE.md` has the ways), and it needs its row here in the same change, or no translator is ever shown it:
+
+1. Add the English text as a row at the end of the `Other` sheet of [`template.xlsx`](template.xlsx), exactly as the template or the code writes it, places included.
+2. Run `scripts/transform/sync-i18n-sheets.py`, which copies the row into every language's workbook and touches no translation.
+3. Run `scripts/transform/run.py language-to-json`, which writes the files the site reads.
+
+`npm run test:data` fails on a text that is written into a template any other way, and on a text that has no row.
 
 ### Parameters
 | Field | Description |

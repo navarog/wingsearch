@@ -7,6 +7,7 @@ import { firstValueFrom } from 'rxjs'
 import { PagePlateComponent } from './page-plate.component'
 import { GROUND_TEXT, PLATE_PACK, PagePlates, Plate, PlateCredit, PlatePack, creditLine, groundDetail } from './page-plates.service'
 import { TranslatePipe } from '../translate.pipe'
+import { WORDS } from '../words.directive'
 import ExtraAssets from '../../assets/data/extra-assets.json'
 import { birdCards } from '../store/card-data'
 
@@ -65,7 +66,7 @@ describe('the plate of a card\'s page', () => {
 
   const configure = (pack?: PlatePack) => {
     TestBed.configureTestingModule({
-      declarations: [PagePlateComponent],
+      declarations: [PagePlateComponent, ...WORDS],
       providers: [
         provideMockStore({ initialState: { app: { translatedContent: {} } } }),
         provideHttpClient(),

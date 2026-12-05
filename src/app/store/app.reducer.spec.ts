@@ -2,7 +2,7 @@ import { appReducer, initialState } from './app.reducer'
 import * as appActions from './app.actions'
 import {
   AppState, BirdCard, BonusCard, CardType, RulingCard,
-  isBonusCard, isBirdOrHummingbirdCard, isRulingCard
+  englishOnly, isBonusCard, isBirdOrHummingbirdCard, isRulingCard
 } from './app.interfaces'
 import { bonusSearchMap } from './bonus-search-map'
 
@@ -667,6 +667,32 @@ describe('appReducer', () => {
       const english = initialState.birdCards.find(card => card.id === 182)
 
       expect(translated['Power text']).toBe(english['Power text'])
+    })
+
+    // What lets a card say `lang="en"` on a text the language's file does not have (words.directive.ts).
+    it('notes on each card which of its texts the language has', () => {
+      const state = setLanguage()
+      const osprey = state.birdCards.find(card => card.id === 182)
+      const killdeer = state.birdCards.find(card => card.id === 157)
+      const anatomist = state.bonusCards.find(card => card.id === 1000)
+
+      expect(osprey.translated).toEqual(['Common name'])
+      expect(englishOnly(osprey, 'Common name')).toBe(false)
+      expect(englishOnly(osprey, 'Power text')).toBe(true)
+      // A card the file has no row for is the English card itself.
+      expect(killdeer.translated).toBeUndefined()
+      expect(englishOnly(killdeer, 'Common name')).toBe(true)
+      expect(anatomist.translated).toEqual(['Bonus card'])
+      expect(englishOnly(anatomist, 'Condition')).toBe(true)
+    })
+
+    it('notes nothing on the English cards, before a language and after one', () => {
+      const english = appReducer(setLanguage(), appActions.resetLanguage({ expansion: allExpansions() } as any))
+
+      for (const state of [initialState, english]) {
+        expect(state.birdCards.find(card => card.id === 182).translated).toBeUndefined()
+        expect(state.bonusCards.find(card => card.id === 1000).translated).toBeUndefined()
+      }
     })
 
     it('keeps the full card collections intact', () => {

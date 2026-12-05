@@ -1,5 +1,5 @@
 import { Component, Input } from '@angular/core'
-import { BirdCard, BonusCard, RulingCard, isBonusCard } from '../store/app.interfaces'
+import { BirdCard, BonusCard, RulingCard, englishOnly, isBonusCard } from '../store/app.interfaces'
 
 /**
  * A ruling in the result list (issue #46). Not a card: it is prose, so it lays out as a full-width panel
@@ -34,6 +34,11 @@ export class RulingCardComponent {
 
   cardName(card: BirdCard | BonusCard): string {
     return isBonusCard(card) ? card['Bonus card'] : card['Common name']
+  }
+
+  /** Whether the card's name is the English one, because the language's file has none for it. */
+  nameInEnglish(card: BirdCard | BonusCard): boolean {
+    return englishOnly(card, isBonusCard(card) ? 'Bonus card' : 'Common name')
   }
 
   toggle(event: MouseEvent) {

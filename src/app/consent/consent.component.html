@@ -1,13 +1,13 @@
 <mat-card class="mat-elevation-z20" role="region" aria-labelledby="consent-heading">
     <div class="body">
         <div class="text">
-            <strong id="consent-heading">{{ t('May we count your visit?') }}</strong><br>
-            {{ t('If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.') }}
+            <strong id="consent-heading" appWords="May we count your visit?"></strong><br>
+            <span appWords="If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way."></span>
         </div>
     </div>
     <mat-card-actions>
         <!-- Two identical buttons on purpose: declining has to be exactly as easy as accepting. -->
-        <button type="button" class="choice" (click)="accept()">{{ t('Accept') }}</button>
-        <button type="button" class="choice" (click)="decline()">{{ t('Decline') }}</button>
+        <button type="button" class="choice" (click)="accept()" appWords="Accept"></button>
+        <button type="button" class="choice" (click)="decline()" appWords="Decline"></button>
     </mat-card-actions>
 </mat-card>

@@ -4529,6 +4529,546 @@
     },
     "All cards": {
       "Translated": null
+    },
+    "Created with \ud83d\udda4 by {name}": {
+      "Translated": null
+    },
+    "Using {link|data} made by {name}": {
+      "Translated": null
+    },
+    "Uses the following fonts:": {
+      "Translated": null
+    },
+    "{font} by {name},": {
+      "Translated": null
+    },
+    "{font} by {first}, {second} and {third},": {
+      "Translated": null
+    },
+    "and {font} by {name}": {
+      "Translated": null
+    },
+    "This is not an official Stonemaier Games app and has no official connection to Wingspan": {
+      "Translated": null
+    },
+    "Great Tit": {
+      "Translated": null
+    },
+    "Appendix entry": {
+      "Translated": null
+    },
+    "Official rulings": {
+      "Translated": null
+    },
+    "Ruling source: {source}": {
+      "Translated": null
+    },
+    "Additional related rulings": {
+      "Translated": null
+    },
+    "Related rulings": {
+      "Translated": null
+    },
+    "smallegg": {
+      "Translated": null
+    },
+    "Swift Start": {
+      "Translated": null
+    },
+    "swift start indicator": {
+      "Translated": null
+    },
+    "Continent indicator": {
+      "Translated": null
+    },
+    "continent indicator": {
+      "Translated": null
+    },
+    "{continent} Continent indicator": {
+      "Translated": null
+    },
+    "{continent} continent indicator": {
+      "Translated": null
+    },
+    "North America": {
+      "Translated": null
+    },
+    "Central America": {
+      "Translated": null
+    },
+    "South America": {
+      "Translated": null
+    },
+    "Europe": {
+      "Translated": null
+    },
+    "Asia": {
+      "Translated": null
+    },
+    "Africa": {
+      "Translated": null
+    },
+    "Oceania": {
+      "Translated": null
+    },
+    "Antarctica": {
+      "Translated": null
+    },
+    "expansion indicator": {
+      "Translated": null
+    },
+    "Fan-Designed Bird Packs": {
+      "Translated": null
+    },
+    "pack indicator": {
+      "Translated": null
+    },
+    "forest birds": {
+      "Translated": null
+    },
+    "grassland birds": {
+      "Translated": null
+    },
+    "wetland birds": {
+      "Translated": null
+    },
+    "Birds of Continental Europe": {
+      "Translated": null
+    },
+    "Birds of New Zealand / Ng\u0101 Manu o Aotearoa": {
+      "Translated": null
+    },
+    "Close": {
+      "Translated": null
+    },
+    "Compatible bonus cards": {
+      "Translated": null
+    },
+    "(That go well together)": {
+      "Translated": null
+    },
+    "{share} of the same birds with {points} {point} on average": {
+      "Translated": null
+    },
+    "point": {
+      "Translated": null
+    },
+    "{name} icon": {
+      "Translated": null
+    },
+    "(Best point value)": {
+      "Translated": null
+    },
+    "{points} {point} on average": {
+      "Translated": null
+    },
+    "{group} hummingbirds": {
+      "Translated": null
+    },
+    "attract hummingbirds": {
+      "Translated": null
+    },
+    "{benefit} benefit": {
+      "Translated": null
+    },
+    "You just selected a hidden asset pack! \ud83e\udd5a": {
+      "Translated": null
+    },
+    "This fan art is drawn by Robbie with the help from {name} \ud83d\udc4f": {
+      "Translated": null
+    },
+    "Note that this asset pack is not an official art that comes with Wingspan.": {
+      "Translated": null
+    },
+    "Contribute to your language": {
+      "Translated": null
+    },
+    "We want to support every language that Wingspan was translated into, so truly {i|anyone} can freely look up any card. Currently many languages are missing translated names for some birds, translations of their powers or appendix info. There might be typos in the translation or some languages are not supported at all!": {
+      "Translated": null
+    },
+    "Please help! If you own the game in a language that is not fully translated or you've found a typo and want to contribute, {link|follow this link} or write me directly at {mail}": {
+      "Translated": null
+    },
+    "Many thanks in advance!": {
+      "Translated": null
+    },
+    "flocking": {
+      "Translated": null
+    },
+    "Search birds and bonus cards": {
+      "Translated": null
+    },
+    "Clear": {
+      "Translated": null
+    },
+    "Use card name or description": {
+      "Translated": null
+    },
+    "bonus background": {
+      "Translated": null
+    },
+    "Search birds by applicable bonus cards": {
+      "Translated": null
+    },
+    "Use bonus card name or condition": {
+      "Translated": null
+    },
+    "Bonus cards selection": {
+      "Translated": null
+    },
+    "Toggle birds with a specific power color": {
+      "Translated": null
+    },
+    "Toggle brown power": {
+      "Translated": null
+    },
+    "brown power": {
+      "Translated": null
+    },
+    "Toggle pink power": {
+      "Translated": null
+    },
+    "pink power": {
+      "Translated": null
+    },
+    "Toggle white power": {
+      "Translated": null
+    },
+    "white power": {
+      "Translated": null
+    },
+    "Toggle teal power": {
+      "Translated": null
+    },
+    "teal power": {
+      "Translated": null
+    },
+    "Toggle yellow power": {
+      "Translated": null
+    },
+    "yellow power": {
+      "Translated": null
+    },
+    "Toggle birds with a specific food cost": {
+      "Translated": null
+    },
+    "Toggle invertebrate": {
+      "Translated": null
+    },
+    "invertebrate": {
+      "Translated": null
+    },
+    "Toggle seed": {
+      "Translated": null
+    },
+    "seed": {
+      "Translated": null
+    },
+    "Toggle fruit": {
+      "Translated": null
+    },
+    "fruit": {
+      "Translated": null
+    },
+    "Toggle fish": {
+      "Translated": null
+    },
+    "fish": {
+      "Translated": null
+    },
+    "Toggle rodent": {
+      "Translated": null
+    },
+    "rodent": {
+      "Translated": null
+    },
+    "Toggle nectar": {
+      "Translated": null
+    },
+    "nectar": {
+      "Translated": null
+    },
+    "Toggle wild (food)": {
+      "Translated": null
+    },
+    "wild (food)": {
+      "Translated": null
+    },
+    "Toggle no-food": {
+      "Translated": null
+    },
+    "no-food": {
+      "Translated": null
+    },
+    "Toggle birds with a specific nest type": {
+      "Translated": null
+    },
+    "Toggle bowl": {
+      "Translated": null
+    },
+    "bowl": {
+      "Translated": null
+    },
+    "Toggle cavity": {
+      "Translated": null
+    },
+    "cavity": {
+      "Translated": null
+    },
+    "Toggle ground": {
+      "Translated": null
+    },
+    "ground": {
+      "Translated": null
+    },
+    "Toggle platform": {
+      "Translated": null
+    },
+    "platform": {
+      "Translated": null
+    },
+    "Toggle wild": {
+      "Translated": null
+    },
+    "wild": {
+      "Translated": null
+    },
+    "Toggle none": {
+      "Translated": null
+    },
+    "none": {
+      "Translated": null
+    },
+    "egg": {
+      "Translated": null
+    },
+    "Filter by the egg capacity": {
+      "Translated": null
+    },
+    "Select number of eggs": {
+      "Translated": null
+    },
+    "Filter by the number of points": {
+      "Translated": null
+    },
+    "Select number of points": {
+      "Translated": null
+    },
+    "wingspan": {
+      "Translated": null
+    },
+    "Filter by wingspan": {
+      "Translated": null
+    },
+    "Select wingspan": {
+      "Translated": null
+    },
+    "food cost": {
+      "Translated": null
+    },
+    "Filter by food cost": {
+      "Translated": null
+    },
+    "Select food cost": {
+      "Translated": null
+    },
+    "Hide official rulings": {
+      "Translated": null
+    },
+    "Show official rulings": {
+      "Translated": null
+    },
+    "Toggle birds with a specific beak type": {
+      "Translated": null
+    },
+    "Toggle left": {
+      "Translated": null
+    },
+    "left": {
+      "Translated": null
+    },
+    "Toggle right": {
+      "Translated": null
+    },
+    "right": {
+      "Translated": null
+    },
+    "More about language support": {
+      "Translated": null
+    },
+    "Language": {
+      "Translated": null
+    },
+    "Expansions": {
+      "Translated": null
+    },
+    "Toggle {pack}": {
+      "Translated": null
+    },
+    "{pack} promo pack": {
+      "Translated": null
+    },
+    "Birds of Canada": {
+      "Translated": null
+    },
+    "Bird display": {
+      "Translated": null
+    },
+    "Reset all filters": {
+      "Translated": null
+    },
+    "Reset all filters (except expansions)": {
+      "Translated": null
+    },
+    "Reset": {
+      "Translated": null
+    },
+    "Base game": {
+      "Translated": null
+    },
+    "European expansion": {
+      "Translated": null
+    },
+    "Oceania expansion": {
+      "Translated": null
+    },
+    "Americas expansion": {
+      "Translated": null
+    },
+    "Silhouettes": {
+      "Translated": null
+    },
+    "Robbie's birds": {
+      "Translated": null
+    },
+    "Fewest eggs": {
+      "Translated": null
+    },
+    "Most eggs": {
+      "Translated": null
+    },
+    "Fewest points": {
+      "Translated": null
+    },
+    "Most points": {
+      "Translated": null
+    },
+    "min": {
+      "Translated": null
+    },
+    "max": {
+      "Translated": null
+    },
+    "Smallest wingspan": {
+      "Translated": null
+    },
+    "Largest wingspan": {
+      "Translated": null
+    },
+    "Lowest food cost": {
+      "Translated": null
+    },
+    "Highest food cost": {
+      "Translated": null
+    },
+    "Filter out all bonuses": {
+      "Translated": null
+    },
+    "Count in all bonuses": {
+      "Translated": null
+    },
+    "bonus cards": {
+      "Translated": null
+    },
+    "Filter out all hummingbirds": {
+      "Translated": null
+    },
+    "Count in all hummingbirds": {
+      "Translated": null
+    },
+    "hummingbirds": {
+      "Translated": null
+    },
+    "Filter out all birds": {
+      "Translated": null
+    },
+    "Count in all birds": {
+      "Translated": null
+    },
+    "birds": {
+      "Translated": null
+    },
+    "Filter birds that can live in a specific habitat": {
+      "Translated": null
+    },
+    "anatomist": {
+      "Translated": null
+    },
+    "automa": {
+      "Translated": null
+    },
+    "beak_pointing_left": {
+      "Translated": null
+    },
+    "beak_pointing_right": {
+      "Translated": null
+    },
+    "bee": {
+      "Translated": null
+    },
+    "bird": {
+      "Translated": null
+    },
+    "bonus_cards": {
+      "Translated": null
+    },
+    "brilliant": {
+      "Translated": null
+    },
+    "card": {
+      "Translated": null
+    },
+    "cartographer": {
+      "Translated": null
+    },
+    "cube": {
+      "Translated": null
+    },
+    "die": {
+      "Translated": null
+    },
+    "emerald": {
+      "Translated": null
+    },
+    "forest": {
+      "Translated": null
+    },
+    "grassland": {
+      "Translated": null
+    },
+    "historian": {
+      "Translated": null
+    },
+    "hummingbird": {
+      "Translated": null
+    },
+    "mango": {
+      "Translated": null
+    },
+    "photographer": {
+      "Translated": null
+    },
+    "predator": {
+      "Translated": null
+    },
+    "star": {
+      "Translated": null
+    },
+    "topaz": {
+      "Translated": null
+    },
+    "wetland": {
+      "Translated": null
     }
   },
   "parameters": {
