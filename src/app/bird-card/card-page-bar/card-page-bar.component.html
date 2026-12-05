@@ -1,8 +1,11 @@
 <!-- The way back says where it leads. From a card that was opened from a rules question that is the
      question: the page is closed as Close, Escape and Back close it, which returns to where the
      card was opened from, and the list is one step further, by the question's own Close. From any
-     other card it is the list, and the page is closed with the word for it. -->
-@if (fromQuestion) {
+     other card it is the list, and the page is closed with the word for it. A card that was opened
+     from the daily puzzle is handed the words of its way back, and closes as from a question. -->
+@if (wayBack) {
+  <button type="button" class="back" matDialogClose><span aria-hidden="true">‹</span> {{wayBack()}}</button>
+} @else if (fromQuestion) {
   <button type="button" class="back" matDialogClose><span aria-hidden="true">‹</span> {{backToTheQuestion}}</button>
 } @else {
   <button type="button" class="back" [matDialogClose]="toTheList"><span aria-hidden="true">‹</span> {{words('All cards')}}</button>
