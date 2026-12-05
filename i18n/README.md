@@ -169,6 +169,7 @@ The rows above are the ones with a note of their own. The sheet goes on: **every
 | `flocking` to `Highest food cost` | The search and the filter panel: the labels, the hints under the fields, the tooltips, and what a screen reader says for each button and slider |
 | `Filter out all bonuses` to `Filter birds that can live in a specific habitat` | The counts of cards beside the search field |
 | `anatomist` to `wetland` | The names of the symbols in a card's text, for a screen reader. The other symbols are rows further up (`seed`, `fish`, `egg`, `point`), and so is `{name} icon`, the words the site puts round each name |
+| `Back to the question` | Button at the top of a card's page that was opened from a result of the rules question page. It leads back to the question, where `All cards` leads back to the list |
 
 Three things to know about them:
 

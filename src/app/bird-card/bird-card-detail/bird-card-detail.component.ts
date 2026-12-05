@@ -35,6 +35,8 @@ const SCROLL_KEYS: Record<string, number> = {
 export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDestroy {
   data = inject<{
     card: BirdCard;
+    // Whether the card was opened from a rules question, which is where the bar's way back then leads.
+    fromQuestion?: boolean;
 }>(MAT_DIALOG_DATA)
   private store = inject<Store<{
     app: AppState;
@@ -101,9 +103,10 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // How `DisplayComponent` moves an open page to another card. The component is OnPush, and assigning
   // `data` from outside is not an input binding, so nothing would mark the view for a check: the page
   // kept the previous card whenever the change came from the address (Back, Forward) rather than from
-  // a click inside the page, which marks it as a side effect.
+  // a click inside the page, which marks it as a side effect. Only the card changes: a page that was
+  // opened from a rules question still leads back to it from the next card.
   showCard(card: BirdCard) {
-    this.data = { card }
+    this.data = { ...this.data, card }
     this.show()
     this.changeDetector.markForCheck()
   }
