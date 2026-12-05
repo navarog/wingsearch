@@ -172,4 +172,66 @@ describe('AppEffects', () => {
 
     expect(dispatched.map(action => action.language)).toEqual(['de'])
   })
+
+  // Danish was `dk` and Japanese `jp`, and the service worker carries a file from one version of the
+  // site to the next under its own address only. A visitor who had the Danish file kept, and whose
+  // first visit to the version that renamed it was without a connection, got English. These use the
+  // test browser's own store, the one the worker keeps its files in.
+  describe('a language file that cannot be fetched', () => {
+    const STORE = 'spec:kept-language-files'
+    const DANISH = { birds: { 5: { 'Common name': 'Agernspætte' } }, other: {} }
+
+    const keep = async (file: string, content: unknown) =>
+      (await caches.open(STORE)).put(new URL(file, document.baseURI).href, new Response(JSON.stringify(content)))
+
+    /** What the effect does when `language` is asked for and its file does not arrive. */
+    const askedWithoutAConnection = (language: string) => {
+      const effects = TestBed.inject(AppEffects)
+      const dispatched = firstValueFrom(effects.loadLanguage$)
+      // @ts-ignore -- changeLanguage's payload type is wider than the fields the effect reads.
+      actions$.next(changeLanguage({ language }))
+      http.expectOne(`assets/data/i18n/${language}.json`).error(new ProgressEvent('error'))
+      return dispatched as Promise<unknown> as Promise<{ type: string, language: string, payload: unknown }>
+    }
+
+    afterEach(() => caches.delete(STORE))
+
+    it('is read from what the service worker kept under the code the language had before', async () => {
+      await keep('assets/data/i18n/dk.json', DANISH)
+
+      const action = await askedWithoutAConnection('da')
+
+      expect(action.type).toBe('[App] Set language')
+      expect(action.language).toBe('da')
+      expect(action.payload).toEqual(DANISH)
+    })
+
+    it('is not taken from the file of another language', async () => {
+      await keep('assets/data/i18n/jp.json', DANISH)
+      await keep('assets/data/i18n/de.json', DANISH)
+
+      await expectAsync(askedWithoutAConnection('da')).toBeRejected()
+    })
+
+    it('fails as it always did when nothing was kept', async () => {
+      await expectAsync(askedWithoutAConnection('ja')).toBeRejected()
+    })
+
+    it('fails as it always did for a language that never had another code', async () => {
+      await keep('assets/data/i18n/dk.json', DANISH)
+
+      await expectAsync(askedWithoutAConnection('de')).toBeRejected()
+    })
+
+    it('is not looked for when the file arrives', async () => {
+      await keep('assets/data/i18n/dk.json', DANISH)
+      const effects = TestBed.inject(AppEffects)
+      const dispatched = firstValueFrom(effects.loadLanguage$)
+      // @ts-ignore
+      actions$.next(changeLanguage({ language: 'da' }))
+      http.expectOne('assets/data/i18n/da.json').flush({ birds: {} })
+
+      expect((await dispatched as unknown as { payload: unknown }).payload).toEqual({ birds: {} })
+    })
+  })
 })

@@ -38,6 +38,10 @@ export const languageCode = (said: string | null | undefined): string | undefine
     return LANGUAGES.find(language => language.code === word || language.formerly?.includes(word))?.code
 }
 
+/** The codes a language once had: what a file of it may still be kept under on a visitor's device. */
+export const formerCodes = (code: string): readonly string[] =>
+    LANGUAGES.find(language => language.code === code)?.formerly ?? []
+
 /** The direction a language's text runs in; left to right for a code the list does not have. */
 export const directionOf = (code: string): 'ltr' | 'rtl' =>
     LANGUAGES.find(language => language.code === code)?.dir ?? 'ltr'

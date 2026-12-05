@@ -1,10 +1,11 @@
 import { HttpClient } from '@angular/common/http'
 import { Injectable, inject } from '@angular/core'
 import { Actions, createEffect, ofType, ROOT_EFFECTS_INIT } from '@ngrx/effects'
-import { EMPTY, from, of } from 'rxjs'
-import { map, switchMap } from 'rxjs/operators'
+import { EMPTY, from, of, throwError } from 'rxjs'
+import { catchError, map, switchMap } from 'rxjs/operators'
 import { ViewAddressService } from '../view-address.service'
 import { changeLanguage, resetLanguage } from './app.actions'
+import { formerCodes } from './languages'
 
 @Injectable()
 export class AppEffects {
@@ -32,10 +33,37 @@ export class AppEffects {
                 : { language: opened.language, expansion: opened.query.expansion, promoPack: opened.query.promoPack }
             if (language && language !== 'en')
                 return from(this.http.get(this.I18N_FOLDER + language + '.json')).pipe(
+                    catchError(error => from(this.keptUnderFormerCode(language)).pipe(
+                        switchMap(kept => kept ? of(kept) : throwError(() => error))
+                    )),
                     map((data) => ({ type: '[App] Set language', payload: data, language, expansion, promoPack }))
                 )
             else
                 return of({ type: '[App] English' })
         })
     ))
+
+    /**
+     * The language file as the service worker kept it under a code the language had before, or null.
+     *
+     * Only asked when the file cannot be fetched. Danish was `dk` and Japanese `jp`, and the worker
+     * carries a file from one version of the site to the next under its own address only. So the
+     * version that renamed the two files started without them, for a visitor who had read the site
+     * in Danish for years as well: with no connection on their first visit to that version they got
+     * English. The file they had is still in the worker's store, under its old name.
+     */
+    private async keptUnderFormerCode(language: string): Promise<unknown | null> {
+        if (typeof caches === 'undefined')
+            return null
+        for (const former of formerCodes(language)) {
+            try {
+                const kept = await caches.match(this.I18N_FOLDER + former + '.json')
+                if (kept?.ok)
+                    return await kept.json()
+            } catch {
+                // A store that cannot be read, or a file in it that is not a language file: not kept.
+            }
+        }
+        return null
+    }
 }
