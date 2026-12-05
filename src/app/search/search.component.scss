@@ -7,15 +7,50 @@ $switched-off: #707070;
 $switched-off-symbol: #8e8e8e;
 
 @media screen and (min-width: 850px) {
+    .search-area {
+        // The room kept under the panel for the background illustration. The row of chips stands in
+        // it rather than above it, so the cards do not move when the row appears. It is a least
+        // height, not a fixed one: chips that need more than the room (under the open filter panel,
+        // where the room is 100px and the rules link has its foot, already one row of them) push the
+        // cards down instead of covering them. What the row does with the room is in its own
+        // stylesheet (understood.component.scss): this one is at the size at which the build warns.
+        --room-below: 300px;
+    }
+
+    .search-area.expanded {
+        --room-below: 100px;
+    }
+
     mat-expansion-panel {
         max-width: 700px;
-        margin: 0 auto 300px auto;
+        margin: 0 auto;
         background-color: #f5f6f1;
     }
 
-    mat-expansion-panel.mat-expanded {
-        margin: 0 auto 100px auto;
+    // A first visit, with the panel closed: the cookie question stands in the room under the panel,
+    // 20px below it at the right edge of the window, where it stood before there was a row of chips.
+    // On a window narrower than about 1400px that place is partly under the panel's own column, which
+    // is the row's. So the two are columns of one grid: the row has the panel's column as far as the
+    // question's column leaves it, and the question's column is as wide as the question. A row that is
+    // narrower wraps its chips sooner; nothing here depends on how many there are or how long.
+    // The room is no least height then. It is as tall as the question, which is what it came to when
+    // the question was pulled up into it and the cards followed the question, or as the row where
+    // that is taller.
+    :host(.with-question) .search-area:not(.expanded) .below-panel {
+        display: grid;
+        // The panel's left margin, the panel's column, what is left over, the question.
+        grid-template-columns: calc((100% - 700px) / 2) minmax(0, 700px) minmax(8px, 1fr) max-content;
+        // 15px and the question's own 5px are the 20px it keeps from the panel.
+        grid-template-rows: 15px auto;
+        align-items: start;
     }
+}
+
+// The row of chips and, on a first visit, the cookie question that app.component.html hands in.
+// One box lays out both, so that they cannot share room: the question follows the row here, and
+// stands beside it in the grid above. A formatting context of its own keeps the question's margins.
+.below-panel {
+    display: flow-root;
 }
 
 mat-panel-title > mat-form-field {

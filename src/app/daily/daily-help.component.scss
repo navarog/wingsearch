@@ -1,0 +1,53 @@
+@use 'daily';
+
+// The sheet scrolls inside itself where the screen is short; its button stays at its foot, in
+// sight, so the keyboard's focus on it does not scroll the top of the sheet away.
+dialog {
+    @include daily.sheet;
+    padding: 0;
+
+    &[open] {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+// The sheet's own room. The dialog itself has none, so a click on the dialog element is a click
+// beside the sheet.
+.inside {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 20px 20px 4px;
+}
+
+p {
+    margin: 0 0 10px;
+}
+
+app-daily-legend {
+    margin: 0 0 12px;
+}
+
+.more {
+    font-size: 14px;
+    line-height: 20px;
+    margin-bottom: 8px;
+}
+
+.kept, .counted {
+    color: daily.$quiet;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    padding: 10px 20px 16px;
+}
+
+.done {
+    @include daily.button-main;
+    min-width: 160px;
+    min-height: 44px;
+    font-size: 17px;
+}

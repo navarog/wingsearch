@@ -16,7 +16,8 @@ then or after a reload;
 that a search finds Osprey and clearing it restores the list,
 the brown-power filter removes it,
 a click opens the detail dialog,
-a `/card/182` deep link opens it too,
+a `/card/182` deep link opens it too (from the card's own page, status 200),
+an address with no page of its own still opens the app from `404.html`,
 and switching to German translates the cards.
 Through [fixtures.ts](fixtures.ts) every test also fails on an uncaught error, a console error, a failed or 4xx/5xx request for the site's own files, or a request to any other host.
 Every request that leaves the site is refused in every context,
@@ -116,6 +117,13 @@ in the first test those of cards the visit did not show,
 in the second all of them.
 A cut connection is checked, not assumed: a file the worker does not keep is asked for and must not arrive.
 
+The third test is the daily puzzle with that same worker,
+one that has only what it fetched by itself:
+without a connection `/birdle` must be answered by the worker with status 200,
+the tab must have the puzzle's title (the worker answers with the list's page, whose title is the list's),
+and a game is played to its end.
+The pictures of the two guessed birds and of the reveal cannot arrive, and each must then not be drawn at all, with the picture's place in the reveal keeping its shape.
+
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid,
 follows a link in one of its rulings to another card and walks the history:
 bird to bird,
@@ -140,7 +148,7 @@ with the text beside the card and no more than 80 characters to a line.
 A hummingbird card gets the same page without the numbers, and a bonus card its dialog.
 On a phone nothing may reach past the screen, the row of bonus cards must scroll inside itself, the bar must stay at the top, and the fold must open and close from the keyboard.
 The related rulings are under a fold of their own there, whose line is their heading and their number; on a wide screen they stand open.
-Nothing inside the page may move while it loads (the browser's own layout-shift entries, which must be none),
+Nothing inside the page may move while it loads,
 at 320,
 360,
 390,
@@ -149,18 +157,48 @@ at 320,
 900 and 1280px wide,
 for a bird with a long text beside its card,
 one with a short text,
-a hummingbird card and a bird that has no species links;
-the links' file is held back until the card is drawn,
-as a slow connection holds it,
-and the place kept for the links must be 74px before and after.
+a hummingbird card and a bird that has no species links.
+The symbols (for the first card),
+the fonts (for the second),
+both (for the others) and the links' file (for all) are held back as a slow connection holds them,
+so that the page is drawn before they come:
+in no frame may anything of what the sheet holds be drawn,
+nor "All cards" in the bar,
+while a symbol or a font is on its way (a page gives up waiting after three seconds, and frames later than that are not held to this rule: what moves then is found by the next two);
+while the page is held back nothing inside the sheet may be drawn at all;
+once the page shows what it holds,
+every element in it must keep its place and its size while the links arrive;
+the place kept for the links must be 74px before and after;
+and the browser's own layout-shift entries inside the page must be none (they are not enough alone:
+the browser leaves out the first move of an element that was first drawn as the dialog began to fade in).
+The page writes the frames and the layout shifts down itself ([page-watch.ts](page-watch.ts), which the plates' test of a credit that arrives late reads too).
+A shift of something that is gone when the browser reports it counts as the page's only when it happened once the page was in the document:
+the summary a card's address is served with moves when the stylesheet arrives and is taken away when the app starts.
+A card opened from the list, with the fonts held back, is held to the same frames: the first card of a visit asks for one face the list has not loaded, the italic one.
+In another language the same card comes a second time,
+translated,
+when the language file has arrived:
+with a card's address opened in Polish,
+the language file held back until the page is shown and the faces the Polish words ask for held back after it,
+no frame may be without the sheet's content once the page is shown.
+When an open page moves to another card, the focus that was on "All cards" must be there afterwards, and the focus that was on a link of the sheet must still be in the page.
 The links themselves must be a title and one line inside the card's width, in English and with the longest line another language has.
 The bar names the card only once the page's heading has left the screen (on a phone, the name printed on the card), without moving anything, and without a transition when reduced motion is asked for.
 From the keyboard, Space, Shift+Space, End, Home and the arrows scroll the page, Tab reaches "All cards", and Enter there, Escape and Back each return to the list with the focus on the tile.
-"All cards" returns to the place the list was left at,
-and to exactly the filtered list a card was opened from;
-from a card opened from a result of the rules question page it leads to the list as well,
-where Back is the card again and then the question,
-while Escape and a click beside the sheet return to the question and its rulings;
+"All cards" returns to the place the list was left at, and to exactly the filtered list a card was opened from.
+On a card opened from a result of the rules question page the way back reads "Back to the question" and returns to the question,
+its rulings and the link that was followed,
+by a press and from the keyboard;
+the list is then one press further,
+by the question's own Close.
+Back and Forward must walk the question,
+the card and the question the way back led to;
+a card reached from such a card through a ruling's link must lead back to the question as well;
+and after a reload the same card must read "All cards" and lead to the list,
+where Back is the card again and then the question.
+The longer words must stand where "All cards" stands and be drawn like it, with the card's name and Close beside them inside the screen, at 320px wide too.
+With the cookie question unanswered the way back and Close must each take their own press, at the middle and at both ends, at 1280, 1000 and 390px wide.
+Escape and a click beside the sheet return to the question and its rulings too;
 a click beside the sheet closes the page,
 and a selection dragged across the sheet's edge does not,
 whether it began on the text or beside the sheet.
@@ -246,11 +284,21 @@ change only 350 ms or more after a letter;
 a result's card opens,
 and Back and closing it both return to the question,
 with the page pinned behind whichever dialog is open;
-a result followed straight after the last letter,
+a result pressed straight after the last letter,
 before the address has caught up,
-still leaves the whole question behind it (a tap on the phone),
-on a question that has rested once before its last word,
-because the first rest of a question moves the results down by the line it brings and a press that causes it can miss the link;
+opens its own card and leaves the whole question behind it,
+with a press that is held 60 ms (a finger on the phone) and the page's clock held by the test,
+so that the press comes before the question has rested by itself on any machine,
+on a question that has not rested,
+on one that rested on its first two words and on one that rested before its last word;
+nothing under the line above the results moves when the typing rests,
+whatever the line then says,
+looked at on every frame while questions are typed,
+rested and emptied,
+at both sizes and at 320,
+768 and 1920px wide;
+the lines that give the line's place its height are hidden from a screen reader,
+which finds the one line the page shows;
 the way back from a card finds the results as far down as they were,
 the card lists open and the focus on the link that was followed;
 Tab stays inside the dialog and Escape returns the focus to the link;
@@ -267,7 +315,9 @@ with the banner still unanswered,
 the point a press would hit at the middle and just inside each end of the link,
 of the banner's two buttons and of every control of the rules question page,
 empty and with a question's rulings,
-belongs to that control (the ends as well, because two things that overlap by a part can each still own their middle).
+belongs to that control (the ends as well, because two things that overlap by a part can each still own their middle),
+and the same for the line above the results,
+which is no control but has a place of its own.
 
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
 with the cookie banner unanswered,
@@ -406,9 +456,40 @@ On a phone the page's plate is put in only when its place comes into view, and i
 A credit whose record names no work leaves it out, a hummingbird's has no sentence about a beak, and a library that asks to be cited with a shelf mark is named that way.
 On a 390px and a 320px screen, in Polish, Dutch, Japanese and Spanish, the longest credits must lie under their plate and inside the page, with every line inside the credit and nothing over the link.
 One test serves a made-up plate in the place of a real one:
-the credit that `scripts/plates/import-plates.py` writes for a plate from a book in a library ([made-up-plate.mjs](made-up-plate.mjs);
+the credit that `scripts/plates/import-plates.py` writes for a plate from a book at the Internet Archive ([made-up-plate.mjs](made-up-plate.mjs);
 `test/plates.test.mjs` runs the import on its record) and a picture of one flat colour made by the test.
 The card and the page must show that picture, and its credit and the credits list must name the library that scanned the book and the source, and link to the leaf.
+A second made-up plate has what no plate of the pack has today,
+a ground that rests on the year of publication beside a painter who died less than 100 years ago:
+its credit and its row in the list must say when he died and that the source states no rights,
+each in a sentence of its own after the ground,
+in English and in German.
+
+The plates from books at the Internet Archive are opened as the build ships them,
+in English and in German,
+one for each way such a credit says why its plate is in the public domain:
+the Rufous Owl (the artists the plate prints died more than 100 years ago),
+the House Crow (in print by 1849,
+which is the ground whose words are arithmetic) and the Acorn Woodpecker (published in the United States before 1929,
+from a book whose record holds nothing about rights but a copyright notice of 1855,
+which the credit says in a sentence after the ground,
+with the year).
+Each page must show the plate whole,
+loaded from the site,
+with the library the book's record names,
+the Archive as the link to the leaf,
+and the ground with what it has beside it;
+the bird's row in the list must say the same.
+The Acorn Woodpecker's credit also follows a late language file, and its page is opened with nothing chosen, where it must have no plate.
+With the cookie question unanswered,
+at 1280x800,
+1000x800 and 390x844,
+every line of that credit,
+its link and its button,
+and every line of the bird's row in the list are hit at their middle,
+line by line,
+and each must be what is there;
+the question must still be on the page afterwards.
 
 On the Coal Tit, which has six eggs, the beak marker touches neither the eggs, the wingspan nor the power text.
 On the Barn Owl, which faces neither way, it is both beak icons, faded, under a stroke at least 2px thick.
@@ -420,7 +501,147 @@ who its scan comes from where the credit names one,
 its source and the link to its scan,
 and no row for a plate that is held back,
 `ngsw.json` lists no plate,
-and no test makes a request to a Wikimedia host.
+and no test makes a request to a host of Wikimedia or of the Internet Archive.
+
+[typo-search.spec.ts](typo-search.spec.ts) checks the note above the cards when a misspelt name is guessed.
+[sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck cards` and checks the chips under the search box:
+that each is a button named `Filter understood: Wetland. Remove.`,
+at least 44px tall on the phone and in view under the box;
+that removing one leaves the other,
+searches the removed words as plain text and moves the focus;
+that Delete removes one from the keyboard;
+and that a search which already finds cards gets no chips.
+Two tests are about where the row stands:
+on the wide screen the first row of cards is where it was before the chips appeared,
+on the phone it is below them;
+and twelve chips under the open filter panel,
+which need 140px where the panel leaves 100px,
+end above the cards instead of on them.
+Two more are the row beside the link to the rules question page,
+for a visitor who has answered the banner,
+at the project's size and at 900px wide:
+with the panel closed the link is under the row,
+and from 850px neither it nor the first card moves when chips appear;
+with the panel open twelve chips push the link and the cards down and the link stays 12px under the row;
+in both,
+every chip and the link take a press at the middle and just inside each end.
+One removes the last chip with a tap on the phone and with the mouse on the wide screen:
+the mouse leaves the focus in the search box,
+the tap does not,
+because a phone opens its keyboard for a focused text box.
+
+The second half of that file is the sentence beside the rest of the search form.
+In the address:
+typed letter by letter the sentence is one step of the history and is written as `find`,
+as it was typed,
+with no filter of the panel beside it;
+the copied address shows the same cards and the same chips in a second browser profile;
+a removed chip is written as `plain`,
+survives a reload,
+travels with the link,
+comes back with Back and goes again with Forward;
+and Back and Forward step through a sentence,
+a filter switched beside it and a card,
+with the chips following.
+Enter in the field leaves the chips, the list, the address and the filter panel as they were, and Space and Enter on a chip remove it without opening or closing the panel.
+A misspelt name alone is still guessed and gets no chips, from a link too, and beside a filter word the chip, the note and the card stand one above the other.
+A link with a sentence and panel filters shows the cards that fit both and sets no control, and a filter that contradicts the sentence leaves the list empty under the chips.
+The word `images` alone still shows the "Bird display" select and no chips.
+Two tests go from a sentence to the daily puzzle:
+by the link on the list,
+after a chip was removed,
+the puzzle's address holds nothing of the search and nothing a game types there is written to it,
+and Back finds the sentence,
+the chip that was kept,
+the removed one still removed and the same cards,
+at an address that names no bird of the game;
+and a link to the puzzle that carries a sentence opens the puzzle at its plain address,
+with no chip.
+What Analytics is told is in [view-address.spec.ts](view-address.spec.ts): two of its tests type or open a sentence with a removed chip and fail if a word of it reaches the stand-in for the tag.
+
+[chips-first-visit.spec.ts](chips-first-visit.spec.ts) is the chips on a first visit, with the cookie banner unanswered.
+From 850px wide the banner stands in the room under the closed panel, which is where the row of chips is, and it used to lie over the right end of the row.
+The file sets its own window sizes (850x800, 900x700, 1024x768, 1280x800, 1366x768, 1440x900 and 390x844) and runs each in both projects.
+It types a sentence of six chips,
+one of five,
+one with a note after the chips and one whose note holds a word too long for any row,
+and asks for each what a click at the middle and at the cross of every chip,
+at the middle of every note and at the middle of the banner's two buttons would hit;
+the row and the banner may share no room,
+and no chip or note may reach out of the row or of the window.
+Then it removes the last of six chips with a real click on its cross and answers the banner.
+A second test does the same with the filter panel open,
+each point scrolled to the lower edge of the window,
+and a third (from 850px) holds the banner,
+the rules link and the first card to where they were before the first chip appeared.
+A fourth is the link to the rules question page,
+which on a first visit follows the form instead of standing in the foot of its room:
+with each of those sentences and one of sixteen chips,
+and then with the panel open,
+it has to start below the row and below the banner,
+above the list,
+and take a press at its middle and just inside each end.
+The banner has to be whole inside the window as well: its buttons are at its left, and a row that kept its width would push its right half out while the buttons stayed in reach.
+
+[chips-and-links.spec.ts](chips-and-links.spec.ts) is the chips beside the two links under the search panel, to the rules question page and to the daily puzzle.
+From 850px wide those links are pulled up into the foot of the room under the closed panel, which is where the chips stand; while the chips show anything the links follow the form in the flow instead.
+The file sets its own widths (320, 360, 390, 414, 600 and 760px in the phone project, 849, 850, 1000, 1199, 1280 and 1440px in the desktop one),
+each on a first visit and after the banner was declined.
+With nothing typed,
+one chip,
+six chips,
+a row that holds only notes (one of them "Not used") and sixteen chips,
+no chip,
+note,
+button of the banner or link may share room with another,
+no link with the row or with the banner,
+and the list and the first card start below them all.
+Every chip is pressed at its middle and at its cross,
+every note and each button of the banner at its middle,
+and each link at thirteen points:
+its middle,
+the middle of each edge,
+the four corners of its drawn shape and the four corners of its box.
+A link is a pill and a browser's hit test follows the rounding, so at the corners of the box the press has to land in the link's own element, which is to say on nothing that lies over it.
+While the row shows anything the row of links may have no negative margin.
+A second group (from 850px) holds the links and the first card to where they were with nothing typed,
+for the three sentences whose row fits the room,
+on a first visit and after Decline,
+and then opens the filter panel,
+where for a visitor who has answered one line of chips pushes the links and the list down and lies on neither.
+A last test makes the links stand one under the other at 850 and 1280px, as they do on a phone, and holds the same: the room the chips leave the links does not rest on their row being one line.
+
+[question-leaves.spec.ts](question-leaves.spec.ts) is the moment the banner leaves the search form:
+Accept,
+Decline,
+and the footer's "Cookie settings" before an answer,
+after which it floats in the corner.
+From 850px wide the room under the closed panel is then the 300px every other visitor has, with the two links in its foot, and the list has to be at its place in one step.
+For one build it slid there: the cards jumped up to the panel and came down again over 225 ms.
+The tests read where the list starts in every frame from the click until it has stood still for thirty frames,
+with nothing typed and with a sentence of six chips,
+at 1280x800,
+1024x768 and 1920x1080 (in the desktop project) and once on the phone.
+Every frame has to show the list where it was or where it rests,
+never above where it was on a wide window,
+with nothing animating on the row of chips;
+at rest it is 300px under the closed panel,
+and where a visitor who has answered finds it after a reload.
+After the footer's link, answering the floating banner must move nothing.
+On the site without the row of chips the first card does not move on a wide window (616px at 1280x800,
+613.1 at 1024x768,
+641.2 at 1920x1080:
+the banner and the link under it take what the room takes),
+and on the phone it goes from 373 to 152 in one step.
+That is the English banner, 200px tall.
+The German one is 240px,
+so on the German site the list starts 40px lower and goes up by that when the banner leaves,
+with and without the row of chips;
+the same is asked there at 1280x800,
+by the banner's own height:
+one step up,
+by exactly what it is taller,
+for the answer and for the footer's link.
 
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address.
 It filters the list and reloads;
@@ -442,7 +663,7 @@ in the hit,
 in the request's address or in its Referer header,
 while the address bar holds one.
 
-The stand-in learns of the page in each way Google's tag can:
+The stand-in ([analytics-stand-in.ts](analytics-stand-in.ts), shared with the daily puzzle's tests) learns of the page in each way Google's tag can:
 
 - It uses the page address and the referrer the site gives it, and reads them itself otherwise.
 - As the tag does for a property with "Site search" on,
@@ -464,7 +685,7 @@ The stand-in learns of the page in each way Google's tag can:
 
 Three more tests walk the rules question page in the same way,
 because its question (`/rulings?ask=…`) is kept in the address by the same code as the view:
-after Accept (the typing, a result's card and its closing, Back and Forward, a page shown again, a fragment, a ruling's source),
+after Accept (the typing, a result's card and its closing, by its close button and by the way back in its bar, Back and Forward, a page shown again, a fragment, a ruling's source),
 for a visitor who accepted earlier and opens a link with a question,
 and for a result's card opened in a new tab.
 They fail if a request to an analytics host holds `ask=` or a word of the question.
@@ -491,6 +712,141 @@ It uses only what a card had before it was a page, so it gives the same list on 
 The other uses what the page added (its bar, its two folds, its row of bonus cards, the keys that scroll it, the click beside the sheet, a card's own address) and must hear nothing more.
 Both leave out the list's own `Scroll cards`, which a list shorter than the window sends once when a card is opened over it.
 
+[daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/birdle`, with the page's clock held at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does).
+The page must be called Birdle where a visitor meets it:
+in the tab,
+in the page as it is served,
+at its head with the line "Guess today's bird" under the name,
+on the how-to-play sheet and on the list's link.
+`/daily`,
+where the puzzle was while it was being built,
+must do what an address nobody ever had does:
+the host answers with `404.html` and status 404,
+the app shows the list at the site's own address,
+and the router's one line in the console about an address without a route is the only error,
+which the test names as expected (`guard.maySay` in fixtures.ts).
+A game is won with the keyboard alone,
+from Enter on the how-to-play sheet to Enter on the share button,
+and the clipboard must then hold the puzzle's name with its number and the count (`Birdle #8 3/8`),
+the squares and the page's address,
+which is what the page says is shared,
+and no bird's name;
+until the game is over the address,
+the title,
+the page's text and every request must be free of the day's bird (its picture is asked for only by the solved page).
+A game is lost after eight guesses and one is given up; a reload in the middle brings back the same rows and hint, and what `localStorage` holds must not contain a word of five letters, so no name.
+The next day arrives while the page is open (the clock is moved past midnight): a new number, an empty board, and a second win makes a streak of two.
+Midnight is also passed at the end of the day the clocks go forward in the tests' zone,
+a day of 23 hours:
+the number changes at the visitor's midnight,
+which a count of 24-hour spans gets wrong for an hour.
+The list's link leads to the plain `/birdle` from a filtered list, the solved page's link opens the bird's card, and Back returns to each as it was left.
+The card is the bird's page,
+and the page's own ways out (the way back in its bar, Close, Escape and, in a window on a desk, a click beside the sheet) lead to the list,
+from where Back is the card again and then the solved puzzle.
+The click beside the sheet is at a place and not on an element,
+so it waits for nothing by itself:
+a dialog opens at four fifths of its size and grows,
+and the test waits until it has before it measures where the sheet begins.
+The first day whose bird has a historical plate is played twice.
+By a visitor who chose no "Bird display":
+the reveal and the guesses are silhouettes,
+and from the first load to the bird's own page nothing is asked for under `assets/cards/birds-plates/` and `assets/data/plates.json` is not asked for.
+By a visitor who chose the historical plates:
+the reveal's picture is the plate's file,
+loaded,
+a guessed bird that has a plate is drawn with it and one that has none as a silhouette,
+and "See the whole card" leads to the page where the plate has its credit.
+With `localStorage` refused the game is played and the page says nothing can be kept.
+The question of "Clear my results" is answered with keys alone,
+and what has the focus (`document.activeElement`) is read after every key:
+the question's safe answer when it is asked,
+the button again after either answer and,
+once the sheet is closed after a cleared game,
+"Results" in the page's head,
+because the button that opened the sheet went with the game.
+The question is also left without an answer,
+by Escape and by a click beside the sheet,
+from each of the two buttons that open the sheet:
+opened again,
+the sheet has no question and the focus is on "Close",
+and two presses with nothing between them close it again and clear nothing.
+On a screen of 320×568 the sheet scrolls,
+and asked with the button at the sheet's lower edge the question and both answers must be whole on the sheet;
+the question left without an answer is tried there too.
+The page is made to write down every animation and transition that starts in it:
+after a guess the seven tiles of the new row must have turned over,
+after the last guess the reveal's movements must have started as well,
+and for a visitor who asked for reduced motion nothing may start through a whole game.
+The tests that measure the tiles or the reveal do so once no movement is running (`atRest` in daily.ts):
+a tile that is turning over is not as high as it will be,
+and the result line is for a moment larger than it stays.
+At the phone size one test shrinks the screen to what an on-screen keyboard leaves and requires the guess box,
+the first birds of its list and the newest row to be on it;
+it then scrolls down to the older rows,
+as a player does to read them,
+guesses again,
+and requires the new row whole under the box,
+with the keyboard up and on the whole screen.
+At 320,
+344,
+360,
+375 and 390px wide the board is filled with the widest of everything a tile prints (a bird of each colour of power, the two widest wingspans),
+and in each state of the page,
+from the how-to-play sheet to the results sheet,
+the page must be no wider than the screen,
+every button,
+row and tile must end on it,
+two neighbouring names of clues must stand at least the gap between two tiles apart,
+and every word and number of a tile must be on one line and no wider than the room a tile has.
+One test asks the browser which font drew every text of the page (the how-to-play sheet, a board with all five marks, the results sheet, the solved page) and fails on a font the site did not serve:
+a character that none of the site's fonts holds,
+as a tick is,
+would be drawn by whatever the visitor's device has.
+
+One group is a first visit, with the cookie question on the page and not answered, at 1280×800, 960×800 and 390×844.
+On the list the links to the rules question page and to the puzzle,
+which share a row,
+and the question's two buttons are each hit at their middle (the check [consent-placement.spec.ts](consent-placement.spec.ts) makes for the filter panel),
+as the page stands,
+scrolled to the screen's lower edge and with the filter panel open,
+and neither link may share a part of the screen with the question.
+That is also done at 850×800: from 850px the question lies in the room under the closed panel, where the links go once the question is answered, and 850px is where they are nearest.
+The row itself is held at 1280×800,
+850×800 and 390×844,
+with the question unanswered,
+once it is answered and on a later visit:
+in a window on a desk the two links are one row and the first card starts where it starts with the row taken away,
+before the answer and after it;
+on the phone the puzzle's link is 48px under the rules link and the cards start 96px lower than without the two.
+On the puzzle's page every link,
+button,
+field,
+row of clues and listed bird is hit at its middle in each state of a game (the how-to-play sheet,
+the empty board,
+the list of birds,
+three guesses,
+a hint and the give-up question,
+the solved page,
+the results sheet and its question),
+and each state's controls must be exactly the ones the test names,
+so a control added to the page fails here until it is named.
+
+Its last group is about Google Analytics, with the same stand-in, which hands on every parameter of an event (`epn.<name>` for a number, as the tag writes it).
+Nothing may be asked of an analytics host before a choice or after Decline, through a whole game.
+After Accept the hits must be exactly the six events of the puzzle,
+each once,
+each with the puzzle's number and at most one more whole number,
+the page's own address and title,
+and no field that holds a bird's name or anything typed;
+a reload of the solved page adds a page view and nothing else,
+and typing,
+the two sheets,
+a hint and a second share add nothing.
+A game that began before Accept is not counted after it.
+The way from a filtered list to the puzzle, on to the bird's card and Back sends no hit and is not heard by the stand-in as a change of the address.
+Each of these ends by making the stand-in speak.
+
 [ai-pack.spec.ts](ai-pack.spec.ts) is about the "Bird display" select, which the filter panel shows while the search text is `images`.
 The public site offers the silhouettes, Robbie's hand-drawn birds and the historical plates there.
 It used to offer AI-made pictures too, and the public build no longer has them.
@@ -498,6 +854,10 @@ The tests check that the select lists those three and that nothing on the page s
 that a visitor whose browser still stores the choice of that pack (the `assetPack` cookie, set by hand, on the list's folder as the select wrote it) sees silhouettes,
 with no request for a picture of the pack and the stored choice gone,
 from the list and from a card's address;
+that the daily puzzle,
+which draws its birds in the chosen display and does not draw the list,
+shows silhouettes and asks for no picture of the pack either,
+with the stored choice gone once the visitor is at the list;
 and that the address the pictures had answers 404.
 One more test is for a local build that has the pack.
 No workflow builds one, so it only runs by hand:
@@ -570,8 +930,11 @@ or let a shard pass without running its tests.
 [pages-server.mjs](pages-server.mjs) is the server:
 files under `/wingsearch/` only,
 `index.html` for directories,
-for a path without a file the file of that name with `.html` after it and status 200 (which is how Pages answers `/card/<id>`, with the card's own page, and `/rulings`, with `rulings.html`),
-and `404.html` with status 404 for any other path without a file.
+for a path without a file and without an extension the file of that name with `.html` after it and status 200 (which is how Pages answers `/card/<id>`,
+`/rulings` and `/birdle`,
+with the pages `tools/card-pages` writes),
+and `404.html` with status 404 for any other path without a file,
+which still opens the app.
 `node e2e/pages-server.mjs dist/wingsearch 4173` serves a build by hand.
 
 ## Visual comparison

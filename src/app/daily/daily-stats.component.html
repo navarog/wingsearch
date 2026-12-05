@@ -1,0 +1,37 @@
+<dialog #sheet aria-labelledby="daily-stats-title" (click)="onClick($event)" (close)="onClosed()">
+  <div class="inside">
+    <h2 id="daily-stats-title">{{ w(words.results) }}</h2>
+
+    <dl class="figures">
+      <div><dd>{{ stats().played }}</dd><dt>{{ w(words.played) }}</dt></div>
+      <div><dd>{{ stats().won }}</dd><dt>{{ w(words.won) }}</dt></div>
+      <div><dd>{{ stats().streak }}</dd><dt>{{ w(words.streak) }}</dt></div>
+      <div><dd>{{ stats().best }}</dd><dt>{{ w(words.bestStreak) }}</dt></div>
+    </dl>
+
+    <h3 id="daily-spread-title">{{ w(words.guessesPerWin) }}</h3>
+    <ol class="spread" aria-labelledby="daily-spread-title">
+      @for (count of stats().spread; track $index) {
+        <li>
+          <span class="guesses">{{ $index + 1 }}</span>
+          <span class="bar" [class.none]="!count" [style.width.%]="8 + 92 * count / most()">{{ count }}</span>
+        </li>
+      }
+    </ol>
+
+    <p class="kept">{{ w(kept() ? words.keptHere : words.notKept) }}</p>
+    <p class="counted">{{ w(words.counted) }}</p>
+
+    <div class="actions" [attr.role]="asking() ? 'group' : null" [attr.aria-labelledby]="asking() ? 'daily-clear-sure' : null">
+      @if (asking()) {
+        <span class="sure" id="daily-clear-sure">{{ w(words.clearSure) }}</span>
+        <button type="button" class="clear-yes" (click)="clear()">{{ w(words.clearYes) }}</button>
+        <button type="button" class="clear-no" #keep (click)="keepThem()">{{ w(words.clearNo) }}</button>
+      } @else {
+        <button type="button" class="clear" #clearButton (click)="ask()">{{ w(words.clear) }}</button>
+        <button type="button" class="done" autofocus (click)="close()">{{ w(words.close) }}</button>
+      }
+    </div>
+    <p class="note" role="status">{{ done() ? w(words.cleared) : '' }}</p>
+  </div>
+</dialog>

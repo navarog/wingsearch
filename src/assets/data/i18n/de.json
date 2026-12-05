@@ -5621,11 +5621,11 @@
     "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
       "Translated": "Die Vogelbilder sind Tafeln aus alten Vogelb\u00fcchern und alle gemeinfrei. Jede wurde aus einem Scan auf das Kartenformat zugeschnitten und wird sonst so gezeigt, wie sie gezeichnet wurde."
     },
-    "The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.": {
-      "Translated": "Die Scans sind Dateien von Wikimedia Commons. Wo die Seite einer Datei die Bibliothek, das Museum oder eine andere Stelle nennt, von der der Scan stammt, nennt sie auch der Nachweis. Das Repository der Website f\u00fchrt jede Datei mit Adresse und Pr\u00fcfsumme auf, so wie sie am 4. Dezember 2026 von einem Programm abgerufen wurde, das dem Server sagt, welches Projekt anfragt."
+    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
+      "Translated": "Die Scans sind Dateien von Wikimedia Commons oder Seiten von B\u00fcchern im Internet Archive. Wo die Seite einer Datei die Bibliothek, das Museum oder eine andere Stelle nennt, von der der Scan stammt, nennt sie auch der Nachweis; bei einem Buch im Internet Archive ist es die Bibliothek, die der Datensatz des Buches dort als beitragende Einrichtung nennt. Das Repository der Website f\u00fchrt jede Datei mit Adresse und Pr\u00fcfsumme auf, so wie sie am 4. oder 5. Dezember 2026 von einem Programm abgerufen wurde, das sich dem Server zu erkennen gibt."
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, or where its page says that the plate shows another bird.": {
-      "Translated": "Eine Tafel wird zur\u00fcckgehalten, und ihr Vogel beh\u00e4lt seine Silhouette, wenn die Datei nach dem Scannen ver\u00e4ndert wurde, wenn die Datei einen Urheberrechtsvermerk tr\u00e4gt, wenn ihre Seite eine Lizenz angibt, die diese Website noch nicht nachweisen kann, oder wenn ihre Seite sagt, dass die Tafel einen anderen Vogel zeigt."
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.": {
+      "Translated": "Eine Tafel wird zur\u00fcckgehalten, und ihr Vogel beh\u00e4lt seine Silhouette, wenn die Datei nach dem Scannen ver\u00e4ndert wurde, wenn die Datei einen neueren Urheberrechtsvermerk tr\u00e4gt, wenn ihre Seite eine Lizenz angibt, die diese Website noch nicht nachweisen kann, wenn ihre Seite sagt, dass die Tafel einen anderen Vogel zeigt, oder wenn beim Zuschneiden auf die Karte ein heller Vogel mit dem Papier verloren geht. Tafeln aus B\u00fcchern im Internet Archive, deren Vogel in einer gemalten Szene steht, werden vorerst zur\u00fcckgehalten."
     },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Gemeinfrei: Wer die Tafel schuf, starb vor mehr als 100 Jahren"
@@ -5638,6 +5638,465 @@
     },
     "Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago": {
       "Translated": "Gemeinfrei: vor mehr als 140 Jahren ver\u00f6ffentlicht; laut Quelle starb, wer das Werk schuf, vor mehr als 70 Jahren"
+    },
+    "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": {
+      "Translated": "Gemeinfrei: sp\u00e4testens 1849 gedruckt; wer die Tafel schuf, kann also nicht nach 1955 gestorben sein, und das ist mehr als 70 Jahre her"
+    },
+    "The source states no rights in its record of the book.": {
+      "Translated": "Die Quelle macht in ihrem Datensatz zu dem Buch keine Angabe zu Rechten."
+    },
+    "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": {
+      "Translated": "Die Quelle vermerkt in ihrem Datensatz zu dem Buch ein Copyright von {year} und macht sonst keine Angabe zu Rechten."
+    },
+    "{artist} died in {year}.": {
+      "Translated": "{artist} starb {year}."
+    },
+    "Guess today's bird": {
+      "Translated": null
+    },
+    "Play": {
+      "Translated": null
+    },
+    "The puzzle could not be loaded.": {
+      "Translated": null
+    },
+    "Try again": {
+      "Translated": null
+    },
+    "No. {n}": {
+      "Translated": null
+    },
+    "How to play": {
+      "Translated": null
+    },
+    "How to play {name}": {
+      "Translated": null
+    },
+    "Your results": {
+      "Translated": null
+    },
+    "Results": {
+      "Translated": null
+    },
+    "Close": {
+      "Translated": null
+    },
+    "Name a bird": {
+      "Translated": null
+    },
+    "Type a bird's name": {
+      "Translated": null
+    },
+    "Guess": {
+      "Translated": null
+    },
+    "No bird by that name": {
+      "Translated": null
+    },
+    "Pick a bird from the list.": {
+      "Translated": null
+    },
+    "Guess {n} of {limit}": {
+      "Translated": null
+    },
+    "Type any Wingspan bird to start. Seven tiles show how close it is to today's bird.": {
+      "Translated": null
+    },
+    "Your guesses": {
+      "Translated": null
+    },
+    "A new day, a new bird.": {
+      "Translated": null
+    },
+    "Habitat": {
+      "Translated": null
+    },
+    "Food": {
+      "Translated": null
+    },
+    "Nest": {
+      "Translated": null
+    },
+    "Wingspan": {
+      "Translated": null
+    },
+    "Points": {
+      "Translated": null
+    },
+    "Eggs": {
+      "Translated": null
+    },
+    "Power": {
+      "Translated": null
+    },
+    "forest": {
+      "Translated": null
+    },
+    "grassland": {
+      "Translated": null
+    },
+    "wetland": {
+      "Translated": null
+    },
+    "invertebrate": {
+      "Translated": null
+    },
+    "seed": {
+      "Translated": null
+    },
+    "fish": {
+      "Translated": null
+    },
+    "fruit": {
+      "Translated": null
+    },
+    "rodent": {
+      "Translated": null
+    },
+    "nectar": {
+      "Translated": null
+    },
+    "any food": {
+      "Translated": null
+    },
+    "no food": {
+      "Translated": null
+    },
+    "bowl": {
+      "Translated": null
+    },
+    "cavity": {
+      "Translated": null
+    },
+    "ground": {
+      "Translated": null
+    },
+    "platform": {
+      "Translated": null
+    },
+    "star": {
+      "Translated": null
+    },
+    "no nest": {
+      "Translated": null
+    },
+    "brown": {
+      "Translated": null
+    },
+    "white": {
+      "Translated": null
+    },
+    "pink": {
+      "Translated": null
+    },
+    "teal": {
+      "Translated": null
+    },
+    "yellow": {
+      "Translated": null
+    },
+    "no power": {
+      "Translated": null
+    },
+    "{n} cm": {
+      "Translated": null
+    },
+    "flightless": {
+      "Translated": null
+    },
+    "A match.": {
+      "Translated": null
+    },
+    "Partly: some in common.": {
+      "Translated": null
+    },
+    "No match.": {
+      "Translated": null
+    },
+    "Close. The answer's is larger.": {
+      "Translated": null
+    },
+    "Close. The answer's is smaller.": {
+      "Translated": null
+    },
+    "The answer's is larger.": {
+      "Translated": null
+    },
+    "The answer's is smaller.": {
+      "Translated": null
+    },
+    "Close. The answer has more.": {
+      "Translated": null
+    },
+    "Close. The answer has fewer.": {
+      "Translated": null
+    },
+    "The answer has more.": {
+      "Translated": null
+    },
+    "The answer has fewer.": {
+      "Translated": null
+    },
+    "Guess {n}": {
+      "Translated": null
+    },
+    "{n} guesses left.": {
+      "Translated": null
+    },
+    "One guess left.": {
+      "Translated": null
+    },
+    "Same clues, another bird": {
+      "Translated": null
+    },
+    "Today's bird": {
+      "Translated": null
+    },
+    "What the tiles say": {
+      "Translated": null
+    },
+    "the same as today's bird": {
+      "Translated": null
+    },
+    "some habitats or foods in common": {
+      "Translated": null
+    },
+    "close: the answer's number is a little larger or smaller": {
+      "Translated": null
+    },
+    "the answer's number is larger or smaller": {
+      "Translated": null
+    },
+    "no match": {
+      "Translated": null
+    },
+    "Hints": {
+      "Translated": null
+    },
+    "You can ask for a hint after {n} guesses.": {
+      "Translated": null
+    },
+    "Show a hint": {
+      "Translated": null
+    },
+    "Today's bird is from: {set}": {
+      "Translated": null
+    },
+    "Its name begins with \u201c{letter}\u201d.": {
+      "Translated": null
+    },
+    "Base game": {
+      "Translated": null
+    },
+    "European expansion": {
+      "Translated": null
+    },
+    "Oceania expansion": {
+      "Translated": null
+    },
+    "Asia": {
+      "Translated": null
+    },
+    "Americas expansion": {
+      "Translated": null
+    },
+    "Give up": {
+      "Translated": null
+    },
+    "Give up and see the bird?": {
+      "Translated": null
+    },
+    "Yes, show it": {
+      "Translated": null
+    },
+    "Keep guessing": {
+      "Translated": null
+    },
+    "Solved in {n}!": {
+      "Translated": null
+    },
+    "Out of guesses": {
+      "Translated": null
+    },
+    "Not this time": {
+      "Translated": null
+    },
+    "See the whole card": {
+      "Translated": null
+    },
+    "Share": {
+      "Translated": null
+    },
+    "What is shared: the squares, the number of the puzzle and the link. No names and no clues.": {
+      "Translated": null
+    },
+    "Shared.": {
+      "Translated": null
+    },
+    "Copied. Paste it wherever you like.": {
+      "Translated": null
+    },
+    "Could not copy. Select the text below and copy it.": {
+      "Translated": null
+    },
+    "The text to share": {
+      "Translated": null
+    },
+    "Next bird in {h} h {m} min": {
+      "Translated": null
+    },
+    "Picture of {name}": {
+      "Translated": null
+    },
+    "Played": {
+      "Translated": null
+    },
+    "Won": {
+      "Translated": null
+    },
+    "Streak": {
+      "Translated": null
+    },
+    "Best streak": {
+      "Translated": null
+    },
+    "Guesses per win": {
+      "Translated": null
+    },
+    "Your results and streak are kept in this browser, whatever you answered about cookies.": {
+      "Translated": null
+    },
+    "If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.": {
+      "Translated": null
+    },
+    "This browser does not let the page keep anything, so your results and streak last only until the page is closed.": {
+      "Translated": null
+    },
+    "Clear my results": {
+      "Translated": null
+    },
+    "Clear every result and the streak?": {
+      "Translated": null
+    },
+    "Yes, clear": {
+      "Translated": null
+    },
+    "Keep them": {
+      "Translated": null
+    },
+    "Cleared.": {
+      "Translated": null
+    },
+    "Guess the bird of the day in {limit} guesses. Type a name and pick the bird from the list.": {
+      "Translated": null
+    },
+    "Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.": {
+      "Translated": null
+    },
+    "Close is within 10 cm, 1 point or 1 egg. You can ask for a hint after {a} guesses and for another after {b}.": {
+      "Translated": null
+    },
+    "Everyone gets the same bird, and a new one arrives at your midnight. It is from the base game or an expansion: promo-pack birds can be guessed but are never the answer.": {
+      "Translated": null
+    },
+    "Two birds share every clue. A guess that matches on everything and is not today's bird says so.": {
+      "Translated": null
+    },
+    "Start guessing": {
+      "Translated": null
+    },
+    "Filter understood": {
+      "Translated": null
+    },
+    "Remove": {
+      "Translated": null
+    },
+    "Searched for": {
+      "Translated": null
+    },
+    "Searched for any of": {
+      "Translated": null
+    },
+    "Not used": {
+      "Translated": null
+    },
+    "Forest": {
+      "Translated": null
+    },
+    "Grassland": {
+      "Translated": null
+    },
+    "Wetland": {
+      "Translated": null
+    },
+    "eats": {
+      "Translated": null
+    },
+    "no": {
+      "Translated": null
+    },
+    "not": {
+      "Translated": null
+    },
+    "only": {
+      "Translated": null
+    },
+    "wild food": {
+      "Translated": null
+    },
+    "platform nest": {
+      "Translated": null
+    },
+    "cavity nest": {
+      "Translated": null
+    },
+    "bowl nest": {
+      "Translated": null
+    },
+    "ground nest": {
+      "Translated": null
+    },
+    "star nest": {
+      "Translated": null
+    },
+    "brown power": {
+      "Translated": null
+    },
+    "pink power": {
+      "Translated": null
+    },
+    "white power": {
+      "Translated": null
+    },
+    "teal power": {
+      "Translated": null
+    },
+    "yellow power": {
+      "Translated": null
+    },
+    "predator": {
+      "Translated": null
+    },
+    "flocking": {
+      "Translated": null
+    },
+    "hummingbirds": {
+      "Translated": null
+    },
+    "beak facing left": {
+      "Translated": null
+    },
+    "beak facing right": {
+      "Translated": null
+    },
+    "points": {
+      "Translated": null
+    },
+    "eggs": {
+      "Translated": null
+    },
+    "food cost": {
+      "Translated": null
     }
   },
   "parameters": {

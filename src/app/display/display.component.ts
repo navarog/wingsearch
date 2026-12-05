@@ -1,4 +1,5 @@
-import { Component, OnInit, inject } from '@angular/core'
+import { Component, DestroyRef, OnInit, inject } from '@angular/core'
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import {
   BirdCard, BonusCard, RulingCard, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
@@ -32,6 +33,7 @@ export class DisplayComponent implements OnInit {
   private router = inject(Router)
   private route = inject(ActivatedRoute)
   private title = inject(Title)
+  private destroyRef = inject(DestroyRef)
 
   cards$: Observable<(BirdCard | BonusCard | RulingCard)[]>
   selectedCard$: Observable<BirdCard | BonusCard>
@@ -66,7 +68,10 @@ export class DisplayComponent implements OnInit {
     // through a reload or a Back from another site. Set on NavigationEnd, once the entry is current.
     // The rules question page pins the page behind its dialog in the same way, so its entry is
     // 'manual' too.
-    this.router.events.pipe(filter(event => event instanceof NavigationEnd)).subscribe((event: NavigationEnd) => {
+    // Both subscriptions end with the component: the list is taken off the page while the daily
+    // puzzle is shown (AppComponent) and drawn anew afterwards, and a list that is gone must not go
+    // on opening dialogs.
+    this.router.events.pipe(filter(event => event instanceof NavigationEnd), takeUntilDestroyed()).subscribe((event: NavigationEnd) => {
       const url = event.urlAfterRedirects
       const onCard = url.startsWith('/card/')
       if ('scrollRestoration' in history)
@@ -76,7 +81,7 @@ export class DisplayComponent implements OnInit {
   }
 
   ngOnInit(): void {
-    this.selectedCard$.subscribe(card => {
+    this.selectedCard$.pipe(takeUntilDestroyed(this.destroyRef)).subscribe(card => {
       this.restoreHomeTitle(card)
       if (!card) {
         this.dialog.closeAll()
@@ -122,7 +127,8 @@ export class DisplayComponent implements OnInit {
 
   // A card's dialog was closed. By the person, the address still names the card, and closing is
   // leaving it. By `closeAll()` above, the address has already moved off the card (Back), and going
-  // anywhere from here would undo that: Back to a rules question used to end on the list.
+  // anywhere from here would undo that: Back to a rules question used to end on the list, and Back
+  // to the daily puzzle that linked to the card would.
   private leaveCard() {
     if (this.selectedCardType !== null) this.router.navigateByUrl(this.returnUrl)
   }
@@ -164,7 +170,9 @@ export class DisplayComponent implements OnInit {
     const pages = [this.BIRD_DIALOG_ID, this.HUMMINGBIRD_DIALOG_ID]
     this.holdListWidth()
     this.dialog.open(BirdCardDetailComponent, {
-      data: { card },
+      // The page is told whether it was opened from a rules question: the way back in its bar then
+      // reads "Back to the question" and closes the page as Close does.
+      data: { card, fromQuestion: isRulingsUrl(this.returnUrl) },
       panelClass: ['card-detail-panel', 'card-page-panel'],
       backdropClass: 'card-page-backdrop',
       closeOnNavigation: false,
@@ -179,8 +187,9 @@ export class DisplayComponent implements OnInit {
         this.releaseListWidth()
       if (![...pages, this.BONUS_DIALOG_ID].every(other => other === id || !this.dialog.getDialogById(other)))
         return
-      // "All cards" in the page's bar leads to the list, as it says, also from a card that was opened
-      // from a rules question. Closed in any other way, the card goes back to where it was opened.
+      // "All cards" in the page's bar leads to the list, as it says. Closed in any other way, the card
+      // goes back to where it was opened from. On a card that was opened from a rules question the
+      // bar has no "All cards": its way back names the question and closes the page the other way.
       if (how === TO_THE_LIST) this.router.navigateByUrl('/')
       else this.leaveCard()
     })

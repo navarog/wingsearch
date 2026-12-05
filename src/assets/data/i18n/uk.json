@@ -4334,11 +4334,11 @@
     "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
       "Translated": "\u0417\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u043d\u044f \u043f\u0442\u0430\u0445\u0456\u0432 \u2014 \u0456\u043b\u044e\u0441\u0442\u0440\u0430\u0446\u0456\u0457 \u0437\u0456 \u0441\u0442\u0430\u0440\u0438\u0445 \u043a\u043d\u0438\u0436\u043e\u043a \u043f\u0440\u043e \u043f\u0442\u0430\u0445\u0456\u0432, \u0443\u0441\u0456 \u0432\u043e\u043d\u0438 \u0454 \u0441\u0443\u0441\u043f\u0456\u043b\u044c\u043d\u0438\u043c \u043d\u0430\u0434\u0431\u0430\u043d\u043d\u044f\u043c. \u041a\u043e\u0436\u043d\u0443 \u0432\u0438\u0440\u0456\u0437\u0430\u043d\u043e \u0437\u0456 \u0441\u043a\u0430\u043d\u0430 \u043f\u0456\u0434 \u0440\u043e\u0437\u043c\u0456\u0440 \u043a\u0430\u0440\u0442\u043a\u0438, \u0432 \u0456\u043d\u0448\u043e\u043c\u0443 \u0432\u043e\u043d\u0430 \u043f\u043e\u043a\u0430\u0437\u0430\u043d\u0430 \u0442\u0430\u043a\u043e\u044e, \u044f\u043a\u043e\u044e \u0431\u0443\u043b\u0430 \u043d\u0430\u043c\u0430\u043b\u044c\u043e\u0432\u0430\u043d\u0430."
     },
-    "The scans are files of Wikimedia Commons. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 December 2026 by a program that tells the server which project is asking.": {
-      "Translated": "\u0421\u043a\u0430\u043d\u0438 \u2014 \u0446\u0435 \u0444\u0430\u0439\u043b\u0438 \u0437 Wikimedia Commons. \u042f\u043a\u0449\u043e \u043d\u0430 \u0441\u0442\u043e\u0440\u0456\u043d\u0446\u0456 \u0444\u0430\u0439\u043b\u0443 \u043d\u0430\u0437\u0432\u0430\u043d\u043e \u0431\u0456\u0431\u043b\u0456\u043e\u0442\u0435\u043a\u0443, \u043c\u0443\u0437\u0435\u0439 \u0447\u0438 \u0456\u043d\u0448\u0443 \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u0443, \u0432\u0456\u0434 \u044f\u043a\u043e\u0457 \u043f\u043e\u0445\u043e\u0434\u0438\u0442\u044c \u0441\u043a\u0430\u043d, \u0457\u0457 \u043d\u0430\u0437\u0432\u0430\u043d\u043e \u0439 \u0442\u0443\u0442. \u0423 \u0440\u0435\u043f\u043e\u0437\u0438\u0442\u043e\u0440\u0456\u0457 \u0441\u0430\u0439\u0442\u0443 \u0437\u0430\u043f\u0438\u0441\u0430\u043d\u043e \u0430\u0434\u0440\u0435\u0441\u0443 \u0439 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c\u043d\u0443 \u0441\u0443\u043c\u0443 \u043a\u043e\u0436\u043d\u043e\u0433\u043e \u0444\u0430\u0439\u043b\u0443 \u2014 \u0442\u0430\u043a\u043e\u0433\u043e, \u044f\u043a\u0438\u043c \u0439\u043e\u0433\u043e \u0437\u0430\u0432\u0430\u043d\u0442\u0430\u0436\u0435\u043d\u043e 4 \u0433\u0440\u0443\u0434\u043d\u044f 2026 \u0440\u043e\u043a\u0443 \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043e\u044e, \u0449\u043e \u043f\u043e\u0432\u0456\u0434\u043e\u043c\u043b\u044f\u0454 \u0441\u0435\u0440\u0432\u0435\u0440\u0443, \u044f\u043a\u0438\u0439 \u043f\u0440\u043e\u0454\u043a\u0442 \u0439\u043e\u0433\u043e \u0437\u0430\u043f\u0438\u0442\u0443\u0454."
+    "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
+      "Translated": "\u0421\u043a\u0430\u043d\u0438 \u2014 \u0446\u0435 \u0444\u0430\u0439\u043b\u0438 \u0437 Wikimedia Commons \u0430\u0431\u043e \u0441\u0442\u043e\u0440\u0456\u043d\u043a\u0438 \u043a\u043d\u0438\u0436\u043e\u043a \u0437 Internet Archive. \u042f\u043a\u0449\u043e \u043d\u0430 \u0441\u0442\u043e\u0440\u0456\u043d\u0446\u0456 \u0444\u0430\u0439\u043b\u0443 \u043d\u0430\u0437\u0432\u0430\u043d\u043e \u0431\u0456\u0431\u043b\u0456\u043e\u0442\u0435\u043a\u0443, \u043c\u0443\u0437\u0435\u0439 \u0447\u0438 \u0456\u043d\u0448\u0443 \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u0443, \u0432\u0456\u0434 \u044f\u043a\u043e\u0457 \u043f\u043e\u0445\u043e\u0434\u0438\u0442\u044c \u0441\u043a\u0430\u043d, \u0457\u0457 \u043d\u0430\u0437\u0432\u0430\u043d\u043e \u0439 \u0442\u0443\u0442; \u0434\u043b\u044f \u043a\u043d\u0438\u0436\u043a\u0438 \u0437 Internet Archive \u0446\u0435 \u0431\u0456\u0431\u043b\u0456\u043e\u0442\u0435\u043a\u0430, \u044f\u043a\u0443 \u0437\u0430\u043f\u0438\u0441 \u043a\u043d\u0438\u0436\u043a\u0438 \u0442\u0430\u043c \u043d\u0430\u0437\u0438\u0432\u0430\u0454 \u0442\u0456\u0454\u044e, \u0449\u043e \u043d\u0430\u0434\u0430\u043b\u0430 \u0441\u043a\u0430\u043d. \u0423 \u0440\u0435\u043f\u043e\u0437\u0438\u0442\u043e\u0440\u0456\u0457 \u0441\u0430\u0439\u0442\u0443 \u0437\u0430\u043f\u0438\u0441\u0430\u043d\u043e \u0430\u0434\u0440\u0435\u0441\u0443 \u0439 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c\u043d\u0443 \u0441\u0443\u043c\u0443 \u043a\u043e\u0436\u043d\u043e\u0433\u043e \u0444\u0430\u0439\u043b\u0443 \u2014 \u0442\u0430\u043a\u043e\u0433\u043e, \u044f\u043a\u0438\u043c \u0439\u043e\u0433\u043e \u0437\u0430\u0432\u0430\u043d\u0442\u0430\u0436\u0435\u043d\u043e 4 \u0430\u0431\u043e 5 \u0433\u0440\u0443\u0434\u043d\u044f 2026 \u0440\u043e\u043a\u0443 \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043e\u044e, \u0449\u043e \u043d\u0430\u0437\u0438\u0432\u0430\u0454 \u0441\u0435\u0431\u0435 \u0441\u0435\u0440\u0432\u0435\u0440\u0443."
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a copyright notice, where its page states a licence that this site cannot credit yet, or where its page says that the plate shows another bird.": {
-      "Translated": "\u0406\u043b\u044e\u0441\u0442\u0440\u0430\u0446\u0456\u044e \u043d\u0435 \u043f\u043e\u043a\u0430\u0437\u0430\u043d\u043e, \u0456 \u043f\u0442\u0430\u0445 \u043b\u0438\u0448\u0430\u0454\u0442\u044c\u0441\u044f \u0456\u0437 \u0441\u0438\u043b\u0443\u0435\u0442\u043e\u043c, \u044f\u043a\u0449\u043e \u0444\u0430\u0439\u043b \u0437\u043c\u0456\u043d\u0435\u043d\u043e \u043f\u0456\u0441\u043b\u044f \u0441\u043a\u0430\u043d\u0443\u0432\u0430\u043d\u043d\u044f, \u044f\u043a\u0449\u043e \u0443 \u0444\u0430\u0439\u043b\u0456 \u0454 \u043f\u043e\u0437\u043d\u0430\u0447\u043a\u0430 \u043f\u0440\u043e \u0430\u0432\u0442\u043e\u0440\u0441\u044c\u043a\u0435 \u043f\u0440\u0430\u0432\u043e, \u044f\u043a\u0449\u043e \u043d\u0430 \u0439\u043e\u0433\u043e \u0441\u0442\u043e\u0440\u0456\u043d\u0446\u0456 \u0437\u0430\u0437\u043d\u0430\u0447\u0435\u043d\u043e \u043b\u0456\u0446\u0435\u043d\u0437\u0456\u044e, \u044f\u043a\u0443 \u0446\u0435\u0439 \u0441\u0430\u0439\u0442 \u043f\u043e\u043a\u0438 \u043d\u0435 \u043c\u043e\u0436\u0435 \u043d\u0430\u043b\u0435\u0436\u043d\u043e \u0432\u043a\u0430\u0437\u0430\u0442\u0438, \u0430\u0431\u043e \u044f\u043a\u0449\u043e \u043d\u0430 \u0439\u043e\u0433\u043e \u0441\u0442\u043e\u0440\u0456\u043d\u0446\u0456 \u0441\u043a\u0430\u0437\u0430\u043d\u043e, \u0449\u043e \u043d\u0430 \u0456\u043b\u044e\u0441\u0442\u0440\u0430\u0446\u0456\u0457 \u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u043e \u0456\u043d\u0448\u043e\u0433\u043e \u043f\u0442\u0430\u0445\u0430."
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.": {
+      "Translated": "\u0406\u043b\u044e\u0441\u0442\u0440\u0430\u0446\u0456\u044e \u043d\u0435 \u043f\u043e\u043a\u0430\u0437\u0430\u043d\u043e, \u0456 \u043f\u0442\u0430\u0445 \u043b\u0438\u0448\u0430\u0454\u0442\u044c\u0441\u044f \u0456\u0437 \u0441\u0438\u043b\u0443\u0435\u0442\u043e\u043c, \u044f\u043a\u0449\u043e \u0444\u0430\u0439\u043b \u0437\u043c\u0456\u043d\u0435\u043d\u043e \u043f\u0456\u0441\u043b\u044f \u0441\u043a\u0430\u043d\u0443\u0432\u0430\u043d\u043d\u044f, \u044f\u043a\u0449\u043e \u0443 \u0444\u0430\u0439\u043b\u0456 \u0454 \u043d\u0435\u0449\u043e\u0434\u0430\u0432\u043d\u044f \u043f\u043e\u0437\u043d\u0430\u0447\u043a\u0430 \u043f\u0440\u043e \u0430\u0432\u0442\u043e\u0440\u0441\u044c\u043a\u0435 \u043f\u0440\u0430\u0432\u043e, \u044f\u043a\u0449\u043e \u043d\u0430 \u0439\u043e\u0433\u043e \u0441\u0442\u043e\u0440\u0456\u043d\u0446\u0456 \u0437\u0430\u0437\u043d\u0430\u0447\u0435\u043d\u043e \u043b\u0456\u0446\u0435\u043d\u0437\u0456\u044e, \u044f\u043a\u0443 \u0446\u0435\u0439 \u0441\u0430\u0439\u0442 \u043f\u043e\u043a\u0438 \u043d\u0435 \u043c\u043e\u0436\u0435 \u043d\u0430\u043b\u0435\u0436\u043d\u043e \u0432\u043a\u0430\u0437\u0430\u0442\u0438, \u044f\u043a\u0449\u043e \u043d\u0430 \u0439\u043e\u0433\u043e \u0441\u0442\u043e\u0440\u0456\u043d\u0446\u0456 \u0441\u043a\u0430\u0437\u0430\u043d\u043e, \u0449\u043e \u043d\u0430 \u0456\u043b\u044e\u0441\u0442\u0440\u0430\u0446\u0456\u0457 \u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u043e \u0456\u043d\u0448\u043e\u0433\u043e \u043f\u0442\u0430\u0445\u0430, \u0430\u0431\u043e \u044f\u043a\u0449\u043e \u043f\u0456\u0434 \u0447\u0430\u0441 \u0432\u0438\u0440\u0456\u0437\u0430\u043d\u043d\u044f \u043f\u0456\u0434 \u0440\u043e\u0437\u043c\u0456\u0440 \u043a\u0430\u0440\u0442\u043a\u0438 \u0441\u0432\u0456\u0442\u043b\u0438\u0439 \u043f\u0442\u0430\u0445 \u0437\u043d\u0438\u043a\u0430\u0454 \u0440\u0430\u0437\u043e\u043c \u0456\u0437 \u043f\u0430\u043f\u0435\u0440\u043e\u043c. \u0406\u043b\u044e\u0441\u0442\u0440\u0430\u0446\u0456\u0457 \u0437 \u043a\u043d\u0438\u0436\u043e\u043a \u0437 Internet Archive, \u0434\u0435 \u043f\u0442\u0430\u0445\u0430 \u043d\u0430\u043c\u0430\u043b\u044c\u043e\u0432\u0430\u043d\u043e \u0441\u0435\u0440\u0435\u0434 \u043a\u0440\u0430\u0454\u0432\u0438\u0434\u0443, \u043f\u043e\u043a\u0438 \u0449\u043e \u043d\u0435 \u043f\u043e\u043a\u0430\u0437\u0430\u043d\u043e."
     },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "\u0421\u0443\u0441\u043f\u0456\u043b\u044c\u043d\u0435 \u043d\u0430\u0434\u0431\u0430\u043d\u043d\u044f: \u0432\u0456\u0434 \u0441\u043c\u0435\u0440\u0442\u0456 \u0430\u0432\u0442\u043e\u0440\u0430 \u043c\u0438\u043d\u0443\u043b\u043e \u043f\u043e\u043d\u0430\u0434 100 \u0440\u043e\u043a\u0456\u0432"
@@ -4351,6 +4351,465 @@
     },
     "Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago": {
       "Translated": "\u0421\u0443\u0441\u043f\u0456\u043b\u044c\u043d\u0435 \u043d\u0430\u0434\u0431\u0430\u043d\u043d\u044f: \u043e\u043f\u0443\u0431\u043b\u0456\u043a\u043e\u0432\u0430\u043d\u043e \u043f\u043e\u043d\u0430\u0434 140 \u0440\u043e\u043a\u0456\u0432 \u0442\u043e\u043c\u0443, \u0456 \u0437\u0430 \u0434\u0430\u043d\u0438\u043c\u0438 \u0434\u0436\u0435\u0440\u0435\u043b\u0430 \u0432\u0456\u0434 \u0441\u043c\u0435\u0440\u0442\u0456 \u0430\u0432\u0442\u043e\u0440\u0430 \u043c\u0438\u043d\u0443\u043b\u043e \u043f\u043e\u043d\u0430\u0434 70 \u0440\u043e\u043a\u0456\u0432"
+    },
+    "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": {
+      "Translated": "\u0421\u0443\u0441\u043f\u0456\u043b\u044c\u043d\u0435 \u043d\u0430\u0434\u0431\u0430\u043d\u043d\u044f: \u043d\u0430\u0434\u0440\u0443\u043a\u043e\u0432\u0430\u043d\u043e \u043d\u0435 \u043f\u0456\u0437\u043d\u0456\u0448\u0435 1849 \u0440\u043e\u043a\u0443, \u0442\u043e\u0436 \u0430\u0432\u0442\u043e\u0440 \u043d\u0435 \u043c\u0456\u0433 \u043f\u043e\u043c\u0435\u0440\u0442\u0438 \u043f\u0456\u0441\u043b\u044f 1955 \u0440\u043e\u043a\u0443, \u0442\u043e\u0431\u0442\u043e \u0432\u0456\u0434 \u0439\u043e\u0433\u043e \u0441\u043c\u0435\u0440\u0442\u0456 \u043c\u0438\u043d\u0443\u043b\u043e \u043f\u043e\u043d\u0430\u0434 70 \u0440\u043e\u043a\u0456\u0432"
+    },
+    "The source states no rights in its record of the book.": {
+      "Translated": "\u0414\u0436\u0435\u0440\u0435\u043b\u043e \u043d\u0435 \u0437\u0430\u0437\u043d\u0430\u0447\u0430\u0454 \u0436\u043e\u0434\u043d\u0438\u0445 \u043f\u0440\u0430\u0432 \u0443 \u0441\u0432\u043e\u0454\u043c\u0443 \u0437\u0430\u043f\u0438\u0441\u0456 \u043f\u0440\u043e \u043a\u043d\u0438\u0436\u043a\u0443."
+    },
+    "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": {
+      "Translated": "\u0414\u0436\u0435\u0440\u0435\u043b\u043e \u0437\u0430\u0437\u043d\u0430\u0447\u0430\u0454 \u0443 \u0441\u0432\u043e\u0454\u043c\u0443 \u0437\u0430\u043f\u0438\u0441\u0456 \u043f\u0440\u043e \u043a\u043d\u0438\u0436\u043a\u0443 \u0430\u0432\u0442\u043e\u0440\u0441\u044c\u043a\u0435 \u043f\u0440\u0430\u0432\u043e {year} \u0440\u043e\u043a\u0443 \u0456 \u0431\u0456\u043b\u044c\u0448\u0435 \u043d\u0456\u0447\u043e\u0433\u043e \u043f\u0440\u043e \u043f\u0440\u0430\u0432\u0430."
+    },
+    "{artist} died in {year}.": {
+      "Translated": "{artist}: \u0440\u0456\u043a \u0441\u043c\u0435\u0440\u0442\u0456 \u2014 {year}."
+    },
+    "Guess today's bird": {
+      "Translated": null
+    },
+    "Play": {
+      "Translated": null
+    },
+    "The puzzle could not be loaded.": {
+      "Translated": null
+    },
+    "Try again": {
+      "Translated": null
+    },
+    "No. {n}": {
+      "Translated": null
+    },
+    "How to play": {
+      "Translated": null
+    },
+    "How to play {name}": {
+      "Translated": null
+    },
+    "Your results": {
+      "Translated": null
+    },
+    "Results": {
+      "Translated": null
+    },
+    "Close": {
+      "Translated": null
+    },
+    "Name a bird": {
+      "Translated": null
+    },
+    "Type a bird's name": {
+      "Translated": null
+    },
+    "Guess": {
+      "Translated": null
+    },
+    "No bird by that name": {
+      "Translated": null
+    },
+    "Pick a bird from the list.": {
+      "Translated": null
+    },
+    "Guess {n} of {limit}": {
+      "Translated": null
+    },
+    "Type any Wingspan bird to start. Seven tiles show how close it is to today's bird.": {
+      "Translated": null
+    },
+    "Your guesses": {
+      "Translated": null
+    },
+    "A new day, a new bird.": {
+      "Translated": null
+    },
+    "Habitat": {
+      "Translated": null
+    },
+    "Food": {
+      "Translated": null
+    },
+    "Nest": {
+      "Translated": null
+    },
+    "Wingspan": {
+      "Translated": null
+    },
+    "Points": {
+      "Translated": null
+    },
+    "Eggs": {
+      "Translated": null
+    },
+    "Power": {
+      "Translated": null
+    },
+    "forest": {
+      "Translated": null
+    },
+    "grassland": {
+      "Translated": null
+    },
+    "wetland": {
+      "Translated": null
+    },
+    "invertebrate": {
+      "Translated": null
+    },
+    "seed": {
+      "Translated": null
+    },
+    "fish": {
+      "Translated": null
+    },
+    "fruit": {
+      "Translated": null
+    },
+    "rodent": {
+      "Translated": null
+    },
+    "nectar": {
+      "Translated": null
+    },
+    "any food": {
+      "Translated": null
+    },
+    "no food": {
+      "Translated": null
+    },
+    "bowl": {
+      "Translated": null
+    },
+    "cavity": {
+      "Translated": null
+    },
+    "ground": {
+      "Translated": null
+    },
+    "platform": {
+      "Translated": null
+    },
+    "star": {
+      "Translated": null
+    },
+    "no nest": {
+      "Translated": null
+    },
+    "brown": {
+      "Translated": null
+    },
+    "white": {
+      "Translated": null
+    },
+    "pink": {
+      "Translated": null
+    },
+    "teal": {
+      "Translated": null
+    },
+    "yellow": {
+      "Translated": null
+    },
+    "no power": {
+      "Translated": null
+    },
+    "{n} cm": {
+      "Translated": null
+    },
+    "flightless": {
+      "Translated": null
+    },
+    "A match.": {
+      "Translated": null
+    },
+    "Partly: some in common.": {
+      "Translated": null
+    },
+    "No match.": {
+      "Translated": null
+    },
+    "Close. The answer's is larger.": {
+      "Translated": null
+    },
+    "Close. The answer's is smaller.": {
+      "Translated": null
+    },
+    "The answer's is larger.": {
+      "Translated": null
+    },
+    "The answer's is smaller.": {
+      "Translated": null
+    },
+    "Close. The answer has more.": {
+      "Translated": null
+    },
+    "Close. The answer has fewer.": {
+      "Translated": null
+    },
+    "The answer has more.": {
+      "Translated": null
+    },
+    "The answer has fewer.": {
+      "Translated": null
+    },
+    "Guess {n}": {
+      "Translated": null
+    },
+    "{n} guesses left.": {
+      "Translated": null
+    },
+    "One guess left.": {
+      "Translated": null
+    },
+    "Same clues, another bird": {
+      "Translated": null
+    },
+    "Today's bird": {
+      "Translated": null
+    },
+    "What the tiles say": {
+      "Translated": null
+    },
+    "the same as today's bird": {
+      "Translated": null
+    },
+    "some habitats or foods in common": {
+      "Translated": null
+    },
+    "close: the answer's number is a little larger or smaller": {
+      "Translated": null
+    },
+    "the answer's number is larger or smaller": {
+      "Translated": null
+    },
+    "no match": {
+      "Translated": null
+    },
+    "Hints": {
+      "Translated": null
+    },
+    "You can ask for a hint after {n} guesses.": {
+      "Translated": null
+    },
+    "Show a hint": {
+      "Translated": null
+    },
+    "Today's bird is from: {set}": {
+      "Translated": null
+    },
+    "Its name begins with \u201c{letter}\u201d.": {
+      "Translated": null
+    },
+    "Base game": {
+      "Translated": null
+    },
+    "European expansion": {
+      "Translated": null
+    },
+    "Oceania expansion": {
+      "Translated": null
+    },
+    "Asia": {
+      "Translated": null
+    },
+    "Americas expansion": {
+      "Translated": null
+    },
+    "Give up": {
+      "Translated": null
+    },
+    "Give up and see the bird?": {
+      "Translated": null
+    },
+    "Yes, show it": {
+      "Translated": null
+    },
+    "Keep guessing": {
+      "Translated": null
+    },
+    "Solved in {n}!": {
+      "Translated": null
+    },
+    "Out of guesses": {
+      "Translated": null
+    },
+    "Not this time": {
+      "Translated": null
+    },
+    "See the whole card": {
+      "Translated": null
+    },
+    "Share": {
+      "Translated": null
+    },
+    "What is shared: the squares, the number of the puzzle and the link. No names and no clues.": {
+      "Translated": null
+    },
+    "Shared.": {
+      "Translated": null
+    },
+    "Copied. Paste it wherever you like.": {
+      "Translated": null
+    },
+    "Could not copy. Select the text below and copy it.": {
+      "Translated": null
+    },
+    "The text to share": {
+      "Translated": null
+    },
+    "Next bird in {h} h {m} min": {
+      "Translated": null
+    },
+    "Picture of {name}": {
+      "Translated": null
+    },
+    "Played": {
+      "Translated": null
+    },
+    "Won": {
+      "Translated": null
+    },
+    "Streak": {
+      "Translated": null
+    },
+    "Best streak": {
+      "Translated": null
+    },
+    "Guesses per win": {
+      "Translated": null
+    },
+    "Your results and streak are kept in this browser, whatever you answered about cookies.": {
+      "Translated": null
+    },
+    "If you accepted cookies, Google Analytics counts that you opened the day's puzzle, the number of each guess, and whether you solved it, gave up or shared it. It is never sent a bird's name or anything you typed.": {
+      "Translated": null
+    },
+    "This browser does not let the page keep anything, so your results and streak last only until the page is closed.": {
+      "Translated": null
+    },
+    "Clear my results": {
+      "Translated": null
+    },
+    "Clear every result and the streak?": {
+      "Translated": null
+    },
+    "Yes, clear": {
+      "Translated": null
+    },
+    "Keep them": {
+      "Translated": null
+    },
+    "Cleared.": {
+      "Translated": null
+    },
+    "Guess the bird of the day in {limit} guesses. Type a name and pick the bird from the list.": {
+      "Translated": null
+    },
+    "Each guess gets seven tiles that compare it with today's bird: habitat, food, nest, wingspan, points, eggs and power colour.": {
+      "Translated": null
+    },
+    "Close is within 10 cm, 1 point or 1 egg. You can ask for a hint after {a} guesses and for another after {b}.": {
+      "Translated": null
+    },
+    "Everyone gets the same bird, and a new one arrives at your midnight. It is from the base game or an expansion: promo-pack birds can be guessed but are never the answer.": {
+      "Translated": null
+    },
+    "Two birds share every clue. A guess that matches on everything and is not today's bird says so.": {
+      "Translated": null
+    },
+    "Start guessing": {
+      "Translated": null
+    },
+    "Filter understood": {
+      "Translated": null
+    },
+    "Remove": {
+      "Translated": null
+    },
+    "Searched for": {
+      "Translated": null
+    },
+    "Searched for any of": {
+      "Translated": null
+    },
+    "Not used": {
+      "Translated": null
+    },
+    "Forest": {
+      "Translated": null
+    },
+    "Grassland": {
+      "Translated": null
+    },
+    "Wetland": {
+      "Translated": null
+    },
+    "eats": {
+      "Translated": null
+    },
+    "no": {
+      "Translated": null
+    },
+    "not": {
+      "Translated": null
+    },
+    "only": {
+      "Translated": null
+    },
+    "wild food": {
+      "Translated": null
+    },
+    "platform nest": {
+      "Translated": null
+    },
+    "cavity nest": {
+      "Translated": null
+    },
+    "bowl nest": {
+      "Translated": null
+    },
+    "ground nest": {
+      "Translated": null
+    },
+    "star nest": {
+      "Translated": null
+    },
+    "brown power": {
+      "Translated": null
+    },
+    "pink power": {
+      "Translated": null
+    },
+    "white power": {
+      "Translated": null
+    },
+    "teal power": {
+      "Translated": null
+    },
+    "yellow power": {
+      "Translated": null
+    },
+    "predator": {
+      "Translated": null
+    },
+    "flocking": {
+      "Translated": null
+    },
+    "hummingbirds": {
+      "Translated": null
+    },
+    "beak facing left": {
+      "Translated": null
+    },
+    "beak facing right": {
+      "Translated": null
+    },
+    "points": {
+      "Translated": null
+    },
+    "eggs": {
+      "Translated": null
+    },
+    "food cost": {
+      "Translated": null
     }
   },
   "parameters": {

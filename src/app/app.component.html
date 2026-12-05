@@ -1,14 +1,42 @@
-<app-search></app-search>
+@if (onDaily()) {
+  <!-- Birdle, the daily puzzle (src/app/daily). Its code is fetched when the page is opened, so until it
+  arrives there is nothing to draw but the room for it. The cookie question is handed to the page,
+  which puts it beside the board: a visitor who opens the puzzle from a shared link never sees the list. -->
+  @if (dailyPage(); as page) {
+    <ng-container *ngComponentOutlet="page; inputs: { question: displayConsent && !consentFloating ? question : null }" />
+  } @else {
+    <div class="daily-wait" role="status">
+      @if (dailyFailed()) {
+        {{ t(dailyWords.failed) }}
+        <button type="button" (click)="loadDaily()">{{ t(dailyWords.retry) }}</button>
+      }
+    </div>
+  }
+} @else {
+  <!-- In the page, not floating over it: a fixed bar lay over the bottom of the open filter panel,
+  and on a phone over most of its lower half, so taps meant for the controls there landed on it.
+  It is handed to the search form, which gives it its place under the panel: the form has a row of its
+  own there (how a sentence was read), and one layout holds the two apart. -->
+  <app-search [class.with-question]="displayConsent && !consentFloating">
+    @if (displayConsent && !consentFloating) {
+      <app-consent (consentChange)="onConsentChange()"></app-consent>
+    }
+  </app-search>
 
-<!-- In the page, not floating over it: a fixed bar lay over the bottom of the open filter panel,
-and on a phone over most of its lower half, so taps meant for the controls there landed on it. -->
-@if (displayConsent && !consentFloating) {
-  <app-consent (consentChange)="onConsentChange()"></app-consent>
+  <!-- The two links between the panel and the cards share a row where both fit; on a phone they are
+  two rows. The rules link is first: it opens and closes the rules question page's dialog and has to
+  hear of an address before the list does (see RulingFinderLinkComponent). -->
+  <div class="list-links">
+    <app-ruling-finder-link></app-ruling-finder-link>
+    <app-daily-link></app-daily-link>
+  </div>
+
+  <app-display></app-display>
 }
 
-<app-ruling-finder-link></app-ruling-finder-link>
-
-<app-display></app-display>
+<ng-template #question>
+  <app-consent (consentChange)="onConsentChange()"></app-consent>
+</ng-template>
 
 <footer>
   <div class="text-wrapper">

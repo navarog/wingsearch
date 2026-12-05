@@ -1,4 +1,5 @@
-<mat-expansion-panel (window:resize)="onResize()">
+<div class="search-area" [class.expanded]="panel.expanded">
+<mat-expansion-panel #panel (window:resize)="onResize()">
   <mat-expansion-panel-header collapsedHeight="84px" expandedHeight="84px">
     <mat-panel-title (keydown)="onKeyDown($event)">
       <mat-form-field appAnalyticsEvent="Main search" appearance="fill" (click)="$event.stopPropagation()">
@@ -465,3 +466,14 @@
     </div>
   </div>
 </mat-expansion-panel>
+<div class="below-panel">
+  <!-- How a search that found nothing was read as a sentence: a chip for each phrase that became a
+       filter. Outside the panel header, which is itself a button, and under it rather than in the filter
+       form, so that it is in view with the panel closed. -->
+  <app-understood [read]="understood | async" (removed)="readAsText($event.words, $event.index, $event.touch)"></app-understood>
+  <!-- The cookie question of a first visit (app.component.html). It is laid out here, with the row of
+       chips, so that the two can never share room: beside the row under the closed panel on a wide
+       screen, after it everywhere else. -->
+  <ng-content></ng-content>
+</div>
+</div>

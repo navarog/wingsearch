@@ -1,5 +1,6 @@
 import { Locator, Page } from '@playwright/test'
 import { test, expect, expectPath, searchBox, tiles, birdCount } from './fixtures'
+import { type Frame, watchThePage } from './page-watch'
 
 // The page of a bird or a hummingbird card. It is the card's dialog at the size of the window:
 // a bar that stays at the top, and under it a sheet with the card, its name and numbers, the
@@ -35,12 +36,16 @@ const WOODPECKER_TILES = [['point'], ['forest'], ['seed', 'seed', 'seed'], ['cav
 const symbols = (tile: Locator) => tile.evaluateAll(all =>
   all.map(el => Array.from(el.querySelectorAll('img')).map(img => img.alt).filter(Boolean)))
 
-/** The card's page is open and complete: the card is drawn, the fonts are in, the species links have arrived. */
+/**
+ * The card's page is open and complete: the card is drawn, the fonts are in, the species links have
+ * arrived, and the page shows what it holds (it holds that back until the symbols and the fonts are here).
+ */
 async function shown(page: Page, card: { id: number, name: string }) {
   await expectPath(page, `card/${card.id}`)
   await expect(dialog(page)).toHaveAccessibleName(card.name)
   await expect(sheet(page).locator('.card-content .title')).toHaveText(card.name)
   await expect(sheet(page).locator('.rail.links-pending')).toHaveCount(0)
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
 }
 
@@ -300,67 +305,235 @@ test('on a wide screen the related rulings stand open under their heading', asyn
 
 // ---- nothing jumps ----
 
-// Layout shifts as the browser itself reports them, from the first byte on: the pictures of the
-// card, the fonts, the species links (fetched when the first card is opened) and the bonus cards
-// all arrive after the page is first drawn. The links are held back here as a slow connection
-// holds them, so that the card is certainly drawn before they are known. The widths are the ones
-// where the card is narrowest (a phone 320px wide, a window just wider than a phone's layout) and
-// widest (600px), because the links' line is as wide as the card: on a narrow card it used to
-// break in two, and on a wide one a hummingbird's two links stood beside their title. The cards
-// are a bird with a long text beside the card, one with a short text (its bonus cards are next
-// under the links), a hummingbird card, and at the two usual sizes a bird that has no links.
+// A card's page is put together from files that arrive after it is first drawn: the symbols of the
+// card and of the tiles, the fonts, and the species links (fetched when the first card is opened).
+// They are held back here as a slow connection holds them, so that the page is certainly drawn
+// before they come: for the first card the symbols, for the second the fonts, for the others both,
+// until whatever is not held has arrived and the page has had frames to show itself in; and for
+// every card the links, until the page shows what it holds. The page is held to three things:
+//
+// - While a symbol or a font is on its way, nothing of what the sheet holds is drawn, nor the words
+//   of the way back in the bar. A symbol takes its room only when its file arrives and pushes what
+//   stands beside it, and a text is set anew when its font comes, so what was drawn before would be
+//   seen moving. The page writes this down itself, frame by frame from when it came into the
+//   document, and no frame may show the sheet's content with a picture or a font outstanding. A
+//   page gives up waiting after three seconds; later frames are not held to this, and what moves
+//   then is found by the other two. The place of the links is held all the while.
+// - Once the page shows what it holds, every element in it stays where it is while the links
+//   arrive: the place and size of each before are compared with those after.
+// - The browser reports no layout shift inside the page, from the first byte on.
+//
+// The browser's report alone is not enough. It leaves out the first move of an element that was
+// first drawn as the dialog began to fade in, and holds that element's later moves (measured in the
+// test browser on the built site: with the fade taken away, the first move is reported too). While
+// the page drew its content at once, that was every element of it, and the report only showed what
+// moved twice, which is a matter of which files happen to arrive in different frames.
+//
+// The widths are the ones where the card is narrowest (a phone 320px wide, a window just wider than
+// a phone's layout) and widest (600px), because the links' line is as wide as the card: on a narrow
+// card it used to break in two, and on a wide one a hummingbird's two links stood beside their
+// title. The cards are a bird with a long text beside the card, one with a short text (its bonus
+// cards are next under the links), a hummingbird card, and at the two usual sizes a bird that has
+// no links.
 const LINKS_PLACE = 74
-type LayoutShift = PerformanceEntry & { value: number, hadRecentInput: boolean, sources: { node: Node }[] }
+type Place = { element: number, what: string, x: number, y: number, width: number, height: number }
+/** How long a page waits for its symbols and its fonts, in milliseconds (`WHOLE_WITHIN` in the component). */
+const PAGE_WAITS = 3000
+
+/** Answers the requests for an address only when let go, and all that were waiting then together. */
+async function holdBack(page: Page, address: string | RegExp) {
+  let waiting: (() => void)[] | null = null
+  await page.route(address, async route => {
+    if (waiting) await new Promise<void>(done => waiting.push(done))
+    await route.continue()
+  })
+  return {
+    hold: () => { waiting = [] },
+    letGo: () => {
+      waiting?.forEach(done => done())
+      waiting = null
+    },
+  }
+}
+
+/** Every element of the open page that is drawn, with its place. An element keeps its number from one call to the next. */
+const places = (page: Page): Promise<Place[]> => page.evaluate(() => {
+  const kept = window as unknown as { numbers?: Map<Element, number> }
+  const numbers = kept.numbers ??= new Map<Element, number>()
+  return Array.from(document.querySelectorAll('.cdk-overlay-container *'))
+    .filter(el => el.checkVisibility({ visibilityProperty: true }))
+    .map(el => {
+      if (!numbers.has(el)) numbers.set(el, numbers.size)
+      const { x, y, width, height } = el.getBoundingClientRect()
+      const name = `${el.tagName.toLowerCase()}.${typeof el.className === 'string' ? el.className : ''}`
+      return { element: numbers.get(el), what: name, x, y, width, height }
+    })
+    .filter(place => place.width > 0 || place.height > 0)
+})
+
+/** The elements that are not where they were, or not the size they were. */
+function moved(before: Place[], after: Place[]) {
+  const now = new Map(after.map(place => [place.element, place]))
+  const at = (place: Place) => `${place.x},${place.y} ${place.width}x${place.height}`
+  return before.filter(was => now.has(was.element) && at(was) !== at(now.get(was.element)))
+    .map(was => `${was.what}: ${at(was)} -> ${at(now.get(was.element))}`)
+}
+
+const twoFrames = (page: Page) =>
+  page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+
 for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [761, 800], [900, 800], [1280, 800]]) {
   test(`nothing in a card's page moves while its pictures, its fonts and its links arrive, ${width}px wide`,
     async ({ page, isMobile }) => {
     test.skip(isMobile !== width <= 760, 'a phone\'s widths on the phone, the others on the desktop')
     await page.setViewportSize({ width, height })
-    await page.addInitScript(() => {
-      const shifts: { value: number, inPage: boolean, what: string }[] = []
-      Object.assign(window, { shifts })
-      new PerformanceObserver(list => {
-        for (const entry of list.getEntries() as LayoutShift[]) {
-          if (entry.hadRecentInput) continue
-          for (const source of entry.sources || []) {
-            const node = source.node instanceof Element ? source.node : source.node?.parentElement
-            shifts.push({
-              value: entry.value,
-              // A node that is gone by now cannot be placed, and is counted as the page's.
-              inPage: !node || !!node.closest('.cdk-overlay-container'),
-              what: node ? `${node.tagName.toLowerCase()}.${node.className}` : '(gone)',
-            })
-          }
-        }
-      }).observe({ type: 'layout-shift', buffered: true })
-    })
-    let arrive = () => {}
-    await page.route('**/assets/data/species/*.json', async route => {
-      await new Promise<void>(done => arrive = done)
-      await route.continue()
-    })
+    await page.addInitScript(watchThePage)
+    const symbols = await holdBack(page, '**/assets/icons/png/**')
+    const fonts = await holdBack(page, /\/media\/[^/]+\.(woff2?|otf|ttf)$/)
+    const links = await holdBack(page, '**/assets/data/species/*.json')
     const place = () => sheet(page).locator('.rail app-species-links').evaluate(el => el.getBoundingClientRect().height)
 
     for (const card of [KINGFISHER, WOODCOCK, WOODSTAR, ...(width === 390 || width === 1280 ? [PIPIT] : [])]) {
-      await page.goto(`card/${card.id}`)
-      // The card is drawn and the links are not known yet: their place is held.
+      const held = { symbols: card !== WOODCOCK, fonts: card !== KINGFISHER }
+      if (held.symbols) symbols.hold()
+      if (held.fonts) fonts.hold()
+      links.hold()
+      // Not until `load`, which waits for the symbols.
+      await page.goto(`card/${card.id}`, { waitUntil: 'commit' })
+      // The card is in the page and the links are not known yet: their place is held.
       await expect(sheet(page).locator('.card-content .title')).toHaveText(card.name)
       await expect(sheet(page).locator('.rail.links-pending')).toHaveCount(1)
       expect(await place(), `the place held for the links of ${card.name}`).toBe(LINKS_PLACE)
-      await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+      // Without its symbols or its fonts the page shows the bar and the empty sheet. What is not held
+      // back arrives, and four frames pass, in which a page that did not wait would show itself.
+      await expect(scroller(page)).toBeVisible()
+      await page.waitForFunction(({ symbols, fonts }) => {
+        const frames = (window as unknown as { frames: Frame[] }).frames
+        const here = frames.findIndex(frame => (symbols || frame.pictures === 0) && (fonts || (!frame.fonts && frame.faces > 0)))
+        return here >= 0 && frames.length > here + 4
+      }, held)
+      // The frames look at the sheet's parts and at the way back. A part deeper in the sheet that made
+      // itself visible again would be drawn through them, so while the page is held back nothing
+      // inside the sheet may be drawn at all.
+      const through = await page.evaluate(() => {
+        const page = document.querySelector('.card-page.arriving')
+        return page && Array.from(page.querySelectorAll('.sheet *, app-card-page-bar .back'))
+          .filter(el => el.checkVisibility({ visibilityProperty: true }))
+          .map(el => `${el.tagName.toLowerCase()}.${typeof el.className === 'string' ? el.className : ''}`)
+      })
+      expect(through ?? [], `what of ${card.name} is drawn while its page is held back`).toEqual([])
 
-      arrive()
+      symbols.letGo()
+      fonts.letGo()
+      await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+      await expect(sheet(page).locator('.card-content')).toBeVisible()
+      await expect(allCards(page)).toBeVisible()
+      await expect(sheet(page).locator('app-bonus-strip li').first()).toBeVisible()
+      // The dialog opens with an animation that scales it, and every place in it with it.
+      await page.evaluate(() => Promise.all(document.getAnimations().map(animation => animation.finished.catch(() => null))))
+      await twoFrames(page)
+      expect(await place(), `the place held for the links of ${card.name}, once the page is shown`).toBe(LINKS_PLACE)
+      const frames = await page.evaluate(() => (window as unknown as { frames: Frame[] }).frames)
+      expect(frames.filter(frame => frame.shown).length, `frames in which ${card.name} is shown`).toBeGreaterThan(0)
+      expect(frames.filter(frame => frame.shown && (frame.pictures > 0 || frame.fonts) && frame.after < PAGE_WAITS),
+        `frames in which ${card.name} was shown while a symbol or a font was on its way`).toEqual([])
+      const before = await places(page)
+
+      links.letGo()
       await shown(page, card)
       if (card === PIPIT) await expect(sheet(page).locator('app-species-links a')).toHaveCount(0)
       else await expect(sheet(page).locator('app-species-links a').first()).toBeVisible()
-      await expect(sheet(page).locator('app-bonus-strip li').first()).toBeVisible()
       await page.waitForLoadState('networkidle')
-      await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+      await twoFrames(page)
       // The links take exactly the place that was held, and so does their absence.
       expect(await place(), `the place of the links of ${card.name}`).toBe(LINKS_PLACE)
+      expect(moved(before, await places(page)), `what moved in the page of ${card.name} when its links arrived`).toEqual([])
       const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts)
       expect(shifts.filter(shift => shift.inPage), `layout shifts inside the page of ${card.name}`).toEqual([])
     }
+  })
+}
+
+// A card opened from the list is held to the first of those three as well. The list has loaded the
+// symbols and the faces of its cards, so such a page is held for a few frames. The first one of a
+// visit asks for one face more, the italic one, which the list sets nothing in, and waits for it.
+test('a card opened from the list is not shown either while a font it asks for is on its way', async ({ page }) => {
+  await page.addInitScript(watchThePage)
+  const fonts = await holdBack(page, /\/media\/[^/]+\.(woff2?|otf|ttf)$/)
+  const links = await holdBack(page, '**/assets/data/species/*.json')
+  await page.goto('./')
+  await searchBox(page).fill(KINGFISHER.name)
+  const tile = tiles(page).filter({ has: page.locator('.title', { hasText: KINGFISHER.name }) }).locator('mat-card')
+  await expect(tile).toBeVisible()
+  await page.waitForLoadState('networkidle')
+  await page.evaluate(() => document.fonts.ready)
+
+  fonts.hold()
+  links.hold()
+  await tile.click()
+  await expect(scroller(page)).toBeVisible()
+  await page.waitForFunction(() => (window as unknown as { frames: Frame[] }).frames.length > 4)
+  fonts.letGo()
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+  await expect(allCards(page)).toBeVisible()
+  await twoFrames(page)
+  const frames = await page.evaluate(() => (window as unknown as { frames: Frame[] }).frames)
+  expect(frames.filter(frame => frame.shown).length, 'frames in which the page is shown').toBeGreaterThan(0)
+  expect(frames.filter(frame => frame.shown && (frame.pictures > 0 || frame.fonts) && frame.after < PAGE_WAITS),
+    'frames in which the page was shown while a symbol or a font was on its way').toEqual([])
+
+  links.letGo()
+  await shown(page, KINGFISHER)
+})
+
+// A visitor who reads the site in another language. The address of a card is answered with the page
+// of the English card, and the same card comes a second time, in the visitor's language, when the
+// language file has arrived. A page that is shown by then is not taken away for it: its words change
+// where they stand. The language file is held back here until the page shows what it holds, and the
+// faces the Polish words ask for, which no English word did, some frames longer.
+const KINGFISHER_IN_POLISH = 'Rybaczek Popielaty'
+for (const [width, height] of [[390, 844], [1280, 800]]) {
+  test(`a card's page stays shown when the visitor's language arrives after it, ${width}px wide`,
+    async ({ page, context, baseURL, isMobile }) => {
+    test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the other on the desktop')
+    await page.setViewportSize({ width, height })
+    // A visitor who has answered the cookie question: only such a visitor has a language of their own.
+    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'pl', url: baseURL }])
+    await page.addInitScript(watchThePage)
+    const language = await holdBack(page, '**/assets/data/i18n/*.json')
+    const fonts = await holdBack(page, /\/media\/[^/]+\.(woff2?|otf|ttf)$/)
+    const name = sheet(page).locator('.card-content .title')
+
+    language.hold()
+    await page.goto(`card/${KINGFISHER.id}`, { waitUntil: 'commit' })
+    await expect(name).toHaveText(KINGFISHER.name)
+    await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+    await expect(allCards(page)).toBeVisible()
+    await twoFrames(page)
+    // The page is shown, in English. From this frame on it has to stay.
+    const since = await page.evaluate(() => (window as unknown as { frames: Frame[] }).frames.length)
+
+    fonts.hold()
+    language.letGo()
+    await expect(name).toHaveText(KINGFISHER_IN_POLISH)
+    await page.evaluate(() => new Promise<void>(done => {
+      let left = 6
+      const frame = () => left-- ? requestAnimationFrame(frame) : done()
+      frame()
+    }))
+    fonts.letGo()
+    await page.waitForLoadState('networkidle')
+    await page.evaluate(() => document.fonts.ready)
+    await twoFrames(page)
+
+    await expectPath(page, `card/${KINGFISHER.id}`)
+    await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+    await expect(dialog(page)).toHaveAccessibleName(KINGFISHER_IN_POLISH)
+    const frames = await page.evaluate(() => (window as unknown as { frames: Frame[] }).frames)
+    expect(frames.length, 'the page was watched to the end').toBeLessThan(600)
+    expect(frames.length, 'frames since the page was shown').toBeGreaterThan(since + 6)
+    expect(frames.slice(since).filter(frame => !frame.shown).map(frame => `${Math.round(frame.after)} ms`),
+      'frames in which the sheet was empty again after the page had been shown, by when they came').toEqual([])
   })
 }
 
@@ -557,57 +730,257 @@ test('"All cards" on a card\'s address with a view after it leads to exactly tha
   expect({ names: await names(), birds: await birdCount(page) }).toEqual(list)
 })
 
-// A card can also be opened from a result of the rules question page. Close, Escape and Back then
-// return to the question (rules-question.spec.ts); "All cards" says where it leads, and leads there.
-test('"All cards" on a card opened from a rules question leads to the list, and Back from there to the card and the question',
+// ---- a card opened from a rules question ----
+
+// A card can also be opened from a result of the rules question page. Every way out of it then
+// returns to the question and its rulings: the way back in the bar, which reads "Back to the
+// question" there, Escape and a click beside the sheet (here), the close button and Back
+// (rules-question.spec.ts). The list is one press further, by the question's own Close.
+const COWBIRD = { id: 52, name: 'Bronzed Cowbird' }
+// One of the examples the empty page offers.
+const QUESTION = 'Can the Bronzed Cowbird hold any eggs?'
+const finder = (page: Page) => page.getByRole('dialog', { name: 'Rules questions' })
+const questionBox = (page: Page) => finder(page).getByRole('textbox', { name: 'Ask a rules question' })
+const found = (page: Page) => finder(page).locator('.finder-results > .ruling')
+const toQuestion = (page: Page) => bar(page).getByRole('button', { name: 'Back to the question', exact: true })
+/** The link to `card` in the heading of the first ruling the question found. */
+const result = (page: Page, card: { name: string }) =>
+  found(page).first().getByRole('heading').getByRole('link', { name: card.name, exact: true })
+
+/** Opens the question by its address, and says which rulings it found. */
+async function ask(page: Page, question = QUESTION) {
+  await page.goto(`./rulings?ask=${encodeURIComponent(question)}`)
+  await expect(found(page).first()).toBeVisible()
+  const rulings = await found(page).locator('.ruling-text').allTextContents()
+  expect(rulings.length, 'rulings the question found').toBeGreaterThan(1)
+  return rulings
+}
+
+/** The question is on the screen as it was left: its address, its rulings, and the list held still behind it. */
+async function expectQuestion(page: Page, rulings: string[], question = QUESTION) {
+  await expect(page).toHaveURL(url => url.pathname === '/wingsearch/rulings'
+    && url.searchParams.get('ask') === question && [...url.searchParams.keys()].length === 1)
+  await expect(dialog(page)).toHaveCount(1)
+  await expect(questionBox(page)).toHaveValue(question)
+  await expect(found(page).locator('.ruling-text')).toHaveText(rulings)
+  await expect(page.locator('html')).toHaveClass(/cdk-global-scrollblock/)
+}
+
+/** The list, with no dialog over it and free to scroll. */
+async function expectList(page: Page) {
+  await expect(dialog(page)).toHaveCount(0)
+  await expectPath(page, '')
+  await expect(tiles(page).first()).toBeVisible()
+  await expect(page.locator('html')).not.toHaveClass(/cdk-global-scrollblock/)
+}
+
+test('on a card opened from a rules question the way back reads "Back to the question" and returns to it, and the list is one press further',
   async ({ page }) => {
-    const COWBIRD = { id: 52, name: 'Bronzed Cowbird' }
-    const finder = page.getByRole('dialog', { name: 'Rules questions' })
-    await page.goto('./rulings?ask=Can%20the%20Bronzed%20Cowbird%20hold%20any%20eggs%3F')
-    await finder.locator('.finder-results > .ruling').first().getByRole('heading').getByRole('link', { name: COWBIRD.name }).click()
+    const rulings = await ask(page)
+    await result(page, COWBIRD).click()
     await shown(page, COWBIRD)
+    // One way back, and it names the place it leads to.
+    await expect(toQuestion(page)).toBeVisible()
+    await expect(allCards(page)).toHaveCount(0)
+    await expect(bar(page).getByRole('button')).toHaveCount(2)
 
-    await allCards(page).click()
-    await expect(dialog(page)).toHaveCount(0)
-    await expectPath(page, '')
-    await expect(tiles(page).first()).toBeVisible()
-    // The list is free again: no dialog holds it still.
-    await expect(page.locator('html')).not.toHaveClass(/cdk-global-scrollblock/)
+    await toQuestion(page).click()
+    await expectQuestion(page, rulings)
+    // The focus is where Back and Close put it: on the link that was followed.
+    await expect(result(page, COWBIRD)).toBeFocused()
 
-    await page.goBack()
+    // The same from the keyboard: the way back is the first stop of Tab.
+    await page.keyboard.press('Enter')
     await shown(page, COWBIRD)
-    await page.goBack()
-    await expectPath(page, 'rulings')
-    await expect(finder).toHaveCount(1)
-    await expect(finder.getByRole('textbox', { name: 'Ask a rules question' })).toHaveValue('Can the Bronzed Cowbird hold any eggs?')
+    await expect(page.locator('mat-dialog-container')).toBeFocused()
+    await page.keyboard.press('Tab')
+    await expect(toQuestion(page)).toBeFocused()
+    await page.keyboard.press('Enter')
+    await expectQuestion(page, rulings)
+    await expect(result(page, COWBIRD)).toBeFocused()
+
+    // From the question the list is one press away: the question's own Close.
+    await finder(page).getByRole('button', { name: 'Close', exact: true }).click()
+    await expectList(page)
   })
 
-// The other ways out of such a card return to the question and its rulings: Escape and a click
-// beside the sheet here, the close button and Back in rules-question.spec.ts.
+test('Back and Forward walk the question, the card and the question its way back led to', async ({ page }) => {
+  const rulings = await ask(page)
+  await result(page, COWBIRD).click()
+  await shown(page, COWBIRD)
+  await toQuestion(page).click()
+  await expectQuestion(page, rulings)
+
+  // Back is the card, which still leads back to the question, and then the question it was opened from.
+  await page.goBack()
+  await shown(page, COWBIRD)
+  await expect(toQuestion(page)).toBeVisible()
+  await expect(page.locator('html')).toHaveClass(/cdk-global-scrollblock/)
+  await page.goBack()
+  await expectQuestion(page, rulings)
+  // Forward is the card again, and the question its way back led to.
+  await page.goForward()
+  await shown(page, COWBIRD)
+  await expect(toQuestion(page)).toBeVisible()
+  await page.goForward()
+  await expectQuestion(page, rulings)
+
+  // From a card that Back led to, the way back is to the question as well.
+  await page.goBack()
+  await shown(page, COWBIRD)
+  await toQuestion(page).click()
+  await expectQuestion(page, rulings)
+})
+
+// The page moves to the next card without closing (a ruling's link), or closes and another opens
+// (a card of another kind): either way the question is still where the visitor came from.
+test('a card reached from such a card by a ruling\'s link still leads back to the question', async ({ page }) => {
+  const ABOUT_KINGFISHER = 'Does the Belted Kingfisher gain a fish when another player plays a wetland bird?'
+  const rulings = await ask(page, ABOUT_KINGFISHER)
+  await result(page, KINGFISHER).click()
+  await shown(page, KINGFISHER)
+  await expect(toQuestion(page)).toBeVisible()
+
+  await dialog(page).locator(`[applink="/card/${MOORHEN.id}"]`).first().click()
+  await shown(page, MOORHEN)
+  await expect(toQuestion(page)).toBeVisible()
+  await expect(allCards(page)).toHaveCount(0)
+  await toQuestion(page).click()
+  await expectQuestion(page, rulings, ABOUT_KINGFISHER)
+  await expect(result(page, KINGFISHER)).toBeFocused()
+})
+
+// A page that is loaded anew knows nothing of the question: it is a card opened by its address,
+// and its way back says "All cards" and leads to the list. Back in the browser is still the question.
+test('after a reload such a card is a card opened by its address: "All cards", which leads to the list, with the question still behind it',
+  async ({ page }) => {
+    const rulings = await ask(page)
+    await result(page, COWBIRD).click()
+    await shown(page, COWBIRD)
+    await page.reload()
+    await shown(page, COWBIRD)
+    await expect(allCards(page)).toBeVisible()
+    await expect(toQuestion(page)).toHaveCount(0)
+
+    await allCards(page).click()
+    await expectList(page)
+    await page.goBack()
+    await shown(page, COWBIRD)
+    await expect(allCards(page)).toBeVisible()
+    await page.goBack()
+    await expectQuestion(page, rulings)
+  })
+
+// Same place, same arrow, same size: only the words differ, and they are longer. At 320px, the
+// narrowest screen the page is laid out for, the bar still holds them, the card's name and Close.
+test('"Back to the question" stands where "All cards" stands, at its size, and leaves the bar its name and its Close',
+  async ({ page }) => {
+    const close = bar(page).getByRole('button', { name: 'Close', exact: true })
+    const name = bar(page).locator('.bar-name')
+    const drawn = (button: Locator) => button.evaluate(el => {
+      const { fontSize, fontFamily, color, backgroundColor, borderRadius } = getComputedStyle(el)
+      return { fontSize, fontFamily, color, backgroundColor, borderRadius, arrow: el.firstElementChild.textContent }
+    })
+    for (const width of [page.viewportSize().width, 320]) {
+      await page.setViewportSize({ width, height: page.viewportSize().height })
+      await open(page, COWBIRD)
+      const list = { at: await box(allCards(page)), drawn: await drawn(allCards(page)), close: await box(close) }
+
+      await ask(page)
+      await result(page, COWBIRD).click()
+      await shown(page, COWBIRD)
+      const question = { at: await box(toQuestion(page)), drawn: await drawn(toQuestion(page)), close: await box(close) }
+      expect({ x: question.at.x, y: question.at.y, height: question.at.height }, `where the way back stands, at ${width}px`)
+        .toEqual({ x: list.at.x, y: list.at.y, height: list.at.height })
+      expect(question.drawn, `how the way back is drawn, at ${width}px`).toEqual(list.drawn)
+      expect(question.close, `where Close stands, at ${width}px`).toEqual(list.close)
+      expect(question.at.width, 'the words are longer').toBeGreaterThan(list.at.width)
+
+      // With the card's name in the bar: the way back, the name and Close stand side by side inside the screen.
+      await scroller(page).evaluate(el => el.scrollTo(0, 700))
+      await expect(name).toBeVisible()
+      const named = await box(name)
+      expect(named.x, `the name begins after the way back, at ${width}px`).toBeGreaterThanOrEqual(question.at.x + question.at.width)
+      expect(named.x + named.width, `the name ends before Close, at ${width}px`).toBeLessThanOrEqual(question.close.x)
+      expect(named.width, `room for the name, at ${width}px`).toBeGreaterThanOrEqual(60)
+      expect(question.close.x + question.close.width, `Close ends inside the screen, at ${width}px`).toBeLessThanOrEqual(width)
+      expect(await scroller(page).evaluate(el => el.scrollWidth - el.clientWidth), `nothing reaches sideways, at ${width}px`).toBe(0)
+    }
+  })
+
+interface Miss { control: string, x: number, y: number, hit: string }
+
+/** The controls among `selector` that would not take a press of their own: at the middle, or just inside either end. */
+function misses(page: Page, selector: string): Promise<{ checked: number, misses: Miss[] }> {
+  return page.evaluate(selector => {
+    const describe = (el: Element) => (el.getAttribute('aria-label') || el.textContent.trim().replace(/\s+/g, ' ').slice(0, 30))
+      + ` <${el.tagName.toLowerCase()} class="${el.className}">`
+    const found: Miss[] = []
+    let checked = 0
+    for (const el of Array.from(document.querySelectorAll(selector))) {
+      const at = el.getBoundingClientRect()
+      if (!at.width || !at.height) continue
+      checked++
+      const y = at.top + at.height / 2
+      for (const x of [at.left + at.width / 2, at.left + 4, at.right - 4]) {
+        const hit = document.elementFromPoint(x, y)
+        if (!hit || !(el === hit || el.contains(hit)))
+          found.push({ control: describe(el), x: Math.round(x), y: Math.round(y), hit: hit ? describe(hit) : 'nothing' })
+      }
+    }
+    return { checked, misses: found }
+  }, selector)
+}
+
+// On a first visit the cookie question is part of the list, under the search panel, and waits there
+// while the visitor asks a rules question and opens a card from it. The card's page lies over all
+// of it, so the way back and Close must each take their own press, at the middle and at both ends.
+async function expectBarTakesItsPresses(page: Page) {
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeInViewport({ ratio: 1 })
+  await page.getByRole('link', { name: /Rules question\?/ }).click()
+  await finder(page).getByRole('button', { name: QUESTION, exact: true }).click()
+  await expect(found(page).first()).toBeVisible()
+  const rulings = await found(page).locator('.ruling-text').allTextContents()
+  await result(page, COWBIRD).click()
+  await shown(page, COWBIRD)
+
+  const pressed = await misses(page, '.card-page app-card-page-bar button')
+  expect(pressed.checked, 'the way back and Close').toBe(2)
+  expect(pressed.misses, 'controls of the bar a press would miss').toEqual([])
+  // The cookie question is still there to answer, behind the page.
+  await expect(page.locator('app-consent button')).toHaveCount(2)
+
+  await toQuestion(page).click()
+  await expectQuestion(page, rulings)
+  await expect(page.locator('app-consent button')).toHaveCount(2)
+}
+
+test('with the cookie question unanswered, the way back to the question and Close take their own presses', async ({ page }) => {
+  await expectBarTakesItsPresses(page)
+})
+
+test.describe('at 1000px wide', () => {
+  test.use({ viewport: { width: 1000, height: 800 } })
+
+  test('with the cookie question unanswered, the way back to the question and Close take their own presses', async ({ page }) => {
+    await expectBarTakesItsPresses(page)
+  })
+})
+
+// The other ways out of such a card: Escape and a click beside the sheet here, the close button and
+// Back in rules-question.spec.ts.
 test('Escape and a click beside the sheet, on a card opened from a rules question, return to the question', async ({ page, isMobile }) => {
-  const COWBIRD = { id: 52, name: 'Bronzed Cowbird' }
-  const QUESTION = 'Can the Bronzed Cowbird hold any eggs?'
-  const finder = page.getByRole('dialog', { name: 'Rules questions' })
-  const rulings = finder.locator('.finder-results > .ruling')
   const follow = async () => {
-    await rulings.first().getByRole('heading').getByRole('link', { name: COWBIRD.name }).click()
+    await result(page, COWBIRD).click()
     await shown(page, COWBIRD)
   }
-  await page.goto(`./rulings?ask=${encodeURIComponent(QUESTION)}`)
-  const found = await rulings.locator('.ruling-text').allTextContents()
-  expect(found.length, 'rulings the question found').toBeGreaterThan(1)
-  const expectQuestion = async () => {
-    await expect(page).toHaveURL(url => url.pathname === '/wingsearch/rulings' && url.searchParams.get('ask') === QUESTION)
-    await expect(dialog(page)).toHaveCount(1)
-    await expect(finder.getByRole('textbox', { name: 'Ask a rules question' })).toHaveValue(QUESTION)
-    await expect(rulings.locator('.ruling-text')).toHaveText(found)
-    // The question's dialog holds the list still, as the card's page did.
-    await expect(page.locator('html')).toHaveClass(/cdk-global-scrollblock/)
-  }
+  const rulings = await ask(page)
 
   await follow()
   await page.keyboard.press('Escape')
-  await expectQuestion()
+  await expectQuestion(page, rulings)
 
   // On a phone the sheet is as wide as the screen, and there is nothing beside it to click.
   if (isMobile) return
@@ -615,7 +988,7 @@ test('Escape and a click beside the sheet, on a card opened from a rules questio
   const paper = await box(sheet(page))
   expect(paper.x, 'there is room beside the sheet').toBeGreaterThan(40)
   await page.mouse.click(paper.x / 2, 400)
-  await expectQuestion()
+  await expectQuestion(page, rulings)
 })
 
 test('a click beside the sheet goes back to the list, and a selection dragged across the sheet\'s edge does not',
@@ -687,6 +1060,32 @@ test('a card reached from a ruling of another is drawn anew: its own eggs, its o
   // The card kept the previous bird's eggs when the open dialog was handed the next bird.
   expect(await eggs()).toBe(6)
   expect(await scroller(page).evaluate(el => el.scrollTop), 'the page starts at its top').toBe(0)
+})
+
+// While the next card is held back, the way back and everything in the sheet are not shown, and what
+// is not shown cannot keep the keyboard focus: the browser hands it to the document, outside the page,
+// where the keys that scroll do nothing. The page gives it to the dialog for that time, and back.
+test('the keyboard focus stays in the page when the page moves to another card', async ({ page }) => {
+  await open(page, KINGFISHER)
+  await dialog(page).locator(`[applink="/card/${MOORHEN.id}"]`).first().click()
+  await shown(page, MOORHEN)
+
+  // On the way back in the bar, which every card has.
+  await allCards(page).focus()
+  await page.goBack()
+  await shown(page, KINGFISHER)
+  await expect(allCards(page)).toBeFocused()
+
+  // On a link in the sheet, which the next card may not have: on the link, or with the dialog.
+  const link = sheet(page).locator('app-species-links a').first()
+  await link.focus()
+  await expect(link).toBeFocused()
+  await page.goForward()
+  await shown(page, MOORHEN)
+  expect(await page.evaluate(() => {
+    const focus = document.activeElement
+    return focus.closest('mat-dialog-container') ? 'in the page' : focus.tagName.toLowerCase()
+  }), 'where the focus is').toBe('in the page')
 })
 
 // The site has a historical plate for the Belted Kingfisher. It is on the page only for a visitor
