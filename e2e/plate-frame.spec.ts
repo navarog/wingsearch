@@ -73,6 +73,10 @@ async function openPlate(page: Page, id: number) {
   await expect.poll(() => picture.evaluate((img: HTMLImageElement) => img.naturalWidth).catch(() => 0)).toBe(PICTURE.width)
   await picture.evaluate((img: HTMLImageElement) => img.decode())
   await page.evaluate(() => document.fonts.ready)
+  // A page that has just been opened grows to its size for a moment (the dialog's own opening);
+  // what is measured is the page at rest.
+  await expect.poll(() => page.locator('.card-page-panel .mat-mdc-dialog-surface').evaluate(surface =>
+    ['none', 'matrix(1, 0, 0, 1, 0, 0)'].includes(getComputedStyle(surface).transform))).toBe(true)
 }
 
 /**
@@ -90,7 +94,11 @@ const lie = (page: Page) => pagePlate(page).evaluate(plate => {
   const scroller = document.querySelector('.card-page')
   return {
     line,
-    inner: { left: line.left + frame.clientLeft, top: line.top + frame.clientTop, width: frame.clientWidth, height: frame.clientHeight },
+    // What the frame's line encloses, from the frame's own box: `clientHeight` is a whole number of pixels, and the frame's height is not.
+    inner: {
+      left: line.left + frame.clientLeft, top: line.top + frame.clientTop,
+      width: line.width - 2 * frame.clientLeft, height: line.height - 2 * frame.clientTop,
+    },
     picture: box(img),
     natural: [img.naturalWidth, img.naturalHeight],
     cut: getComputedStyle(frame).overflow,
@@ -279,7 +287,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await page.setViewportSize({ width, height })
       await withPlates(context, baseURL)
       await page.addInitScript(() => {
-        const shifts: { value: number, inPage: boolean, what: string }[] = []
+        const shifts: { value: number, inPage: boolean, inCard: boolean, what: string }[] = []
         Object.assign(window, { shifts })
         new PerformanceObserver(list => {
           for (const entry of list.getEntries() as LayoutShift[]) {
@@ -289,6 +297,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
               shifts.push({
                 value: entry.value,
                 inPage: !node || !!node.closest('.cdk-overlay-container'),
+                inCard: !!node?.closest('app-bird-card, app-hummingbird-card, app-bonus-card'),
                 what: node ? `${node.tagName.toLowerCase()}.${node.className}` : '(gone)',
               })
             }
@@ -319,8 +328,12 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         }
       })
       const twoFrames = () => page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
-      const shifts = async () => (await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts))
-        .filter(shift => shift.inPage)
+      // A card fits its own text when its symbols and its fonts arrive, and a line inside it can
+      // move by a part of a pixel then (fit-text.spec.ts and card-page.spec.ts hold the cards);
+      // what is counted here is anything of the page that moves outside its cards.
+      type Shift = { inPage: boolean, inCard: boolean }
+      const shifts = async () => (await page.evaluate(() => (window as unknown as { shifts: Shift[] }).shifts))
+        .filter(shift => shift.inPage && !shift.inCard)
 
       // The widest plate, a tall one with the longest credit, the narrowest, and a hummingbird's;
       // the file that comes last is the credits for two of them and the boxes for the other two.

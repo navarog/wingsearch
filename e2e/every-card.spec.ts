@@ -130,11 +130,20 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
     // frame's width on the two sides where it is nearest, and no more than that and half a step
     // of the frame's height (an eightieth of its width) on the other two, unless the frame is the
     // lowest or the tallest there is.
-    const line = hero.querySelector('.frame')
-    const [width, height] = [line.clientWidth, line.clientHeight]
-    const inner = { left: frameBox.left + line.clientLeft, top: frameBox.top + line.clientTop, width, height }
+    // What the frame's line encloses, from the frame's own box and not from `clientHeight`, which
+    // is a whole number of pixels where the frame's height is not. A page that has just been opened
+    // is still growing to its size (a bird's page after a hummingbird's is a new dialog), so the
+    // line is taken as wide as it is drawn at that moment.
+    const line = hero.querySelector<HTMLElement>('.frame')
+    const drawn = frameBox.width / line.offsetWidth
+    const [edge, lid] = [line.clientLeft * drawn, line.clientTop * drawn]
+    const inner = {
+      left: frameBox.left + edge, top: frameBox.top + lid,
+      width: frameBox.width - 2 * edge, height: frameBox.height - 2 * lid,
+    }
     const shape = inner.height / inner.width
-    if (shape < 0.5 - 0.005 || shape > 684 / 446 + 0.005) found.push(`the plate's frame is ${inner.width} by ${inner.height}`)
+    if (shape < 0.5 - 0.005 || shape > 684 / 446 + 0.005)
+      found.push(`the plate's frame is ${Math.round(inner.width)} by ${Math.round(inner.height)}`)
     const picture = whole().getBoundingClientRect()
     const pixel = picture.width / 446
     if (Math.abs(picture.height / 684 - pixel) > 0.002) found.push('the plate is pulled out of shape')
@@ -142,7 +151,7 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
     const ends = [picture.top + box[1] * pixel - inner.top, inner.top + inner.height - picture.top - (box[1] + box[3]) * pixel]
     const margin = inner.width / 20
     const spaces = [...sides, ...ends].map(space => Math.round(space * 10) / 10).join(', ')
-    const said = `${spaces}px around the bird in a frame ${inner.width}px wide`
+    const said = `${spaces}px around the bird in a frame ${Math.round(inner.width * 10) / 10}px wide`
     if (Math.abs(sides[0] - sides[1]) > 0.5 || Math.abs(ends[0] - ends[1]) > 0.5)
       found.push(`the plate's bird is not in the middle: ${said}`)
     if (Math.abs(Math.min(sides[0], ends[0]) - margin) > 0.5)

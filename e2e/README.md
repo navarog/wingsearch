@@ -456,6 +456,7 @@ the frame must have its height before either is there,
 and nothing in the page may move when the first arrives,
 when the second does and when the picture is drawn,
 with the boxes last on two pages and the credits last on two.
+What a card on the page does inside itself is left out there: a card fits its own text when its symbols arrive, and `fit-text.spec.ts` and `card-page.spec.ts` hold that.
 The file of boxes is asked for once,
 with the credits,
 by the first page that shows a plate,

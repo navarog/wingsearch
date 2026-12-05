@@ -369,6 +369,39 @@ describe('the frame of a plate on a card\'s page', () => {
       expect(bird.bottom).toBeCloseTo(198.05, 1)
     })
 
+    it('takes the picture out when the page moves on to another card, and lays the next one by its own box', async () => {
+      // The page keeps this component from one bird to the next.
+      const first = { height: 54, box: BOXES.boxes[10] }
+      const el = show({ picture: 'assets/cards/birds/10.webp?frame-moves', credit: CREDITS.plates[10], frame: first })
+      const frame = el.querySelector<HTMLElement>('.frame')
+      frame.scrollIntoView()
+      await until(() => {
+        fixture.detectChanges()
+        return !!el.querySelector('img')
+      }, 'the first picture in its frame')
+
+      const next: Plate = {
+        picture: 'assets/cards/birds/2000.webp?frame-moves',
+        credit: CREDITS.plates[2000],
+        frame: { height: GREATEST, box: BOXES.boxes[2000] },
+      }
+      fixture.componentRef.setInput('plate', next)
+      fixture.detectChanges()
+      // The frame is the next card's at once, and the first card's picture is not left in it.
+      expect(frame.style.aspectRatio).toBe(`${STEPS} / ${GREATEST}`)
+      expect(el.querySelector('img')).toBeNull()
+
+      await until(() => {
+        fixture.detectChanges()
+        return !!el.querySelector('img')
+      }, 'the next picture in its frame')
+      const picture = el.querySelector('img')
+      expect(picture.getAttribute('src')).toBe(next.picture)
+      const at = placing(BOXES.boxes[2000], GREATEST)
+      for (const side of ['left', 'top', 'width', 'height'] as const)
+        expect(parseFloat(picture.style[side])).withContext(side).toBeCloseTo(at[side], 3)
+    })
+
     it('draws the picture whole, in the picture\'s own shape, for a plate that comes without a frame', () => {
       const el = show({ picture: 'assets/cards/birds/10.webp?frame-none', credit: CREDITS.plates[10] })
       const frame = el.querySelector<HTMLElement>('.frame')
