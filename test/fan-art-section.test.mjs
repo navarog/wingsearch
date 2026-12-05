@@ -8,6 +8,8 @@
 // - The pages written at build time (tools/card-pages), which have the same part as text: the same
 //   words, the same credits and the same link, for every bird and hummingbird card.
 // - The language files: every string of the part is a row of the `Other` sheet in every language.
+// - The import of a player's picture (scripts/bird-art), which says which licences a record can
+//   hold: the part has to have words for each, because it does not show a record without them.
 // Run with `npm run test:data`.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
@@ -17,6 +19,8 @@ import { fileURLToPath } from 'node:url'
 import {
   LICENCES, PICTURE_TEXT, PLAYER_CREDIT, ROBBIE_CREDIT, ROBBIE_HELPER, SUBMIT_FORM, SUBMIT_TEMPLATE, SUBMIT_TITLE, submitArtUrl,
 } from '../src/app/fan-art/fan-art-words.ts'
+import { LICENCES as FORM_LICENCES } from '../scripts/bird-art/form.mjs'
+import { RECORD_LICENCES } from '../scripts/bird-art/pack.mjs'
 import { fanArtStrings, wordsOf } from '../scripts/fan-art/list-strings.mjs'
 import * as pages from '../tools/card-pages/card-pages.mjs'
 
@@ -54,7 +58,8 @@ function formFields(form) {
 test('the link opens the site\'s own issue form, and names in it the bird and the card and nothing else', () => {
   assert.equal(SUBMIT_FORM, 'https://github.com/navarog/wingsearch/issues/new')
   for (const card of birds) {
-    const address = new URL(submitArtUrl(card['Common name'], card.id))
+    const written = submitArtUrl(card['Common name'], card.id)
+    const address = new URL(written)
     assert.equal(address.origin + address.pathname, SUBMIT_FORM)
     // Nothing of the visitor: no language, no setting, no address of the page.
     assert.deepEqual([...address.searchParams.keys()], ['template', 'title', ...FIELDS], card['Common name'])
@@ -64,7 +69,10 @@ test('the link opens the site\'s own issue form, and names in it the bird and th
     assert.equal(address.searchParams.get('card'), String(card.id))
     assert.equal(address.hash, '')
     // Every character that is not a letter, a digit or one of `-._~` is escaped, an apostrophe too.
-    assert.match(address.search, /^\?[A-Za-z0-9%=&._~-]+$/, card['Common name'])
+    // Read in the address as the site writes it: `URL` escapes an apostrophe itself, so what it
+    // hands back would not show one that the site had left as it is.
+    assert.ok(written.startsWith(`${SUBMIT_FORM}?`), written)
+    assert.match(written.slice(SUBMIT_FORM.length), /^\?[A-Za-z0-9%=&._~-]+$/, card['Common name'])
   }
   assert.equal(SUBMIT_TITLE, 'Bird art: ')
 })

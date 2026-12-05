@@ -167,6 +167,8 @@ the link to the issue form names the bird and the card and nothing else,
 for every card,
 and fills in fields the form has (the form's file where it is in the tree, the ids it is to have until then);
 every link of the part opens a tab of its own and nothing in the part is handed to Analytics;
+the part has a name and a link for every licence the import of a player's picture can write into a record,
+and for no other;
 every string of the part is a row of every language file;
 and the pages written at build time have the app's link and say the part in the app's words.
 `test/plate-boxes.test.mjs` holds the two files a card's page frames its plate with to the pictures (see "The page frames the bird" under "The historical plates"):
@@ -2999,6 +3001,11 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   A record's name goes through interpolation and nowhere else,
   and its link into an `href` only when it is one `https` address (`linkOf`; the import already holds it to that, and the page looks again because the file is data).
   A record whose licence the site has no words for is not shown: a picture never stands without its credit.
+  The words are `LICENCES` in `fan-art-words.ts`,
+  with a copy in `tools/card-pages/card-pages.mjs`,
+  and `test/fan-art-section.test.mjs` holds both to the licences the import can write into a record (`RECORD_LICENCES` in `scripts/bird-art/pack.mjs`):
+  **a licence added to the import fails there until the part has a name and a link for it**,
+  or the first picture under it would be shown nowhere and its bird's page would say that it has none.
   `test/fan-art-section.test.mjs` fails on an `innerHTML` in the part's template other than the beak symbols of the Fan Art Pack.
 - **Nothing moves when a picture arrives.**
   A picture's place (`.frame`) has the shape of its file from the start (671×1028 for Robbie's drawings, 680×1020 for a player's picture, written in `fan-art.ts`),
