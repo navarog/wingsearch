@@ -1,0 +1,115 @@
+<div class="finder-header">
+  <h2 [id]="titleId">Rules questions</h2>
+  <button mat-icon-button type="button" class="finder-close" aria-label="Close" (click)="close()">
+    <mat-icon>close</mat-icon>
+  </button>
+</div>
+
+<mat-form-field appAnalyticsEvent="Rules question" appearance="fill" class="finder-field">
+  <mat-label>Ask a rules question</mat-label>
+  <!-- The address follows the typing a moment late. Leaving the box brings it up to date at once, so
+  that a link followed straight after the last letter leaves the whole question behind it. -->
+  <input #box matInput type="text" autocomplete="off" enterkeyhint="search" maxlength="500" [value]="question()"
+    (input)="onInput(box.value)" (keydown.enter)="rest()" (blur)="rest()">
+  @if (question()) {
+    <button mat-icon-button matSuffix type="button" aria-label="Clear" (click)="onInput(''); box.focus()">
+      <mat-icon>close</mat-icon>
+    </button>
+  }
+  <mat-hint>In plain words, in English. Name the card if it is about one.</mat-hint>
+</mat-form-field>
+
+<!-- A phone can leave the cursor in the box when a link is tapped, so a touch on the results counts
+as leaving it too. -->
+<div class="finder-body" (pointerdown)="rest()">
+  <!-- How the page tells the two kinds of result apart: rulings that are close to the question, and
+  rulings that are only the nearest by wording when none is close. The first sentence is the status
+  a screen reader is told when it changes, so it is always in the page, and it is short. The rulings
+  follow the letters, but this line is about the question as it stood when the typing last rested:
+  while a letter is newer than that it is out of sight, and it keeps its words and its room, so that
+  nothing is told and nothing moves until there is something to say. -->
+  <p class="finder-status" [class.close]="verdict()?.close" [class.none]="verdict() && !verdict().close"
+    [class.waiting]="waiting()">
+    <strong role="status">{{ outcome() }}</strong>
+    {{ caveat() }}
+  </p>
+
+  @if (result(); as page) {
+    @for (group of groups(); track group.card?.id) {
+      <!-- A card the question names, when none of the rulings above is on its page: what its page
+      holds, as its dialog lists it. Not found by the question's words, and not called close. -->
+      @if (group.card; as card) {
+        <p class="card-page">
+          Your question names
+          <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
+            routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize"></a>.
+          {{ group.line }}
+        </p>
+      }
+      @if (group.entries.length) {
+        <ol [class.finder-results]="!group.card" [class.page-rulings]="group.card"
+          [class.nearest]="!group.card && !page.close && !waiting()" [attr.aria-label]="group.label">
+          @for (entry of group.entries; track entry.key) {
+            <li class="ruling">
+              <div class="ruling-header">
+                <!-- A ruling written about cards is headed by those cards; a general one by its own
+                heading, which some are written in icons. -->
+                <h3>
+                  @if (entry.general) {
+                    <span [innerHTML]="entry.name | iconize"></span>
+                  } @else {
+                    @for (card of entry.cards; track card.id) {
+                      <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
+                        routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize"></a>
+                    }
+                  }
+                </h3>
+                <!-- The source as the card's dialog gives it: a link out, or a note where it is a
+                rulebook, with the name the dialog gives it. -->
+                @if (entry.source.startsWith('http')) {
+                  <a class="source" appAnalyticsEvent="Ruling source" [eventLabel]="entry.id"
+                    [href]="entry.source" target="_blank" rel="noopener noreferrer"
+                    [attr.aria-label]="entry.source | rulingSource">
+                    <mat-icon svgIcon="externalLink"></mat-icon>
+                  </a>
+                } @else {
+                  <span class="source" tabindex="0" role="img" [matTooltip]="entry.source"
+                    [attr.aria-label]="entry.source | rulingSource">
+                    <mat-icon svgIcon="externalLink"></mat-icon>
+                  </span>
+                }
+              </div>
+              <div class="ruling-text" [innerHTML]="entry.text | iconize | safe" appLinkWatcher></div>
+              @if (entry.general && entry.cards.length) {
+                <div class="ruling-cards">
+                  <span class="label">Applies to:</span>
+                  @for (card of shownCards(entry); track card.id) {
+                    <a class="card-link" appAnalyticsEvent="Ruling card link" [eventLabel]="cardName(card)"
+                      routerLink="/card/{{card.id}}" [innerHTML]="cardName(card) | iconize"></a>
+                  }
+                  @if (entry.cards.length > CARD_LIMIT) {
+                    <button type="button" class="more" (click)="toggleCards(entry)">
+                      {{ hiddenCount(entry) ? '+' + hiddenCount(entry) + ' more cards' : 'Show fewer cards' }}
+                    </button>
+                  }
+                </div>
+              }
+            </li>
+          }
+        </ol>
+      }
+    }
+  } @else {
+    <div class="finder-intro">
+      <p>Type a question about the rules of Wingspan. This page looks through the {{ total }} rulings
+        collected on this site and shows the closest ones, each with its cards and its source. It does
+        not write an answer of its own.</p>
+      <p class="examples-label">For example:</p>
+      <ul class="examples">
+        @for (example of examples; track example) {
+          <li><button type="button" (click)="ask(example, box)">{{ example }}</button></li>
+        }
+      </ul>
+    </div>
+  }
+</div>
