@@ -1,5 +1,6 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
-import { test, expect, searchBox, tiles, birdTile, openFilters, ANALYTICS } from './fixtures'
+import { STAND_IN, Told, device, events, heard, leave, visitor } from './analytics-stand-in'
+import { test, expect, searchBox, tiles, birdTile, openFilters } from './fixtures'
 
 // The view in the address: the search text and every filter are kept in the query string, so a
 // link shows the same list, a reload keeps it and Back undoes the last change. These walk it the
@@ -36,12 +37,6 @@ async function settled(page: Page, expected: string | RegExp) {
 }
 
 const escape = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-
-/** The screen and input of the project the test runs in, for a browser profile the test opens itself. */
-const device = () => {
-  const { viewport, deviceScaleFactor, isMobile, hasTouch } = test.info().project.use
-  return { viewport, deviceScaleFactor, isMobile, hasTouch, serviceWorkers: 'block' as const }
-}
 
 /** Another browser profile with nothing stored, kept off every other host like the first. */
 async function freshVisitor(browser: Browser, baseURL: string): Promise<BrowserContext> {
@@ -249,14 +244,9 @@ test('a link to a card with a view opens the card over the filtered list', async
 })
 
 // GitHub Pages answers /card/<id> with the file card/<id>.html and status 200, and so does the
-// test server (see pages-server.mjs). This test does not rest on that: it hands the browser the
-// card's own page by name, as on the live site, with the view after it.
+// test server (pages-server.mjs). The card's own page is what the browser gets, as on the live
+// site, with the view after it.
 test('the card page the build wrote opens the same way with a view after its address', async ({ page }) => {
-  await page.route(url => url.pathname.endsWith(`/card/${OSPREY.id}`), async route => {
-    const built = await route.fetch({ url: route.request().url().replace(/(\?.*)?$/, '.html') })
-    await route.fulfill({ response: built })
-  })
-
   const response = await page.goto(`card/${OSPREY.id}?habitat=wetland&nest=platform`)
 
   expect(response.status()).toBe(200)
@@ -433,116 +423,8 @@ test.describe('the language', () => {
 // address bar with its query string) and the page the visitor came from likewise (the one it was
 // given, or else the browser's), so nothing reaches Google.
 test.describe('what Analytics is told', () => {
-  const TAG = 'https://www.googletagmanager.com/gtag/js?id=G-G2MRDF5R18'
-
-  // Runs in the page in place of gtag.js, and learns of the page in each way Google's tag can:
-  // - It takes the commands the site queued and queues from then on, and sends a hit for every
-  //   page view and event, with the page address and the referrer it was given, or else the ones
-  //   it reads itself.
-  // - As the tag does for a property with "Site search" switched on, it looks in the address bar
-  //   itself when it starts, whatever page address it was given, for the names Google reads as a
-  //   search, and reports what it finds as a search term.
-  // - As the tag does for a property that counts changes of the address as page views, it
-  //   remembers the address bar when it starts, wraps the two history functions, and listens for
-  //   Back and Forward and for a change of the fragment, in the plain way the tag listens. After
-  //   a wrapped call and on each of those events it reports a page view of the address bar as it
-  //   is then, with the address it knew before as the page the visitor came from.
-  // - As the tag can, it reports a page view when the browser shows the page again from its
-  //   back/forward cache: the address bar, and the referrer as the browser has it.
-  // Each hit of the last two kinds says in `ep.heard` how the stand-in heard of the change. Its hits
-  // name a property that does not exist, so one that got past the route below would count nowhere.
-  const STAND_IN = `(() => {
-    const given = {}
-    const send = (name, extra, address, cameFrom) => {
-      if (address === undefined) address = 'page_location' in given ? given.page_location
-        : location.protocol + '//' + location.hostname + location.pathname + location.search
-      if (cameFrom === undefined) cameFrom = 'page_referrer' in given ? given.page_referrer : document.referrer
-      const hit = new URLSearchParams({ v: '2', tid: 'G-STANDIN000', en: name, dl: address, dr: cameFrom, dt: document.title,
-        ul: given.site_language || '', ...extra })
-      fetch('https://www.google-analytics.com/g/collect?' + hit, { method: 'POST', mode: 'no-cors', keepalive: true }).catch(() => {})
-    }
-    const run = command => {
-      const [what, first, second] = Array.from(command)
-      if (what === 'set' && typeof first === 'string') given[first] = second
-      else if (what === 'set') Object.assign(given, first)
-      else if (what === 'config') {
-        send('page_view', {})
-        const inAddressBar = new URLSearchParams(location.search)
-        const name = ['q', 's', 'search', 'query', 'keyword'].find(name => inAddressBar.get(name))
-        if (name) send('view_search_results', { 'ep.search_term': inAddressBar.get(name) })
-      }
-      else if (what === 'event') {
-        const { event_category: category = '', event_label: label = '' } = second || {}
-        send(first, { 'ep.category': category, 'ep.label': label })
-      }
-    }
-    const queue = window.dataLayer = window.dataLayer || []
-    queue.forEach(run)
-    const push = queue.push.bind(queue)
-    queue.push = (...commands) => { commands.forEach(run); return push(...commands) }
-    let known = location.href
-    const moved = how => {
-      const now = location.href
-      send('page_view', { 'ep.heard': how }, now, known)
-      known = now
-    }
-    for (const method of ['pushState', 'replaceState']) {
-      const original = history[method]
-      history[method] = function () {
-        original.apply(this, arguments)
-        moved(method)
-      }
-    }
-    window.addEventListener('popstate', () => moved('popstate'))
-    window.addEventListener('hashchange', () => moved('hashchange'))
-    window.addEventListener('pageshow', event => {
-      if (event.persisted) send('page_view', { 'ep.heard': 'bfcache' }, location.href, document.referrer)
-    })
-  })()`
-
-  interface Told {
-    /** Every request the page attempted to an analytics host. */
-    attempts: string[]
-    /** The Referer header of each of them. */
-    referrers: string[]
-    /** The hits the stand-in sent, as their parameters. */
-    hits: URLSearchParams[]
-    /** Uncaught errors in the page. */
-    errors: string[]
-    page: Page
-    context: BrowserContext
-  }
-
-  /** A visitor in a browser of their own, whose requests to the analytics hosts are answered here. */
-  async function visitor(browser: Browser, baseURL: string, consent?: 'granted' | 'denied'): Promise<Told> {
-    const context = await browser.newContext({ ...device(), baseURL })
-    const told: Told = { attempts: [], referrers: [], hits: [], errors: [], page: null, context }
-    if (consent) await context.addCookies([{ name: 'consent', value: consent, url: baseURL }])
-    await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => {
-      const url = route.request().url()
-      if (!ANALYTICS.test(url)) return route.abort('blockedbyclient')
-      told.attempts.push(url)
-      told.referrers.push(route.request().headers().referer || '')
-      if (url === TAG) return route.fulfill({ contentType: 'text/javascript', body: STAND_IN })
-      if (url.startsWith('https://www.google-analytics.com/g/collect?')) {
-        told.hits.push(new URL(url).searchParams)
-        return route.fulfill({ status: 204, body: '' })
-      }
-      return route.abort('blockedbyclient')
-    })
-    told.page = await context.newPage()
-    told.page.on('pageerror', error => told.errors.push(error.message))
-    return told
-  }
-
-  /** The end of a visit: nothing went wrong in the page meanwhile. */
-  async function leave(told: Told) {
-    expect(told.errors, 'uncaught errors in the page').toEqual([])
-    await told.context.close()
-  }
-
   // The names the site keeps in the address: the view's, and the rules question's (`ask`).
-  const VIEW = /[?&](find|kind|rulings|habitat|food|power|nest|beak|eggs|points|wingspan|cost|bonus|fanart|expansion|promo|lang|ask)=/
+  const VIEW = /[?&](find|plain|kind|rulings|habitat|food|power|nest|beak|eggs|points|wingspan|cost|bonus|fanart|expansion|promo|lang|ask)=/
 
   /**
    * No request to an analytics host says anything of the view: not in its own address, not in the
@@ -567,8 +449,6 @@ test.describe('what Analytics is told', () => {
     }
   }
 
-  const events = (told: Told) => told.hits.map(hit => hit.get('en'))
-
   /**
    * The events without the list's own 'Scroll cards', which it sends when it takes its next cards.
    * On a wide screen a list shorter than the window does that once when a card is opened over it,
@@ -581,9 +461,6 @@ test.describe('what Analytics is told', () => {
       .toBeLessThanOrEqual(all.filter(name => name === 'page_view').length)
     return all.filter(name => name !== 'Scroll cards')
   }
-
-  /** The changes of the address the stand-in heard of by itself: how it heard, and the address it then read. */
-  const heard = (hits: URLSearchParams[]) => hits.filter(hit => hit.get('ep.heard')).map(hit => `${hit.get('ep.heard')} ${hit.get('dl')}`)
 
   /** The browser shows the page again from its back/forward cache: here the event alone, sent by hand. */
   const shownAgain = (page: Page) => page.evaluate(() => {
@@ -792,6 +669,99 @@ test.describe('what Analytics is told', () => {
       expect(heard(told.hits), 'changes of the address the stand-in heard of by itself').toEqual([])
       // What the tag is told is what it read before the view was kept in the address: the list's own address.
       expect(pageViews().map(hit => hit.get('dr'))).toEqual([list, list])
+      await speaks(told, baseURL)
+      await leave(told)
+    })
+
+  // A search can be a whole sentence (sentence-search.spec.ts): it is read as filters, shown as chips
+  // under the search box, and a chip the visitor removes is written to the address beside the text, as
+  // `plain`. Both are the visitor's own words. No word of them may be in anything sent.
+  const SENTENCE = 'cheap wetland birds that tuck cards'
+  const SENTENCE_FIND = '?find=cheap%20wetland%20birds%20that%20tuck%20cards'
+  const WORDS = /cheap|wetland|tuck|plain/i
+
+  function expectNoWords(told: Told) {
+    for (const url of told.attempts) expect(decodeURIComponent(url), 'a request to an analytics host').not.toMatch(WORDS)
+    for (const hit of told.hits) {
+      for (const [key, value] of hit) expect(value, `${hit.get('en')} ${hit.get('ep.heard') || ''}: ${key}`).not.toMatch(WORDS)
+    }
+  }
+
+  test('after Accept, with a sentence typed and a chip removed from it, has no word of the search in it', async ({ browser, baseURL }) => {
+    const told = await visitor(browser, baseURL)
+    const site = `${new URL(baseURL).protocol}//${new URL(baseURL).hostname}/wingsearch/`
+    const wetland = told.page.getByRole('button', { name: 'Filter understood: Wetland. Remove.', exact: true })
+    await told.page.goto('./')
+    await banner(told.page).getByRole('button', { name: 'Accept' }).click()
+    await expect.poll(() => events(told)).toContain('page_view')
+
+    // Typed with the tag on the page, letter by letter, then one chip removed and a filter switched.
+    await told.page.locator('mat-panel-title mat-form-field').click()
+    await told.page.keyboard.type(SENTENCE)
+    await expect(wetland).toBeVisible()
+    await settled(told.page, SENTENCE_FIND)
+    await expect.poll(() => events(told)).toContain('Main search')
+    await wetland.click()
+    await expect(wetland).toHaveCount(0)
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await openFilters(told.page)
+    await toggle(told.page, 'bowl')
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland&nest=cavity,ground,platform,wild,none`)
+    await expect.poll(() => events(told)).toContain('Toggle nest')
+
+    // A card, Back and Forward across the removed chip, a page shown again, a reload.
+    await birdTile(told.page, 'Common Teal').locator('mat-card').click()
+    await expect(dialog(told.page)).toHaveCount(1)
+    await told.page.goBack()
+    await expect(dialog(told.page)).toHaveCount(0)
+    await told.page.goBack()
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await told.page.goBack()
+    await settled(told.page, SENTENCE_FIND)
+    await expect(wetland).toBeVisible()
+    await told.page.goForward()
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await expect(wetland).toHaveCount(0)
+    expect(await shownAgain(told.page), 'the query string while the event was passed round').toBe('')
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await told.page.reload()
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
+    await expect.poll(() => events(told).filter(name => name === 'page_view').length).toBe(3)
+
+    expectNoView(told)
+    expectNoWords(told)
+    for (const hit of told.hits) expect(new URL(hit.get('dl')).search, `${hit.get('en')}: the page address`).toBe('')
+    // The one change of the address the stand-in heard of by itself is the page shown again, and it
+    // read the plain address then.
+    expect(heard(told.hits)).toEqual([`bfcache ${new URL(baseURL).origin}/wingsearch/`])
+    expect(told.hits.filter(hit => hit.get('en') === 'page_view' && !hit.get('ep.heard')).map(hit => hit.get('dl'))).toEqual([site, site])
+    await speaks(told, baseURL)
+    await leave(told)
+  })
+
+  // As for any filtered list: the browser hands a tab opened from the list the list's whole address as
+  // the page it came from, here with the sentence and the removed chip in it.
+  test('after a ruling\'s card is opened in a new tab from a sentence\'s list has no word of the sentence as the page it came from',
+    async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL, 'granted')
+      const list = `${new URL(baseURL).origin}/wingsearch/`
+      await told.page.goto(`./${SENTENCE_FIND}&plain=wetland&rulings=on`)
+      const link = told.page.locator('app-ruling-card a[href*="/card/"]').first()
+      await expect(link).toBeVisible()
+      await expect.poll(() => events(told)).toContain('page_view')
+      const before = told.hits.length
+      const pageViews = () => told.hits.slice(before).filter(hit => hit.get('en') === 'page_view')
+
+      const [tab] = await Promise.all([told.context.waitForEvent('page'), link.click({ modifiers: ['ControlOrMeta'] })])
+      tab.on('pageerror', error => told.errors.push(error.message))
+      await expect(dialog(tab)).toHaveCount(1)
+      expect(await tab.evaluate(() => document.referrer)).toBe(`${list}${SENTENCE_FIND}&plain=wetland&rulings=on`)
+      await expect.poll(() => pageViews().length).toBe(1)
+
+      expectNoView(told)
+      expectNoWords(told)
+      expect(heard(told.hits), 'changes of the address the stand-in heard of by itself').toEqual([])
+      expect(pageViews().map(hit => hit.get('dr'))).toEqual([list])
       await speaks(told, baseURL)
       await leave(told)
     })
