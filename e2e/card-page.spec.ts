@@ -306,7 +306,7 @@ test('what the card says is under one line, which opens and closes from the keyb
 async function expectFoldTakesItsPress(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeInViewport({ ratio: 1 })
+  await expect(page.getByRole('region', { name: 'May Google Analytics count your visit too?' })).toBeInViewport({ ratio: 1 })
   await tiles(page).first().locator('mat-card').click()
   await shown(page, BOOBY)
 

@@ -1575,6 +1575,10 @@ test.describe('what the count without cookies is told', () => {
     await page.locator('app-daily-stats .clear-yes').click()
     await expect(page.locator('app-daily-stats .note')).toHaveText('Cleared.')
     await page.locator('app-daily-stats .done').click()
+    // The button that opened the sheet went with the cleared game, so the page hands the focus to
+    // "Results" in its head once the browser has drawn the closed sheet. A name typed before that
+    // loses the box's focus to it, and with the focus the list of names it is picked from.
+    await expect(page.locator('.open-stats')).toBeFocused()
     await guess(page, wrongGuesses(1)[0])
     await guess(page, NAME)
     await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
