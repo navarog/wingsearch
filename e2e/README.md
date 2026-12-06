@@ -11,7 +11,7 @@ npm run test:e2e                 # Playwright, Chromium, desktop 1280x800 and ph
 
 [smoke.spec.ts](smoke.spec.ts) checks that cards render;
 that a first visit shows the cookie banner,
-with the line that says what is counted of every visit,
+with the line that says what is counted of every visit where the build counts visits,
 and sends nothing to an analytics host while it waits;
 that accepting requests the GA4 tag exactly once (and once more on the next visit) and declining requests nothing,
 then or after a reload;
@@ -41,6 +41,23 @@ because there one request does leave the site:
 the count of the visit,
 once for each page that is loaded,
 and nothing else to the counter or to any other host.
+What the count is follows the build's two count lines: with a views address also the view of each page, and with no visits address nothing.
+
+[count-lines.ts](count-lines.ts) is where the tests learn what the build under test counts.
+It reads the two lines of the build's `index.html` (`<meta name="count-visits">` and `<meta name="count-views">`),
+once,
+and says what a build with those lines asks the counter for and what its pages say:
+the heading of the cookie question (`QUESTION`),
+the line about the count in the question and the footer,
+whether Birdle's sheets have their sentence,
+and the requests of a page that is loaded,
+a page that is opened and a game of Birdle.
+Each line is a switch of the site,
+and the tests follow the lines as they follow the flag of the Fan Art Pack filter:
+**a test that looks for the cookie question takes its heading from there and never writes it out**,
+and a test of what the build itself sends or says asks there.
+So no test changes when a line does.
+To try a state the build does not have, change the line in `src/index.html`, build, and run the suite.
 
 [count.spec.ts](count.spec.ts) is about the count without cookies (`src/app/count.service.ts`):
 one request to the counter when a page is first seen,
@@ -57,7 +74,7 @@ The live site and the counter are never asked.
 The page is handed stand-in addresses in place of the two lines of the build (`<meta name="count-visits">` and `<meta name="count-views">`),
 so that a test can have the views address set,
 which the build ships empty;
-the tests of the build as it ships leave the lines alone.
+the tests of the build as it is leave the lines alone and hold the build to what count-lines.ts says of them.
 What is sent:
 a first visit is one `POST` to the visits address with the path `/` and the mark of an automated browser,
 with no body,
@@ -71,9 +88,15 @@ cards,
 the rules question page and Birdle is exactly the views of the pages that were opened,
 and none for closing a card;
 seven cards opened within a quarter of a second leave no more than four requests in any second.
-The build as it ships sends the visit to the site's own address and nothing for a page view or a game of Birdle,
+The build as it is sends what its two lines say and nothing else,
+through a walk of every kind of page and a game of Birdle:
+with the visits address alone the visit,
+to the site's own address,
+and nothing for a page view or a game;
 every page it serves has the same two lines,
+each empty or the one address it is for,
 and a request to the real address is refused before it leaves where no stand-in answers for it.
+The title of that group says which state the build is in.
 Nothing is counted on a local address, under another name, inside a frame, with no visits address (the pages then say nothing of a count), or while the page is hidden.
 What is never sent:
 a made-up word in `find`,
@@ -101,15 +124,22 @@ the count then leaves through the worker with the same method,
 address and headers,
 and behind the worker a counter that cannot be reached is a 504 the worker answers with,
 one console line again.
-The last groups hold the words to what is sent (as shipped,
-with a views address,
-with no visits address,
+The last groups hold the words to what is sent (on the build as it is,
+handed a visits address alone,
+both addresses and none,
 in three of the translated languages,
 and no link to the counter anywhere) and the question on a first visit at 1280x800,
 1000x800 and 390x844:
 its buttons and the two links under it each take a press at their middle and near both ends,
 the question is inside the window,
 and its line about the count ends above the falcon.
+The footer's line is held to lines alike in length at 1280, 1000 and 720px, so that it does not end on one word alone.
+With a views address the how-to-play sheet of Birdle still shows all it says on the phone, with its sentence about the count on two lines.
+With no visits address the question is the box it always was at those three sizes:
+347 by 200px,
+its buttons and the links taking their presses,
+its four texts held to the picture under them,
+and the list where it was once the question is answered.
 Jost,
 Open Sans,
 Pangolin and Material Icons must each be declared by `@font-face` rules that name the site's own files,
@@ -1067,7 +1097,8 @@ the answer about cookies,
 and the game's record has no mark of anything sent.
 After Accept Google's tag gets its events as before and the count the same two.
 With storage refused the game is played and counted;
-after "Clear my results" the day's game played again on the same page is no second start or finish;
+after "Clear my results" the day's game played again on the same page is no second start or finish,
+and a game whose results were cleared half-way and that is then played to its end is the one start and its finish;
 and two browsers with one name are two starts and two finishes,
 each marked as an event and none with `ns`.
 

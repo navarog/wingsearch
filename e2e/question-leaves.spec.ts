@@ -1,5 +1,6 @@
 import { Page } from '@playwright/test'
 import { test, expect, searchBox, tiles } from './fixtures'
+import { COUNTS, QUESTION } from './count-lines'
 
 // On a first visit the visit-counting question stands in the search form, and from 850px wide the room
 // under the closed panel is then as tall as the question, with the row of two links (to the rules
@@ -22,6 +23,8 @@ import { test, expect, searchBox, tiles } from './fixtures'
 // and goes up by it when the question leaves, with and without the row of chips. That step has to be
 // one step, by exactly what the question was taller, with nothing sliding. A translator's words can
 // make the question taller still, and the tests on the German site hold the same there.
+// A build that counts nothing has no such line (count-lines.ts says which this build is): its English
+// question is the 200px again, and the same tests then hold the list to not moving at all.
 // On a phone (390x844), where the question and the two links, one under the other, stand between the
 // panel and the list, the first card goes up in one step, from 421 to 200. The first card starts 20px
 // under the list's top.
@@ -34,7 +37,7 @@ const PHONE = [390, 844]
 const ROOM = 300
 const SIX_CHIPS = 'cheap forest birds with a bowl nest worth at least 5 points under 50cm that don\'t eat fish'
 
-const banner = (page: Page) => page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
+const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
 /** The question in the search form, found by its place and not by its words, which are a translator's to change. */
 const question = (page: Page) => page.locator('app-search app-consent mat-card')
 /** How tall it is. */
@@ -148,7 +151,8 @@ for (const [width, height] of WIDE) {
         test(`${answer}, ${search}: the list goes up by what the question was taller than its room, in one step`, async ({ page }) => {
           await firstVisit(page, typed)
           const tall = await tallness(page)
-          expect(tall, 'the question with its line about the count is taller than the room leaves it').toBeGreaterThan(FITS)
+          if (COUNTS.visits) expect(tall, 'the question with its line about the count is taller than the room leaves it').toBeGreaterThan(FITS)
+          else expect(tall, 'the question without a line about a count is as tall as the room leaves it').toBe(FITS)
           await watch(page)
           await banner(page).getByRole('button', { name: answer }).click()
           await expect(banner(page)).toHaveCount(0)
@@ -206,7 +210,7 @@ test.describe('a first visit on the German site at 1280x800, where the question 
     await expect(tiles(page)).toHaveCount(18)
     await page.evaluate(() => document.fonts.ready)
     // The German words have arrived when the heading is no longer the English one.
-    await expect(question(page).locator('#consent-heading')).not.toHaveText('May Google Analytics count your visit too?')
+    await expect(question(page).locator('#consent-heading')).not.toHaveText(QUESTION)
     await expect.poll(() => tallness(page), 'the German question is taller than its room leaves it, which is what these tests are about')
       .toBeGreaterThan(FITS)
     await shows(page, '')

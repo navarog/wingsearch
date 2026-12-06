@@ -2,6 +2,7 @@ import { Browser, BrowserContext, Page } from '@playwright/test'
 import { STAND_IN, Told, device, events, heard, leave, visitor } from './analytics-stand-in'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, searchBox, tiles, birdTile, openFilters } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // The view in the address: the search text and every filter are kept in the query string, so a
 // link shows the same list, a reload keeps it and Back undoes the last change. These walk it the
@@ -13,7 +14,7 @@ const OSPREY = { id: 182, name: 'Osprey' }
 const AVOCET = { id: 3, name: 'American Avocet' }
 
 const dialog = (page: Page) => page.getByRole('dialog')
-const banner = (page: Page) => page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
+const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
 
 /** The address without the site's own start: `?nest=bowl`, `card/182?nest=bowl`, or nothing. */
 const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')

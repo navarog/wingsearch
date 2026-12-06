@@ -1,5 +1,6 @@
 import { Locator, Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, birdTile } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // The rules question page: a question in plain words, and the closest rulings the site holds, each
 // with its cards and its source. It is a dialog over the list at /rulings, with the question in the
@@ -62,7 +63,7 @@ test('the list links to the rules question page, which opens over it', async ({ 
 async function expectLinkClearOfCookieQuestion(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
+  const question = page.getByRole('region', { name: QUESTION })
   await expect(question).toBeInViewport({ ratio: 1 })
   await expect(entry(page)).toBeInViewport({ ratio: 1 })
 
@@ -127,7 +128,7 @@ const PAGE_CONTROLS = ['mat-form-field', 'button', 'a'].map(s => `app-ruling-fin
 async function expectEveryControlTakesItsPress(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
+  const question = page.getByRole('region', { name: QUESTION })
   await expect(question).toBeInViewport({ ratio: 1 })
   await page.evaluate(() => document.fonts.ready)
 

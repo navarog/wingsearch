@@ -178,6 +178,11 @@ export async function leave(told: Counted) {
   expect(told.errors, 'uncaught errors in the page').toEqual([])
   expect(told.others, 'requests to a host that is neither the site, the counter nor Google').toEqual([])
   expect(told.written, 'requests to the site itself that are not a GET').toEqual([])
+  // A file of the site can still be on its way through the handler above when the test is done
+  // (the worker's, or a font's). Closing the context then ends its answer under the handler, which
+  // would throw ("Fetch response has been disposed") and fail a test that has passed. The routes
+  // are taken off first, and what is in flight is let go.
+  await told.context.unrouteAll({ behavior: 'ignoreErrors' })
   await told.context.close()
 }
 

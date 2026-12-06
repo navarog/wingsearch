@@ -4,6 +4,9 @@
 //
 // The addresses are two lines of src/index.html and stand nowhere else. Emptying the first
 // switches the whole count off; filling the second switches page views and Birdle's games on.
+// Either line is the whole change, so nothing here says which state ships: each line is held to
+// being empty or the one address it is for, and the browser tests read the lines of the build
+// they are run on (e2e/count-lines.ts).
 // What is sent, and what a page then says, is held in a browser: src/app/count.service.spec.ts
 // and e2e/count.spec.ts. Run with `npm run test:data`.
 import { test } from 'node:test'

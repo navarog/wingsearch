@@ -1,4 +1,5 @@
 import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters } from './fixtures'
+import { QUESTION, SAYS } from './count-lines'
 
 // Every test here also runs the guard in fixtures.ts: no uncaught error, no failed request for
 // the site's own files, no analytics request let through. Each test runs at 1280x800 and at
@@ -22,14 +23,15 @@ const GA4_TAG = 'https://www.googletagmanager.com/gtag/js?id=G-G2MRDF5R18'
 
 test('a first visit asks before analytics, and sends nothing while it waits', async ({ page, guard }) => {
   await page.goto('./')
-  const banner = page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
+  const banner = page.getByRole('region', { name: QUESTION })
   await expect(banner).toBeVisible()
   await expect(banner.getByRole('button', { name: 'Accept' })).toBeVisible()
   await expect(banner.getByRole('button', { name: 'Decline' })).toBeVisible()
-  // What is counted without asking stands in the question itself, above what it asks about.
-  // (count.spec.ts holds the sentence to what the published site sends; this build sends nothing.)
+  // What is counted without asking stands in the question itself, above what it asks about: the
+  // sentence a build with this one's two count lines says, or none where it counts nothing.
+  // (count.spec.ts holds the sentence to what the published site sends; a build served here sends nothing.)
   await expect(banner.locator('p')).toHaveText([
-    'Every visit is counted without cookies by GoatCounter: the site you came from and your country.',
+    ...(SAYS.line ? [SAYS.line] : []),
     /^If you accept, Google Analytics counts visits and which features get used\./,
   ])
   await expect(tiles(page)).toHaveCount(18)
@@ -43,7 +45,7 @@ test('accepting loads the GA4 tag once, and the next visit loads it without aski
   await expect(tiles(page)).toHaveCount(18)
   expect(guard.blockedAnalytics).toEqual([])
 
-  const banner = page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
+  const banner = page.getByRole('region', { name: QUESTION })
   await banner.getByRole('button', { name: 'Accept' }).click()
   await expect(banner).toHaveCount(0)
   // The tag did try to load, so the block is what stopped it rather than luck.
@@ -51,7 +53,7 @@ test('accepting loads the GA4 tag once, and the next visit loads it without aski
 
   await page.reload()
   await expect(tiles(page)).toHaveCount(18)
-  await expect(page.getByRole('region', { name: 'May Google Analytics count your visit too?' })).toHaveCount(0)
+  await expect(page.getByRole('region', { name: QUESTION })).toHaveCount(0)
   await expect.poll(() => guard.blockedAnalytics).toEqual([GA4_TAG, GA4_TAG])
 })
 
@@ -59,13 +61,13 @@ test('declining sends nothing, now or on the next visit', async ({ page, guard }
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
 
-  const banner = page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
+  const banner = page.getByRole('region', { name: QUESTION })
   await banner.getByRole('button', { name: 'Decline' }).click()
   await expect(banner).toHaveCount(0)
 
   await page.reload()
   await expect(tiles(page)).toHaveCount(18)
-  await expect(page.getByRole('region', { name: 'May Google Analytics count your visit too?' })).toHaveCount(0)
+  await expect(page.getByRole('region', { name: QUESTION })).toHaveCount(0)
   await page.waitForLoadState('networkidle')
   expect(guard.blockedAnalytics).toEqual([])
 })

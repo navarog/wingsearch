@@ -1,6 +1,7 @@
 import { Page } from '@playwright/test'
-import { LIVE, LIVE_ORIGIN, SHIPPED_VISITS, counted, leave } from './count-stand-in'
+import { LIVE, LIVE_ORIGIN, counted, leave } from './count-stand-in'
 import { test, expect, tiles, openFilters } from './fixtures'
+import { COUNTER_ORIGINS, QUESTION, loads } from './count-lines'
 
 // The site serves its own fonts (src/_fonts.scss). Jost, Open Sans, Pangolin and Material Icons
 // used to come from Google's font host, so every visit told Google the visitor's address before
@@ -16,10 +17,12 @@ import { test, expect, tiles, openFilters } from './fixtures'
 // of the visit, to the counter (src/app/count.service.ts). The first test shows the build under
 // the published name for that, with the counter answered by a stand-in, and holds the first visit
 // to that one request: no script, no font and no picture of the counter's or of anybody else's.
+// What the count is follows the build's two count lines (count-lines.ts): a build with a views
+// address also sends the view of each page, and one with no visits address sends nothing at all.
 
 const FAMILIES = ['Jost', 'Open Sans', 'Pangolin', 'Material Icons']
 
-const banner = (page: Page) => page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
+const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
 
 /** Waits until nothing is still arriving: the fonts the text on the page needs, then the network. */
 async function settled(page: Page) {
@@ -89,7 +92,7 @@ async function drawnFonts(page: Page): Promise<Record<string, { web: number, sys
   return drawn
 }
 
-test('a first visit asks no other host for anything while the cookie banner waits, but the counter for the count of the visit', async ({ browser, baseURL }) => {
+test('a first visit asks no other host for anything while the cookie banner waits, but the counter for what the build counts of the visit', async ({ browser, baseURL }) => {
   const told = await counted(browser, baseURL, { asBuilt: true })
   const { page } = told
   const requests: string[] = []
@@ -116,11 +119,11 @@ test('a first visit asks no other host for anything while the cookie banner wait
   // It did ask for things: the page, its scripts and styles, the card data and art, the fonts.
   expect(requests.length).toBeGreaterThan(40)
   expect(requests.filter(url => /\.(woff2|otf)$/.test(url)).length).toBeGreaterThanOrEqual(FAMILIES.length)
-  expect(hosts.sort(), 'every host asked before the banner was answered').toEqual([LIVE_ORIGIN, new URL(SHIPPED_VISITS).origin].sort())
-  // Of the counter, the count of each of the two pages that were loaded, and nothing else. Of Google, nothing.
-  const count = `${SHIPPED_VISITS}?p=%2F&b=153`
-  expect(requests.filter(url => !url.startsWith(LIVE)), 'every request that left the site').toEqual([count, count])
-  expect(told.counts.map(({ method, url }) => `${method} ${url}`)).toEqual([`POST ${count}`, `POST ${count}`])
+  expect(hosts.sort(), 'every host asked before the banner was answered').toEqual([LIVE_ORIGIN, ...COUNTER_ORIGINS].sort())
+  // Of the counter, what this build counts of each of the two pages that were loaded, and nothing else. Of Google, nothing.
+  const counts = [...loads('list'), ...loads('card')].sort()
+  expect(requests.filter(url => !url.startsWith(LIVE)).sort(), 'every request that left the site').toEqual(counts)
+  expect(told.counts.map(({ method, url }) => `${method} ${url}`).sort()).toEqual(counts.map(url => `POST ${url}`))
   expect(told.google).toEqual([])
   await leave(told)
 })

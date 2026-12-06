@@ -1,5 +1,6 @@
 import { Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, openFilters, pressesMissed } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // On a first visit the visit-counting question is part of the page, and from 850px wide it stands in
 // the room under the closed search panel, at the right. That room is also where the chips of a search
@@ -36,7 +37,7 @@ const MANY = {
   chips: 16, notes: 1,
 }
 
-const banner = (page: Page) => page.getByRole('region', { name: 'May Google Analytics count your visit too?' })
+const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
 const chips = (page: Page) => page.locator('app-understood .understood-chip')
 const notes = (page: Page) => page.locator('app-understood .understood-note')
 

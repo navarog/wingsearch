@@ -463,13 +463,16 @@ no referrer and nothing kept;
 nothing of the address and nothing from use;
 the host a visitor came from;
 the page views and their limit of four a second with a views address,
-and nothing but the visit on the build as it ships;
+and on the build as it is what its own two lines say and nothing else;
 nothing at a local address,
 under another name,
 in a frame or while the page is hidden;
 a counter that fails;
 the count through the service worker;
 and the words about the count and the question's place on a first visit (see "The count without cookies").
+`e2e/count-lines.ts` reads the two count lines of the build under test, once, and says what a build with those lines sends and says.
+Every browser test that finds the cookie question by its heading asks it for the heading (`QUESTION`), and the tests of the build as it is ask it for the requests and the sentences.
+So no browser test changes when a line does, as none changes with the flag of the Fan Art Pack filter, and a build with either line changed is held to its own state by the same tests.
 `e2e/daily.spec.ts` holds what the count is told of a game of Birdle.
 `e2e/own-origin.spec.ts` checks the fonts (a first visit asks no other host for anything while the banner waits,
 but,
@@ -2744,8 +2747,10 @@ The things worth knowing before touching it:
   and reopens the banner at the end of the full list;
   floating the first-visit banner again turns it red.
   `e2e/chips-first-visit.spec.ts` does the same for the chips of a sentence (see "Reading a search as a sentence").
-  **The question is 460px wide at most** (`mat-card` in `consent.component.scss`).
+  **The question is 460px wide at most** (`mat-card.counting` in `consent.component.scss`).
   It was 347px until it had a line of its own about the count without cookies (see "The count without cookies").
+  On a site that counts nothing it has no such line and is the box it was: 347px at the most and, in English, 200px tall, so that the list does not move at the answer.
+  Everything below is about the question with its line.
   At 347px that line took three lines of text, four in the longest languages, and the question grew by as much.
   At 460px the line is two lines in every language of the site and the sentence under it at most four,
   so from 850px the question is one height in all of them:
@@ -2795,6 +2800,14 @@ That request is the whole count: no script of the counter's is loaded, and Googl
   **It ships empty, so nothing is sent for a page view or for a game.**
   Putting `https://navarog.goatcounter.com/count` into it switches those on.
   Emptying `count-visits` switches the whole count off, whatever the other line says, and the pages then say nothing about a count.
+  **Either line is the whole change: nothing else in the repository names the state a build is in.**
+  The pages' words follow the lines,
+  the Karma specs hand the service addresses of their own,
+  the data test and the build test hold each line to being empty or the one address it is for,
+  and the browser tests read the lines of the build under test (`e2e/count-lines.ts`).
+  So a commit that changes one line passes every test and is deployed.
+  That was tried: the data tests, Karma, the build tests and the whole browser suite were run on the source and the build of each of the three states.
+  **A browser test that looks for the cookie question takes its heading from `count-lines.ts`, never as a string of its own**, or it fails on the day a line is changed.
   The lines are read once (`COUNT_ADDRESSES`).
   The card pages, `rulings.html`, `birdle.html` and `404.html` are copies of the shell, so each has the same two lines.
   `test/count.test.mjs` holds the source to it: the two lines, each empty or the one address it is for, and no host of the counter's named anywhere else under `src` or `tools`.
@@ -2860,7 +2873,11 @@ That request is the whole count: no script of the counter's is loaded, and Googl
   A page loaded again draws the game from its record and calls neither.
   The views address counts every request, so two players behind one internet address whose browsers have the same name are two games, which a counter that kept "once" itself would take for one.
   Nothing is stored for it (the bits of `DayRecord.e` are Analytics' own), so a game is counted a second time where the browser refuses storage and the page is loaded and played again.
-  Results cleared and the day's game played again on the same page are not counted again (`uncounted`).
+  For as long as a page is open it tells each of the two once for a puzzle (`toldGames`).
+  So results cleared and the day's game played again on the same page are not counted again,
+  and a game whose results were cleared half-way has its end counted when it is played to it:
+  a start that was sent is not left without its finish.
+  Results cleared and the page loaded again are a second start, and a second finish if that game is played to its end: the record is what the clearing removes, and nothing else is kept that could say.
 - **Never more than four requests in a second.**
   The counter takes four requests a second from one internet address and browser name and refuses the fifth, and a browser writes a refused request to the console.
   `inTurn` lets four leave in any second and a tenth and sends the rest when there is room; past sixteen that wait, the newest are dropped.
@@ -2882,8 +2899,12 @@ That request is the whole count: no script of the counter's is loaded, and Googl
 - **The words follow the two lines, not the host.**
   With a visits address the cookie question is about Google Analytics alone, and its heading says so: "May Google Analytics count your visit too?".
   Its first paragraph is what is counted either way (`COUNT_WORDS.visits`), and the footer has the same sentence for good, above "Cookie settings", because the question is gone once it is answered.
+  The footer's sentence is a little longer than the footer's text is wide,
+  so its lines are made alike in length (`text-wrap: balance`):
+  broken where the width ends,
+  its last line was the one word "country.".
   With a views address a second sentence follows in both places (`COUNT_WORDS.views`), and Birdle's how-to-play and results sheets get one of their own (`countedAll` in `daily-words.ts`).
-  With no visits address the question has the heading it always had and no page speaks of a count.
+  With no visits address the question has the heading it always had, and its size (see "Cookies, consent, and preferences"), and no page speaks of a count.
   **A visitor must never read that something is counted while it is not, nor the reverse.**
   So no sentence about kinds of pages or about Birdle's games is drawn while `count-views` is empty, and a sentence that is drawn says only what the service sends.
   A local build, which sends nothing, shows what the published site says, because it is the same build.
@@ -2895,6 +2916,8 @@ That request is the whole count: no script of the counter's is loaded, and Googl
   Lithuanian and Turkish show them in English,
   as they show the question's other paragraph.
   Birdle's sentence is English in every language, like every sentence of Birdle.
+  It is two lines of the how-to-play sheet on a phone 390px wide, and with them the sheet still shows all it says on a screen 844px tall.
+  A third line, which a longer sentence was, cut the sheet's last sentence off behind its button there; on a smaller phone the sheet scrolls with or without the sentence.
   The question and the footer read them through a method (`heading()`, `counted()`), not `| translate`, because both are on screen before the language file arrives.
   The second sentence names Birdle,
   and Birdle's name is no row of the sheets (see "The daily puzzle"):
