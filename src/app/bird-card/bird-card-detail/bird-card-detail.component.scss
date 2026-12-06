@@ -1,6 +1,6 @@
 // The page of a bird or a hummingbird card. Three widths: from 1200px the card stands at 380px beside
 // the text; from 761px the same two columns, closer together; up to 760px one column (`PHONE` in the
-// component is the same number, because the template folds the tiles there).
+// component is the same number, because the template folds the related rulings there).
 $paper: #f5f6f1;
 $ink: #4a4139;
 $dark: #3d362f;
@@ -53,7 +53,7 @@ $measure: 540px;
     display: grid;
     grid-template-columns: 380px minmax(0, 1fr);
     // The card spans the first two rows. The second takes what the card is taller by, so the name and
-    // the tiles stay together at the top.
+    // the fold stay together at the top.
     grid-template-rows: auto 1fr;
     column-gap: 44px;
     align-items: start;
@@ -157,7 +157,7 @@ $measure: 540px;
     min-height: 74px;
 }
 
-// ---- the name and the tiles ----
+// ---- the name and the fold ----
 
 .head {
     .name {
@@ -189,7 +189,8 @@ $measure: 540px;
     }
 }
 
-// The folds a phone gets: one in place of the open tiles, and one over the related rulings.
+// The folds: one over what the card says (its tiles and its power in words), at every width, and
+// on a phone one over the related rulings.
 .fold,
 .related {
     border: 1px solid $line;
@@ -206,70 +207,10 @@ $measure: 540px;
     }
 }
 
-// ---- the power and the appendix entry ----
+// ---- the appendix entry ----
 
 .how {
     padding-top: 26px;
-}
-
-.power {
-    display: flex;
-    align-items: flex-start;
-    gap: 8px;
-    margin: 0 -8px 20px;
-    padding: 20px 34px 22px 40px;
-    border: 1px solid $line;
-    border-radius: 6px;
-    font-family: "Open Sans", sans-serif;
-    font-variation-settings: "wdth" 75;
-    font-stretch: 75%;
-    font-size: 20px;
-    line-height: 1.32;
-    // The darkest of the bands is the brown one, and this is 4.5 to 1 on it (#2e2924 was 4.0).
-    color: #231f1b;
-
-    // The card's own bands. Named here exactly as the card component names them, so the build serves
-    // each of them once.
-    &.brown,
-    &.pink,
-    &.teal,
-    &.yellow {
-        border: 0;
-        border-radius: 0;
-        background-position: center;
-        background-repeat: no-repeat;
-        background-size: 100% 100%;
-    }
-
-    &.brown {
-        background-image: url('../../../assets/powers/brown.webp');
-    }
-
-    &.pink {
-        background-image: url('../../../assets/powers/pink.webp');
-    }
-
-    &.teal {
-        background-image: url('../../../assets/powers/teal.webp');
-    }
-
-    &.yellow {
-        background-image: url('../../../assets/powers/yellow.webp');
-    }
-
-    .power-icons {
-        display: flex;
-        flex-direction: column;
-        gap: 3px;
-        flex: none;
-    }
-
-    .intro {
-        font-family: $head;
-        font-size: 1.05em;
-        letter-spacing: 0.04em;
-        text-transform: uppercase;
-    }
 }
 
 h2 {
@@ -425,7 +366,8 @@ h2 {
         grid-template-columns: clamp(260px, 36%, 330px) minmax(0, 1fr);
     }
 
-    // Nothing stands under it there, so its credit needs no room held.
+    // On most pages nothing stands under it there, so its credit needs no room held. A page that
+    // goes on with the bird side holds it: the last rules of this file.
     .with-plate .sheet > .hero,
     .with-plate .sheet.hummingbird > .hero {
         grid-column: 1 / -1;
@@ -442,10 +384,6 @@ h2 {
     .head .scientific {
         font-size: 26px;
         margin-bottom: 14px;
-    }
-
-    .power {
-        font-size: 18px;
     }
 }
 
@@ -505,12 +443,6 @@ h2 {
         padding-top: 22px;
     }
 
-    .power {
-        margin: 0 -6px 18px;
-        padding: 14px 24px 16px 28px;
-        font-size: 17px;
-    }
-
     h2 {
         font-size: 24px;
     }
@@ -532,5 +464,26 @@ h2 {
         max-width: 400px;
         margin: 24px auto 0;
         --caption-room: 0px;
+    }
+}
+
+// ---- a page that goes on under its plate ----
+
+// Below 1200px the plate comes after everything the card says, and on most pages nothing stands
+// under it. A bird's page that has the bird side goes on there, and that part moved down as far as
+// the credit is tall when the file of credits came. So on such a page the credit's room is held
+// below 1200px too. It is the room of the narrowest column a plate has (270px wide, from 1200 to
+// 1423px), and that is enough for every credit here: below 1200px a credit is nowhere narrower than
+// in that column (288px on a screen 320px wide, 330px from 761px), and the same words in a wider
+// box take no more lines. The number is that column's, above: a plate import that raises it there
+// raises it here, and test/bird-side.test.mjs fails until it does.
+// e2e/bird-side.spec.ts measures that nothing under the plate moves. Under a shorter credit the
+// rest of the room is empty paper above the bird side.
+// One rule, for a bird's page: no hummingbird has the bird side. If one ever has, this rule holds
+// the bird's room on its page too, which is more than a hummingbird's credit needs. A rule of its
+// own for that page was here and took this file over the size at which the build warns.
+@media (max-width: 1199px) {
+    .with-plate .sheet:has(> .bird-side) > .hero {
+        --caption-room: 282px;
     }
 }

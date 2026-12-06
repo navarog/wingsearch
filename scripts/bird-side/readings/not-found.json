@@ -1,0 +1,78 @@
+{
+ "about": "The second reading of every “read for it, and not found” note of the bird side: the small note behind a line such as “No book we have read gives its weight.” The reader was a language model. It was given the note, every page it names as the scan’s text layer has it, and what was read from the bird’s Wikidata item, and answered whether everything the note claims holds. `verdict` is “true”, “false” or “doubt”. A note of a page that is not in this list, word for word, counts as not read, and test/bird-side.test.mjs fails.",
+ "readings": [
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "span",
+   "note": "Buller, 1873, pp. 216–219: gives the folded wing (“wing, from flexure, 4·75”), not the spread of both wings. Buller, 1888, vol. 2, pp. 9–10: none. Wikidata, item Q901136, read on 4 December 2026 at 20:23 UTC: no wingspan.",
+   "verdict": "true",
+   "what": "Page 216 of Buller 1873 has “Total length 8 inches; wing, from flexure, 4°75; tail 2; bill, following the curva-ture, 1°4” (the text layer shows the middle dot as a degree sign): the quoted words stand there, and they are the folded wing measured from its bend, not a spread of both wings. Pages 217, 218 and 219 give no spread either (218 only tells of the bird “slightly extending the wings” as it trots off; 219 gives the eggs, 1.35 by 1.05 inch, and the breast band, .75 of an inch); page 220, which is outside the note's range and ends the account, holds no measure at all. Buller 1888, vol. 2, page 9 repeats “Total length 8 inches; wing, from flexure, 4 ‘75 ; tail 2” and page 10 gives only the eggs' size, so “none” is right for a wingspan, though the note does not say that this edition gives the same folded wing as the first. The text layer of page 9 has lost the left ends of about twenty lines and most of the last line of the chick's description (all that is left is “‘ip ; leg,”); the lines that can be set beside the 1873 text hold no measure, and what is left of the lost line is about the chick's bill and legs, but those few words cannot be read in this file. wikidata.json has \"wingspan\": [] for Q901136 (\"read\": true), and the item page was fetched at 2026-12-04T20:23:32Z, which agrees with the note's time. Nothing in the note goes beyond the files; whether the 1888 account runs on to page 11 cannot be told from them, and the note does not claim it. The lines the text layer has lost on p. 9 of Buller, 1888, were then read on the picture of that page: they tell of the chick’s bill, legs and feet (“In a more advanced state the bill is greyish black, brownish at the tip; legs and feet greyish olive.”) and give no weight and no spread of the wings.",
+   "pages_read": [
+    "buller1873, p. 216",
+    "buller1873, p. 217",
+    "buller1873, p. 218",
+    "buller1873, p. 219",
+    "buller1873, p. 220",
+    "buller1888-2, p. 9",
+    "buller1888-2, p. 10"
+   ],
+   "reader": "a language model that was given the note, the named pages as the scans’ text layers have them, and what was read from the Wikidata item; nothing else of the work",
+   "on": "2026-12-05"
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "weight",
+   "note": "Buller, 1873, pp. 216–219, and Buller, 1888, vol. 2, pp. 9–10: none. Wikidata, item Q901136, read on 4 December 2026 at 20:23 UTC: one mass, 11.4 gram, marked as a weight at birth; none of a grown bird.",
+   "verdict": "true",
+   "what": "None of pages 216, 217, 218 and 219 of Buller 1873 gives a weight: the only measures are lengths (216: “Total length 8 inches; wing, from flexure, 4°75; tail 2 … tarsus 1; middle toe and claw 1:05”; 217: “about 6 lines” of the bill; 219: the eggs, “1°35 inch in length by 1-05 in breadth”, and the breast band, “*75 of an inch”). Page 220, outside the note's range, holds no weight either. Buller 1888, vol. 2, pages 9 and 10 give the same lengths and the eggs' size and no weight. The text layer of page 9 has lost the left ends of about twenty lines and most of the last line of the chick's description (“‘ip ; leg,” is all that is left of it); the lines that can be set beside the 1873 text hold no weight and the lost line is about the chick's bill and legs, but its few missing words cannot be read in this file. wikidata.json has exactly one mass for Q901136, \"11.4 gram\" with the qualifier \"object of statement has role birth weight\" and one reference, and no other mass; the item page was fetched at 2026-12-04T20:23:32Z, which agrees with the note's time. Nothing in the note goes beyond the files. The lines the text layer has lost on p. 9 of Buller, 1888, were then read on the picture of that page: they tell of the chick’s bill, legs and feet (“In a more advanced state the bill is greyish black, brownish at the tip; legs and feet greyish olive.”) and give no weight and no spread of the wings.",
+   "pages_read": [
+    "buller1873, p. 216",
+    "buller1873, p. 217",
+    "buller1873, p. 218",
+    "buller1873, p. 219",
+    "buller1873, p. 220",
+    "buller1888-2, p. 9",
+    "buller1888-2, p. 10"
+   ],
+   "reader": "a language model that was given the note, the named pages as the scans’ text layers have them, and what was read from the Wikidata item; nothing else of the work",
+   "on": "2026-12-05"
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "weight",
+   "note": "Coues, 1903, vol. 2, pp. 669–670: none. Wikidata, item Q30535, read on 4 December 2026 at 20:23 UTC: no mass.",
+   "verdict": "true",
+   "what": "Pages 669 and 670 of Coues 1903, vol. 2 hold the whole account of F. peregrinus anatum and give no weight. The measures on page 670 are “length of a good-sized 9 I'J.OO; extent 45.00; wing 14.50; tail 7.00” (the female, length 19.00 as the OCR garbles it), the male's “wing 12.50; tail 6.00”, a usual range of wing, tail and tarsus, and the eggs' size; page 669 has only “about 2 inches from tip” of a quill. So these pages do give a wingspan (extent 45.00, in inches), which the note, being about weight, does not deny. The rest of page 670 (Peale's Peregrine and the start of the Pigeon Hawk) has no weight either. wikidata.json has \"mass\": [] for Q30535 (\"read\": true; it does hold a wingspan, \"1.02 metre\"), and the item page was fetched at 2026-12-04T20:23:22Z, which agrees with the note's time. Nothing in the note goes beyond the files.",
+   "pages_read": [
+    "coues1903-2, p. 669",
+    "coues1903-2, p. 670"
+   ],
+   "reader": "a language model that was given the note, the named pages as the scans’ text layers have them, and what was read from the Wikidata item; nothing else of the work",
+   "on": "2026-12-05"
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "weight",
+   "note": "Cassin, p. 9; Coues, 1903, vol. 2, pp. 595–596; Beal, 1911, pp. 43–44; Ridgway, 1914, pp. 100–107: none. Wikidata, item Q368657, read on 4 December 2026 at 20:23 UTC: no mass.",
+   "verdict": "true",
+   "what": "Cassin page 9 is two quoted tellings of the bird's acorn stores and holds no measure of the bird at all. Coues pages 595–596 give “Length (average of [male and female]) 9.50; extent 18.00 ; wing about 5.50 ; tail 3.75”, “no adult under 8.80 long X 17. 00 in ex-tent, ranging thence up to 9.90 X 18.70” and, for bairdi, “extent over 18.00”, so a wingspan but no weight (page 595 also has the Red-headed Woodpecker's “extent 16.00-18.00”). Beal pages 43–44 give only shares of the food in per cent from 84 stomachs. Ridgway pages 100–107 give length of skins, wing, tail, culmen, tarsus and toe in millimetres for three subspecies, in the text and in tables (e.g. “length (skins), 191-235 (213); wing, 131.5-151 (141.1)”), and no weight; page 100 opens with the end of another woodpecker's list of names. wikidata.json has \"mass\": [] for Q368657 (\"read\": true), and the item page was fetched at 2026-12-04T20:23:27Z, which agrees with the note's time. Nothing in the note goes beyond the files, but its claim for Cassin is one page: Ridgway page 107 cites Cassin's account as beginning on page 7 (“Cass1n, Illustr. Birds Calif., Tex., etc., 1856, 7, part, pl. 2”), and only page 9 is named and in the folder; Ridgway's own account of bairdi also runs on past page 107.",
+   "pages_read": [
+    "cassin1856, p. 9",
+    "coues1903-2, p. 595",
+    "coues1903-2, p. 596",
+    "beal1911, p. 43",
+    "beal1911, p. 44",
+    "ridgway1914, p. 100",
+    "ridgway1914, p. 101",
+    "ridgway1914, p. 102",
+    "ridgway1914, p. 103",
+    "ridgway1914, p. 104",
+    "ridgway1914, p. 105",
+    "ridgway1914, p. 106",
+    "ridgway1914, p. 107"
+   ],
+   "reader": "a language model that was given the note, the named pages as the scans’ text layers have them, and what was read from the Wikidata item; nothing else of the work",
+   "on": "2026-12-05"
+  }
+ ]
+}

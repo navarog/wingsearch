@@ -1,0 +1,328 @@
+// The bird side on a narrower screen, or with larger text: the pictures narrower, then everything in
+// one column, then a phone. After the other stylesheets, whose rules these change.
+@use 'ink' as *;
+
+@media (max-width: $narrow) {
+    .p-fun {
+        grid-template-columns: minmax(0, 1fr) 300px;
+        column-gap: 32px;
+    }
+
+    .look.with-figure {
+        grid-template-columns: minmax(0, 1fr) 260px;
+        column-gap: 32px;
+    }
+
+    .nbs {
+        gap: 0 24px;
+    }
+
+    .nb {
+        & + .nb {
+            padding-left: 24px;
+        }
+
+        .n {
+            font-size: 3.5rem;
+        }
+    }
+}
+
+@media (max-width: $column) {
+    // The picture, then the facts.
+    .p-fun {
+        display: flex;
+        flex-direction: column;
+
+        > .title {
+            order: 0;
+        }
+    }
+
+    figure.hero {
+        order: 1;
+        align-self: center;
+        width: 100%;
+        max-width: 420px;
+        margin: 0 0 8px;
+
+        &.tall {
+            max-width: 290px;
+        }
+    }
+
+    .facts {
+        order: 2;
+    }
+
+    .look.with-figure,
+    .p-names {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .look.with-figure figure {
+        width: 100%;
+        max-width: 300px;
+        margin: 14px auto 0;
+    }
+
+    .p-names .blocks {
+        margin-bottom: 14px;
+    }
+}
+
+// ---- a phone ----
+
+@media (max-width: $phone) {
+    :host {
+        margin-top: 16px;
+        padding-top: 14px;
+        font-size: 1.125rem;
+    }
+
+    .intro {
+        font-size: 1.125rem;
+    }
+
+    .part {
+        margin-top: 30px;
+        padding-top: 20px;
+
+        &.first {
+            margin-top: 12px;
+        }
+
+        .title {
+            margin-bottom: 10px;
+            font-size: 1.9375rem;
+        }
+    }
+
+    .p-sources .title {
+        font-size: 1.625rem;
+    }
+
+    figure.hero {
+        align-self: stretch;
+        max-width: none;
+
+        .mat {
+            padding: 7px;
+        }
+
+        &.tall {
+            max-width: none;
+
+            .mat {
+                max-width: 250px;
+                margin: 0 auto;
+            }
+        }
+    }
+
+    .facts > li {
+        grid-template-columns: 2.5rem minmax(0, 1fr);
+        column-gap: 10px;
+        padding: 13px 0;
+
+        &::before {
+            font-size: 2.875rem;
+        }
+    }
+
+    .big {
+        font-size: 1.3125rem;
+    }
+
+    .blk .big {
+        font-size: 1.25rem;
+    }
+
+    // Where two lines each end in an "i", the lines stand far enough apart for two fingers' areas
+    // of 44px: this rule and the ones like it below (the key, the legend, the names).
+    .more {
+        margin-top: 18px;
+        font-size: 1.125rem;
+    }
+
+    .tiles {
+        gap: 10px;
+    }
+
+    .tile {
+        flex: 1 1 6.5rem;
+        min-width: 6.5rem;
+        padding: 12px 6px 10px;
+
+        svg {
+            width: 60px;
+            height: 60px;
+        }
+
+        .word {
+            font-size: 1.125rem;
+        }
+    }
+
+    .nbs {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .nb {
+        & + .nb {
+            padding-top: 14px;
+            padding-left: 0;
+            border-top: 1px solid $line;
+            border-left: 0;
+        }
+
+        .n {
+            font-size: 3.625rem;
+        }
+    }
+
+    // The ruler: the name on a line of its own, then the bar and its number; every line keeps its label.
+    .r-row {
+        grid-template-columns: minmax(0, 1fr) 6.125rem;
+        column-gap: 10px;
+        min-height: 0;
+
+        .r-name {
+            grid-column: 1 / -1;
+            padding-top: 8px;
+            font-size: 1rem;
+        }
+    }
+
+    .r-axis .r-name {
+        display: none;
+    }
+
+    .r-track {
+        height: 36px;
+    }
+
+    .r-bar {
+        top: 9px;
+    }
+
+    .r-span {
+        top: 17px;
+    }
+
+    .r-val {
+        font-size: 1.0625rem;
+    }
+
+    .shares {
+        .r-row {
+            grid-template-columns: minmax(0, 1fr) 6.5rem;
+        }
+
+        .r-val {
+            white-space: normal;
+        }
+
+        .r-name {
+            gap: 6px;
+            font-size: 1.125rem;
+
+            svg {
+                width: 30px;
+                height: 30px;
+            }
+        }
+
+        .num {
+            font-size: 1.0625rem;
+            line-height: 1.15;
+        }
+    }
+
+    .num {
+        font-size: 1.125rem;
+    }
+
+    .key {
+        row-gap: 22px;
+        font-size: 1.125rem;
+    }
+
+    .legend {
+        .kind {
+            font-size: 1.25rem;
+        }
+
+        .places {
+            margin-top: 12px;
+            font-size: 1.125rem;
+
+            > li {
+                padding: 11px 0;
+            }
+        }
+
+        .place + .as {
+            margin-top: 22px;
+        }
+    }
+
+    .namelist {
+        > li {
+            grid-template-columns: 6rem minmax(0, 1fr);
+            column-gap: 10px;
+        }
+
+        .y {
+            font-size: 1.75rem;
+        }
+
+        .nm {
+            font-size: 1.1875rem;
+        }
+
+        .one + .one {
+            margin-top: 20px;
+        }
+    }
+
+    // A finger's size for a link that leaves the site: room above and below its line, as much as
+    // makes its box 44px tall, and its words on the line of the text before them. With large text
+    // on a narrow phone its words are longer than the line, and then they break; the mark stays
+    // beside the last of them.
+    .out {
+        display: inline-flex;
+        align-items: center;
+        align-items: last baseline;
+        box-sizing: border-box;
+        max-width: 100%;
+        min-height: 44px;
+        // Half of what a line lacks to 44px; 8px for a browser that does not know the unit.
+        padding: 8px 0;
+        padding: max(0px, (44px - 1lh) / 2) 0;
+        vertical-align: baseline;
+        white-space: normal;
+
+        mat-icon {
+            flex: none;
+        }
+    }
+
+    .pop {
+        font-size: 1rem;
+
+        .pop-head {
+            padding: 10px 12px 4px 16px;
+        }
+
+        // A finger's size.
+        .shut {
+            min-height: 44px;
+            padding: 3px 18px;
+        }
+
+        .pop-body {
+            padding: 0 16px 14px;
+        }
+    }
+}
