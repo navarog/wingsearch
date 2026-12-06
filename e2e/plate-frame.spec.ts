@@ -129,12 +129,14 @@ function around(at: Awaited<ReturnType<typeof lie>>, [left, top, width, height]:
  * The box of what is drawn in a picture of the frame, in CSS pixels from the frame's own corner:
  * every pixel that is not the frame's white. The frame's line and its round corners are left out
  * (five pixels at each edge, which is less than half of the narrowest margin).
+ * `perPixel` is how many pixels of the picture make a CSS pixel, each way.
  */
-function drawn(screenshot: Buffer) {
+function drawn(screenshot: Buffer, perPixel = 1) {
   const { width, height, data } = PNG.sync.read(screenshot)
   const found = { left: width, top: height, right: -1, bottom: -1 }
-  for (let y = 5; y < height - 5; y++) {
-    for (let x = 5; x < width - 5; x++) {
+  const edge = Math.round(5 * perPixel)
+  for (let y = edge; y < height - edge; y++) {
+    for (let x = edge; x < width - edge; x++) {
       const at = (y * width + x) * 4
       if (data[at] > 242 && data[at + 1] > 242 && data[at + 2] > 242) continue
       found.left = Math.min(found.left, x)
@@ -143,7 +145,10 @@ function drawn(screenshot: Buffer) {
       found.bottom = Math.max(found.bottom, y + 1)
     }
   }
-  return { ...found, width, height }
+  return {
+    left: found.left / perPixel, top: found.top / perPixel, right: found.right / perPixel, bottom: found.bottom / perPixel,
+    width: width / perPixel, height: height / perPixel,
+  }
 }
 
 // The script that measures the boxes reads each picture's bytes itself (scripts/plates/webp-alpha.mjs,
@@ -250,13 +255,15 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 
         // The same by what is on the screen: the pixels of the frame that are not white are the
         // bird, and they reach from margin to margin. A plate's edge is soft and the picture is
-        // drawn at another size than its own, so the drawn box may end three pixels short. It may
-        // end in the pixel after the one its edge is in: a phone's screenshot is scaled from 2.75
-        // device pixels to one, and a hard dark edge (the ground under the American Avocet's
-        // feet) then reaches faintly into the next row. An edge that fades ends where it is too
-        // faint to see.
+        // drawn at another size than its own, so the drawn box may end three pixels short or one over.
+        // An edge that fades ends where it is too faint to see.
+        // The screenshot is read in the pixels of the device, of which a phone has three to a CSS
+        // pixel each way. Scaled down to CSS pixels, each is a mix of nine, and a hard dark edge
+        // (the ground under the American Avocet's feet) then shows in the row after the one it
+        // ends in: 1.62px past the box where it is drawn 1.28px past it.
         await expect(pagePlate(page).locator('img')).toBeVisible()
-        const seen = drawn(await frameOf(page).screenshot({ scale: 'css', animations: 'disabled' }))
+        const perPixel = await page.evaluate(() => devicePixelRatio)
+        const seen = drawn(await frameOf(page).screenshot({ scale: 'device', animations: 'disabled' }), perPixel)
         const border = at.inner.left - at.line.left
         const faint = (plate.faint?.bottom ?? 0) * at.picture.width / PICTURE.width
         const expected = {
@@ -264,11 +271,11 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
           top: border + room.top, bottom: border + at.inner.height - room.bottom - faint,
         }
         for (const side of ['left', 'top'] as const) {
-          expect(seen[side], `${said}: the ${side} of what is drawn`).toBeGreaterThanOrEqual(expected[side] - 2)
+          expect(seen[side], `${said}: the ${side} of what is drawn`).toBeGreaterThan(expected[side] - 1.5)
           expect(seen[side], `${said}: the ${side} of what is drawn`).toBeLessThan(expected[side] + 3.5)
         }
         for (const side of ['right', 'bottom'] as const) {
-          expect(seen[side], `${said}: the ${side} of what is drawn`).toBeLessThanOrEqual(expected[side] + 2)
+          expect(seen[side], `${said}: the ${side} of what is drawn`).toBeLessThan(expected[side] + 1.5)
           expect(seen[side], `${said}: the ${side} of what is drawn`).toBeGreaterThan(expected[side] - 3.5)
         }
 

@@ -773,6 +773,8 @@ nothing may scroll sideways and the credit must begin right under the frame.
 With the file of boxes and the file of credits both held back,
 the frame must have its height before either is there,
 and nothing in the page may move when the first arrives,
+The screenshot is read in the pixels of the device, of which the phone has three to a CSS pixel each way: scaled down to CSS pixels, a hard dark edge shows a row further out than it is drawn.
+One of the nine is a plate this site edited, whose perch fades where it was cut: by the pixels it ends where the fade is too faint to tell from the frame's white, which the spec says for that plate.
 when the second does and when the picture is drawn,
 with the boxes last on two pages and the credits last on two.
 What a card on the page does inside itself is left out there: a card fits its own text when its symbols arrive, and `fit-text.spec.ts` and `card-page.spec.ts` hold that.
