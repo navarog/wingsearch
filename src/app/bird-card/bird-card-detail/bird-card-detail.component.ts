@@ -4,11 +4,11 @@ import {
 } from '@angular/core'
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { Store } from '@ngrx/store'
-import { combineLatest, Observable, Subscription } from 'rxjs'
+import { combineLatest, firstValueFrom, Observable, Subscription } from 'rxjs'
 import { map, take } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard, isHummingbirdCard } from '../../store/app.interfaces'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
-import { beakDirectionIcons, fanArtBeakDiffers, hasFanArtCard } from '../../store/fan-art'
+import { CommunityArtService } from '../../fan-art/community-art.service'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
 import { BirdSide, BirdSideService } from '../../bird-side/bird-side.service'
 import { CardPageData } from '../card-page-dialog'
@@ -55,6 +55,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private species = inject(SpeciesLinksService)
   private wayBack = inject(WayBackService)
   private birdSides = inject(BirdSideService)
+  private communityArt = inject(CommunityArtService)
   private injector = inject(Injector)
   private zone = inject(NgZone)
 
@@ -176,6 +177,15 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // from being read. The bird's own picture and the other backgrounds are not waited for: they take no
   // room, so nothing moves when they come. Neither are the species links, whose place is held.
   //
+  // The file that says which pictures players have sent of the bird is waited for as well: the "Fan
+  // art" part draws them from it, and says from it that a bird has none, so a page shown before it
+  // has answered would change under the reader. It is asked for once a visit, so every card after
+  // the first has the answer at once; a file that cannot be fetched answers too. A request that
+  // does not answer is waited for by the first page of the visit, for that page's own limit, and by
+  // no page after it (`ANSWER_WITHIN` of `CommunityArtService`): the part shows what the file
+  // brings when it comes. The pictures of that part are not waited for: each has its place, at its
+  // own shape, before it arrives.
+  //
   // `again` is the card the page already has, come in the visitor's language. A page that is shown is
   // not taken away for it: its words change where they stand, as they did before pages were held back.
   // A page that is still held goes on waiting, now for the symbols and the faces its new words ask
@@ -202,14 +212,17 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
         if (!sheet || held !== this.held)
           return
         sheet.getBoundingClientRect()
-        // Not the plate's picture: its place is held, a frame of the shape of what the plate shows.
+        // Not the plate's picture, and not a picture of the "Fan art" part: the plate's place is held, a frame
+        // of the shape of what the plate shows, and the place of each picture of the part at the picture's
+        // shape; those of the part are only asked for when they come near the screen.
         const pictures = Array.from(sheet.querySelectorAll('img'))
-          .filter(picture => !picture.complete && !picture.closest('app-page-plate'))
+          .filter(picture => !picture.complete && !picture.closest('app-page-plate, app-fan-art .piece'))
         const arrived = (picture: HTMLImageElement) => new Promise<void>(done => {
           picture.addEventListener('load', () => done(), { once: true })
           picture.addEventListener('error', () => done(), { once: true })
         })
-        Promise.all([document.fonts?.ready, ...pictures.map(arrived)]).then(frame).then(frame).then(show, show)
+        const playersPictures = firstValueFrom(this.communityArt.art())
+        Promise.all([document.fonts?.ready, playersPictures, ...pictures.map(arrived)]).then(frame).then(frame).then(show, show)
       }, { injector: this.injector })
     })
   }
@@ -258,22 +271,6 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // bird by replacing `data`, so anything worked out once would describe the previous card.
   get hummingbird(): boolean {
     return isHummingbirdCard(this.data.card)
-  }
-
-  get hasFanArtCard(): boolean {
-    return hasFanArtCard(this.data.card)
-  }
-
-  get fanArtBeakDiffers(): boolean {
-    return fanArtBeakDiffers(this.data.card)
-  }
-
-  get fanArtBeakIcons(): string {
-    return beakDirectionIcons(this.data.card['Fan art beak direction'])
-  }
-
-  get regularBeakIcons(): string {
-    return beakDirectionIcons(this.data.card['Beak direction'])
   }
 
   // The heading the dialog always gave the general rulings a card shares with others.

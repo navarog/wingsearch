@@ -4955,6 +4955,36 @@
     "Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.": {
       "Translated": null
     },
+    "Fan art": {
+      "Translated": null
+    },
+    "adapted to fit the card": {
+      "Translated": null
+    },
+    "No fan art for this bird yet.": {
+      "Translated": null
+    },
+    "Submit your art": {
+      "Translated": null
+    },
+    "opens GitHub in a new tab": {
+      "Translated": null
+    },
+    "You need a GitHub account. The picture must be your own work and not made with AI.": {
+      "Translated": null
+    },
+    "{bird}, fan art by {artist}": {
+      "Translated": null
+    },
+    "Drawn by Robbie with the help from {name}": {
+      "Translated": null
+    },
+    "By {artist}": {
+      "Translated": null
+    },
+    "The picture is the artist's own and is used with permission": {
+      "Translated": null
+    },
     "Loading\u2026": {
       "Translated": null
     }

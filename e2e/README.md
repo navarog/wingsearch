@@ -325,6 +325,60 @@ The test loads four pages and holds each that was shown within the half second t
 With less motion asked for the sign must not fade: it is there, whole, when the half second is over.
 And at 320px wide the sign of the longest name must be inside the window, under the bar.
 
+[fan-art-section.spec.ts](fan-art-section.spec.ts) is about the "Fan art" part of that page.
+The players' pictures in it are made up:
+the pack has none,
+so the test answers the request for the players' file with records of its own and the requests for their pictures with a flat colour it makes when it runs.
+Four birds are opened,
+one with Robbie's drawing,
+one with a card in the Fan Art Pack,
+one with a made-up picture from a player and one with nothing,
+each with the silhouettes,
+with Robbie's birds and with the historical plates chosen as "Bird display":
+the part must hold the same pictures,
+credits,
+headings and link each time,
+and the card at the top must follow the choice.
+The same must hold when the choice is changed in the select during the visit.
+A bird with Robbie's drawing and a player's picture must show both, Robbie's first, each in a place of its file's shape.
+A hummingbird's page must have the part and a bonus card's dialog must not.
+A player's name that is written as markup must be shown as the letters it is.
+A made-up picture that is shown by its artist's permission must be credited with the name and the sentence that says so, and with no name of a licence and no link to one.
+The link's address is read letter for letter for a name with an apostrophe and for names with a letter outside the plain Latin ones,
+and must be the same in German,
+from a filtered list and with the plates chosen.
+Every link of the part is pressed with the stand-in for the analytics tag listening (the press is kept from opening anything), and the tag must hear of nothing.
+On a first visit,
+with the cookie question unanswered,
+at 1280x800,
+1000x800 and 390x844,
+every link of the part must take a press at the middle of each of its lines,
+and the link to the form must be 44px tall.
+At 320, 390, 768, 1280 and 1920px nothing of the part may lie on anything else of the page or reach out of the sheet, and the page's parts must stand in their order.
+The Acorn Woodpecker's page goes on with the part about the bird itself, which must come after the fan art, and after the plate where one is shown.
+With the pictures held back until the page is shown, nothing may move when they arrive: no layout shift, every element where it was, and the card's place is written into the report.
+That test opens the American Avocet, whose page ends with the fan art: the part about the bird itself puts a picture of its own in late, which [bird-side.spec.ts](bird-side.spec.ts) holds.
+The page must not be shown before the players' file has answered;
+with a file that never answers it must be shown after its three seconds,
+and when the file then comes nothing outside the part may move.
+With such a file the first card opened from the list must be held for those three seconds and the three cards opened after it for less than half of them,
+by the page's own clock,
+with one request for the file in the whole visit;
+when the file then comes,
+the page that is open must say what it brought.
+After a file that could not be fetched,
+a page that goes on to another card by a ruling's link must ask for the file again and say what it holds on that card,
+and on the first card again after Back,
+with the part still the one the page was made with.
+A picture that does not arrive must leave its place and its credit standing and no broken picture.
+A picture of the part must be `loading="lazy"`,
+with its file's size written on it,
+and asked for once,
+also after the page was scrolled away from it and back;
+when the browser asks for it is not held (Chromium asks before any scrolling),
+and how far below the first screen its place begins is written into the report.
+And the page a card's address is served with, with scripts switched off, must show the part as text with the same link.
+
 [card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) is the one spec that runs in a browser with its scrollbars drawn:
 Playwright starts Chromium with `--hide-scrollbars`,
 and this file starts it without (`launchOptions` at the top of the file, which gives it a browser of its own).

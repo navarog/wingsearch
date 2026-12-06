@@ -55,7 +55,8 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
     return !!art && new RegExp(`/${id}\\.webp`).test(art.style.backgroundImage)
       && sheet().querySelector('h1')?.textContent === name
       && !sheet().querySelector('.rail.links-pending')
-      && [...sheet().querySelectorAll('img')].every(img => img.complete)
+      // Not the pictures of the fan art, which are asked for when they come near the screen: further down.
+      && [...sheet().querySelectorAll('img')].every(img => img.complete || !!img.closest('app-fan-art .piece'))
       // With the plates chosen: the credit under the page's plate has arrived.
       && (!plate || !!sheet().querySelector('app-page-plate figcaption .credit'))
   }
@@ -72,6 +73,13 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
       if (performance.now() - since > 15000) return [`the plate on the page of ${name} was not there after 15 s`]
       await frame()
     }
+  }
+  // The pictures of the fan art are asked for when their places come near the screen, as a reader gets there.
+  const art = () => [...sheet().querySelectorAll<HTMLImageElement>('app-fan-art .piece img')]
+  for (const picture of art()) picture.scrollIntoView({ block: 'nearest' })
+  while (!art().every(picture => picture.complete)) {
+    if (performance.now() - since > 15000) return [`the fan art on the page of ${name} was not there after 15 s`]
+    await frame()
   }
   // What the card says is folded at every width, and on a phone the related rulings are too; both
   // are looked at open.
@@ -115,7 +123,8 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
   }
   for (const [selector, what] of [['.tile', 'its tile'], ['app-bonus-strip li', 'its bonus card\'s place'], ['.rules', 'the rulings'],
     ['details.related', 'the related rulings\' fold'], ['.species-links', 'the links under the card'],
-    ['.note', 'the appendix entry'], ['.tiles > .power', 'the power\'s row'], ['.fan-art', 'the Fan Art line'], ['.head', 'the name\'s column'],
+    ['.note', 'the appendix entry'], ['.tiles > .power', 'the power\'s row'], ['.fan-art', 'the Fan Art line'], ['app-fan-art', 'the fan art'],
+    ['app-fan-art .piece', 'a picture of the fan art and its credit'], ['.head', 'the name\'s column'],
     ['.rail', 'the card\'s column'], ['app-page-plate', 'the plate\'s place'], ['app-page-plate figcaption', 'the plate\'s credit']])
     for (const box of paper.querySelectorAll(selector)) within(box, what)
   // The plate: there exactly when the plates are chosen, in a frame of the shape of its bird, its credit
@@ -167,6 +176,17 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
       if (!line.textContent.trim()) found.push('an empty line in the plate\'s credit')
   }
   if (fold?.open && paper.querySelectorAll('.fold .tile').length !== 8) found.push('the open fold does not hold eight tiles')
+  // The fan art: one part on every page, with the way to send a picture, and each picture in a place of its own shape.
+  if (paper.querySelectorAll(':scope > app-fan-art').length !== 1) found.push('the page does not have one "Fan art" part')
+  if (paper.querySelectorAll('app-fan-art .submit a[href^="https://github.com/navarog/wingsearch/issues/new?"]').length !== 1)
+    found.push('the fan art has no way to send a picture')
+  for (const piece of paper.querySelectorAll('app-fan-art .piece')) {
+    const place = piece.querySelector('.frame').getBoundingClientRect()
+    const picture = piece.querySelector('img')
+    if (!picture) found.push('a place of the fan art without its picture')
+    else if (Math.abs(place.height / place.width - picture.naturalHeight / picture.naturalWidth) > 0.02)
+      found.push('a place of the fan art is not its picture\'s shape')
+  }
 
   // The power: what the drawn card says, in words once beside the card, as the last row under the
   // fold. A hummingbird card has no power, and its page has no fold. (That the fold is closed when

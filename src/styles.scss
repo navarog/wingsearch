@@ -191,6 +191,12 @@ body {
     .card-summary-text { margin: 8px 0; }
     .card-summary-flavor { font-style: italic; }
     td, th { padding: 0 8px 0 0; text-align: left; }
+    // The "Fan art" part of a bird's page, as text.
+    h2 { margin: 16px 0 0; font-size: 20px; line-height: 1.2; }
+    h3 { margin: 8px 0 0; font-size: 15px; font-weight: 500; }
+    h3 + p { margin-top: 0; }
+    .card-summary-art { margin: 8px 0; padding-left: 20px; }
+    .card-summary-note { margin-top: -8px; font-size: 13px; color: rgba(0, 0, 0, 0.6); }
 }
 
 .icon-image {

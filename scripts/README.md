@@ -269,6 +269,16 @@ removes, so a row the site no longer shows would otherwise be asked of every tra
 It stops at a row somebody has translated. `--check` writes nothing.
 `test/card-page.test.mjs` fails while the page's words lack a row or the row that went is back.
 
+## [fan-art/](fan-art/) — the words of a bird's "Fan art" part
+
+`add-strings.py` puts the strings of the "Fan art" part of a bird's page into the `Other` sheet
+of `i18n/template.xlsx`, has `transform/sync-i18n-sheets.py` copy them into every language's
+workbook and regenerates the language JSON; `--check` writes nothing and says what is missing.
+`list-strings.mjs` is where it gets them: what the part's template hands to the translation and
+the sentences of `src/app/fan-art/fan-art-words.ts`. It only adds rows and writes no
+translation. `test/fan-art-section.test.mjs` fails while a string has no row. Both need Node
+22.18 or newer, which runs the part's TypeScript as it is.
+
 ## [daily/](daily/) — the daily puzzle's schedule and words
 
 `pin-schedule.mjs` writes `src/app/daily/daily-schedule.pinned.json`: the bird of each of the
