@@ -9,12 +9,13 @@ import { map, take } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard, isHummingbirdCard } from '../../store/app.interfaces'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
 import { beakDirectionIcons, fanArtBeakDiffers, hasFanArtCard } from '../../store/fan-art'
-import { POWER_TITLES, powerIcons } from '../../store/card-words'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
+import { BirdSide, BirdSideService } from '../../bird-side/bird-side.service'
+import { CardPageData } from '../card-page-dialog'
 import { SpeciesLinksService } from '../../species-links/species-links.service'
 import { TranslatePipe } from '../../translate.pipe'
 
-/** Up to this width the page is one column and the card's numbers are folded under one line. */
+/** Up to this width the page is one column, and the rulings a card shares with others are folded under one line. */
 export const PHONE = '(max-width: 760px)'
 
 /**
@@ -40,11 +41,7 @@ const SCROLL_KEYS: Record<string, number> = {
   styleUrls: ['./bird-card-detail.component.scss']
 })
 export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDestroy {
-  data = inject<{
-    card: BirdCard;
-    // Whether the card was opened from a rules question, which is where the bar's way back then leads.
-    fromQuestion?: boolean;
-}>(MAT_DIALOG_DATA)
+  data = inject<CardPageData>(MAT_DIALOG_DATA)
   private store = inject<Store<{
     app: AppState;
 }>>(Store)
@@ -52,6 +49,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private translate = inject(TranslatePipe)
   private plates = inject(PagePlates)
   private species = inject(SpeciesLinksService)
+  private birdSides = inject(BirdSideService)
   private dialogRef = inject(MatDialogRef, { optional: true })
   private injector = inject(Injector)
   private zone = inject(NgZone)
@@ -63,6 +61,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   phone = false
   bonusCards$: Observable<BonusCard[]>
   plate$: Observable<Plate | null>
+  /** What old books say about the bird itself, for the few birds the site has it for. */
+  side$: Observable<BirdSide | null>
 
   /**
    * The card, as a list of one. The template draws the card component once per item, keyed by the
@@ -146,6 +146,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     this.cards = [this.data.card]
     this.initBonuses()
     this.plate$ = this.plates.plateOf(this.data.card.id)
+    this.side$ = this.birdSides.sideOf(this.data.card['Scientific name'])
     this.linksAnswer?.unsubscribe()
     this.links.set('pending')
     // The answer comes while this line runs when the language's file is already here, which is every
@@ -250,19 +251,6 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // bird by replacing `data`, so anything worked out once would describe the previous card.
   get hummingbird(): boolean {
     return isHummingbirdCard(this.data.card)
-  }
-
-  get powerTitle(): string {
-    return this.words(POWER_TITLES[this.data.card.Color])
-  }
-
-  get powerIcons(): string {
-    return powerIcons(this.data.card)
-  }
-
-  // The card's own rule: on a coloured power the symbols are drawn in their dark and glowing forms.
-  get powerOnColor(): boolean {
-    return this.data.card.Color !== 'white'
   }
 
   get hasFanArtCard(): boolean {

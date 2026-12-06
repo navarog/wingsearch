@@ -1,6 +1,7 @@
 import { DefaultUrlSerializer } from '@angular/router'
 import { SearchQuery } from './app.interfaces'
 import BonusCards from '../../assets/data/bonus.json'
+import { tryFanArtFilter } from './fan-art-filter'
 import { tokenize } from './sentence-search'
 import {
     AddressView, Home, LANGUAGES, QUESTION, RANGE_STEPS, VIEW_PARAMS, changedFields, defaultQuery, fromParams, homeView, questionIn,
@@ -23,6 +24,13 @@ const view = (change: (query: SearchQuery) => void = () => {}, language = 'en'):
 const address = (shown: AddressView, home = everything()) => serialize(toParams(shown, home))
 
 describe('the view in the address', () => {
+    // The Fan Art Pack filter is hidden (fan-art-filter.ts), and while it is, the address has no place
+    // for it. These hold the address with a place for every field of the query, the filter's among
+    // them, so they run with the filter shown, as it is when the flag is set. The describes "with the
+    // Fan Art Pack filter hidden" below hold the address as it is without.
+    beforeEach(() => tryFanArtFilter(true))
+    afterEach(() => tryFanArtFilter())
+
     it('leaves the address plain for a view that filters nothing', () => {
         expect(toParams(view(), everything())).toEqual([])
         expect(fromParams('', everything())).toEqual(view())
@@ -470,6 +478,46 @@ describe('the view in the address', () => {
             expect(plain).toBeGreaterThan(100)
             expect(plain).toBeLessThan(2000)
         })
+
+        // The same views with the Fan Art Pack filter hidden. A view that asks for the filter is written
+        // as the view without it, and the address it had while the site had the filter (a link, a
+        // bookmark, an entry of the history) is read as that view and written back as its address.
+        it('with the Fan Art Pack filter hidden, come back without it, from their address and from the one they had with it', () => {
+            let asked = 0
+            let onlyTheFilter = 0
+            for (let i = 0; i < 4000; i++) {
+                const home = randomHome()
+                const shown = randomView(home)
+                const without: AddressView = { ...shown, query: { ...shown.query, fanArt: false } }
+                tryFanArtFilter(true)
+                const before = searchWithView('', toParams(shown, home))
+                const beforeWithout = searchWithView('', toParams(without, home))
+                tryFanArtFilter(false)
+                const search = searchWithView('', toParams(shown, home))
+                const context = `view ${i}: ${before}`
+
+                expect(search).withContext(context).not.toContain('fanart')
+                expect(search).withContext(context).toBe(searchWithView('', toParams(without, home)))
+                expect(search).withContext(context).toBe(beforeWithout)
+                expect(fromParams(search, home)).withContext(context).toEqual(without)
+                // The address from before: the same view without the filter, and that view's address.
+                expect(fromParams(before, home)).withContext(context).toEqual(without)
+                expect(searchWithView(before, toParams(fromParams(before, home), home))).withContext(context).toBe(search)
+                expect(searchWithoutView(before)).withContext(context).toBe('')
+
+                if (shown.query.fanArt) {
+                    asked++
+                    expect(before).withContext(context).toContain('fanart=on')
+                    if (!search)
+                        onlyTheFilter++
+                    // Someone else who opens it: the same cards, as for any address that says anything.
+                    expect(fromParams(before, randomHome()).query).withContext(context).toEqual(without.query)
+                }
+            }
+            // Views that asked for the filter were tried, and among them ones that asked for nothing else.
+            expect(asked).toBeGreaterThan(300)
+            expect(onlyTheFilter).toBeGreaterThan(3)
+        })
     })
 
     describe('beside the parameters of others', () => {
@@ -581,6 +629,98 @@ describe('the view in the address', () => {
 
             expect(changedFields(view(), rebuilt)).toEqual([])
             expect(toParams(rebuilt, everything())).toEqual([])
+        })
+    })
+
+    // What the address is while the filter is hidden: it says nothing of it, and an address from when
+    // the site had the filter opens as the same view without it.
+    describe('with the Fan Art Pack filter hidden', () => {
+        const others = fields.filter(([name]) => name !== 'the Fan Art Pack')
+        // A visitor who has switched sets off and reads German.
+        const mine = (): Home => ({
+            expansion: { core: true, european: true, oceania: false, asia: false, americas: false },
+            promoPack: { ...defaultQuery().promoPack, promoUS: false },
+            language: 'de',
+        })
+
+        beforeEach(() => tryFanArtFilter(false))
+
+        it('writes nothing for the filter, whatever else the view says', () => {
+            expect(address(view(query => query.fanArt = true))).toBe('')
+            expect(address(view(query => { query.main = 'heron'; query.fanArt = true; query.nest.bowl = false }, 'de')))
+                .toBe('find=heron&nest=cavity,ground,platform,wild,none&lang=de')
+            expect(address({ ...homeView(mine()), query: { ...homeView(mine()).query, fanArt: true } }, mine())).toBe('')
+        })
+
+        it('writes and reads every other field as it does with the filter shown', () => {
+            expect(others.length).toBe(fields.length - 1)
+            others.forEach(([name, change, written]) => {
+                const shown = view(change)
+
+                expect(address(shown)).withContext(name).toBe(written)
+                expect(fromParams(written, everything())).withContext(name).toEqual(shown)
+            })
+        })
+
+        it('reads an address that asks for the filter as the same view without it, and writes it back without', () => {
+            others.forEach(([name, change, written]) => {
+                const shown = view(change)
+
+                for (const search of [`${written}&fanart=on`, `fanart=on&${written}`, `fanart=ON&${written}`]) {
+                    const read = fromParams(search, everything())
+
+                    expect(read).withContext(`${name}: ${search}`).toEqual(shown)
+                    expect(address(read)).withContext(`${name}: ${search}`).toBe(written)
+                    expect(searchWithView(`?${search}`, toParams(read, everything()))).withContext(`${name}: ${search}`).toBe(`?${written}`)
+                }
+            })
+        })
+
+        it('reads the whole view of a long link, an open filter panel\'s worth, without the filter', () => {
+            const written = 'find=heron&kind=bird&rulings=on&habitat=-forest,wetland&food=-seed,fish&power=brown,white&nest=ground,platform'
+                + '&beak=left&eggs=2-4&points=3-9&wingspan=50-100&cost=1-2&bonus=1000,1016&fanart=on'
+                + '&expansion=base,european&promo=uk&lang=de'
+            const read = fromParams(written, everything())
+
+            expect(read.query.fanArt).toBe(false)
+            expect(address(read)).toBe(written.replace('&fanart=on', ''))
+            tryFanArtFilter(true)
+            expect(read.query).toEqual({ ...fromParams(written, everything()).query, fanArt: false })
+            expect(fromParams(written, everything()).language).toBe(read.language)
+        })
+
+        it('reads the filter alone as the plain address for a visitor who has every set', () => {
+            expect(fromParams('fanart=on', everything())).toEqual(view())
+            expect(toParams(fromParams('fanart=on', everything()), everything())).toEqual([])
+            expect(searchWithView('?fanart=on', toParams(fromParams('fanart=on', everything()), everything()))).toBe('')
+        })
+
+        // An address that says anything is complete in itself: the sets it does not name are all on. That
+        // is how such a link was read with the filter, so it is the same view without the filter.
+        it('reads the filter alone as every set, for a visitor whose own sets are fewer', () => {
+            const opened = fromParams('fanart=on', mine())
+
+            expect(opened.query).toEqual(defaultQuery())
+            expect(opened.language).toBe('de')
+            expect(address(opened, mine())).toBe('expansion=base,european,oceania,asia,americas&promo=asia,ca,europe,nz,uk,us')
+            // Their own bookmark, which named their sets: their plain address.
+            expect(address(fromParams('fanart=on&expansion=base,european&promo=asia,ca,europe,nz,uk', mine()), mine())).toBe('')
+        })
+
+        it('reads a value the filter never had as it always did: as nothing', () => {
+            expect(fromParams('fanart=maybe', mine())).toEqual(homeView(mine()))
+            expect(fromParams('fanart=maybe&nest=bowl', everything())).toEqual(fromParams('nest=bowl', everything()))
+        })
+
+        it('still owns the name, so that it is taken out of an address and kept from another script', () => {
+            expect([...VIEW_PARAMS]).toContain('fanart')
+            expect(searchWithoutView('?utm_source=x&fanart=on')).toBe('?utm_source=x')
+            expect(searchWithView('?fanart=on&utm_source=x&find=owl', toParams(fromParams('?fanart=on&utm_source=x&find=owl', everything()),
+                everything()))).toBe('?utm_source=x&find=owl')
+        })
+
+        it('sees no difference between two views in a filter that only one of them was read with', () => {
+            expect(changedFields(fromParams('fanart=on&nest=bowl', everything()), fromParams('nest=bowl', everything()))).toEqual([])
         })
     })
 })

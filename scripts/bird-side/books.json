@@ -1,0 +1,119 @@
+{
+ "books": {
+  "coues1903-2": {
+   "item": "keytonorthameric02coue",
+   "server": "ia801503.us.archive.org",
+   "dir": "/19/items/keytonorthameric02coue",
+   "work": "coues1903",
+   "volume": "vol. 2",
+   "text_file": "keytonorthameric02coue/keytonorthameric02coue_djvu.xml",
+   "scandata_file": "keytonorthameric02coue/keytonorthameric02coue_scandata.xml",
+   "record_file": "keytonorthameric02coue/record.json",
+   "scans": {
+    "75": "keytonorthameric02coue/n74_w1200.jpg",
+    "76": "keytonorthameric02coue/n75_w1200.jpg",
+    "149": "keytonorthameric02coue/n148_w1200.jpg",
+    "150": "keytonorthameric02coue/n149_w1200.jpg",
+    "165": "keytonorthameric02coue/n164_w1200.jpg",
+    "166": "keytonorthameric02coue/n165_w1200.jpg",
+    "167": "keytonorthameric02coue/n166_w1200.jpg",
+    "168": "keytonorthameric02coue/n167_w1200.jpg",
+    "374": "keytonorthameric02coue/n373_w1200.jpg",
+    "375": "keytonorthameric02coue/n374_w1200.jpg"
+   }
+  },
+  "saunders1899": {
+   "item": "illustratedmanua00saun",
+   "server": "ia800606.us.archive.org",
+   "dir": "/2/items/illustratedmanua00saun",
+   "work": "saunders1899",
+   "text_file": "illustratedmanua00saun/illustratedmanua00saun_djvu.xml",
+   "scandata_file": "illustratedmanua00saun/illustratedmanua00saun_scandata.xml",
+   "record_file": "illustratedmanua00saun/record.json",
+   "scans": {
+    "347": "illustratedmanua00saun/n346_w1200.jpg",
+    "348": "illustratedmanua00saun/n347_w1200.jpg",
+    "411": "illustratedmanua00saun/n410_w1200.jpg",
+    "412": "illustratedmanua00saun/n411_w1200.jpg",
+    "753": "illustratedmanua00saun/n752_w1200.jpg",
+    "754": "illustratedmanua00saun/n753_w1200.jpg"
+   }
+  },
+  "buller1873": {
+   "item": "historyofbirdsof00bull",
+   "server": "ia601603.us.archive.org",
+   "dir": "/33/items/historyofbirdsof00bull",
+   "work": "buller1873",
+   "text_file": "historyofbirdsof00bull/historyofbirdsof00bull_djvu.xml",
+   "scandata_file": "historyofbirdsof00bull/historyofbirdsof00bull_scandata.xml",
+   "record_file": "historyofbirdsof00bull/record.json",
+   "scans": {
+    "260": "historyofbirdsof00bull/n259_w1200.jpg",
+    "261": "historyofbirdsof00bull/n260_w1200.jpg",
+    "262": "historyofbirdsof00bull/n261_w1200.jpg",
+    "263": "historyofbirdsof00bull/n262_w1200.jpg",
+    "264": "historyofbirdsof00bull/n263_w1200.jpg"
+   }
+  },
+  "cassin1856": {
+   "item": "illustrationsofb00cass",
+   "server": "ia902806.us.archive.org",
+   "dir": "/3/items/illustrationsofb00cass",
+   "work": "cassin1856",
+   "text_file": "illustrationsofb00cass/illustrationsofb00cass_djvu.xml",
+   "scandata_file": "illustrationsofb00cass/illustrationsofb00cass_scandata.xml",
+   "record_file": "illustrationsofb00cass/record.json",
+   "scans": {
+    "30": "illustrationsofb00cass/n23_w1200.jpg",
+    "34": "illustrationsofb00cass/n25_w1200.jpg",
+    "35": "illustrationsofb00cass/n26_w1200.jpg"
+   }
+  },
+  "beal1911": {
+   "item": "foodofwoodpecker37beal",
+   "server": "ia801901.us.archive.org",
+   "dir": "/12/items/foodofwoodpecker37beal",
+   "work": "beal1911",
+   "text_file": "foodofwoodpecker37beal/foodofwoodpecker37beal_djvu.xml",
+   "scandata_file": "foodofwoodpecker37beal/foodofwoodpecker37beal_scandata.xml",
+   "record_file": "foodofwoodpecker37beal/record.json",
+   "scans": {
+    "53": "foodofwoodpecker37beal/n52_w1200.jpg",
+    "59": "foodofwoodpecker37beal/n58_w1200.jpg",
+    "60": "foodofwoodpecker37beal/n59_w1200.jpg"
+   }
+  },
+  "ridgway1914": {
+   "item": "cu31924022528081",
+   "server": "ia801507.us.archive.org",
+   "dir": "/5/items/cu31924022528081",
+   "work": "ridgway1914",
+   "volume": "part VI",
+   "text_file": "cu31924022528081/cu31924022528081_djvu.xml",
+   "scandata_file": "cu31924022528081/cu31924022528081_scandata.xml",
+   "record_file": "cu31924022528081/record.json",
+   "scans": {
+    "124": "cu31924022528081/n124_w1200.jpg",
+    "125": "cu31924022528081/n125_w1200.jpg",
+    "126": "cu31924022528081/n126_w1200.jpg",
+    "132": "cu31924022528081/n132_w1200.jpg",
+    "912": "cu31924022528081/n912_w1200.jpg"
+   }
+  },
+  "buller1888-2": {
+   "item": "historybirdsnew2bull",
+   "server": "ia601505.us.archive.org",
+   "dir": "/3/items/historybirdsnew2bull",
+   "work": "buller1888",
+   "volume": "2",
+   "text_file": "historybirdsnew2bull/historybirdsnew2bull_djvu.xml",
+   "scandata_file": "historybirdsnew2bull/historybirdsnew2bull_scandata.xml",
+   "record_file": "historybirdsnew2bull/record.json",
+   "scans": {
+    "33": "historybirdsnew2bull/n32_w1200.jpg",
+    "34": "historybirdsnew2bull/n33_w1200.jpg",
+    "35": "historybirdsnew2bull/n34_w1200.jpg"
+   }
+  }
+ }
+}

@@ -1,10 +1,12 @@
 import { TestBed, ComponentFixture } from '@angular/core/testing'
-import { ChangeDetectorRef, NO_ERRORS_SCHEMA } from '@angular/core'
+import { ChangeDetectorRef, NO_ERRORS_SCHEMA, Type } from '@angular/core'
 import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { BirdCardDetailComponent, WHOLE_WITHIN } from './bird-card-detail.component'
+import { CardTilesComponent } from '../card-tiles/card-tiles.component'
+import { CardPageData } from '../card-page-dialog'
 import { IconizePipe } from '../../iconize.pipe'
 import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
@@ -26,11 +28,12 @@ describe('BirdCardDetailComponent', () => {
   let http: HttpTestingController
   let closed: jasmine.Spy
   // What MAT_DIALOG_DATA hands the component; `open` fills it in before creating one.
-  const data: { card: BirdCard, fromQuestion?: boolean } = { card: null }
+  const data: CardPageData = { card: null }
 
-  const open = (card: BirdCard, phone = false, fromQuestion?: boolean): HTMLElement => {
+  const open = (card: BirdCard, phone = false, fromQuestion?: boolean, wayBack?: () => string): HTMLElement => {
     data.card = card
     data.fromQuestion = fromQuestion
+    data.wayBack = wayBack
     fixture = TestBed.createComponent(BirdCardDetailComponent)
     fixture.detectChanges()
     if (phone) {
@@ -42,10 +45,11 @@ describe('BirdCardDetailComponent', () => {
     return fixture.nativeElement
   }
 
-  const configure = (pack?: PlatePack, assetPack = 'silhouette') => {
+  // `drawn` are parts of the page that a test wants drawn for real; every other one stays unrendered.
+  const configure = (pack?: PlatePack, assetPack = 'silhouette', drawn: Type<unknown>[] = []) => {
     closed = jasmine.createSpy('close')
     TestBed.configureTestingModule({
-      declarations: [BirdCardDetailComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe],
+      declarations: [BirdCardDetailComponent, IconizePipe, RulingSourcePipe, SafePipe, TranslatePipe, ...drawn],
       providers: [
         provideMockStore({ initialState: { app: {
           bonusCards: [], birdCards: [], expansion: {}, translatedContent: {}, language: 'en', assetPack,
@@ -148,6 +152,20 @@ describe('BirdCardDetailComponent', () => {
       // And for a page that is told nothing at all.
       expect(told(open(byName('Bronzed Cowbird')))).toBe(false)
     })
+
+    // The daily puzzle opens a card with the words of its way back.
+    it('hands the bar the words of the way back it was opened with, and still after the page has moved to the next card', () => {
+      const handed = (el: HTMLElement) => (el.querySelector('app-card-page-bar') as HTMLElement & { wayBack?: () => string }).wayBack
+      const words = () => 'Back to Birdle'
+      const el = open(byName('Bronzed Cowbird'), false, undefined, words)
+      expect(handed(el)).toBe(words)
+      expect(told(el)).toBe(false)
+      fixture.componentInstance.showCard(byName('Brown-Headed Cowbird'))
+      fixture.detectChanges()
+      expect(handed(el)).toBe(words)
+
+      expect(handed(open(byName('Bronzed Cowbird')))).toBeUndefined()
+    })
   })
 
   it('translates its labels through the Other sheet', () => {
@@ -167,7 +185,7 @@ describe('BirdCardDetailComponent', () => {
     const parts = (el: HTMLElement) => Array.from(el.querySelector('.sheet').children)
       .map(part => part.tagName.startsWith('APP-') ? part.tagName.toLowerCase() : part.className.split(' ')[0])
 
-    it('has the card, the name, the power and the appendix entry, the rulings and the Fan Art line, in that order', () => {
+    it('has the card, the name, the appendix entry, the rulings and the Fan Art line, in that order', () => {
       const el = open(byName('Acorn Woodpecker'))
 
       // The bonus cards come from the store, which has none here; the bar stands above the sheet.
@@ -175,9 +193,21 @@ describe('BirdCardDetailComponent', () => {
       expect(el.querySelector('.card-page > app-card-page-bar')).not.toBeNull()
       expect(el.querySelector('.rail .card-wrapper > .card-content > app-bird-card')).not.toBeNull()
       expect(el.querySelector('.rail .card-wrapper > .card-content + app-species-links')).not.toBeNull()
-      expect(el.querySelector('.power').classList).toContain('brown')
-      expect(el.querySelector('.power').textContent.replace(/\s+/g, ' ').trim())
-        .toBe('WHEN ACTIVATED: Gain 1 from the birdfeeder, if available. You may cache it on this bird.')
+    })
+
+    // The card shows its power, and the page used to show it again in a box of its own under the
+    // tiles. The box is gone: the part it stood in holds the appendix entry and nothing else.
+    it('has no box for the power: the part under the name holds the appendix entry alone', () => {
+      const woodpecker = byName('Acorn Woodpecker')
+      expect(woodpecker['Power text'] && woodpecker.Note).toBeTruthy()
+      const el = open(woodpecker)
+
+      expect(el.querySelector('.power')).toBeNull()
+      expect(Array.from(el.querySelector('.how').children).map(part => part.className)).toEqual(['note'])
+      // Nothing of the power's words is left on the page beside the card (which is not drawn here)
+      // and the tiles (not drawn here either), on a wide screen or on a phone.
+      for (const page of [el, open(woodpecker, true)])
+        expect(page.querySelector('.sheet').textContent).not.toContain('You may cache it on this bird.')
     })
 
     it('names the page after the card, in a heading that the headings below it follow in order', () => {
@@ -197,21 +227,29 @@ describe('BirdCardDetailComponent', () => {
       ])
     })
 
-    it('shows the tiles open on a wide screen', () => {
+    // What the card says stood open beside the card on a wide screen. The card says the same, so it
+    // is under one line there too, and the page leads with the card.
+    it('folds what the card says under one line on a wide screen, closed when the page opens', () => {
       const el = open(byName('Acorn Woodpecker'))
 
-      expect(el.querySelector('.head > app-card-tiles')).not.toBeNull()
-      expect(el.querySelector('details')).toBeNull()
+      const fold = el.querySelector<HTMLDetailsElement>('.head > details.fold')
+      expect(fold.open).toBe(false)
+      expect(Array.from(fold.children).map(part => part.tagName.toLowerCase())).toEqual(['summary', 'app-card-tiles'])
+      expect(fold.querySelector('summary').textContent.trim()).toBe('The card in words')
+      expect(el.querySelector('.head > app-card-tiles')).toBeNull()
+      expect(el.querySelectorAll('details').length).toBe(1)
+      expect(el.querySelectorAll('app-card-tiles').length).toBe(1)
     })
 
-    it('folds the tiles under one line on a phone, where the card carries the name', () => {
+    it('folds what the card says under one line on a phone, where the card carries the name', () => {
       const el = open(byName('Acorn Woodpecker'), true)
 
       const fold = el.querySelector<HTMLDetailsElement>('.head > details.fold')
       expect(fold.open).toBe(false)
+      expect(Array.from(fold.children).map(part => part.tagName.toLowerCase())).toEqual(['summary', 'app-card-tiles'])
       expect(fold.querySelector('summary').textContent.trim()).toBe('The card in words')
-      expect(fold.querySelector('app-card-tiles')).not.toBeNull()
       expect(el.querySelector('.head > app-card-tiles')).toBeNull()
+      expect(el.querySelectorAll('app-card-tiles').length).toBe(1)
       // The heading stays for a screen reader and as the dialog's name.
       expect(el.querySelector('h1').classList).toContain('visually-hidden')
       expect(el.querySelector('h1').textContent).toBe('Acorn Woodpecker')
@@ -240,7 +278,7 @@ describe('BirdCardDetailComponent', () => {
       expect(only.querySelector('.rulings > details.related summary').textContent.trim()).toBe('Related rulings (2)')
       expect(only.querySelectorAll('.rulings > *').length).toBe(1)
 
-      // On a wide screen nothing of it is folded.
+      // On a wide screen no ruling is folded.
       const wide = open(woodpecker)
       expect(wide.querySelector('.rulings details')).toBeNull()
       expect(wide.querySelectorAll('.rulings > .rules').length).toBe(2)
@@ -248,14 +286,15 @@ describe('BirdCardDetailComponent', () => {
     })
 
     it('leaves out a part the card has nothing for, heading and all', () => {
-      // A power and no appendix entry.
+      // A power and no appendix entry: the power is on the card and under the fold, and the part
+      // the appendix entry would stand in is not there at all.
       const bluebird = byName('Amazon Kingfisher')
       expect(bluebird['Power text'] && !bluebird.Note).toBe(true)
       const noNote = open(bluebird)
-      expect(noNote.querySelector('.power')).not.toBeNull()
+      expect(parts(noNote)).not.toContain('how')
       expect(noNote.querySelector('.note')).toBeNull()
 
-      // Neither a power nor an appendix entry: the part they share is not there at all.
+      // Neither a power nor an appendix entry.
       const swan = byName('Trumpeter Swan')
       expect(swan['Power text'] || swan.Note).toBeFalsy()
       expect(parts(open(swan))).not.toContain('how')
@@ -282,6 +321,7 @@ describe('BirdCardDetailComponent', () => {
       expect(headings(el)).toEqual(['H1 Amethyst Woodstar'])
       // On a phone there is nothing to fold either.
       expect(open(woodstar, true).querySelector('details')).toBeNull()
+      expect(open(woodstar, true).querySelector('app-card-tiles')).toBeNull()
     })
 
     it('heads a general ruling with its own heading, and the card\'s own rulings with none', () => {
@@ -326,18 +366,73 @@ describe('BirdCardDetailComponent', () => {
     })
 
     it('takes its words from the Other sheet when it arrives after the page was drawn', () => {
-      const el = open(byName('Acorn Woodpecker'), true)
+      for (const phone of [false, true]) {
+        store.setState({ app: { bonusCards: [], birdCards: [], expansion: {}, language: 'en', translatedContent: {} } })
+        const el = open(byName('Acorn Woodpecker'), phone)
+        expect(el.querySelector('summary').textContent.trim()).toBe('The card in words')
+        store.setState({ app: {
+          bonusCards: [], birdCards: [], expansion: {}, language: 'de',
+          translatedContent: { 'The card in words': { Translated: 'Die Karte in Worten' } },
+        } })
+        fixture.detectChanges()
+
+        expect(el.querySelector('summary').textContent.trim()).withContext(phone ? 'a phone' : 'a wide screen').toBe('Die Karte in Worten')
+      }
+    })
+  })
+
+  // With the tiles drawn for real: the power in words is theirs, and the page has it nowhere else.
+  describe('the power in words', () => {
+    const POWER = 'WHEN ACTIVATED: Gain 1 from the birdfeeder, if available. You may cache it on this bird.'
+    const said = (el: Element) => el.textContent.replace(/\s+/g, ' ').trim()
+
+    beforeEach(() => {
+      TestBed.resetTestingModule()
+      configure(undefined, 'silhouette', [CardTilesComponent])
+    })
+
+    for (const phone of [false, true]) {
+      it(`stands once on the page beside the card, the last row under the closed fold, on ${phone ? 'a phone' : 'a wide screen'}`, () => {
+        const el = open(byName('Acorn Woodpecker'), phone)
+        const fold = el.querySelector<HTMLDetailsElement>('.head > details.fold')
+        const rows = Array.from(fold.querySelectorAll('.tiles > li'))
+
+        expect(fold.open).toBe(false)
+        // Under the eight tiles, and nothing of the fold comes after it.
+        expect(rows.length).toBe(9)
+        expect(said(rows[8])).toBe(POWER)
+        expect(fold.lastElementChild).toBe(rows[8].closest('app-card-tiles'))
+        // Once: the card is not drawn in this spec, so this is everything the page says beside it.
+        expect(el.querySelectorAll('.power').length).toBe(1)
+        expect(said(el.querySelector('.sheet')).split('You may cache it on this bird.').length - 1).toBe(1)
+        expect(el.querySelector('.how .power')).toBeNull()
+      })
+    }
+
+    it('follows the page to the next card, and is left out for a bird that has no power', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      const row = () => el.querySelector('details.fold .tiles > li.power')
+
+      fixture.componentInstance.showCard(byName('Abbott\'s Booby'))
+      fixture.detectChanges()
+      expect(said(row())).toBe('WHEN PLAYED: Draw 3 bonus cards, then discard 2. You may discard bonus cards you did not draw this turn.')
+      expect(el.querySelectorAll('.power').length).toBe(1)
+
+      fixture.componentInstance.showCard(byName('Trumpeter Swan'))
+      fixture.detectChanges()
+      expect(row()).toBeNull()
+      expect(el.querySelectorAll('details.fold .tiles > li').length).toBe(8)
+    })
+
+    it('says the kind of the power in the reader\'s language when the language file arrives after the page was drawn', () => {
+      const el = open(byName('Acorn Woodpecker'))
       store.setState({ app: {
         bonusCards: [], birdCards: [], expansion: {}, language: 'de',
-        translatedContent: {
-          'The card in words': { Translated: 'Die Karte in Worten' },
-          'WHEN ACTIVATED': { Translated: 'Bei Aktivierung' },
-        },
+        translatedContent: { 'WHEN ACTIVATED': { Translated: 'Bei Aktivierung' } },
       } })
       fixture.detectChanges()
 
-      expect(el.querySelector('summary').textContent.trim()).toBe('Die Karte in Worten')
-      expect(el.querySelector('.power .intro').textContent).toBe('Bei Aktivierung: ')
+      expect(el.querySelector('details.fold .power .kind').textContent).toBe('Bei Aktivierung: ')
     })
   })
 
@@ -368,6 +463,10 @@ describe('BirdCardDetailComponent', () => {
     let fonts: jasmine.Spy
 
     beforeEach(() => {
+      // With the tiles drawn for real: the power in words is their last row, and its symbols are
+      // symbols of the sheet like any other, under a fold that is closed.
+      TestBed.resetTestingModule()
+      configure(undefined, 'silhouette', [CardTilesComponent])
       spyOnProperty(HTMLImageElement.prototype, 'complete', 'get').and.returnValue(false)
       fonts = spyOnProperty(document, 'fonts', 'get').and.returnValue({ ready: Promise.resolve() } as unknown as FontFaceSet)
       document.addEventListener('load', quiet, true)
@@ -385,7 +484,7 @@ describe('BirdCardDetailComponent', () => {
       const el = open(byName('Acorn Woodpecker'))
       const symbols = pictures(el)
 
-      // The power and the appendix entry are written with symbols.
+      // The tiles, the power under them and the appendix entry are written with symbols.
       expect(symbols.length).toBeGreaterThan(1)
       expect(held(el)).toBe(true)
       expect(el.querySelector('.sheet').getAttribute('aria-busy')).toBe('true')
@@ -463,6 +562,27 @@ describe('BirdCardDetailComponent', () => {
       expect(held(el)).toBe(true)
       jasmine.clock().tick(1)
       expect(held(el)).toBe(false)
+    })
+
+    // The power in words is the last row under "The card in words", which is closed when the page
+    // opens. What a closed fold holds is in the page all the same, and its symbols are asked for: the
+    // page waits for them too, so that the row is whole whenever the fold is opened.
+    it('waits for the symbols of the power\'s row too, under the fold that is still closed', async () => {
+      const el = open(byName('Acorn Woodpecker'))
+      const fold = el.querySelector<HTMLDetailsElement>('details.fold')
+      const row = Array.from(fold.querySelectorAll<HTMLImageElement>('.tiles > li.power img'))
+      expect(fold.open).toBe(false)
+      expect(row.length).toBeGreaterThan(0)
+
+      // Everything but the row's symbols has come: still held, however many frames pass.
+      pictures(el).filter(symbol => !row.includes(symbol)).forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      await frames(4)
+      expect(held(el)).toBe(true)
+
+      row.forEach(symbol => symbol.dispatchEvent(new Event('load')))
+      expect(await whole(el)).toBe(true)
+      // Showing the page does not open the fold.
+      expect(fold.open).toBe(false)
     })
 
     // On a card's own address the page is opened with the English card, and the store hands the same
@@ -755,6 +875,58 @@ describe('BirdCardDetailComponent', () => {
 
       expect(el.querySelector('app-page-plate')).toBeNull()
       http.expectNone('stand-in/plates.json')
+    })
+  })
+
+  describe('the bird side', () => {
+    // What old books say about the bird itself: a few birds have it, each in a file of its own.
+    const FILE = 'assets/data/bird-side/melanerpes-formicivorus.json'
+    const SIDE = { bird: 'Melanerpes formicivorus' }
+    const parts = (el: HTMLElement) => Array.from(el.querySelector('.sheet').children)
+      .map(part => part.tagName.startsWith('APP-') ? part.tagName.toLowerCase() : part.className.split(' ')[0])
+
+    it('is left out for a bird the site has none for, and nothing is asked for', () => {
+      const el = open(byName('American Robin'))
+
+      expect(el.querySelector('app-bird-side')).toBeNull()
+      http.expectNone(request => /bird-side/.test(request.url))
+    })
+
+    it('stands at the end of the sheet, after everything the card says, once its file is here', () => {
+      const woodpecker = byName('Acorn Woodpecker')
+      const el = open(woodpecker)
+      // Until then the page is the page of the card alone.
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'fan-art'])
+
+      http.expectOne(FILE).flush(SIDE)
+      fixture.detectChanges()
+
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'fan-art', 'app-bird-side'])
+      const side = fixture.debugElement.query(node => node.name === 'app-bird-side')
+      expect(side.properties['side']).toEqual(SIDE)
+      // The bird's own bar on the ruler is named as the card names the bird.
+      expect(side.properties['name']).toBe('Acorn Woodpecker')
+    })
+
+    it('is left out when its file cannot be fetched, and the page stays the page of the card', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      http.expectOne(FILE).error(new ProgressEvent('error'))
+      fixture.detectChanges()
+
+      expect(el.querySelector('app-bird-side')).toBeNull()
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'fan-art'])
+    })
+
+    it('follows the page to the next bird', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      http.expectOne(FILE).flush(SIDE)
+      fixture.detectChanges()
+      expect(el.querySelector('app-bird-side')).not.toBeNull()
+
+      fixture.componentInstance.showCard(byName('American Robin'))
+      fixture.detectChanges()
+
+      expect(el.querySelector('app-bird-side')).toBeNull()
     })
   })
 })
