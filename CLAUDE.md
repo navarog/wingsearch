@@ -4141,7 +4141,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts and the dialog's title are as they were.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (158 kB, 14 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (158 kB, 15 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
   artist · work · year (40 of the 491 show no work,
@@ -4238,8 +4238,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     One plate has it,
     the Double-Crested Cormorant's (card 99):
     Audubon's octavo edition heads its account *Phalacrocorax dilophus*,
-    and the British Museum's *Catalogue of the Birds* enters the plate under *Phalacrocorax auritus* and marks that name "nec Vieill.
-    1817", not Vieillot's bird of that name.
+    and the British Museum's *Catalogue of the Birds* enters the plate under *Phalacrocorax auritus*,
+    where it marks the name *Phalacrocorax dilophus* `nec Vieill. 1817`:
+    not Vieillot's bird of that name.
     The plate prints the card's English name, which is what ties it to the card.
     The import takes the field only where the record quotes the name twice under `read.name`:
     where the plate or its own book gives it,
@@ -4346,7 +4347,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   That file is the repository's, so the test holds both steps, and fails on a file whose page gives neither name that way.
   That print letters no name of anyone who drew it,
   so its credit says "artist not named",
-  and its record quotes all the lettering of the sheet:
+  and its record quotes the lettering of the sheet that was read,
+  the captions of its two prints and a line written by hand:
   words read on the plate are quoted for a file of Wikimedia Commons only where it was found by the bird's name,
   and only for the artist's line and the bird's name.
   One record is of neither kind:
@@ -4403,8 +4405,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   for 29 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
   the volume's own list of illustrations for card 65,
   and a second book for nine cards).
-  Cassin's Finch's plate (65) prints no name of a bird, only its number and "Fig.
-  I": the list of illustrations gives that figure as *Carpodacus cassinii*, the species word of the card's *Haemorhous cassinii* under another genus.
+  Cassin's Finch's plate (65) prints no name of a bird,
+  only its number and `Fig. I`:
+  the list of illustrations gives that figure as *Carpodacus cassinii*,
+  the species word of the card's *Haemorhous cassinii* under another genus.
   A reader who has only the cut,
   the scan and the card's names cannot have such a tie and may hold the plate for its name alone;
   the tie in print that the record quotes answers that,

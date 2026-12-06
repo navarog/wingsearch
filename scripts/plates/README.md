@@ -320,7 +320,7 @@ A fourth sentence stands in the same place and is about the bird's name, not abo
 
 | in the record | the credit adds | plates |
 |---|---|---|
-| `nameOfAnother`: a scientific name | "The book names this bird Phalacrocorax dilophus, a name that was first given to another bird." A reader who looks the name up finds the other bird, so the credit says it. `read.name` quotes the name twice: where the plate or its own book gives it, and where another fetched text says whose it was first, with a `note` that says how those words are read | 1: the Double-Crested Cormorant's (card 99). Audubon's octavo edition heads the plate's account "PHALACROCORAX DILOPHUS, Swains."; the British Museum's *Catalogue of the Birds* (vol. 26) enters the plate, "B. Amer. vii. … pl. 416", under *Phalacrocorax auritus* and marks the name "nec Vieill. 1817": not Vieillot's bird of that name. The plate prints the card's English name, "Double-crested Cormorant", which is what ties it to the card |
+| `nameOfAnother`: a scientific name | "The book names this bird Phalacrocorax dilophus, a name that was first given to another bird." A reader who looks the name up finds the other bird, so the credit says it. `read.name` quotes the name twice: where the plate or its own book gives it, and where another fetched text says whose it was first, with a `note` that says how those words are read | 1: the Double-Crested Cormorant's (card 99). Audubon's octavo edition heads the plate's account "PHALACROCORAX DILOPHUS, Swains."; the British Museum's *Catalogue of the Birds* (vol. 26) enters the plate under *Phalacrocorax auritus*, in a line that begins with the name *Phalacrocorax dilophus* and marks that name "nec Vieill. 1817": not Vieillot's bird of that name. The line is quoted as a machine read the page, where it cites the plate as "B. Amer. vii. … pl. 416", while the leaf is of the edition's sixth volume: what the line and the plate share is the plate's number, 416, which is lettered on the plate, and whether the Catalogue prints "vi." there was not read on its page. The plate prints the card's English name, "Double-crested Cormorant", which is what ties it to the card |
 
 The import refuses a `nameOfAnother` that is empty, that no quoted words of the plate or of its
 own book give, or that no other fetched text is quoted for with a note; `test/plates.test.mjs`
@@ -738,9 +738,13 @@ edition (Pl. 416, lettered "Double-crested Cormorant. Male."), and the Red-Legge
 "Cariama de Marcgrave." and "Prêtre."), were each cut with `threshold` 30 and looked at beside
 their scans twice in the same way, and both looks take them; the Cormorant's first cut, with the
 cutter's own number, was doubted for the bill and made again. The Cormorant's cut ends straight
-at its lower edge, where the box ends the page above the initials. Its credit says that the
-book's name for the bird was first given to another bird, and the Seriema's book's record says
-"No Known Copyright Issues" ("What a ground can have beside it", above, has both).
+at its lower edge, where the box ends the page above the initials. Left of the rock it keeps a
+few faint marks, which a later reading of the scan found to be birds of a far flock on the water
+and lines of waves: a little of the plate's far scene, which the plain cut does not take out.
+Nothing was done to the picture after the cut, and its credit says nothing of an edit. The
+credit says that the book's name for the bird was first given to another bird, and the Seriema's
+book's record says "No Known Copyright Issues" ("What a ground can have beside it", above, has
+both).
 
 Cassin's Finch's plate (card 65), a leaf of vol. X of the *Reports of Explorations and Surveys*
 (Birds, Plate XXVII), was cut on 6 December 2026 and looked at in the same way. The cut is the
@@ -1152,7 +1156,10 @@ the plates from books, and the line says it.
 
 The same print letters no name of anyone who drew or engraved it, and its page has no artist or
 author field, so its credit says "artist not named" ("A plate can name nobody", above) and its
-record quotes all the lettering of the sheet under `read.artist`, as words read on the plate.
+record quotes the lettering of the sheet that was read under `read.artist`, as words read on the
+plate: the captions of its two prints and a line written by hand beside the first. A later
+reading of the scan also found faint words in pencil and the number 577 on the sheet, which the
+record does not quote; neither names anyone who drew the print.
 Words read on a plate are quoted for a file of Wikimedia Commons only where it was found by the
 bird's name, and only for the artist's line and for the bird's name: the test fails on any
 other. The plate stands on `old-publication`: the page's date field says "between 1700 and
