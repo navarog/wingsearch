@@ -1080,12 +1080,16 @@ for (const kind of ['drawn', 'sent', 'turned', 'inPack', 'nothing', 'apostrophe'
     await returning(page.context(), baseURL)
 
     // The pictures the build has of the bird, in the part's order, and how the credit of each begins.
-    const sender = FROM_PLAYERS[card.id] && String(FROM_PLAYERS[card.id].name).replace(/\s+/g, ' ').trim()
+    // A player's name is kept as it was typed. A picture's own text has it so, letter for letter;
+    // the words of the page are read here with each run of white space as one space, as a browser
+    // draws them, so that is how the name is looked for among them.
+    const stored = FROM_PLAYERS[card.id] && String(FROM_PLAYERS[card.id].name)
+    const sender = stored?.replace(/\s+/g, ' ').trim()
     const piece = (pack: string, by: string, credit: string) =>
       ({ src: `assets/cards/birds-${pack}/${card.id}.webp`, alt: `${card.name}, fan art by ${by}`, credit })
     const has = [
       ...(ROBBIE[card.id] ? [piece('robbie', 'Robbie', ROBBIE_CREDIT)] : []),
-      ...(sender ? [piece('community', sender, `By ${sender} · `)] : []),
+      ...(stored ? [piece('community', stored, `By ${sender} · `)] : []),
     ]
 
     expect((await plain.goto(`card/${card.id}`)).status()).toBe(200)
