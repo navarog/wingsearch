@@ -348,6 +348,18 @@ test('the folder holds the tool, the rules and the masks, and no weights or mode
     for (const name of files) assert.ok(statSync(join(root, styleDir, name)).size < 200_000, `${name} is large`)
 })
 
+// The tool's files point a reader to its notes by their file names (the rules, the two READMEs). A
+// name that is no file of the repository leaves that reader with nothing: the tool once said that
+// a `SPEC.md` has where its limits come from, and no folder has such a file.
+test('a note that a file of the tool names is a file of the repository', () => {
+    const files = readdirSync(join(root, styleDir)).filter(name => /\.(?:py|md|txt)$/.test(name))
+    const named = files.flatMap(file => [...read(`${styleDir}/${file}`).matchAll(/[\w./-]*[\w-]\.md\b/g)].map(match => [file, match[0]]))
+    assert.ok(named.some(([file, name]) => file === 'plate_style.py' && name === 'RULES.md'), 'the tool no longer says where its limits come from')
+    // Beside the file, by its place from there (../README.md), or by its path from the root.
+    const there = name => [styleDir, ''].some(folder => existsSync(join(root, folder, name)))
+    assert.deepEqual(named.filter(([, name]) => !there(name)).map(([file, name]) => `${file} names ${name}, which is not there`), [])
+})
+
 // The words a credit adds are written in three places that cannot read each other: the tool, the
 // import, and the site's strings. They are the same words in the same order.
 test('the tool, the import and the site have the same words for what was done, in the same order', () => {

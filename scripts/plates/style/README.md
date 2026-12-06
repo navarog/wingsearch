@@ -28,7 +28,8 @@ and `npm run test:data` holds the pack to that where the scans are at hand (`PLA
 
 The pack's cutter is `../cut-plate.py`, and there is one copy of it.
 `plate_style.py` loads that file as a module and calls its functions for the base cut and for the
-WebP encoding; it holds no cutter of its own, and the cutter was not changed for it.
+WebP encoding; it holds no cutter of its own, and what the cutter does was not changed for it
+(its docstring gained one sentence, which names this tool).
 
 In the pack's record (`../records.json`) a plate's `picture` is, as before, what the cutter makes
 from the scan with the record's `cut` settings, and `../cut-plate.py --check` goes on cutting

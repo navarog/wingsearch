@@ -2030,6 +2030,9 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // held to the same rules and was cut a day later.
     const forBirdsWithoutAPlate = foundByName.filter(id => id !== LEFT_THE_FIRST_IMPORT.id)
     assert.equal(forBirdsWithoutAPlate.length, foundByName.length - 1, 'the plate that left the first import has no record of a file of Wikimedia Commons')
+    // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
+    const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
+    const fetchedLater = commonsFiles.filter(row => !row.log_time_utc.startsWith('2026-12-04T'))
     const sentences = [
         ['where the plates come from', /(\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive \(/,
             [from(COMMONS), from(ARCHIVE)]],
@@ -2052,6 +2055,9 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         ['how many files found by the bird\'s name were cut with one of the cutter\'s numbers set',
             /for (\w+) of the files found by the bird's name, one of the cutter's own numbers \(`threshold`[^)]*`holeArea`/,
             [foundByName.filter(id => ['threshold', 'holeArea'].some(setting => setting in (everything[id].cut ?? {}))).length]],
+        ['on which day the files of Wikimedia Commons were fetched', new RegExp('were fetched on 4 December 2026 '
+            + '\\((\\w+) files on 5 December: the Red Avadavat\'s rendition, and the file page and the rendition of the American Bittern\'s wider scan\\),'),
+            [fetchedLater.length]],
         ['when the pictures were cut', new RegExp('\\(the pictures of the first (\\d+) were cut on 3 December [^;]*; '
             + 'those of the (\\d+) files found later were cut on 5 December [^,]*, and the American Bittern\'s, from its wider scan, on 6 December\\)'),
             [FIRST_IMPORT.length, forBirdsWithoutAPlate.length]],
@@ -2101,7 +2107,11 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.ok(typed, `CLAUDE.md no longer has the sentence that says ${what}`)
         assert.deepEqual(typed.slice(1).map(number), counted, `CLAUDE.md, ${what}`)
     }
-    // "No record of the pack says nothing about rights at all", and a record with such a painter "is held back".
+    // "Three files on 5 December", and which: every other rendition and file page of Wikimedia Commons is of 4 December.
+    assert.ok(commonsFiles.length > 800, 'the table no longer has the files of Wikimedia Commons')
+    assert.deepEqual(fetchedLater.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        ['2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition'],
+        'CLAUDE.md names the files of Wikimedia Commons that were not fetched on 4 December: these are the ones the table has')
     assert.deepEqual(Object.keys(plates).filter(id => plates[id].pageSays?.rights === 'none' || plates[id].evidence?.painter), [])
     // "The 35 plates that came in this way": they are every plate of the pack whose credit names a licence.
     assert.equal(fromFlickr.length, licensed.length)

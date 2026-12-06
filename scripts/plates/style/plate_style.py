@@ -155,7 +155,7 @@ OPS = ("recut", "remove-frame", "remove-background", "fade", "levels")
 CREDIT = "Edited for Wingsearch: "
 CUT_KEYS = ("turn", "box", "threshold", "minArea", "holeArea", "page")
 
-# ---- the checks' limits (SPEC.md says where each number comes from) ----
+# ---- the checks' limits (RULES.md says where each number comes from) ----
 HARD_RUN_MAX = 34       # card px: a straight opaque-to-nothing step longer than this is a hard line
 FADE_MIN = 8            # card px: a fade's 10%-to-90% distance is at least this
 BOX_CUT_MAX = 4.0       # card px: the bird's mask, cut straight at its prompt box, along at most this

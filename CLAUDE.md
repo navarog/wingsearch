@@ -276,6 +276,7 @@ no edit has an operation that changes a colour and no licensed plate has an edit
 the three plates that were looked at and left are the files they were,
 the tool is plain code that loads the cutter and names no model outside the mask step,
 its folder holds no weights,
+every note a file of the tool names is a file of the repository,
 the tool,
 the import and the site have the same words in the same order,
 what the list of credits says about the edited plates is true of them,
@@ -4022,7 +4023,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 - **Every value a credit shows is quoted from a fetched file.**
   The files of Wikimedia Commons,
   renditions and file pages,
-  were fetched on 4 December 2026 (one rendition, the Red Avadavat's, on 5 December),
+  were fetched on 4 December 2026 (three files on 5 December: the Red Avadavat's rendition, and the file page and the rendition of the American Bittern's wider scan),
   each once (the pictures of the first 402 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
   those of the 19 files found later were cut on 5 December from the files of the table,

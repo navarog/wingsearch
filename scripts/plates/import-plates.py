@@ -175,8 +175,6 @@ READ = ('artist', 'work', 'date', 'died', 'also', 'scanBy', 'licence', 'licenceA
 # What a record may quote besides, as part of what its ground rests on: where the book was published,
 # and the name printed on the plate, which ties the plate to the bird.
 READ_BESIDES = ('publishedIn', 'name', 'rights')
-# The settings of a cut (scripts/plates/cut-plate.py): a quarter turn for a plate bound sideways, a
-# box of the page, and the cutter's own three numbers.
 # An edited plate. The outcomes that make a picture, the operations a plate of the pack may have
 # ("levels", the tool's one operation that changes a colour, is not among them: the site says of
 # its plates that nothing was recoloured), and what the credit says of each, in the order it says them.
@@ -187,6 +185,8 @@ EDITED = 'Edited for Wingsearch: '
 EDITED_WORDS = (('recut', 'recut'), ('frame removed', 'remove-frame'), ('background removed', 'remove-background'),
                 ('edges softened', 'fade'))
 
+# The settings of a cut (scripts/plates/cut-plate.py): a quarter turn for a plate bound sideways, a
+# box of the page, and the cutter's own three numbers.
 CUT = {'turn': lambda value: value in (90, 180, 270),
        'box': lambda value: isinstance(value, list) and len(value) == 4 and all(isinstance(n, int) and n >= 0 for n in value)
        and value[0] < value[2] and value[1] < value[3],
