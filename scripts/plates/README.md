@@ -607,6 +607,9 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   Anhinga, 14, and the American Bittern, 4: "The edit", below); whether they were among the 22
   was not written down. Nobody has gone through all 391 for this. Those that were not edited are
   the plain cut, as they were, and their credits say nothing of an edit.
+  More plates of that kind have had their scene taken away after those three, the Common
+  Kingfisher (84) of the seven among them: the table under "The edit", below, has every plate
+  whose credit says "background removed".
 
 The five plates from books that came in last (the Bullfinch's, card 55, the Chestnut-Collared
 Longspur's, 70, the Dickcissel's, 98, the European Goldfinch's, 119, and the New Holland
@@ -733,6 +736,7 @@ masks:
 | Anhinga (14) | the painted scene behind the two birds is taken away; the birds and the trunk they sit on stay, and the trunk fades where it was cut | background removed, edges softened |
 | Andean Condor (604) | the cut took the pale ruff and the pale wing feathers for paper, drawing and all, and left scan paper between the legs: the bird's own mask stands, so those parts show as the scan has them, and the rock fades where the plate's bottom line cut it | background removed, edges softened |
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
+| Common Kingfisher (84) | the plate's vignette of water, reeds and a far bank stood as a block behind the bird, with a straight lower edge: the scene is taken away, and the bird stays on the branch it stands on | background removed |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
