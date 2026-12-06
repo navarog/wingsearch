@@ -453,11 +453,11 @@ test('on a phone the related rulings are under their heading and their number, w
   expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
   await expect(fold.locator('.ruling').first()).toBeHidden()
   expect((await box(fold)).height).toBeLessThan(60)
-  // The card's own ruling stands open above the fold, and the Fan Art line comes right under it.
+  // The card's own ruling stands open above the fold, and the heading of the fan art comes right under it.
   await expect(sheet(page).locator('.rulings > .rules .ruling')).toHaveCount(1)
   await expect(sheet(page).locator('.rulings > .rules .ruling')).toBeVisible()
-  const closed = { fold: await box(fold), fanArt: await box(sheet(page).locator('.fan-art')) }
-  expect(closed.fanArt.y - (closed.fold.y + closed.fold.height), 'from the fold to the Fan Art line').toBeLessThan(40)
+  const closed = { fold: await box(fold), fanArt: await box(sheet(page).locator('app-fan-art h2')) }
+  expect(closed.fanArt.y - (closed.fold.y + closed.fold.height), 'from the fold to the fan art\'s heading').toBeLessThan(40)
 
   await line.focus()
   await page.keyboard.press('Enter')
@@ -1109,6 +1109,14 @@ test('after a reload such a card is a card opened by its address: "All cards", w
     await expectQuestion(page, rulings)
   })
 
+// A dialog opens with an animation that scales it, and every place in it with it. A page whose files
+// are there soon is shown while that is still running (a page opened from a question's result, at
+// 320px, in ten loads of ten), so a test that reads where something stands lets the animation end first.
+const atRest = async (page: Page) => {
+  await page.evaluate(() => Promise.all(document.getAnimations().map(animation => animation.finished.catch(() => null))))
+  await twoFrames(page)
+}
+
 // Same place, same arrow, same size: only the words differ, and they are longer. At 320px, the
 // narrowest screen the page is laid out for, the bar still holds them, the card's name and Close.
 test('"Back to the question" stands where "All cards" stands, at its size, and leaves the bar its name and its Close',
@@ -1122,11 +1130,13 @@ test('"Back to the question" stands where "All cards" stands, at its size, and l
     for (const width of [page.viewportSize().width, 320]) {
       await page.setViewportSize({ width, height: page.viewportSize().height })
       await open(page, COWBIRD)
+      await atRest(page)
       const list = { at: await box(allCards(page)), drawn: await drawn(allCards(page)), close: await box(close) }
 
       await ask(page)
       await result(page, COWBIRD).click()
       await shown(page, COWBIRD)
+      await atRest(page)
       const question = { at: await box(toQuestion(page)), drawn: await drawn(toQuestion(page)), close: await box(close) }
       expect({ x: question.at.x, y: question.at.y, height: question.at.height }, `where the way back stands, at ${width}px`)
         .toEqual({ x: list.at.x, y: list.at.y, height: list.at.height })
@@ -1285,7 +1295,10 @@ test('the headings of a card\'s page come in order and none is empty', async ({ 
     expect(heading.level - headings[i].level, `"${heading.text}" after "${headings[i].text}"`).toBeLessThanOrEqual(1))
   const parts = headings.filter(heading => heading.level === 2).map(heading => heading.text.replace(/\s+/g, ' '))
   expect(parts).toEqual(['Appendix entry', 'Compatible bonus cards (Best point value)', 'Official rulings', 'Additional related rulings',
-    'Fan Art Pack'])
+    'Fan art'])
+  // What the Fan Art Pack adds is under the last of them, with a smaller heading of its own.
+  expect(headings.at(-1)).toEqual({ level: 3, text: 'Fan Art Pack' })
+  expect(headings.at(-2)).toEqual({ level: 2, text: 'Fan art' })
 })
 
 test('a card reached from a ruling of another is drawn anew: its own eggs, its own numbers', async ({ page }) => {

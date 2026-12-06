@@ -227,8 +227,7 @@ h2 {
 
 // The texts: Jost at a size and a line length made for reading.
 .note,
-.rulings,
-.fan-art {
+.rulings {
     font-family: Jost, sans-serif;
     font-size: 17px;
     font-weight: 300;
@@ -252,7 +251,7 @@ h2 {
     padding-top: 38px;
 }
 
-// ---- the rulings and the Fan Art Pack's line ----
+// ---- the rulings ----
 
 .rulings {
     padding-top: 38px;
@@ -315,41 +314,6 @@ h2 {
                 height: 12px;
             }
         }
-    }
-}
-
-.fan-art {
-    padding-top: 22px;
-    max-width: $measure;
-
-    // Italic like the flavour text printed on the card it comes from.
-    .fan-art-flavor {
-        font-style: italic;
-    }
-
-    .fan-art-beak-label {
-        margin-top: 8px;
-        font-weight: 400;
-    }
-
-    .fan-art-beak {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        column-gap: 1.5em;
-
-        .direction {
-            white-space: nowrap;
-        }
-
-        .icons {
-            margin-left: 4px;
-        }
-    }
-
-    .fan-art-beak-note {
-        font-size: 0.85em;
-        color: #555555;
     }
 }
 
@@ -450,8 +414,7 @@ h2 {
     }
 
     .note,
-    .rulings,
-    .fan-art {
+    .rulings {
         font-size: 16px;
     }
 
