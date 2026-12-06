@@ -4088,11 +4088,11 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
-490 public-domain plates from old bird books (454 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+491 public-domain plates from old bird books (455 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 14.9 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 490 of the 747 bird and hummingbird cards (65.6%).
-408 are files of Wikimedia Commons and 82 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+a plate for 491 of the 747 bird and hummingbird cards (65.7%).
+409 are files of Wikimedia Commons and 82 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 24 plates have a record and are held back ("A plate can be held back" below).
 Chosen,
@@ -4142,7 +4142,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `assets/data/plates.json` (158 kB, 14 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (40 of the 490 show no work,
+  artist · work · year (40 of the 491 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -4174,7 +4174,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 266 of the 490),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 267 of the 491),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -4322,13 +4322,31 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   is refused ("A licence that asks for credit" below).
   402 of the plates from Wikimedia Commons that have a record were picked by the plate survey (a separate folder, not in this repository);
   what was kept of its first import (the bird, the file, the picture and the survey's notes of every plate) is held by a hash in the test.
-  The other 19 were found later by the bird's name,
+  The other 20 were found later by the bird's name,
   on the pages of the categories Commons keeps under the card's scientific name and its older names,
   for birds that had no plate:
   the survey made no check of their species,
   so each of those records quotes under `read.name` the words of its own file page that give the card's scientific name (a file can be named after an older one,
   *Conurus monachus* for the Monk Parakeet),
   and the test fails on one that does not.
+  One page gives its bird an older name and nothing else:
+  the Golden-Headed Manakin's (card 627),
+  a print of the *Iconographia Zoologica* whose page says *Pipra erythrocephala* where the card says *Ceratopipra erythrocephala*.
+  It is tied in two steps,
+  written down in a line under `species` in `decisions.json` as for a plate from a book:
+  the page's words,
+  quoted,
+  give the species word of the card's name under another genus,
+  and the print's own caption,
+  "Manakin à tête d'or",
+  quoted as it is lettered,
+  is the title of the French article in the entry that `scripts/species/wikidata.json` has for the card's species.
+  That file is the repository's, so the test holds both steps, and fails on a file whose page gives neither name that way.
+  That print letters no name of anyone who drew it,
+  so its credit says "artist not named",
+  and its record quotes all the lettering of the sheet:
+  words read on the plate are quoted for a file of Wikimedia Commons only where it was found by the bird's name,
+  and only for the artist's line and the bird's name.
   One record is of neither kind:
   the American Bittern's (card 4) was of the first import and is now of a wider scan of the same plate,
   because the survey's file ended through the tip of a claw and its cut lost the legs.
@@ -4447,14 +4465,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a quarter turn for a plate bound sideways,
   a box for a page that holds more than the plate (Cassin's tint blocks, a sheet with a second print pasted on it),
   and,
-  for eight of the files found by the bird's name,
+  for nine of the files found by the bird's name,
   one of the cutter's own numbers (`threshold` where a pale part of the bird went with the paper, `holeArea` where paper was kept between a bird's legs or a white part of the bird was not).
   Two plates from books have a `holeArea` of their own too, the Dickcissel's and the European Goldfinch's, where the first cut kept bare paper that the drawing closes in.
   One has a `minArea` of its own, the Orange-Breasted Bunting's, where the first cut kept two strips of the page's edge.
   Cassin's Finch's has a box around the lower of its plate's two figures, a `threshold` that keeps the pale belly and a `holeArea` that opens a patch of bare paper.
   Two more have a `threshold` of 30: the Double-Crested Cormorant's, cut from a box that ends the page above the initials under the picture, and the Red-Legged Seriema's.
   A plate whose painted scene was left out has settings of its own (`wash`, `white`, `leaveOut`; see "A painted scene is left out, and the credit says so" below).
-  The import takes no 0 for such a number, so the plate that was cut with no gap filled at all (the Rufous Hornero's, card 670) says `1e-07`, from which the cutter makes the same bytes.
+  The import takes no 0 for such a number,
+  so a plate that was cut with no gap filled at all (the Rufous Hornero's, card 670, and the Golden-Headed Manakin's, 627) says `1e-07`,
+  from which the cutter makes the same bytes.
   `cut-plate.py --check <folder>` cuts every picture that has a record again from the fetched files and compares the bytes with the record's `picture`,
   which for an edited plate is the cut the edit starts from and not the pack's file;
   it needs numpy,
@@ -4636,7 +4656,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   were fetched on 4 December 2026 (three files on 5 December: the Red Avadavat's rendition, and the file page and the rendition of the American Bittern's wider scan),
   each once (the pictures of the first 402 were cut on 3 December from an earlier fetch of the same bytes,
   which the folder's README says and each record's hashes hold;
-  those of the 19 files found later were cut on 5 December from the files of the table,
+  those of the 20 files found later were cut on 5 December from the files of the table,
   and the American Bittern's,
   from its wider scan,
   on 6 December),

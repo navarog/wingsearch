@@ -335,12 +335,38 @@ test('the plates of the first import are the files and the pictures the first im
 // card's scientific name, and check-fetched.py finds them on the page as it was fetched. A file can be
 // named after an older name of the bird (Conurus monachus for the Monk Parakeet); the quote is of the
 // page's words for today's name.
+//
+// A page can give the bird an older name and nothing else (Pipra erythrocephala for the Golden-Headed Manakin, whose
+// card is Ceratopipra erythrocephala). Such a file is tied in two steps, written down in a line under "species" in
+// decisions.json, as a plate from a book is: the page's words, quoted, give the species word of the card's name
+// under another genus; and a name the print itself is lettered with, quoted as read on the plate, is a title that
+// the entry of scripts/species/wikidata.json for the card's species has. That file is the repository's, so both
+// steps are held here. That the older name is the card's bird is still a judgement, written down in the line.
 const foundByName = Object.keys(everything).filter(id => everything[id].source.name === COMMONS && !FIRST_IMPORT.includes(id))
-const nameProblems = records => foundByName.flatMap(id => {
+const speciesEntries = json('scripts/species/wikidata.json').items
+const olderNameProblems = (id, plate, ofThePage, line, entries) => {
+    const speciesWord = plate.scientific.split(' ').pop()
+    const older = ofThePage.map(entry => entry.words.trim()).filter(words => new RegExp(`^[A-Z][a-z]+ ${speciesWord}$`).test(words))
+    if (older.length === 0 || line === undefined)
+        return [`${id} ${plate.bird}: "read.name" quotes no words of the file page that give ${plate.scientific}`]
+    const found = []
+    if (line.bird !== plate.bird) found.push(`${id}: the line under "species" is for ${line.bird}`)
+    if (!line.why?.includes(plate.scientific) || !older.some(name => line.why.includes(name)))
+        found.push(`${id}: the line under "species" names the older name the page gives and the card's scientific name`)
+    const entry = entries[line.why?.match(/\bQ\d+\b/)?.[0]]
+    if (!entry?.taxa.includes(plate.scientific)) found.push(`${id}: the line under "species" names the entry scripts/species/wikidata.json has for ${plate.scientific}`)
+    const lettered = (plate.read.name ?? []).filter(quote => quote.on === 'plate').map(quote => quote.words)
+    const titles = Object.values(entry?.wiki ?? {}).filter(title => title !== plate.scientific)
+    const printed = titles.filter(title => lettered.some(words => words.includes(title)))
+    if (printed.length === 0) found.push(`${id}: no name lettered on the plate is a title that the entry of the card's species has`)
+    else if (!printed.some(title => line.why.includes(title))) found.push(`${id}: the line under "species" names the name lettered on the plate`)
+    return found
+}
+const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
     if (!ofThePage.some(entry => entry.words.includes(plate.scientific)))
-        found.push(`${id} ${plate.bird}: "read.name" quotes no words of the file page that give ${plate.scientific}`)
+        found.push(...olderNameProblems(id, plate, ofThePage, lines[id], entries))
     if (plate.scan.page !== plate.source.page) found.push(`${id}: the file page is both the source's page and the scan's`)
     if (!['good', 'usable'].includes(plate.grade)) found.push(`${id}: the note made when the plate was found, good or usable`)
     for (const field of ['speciesCheck', 'plateFaces', 'printedFaces'])
@@ -362,6 +388,37 @@ test('a plate found by the bird\'s name quotes its own page for the name of the 
     assert.match(changed(plate => { plate.read.name = [{ field: 'Description', words: 'Passer domesticus' }] }), /quotes no words of the file page/)
     assert.match(changed(plate => { plate.read.name = plate.read.name.map(entry => ({ ...entry, on: 'plate' })) }), /quotes no words of the file page/)
     assert.match(changed(plate => { plate.plateFaces = 'L' }), /plateFaces is a note of the survey/)
+
+    // A file whose page gives only an older name: the tie's two steps, and each can fail.
+    const tied = foundByName.filter(key => !everything[key].read.name.some(entry => entry.on === undefined && entry.in === undefined
+        && entry.words.includes(everything[key].scientific)))
+    assert.ok(tied.length > 0 && tied.length < foundByName.length, 'some pages give the card\'s name, some an older one')
+    const [older] = tied
+    const lines = decisions.species
+    const broken = (change, changedLines = lines, entries = speciesEntries) => {
+        const records = structuredClone(everything)
+        change(records[older])
+        return nameProblems(records, changedLines, entries).join('\n')
+    }
+    const lineOf = change => ({ ...lines, [older]: change({ ...lines[older] }) })
+    assert.equal(broken(() => {}), '')
+    assert.match(broken(() => {}, Object.fromEntries(Object.entries(lines).filter(([key]) => key !== older))), /quotes no words of the file page that give/)
+    assert.match(broken(plate => { plate.read.name = plate.read.name.filter(entry => entry.on === 'plate') }), /quotes no words of the file page that give/)
+    assert.match(broken(plate => { plate.read.name.find(entry => entry.on === undefined).words = 'Pipra aureola' }), /quotes no words of the file page that give/)
+    assert.match(broken(plate => { plate.read.name = plate.read.name.filter(entry => entry.on !== 'plate') }),
+        /no name lettered on the plate is a title that the entry of the card's species has/)
+    assert.match(broken(plate => { plate.read.name.find(entry => entry.on === 'plate').words = 'Le Manakin rouge' }),
+        /no name lettered on the plate is a title that the entry of the card's species has/)
+    assert.match(broken(() => {}, lineOf(line => ({ ...line, bird: 'Another Bird' }))), /the line under "species" is for Another Bird/)
+    assert.match(broken(() => {}, lineOf(line => ({ ...line, why: line.why.replaceAll(everything[older].scientific, 'the card\'s name') }))),
+        /names the older name the page gives and the card's scientific name/)
+    assert.match(broken(() => {}, lineOf(line => ({ ...line, why: line.why.replace(/\bQ\d+\b/, 'Q1') }))),
+        new RegExp(`names the entry scripts/species/wikidata\\.json has for ${everything[older].scientific}`))
+    assert.match(broken(() => {}, lineOf(line => ({ ...line, why: line.why.replace(/\bQ\d+\b/, 'its entry') }))), /names the entry scripts\/species\/wikidata\.json has for/)
+    // The same lettering under an entry that does not have it as a title is no tie.
+    const item = lines[older].why.match(/\bQ\d+\b/)[0]
+    assert.match(broken(() => {}, lines, { ...speciesEntries, [item]: { ...speciesEntries[item], wiki: { en: speciesEntries[item].wiki.en } } }),
+        /no name lettered on the plate is a title that the entry of the card's species has/)
 })
 
 // A file of Wikimedia Commons can be uploaded again under its name, and its page then lists more than one
@@ -564,8 +621,15 @@ test('what a credit shows is in the words its record quotes', () => {
             assert.ok(entry.in === undefined || /^https:\/\/commons\.wikimedia\.org\/wiki\/[^?#]+$/.test(entry.in)
                 || /^https:\/\/(?:ia|dn)\d+\.(?:us|ca)\.archive\.org\/\d+\/items\/([\w.-]+)\/\1_[\w.]+$/.test(entry.in), `${id}: ${entry.in}`)
             // Words printed on the plate itself are read on its picture, so they name no page.
-            assert.ok(entry.on === undefined || (entry.on === 'plate' && entry.in === undefined && fromABook(plate)), `${id}: "on"`)
+            assert.ok(entry.on === undefined || (entry.on === 'plate' && entry.in === undefined), `${id}: "on"`)
         }
+        // They are quoted for a plate from a book, which the survey did not read. A file of Wikimedia Commons has them
+        // only where it was found later by the bird's name, for the lettering that says who drew the print, or that
+        // nobody is named, and for the name the print is lettered with.
+        const lettered = Object.entries(plate.read).filter(([, entries]) => entries.some(entry => entry.on === 'plate')).map(([what]) => what)
+        if (!fromABook(plate))
+            assert.ok(lettered.length === 0 || (foundByName.includes(id) && lettered.every(what => ['artist', 'name'].includes(what))),
+                `${id}: words read on the plate, for ${lettered.join(' and ')}`)
         // Each name of the credit: its last word is in the words quoted for the artist.
         const artistWords = plain(wordsOf(plate, 'artist').join(' | '))
         // A plate whose own lettering names nobody says so in these words (the site owner's ruling of 5 December 2026): its record

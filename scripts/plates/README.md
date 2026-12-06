@@ -24,7 +24,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 490 plates: 454 birds and 36 hummingbirds; 408 are files of Wikimedia Commons and 82 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 24 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 266 credits name who the scan comes from.
+The pack holds 491 plates: 455 birds and 36 hummingbirds; 409 are files of Wikimedia Commons and 82 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 24 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 267 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -40,7 +40,7 @@ times are in it. The pictures themselves were cut a day earlier, by the plate su
 fetch of the same renditions; every rendition in the table is byte for byte the file its picture
 was cut from ("Where the first 403 plates come from", below). So the table says what each file was
 when it was fetched on 4 December, not that this was the only time anyone asked for it.
-That is the 402 records that are still of the first import's 403. Nineteen more are of files that
+That is the 402 records that are still of the first import's 403. Twenty more are of files that
 were found later, by the bird's name ("The plates found by the bird's name", below): their file
 pages and renditions were fetched in the same way on 4 December 2026, one rendition on 5 December,
 each once, and their pictures were cut here on 5 December from those very files. One record, the
@@ -117,8 +117,9 @@ words do not say. Where a page's date is the bracket of a catalogue and not the 
 plate, the credit says "before" the artist's year of death and not a year somebody worked out.
 
 A file of Wikimedia Commons that was found by the bird's name quotes one thing more, under
-`name`: the words of its page that give the card's scientific name ("The plates found by the
-bird's name", below).
+`name`: the words of its page that give the card's scientific name or, for one file whose page
+gives only an older name, that name and the name the print is lettered with ("The plates found
+by the bird's name", below).
 
 The import refuses a record that shows a value without such an entry, naming the field, and a
 record whose entry does not hold the value: every name of the artist line, the title (unless the
@@ -260,7 +261,7 @@ The ground says what must be true. The record says where that was read.
 | `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 416 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 18 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 29 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
-| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 18 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
+| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 19 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 9 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, and the same year in `evidence.latest` |
 
 **`printed-by-1849` is arithmetic, and it is there for plates whose artist's year of death was
@@ -608,8 +609,8 @@ scenes", below).
 
 A file of Wikimedia Commons that was found by the bird's name is a scan as someone uploaded it:
 a whole leaf with its lettering, a sheet with two prints pasted on it, or a picture already
-cropped to the bird. Nine of the nineteen were cut as they are, with the cutter's own numbers.
-What was set for the other ten, each because a look at the first cut found a fault that the
+cropped to the bird. Nine of the twenty were cut as they are, with the cutter's own numbers.
+What was set for the other eleven, each because a look at the first cut found a fault that the
 setting mends:
 
 | plate | what was set | why |
@@ -619,6 +620,7 @@ setting mends:
 | Pesquet's Parrot (322, which is held back), Barred Antshrike (607), Smooth-Billed Ani (678) | `holeArea` 0.0008, 0.0006, 0.0008 | the cutter fills a small gap that the drawing closes in; a smaller number leaves the paper between a bird and its perch open |
 | Rufous Hornero (670) | `holeArea` 1e-07 | no gap is filled at all. The number stands for none: the import takes no 0 here, and at the size of this scan the cutter makes the same picture, byte for byte, from 0 and from any number this small |
 | Ocellated Turkey (654), Spotted Puffbird (685) | `holeArea` 0.02 | the other way: a pale part of the bird that the drawing closes in is kept as picture |
+| Golden-Headed Manakin (627) | `box`, `threshold` 22, `holeArea` 1e-07 | the sheet holds a second, smaller print pasted below the first: a box around the upper one. A cut with the cutter's own numbers had the pale bill half eaten and kept a patch of paper under the belly: `threshold` 22 keeps the bill whole, and no gap is filled, as for the Rufous Hornero. A twig and a leaf end straight where the print's frame line stood |
 
 **Every cut was looked at**, at the card's size, on white, which is the ground the site puts a
 plate on, and on a dark ground, which shows paper that was left in. Three things were seen:
@@ -743,7 +745,8 @@ closed-in parts of the belly, which are smaller than the triangle that was opene
 A look at the scan with every pixel the cut leaves out painted over found the finch whole, the
 pale belly with it, and "Fig. I" out. The plate letters no name of anyone, so its credit says
 "artist not named" ("A plate can name nobody", above): it is the first plate of the pack with
-that credit. Its record has no `pageSays.artist`, which most records of leaves repeat the
+that credit; the second is the Golden-Headed Manakin's (card 627), a file of Wikimedia Commons
+("The plates found by the bird's name", below). Its record has no `pageSays.artist`, which most records of leaves repeat the
 plate's line of artists in, and its entry under `read.name` that is marked `"on": "plate"` is
 the plate's number and the label of the figure, by which the list of illustrations names the
 bird, and no name.
@@ -1106,7 +1109,7 @@ not rely on it: a card that shows a plate always shows the printed direction bes
 
 ## The plates found by the bird's name
 
-Nineteen records are of files of Wikimedia Commons that the survey did not pick: 16 plates of
+Twenty records are of files of Wikimedia Commons that the survey did not pick: 17 plates of
 the pack and three that are held back from the start (the Many-Colored Fruit-Dove's, card 312,
 whose page states CC BY 2.0 beside its public-domain mark, the Common Crane's, card 500, whose
 file carries a copyright notice, and Pesquet's Parrot's, card 322, whose file was uploaded a
@@ -1118,11 +1121,11 @@ each older name on record for the species, the subcategories of such a page that
 illustrations or for a plate book, and the pages of the files those list. Each was asked for by
 its own address, one request at a time and at least five seconds apart: no search and no API.
 The pages that led to a file are not in `fetched.tsv`; the table has the file page and the
-rendition of each of the nineteen records, each fetched once.
+rendition of each of the twenty records, each fetched once.
 
-**What ties a plate to its bird is a name that was read,** not how the bird looks. Every one of
-the nineteen records quotes, under `read.name`, the words of the plate's own file page that give
-the card's scientific name, and `check-fetched.py` finds them there. Seven of the files are from
+**What ties a plate to its bird is a name that was read,** not how the bird looks. Nineteen of
+the twenty records quote, under `read.name`, the words of the plate's own file page that give
+the card's scientific name, and `check-fetched.py` finds them there. Eight of the files are from
 one collection, the *Iconographia Zoologica* of the University of Amsterdam, whose pages give an
 old and a new Latin name in fields of their own; four of those files are named after the old one
 (*Estrilda amandava*, *Conurus monachus*, *Astur magnirostris*, *Syrnium torquatum*), and what
@@ -1130,15 +1133,36 @@ the record quotes is the page's new name. `test/plates.test.mjs` fails on such a
 the quote. That the page is right about the bird is still the page's word, as it is for the
 first 403.
 
+**One page gives only an older name.** The Golden-Headed Manakin's file (card 627), one of the
+eight of that collection, has *Pipra erythrocephala* as its old and as its new Latin name, and
+the card's name, *Ceratopipra erythrocephala*, stands nowhere on the page. It is tied in two
+steps, which a line under `species` in `decisions.json` writes down, as for a plate from a
+book. The page's words, quoted under `read.name`, give the species word of the card's name
+under an older genus. And the caption the print is lettered with, "Manakin à tête d'or", quoted
+under `read.name` as words read on the plate, is the title of the French article in the entry
+that `scripts/species/wikidata.json` has for the card's species (Q27075189); that file is the
+repository's own, so `test/plates.test.mjs` holds both steps and the line to it, and shows each
+failing. That a species word under another genus is the same bird is a judgement, as it is for
+the plates from books, and the line says it.
+
+The same print letters no name of anyone who drew or engraved it, and its page has no artist or
+author field, so its credit says "artist not named" ("A plate can name nobody", above) and its
+record quotes all the lettering of the sheet under `read.artist`, as words read on the plate.
+Words read on a plate are quoted for a file of Wikimedia Commons only where it was found by the
+bird's name, and only for the artist's line and for the bird's name: the test fails on any
+other. The plate stands on `old-publication`: the page's date field says "between 1700 and
+1880", and the page states that the work is in the public domain where the term is the author's
+life plus 70 years. No year of anyone's death is used.
+
 **The file histories were read.** A file of Wikimedia Commons can be uploaded again under its
-name, and its page lists every version with the uploader's words for it. Eighteen of the nineteen
+name, and its page lists every version with the uploader's words for it. Nineteen of the twenty
 files have one version, the upload itself. Pesquet's Parrot's (card 322) has two: the first of
 23 April 2013, 514 by 866 pixels, and the current one of 24 April 2013, 1,927 by 2,306 pixels, from
 another uploader, with the words "higher resolution, color, brightness". The page does not say
 whether that is a better scan in the first one's place or a scan whose colour and brightness
 were changed. The pack holds a plate back on such words (seven of the first import: "light
 levels, colour balance", "colors and contrasts" and the like), so this plate is held back too.
-None of the nineteen pages has an "Other versions" field or a category for retouched pictures.
+None of the twenty pages has an "Other versions" field or a category for retouched pictures.
 Two things keep a file's history from going unread again. `check-fetched.py` counts the versions
 in the file history of every fetched file page and refuses a record whose `pageSays.versions`
 says another number (a record gives the number where there is more than one). And
@@ -1149,7 +1173,7 @@ newer version that changes nothing of the picture (a quarter turn, say) would ne
 changed first, on purpose.
 
 **The cut.** The pictures were cut on 5 December 2026 by `cut-plate.py`, from the renditions in
-the table; ten of the nineteen with settings, which are in the record's `cut` ("The cut", above),
+the table; eleven of the twenty with settings, which are in the record's `cut` ("The cut", above),
 and `cut-plate.py --check` makes each of them again, byte for byte. Each cut was looked at
 beside its scan twice, the second time by a reader who had only the scan, the cut and the names
 on record for the bird. A plate is here only where both looks took the cut for the whole bird
@@ -1159,6 +1183,8 @@ searched each of the seventeen pictures that were cut for the pack (the sixteen 
 Pesquet's Parrot's) for paper kept as picture (opaque pixels of
 the page's own colour), and every patch of 40 pixels and more was read against the scan,
 enlarged; for the Red Avadavat, which was searched later, every patch of 27 pixels and more. The
+Golden-Headed Manakin's picture, which came into the pack after the others, was looked at twice
+in the same way and is not one of those seventeen. The
 patches that are bare paper are the five listed under "The cut"; the others are a bird's own
 white or pale parts, or a pale perch.
 
@@ -1181,7 +1207,7 @@ whole. The record of card 4 is of that file now.
   and `test/plates.test.mjs` counts it among those: the record quotes, under `read.name`, the
   words of the file page that give the card's scientific name (the category "Botaurus lentiginosus
   (illustrations)"), its file history lists one version, and it has a `grade` and none of the
-  survey's readings. It differs from the nineteen in one thing: its bird had a plate before.
+  survey's readings. It differs from the twenty in one thing: its bird had a plate before.
 - The credit is the new page's: the artist with his dates, the work from the page's category
   "The Birds of America", the page's date ("between 1827 and 1838"), and the University of
   Pittsburgh, which the page's Source field names as where the scan comes from. The first file's
