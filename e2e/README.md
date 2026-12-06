@@ -665,6 +665,21 @@ All About Birds and Wikipedia,
 each with its exact address and `target="_blank"` with `rel="noopener"`,
 and no request from the page to any of those three sites.
 
+[bonus-points.spec.ts](bonus-points.spec.ts) opens two bonus cards at their own addresses and reads the scoring lines the card draws,
+each number with its point symbol:
+Photographer's 3 points for 4 to 5 birds and 6 for 6+ birds,
+where the site said 7 until December 2026,
+and Anatomist's 3 and 7.
+Anatomist has two printings, and the last sentence of the note under its card says what the Asia expansion's printing pays.
+The test finds that sentence once,
+at the end of the note,
+and on a first visit,
+with the cookie question unanswered,
+at 1280x800,
+1000x800 and 390x844,
+it requires every line of the sentence to be on screen and a press at the line's middle to land on the note.
+`test/data-corrections.test.mjs` holds the same numbers in the card data and says where each was read.
+
 [fit-text.spec.ts](fit-text.spec.ts) opens five bonus cards (the longest explanation,
 the longest with a percentage,
 the shortest,
