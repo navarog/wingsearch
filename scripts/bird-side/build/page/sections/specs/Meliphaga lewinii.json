@@ -1,0 +1,656 @@
+{
+ "bird": "Meliphaga lewinii",
+ "slug": "lewins-honeyeater",
+ "name": "Lewin's Honeyeater",
+ "sources": {
+  "wikipedia": "Lewin%27s_honeyeater",
+  "wikidata": "Q657063"
+ },
+ "cite_every_page": true,
+ "why": [
+  "Both sources begin with the voice: the article’s rattling notes that carry far, and the 1865 book’s ringing whistle that gives the hidden bird away. So the voice is the lead, with the yellow ear-patch beside it.",
+  "The article is short (26 sentences), so few of its figures can stand as written: the length, the weight, the bill, the clutch and the days on the eggs. The book of 1865 gives the eggs, one nest and the old names."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A voice that gives it away",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its strong, rattling notes sound like a machine gun. They carry a long way, and tell anyone who hears them that the bird is about.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "An 1865 book says much the same of its loud, ringing whistle: even when leaves hide the bird, the note always gives it away.",
+      "on": [
+       "voice"
+      ]
+     },
+     "more": {
+      "id": "voice2b",
+      "say": "It pours the note out continually through the months of spring and summer, says the book.",
+      "on": [
+       "voice"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "ear1",
+      "say": "Its ear-patches are large, yellowish and shaped like a crescent. They tell it apart from other honeyeaters, except for two smaller look-alikes of tropical Queensland.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ear1b",
+      "say": "Those two are the Graceful and the Yellow-spotted Honeyeater. Voice, body size, and the size and shape of the patch help to tell them apart.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long",
+        "stat": {
+         "id": "len",
+         "fig": "19–22",
+         "unit": "cm",
+         "as": "around 19–22 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Its bill",
+        "stat": {
+         "id": "bill",
+         "fig": "2.0–2.7",
+         "unit": "cm",
+         "as": "2.0–2.7 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy",
+        "stat": {
+         "id": "w",
+         "fig": "27–49",
+         "unit": "g",
+         "as": "27–49 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "How heavy, a male",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        },
+        "other": true
+       },
+       {
+        "label": "How heavy, a female",
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        },
+        "other": true
+       }
+      ],
+      "note": "The first row is Wikipedia’s range. The two below are Wikidata’s weights of a grown male and a grown female."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a dark greenish-grey bird. The fleshy corners of its mouth, the gape, are creamy yellow.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its eye is blue-grey and its bill black. When it flies, pale yellow edges show on the flight feathers.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female look much the same.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "An 1865 book agrees about the colour, but says the female is the smaller, as in the other birds of its group.",
+      "on": [
+       "sexes",
+       "gsize"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in wet sclerophyll forest and in rainforest, and often strays into woodland that is more open.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1865 book has it in the thick brushes, where it likes low shrubby trees better than bigger ones.",
+      "on": [
+       "common",
+       "tame"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/berries-bowl",
+       "word": {
+        "id": "eat3",
+        "word": "food",
+        "from": "occasionally fruits and berries",
+        "to": "occasionally fruits and berries"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are an 1865 book’s. A flying beetle stands for “insects”, a heaped bowl for “occasionally fruits and berries”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fruit is most of its food, berries and small fruits above all. Nectar and insects are eaten too.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The 1865 book names insects and the pollen of flowers first, and fruits and berries as taken only occasionally.",
+      "on": [
+       "food"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It feeds on tree trunks and up in the top branches. Some of its insects are caught in the air.",
+      "on": [
+       "wp:Diet/p1/s3",
+       "wp:Diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "two to three oval eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "14",
+        "unit": "days",
+        "as": "about 14 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are oval. An 1865 book counts two, pearly white, with purplish-brown spots that form a zone at the larger end.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "eggs"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it builds a large cup of plant matter and other things, and gives it a soft lining.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The writer of the 1865 book found one nest: a neat cup of sticks hung by its brim, in the thickest part of a creeper that overhung a small pool.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Both parents look after the young. Which of them builds the nest, and which sits on the eggs, is unclear.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "It breeds from September to January. Once hatched, the young stay in the nest for 14 days more.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Normally a bird is seen by itself, though loose groups of as many as 10 may form.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is often heard calling in the forests where it is found.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It mostly stays in one area the whole year. Some birds do move downhill for the cooler months of winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "common",
+       "from": "very common in New South Wales",
+       "to": "very common in New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "common",
+       "from": "all parts of the river Hunter",
+       "to": "all parts of the river Hunter"
+      },
+      "why": "a river, not a land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "common",
+       "from": "the Liverpool and other ranges",
+       "to": "the Liverpool and other ranges"
+      },
+      "why": "ranges, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "common",
+       "from": "South Australia",
+       "to": "South Australia"
+      },
+      "why": "the writer saw none there and does not believe the bird goes so far to the west"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The map fills New South Wales whole. The book also names a river and some ranges; they are not drawn, and “About this map” lists them.",
+    "on": [
+     "common"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-QLD",
+     "kind": "lives",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Queensland"
+     }
+    },
+    {
+     "area": "AU-VIC",
+     "kind": "lives",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Victoria"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New South Wales is filled from a book of 1865. Queensland and Victoria are filled for one sentence of Wikipedia’s, which has the range run from Queensland’s north to the middle of Victoria. Each state is filled whole, though the bird prefers the wetter parts in the east.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In eastern Australia it likes the wetter parts best. Its range runs from the north of Queensland down to the middle of Victoria.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "There it lives in the ranges that follow the east coast.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The writer of the 1865 book saw none in South Australia, and did not believe the bird went so far west.",
+      "on": [
+       "common"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article calls it a common bird.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A book of 1865 called it very common in New South Wales.",
+      "on": [
+       "common"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Spider web holds its nest together.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A young bird has brown eyes. A grown bird’s are blue-grey.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1865 a writer told how he often got within a few yards of one, in dense brush, without alarming it in the least.",
+      "on": [
+       "tame"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name honours John Lewin, an Australian artist. He was the first to describe the bird, in a book of 1808 on the birds of New Holland.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The 1865 book says the bird is beautifully pictured there, and takes up the name lewinii that Swainson had proposed.",
+      "on": [
+       "lewin"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is also called the Yellow-eared Honeyeater.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The 1865 book calls it the Yellow-eared Honey-eater in its text. Another name in the book’s list of names is Spot-eared Creeper.",
+      "on": [
+       "common",
+       "syn3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It has three subspecies.",
+      "on": [
+       "wp:Subspecies/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Wikipedia’s article gives an average wingspan of 8.4–10.6 cm.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "held back: that is less than half the length the same sentence gives for the bird (19–22 cm), and the game card has 29 cm; it reads like the length of one wing. Not shown rather than shown as a wingspan"
+  },
+  {
+   "say": "Wikidata has a clutch of 2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "Wikipedia’s “two to three” stands on the face and the 1865 book’s “two” in the line under it"
+  },
+  {
+   "say": "Like two other birds of its group, it seeks honey and insects among hanging creepers.",
+   "on": [
+    "gbrush",
+    "syn4"
+   ],
+   "why": "said of three species together; the food part has four tiles"
+  },
+  {
+   "say": "It is olive-green above and paler below, with an oval spot of fine yellow behind the ears.",
+   "on": [
+    "look"
+   ],
+   "why": "the look is told from Wikipedia’s sentences; the book’s colours differ a little (olive-green against dark greenish-grey) and would crowd the part"
+  },
+  {
+   "say": "The young soon take on the feathers of the grown birds, but their colour is not so rich.",
+   "on": [
+    "sexes"
+   ],
+   "why": "the brown eye of the young is the fun fact; one line on the young is enough"
+  },
+  {
+   "say": "The ear-patch is a half circle, pale yellow.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "the lead already has the ear-patch from the fuller sentence"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan. Wikipedia gives one figure for it, smaller than half the bird’s length in the same sentence.",
+   "looked": "Wikipedia, “Lewin’s honeyeater”, the revision of 13 January 2026: one figure called an average wingspan, smaller than half the bird’s length in the same sentence, so this page does not show it. Gould, 1865, vol. 1, pp. 503–504: none. Wikidata, item Q657063, as it stood on 15 November 2026: none.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The wingspan: the article says “The average wingspan […]”, in the same sentence as a length of 19–22 cm. A bird cannot be twice as long as its spread wings are wide, and the game card has 29 cm: the figure is probably the length of one wing. It is held back and said under “Looked for, and not found”. A reader may rule otherwise.",
+  "Food: the article says the bird feeds mostly on fruits and also eats insects and nectar; the 1865 book says insects, the pollen of flowers, and occasionally fruits and berries. Both are on the page, each named; the pictures carry the book’s words (the first layout’s three), because the article is too short to lend its words to pictures as well as to figures.",
+  "The clutch: Wikipedia “two to three”, the book “two in number”, Wikidata 2. Wikipedia’s stands as the figure; the book’s in the line under it.",
+  "Weights: Wikipedia 27–49 g; Wikidata 36 g (male) and 32 g (female), citing the Handbook of Australian, New Zealand and Antarctic Birds (ruled on 5 Dec 2026 for the first layout: it stays, marked as Wikidata’s). They agree; all three stand on one ruler.",
+  "Male and female: the article says both sexes are […]; the book says alike in colour but the female smaller. Both are on the page.",
+  "Wikidata’s 14 days on the eggs cites the Handbook of the Birds of the World and is not shown; Wikipedia’s “about 14 days” is.",
+  "The article’s first Description sentence is cut as one place (wp:Description/p1/s1) though it holds two sentences (“… 27–49 g […] …”): four figures cite that one place.",
+  "S1: the book’s map fills New South Wales alone. Queensland and Victoria are added as “lives” from wp:Distribution_and_habitat/p1/s1 (“from northern Queensland […]”). The sentence names a part of each state; each is filled whole, as the book’s New South Wales is, and the note says so.",
+  "The checker allows Wikipedia’s own words up to 5% of the article (21 words of 439). A first build showed 22 with “up to 10 birds” as a figure; that figure now stands in a line of our own, and the page shows 18.",
+  "S3: no sentence of the article names a status, the IUCN or a list; nothing is added to the status tile.",
+  "“Wet sclerophyll forest” is kept as the article’s term; no plain word for it is sourced.",
+  "Wikidata’s “endemic to: Australia” has no reference and is not shown.",
+  "The picture of pollen under the book’s “the pollen of flowers” was read as not fitting (a reader took it for a flower shedding seeds, or a shower head); the tile is gone, and the pollen stands in the line on the 1865 book."
+ ]
+}

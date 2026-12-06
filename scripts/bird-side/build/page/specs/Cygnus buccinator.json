@@ -1,0 +1,369 @@
+{
+ "bird": "Cygnus buccinator",
+ "slug": "trumpeter-swan",
+ "sheet": "page-more.css",
+ "name": "Trumpeter Swan",
+ "works": [
+  "coues1903"
+ ],
+ "cite_every_page": true,
+ "hero": {
+  "figure": "coues-fig625",
+  "alt": "An old black-and-white picture from the book: three white swans on dark water, two large ones in front and a smaller one behind.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap625"
+  },
+  "credit": "From Coues, 1903, p. 894. The caption says the picture is from “Wild Fowl of North America,” by D. G. Elliot. The picture is signed in its lower left corner: D. G. Elliot and Edwin Sheppard."
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "A full-grown one is 5 feet long or more.",
+    "on": [
+     "len"
+    ]
+   },
+   "more": {
+    "id": "ff1b",
+    "say": "Its spread wings measure 8 feet or more.",
+    "on": [
+     "ext"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "On land, the book says, swans waddle worse than geese.",
+    "on": [
+     "waddle"
+    ]
+   },
+   "more": {
+    "id": "ff2b",
+    "say": "Swans swim with grace. But their legs sit rather far back, so their walk on land is awkward.",
+    "on": [
+     "waddle"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "The book says poets made up the singing of swans.",
+    "on": [
+     "poets"
+    ]
+   },
+   "more": {
+    "id": "ff3b",
+    "say": "A study of the swans’ voice organs, it says, does not show the story to be true.",
+    "on": [
+     "poets"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "Its Latin name, buccinator, means “a trumpeter”.",
+    "on": [
+     "H:s"
+    ]
+   },
+   "more": {
+    "id": "ff4b",
+    "say": "The book gives two more Latin words with it: buccina, a trumpet, and bucca, the cheek.",
+    "on": [
+     "H:s"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "Lewis and Clark discovered it on the Columbia River in 1805–6.",
+    "on": [
+     "found"
+    ]
+   },
+   "more": {
+    "id": "ff5b",
+    "say": "They described it as different from the common swan. It was not given a scientific name until 1831.",
+    "on": [
+     "found"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A swan’s neck is longer than its body and has 22–24 bones.",
+   "on": [
+    "neck"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "Some of a swan’s inner wing feathers are enlarged; raised, they act as sails on the water.",
+   "on": [
+    "sails"
+   ],
+   "why": "kept in reserve; five are on the page"
+  },
+  {
+   "say": "It lays 2–7 eggs, white or whitish.",
+   "on": [
+    "eggs"
+   ],
+   "why": "kept in reserve; five are on the page"
+  }
+ ],
+ "eats": {
+  "none": {
+   "id": "eat0",
+   "none": "What it eats is in no book we have read.",
+   "looked": "Coues, 1903, vol. 2, pp. 893–895 (the swans as a group, the genus, and this bird): no food is named."
+  },
+  "blocks": []
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "len"
+  },
+  "bars": [],
+  "wingspan": {
+   "id": "span",
+   "number": "ext"
+  },
+  "weight": {
+   "id": "weight",
+   "wikidata": "mass_m",
+   "also": {
+    "id": "weightf",
+    "wikidata": "mass_f"
+   }
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "Grown birds, male and female, are white. Some have a wash of rusty colour on the head.",
+     "on": [
+      "look"
+     ]
+    },
+    "more": {
+     "id": "look1b",
+     "say": "The bill and feet are all black, and the eyes are brown.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "Young birds are smaller and greyish, with a rusty-brown head and upper neck.",
+     "on": [
+      "young"
+     ]
+    },
+    "more": {
+     "id": "look2b",
+     "say": "Their bill and feet are not perfectly black.",
+     "on": [
+      "young"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "A swan’s neck is very long and bends easily. It is longer than the body and has 22–24 bones.",
+     "on": [
+      "neck"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": "con-north-america",
+     "kind": "lives",
+     "word": {
+      "id": "map1",
+      "word": "range",
+      "from": "interior North America",
+      "to": "interior North America"
+     }
+    },
+    {
+     "area": "CA-ON",
+     "kind": "lives",
+     "word": {
+      "id": "map2",
+      "word": "range",
+      "from": "Ontario",
+      "to": "Ontario"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "range",
+      "from": "from the Mississippi valley westward",
+      "to": "from the Mississippi valley westward"
+     },
+     "why": "the valley of a river and a direction, not a land; the map’s set has the state of Mississippi, which is not the valley"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "range",
+      "from": "N. to the Fur countries",
+      "to": "N. to the Fur countries"
+     },
+     "why": "a limit (“N. to”), and no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "range",
+      "from": "Great Lakes",
+      "to": "Great Lakes"
+     },
+     "why": "lakes, not a land"
+    },
+    {
+     "word": {
+      "id": "nd4",
+      "word": "range",
+      "from": "Hudson’s Bay",
+      "to": "Hudson’s Bay"
+     },
+     "why": "a bay, not a land"
+    },
+    {
+     "word": {
+      "id": "nd5",
+      "word": "range",
+      "from": "casual on Atlantic coast",
+      "to": "casual on Atlantic coast"
+     },
+     "why": "a coast; no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd6",
+      "word": "range",
+      "from": "Breeds N. from Wyoming and the Dakotas",
+      "to": "Breeds N. from Wyoming and the Dakotas"
+     },
+     "why": "a limit (“N. from”): the book says from where northward it breeds, not that it breeds all through those states"
+    },
+    {
+     "word": {
+      "id": "nd7",
+      "word": "range",
+      "from": "winters from Washington to Arizona, Gulf of Mexico and southern California",
+      "to": "winters from Washington to Arizona, Gulf of Mexico and southern California"
+     },
+     "why": "the ends of a stretch (“from … to”), which are limits: the book does not name the lands between them; the Gulf of Mexico is a sea"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "The book says “interior North America”. The map fills North America whole; the legend keeps the book’s words.",
+   "on": [
+    "range"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It lives mostly in the inner part of North America, from the Mississippi valley westward.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "It breeds from Wyoming and the Dakotas northward.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "In winter it is found from Washington to Arizona, the Gulf of Mexico and southern California.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv4",
+     "say": "On the Atlantic coast it turns up only now and then.",
+     "on": [
+      "range"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "Its second name, buccinator, is Latin for “a trumpeter”.",
+     "on": [
+      "H:s"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its English names in the book",
+  "list": [
+   {
+    "year_of": "coues1903",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "Trumpeter Swan.",
+      "to": "Trumpeter Swan."
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "“Lives: interior North America” fills the map’s North America whole: Greenland, Alaska, Mexico, Central America and the islands of the Caribbean with it, for a bird the book puts in the inner part of the continent, “from the Mississippi valley westward”. It is the coarse fill the rule allows (decision 3 at its largest). The legend keeps the book’s words, and the line under the map says what was done. (Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.)",
+  "The book’s limits are listed and not drawn: “N. to the Fur countries”, “Breeds N. from Wyoming and the Dakotas”, “winters from Washington to Arizona, Gulf of Mexico and southern California”. So the map has one colour, “Lives”, although the book says where the bird breeds and where it winters. Drawn the other way, Wyoming, the two Dakotas, Washington, Arizona and California would be filled. (Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.)",
+  "Ontario is filled as “Lives” inside a continent that is “Lives” already: the colour does not change, and all one can see of it on the map is the thin pale line of Ontario’s border inside the fill. The list under the map names it. (Since then the pages stand on the base that draws no border: the pale line is gone, and nothing on the map shows Ontario apart from the fill round it. The list under the map still names it.)",
+  "“5 feet or more” and “8 feet or more” are drawn as bars of 152.4 cm and 243.8 cm, the least the book allows. The words “or more” stand beside both figures.",
+  "Two of the five fun facts (the waddle; the song that poets made up) and the block on the neck are said by the book of the swans as a group, not of this swan alone. The sentences say “swans”, and each ⓘ says whose words they are.",
+  "The weight is Wikidata’s: 11.4 kg for a grown male, 10.3 kg for a grown female. Wikidata cites an article of June 2007 (“Avian body sizes in relation to fecundity, mating system, display behavior, and resource sharing”). This work read the article’s item page at Wikidata (title, date, description) and not the article. The page says “Wikidata, which cites …”.",
+  "Wikidata also has a wingspan for this bird (245 cm, give or take 15), citing the “Handbook of the Birds of the World”. It is not shown: the book gives one (“extent 8 feet or more”), and a figure of Wikidata’s is taken only where no book gives one.",
+  "No food is on the page: the three pages of the book that were read (the swans as a group, the genus, this bird) name none. No second book was looked for (the rule for these pages).",
+  "The credit of the picture reports the caption (“From “Wild Fowl of North America,” by D. G. Elliot”) and the signature in the picture’s lower left corner (“D. G. Elliot and Edwin Sheppard”, as two readers read it; the first letters stand hard against the frame). Who of the two drew what is said nowhere on the book’s page, and the page does not say it either.",
+  "The first fun fact and the block “How it’s built” show the same two figures (length and spread of wings); the fourth fun fact and the block on the name both give the meaning of buccinator, from the same heading of the book."
+ ]
+}

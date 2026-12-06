@@ -1,0 +1,30 @@
+{
+ "bird": "Poecile gambeli",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "U. S., from Eastern foot-hills of the Rocky Mts. to the Pacific",
+   "fact": "map1"
+  },
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Canada",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "British Columbia to Lower California",
+   "why": "the two ends of its range from north to south (“… to …”): limits, which say how far it goes, not that it lives all through those lands",
+   "fact": "nd1"
+  },
+  {
+   "words": "chiefly in alpine regions",
+   "why": "a kind of country, not a land",
+   "fact": "nd2"
+  }
+ ]
+}

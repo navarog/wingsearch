@@ -1,0 +1,878 @@
+{
+ "bird": "Sialia sialis",
+ "slug": "eastern-bluebird",
+ "name": "Eastern Bluebird",
+ "sources": {
+  "wikipedia": "Eastern_bluebird",
+  "wikidata": "Q600880"
+ },
+ "why": [
+  "The lead is the colour and the season: Wikipedia knows the male’s bright blue as what makes birdwatchers love this bird, and the 1903 book has it bring “its bit of blue sky” as an early sign of spring. The song, written out, stands there in Wikipedia’s own words.",
+  "The bird’s story is one of rise, fall and help by people, so the conservation part is told in that order with its years; the days of the nest and the years of a life stand as figures."
+ ],
+ "hero": {
+  "figure": "coues-fig122",
+  "alt": "An old black-and-white drawing of the head of a small bird, seen from the side, with a short pointed bill.",
+  "caption": {
+   "id": "cap1",
+   "quote": "cap122",
+   "from": "Fig. 122.",
+   "to": "nat. size."
+  },
+  "credit": "From Coues, 1903, vol. 1, p. 257. The caption says “Ad nat. del. E. C”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A bit of blue sky",
+   "tiles": [
+    {
+     "line": {
+      "id": "blue1",
+      "say": "The male in breeding feathers is bright blue, and easy to watch on a wire or an open perch: a favourite of birdwatchers.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "spring1",
+      "say": "A 1903 book has it come as one of the early signs of spring, “bringing its bit of blue sky with cheery, voluble song”.",
+      "on": [
+       "spring"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:lead/p2/s2",
+      "from": "soft warbles",
+      "to": "chiti WEEW wewidoo"
+     },
+     "lead_in": "The male’s voice, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "state1",
+      "say": "Missouri and New York each have it as their state bird.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16–21",
+        "unit": "cm",
+        "as": "16–21 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "25–32",
+        "unit": "cm",
+        "as": "25–32 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Weight",
+       "stat": {
+        "id": "weight",
+        "fig": "27–34",
+        "unit": "g",
+        "as": "27–34 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is bright on head, back and wings, with a brownish-red breast.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The female is lighter: gray on her back and head, some blue on her tail and wings.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home tends to be open country with trees about, little undergrowth and thin cover on the ground.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Today it is most common along pastures and farm fields, in backyards and suburban parks, even on golf courses.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "crickets"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/berries-bowl",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "An insect that could as well be a grasshopper stands for “crickets”, a scarab beetle for “beetles”, a heaped bowl for “berries”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "About two thirds of what a grown bluebird eats is insects and other animals without a backbone; the rest is wild fruits or berries.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2",
+      "say": "It likes beetles, katydids, crickets and grasshoppers best.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hunt1",
+      "say": "It hunts from a high perch, like a fence post or a branch, and swoops down on insects at or close to the ground.",
+      "on": [
+       "wp:Food_and_feeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch-book",
+        "word": "eggs",
+        "from": "eggs 4–6",
+        "to": "eggs 4–6"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13–16",
+        "unit": "days",
+        "as": "13 to 16 days",
+        "on": [
+         "wp:Breeding/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "Days in the nest after hatching",
+       "stat": {
+        "id": "fledge",
+        "fig": "15–20",
+        "unit": "days",
+        "as": "15 to 20 days",
+        "on": [
+         "wp:Breeding/p1/s10"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a small cup in a tree: in a hole that woodpeckers have left, or in another hollow that shelters it well enough. Hairs, stems, feathers and grass line it.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book names natural or artificial hollows of trees, posts or bird-boxes.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Each female’s three to seven eggs are light blue, rarely white. The female sits on them.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Both parents raise the young together, on food that is almost all insects.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "flock1",
+      "say": "It is a social bird: sometimes more than a hundred flock together.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "alarm1",
+      "say": "When a predator comes near, the male gives a warning cry like a song. If no male is about, a threatened female starts to sing, hoping to bring one back.",
+      "on": [
+       "wp:Breeding/p3/s9",
+       "wp:Breeding/p3/s10"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long it can live",
+       "stat": {
+        "id": "life",
+        "fig": "6–10",
+        "unit": "years",
+        "as": "6 to 10 years",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "life1",
+      "say": "Most bluebirds, though, die before their first year is over.",
+      "on": [
+       "wp:Breeding/p3/s3",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "CAN"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Eastern U. S. and Canada",
+       "to": "Eastern U. S. and Canada"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "spring",
+       "from": "breeds throughout its range",
+       "to": "breeds throughout its range"
+      }
+     },
+     {
+      "area": "US-AZ",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "frange",
+       "from": "S. Arizona",
+       "to": "S. Arizona"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "W. often to the Rocky Mts.",
+       "to": "W. often to the Rocky Mts."
+      },
+      "why": "a limit (“W. … to”), and mountains; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "spring",
+       "from": "wintering in the Middle States and beyond",
+       "to": "wintering in the Middle States and beyond"
+      },
+      "why": "no area of the map’s set has the name “Middle States”; “beyond” is a direction"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "frange",
+       "from": "and southward",
+       "to": "and southward"
+      },
+      "why": "a direction, not a land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States (without Alaska and Hawaii) and Canada are filled whole, though the book says “Eastern”. Arizona is filled whole for “S. Arizona”, which the book says of one form of the bird, the Azure Bluebird.",
+    "on": [
+     "range",
+     "frange",
+     "H:f"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "BMU",
+     "kind": "lives",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p3/s1",
+      "from": "Bermuda"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "From a 1903 book: the United States and Canada, each filled whole though the book says “Eastern”, and Arizona for one form of the bird. Bermuda is filled for a sentence of Wikipedia’s. Nothing south of the United States is filled, though the first line below runs the range down to Nicaragua: its sentence names that land as an end, and no land between.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range lies east of the Rockies, from the Gulf states north to southern Canada, and from Nicaragua north to southeastern Arizona.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Whether a bird migrates often depends on whether there is food in winter.",
+      "on": [
+       "wp:Food_and_feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A subspecies lives cut off on the islands of Bermuda. Its blue is brighter than that of the mainland birds.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Only 500 birds are thought to be left there; for breeding they depend almost wholly on nest boxes.",
+      "on": [
+       "wp:Conservation/p4/s2",
+       "wp:Conservation/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It did well through the 1700s and the 1800s. That is thought to be tied to settlers, whose cleared forests, apple orchards and rotting wooden fence posts gave it new habitat and places to nest.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p1/s2",
+       "wp:Conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In the early to middle 20th century its numbers fell badly. Changes in how land was used were among the main causes; dead trees were cleared away, which got in the way of its breeding.",
+      "on": [
+       "wp:Conservation/p1/s5",
+       "wp:Conservation/p1/s6",
+       "wp:Conservation/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "DDT added to the fall: through tainted insects that it ate, it came to lay eggs with weak shells that could break.",
+      "on": [
+       "wp:Conservation/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The first bluebird trail was made in 1934 by Thomas Musselman: bluebird houses put up in rows along roads.",
+      "on": [
+       "wp:Conservation/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "From 1966 to 2015 its numbers grew by more than 1.5% a year over most of its range.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Some of the young stay close by the nest and help with the next brood.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The front of Bermuda’s current $2 note shows it prominently.",
+      "on": [
+       "wp:In_culture/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The Haudenosaunee traditionally believe that a bluebird’s call wards off the icy power that the spirit of winter has: Sawiskera, also named Flint.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, the Swedish naturalist, described it in 1758 and named it Motacilla sialis.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book explains sialis as Greek for a kind of bird, and adds the names Wilson’s Bluebird and Blue Robin.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p4/s1",
+   "why": "says the Bermuda population “has also become […]”, under an “if”: said of one island’s birds, no Red List category of the species and no year; the range part tells how few are left there"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Bluebirds were liked by America’s early colonists, who linked them with spring’s coming.",
+   "on": [
+    "wp:In_culture/p2/s1"
+   ],
+   "why": "the 1903 book says the same of spring, in better words"
+  },
+  {
+   "say": "Its first homes were probably open pine savannas that burned often, beaver ponds, grown but open woods, and gaps in the forest.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "a “probably” about the past; the habitat of today stands"
+  },
+  {
+   "say": "A 1903 book has the newly fledged young brown, turning blue on wings and tail.",
+   "on": [
+    "young"
+   ],
+   "why": "Wikipedia’s line on the fledglings stands; “brown” beside “grayish” would need a line of its own"
+  },
+  {
+   "say": "The female does most of the building of the nest, which takes around 10 days.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the part on nesting was full"
+  },
+  {
+   "say": "The female broods […] they hatch.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "a third span of days; two stand as figures"
+  },
+  {
+   "say": "A 1903 book finds the nest loosely made of the most miscellaneous materials, and the eggs pale bluish, occasionally whitish, unmarked.",
+   "on": [
+    "nest",
+    "eggs"
+   ],
+   "why": "agrees with Wikipedia’s line on the eggs; the page was over its length"
+  },
+  {
+   "say": "Birds farther north and […] those of the east and south.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "a fine point for someone who counts clutches"
+  },
+  {
+   "say": "With predators close by, both sexes warble too, and flick their wings.",
+   "on": [
+    "wp:Breeding/p3/s11"
+   ],
+   "why": "the warning cry and the female’s song tell it"
+  },
+  {
+   "say": "Those that stay for the winter gather in groups and take cover in heavy […] places with enough food and shelter.",
+   "on": [
+    "wp:Food_and_feeding/p2/s3"
+   ],
+   "why": "the line on migrating is enough for the range"
+  },
+  {
+   "say": "More trees on the Great Plains in the past century, from fires put out and trees planted, helped it spread west.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "true to the article; the range has three lines already"
+  },
+  {
+   "say": "Eggs and nestlings can fall to eastern chipmunks, flying […]; birds of every age to rat snakes, Eastern […] house cats.",
+   "on": [
+    "wp:Breeding/p3/s5",
+    "wp:Breeding/p3/s6"
+   ],
+   "why": "two lists of enemies; the page was over its length"
+  },
+  {
+   "say": "European starlings and […], both brought in by people, compete with it for places to nest. Some organisations blame them for its fall; the article calls that perhaps unlikely.",
+   "on": [
+    "wp:Breeding/p3/s7",
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2"
+   ],
+   "why": "a dispute the article itself leaves open"
+  },
+  {
+   "say": "A clear drop has been shown between 1938 and […].",
+   "on": [
+    "wp:Conservation/p2/s3"
+   ],
+   "why": "the fall is told with its causes; a second pair of years would crowd the line"
+  },
+  {
+   "say": "A 1976 book by Lawrence Zeleny, and an article of his in National Geographic, helped make the birds’ plight well known; in 1978 he founded a society for the bird.",
+   "on": [
+    "wp:Conservation/p3/s5",
+    "wp:Conservation/p3/s6"
+   ],
+   "why": "the first bluebird trail tells the help; names of societies are for a grown reader"
+  },
+  {
+   "say": "Bluebirds are named in many writers’ works, among them the song “Over the Rainbow” from The Wizard […].",
+   "on": [
+    "wp:In_culture/p2/s3"
+   ],
+   "why": "said of bluebirds in general; the three fun facts are of this bird"
+  },
+  {
+   "say": "Scientists tell seven subspecies apart; a 1903 book keeps one form apart as the Azure Bluebird, of southern Arizona and southward.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "H:f",
+    "frange"
+   ],
+   "why": "the map’s line under the legend names the Azure Bluebird"
+  },
+  {
+   "say": "A 1903 book says bluebirds are peculiar to America, and readily become half tame.",
+   "on": [
+    "america",
+    "genus"
+   ],
+   "why": "said of all bluebirds; were fun facts of the first layout, and gave way to facts of this species"
+  },
+  {
+   "say": "Its likeness to the European robin earned it the name “blue robin”.",
+   "on": [
+    "wp:In_culture/p2/s2"
+   ],
+   "why": "the book’s Blue Robin stands among the names; the page was over its length"
+  },
+  {
+   "say": "Around 1900, people believe, it was at its most plentiful.",
+   "on": [
+    "wp:Conservation/p1/s4"
+   ],
+   "why": "the rise and the fall are told with their centuries; the page was over its length"
+  },
+  {
+   "say": "A 1903 book calls the male in full plumage rich azure-blue, with chestnut throat, breast and sides.",
+   "on": [
+    "look"
+   ],
+   "why": "the page was over its length; Wikipedia’s line on the male stands"
+  },
+  {
+   "say": "Fledglings are grayish, and their breasts are speckled. As they grow up the speckles go and the blue shows much more.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the page was over its length"
+  },
+  {
+   "say": "A 1903 book says bluebirds live strictly in trees, and haunt the edges of woods, copses, waysides and weedy fields.",
+   "on": [
+    "genus"
+   ],
+   "why": "said of all bluebirds; the habitat has two lines of this species"
+  },
+  {
+   "say": "It will also eat snails, sowbugs, centipedes, millipedes, spiders and earthworms.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "a second list after the first"
+  },
+  {
+   "say": "The nest is a small cup, lined with stems, hairs, feathers and grass; usually it is several feet above the ground.",
+   "on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "the page was over its length; the holes it nests in matter more"
+  },
+  {
+   "say": "The young cannot look after themselves when they hatch.",
+   "on": [
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "true of most songbirds"
+  },
+  {
+   "say": "In the breeding season it holds a territory, and it may go on defending a feeding area all through the winter.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ],
+   "why": "the page was over its length"
+  },
+  {
+   "say": "Two broods a season is typical for a grown female; a 1903 book says two or three.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "broods"
+   ],
+   "why": "the page was over its length; the disagreement is in the doubts"
+  },
+  {
+   "say": "The oldest bluebird on record lived ten years and five months.",
+   "on": [
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "the figure of 6 to 10 years stands; said of “a bluebird”"
+  },
+  {
+   "say": "A 1903 book gives the eastern United States and Canada, west often to the Rocky Mountains, calls it abundant and familiar, almost domestic, and migratory, wintering in the Middle States and beyond.",
+   "on": [
+    "range",
+    "spring"
+   ],
+   "why": "the map’s legend and its box show these words of the book already"
+  },
+  {
+   "say": "A study of 2013 found it likely that Bermuda’s bluebirds descend from a very small group of founders, which came in one event in the 1600s.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "a good story, but long to tell truly (by nature or by settlers, the article leaves open)"
+  },
+  {
+   "say": "At its call Sawiskera fled, afraid, and the ice drew back.",
+   "on": [
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "the fun fact tells the belief in one line"
+  },
+  {
+   "say": "Today it stands in the genus Sialia, which William Swainson, an English naturalist, set up in 1827.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a date of naming for a specialist"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The 1903 book measures the grown male: 16.5 to 17.8 cm long (inside Wikipedia’s 16–21 cm) and 30.5 to 33.0 cm across the wings (its upper end is above Wikipedia’s 25–32 cm). Wikipedia’s figures stand on the face, the book’s in the boxes with their label “male”.",
+  "The clutch: Wikipedia’s sentence says “Each female lays […] … eggs” and does not say “clutch” (a second reader doubted the name “Eggs in a clutch” over it); the book has “eggs 4–6”; Wikidata has 4.5, from a study of clutch sizes. Wikidata’s figure was tried under that name: one reader wanted “on average” said, the next found “on average” not stated. So the figure named “Eggs in a clutch” is the 1903 book’s (its words, as printed), Wikidata’s 4.5 stands under it as Wikidata’s, and Wikipedia’s three to seven is told in the line on the eggs.",
+  "The broods: Wikipedia “typically … two broods each season”, the book “two or three broods in one season”. One small line gives both.",
+  "The blue: Wikipedia’s sentence on the male’s look says only “a bright head […]”; the colour is named in the opening (“bright-blue breeding […]”) and by the book (“rich azure-blue”). The line on the look keeps to “bright”; the lead names the blue from the opening.",
+  "What the book says under “genus” (strictly in trees, the edges of woods) it says of all bluebirds; the line says “bluebirds”.",
+  "“Several feet above the ground” is kept as the article’s words (it gives no metric measure there); it is not shown as a figure.",
+  "A life: “can live for […]”, “the longest recorded lifespan … is 10 years […]”, “most … die within their […]”: three sentences of one paragraph. The figure’s name keeps the “can”; the line under it gives the other two.",
+  "S1: the book’s map fills the United States (main part) and Canada as “Breeds” and Arizona as “Lives”. Wikipedia’s sentence wp:Distribution_and_habitat/p3/s1 has a subspecies “found on Bermuda”: Bermuda is added as “Lives”. Nicaragua was added too at first (wp:Distribution_and_habitat/p2/s4, “south as far […]”); a second reader doubted that an end of the range carries a fill of the whole land, and it was taken out again: like the first layout’s limits, it is not drawn. Mexico and the lands between are named in no sentence, so the map shows nothing south of the United States; the note under the map says so.",
+  "Conservation: the sentence wp:Conservation/p1/s6 ends “… expansion of human […]”; what “resources” means there is not clear, and the line leaves it out (“among the main causes”).",
+  "Bermuda: the article says the Bermuda birds were once thought older than the settlement, that fossils show no bluebirds before it, and that a 2013 study finds a likely arrival in the 1600s, by nature or by settlers. The page gives the study’s finding with its “likely”.",
+  "The Haudenosaunee belief is told as the article tells it (“is believed to”); the page has no other source for it."
+ ]
+}

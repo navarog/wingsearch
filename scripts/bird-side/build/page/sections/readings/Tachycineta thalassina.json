@@ -1,0 +1,738 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "name1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name comes from the shimmering colours of its rump and back.",
+   "key_sha256": "b48b4011f8d19de254c430ba3e369183a95172d2b5318fc0570cc3dd8f120d5c",
+   "note": "Grounds: \"gets its name […]\". \"Shimmering\" is a plain word for iridescent.",
+   "rests_on": [
+    "wp:Colours/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "name1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is best told by glossy green on its back and crown, and by hints of purple on its upper tail, rump and nape.",
+   "key_sha256": "37a8a6ecf640cd41778c1af37e1c081081576815ab4c2505e1047638d4c37512",
+   "note": "Grounds: \"best identified by […]\". \"Crown\" matches \"top of the head\".",
+   "rests_on": [
+    "wp:Colours/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "patch1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks very much like the tree swallow. White patches on each side of its rump, which seem to part the green back from the purple tail, tell it apart.",
+   "key_sha256": "54ae8bdf1f68852435fbf1348c44c880b820df0d1edc658d40e640167e697917",
+   "note": "Grounds: \"very similar to […]\". The hedge \"appear\" is kept as \"seem\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "book1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it “a lovely species”: the grown male pure silky white below, and rich velvety-green above, mixed with a little violet-purple.",
+   "key_sha256": "b19e0c1ddb1e107129b2e3ed42b13d178fdadabf08940fef59d9d9a88c8a04c9",
+   "note": "Grounds: Coues, Key to North American Birds, 1903: \"A lovely species\"; adult ♂ \"under parts ... pure silky white\" and \"Upper parts rich velvety-green, mixed with a little violet-purple\". The kind of source and the year match.",
+   "rests_on": [
+    "open",
+    "look"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "book1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says these rich colours have no gloss or sheen.",
+   "key_sha256": "37ae68b29acf809ee1ef5e89e9604255388efe4b96a46bb0e008f95db6372b20",
+   "note": "Grounds: \"These rich colors opaque, without gloss or sheen\". The line speaks only of those colours, not of the glossy wings and tail.",
+   "rests_on": [
+    "opaque"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, on average: 12–13 cm",
+   "key_sha256": "be68fe9174890bed6e48088bfe05390d9596854ef83405cfa1da1ca15f258de1",
+   "note": "Grounds: \"an average body […]\". The number, unit, span and \"average\" all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females differ more than in many other swallows: grown males are the brighter. A female’s head is bronze more than green, and her white cheeks stand out less.",
+   "key_sha256": "61b37dfa830c1f4f24b61631c60d0e75f0d7c01e72bf32f5e511a11fbd30a667",
+   "note": "Grounds: \"more sexual dimorphism […]\" and \"the white cheeks […]\".",
+   "rests_on": [
+    "wp:Colours/p2/s1",
+    "wp:Colours/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across its range it can be found in mixed, coniferous and deciduous forests, and also in canyons and near large cliffs.",
+   "key_sha256": "06b16a651a6f3420cd6abf642a08ab966653080646a379f96cea55f54b30d0a8",
+   "note": "Grounds: \"Across their range ... deciduous, coniferous and […]\".",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it breeds and where it does not are much alike, except that it usually breeds lower down.",
+   "key_sha256": "4e2d02b7b0d867544a0b6d994aba1b38cb77719f97e4ce0c70fd6e7a627169a8",
+   "note": "Grounds: \"do not differ […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like other swallows it is a specialist hunter of insects in the air: it catches its prey and eats it while flying.",
+   "key_sha256": "7c2b6fb49f4087d31795594d39347f4157de545a19c847e2a162e7228c2a7c68",
+   "note": "Grounds: \"Similar to other swallows ... specialized aerial insectivores […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most other swallows feed lower in the sky; this one is known to go higher.",
+   "key_sha256": "c2a89ebf1f37b20ae262639c3ef3e5239fda25a2ac3542e86bfba448bcacab82",
+   "note": "The grounds say they \"have been […]\". The line restates this and keeps the hedge \"known to\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stomachs that were looked into held a wide range of food: flies, beetles, ants and other insects, and spiders too.",
+   "key_sha256": "af4275438e4824ed0ea8a9028c8a5c4735c0d7635f8e728fabc4805db70c8573",
+   "note": "The grounds say \"stomach contents of […]\" showed \"a wide range […] ants, beetles, flies and other arthropods such […]. The line matches this.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, on average: 5 eggs",
+   "key_sha256": "8da63c70fb28cdea92aced14345751985a564e886b70b081abd4e9097efe83c8",
+   "note": "The grounds say \"The average clutch […]\". The figure, its unit and the averaging all match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "weeks",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks in the nest: about 3 weeks",
+   "key_sha256": "99338005a2fc26172fc45157e20a12bca43ef0e3f0146ffe93a2636aa63096b2",
+   "note": "The grounds say \"After approximately three […]\". The line keeps the hedge as \"about 3 weeks\", and the name fits the time before leaving the nest.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a secondary cavity nester: it typically nests in natural holes, or in a nest that others have used before.",
+   "key_sha256": "ce3697299cba1a57af5aeb4e8b0d502185290bb864232c8dc2cdef0a3ce17c6b",
+   "note": "The grounds say \"secondary cavity nesters […]\". The line keeps \"typically\".",
+   "rests_on": [
+    "wp:Nesting_sites/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tree holes dug out by other animals, or cracks in big cliffs, hold most of its nests.",
+   "key_sha256": "47669d3b74cb96d479f1a32ab92411733e30eb09730f521cfffde379f8bc6600",
+   "note": "The grounds say \"A majority ... are in tree […]\". The line's \"most\" matches \"a majority\".",
+   "rests_on": [
+    "wp:Nesting_sites/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Depending on the place, the birds mate in mid-May and the eggs are there by the beginning of June; they hatch after a couple of weeks of sitting.",
+   "key_sha256": "90e6234511ad9c7207884a1e3e176db7b20bbacc6a2c10ddf596fde486e64387",
+   "note": "The grounds say \"Location dependent, copulation […]\". The line restates this faithfully, hedge included.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female lays about one egg a day.",
+   "key_sha256": "1a7f1f539c728ddac2bd61d410abcc0f1b03609515df7b0be84f6653b92d820e",
+   "note": "The grounds say \"females laying approximately […]\". The line keeps the hedge as \"about\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Much about its calls is still unknown. The little that is known points to two main kinds: twitter calls and chee-chee calls.",
+   "key_sha256": "3680f8f11b22ecdcb49e6c43404b1dcffe9393eeff2ecd3ed880d807afbd9fbe",
+   "note": "The grounds say \"many knowledge gaps\" and \"The little information […]\". The line keeps both the gaps and the hedge \"suggests\" (\"points to\").",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "guard1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To keep other males from his mate, a male spends more time guarding her than guarding the nest, unlike tree swallows.",
+   "key_sha256": "2fec4a5c1e0fe3c225ebd8fcfc72b1140cf20982b0561a25b99a612accd4cc3a",
+   "note": "The grounds say \"To avoid being […]\". The line's \"keep other males from his mate\" is a plain rendering of avoiding cuckoldry.",
+   "rests_on": [
+    "wp:Intraspecific_paternity-defence/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "sun1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been seen sunbathing: wings and tail set a certain way, as if in a trance, and now and then losing its balance.",
+   "key_sha256": "5006c1c39b0c3dc232d0d071d651c6846e6c14f97a2c22152041e00b9d14de7d",
+   "note": "The grounds say \"observed ... while sunbathing\" and name \"the orientation of […].\" The line leaves out the hyperthermia comparison, which is allowed.",
+   "rests_on": [
+    "wp:Sunbathing/p1/s1",
+    "wp:Sunbathing/p1/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly a bird of western North America; in the east it is a rare sight.",
+   "key_sha256": "a2348f19f45992dde4d9f5033ce1290d2825e3477243f4a2ade0184ffbfbf6a7",
+   "note": "\"predominantly western North […]\" matches \"mostly\" and \"rare sight.\"",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its whole range runs from Mexico up to central Alaska, and east into Texas, the Dakotas, Montana and southwestern Alberta.",
+   "key_sha256": "14051662dadcb4f929fd90d697f75d05be8f5948ebbd25612958801b72705fb1",
+   "note": "\"entire range spans […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds over almost all of that range; its winter range is limited to Mexico.",
+   "key_sha256": "be9e8827662879abe74b2173250b02798c4dc59aebe08415c516cad17cdc484c",
+   "note": "\"breeding range spans […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it go south in winter as far as Costa Rica.",
+   "key_sha256": "803a0b5b40c59b2eb2a9a7d092495c928b04140f4733a4404acb6d23f59de6f7",
+   "note": "Coues, Key to North American Birds, 1903 (a book), says \"S. in winter to Costa Rica.\"",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It depends on large trees, so the way forests are managed affects it strongly.",
+   "key_sha256": "0c761dbfe5ac136b219e4d1bc2bdd2c06996f35a0007b188f7ac284c5866cc36",
+   "note": "\"Due to their […]\" matches \"affects it strongly.\"",
+   "rests_on": [
+    "wp:Nesting_sites/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides natural hollows, it has also been seen using nest boxes that people put up.",
+   "key_sha256": "fb43af09cad588231ebf03e38f2f43b1e9e485d2ec0bf7dba615b8e3290b33f4",
+   "note": "\"In addition to […]\". \"Put up by people\" is a plain gloss of \"artificial.\"",
+   "rests_on": [
+    "wp:Nesting_sites/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1981 and 1982, three pairs were seen sharing nest boxes with western bluebirds. They guarded the nest, carried droppings out and fed the young bluebirds; the bluebird parents did not resist.",
+   "key_sha256": "d3775899abf84c09486feb5687cb0f244b1888eb306186fe6e4c0720b2523338",
+   "note": "\"From 1981 to […]\" and \"protected the nesting […]\" carry each part.",
+   "rests_on": [
+    "wp:Interspecific_cooperation/p1/s2",
+    "wp:Interspecific_cooperation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is believed the swallows gain by it: they inherit the nest box once the bluebirds have left.",
+   "key_sha256": "404256bfaf58cc180645ce8cf2c074691898ec56502c2d8bbbaef691a868269c",
+   "note": "\"It is believed […]\" is kept with its hedge.",
+   "rests_on": [
+    "wp:Interspecific_cooperation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near Death Valley in California, in 1965, watchers found three swallows lying as if dead on a dune one morning, after a cold, windy night. They were in torpor, and in the end all three flew off, awkwardly.",
+   "key_sha256": "d20487707b7d3ed9e9aeb25bdb8ebd0a81e3e2e61b4563017b465029a1c96a21",
+   "note": "\"first case occurring […]\", three \"dead\" individuals on a dune \"the […]\", and \"awkwardly flew off […]\" carry the line. The grounds tie the three birds to the 1965 case only by their order.",
+   "rests_on": [
+    "wp:Torpor/p1/s2",
+    "wp:Torpor/p1/s3",
+    "wp:Torpor/p1/s7"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says swallows scarcely use their feet to get about: the feet are short, small and weak, and very badly formed for walking.",
+   "key_sha256": "4efa7f1e10df5feb1ff07f2b416ba3165930773c00584f7a3978d05e6f8721fa",
+   "note": "The grounds say \"Feet short, small, and weak … very badly formed for walking\" and \"Swallows scarcely use their feet for locomotion\". They speak of the family, and the line says swallows, so it matches.",
+   "rests_on": [
+    "feet"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains its names: Tachycineta from a Greek word for moving rapidly, thalassina from a Greek word for sea-green.",
+   "key_sha256": "e85d6923c404bb1d65af76c641428a56e0b5694a8dc28560a9284530aa958f44",
+   "note": "The grounds give \"ταχυκίνητος … moving rapidly\" for Tachycineta and \"θαλάσσινος … sea-green\" for thalassina, both from Coues 1903, p. 353.",
+   "rests_on": [
+    "H:g",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book calls the birds of its genus Iris Swallows, or Violet-velvet Swallows.",
+   "key_sha256": "baa7185716f6724792e74afbd4e33d7c241683b92ebeec9d827bf5b268c942da",
+   "note": "Under the genus heading the book prints \"Iris Swallows. Violet-velvet Swallows.\"",
+   "rests_on": [
+    "H:g"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The genus Tachycineta holds nine species, the tree swallows of the New World; this is one of the two that breed in North America.",
+   "key_sha256": "39c1fd0398fb87dd083185c91616cebf1c3b82894e38c91653b9c278a3f342b6",
+   "note": "The grounds say \"one of nine […]\" and \"one of the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Violet-green swallow”, the revision of 17 October 2026: no sentence gives a weight. Coues, 1903, vol. 1, pp. 353–354: none. Wikidata, item Q1059968, as it stood on 5 December 2026: no mass.",
+   "key_sha256": "f5c14806fcba7945a41d31ff900f881552c7e15671574599b650263a2144fcf3",
+   "note": "No Wikipedia sentence gives a weight, the Wikidata statements have no P2067 mass, and none of the book passages gives one. The pp. 353–354 range itself cannot be checked from the file."
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The length is Wikipedia’s average; the wings are a 1903 book’s measure of the male.",
+   "key_sha256": "5cdfb70522a67b02a1d3ee94d02bc15b750ecbdc34d2efc4de6a6e0887841956",
+   "note": "The length matches \"an average body […]\". But the ground \"extent 11.50–12.50\" does not say it is the male's measure, and it gives no unit, so \"a 1903 book's measure of the male\" is not carried.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "From a 1903 book: the United States and Canada, each filled whole, though the book means their middle and western parts. For sentences of Wikipedia’s: Mexico, for the winter, and Alaska.",
+   "key_sha256": "2d2d593025b4105ff526460cfd3eb58827dae448f7cd0438898247fe3de0cadb",
+   "note": "The Mexico winter fill and the Alaska fill match their sentences. But for Canada the book says \"adjoining portions of British America\", not its middle and western parts, so the gloss says more than the grounds.",
+   "rests_on": [
+    "range",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “Mexico”.",
+   "key_sha256": "6db95ac86e24f481ca9180dfb58e0173b27a539f1e6480b6fdaa734707465d13",
+   "note": "The sentence says \"the winter range […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “Alaska”.",
+   "key_sha256": "89f29a6167f277b4148dd7f84ee07f388e9725e9d8531a90ddd86e5b9295d457",
+   "note": "The sentence says \"the range borders […]\", which places Alaska within the range. That supports \"Lives\", though not any breeding or season.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A swallow in violet and green",
+   "key_sha256": "190783a8da64e39f0ece76af8398caa0b8a09a15e90ccc71126da0d2eee4734b",
+   "note": "The statements under the title speak of the bird's green and purple or violet colours: \"glossy green … hints of purple\" and \"velvety-green, mixed with a little violet-purple\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Colours/p1/s1",
+    "wp:Colours/p1/s2",
+    "wp:lead/p1/s3",
+    "open",
+    "look",
+    "opaque"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male’s wings, spread",
+   "key_sha256": "ff384c32486a523175f2a5c57ed5a8b189fc31e55a2f20074ddda7e9fc20fc78",
+   "note": "Coues gives only \"extent 11.50–12.50\", which is 29.2–31.8 cm. The quoted words do not say the figure is a male's, so the \"male's\" in the name may claim more than the grounds.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "2ae406c60a7966fc69ac7c29e238b0f97fc7e0922cffbba70410d185ce60679e",
+   "note": "Wikidata's item says \"wingspan: 0.271 metre\", and the page shows 0.271 m under the words \"Wikidata has:\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "1fba4c774d4caa5f3e0a80dd91a6593681484f7ab83bf1d01287772460a5063d",
+   "note": "\"With an average […]\" carries a row named \"Its length\" over 12–13 cm.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male’s wings, spread",
+   "key_sha256": "3b19160c6c825ddb7e0a664ec52ab68af0e3b920f97293f21cbd48aadf714067",
+   "note": "Coues's \"extent 11.50–12.50\" matches 29.2–31.8 cm, but nothing in the grounds says it is measured on a male.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f9184650b2d24463ebad9a5937dc6fca294e267bdd5ade5c911ebf2db416d203",
+   "note": "Under the title stand body length, wingspan, and the sexes' colours (\"males showing brighter colours\", \"head is more […]\"), which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "ext",
+    "wd:P2050",
+    "wp:Colours/p2/s1",
+    "wp:Colours/p2/s2"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of its genus:",
+   "key_sha256": "df6b710a69097d47e945c692976025e17a0477d811e3f6267293fa06d0303ddd",
+   "note": "The source is Coues, Key to North American Birds, 1903, and is marked \"of the genus\": \"Eggs 3–6, colorless\". The label is right in kind of source, year and that it speaks of the genus.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The length is Wikipedia’s average; the wings are a 1903 book’s measure.",
+   "key_sha256": "4e8089dc04dbe25bb8c6d4ecd19b63ebf5999102197ca86eb5543429e88fd0b6",
+   "note": "Wikipedia gives \"an average body […]\". The 1903 Coues Key gives \"extent 11.50–12.50\", which is 29.2–31.8 cm, so the wings are correctly credited to the 1903 book.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "From a 1903 book: the United States and Canada, each filled whole, though the book names only parts of them. For sentences of Wikipedia’s: Mexico, for the winter, and Alaska.",
+   "key_sha256": "5d525031a7713cbd381e8ab7c92b0d0af088fd4f5040425b8a6b893933fb09cd",
+   "note": "The note itself admits the book names only \"Middle and Western Provinces, U. S., and adjoining portions of British America\", where it \"Breeds throughout its range\". Wikipedia carries Mexico as the winter range (\"winter range is […]\") and Alaska (\"the range borders […]\").",
+   "rests_on": [
+    "range",
+    "wp:Distribution/p1/s4",
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "0428253571dad2814939d9acb99234c7f1fa21a008c3802f00c2e1f1195c5c35",
+   "note": "Coues's \"extent 11.50–12.50\" (inches) is the spread of the wings, and it matches the 29.2–31.8 cm on the page.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "f885522519bf870a9cca169b1c6de993278666f4ba1301bf0515c4cfc0463f4d",
+   "note": "Wikidata's item states \"wingspan: 0.271 metre\", which matches the 0.271 m on the page.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "2c3dcd83c457f4411826863045e54ded1d7f01a221f3c0cf49f6196e97183378",
+   "note": "The row name stands over 29.2–31.8 cm, which is Coues's \"extent 11.50–12.50\", the spread of the wings.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”.",
+   "key_sha256": "6c5b944898c29144b3a6ed55c5aa46963f65e53630f3ecdd37547f62810fe24c",
+   "note": "The picture reader saw a beetle that \"looks like an Egyptian scarab\", judged a \"stand-in\" for the word \"beetles\". The sentence names \"beetles\" among the diet items, so calling the scarab a stand-in for beetles claims nothing more.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "fix1",
+   "verdict": "doubt",
+   "line": "Not shown: how much it weighs. Wikipedia gives it only in a table of measurements, which this page does not cite. Read for it: Wikipedia, “Violet-green swallow”, the revision of 17 October 2026: a table of measurements in its section Description has a row for the mass of the male and of the female; no sentence gives a weight, and this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, pp. 353–354: none. Wikidata, item Q1059968, as it stood on 5 December 2026: no mass.",
+   "key_sha256": "e9900326ee34ec8a9a851609a46d16325a8955d1391f21857ac2505190f6f8dc",
+   "note": "The article does have a mass row ('Mass (g) | 14.4 | 13.9' for male and female), no sentence gives a weight, and Wikidata has no P2067 (mass), so those parts hold. But the line puts the table 'in its section Description', while the grounds show it under the heading 'Standard measurements', and they do not show whether that heading sits within Description; the Coues 'none' can only be checked against the passages given, which have no weight."
+  },
+  {
+   "bird": "Tachycineta thalassina",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "fix2",
+   "verdict": "true",
+   "line": "Not shown: how much it weighs. Wikipedia gives it only in a table of measurements, which this page does not cite. Read for it: Wikipedia, “Violet-green swallow”, the revision of 17 October 2026: a table under the heading “Standard measurements” has a row for the mass of the male and of the female; no sentence gives a weight, and this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, pp. 353–354: none. Wikidata, item Q1059968, as it stood on 5 December 2026: no mass.",
+   "key_sha256": "aef0e4778c0baea483a3aed58daa54e626ec8f9b4cc658f9312e700bd90d22e2",
+   "note": "The article's only weight is the table row under “Standard measurements”, “Mass (g) | 14.4 | 13.9” for male and female; no sentence gives a mass. The Coues passages give no weight, and Wikidata Q1059968 has no P2067 (mass) statement, so the line's account holds."
+  }
+ ]
+}

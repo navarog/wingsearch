@@ -1,0 +1,36 @@
+{
+ "bird": "Falco peregrinus",
+ "fills": [
+  {
+   "area": "world",
+   "kind": "lives",
+   "words": "cosmopolitan",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "breeds S. to S. Carolina on the Atlantic side",
+   "why": "a limit (“S. to”): the book says how far south it breeds, not that it breeds all through that state",
+   "fact": "nd1"
+  },
+  {
+   "words": "still farther S. in the West",
+   "why": "a direction, not a land",
+   "fact": "nd2"
+  },
+  {
+   "words": "universally but irregularly distributed in N. Am.",
+   "why": "North America is inside the land already filled",
+   "fact": "nd3"
+  }
+ ],
+ "not_here": [
+  {
+   "area": "NZL",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ]
+}

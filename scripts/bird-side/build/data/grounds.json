@@ -1,0 +1,295 @@
+{
+ "as_of": 2026,
+ "rule": "published before 1931 (the United States) and every named maker or writer died in 1955 or before (life plus 70 years); where nobody is named for a picture, 70 years from publication",
+ "pictures": {
+  "coues-fig316": {
+   "holds": true,
+   "says": "published in Boston in 1903; Edwin Sheppard died in 1904, Henry Hobart Nichols Sr. died in 1886",
+   "makers": [
+    "sheppard",
+    "nichols"
+   ],
+   "published": 1903
+  },
+  "coues-fig265": {
+   "holds": true,
+   "says": "published in Boston in 1903; Louis Agassiz Fuertes died in 1927",
+   "makers": [
+    "fuertes"
+   ],
+   "published": 1903
+  },
+  "coues-fig314": {
+   "holds": true,
+   "says": "published in Boston in 1903; Edwin Sheppard died in 1904, Henry Hobart Nichols Sr. died in 1886",
+   "makers": [
+    "sheppard",
+    "nichols"
+   ],
+   "published": 1903
+  },
+  "coues-fig195": {
+   "holds": true,
+   "says": "published in Boston in 1903; Louis Agassiz Fuertes died in 1927",
+   "makers": [
+    "fuertes"
+   ],
+   "published": 1903
+  },
+  "coues-fig196": {
+   "holds": true,
+   "says": "published in Boston in 1903; Elliott Coues died in 1899",
+   "makers": [
+    "coues"
+   ],
+   "published": 1903
+  },
+  "coues-fig245": {
+   "holds": true,
+   "says": "published in Boston in 1903; Edwin Sheppard died in 1904, Henry Hobart Nichols Sr. died in 1886",
+   "makers": [
+    "sheppard",
+    "nichols"
+   ],
+   "published": 1903
+  },
+  "coues-fig246": {
+   "holds": true,
+   "says": "published in Boston in 1903; Louis Agassiz Fuertes died in 1927",
+   "makers": [
+    "fuertes"
+   ],
+   "published": 1903
+  },
+  "coues-fig132": {
+   "holds": true,
+   "says": "published in Boston in 1903; Louis Agassiz Fuertes died in 1927",
+   "makers": [
+    "fuertes"
+   ],
+   "published": 1903
+  },
+  "coues-fig131": {
+   "holds": true,
+   "says": "published in Boston in 1903; Elliott Coues died in 1899",
+   "makers": [
+    "coues"
+   ],
+   "published": 1903
+  },
+  "coues-fig122": {
+   "holds": true,
+   "says": "published in Boston in 1903; Elliott Coues died in 1899",
+   "makers": [
+    "coues"
+   ],
+   "published": 1903
+  },
+  "coues-fig25": {
+   "holds": true,
+   "says": "published in Boston in 1903; the maker is not named (no name on the figure or in its caption)",
+   "makers": [],
+   "published": 1903
+  },
+  "coues-fig460": {
+   "holds": true,
+   "says": "published in Boston in 1903; the maker is not named (the caption says “From Brehm” (his “Thierleben”, from which the publishers took the cut); who drew it is not named, and no name was read on the cut)",
+   "makers": [],
+   "published": 1903
+  },
+  "coues-fig409": {
+   "holds": true,
+   "says": "published in Boston in 1903; Elliott Coues died in 1899",
+   "makers": [
+    "coues"
+   ],
+   "published": 1903
+  },
+  "cassin-plate2": {
+   "holds": true,
+   "says": "published in Philadelphia in 1862; George G. White died in 1898, William E. Hitchcock died “approximately 1880” (so a library’s record), John T. Bowen died “1856?” (so a library’s record)",
+   "makers": [
+    "white",
+    "hitchcock",
+    "bowen"
+   ],
+   "published": 1862
+  },
+  "beal-plate4": {
+   "holds": true,
+   "says": "published in Washington in 1911; Louis Agassiz Fuertes died in 1927",
+   "makers": [
+    "fuertes"
+   ],
+   "published": 1911
+  },
+  "saunders-p181": {
+   "holds": true,
+   "says": "published in London in 1899; the maker is not named (not named in the book; no name was read on the cut)",
+   "makers": [],
+   "published": 1899
+  },
+  "saunders-p225": {
+   "holds": true,
+   "says": "published in London in 1899; the maker is not named (not named in the book; no name was read on the cut)",
+   "makers": [],
+   "published": 1899
+  },
+  "coues-fig625": {
+   "holds": true,
+   "says": "published in Boston in 1903; Daniel Giraud Elliot died in 1915, Edwin Sheppard died in 1904",
+   "makers": [
+    "elliot",
+    "sheppard"
+   ],
+   "published": 1903
+  }
+ },
+ "texts": {
+  "coues1903 | the author": {
+   "holds": true,
+   "says": "published in Boston in 1903; Elliott Coues died in 1899",
+   "person": "coues",
+   "published": 1903,
+   "entries": 162,
+   "birds": [
+    "Agelaius phoeniceus",
+    "Anthus spragueii",
+    "Buteo lineatus",
+    "Buteo swainsoni",
+    "Calcarius ornatus",
+    "Cygnus buccinator",
+    "Dolichonyx oryzivorus",
+    "Falco peregrinus",
+    "Icteria virens",
+    "Loxia curvirostra",
+    "Melanerpes formicivorus",
+    "Poecile gambeli",
+    "Sialia sialis",
+    "Tachycineta thalassina",
+    "_shared"
+   ]
+  },
+  "buller1873 | the author": {
+   "holds": true,
+   "says": "published in London in 1873; Walter Lawry Buller died in 1906",
+   "person": "buller",
+   "published": 1873,
+   "entries": 9,
+   "birds": [
+    "Anarhynchus frontalis"
+   ]
+  },
+  "buller1873 | T. H. Potts, as Buller gives him": {
+   "holds": true,
+   "says": "published in London in 1873; Thomas Henry Potts died in 1888",
+   "person": "potts",
+   "published": 1873,
+   "entries": 1,
+   "birds": [
+    "Anarhynchus frontalis"
+   ]
+  },
+  "buller1873 | T. H. Potts, as Buller transcribes him": {
+   "holds": true,
+   "says": "published in London in 1873; Thomas Henry Potts died in 1888",
+   "person": "potts",
+   "published": 1873,
+   "entries": 8,
+   "birds": [
+    "Anarhynchus frontalis"
+   ]
+  },
+  "blanford1895 | the author": {
+   "holds": true,
+   "says": "published in London in 1895; William Thomas Blanford died in 1905",
+   "person": "blanford",
+   "published": 1895,
+   "entries": 12,
+   "birds": [
+    "Batrachostomus moniliger"
+   ]
+  },
+  "mcgregor1909 | the author": {
+   "holds": true,
+   "says": "published in Manila in 1909; Richard C. McGregor died in 1936",
+   "person": "mcgregor",
+   "published": 1909,
+   "entries": 16,
+   "birds": [
+    "Gallus gallus"
+   ]
+  },
+  "mcgregor1909 | Grant, as McGregor transcribes him": {
+   "holds": true,
+   "says": "published in Manila in 1909; William Robert Ogilvie-Grant died in 1924",
+   "person": "grant",
+   "published": 1909,
+   "entries": 2,
+   "birds": [
+    "Gallus gallus"
+   ]
+  },
+  "cassin1856 | the author": {
+   "holds": true,
+   "says": "published in Philadelphia in 1862; John Cassin died in 1869",
+   "person": "cassin",
+   "published": 1862,
+   "entries": 1,
+   "birds": [
+    "Melanerpes formicivorus"
+   ]
+  },
+  "beal1911 | the author": {
+   "holds": true,
+   "says": "published in Washington in 1911; F. E. L. Beal died in 1916",
+   "person": "beal",
+   "published": 1911,
+   "entries": 14,
+   "birds": [
+    "Melanerpes formicivorus"
+   ]
+  },
+  "ridgway1914 | the author": {
+   "holds": true,
+   "says": "published in Washington in 1914; Robert Ridgway died in 1929",
+   "person": "ridgway",
+   "published": 1914,
+   "entries": 5,
+   "birds": [
+    "Melanerpes formicivorus"
+   ]
+  },
+  "cassin1856 | Dr A. L. Heermann, 1853, as Cassin transcribes him": {
+   "holds": true,
+   "says": "published in Philadelphia in 1862; Adolphus Lewis Heermann died in 1865",
+   "person": "heermann",
+   "published": 1862,
+   "entries": 6,
+   "birds": [
+    "Melanerpes formicivorus"
+   ]
+  },
+  "gould1865 | the author": {
+   "holds": true,
+   "says": "published in London in 1865; John Gould died in 1881",
+   "person": "gould",
+   "published": 1865,
+   "entries": 9,
+   "birds": [
+    "Meliphaga lewinii"
+   ]
+  },
+  "saunders1899 | the author": {
+   "holds": true,
+   "says": "published in London in 1899; Howard Saunders died in 1907",
+   "person": "saunders",
+   "published": 1899,
+   "entries": 30,
+   "birds": [
+    "Passer montanus",
+    "Plectrophenax nivalis"
+   ]
+  }
+ }
+}

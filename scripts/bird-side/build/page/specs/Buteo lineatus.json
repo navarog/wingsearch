@@ -1,0 +1,466 @@
+{
+ "bird": "Buteo lineatus",
+ "slug": "red-shouldered-hawk",
+ "name": "Red-shouldered Hawk",
+ "works": [
+  "coues1903"
+ ],
+ "intro": {
+  "id": "form",
+  "say": "The book calls it the Red-shouldered Buzzard. For its food the book points to another bird, the Red-tailed Buzzard; the small “i” beside each fact says whose it is.",
+  "on": [
+   "H:s",
+   "food",
+   "H:rt"
+  ]
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "It is one of the commonest hawks of the United States, especially in winter.",
+    "on": [
+     "range"
+    ]
+   },
+   "more": {
+    "id": "ff1b",
+    "say": "One of its names in the book is “Winter Hawk”.",
+    "on": [
+     "H:s"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "Two of its names in the book are “Chicken Hawk” and “Hen Hawk”.",
+    "on": [
+     "H:s"
+    ]
+   },
+   "more": {
+    "id": "ff2b",
+    "say": "The Red-tail, whose food the book calls similar, takes chiefly small mammals, and much less often birds of any kind, or poultry.",
+    "on": [
+     "food",
+     "rt_quarry"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "It is nearly as long as the Red-tailed Buzzard, but not nearly so heavy.",
+    "on": [
+     "heavy",
+     "H:rt"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "The young look very different: plain dark brown above, with little or no orange-brown.",
+    "on": [
+     "young"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "The grown bird’s quills and tail feathers are black, “beautifully marked with white”.",
+    "on": [
+     "quills"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The grown bird is a handsome hawk and cannot be mistaken, the book says.",
+   "on": [
+    "open"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "It lays 2–6 eggs, oftenest 3.",
+   "on": [
+    "eggs"
+   ],
+   "why": "kept in reserve"
+  },
+  {
+   "say": "Its size varies much. Birds from Florida and the Gulf are very small.",
+   "on": [
+    "varies"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "The grown bird’s tail is crossed with several narrow white bars, and its tip is white.",
+   "on": [
+    "tailbars"
+   ],
+   "why": "on the page under “How it’s built”"
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "delapouite/rat",
+    "word": {
+     "id": "eat1",
+     "word": "rt_quarry",
+     "from": "mice",
+     "to": "mice"
+    }
+   },
+   {
+    "icon": "delapouite/squirrel",
+    "word": {
+     "id": "eat2",
+     "word": "rt_quarry",
+     "from": "squirrels",
+     "to": "squirrels"
+    }
+   },
+   {
+    "icon": "delapouite/rabbit",
+    "word": {
+     "id": "eat3",
+     "word": "rt_quarry",
+     "from": "rabbits",
+     "to": "rabbits"
+    }
+   },
+   {
+    "icon": "lorc/snake",
+    "word": {
+     "id": "eat4",
+     "word": "rt_quarry",
+     "from": "reptiles",
+     "to": "reptiles"
+    }
+   },
+   {
+    "icon": "lorc/frog",
+    "word": {
+     "id": "eat5",
+     "word": "rt_quarry",
+     "from": "batrachians",
+     "to": "batrachians"
+    }
+   },
+   {
+    "icon": "lorc/crab",
+    "word": {
+     "id": "eat6",
+     "word": "rt_quarry",
+     "from": "crustaceans",
+     "to": "crustaceans"
+    }
+   },
+   {
+    "icon": "delapouite/flying-beetle",
+    "word": {
+     "id": "eat7",
+     "word": "rt_quarry",
+     "from": "insects",
+     "to": "insects"
+    }
+   }
+  ],
+  "tiles_note": "A rat stands for “mice”.",
+  "whose": true,
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "Of this bird’s food the book says that it is similar to the Red-tailed Buzzard’s. The pictures above show what the book says the Red-tail takes.",
+     "on": [
+      "food",
+      "H:rt",
+      "rt_quarry"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb2",
+     "say": "The Red-tail’s prey is chiefly small mammals, such as mice, moles, shrews, gophers, squirrels or rabbits.",
+     "on": [
+      "rt_quarry"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb3",
+     "say": "Much less often the Red-tail takes birds or poultry. It also takes many reptiles, frogs and their kin, crustaceans, and a great variety of insects.",
+     "on": [
+      "rt_quarry"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb4",
+     "say": "So the Red-tail is highly useful to the farmer, the book says, like other birds of its genus.",
+     "on": [
+      "rt_good"
+     ]
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "lenm"
+  },
+  "bars": [
+   {
+    "num": {
+     "id": "lenf",
+     "number": "lenf"
+    }
+   }
+  ],
+  "wingspan": {
+   "id": "span",
+   "number": "extm"
+  },
+  "spans": [
+   {
+    "num": {
+     "id": "spanf",
+     "number": "extf"
+    }
+   }
+  ],
+  "weight": {
+   "id": "weight",
+   "wikidata": [
+    "m",
+    "f"
+   ]
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "The grown bird is a handsome hawk and cannot be mistaken, the book says.",
+     "on": [
+      "open"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "On the whole, the grown bird’s feathers have a rich tawny tint. Rich orange-brown or chestnut feathers make a patch that stands out at the bend of its wing.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "The grown bird’s tail is crossed with several narrow white bars, and its tip is white.",
+     "on": [
+      "tailbars"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look4",
+     "say": "Its size varies much. Birds from Florida and the Gulf are very small.",
+     "on": [
+      "varies"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": [
+      "CAN",
+      "su-USB"
+     ],
+     "kind": "lives",
+     "word": {
+      "id": "map1",
+      "word": "range",
+      "from": "Eastern N. Am.",
+      "to": "Eastern N. Am."
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "word": {
+      "id": "map2",
+      "word": "range",
+      "from": "S. into Mexico",
+      "to": "S. into Mexico"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "range",
+      "from": "one of the commonest Hawks of the U. S.",
+      "to": "one of the commonest Hawks of the U. S."
+     },
+     "why": "the main part of the United States is already filled, for “Eastern N. Am.”"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "range",
+      "from": "the adjoining British Provinces and along our northern border",
+      "to": "the adjoining British Provinces and along our northern border"
+     },
+     "why": "no area of the map’s set has these names; the lands lie inside the lands already filled"
+    },
+    {
+     "word": {
+      "id": "nd4",
+      "word": "frange",
+      "from": "Rocky Mts. to Pacific, British Columbia to N. Mexico",
+      "to": "Rocky Mts. to Pacific, British Columbia to N. Mexico"
+     },
+     "why": "limits told by a mountain range, an ocean and two lands, said of the western form; all inside the lands already filled"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "The book says “Eastern N. Am.”: the east of North America. The map fills Canada and the main part of the United States, each whole. It fills Mexico for “S. into Mexico”, and no other land.",
+   "on": [
+    "range"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It lives in the east of North America, and south into Mexico.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "In winter it has left the far edge of its range, in the British Provinces next to the United States and along the northern border.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "It breeds throughout its range, from March to May, according to latitude.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv4",
+     "say": "The book’s Western Red-shouldered Buzzard is found from the Rocky Mountains to the Pacific, and from British Columbia to “N. Mexico”, as the book writes it.",
+     "on": [
+      "frange",
+      "H:f"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "Its second name, lineatus, is Latin for “striped”.",
+     "on": [
+      "H:s"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its English names in the book",
+  "list": [
+   {
+    "year_of": "coues1903",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "Red-shouldered Buzzard.",
+      "to": "Red-shouldered Buzzard."
+     },
+     {
+      "id": "name2",
+      "word": "H:s",
+      "from": "Winter Hawk.",
+      "to": "Winter Hawk."
+     },
+     {
+      "id": "name3",
+      "word": "H:s",
+      "from": "Chicken Hawk.",
+      "to": "Chicken Hawk."
+     },
+     {
+      "id": "name4",
+      "word": "H:s",
+      "from": "Hen Hawk.",
+      "to": "Hen Hawk."
+     },
+     {
+      "id": "name5",
+      "word": "H:f",
+      "from": "Western Red-shouldered Buzzard.",
+      "to": "Western Red-shouldered Buzzard.",
+      "whose": true
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "What it eats is not from the bird’s own account. The book says only “food, general habits, and nidification similar to those of B. borealis”; the tiles and three sentences are the book’s words on the Red-tailed Buzzard (B. borealis), and the page says so in its opening lines, under the tiles and in every ⓘ. “Similar” is not “the same”.",
+  "The map fills Canada and the main part of the United States, each whole, for the book’s “Eastern N. Am.”, and Mexico for “S. into Mexico”: lands by name, and coarse. A first map filled the whole of North America as the map’s set draws it (with Greenland, Central America and the West Indies), a second the set’s “Northern America” (with Greenland, Bermuda and Saint Pierre and Miquelon); a fresh reader found each false, for the lands the book’s words do not cover. The book gives only the region; no second book was looked for. The bird is listed for the later work that reads a second book.",
+  "“N. Am.” is read as North America, “the U. S.” as the United States: the site’s own readings of the book’s short forms. “Our northern border” is read as the northern border of the United States, the writer’s country.",
+  "The weight is not from a book: Wikidata’s two figures (male 550 g, female 701 g), each marked “adult weight”, each with a reference to a paper of 2007 that this site did not read. The page says so in the cell, in each ⓘ and under “Sources”.",
+  "Wikidata also gives a wingspan (102±12 centimetre, citing the Handbook of the Birds of the World); it is not shown, because the book gives one.",
+  "The lengths are drawn as ranges (male 18.00–20.00, female 20.00–22.00 inches): a faint bar to the greater figure and a full one to the lesser. The wingspans are the book’s “about 40.00” and “about 45.00”.",
+  "A rat stands for the book’s “mice”, a snake for “reptiles”, a frog for “batrachians”, a crab for “crustaceans”, a beetle for “insects”: the nearest icons of the set. Moles, shrews and gophers have no tile; the sentence under the tiles names them.",
+  "“Batrachians” is given as “frogs and their kin”, “fulvous” as “tawny”, “general plumage of a … cast” as “on the whole … feathers have a … tint”, “agriculturist” as “farmer”, “beneficial” as “useful”: the site’s own plain words.",
+  "“Like other birds of its genus” (the Red-tail is “highly beneficial …, like other species of its genus”): the Red-shouldered Buzzard stands in the same genus in the book (Buteo); the page does not spell that out.",
+  "No picture: the book has none of this bird on the pages read.",
+  "The western form’s name and range (“Western Red-shouldered Buzzard”; “Rocky Mts. to Pacific, British Columbia to N. Mexico”) are on the page under “Where it lives” and in the list of names, each with an ⓘ that says whose they are.",
+  "“N. Mexico” (the western form’s range) is kept as the book writes it: it may mean northern Mexico or New Mexico, and the passage does not settle it.",
+  "The quills, the tail bars and the tawny tint are from the description the book heads “Adult ♂ ♀:”; the sentences say “the grown bird”, and the two passages that begin after that mark were cut anew so that each carries it (“Adult ♂ ♀: … Quills and tail-feathers black, …”).",
+  "Words the second readers marked as ones a child of ten may not know, kept because they are the book’s own words or the name of a thing: Buzzard, poultry, genus, the Gulf, continent, range, British Provinces, breeds, latitude, quills, prey, chiefly, mammals, shrews, gophers, reptiles, kin, crustaceans, tawny, tint, chestnut.",
+  "The male’s and the female’s lengths and wingspans stand in the book after the passage on the young, with no new head; the print names the sex of each (“Length of ♂ …; ♀ …”) but not the age. The page says “A male”, “A female” and names no age. A second reader, given the figures and the print of the whole description but not the page’s labels, said of each whose it is; all four agree with the labels.",
+  "The rat under “mice”: a reader who held each food picture against its word called this one a stand-in (a child would say “mouse”; on a closer look the small ear, long snout and heavy body are a rat’s) and the other six fitting. A reader who saw the pictures without their names named them a rat, a squirrel, a rabbit, a snake, a frog, a crab and a beetle.",
+  "“S. into Mexico” is drawn (Mexico, as “Lives”), as “S. into Mexico” is on the Acorn Woodpecker’s page; while the whole continent was filled it was listed as lying inside the land already filled. The reader of the fill passed it and noted that “S. into” stands near to a limit.",
+  "The line under the tiles now says that a rat stands for “mice”: a reader who first said what each picture shows called it a stand-in."
+ ]
+}

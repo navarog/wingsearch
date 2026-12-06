@@ -1,0 +1,873 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Falco peregrinus",
+ "common": "Peregrine Falcon",
+ "card": {
+  "id": 186,
+  "common": "Peregrine Falcon",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 104,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America",
+   "Europe",
+   "Asia",
+   "Africa",
+   "Oceania"
+  ],
+  "fact_line": "Diving to attack, a peregrine falcon can reach speeds up to 320 kilometers per hour.",
+  "power": "Look at a [card] from the deck. If less than 100cm, tuck it behind this bird. If not, discard it.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 149,
+   "page": "669",
+   "lines": [
+    [
+     149,
+     3
+    ],
+    [
+     149,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "669",
+     "text_layer": "F. (R.) peregrinus an'atum. (U\\t. j^eregrinus, wandering; atiatum, genitive plural of anas, a duck. Fig. 4G0.) Ameuican Peregrine Falcon. DuckHa\\yk. Great-footed Hawk.",
+     "text": "F. (R.) peregri'nus an'atum. (Lat. peregrinus, wandering; anatum, genitive plural of anas, a duck. Fig. 460.) American Peregrine Falcon. Duck Hawk. Great-footed Hawk.",
+     "differences": [
+      {
+       "text_layer": "peregrinus an'atum",
+       "scan": "peregri'nus an'atum"
+      },
+      {
+       "text_layer": "U\\t. j^eregrinus",
+       "scan": "Lat. peregrinus"
+      },
+      {
+       "text_layer": "atiatum",
+       "scan": "anatum"
+      },
+      {
+       "text_layer": "4G0",
+       "scan": "460"
+      },
+      {
+       "text_layer": "Ameuican",
+       "scan": "American"
+      },
+      {
+       "text_layer": "DuckHa\\yk",
+       "scan": "Duck Hawk"
+      }
+     ]
+    }
+   ],
+   "level": "form, as a species heading",
+   "speaks_of": "F. (Rhynchodon) peregrinus anatum, “American Peregrine Falcon”, “Duck Hawk”: the American form of the card's species",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n148/mode/1up",
+   "of": "of the form anatum",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "f",
+   "volume": "coues1903-2",
+   "leaf": 150,
+   "page": "670",
+   "lines": [
+    [
+     150,
+     27
+    ],
+    [
+     150,
+     27
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 150,
+     "page": "670",
+     "text_layer": "F. (K.) p. peal'ei. (To Titian R. Peale.) Peale's Peregrine.",
+     "text": "F. (R.) p. peal'ei. (To Titian R. Peale.) Peale’s Peregrine.",
+     "differences": [
+      {
+       "text_layer": "F. (K.)",
+       "scan": "F. (R.)"
+      },
+      {
+       "text_layer": "Peale's",
+       "scan": "Peale’s"
+      }
+     ]
+    }
+   ],
+   "level": "form",
+   "speaks_of": "the form F. p. pealei, “Peale's Peregrine”",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up",
+   "of": "of the form pealei",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Titian R. Peale.) Peale's Peregrine. (straight apostrophe ')",
+        "picture_has": "Titian R. Peale.) PEALE’S PEREGRINE. (curly apostrophe ’)",
+        "class": "quotes"
+       }
+      ],
+      "note": "Only difference is the straight apostrophe in 'Peale's' where the print has a typographic (curly) apostrophe. Everything else agrees. The stress mark in peal'ei is printed as a slanted prime-like stroke; not counted as a difference.",
+      "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Read at 250%. Print: \"F. (R.) p. peal'ei. (To Titian R. Peale.) PEALE’S PEREGRINE.\" Stress mark after peal; curly apostrophe in PEALE’S.",
+       "words": "F. (R.) p. peal'ei. (To Titian R. Peale.) Peale’s Peregrine."
+      },
+      "words": "F. (R.) p. peal'ei. (To Titian R. Peale.) Peale's Peregrine."
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "prowess",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 150,
+   "page": "670",
+   "lines": [
+    [
+     150,
+     25
+    ],
+    [
+     150,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 150,
+     "page": "670",
+     "text_layer": "The Peregrine is a bird of noted prowess, habitually striking a quarry as large as itself or larger, as Grouse, Ducks, Herons, hares, etc.",
+     "text": "The Peregrine is a bird of noted prowess, habitually striking a quarry as large as itself or larger, as Grouse, Ducks, Herons, hares, etc.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up"
+   ],
+   "of": "of the form anatum",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "known",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 149,
+   "page": "669",
+   "lines": [
+    [
+     149,
+     5
+    ],
+    [
+     149,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "669",
+     "text_layer": "A medium-sized Falcon, about as large as the foregoing, but kuinvu at a glance from any bird of N. Am. by slaty-plumbeous or dark bluish-ash of upper parts, black \"moustache,\" and other marks, taken with its particular size and shape.",
+     "text": "A medium-sized Falcon, about as large as the foregoing, but known at a glance from any bird of N. Am. by slaty-plumbeous or dark bluish-ash of upper parts, black “moustache,” and other marks, taken with its particular size and shape.",
+     "differences": [
+      {
+       "text_layer": "kuinvu",
+       "scan": "known"
+      },
+      {
+       "text_layer": "\"moustache,\"",
+       "scan": "“moustache,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n148/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n148/mode/1up"
+   ],
+   "of": "of the form anatum",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "toes",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 149,
+   "page": "669",
+   "lines": [
+    [
+     149,
+     12
+    ],
+    [
+     149,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "669",
+     "text_layer": "toes very long, giving great grasp to tlie talons",
+     "text": "toes very long, giving great grasp to the talons",
+     "differences": [
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n148/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n148/mode/1up"
+   ],
+   "of": "of the form anatum",
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "rule",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 150,
+   "page": "670",
+   "lines": [
+    [
+     150,
+     1
+    ],
+    [
+     150,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 150,
+     "page": "670",
+     "text_layer": "this is the rule in European birds, or true 2ieregrinus; the exception, though not a rare one, in American birds, of the subspecies anatiim",
+     "text": "this is the rule in European birds, or true peregrinus; the exception, though not a rare one, in American birds, of the subspecies anatum",
+     "differences": [
+      {
+       "text_layer": "2ieregrinus",
+       "scan": "peregrinus"
+      },
+      {
+       "text_layer": "anatiim",
+       "scan": "anatum"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up"
+   ],
+   "of": "of the form anatum",
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 150,
+   "page": "670",
+   "lines": [
+    [
+     150,
+     9
+    ],
+    [
+     150,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 150,
+     "page": "670",
+     "text_layer": "Size very variable; length of a good-sized 9 I'J.OO; extent 45.00",
+     "text": "Size very variable; length of a good-sized ♀ 19.00; extent 45.00",
+     "differences": [
+      {
+       "text_layer": "9 I'J.OO",
+       "scan": "♀ 19.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up"
+   ],
+   "of": "of the form anatum",
+   "label": "Extent, of a good-sized female",
+   "value": "45.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "114.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cosmo",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 150,
+   "page": "670",
+   "lines": [
+    [
+     150,
+     16
+    ],
+    [
+     150,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 150,
+     "page": "670",
+     "text_layer": "This Falcon is the central figure in the whole genus, and in one or another of its geographical guises is cosmopolitan; it is universally but irregularly distributed in N. Am., scarcely to be considered common anywhere; breeds S. to S. Carolina on the Atlantic side, still farther S. in the West, usually in mountainous regions",
+     "text": "This Falcon is the central figure in the whole genus, and in one or another of its geographical guises is cosmopolitan; it is universally but irregularly distributed in N. Am., scarcely to be considered common anywhere; breeds S. to S. Carolina on the Atlantic side, still farther S. in the West, usually in mountainous regions",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up"
+   ],
+   "of": "of the form anatum",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 150,
+   "page": "670",
+   "lines": [
+    [
+     150,
+     20
+    ],
+    [
+     150,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 150,
+     "page": "670",
+     "text_layer": "nests on cliffs, niches of \" cut banks,\" or in hollows in high trees",
+     "text": "nests on cliffs, niches of “cut banks,” or in hollows in high trees",
+     "differences": [
+      {
+       "text_layer": "\" cut banks,\"",
+       "scan": "“cut banks,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up"
+   ],
+   "of": "of the form anatum",
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 150,
+   "page": "670",
+   "lines": [
+    [
+     150,
+     20
+    ],
+    [
+     150,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 150,
+     "page": "670",
+     "text_layer": "eggs usually 3-4",
+     "text": "eggs usually 3–4",
+     "differences": [
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up"
+   ],
+   "of": "of the form anatum",
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "frange",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 150,
+   "page": "670",
+   "lines": [
+    [
+     150,
+     30
+    ],
+    [
+     150,
+     31
+    ]
+   ],
+   "heading": "f",
+   "parts": [
+    {
+     "leaf": 150,
+     "page": "670",
+     "text_layer": "Pacific Coast region from Oregon to the Aleutian and Commander islands, breeding throughout this range.",
+     "text": "Pacific Coast region from Oregon to the Aleutian and Commander islands, breeding throughout this range.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up"
+   ],
+   "of": "of the form pealei",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap460",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 149,
+   "page": "669",
+   "lines": [
+    [
+     149,
+     11
+    ],
+    [
+     149,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "669",
+     "text_layer": "Fig. 400. - Peregrine Falcon, or Duck Hawk, i nat. size. (From Urehm.)",
+     "text": "Fig. 460. — Peregrine Falcon, or Duck Hawk, ⅓ nat. size. (From Brehm.)",
+     "differences": [
+      {
+       "text_layer": "Fig. 400. -",
+       "scan": "Fig. 460. —"
+      },
+      {
+       "text_layer": "Hawk, i nat.",
+       "scan": "Hawk, ⅓ nat."
+      },
+      {
+       "text_layer": "Urehm",
+       "scan": "Brehm"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n148/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n148/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tooth",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 149,
+   "page": "669",
+   "lines": [
+    [
+     149,
+     9
+    ],
+    [
+     149,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 149,
+     "page": "669",
+     "text_layer": "Tomium of upper mandible strongly toothed, of under mandible deeply notched.",
+     "text": "Tomium of upper mandible strongly toothed, of under mandible deeply notched.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n148/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n148/mode/1up"
+   ],
+   "of": "of the form anatum",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "darkeggs",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 150,
+   "page": "670",
+   "lines": [
+    [
+     150,
+     23
+    ],
+    [
+     150,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 150,
+     "page": "670",
+     "text_layer": "they are in general so heavily and uniformly pigmented as to hide the ground color, and average among the darkest eggs of our Falconidce",
+     "text": "they are in general so heavily and uniformly pigmented as to hide the ground color, and average among the darkest eggs of our Falconidæ",
+     "differences": [
+      {
+       "text_layer": "Falconidce",
+       "scan": "Falconidæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up"
+   ],
+   "of": "of the form anatum",
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "smaller",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 150,
+   "page": "670",
+   "lines": [
+    [
+     150,
+     10
+    ],
+    [
+     150,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 150,
+     "page": "670",
+     "text_layer": "^ averaging smaller",
+     "text": "♂ averaging smaller",
+     "differences": [
+      {
+       "text_layer": "^ averaging",
+       "scan": "♂ averaging"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up"
+   ],
+   "of": "of the form anatum",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 150,
+   "page": "670",
+   "lines": [
+    [
+     150,
+     9
+    ],
+    [
+     150,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 150,
+     "page": "670",
+     "text_layer": "Size very variable; length of a good-sized 9 I'J.OO",
+     "text": "Size very variable; length of a good-sized ♀ 19.00",
+     "differences": [
+      {
+       "text_layer": "9 I'J.OO",
+       "scan": "♀ 19.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n149/mode/1up"
+   ],
+   "of": "of the form anatum",
+   "label": "Length, of a good-sized female",
+   "value": "19.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "48.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "prowess",
+     "known",
+     "toes",
+     "rule",
+     "ext",
+     "cosmo",
+     "nest",
+     "eggs",
+     "frange",
+     "cap460",
+     "tooth",
+     "darkeggs",
+     "smaller",
+     "len"
+    ]
+   }
+  }
+ },
+ "left_out": [
+  {
+   "part": "map",
+   "why": "no map: the book gives the range as a region and its limits, in the words shown here; the lands it names stand at the edge of that region (limits, outlying or single records), and a map tinting only those would show the edge and not the range. A region is not drawn: only lands a book names are tinted",
+   "item": "cosmo",
+   "words": "universally but irregularly distributed in N. Am."
+  }
+ ],
+ "dropped": [
+  {
+   "volume": "coues1903-2",
+   "leaf": 150,
+   "page": "670",
+   "why": "not about this bird",
+   "passages": 15,
+   "from": [
+    150,
+    38
+   ],
+   "note": "from the lower part of p. 670 to p. 674: the candidate script ran on past the next species heading, which the scan’s text layer garbles; read on the picture of p. 670, that heading is of another species of the genus (the book’s Fig. 461), so the pictures of pp. 671–674 were not asked for"
+  }
+ ],
+ "uses": [
+  "prowess",
+  "known",
+  "toes",
+  "rule",
+  "ext",
+  "cosmo",
+  "nest",
+  "eggs",
+  "frange",
+  "cap460",
+  "tooth",
+  "darkeggs",
+  "smaller",
+  "len"
+ ]
+}

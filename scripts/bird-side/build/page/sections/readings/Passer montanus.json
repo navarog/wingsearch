@@ -1,0 +1,963 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Passer montanus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe it is a bird of the countryside. In eastern Asia it is a bird of towns and cities.",
+   "key_sha256": "04df2dfa5280d618f14a0d2e0d7d5ed6df7c1facf8560b6c78c268270e0c215f",
+   "note": "Grounds: \"a rural bird […]\" and \"widespread in the […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s3",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it shares a district with the bigger house sparrow, that bird usually breeds in built-up places, and the tree sparrow out in the country.",
+   "key_sha256": "df2a86b85cee36d6d705c4ae0a2e17bc54a4e6002990b3b531ce93736508ed7b",
+   "note": "Grounds: \"the larger house sparrow\" and \"the house sparrow […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the cities of the Philippines no bird is more common.",
+   "key_sha256": "51de304fdb8d1b07fd2238a91e5f52b23c3d348cc643d9b587a219799f8bf996",
+   "note": "Grounds: \"In the Philippines ... the tree sparrow […]\". \"No bird is more common\" says the same.",
+   "rests_on": [
+    "wp:Relationships_with_humans/p5/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 12.5–14 cm",
+   "key_sha256": "5b56e128d5ae7fbbd1859abd9719c9bbaefe43f634c29ea07b25d31a0f9cc5bd",
+   "note": "Grounds: \"12.5–14 cm ... long\". The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: about 21 cm",
+   "key_sha256": "54a86c1f6a4c70a6da07a14789a6e0a6eb55da295c774c86cd55da1f496e3174",
+   "note": "Grounds: \"a wingspan of […]\". The figure is the wingspan and the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 24 g",
+   "key_sha256": "7f65219df092234afcf12bb07d831ee6f1b02015784fb54c2ca1ad5e433d0b9d",
+   "note": "Grounds: \"a weight of […]\". The figure matches with no hedge in the source.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its face tells it apart in any plumage: a black patch shaped like a kidney sits on each cheek, and the cheeks are pure white. On an adult the crown and the nape are a rich chestnut.",
+   "key_sha256": "bc78d011386377f055eca60634cc8dc384e9190296f683d38191fc4fcc3aa5fa",
+   "note": "The grounds say the \"contrasting face pattern\" identifies it \"in all plumages\", but they give the kidney-shaped patch and \"pure white cheek\" only in the sentence on \"The adult's\" plumage. The colon in the line ties those details to any plumage, while it limits only crown and nape to the adult.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female wear the same plumage, and that sets this sparrow apart within its genus.",
+   "key_sha256": "f40cc308fcb1c90aa9032f50a5f218c288ee4d3ae23e817e6cd0460f416920b9",
+   "note": "Grounds: \"distinctive within its […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe it lives in lightly wooded open country. Cliffs by the sea, buildings that stand empty and pollarded willows beside slow streams are places where it is often found.",
+   "key_sha256": "1846fe42d061056cc0bfaa6f1b38a2eaf285efdff8de3ff35656ceeb8838d626",
+   "note": "Grounds: \"inhabits lightly wooded […]\" and \"frequently found on […]\". \"Often\" keeps the hedge \"frequently\".",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "h-ch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Switzerland: the highest it gets: up to 700 m",
+   "key_sha256": "f305737244c99e694d4117beb0e636582441a91b3606adc05c1f7fc125ff94fa",
+   "note": "Grounds: \"only reaches 700 […]\". The line gives this as the highest in Switzerland, which matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "h-cau",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Northern Caucasus: a height where it has bred: 1,700 m",
+   "key_sha256": "3dd09e9ca1bfdf6a653c6501c08e6c0e82ac8a5481bc59e38d9945d4dde9c960",
+   "note": "The sentence says \"it has bred […]\". The figure, unit and name match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "h-nep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nepal: it has bred: up to 4,270 m",
+   "key_sha256": "f5703d1753ac43dff0bdc7fbe9e522579b3f7668db07a3183e0c946eafab2a81",
+   "note": "The sentence says it has bred \"as high as […]\", so \"up to 4,270 m\" keeps the sense.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds and grain are most of what it eats. Flocks of them feed on the ground, and house sparrows, buntings or finches are often among them.",
+   "key_sha256": "cca280b1b6fb4f46284b1b3b3580ac3220f6dc9e041e9b56af20709483d50980",
+   "note": "\"Predominantly eats seeds […]\" carries \"most of what it eats\". \"Feeds on the […]\" carries the rest, and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peanuts, especially, may bring it to a bird feeder.",
+   "key_sha256": "73961076a94afb8975ebc9ced0e1ca9504d6d957bacb00a196bec0f63346f9a6",
+   "note": "The grounds say \"it may also […]\". The line keeps both \"may\" and \"especially\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season the young get mainly animal food, and the parents too eat small creatures then: insects, woodlice, millipedes, centipedes and spiders, for example.",
+   "key_sha256": "40957dd7a9049fb48ed118bd63975cb45d6e28a135f28bf839a78a8beb1a1237",
+   "note": "The grounds say \"when the young […]\". The line keeps \"mainly\", and \"for example\" covers leaving out harvestmen.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 5–6 eggs",
+   "key_sha256": "7455574e516373d58b26a770286c0d424af15b49c461622b01015ace5e9d1753",
+   "note": "The source says \"The typical clutch […])\". The name \"Eggs in a clutch\" drops \"typical\" and can be read as true of every clutch.",
+   "rests_on": [
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–13 days",
+   "key_sha256": "0cbae82459d6e0a452ade76c904d8ad174f3a9e60b022009998fc27f6662e2ab",
+   "note": "The grounds say \"incubated by both […]\". The figure and the name match.",
+   "rests_on": [
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days more until the young fledge: 15–18 days",
+   "key_sha256": "3e6d7a149b9ded1a39db79aa950792f93d204f35bdda1c286e4e241d2f5fcb83",
+   "note": "The grounds say \"A further 15 […]\", which matches \"Days more until the young fledge: 15–18 days\".",
+   "rests_on": [
+    "wp:Breeding/p4/s5"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is typically built in a hole, in a rock face or an old tree; hollows in the roofs of houses may be used too.",
+   "key_sha256": "7bb150ff727d8fec5aee7b5d21486bc9c6252c6256753676aeff501bab502fcf",
+   "note": "The grounds say \"typically builds its […]\" and \"Roof cavities in […]\". The hedges \"typically\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "box-wc",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Nest boxes of wood mixed with concrete that were taken: 76.5%",
+   "key_sha256": "566a6f840c5117a5cec861ee8386971a0fd873daf4c94a21825c6b41b369822b",
+   "note": "The 76.5% is the occupancy rate found by \"A Spanish study\". The line drops the single study and the comparison with wooden boxes (33.5%), so the figure reads as a general one.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "box-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wooden nest boxes that were taken: 33.5%",
+   "key_sha256": "6a607e0ee16f9614aa10b301d619589f62682b8e1d745a1527fbd257ebfd66a8",
+   "note": "\"wooden boxes (76.5 […]%)\" gives 33.5% as the wooden boxes' occupancy rate. The line drops that this was one Spanish study, but the figure and what it measures match.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white to pale grey, with heavy markings: speckles, small blotches or spots. Both parents sit on them.",
+   "key_sha256": "838e5211d7cad9dece26f883a1d2deb34a0e3480b8f225954287aafbb2fa035e",
+   "note": "\"white to pale […]\" and \"incubated by both parents\" carry every part of the line.",
+   "rests_on": [
+    "wp:Breeding/p4/s3",
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has no true song. Males without a mate, and males that are courting, give an excited string of “tschip” calls.",
+   "key_sha256": "e14187c155aa8188bc9a41590136e96dd7eaea1fcc396015fa4ae01011d32649",
+   "note": "\"does not have […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over most of its range it stays put all year. The breeding birds farthest north fly south for the winter.",
+   "key_sha256": "22fc47a687408923811af74c3853c2aa1dab4b580ffc955d6c3a7435d0906aa4",
+   "note": "\"sedentary over most […]\" carries the line. Leaving out the southern European birds is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male calls in spring from close to the nest site, to claim it and to draw a mate. He does the same again in autumn.",
+   "key_sha256": "74b70c35eaef6bae0c1c8aa78990aefba9229df2c35758b47051471629612169",
+   "note": "\"In spring, the […]\" and \"These behaviours are […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole. The book says less: in Portugal the bird had not yet been obtained. Asia is not filled for the book: it speaks of the greater part of Asia south of about 58° N., and the map draws whole areas. Of Arabia, which is part of Asia, it only says that the bird is said to visit it.",
+   "key_sha256": "ff4dfdbac4ee157236432afacb40d3346cfa47e9f8477baee0a51bff0f7f0fc6",
+   "note": "The note matches the map's legend and the book's words: \"generally distributed\" in northern and temperate Europe, \"not yet been obtained in Portugal\", \"greater part of Asia south of about 58° N.\" listed as not drawn, and \"said to visit Egypt and Arabia\". The book's year is not stated in the note itself.",
+   "rests_on": [
+    "europe",
+    "south",
+    "asia",
+    "africa"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its natural breeding range takes in most of the temperate parts of Asia and Europe, up to about 68° north, and runs on through Southeast Asia as far as Java and Bali.",
+   "key_sha256": "79d0294a49098cb3fd003dce7ba92f520779027f3157531b3a71038469c159ec",
+   "note": "\"most of temperate […]\" matches, and the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have taken it to other lands. It took hold in the Philippines, Micronesia, Sardinia and the east of Indonesia. In Bermuda and New Zealand it did not.",
+   "key_sha256": "88eff975eec7bc204b5e3c6cf5caca38dd0c05b51115b6f66a194eaaf1a1de95",
+   "note": "\"introduced successfully to […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "us-1870",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Brought from Germany and set free in April 1870: 20 birds",
+   "key_sha256": "d821b53afeb7b03f205ffaa3f8f7012f67dc1e952cd189f66facae6f15406dbd",
+   "note": "The source says \"20 birds (or […])\". The figure gives 20 as certain and drops the alternative count. \"late April 1870\" as \"April 1870\" is fine.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "us-now",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now settled in and near St. Louis, North America: about 15,000 birds",
+   "key_sha256": "9fecd7ff0c492df8b338f7dea187cdaa4b339c5eb1be7b024ee283ae07458664",
+   "note": "\"a population of […]\" carries the line, and \"about\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "gb",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its decline in Great Britain, 1970 to 1998: 95%",
+   "key_sha256": "01ec0c0fdceafe28fde275c4effc752310dd63cac9ceb3587a78bf9e8d858eb2",
+   "note": "The grounds say \"a 95% decline […]\" in Great Britain. The hedge \"seems to have […]\" qualifies the severity, not the figure.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s4"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The large fall in its numbers is probably the work of more intensive farming: above all more weedkiller, and more crops sown in autumn, which leave no stubble fields in winter.",
+   "key_sha256": "9800ead890c29491b0364bed6bffb1ea642dccb5b271789968365ab9b09634df",
+   "note": "The grounds keep \"probably\" and say \"particularly the increased […])\". The line paraphrases this faithfully.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s7"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In April 1958 China’s leader, Mao Zedong, set millions of people to killing sparrows, to cut the damage they did to crops.",
+   "key_sha256": "0669ddf7558a285fb0e7ec92a157b222fadb93a01d5c8b128a981b9813cbac89",
+   "note": "The grounds say \"In April 1958 ... Mao Zedong, attempted […]\". The line adds nothing.",
+   "rests_on": [
+    "wp:Relationships_with_humans/p3/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It did cut the number of sparrows. But the campaign overlooked that sparrows also ate insect pests, locusts among them, in large numbers. Harvests then collapsed, which made the Great Chinese Famine worse.",
+   "key_sha256": "cddd03b2e73ce541768a2e53ac1dc7d66271fd6bab679781cfb7255091fe2309",
+   "note": "The grounds say \"successful in reducing […]\", \"overlooked ... large numbers of […]\" and \"Crop yields subsequently […]\". The line matches.",
+   "rests_on": [
+    "wp:Relationships_with_humans/p3/s2",
+    "wp:Relationships_with_humans/p3/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will breed inside the stick nest of a big bird such as a white stork or an osprey, whether that nest is empty or in use.",
+   "key_sha256": "e441c354599f38fc26cc3119b944f657abc48f134ca122ce5b8232f95f6fd4af",
+   "note": "The grounds say \"an active or […] ... osprey\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A traditional dance of Japan, the Suzume Odori, grew out of the way this bird flutters.",
+   "key_sha256": "4ce735c3a6f40f1dbab72a0a86db711f06daabc9db9ac67f11426e1b1cf359f6",
+   "note": "The grounds say \"The fluttering of […]\".",
+   "rests_on": [
+    "wp:Relationships_with_humans/p4/s5"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A feeding sparrow can be a “producer”, which looks for food itself, or a “scrounger”, which just joins flock-mates that have already found some.",
+   "key_sha256": "6c0c826982f5c6e962abf1a054e704cb47187e187ce89d35c8143854801c7a79",
+   "note": "The grounds say \"producers\", searching for […]. The line matches.",
+   "rests_on": [
+    "wp:Feeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is made of two Latin words: passer means “sparrow”, montanus “of the mountains”.",
+   "key_sha256": "2c18a272c7c8e920b50ac9dc7f54d3c9f25a4ab3900071cf724ae8afffca6378",
+   "note": "The grounds say \"two Latin words […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is called the tree sparrow because it likes holes in trees best for its nest.",
+   "key_sha256": "736297d9e874336b66123d4e16f101bb9c3d01e4d6307f9e08401b7ea7e7ecc9",
+   "note": "The grounds say \"common name is […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States it goes by two names, German sparrow and Eurasian tree sparrow, so that nobody mixes it up with a native bird, the American tree sparrow.",
+   "key_sha256": "73177306ea989b27be1e7ef8cff7e0d0cd84f7b8f59c05f4566a554383dfa384",
+   "note": "The grounds say \"known as the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "For all its scientific name, it is not as a rule a bird of the mountains.",
+   "key_sha256": "f123487b837189b04b9aa33023a943650abe039d4fc84abb45113829802bde8a",
+   "note": "\"not as a rule a bird of the mountains\" matches \"Despite its scientific […]\"; the hedge is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1899 book’s. A beetle stands for “insects”.",
+   "key_sha256": "23e163f33a3265af54bb9937cbbcd7e4b83de1916c91d6199aff3da018ba7969",
+   "note": "All three words come from Howard Saunders, An Illustrated Manual of British Birds, 1899. The picture under \"insects\" is a scarab beetle marked as a stand-in.",
+   "rests_on": [
+    "food",
+    "food",
+    "food"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Pairs readily use nest boxes. These two figures are from one Spanish study.",
+   "key_sha256": "51ef87ac20bb007fdfaa11b1cc1e0270eaf306688030843735c005ab44d50d97",
+   "note": "\"one Spanish study\" and its two figures are carried by \"A Spanish study found … (76.5% versus 33.5%)\". \"Pairs readily use nest boxes\" says more than the grounds, which give only occupancy rates, one as low as 33.5% for wooden boxes.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe, Algeria and Tunisia are filled from a book of 1899; the Philippines and Missouri for two sentences of Wikipedia’s, and people brought the bird to both. The rest of Asia, where the first line below puts much of its natural range, is not drawn.",
+   "key_sha256": "2be9a5f6d27141b3f7a5fde0c0789dba53bee966dd567fc9b85ffb0da3e72559",
+   "note": "Europe (\"generally distributed\") and Algeria and Tunisia (\"rare\") come from the 1899 book. The Philippines (\"introduced successfully\") and Missouri (\"the introduced Missouri population\") are both introductions. The rest of Asia is listed under \"Named in the book, not drawn\", and the first line puts most of temperate Asia in the natural range.",
+   "rests_on": [
+    "europe",
+    "africa",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Description/p3/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Philippines” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Philippines”.",
+   "key_sha256": "9f30452d56ebf7f7a9edc39d8344d602113e82bb03ebd32fe34ccc834a06d445",
+   "note": "\"It was introduced […] … the Philippines\" says the bird lives there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Missouri” is filled and listed under “Lives”, for these words of Wikipedia’s: “Missouri”.",
+   "key_sha256": "7f6fe368099dcf596b1fb2b2ea997c1ad64f31ac084afccceaadcad1d89fcd5a",
+   "note": "\"the introduced Missouri population\" says there is a living population of the bird in Missouri.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7c3775b3150d288d15d983a57d3997ad2c6445882d3d3e1b48d9cbdfe7af5e82",
+   "note": "The sentence says only that the species \"is […]\" of the Red List decline criterion. It names no other status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5841d94d4558bac707a8701a71aa42a0d721ef51581e96efedee3b0c9acfc650",
+   "note": "\"evaluated at the […]\" is the same status as Wikidata's, with no year given.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Country bird, town bird",
+   "key_sha256": "366189982c19822f41835c3f8363b14bc612cc47adc308894547ec4c4a076844",
+   "note": "\"a rural bird […]\" carries \"Country bird, town bird\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s3",
+    "wp:lead/p3/s1",
+    "wp:Distribution_and_habitat/p6/s1",
+    "wp:Relationships_with_humans/p5/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "836220f3ebb63f2c56f6a5ec2661e651c61f81055ad6089be45225c750e2d1b2",
+   "note": "\"The tree sparrow […] … long\": the figure is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "f365027ebf83563a22a3c077f5affd6ab0c052d362022e9e26dd879ca6ce7253",
+   "note": "The row stands over \"about 21 cm\", which the sentence gives as \"a wingspan of […]\". \"Its wings, spread\" names the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1667c0cf773def9781f9abb3795fc3cd3c83f448bfb377fe6301de408799d87b",
+   "note": "What stands under the title is length, wingspan, weight and face and plumage features (\"12.5–14 cm\", \"24 g\", \"kidney-shaped black […]\"). \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The typical clutch.",
+   "key_sha256": "ff3ce59975a066925925762ef5b0cd093d552e21a2191b984618ab28009b8bb9",
+   "note": "The source says \"The typical clutch […]\", matching the figure 5–6 eggs. The line drops the Malaysia exception, which is an omission rather than a fault.",
+   "rests_on": [
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "d5a3302b46b82293565776f89b6cb23063c07c4f39a166fe1e76feedf6e0c7ba",
+   "note": "The ground is \"Howard Saunders, An Illustrated Manual of British Birds, 1899\", which is a book from 1899 giving \"the 4–6 eggs\".",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the page shows \"cavity\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "efbd46eaac5c1e0b749ab9176354d53756d9198daae67cf312bf8dfee58f7f08",
+   "note": "What stands under the title is voice (\"does not have […]\", \"tschip calls\") and behaviour (\"sedentary\", \"migrate south\", the male calling near the nest). \"Behaviour and voice\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Or 12 pairs: the sources differ.",
+   "key_sha256": "f790428360e0c1b9860ac7a0c2f36effbf327f595bee20ca850c690a7074e8ad",
+   "note": "The source says \"20 birds (or […])\", which matches \"Or 12 pairs: the sources differ.\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and people",
+   "key_sha256": "55c6b3cb514a1678fb7d0db5e5f2eee51a0b5340d87ecb27f722ef58f7ca1bed",
+   "note": "What stands under the title is the IUCN status \"least concern\", the decline and its causes, and the Mao Zedong \"Eliminate Sparrows campaign\". These are conservation and people, so the title claims nothing more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p2/s4",
+    "wp:Conservation_status/p2/s7",
+    "wp:Relationships_with_humans/p3/s1",
+    "wp:Relationships_with_humans/p3/s2",
+    "wp:Relationships_with_humans/p3/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "On an adult a black patch shaped like a kidney sits on each cheek, and the cheeks are pure white; the crown and the nape are a rich chestnut. The pattern of its face tells it apart in any plumage.",
+   "key_sha256": "157454f3e685c7fae5852578f0057718bd1ab8b86fcca80d8890361cb0d57676",
+   "note": "The grounds say \"kidney-shaped black […] line restates these faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "box-wc",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "A Spanish study: boxes of wood mixed with concrete that were used: 76.5%",
+   "key_sha256": "5d544574fa58adf6bad9f56468b01b9c4347ee315cd1df7aa6592e1f5e8af97c",
+   "note": "The grounds give \"boxes made from […] ... (76.5% ...)\". \"Used\" is a plain word for occupancy rate, and the figure matches.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "box-w",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "The same Spanish study: wooden boxes that were used: 33.5%",
+   "key_sha256": "3e76f9980216832d5ee27d40da42cee691f46e532ea5af8c50a9d701987b6a21",
+   "note": "The grounds give \"wooden boxes (... 33.5%)\" in the same Spanish study. The figure and the name match.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "us-1870",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Brought from Germany and set free in April 1870, by one count: 20 birds",
+   "key_sha256": "893276be2a54260a85d5b951d660eae454f620e76efa0be0d94ffc98dd9e1f00",
+   "note": "The grounds say \"20 birds (or […]\" and \"imported from Germany\". \"By one count\" keeps the hedge, and dropping \"late\" is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Both figures are from one Spanish study of nest boxes.",
+   "key_sha256": "4a11bffd8e95a1945b5ee6fc8b6c6c2cb9e60088361621f1e59088435a8cd31a",
+   "note": "Both figures come from the single sentence \"A Spanish study […] ... woodcrete ... (76.5% versus 33.5%)\", which concerns nest boxes.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "cff36bfcf0c8e24a2700b0a3f09324d7a66b90d1f278e5e5bc28262078dc9159",
+   "note": "Under the title stand length, wingspan, weight, face pattern and sameness of the sexes' plumage. All of these are size and appearance, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "07719d1d545eb797e99bbc7bd1622aa640e73f369f45e9b956235464043b8b46",
+   "note": "The figure is \"typical clutch is […]\". The name \"Eggs in a clutch\" names what the figure is, and the figure itself keeps \"typical\".",
+   "rests_on": [
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Another count says 12 pairs.",
+   "key_sha256": "126ec38fe8c2b955adad3e671ccbf0652e70d24a9cb77b98e36909cef576728d",
+   "note": "The grounds say \"20 birds (or […])\". \"Another count says 12 pairs\" matches this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s6"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "603",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "aac100d77f62e4689f6cc3ceb0e1dac402e8dc48f521001c7b6f137b3c420512",
+   "note": "The sentence says only that the bird \"is not globally endangered\" and notes \"significant population declines […]\". It names no Red List category and no year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "822",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 5–6 eggs",
+   "key_sha256": "6e13526f1d1dd46100299a469bc93568e2e3b9b993227733b4e789bc676b7e68",
+   "note": "The grounds say \"The typical clutch […]\"; \"usually 5–6 eggs\" keeps the number, the span and the hedge. Leaving out the Malaysia exception is an omission the hedge still covers.",
+   "rests_on": [
+    "wp:Breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1899 book’s. A sprouting seed stands for “seeds”, a beetle for “insects”.",
+   "key_sha256": "bf3ed52de308b9132c00c4a84e56fa6f5eef74f94f93bd89ae0fbd98f6b22182",
+   "note": "The words \"seeds\", \"caterpillars\" and \"insects\" all appear in the quoted sentence of Saunders, An Illustrated Manual of British Birds, 1899. The picture readings (a sprouting bean-like seed, a scarab beetle) match \"sprouting seed\" and \"beetle\", and \"stands for\" fits their being marked as stand-ins.",
+   "rests_on": [
+    "food",
+    "food",
+    "food"
+   ]
+  },
+  {
+   "bird": "Passer montanus",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "76b247aea3c9cf1e1183c9e91b69c090cdf0bef9492dc1430d3007b976a3357f",
+   "note": "The sentence speaks only of the Four […] bird being extirpated from China and China importing tree sparrows from Russia. It names no IUCN Red List status and no year for one, so it gives nothing against Wikidata's “least concern” (2021).",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  }
+ ]
+}

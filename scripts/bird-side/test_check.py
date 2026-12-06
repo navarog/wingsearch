@@ -1,0 +1,560 @@
+#!/usr/bin/env python3
+"""test_check.py: plants one fault after the other in the bird pages, in memory, and requires check.py to name each.
+
+    python3 -I scripts/bird-side/test_check.py            every fault; exit 1 when one is not found
+    python3 -I scripts/bird-side/test_check.py --list     the faults, without running them
+
+A fault is a change to one or two files of the repository that take-in.py wrote, made in memory (pieces.Repo): no
+file on the disk is changed. Every such change is found by the hash of its file, which is the first thing check.py
+looks at; that is not what is tested here. Each fault names the kind of finding that must name it beside the hash:
+a statement without a line, a line without a statement, a text outside every mark, a reading that is not of the
+present words, a line that does not stand in its source, a map that is not the rule's drawing, markup that could
+run something. So a fault that take-in.py itself brought in, from a hand-over that had it, is found too.
+
+The faults are planted where the pages have the thing they change, looked up when the test runs: none names a
+bird, so a newer hand-over is tested by the same list. A fault that cannot be planted on any page fails.
+
+`npm run test:data` runs this (test/bird-side.test.mjs). Standard library only. No request.
+"""
+import html
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import check  # noqa: E402
+import pieces  # noqa: E402
+
+REPO = pieces.Repo()
+MANIFEST = REPO.json(pieces.MANIFEST)
+BIRDS = MANIFEST['birds']
+NAME = {slug: MANIFEST['pages'][slug]['bird'] for slug in BIRDS}
+
+
+class CannotPlant(Exception):
+    pass
+
+
+def app(slug):
+    return '%s/%s.json' % (pieces.APP_DATA, slug)
+
+
+def facts(slug):
+    return '%s/facts/%s.tsv' % (pieces.RECORD, slug)
+
+
+def texts(slug):
+    return '%s/texts/%s.tsv' % (pieces.RECORD, slug)
+
+
+def doc(slug):
+    return REPO.json(app(slug))
+
+
+def as_file(d):
+    return json.dumps(d, ensure_ascii=False, indent=1) + '\n'
+
+
+def rows(rel):
+    lines = REPO.text(rel).split('\n')
+    head = lines[0].split('\t')
+    return head, [dict(zip(head, line.split('\t'))) for line in lines[1:] if line]
+
+
+def as_tsv(head, rows_):
+    return ''.join('\t'.join(r[c] for c in head) + '\n' for r in [dict(zip(head, head))] + rows_)
+
+
+def on_page(part, row):
+    """The statement of a row as it stands in the part, or None when it does not stand there once and plainly."""
+    for quote in (True, False):
+        piece = 'data-fact="%s">%s</span>' % (row['fact'], html.escape(row['shown'], quote=quote))
+        if part.count(piece) == 1:
+            return piece
+    return None
+
+
+def a_row(pick):
+    """(slug, the row, its statement in the part) of the first statement that fits and stands plainly on its page."""
+    for slug in BIRDS:
+        head, all_rows = rows(facts(slug))
+        part = doc(slug)['part']
+        for r in all_rows:
+            if pick(r) and sum(1 for x in all_rows if x['fact'] == r['fact']) == 1:
+                piece = on_page(part, r)
+                if piece:
+                    return slug, r, piece
+    raise CannotPlant('no page has such a statement')
+
+
+def changed_doc(slug, key, old, new, count=1):
+    d = doc(slug)
+    if d[key].count(old) < 1 or (count and d[key].count(old) != count):
+        raise CannotPlant('“%s” does not stand %s in the %s of %s' % (old[:50], 'once' if count == 1 else '%d times' % count, key, slug))
+    d[key] = d[key].replace(old, new)
+    return {app(slug): as_file(d)}
+
+
+def changed_row(slug, fact, change, rel=None):
+    head, all_rows = rows(rel or facts(slug))
+    hit = [r for r in all_rows if r['fact'] == fact]
+    if not hit:
+        raise CannotPlant('no line %s' % fact)
+    for r in hit:
+        change(r)
+    return {rel or facts(slug): as_tsv(head, all_rows)}
+
+
+def both(slug, row, piece, new_shown):
+    """A statement changed on the page and in the record alike."""
+    out = changed_doc(slug, 'part', piece, piece.replace('>%s</span>' % piece.split('>', 1)[1][:-len('</span>')], '>%s</span>' % html.escape(new_shown)))
+    out.update(changed_row(slug, row['fact'], lambda r: r.update(shown=new_shown)))
+    return out
+
+
+def other_word(text):
+    words = text.split(' ')
+    at = max(range(len(words)), key=lambda i: len(words[i]))
+    words[at] = 'otherwise'
+    return ' '.join(words)
+
+
+def reading_changed(slug, pick, change):
+    """The readings of a bird that fit, changed, in whichever file of the readings holds them."""
+    out = {}
+    for rel in (check.READINGS, '%s/%s.json' % (check.READINGS_FOLDER, NAME[slug])):
+        if not REPO.has(rel):
+            continue
+        data = REPO.json(rel)
+        hit = [x for x in data['readings'] if x['bird'] == NAME[slug] and x['verdict'] == 'true' and pick(x)]
+        for x in hit:
+            change(x)
+        if hit:
+            out[rel] = as_file(data)
+    if not out:
+        raise CannotPlant('no such reading of %s' % slug)
+    return out
+
+
+WIKIPEDIA_LINE = lambda r: r['kind'] == 'say' and r['source_kind'] == 'wikipedia' and r['second_reader'].startswith('true (round ') and len(r['shown'].split()) > 5
+
+
+# ---- the faults: (what is planted, the kinds of finding that must name it, how) ----
+
+def f_word_on_the_page():
+    slug, r, piece = a_row(WIKIPEDIA_LINE)
+    return slug, changed_doc(slug, 'part', piece, 'data-fact="%s">%s</span>' % (r['fact'], html.escape(other_word(r['shown']))))
+
+
+def f_line_out_of_the_record():
+    slug, r, _ = a_row(WIKIPEDIA_LINE)
+    head, all_rows = rows(facts(slug))
+    return slug, {facts(slug): as_tsv(head, [x for x in all_rows if x['fact'] != r['fact']])}
+
+
+def f_line_without_a_statement():
+    slug, r, _ = a_row(WIKIPEDIA_LINE)
+    head, all_rows = rows(facts(slug))
+    return slug, {facts(slug): as_tsv(head, all_rows + [dict(r, fact='planted', shown='The bird sings at night, and only then.')])}
+
+
+def f_text_outside_every_mark():
+    slug = BIRDS[0]
+    return slug, changed_doc(slug, 'part', '</main>', '<p>The bird is the largest of its family.</p></main>')
+
+
+def f_place_of_a_sentence():
+    for slug in BIRDS:
+        m = re.search(r'paragraph (\d+), sentence (\d+), as the article stood on ', doc(slug)['boxes'])
+        if m:
+            d = doc(slug)
+            d['boxes'] = d['boxes'].replace(m.group(0), m.group(0).replace('paragraph %s,' % m.group(1), 'paragraph %d,' % (int(m.group(1)) + 7)), 1)
+            return slug, {app(slug): as_file(d)}
+    raise CannotPlant('no box names a sentence of Wikipedia’s')
+
+
+def f_fixed_word():
+    for slug in BIRDS:
+        if doc(slug)['part'].count(' data-label>Red List status<') == 1:
+            return slug, changed_doc(slug, 'part', ' data-label>Red List status<', ' data-label>Red List rank<')
+    raise CannotPlant('no page has the fixed words “Red List status”')
+
+
+def a_title():
+    """(slug, the row of a title in the record, the title as it stands in the part)."""
+    for slug in BIRDS:
+        head, all_rows = rows(texts(slug))
+        part = doc(slug)['part']
+        for r in all_rows:
+            piece = ' data-label>%s</h2>' % html.escape(r['text'])
+            if r['mark'] == 'name' and part.count(piece) == 1 and sum(1 for x in all_rows if x['text'] == r['text']) == 1:
+                return slug, r, piece
+    raise CannotPlant('no title of a part stands once on its page')
+
+
+def f_title_in_the_record_alone():
+    slug, r, _ = a_title()
+    head, all_rows = rows(texts(slug))
+    return slug, {texts(slug): as_tsv(head, [dict(x, text=x['text'] + ', and how it sings') if x['mark'] == 'name' and x['text'] == r['text'] else x for x in all_rows])}
+
+
+def f_title_on_both():
+    slug, r, piece = a_title()
+    new = r['text'] + ', and how it sings'
+    out = changed_doc(slug, 'part', piece, ' data-label>%s</h2>' % html.escape(new), count=0)
+    d = json.loads(out[app(slug)])
+    d['part'] = d['part'].replace(' data-label>%s</a>' % html.escape(r['text']), ' data-label>%s</a>' % html.escape(new))
+    head, all_rows = rows(texts(slug))
+    return slug, {app(slug): as_file(d), texts(slug): as_tsv(head, [dict(x, text=new) if x['mark'] == 'name' and x['text'] == r['text'] else x for x in all_rows])}
+
+
+def f_reading_turned_to_doubt():
+    slug, r, _ = a_row(WIKIPEDIA_LINE)
+    return slug, reading_changed(slug, lambda x: x['kind'] == 'say' and check.fits(x['line'], r['shown']), lambda x: x.update(verdict='doubt'))
+
+
+def f_statement_changed_on_both():
+    slug, r, piece = a_row(WIKIPEDIA_LINE)
+    return slug, both(slug, r, piece, other_word(r['shown']))
+
+
+def f_record_says_not_read():
+    slug, r, _ = a_row(WIKIPEDIA_LINE)
+    return slug, changed_row(slug, r['fact'], lambda x: x.update(second_reader='NOT YET READ'))
+
+
+def f_readings_own_line():
+    slug, r, _ = a_row(WIKIPEDIA_LINE)
+    return slug, reading_changed(slug, lambda x: x['kind'] == 'say' and check.fits(x['line'], r['shown']), lambda x: x.update(line=other_word(x['line'])))
+
+
+def f_figure_changed_on_both():
+    slug, r, piece = a_row(lambda r: r['kind'] == 'fig' and r['source_kind'] == 'wikipedia' and re.search(r'\d', r['shown']))
+    return slug, both(slug, r, piece, re.sub(r'\d', lambda m: str((int(m.group(0)) + 3) % 10), r['shown'], count=1))
+
+
+def f_note_of_nothing_found_changed():
+    slug, r, piece = a_row(lambda r: r['kind'] == 'none')
+    return slug, both(slug, r, piece, other_word(r['shown']))
+
+
+def f_wikipedias_sentence_kept():
+    slug, r, _ = a_row(WIKIPEDIA_LINE)
+    return slug, changed_row(slug, r['fact'], lambda x: x.update(passage='The bird is found in forests and scrub across much of the region.'))
+
+
+def f_wikipedias_revision():
+    slug, r, _ = a_row(WIKIPEDIA_LINE)
+    return slug, changed_row(slug, r['fact'], lambda x: x.update(source_revision=str(int(x['source_revision']) + 1)))
+
+
+def f_wikipedias_place_in_the_record():
+    slug, r, _ = a_row(lambda r: WIKIPEDIA_LINE(r) and re.search(r'sentence \d+$', r['book']))
+    return slug, changed_row(slug, r['fact'], lambda x: x.update(book=re.sub(r'sentence (\d+)$', lambda m: 'sentence %d' % (int(m.group(1)) + 9), x['book'])))
+
+
+def f_books_words_changed_on_both():
+    slug, r, piece = a_row(lambda r: r['kind'] in ('word', 'quote') and r['source_kind'] == 'book' and len(r['shown'].split()) > 1)
+    return slug, both(slug, r, piece, other_word(r['shown']))
+
+
+def f_books_passage_in_the_record():
+    slug, r, _ = a_row(lambda r: r['source_kind'] == 'book' and r['kind'] == 'say')
+    return slug, changed_row(slug, r['fact'], lambda x: x.update(passage=other_word(x['passage'])))
+
+
+def f_books_figure_changed_on_both():
+    slug, r, piece = a_row(lambda r: r['kind'] == 'number' and r['source_kind'] == 'book' and re.search(r'\d', r['shown']))
+    return slug, both(slug, r, piece, re.sub(r'\d', lambda m: str((int(m.group(0)) + 3) % 10), r['shown'], count=1))
+
+
+def f_status_changed_on_both():
+    slug, r, piece = a_row(lambda r: r['kind'] == 'wd' and r['entry'] == 'wd:P141')
+    return slug, both(slug, r, piece, 'Vulnerable' if r['shown'] != 'Vulnerable' else 'Endangered')
+
+
+def f_what_the_status_means():
+    slug, r, _ = a_row(lambda r: r['kind'] == 'wd' and r['entry'] == 'wd:P141')
+    means = check.build().sections.STATUS_MEANS[r['shown'].lower()]
+    return slug, changed_doc(slug, 'part', html.escape(means), html.escape(means.replace('the Red List’s name', 'the usual name')))
+
+
+def f_cards_nest_changed_on_both():
+    slug, r, piece = a_row(lambda r: r['kind'] == 'card')
+    return slug, both(slug, r, piece, 'platform' if r['shown'] != 'platform' else 'bowl')
+
+
+def a_map(pick=lambda bm: True):
+    for slug in BIRDS:
+        bm = REPO.json('%s/map/%s.json' % (pieces.RECORD, NAME[slug]))
+        if pick(bm):
+            return slug, bm
+    raise CannotPlant('no page has such a map')
+
+
+WITH_WIKIPEDIA = lambda bm: any(f.get('source') == 'wikipedia' for f in bm.get('fills', []) + bm.get('not_here', []))
+
+
+def f_maps_mark_off():
+    slug, _ = a_map(WITH_WIKIPEDIA)
+    mark = ' <span class="sx-wpmark"><span data-label>Wikipedia</span></span>'
+    d = doc(slug)
+    if mark not in d['part']:
+        raise CannotPlant('the mark “Wikipedia” is not written as this test knows it')
+    d['part'] = d['part'].replace(mark, '', 1)
+    return slug, {app(slug): as_file(d)}
+
+
+def f_maps_stroke():
+    slug, _ = a_map()
+    d = doc(slug)
+    m = re.search(r'(#map-%s-b :is\([^)]*\)\{fill:var\(--map-[a-z]+\))\}' % re.escape(slug), d['part'])
+    if not m:
+        raise CannotPlant('the map has no rule of its own')
+    d['part'] = d['part'].replace(m.group(0), m.group(1) + ';stroke:#3d362f;stroke-width:1px}', 1)
+    return slug, {app(slug): as_file(d)}
+
+
+def f_maps_list():
+    slug, bm = a_map(lambda bm: any(f['kind'] == 'lives' for f in bm['fills']))
+    next(f for f in bm['fills'] if f['kind'] == 'lives')['kind'] = 'winters'
+    return slug, {'%s/map/%s.json' % (pieces.RECORD, NAME[slug]): as_file(bm)}
+
+
+def f_maps_not_here_painted():
+    slug, bm = a_map(lambda bm: bm.get('not_here'))
+    d = doc(slug)
+    m = re.search(r'#map-%s-b :is\([^)]*\)\{fill:var\(--map-land[^}]*\}' % re.escape(slug), d['part'])
+    if not m:
+        raise CannotPlant('the map has no rule that leaves a land plain')
+    d['part'] = d['part'].replace(m.group(0), '', 1)
+    return slug, {app(slug): as_file(d)}
+
+
+def f_base_with_a_border():
+    base = REPO.text(pieces.MAP_BASE)
+    if base.count('</style>') < 1:
+        raise CannotPlant('the base has no style')
+    return BIRDS[0], {pieces.MAP_BASE: base.replace('</style>', '.land path{stroke:#3d362f;stroke-width:.5px}</style>', 1)}
+
+
+def f_maps_reading_turned_to_doubt():
+    slug, _ = a_map(WITH_WIKIPEDIA)
+    return slug, reading_changed(slug, lambda x: x['kind'] == 'map', lambda x: x.update(verdict='doubt'))
+
+
+def f_no_borders_sentence():
+    slug = BIRDS[0]
+    return slug, changed_doc(slug, 'boxes', 'This map draws no borders.', 'This map draws the borders of 2026.')
+
+
+def f_script():
+    slug = BIRDS[1]
+    return slug, changed_doc(slug, 'part', '</main>', '<script>document.title = "planted"</script></main>')
+
+
+def f_handler():
+    slug = BIRDS[2]
+    d = doc(slug)
+    d['part'] = d['part'].replace('<button type="button" ', '<button type="button" onclick="document.title=1" ', 1)
+    return slug, {app(slug): as_file(d)}
+
+
+def f_handler_on_a_picture():
+    slug = BIRDS[2]
+    return slug, changed_doc(slug, 'part', '</main>', '<img width="1" height="1" data-figure="x" onerror="document.title=1" alt=""></main>')
+
+
+def a_link():
+    for slug in BIRDS:
+        m = re.search(r'href="https://en\.wikipedia\.org/[^"]*"', doc(slug)['part'] + doc(slug)['boxes'])
+        if m:
+            return slug, m.group(0), 'part' if m.group(0) in doc(slug)['part'] else 'boxes'
+    raise CannotPlant('no page links Wikipedia')
+
+
+def f_javascript_link():
+    slug, link, key = a_link()
+    d = doc(slug)
+    d[key] = d[key].replace(link, 'href="javascript:document.title=1"', 1)
+    return slug, {app(slug): as_file(d)}
+
+
+def f_javascript_link_in_entities():
+    slug, link, key = a_link()
+    d = doc(slug)
+    d[key] = d[key].replace(link, 'href="jav&#x61;script&colon;document.title=1"', 1)
+    return slug, {app(slug): as_file(d)}
+
+
+def f_link_to_another_host():
+    slug, link, key = a_link()
+    d = doc(slug)
+    d[key] = d[key].replace(link, 'href="https://en.wikipedia.org.example.net/wiki/Bird"', 1)
+    return slug, {app(slug): as_file(d)}
+
+
+def f_picture_from_another_host():
+    slug = BIRDS[3]
+    return slug, changed_doc(slug, 'part', '</main>', '<img src="https://example.net/bird.webp" width="640" height="464" data-figure="x" alt=""></main>')
+
+
+def f_frame():
+    slug = BIRDS[4]
+    return slug, changed_doc(slug, 'part', '</main>', '<iframe></iframe></main>')
+
+
+def f_style_that_covers_the_page():
+    slug = BIRDS[5]
+    d = doc(slug)
+    m = re.search(r'style="width:[\d.]+%"', d['part'] + d['boxes'])
+    if not m:
+        raise CannotPlant('no bar on the page')
+    key = 'part' if m.group(0) in d['part'] else 'boxes'
+    d[key] = d[key].replace(m.group(0), 'style="position:fixed;inset:0;background:url(https://example.net/x)"', 1)
+    return slug, {app(slug): as_file(d)}
+
+
+def f_machine_path():
+    slug = BIRDS[6]
+    d = doc(slug)
+    lead = html.escape(check.build().sections.NOT_FOUND)
+    if lead in d['part']:
+        d['part'] = d['part'].replace(lead, lead.replace('Looked for', 'Looked for in /home/reader/notes'), 1)
+    else:
+        d['part'] = d['part'].replace('</main>', '<p data-label>/home/reader/notes</p></main>')
+    return slug, {app(slug): as_file(d)}
+
+
+def f_file_changed_by_hand():
+    rel = sorted(r for r in MANIFEST['files'] if r.startswith(pieces.BUILD + '/page/sections/specs/'))[0]
+    return BIRDS[0], {rel: REPO.text(rel).replace('"', '“', 1)}
+
+
+def f_stray_file():
+    return BIRDS[0], {pieces.APP_DATA + '/planted.json': '{}\n'}
+
+
+def f_picture_swapped():
+    pictures = sorted(r for r in MANIFEST['files'] if r.startswith(pieces.APP_FILES + '/') and r.endswith('.webp'))
+    if len(pictures) < 2:
+        raise CannotPlant('fewer than two pictures')
+    slug = next(s for s in BIRDS if os.path.basename(pictures[0])[:-5] in doc(s)['part'] + doc(s)['boxes'])
+    return slug, {pictures[0]: REPO.bytes(pictures[1])}
+
+
+def f_row_of_names():
+    slug = BIRDS[7]
+    d = doc(slug)
+    m = re.search(r'<a href="#size" data-label>[^<]*</a>', d['part'])
+    if not m:
+        raise CannotPlant('the row of names has no “size”')
+    d['part'] = d['part'].replace(m.group(0), '', 1)
+    return slug, {app(slug): as_file(d)}
+
+
+def f_another_birds_name():
+    slug = BIRDS[8]
+    rel = '%s/pages/%s.html' % (pieces.RECORD, slug)
+    page = REPO.text(rel)
+    piece = 'data-card="scientific">%s<' % html.escape(NAME[slug])
+    if page.count(piece) != 1:
+        raise CannotPlant('the frame does not carry the scientific name once')
+    return slug, {rel: page.replace(piece, 'data-card="scientific">Avis nova<')}
+
+
+def f_style_sheet_reaches_the_site():
+    css = REPO.text(pieces.PART_CSS)
+    return BIRDS[0], {pieces.PART_CSS: css + 'body{background:#000}\n'}
+
+
+def f_dark_rules_served():
+    css = REPO.text(pieces.PART_CSS)
+    return BIRDS[0], {pieces.PART_CSS: css + '@media (prefers-color-scheme: dark){app-bird-side:not(.no-sheet){--paper:#22201d}}\n'}
+
+
+FAULTS = (
+    ('a word of a statement changed on the page', ('statement',), f_word_on_the_page),
+    ('a line of a statement taken out of the record', ('statement',), f_line_out_of_the_record),
+    ('a line added to the record that no statement of the page says', ('line',), f_line_without_a_statement),
+    ('a sentence written into the page outside every mark', ('loose',), f_text_outside_every_mark),
+    ('the place of a sentence of Wikipedia’s changed in a box (another paragraph)', ('text',), f_place_of_a_sentence),
+    ('a fixed word of the pages changed to one that is not approved', ('label',), f_fixed_word),
+    ('a title changed in the record alone', ('name',), f_title_in_the_record_alone),
+    ('a second reading: a title changed on the page and in the record alike', ('reading',), f_title_on_both),
+    ('a second reading: the reader’s “true” on a line turned to “doubt”', ('reading',), f_reading_turned_to_doubt),
+    ('a second reading: a line changed on the page and in the record alike, so that its reading is of other words', ('reading',), f_statement_changed_on_both),
+    ('a second reading: the record says of a line “NOT YET READ”', ('reading',), f_record_says_not_read),
+    ('a second reading: the line a reader read changed in the readings', ('reading',), f_readings_own_line),
+    ('a second reading: a figure changed on the page and in the record alike', ('reading',), f_figure_changed_on_both),
+    ('a second reading: a note of what was not found changed on the page and in the record alike', ('reading',), f_note_of_nothing_found_changed),
+    ('Wikipedia: a sentence kept as a passage in a line of the record', ('source',), f_wikipedias_sentence_kept),
+    ('Wikipedia: the revision of the article changed in a line of the record', ('source',), f_wikipedias_revision),
+    ('Wikipedia: the place of the sentence changed in a line of the record', ('source',), f_wikipedias_place_in_the_record),
+    ('a book: exact words changed on the page and in the record alike', ('source',), f_books_words_changed_on_both),
+    ('a book: the passage changed in a line of the record', ('source',), f_books_passage_in_the_record),
+    ('a book: a figure changed on the page and in the record alike', ('source',), f_books_figure_changed_on_both),
+    ('Wikidata, the status: changed on the page and in the record alike', ('source',), f_status_changed_on_both),
+    ('Wikidata, the status: what it means reworded on the page', ('source',), f_what_the_status_means),
+    ('the card: the nest changed on the page and in the record alike', ('source',), f_cards_nest_changed_on_both),
+    ('the map: the mark “Wikipedia” taken off a place of the legend', ('map',), f_maps_mark_off),
+    ('the map: a stroke in the bird’s own rules', ('map',), f_maps_stroke),
+    ('the map: a place of the list given another kind', ('map',), f_maps_list),
+    ('the map: the rule that leaves a land plain where the bird is “not here” taken out', ('map',), f_maps_not_here_painted),
+    ('the map: a stroke on the lands in the base the site serves', ('map',), f_base_with_a_border),
+    ('the map: the reader’s “true” on a place that rests on Wikipedia turned to “doubt”', ('reading',), f_maps_reading_turned_to_doubt),
+    ('the map: the sentence that the map draws no borders changed', ('map',), f_no_borders_sentence),
+    ('markup: a script', ('markup',), f_script),
+    ('markup: a handler on a button (onclick)', ('markup',), f_handler),
+    ('markup: a handler on a picture (onerror)', ('markup',), f_handler_on_a_picture),
+    ('markup: a link that runs a script (javascript:)', ('markup',), f_javascript_link),
+    ('markup: the same link written in entities', ('markup',), f_javascript_link_in_entities),
+    ('markup: a link to a host that is not listed', ('markup',), f_link_to_another_host),
+    ('markup: a picture asked from another host', ('markup',), f_picture_from_another_host),
+    ('markup: a frame', ('markup',), f_frame),
+    ('markup: a style on an element that covers the page and asks for a file', ('markup',), f_style_that_covers_the_page),
+    ('a path of a machine on the page', ('path',), f_machine_path),
+    ('a file of the build changed by hand', ('files',), f_file_changed_by_hand),
+    ('a file put into the folder the site serves', ('files',), f_stray_file),
+    ('a picture replaced by another', ('page',), f_picture_swapped),
+    ('a name taken out of the row of names at the top', ('order',), f_row_of_names),
+    ('the frame names another bird than the card', ('card',), f_another_birds_name),
+    ('the style sheet the site serves given a rule for the site’s own page', ('markup',), f_style_sheet_reaches_the_site),
+    ('the style sheet the site serves given the dark theme’s rules', ('markup',), f_dark_rules_served),
+)
+
+
+def main(argv):
+    if '--list' in argv:
+        for words, kinds, _ in FAULTS:
+            print('%s  [%s]' % (words, ', '.join(kinds)))
+        return 0
+    clean = check.problems(REPO, only=BIRDS[:1])
+    if clean:
+        print('test_check: the repository is not clean before any fault is planted:')
+        for kind, words in clean[:20]:
+            print('  [%s] %s' % (kind, words))
+        return 1
+    missed = 0
+    for words, kinds, plant in FAULTS:
+        try:
+            slug, changed = plant()
+        except CannotPlant as e:
+            missed += 1
+            print('NOT PLANTED  %s: %s' % (words, e))
+            continue
+        said = check.problems(REPO.with_(changed), only=[slug])
+        hit = [w for k, w in said if k in kinds]
+        if hit:
+            print('found        %s (%s)\n               [%s] %s' % (words, slug, kinds[0], hit[0][:170]))
+        else:
+            missed += 1
+            print('NOT FOUND    %s (%s): the check says %s' % (words, slug, '; '.join('[%s] %s' % (k, w[:80]) for k, w in said[:4]) or 'nothing'))
+    print('test_check: %d faults planted, %d found%s' % (len(FAULTS), len(FAULTS) - missed, '' if not missed else ', %d NOT FOUND' % missed))
+    return 1 if missed else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

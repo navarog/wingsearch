@@ -1,0 +1,347 @@
+{
+ "about": "Each picture of the build held against the word it would stand under or beside, by a second reader who was first shown the pictures alone, numbered and without their names, and wrote down what each shows; only then was the reader given the words. verdict: “fits” (the picture shows what the word says), “stand-in” (it shows one kind of it; the page must say so in words under the pictures), “does not fit” (a page may not show it there). The generator shows a picture only on a “fits” or a “stand-in”.",
+ "readings": [
+  {
+   "icon": "lorc/maggot",
+   "word": "insect larvae",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a fat grub curled in a C: scalloped, segmented back, small legs on the inner side, an oval head at the right (my first flash was a fan-tailed bird, then clearly a larva)",
+   "verdict": "fits",
+   "note": "It shows a fat C-curled grub with small legs and a head capsule, a typical insect larva, though at a small size the scalloped back can flash for a moment as a fanned tail.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "delapouite/shrimp",
+   "word": "minute crustaceans",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn, curled, with an eye, long feelers, a segmented body and a tail fan",
+   "verdict": "stand-in",
+   "note": "It shows a shrimp or prawn, one kind of crustacean and not a minute one, which a reader readily takes for crustaceans in general.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "lorc/dove",
+   "word": "pigeons and doves",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a bird in flight seen from the front, wings raised and spread, fanned tail, small head; a generic flying bird, dove-like or hawk-like",
+   "verdict": "stand-in",
+   "note": "It shows a generic bird in flight with raised wings, small head and fanned tail, which readily passes for a dove or pigeon but has nothing that marks it as one, and its ragged wing edges could also be read as a bird of prey.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "delapouite/duck",
+   "word": "waterfowl",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a duck standing, side view, facing right",
+   "verdict": "fits",
+   "note": "It shows a plain standing duck, the most familiar waterfowl, so picture and word agree.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "lorc/sparrow",
+   "word": "songbirds",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a small crested bird stepping along, with a big, heavy, down-curved beak; crow- or raven-like, or toucan-like",
+   "verdict": "does not fit",
+   "note": "The big, heavy, down-curved beak makes the bird read as a crow, raven or toucan-like bird (or even a bird of prey), not as a small songbird, so a reader would be puzzled even though a crow is strictly a songbird.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "delapouite/flying-beetle",
+   "word": "insects",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a scarab beetle in the Egyptian style, wings spread, with a disc (sun or ball) above its head",
+   "verdict": "stand-in",
+   "note": "It shows one kind of insect, a beetle, drawn as the Egyptian winged scarab with a disc above its head; a reader takes it for an insect, though the emblem styling is odd for prey.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "delapouite/measure-tape",
+   "word": "Its size",
+   "where": "a small sign beside the heading of a part of the page",
+   "seen_before_the_word": "a long narrow band folded in three curves, with cross marks along it and a blunt squared end; I took it first for a segmented worm or legless centipede, with a folded measuring tape or a striped tail feather as other possible readings",
+   "verdict": "does not fit",
+   "note": "Seen without the word I took the folded, cross-marked band for a segmented worm, which on a bird page points to Food; it is probably meant as a folded measuring tape, but it does not signal size at a glance.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "lorc/pine-tree",
+   "word": "Habitat",
+   "where": "a small sign beside the heading of a part of the page",
+   "seen_before_the_word": "a conifer tree (fir, spruce or pine)",
+   "verdict": "stand-in",
+   "note": "It shows one kind of habitat, a conifer tree standing for woodland, which a reader readily takes for Habitat (apt only if the bird is not chiefly one of open country or water).",
+   "round": "icons-1"
+  },
+  {
+   "icon": "delapouite/berries-bowl",
+   "word": "Food",
+   "where": "a small sign beside the heading of a part of the page",
+   "seen_before_the_word": "a bowl heaped with round things, berries or seeds, with a leaf on the bowl",
+   "verdict": "fits",
+   "note": "A bowl heaped with berries or seeds is plainly food and marks the Food part at a glance, though it shows plant food in a dish and not the prey listed in that part.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "lorc/egg-clutch",
+   "word": "Nesting",
+   "where": "a small sign beside the heading of a part of the page",
+   "seen_before_the_word": "a heap of about six eggs, some of them cracked",
+   "verdict": "stand-in",
+   "note": "It shows a clutch of eggs (some cracked) without a nest, which a reader readily takes for nesting and breeding.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "lorc/feather",
+   "word": "Behaviour",
+   "where": "a small sign beside the heading of a part of the page",
+   "seen_before_the_word": "a single feather with its shaft (a quill feather)",
+   "verdict": "does not fit",
+   "note": "A single feather says plumage or appearance, not what the bird does, so a reader would expect a part about feathers or looks and not Behaviour.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "lorc/world",
+   "word": "Range",
+   "where": "a small sign beside the heading of a part of the page",
+   "seen_before_the_word": "a globe: a round world with jagged patches of land, looking a little cracked",
+   "verdict": "fits",
+   "note": "A globe is the usual sign for where in the world a bird occurs, and although its land patches are jagged it reads as a world at a glance.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "lorc/hand",
+   "word": "Conservation",
+   "where": "a small sign beside the heading of a part of the page",
+   "seen_before_the_word": "an open, splayed hand with a thumb and four long tapering fingers, slightly claw-like or creature-like",
+   "verdict": "does not fit",
+   "note": "A bare splayed hand with long tapering fingers holds or shelters nothing, so it reads as a hand, a stop sign or a grasping claw and not as protection, and a reader would be puzzled what part it marks.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "delapouite/sparkles",
+   "word": "Fun facts",
+   "where": "a small sign beside the heading of a part of the page",
+   "seen_before_the_word": "a cluster of four-pointed sparkles or stars",
+   "verdict": "stand-in",
+   "note": "Sparkles are a usual mark for something delightful or noteworthy and point to no other part, so a reader readily takes them for Fun facts although they show no fact.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "lorc/quill-ink",
+   "word": "Its names",
+   "where": "a small sign beside the heading of a part of the page",
+   "seen_before_the_word": "a quill pen standing in an ink pot",
+   "verdict": "stand-in",
+   "note": "A quill in an ink pot stands for writing and so, loosely, for naming; it is acceptable but weak, since it could as easily mark Sources or notes and it repeats the feather motif of picture 11.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "lorc/open-book",
+   "word": "Sources",
+   "where": "a small sign beside the heading of a part of the page",
+   "seen_before_the_word": "an open book",
+   "verdict": "fits",
+   "note": "An open book is itself a source and the usual sign for references.",
+   "round": "icons-1"
+  },
+  {
+   "icon": "delapouite/plant-seed",
+   "word": "seeds",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A fat bean-shaped or kidney-shaped blob with a thin curling stem and one leaf growing from it, like a bean or seed that is sprouting. A child would probably say 'a bean with a leaf' or 'a sprout'; it could also be taken for a chili pepper or an aubergine on a stalk.",
+   "verdict": "stand-in",
+   "note": "I saw one sprouting bean with a stem and a leaf, which is one kind of seed and shows more than the word, so a child may say 'bean' or 'sprout' (or even a pepper) rather than 'seeds'; a weak stand-in.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "lorc/snake",
+   "word": "small snakes",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A snake curled in an S shape, with its head at the top right and its mouth open. A child would say 'snake' straight away.",
+   "verdict": "fits",
+   "note": "It is plainly a snake and a child says 'snake' at once; the picture cannot show that it is small, but nothing in it says otherwise.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "lorc/snake",
+   "word": "reptiles",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A snake curled in an S shape, with its head at the top right and its mouth open. A child would say 'snake' straight away.",
+   "verdict": "stand-in",
+   "note": "A snake is only one kind of reptile, so a reader would take it for 'snakes', not for reptiles in general.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/flying-beetle",
+   "word": "beetles",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A beetle seen from above with wings spread out to both sides, holding a small round ball above its head between its front legs; it looks like an Egyptian scarab. A child would say 'a beetle' or 'a bug', and might not know what the ball is.",
+   "verdict": "stand-in",
+   "note": "It reads as a beetle, but it is a scarab with spread wings holding a ball above its head, which is more than the word says and may puzzle a child.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/flying-beetle",
+   "word": "large insects",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A beetle seen from above with wings spread out to both sides, holding a small round ball above its head between its front legs; it looks like an Egyptian scarab. A child would say 'a beetle' or 'a bug', and might not know what the ball is.",
+   "verdict": "stand-in",
+   "note": "A beetle is one kind of insect and the picture gives no sense of size, and the ball it holds is extra.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "lorc/frog",
+   "word": "amphibians",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A frog sitting and facing the viewer, with two bulging eyes on top of its head and webbed feet out to the sides. A child would say 'frog' (possibly 'toad').",
+   "verdict": "stand-in",
+   "note": "It is clearly a frog, which is one kind of amphibian; a child would say 'frog', not 'amphibians'.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/berries-bowl",
+   "word": "berries",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A bowl heaped full of small round things, with a leaf on the front of the pile. The round things could be berries, nuts or other small fruit; I cannot tell which. A child would likely say 'a bowl of berries' or 'a bowl of fruit'.",
+   "verdict": "stand-in",
+   "note": "It shows a bowl heaped with small round things that could be berries, nuts or other fruit, so the bowl is more than the word and the berries are not certain.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/berries-bowl",
+   "word": "occasionally fruits and berries",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A bowl heaped full of small round things, with a leaf on the front of the pile. The round things could be berries, nuts or other small fruit; I cannot tell which. A child would likely say 'a bowl of berries' or 'a bowl of fruit'.",
+   "verdict": "stand-in",
+   "note": "A bowl of small round fruit fairly stands for fruits and berries, but the bowl is extra and nothing in the picture can say 'occasionally'.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/grain",
+   "word": "grain",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A tied sack with an ear of wheat drawn on it, and next to it a heap of loose grains or seeds spilled on the ground. A child would probably say 'a bag of seeds' or 'a sack of grain'; it could also be read as a bag of flour.",
+   "verdict": "stand-in",
+   "note": "The loose heap and the wheat ear on the sack do say grain, but the tied sack is more than the word and a child may say 'a bag of seeds' or even 'flour'.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "lorc/acorn",
+   "word": "acorns",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A single nut tilted to one side, with a striped cap on top and a small leaf or stalk; it looks like an acorn, though it could be a hazelnut. A child would most likely say 'acorn' or just 'a nut'.",
+   "verdict": "fits",
+   "note": "A single nut with a striped cap and a small leaf reads as an acorn, with only a slight chance of being taken for a hazelnut.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/caterpillar",
+   "word": "caterpillars",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A caterpillar seen from the side, with a striped, segmented body arched up in a hump in the middle and little feet underneath. A child would say 'caterpillar' or 'worm'.",
+   "verdict": "fits",
+   "note": "A striped, segmented, humped body with little feet is plainly a caterpillar, though a small child might say 'worm'.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "lorc/wheat",
+   "word": "grains",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "Three stalks of a cereal plant with ears made of pointed grains, like wheat or barley. A child would say 'wheat', 'corn stalks' or maybe just 'grass' or 'plants'.",
+   "verdict": "stand-in",
+   "note": "It shows three standing stalks of wheat or barley, which is the plant and one kind of cereal rather than the grains themselves; a child would say 'wheat' or 'plants'.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/rat",
+   "word": "rodents",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A small rodent seen from the side, sitting or standing upright on its back legs with its front paws held up, round ears and a long thin curling tail. It could be a mouse or a rat; a child would most likely say 'mouse'.",
+   "verdict": "stand-in",
+   "note": "It is clearly a mouse or rat, which is one kind of rodent, and a child would say 'mouse' rather than 'rodents'; a close stand-in.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/rat",
+   "word": "small mammals",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A small rodent seen from the side, sitting or standing upright on its back legs with its front paws held up, round ears and a long thin curling tail. It could be a mouse or a rat; a child would most likely say 'mouse'.",
+   "verdict": "stand-in",
+   "note": "A mouse is one kind of small mammal, so it stands for the group but a reader would take it for 'mice'.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/cricket",
+   "word": "crickets",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A long-bodied insect seen from the side with big folded back legs for jumping and long feelers, like a grasshopper or a cricket (could also be a locust). A child would likely say 'grasshopper'. It is quite busy with lines and a little hard to read at small size.",
+   "verdict": "stand-in",
+   "note": "I could not tell cricket from grasshopper and thought a child would most likely say 'grasshopper', so it is a close relative standing for the word rather than a sure cricket.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/cricket",
+   "word": "grasshoppers and large crickets",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A long-bodied insect seen from the side with big folded back legs for jumping and long feelers, like a grasshopper or a cricket (could also be a locust). A child would likely say 'grasshopper'. It is quite busy with lines and a little hard to read at small size.",
+   "verdict": "fits",
+   "note": "A long jumping insect with big back legs and long feelers is exactly what a reader would take for a grasshopper or cricket, though the drawing is busy at small size.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/ant",
+   "word": "Ants",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "An insect seen from above with a body in three parts, six long bent legs and two feelers; it looks like an ant. A child would say 'ant', though some might say 'spider' or just 'bug'.",
+   "verdict": "fits",
+   "note": "A three-part body, six legs and two feelers seen from above reads as an ant, with a small risk of 'spider' or 'bug' from a young child.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/ant",
+   "word": "ants",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "An insect seen from above with a body in three parts, six long bent legs and two feelers; it looks like an ant. A child would say 'ant', though some might say 'spider' or just 'bug'.",
+   "verdict": "fits",
+   "note": "Same picture and same reading: it shows an ant and a reader would take it for one.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "lorc/pollen-dust",
+   "word": "the pollen of flowers",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A drooping bell-shaped flower or bud hanging from a curved, hooked stem, with many dots falling or scattering below it, and a curled shape at the left edge that seems cut off. The dots could be seeds, pollen or drops; I am not sure. This one is hard to read: a child might say 'a wilting flower dropping seeds', or mistake it for a lamp or a shower head sprinkling.",
+   "verdict": "does not fit",
+   "note": "I saw a drooping flower dropping dots and could not tell whether they were seeds, pollen or drops, and a child may take it for a wilting flower shedding seeds or even a shower head, so it would mislead.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/fly",
+   "word": "flies",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "A fly seen from above, with two large eyes, two big wings spread back in a V, and legs sticking out to the sides. A child would say 'fly'; it could be taken for a bee or other winged bug, but there are no stripes.",
+   "verdict": "fits",
+   "note": "Big eyes, two wings in a V and legs out to the sides seen from above read plainly as a fly.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/cherry",
+   "word": "Fruit",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "Three round cherries hanging on long stalks that join at the top, with a leaf. A child would say 'cherries'.",
+   "verdict": "stand-in",
+   "note": "It is clearly cherries, which is one kind of fruit; a child would say 'cherries', not 'fruit'.",
+   "round": "icons-2"
+  },
+  {
+   "icon": "delapouite/cherry",
+   "word": "fruits",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "Three round cherries hanging on long stalks that join at the top, with a leaf. A child would say 'cherries'.",
+   "verdict": "stand-in",
+   "note": "Same picture: cherries are one fruit standing for all fruits, so a reader would take it for 'cherries'.",
+   "round": "icons-2"
+  }
+ ]
+}

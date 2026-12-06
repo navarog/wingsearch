@@ -1,0 +1,921 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Anthus spragueii",
+ "common": "Sprague's Pipit",
+ "card": {
+  "id": 229,
+  "common": "Sprague's Pipit",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 25,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "This rare bird's mating display can last for over an hour.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 359,
+   "page": "303",
+   "lines": [
+    [
+     359,
+     38
+    ],
+    [
+     359,
+     39
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 359,
+     "page": "303",
+     "text_layer": "A. (N.) spraguei. (To Isaac Sprague, of Mass.) Sky Pipit. Sprague's Pipit. Mis- .SOURI Titlark.",
+     "text": "A. (N.) spra'guei. (To Isaac Sprague, of Mass.) Sky Pipit. Sprague’s Pipit. Missouri Titlark.",
+     "differences": [
+      {
+       "text_layer": "spraguei.",
+       "scan": "spra'guei."
+      },
+      {
+       "text_layer": "Mis- .SOURI",
+       "scan": "Missouri"
+      },
+      {
+       "text_layer": "Sprague's",
+       "scan": "Sprague’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. (Neocorys) spraguei, “Sprague's Pipit”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n356/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Sky Pipit. Sprague's Pipit. (straight apostrophe ')",
+        "picture_has": "SKY PIPIT. SPRAGUE’S PIPIT. (curly apostrophe ’)",
+        "class": "quotes"
+       }
+      ],
+      "note": "Only difference is the straight apostrophe in 'Sprague's' where the print has a typographic (curly) apostrophe. Letters, figures and punctuation otherwise agree. The stress mark in spra'guei is printed as a slanted prime-like stroke; not counted as a difference.",
+      "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Read at 250%. Print: \"A. (N.) spra'guei. (To Isaac Sprague, of Mass.) SKY PIPIT. SPRAGUE’S PIPIT. MIS-/SOURI TITLARK.\" Stress mark after spra; curly apostrophe in SPRAGUE’S; Missouri is divided MIS-/SOURI at the line end (small capitals) and joined in words. Words end in the middle of line 2.",
+       "words": "A. (N.) spra'guei. (To Isaac Sprague, of Mass.) Sky Pipit. Sprague’s Pipit. Missouri Titlark."
+      },
+      "words": "A. (N.) spra'guei. (To Isaac Sprague, of Mass.) Sky Pipit. Sprague's Pipit. Missouri Titlark."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "volume": "coues1903-1",
+   "leaf": 358,
+   "page": "302",
+   "lines": [
+    [
+     358,
+     10
+    ],
+    [
+     358,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "302",
+     "text_layer": "AN'THUS.",
+     "text": "AN'THUS.",
+     "differences": []
+    },
+    {
+     "leaf": 358,
+     "page": "302",
+     "text_layer": "anthos, Lat. anthus, a kind of bird.) Pipits.",
+     "text": "anthos, Lat. anthus, a kind of bird.) Pipits.",
+     "differences": []
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Anthus, “Pipits”: the genus of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n355/mode/1up",
+   "of": "of the genus Anthus (the Pipits), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "song",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 360,
+   "page": "304",
+   "lines": [
+    [
+     360,
+     17
+    ],
+    [
+     360,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "304",
+     "text_layer": "General habits and manners of Titlarks; but the soaring flight of the Sky Pipit when singing, and the song itself, possess all the qualities which have made the European Skylark famous, and are no less worthy of celebration in poetry",
+     "text": "General habits and manners of Titlarks; but the soaring flight of the Sky Pipit when singing, and the song itself, possess all the qualities which have made the European Skylark famous, and are no less worthy of celebration in poetry",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 359,
+   "page": "303",
+   "lines": [
+    [
+     359,
+     39
+    ],
+    [
+     359,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 359,
+     "page": "303",
+     "text_layer": "Adult ^ 9: Above, variegated with numerous streaks of dark brown and gray, in largest pattern on back, smallest on nape, the gray constituting the edging of the feathers.",
+     "text": "Adult ♂ ♀: Above, variegated with numerous streaks of dark brown and gray, in largest pattern on back, smallest on nape, the gray constituting the edging of the feathers.",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n356/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n356/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 360,
+   "page": "304",
+   "lines": [
+    [
+     360,
+     9
+    ],
+    [
+     360,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "304",
+     "text_layer": "Length 6.25-6.75, rarely 7.00",
+     "text": "Length 6.25–6.75, rarely 7.00",
+     "differences": [
+      {
+       "text_layer": "6.25-6.75",
+       "scan": "6.25–6.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up"
+   ],
+   "label": "Length",
+   "value": "6.25–6.75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.9–17.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 360,
+   "page": "304",
+   "lines": [
+    [
+     360,
+     9
+    ],
+    [
+     360,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "304",
+     "text_layer": "extent 10.00-11.00, generally about 10.50, rarely 11.50",
+     "text": "extent 10.00–11.00, generally about 10.50, rarely 11.50",
+     "differences": [
+      {
+       "text_layer": "10.00-11.00",
+       "scan": "10.00–11.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "10.00–11.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4–27.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 360,
+   "page": "304",
+   "lines": [
+    [
+     360,
+     12
+    ],
+    [
+     360,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "304",
+     "text_layer": "Central portions of the U. S., and adjoining British Provinces, from E. edge of the high Central Plains to the Rocky Mts., from the valleys of the Red River of the North and of the Saskatchewan to Texas and the table lands of Mexico; accidental in South Carolina; breeding in profusion in Dakota and Montana",
+     "text": "Central portions of the U. S., and adjoining British Provinces, from E. edge of the high Central Plains to the Rocky Mts., from the valleys of the Red River of the North and of the Saskatchewan to Texas and the table lands of Mexico; accidental in South Carolina; breeding in profusion in Dakota and Montana",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 360,
+   "page": "304",
+   "lines": [
+    [
+     360,
+     15
+    ],
+    [
+     360,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "304",
+     "text_layer": "nest on the ground, of fine dried grasses, sometimes arched over",
+     "text": "nest on the ground, of fine dried grasses, sometimes arched over",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 360,
+   "page": "304",
+   "lines": [
+    [
+     360,
+     16
+    ],
+    [
+     360,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "304",
+     "text_layer": "eggs 4-5",
+     "text": "eggs 4–5",
+     "differences": [
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_claw",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 358,
+   "page": "302",
+   "lines": [
+    [
+     358,
+     15
+    ],
+    [
+     358,
+     15
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "302",
+     "text_layer": "hind claw always lengthened and straightened",
+     "text": "hind claw always lengthened and straightened",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n355/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n355/mode/1up"
+   ],
+   "of": "of the genus Anthus (the Pipits), not of this bird alone",
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_niggled",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 358,
+   "page": "302",
+   "lines": [
+    [
+     358,
+     16
+    ],
+    [
+     358,
+     17
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "302",
+     "text_layer": "Coloration \"niggled\" — that is to say, broken up in streaks and spots.",
+     "text": "Coloration “niggled” — that is to say, broken up in streaks and spots.",
+     "differences": [
+      {
+       "text_layer": "\"niggled\"",
+       "scan": "“niggled”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n355/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n355/mode/1up"
+   ],
+   "of": "of the genus Anthus (the Pipits), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_food",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 358,
+   "page": "302",
+   "lines": [
+    [
+     358,
+     26
+    ],
+    [
+     358,
+     26
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 358,
+     "page": "302",
+     "text_layer": "They are terrestrial and more or less gregarious birds, migratory and insectivorous",
+     "text": "They are terrestrial and more or less gregarious birds, migratory and insectivorous",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n355/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n355/mode/1up"
+   ],
+   "of": "of the genus Anthus (the Pipits), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "below",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 359,
+   "page": "303",
+   "lines": [
+    [
+     359,
+     39
+    ],
+    [
+     359,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 359,
+     "page": "303",
+     "text_layer": "Adult ^ 9: Above, variegated with numerous streaks of dark brown and gray, in largest pattern on back, smallest on nape, the gray constituting the edging of the feathers. Below, dull whitish, more or less brownish-shaded across breast and along sides; breast sharply streaked, sides less distinctly so, with dusky",
+     "text": "Adult ♂ ♀: Above, variegated with numerous streaks of dark brown and gray, in largest pattern on back, smallest on nape, the gray constituting the edging of the feathers. Below, dull whitish, more or less brownish-shaded across breast and along sides; breast sharply streaked, sides less distinctly so, with dusky",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n356/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n356/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tail",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 359,
+   "page": "303",
+   "lines": [
+    [
+     359,
+     39
+    ],
+    [
+     359,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 359,
+     "page": "303",
+     "text_layer": "Adult ^ 9: Above, variegated with numerous streaks of dark brown and gray, in largest pattern on back, smallest on nape, the gray constituting the edging of the feathers.",
+     "text": "Adult ♂ ♀: Above, variegated with numerous streaks of dark brown and gray, in largest pattern on back, smallest on nape, the gray constituting the edging of the feathers.",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9:",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    },
+    {
+     "leaf": 359,
+     "page": "303",
+     "text_layer": "Middle tail-feathers like back; next ones blackish-brown; two outer pair wholly or mostly pure white; 3d pair from the outside usually touched with white near the end.",
+     "text": "Middle tail-feathers like back; next ones blackish-brown; two outer pair wholly or mostly pure white; 3d pair from the outside usually touched with white near the end.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n356/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n356/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wear",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 359,
+   "page": "303",
+   "lines": [
+    [
+     359,
+     46
+    ],
+    [
+     359,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 359,
+     "page": "303",
+     "text_layer": "With reduction of the gray edgings of the feathers of the upper parts by wearing away in siimmer, the bird becomes darker above, with narrower and sharper variegation, and the pectoral streaks are fainter.",
+     "text": "With reduction of the gray edgings of the feathers of the upper parts by wearing away in summer, the bird becomes darker above, with narrower and sharper variegation, and the pectoral streaks are fainter.",
+     "differences": [
+      {
+       "text_layer": "siimmer",
+       "scan": "summer"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n356/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n356/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "soft",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 359,
+   "page": "303",
+   "lines": [
+    [
+     359,
+     48
+    ],
+    [
+     359,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 359,
+     "page": "303",
+     "text_layer": "Bill blackish above; below, like the feet, pale flesh-color; iris black.",
+     "text": "Bill blackish above; below, like the feet, pale flesh-color; iris black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n356/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n356/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 360,
+   "page": "304",
+   "lines": [
+    [
+     360,
+     8
+    ],
+    [
+     360,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "304",
+     "text_layer": "Sexes indistinguishable; 9 rather smaller than ^.",
+     "text": "Sexes indistinguishable; ♀ rather smaller than ♂.",
+     "differences": [
+      {
+       "text_layer": "9 rather",
+       "scan": "♀ rather"
+      },
+      {
+       "text_layer": "than ^.",
+       "scan": "than ♂."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "claw",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 360,
+   "page": "304",
+   "lines": [
+    [
+     360,
+     11
+    ],
+    [
+     360,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "304",
+     "text_layer": "hind toe and claw nearly 1.00, the claw alone about 0.50",
+     "text": "hind toe and claw nearly 1.00, the claw alone about 0.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n357/mode/1up"
+   ],
+   "label": "Hind claw alone",
+   "value": "0.50",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "1.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "song",
+     "look",
+     "len",
+     "ext",
+     "range",
+     "nest",
+     "eggs",
+     "g_claw",
+     "g_niggled",
+     "g_food",
+     "below",
+     "tail",
+     "wear",
+     "soft",
+     "sexes",
+     "claw"
+    ]
+   }
+  }
+ },
+ "left_out": [
+  {
+   "part": "What it eats",
+   "why": "the account says nothing of food"
+  },
+  {
+   "part": "plate",
+   "why": "the book has no figure of this bird on these pages"
+  },
+  {
+   "part": "map",
+   "why": "no map: the book gives the range as a region, in the words shown here; the lands it names beside that are parts, limits and single places of it, and a map tinting only those would show them and not the range. A region is not drawn: only lands a book names are tinted",
+   "item": "range",
+   "words": "Central portions of the U. S., and adjoining British Provinces"
+  }
+ ],
+ "dropped": [],
+ "uses": [
+  "song",
+  "look",
+  "len",
+  "ext",
+  "range",
+  "nest",
+  "eggs",
+  "g_claw",
+  "g_niggled",
+  "g_food",
+  "below",
+  "tail",
+  "wear",
+  "soft",
+  "sexes",
+  "claw"
+ ]
+}

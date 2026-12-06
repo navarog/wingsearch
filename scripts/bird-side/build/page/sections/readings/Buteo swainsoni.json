@@ -1,0 +1,1038 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "trip1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It spends spring and summer mainly in North America and the winter in South America. Among North America’s birds of prey, only Peregrine Falcons that nest in the Arctic migrate farther.",
+   "key_sha256": "b4dc3c266cd5a54796d1d6d723742bf23c99a4f7946055de3155da103162666a",
+   "note": "The source says it 'inhabits North America […]', where 'mainly' qualifies the season. The line moves the hedge onto the place ('spends spring and summer mainly in North America'), which reads differently. The Peregrine part matches 'second longest migrant … after arctic nesting […]'."
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "trip-km",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The flight south, at its longest: 11,400 km",
+   "key_sha256": "a5f4a024fceb5ed96faa51a74faabf79220ea9a64533f3d71c3587f5faec6d15",
+   "note": "The flight 'from […])' supports 'the flight south, at its longest: 11,400 km'.",
+   "rests_on": [
+    "wp:Range_and_migration/p3/s2"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "trip-months",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One migration can last […]: 2 months",
+   "key_sha256": "3a4d48784872712f9a8e43bf8f3319957d40baf4cd32dd4c4014ac9a26ce2d4d",
+   "note": "Matches 'Each migration can […].'"
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "trip2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Heading south they come to Central America, where nearly the whole population squeezes through Panama’s isthmus.",
+   "key_sha256": "92d9cf61a94ca05bd13b4b8d3712b2ecc01fce9f8c59394ad38b70187a381a4a",
+   "note": "'virtually the entire […]' supports 'nearly the whole population squeezes through Panama's isthmus'.",
+   "rests_on": [
+    "wp:Range_and_migration/p5/s1"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "trip2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia calls the gatherings over places such as Panama City spectacular.",
+   "key_sha256": "8e9c7952aae7f6cb8e0a934e4732f7ab4661ce61cca41b9b014a93f9c775a039",
+   "note": "Matches 'Concentrations over locations like … Panama City are spectacular.' The ground does not itself show that it is Wikipedia, but it is given as an article sentence, which fits the attribution.",
+   "rests_on": [
+    "wp:Range_and_migration/p5/s2"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "trip3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It climbs by circling in a column of rising warm air, then glides on set wings, sinking slowly, until it meets the next one.",
+   "key_sha256": "550e499af52975be9758ba999b20db68ce3e80915e3a33ad9126171d1f151e60",
+   "note": "'soaring in circles […] … set their wings … slowly losing altitude […]' is carried in plainer words.",
+   "rests_on": [
+    "wp:Range_and_migration/p4/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 43–56 cm",
+   "key_sha256": "692e1084e7fbe4749ba99ff74bc96572db830d4f59790c2a362ad0d07e9a3209",
+   "note": "Matches '43–56 cm […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 117–137 cm",
+   "key_sha256": "363cf88ce203d742d956aba3c16993c5ffed8687bf1a3b182eb088c0d20e12c7",
+   "note": "Matches 'wingspan at 117 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male weighs, on average: 0.81 kg",
+   "key_sha256": "81d99075c2c6ad2cfac1423f1814e6931775ff597eaad204fa8b3977c45657a9",
+   "note": "Matches 'males, at an […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female weighs, on average: 1.15 kg",
+   "key_sha256": "5c67a21c1dd8057f3db2e1d63567c37538551bf7bd8b483ac6034378c8f87487",
+   "note": "Matches 'Female … at an average […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "morph",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It comes in two main colour forms. More than nine birds in ten are light; the dark form is commonest in the range’s far west.",
+   "key_sha256": "dfa661282553539a2c93d49f0e05c98545ac8cfc7a4d159090f89ccdb939c2c0",
+   "note": "The line matches \"two main color variations\", \"Over 90% of […]\" and \"the dark morph […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on the grown male: a broad patch of bright chestnut on the breast, set off sharply from a pure white throat.",
+   "key_sha256": "af8f63bb367b1830fc2589bd9b3b85b9237b1784ebb4f490b428c8805a45e539",
+   "note": "Coues, Key to North American Birds, vol. 2, 1903, says \"Adult ♂: … broad pectoral area of bright chestnut … contrasting sharply with pure white throat\". The line leaves out the glaucous cast and shaft-lines, which is allowed.",
+   "rests_on": [
+    "male"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Deserts, prairies and grasslands: summer and winter alike, it lives in country that is open or half open.",
+   "key_sha256": "b9ee92e2f72c169192f6e4da318aba809be67b864fe3892687f151137d0d0b32",
+   "note": "The line matches \"open and semi […]\".",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers pastures, hayfields and wild prairie to fields of wheat or alfalfa, where its prey may be too well hidden.",
+   "key_sha256": "f4810713d05f3750fb0916c4c0d3ec04d4405797f23c38a273bab9e779a1dfd2",
+   "note": "The line matches \"favors wild prairie […]\", and keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It needs raised perches to hunt from.",
+   "key_sha256": "00a39e2ab88bfc5d53b8721562cca96edd91f260682ce0eac00b0e25bb135ae1",
+   "note": "The line matches \"It requires elevated […]\". Leaving out the prey supply is allowed.",
+   "rests_on": [
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Saskatchewan it is found exactly where Richardson’s ground squirrel is, and nowhere else.",
+   "key_sha256": "ae5bd287eae3c248551015dfe244b054f6c5f01d86609d9a3811ff0a185a17db",
+   "note": "\"The distribution of […]\" in Saskatchewan carries both \"exactly where\" and \"nowhere else\".",
+   "rests_on": [
+    "wp:Ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "When it is not nesting it may live largely on insects. Grasshoppers, crickets and locusts are the ones it commonly takes.",
+   "key_sha256": "6405c9937178cd2461847ff7aac0dbf3074ac053c7e99339fbd04f9ea8ec6b55",
+   "note": "The first sentence keeps the hedge of \"may be largely […]\". But \"the ones it commonly takes\" can be read as a complete list, while the source says insect prey commonly […]\" these three."
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds it turns mainly to animals with backbones, which the pair carry to their nestlings. They rely heavily on small mammals: pocket gophers, mice and the young of ground squirrels among them.",
+   "key_sha256": "a11f662fd17c86d2460a42d3902a933b9d9ac8dad4aa02f280c0bf01331ffb23",
+   "note": "The line matches \"switch mainly to […]\" and \"rely heavily upon […] … pocket gophers, mice\". The words \"among them\" keep the list open.",
+   "rests_on": [
+    "wp:Hunting_and_food/p3/s4",
+    "wp:Hunting_and_food/p3/s5"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats reptiles, snakes and lizards among them; they can make up a large part of a diet.",
+   "key_sha256": "1e1b657620b00641b8a125154b4201f86c754e19459c59b5ce3bda2aed9ca10f",
+   "note": "The line matches \"Reptiles, which can […] … and lizards\".",
+   "rests_on": [
+    "wp:Hunting_and_food/p4/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–4 eggs",
+   "key_sha256": "994443d7f6ab81dc8a8746a5082f1f90d1604ec24b6fa3a3a9348cb86cbb1acb",
+   "note": "The figure matches \"Clutch size ranges […]\". The span and unit are the sentence's.",
+   "rests_on": [
+    "wp:Reproduction/p4/s1"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 34–35 days",
+   "key_sha256": "16b7d17e31e2e407a954db9b9316dd995840b23653ddffa96802a6efcb4f282d",
+   "note": "The source says \"The incubation period […]\". The line gives the same span and calls it the time the eggs are sat on, which is what incubation means.",
+   "rests_on": [
+    "wp:Reproduction/p4/s6"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young fledge: about 38–46 days",
+   "key_sha256": "eedf4f6a1723de8021e798a3b63c4480bea78d2846fbff25d17c36c25e2edad3",
+   "note": "The source says \"fledging occurs at […]\". The line keeps both the span and the hedge \"about\".",
+   "rests_on": [
+    "wp:Reproduction/p5/s4"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is made of twigs and grasses. It is a flimsy thing, usually smaller than a Red-tailed Hawk’s, and the wind often brings it down once the season is over.",
+   "key_sha256": "87880dbd66190381f358f2ec0bdc15950683c897f1b0d46d12967dbfda0831b3",
+   "note": "The source says \"twigs and grasses\", \"flimsy structures, usually […]\". The line keeps \"usually\" and \"often\", and \"blow down\" means the wind brings it down.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5",
+    "wp:Reproduction/p3/s5"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically stands in a lone tree or bush, a shelterbelt or a grove beside water, between 2.7 and 4.6 m up.",
+   "key_sha256": "e4c1e19cbb0600a0ed18f3a17a44acf92763e5bd8c4d1b3b488ec4308b580abc",
+   "note": "The source says \"typically nest in […]\" and \"from 9 to […]\". The line keeps \"typically\", leaves out the homesteads, and gives the source's own metric figures.",
+   "rests_on": [
+    "wp:Reproduction/p3/s1",
+    "wp:Reproduction/p3/s4"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, often with a bluish or greenish tint. Some are plain; others carry light brown spots and blotches.",
+   "key_sha256": "ea07f0e80940399a4a34b5b20cbffab30dbd9e20400dcda20c558091d556c268",
+   "note": "The source says \"ground color is […]\" and \"Some eggs are […]\". The line keeps \"often\" and \"some\".",
+   "rests_on": [
+    "wp:Reproduction/p4/s3",
+    "wp:Reproduction/p4/s5"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book likens them to hen’s eggs.",
+   "key_sha256": "8c4c332fba22d3815504745eda63024fb4b4a91c554b09ac833b7ff648b587f6",
+   "note": "The grounds are Coues, Key to North American Birds, 1903, which says \"resembling hen's eggs\". So the line names the right kind of source (a book) and the right year.",
+   "rests_on": [
+    "eggslook"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts in several ways. Many birds keep watch from something high, a tree, a bush or a telephone pole; others soar over open ground.",
+   "key_sha256": "56e5a29c656d5526f00552ed549b37c32bf623c6305c6137313b4b96ba2d0437",
+   "note": "The source says \"hunt using various methods\", \"Many still-hunt... from a perch […]... or other high object\" and \"Others hunt by […]\". The line keeps the many/others split.",
+   "rests_on": [
+    "wp:Hunting_and_food/p1/s1",
+    "wp:Hunting_and_food/p1/s2",
+    "wp:Hunting_and_food/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the ground it hunts almost only big insects. Its walk can look awkward, yet it often pins down several insects a day.",
+   "key_sha256": "9e500fb6d889b4e594d8726a8b5e62e68dc45b371b6d7829a764994156d0cf5e",
+   "note": "The source says \"almost entirely for […]\", \"gait can appear awkward\" and \"often successful in […]\". The line keeps the hedges \"almost\", \"can\" and \"often\".",
+   "rests_on": [
+    "wp:Hunting_and_food/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gathers in groups to feed and to migrate. Good feeding or good flying conditions bring the birds together, not company.",
+   "key_sha256": "98ce13f3c7100ea030fce53fe0efb9098cb272bfced22f24ed496d2a5b1d4aab",
+   "note": "The source says \"gathers in groups […]\" and \"such gathering is […]\". \"Not company\" is a plainer way of saying \"not social\".",
+   "rests_on": [
+    "wp:Ecology/p2/s4",
+    "wp:Ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Research points to pairs that are very faithful to each other and to their territory, which is unusual in a bird that migrates so far.",
+   "key_sha256": "70c65a85e9b916954b6427276acfbfddf76f180522a8502ac38436503cf253a7",
+   "note": "The source says \"Research indicates that […]\" and \"This is unusual […].\" The line says the same and keeps the framing \"research points to\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the west of North America. Its northern limit is east-central Alaska and the south-west of Yukon.",
+   "key_sha256": "2e0090f897f148571641a4f6236252d1669a76c2f8063c1d54b47671c56764cf",
+   "note": "Grounds say 'breeding habitat is […]' and 'as far north […]'. The line leaves out the habitat but adds nothing.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Range_and_migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Most spend the winter in southern Brazil, Uruguay and Argentina, on the grasslands called pampas.",
+   "key_sha256": "dd58c70884c6701fb177ed0cb0d6655c4b4c0d43d6da5890fdbd79a57860acc7",
+   "note": "'mostly winter on […]' carries 'Most' and the places. The gloss 'the grasslands called pampas' describes the pampas in a way the grounds do not."
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small numbers stay the winter in the south-east of Florida and on the coast of Texas: birds that probably did not find the way round the Gulf of Mexico.",
+   "key_sha256": "ec2bc4aa86c79d261e01a76bd8eb5b54005420f1b568fa01665155219286673e",
+   "note": "'Small populations winter […]'. The hedge 'probably' is kept.",
+   "rests_on": [
+    "wp:Range_and_migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It leaves its breeding grounds between August and October. Late in March the earliest birds arrive in the south of Canada.",
+   "key_sha256": "a106f103e1864e015ab46f845db230538333d71b8e7068d0c64897a8c65c5b16",
+   "note": "'leave the breeding […]' and 'The earliest Swainson's […]' match the line.",
+   "rests_on": [
+    "wp:Range_and_migration/p4/s1",
+    "wp:Range_and_migration/p8/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers have been falling since the twentieth century’s first half.",
+   "key_sha256": "3a16f9a9f5dffcc34cbb9c071e1a052bb627fd94380e1038e74c46a8e1418150",
+   "note": "'has suffered population […]'. The line only leaves out the Blue-listing.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1903 could still call it, in many regions, the commonest of the large hawks.",
+   "key_sha256": "b16687d70b02845187fedc261bd4bdaba7567d70d41e25f3c8231556bfe7ff42",
+   "note": "Coues, Key to North American Birds, 1903: 'in many regions the commonest and most characteristic of the large Hawks'. The kind of source, the year and the hedge 'in many regions' are right.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A major cause was pesticides in Argentina, where it winters. Farmers used them against grasshoppers and locusts, and the hawks took the poison in, mainly by gorging on the dying insects.",
+   "key_sha256": "b7b731658307dac82c595d0049a2143507a1fc6e3098a0873aedeaa5c66cf5a3",
+   "note": "'A major cause ... was pesticide use […]' and 'to control grasshopper […]'. The 'mainly' is kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "To end this, the United States has been working together with farmers in Argentina.",
+   "key_sha256": "b67bfe02857a6999c9343ce6cc044aba412e5aa02f65604cd770c17b6e16c64a",
+   "note": "The grounds say 'The U.S […]'. The line's 'has been working' can be read as work still going on, which the grounds do not say."
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across much of the range where it breeds it appears to keep its numbers. In the far west, as in Oregon and southern California, they have dropped drastically.",
+   "key_sha256": "af138b2b8684d12f9692c051d8f54115b4e185cce4233a0f0031c53d6ef333b6",
+   "note": "'seems to be […]' and 'far western populations […]'. The hedge 'seems' is kept as 'appears'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s1",
+    "wp:Status_and_conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "California’s wildlife department has listed it as threatened since 1983.",
+   "key_sha256": "6f5f79b308d5750a4eed7fc463e2bf0d5b6bbb8e32d8fdc961e7642815d351d0",
+   "note": "'remains listed as […]'. 'California's wildlife department' is a plainer name for that department.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It follows tractors and wildfires closely, for the food they injure or put to flight.",
+   "key_sha256": "3a65e2b729082265834e494505034443cbf562ee139c87f64009d30a5082a407",
+   "note": "The ground says it \"closely follows both […]\", and the line says just that.",
+   "rests_on": [
+    "wp:Hunting_and_food/p2/s7"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At grass fires in South America the hawks often wait round the edge of the fire.",
+   "key_sha256": "76bd8d0ed9bb01c63651c438dd84bbe58116f15fd457aae400e57887276b12ba",
+   "note": "\"In South American […]\": \"often\" keeps the hedge \"frequently\", and the prey left out is no fault.",
+   "rests_on": [
+    "wp:Hunting_and_food/p6/s4"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches insects such as dragonflies in the air with a foot and passes them to its bill at once. In much the same way it grabs single bats out of flying streams of bats.",
+   "key_sha256": "9c8ae712befa363a3c8255d272e84ae2b202f9cc8602c10fb4341f914bf72ef3",
+   "note": "The grounds say it grabs insects \"such as dragonflies\" in flight \"with its foot […]\", and uses \"a similar […]\". Saying only \"bats\" is a plainer word.",
+   "rests_on": [
+    "wp:Hunting_and_food/p2/s4",
+    "wp:Hunting_and_food/p2/s5"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Galápagos Hawk descends from this bird, or from its immediate forerunner, research has shown.",
+   "key_sha256": "a19515d034b0b55245424bf5873af9da4e55d8fb210efb1ef946bd9679c3c486",
+   "note": "The ground says \"This species or […]\". Leaving out \"recent\" adds nothing.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name honours a British naturalist, William Swainson.",
+   "key_sha256": "fb39c42ea07fe871f0c69ef2ca07af2197cadd7c6488b2063e48b5e04c2a2012",
+   "note": "The ground says it was \"named after […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it the grasshopper hawk or the locust hawk, because it is so fond of those insects.",
+   "key_sha256": "4320ecdb1e84e11094b7c16b8d67a9572a264114a4128480ccbdba3160e5325d",
+   "note": "The ground says it is \"colloquially […])\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it Swainson’s Buzzard, or the Common American Buzzard.",
+   "key_sha256": "b48b419e3d06e18b74752f5dcad76dffced7f07c24e9d6070c4bd23b59fdf073",
+   "note": "Coues, Key to North American Birds, 1903, gives \"Common American Buzzard. Swainson’s Buzzard.\" The kind of source and the year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are a 1903 book’s. A cricket stands for “grasshoppers and large crickets”, a rat for “small mammals”, a snake for “reptiles”.",
+   "key_sha256": "8247f016ad7e5a004f231d50cdf0054c539aea1240b7072d321519e2f570b36f",
+   "note": "The words \"grasshoppers and large crickets\", \"small mammals\" and \"reptiles\" all stand in Coues 1903, p. 687. The pictures are delapouite/cricket, delapouite/rat and lorc/snake, as the line says.",
+   "rests_on": [
+    "food",
+    "food",
+    "food"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903 and shows the north only: Canada and the United States, each whole, though the bird breeds in the west. The winter lands in South America, named in the lines below, are not drawn.",
+   "key_sha256": "89944a07acfe6ba88964540d62df09d35f8c254eb97ef6a89595d58238a073cf",
+   "note": "The map rule gives \"Lives: Canada, United States (main part), Alaska\" and the picture spans 86° N to 20° N, so South America is not drawn. Breeding in \"western North America\" and wintering in Argentina, Uruguay […] are stated in the grounds."
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long way south",
+   "key_sha256": "9900cd8fc18abedcbf7eb2d566112f279b21ecd9c55974a115a35c05ec57ffee",
+   "note": "What stands under the title fits it: \"winters in South America\", \"second longest migrant […]\", and a flight that \"can be as […])\"."
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "41178426034dfabbcf8befd611ead4e16886b351799e382658c4266185065c0e",
+   "note": "The sentence gives '43–56 cm […]', so the row name 'Its length' fits the figure.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "adb7ae516bcda5d04e96e2a5c65ec9745d8b61ac183c33ebe679fcb131094405",
+   "note": "The sentence gives 'wingspan at 117 […]', so 'Its wings, spread' names the wingspan correctly.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "306ccdb717700cfe8daeab9dfc5930ea06e53d632be2675be47ea1a60cb84d5b",
+   "note": "Everything under the title is length, wingspan, weight, colour forms and plumage ('two main color variations', 'broad pectoral area of bright chestnut'). 'Size and look' claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "male"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "dbf04a65fb04946bc0ba4c5c3f15d7387f2fefce56c9e70d4b6c706bd26bb968",
+   "note": "The quoted words are from Coues, Key to North American Birds, vol. 2, 1903, p. 688, so 'A 1903 book' is the right kind of source and year. 'usually 2' keeps the source's 'usually'.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs",
+   "key_sha256": "c55bd5c8b4f18f9f2a090ccad75f0874c0c1cfb987320206765530394e8b98ae",
+   "note": "'The incubation period […]' carries 'Days on the eggs' for 34–35 days.",
+   "rests_on": [
+    "wp:Reproduction/p4/s6"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints 'nest: platform', which is exactly what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "trip1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "North America is its home mainly in spring and summer; for the winter it goes to South America. Among North America’s birds of prey, only Peregrine Falcons that nest in the Arctic migrate farther.",
+   "key_sha256": "a3005e03a58ea5009adc95506e6abf79df8d5eaf488d6e71f54227cc1af1f0e5",
+   "note": "The grounds say \"mainly in the […]\" and \"second longest migrant […]\". The line keeps the hedge and states the ranking correctly.",
+   "rests_on": [
+    "wp:Range_and_migration/p1/s1",
+    "wp:Range_and_migration/p3/s1"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "When it is not nesting it may live largely on insects. Grasshoppers, crickets and locusts are among the insects it commonly takes.",
+   "key_sha256": "ca20b2c57d0f9f43a0d97870a6e1387b3d635b5f50b08aeda60482a5f6ba2e16",
+   "note": "The grounds say \"may be largely […]\" and \"Insect prey commonly […]\". The line keeps both \"may\" and \"commonly\".",
+   "rests_on": [
+    "wp:Hunting_and_food/p3/s1",
+    "wp:Hunting_and_food/p3/s2"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Most spend the winter in southern Brazil, Uruguay and Argentina, on the pampas.",
+   "key_sha256": "ca448be02cf14c3dd27b856abab0e49033fbbee2b5a42fb117691464f371df49",
+   "note": "The grounds say \"mostly winter on […]\". \"Most spend the winter\" keeps the hedge, and the places match.",
+   "rests_on": [
+    "wp:Range_and_migration/p2/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "To end this, the United States has worked together with farmers in Argentina.",
+   "key_sha256": "1066e71c5b8a4a40c97df39ee4c065227b587bc153e39e9fe6d87522c858c0f3",
+   "note": "The grounds say \"has worked with […]\". \"To end this\" states the same aim and does not claim the problem was solved.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s4"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903 and shows the north only: Canada and the United States, each whole, though the bird breeds in the west. The winter lands in South America, named in the lines below, are not drawn.",
+   "key_sha256": "79225d4f3b9d79a54fe4bf4cf9b60235d6edd91ac10cac23acebb5e277b46002",
+   "note": "The grounds give Coues, Key to North American Birds, 1903, and the map rule says \"Lives: Canada, United States (main part), Alaska\" with the picture covering 86° N to 20° N. So the whole of both countries is filled and South America (\"S. to Central and South America\", named, not drawn) lies outside it."
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The long way south",
+   "key_sha256": "719977966a7944ffaf68a1aae9fe6a054096f90d4d64baccf1a3ca7ba4aa9538",
+   "note": "The lines under the title speak of the long migration south: \"winters in South America\", \"second longest migrant\", \"as long as […])\" and \"funnels through the […]\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Range_and_migration/p1/s1",
+    "wp:Range_and_migration/p3/s1",
+    "wp:Range_and_migration/p3/s2",
+    "wp:Range_and_migration/p3/s3",
+    "wp:Range_and_migration/p5/s1",
+    "wp:Range_and_migration/p5/s2",
+    "wp:Range_and_migration/p4/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "trip-months",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "false",
+   "line": "One journey takes at least: 2 months",
+   "key_sha256": "24e40376c8b87df86258a3e624cb38b5c2b12d5f13898ec6a702af394bf26ec2",
+   "note": "The ground says each migration \"can […]\". The line \"One journey takes at least: 2 months\" drops the hedge \"can\" and so states it of every journey.",
+   "rests_on": [
+    "wp:Range_and_migration/p3/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The book says “Western N. Am.”: the west of North America. For those words the map fills Canada, the main part of the United States and Alaska, each whole.",
+   "key_sha256": "cf369477cc82a595f8065125a135286ef547d9a705f7ce70711edcd582192425",
+   "note": "Glossing \"Western N. Am.\" as the west of North America is fair. But filling Canada and the main United States each whole goes beyond \"Western N. Am., Mississippi Valley to the Pacific\"; the east is reached only \"occasionally\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The north of the map is filled from a book of 1903: Canada and the United States, each whole, though the bird breeds in the west. Argentina and Uruguay are filled for a sentence of Wikipedia’s; southern Brazil, which that sentence also names, is not drawn.",
+   "key_sha256": "ee2aeb0f273c7bbdca8592c039412c1b74edfa2b08fd7ba19e0b3160910b45c1",
+   "note": "The map's own words show Canada, the United States (main part) and Alaska filled from the 1903 Coues book, and only Argentina and Uruguay filled under Winters. Wikipedia names \"western North America\" for breeding and \"southern Brazil\", which the map does not draw, so the note matches what stands beside it.",
+   "rests_on": [
+    "range",
+    "wp:Range_and_migration/p2/s3",
+    "wp:Range_and_migration/p2/s3",
+    "wp:lead/p2/s1",
+    "wp:Range_and_migration/p1/s3",
+    "wp:Range_and_migration/p2/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Winters”, for these words of Wikipedia’s: “Argentina”.",
+   "key_sha256": "d1c8367f4756a211b398a65671dc6e18e298b3f101a4f5a9be31e608677590a3",
+   "note": "\"Swainson's hawks mostly […]\" says the bird winters in Argentina.",
+   "rests_on": [
+    "wp:Range_and_migration/p2/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Winters”, for these words of Wikipedia’s: “Uruguay”.",
+   "key_sha256": "92fa3de5497cd0f254834e120526cdd0b4684634bf8b7144258b877193ee18c0",
+   "note": "\"mostly winter on […]\" says the bird winters in Uruguay.",
+   "rests_on": [
+    "wp:Range_and_migration/p2/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "cb7d59c3b3253c8a68ed716c4d524fd7a83afab52c8cbc2720b1df9475490b0e",
+   "note": "\"not considered a […]\" names no other Red List category or year and agrees with least concern. The \"active federal list\" is not the Red List.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "68737ee507769269ed4a4eed9600c29eac3db9c05f03a429532229f86b269a99",
+   "note": "\"listed as a […]\" is a state listing, not a Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d51791d1352ea1374bf212e30389ad762816680d58b6484ffcb3798f88c19ed9",
+   "note": "\"Blue-listed in […]\" is a national list, not an IUCN Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "60ead908c5f04f01b987d1de26fde6e4daf3fb4823eb95cab1c81b426580c70d",
+   "note": "\"National Audubon's List […]\" is not the IUCN Red List.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c54f7c29384b08bc7757a7dee349f707f3af43aa5566ce24318a04f2ec848971",
+   "note": "\"United States Fish […]\" is a federal status, not a Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "trip-months",
+   "kind": "fig",
+   "round": "802",
+   "verdict": "true",
+   "line": "A journey can take at least: 2 months",
+   "key_sha256": "644431c0cecca2d36a307030f04f9c390499dc34d84af9886a2964bbb305b153",
+   "note": "The ground says \"Each migration can […].\" The figure, its unit and the hedge \"at least\" all match.",
+   "rests_on": [
+    "wp:Range_and_migration/p3/s3"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "which",
+   "kind": "say",
+   "round": "802",
+   "verdict": "true",
+   "line": "The book says “Western N. Am.”: the west of North America. For those words the map fills Canada, the main part of the United States and Alaska, each whole, which is more land than the book means.",
+   "key_sha256": "243b922e1f35929ba99640a76f57fee2a92e544b1279284c6e6598862f755b1e",
+   "note": "The book (Coues, 1903) does say \"Western N. Am.\" and limits it at once to \"Mississippi Valley to the Pacific\", so filling all of Canada and the United States for those words is more than it means. Alaska comes only under separate words (\"N. to … including Alaska\"); the grounds do not show the map itself, so I judged only the book's meaning.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "which",
+   "kind": "say",
+   "round": "803",
+   "verdict": "true",
+   "line": "The book says “Western N. Am.”: the west of North America. For those words the map fills Canada, the main part of the United States and Alaska, each whole, which is more land than the book means.",
+   "key_sha256": "f9dbc08018e19d116ac167275f2849519288277d15f0b04f73c8468d77fd598b",
+   "note": "The book does say \"Western N. Am., Mississippi Valley to the Pacific\", and the map's \"Lives: Canada, United States (main part), Alaska\" fills the whole of Canada and the United States, so it covers more than the west the book means. Alaska is \"including Alaska\" in the book, but taken together the fill is still more than the book's words, and the east is reached only \"occasionally\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "which",
+   "kind": "say",
+   "round": "804",
+   "verdict": "true",
+   "line": "The book says “Western N. Am.”: the west of North America. For those words the map fills Canada, the main part of the United States and Alaska, each whole, which is more land than the book means.",
+   "key_sha256": "ba6a577029917facf2d862a2dbca36f16e00cf243a1fd8c5eca891428fcf87eb",
+   "note": "The book gives \"Western N. Am., Mississippi Valley to the Pacific\", and the legend shows those words filling Canada, the main part of the United States and Alaska. Filling each land whole takes in the eastern parts too, so the line rightly says the map covers more than the book means.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "The words under the pictures are a 1903 book’s. A rat stands for “small mammals”, a snake for “reptiles”.",
+   "key_sha256": "53fb48d94f3dd07971680343613698abe58ecf10ac09bfa0f37c135cc0c0091c",
+   "note": "The three captions (\"grasshoppers and large crickets\", \"small mammals\", \"reptiles\") are all words of Coues's Key to North American Birds, 1903, p. 687, so \"a 1903 book's\" is right. The grounds mark the rat picture as a stand-in for \"small mammals\" and the snake as a stand-in for \"reptiles\", as the note says.",
+   "rests_on": [
+    "food",
+    "food",
+    "food"
+   ]
+  },
+  {
+   "bird": "Buteo swainsoni",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "The north of the map is filled from a book of 1903: Canada and the United States with Alaska, each whole, though the bird breeds in the west. Argentina and Uruguay are filled for a sentence of Wikipedia’s; southern Brazil, which that sentence also names, is not drawn.",
+   "key_sha256": "f95f27ff9cdf6e86e59294c99d1b7fd6820afcdd024a58ec3f3d8034475e4b5b",
+   "note": "The map lists \"Lives: Canada, United States (main part), Alaska\" from Coues's \"Western N. Am.\" (Key to North American Birds, 1903), and Wikipedia says \"breeding habitat is […]\". It fills \"Winters: Argentina, Uruguay\" from the sentence that also names \"southern Brazil\", which the map does not fill, so the note matches.",
+   "rests_on": [
+    "range",
+    "wp:Range_and_migration/p2/s3",
+    "wp:Range_and_migration/p2/s3",
+    "wp:lead/p2/s1",
+    "wp:Range_and_migration/p1/s3",
+    "wp:Range_and_migration/p2/s3"
+   ]
+  }
+ ]
+}

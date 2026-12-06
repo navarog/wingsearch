@@ -1,0 +1,23 @@
+{
+ "bird": "Batrachostomus moniliger",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "Throughout Ceylon",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in Travancore",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "doubtless in the Wynaad",
+   "why": "the book supposes it (“doubtless”) and does not say the bird was found there; and no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}
