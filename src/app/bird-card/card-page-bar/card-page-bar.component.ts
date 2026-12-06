@@ -1,5 +1,6 @@
 import { DOCUMENT } from '@angular/common'
 import { Component, EventEmitter, Input, Output, inject } from '@angular/core'
+import { enterPressesOnce } from '../../held-enter'
 import { TranslatePipe } from '../../translate.pipe'
 
 /**
@@ -32,26 +33,11 @@ export class CardPageBarComponent {
   readonly left = new EventEmitter<MouseEvent>()
 
   /**
-   * Enter on the cross. A browser clicks the button or the link that has the keyboard at every
-   * repeat of an Enter that is held down, and such a click says nothing of the key it came from.
-   * The first Enter leaves the card. By the time the key repeats, the keyboard is on the cross of
-   * the card before, or back on what the card was opened with (a guess's row of the daily puzzle):
-   * a repeat would go a step further, or open the card again. So an Enter that pressed the cross
-   * presses nothing else while it is held: its repeats are cancelled wherever they land, until a
-   * key is let go. Space clicks once, when it is let go, and is left alone.
+   * A key on the cross. An Enter that pressed the cross presses nothing else while it is held, or a
+   * held Enter would go a step at every repeat: see `enterPressesOnce()`.
    */
-  onEnter(key: Event) {
-    if ((key as KeyboardEvent).repeat)
-      return key.preventDefault()
-    const view = this.document.defaultView
-    const spent = (later: KeyboardEvent) => {
-      if (later.key === 'Enter' && later.repeat)
-        later.preventDefault()
-    }
-    // On the window, before anything in the page hears the key, and beyond the bar's own time: the
-    // bar is gone with its card when the repeats come.
-    view.addEventListener('keydown', spent, true)
-    view.addEventListener('keyup', () => view.removeEventListener('keydown', spent, true), { capture: true, once: true })
+  onKey(key: KeyboardEvent) {
+    enterPressesOnce(key, this.document.defaultView)
   }
 
   // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again

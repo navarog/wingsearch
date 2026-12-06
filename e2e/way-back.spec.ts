@@ -26,6 +26,11 @@ const WOODPECKER = { id: 2, name: 'Acorn Woodpecker' }
 const ANATOMIST = { id: 1000, name: 'Anatomist' }
 // A bird that a ruling of the Anatomist's links to.
 const FROM_ANATOMIST = { id: 56, name: 'Burrowing Owl' }
+// A bonus card with a ruling that links to another bonus card, and a bird with one that links to a bonus card.
+const BANDER = { id: 1003, name: 'Bird Bander' }
+const FROM_BANDER = { id: 1010, name: 'Ecologist' }
+const CROW = { id: 6, name: 'American Crow' }
+const FROM_CROW = { id: 1026, name: 'Rodentologist' }
 // One of the examples the empty rules question page offers.
 const QUESTION = 'Can the Bronzed Cowbird hold any eggs?'
 
@@ -687,6 +692,101 @@ test('Enter that is held on the cross is one step', async ({ page }) => {
   await stays(page)
   await page.keyboard.press('Enter')
   await theList(page)
+})
+
+// A browser clicks at Enter with Shift held as it does at Enter alone. Shift can be let go first,
+// and Enter still repeats then.
+test('Enter that is held with Shift on the cross is one step, also once Shift is let go before it', async ({ page }) => {
+  await twoCardsDeep(page)
+  await close(page).focus()
+  await page.keyboard.down('Shift')
+  await page.keyboard.down('Enter')
+  await shown(page, KINGFISHER)
+  await expect(close(page), 'the cross of the first card').toBeFocused()
+  await page.keyboard.down('Enter')
+  await page.keyboard.up('Shift')
+  await page.keyboard.down('Enter')
+  await page.keyboard.up('Enter')
+  await stays(page)
+  await page.keyboard.press('Enter')
+  await theList(page)
+})
+
+/** A key held for a second, as a keyboard set fast sends it: down, a repeat every 40 ms, and let go. */
+async function held(page: Page, key: string) {
+  await page.keyboard.down(key)
+  for (let repeat = 0; repeat < 25; repeat++) {
+    await page.waitForTimeout(40)
+    await page.keyboard.down(key)
+  }
+  await page.keyboard.up(key)
+}
+
+// A bonus card's dialog has no bar: its cross is in its corner, and has the same rule. From the
+// second of two bonus cards the dialog stays and shows the first, with the keyboard on the same
+// cross, where the repeats of the key land.
+test('Enter that is held on the cross of a bonus card\'s dialog is one step: to the bonus card before it', async ({ page }) => {
+  await page.goto('./')
+  await searchBox(page).fill(BANDER.name)
+  await tiles(page).getByRole('button', { name: BANDER.name, exact: true }).click()
+  await only(page, BANDER.name)
+  await dialog(page).locator(`[applink="/card/${FROM_BANDER.id}"]`).first().click()
+  await expectPath(page, `card/${FROM_BANDER.id}`)
+  await only(page, FROM_BANDER.name)
+
+  await close(page).focus()
+  await held(page, 'Enter')
+  for (const when of ['', ' a moment later']) {
+    await expectPath(page, `card/${BANDER.id}`)
+    await only(page, BANDER.name, when)
+    await page.waitForTimeout(400)
+  }
+  // Let go and pressed again, the key is a step: to the list.
+  await expect(close(page), 'the dialog\'s cross').toBeFocused()
+  await page.keyboard.press('Enter')
+  await expect(dialog(page)).toHaveCount(0)
+  await expect.poll(() => address(page)).toBe(`?find=${encodeURIComponent(BANDER.name)}`)
+})
+
+// From a bonus card that was reached from a bird's page the dialog closes and the page opens again.
+// The dialog is in the document, with the keyboard on its cross, until it has faded out: a repeat
+// of the key that comes meanwhile pressed the cross once more, and the visitor was at the list.
+// The moment is short, and how soon a keyboard repeats is its owner's setting. So the page itself
+// also sends a repeat of the key at the moment the dialog begins to close, to what has the keyboard
+// then, and the test reads whether that one was cancelled: a browser clicks at one that is not.
+test('Enter that is held on the cross of a bonus card reached from a bird\'s page is one step: to that page', async ({ page }) => {
+  await page.goto('./')
+  await searchBox(page).fill(CROW.name)
+  await tiles(page).filter({ has: page.locator('.title', { hasText: CROW.name }) }).locator('mat-card').click()
+  await shown(page, CROW)
+  await dialog(page).locator(`[applink="/card/${FROM_CROW.id}"]`).first().click()
+  await expectPath(page, `card/${FROM_CROW.id}`)
+  await only(page, FROM_CROW.name)
+
+  await close(page).focus()
+  await page.evaluate(() => {
+    const closing = document.querySelector('mat-dialog-container')
+    new MutationObserver((_, watcher) => {
+      if (!closing.classList.contains('mdc-dialog--closing'))
+        return
+      watcher.disconnect()
+      const on = document.activeElement
+      const repeat = new KeyboardEvent('keydown', { key: 'Enter', repeat: true, bubbles: true, cancelable: true })
+      on.dispatchEvent(repeat)
+      Object.assign(window, {
+        repeatWhileClosing: { on: on.getAttribute('aria-label'), ofTheDialog: closing.contains(on), cancelled: repeat.defaultPrevented },
+      })
+    }).observe(closing, { attributeFilter: ['class'] })
+  })
+  await held(page, 'Enter')
+  await shown(page, CROW)
+  expect(await page.evaluate(() => (window as unknown as { repeatWhileClosing: unknown }).repeatWhileClosing),
+    'a repeat of the key that comes while the dialog closes').toEqual({ on: 'Close', ofTheDialog: true, cancelled: true })
+  await page.waitForTimeout(400)
+  await shown(page, CROW)
+  await page.keyboard.press('Escape')
+  await expect(dialog(page)).toHaveCount(0)
+  await expect.poll(() => address(page)).toBe(`?find=${encodeURIComponent(CROW.name)}`)
 })
 
 // And not the button the card was opened with. Over the puzzle that is a real button, the one of

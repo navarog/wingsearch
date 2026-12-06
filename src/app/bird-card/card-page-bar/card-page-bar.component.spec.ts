@@ -74,11 +74,12 @@ describe('CardPageBarComponent', () => {
   })
 
   // A browser makes a click of every keydown of Enter that is not cancelled, on whatever button or
-  // link has the keyboard, the repeats of a held key among them, and the click does not say which
-  // it came from. Whether a key was cancelled is what the browser goes by.
+  // link has the keyboard, the repeats of a held key among them and with Shift held as well, and
+  // the click does not say which it came from. Whether a key was cancelled is what the browser goes
+  // by. The rule is `enterPressesOnce()`, which the bar hands every key on its cross.
   describe('Enter that is held', () => {
-    const key = (on: EventTarget, name: string, repeat = false) => {
-      const event = new KeyboardEvent('keydown', { key: name, repeat, bubbles: true, cancelable: true })
+    const key = (on: EventTarget, name: string, repeat = false, held: KeyboardEventInit = {}) => {
+      const event = new KeyboardEvent('keydown', { key: name, repeat, bubbles: true, cancelable: true, ...held })
       on.dispatchEvent(event)
       return event.defaultPrevented
     }
@@ -103,7 +104,7 @@ describe('CardPageBarComponent', () => {
       expect(key(cross(el), 'Enter', true)).toBe(true)
     })
 
-    it('lets no repeat of an Enter that pressed the cross press what has the keyboard next, until a key is let go', () => {
+    it('lets no repeat of an Enter that pressed the cross press what has the keyboard next, until Enter is let go', () => {
       const el = bar()
 
       key(cross(el), 'Enter')
@@ -114,6 +115,35 @@ describe('CardPageBarComponent', () => {
       letGo('Enter')
       expect(key(opener, 'Enter', true)).toBe(false)
       expect(key(opener, 'Enter')).toBe(false)
+    })
+
+    // `keydown.enter` in a template hears the bare key only, and a browser clicks at Shift+Enter too.
+    for (const [name, held] of [['Shift', { shiftKey: true }], ['Control', { ctrlKey: true }], ['Alt', { altKey: true }],
+      ['Meta', { metaKey: true }]] as [string, KeyboardEventInit][]) {
+      it(`takes an Enter with ${name} held for the Enter it is, also once ${name} is let go before it`, () => {
+        const el = bar()
+
+        expect(key(cross(el), 'Enter', false, held)).toBe(false)
+        expect(key(cross(el), 'Enter', true, held)).toBe(true)
+        fixture.destroy()
+        expect(key(opener, 'Enter', true, held)).toBe(true)
+        // The other key is let go first: Enter is still down, and still repeats.
+        letGo(name)
+        expect(key(opener, 'Enter', true)).toBe(true)
+        letGo('Enter')
+        expect(key(opener, 'Enter', true)).toBe(false)
+      })
+    }
+
+    // A key that is let go while another window has the keyboard is not heard of.
+    it('is over at the next press of Enter, whether or not the page heard the key let go', () => {
+      const el = bar()
+
+      key(cross(el), 'Enter')
+      fixture.destroy()
+      expect(key(opener, 'Enter', true)).toBe(true)
+      expect(key(opener, 'Enter')).toBe(false)
+      expect(key(opener, 'Enter', true)).toBe(false)
     })
 
     it('leaves alone an Enter that was pressed elsewhere, and Space and Escape on the cross', () => {

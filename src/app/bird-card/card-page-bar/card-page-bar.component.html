@@ -6,6 +6,6 @@
      with the bar, whatever file is late, and a late icon font spelt the icon's name out in letters.
      The button does not close the page itself: it tells the page, which leaves the card. -->
 <button mat-icon-button type="button" class="close" [attr.aria-label]="words('Close')"
-        (keydown.enter)="onEnter($event)" (click)="left.emit($event)">
+        (keydown)="onKey($event)" (click)="left.emit($event)">
   <span class="cross" aria-hidden="true">×</span>
 </button>

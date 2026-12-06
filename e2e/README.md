@@ -297,8 +297,17 @@ and as a browser counts it (its click says 2):
 made sooner,
 it is left out for the step that is still under way,
 and the rule for a double press is not asked.
-An Escape that is held, and Enter and Space held on the cross, must each be one step as well.
+An Escape that is held, and Enter and Space held on the cross, must each be one step as well, and so must Enter held with Shift, also when Shift is let go before it.
 A press of its own after each must then lead to the list.
+The cross of a bonus card's dialog has the same rule:
+Enter held on it for a second,
+with a repeat every 40 ms,
+must lead from the second of two bonus cards to the first,
+and from a bonus card that was reached from a bird's page to that page.
+There the dialog keeps the keyboard on its cross only while it fades out,
+so the page itself also sends a repeat of the key at the moment the dialog begins to close,
+and the test requires that one to have been cancelled:
+a browser clicks at a repeat that is not.
 Over the puzzle,
 an Enter that is held on the cross must leave the card and not open it again from the guess's row,
 which has the keyboard back while the key still repeats;

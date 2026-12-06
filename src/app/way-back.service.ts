@@ -18,8 +18,8 @@ export const NOWHERE_AFTER = 1000
  * place: counted, they went one step further than was asked.
  *
  * Enter and Space on a cross come here as clicks, which do not say what key they came from. Space
- * makes one click, when it is let go; a browser makes one at every repeat of Enter, and the bar of
- * a card's page cancels those (`CardPageBarComponent.onEnter`).
+ * makes one click, when it is let go; a browser makes one at every repeat of Enter, and the two
+ * crosses have those cancelled (`enterPressesOnce()`).
  */
 export const ownWish = (by?: Event) => !(by instanceof MouseEvent && by.detail > 1 || by instanceof KeyboardEvent && by.repeat)
 

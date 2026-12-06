@@ -88,7 +88,9 @@ the list in the card's place for a card the visit started on,
 one step for a wish that is made twice,
 and the list when the step back is not heard of.
 `src/app/display/display.component.spec.ts` holds that no kind of card closes itself and that Escape and a click on the backdrop ask to leave it,
-`src/app/bird-card/card-page-bar/card-page-bar.component.spec.ts` holds the bar of a card's page to its one control and to an Enter that is held on it pressing the cross once and nothing after it,
+`src/app/bird-card/card-page-bar/card-page-bar.component.spec.ts` holds the bar of a card's page to its one control and to an Enter that is held on it,
+with Shift or another such key or without,
+pressing the cross once and nothing after it,
 and `src/app/bird-card/card-page-sign/card-page-sign.component.spec.ts` holds the sign of a page that waits:
 its half second by the stylesheet's clock,
 and its line told to a screen reader once.
@@ -449,7 +451,9 @@ and requires the place the visitor came from as it was,
 no entry added to the history and no way back onto the card that was left;
 the same after the card was loaded again,
 and one step for the second press of a double press of the cross and for Escape,
-Enter or Space that is held.
+Enter or Space that is held,
+for Enter held with Shift,
+and for Enter held on the cross of a bonus card's dialog.
 `e2e/card-page-sign.spec.ts` holds a page whose files are late:
 the cross in the bar in every frame,
 the card's name and "Loading…" on the empty sheet once the page has been seen for half a second and not before,
@@ -1796,8 +1800,14 @@ or the card before this one.
   Space clicks once, when it is let go.
   A browser clicks whatever button has the keyboard at every repeat of an Enter that is held.
   When the repeats come the keyboard is on the cross of the card before, or back on the button the card was opened with.
-  So an Enter that pressed the cross presses nothing else while it is held: the bar cancels its repeats wherever they land, until a key is let go (`onEnter()` in `card-page-bar.component.ts`).
+  So an Enter that pressed a cross presses nothing else while it is held: its repeats are cancelled wherever they land, until Enter is let go (`enterPressesOnce()` in `src/app/held-enter.ts`).
+  Both crosses hand their keys to it,
+  the one in the bar of a card's page and the one in the corner of a bonus card's dialog,
+  and it takes Enter with Shift or another such key held for the Enter it is:
+  a browser clicks at that too.
   Without that, an Enter held for a second went from the second of two cards to the list, and over the daily puzzle it left the card and opened it again from the guess's row.
+  From a bonus card that was reached from a bird's page it went past the page to the list where the key repeats fast: the dialog keeps the keyboard on its cross while it fades out.
+  No other button of the site has the rule.
   What the rule for a multiple press costs: every press that a system counts together with the one before it (within half a second of it, on most) does nothing.
   So of a quick run of presses only the first is a step, and a visitor who means two steps has to pause between them.
 - **A card over the daily puzzle is not open by an address** but by a mark in its entry's state (see "The daily puzzle").
