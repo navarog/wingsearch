@@ -617,6 +617,7 @@ It taps twice at the places two buttons had when the panel opened (on the phone 
 the count chips stand above the rows on a phone,
 and the rows must not move when the first tap makes the list short.
 At widths from 320px to 599px it holds the chips to one height and every row button to its place under the full list, a short one and one without a bird.
+At 1280, 1000, 700 and 500px it takes the room under the promo packs' marks away and gives those pixels back to what had them before: the panel and every other control must stand where they stood.
 At 1280x800 it moves a mouse from a button of one row down to a button of another,
 10px at a time,
 and presses both (yellow and the ground nest, pink and the platform nest, fish and the ground nest):
@@ -647,7 +648,10 @@ where the foot of the panel is a row that wraps,
 Reset stands at the right end of its line and takes a press at its middle,
 with nothing typed and with the "Bird display" field in the row,
 which keeps its 144px;
-Tab from the Expansions list goes to Reset (with the search text `images`, to the "Bird display" select and then to Reset);
+Tab from the Expansions list goes through the promo packs,
+which are buttons,
+to Reset (with the search text `images`, to the "Bird display" select and then to Reset),
+and stops at nothing else on the way;
 a link that asks for the filter opens as the same list as without it,
 and its address is put right where it stands,
 with no new entry in the history (the filter alone is the plain address for the test's visitor, who has every set);
@@ -667,7 +671,7 @@ every control of the panel's right-hand column and every slider handle takes a p
 at 1280x800,
 1000x800 and 390x844.
 Shown:
-the switch stands in the panel with the count 255 and is the Tab stop between the Expansions list and Reset,
+the switch stands in the panel with the count 255 and is the Tab stop between the promo packs and Reset,
 pressing it narrows the list to those birds and writes `fanart=on`,
 a reload keeps it and Reset clears it,
 and `fan art` typed is the filter under a chip that can be removed.

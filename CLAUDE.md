@@ -3089,6 +3089,13 @@ The three kinds:
 - **The promo packs are a player's own sets, like the expansions: one click per box, on or off, as before.**
   Each carries its mark from the start, which is how a look tells them from a row where the first click picks.
   Do not put a pack's row through `choose`.
+  The marks have 8px of room under the pictures, inside the packs' own row (`.packs`), where Reset or the line under the packs would otherwise lie over them.
+  From 461px nothing else in the panel stands lower for it,
+  because the row takes those pixels from what had them:
+  from the margin of the Fan Art Pack's switch while that switch follows the row,
+  and from the row's own margin above it while the switch is not drawn (see "The Fan Art Pack"),
+  which puts the packs 8px nearer to the Expansions list.
+  Up to 460px the foot of the panel is a row that wraps and has no such margin, so the packs' row is 8px taller there.
 - **A row that filters has a way back at its end**:
   a button with the `close` icon (`.row-clear`, "Show all power colors" and so on) that puts the row back to everything in one click and one Back step,
   and then moves the focus to the row's first button,
@@ -3132,6 +3139,15 @@ aimed at where a button had been,
 set the eggs slider or a food.
 From 437px the full list's chips used to fit on one line and are two lines now, so they take 33px more of the panel there.
 `e2e/filter-buttons.spec.ts` taps twice at the places the buttons had when the panel opened, and holds the rows in place at widths from 320 to 599px.
+
+**The rows' rules are in a stylesheet of their own**,
+`src/app/search/filter-rows.scss`,
+which the component lists after `search.component.scss`:
+the strike of an excluded food,
+the mark,
+the way back and the packs' room.
+With them `search.component.scss` is over the 6 kB at which the build warns about a component's stylesheet, and the build measures each file of a component by itself.
+A rule for a row goes there; the two files' rules apply in the order the component lists the files.
 
 `src/app/store/filter-choice.spec.ts` holds the rule and,
 through the real reducer and cards,
@@ -3864,8 +3880,9 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     From 461px the open panel is 42px shorter and Reset stands 42px further up;
     the nest symbols and the four sliders share the left-hand column's height,
     so each slider stands 10.5px closer to what is above it.
+    The promo packs stand 8px nearer to the Expansions list there: the room under their marks is then taken from their row's own margin (see "The rows of filter buttons").
     Up to 460px the right-hand column is a row that wraps, and Reset goes up beside the promo packs wherever it fits there.
-    It fits from 379 to 435px, so at 390px, and from 452 to 460px: the panel is 35px shorter, and the packs stand 2.5px lower, in the middle of a line that is now as tall as Reset.
+    It fits from 379 to 435px, so at 390px, and from 452 to 460px: the panel is 40px shorter, and the packs stay where they stood, in a line that is as tall as their row with the room under their marks.
     It does not fit up to 378px, or from 436 to 451px, where the Expansions list and the packs share one line.
     There Reset keeps the line it shared with the switch, at its right end, so nothing moves and the switch's place is empty.
     `margin-left: auto` keeps it at the right end of whichever line it is on, because a lone item of that row stands at the left.
@@ -4108,7 +4125,7 @@ That rule is the field's only beside the Fan Art toggle (`.fan-art-wrapper + .as
 while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px on every screen,
 with the name on one line.
 Up to 451px it starts the line that Reset ends.
-From 452 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 5px taller than with the toggle drawn.
+From 452 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 3px shorter than with the toggle drawn.
 `e2e/plates.spec.ts` holds each pack's name,
 in every language that has one,
 to being whole at 1280,
