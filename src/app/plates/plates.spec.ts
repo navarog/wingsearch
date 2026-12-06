@@ -529,7 +529,7 @@ describe('historical plates', () => {
       ])
     })
 
-    // No plate of the pack has this today (the one record that has it is held back), so a made-up one.
+    // A made-up plate, so that the spec does not rest on which plates the pack has.
     it('says when the artist died, where the ground is the year of publication and that was less than 100 years ago', () => {
       const robin = card('American Robin')
       const el = show(robin, { plates: { [robin.id]: {

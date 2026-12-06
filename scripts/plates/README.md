@@ -16,14 +16,14 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 | `requirements.txt` | the three packages the cutter needs, pinned; nothing else in this folder needs a package |
 | `plate-boxes.mjs` | measures where the bird is in every picture and writes the two files a card's page frames its plate with. `--check` writes nothing |
 | `webp-alpha.mjs` | reads which pixels of a WebP picture are drawn, from the file's own bytes; `plate-boxes.mjs` measures with it |
-| `decisions.json` | `held`: the plates that have a record and are held back, each with the reason. And the hand review of the plates the plate survey proposed: which were left out and why, which credits the survey had wrong, who each scan's Artist field names; under `again`, the birds it left out that have a plate from another scan |
+| `decisions.json` | `held`: the plates that have a record and are held back, each with the reason. `scenes`: the plates from books whose bird stands in a painted scene, each with what became of it. And the hand review of the plates the plate survey proposed: which were left out and why, which credits the survey had wrong, who each scan's Artist field names; under `again`, the birds it left out that have a plate from another scan |
 | `strings.json` | the interface strings of the feature, with a note for translators on each |
 | `add-strings.py` | adds those strings to the translation workbooks |
 
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 435 plates: 412 birds and 23 hummingbirds; 373 are files of Wikimedia Commons and 62 are leaves of books at the Internet Archive. 61 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 37 whose page states a licence that asks for credit, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, and 5 whose bird stands in a painted scene. 210 credits name who the scan comes from.
+The pack holds 454 plates: 431 birds and 23 hummingbirds; 373 are files of Wikimedia Commons and 81 are leaves of books at the Internet Archive. 19 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 58 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 37 whose page states a licence that asks for credit, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, and 2 whose bird cannot be taken out of its painted scene whole. 229 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -49,7 +49,7 @@ were cut here on 5 December from those very files.
 book reader, and for some volumes the text of the scan, where a record quotes a title page or the
 account of a plate. The address of a leaf's picture asks for a width of 960 pixels (`_w960`), and
 the reader answers with the next size it has, not with that width: the files are between 1,011
-and 1,887 pixels wide, and none is 960. Whoever cuts a plate again cuts it from the file the table
+and 1,889 pixels wide, and none is 960. Whoever cuts a plate again cuts it from the file the table
 pins by its hash, whatever its width. They were fetched on 4 and 5 December 2026, one request at a time and at
 least three seconds apart, by a program that tells the Archive this repository and the AI model
 that is asking. The table lists the files the records rest on, each with the time of the request
@@ -80,7 +80,8 @@ One entry per plate, by card id:
 | `read` | where each thing the site shows was read, in the words of a fetched page (below) |
 | `pageSays` | the source's page in its own words: who it names as the artist (`artist`), its dates (`date`, `publicationDate`), and its licence or public-domain statement (`licence`); where it links the artists to people with life dates, their names and years of death (`people`). For a book: the fields of its record, and in the place of `licence`, where the record gives no statement of rights, `rights`: `"none"` where it says nothing about rights at all, `"notice"` where all it says is a copyright notice of long ago, which is then quoted under `copyrightNotice` with the field it stands in and its year |
 | `also` | other species plainly visible on the plate, by scientific name |
-| `cut` | the settings the picture was cut with, where it was not cut with none ("The cut", below) |
+| `cut` | the settings the picture was cut with, where it was not cut with none ("The cut" and "Painted scenes", below) |
+| `edit` | `"scene"` where the plate's painted scene was left out of the cut, and only there. The credit then says "Edited for Wingsearch: painted scene removed." ("Painted scenes", below) |
 | `picture` | size and SHA-256 of `src/assets/cards/birds-plates/<id>.webp` |
 | `grade`, `speciesCheck`, `plateFaces`, `printedFaces` | notes of the plate survey on the plates it picked; nothing reads them. A plate found later by the bird's name has a `grade` only, the note made when it was found, and a plate from a book has none of the four |
 
@@ -171,14 +172,15 @@ The record of such a plate is the same record, read from other files:
   a line under them is in the gutter of the scan) stands beside them under `note`, not in them.
 - **The name the plate prints is what ties the plate to the card, and an old book prints old
   names.** Where the printed words hold the card's English name or its scientific name, that is
-  the tie. Where they hold neither (35 of the plates from books that have a record: an older
+  the tie. Where they hold neither (45 of the plates from books that have a record: an older
   genus, an older English or a French name, a species word of another gender, or a name that is no
   longer the bird's at all), the plate has a line under `species` in `decisions.json` that says
-  which name ties it to the bird and where that name stands. For 16 of them the name is not on the
+  which name ties it to the bird and where that name stands. For 26 of them the name is not on the
   plate, and the record quotes it under `read.name` from a text in the fetch table: the heading
-  or the list of names of the plate's account in the same volume, and for two plates a second
+  or the list of names of the plate's account in the same volume, and for three plates a second
   book (Gould's own *Handbook to the Birds of Australia* of 1865 for Lewin's Honeyeater, whose
-  plate prints *Ptilotis chrysotis*; Cassin's *Illustrations* for the Pacific Sea-Eagle, whose
+  plate prints *Ptilotis chrysotis*, and for the Spotless Crake, whose plate prints *Porzana?
+  immaculata*; Cassin's *Illustrations* for the Pacific Sea-Eagle, whose
   plate in Temminck is headed *Falco leucopterus*). Of the lines, 20 also say that Wikidata lists
   an old name as a synonym of the species; that was read in Wikidata's entries on 3 December
   2026, the entries are not among the fetched files, and no script reads them: the test holds
@@ -215,9 +217,9 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 386 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
+| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 398 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 18 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
-| `us-before-1929` | the plate was published in the United States before 1929 | 22 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
+| `us-before-1929` | the plate was published in the United States before 1929 | 29 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 3 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 6 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page), and the same year in `evidence.latest` |
 
@@ -262,7 +264,7 @@ and the credit then says each in a sentence of its own, under the plate and in t
 |---|---|---|
 | `pageSays.rights`: `"none"` | "The source states no rights in its record of the book." The plate stands on the years that were read, and on nothing the source says | 0: no record of the pack says nothing about rights at all; the tests show it on a made-up plate |
 | `pageSays.rights`: `"notice"`, with `pageSays.copyrightNotice`: `{"field": …, "words": …, "year": …}` | "The source notes a copyright of 1855 in its record of the book and says nothing else about rights." The plate stands on the years that were read. Cassin's *Illustrations* (Philadelphia, 1862): its record at the Archive has no field about rights, and one line of its description is "Copyright 1855 by John Cassin" | 6 |
-| `evidence.painter`: `{"who": …, "died": …}` beside a ground that rests on a year | "Louis Agassiz Fuertes died in 1927." The ground holds as it is written (published in the United States before 1929), and the credit does not leave out that the painter died less than 100 years ago. `read.died` quotes the words that give the year | 0: the one record that has it is held back |
+| `evidence.painter`: `{"who": …, "died": …}` beside a ground that rests on a year | "Louis Agassiz Fuertes died in 1927." The ground holds as it is written (published in the United States before 1929), and the credit does not leave out that the painter died less than 100 years ago. `read.died` quotes the words that give the year | 2: the Northern Bobwhite's and the California Scrub-Jay's, both from *The Book of Birds* (Washington, 1918) |
 
 All are fields, not free text: the import refuses `rights` that is neither `"none"` nor
 `"notice"`, or that stands beside a statement of rights, or under a ground that rests on the
@@ -338,8 +340,8 @@ scripts/plates/import-plates.py --check    # check only; also fails if the credi
 scripts/plates/import-plates.py --list     # print every credit with what its ground rests on, and the plates held back
 ```
 
-It reads `records.json`, the `held` list of `decisions.json`, the pictures and the card data, and
-nothing else. It makes no network request and needs no page of any source at hand; it is plain
+It reads `records.json`, the `held` and `scenes` lists of `decisions.json`, the pictures and the
+card data, and nothing else. It makes no network request and needs no page of any source at hand; it is plain
 Python with no package to install. It writes `src/assets/data/plates.json` (the credits the site
 shows) and runs `scripts/images/index-extra-assets.sh`, so `extra-assets.json` lists the pack like
 the other packs.
@@ -349,7 +351,9 @@ above), when a credit has no artist, no date, no source or no page of the scan, 
 site shows has no words under `read`, when a record does not name its two fetched files, when a
 plate from a book does not name the book's page, a leaf of that book, the library its scan comes
 from, the book's record and a picture of one of its leaves, when a fact beside a ground is not
-whole, when the settings of a cut are not ones the cutter has, when a
+whole, when the settings of a cut are not ones the cutter has, when a plate was cut with its
+painted scene left out and its record does not say `edit`, or says it without the row of `scenes`
+that brings the plate in ("Painted scenes", below), when a
 card id no longer belongs to the bird the plate was picked for, when one scan is used for two
 birds, when a picture is missing, is not the one the record describes, or is not cut to the card,
 when a page states a licence that asks for credit, and when the pack holds a picture without a
@@ -386,23 +390,26 @@ scripts/plates/cut-plate.py --check <folder with the fetched files> --jobs 8
 
 cuts every picture again from the file its record names and compares the bytes: the 403 of the
 first import, every plate from a book and every plate found by the bird's name, held back or not.
-With `PLATES_FETCHED=<folder>` the data test runs it.
+For a plate whose record says `edit` it also measures that nothing of the bird was changed
+("Painted scenes", below). With `PLATES_FETCHED=<folder>` the data test runs it.
 
 A page of a book is not a file someone cropped to the plate: it has a caption, a plate number,
-margins, and in some books more. What a record's `cut` may set, and what was set for each book:
+margins, and in some books more. What a record's `cut` may set, and what was set for each book,
+for the plates that were cut plainly (a plate whose painted scene was left out has settings of
+its own, "Painted scenes" below, and is not counted in this table):
 
 | book | how its plates were cut |
 |---|---|
-| Audubon, *The Birds of America*, octavo edition (1840–44) | as they are: the caption and the plate number under the picture are small and are dropped. Two plates are bound sideways and were turned a quarter turn (`turn`), each the way it is bound |
+| Audubon, *The Birds of America*, octavo edition (1840–44) | as they are: the caption and the plate number under the picture are small and are dropped. One plate is bound sideways and was turned a quarter turn (`turn`), the way it is bound |
 | Gould, *The Birds of Europe* (1837) | as they are. Fourteen plates are bound sideways and were turned a quarter turn |
 | Gould, *The Birds of Australia*, *The Birds of Great Britain*, *Birds of Asia*, *A Century of Birds from the Himalaya Mountains* | as they are |
 | Cassin, *Illustrations of the Birds of California, Texas, Oregon, British and Russian America* (1862) | the plates are printed on a tint block, whose edge the cutter takes for a drawn line. Five were cut from a box set just inside the block (`box`, in pixels of the page); the sixth is bound sideways, was turned, and needed no box |
 | Temminck, *Nouveau recueil de planches coloriées d'oiseaux*; Des Murs, *Iconographie ornithologique*; Spix, *Avium species novae* | as they are |
-| *The Book of Birds* (one plate, held back) | the page has four pictures: a box around the one of the card's bird |
 | Fisher, *The Hawks and Owls of the United States*; Sharpe, *Monograph of the Paradiseidae*; Buller, *A History of the Birds of New Zealand* (one plate each, all three held back) | as they are |
 
 `threshold`, `minArea` and `holeArea` are the cutter's own three numbers. No plate of the first
-import and no plate from a book needed another value than the cutter's own.
+import needed another value than the cutter's own, and no plate from a book but those whose
+painted scene was left out, which have settings of their own ("Painted scenes", below).
 
 A file of Wikimedia Commons that was found by the bird's name is a scan as someone uploaded it:
 a whole leaf with its lettering, a sheet with two prints pasted on it, or a picture already
@@ -434,19 +441,16 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   On a ground that is not white each of these would show a hole.
 - A plate whose drawing runs to the edge of the page ends there in a straight line. Those are in
   the pack as they are.
-- A plate whose bird stands in a painted scene has no paper behind the bird to tell from it. Five
-  such plates from books were cut as a trial (one each from Audubon's water birds, Gould's
-  *Australia*, Buller's *History of the Birds of New Zealand*, Sharpe's *Monograph of the
-  Paradiseidae* and *The Book of Birds*), and they and every other plate of that kind from a book
-  at the Internet Archive are held back until it is decided whether the site shows them. **The
-  pack is not without such plates.** The first import, of files of Wikimedia Commons, has birds
-  that stand in a vignette of ground, water and sky, which the survey's cutter kept with the bird:
-  the American Oystercatcher (card 9), the Common Kingfisher (84), the House Sparrow (152), the
-  Common Cuckoo (81), the Snowy Owl (224), the Wrybill (357) and the Malleefowl (310) are seven of
-  at least 22, and the American White Pelican (12) is kept whole as a rectangle with its border.
-  Nobody has gone through all 357 for this. So the question that is open is not whether the site
-  shows a bird in its scene at all, it does, but whether the plates from books whose scene fills
-  the page are taken in too, and the list of credits says only that those are held back for now.
+- A plate whose bird stands in a painted scene has no paper behind the bird to tell from it, and
+  the plain cut keeps the scene as a block with the bird in it. Such plates from books at the
+  Internet Archive are cut with the scene left out, and their credits say that they were edited:
+  "Painted scenes", below. **The pack also has birds in a scene that nobody edited.** The first
+  import, of files of Wikimedia Commons, has birds that stand in a vignette of ground, water and
+  sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
+  Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
+  the Wrybill (357) and the Malleefowl (310) are seven of at least 22, and the American White
+  Pelican (12) is kept whole as a rectangle with its border. Nobody has gone through all 357 for
+  this. Those pictures are the plain cut, as they were, and their credits say nothing of an edit.
 
 The plates found by the bird's name were looked at in the same way, each twice, and their
 pictures were then searched for paper kept as picture ("The plates found by the bird's name",
@@ -465,6 +469,93 @@ below). What is known of them and kept:
   Rousset"); the barred male is not on it. The Red Avadavat's sheet (416) has two prints, and
   the record is of the large one, by Seligmann after Edwards: a brown bird with a yellow belly
   and white spots, the hen or a young bird, not the red cock.
+
+## Painted scenes
+
+In some books the bird does not stand on bare paper. The plate is painted to its edges, or the
+bird stands before a wash of sky or water: Audubon's water birds, Gould's later folios, Buller's
+*History of the Birds of New Zealand*, *The Book of Birds*. The cutter tells a drawing from its
+paper, so the plain cut of such a plate keeps the scene as a block with the bird in it. The search
+of the books at the Internet Archive found 90 plates of that kind, and `scenes` in `decisions.json`
+has a row for each, by its leaf, with what became of it.
+
+<!-- scenes -->
+Of the 90, 19 are in the pack with the scene left out (`"state": "in"`, with the batch it came in with), and
+71 are not (`"state": "skipped"`, with `why`):
+
+- 11 were not cut because the bird has a plate already.
+- 27 were not cut because of what was known of the plate before any cutting: the name of the bird
+  was read on no picture of the plate, the plate shows several species, a subspecies or one picture
+  for two species, the bird is not whole on the plate, or no ground could be read for it. The row
+  says which.
+- 1 was not cut because no credit can be written for it.
+- 32 were cut and are not shown, because the bird cannot be taken out of its painted scene whole:
+  a white bird whose colour is the sky's or the paper's, a part of the bird that has no drawn outline
+  toward the scene, a scene of the bird's own colours right behind it. Each row says what was seen. One of
+  them is a second plate of a bird of which another plate was brought in, and its row says that first.
+<!-- /scenes -->
+
+**How such a plate is cut.** By `cut-plate.py`, with settings chosen for the plate and written into
+its record's `cut`, and by nothing else: no other program touches the picture and no model of any
+kind is involved. What the settings can do:
+
+- `box` leaves out what a straight line can leave out: the far end of a branch, a second bird, the
+  rest of a page that holds four pictures.
+- `wash` names places in a painted sky, water or mist. Such a wash is the paper tinted, so its
+  colours lie on the line between the paper's colour and the wash's own; what is drawn in a colour
+  within `washTolerance` of that line is left out like the paper. Nothing is faded or blended: a
+  pixel of the scan is kept or it is not.
+- `white` names places in a pale part of the bird that would go with the paper or with the wash:
+  the area there that the drawing closes in is kept as picture.
+- `leaveOut` names small rectangles of the page whose drawing is left out like the paper: a figure
+  number of the caption that stands in the grass, the painter's initials beside the perch. Never
+  over a part of the bird. The import takes it only in a record that says `edit`.
+- `threshold`, `minArea` and `holeArea`, the cutter's three numbers, as for any plate.
+
+What is left is the bird with its perch or the patch of ground it stands on. Where a bird is drawn
+among the leaves of its bush or the grass of its bank, those are its perch and stay.
+
+**Every cut was judged against its scan** by a second reader than the one who chose its settings,
+at the scan's size and at the card's, on white and on a dark ground, by one list:
+
+1. The whole bird is there: bill, feet, tail tips, crest, with no part cut off by an edge and no
+   part see-through that is not white on the plate.
+2. No sky, and no scene beyond a perch or a patch of ground: no veil or grains of a wash, no block
+   of landscape.
+3. No rim of paper colour or of the scene's colour round the bird.
+4. No pixel of the bird was changed. This one is measured (below).
+5. At the size of a card in the list it reads as the card's bird.
+6. No caption, plate number, signature or frame line, and no animal of another kind.
+7. The box round what is kept is the box of the bird and its perch, within a few pixels: a card's
+   page frames the plate by that box ("The frame on a card's page", below), and a speck left far
+   from the bird would make the bird small in its frame.
+
+A plate whose first cut failed was cut once more with the reader's words at hand. A plate whose
+second cut failed, or for which no setting of the cutter does it, is not shown: its row says
+`skipped`, and `why` says what was seen. Nothing is repaired by hand. One plate had a third cut:
+the California Scrub-Jay's second cut was given up because the painter's initials beside the twig
+could not be left out, and it was cut again once the cutter had `leaveOut`.
+
+**The edit is said.** A plate cut this way is not the plate as it was printed, so its record says
+`"edit": "scene"`, and its credit says, under the artist, the work and the year, on the bird's page
+and in the list of credits: "Edited for Wingsearch: painted scene removed." The import holds the
+two lists to each other: a row of `scenes` that brings a plate in is refused unless the record of
+that leaf says `edit`, and a record that says `edit`, or whose cut names a `wash`, is refused unless
+`scenes` brings its plate in. (So is a cut that names a `leaveOut` in a record without `edit`.)
+
+**Nothing of the bird is changed, and that is measured.** The cutter scales what it keeps once, to
+the card. For every plate that says `edit`, `cut-plate.py --check` scales the scan itself the same
+way and compares: every pixel of the card that is kept whole (not at the soft edge, where a kept
+pixel is mixed with nothing) has to have exactly the scan's colour (`kept_as_scanned()` in the
+cutter). For the first 19 such plates that was 453,148 pixels in all, and none differed. The file is then written as a WebP of
+quality 80, like every picture of the pack, which is not lossless: the comparison is of the picture
+before that step, and the step is the same for an edited plate as for any other.
+
+`test/plates.test.mjs` runs the cutter on a picture it draws (paper, an oval wash of sky, a strip
+of ground, a dark bird with a paper-white belly) where numpy, pillow and scipy are installed: the
+plain cut keeps the sky, the cut with the wash named does not, the belly is kept only where it is
+named, a mark beside the bird is gone only where a rectangle leaves it out, no kept pixel differs
+from the drawn one, and the same settings give the same bytes twice.
 
 ## The frame on a card's page
 
@@ -531,7 +622,7 @@ copyright with "all rights reserved", in data that dates itself to 2 November 20
 another matter, see "What a ground can have beside it"), the page states a licence that asks for credit, the page says
 that the plate shows another bird than the card's (the Emu's plate, card 286, which its page calls
 a plate of the King Island emu), the cut loses a pale bird with the paper, and, for a plate from a
-book, the bird stands in a painted scene ("The cut", above):
+book, the bird cannot be taken out of its painted scene whole ("Painted scenes", above):
 
 ```json
 "186": { "bird": "Peregrine Falcon", "why": "The file is not the scan as it was made. …", "words": "clean edges" }
@@ -651,7 +742,12 @@ every pale or white bird, every "usable" pick, and every credit with no year or 
 second pass looked at every cut-out for lines and patches of paper left from the scan, and at
 every Artist field. Its outcome is in `records.json`, and the test holds the two to each other.
 
-- `held`: the plates that are held back (above). The import reads this section and no other.
+- `held`: the plates that are held back (above). The import reads this section and `scenes`, and
+  no other.
+- `scenes`: the 90 plates from books at the Internet Archive whose bird stands in a painted scene,
+  each by its card and its leaf: `in` where the plate was cut with its scene left out and is in
+  the pack, `skipped` where it is not, with the reason ("Painted scenes", above). It is not part
+  of the survey's review; it is here because the import reads it.
 - `drop`: the 51 plates left out for good, each with the reason: a plate shared with other species
   on which the card's bird does not lead, or whose scan is already used for another card (17); a
   cut-out that kept a line or a patch of paper from the scan (16); a Commons file that is a
@@ -676,7 +772,8 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
 ## The strings
 
 The option's name, the text of the note that opens when it is chosen,
-the credit's words, the three paragraphs of the list of credits, the five grounds and the three
+the credit's words, the sentence that a plate was edited, the three paragraphs of the list of
+credits, the five grounds and the three
 sentences a ground can have beside it are in `strings.json`, under `strings`. `add-strings.py` appends any that are missing to the `Other` sheet
 of `i18n/template.xlsx`, runs `scripts/transform/sync-i18n-sheets.py` to copy them into every
 language's workbook, and regenerates `src/assets/data/i18n/*.json`. It adds nothing that is
@@ -689,13 +786,19 @@ never changes a cell that has a text: a translator who words one better in the w
 wording. A string without a translation shows in English until a translator fills it in. Today
 every string of the feature is translated in nine languages (German, Danish, Spanish, French,
 Japanese, Dutch, Polish, Portuguese, Ukrainian), except where the word is the same as the English
-one; no native speaker has read those translations. Lithuanian and Turkish are still in English.
+one, and except three that came with the painted scenes: the sentence that a plate was edited,
+and the first and the third paragraph of the list of credits, which were reworded. Those three
+are in English in every language until a translator writes them. No native speaker has read the
+translations. Lithuanian and Turkish are still in English.
 The names of artists, works, libraries and sources are not strings: they are printed as the record
 has them, in every language.
 
 When a string is reworded, its old wording has to leave the workbooks, or translators keep being
-shown a row nothing uses. The script only adds. So: take the twelve workbooks and the language
-files as the default branch has them, and run the script again.
+shown a row nothing uses. The new wording goes under `strings` and the old one under `retired` in
+`strings.json`: the script takes the rows of the retired strings out of the template and of every
+workbook before it adds anything, and the new wording is a new row, which every language shows in
+English until a translator has written it anew. A translation of the old wording is not carried
+over to the new one: it would say what the old sentence said.
 
 `{plates}` and `{birds}` in a string are where the site puts a number, `{institution}` and
 `{source}` where it puts a name, `{artist}` and `{year}` a name and a year of death. A translation

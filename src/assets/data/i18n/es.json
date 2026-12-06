@@ -4557,14 +4557,8 @@
     "The plate may face the other way than the printed card. The beak icon shows the printed direction.": {
       "Translated": "La l\u00e1mina puede mirar hacia el lado contrario al de la carta impresa. El icono del pico muestra la direcci\u00f3n impresa."
     },
-    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
-      "Translated": "Las im\u00e1genes de las aves son l\u00e1minas de libros antiguos de aves, todas de dominio p\u00fablico. Cada una se recort\u00f3 al tama\u00f1o de la carta a partir de un escaneado y, por lo dem\u00e1s, se muestra tal como fue dibujada."
-    },
     "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
       "Translated": "Los escaneados son archivos de Wikimedia Commons o p\u00e1ginas de libros de Internet Archive. Cuando la p\u00e1gina de un archivo nombra la biblioteca, el museo u otra entidad de la que procede el escaneado, el cr\u00e9dito tambi\u00e9n la nombra; en un libro de Internet Archive es la biblioteca que el registro del libro nombra all\u00ed como contribuidora. El repositorio del sitio recoge cada archivo con su direcci\u00f3n y su suma de verificaci\u00f3n, tal como se descarg\u00f3 el 4 o el 5 de diciembre de 2026 con un programa que se identifica ante el servidor."
-    },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.": {
-      "Translated": "Una l\u00e1mina queda fuera, y su ave conserva la silueta, cuando el archivo se modific\u00f3 despu\u00e9s del escaneado, cuando el archivo lleva un aviso reciente de derechos de autor, cuando su p\u00e1gina indica una licencia que este sitio todav\u00eda no puede acreditar, cuando su p\u00e1gina dice que la l\u00e1mina muestra otra ave o cuando al recortar la l\u00e1mina al tama\u00f1o de la carta se pierde un ave clara junto con el papel. Las l\u00e1minas de libros de Internet Archive cuya ave est\u00e1 dentro de una escena pintada quedan fuera por ahora."
     },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Dominio p\u00fablico: quien hizo la l\u00e1mina muri\u00f3 hace m\u00e1s de 100 a\u00f1os"
@@ -5173,6 +5167,15 @@
       "Translated": null
     },
     "What was measured:": {
+      "Translated": null
+    },
+    "Edited for Wingsearch: painted scene removed.": {
+      "Translated": null
+    },
+    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. Where a credit says \"Edited for Wingsearch\", the bird stood in a painted scene and the scene around it was removed; nothing of the bird was changed. Every other plate is shown as it was drawn.": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, or where a bird cannot be taken out of its painted scene whole.": {
       "Translated": null
     }
   },
