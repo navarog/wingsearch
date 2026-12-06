@@ -1225,16 +1225,16 @@ test('before the cookie question is answered, the choice lasts for the visit onl
 // in the room the closed panel keeps free under it, above the first row of cards. Whatever it lay
 // over would lose its presses to it, and no other test of this file would notice: they answer the
 // question first, or press where it is not. So this walks, with the question unanswered, the way a
-// visitor goes through everything the pack adds or moves: the "Bird display" field with the Fan Art
-// toggle and Reset beside it, the three options, the pack's note, the list of credits, the cards
-// that show a plate with the printed beak direction on them, the page's plate with its credit, and
-// the question's own two buttons, under the open panel and again at the end. For each it asks the
-// browser what a press would land on, at the part's middle and just inside each of its four edges
-// (two things that overlap by a part can each still own their middle: a question that stood too
-// low would lie over a strip along the upper edge of the first row of cards), as the part stands
-// and again scrolled to the lower edge of the window, which is where scrolling down to it, or
-// tabbing to it, leaves it. Then it presses the part there for real, at its middle, with the mouse
-// or with a finger.
+// visitor goes through everything the pack adds or moves: the "Bird display" field with Reset beside
+// it (and the Fan Art toggle, while the site has that filter: src/app/store/fan-art-filter.ts), the
+// three options, the pack's note, the list of credits, the cards that show a plate with the printed
+// beak direction on them, the page's plate with its credit, and the question's own two buttons,
+// under the open panel and again at the end. For each it asks the browser what a press would land
+// on, at the part's middle and just inside each of its four edges (two things that overlap by a
+// part can each still own their middle: a question that stood too low would lie over a strip along
+// the upper edge of the first row of cards), as the part stands and again scrolled to the lower
+// edge of the window, which is where scrolling down to it, or tabbing to it, leaves it. Then it
+// presses the part there for real, at its middle, with the mouse or with a finger.
 //
 // The page says where each press landed, by a listener that hears a click before anything else
 // does. Three kinds of press would end the walk, so that listener stops them once it has heard
@@ -1293,8 +1293,9 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
    * What a press on `part` would land on, where the part is now or scrolled to the lower edge of
    * the window: at its middle, 4px inside its left end, its right end and its upper edge, and 8px
    * inside its lower edge. 8px there, because a button of Material's takes presses 6px above and
-   * below its own box: Reset stands right under the "Bird display" field, and the lowest 6px of
-   * the field's empty hint line are Reset's by that. A link in running text can be broken over
+   * below its own box: on the two wide screens Reset stands right under the "Bird display" field,
+   * and the lowest 6px of the field's empty hint line are Reset's by that (on the phone the two
+   * share a line while the Fan Art toggle is hidden). A link in running text can be broken over
    * two lines, and the middle of the box around both is on neither, so such a link is tried line
    * by line, and across each line only: the letters of the lines above and below it reach into a
    * line's own box.
@@ -1368,7 +1369,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
     await expect.poll(() => page.evaluate(() => (window as unknown as { walk: Walk }).walk.landed),
       `${name}: where the press at ${place(at)} landed`).toMatchObject({ own: true })
     checked.pressed++
-    // The mouse goes on, as a visitor's does. Left on Reset or on the Fan Art toggle it keeps
+    // The mouse goes on, as a visitor's does. Left on Reset, or on the Fan Art toggle, it keeps
     // their tooltip up. With Reset at the lower edge of the window its tooltip has no room under
     // it and is drawn above it, over the "Bird display" field, where it takes the field's presses
     // (known, and another matter than the question: the tooltip goes when the mouse does).
@@ -1391,8 +1392,9 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await expect(question).toBeVisible()
 
   // The field, in the open panel, with what stands beside it. It counts as its whole form field:
-  // a press on its label is a press on the field. The Fan Art toggle is pressed on, and Reset
-  // puts it back; Reset also empties the search text, and the field goes with the word `images`.
+  // a press on its label is a press on the field. Reset empties the search text, and the field
+  // goes with the word `images`. While the site has the Fan Art Pack filter its toggle stands
+  // before the field: it is pressed on, and Reset puts it back. Hidden, it is not in the panel.
   const field = page.locator('.assetPack-select')
   const fanArt = page.locator('.fan-art-toggle')
   await searchBox(page).fill('images')
@@ -1403,10 +1405,13 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   const answers = ['Accept', 'Decline'].map(name => ({ name, button: question.getByRole('button', { name }) }))
   for (const { name, button } of answers) await reach(button, `the cookie question under the open panel: ${name}`)
   await picture('field')
-  await press(fanArt, 'the Fan Art Pack toggle')
-  await expect(fanArt).toHaveAttribute('aria-pressed', 'true')
+  await expect(fanArt, 'the Fan Art toggle is in the panel').toHaveCount(FAN_ART_FILTER ? 1 : 0)
+  if (FAN_ART_FILTER) {
+    await press(fanArt, 'the Fan Art Pack toggle')
+    await expect(fanArt).toHaveAttribute('aria-pressed', 'true')
+  }
   await press(page.getByRole('button', { name: 'Reset all filters' }), 'Reset')
-  await expect(fanArt).toHaveAttribute('aria-pressed', 'false')
+  if (FAN_ART_FILTER) await expect(fanArt).toHaveAttribute('aria-pressed', 'false')
   await expect(field).toHaveCount(0)
   await searchBox(page).fill('images')
 
@@ -1526,7 +1531,8 @@ for (const [width, height] of [[1280, 800], [900, 800], [390, 844]]) {
       // Enough parts were on screen as they stood for that half of the walk to mean something.
       expect(checked.asItStands, 'parts with a point on screen as they stood').toBeGreaterThanOrEqual(15)
       expect(checked.atTheLowerEdge, 'parts tried at the lower edge of the window').toBeGreaterThanOrEqual(40)
-      expect(checked.pressed, 'real presses').toBeGreaterThanOrEqual(22)
+      // One of the presses is the Fan Art toggle's, while the site has that filter.
+      expect(checked.pressed, 'real presses').toBeGreaterThanOrEqual(FAN_ART_FILTER ? 22 : 21)
     })
 }
 

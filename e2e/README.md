@@ -587,7 +587,8 @@ With the cookie question unanswered,
 one test walks everything the pack adds or moves,
 at 1280×800,
 900×800 and 390×844:
-the "Bird display" field with the Fan Art toggle and Reset beside it,
+the "Bird display" field with Reset beside it,
+the Fan Art toggle while the site has that filter (`FAN_ART_FILTER`; hidden, the walk requires that it is not in the panel),
 the three options,
 a pack's note with Close and "Plate credits",
 the list of credits with its first two links and Close,
@@ -609,7 +610,7 @@ The edges are asked about because two things that overlap by a part can each sti
 the question laid over a strip along the top of the first row of cards takes the presses there and none at a card's middle.
 8px and not 4px at the lower edge,
 because a button of Material's takes presses 6px above and below its own box:
-Reset stands right under the "Bird display" field,
+at the two wide sizes Reset stands right under the "Bird display" field,
 and the lowest 6px of the field's empty hint line are Reset's by that.
 A link in running text is asked about across each of its lines only.
 What the five points do not see is an overlap at a corner, which reaches the middle of no edge, and a strip along an edge that ends before the point there.
