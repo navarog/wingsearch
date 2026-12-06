@@ -1,4 +1,5 @@
-import { ChangeDetectionStrategy, Component, ElementRef, input, output, signal, viewChild } from '@angular/core'
+import { ChangeDetectionStrategy, Component, ElementRef, inject, input, output, signal, viewChild } from '@angular/core'
+import { CountService } from '../count.service'
 import { GUESS_LIMIT } from './daily-clues'
 import { HINT_AFTER } from './daily-game'
 import { DailyLegendComponent } from './daily-legend.component'
@@ -26,6 +27,8 @@ export class DailyHelpComponent {
   readonly w = useWords()
   readonly words = WORDS
   readonly name = DAILY_NAME
+  /** Whether every game is counted without cookies: the sheet says so only where it is. */
+  readonly countsGames = inject(CountService).countsViews
   readonly limit = GUESS_LIMIT
   readonly hintAfter = HINT_AFTER
   /** Opened by itself for a newcomer: the button then says "Start guessing". */
