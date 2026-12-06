@@ -1,5 +1,5 @@
 import {
-  ChangeDetectionStrategy, Component, ElementRef, HostListener, Input, OnDestroy, ViewChild, inject, signal
+  ChangeDetectionStrategy, Component, ElementRef, HostListener, Input, OnChanges, OnDestroy, SimpleChanges, ViewChild, inject, signal
 } from '@angular/core'
 import { AnalyticsService } from '../analytics.service'
 import { Ruling } from '../store/app.interfaces'
@@ -37,6 +37,10 @@ let notes = 0
  * because the box can be open while the focus is somewhere else: under the mouse, or after a
  * press in a browser that does not give a pressed button the focus. With the box closed the key
  * is not touched.
+ *
+ * A page is used again for the next card, and the note at one place then stands on another
+ * ruling. Its box closes, and the focus that the page hands back to its mark opens nothing: only
+ * what the visitor does opens a note.
  */
 @Component({
   standalone: false,
@@ -45,7 +49,7 @@ let notes = 0
   styleUrls: ['./ruling-note.component.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class RulingNoteComponent implements OnDestroy {
+export class RulingNoteComponent implements OnChanges, OnDestroy {
   private translate = inject(TranslatePipe)
   private analytics = inject(AnalyticsService)
   private host = inject<ElementRef<HTMLElement>>(ElementRef)
@@ -99,6 +103,12 @@ export class RulingNoteComponent implements OnDestroy {
     this.mark.nativeElement.focus({ preventScroll: true })
     this.returning = false
   }
+  /**
+   * After another ruling took the place of the note's own, until the visitor presses a key or a
+   * pointer: a focus that arrives meanwhile is the page giving it back, not the keyboard.
+   */
+  private replaced = false
+  private readonly acted = () => this.settle()
 
   get address(): boolean {
     return isAddress(this.ruling.source)
@@ -140,7 +150,7 @@ export class RulingNoteComponent implements OnDestroy {
 
   @HostListener('focusin')
   onFocus() {
-    if (this.returning) return
+    if (this.returning || this.replaced) return
     this.stay()
     this.show()
   }
@@ -156,8 +166,30 @@ export class RulingNoteComponent implements OnDestroy {
     }
   }
 
+  ngOnChanges(changes: SimpleChanges) {
+    const change = changes.ruling
+    if (!change || change.firstChange) return
+    // The same ruling as a new object is the same ruling: a card comes again when its language
+    // file arrives.
+    const before: Ruling | undefined = change.previousValue
+    if (before && this.ruling && before.id === this.ruling.id && before.text === this.ruling.text) return
+    this.hide()
+    if (this.replaced) return
+    this.replaced = true
+    document.addEventListener('keydown', this.acted, true)
+    document.addEventListener('pointerdown', this.acted, true)
+  }
+
   ngOnDestroy() {
     this.hide()
+    this.settle()
+  }
+
+  private settle() {
+    if (!this.replaced) return
+    this.replaced = false
+    document.removeEventListener('keydown', this.acted, true)
+    document.removeEventListener('pointerdown', this.acted, true)
   }
 
   private holdsFocus(): boolean {

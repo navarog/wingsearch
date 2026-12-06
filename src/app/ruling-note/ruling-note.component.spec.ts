@@ -1,4 +1,4 @@
-import { Component, NO_ERRORS_SCHEMA } from '@angular/core'
+import { ChangeDetectorRef, Component, NO_ERRORS_SCHEMA } from '@angular/core'
 import { ComponentFixture, TestBed, fakeAsync, tick } from '@angular/core/testing'
 import { provideMockStore } from '@ngrx/store/testing'
 import { AnalyticsService } from '../analytics.service'
@@ -277,6 +277,75 @@ describe('RulingNoteComponent', () => {
       expect(at.width).toBeGreaterThan(0)
       expect(at.left).toBeGreaterThanOrEqual(0)
       expect(at.right).toBeLessThanOrEqual(document.documentElement.clientWidth)
+    })
+  })
+
+  // A page is used again for the next card, and the note at one place then stands on another ruling.
+  describe('when another ruling takes the place of its own', () => {
+    const OTHER: Ruling = { id: '20220213', text: 'Another text.', source: 'https://stonemaiergames.com/games/wingspan/rules/' }
+    const replace = (ruling: Ruling) => {
+      fixture.componentInstance.ruling = ruling
+      // The place's own view has to be marked: a field set from outside marks nothing.
+      fixture.debugElement.injector.get(ChangeDetectorRef).markForCheck()
+      fixture.detectChanges()
+    }
+
+    it('closes the box that was open on the ruling before', () => {
+      show(DRAFTED)
+      mark().click()
+      replace(OTHER)
+
+      expect(open()).toBe(false)
+      expect(text('.origin')).toBe('The original: Stonemaier Games')
+    })
+
+    // The page gives the focus back to what had it, and the mark at this place had it for another ruling.
+    it('is not opened by the focus that the page hands back to its mark', () => {
+      show(DRAFTED)
+      mark().focus()
+      el.querySelector<HTMLElement>('.elsewhere').focus()
+      replace(OTHER)
+      mark().focus()
+
+      expect(open()).toBe(false)
+    })
+
+    it('opens on the focus again once the visitor has pressed a key', () => {
+      show(DRAFTED)
+      replace(OTHER)
+      key('Tab', document.body)
+      mark().focus()
+
+      expect(open()).toBe(true)
+    })
+
+    it('opens on the focus again once the visitor has pressed somewhere', () => {
+      show(DRAFTED)
+      replace(OTHER)
+      pointer('pointerdown', 'mouse', el.querySelector('.elsewhere'))
+      mark().focus()
+
+      expect(open()).toBe(true)
+    })
+
+    it('still opens under the mouse and on a press', () => {
+      show(DRAFTED)
+      replace(OTHER)
+      pointer('pointerenter', 'mouse')
+      expect(open()).toBe(true)
+
+      replace(DRAFTED)
+      mark().click()
+      expect(open()).toBe(true)
+    })
+
+    // A card comes a second time when its language file arrives: the same rulings, as new objects.
+    it('stays open when the same ruling comes again', () => {
+      show(DRAFTED)
+      mark().click()
+      replace({ ...DRAFTED })
+
+      expect(open()).toBe(true)
     })
   })
 

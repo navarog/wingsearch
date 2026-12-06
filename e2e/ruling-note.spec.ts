@@ -345,6 +345,44 @@ for (const place of WALKED) {
   })
 }
 
+// A page is used again for the next card, so the note at one place stands on another ruling then,
+// and the page gives the focus back to the control that had it. That used to open the note.
+test('a bird\'s page: Back to another card opens no note, though the focus comes back to a mark', async ({ page }) => {
+  const HAWFINCH = { id: 145, name: 'Hawfinch' }
+  const rulings = await PLACES['a bird\'s page'](page)
+  await settled(page)
+  // The second ruling of the page names the Hawfinch, and the name is a link to its page.
+  await rulings.nth(1).locator(`[applink="/card/${HAWFINCH.id}"]`).first().click()
+  await expect(dialog(page)).toHaveAccessibleName(HAWFINCH.name)
+  await expect(dialog(page).locator('.card-page')).not.toHaveClass(/arriving/)
+  await expectPath(page, `card/${HAWFINCH.id}`)
+
+  // The keyboard on the mark of that page's first ruling: its note is open.
+  const first = dialog(page).locator('.rulings .ruling').first()
+  await sourceLink(first).focus()
+  await page.keyboard.press('Tab')
+  await expect(mark(first)).toBeFocused()
+  await expect(box(first)).toBeVisible()
+  await expect(box(first)).toContainText('The original: Stonemaier Games')
+
+  await page.goBack()
+  await expect(dialog(page)).toHaveAccessibleName(BIRD.name)
+  await expect(dialog(page).locator('.card-page')).not.toHaveClass(/arriving/)
+  await expectPath(page, `card/${BIRD.id}`)
+  await settled(page)
+  // The mark at the same place has the focus again, as any control would, and nothing is open.
+  await expect(mark(first)).toBeFocused()
+  await expect(openBoxes(page)).toHaveCount(0)
+
+  // The keyboard still opens it: away from the mark and back.
+  await page.keyboard.press('Shift+Tab')
+  await expect(openBoxes(page)).toHaveCount(0)
+  await page.keyboard.press('Tab')
+  await expect(mark(first)).toBeFocused()
+  await expect(box(first)).toBeVisible()
+  await expect(box(first)).toContainText(MODEL)
+})
+
 // ---- where the marks lie ----
 
 interface Lie {
