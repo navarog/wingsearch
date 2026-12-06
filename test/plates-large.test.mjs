@@ -529,11 +529,18 @@ test('the page hands the larger picture over by one media condition, which its s
     const media = [...styles.matchAll(/@media ([^{]+?)\s*\{/g)].map(match => match[1])
     assert.deepEqual(media, [condition, condition], 'the stylesheet\'s conditions: the picture\'s place, and the line of an upscaled picture')
     const template = read('src/app/page-plate/page-plate.component.html')
-    assert.match(template, /<source \[attr\.srcset\]="plate\.larger" \[attr\.media\]="dense"/)
-    assert.match(read('src/app/page-plate/page-plate.component.ts'), /readonly dense = DENSE_SCREEN$/m)
+    assert.match(template, /<source \[attr\.srcset\]="larger" \[attr\.media\]="dense"/)
+    const component = read('src/app/page-plate/page-plate.component.ts')
+    assert.match(component, /readonly dense = DENSE_SCREEN$/m)
     // The card's picture stays the `<img>`'s own address: a screen the condition does not fit asks for nothing else.
-    assert.match(template, /<img \[src\]="address"/)
+    assert.match(template, /<img #drawn \[src\]="address"/)
     assert.doesNotMatch(template, /<img[^>]*srcset/)
+    // The source's address is the plate's larger picture until that picture has failed to arrive, and
+    // the picture lies as the larger one only while it has that source: the two go together.
+    assert.match(component, /get larger\(\): string \| null \{\n\s+return this\.plate\.larger && !this\.lost\(\) \? this\.plate\.larger : null\n/)
+    assert.match(template, /\[class\.larger\]="!!larger"/)
+    assert.match(template, /\(error\)="onLost\(drawn\)"/)
+    assert.equal(component.match(/this\.plate\.larger/g).length, 2, 'the component reads the plate\'s larger picture in one place')
 })
 
 const sourcesOf = folder => readdirSync(join(root, folder), { recursive: true, withFileTypes: true })

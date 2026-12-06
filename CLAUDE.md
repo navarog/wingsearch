@@ -82,6 +82,12 @@ the rule for its height,
 where the picture lies in it,
 the heights and the boxes that are written for the pack the site ships,
 and what the page is told and draws with a stand-in pack that says where its birds are.
+`src/app/page-plate/plate-large.spec.ts` holds the larger picture of that plate:
+that it lies exactly where the bird's box of the card's picture lies,
+who is told of it,
+the `<source>` that offers it to a screen with more device pixels and the card's picture on a screen with one,
+a larger picture that does not arrive,
+and the line "Upscaled for Wingsearch" under the plate and in the list of credits.
 `search.component.spec.ts` also renders the real search template, to cover the toggle's keyboard handling.
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
 The sentence search (see "Reading a search as a sentence") has three:
@@ -216,6 +222,27 @@ on a frame's height that is not what the rule gives for its box,
 and on a rule that the script and the page no longer share;
 and it runs `scripts/plates/plate-boxes.mjs` on a folder of three plates,
 on changed files and on files that are no plate.
+`test/plates-large.test.mjs` holds the larger pictures a card's page draws on a screen with more device pixels (see "The larger picture" under "The historical plates"):
+every larger picture has a record that pins it and every such record its picture,
+by its bytes,
+its SHA-256 and its size;
+one that comes from the scan has no more pixels than the scan has of the bird (a scale of 1 at most),
+is the size the rule gives and is worth its file;
+one that an upscaler enlarged names the upscaler,
+its release and its weight file,
+is at most twice its cut and is within the bounds when made small again;
+the upscaler's script reads its weights as numbers only and reaches nothing but the cutter and its two files;
+nothing but the plate of a card's page names a larger picture;
+no preload and no list of the service worker names one;
+and the numbers this file and the folder's README give for them are the records'.
+It runs the import on changed copies:
+a picture without a record,
+a record without its picture,
+a picture that is not the one pinned,
+a scale above 1,
+an upscaler that is not named whole or is past its bounds,
+and a plate that is held back.
+With `PLATES_FETCHED=<folder>` it runs the cutter's check on a larger picture that is not the cut of its scan, and on an enlarged one whose outline is not the cutter's.
 `test/plates.test.mjs` holds the historical plates together (see "The historical plates"):
 pictures,
 records,
@@ -479,6 +506,27 @@ a page whose boxes cannot be had;
 and,
 with the cookie question unanswered,
 that everything under the frame of the widest plate takes a tap at its middle at those three sizes.
+`e2e/plate-large.spec.ts` holds the larger picture of the page's plate on the build:
+which file a screen draws at 1,
+1.25,
+1.5,
+2 and 3 device pixels to a CSS pixel,
+with one request for it and none before the plate is in view;
+that the frame,
+the bird,
+the credit and everything around them stand where they stand with the card's picture,
+at four sizes of the window;
+that nothing moves when the larger picture arrives;
+that a plate whose larger picture does not arrive is drawn from the card's picture,
+with the bird in the same place;
+that the list,
+the card on its page,
+the pack's note,
+the list of credits and the daily puzzle ask for the card's pictures only,
+at three device pixels;
+that the line "Upscaled for Wingsearch" and everything else of such a credit take a tap at their middle on a first visit;
+that the room held for a credit is enough with that line;
+and that the service worker's lists and the first page name no larger picture.
 `e2e/bird-side.spec.ts` holds "The bird" as a browser draws it (see "The bird side of a bird's page"):
 every text against the record with every small "i" opened,
 the layout at the widths where it changes and with the reader's text at 20 and 24px,
@@ -1907,8 +1955,38 @@ A bonus card keeps its dialog.
     in the 320px column a third more,
     and on a phone 358px wide half as many again.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
-    A second, larger file for the page is not built.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
+  - **A screen with more device pixels than CSS pixels is given a larger picture**,
+    where the plate has one (460 of the 470; see "The larger picture" under "The historical plates"):
+    `assets/cards/birds-plates/large/<id>.webp`,
+    the bird's box alone,
+    with up to twice the pixels a phone 390px wide draws of the bird.
+    With the card's file such a phone drew the bird from a half or a third of the pixels its screen has.
+    The larger picture is a `<source>` of the plate's `<picture>` with the media condition `(min-resolution: 1.5dppx)` (`DENSE_SCREEN` in `plate-frame.ts`),
+    and the component's stylesheet lays it by the same condition:
+    the card's picture is drawn larger than the frame,
+    and the larger picture fills the place of the bird's box in it (`placingBox()`),
+    so the two files lie in different places of the frame and the bird in the same one.
+    That is why it is a media condition and not a `srcset` with `2x`: a stylesheet cannot ask which candidate of a `srcset` the browser took, and the two have to agree.
+    It is not `image-set()` either, because the plate is an `<img>`, with its `alt` and put in only when its place comes into view, and a background is neither.
+    `test/plates-large.test.mjs` holds the template's condition and the stylesheet's to each other.
+    A screen with one device pixel to a CSS pixel asks for the card's file and nothing else, as before, and the `<img>`'s own `src` is the card's file on every screen.
+    The frame,
+    the bird's place,
+    the credit and everything around them are the same whichever file is drawn (`e2e/plate-large.spec.ts` compares every element's box),
+    and nothing moves when the larger file arrives:
+    the frame has its height before any picture.
+    **A larger picture that does not arrive is given up** (`onLost()`):
+    a visitor without a connection has the card's file,
+    which the card above the plate is painted with,
+    and may never have asked for the larger one,
+    and the frame would stay empty on exactly the screens the larger picture is for.
+    The `<source>` is then taken out, the browser draws the `<img>`'s own file, and the credit says nothing of an upscaler.
+    The one thing a screen that is given an upscaled picture has more is the credit's line "Upscaled for Wingsearch",
+    after the words the credit always had;
+    where the plate has a column of its own the room held for the credit is enough for it,
+    and below 1200px the plate is the last part of the page.
+    **Nothing but this component names a larger picture**: the tiles of the list, the card on its page and the daily puzzle draw the card's pictures on every screen, and a test holds each.
   - **Where the plate has a column of its own, the room of its credit is held too** (`--caption-room`, set in `bird-card-detail.component.scss` and read by the plate's `figcaption`).
     That column is often the tallest of the three (in English on 245 of the 357 cards the pack first had, at 1200px),
     and the credit arrives after the page is drawn,
@@ -3584,6 +3662,10 @@ One more asset pack, `plates`: "Historical plates", the last option of the publi
 14.3 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
 a plate for 470 of the 747 bird and hummingbird cards (62.9%).
+460 of the 470 plates have a larger picture for a card's page as well,
+in `assets/cards/birds-plates/large/<id>.webp`,
+39.8 MB,
+which no list names and only that page asks for ("The larger picture" below).
 408 are files of Wikimedia Commons and 62 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 26 plates have a record and are held back ("A plate can be held back" below).
@@ -3631,7 +3713,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts and the dialog's title are as they were.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (151 kB, 13 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (159 kB, 13 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
   artist · work · year (41 of the 470 show no work,
@@ -3905,6 +3987,86 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plate-boxes.test.mjs` reads every picture with it, and `e2e/plate-frame.spec.ts` asks a browser for the same boxes on every build, so a picture the reader reads wrongly fails there.
   The import itself is unchanged and knows nothing of the boxes.
   No picture is written, redrawn or changed: the box is measured, nothing else.
+- **The larger picture.**
+  A picture of the pack is made for the card,
+  and a card's page draws the bird larger than the card does:
+  up to 322 CSS pixels wide on a phone 390px wide,
+  from a file that has at most 355 pixels for it,
+  on a screen with two or three device pixels to a CSS pixel.
+  So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
+  460 of the 470 plates have a larger picture: 444 from the scan's own pixels and 16 enlarged by an upscaler.
+  10 keep the card's picture: their scans have hardly more of the bird than the card's picture, and an enlarged picture of them did not pass what is below.
+  Together they are 39.8 MB, 86 kB a plate and 220 kB at the most.
+  - **It is the bird's box alone**,
+    without the card-shaped canvas:
+    the cutter's cut-out,
+    from the same pinned scan with the record's same settings,
+    fitted into 644 by 1020 pixels (`PAGE_BOX` in `cut-plate.py`: twice what a phone 390px wide draws of a bird).
+    **It is never larger than the bird is in the scan** (a scale of 1 at most, which the import and `test/plates-large.test.mjs` hold on every record),
+    it is made smaller with the cutter's own resize (Pillow's Lanczos) and nothing else is done to it:
+    no sharpening.
+    A plate has one only where it is at least a quarter wider than the bird is in the card's picture (`WORTH`).
+  - **It is written at the WebP quality of its kind** (`quality()` in `cut-plate.py`),
+    where the card's pictures are written at 80:
+    45 where it was made smaller than the bird is in the scan (`LARGE_QUALITY`),
+    70 where it has the scan's pixels as they are (`WHOLE_QUALITY`),
+    and 80 where an upscaler enlarged it (`ENLARGED_QUALITY`).
+    At 80 the pictures of the scan's own pixels came to 50.6 MB, and they were to stay under 40.
+    At about the same bytes a lower quality was closer to the scan,
+    drawn as a phone draws it,
+    than fewer pixels (measured on 23 plates),
+    and the two numbers were weighed on all 456 pictures (the folder's README has both tables).
+    At these qualities every larger picture is closer to the scan in brightness than the card's picture is.
+    **The data test fails at 40 MB,
+    and the pack is close to it**:
+    a new plate whose larger picture would not fit gets none,
+    and its page draws the card's picture,
+    until the site's owner raises the bound or lowers the qualities for every picture.
+  - **The record pins it** under `large`: the picture's size, its bytes and its SHA-256, and the size of the bird in the scan.
+    `cut-plate.py <scan> <out.webp> --large <out-large.webp>` writes it with the card's picture and prints that entry; `cut-plate.py --check` cuts every one again and compares the bytes.
+    The import refuses a larger picture without an entry, an entry without its picture, a picture that is not the one pinned, a scale above 1 and a size that is not what the rule gives.
+    A plate's credit in `plates.json` says `large` (`scan` or `upscaled`), which is how the page knows that there is one.
+  - **Where the scan is small an upscaler may enlarge the cut-out**: where the scan has less than two thirds of `PAGE_BOX` (`UPSCALE_BELOW`), or too little for a larger picture of its own pixels.
+    52 plates are of that kind.
+    `scripts/plates/upscale-plate.py` enlarges the cut-out twice with Swin2SR's network for "classical image super-resolution" (github.com/mv-lab/swin2sr,
+    release `v0.0.1`,
+    Apache License 2.0;
+    the folder's README has the file,
+    its SHA-256 and the licence's lines),
+    which was trained to give back a photograph that was made half as large and not to look sharp.
+    It was chosen among seven weight files on a sample of twelve plates because it changes the picture least.
+    **These are the only pictures of the pack that hold pixels that are not the scan's**, so three things hold each of them.
+    Made small again to the scan's size it has to be the scan's cut-out:
+    closer to it than the cut-out's own plain enlargement,
+    written the same way,
+    over the whole bird and in every block of 8 by 8 pixels (`SMALL_AGAIN`; the two numbers are in the record).
+    Its outline is the cutter's: the transparency is the cut's own mask at the larger size, and nothing is drawn outside it.
+    And every one was looked at beside its cut-out,
+    part by part,
+    for anything added,
+    repainted or changed in kind,
+    by two readers who knew nothing of each other (each a fresh run of a language model that was given the two pictures and the question and nothing else).
+    It also has to be clearly sharper than the plain enlargement (`HELPS`).
+    A plate that fails any of these has no enlarged picture:
+    of the 52 plates 16 have one,
+    and the look alone kept 33 out,
+    most of them for the grain of a print drawn as hatching,
+    which the numbers cannot see.
+    A plate whose scan is under a licence that asks for credit is never enlarged, and the import refuses a record that says it was: its credit says that the picture was cut and nothing else.
+    `cut-plate.py --check` holds an enlarged picture without the network:
+    by its SHA-256,
+    by its outline and by the two numbers measured again;
+    the import and the data test hold it by its SHA-256 and by the numbers its record gives.
+    **The weights and the network's code are not in the repository**,
+    and nothing downloads them;
+    the script reads the weights as numbers only (`weights_only=True`) and is run where it can reach no network (the README has the command).
+  - **An enlarged picture says so**:
+    "Upscaled for Wingsearch" is the last line of the credit under the plate,
+    on the screens that are given that picture,
+    and of the plate's row in the list of credits,
+    on every screen.
+    The words of the credit that were there are unchanged.
+    The card, the list's tiles and the daily puzzle show the card's picture, which is the scan's pixels, and say nothing new.
 - **A licence that asks for credit.**
   The site owner allowed plates under CC BY and CC BY-SA on 4 December 2026,
   on three conditions:
@@ -4051,7 +4213,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The plates are excluded from the service worker's asset group:
   listed there they add a hash line each to `ngsw.json`,
   which every visitor's worker downloads (272 kB against 208 kB, measured when the pack had 414 plates).
-  They are a `freshness` data group instead, cached as they are seen (up to 800 entries, 180 days) and served from that cache when the network has not answered within 4 s.
+  They are a `freshness` data group instead, cached as they are seen (up to 1000 entries, 180 days) and served from that cache when the network has not answered within 4 s.
+  The larger pictures are in the same folder and so in the same group: no list of the worker names one, no page preloads one, and the group has room for both files of every plate.
   The file of boxes is a file of the lazy group, like the file of credits: one line of `ngsw.json`, fetched for nobody ahead of time and kept once a visit has asked for it (`test/plate-boxes.test.mjs`).
 - **The strings** are in `scripts/plates/strings.json`.
   `scripts/plates/add-strings.py` adds the missing ones to the template's `Other` sheet,
@@ -4080,6 +4243,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Lithuanian and Turkish show them in English.
   The three strings about a licence (the credit's line, the sentence about the same licence and the list's third paragraph) came later and without translations:
   every language shows them in English until its translators have them.
+  "Upscaled for Wingsearch" is a row of the sheets like the others and is translated in no language yet.
   Names of artists, works, libraries, sources and licences are not translated.
   A string that is reworded leaves the workbooks only by taking them as `master` has them and running the script again,
   which is how the pack's note and the last paragraph of the credits list were changed.
@@ -4097,7 +4261,7 @@ and write nothing in the tree:
 `extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index,
 `species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request,
 `docs-lines.test.mjs` runs `docs/sentence-lines.mjs` on this file and `e2e/README.md`,
-`plates.test.mjs` runs `plates/import-plates.py`,
+`plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
 plain Python with no package to install,
 on the committed record and on changed copies in a temp folder,
 and `plate-boxes.test.mjs` runs `plates/plate-boxes.mjs`,

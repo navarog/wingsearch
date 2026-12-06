@@ -796,6 +796,10 @@ and the bird's own box must be the same within a twentieth of a pixel;
 on the page of an upscaled plate the one difference is the credit's line "Upscaled for Wingsearch" and what stands under it in the credit.
 Both are read on one screen, because two screens with different device pixels also differ by where a browser puts a symbol of the card on its pixels.
 With the larger picture held back, nothing in the page may move when it arrives.
+With the request for the larger picture refused,
+as on a visit without a connection,
+the plate has to be drawn from the card's picture,
+with the bird where it stands with the larger one and no word of an upscaler.
 With three device pixels to a CSS pixel the list,
 the card on its page,
 the pack's note,
