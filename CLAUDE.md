@@ -4080,11 +4080,11 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
-485 public-domain plates from old bird books (449 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+486 public-domain plates from old bird books (450 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 14.8 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 485 of the 747 bird and hummingbird cards (64.9%).
-408 are files of Wikimedia Commons and 77 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+a plate for 486 of the 747 bird and hummingbird cards (65.1%).
+408 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 24 plates have a record and are held back ("A plate can be held back" below).
 Chosen,
@@ -4134,7 +4134,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `assets/data/plates.json` (157 kB, 14 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (40 of the 485 show no work,
+  artist · work · year (40 of the 486 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -4164,7 +4164,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 261 of the 485),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 262 of the 486),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -4322,7 +4322,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   as the plates of the first import with such words are.
   `check-fetched.py` now counts the versions in the file history of every fetched file page against the record's `pageSays.versions`,
   and the test fails on a plate found by the bird's name whose file has more than one version and that is not held back with the words of the current version's entry.
-  `scripts/plates/decisions.json` is the hand review of those plates (51 left out for good,
+  `scripts/plates/decisions.json` is the hand review of those plates (57 left out for good,
+  six of them files that were found later and stand on no ground,
   each with its reason;
   corrected credits;
   who each scan's Artist field names and where each year of death was read),
@@ -4355,11 +4356,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is what ties the plate to the card.
   `check-fetched.py` finds the first two in the fetched files; the third was read on the fetched picture when the record was written, and no script reads it, which the script says with a count.
   **An old book prints old names.**
-  Where the words a plate prints hold neither the card's English name nor its scientific name (45 of the plates from books that have a record),
+  Where the words a plate prints hold neither the card's English name nor its scientific name (46 of the plates from books that have a record),
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
-  for 26 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume, and a second book for seven cards).
-  The seven are cards 305 and 466 and the five whose plate the British Museum's *Catalogue of the Birds* enters by book, volume and plate number (55, 70, 98, 119 and 316).
-  Three of the five stand there under the card's scientific name.
+  for 27 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume, and a second book for eight cards).
+  The eight are cards 305 and 466 and the six whose plate the British Museum's *Catalogue of the Birds* enters by book, volume and plate number (55, 70, 98, 119, 316 and 673).
+  Three of the six stand there under the card's scientific name.
+  The Savanna Hawk's (673), which Temminck's book heads *Falco rutilans*, stands in an account whose list of names has the card's *Buteogallus meridionalis*.
   The Bullfinch's (55) stands under *Pyrrhula europaea*, which is read as the western race of the card's *Pyrrhula pyrrhula*: that tie is a reading, and its line says what it rests on.
   The line of card 316 says that the last step of its tie rests on Wikispecies, whose page is not among the fetched files.
   `test/plates.test.mjs` fails on such a plate without a line and on a line that says a name is quoted where none is; that the old name is the card's bird is still a judgement, written down there.
@@ -4386,7 +4388,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   someone in print by 1849 was 16 or older then and nobody is known to have lived past 122,
   so the artist died by 1955,
   more than 70 years ago (the numbers are `PRINTED_BY` and `PAINTER_DEAD_BY` in the import, and the credit prints the two years).
-  It asks for one year that was read, not a span and not "c."; six plates have it.
+  It asks for one year that was read, not a span and not "c."; seven plates have it.
   (For the two from Spix's *Avium species novae* the record of the volume names an illustrator with his dates,
   "Schmidt, Matthias, 1749-1823",
   and the title page an engraver "M. Schmid";
