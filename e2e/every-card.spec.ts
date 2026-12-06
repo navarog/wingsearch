@@ -247,6 +247,8 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false, say: Sa
   // And nothing in it stands under no picture: a heading, a credit, a note. The pictures are the
   // ones the build has of this bird, each drawn, so a credit stands under something a reader sees;
   // a bird the build has no picture of gets the sentence, and after it the way to send one.
+  // The rule is handed the part's element, and so reads what the part draws beside the section
+  // of its lines as well.
   const rule = (window as unknown as { partFaults: (part: Element, rule: object) => string[] }).partFaults
   for (const part of paper.querySelectorAll(':scope > app-fan-art')) {
     for (const fault of rule(part, fanArtRule)) found.push(`in the fan art, ${fault}`)

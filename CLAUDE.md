@@ -3561,6 +3561,17 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   because a credit written into the note,
   or in the place of its words,
   is a credit under no picture all the same.
+  **The part is everything its element draws,
+  and its lines are in one section of it**:
+  the rule is handed the part's element,
+  `app-fan-art`,
+  and names what stands in it beside that section too,
+  before it,
+  after it or around it:
+  an element that says anything,
+  words written straight into the part,
+  and a second section.
+  While it read the section alone, a credit written into the part's template after the section passed on every card.
   The tests hand the rule the words (in the browser test of every card, in the language of the page), and the pages written at build time are held to the same lines letter for letter, the note once.
   The app does not use it.
   `fan-art.spec.ts` draws the part of every bird and hummingbird card and reads it with the rule,

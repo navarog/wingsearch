@@ -365,7 +365,8 @@ and each must say its own words and hold nothing else (in the other languages, t
 a credit that is written into one of them,
 or in the place of its words,
 fails too.
-One test plants such a credit in a copy of two pages' parts, beside the lines and inside them, and requires the rule to name each.
+The rule reads the whole part, the `app-fan-art` element, and not only the section its lines are in: a credit or a small heading that the part draws before that section or after it fails as well.
+One test plants such a credit in a copy of two pages' parts, beside the lines, inside them, after their section and, with a small heading, before it, and requires the rule to name each.
 The line about the beak of a Fan Art Pack card must be on the page of exactly the birds whose pack card has a beak that counts another way,
 which the test reads from the card data's two codes,
 under the fold's line and in sight,
