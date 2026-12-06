@@ -22,7 +22,9 @@ take-in.py wrote and nothing else, and says of every bird's page:
                 nothing but the coast and the rings round small areas can get a stroke; a place that rests on
                 Wikipedia is marked so;
   the markup    what the site puts into its page holds no script, no handler, no link but to the listed hosts, no
-                file of its own, and no element or attribute but those the pages are made of;
+                file of its own, and no element or attribute but those the pages are made of; a map's own style
+                sheet has no rule that begins anywhere but at a map, and sets nothing but a fill, a stroke and
+                the map's place;
   the order     the parts stand in the one order, and the bird is a card of the site.
 
 Then it runs the build's own tests that need no pinned source: of the map's rule, of the page's maps (on the pages
@@ -30,7 +32,9 @@ put together from the repository's pieces) and of the base's borders.
 
 What it cannot see is said in the repository's guide: whether a line is true to Wikipedia's sentence (the sentences
 are not in a repository), and the key of a reading, which holds the grounds. Those are checked where the pinned
-sources are, by with-sources.py.
+sources are, by with-sources.py. And the hashes it holds the files and the pages to are a file of the repository
+(taken-in.json): a change that also puts them right is not seen here. A change of that file that no take-in made is
+for the reader of the change to refuse, or to run with-sources.py on.
 
 Standard library only.
 """
@@ -67,6 +71,14 @@ ATTRIBUTES = {'alt', 'aria-hidden', 'aria-label', 'aria-labelledby', 'class', 'c
               'popovertarget', 'popovertargetaction', 'r', 'rel', 'role', 'style', 'target', 'type', 'viewbox', 'width', 'x', 'xmlns'}
 STYLE_OF_AN_ELEMENT = re.compile(r'(?:(?:left|width):[\d.]+%|opacity:[\d.]+|white-space:normal|padding:[\d.]+px [\d.]+(?:px)?)'
                                  r'(?:;(?:(?:left|width):[\d.]+%|opacity:[\d.]+|white-space:normal|padding:[\d.]+px [\d.]+(?:px)?))*;?')
+# The map's own style sheet. A style in a drawing holds for the whole page, so it is read for what it may hold: each
+# rule begins at a map (the map's class, the group of its lands, the id of a bird's own lands) and goes down from
+# there, and sets nothing but how a land or a mark is filled and stroked and how the map lies in its place.
+NEVER_IN_A_STYLE = r'[<@\\]|url|expression|import|behavior|binding'
+MAP_SELECTOR = re.compile(r'(?:\.rangemap|\.rm-b|#map-[a-z0-9-]+-b)(?![A-Za-z0-9_-])(?:[ .#:A-Za-z0-9_-]|\([ .#:,A-Za-z0-9_-]*\))*')
+MAP_PROPERTIES = {'background', 'display', 'fill', 'height', 'shape-rendering', 'stroke', 'stroke-linejoin', 'stroke-width', 'vector-effect', 'width'}
+MAP_VALUE = re.compile(r'[A-Za-z0-9_ .,#%()-]+')
+A_RULE = re.compile(r'([^{}]*)\{([^{}]*)\}')
 NEVER_IN_MARKUP = (r'<\s*script', r'javascript\s*:', r'vbscript\s*:', r'data\s*:', r'<\s*(?:iframe|object|embed|link|meta|base|form|input|'
                    r'textarea|foreignobject|math|template|frame|audio|video|source|animate|set)\b', r'@import', r'expression\s*\(', r'url\s*\(',
                    r'<\?', r'<!\[', r'<!doctype')
@@ -166,6 +178,24 @@ class Markup(HTMLParser):
 HOSTS = set()
 
 
+def map_style_problems(css):
+    """What is wrong with a map's own style sheet, as the app's gate reads it (bird-side-markup.ts)."""
+    never = re.search(NEVER_IN_A_STYLE, css, re.I)
+    if never:
+        return ['the map’s style holds more than rules of fill and stroke: %s' % never.group(0)]
+    bad = []
+    for selector, declarations in A_RULE.findall(css):
+        if not MAP_SELECTOR.fullmatch(selector.strip()):
+            bad.append('a rule of the map’s style that does not begin at a map: %s' % selector.strip()[:60])
+        for declaration in filter(None, (d.strip() for d in declarations.split(';'))):
+            name, colon, value = declaration.partition(':')
+            if not (colon and name.strip() in MAP_PROPERTIES and MAP_VALUE.fullmatch(value.strip())):
+                bad.append('a rule of the map’s style that sets more than a fill, a stroke or the map’s place: %s' % declaration[:60])
+    if A_RULE.sub('', css).strip():
+        bad.append('the map’s style holds something outside its rules')
+    return bad
+
+
 def markup_problems(part, boxes):
     """What is wrong with the markup the site puts into its page. No word of it is judged here, only what it can do."""
     both = part + boxes
@@ -187,8 +217,7 @@ def markup_problems(part, boxes):
     for fragment in sorted({f for f in reader.fragments if f[1:] not in ids}):
         bad.append('a link inside the page goes to %s, which is not there' % fragment)
     for style in reader.styles:
-        if re.search(r'[<@\\]|url|expression|import|behavior|binding', style, re.I):
-            bad.append('the map’s style holds more than rules of fill and stroke: %s' % re.search(r'[<@\\]|url|expression|import|behavior|binding', style, re.I).group(0))
+        bad += map_style_problems(style)
     return bad
 
 
@@ -620,7 +649,11 @@ def pages_in(folder, repo=None):
 
 # The build's own tests that need no pinned source. One test of the borders reads Natural Earth's layer of disputed
 # areas (NATURAL_EARTH_DIR); without the layer it is left out here and said so, and with-sources.py runs it.
+# A test that skips itself is named with its reason, so that "3 skipped" is not left for a reader to work out.
 NEEDS_THE_LAYERS = 'test_the_list_names_every_piece_of_the_1_50m_layer'
+# The tests of the pages' maps that draw a page in a browser are not run here: the check starts none.
+NO_BROWSER_HERE = ('PAGE_MAPS_NO_BROWSER is set', 'needs a browser, which this check does not start; the site’s browser tests take a picture of every map '
+                   'as it stands in the site’s page and hand it to the same measure (scripts/bird-side/site-maps.py, e2e/bird-side.spec.ts)')
 RUNNER = r'''
 import os, sys, unittest
 tools, name, leave = sys.argv[1], sys.argv[2], [n for n in sys.argv[3:] if n]
@@ -635,6 +668,8 @@ def flat(suite):
 suite = unittest.TestSuite(t for t in flat(unittest.defaultTestLoader.loadTestsFromModule(module)) if t._testMethodName not in leave)
 result = unittest.TextTestRunner(verbosity=0, stream=sys.stdout).run(suite)
 print('RAN %d SKIPPED %d' % (result.testsRun, len(result.skipped)))
+for test, why in result.skipped:
+    print('SKIPPED %s: %s' % (getattr(test, '_testMethodName', None) or str(test), ' '.join(str(why).split())))
 sys.exit(0 if result.wasSuccessful() else 1)
 '''
 
@@ -654,6 +689,8 @@ def build_tests():
             ran = re.search(r'RAN (\d+) SKIPPED (\d+)', done.stdout)
             said.append('  build/tools/%s.py (%s): %s%s' % (name, what, ('%s tests, %s skipped' % ran.groups()) if ran else 'did not run',
                                                            '' if done.returncode == 0 else ' — FAILED'))
+            for test, why in re.findall(r'^SKIPPED ([^:\n]+): (.*)$', done.stdout, re.M):
+                said.append('    skipped: %s (%s)' % (test, NO_BROWSER_HERE[1] if why == NO_BROWSER_HERE[0] else why))
             if leave:
                 said.append('    left out: %s, which reads Natural Earth’s layers (NATURAL_EARTH_DIR); scripts/bird-side/with-sources.py runs it' % leave)
             if done.returncode != 0:

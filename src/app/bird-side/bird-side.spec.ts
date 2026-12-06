@@ -4,7 +4,7 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { Observable, Subject, of } from 'rxjs'
 import { BirdSideComponent } from './bird-side.component'
-import { ATTRIBUTES, ELEMENTS, readBase, readPart } from './bird-side-markup'
+import { ATTRIBUTES, ELEMENTS, MAP_PROPERTIES, readBase, readPart } from './bird-side-markup'
 import { BIRD_SIDES, BirdSide, BirdSideService, MAP_BASE, PART_SHEET_LOADER } from './bird-side.service'
 import { TranslatePipe } from '../translate.pipe'
 import Index from '../../assets/data/bird-side/index.json'
@@ -180,6 +180,14 @@ describe('the markup of a part', () => {
     ['a style sheet outside the map', '<style>body{display:none}</style>', /a <style> that is not the map’s own/],
     ['a map’s style that fetches a file', '<svg><style>.x{fill:url(https://example.org/x.svg#a)}</style></svg>', /the map’s style holds more/],
     ['a map’s style that brings in another sheet', '<svg><style>@import "x.css";</style></svg>', /the map’s style holds more/],
+    // A style in a drawing holds for the whole page: it is read for what it may hold.
+    ['a map’s style with a rule for the page around the part', '<svg><style>body{display:none}</style></svg>', /does not begin at a map: body/],
+    ['a map’s style with a rule for the page’s bar beside one for the map', '<svg><style>.rangemap .mk,.page-bar{fill:none}</style></svg>',
+      /does not begin at a map/],
+    ['a map’s style that reaches what stands after the map', '<svg><style>.rangemap ~ *{display:none}</style></svg>', /does not begin at a map/],
+    ['a map’s style that lays the map over the page', '<svg><style>.rangemap{position:fixed}</style></svg>', /sets more than a fill/],
+    ['a map’s style that sets a colour of the page', '<svg><style>.rangemap{--paper:#000}</style></svg>', /sets more than a fill/],
+    ['a map’s style with words outside its rules', '<svg><style>.rangemap{fill:none} body</style></svg>', /something outside its rules/],
     ['a style that lays an element over the page', '<p style="position:fixed;inset:0">x</p>', /a style on an element/],
     ['a style that fetches a file', '<p style="background:url(https://example.org/x.png)">x</p>', /a style on an element/],
     ['a drawing that fetches a file', '<svg><use href="https://example.org/x.svg#a"/></svg>', /neither a place/],
@@ -206,6 +214,16 @@ describe('the markup of a part', () => {
     expect(refused(inPart(all))).not.toBeNull()
     await new Promise(done => setTimeout(done, 50))
     expect((window as { birdSideRan?: boolean }).birdSideRan).toBeUndefined()
+  })
+
+  it('lets a map’s style in when every rule begins at a map and sets a fill, a stroke or the map’s place', () => {
+    const rules = '.rangemap{display:block;width:100%;height:auto;background:var(--map-sea,#f5f6f1)}'
+      + '.rm-b .coast path{fill:var(--map-land,#e4dfd2);stroke:var(--map-line,#c7c1b3);stroke-width:.7px;vector-effect:non-scaling-stroke}'
+      + '.rm-b :is(.land,.over) path{fill:none;shape-rendering:crispEdges}.rangemap .mk.all-year{stroke:var(--map-allyear)}'
+      + '#map-made-up-b :is(#a-AAA,#a-US-CA,#a-su-NLY){fill:var(--map-lives)}'
+    expect(refused(inPart(`<svg><style>${rules}</style></svg>`))).toBeNull()
+    // And the rule is not an empty one: what a map may set is a short list that holds nothing of a page's layout.
+    expect([...MAP_PROPERTIES].filter(name => /position|inset|top|left|content|font|visibility|opacity|transform|z-index|^--/.test(name))).toEqual([])
   })
 
   it('is held to lists that name no handler and nothing that runs or fetches', () => {

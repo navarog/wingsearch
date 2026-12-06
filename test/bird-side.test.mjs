@@ -9,6 +9,8 @@
 //   scripts/bird-side/test_check.py  the same check on faults planted in memory, one after the other:
 //                                    a planted fault that the check does not name fails here, so the
 //                                    check cannot quietly stop looking
+//   scripts/bird-side/test_take_in.py  the way in itself, on a hand-over made from the repository's
+//                                    own pages in a folder of temporary files, and on changed copies
 //
 // What needs the pinned sources is test/bird-side-sources.test.mjs, which is skipped without them.
 // Both scripts are plain Python, with no package to install, and make no request.
@@ -40,6 +42,15 @@ test('the bird pages hold to their record', needsPython, () => {
   // One test of the borders reads Natural Earth's layers, which are not in the repository. It is the
   // only one left out, and the output says so.
   assert.equal((done.stdout.match(/left out: /g) ?? []).length, process.env.NATURAL_EARTH_DIR ? 0 : 1)
+  // A test that skips itself is named, each with its reason: "3 skipped" alone leaves a reader to work
+  // out which. The ones that draw a page in a browser say who runs their measure instead.
+  const skipped = [...done.stdout.matchAll(/: [1-9]\d* tests, (\d+) skipped$/gm)].reduce((sum, [, count]) => sum + Number(count), 0)
+  const named = [...done.stdout.matchAll(/^ {4}skipped: (\w+) \((.+)\)$/gm)]
+  assert.equal(named.length, skipped, done.stdout)
+  const inABrowser = named.filter(([, , why]) => /needs a browser/.test(why))
+  assert.equal(inABrowser.length, 3)
+  for (const [, name, why] of inABrowser)
+    assert.match(why, /scripts\/bird-side\/site-maps\.py, e2e\/bird-side\.spec\.ts/, name)
 })
 
 test('every planted fault is named by the check', needsPython, () => {
@@ -68,10 +79,32 @@ test('every planted fault is named by the check', needsPython, () => {
     'a script': /markup: a script/,
     'a handler': /markup: a handler on a button \(onclick\)/,
     'a link that runs a script': /markup: a link that runs a script \(javascript:\)/,
+    'a map’s style that restyles the page around the part': /markup: a rule for the page’s own bar in a map’s style/,
   }
   for (const [kind, line] of Object.entries(kinds))
     assert.ok(found.some(f => line.test(f)), `no planted fault was found for: ${kind}`)
   assert.match(done.stdout, new RegExp(`^test_check: ${found.length} faults planted, ${found.length} found$`, 'm'))
+  // A fault that changes one statement, one text or one file is found only by a finding that names that
+  // place: most faults are of that kind, and the test tried its own measure, a fault at one statement
+  // asked for at another.
+  const [, placed] = done.stdout.match(/^test_check: (\d+) of them are known by their place too/m)
+  assert.ok(Number(placed) >= 35 && Number(placed) <= found.length, placed)
+  assert.match(done.stdout, /^test_check: a finding of the right kind at another place does not count \(tried: .+ at the statement \S+, asked for at \S+\)$/m)
+})
+
+// take-in.py is the one way a page comes into the repository, and it is run by hand, on a hand-over
+// that is never in a repository. So that a change to it, or to the pieces it cuts a page into, is not
+// first noticed on the day a newer hand-over comes, the test makes a hand-over of the repository's
+// own pages in a folder of temporary files and runs the tool on it with `--check`, which writes nothing.
+test('the way in takes a hand-over of the repository’s own pages as it is, and says what a changed one changes', needsPython, () => {
+  const done = run('test_take_in.py')
+  assert.equal(done.status, 0, done.stdout + done.stderr)
+  assert.doesNotMatch(done.stdout, /^NOT SO/m)
+  const cases = done.stdout.split('\n').filter(line => line.startsWith('ok '))
+  for (const kind of [/as the repository gives it out: nothing to change/, /a word of a statement changed on a page and in the record/,
+    /a page changed in its markup alone/, /a bird less/, /a file that is on neither list/, /a book’s text layer/, /a page that the record does not name/])
+    assert.ok(cases.some(line => kind.test(line)), `no case of: ${kind}`)
+  assert.match(done.stdout, new RegExp(`^test_take_in: ${cases.length} cases, ${cases.length} as they should be$`, 'm'))
 })
 
 // Nothing of a pinned source is in the repository: not an article of Wikipedia, not an item of
@@ -152,6 +185,17 @@ test('the app lets in the markup the check lets in: the two lists are one', () =
   // The style an element may carry, as one pattern: the app's string is the check's, written twice there.
   const style = app.match(/const A_STYLE = '([^']+)'/)[1].replaceAll('\\\\', '\\')
   assert.equal(check.split(style).length - 1, 2, 'the style an element may carry is not the one the check allows')
+  // A map's own style sheet, which holds for the whole page: where a rule may begin, what it may set and
+  // to what. The app's three are the check's.
+  assert.deepEqual(listOfApp('MAP_PROPERTIES'), listOfCheck('MAP_PROPERTIES'))
+  assert.ok(listOfApp('MAP_PROPERTIES').length >= 8)
+  assert.deepEqual(listOfApp('MAP_PROPERTIES').filter(name => /position|inset|^top$|^left$|content|font|visibility|opacity|transform|z-index|^--/.test(name)), [])
+  for (const [inApp, inCheck] of [['A_MAP_SELECTOR', 'MAP_SELECTOR'], ['A_MAP_VALUE', 'MAP_VALUE']]) {
+    const pattern = app.match(new RegExp(`const ${inApp} = '([^']+)'`))[1].replaceAll('\\\\', '\\')
+    assert.ok(check.includes(`${inCheck} = re.compile(r'${pattern}')`), `${inApp} is not the check’s ${inCheck}`)
+  }
+  const never = app.match(/const NEVER_IN_A_STYLE = \/(.+)\/i$/m)[1]
+  assert.ok(check.includes(`NEVER_IN_A_STYLE = r'${never}'`), 'what a map’s style may never hold is not what the check refuses')
   // And the app does not hand the markup to Angular as HTML, nor switch its guard off for it.
   // (Read without its comments, which say why.)
   for (const file of files('src/app/bird-side').filter(name => name.endsWith('.ts') && !name.endsWith('.spec.ts'))) {

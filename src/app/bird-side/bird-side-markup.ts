@@ -14,8 +14,15 @@
  * whole part is refused: a page without the part is a page as it always was, and a part with a
  * piece taken out would no longer be the part that was read and passed.
  *
- * The lists are the check's (`TAGS`, `ATTRIBUTES`, `STYLE_OF_AN_ELEMENT` in `scripts/bird-side/check.py`);
- * `test/bird-side.test.mjs` holds the two to each other.
+ * The lists are the check's (`TAGS`, `ATTRIBUTES`, `STYLE_OF_AN_ELEMENT`, `MAP_SELECTOR`, `MAP_PROPERTIES` and
+ * `MAP_VALUE` in `scripts/bird-side/check.py`); `test/bird-side.test.mjs` holds the two to each other.
+ *
+ * One element of a part is a style sheet: a map's own `<style>`, which says how each land of this bird's
+ * map is filled. A style sheet in a drawing holds for the whole page and not for the drawing alone, so
+ * what it must not hold is not enough of a rule: one that neither fetched nor ran anything could still
+ * restyle the page around the part. It is read for what it may hold. Each of its rules begins at a map
+ * (the map's class, the group of its lands, the id of a bird's own lands) and goes down from there, and
+ * sets nothing but how a land or a mark is filled and stroked and how the map lies in its place.
  */
 
 /** The elements a part is made of. */
@@ -36,6 +43,17 @@ const A_STYLE = '(?:(?:left|width):[\\d.]+%|opacity:[\\d.]+|white-space:normal|p
 const STYLE_OF_AN_ELEMENT = new RegExp(`^${A_STYLE}(?:;${A_STYLE})*;?$`)
 // What the map's own style may not hold: anything that fetches a file or reaches outside its rules.
 const NEVER_IN_A_STYLE = /[<@\\]|url|expression|import|behavior|binding/i
+// What it may hold. A rule begins at a map and goes down from there: no comma outside a bracket, which
+// would begin a second selector anywhere on the page, and no sign that reaches a neighbour or a parent.
+const A_MAP_SELECTOR = '(?:\\.rangemap|\\.rm-b|#map-[a-z0-9-]+-b)(?![A-Za-z0-9_-])(?:[ .#:A-Za-z0-9_-]|\\([ .#:,A-Za-z0-9_-]*\\))*'
+const MAP_SELECTOR = new RegExp(`^${A_MAP_SELECTOR}$`)
+/** What a rule of a map's style may set: a fill, a stroke, and how the map lies in its place. */
+export const MAP_PROPERTIES = new Set([
+  'background', 'display', 'fill', 'height', 'shape-rendering', 'stroke', 'stroke-linejoin', 'stroke-width', 'vector-effect', 'width',
+])
+const A_MAP_VALUE = '[A-Za-z0-9_ .,#%()-]+'
+const MAP_VALUE = new RegExp(`^${A_MAP_VALUE}$`)
+const A_RULE = /([^{}]*)\{([^{}]*)\}/g
 const OWN_MAP = /^#map-[a-z0-9-]+-b$/
 // The map base: lands and their coast, and nothing else.
 const BASE_ELEMENTS = new Set(['g', 'path'])
@@ -44,6 +62,25 @@ const BASE_ATTRIBUTES = new Set(['class', 'd', 'id', 'transform'])
 export const BASE_FROM = 'base'
 export const BASE_TO = '/base'
 
+/** What is wrong with a map's own style, or nothing. */
+function styleFault(css: string): string | null {
+  if (NEVER_IN_A_STYLE.test(css))
+    return 'the map’s style holds more than rules of fill and stroke'
+  for (const [, selector, declarations] of css.matchAll(A_RULE)) {
+    if (!MAP_SELECTOR.test(selector.trim()))
+      return `a rule of the map’s style that does not begin at a map: ${selector.trim().slice(0, 60)}`
+    for (const declaration of declarations.split(';').map(one => one.trim()).filter(one => one)) {
+      const colon = declaration.indexOf(':')
+      const [property, value] = [declaration.slice(0, colon).trim(), declaration.slice(colon + 1).trim()]
+      if (colon < 1 || !MAP_PROPERTIES.has(property) || !MAP_VALUE.test(value))
+        return `a rule of the map’s style that sets more than a fill, a stroke or the map’s place: ${declaration.slice(0, 60)}`
+    }
+  }
+  if (css.replace(A_RULE, '').trim())
+    return 'the map’s style holds something outside its rules'
+  return null
+}
+
 /** What is wrong with one element, or nothing. */
 function fault(element: Element): string | null {
   const name = element.localName
@@ -51,8 +88,11 @@ function fault(element: Element): string | null {
     return `an element the pages are not made of: <${name}>`
   if (name === 'style' && element.parentElement?.localName !== 'svg')
     return 'a <style> that is not the map’s own'
-  if (name === 'style' && NEVER_IN_A_STYLE.test(element.textContent ?? ''))
-    return 'the map’s style holds more than rules of fill and stroke'
+  if (name === 'style') {
+    const wrong = styleFault(element.textContent ?? '')
+    if (wrong)
+      return wrong
+  }
   if (name === 'img' && (element.hasAttribute('src') || element.hasAttribute('srcset')))
     return 'a picture with an address of its own'
   for (const attribute of Array.from(element.attributes)) {

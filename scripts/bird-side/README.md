@@ -59,7 +59,8 @@ stops it before it writes anything: somebody has to say which it is (`TAKE` and 
 | `take-in.py`, `pieces.py` | the way in, and how a page is cut into its pieces and put together again |
 | `taken-in.json` | every file the way in wrote, with its SHA-256, and the SHA-256 of every page as handed over |
 | `check.py` | holds the repository's pages to their record, with no source at hand (its head says what) |
-| `test_check.py` | plants faults in memory, one after the other, and fails when the check does not name one |
+| `test_check.py` | plants faults in memory, one after the other, and fails when the check does not name one, at its place where it has one |
+| `test_take_in.py` | makes a hand-over of the repository's own pages in a folder of temporary files and holds the way in to it and to changed copies |
 | `with-sources.py` | the checks that need the pinned sources; run by hand where they are (below) |
 | `site-maps.py` | the build's measure of a map's pixels, on pictures the site's browser test takes of the site's own page |
 | `add-labels.py` | adds the fixed words of the pages to the translation workbooks and makes the language files again |
@@ -85,8 +86,9 @@ sheet (`part.css`) and the lands of the map (`map-base.svg`, one file for every 
 |---|---|---|
 | `check.py`: the files, the page from its pieces, the texts against the record, the readings, the sources' marks, the map's drawing and strokes, the markup, the order | `npm run test:data`, in the workflow | `python3` |
 | the build's own `test_map.py`, `test_page_maps.py`, `test_borders.py` (but for its one test that reads Natural Earth's layers) | inside `check.py` | `python3` |
-| `test_check.py`: every planted fault is named | `npm run test:data`, in the workflow | `python3` |
-| `test/bird-side.test.mjs`: the two above, and the site's frame (the app's lists are the check's, the break points, the fonts, the fixed words, the service worker's lists) | `npm run test:data`, in the workflow | |
+| `test_check.py`: every planted fault is named, by a finding of its kind that names its statement, its text or its file where it changes one | `npm run test:data`, in the workflow | `python3` |
+| `test_take_in.py`: the way in takes the repository's own pages as they are, names what a changed hand-over changes and refuses what it must | `npm run test:data`, in the workflow | `python3` |
+| `test/bird-side.test.mjs`: the three above, and the site's frame (the app's lists are the check's, a map's style among them, the break points, the fonts, the fixed words, the service worker's lists) | `npm run test:data`, in the workflow | |
 | `tools/card-pages/bird-side.test.mjs`: the build serves the repository's files and fetches none ahead of time | `npm run test:pages`, in the workflow | a build |
 | `e2e/bird-side.spec.ts`: the part as a browser draws it, against the record and against the handed-over page; `site-maps.py` on pictures of every bird's map | `npm run test:e2e`, in the workflow | a build, `python3` |
 | `with-sources.py`: the generator makes the same files from the pinned sources; the build's checker reads every line against the sentence it rests on; nothing of Wikipedia's whole in what is about to be committed (`--scrub <git ref>`); the build's planted faults (`--red`) | by hand, and in `npm run test:data` where `BIRD_SIDE_SOURCES` is set | the pinned sources |
@@ -100,6 +102,14 @@ BIRD_SIDE_SOURCES=<folder> NATURAL_EARTH_DIR=<folder> python3 -I scripts/bird-si
 `BIRD_SIDE_SOURCES` is the hand-over's `build/sources`. Without it the workflow cannot see whether a
 line is true to Wikipedia's sentence (the sentence is not here) or the key of a second reading (it
 holds the grounds); it holds every line to the SHA-256 of the page that was passed where those are.
+
+**Those hashes are in `taken-in.json`, a file of this repository.** They hold a page against every
+change that leaves that file alone. A change that rewords a statement in the bird's file, in its line
+of the record, in the build's spec and in the `line` of its second reading, and puts the hashes right,
+passes `check.py`. So a pull request that changes `taken-in.json` or a file it lists, and is no take-in
+of a hand-over, is for its reader to refuse, or to run `with-sources.py` on where the pinned sources
+are: the generator then makes other files than the repository has, and the build's checker reads the
+reading's key.
 
 ## The map
 
