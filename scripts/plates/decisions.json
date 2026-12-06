@@ -12,7 +12,8 @@
     "Wikimedia Commons metadata the survey had cached for the file. Each entry says why.",
     "On 4 Dec 2026 every file page was fetched again and every record was brought up to its page: what a record",
     "shows is quoted from a fetched page in the record itself ('read'), and the pages are listed in fetched.tsv.",
-    "Nothing here is applied by retouching a picture: a plate is either shipped as the survey cut it, or left out."
+    "Nothing in this file is applied by retouching a picture: a plate is shipped or left out. A plate that was edited for",
+    "the site after the cut is named as such in its record ('edit' in records.json), not here."
   ],
 
   "drop": {
@@ -190,7 +191,6 @@
   },
 
   "credit": {
-    "4":   { "bird": "American Bittern", "year": "1828–1836", "why": "The Commons date field is a sentence: drawn between 1821 and 1833, engraved by Lizars and Havell between 1828 and 1836. The survey printed the span of every edition of the book." },
     "30":  { "bird": "Black Skimmer", "artist": "Cornelius Nozeman, Christiaan Andreas Sepp and others", "work": "Nederlandsche Vogelen", "why": "The survey's 'and … and others' reads badly, and the book's name already carries its two authors." },
     "40":  { "bird": "Black-Tailed Godwit", "artist": "Cornelius Nozeman, Christiaan Andreas Sepp and others", "work": "Nederlandsche Vogelen", "why": "As 30." },
     "221": { "bird": "Short-Toed Treecreeper", "artist": "Cornelius Nozeman, Christiaan Andreas Sepp and others", "work": "Nederlandsche Vogelen", "why": "As 30." },

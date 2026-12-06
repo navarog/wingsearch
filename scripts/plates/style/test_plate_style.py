@@ -944,6 +944,42 @@ class Pack(unittest.TestCase):
         self.assertEqual(self.check().returncode, 0)
         self.assertEqual(record["picture"], edit["picture"])
 
+        # One line of the pack's held list takes a plate's picture out of the pack; its record keeps
+        # the edit, and the picture is still made again from it.
+        decisions = self.records.with_name("decisions.json")
+        decisions.write_text(json.dumps({"held": {"about": "the plates that are held back", "7": {"why": "for this test"}}}))
+        self.assertIn("7 Test Bird: the plate is held back, and the pack has a picture of it", self.check().stderr)
+        (self.pack / "7.webp").unlink()
+        away = self.check()
+        self.assertEqual(away.returncode, 0, away.stderr)
+        self.assertIn("is the pack's file (1 held back, with no file there)", away.stdout)
+        self.change(lambda edit: edit["ops"][0].update(width=30))
+        self.assertIn("7 Test Bird: the picture made now is not the one the record pins", self.check().stderr)
+        self.records.write_text(good)
+        decisions.unlink()
+        self.assertIn("the pack's picture is not the edited picture the record pins", self.check().stderr)
+
+    def test_the_import_writes_the_same_words_as_the_tool(self):
+        """The pack's import writes what a credit adds from the operations, by a table of its own:
+        the import reads no file of this folder. The two tables say the same for every set of
+        operations the import takes."""
+        import importlib.util
+        import itertools
+        spec = importlib.util.spec_from_file_location("import_plates", ps.PLATES / "import-plates.py")
+        theirs = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(theirs)
+        self.assertEqual(theirs.EDITED, ps.CREDIT)
+        self.assertEqual(set(theirs.EDIT_OPS), set(ps.OPS) - {"levels"})
+        self.assertEqual(set(theirs.EDIT_OUTCOMES), set(ps.EDITED))
+        kinds = [{"op": "recut"}, {"op": "remove-frame"}, {"op": "remove-background"}, {"op": "fade"},
+                 {"op": "remove-background", "ground": {"box": [0, 0, 1, 1]}}]
+        tried = 0
+        for count in range(1, len(kinds) + 1):
+            for ops in itertools.combinations(kinds, count):
+                self.assertEqual(theirs.EDITED + ", ".join(theirs.edited_words(list(ops))), ps.credit_words(list(ops)), ops)
+                tried += 1
+        self.assertEqual(tried, 31)
+
     def refused(self, words, begin=None, **fields):
         self.write(begin or self.record)
         record = self.apply()

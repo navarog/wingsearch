@@ -23,6 +23,9 @@
                         left out, a crack between a bird and its branch) is at one of these.
         With --id the record is the pack's own (records.json, the masks beside this script) and
         the picture after is the pack's file.
+    plate_view.py pair --record R.json --scan <scan> --after <picture> --box x0,y0,x1,y1 --out <folder>
+        <id>-pair-<box>.png   any part of the plate (scan pixels), enlarged the same way: for a
+                        place the closer look does not go to (--id as for verify)
     plate_view.py sheet --rows rows.json --out <folder> --name <name>
         one before/after sheet at card size and one at the page's size (rows.json: a list of
         {"bird", "before", "after", "words", "ops"})
@@ -446,16 +449,24 @@ class Closer:
 
     def tiles(self, place):
         """The four tiles, and how many times its size on a card the result is drawn."""
-        x0, y0, x1, y1 = self.window(place)
-        plain = self.scan.crop((x0, y0, x1, y1)).resize((TILE, TILE), Image.LANCZOS)
-        lined = self.marked.crop((x0, y0, x1, y1)).resize((TILE, TILE), Image.NEAREST)
+        return self.tiles_at(self.window(place))
+
+    def tiles_at(self, window, longest=TILE):
+        """The four tiles of any part of the turned scan, its longer side drawn `longest` px long."""
+        x0, y0 = max(0, int(window[0])), max(0, int(window[1]))
+        x1, y1 = min(self.width, int(window[2])), min(self.height, int(window[3]))
+        if x1 - x0 < 2 or y1 - y0 < 2 or max(x1 - x0, y1 - y0) > 4 * self.side:
+            sys.exit(f"a part of the scan between 2 and {4 * self.side} px a side (the scan is {self.width} by {self.height})")
+        k = longest / max(x1 - x0, y1 - y0)
+        size = (max(1, round((x1 - x0) * k)), max(1, round((y1 - y0) * k)))
+        plain = self.scan.crop((x0, y0, x1, y1)).resize(size, Image.LANCZOS)
+        lined = self.marked.crop((x0, y0, x1, y1)).resize(size, Image.NEAREST)
         draw = ImageDraw.Draw(lined)
-        k = TILE / self.side
         for box in self.boxes:
             draw.rectangle(((box[0] - x0) * k, (box[1] - y0) * k, (box[2] + 1 - x0) * k - 1, (box[3] + 1 - y0) * k - 1), outline=BOX_LINE)
         (cx0, cy0), (cx1, cy1) = self.on_card(x0, y0), self.on_card(x1, y1)
-        enlarged = TILE / max(cx1 - cx0, 1e-6)
-        results = [ground.resize((TILE, TILE), Image.NEAREST if enlarged >= 3 else Image.LANCZOS,
+        enlarged = size[0] / max(cx1 - cx0, 1e-6)
+        results = [ground.resize(size, Image.NEAREST if enlarged >= 3 else Image.LANCZOS,
                                  box=(cx0 + self.room, cy0 + self.room, cx1 + self.room, cy1 + self.room)) for ground in self.grounds]
         return [plain, lined] + results, enlarged
 
@@ -505,6 +516,25 @@ def record_of(args):
     if not args.record:
         sys.exit("--record <work record> or --id <card id>")
     return json.loads(Path(args.record).read_text()), Path(args.record).parent
+
+
+def pair(args):
+    """One part of the plate, enlarged, the scan beside the result: a place the closer look does not go to."""
+    import plate_style
+    record, folder = record_of(args)
+    out = Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+    after_file = args.after or (plate_style.PACK / f"{record['id']}.webp" if args.id else None)
+    if not after_file:
+        sys.exit("--after <picture>")
+    box = [int(v) for v in args.box.split(",")]
+    look = Closer(record, folder, args.scan, rgba(after_file))
+    (plain, lined, on_paper, dark), enlarged = look.tiles_at(box, 2 * TILE)
+    title = f"Scan pixels {box[0]} to {box[2]} across, {box[1]} to {box[3]} down. The result is drawn {enlarged:.1f} times its size on a card."
+    file = out / (f"{record['id']}-pair-" + "-".join(str(v) for v in box) + ".png")
+    stack([labelled([("the scan", plain), ("the scan: masks' outlines, prompt boxes", lined)], title),
+           labelled([("the result, on the card's paper", on_paper), ("the result, on dark", dark)])]).save(file)
+    print(file)
 
 
 def verify(args):
@@ -612,12 +642,18 @@ def main():
     p.add_argument("--record", help="a work record")
     p.add_argument("--id", help="a plate of the pack, by its card id, in the place of --record")
     p.add_argument("--after", help="the picture after; with --id, the pack's file unless this is given")
+    p = sub.add_parser("pair")
+    for name in ("scan", "box", "out"):
+        p.add_argument("--" + name, required=True)
+    p.add_argument("--record", help="a work record")
+    p.add_argument("--id", help="a plate of the pack, by its card id, in the place of --record")
+    p.add_argument("--after", help="the picture after; with --id, the pack's file unless this is given")
     p = sub.add_parser("sheet")
     for name in ("rows", "out", "name"):
         p.add_argument("--" + name, required=True)
     args = parser.parse_args()
     sys.path.insert(0, str(Path(__file__).resolve().parent))
-    {"examine": examine, "prompts": prompts, "verify": verify, "sheet": sheet}[args.command](args)
+    {"examine": examine, "prompts": prompts, "verify": verify, "pair": pair, "sheet": sheet}[args.command](args)
 
 
 if __name__ == "__main__":

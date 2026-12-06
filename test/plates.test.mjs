@@ -72,10 +72,16 @@ test('every picture has a record, a credit and an index entry, and the other way
     assert.ok(ids.length > 0, 'the pack is empty')
 })
 
+// A plate that was edited after the cut (scripts/plates/style) has an "edit" in its record: "picture" is
+// still what the cutter makes from the scan, and the pack's file is "edit.picture", the edited picture.
+// test/plate-style.test.mjs holds the edit itself.
+const fileOf = plate => plate.edit?.picture ?? plate.picture
+
 test('every picture is the file its record describes, cut to the card', () => {
     for (const id of ids) {
         const data = readFileSync(join(packDir, `${id}.webp`))
-        assert.deepEqual({ bytes: data.length, sha256: sha256(data) }, plates[id].picture, `${id}: not the picture of the record`)
+        assert.deepEqual({ bytes: data.length, sha256: sha256(data) }, fileOf(plates[id]),
+            `${id}: not the picture of the record${plates[id].edit ? ' ("edit.picture": the plate was edited after the cut)' : ''}`)
         // A WebP with alpha has the extended header, whose canvas size is two 24-bit numbers less one.
         assert.equal(data.toString('latin1', 0, 4) + data.toString('latin1', 8, 16), 'RIFFWEBPVP8X', `${id}: not a WebP with alpha`)
         assert.deepEqual([1 + data.readUIntLE(24, 3), 1 + data.readUIntLE(27, 3)], [446, 684], `${id}: canvas`)
@@ -115,6 +121,13 @@ const LICENCES = {
         sameLicence: true,
     },
 }
+// What the credit of an edited plate says was done, from the edit's operations, in the tool's fixed words
+// and order. A background that is taken away with a ground patch kept has that patch's rim softened.
+const EDITED_WORDS = [['recut', 'recut'], ['frame removed', 'remove-frame'], ['background removed', 'remove-background'], ['edges softened', 'fade']]
+const editedWords = ops => {
+    const done = new Set(ops.flatMap(op => op.op === 'remove-background' && op.ground ? [op.op, 'fade'] : [op.op]))
+    return EDITED_WORDS.filter(([, op]) => done.has(op)).map(([words]) => words)
+}
 const titleOf = licence => `${licence.name} ${licence.version}`
 const licenceOf = plate => ({
     name: plate.licence.name,
@@ -137,6 +150,7 @@ const creditOf = plate => ({
     ...(plate.pageSays.copyrightNotice === undefined ? {} : { noticeYear: plate.pageSays.copyrightNotice.year }),
     ...(plate.licence === undefined ? {} : { licence: licenceOf(plate) }),
     ...(plate.also === undefined ? {} : { also: plate.also }),
+    ...(plate.edit === undefined ? {} : { edited: editedWords(plate.edit.ops) }),
 })
 
 test('the credits the site shows are what the records give', () => {
@@ -214,11 +228,21 @@ test('a credit under a licence names one the site owner allowed, the address of 
 // The first 403 plates were cut by the plate survey. On 4 Dec 2026 each file page and each rendition
 // was fetched again, and every credit and every word of a page in the record was brought up to the
 // page as fetched, so those are no longer the first import's. What is: which file each plate is, its
-// picture, the survey's grade and its reading of the picture. They are kept here by one hash over all
-// 403, written out of the records as the survey's import wrote them. A plate added later is not one of
+// picture, the survey's grade and its reading of the picture. They are kept here by one hash over
+// them, written out of the records as the survey's import wrote them. A plate added later is not one of
 // these and does not disturb them; changing one of these on purpose means taking it off this list.
+//
+// One was taken off, on 6 Dec 2026: the American Bittern (card 4). The file the survey picked is a scan of
+// Audubon's plate that cuts through the tip of one of the bird's claws, and the survey's cut of it lost the
+// legs. The plate now comes from a wider scan of the same plate, another file of Wikimedia Commons, so its
+// file, its page and its picture are no longer the first import's, and it is held as a file found later
+// (the next section). The hash was renewed for that card alone: with the line the first import had for
+// card 4 put back in its place, the 403 lines still give the hash this test had before.
+//
+// A plate of this list that was edited after the cut (the Asian Koel's frame, a painted background) is
+// still the survey's file and the survey's cut: "picture" is that cut, and the edit is beside it.
 const GROUNDS = ['artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849']
-const FIRST_IMPORT = `3 4 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 40 41 42 43 44 45 46 47 48 49 50
+const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 40 41 42 43 44 45 46 47 48 49 50
 51 53 54 56 58 59 62 63 64 67 69 72 73 75 76 77 78 79 80 81 83 84 86 87 88 89 90 91 92 93 94 95 96 97 100 101 102 103
 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 120 121 122 123 128 129 130 131 132 133 134 136 137 141
 144 145 146 148 149 150 152 153 155 157 161 162 163 166 167 169 172 175 176 178 179 180 181 182 183 184 185 186 188
@@ -232,8 +256,27 @@ const FIRST_IMPORT = `3 4 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 2
 563 565 566 570 572 573 574 577 579 580 581 585 586 591 593 594 595 597 601 614 624 648 663 675 692 703 2000 2002 2003
 2004 2006 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 2027 2028
 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039`.split(/\s+/)
-const FIRST_IMPORT_KEPT_SHA256 = '6b587eac343e02573403fc651cfb85a9324e0a2f609c92b60a46b0b0c7428b7e'
-const FIRST_IMPORT_COUNTS = { plates: 403, good: 164, usable: 239, bytes: 12656174 }
+const FIRST_IMPORT_KEPT_SHA256 = '74942c4255c9cb781bffe6224545373ef82600c85739a4ceeb35141addc04b5a'
+const FIRST_IMPORT_COUNTS = { plates: 402, good: 164, usable: 238, bytes: 12633504 }
+// The plate that left the list, as the first import had it, and the hash and the numbers of the list with it.
+const LEFT_THE_FIRST_IMPORT = {
+    id: '4',
+    after: '3',
+    kept: {
+        bird: 'American Bittern',
+        scientific: 'Botaurus lentiginosus',
+        file: 'Botaurus lentiginosus (Audubon).jpg',
+        page: 'https://commons.wikimedia.org/wiki/File:Botaurus_lentiginosus_(Audubon).jpg',
+        original: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/Botaurus_lentiginosus_%28Audubon%29.jpg',
+        grade: 'usable',
+        speciesCheck: 'yes',
+        plateFaces: 'R',
+        printedFaces: 'R',
+        bytes: 22670,
+        sha256: '21fcb4b3c8bab2893b287f3e7f32981581fb1627c966d7806cb87acc8e698805',
+    },
+}
+const FIRST_IMPORT_WAS = { sha256: '6b587eac343e02573403fc651cfb85a9324e0a2f609c92b60a46b0b0c7428b7e', plates: 403, usable: 239, bytes: 12656174 }
 
 // JSON as Python's json.dumps(value, ensure_ascii=False) writes it, which is how the survey's import wrote its files.
 const dump = value => Array.isArray(value) ? `[${value.map(dump).join(', ')}]`
@@ -242,7 +285,7 @@ const dump = value => Array.isArray(value) ? `[${value.map(dump).join(', ')}]`
         : JSON.stringify(value)
 const onePerLine = entries => `{\n${entries.map(([key, value]) => ` ${JSON.stringify(key)}: ${dump(value)}`).join(',\n')}\n }`
 
-test('the first 403 plates are the files and the pictures the first import had, in the pack or held back', () => {
+test('the plates of the first import are the files and the pictures the first import had, in the pack or held back', () => {
     assert.deepEqual(difference(FIRST_IMPORT, Object.keys(everything)), [], 'a plate of the first import has no record')
     const first = FIRST_IMPORT.map(id => [id, everything[id]])
     const kept = first.map(([id, plate]) => [id, {
@@ -268,6 +311,18 @@ test('the first 403 plates are the files and the pictures the first import had, 
     }, FIRST_IMPORT_COUNTS)
     // For a file on Wikimedia Commons the file page is both the source's page and the scan's.
     for (const [id, plate] of first) assert.equal(plate.scan.page, plate.source.page, id)
+
+    // The hash was renewed for card 4 alone: with its former line back in its place, the list is the first
+    // import's 403 again, hash and numbers. A second plate changed along with it would fail here.
+    const left = LEFT_THE_FIRST_IMPORT
+    assert.ok(!FIRST_IMPORT.includes(left.id) && left.id in everything, 'the plate that left the list still has a record')
+    const before = kept.flatMap(line => line[0] === left.after ? [line, [left.id, left.kept]] : [line])
+    assert.equal(sha256(onePerLine(before)), FIRST_IMPORT_WAS.sha256, 'another plate of the first import than card 4 was changed')
+    assert.deepEqual({ plates: before.length, usable: FIRST_IMPORT_COUNTS.usable + 1, bytes: FIRST_IMPORT_COUNTS.bytes + left.kept.bytes },
+        { plates: FIRST_IMPORT_WAS.plates, usable: FIRST_IMPORT_WAS.usable, bytes: FIRST_IMPORT_WAS.bytes })
+    // And it left for the reason given: the record of card 4 is of another file now.
+    assert.notEqual(everything[left.id].scan.file, left.kept.file)
+    assert.notEqual(everything[left.id].picture.sha256, left.kept.sha256)
 })
 
 // ---- The plates found by the bird's name ----------------------------------------------------------
@@ -880,8 +935,9 @@ test('the import can ask no server for anything, and names no file but the recor
         'data/plates.json', 'decisions.json', 'extra-assets.json', 'hummingbirds.json', 'master.json', 'plates.json', 'records.json',
         'scripts/images/index-extra-assets.sh', 'scripts/plates/decisions.json', 'scripts/plates/import-plates.py',
         'scripts/plates/records.json', 'src/assets/data/plates.json',
-        // Named in its own notes as what cuts a picture. The import does not run it: the one thing it runs is above.
-        'scripts/plates/cut-plate.py',
+        // Named in its own notes as what cuts a picture, and as what edits one after the cut. The import runs
+        // neither: the one thing it runs is above.
+        'scripts/plates/cut-plate.py', 'scripts/plates/style/plate_style.py',
     ].sort())
 })
 
@@ -1614,14 +1670,17 @@ test('the cutter asks no server for anything and holds nothing that makes or cha
     assert.ok(settings.length > 0)
     // The plate survey cut the first plates with the cutter's own numbers, from the scan as it is. A plate that was
     // cut later can have settings, whichever source it is from: a leaf of a book, or a file found by the bird's name.
+    // Where a plate of the first import was edited afterwards and the edit cuts the scan again (the box inside the
+    // Asian Koel's frame), that box is in the edit's operations ("edit.ops"), and "picture" is still the survey's cut.
     for (const id of FIRST_IMPORT) assert.equal(everything[id].cut, undefined, `${id} ${everything[id].bird}: a plate of the first import has no settings`)
     for (const source of [ARCHIVE, COMMONS])
         assert.ok(settings.some(plate => plate.source.name === source), `no plate from ${source} has settings`)
 })
 
 // With the folder that holds the fetched files at hand, and the cutter's three packages, every
-// picture of the record is cut again and compared: the 403 of the first import, those from the books and
-// those found by the bird's name.
+// picture of the record is cut again and compared: those of the first import, those from the books and
+// those found by the bird's name. For a plate that was edited after the cut, this is the cut the edit
+// began with; test/plate-style.test.mjs makes the edited pictures again.
 const canCut = hasPython && spawnSync(python, ['-c', 'import numpy, PIL, scipy']).status === 0
 test('every picture is what the cutter makes of the fetched file with the record\'s settings', {
     skip: (!process.env.PLATES_FETCHED && 'set PLATES_FETCHED to the folder that holds the fetched files')
@@ -1904,7 +1963,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.ok(front, 'README.md no longer has the sentences with the pack\'s numbers')
     assert.deepEqual(front.slice(1).map(Number), [total, licensed.length, Object.keys(held).length], 'README.md')
 
-    const megabytes = (ids.reduce((sum, id) => sum + plates[id].picture.bytes, 0) / 1e6).toFixed(1)
+    const megabytes = (ids.reduce((sum, id) => sum + fileOf(plates[id]).bytes, 0) / 1e6).toFixed(1)
     const notes = read('CLAUDE.md').replace(/\s+/g, ' ')
     const noted = notes.match(/(\d+) public-domain plates from old bird books \((\d+) birds, (\d+) hummingbirds\) in `assets\/cards\/birds-plates\/<id>\.webp`, ([\d.]+) MB/)
     assert.ok(noted, 'CLAUDE.md no longer has the sentence with the pack\'s numbers')

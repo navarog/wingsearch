@@ -844,9 +844,19 @@ def of_the_pack(key, theirs):
     return record
 
 
-def check(records, scans, pack, green=False, of_pack=False, masks=MASKS):
+def held_back(pack_records):
+    """The plates the pack holds back: the "held" list of decisions.json beside the pack's record.
+    One line there takes a plate's picture out of the pack; its record, and its edit, stay."""
+    path = Path(pack_records).with_name("decisions.json")
+    if not path.is_file():
+        return set()
+    return {key for key in json.loads(path.read_text()).get("held", {}) if key != "about"}
+
+
+def check(records, scans, pack, green=False, of_pack=False, masks=MASKS, out=()):
     """`records` is a list of (record, the folder its masks are in). With `of_pack` they are the
-    pack's edited plates, and the pack's file of each is held to the record as well."""
+    pack's edited plates, and the pack's file of each is held to the record as well; `out` are
+    the plates the pack holds back, which have no file there."""
     found = find_scans(scans, [record for record, _ in records])
     problems, red, held, by_hand = [], [], [], []
 
@@ -915,7 +925,10 @@ def check(records, scans, pack, green=False, of_pack=False, masks=MASKS):
             problems.append(f"{name}: the picture made now is not the one the record pins")
         if of_pack:
             file = Path(pack) / f"{record['id']}.webp"
-            if not file.exists() or [file.stat().st_size, sha256(file)] != pinned:
+            if str(record["id"]) in out:
+                if file.exists():
+                    problems.append(f"{name}: the plate is held back, and the pack has a picture of it: run scripts/plates/import-plates.py")
+            elif not file.exists() or [file.stat().st_size, sha256(file)] != pinned:
                 problems.append(f"{name}: the pack's picture is not the edited picture the record pins")
         checks_of(record, measure(record, scan, folder, data)[0] if green else record.get("checks"))
     if of_pack:
@@ -933,8 +946,9 @@ def check(records, scans, pack, green=False, of_pack=False, masks=MASKS):
     if problems:
         sys.exit("\n".join(problems) + f"\n{len(problems)} problem(s).")
     if of_pack:
+        away = sum(str(record["id"]) in out for record, _ in records)
         print(f"{len(records)} edited plates: every picture is made again byte for byte from its scan, its operations and its masks, "
-              f"is the pack's file, and its credit says what its operations did"
+              f"is the pack's file{f' ({away} held back, with no file there)' if away else ''}, and its credit says what its operations did"
               + ("; every check is green." if green else "."))
     else:
         print(f"{len(records)} records: every edited picture is made again byte for byte, every plate left as it is pins the pack's file, and every credit says what its operations did.")
@@ -948,7 +962,7 @@ def check_folder(folder, scans, pack, green=False):
 def check_pack(pack_records, scans, pack, masks, green=False):
     plates = pack_plates(pack_records)
     records = [(of_the_pack(key, theirs), masks) for key, theirs in plates.items() if theirs.get("edit") is not None]
-    return check(records, scans, pack, green, of_pack=True, masks=masks)
+    return check(records, scans, pack, green, of_pack=True, masks=masks, out=held_back(pack_records))
 
 
 def new(key, pack_records, scan, pack, out):

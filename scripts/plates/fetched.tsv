@@ -1,6 +1,6 @@
 card_id	what	address	log_time_utc	bytes	sha256
 3	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/The_birds_of_America_%28Pl._353%29_%288592710314%29.jpg/960px-The_birds_of_America_%28Pl._353%29_%288592710314%29.jpg	2026-12-04T12:45:38Z	186641	9a67795f2b2e8cce2853ff8a93aff4066c9a2dd29ae0173d74347acda832f66f
-4	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Botaurus_lentiginosus_%28Audubon%29.jpg/500px-Botaurus_lentiginosus_%28Audubon%29.jpg	2026-12-04T12:45:43Z	64447	8b898f6ea6929219d3a84b72e760beeb11c446aa005ec722f38a8027be23d385
+4	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/337_American_Bittern.jpg/960px-337_American_Bittern.jpg	2026-12-05T15:33:10Z	138184	15a8093ecc4bae6f93b6b1777255e6f25d7d5df5bb52067e570368dd4ad79a0f
 6	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/156_American_Crow.jpg/960px-156_American_Crow.jpg	2026-12-04T12:45:48Z	293264	461f2860273faf9a411c8389656d69c201fdd6eef32c523b5bdd86dd945fa2f4
 7	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/33_American_Goldfinch.jpg/960px-33_American_Goldfinch.jpg	2026-12-04T12:45:53Z	129972	cdba0adb8f393789f8ac8a8db77583d05b50e829d053d3acc7d1a92b8b0c460f
 8	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Little-hawk.jpg/960px-Little-hawk.jpg	2026-12-04T12:45:59Z	111410	835ea4f729f614fe4572513998c1d77bb4f60112b0290e3baad4d1dd0c2e29ff
@@ -403,7 +403,7 @@ card_id	what	address	log_time_utc	bytes	sha256
 2038	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/A_monograph_of_the_Trochilid%C3%A6%2C_or_family_of_humming-birds_%28Plate_113%29_%287175970748%29.jpg/960px-A_monograph_of_the_Trochilid%C3%A6%2C_or_family_of_humming-birds_%28Plate_113%29_%287175970748%29.jpg	2026-12-04T13:20:44Z	217141	4dae1960404bc3be24a9948498889bc1214b9a4a1ce074c5cec8e52e9cf04210
 2039	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/MonographTrochi1Goul_0152.jpg/960px-MonographTrochi1Goul_0152.jpg	2026-12-04T13:20:49Z	197768	0a5a032b28e17032c8840e27a0431e5003ab52f5aca87743b3b2b49f3f139997
 3	page	https://commons.wikimedia.org/wiki/File:The_birds_of_America_(Pl._353)_(8592710314).jpg	2026-12-04T13:20:54Z	157244	d50ddf26a91a6889e51c089deae765258736171398f42257b024a93529c86224
-4	page	https://commons.wikimedia.org/wiki/File:Botaurus_lentiginosus_(Audubon).jpg	2026-12-04T13:20:59Z	97686	0029a83de9cd69270debfee82d295c72a094a70bcc9cb8d061e923cc131a95d4
+4	page	https://commons.wikimedia.org/wiki/File:337_American_Bittern.jpg	2026-12-05T15:33:04Z	106542	fb078888931097bc1dab6de666398324526e7ececac895f8e8343b3bd51cd2ce
 6	page	https://commons.wikimedia.org/wiki/File:156_American_Crow.jpg	2026-12-04T13:21:05Z	106692	f3cd06ae7f0f885260d5dc45ae38985f4659a94bcb18c1483195e601e66e2741
 7	page	https://commons.wikimedia.org/wiki/File:33_American_Goldfinch.jpg	2026-12-04T13:21:10Z	107249	8eff2b1e9e9c427e3e7211fa750a1a652ac8d9a3e4ef5b02f72b5c9caa8c6ce1
 8	page	https://commons.wikimedia.org/wiki/File:Little-hawk.jpg	2026-12-04T12:44:56Z	88375	0c2d12150c3b27a80020f67a778aa952bd0de3d3d51ed05559f3cf929c1d5a7a

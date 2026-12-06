@@ -10,9 +10,10 @@
 This is the cutter of the plate survey that picked the pack's first plates, as it is at the
 survey's commit that records.json names, less two options the pack never used (a mirror image, a
 frame of another size); every picture of the pack was cut by it, and --check shows that it still
-makes each of them byte for byte. No model of any kind is involved, and no pixel of a scan is
+makes each cut byte for byte. No model of any kind is involved, and no pixel of a scan is
 redrawn, recoloured or mirrored: a pixel of the scan is kept or left out, and the kept part is
-scaled to the card. Steps:
+scaled to the card. A plate that was edited afterwards is that cut with its opacity changed by
+style/plate_style.py, which loads this file as a module and has a check of its own. Steps:
   0. crop a book scan to its page (the largest paper-coloured region);
      A scan with hardly any paper (a painted scene, a tight crop) is kept whole instead.
   1. estimate the paper colour (the commonest colour) and the border colour;
