@@ -19,7 +19,8 @@ of the plate, and it is said: scripts/plates/decisions.json lists every such pla
 the record of one that was brought in says what was left out ("edit": "scene"), and the credit
 then says "Edited for Wingsearch". The two go together: a plate that list brings in is refused
 without the record's word, and a record that says "edit" is refused unless the list brings its
-plate in. A cut that leaves a painted wash out by its colour ("cut.wash") is such an edit too.
+plate in. A cut that leaves a painted wash out by its colour ("cut.wash"), or what is drawn in a
+rectangle of the page ("cut.leaveOut"), is such an edit too.
 
 A plate can be held back: it keeps its record, and scripts/plates/decisions.json names it under
 "held" with the reason. A plate that is held back has no picture in the pack, no credit and no
@@ -141,8 +142,9 @@ def places(value):
 
 # The settings of a cut (scripts/plates/cut-plate.py): a quarter turn for a plate bound sideways, a
 # box of the page, the cutter's own three numbers, and for a bird in a painted scene the places in
-# a wash that is left out with the paper (with how near to its colours still counts) and the
-# places in a pale part of the bird that is kept.
+# a wash that is left out with the paper (with how near to its colours still counts), the
+# places in a pale part of the bird that is kept, and rectangles of the page whose drawing is left
+# out like the paper (a figure number of the caption among the grass, the painter's initials).
 CUT = {'turn': lambda value: value in (90, 180, 270),
        'box': lambda value: isinstance(value, list) and len(value) == 4 and all(isinstance(n, int) and n >= 0 for n in value)
        and value[0] < value[2] and value[1] < value[3],
@@ -151,7 +153,8 @@ CUT = {'turn': lambda value: value in (90, 180, 270),
        'holeArea': lambda value: isinstance(value, float) and 0 < value <= 1,
        'wash': places,
        'washTolerance': lambda value: isinstance(value, (int, float)) and not isinstance(value, bool) and 0 < value < 255,
-       'white': places}
+       'white': places,
+       'leaveOut': lambda value: isinstance(value, list) and bool(value) and all(CUT['box'](box) for box in value)}
 
 
 def latest_year(date):
@@ -420,6 +423,7 @@ def edit_problems(record, scene):
     `scene` is the plate's row under "scenes" in decisions.json where that list brings the plate in, else None."""
     edit, cut = record.get('edit'), record.get('cut')
     leaves_a_wash_out = isinstance(cut, dict) and 'wash' in cut
+    leaves_a_mark_out = isinstance(cut, dict) and 'leaveOut' in cut
     if edit is None:
         if scene is not None:
             return ['"edit": the plate is a painted scene that was brought in with its scene left out ("scenes" in decisions.json), '
@@ -427,6 +431,9 @@ def edit_problems(record, scene):
         if leaves_a_wash_out:
             return ['"edit": the cut leaves a painted wash out ("cut.wash"), so the record says what was left out ("edit": "scene") '
                     'and the credit says that the plate was edited']
+        if leaves_a_mark_out:
+            return ['"edit": the cut leaves out what is drawn in a part of the page ("cut.leaveOut"), which is an edit of the plate: '
+                    'the record says so ("edit": "scene") and the credit says that the plate was edited']
         return []
     if edit not in EDITS:
         return [f'"edit": {edit!r} is not something the site has words for ({", ".join(EDITS)})']

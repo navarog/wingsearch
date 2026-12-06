@@ -4,6 +4,7 @@
     scripts/plates/cut-plate.py <scan> <out.webp> [--turn 90] [--box x0,y0,x1,y1]
                                 [--threshold 38] [--min-area 0.004] [--hole-area 0.003]
                                 [--wash x,y ...] [--wash-tolerance 26] [--white x,y ...]
+                                [--leave-out x0,y0,x1,y1 ...]
     scripts/plates/cut-plate.py --check <folder> [--jobs 8]
                                 # cut every plate again from the fetched files and compare
                                 # with the picture its record pins
@@ -25,6 +26,10 @@ scaled to the card. That holds for a painted sky as for the paper: the step that
      that close to that line is left out like the paper, and what is then left is sorted into
      big and small pieces again. A pale part of the bird that the record names ("white") is kept
      whatever its colour: the area there that the drawing closes in, or else the wash;
+  3b. only where the record names them ("leaveOut"): what is drawn inside a rectangle the record
+     names is left out like the paper. That is for a mark of the print that stands among what is
+     kept and that the rules for small pieces cannot tell from a leaf: a figure number of the
+     caption, the painter's initials;
   4. inside the box around the kept components, drawn pixels (and small enclosed holes) become
      opaque and the paper transparent, with a soft edge, so the card's own background shows
      through;
@@ -41,14 +46,19 @@ What a record's "cut" may set, and nothing else:
              paper's, is left out like the paper. washTolerance is how far from those colours
              still counts (26 where the record gives none);
   white      places in a pale part of the bird, in pixels of the turned page: the area there that
-             the drawing closes in, or else the wash, is kept as picture.
+             the drawing closes in, or else the wash, is kept as picture;
+  leaveOut   rectangles of the turned page, in pixels (left, top, right, bottom): what is drawn
+             in one is left out like the paper.
 A record without "cut" was cut from the whole scan with the defaults. A record that names a wash
-says under "edit" what was left out, and the credit says that the plate was edited.
+or a rectangle to leave out says under "edit" what was left out, and the credit says that the
+plate was edited.
 
 --check needs the folder that holds the fetched files (they are not in the repository; a file is
 known by its SHA-256, as in check-fetched.py). It reads records.json and decisions.json, cuts
 every plate from the rendition its record names and fails where the bytes are not the picture the
-record pins, for the plates of the pack and for those that are held back.
+record pins, for the plates of the pack and for those that are held back. For a plate that was
+edited (a record with "edit") it also measures that nothing of the bird was changed: every pixel
+of the card that is kept whole has to be the scan's own pixel, scaled once (kept_as_scanned()).
 
 The result is byte for byte the same only with the versions scripts/plates/requirements.txt pins
 (numpy, pillow, scipy): another version may round a pixel another way.
@@ -182,7 +192,7 @@ def _pieces(mask, min_area, h, w):
 
 
 def extract(img: Image.Image, threshold=38, min_area=0.004, hole_area=0.003, wash=None, wash_tolerance=WASH_TOLERANCE, white=None,
-            paper=None):
+            paper=None, leave_out=None):
     rgb = img.convert("RGB")
     a = np.asarray(rgb).astype(np.float32)
     px0, py0, px1, py1 = page_box(a, threshold)
@@ -199,6 +209,17 @@ def extract(img: Image.Image, threshold=38, min_area=0.004, hole_area=0.003, was
     dist = np.minimum(np.sqrt(((a - paper) ** 2).sum(axis=2)),
                       np.sqrt(((a - border) ** 2).sum(axis=2)))
     fg = ndimage.binary_opening(dist > threshold, iterations=1)
+    # what the record says to leave out counts as paper from here on
+    gone = None
+    for n, (rx0, ry0, rx1, ry1) in enumerate(leave_out or [], 1):
+        rx0, ry0, rx1, ry1 = max(0, rx0 - px0), max(0, ry0 - py0), min(w, rx1 - px0), min(h, ry1 - py0)
+        if rx0 >= rx1 or ry0 >= ry1:
+            return f"rectangle {n} under leaveOut is not on the page, or not in the box"
+        if gone is None:
+            gone = np.zeros_like(fg)
+        gone[ry0:ry1, rx0:rx1] = True
+    if gone is not None:
+        fg &= ~gone
     # a wash is the paper tinted: its colours lie between the paper's and the colours the record names
     washed = None
     if wash:
@@ -275,6 +296,8 @@ def extract(img: Image.Image, threshold=38, min_area=0.004, hole_area=0.003, was
         small = np.isin(holes, [j + 1 for j, v in enumerate(hs) if v < hole_area * h * w])
         if washed is not None:
             small &= ~(washed & (dist > threshold))  # a gap that holds the wash stays open
+        if gone is not None:
+            small &= ~gone  # and so does what was left out
         mask = mask | small
     ys, xs = np.nonzero(mask)
     if len(ys):
@@ -284,6 +307,8 @@ def extract(img: Image.Image, threshold=38, min_area=0.004, hole_area=0.003, was
     if washed is not None:
         ramp = np.where(washed, 0, ramp)  # the wash beside the picture is as clear as the paper
     alpha = np.where(mask, 1.0, np.where(inside, ramp * ndimage.binary_dilation(mask, iterations=2), 0))
+    if gone is not None:
+        alpha = np.where(gone, 0, alpha)  # no soft edge of what was left out either
     alpha_img = Image.fromarray((alpha * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.8))
     rgba = rgb.copy()
     rgba.putalpha(alpha_img)
@@ -310,6 +335,37 @@ def to_card(ex, pad=0.03):
                   "art_aspect": round(cw / ch, 3)}
 
 
+def kept_as_scanned(ex, card, pad=0.03):
+    """(the card's pixels that are kept whole, how many of them are not the scan's own).
+
+    Step 5 scales what was kept to the card with one resize. Here the scan itself, with nothing
+    left out, is cropped to the same box and resized the same way; a pixel of the card is the
+    scan's pixel when the two are the same three numbers. A pixel counts as kept whole when
+    everything the resize reads for it was kept whole: at an edge of what was kept the resize
+    reads kept and left-out pixels together, and a pixel there is a mix of them by its nature.
+    This is the picture before it is written as WebP, which is lossy for every plate alike."""
+    x0, y0, x1, y1 = ex["box"]
+    kept = ex["rgba"].crop((x0, y0, x1, y1))
+    cw, ch = kept.size
+    bx0, by0, bx1, by1 = ART_BOX
+    bw, bh = bx1 - bx0, by1 - by0
+    s = min(bw * (1 - 2 * pad) / cw, bh * (1 - 2 * pad) / ch, 2.0)
+    nw, nh = max(1, round(cw * s)), max(1, round(ch * s))
+    ox, oy = bx0 + (bw - nw) // 2, by0 + (bh - nh) // 2
+    drawn = np.asarray(card)
+    got = drawn[oy:oy + nh, ox:ox + nw]
+    if got.shape[:2] != (nh, nw) or int((drawn[..., 3] > 0).sum()) != int((got[..., 3] > 0).sum()):
+        raise ValueError("the card is not laid out as to_card() lays it out")
+    scan = np.asarray(kept.convert("RGB").resize((nw, nh), Image.LANCZOS)).astype(np.int16)
+    # the resize reads three pixels of the card to each side, which is 3 / s pixels of the scan
+    reach = int(np.ceil(3 / s)) if s < 1 else 3
+    whole = ndimage.binary_erosion(np.asarray(kept)[..., 3] == 255, structure=np.ones((3, 3), bool), iterations=reach)
+    inside = np.asarray(Image.fromarray((whole * 255).astype(np.uint8)).resize((nw, nh), Image.BOX)) == 255
+    inside &= got[..., 3] == 255
+    differs = np.abs(got[..., :3].astype(np.int16) - scan).max(axis=2) > 0
+    return int(inside.sum()), int((inside & differs).sum())
+
+
 def webp_bytes(img, quality=80):
     b = io.BytesIO()
     img.save(b, "WEBP", quality=quality, method=6)
@@ -333,12 +389,16 @@ def cut_out(scan, settings=None):
         x0, y0, x1, y1 = page_box(whole, settings.get("threshold", 38))
         paper = _mode_colour(whole[y0:y1, x0:x1])
     white = settings.get("white")
+    leave_out = settings.get("leaveOut")
     if settings.get("box"):
+        bx, by = settings["box"][0], settings["box"][1]
         img = img.crop(tuple(settings["box"]))
-        white = white and [[x - settings["box"][0], y - settings["box"][1]] for x, y in white]
+        white = white and [[x - bx, y - by] for x, y in white]
+        leave_out = leave_out and [[x0 - bx, y0 - by, x1 - bx, y1 - by] for x0, y0, x1, y1 in leave_out]
     ex = extract(img, threshold=settings.get("threshold", 38), min_area=settings.get("minArea", 0.004),
                  hole_area=settings.get("holeArea", 0.003), wash=wash,
-                 wash_tolerance=settings.get("washTolerance", WASH_TOLERANCE), white=white, paper=paper)
+                 wash_tolerance=settings.get("washTolerance", WASH_TOLERANCE), white=white, paper=paper,
+                 leave_out=leave_out)
     if ex is None:
         sys.exit(f"{scan}: nothing but paper was found")
     if isinstance(ex, str):
@@ -353,11 +413,16 @@ def cut(scan, settings=None):
 
 
 def _cut_again(job):
-    key, bird, scan, settings, pinned = job
-    data = cut(scan, settings)
+    """(what is wrong with the cut, or None; for an edited plate, its pixels kept whole and how many are not the scan's)."""
+    key, bird, scan, settings, pinned, edited = job
+    ex, card = cut_out(scan, settings)
+    data = webp_bytes(card)
+    measure = kept_as_scanned(ex, card) if edited else None
     if [len(data), hashlib.sha256(data).hexdigest()] != pinned:
-        return f"{key} {bird}: the cut is not the picture the record pins"
-    return None
+        return f"{key} {bird}: the cut is not the picture the record pins", measure
+    if measure and measure[1]:
+        return f"{key} {bird}: {measure[1]} of the {measure[0]} pixels that are kept whole are not the scan's own", measure
+    return None, measure
 
 
 def check(folder, jobs=1):
@@ -378,16 +443,21 @@ def check(folder, jobs=1):
         if scan is None:
             problems.append(f"{key} {record['bird']}: the file its picture was cut from is not in {folder}")
         else:
-            work.append((key, record["bird"], scan, record.get("cut"), [record["picture"]["bytes"], record["picture"]["sha256"]]))
+            work.append((key, record["bird"], scan, record.get("cut"), [record["picture"]["bytes"], record["picture"]["sha256"]],
+                         "edit" in record))
     if jobs > 1:
         from concurrent.futures import ProcessPoolExecutor
         with ProcessPoolExecutor(jobs) as pool:
-            problems += [problem for problem in pool.map(_cut_again, work, chunksize=4) if problem]
+            done = list(pool.map(_cut_again, work, chunksize=4))
     else:
-        problems += [problem for problem in map(_cut_again, work) if problem]
+        done = list(map(_cut_again, work))
+    problems += [problem for problem, _ in done if problem]
     if problems:
         sys.exit("\n".join(problems) + f"\n{len(problems)} problem(s).")
     print(f"{len(records)} pictures are what this script cuts from the fetched files with the records' settings.")
+    measures = [measure for _, measure in done if measure]
+    print(f"{len(measures)} of them are plates that were edited: {sum(inside for inside, _ in measures)} of their pixels are kept whole, "
+          "and each is the scan's own pixel after the one resize.")
 
 
 def main():
@@ -404,6 +474,8 @@ def main():
     parser.add_argument("--wash", action="append", metavar="X,Y", help="a place in a painted sky or water, in pixels of the turned page; may be given more than once")
     parser.add_argument("--wash-tolerance", type=float, dest="washTolerance")
     parser.add_argument("--white", action="append", metavar="X,Y", help="a place in a pale part of the bird, in pixels of the turned page; may be given more than once")
+    parser.add_argument("--leave-out", action="append", dest="leaveOut", metavar="X0,Y0,X1,Y1",
+                        help="a rectangle of the turned page whose drawing is left out like the paper; may be given more than once")
     args = parser.parse_args()
     if args.check:
         return check(args.check, args.jobs)
@@ -412,7 +484,7 @@ def main():
     settings = {name: getattr(args, name) for name in ("turn", "threshold", "minArea", "holeArea", "washTolerance") if getattr(args, name) is not None}
     if args.box:
         settings["box"] = [int(n) for n in args.box.split(",")]
-    for name in ("wash", "white"):
+    for name in ("wash", "white", "leaveOut"):
         if getattr(args, name):
             settings[name] = [[int(n) for n in place.split(",")] for place in getattr(args, name)]
     Path(args.out).write_bytes(cut(args.scan, settings))

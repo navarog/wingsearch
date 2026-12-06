@@ -100,6 +100,7 @@ const creditOf = plate => ({
     ...(plate.pageSays.rights === undefined ? {} : { rights: plate.pageSays.rights }),
     ...(plate.pageSays.copyrightNotice === undefined ? {} : { noticeYear: plate.pageSays.copyrightNotice.year }),
     ...(plate.also === undefined ? {} : { also: plate.also }),
+    ...(plate.edit === undefined ? {} : { edited: plate.edit }),
 })
 
 test('the credits the site shows are what the records give', () => {
@@ -1040,9 +1041,9 @@ const REFUSED = [
         /"fetched\.rendition\.address": not a picture of a leaf of that book/],
 
     // The settings of the cut: a quarter turn, a box of the page, the cutter's three numbers, the places of a wash that is
-    // left out and of a pale part that is kept, and nothing else.
+    // left out and of a pale part that is kept, rectangles whose drawing is left out, and nothing else.
     ['a cut turned by an eighth', changed(TURNED, plate => { plate.cut.turn = 45 }),
-        /"cut": the settings the picture was cut with \(turn, box, threshold, minArea, holeArea, wash, washTolerance, white\)/],
+        /"cut": the settings the picture was cut with \(turn, box, threshold, minArea, holeArea, wash, washTolerance, white, leaveOut\)/],
     ['a cut with a setting the cutter does not have', changed(TURNED, plate => { plate.cut.flip = true }), /"cut": the settings the picture was cut with/],
     ['a box that is no box', changed(TURNED, plate => { plate.cut.box = [10, 10, 5, 400] }), /"cut": the settings the picture was cut with/],
 
@@ -1280,6 +1281,9 @@ test('an edited plate says so in its record and its credit, and a plate that was
         await refused('a cut that leaves a wash out, in a record that does not say that the plate was edited',
             { ...structuredClone(plain), cut: { wash: [[120, 80]] } }, [],
             /"edit": the cut leaves a painted wash out \("cut\.wash"\), so the record says what was left out/)
+        await refused('a cut that leaves a rectangle of the page out, in a record that does not say that the plate was edited',
+            { ...structuredClone(plain), cut: { leaveOut: [[100, 80, 130, 110]] } }, [],
+            /"edit": the cut leaves out what is drawn in a part of the page \("cut\.leaveOut"\), which is an edit of the plate/)
         // The words without an edit.
         await refused('a record that says "edit" of a plate the list of painted scenes does not name', edited, [],
             /"edit": the record says that the plate was edited, and "scenes" in decisions\.json does not bring it in/)
@@ -1297,6 +1301,12 @@ test('an edited plate says so in its record and its credit, and a plate that was
         // The places of a wash are whole pixels of the page.
         for (const wash of [[], [[120]], [[120.5, 80]], [[-1, 80]], '120,80'])
             await refused(`a wash at ${JSON.stringify(wash)}`, { ...structuredClone(edited), cut: { wash } }, [row], /"cut": the settings the picture was cut with/)
+        // What is left out is a list of boxes of the page.
+        for (const leaveOut of [[], [100, 80, 130, 110], [[130, 80, 100, 110]], [[100, 80, 130]], [[100.5, 80, 130, 110]], '100,80,130,110'])
+            await refused(`a rectangle to leave out at ${JSON.stringify(leaveOut)}`, { ...structuredClone(edited), cut: { leaveOut } }, [row],
+                /"cut": the settings the picture was cut with/)
+        const leftOut = await importOf({ ...structuredClone(edited), cut: { leaveOut: [[100, 80, 130, 110], [300, 90, 320, 120]] } }, [row])
+        assert.equal(leftOut.code, 0, leftOut.stderr)
         const washed = await importOf({ ...structuredClone(edited), cut: { wash: [[120, 80], [300, 90]], washTolerance: 30, white: [[200, 400]] } }, [row])
         assert.equal(washed.code, 0, washed.stderr)
     } finally {
@@ -1438,7 +1448,8 @@ test('the cutter asks no server for anything and holds nothing that makes or cha
     assert.deepEqual([...new Set(modules)], ['PIL', 'argparse', 'concurrent.futures', 'hashlib', 'io', 'json', 'numpy', 'pathlib', 'scipy', 'sys'])
     assert.doesNotMatch(source, /__import__|importlib|urlopen|requests|curl|wget|subprocess|torch|onnx|tensorflow|diffusion|model\(|\.predict|\.generate/i)
     // What a record may set is what the import allows, and the cutter reads nothing else of a record's "cut".
-    for (const name of ['turn', 'box', 'threshold', 'minArea', 'holeArea']) assert.ok(source.includes(`"${name}"`), name)
+    for (const name of ['turn', 'box', 'threshold', 'minArea', 'holeArea', 'wash', 'washTolerance', 'white', 'leaveOut'])
+        assert.ok(source.includes(`"${name}"`), name)
     // It never mirrors a picture: the one thing it turns a scan with is a quarter turn, or two.
     assert.doesNotMatch(source, /FLIP_|ImageOps|TRANSPOSE|TRANSVERSE/)
     assert.deepEqual([...source.matchAll(/\.transpose\(([^)]*)\)/g)].map(match => match[1]), ['TURNS[settings["turn"]]'])
@@ -1465,6 +1476,84 @@ test('every picture is what the cutter makes of the fetched file with the record
         { cwd: root, encoding: 'utf8' })
     assert.equal(run.status, 0, run.stderr)
     assert.match(run.stdout, new RegExp(`^${Object.keys(everything).length} pictures are what this script cuts`))
+    // The plates that were edited, measured: nothing of what is kept whole is another pixel than the scan's.
+    const edited = Object.values(everything).filter(plate => plate.edit).length
+    assert.match(run.stdout, new RegExp(`^${edited} of them are plates that were edited: \\d+ of their pixels are kept whole, and each is the scan's own pixel`, 'm'))
+})
+
+// The step that leaves a painted wash out is arithmetic on the colours of the scan, and it is shown here on a
+// picture this test draws with numbers: paper, an oval wash of sky that fades into the paper, a strip of ground,
+// a dark bird with a paper-white belly that its body closes in, two legs, and a small dark mark beside the bird,
+// as a figure number of a caption stands among the grass of a plate. Cut with no settings, the sky is
+// kept as part of the picture, which is what a painted scene does to the cutter. With a place in the sky named
+// as a wash the sky is left out and the bird and the ground are kept, and the mark with them, because it stands
+// close to the bird; with a place in the belly named as white the belly is kept too; with a rectangle round the
+// mark named to be left out, the mark is gone and nothing else is. In each cut no pixel of the scan has another colour than it had, every pixel of the
+// card that is kept whole is the scan's own after the one resize, and the same scan with the same settings gives
+// the same bytes twice. It needs the cutter's three packages, which the workflow does not install.
+const WASH_ON_A_DRAWN_PICTURE = `
+import importlib.util, json, os, sys, tempfile
+import numpy as np
+from PIL import Image
+spec = importlib.util.spec_from_file_location('cut_plate', os.path.join('scripts', 'plates', 'cut-plate.py'))
+cutter = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(cutter)
+W, H = 600, 800
+paper, sky = np.array([236, 226, 204], np.float32), np.array([150, 178, 205], np.float32)
+yy, xx = np.mgrid[0:H, 0:W]
+oval = lambda cx, cy, rx, ry: ((xx - cx) / rx) ** 2 + ((yy - cy) / ry) ** 2
+page = np.tile(paper, (H, W, 1))
+# a wash of sky behind the bird: strongest in the middle, fading into the paper at its rim
+page += (sky - paper) * (np.clip(1.25 - np.sqrt(oval(300, 330, 240, 260)), 0, 1) * 0.9)[..., None]
+page[(yy > 560) & (yy < 620) & (xx > 150) & (xx < 450)] = (70, 90, 50)     # a strip of ground
+page[oval(300, 430, 110, 140) < 1] = (60, 45, 40)                          # the bird's body
+page[oval(300, 460, 60, 70) < 1] = (244, 240, 232)                         # its white belly, closed in by the body
+page[(np.abs(xx - 280) < 6) & (yy >= 560) & (yy < 575)] = (60, 45, 40)      # two legs down to the ground
+page[(np.abs(xx - 320) < 6) & (yy >= 560) & (yy < 575)] = (60, 45, 40)
+page[(xx >= 167) & (xx < 187) & (yy >= 420) & (yy < 446)] = (50, 40, 40)      # a mark of the print, 4 pixels from the body
+folder = tempfile.mkdtemp()
+scan = os.path.join(folder, 'scan.png')
+Image.fromarray(page.round().astype(np.uint8)).save(scan)
+SKY, BODY, BELLY, GROUND, PAPER, MARK = (300, 150), (300, 330), (300, 470), (200, 590), (40, 760), (175, 433)
+def alpha_at(ex):
+    x0, y0 = ex['page'][0], ex['page'][1]
+    a = np.asarray(ex['rgba'])[..., 3]
+    return {name: int(a[y - y0, x - x0])
+            for name, (x, y) in (('sky', SKY), ('body', BODY), ('belly', BELLY), ('ground', GROUND), ('paper', PAPER), ('mark', MARK))}
+def unchanged(ex):
+    x0, y0, x1, y1 = ex['page']
+    return bool(np.array_equal(np.asarray(ex['rgba'])[..., :3], np.asarray(Image.open(scan).convert('RGB'))[y0:y1, x0:x1]))
+out = {}
+for name, settings in (('plain', {}), ('wash', {'wash': [list(SKY)]}), ('washAndWhite', {'wash': [list(SKY)], 'white': [list(BELLY)]}),
+                       ('markLeftOut', {'wash': [list(SKY)], 'white': [list(BELLY)], 'leaveOut': [[161, 414, 189, 452]]})):
+    ex, card = cutter.cut_out(scan, settings)
+    inside, differ = cutter.kept_as_scanned(ex, card)
+    out[name] = {'alpha': alpha_at(ex), 'unchanged': unchanged(ex), 'keptWhole': inside, 'notTheScans': differ,
+                 'sameBytesTwice': cutter.cut(scan, settings) == cutter.cut(scan, settings),
+                 'drawnOnTheCard': int((np.asarray(card)[..., 3] > 0).sum()), 'keptLeft': ex['box'][0] + ex['page'][0]}
+print(json.dumps(out))
+`
+test('the cutter leaves a painted wash and a named rectangle out, keeps a pale part that is named, and changes no pixel, on a picture the test draws', {
+    skip: !canCut && `needs numpy, pillow and scipy for ${python} (scripts/plates/requirements.txt)`,
+}, () => {
+    const run = spawnSync(python, ['-c', WASH_ON_A_DRAWN_PICTURE], { cwd: root, encoding: 'utf8' })
+    assert.equal(run.status, 0, run.stderr)
+    const cuts = JSON.parse(run.stdout)
+    assert.deepEqual(cuts.plain.alpha, { sky: 255, body: 255, belly: 0, ground: 255, paper: 0, mark: 255 }, 'cut with no settings')
+    assert.deepEqual(cuts.wash.alpha, { sky: 0, body: 255, belly: 0, ground: 255, paper: 0, mark: 255 }, 'with the sky named as a wash')
+    assert.deepEqual(cuts.washAndWhite.alpha, { sky: 0, body: 255, belly: 255, ground: 255, paper: 0, mark: 255 }, 'with the belly named as white too')
+    assert.deepEqual(cuts.markLeftOut.alpha, { sky: 0, body: 255, belly: 255, ground: 255, paper: 0, mark: 0 }, 'with the mark left out as well')
+    for (const [name, cut] of Object.entries(cuts)) {
+        assert.ok(cut.unchanged, `${name}: a pixel of the scan has another colour in what was kept`)
+        assert.ok(cut.keptWhole > 10000, `${name}: ${cut.keptWhole} pixels kept whole`)
+        assert.equal(cut.notTheScans, 0, `${name}: pixels of the card that are kept whole and are not the scan's own`)
+        assert.ok(cut.sameBytesTwice, `${name}: the same scan and settings gave other bytes the second time`)
+    }
+    // Less is drawn on the card once the sky is left out, and more again with the belly.
+    assert.ok(cuts.wash.drawnOnTheCard < cuts.washAndWhite.drawnOnTheCard && cuts.washAndWhite.drawnOnTheCard < cuts.plain.drawnOnTheCard)
+    // And less by the mark, with the bird at the size it had: the ground under it is wider than the mark stood out.
+    assert.ok(cuts.markLeftOut.drawnOnTheCard < cuts.washAndWhite.drawnOnTheCard, 'as much is drawn with the mark left out as with it')
+    assert.equal(cuts.markLeftOut.keptLeft, cuts.washAndWhite.keptLeft)
 })
 
 // The interface strings. A missing row in a workbook breaks nothing on screen -- the English shows --
