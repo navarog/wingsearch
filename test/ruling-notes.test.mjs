@@ -213,6 +213,28 @@ test('a ruling that stood before the pipeline is never said to be drafted with a
   assert.ok(unchanged.some(grounded), 'no row with a record has the old file\'s words')
 })
 
+// The rule goes by a ruling's id, so it does not see a ruling of the old file that went into a ruling with a
+// new id. The curation step can do that: a plan merges two rulings of a card into one text and keeps one id.
+// Each such merge is named here and in the guide, so that the next one is looked at before its row says "drafted".
+const MERGED_INTO_A_NEW_ID = [{ card: 'Yellowhammer', old: '20191204', into: '20230910' }]
+
+test('an older ruling that a plan merged into a ruling with a new id is one the guide names', () => {
+  const before = json('scripts/rulings/before-pipeline.json').texts
+  const found = Object.entries(json('scripts/rulings/curation.json').plans)
+    .filter(([, plan]) => plan.applied)
+    .flatMap(([card, plan]) => (plan.superseded ?? []).map(gone => ({ card, old: gone.id, into: gone.merged_into })))
+    .filter(merge => before[merge.old] && !before[merge.into])
+  assert.deepEqual(found, MERGED_INTO_A_NEW_ID,
+    'an applied plan merged a ruling of the old file into a ruling with a new id, and the note says "drafted" of its row: ' +
+    'look at whether that holds, and name the row here and in CLAUDE.md')
+  const guide = read('CLAUDE.md')
+  for (const { card, old, into } of found) {
+    assert.ok(rows.some(row => row.id === into && row.on === card && drafted(row)), `${into} on ${card} says "drafted"`)
+    assert.ok(!rows.some(row => row.id === old && row.on === card), `${old} no longer stands on ${card}`)
+    for (const named of [card, `\`${old}\``, `\`${into}\``]) assert.ok(guide.includes(named), `CLAUDE.md names ${named}`)
+  }
+})
+
 test('the two sentences follow the record of the old file', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ruling-notes-'))
   try {

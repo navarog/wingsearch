@@ -200,6 +200,7 @@ has a source the note can give (an `https` address of one of the four sites the 
 the card data says "drafted with a language model" and "edited with a language model" of exactly the rows of which `scripts/rulings/drafted.py` says so,
 "drafted" of no ruling whose id stood in the file before the rulings pipeline,
 with the record of that file pinned,
+the one ruling of that file that a plan merged into a ruling with a new id is the one the guide names,
 and the record of commits fits the rows as they are;
 and the note's words are rows of every workbook and every language file,
 with no word written in the note's template.
@@ -1627,6 +1628,19 @@ So every ruling, in every place the site shows one, has a small mark after its s
   It goes by the id and not by the id and the card,
   because a ruling can be filed anew:
   five rows carry the id of a ruling that the old file had as a general one or under a card's name spelt another way.
+  It does not see a ruling of the old file whose place on its card a ruling with a new id has taken.
+  Two rows are such,
+  and both say "drafted":
+  `20230910` on Yellowhammer,
+  a model's sentence into which an applied plan of `curation.json` merged the old `20191204` with one clause of its text,
+  and `20191201` on Northern Bobwhite,
+  a model's sentence that took the place of the old `20191203a` in the commit that published it.
+  On 6 Dec 2026 those were the only two rows of the old file whose id no longer stood on their card.
+  `test/ruling-notes.test.mjs` fails on the next ruling of the old file that an applied plan merges into a new id,
+  so that its row is looked at;
+  a row that a commit replaces outright,
+  as one did Northern Bobwhite's,
+  is seen by no test.
   "Edited" says that a model changed the words and not by how much: by one name or by most of the text.
   The notebook imports the script and writes the two fields:
   `true` on a card's own ruling where one holds and nothing otherwise,
