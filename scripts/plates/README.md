@@ -110,7 +110,8 @@ quotes its words:
 ```
 
 The words are on the plate's own file page, or on the fetched page whose address is under `in`: a
-person's page, for a year of death the file page does not state, or a book's page. `died` has an
+person's page, for a year of death the file page does not state, a book's page or, for one
+name, the page that Wikispecies has for the card's species. `died` has an
 entry for every person the source names as an artist. The credit prints a title in its own
 capitals and a date in its own form ("1827–1838" for "between 1827 and 1838"); it adds nothing the
 words do not say. Where a page's date is the bracket of a catalogue and not the year of the
@@ -208,7 +209,11 @@ The record of such a plate is the same record, read from other files:
   *Pyrrhula pyrrhula* and also lists as *Pyrrhula pyrrhula europaea*, read here as the western
   race of the card's species, which is a judgement; the New Holland Honeyeater in an
   account that gives a name which Wikispecies has as an earlier name of the card's: that line
-  says that its last step rests on Wikispecies, whose page is not among the fetched files; and
+  says that its last step rests on Wikispecies, which volunteers write. Its page for the species
+  is a row of the fetch table, a `species` row and the one page of that host, and the record
+  quotes its "Certhia novaehollandiae (protonym)" under `read.name`, with a note; the test takes
+  a page of Wikispecies for the name of a bird whose line says that its tie rests on it, and for
+  nothing else; and
   the Savanna Hawk, whose plate in Temminck is lettered *Buse roussâtre* and whose account
   there is headed *Falco rutilans*, in an account whose list of names has the card's
   *Buteogallus meridionalis*).

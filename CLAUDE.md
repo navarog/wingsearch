@@ -4411,7 +4411,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Four of the seven stand there under the card's scientific name.
   The Savanna Hawk's (673), which Temminck's book heads *Falco rutilans*, stands in an account whose list of names has the card's *Buteogallus meridionalis*.
   The Bullfinch's (55) stands under *Pyrrhula europaea*, which is read as the western race of the card's *Pyrrhula pyrrhula*: that tie is a reading, and its line says what it rests on.
-  The line of card 316 says that the last step of its tie rests on Wikispecies, whose page is not among the fetched files.
+  The line of card 316 says that the last step of its tie rests on Wikispecies,
+  which volunteers write:
+  its page for the species is a row of the fetch table (a `species` row, the one page of that host),
+  and the record quotes its "Certhia novaehollandiae (protonym)" under `read.name`.
+  The test takes a page of Wikispecies for that and for nothing else: quoted for a bird's name, with a note, by a plate whose line says that its tie rests on it.
   `test/plates.test.mjs` fails on such a plate without a line and on a line that says a name is quoted where none is; that the old name is the card's bird is still a judgement, written down there.
   `evidence.names` is `printed` for these plates: the artists are those the plate prints, each with a year of death quoted from a fetched page.
   What the record states about rights is `pageSays.licence` with the field it stands in.
@@ -4664,7 +4668,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,
-  the pages of people and books a record quotes included.
+  the pages of people and books a record quotes and the one page of Wikispecies included.
   A record names its two rows and quotes, under `read`, the page's words for the artist, the work, the date, each year of death, where the scan comes from, and the licence and whom it asks to be named.
   What no fetched page states is not shown:
   no work,

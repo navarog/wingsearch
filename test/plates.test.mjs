@@ -466,9 +466,11 @@ test('a plate found by the bird\'s name whose file was uploaded again is held ba
 //     record the same way; a plate from a book at the Internet Archive has none, because its page is the
 //     record of the book, which the plates of the book share: a "book" row without a card;
 //   - a row for a card that has no record is refused;
-//   - a row without a card ("-") is a page about a person or a book, and is allowed only while a record or
-//     the hand review quotes it (its address under "in") or a record names it as its page; every page
+//   - a row without a card ("-") is a page about a person, a book or a species, and is allowed only while a
+//     record or the hand review quotes it (its address under "in") or a record names it as its page; every page
 //     quoted or named that way has its row;
+//   - a page about a species is a page of Wikispecies, where the last step of a name's tie can rest (the site
+//     owner's ruling), and Wikispecies is in the table for nothing else;
 //   - no address has a query, but for the picture of a leaf in the Internet Archive's book reader, which
 //     has no other address;
 //   - no row is a file of thumb.wikimedia.org, and no address is in the table twice.
@@ -491,6 +493,7 @@ const quotedPages = (records, review) => new Set([
 const PLAIN_ADDRESS = /^https:\/\/[^\s?#]+$/
 const ARCHIVE_MACHINE = /^(?:ia|dn)\d+\.(?:us|ca)\./
 const LEAF_PICTURE = /^https:\/\/[\w.-]+\.archive\.org\/BookReader\/BookReaderImages\.php\?id=[\w.-]+&[^\s#]+$/
+const WIKISPECIES_PAGE = /^https:\/\/species\.wikimedia\.org\/wiki\/[^\s?#]+$/
 
 /** What is wrong with a fetch table, held against the records and the hand review; nothing for a table that is whole. */
 function tableProblems(rows, records, review) {
@@ -505,8 +508,10 @@ function tableProblems(rows, records, review) {
         if (/\/\/thumb\.wikimedia\.org\//.test(row.address)) problems.push(`${where}: a file of thumb.wikimedia.org`)
         if (seen.has(row.address)) problems.push(`${where}: the address is in the table twice`)
         seen.add(row.address)
+        if ((row.what === 'species') !== WIKISPECIES_PAGE.test(row.address) || (row.what !== 'species' && /\/\/species\.wikimedia\.org\//.test(row.address)))
+            problems.push(`${where}: a page about a species is a page of Wikispecies, and Wikispecies is in the table for nothing else`)
         if (row.card_id === '-') {
-            if (!['person', 'book'].includes(row.what)) problems.push(`${where}: a row without a card is a person's page or a book's`)
+            if (!['person', 'book', 'species'].includes(row.what)) problems.push(`${where}: a row without a card is a person's page, a book's or a species'`)
             else if (!quoted.has(row.address)) problems.push(`${where}: a page that nothing reads`)
         } else if (!(row.card_id in records)) {
             problems.push(`${where}: a row for card ${row.card_id}, which has no record`)
@@ -560,10 +565,28 @@ test('every plate has its two rows in the fetch table, and the table has no row 
     }
     assert.deepEqual(table.filter(row => row.address.includes('thumb.wikimedia.org')), [])
     assert.ok(table.some(row => row.card_id in held), 'the table has no row of a plate that is held back')
-    // Every host in the table is one of the two sources'. The Internet Archive serves a book's files from machines
-    // of its own, which it names by a number (ia800605.us.archive.org, dn790002.ca.archive.org).
+    // Every host in the table is one of the two sources', but for one: Wikispecies, for the page of a species that the
+    // last step of a name's tie rests on. The Internet Archive serves a book's files from machines of its own, which it
+    // names by a number (ia800605.us.archive.org, dn790002.ca.archive.org).
     assert.deepEqual([...new Set(table.map(row => new URL(row.address).host.replace(ARCHIVE_MACHINE, '')))].sort(),
-        ['archive.org', 'commons.wikimedia.org', 'upload.wikimedia.org'])
+        ['archive.org', 'commons.wikimedia.org', 'species.wikimedia.org', 'upload.wikimedia.org'])
+    // A page of Wikispecies is quoted for a bird's name and for nothing else, with a note that says how its words are
+    // read, by a plate whose line under "species" says that its tie rests on Wikispecies; the page is the page of the
+    // card's scientific name.
+    const ofWikispecies = table.filter(row => row.what === 'species')
+    assert.ok(ofWikispecies.length > 0, 'no page of Wikispecies is in the table')
+    for (const [id, plate] of Object.entries(everything))
+        for (const [what, entries] of Object.entries(plate.read))
+            for (const entry of entries.filter(quote => /species\.wikimedia\.org/.test(quote.in ?? ''))) {
+                assert.equal(what, 'name', `${id}: Wikispecies is quoted for a name, not for read.${what}`)
+                assert.ok(entry.note?.trim(), `${id}: a quote of Wikispecies says how its words are read`)
+                assert.equal(entry.in, `https://species.wikimedia.org/wiki/${plate.scientific.replaceAll(' ', '_')}`, `${id}: the page of the card's species`)
+                assert.match(decisions.species[id]?.why ?? '', /rests on Wikispecies/, `${id}: the line under "species" says that the tie rests on Wikispecies`)
+                assert.ok(ofWikispecies.some(row => row.address === entry.in), `${id}: ${entry.in} is no row of the table`)
+            }
+    for (const [id, line] of Object.entries(decisions.species))
+        if (/rests on Wikispecies/.test(line.why ?? ''))
+            assert.ok(everything[id].read.name.some(entry => WIKISPECIES_PAGE.test(entry.in ?? '')), `${id}: the line rests on Wikispecies, and the record quotes no page of it`)
 })
 
 test('a fetch table that breaks the rule is told apart', () => {
@@ -586,6 +609,14 @@ test('a fetch table that breaks the rule is told apart', () => {
             /not a row of an address/],
         ['a person\'s page taken out while a record quotes it', table.filter(entry => entry.what !== 'person'), /quoted, and not in the table/],
         ['the same address twice', [...table, row('page')], /the address is in the table twice/],
+        // A page of Wikispecies: the page of a species, quoted, and nothing else of that host.
+        ['a page of Wikispecies that nothing reads', [...table, { ...table.find(entry => entry.what === 'species'), address: 'https://species.wikimedia.org/wiki/Passer_domesticus' }],
+            /species https:\/\/species\.wikimedia\.org\/wiki\/Passer_domesticus: a page that nothing reads/],
+        ['a page of Wikispecies as a person\'s page', table.map(entry => entry.what === 'species' ? { ...entry, what: 'person' } : entry),
+            /a page about a species is a page of Wikispecies, and Wikispecies is in the table for nothing else/],
+        ['a page of another host as the page of a species', table.map(entry => entry.what === 'species' ? { ...entry, address: 'https://en.wikipedia.org/wiki/New_Holland_honeyeater' } : entry),
+            /a page about a species is a page of Wikispecies, and Wikispecies is in the table for nothing else/],
+        ['the page of Wikispecies taken out while a record quotes it', table.filter(entry => entry.what !== 'species'), /species\.wikimedia\.org\/wiki\/\w+: quoted, and not in the table/],
         // A plate from a book at the Internet Archive.
         ['a book\'s record taken out while a plate rests on it', table.filter(entry => entry.address !== everything[FROM_A_BOOK].fetched.page.address),
             new RegExp(`^${FROM_A_BOOK}: 0 rows for the record of its book$`, 'm')],
@@ -617,9 +648,11 @@ test('what a credit shows is in the words its record quotes', () => {
     for (const [id, plate] of Object.entries(everything)) {
         for (const entry of Object.values(plate.read).flat()) {
             assert.ok(entry.words?.trim(), `${id}: a quote without words`)
-            // Another fetched page: one of Wikimedia Commons, or the text of the scan of a book at the Internet Archive.
+            // Another fetched page: one of Wikimedia Commons, the text of the scan of a book at the Internet Archive, or
+            // the page that Wikispecies has for a species (which the test of the fetch table holds to a bird's name).
             assert.ok(entry.in === undefined || /^https:\/\/commons\.wikimedia\.org\/wiki\/[^?#]+$/.test(entry.in)
-                || /^https:\/\/(?:ia|dn)\d+\.(?:us|ca)\.archive\.org\/\d+\/items\/([\w.-]+)\/\1_[\w.]+$/.test(entry.in), `${id}: ${entry.in}`)
+                || /^https:\/\/(?:ia|dn)\d+\.(?:us|ca)\.archive\.org\/\d+\/items\/([\w.-]+)\/\1_[\w.]+$/.test(entry.in)
+                || WIKISPECIES_PAGE.test(entry.in), `${id}: ${entry.in}`)
             // Words printed on the plate itself are read on its picture, so they name no page.
             assert.ok(entry.on === undefined || (entry.on === 'plate' && entry.in === undefined), `${id}: "on"`)
         }
@@ -832,7 +865,7 @@ const speciesProblems = (records, lines, rows) => {
         if (/quoted under read\.name/.test(line.why) !== fromAText.length > 0)
             found.push(`${id}: the line says that a name is quoted under read.name exactly where the record quotes one from a text`)
         for (const entry of fromAText)
-            if (!rows.some(row => row.address === entry.in && row.what === 'book')) found.push(`${id}: ${entry.in} is not a text of the fetch table`)
+            if (!rows.some(row => row.address === entry.in && ['book', 'species'].includes(row.what))) found.push(`${id}: ${entry.in} is not a text of the fetch table`)
         // The words a record gives as the plate's own are the plate's, and a remark about them stands beside them.
         for (const entry of plate.read.name)
             if (entry.on === 'plate' && /[()]/.test(entry.words) && /\b(gutter|scan|page)\b/.test(entry.words)) found.push(`${id}: a remark inside the plate's words`)
