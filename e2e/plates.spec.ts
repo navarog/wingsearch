@@ -168,7 +168,7 @@ const sourceLine = (say: (text: string) => string, source = 'Wikimedia Commons')
 const LIST_ABOUT = [
   'The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. '
     + 'Where a credit says "Edited for Wingsearch", the bird stood in a painted scene and the scene around it was removed; '
-    + 'nothing of the bird was changed. Every other plate is shown as it was drawn.',
+    + 'the bird was not redrawn or recoloured. Every other plate is shown as it was drawn.',
   'The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names '
     + 'the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet '
     + 'Archive it is the library that the record of the book there names as its contributor. The repository of this '

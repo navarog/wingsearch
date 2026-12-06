@@ -498,8 +498,8 @@ scripts/plates/cut-plate.py --check <folder with the fetched files> --jobs 8
 
 cuts every picture again from the file its record names and compares the bytes: the 403 of the
 first import, every plate from a book and every plate found by the bird's name, held back or not.
-For a plate whose record says `edit` it also measures that nothing of the bird was changed
-("Painted scenes", below). With `PLATES_FETCHED=<folder>` the data test runs it.
+For a plate whose record says `edit` it also measures that no pixel it kept whole was changed,
+and says how large a share of the pixels the cards draw that is ("Painted scenes", below). With `PLATES_FETCHED=<folder>` the data test runs it.
 
 A page of a book is not a file someone cropped to the plate: it has a caption, a plate number,
 margins, and in some books more. What a record's `cut` may set, and what was set for each book,
@@ -542,12 +542,18 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   legs stand apart from it), the plate is held back, for the reason the hand review left such
   plates out of the first import. Where only part of the bird is white and the rest still reads,
   the plate is in the pack: on the site's white ground the missing part reads as white. Ten
-  plates are of that kind: the head of the Bald Eagle, the flanks of the eiders, the shoulders
+  plates from books that were cut plainly are of that kind: the head of the Bald Eagle, the flanks of the eiders, the shoulders
   and thighs of the Pacific Sea-Eagle (card 466), the bellies of the Dovekies (477), the flank
   and collar of the Red-Breasted Merganser (199), the neck of the Grey Heron (142), the ruff and
   the wing patch of the Andean Condor (604), the neck stripes of the Lineated Woodpeckers (644),
   the head and neck of the Orinoco Goose (657) and the thigh patch of the Great Cormorant (393).
-  On a ground that is not white each of these would show a hole. The ten are plates from books.
+  Seven of the ten plates whose painted scene was left out are of that kind as well: the chin
+  stripe and the white of the undertail of the King Rail (158), the flank and the undertail of
+  the Ruff (214), the wing bands of the flying Willet and the face, neck and belly of the grey
+  one (252), the white of the breast and the flank of one Stubble Quail and the throat of the
+  other (346), a sliver of the flank of a Trumpeter Finch (437), a sliver of the chin and the
+  vent of the Indian Courser (462) and the throat, breast and belly of the Manx Shearwater (559).
+  On a ground that is not white each of these would show a hole.
   Of the 35 plates under a licence, laid on a coloured ground, three are of that kind too: the
   flanks and breast of the Maned Duck (311), the neck of the Pink-Eared Duck (324) and the neck
   and the white of the tail of the Great Hornbill (394).
@@ -622,34 +628,52 @@ kind is involved. What the settings can do:
   rest of a page that holds four pictures.
 - `wash` names places in a painted sky, water or mist. Such a wash is the paper tinted, so its
   colours lie on the line between the paper's colour and the wash's own; what is drawn in a colour
-  within `washTolerance` of that line is left out like the paper. Nothing is faded or blended: a
-  pixel of the scan is kept or it is not.
+  within `washTolerance` of that line is left out like the paper. No colour is changed: a pixel
+  of the scan is kept or it is not, and the edge of what is kept is soft, as on every plate (step
+  4 of the cutter). A pale part of the bird whose colour lies that close to the line goes with the
+  wash, unless `white` names it.
 - `white` names places in a pale part of the bird that would go with the paper or with the wash:
   the area there that the drawing closes in is kept as picture.
-- `leaveOut` names small rectangles of the page whose drawing is left out like the paper: a figure
-  number of the caption that stands in the grass, the painter's initials beside the perch. Never
-  over a part of the bird. The import takes it only in a record that says `edit`.
+- `leaveOut` names small rectangles of the page whose drawing is left out like the paper. It is
+  for what stands among what is kept and that the rules for small pieces cannot tell from a leaf: a
+  mark of the print (a figure number of the caption that stands in the grass, the painter's
+  initials beside the perch, a signature), or a piece of the scene that the wash step left (birds
+  of a far flock, a streak of far water, a far shore). A rectangle can lie a pixel or two from the
+  bird and is never over a part of it; where it crosses ground that is kept it leaves a straight
+  edge. The import takes it only in a record that says `edit`. What the rectangles of a cut hold
+  is said plate by plate: in the plate's row of `scenes` while the plate waits, and below once it
+  is in the pack.
 - `threshold`, `minArea` and `holeArea`, the cutter's three numbers, as for any plate.
 
 What is left is the bird with its perch or the patch of ground it stands on. Where a bird is drawn
 among the leaves of its bush or the grass of its bank, those are its perch and stay.
 
-**Every cut was judged against its scan** by a second reader than the one who chose its settings,
+<!-- rectangles -->
+No plate of the pack has a rectangle left out today. Eight of the nine cuts that wait have, and the
+row of each says what its rectangles are left out for. When such a plate comes into the pack, it gets
+a row here, `| bird (card) | what each rectangle holds |`: `test/plates.test.mjs` fails on a record
+whose cut leaves a rectangle out and that has none.
+<!-- /rectangles -->
+
+**Every cut was judged against its scan** a second time, apart from the choosing of its settings,
 at the scan's size and at the card's, on white and on a dark ground, by one list:
 
-1. The whole bird is there: bill, feet, tail tips, crest, with no part cut off by an edge and no
-   part see-through that is not white on the plate.
+1. The whole bird is there: bill, feet, tail tips, crest, with no part cut off by an edge. A part
+   that is white or pale on the plate can be see-through or thinned, where its colour is the
+   paper's or lies between the paper's and the wash's: it has to lie inside the bird's outline and
+   read as the bird's white on the site's white ground ("The cut", above, names those plates).
 2. No sky, and no scene beyond a perch or a patch of ground: no veil or grains of a wash, no block
    of landscape.
 3. No rim of paper colour or of the scene's colour round the bird.
-4. No pixel of the bird was changed. This one is measured (below).
+4. No kept pixel has another colour than the scan's. This one is measured (below), on the pixels
+   that are kept whole.
 5. At the size of a card in the list it reads as the card's bird.
 6. No caption, plate number, signature or frame line, and no animal of another kind.
 7. The box round what is kept is the box of the bird and its perch, within a few pixels: a card's
    page frames the plate by that box ("The frame on a card's page", below), and a speck left far
    from the bird would make the bird small in its frame.
 
-A plate whose first cut failed was cut once more with the reader's words at hand. A plate whose
+A plate whose first cut failed was cut once more with what was seen at hand. A plate whose
 second cut failed, or for which no setting of the cutter does it, is not shown: its row says
 `skipped`, and `why` says what was seen. Nothing is repaired by hand. One of the plates that wait
 had a third cut: the California Scrub-Jay's second cut was given up because the painter's initials
@@ -662,13 +686,23 @@ two lists to each other: a row of `scenes` that brings a plate in is refused unl
 that leaf says `edit`, and a record that says `edit`, or whose cut names a `wash`, is refused unless
 `scenes` brings its plate in. (So is a cut that names a `leaveOut` in a record without `edit`.)
 
-**Nothing of the bird is changed, and that is measured.** The cutter scales what it keeps once, to
+**No kept pixel is changed, and that is measured.** The cutter scales what it keeps once, to
 the card. For every plate that says `edit`, `cut-plate.py --check` scales the scan itself the same
-way and compares: every pixel of the card that is kept whole (not at the soft edge, where a kept
-pixel is mixed with nothing) has to have exactly the scan's colour (`kept_as_scanned()` in the
-cutter). For the 10 such plates of the pack that is 252,292 pixels in all, and none differs. The file is then written as a WebP of
-quality 80, like every picture of the pack, which is not lossless: the comparison is of the picture
-before that step, and the step is the same for an edited plate as for any other.
+way and compares: every pixel of the card that is kept whole has to have exactly the scan's colour
+(`kept_as_scanned()` in the cutter). A pixel counts as kept whole when everything the resize reads
+for it was kept. At an edge of what was kept the resize reads kept and left-out pixels together: a
+pixel there is a mix of them by its nature, partly see-through at the soft edge, and is not
+compared. For the 10 such plates of the pack, 252,292 of the 451,989 pixels the cards draw are kept
+whole (55.8%; from 19.5% to 73.7% a plate: a cut of thin twigs, leaves and grass is edge nearly
+everywhere, a cut with a block of ground is not), and none of them differs. The file is then
+written as a WebP of quality 80, like every picture of the pack, which is not lossless: the
+comparison is of the picture before that step, and the step is the same for an edited plate as for
+any other.
+
+**The measure does not say that the whole bird was kept.** What has the colour of the paper, or a
+colour between the paper's and the wash's, is left out, and a white or pale part of a bird can have
+such a colour: it is then see-through or thinned on the cut. That is what the look at each cut is
+for, and "The cut", above, names the plates that are kept with such a part gone.
 
 `test/plates.test.mjs` runs the cutter on a picture it draws (paper, an oval wash of sky, a strip
 of ground, a dark bird with a paper-white belly) where numpy, pillow and scipy are installed: the

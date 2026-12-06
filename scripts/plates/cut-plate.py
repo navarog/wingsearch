@@ -27,9 +27,11 @@ scaled to the card. That holds for a painted sky as for the paper: the step that
      big and small pieces again. A pale part of the bird that the record names ("white") is kept
      whatever its colour: the area there that the drawing closes in, or else the wash;
   3b. only where the record names them ("leaveOut"): what is drawn inside a rectangle the record
-     names is left out like the paper. That is for a mark of the print that stands among what is
-     kept and that the rules for small pieces cannot tell from a leaf: a figure number of the
-     caption, the painter's initials;
+     names is left out like the paper. That is for what stands among what is kept and that the
+     rules for small pieces cannot tell from a leaf: a mark of the print (a figure number of the
+     caption, the painter's initials, a signature), or a piece of the scene that step 3a left
+     (birds of a far flock, a streak of far water). Such a rectangle can lie close beside the
+     bird, and where it crosses ground that is kept it leaves a straight edge;
   4. inside the box around the kept components, drawn pixels (and small enclosed holes) become
      opaque and the paper transparent, with a soft edge, so the card's own background shows
      through;
@@ -48,7 +50,8 @@ What a record's "cut" may set, and nothing else:
   white      places in a pale part of the bird, in pixels of the turned page: the area there that
              the drawing closes in, or else the wash, is kept as picture;
   leaveOut   rectangles of the turned page, in pixels (left, top, right, bottom): what is drawn
-             in one is left out like the paper.
+             in one is left out like the paper, whether it is a mark of the print or a piece of
+             the scene.
 A record without "cut" was cut from the whole scan with the defaults. A record that names a wash
 or a rectangle to leave out says under "edit" what was left out, and the credit says that the
 plate was edited.
@@ -57,8 +60,12 @@ plate was edited.
 known by its SHA-256, as in check-fetched.py). It reads records.json and decisions.json, cuts
 every plate from the rendition its record names and fails where the bytes are not the picture the
 record pins, for the plates of the pack and for those that are held back. For a plate that was
-edited (a record with "edit") it also measures that nothing of the bird was changed: every pixel
-of the card that is kept whole has to be the scan's own pixel, scaled once (kept_as_scanned()).
+edited (a record with "edit") it also measures that no pixel it kept whole was changed: every pixel
+of the card that is kept whole has to be the scan's own pixel, scaled once (kept_as_scanned()), and
+it says how large a share of what the cards draw those pixels are. The rest lies at an edge of what
+was kept, where the resize reads kept and left-out pixels together. The measure does not say that
+the whole bird was kept: a pale part of a bird that has the colour of the paper or of the wash is
+left out with them, and that is for whoever looks at the cut to see.
 
 The result is byte for byte the same only with the versions scripts/plates/requirements.txt pins
 (numpy, pillow, scipy): another version may round a pixel another way.
@@ -336,7 +343,7 @@ def to_card(ex, pad=0.03):
 
 
 def kept_as_scanned(ex, card, pad=0.03):
-    """(the card's pixels that are kept whole, how many of them are not the scan's own).
+    """(the card's pixels that are kept whole, how many of them are not the scan's own, the pixels the card draws).
 
     Step 5 scales what was kept to the card with one resize. Here the scan itself, with nothing
     left out, is cropped to the same box and resized the same way; a pixel of the card is the
@@ -363,7 +370,7 @@ def kept_as_scanned(ex, card, pad=0.03):
     inside = np.asarray(Image.fromarray((whole * 255).astype(np.uint8)).resize((nw, nh), Image.BOX)) == 255
     inside &= got[..., 3] == 255
     differs = np.abs(got[..., :3].astype(np.int16) - scan).max(axis=2) > 0
-    return int(inside.sum()), int((inside & differs).sum())
+    return int(inside.sum()), int((inside & differs).sum()), int((drawn[..., 3] > 0).sum())
 
 
 def webp_bytes(img, quality=80):
@@ -413,7 +420,7 @@ def cut(scan, settings=None):
 
 
 def _cut_again(job):
-    """(what is wrong with the cut, or None; for an edited plate, its pixels kept whole and how many are not the scan's)."""
+    """(what is wrong with the cut, or None; for an edited plate, its pixels kept whole, how many are not the scan's, the pixels it draws)."""
     key, bird, scan, settings, pinned, edited = job
     ex, card = cut_out(scan, settings)
     data = webp_bytes(card)
@@ -456,8 +463,12 @@ def check(folder, jobs=1):
         sys.exit("\n".join(problems) + f"\n{len(problems)} problem(s).")
     print(f"{len(records)} pictures are what this script cuts from the fetched files with the records' settings.")
     measures = [measure for _, measure in done if measure]
-    print(f"{len(measures)} of them are plates that were edited: {sum(inside for inside, _ in measures)} of their pixels are kept whole, "
-          "and each is the scan's own pixel after the one resize.")
+    if measures:
+        whole, drawn = sum(inside for inside, _, _ in measures), sum(drawn for _, _, drawn in measures)
+        shares = [100 * inside / drawn for inside, _, drawn in measures]
+        print(f"{len(measures)} of them are plates that were edited: {whole} of the {drawn} pixels their cards draw are kept whole "
+              f"({100 * whole / drawn:.1f}%; from {min(shares):.1f}% to {max(shares):.1f}% a plate), "
+              "and each of those is the scan's own pixel after the one resize.")
 
 
 def main():

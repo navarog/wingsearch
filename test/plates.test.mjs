@@ -1803,9 +1803,20 @@ test('every picture is what the cutter makes of the fetched file with the record
         { cwd: root, encoding: 'utf8' })
     assert.equal(run.status, 0, run.stderr)
     assert.match(run.stdout, new RegExp(`^${Object.keys(everything).length} pictures are what this script cuts`))
-    // The plates that were edited, measured: nothing of what is kept whole is another pixel than the scan's.
+    // The plates that were edited, measured: nothing of what is kept whole is another pixel than the scan's. The
+    // script says how many pixels that is and how large a share of what the cards draw, and the documents that give
+    // those numbers give the script's.
     const edited = Object.values(everything).filter(plate => plate.edit).length
-    assert.match(run.stdout, new RegExp(`^${edited} of them are plates that were edited: \\d+ of their pixels are kept whole, and each is the scan's own pixel`, 'm'))
+    const measured = run.stdout.match(new RegExp(`^${edited} of them are plates that were edited: (\\d+) of the (\\d+) pixels their cards draw are kept whole `
+        + `\\((\\d+\\.\\d)%; from (\\d+\\.\\d)% to (\\d+\\.\\d)% a plate\\), and each of those is the scan's own pixel`, 'm'))
+    assert.ok(measured, run.stdout)
+    const [whole, drawn, share, least, most] = measured.slice(1)
+    const grouped = number => Number(number).toLocaleString('en-US')
+    for (const path of ['scripts/plates/README.md', 'CLAUDE.md']) {
+        const text = read(path).replace(/\s+/g, ' ')
+        assert.ok(text.includes(`${grouped(whole)} of the ${grouped(drawn)} pixels`), `${path} does not give the measured ${grouped(whole)} of the ${grouped(drawn)} pixels`)
+        assert.ok(text.includes(`(${share}%`) && text.includes(`${least}%`) && text.includes(`${most}%`), `${path} does not give the measured shares ${share}%, ${least}% and ${most}%`)
+    }
 })
 
 // The step that leaves a painted wash out is arithmetic on the colours of the scan, and it is shown here on a
@@ -1854,8 +1865,8 @@ out = {}
 for name, settings in (('plain', {}), ('wash', {'wash': [list(SKY)]}), ('washAndWhite', {'wash': [list(SKY)], 'white': [list(BELLY)]}),
                        ('markLeftOut', {'wash': [list(SKY)], 'white': [list(BELLY)], 'leaveOut': [[161, 414, 189, 452]]})):
     ex, card = cutter.cut_out(scan, settings)
-    inside, differ = cutter.kept_as_scanned(ex, card)
-    out[name] = {'alpha': alpha_at(ex), 'unchanged': unchanged(ex), 'keptWhole': inside, 'notTheScans': differ,
+    inside, differ, drawn = cutter.kept_as_scanned(ex, card)
+    out[name] = {'alpha': alpha_at(ex), 'unchanged': unchanged(ex), 'keptWhole': inside, 'notTheScans': differ, 'drawn': drawn,
                  'sameBytesTwice': cutter.cut(scan, settings) == cutter.cut(scan, settings),
                  'drawnOnTheCard': int((np.asarray(card)[..., 3] > 0).sum()), 'keptLeft': ex['box'][0] + ex['page'][0]}
 print(json.dumps(out))
@@ -1874,6 +1885,9 @@ test('the cutter leaves a painted wash and a named rectangle out, keeps a pale p
         assert.ok(cut.unchanged, `${name}: a pixel of the scan has another colour in what was kept`)
         assert.ok(cut.keptWhole > 10000, `${name}: ${cut.keptWhole} pixels kept whole`)
         assert.equal(cut.notTheScans, 0, `${name}: pixels of the card that are kept whole and are not the scan's own`)
+        // The measure is of the pixels that are kept whole, which is not all the card draws: it says how many that is.
+        assert.equal(cut.drawn, cut.drawnOnTheCard, `${name}: the measure counts other pixels than the card draws`)
+        assert.ok(cut.keptWhole < cut.drawn, `${name}: every pixel the card draws counts as kept whole`)
         assert.ok(cut.sameBytesTwice, `${name}: the same scan and settings gave other bytes the second time`)
     }
     // Less is drawn on the card once the sky is left out, and more again with the belly.
@@ -2068,10 +2082,66 @@ test('what the list of all credits says about the pack is true of it', () => {
     // plates of Wikimedia Commons whose vignette the plain cut kept. The plates it is true of are those the list of
     // painted scenes brings in, and the words the site has for the edit begin as the paragraph quotes them.
     says('Where a credit says "Edited for Wingsearch", the bird stood in a painted scene and the scene around it was removed; '
-        + 'nothing of the bird was changed. Every other plate is shown as it was drawn.')
+        + 'the bird was not redrawn or recoloured. Every other plate is shown as it was drawn.')
     assert.ok(scenesIn.length > 0 && scenesIn.every(row => manifest[row.card]?.edited === 'scene'))
     const editText = /scene: '(Edited for Wingsearch: [^']+)'/.exec(read('src/app/plates/plates.service.ts'))?.[1]
     assert.ok(editText && strings.includes(editText), 'the words the site has for an edited plate are not a string of the pack')
+})
+
+// What is said of an edited plate is what was done and what was measured, and no more. The cutter leaves the scene
+// out and keeps the scan's own pixels; the measure is of the pixels that are kept whole, which is a share of what a
+// card draws; a pale part of a bird can go with the paper or the wash; the edge of every cut is soft. So no text of
+// the pack says that nothing of the bird was changed, or that nothing is faded or blended, and the texts that give
+// the measure give it as a share.
+test('no text says more of an edited plate than was done and measured', () => {
+    const texts = ['README.md', 'CLAUDE.md', 'scripts/plates/README.md', 'i18n/README.md', 'scripts/plates/cut-plate.py', 'scripts/plates/import-plates.py',
+        'scripts/plates/decisions.json', 'src/app/plates/plate-credits-dialog.component.html', 'e2e/plates.spec.ts', 'e2e/README.md']
+    const tooMuch = [/nothing of the bird (was|is) changed/i, /no pixel of the bird was changed/i, /(is|are) faded,? (or )?blended/i,
+        /by a second reader/i]
+    for (const path of texts) {
+        const text = read(path).replace(/\s+/g, ' ')
+        for (const pattern of tooMuch) assert.ok(!pattern.test(text), `${path} says "${text.match(pattern)?.[0]}"`)
+    }
+    for (const string of strings)
+        for (const pattern of tooMuch) assert.ok(!pattern.test(string), `a string of the pack says "${string.match(pattern)?.[0]}"`)
+    // The documents that speak of the measure say what it is of.
+    for (const path of ['CLAUDE.md', 'scripts/plates/README.md'])
+        assert.match(read(path).replace(/\s+/g, ' '), /pixels the cards draw/, `${path} does not say how much of what the cards draw the measure covers`)
+})
+
+// A rectangle a cut leaves out ("leaveOut") holds a mark of the print or a piece of the scene, and which is said
+// plate by plate: in the row of "scenes" while the plate waits, and in the folder's README, between its two marks,
+// once the plate is in the pack.
+test('what a rectangle that a cut leaves out holds is said for each plate that has one', () => {
+    const readme = read('scripts/plates/README.md')
+    const table = readme.slice(readme.indexOf('<!-- rectangles -->'), readme.indexOf('<!-- /rectangles -->'))
+    assert.ok(table.startsWith('<!-- rectangles -->'), 'scripts/plates/README.md no longer has the place for what the rectangles hold')
+    const withRectangles = Object.keys(everything).filter(id => everything[id].cut?.leaveOut)
+    for (const id of withRectangles) {
+        assert.ok(everything[id].edit, `${id}: a rectangle is left out of a plate that does not say it was edited`)
+        assert.match(table, new RegExp(`^\\| ${everything[id].bird.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')} \\(${id}\\) \\| \\S`, 'm'),
+            `${id} ${everything[id].bird}: scripts/plates/README.md does not say what the rectangles of its cut hold`)
+    }
+    const rows = [...table.matchAll(/^\| .*? \((\d+)\) \|/gm)].map(([, id]) => id)
+    assert.deepEqual(rows.filter(id => !withRectangles.includes(id)), [], 'a row for a plate whose cut leaves no rectangle out')
+    for (const row of scenesWaiting.filter(row => row.cut.leaveOut))
+        assert.match(row.why, /rectangles? (is|are|of the page are) left out for /, `${row.card} ${row.bird}: the row does not say what its rectangles are left out for`)
+})
+
+// A white part of a bird goes with the paper, and with a painted scene left out it can go with the wash. The folder's
+// README names the edited plates that are kept with such a part gone: each named is an edited plate of the pack, and
+// the two numbers of the sentence are the number named and the number of edited plates.
+test('the edited plates that the README names as kept with a white part gone are edited plates of the pack', () => {
+    const said = read('scripts/plates/README.md').replace(/\s+/g, ' ')
+        .match(/(\w+) of the (\w+) plates whose painted scene was left out are of that kind as well: (.*?)\. On a ground that is not white/)
+    assert.ok(said, 'scripts/plates/README.md no longer names the edited plates that are kept with a white part gone')
+    const NUMBER = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 }
+    const number = word => NUMBER[word.toLowerCase()] ?? Number(word)
+    const named = [...said[3].matchAll(/\((\d+)\)/g)].map(([, id]) => id)
+    assert.equal(number(said[1]), named.length, 'the number of plates the sentence names')
+    assert.equal(number(said[2]), scenesIn.length, 'the number of plates whose painted scene was left out')
+    assert.deepEqual(named.filter(id => !(plates[id]?.edit)), [], 'named, and not an edited plate of the pack')
+    assert.equal(new Set(named).size, named.length)
 })
 
 // What check-fetched.py makes of the file history of a file page of Wikimedia Commons, shown on a folder the

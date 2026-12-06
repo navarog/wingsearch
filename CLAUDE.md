@@ -215,6 +215,8 @@ a credit says what the record of a book holds about rights exactly where that re
 a plate that is held back has a reason and no picture,
 a plate whose painted scene was left out says so in its record and in its credit,
 and only such a plate does,
+no text says more of an edited plate than was done and measured,
+what a rectangle that a cut leaves out holds is said for each plate that has one,
 every painted scene of the books has its state under `scenes` in `decisions.json`,
 a painted scene whose cut waits is not in the pack and a record of its leaf is held back,
 what was kept of the first import is unchanged,
@@ -247,7 +249,8 @@ where numpy,
 pillow and scipy are installed in the versions the cutter pins,
 `scripts/plates/cut-plate.py --check`,
 which cuts every picture again from its scan and compares the bytes,
-and for every edited plate measures that each pixel it kept whole is the scan's own.
+and for every edited plate measures that each pixel it kept whole is the scan's own,
+and holds the share of the cards' pixels that this covers to the number the documents give.
 Where those three packages are installed it also runs the cutter on a picture it draws:
 a painted wash and a named rectangle are left out,
 a pale part of the bird that is named is kept,
@@ -3723,8 +3726,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   pillow and scipy in the versions of `scripts/plates/requirements.txt`,
   which is why the data test runs it only with `PLATES_FETCHED` set and skips it where they are missing.
   **Every cut has to be looked at**: a white bird on white paper is cut away with the paper, and a bird in a painted scene has no paper behind it, so that the plain cut keeps the scene as a block.
-  At least thirteen plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Pacific Sea-Eagle's shoulders, the Maned Duck's flanks),
-  ten of the plates from books and three of those under a licence:
+  At least twenty plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head,
+  the Pacific Sea-Eagle's shoulders,
+  the Maned Duck's flanks,
+  the Manx Shearwater's throat and breast),
+  ten of the plates from books that were cut plainly,
+  seven of the ten whose painted scene was left out and three of those under a licence:
   on the site's white ground the part reads as white,
   and on any other ground it would be a hole.
   The folder's README says how each book's plates were cut and what was seen.
@@ -3750,8 +3757,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `box` for what a straight line can leave out,
   `wash` for places in a painted sky or water (what is drawn in a colour between the paper's and the wash's own is left out like the paper),
   `white` for a pale part of the bird that would go with the wash,
-  and `leaveOut` for a small rectangle that holds a figure number of the caption or the painter's initials among what is kept.
-  A pixel of the scan is kept or it is not: none is faded, blended, redrawn or recoloured, and no model is in it.
+  and `leaveOut` for a small rectangle that holds,
+  among what is kept,
+  a mark of the print (a figure number of the caption, the painter's initials, a signature) or a piece of the scene that the wash step left (birds of a far flock, a streak of far water).
+  Such a rectangle can lie a pixel or two from the bird and is never over a part of it, and where it crosses ground that is kept it leaves a straight edge.
+  What the rectangles of a cut hold is said plate by plate, in the plate's row of `scenes` while it waits and in the folder's README once it is in the pack; no plate of the pack has one today.
+  A pixel of the scan is kept or it is not, with the soft edge every cut has: none is redrawn or recoloured, and no model is in it.
   What is left is the bird with its perch or the patch of ground it stands on.
   **Such a plate is not the plate as it was printed, so it says so.**
   Its record has `"edit": "scene"`,
@@ -3764,18 +3775,25 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and a record that says `edit`,
   or whose cut names a `wash` or a `leaveOut`,
   is refused without the row.
-  **Nothing of the bird is changed, and that is measured.**
+  **No kept pixel is changed, and that is measured.**
   The cutter scales what it keeps once, to the card.
-  For every edited plate `cut-plate.py --check` scales the scan itself the same way and requires every pixel of the card that is kept whole to have exactly the scan's colour (`kept_as_scanned()`);
-  for the 10 such plates of the pack that is 252,292 pixels,
-  and none differs.
+  For every edited plate `cut-plate.py --check` scales the scan itself the same way and requires every pixel of the card that is kept whole to have exactly the scan's colour (`kept_as_scanned()`).
+  A pixel at an edge of what was kept is a mix of kept and left-out pixels by its nature and is not compared.
+  For the 10 such plates of the pack, 252,292 of the 451,989 pixels the cards draw are kept whole (55.8%; from 19.5% to 73.7% a plate), and none of them differs.
+  **The measure does not say that the whole bird was kept**:
+  what has the colour of the paper,
+  or a colour between the paper's and the wash's,
+  is left out,
+  and a white or pale part of a bird that has such a colour is see-through or thinned on the cut.
+  That is what the look at each cut is for.
   The file is then written as a WebP of quality 80, like every picture of the pack, which is not lossless: the comparison is of the picture before that step.
-  **Every cut was judged against its scan by a second reader than the one who chose its settings**,
+  **Every cut was judged against its scan a second time,
+  apart from the choosing of its settings**,
   by the list the folder's README has:
-  the whole bird,
+  the whole bird (a white or pale part of it can be see-through, inside its outline),
   no sky and no scene beyond a perch or a patch of ground,
   no rim of paper or scene colour,
-  no pixel of the bird changed,
+  no kept pixel of another colour than the scan's,
   the card's bird at the size of a card,
   no caption,
   plate number or signature,

@@ -192,7 +192,8 @@ def places(value):
 # box of the page, the cutter's own three numbers, and for a bird in a painted scene the places in
 # a wash that is left out with the paper (with how near to its colours still counts), the
 # places in a pale part of the bird that is kept, and rectangles of the page whose drawing is left
-# out like the paper (a figure number of the caption among the grass, the painter's initials).
+# out like the paper (a mark of the print, such as a figure number of the caption or the painter's initials,
+# or a piece of the scene that the wash step left).
 CUT = {'turn': lambda value: value in (90, 180, 270),
        'box': lambda value: isinstance(value, list) and len(value) == 4 and all(isinstance(n, int) and n >= 0 for n in value)
        and value[0] < value[2] and value[1] < value[3],
