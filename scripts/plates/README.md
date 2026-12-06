@@ -693,11 +693,11 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-460 of the 475 plates have a larger picture: 444 from the scan's own pixels and 16
-enlarged by an upscaler. 15 keep the card's picture: 10 because the scan has hardly more of the
+456 of the 475 plates have a larger picture: 456 from the scan's own pixels and none
+enlarged by an upscaler. 19 keep the card's picture: 14 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
 and the 5 plates of the last import, for which none has been cut yet.
-Together the larger pictures are 39.8 MB (the card's pictures are 14.5 MB); the mean is 86 kB and
+Together the larger pictures are 38.7 MB (the card's pictures are 14.5 MB); the mean is 85 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -720,8 +720,7 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
-the 456 larger pictures that the scans' own pixels give are 50.6 MB (the pack has 444 of them: for
-12 plates it has an enlarged picture instead). Two ways lead under 40, fewer pixels or
+the 456 larger pictures that the scans' own pixels give are 50.6 MB. Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -748,13 +747,14 @@ colour than the card's picture is.
 | 40 | 80 | 38.3 MB | 7.77 | 53 |
 | 45 | 55 | 38.1 MB | 8.00 | 48 |
 
-45 and 70 is the pair that leaves room for the pictures an upscaler enlarged (below), with which
-the pack's larger pictures are 39.8 MB; the pairs under 40 MB differ by little. At these qualities no picture is
+45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
+upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
+the pairs under 40 MB differ by little. At these qualities no picture is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 85 kB, so the pack has room for two more.
+**When the 40 MB are full.** A larger picture is about 85 kB, so the pack has room for some fifteen more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -803,12 +803,14 @@ Some scans are small: the bird has fewer pixels in them than a phone draws, and 
 the scan's own pixels is then still drawn enlarged, or is not worth a file at all. Where the scan
 has less than two thirds of `PAGE_BOX` (`UPSCALE_BELOW`, 0.67), or too little for a larger picture
 of its own (`WORTH`), `upscale-plate.py` may enlarge the cut-out with a network that was trained to
-enlarge photographs. 52 plates of the pack are of that kind, and 16 of them have such a
-picture. **It is the one place in the pack where a picture holds pixels that are not the scan's**,
-so the picture says so wherever it is drawn (the credit under it on the bird's page, and its row in
-the list of credits: "Upscaled for Wingsearch"), it is only ever the larger picture of a card's
-page (the card, the list and the puzzle show the card's picture, which is the scan's pixels), and
-what the script may do is narrow.
+enlarge photographs. 52 plates of the pack are of that kind. **None of them has such a picture
+today**: every one that was made failed one of the checks below, the last sixteen at a closer look
+("What was kept out"). The script, the rule and the credit's line are here for an upscaler that
+passes them. **It would be the one place in the pack where a picture holds pixels that are not the
+scan's**, so such a picture says so wherever it is drawn (the credit under it on the bird's page,
+and its row in the list of credits: "Upscaled for Wingsearch"), it is only ever the larger picture
+of a card's page (the card, the list and the puzzle show the card's picture, which is the scan's
+pixels), and what the script may do is narrow.
 
 **What goes in and what comes out.** In: the cut-out at the scan's own pixels, with the paper
 around the bird as the scan has it. Nothing else: no text, no second picture, no setting that says
@@ -837,21 +839,31 @@ looked at is the file. Never more than twice the scan.
    larger size, resized as every picture here is (`outline()` in `cut-plate.py`), and where the mask
    says "nothing" the picture holds nothing. The check compares the file's alpha with it, pixel for
    pixel.
-3. *A look.* Every enlarged picture was looked at beside its cut-out, whole on white and on a dark
-   ground and in six parts at twice the size, pixel for pixel, by a reader who was given the two
-   pictures and one question: was anything added, repainted or changed in kind (an eye, a bill, the
-   feet, a feather pattern turned into another texture, lettering made into other letters, a halo
-   along an edge, the seam of a tile)? **It is the check that kept most of them
-   out**: of the 49 enlarged pictures that passed the numbers, the look kept 33 out. Most often
-   the grain of the print (the stipple of a lithograph, the dots of a halftone) was drawn as hatching or
-   as worm-like lines; made small again that is the grain once more, which is why the first check
-   cannot see it. Eyes were drawn as rings, and the unreadable remains of a caption as letters. A
-   finding of any size by any reader keeps a picture out, and so does a place that both readers of a
-   picture passed and both named as one they could not vouch for (cards 40 and 146). Every picture that is
-   in the pack was passed by two readers who knew nothing of each other, and by at least one of them
-   as the file the pack has (some first readers saw the same picture written at a lower quality). The readers were not
-   people: each was a fresh run of a language model that was given nothing but the pictures and the
-   question.
+3. *A look.* Every enlarged picture is looked at beside its cut-out by two readers who know
+   nothing of each other and are given the two pictures and one question: was anything added,
+   repainted or changed in kind (an eye, a bill, the feet, a feather pattern turned into another
+   texture, lettering made into other letters, a halo along an edge, the seam of a tile)? A finding
+   of any size by any reader keeps a picture out, and so does a place that both readers passed and
+   both named as one they could not vouch for. **It is the check that kept every picture out
+   that the numbers had passed**, all 49. What it finds is the grain of the print (the stipple of a
+   lithograph, the dots of a halftone), which in the cut-out is a checker of pixels without a
+   direction, drawn as hatching, as regular bars, as a net or as worm-like lines; a line one pixel
+   wide drawn as a bundle of fine lines; eyes drawn as rings, and the unreadable remains of a
+   caption as letters. Made small again all of that is the grain once more, which is why the first
+   check cannot see it.
+   **The look has to be close.** The first one showed each picture whole, on white and on a dark
+   ground, and in six parts at twice the size. It kept 33 pictures out and passed 16, which were in
+   the pack for a time. At twice the size a checker of single pixels and fine hatching look alike:
+   a later look at those sixteen at eight times, pixel for pixel, found the same change in every
+   one of them, and they were taken out. So a look has to be made at eight times the size, the
+   cut-out as blocks beside the enlarged picture, at the places where the enlarged picture has the
+   most fine texture that the cut-out lacks and that is not an edge (the closer look had three
+   such places of thirteen pictures and twelve of the other three: nine by the share of fine
+   texture that was added, three by its amount). The whole picture and its parts at twice the size
+   are for what such places miss, and are not enough alone. The script that picked the places and
+   drew them is not in this repository. The readers were not people: each was a fresh run of a
+   language model that was given nothing but the pictures and the question. No person has looked
+   at an enlarged picture.
 
 And it has to help: an enlarged picture is taken only where its edges are at least `HELPS`
 (1.25) times as strong as those of the cut-out enlarged plainly, which is what a browser
@@ -872,11 +884,15 @@ with the cut-out made twice as large plainly before it was fitted to the page.
 4.0 is above the worst block of the plain enlargement itself. The networks that were trained on worn
 photographs reach 1.12 in `edges` at the most, because they smooth the grain of the print away.
 
-**What was kept out.** Of the 52 plates, 16 have an enlarged picture (cards 7, 28, 44, 69, 73, 105, 123, 153, 183, 189, 254, 257, 279, 476, 496 and 518).
+**What was kept out.** Of the 52 plates, none has an enlarged picture.
 2 failed the first check in one block each (cards 487 and 573: 4.94 and 4.08, where the network
 drew the fine parallel lines of a feather harder than the scan has them), 1 was not clearly sharper
-(card 236: 1.2), and the look kept 33 out (cards 40, 54, 63, 67, 72, 97, 115, 130, 134, 146, 157, 161, 175, 200, 201, 221, 225, 234, 246, 310, 328, 358, 369, 454, 473, 480, 506, 521, 550, 574, 580, 591 and 593).
-Of those 36, 26 have a larger picture of the scan's own pixels and 10 keep the card's picture.
+(card 236: 1.2), the first look kept 33 out (cards 40, 54, 63, 67, 72, 97, 115, 130, 134, 146, 157, 161, 175, 200, 201, 221, 225, 234, 246, 310, 328, 358, 369, 454, 473, 480, 506, 521, 550, 574, 580, 591 and 593),
+and the closer look the 16 that the first had passed (cards 7, 28, 44, 69, 73, 105, 123, 153, 183, 189, 254, 257, 279, 476, 496 and 518:
+thirteen by one reader at three places each, and cards 28, 476 and 518 by two more readers at twelve).
+Of the 52, 38 have a larger picture of the scan's own pixels and 14 keep the card's picture.
+`test/plates-large.test.mjs` names the 49 that a look kept out and fails on an enlarged picture of
+one of them: a picture of such a plate comes back only by a change of that list, with a new look.
 No plate whose scan is under a licence that asks for credit is enlarged, and the import refuses one that
 is: such a credit says that the picture was cut from the scan and that nothing in it was redrawn.
 
@@ -885,7 +901,7 @@ renditions of a set width (for these 52 plates 500 or 960 pixels), and for each 
 fetched file page says that the source's own file is larger: for 47 of them it has all the pixels
 `PAGE_BOX` asks for. A plate whose scan is fetched again at a larger width (a new row of
 `fetched.tsv`, the record's hashes and its cut made again) gets a larger picture of real pixels,
-and its enlarged picture, where it has one, goes.
+and needs no upscaler.
 
 **The network** is Swin2SR, the model its authors trained for "classical image super-resolution"
 by a factor of two: to give back a photograph that was made half as large, as close to it as it

@@ -778,6 +778,13 @@ the bird's box alone,
 with more pixels,
 for a screen with more device pixels than CSS pixels).
 It opens plates of each kind, picked from the build's own credits: with a larger picture from the scan, with one an upscaler enlarged, and without one.
+The pack has no plate that an upscaler enlarged,
+so the spec makes some up:
+it serves the build's file of credits with the mark `upscaled` on every plate whose scan is small enough for an upscaler and that has a larger picture of its scan's own pixels,
+which is all the page knows of an upscaler,
+and changes nothing else;
+once the pack has such a plate,
+nothing is made up.
 At 1,
 1.25,
 1.5,

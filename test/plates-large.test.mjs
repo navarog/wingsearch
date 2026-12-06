@@ -196,6 +196,31 @@ test('a larger picture that an upscaler enlarged says by what, is at most twice 
     }
 })
 
+// The third check of an enlarged picture is a look at it beside its cut-out, and a finding of any
+// size keeps the picture out. What the look finds, the numbers cannot: the grain of the print, a
+// checker of pixels without a direction, drawn as hatching, as bars or as a net. The first look, at
+// twice the size, kept 33 plates out and passed 16, which were in the pack for a time; a closer
+// look, at eight times, found the same change in every one of the 16. An enlarged picture of one
+// of these 49 plates comes back only by a change of this list, which is to say with a new look.
+const KEPT_OUT_BY_A_LOOK = {
+    first: [40, 54, 63, 67, 72, 97, 115, 130, 134, 146, 157, 161, 175, 200, 201, 221, 225, 234, 246, 310, 328, 358, 369, 454, 473, 480, 506,
+        521, 550, 574, 580, 591, 593],
+    closer: [7, 28, 44, 69, 73, 105, 123, 153, 183, 189, 254, 257, 279, 476, 496, 518],
+}
+test('no plate has an enlarged picture that a look kept out, and the README names the same plates', () => {
+    const { first, closer } = KEPT_OUT_BY_A_LOOK
+    const keptOut = [...first, ...closer]
+    assert.equal(new Set(keptOut).size, keptOut.length, 'a plate is in the list twice')
+    for (const id of keptOut)
+        assert.ok(everything[id], `${id} is no plate`)
+    assert.deepEqual(enlarged.filter(id => keptOut.includes(Number(id))), [], 'enlarged pictures of plates a look kept out')
+    const listed = cards => `${cards.slice(0, -1).join(', ')} and ${cards.at(-1)}`
+    const notes = read('scripts/plates/README.md').replace(/\s+/g, ' ')
+    assert.ok(notes.includes(`the first look kept ${first.length} out (cards ${listed(first)})`), 'the README\'s list of the first look')
+    assert.ok(notes.includes(`the closer look the ${closer.length} that the first had passed (cards ${listed(closer)}:`), 'the README\'s list of the closer look')
+    assert.ok(notes.includes(`**It is the check that kept every picture out that the numbers had passed**, all ${keptOut.length}.`), 'the README\'s count')
+})
+
 // The page lays the larger picture where the bird's box of the card's picture lies and has it fill
 // that place, so the two have to be one shape: the same cut at two sizes.
 test('a larger picture has the shape of the bird\'s box in the card\'s picture', () => {
@@ -451,10 +476,37 @@ test('a plate that is held back has no larger picture in the pack: the import ta
 
 // ---- The cut, with the scans at hand ---------------------------------------------------------------
 // Whether a larger picture is the cut of its scan can only be said with the scan. With the folder of
-// the fetched files, the cutter's check is run on three plates as they are, which pass, and on
-// changed copies: a pinned hash that is not the cut's, a picture where the scan has too little for
-// one, and an enlarged picture under numbers that are not its own, under another picture's bytes,
-// gone, and with an outline that is not the cutter's.
+// the fetched files, the cutter's check is run on plates as they are, which pass, and on changed
+// copies: a pinned hash that is not the cut's, a picture where the scan has too little for one, and
+// an enlarged picture. The pack has none of those, and nothing here can run an upscaler, so the
+// test makes a stand-in: the cut-out of a small scan enlarged plainly, with the cutter's own resize,
+// under an upscaler's name. The check has to refuse it for its bound alone (a plain enlargement is
+// no closer to its cut than a plain enlargement), and then under numbers that are not its own,
+// under another picture's bytes, gone, and with an outline that is not the cutter's.
+const STAND_IN = `
+import hashlib, importlib.util, io, json, sys
+sys.dont_write_bytecode = True
+from pathlib import Path
+from PIL import Image
+spec = importlib.util.spec_from_file_location("cut_plate", "scripts/plates/cut-plate.py")
+cutter = importlib.util.module_from_spec(spec); spec.loader.exec_module(cutter)
+folder, key, out, filled = sys.argv[1:5]
+record = json.loads(Path("scripts/plates/records.json").read_text())["plates"][key]
+wanted = record["fetched"]["rendition"]["sha256"]
+size = next(int(row.split("\\t")[4]) for row in Path("scripts/plates/fetched.tsv").read_text().split("\\n") if row.endswith(wanted))
+scan = next(path for path in Path(folder).rglob("*") if path.is_file() and not path.is_symlink() and path.stat().st_size == size
+            and hashlib.sha256(path.read_bytes()).hexdigest() == wanted)
+ex = cutter.cut_out(scan, record.get("cut"))
+crop = cutter.bird(ex)
+picture = crop.resize(cutter.page_size(*crop.size, most=2), Image.LANCZOS)
+data = cutter.webp_bytes(picture, cutter.quality(picture.size, crop.size))
+Path(out).write_bytes(data)
+# The same picture with every pixel drawn, also where the cut keeps nothing.
+whole = cutter.webp_bytes(picture.convert("RGB"), cutter.quality(picture.size, crop.size))
+Path(filled).write_bytes(whole)
+print(json.dumps({"large": cutter.pinned(data, ex), "small": cutter.small_again(Image.open(io.BytesIO(data)).convert("RGBA"), ex),
+                  "filled": {"bytes": len(whole), "sha256": hashlib.sha256(whole).hexdigest()}}))
+`
 const canCut = hasPython && spawnSync(python, ['-c', 'import numpy, PIL, scipy']).status === 0
 test('the cutter\'s check fails on a larger picture that is not the cut of its scan', {
     skip: (!process.env.PLATES_FETCHED && 'set PLATES_FETCHED to the folder that holds the fetched files')
@@ -470,10 +522,10 @@ test('the cutter\'s check fails on a larger picture that is not the cut of its s
             '--large-in', large], { cwd: root, encoding: 'utf8' })
     }
     try {
-        const three = { [plain]: plates[plain], [without]: plates[without], ...Object.fromEntries(enlarged.slice(0, 1).map(id => [id, plates[id]])) }
-        const passes = check(three)
+        const asTheyAre = { [plain]: plates[plain], [without]: plates[without], ...Object.fromEntries(enlarged.slice(0, 1).map(id => [id, plates[id]])) }
+        const passes = check(asTheyAre)
         assert.equal(passes.status, 0, passes.stderr)
-        assert.match(passes.stdout, new RegExp(`^${Object.keys(three).length} pictures are what this script cuts .* and so are 1 larger pictures; ${enlarged.slice(0, 1).length} larger pictures that an upscaler enlarged`))
+        assert.match(passes.stdout, new RegExp(`^${Object.keys(asTheyAre).length} pictures are what this script cuts .* and so are 1 larger pictures; ${enlarged.slice(0, 1).length} larger pictures that an upscaler enlarged`))
 
         const otherHash = check(changed(plain, plate => { plate.large.sha256 = plate.large.sha256.replace(/^./, c => c === '0' ? '1' : '0') }))
         assert.notEqual(otherHash.status, 0)
@@ -482,36 +534,45 @@ test('the cutter\'s check fails on a larger picture that is not the cut of its s
         const otherScan = check(changed(plain, plate => { plate.large.scan = [plate.large.scan[0] + 1, plate.large.scan[1]] }))
         assert.match(otherScan.stderr, new RegExp(`^${plain} .*: "large\\.scan": the bird is \\d+ by \\d+ pixels in the scan`, 'm'))
 
-        for (const id of enlarged.slice(0, 1)) {
-            // Numbers that are not the picture's own.
-            const otherNumbers = check(changed(id, plate => { plate.large.upscaled.small.mean += 0.5 }))
-            assert.notEqual(otherNumbers.status, 0)
-            assert.match(otherNumbers.stderr, new RegExp(`^${id} .*: "large\\.upscaled\\.small": made small again the picture is`, 'm'))
-            // Another picture under its name: here the larger picture of another plate.
-            const elsewhere = join(folder, 'large')
-            mkdirSync(elsewhere)
-            copyFileSync(join(largeDir, `${plain}.webp`), join(elsewhere, `${id}.webp`))
-            const otherPicture = check({ [id]: plates[id] }, elsewhere)
-            assert.notEqual(otherPicture.status, 0)
-            assert.match(otherPicture.stderr, new RegExp(`^${id} .*: "large": the size, the bytes or the SHA-256 are not those of the larger picture in the pack$`, 'm'))
-            // And no picture at all.
-            rmSync(join(elsewhere, `${id}.webp`))
-            assert.match(check({ [id]: plates[id] }, elsewhere).stderr, /enlarged by an upscaler and is not in the pack to be read/)
-            // The same picture with an outline that is not the cutter's: every pixel drawn, also where the cut keeps
-            // nothing. The record pins that file, so only the outline is wrong.
-            const filled = spawnSync(python, ['-c', [
-                'import hashlib, io, json, sys',
-                'from PIL import Image',
-                'picture = Image.open(sys.argv[1]).convert("RGB")',
-                'data = io.BytesIO(); picture.save(data, "WEBP", quality=80, method=6)',
-                'open(sys.argv[2], "wb").write(data.getvalue())',
-                'print(json.dumps({"bytes": len(data.getvalue()), "sha256": hashlib.sha256(data.getvalue()).hexdigest()}))',
-            ].join('\n'), join(largeDir, `${id}.webp`), join(elsewhere, `${id}.webp`)], { encoding: 'utf8' })
-            assert.equal(filled.status, 0, filled.stderr)
-            const otherOutline = check(changed(id, plate => Object.assign(plate.large, JSON.parse(filled.stdout))), elsewhere)
-            assert.notEqual(otherOutline.status, 0)
-            assert.match(otherOutline.stderr, new RegExp(`^${id} .*: the outline of the larger picture is not this cutter's`, 'm'))
-        }
+        // The stand-in: a plate with a small scan, its cut-out enlarged plainly and pinned as an upscaler's picture.
+        const id = some(plate => plate.large && !plate.large.upscaled && !plate.licence && share(plate.large.scan) < UPSCALE_BELOW, 'with a small scan')
+        const elsewhere = join(folder, 'large')
+        mkdirSync(elsewhere)
+        const standIn = join(folder, 'stand-in.webp')
+        const filled = join(folder, 'filled.webp')
+        const made = spawnSync(python, ['-c', STAND_IN, process.env.PLATES_FETCHED, id, standIn, filled], { cwd: root, encoding: 'utf8' })
+        assert.equal(made.status, 0, made.stderr)
+        const { large, small, filled: whole } = JSON.parse(made.stdout)
+        assert.deepEqual(large.size, pageSize(plates[id].large.scan, FACTOR), 'the stand-in is not the size an upscaler\'s picture has')
+        const enlargedAs = (change = () => {}) => changed(id, plate => {
+            plate.large = { ...large, upscaled: { ...UPSCALER, factor: FACTOR, small: structuredClone(small) } }
+            change(plate.large)
+        })
+        // Under its own numbers it is held to the bound, and a plain enlargement is past it: as far from the cut as itself.
+        copyFileSync(standIn, join(elsewhere, `${id}.webp`))
+        assert.ok(small.mean > SMALL_AGAIN.mean, `the plain enlargement is ${small.mean} of itself`)
+        const plainly = check(enlargedAs(), elsewhere)
+        assert.notEqual(plainly.status, 0)
+        assert.match(plainly.stderr, new RegExp(`^${id} .*: made small again the larger picture is .* from the scan's cut-out beside its plain enlargement, past the bounds`, 'm'))
+        assert.match(plainly.stderr, /^1 problem\(s\)\.$/m)
+        // Numbers that are not the picture's own.
+        const otherNumbers = check(enlargedAs(entry => { entry.upscaled.small.mean -= 0.5 }), elsewhere)
+        assert.notEqual(otherNumbers.status, 0)
+        assert.match(otherNumbers.stderr, new RegExp(`^${id} .*: "large\\.upscaled\\.small": made small again the picture is`, 'm'))
+        // Another picture under its name: here the larger picture of another plate.
+        copyFileSync(join(largeDir, `${plain}.webp`), join(elsewhere, `${id}.webp`))
+        const otherPicture = check(enlargedAs(), elsewhere)
+        assert.notEqual(otherPicture.status, 0)
+        assert.match(otherPicture.stderr, new RegExp(`^${id} .*: "large": the size, the bytes or the SHA-256 are not those of the larger picture in the pack$`, 'm'))
+        // And no picture at all.
+        rmSync(join(elsewhere, `${id}.webp`))
+        assert.match(check(enlargedAs(), elsewhere).stderr, /enlarged by an upscaler and is not in the pack to be read/)
+        // The same picture with an outline that is not the cutter's: every pixel drawn, also where the cut keeps
+        // nothing. The record pins that file, so the outline is what is wrong with it.
+        copyFileSync(filled, join(elsewhere, `${id}.webp`))
+        const otherOutline = check(enlargedAs(entry => Object.assign(entry, whole)), elsewhere)
+        assert.notEqual(otherOutline.status, 0)
+        assert.match(otherOutline.stderr, new RegExp(`^${id} .*: the outline of the larger picture is not this cutter's`, 'm'))
     } finally {
         rmSync(folder, { recursive: true, force: true })
     }
@@ -585,7 +646,7 @@ test('the numbers the README and the project notes give for the larger pictures 
         const text = read(path).replace(/\s+/g, ' ')
         assert.ok(text.includes(`${pinned.length} of the ${Object.keys(plates).length} plates have a larger picture`), `${path}: ${pinned.length} of the ${Object.keys(plates).length}`)
         assert.ok(text.includes(`${fromTheScan.length} from the scan's own pixels`), `${path}: ${fromTheScan.length} from the scan`)
-        assert.ok(text.includes(`${enlarged.length} enlarged by an upscaler`), `${path}: ${enlarged.length} enlarged`)
+        assert.ok(text.includes(`${enlarged.length || 'none'} enlarged by an upscaler`), `${path}: ${enlarged.length} enlarged`)
         assert.ok(text.includes(`${without} keep the card's picture`), `${path}: ${without} without`)
         assert.ok(text.includes(`${megabytes} MB`), `${path}: ${megabytes} MB`)
     }

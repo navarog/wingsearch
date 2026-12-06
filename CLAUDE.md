@@ -242,7 +242,12 @@ a picture that is not the one pinned,
 a scale above 1,
 an upscaler that is not named whole or is past its bounds,
 and a plate that is held back.
-With `PLATES_FETCHED=<folder>` it runs the cutter's check on a larger picture that is not the cut of its scan, and on an enlarged one whose outline is not the cutter's.
+It names the 49 plates of which an enlarged picture was made and kept out by a look, and fails on an enlarged picture of one of them.
+With `PLATES_FETCHED=<folder>` it runs the cutter's check on a larger picture that is not the cut of its scan,
+and on a stand-in for an enlarged one that it makes itself (a cut-out enlarged plainly under an upscaler's name):
+past its bound,
+under numbers that are not its own,
+and with an outline that is not the cutter's.
 `test/plates.test.mjs` holds the historical plates together (see "The historical plates"):
 pictures,
 records,
@@ -527,6 +532,7 @@ at three device pixels;
 that the line "Upscaled for Wingsearch" and everything else of such a credit take a tap at their middle on a first visit;
 that the room held for a credit is enough with that line;
 and that the service worker's lists and the first page name no larger picture.
+The pack has no plate that an upscaler enlarged, so for that line the spec serves the build's credits with the plates of small scans marked as upscaled.
 `e2e/bird-side.spec.ts` holds "The bird" as a browser draws it (see "The bird side of a bird's page"):
 every text against the record with every small "i" opened,
 the layout at the widths where it changes and with the reader's text at 20 and 24px,
@@ -1957,7 +1963,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (460 of the 475; see "The larger picture" under "The historical plates"):
+    where the plate has one (456 of the 475; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -3662,9 +3668,9 @@ One more asset pack, `plates`: "Historical plates", the last option of the publi
 14.5 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
 a plate for 475 of the 747 bird and hummingbird cards (63.6%).
-460 of the 475 plates have a larger picture for a card's page as well,
+456 of the 475 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-39.8 MB,
+38.7 MB,
 which no list names and only that page asks for ("The larger picture" below).
 408 are files of Wikimedia Commons and 67 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
@@ -3713,7 +3719,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts and the dialog's title are as they were.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (161 kB, 13 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (160 kB, 13 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
   artist · work · year (41 of the 475 show no work,
@@ -3999,13 +4005,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  460 of the 475 plates have a larger picture: 444 from the scan's own pixels and 16 enlarged by an upscaler.
-  15 keep the card's picture:
-  10 whose scans have hardly more of the bird than the card's picture,
+  456 of the 475 plates have a larger picture: 456 from the scan's own pixels and none enlarged by an upscaler.
+  19 keep the card's picture:
+  14 whose scans have hardly more of the bird than the card's picture,
   and of which an enlarged picture did not pass what is below,
   and the 5 plates of the last import,
   for which none has been cut yet.
-  Together they are 39.8 MB, 86 kB a plate and 220 kB at the most.
+  Together they are 38.7 MB, 85 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -4019,7 +4025,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     where the card's pictures are written at 80:
     45 where it was made smaller than the bird is in the scan (`LARGE_QUALITY`),
     70 where it has the scan's pixels as they are (`WHOLE_QUALITY`),
-    and 80 where an upscaler enlarged it (`ENLARGED_QUALITY`).
+    and 80 where an upscaler enlarges it (`ENLARGED_QUALITY`).
     At 80 the pictures of the scan's own pixels came to 50.6 MB, and they were to stay under 40.
     At about the same bytes a lower quality was closer to the scan,
     drawn as a phone draws it,
@@ -4036,7 +4042,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     The import refuses a larger picture without an entry, an entry without its picture, a picture that is not the one pinned, a scale above 1 and a size that is not what the rule gives.
     A plate's credit in `plates.json` says `large` (`scan` or `upscaled`), which is how the page knows that there is one.
   - **Where the scan is small an upscaler may enlarge the cut-out**: where the scan has less than two thirds of `PAGE_BOX` (`UPSCALE_BELOW`), or too little for a larger picture of its own pixels.
-    52 plates are of that kind.
+    52 plates are of that kind, and **none of them has an enlarged picture today**: every one that was made failed one of the checks below.
+    The script, the rule and the credit's line are there for an upscaler that passes them.
     `scripts/plates/upscale-plate.py` enlarges the cut-out twice with Swin2SR's network for "classical image super-resolution" (github.com/mv-lab/swin2sr,
     release `v0.0.1`,
     Apache License 2.0;
@@ -4044,23 +4051,30 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     its SHA-256 and the licence's lines),
     which was trained to give back a photograph that was made half as large and not to look sharp.
     It was chosen among seven weight files on a sample of twelve plates because it changes the picture least.
-    **These are the only pictures of the pack that hold pixels that are not the scan's**, so three things hold each of them.
+    **Such a picture is the only kind in the pack that holds pixels that are not the scan's**, so three things hold each of them.
     Made small again to the scan's size it has to be the scan's cut-out:
     closer to it than the cut-out's own plain enlargement,
     written the same way,
     over the whole bird and in every block of 8 by 8 pixels (`SMALL_AGAIN`; the two numbers are in the record).
     Its outline is the cutter's: the transparency is the cut's own mask at the larger size, and nothing is drawn outside it.
-    And every one was looked at beside its cut-out,
-    part by part,
-    for anything added,
+    And every one is looked at beside its cut-out for anything added,
     repainted or changed in kind,
-    by two readers who knew nothing of each other (each a fresh run of a language model that was given the two pictures and the question and nothing else).
+    by two readers who know nothing of each other (each a fresh run of a language model that is given the two pictures and the question and nothing else),
+    and a finding of any size by either keeps it out.
     It also has to be clearly sharper than the plain enlargement (`HELPS`).
-    A plate that fails any of these has no enlarged picture:
-    of the 52 plates 16 have one,
-    and the look alone kept 33 out,
-    most of them for the grain of a print drawn as hatching,
+    A plate that fails any of these has no enlarged picture.
+    Of the 52 plates 2 failed the numbers and 1 was not clearly sharper,
+    and a look kept the other 49 out,
+    for the grain of a print,
+    a checker of pixels without a direction,
+    drawn as hatching,
+    as bars or as a net,
     which the numbers cannot see.
+    **The look has to be close.**
+    The first one showed the parts of a picture at twice the size, kept 33 out and passed 16, which were in the pack for a time.
+    At that size a checker of single pixels and fine hatching look alike.
+    A look at eight times the size, at the places where the enlarged picture has the most fine texture that the cut-out lacks, found the same change in all sixteen, and they were taken out.
+    `test/plates-large.test.mjs` names the 49 and fails on an enlarged picture of one of them, so that one comes back only with a new look.
     A plate whose scan is under a licence that asks for credit is never enlarged, and the import refuses a record that says it was: its credit says that the picture was cut and nothing else.
     `cut-plate.py --check` holds an enlarged picture without the network:
     by its SHA-256,
@@ -4076,6 +4090,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     on every screen.
     The words of the credit that were there are unchanged.
     The card, the list's tiles and the daily puzzle show the card's picture, which is the scan's pixels, and say nothing new.
+    No credit has the line today,
+    and the tests show it on stand-ins:
+    a record the data test makes up,
+    and in the browser the plates with a small scan,
+    whose credits the test marks as upscaled in the answer to the page's request for them.
 - **A licence that asks for credit.**
   The site owner allowed plates under CC BY and CC BY-SA on 4 December 2026,
   on three conditions:

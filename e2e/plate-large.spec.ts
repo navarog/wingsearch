@@ -9,9 +9,10 @@ import { watchThePage } from './page-watch'
 // by 684 pixels, and the page draws the bird's part of it up to 358 CSS pixels wide: on a phone,
 // which has two or three device pixels to a CSS pixel, the bird was drawn from a third of the
 // pixels the screen has. So most plates have a second file, `birds-plates/large/<id>.webp`: the
-// bird's box alone, cut from the same scan with more of the scan's pixels (and for a few small
-// scans enlarged by an upscaler, which the credit then says). The page hands it to a screen with
-// one and a half device pixels to a CSS pixel or more, and to no other.
+// bird's box alone, cut from the same scan with more of the scan's pixels (or, for a small scan,
+// enlarged by an upscaler, which the credit then says; no plate of the pack has such a picture
+// today, and the tests make some up). The page hands it to a screen with one and a half device
+// pixels to a CSS pixel or more, and to no other.
 //
 // What is held here, on the build: which screen is given which file, and when; that the page
 // stands where it stood, to the pixel, whichever file is drawn, and that nothing moves when the
@@ -22,16 +23,32 @@ import { watchThePage } from './page-watch'
 
 const read = (path: string) => JSON.parse(readFileSync(join(__dirname, '..', path), 'utf8'))
 /** What the site's file of credits says of each plate: `large` is `scan`, `upscaled` or not there. */
-const CREDITS_FILE: Record<string, { large?: 'scan' | 'upscaled' }> = read('src/assets/data/plates.json').plates
+const CREDITS_FILE: Record<string, { large?: 'scan' | 'upscaled', licence?: unknown }> = read('src/assets/data/plates.json').plates
 /** Where the bird is in each card's picture: left, top, width, height. */
 const BOXES: Record<string, number[]> = read('src/assets/data/plate-boxes.json').boxes
-/** The records of the plates: `large.size` is the larger picture's width and height. */
-const RECORDS: Record<string, { bird: string, large?: { size: number[] } }> = read('scripts/plates/records.json').plates
+/** The records of the plates: `large.size` is the larger picture's width and height, `large.scan` the bird's in the scan. */
+const RECORDS: Record<string, { bird: string, large?: { size: number[], scan: number[] } }> = read('scripts/plates/records.json').plates
 
 const IDS = Object.keys(CREDITS_FILE).map(Number).sort((a, b) => a - b)
-const FROM_SCAN = IDS.filter(id => CREDITS_FILE[id].large === 'scan')
-const ENLARGED = IDS.filter(id => CREDITS_FILE[id].large === 'upscaled')
-const AS_IT_IS = IDS.filter(id => !CREDITS_FILE[id].large)
+
+// The plates whose larger picture an upscaler enlarged, as the build's file of credits names them.
+// The pack has none today: every enlarged picture that was made failed one of its checks. What the
+// page does with one still has to hold, so while the pack has none the tests make some up: every
+// plate whose scan is small enough for an upscaler (the cutter's `UPSCALE_BELOW`), whose scan is
+// under no licence and which has a larger picture of the scan's own pixels is served with a credit
+// that says `upscaled`. That word is all the page knows of an upscaler; the picture is the plate's own.
+const cutter = readFileSync(join(__dirname, '..', 'scripts/plates/cut-plate.py'), 'utf8')
+const PAGE_BOX = /^PAGE_BOX = \((\d+), (\d+)\)$/m.exec(cutter).slice(1).map(Number)
+const UPSCALE_BELOW = Number(/^UPSCALE_BELOW = ([\d.]+)$/m.exec(cutter)[1])
+const smallScan = (id: number) => Math.max(...RECORDS[id].large.scan.map((pixels, side) => pixels / PAGE_BOX[side])) < UPSCALE_BELOW
+const IN_THE_PACK = IDS.filter(id => CREDITS_FILE[id].large === 'upscaled')
+const MADE_UP = IN_THE_PACK.length ? [] : IDS.filter(id => CREDITS_FILE[id].large === 'scan' && !CREDITS_FILE[id].licence && smallScan(id))
+/** What the page is told of a plate's larger picture: `scan`, `upscaled`, or nothing where the plate has none. */
+const kindOf = (id: number) => MADE_UP.includes(id) ? 'upscaled' : CREDITS_FILE[id].large
+
+const FROM_SCAN = IDS.filter(id => kindOf(id) === 'scan')
+const ENLARGED = IDS.filter(id => kindOf(id) === 'upscaled')
+const AS_IT_IS = IDS.filter(id => !kindOf(id))
 /** The first, the middle one and the last of a list. */
 const three = (ids: number[]) => [...new Set([ids[0], ids[ids.length >> 1], ids[ids.length - 1]])].filter(id => id !== undefined)
 // The plates the tests open: a wide bird and a tall one of each kind, as far as the pack has them.
@@ -50,8 +67,22 @@ const frameOf = (page: Page) => pagePlate(page).locator('.frame')
 const credit = (page: Page) => pagePlate(page).locator('figcaption')
 const said = (page: Page) => credit(page).locator('.upscaled')
 
+const told = new WeakSet<BrowserContext>()
+/** Serves the site's file of credits with the made-up plates marked as upscaled, and changes nothing else. */
+async function withMadeUp(context: BrowserContext) {
+  if (!MADE_UP.length || told.has(context)) return
+  told.add(context)
+  await context.route(/\/assets\/data\/plates\.json$/, async route => {
+    const response = await route.fetch()
+    const file = await response.json()
+    for (const id of MADE_UP) file.plates[id].large = 'upscaled'
+    await route.fulfill({ response, json: file })
+  })
+}
+
 /** A visitor who has answered the cookie question and chosen the historical plates. */
 async function withPlates(context: BrowserContext, baseURL: string, language = 'en') {
+  await withMadeUp(context)
   const { hostname } = new URL(baseURL)
   const cookies = { consent: 'denied', assetPack: 'plates', ...(language === 'en' ? {} : { language }) }
   await context.addCookies(Object.entries(cookies).map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
@@ -145,7 +176,8 @@ const everything = (page: Page, box: number[]) => page.locator('.card-page').eva
 
 test('the pack has plates of each kind, and the tests open some of each', () => {
   expect(FROM_SCAN.length, 'plates with a larger picture from the scan').toBeGreaterThan(300)
-  expect(ENLARGED.length, 'plates with an enlarged picture').toBeGreaterThan(0)
+  expect(ENLARGED.length, 'plates with an enlarged picture, in the pack or made up').toBeGreaterThan(0)
+  expect(IN_THE_PACK.length && MADE_UP.length, 'plates are made up only while the pack has none').toBe(0)
   expect(AS_IT_IS.length, 'plates that keep the card\'s picture').toBeGreaterThan(0)
   expect(SHOWN.length).toBeGreaterThanOrEqual(7)
   // A larger picture is the bird's box alone: its shape is the box's, and it has more pixels than the box has in the card's picture.
@@ -171,7 +203,7 @@ for (const dpr of [1, 1.25, 1.5, 2, 3]) {
       await withPlates(context, baseURL)
       expect(await page.evaluate(() => devicePixelRatio)).toBe(dpr)
       for (const id of SHOWN) {
-        const larger = dense && !!CREDITS_FILE[id].large
+        const larger = dense && !!kindOf(id)
         const before = guard.requests.length
         await openCard(page, id)
         // On a phone the plate is the last part of the page: until it is in view nothing is asked for it.
@@ -197,7 +229,7 @@ for (const dpr of [1, 1.25, 1.5, 2, 3]) {
         // The card above the plate is painted with the card's picture, asked for once.
         expect(asked.filter(url => PLATE.exec(url)?.[1] === String(id)).length, `card ${id}: requests for the card's picture`).toBe(1)
         // The words about an upscaled picture are said where that picture is drawn.
-        if (larger && CREDITS_FILE[id].large === 'upscaled') {
+        if (larger && kindOf(id) === 'upscaled') {
           await expect(said(page)).toBeVisible()
           await expect(said(page)).toHaveText(UPSCALED)
         } else {
@@ -227,7 +259,7 @@ for (const [width, height, dpr] of [[1280, 800, 2], [1000, 800, 1.5], [1440, 900
       await page.setViewportSize({ width, height })
       await withPlates(context, baseURL)
       for (const id of SHOWN) {
-        const kind = CREDITS_FILE[id].large
+        const kind = kindOf(id)
         await openPlate(page, id)
         // Read from the top of the page, both times: the bar stays at the window's top, so its place in the
         // sheet goes with how far the page is scrolled, and a credit that is a line shorter ends the page sooner.
@@ -373,7 +405,7 @@ for (const [width, height, dpr] of [[1280, 800, 2], [390, 844, 3]]) {
         for (const side of [0, 1, 2, 3])
           expect(Math.abs(withIt.bird[side] - without.bird[side]), `card ${id}: the bird's box, side ${side}`).toBeLessThan(0.05)
         // Under an upscaled picture the credit has its line more; what the line is in is looked at where the line is tested.
-        const upscaled = CREDITS_FILE[id].large === 'upscaled'
+        const upscaled = kindOf(id) === 'upscaled'
         const moved = new Set(upscaled ? withIt.around : [])
         const looked = (path: string) => !moved.has(path) && !(upscaled && path.includes('/figcaption'))
         const differ = Object.keys({ ...without.boxes, ...withIt.boxes })
@@ -487,6 +519,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     }) => {
       test.skip(isMobile !== width < 600, 'a phone\'s width on the phone, the others on the desktop')
       const id = ENLARGED[0]
+      await withMadeUp(context)
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
