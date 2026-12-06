@@ -3892,8 +3892,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   pillow and scipy in the versions of `scripts/plates/requirements.txt`,
   which is why the data test runs it only with `PLATES_FETCHED` set and skips it where they are missing.
   **Every cut has to be looked at**: a white bird on white paper is cut away with the paper, and a bird in a painted scene has no paper behind it.
-  At least thirteen plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Pacific Sea-Eagle's shoulders, the Maned Duck's flanks),
-  ten of the plates from books and three of those under a licence:
+  At least sixteen plates of the pack are kept with a white part of the bird gone (the Bald Eagle's head, the Pacific Sea-Eagle's shoulders, the Maned Duck's flanks),
+  thirteen of the plates from books and three of those under a licence:
   on the site's white ground the part reads as white,
   and on any other ground it would be a hole.
   The folder's README says how each book's plates were cut and what was seen.

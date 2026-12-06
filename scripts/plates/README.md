@@ -510,8 +510,8 @@ margins, and in some books more. What a record's `cut` may set, and what was set
 
 | book | how its plates were cut |
 |---|---|
-| Audubon, *The Birds of America*, octavo edition (1840–44) | as they are: the caption and the plate number under the picture are small and are dropped. Two plates are bound sideways and were turned a quarter turn (`turn`), each the way it is bound. One, the Dickcissel's (card 98), was cut again with a smaller `holeArea` (0.0004): the first cut kept four patches of bare paper that the grass blades and the flower spike close in |
-| Gould, *The Birds of Europe* (1837) | as they are. Fourteen plates are bound sideways and were turned a quarter turn. One, the European Goldfinch's (card 119), was cut again with a smaller `holeArea` (0.0008): the first cut kept two patches of bare paper closed in between the birds and the twig. A third, of about 75 pixels between a leaf and the branch, stays: a number small enough to drop it also opens the bird's white cheek |
+| Audubon, *The Birds of America*, octavo edition (1840–44) | as they are: the caption and the plate number under the picture are small and are dropped. Two plates are bound sideways and were turned a quarter turn (`turn`), each the way it is bound. One, the Dickcissel's (card 98), was cut again with a smaller `holeArea` (0.0004): the first cut kept seven patches of bare paper, of 26 pixels of the 446 by 684 and more, that the grass blades and the flower spike close in. The smaller number opens the three largest (about 250, 95 and 60 pixels); the four others, of 26 to 42 pixels, stay |
+| Gould, *The Birds of Europe* (1837) | as they are. Fourteen plates are bound sideways and were turned a quarter turn. One, the European Goldfinch's (card 119), was cut again with a smaller `holeArea` (0.0008): the first cut kept two patches of bare paper closed in between the birds and the twig. A third, of about 75 pixels between a leaf and the branch, stays. The bird's white cheek is a patch of almost the same size, a little smaller: a number between 0.00036 and 0.00037 would open the paper and still fill the cheek, and a smaller one opens both. The picture was not cut again with such a number |
 | Gould, *The Birds of Australia*, *The Birds of Great Britain*, *Birds of Asia*, *A Century of Birds from the Himalaya Mountains* | as they are |
 | Cassin, *Illustrations of the Birds of California, Texas, Oregon, British and Russian America* (1862) | the plates are printed on a tint block, whose edge the cutter takes for a drawn line. Five were cut from a box set just inside the block (`box`, in pixels of the page); the sixth is bound sideways, was turned, and needed no box |
 | Temminck, *Nouveau recueil de planches coloriées d'oiseaux*; Des Murs, *Iconographie ornithologique*; Spix, *Avium species novae* | as they are |
@@ -543,13 +543,16 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   the bird (a white egret, gull or swan; a duck or a hawk whose white breast is gone, so that its
   legs stand apart from it), the plate is held back, for the reason the hand review left such
   plates out of the first import. Where only part of the bird is white and the rest still reads,
-  the plate is in the pack: on the site's white ground the missing part reads as white. Ten
+  the plate is in the pack: on the site's white ground the missing part reads as white. Thirteen
   plates are of that kind: the head of the Bald Eagle, the flanks of the eiders, the shoulders
   and thighs of the Pacific Sea-Eagle (card 466), the bellies of the Dovekies (477), the flank
   and collar of the Red-Breasted Merganser (199), the neck of the Grey Heron (142), the ruff and
   the wing patch of the Andean Condor (604), the neck stripes of the Lineated Woodpeckers (644),
-  the head and neck of the Orinoco Goose (657) and the thigh patch of the Great Cormorant (393).
-  On a ground that is not white each of these would show a hole. The ten are plates from books.
+  the head and neck of the Orinoco Goose (657), the thigh patch of the Great Cormorant (393),
+  and three of the five plates that came in last, whose missing parts are listed below: the
+  tail feathers and the throat of the Chestnut-Collared Longspur (70), the chin and throat of
+  the Dickcissels (98) and the tail tips of a New Holland Honeyeater (316). On a ground that
+  is not white each of these would show a hole. The thirteen are plates from books.
   Of the 35 plates under a licence, laid on a coloured ground, three are of that kind too: the
   flanks and breast of the Maned Duck (311), the neck of the Pink-Eared Duck (324) and the neck
   and the white of the tail of the Great Hornbill (394).
@@ -572,16 +575,34 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
 The five plates from books that came in last (the Bullfinch's, card 55, the Chestnut-Collared
 Longspur's, 70, the Dickcissel's, 98, the European Goldfinch's, 119, and the New Holland
 Honeyeater's, 316) were each looked at beside the scan twice, the second time by a reader who
-had only the cut, the scan and the card's names. No white part of a bird is gone as on the ten
-plates above. What is known of them and kept:
+had only the cut, the scan and the card's names. Both looks missed white parts of birds that
+went with the paper. A third look, at the scan with every pixel the cut leaves out painted on
+it, found them: three of the five are among the thirteen plates above. What is known of the
+five and kept (a number of pixels is of the 446 by 684; those of a bird's parts were counted
+inside outlines traced by hand on the scan and are good to about a fifth):
 
-- Bare paper that the drawing closes in: the patch of about 75 pixels on the Goldfinch's plate
-  (the table above), and slivers of up to 60 pixels between the leaves of the Honeyeater's.
-- Small pale bits that went with the paper: a hole of about 20 pixels at the throat of the
-  Goldfinch's young bird, a notch under the bill in the pale throat of the Dickcissel's female,
-  and the white tips of the Honeyeaters' tails, which are thin. Of the plants, the Longspur's
-  pink flower head is a little ragged, and an unopened flower spike beside the Honeyeaters is
-  mostly gone. On the site's white ground none of this shows.
+- White and pale parts of a bird that went with the paper. On the Longspur's plate: the white
+  outer feathers of the spread tail, on both sides, which the plate draws as an outline on the
+  paper, so that the cut keeps the tail's dark middle alone; the white under the tail; and the
+  white throat. Together that is about 700 pixels. A dark feather tip under the tail, of about
+  50 pixels, is gone too: it stands too far from the body for the cutter to count it in. On
+  the Honeyeater's: the white tips of the lower bird's tail, whole, about 200 pixels; the dark
+  webs between them are kept. On the Dickcissel's: the male's white chin and throat, the white
+  between its bill and eye and the white under its eye, about 75 pixels; the pale throat of the
+  female; and bits of both birds' pale thighs. On the Goldfinch's: a hole of about 20 pixels in
+  the pale throat of the young bird. Both Bullfinches are whole, the white rump of the one and
+  the white belly of the other included. On the site's white ground none of this shows; on any
+  other ground each would be a hole.
+- Bare paper that the drawing closes in, in patches of 20 pixels and more: one of about 75 on
+  the Goldfinch's plate (the table above); four of 26 to 42 on the Dickcissel's (the table
+  above), two in the flower spike, one between the male's leg and a grass blade and one between
+  two blades; three of 21 to 40 where the leaves of the Longspur's plant meet its stem and the
+  ground; thirteen slivers of 22 to 62 between the leaves and twigs of the Honeyeater's; and
+  some seventeen, of 23 to 92, between the needles and twigs of the Bullfinches' larch and in
+  the leaves round the nest. On the site's white ground they do not show.
+- Of the plants, the Longspur's pink flower head is a little ragged, an unopened flower spike
+  beside the Honeyeaters is mostly gone, and so are the faint tufts of larch behind the
+  Bullfinches.
 - The figure numbers 1 and 2 that are engraved beside the two Dickcissels are in the cut as
   specks of four or five faint pixels each, which cannot be read. A small spider drawn beside
   the Longspur's plant is not in the cut.
