@@ -253,6 +253,7 @@ what was kept of the first import is unchanged,
 no plate the review dropped is shipped and a bird it dropped has a record only for another scan that the review names,
 the cutter asks no server for anything and mirrors nothing,
 the numbers the folder's README and this file give for the pack are the records',
+what the two say of the Emu's page is what the held list quotes of it,
 and the feature's strings are in every language file.
 It also runs `scripts/plates/import-plates.py`,
 which is the rule:
@@ -383,6 +384,13 @@ with one request for its file,
 the card's,
 and the longest credits inside the page at 390 and 320px;
 a library named with the citation it asks for;
+with the cookie question unanswered,
+at 1280,
+900 and 390px,
+every part the pack adds or moves taking a press at its middle,
+and nothing lying over its middle or over a point just inside one of its four edges,
+as it stands and at the lower edge of the window,
+with no cookie written and the question still there at the end;
 a made-up plate from a book at the Internet Archive,
 whose credit names the library that scanned it and that source,
 and a second one whose credit says when its painter died and that the source states no rights;
@@ -3772,7 +3780,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
-  which is all most of the 41 have),
+  which is all most of them have),
   one line for where the scan is from,
   where the scan is under a licence that asks for credit one line for that (see "A licence that asks for credit"),
   the ground in words and after it the facts that ground has beside it for this plate ("The ground is said plate by plate" below),
@@ -3801,7 +3809,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     it is the library the book's record names as its contributor ("Scan: Smithsonian Libraries, via Internet Archive"),
     and the link is to the leaf in the Archive's book reader.
     Either way it is one line, and the source's name is the link to the scan's own page, in a new tab.
-    Most of the names are libraries and museums; two are not (a website about birds on two plates, an auction house on one), which is why the list says "or other holder".
+    Most of the names are libraries and museums; some are not (a website about birds, an auction house), which is why the list says "or other holder".
     The name is the one the page writes, so the French national library's digital library is "Gallica Digital Library" on two plates and "Bibliothèque nationale de France" on a third.
     "via" is a translatable string with `{institution}` and `{source}` where the names go (`SCAN_VIA`, `scanWords()` in `plates.service.ts`),
     because the link stands in the middle of the sentence in some languages;
@@ -4127,7 +4135,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The next run of the import takes its picture out of the pack, and its credit and its place in the index go with it; the counts on the site are computed from those.
   Taking the line out and running the import with the folder that holds the picture brings the plate back, and only the picture the record pins.
   26 are held back:
-  9 whose file was changed after the scan was made (the page says so: in its file history for eight, in its "Other versions" field for card 303),
+  9 whose file was changed after the scan was made (the page says so, in its file history or, for card 303, in its "Other versions" field),
   2 whose file carries a copyright notice in its embedded data (one of 2012, and one that names the library that gave the scan with "all rights reserved", in data that dates itself to 2012),
   1 whose page states a licence without saying clearly whom it asks to be named (the Black Vulture's, card 32, under CC BY-SA 4.0),
   1 whose page states a licence that asks for credit while its record does not hold the credit yet (the Many-Colored Fruit-Dove's,
@@ -4135,7 +4143,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   under CC BY 2.0:
   it was found by the bird's name,
   and its record was written while the pack could credit no licence),
-  1 whose page says that the plate shows another bird than the card's (the Emu's, card 286: a plate of the King Island emu),
+  1 whose page says that the plate shows another bird than the card's (the Emu's,
+  card 286:
+  its page says the plate is "of (Dromaius parvulus) which is now a synonym of the Kangaroo Island Emu (Dromaius baudinianus)",
+  and that "the specimen was later shown to come from King Island instead"),
   7 whose cut loses a pale bird with the paper,
   and 5 whose bird stands in a painted scene.
   The last are a trial:
