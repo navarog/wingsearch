@@ -1948,6 +1948,11 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const heldFor = reason => Object.keys(held).filter(id => reason.test(held[id].why))
     const unclear = heldFor(/^The page states a licence without saying clearly whom it asks to be named\./)
     const uncredited = heldFor(/^The page states a licence that asks for credit, and the record does not hold the credit yet:/)
+    const shareAlike = Object.keys(held).filter(id => /^CC-BY-SA-/.test(held[id].licence ?? ''))
+    // A plate under a licence "came in this way" where its record quotes the page's Flickr review for the licence and
+    // its credit names the library under CC BY 2.0.
+    const fromFlickr = Object.keys(plates).filter(id => plates[id].licence && titleOf(plates[id].licence) === 'CC BY 2.0'
+        && plates[id].licence.author === 'Biodiversity Heritage Library' && plates[id].read.licence.some(entry => entry.field === 'Flickr review'))
     const sentences = [
         ['where the plates come from', /(\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive \(/,
             [from(COMMONS), from(ARCHIVE)]],
@@ -1983,6 +1988,11 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             unclear.length, ...unclear.map(Number), uncredited.length, ...uncredited.map(Number),
             why(/^The plate shows another bird than the card's\./), why(/^The cut loses the bird\./), why(/^The plate is a painted scene\./),
         ]],
+        ['whose scans the plates under a licence are', /The (\d+) plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2\.0,/,
+            [fromFlickr.length]],
+        ['for how many plates under a licence the records hold no other scan', /They hold none for these (\d+),/, [licensed.length]],
+        ['how many plates are under CC BY-SA', /(\w+) plates? of the pack (?:is|are) under CC BY-SA today: the (\w+) candidates? \(card (\d+)\) (?:is|are) held back/,
+            [under('CC BY-SA 4.0'), shareAlike.length, ...shareAlike.map(Number)]],
         ['how many plates were cut as a trial', /(\w+) such plates from books were cut to see what the cutter makes of them,/,
             [why(/^The plate is a painted scene\./)]],
         ['on how many plates the French national library has which name',
@@ -2013,6 +2023,8 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     }
     // "No record of the pack says nothing about rights at all", and a record with such a painter "is held back".
     assert.deepEqual(Object.keys(plates).filter(id => plates[id].pageSays?.rights === 'none' || plates[id].evidence?.painter), [])
+    // "The 35 plates that came in this way": they are every plate of the pack whose credit names a licence.
+    assert.equal(fromFlickr.length, licensed.length)
     // "The plates from Wikimedia Commons that have a record": the survey's and those found later are all of them.
     assert.equal(FIRST_IMPORT.length + foundByName.length, Object.values(everything).filter(plate => plate.source.name === COMMONS).length)
     // "On a third": the library's other name is on one plate.
