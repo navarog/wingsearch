@@ -1,5 +1,6 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { STAND_IN, Told, device, events, heard, leave, visitor } from './analytics-stand-in'
+import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, searchBox, tiles, birdTile, openFilters } from './fixtures'
 
 // The view in the address: the search text and every filter are kept in the query string, so a
@@ -315,6 +316,11 @@ test('an address that is broken or half right shows what it can, without an erro
 })
 
 test.describe('what the visitor has stored', () => {
+  // The two links below ask for the Fan Art Pack filter as well. While the site has that filter the
+  // address keeps saying so; while it is hidden (src/app/store/fan-art-filter.ts) the link opens
+  // without it and the address is put right, with the sets and the language as the link has them.
+  const FAN_ART = FAN_ART_FILTER ? 'fanart=on&' : ''
+
   const stored = async (page: Page) => Object.fromEntries((await page.context().cookies())
     .filter(cookie => /^(language|expansion\.)/.test(cookie.name)).map(cookie => [cookie.name, cookie.value]))
 
@@ -336,7 +342,7 @@ test.describe('what the visitor has stored', () => {
 
     // Someone's link: the base game alone, no promo packs, in French.
     await page.goto('./?fanart=on&expansion=base&promo=&lang=fr')
-    await settled(page, '?fanart=on&expansion=base&promo=&lang=fr')
+    await settled(page, `?${FAN_ART}expansion=base&promo=&lang=fr`)
     await expect(page.locator('.language-select img').first()).toHaveAttribute('alt', 'Français')
     expect(await figures(page)).not.toEqual(home.figures)
     expect(await stored(page)).toEqual(mine)
@@ -344,7 +350,7 @@ test.describe('what the visitor has stored', () => {
     // Switching one pack on in that view stores that one switch, not the link's other sets.
     await openFilters(page)
     await toggle(page, 'Birds of Canada')
-    await settled(page, '?fanart=on&expansion=base&promo=ca&lang=fr')
+    await settled(page, `?${FAN_ART}expansion=base&promo=ca&lang=fr`)
     expect(await stored(page)).toEqual(mine)
 
     await page.goto('./')
@@ -359,10 +365,10 @@ test.describe('what the visitor has stored', () => {
     // With the banner answered a preference could be stored. A link is not one.
     await banner(page).getByRole('button', { name: 'Decline' }).click()
     await page.goto('./?fanart=on&expansion=base&promo=&lang=de')
-    await settled(page, '?fanart=on&expansion=base&promo=&lang=de')
+    await settled(page, `?${FAN_ART}expansion=base&promo=&lang=de`)
     await expect(page.locator('.language-select img').first()).toHaveAttribute('alt', 'Deutsch')
     await page.reload()
-    await settled(page, '?fanart=on&expansion=base&promo=&lang=de')
+    await settled(page, `?${FAN_ART}expansion=base&promo=&lang=de`)
 
     expect(await stored(page)).toEqual({})
   })
