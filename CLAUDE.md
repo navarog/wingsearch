@@ -177,6 +177,22 @@ a card's page or the card data (see "What the service worker keeps for a visit w
 `test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
+`test/data-corrections.test.mjs` holds the points of the bonus cards to their printed cards, and says in its comments where each line was read.
+Photographer pays 6 points for 6+ birds:
+the data said 7 from 2020 to December 2026,
+a number that no printed card that was read shows,
+and 6 is what the publisher's Bonus Cards Update Pack prints,
+what the Asia expansion's English card prints on the publisher's photo in the design diary on its page of that expansion,
+what the French card prints on a player's photo,
+and what the publisher says in the answer that ruling 20220610 cites,
+which the test reads in the comments the repository keeps.
+Anatomist has two printings and one row: the row keeps the 7 points for 4+ birds of the base game's card, and its note and ruling 20230110 name the 6 of the Asia expansion's printing.
+The test also holds the other lines of the Update Pack,
+score bands that do not overlap,
+and every translation that keeps the English counts of birds to the English points,
+with the rows that say otherwise listed by name:
+German and Lithuanian say 4 and 7 for Photographer,
+were not checked against a printed card and were left as they are.
 `test/fan-card-corrections.test.mjs` pins nine fields of the fan-designed promo packs that were corrected against the publisher's card files (eight slips of punctuation,
 and American Wigeon's beak,
 which counts both ways),
