@@ -812,6 +812,33 @@ describe('FanArtComponent', () => {
           .toEqual(['the note about sending a picture has no words'])
       })
 
+      // The part is everything its element draws. Its lines are in one section, and a credit that
+      // the part draws beside that section is in the part all the same, under no picture.
+      it('a credit after the part\'s lines, and a small heading with a credit before them', () => {
+        const CREDIT = 'Illustrated by McKay Anderson (@geeksprout.gaming)'
+        const credit = () => make(`<p class="credit">${CREDIT}</p>`)
+        const beside = 'stands beside the part\'s lines, under no picture'
+        expect(planted(LAUGHINGTHRUSH, section => section.after(credit())))
+          .toEqual([`the credit "${CREDIT}" (p.credit) ${beside}`])
+        expect(planted(LAUGHINGTHRUSH, section => section.before(make('<h3>Fan Art Pack</h3>'), credit())))
+          .toEqual([`the heading "Fan Art Pack" (h3) ${beside}`, `the credit "${CREDIT}" (p.credit) ${beside}`])
+        // Both in a second section, and the credit as words written straight into the part.
+        const second = () => make(`<section class="art"><h3>Fan Art Pack</h3><p>${CREDIT}</p></section>`)
+        expect(planted(LAUGHINGTHRUSH, section => section.after(second())))
+          .toEqual([`the text "Fan Art Pack ${CREDIT}" (section.art) ${beside}`, 'the part has more than one section of lines'])
+        expect(planted(LAUGHINGTHRUSH, section => section.after(CREDIT)))
+          .toEqual([`the text "${CREDIT}" ${beside}`])
+        // Beside something that is put around the section.
+        expect(planted(LAUGHINGTHRUSH, section => {
+          const around = make('<div class="with-pack"></div>')
+          section.replaceWith(around)
+          around.append(section, credit())
+        })).toEqual([`the credit "${CREDIT}" (p.credit) ${beside}`])
+        // The same beside a picture: the credit is under none.
+        expect(planted(REDSTART, section => section.after(credit())))
+          .toEqual([`the credit "${CREDIT}" (p.credit) ${beside}`])
+      })
+
       it('a bird without a picture whose part does not say so', () => {
         expect(planted(WIGEON, section => section.querySelector('.none').remove()))
           .toEqual(['the part has no picture and does not say that the bird has no fan art'])

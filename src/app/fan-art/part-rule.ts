@@ -12,6 +12,10 @@
 // Four things of the part stand without a picture: its heading, that sentence, the link and the
 // note under the link. Each is its own words and nothing else, so a credit that is written into one
 // of them is found as it is found beside them.
+//
+// The part is everything its element draws. Its lines are in one section, and what the element
+// holds beside that section, before it, after it or around it, is in the part and under no
+// picture as well. So the rule is handed the part's element and reads all of it.
 
 export interface PartRule {
   /** The addresses of the pictures the site has. A picture of the part has to be one of them; not looked at when left out. */
@@ -40,6 +44,10 @@ export interface PartRule {
  * The heading, the sentence, the link and the note are held to their own words: to the ones the
  * rule is given, and to holding no element that says anything else. They are the four places of
  * the part where words stand without a picture, so a credit put inside one of them is named too.
+ *
+ * Handed the part's element, the rule reads what stands in it beside the section of those lines
+ * too: an element there that says anything, words written straight into the part, and a second
+ * section. Handed the section alone, it reads the section.
  *
  * A picture's place that holds no picture is named as well. The app leaves a place so, with its
  * credit, when a picture's file does not arrive on a visit; a test that draws every bird meets no
@@ -74,6 +82,20 @@ export function partFaults(part: Element, rule: PartRule = {}): string[] {
 
   const section = part.matches('section.art') ? part : part.querySelector('section.art')
   if (!section) return ['the part is not drawn']
+
+  // The part is all that its element draws, and the lines are in its section. Whatever else it
+  // holds stands under no picture: beside the section, and beside anything that is put around it.
+  if (section !== part) {
+    const beside = 'beside the part\'s lines, under no picture'
+    for (let at = section; at !== part; at = at.parentElement) {
+      const around = at.parentElement
+      for (const text of loose(around)) faults.push(`the text "${short(text)}" stands ${beside}`)
+      for (const el of Array.from(around.children)) {
+        if (el !== at && said(el)) faults.push(`the ${kind(el)} "${short(said(el))}" (${named(el)}) stands ${beside}`)
+      }
+    }
+    if (part.querySelectorAll('section.art').length > 1) faults.push('the part has more than one section of lines')
+  }
 
   const children = Array.from(section.children)
   const heading = is(children[0], 'H2') ? children[0] : undefined

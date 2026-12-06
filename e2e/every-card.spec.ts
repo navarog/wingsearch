@@ -380,6 +380,9 @@ test.describe('every card\'s page, in English', () => {
           inTheLink: planted(section => section.querySelector('.submit a').append(small())),
           inTheNote: planted(section => section.querySelector('.submit-note').append(small())),
           asTheNote: planted(section => { section.querySelector('.submit-note').textContent = `Fan Art Pack: ${credit}` }),
+          // And in the part beside the section that holds its lines: the part is all that it draws.
+          afterTheLines: planted(section => section.after(Object.assign(document.createElement('p'), { className: 'credit', textContent: credit }))),
+          beforeTheLines: planted(section => section.before(heading(), small())),
         }
       }, { rule: partRule(card), credit: CREDIT })
 
@@ -396,6 +399,13 @@ test.describe('every card\'s page, in English', () => {
       expect(said(found.inTheNote), card.name).toContain(`the credit "${CREDIT}" (small.credit) stands in the note about sending a picture, under no picture`)
       expect(found.asTheNote, card.name).toEqual([`the note about sending a picture says "Fan Art Pack: ${CREDIT}" and not `
         + '"You need a GitHub account. The picture must be your own work and not made with AI."'])
+      expect({ after: found.afterTheLines, before: found.beforeTheLines }, card.name).toEqual({
+        after: [`the credit "${CREDIT}" (p.credit) stands beside the part's lines, under no picture`],
+        before: [
+          'the heading "Fan Art Pack" (h3) stands beside the part\'s lines, under no picture',
+          `the credit "${CREDIT}" (small.credit) stands beside the part's lines, under no picture`,
+        ],
+      })
     }
   })
 
