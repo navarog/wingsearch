@@ -326,10 +326,13 @@ test('the tool that edits a picture is plain code with the cutter loaded into it
     assert.match(masks, /Image\.fromarray\(total\)\.convert\("1"\)\.save\(/)
     assert.ok(read(`${styleDir}/README.md`).includes(MASK_MODEL.weights), 'the README no longer gives the SHA-256 of the weights')
 
-    // Nothing else under scripts/plates names a model, and nothing that a build, a test run or CI installs or
-    // runs names the mask step or what it needs.
+    // Nothing else under scripts/plates names a model, but for the upscaler's script: that one enlarges the cut of a
+    // plate whose scan is small, makes no picture of the pack today, and is held by test/plates-large.test.mjs
+    // (it reads its weights as numbers only and reaches nothing but the cutter). And nothing that a build, a test
+    // run or CI installs or runs names the mask step or what it needs.
     const others = readdirSync(join(root, 'scripts/plates'), { recursive: true }).map(String)
-        .filter(name => /\.(?:py|mjs|sh)$/.test(name) && !name.endsWith('make_masks.py') && !name.endsWith('test_plate_style.py'))
+        .filter(name => /\.(?:py|mjs|sh)$/.test(name) && !name.endsWith('make_masks.py') && !name.endsWith('test_plate_style.py')
+            && name !== 'upscale-plate.py')
     assert.ok(others.length > 5)
     for (const name of others) assert.doesNotMatch(read(`scripts/plates/${name}`), MODEL_WORDS, `scripts/plates/${name}`)
     const workflows = readdirSync(join(root, '.github/workflows')).map(name => read(`.github/workflows/${name}`))

@@ -2,8 +2,14 @@
     display: block;
 }
 
+// On paper the plate stays whole on one sheet, with its credit under it. A page that has the part
+// about the bird itself is printed whole, over as many sheets as it takes, and the end of a sheet
+// fell where it fell: through the picture on some pages, between the picture and its credit on
+// others. The rule says where a sheet may not end and nothing else, so it needs no condition about
+// paper (this stylesheet has none): on a screen there is no sheet to end.
 .plate {
     margin: 0;
+    break-inside: avoid;
 }
 
 // The plate's place, held before the picture is there. Its shape is the shape of what this plate
@@ -26,6 +32,14 @@
         width: 100%;
         height: 100%;
         object-fit: cover;
+    }
+
+    // The plate's larger picture is the bird's box alone: the component lays it where that box lies,
+    // and it fills its place. Which file is drawn is the component's choice and not a condition
+    // written here: a rule of this stylesheet about the screen could hold while the picture is
+    // still the other file, and did on paper.
+    img.alone {
+        object-fit: fill;
     }
 }
 
@@ -58,6 +72,11 @@ figcaption {
     .ground,
     .also,
     .note {
+        flex-basis: 100%;
+    }
+
+    // "Upscaled for Wingsearch": the component writes it where the upscaled picture is the one drawn.
+    .upscaled {
         flex-basis: 100%;
     }
 

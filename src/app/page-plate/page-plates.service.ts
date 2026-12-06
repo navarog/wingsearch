@@ -15,6 +15,12 @@ import { PlateBox, heightAt } from './plate-frame'
  */
 export interface Plate {
   picture: string
+  /**
+   * The larger picture, where the plate has one: the bird's box alone, with more pixels. It
+   * comes with the credit, which is what says that there is one, and it needs the frame: without
+   * the box nothing says where it lies.
+   */
+  larger?: string
   credit: PlateCredit | null
   /**
    * The frame the page draws the picture in, where the pack says where its birds are. A pack that
@@ -64,11 +70,18 @@ export class PagePlates {
       switchMap(shown => shown
         ? combineLatest([this.credits.credits(), height === null ? of(null) : this.boxes()]).pipe(
           map(([credits, boxes]): Plate | null =>
-            credits[id] && (!boxes || boxes[id]) ? { picture, credit: credits[id], ...framed(boxes?.[id]) } : null),
+            credits[id] && (!boxes || boxes[id])
+              ? { picture, ...this.larger(id, credits[id], boxes?.[id]), credit: credits[id], ...framed(boxes?.[id]) }
+              : null),
           startWith<Plate | null>({ picture, credit: null, ...framed(null) }),
         )
         : of(null)),
     )
+  }
+
+  /** The address of a plate's larger picture, where its credit says it has one and the pack says where its bird is. */
+  private larger(id: number, credit: PlateCredit, box: PlateBox | undefined): { larger?: string } {
+    return credit.large && box && this.pack.larger ? { larger: this.pack.larger(id) } : {}
   }
 
   /**
