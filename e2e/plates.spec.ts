@@ -141,6 +141,7 @@ const WOODPECKER = {
 // source states no rights. The first plate of the pack with that sentence.
 const BUNTING = {
   id: 656,
+  scientific: 'Passerina leclancherii',
   credit: 'Prêtre · Magasin de Zoologie · 1841',
   scanBy: 'Natural History Museum Library, London',
   ground: 'Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago',
@@ -165,6 +166,7 @@ const FINCH = {
 // after the ground.
 const CORMORANT = {
   id: 99,
+  scientific: 'Phalacrocorax auritus',
   credit: 'John James Audubon · The Birds of America · 1843',
   scanBy: 'Smithsonian Libraries',
   ground: 'Public domain: published in the United States before 1929',
@@ -1004,7 +1006,10 @@ test('a plate whose painted scene was left out says that it was edited, on its p
 // the way to the leaf of the book. A plate whose painted scene was left out adds one more line, which
 // says so, under the artist's line; a plate that was edited after the cut adds one that says what was
 // done, after the line where the scan is from. The Acorn Woodpecker's is of the second kind and the
-// American Coot's of the first. A visitor who has not answered the cookie question has the question on the page too, so
+// American Coot's of the first. Two more plates have a sentence after their ground that no plate of
+// the pack had before them: the Double-Crested Cormorant's, that the book's name for the bird was
+// first given to another bird, and the Orange-Breasted Bunting's, that the source states no rights.
+// A visitor who has not answered the cookie question has the question on the page too, so
 // each of them is tried there: at 1280x800, at a width between 850 and 1100px where the question is
 // pulled up under the closed panel, and at 390x844. Every line of the credit under the plate, its
 // link and its button, and the lines of the bird's row in the list are hit at their middle, line by
@@ -1013,6 +1018,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   for (const bird of [
     { ...WOODPECKER, kind: '', scene: [] as string[], after: [WOODPECKER.edited] },
     { ...COOT, kind: ', on a plate whose painted scene was left out', scene: [SCENE_REMOVED], after: [] as string[] },
+    { ...CORMORANT, kind: ', on a plate whose book gives the bird another bird\'s name', scene: [] as string[], after: [] as string[] },
+    { ...BUNTING, kind: ', on a plate whose source states no rights', scene: [] as string[], after: [] as string[] },
   ]) {
     test(`with the cookie question unanswered, every line of a credit from a book takes a tap at its middle, ${width}px wide${bird.kind}`,
     async ({ page, context, isMobile }) => {
@@ -1034,6 +1041,9 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await expect(credit(dialog).locator('.edited')).toHaveText(bird.after)
       await expect(credit(dialog).locator('.scene-removed')).toHaveText(bird.scene)
       await page.evaluate(() => document.fonts.ready)
+      // A page holds back what it holds until its symbols and its fonts are there, and what is held
+      // back is not what a tap lands on: every line would be missed, and none of them by the page's doing.
+      await expect(page.locator('.card-page.arriving')).toHaveCount(0)
 
       /** The parts under `root` that match, each scrolled into view, with the lines of it that a tap at their middle would miss. */
       const missed = (root: Locator, selector: string) => root.evaluate((el, parts) => {
@@ -1055,7 +1065,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       }, selector)
 
       // The credit, that the scene was left out, the scan's line and its link, what was done after the cut, the ground and
-      // what it has beside it, the note, the button: eight parts under the Acorn Woodpecker's plate and seven under the American Coot's.
+      // what it has beside it, the note, the button: eight parts under the Acorn Woodpecker's plate, seven under the American
+      // Coot's, the Double-Crested Cormorant's and the Orange-Breasted Bunting's.
       const more = bird.facts.length + bird.scene.length + bird.after.length
       const under = await missed(credit(dialog), '.credit, .scene-removed, .source, .source a, .edited, .ground, .note, button.all')
       expect(under.length, 'the parts of the credit under the plate').toBe(6 + more)

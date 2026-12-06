@@ -504,7 +504,9 @@ and,
 with the cookie question unanswered,
 every line of such a credit and of its row taking a tap at its middle at 1280,
 1000 and 390px,
-on a plate that was edited after the cut and on one whose painted scene was left out),
+on a plate that was edited after the cut,
+on one whose painted scene was left out,
+on one whose book gives the bird a name that was first given to another bird and on one whose source states no rights),
 and the daily puzzle (see "The daily puzzle").
 `e2e/plates-licence.spec.ts` holds a plate whose scan is under a licence that asks for credit:
 the line that names whom the licence asks to be named and the licence,
