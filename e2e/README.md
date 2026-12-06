@@ -122,7 +122,8 @@ one that has only what it fetched by itself:
 without a connection `/birdle` must be answered by the worker with status 200,
 the tab must have the puzzle's title (the worker answers with the list's page, whose title is the list's),
 and a game is played to its end.
-The pictures of the two guessed birds and of the reveal cannot arrive, and each must then not be drawn at all, with the picture's place in the reveal keeping its shape.
+The pictures of the two guessed birds cannot arrive, and each must then not be drawn at all.
+The reveal's card is a card of the list: it must have every one of its symbols, which the worker fetched by itself, and the shape of a card, with no bird on it.
 
 [back-forward.spec.ts](back-forward.spec.ts) opens a card from the grid,
 follows a link in one of its rulings to another card and walks the history:
@@ -810,30 +811,24 @@ which is what the page says is shared,
 and no bird's name;
 until the game is over the address,
 the title,
-the page's text and every request must be free of the day's bird (its picture is asked for only by the solved page).
+the page's text and every request must be free of the day's bird (its picture and its card's symbols are asked for only by the solved page).
 A game is lost after eight guesses and one is given up; a reload in the middle brings back the same rows and hint, and what `localStorage` holds must not contain a word of five letters, so no name.
 The next day arrives while the page is open (the clock is moved past midnight): a new number, an empty board, and a second win makes a streak of two.
 Midnight is also passed at the end of the day the clocks go forward in the tests' zone,
 a day of 23 hours:
 the number changes at the visitor's midnight,
 which a count of 24-hour spans gets wrong for an hour.
-The list's link leads to the plain `/birdle` from a filtered list, the solved page's link opens the bird's card, and Back returns to each as it was left.
-The card is the bird's page,
-and the page's own ways out (the way back in its bar, Close, Escape and, in a window on a desk, a click beside the sheet) lead to the list,
-from where Back is the card again and then the solved puzzle.
-The click beside the sheet is at a place and not on an element,
-so it waits for nothing by itself:
-a dialog opens at four fifths of its size and grows,
-and the test waits until it has before it measures where the sheet begins.
+The list's link leads to the plain `/birdle` from a filtered list, the solved page's card opens the bird's page over the puzzle, and Back returns to each as it was left.
 The first day whose bird has a historical plate is played twice.
 By a visitor who chose no "Bird display":
 the reveal and the guesses are silhouettes,
 and from the first load to the bird's own page nothing is asked for under `assets/cards/birds-plates/` and `assets/data/plates.json` is not asked for.
 By a visitor who chose the historical plates:
-the reveal's picture is the plate's file,
+the reveal's card is painted with the plate's file,
 loaded,
+and prints the beak's direction under it as a tile of the list does,
 a guessed bird that has a plate is drawn with it and one that has none as a silhouette,
-and "See the whole card" leads to the page where the plate has its credit.
+and the reveal's card opens the page where the plate has its credit.
 With `localStorage` refused the game is played and the page says nothing can be kept.
 The question of "Clear my results" is answered with keys alone,
 and what has the focus (`document.activeElement`) is read after every key:
@@ -908,6 +903,7 @@ the solved page,
 the results sheet and its question),
 and each state's controls must be exactly the ones the test names,
 so a control added to the page fails here until it is named.
+A row's button and the reveal's card are among them, and with a card open over the puzzle the two buttons of its bar are hit as well.
 
 Its last group is about Google Analytics, with the same stand-in, which hands on every parameter of an event (`epn.<name>` for a number, as the tag writes it).
 Nothing may be asked of an analytics host before a choice or after Decline, through a whole game.
@@ -922,7 +918,100 @@ the two sheets,
 a hint and a second share add nothing.
 A game that began before Accept is not counted after it.
 The way from a filtered list to the puzzle, on to the bird's card and Back sends no hit and is not heard by the stand-in as a change of the address.
+A card opened over the puzzle is walked in each way a tag can hear of a page:
+the address the tag is given and the one it reads from the bar when it starts,
+the history entry the card adds and the steps Back and Forward over it,
+a page shown again from the back/forward cache (sent by hand, as in view-address.spec.ts),
+a page loaded again with the card open,
+and the referrer;
+it is opened from a row and from the reveal's card and closed by Escape,
+by Close,
+by the bar's way back and by Back.
+Every hit must name the puzzle's plain address and its title, the stand-in must have heard of no change of the address, and no hit may hold a bird's name or the mark of the card's history entry.
 Each of these ends by making the stand-in speak.
+
+[daily-card.spec.ts](daily-card.spec.ts) is a bird's card opened over the puzzle.
+A guess's row has one button,
+which holds the bird's picture and is named "Open the card of" and the bird;
+a tap or click on the picture,
+a click on the name,
+Enter and Space each open the page the list opens for that bird,
+with "Back to Birdle" in its bar,
+and the address stays `/birdle`.
+The button must be at least 44px high and reach the row's edge,
+show a ring inside its box with the keyboard on it,
+and change no size under the pointer;
+at 320,
+390,
+768,
+1280 and 1920px the test takes the button out of the layout (`display: contents`) and requires every box of every row to be where it was,
+which is how "the button takes no room" is held without a second build.
+Every way out (Back, Escape, Close, the bar's way back and, in a window on a desk, a click beside the sheet) must end on the puzzle's history entry,
+which the test reads from the browser's Navigation API (the entry's index and how many entries there are),
+with the game,
+the letters typed in the box,
+the place the page was scrolled to and the focus on the row's button as they were;
+Forward opens the card again and one more Back leaves the puzzle for the list.
+The click beside the sheet is at a place and not on an element,
+so it waits for nothing by itself:
+a dialog opens at four fifths of its size and grows,
+and the test waits until it has before it measures where the sheet begins.
+A page loaded again with a card open shows the puzzle with that card open and the game whole, from a row and from the reveal.
+After a game the reveal's card opens the day's bird's page by tap or click,
+Enter and Space,
+and so does the row of the winning guess;
+the result,
+the countdown and the shared text are the same afterwards.
+What the card adds must tell nothing:
+the same bird's card is opened on two days with different birds and its drawn content,
+the address,
+the title and what the browser stores are compared;
+and before the game is over a history entry that names the day's bird and one that names a bird that was not guessed give the same page and the same requests,
+with no card,
+while after the end the first opens the card.
+A ruling's link in the card to another card leaves for that card's address,
+where the list's page shows it with the window held once;
+Back returns to the card over the puzzle and Back again to the puzzle,
+with nothing held.
+A promo bird and a bird without a wingspan open like any other.
+With the historical plates chosen the credit's button opens the list of plate credits over the card:
+Escape closes the list alone and gives the keyboard back to the button,
+and Back closes the list and the card.
+Every link of the page to another site must open a tab of its own.
+
+[daily-wingspan.spec.ts](daily-wingspan.spec.ts) is the number in the wingspan's tile.
+At 320,
+390 and 1280px,
+for each thing the tile can say (the same, close and larger, close and smaller, far and larger, far and smaller with a wingspan of three figures),
+the numbers of the wingspan's,
+the points' and the eggs' tiles must stand on one line and the three tiles be one height,
+to half a pixel,
+with the numbers one size and each on one line.
+A text's line is read with an empty inline box put after it, whose bottom edge is the baseline.
+
+[daily-reveal.spec.ts](daily-reveal.spec.ts) is the card in the reveal.
+A win, a loss and a give-up must share the text those games shared before the reveal drew a card, which the test holds as written out, with nothing of the bird in it.
+The card must be the list's card:
+the same parts,
+words,
+picture and symbols as the tile of the same bird in a second tab,
+whose tile is made as large as the reveal's card,
+and then every part at the same place,
+to half a pixel,
+and every symbol on the card.
+At 320,
+390,
+768 and 1280px,
+for a win and a give-up,
+the card must have its width (192, 234, 280 and 280px) and the shape of a card,
+be whole on the screen's width with nothing over it and over nothing,
+hold no text smaller than 7px or cut short,
+and the page must be no wider than the screen.
+Before the game is over the page must hold no card and ask for none of its files.
+While the reveal arrives every frame is read:
+nothing that is laid out may change its place after the first frame that shows the reveal,
+and for a visitor who asked for reduced motion nothing may animate.
+A finished game that is loaded again shows the same reveal, there at once.
 
 [ai-pack.spec.ts](ai-pack.spec.ts) is about the "Bird display" select, which the filter panel shows while the search text is `images`.
 The public site offers the silhouettes, Robbie's hand-drawn birds and the historical plates there.
