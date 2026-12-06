@@ -75,7 +75,7 @@ const PLACES: { [name: string]: (page: Page) => Promise<Locator> } = {
     return rulings
   },
 }
-/** The two places the brief names for the mouse, the finger and the keyboard. */
+/** The two places that are walked with the mouse, a finger and the keyboard. */
 const WALKED = ['a bird\'s page', 'the rules question page']
 
 async function settled(page: Page) {
@@ -394,6 +394,13 @@ interface Lie {
   missed: string[]
   others: number
   othersMissed: string[]
+  /**
+   * Controls of another ruling that a mark's area reaches into: how many, at how many of them a press
+   * in the shared corner is that control's, and those where it would be the mark's.
+   */
+  reached: number
+  kept: number
+  taken: string[]
   outside: string[]
   taller: string[]
 }
@@ -403,7 +410,11 @@ const lie = (rulings: Locator): Promise<Lie> => rulings.evaluateAll(async all =>
   const finger = matchMedia('(max-width: 599px), (pointer: coarse)').matches
   const frame = () => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))
   const name = (ruling: Element) => ruling.textContent.trim().replace(/\s+/g, ' ').slice(0, 40)
-  const out: Lie = { marks: 0, finger, small: [], onSource: [], missed: [], others: 0, othersMissed: [], outside: [], taller: [] }
+  const out: Lie = {
+    marks: 0, finger, small: [], onSource: [], missed: [], others: 0, othersMissed: [], reached: 0, kept: 0, taken: [], outside: [],
+    taller: [],
+  }
+  const pressed = 'a[href], a[routerlink], [applink], button, .source'
   const hitAt = (el: Element) => {
     el.scrollIntoView({ block: 'center', behavior: 'instant' })
     const at = el.getBoundingClientRect()
@@ -428,11 +439,30 @@ const lie = (rulings: Locator): Promise<Lie> => rulings.evaluateAll(async all =>
     const under = Math.min(m.bottom, s.bottom) - Math.max(m.top, s.top)
     if (over > 0 && under > 0) out.onSource.push(`"${name(ruling)}": ${over.toFixed(1)} by ${under.toFixed(1)}`)
     if (!hit || !mark.contains(hit)) out.missed.push(`"${name(ruling)}": a press on the mark would hit ${says(hit)}`)
+    // A finger's mark reaches under its line, and where the next ruling begins close under it, into
+    // a control of that ruling. A press there is not the mark's: it takes nothing from a neighbour.
+    // (Only what is in the same dialog is a neighbour: the list behind a dialog lies under all of it.)
+    const layer = ruling.closest('mat-dialog-container, cdk-dialog-container, .cdk-dialog-container') ?? document
+    for (const other of Array.from(layer.querySelectorAll(pressed))) {
+      if (ruling.contains(other) || other.closest('app-ruling-note') || !(other as HTMLElement).offsetParent) continue
+      for (const part of Array.from(other.getClientRects())) {
+        const wide = Math.min(m.right, part.right) - Math.max(m.left, part.left)
+        const deep = Math.min(m.bottom, part.bottom) - Math.max(m.top, part.top)
+        if (wide <= 0.05 || deep <= 0.05) continue
+        out.reached++
+        const there = document.elementFromPoint(Math.max(m.left, part.left) + wide / 2, Math.max(m.top, part.top) + deep / 2)
+        if (there && other.contains(there)) out.kept++
+        if (there && mark.contains(there)) {
+          out.taken.push(`"${name(ruling)}": the mark takes a press ${wide.toFixed(1)} by ${deep.toFixed(1)}px into ` +
+            `"${other.getAttribute('aria-label') || other.textContent.trim().slice(0, 30)}"`)
+        }
+      }
+    }
     // Inside the window, sideways: a mark that reached out of it would make the page scroll.
     if (m.left < 0 || m.right > document.documentElement.clientWidth) out.outside.push(`"${name(ruling)}": ${m.left} to ${m.right}`)
 
     // Everything else in the ruling that takes a press still takes it at its middle.
-    for (const other of Array.from(ruling.querySelectorAll('a[href], a[routerlink], [applink], button, .source'))) {
+    for (const other of Array.from(ruling.querySelectorAll(pressed))) {
       if (other.closest('app-ruling-note') || !(other as HTMLElement).offsetParent) continue
       out.others++
       // A link that runs over two lines has its middle between them: the middle of its first line is asked.
@@ -480,6 +510,7 @@ async function expectMarksLieClear(page: Page, place: string) {
   expect(found.outside, 'marks that reach out of the window').toEqual([])
   expect(found.others, 'the other controls of the rulings').toBeGreaterThanOrEqual(found.marks)
   expect(found.othersMissed, 'controls beside a mark that a press at their middle would miss').toEqual([])
+  expect(found.taken, 'controls of another ruling from which a mark\'s area takes a press').toEqual([])
   expect(found.taller, 'rulings whose lines are taller with the mark in them').toEqual([])
   // Nothing scrolls sideways for the marks.
   expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0)
@@ -528,6 +559,29 @@ for (const place of Object.keys(PLACES)) {
     })
 }
 
+// A bonus card with rulings that begin with a card's link (its third with Red Junglefowl's, its fifth
+// with its own). In a bonus card's dialog the rulings stand 10px apart, and a finger's mark reaches 23px
+// under its line: into that link.
+const CLOSE = { id: 1007, name: 'Cartographer', rulings: 7 }
+
+test('a bonus card\'s dialog: where a finger\'s mark reaches into a link of the next ruling, a press there is the link\'s',
+  async ({ page, hasTouch }) => {
+    test.skip(!hasTouch, 'a mouse\'s mark is 24px and reaches into no other ruling')
+    await page.goto(`./card/${CLOSE.id}`)
+    await expect(dialog(page)).toHaveAccessibleName(CLOSE.name)
+    const rulings = dialog(page).locator('.rulings .ruling')
+    await expect(rulings).toHaveCount(CLOSE.rulings)
+    await settled(page)
+    const found = await lie(rulings)
+
+    // Without a mark that reaches into the next ruling this test holds nothing: it then wants another card.
+    expect(found.reached, 'links of the next ruling that a mark reaches into').toBeGreaterThan(0)
+    expect(found.kept, 'of them, those that take a press in the corner they share with the mark').toBe(found.reached)
+    expect(found.taken, 'links of the next ruling from which a mark\'s area takes a press').toEqual([])
+    expect(found.missed, 'marks a press at their middle would miss').toEqual([])
+    expect(found.onSource, 'marks that lie on the control of their source').toEqual([])
+  })
+
 // Between a phone and a wide window: where the cookie question stands in the room under the search
 // panel, and a bird's page has two columns.
 test.describe('at 900px wide', () => {
@@ -553,5 +607,6 @@ async function expectMarksLieClearAnswered(page: Page) {
   const found = await lie(rulings)
 
   expect(found.marks).toBe(await rulings.count())
-  expect([found.small, found.onSource, found.missed, found.outside, found.othersMissed, found.taller]).toEqual([[], [], [], [], [], []])
+  expect([found.small, found.onSource, found.missed, found.outside, found.othersMissed, found.taken, found.taller])
+    .toEqual([[], [], [], [], [], [], []])
 }

@@ -413,6 +413,8 @@ that Back to another card opens no note;
 and at the two usual sizes and at 900px wide that a mark is a finger's size where a finger presses,
 does not lie on its own source's control,
 takes a press at its middle and leaves every other control of its ruling its middle,
+takes no press from a control of another ruling that its area reaches into (a bonus card whose rulings begin with a card's link is opened for that with a finger,
+and the press in the shared corner has to be the link's),
 makes no line taller (a ruling is taller only by a whole line, where the source's icon and the mark go to a line of their own),
 and that every box is inside the window with its link taking a press.
 `e2e/daily-card.spec.ts` holds a bird's card opened over the puzzle,
@@ -1625,8 +1627,15 @@ So every ruling, in every place the site shows one, has a small mark after its s
   Below 600px or on a coarse pointer the button is 44 by 44px with negative margins, so a ruling's lines are as tall as without it.
   That box reaches 23px under its line,
   and where the next ruling begins close under it,
-  into a control in that ruling's first line (a card's link in a bonus card's dialog, where the rulings stand 10px apart).
+  into a control in that ruling's first line:
+  by 8.8px into a card's link in a bonus card's dialog,
+  where the rulings stand 10px apart,
+  and by 1.5px on a bird's page (measured on 6 Dec 2026 at 390px wide: on 4 of the 33 bonus cards that have rulings and on 35 of the 663 birds' pages).
   The control is drawn later and takes the press, so the mark gives up that corner of its own area and takes nothing from the other.
+  A link in the text of the mark's own ruling is drawn before the mark,
+  and where the mark's box touches one the sliver is the mark's:
+  0.2px deep for a finger and 0.6px for a mouse,
+  in a bonus card's dialog.
   A mark never lies on its own source's control.
   In a bird's page and a bonus card's dialog the source's icon and the mark are in one `.marks` span that does not break,
   so the two go to the next line together when the text's last line has no room for both:
