@@ -261,7 +261,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         // The screenshot is read in the pixels of the device, of which a phone has three to a CSS
         // pixel each way. Scaled down to CSS pixels, each is a mix of nine, and a hard dark edge
         // (the ground under the American Avocet's feet) then shows in the row after the one it
-        // ends in: 1.62px past the box where it is drawn 1.28px past it.
+        // ends in: at 390px wide 1.13px past the box where it is drawn 0.80px past it.
         await expect(pagePlate(page).locator('img')).toBeVisible()
         const perPixel = await page.evaluate(() => devicePixelRatio)
         const seen = drawn(await frameOf(page).screenshot({ scale: 'device', animations: 'disabled' }), perPixel)
