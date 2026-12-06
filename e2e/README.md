@@ -162,6 +162,11 @@ the fold's line must take a press at its middle and just inside each end,
 at 1280,
 1000 and 390px,
 and the press must open it;
+the card that is opened has a card in the Fan Art Pack whose beak faces the other way,
+and the line that says so must stand under the fold's line,
+whole in the window once it is brought there,
+with nothing lying over its middle or over the middle of any of its rows,
+with the fold closed and with it open;
 every link,
 button and fold line of the page,
 brought into view,
@@ -238,7 +243,7 @@ the pack has none,
 so the test answers the request for the players' file with records of its own and the requests for their pictures with a flat colour it makes when it runs.
 Four birds are opened,
 one with Robbie's drawing,
-one with a card in the Fan Art Pack,
+one with a card in the Fan Art Pack and no picture,
 one with a made-up picture from a player and one with nothing,
 each with the silhouettes,
 with Robbie's birds and with the historical plates chosen as "Bird display":
@@ -246,8 +251,13 @@ the part must hold the same pictures,
 credits,
 headings and link each time,
 and the card at the top must follow the choice.
+The bird with a card in the Fan Art Pack must say "No fan art for this bird yet." and nothing of the pack,
+because the site has no picture of the pack's cards and nothing in the part may stand under no picture;
+the beak of its pack card,
+which faces the other way,
+must be told under the fold over what the card says.
 The same must hold when the choice is changed in the select during the visit.
-A bird with Robbie's drawing and a player's picture must show both, Robbie's first, each in a place of its file's shape.
+A bird with Robbie's drawing and a player's picture must show both, Robbie's first, each in a place of its file's shape, and no heading or credit of its card in the Fan Art Pack.
 A hummingbird's page must have the part and a bonus card's dialog must not.
 A player's name that is written as markup must be shown as the letters it is.
 A made-up picture that is shown by its artist's permission must be credited with the name and the sentence that says so, and with no name of a licence and no link to one.
@@ -267,12 +277,20 @@ With the pictures held back until the page is shown, nothing may move when they 
 That test opens the American Avocet, whose page ends with the fan art: the part about the bird itself puts a picture of its own in late, which [bird-side.spec.ts](bird-side.spec.ts) holds.
 The page must not be shown before the players' file has answered;
 with a file that never answers it must be shown after its three seconds,
-and when the file then comes nothing outside the part may move.
+saying that the bird has no fan art yet,
+which is what the site has without the file.
+When the file then comes with nothing of the bird,
+nothing on the page may move,
+the part included;
+when it comes with a picture of the bird,
+the picture must take the sentence's place and nothing outside the part may move.
 With such a file the first card opened from the list must be held for those three seconds and the three cards opened after it for less than half of them,
 by the page's own clock,
 with one request for the file in the whole visit;
-when the file then comes,
-the page that is open must say what it brought.
+each of those pages must show what the site has without the file,
+Robbie's drawing or the sentence;
+when the file then comes with nothing of the bird whose page is open,
+that page must stay as it is.
 After a file that could not be fetched,
 a page that goes on to another card by a ruling's link must ask for the file again and say what it holds on that card,
 and on the first card again after Back,
@@ -284,7 +302,15 @@ and asked for once,
 also after the page was scrolled away from it and back;
 when the browser asks for it is not held (Chromium asks before any scrolling),
 and how far below the first screen its place begins is written into the report.
-And the page a card's address is served with, with scripts switched off, must show the part as text with the same link.
+And the page a card's address is served with,
+with scripts switched off,
+must show the part with the same link:
+a credit with its picture drawn over it (the page names the picture inside `<noscript>`),
+the sentence on a bird without a picture,
+a bird with a card in the Fan Art Pack among them,
+nothing of the pack,
+and the beak of the pack's card once,
+before the part.
 
 [card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) is the one spec that runs in a browser with its scrollbars drawn:
 Playwright starts Chromium with `--hide-scrollbars`,
@@ -306,10 +332,23 @@ the power's row,
 the appendix entry,
 the rulings and their fold,
 the links under the card,
-the Fan Art line),
+the line about the Fan Art card's beak,
+the fan art and each of its pictures with its credit),
 no picture may be broken,
 the bird's own included,
 no heading may be empty and no heading may have nothing under it.
+The "Fan art" part of every page is read with the part's own rule (`src/app/fan-art/part-rule.ts`, handed to the page as it stands):
+it may hold its heading,
+the pictures the build has of the bird,
+each drawn and with its credit under it,
+or else the sentence "No fan art for this bird yet.",
+then the link to the form and its note,
+and nothing else.
+So a heading, a credit or a note that stands under no picture fails with the card's name, and so does a bird without a picture whose part does not say so.
+The line about the beak of a Fan Art Pack card must be on the page of exactly the birds whose pack card has a beak that counts another way,
+which the test reads from the card data's two codes,
+under the fold's line and in sight,
+with both cards and what the beak filter uses.
 The power the drawn card shows must be in words once beside the card, as the last row under the fold, saying what the card says; a card without a power has no such row.
 The cards are opened one after another in one page, the way Back and Forward move between cards, and a failure names the card.
 Then,
