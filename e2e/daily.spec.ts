@@ -1,8 +1,9 @@
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { DAILY_TITLE } from '../src/app/daily/daily-route'
 import { numberOn } from '../src/app/daily/daily-schedule'
+import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
 import { Told, events, heard, leave, visitor } from './analytics-stand-in'
 import {
   CONTROLS, TODAY, ZONE, answerOf, at, atRest, birdNamed, drawn, expectFigures, guess, guessBox, helpSheet, openDaily, reveal, rows,
@@ -353,6 +354,14 @@ test.describe('on a day whose bird has a historical plate', () => {
   const OF_THE_PLATES = /\/assets\/cards\/birds-plates\/|\/assets\/data\/plates\.json/
   const silhouette = (bird: { id: number }) => `assets/cards/birds/${bird.id}.webp`
   const plate = (bird: { id: number }) => `assets/cards/birds-plates/${bird.id}.webp`
+  /**
+   * The picture a bird's page draws its plate from: the card's picture, and on a screen with more
+   * device pixels the plate's larger picture where the plate has one (plate-large.spec.ts holds which
+   * screen is given which; here it is the one picture of the page that is not the card's on every screen).
+   */
+  const LARGER = join(__dirname, '..', 'src', 'assets', 'cards', 'birds-plates', 'large')
+  const onItsPage = (bird: { id: number }, dense: boolean) =>
+    dense && existsSync(join(LARGER, `${bird.id}.webp`)) ? `assets/cards/birds-plates/large/${bird.id}.webp` : plate(bird)
 
   /**
    * Plays the day to its end in three guesses, and answers with the picture the reveal's card is
@@ -416,7 +425,8 @@ test.describe('on a day whose bird has a historical plate', () => {
     await expectPath(page, 'birdle')
     const whole = page.getByRole('dialog').locator('app-page-plate')
     await whole.locator('.frame').scrollIntoViewIfNeeded()
-    await expect(whole.getByRole('img')).toHaveAttribute('src', new RegExp(`${plate(BIRD)}$`))
+    const dense = await page.evaluate(screen => matchMedia(screen).matches, DENSE_SCREEN)
+    await expect(whole.getByRole('img')).toHaveAttribute('src', new RegExp(`${onItsPage(BIRD, dense)}$`))
     await expect(whole.locator('figcaption .credit')).toHaveText(/\S/)
   })
 })

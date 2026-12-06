@@ -1,4 +1,7 @@
+import { existsSync } from 'node:fs'
+import { join } from 'node:path'
 import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/test'
+import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, searchBox, tiles, birdCount, openFilters } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
@@ -219,6 +222,15 @@ const scroller = (page: Page) => page.locator('.card-page')
  */
 const drawnFile = (img: HTMLImageElement) => img.complete && img.naturalWidth > 0 ? img.currentSrc : ''
 const pageFile = (id: number | string) => new RegExp(`/assets/cards/birds-plates/(large/)?${id}\\.webp$`)
+/**
+ * The address the page's plate is given as its `src`, which is the one picture it draws: the card's
+ * picture, and on a screen with more device pixels the plate's larger picture where the plate has one.
+ */
+const LARGER_FILES = join(__dirname, '..', 'src', 'assets', 'cards', 'birds-plates', 'large')
+async function pageSrc(page: Page, id: number | string) {
+  const dense = await page.evaluate(screen => matchMedia(screen).matches, DENSE_SCREEN)
+  return new RegExp(`assets/cards/birds-plates/${dense && existsSync(join(LARGER_FILES, `${id}.webp`)) ? 'large/' : ''}${id}\\.webp$`)
+}
 /** Tiles of the grid that are painted with a plate. */
 const platesInGrid = (page: Page) => page.locator('.card-grid .content-wrapper[style*="birds-plates/"]')
 /** The picture a tile or the dialog's card paints, as the address in its style. */
@@ -404,7 +416,7 @@ for (const language of ['en', 'de'] as const) {
       await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${GRACKLE.id}\\.webp`))
       await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
       const whole = pagePlate(dialog).getByRole('img')
-      await expect(whole).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${GRACKLE.id}\\.webp$`))
+      await expect(whole).toHaveAttribute('src', await pageSrc(page, GRACKLE.id))
       await expect(whole).toHaveAccessibleName(`${GRACKLE.names[language]}: ${GRACKLE.credit}`)
       await expect.poll(() => whole.evaluate(drawnFile)).toMatch(pageFile(GRACKLE.id))
       await expect(facts(dialog)).toHaveText(
@@ -829,7 +841,7 @@ for (const language of ['en', 'de'] as const) {
         await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${bird.id}\\.webp`))
         await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
         const whole = pagePlate(dialog).getByRole('img')
-        await expect(whole).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${bird.id}\\.webp$`))
+        await expect(whole).toHaveAttribute('src', await pageSrc(page, bird.id))
         await expect.poll(() => whole.evaluate(drawnFile)).toMatch(pageFile(bird.id))
 
         const ground = [words(bird.ground) + bird.detail, ...bird.facts.map(fact => fact(words))]
