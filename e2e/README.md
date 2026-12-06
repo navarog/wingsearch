@@ -363,6 +363,53 @@ It also checks the banner can still be answered,
 that a first visit still shows a card on the first screen,
 and that reopened from the footer at the end of the full list (with cards still loading) it is on screen.
 
+[fan-art-filter.spec.ts](fan-art-filter.spec.ts) is about the Fan Art Pack filter, which is hidden behind one flag (`FAN_ART_FILTER` in `src/app/store/fan-art-filter.ts`).
+The spec imports the flag and runs the tests of the state the build has; the tests of the other state are skipped.
+Hidden:
+the open panel has no switch,
+no count and no word of the pack,
+in its text,
+in what a screen reader is given or in an attribute,
+at 320,
+390,
+768,
+1280 and 1920px wide,
+and Reset follows the promo packs with no room between them;
+at every fourth width from 320 to 460px,
+where the foot of the panel is a row that wraps,
+Reset stands at the right end of its line and takes a press at its middle,
+with nothing typed and with the "Bird display" field in the row,
+which keeps its 144px;
+Tab from the Expansions list goes to Reset (with the search text `images`, to the "Bird display" select and then to Reset);
+a link that asks for the filter opens as the same list as without it,
+and its address is put right where it stands,
+with no new entry in the history (the filter alone is the plain address for the test's visitor, who has every set);
+the rest of a long link is kept (the text, the sets, a slider, a nest, the language) and nothing of it is stored;
+a card's link opens the card,
+and closing it shows the list without the filter;
+Back and Forward to entries made while the site had the switch show those views without the filter and put the entries right,
+adding none (the test adds such entries to the tab's history itself, which the app does not hear of);
+`fan art`,
+`fan art pack` and `Fan Art Pack` typed into the search box show an empty list with no chip and no note,
+from a reload too;
+`wetland fan art` is read as Wetland and the words;
+Reset and the counts of the panel's header are those of the list without the filter;
+and on a first visit,
+with the cookie banner unanswered,
+every control of the panel's right-hand column and every slider handle takes a press at its middle,
+at 1280x800,
+1000x800 and 390x844.
+Shown:
+the switch stands in the panel with the count 255 and is the Tab stop between the Expansions list and Reset,
+pressing it narrows the list to those birds and writes `fanart=on`,
+a reload keeps it and Reset clears it,
+and `fan art` typed is the filter under a chip that can be removed.
+To run the tests of the filter shown, set the flag to `true`, build, and run the spec; CI builds the flag as it is committed, so it runs one of the two groups.
+Four other specs follow the flag where they met the switch:
+[icons.spec.ts](icons.spec.ts) (the switch's icon in the panel),
+[readable-text.spec.ts](readable-text.spec.ts),
+[plates.spec.ts](plates.spec.ts) (what the "Bird display" select stands beside) and [view-address.spec.ts](view-address.spec.ts) (two links that ask for the filter among other things).
+
 [keyboard-and-names.spec.ts](keyboard-and-names.spec.ts) uses the keyboard only:
 it types a card's name,
 presses Tab until that card's tile has the focus and opens it with Enter,
@@ -419,7 +466,7 @@ and fail on any text on a plain ground that is under its line.
 They also hold "off" to looking off:
 the picture of a count and of an expansion at half strength,
 and 2 to 1 between the off and the on colour of the rulings switch,
-of the Fan Art Pack's,
+of the Fan Art Pack's (while the site has that filter; hidden, the switch and its symbol must not be in the panel),
 and of an expansion's name.
 
 What it does not judge.
@@ -469,6 +516,7 @@ at 1280,
 and with a long name chosen the Fan Art toggle,
 Reset and the panel stand where they stand with "Silhouettes".
 The field's box is as tall with two lines as it is on a 390px screen with one.
+While the Fan Art Pack filter is hidden its toggle is not in the row: the test then requires that, and on a phone holds the field to sharing its line with Reset.
 
 On a card's own address, with the language file held back until the credit is on screen, the credit's words follow it, on a plate whose page names a library and on one whose page names nobody.
 With the file of credits held back instead,
