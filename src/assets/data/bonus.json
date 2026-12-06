@@ -853,7 +853,7 @@
     "Automa":"X",
     "Condition":"Birds with colors in their names",
     "Explanatory text":"Colors include ash, black, blue, bronze, brown, cerulean, chestnut, ferruginous, gold, gray, green, indigo, lazuli, purple, red, rose, roseate, ruby, ruddy, rufous, snowy, violet, white, yellow",
-    "VP":"4 to 5 birds: 3[point]; 6+ birds: 7[point]",
+    "VP":"4 to 5 birds: 3[point]; 6+ birds: 6[point]",
     "%":34,
     "Note":"Include these terms, if you play with:<br>European expansion: coal, grey<br>Oceania expansion: crimson, orange, pink, rufous, silver, sulphur, tawny<br>Asia: azure, emerald, fire, olive, plumbeous, teal, verditer, violet<br><br>The European Expansion rulebook erroneously includes honey as a term for the Photographer bonus card. Honey does not count as a color word.<br><br><ul><li>Coppersmith Barbet does not qualify for the Photographer card.<\/li><\/ul><br>Americas expansion: amethyst, banana, cinnamon, clay-colored, crimson, fire, gilded, hyacinth, orange, rufescent, scarlet, teal, topaz, turquoise, ultramarine, vermilion",
     "VP Average":0.75,
