@@ -2,8 +2,14 @@
     display: block;
 }
 
+// On paper the plate stays whole on one sheet, with its credit under it. A page that has the part
+// about the bird itself is printed whole, over as many sheets as it takes, and the end of a sheet
+// fell where it fell: through the picture on some pages, between the picture and its credit on
+// others. The rule says where a sheet may not end and nothing else, so it needs no condition about
+// paper (this stylesheet has none): on a screen there is no sheet to end.
 .plate {
     margin: 0;
+    break-inside: avoid;
 }
 
 // The plate's place, held before the picture is there. Its shape is the shape of what this plate

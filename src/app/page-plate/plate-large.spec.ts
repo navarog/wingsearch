@@ -394,6 +394,21 @@ describe('the larger picture of a plate on a card\'s page', () => {
       expectTheCards(el.querySelector('img'), 10, 'large-paper')
     })
 
+    // A page that is printed whole is cut where a sheet ends. The plate with its credit is one thing
+    // that no sheet may end in: through the frame the plate was drawn on two sheets. The rule is the
+    // stylesheet's and has no condition, so it is the same for whichever file is drawn.
+    it('says that no sheet ends in the plate or between the plate and its credit, whichever file is drawn', async () => {
+      for (const isDense of [false, true]) {
+        screen.matches = isDense
+        const el = show(plate(10, 'large-sheet'), true)
+        await drawn(el)
+        const figure = el.querySelector('figure')
+        expect(figure.contains(el.querySelector('.frame'))).toBeTrue()
+        expect(figure.contains(el.querySelector('figcaption .credit'))).toBeTrue()
+        expect(getComputedStyle(figure).breakInside).toBe('avoid')
+      }
+    })
+
     it('takes the picture out when the page moves on to another card, and asks the screen for that card\'s', async () => {
       dense()
       const el = show(plate(2, 'large-moves'))

@@ -5,7 +5,8 @@ import { QUESTION } from './count-lines'
 import { ZONE, answerOf, at, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
 import { test, expect, openFilters, searchBox, tiles } from './fixtures'
 import { watchThePage } from './page-watch'
-import { picturesOf } from './pdf-pictures.mjs'
+import { linksOf, picturesOf } from './pdf-pictures.mjs'
+import { PlateBox, STEPS, frameHeight, placing, placingBox } from '../src/app/page-plate/plate-frame'
 
 // The larger picture of a plate on a card's page. A plate's picture is the card's picture box, 446
 // by 684 pixels, and the page draws the bird's part of it up to 358 CSS pixels wide: on a phone,
@@ -26,7 +27,8 @@ import { picturesOf } from './pdf-pictures.mjs'
 
 const read = (path: string) => JSON.parse(readFileSync(join(__dirname, '..', path), 'utf8'))
 /** What the site's file of credits says of each plate: `large` is `scan`, `upscaled` or not there. */
-const CREDITS_FILE: Record<string, { large?: 'scan' | 'upscaled', licence?: unknown }> = read('src/assets/data/plates.json').plates
+const CREDITS_FILE: Record<string, { page: string, large?: 'scan' | 'upscaled', licence?: unknown }> =
+  read('src/assets/data/plates.json').plates
 /** Where the bird is in each card's picture: left, top, width, height. */
 const BOXES: Record<string, number[]> = read('src/assets/data/plate-boxes.json').boxes
 /** The records of the plates: `large.size` is the larger picture's width and height, `large.scan` the bird's in the scan. */
@@ -436,54 +438,84 @@ for (const [width, height, dpr] of [[1280, 800, 2], [390, 844, 3]]) {
 // place of the bird's box, on the first print and on every second one after it. The page keeps the
 // picture it has on the screen: printed from one device pixel the plate is the card's picture
 // where it lies on the screen, with no larger picture asked for, and printed from two it is the
-// larger picture in the place of the bird's box. The bird is on the same place of the same sheet
-// either way, which is read from the printed file itself (pdf-pictures.mjs).
+// larger picture in the place of the bird's box, where the plate has one. The bird is on the same
+// place of the same sheet either way, which is read from the printed file itself (pdf-pictures.mjs).
+//
+// And the plate is whole on one sheet, with its credit under it. A sheet ends where it ends, and
+// on some pages that was in the middle of the plate, which was then drawn on two sheets, and on
+// others between the plate and its credit. The plate's frame is not in the printed file, so it is
+// worked out from where the picture lies (the page lays the picture into the frame by a rule,
+// plate-frame.ts) and held to the sheet; the credit is found by its link to the scan's page. No
+// room is held under the credit on paper: on a screen it is held for a credit that arrives late,
+// and on paper it was empty, and made the plate with its credit too tall for what was left of a sheet.
 const CARDS: { id: number, 'Scientific name': string }[] = read('src/assets/data/master.json')
 const WITH_THE_BIRD: string[] = Object.keys(read('src/assets/data/bird-side/index.json').birds)
-/** The cards whose page goes to paper whole and whose plate has a larger picture. */
-const ON_PAPER = CARDS.filter(card => WITH_THE_BIRD.includes(card['Scientific name']) && IDS.includes(card.id) && kindOf(card.id))
-  .map(card => card.id)
+/** The cards whose page goes to paper whole and has a plate, with a larger picture or without. */
+const ON_PAPER = CARDS.filter(card => WITH_THE_BIRD.includes(card['Scientific name']) && IDS.includes(card.id)).map(card => card.id)
+/** A point is three quarters of a CSS pixel, and a browser lays a picture on whole pixels of the sheet. */
+const POINT = 1
 
-test('on paper the plate is the picture the screen has, where that picture lies: printed from one device pixel and from two', async ({
-  browser, baseURL, isMobile,
-}) => {
-  test.skip(isMobile, 'printed from a window on a desk')
-  test.setTimeout(240_000)
-  expect(ON_PAPER.length, 'pages that print whole and have a larger picture').toBeGreaterThan(0)
-  for (const id of ON_PAPER) {
-    const [left, top, width, height] = BOXES[id]
-    const [largeWidth, largeHeight] = RECORDS[id].large.size
+test('some pages go to paper whole with a plate, and some of those plates have a larger picture', () => {
+  expect(ON_PAPER.length).toBeGreaterThan(0)
+  expect(ON_PAPER.filter(id => kindOf(id)).length).toBeGreaterThan(0)
+})
+
+for (const id of ON_PAPER) {
+  const title = `on paper the plate of card ${id} is whole on one sheet with its credit, and is the picture the screen has`
+  test(`${title}, printed from one device pixel and from two`, async ({
+    browser, baseURL, isMobile,
+  }) => {
+    test.skip(isMobile, 'printed from a window on a desk')
+    test.setTimeout(120_000)
+    const box = BOXES[id] as unknown as PlateBox
+    const [left, top, width, height] = box
+    const tall = frameHeight(box)
+    /** The plate's larger picture, as wide and as tall as its file is; nothing for a plate that has none. */
+    const large = kindOf(id) ? RECORDS[id].large.size : null
+    const sameSize = (picture: { width: number, height: number }, [wide, high]: number[]) =>
+      picture.width === wide && picture.height === high
+    type Place = { from: string, sheet: number, box: number[] }
     /** Where the bird lies on its sheet in each print: the sheet, then left, top, right and bottom in points. */
-    const birds: { from: string, sheet: number, box: number[] }[] = []
+    const birds: Place[] = []
     /** Where the card at the top of the page is painted with the card's picture, which every print has. */
-    const cards: number[][] = []
+    const cards: Place[] = []
     for (const dpr of [2, 1]) {
       const { context, page, requests } = await screen(browser, baseURL, { width: 1280, height: 800 }, dpr, false)
+      /** Whether this screen is given the plate's larger picture. */
+      const dense = dpr === 2 && !!large
       try {
         await openPlate(page, id)
         // The part that sends the page to paper whole.
         await expect(page.getByRole('dialog').locator('app-bird-side')).toHaveCount(1)
         const onScreen = await pagePlate(page).locator('img').evaluate(img => [img.getAttribute('src'), img.getAttribute('style')])
-        expect(await drawnFrom(page), `card ${id}: the file on a screen with ${dpr} device pixel(s)`).toMatch(dpr === 1 ? PLATE : LARGER)
+        expect(await drawnFrom(page), `card ${id}: the file on a screen with ${dpr} device pixel(s)`).toMatch(dense ? LARGER : PLATE)
         // The first print and the ones after it: a browser that has a file by the second print drew another picture then.
         for (const print of [1, 2, 3]) {
           const from = `card ${id}, print ${print} from ${dpr} device pixel${dpr === 1 ? '' : 's'}`
-          const pictures = picturesOf(await page.pdf({ printBackground: true }))
-          const larger = pictures.filter(picture => picture.width === largeWidth && picture.height === largeHeight)
-          const whole = pictures.filter(picture => picture.width === PICTURE.width && picture.height === PICTURE.height)
-          if (dpr === 2) {
-            // The larger picture, once, and the card's picture only where the card at the top is painted with it.
-            expect(larger.length, `${from}: the larger picture on paper`).toBe(1)
-            expect(whole.length, `${from}: the card's picture on paper`).toBe(1)
-            cards.push(whole[0].box)
-            birds.push({ from, sheet: larger[0].sheet, box: larger[0].box })
+          const pdf = await page.pdf({ printBackground: true })
+          const pictures = picturesOf(pdf)
+          const larger = large ? pictures.filter(picture => sameSize(picture, large)) : []
+          const whole = pictures.filter(picture => sameSize(picture, [PICTURE.width, PICTURE.height]))
+          // The card's picture is on the card at the top of the page in every print, and is the narrower of the two where it is the plate too.
+          const wide = (picture: { box: number[] }) => picture.box[2] - picture.box[0]
+          const card = [...whole].sort((a, b) => wide(a) - wide(b))[0]
+          expect(card, `${from}: the card at the top of the page`).toBeTruthy()
+          cards.push({ from, sheet: card.sheet, box: card.box })
+          let plate: typeof card
+          let placed: { left: number, top: number, width: number, height: number }
+          if (dense) {
+            // The larger picture, once: a plate that lay across the end of a sheet was drawn on both sheets.
+            expect(larger.length, `${from}: the larger picture on paper, once and so on one sheet`).toBe(1)
+            expect(whole.length, `${from}: the card's picture on paper, on the card and nowhere else`).toBe(1)
+            plate = larger[0]
+            placed = placingBox(box, tall)
+            birds.push({ from, sheet: plate.sheet, box: plate.box })
           } else {
-            // The card's picture twice, on the card and as the plate, and no larger picture.
+            // The card's picture twice, on the card and as the plate, each once, and no larger picture.
             expect(larger, `${from}: a larger picture on paper`).toEqual([])
-            expect(whole.length, `${from}: the card's picture on paper`).toBe(2)
-            const card = whole.find(picture => picture.box.every((side, at) => Math.abs(side - cards[0][at]) < 1))
-            expect(card, `${from}: the card at the top of the page, where it is from two device pixels`).toBeTruthy()
-            const plate = whole.find(picture => picture !== card)
+            expect(whole.length, `${from}: the card's picture on paper, on the card and once as the plate, so on one sheet`).toBe(2)
+            plate = whole.find(picture => picture !== card)
+            placed = placing(box, tall)
             // The plate's picture is whole and in its own shape, and the bird is the box of its drawn pixels.
             const pixel = [(plate.box[2] - plate.box[0]) / PICTURE.width, (plate.box[3] - plate.box[1]) / PICTURE.height]
             expect(pixel[0] / pixel[1], `${from}: the plate's picture is not pulled out of shape`).toBeCloseTo(1, 2)
@@ -496,11 +528,33 @@ test('on paper the plate is the picture the screen has, where that picture lies:
               ],
             })
           }
+          // The frame, from where the picture lies in it: whole on its sheet, from its upper edge to its lower one.
+          const frameWide = (plate.box[2] - plate.box[0]) / (placed.width / 100)
+          const frameTall = (plate.box[3] - plate.box[1]) / (placed.height / 100)
+          expect(frameTall / frameWide, `${from}: the frame's shape, worked out from its picture`).toBeCloseTo(tall / STEPS, 1)
+          const frame = { top: plate.box[1] - placed.top / 100 * frameTall, left: plate.box[0] - placed.left / 100 * frameWide }
+          expect(frame.top, `${from}: the frame's upper edge on its sheet, in points`).toBeGreaterThan(-POINT)
+          expect(frame.top + frameTall, `${from}: the frame's lower edge on its sheet, in points`).toBeLessThan(plate.paper[1] + POINT)
+          // The credit, by its link to the scan's page: on the plate's sheet, under the frame and no wider than it.
+          const under = (link: { box: number[] }) => link.box[1] > frame.top + frameTall - POINT
+            && link.box[0] > frame.left - POINT && link.box[2] < frame.left + frameWide + POINT
+          const credit = linksOf(pdf).filter(link => link.to === CREDITS_FILE[id].page && link.sheet === plate.sheet && under(link))
+          expect(credit.length, `${from}: the credit's link to the scan's page, under the plate on the plate's sheet`).toBeGreaterThan(0)
+          for (const link of credit)
+            expect(link.box[3], `${from}: the lower edge of the credit's link on its sheet, in points`).toBeLessThan(plate.paper[1] + POINT)
         }
         // The page on the screen is as it was before it went to paper: the same file, laid the same.
         expect(await pagePlate(page).locator('img').evaluate(img => [img.getAttribute('src'), img.getAttribute('style')])).toEqual(onScreen)
         expect(requests.filter(url => LARGER.test(url)).length, `card ${id}: requests for a larger picture from ${dpr} device pixel(s)`)
-          .toBe(dpr === 1 ? 0 : 1)
+          .toBe(dense ? 1 : 0)
+        // What says it: the plate with its credit is one thing that no sheet ends in, and on paper
+        // the room that a screen holds under the credit is not held.
+        const figure = pagePlate(page).locator('figure')
+        expect(await figure.evaluate(whole => getComputedStyle(whole).breakInside), `card ${id}: the plate with its credit`).toBe('avoid')
+        const room = () => figure.locator('figcaption').evaluate(caption => getComputedStyle(caption).minHeight)
+        expect(await room(), `card ${id}: the room held under the credit on a screen where the plate has a column`).not.toBe('0px')
+        await page.emulateMedia({ media: 'print' })
+        expect(await room(), `card ${id}: the room held under the credit on paper`).toBe('0px')
       } finally {
         await context.close()
       }
@@ -512,20 +566,22 @@ test('on paper the plate is the picture the screen has, where that picture lies:
     const bird = first.box
     expect((bird[2] - bird[0]) / (bird[3] - bird[1]) / (width / height), `${first.from}: the bird's shape`).toBeCloseTo(1, 1)
     expect(bird[2] - bird[0], `${first.from}: the bird's width on the sheet, in points`).toBeGreaterThan(100)
-    for (const other of others) {
-      expect(other.sheet, `${other.from}: the sheet the plate is on`).toBe(first.sheet)
+    const same = (other: Place, one: Place, what: string) => {
+      expect(other.sheet, `${other.from}: the sheet ${what} is on`).toBe(one.sheet)
       for (const side of [0, 1, 2, 3]) {
         const which = ['left', 'top', 'right', 'bottom'][side]
-        expect(Math.abs(other.box[side] - bird[side]), `${other.from}: the bird's ${which} on the sheet, against ${first.from}`)
-          .toBeLessThan(1)
+        expect(Math.abs(other.box[side] - one.box[side]), `${other.from}: ${what}'s ${which} on the sheet, against ${one.from}`)
+          .toBeLessThan(POINT)
       }
     }
-  }
-})
+    for (const other of others)
+      same(other, first, 'the bird')
+    // And so is the card at the top of the page.
+    for (const other of cards.slice(1))
+      same(other, cards[0], 'the card')
+  })
+}
 
-// Only a card's page has a larger picture. Everything else that shows a plate shows the card's
-// picture, on a screen with three device pixels as on any other: the tiles of the list, the card
-// on its page, the note of the pack and the list of credits.
 // A screen can change under an open page: the window is zoomed past one and a half, or moved to
 // another monitor. The plate follows it, and never draws one file in the other's place. The test
 // changes the device pixels through the browser's debugging interface. That alone tells no media
@@ -570,6 +626,9 @@ test('a screen whose device pixels change under an open page: the plate follows,
   }
 })
 
+// Only a card's page has a larger picture. Everything else that shows a plate shows the card's
+// picture, on a screen with three device pixels as on any other: the tiles of the list, the card
+// on its page, the note of the pack and the list of credits.
 test.describe('with three device pixels to a CSS pixel', () => {
   test.use({ deviceScaleFactor: 3 })
 

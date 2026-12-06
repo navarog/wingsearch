@@ -670,7 +670,9 @@ with the bird in the same place;
 that on paper the plate is the picture the screen has,
 where that picture lies,
 printed from one device pixel and from two,
-the first time and again;
+the first time and again,
+and is whole on one sheet with its credit under it,
+on every page that goes to paper whole and has a plate;
 that the plate follows a screen whose device pixels change under an open page,
 with each file in its own place;
 that the list,
@@ -2211,11 +2213,27 @@ A bonus card keeps its dialog.
     between `beforeprint` and `afterprint` the screen is not asked,
     because the answer is then the paper's and the other file would have to be fetched while the sheet is made.
     So a page printed from one device pixel has the card's picture where it lies on the screen, as before there were larger pictures, and one printed from a dense screen has the larger picture.
-    `e2e/plate-large.spec.ts` prints the two pages that go to paper whole and have a larger picture,
+    `e2e/plate-large.spec.ts` prints every page that goes to paper whole and has a plate,
     three times each from one device pixel and from two,
     and reads from the printed file which picture lies where (`e2e/pdf-pictures.mjs`):
     the bird is on the same place of the same sheet in all six.
     Tried in headless Chromium only: not with a print dialog, and not in Firefox or Safari.
+    **On paper the plate stays whole on one sheet, with its credit under it** (`break-inside: avoid` on the plate's `figure`).
+    A page that is printed whole, which is one with the bird side, was cut where a sheet ended: through the plate, which was then drawn on two sheets, or between the plate and its credit.
+    The rule has no condition about paper, because the component's stylesheet has none: on a screen there is no sheet to end.
+    Where the plate with its credit does not fit into what is left of a sheet, the two begin the next sheet and the foot of the sheet before stays empty.
+    **On paper no room is held under the credit**: the page's print rules, in `bird-side.component.scss`, set `--caption-room` to nothing.
+    The room is for a credit that arrives after the page is drawn, and nothing arrives on paper.
+    Held, it was empty paper under the credit, and it made the plate with its credit too tall for what was left of a sheet on most pages.
+    Of the fourteen pages that had the bird side and a plate on 6 December 2026,
+    printed on Letter sheets without margins,
+    six had the plate across the end of a sheet and four more the credit on the next sheet or over two sheets.
+    With the two rules four plates stand where they stood, ten begin the next sheet, and one page takes a sheet more.
+    The same test holds it for each of those pages:
+    the plate's picture once in every print,
+    its frame (worked out from where the picture lies, by `plate-frame.ts`) inside its sheet,
+    the credit's link to the scan's page under it on the same sheet,
+    and no room under the credit under `print`.
     **A screen that changes under an open page** (a window zoomed past one and a half, or moved to another monitor) is followed by the same answer:
     the component draws the other file,
     as an element of its own,
@@ -2641,6 +2659,7 @@ The first layout of this part, for three birds and from old books alone, is gone
   without the small "i" and the row of names.
   They are global rules written from the component's stylesheet (`::ng-deep`), and not in `styles.scss`, on purpose: there they would be in the critical CSS of every card's page.
   The pictures and the lands are asked for at `beforeprint`.
+  A historical plate stays on one sheet with its credit, and the room a screen holds under that credit is let go (see "A bird's page").
   Not checked with a print dialog, and not in Firefox or Safari.
 - **Eight signs come from fonts of the part's own.**
   The books' signs for female and male, an arrow, a square, a fraction and three Greek letters with their breathings are in none of the site's text fonts.

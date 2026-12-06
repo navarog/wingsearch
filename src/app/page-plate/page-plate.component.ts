@@ -45,7 +45,8 @@ import { PLATE_SCREEN } from './plate-screen'
  * as a dense screen, the card's picture was drawn in the place of the larger one.
  *
  * The page on its way to paper keeps the picture it has on the screen: the screen is not asked
- * between `beforeprint` and `afterprint`, when the answer is the paper's.
+ * between `beforeprint` and `afterprint`, when the answer is the paper's. On paper the plate with
+ * its credit stays on one sheet, which the stylesheet says.
  *
  * A larger picture that does not arrive (a visit without a connection has the card's picture, which
  * the card above is painted with, and may never have asked for the larger one) is given up: the

@@ -7,11 +7,15 @@
 // image XObjects that a page's content draws with `Do` under the transformation in force. A file it
 // cannot read is refused with the reason, never read as a file without pictures.
 //
-//   import { picturesOf } from './pdf-pictures.mjs'
-//   picturesOf(await page.pdf())   // [{ sheet, width, height, box: [left, top, right, bottom] }, …]
+//   import { linksOf, picturesOf } from './pdf-pictures.mjs'
+//   picturesOf(await page.pdf())   // [{ sheet, paper: [width, height], width, height, box: [left, top, right, bottom] }, …]
+//   linksOf(await page.pdf())      // [{ sheet, to, box: [left, top, right, bottom] }, …]
 //
 // `width` and `height` are the picture's own, in its pixels; `box` is where the whole picture lies on
-// its sheet, in points from the sheet's top left corner, whatever the page then cuts off it.
+// its sheet, in points from the sheet's top left corner, whatever the page then cuts off it; `paper`
+// is the sheet's own size in points. A picture that lies across the end of a sheet is drawn on both
+// sheets, and is in the list twice. A link is a place of a sheet that leads to an address (`to`): a
+// browser writes one for every line box of an `<a>`, so where a link stands tells where its text stands.
 import { inflateSync } from 'node:zlib'
 
 const text = bytes => bytes.toString('latin1')
@@ -111,10 +115,8 @@ const both = (first, then) => [
   first[4] * then[0] + first[5] * then[2] + then[4], first[4] * then[1] + first[5] * then[3] + then[5],
 ]
 
-/** Every picture the PDF draws, in the order it draws them. */
-export function picturesOf(pdf) {
-  const objects = objectsOf(Buffer.from(pdf))
-  // The sheets in their order: the tree of pages, from its root.
+/** The file's sheets in their order, as the numbers of their objects: the tree of pages, from its root. */
+function sheetsOf(objects) {
   const sheets = []
   const walk = number => {
     const { dictionary } = objects.get(number) ?? {}
@@ -129,9 +131,24 @@ export function picturesOf(pdf) {
   const root = /\/Pages\s*(\d+) 0 R/.exec(catalog?.dictionary ?? '')
   if (!root) throw new Error('a PDF without a tree of pages')
   walk(Number(root[1]))
+  return sheets
+}
+
+/** A sheet's size as its dictionary writes it: left, bottom, right, top. */
+function paperOf(dictionary, index) {
+  const box = numbers(dictionary, 'MediaBox')
+  if (!box) throw new Error(`sheet ${index + 1}: no size written with it`)
+  return box
+}
+
+/** Every picture the PDF draws, in the order it draws them. */
+export function picturesOf(pdf) {
+  const objects = objectsOf(Buffer.from(pdf))
+  const sheets = sheetsOf(objects)
 
   const pictures = []
-  const draw = (content, resources, matrix, sheet, height, depth) => {
+  const draw = (content, resources, matrix, sheet, paper, depth) => {
+    const height = paper[1]
     if (depth > 8) throw new Error('forms inside forms, more than eight deep')
     const named = dictionaryAt(resources ?? '', 'XObject', objects) ?? ''
     const stack = []
@@ -153,6 +170,7 @@ export function picturesOf(pdf) {
           const ys = corners.map(corner => height - corner[1])
           pictures.push({
             sheet,
+            paper,
             width: Number(/\/Width (\d+)/.exec(object.dictionary)[1]),
             height: Number(/\/Height (\d+)/.exec(object.dictionary)[1]),
             box: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)],
@@ -160,7 +178,7 @@ export function picturesOf(pdf) {
         } else if (/\/Subtype\s*\/Form\b/.test(object.dictionary)) {
           const own = numbers(object.dictionary, 'Matrix') ?? [1, 0, 0, 1, 0, 0]
           draw(text(unpacked(object, number)), dictionaryAt(object.dictionary, 'Resources', objects) ?? resources,
-            both(own, matrix), sheet, height, depth + 1)
+            both(own, matrix), sheet, paper, depth + 1)
         }
       }
       operands = []
@@ -168,12 +186,59 @@ export function picturesOf(pdf) {
   }
   sheets.forEach((number, index) => {
     const { dictionary } = objects.get(number)
-    const box = numbers(dictionary, 'MediaBox')
-    if (!box) throw new Error(`sheet ${index + 1}: no size written with it`)
+    const box = paperOf(dictionary, index)
     const contents = /\/Contents\s*(?:\[([^\]]*)\]|(\d+) 0 R)/.exec(dictionary)
     const streams = contents?.[2] ? [Number(contents[2])] : [...(contents?.[1] ?? '').matchAll(/(\d+) 0 R/g)].map(found => Number(found[1]))
     const content = streams.map(stream => text(unpacked(objects.get(stream), stream))).join('\n')
-    draw(content, dictionaryAt(dictionary, 'Resources', objects), [1, 0, 0, 1, -box[0], -box[1]], index + 1, box[3] - box[1], 0)
+    draw(content, dictionaryAt(dictionary, 'Resources', objects), [1, 0, 0, 1, -box[0], -box[1]], index + 1,
+      [box[2] - box[0], box[3] - box[1]], 0)
   })
   return pictures
+}
+
+/** A string as a PDF writes one in brackets, from the bracket that opens it: its text, with the escapes read. */
+function stringAt(source, from) {
+  let read = ''
+  for (let i = from + 1, depth = 1; i < source.length; i++) {
+    const c = source[i]
+    if (c === '\\') {
+      const next = source[++i]
+      const octal = /^[0-7]{1,3}/.exec(source.slice(i))
+      if (octal) { read += String.fromCharCode(parseInt(octal[0], 8)); i += octal[0].length - 1 }
+      else read += { n: '\n', r: '\r', t: '\t', b: '\b', f: '\f' }[next] ?? (next === '\n' || next === '\r' ? '' : next)
+      continue
+    }
+    if (c === '(') depth++
+    else if (c === ')' && !--depth) return read
+    read += c
+  }
+  throw new Error('a string that does not close')
+}
+
+/** Every link of the PDF that leads to an address, sheet by sheet: where it lies on its sheet, and where it leads. */
+export function linksOf(pdf) {
+  const objects = objectsOf(Buffer.from(pdf))
+  const links = []
+  sheetsOf(objects).forEach((number, index) => {
+    const { dictionary } = objects.get(number)
+    const box = paperOf(dictionary, index)
+    const listed = /\/Annots\s*(?:\[([^\]]*)\]|(\d+) 0 R)/.exec(dictionary)
+    const list = listed?.[2] ? objects.get(Number(listed[2]))?.dictionary ?? '' : listed?.[1] ?? ''
+    for (const found of list.matchAll(/(\d+) 0 R/g)) {
+      const note = objects.get(Number(found[1]))?.dictionary
+      if (!note) throw new Error(`sheet ${index + 1}: names object ${found[1]}, which the file does not have`)
+      const address = /\/URI\s*\(/.exec(note)
+      if (!/\/Subtype\s*\/Link\b/.test(note) || !address) continue
+      const rect = numbers(note, 'Rect')
+      if (rect?.length !== 4) throw new Error(`sheet ${index + 1}: a link without its place`)
+      const xs = [rect[0] - box[0], rect[2] - box[0]]
+      const ys = [box[3] - rect[1], box[3] - rect[3]]
+      links.push({
+        sheet: index + 1,
+        to: stringAt(note, address.index + address[0].length - 1),
+        box: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)],
+      })
+    }
+  })
+  return links
 }

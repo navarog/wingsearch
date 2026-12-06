@@ -140,6 +140,15 @@
             h2 {
                 break-after: avoid;
             }
+
+            // Under a historical plate the page holds the room of the longest credit, so that
+            // nothing moves on a screen when the credit arrives. On paper nothing arrives, and a
+            // plate stays on one sheet with its credit (the plate's own stylesheet says so): with
+            // the room held, the two were too tall for what was left of a sheet on most pages and
+            // went to the next one, and the room was empty paper under the credit either way.
+            > .hero {
+                --caption-room: 0px !important;
+            }
         }
     }
 

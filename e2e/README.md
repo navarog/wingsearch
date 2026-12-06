@@ -1029,14 +1029,24 @@ as on a visit without a connection,
 the plate has to be drawn from the card's picture,
 with the bird where it stands with the larger one and no word of an upscaler.
 On paper:
-the two pages that are printed whole and have a larger picture are printed three times each from a window with one device pixel and from one with two,
-and [pdf-pictures.mjs](pdf-pictures.mjs) reads from each printed file which pictures it draws and where on its sheets.
+every page that is printed whole and has a plate is printed three times each from a window with one device pixel and from one with two,
+in a test of its own for each card,
+and [pdf-pictures.mjs](pdf-pictures.mjs) reads from each printed file which pictures it draws and where on its sheets,
+and where its links lie.
 From one device pixel the plate has to be the card's picture,
 in its own shape,
 with no larger picture asked for;
-from two it has to be the larger picture;
+from two it has to be the larger picture,
+where the plate has one;
 and the bird has to be on the same place of the same sheet in all six prints,
 to a point.
+The plate has to be whole on one sheet with its credit under it:
+its picture drawn once (a picture across the end of a sheet is drawn on both sheets),
+its frame,
+which is worked out from where the picture lies,
+inside its sheet,
+and the credit's link to the scan's page under the frame on the same sheet.
+The plate with its credit has to say that no sheet ends in it, and under `print` no room may be held under the credit.
 The reader reads the PDFs a browser writes and refuses a file it cannot read.
 A screen that changes under an open page:
 a page opened with one device pixel is given two,
