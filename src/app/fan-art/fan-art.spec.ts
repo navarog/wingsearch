@@ -10,7 +10,11 @@ import { IconizePipe } from '../iconize.pipe'
 import { TranslatePipe } from '../translate.pipe'
 import { initialState } from '../store/app.reducer'
 import { BirdCard } from '../store/app.interfaces'
+import { birdCards as cardData } from '../store/card-data'
 import { addLocalPack } from '../store/local-packs'
+import extraAssets from '../../assets/data/extra-assets.json'
+import hummingbirdData from '../../assets/data/hummingbirds.json'
+import shippedArt from '../../assets/data/community-art.json'
 import { fakeCommunityArt } from './community-art.fake'
 import { ANSWER_WITHIN, CommunityArtService } from './community-art.service'
 import {
@@ -18,18 +22,23 @@ import {
   fanArtPictures, filled, oldestFirst, submitArtUrl, withPlaces,
 } from './fan-art'
 import { FanArtComponent } from './fan-art.component'
+import { partFaults } from './part-rule'
 
 // The "Fan art" part of a bird's page: what it shows for a bird with Robbie's drawing, with a player's
-// picture, with a card in the Fan Art Pack and with none of them, the credits, and the way to send a
-// picture. The players' pack is empty, so its records here are made up, and so is every name in them.
+// picture and with neither, the credits, and the way to send a picture; and that the part of no bird
+// holds a heading, a credit or a note with no picture under it. The players' pack is empty, so its
+// records here are made up, and so is every name in them.
 
 const birds = initialState.birdCards as BirdCard[]
 const byName = (name: string) => birds.find(card => card['Common name'] === name)
 
 // Robbie has drawn it, and the Fan Art Pack has no card of it.
 const REDSTART = byName('American Redstart')
-// A card in the Fan Art Pack, whose beak faces the other way. Nobody has drawn it for the site.
+// A card in the Fan Art Pack, whose beak faces the other way. Nobody has drawn it for the site, and
+// the site has no picture of the pack's card.
 const BOOBY = byName('Abbott\'s Booby')
+// A card in the Fan Art Pack and nothing else: the bird the fault was reported on.
+const LAUGHINGTHRUSH = byName('White-Crested Laughingthrush')
 // Nothing: no drawing, no card in the pack.
 const WIGEON = byName('Chiloé Wigeon')
 // Robbie's drawing and a card in the pack.
@@ -48,6 +57,8 @@ describe('the cards the fan art is tried on', () => {
   it('are what the spec takes them for', () => {
     expect(REDSTART['Fan Art Pack?']).toBeFalsy()
     expect(BOOBY['Fan Art Pack?']).toBeTruthy()
+    expect(LAUGHINGTHRUSH['Fan Art Pack?']).toBeTruthy()
+    expect(LAUGHINGTHRUSH['Fan Art flavor text']).toBe('Illustrated by McKay Anderson (@geeksprout.gaming)')
     expect(WIGEON['Fan Art Pack?']).toBeFalsy()
     expect(WOODPECKER['Fan Art Pack?']).toBeTruthy()
     expect(WOODSTAR.CardType).toBe('Hummingbird')
@@ -367,7 +378,6 @@ describe('FanArtComponent', () => {
     expect(el.querySelector('h2').textContent).toBe('Fan art')
     expect(el.querySelector('.none').textContent).toBe('No fan art for this bird yet.')
     expect(el.querySelector('.pictures')).toBeNull()
-    expect(el.querySelector('.fan-art')).toBeNull()
     expect(text(el.querySelector('.submit a'))).toBe('Submit your art')
     expect(el.querySelector('.submit-note').textContent)
       .toBe('You need a GitHub account. The picture must be your own work and not made with AI.')
@@ -393,16 +403,26 @@ describe('FanArtComponent', () => {
     expect(helper.rel).toBe('noopener noreferrer')
   })
 
-  it('shows what the Fan Art Pack adds under a small heading of its own, and does not say that there is none', () => {
+  // The part used to hold what the publisher's Fan Art Pack adds to the card, under a small heading
+  // of its own: the pack card's credit, and its beak where that faces another way. The site has no
+  // picture of the pack's cards, so on 245 birds that was a heading and a credit with no picture
+  // anywhere in the part, and no sentence that there is none (reported by the site's owner, 6 Dec 2026).
+  it('says nothing of the Fan Art Pack, of whose cards the site has no picture: such a bird has no fan art yet', () => {
     configure()
-    const el = show(BOOBY)
+    for (const card of [LAUGHINGTHRUSH, BOOBY]) {
+      const el = show(card)
 
-    expect(order(el)).toEqual(['H2', 'fan-art', 'submit', 'submit-note'])
-    expect(el.querySelector('.fan-art h3').textContent).toBe('Fan Art Pack')
-    expect(el.querySelector('.fan-art-flavor').textContent).toBe(BOOBY['Fan Art flavor text'])
-    expect(el.querySelectorAll('.fan-art-beak .direction').length).toBe(2)
-    // The site has no picture of the pack's card.
-    expect(el.querySelector('.piece')).toBeNull()
+      expect(order(el)).withContext(card['Common name']).toEqual(['H2', 'none', 'submit', 'submit-note'])
+      expect(el.querySelector('.none').textContent).toBe('No fan art for this bird yet.')
+      expect(el.querySelector('h3, .fan-art, .piece, figcaption')).withContext(card['Common name']).toBeNull()
+      expect(text(el)).not.toContain('Fan Art Pack')
+      expect(text(el)).not.toContain(card['Fan Art flavor text'])
+      expect(text(el)).not.toContain('Beak direction')
+      expect(Array.from(el.querySelector('section').children).map(text)).withContext(card['Common name']).toEqual([
+        'Fan art', 'No fan art for this bird yet.', 'Submit your art',
+        'You need a GitHub account. The picture must be your own work and not made with AI.',
+      ])
+    }
   })
 
   it('shows a player\'s picture with the name and the link of its record and with its licence', () => {
@@ -462,11 +482,11 @@ describe('FanArtComponent', () => {
     expect(el.querySelector<HTMLImageElement>('.piece img').alt).toBe(`Chiloé Wigeon, fan art by ${name}`)
   })
 
-  it('holds several pictures in a row, Robbie\'s first, and what the pack adds after them', () => {
+  it('holds several pictures in a row, Robbie\'s first, and nothing of the pack after them', () => {
     configure(of(pack([WOODPECKER])))
     const el = show(WOODPECKER)
 
-    expect(order(el)).toEqual(['H2', 'pictures', 'fan-art', 'submit', 'submit-note'])
+    expect(order(el)).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
     expect(Array.from(el.querySelectorAll('.pictures > li .piece img')).map(picture => picture.getAttribute('src')))
       .toEqual(['assets/cards/birds-robbie/2.webp', 'assets/cards/birds-community/2.webp'])
     expect(Array.from(el.querySelectorAll('.pictures figcaption .by')).map(text))
@@ -482,11 +502,16 @@ describe('FanArtComponent', () => {
     expect(new URL(el.querySelector<HTMLAnchorElement>('.submit a').href).searchParams.get('card')).toBe('2000')
   })
 
-  it('does not say that a bird has no fan art before the players\' file has answered, or when it cannot be fetched', () => {
+  // The part used to say nothing here until the players' file had answered, and nothing at all when
+  // the file could not be fetched: a heading over the link alone, which reads as a part with nothing
+  // in it. It now says of what it has to show that there is no fan art, and a player's picture
+  // takes the sentence's place when the file brings one.
+  it('says that a bird has no fan art whenever it has no picture to show: before the players\' file has answered, and without it', () => {
     const players = new Subject<CommunityArt | null>()
     configure(players)
     const el = show(WIGEON)
-    expect(order(el)).toEqual(['H2', 'submit', 'submit-note'])
+    expect(order(el)).toEqual(['H2', 'none', 'submit', 'submit-note'])
+    expect(partFaults(el)).toEqual([])
 
     players.next(EMPTY)
     fixture.detectChanges()
@@ -494,9 +519,23 @@ describe('FanArtComponent', () => {
 
     TestBed.resetTestingModule()
     configure(of(null))
-    expect(order(show(WIGEON))).toEqual(['H2', 'submit', 'submit-note'])
+    expect(order(show(WIGEON))).toEqual(['H2', 'none', 'submit', 'submit-note'])
+    expect(partFaults(fixture.nativeElement)).toEqual([])
     // What the site knows without the file is still shown.
     expect(order(next(REDSTART))).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
+  })
+
+  it('gives the sentence\'s place to a player\'s picture when the file brings one after the part was drawn', () => {
+    const players = new Subject<CommunityArt | null>()
+    configure(players)
+    const el = show(WIGEON)
+    expect(order(el)).toEqual(['H2', 'none', 'submit', 'submit-note'])
+
+    players.next(pack([WIGEON]))
+    fixture.detectChanges()
+    expect(order(el)).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
+    expect(text(el.querySelector('figcaption .by'))).toBe('By Jane Example')
+    expect(partFaults(el)).toEqual([])
   })
 
   it('asks for the players\' file itself, once for the cards it is handed, and shows what the file brings when it comes', () => {
@@ -504,7 +543,7 @@ describe('FanArtComponent', () => {
     const http = TestBed.inject(HttpTestingController)
     const el = show(WIGEON)
     const request = http.expectOne(COMMUNITY_ART)
-    expect(order(el)).toEqual(['H2', 'submit', 'submit-note'])
+    expect(order(el)).toEqual(['H2', 'none', 'submit', 'submit-note'])
 
     next(REDSTART)
     http.expectNone(COMMUNITY_ART)
@@ -517,25 +556,26 @@ describe('FanArtComponent', () => {
 
   // The part is made once for an open page, which moves from card to card. It used to keep the
   // answer it was made with: after a request that failed, no later card of that page had a player's
-  // picture or the sentence that there is none, though the file had been fetched for it.
+  // picture, though the file had been fetched for it.
   it('shows, on a card the open page moves to, the file that came after a request that failed', () => {
     configure(null)
     const http = TestBed.inject(HttpTestingController)
     const el = show(BOOBY)
     http.expectOne(COMMUNITY_ART).flush('', { status: 503, statusText: 'Service Unavailable' })
     fixture.detectChanges()
-    expect(order(el)).toEqual(['H2', 'fan-art', 'submit', 'submit-note'])
+    expect(order(el)).toEqual(['H2', 'none', 'submit', 'submit-note'])
 
     // The next card asks again, and this time the file comes.
-    expect(order(next(byName('Kererū')))).toEqual(['H2', 'submit', 'submit-note'])
+    expect(order(next(byName('Kererū')))).toEqual(['H2', 'none', 'submit', 'submit-note'])
     http.expectOne(COMMUNITY_ART).flush(pack([WIGEON]))
     fixture.detectChanges()
     expect(order(el)).toEqual(['H2', 'none', 'submit', 'submit-note'])
 
     next(WIGEON)
+    expect(order(el)).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
     expect(el.querySelector('.piece img').getAttribute('src')).toBe('assets/cards/birds-community/618.webp')
     expect(text(el.querySelector('figcaption .by'))).toBe('By Jane Example')
-    expect(order(next(BOOBY))).toEqual(['H2', 'fan-art', 'submit', 'submit-note'])
+    expect(order(next(BOOBY))).toEqual(['H2', 'none', 'submit', 'submit-note'])
     http.verify()
   })
 
@@ -550,13 +590,18 @@ describe('FanArtComponent', () => {
     expect(new URL(el.querySelector<HTMLAnchorElement>('.submit a').href).searchParams.get('bird')).toBe('Chiloé Wigeon')
 
     next(BOOBY)
-    expect(order(el)).toEqual(['H2', 'fan-art', 'submit', 'submit-note'])
+    expect(order(el)).toEqual(['H2', 'none', 'submit', 'submit-note'])
   })
 
+  // The one way a credit of the part can stand without its picture: the picture's file did not
+  // arrive on this visit. Its place stays, with its shape and its credit, and the part does not say
+  // that the bird has no fan art. The rule names such a place; the run over every bird below meets
+  // none, because every picture it draws is a file the site has.
   it('takes a picture that does not arrive out of its place, and keeps the place and the credit', () => {
     configure()
     const el = show(REDSTART)
     const frame = el.querySelector<HTMLElement>('.frame')
+    expect(partFaults(el)).toEqual([])
 
     el.querySelector('.piece img').dispatchEvent(new Event('error'))
     fixture.detectChanges()
@@ -564,6 +609,182 @@ describe('FanArtComponent', () => {
     expect(el.querySelector('.frame')).toBe(frame)
     expect(frame.style.aspectRatio).toBe('671 / 1028')
     expect(text(el.querySelector('figcaption'))).toBe('Drawn by Robbie with the help from nightpool')
+    expect(order(el)).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
+    expect(partFaults(el)).toEqual(['the credit "Drawn by Robbie with the help from nightpool" stands under a place with no picture in it'])
+  })
+
+  // ---- no bird's part holds a heading, a credit or a note with no picture under it ----
+
+  describe('on every bird and hummingbird card of the site', () => {
+    // What the site has pictures of, read from the files a build ships and not from the part's own
+    // code: Robbie's drawings by the index of that pack, the players' pictures by their records.
+    // (That each of these is a file is held where files can be listed: test/extra-assets.test.mjs
+    // and test/bird-art.test.mjs, and on a build tools/card-pages/fan-art.test.mjs.)
+    const FILES: Record<number, string[]> = {}
+    const add = (id: string | number, file: string) => (FILES[Number(id)] ??= []).push(file)
+    Object.keys(extraAssets.robbie).forEach(id => add(id, `assets/cards/birds-robbie/${id}.webp`))
+    Object.keys(shippedArt.pictures).forEach(id => add(id, `assets/cards/birds-community/${id}.webp`))
+    const RULE = { none: 'No fan art for this bird yet.', form: 'https://github.com/navarog/wingsearch/issues/new?' }
+    const SHIPPED = shippedArt as unknown as CommunityArt
+
+    const first = (wrong: string[]) => `${wrong.length} of ${birds.length} cards, the first of them:\n${wrong.slice(0, 8).join('\n')}\n`
+
+    // What is wrong with the part of one card, drawn as its page draws it.
+    const faultsOf = (card: BirdCard, el: HTMLElement): string[] => {
+      const files = FILES[card.id] ?? []
+      const faults = partFaults(el, { ...RULE, files })
+      // A bird the site has a picture of shows it, and every other bird says that it has none.
+      const pictures = Array.from(el.querySelectorAll('.piece img')).map(picture => picture.getAttribute('src'))
+      if (pictures.join() !== files.join()) faults.push(`the part shows [${pictures.join(', ')}] and the site has [${files.join(', ')}]`)
+      const link = el.querySelector('.submit a')
+      if (link && link.getAttribute('href') !== submitArtUrl(englishName(card.id), card.id))
+        faults.push('the link does not send a picture of this bird')
+      return faults
+    }
+
+    it('shows each picture the site has with its credit under it, or says that the bird has no fan art, and holds nothing else', () => {
+      // Every card that has a page of its own with the part: all of the card data, not a choice from it.
+      expect(birds.length).toBe(cardData.length + hummingbirdData.length)
+      expect(new Set(birds.map(card => card.id)).size).toBe(birds.length)
+      configure(of(SHIPPED))
+
+      const wrong: string[] = []
+      let withPicture = 0
+      for (const card of birds) {
+        // A part of its own for every card, as a page that is opened on that card has.
+        const el = show(card)
+        const faults = faultsOf(card, el)
+        if (faults.length) wrong.push(`${card['Common name']} (${card.id}): ${faults.join('; ')}`)
+        if (el.querySelector('.piece img')) withPicture++
+        fixture.destroy()
+      }
+      expect(wrong.length).withContext(first(wrong)).toBe(0)
+      // The run met the birds with a picture as well as those without.
+      expect(withPicture).toBe(Object.keys(FILES).length)
+      expect(withPicture).toBeGreaterThan(0)
+      expect(withPicture).toBeLessThan(birds.length)
+    })
+
+    it('holds the same while the players\' file is on its way or cannot be fetched, on a page that goes from card to card', () => {
+      for (const players of [new Subject<CommunityArt | null>(), of(null)]) {
+        TestBed.resetTestingModule()
+        configure(players)
+        const wrong: string[] = []
+        // One part handed every card in turn, as an open page hands its part the next card.
+        let el = show(birds[0])
+        for (const card of birds) {
+          el = next(card)
+          // Without the players' file the pictures are Robbie's alone.
+          const files = (FILES[card.id] ?? []).filter(file => file.includes('birds-robbie'))
+          const faults = partFaults(el, { ...RULE, files })
+          if (faults.length) wrong.push(`${card['Common name']} (${card.id}): ${faults.join('; ')}`)
+        }
+        expect(wrong.length).withContext(first(wrong)).toBe(0)
+      }
+    })
+
+    // The controls: the rule has to find each kind of fault when one is there. Each is planted in
+    // a part that is drawn right, and the rule is run on it as it is run on every bird above.
+    describe('and the rule finds a fault that is planted', () => {
+      const planted = (card: BirdCard, plant: (section: HTMLElement) => void): string[] => {
+        TestBed.resetTestingModule()
+        configure(of(SHIPPED))
+        const el = show(card)
+        expect(faultsOf(card, el)).withContext('before the fault is planted').toEqual([])
+        plant(el.querySelector('section'))
+        return faultsOf(card, el)
+      }
+      const make = (html: string): Element => {
+        const holder = document.createElement('div')
+        holder.innerHTML = html
+        return holder.firstElementChild
+      }
+
+      it('a small heading with no picture under it', () => {
+        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('h2').after(make('<h3>Fan Art Pack</h3>'))))
+          .toEqual(['the heading "Fan Art Pack" (h3) stands under no picture'])
+      })
+
+      it('a credit with no picture under it, as the part of this bird was', () => {
+        // What the part held for this bird before: the pack's heading and credit in the sentence's place.
+        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('.none').replaceWith(make(
+          '<div class="fan-art"><h3>Fan Art Pack</h3> '
+          + '<div class="fan-art-flavor">Illustrated by McKay Anderson (@geeksprout.gaming)</div></div>'))))
+          .toEqual([
+            'the text "Fan Art Pack Illustrated by McKay Anderson (@geeksprout.gaming)" (div.fan-art) stands under no picture',
+            'the part has no picture and does not say that the bird has no fan art',
+          ])
+        // The same beside a picture, where the sentence is not owed: the credit is still under no picture.
+        expect(planted(WOODPECKER, section => section.querySelector('.pictures').after(make(
+          '<div class="fan-art"><h3>Fan Art Pack</h3> <div class="fan-art-flavor">Illustrated by Somebody</div></div>'))))
+          .toEqual([
+            'the text "Fan Art Pack Illustrated by Somebody" (div.fan-art) stands under no picture',
+            'the pictures are not followed by the way to send a picture',
+          ])
+      })
+
+      it('a caption among the pictures that has no picture\'s place over it', () => {
+        expect(planted(REDSTART, section => section.querySelector('.pictures').append(make(
+          '<li><figure class="piece"><figcaption>By Jane Example</figcaption></figure></li>'))))
+          .toEqual(['the credit "By Jane Example" does not stand under the place of a picture'])
+        expect(planted(REDSTART, section => section.querySelector('.pictures')
+          .append(make('<li><figcaption>By Jane Example</figcaption></li>'))))
+          .toEqual(['the credit "By Jane Example" (figcaption) stands under no picture'])
+      })
+
+      it('a credit under a place that holds no picture, and under a picture the site does not have', () => {
+        expect(planted(REDSTART, section => section.querySelector('.piece img').remove()))
+          .toEqual([
+            'the credit "Drawn by Robbie with the help from nightpool" stands under a place with no picture in it',
+            'the part shows [] and the site has [assets/cards/birds-robbie/10.webp]',
+          ])
+        expect(planted(REDSTART, section => section.querySelector('.piece img').setAttribute('src', 'assets/cards/birds-fanart/10.webp')))
+          .toEqual([
+            'the credit "Drawn by Robbie with the help from nightpool" stands under assets/cards/birds-fanart/10.webp, '
+              + 'which is no picture the site has',
+            'the part shows [assets/cards/birds-fanart/10.webp] and the site has [assets/cards/birds-robbie/10.webp]',
+          ])
+      })
+
+      it('a note with no picture under it', () => {
+        expect(planted(BOOBY, section => section.querySelector('.none').after(make(
+          '<div class="fan-art-beak-note">The beak filter uses the regular card.</div>'))))
+          .toEqual([
+            'the text "The beak filter uses the regular card." (div.fan-art-beak-note) stands under no picture',
+            'the sentence that the bird has no fan art is not followed by the way to send a picture',
+          ])
+        expect(planted(WIGEON, section => section.querySelector('h2').after('A word about the pictures')))
+          .toEqual(['the text "A word about the pictures" stands under no picture'])
+      })
+
+      it('a bird without a picture whose part does not say so', () => {
+        expect(planted(WIGEON, section => section.querySelector('.none').remove()))
+          .toEqual(['the part has no picture and does not say that the bird has no fan art'])
+        expect(planted(WIGEON, section => { section.querySelector('.none').textContent = 'Nothing here.' }))
+          .toEqual(['the part says "Nothing here." where a bird without a picture says "No fan art for this bird yet."'])
+      })
+
+      it('the sentence without the link after it', () => {
+        expect(planted(WIGEON, section => section.querySelector('.submit').remove()))
+          .toEqual(['the part has no way to send a picture'])
+        expect(planted(WIGEON, section => section.append(section.querySelector('.submit'))))
+          .toEqual([
+            'the sentence that the bird has no fan art is not followed by the way to send a picture',
+            'the way to send a picture is not followed by the note about it',
+          ])
+        expect(planted(WIGEON, section => section.querySelector('.submit a').removeAttribute('href')))
+          .toEqual(['the way to send a picture is not one link to the form', 'the link does not send a picture of this bird'])
+      })
+
+      it('the sentence beside a picture', () => {
+        expect(planted(REDSTART, section => section.querySelector('.pictures')
+          .after(make('<p class="none">No fan art for this bird yet.</p>'))))
+          .toEqual([
+            'the part says that the bird has no fan art, and has a picture',
+            'the pictures are not followed by the way to send a picture',
+          ])
+      })
+    })
   })
 
   it('is the same whatever "Bird display" is set to', () => {

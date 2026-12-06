@@ -1,6 +1,11 @@
-// The "Fan art" part of a bird's page, on the pages written at build time: the part as text, with
-// the credits and the way to send a picture. The first tests run the generator's pieces on the
-// committed data and on made-up records; the last ones read a real production build.
+// The "Fan art" part of a bird's page, on the pages written at build time: each picture the site has
+// of the bird with its credit under it, or the sentence that it has none, and the way to send a
+// picture. The first tests run the generator's pieces on the committed data and on made-up records;
+// the last ones read a real production build, the page of every bird and hummingbird card.
+//
+// No page shows, in this part, a credit, a heading or a note with no picture under it (the site's
+// owner, 6 Dec 2026). `partFaults` below is that rule for the part as it is written here, and the
+// build is held to it card by card.
 //
 //   npm run test:pages                  # checks dist/wingsearch
 //   PAGES_DIR=.preview/wingsearch npm run test:pages
@@ -12,7 +17,9 @@ import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { describeCard, describeFanArt, loadCards, loadFanArt, renderFanArt, renderSummary, submitArtUrl } from './card-pages.mjs'
+import {
+  describeCard, describeFanArt, describePackBeak, loadCards, loadFanArt, renderFanArt, renderSummary, submitArtUrl,
+} from './card-pages.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
 const data = join(root, 'src', 'assets', 'data')
@@ -30,6 +37,66 @@ const withPicture = (card, more) => ({ ...art, pictures: { [card.id]: record(car
 const part = (card, of = art) => renderFanArt(describeCard(card, of).fanArt).join('\n')
 const SUBMIT = '<p><a href="[^"]+" target="_blank" rel="noopener noreferrer">Submit your art</a> \\(opens GitHub in a new tab\\)</p>\n'
   + '<p class="card-summary-note">You need a GitHub account\\. The picture must be your own work and not made with AI\\.</p>$'
+// A picture as the part writes one: for a reader without scripts, with its text and the size of its file.
+const picture = (src, alt, size) => `<noscript><img src="${src}" alt="${alt}" width="${size[0]}" height="${size[1]}"></noscript>`
+const ROBBIE_SIZE = [671, 1028]
+const PLAYER_SIZE = [680, 1020]
+
+// ---- the rule ----
+
+const plain = html => html.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim()
+const short = text => text.length > 70 ? text.slice(0, 67) + '…' : text
+
+// Everything that is wrong with one "Fan art" part as a page has it; nothing for a part as it has
+// to be. The part is its heading; then either the pictures, each with its credit under it, or the
+// sentence that the bird has none; then the link that sends a picture; then the note about sending
+// one. Any other line is a heading, a credit or a note that stands under no picture.
+// `has` says whether an address is a picture the site has.
+function partFaults(html, has = () => true) {
+  const faults = []
+  const lines = html.trimEnd().split('\n')
+  if (lines[0] !== '<h2>Fan art</h2>') faults.push('the part does not begin with its heading')
+  const is = {
+    pictures: line => /^<ul class="card-summary-art">.*<\/ul>$/.test(line),
+    none: line => line === '<p>No fan art for this bird yet.</p>',
+    submit: line => /^<p><a href="https:\/\/github\.com\/navarog\/wingsearch\/issues\/new\?[^"]+" target="_blank" rel="noopener noreferrer">Submit your art<\/a> \(opens GitHub in a new tab\)<\/p>$/.test(line),
+    note: line => /^<p class="card-summary-note">[^<]+<\/p>$/.test(line),
+  }
+  const rest = lines.slice(1)
+  for (const line of rest) {
+    if (Object.values(is).some(fits => fits(line))) continue
+    const what = /^<h\d/.test(line) ? 'heading' : /^<(ul|li|figcaption)\b/.test(line) ? 'credit' : 'text'
+    faults.push(`the ${what} "${short(plain(line))}" stands under no picture`)
+  }
+  const pictures = rest.filter(is.pictures)
+  const none = rest.filter(is.none)
+  let pieces = 0
+  for (const list of pictures) {
+    const items = list.slice('<ul class="card-summary-art">'.length, -'</ul>'.length).split(/(?=<li>)/)
+    for (const item of items) {
+      pieces++
+      const piece = item.match(/^<li><noscript><img src="([^"]+)" alt="([^"]+)" width="(\d+)" height="(\d+)"><\/noscript>(.+)<\/li>$/)
+      if (!piece) faults.push(`the credit "${short(plain(item))}" stands under no picture`)
+      else if (!has(piece[1])) faults.push(`the credit "${short(plain(piece[5]))}" stands under ${piece[1]}, which is no picture the site has`)
+      else if (!plain(piece[5])) faults.push(`the picture ${piece[1]} has no credit under it`)
+    }
+  }
+  if (pictures.length > 1) faults.push('the part has more than one row of pictures')
+  if (none.length > 1) faults.push('the part says more than once that the bird has no fan art')
+  if (!pieces && !none.length) faults.push('the part has no picture and does not say that the bird has no fan art')
+  if (pieces && none.length) faults.push('the part says that the bird has no fan art, and has a picture')
+  const submit = rest.findIndex(is.submit)
+  if (rest.filter(is.submit).length !== 1) faults.push('the part does not have the way to send a picture once')
+  else {
+    const before = rest[submit - 1]
+    if (none.length && !is.none(before ?? '')) faults.push('the sentence that the bird has no fan art is not followed by the way to send a picture')
+    if (pieces && !is.pictures(before ?? '')) faults.push('the pictures are not followed by the way to send a picture')
+    if (!is.note(rest[submit + 1] ?? '')) faults.push('the way to send a picture is not followed by the note about it')
+  }
+  return faults
+}
+
+// ---- the generator ----
 
 test('a bird with nothing has the heading, the sentence that says so and the way to send a picture', () => {
   const wigeon = named('Chiloé Wigeon')
@@ -39,31 +106,67 @@ test('a bird with nothing has the heading, the sentence that says so and the way
   assert.match(part(named('Amethyst Woodstar')), new RegExp('^<h2>Fan art</h2>\n<p>No fan art for this bird yet\\.</p>\n' + SUBMIT))
 })
 
-test('a bird Robbie has drawn has the site\'s credit for him, and no sentence that there is nothing', () => {
+test('a bird Robbie has drawn has his drawing with the site\'s credit for him under it, and no sentence that there is nothing', () => {
   const redstart = named('American Redstart')
-  assert.match(part(redstart), new RegExp('^<h2>Fan art</h2>\n<ul class="card-summary-art"><li>Drawn by Robbie with the help from '
-    + '<a href="https://github\\.com/nightpool" target="_blank" rel="noopener noreferrer">nightpool</a></li></ul>\n' + SUBMIT))
+  assert.equal(part(redstart).split('\n')[1], '<ul class="card-summary-art"><li>'
+    + picture('assets/cards/birds-robbie/10.webp', 'American Redstart, fan art by Robbie', ROBBIE_SIZE) + 'Drawn by Robbie with the help from '
+    + '<a href="https://github.com/nightpool" target="_blank" rel="noopener noreferrer">nightpool</a></li></ul>')
+  assert.match(part(redstart), new RegExp('^<h2>Fan art</h2>\n<ul class="card-summary-art">.*</ul>\n' + SUBMIT))
   assert.deepEqual(Object.keys(art.robbie).map(Number).sort((a, b) => a - b), [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 102])
+  // The drawing is a file of the repository, at the size the page gives it.
+  assert.ok(existsSync(join(root, 'src', 'assets', 'cards', 'birds-robbie', '10.webp')))
 })
 
-test('a bird of the Fan Art Pack has what the pack adds under a heading of its own', () => {
+// The part used to have, for a bird with a card in the publisher's Fan Art Pack, a heading and the
+// pack card's credit with no picture: the site has no picture of the pack's cards. On 245 birds
+// that was all the part held, with no sentence that there is nothing (reported by the site's
+// owner, 6 Dec 2026).
+test('a bird of the Fan Art Pack has nothing of the pack in the part: without a picture it has no fan art yet', () => {
+  for (const name of ['White-Crested Laughingthrush', 'Abbott\'s Booby']) {
+    const card = named(name)
+    assert.ok(card['Fan Art Pack?'] && card['Fan Art flavor text'], name)
+    assert.match(part(card), new RegExp('^<h2>Fan art</h2>\n<p>No fan art for this bird yet\\.</p>\n' + SUBMIT), name)
+    assert.ok(!renderSummary(describeCard(card, art)).includes(escaped(card['Fan Art flavor text'])), `${name}: the pack card's credit`)
+    assert.doesNotMatch(renderSummary(describeCard(card, art)), /Fan Art Pack|<h3/, name)
+  }
+  assert.equal(named('White-Crested Laughingthrush')['Fan Art flavor text'], 'Illustrated by McKay Anderson (@geeksprout.gaming)')
+})
+
+// The beak of the pack's card is a fact of a card, not of a picture. It stands with the card's
+// facts, in the words it always had, on the birds where it counts another way.
+test('the beak of the Fan Art Pack\'s card is said with the card\'s facts, where it counts another way, and not in the part', () => {
   const booby = named('Abbott\'s Booby')
-  assert.match(part(booby), new RegExp('^<h2>Fan art</h2>\n<h3>Fan Art Pack</h3>\n<p class="card-summary-flavor">'
-    + 'Kasey cut this Abbott\'s Booby from construction paper and toilet paper\\.</p>\n'
-    + '<p>Beak direction: Fan Art card right, regular card left\\. The beak filter uses the regular card\\.</p>\n' + SUBMIT))
-  // The beak is said only where it counts another way: the same 40 birds as in the app.
+  const lines = renderSummary(describeCard(booby, art)).split('\n')
+  const beak = '<p class="card-summary-text">Beak direction: Fan Art card right, regular card left. The beak filter uses the regular card.</p>'
+  assert.equal(lines.filter(line => line.includes('Beak direction')).length, 1)
+  assert.equal(lines.indexOf(beak), lines.findIndex(line => line.startsWith('<dl>')) + 1, 'straight after the card\'s facts')
+  assert.ok(lines.indexOf(beak) < lines.indexOf('<h2>Fan art</h2>'))
+  assert.doesNotMatch(part(booby), /Beak direction|beak filter/)
+  // A beak that faces neither way, on either card, and one that counts both ways.
+  const said = name => renderSummary(describeCard(named(name), art)).match(/Beak direction: ([^.]+)\./)?.[1]
+  assert.equal(said('Emu'), 'Fan Art card neither way, regular card right')
+  assert.equal(said('Kākāpō'), 'Fan Art card left, regular card neither way')
+  assert.equal(said('American Coot'), 'Fan Art card left and right, regular card right')
+  // The same 40 birds as in the app, and no card whose two beaks count the same way.
   const birds = cards.filter(card => card.CardType === 'Bird')
-  assert.equal(birds.filter(card => describeFanArt(card, art).pack).length, 255)
-  assert.equal(birds.filter(card => describeFanArt(card, art).pack?.beak).length, 40)
-  assert.equal(describeFanArt(named('Great Crested Grebe'), art).pack.beak, null)
+  assert.equal(birds.filter(card => card['Fan Art Pack?']).length, 255)
+  assert.equal(cards.filter(card => describePackBeak(card)).length, 40)
+  assert.equal(cards.filter(card => /Beak direction/.test(renderSummary(describeCard(card, art)))).length, 40)
+  assert.equal(describePackBeak(named('Great Crested Grebe')), null)
+  assert.equal(said('Great Crested Grebe'), undefined)
+  assert.equal(describePackBeak(named('Amethyst Woodstar')), null)
 })
 
 test('a player\'s picture is credited with the name and the link of its record and with its licence', () => {
   const kereru = named('Kererū')
-  assert.match(part(kereru, withPicture(kereru)), new RegExp('^<h2>Fan art</h2>\n<ul class="card-summary-art"><li>By '
-    + '<a href="https://example\\.org/jane" target="_blank" rel="noopener noreferrer nofollow ugc">Jane Example</a> · '
-    + '<a href="https://creativecommons\\.org/licenses/by/4\\.0/" target="_blank" rel="noopener noreferrer license">CC BY 4\\.0</a>'
-    + ' · adapted to fit the card</li></ul>\n' + SUBMIT))
+  const html = part(kereru, withPicture(kereru))
+  assert.equal(html.split('\n')[1], '<ul class="card-summary-art"><li>'
+    + picture(`assets/cards/birds-community/${kereru.id}.webp`, 'Kererū, fan art by Jane Example', PLAYER_SIZE) + 'By '
+    + '<a href="https://example.org/jane" target="_blank" rel="noopener noreferrer nofollow ugc">Jane Example</a> · '
+    + '<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer license">CC BY 4.0</a>'
+    + ' · adapted to fit the card</li></ul>')
+  assert.match(html, new RegExp('^<h2>Fan art</h2>\n<ul class="card-summary-art">.*</ul>\n' + SUBMIT))
+  assert.deepEqual(partFaults(html), [])
 })
 
 // The form's second choice is no licence: the artist allowed this site to show the picture, and
@@ -71,25 +174,53 @@ test('a player\'s picture is credited with the name and the link of its record a
 test('a picture that is shown by its artist\'s permission is credited with the name and that sentence, and with no licence', () => {
   const kereru = named('Kererū')
   const html = part(kereru, withPicture(kereru, { link: undefined, licence: 'Wingsearch-only' }))
-  assert.match(html, new RegExp('^<h2>Fan art</h2>\n<ul class="card-summary-art"><li>By Jane Example · '
-    + 'The picture is the artist\'s own and is used with permission · adapted to fit the card</li></ul>\n' + SUBMIT))
+  assert.equal(html.split('\n')[1], '<ul class="card-summary-art"><li>'
+    + picture(`assets/cards/birds-community/${kereru.id}.webp`, 'Kererū, fan art by Jane Example', PLAYER_SIZE) + 'By Jane Example · '
+    + 'The picture is the artist\'s own and is used with permission · adapted to fit the card</li></ul>')
+  assert.match(html, new RegExp('^<h2>Fan art</h2>\n<ul class="card-summary-art">.*</ul>\n' + SUBMIT))
   const credit = html.match(/<ul class="card-summary-art">.*?<\/ul>/s)[0]
   assert.doesNotMatch(credit, /<a\b|licen[cs]e|creativecommons|\bCC\b|Wingsearch-only/i)
 })
 
-test('Robbie\'s drawing comes first, then a player\'s picture, then what the pack adds', () => {
+test('Robbie\'s drawing comes first, then a player\'s picture, each over its credit, and nothing of the pack after them', () => {
   const woodpecker = named('Acorn Woodpecker')
+  assert.ok(woodpecker['Fan Art Pack?'])
   const lines = renderFanArt(describeCard(woodpecker, withPicture(woodpecker)).fanArt)
-  assert.deepEqual(lines.map(line => line.match(/^<(\w+)/)[1]), ['h2', 'ul', 'h3', 'p', 'p', 'p'])
-  assert.deepEqual([...lines[1].matchAll(/<li>([^<]*)/g)].map(([, start]) => start), ['Drawn by Robbie with the help from ', 'By '])
+  assert.deepEqual(lines.map(line => line.match(/^<(\w+)/)[1]), ['h2', 'ul', 'p', 'p'])
+  assert.deepEqual([...lines[1].matchAll(/<li><noscript><img src="([^"]+)"[^>]*><\/noscript>([^<]*)/g)].map(([, src, start]) => [src, start]),
+    [['assets/cards/birds-robbie/2.webp', 'Drawn by Robbie with the help from '], ['assets/cards/birds-community/2.webp', 'By ']])
   assert.doesNotMatch(lines.join('\n'), /No fan art/)
+  assert.deepEqual(partFaults(lines.join('\n')), [])
+})
+
+// A browser that runs the app is shown this page for a moment only, and the app's own page asks for
+// the picture: a picture written here as it stands would be asked for twice. So it is for a reader
+// without scripts, for whom this page is the page.
+test('a picture of the part is written for a reader without scripts, with its text and the size of its file', () => {
+  const woodpecker = named('Acorn Woodpecker')
+  const html = part(woodpecker, withPicture(woodpecker, { name: 'Jane "J" <Example>' }))
+  const pictures = [...html.matchAll(/<img\b[^>]*>/g)].map(([tag]) => tag)
+  assert.deepEqual(pictures, [
+    '<img src="assets/cards/birds-robbie/2.webp" alt="Acorn Woodpecker, fan art by Robbie" width="671" height="1028">',
+    '<img src="assets/cards/birds-community/2.webp" alt="Acorn Woodpecker, fan art by Jane &quot;J&quot; &lt;Example&gt;" width="680" height="1020">',
+  ])
+  assert.equal(html.replace(/<noscript><img\b[^>]*><\/noscript>/g, '').includes('<img'), false, 'a picture outside <noscript>')
+  // The sizes and the addresses are the app's (src/app/fan-art/fan-art.ts).
+  const app = readFileSync(join(root, 'src', 'app', 'fan-art', 'fan-art.ts'), 'utf8')
+  assert.match(app, /const ROBBIE_SIZE = \{ width: 671, height: 1028 \}/)
+  assert.match(app, /const COMMUNITY_SIZE = \{ width: 680, height: 1020 \}/)
+  assert.match(app, /src: `assets\/cards\/birds-community\/\$\{id\}\.webp`/)
+  assert.match(readFileSync(join(root, 'src', 'app', 'store', 'asset-packs.ts'), 'utf8'), /assets\/cards\/birds-\$\{assetPack\}\/\$\{id\}\.webp/)
 })
 
 test('a name is text and a link is an address, whatever a record holds', () => {
   const kereru = named('Kererū')
   const html = part(kereru, withPicture(kereru, { name: '<b>Jane</b> & "Co" <img src=x onerror=alert(1)>', link: 'https://example.org/?a=1&b="2"' }))
-  assert.ok(html.includes('<li>By &lt;b&gt;Jane&lt;/b&gt; &amp; &quot;Co&quot; &lt;img src=x onerror=alert(1)&gt; · '), html)
-  assert.doesNotMatch(html, /<b>|<img|example\.org/)
+  assert.ok(html.includes('</noscript>By &lt;b&gt;Jane&lt;/b&gt; &amp; &quot;Co&quot; &lt;img src=x onerror=alert(1)&gt; · '), html)
+  assert.doesNotMatch(html, /<b>|<img src=x|example\.org/)
+  // The one picture is the site's own file, and the name in its text is text too.
+  assert.deepEqual([...html.matchAll(/<img\b[^>]*>/g)].map(([tag]) => tag), [`<img src="assets/cards/birds-community/${kereru.id}.webp" `
+    + 'alt="Kererū, fan art by &lt;b&gt;Jane&lt;/b&gt; &amp; &quot;Co&quot; &lt;img src=x onerror=alert(1)&gt;" width="680" height="1020">'])
   // Only an https address is linked.
   for (const link of ['http://example.org/jane', 'javascript:alert(1)', 'https://example.org/a b', '//example.org', '', 7]) {
     assert.doesNotMatch(part(kereru, withPicture(kereru, { link })), /example\.org|javascript/, String(link))
@@ -146,7 +277,7 @@ test('the build has the part on the page of every bird and hummingbird card, and
   }
 })
 
-test('in the build each credit and each "nothing yet" is where the build\'s own files say', () => {
+test('in the build each picture with its credit and each "nothing yet" is where the build\'s own files say', () => {
   assert.ok(built, `no build at ${dist}; run npm run build-pages first`)
   const shipped = loadFanArt(join(dist, 'assets', 'data'))
   // The build ships the index and the records the repository has.
@@ -156,11 +287,114 @@ test('in the build each credit and each "nothing yet" is where the build\'s own 
     const name = card['Common name']
     const record = shipped.pictures[card.id]
     assert.equal(text.includes('Drawn by Robbie with the help from'), !!shipped.robbie[card.id], `${name}: Robbie's credit`)
-    assert.equal(text.includes('<li>By '), !!record, `${name}: a player's credit`)
+    assert.equal(text.includes(`<img src="assets/cards/birds-robbie/${card.id}.webp"`), !!shipped.robbie[card.id], `${name}: Robbie's drawing`)
+    assert.equal(text.includes('</noscript>By '), !!record, `${name}: a player's credit`)
+    assert.equal(text.includes(`<img src="assets/cards/birds-community/${card.id}.webp"`), !!record, `${name}: a player's picture`)
     if (record) assert.ok(text.includes(record.name.replace(/&/g, '&amp;').replace(/</g, '&lt;')), `${name}: the name of the record`)
-    assert.equal(text.includes('<h3>Fan Art Pack</h3>'), !!card['Fan Art Pack?'], `${name}: the Fan Art Pack`)
-    assert.equal(text.includes('No fan art for this bird yet.'), !shipped.robbie[card.id] && !record && !card['Fan Art Pack?'], `${name}: nothing yet`)
-    // The part holds no picture: the page written at build time is text.
-    assert.doesNotMatch(text, /<img|\.webp/, name)
+    assert.equal(text.includes('No fan art for this bird yet.'), !shipped.robbie[card.id] && !record, `${name}: nothing yet`)
   }
+})
+
+// ---- no bird's page has, in the part, a heading, a credit or a note with no picture under it ----
+
+// Whether an address the part names is a picture the build has.
+const inBuild = src => /^assets\/cards\/birds-(robbie|community)\/\d+\.webp$/.test(src) && existsSync(join(dist, src))
+
+test('on the page of every bird and hummingbird card the part is a picture with its credit or the sentence, the link, and nothing else', t => {
+  assert.ok(built, `no build at ${dist}; run npm run build-pages first`)
+  const birds = cards.filter(card => card.CardType !== 'Bonus')
+  const wrong = []
+  const seen = { pages: 0, withPicture: 0, saysNone: 0, packBlock: 0, packBlockAlone: 0 }
+  for (const card of birds) {
+    const html = page(card)
+    const text = partOf(html)
+    const faults = text ? partFaults(text, inBuild) : ['the page has no part']
+    // Anywhere in what the page says of the card: nothing of the pack's picture, which the site does not have.
+    const summary = html.match(/<article class="card-summary"[\s\S]*?<\/article>/)?.[0] ?? ''
+    if (/Fan Art Pack/.test(summary)) faults.push('the page names the Fan Art Pack')
+    if (card['Fan Art flavor text'] && summary.includes(escaped(card['Fan Art flavor text']))) faults.push('the page has the credit of the Fan Art Pack\'s card')
+    if (faults.length) wrong.push(`${card['Common name']} (${card.id}): ${faults.join('; ')}`)
+    seen.pages++
+    if (/<img\b/.test(text)) seen.withPicture++
+    if (text.includes('No fan art for this bird yet.')) seen.saysNone++
+    if (text.includes('<h3>Fan Art Pack</h3>')) seen.packBlock++
+    if (text.includes('<h3>Fan Art Pack</h3>') && !/<li>/.test(text)) seen.packBlockAlone++
+  }
+  t.diagnostic(`${seen.pages} pages with the part: ${seen.withPicture} show a picture, ${seen.saysNone} say that the bird has no fan art, `
+    + `${seen.packBlock} have a block of the Fan Art Pack (${seen.packBlockAlone} of them with no picture in the part)`)
+  assert.equal(wrong.length, 0, `${wrong.length} of ${birds.length} pages, the first of them:\n${wrong.slice(0, 8).join('\n')}\n`)
+  // Every page is one or the other, and the run met both kinds.
+  assert.equal(seen.pages, cards.length - cards.filter(card => card.CardType === 'Bonus').length)
+  assert.equal(seen.withPicture + seen.saysNone, seen.pages)
+  assert.equal(seen.withPicture, new Set([...Object.keys(art.robbie), ...Object.keys(art.pictures)]).size)
+  assert.ok(seen.withPicture > 0 && seen.saysNone > 0)
+})
+
+test('in the build the beak of the Fan Art Pack\'s card is with the card\'s facts on the birds where it counts another way, and on no other page', () => {
+  assert.ok(built, `no build at ${dist}; run npm run build-pages first`)
+  const withBeak = cards.filter(card => /Beak direction/.test(page(card)))
+  assert.deepEqual(withBeak.map(card => card.id), cards.filter(card => describePackBeak(card)).map(card => card.id))
+  for (const card of withBeak) {
+    const html = page(card)
+    assert.equal(html.split('Beak direction').length - 1, 1, card['Common name'])
+    assert.ok(html.indexOf('Beak direction') < html.indexOf('<h2>Fan art</h2>'), `${card['Common name']}: before the part, not in it`)
+    assert.match(html, /<\/dl>\n<p class="card-summary-text">Beak direction: Fan Art card [a-z ]+, regular card [a-z ]+\. The beak filter uses the regular card\.<\/p>\n/,
+      card['Common name'])
+  }
+})
+
+// The controls: the rule has to find each kind of fault when one is there. Each is planted in a
+// part the generator wrote right.
+test('the rule finds a fault of each kind that is planted in a part', () => {
+  const has = src => existsSync(join(root, 'src', src))
+  const nothing = part(named('White-Crested Laughingthrush')).split('\n')
+  const drawn = part(named('American Redstart')).split('\n')
+  assert.deepEqual(partFaults(nothing.join('\n'), has), [])
+  assert.deepEqual(partFaults(drawn.join('\n'), has), [])
+  const planted = (lines, change) => {
+    const copy = [...lines]
+    change(copy)
+    return partFaults(copy.join('\n'), has)
+  }
+  const credit = '<p class="card-summary-flavor">Illustrated by McKay Anderson (@geeksprout.gaming)</p>'
+
+  // A small heading with no picture under it.
+  assert.deepEqual(planted(nothing, lines => lines.splice(1, 0, '<h3>Fan Art Pack</h3>')),
+    ['the heading "Fan Art Pack" stands under no picture'])
+  // What the part of this bird was: the pack's heading and credit, in the sentence's place.
+  assert.deepEqual(planted(nothing, lines => lines.splice(1, 1, '<h3>Fan Art Pack</h3>', credit)), [
+    'the heading "Fan Art Pack" stands under no picture',
+    'the text "Illustrated by McKay Anderson (@geeksprout.gaming)" stands under no picture',
+    'the part has no picture and does not say that the bird has no fan art',
+  ])
+  // The same after a picture, where the sentence is not owed.
+  assert.deepEqual(planted(drawn, lines => lines.splice(2, 0, '<h3>Fan Art Pack</h3>', credit)), [
+    'the heading "Fan Art Pack" stands under no picture',
+    'the text "Illustrated by McKay Anderson (@geeksprout.gaming)" stands under no picture',
+    'the pictures are not followed by the way to send a picture',
+  ])
+  // A credit with no picture over it, as the part was written before it had pictures.
+  assert.deepEqual(planted(drawn, lines => { lines[1] = lines[1].replace(/<noscript>.*?<\/noscript>/, '') }),
+    ['the credit "Drawn by Robbie with the help from nightpool" stands under no picture'])
+  // A credit under a picture the site does not have.
+  assert.deepEqual(planted(drawn, lines => { lines[1] = lines[1].replace('birds-robbie/10.webp', 'birds-fanart/10.webp') }),
+    ['the credit "Drawn by Robbie with the help from nightpool" stands under assets/cards/birds-fanart/10.webp, which is no picture the site has'])
+  // A note with no picture under it.
+  assert.deepEqual(planted(nothing, lines => lines.splice(2, 0, '<p>Beak direction: Fan Art card right, regular card left.</p>')), [
+    'the text "Beak direction: Fan Art card right, regular card left." stands under no picture',
+    'the sentence that the bird has no fan art is not followed by the way to send a picture',
+  ])
+  // A bird without a picture whose part does not say so.
+  assert.deepEqual(planted(nothing, lines => lines.splice(1, 1)), ['the part has no picture and does not say that the bird has no fan art'])
+  // The sentence without the link after it.
+  assert.deepEqual(planted(nothing, lines => lines.splice(2, 1)), ['the part does not have the way to send a picture once'])
+  assert.deepEqual(planted(nothing, lines => lines.push(lines.splice(2, 1)[0])), [
+    'the sentence that the bird has no fan art is not followed by the way to send a picture',
+    'the way to send a picture is not followed by the note about it',
+  ])
+  // The sentence beside a picture.
+  assert.deepEqual(planted(drawn, lines => lines.splice(2, 0, '<p>No fan art for this bird yet.</p>')), [
+    'the part says that the bird has no fan art, and has a picture',
+    'the pictures are not followed by the way to send a picture',
+  ])
 })

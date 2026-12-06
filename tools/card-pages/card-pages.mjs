@@ -178,27 +178,43 @@ function truncate(text, max) {
 
 // ---- the "Fan art" part of a bird's page ----
 //
-// A bird's and a hummingbird's page in the app has a part "Fan art" (src/app/fan-art): Robbie's
-// drawing where he has drawn the bird, the pictures players sent, what the publisher's Fan Art Pack
-// adds to the card, and the way to send a picture. The page written here has the same part as text:
-// the credits without the pictures, and the same link. The words and the link's address are the
-// app's, and test/fan-art-section.test.mjs holds the two to each other.
+// A bird's and a hummingbird's page in the app has a part "Fan art" (src/app/fan-art): the pictures
+// the site has of the bird (Robbie's drawing where he has drawn it, the pictures players sent), each
+// with its credit under it, or the sentence that it has none, and the way to send a picture. The
+// page written here has the same part: each picture with its credit, and the same link. The words
+// and the link's address are the app's, and test/fan-art-section.test.mjs holds the two to each other.
+//
+// A credit stands under its picture and nowhere else, here as in the app: the part has no heading,
+// credit or note of a picture the site does not have. So it says nothing of the publisher's Fan
+// Art Pack, whose pictures the site has none of.
 
 export const FAN_ART_WORDS = {
   heading: 'Fan art',
+  picture: '{bird}, fan art by {artist}',
   robbie: 'Drawn by Robbie with the help from {name}',
   player: 'By {artist}',
   permission: 'The picture is the artist\'s own and is used with permission',
   adapted: 'adapted to fit the card',
-  pack: 'Fan Art Pack',
-  beak: 'Beak direction',
-  packCard: 'Fan Art card',
-  regularCard: 'Regular card',
-  beakNote: 'The beak filter uses the regular card.',
   none: 'No fan art for this bird yet.',
   submit: 'Submit your art',
   leaves: 'opens GitHub in a new tab',
   note: 'You need a GitHub account. The picture must be your own work and not made with AI.',
+}
+
+// Where the part's pictures are, and the size of their files: Robbie's drawings and the pictures
+// players sent, as src/app/fan-art/fan-art.ts has them.
+export const FAN_ART_PICTURES = {
+  robbie: { src: id => `assets/cards/birds-robbie/${id}.webp`, width: 671, height: 1028 },
+  player: { src: id => `assets/cards/birds-community/${id}.webp`, width: 680, height: 1020 },
+}
+
+// The words of the line about the beak of a bird's Fan Art Pack card, where it faces another way than
+// the regular card's (src/app/bird-card/pack-beak). It stands with the card's facts, not in the part.
+export const PACK_BEAK_WORDS = {
+  beak: 'Beak direction',
+  packCard: 'Fan Art card',
+  regularCard: 'Regular card',
+  beakNote: 'The beak filter uses the regular card.',
 }
 
 export const ROBBIE_HELPER = { name: 'nightpool', href: 'https://github.com/nightpool' }
@@ -250,25 +266,27 @@ function linkOf(record) {
   return typeof record.link === 'string' && /^https:\/\/[^\s"'<>`\\]+$/i.test(record.link) ? record.link : null
 }
 
+// The beak of a bird's Fan Art Pack card where it counts another way than the regular card's, in
+// words: which way each faces. `null` for every other card.
+export function describePackBeak(card) {
+  if (card.CardType !== 'Bird' || !card['Fan Art Pack?'] || !card['Fan art beak direction']) return null
+  const regular = faces(card['Beak direction'])
+  const pack = faces(card['Fan art beak direction'])
+  if (regular.left === pack.left && regular.right === pack.right) return null
+  return { pack: facing(card['Fan art beak direction']), regular: facing(card['Beak direction']) }
+}
+
 // The fan art of one bird or hummingbird card, as the values the summary prints; `null` for a bonus
 // card, which has no such part. `art` is what loadFanArt read: which cards Robbie has drawn, and the
 // players' records by card id.
 export function describeFanArt(card, art = NO_FAN_ART) {
   if (card.CardType === 'Bonus') return null
   const record = art.pictures[String(card.id)]
-  const pack = card['Fan Art Pack?']
-    ? {
-      flavor: card['Fan Art flavor text'] || null,
-      beak: card['Fan art beak direction'] && ['left', 'right']
-        .some(side => faces(card['Beak direction'])[side] !== faces(card['Fan art beak direction'])[side])
-        ? { pack: facing(card['Fan art beak direction']), regular: facing(card['Beak direction']) }
-        : null,
-    }
-    : null
   return {
+    id: card.id,
+    bird: card['Common name'],
     robbie: !!art.robbie[String(card.id)],
     players: usableRecord(record) ? [{ name: record.name, link: linkOf(record), licence: LICENCES[record.licence] }] : [],
-    pack,
     submit: submitArtUrl(card['Common name'], card.id),
   }
 }
@@ -353,6 +371,7 @@ function describeWithoutFanArt(card) {
       ? `<b>${POWER_TITLES[card.Color] || 'Power'}:</b> ${richText(card['Power text'])}`
       : 'This bird has no power.'],
     flavor: card['Flavor text'] ? escapeHtml(plainText(card['Flavor text'])) : null,
+    packBeak: describePackBeak(card),
   }
 }
 
@@ -369,6 +388,8 @@ export function renderSummary(info) {
   if (info.subtitle) lines.push(`<p class="card-summary-latin">${escapeHtml(info.subtitle)}</p>`)
   lines.push(`<p class="card-summary-kind">Wingspan ${info.kind}</p>`)
   lines.push('<dl>' + info.facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('') + '</dl>')
+  // With the card's facts, as in the app: the beak of the bird's Fan Art Pack card, where it faces another way.
+  if (info.packBeak) lines.push(renderPackBeak(info.packBeak))
   // <div>, not <p>: two bonus cards' conditions are a <table>, which a <p> cannot contain.
   for (const p of info.paragraphs) lines.push(`<div class="card-summary-text">${p}</div>`)
   if (info.flavor) lines.push(`<p class="card-summary-flavor">${info.flavor}</p>`)
@@ -384,34 +405,44 @@ function outsideLink(href, text, rel = '') {
   return `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer${rel}">${escapeHtml(text)}</a>`
 }
 
-// The part as text, in the app's order: the credits of the pictures (Robbie's drawing, then the
-// players' pictures), what the Fan Art Pack adds, the sentence for a bird that has none of them, and
-// last, always, the way to send a picture. A player's name is a stranger's text and is escaped
-// like every other value; the record's link stands in an `href` and nowhere else.
+// The line about the beak of the Fan Art Pack's card, in the app's words.
+export function renderPackBeak(beak) {
+  const words = PACK_BEAK_WORDS
+  return `<p class="card-summary-text">${words.beak}: ${words.packCard} ${beak.pack}, ${words.regularCard.toLowerCase()} `
+    + `${beak.regular}. ${words.beakNote}</p>`
+}
+
+// A picture of the part, over its credit. Inside <noscript>: a browser that runs the app is shown
+// this summary for a moment only and would ask for the file twice, here and from the app's own
+// page; a reader without scripts, for whom the summary is the page, gets the picture.
+function pictureOf(kind, fanArt, artist) {
+  const { src, width, height } = FAN_ART_PICTURES[kind]
+  const text = FAN_ART_WORDS.picture.replace(/\{([a-z]+)\}/g, (place, name) => ({ bird: fanArt.bird, artist })[name] ?? place)
+  return `<noscript><img src="${src(fanArt.id)}" alt="${escapeHtml(text)}" width="${width}" height="${height}"></noscript>`
+}
+
+// The part, in the app's order: the pictures (Robbie's drawing, then the players' pictures), each
+// with its credit under it, or the sentence for a bird that has no picture, and last, always, the
+// way to send a picture. Nothing else: a credit is written only under its picture, and a part
+// without a picture says that it has none. A player's name is a stranger's text and is escaped like
+// every other value; the record's link stands in an `href` and nowhere else.
 export function renderFanArt(fanArt) {
   const words = FAN_ART_WORDS
   const lines = [`<h2>${words.heading}</h2>`]
-  const credits = []
+  const pieces = []
   if (fanArt.robbie) {
     const [before, after] = words.robbie.split('{name}')
-    credits.push(escapeHtml(before) + outsideLink(ROBBIE_HELPER.href, ROBBIE_HELPER.name) + escapeHtml(after))
+    pieces.push(pictureOf('robbie', fanArt, 'Robbie')
+      + escapeHtml(before) + outsideLink(ROBBIE_HELPER.href, ROBBIE_HELPER.name) + escapeHtml(after))
   }
   for (const player of fanArt.players) {
     const [before, after] = words.player.split('{artist}')
     const name = player.link ? outsideLink(player.link, player.name, ' nofollow ugc') : escapeHtml(player.name)
     const terms = player.licence ? outsideLink(player.licence.href, player.licence.name, ' license') : escapeHtml(words.permission)
-    credits.push(escapeHtml(before) + name + escapeHtml(after) + ` · ${terms} · ${words.adapted}`)
+    pieces.push(pictureOf('player', fanArt, player.name) + escapeHtml(before) + name + escapeHtml(after) + ` · ${terms} · ${words.adapted}`)
   }
-  if (credits.length) lines.push('<ul class="card-summary-art">' + credits.map(credit => `<li>${credit}</li>`).join('') + '</ul>')
-  if (fanArt.pack) {
-    lines.push(`<h3>${words.pack}</h3>`)
-    if (fanArt.pack.flavor) lines.push(`<p class="card-summary-flavor">${escapeHtml(fanArt.pack.flavor)}</p>`)
-    if (fanArt.pack.beak) {
-      lines.push(`<p>${words.beak}: ${words.packCard} ${fanArt.pack.beak.pack}, ${words.regularCard.toLowerCase()} `
-        + `${fanArt.pack.beak.regular}. ${words.beakNote}</p>`)
-    }
-  }
-  if (!credits.length && !fanArt.pack) lines.push(`<p>${words.none}</p>`)
+  if (pieces.length) lines.push('<ul class="card-summary-art">' + pieces.map(piece => `<li>${piece}</li>`).join('') + '</ul>')
+  else lines.push(`<p>${words.none}</p>`)
   lines.push(`<p>${outsideLink(fanArt.submit, words.submit)} (${words.leaves})</p>`)
   lines.push(`<p class="card-summary-note">${words.note}</p>`)
   return lines

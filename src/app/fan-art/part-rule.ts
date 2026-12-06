@@ -1,0 +1,125 @@
+// What the "Fan art" part of a bird's page may hold, as a function of the part as it is drawn.
+//
+// It is for the tests: the spec that draws the part of every bird and hummingbird card
+// (fan-art.spec.ts) and the browser tests that open every card's page (e2e/every-card.spec.ts) read
+// a part with it. The app does not use it. It imports nothing and reaches for nothing outside
+// itself, so a browser test can hand it to the page as it stands.
+//
+// The rule (the site's owner, 6 Dec 2026): no page shows, in this part, a credit, a heading or a
+// note with no picture under it, and a part without a picture says "No fan art for this bird yet.",
+// followed by the way to send one.
+
+export interface PartRule {
+  /** The addresses of the pictures the site has. A picture of the part has to be one of them; not looked at when left out. */
+  files?: string[]
+  /** The sentence of a bird without a picture, in the page's language. Any words will do when left out. */
+  none?: string
+  /** What the address of the way to send a picture begins with. Any address will do when left out. */
+  form?: string
+}
+
+/**
+ * Everything that is wrong with one "Fan art" part; an empty list for a part as it has to be.
+ *
+ * A part is its heading; then either the pictures, each in its place with its credit under it, or
+ * the sentence that the bird has none; then the link that sends a picture; then the note about
+ * sending one. Nothing else has a place in it. So a heading, a credit, a caption or a note that
+ * stands under no picture is named here, whatever it is called, and so is a part without a picture
+ * that does not say so, or says so and is not followed by the link.
+ *
+ * A picture's place that holds no picture is named as well. The app leaves a place so, with its
+ * credit, when a picture's file does not arrive on a visit; a test that draws every bird meets no
+ * such place as long as every picture it draws is a file the site has, which `files` holds it to.
+ */
+export function partFaults(part: Element, rule: PartRule = {}): string[] {
+  const faults: string[] = []
+  const said = (node: Node) => (node.textContent ?? '').replace(/\s+/g, ' ').trim()
+  const short = (text: string) => text.length > 70 ? text.slice(0, 67) + '…' : text
+  const classOf = (el: Element) => (el.getAttribute('class') ?? '').trim()
+  const named = (el: Element) => el.tagName.toLowerCase() + (classOf(el) ? '.' + classOf(el).split(/\s+/).join('.') : '')
+  const is = (el: Element | undefined, tag: string, name = '') => !!el && el.tagName === tag && classOf(el) === name
+  const kind = (el: Element) => /^H[1-6]$/.test(el.tagName) ? 'heading'
+    : el.tagName === 'FIGCAPTION' || /credit|caption/i.test(classOf(el)) ? 'credit' : 'text'
+  // Words written straight into an element, beside its children.
+  const loose = (el: Element) => Array.from(el.childNodes).filter(node => node.nodeType === 3 && said(node)).map(said)
+
+  const section = part.matches('section.art') ? part : part.querySelector('section.art')
+  if (!section) return ['the part is not drawn']
+
+  const children = Array.from(section.children)
+  const heading = is(children[0], 'H2') ? children[0] : undefined
+  const pictures = children.filter(el => is(el, 'UL', 'pictures'))
+  const none = children.filter(el => is(el, 'P', 'none'))
+  const submit = children.filter(el => is(el, 'P', 'submit'))
+  const note = children.filter(el => is(el, 'P', 'submit-note'))
+
+  if (!heading || !said(heading)) faults.push('the part does not begin with its heading')
+
+  // Whatever else stands in the part stands under no picture: a small heading, a credit, a note.
+  for (const el of children) {
+    if (el !== heading && !pictures.includes(el) && !none.includes(el) && !submit.includes(el) && !note.includes(el))
+      faults.push(`the ${kind(el)} "${short(said(el))}" (${named(el)}) stands under no picture`)
+  }
+  for (const words of loose(section)) faults.push(`the text "${short(words)}" stands under no picture`)
+
+  // The pictures: each is a place with the picture in it and the credit under it.
+  if (pictures.length > 1) faults.push('the part has more than one row of pictures')
+  const pieces = pictures.flatMap(list => Array.from(list.children))
+  for (const list of pictures) {
+    if (!list.children.length) faults.push('the row of pictures holds no picture')
+    for (const words of loose(list)) faults.push(`the text "${short(words)}" stands under no picture`)
+  }
+  for (const item of pieces) {
+    const inside = item.children[0] ?? item
+    const figure = item.tagName === 'LI' && item.children.length === 1 && is(inside, 'FIGURE', 'piece') ? inside : undefined
+    if (!figure || loose(item).length) {
+      faults.push(`the ${kind(inside)} "${short(said(item))}" (${named(inside)}) stands under no picture`)
+      continue
+    }
+    const [frame, credit, ...more] = Array.from(figure.children)
+    if (!is(frame, 'DIV', 'frame') || !is(credit, 'FIGCAPTION') || more.length || loose(figure).length) {
+      faults.push(`the credit "${short(said(figure))}" does not stand under the place of a picture`)
+      continue
+    }
+    if (!said(credit)) faults.push('a picture has no credit under it')
+    if (said(frame)) faults.push(`the text "${short(said(frame))}" stands in the place of a picture`)
+    if (!(frame as HTMLElement).style.aspectRatio) faults.push(`the place over the credit "${short(said(credit))}" has no shape`)
+    const images = Array.from(frame.querySelectorAll('img'))
+    const src = images[0]?.getAttribute('src') ?? ''
+    if (images.length !== 1 || !src)
+      faults.push(`the credit "${short(said(credit))}" stands under a place with no picture in it`)
+    else if (rule.files && !rule.files.includes(src))
+      faults.push(`the credit "${short(said(credit))}" stands under ${src}, which is no picture the site has`)
+  }
+
+  // Without a picture the part says so, once, and with one it does not.
+  if (none.length > 1) faults.push('the part says more than once that the bird has no fan art')
+  if (!pieces.length && !none.length) faults.push('the part has no picture and does not say that the bird has no fan art')
+  if (pieces.length && none.length) faults.push('the part says that the bird has no fan art, and has a picture')
+  for (const sentence of none) {
+    if (!said(sentence)) faults.push('the sentence that the bird has no fan art has no words')
+    else if (rule.none !== undefined && said(sentence) !== rule.none)
+      faults.push(`the part says "${short(said(sentence))}" where a bird without a picture says "${rule.none}"`)
+  }
+
+  // Last, always, the way to send a picture and the note about it.
+  if (!submit.length) faults.push('the part has no way to send a picture')
+  if (submit.length > 1) faults.push('the way to send a picture stands more than once')
+  if (!note.length) faults.push('the part has no note about sending a picture')
+  if (note.length > 1) faults.push('the note about sending a picture stands more than once')
+  for (const way of submit) {
+    const links = Array.from(way.querySelectorAll('a'))
+    const href = links[0]?.getAttribute('href') ?? ''
+    if (links.length !== 1 || !said(links[0]) || !href || (rule.form !== undefined && !href.startsWith(rule.form)))
+      faults.push('the way to send a picture is not one link to the form')
+  }
+  const before = pictures[0] ?? none[0]
+  if (before && submit[0] && before.nextElementSibling !== submit[0]) {
+    faults.push(before === none[0] ? 'the sentence that the bird has no fan art is not followed by the way to send a picture'
+      : 'the pictures are not followed by the way to send a picture')
+  }
+  if (submit[0] && note[0] && submit[0].nextElementSibling !== note[0])
+    faults.push('the way to send a picture is not followed by the note about it')
+
+  return faults
+}
