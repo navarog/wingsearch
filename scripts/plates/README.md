@@ -607,6 +607,8 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   Anhinga, 14, and the American Bittern, 4: "The edit", below); whether they were among the 22
   was not written down. Nobody has gone through all 391 for this. Those that were not edited are
   the plain cut, as they were, and their credits say nothing of an edit.
+  More plates of that kind have had their scene taken away after those three, the Wrybill's (357)
+  among them: the table under "The edit" names every plate that was edited and what was done.
 
 The five plates from books that came in last (the Bullfinch's, card 55, the Chestnut-Collared
 Longspur's, 70, the Dickcissel's, 98, the European Goldfinch's, 119, and the New Holland
@@ -736,6 +738,7 @@ masks:
 | Black Woodpecker (33) | the cut looked for a page inside the scan and ended on the tip of the bill: it is cut again from the whole scan, in which the bill is whole, and the trunk fades where the scan ends at the right and at the bottom | recut, edges softened |
 | Black-Tailed Godwit (40) | the plate's sheet ends at the right and cut the grass, the nest with its eggs and the ground in one straight line: that stretch fades, and the bird, which is whole, is as it was | edges softened |
 | Coal Tit (76) | the scan is a crop of a larger plate, and its lower edge ran through the top of a second bird, through the ground and through a cone: it is cut again from a box that ends just above that bird, and the ground and the cones fade at the bottom and at the right, where the scan ends | recut, edges softened |
+| Wrybill (357) | the two plovers stood in a painted vignette of sky, a far headland and water, which the scan's right edge cut straight: the scene is taken away, and both birds, the rock the upper one stands on and a soft patch of sand under the Wrybill's feet stay | background removed, edges softened |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
