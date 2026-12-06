@@ -18,7 +18,8 @@ import { existsSync, readFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
-  describeCard, describeFanArt, describePackBeak, loadCards, loadFanArt, renderFanArt, renderSummary, submitArtUrl,
+  describeCard, describeFanArt, describePackBeak, FAN_ART_PICTURES, FAN_ART_WIDE, loadCards, loadFanArt, renderFanArt, renderSummary,
+  submitArtUrl,
 } from './card-pages.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
@@ -37,10 +38,10 @@ const withPicture = (card, more) => ({ ...art, pictures: { [card.id]: record(car
 const part = (card, of = art) => renderFanArt(describeCard(card, of).fanArt).join('\n')
 const SUBMIT = '<p><a href="[^"]+" target="_blank" rel="noopener noreferrer">Submit your art</a> \\(opens GitHub in a new tab\\)</p>\n'
   + '<p class="card-summary-note">You need a GitHub account\\. The picture must be your own work and not made with AI\\.</p>$'
-// A picture as the part writes one: for a reader without scripts, with its text and the size of its file.
-const picture = (src, alt, size) => `<noscript><img src="${src}" alt="${alt}" width="${size[0]}" height="${size[1]}"></noscript>`
-const ROBBIE_SIZE = [671, 1028]
-const PLAYER_SIZE = [680, 1020]
+// A picture as the part writes one: a plain picture with its text, at the width it is drawn and in the shape of its file.
+const picture = (src, alt, size) => `<img src="${src}" alt="${alt}" width="${size[0]}" height="${size[1]}">`
+const ROBBIE_SIZE = [220, 337]
+const PLAYER_SIZE = [220, 330]
 
 // ---- the rule ----
 
@@ -78,7 +79,7 @@ function partFaults(html, has = () => true) {
     const items = list.slice('<ul class="card-summary-art">'.length, -'</ul>'.length).split(/(?=<li>)/)
     for (const item of items) {
       pieces++
-      const piece = item.match(/^<li><noscript><img src="([^"]+)" alt="([^"]+)" width="(\d+)" height="(\d+)"><\/noscript>(.+)<\/li>$/)
+      const piece = item.match(/^<li><img src="([^"]+)" alt="([^"]+)" width="(\d+)" height="(\d+)">(.+)<\/li>$/)
       if (!piece) faults.push(`the credit "${short(plain(item))}" stands under no picture`)
       else if (!has(piece[1])) faults.push(`the credit "${short(plain(piece[5]))}" stands under ${piece[1]}, which is no picture the site has`)
       else if (!plain(piece[5])) faults.push(`the picture ${piece[1]} has no credit under it`)
@@ -191,25 +192,34 @@ test('Robbie\'s drawing comes first, then a player\'s picture, each over its cre
   assert.ok(woodpecker['Fan Art Pack?'])
   const lines = renderFanArt(describeCard(woodpecker, withPicture(woodpecker)).fanArt)
   assert.deepEqual(lines.map(line => line.match(/^<(\w+)/)[1]), ['h2', 'ul', 'p', 'p'])
-  assert.deepEqual([...lines[1].matchAll(/<li><noscript><img src="([^"]+)"[^>]*><\/noscript>([^<]*)/g)].map(([, src, start]) => [src, start]),
+  assert.deepEqual([...lines[1].matchAll(/<li><img src="([^"]+)"[^>]*>([^<]*)/g)].map(([, src, start]) => [src, start]),
     [['assets/cards/birds-robbie/2.webp', 'Drawn by Robbie with the help from '], ['assets/cards/birds-community/2.webp', 'By ']])
   assert.doesNotMatch(lines.join('\n'), /No fan art/)
   assert.deepEqual(partFaults(lines.join('\n')), [])
 })
 
-// A browser that runs the app is shown this page for a moment only, and the app's own page asks for
-// the picture: a picture written here as it stands would be asked for twice. So it is for a reader
-// without scripts, for whom this page is the page.
-test('a picture of the part is written for a reader without scripts, with its text and the size of its file', () => {
+// A browser that runs the app is shown this page until the app starts, and a reader without scripts
+// has no other page. A picture that only one of them was shown (it stood inside <noscript>) left
+// its credit without a picture for the other. So it is a plain picture, for whoever is shown the page.
+// Its size is written as it is drawn: the stylesheet that narrows it comes after the page is first
+// drawn, and at the size of its file the picture is wider than a phone's screen.
+test('a picture of the part is a plain picture for every reader, with its text, at the width it is drawn and in the shape of its file', () => {
   const woodpecker = named('Acorn Woodpecker')
   const html = part(woodpecker, withPicture(woodpecker, { name: 'Jane "J" <Example>' }))
   const pictures = [...html.matchAll(/<img\b[^>]*>/g)].map(([tag]) => tag)
   assert.deepEqual(pictures, [
-    '<img src="assets/cards/birds-robbie/2.webp" alt="Acorn Woodpecker, fan art by Robbie" width="671" height="1028">',
-    '<img src="assets/cards/birds-community/2.webp" alt="Acorn Woodpecker, fan art by Jane &quot;J&quot; &lt;Example&gt;" width="680" height="1020">',
+    '<img src="assets/cards/birds-robbie/2.webp" alt="Acorn Woodpecker, fan art by Robbie" width="220" height="337">',
+    '<img src="assets/cards/birds-community/2.webp" alt="Acorn Woodpecker, fan art by Jane &quot;J&quot; &lt;Example&gt;" width="220" height="330">',
   ])
-  assert.equal(html.replace(/<noscript><img\b[^>]*><\/noscript>/g, '').includes('<img'), false, 'a picture outside <noscript>')
-  // The sizes and the addresses are the app's (src/app/fan-art/fan-art.ts).
+  assert.doesNotMatch(html, /<noscript|loading=/, 'a picture that some reader is not shown, or is shown late')
+  // The sizes and the addresses are the app's (src/app/fan-art/fan-art.ts), and the width the app's and the summary's stylesheet's.
+  assert.deepEqual(FAN_ART_PICTURES.robbie, { ...FAN_ART_PICTURES.robbie, width: 671, height: 1028 })
+  assert.deepEqual(FAN_ART_PICTURES.player, { ...FAN_ART_PICTURES.player, width: 680, height: 1020 })
+  assert.equal(FAN_ART_WIDE, 220)
+  assert.deepEqual(ROBBIE_SIZE, [FAN_ART_WIDE, Math.round(1028 * FAN_ART_WIDE / 671)])
+  assert.deepEqual(PLAYER_SIZE, [FAN_ART_WIDE, Math.round(1020 * FAN_ART_WIDE / 680)])
+  assert.match(readFileSync(join(root, 'src', 'app', 'fan-art', 'fan-art.component.scss'), 'utf8'), /^\$picture: 220px;$/m)
+  assert.match(readFileSync(join(root, 'src', 'styles.scss'), 'utf8'), /\.card-summary-art img \{[^}]*\bwidth: min\(100%, 220px\); height: auto;/)
   const app = readFileSync(join(root, 'src', 'app', 'fan-art', 'fan-art.ts'), 'utf8')
   assert.match(app, /const ROBBIE_SIZE = \{ width: 671, height: 1028 \}/)
   assert.match(app, /const COMMUNITY_SIZE = \{ width: 680, height: 1020 \}/)
@@ -220,11 +230,11 @@ test('a picture of the part is written for a reader without scripts, with its te
 test('a name is text and a link is an address, whatever a record holds', () => {
   const kereru = named('Kererū')
   const html = part(kereru, withPicture(kereru, { name: '<b>Jane</b> & "Co" <img src=x onerror=alert(1)>', link: 'https://example.org/?a=1&b="2"' }))
-  assert.ok(html.includes('</noscript>By &lt;b&gt;Jane&lt;/b&gt; &amp; &quot;Co&quot; &lt;img src=x onerror=alert(1)&gt; · '), html)
+  assert.ok(html.includes('height="330">By &lt;b&gt;Jane&lt;/b&gt; &amp; &quot;Co&quot; &lt;img src=x onerror=alert(1)&gt; · '), html)
   assert.doesNotMatch(html, /<b>|<img src=x|example\.org/)
   // The one picture is the site's own file, and the name in its text is text too.
   assert.deepEqual([...html.matchAll(/<img\b[^>]*>/g)].map(([tag]) => tag), [`<img src="assets/cards/birds-community/${kereru.id}.webp" `
-    + 'alt="Kererū, fan art by &lt;b&gt;Jane&lt;/b&gt; &amp; &quot;Co&quot; &lt;img src=x onerror=alert(1)&gt;" width="680" height="1020">'])
+    + 'alt="Kererū, fan art by &lt;b&gt;Jane&lt;/b&gt; &amp; &quot;Co&quot; &lt;img src=x onerror=alert(1)&gt;" width="220" height="330">'])
   // Only an https address is linked.
   for (const link of ['http://example.org/jane', 'javascript:alert(1)', 'https://example.org/a b', '//example.org', '', 7]) {
     assert.doesNotMatch(part(kereru, withPicture(kereru, { link })), /example\.org|javascript/, String(link))
@@ -292,7 +302,7 @@ test('in the build each picture with its credit and each "nothing yet" is where 
     const record = shipped.pictures[card.id]
     assert.equal(text.includes('Drawn by Robbie with the help from'), !!shipped.robbie[card.id], `${name}: Robbie's credit`)
     assert.equal(text.includes(`<img src="assets/cards/birds-robbie/${card.id}.webp"`), !!shipped.robbie[card.id], `${name}: Robbie's drawing`)
-    assert.equal(text.includes('</noscript>By '), !!record, `${name}: a player's credit`)
+    assert.equal(/<img [^>]*>By /.test(text), !!record, `${name}: a player's credit`)
     assert.equal(text.includes(`<img src="assets/cards/birds-community/${card.id}.webp"`), !!record, `${name}: a player's picture`)
     if (record) assert.ok(text.includes(record.name.replace(/&/g, '&amp;').replace(/</g, '&lt;')), `${name}: the name of the record`)
     assert.equal(text.includes('No fan art for this bird yet.'), !shipped.robbie[card.id] && !record, `${name}: nothing yet`)
@@ -378,7 +388,7 @@ test('the rule finds a fault of each kind that is planted in a part', () => {
     'the pictures are not followed by the way to send a picture',
   ])
   // A credit with no picture over it, as the part was written before it had pictures.
-  assert.deepEqual(planted(drawn, lines => { lines[1] = lines[1].replace(/<noscript>.*?<\/noscript>/, '') }),
+  assert.deepEqual(planted(drawn, lines => { lines[1] = lines[1].replace(/<img [^>]*>/, '') }),
     ['the credit "Drawn by Robbie with the help from nightpool" stands under no picture'])
   // A credit under a picture the site does not have.
   assert.deepEqual(planted(drawn, lines => { lines[1] = lines[1].replace('birds-robbie/10.webp', 'birds-fanart/10.webp') }),

@@ -634,7 +634,15 @@ test('nothing on the page moves when the part\'s pictures arrive', async ({ page
     else await route.continue()
   })
 
-  await open(page, AVOCET)
+  // The card is opened from the list. The page a card's address is served with has Robbie's drawing
+  // as a plain picture and asks for it before the app is there, and the part then draws it without
+  // asking again (the last test of this file holds that): on a card's own address the drawing is
+  // not late. From the list the part asks for both pictures itself.
+  await page.goto('')
+  await searchBox(page).fill(AVOCET.name)
+  await expect(birdTile(page, AVOCET.name)).toHaveCount(1)
+  await birdTile(page, AVOCET.name).click()
+  await shown(page, AVOCET)
   expect(await cardArt(page)).toBe('assets/cards/birds/3.webp')
   await expect(sheet(page).locator('> app-bird-side'), 'a page that ends with the fan art').toHaveCount(0)
   // The page is shown without waiting for them: their places are there, empty, at the pictures' shape.
@@ -901,6 +909,10 @@ test('a picture that does not arrive leaves its place and its credit, and no bro
 // any scrolling (the place begins some 800px below a phone's first screen). So this does not hold
 // that the picture is asked for late. It holds what the site says: the picture is lazy, its place
 // has the file's size from the start, the page is shown without it, and it is asked for once.
+// On a card's own address that one request is the served page's: that page has the drawing as a
+// plain picture and asks for it while it is read, and the part draws what the browser then holds
+// (the last test of this file holds that page). The test that holds the pictures back, above,
+// opens a card from the list, where the part asks for its pictures itself, once each.
 test('a picture of the part is left to the browser, with its size written on it, and is asked for once', async ({ page, context, baseURL, guard, isMobile }) => {
   await returning(context, baseURL)
   await open(page, WOODPECKER)
@@ -924,9 +936,8 @@ test('a picture of the part is left to the browser, with its size written on it,
 
 // The page a card's address is served with is what a reader without scripts gets, and a crawler. Its
 // part follows the same rule as the app's: a credit stands under its picture, and a bird without a
-// picture gets the sentence. The picture is written inside <noscript>, so a browser that runs the
-// app does not ask for it a second time (the test above counts), and this one, which runs no
-// script, draws it.
+// picture gets the sentence. The picture is a plain one, so this browser, which runs no script,
+// draws it, and so does a browser that runs the app, until the app starts (the test after this one).
 test('a bird\'s address shows the part to a browser that runs no script: each credit under its picture, or the sentence, and the same link',
   async ({ browser, baseURL, page }) => {
     const context = await browser.newContext({ baseURL, javaScriptEnabled: false })
@@ -965,7 +976,7 @@ test('a bird\'s address shows the part to a browser that runs no script: each cr
         creditAt: (() => {
           const item = one.closest('li')
           const words = document.createRange()
-          words.setStartAfter(one.closest('noscript') ?? one)
+          words.setStartAfter(one)
           words.setEndAfter(item.lastChild)
           return Math.min(...Array.from(words.getClientRects()).filter(rect => rect.width > 0).map(rect => rect.top))
         })(),
@@ -993,3 +1004,72 @@ test('a bird\'s address shows the part to a browser that runs no script: each cr
     await expect(summary).not.toContainText('Fan art')
     await context.close()
   })
+
+// The same page in a browser that runs the app is what a visitor is shown until the app has started.
+// The app's scripts are held back here so that the moment lasts, and at first the stylesheet with
+// them, because the page is drawn before that has come. The drawing is there, asked for by the page
+// itself, in the row of its credit and no wider than it is drawn anywhere, so the page is not wider
+// than the window; with the stylesheet it stands over its credit. Then the app starts, takes the
+// page away and draws its own part, with the drawing the browser holds: it is not asked for again,
+// in a browser that keeps no file from one request to the next either (the test browser is one).
+test('until the app starts, a bird\'s address shows the drawing with its credit, no wider than it is drawn', async ({ page, context, baseURL, guard }) => {
+  await returning(context, baseURL)
+  let start: () => void
+  const started = new Promise<void>(done => start = done)
+  await page.route(/\.js$/, async route => { await started; await route.continue() })
+  let style: () => void
+  const styled = new Promise<void>(done => style = done)
+  await page.route(/\/styles[^/]*\.css$/, async route => { await styled; await route.continue() })
+  const drawing = () => guard.requests.filter(url => /\/assets\/cards\/birds-robbie\/10\.webp$/.test(url)).length
+
+  // An address whose scripts are held has not loaded, so the test goes on once the page is there.
+  await page.goto(`card/${REDSTART.id}`, { waitUntil: 'commit' })
+  const summary = page.locator('app-root .card-summary')
+  const seen = () => summary.evaluate(el => {
+    const picture = el.querySelector('img')
+    const item = picture.closest('li')
+    const words = document.createRange()
+    words.setStartAfter(picture)
+    words.setEndAfter(item.lastChild)
+    const at = picture.getBoundingClientRect()
+    return {
+      pictures: el.querySelectorAll('img').length,
+      drawn: picture.complete && picture.naturalWidth > 0,
+      block: getComputedStyle(picture).display === 'block',
+      wide: at.width, tall: Math.round(at.height), endsAt: at.bottom,
+      creditAt: Math.min(...Array.from(words.getClientRects()).filter(rect => rect.width > 0).map(rect => rect.top)),
+      credit: item.textContent.replace(/\s+/g, ' ').trim(),
+      sideways: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+    }
+  })
+  await expect(summary.locator('img')).toHaveCount(1)
+  await expect.poll(async () => (await seen()).drawn, { message: 'the drawing has arrived, with no script run' }).toBe(true)
+
+  // Before the stylesheet: the picture at the size that is written on it, with its credit in its row.
+  const bare = await seen()
+  expect(bare.block, 'the stylesheet is still held back').toBe(false)
+  expect([bare.wide, bare.tall]).toEqual([220, 337])
+  expect(bare.credit).toBe(ROBBIE_CREDIT)
+  expect(bare.sideways, 'the page is no wider than the window').toBe(0)
+
+  // With the stylesheet: the picture over its credit, as a reader without scripts has it.
+  style()
+  await expect.poll(async () => (await seen()).block, { message: 'the stylesheet has come' }).toBe(true)
+  const dressed = await seen()
+  expect([dressed.wide, dressed.tall]).toEqual([220, 337])
+  expect(dressed.creditAt, 'the credit begins under its picture').toBeGreaterThanOrEqual(dressed.endsAt - 0.5)
+  expect(dressed.creditAt - dressed.endsAt, 'and right under it').toBeLessThan(12)
+  expect(dressed.sideways).toBe(0)
+  expect((await summary.innerText()).replace(/\s+/g, ' ')).toContain(`Fan art ${ROBBIE_CREDIT} Submit your art (opens GitHub in a new tab) ${NOTE}`)
+  expect(drawing(), 'requests for the drawing, by the page the address is served with').toBe(1)
+
+  // The app starts: the served page is gone, and the part has the drawing over the same credit.
+  start()
+  await shown(page, REDSTART)
+  await expect(page.locator('.card-summary')).toHaveCount(0)
+  await reach(page)
+  await expect(part(page).locator('figcaption')).toHaveText(ROBBIE_CREDIT)
+  await expect.poll(() => part(page).locator('.piece img').evaluate((one: HTMLImageElement) => one.complete && one.naturalWidth), {
+    message: 'the part\'s drawing is drawn' }).toBe(671)
+  expect(drawing(), 'requests for the drawing, the served page\'s and the part\'s together').toBe(1)
+})

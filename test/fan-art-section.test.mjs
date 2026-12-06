@@ -205,8 +205,8 @@ test('a picture that is shown by its artist\'s permission is credited without th
     date: '2026-12-01', issue: 12, changes: 'resized, WebP', sha256: '0'.repeat(64) })
   const credit = licence => pages.renderFanArt(pages.describeFanArt(kereru, { robbie: {}, pictures: { [kereru.id]: record(licence) } }))
     .find(line => line.startsWith('<ul'))
-  assert.equal(credit('Wingsearch-only'), `<ul class="card-summary-art"><li><noscript><img src="assets/cards/birds-community/${kereru.id}.webp" `
-    + `alt="Kererū, fan art by Jane Example" width="680" height="1020"></noscript>By Jane Example · ${PERMISSION_CREDIT} · adapted to fit the card</li></ul>`)
+  assert.equal(credit('Wingsearch-only'), `<ul class="card-summary-art"><li><img src="assets/cards/birds-community/${kereru.id}.webp" `
+    + `alt="Kererū, fan art by Jane Example" width="220" height="330">By Jane Example · ${PERMISSION_CREDIT} · adapted to fit the card</li></ul>`)
   assert.match(credit('CC-BY-4.0'), /· <a href="https:\/\/creativecommons\.org\/licenses\/by\/4\.0\/"[^>]*>CC BY 4\.0<\/a> · adapted to fit the card/)
 })
 

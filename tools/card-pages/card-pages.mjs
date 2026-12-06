@@ -208,6 +208,10 @@ export const FAN_ART_PICTURES = {
   player: { src: id => `assets/cards/birds-community/${id}.webp`, width: 680, height: 1020 },
 }
 
+// How wide a picture of the part is drawn at most, in pixels: `$picture` in the part's stylesheet
+// (src/app/fan-art) and `.card-summary-art img` in src/styles.scss say the same.
+export const FAN_ART_WIDE = 220
+
 // The words of the line about the beak of a bird's Fan Art Pack card, where it faces another way than
 // the regular card's (src/app/bird-card/pack-beak). It stands with the card's facts, not in the part.
 export const PACK_BEAK_WORDS = {
@@ -412,13 +416,16 @@ export function renderPackBeak(beak) {
     + `${beak.regular}. ${words.beakNote}</p>`
 }
 
-// A picture of the part, over its credit. Inside <noscript>: a browser that runs the app is shown
-// this summary for a moment only and would ask for the file twice, here and from the app's own
-// page; a reader without scripts, for whom the summary is the page, gets the picture.
+// A picture of the part, over its credit, as a plain <img>: whoever is shown this summary sees the
+// credit with its picture over it: a reader without scripts and, for the moment before the
+// app starts, a browser that runs it. The app's own page asks for the same file again, which a
+// browser answers from its cache. The size written on the picture is the size it is drawn at, in
+// the shape of its file, and not the file's: the stylesheet that narrows a picture arrives after
+// the summary is first drawn, and a picture as wide as its file is wider than a phone's screen.
 function pictureOf(kind, fanArt, artist) {
   const { src, width, height } = FAN_ART_PICTURES[kind]
   const text = FAN_ART_WORDS.picture.replace(/\{([a-z]+)\}/g, (place, name) => ({ bird: fanArt.bird, artist })[name] ?? place)
-  return `<noscript><img src="${src(fanArt.id)}" alt="${escapeHtml(text)}" width="${width}" height="${height}"></noscript>`
+  return `<img src="${src(fanArt.id)}" alt="${escapeHtml(text)}" width="${FAN_ART_WIDE}" height="${Math.round(height * FAN_ART_WIDE / width)}">`
 }
 
 // The part, in the app's order: the pictures (Robbie's drawing, then the players' pictures), each
