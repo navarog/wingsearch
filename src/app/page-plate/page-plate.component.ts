@@ -34,6 +34,10 @@ import { DENSE_SCREEN, STEPS, placing, placingBox } from './plate-frame'
  * a `<source>` of the `<picture>` with that media condition, and the stylesheet lays it by the same
  * condition: the two files lie in different places of the frame, the bird in the same place. A
  * screen with one device pixel to a CSS pixel asks for the card's file and nothing else, as before.
+ *
+ * A larger picture that does not arrive (a visit without a connection has the card's picture, which
+ * the card above is painted with, and may never have asked for the larger one) is given up: the
+ * plate is then drawn from the card's picture, as on every other screen.
  */
 @Component({
   standalone: false,
@@ -65,10 +69,18 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
   /** The screens that are given the larger picture, as the `<source>` says it. */
   readonly dense = DENSE_SCREEN
 
+  /** Whether this plate's larger picture was asked for and did not arrive. */
+  private readonly lost = signal(false)
+
   private watcher: IntersectionObserver | null = null
 
   get credit(): string {
     return creditLine(this.plate.credit)
+  }
+
+  /** The larger picture's address: nothing for a plate without one, and for one whose larger picture did not arrive. */
+  get larger(): string | null {
+    return this.plate.larger && !this.lost() ? this.plate.larger : null
   }
 
   /** The frame's shape, as wide to tall. Nothing where the pack has none for it: the stylesheet's is the whole picture's. */
@@ -92,7 +104,7 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
    */
   private get placedLarger(): Record<string, string> {
     const frame = this.plate.frame
-    if (!this.plate.larger || !frame?.box)
+    if (!this.larger || !frame?.box)
       return {}
     const { left, top, width, height } = placingBox(frame.box, frame.height)
     return { '--box-left': `${left}%`, '--box-top': `${top}%`, '--box-width': `${width}%`, '--box-height': `${height}%` }
@@ -101,7 +113,7 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
   /** The larger picture's shape for its `<source>`: the box, in pixels of the card's picture. Nothing for a plate without one. */
   get boxSize(): { width: number, height: number } | null {
     const box = this.plate.frame?.box
-    return this.plate.larger && box ? { width: box[2], height: box[3] } : null
+    return this.larger && box ? { width: box[2], height: box[3] } : null
   }
 
   /**
@@ -109,7 +121,16 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
    * nothing for every other plate. The stylesheet shows it where that picture is the one drawn.
    */
   get upscaled(): string {
-    return this.plate.larger && this.plate.credit?.large === 'upscaled' ? this.words(UPSCALED) : ''
+    return this.larger && this.plate.credit?.large === 'upscaled' ? this.words(UPSCALED) : ''
+  }
+
+  /**
+   * A picture that did not arrive. Where it was the larger one (the browser says which file it took),
+   * the `<source>` is taken out and the browser draws the `<img>`'s own picture, the card's.
+   */
+  onLost(picture: HTMLImageElement): void {
+    if (this.larger && picture.currentSrc === new URL(this.larger, picture.baseURI).href)
+      this.lost.set(true)
   }
 
   /** The words before and after the source's name in the line that names who the scan comes from. */
@@ -152,6 +173,7 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
   ngOnChanges(): void {
     // Another card's plate, or this one's credit: the picture waits to be seen like the first one did.
     this.picture.set(null)
+    this.lost.set(false)
     this.watch()
   }
 

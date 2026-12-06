@@ -9,10 +9,11 @@
            the box of the card's picture lies. Every other screen asks for the card's picture only. -->
       <picture>
         @if (boxSize; as size) {
-          <source [attr.srcset]="plate.larger" [attr.media]="dense" [attr.width]="size.width" [attr.height]="size.height">
+          <source [attr.srcset]="larger" [attr.media]="dense" [attr.width]="size.width" [attr.height]="size.height">
         }
-        <img [src]="address" [alt]="name + ': ' + credit" width="446" height="684" decoding="async"
-          [class.larger]="!!plate.larger" [style]="placed">
+        <!-- A larger picture that does not arrive is given up, and the browser then draws this picture's own file. -->
+        <img #drawn [src]="address" [alt]="name + ': ' + credit" width="446" height="684" decoding="async"
+          [class.larger]="!!larger" [style]="placed" (error)="onLost(drawn)">
       </picture>
     }
   </div>

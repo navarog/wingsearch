@@ -328,6 +328,65 @@ for (const [width, height, dpr] of [[1280, 800, 2], [390, 844, 3]]) {
   })
 }
 
+// A larger picture that does not arrive. A visit without a connection has the card's picture, which
+// the card above is painted with, and may never have asked for the larger one: the frame would stay
+// empty on exactly the screens the larger picture is for. The plate gives the larger picture up and
+// is drawn from the card's picture, with the bird where it stands with the larger one, and says
+// nothing of an upscaler.
+for (const [width, height, dpr] of [[1280, 800, 2], [390, 844, 3]]) {
+  test(`a larger picture that does not arrive leaves the plate to the card's picture, ${width}x${height} at ${dpr} device pixels`, async ({
+    browser, baseURL, isMobile,
+  }) => {
+    test.skip(isMobile !== width < 600, 'a phone\'s width on the phone, the others on the desktop')
+    test.setTimeout(120_000)
+    const { context, page } = await screen(browser, baseURL, { width, height }, dpr, isMobile)
+    const fromTheTop = () => page.locator('.card-page').evaluate(scroller => {
+      scroller.scrollTo(0, 0)
+      return new Promise<void>(done => requestAnimationFrame(() => requestAnimationFrame(() => done())))
+    })
+    try {
+      for (const id of [wide(FROM_SCAN)[0], wide(ENLARGED)[0]]) {
+        let refused = 0
+        await page.route(LARGER, route => {
+          refused++
+          return route.abort('internetdisconnected')
+        })
+        await openCard(page, id)
+        await frameOf(page).evaluate(frame => frame.scrollIntoView({ block: 'center', behavior: 'instant' }))
+        await expect.poll(() => drawnFrom(page), `card ${id}: the file the plate is drawn from`)
+          .toMatch(new RegExp(`/assets/cards/birds-plates/${id}\\.webp$`))
+        expect(refused, `card ${id}: requests for the larger picture`).toBe(1)
+        await expect(pagePlate(page).locator('source')).toHaveCount(0)
+        await expect(said(page)).toHaveCount(0)
+        await pagePlate(page).locator('img').evaluate((img: HTMLImageElement) => img.decode())
+        await fromTheTop()
+        const without = await everything(page, BOXES[id])
+        expect(without.alone, `card ${id}: the card's picture`).toBe(false)
+
+        // The same page once the larger picture can be had: the bird is where it was, and so is everything around the plate.
+        await page.unroute(LARGER)
+        await openPlate(page, id)
+        expect(await drawnFrom(page)).toMatch(LARGER)
+        await fromTheTop()
+        const withIt = await everything(page, BOXES[id])
+        expect(withIt.alone, `card ${id}: the larger picture`).toBe(true)
+        for (const side of [0, 1, 2, 3])
+          expect(Math.abs(withIt.bird[side] - without.bird[side]), `card ${id}: the bird's box, side ${side}`).toBeLessThan(0.05)
+        // Under an upscaled picture the credit has its line more; what the line is in is looked at where the line is tested.
+        const upscaled = CREDITS_FILE[id].large === 'upscaled'
+        const moved = new Set(upscaled ? withIt.around : [])
+        const looked = (path: string) => !moved.has(path) && !(upscaled && path.includes('/figcaption'))
+        const differ = Object.keys({ ...without.boxes, ...withIt.boxes })
+          .filter(path => looked(path) && String(without.boxes[path]) !== String(withIt.boxes[path]))
+          .map(path => `${path}: ${without.boxes[path]} and with the larger picture ${withIt.boxes[path]}`)
+        expect(differ, `card ${id}: what is somewhere else without the larger picture`).toEqual([])
+      }
+    } finally {
+      await context.close()
+    }
+  })
+}
+
 // Only a card's page has a larger picture. Everything else that shows a plate shows the card's
 // picture, on a screen with three device pixels as on any other: the tiles of the list, the card
 // on its page, the note of the pack and the list of credits.

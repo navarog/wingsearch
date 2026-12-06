@@ -275,6 +275,41 @@ describe('the larger picture of a plate on a card\'s page', () => {
       expect(el.querySelector('source')).toBeNull()
     })
 
+    it('gives a larger picture up that does not arrive, and draws the card\'s picture where it always lay', async () => {
+      const el = show(plate(10, 'large-lost'), true)
+      const picture = await drawn(el)
+      expect(el.querySelector('source')).not.toBeNull()
+      expect(el.querySelector('.upscaled')).not.toBeNull()
+      // The card's own picture that does not arrive is no reason: the larger one was not the file the browser took.
+      picture.dispatchEvent(new Event('error'))
+      fixture.detectChanges()
+      expect(el.querySelector('source')).not.toBeNull()
+      expect(picture.classList.contains('larger')).toBeTrue()
+
+      // The larger picture was the file the browser took, and it did not arrive.
+      const taken = new URL('assets/cards/birds/10.webp?large-lost-larger', document.baseURI).href
+      Object.defineProperty(picture, 'currentSrc', { value: taken, configurable: true })
+      picture.dispatchEvent(new Event('error'))
+      fixture.detectChanges()
+      expect(el.querySelector('source')).toBeNull()
+      const now = el.querySelector('img')
+      expect(now.getAttribute('src')).toBe('assets/cards/birds/10.webp?large-lost')
+      expect(now.classList.contains('larger')).toBeFalse()
+      expect(now.style.getPropertyValue('--box-left')).toBe('')
+      const at = placing(BOXES.boxes[10], FRAMED.frames.charCodeAt(1))
+      for (const side of ['left', 'top', 'width', 'height'] as const)
+        expect(parseFloat(now.style[side])).withContext(side).toBeCloseTo(at[side], 3)
+      // Nothing is said of an upscaler under a picture that is not the upscaled one.
+      expect(el.querySelector('.upscaled')).toBeNull()
+
+      // The next card's plate is offered its larger picture like any other.
+      fixture.componentRef.setInput('plate', plate(2, 'large-lost'))
+      fixture.detectChanges()
+      await drawn(el)
+      expect(el.querySelector('source')).not.toBeNull()
+      expect(el.querySelector('img').classList.contains('larger')).toBeTrue()
+    })
+
     it('says "Upscaled for Wingsearch" after the words of the credit of an enlarged picture, and of no other', async () => {
       const el = show(plate(10, 'large-words'), true)
       const lines = [...el.querySelectorAll('figcaption > *')].map(line => line.className || line.tagName)
