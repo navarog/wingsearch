@@ -291,7 +291,14 @@ to the list with its search,
 to the rules question,
 to the puzzle and its guesses,
 with the puzzle at one place of the page whichever way the card was left.
-And one wish must be one step: a double press of the cross on the second of two cards, and an Escape that is held, must end at the first card and not at the list behind it.
+And one wish must be one step, from the second of two cards, where a step too many ends at the list behind the first.
+The second press of a double press of the cross is made once the first has led to the first card,
+and as a browser counts it (its click says 2):
+made sooner,
+it is left out for the step that is still under way,
+and the rule for a double press is not asked.
+An Escape that is held, and Space held on the cross, must each be one step as well.
+A press of its own after each must then lead to the list.
 
 [card-page-sign.spec.ts](card-page-sign.spec.ts) holds a page whose files are late.
 It holds the card's symbols back,
@@ -308,8 +315,8 @@ without the card's name;
 and no sign in any frame that shows the page.
 An open page that moves to a card whose symbols are late must keep its cross all the while and show that card's sign.
 A page that waits must be left by the cross and by Escape while its sign is up.
-A page that is shown within the half second must show no sign and tell a screen reader nothing (the test skips its last check on a machine so busy that an ordinary load took longer than that,
-and says so).
+A page that is shown within the half second must show no sign and tell a screen reader nothing.
+The test loads four pages and holds each that was shown within the half second to that; a load that took longer is held to the rules above only, and the test fails when none of the four was that fast.
 With less motion asked for the sign must not fade: it is there, whole, when the half second is over.
 And at 320px wide the sign of the longest name must be inside the window, under the bar.
 

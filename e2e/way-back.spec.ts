@@ -64,11 +64,23 @@ const BESIDE: [string, Leave] = ['a click beside the sheet', async page => {
 }]
 const waysOfAPage = (isMobile: boolean) => isMobile ? WAYS : [...WAYS, BESIDE]
 
+/**
+ * The one dialog that is open is the card's of this name. Where a card of another kind takes a
+ * card's place (a bird's page for a bonus card's dialog, and on the way back the other way round)
+ * the one closes while the other opens, and for a moment both are in the document. So the dialog
+ * that is wanted is looked for by its name first, and only then is it required to be the only one:
+ * a count of one alone is also true of the card that is on its way out, and a locator that finds
+ * two dialogs fails at once when it is asked for the name of the one.
+ */
+async function only(page: Page, name: string, when = '') {
+  await expect(page.getByRole('dialog', { name, exact: true }), `the dialog of ${name}${when}`).toHaveCount(1)
+  await expect(dialog(page), `the dialogs${when}`).toHaveCount(1)
+}
+
 /** A bird's or a hummingbird's page is open on `card` and shows what it holds. */
 async function shown(page: Page, card: { id: number, name: string }) {
   await expectPath(page, `card/${card.id}`)
-  await expect(dialog(page)).toHaveCount(1)
-  await expect(dialog(page)).toHaveAccessibleName(card.name)
+  await only(page, card.name)
   await expect(sheet(page).locator('.card-content .title')).toHaveText(card.name)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
 }
@@ -411,8 +423,8 @@ test('a bird reached from a bonus card\'s dialog is left for that dialog, and th
 
     await leave(page)
     await expectPath(page, `card/${ANATOMIST.id}`)
-    await expect(dialog(page), `the dialogs after ${way}`).toHaveCount(1)
-    await expect(dialog(page)).toHaveAccessibleName(ANATOMIST.name)
+    // The page closes and the dialog opens: for a moment both are there.
+    await only(page, ANATOMIST.name, ` after ${way}`)
     await expect(cardPage(page)).toHaveCount(0)
     expect(await entries(page), `entries of the history after ${way}`).toBe(open)
   }
@@ -592,31 +604,84 @@ test('a card over the puzzle that is loaded again is still left for the puzzle a
 
 // ---- one wish, one step ----
 
-// A second press before the first has closed the card, Escape held down, a click that comes with a
-// key: each is one wish to leave. From the second of two cards a double press must end at the
-// first card, not at the list behind it.
-test('a cross pressed twice, and an Escape that is held, go one step back and no further', async ({ page }) => {
+// A step from the second of two cards ends at the first, whose cross stands in the same place and
+// has the keyboard where the second's had it. What comes then and is still the wish the first press
+// was must go no further: the second press of a double press, the repeats of a key that is held.
+// Each of them comes here as it comes from a person, after the first has led to the first card: a
+// second press that comes sooner is one the service leaves out anyway, while its step is under way.
+
+/** The second of two cards, each opened on the site: the list, the kingfisher from it, the moorhen from a ruling of the kingfisher's. */
+async function twoCardsDeep(page: Page) {
   await page.goto('./')
   await searchBox(page).fill(KINGFISHER.name)
   await tiles(page).filter({ has: page.locator('.title', { hasText: KINGFISHER.name }) }).locator('mat-card').click()
   await shown(page, KINGFISHER)
-  const link = dialog(page).locator(`[applink="/card/${MOORHEN.id}"]`).first()
-
-  await link.click()
+  await dialog(page).locator(`[applink="/card/${MOORHEN.id}"]`).first().click()
   await shown(page, MOORHEN)
-  await close(page).dblclick()
+}
+
+/** The first of the two cards is open, and still is a moment later. */
+async function stays(page: Page) {
   await shown(page, KINGFISHER)
-  // Still there a moment later: the second press went nowhere.
   await page.waitForTimeout(400)
   await shown(page, KINGFISHER)
+}
 
-  await link.click()
-  await shown(page, MOORHEN)
+/** The list the two cards were opened over. */
+async function theList(page: Page) {
+  await expect(dialog(page)).toHaveCount(0)
+  await expect.poll(() => address(page)).toBe(`?find=${encodeURIComponent(KINGFISHER.name)}`)
+}
+
+/**
+ * One press at a place, counted as a browser counts it: 1 for a press of its own, 2 for the second
+ * press of a double press. (Asked for a click with a count of 2, the test browser makes both
+ * presses of the pair, one straight after the other.)
+ */
+async function press(page: Page, at: { x: number, y: number }, count = 1) {
+  await page.mouse.move(at.x, at.y)
+  await page.mouse.down({ clickCount: count })
+  await page.mouse.up({ clickCount: count })
+}
+
+test('the second press of a double press of the cross is no step of its own', async ({ page }) => {
+  await twoCardsDeep(page)
+  const cross = await close(page).boundingBox()
+  const middle = { x: cross.x + cross.width / 2, y: cross.y + cross.height / 2 }
+
+  await press(page, middle)
+  await shown(page, KINGFISHER)
+  // The pair's second press, on the first card's cross, with no step under way that could swallow it.
+  await press(page, middle, 2)
+  await stays(page)
+  // It was on the cross: a press of its own at the same place is a step, to the list.
+  await press(page, middle)
+  await theList(page)
+})
+
+test('an Escape that is held is one step', async ({ page }) => {
+  await twoCardsDeep(page)
   await page.keyboard.down('Escape')
+  await shown(page, KINGFISHER)
+  // The key is still down, and repeats.
   await page.keyboard.down('Escape')
   await page.keyboard.down('Escape')
   await page.keyboard.up('Escape')
-  await shown(page, KINGFISHER)
-  await page.waitForTimeout(400)
-  await shown(page, KINGFISHER)
+  await stays(page)
+  await page.keyboard.press('Escape')
+  await theList(page)
+})
+
+// Space clicks a button once, when the key is let go, however long it was down.
+test('Space that is held on the cross is one step', async ({ page }) => {
+  await twoCardsDeep(page)
+  await close(page).focus()
+  await page.keyboard.down('Space')
+  await page.keyboard.down('Space')
+  await page.keyboard.down('Space')
+  await page.keyboard.up('Space')
+  await stays(page)
+  await expect(close(page), 'the cross of the first card').toBeFocused()
+  await page.keyboard.press('Space')
+  await theList(page)
 })

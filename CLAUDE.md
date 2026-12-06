@@ -425,7 +425,7 @@ by Escape and by Back,
 and requires the place the visitor came from as it was,
 no entry added to the history and no way back onto the card that was left;
 the same after the card was loaded again,
-and one step for a cross that is pressed twice.
+and one step for the second press of a double press of the cross and for Escape or Space that is held.
 `e2e/card-page-sign.spec.ts` holds a page whose files are late:
 the cross in the bar in every frame,
 the card's name and "Loading…" on the empty sheet once the page has been seen for half a second and not before,
@@ -1730,7 +1730,8 @@ or the card before this one.
   `leave()` is handed the press,
   and takes the second and later presses of a multiple press (`MouseEvent.detail`) and the repeats of a key that is held for the wish the first was;
   a wish made again before the address has moved counts once as well.
-  What that costs: a second press that was meant, made inside the time a system counts presses together (half a second on most), does nothing and has to be made again.
+  What the rule for a multiple press costs: every press that a system counts together with the one before it (within half a second of it, on most) does nothing.
+  So of a quick run of presses only the first is a step, and a visitor who means two steps has to pause between them.
 - **A card over the daily puzzle is not open by an address** but by a mark in its entry's state (see "The daily puzzle").
   So the puzzle hands the page its own way out (`leave` of `CardPageData`) and opens the dialog with `disableClose`, as the list does.
   The cross, Escape and a click beside the sheet are then each the step back (`leaveCard()` in `daily-page.component.ts`), and the card closes when the browser has arrived at the entry before its own.
