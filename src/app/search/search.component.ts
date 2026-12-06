@@ -27,7 +27,7 @@ import { showsRow } from './understood/understood.component'
   standalone: false,
   selector: 'app-search',
   templateUrl: './search.component.html',
-  styleUrls: ['./search.component.scss'],
+  styleUrls: ['./search.component.scss', './filter-rows.scss'],
   // While the row of chips shows anything, what follows the form follows the row: the page's shell
   // does not pull the links up into the room under the panel then (app.component.scss).
   host: { '[class.with-chips]': 'showsRow()' }

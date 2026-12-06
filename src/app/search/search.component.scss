@@ -119,7 +119,7 @@ mat-panel-title {
 .fan-art-wrapper {
     display: flex;
     justify-content: flex-end;
-    // 2px and not 10px: the other 8px are under the promo packs, for their marks (`.packs`).
+    // 2px and not 10px: the other 8px are under the promo packs, for their marks (`.packs` in filter-rows.scss).
     margin: 2px 0 8px;
 }
 
@@ -346,26 +346,6 @@ mat-select-trigger {
     }
 }
 
-.exclude,
-.chosen {
-  position: relative;
-}
-
-.exclude::before {
-  content: "";
-  display: block;
-  position: absolute;
-  left: calc(8px + min(50%, 15px));
-  top: min(15px, 40%);
-  width: 141%;
-  max-width: 42px;
-  height: 4px;
-  background-color: red;
-  transform: translate(-50%, -50%) rotate(-45deg);
-  transform-origin: 50% 50%;
-  pointer-events: none;
-}
-
 ::ng-deep {
     .custom-slider .ngx-slider {
         margin: 10px 0 18px;
@@ -519,98 +499,6 @@ button {
     .mat-select-value {
       color: rgba(0, 0, 0, 0.65);
     }
-}
-
-// A row of filter buttons and, at its end, the button that takes the row's filter away. The button
-// has a place of no size, so that nothing in the panel stands anywhere else for it: it lies over
-// the empty space after the row's last button.
-.filter-row {
-    align-items: center;
-}
-
-.choices {
-    display: flex;
-    flex: 0 1 auto;
-    min-width: 0;
-}
-
-.row-clear {
-    position: relative;
-    flex: none;
-    width: 0;
-    height: 0;
-
-    button {
-        position: absolute;
-        left: 4px;
-        top: -14px;
-        width: 28px;
-        height: 28px;
-        padding: 2px;
-        border: 0;
-        border-radius: 50%;
-        background: none;
-        color: #666666;
-        cursor: pointer;
-
-        &:hover {
-            background-color: rgba(0, 0, 0, 0.08);
-        }
-
-        mat-icon {
-            display: block;
-        }
-    }
-}
-
-// Up to this width a row can be as wide as the room it has (five powers on a phone, the nests
-// beside the right-hand column on a small tablet), and there is no empty space after it. The
-// button's place then takes 14px from the row's buttons, and the button's other 18px lie in the
-// panel's 24px of padding.
-@media screen and (max-width: 620px) {
-    .row-clear {
-        width: 14px;
-    }
-}
-
-// The beaks stand at the panel's edge, so their button is before them. It reaches into the 6px
-// the first beak keeps clear on its left: on a screen 320px wide the row has no more room.
-.beak-wrapper {
-    position: relative;
-
-    .row-clear {
-        position: absolute;
-        left: 0;
-        top: 50%;
-        width: 0;
-
-        button {
-            left: auto;
-            right: -6px;
-        }
-    }
-}
-
-// The mark of a button that is switched on: a short bar under it. A picking row has none until a
-// click (everything is in the list and nothing was picked); a promo pack has it from the start.
-.chosen::after {
-    content: "";
-    position: absolute;
-    left: 50%;
-    bottom: -7px;
-    width: min(40%, 28px);
-    // A border and not a background: a forced-colours mode keeps a border and paints no background.
-    border-top: 3px solid #666666;
-    border-radius: 2px;
-    transform: translateX(-50%);
-    pointer-events: none;
-}
-
-// Room for the packs' marks inside their own row. Where the row is followed by the Fan Art Pack
-// toggle (a wide screen) the 8px are taken from that toggle's margin, so nothing stands lower; on
-// a phone the next line begins with the Reset button, which lay over the last pack's mark.
-.packs {
-    padding-bottom: 8px;
 }
 
 // On a phone the field shares a line with the Fan Art toggle, and on a 320px screen that line has
