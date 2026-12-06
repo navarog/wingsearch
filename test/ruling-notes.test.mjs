@@ -1,14 +1,18 @@
 // The note beside a ruling (src/app/ruling-note) says that the ruling's text is the site's summary,
-// that it was drafted with a language model where the repository's records show that, and where
-// the original is. Three things about that are about files beside the app, and are held here:
+// that it was drafted with a language model, or edited with one, where the repository's records
+// show one of the two, and where the original is. Three things about that are about files beside
+// the app, and are held here:
 //
 // - every ruling the site shows has a source the note can give: an address of one of the sites
 //   the rulings cite, written so that a browser can follow it, or the name of one of the documents
 //   the rulings file names. No address is opened: they are read by their form only;
-// - the card data says "drafted with a language model" of exactly the rows of rulings.tsv for
-//   which scripts/rulings/drafted.py finds a record, and of no other; and the record of commits
-//   that script keeps (model-edits.json) fits the rows as they are, so that a text a person edits
-//   later loses the sentence instead of keeping it;
+// - the card data says "drafted with a language model" and "edited with a language model" of
+//   exactly the rows of rulings.tsv of which scripts/rulings/drafted.py says so, and of no other:
+//   a row for which that script finds a record that a model worded its text, "drafted" where the
+//   ruling came with the rulings pipeline and "edited" where it stood in the file before it and
+//   its words have changed since (before-pipeline.json, pinned here, is the record of that file);
+//   and the record of commits the script keeps (model-edits.json) fits the rows as they are, so
+//   that a text a person edits later loses its sentence instead of keeping it;
 // - the note's words are rows of the translation workbooks and of every language file.
 //
 // What the note says, of which ruling and when it shows is in the Karma specs
@@ -17,6 +21,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -109,24 +114,28 @@ test('the check of a source fails on what it is there to find', () => {
   ]) assert.match(String(wrongWith(source)), what, String(source))
 })
 
-// ---- which texts were drafted with a language model ----
+// ---- which texts were drafted with a language model, and which were edited with one ----
 
 const run = (...args) => spawnSync(python, [DRAFTED, ...args], { cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 })
 const listed = run('--json')
 assert.equal(listed.status, 0, `${python} ${DRAFTED} --json: ${listed.stderr || listed.error}`)
-/** Every row of rulings.tsv as drafted.py reads it, with its ground or null. */
+/** Every row of rulings.tsv as drafted.py reads it, with its ground or null and the sentence it gets. */
 const rows = JSON.parse(listed.stdout)
-const drafted = row => row.ground !== null
+/** A record shows that a model worded the row's text as it is. */
+const grounded = row => row.ground !== null
+const drafted = row => row.says === 'drafted'
+const edited = row => row.says === 'edited'
 
-test('the card data marks exactly the rows a record shows to be drafted with a language model', () => {
-  assert.ok(rows.some(drafted) && rows.some(row => !drafted(row)), 'the rows are not all of one kind')
+test('the card data marks exactly the rows the records show to be drafted with a language model, or edited with one', () => {
+  assert.ok(rows.some(drafted) && rows.some(edited) && rows.some(row => !row.says), 'the rows are of all three kinds')
 
   // A general row is a row of general.json, in the file's order.
   const generalRows = rows.filter(row => row.general)
   assert.equal(generalRows.length, general.length)
   generalRows.forEach((row, place) => {
     assert.equal(general[place].id, row.id, `general row ${place}`)
-    assert.equal(general[place].modelDrafted, drafted(row), `the general ruling ${row.id} "${row.on}"`)
+    assert.equal(general[place].modelDrafted, drafted(row), `the general ruling ${row.id} "${row.on}", drafted`)
+    assert.equal(general[place].modelEdited, edited(row), `the general ruling ${row.id} "${row.on}", edited`)
   })
 
   // A row about a card is one of that card's rulings, in the file's order.
@@ -147,9 +156,10 @@ test('the card data marks exactly the rows a record shows to be drafted with a l
     own.forEach((row, place) => {
       const ruling = rulings[place]
       if (ruling.id !== row.id || ruling.source !== row.source) wrong.push(`${name}: ruling ${place} is ${ruling.id}, the row is ${row.id}`)
-      // Written only where it holds: a ruling without the field is one no record speaks of.
-      else if (ruling.modelDrafted !== (drafted(row) ? true : undefined)) {
-        wrong.push(`${name} (${row.id}): the card data says ${ruling.modelDrafted}, the records say ${row.ground}`)
+      // Each written only where it holds: a ruling with neither field is one no record speaks of.
+      else if (ruling.modelDrafted !== (drafted(row) ? true : undefined) || ruling.modelEdited !== (edited(row) ? true : undefined)) {
+        wrong.push(`${name} (${row.id}): the card data says drafted ${ruling.modelDrafted} and edited ${ruling.modelEdited}, ` +
+          `the records say ${row.says} (${row.ground})`)
       }
     })
   }
@@ -159,16 +169,89 @@ test('the card data marks exactly the rows a record shows to be drafted with a l
   assert.equal(compared, shown.length - general.length)
 })
 
-test('every row with the sentence has a record that names a model, and no other row has it', () => {
+test('every row with a sentence has a record that names a model, and no other row has one', () => {
   for (const row of rows) {
     assert.ok([null, 'proposal', 'curation', 'commit'].includes(row.ground), `${row.id}: ${row.ground}`)
-    assert.equal(typeof row.shown_by === 'string' && row.shown_by.length > 0, drafted(row), `${row.id} on ${row.on}`)
+    assert.ok([null, 'drafted', 'edited'].includes(row.says), `${row.id}: ${row.says}`)
+    assert.equal(typeof row.shown_by === 'string' && row.shown_by.length > 0, grounded(row), `${row.id} on ${row.on}`)
+    assert.ok(grounded(row) || !row.says, `${row.id} on ${row.on} has a sentence and no record`)
   }
   // The texts that one ruling shows under several cards agree, or a list that shows it once
   // (the rules question page, the list's panels) would have to choose.
   const byText = new Map()
-  for (const row of rows) byText.set(`${row.id}\0${row.text}`, (byText.get(`${row.id}\0${row.text}`) ?? new Set()).add(drafted(row)))
+  for (const row of rows) byText.set(`${row.id}\0${row.text}`, (byText.get(`${row.id}\0${row.text}`) ?? new Set()).add(row.says))
   assert.deepEqual([...byText].filter(([, kinds]) => kinds.size > 1).map(([text]) => text.split('\0')[0]), [])
+})
+
+// The rulings file as it stood before the pipeline. That copy never changes, so its record is
+// pinned: the commit, how many rows it had, how many ruling ids, and a hash of the texts' hashes.
+// drafted.py --record writes the record from git; a clone that CI makes has no history to do so.
+const BEFORE = { commit: 'b2b7f4de0c', file: 'scripts/Wingspan - Rulings.tsv', rows: 186, ids: 75, texts: 106, hash: 'da02a61bac7ff01e' }
+/** A text's words as before-pipeline.json hashes them: every run of spaces one space, none at the ends. */
+const wordsHash = text => createHash('sha256').update(text.split(/\s+/).filter(Boolean).join(' ')).digest('hex').slice(0, 16)
+
+test('a ruling that stood before the pipeline is never said to be drafted with a model', () => {
+  const before = json('scripts/rulings/before-pipeline.json')
+  assert.ok(Array.isArray(before._README) && before._README.length, 'the file says what it is')
+  assert.deepEqual({
+    commit: before.commit, file: before.file, rows: before.rows, ids: Object.keys(before.texts).length,
+    texts: Object.values(before.texts).flat().length,
+    hash: createHash('sha256').update(JSON.stringify(before.texts)).digest('hex').slice(0, 16),
+  }, BEFORE, 'before-pipeline.json is not the record of the file before the pipeline: scripts/rulings/drafted.py --record writes it')
+
+  const wrong = []
+  for (const row of rows) {
+    const old = before.texts[row.id]
+    const expected = !grounded(row) ? null : !old ? 'drafted' : old.includes(wordsHash(row.text)) ? null : 'edited'
+    if (row.says !== expected) wrong.push(`${row.id} on ${row.on}: says ${row.says}, the records give ${expected}`)
+  }
+  assert.deepEqual(wrong, [])
+  // The rows the old file had and that stand unchanged are without a sentence, and they are many.
+  const unchanged = rows.filter(row => before.texts[row.id]?.includes(wordsHash(row.text)))
+  assert.ok(unchanged.length > 100 && unchanged.every(row => !row.says), `${unchanged.length} rows are the old file's words`)
+  // One of them has a record all the same: its present text differs from the old one by a space.
+  assert.ok(unchanged.some(grounded), 'no row with a record has the old file\'s words')
+})
+
+test('the two sentences follow the record of the old file', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ruling-notes-'))
+  try {
+    const before = json('scripts/rulings/before-pipeline.json')
+    const file = path.join(dir, 'before-pipeline.json')
+    const says = record => {
+      fs.writeFileSync(file, JSON.stringify(record))
+      const listed = run('--json', '--before', file)
+      assert.equal(listed.status, 0, listed.stderr)
+      return JSON.parse(listed.stdout)
+    }
+    // A ruling the old file is made to forget is a new one: its rows with a record are drafted.
+    const one = rows.find(edited)
+    const { [one.id]: forgotten, ...others } = before.texts
+    assert.ok(forgotten)
+    const without = says({ ...before, texts: others })
+    without.forEach((row, place) => assert.equal(row.says,
+      row.id === one.id && grounded(row) ? 'drafted' : rows[place].says, `${row.id} on ${row.on}`))
+    // A ruling the old file is made to have had is an old one: its drafted rows are edited ones.
+    const other = rows.find(drafted)
+    const withIt = says({ ...before, texts: { ...before.texts, [other.id]: ['0'.repeat(16)] } })
+    withIt.forEach((row, place) => assert.equal(row.says,
+      row.id === other.id && drafted(rows[place]) ? 'edited' : rows[place].says, `${row.id} on ${row.on}`))
+    // And one whose present words the old file is made to have had has no sentence.
+    const same = says({ ...before, texts: { ...before.texts, [one.id]: [...forgotten, wordsHash(one.text)] } })
+    same.forEach((row, place) => assert.equal(row.says,
+      row.id === one.id && row.text === one.text ? null : rows[place].says, `${row.id} on ${row.on}`))
+
+    // A record that is not of the script's form is refused.
+    const brokenRecords = [{ ...before, texts: {} }, { ...before, texts: { ...before.texts, [one.id]: ['words'] } }, { ...before, rows: 'many' }]
+    for (const broken of brokenRecords) {
+      fs.writeFileSync(file, JSON.stringify(broken))
+      const check = run('--check', '--before', file)
+      assert.notEqual(check.status, 0, JSON.stringify(broken).slice(0, 80))
+      assert.match(check.stderr, /before-pipeline\.json/)
+    }
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true })
+  }
 })
 
 test('the record of commits fits the rows as they are', () => {
@@ -208,9 +291,11 @@ test('a text that is edited by hand loses the sentence, and the record that no l
     const tsv = path.join(dir, 'rulings.tsv')
     fs.writeFileSync(tsv, lines.join('\n'))
 
-    const edited = JSON.parse(run('--json', '--tsv', tsv).stdout)
-    assert.equal(edited[place].ground, null, 'the edited text has no ground')
-    assert.equal(edited.filter(row => row.ground !== null).length, rows.filter(drafted).length - 1, 'and no other row changed')
+    const changed = JSON.parse(run('--json', '--tsv', tsv).stdout)
+    assert.equal(changed[place].ground, null, 'the edited text has no ground')
+    assert.equal(changed[place].says, null, 'and no sentence')
+    assert.equal(changed.filter(grounded).length, rows.filter(grounded).length - 1, 'and no other row changed')
+    assert.equal(changed.filter(row => row.says).length, rows.filter(row => row.says).length - (rows[place].says ? 1 : 0))
     const check = run('--check', '--tsv', tsv)
     assert.notEqual(check.status, 0)
     assert.match(check.stderr, new RegExp(`${rows[place].id}@.*no row has this text any more`))
@@ -229,7 +314,7 @@ test('a text that is edited by hand loses the sentence, and the record that no l
     fs.writeFileSync(edits, JSON.stringify({ ...file, rows: [] }))
     const without = JSON.parse(run('--json', '--edits', edits).stdout)
     assert.equal(without.filter(row => row.ground === 'commit').length, 0)
-    assert.equal(without.filter(row => row.ground !== null).length, rows.filter(drafted).length - file.rows.length)
+    assert.equal(without.filter(grounded).length, rows.filter(grounded).length - file.rows.length)
   } finally {
     fs.rmSync(dir, { recursive: true, force: true })
   }
@@ -287,7 +372,7 @@ const otherSheet = workbook => {
 test('the note\'s words are rows of every translation workbook and of every language file', async () => {
   const { NOTE_WORDS } = await import('../src/app/ruling-note/ruling-note-words.ts')
   const words = Object.values(NOTE_WORDS)
-  assert.ok(words.length >= 5 && words.every(word => typeof word === 'string' && word.trim() === word && word), 'the words of the note')
+  assert.ok(words.length >= 6 && words.every(word => typeof word === 'string' && word.trim() === word && word), 'the words of the note')
   assert.equal(new Set(words).size, words.length, 'no word stands twice')
 
   const workbooks = fs.readdirSync(path.join(root, 'i18n')).filter(file => file.endsWith('.xlsx')).sort()

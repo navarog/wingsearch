@@ -4,8 +4,8 @@ import { test, expect, expectPath, tiles } from './fixtures'
 // The note beside a ruling. A ruling's text is the site's summary of an answer, and every ruling,
 // in the four places the site shows one, has a small mark after its source that says so: on the
 // mouse over it, on the keyboard's focus and on a press it shows a box with what the text is, that
-// it was drafted with a language model where the repository's records show that, and the original
-// as a link (or the name of the document, where the source is one).
+// it was drafted with a language model or edited with one where the repository's records show one
+// of the two, and the original as a link (or the name of the document, where the source is one).
 //
 // Nothing here answers the cookie question, so every test is a first visit, with the question on
 // the page, at 1280x800 and at 390x844; the tests of where the marks lie also run at 900px wide.
@@ -14,12 +14,18 @@ import { test, expect, expectPath, tiles } from './fixtures'
 
 const SUMMARY = 'This text is the site\'s summary of the ruling.'
 const MODEL = 'It was drafted with a language model.'
+const EDITED = 'It was edited with a language model.'
+/** What a note can say: that the text is a summary, and after it at most one of the two sentences about a model. */
+const SAYS = [SUMMARY, `${SUMMARY} ${MODEL}`, `${SUMMARY} ${EDITED}`]
 
 // European Honey Buzzard: three rulings of its own and six it shares. The first is from the
 // publisher's site and was drafted with a language model, the third is from a rulebook and no
-// record says who worded it, and the last of the shared ones is a link with no such record either.
+// record says who worded it. The first of the shared ones ("Rerolling dice") stood in the rulings
+// file before any model drafted one and was reworded with one since, and the last of them is a
+// link with no record of a model at all.
 const BIRD = { id: 120, name: 'European Honey Buzzard', rulings: 9 }
-// Rodentologist: two rulings, the first from the card update pack.
+// Rodentologist: two rulings. The first is from the card update pack and stood in the rulings file
+// before any model drafted one, with a few words changed since; the second came later, as a draft.
 const BONUS = { id: 1026, name: 'Rodentologist', rulings: 2 }
 // Its first ruling is "Players may look through the discard pile at any time.", from Facebook, which
 // stood in the rulings file before any model drafted one.
@@ -88,7 +94,8 @@ for (const [place, open] of Object.entries(PLACES)) {
       await expect(mark(ruling)).toHaveCount(1)
       await expect(mark(ruling)).toHaveAttribute('aria-expanded', 'false')
       // What the note says is the mark's description, so a screen reader has it without opening anything.
-      await expect(mark(ruling)).toHaveAccessibleDescription(new RegExp(`^${SUMMARY.replace(/[.']/g, '\\$&')}( ${MODEL.replace(/\./g, '\\.')})?$`))
+      await expect(mark(ruling)).toHaveAccessibleDescription(
+        new RegExp(`^${SUMMARY.replace(/[.']/g, '\\$&')}( It was (drafted|edited) with a language model\\.)?$`))
     }
     await expect(openBoxes(page)).toHaveCount(0)
     // The mark comes straight after the source's control, in the page's order.
@@ -112,7 +119,7 @@ for (const [place, open] of Object.entries(PLACES)) {
       await expect(mark(ruling)).toHaveAttribute('aria-expanded', 'true')
       await expect(box(ruling).locator('.title')).toHaveText('Summary')
       const says = await words(box(ruling).locator('.says'))
-      expect([SUMMARY, `${SUMMARY} ${MODEL}`]).toContain(says)
+      expect(SAYS).toContain(says)
 
       if (await sourceLink(ruling).count()) {
         // The original is the address the source's own icon leads to, under the name of its site.
@@ -146,8 +153,24 @@ test('a bird\'s page: the note has the words of each ruling\'s own record and so
   expect(await said(rulings.nth(0))).toEqual([`${SUMMARY} ${MODEL}`, 'The original: Stonemaier Games'])
   // From a rulebook, in the file since 2020: no record of who worded it, and no address to link.
   expect(await said(rulings.nth(2))).toEqual([SUMMARY, 'Source: Oceania Expansion rulebook'])
+  // A general ruling that stood in the file before any model drafted one, reworded with one since:
+  // edited, and not drafted.
+  expect(await said(rulings.nth(3))).toEqual([`${SUMMARY} ${EDITED}`, 'The original: Stonemaier Games'])
   // A general ruling with a link and no such record.
   expect(await said(rulings.nth(BIRD.rulings - 1))).toEqual([SUMMARY, 'The original: Stonemaier Games'])
+})
+
+test('a bonus card\'s dialog: an older ruling that a model changed says edited, and a newer one says drafted', async ({ page }) => {
+  const rulings = await PLACES['a bonus card\'s dialog'](page)
+  const said = async (ruling: Locator) => {
+    await mark(ruling).scrollIntoViewIfNeeded()
+    await mark(ruling).click()
+    await expect(box(ruling)).toBeVisible()
+    return [await words(box(ruling).locator('.says')), await words(box(ruling).locator('.origin'))]
+  }
+
+  expect(await said(rulings.nth(0))).toEqual([`${SUMMARY} ${EDITED}`, 'Source: Card update pack.'])
+  expect(await said(rulings.nth(1))).toEqual([`${SUMMARY} ${MODEL}`, 'The original: Stonemaier Games'])
 })
 
 test('the rules question page: a ruling no record shows a model for says only that it is a summary', async ({ page }) => {

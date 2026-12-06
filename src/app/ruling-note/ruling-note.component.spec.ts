@@ -22,6 +22,7 @@ class PlaceComponent {
 
 const LINKED: Ruling = { id: '20210105', text: 'A text.', source: 'https://boardgamegeek.com/thread/2581347/article/36851409' }
 const DRAFTED: Ruling = { ...LINKED, modelDrafted: true }
+const EDITED: Ruling = { ...LINKED, modelEdited: true }
 const FROM_A_BOOK: Ruling = { id: '20201009', text: 'A text.', source: 'Oceania Expansion rulebook' }
 
 describe('RulingNoteComponent', () => {
@@ -75,12 +76,23 @@ describe('RulingNoteComponent', () => {
       expect(text('.title')).toBe('Summary')
       expect(text('.says')).toBe('This text is the site\'s summary of the ruling.')
       expect(box().querySelector('.model')).toBeNull()
+      expect(box().querySelector('.edited')).toBeNull()
     })
 
     it('adds that a language model drafted it for a ruling whose records show that', () => {
       show(DRAFTED)
 
       expect(text('.says')).toBe('This text is the site\'s summary of the ruling. It was drafted with a language model.')
+      expect(box().querySelector('.edited')).toBeNull()
+    })
+
+    // A ruling that stood before the rulings pipeline, with its words changed since: a model did
+    // not draft it, and the note does not say so.
+    it('says that a language model edited it, and not that one drafted it, of a ruling whose records show that', () => {
+      show(EDITED)
+
+      expect(text('.says')).toBe('This text is the site\'s summary of the ruling. It was edited with a language model.')
+      expect(box().querySelector('.model')).toBeNull()
     })
 
     it('links the original where the source is an address, by the name of its site', () => {
@@ -121,6 +133,12 @@ describe('RulingNoteComponent', () => {
       expect(text('.title')).toBe('Zusammenfassung')
       expect(text('.says')).toBe('Zusammengefasst. Mit einem Sprachmodell.')
       expect(text('.origin')).toBe('Das Original: BoardGameGeek')
+    })
+
+    it('reads the sentence about an edit through the translation too', () => {
+      show(EDITED, false, '', { [NOTE_WORDS.edited]: 'Mit einem Sprachmodell bearbeitet.' })
+
+      expect(text('.says')).toBe('This text is the site\'s summary of the ruling. Mit einem Sprachmodell bearbeitet.')
     })
 
     it('reads the word before a document\'s name through the translation too', () => {

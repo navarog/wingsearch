@@ -22,7 +22,7 @@
         "id":"20190724",
         "text":"Only the keywords listed on the card and in the relevant sections of the expansion rulebooks qualify a bird. Substrings that coincide with body-part names do not count when they do not refer to a body part (e.g., the <i>wing<\/i> in <strong applink=\"\/card\/56\">Burrowing Owl<\/strong>).",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/373729773330631\/?comment_id=373775476659394&reply_comment_id=373779623325646",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20200528",
@@ -490,7 +490,7 @@
         "id":"20200405",
         "text":"A bird with a [predator] power qualifies for <strong applink=\"\/card\/1013\">Falconer<\/strong> regardless of the color of that power, despite the specification of brown powers in this bonus card's Appendix entry.",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2153031\/article\/34459426#34459426",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ]
   },
@@ -924,7 +924,7 @@
         "id":"20191203b",
         "text":"The only keywords that qualify a bird to count toward this bonus card are those listed thereon, those in the relevant sections of the expansion rulebooks (excluding <i>honey<\/i>, which the <i>European Expansion<\/i> rulebook listed but which stopped being a keyword when the Oceania Expansion was released), and <i>violet<\/i>, which appears on <strong applink=\"\/card\/440\">Violet Cuckoo<\/strong> and <strong applink=\"\/card\/239\">Violet-Green Swallow<\/strong>. Substrings of bird names that coincide with color names do not count toward this bonus when not referring to colors (e.g., the <i>red<\/i> in <strong applink=\"\/card\/24\">Barred Owl<\/strong>), but see <strong applink=\"\/card\/174\">Northern Bobwhite<\/strong>.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/373729773330631\/?comment_id=373775476659394&reply_comment_id=373779623325646",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20220610",
@@ -1005,7 +1005,7 @@
         "id":"01",
         "text":"The condition is <i>\"Birds that eat [rodent]\"<\/i>, not <i>\"Birds that only eat [rodent]\"<\/i>, and the clarification text is <i>\"Any bird with a [rodent] symbol. The bird may also eat other kinds of food.\"<\/i> (These misprints were corrected in the third printing, and a corrected card is available in the update pack.)",
         "source":"Card update pack.",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20220213",
@@ -1031,8 +1031,7 @@
       {
         "id":"20201011",
         "text":"When scoring this bonus card, birds played sideways can count toward a nest type in both of the columns in which they were played. A [star] nest on a sideways bird can count as different nest types in the two columns in which it was played.",
-        "source":"https:\/\/www.boardgamegeek.com\/thread\/2519302\/article\/36010930#36010930",
-        "modelDrafted":true
+        "source":"https:\/\/www.boardgamegeek.com\/thread\/2519302\/article\/36010930#36010930"
       },
       {
         "id":"20210107",

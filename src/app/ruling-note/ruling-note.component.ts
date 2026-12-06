@@ -20,9 +20,10 @@ let notes = 0
  * site's summary and not the answer itself, and this says so, with the original one press away.
  *
  * A button, and a box that the button shows: on the mouse over it, on the keyboard's focus and on
- * a press. The box holds what the text is, that it was drafted with a language model where the
- * repository's records show that (`Ruling.modelDrafted`), and the source: a link where the source
- * is an address, the document's name where it is one. A place that has more to say about the text
+ * a press. The box holds what the text is, that it was drafted with a language model or edited
+ * with one where the repository's records show one of the two (`Ruling.modelDrafted`,
+ * `Ruling.modelEdited`), and the source: a link where the source is an address, the document's
+ * name where it is one. A place that has more to say about the text
  * (that it is a translation, say) puts a line of its own between the two as content.
  *
  * The box is a `popover`, so the browser draws it over everything else, in the window's own

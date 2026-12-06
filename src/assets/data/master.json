@@ -1361,13 +1361,13 @@
         "id":"20200617",
         "text":"You may take the drawn cards from the deck and\/or from the bird tray, despite this bird's entry in the Appendix.",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2449964\/article\/35131047#35131047",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20201010",
         "text":"You must draw all X+1 cards as instructed, since some of them are allocated to other players.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/649739262396346\/",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20250603",
@@ -1385,7 +1385,7 @@
         "id":"20190311",
         "text":"In a game against the Automa, draw 3 [card] and keep 2; the Automa is not passed a [card], so the third is discarded.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/#comment-31504",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -7268,7 +7268,7 @@
         "id":"02a",
         "text":"When using this bird's power to move it to another habitat, the action cube does not change habitats with it.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20200528",
@@ -8610,7 +8610,7 @@
         "id":"20200405",
         "text":"<strong applink=\"\/card\/48\">Bonelli's Eagle<\/strong> counts toward the <strong applink=\"\/card\/1013\">Falconer<\/strong> bonus card despite the specification of brown powers in that bonus card's Appendix entry.",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2153031\/article\/34459426#34459426",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -9167,7 +9167,7 @@
         "id":"20190203",
         "text":"If this bird already has the maximum number of [egg] on it, you may still use its power to tuck a [card]; you simply cannot lay the [egg].",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2144148\/article\/31158388#31158388",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -10266,7 +10266,7 @@
         "id":"20190203",
         "text":"If this bird already has the maximum number of [egg] on it, you may still use its power to tuck a [card]; you simply cannot lay the [egg].",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2144148\/article\/31158388#31158388",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20201020b",
@@ -12776,13 +12776,13 @@
         "id":"20200405",
         "text":"<strong applink=\"\/card\/78\">Common Buzzard<\/strong> counts toward the <strong applink=\"\/card\/1013\">Falconer<\/strong> bonus card despite the specification of brown powers in that bonus card's entry in the Appendix.",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2153031\/article\/34459426#34459426",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"03b",
         "text":"If <strong applink=\"\/card\/78\">Common Buzzard<\/strong> is played on top of a horizontal bird (e.g., <strong applink=\"\/card\/77\">Common Blackbird<\/strong>), it is also placed horizontally and occupies both columns.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/wingspan-european-expansion\/",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"2020022b",
@@ -13387,7 +13387,7 @@
         "id":"20190203",
         "text":"If this bird already has the maximum number of [egg] on it, you may still use its power to tuck a [card]; you simply cannot lay the [egg].",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2144148\/article\/31158388#31158388",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -16833,7 +16833,7 @@
         "id":"20190203",
         "text":"If this bird already has the maximum number of [egg] on it, you may still use its power to tuck a [card]; you simply cannot lay the [egg].",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2144148\/article\/31158388#31158388",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -17081,7 +17081,7 @@
         "id":"20190309",
         "text":"If you use this bird's power to play another bird with a <i>\"play a second bird\"<\/i> power, you may then use the latter bird's power to play yet another bird. Pay each bird's printed food cost and the [egg] cost at the top of the column it is placed in.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/#comment-31474",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -17244,7 +17244,7 @@
         "id":"20190309",
         "text":"If you use this bird's power to play another bird with a <i>\"play a second bird\"<\/i> power, you may then use the latter bird's power to play yet another bird. Pay each bird's printed food cost and the [egg] cost at the top of the column it is placed in.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/#comment-31474",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -17427,7 +17427,7 @@
         "id":"20200716a",
         "text":"<strong applink=\"\/card\/104\">Eastern Kingbird<\/strong>'s power triggers whenever another player plays a bird in their [forest] on their turn, even without using the <i>\"play a bird\"<\/i> action (e.g. via <strong applink=\"\/card\/128\">Goldcrest<\/strong>'s power), despite this bird's Appendix entry.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/?post_id=592581981445408&comment_id=592771208093152",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20200710",
@@ -17687,7 +17687,7 @@
         "id":"20201010",
         "text":"<strong applink=\"\/card\/284\">Eastern Rosella<\/strong> counts toward the <strong applink=\"\/card\/1023\">Photographer<\/strong> bonus card.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/649739262396346\/",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -18948,13 +18948,13 @@
         "id":"20200405",
         "text":"<strong applink=\"\/card\/111\">Eurasian Hobby<\/strong> counts toward the <strong applink=\"\/card\/1013\">Falconer<\/strong> bonus card despite the specification of brown powers in that bonus card's entry in the Appendix.",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2153031\/article\/34459426#34459426",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"03b",
         "text":"If <strong applink=\"\/card\/111\">Eurasian Hobby<\/strong> is played on top of a horizontal bird (e.g., <strong applink=\"\/card\/77\">Common Blackbird<\/strong>), it is also placed horizontally and occupies both columns.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/wingspan-european-expansion\/",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"2020022b",
@@ -23180,13 +23180,13 @@
         "id":"20210199a",
         "text":"When <strong applink=\"\/card\/131\">Gray Catbird<\/strong> repeats the power of a bird with a <i>\"copy\"<\/i> power (e.g., the <strong applink=\"\/card\/348\">Superb Lyrebird<\/strong>), it repeats the copying power printed on that bird and not any powers that bird copied earlier in the turn.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/714240602612878\/?comment_id=714367625933509&reply_comment_id=715341599169445",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20190127",
         "text":"<strong applink=\"\/card\/131\">Gray Catbird<\/strong> may repeat the brown power of any bird in the habitat, whether it is to the left or right.",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2139859\/article\/31096068#31096068",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20260319",
@@ -23453,7 +23453,7 @@
         "id":"20190309",
         "text":"If you use this bird's power to play another bird with a <i>\"play a second bird\"<\/i> power, you may then use the latter bird's power to play yet another bird. Pay each bird's printed food cost and the [egg] cost at the top of the column it is placed in.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/#comment-31474",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -23964,7 +23964,7 @@
         "id":"20190309",
         "text":"If you use this bird's power to play another bird with a <i>\"play a second bird\"<\/i> power, you may then use the latter bird's power to play yet another bird. Pay each bird's printed food cost and the [egg] cost at the top of the column it is placed in.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/#comment-31474",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -25046,7 +25046,7 @@
         "id":"02d",
         "text":"This bird counts toward the <strong applink=\"\/card\/1007\">Cartographer<\/strong> bonus card: <i>prairie<\/i> is a qualifying keyword. (Early printings of that bonus card did not list it; the omission was corrected in print by December 2019.)",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -26018,7 +26018,7 @@
         "id":"03b",
         "text":"If a bird (e.g., <strong applink=\"\/card\/78\">Common Buzzard<\/strong>) is played on top of <strong applink=\"\/card\/142\">Grey Heron<\/strong>, the top bird is also placed horizontally and occupies both columns.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/wingspan-european-expansion\/",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20220830",
@@ -26452,7 +26452,7 @@
         "id":"20200210",
         "text":"<strong applink=\"\/card\/143\">Greylag Goose<\/strong> counts double toward precisely the end-of-round goals that count birds, not those that count other quantities. While in your hand this card does not count toward end-of-round goals.",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2365136\/article\/34012183#34012183",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20210123",
@@ -27297,7 +27297,7 @@
         "id":"20210199a",
         "text":"<strong applink=\"\/card\/148\">Hooded Merganser<\/strong> cannot copy the power of a bird with a <i>\"copy\"<\/i> power that is not a predator power, even if that bird copied a predator power earlier in the turn.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/714240602612878\/?comment_id=714367625933509&reply_comment_id=715341599169445",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20220307",
@@ -27309,13 +27309,13 @@
         "id":"20190127",
         "text":"<strong applink=\"\/card\/148\">Hooded Merganser<\/strong> activates another bird's brown power, and it may activate a bird's power regardless of whether that bird is to the left or right of it.",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2139859\/article\/31096068#31096068",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20260111",
         "text":"<strong applink=\"\/card\/148\">Hooded Merganser<\/strong>'s power is activated as a brown power, so it can only repeat another brown power \u2013 specifically a [predator] power \u2013 and the repeated bird must be in the same habitat.",
         "source":"https:\/\/europe.stonemaiergames.com\/collections\/wingspan-fan-designed-promo-packs",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -28178,13 +28178,13 @@
         "id":"20190309",
         "text":"If you use <strong applink=\"\/card\/153\">House Wren<\/strong>'s power to play another bird with a <i>\"play a second bird\"<\/i> power, you may then use the latter bird's power to play yet another bird. Pay each bird's printed food cost and the [egg] cost at the top of the column it is placed in.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/#comment-31474",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20190128",
         "text":"The additional bird must be played in the same habitat as <strong applink=\"\/card\/153\">House Wren<\/strong>. Because the power says a <i>\"second\"<\/i> bird, it looks at the first bird, so even though <strong applink=\"\/card\/153\">House Wren<\/strong> itself may be played in either of two habitats, both birds go in the same one.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/#comment-30838",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -30406,7 +30406,7 @@
         "id":"20190406",
         "text":"If you use <strong applink=\"\/card\/159\">Lazuli Bunting<\/strong>'s power to lay 2 [egg], they must be laid on different [bowl]\/[star] birds.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/322004815169794\/?comment_id=322006528502956",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -30653,7 +30653,7 @@
         "id":"02c",
         "text":"This bird counts toward the <strong applink=\"\/card\/1007\">Cartographer<\/strong> bonus card: <i>prairie<\/i> is a qualifying keyword. (Early printings of that bonus card did not list it; the omission was corrected in print by December 2019.)",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -32136,7 +32136,7 @@
         "id":"20201011",
         "text":"When scoring the <strong applink=\"\/card\/1037\">Site Selection Expert<\/strong> bonus card, <strong applink=\"\/card\/165\">Long-Tailed Tit<\/strong>'s [star] nest can count as a different nest type in each of the two columns it occupies.",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2519302\/article\/36010930#36010930",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"03b",
@@ -34162,7 +34162,7 @@
         "id":"20190309",
         "text":"If you use this bird's power to play another bird with a <i>\"play a second bird\"<\/i> power, you may then use the latter bird's power to play yet another bird. Pay each bird's printed food cost and the [egg] cost at the top of the column it is placed in.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/#comment-31474",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -36175,13 +36175,13 @@
         "id":"20210199a",
         "text":"When <strong applink=\"\/card\/180\">Northern Mockingbird<\/strong> repeats the power of a bird with a <i>\"copy\"<\/i> power (e.g., the <strong applink=\"\/card\/348\">Superb Lyrebird<\/strong>), it repeats the copying power printed on that bird and not any powers that bird copied earlier in the turn.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/714240602612878\/?comment_id=714367625933509&reply_comment_id=715341599169445",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20190127",
         "text":"<strong applink=\"\/card\/180\">Northern Mockingbird<\/strong> may repeat the brown power of any bird in the habitat, whether it is to the left or right.",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2139859\/article\/31096068#31096068",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20260319",
@@ -38540,7 +38540,7 @@
         "id":"20190406",
         "text":"If you use <strong applink=\"\/card\/188\">Pileated Woodpecker<\/strong>'s power to lay 2 [egg], they must be laid on different [cavity]\/[star] birds.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/322004815169794\/?comment_id=322006528502956",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -39272,7 +39272,7 @@
         "id":"02c",
         "text":"This bird counts toward the <strong applink=\"\/card\/1007\">Cartographer<\/strong> bonus card: <i>prairie<\/i> is a qualifying keyword. (Early printings of that bonus card did not list it; the omission was corrected in print by December 2019.)",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -41796,7 +41796,7 @@
         "id":"20190309",
         "text":"If you use this bird's power to play another bird with a <i>\"play a second bird\"<\/i> power, you may then use the latter bird's power to play yet another bird. Pay each bird's printed food cost and the [egg] cost at the top of the column it is placed in.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/#comment-31474",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -42684,7 +42684,7 @@
         "id":"20190203",
         "text":"If this bird already has the maximum number of [egg] on it, you may still use its power to tuck a [card]; you simply cannot lay the [egg].",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2144148\/article\/31158388#31158388",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -42768,7 +42768,7 @@
         "id":"20210101",
         "text":"Giving [nectar] to another player with this power does not count as <i>\"spending\"<\/i>, so do not add that nectar to the <i>\"spent nectar\"<\/i> space for its habitat.",
         "source":"https:\/\/discord.com\/channels\/608588053052653580\/693358238439047229\/794607413088485398",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20201206",
@@ -43996,7 +43996,7 @@
         "id":"20190309",
         "text":"If you use this power to play another bird with a <i>\"play a second bird\"<\/i> power, you may then use the latter bird's power to play yet another bird. Pay each bird's printed food cost and the [egg] cost at the top of the column it is placed in.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/#comment-31474",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -45892,7 +45892,7 @@
         "id":"20190309",
         "text":"If you use this bird's power to play another bird with a <i>\"play a second bird\"<\/i> power, you may then use the latter bird's power to play yet another bird. Pay each bird's printed food cost and the [egg] cost at the top of the column it is placed in.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/#comment-31474",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -47353,7 +47353,7 @@
         "id":"20191229",
         "text":"Draw the [card] from the bird tray before it is refilled.",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2336787\/article\/33673995#33673995",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20200405",
@@ -47364,7 +47364,7 @@
         "id":"20191126a",
         "text":"<strong applink=\"\/card\/222\">Snow Bunting<\/strong> counts toward the <strong applink=\"\/card\/1023\">Photographer<\/strong> bonus card, since <i>snowy<\/i> is a qualifying keyword.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/#comment-35706",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -47694,7 +47694,7 @@
         "id":"02a",
         "text":"When using this bird's power to move it to another habitat, the action cube does not change habitats with it.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20191007",
@@ -50784,7 +50784,7 @@
         "id":"20201116b",
         "text":"If you copy the power of a bird that lets it move to another habitat\u2014and <strong applink=\"\/card\/348\">Superb Lyrebird<\/strong> satisfies applicable conditions (e.g., being the rightmost bird in its habitat)\u2014it may move to that habitat, even one in which it cannot be played.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/677258919644380\/?comment_id=677284199641852&reply_comment_id=677287326308206",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20210119a",
@@ -50800,7 +50800,7 @@
         "id":"20210108a",
         "text":"<strong applink=\"\/card\/348\">Superb Lyrebird<\/strong> counts towards the <strong applink=\"\/card\/1016\">Forester<\/strong> bonus card even though it can potentially fly elsewhere.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/708244956545776\/?comment_id=708275409876064",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20210417b",
@@ -52252,7 +52252,7 @@
         "id":"20190309",
         "text":"If you use this power to play another bird with a <i>\"play a second bird\"<\/i> power, you may then use the latter bird's power to play yet another bird. Pay each bird's printed food cost and the [egg] cost at the top of the column it is placed in.",
         "source":"https:\/\/www.stonemaiergames.com\/games\/wingspan\/rules\/#comment-31474",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -52692,19 +52692,19 @@
         "id":"20201116b",
         "text":"If <strong applink=\"\/card\/350\">T\u016b\u012b<\/strong> copies a power that lets a bird move to another habitat\u2014and it satisfies applicable conditions (e.g., being the rightmost bird in its habitat)\u2014it may move to that habitat, even one in which it cannot be played.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/677258919644380\/?comment_id=677284199641852&reply_comment_id=677287326308206",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20210199b",
         "text":"When <strong applink=\"\/card\/350\">T\u016b\u012b<\/strong> copies another bird's power, it retains any effects specified in the copied bird's power text as long as those effects may occur but not beyond the end of the turn. (So, e.g., if it copies the <strong applink=\"\/card\/76\">Coal Tit<\/strong>'s power, it retains the ability to spend [seed] cached on this bird until the end of the turn but no longer, and if copies the <strong applink=\"\/card\/255\">Wood Duck<\/strong>'s power, the copied power still obligates you to discard a card at the end of your turn.)",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/714240602612878\/?comment_id=714367625933509",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20210199a",
         "text":"When a bird (e.g., the <strong applink=\"\/card\/131\">Gray Catbird<\/strong>) repeats <strong applink=\"\/card\/350\">T\u016b\u012b<\/strong>'s power, it repeats the copying power printed here and not any powers this bird repeated earlier in the turn. Since being a predator power is a property of a power, copying a predator power and succeeding counts as a predator success (e.g., enabling a pink power like <strong applink=\"\/card\/32\">Black Vulture<\/strong>'s).",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/714240602612878\/?comment_id=714367625933509&reply_comment_id=715341599169445",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20210108a",
@@ -53513,7 +53513,7 @@
         "id":"20191203c",
         "text":"<i>Violet<\/i> is a qualifying keyword for the <strong applink=\"\/card\/1023\">Photographer<\/strong> bonus card, so <strong applink=\"\/card\/440\">Violet Cuckoo<\/strong> counts toward it.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/453193798717561\/?comment_id=453409608695980",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -53601,7 +53601,7 @@
         "id":"20191203c",
         "text":"<i>Violet<\/i> is a qualifying keyword for the <strong applink=\"\/card\/1023\">Photographer<\/strong> bonus card, though <strong applink=\"\/card\/239\">Violet-Green Swallow<\/strong> also contains <i>green<\/i>, so it counts either way.",
         "source":"https:\/\/www.facebook.com\/groups\/wingspanboardgame\/permalink\/453193798717561\/?comment_id=453409608695980",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -54905,7 +54905,7 @@
         "id":"20191204",
         "text":"If you use <strong applink=\"\/card\/243\">White Wagtail<\/strong>'s power to play another bird with a teal power, you may resolve that power at any point among your other remaining teal powers.",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2324875\/article\/33515239#33515239",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[
@@ -57487,7 +57487,7 @@
         "id":"20200109b",
         "text":"You may not use <strong applink=\"\/card\/258\">Yellow-Billed Cuckoo<\/strong>'s power to lay an [egg] on another player's bird.",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2146296\/article\/33747572#33747572",
-        "modelDrafted":true
+        "modelEdited":true
       },
       {
         "id":"20190921",
@@ -57828,7 +57828,7 @@
         "id":"20190203",
         "text":"If this bird already has the maximum number of [egg] on it, you may still use its power to tuck a [card]; you simply cannot lay the [egg].",
         "source":"https:\/\/www.boardgamegeek.com\/thread\/2144148\/article\/31158388#31158388",
-        "modelDrafted":true
+        "modelEdited":true
       }
     ],
     "additionalRulings":[

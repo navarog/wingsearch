@@ -201,6 +201,10 @@ export interface Ruling {
     // (scripts/rulings/drafted.py has the grounds). The note beside the ruling says so. Absent or
     // false says nothing either way: no record shows who worded that text.
     modelDrafted?: boolean
+    // True where the records show that the ruling stood before the rulings pipeline and that a
+    // language model changed its words since. The note says "edited" then and not "drafted". No
+    // ruling has both.
+    modelEdited?: boolean
 }
 
 /**
