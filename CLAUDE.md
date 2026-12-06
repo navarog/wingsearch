@@ -19,6 +19,7 @@ npm run start:ai-pack  # the same with the AI-made picture pack, which only a lo
 npm run build:ai-pack  # a production build with that pack, into dist/wingsearch-ai-pack; never deployed
 npm run test:ci        # specs in headless Chrome, non-interactive (what CI runs)
 npm run test:data      # node --test checks that need the filesystem (CI runs these too)
+node scripts/bird-side/make.mjs   # writes the bird side's page files and its record from scripts/bird-side (see "The bird side of a bird's page")
 npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence a line (see "Conventions")
@@ -55,7 +56,15 @@ which a compiler-flag default silently broke during the Angular 22 upgrade (see 
 `bird-card-detail.component.spec.ts` and `search.component.spec.ts` cover the Fan Art Pack filter and detail section;
 the two component specs are the first to render or construct a component outside the store,
 and they are why the coverage figure now includes component files.
+The Fan Art Pack filter is hidden behind a flag (see "The Fan Art Pack"),
+and a spec that is about the filter says which way it tries it:
+`tryFanArtFilter(true)` for what the filter does while the site has it,
+`tryFanArtFilter(false)` for the site without it,
+and `tryFanArtFilter()` afterwards,
+which puts the flag's own value back.
+So both states are held whatever the flag says, and no spec changes when the flag does.
 `bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place),
+`src/app/bird-card/card-tiles/card-tiles.component.spec.ts` holds the tiles under that fold and the power in words as their last row,
 `src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data,
 and `src/app/page-plate/page-plate.spec.ts` holds the page's plate to a stand-in pack of two plates (see "A bird's page").
 `src/app/page-plate/plate-frame.spec.ts` holds the frame of that plate:
@@ -84,6 +93,18 @@ Forward and a page shown again ending at the site.
 `src/app/store/ruling-finder.spec.ts` holds the rules question search to its fixture,
 in every language of the site (see "The rules question page"),
 and the two specs in `src/app/ruling-finder/` render that page's template and drive its opening and closing.
+`src/app/bird-side/bird-side.spec.ts` draws the bird side of a page from the three files the site ships (see "The bird side of a bird's page"):
+the parts and their order,
+no text outside a statement,
+a made text or a label,
+the box behind a small "i" (its name,
+"Close" first,
+Escape and a press beside it kept to itself,
+a drag out of the box or into it leaving it open,
+the focus given back,
+a box opened again before the browser has told of its closing),
+a picture's place and when the picture is put in,
+and that the labels follow the language.
 A spec that builds `SearchComponent`,
 `AppEffects` or `ViewAddressService` must provide `ADDRESS_BAR` (`FakeAddressBar` in `src/app/view-address.fake.ts`),
 or it writes to the address of the page the specs run in.
@@ -151,6 +172,14 @@ and American Wigeon's beak,
 which counts both ways),
 each with the text it replaced,
 and looks for the same kinds of slip in all 150 cards of the six packs.
+`test/fan-art-filter.test.mjs` holds the flag that hides the Fan Art Pack filter to being one line and no setting (see "The Fan Art Pack"):
+the file that holds it reads nothing,
+only a Karma spec calls `tryFanArtFilter`,
+each of the filter's four doors asks the flag,
+the switch's template is under the flag's `@if`,
+and the card data's three columns,
+the strings in every language file,
+the switch's analytics event and its icon are still there.
 `test/card-page.test.mjs` holds two things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
 with the fold's line translated in all eleven and the tiles handing over no word of their own,
@@ -213,6 +242,15 @@ where numpy,
 pillow and scipy are installed in the versions the cutter pins,
 `scripts/plates/cut-plate.py --check`,
 which cuts every picture again from its scan and compares the bytes.
+
+`test/bird-side.test.mjs` holds the bird side of a card's page to its record (see "The bird side of a bird's page"):
+it runs `scripts/bird-side/check.mjs` on the repository,
+and then on a list of faults it plants in memory,
+one for each thing the record is there to catch;
+a planted fault that the check does not find fails.
+It also fails when the generator would write another file than the one committed.
+And it holds the room the page keeps for a plate's credit above the part to the room of the plate's narrowest column, to the pixel.
+And it holds the part's inks and its heading face to the ones the page's stylesheet names.
 
 The public build holds nothing of the AI-made picture pack, and these tests keep it so (see "The AI-made pack is for a local build only").
 `test/ai-pack.test.mjs` reads the source:
@@ -348,6 +386,11 @@ and that the button moves nothing in a row.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
+the fold over what the card says at both sizes (closed when the page opens, the power in words as its last row and nowhere else beside the drawn card),
+that with the cookie question unanswered the fold's line takes a press at its middle and just inside each end at 1280,
+1000 and 390px,
+and every link,
+button and fold line of the page a press at its middle,
 the two folds and the row of bonus cards on a phone,
 that nothing moves while the page loads (also at the widths where the card is narrowest and widest, with the symbols, the fonts and the species links held back),
 that a page that is shown stays shown when the visitor's language arrives after it,
@@ -381,7 +424,35 @@ a page whose boxes cannot be had;
 and,
 with the cookie question unanswered,
 that everything under the frame of the widest plate takes a tap at its middle at those three sizes.
+`e2e/bird-side.spec.ts` holds "The bird" as a browser draws it (see "The bird side of a bird's page"):
+every text against the record with every small "i" opened,
+the layout at the widths where it changes and with the reader's text at 20 and 24px,
+the box from the keyboard,
+the presses on a first visit,
+a drag with the mouse out of the box and into it,
+when a picture is asked for,
+which fonts the part alone asks for,
+that analytics is told nothing,
+that with the historical plates chosen nothing under a page's plate moves when the plate's credit arrives,
+that nothing of the part is drawn while its page is held back,
+that nothing drawn is at another place when the part arrives after its page is shown,
+that every text of the part and of its boxes stands out from its ground as the page's own text has to,
+and the page on paper.
 `e2e/readable-text.spec.ts` holds the page's own text to 4.5 to 1 against its ground (see "Grey text, and what switched off looks like").
+`e2e/fan-art-filter.spec.ts` reads the flag of the Fan Art Pack filter and holds the build to the state it says (see "The Fan Art Pack").
+Hidden:
+the open panel has no switch,
+no room for one,
+no Tab stop and no word of it,
+at five widths;
+Reset ends its line at every width up to 460px,
+with the "Bird display" field in the row too;
+a link,
+a card's link,
+Back and Forward and the typed words `fan art` each narrow nothing,
+and the address is put right where it stands;
+and on a first visit the foot of the panel takes its own presses.
+Shown: the switch with its count, the address and the typed phrase.
 Every test also fails on an uncaught error,
 a console error,
 a failed request for the site's own files,
@@ -681,6 +752,7 @@ Things that hold this together:
 [tools/card-pages/build-output.test.mjs](tools/card-pages/build-output.test.mjs) checks the build:
 a page for every card id and no other,
 each naming its card and its own preview picture,
+every bird's page saying its power in words once with the words of its kind (nothing is folded in that file: it is what a crawler and a reader without JavaScript get),
 `rulings.html` named after the route in `router.ts`,
 unique titles and descriptions,
 the sitemap listing exactly those URLs,
@@ -793,6 +865,7 @@ a beak direction,
 the Fan Art Pack — and the words left over.
 It is a vocabulary table and a few patterns for numbers: plain functions, no model, no network, no dependency (17.3 kB minified, 6.8 kB gzipped on its own).
 `searchSentence` in the reducer turns a reading into a result.
+The Fan Art Pack's phrase is one it knows only while the site has that filter (see "The Fan Art Pack"): while the filter is hidden, `fan art` is two words for the text search like any others.
 
 - **It only ever fills a page that was empty.**
   The order in `applySearch` is the text search, then the closest names for the whole query, then the sentence, and each runs only when the one before found nothing.
@@ -1638,12 +1711,13 @@ A bonus card keeps its dialog.
   and so is one begun in the margin beside the sheet and let go on the text.
 - **The sheet is a grid of parts, and an empty part is not rendered, heading and all.**
   `.rail` (the card, and under it the species links),
-  `.head` (the name, native and scientific names, the tiles),
-  `.how` (the power, the appendix entry),
+  `.head` (the name, native and scientific names, the fold over what the card says),
+  `.how` (the appendix entry),
   `app-bonus-strip`,
   `.rulings`,
   `.fan-art`,
-  and the plate.
+  the plate,
+  and for a few birds `app-bird-side` at the end (next section).
   Two columns from 761px (the card's is 380px from 1200px, `clamp(260px, 36%, 330px)` below), one column up to 760px (`PHONE` in the component; the same number is in the four stylesheets).
   A hummingbird card has no numbers, power or appendix entry, so its bonus cards stand beside the card instead.
   Running text is held to `$measure` (540px, about 75 characters a line at the text's size): without a plate the column beside the card is wider than reads well.
@@ -1667,7 +1741,26 @@ A bonus card keeps its dialog.
   and `card-words.spec.ts` checks every bird's food cost against the way the card component writes it.
   The symbols and numbers are sized in `cqw` of the row (`container-type: inline-size`),
   because a tile is a quarter of its row at every width and the widest food cost (five symbols) has to fit a tile 84px wide on a phone.
-  On a phone the tiles are inside a `<details>` under the line "The card in words", closed at first: the card above says the same.
+  The tiles are inside a `<details class="fold">` under the line "The card in words", closed when the page opens, at every width: the card beside or above them says the same.
+- **The power is on the page once beside the drawn card: the last row under that fold.**
+  It used to stand in a box of its own under the tiles (`.how > .power`), so every reader saw it twice, on the card and under it.
+  It is now the last `<li>` of the tiles' list (`.power`, as wide as the four tiles together):
+  the words the card opens its power with (`POWER_TITLES`, rows the sheets have, which say what kind of power it is) and its text from the card data,
+  so the row adds no string and follows the language as the card does.
+  The row is on the tiles' paper for every kind of power: the words say the kind, no colour does.
+  The tiles stood open beside the card from 761px until then, and are under the fold there too, because the page is to say nothing of the card twice.
+  A bird without a power has no such row, and a hummingbird's page has no fold.
+  The fold is one element that stays while the page moves to the next card, so a reader who opened it finds it open on the card a ruling's link leads to.
+  That the drawn card shows the whole power was measured before the box was taken away,
+  on every bird with a power:
+  at 320,
+  390,
+  761 and 1280px in English,
+  at 320 and 390px in the other eleven languages,
+  and with the historical plates chosen;
+  no power reached past its band,
+  and the smallest letters were 10px (Japanese and Portuguese, on a phone 320px wide).
+  `e2e/every-card.spec.ts` holds every bird's row to saying what its drawn card says.
 - **The bar names the card only while the page's heading is out of view.**
   An `IntersectionObserver` rooted in the scroller,
   with the bar's height taken off the top,
@@ -1692,7 +1785,10 @@ A bonus card keeps its dialog.
   the pictures are `assets/cards/birds-plates/<id>.webp` and the credits `assets/data/plates.json`,
   fetched when the first plate is shown (`PlatesService`, which the credits list reads too).
   Without a plate the part is left out and the sheet is two columns (1152px at most).
-  With one the sheet has a third column for it (1376px at most) from 1200px, and below that the plate stands at the end of the page.
+  With one the sheet has a third column for it (1376px at most) from 1200px,
+  and below that the plate stands after everything the card says:
+  at the end of the page,
+  or before the bird side on a page that has one.
   - **The answer comes in two steps, so that nothing moves.**
     At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
     `app-page-plate` holds the picture's place,
@@ -1769,7 +1865,8 @@ A bonus card keeps its dialog.
     and that much paper stays empty under it;
     under a hummingbird's credit without the licence's line it is 59px more than before those plates.
     `e2e/plates.spec.ts` holds the longest credits in every language to those numbers and measures that nothing moves; a translation that makes a credit taller fails there, and the number is then raised.
-    Below 1200px the plate is the last part of the page and no room is held.
+    Below 1200px the plate comes after everything the card says, and on a page that ends there no room is held.
+    A page that goes on with the bird side holds the room of the 270px column there too, at every width (see "The bird side of a bird's page").
   - **The credit under the picture** is the artist,
     the work and the year;
     one line for where the scan is from (`Scan:` with the holder the scan's page names, then the source, or `Source:` alone; the source's name is the link to the scan's page);
@@ -1832,7 +1929,14 @@ A bonus card keeps its dialog.
   and the page gives it back when it is shown,
   if what had it is still in the page and the visitor has not moved it since.
   Not waited for: the bird's picture and the other backgrounds, which take no room, and the plate's picture and the species links, whose places are held.
+  **What is under a closed fold is waited for too.**
+  The tiles and the power in words are in the sheet while their fold is closed, and a browser asks for their symbols all the same, so they are among the `<img>` the page waits for.
+  A reader who opens the fold gets its rows whole.
+  `e2e/card-page.spec.ts` opens the fold at the end of each load of a bird with a power and requires every symbol of the power's row in the frame that first draws it,
+  no request for a symbol or a font after that,
+  and the row in its place some frames later.
   **A part added to the sheet that arrives after the page is shown needs its place held, as the links have theirs.**
+  The bird side is the one part that has none, because it is the last part of the sheet (see "The bird side of a bird's page").
   `e2e/card-page.spec.ts` holds the symbols back for one card,
   the fonts for the next and both for the others,
   and the links for all of them:
@@ -1891,6 +1995,198 @@ A bonus card keeps its dialog.
 - **Analytics hears nothing new.**
   `Bird detail` and `Hummingbird detail` are sent by the tile that was pressed, as they always were; the page, its bar, its two folds and its row of bonus cards send no event.
   `e2e/view-address.spec.ts` holds both with the stand-in: the list of events of one walk is the same on a build from before the page.
+
+### The bird side of a bird's page
+
+A few birds' pages end with "The bird": what old books say about the bird itself, under one small heading, after everything the card says.
+Fun facts beside a picture cut from the book, what it eats, how it is built, where it lives, the name, the sources.
+Three birds have it (Wrybill, Peregrine Falcon, Acorn Woodpecker); every other card's page is as it was and asks for nothing.
+
+- **Every statement has its record, and that is the rule of the part.**
+  A sentence,
+  a number,
+  a word under an icon,
+  a name in a list is tied to the passage of a book it rests on;
+  the passage is proved letter for letter against the scan (`scripts/bird-side/proof/proof.py`, by hand, because the scans are not in the repository);
+  and `record/FACTS.tsv` has a line for every statement and passage.
+  `test/bird-side.test.mjs` fails on a statement without a line,
+  a line without a statement,
+  a changed word,
+  a text that is neither a statement,
+  a made text nor a label,
+  a bar that is not as wide as its number,
+  a picture or icon that is not the recorded file,
+  and an outside file without the address,
+  SHA-256 and time of its fetching.
+  **Never write a sentence about a bird into the template, the page's JSON or a language file**: it goes into `scripts/bird-side/specs/`, with its passage, and through `make.mjs`.
+  [scripts/bird-side/README.md](scripts/bird-side/README.md) has the files, the tools and how a bird is added.
+- **The page's file is generated and complete.**
+  `src/assets/data/bird-side/<genus-species>.json` holds every text of the part in the order of the page,
+  each as one of three things:
+  a statement (`fact`),
+  a text made from the proved data or the lists (`mark`, `key`, `text`: a passage, where it stands, a picture's lines, a ruler's numbers) or a label (`label`).
+  The component decides nothing about a bird: no sentence is put together in TypeScript, and the template writes no word between its tags but punctuation.
+  Every text stands in an element that says what it is (`data-fact`,
+  `data-passage`,
+  `data-source`,
+  `data-credit`,
+  `data-whose`,
+  `data-conv`,
+  `data-numlabel`,
+  `data-looked`,
+  `data-axis`,
+  `data-card`,
+  `data-label`),
+  which is how the tests read the page;
+  `test/bird-side.test.mjs` reads the template too and fails on a word written in it or a text drawn outside a mark.
+  It also fails on a text the template sets by a binding (`[textContent]`, `[innerHTML]`),
+  and on a word a stylesheet of the part writes with `content`:
+  the letter of the "i" and the number of a fun fact are the two a stylesheet may write.
+- **A label is the site's own word and says nothing about a bird.**
+  `scripts/bird-side/labels.txt` is the list, in page order, for a person to read; a label that is not in it fails the test, so a sentence cannot become a label unseen.
+  Each is a row of the `Other` sheet and goes through `words()`, like the rest of the page.
+  `scripts/bird-side/add-labels.py` adds the rows the workbooks lack and makes the language files again;
+  the workbooks are binary and do not merge,
+  so after a merge that brings other rows,
+  take the other side's workbooks and language files and run it once more.
+  The books' words and the plain sentences are English in every language.
+- **Which birds have one is in the bundle; what a bird's says is fetched.**
+  `index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
+  A bird's own file (23 to 37 kB, 7 to 10 kB gzipped) is fetched when its page opens and kept for the session;
+  when it cannot be fetched the page is the page without the part,
+  and the next page opened asks again.
+  Keyed by scientific name, like the species links, because ids are positional.
+- **A picture is asked for when its place comes near, by an observer of the component's own.**
+  The part is at the end of a long page.
+  `loading="lazy"` was tried and asked for the first picture as the page opened on a phone (a browser fetches such a picture some screens ahead).
+  So each picture has a place with the picture's shape (`aspect-ratio` from the recorded size, so nothing moves when it arrives),
+  an `IntersectionObserver` rooted in the page's scroller watches the places,
+  and the `<img>` is put in when one is within 300px.
+  Until then the place itself carries the description (`role="img"`).
+  The address is written in one piece,
+  `assets/bird-side/{{f.figure}}.webp`,
+  for `test/offline-pictures.test.mjs`,
+  which leaves these pictures to the visit:
+  no group the worker fetches by itself holds them.
+- **The small "i" opens one native `<dialog>`, with `showModal()`.**
+  Not a second Material dialog over the page's own: the browser gives the box the top layer, the focus trap, Escape and the return of the focus.
+  Four things about it bite.
+  The browser tells of a closing in a later task, so `onClosed()` leaves a box alone that was opened again meanwhile.
+  Escape's `keydown` is stopped at the box, or Material hears it on the document and closes the whole page.
+  A click on the backdrop lands on the dialog element itself, which is how the box knows a click beside it.
+  Only a press that began there and ended there closes the box (`onBoxPress`, `onBoxRelease`):
+  a browser reports a selection dragged out of the box's text and let go beside the box as a click on the dialog too,
+  as it does on the page of a card.
+  And "Close" stands above the text and outside what scrolls, so the keys that scroll are handed to the text from there.
+  The page is used again for the next bird, so `ngOnChanges` closes a box that belongs to the bird before.
+- **Each "i" has a name of its own and a finger's area.**
+  Its `aria-label` is "Where this is from:" and the first words of its statement, which the generator makes unique on a page, and the box carries the same name.
+  The ring is 24px and its `::after` reaches to 44px;
+  on a phone the lines that end in an "i" stand far enough apart that no two areas overlap (the rules marked so in `bird-side.narrow.scss`),
+  and a link that leaves the site is 44px tall:
+  room above and below its line,
+  so that its words stay on the line of the text before them (a taller box set on the line's middle put them 12px under it).
+  `e2e/bird-side.spec.ts` measures both, also with the reader's text at 20 and 24px on a phone 320px wide, where the stylesheet's `rem` sizes are what lets the part grow with the text.
+- **The stylesheet is five files by subject** (`bird-side.component.scss`, `.parts`, `.ruler`, `.narrow`, `.print`, with the colours in `_ink.scss`),
+  because the build's budget for a component's styles is per file.
+- **Bars are numbers.**
+  A bar's width is its number as a share of the ruler's end, which is the first of the generator's fixed ends that holds every bar; the check recomputes each from the statement beside it.
+  The ruler's numbers are for the eye (`aria-hidden`); the statements beside the bars say the same to a screen reader.
+- **The part is held back with the page, and comes without a place held for it.**
+  A page holds back what its sheet holds until the card's symbols and the page's fonts are here (see "A bird's page"),
+  and the part is a part of the sheet:
+  when its file arrives while the page is held back,
+  it is laid out and not shown,
+  and shown with the rest.
+  Nothing in the part's stylesheets may set `visibility`, or a part of it would be drawn through that.
+  When its file arrives after the page is shown, the part comes in at the end of the sheet.
+  Which of the two a visitor gets is a matter of how fast the file is.
+  A card opened from the list is held back as well,
+  for three frames at the least in the test browser,
+  and with a local server that was time enough for the part's file:
+  in each of 60 openings of the three birds from the list the part was in the page by the frame that showed the page (in 58 some frames before it, in 2 in that very frame),
+  so the part was shown with the page.
+  With the answer to the request for its file held for a second, the part came after the page in each of 30 more, by 4 to 60 frames.
+  Its place is not held, as the species links' is: how tall the part is, is in the file, and it is some thousands of pixels.
+  It is the last part of the sheet, so nothing moves for it: the sheet ends later, and nothing else changes.
+  Below 1200px, with the historical plates chosen, the plate's credit also gets its room at that moment (next point), which is empty paper under the credit's lines.
+  **A part added after the bird side, or the bird side moved up the sheet, would move with its arrival.**
+  The page does not wait for the part's file.
+  `e2e/bird-side.spec.ts` holds both orders on every bird that has the part,
+  with the historical plates chosen and not:
+  with the symbols and the fonts held back,
+  no frame may draw anything of the part while the page is held back;
+  with the part's file held back until the page is shown,
+  every element drawn before is compared with itself after,
+  and only the sheet,
+  and under 1200px the plate with its credit,
+  may be taller.
+- **Its inks are the page's.**
+  `_ink.scss` writes the page's colours and its heading face a second time, because a component's stylesheet cannot read another's.
+  `test/bird-side.test.mjs` holds each to the page's value: when the page's soft brown was made a shade darker, the part kept the old one until the test was there.
+  The faintest text of the part is that brown on the sheet's paper, 5.05 to 1.
+- **Under a plate, the room of the plate's credit is held.**
+  With the historical plates chosen, a bird's plate stands above the part below 1200px, and its credit arrives after the page is drawn (see "A bird's page").
+  It waits for two files, the credits and the plates' boxes, and is drawn in one step once both are here, whichever comes last.
+  The part moved down as far as the credit is tall when it came.
+  So on a sheet that has the part (`.sheet:has(> .bird-side)`) the page holds the credit's room below 1200px as well: the room of the plate's narrowest column, the 270px one, at every width.
+  That is enough for every credit, because below 1200px a credit is nowhere narrower than 288px and the same words in a wider box take no more lines.
+  It does not rest on the height of the plate's frame.
+  The number is that column's own for a bird's page, written a second time at the end of `bird-card-detail.component.scss`.
+  `test/bird-side.test.mjs` fails when they differ, so **a plate import that raises the column's room raises the room there in the same commit**.
+  It is one rule: no hummingbird has the part, and one that had would get the bird's room on its page, which is more than a hummingbird's credit needs.
+  A second rule for that page was there and took the stylesheet over the size at which the build warns about a component's styles.
+  Under a shorter credit the rest of the room is empty paper above the part.
+  While either file is still to come the whole room is empty.
+  When either cannot be fetched the plate's place is given up, as on every page, and the part moves up by the plate's height and the room.
+  `e2e/bird-side.spec.ts` holds the credit back,
+  lets it go and requires every part of the sheet to begin where it began:
+  at the widths of each layout in English,
+  and in every language on a screen 320px wide,
+  where a credit is narrowest.
+- **On paper.**
+  A card's page is a dialog the size of the window with a scroller in it, so a printer gets its first screen; that is still so for a page without the part.
+  Where a page has it,
+  `bird-side.print.scss` lets go of the dialog,
+  the scroller and the pinned list (`html:has(app-bird-side)`),
+  and the page runs over as many sheets as it needs;
+  it also keeps a fact,
+  a picture with its lines and a ruler on one sheet and prints the bars,
+  which are backgrounds.
+  The rules about the page around the part are global ones written from the component's stylesheet (`::ng-deep`),
+  and not in `styles.scss`,
+  on purpose:
+  there they would be in the critical CSS the builder writes into `index.html`,
+  and so into every card's page.
+  The pictures are asked for at `beforeprint`.
+  **Known,
+  and not mended:
+  a picture the reader has not scrolled to can be missing from the first print**,
+  with its place and its lines there:
+  in headless Chromium it does not arrive before the sheet is made,
+  and a second print has it.
+  Not checked with a print dialog, and not in Firefox or Safari.
+- **Analytics hears nothing of it**,
+  and no page of the site asks another host for anything because of it:
+  the links to the scans,
+  to the icon collection and to the licence open in a new tab with `noopener noreferrer`,
+  like a ruling's source.
+- **Four signs are drawn by a font of the device**: `ἕ`, `⅓`, `♀` and `♂`, which the books' passages hold and none of the site's font files has.
+  The rest of the Greek is in Open Sans, which follows Jost in the part's font list.
+  `test/fonts.test.mjs` pins the four (`BIRD_SIDE_NO_GLYPH`) and fails on a fifth.
+- **A sign a face lacks costs a font file.**
+  The part is set in faces the page has already loaded, and a browser that does not find a sign in one face fetches the next face of the list to look for it.
+  The space that ties an "i" to a number stood in the title's face (Cardenio Modern, whose range has no no-break space),
+  and the title's second face,
+  Amatic SC,
+  42 kB,
+  was fetched for that one space on each of the three pages;
+  `.tie` is set in the text's face for that reason.
+  One such file is still fetched:
+  the falcon's page asks for `open-sans-symbols-wdth75-400-italic.woff2` (10.8 kB) because that file's range holds `⅓`,
+  which stands in the lettering of the book's figure,
+  and the file does not hold it.
+  `e2e/bird-side.spec.ts` loads each page with the part's file refused and with it, and fails on a font the part alone asks for that is not pinned there (`FONTS_OF_ITS_OWN`).
 
 ### View in the address
 
@@ -2348,6 +2644,7 @@ the filter panel with its switches off and on,
 the list of expansions with one switched off,
 a bonus card and a bird's page.
 Nothing else is held by it: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
+The bird side of a bird's page is held to the same line by its own spec, `e2e/bird-side.spec.ts`, with every box behind a small "i" opened.
 `e2e/contrast.ts` is the measure: for every text, its colour and each ground under it, at the strength the elements above give them.
 The strength is where the faint text came from.
 A filter that was switched off was `opacity: 0.5` on its words and its picture together, which made the `#666666` of its number a grey no stylesheet names, 2 to 1 on the panel.
@@ -2368,7 +2665,7 @@ So:
   `#666666` when off,
   `$switched-on` when selected,
   2.2 to 1 apart.
-  The spec holds 2 to 1 between off and on in all three places.
+  The spec holds 2 to 1 between off and on in each of the three that the build draws: the Fan Art Pack's switch only while the site has that filter (see "The Fan Art Pack").
 - **The ground is not always the panel's.**
   The panel's header is `#dbdcd8` while the keyboard is on it, which it is after the panel was opened from the keyboard, and an option of a select is `#e4e4e4` while it is the one the keyboard is on.
   `#666666` is 4.17 to 1 on that header, which is why the counts are `#606060`.
@@ -2376,8 +2673,9 @@ So:
   the faces of the cards,
   which follow the printed cards,
   and text on a picture,
-  with two exceptions that the spec measures from the pixels of a screenshot taken with the letters hidden:
-  the power on a bird's page and the cookie question.
+  with one exception that the spec measures from the pixels of a screenshot taken with the letters hidden:
+  the cookie question.
+  The power in words on a bird's page is on no picture: it is the last row under the fold, on the tiles' paper whatever its kind, and is held to the line like any other text.
   The footer's text is not looked at.
   Two places are known to be under 3 to 1 and are left as they are: the site's name over the background, and the white cross that closes a bonus card.
 - **The reader follows a text's ancestors only.**
@@ -2813,6 +3111,7 @@ Two things keep the pictures now, the same two as for the fonts:
   the link-preview pictures,
   the card pages and the card data:
   a visitor keeps the birds their own visits have shown.
+  The pictures and the data of the bird side (`assets/bird-side/`, `assets/data/bird-side/`): three birds have them, and a visitor keeps those of the pages they have read to the end.
   The cookie question's two pictures (112 kB): only a visitor who has not answered sees them.
   And seven symbols that are in the folder and that nothing draws, which are the `!` lines of the group.
 - **What the page has loaded is handed to the worker**:
@@ -2901,6 +3200,64 @@ The Fan Art Pack is a product Stonemaier sells: 255 alternate-art cards, one per
 `wingspan-card-list.xlsx` records it on the regular bird's row (`Fan Art Pack?`, `Fan Art flavor text`, `Fan art beak direction`), so it ships in `master.json` and there is no separate card.
 Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
 
+- **The filter is hidden.**
+  `FAN_ART_FILTER` in [src/app/store/fan-art-filter.ts](src/app/store/fan-art-filter.ts) is `false` since 5 December 2026.
+  The site has no picture of any Fan Art card, so a visitor who pressed the switch to see fan art saw the list get shorter and nothing else.
+  The flag stands in front of the filter's four doors,
+  and each asks it through `fanArtFilter()`:
+  the switch in the panel (`hasFanArtFilter`, an `@if` around it: no row, no room, no Tab stop and no word for a screen reader),
+  the address,
+  the sentence search (the phrase is not in the vocabulary, in English or as a translator wrote the label),
+  and the reducer (a query with `fanArt: true` is not narrowed).
+  **Set it to `true` and the filter is back as it was; nothing else has to change.**
+  It is not a setting: no address, cookie, stored value or typed word changes it, and `test/fan-art-filter.test.mjs` holds the file to reading nothing.
+  - **An address is the one place a visitor can have the filter saved**: a link, a bookmark, a tab the browser restores, an entry of the history.
+    The site stores no query (its cookies are the language, the picture pack, the sets and the cookie answer, and the daily puzzle keeps its results in `localStorage`).
+    `fanart` is still one of `VIEW_PARAMS`,
+    so such an address is read as the same view without the filter (`fromParams`),
+    and the write that follows every navigation puts it right where it stands,
+    without a new entry:
+    `?find=heron&fanart=on` becomes `?find=heron`,
+    on a card's address too,
+    and after Back or Forward to an entry made while the switch was there.
+    The parameter still counts as something the address says, so the filter alone (`?fanart=on`) opens with every set on, as any address that says anything does.
+    `toParams` writes a view that asks for the filter as the view without it.
+  - **`fan art` typed into the search box is two words.**
+    No card has both and no name is close, so the list is empty, as for any such words, and no chip says a filter was understood.
+    In a sentence that has a filter to stand on the words are searched like any others: `wetland fan art` is the five wetland birds with `art` in a name, and `fan` is named as not used.
+  - **Tests follow the flag in two ways.**
+    A Karma spec sets the state it is about with `tryFanArtFilter()`, which nothing but a spec calls.
+    A browser test imports the constant and runs the tests of the state the build has;
+    the tests of the other state are skipped,
+    so the browser tests of the filter shown run only on a build made with the flag set,
+    which CI does not make.
+  - **In the panel** the switch's row goes and nothing takes its place.
+    From 461px the open panel is 42px shorter and Reset stands 42px further up;
+    the nest symbols and the four sliders share the left-hand column's height,
+    so each slider stands 10.5px closer to what is above it.
+    Up to 460px the right-hand column is a row that wraps, and Reset goes up beside the promo packs wherever it fits there.
+    It fits from 379 to 435px, so at 390px, and from 452 to 460px: the panel is 35px shorter, and the packs stand 2.5px lower, in the middle of a line that is now as tall as Reset.
+    It does not fit up to 378px, or from 436 to 451px, where the Expansions list and the packs share one line.
+    There Reset keeps the line it shared with the switch, at its right end, so nothing moves and the switch's place is empty.
+    `margin-left: auto` keeps it at the right end of whichever line it is on, because a lone item of that row stands at the left.
+    Reset stood there at some widths while the switch was drawn:
+    from 454 to 460px,
+    alone under the line of the packs and the switch,
+    and with `images` typed up to 417px,
+    alone under the switch and the "Bird display" field.
+    At those widths it now ends its line like everywhere else, which at 454 to 460px is 307 to 313px further right.
+    The widths were read in the test browser at every pixel from 320 to 470px and follow the fonts;
+    `e2e/fan-art-filter.spec.ts` holds the rule,
+    Reset at the right end of its line up to 460px,
+    and not the widths.
+  - **What the flag does not hide**:
+    the card data's three columns and `fan-art.ts`,
+    the strings and their rows in the language files and the workbooks,
+    the switch's analytics event (`Toggle fan art`) and its icon in the icon font,
+    `displayedStats.fanArtCards`,
+    which nothing shows meanwhile,
+    and the "Fan Art Pack" part of a bird's page (below),
+    which says what the Fan Art card is like and filters nothing.
 - The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest: bonus cards pass, hummingbirds do not.
   Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it.
   `displayedStats.fanArtCards` is the count on its toggle.
@@ -2944,11 +3301,16 @@ which on a 320px screen is 95px:
 there a container query lets the name go on two lines,
 the second in the room of the field's empty hint line,
 so the field's box in the row is as tall as with a short name and nothing beside or under it moves.
+That rule is the field's only beside the Fan Art toggle (`.fan-art-wrapper + .assetPack-wrapper`):
+while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px on every screen,
+with the name on one line.
+Up to 451px it starts the line that Reset ends.
+From 452 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 5px taller than with the toggle drawn.
 `e2e/plates.spec.ts` holds each pack's name,
 in every language that has one,
 to being whole at 1280,
 390 and 320px,
-the Fan Art toggle,
+the Fan Art toggle (while it is drawn),
 Reset and the panel to standing where they stand with "Silhouettes" chosen,
 and the field's box at 320px to being as tall as at 390px,
 where the name has one line.
@@ -3120,7 +3482,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     because the link stands in the middle of the sentence in some languages;
     a translation that has lost one of the two places is not used.
     The library that asks to be cited with a shelf mark (card 692) is named that way: its record has the citation, and the credit prints it in the place of the name.
-  - **On a phone** the plate and its credit are the last part of the page, as wide as the page less its margins (358px on a 390px screen, 288px on a 320px one).
+  - **On a phone** the plate and its credit come after everything the card says (the last part of the page, but for a page with the bird side),
+    as wide as the page less its margins (358px on a 390px screen, 288px on a 320px one).
     `e2e/plates.spec.ts` opens the longest credits in Polish,
     Dutch,
     Japanese and Spanish at 390 and 320px and requires every line inside the credit,
@@ -3553,6 +3916,13 @@ which are committed too:
 the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site");
 and `plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/app/page-plate/plate-frames.json`,
 which is part of the bundle (see "A bird's page").
+`scripts/bird-side/` is of another kind:
+its generator and its check have no dependency and make no request,
+and CI runs both inside `npm run test:data`,
+to hold a part of a few birds' pages to its record (see "The bird side of a bird's page");
+only its proof against the scans and `add-labels.py`,
+which writes the translation workbooks,
+are run by hand.
 
 Source spreadsheets in [scripts/transform/](scripts/transform/),
 transformed by Jupyter notebooks that **write straight into `src/assets/data/`** (there is no `scripts/generated/` step, whatever old docs say):

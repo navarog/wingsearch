@@ -1,4 +1,5 @@
 import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/test'
+import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, searchBox, tiles, birdCount, openFilters } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
 import { watchThePage } from './page-watch'
@@ -515,6 +516,8 @@ test('the field and the list follow a change of language made in the same panel'
 // It is 144px now, which holds the longest name on one line. Where the row cannot give it that (a
 // 320px screen, beside the Fan Art toggle) the name goes on two lines. Either way the field's
 // box in the row is the one a short name has, so nothing beside or below it moves.
+// While the Fan Art Pack filter is hidden (src/app/store/fan-art-filter.ts) its toggle is not in
+// the row: the field then has its 144px on every screen and shares its line with Reset.
 const NAMES_SHOWN_WHOLE = ['en', 'de', 'dk', 'es', 'fr', 'jp', 'nl', 'pl', 'pt', 'uk']
 for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
   test(`the closed field shows each pack's name whole, in every language that has one, at ${width}px`,
@@ -565,10 +568,11 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
           underArrow: lines.some(r => r.right > arrow.left + 0.5),
           outsideField: lines.some(r => r.bottom > own.bottom + 0.5 || r.right > own.right + 0.5),
           pageWider: document.documentElement.scrollWidth - innerWidth,
-          // What must not move: the field's own box, the Fan Art toggle before it and Reset after it.
+          // What must not move: the field's own box, the Fan Art toggle before it (while the site
+          // has that filter) and Reset after it.
           boxes: {
             field: box(wrapper),
-            fanArt: box(document.querySelector('.fan-art-toggle')),
+            fanArt: document.querySelector('.fan-art-toggle') ? box(document.querySelector('.fan-art-toggle')) : null,
             reset: box(document.querySelector('button[aria-label="Reset all filters"]')),
             panel: box(document.querySelector('mat-expansion-panel')),
           },
@@ -596,9 +600,13 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
           `the field with "${name}" (${language}) at ${width}px is not as tall as with one line`).toBeLessThanOrEqual(0.5)
         // On a phone the field shares a line with the Fan Art toggle: beside it, not under it. The
         // line does not break for the wider field. (On a wide screen the toggle is a row further up.)
-        if (width < 600)
-          expect(Math.abs(long.boxes.fanArt[1] + long.boxes.fanArt[3] / 2 - (long.boxes.field[1] + long.boxes.field[3] / 2)),
-            'the Fan Art toggle and the field are not on one line').toBeLessThan(long.boxes.field[3] / 2)
+        // Without the toggle it is Reset that the field shares its line with.
+        expect(!!long.boxes.fanArt, 'the Fan Art toggle is in the panel').toBe(FAN_ART_FILTER)
+        if (width < 600) {
+          const beside = FAN_ART_FILTER ? long.boxes.fanArt : long.boxes.reset
+          expect(Math.abs(beside[1] + beside[3] / 2 - (long.boxes.field[1] + long.boxes.field[3] / 2)),
+            `${FAN_ART_FILTER ? 'the Fan Art toggle' : 'Reset'} and the field are not on one line`).toBeLessThan(long.boxes.field[3] / 2)
+        }
 
         // The same panel with the short name every language has: nothing is anywhere else.
         await packSelect(page).click()
@@ -938,7 +946,9 @@ test('on a phone the page\'s plate is put in when its place comes into view, and
 // arrives after the page is drawn. The plate's place is there from the start, and where the plate
 // has a column of its own (from 1200px) the room of its credit is too: that column is often the
 // tallest of the three, and without the room the bonus cards and the rulings under it moved down
-// when the credit came. Below 1200px the plate is the last part of the page, and nothing is under it.
+// when the credit came. Below 1200px the plate comes after everything the card says. On most pages
+// nothing is under it there and no room is held; a page that goes on with the bird side holds the
+// room of the 270px column there too (e2e/bird-side.spec.ts).
 for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800], [1424, 900], [1920, 1080]]) {
   test(`nothing in a card's page moves when the credit of its plate arrives after the page is drawn, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {

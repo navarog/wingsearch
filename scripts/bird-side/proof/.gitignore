@@ -1,0 +1,4 @@
+# The scans (large, fetched by hand: see ../README.md), the parsed pages made from them, and Python's own files.
+sources/
+.index/
+__pycache__/
