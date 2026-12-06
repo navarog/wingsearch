@@ -1,5 +1,5 @@
 import { Browser, BrowserContext, BrowserContextOptions, Page } from '@playwright/test'
-import { test, expect, ANALYTICS } from './fixtures'
+import { test, expect, ANALYTICS, COUNTER } from './fixtures'
 
 // A stand-in for Google's tag, for the tests of what Analytics is told. The analytics hosts are
 // answered here, by a script that reports the address the way the real tag was measured to (the
@@ -90,6 +90,12 @@ export interface Told {
   referrers: string[]
   /** The hits the stand-in sent, as their parameters. */
   hits: URLSearchParams[]
+  /**
+   * Every request to a host of the counter's. They are refused like any request to another host,
+   * and there must be none: the count without cookies is sent from the published site alone
+   * (count.spec.ts shows the build under that name).
+   */
+  counted: string[]
   /** Uncaught errors in the page. */
   errors: string[]
   page: Page
@@ -104,11 +110,14 @@ export async function visitor(
   browser: Browser, baseURL: string, consent?: 'granted' | 'denied', more: BrowserContextOptions = {},
 ): Promise<Told> {
   const context = await browser.newContext({ ...device(), ...more, baseURL })
-  const told: Told = { attempts: [], referrers: [], hits: [], errors: [], page: null, context }
+  const told: Told = { attempts: [], referrers: [], hits: [], counted: [], errors: [], page: null, context }
   if (consent) await context.addCookies([{ name: 'consent', value: consent, url: baseURL }])
   await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => {
     const url = route.request().url()
-    if (!ANALYTICS.test(url)) return route.abort('blockedbyclient')
+    if (!ANALYTICS.test(url)) {
+      if (COUNTER.test(url)) told.counted.push(url)
+      return route.abort('blockedbyclient')
+    }
     told.attempts.push(url)
     told.referrers.push(route.request().headers().referer || '')
     if (url === TAG) return route.fulfill({ contentType: 'text/javascript', body: STAND_IN })
@@ -126,6 +135,7 @@ export async function visitor(
 /** The end of a visit: nothing went wrong in the page meanwhile. */
 export async function leave(told: Told) {
   expect(told.errors, 'uncaught errors in the page').toEqual([])
+  expect(told.counted, 'requests to the counter from a build that is not the published site').toEqual([])
   await told.context.close()
 }
 

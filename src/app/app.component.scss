@@ -42,6 +42,17 @@ footer {
             text-decoration: unset;
         }
 
+        // What is counted of every visit, above the button that opens the question about the rest.
+        // No wider than the lines above it, so that it does not widen the footer's text. Its lines
+        // are made alike in length: the sentence is a little longer than the width, and broken where
+        // the width ends its last line was the one word "country." (a browser that does not know
+        // `balance` still breaks it there).
+        .counted {
+            display: inline-block;
+            max-width: 38em;
+            text-wrap: balance;
+        }
+
         .cookie-settings {
             padding: 0;
             border: none;

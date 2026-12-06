@@ -1,5 +1,6 @@
 import { Page } from '@playwright/test'
 import { test, expect, searchBox, tiles } from './fixtures'
+import { COUNTS, QUESTION } from './count-lines'
 
 // On a first visit the visit-counting question stands in the search form, and from 850px wide the room
 // under the closed panel is then as tall as the question, with the row of two links (to the rules
@@ -13,27 +14,34 @@ import { test, expect, searchBox, tiles } from './fixtures'
 // the cards jumped up to the panel and came down again over 225ms (at 1280x800, before the links were
 // there, the first card stood at 552px, then at 320, 335, 369, and thirteen frames later at 616).
 //
-// These tests read where the list starts in every frame from the click until it rests. On the site
-// without the row of chips, measured on a build of it in this browser, the first card does not move at
-// all on a wide window: the question and the links under it take what the room and the links in its foot
-// take after the answer (616px at 1280x800, 613.1 at 1024x768, 641.2 at 1920x1080, by either button
-// and by the footer's link). That is with the question 200px tall, as this browser draws the English
-// one; "never above where it was" below rests on the question and the links under it taking no more
-// than the room. A translated question can be taller (the German one is 240px), and the list of such a
-// first visit starts that much lower and goes up by it when the question leaves: 636 to 596px at
-// 1280x800 in German, with and without the row of chips. That step has to be one step too, and the
-// tests on the German site hold it.
+// These tests read where the list starts in every frame from the click until it rests. A question
+// 200px tall and the links under it take exactly what the room and the links in its foot take after
+// the answer, and the English question was that tall until it said what is counted without cookies:
+// the first card then did not move at all on a wide window (616px at 1280x800, 613.1 at 1024x768,
+// 641.2 at 1920x1080, by either button and by the footer's link). With that line the question is
+// taller, in English and in every translation, so the list of a first visit starts that much lower
+// and goes up by it when the question leaves, with and without the row of chips. That step has to be
+// one step, by exactly what the question was taller, with nothing sliding. A translator's words can
+// make the question taller still, and the tests on the German site hold the same there.
+// A build that counts nothing has no such line (count-lines.ts says which this build is): its English
+// question is the 200px again, and the same tests then hold the list to not moving at all.
 // On a phone (390x844), where the question and the two links, one under the other, stand between the
 // panel and the list, the first card goes up in one step, from 421 to 200. The first card starts 20px
 // under the list's top.
 
 const WIDE = [[1280, 800], [1024, 768], [1920, 1080]]
+/** A question this tall, with the links under it, takes exactly what the room takes once it has left. */
+const FITS = 200
 const PHONE = [390, 844]
 /** What the panel keeps under it from 850px wide when it is closed: `--room-below`. */
 const ROOM = 300
 const SIX_CHIPS = 'cheap forest birds with a bowl nest worth at least 5 points under 50cm that don\'t eat fish'
 
-const banner = (page: Page) => page.getByRole('region', { name: 'May we count your visit?' })
+const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
+/** The question in the search form, found by its place and not by its words, which are a translator's to change. */
+const question = (page: Page) => page.locator('app-search app-consent mat-card')
+/** How tall it is. */
+const tallness = (page: Page) => question(page).evaluate(card => Math.round(card.getBoundingClientRect().height * 10) / 10)
 const chips = (page: Page) => page.locator('app-understood .understood-chip')
 
 interface Seen {
@@ -140,8 +148,11 @@ for (const [width, height] of WIDE) {
       const search = typed ? 'six chips under the panel' : 'nothing typed'
 
       for (const answer of ['Accept', 'Decline']) {
-        test(`${answer}, ${search}: the list is at its place in one step and never above where it was`, async ({ page }) => {
+        test(`${answer}, ${search}: the list goes up by what the question was taller than its room, in one step`, async ({ page }) => {
           await firstVisit(page, typed)
+          const tall = await tallness(page)
+          if (COUNTS.visits) expect(tall, 'the question with its line about the count is taller than the room leaves it').toBeGreaterThan(FITS)
+          else expect(tall, 'the question without a line about a count is as tall as the room leaves it').toBe(FITS)
           await watch(page)
           await banner(page).getByRole('button', { name: answer }).click()
           await expect(banner(page)).toHaveCount(0)
@@ -149,7 +160,8 @@ for (const [width, height] of WIDE) {
           const rest = seen.after[seen.after.length - 1]
 
           expect(between(seen), `where the list started on the way from ${seen.before} to ${rest}px`).toEqual([])
-          expect(Math.min(...seen.after), 'the highest the list stood after the answer').toBeGreaterThanOrEqual(seen.before)
+          expect(Math.round((seen.before - rest) * 10) / 10, 'how far up the list went, which is what the question was taller')
+            .toBe(Math.round((tall - FITS) * 10) / 10)
           expect(seen.sliding, 'what slid on the row of chips').toEqual([])
 
           // At rest it is where the panel's room puts it, as on the site without this row, and where a
@@ -161,6 +173,7 @@ for (const [width, height] of WIDE) {
 
       test(`"Cookie settings" before an answer, ${search}: the same, and the answer then moves nothing`, async ({ page }) => {
         await firstVisit(page, typed)
+        const tall = await tallness(page)
         await watch(page)
         await cookieSettings(page)
         await expect(page.locator('app-consent.floating')).toBeVisible()
@@ -169,7 +182,8 @@ for (const [width, height] of WIDE) {
         const rest = seen.after[seen.after.length - 1]
 
         expect(between(seen), `where the list started on the way from ${seen.before} to ${rest}px`).toEqual([])
-        expect(Math.min(...seen.after), 'the highest the list stood after the link was pressed').toBeGreaterThanOrEqual(seen.before)
+        expect(Math.round((seen.before - rest) * 10) / 10, 'how far up the list went, which is what the question was taller')
+          .toBe(Math.round((tall - FITS) * 10) / 10)
         expect(seen.sliding, 'what slid on the row of chips').toEqual([])
         expect(rest, 'the list, under the closed panel and its room').toBe(await underPanel(page) + ROOM)
 
@@ -186,25 +200,21 @@ for (const [width, height] of WIDE) {
   })
 }
 
-test.describe('a first visit on the German site at 1280x800, where the question is taller: it leaves the search form', () => {
+test.describe('a first visit on the German site at 1280x800, where the question is a translator\'s: it leaves the search form', () => {
   test.use({ viewport: { width: 1280, height: 800 } })
   test.skip(({ isMobile }) => isMobile, 'a wide window, in the desktop project')
-
-  // Found by its place and not by its words, which are a translator's to change.
-  const question = (page: Page) => page.locator('app-search app-consent mat-card')
-  /** What the English question measures, which with the links under it is exactly what the room takes. */
-  const FITS = 200
 
   /** A first visit to the German site, once the question is the German one. Hands back how tall it is. */
   async function germanFirstVisit(page: Page) {
     await page.goto('./?lang=de')
     await expect(tiles(page)).toHaveCount(18)
     await page.evaluate(() => document.fonts.ready)
-    const tall = () => question(page).evaluate(card => Math.round(card.getBoundingClientRect().height * 10) / 10)
-    await expect.poll(tall, 'the German question is taller than the English one, which is what these tests are about')
+    // The German words have arrived when the heading is no longer the English one.
+    await expect(question(page).locator('#consent-heading')).not.toHaveText(QUESTION)
+    await expect.poll(() => tallness(page), 'the German question is taller than its room leaves it, which is what these tests are about')
       .toBeGreaterThan(FITS)
     await shows(page, '')
-    return tall()
+    return tallness(page)
   }
 
   /** One step, by exactly what the question was taller than the room leaves it, and nothing sliding. */

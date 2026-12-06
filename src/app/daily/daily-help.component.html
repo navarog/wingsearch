@@ -8,6 +8,9 @@
     <p class="more">{{ w(words.helpDay) }}</p>
     <p class="more">{{ w(words.helpTwins) }}</p>
     <p class="more kept">{{ w(kept() ? words.keptHere : words.notKept) }}</p>
+    @if (countsGames) {
+      <p class="more counted counted-all">{{ w(words.countedAll) }}</p>
+    }
     <p class="more counted">{{ w(words.counted) }}</p>
   </div>
   <div class="actions">

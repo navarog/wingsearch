@@ -1,5 +1,6 @@
 import { Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, openFilters } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // Under the search panel stand the chips of a search read as a sentence, on a first visit the
 // visit-counting question, and the row of two links: to the rules question page and to the daily
@@ -38,7 +39,7 @@ const SENTENCES = [NOTHING, ONE, SIX, NOT_USED, SIXTEEN]
 /** The sentences whose row fits the room under the closed panel, and which list cards. */
 const FIT = [ONE, SIX, NOT_USED]
 
-const banner = (page: Page) => page.getByRole('region', { name: 'May we count your visit?' })
+const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
 const chips = (page: Page) => page.locator('app-understood .understood-chip')
 const notes = (page: Page) => page.locator('app-understood .understood-note')
 
