@@ -33,7 +33,9 @@
          this id). On a phone the card above carries the name, so the heading is for screen readers
          only there. Under it, what the card says: its numbers and, last, its power in words. The
          card itself shows all of that, so it is under one line, closed when the page opens, at
-         every width, and the page says nothing of the card twice. -->
+         every width, and the page says nothing of the card twice. Under that line, in sight, the
+         one thing the drawn card does not show: the beak of the bird's Fan Art Pack card, where it
+         faces another way. -->
     <div class="head">
       <h1 id="bird-dialog-title" class="name" [class.visually-hidden]="phone">{{data.card['Common name']}}</h1>
       @if (data.card['Native name']) {
@@ -45,6 +47,7 @@
           <summary>{{words('The card in words')}}</summary>
           <app-card-tiles [card]="data.card"></app-card-tiles>
         </details>
+        <app-pack-beak [card]="data.card"></app-pack-beak>
       }
     </div>
 
@@ -91,8 +94,8 @@
     }
 
     <!-- Fan art: on every card's page, and the same whatever "Bird display" is set to. It holds the
-         pictures the site has of the bird, what the Fan Art Pack adds to the card, and the way to
-         send a picture. -->
+         pictures the site has of the bird, or the sentence that it has none, and the way to send a
+         picture. -->
     <app-fan-art class="fan-art-part" [card]="data.card"></app-fan-art>
 
     <!-- The plate, where the site has one for this card: beside the name on a wide screen, after
