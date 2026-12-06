@@ -180,7 +180,7 @@ a card's page or the card data (see "What the service worker keeps for a visit w
 `test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
-`test/data-corrections.test.mjs` holds the points of the bonus cards to their printed cards, and says in its comments where each line was read.
+`test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card, and says in its comments where each line was read.
 Photographer pays 6 points for 6+ birds:
 the data said 7 from 2020 to December 2026,
 a number that no printed card that was read shows,

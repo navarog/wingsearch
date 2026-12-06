@@ -18,6 +18,17 @@ const rulingsTsv = readFileSync(new URL('../scripts/rulings/rulings.tsv', import
 // The comments of the publisher's pages that the rulings were read from, as they were fetched.
 const comments = JSON.parse(readFileSync(new URL('../scripts/rulings/stonemaier-comments.json', import.meta.url), 'utf8')).comments
 
+// An answer of the publisher among the kept comments, by the number of its comment, with the
+// player's comment it answers.
+const exchange = id => {
+  const answer = comments[id]
+  assert.ok(answer, `comment ${id} is not among the kept comments`)
+  assert.equal(answer.author, 'Jamey Stegmaier', `comment ${id} is not the publisher's`)
+  const question = comments[answer.parent]
+  assert.ok(question, `comment ${id} answers comment ${answer.parent}, which is not among the kept comments`)
+  return { answer: answer.text, question: question.text }
+}
+
 // "4 to 5 birds: 3[point]; 6+ birds: 6[point]" -> [{ from: 4, to: 5, points: 3 }, { from: 6, to: Infinity, points: 6 }]
 // Returns null for scoring that is not in bands ("2[point] per bird", "1[point] each").
 const bands = vp => {
@@ -64,7 +75,8 @@ for (const [name, vp] of Object.entries(UPDATE_PACK)) {
 // The publisher has said the number as well. Ruling 20220610 under the card rests on an answer
 // of 10 June 2022 on the publisher's rules page, to a player who asked about "the photographer
 // bonus card that gives you 6 points for 6+ birds". The answer is in the comments this
-// repository keeps, and the test below reads it there.
+// repository keeps, and the test below reads it there, by the number of its comment: the
+// rulings are curated, and the points do not hang on which ruling cites the answer.
 // Danish, Spanish, French and Dutch say 3 and 6 with the English counts of birds, and Portuguese
 // was corrected with the English row. Polish counts other birds (5 to 6, 7+) and pays 3 and 6.
 // German and Lithuanian say 4 and 7; neither was checked against a printed card, so they are
@@ -76,40 +88,51 @@ test('Photographer pays 6 points for 6+ birds, as its printed cards and the publ
     'Photographer is back at 7 points for 6+ birds, which no printed card that was read shows')
   assert.equal(card.VP, '4 to 5 birds: 3[point]; 6+ birds: 6[point]')
 
-  const ruling = card.rulings.find(r => r.id === '20220610')
-  assert.ok(ruling, 'ruling 20220610 is no longer under Photographer')
-  const answer = comments[/#comment-(\d+)$/.exec(ruling.source)?.[1]]
-  assert.ok(answer, `the comment that ruling 20220610 cites, ${ruling.source}, is not among the kept comments`)
-  assert.equal(answer.author, 'Jamey Stegmaier')
-  assert.match(answer.text, /6 or more birds that meet this requirement, gain a total of 6 points/)
-  assert.match(comments[answer.parent].text, /photographer bonus card that gives you 6 points for 6\+ birds/)
+  const { answer, question } = exchange(53061)
+  assert.match(answer, /6 or more birds that meet this requirement, gain a total of 6 points/)
+  assert.match(question, /photographer bonus card that gives you 6 points for 6\+ birds/)
 })
 
 // Anatomist has two printings with different points, and the data has one row for the card.
 // The row keeps what the base game's card prints: 7 points for 4+ birds, which is also what
-// page 2 of the Update Pack prints. The Asia expansion printed the card again, and two players
-// wrote on the publisher's page of the expansion that its card pays 6 for 4+ birds. The
-// publisher answered the first, on 11 December 2022, "7 points is how the card was printed, so
-// that is the value now", and the second, on 10 January 2023, "It was unintentional, so you
-// could play with either, but we're officially saying the most recent card is the real card."
-// Both exchanges are in the kept comments. No printed card of the Asia expansion was read for
-// this card. So the row stays at 7, and the row's note and ruling 20230110 under the card name
-// the 6 of the Asia printing. The note is the English one: a language that has a note of its
-// own for the card (German, Lithuanian, Polish, Portuguese, Ukrainian) shows that note, and the
-// ruling in English under it. Lithuanian says 6 (TRANSLATION_EXCEPTIONS below).
+// page 2 of the Update Pack prints. The Asia expansion printed the card again, and three
+// players wrote to the publisher that its card pays 6 for 4+ birds. The publisher answered
+// each, and the three exchanges are in the kept comments:
+// - 11 December 2022, on its page of the expansion: "7 points is how the card was printed, so
+//   that is the value now."
+// - 28 December 2022, on its rules page: "It's something we didn't intend, but it happened, and
+//   we're saying that's the official version of the card now."
+// - 10 January 2023, on its page of the expansion: "It was unintentional, so you could play
+//   with either, but we're officially saying the most recent card is the real card."
+// So the first answer says 7, and the two later ones call the Asia printing the official card.
+// No printed card of the Asia expansion was read for this card. The row stays at 7, the number
+// of the printing that was read, and the row's note and ruling 20230110 under the card name the
+// 6 of the Asia printing. The note is the English one: a language that has a note of its own
+// for the card (German, Lithuanian, Polish, Portuguese, Ukrainian) shows that note, and the
+// ruling in English under it, so in those five the ruling is the one place on the card's page
+// that says what the Asia printing pays. That is why this test, unlike Photographer's, holds a
+// ruling by its id: a curation of the rulings that merges or rewords 20230110 fails here until
+// the ruling that then says it is named. Lithuanian says 6 (TRANSLATION_EXCEPTIONS below).
 test('Anatomist keeps the points of the base game\'s card, and says what the Asia printing pays', () => {
   const card = byId[1000]
   assert.equal(card?.['Bonus card'], 'Anatomist')
   assert.equal(card.VP, '2 to 3 birds: 3[point]; 4+ birds: 7[point]')
   assert.match(card.Note, /The Asia expansion's printing of this card gives 6 points for 4\+ birds\./)
 
+  const first = exchange(57453)
+  assert.match(first.question, /Why is the 4\+ bird points 6 instead of 7 for the Anatomist in the Asia expansion version\?/)
+  assert.match(first.answer, /7 points is how the card was printed, so that is the value now/)
+  const second = exchange(57714)
+  assert.match(second.question, /The Asia Expansion version of the Anatomist card went from 7 points down to to 6 points/)
+  assert.match(second.answer, /we're saying that's the official version of the card now/)
+  const third = exchange(58045)
+  assert.match(third.question, /for 4\+ birds, the point value on the Asia replacement card is worth 6 points/)
+  assert.match(third.answer, /we're officially saying the most recent card is the real card/)
+
   const ruling = card.rulings.find(r => r.id === '20230110')
-  assert.ok(ruling, 'ruling 20230110 is no longer under Anatomist')
+  assert.ok(ruling,
+    'ruling 20230110 is no longer under Anatomist: name the ruling under the card that now says what the Asia printing pays')
   assert.match(ruling.text, /reprinted in the Asia expansion with 6 points instead of 7 for 4\+ birds/)
-  const answer = comments[/#comment-(\d+)$/.exec(ruling.source)?.[1]]
-  assert.ok(answer, `the comment that ruling 20230110 cites, ${ruling.source}, is not among the kept comments`)
-  assert.match(answer.text, /we're officially saying the most recent card is the real card/)
-  assert.match(comments[answer.parent].text, /for 4\+ birds, the point value on the Asia replacement card is worth 6 points/)
 })
 
 // A count of birds must fall in one band only, and a higher band must be worth more.
@@ -150,7 +173,7 @@ const TRANSLATION_EXCEPTIONS = {
   'lt 1017': 'Historian: 3 points per bird, English 2',
   'pl 1007': 'Cartographer: 8 points for 4+ birds, English 7',
   'pt 1016': 'Forester: 5 points for 5 birds, English 8',
-  // The two cards the Asia expansion printed again (see their tests above).
+  // Two of the three cards the Asia expansion printed again (see their tests above); the third is Cartographer.
   'de 1023': 'Photographer: 4 and 7 points, English 3 and 6',
   'lt 1023': 'Photographer: 4 and 7 points, English 3 and 6',
   'lt 1000': 'Anatomist: 6 points for 4+ birds, English 7; 6 is what the Asia printing pays',
