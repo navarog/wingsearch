@@ -1,0 +1,779 @@
+{
+ "bird": "Gallus gallus",
+ "slug": "red-junglefowl",
+ "name": "Red Junglefowl",
+ "sources": {
+  "wikipedia": "Red_junglefowl",
+  "wikidata": "Q184774"
+ },
+ "cite_every_page": true,
+ "why": [
+  "The lead is the chicken: this is the wild bird that chickens mainly come from, and Wikipedia gives two datings of the taming that do not agree, so both stand on one ruler.",
+  "The book is a manual of Philippine birds of 1909: it gives one measured male, a hen, the nest, the eggs and local names. Its map shows the Philippines alone, so the range is where a sentence of Wikipedia’s changes the map most."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Where chickens come from",
+   "tiles": [
+    {
+     "line": {
+      "id": "orig1",
+      "say": "This wild bird is the main ancestor of the chicken, in all its many breeds.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "orig1b",
+      "say": "Three other junglefowl, the grey, the Sri Lankan and the green, gave smaller shares.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Tamed, by molecular evidence",
+        "stat": {
+         "id": "tame-a",
+         "fig": "8,000",
+         "unit": "years",
+         "as": "about 8,000 years",
+         "on": [
+          "wp:Timeline_of_domestication/p2/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Tamed, by a 2020 study of 863 chickens",
+        "stat": {
+         "id": "tame-b",
+         "fig": "9,500",
+         "unit": "years",
+         "as": "around 9500 years",
+         "on": [
+          "wp:Timeline_of_domestication/p3/s1"
+         ],
+         "q": "about"
+        },
+        "other": true
+       }
+      ],
+      "note": "Years before today. The two datings do not agree; Wikipedia gives both, and so does this page."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its DNA shared with the chicken, by one study",
+       "stat": {
+        "id": "dna",
+        "fig": "71–79",
+        "unit": "%",
+        "as": "71–79%",
+        "on": [
+         "wp:Hybridisation/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "orig2",
+      "say": "For meat and eggs, for their colourful feathers and for company, people all over the world now raise the tame form in tens of billions.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A rooster weighs",
+       "stat": {
+        "id": "w-m",
+        "fig": "1.5",
+        "unit": "kg",
+        "as": "around 1.5 kilograms",
+        "on": [
+         "wp:Description/p1/s4"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "w-m-wd",
+         "wd": "P2067:1"
+        }
+       }
+      },
+      {
+       "kicker": "A hen weighs",
+       "stat": {
+        "id": "w-f",
+        "fig": "1",
+        "unit": "kg",
+        "as": "around 1 kilogram",
+        "on": [
+         "wp:Description/p1/s4"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "w-f-wd",
+         "wd": "P2067:2"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its full length",
+       "stat": {
+        "id": "len",
+        "fig": "70",
+        "unit": "cm",
+        "as": "as long as 70 centimetres",
+        "on": [
+         "wp:Description/p2/s5"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "The long tail feathers",
+       "stat": {
+        "id": "tail",
+        "fig": "28",
+        "unit": "cm",
+        "as": "up to 28 centimetres",
+        "on": [
+         "wp:Description/p2/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The longest, in Wikipedia’s article"
+       },
+       {
+        "label": "One male in a 1909 book",
+        "stat": {
+         "id": "mlen",
+         "number": "mlen"
+        }
+       },
+       {
+        "label": "A hen in the same book",
+        "stat": {
+         "id": "flen",
+         "number": "flen"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The rooster is far brighter than the hen, whose drab colours suit hiding better.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In direct light the 14 feathers of the tail shimmer green, purple and blue.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It likes ground that has been disturbed, and edges, whether nature or people made them.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It is often found near villages, and where forest grows back after slash-and-burn farming.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1909 book of Philippine birds: it delights in low growth tangled with bamboo and rattan, above all near farmed fields, and generally keeps out of true forest unless clearings are near.",
+      "on": [
+       "haunt"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It drinks surface water where there is some, but can do without.",
+      "on": [
+       "wp:Habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/plant-seed",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A sprouting seed stands for “seeds”, cherries for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Grown birds eat more plant food than animal food.",
+      "on": [
+       "wp:Diet/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "They typically pick fallen fruits and seeds off the ground; now and then they perch in a tree and eat fruit that hangs there.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "They also catch a wide range of animals: arthropods, other animals without backbones, and some with, such as small lizards.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Chicks eat mostly insects, grown ones and larvae, and earthworms; plants only now and then.",
+      "on": [
+       "wp:Diet/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wd": "P7725"
+       }
+      },
+      {
+       "kicker": "Days an egg takes to develop",
+       "stat": {
+        "id": "incub",
+        "fig": "21",
+        "unit": "days",
+        "as": "21 days",
+        "on": [
+         "wp:Reproduction/p2/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "In the laying period a hen lays one egg every day.",
+      "on": [
+       "wp:Reproduction/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1909 book: the eggs are light creamy buff, and much smaller than the eggs of tame kinds.",
+      "on": [
+       "eggs",
+       "eggcolor"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The usual nest, says a 1909 book, is a slight hollow dug in the earth, in the shelter of bushes or grass.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Only the hens look after the eggs and the chicks.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "The young fledge when roughly 4 to 5 weeks old. When they reach 12 weeks, the mother drives them out of her group.",
+      "on": [
+       "wp:Reproduction/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males crow to say they are there: the call everyone knows as “cock-a-doodle-doo”.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "His crow is shorter than a farm rooster’s and breaks off sharply at the end.",
+      "on": [
+       "wp:Behaviour/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It takes dust baths regularly; they keep the oil in its feathers in balance.",
+      "on": [
+       "wp:Behaviour/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It hardly flies except to get up to its roost at sunset, in a tree or some other high and fairly safe place, and to escape sudden danger by day.",
+      "on": [
+       "wp:Behaviour/p6/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "It typically lives in flocks. A flock has several females and one male, or a few.",
+      "on": [
+       "wp:Behaviour/p7/s5"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "It is shyer of people than the tame chicken is.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "PHL",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "phil",
+       "from": "throughout the Philippines",
+       "to": "throughout the Philippines"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "Malay and Indian Peninsulas",
+       "to": "Malay and Indian Peninsulas"
+      },
+      "why": "two peninsulas; the map’s set has no area of either name (it has the countries Malaysia and India, which are not the peninsulas)"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "Indo-Malayan Islands",
+       "to": "Indo-Malayan Islands"
+      },
+      "why": "a group of islands; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "Indo-Chinese countries",
+       "to": "Indo-Chinese countries"
+      },
+      "why": "the book does not name the countries; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The Philippines are filled for the book, which says the bird is found throughout them. The other regions the book names are not drawn for it; “About this map” lists them.",
+    "on": [
+     "phil",
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "PAK",
+      "IND",
+      "NPL",
+      "BTN",
+      "BGD"
+     ],
+     "kind": "lives",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Range/p1/s1",
+      "from": "Pakistan, India, Nepal, Bhutan, and Bangladesh"
+     }
+    },
+    {
+     "area": [
+      "MMR",
+      "THA",
+      "KHM",
+      "LAO",
+      "VNM"
+     ],
+     "kind": "lives",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Range/p1/s1",
+      "from": "Myanmar, Thailand, Cambodia, Laos, and Vietnam"
+     }
+    },
+    {
+     "area": [
+      "MYS",
+      "SGP",
+      "IDN",
+      "TLS"
+     ],
+     "kind": "lives",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Range/p1/s1",
+      "from": "Malaysia, Singapore, the Philippines, Indonesia, and Timor-Leste"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The Philippines are filled from a 1909 book of Philippine birds. Fourteen more countries are filled for one sentence of Wikipedia’s, which names the lands of the native range; each is filled whole. Southern China, which it names too, is not drawn; nor are the lands where people have released the bird.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native from Pakistan and India eastwards, by way of southern China, to Vietnam. In the south-east its range takes in Malaysia, Indonesia, Timor-Leste and the Philippines.",
+      "on": [
+       "wp:Range/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People have brought it to other lands too: Hawaii, Fiji, Jamaica and Australia among them.",
+      "on": [
+       "wp:Range/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In Singapore it is considered near threatened.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wild birds of the pure kind are thought to be under threat at forest edges, where free-roaming tame chickens are common and the two interbreed.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In certain regions the loss of forest to felling and to growing towns has added to declines.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Local populations are also threatened by the pet trade and by hunting for food, above all where the law does not protect the bird.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In its home range the wild bird still matters as a source of eggs and meat.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When roosters crow, the one of highest rank always goes first. The rest follow, from the next in rank downwards.",
+      "on": [
+       "wp:Behaviour/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "One bird’s crop held about 1,000 termites.",
+      "on": [
+       "wp:Diet/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Around 5,000 years ago, early Austronesian peoples began to sail out to Oceania’s islands. Junglefowl, pigs and dogs were the three main animals they carried.",
+      "on": [
+       "wp:Timeline_of_domestication/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Descendants of those birds live all over Micronesia, Melanesia and Polynesia today.",
+      "on": [
+       "wp:Timeline_of_domestication/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described it in 1758, as Phasianus gallus. In Latin, gallus means a cockerel of the farmyard.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s4",
+       "syn1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Another name is Indian red junglefowl. It used to be called the bankiva, too.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1909 book gives two names from the Philippines: La-bú-yu in Lubang and Manila, and generally; ma-noc' i-has' in Bohol.",
+      "on": [
+       "names"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p2/s2",
+   "why": "the IUCN classes it as least concern: the same as Wikidata’s; no year"
+  },
+  {
+   "on": "wp:Conservation_status/p2/s1",
+   "why": "another status, of one country: “near threatened in Singapore”; shown in the status tile (status-wp)"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A male that finds food before a female puts on a show: he calls, bobs his head, and picks the morsel up and drops it again and again, until she takes it.",
+   "on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s4"
+   ],
+   "why": "a good fun fact; three are on the page and Behaviour is full"
+  },
+  {
+   "say": "In one free-ranging flock in San […], females chose a lower-ranking male about 40% of […].",
+   "on": [
+    "wp:Reproduction/p3/s1"
+   ],
+   "why": "one feral flock, far from the bird’s home"
+  },
+  {
+   "say": "Zoos and parks sometimes keep the wild form to hold down pests.",
+   "on": [
+    "wp:lead/p3/s2"
+   ],
+   "why": "about its use, not about the bird"
+  },
+  {
+   "say": "The male’s voice is high, and sounds very much like a young tame cock’s.",
+   "on": [
+    "voice"
+   ],
+   "why": "the first layout’s fun fact; Wikipedia’s line on the crow says more"
+  },
+  {
+   "say": "The grown male has a crimson, fleshy comb and a crimson wattle on each side of his throat.",
+   "on": [
+    "comb"
+   ],
+   "why": "the first layout’s fun fact; left out to keep “Size and look” to four tiles"
+  },
+  {
+   "say": "The 1909 book says the length varies greatly with how far the middle tail feathers have grown.",
+   "on": [
+    "varies"
+   ],
+   "why": "true of the measured male; no tile had room for it"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan of the wild bird.",
+   "looked": "Wikipedia, “Red junglefowl”, the revision of 18 November 2026: no sentence gives one. McGregor, 1909, pp. 14–16: the length of one wing only (“wing, flat on rule, 235”). Wikidata, item Q184774, as it stood on 23 November 2026: one wingspan, 704, whose unit the item page does not put in words; its reference names a report, “Determination of body density for twelve bird species”, and nothing read says whether wild birds or farm fowls were measured. So this page does not show it."
+  }
+ ],
+ "doubts": [
+  "The clutch: no sentence of Wikipedia’s gives one, and the book gives none. Wikidata has “litter size: 6” with a reference of its own (a paper on clutch sizes); the page shows it under “Eggs in a clutch”. The checker wants that figure to be Wikipedia’s (kind “fig”): a request is written.",
+  "Weights: Wikipedia says around 1.5 kg for males and around 1 kg for females; Wikidata 844 gram and 500 gram, citing a paper. They differ widely, so Wikidata’s stand right under Wikipedia’s, each named.",
+  "Days on the eggs: Wikipedia says “Eggs take 21 […]”; Wikidata’s 19 days cites the Handbook of the Birds of the World and is not shown.",
+  "When the bird was tamed: about 8,000 years ago (molecular evidence), around 9,500 years ago (a 2020 study), around 7,400 BP (a site in China, since disputed). The first two stand on one ruler; the third is left out because its own article calls it disputed.",
+  "Wingspan: Wikidata’s 704 has a reference but no word for its unit on the item page, and the first layout held it back because nothing read says whether wild or farm birds were measured. Not shown; said under “Looked for, and not found”.",
+  "The map (the book’s) fills the Philippines alone. S1: fourteen countries are added as “lives” from Wikipedia’s one sentence on the native range (wp:Range/p1/s1): Pakistan, India, Nepal, Bhutan, Bangladesh, Myanmar, Thailand, Cambodia, Laos, Vietnam, Malaysia, Singapore, Indonesia, Timor-Leste. “Southern China” names a part of a country and is not drawn; the lands of introduction (wp:Range/p2/s1) are not drawn. That is many areas for one map; fewer would be an arbitrary choice among the countries of one list.",
+  "S3: the article says “least concern” (the same as Wikidata, no year) and “near threatened in Singapore” (one country’s status): the second is added to the status tile as Wikipedia’s.",
+  "The paragraph on crowing order speaks of “chickens” in its first sentence and of “the top-ranking rooster” in the second, inside the article’s section on the red junglefowl’s behaviour; the fun fact rests on the second sentence.",
+  "The local names (“La-bú-yu”, “ma-noc' i-has'”) are given letter by letter as the book prints them."
+ ]
+}

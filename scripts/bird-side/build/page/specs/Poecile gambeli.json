@@ -1,0 +1,292 @@
+{
+ "bird": "Poecile gambeli",
+ "slug": "mountain-chickadee",
+ "sheet": "page-long.css",
+ "name": "Mountain Chickadee",
+ "works": [
+  "coues1903"
+ ],
+ "cite_every_page": true,
+ "intro": {
+  "id": "intro",
+  "say": "The book also calls it Gambel’s Chickadee. Some of what follows the book says of the whole family of titmice and chickadees. The small “i” beside each fact says which.",
+  "on": [
+   "H:s",
+   "H:fam"
+  ]
+ },
+ "hero": {
+  "figure": "coues-fig132",
+  "alt": "An old drawing of a small bird clinging to an upright twig, its body hanging below its feet. It has a dark cap with a white stripe over the eye, a pale cheek and a dark throat.",
+  "caption": {
+   "id": "cap1",
+   "quote": "cap132"
+  },
+  "credit": "From Coues, 1903, vol. 1, p. 271. Signed in the picture: Louis A. Fuertes."
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "It has a clear white stripe over each eye, in its black cap. The two stripes usually meet across the forehead.",
+    "on": [
+     "stripe"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "Titmice and chickadees are musical in their own way, lively and restless, take very little notice of people, and eat everything.",
+    "on": [
+     "ditty"
+    ]
+   },
+   "more": {
+    "id": "ff2q",
+    "quote": "ditty",
+    "from": "They are musical",
+    "to": "quaint ditty"
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "Most of the family are hardy birds that bear the hard winter without trouble, and so none of them truly migrates.",
+    "on": [
+     "hardy"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "Some of the family live in knot-holes, and in snug places like them that they usually dig out for themselves.",
+    "on": [
+     "holes"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "Birds of the family lay many eggs and raise more than one brood in a season.",
+    "on": [
+     "prolific"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Of the family’s kinds in the book, all but one are plainly dressed. Still they look pleasing, with their trim shape and the tasteful colours of the head.",
+   "on": [
+    "trim"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "It is named for Wm. Gambel, who first described it.",
+   "on": [
+    "H:s"
+   ],
+   "why": "on the page under “The name”"
+  },
+  {
+   "say": "Its eggs are spotted, as is usual among its nearest kin, or not.",
+   "on": [
+    "eggs"
+   ],
+   "why": "kept in reserve"
+  }
+ ],
+ "eats": {
+  "tiles": [],
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "Of the whole family of titmice and chickadees the book says that they eat everything.",
+     "on": [
+      "ditty"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb2",
+     "none": "The book does not say what this bird itself eats.",
+     "looked": "Coues, 1903, vol. 1, pp. 271–272, the account of this bird: no word on its food."
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "len"
+  },
+  "bars": [],
+  "wingspan": {
+   "id": "span",
+   "number": "ext"
+  },
+  "weight": {
+   "id": "weight",
+   "none": "The book we read for this bird gives no weight in its account of it.",
+   "looked": "Coues, 1903, vol. 1, pp. 271–272 (the account of this bird) and p. 267 (the family): none. Wikidata, item Q973320, as it stood on 4 December 2026 at 21:06 UTC: no mass."
+  },
+  "figure": {
+   "figure": "coues-fig131",
+   "alt": "An old black-and-white drawing of the head of a small bird, seen from the side, with a pale stripe over the eye.",
+   "caption": {
+    "id": "cap2",
+    "quote": "cap131",
+    "from": "Fig. 131.",
+    "to": "nat. size."
+   },
+   "credit": "From Coues, 1903, vol. 1, p. 271. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name."
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "Its upper parts are ashy-gray. Its under parts are grayish-white, and the middle of the belly is nearly white.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "The sides of its head and neck are white. The top of its head and its throat are black.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "Of the family’s kinds in the book, all but one are plainly dressed. Still they look pleasing, with their trim shape and the tasteful colours of the head.",
+     "on": [
+      "trim"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "word": {
+      "id": "map1",
+      "word": "range",
+      "from": "U. S., from Eastern foot-hills of the Rocky Mts. to the Pacific",
+      "to": "U. S., from Eastern foot-hills of the Rocky Mts. to the Pacific"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "range",
+      "from": "British Columbia to Lower California",
+      "to": "British Columbia to Lower California"
+     },
+     "why": "the two ends of its range from north to south (“… to …”): limits, which say how far it goes, not that it lives all through those lands"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "range",
+      "from": "chiefly in alpine regions",
+      "to": "chiefly in alpine regions"
+     },
+     "why": "a kind of country, not a land"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "The United States are filled whole, without Alaska and Hawaii. The book means only the part from the eastern foot-hills of the Rocky Mountains to the Pacific.",
+   "on": [
+    "range"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It lives from the eastern foot-hills of the Rocky Mountains to the Pacific, and from British Columbia to Lower California.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "It is found chiefly in alpine country.",
+     "on": [
+      "range"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "It is named for Wm. Gambel, who first described it. He called it P. montanus.",
+     "on": [
+      "H:s"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its names in the old books, by year",
+  "list": [
+   {
+    "year_of": "coues1903",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "Mountain Chickadee.",
+      "to": "Mountain Chickadee."
+     },
+     {
+      "id": "name2",
+      "word": "H:s",
+      "from": "Gambel’s Chickadee.",
+      "to": "Gambel’s Chickadee."
+     },
+     {
+      "id": "name3",
+      "word": "H:s",
+      "from": "P. montanus",
+      "to": "P. montanus"
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "Five of the page’s facts (the song and the food, the hardiness, the knot-holes, the broods, the plain dress) are what the book says of the whole family Paridæ on p. 267, four pages before this bird’s account, not of this bird alone. The opening lines say so and each ⓘ repeats it. The book’s own account of the species gives its look, its measures, its range and its eggs, and nothing of its ways.",
+  "Food: the book’s account of the species has no word on it, and the family’s “eat everything” names nothing an icon could stand for. So the part has no food tile. A “read for it, and not found” line says what was read.",
+  "The map fills the United States whole (without Alaska and Hawaii) for “U. S., from Eastern foot-hills of the Rocky Mts. to the Pacific”: the rule fills an area that is named in part, and the set has no area for the western half by a name the book uses. The whole East is coloured for a bird of the western mountains. The sentence under the map says so. Listed for the work that reads a second book.",
+  "“British Columbia to Lower California” is read as the two ends of the range, both limits, and listed, not drawn, as “S. to S. Carolina” is on the Peregrine’s page. So the map shows nothing in Canada or Mexico, though the book’s words reach into both. The other way (to fill British Columbia and Baja California, as the Acorn Woodpecker’s page fills Baja California for “N. Lower Cal.” and Oregon for “N. to 44° in Oregon”) was put to the owner as a decision; ruled 5 Dec 2026: it stands as built.",
+  "“U. S.” is drawn as the United States without Alaska and Hawaii (the area “United States (main part)”): the writer’s choice between two areas of the set.",
+  "“Superciliary” is given as “over each eye”; “heedless of man’s presence” as “take very little notice of people”; “prolific” as “lay many eggs”: the site’s own plain words for the book’s.",
+  "The drawing of the head (fig. 131) bears only the initials “E. C.” in its caption. The page says that the letters match the initials of the book’s writer and that the caption gives no name, in the words used for the Acorn Woodpecker’s fig. 409. The ground (Coues died in 1899) takes E. C. to be Coues; the other ground holds anyway: published in 1903, more than 70 years ago.",
+  "No weight: Wikidata has no mass for this bird (item Q973320, read on 4 December 2026)."
+ ]
+}

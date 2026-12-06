@@ -1,6 +1,7 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { PNG } from 'pngjs'
 import { test, expect, searchBox, tiles, openFilters } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // The frame of the plate on a card's page (src/app/page-plate/plate-frame.ts). A plate's picture is
 // the card's picture box, 446 by 684 pixels, and the bird fills a part of it. The page draws the
@@ -488,7 +489,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      const question = page.getByRole('region', { name: 'May we count your visit?' })
+      const question = page.getByRole('region', { name: QUESTION })
       await expect(question).toBeVisible()
       // Nothing is kept before the question is answered, so the plates are chosen the way a visitor chooses them.
       await searchBox(page).fill('images')

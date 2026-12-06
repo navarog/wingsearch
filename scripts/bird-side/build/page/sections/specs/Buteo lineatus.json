@@ -1,0 +1,803 @@
+{
+ "bird": "Buteo lineatus",
+ "slug": "red-shouldered-hawk",
+ "name": "Red-shouldered Hawk",
+ "sources": {
+  "wikipedia": "Red-shouldered_hawk",
+  "wikidata": "Q1052043"
+ },
+ "why": [
+  "The lead is what the bird is named and known for: the red “shoulders” of a forest hawk, and the screaming call that two jays copy.",
+  "Male and female stand side by side on two rulers (length and weight), the young bird’s two ages on a third; the food pictures now carry Wikipedia’s words for this bird’s own prey, where the first layout had to borrow another hawk’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Red shoulders and a screaming call",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This is a hawk of the forest. Its red “shoulders” show when it is perched.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s1",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its call is a scream, “kee-aah”, usually given three or four times over. You hear it when the bird is courting or defending its territory.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Blue jays and Steller’s jays sometimes make a habit of copying that call, and by voice alone the copy is hard to tell from the hawk. Either jay could end up as its prey.",
+      "on": [
+       "wp:Food_and_feeding/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "A male’s length",
+       "stat": {
+        "id": "len-m",
+        "fig": "38–58",
+        "unit": "cm",
+        "as": "38 to 58 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "lenm-book",
+          "number": "lenm"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "A female’s length",
+       "stat": {
+        "id": "len-f",
+        "fig": "47–61",
+        "unit": "cm",
+        "as": "47 to 61 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "lenf-book",
+          "number": "lenf"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "90–127",
+        "unit": "cm",
+        "as": "90 to 127 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len-m",
+        "label": "A male’s length"
+       },
+       {
+        "of": "len-f",
+        "label": "A female’s length",
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "The wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "550",
+         "unit": "g",
+         "as": "on average 550 g",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight, the mean",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "700",
+         "unit": "g",
+         "as": "a mean weight of 700 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Grown birds have a brownish head, a reddish chest and a pale belly barred with reddish. Their tails, quite long for a hawk of the genus Buteo, carry narrow white bars.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In the east its homes are hardwood stands on bottomland, swamps of deciduous trees that stand in water, and upland forests where deciduous trees and conifers mix.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the west it lives in woods along rivers and in oak woods, and also in groves of eucalyptus and in some places where people live.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It is not only a bird of deep forest: it turns up too in some suburbs that have houses or other buildings set among the woods.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Forest along rivers that the Central Valley of California lost between 1850 and 1977",
+       "stat": {
+        "id": "lost",
+        "fig": "98",
+        "unit": "%",
+        "as": "diminished by 98%",
+        "on": [
+         "wp:Distribution_and_habitat/p5/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s6",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s9",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s9",
+        "from": "small snakes"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Food_and_feeding/p1/s9",
+        "from": "large insects"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A rat stands for “rodents”, a frog for “amphibians”, a beetle for “large insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It looks out for prey from a perch in a treetop, or while it soars over the woods. Then it drops straight onto the animal from the air and kills it.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Small mammals are typically its most common prey, rodents above all. It can also take reptiles (small snakes especially), amphibians, fish, birds and large insects.",
+      "on": [
+       "wp:Food_and_feeding/p1/s6",
+       "wp:Food_and_feeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Crayfish can matter a great deal as prey in some areas.",
+      "on": [
+       "wp:Food_and_feeding/p1/s13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In winter it sometimes gets used to hunting the birds that gather at bird feeders.",
+      "on": [
+       "wp:Food_and_feeding/p1/s12"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "typically three to four eggs",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "eggs 2–6, oftenest 3",
+         "to": "eggs 2–6, oftenest 3"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "28–33",
+        "unit": "days",
+        "as": "28 to 33 days",
+        "on": [
+         "wp:Breeding/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Their age when the young go from the nest",
+        "stat": {
+         "id": "leave",
+         "fig": "6",
+         "unit": "weeks",
+         "as": "about six weeks",
+         "on": [
+          "wp:Breeding/p2/s11"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Their age when they stop depending on the parents",
+        "other": true,
+        "stat": {
+         "id": "dep",
+         "fig": "17–19",
+         "unit": "weeks",
+         "as": "17 to 19 weeks",
+         "on": [
+          "wp:Breeding/p2/s11"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The pair builds its nest of sticks in a main fork of a big tree. Often the two use it again year after year, and mend it with sticks each spring.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are blotchy and often brown to lavender. They do not all hatch at once: between the first chick and the last there can be as much as a week.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Courting pairs soar together in wide circles and call, or soar and dive at one another. These flights usually take place late in the morning or early in the afternoon.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "On migration it typically travels alone, though sometimes three or more birds make up a small flock. It usually avoids crossing wide water.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s7",
+       "wp:Distribution_and_habitat/p4/s8"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far most of them travel each way on migration",
+       "stat": {
+        "id": "mig",
+        "fig": "300–1,500",
+        "unit": "km",
+        "as": "between 300 and 1,500 km",
+        "on": [
+         "wp:Distribution_and_habitat/p4/s3"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Eastern N. Am.",
+       "to": "Eastern N. Am."
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "S. into Mexico",
+       "to": "S. into Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "one of the commonest Hawks of the U. S.",
+       "to": "one of the commonest Hawks of the U. S."
+      },
+      "why": "the main part of the United States is already filled, for “Eastern N. Am.”"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "the adjoining British Provinces and along our northern border",
+       "to": "the adjoining British Provinces and along our northern border"
+      },
+      "why": "no area of the map’s set has these names; the lands lie inside the lands already filled"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "frange",
+       "from": "Rocky Mts. to Pacific, British Columbia to N. Mexico",
+       "to": "Rocky Mts. to Pacific, British Columbia to N. Mexico"
+      },
+      "why": "limits told by a mountain range, an ocean and two lands, said of the western form; all inside the lands already filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Eastern N. Am.”: the east of North America. The map fills Canada and the main part of the United States, each whole. It fills Mexico for “S. into Mexico”, and no other land.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_note": {
+    "text": "The map fills Canada, the main part of the United States and Mexico, each whole, for a 1903 book’s “Eastern N. Am.” and “S. into Mexico”: more land than the book’s words cover. The first line below names less land than the map fills: the east of North America, California’s coast and a part of Mexico.",
+    "of": [
+     "map1",
+     "map2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the east of North America, along California’s coast, and in Mexico from the north to the north-eastern centre.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng4",
+      "say": "Over most of its range it stays all year. Only the northernmost birds migrate, most of them to central Mexico.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng5",
+      "say": "In winter the eastern birds are reported as far south as Jalisco and Veracruz, in Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Before 1900 it was among the most common birds of prey in North America. Since then its numbers have dropped steeply as old forests were cleared, above all the wet hardwood forest it prefers.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Forests have grown back in places and hunting was banned, and so its numbers have become steadier again.",
+      "on": [
+       "wp:Status/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "DDT, a pesticide, made the shells of its eggs thin and easy to break, until the United States outlawed its use.",
+      "on": [
+       "wp:Status/p1/s8",
+       "wp:Status/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Logging and poison from insecticides and from industry still threaten it. The loss of its habitat remains the greatest danger.",
+      "on": [
+       "wp:Status/p1/s7",
+       "wp:Status/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A male may do a “sky-dance”: he soars high in the air, then makes a string of steep dives, and after each a wide spiral and a quick climb.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In Florida it sometimes joins forces with American crows. Together they mob predators of both, in the main red-tailed hawks and great horned owls.",
+      "on": [
+       "wp:Mortality/p1/s12"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It can nest within 48 metres of a barred owl and have no quarrel with it, though the two eat much the same food and like the same kind of woods.",
+      "on": [
+       "wp:Mortality/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Buteo, the name of its genus, is Latin for “buzzard”. Lineatus is Latin too, and means “lined” or “marked with lines”.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book calls it the Red-shouldered Buzzard, and also gives the names Winter Hawk, “Chicken Hawk” and “Hen Hawk”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The female broods the hatchlings almost without a break, for as many as 40 days. The male more often catches the food.",
+   "on": [
+    "wp:Breeding/p2/s8",
+    "wp:Breeding/p2/s10"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Early in the 1900s guns became easier to get, and hawks of all kinds were hunted without check until laws to protect them took hold later in the 20th century.",
+   "on": [
+    "wp:Status/p1/s4"
+   ],
+   "why": "the page ran long; the line on the ban of hunting stands"
+  },
+  {
+   "say": "The eastern birds range across southern Canada and west as far as the Great Plains’ eastern edge; southwards they reach eastern Mexico, the Gulf Coast and Florida.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the range part is long with the map’s legend; the first line gives the range in short"
+  },
+  {
+   "say": "The western birds breed on the western side of the Sierra Nevada, between the north of California and the north of Baja California. Lately they have spread into Oregon and Arizona.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "as the line before"
+  },
+  {
+   "say": "Johann Friedrich Gmelin, a naturalist from Germany, gave it its first formal description in 1788. He called it Falco lineatus and put it with the eagles and hawks.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Adult birds weigh from 460 to […].",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the two averages on the ruler tell it more plainly"
+  },
+  {
+   "say": "Birds of the west may look redder; Florida’s are generally paler.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Like almost all birds of prey it keeps to one mate and holds a territory.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "true of almost all raptors, so not this bird’s own"
+  },
+  {
+   "say": "It tends to live in […] open space under the canopy, which makes hunting easier.",
+   "on": [
+    "wp:Distribution_and_habitat/p6/s3"
+   ],
+   "why": "“open subcanopy” is hard to put plainly without saying more than the sentence"
+  },
+  {
+   "say": "In a study in southern California the average home range was 1.2 square kilometres.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ],
+   "why": "the build has no unit word for “square kilometres”; a small fact"
+  },
+  {
+   "say": "It may store food near its nest to eat later.",
+   "on": [
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "a good fact, but the three fun facts are stronger"
+  },
+  {
+   "say": "Its talons can kill animals as big as itself.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5"
+   ],
+   "why": "said of “most raptors” as much as of this bird"
+  },
+  {
+   "say": "Unusual food on record: eastern screech owls, flying squirrels and deer killed on the road.",
+   "on": [
+    "wp:Food_and_feeding/p1/s14"
+   ],
+   "why": "the food part is full"
+  },
+  {
+   "say": "It will attack birds […] a ring-necked pheasant.",
+   "on": [
+    "wp:Food_and_feeding/p1/s10"
+   ],
+   "why": "needs two birds a child may not know"
+  },
+  {
+   "say": "Some have lived to within a month […] get through their first year.",
+   "on": [
+    "wp:Mortality/p1/s1"
+   ],
+   "why": "three hedged figures in one sentence; no clean figure to draw"
+  },
+  {
+   "say": "In western New […] failed nests was said to be the great horned owl.",
+   "on": [
+    "wp:Mortality/p1/s9"
+   ],
+   "why": "local"
+  },
+  {
+   "say": "A 1903 book gives “striped” for lineatus, and says the bird is nearly as long as the Red-tailed Buzzard but not nearly so heavy.",
+   "on": [
+    "H:s",
+    "heavy"
+   ],
+   "why": "the first layout’s facts; Wikipedia’s own lines on the name and the size stand here"
+  },
+  {
+   "say": "A 1903 book: one of the commonest hawks of the United States, especially in winter.",
+   "on": [
+    "range"
+   ],
+   "why": "the first layout’s fun fact; Wikipedia says it was one of […] raptors before 1900 and fell after, and that line is under Conservation"
+  },
+  {
+   "say": "John James Audubon drew it for his book Ornithological Biographies.",
+   "on": [
+    "wp:In_art/p1/s1"
+   ],
+   "why": "a fact about a book, not the bird"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The map is the first layout’s: Canada, the main part of the United States and Mexico, each whole, for the 1903 book’s “Eastern N. Am.” and “S. into Mexico”. Wikipedia’s article says much less (the east, California’s coast, a part of Mexico), but no sentence of it says of a land the map has that the bird is not there, so nothing is taken away; the note under the map says the difference.",
+  "S1: no fill of Wikipedia’s. Jalisco and Veracruz were first marked “Winters” for the sentence that says the birds are reported south to those two states in winter; the second reader doubted it (the words give a southern limit, and “reported” is a hedge), so the fill was taken out and the sentence stands as a line under the map. Not added either: California, Oregon, Arizona, Florida, Ohio, Oklahoma and the Canadian provinces (all inside lands already filled as “Lives”, and most named only as an edge or by a part).",
+  "The line under the legend (which) is the first layout’s, unchanged.",
+  "Weight: Wikidata gives 550 g (male) and 701 g (female), each marked adult weight; Wikipedia gives “on average 550 g” and “a mean […]”. Wikipedia’s stand on the face; Wikidata’s are not shown (the build has no words for a value of that property with a sex mark).",
+  "Wingspan: Wikipedia’s 90 to 127 cm stands on the face. The 1903 book has “extent about 40.00” inches for the male and “about 45.00” for the female (101.6 and 114.3 cm), inside Wikipedia’s span; the book’s lengths (male 45.7–50.8 cm, female 50.8–55.9 cm) stand in the boxes of Wikipedia’s. Wikidata’s wingspan rests on a work this site only links and is not shown.",
+  "The clutch: Wikipedia has “typically three to […]”; the 1903 book “eggs 2–6, oftenest 3”. Both are on the face, each as its source’s.",
+  "Food: the first layout showed what the book says of the Red-tailed Buzzard, because the book only calls this bird’s food “similar”. Wikipedia’s article tells this bird’s own prey, so the pictures now carry Wikipedia’s words and the borrowed ones are gone. A rat stands for “rodents”, a frog for “amphibians”, a beetle for “large insects”; crayfish, fish and birds have no picture.",
+  "The sentence on crayfish begins “In some areas […]”; “they” may be the hawks or the crayfish. The line keeps to “in some areas”.",
+  "No hero picture: the first layout has none for this bird.",
+  "“Kee-aah” and “sky-dance” are the article’s words, quoted as words.",
+  "Status: the article has no sentence with a Red List status. One sentence says the species “is […]”; it is listed under status_read."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s5",
+   "why": "says only that the species is not considered conservation dependent; no Red List status, no year"
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, tiles, searchBox, openFilters } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // The Fan Art Pack filter narrows the birds to the 255 that have a card in the publisher's Fan Art
 // Pack. It is hidden behind one flag (src/app/store/fan-art-filter.ts), because the site has no
@@ -337,7 +338,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeVisible()
+      await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
       await openFilters(page)
       await page.evaluate(() => document.fonts.ready)
 
@@ -360,7 +361,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       // The rulings switch, two beaks, the language, the expansions, six promo packs, eight slider handles and Reset.
       expect(pressed.tried, 'controls pressed').toBeGreaterThanOrEqual(19)
       expect(pressed.missed).toEqual([])
-      await expect(page.getByRole('region', { name: 'May we count your visit?' })).toHaveCount(1)
+      await expect(page.getByRole('region', { name: QUESTION })).toHaveCount(1)
     })
   }
 })

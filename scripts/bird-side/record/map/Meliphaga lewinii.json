@@ -1,0 +1,42 @@
+{
+ "bird": "Meliphaga lewinii",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "very common in New South Wales",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-QLD",
+   "kind": "lives",
+   "words": "Queensland",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-VIC",
+   "kind": "lives",
+   "words": "Victoria",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "all parts of the river Hunter",
+   "why": "a river, not a land",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Liverpool and other ranges",
+   "why": "ranges, not a land; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "South Australia",
+   "why": "the writer saw none there and does not believe the bird goes so far to the west",
+   "fact": "nd3"
+  }
+ ]
+}

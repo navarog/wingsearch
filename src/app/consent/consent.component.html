@@ -1,9 +1,12 @@
-<mat-card class="mat-elevation-z20" role="region" aria-labelledby="consent-heading">
+<mat-card class="mat-elevation-z20" [class.counting]="counting" role="region" aria-labelledby="consent-heading">
     <div class="body">
-        <div class="text">
-            <strong id="consent-heading">{{ t('May we count your visit?') }}</strong><br>
-            {{ t('If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.') }}
-        </div>
+        <!-- While visits are counted without cookies the question is about Google Analytics alone, and
+        says first what is counted either way. With no count it is the question it always was. -->
+        <strong id="consent-heading">{{ heading() }}</strong>
+        @if (counted(); as line) {
+            <p class="counted">{{ line }}</p>
+        }
+        <p class="text">{{ t('If you accept, Google Analytics counts visits and which features get used. Your language and expansion settings are kept in cookies on this device either way.') }}</p>
     </div>
     <mat-card-actions>
         <!-- Two identical buttons on purpose: declining has to be exactly as easy as accepting. -->

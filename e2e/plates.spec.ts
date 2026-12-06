@@ -3,6 +3,7 @@ import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, searchBox, tiles, birdCount, openFilters } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
 import { watchThePage } from './page-watch'
+import { QUESTION } from './count-lines'
 
 // The historical plates in the real build (src/app/plates/, src/app/page-plate/, scripts/plates/):
 // one more option of the "Bird display" select, which the filter panel shows only while the search
@@ -302,7 +303,7 @@ test('with nothing chosen, nothing of the pack is requested, and the panel has n
   await grackle.click()
   const dialog = page.getByRole('dialog')
   await expect(dialog.locator('app-bird-card .title')).toHaveText(GRACKLE.names.en)
-  await expect(dialog.getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
+  await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
   await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
   await expect(pagePlate(dialog)).toHaveCount(0)
   await expect(page.locator('.card-page.with-plate')).toHaveCount(0)
@@ -313,7 +314,7 @@ test('with nothing chosen, nothing of the pack is requested, and the panel has n
   await expect(art(woodpecker)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${WOODPECKER.id}\\.webp`))
   await woodpecker.click()
   await expect(dialog.locator('app-bird-card .title')).toHaveText(WOODPECKER.names.en)
-  await expect(dialog.getByRole('navigation')).toBeVisible()
+  await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()
   await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
   await expect(pagePlate(dialog)).toHaveCount(0)
 
@@ -350,7 +351,7 @@ test('with another pack chosen, no plate picture and no credits file is requeste
   await robin.click()
   const dialog = page.getByRole('dialog')
   await expect(dialog.locator('app-bird-card .title')).toHaveText(ROBIN.name)
-  await expect(dialog.getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
+  await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
   await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
   await expect(pagePlate(dialog)).toHaveCount(0)
   await page.keyboard.press('Escape')
@@ -436,7 +437,7 @@ for (const language of ['en', 'de'] as const) {
       await expect(vulture.locator('.beak')).toHaveCount(0)
       await vulture.click()
       await expect(dialog.locator('app-bird-card .title')).toHaveText(VULTURE.names[language])
-      await expect(dialog.getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
+      await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
       await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
       await expect(pagePlate(dialog)).toHaveCount(0)
       await page.keyboard.press('Escape')
@@ -449,7 +450,7 @@ for (const language of ['en', 'de'] as const) {
       await expect(booby.locator('.beak')).toHaveCount(0)
       await booby.click()
       await expect(dialog.locator('app-bird-card .title')).toHaveText(BOOBY.names[language])
-      await expect(dialog.getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
+      await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
       await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
       await expect(pagePlate(dialog)).toHaveCount(0)
 
@@ -872,7 +873,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      const question = page.getByRole('region', { name: 'May we count your visit?' })
+      const question = page.getByRole('region', { name: QUESTION })
       await expect(question).toBeVisible()
       // Nothing is kept before the question is answered, so the plates are chosen the way a visitor chooses them.
       await choosePlates(page)
@@ -1201,7 +1202,7 @@ test('a bird that faces neither way shows both beak icons, faded, under a stroke
 // is only written once the cookie question has been answered, either way.
 test('the choice is remembered on the device, both ways', async ({ page, context }) => {
   await page.goto('./')
-  await page.getByRole('region', { name: 'May we count your visit?' }).getByRole('button', { name: 'Decline' }).click()
+  await page.getByRole('region', { name: QUESTION }).getByRole('button', { name: 'Decline' }).click()
   await choosePlates(page)
   expect((await context.cookies()).find(cookie => cookie.name === 'assetPack')?.value).toBe('plates')
 
@@ -1227,7 +1228,7 @@ test('the choice is remembered on the device, both ways', async ({ page, context
 
 test('before the cookie question is answered, the choice lasts for the visit only', async ({ page, context }) => {
   await page.goto('./')
-  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeVisible()
+  await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
   await choosePlates(page)
   await searchBox(page).fill('')
   await expect(tiles(page)).toHaveCount(18)
@@ -1408,7 +1409,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
 
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: 'May we count your visit?' })
+  const question = page.getByRole('region', { name: QUESTION })
   await expect(question).toBeVisible()
   // The plates whose scan is under a licence that asks for credit, by the build's own file of
   // credits (the test asks for it, not the page): their credits have a second link.

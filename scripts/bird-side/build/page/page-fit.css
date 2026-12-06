@@ -1,0 +1,23 @@
+/* A large figure that is wider than a mock-up's: a word before it ("about 19.1 cm"), words after it
+   ("152.4 cm or more") or two figures ("17.8–19.1 cm"). Number, unit and (i) stay on one line at every width
+   and text size. The row is a container; the number's type is that of the
+   other figures where it fits its column and smaller where it does not: the column, less the small words
+   and the (i), divided by the number's width in em. make.py writes those widths (--n, --ub, --ua, --uaa)
+   from the fonts' own; the column is the row's narrowest. tools/figure_fit.mjs measures the outcome. */
+.nbs.fit { container-type: inline-size; --col: calc((100cqw - 64px) / 3 - 33px); --full: 4.25rem; --b: var(--ub); --a: var(--uaa); }
+.nbs.fit .n.fit { font: 400 1.375rem/1.15 var(--text); letter-spacing: 0; white-space: nowrap; }
+.nbs.fit .n.fit b { font: 400 min(var(--full), calc((var(--col) - var(--b) - var(--ua) - var(--a) - 24px - .5rem) / var(--n)))/1 var(--head); letter-spacing: .01em; }
+.nbs.fit .n.fit small.q { margin: 0 6px 0 0; }
+@media (max-width: 62.5em) { .nbs.fit { --col: calc((100cqw - 48px) / 3 - 25px); --full: 3.5rem; } }
+@media (max-width: 47.5em) { .nbs.fit { --col: 100cqw; --full: 3.625rem; } }
+/* where the column is narrow the words stand on lines of their own: "about" over the number, "or more" with
+   the (i) under it; never "cm or" beside the number and "more" under it */
+@media (min-width: 47.51em) and (max-width: 72.99em), (max-width: 16.24em) {
+  .nbs.fit { --b: 0rem; }
+  .nbs.fit .n.fit small.q { display: block; margin: 0 0 2px; }
+}
+@media (min-width: 47.51em) and (max-width: 72.99em), (max-width: 18.99em) {
+  .nbs.fit { --a: 0rem; }
+  .nbs.fit .n.fit small.after { margin-left: 0; }
+  .nbs.fit .n.fit small.after::before { content: "\A"; white-space: pre; }
+}

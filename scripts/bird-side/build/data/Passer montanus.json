@@ -1,0 +1,1174 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Passer montanus",
+ "common": "Eurasian Tree Sparrow",
+ "card": {
+  "id": 117,
+  "common": "Eurasian Tree Sparrow",
+  "set": "european",
+  "points": 3.0,
+  "wingspan_cm": 21,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "A traditional Japanese dance was inspired by the fluttering of the tree sparrow.",
+  "power": "When another player takes the “gain food” action, gain 1 [seed] from the birdfeeder at the end of their turn.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 347,
+   "page": "181",
+   "lines": [
+    [
+     347,
+     2
+    ],
+    [
+     347,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "181",
+     "text_layer": "THE TREE-SPARROW. Passer montanus (Einnaeus).",
+     "text": "THE TREE-SPARROW. Passer montánus (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "montanus (Einnaeus)",
+       "scan": "montánus (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Tree-Sparrow”, Passer montanus (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n346/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "spread",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 347,
+   "page": "181",
+   "lines": [
+    [
+     347,
+     4
+    ],
+    [
+     347,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "181",
+     "text_layer": "The Tree-Sparrow is rarer and more local than the preceding species, but it is undoubtedly extending its range",
+     "text": "The Tree-Sparrow is rarer and more local than the preceding species, but it is undoubtedly extending its range",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n346/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "isles",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 347,
+   "page": "181",
+   "lines": [
+    [
+     347,
+     8
+    ],
+    [
+     347,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "181",
+     "text_layer": "In the south-west of England it is as yet uncommon, and it is not abundant in Wales, although it breeds in Brecon; while it is very local in Eancashire and Cumberland.",
+     "text": "In the south-west of England it is as yet uncommon, and it is not abundant in Wales, although it breeds in Brecon; while it is very local in Lancashire and Cumberland.",
+     "differences": [
+      {
+       "text_layer": "Eancashire",
+       "scan": "Lancashire"
+      }
+     ]
+    },
+    {
+     "leaf": 347,
+     "page": "181",
+     "text_layer": "On the mainland of Scotland its settlements are mostly along the eastern side, from the Border to Sutherland. Unknown in Ireland until 1852, it is now a resident and increasing species near Dublin",
+     "text": "On the mainland of Scotland its settlements are mostly along the eastern side, from the Border to Sutherland. Unknown in Ireland until 1852, it is now a resident and increasing species near Dublin",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n346/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "europe",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 347,
+   "page": "181",
+   "lines": [
+    [
+     347,
+     22
+    ],
+    [
+     347,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "181",
+     "text_layer": "About 1869 the Tree-Sparrow reached the Faeroes, where it has multiplied exceedingly; and in Norway, although still local, it has now spread beyond the Arctic circle. Throughout the rest of northern and temperate Europe it is generally distributed; in Hungary and Slavonia it is more abundant than the House-Sparrow",
+     "text": "About 1869 the Tree-Sparrow reached the Færoes, where it has multiplied exceedingly; and in Norway, although still local, it has now spread beyond the Arctic circle. Throughout the rest of northern and temperate Europe it is generally distributed; in Hungary and Slavonia it is more abundant than the House-Sparrow",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n346/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "south",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     1
+    ],
+    [
+     348,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "I have specimens from Valencia and Malaga in Spain, but the bird has not yet been obtained in Portugal. It is rather common in some parts of the south of France, and breeds in many towns, but is very local in the Pyrenees.",
+     "text": "I have specimens from Valencia and Málaga in Spain, but the bird has not yet been obtained in Portugal. It is rather common in some parts of the south of France, and breeds in many towns, but is very local in the Pyrenees.",
+     "differences": [
+      {
+       "text_layer": "Malaga",
+       "scan": "Málaga"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "africa",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     5
+    ],
+    [
+     348,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "In Algeria and Tunisia it is rare, but it is said to visit Egypt and Arabia",
+     "text": "In Algeria and Tunisia it is rare, but it is said to visit Egypt and Arabia",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "asia",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     6
+    ],
+    [
+     348,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "it is found throughout the greater part of Asia south of about 58° N. lat., down to the Philippines and the Malay Peninsula; and in Java, where it was introduced less than a century ago, it has already varied so much from the type as to be named var. inalaccensis by M. Dubois.",
+     "text": "it is found throughout the greater part of Asia south of about 58° N. lat., down to the Philippines and the Malay Peninsula; and in Java, where it was introduced less than a century ago, it has already varied so much from the type as to be named var. malaccensis by M. Dubois.",
+     "differences": [
+      {
+       "text_layer": "inalaccensis",
+       "scan": "malaccensis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "america",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     10
+    ],
+    [
+     348,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "Imported specimens, or their descendants, have been obtained in North America.",
+     "text": "Imported specimens, or their descendants, have been obtained in North America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     12
+    ],
+    [
+     348,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "The nest is often placed at some distance from habitations, in the rotten wood of pollard-willows and other trees; but in many districts it is built in the outer side of the thatch of barns and outhouses, and beneath the tiles of roofs, as well as under the coping of old walls and in sea-cliffs; in fact almost any hole will serve.",
+     "text": "The nest is often placed at some distance from habitations, in the rotten wood of pollard-willows and other trees; but in many districts it is built in the outer side of the thatch of barns and outhouses, and beneath the tiles of roofs, as well as under the coping of old walls and in sea-cliffs; in fact almost any hole will serve.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     18
+    ],
+    [
+     348,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "the 4-6 eggs",
+     "text": "the 4–6 eggs",
+     "differences": [
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     22
+    ],
+    [
+     348,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "The young are fed on caterpillars and other insects, soft vegetables &c., but later, both they and their parents live principally upon small seeds; while in winter both young and old frequent rick-yards, highroads and even streets of towns, for the horse-droppings.",
+     "text": "The young are fed on caterpillars and other insects, soft vegetables &c., but later, both they and their parents live principally upon small seeds; while in winter both young and old frequent rick-yards, highroads and even streets of towns, for the horse-droppings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "song",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     26
+    ],
+    [
+     348,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "The male has a slight, though somewhat pleasant song, but the ordinary call-note is a shrill chirp.",
+     "text": "The male has a slight, though somewhat pleasant song, but the ordinary call-note is a shrill chirp.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     30
+    ],
+    [
+     348,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "The adult has the lores and a streak under each eye black, crown and nape warm reddish-brown; cheeks and ear-coverts white, with a triangular black patch",
+     "text": "The adult has the lores and a streak under each eye black, crown and nape warm reddish-brown; cheeks and ear-coverts white, with a triangular black patch",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "smaller",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     40
+    ],
+    [
+     348,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "it is a decidedly smaller species than the House-Sparrow",
+     "text": "it is a decidedly smaller species than the House-Sparrow",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     37
+    ],
+    [
+     348,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "Length 5*6 in.",
+     "text": "Length 5·6 in.",
+     "differences": [
+      {
+       "text_layer": "5*6",
+       "scan": "5·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5·6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     37
+    ],
+    [
+     348,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "wing 275 in.",
+     "text": "wing 2·75 in.",
+     "differences": [
+      {
+       "text_layer": "275",
+       "scan": "2·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "2·75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "7.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "overlooked",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 347,
+   "page": "181",
+   "lines": [
+    [
+     347,
+     12
+    ],
+    [
+     347,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "181",
+     "text_layer": "but it is difficult to sketch its distribution with accuracy, owing to the strong probability that, from its resemblance to the House-Sparrow, it has often been overlooked.",
+     "text": "but it is difficult to sketch its distribution with accuracy, owing to the strong probability that, from its resemblance to the House-Sparrow, it has often been overlooked.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n346/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "southcommon",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 347,
+   "page": "181",
+   "lines": [
+    [
+     347,
+     27
+    ],
+    [
+     348,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "181",
+     "text_layer": "and, although local, it may be said to be common in most parts of",
+     "text": "and, although local, it may be said to be common in most parts of",
+     "differences": []
+    },
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "the south, except in the islands of the Mediterranean.",
+     "text": "the south, except in the islands of the Mediterranean.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n346/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n346/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "broods",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     20
+    ],
+    [
+     348,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "Two, and even three broods are reared in the season; the first being hatched about the middle of April.",
+     "text": "Two, and even three broods are reared in the season; the first being hatched about the middle of April.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "hybrid",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     27
+    ],
+    [
+     348,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "In captivity — and exceptionally in the wild state^this species has bred with the House-Sparrow.",
+     "text": "In captivity—and exceptionally in the wild state—this species has bred with the House-Sparrow.",
+     "differences": [
+      {
+       "text_layer": "In captivity — and",
+       "scan": "In captivity—and"
+      },
+      {
+       "text_layer": "state^this",
+       "scan": "state—this"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     30
+    ],
+    [
+     348,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "Unlike the preceding species, the sexes are alike in plumage.",
+     "text": "Unlike the preceding species, the sexes are alike in plumage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     33
+    ],
+    [
+     348,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "mantle, wings and tail much as in the male House-Sparrow, but both upper and lower wing-coverts tipped with white, forming two distinct bands; chin and throat to upper breast black; under parts greyish-white, brownish on the flanks; bill black; legs and feet pale brown.",
+     "text": "mantle, wings and tail much as in the male House-Sparrow, but both upper and lower wing-coverts tipped with white, forming two distinct bands; chin and throat to upper breast black; under parts greyish-white, brownish on the flanks; bill black; legs and feet pale brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 348,
+   "page": "182",
+   "lines": [
+    [
+     348,
+     38
+    ],
+    [
+     348,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "182",
+     "text_layer": "In the young bird the plumage is duller, and the bands on the ■wings are tinged with buff.",
+     "text": "In the young bird the plumage is duller, and the bands on the wings are tinged with buff.",
+     "differences": [
+      {
+       "text_layer": "■wings",
+       "scan": "wings"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "plate": {
+   "fig": "saunders-p181",
+   "heads": [
+    "s"
+   ]
+  },
+  "opening": "spread",
+  "compare": [
+   {
+    "what": "Food",
+    "card": "food",
+    "items": [
+     "food"
+    ]
+   },
+   {
+    "what": "Nest",
+    "card": "nest",
+    "items": [
+     "nest"
+    ]
+   },
+   {
+    "what": "Eggs",
+    "card": "eggs",
+    "items": [
+     "eggs"
+    ]
+   },
+   {
+    "what": "Continents",
+    "card": "continents",
+    "items": [
+     "europe",
+     "asia",
+     "africa",
+     "america"
+    ]
+   }
+  ],
+  "eats": {
+   "items": [
+    "food"
+   ]
+  },
+  "built": {
+   "items": [
+    "look",
+    "smaller",
+    "song"
+   ],
+   "numbers": {
+    "items": [
+     "len",
+     "wing"
+    ]
+   }
+  },
+  "lives": {
+   "items": [
+    "isles",
+    "europe",
+    "south",
+    "africa",
+    "asia",
+    "america"
+   ]
+  },
+  "name": {
+   "heads": [
+    "s"
+   ]
+  },
+  "new_layout": {
+   "all": {
+    "items": [
+     "spread",
+     "isles",
+     "europe",
+     "south",
+     "africa",
+     "asia",
+     "america",
+     "nest",
+     "eggs",
+     "food",
+     "song",
+     "look",
+     "smaller",
+     "len",
+     "wing",
+     "overlooked",
+     "southcommon",
+     "broods",
+     "hybrid",
+     "sexes",
+     "look2",
+     "young"
+    ]
+   }
+  }
+ },
+ "left_out": [
+  {
+   "part": "wingspan",
+   "why": "the book gives the length and the wing, not the spread of the wings"
+  },
+  {
+   "part": "map",
+   "why": "no map: the book gives the range as a region, in the words shown here; the lands it names beside that are parts, limits and single places of it, and a map tinting only those would show them and not the range. A region is not drawn: only lands a book names are tinted",
+   "item": "europe",
+   "words": "Throughout the rest of northern and temperate Europe it is generally distributed"
+  }
+ ],
+ "dropped": [],
+ "uses": [
+  "spread",
+  "food",
+  "nest",
+  "eggs",
+  "europe",
+  "asia",
+  "africa",
+  "america",
+  "look",
+  "smaller",
+  "song",
+  "len",
+  "wing",
+  "isles",
+  "south",
+  "overlooked",
+  "southcommon",
+  "broods",
+  "hybrid",
+  "sexes",
+  "look2",
+  "young"
+ ]
+}

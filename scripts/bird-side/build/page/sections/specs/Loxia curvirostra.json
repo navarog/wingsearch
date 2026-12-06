@@ -1,0 +1,679 @@
+{
+ "bird": "Loxia curvirostra",
+ "slug": "red-crossbill",
+ "name": "Red Crossbill",
+ "sources": {
+  "wikipedia": "Red_crossbill",
+  "wikidata": "Q26552"
+ },
+ "why": [
+  "The lead is the crossed bill: it gives the bird its name, Wikipedia says what it is for, and the 1903 book has the best words on how it works (“a pair of cutting pliers”) and the picture that shows it.",
+  "Wikipedia’s article gives no figure in its running text and has no part on conservation, so the sizes are the book’s and Wikidata’s, the clutch is the book’s words, and Conservation is the status and one line. Its wandering after the cone crop fills Behaviour; its many “types” stand with its names."
+ ],
+ "hero": {
+  "figure": "coues-fig245",
+  "alt": "An old black-and-white picture from the book: two finches on a pine branch among long needles; the tips of the nearer one’s bill cross.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap245"
+  },
+  "credit": "From Coues, 1903, p. 385. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The crossed bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "bill1",
+      "say": "Crossbills have a bill whose tips cross. It lets them get the seeds out of the cones of conifers, and out of other fruits.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "bill1b",
+      "say": "A 1903 book says of the crossbills that their crossed points are unique among birds.",
+      "on": [
+       "crossed",
+       "H:g"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill2",
+      "say": "The crossed tips give leverage: with them a crossbill parts the scales of a cone and takes out the seeds it feeds on.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "bill2q",
+      "quote": "tool",
+      "from": "it acts like a pair of cutting pliers",
+      "to": "scissors in one"
+     }
+    },
+    {
+     "line": {
+      "id": "bill3",
+      "say": "A 1903 book: in nestlings the points of the bill are not crossed. The bill gets its full shape only when the bird is grown.",
+      "on": [
+       "nestlings"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "len"
+       },
+       "whose": "From a 1903 book, for the American form."
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "One wing",
+        "stat": {
+         "id": "wing",
+         "number": "wing"
+        },
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread"
+       }
+      ],
+      "note": "The length and the wing are a 1903 book’s, for the American form; the spread of the wings is Wikidata’s."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male is usually red or orange, a female green or yellow, but the colours vary a great deal. Young birds are streaked and greyish-green.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book on the form it calls the American Red Crossbill: the male’s red is usually tile-red or cinnabar.",
+      "on": [
+       "red",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its wings are brownish-black all over; a similar crossbill, the two-barred, has two bright white bars on each.",
+      "on": [
+       "wp:Identification/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in conifer forests of many kinds.",
+      "on": [
+       "wp:Breeding_and_irruption/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Outside breeding a type may be seen feeding on many kinds of conifer, but each breeds best in only one particular kind of conifer forest.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Conifer seeds are its main food. Where it goes, and where it turns up, is tied very closely to where they are to be had.",
+      "on": [
+       "wp:Breeding_and_irruption/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "A 1903 book says crossbills feed mostly on pine seeds, which they husk out of the cones with skill.",
+      "on": [
+       "gfood"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "The tongue works as a scoop at the same time, the book says: it takes the seed or pip laid bare in a pine-cone or a fleshy fruit.",
+      "on": [
+       "tool"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "eggs",
+        "from": "3–4",
+        "to": "3–4"
+       },
+       "whose": "A 1903 book’s words, for the American form."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book counts 3 to 4 eggs for the form it calls minor.",
+      "on": [
+       "eggs"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its usual nesting time is late summer, from June to September: that is when most kinds of conifer ripen their seeds. But where it finds a good crop of cones it may nest in any month.",
+      "on": [
+       "wp:Breeding_and_irruption/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book on the American form: it often nests in winter or early spring, when snow still covers the ground.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The same book: the nest sits in a fork or among the twigs of a tree, on a mass of twigs and strips of bark, and is felted inside with finer stuff.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is counted a nomad. The seed crop of conifers may differ a great deal from one year to the next, and when the cones fail where it is, it spreads far and wide to feed and to breed.",
+      "on": [
+       "wp:Breeding_and_irruption/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A few populations stay put and make no great journeys; the Newfoundland crossbill is one.",
+      "on": [
+       "wp:Breeding_and_irruption/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Outside the breeding season birds of different types may gather in one flock, and may also join crossbills of other species.",
+      "on": [
+       "wp:Breeding_and_irruption/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "A 1903 book on the American form: its flocks are unwary but timid, and usually include some birds of “the other species”, as the book puts it.",
+      "on": [
+       "flocks"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Birds of all types look essentially the same, but their calls and songs differ slightly. They are typically told apart by a one-note “chip” call, which they give often.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s5",
+       "wp:Taxonomy_and_systematics/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "N. Am., alpine and northerly",
+       "to": "N. Am., alpine and northerly"
+      }
+     },
+     {
+      "area": "su-USB",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "S. in most of the U. S. in winter",
+       "to": "S. in most of the U. S. in winter"
+      }
+     },
+     {
+      "area": "US-ME",
+      "kind": "all-year",
+      "word": {
+       "id": "map3",
+       "word": "range",
+       "from": "resident in Maine",
+       "to": "resident in Maine"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "frange",
+       "from": "on the table lands of Mexico",
+       "to": "on the table lands of Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "sometimes even to South Carolina and Louisiana",
+       "to": "sometimes even to South Carolina and Louisiana"
+      },
+      "why": "limits (“to”): the book says how far south it sometimes goes in winter"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "mountains S. to Georgia",
+       "to": "mountains S. to Georgia"
+      },
+      "why": "mountains and a limit (“S. to”): the book does not say it fills that state"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "in the Rocky and other mountains of the West",
+       "to": "in the Rocky and other mountains of the West"
+      },
+      "why": "mountains, which the map cannot fill. The map’s set has a “West (United States of America)”, which holds Alaska and Hawaii too; the book’s “the West” is not matched to it"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "frange",
+       "from": "Southern Rocky Mts.",
+       "to": "Southern Rocky Mts."
+      },
+      "why": "mountains; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "frange",
+       "from": "westward to the Sierras Nevadas",
+       "to": "westward to the Sierras Nevadas"
+      },
+      "why": "a limit (“to”), and mountains"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "frange",
+       "from": "to Guatemala",
+       "to": "to Guatemala"
+      },
+      "why": "a limit (“to”): the book says how far south that form goes"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "“All year” is the map’s word for the book’s “resident”; the map draws it for Maine. The book says “N. Am., alpine and northerly”; the map fills North America whole.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "con-europe",
+      "con-asia"
+     ],
+     "kind": "breeds",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding_and_irruption/p1/s1",
+      "from": "Eurasia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America is filled from a 1903 book on the birds of that continent; Europe and Asia for one word of Wikipedia’s, “Eurasia”. A land is filled whole, though the bird breeds in conifer forests.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across Eurasia and North America, in conifer forests.",
+      "on": [
+       "wp:Breeding_and_irruption/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the British Isles it arrives in numbers only very rarely; writers remarked on such arrivals as far back as the 13th century.",
+      "on": [
+       "wp:Breeding_and_irruption/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Out of these arrivals came lasting colonies of breeding birds: in England in the twentieth century, in Ireland more recently.",
+      "on": [
+       "wp:Breeding_and_irruption/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In many areas of its range it is counted irregular: it may be there in certain years and absent in others.",
+      "on": [
+       "wp:Breeding_and_irruption/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A chronicler wrote that in 1254 wonderful birds, never seen in England before, came in the fruit season and ate the pips of the apples and no other part.",
+      "on": [
+       "wp:Breeding_and_irruption/p3/s3",
+       "wp:Breeding_and_irruption/p3/s5",
+       "wp:Breeding_and_irruption/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "They had crossed beaks, he wrote, and with them they split the apples as if with forceps or a knife.",
+      "on": [
+       "wp:Breeding_and_irruption/p3/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Among the subspecies of Cyprus, North Africa and the Balearic islands the males are yellower, and in a Balkan type they are deep purple-pink. That only reflects the differing amounts of pigment in the cones they eat; the pigment passes into the feathers.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p5/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In captivity the European crossbill is well known to lose its red, says a 1903 book.",
+      "on": [
+       "captive"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Names and types",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In North America it is called the red crossbill, in Europe the common crossbill.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book calls one form of it the American Red Crossbill and another the Mexican Crossbill.",
+      "on": [
+       "H:s",
+       "H:f"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its scientific names: Loxia is from loxos, Ancient Greek for “crosswise”, and the Latin curvirostra means “curved bill”.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Carl Linnaeus, a Swedish naturalist, described it in 1758.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "About 10 types have been found so far in North America and 18 in Eurasia. Many keep to one kind of conifer, or to a few that are alike.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "They are called types because a call note is what tells them apart, and it has not yet been proven for all of them that their genes differ.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Three other crossbills, the Scottish, the parrot and the Cassia, were formerly counted as subspecies of it.",
+      "on": [
+       "wp:Identification/p2/s1",
+       "wp:Identification/p2/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A 1903 book on the American form: its flocks flutter and creep about in the foliage of cone-bearing trees.",
+   "on": [
+    "flocks"
+   ],
+   "why": "moved out for length; the same passage stands under Behaviour"
+  },
+  {
+   "say": "The call types are often told apart with the help of a computer; a practised watcher can learn to pick out the most distinctive of them by ear.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s7"
+   ],
+   "why": "moved out for length"
+  },
+  {
+   "say": "In 1593 an immense […] in the apple season and swallowed nothing but the pips.",
+   "on": [
+    "wp:Breeding_and_irruption/p3/s3",
+    "wp:Breeding_and_irruption/p3/s10"
+   ],
+   "why": "the second arrival told the same way; the page tells the first, of 1254"
+  },
+  {
+   "say": "The engraver Thomas […].",
+   "on": [
+    "wp:Breeding_and_irruption/p3/s4"
+   ],
+   "why": "a third date; the fun fact has one already"
+  },
+  {
+   "say": "The red crossbill […] spreading into the niches that the various species […] offer.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ],
+   "why": "hard to say plainly without the article’s terms"
+  },
+  {
+   "say": "At first sight the crossed bill looks like a deformity. The book calls it a handy tool.",
+   "on": [
+    "tool",
+    "nestlings"
+   ],
+   "why": "a fun fact of the first layout; the lead quotes the same passage"
+  },
+  {
+   "say": "Male crossbills are red; females are brown with an olive or yellowish tinge.",
+   "on": [
+    "sexes"
+   ],
+   "why": "the book’s word for the genus; the page gives Wikipedia’s colours and the book’s red of the American male"
+  },
+  {
+   "say": "Wikidata calls it active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "true of most small birds; nothing a reader would repeat"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Red crossbill”, the revision of 18 November 2026: no sentence speaks of either. Wikidata, item Q26552, as it stood on 20 September 2026: the status alone. Coues, 1903, vol. 1, pp. 384–386: nothing on either."
+  }
+ ],
+ "doubts": [
+  "Wikipedia’s article gives its measurements (a length, a weight, a wingspan) in a list under “Measurements:”, which the reader tool does not read: only running text has a place that can be cited. So the page shows the 1903 book’s length and wing (of the American form) and Wikidata’s wingspan, and no weight; it does not say that a weight was “not found”.",
+  "The length (“about 6.00” inches, 15.2 cm) and the wing (3.50 inches) stand in the book’s description of the grown male; the first layout names them the male’s, on a reader’s look at the print. The proved words do not hold the mark “♂”, so a second reader who is given the words alone cannot confirm “male”; the page says “How long” and “One wing” and says they are the book’s, for the American form.",
+  "The clutch: Wikipedia’s article gives none. The page shows the 1903 book’s words (“3–4”, of the American form) under “Eggs in a clutch” and adds in a line that Wikidata gives 3.5 (litter size, citing a paper on clutch size). The figure is a book’s exact words, not a figure of Wikipedia’s.",
+  "Nesting time: Wikipedia says typically late summer (June–September), the 1903 book often winter or early spring (of the American form). Both are shown, each with its source.",
+  "Wikidata’s wingspan (29 centimetre) names a web address as its source and no work; the first layout did not take it for that reason. By the rules of the pages in sections a statement with a reference of its own may be shown; it is shown as Wikidata’s. Wikidata’s only mass is 2.95 gram, marked as a weight at birth: not shown.",
+  "What the book says of the bill, the tongue, the nestlings and the food it says of the crossbills as a group (the genus); the lines say “crossbills” or name the book. Wikipedia’s two sentences on the bill also say “crossbills”.",
+  "S1: the book’s map is North America alone (a book on North American birds). Wikipedia’s sentence says it breeds “across North America […]”. The map’s set has no area named Eurasia; map_wikipedia proposes Europe and Asia (the two continents) as “breeds” for that one word, which fills very much land for it, as the book’s “N. Am.” fills North America whole. If the word may not stand for two areas, the fill goes and map_note stays as it is. England and Ireland are named outright (breeding colonies) and could be drawn alone; that would show two islands without the continent and was not proposed. map_note is true of the book’s map; map_note_s1 is the line for the map with Europe and Asia drawn.",
+  "S3: the article names no Red List status, no year and no threat; nothing to add to Wikidata’s status.",
+  "No food picture: the first layout put a pine tree under the book’s “pine seeds”, a stand-in (a reader of pictures saw a whole conifer and no seed). A second reader of these pages doubted the note that named it, so the food is said in two lines and no picture is shown.",
+  "Conservation has the status and one line (that the bird is irregular in many areas): the article has nothing on threats or numbers, and the sources’ list says so once."
+ ]
+}

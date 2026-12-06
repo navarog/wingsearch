@@ -1,0 +1,966 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "gran1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It stores acorns in a “granary”: hundreds to thousands of holes, each drilled by itself, usually in a big tree. Many populations do this.",
+   "key_sha256": "c47a75ee4a44eb8300118e73281bec72cfcd5bd838e2af94c7ec28dcd516c4dd",
+   "note": "The grounds say \"individually drilled storage holes\" but do not say who drills them. \"Each drilled by itself\" can be read as the bird drilling them itself, which goes beyond that; the rest (\"Many populations\", \"usually large trees\", \"hundreds to thousands\") holds."
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "gran1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fence posts, utility poles and pine cones may serve as well.",
+   "key_sha256": "1e1a0608be5fc64d809fcb5c858bc1932da42a4a470242e568f8e84c672e2f05",
+   "note": "The grounds list \"utility poles, pinecones […]\" among the woody structures used as granaries, so \"may serve as well\" is carried.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "gran2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each acorn is wedged in tight, which makes it harder for other animals to pull out.",
+   "key_sha256": "09f11a3e9209db7b9d4a730afa428762fa8d2daf63fac27e51ece6b5d616785f",
+   "note": "This matches \"wedged tightly ... so that they […].\"",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "gran2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1850s found the same: an acorn is fitted in so tightly that it is hard to get out.",
+   "key_sha256": "c8b2979af19ef0cb9754f48abab321133e295514a6de60077a73b336bef2507e",
+   "note": "Cassin's book is dated 1853–55, so \"1850s\" is right. It says \"so tightly fitted or driven in, that it is with difficulty extracted\", which the line follows.",
+   "rests_on": [
+    "c_holes"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "gran3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As the acorns dry they shrink. The birds keep checking the store and shift loose ones into smaller holes.",
+   "key_sha256": "422816b31541bea29dff25d587c2cede5d7b05cdadf9015b1bc2f7491033f888",
+   "note": "This matches \"As the acorns […].\"",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "gran4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A granary is used again every year, and the birds never stop adding holes.",
+   "key_sha256": "30d1ac607779aa57fc0be48d5b50a3d83179dcbb8ca8e5ca88678499620e33cf",
+   "note": "This matches \"The same granaries […].\"",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 20 cm",
+   "key_sha256": "d83626b145680824294cb565c3c5caf20ebde52fb997f7a2b3ed7928a144b4a5",
+   "note": "The grounds say \"a length of […]\", and the hedge and unit are kept.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, on average: 85 g",
+   "key_sha256": "82bde60d44986fafbfe96f8ad51d166f4f80e94469596299674bffa4012d90d6",
+   "note": "The grounds say \"an average weight […]\", and the figure, unit and the word \"average\" are kept.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail, wings, back and head are brownish-black; its rump, belly, throat and forehead are white.",
+   "key_sha256": "d1358e45faf36f630e361b073dda45ee7f0e74c5452fcdd721e68651d9f96b64",
+   "note": "This matches \"brownish-black head […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s red cap begins at the forehead; a female has a black patch between the two.",
+   "key_sha256": "f4400cc797bd15825b3aea6dd081d51d7e51f1a6b9b93395ab4212c4992b2964",
+   "note": "This matches \"adult males have […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fledglings have dark eyes at first; after a few months they are white.",
+   "key_sha256": "7f0f82f2d56be9e14bb01a0a77b5aeb20b8d101808bfda2a7850c67eb994de6a",
+   "note": "Grounds: \"initially dark in […].\" The line's \"after a few months they are white\" is a plainer wording that agrees with this.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in woods with oaks, near coasts and in foothills.",
+   "key_sha256": "5ee7ce5ddab72178d2ed0b9f249762bcc2eb5e7ee5b8f969a1585ad787885058",
+   "note": "Grounds: \"forested areas with […].\" The line drops the place names but adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the northern part of its range it may live low down. In Central America it is rarely met below 1,000 m, and it breeds as high as the trees go.",
+   "key_sha256": "9be3a4818d2668e7f9574e4819e012e71751819372448d90165a7913f6022edc",
+   "note": "Grounds: \"may occur at […].\" The hedges \"may\" and \"rarely\" are kept, and \"as high as the trees go\" renders \"timberline\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book says it is not particularly a bird of oak woods: its writer found it plentiful in the pine woods about Fort Whipple, where it breeds.",
+   "key_sha256": "22b3add8497770eaff5d2fb182713ff678c4e48f05716fdef0555dabc7b47c3d",
+   "note": "The 1903 book and the quoted words (\"not particularly a bird of oak woods… abundant in the pineries about Fort Whipple, where it breeds\") match. But the grounds say Coues wrote this of his \"Arizona Acorn Woodpecker\", and the line says it of the species as a whole."
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many kinds of food. Most of it is tree sap, insects and acorns, both green and ripe.",
+   "key_sha256": "a8a6e5a8993d34d4c538380e0b98fe6e4a6a5d718796533ab7701c9348406753",
+   "note": "Grounds: \"omnivorous and get […].\" The hedge \"most\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In California acorns are half of its diet or more; in New Mexico and Arizona a quarter to a half.",
+   "key_sha256": "ca7a2bb52842d1fb1da48cc90999d4c3173a61230f192c46b1bbd877e00c1fc2",
+   "note": "Grounds: \"50% or more […]\" in California, and \"25-50% of […]. Both figures are rendered faithfully.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it digs a hole into dead wood: a dead tree, or the dead part of one.",
+   "key_sha256": "76a0ab4bcc974bdcb5a5414e89012d08d68504dcb0056c4f99d88d42636f74c7",
+   "note": "Grounds: \"excavated in a […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where a group has two or more breeding females, one nest hole holds the eggs of them all.",
+   "key_sha256": "4cbc91c0ab9ffb5b936fd9eae8c1205e04d108cc48ac685a58d5b680a715bf89",
+   "note": "Grounds: \"In groups with […].\"",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before laying her own, a female usually destroys whatever eggs are already there. This stops once every female has begun to lay.",
+   "key_sha256": "37fd3b262849790d74077910de9a3731f1b5fdb5ae20cd7efe649214b9ad2776",
+   "note": "Grounds: \"A female usually […]\" and \"Once all the […].\" The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "group",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in one family group: up to 15 birds",
+   "key_sha256": "c1345c025b71f32d80342ec0f3a2ca4e3d0f13ce9e6fa43af3075598b3614867",
+   "note": "Grounds: \"family groups of […].\" The figure, the \"up to\" and the name all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "males",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding males in one group: up to 8 males",
+   "key_sha256": "1945642c084421812a822339d3a27075bd802922fd2c71bef3570ad4d54290fb",
+   "note": "The grounds say \"up to eight […]\" in a breeding coalition. The number, the \"up to\" and the subject all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "females",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females nesting together: up to 4 females",
+   "key_sha256": "00561ecc6bde8dba063b97beecf49b36d3bab97f67f32d49f229b0c5f4eb3e59",
+   "note": "The grounds say \"up to four […]\". The number, the hedge and the subject all match.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives and breeds in family groups. A group may be one pair, or several males and females that all breed, with young of earlier broods that help at the nest and do not breed.",
+   "key_sha256": "90c1bd08451176dd14714bd16ec4b6527963b8271e7b29dbf9966221b6809bf5",
+   "note": "The grounds say \"living and breeding […]\" and that groups \"range from […]\". They add \"nonbreeding 'helpers at […]\", which the line carries faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most nests, though, there is only one female that breeds, with 1 to 3 males.",
+   "key_sha256": "66017340fd0173e46894f0289da71381083d563936776e9ae28feda4e20d786d",
+   "note": "The line matches \"most nests consist […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a group the females that breed are usually sisters, and the males often brothers.",
+   "key_sha256": "62ab24258bea74c7a211a60c06aa6071796be553791f66a28c2a8b6d83fe7275",
+   "note": "The line keeps both hedges of \"breeder males are […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It defends what it has stored from squirrels, flickers, jays and other birds.",
+   "key_sha256": "b83b8c9dbbcd6b26a713a09ac89d2ad6e8726524b5285d1debc6ec3acb42d60f",
+   "note": "The grounds say \"defend their resources\", not that it defends what it has stored. \"what it has stored\" narrows and adds to \"resources\"."
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives all across Central America; northward its range reaches the west of the United States, southward parts of Colombia.",
+   "key_sha256": "0f593e4cac51b08a9d188ea4e59dd8f1d33776d7e3b2ec48fd6258ce14d879f7",
+   "note": "The line follows \"found across Central […]\". \"All across\" is only a plain restatement of \"across\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In south-eastern Arizona, where acorns are less sure, some pair up, build no granary and migrate when breeding is over; others stay as groups and keep one.",
+   "key_sha256": "e9323cdb3ade542f918d03499462a44a7a6538ebe7243d572619f2cd03f7b12b",
+   "note": "The source says the two strategies \"may occur\", and the line states them as plain fact, losing that hedge. The rest matches the grounds."
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like many other species, it is threatened where its habitat is lost or spoiled.",
+   "key_sha256": "b6a287ce69dba50bf10790999fc58ea877287532f579b4107dbe4156ab40d5b1",
+   "note": "The line matches \"like many other […]\".",
+   "rests_on": [
+    "wp:Threats_and_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In built-up areas, species that are not native compete with it for nest holes; that threat goes on.",
+   "key_sha256": "476f5f1660b12ba8bfd33b8653ff676cd93a66b9562e9e2bf863100d140fb684",
+   "note": "The line matches \"Competition for nest […]\".",
+   "rests_on": [
+    "wp:Threats_and_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its future depends on mature forests whose oaks can bear large crops, with places to nest, to roost and to store food.",
+   "key_sha256": "3be66c36fa100b885e6bc52469b10850f40b97f8d141691a9e78c5c6e49d49b1",
+   "note": "Grounds: conservation 'is dependent on' resources including 'mature forests with […]'. 'Its future depends on' is a plain restatement and adds nothing.",
+   "rests_on": [
+    "wp:Threats_and_status/p1/s3",
+    "wp:Threats_and_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call of the cartoon character Woody Woodpecker is believed to be copied from this bird’s; his looks come from another woodpecker.",
+   "key_sha256": "47103289ad15d7bc44a5772a6405601daaeebf241b8e1817e1cee194df399a16",
+   "note": "Grounds: Lantz 'is believed […]'. The line keeps the hedge 'believed'.",
+   "rests_on": [
+    "wp:Popular_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call sounds almost like laughing.",
+   "key_sha256": "4b248529ee4fbdad11ead5775300ec03e0ce337475ea54dc76eb6a608457194e",
+   "note": "Grounds: 'a call that […]'. The line keeps 'almost'.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With an acorn in every hole, the bark of a big pine looks as if it were studded with brass nails, says a book of the 1850s.",
+   "key_sha256": "db66079c8e8adc6689f809c6a6323487deaa2b81c556197c1e906ebab38a9006",
+   "note": "Cassin, 1853–55: 'one of which is placed in each hole' and 'the bark of a large pine … closely studded with brass nails'. 'A book of the 1850s' matches those years.",
+   "rests_on": [
+    "c_holes",
+    "c_nails"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1911 book found no wood-boring grubs in the birds it studied: this woodpecker seems to peck wood only to make places for storing food, not to find insects.",
+   "key_sha256": "ea2033f13d64529d8ae575734ae1dd6da92d74833706f42c7abb7c7938e30749",
+   "note": "Beal, 1911, says only 'No wood-boring larvæ were found' and does not say where they were looked for, so 'in the birds it studied' is an addition. The passage is also about the form bairdi, though 'seems' and 'only to make places for storing food' are kept."
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name, formicivorus, means “ant-eating”: Latin formica, an ant, and -vorus, eating.",
+   "key_sha256": "4e973eea94b45390c6502465095624cad2dc7059581d7aa54d0d7ffe022a3b42",
+   "note": "Wikipedia: 'Latin formica meaning […]\"'. Coues: 'Ant-eating'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "H:ks"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1911 book calls the name not well chosen: this bird eats fewer ants than most other woodpeckers.",
+   "key_sha256": "7942484146540fa2d07709b8f8449a6495f23c175601655d3ba32b9ca8942ce3",
+   "note": "Beal, 1911: 'is not well chosen, for it eats fewer ants than most other species of woodpeckers'. The source is a 1911 book, as the line says.",
+   "rests_on": [
+    "b_name"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "William Swainson, an English naturalist, described it for science in 1827 from a specimen taken in Mexico.",
+   "key_sha256": "b7de3af2c450fbc0e78fc2ab66413279cec3379839f9ad2c9f5e56057989d5a0",
+   "note": "Grounds: 'formally described in […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seven subspecies of it are recognised.",
+   "key_sha256": "c08683329cbb33ecf6e225e16b2d6264e54472a8e0b69e518ca1425924454bc3",
+   "note": "Grounds: 'Seven subspecies are recognised'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Old books give it other names: the Californian Woodpecker (1850s), the Ant-eating Woodpecker (1903), the California Woodpecker (1911).",
+   "key_sha256": "ca484e587a16d84435c9763157c28b53dec69c92666d433b99fc02ba0ffbcf3c",
+   "note": "Cassin (1853–55) heads it 'THE CALIFORNIAN WOODPECKER', Coues (1903) gives 'Ant-eating Woodpecker' under M. formicivorus, and Beal (1911, Pl. IV) has 'California Woodpecker'. The names and years match the grounds.",
+   "rests_on": [
+    "H:c",
+    "H:ks",
+    "b_cap"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each bar is a share of the food, as a book of 1911 found it for the California woodpecker. Together the three are not all of it.",
+   "key_sha256": "895bd9623622c3a0e0aac25f53b66c9a62a872bf5d8c01c1999172c2757d50bc",
+   "note": "Beal 1911 gives acorns 53.30, fruit 'a little less than 23' and ants 8.09 per cent of the food of the 'California woodpecker'. These come to about 84%, so 'not all of it' holds.",
+   "rests_on": [
+    "b_acorns",
+    "b_fruit",
+    "b_ants"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903 and stops at Mexico. Central America and Colombia, named in the line below, are not drawn.",
+   "key_sha256": "42ca007619616dfc3e502599a694da01781e2eef465e459146577d97101495e9",
+   "note": "The map's rule draws only US regions and Mexico ('S. into Mexico'), from Coues 1903. Central America and Colombia appear only in the line below ('found across Central America… South into parts […]') and are not drawn."
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The acorn store",
+   "key_sha256": "6b5408c4a03aa0a769061dd034cd318d0a44954923f4249d0b06f0a3b0c1ead0",
+   "note": "Everything under the title concerns storing acorns in 'granaries' with 'individually drilled storage holes', so 'The acorn store' claims nothing more."
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "8a912cdcf2aa8ca66cd6e335b4427d1685313096d317f4fbcd0e4e0aa4541bf9",
+   "note": "Coues's 'extent 18.00' (inches) is the spread of the wings and equals 45.7 cm.",
+   "rests_on": [
+    "k_ext"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book’s average of male and female, for the form it calls the Arizona Acorn Woodpecker.",
+   "key_sha256": "8e1df117e7ee7851c1d766aab38ca68ee2e0763e2bb52d1995b12e15ac4bb5ce",
+   "note": "Coues writes 'Length (average of ♂ ♀) 9.50; extent 18.00'. The parenthesis may qualify only the length, so it is unclear that the extent is also an average of male and female. The year 1903 and the name 'Arizona Acorn Woodpecker' match."
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "1788a5ba727f8132c7f2180be3e0f2a25633828d9065fabe3e7f300568967e5d",
+   "note": "Wikipedia gives 'a length of […]', matching 'about 20 cm'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "efb8a7531216361bc63df6670b6deba376b4be5b474b1db842c3ab688b10e20e",
+   "note": "'extent 18.00' is the wingspan, and 45.7 cm is that figure in metric.",
+   "rests_on": [
+    "k_ext"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ae15516baaae4674e058c8360bd96088dec06451bf66878b2681aa33cfdeb077",
+   "note": "What stands under the title is length, weight, wingspan and plumage and eye colour, all size and look.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "k_ext",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Acorns",
+   "key_sha256": "391a6045a474e3a7765b79f8056a698e47be0fd58b8ab748f12392fc22c25ba2",
+   "note": "'acorns… 53.30 per cent of the food of the year'.",
+   "rests_on": [
+    "b_acorns"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fruit",
+   "key_sha256": "e1f142c1899762b34be72232b9bc3b2d91a5d6e606244f70b1580b6858fd4702",
+   "note": "'Fruit amounts to a little less than 23 per cent'.",
+   "rests_on": [
+    "b_fruit"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ants",
+   "key_sha256": "81478226cc3cd2744851c9abd6f7b2041a929415ca25dafaf02ffb1509dfa428",
+   "note": "\"Ants amount to 8.09 per cent of the food\" supports the row name \"Ants\" over 8.09%. The figure is Beal's for the form bairdi, which the row name does not contradict.",
+   "rests_on": [
+    "b_ants"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "b514e76c3bac4300bd8fa784e5e17a2189baf64092cf2711f63b669bf4d3c386",
+   "note": "\"The eggs, four or five in number\" supports the title \"Eggs in a clutch\" over \"four or five\".",
+   "rests_on": [
+    "c_eggs"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words of a book of 1853–55.",
+   "key_sha256": "85dd86dd4a178abcd98ed3f9559b6adfef81e5b8c2fd2c82db497cbe8c35f9dc",
+   "note": "The grounds cite Cassin's \"Illustrations of the Birds of California…, 1853–55\", a book, so \"a book of 1853–55\" names the right kind of source and the right years.",
+   "rests_on": [
+    "c_eggs"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "\"The game card: nest: cavity.\" The lead-in \"On the game card, the nest is:\" claims no more than the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Family life",
+   "key_sha256": "57dc800ddc90fe7b74e50feb8fff75f3acde881850536e646441b5908cb492c6",
+   "note": "The lines under \"Family life\" rest on \"cooperative breeders, living […]\", the breeding coalitions, \"helpers at the nest\" and the sisters and brothers, so the title fits them. The defence line is less about family, but the title claims nothing beyond the grounds. That line's \"what it has stored\" goes past \"defend their resources\", a matter for its own check."
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "gran1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "It stores acorns in a “granary”, usually a big tree, with hundreds to thousands of separately drilled holes. Many populations do this.",
+   "key_sha256": "bf1702a102c1cda98be352b0165d2658e4442f73a04a5b0ba196bb6eb3784c91",
+   "note": "The source says granaries are \"usually large trees […]\". The line's \"usually a big tree\" drops the woody structures and so makes trees seem more usual than the source says."
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book says of its Arizona form that it is not particularly a bird of oak woods: the writer found it plentiful in the pine woods about Fort Whipple, where it breeds.",
+   "key_sha256": "e0ef39981b92e7439c215f744c1600042139607bac29311d38b79f16a222d3f7",
+   "note": "This matches Coues 1903 on the \"Arizona Acorn Woodpecker\": \"not particularly a bird of oak woods… abundant in the pineries about Fort Whipple, where it breeds\". Pineries is fairly rendered as pine woods.",
+   "rests_on": [
+    "k_pines"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It defends its resources against squirrels, flickers, jays and other birds.",
+   "key_sha256": "ba2d938d9232799c362540360effb04dc1ba7c4608a7baffa8e6c7b7516b1b90",
+   "note": "The source says \"defend their resources […]\". Only the order of the list has changed.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In south-eastern Arizona, where acorns are less sure, two ways of life may be found close together: some pair up, build no granary and migrate when breeding is over; others stay as groups and keep one.",
+   "key_sha256": "df07ae1e26203b554a4d4144e389bcb9b90b82942940d41f0ec06a1dfb9c337a",
+   "note": "The line keeps the hedge \"may occur within […]\" and \"acorn availability is […]\". It gives both ways of life as the source does.",
+   "rests_on": [
+    "wp:Food_and_feeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "A 1911 book on the California form reports that no wood-boring grubs were found. So this bird seems to peck wood only to make places for storing food, not to find insects.",
+   "key_sha256": "42561c306587165178f94235c13e208eecb48e8688427a6be73a9bef1a14511f",
+   "note": "The wording keeps \"seems to indicate\" and \"only to make places for storing food\", and the year 1911 is right. But the grounds say only \"of the form bairdi\" and never call it the California form."
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The acorn store",
+   "key_sha256": "204f807824fc9e508e9b48be5b18991d616decd0577b197865ff0dc9fdd86442",
+   "note": "Every line under \"The acorn store\" is about storing acorns in granaries, and the title claims nothing beyond that."
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "From a 1903 book, for the form it calls the Arizona Acorn Woodpecker.",
+   "key_sha256": "e1183717af4ea70c5ca2730bb645157a97c1577c9bab3fc3df40aa0cc610eb41",
+   "note": "The grounds are Coues, 1903, of the \"Arizona Acorn Woodpecker\", with \"extent 18.00\" (18 inches is 45.7 cm). The label's book, year and form name match.",
+   "rests_on": [
+    "k_ext"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Family life",
+   "key_sha256": "c4f2ad6cc541faf8340b0fe58249f39423891cb8cf6d52d819fd715e019d0707",
+   "note": "The lines under \"Family life\" are about family groups, breeding coalitions and kinship. The resource-defence line fits less well, but the title claims nothing false.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4",
+    "wp:Food_and_feeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "gran1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It stores acorns in a “granary”: usually a big tree or some other thing of wood, with hundreds to thousands of separately drilled holes. Many populations do this.",
+   "key_sha256": "b8cd7425f4fa3147c5fe0eaa18b30ba64dad04ece4cd124a9ee6006314b80cce",
+   "note": "The line keeps the source's hedges \"Many populations\" and \"usually large trees […]\" and its span \"hundreds to thousands […]\". \"Some other thing of wood\" is a plainer word for \"woody structures\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A 1911 book on the California woodpecker, a form of this bird, reports that no wood-boring grubs were found. So it seems to peck wood only to make places for storing food, not to find insects.",
+   "key_sha256": "d618bc22cc5b4d281891f32f192ba2e3d946883a041e7b0a5f4af934f64fb149",
+   "note": "The line matches \"No wood-boring larvæ were found\" and keeps the hedge of \"This seems to indicate ... not to find insects, but only to make places for storing food.\" The source is Beal's 1911 book, on the form bairdi, the California Woodpecker, as the line says.",
+   "rests_on": [
+    "b_larvae",
+    "H:b"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "The acorn store",
+   "key_sha256": "79b0e3fa2ad11d7243d3b952dac7d1c380b752d9d5092bb1b8802ef3517711a1",
+   "note": "The title \"The acorn store\" stands over lines on granaries where acorns are stored, wedged in, checked and moved. It claims nothing more than \"store acorns in 'granaries'\" and the related sentences say.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s1",
+    "wp:Food_and_feeding/p2/s6",
+    "c_holes",
+    "wp:Food_and_feeding/p2/s7",
+    "wp:Food_and_feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The United States and Mexico are filled from a book of 1903; Central America and Colombia from a sentence of Wikipedia’s. A land is filled whole, also where only parts of it are meant.",
+   "key_sha256": "75418c8f10d8259b4ab6b6ef39b25f8e418a2b64a3abbc7836264e3109ff32c0",
+   "note": "The book's lines (1903) name W. Texas, New Mexico, Arizona, California, Oregon, Mexico and N. Lower Cal. The Wikipedia sentence names Central America and \"parts of Colombia\". The map fills whole lands such as Texas and Colombia where only parts are meant, which is what the note says.",
+   "rests_on": [
+    "k_range",
+    "k_range",
+    "k_range",
+    "k_range",
+    "k_frange",
+    "k_frange",
+    "k_frange",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”.",
+   "key_sha256": "e562834866d3d0839dc2dcb3196ac534a3cbb9f946cfce20ecdea980ae744974",
+   "note": "\"It is found […]\" says the bird lives there, which carries the fill under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “parts of Colombia”.",
+   "key_sha256": "f225972b09a1574252879e975539906c3e7c38daf37c340e99c6d5c279ec9670",
+   "note": "\"South into parts […]\" says the bird is found in Colombia, though only in parts of it. The map's note discloses that whole lands are filled for parts.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e630ea814e96e0d8ddeb3bfdd47afa81dc079312191e70af68d994eca43647c8",
+   "note": "\"Threatened by habitat […]\" names a threat, not a Red List status or year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Threats_and_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "803",
+   "verdict": "true",
+   "line": "The United States and Mexico are filled from a book of 1903; Central America and Colombia from a sentence of Wikipedia’s. A land is filled whole, also where only parts of it are meant.",
+   "key_sha256": "8e31f0a3b734e5fac2601940723ccc9a3371de9d93af50d7386fde5e3b8eecf4",
+   "note": "The 1903 Coues passages name W. Texas, New Mexico, Arizona, \"S. into Mexico\", California, Oregon and N. Lower Cal. The Wikipedia sentence names \"across Central America\" and \"parts of Colombia\". The note's caveat that lands are filled whole where only parts are meant matches \"W. Texas\" and \"parts of Colombia\".",
+   "rests_on": [
+    "k_range",
+    "k_range",
+    "k_range",
+    "k_range",
+    "k_frange",
+    "k_frange",
+    "k_frange",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "803",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”.",
+   "key_sha256": "2c869527d0479cef257931e259caf0b401cb7344528deb3a9cce3cb6453e7f3c",
+   "note": "\"It is found […]\" says the bird lives throughout Central America, which carries the fill of Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama under \"Lives\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "Cherries stand for “Fruit”.",
+   "key_sha256": "111a34b7a3df464f9359f69734f7fb5c3fc73d30c80a0cc73681ff4116695cde",
+   "note": "The picture under “Fruit” is cherries (“Three round cherries hanging on long stalks”), held as a stand-in. The line only says the cherries stand for “Fruit” and does not claim the bird eats cherries.",
+   "rests_on": [
+    "b_acorns",
+    "b_fruit",
+    "b_ants"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 import { Locator, Page, Request } from '@playwright/test'
 import { test, expect, expectPath, searchBox, tiles, birdCount } from './fixtures'
 import { type Frame, watchThePage } from './page-watch'
+import { QUESTION as COOKIE_QUESTION } from './count-lines'
 
 // The page of a bird or a hummingbird card. It is the card's dialog at the size of the window:
 // a bar that stays at the top, and under it a sheet with the card, its name, what the card says
@@ -309,7 +310,7 @@ test('what the card says is under one line, which opens and closes from the keyb
 async function expectFoldTakesItsPress(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeInViewport({ ratio: 1 })
+  await expect(page.getByRole('region', { name: COOKIE_QUESTION })).toBeInViewport({ ratio: 1 })
   await tiles(page).first().locator('mat-card').click()
   await shown(page, BOOBY)
 
@@ -1186,7 +1187,7 @@ function misses(page: Page, selector: string): Promise<{ checked: number, misses
 async function expectBarTakesItsPresses(page: Page) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeInViewport({ ratio: 1 })
+  await expect(page.getByRole('region', { name: COOKIE_QUESTION })).toBeInViewport({ ratio: 1 })
   await page.getByRole('link', { name: /Rules question\?/ }).click()
   await finder(page).getByRole('button', { name: QUESTION, exact: true }).click()
   await expect(found(page).first()).toBeVisible()

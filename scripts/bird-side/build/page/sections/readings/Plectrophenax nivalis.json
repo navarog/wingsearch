@@ -1,0 +1,898 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "north1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No passerine in the world has been recorded farther north. This bird is a specialist of the Arctic: its breeding range runs right round it.",
+   "key_sha256": "d82f557796199e6626adeced848a644da8af52ecd1d3225bdb431020d75760fa",
+   "note": "\"the most northerly […]\" and \"an Arctic specialist […]\" carry both sentences. \"Runs right round it\" is a plain rendering of circumpolar.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "north2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The common raven aside, no passerine is able to winter so far north.",
+   "key_sha256": "a23b26a2c5da08dca30e511956753ffb5f7fdd269a805f64106a23204dfecc67",
+   "note": "\"No other passerine […]\" says the same thing.",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "north2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its lower legs are feathered, which most passerines’ are not: a fit for the harsh cold it lives in.",
+   "key_sha256": "a54dee6b80af3229aefa82f942c1eb7bf8e6c576be18391867b2e0db8084a4da",
+   "note": "\"Unlike most passerines […].\" \"Lower legs\" is a plainer word for tarsi, and the \"most\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "north3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males arrive first, at the start of April, when it can be as cold as −30 °C. The females come four to six weeks after them.",
+   "key_sha256": "d76ced563dea6484dd632e0f718f12faf31bf0251d37a64d59039aaa274ff87d",
+   "note": "\"males will arrive […]\" and \"Females will arrive […]\". The \"can\" is kept, and leaving out the snow melt is an omission only.",
+   "rests_on": [
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 15 cm",
+   "key_sha256": "5b6dab8359da999b278d9d5dd0f2f9e4ae850f217400bb1d216e2b00999965c3",
+   "note": "\"It measures 15 cm\" gives the same figure and unit, and it is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 32–38 cm",
+   "key_sha256": "ee3934fc2a8a404676acb19b1c0fee78a446b9f787b42ed5951d7002e0a6cade",
+   "note": "\"a wingspan of […]\" gives the same span and unit, and the figure is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 30–40 g",
+   "key_sha256": "629b55565ca02ae455b307c3d5fd9b1620a2077556522527786ee3fb07a9f42b",
+   "note": "\"weights 30 to […]\" gives the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding male is white, with a black back and black wingtips. Her wingtips are black too, but the black feathers of her back have brown edges.",
+   "key_sha256": "cbc213a08b87bb0c791031401d089972f6b4fd1f1e2fdc3934571a4ce6f8e051",
+   "note": "\"during the breeding […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the tundra of the Arctic, very far to the north.",
+   "key_sha256": "64e0064d34ef911f106e8859a1dc04ae96c19677be4075af44a99c49b22f0164",
+   "note": "\"lives in very […]\" carries this; \"very far to the north\" renders \"very high latitudes\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To breed it looks for rocky places in the Arctic, and also for ground rich in plants: wet meadows of sedge, for one.",
+   "key_sha256": "fb6db898a66bbc0515ab6fb2ad2881286e69ad599d6a6850dd2a0dec5748e784",
+   "note": "\"looks for rocky […]\" and \"also look for […]\" carry both parts. The sedge meadows are given as one example, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In winter it looks for open country: farms, bare fields and the shores of lakes.",
+   "key_sha256": "6790dc1867bdbf67c4c0aa559282adf57d6485cf90fd6ee65fd67126e1756fcf",
+   "note": "The source says \"open habitats such […]\". The line's colon list after \"open country\" can be read as the full list, which loses \"such as\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From autumn to spring it eats weeds of many kinds and the seeds of grasses. In the snow it gathers seeds from the lower stems.",
+   "key_sha256": "24a18bb909adc06b51c66bb80fe961558e7c30f2f4d947cfef610e4499afd52e",
+   "note": "Matches \"From the fall […]\" and \"forage in the […]\". Leaving out the named weeds is allowed.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer its food includes animals without backbones, such as butterflies, flies, wasps and spiders. The nestlings are fed on such animals alone.",
+   "key_sha256": "63651d210801c9160a9aeaa518ad23343a44bd4af84a959855020cfc01f640bb",
+   "note": "Matches \"diet includes … invertebrates such as […]\" and \"nestlings are fed […]\". Leaving out true bugs is allowed.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch: 12–13 days",
+   "key_sha256": "bb325c745e38078a9a97afe445d7d97e86092744db2c119098f2ef5f5ed19c3a",
+   "note": "The source says \"hatch in 12 […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days more until the young can fly: 12–14 days",
+   "key_sha256": "4b6a093e0cdd4ee6ac4139e2e0a1e9a99d1bad03e86b1efeb1619f2830359469",
+   "note": "The source says \"ready to fly […]\"; \"days more\" matches \"a further\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hides its nest in a hole, such as a crack in rock: the tundra’s low plants give no cover from enemies.",
+   "key_sha256": "1c3f84494cb6819e4b73f4beed6ec3fb9c90af63131722408b90c05bf61e277b",
+   "note": "Carried by \"nests in cavities\", \"rock cracks and fissures\" and \"vegetation in the […] … exposed to predators\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the nest is made of dry grass and moss, and lined with a few hairs and many feathers, above all the Ptarmigan’s.",
+   "key_sha256": "5fc6c5a481f42952cdd599f14c7b2169c325e3ebaf03b7c819236cfc758233f3",
+   "note": "Saunders' 1899 Manual says \"formed of dry grass and moss, lined with a few hairs and many feathers—especially those of the Ptarmigan\"; the line has the right kind of source and year.",
+   "rests_on": [
+    "lining"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are blue-green with brown spots. It lays them as soon as the air is warmer than 0 °C.",
+   "key_sha256": "04e870c9138afdf6b375bd32d72b709ce0866fbc233b26eab480e4c9aec1c336",
+   "note": "Matches \"blue-green, spotted […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male starts to sing as soon as he reaches the breeding grounds, and stops once he has found a mate. Females choose their mates by their rate of singing.",
+   "key_sha256": "d5473c2acd415570eea5057c763a0db12cd39bb0765ccd53b0e8f515b74c0f7e",
+   "note": "Matches \"start singing as […]\" and \"choose their mates […]\".",
+   "rests_on": [
+    "wp:Vocalizations/p2/s3",
+    "wp:Vocalizations/p2/s7"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on the ground: it walks, it runs, and when it must it can hop.",
+   "key_sha256": "a8190197ccd2fc6db936c71c487ce488161ee282a43e196c243e8feb8c2f59c7",
+   "note": "Matches \"ground-dwelling, and […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: it runs fast, and has often been seen perched on trees.",
+   "key_sha256": "11f7f0be3a42ea22b1534dc567474424bd405caa1d9346e5e1ab0565334de4c5",
+   "note": "The grounds say \"runs with rapidity\" and \"has frequently been observed to perch on trees\". The source is Saunders's 1899 Manual, a book of 1899 as the line says.",
+   "rests_on": [
+    "runs"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it gathers in moving flocks, which can be hundreds strong.",
+   "key_sha256": "0589a4815e7fb03d35138f2fa04c38df2269c4e004dcfd6ee0663ee8ed8b4df3",
+   "note": "The grounds say it \"overwinter[s]… and forms moving […]\", and the line keeps the \"can\".",
+   "rests_on": [
+    "wp:Migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found on the tundra of the high Arctic: in North America and on Ellesmere Island, in the north of Greenland, in Iceland, Norway, Russia and Siberia, and on Scotland’s higher mountains.",
+   "key_sha256": "9be54d243bd1cc962508da19cc868f1cd9e1e5accf033f12eb9e99da44ebff78",
+   "note": "Every place in the line is in the grounds' list: \"high Arctic tundra […]\". Leaving out Novaya Zemlya and […] is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it moves to the temperate lands of the north, right round the globe: southern Canada, the north of the United States, northern Europe’s coasts and plains, and eastwards as far as central Asia.",
+   "key_sha256": "c3d6b54c70f29405c6dbd7780f48cc7fc20ede8afeb212cb5a692e32bc358751",
+   "note": "The grounds say it \"migrates to the […]\". The line keeps all of this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A few small groups live cut off from the rest on the tops of high mountains that lie south of the Arctic, the Cairngorms in the middle of Scotland among them.",
+   "key_sha256": "cf3f55a2ae2a5a6082990aab1dccd5589e4ae8cbd41b0f8f9cde48827cde363f",
+   "note": "The grounds say \"small isolated populations […]\". The line leaves out the other places but adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several signs suggest that a changing climate could have an important effect on its numbers.",
+   "key_sha256": "fe5f7de33ab84adbea184de1fc4aad2ebe68215d6bf32d49af916d9cafbede60",
+   "note": "The grounds say \"Several indices suggest […]\". The line drops \"potentially\" but keeps \"suggest… could\", so it stays hedged.",
+   "rests_on": [
+    "wp:Effects_of_climate_change_on_snow_bunting_populations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Warmer springs, studies have shown, make it breed early, out of step with the peak of its food, so that fewer hatchlings do well.",
+   "key_sha256": "dfb09f88aad541bf32c96a6578ee38c20dbada7d96274bb5083531bdd3a72d94",
+   "note": "The grounds say \"Studies have shown […]\", which the line matches.",
+   "rests_on": [
+    "wp:Effects_of_climate_change_on_snow_bunting_populations/p1/s5"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches spiders that lie basking by tossing stones about.",
+   "key_sha256": "8c90b09cc484d7d2d905cfe2ce1ff011eb0e273ebe41653529b79eaa40ec0fab",
+   "note": "The grounds say they \"prey on basking […] the line says the same.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates by night and can sense the Earth’s magnetic field to steer by.",
+   "key_sha256": "41eff01b9a047129b20de2c515708cd4a81674213c1432461d6fe534a53abbc5",
+   "note": "The grounds say \"The migration is […]\", which the line matches.",
+   "rests_on": [
+    "wp:Migration/p3/s1"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring it grows no new feathers, though many other passerines do. The brown edges of its feathers wear off, and the black middles that are left are its breeding colours.",
+   "key_sha256": "a0b04f1a31a492a7bf1d2eef6422ddcca274b79307e917cfcd12394657459bfe",
+   "note": "The grounds say \"do not moult […]\". \"Grows no new feathers\" is a plain-word rendering of \"do not moult\".",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nivalis, the second half of its scientific name, means “snow-white” in Latin.",
+   "key_sha256": "e21d1686b013f227a6afa34c054277fb8339791ea8635ba97f7d85563c04183e",
+   "note": "The grounds say \"the specific nivalis […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first half, Plectrophenax, is from two Ancient Greek words, for “cock’s spur” and “imposter”.",
+   "key_sha256": "524b59bc590ac6419f3916480a0ac889f2cc58576165b8c83f512d10e0bb0a41",
+   "note": "The grounds say \"Plectrophenax is from […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, formally described it in 1758.",
+   "key_sha256": "aa7acfcafc111435e736b1f00d3ebafa81a8eee7d17c128210a62475c00891c3",
+   "note": "The grounds say \"formally described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that in its autumn dress it has been called the “Tawny Bunting”.",
+   "key_sha256": "d47bc850a66542f5d1799c5dee16ce7766e7cef2e096ae3f49cf14b65b1a4468",
+   "note": "Saunders 1899 describes the bird \"In autumn\" with feathers \"broadly edged with pale chestnut\", and says \"in this state it has been called the 'Tawny Bunting'\". \"This state\" reads as that autumn dress.",
+   "rests_on": [
+    "tawny",
+    "figured"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1899 book’s. A beetle stands for “insects”.",
+   "key_sha256": "993ae8dfac6ecbf99e3f228fcf45502df590ee932925e5c423545f53e4c52756",
+   "note": "The words \"insects\" and \"seeds\" come from Saunders 1899: \"feed principally on mosquitoes and other insects ... live on seeds\". The picture under \"insects\" is a scarab beetle, which the grounds call a stand-in.",
+   "rests_on": [
+    "food",
+    "food"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The British Islands, the Færoes, Spitsbergen, Iceland and Siberia are filled from a book of 1899. Norway and Russia, and the Netherlands, Germany, Poland and Ukraine as winter lands, are filled for two sentences of Wikipedia’s; each land is filled whole. North America and Greenland, which the lines below name, are not drawn.",
+   "key_sha256": "b5f113f29eb85a9b7ec03012f68f45d2f34920e368c33d066aa708ff99562b70",
+   "note": "The map's rule lists the British Islands (UK, Ireland), Faroe Islands, Svalbard, Iceland and Russia in Asia from the 1899 book. Norway, Russia, the Netherlands, Germany, Poland and Ukraine are filled from the two Wikipedia sentences, and North America and Greenland are not among the filled lands; the note says only that much.",
+   "rests_on": [
+    "visitor",
+    "scotland",
+    "north",
+    "arctic",
+    "arctic",
+    "north",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Norway” and “Russia” are filled and listed under “Lives”, for these words of Wikipedia’s: “Norway, Russia”.",
+   "key_sha256": "a3f3f27ddc467637cbc3114a71a89c370230bd9d4be6b9690e3ddafe452d4b20",
+   "note": "The sentence says \"This species is […] ... Norway, Russia\". Filling all of Russia goes beyond \"high Arctic tundra\", but the note on the page says each land is filled whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Netherlands”, “Germany”, “Poland” and “Ukraine” are filled and listed under “Winters”, for these words of Wikipedia’s: “the Netherlands, Germany, Poland, Ukraine”.",
+   "key_sha256": "f8e20665aa5077e275acc71b0e6a8234d2feb2291304c9277205f45cd801389d",
+   "note": "The sentence says \"During the winter […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Found nesting on Grinell Land, at",
+   "key_sha256": "307d3f9c6ad30035617b53951799dd9b2f9043e799a1662a33e1bcae4f0fab47",
+   "note": "The grounds say \"Col. Feilden found them nesting on Grinell Land in 82° 33' N\".",
+   "rests_on": [
+    "north"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "By a Col. Feilden, an 1899 book says.",
+   "key_sha256": "7493a615dcea5ee50cf27be183cc4612b6729d06df353038ebe8b0a80284bdae",
+   "note": "Saunders 1899 says \"Col. Feilden found them nesting on Grinell Land\".",
+   "rests_on": [
+    "north"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The farthest north",
+   "key_sha256": "bf7e746a9da0ec3c341a67312d16b05020a133c669951412e686d4269d1d92b8",
+   "note": "The grounds say the bird is 'the most […]' and that it winters farther north than any other passerine except the common raven. The bare title 'The farthest north' drops both 'passerine' and 'recorded', so it can be read as a claim over all birds.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s2",
+    "north",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s10",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "ae4f78afdd3bd37224b71355f91cda2353deb7cd0095bc8eaff2655a1c09b0da",
+   "note": "'It measures 15 cm', set apart from the wingspan, is the bird's length, and the row shows 15 cm.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "d54f7a000ef1614cb785a89c5234f2fc402bc22a1cd38c0d4689b1d7a1538e73",
+   "note": "'a wingspan of […]' matches the row 'Its wings, spread: 32–38 cm'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "51c8a123bb97cfbac016825eae9adc7f32ca840497105de3191406d2af9c14b6",
+   "note": "Under this title stand the measurements and weight ('15 cm', '32–38 cm', '30 to 40 grams') and the plumage description, which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "c92fb95b6400bc535adc4cc975669dd4c4f90dc17eb02db7040a70abca7d4a88",
+   "note": "'the 4–6 eggs' gives the number of eggs laid, which the label plainly calls a clutch, and the figure is 4–6.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From an 1899 book.",
+   "key_sha256": "930b103f8df8808182b05dff296f9d9ccd86800b7ee078bd9811992e735b8c69",
+   "note": "The source is a book, Saunders' 'An Illustrated Manual of British Birds, 1899', which matches 'an 1899 book'.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the eggs hatch",
+   "key_sha256": "e4577b1c2cc8463160e4f86b878e0e675386c697f4eb29540dd81d1290d8c729",
+   "note": "'hatch in 12 […]' matches the row's 12–13 days.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the page shows 'cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call and its song, in Wikipedia’s words",
+   "key_sha256": "17e96703e90ddbc5a24636805ff1c09cc66a40f286957f95fd885b8e89538004",
+   "note": "The block quotes Wikipedia's sentence word for word: 'The call is […]'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8fbf385ad1f5eb7fcfdee440660a08fdb0583abd85c2222896ad6a4634d20d6e",
+   "note": "Under the title stand the call and song, singing and mate choice, walking, running and hopping, perching, and winter flocks. These are behaviour and voice, and each line keeps its grounds, e.g. 'frequently been observed' becomes 'often been seen'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p2/s3",
+    "wp:Vocalizations/p2/s7",
+    "wp:Description/p1/s2",
+    "runs",
+    "wp:Migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In winter it looks for open country, such as farms, bare fields and the shores of lakes.",
+   "key_sha256": "35527a3609881b590bab4f5168b894b63141d69bd617894536da3e0ee6f9a13d",
+   "note": "The grounds say \"In the winter […]\". The line only uses plainer words for this and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The most northerly passerine on record",
+   "key_sha256": "fbae8ad83b16efdeb804781864a8eebb36b15d6ad12971823170954794c4c18c",
+   "note": "The grounds say \"The snow bunting […]\", which carries \"most northerly passerine on record\". The other statements under the title (Arctic range, wintering farthest north apart from the raven, feathered tarsi, spring arrival) do not go against it.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s2",
+    "north",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s10",
+    "wp:Migration/p1/s2",
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The British Islands, the Færoes, Spitsbergen, Iceland and Siberia are filled from a book of 1899. For two sentences of Wikipedia’s the map adds the main part of Norway and the part of Russia that lies in Europe, and, as winter lands, the Netherlands, Germany, Poland and Ukraine; each is filled whole. North America and Greenland, which the lines below name, are not drawn.",
+   "key_sha256": "980ba5144307bb9675b63e52a7ce1d9c7d6f8480e4b5d88d914526dd8167f081",
+   "note": "The map description matches the note. It lists the Faroes, Svalbard, Scotland, the UK/Ireland, Iceland and Russia in Asia from Saunders 1899. Norway (main part) and Russia (in Europe) are under Lives, and the Netherlands, Germany, Poland and Ukraine under Winters, for the two Wikipedia sentences. North America and Greenland are not among the filled lands. The note openly says each land is filled whole.",
+   "rests_on": [
+    "visitor",
+    "scotland",
+    "north",
+    "arctic",
+    "arctic",
+    "north",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the areas “Norway (main part)” and “Russia (in Europe)” are filled and listed under “Lives”, for these words of Wikipedia’s: “Norway, Russia”.",
+   "key_sha256": "935c9f1eb3ef9cbfe9c63a029dcd18b60d54b681bd5e213150bf86be72b0b482",
+   "note": "The sentence says only \"found in the […] … Norway, Russia\". It names the bird in these lands, but limits it to their high Arctic tundra. Filling the whole main part of Norway and all of European Russia can be read to claim more than that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The British Islands, the Færoes, Spitsbergen, Iceland and Siberia are filled from a book of 1899. For a sentence of Wikipedia’s the map adds four winter lands, the Netherlands, Germany, Poland and Ukraine, each filled whole. North America and Greenland, which the lines below name, are not drawn.",
+   "key_sha256": "685999b397927eccb254684b4eb55cbdfc67d4262ab41082bf1618cdffa7c38f",
+   "note": "The map lists UK, Ireland, Scotland, Faroe Islands, Svalbard, Iceland and Russia (in Asia), which match Saunders' 1899 book ('British Islands', 'Færoes', 'Spitsbergen', 'Siberia', 'throughout the year in Iceland'). Netherlands, Germany, Poland and Ukraine are listed as Winters from the Wikipedia winter sentence, and North America and Greenland, named in the lines below, do not appear among the drawn lands.",
+   "rests_on": [
+    "visitor",
+    "scotland",
+    "north",
+    "arctic",
+    "arctic",
+    "north",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "call1",
+   "kind": "say",
+   "round": "824",
+   "verdict": "true",
+   "line": "Its call is a rippling whistle that sets it apart.",
+   "key_sha256": "5d020887b47bb9322e2e3c088d89f3ca8c6a13a97b1ec286486b00fa2155a4f7",
+   "note": "\"The call is […]\" carries \"a rippling whistle that sets it apart\"; \"distinctive\" is said in plainer words.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1899 book’s. A beetle stands for “insects”, a sprouting seed for “seeds”.",
+   "key_sha256": "f440071c6ffa750ddeba1f086fe06c0d4040cf0439b1cea47ec3671d1996aa82",
+   "note": "The words \"insects\" and \"seeds\" come from Saunders' 1899 Illustrated Manual. The pictures, a scarab beetle and a sprouting bean, are rightly called stand-ins for those words.",
+   "rests_on": [
+    "food",
+    "food"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "824",
+   "verdict": "true",
+   "line": "Its song, in Wikipedia’s words",
+   "key_sha256": "635714dd0a2cebefd73abe2e2dbfe3b34bbf3bb7d3c124849289de2d73d94326",
+   "note": "Under it stands only \"the song is […]\", which is Wikipedia's sentence word for word.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "824",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4907634f57c37d0e8f8acc64ddcb8515ddfa651b9647e1b426cc0d9c3bac8a7f",
+   "note": "What stands under the title is song, call, ground-dwelling movement, perching and winter flocking. All of these are behaviour or voice, so the title claims nothing more than its grounds.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p2/s3",
+    "wp:Vocalizations/p2/s7",
+    "wp:Vocalizations/p1/s1",
+    "wp:Description/p1/s2",
+    "runs",
+    "wp:Migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "The breeding male is white, with a black back and black wingtips. The female’s wingtips are black too, but the black feathers of her back have brown edges.",
+   "key_sha256": "873b353cdb7ff1640e4383bee78e6279e99ab6bf40e829c1ab48238d02a9f8e0",
+   "note": "Grounds: 'during the breeding […].' The line matches this and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "It is found on the tundra of the high Arctic, in North America and on Ellesmere Island, in the north of Greenland, in Iceland, Norway, Russia and Siberia; Scotland’s higher mountains are on the list too.",
+   "key_sha256": "56b3ca6a4542ca8792d3c1ddf33c28a3fec556d85ae254eb52603971754c30ec",
+   "note": "Grounds: 'found in the […]…'. Every place the line names is in the sentence; leaving out Novaya Zemlya and […] is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "The British Islands, the Færoes, Spitsbergen, Iceland and Siberia are filled from a book of 1899. For a sentence of Wikipedia’s the map adds four winter lands, the Netherlands, Germany, Poland and Ukraine, each filled whole. North America and Greenland, which the lines below name, are not drawn.",
+   "key_sha256": "4d073490ea2e0b4b65cdbea04720e3f151698b0545650395f77df56ff9eb4d88",
+   "note": "The map's own account fills the UK, Ireland, the Faroes, Svalbard, Iceland and Russia in Asia from the 1899 Saunders book. It adds Netherlands, Germany, Poland and Ukraine as winter lands from the Wikipedia sentence 'Great Britain, the […]'. North America and Greenland appear in no fill.",
+   "rests_on": [
+    "visitor",
+    "scotland",
+    "north",
+    "arctic",
+    "arctic",
+    "north",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Plectrophenax nivalis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6f7f35b1fb0041c0bf4c692f4fb7e652b4fc3fd2f80a4ec003bc877c227b2511",
+   "note": "The title stands over the length '15 cm', the wingspan '32–38 cm', the weight '30 to 40 grams' and the plumage sentence. 'Size and look' names exactly these and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7"
+   ]
+  }
+ ]
+}
