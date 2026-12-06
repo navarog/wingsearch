@@ -219,8 +219,10 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await page.goto(`./card/${OSPREY.id}?nest=platform&fanart=on`)
     await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText(OSPREY.name)
     await expect.poll(() => address(page)).toBe(`card/${OSPREY.id}?nest=platform`)
-    // A bird's page still says what the Fan Art card is like: that is not the filter.
-    await expect(page.getByRole('dialog').locator('.fan-art')).toHaveCount(1)
+    // The bird's page is whole, with its "Fan art" part: that is not the filter. (The part says
+    // nothing of the bird's card in the Fan Art Pack, of which the site has no picture.)
+    await expect(page.getByRole('dialog').locator('app-fan-art')).toHaveCount(1)
+    await expect(page.getByRole('dialog').locator('app-fan-art')).not.toContainText('Fan Art Pack')
 
     const close = page.getByRole('dialog').getByRole('button', { name: 'Close' })
     await expect(close).toHaveCount(1)

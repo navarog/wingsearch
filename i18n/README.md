@@ -104,9 +104,9 @@ Write a code exactly as the table, or the English text of the same card, has it,
 | Official ruling| Heading of a ruling in the rulings section that has no heading of its own |
 | Applies to| Introduces the list of cards a ruling applies to |
 | Show less| Collapses that list of cards once it has been expanded |
-| Fan Art Pack| The name of the Wingspan Fan Art Pack, the publisher's pack of 255 alternate-art bird cards. Heads the section about a bird's Fan Art card on the bird's page. It also labels the filter for those birds, which the site does not show for now. Use the name the pack is sold under in your language, if it has one |
+| Fan Art Pack| The name of the Wingspan Fan Art Pack, the publisher's pack of 255 alternate-art bird cards. It labels the filter for those birds, which the site does not show for now, so the site shows this text nowhere; the row is kept for when the filter comes back. Use the name the pack is sold under in your language, if it has one |
 | Birds with a Fan Art Pack card| Tooltip of that filter. The filter is hidden for now, so the site shows this text nowhere; the row is kept for when the filter comes back |
-| Beak direction| Introduces the two beak directions below, shown when a bird's Fan Art card faces a different way from its regular card. On a card's page it is also read out to a screen reader, with `Neither`, for a bird whose beak faces neither way |
+| Beak direction| Introduces the two beak directions below, shown on a bird's page, with the card's other facts, when the bird's Fan Art card faces a different way from its regular card. On a card's page it is also read out to a screen reader, with `Neither`, for a bird whose beak faces neither way |
 | Fan Art card| The bird's card in the Fan Art Pack |
 | Regular card| The bird's card in the base game or the expansion it comes from |
 | Neither| Stands in for the beak icon when a card's beak points neither left nor right |
@@ -173,7 +173,7 @@ Write a code exactly as the table, or the English text of the same card, has it,
 
 `Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
 
-The seven Fan Art rows are not printed on a card either: they label the site's own Fan Art Pack filter and the section about the Fan Art card on a bird's page. The filter is hidden for now, so `Birds with a Fan Art Pack card` is shown nowhere and `Fan Art Pack` only as that section's heading; the rows stay, and the filter reads them again when it comes back. Please translate them like any other label. Only the Fan Art cards' flavour text stays in English, because the card data has it in English only.
+The seven Fan Art rows are not printed on a card either: they label the site's own Fan Art Pack filter and the lines on a bird's page about the beak of its Fan Art card. The filter is hidden for now, so `Fan Art Pack` and `Birds with a Fan Art Pack card` are shown nowhere; the rows stay, and the filter reads them again when it comes back. Please translate them like any other label.
 
 The five cookie banner rows label the banner a first-time visitor sees and the footer link that brings it back.
 

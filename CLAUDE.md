@@ -53,7 +53,7 @@ and the rulings view (~91% statement coverage of the store).
 it exists because the one effect is a class field initialized from a constructor parameter property,
 which a compiler-flag default silently broke during the Angular 22 upgrade (see below).
 `src/app/store/fan-art.spec.ts`,
-`bird-card-detail.component.spec.ts` and `search.component.spec.ts` cover the Fan Art Pack filter and detail section;
+`bird-card-detail.component.spec.ts` and `search.component.spec.ts` cover the Fan Art Pack filter and what a bird's page tells of the pack's card;
 the two component specs are the first to render or construct a component outside the store,
 and they are why the coverage figure now includes component files.
 The Fan Art Pack filter is hidden behind a flag (see "The Fan Art Pack"),
@@ -72,7 +72,12 @@ the part being the same for every choice of "Bird display",
 a file of the players' pictures that is late,
 cannot be fetched or holds a record the site cannot credit,
 a request for that file that does not answer (what a page that waits is told, and when),
-and the part on a card its page goes on to after a file that could not be fetched.
+the part on a card its page goes on to after a file that could not be fetched,
+and the part's rule on every bird and hummingbird card of the site:
+nothing in the part under no picture,
+and on a bird without a picture the sentence that it has no fan art,
+followed by the link (`src/app/fan-art/part-rule.ts` is the rule as a function of the part as it is drawn, and the spec plants a fault of each kind to see that the rule finds it).
+`src/app/bird-card/pack-beak/pack-beak.component.spec.ts` holds the line about the beak of a bird's Fan Art Pack card to the birds whose pack card faces another way, and to its words and symbols.
 `bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place),
 `src/app/bird-card/card-tiles/card-tiles.component.spec.ts` holds the tiles under that fold and the power in words as their last row,
 `src/app/store/card-words.spec.ts` holds what the page's tiles and power say to the card data,
@@ -203,11 +208,12 @@ the switch's template is under the flag's `@if`,
 and the card data's three columns,
 the strings in every language file,
 the switch's analytics event and its icon are still there.
-`test/card-page.test.mjs` holds two things about a bird's page that are about files beside the app:
+`test/card-page.test.mjs` holds three things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
 with the fold's line translated in all eleven and the tiles handing over no word of their own,
-and no group the worker fetches by itself reaches a plate or the plates' credits,
-and the plates' pictures are kept as a data group and not as hashed files (see "A bird's page").
+no group the worker fetches by itself reaches a plate or the plates' credits,
+and the plates' pictures are kept as a data group and not as hashed files (see "A bird's page"),
+and every colour and the measure that the stylesheet of a part of the page names as the page's own does has the page's value.
 `test/fan-art-section.test.mjs` holds the "Fan art" part of a bird's page to the files beside the app (see "The Fan art part of a bird's page"):
 the link to the issue form names the bird and the card and nothing else,
 for every card,
@@ -219,8 +225,12 @@ the part has words for everything the import of a player's picture can write int
 and for nothing else:
 a name and a link for a licence,
 and for the artist's permission a sentence that names no licence;
+the part's template writes a credit in one place,
+under a picture's place,
+and the sentence that there is no fan art wherever there is no picture;
 every string of the part is a row of every language file;
-and the pages written at build time have the app's link and say the part in the app's words.
+the pages written at build time have the app's link and say the part in the app's words;
+and the line about the beak of the Fan Art Pack's card is said there in the app's words too.
 `test/plate-boxes.test.mjs` holds the two files a card's page frames its plate with to the pictures (see "The page frames the bird" under "The historical plates"):
 it reads every picture of the pack again,
 from the file's own bytes,
@@ -510,6 +520,8 @@ what the first screen holds at 1280×800 and 1920×1080,
 the fold over what the card says at both sizes (closed when the page opens, the power in words as its last row and nowhere else beside the drawn card),
 that with the cookie question unanswered the fold's line takes a press at its middle and just inside each end at 1280,
 1000 and 390px,
+that the line under it about the beak of the bird's Fan Art Pack card has nothing lying over it there,
+with the fold closed and open,
 and every link,
 button and fold line of the page a press at its middle,
 the two folds and the row of bonus cards on a phone,
@@ -523,7 +535,8 @@ the way back to the question from a card that was opened from one,
 and that a visitor who has not chosen the historical plates gets no plate on the page and that none is asked for.
 `e2e/fan-art-section.spec.ts` holds the "Fan art" part of that page (see "The Fan art part of a bird's page"):
 a bird with Robbie's drawing,
-one with a card in the Fan Art Pack,
+one with a card in the Fan Art Pack and no picture,
+whose part says that there is no fan art yet and nothing of the pack,
 one with a made-up picture from a player and one with nothing,
 each with the silhouettes and with two other choices of "Bird display",
 where the part has to be the same;
@@ -540,17 +553,33 @@ with the part about the bird itself after it on a bird that has one;
 that nothing moves when the pictures arrive,
 with the card's place measured;
 the page waiting for the players' file,
+a file that comes after the page is shown,
+with nothing of the bird and with a picture of it,
 a file that never answers,
 which holds the first page of a visit and none after it,
 an open page that goes on to another card after a file that could not be fetched,
 and a picture that does not arrive;
-and the part as text on the page a card's address is served with.
+and the part on the page a card's address is served with,
+in a browser that runs no script:
+each credit under its picture,
+or the sentence,
+and the beak of the pack's card with the card's facts;
+and that page in a browser that runs the app,
+with the app's scripts held back:
+the drawing with its credit,
+no wider than it is drawn with the stylesheet held back too,
+and asked for once by the served page and the app's part together.
 `e2e/card-page-scrollbar.spec.ts` is the one spec that runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
 `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
 of the cards with the longest strings in each other language and of the cards with the widest values at more widths between 320px and 1920px,
 and fails on anything that reaches sideways past its box,
 a broken picture,
-an empty heading or a heading with nothing under it;
+an empty heading or a heading with nothing under it,
+on a "Fan art" part that has a heading,
+a credit or a note under no picture,
+or that has no picture and does not say "No fan art for this bird yet." with the link after it (the part's rule, `part-rule.ts`, read in the page),
+and on a page that tells the beak of a Fan Art Pack card where the bird has none that faces another way,
+or does not tell it where the bird has one;
 then,
 with the historical plates chosen,
 the page of every card that has one,
@@ -962,10 +991,16 @@ It fails rather than skips when there is no build.
 what the generator writes for a bird with Robbie's drawing,
 with a player's picture,
 with a card in the Fan Art Pack and with nothing,
+that each credit is written under its picture,
 that a player's name is written as text and a link only where it is an `https` address,
 and on the build that every bird's and hummingbird's page has the part once,
 with its link,
-and no bonus card's page has it.
+that on every one of them the part is a picture with its credit or the sentence that there is none,
+then the link,
+and nothing else (the test prints how many pages show a picture and how many say the sentence),
+that each picture a page names is a file of the build,
+that the beak of the pack's card is told with the card's facts on the birds where it counts another way,
+and that no bonus card's page has the part.
 `PAGES_DIR=.preview/wingsearch npm run test:pages` checks a preview build instead.
 Note `npm run preview` serves with http-server, which answers an unknown path under `/wingsearch/` with an empty 404 instead of `wingsearch/404.html`; Pages serves the project's `404.html`.
 
@@ -1918,7 +1953,7 @@ A bonus card keeps its dialog.
   and so is one begun in the margin beside the sheet and let go on the text.
 - **The sheet is a grid of parts, and an empty part is not rendered, heading and all.**
   `.rail` (the card, and under it the species links),
-  `.head` (the name, native and scientific names, the fold over what the card says),
+  `.head` (the name, native and scientific names, the fold over what the card says, and under it, on the birds that have one, the line about another beak on the Fan Art Pack's card),
   `.how` (the appendix entry),
   `app-bonus-strip`,
   `.rulings`,
@@ -1968,6 +2003,19 @@ A bonus card keeps its dialog.
   no power reached past its band,
   and the smallest letters were 10px (Japanese and Portuguese, on a phone 320px wide).
   `e2e/every-card.spec.ts` holds every bird's row to saying what its drawn card says.
+- **Under the fold, 40 birds have a line about another beak** (`app-pack-beak`, [src/app/bird-card/pack-beak/](src/app/bird-card/pack-beak/)).
+  The Fan Art Pack's card of those birds has a beak that counts another way than the card's own (see "The Fan Art Pack"),
+  and the page says so where it tells the card's facts:
+  "Beak direction",
+  the two cards,
+  each with its beak symbols or "Neither",
+  and "The beak filter uses the regular card."
+  It stood in the "Fan art" part until 6 December 2026, under a heading and a credit of the pack's card that had no picture over them (see "The Fan art part of a bird's page").
+  It is outside the fold and in sight when the page opens: the fold holds what the drawn card says, and this is about a card that is not drawn.
+  Every other bird's page, and every hummingbird's, has nothing there.
+  Its words are rows the sheets had, read through `words()`, and its styles are in a stylesheet of its own, because the page's is near the size at which the build warns.
+  That stylesheet writes the page's ink, its soft brown and its measure again, as the other parts of the page do theirs; `test/card-page.test.mjs` holds each copy to the page's value.
+  The page written at build time says the same in one sentence of words, after the card's facts (`describePackBeak` in `tools/card-pages/card-pages.mjs`).
 - **The bar names the card only while the page's heading is out of view.**
   An `IntersectionObserver` rooted in the scroller,
   with the bar's height taken off the top,
@@ -2140,8 +2188,9 @@ A bonus card keeps its dialog.
   and the page gives it back when it is shown,
   if what had it is still in the page and the visitor has not moved it since.
   **The page also waits for the file of the players' pictures** (`assets/data/community-art.json`, asked for once a visit):
-  the "Fan art" part draws those pictures from it and says from it that a bird has none,
-  so a page shown before the file had answered would change under the reader.
+  the "Fan art" part draws those pictures from it,
+  and until then a bird the site has no other picture of says that it has none,
+  so a page shown before the file had answered would change under the reader where the file has a picture of the bird.
   Every card after the first of a visit has the answer at once, and a file that cannot be fetched is an answer too.
   **A request that does not answer is waited for once in a visit.**
   One request serves the visit, so without a limit of its own a request that never answered held every card's page for the three seconds (3.0 s each for four cards of one visit, against 0.1 to 0.2 s).
@@ -2918,7 +2967,9 @@ the list on a first visit,
 a search that finds nothing,
 the filter panel with its switches off and on,
 the list of expansions with one switched off,
-a bonus card and a bird's page.
+a bonus card,
+a bird's page,
+and the line about another beak on the page of a bird that has one.
 Nothing else is held by it: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
 The bird side of a bird's page is held to the same line by its own spec, `e2e/bird-side.spec.ts`, with every box behind a small "i" opened.
 `e2e/contrast.ts` is the measure: for every text, its colour and each ground under it, at the strength the elements above give them.
@@ -3703,17 +3754,20 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     the switch's analytics event (`Toggle fan art`) and its icon in the icon font,
     `displayedStats.fanArtCards`,
     which nothing shows meanwhile,
-    and the "Fan Art Pack" part of a bird's page (below),
-    which says what the Fan Art card is like and filters nothing.
+    and the line of a bird's page about the beak of the pack's card (below),
+    which says something about the card and filters nothing.
 - The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest: bonus cards pass, hummingbirds do not.
   Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it.
   `displayedStats.fanArtCards` is the count on its toggle.
-- A bird's page shows the Fan Art flavour text,
-  under the small heading "Fan Art Pack" inside its "Fan art" part (next section),
-  and both beak directions where they score differently:
-  40 birds,
-  judged by left/right the way the beak filter reads a card,
-  so the Great Crested Grebe's `LL` → `L` does not count.
+- A bird's page shows both beak directions where they score differently: 40 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.
+  The line stands with the card's facts, under the fold (see "A bird's page").
+  **The page shows nothing else of the pack's card.**
+  Until 6 December 2026 its "Fan art" part had a small heading "Fan Art Pack" with the card's flavour text under it,
+  which on most cards is the credit of the card's artist,
+  and the site has no picture of any card of the pack.
+  On 245 birds the part was that heading, that credit and no picture, and it did not say that the bird has no fan art (reported by the site's owner, 6 Dec 2026).
+  The flavour text is still in the card data, and nothing shows it.
+  **Wherever the pack's credit is shown again, the pack's picture is shown with it.**
 - The beak filter keeps reading the regular card's `Beak direction` whether the Fan Art filter is on or not.
   A player may own the Fan Art card and still be holding the regular one; the detail says which way each faces.
 - The flavour text exists in English only.
@@ -3732,18 +3786,65 @@ the part about the bird itself:
 `app-fan-art`,
 in [src/app/fan-art/](src/app/fan-art/).
 A bonus card's dialog has none.
-It holds,
+It holds the pictures the site has of the bird,
 in this order,
-whatever the bird has:
+each with its credit under it:
 Robbie's drawing with the credit the pack's note gives him;
-the pictures players sent (see "Bird art sent by players"),
+and the pictures players sent (see "Bird art sent by players"),
 each with its sender's name,
 its licence (or, where the artist gave the site a permission and no licence, the sentence that says so) and "adapted to fit the card",
-the oldest first;
-and what the Fan Art Pack adds to the card,
-under a small heading of its own (`h3`; the site has no picture of the pack's card).
-A bird with none of the three gets "No fan art for this bird yet."
+the oldest first.
+A bird the site has no picture of gets "No fan art for this bird yet."
 Last, always, comes the link "Submit your art" and one line under it about what sending a picture takes.
+
+- **Nothing in the part stands under no picture: no heading, no credit, no note.**
+  The part is its heading, then the pictures or the sentence that there are none, then the link and its note, and nothing else has a place in it.
+  It used to end with a block about the publisher's Fan Art Pack, a small heading and the pack card's flavour text, and the site has no picture of the pack's cards.
+  On a bird without a picture the part was then its heading,
+  "Fan Art Pack",
+  the name of an artist and the link,
+  and read as a part whose picture had not loaded (reported by the site's owner, 6 Dec 2026).
+  The block is gone, and the beak of the pack's card, which it also told, is with the card's facts (see "A bird's page").
+  **Whatever is added to the part has a picture over it, or is not added.**
+  [src/app/fan-art/part-rule.ts](src/app/fan-art/part-rule.ts) is the rule as a function of the part as it is drawn (`partFaults`):
+  it names every element of the part that is none of those things,
+  a credit that is not under a picture's place,
+  a place without a picture,
+  a part without a picture that does not say so,
+  and a sentence that the link does not follow.
+  **The heading,
+  the sentence,
+  the link and the note are the four lines that stand without a picture,
+  so each is held to its own words**:
+  the rule names anything that is put into one of them and a line that says something else,
+  because a credit written into the note,
+  or in the place of its words,
+  is a credit under no picture all the same.
+  **The part is everything its element draws,
+  and its lines are in one section of it**:
+  the rule is handed the part's element,
+  `app-fan-art`,
+  and names what stands in it beside that section too,
+  before it,
+  after it or around it:
+  an element that says anything,
+  words written straight into the part,
+  and a second section.
+  While it read the section alone, a credit written into the part's template after the section passed on every card.
+  The tests hand the rule the words (in the browser test of every card, in the language of the page), and the pages written at build time are held to the same lines letter for letter, the note once.
+  The app does not use it.
+  `fan-art.spec.ts` draws the part of every bird and hummingbird card and reads it with the rule,
+  `e2e/every-card.spec.ts` reads the part of every card's page with it in a browser,
+  and `tools/card-pages/fan-art.test.mjs` holds the pages written at build time to the same,
+  in their own text.
+  **A place whose picture did not arrive keeps its credit** (below), and the rule names such a place as a fault.
+  The tests that read every bird draw every picture from a file the site has, so they meet no such place; the picture that does not arrive has a spec and a browser test of its own.
+  **The sentence is said wherever the part has no picture to show**,
+  also while the players' file has not answered and when it could not be fetched:
+  the part does not know then whether a player has sent a picture of the bird,
+  and says what the site has.
+  It used to say nothing then, which left the heading over the link alone.
+  When the file then comes with a picture of the bird, the picture takes the sentence's place.
 
 - **It does not follow "Bird display".**
   That choice is about the cards, and the card at the top of the page still follows it.
@@ -3766,11 +3867,10 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   while the part kept the answer it was made with,
   a page whose first card could not fetch the file showed no player's picture and no "No fan art for this bird yet." on any card after it,
   though the file had been fetched for them.
-  Until the file has answered,
-  and when it could not be fetched,
-  the part does not say that a bird has nothing;
-  after the page's three seconds the page is shown without the answer,
-  and when the file then arrives the part changes in sight and what is under it moves.
+  Until the file has answered, and when it could not be fetched, the part shows what the site has without it: Robbie's drawing, or the sentence that the bird has no fan art (see the rule above).
+  After the page's three seconds the page is shown without the answer,
+  and when the file then arrives with a picture of the bird the part changes in sight and what is under it moves;
+  a file that has nothing of the bird changes nothing.
   A request that has not answered within those three seconds is not waited for by any later page of the visit (see "A bird's page"),
   so on each of those pages the part can change in sight in the same way when the file comes.
   The pack holds one picture a bird today (the record file is keyed by card id),
@@ -3795,8 +3895,9 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   The part shows such a picture on the bird's page and nowhere else:
   the link-preview pictures are drawn from the card,
   which the part's pictures are never on,
-  and the pages written at build time have the credit as text and no picture.
-  `test/fan-art-section.test.mjs` fails on an `innerHTML` in the part's template other than the beak symbols of the Fan Art Pack.
+  and the page written at build time is the bird's page too,
+  served at the bird's own address (see below).
+  `test/fan-art-section.test.mjs` fails on an `innerHTML` in the part's template.
 - **Nothing moves when a picture arrives.**
   A picture's place (`.frame`) has the shape of its file from the start (671×1028 for Robbie's drawings, 680×1020 for a player's picture, written in `fan-art.ts`),
   at most 220px wide and never wider than the page's column.
@@ -3814,20 +3915,34 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   None is translated yet, so every language shows them in English.
   The three sentences with a place in them (`{bird}`, `{artist}`, `{name}`) are filled in after the translation, and a translation that has lost a place is not used.
   `fan-art-words.ts` imports nothing, so that the tests under `node --test` and the strings' script can read it as it is.
-- **The pages written at build time have the part as text** (`renderFanArt` in `tools/card-pages/card-pages.mjs`):
+- **The pages written at build time have the same part** (`renderFanArt` in `tools/card-pages/card-pages.mjs`):
   the heading,
-  one line of credit for each picture,
-  the Fan Art Pack's flavour text and beaks,
+  each picture with its line of credit under it,
   or the sentence that there is nothing,
   and the same link.
+  **The picture is a plain `<img>`, for whoever is shown that page**: a reader without scripts, for whom it is the page, and a browser that runs the app, until the app starts.
+  Inside `<noscript>` only the first of the two would get it, and the second would show the credit of a bird that has a picture without the picture until the app had started.
+  Such a browser asks for the picture while it reads the page,
+  and the app's own part then draws it without asking again:
+  one request for the drawing on a card's own address,
+  in the test browser too,
+  which keeps no file from one request to the next (measured in ten loads at each of the two sizes).
+  **The size written on the picture is the size it is drawn at** (220px wide, `FAN_ART_WIDE`, in the shape of its file) and not the file's:
+  the stylesheet that narrows a picture arrives after the page is first drawn,
+  and the file is 671 or 680px wide,
+  wider than a phone's screen.
+  Until that stylesheet is there the picture and its credit are in one row of the list, and with it the credit stands under the picture.
+  Until 6 December 2026 these pages had every credit as text and no picture.
+  The beak of the Fan Art Pack's card is one sentence after the card's facts (`renderPackBeak`).
   The generator has its own copy of the words and of the link's function; `test/fan-art-section.test.mjs` holds the two to each other for every card.
 - **Offline.**
   The players' file is in the service worker's lazy group,
   like the species links' file:
   on a visit without a connection that never had it,
-  the part shows Robbie's drawing where the worker has it,
-  the Fan Art Pack's note and the link,
-  and neither a player's picture nor the sentence that there is nothing.
+  the part shows Robbie's drawing where the worker has it (where it has not, the drawing's place is empty over its credit),
+  on a bird without a drawing the sentence that there is no fan art yet,
+  and the link,
+  and no player's picture.
   A player's picture would be one more line of `ngsw.json` each, as files of the `assets` group.
   `test/offline-pictures.test.mjs` pins that the folder has no picture yet (`NO_PICTURE_YET`); the pin fails with the first picture, which is the day to decide how the worker keeps them.
 
