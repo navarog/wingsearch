@@ -280,8 +280,22 @@ a second reading that is not of the present words,
 a fault for each kind of source,
 the map's mark and a stroke on the map,
 a script,
-a handler and a link that runs a script.
-Both scripts are plain Python with no package to install and make no request; on a machine without `python3` the two tests are skipped and say so, and in the workflow they are never skipped.
+a handler,
+a link that runs a script and a rule in a map's style for the page around the part.
+A fault that changes one statement,
+one text or one file is found only by a finding that names that place,
+and the script tries that measure on itself:
+a fault at one statement,
+asked for at another,
+must not count.
+It runs `scripts/bird-side/test_take_in.py`,
+which makes a hand-over of the repository's own pages in a folder of temporary files and runs `take-in.py --check` on it and on changed copies:
+as it was given out nothing changes,
+a changed word names its bird and its statement and no other bird,
+a bird less is named as taken out,
+and a file on neither list,
+a pinned source and a page the record lacks are each refused.
+The three scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
 It also holds the folders to holding no pinned source,
 the first layout's generator to being gone,
 the app's lists of the markup it lets in to the check's,
@@ -517,6 +531,8 @@ at the widths where the layout changes from 320 to 1920px,
 with the historical plates chosen and with the reader's text at 20px;
 the boxes from the keyboard and by presses on a first visit;
 the row of the parts' names;
+the part in a guessed bird's card over the daily puzzle,
+where the row's names carry the card's address and not the puzzle's;
 when a picture and the lands of the map are asked for,
 and a map whose lands come late;
 that every bird's map draws no stroke but the coast's and passes the build's own measure of its pixels;
@@ -528,7 +544,9 @@ which is refused whole;
 which fonts the part alone asks for;
 that analytics is told nothing;
 that a bird without the part asks for nothing of it;
-that with the historical plates chosen nothing under a page's plate moves when the plate's credit arrives;
+that with the historical plates chosen nothing under a page's plate moves when the plate's credit arrives,
+on every bird that has the part and a plate,
+read from the two files the build ships;
 that nothing of the part is drawn while its page is held back;
 that nothing drawn is at another place when the part arrives after its page is shown;
 that every text of the part and of its boxes stands out from its ground as the page's own text has to;
@@ -2163,10 +2181,12 @@ The first layout of this part, for three birds and from old books alone, is gone
   a map that is not what the rule draws from the bird's list,
   and markup that could run or fetch anything.
   It also puts each page together again from the repository's pieces and holds it to the SHA-256 of the page that was handed over.
-  `scripts/bird-side/test_check.py` plants faults in memory and fails on one the check does not name.
+  `scripts/bird-side/test_check.py` plants faults in memory and fails on one the check does not name, at the statement, the text or the file where the fault has such a place.
+  `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
 - **Which checks run where.**
-  In the workflow, inside `npm run test:data`: `check.py`, with the build's own tests of the map's rule, of every page's map and of the base's borders, and `test_check.py`.
+  In the workflow, inside `npm run test:data`: `check.py`, with the build's own tests of the map's rule, of every page's map and of the base's borders, `test_check.py` and `test_take_in.py`.
   They are plain Python with no package and make no request, so the workflow's runner needs `python3` and nothing else for them.
+  `check.py` names every test of the build's that skips itself, with the reason: the three that draw a page in a browser are not run there, and the browser tests run their measure.
   In the workflow's browser tests: the part as a browser draws it, and the build's measure of every map's pixels (`scripts/bird-side/site-maps.py`).
   **Only where the pinned sources are**,
   by hand (`BIRD_SIDE_SOURCES=<folder> python3 -I scripts/bird-side/with-sources.py`, which `test/bird-side-sources.test.mjs` runs when that variable is set):
@@ -2177,6 +2197,20 @@ The first layout of this part, for three birds and from old books alone, is gone
   and with `--red` the build's planted faults.
   One test of the base's borders reads Natural Earth's layers (49 MB, not in the repository) and runs only with `NATURAL_EARTH_DIR` set; `check.py` says that it left it out.
   So the workflow cannot see whether a line is true to Wikipedia's sentence: it holds every page to the hash of the page that was passed where the sentences are.
+  **Those hashes are a file of the repository, `scripts/bird-side/taken-in.json`, so they hold a page only against a change that leaves that file alone.**
+  A change that rewords a statement in the bird's file,
+  in its line of the record,
+  in the build's spec and in the `line` of its second reading,
+  and puts the hashes of `taken-in.json` right,
+  passes `check.py`:
+  the reading's key,
+  which ties it to its grounds,
+  is read only by `with-sources.py`.
+  So a pull request that changes `taken-in.json`,
+  or any file it lists,
+  without being a take-in is for its reader to refuse,
+  or to run `with-sources.py` on where the pinned sources are;
+  nothing in the workflow does that for them.
 - **Which birds have one is in the bundle; what a bird's says is fetched.**
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   Keyed by scientific name, like the species links, because ids are positional.
@@ -2195,6 +2229,12 @@ The first layout of this part, for three birds and from old books alone, is gone
   and only then moves the nodes into the page.
   One thing out of the lists and the whole part is refused, with a line in the console that says why: a part with a piece taken out would not be the part that was passed.
   The lists are the check's (`TAGS` and `ATTRIBUTES` in `check.py`), and `test/bird-side.test.mjs` holds the two to each other and the component to using no `innerHTML`.
+  **A map's own `<style>` is read for what it may hold, not for what it may not.**
+  A style sheet in a drawing holds for the whole page, so one that neither ran nor fetched anything could still restyle the page around the part.
+  Each of its rules has to begin at a map (the map's class, the group of its lands, the id of a bird's own lands) and go down from there,
+  and may set only a fill,
+  a stroke and how the map lies in its place (`MAP_SELECTOR`, `MAP_PROPERTIES` and `MAP_VALUE`, the same in the app and in the check).
+  A newer hand-over whose maps set something else is refused by the check when it is taken in, and the lists are then widened in both files, on purpose.
   It is safe because only files of the repository's own making go that way, each held to the record before a commit can be merged: no text of a visitor, of an address or of another host.
   `e2e/bird-side.spec.ts` plants a script, a handler and a `javascript:` link in a bird's file as it is served and requires that nothing of the part is drawn and nothing runs.
 - **The frame is the site's, and it is small.**
@@ -2245,7 +2285,13 @@ The first layout of this part, for three birds and from old books alone, is gone
   A test that means the species links asks for `app-species-links`, not for the page's one `navigation`.
 - **A name of the row at the top scrolls the page; it adds no entry to the history.**
   The page scrolls inside the dialog under a bar that stays, and its address is the card's, so the component scrolls the section under the bar itself and gives it the keyboard.
-  The link's `href` is the page's own address with the section's fragment, for a reader who opens it in a tab of its own; a page that is opened with such a fragment does not scroll to it.
+  The link's `href` is the card's own address (`card/<id>`, with what the address bar holds of the view) and the section's fragment,
+  for a reader who opens it in a tab of its own;
+  a page that is opened with such a fragment does not scroll to it.
+  It is the card's and not the address bar's,
+  because the two differ in one place:
+  a guessed bird's card is open over the daily puzzle at the puzzle's address,
+  and with the address bar's a name opened in a tab of its own opened the puzzle and not the bird.
   A link that leaves the site (to Wikipedia, Wikidata, the Internet Archive, the licences) opens a tab of its own with `noopener noreferrer`, like a ruling's source.
 - **A picture and the lands of the map are asked for when their place comes near, by an observer of the component's own.**
   The part is at the end of a long page.
