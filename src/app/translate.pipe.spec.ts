@@ -106,6 +106,20 @@ describe('TranslatePipe', () => {
       expect(german.read()).toEqual(ONCE)
     })
 
+    it('reads it no more when something else in the store changes', () => {
+      const german = counted(40, 'Deutsch')
+      list(40)
+      arrive(german.file)
+      expect(german.read()).toEqual(ONCE)
+
+      // A search, a scroll: the store has a new state, and the language file in it is the one it had.
+      store.setState({ app: { translatedContent: german.file, scrollDisabled: true } })
+      store.setState({ app: { translatedContent: german.file, scrollDisabled: false } })
+
+      expect(german.read()).toEqual(ONCE)
+      expect(pipe().transform('Text 7')).toBe('Deutsch 7')
+    })
+
     it('reads the next language file once too, and not for a list that was closed', () => {
       const german = counted(40, 'Deutsch')
       arrive(german.file)
@@ -199,11 +213,29 @@ describe('TranslatePipe', () => {
       expect(list(3).shown()).toEqual(['Text 0', 'Text 1', 'Zwei'])
     })
 
+    // The table is made with the first pipe and kept for as long as the page is open, so in the
+    // next two the pipe is there before the first file: a table that has held the rows of one
+    // language must not keep them when the next file arrives.
     it('and for every text once the site is back in English', () => {
-      arrive({ Decline: { Translated: 'Ablehnen' } })
+      const asked = pipe()
+      arrive({ Decline: { Translated: 'Ablehnen' }, Accept: { Translated: 'Annehmen' } })
+      expect(asked.transform('Decline')).toBe('Ablehnen')
+
       arrive({})
 
-      expect(pipe().transform('Decline')).toBe('Decline')
+      expect(asked.transform('Decline')).toBe('Decline')
+      expect(pipe().transform('Accept')).toBe('Accept')
+    })
+
+    it('and for a text that the language before had a row for and the next one has not', () => {
+      const asked = pipe()
+      arrive({ Decline: { Translated: 'Ablehnen' }, Accept: { Translated: 'Annehmen' } })
+      expect(asked.transform('Accept')).toBe('Annehmen')
+
+      arrive({ Decline: { Translated: 'Odrzuć' } })
+
+      expect(asked.transform('Decline')).toBe('Odrzuć')
+      expect(asked.transform('Accept')).toBe('Accept')
     })
   })
 
