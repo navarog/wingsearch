@@ -1400,7 +1400,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
 
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  const question = page.getByRole('region', { name: 'May we count your visit?' })
+  const question = page.getByRole('region', { name: QUESTION })
   await expect(question).toBeVisible()
   // The plates whose scan is under a licence that asks for credit, by the build's own file of
   // credits (the test asks for it, not the page): their credits have a second link.
