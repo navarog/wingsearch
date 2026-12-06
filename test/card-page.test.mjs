@@ -30,6 +30,8 @@ const TEMPLATES = [
   'src/app/bird-card/bird-card-detail/bird-card-detail.component.html',
   'src/app/bird-card/card-page-bar/card-page-bar.component.html',
   'src/app/bird-card/card-tiles/card-tiles.component.html',
+  // The "Fan art" part, which holds what the page says of the Fan Art Pack.
+  'src/app/fan-art/fan-art.component.html',
 ];
 const PLATE_TEMPLATE = 'src/app/page-plate/page-plate.component.html';
 const wordsOf = file => [...read(file).matchAll(/words\('((?:[^'\\]|\\.)+)'\)/g)].map(([, text]) => text.replace(/\\'/g, '\''));
