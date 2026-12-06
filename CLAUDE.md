@@ -103,6 +103,13 @@ including its rule with the filter panel,
 and `sentence-search.eval.spec.ts`,
 which measures the search on 398 queries and holds it to floors.
 `src/app/ruling-source.pipe.spec.ts` checks that every site the rulings cite has a spoken name (see "Routing and card detail").
+`src/app/translate.pipe.spec.ts` holds the pipe that says a text in the visitor's language (see "Internationalization"):
+that the rows of a language file are read once,
+however many pipes there are and whether they were made before the file arrived or after it,
+that the table of a long language file is ready in well under a second,
+that a key the file writes with another kind of space is found by the text with a plain one,
+that a text without a translation comes back in English,
+and that what reads its words through a method is drawn again when the language file arrives after it is on screen.
 `src/app/offline-files.spec.ts` covers handing the files a first visit has loaded to the service worker (see "What the service worker keeps for a visit without a connection").
 `src/app/store/view-address.spec.ts` and `src/app/view-address.service.spec.ts` cover the view kept in the address,
 and the rules question kept there with it:
@@ -1731,6 +1738,20 @@ There is no compile-time locale build.
   then run `scripts/transform/sync-i18n-sheets.py`,
   which propagates it into every language's `Other` sheet (before that existed, ten of the eleven were nine rows behind the template and no translator had ever been shown them).
   (One existing key, `of cards`, contains a non-breaking space; the pipe normalizes NBSP and friends to plain spaces when it builds its lookup, so don't "fix" the spreadsheet.)
+
+  **Every pipe reads one table.**
+  A template makes a pipe for every `| translate` it holds, and a list makes one for every row.
+  Each pipe used to build a table of its own from the language file:
+  when it was made,
+  and again at every language file that arrived for as long as the page was open,
+  because a pipe stayed subscribed to the store after its template was gone.
+  And it built the table by copying it once for every row of the file.
+  The list of plate credits makes a pipe for each of its rows.
+  In German it took 3.3 to 4.3 s to appear where the English one took 0.1 s,
+  and the next change of language after it took as long again (six takes each at 1280×800 and at 390×844, on a busy machine, 6 Dec 2026).
+  `TranslatedWords` in `translate.pipe.ts` now holds the one table, in a signal: it is built once for a language file, in one pass over its rows, and every pipe reads it.
+  The German list then appears as fast as the English one.
+  It is provided in the root injector by its own decorator and reads the store there, so nothing in `app.module.ts` names it.
 
   **The pipe is pure.**
   `| translate` in a template runs once for a string and not again when the language file arrives or the language is changed.
