@@ -19,7 +19,8 @@ It copies the repository's build to a folder of its own and there
      Earth's layers (the one test that reads them is left out of the workflow's check);
   4. with --scrub <git ref>: runs build/tools/sections_handover.py on every file that differs from that commit or
      is not yet in a commit, laid beside the pinned articles: no sentence of Wikipedia's whole outside a marked
-     block, and no path of a machine, in anything that is about to be committed;
+     block, and no path of a machine, in anything that is about to be committed. Of a file that commit already
+     has, the lines this change adds are read and no other: what that commit holds is not about to be committed;
   5. with --red: runs the build's own planted faults (build/page/red_run_sections.py; all of them take hours, so
      names of changes can follow).
 
@@ -56,6 +57,21 @@ def git(*args):
     if done.returncode:
         raise SystemExit('with-sources: git %s failed: %s' % (' '.join(args), done.stderr.strip()))
     return [line for line in done.stdout.split('\n') if line]
+
+
+def added_lines(ref, rel):
+    """The lines of a file that are not in the commit's file, or None for a file the commit does not have."""
+    had = subprocess.run(('git', 'cat-file', '-e', '%s:%s' % (ref, rel)), cwd=pieces.REPO, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    if had.returncode:
+        return None
+    done = subprocess.run(('git', 'diff', '--no-color', '--no-ext-diff', '-U0', ref, '--', rel), cwd=pieces.REPO,
+                          stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    if done.returncode:
+        raise SystemExit('with-sources: git diff %s -- %s failed: %s' % (ref, rel, done.stderr.decode('utf-8', 'replace').strip()))
+    lines = done.stdout.decode('utf-8', 'replace').split('\n')
+    if any(line.startswith('Binary files ') for line in lines[:6]):
+        return None
+    return [line[1:] for line in lines if line.startswith('+') and not line.startswith('+++ ')]
 
 
 def main(argv):
@@ -121,15 +137,23 @@ def main(argv):
         if scrub:
             names = sorted(set(git('diff', '--name-only', '--diff-filter=d', scrub) + git('ls-files', '--others', '--exclude-standard')))
             folder = os.path.join(top, 'to-be-committed')
+            whole = 0
             for rel in names:
                 src = os.path.join(pieces.REPO, *rel.split('/'))
                 if os.path.isfile(src):
                     os.makedirs(os.path.dirname(os.path.join(folder, rel)), exist_ok=True)
-                    shutil.copy(src, os.path.join(folder, rel))
+                    added = added_lines(scrub, rel)
+                    if added is None:
+                        whole += 1
+                        shutil.copy(src, os.path.join(folder, rel))
+                    else:
+                        with open(os.path.join(folder, rel), 'w', encoding='utf-8') as f:
+                            f.write('\n'.join(added) + '\n')
             shutil.copy(os.path.join(top, 'FACTS.tsv'), os.path.join(folder, 'FACTS.tsv'))        # the tool reads the marked blocks there
             shutil.copytree(os.path.join(sources, 'sections', 'wikipedia'), os.path.join(folder, 'sources', 'sections', 'wikipedia'))
             code, out = run([sys.executable, '-I', '-B', os.path.join(top, 'build', 'tools', 'sections_handover.py'), folder], env)
-            print('4. build/tools/sections_handover.py on the %d files that differ from %s or are in no commit yet:' % (len(names), scrub))
+            print('4. build/tools/sections_handover.py on the %d files that differ from %s or are in no commit yet (%d read whole, of the others the lines that are new):'
+                  % (len(names), scrub, whole))
             print('\n'.join('     ' + line for line in out.strip().split('\n')[:60]))
             if code:
                 ok = False
