@@ -962,6 +962,13 @@ test('the keyboard scrolls the page, reaches the cross with the first Tab, and E
       await expect(searchBox(page)).toHaveValue(VULTURE.name)
       await expect(tile, `the tile after ${how}`).toBeFocused()
     }
+    // The card again, from the tile that has the focus. The dialog takes the focus a moment after
+    // the page is shown; a Tab pressed before that is a Tab in the list.
+    const again = async () => {
+      await page.keyboard.press('Enter')
+      await shown(page, VULTURE)
+      await expect(page.locator('mat-dialog-container')).toBeFocused()
+    }
     // The first stop of Tab is the cross, the bar's one control, and Enter on it leaves the card.
     await page.keyboard.press('Tab')
     await expect(cross(page)).toBeFocused()
@@ -969,25 +976,22 @@ test('the keyboard scrolls the page, reaches the cross with the first Tab, and E
     await left('Enter on the cross')
 
     // Space on the cross does the same, and scrolls nothing on its way.
-    await page.keyboard.press('Enter')
-    await shown(page, VULTURE)
+    await again()
     await page.keyboard.press('Tab')
     await expect(cross(page)).toBeFocused()
     await page.keyboard.press('Space')
     await left('Space on the cross')
 
     // Escape, with the focus on the dialog and with the focus on the cross, and Back.
-    await page.keyboard.press('Enter')
-    await shown(page, VULTURE)
+    await again()
     await page.keyboard.press('Escape')
     await left('Escape')
-    await page.keyboard.press('Enter')
-    await shown(page, VULTURE)
+    await again()
     await page.keyboard.press('Tab')
+    await expect(cross(page)).toBeFocused()
     await page.keyboard.press('Escape')
     await left('Escape on the cross')
-    await page.keyboard.press('Enter')
-    await shown(page, VULTURE)
+    await again()
     await page.goBack()
     await left('Back')
   })

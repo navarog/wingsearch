@@ -1,5 +1,7 @@
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { Page } from '@playwright/test'
-import { ZONE, answerOf, at, guess, helpSheet, reveal, rows, stored, wrongGuesses } from './daily'
+import { ZONE, answerOf, at, atRest, guess, guessBox, helpSheet, openDaily, reveal, rows, wrongGuesses } from './daily'
 import { test, expect, expectPath, birdCount, searchBox, tiles } from './fixtures'
 
 // Where a card leads when it is closed: back to where the visitor came from. A card's page has one
@@ -213,47 +215,142 @@ test('a card opened from a rules question is left for the question as it was: it
 
 // ---- the daily puzzle ----
 
-test('a card opened from the solved puzzle is left for the puzzle as it was: its guesses and its result',
+// A card over the puzzle has no address of its own: the puzzle opens it over itself, on one more
+// entry of the history at the puzzle's address, and hands the page its way out. The bar is the same
+// bar, and the cross, Escape and Back are the same step back. daily-card.spec.ts holds that entry,
+// the game and the keyboard in full; here the three ways are held to one place, like every other row.
+const overPuzzle = (page: Page) => page.locator('.card-page-panel')
+const rowButton = (page: Page, bird: string) => rows(page).getByRole('button', { name: `Open the card of ${bird}`, exact: true })
+
+/** The puzzle as a player has it: the address, the board, what is typed, the result, what the browser keeps and the place. */
+const puzzle = (page: Page) => page.evaluate(() => ({
+  address: location.pathname + location.search + location.hash,
+  board: [...document.querySelectorAll('app-daily-row')].map(row => row.textContent.replace(/\s+/g, ' ').trim()),
+  typed: document.querySelector<HTMLInputElement>('#daily-guess')?.value ?? null,
+  result: document.querySelector('app-daily-reveal .result')?.textContent ?? null,
+  kept: localStorage.getItem('wingsearch.daily'),
+  place: Math.round(scrollY),
+  held: document.body.style.width,
+}))
+
+/** The card of `bird` is open over the puzzle, whole, at the puzzle's address. */
+async function shownOverPuzzle(page: Page, bird: string) {
+  await expect(overPuzzle(page).locator('h1')).toHaveText(bird)
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+  await expectPath(page, 'birdle')
+  await expect(page.locator('app-daily-page')).toHaveCount(1)
+}
+
+test('a card opened over the puzzle is left for the puzzle as it was: its guesses, what is typed and the row\'s button',
   async ({ page, isMobile }) => {
-    const answer = answerOf()
     await page.clock.install({ time: at() })
     await page.goto('./')
     await expect(tiles(page).first()).toBeVisible()
     await page.getByRole('link', { name: 'Birdle Guess today\'s bird Play', exact: true }).click()
     await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
     await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
-    for (const name of [...wrongGuesses(2), answer['Common name']]) await guess(page, name)
-    await expect(reveal(page).locator('.result')).toHaveText('Solved in 3!')
-    const board = () => rows(page).evaluateAll(all => all.map(row => row.textContent.replace(/\s+/g, ' ').trim()))
-    const before = { board: await board(), stored: await stored(page) }
+    const guesses = wrongGuesses(3)
+    for (const name of guesses) await guess(page, name)
+    // Something typed and not guessed, with the list of birds put away.
+    await guessBox(page).fill('gre')
+    await page.keyboard.press('Escape')
+    await atRest(page)
+    const bird = guesses[1]
+    const before = await puzzle(page)
+    expect(before).toMatchObject({ address: '/wingsearch/birdle', typed: 'gre', result: null, held: '' })
     expect(before.board).toHaveLength(3)
 
     for (const [way, leave] of waysOfAPage(isMobile)) {
-      await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
-      await shown(page, { id: answer.id, name: answer['Common name'] })
-      // The puzzle is off the page while the card is on it.
-      await expect(page.locator('app-daily-page')).toHaveCount(0)
+      await rowButton(page, bird).click()
+      await shownOverPuzzle(page, bird)
       const open = await entries(page)
 
       await leave(page)
-      await expectPath(page, 'birdle')
-      await expect(dialog(page), `the card after ${way}`).toHaveCount(0)
-      await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
-      await expect(reveal(page).locator('.result'), `the result after ${way}`).toHaveText('Solved in 3!')
-      expect({ board: await board(), stored: await stored(page) }, `the puzzle after ${way}`).toEqual(before)
-      // Not the list: it is not drawn under the puzzle, and nothing holds the page at a width or in place.
-      await expect(tiles(page)).toHaveCount(0)
+      await expect(overPuzzle(page), `the card after ${way}`).toHaveCount(0)
+      expect(await puzzle(page), `the puzzle after ${way}`).toEqual(before)
+      await expect(rowButton(page, bird), `the row's button after ${way}`).toBeFocused()
       await expect(pinned(page)).toHaveCount(0)
-      expect(await page.evaluate(() => document.body.style.width), `the page's width after ${way}`).toBe('')
       expect(await entries(page), `entries of the history after ${way}`).toBe(open)
     }
 
     // No trap: one step back from the puzzle is the list it was opened from, and not the card.
     await page.goBack()
     await expectPath(page, '')
-    await expect(dialog(page)).toHaveCount(0)
+    await expect(overPuzzle(page)).toHaveCount(0)
     await expect(tiles(page).first()).toBeVisible()
     await expect(page.locator('app-daily-page')).toHaveCount(0)
+  })
+
+test('the day\'s bird\'s card, opened from the solved puzzle, is left for the puzzle as it was: its guesses and its result',
+  async ({ page, isMobile }) => {
+    const answer = answerOf()['Common name']
+    await openDaily(page)
+    for (const name of [...wrongGuesses(2), answer]) await guess(page, name)
+    await expect(reveal(page).locator('.result')).toHaveText('Solved in 3!')
+    await atRest(page)
+    const card = reveal(page).getByRole('button', { name: `Open the card of ${answer}`, exact: true })
+    const before = await puzzle(page)
+    expect(before.board).toHaveLength(3)
+
+    for (const [way, leave] of waysOfAPage(isMobile)) {
+      await card.click()
+      await shownOverPuzzle(page, answer)
+      const open = await entries(page)
+
+      await leave(page)
+      await expect(overPuzzle(page), `the card after ${way}`).toHaveCount(0)
+      expect(await puzzle(page), `the puzzle after ${way}`).toEqual(before)
+      await expect(card, `the reveal's card after ${way}`).toBeFocused()
+      expect(await entries(page), `entries of the history after ${way}`).toBe(open)
+    }
+  })
+
+// A ruling in a card over the puzzle can name another card. That link leaves the puzzle for the
+// other card's address, where the list opens it: a card that was opened on the site. Left, it leads
+// back to the puzzle with the first card open over it, and not to the list, where this visitor
+// never was.
+//
+// The puzzle was taken down for the other card and is drawn anew on the way back, from what the
+// browser keeps: its guesses are as they were, and the page is at its top, where a page that is
+// drawn anew begins. That is so whichever way the first card is then left: `places` holds it.
+test('a card reached from the puzzle\'s card by a ruling\'s link is left for the puzzle, with the first card open over it',
+  async ({ page }) => {
+    type Card = { id: number, 'Common name': string, Set: string, rulings?: { text: string }[] }
+    const cards: Card[] = JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'master.json'), 'utf8'))
+    const linkIn = (card: Card) => (card.rulings ?? []).flatMap(ruling => [...ruling.text.matchAll(/applink="\/card\/(\d+)"/g)])
+      .map(match => Number(match[1])).find(id => id !== card.id && cards.some(other => other.id === id))
+    const from = cards.find(card => !card.Set.startsWith('promo') && card.id !== answerOf().id && linkIn(card))
+    const to = cards.find(card => card.id === linkIn(from))
+
+    await openDaily(page)
+    await guess(page, wrongGuesses(1)[0])
+    await guess(page, from['Common name'])
+    await atRest(page)
+    const before = await puzzle(page)
+    const places: number[] = []
+
+    for (const [way, leave] of WAYS) {
+      await rowButton(page, from['Common name']).click()
+      await shownOverPuzzle(page, from['Common name'])
+      await overPuzzle(page).locator(`.rulings [applink="/card/${to.id}"]`).first().click()
+      await shown(page, { id: to.id, name: to['Common name'] })
+      await expect(page.locator('app-daily-page')).toHaveCount(0)
+      const open = await entries(page)
+
+      await leave(page)
+      await shownOverPuzzle(page, from['Common name'])
+      await expect(overPuzzle(page), `the pages after ${way}`).toHaveCount(1)
+      expect(await entries(page), `entries of the history after ${way}`).toBe(open)
+
+      // And the first card is left for the puzzle as it was.
+      await leave(page)
+      await expect(overPuzzle(page), `the first card after ${way}, twice`).toHaveCount(0)
+      const after = await puzzle(page)
+      expect({ ...after, place: before.place }, `the puzzle after ${way}, twice`).toEqual(before)
+      places.push(after.place)
+      await expect(rowButton(page, from['Common name'])).toBeFocused()
+    }
+    expect(new Set(places).size, `the place of the puzzle after each way out: ${places}`).toBe(1)
   })
 
 // ---- another card ----
@@ -456,24 +553,31 @@ test('a card that is loaded again is still left for the rules question it was op
   }
 })
 
-test('a card that is loaded again is still left for the solved puzzle it was opened from', async ({ page }) => {
-  const answer = answerOf()
-  await page.clock.install({ time: at() })
-  await page.goto('birdle')
-  await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
-  await guess(page, answer['Common name'])
+// The page that is loaded again draws the puzzle anew under the card, at its top, and that is where
+// the puzzle is when the card is left, by each of the three alike.
+test('a card over the puzzle that is loaded again is still left for the puzzle and its guesses', async ({ page }) => {
+  await openDaily(page)
+  const guesses = wrongGuesses(2)
+  for (const name of guesses) await guess(page, name)
+  await atRest(page)
+  const before = await puzzle(page)
+  const places: number[] = []
   for (const [way, leave] of WAYS) {
-    await reveal(page).getByRole('link', { name: 'See the whole card' }).click()
-    await shown(page, { id: answer.id, name: answer['Common name'] })
+    await rowButton(page, guesses[0]).click()
+    await shownOverPuzzle(page, guesses[0])
+    const open = await entries(page)
     await page.reload()
-    await shown(page, { id: answer.id, name: answer['Common name'] })
+    await shownOverPuzzle(page, guesses[0])
 
     await leave(page)
-    await expectPath(page, 'birdle')
-    await expect(dialog(page), `the card after ${way}`).toHaveCount(0)
-    await expect(reveal(page).locator('.result'), `the result after ${way}`).toHaveText('Solved in 1!')
-    await expect(rows(page)).toHaveCount(1)
+    await expect(overPuzzle(page), `the card after ${way}`).toHaveCount(0)
+    await expect(rows(page)).toHaveCount(2)
+    const after = await puzzle(page)
+    expect({ ...after, place: before.place }, `the puzzle after ${way}`).toEqual(before)
+    places.push(after.place)
+    expect(await entries(page), `entries of the history after ${way}`).toBe(open)
   }
+  expect(new Set(places).size, `the place of the puzzle after each way out: ${places}`).toBe(1)
 })
 
 // ---- one wish, one step ----

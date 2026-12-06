@@ -97,21 +97,26 @@ test('Back and Forward work from a card opened straight from its address', async
   await expectCard(page, MOORHEN)
 })
 
-test('Back and Forward still follow the address after the dialog was closed', async ({ page }) => {
+// The cross of a card is the browser's own step back (way-back.spec.ts): from a card that was
+// reached from another card it leads to that card, and from there to the list. It adds no entry,
+// so Forward leads onto the cards again and Back off them, as if Back had been pressed twice.
+test('Back and Forward still follow the address after the cards were left by their cross', async ({ page }) => {
   await page.goto('./')
   await openFromGrid(page, KINGFISHER)
   await followRulingLink(page, MOORHEN.id)
   await expectCard(page, MOORHEN)
   await dialog(page).getByRole('button', { name: 'Close' }).click()
+  await expectCard(page, KINGFISHER)
+  await dialog(page).getByRole('button', { name: 'Close' }).click()
   await expectList(page)
 
-  await page.goBack()
-  await expectCard(page, MOORHEN)
-  await page.goBack()
+  await page.goForward()
   await expectCard(page, KINGFISHER)
   await page.goForward()
   await expectCard(page, MOORHEN)
-  await page.goForward()
+  await page.goBack()
+  await expectCard(page, KINGFISHER)
+  await page.goBack()
   await expectList(page)
 })
 

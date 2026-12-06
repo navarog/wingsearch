@@ -74,7 +74,8 @@ test('every icon in the list is drawn as one glyph of the icon font', async ({ p
   expect(glyphs, `glyphs drawn for "${control}", which is not an icon`).toBe(control.length)
 })
 
-test('the icons of the search form and of a card\'s dialog are each one glyph of the icon font', async ({ page }) => {
+test('the icons of the search form and of a bonus card\'s dialog are each one glyph of the icon font, and a bird\'s page draws none',
+  async ({ page }) => {
   const shown = async () => {
     await page.evaluate(() => document.fonts.ready)
     const icons = (await drawn(page, 'mat-icon.material-icons')).filter(icon => icon.width > 0)
@@ -101,15 +102,22 @@ test('the icons of the search form and of a card\'s dialog are each one glyph of
     ...(FAN_ART_FILTER ? ['palette'] : [])]))
   if (!FAN_ART_FILTER) expect(inPanel).not.toContain('palette')
 
-  // A bird's dialog: its close button.
-  await page.goto('card/182')
-  await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText('Osprey')
+  // A bonus card's dialog: its close button.
+  await page.goto('card/1000')
+  await expect(page.getByRole('dialog')).toHaveAccessibleName('Anatomist')
   const close = page.getByRole('dialog').getByRole('button', { name: 'Close' }).locator('mat-icon')
   await expect(close).toBeVisible()
   await page.evaluate(() => document.fonts.ready)
   const [icon] = await drawn(page, '.cdk-overlay-container mat-icon.material-icons')
   expect(icon.name).toBe('close')
   expect(icon.fonts).toEqual(ONE_GLYPH)
+
+  // A bird's page: none. The cross of its bar is a character of a font the device has, so that a
+  // page whose files are late can be left (card-page.spec.ts holds the cross itself).
+  await page.goto('card/182')
+  await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText('Osprey')
+  await expect(page.getByRole('dialog').getByRole('button', { name: 'Close', exact: true })).toBeVisible()
+  await expect(page.locator('.cdk-overlay-container mat-icon.material-icons')).toHaveCount(0)
 
   // Every icon these two views show is in the list. (The list may hold more: an icon of a view
   // this test does not open is covered by the test above.)

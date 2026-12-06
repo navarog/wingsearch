@@ -10,7 +10,9 @@ import { test, expect, expectPath, tiles } from './fixtures'
 // A bird's card over Birdle. A guess's row has one button, the bird's picture with the name as
 // its label, and once the game is over the day's bird is drawn as its card, which is a button too.
 // Either opens the page the list opens for a card, over the puzzle: the address stays the
-// puzzle's, and the open card is one more entry of the history, told by a mark in its state. The
+// puzzle's, and the open card is one more entry of the history, told by a mark in its state. Its
+// bar has the one control every card's page has, the cross, and the cross, Escape and Back lead to
+// the puzzle as it was (way-back.spec.ts walks the three from every place a card is opened). The
 // guard of fixtures.ts is on every page, so each test also fails on an error, a failed request or
 // a request to another host.
 
@@ -34,6 +36,15 @@ async function expectCard(page: Page, bird: string) {
 }
 
 const expectNoCard = (page: Page) => expect(cardPage(page)).toHaveCount(0)
+
+/** The bar of the open card has one control, the cross, and no way back in words. */
+async function expectOneCross(page: Page) {
+  const bar = cardPage(page).locator('app-card-page-bar')
+  await expect(bar.locator('button, a, [role="button"], [tabindex]')).toHaveCount(1)
+  await expect(bar.getByRole('button', { name: 'Close', exact: true }).locator('.cross')).toHaveText('×')
+  await expect(bar).not.toContainText('Birdle')
+  await expect(bar).not.toContainText('All cards')
+}
 
 interface Place {
   /** Which entry of the tab's history the browser is on, and how many there are. */
@@ -106,7 +117,7 @@ test('a guess\'s row has one button, the picture and the name, that opens the bi
   else await opener(page, first).click()
   await expectCard(page, first)
   await expect(page.locator('mat-dialog-container')).toBeFocused()
-  await expect(cardPage(page).locator('app-card-page-bar .back')).toHaveText(/^\s*‹\s*Back to Birdle\s*$/)
+  await expectOneCross(page)
   // The address and the title are the puzzle's, on one more entry of the history.
   expect(await place(page)).toEqual({ ...before, at: before.at + 1, of: before.of + 1, mark: birdNamed(first).id })
   await page.goBack()
@@ -225,10 +236,10 @@ for (const [width, height, phone] of WIDTHS) {
   })
 }
 
-// Back, Escape, Close, the way back in the card's bar and, where the screen has room beside the
-// sheet, a click there: each closes the card and ends on the puzzle's own entry, the one before
-// the card's, with nothing added to the history. The game, what is typed, the place on the page
-// and the keyboard are where they were.
+// Back, Escape, the cross of the card's bar (by a press, and by Enter and Space with the keyboard
+// on it) and, where the screen has room beside the sheet, a click there: each closes the card and
+// ends on the puzzle's own entry, the one before the card's, with nothing added to the history.
+// The game, what is typed, the place on the page and the keyboard are where they were.
 test('every way out of the card ends on the puzzle\'s entry, with the game, the typed text, the place and the keyboard as they were', async ({
   page, isMobile,
 }) => {
@@ -258,8 +269,20 @@ test('every way out of the card ends on the puzzle\'s entry, with the game, the 
   const ways: [string, () => Promise<unknown>][] = [
     ['Back', () => page.goBack()],
     ['Escape', () => page.keyboard.press('Escape')],
-    ['Close', () => cardPage(page).getByRole('button', { name: 'Close' }).click()],
-    ['the way back in the bar', () => cardPage(page).getByRole('button', { name: 'Back to Birdle' }).click()],
+    ['the cross', () => cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()],
+    // The first stop of Tab in the card is the cross.
+    ['Enter on the cross', async () => {
+      await expect(page.locator('mat-dialog-container')).toBeFocused()
+      await page.keyboard.press('Tab')
+      await expect(cardPage(page).getByRole('button', { name: 'Close', exact: true })).toBeFocused()
+      await page.keyboard.press('Enter')
+    }],
+    ['Space on the cross', async () => {
+      await expect(page.locator('mat-dialog-container')).toBeFocused()
+      await page.keyboard.press('Tab')
+      await expect(cardPage(page).getByRole('button', { name: 'Close', exact: true })).toBeFocused()
+      await page.keyboard.press('Space')
+    }],
   ]
   // On a phone the sheet is as wide as the screen and there is nothing beside it to click on.
   if (!isMobile) ways.push(['a click beside the sheet', async () => {
@@ -375,7 +398,7 @@ test('a finished game stays finished: the reveal\'s card and the bird\'s row ope
     await open()
     await expectCard(page, NAME)
     expect(await place(page), `the card opened by ${press}`).toEqual({ ...start, at: start.at + 1, of: start.at + 2, mark: ANSWER.id })
-    await expect(cardPage(page).locator('app-card-page-bar .back')).toHaveText(/Back to Birdle/)
+    await expectOneCross(page)
     await page.keyboard.press('Escape')
     await expectNoCard(page)
     await expect(card, `the keyboard after ${press} and Escape`).toBeFocused()
@@ -458,7 +481,9 @@ test('the card of the same bird on two days with different answers is the same: 
   expect(tomorrow.place.address).toBe(today.place.address)
   expect(tomorrow.place.title).toBe(today.place.title)
   expect(tomorrow.state).toBe(today.state)
-  expect(today.state).toBe(JSON.stringify({ birdleCard: birdNamed(bird).id }))
+  // The bird, and the mark every entry has that the site added itself (browser-history.ts), which
+  // is the same on every day and for every bird.
+  expect(today.state).toBe(JSON.stringify({ birdleCard: birdNamed(bird).id, fromSite: true }))
   expect(tomorrow.text).toBe(today.text)
   expect(tomorrow.drawn).toBe(today.drawn)
   // Neither day's bird is named on it.
@@ -517,9 +542,12 @@ test('before the game is over the day\'s bird cannot be told from a bird that wa
 })
 
 // What a card's page links to. A ruling can name another card: that link leaves the puzzle for
-// the other card's own address, where the list opens it, and Back returns to the card over the
-// puzzle. The links to the species' pages elsewhere open in a new tab and are not followed here.
-test('a link in the card to another card leads to that card\'s address, and Back returns to the card over the puzzle', async ({ page }) => {
+// the other card's own address, where the list opens it. That card was opened on the site, so its
+// cross, Escape and Back are each the step back to the card over the puzzle, and none of them
+// ends at the list, which this visitor never opened. The links to the species' pages elsewhere
+// open in a new tab and are not followed here.
+test('a link in the card to another card leads to that card\'s address; its cross, Escape and Back each lead back to the puzzle\'s card',
+  async ({ page }) => {
   const cards: { id: number, 'Common name': string, Set: string, rulings?: { text: string }[] }[] =
     JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'master.json'), 'utf8'))
   const linkIn = (card: typeof cards[number]) => (card.rulings ?? []).flatMap(ruling => [...ruling.text.matchAll(/applink="\/card\/(\d+)"/g)])
@@ -538,25 +566,34 @@ test('a link in the card to another card leads to that card\'s address, and Back
   expect(await outside.count()).toBeGreaterThan(0)
   for (const link of await outside.all()) await expect(link).toHaveAttribute('target', '_blank')
 
-  await cardPage(page).locator(`.rulings [applink="/card/${to.id}"]`).first().click()
-  await expectPath(page, `card/${to.id}`)
-  await expect(page.locator('app-daily-page')).toHaveCount(0)
-  // The puzzle's card is gone once it has finished closing; the one page left is the list's.
-  await expect(page.locator('.card-page-panel')).toHaveCount(1)
-  await expectCard(page, to['Common name'])
-  // The list's own card: its way back leads to the list.
-  await expect(cardPage(page).locator('app-card-page-bar .back')).toHaveText(/All cards/)
-  // The page behind it is held by this card now, not by the one that closed.
-  expect(await page.evaluate(() => document.documentElement.classList.contains('cdk-global-scrollblock'))).toBe(true)
+  const ways: [string, () => Promise<unknown>][] = [
+    ['Back', () => page.goBack()],
+    ['the cross', () => cardPage(page).getByRole('button', { name: 'Close', exact: true }).click()],
+    ['Escape', () => page.keyboard.press('Escape')],
+  ]
+  for (const [way, leave] of ways) {
+    await cardPage(page).locator(`.rulings [applink="/card/${to.id}"]`).first().click()
+    await expectPath(page, `card/${to.id}`)
+    await expect(page.locator('app-daily-page')).toHaveCount(0)
+    // The puzzle's card is gone once it has finished closing; the one page left is the list's.
+    await expect(page.locator('.card-page-panel')).toHaveCount(1)
+    await expectCard(page, to['Common name'])
+    // The list's own card, with the same bar.
+    await expectOneCross(page)
+    // The page behind it is held by this card now, not by the one that closed.
+    expect(await page.evaluate(() => document.documentElement.classList.contains('cdk-global-scrollblock'))).toBe(true)
+    expect(await place(page), `the linked card before ${way}`).toMatchObject({ at: start.at + 2, of: start.at + 3, mark: null })
 
-  await page.goBack()
-  await expectPath(page, 'birdle')
-  await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
-  await expect(page.locator('.card-page-panel')).toHaveCount(1)
-  await expectCard(page, from['Common name'])
-  await expect(cardPage(page).locator('app-card-page-bar .back')).toHaveText(/Back to Birdle/)
-  expect(await place(page)).toEqual({ ...start, at: start.at + 1, of: start.at + 3, mark: from.id })
-  await expect(rows(page)).toHaveCount(2)
+    await leave()
+    await expectPath(page, 'birdle')
+    await expect(page.locator('app-daily-page h1')).toHaveText('Birdle')
+    await expect(page.locator('.card-page-panel')).toHaveCount(1)
+    await expectCard(page, from['Common name'])
+    await expectOneCross(page)
+    // The entry of the card over the puzzle, with the linked card's as the one Forward leads to.
+    expect(await place(page), `after ${way}`).toEqual({ ...start, at: start.at + 1, of: start.at + 3, mark: from.id })
+    await expect(rows(page)).toHaveCount(2)
+  }
   await page.goBack()
   await expectNoCard(page)
   expect(await place(page)).toEqual({ ...start, of: start.at + 3 })

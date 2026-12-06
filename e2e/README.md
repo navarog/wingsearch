@@ -65,7 +65,8 @@ drawn from the site's Material Icons file,
 the letters of a listed name written backwards,
 as a control,
 must not come out as one glyph.
-A second test looks at the icons where they are: the open filter panel with a search typed and a bonus card chosen, and a card's dialog.
+A second test looks at the icons where they are: the open filter panel with a search typed and a bonus card chosen, and a bonus card's dialog.
+A bird's page must draw none: the cross of its bar is a character of a font the device has.
 
 [offline-fonts.spec.ts](offline-fonts.spec.ts) and [offline-pictures.spec.ts](offline-pictures.spec.ts) are the two specs that let the service worker register,
 and they are about a visitor who comes back without a connection.
@@ -130,7 +131,9 @@ follows a link in one of its rulings to another card and walks the history:
 bird to bird,
 bird to bonus card,
 from a card opened straight from its address,
-and after closing the dialog.
+and after the cards were left by their cross:
+the cross of the second card must lead to the first and the cross of the first to the list,
+and Forward must then lead onto both again.
 At every step the one open dialog must show the card the address names;
 Back from the first card must close it onto the list with the search kept,
 the scroll position kept and the tile that opened it focused.
@@ -182,10 +185,12 @@ The symbols (for the first card),
 the fonts (for the second),
 both (for the others) and the links' file (for all) are held back as a slow connection holds them,
 so that the page is drawn before they come:
-in no frame may anything of what the sheet holds be drawn,
-nor "All cards" in the bar,
-while a symbol or a font is on its way (a page gives up waiting after three seconds, and frames later than that are not held to this rule: what moves then is found by the next two);
+in no frame may anything of what the sheet holds be drawn while a symbol or a font is on its way (a page gives up waiting after three seconds,
+and frames later than that are not held to this rule:
+what moves then is found by the next two);
 while the page is held back nothing inside the sheet may be drawn at all;
+the bar must have its cross in every frame,
+held back or shown;
 once the page shows what it holds,
 every element in it must keep its place and its size while the links arrive;
 the place kept for the links must be 74px before and after;
@@ -206,30 +211,106 @@ when the language file has arrived:
 with a card's address opened in Polish,
 the language file held back until the page is shown and the faces the Polish words ask for held back after it,
 no frame may be without the sheet's content once the page is shown.
-When an open page moves to another card, the focus that was on "All cards" must be there afterwards, and the focus that was on a link of the sheet must still be in the page.
+When an open page moves to another card, the focus that was on the cross must be there afterwards, and the focus that was on a link of the sheet must still be in the page.
 The links themselves must be a title and one line inside the card's width, in English and with the longest line another language has.
 The bar names the card only once the page's heading has left the screen (on a phone, the name printed on the card), without moving anything, and without a transition when reduced motion is asked for.
-From the keyboard, Space, Shift+Space, End, Home and the arrows scroll the page, Tab reaches "All cards", and Enter there, Escape and Back each return to the list with the focus on the tile.
-"All cards" returns to the place the list was left at, and to exactly the filtered list a card was opened from.
-On a card opened from a result of the rules question page the way back reads "Back to the question" and returns to the question,
-its rulings and the link that was followed,
-by a press and from the keyboard;
-the list is then one press further,
-by the question's own Close.
-Back and Forward must walk the question,
-the card and the question the way back led to;
-a card reached from such a card through a ruling's link must lead back to the question as well;
-and after a reload the same card must read "All cards" and lead to the list,
-where Back is the card again and then the question.
-The longer words must stand where "All cards" stands and be drawn like it, with the card's name and Close beside them inside the screen, at 320px wide too.
-With the cookie question unanswered the way back and Close must each take their own press, at the middle and at both ends, at 1280, 1000 and 390px wide.
-Escape and a click beside the sheet return to the question and its rulings too;
-a click beside the sheet closes the page,
-and a selection dragged across the sheet's edge does not,
-whether it began on the text or beside the sheet.
+The bar must hold the card's name and one control,
+the cross at its right end,
+at 320,
+390,
+1000 and 1280px wide:
+one button,
+named "Close",
+whose box is at least 44px each way and takes a press at every corner of a 44px square about its middle,
+inside the bar and no more than 12px from the window's edge;
+the cross is the character `×` in a font of the device (`system-ui`) at 30px,
+hidden from a screen reader,
+and nothing in the bar is drawn with the icon font;
+no way back in words stands in the bar;
+the bar is 52px tall,
+and 48px up to 760px,
+as it was with two controls;
+and the card's name,
+once it shows,
+stands beside the cross inside the window,
+and the cross does not move for it.
+From the keyboard,
+Space,
+Shift+Space,
+End,
+Home and the arrows scroll the page,
+the first Tab is the cross,
+and Enter there,
+Space there,
+Escape (with the focus on the dialog and on the cross) and Back each leave the card for the list,
+with its search and with the focus on the tile.
+The dialog takes the focus a moment after its page is shown, so the test waits for that before each Tab: a Tab pressed sooner is a Tab in the list.
+The cross must show the keyboard's ring (`:focus-visible`).
+Shift+Tab from it must stay inside the page on a wide screen.
+On a phone it rests on the edge of the dialog,
+because the last link of such a page is inside the closed fold of the related rulings and cannot take the focus;
+that was so before the cross and is pinned,
+with a comment that says so.
+With the cookie question unanswered the cross must take its own press,
+at the middle and just inside each end,
+at 1280,
+1000 and 390px wide,
+and a press at its middle must leave the card for the list with the question still there to answer.
+A click beside the sheet leaves the card, and a selection dragged across the sheet's edge does not, whether it began on the text or beside the sheet.
 The headings must come in order,
 a ruling's link must draw the next card anew,
 and for a visitor who has not chosen the historical plates the page of a bird that has a plate must show none and ask for none.
+
+[way-back.spec.ts](way-back.spec.ts) holds where a card leads when the visitor leaves it: back to where they came from.
+There is one test for each place a card is opened from,
+and each walks every way out (the cross, Escape, Back and, for a page on a screen with room beside the sheet, a click there) and holds all of them to the same place:
+the list (its address with the search and a filter, the same cards and count, the place it was scrolled to and the focus on the tile),
+for a bird's page and for a bonus card's dialog;
+a rules question (the question in the box and in the address, its rulings, the focus on the link that was followed);
+the daily puzzle,
+where the card is open over the puzzle (the board, the letters typed in the box, what the browser keeps, the place, the focus on the row's button),
+and the solved puzzle with the day's bird's card opened from the reveal;
+a card that a ruling in the puzzle's card links to,
+which must lead back to the puzzle with the first card open over it,
+and that one to the puzzle (the puzzle was drawn anew on the way back, so it is at its top: its guesses must be as they were, and its place the same after each way out);
+another card's page,
+and a bonus card's dialog a bird was reached from.
+After each way out the history must have as many entries as it had with the card open,
+and one step back from the list's row,
+the question's and the puzzle's must be the place before them and never the card that was left.
+A card the visit started on is the other case:
+its cross and Escape must put the list in the card's place,
+as a first visit shows it or with the view the card's address held,
+with no entry added,
+and Back must leave the site (the test's blank first page stands for the site the visitor came from).
+A card opened in a new tab must be left for the list while the first tab keeps its question.
+From a card the visit started on to a second card, the cross must lead to the first card and then to the list.
+A card that is loaded again must still lead where it led:
+to the list with its search,
+to the rules question,
+to the puzzle and its guesses,
+with the puzzle at one place of the page whichever way the card was left.
+And one wish must be one step: a double press of the cross on the second of two cards, and an Escape that is held, must end at the first card and not at the list behind it.
+
+[card-page-sign.spec.ts](card-page-sign.spec.ts) holds a page whose files are late.
+It holds the card's symbols back,
+reads every frame the page draws ([page-watch.ts](page-watch.ts)),
+and requires:
+the cross in the bar in every frame from the bar's first;
+no sign in a frame less than half a second after the first,
+by the clock of the sign's own animation;
+then the card's name and "Loading…" over the empty sheet,
+in a font of the device,
+taking no room and no press;
+a screen reader's line that is empty until the sign begins to show and then says "Loading…" once,
+without the card's name;
+and no sign in any frame that shows the page.
+An open page that moves to a card whose symbols are late must keep its cross all the while and show that card's sign.
+A page that waits must be left by the cross and by Escape while its sign is up.
+A page that is shown within the half second must show no sign and tell a screen reader nothing (the test skips its last check on a machine so busy that an ordinary load took longer than that,
+and says so).
+With less motion asked for the sign must not fade: it is there, whole, when the half second is over.
+And at 320px wide the sign of the longest name must be inside the window, under the bar.
 
 [card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) is the one spec that runs in a browser with its scrollbars drawn:
 Playwright starts Chromium with `--hide-scrollbars`,
@@ -239,7 +320,11 @@ the page's,
 at the window's edge,
 and the list behind must be exactly as wide as it was;
 after Escape the list must be at the same place with its scrollbar back and the focus on the tile.
-The same must hold for a page reached from a bonus card's dialog through a ruling's link, and a bonus card's dialog must leave the list's scrollbar standing as every dialog did.
+The same must hold for a page reached from a bonus card's dialog through a ruling's link:
+Escape there is a step back to that dialog,
+with the list no longer held at a width,
+and one more Escape is the list as wide as it was.
+A bonus card's dialog must leave the list's scrollbar standing as every dialog did.
 It runs on the desktop only: a phone draws its scrollbars over the page.
 
 [every-card.spec.ts](every-card.spec.ts) opens the page of every bird and every hummingbird card,
@@ -797,7 +882,14 @@ The stand-in ([analytics-stand-in.ts](analytics-stand-in.ts), shared with the da
 
 Three more tests walk the rules question page in the same way,
 because its question (`/rulings?ask=…`) is kept in the address by the same code as the view:
-after Accept (the typing, a result's card and its closing, by its close button and by the way back in its bar, Back and Forward, a page shown again, a fragment, a ruling's source),
+after Accept (the typing,
+a result's card and its leaving,
+by the cross of its bar and by Escape,
+which are each a step back in the history,
+Forward and Back across the card,
+a page shown again,
+a fragment,
+a ruling's source),
 for a visitor who accepted earlier and opens a link with a question,
 and for a result's card opened in a new tab.
 They fail if a request to an analytics host holds `ask=` or a word of the question.
@@ -816,12 +908,22 @@ and of nothing else:
 one test opens a bird from a filtered list,
 follows a ruling's link,
 walks Back and Forward,
-closes the card with Escape,
-Close and Back,
+leaves the card by Escape,
+by its cross and by Back,
 and opens a hummingbird card,
 and the events must be exactly the tiles'.
 It uses only what a card had before it was a page, so it gives the same list on a build from before.
-The other uses what the page added (its bar, its two folds, its row of bonus cards, the keys that scroll it, the click beside the sheet, a card's own address) and must hear nothing more.
+The other uses what the page added (the cross of its bar,
+its two folds,
+its row of bonus cards,
+the keys that scroll it,
+the click beside the sheet,
+and a card's own address,
+left by the cross and by Escape,
+which put the list in its place) and must hear nothing more.
+Leaving a card is a step back in the history that the site makes itself,
+or the list written in the card's place:
+in these walks and in the two of a filtered view above the stand-in must hear of neither.
 Both leave out the list's own `Scroll cards`, which a list shorter than the window sends once when a card is opened over it.
 
 [daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/birdle`, with the page's clock held at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does).
@@ -959,8 +1061,9 @@ a page shown again from the back/forward cache (sent by hand, as in view-address
 a page loaded again with the card open,
 and the referrer;
 it is opened from a row and from the reveal's card and closed by Escape,
-by Close,
-by the bar's way back and by Back.
+by the cross of its bar,
+pressed and from the keyboard,
+and by Back.
 Every hit must name the puzzle's plain address and its title, the stand-in must have heard of no change of the address, and no hit may hold a bird's name or the mark of the card's history entry.
 Each of these ends by making the stand-in speak.
 
@@ -970,7 +1073,7 @@ which holds the bird's picture and is named "Open the card of" and the bird;
 a tap or click on the picture,
 a click on the name,
 Enter and Space each open the page the list opens for that bird,
-with "Back to Birdle" in its bar,
+with the one cross in its bar and no way back in words,
 and the address stays `/birdle`.
 The button must be at least 44px high and reach the row's edge,
 show a ring inside its box with the keyboard on it,
@@ -980,7 +1083,7 @@ at 320,
 768,
 1280 and 1920px the test takes the button out of the layout (`display: contents`) and requires every box of every row to be where it was,
 which is how "the button takes no room" is held without a second build.
-Every way out (Back, Escape, Close, the bar's way back and, in a window on a desk, a click beside the sheet) must end on the puzzle's history entry,
+Every way out (Back, Escape, the cross of the bar by a press, by Enter and by Space and, in a window on a desk, a click beside the sheet) must end on the puzzle's history entry,
 which the test reads from the browser's Navigation API (the entry's index and how many entries there are),
 with the game,
 the letters typed in the box,
@@ -999,13 +1102,17 @@ the countdown and the shared text are the same afterwards.
 What the card adds must tell nothing:
 the same bird's card is opened on two days with different birds and its drawn content,
 the address,
-the title and what the browser stores are compared;
+the title,
+the state of its history entry (the bird, and the mark every entry has that the site added) and what the browser stores are compared;
 and before the game is over a history entry that names the day's bird and one that names a bird that was not guessed give the same page and the same requests,
 with no card,
 while after the end the first opens the card.
 A ruling's link in the card to another card leaves for that card's address,
-where the list's page shows it with the window held once;
-Back returns to the card over the puzzle and Back again to the puzzle,
+where the list's page shows it with the same bar and the window held once;
+Back,
+the cross and Escape each return from it to the card over the puzzle,
+on that card's own history entry,
+and Back again to the puzzle,
 with nothing held.
 A promo bird and a bird without a wingspan open like any other.
 With the historical plates chosen the credit's button opens the list of plate credits over the card:

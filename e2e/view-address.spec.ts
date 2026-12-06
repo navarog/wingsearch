@@ -213,11 +213,12 @@ test('a card opened from a filtered list keeps the view, and closing it leaves t
   expect(await list(page)).toEqual(filtered)
   await expect(searchBox(page)).toHaveValue('osprey')
 
-  // Back and Forward between the list and the card, as before the view was in the address.
-  await page.goBack()
+  // The cross was a step back, so the card is the entry Forward leads to. Forward and Back between
+  // the list and the card, as before the view was in the address.
+  await page.goForward()
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
   await settled(page, `card/${OSPREY.id}?find=osprey&food=fish`)
-  await page.goForward()
+  await page.goBack()
   await expect(dialog(page)).toHaveCount(0)
   await settled(page, '?find=osprey&food=fish')
   expect(await list(page)).toEqual(filtered)
@@ -569,9 +570,10 @@ test.describe('what Analytics is told', () => {
       await expect.poll(() => events(told)).toContain('Toggle nest')
       await birdTile(told.page, OSPREY.name).locator('mat-card').click()
       await settled(told.page, `card/${OSPREY.id}?find=osprey&food=fish&nest=cavity,ground,platform,wild,none`)
+      // The cross is a step back in the history, which the site makes itself; Forward and Back cross the card.
       await dialog(told.page).getByRole('button', { name: 'Close' }).click()
       await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none')
-      await told.page.goBack()
+      await told.page.goForward()
       await settled(told.page, `card/${OSPREY.id}?find=osprey&food=fish&nest=cavity,ground,platform,wild,none`)
       await told.page.goBack()
       await settled(told.page, '?find=osprey&food=fish&nest=cavity,ground,platform,wild,none')
@@ -593,7 +595,8 @@ test.describe('what Analytics is told', () => {
       for (const hit of told.hits) expect(new URL(hit.get('dl')).search, `${hit.get('en')}: the page address`).toBe('')
       // Of all those changes of the address the stand-in heard of one by itself, the page shown
       // again, and read the plain address then. The site's own writes, the router's among them, do
-      // not pass through the functions it wrapped, and Back, Forward and the fragment end at the site.
+      // not pass through the functions it wrapped, and Back, Forward, the step back the cross makes
+      // and the fragment end at the site.
       expect(heard(told.hits)).toEqual([`bfcache ${new URL(baseURL).origin}/wingsearch/`])
       // The address each event was sent from is the one it would have had before: the list's.
       expect(told.hits.filter(hit => hit.get('en') === 'Toggle nest').map(hit => hit.get('dl'))).toEqual([site, site])
@@ -611,14 +614,22 @@ test.describe('what Analytics is told', () => {
     // The card's address, with the campaign tag a link may carry and nothing of the view.
     expect(told.hits.find(hit => hit.get('en') === 'page_view').get('dl')).toBe(`${site}card/${OSPREY.id}?utm_source=test`)
 
-    // The stand-in started with the view in the address bar. Closing the card is a write of the
-    // router's, and Back and Forward cross the card.
+    // The stand-in started with the view in the address bar. The visit started on the card, so its
+    // cross puts the list in the card's place: a write of the router's that adds no entry.
+    const entries = await told.page.evaluate(() => history.length)
     await dialog(told.page).getByRole('button', { name: 'Close' }).click()
     await settled(told.page, '?find=osprey&habitat=wetland')
-    await told.page.goBack()
-    await settled(told.page, `card/${OSPREY.id}?utm_source=test&find=osprey&habitat=wetland`)
-    await expect(dialog(told.page)).toHaveCount(1)
+    await expect(dialog(told.page)).toHaveCount(0)
+    expect(await told.page.evaluate(() => history.length), 'entries of the history once the list has the card\'s place').toBe(entries)
+    // The card again, from its tile: left by Escape, which is a step back, and crossed by Forward and Back.
+    await birdTile(told.page, OSPREY.name).locator('mat-card').click()
+    await settled(told.page, `card/${OSPREY.id}?find=osprey&habitat=wetland`)
+    await told.page.keyboard.press('Escape')
+    await settled(told.page, '?find=osprey&habitat=wetland')
     await told.page.goForward()
+    await settled(told.page, `card/${OSPREY.id}?find=osprey&habitat=wetland`)
+    await expect(dialog(told.page)).toHaveCount(1)
+    await told.page.goBack()
     await settled(told.page, '?find=osprey&habitat=wetland')
     await expect(dialog(told.page)).toHaveCount(0)
     await openFilters(told.page)
@@ -848,17 +859,20 @@ test.describe('what Analytics is told', () => {
     await leave(told)
   })
 
-  // What a card's page has and its dialog had not: the way back in its bar, the card's name coming
-  // into the bar, the keys that scroll it, the two folds of a phone, the row of bonus cards, a click
-  // beside the sheet. None of it is an event, and a card's own address is reported without the
-  // view after it, as before.
-  test('of a card\'s page is nothing more: its bar, its folds, its row of bonus cards and the keys that scroll it send no event', async ({ browser, baseURL }) => {
+  // What a card's page has and its dialog had not: the cross of its bar, which is a step back in
+  // the history, the card's name coming into the bar, the keys that scroll it, the two folds of a
+  // phone, the row of bonus cards, a click beside the sheet. None of it is an event, none of it is
+  // heard as a change of the address, and a card's own address is reported without the view after
+  // it, as before.
+  test('of a card\'s page is nothing more: its cross, its folds, its row of bonus cards and the keys that scroll it send no event', async ({
+    browser, baseURL,
+  }) => {
     const told = await visitor(browser, baseURL, 'granted')
     const site = `${new URL(baseURL).protocol}//${new URL(baseURL).hostname}/wingsearch/`
     const WOODPECKER = { id: 2, name: 'Acorn Woodpecker' }
     const view = '?find=woodpecker&habitat=forest'
     const cardPage = told.page.locator('.card-page')
-    const wayBack = cardPage.getByRole('button', { name: 'All cards', exact: true })
+    const cross = cardPage.locator('app-card-page-bar').getByRole('button', { name: 'Close', exact: true })
     await told.page.goto(`./${view}`)
     await expect.poll(() => events(told)).toEqual(['page_view'])
     const tile = birdTile(told.page, WOODPECKER.name).locator('mat-card')
@@ -885,8 +899,8 @@ test.describe('what Analytics is told', () => {
     const row = cardPage.locator('app-bonus-strip .strip')
     await row.locator('li').first().click()
     await row.evaluate(el => el.scrollTo({ left: 200 }))
-    // The way back.
-    await wayBack.click()
+    // The cross: a step back to the list the card was opened from.
+    await cross.click()
     await settled(told.page, view)
     await expect(dialog(told.page)).toHaveCount(0)
 
@@ -895,22 +909,29 @@ test.describe('what Analytics is told', () => {
     await settled(told.page, `card/${WOODPECKER.id}${view}`)
     const paper = await cardPage.locator('.sheet').boundingBox()
     if (paper.x > 40) await told.page.mouse.click(paper.x / 2, 400)
-    else await wayBack.click()
+    else await cross.click()
     await settled(told.page, view)
     await expect(dialog(told.page)).toHaveCount(0)
 
-    // The card's own address with the view after it, and the way back from there.
+    // The card's own address with the view after it. Nothing of the site is behind such a card, so
+    // the cross puts the list in its place, and Escape does the same.
     await told.page.goto(`card/${WOODPECKER.id}${view}`)
     await settled(told.page, `card/${WOODPECKER.id}${view}`)
-    await wayBack.click()
+    await cross.click()
+    await settled(told.page, view)
+    await expect(dialog(told.page)).toHaveCount(0)
+    await told.page.goto(`card/${WOODPECKER.id}${view}`)
+    await settled(told.page, `card/${WOODPECKER.id}${view}`)
+    await told.page.keyboard.press('Escape')
     await settled(told.page, view)
     await expect(dialog(told.page)).toHaveCount(0)
 
-    const sent = ['page_view', 'Bird detail', 'Bird detail', 'page_view']
+    const sent = ['page_view', 'Bird detail', 'Bird detail', 'page_view', 'page_view']
     await expect.poll(() => eventsOfCards(told)).toEqual(sent)
     await told.page.waitForLoadState('networkidle')
     expect(eventsOfCards(told)).toEqual(sent)
-    expect(told.hits.filter(hit => hit.get('en') === 'page_view').map(hit => hit.get('dl'))).toEqual([site, `${site}card/${WOODPECKER.id}`])
+    expect(told.hits.filter(hit => hit.get('en') === 'page_view').map(hit => hit.get('dl')))
+      .toEqual([site, `${site}card/${WOODPECKER.id}`, `${site}card/${WOODPECKER.id}`])
     expectNoView(told)
     expect(heard(told.hits), 'changes of the address the stand-in heard of by itself').toEqual([])
     await speaks(told, baseURL)
@@ -932,9 +953,8 @@ test.describe('what Analytics is told', () => {
     const questionBox = (page: Page) => finder(page).getByRole('textbox', { name: 'Ask a rules question' })
     const found = (page: Page) => finder(page).locator('.finder-results > .ruling')
     const cardDialog = (page: Page) => page.locator('mat-dialog-container')
+    // The cross in the bar of a card's page, which is named "Close".
     const closeCard = (page: Page) => cardDialog(page).getByRole('button', { name: 'Close', exact: true }).click()
-    // The way back in the bar of a card's page, as it reads on a card that was opened from a question.
-    const backToQuestion = (page: Page) => cardDialog(page).getByRole('button', { name: 'Back to the question', exact: true })
     const asks = (question: string) => `ask=${encodeURIComponent(question)}`
 
     /** The page shows what `question` found, and the address says the question, after the parameters of `others`. */
@@ -994,28 +1014,29 @@ test.describe('what Analytics is told', () => {
         await questionBox(page).click()
         await expect.poll(() => events(told)).toContain('Rules question')
 
-        // A result's card. Closing it by its button is a write of the router's, after which the
-        // question is put back; Back and Forward cross the card.
+        // A result's card. Its cross is a step back in the history, to the entry that holds the
+        // question: the site makes that step itself and writes nothing.
         const card = await resultCard(page)
         await card.link.click()
         await expect(cardDialog(page)).toHaveCount(1)
         await expect.poll(() => address(page)).toBe(card.path)
         await closeCard(page)
         await asked(page, TYPED)
-        // The card again, left by the way back in its bar: the same write of the router's, with
-        // the question put back after it.
+        // The card again, left by Escape: the same step.
         await card.link.click()
         await expect.poll(() => address(page)).toBe(card.path)
-        await backToQuestion(page).click()
+        await expect(cardDialog(page)).toHaveCount(1)
+        await page.keyboard.press('Escape')
         await asked(page, TYPED)
-        await page.goBack()
+        // Forward and Back cross the card.
+        await page.goForward()
         await expect.poll(() => address(page)).toBe(card.path)
         await expect(cardDialog(page)).toHaveCount(1)
         await page.goBack()
         await asked(page, TYPED)
         await page.goForward()
         await expect.poll(() => address(page)).toBe(card.path)
-        await page.goForward()
+        await page.goBack()
         await asked(page, TYPED)
         // The page is shown again from the back/forward cache: the address has no question while
         // the scripts of the page hear of it, and has it back right after.
@@ -1034,8 +1055,8 @@ test.describe('what Analytics is told', () => {
         // Of all those changes of the address the stand-in heard of one by itself, the page shown
         // again, and read the address without the question then.
         expect(heard(told.hits)).toEqual([`bfcache ${new URL(baseURL).origin}/wingsearch/rulings`])
-        // The way back in the card's bar sent no event of its own: every event of the walk is one
-        // the list or the rules question page sends.
+        // Leaving the card sent no event of its own, by the cross or by Escape: every event of the
+        // walk is one the list or the rules question page sends.
         expect(events(told).filter(name => !['page_view', 'Scroll cards', 'Rules questions', 'Rules question', 'Ruling source'].includes(name)),
           'events that are not the list\'s or the rules question page\'s').toEqual([])
         // The address each event of the page was sent from is the page's, and no more.
@@ -1057,7 +1078,7 @@ test.describe('what Analytics is told', () => {
       expect(told.hits.find(hit => hit.get('en') === 'page_view').get('dl')).toBe(`${rules}?utm_source=test`)
 
       // The stand-in started with the question in the address bar. Every rest of the typing is a
-      // write to the address; closing the card is a write of the router's; Back and Forward cross it.
+      // write to the address; the card's cross is a step back; Forward and Back cross the card.
       await questionBox(page).fill('')
       await type(page, 'utm_source=test&')
       const card = await resultCard(page)
@@ -1065,9 +1086,9 @@ test.describe('what Analytics is told', () => {
       await expect(cardDialog(page)).toHaveCount(1)
       await closeCard(page)
       await asked(page, TYPED, 'utm_source=test&')
-      await page.goBack()
-      await expect(cardDialog(page)).toHaveCount(1)
       await page.goForward()
+      await expect(cardDialog(page)).toHaveCount(1)
+      await page.goBack()
       await asked(page, TYPED, 'utm_source=test&')
       await questionBox(page).click()
       await expect.poll(() => events(told)).toContain('Rules question')
