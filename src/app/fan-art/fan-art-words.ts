@@ -4,11 +4,20 @@
 // This file imports nothing, on purpose: the tests that run under `node --test` read it as it stands,
 // to hold the pages written at build time (tools/card-pages) and the language files to it.
 
-/** The licences a player's picture can come under, by the record's word: the name a credit shows, and the licence's own page. */
-export const LICENCES: Record<string, { name: string, href: string }> = {
+/**
+ * What a player's picture can come under, by the record's word (the two choices of the form, as
+ * `scripts/bird-art` writes them into a record), and what a credit shows for each.
+ * `CC-BY-4.0` is a licence: the credit shows its name, which leads to the licence's own page.
+ * `Wingsearch-only` is no licence. It is the artist's permission for this site alone, so a credit
+ * prints no licence's name for it and says `PERMISSION_CREDIT` in that place.
+ */
+export const LICENCES: Record<string, { name: string, href: string } | null> = {
   'CC-BY-4.0': { name: 'CC BY 4.0', href: 'https://creativecommons.org/licenses/by/4.0/' },
-  'CC0-1.0': { name: 'CC0 1.0', href: 'https://creativecommons.org/publicdomain/zero/1.0/' },
+  'Wingsearch-only': null,
 }
+
+/** What a credit says where the artist gave this site a permission and nobody a licence. A key of the `Other` sheet. */
+export const PERMISSION_CREDIT = 'The picture is the artist\'s own and is used with permission'
 
 /** Who helped Robbie, and where the site's credit has always linked the name to. */
 export const ROBBIE_HELPER = { name: 'nightpool', href: 'https://github.com/nightpool' }

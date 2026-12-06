@@ -4,7 +4,8 @@ import { beakDirectionIcons, fanArtBeakDiffers, hasFanArtCard } from '../store/f
 import { TranslatePipe } from '../translate.pipe'
 import { CommunityArtService } from './community-art.service'
 import {
-  FanArtPicture, PICTURE_TEXT, PLAYER_CREDIT, ROBBIE_CREDIT, ROBBIE_HELPER, around, englishName, fanArtPictures, filled, submitArtUrl,
+  FanArtPicture, PERMISSION_CREDIT, PICTURE_TEXT, PLAYER_CREDIT, ROBBIE_CREDIT, ROBBIE_HELPER, around, englishName, fanArtPictures, filled,
+  submitArtUrl,
 } from './fan-art'
 
 /**
@@ -12,7 +13,8 @@ import {
  * content whatever "Bird display" is set to: that choice is about the cards.
  *
  * It holds, in this order, what the bird has: Robbie's drawing with the site's credit for it, the
- * pictures players sent, each with its sender's name and its licence, and what the publisher's Fan
+ * pictures players sent, each with its sender's name and its licence (or, where the artist gave the
+ * site a permission and no licence, the sentence that says so), and what the publisher's Fan
  * Art Pack adds to the card (its flavour text, and its beak where that faces another way). A bird
  * with none of these gets a sentence that says so. Last comes the way to send a picture, always.
  *
@@ -83,6 +85,11 @@ export class FanArtComponent implements OnChanges {
   /** The words before and after a player's name, which is a link where the record has one. */
   get player(): [string, string] {
     return around(PLAYER_CREDIT, this.words(PLAYER_CREDIT))
+  }
+
+  /** What a credit says in the place of a licence's name, for a picture that is shown by its artist's permission. */
+  get permission(): string {
+    return this.words(PERMISSION_CREDIT)
   }
 
   shown(picture: FanArtPicture): boolean {

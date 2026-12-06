@@ -311,13 +311,31 @@ test('a hummingbird card\'s page has the part too, and a bonus card has none', a
 test('a player\'s name is shown as the text it is, and without a link where the record has none', async ({ page, context, baseURL }) => {
   await returning(context, baseURL)
   const name = '<b>Jane</b> [seed] <img src=x onerror=alert(1)> & {artist}'
-  await players(page, { [WIGEON.id]: record(WIGEON, { name, link: undefined, licence: 'CC0-1.0' }) })
+  await players(page, { [WIGEON.id]: record(WIGEON, { name, link: undefined }) })
   await open(page, WIGEON)
   await reach(page)
   await expect(part(page).locator('figcaption .by')).toHaveText(`By ${name}`)
   await expect(part(page).locator('figcaption .by a, figcaption b, figcaption img')).toHaveCount(0)
-  await expect(part(page).locator('figcaption .terms')).toHaveText('CC0 1.0 · adapted to fit the card')
+  await expect(part(page).locator('figcaption .terms')).toHaveText('CC BY 4.0 · adapted to fit the card')
   expect((await drawn(page)).pictures[0].alt).toBe(`Chiloé Wigeon, fan art by ${name}`)
+})
+
+// The form's second choice is no licence: the artist allows this site to show the picture, and
+// nobody anything else. Beside such a picture no name of a licence is printed and no link to one.
+test('a picture that is shown by its artist\'s permission says whose it is, and names no licence', async ({ page, context, baseURL }) => {
+  await returning(context, baseURL)
+  await players(page, { [WIGEON.id]: record(WIGEON, { licence: 'Wingsearch-only' }) })
+  await open(page, WIGEON)
+  await reach(page)
+  expect(await order(page)).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
+  expect((await drawn(page)).pictures).toMatchObject([{ src: 'assets/cards/birds-community/618.webp', file: '680x1020' }])
+  await expect(part(page).locator('figcaption .by')).toHaveText('By Jane Example')
+  await expect(part(page).locator('figcaption .terms'))
+    .toHaveText('The picture is the artist\'s own and is used with permission · adapted to fit the card')
+  // The one link of the credit is the artist's own.
+  expect(await part(page).locator('figcaption a').evaluateAll((links: HTMLAnchorElement[]) => links.map(link => link.getAttribute('href'))))
+    .toEqual(['https://example.org/jane'])
+  expect(await part(page).locator('figcaption').innerText()).not.toMatch(/licen[cs]e|CC|Creative Commons|Wingsearch-only/i)
 })
 
 // ---- the way to send a picture ----
@@ -529,7 +547,11 @@ for (const width of [320, 390, 768, 1280, 1920]) {
     test.setTimeout(120_000)
     await page.setViewportSize({ width, height: width < 760 ? 844 : width === 1920 ? 1080 : 800 })
     expect(LONG.name.length, 'the longest name the import takes').toBe(80)
-    await players(page, { [WOODPECKER.id]: record(WOODPECKER, LONG), [KERERU.id]: record(KERERU), [WOODSTAR.id]: record(WOODSTAR, LONG) })
+    // The Kererū's picture is shown by its artist's permission, whose credit is a sentence and the longest there is.
+    await players(page, {
+      [WOODPECKER.id]: record(WOODPECKER, LONG), [KERERU.id]: record(KERERU, { licence: 'Wingsearch-only' }),
+      [WOODSTAR.id]: record(WOODSTAR, LONG),
+    })
     const cases: [Card, string, string[]][] = [
       [WOODPECKER, 'silhouette', [...WITH_ENTRY, BIRD_SIDE]], [REDSTART, 'silhouette', BIRD_PARTS], [BOOBY, 'silhouette', WITH_ENTRY],
       [KERERU, 'silhouette', BIRD_PARTS], [WIGEON, 'silhouette', BIRD_PARTS], [WOODSTAR, 'silhouette', HUMMINGBIRD_PARTS],

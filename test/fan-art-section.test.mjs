@@ -3,21 +3,23 @@
 //
 // - The issue form. "Submit your art" opens the form with the bird's name and the card's id filled in,
 //   and GitHub fills a field in from the parameter that has the field's id. The form is a file of
-//   this repository, .github/ISSUE_TEMPLATE/bird-art.yml; where it is present (or BIRD_ART_FORM names
-//   one) the link is held to it, and until then to the ids the form is to have.
+//   this repository, .github/ISSUE_TEMPLATE/bird-art.yml, and the link is held to it: to its file
+//   name, and to two of its fields.
 // - The pages written at build time (tools/card-pages), which have the same part as text: the same
 //   words, the same credits and the same link, for every bird and hummingbird card.
 // - The language files: every string of the part is a row of the `Other` sheet in every language.
-// - The import of a player's picture (scripts/bird-art), which says which licences a record can
-//   hold: the part has to have words for each, because it does not show a record without them.
+// - The import of a player's picture (scripts/bird-art), which says what a record's `licence` can
+//   be: the part has to have words for each, because it does not show a record without them. One
+//   of the two is no licence but the artist's permission, and its words name no licence.
 // Run with `npm run test:data`.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
-import { basename, dirname, join } from 'node:path'
+import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
-  LICENCES, PICTURE_TEXT, PLAYER_CREDIT, ROBBIE_CREDIT, ROBBIE_HELPER, SUBMIT_FORM, SUBMIT_TEMPLATE, SUBMIT_TITLE, submitArtUrl,
+  LICENCES, PERMISSION_CREDIT, PICTURE_TEXT, PLAYER_CREDIT, ROBBIE_CREDIT, ROBBIE_HELPER, SUBMIT_FORM, SUBMIT_TEMPLATE, SUBMIT_TITLE,
+  submitArtUrl,
 } from '../src/app/fan-art/fan-art-words.ts'
 import { LICENCES as FORM_LICENCES } from '../scripts/bird-art/form.mjs'
 import { RECORD_LICENCES } from '../scripts/bird-art/pack.mjs'
@@ -36,10 +38,8 @@ const languages = readdirSync(join(root, 'src/assets/data/i18n')).filter(name =>
 // The parameters of the link that fill a field of the form in, and the field each is to fill.
 const FIELDS = ['bird', 'card']
 
-function formFile() {
-  const path = process.env.BIRD_ART_FORM || join(root, '.github', 'ISSUE_TEMPLATE', SUBMIT_TEMPLATE)
-  return existsSync(path) ? path : null
-}
+// The form the link opens: the file of this repository that has the name the link gives GitHub.
+const FORM = join('.github', 'ISSUE_TEMPLATE', SUBMIT_TEMPLATE)
 
 // The fields of an issue form, as far as the link needs them: each item of the form's `body` list
 // with its type and its id. Read by the lines' own words; a form written in another layout than
@@ -90,17 +90,13 @@ test('the link is written out for a name with an apostrophe and for one with a l
     'template=bird-art.yml&title=Bird art: Chiloé Wigeon&bird=Chiloé Wigeon&card=618')
 })
 
-test('the link fills in fields the form has', () => {
-  const file = formFile()
-  if (!file) {
-    // The form is not in this checkout yet. It is to be this file, with these two fields.
-    assert.equal(SUBMIT_TEMPLATE, 'bird-art.yml')
-    assert.deepEqual(FIELDS, ['bird', 'card'])
-    return
-  }
-  assert.equal(basename(file), SUBMIT_TEMPLATE, 'the link names the form by its file name')
-  const fields = formFields(readFileSync(file, 'utf8'))
-  assert.ok(fields.length, `${file}: no field found; the form is written in a way this test does not read`)
+test('the link opens a form the repository has, and fills in fields the form has', () => {
+  assert.ok(existsSync(join(root, FORM)), `the link opens the form "${SUBMIT_TEMPLATE}", and the repository has no ${FORM}`)
+  const form = read(FORM)
+  // The title the link gives the issue begins as the form's own title does.
+  assert.equal(form.match(/^title:\s*"([^"]*)"\s*$/m)?.[1], SUBMIT_TITLE, 'the form\'s own title')
+  const fields = formFields(form)
+  assert.ok(fields.length, `${FORM}: no field found; the form is written in a way this test does not read`)
   for (const name of FIELDS) {
     const field = fields.find(one => one.id === name)
     assert.ok(field, `the link fills in "${name}", and the form has no field with that id: ${fields.map(one => one.id).filter(Boolean).join(', ')}`)
@@ -153,20 +149,46 @@ test('a picture of the part is left to the browser to ask for, has a text and ha
 
 // ---- the licences ----
 
-// The part leaves out, without a word, a record whose licence it has no name and link for: a picture
-// is not shown without its credit. So a licence that the import starts to accept has to get its words
-// here first, or the first picture under it is shown nowhere and its bird's page says that it has none.
+// The part leaves out, without a word, a record whose licence it has no words for: a picture is not
+// shown without its credit. So what the import starts to accept has to get its words here first, or
+// the first picture under it is shown nowhere and its bird's page says that it has none.
 test('the part has words for every licence a record can hold, and for no other', () => {
   const held = [...RECORD_LICENCES].sort()
-  const add = 'give it a name and a link in LICENCES of src/app/fan-art/fan-art-words.ts and of tools/card-pages/card-pages.mjs'
+  const add = 'give it its words in LICENCES of src/app/fan-art/fan-art-words.ts and of tools/card-pages/card-pages.mjs'
   assert.deepEqual(Object.keys(LICENCES).sort(), held, `the licences the import writes into a record are not those the part has words for; ${add}`)
   assert.deepEqual(Object.keys(pages.LICENCES).sort(), held, `the same for the pages written at build time; ${add}`)
   // The form's choices are written into a record as one of the import's list.
   assert.deepEqual([...new Set(Object.values(FORM_LICENCES))].sort(), held, 'what the form\'s choices are called in a record')
-  for (const [licence, { name, href }] of Object.entries(LICENCES)) {
+  // A licence has a name, which the credit shows, and a page, which the name leads to.
+  const licences = Object.entries(LICENCES).filter(([, words]) => words)
+  assert.ok(licences.length, 'no licence with a name')
+  for (const [licence, { name, href }] of licences) {
     assert.ok(name.trim(), licence)
     assert.match(href, /^https:\/\/[^\s"'<>]+$/, licence)
   }
+})
+
+// The form's second choice is not a licence: it is the artist's permission for this site alone
+// (scripts/bird-art/README.md, "The two licences"). Whatever shows such a picture prints no
+// licence's name beside it and says that the picture is the artist's and is used with permission.
+test('a picture that is shown by its artist\'s permission is credited without the name of a licence', () => {
+  assert.deepEqual(Object.keys(LICENCES).filter(licence => LICENCES[licence] === null), ['Wingsearch-only'],
+    'the one thing a record can hold that is no licence; a licence has a name and a link')
+  assert.match(PERMISSION_CREDIT, /artist/)
+  assert.match(PERMISSION_CREDIT, /permission/)
+  assert.doesNotMatch(PERMISSION_CREDIT, /licen[cs]e|\bCC\b|Creative Commons|Wingsearch-only/i)
+  // The template prints the licence's name only where there is one, and the sentence otherwise.
+  assert.match(template, /@if \(picture\.licence\) \{<a \[href\]="picture\.licence\.href"[^>]*>\{\{picture\.licence\.name\}\}/)
+  assert.match(template, /\} @else \{<span class="permission">\{\{permission\}\}<\/span>\}/)
+  assert.match(read('src/app/fan-art/fan-art.component.ts'), /return this\.words\(PERMISSION_CREDIT\)/)
+  // The same on the pages written at build time, for a made-up record of each kind.
+  const kereru = cards.find(card => card['Common name'] === 'Kererū')
+  const record = licence => ({ bird: kereru['Common name'], scientific: kereru['Scientific name'], name: 'Jane Example', licence,
+    date: '2026-12-01', issue: 12, changes: 'resized, WebP', sha256: '0'.repeat(64) })
+  const credit = licence => pages.renderFanArt(pages.describeFanArt(kereru, { robbie: {}, pictures: { [kereru.id]: record(licence) } }))
+    .find(line => line.startsWith('<ul'))
+  assert.equal(credit('Wingsearch-only'), `<ul class="card-summary-art"><li>By Jane Example · ${PERMISSION_CREDIT} · adapted to fit the card</li></ul>`)
+  assert.match(credit('CC-BY-4.0'), /· <a href="https:\/\/creativecommons\.org\/licenses\/by\/4\.0\/"[^>]*>CC BY 4\.0<\/a> · adapted to fit the card/)
 })
 
 // ---- the words ----
@@ -177,7 +199,8 @@ const plain = key => key.replace(/[\u00A0\u1680\u180e\u2000-\u200a\u200b\u202f\u
 test('every string of the part is a row of every language file', () => {
   const strings = fanArtStrings()
   for (const string of ['Fan art', 'Fan Art Pack', 'No fan art for this bird yet.', 'Submit your art', 'opens GitHub in a new tab',
-    'You need a GitHub account. The picture must be your own work and not made with AI.', PICTURE_TEXT, ROBBIE_CREDIT, PLAYER_CREDIT]) {
+    'You need a GitHub account. The picture must be your own work and not made with AI.', PICTURE_TEXT, ROBBIE_CREDIT, PLAYER_CREDIT,
+    PERMISSION_CREDIT]) {
     assert.ok(strings.includes(string), `"${string}" is no longer among the part's strings: ${strings.join(' | ')}`)
   }
   assert.equal(languages.length, 11)
@@ -216,9 +239,10 @@ test('the page written at build time says the part in the app\'s words', () => {
   const words = pages.FAN_ART_WORDS
   assert.equal(words.robbie, ROBBIE_CREDIT)
   assert.equal(words.player, PLAYER_CREDIT)
+  assert.equal(words.permission, PERMISSION_CREDIT)
   // The others are the strings the part's template hands to the translation, letter for letter.
   const app = wordsOf(template)
-  const { robbie, player, ...written } = words
+  const { robbie, player, permission, ...written } = words
   for (const [name, text] of Object.entries(written)) assert.ok(app.includes(text), `${name}: the app does not say "${text}"`)
   // And none of the part's strings is missing there, but the text of a picture: the page written at build time has none.
   assert.deepEqual(fanArtStrings().filter(string => !Object.values(words).includes(string)).sort(), ['Neither', PICTURE_TEXT].sort())

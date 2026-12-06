@@ -64,8 +64,17 @@ test('a player\'s picture is credited with the name and the link of its record a
     + '<a href="https://example\\.org/jane" target="_blank" rel="noopener noreferrer nofollow ugc">Jane Example</a> · '
     + '<a href="https://creativecommons\\.org/licenses/by/4\\.0/" target="_blank" rel="noopener noreferrer license">CC BY 4\\.0</a>'
     + ' · adapted to fit the card</li></ul>\n' + SUBMIT))
-  assert.match(part(kereru, withPicture(kereru, { link: undefined, licence: 'CC0-1.0' })),
-    /<li>By Jane Example · <a href="https:\/\/creativecommons\.org\/publicdomain\/zero\/1\.0\/"[^>]*>CC0 1\.0<\/a> · adapted to fit the card<\/li>/)
+})
+
+// The form's second choice is no licence: the artist allowed this site to show the picture, and
+// nobody anything else. Its credit prints no licence's name and no link to one.
+test('a picture that is shown by its artist\'s permission is credited with the name and that sentence, and with no licence', () => {
+  const kereru = named('Kererū')
+  const html = part(kereru, withPicture(kereru, { link: undefined, licence: 'Wingsearch-only' }))
+  assert.match(html, new RegExp('^<h2>Fan art</h2>\n<ul class="card-summary-art"><li>By Jane Example · '
+    + 'The picture is the artist\'s own and is used with permission · adapted to fit the card</li></ul>\n' + SUBMIT))
+  const credit = html.match(/<ul class="card-summary-art">.*?<\/ul>/s)[0]
+  assert.doesNotMatch(credit, /<a\b|licen[cs]e|creativecommons|\bCC\b|Wingsearch-only/i)
 })
 
 test('Robbie\'s drawing comes first, then a player\'s picture, then what the pack adds', () => {
@@ -90,7 +99,7 @@ test('a name is text and a link is an address, whatever a record holds', () => {
 
 test('a record without a name or with a licence the site has no words for is not credited, and its picture is not named', () => {
   const kereru = named('Kererū')
-  for (const more of [{ licence: 'CC-BY-SA-4.0' }, { licence: 'toString' }, { name: ' ' }, { name: 7 }]) {
+  for (const more of [{ licence: 'CC-BY-SA-4.0' }, { licence: 'CC0-1.0' }, { licence: 'toString' }, { name: ' ' }, { name: 7 }]) {
     assert.match(part(kereru, withPicture(kereru, more)), /^<h2>Fan art<\/h2>\n<p>No fan art for this bird yet\.<\/p>\n/, JSON.stringify(more))
   }
   assert.match(part(kereru, { ...art, pictures: { [kereru.id]: null } }), /No fan art for this bird yet/)

@@ -188,6 +188,7 @@ export const FAN_ART_WORDS = {
   heading: 'Fan art',
   robbie: 'Drawn by Robbie with the help from {name}',
   player: 'By {artist}',
+  permission: 'The picture is the artist\'s own and is used with permission',
   adapted: 'adapted to fit the card',
   pack: 'Fan Art Pack',
   beak: 'Beak direction',
@@ -202,10 +203,12 @@ export const FAN_ART_WORDS = {
 
 export const ROBBIE_HELPER = { name: 'nightpool', href: 'https://github.com/nightpool' }
 
-// The licences a player's picture can come under, as scripts/bird-art writes them into a record.
+// What a player's picture can come under, as scripts/bird-art writes it into a record. CC-BY-4.0 is
+// a licence, which a credit names and links to. Wingsearch-only is no licence: it is the artist's
+// permission for this site alone, so a credit prints no licence's name for it and says so in words.
 export const LICENCES = {
   'CC-BY-4.0': { name: 'CC BY 4.0', href: 'https://creativecommons.org/licenses/by/4.0/' },
-  'CC0-1.0': { name: 'CC0 1.0', href: 'https://creativecommons.org/publicdomain/zero/1.0/' },
+  'Wingsearch-only': null,
 }
 
 export const SUBMIT_FORM = 'https://github.com/navarog/wingsearch/issues/new'
@@ -396,8 +399,8 @@ export function renderFanArt(fanArt) {
   for (const player of fanArt.players) {
     const [before, after] = words.player.split('{artist}')
     const name = player.link ? outsideLink(player.link, player.name, ' nofollow ugc') : escapeHtml(player.name)
-    credits.push(escapeHtml(before) + name + escapeHtml(after)
-      + ` · ${outsideLink(player.licence.href, player.licence.name, ' license')} · ${words.adapted}`)
+    const terms = player.licence ? outsideLink(player.licence.href, player.licence.name, ' license') : escapeHtml(words.permission)
+    credits.push(escapeHtml(before) + name + escapeHtml(after) + ` · ${terms} · ${words.adapted}`)
   }
   if (credits.length) lines.push('<ul class="card-summary-art">' + credits.map(credit => `<li>${credit}</li>`).join('') + '</ul>')
   if (fanArt.pack) {

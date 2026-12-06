@@ -51,6 +51,10 @@ export interface FanArtPicture {
   record?: CommunityRecord
   /** The record's link, when it is an address a credit may link to. */
   link?: string
+  /**
+   * The licence a player's picture is under, as its credit names it. A player's picture without one
+   * is shown by its artist's permission, and its credit says that in the licence's place.
+   */
   licence?: { name: string, href: string }
 }
 
@@ -71,6 +75,7 @@ export const oldestFirst = (a: Pick<CommunityRecord, 'date' | 'issue'>, b: Pick<
  * The records of the players' pictures of one card, oldest first. The pack holds one picture a
  * card today, so this is a list of one or of none; the part is built for a list.
  * A record whose licence the site has no words for is left out: a picture is not shown without its credit.
+ * The words are `LICENCES`: a licence's name and page, or for the artist's permission the sentence that says so.
  */
 export const communityRecords = (art: CommunityArt | null | undefined, id: number): CommunityRecord[] => {
   const record = art?.pictures?.[String(id)]
@@ -92,7 +97,7 @@ export const fanArtPictures = (id: number, art: CommunityArt | null | undefined)
     artist: record.name,
     record,
     link: linkOf(record),
-    licence: LICENCES[record.licence],
+    licence: LICENCES[record.licence] ?? undefined,
   })),
 ]
 

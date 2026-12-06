@@ -14,8 +14,8 @@ import { addLocalPack } from '../store/local-packs'
 import { fakeCommunityArt } from './community-art.fake'
 import { ANSWER_WITHIN, CommunityArtService } from './community-art.service'
 import {
-  COMMUNITY_ART, CommunityArt, CommunityRecord, PICTURE_TEXT, PLAYER_CREDIT, ROBBIE_CREDIT, around, englishName, fanArtPictures,
-  filled, oldestFirst, submitArtUrl, withPlaces,
+  COMMUNITY_ART, CommunityArt, CommunityRecord, PERMISSION_CREDIT, PICTURE_TEXT, PLAYER_CREDIT, ROBBIE_CREDIT, around, englishName,
+  fanArtPictures, filled, oldestFirst, submitArtUrl, withPlaces,
 } from './fan-art'
 import { FanArtComponent } from './fan-art.component'
 
@@ -131,8 +131,16 @@ describe('the pictures a card has', () => {
     expect(fanArtPictures(WIGEON.id, pack([WIGEON, { licence: 'CC-BY-SA-4.0' }]))).toEqual([])
     expect(fanArtPictures(WIGEON.id, pack([WIGEON, { licence: 'toString' }]))).toEqual([])
     expect(fanArtPictures(WIGEON.id, pack([WIGEON, { name: ' ' }]))).toEqual([])
-    expect(fanArtPictures(WIGEON.id, pack([WIGEON, { licence: 'CC0-1.0' }]))[0].licence)
-      .toEqual({ name: 'CC0 1.0', href: 'https://creativecommons.org/publicdomain/zero/1.0/' })
+    // A licence the form does not offer is one of them, whatever the site once had words for.
+    expect(fanArtPictures(WIGEON.id, pack([WIGEON, { licence: 'CC0-1.0' }]))).toEqual([])
+  })
+
+  it('have the licence a record names, and none where the artist gave the site a permission and no licence', () => {
+    expect(fanArtPictures(WIGEON.id, pack([WIGEON]))[0].licence)
+      .toEqual({ name: 'CC BY 4.0', href: 'https://creativecommons.org/licenses/by/4.0/' })
+    const [permitted] = fanArtPictures(WIGEON.id, pack([WIGEON, { licence: 'Wingsearch-only' }]))
+    expect(permitted.record.licence).toBe('Wingsearch-only')
+    expect(permitted.licence).toBeUndefined()
   })
 
   it('link a name only to an https address', () => {
@@ -418,12 +426,30 @@ describe('FanArtComponent', () => {
   })
 
   it('names a player without a link where the record has none', () => {
-    configure(of(pack([WIGEON, { link: undefined, licence: 'CC0-1.0' }])))
+    configure(of(pack([WIGEON, { link: undefined }])))
     const el = show(WIGEON)
 
     expect(text(el.querySelector('figcaption .by'))).toBe('By Jane Example')
     expect(el.querySelector('figcaption .by a')).toBeNull()
-    expect(text(el.querySelector('figcaption .terms'))).toBe('CC0 1.0 · adapted to fit the card')
+    expect(text(el.querySelector('figcaption .terms'))).toBe('CC BY 4.0 · adapted to fit the card')
+  })
+
+  // The form's second choice is no licence: the artist allowed this site to show the picture and
+  // nobody anything else. No name of a licence is printed beside such a picture, and no link to one.
+  it('says of a picture that is shown by its artist\'s permission that it is the artist\'s, and names no licence', () => {
+    configure(of(pack([WIGEON, { licence: 'Wingsearch-only' }])))
+    const el = show(WIGEON)
+
+    expect(order(el)).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
+    expect(el.querySelector<HTMLImageElement>('.piece img').getAttribute('src')).toBe('assets/cards/birds-community/618.webp')
+    expect(text(el.querySelector('figcaption .by'))).toBe('By Jane Example')
+    expect(text(el.querySelector('figcaption .terms')))
+      .toBe('The picture is the artist\'s own and is used with permission · adapted to fit the card')
+    expect(text(el.querySelector('figcaption .terms .permission'))).toBe(PERMISSION_CREDIT)
+    // The one link of the credit is the artist's own.
+    expect(Array.from(el.querySelectorAll<HTMLAnchorElement>('figcaption a')).map(link => link.getAttribute('href')))
+      .toEqual(['https://example.org/jane'])
+    expect(text(el.querySelector('figcaption'))).not.toMatch(/licen[cs]e|CC|Creative Commons|Wingsearch-only/i)
   })
 
   it('shows a name as the text it is, whatever it holds', () => {
@@ -607,6 +633,7 @@ describe('FanArtComponent', () => {
       [PICTURE_TEXT]: { Translated: '{artist} hat {bird} gemalt' },
       [ROBBIE_CREDIT]: { Translated: 'Von Robbie mit Hilfe von {name} gezeichnet' },
       [PLAYER_CREDIT]: { Translated: 'Von {artist}' },
+      [PERMISSION_CREDIT]: { Translated: 'Das Bild gehört der Künstlerin oder dem Künstler und wird mit Erlaubnis gezeigt' },
     }
 
     it('takes every word from the Other sheet, also when it arrives after the part was drawn', () => {
@@ -629,6 +656,17 @@ describe('FanArtComponent', () => {
       expect(el.querySelector('.submit a').getAttribute('href')).toBe(submitArtUrl('Acorn Woodpecker', 2))
 
       expect(next(WIGEON).querySelector('.none').textContent).toBe('Noch keine Fan-Kunst für diesen Vogel.')
+    })
+
+    it('says in the visitor\'s language that a picture is used with its artist\'s permission', () => {
+      configure(of(pack([WIGEON, { licence: 'Wingsearch-only' }])))
+      const el = show(WIGEON)
+      expect(text(el.querySelector('figcaption .terms .permission'))).toBe(PERMISSION_CREDIT)
+
+      store.setState(state({ translatedContent: GERMAN, language: 'de' }))
+      fixture.detectChanges()
+      expect(text(el.querySelector('figcaption .terms')))
+        .toBe('Das Bild gehört der Künstlerin oder dem Künstler und wird mit Erlaubnis gezeigt · an die Karte angepasst')
     })
 
     it('does not use a translation that has lost a name\'s place', () => {

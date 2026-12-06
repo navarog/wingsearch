@@ -23,8 +23,12 @@
                 <span class="by">{{player[0]}}@if (picture.link) {<a [href]="picture.link" target="_blank"
                   rel="noopener noreferrer nofollow ugc">{{picture.record.name}}<mat-icon svgIcon="externalLink"
                     aria-hidden="true"></mat-icon></a>} @else {<span class="name">{{picture.record.name}}</span>}{{player[1]}}</span>
-                <span class="terms"><a [href]="picture.licence.href" target="_blank" rel="noopener noreferrer license"
-                  >{{picture.licence.name}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>
+                <!-- Under a licence the credit names it, with a link to its text. A picture that is
+                     shown by its artist's permission has no licence: no name of one is printed, and
+                     the credit says whose the picture is. -->
+                <span class="terms">@if (picture.licence) {<a [href]="picture.licence.href" target="_blank"
+                  rel="noopener noreferrer license">{{picture.licence.name}}<mat-icon svgIcon="externalLink"
+                    aria-hidden="true"></mat-icon></a>} @else {<span class="permission">{{permission}}</span>}
                   · {{words('adapted to fit the card')}}</span>
               } @else {
                 <span class="by">{{robbie[0]}}<a [href]="helper.href" target="_blank" rel="noopener noreferrer"
