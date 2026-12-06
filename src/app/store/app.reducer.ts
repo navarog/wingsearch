@@ -27,6 +27,7 @@ import { narrowQuery, sentenceReader, stem, SYNONYMS, tokenize } from './sentenc
 import { restrictRuling, rulingCorpus } from './rulings'
 import { bonusSearchMap, dynamicPercentage } from './bonus-search-map'
 import { hasFanArtCard } from './fan-art'
+import { fanArtFilter } from './fan-art-filter'
 import { DEFAULT_ASSET_PACK } from './asset-packs'
 import { CookiesService } from '../cookies.service'
 
@@ -515,8 +516,11 @@ const narrowResults = (
     // Fan Art Pack has none of, do not. The beak filter above deliberately keeps reading the regular
     // card's direction whether this is on or not: a player can own a Fan Art card and still be holding
     // the regular one, and the detail dialog names the 40 birds where the two face different ways.
+    // While the filter is hidden (fan-art-filter.ts) a query that asks for it is not narrowed: the form
+    // and the address cannot ask, and this is for whatever way in nobody thought of.
+    const fanArtOnly = fanArtFilter() && !!query.fanArt
     displayedCards = displayedCards.filter(card =>
-        isBonusCard(card) || !query.fanArt || hasFanArtCard(card)
+        isBonusCard(card) || !fanArtOnly || hasFanArtCard(card)
     )
 
     // The habitat toggles and the card-type toggles used to be one expression. They are the same filter

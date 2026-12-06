@@ -3,6 +3,7 @@ import { DefaultUrlSerializer, NavigationEnd, NavigationSkipped, NavigationStart
 import { Subject } from 'rxjs'
 import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
+import { tryFanArtFilter } from './store/fan-art-filter'
 import { AddressView, defaultQuery } from './store/view-address'
 import { FakeAddressBar } from './view-address.fake'
 import { ADDRESS_BAR, ViewAddressService } from './view-address.service'
@@ -43,12 +44,19 @@ describe('ViewAddressService', () => {
 
   const navigationEnds = () => routerEvents.next(new NavigationEnd(1, '/', '/'))
 
+  // Many of these rules are tried with the Fan Art Pack filter as the filter that is switched: one
+  // switch, one word in the address. The filter is hidden (store/fan-art-filter.ts), so they run
+  // with it shown, as it is when the flag is set. The last describe is the site as it is while the
+  // filter is hidden: what a visitor meets who comes with the filter in an address.
   beforeEach(() => {
+    tryFanArtFilter(true)
     cookieJar = {}
     routerEvents = new Subject()
     analytics = jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'cameFromView'])
     analytics.cameFromView.and.returnValue(false)
   })
+
+  afterEach(() => tryFanArtFilter())
 
   describe('opening the page', () => {
     it('at the plain address shows nothing filtered, and writes nothing', () => {
@@ -538,6 +546,143 @@ describe('ViewAddressService', () => {
       expect(bar.entries).toEqual(['', '?find=her', '?find=hero'])
     }))
   })
+
+  describe('with the Fan Art Pack filter hidden', () => {
+    /** Everything the service has told Analytics the address is. */
+    const told = () => analytics.pageAddress.calls.allArgs().map(([search]) => search).filter(search => search !== undefined)
+
+    beforeEach(() => tryFanArtFilter(false))
+
+    it('opens an address that asks for the filter as the same view without it', () => {
+      cookieJar = { consent: 'granted', language: 'fr', 'expansion.asia': '0' }
+      const address = open('?find=heron&nest=bowl&eggs=2-4&fanart=on&expansion=base,european&lang=de')
+      const { query, language } = address.current
+
+      expect(query.fanArt).toBe(false)
+      expect(query.main).toBe('heron')
+      expect(query.nest).toEqual({ bowl: true, cavity: false, ground: false, none: false, platform: false, wild: false })
+      expect(query.eggs).toEqual({ min: 2, max: 4 })
+      expect(query.expansion).toEqual({ core: true, european: true, oceania: false, asia: false, americas: false })
+      expect(query.promoPack).toEqual(defaultQuery().promoPack)
+      expect(language).toBe('de')
+      // What the visitor keeps is still theirs.
+      expect(address.home.language).toBe('fr')
+      expect(address.home.expansion.asia).toBe(false)
+    })
+
+    it('puts the address right in place once the router has settled: no new entry, and the rest as it was written', () => {
+      open('?utm_source=x&find=heron&nest=bowl&fanart=on&lang=de')
+      expect(bar.writes).toEqual([])
+
+      navigationEnds()
+
+      expect(bar.writes).toEqual([['replace', '?utm_source=x&find=heron&nest=bowl&lang=de']])
+      expect(bar.entries).toEqual(['?utm_source=x&find=heron&nest=bowl&lang=de'])
+      expect(told()).toEqual(['?utm_source=x&find=heron&nest=bowl&lang=de'])
+    })
+
+    it('opens the filter alone as the plain address', () => {
+      const address = open('?fanart=on')
+      navigationEnds()
+
+      expect(address.current).toEqual({ query: defaultQuery(), language: 'en' })
+      expect(bar.writes).toEqual([['replace', '']])
+      expect(bar.entries).toEqual([''])
+    })
+
+    it('never writes the filter, for a view that asks for it either', () => {
+      const address = open()
+      address.show(changed(address, view => view.query.fanArt = true))
+      address.show(changed(address, view => view.query.nest.bowl = false))
+      navigationEnds()
+
+      expect(bar.entries).toEqual(['', '?nest=cavity,ground,platform,wild,none'])
+      expect(told().join(' ')).not.toContain('fanart')
+    })
+
+    // The tab's earlier entries were made while the site had the filter, and the page was loaded
+    // again since. Back reaches them in the page as it is now.
+    describe('Back and Forward to an entry made while the site had the filter', () => {
+      let address: ViewAddressService
+      let moved: AddressView[]
+      /** The router answers Back and Forward with an event when it has looked at the address. */
+      const routerSettles = () => routerEvents.next(new NavigationSkipped(2, '/', ''))
+
+      beforeEach(() => {
+        address = open('?find=heron')
+        navigationEnds()
+        bar.entries = ['?fanart=on', '?find=owl&fanart=on&expansion=base', '?find=heron']
+        bar.index = 2
+        bar.writes = []
+        moved = []
+        address.moved.subscribe(view => moved.push(view))
+      })
+
+      it('show the entry\'s view without the filter', () => {
+        bar.back()
+
+        expect(moved.length).toBe(1)
+        expect(moved[0].query.fanArt).toBe(false)
+        expect(moved[0].query.main).toBe('owl')
+        expect(moved[0].query.expansion).toEqual({ core: true, european: false, oceania: false, asia: false, americas: false })
+        expect(address.current).toEqual(moved[0])
+
+        routerSettles()
+        bar.back()
+
+        expect(moved[1]).toEqual({ query: defaultQuery(), language: 'en' })
+      })
+
+      it('put the entry\'s address right in place, and add no entry', () => {
+        bar.back()
+        routerSettles()
+
+        expect(bar.entries).toEqual(['?fanart=on', '?find=owl&expansion=base', '?find=heron'])
+        expect(bar.index).toBe(1)
+
+        bar.back()
+        routerSettles()
+
+        expect(bar.entries).toEqual(['', '?find=owl&expansion=base', '?find=heron'])
+        expect(bar.index).toBe(0)
+        expect(bar.writes).toEqual([['replace', '?find=owl&expansion=base'], ['replace', '']])
+
+        // And the way forward is through the same three entries, as they are now.
+        bar.forward()
+        routerSettles()
+        bar.forward()
+        routerSettles()
+
+        expect(bar.entries).toEqual(['', '?find=owl&expansion=base', '?find=heron'])
+        expect(bar.index).toBe(2)
+        expect(moved.map(view => [view.query.main, view.query.fanArt]))
+          .toEqual([['owl', false], ['', false], ['owl', false], ['heron', false]])
+        expect(told().join(' ')).not.toContain('fanart')
+      })
+
+      it('say nothing when the entry differs from the one before only in the filter', () => {
+        bar.entries = ['?find=heron&fanart=on', '?find=heron']
+        bar.index = 1
+        bar.back()
+        routerSettles()
+
+        expect(moved).toEqual([])
+        expect(bar.entries).toEqual(['?find=heron', '?find=heron'])
+      })
+    })
+
+    it('has no view in the address while a page that is shown again is announced, the filter\'s parameter neither', fakeAsync(() => {
+      open('?find=heron')
+      navigationEnds()
+      // The page was left with an address from before; the browser shows it again as it was left.
+      bar.entries = ['?utm_source=x&find=heron&fanart=on']
+
+      expect(bar.shownAgain()).toBe('?utm_source=x')
+      tick()
+
+      expect(bar.search()).toBe('?utm_source=x&find=heron')
+    }))
+  })
 })
 
 // The question of the rules question page (`/rulings?ask=…`) is a visitor's own words in the address,
@@ -550,6 +695,8 @@ describe('ViewAddressService, for the rules question', () => {
   let navigations: number
 
   const PINK = '?ask=pink%20power'
+
+  afterEach(() => tryFanArtFilter())
 
   function open(search = ''): ViewAddressService {
     bar = new FakeAddressBar(search)
@@ -598,11 +745,32 @@ describe('ViewAddressService, for the rules question', () => {
   })
 
   it('is taken out of the address of any other page', () => {
+    // The view that stays behind is the Fan Art Pack filter, which the site has only with its flag
+    // set (store/fan-art-filter.ts).
+    tryFanArtFilter(true)
     const address = open('?ask=pink%20power&fanart=on')
     arrive('/card/182')
 
     expect(address.question).toBe('')
     expect(bar.entries).toEqual(['?fanart=on'])
+  })
+
+  it('is taken out of the address of any other page, and with it a Fan Art Pack filter that the site hides', () => {
+    tryFanArtFilter(false)
+    const address = open('?ask=pink%20power&fanart=on&nest=bowl')
+    arrive('/card/182')
+
+    expect(address.question).toBe('')
+    expect(bar.entries).toEqual(['?nest=bowl'])
+  })
+
+  it('stays on the rules question page when the address also asks for a Fan Art Pack filter that the site hides', () => {
+    tryFanArtFilter(false)
+    const address = open('?ask=pink%20power&fanart=on')
+    arrive('/rulings')
+
+    expect(address.question).toBe('pink power')
+    expect(bar.entries).toEqual([PINK])
   })
 
   it('is written in place of the entry that is there, however often it changes', () => {
