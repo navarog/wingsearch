@@ -62,6 +62,11 @@ export interface PlateCredit {
    */
   rights?: 'none' | 'notice'
   noticeYear?: number
+  /**
+   * A name that the plate's book gives the bird and that was first given to another bird: the
+   * credit says so, because a reader who looks the name up finds the other bird.
+   */
+  nameOfAnother?: string
   /** The licence the scan's page states, beside the ground or in its place */
   licence?: PlateLicence
   /** Scientific names of other species drawn on the same plate */
@@ -151,10 +156,16 @@ export const sceneWords = (credit: Pick<PlateCredit, 'scene'>, words: (text: str
  * "no rights", it says what the record holds; the year goes where the braces are. The third: the
  * ground rests on a year of publication, and the artist is known to have died less than 100 years
  * ago; the name and the year go where the braces are.
+ *
+ * A fourth sentence stands in the same place and is about the bird's name, not about the ground:
+ * the plate's book gives the bird a scientific name that was first given to another bird, so a
+ * reader who looks that name up finds the other one. The name goes where the braces are, and it is
+ * a scientific name, the same in every language.
  */
 export const RIGHTS_NONE = 'The source states no rights in its record of the book.'
 export const RIGHTS_NOTICE = 'The source notes a copyright of {year} in its record of the book and says nothing else about rights.'
 export const ARTIST_DIED = '{artist} died in {year}.'
+export const NAME_OF_ANOTHER = 'The book names this bird {name}, a name that was first given to another bird.'
 
 /** "John Gould · The Birds of Europe · 1837": names, titles and years, so the same in every language. */
 export const creditLine = (credit: PlateCredit): string =>
@@ -240,8 +251,9 @@ export const groundDetail = (credit: PlateCredit): string =>
  * The sentences that follow a plate's ground, in the reader's language: "Louis Agassiz Fuertes
  * died in 1927." beside a ground that rests on a year, and what the source's record of the book
  * says about rights where it gives no statement of them: nothing, or a copyright notice of long
- * ago. None for most plates. `words` is the translation; one that has lost the place of the name
- * or of a year is not used, because the sentence would lose it.
+ * ago; and last, that the book's name for the bird was first given to another bird. None for most
+ * plates. `words` is the translation; one that has lost the place of a name or of a year is not
+ * used, because the sentence would lose it.
  */
 export const groundFacts = (credit: PlateCredit, words: (text: string) => string): string[] => {
   const facts: string[] = []
@@ -255,6 +267,11 @@ export const groundFacts = (credit: PlateCredit, words: (text: string) => string
   if (credit.rights === 'notice' && credit.noticeYear) {
     const translated = words(RIGHTS_NOTICE)
     facts.push((translated.split('{year}').length === 2 ? translated : RIGHTS_NOTICE).replace('{year}', String(credit.noticeYear)))
+  }
+  if (credit.nameOfAnother) {
+    const translated = words(NAME_OF_ANOTHER)
+    // A function, because a name is not a pattern: "$&" in one would otherwise be read as one.
+    facts.push((translated.split('{name}').length === 2 ? translated : NAME_OF_ANOTHER).replace('{name}', () => credit.nameOfAnother))
   }
   return facts
 }

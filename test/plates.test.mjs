@@ -148,6 +148,7 @@ const creditOf = plate => ({
     ...(painterOf(plate) ? { last: painterOf(plate).who, died: painterOf(plate).died } : {}),
     ...(plate.pageSays.rights === undefined ? {} : { rights: plate.pageSays.rights }),
     ...(plate.pageSays.copyrightNotice === undefined ? {} : { noticeYear: plate.pageSays.copyrightNotice.year }),
+    ...(plate.nameOfAnother === undefined ? {} : { nameOfAnother: plate.nameOfAnother }),
     ...(plate.licence === undefined ? {} : { licence: licenceOf(plate) }),
     ...(plate.also === undefined ? {} : { also: plate.also }),
     ...(plate.scene === undefined ? {} : { scene: plate.scene }),
@@ -988,6 +989,14 @@ const noRightsAtAll = plate => {
     delete plate.pageSays.copyrightNotice
 }
 const NO_RIGHTS = NOTICE
+// A plate from a book whose record says that the library knows of no copyright issue, which is no statement that the
+// plate is in the public domain, and one whose book gives the bird a name that was first given to another bird.
+const KNOWS_OF_NO_ISSUE = 'No Known Copyright Issues'
+const NO_ISSUE = some(plate => fromABook(plate) && plate.pageSays.licence === KNOWS_OF_NO_ISSUE)
+const OTHERS_NAME = some(plate => plate.nameOfAnother !== undefined)
+// The quotes of that name: where the plate or its own book gives it, and where another text says whose it was first.
+const ownBook = plate => entry => entry.on === 'plate' || entry.in === undefined || entry.in.includes(`/items/${plate.source.page.split('/').pop()}/`)
+const givesTheName = plate => entry => entry.words.toLowerCase().includes(plate.nameOfAnother.toLowerCase())
 const withNoRights = change => changed(NOTICE, plate => {
     noRightsAtAll(plate)
     change(plate)
@@ -1117,6 +1126,39 @@ const REFUSED = [
         delete plate.pageSays.licence
         plate.pageSays.rights = 'none'
     }), /"pageSays\.rights": for the record of a book; a page of Wikimedia Commons states the plate's rights in "pageSays\.licence"/],
+
+    // A book whose record says "No Known Copyright Issues": the library that scanned the book knows of no issue. That
+    // neither opens nor shuts a plate (the site owner's ruling). The words are recorded as what the record says, and
+    // no ground rests on them: a plate stands on a year that was read, as this one does on the year of its printing,
+    // and a record whose only ground would be those words is refused, on either ground that rests on the source's
+    // word and with no ground at all. Words that are nearly those are no statement the import knows.
+    ['the words that no copyright issue is known, on the ground of an old publication', changed(NO_ISSUE, plate => { plate.ground = 'old-publication' }),
+        /"pageSays\.licence": "No Known Copyright Issues" is not the source's own statement that the plate is in the public domain, and no ground rests on it: the ground old-publication rests on what the source says/],
+    ['the words that no copyright issue is known, on the ground of a plate made before 1870', changed(NO_ISSUE, plate => { plate.ground = 'before-1870' }),
+        /"pageSays\.licence": "No Known Copyright Issues" is not the source's own statement that the plate is in the public domain, and no ground rests on it: the ground before-1870 rests on what the source says/],
+    ['the words that no copyright issue is known, and no ground', changed(NO_ISSUE, plate => delete plate.ground),
+        /"pageSays\.licence": the source's own statement that the plate is in the public domain[^\n]*\n[^\n]*"ground": None is none of artist, before-1870/],
+    ['words that are nearly those', changed(NO_ISSUE, plate => { plate.pageSays.licence = 'No known copyright restrictions' }),
+        /"pageSays\.licence": the source's own statement that the plate is in the public domain/],
+    ['those words on a page of Wikimedia Commons', changed(ONE, plate => { plate.pageSays.licence = KNOWS_OF_NO_ISSUE }),
+        /"pageSays\.licence": the source's own statement that the plate is in the public domain/],
+
+    // A name that the plate's book gives the bird and that was first given to another bird ("nameOfAnother"): the
+    // credit says so, so the record quotes the name twice, where the plate or its own book gives it and where
+    // another fetched text says whose it was first, with a note that says how those words are read.
+    ['a name of another bird that is empty', changed(OTHERS_NAME, plate => { plate.nameOfAnother = ' ' }),
+        /"nameOfAnother": the name the plate or its book gives the bird and that was first given to another bird/],
+    ['a name of another bird that the plate and its book do not give', changed(OTHERS_NAME, plate => {
+        plate.read.name = plate.read.name.filter(entry => !(ownBook(plate)(entry) && givesTheName(plate)(entry)))
+    }), /"read\.name": the words of the plate or of its own book that give the name in "nameOfAnother"/],
+    ['a name of another bird that no other text is quoted for', changed(OTHERS_NAME, plate => {
+        plate.read.name = plate.read.name.filter(entry => ownBook(plate)(entry) || !givesTheName(plate)(entry))
+    }), /"read\.name": the words of another fetched text that say the name in "nameOfAnother" was first given to another bird, with a "note" that says how they are read/],
+    ['a name of another bird whose other text has no note', changed(OTHERS_NAME, plate => {
+        for (const entry of plate.read.name) if (!ownBook(plate)(entry)) delete entry.note
+    }), /"read\.name": the words of another fetched text that say the name in "nameOfAnother" was first given to another bird, with a "note" that says how they are read/],
+    ['another name than the quoted one', changed(OTHERS_NAME, plate => { plate.nameOfAnother = 'Phalacrocorax madeupensis' }),
+        /"read\.name": the words of the plate or of its own book that give the name in "nameOfAnother"[^\n]*\n[^\n]*"read\.name": the words of another fetched text/],
 
     // A book whose record holds a copyright notice and nothing else about rights: the notice is quoted, with its
     // year, and it is taken only where it cannot matter, beside publication in the United States before 1929.
@@ -1858,6 +1900,60 @@ test('a credit says what the record of the book holds about rights exactly where
     assert.deepEqual(Object.keys(everything).filter(id => everything[id].pageSays.copyrightNotice !== undefined && everything[id].pageSays.rights !== 'notice'), [])
 })
 
+// "No Known Copyright Issues" in the record of a book is what a library says of its scan: that it knows of no issue.
+// By the site owner's ruling it neither opens nor shuts a plate. So it stands in a record as what the source says, with
+// its field, and the plate stands on a ground that asks the source for no word: years that were read.
+test('where the record of a book says only that no copyright issue is known, the plate stands on years that were read', needsPython, async () => {
+    const said = Object.keys(everything).filter(id => everything[id].pageSays.licence === KNOWS_OF_NO_ISSUE)
+    assert.ok(said.some(id => id in plates), 'no plate of the pack has such a record')
+    for (const id of said) {
+        const plate = everything[id]
+        assert.ok(fromABook(plate), `${id}: the words are a book's record's`)
+        assert.ok(plate.pageSays.licenceField?.trim(), `${id}: the field the words stand in`)
+        assert.equal(plate.pageSays.rights, undefined, `${id}: the record says something, so it is not said to state no rights`)
+        assert.ok(['artist', 'us-before-1929', 'printed-by-1849'].includes(plate.ground), `${id}: ${plate.ground} rests on the source's word`)
+        assert.equal(plate.licence, undefined, `${id}: the words are no licence`)
+        // The year the ground rests on is quoted, from the volume or from the plate.
+        if (plate.ground !== 'artist')
+            assert.ok(plate.read.date?.some(entry => entry.words.includes(String(plate.evidence.latest))), `${id}: the year ${plate.evidence.latest} is quoted`)
+        // And the credit says nothing of rights: the source said something, and it is not a ground.
+        if (id in plates) assert.equal(manifest[id].rights, undefined, id)
+    }
+    // As committed the import takes such a record, and says in its list what the record of the book says.
+    const run = await runImport({ [NO_ISSUE]: everything[NO_ISSUE] })
+    assert.equal(run.code, 0, run.stderr)
+    assert.match(run.stdout, /the record of the book says "No Known Copyright Issues", on which no ground rests/)
+})
+
+// A plate's book can give the bird a scientific name that was first given to another bird (Audubon's octavo edition
+// calls the Double-Crested Cormorant Phalacrocorax dilophus, which the British Museum's Catalogue marks "nec Vieill.
+// 1817": not Vieillot's bird of that name). A reader who looks the name up finds the other bird, so the credit says
+// it, in a sentence after the plate's ground. The record names the name and quotes it twice.
+test('a name that was first given to another bird is in the credit, and the record quotes where it is given and whose it was', needsPython, async () => {
+    const named = Object.keys(everything).filter(id => everything[id].nameOfAnother !== undefined)
+    assert.ok(named.some(id => id in plates), 'no plate of the pack has such a name')
+    for (const id of named) {
+        const plate = everything[id]
+        assert.match(plate.nameOfAnother, /^[A-Z][a-z]+ [a-z]+$/, `${id}: a scientific name of two words`)
+        assert.notEqual(plate.nameOfAnother, plate.scientific, `${id}: the card's own scientific name is the bird's`)
+        const given = plate.read.name.filter(givesTheName(plate))
+        assert.ok(given.some(ownBook(plate)), `${id}: where the plate or its book gives the name`)
+        const whose = given.filter(entry => !ownBook(plate)(entry))
+        assert.ok(whose.some(entry => entry.note?.includes('another bird')), `${id}: the other text, with a note that says the name was another bird's`)
+        // The other text is a row of the fetch table.
+        for (const entry of whose) assert.ok(table.some(row => row.address === entry.in), `${id}: ${entry.in} is no row of the fetch table`)
+        if (id in plates) assert.equal(manifest[id].nameOfAnother, plate.nameOfAnother, id)
+    }
+    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].nameOfAnother !== undefined), named.filter(id => id in plates))
+    // As committed the import takes it, and without the field the credit has no such sentence.
+    const run = await runImport({ [OTHERS_NAME]: everything[OTHERS_NAME] })
+    assert.equal(run.code, 0, run.stderr)
+    assert.match(run.stdout, new RegExp(`the name ${everything[OTHERS_NAME].nameOfAnother} was first given to another bird`))
+    const without = await runImport(changed(OTHERS_NAME, plate => delete plate.nameOfAnother))
+    assert.equal(without.code, 0, without.stderr)
+    assert.doesNotMatch(without.stdout, /first given to another bird/)
+})
+
 // The picture of a plate from a book is cut by scripts/plates/cut-plate.py, which is the cutter the
 // first plates were cut with. It reads a scan and writes a picture: it can ask no server, and it
 // has no model in it.
@@ -2064,7 +2160,8 @@ test('the strings of the switch and of the info button the plates once had, and 
 })
 
 // `{plates}` and `{birds}` in a string are where the site puts a number, `{institution}` and
-// `{source}` where it puts a name, `{artist}` and `{year}` a name and a year of death, `{licence}`
+// `{source}` where it puts a name, `{artist}` and `{year}` a name and a year of death, `{name}` a
+// scientific name that a book gives a bird, `{licence}`
 // and `{author}` a licence's name and whom the licence asks to be named. A translation that loses
 // one, or misspells it, shows a sentence without its number and nothing else notices; the lines
 // with the names fall back to English. `{what}` is where the line of an edited plate says what was
@@ -2074,7 +2171,7 @@ const places = text => (text.match(/\{[^{}]*\}/g) ?? []).sort()
 test('a translation keeps the places for the numbers and the names', () => {
     const withPlaces = strings.filter(string => places(string).length > 0)
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{year}'], ['{artist}', '{year}'],
-        ['{author}', '{licence}'], ['{what}']], 'the strings with places')
+        ['{name}'], ['{author}', '{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {
         for (const language of languages) {
             const translated = other[language][string]?.Translated

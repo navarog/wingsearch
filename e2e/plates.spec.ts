@@ -83,10 +83,13 @@ const ARCHIVE = 'Internet Archive'
 const RIGHTS_NONE = 'The source states no rights in its record of the book.'
 const RIGHTS_NOTICE = 'The source notes a copyright of {year} in its record of the book and says nothing else about rights.'
 const ARTIST_DIED = '{artist} died in {year}.'
+// And one sentence in the same place that is about the bird's name, not about the ground.
+const NAME_OF_ANOTHER = 'The book names this bird {name}, a name that was first given to another bird.'
 type Say = (text: string) => string
 // A sentence beside a ground, in the words of a language.
 type Fact = (say: Say) => string
 const noticeOf = (year: number): Fact => say => say(RIGHTS_NOTICE).replace('{year}', String(year))
+const namedAs = (name: string): Fact => say => say(NAME_OF_ANOTHER).replace('{name}', name)
 const inEnglish = (facts: Fact[]) => facts.map(fact => fact(text => text))
 // The artists are those the plate itself prints, and the one who died last did so more than 100 years ago.
 const OWL = {
@@ -153,6 +156,18 @@ const FINCH = {
   detail: '',
   facts: [] as Fact[],
   scan: 'https://archive.org/details/reportsofexplora10unit/page/n636/mode/1up',
+}
+// Audubon's octavo edition heads this bird's account Phalacrocorax dilophus, a name that was first
+// given to another bird: a reader who looks the name up finds that one, so the credit says it,
+// after the ground.
+const CORMORANT = {
+  id: 99,
+  credit: 'John James Audubon · The Birds of America · 1843',
+  scanBy: 'Smithsonian Libraries',
+  ground: 'Public domain: published in the United States before 1929',
+  detail: '',
+  facts: [namedAs('Phalacrocorax dilophus')],
+  scan: 'https://archive.org/details/birdsofamericafr06audu/page/n561/mode/1up',
 }
 // A plate from a book whose bird stood in a painted scene. The scene was left out when the plate was
 // cut to the card, which is an edit of the plate, and the credit says so in a line of its own, under
@@ -849,20 +864,22 @@ for (const language of ['en', 'de'] as const) {
 }
 
 // The plates from books at the Internet Archive, as the build ships them: one for each way such a
-// credit says why its plate is in the public domain, one whose source states no rights and one whose
-// plate names no artist. Under the plate on the bird's page and in the bird's row of the list, the
-// same words, in both languages.
+// credit says why its plate is in the public domain, one whose source states no rights, one whose
+// plate names no artist and one whose book gives the bird a name that was first another bird's.
+// Under the plate on the bird's page and in the bird's row of the list, the same words, in both
+// languages.
 for (const language of ['en', 'de'] as const) {
   test(`a plate from a book at the Internet Archive: its credit says why it is public domain, on its page and in the list (${language})`,
     async ({ page, context, baseURL, request }) => {
-      test.setTimeout(150_000)
+      test.setTimeout(180_000)
       const words = await wordsOf(request, language)
       if (language !== 'en')
-        for (const text of [CROW.ground, RIGHTS_NOTICE, RIGHTS_NONE]) expect(words(text), `the German for "${text}"`).not.toBe(text)
+        for (const text of [CROW.ground, RIGHTS_NOTICE, RIGHTS_NONE, NAME_OF_ANOTHER])
+          expect(words(text), `the German for "${text}"`).not.toBe(text)
       const seen = watch(context)
       await withPlates(context, baseURL, language)
 
-      const birds = [OWL, CROW, WOODPECKER, BUNTING, FINCH]
+      const birds = [OWL, CROW, WOODPECKER, BUNTING, FINCH, CORMORANT]
       for (const bird of birds) {
         const dialog = await openCard(page, bird.id)
         await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))

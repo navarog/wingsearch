@@ -170,6 +170,14 @@ LICENCE_FIELDS = (('name', 'the licence\'s short name, as ALLOWED_LICENCES lists
 # (PD-old-100, PD-old-70); a library says it in a sentence, or in the status field of its record
 # ("Not in copyright", "NOT_IN_COPYRIGHT"). "No known copyright restrictions" alone is not it.
 PUBLIC_DOMAIN = re.compile(r'PD|[Pp]ublic domain|[Nn]ot in copyright|NOT_IN_COPYRIGHT')
+# What the record of a book can say that is no statement about the plate's rights either way. The
+# library that scanned the book says that it knows of no copyright issue ("No Known Copyright
+# Issues", in the status field of some records at the Internet Archive). That is not the source's
+# statement that the plate is in the public domain, and it claims no rights: by the site owner's
+# ruling it neither opens nor shuts a plate. It is recorded as what the record says, under
+# "pageSays.licence" with its field, and no ground rests on it: it is taken beside a ground that
+# rests on years that were read, and refused beside one that rests on what the source says.
+KNOWS_OF_NO_ISSUE = 'No Known Copyright Issues'
 AUTHOR_DIED_100_YEARS_AGO = re.compile(r'PD-old-100|[Dd]ied more than 100 years ago')
 AUTHOR_DIED_70_YEARS_AGO = re.compile(r'PD-old|[Dd]ied more than (?:70|100) years ago')
 
@@ -572,6 +580,32 @@ def read_problems(record):
     return found
 
 
+def name_problems(record):
+    """A name that the plate or its book gives the bird and that was first given to another bird ("nameOfAnother").
+
+    The credit then says so, and the record quotes the name twice under "read.name": where the plate or its own book
+    gives it, and where another fetched text says that the name was first another bird's, with a note that says how
+    those words are read. Whether they say it is read by a person; this holds that both quotes are there."""
+    if 'nameOfAnother' not in record:
+        return []
+    name = text(record.get('nameOfAnother'))
+    if not name:
+        return ['"nameOfAnother": the name the plate or its book gives the bird and that was first given to another bird']
+    entries = (record.get('read') or {}).get('name')
+    entries = [entry for entry in entries if isinstance(entry, dict)] if isinstance(entries, list) else []
+    holds = [entry for entry in entries if plain(name) in plain(text(entry.get('words')))]
+    item = ARCHIVE_ITEM.fullmatch(text((record.get('source') or {}).get('page')))
+    # The plate's own: printed on it, or in a text of its own book (for a file of Wikimedia Commons, on its own page).
+    own = lambda entry: entry.get('on') == 'plate' or 'in' not in entry or bool(item and f'/items/{item.group(1)}/' in text(entry.get('in')))
+    found = []
+    if not any(own(entry) for entry in holds):
+        found.append('"read.name": the words of the plate or of its own book that give the name in "nameOfAnother"')
+    if not any(not own(entry) and text(entry.get('note')) for entry in holds):
+        found.append('"read.name": the words of another fetched text that say the name in "nameOfAnother" was first given to '
+                     'another bird, with a "note" that says how they are read')
+    return found
+
+
 # The credit of a plate whose own lettering names nobody who drew it (the site owner's ruling of 5 December 2026). The record
 # quotes the whole lettering that was read on the plate, so that what was read is on record, and stands on a
 # ground that asks for no artist.
@@ -770,6 +804,11 @@ def record_problems(key, record, cards, picture, held=False, scene=None):
             found.append('"pageSays.rights": for the record of a book; a page of Wikimedia Commons states the plate\'s rights in "pageSays.licence"')
         elif record.get('ground') in NEED_THE_SOURCES_WORD:
             found.append(f'"pageSays.rights": the source states no rights, and the ground {record.get("ground")} rests on what the source says')
+    elif statement == KNOWS_OF_NO_ISSUE and from_a_book(record) and record.get('ground') in GROUNDS:
+        # The record of the book says that the library knows of no copyright issue. No ground rests on that.
+        if record['ground'] in NEED_THE_SOURCES_WORD:
+            found.append(f'"pageSays.licence": "{KNOWS_OF_NO_ISSUE}" is not the source\'s own statement that the plate is in the '
+                         f'public domain, and no ground rests on it: the ground {record["ground"]} rests on what the source says')
     elif not PUBLIC_DOMAIN.search(statement) and (record.get('ground') is not None or record.get('licence') is None):
         found.append('"pageSays.licence": the source\'s own statement that the plate is in the public domain '
                      '(or "pageSays.rights": "none" where its record states no rights at all, "notice" where it holds a '
@@ -779,6 +818,7 @@ def record_problems(key, record, cards, picture, held=False, scene=None):
     found += licence_problems(record, held)
     found += fetched_problems(record)
     found += read_problems(record)
+    found += name_problems(record)
 
     also = record.get('also')
     if also is not None and not (isinstance(also, list) and also and all(text(name) for name in also)):
@@ -827,6 +867,8 @@ def credit(record):
         'noticeYear': ((record.get('pageSays') or {}).get('copyrightNotice') or {}).get('year'),
         'licence': licence_credit(record),
         'also': record.get('also'),
+        # A name the plate's book gives the bird that was first given to another bird: the credit says so.
+        'nameOfAnother': record.get('nameOfAnother'),
         # What the cutter left out of the plate for this site: the credit says that it was edited.
         'scene': record.get('scene'),
         # What this site did to the picture after it was cut, in the words the credit shows.
@@ -856,7 +898,8 @@ def one_per_line(mapping):
 def manifest_text(records):
     return ('{\n "about": "Credits of the historical plates in assets/cards/birds-plates, by card id. \\"scan\\" is the '
             'institution that made the scan, where the scan\'s page names one. \\"scene\\" is what the cutter left out of a plate '
-            'for this site besides the paper around it. \\"licence\\" is the licence that '
+            'for this site besides the paper around it. \\"nameOfAnother\\" is a name that the plate\'s book gives the bird '
+            'and that was first given to another bird. \\"licence\\" is the licence that '
             'the scan\'s page states and that asks for credit, with whom it asks to be named; the picture was cut to the '
             'card, so it is an adapted one. \\"edited\\" is what this site did to a picture after it was cut, in the '
             'words the credit shows after \\"Edited for Wingsearch\\"; nothing in such a picture was drawn or recoloured. '
@@ -877,7 +920,11 @@ def summary(record):
         says = record.get('pageSays') or {}
         rights = {'none': '; the source states no rights',
                   'notice': f"; the source's record notes a copyright of {(says.get('copyrightNotice') or {}).get('year')} and nothing else about rights"}.get(says.get('rights'), '')
+        if says.get('licence') == KNOWS_OF_NO_ISSUE and from_a_book(record):
+            rights = f'; the record of the book says "{KNOWS_OF_NO_ISSUE}", on which no ground rests'
         rests = f"{ground}: latest year {evidence['latest']}{place}{painter}{rights}"
+    if record.get('nameOfAnother'):
+        rests += f"; the name {record['nameOfAnother']} was first given to another bird"
     if record.get('edit'):
         rests += ' | edited: ' + ', '.join(edited_words(record['edit']['ops']))
     return f'{rests} | {under}' if under else rests

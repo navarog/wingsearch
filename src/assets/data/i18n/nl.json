@@ -7566,6 +7566,9 @@
     },
     "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file as it was fetched by a program that names itself to the server, with its address, the time of the request and its checksum.": {
       "Translated": "De scans zijn bestanden van Wikimedia Commons of pagina's van boeken bij het Internet Archive. Waar de pagina van een bestand de bibliotheek, het museum of een andere houder noemt waar de scan vandaan komt, noemt de bronvermelding die ook; bij een boek van het Internet Archive is dat de bibliotheek die de beschrijving van het boek daar als bijdrager noemt. De repository van de site vermeldt elk bestand zoals het is opgehaald door een programma dat zich bij de server bekendmaakt, met adres, tijdstip van ophalen en controlegetal."
+    },
+    "The book names this bird {name}, a name that was first given to another bird.": {
+      "Translated": "Het boek noemt deze vogel {name}, een naam die eerst aan een andere vogel is gegeven."
     }
   },
   "parameters": {

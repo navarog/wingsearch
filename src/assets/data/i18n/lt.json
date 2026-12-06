@@ -4298,6 +4298,9 @@
     },
     "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file as it was fetched by a program that names itself to the server, with its address, the time of the request and its checksum.": {
       "Translated": null
+    },
+    "The book names this bird {name}, a name that was first given to another bird.": {
+      "Translated": null
     }
   },
   "parameters": {

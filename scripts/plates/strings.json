@@ -23,6 +23,7 @@
     "The source states no rights in its record of the book.": "A line after the ground of a plate, in its credit and in the list of all credits, where the plate comes from a book whose record at the source (a library's catalogue entry for the book) says nothing about rights",
     "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": "A line after the ground of a plate, in its credit and in the list of all credits, where the plate comes from a book whose record at the source (a library's catalogue entry for the book) says nothing about rights but a copyright notice of long ago: `Copyright 1855 by John Cassin`. The site puts the year in: keep `{year}` exactly as it is, wherever the sentence needs it",
     "{artist} died in {year}.": "A line after the ground of a plate, in its credit and in the list of all credits, where the ground rests on a year of publication and the artist is known to have died less than 100 years ago. The site puts the name and the year in: keep `{artist}` and `{year}` exactly as they are, wherever the sentence needs them",
+    "The book names this bird {name}, a name that was first given to another bird.": "A line after the ground of a plate, in its credit and in the list of all credits, where the plate's book gives the bird a scientific name that was first given to another bird, so that a reader who looks the name up finds the other bird. The site puts the name in: keep `{name}`, which is a scientific name and the same in every language. A translation that has lost it is not used.",
     "Adapted (cut to the card) from a scan by {author} under {licence}.": "The line of a plate whose scan is under a licence that asks for credit, in the credit under a plate and in the list of all credits: `Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0.` The site puts the licence's name in, which is the link to the licence's text, and the name the licence asks for: keep `{licence}` and `{author}` exactly as they are, wherever the sentence needs them",
     "This cut picture is offered under the same licence.": "Follows that line where the licence asks that a changed picture is offered under the same licence (a ShareAlike licence)",
     "Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.": "Third paragraph of the list of all credits: what the credit of a plate under a licence names, and what was done to its picture",
@@ -41,7 +42,7 @@
     }
   },
   "translations": {
-    "about": "Translations that came with the strings, by language file. add-strings.py writes each into its workbook's Translated cell where that cell is empty, and never over a translator's text: from then on the workbook is the source, and a better wording is made there. A language that is not listed, or a string a language does not list, shows in English. A string has no entry in a language whose word is the same: \"Source\" in French, \"Scan\" in German and Dutch, and \"{institution}, via {source}\" in Danish, French, Dutch and Portuguese. The three strings about a licence that asks for credit (the line with `{licence}` and `{author}`, the sentence about the same licence and the paragraph of the list) came without translations: they show in English in every language until a translator fills them in. The six strings about a plate that was edited after the cut (the line with `{what}`, its four words and the first paragraph of the list of all credits as it reads since) came without translations too. The three strings that came with the plates whose painted scene was left out (the line `Edited for Wingsearch: painted scene removed.`, the sentence of the list of all credits about it and the last paragraph of that list as it reads since) came without translations as well. The second paragraph of the list of all credits was reworded when files that were fetched on a later day came into the record, so that it names no days; it came with a translation in each of the nine languages that had the paragraph before it.",
+    "about": "Translations that came with the strings, by language file. add-strings.py writes each into its workbook's Translated cell where that cell is empty, and never over a translator's text: from then on the workbook is the source, and a better wording is made there. A language that is not listed, or a string a language does not list, shows in English. A string has no entry in a language whose word is the same: \"Source\" in French, \"Scan\" in German and Dutch, and \"{institution}, via {source}\" in Danish, French, Dutch and Portuguese. The three strings about a licence that asks for credit (the line with `{licence}` and `{author}`, the sentence about the same licence and the paragraph of the list) came without translations: they show in English in every language until a translator fills them in. The six strings about a plate that was edited after the cut (the line with `{what}`, its four words and the first paragraph of the list of all credits as it reads since) came without translations too. The three strings that came with the plates whose painted scene was left out (the line `Edited for Wingsearch: painted scene removed.`, the sentence of the list of all credits about it and the last paragraph of that list as it reads since) came without translations as well. The second paragraph of the list of all credits was reworded when files that were fetched on a later day came into the record, so that it names no days; it came with a translation in each of the nine languages that had the paragraph before it. The sentence that a book's name for a bird was first given to another bird (the line with `{name}`) came with a translation in each of the nine languages that have the other sentences that follow a ground; no native speaker has read those either.",
     "de": {
       "Historical plates": "Historische Bildtafeln",
       "These pictures are plates from old bird books, all in the public domain. Open a bird to see its plate whole, with its credit under it.": "Diese Bilder sind Tafeln aus alten Vogelbüchern und alle gemeinfrei. Öffne einen Vogel, um seine Tafel ganz zu sehen; der Nachweis steht darunter.",
@@ -59,7 +60,8 @@
       "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": "Gemeinfrei: spätestens 1849 gedruckt; wer die Tafel schuf, kann also nicht nach 1955 gestorben sein, und das ist mehr als 70 Jahre her",
       "The source states no rights in its record of the book.": "Die Quelle macht in ihrem Datensatz zu dem Buch keine Angabe zu Rechten.",
       "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": "Die Quelle vermerkt in ihrem Datensatz zu dem Buch ein Copyright von {year} und macht sonst keine Angabe zu Rechten.",
-      "{artist} died in {year}.": "{artist} starb {year}."
+      "{artist} died in {year}.": "{artist} starb {year}.",
+      "The book names this bird {name}, a name that was first given to another bird.": "Das Buch nennt diesen Vogel {name}; dieser Name wurde zuerst einem anderen Vogel gegeben."
     },
     "dk": {
       "Historical plates": "Historiske plancher",
@@ -78,7 +80,8 @@
       "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": "Public domain: trykt senest i 1849, så kunstneren kan ikke være død efter 1955, hvilket er mere end 70 år siden",
       "The source states no rights in its record of the book.": "Kilden angiver ingen rettigheder i sin post for bogen.",
       "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": "Kilden noterer en ophavsret fra {year} i sin post for bogen og angiver ellers intet om rettigheder.",
-      "{artist} died in {year}.": "{artist} døde i {year}."
+      "{artist} died in {year}.": "{artist} døde i {year}.",
+      "The book names this bird {name}, a name that was first given to another bird.": "Bogen kalder denne fugl {name}, et navn, der først blev givet til en anden fugl."
     },
     "es": {
       "Historical plates": "Láminas históricas",
@@ -98,7 +101,8 @@
       "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": "Dominio público: impresa a más tardar en 1849, así que quien la hizo no pudo morir después de 1955, es decir, hace más de 70 años",
       "The source states no rights in its record of the book.": "La fuente no indica derechos en su registro del libro.",
       "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": "La fuente anota un copyright de {year} en su registro del libro y no indica nada más sobre derechos.",
-      "{artist} died in {year}.": "{artist} murió en {year}."
+      "{artist} died in {year}.": "{artist} murió en {year}.",
+      "The book names this bird {name}, a name that was first given to another bird.": "El libro llama a esta ave {name}, un nombre que se dio primero a otra ave."
     },
     "fr": {
       "Historical plates": "Planches historiques",
@@ -116,7 +120,8 @@
       "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": "Domaine public : imprimée au plus tard en 1849 ; le décès de l'artiste ne peut donc pas être postérieur à 1955, soit il y a plus de 70 ans",
       "The source states no rights in its record of the book.": "La source n'indique aucun droit dans sa notice du livre.",
       "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": "La source mentionne un copyright de {year} dans sa notice du livre et n'indique rien d'autre sur les droits.",
-      "{artist} died in {year}.": "Décès de {artist} en {year}."
+      "{artist} died in {year}.": "Décès de {artist} en {year}.",
+      "The book names this bird {name}, a name that was first given to another bird.": "Le livre nomme cet oiseau {name}, un nom qui fut d'abord donné à un autre oiseau."
     },
     "jp": {
       "Historical plates": "歴史的な図版",
@@ -136,7 +141,8 @@
       "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": "パブリックドメイン：1849年までに印刷されたため、作者の没年は1955年より後ではありえず、没後70年以上が経過",
       "The source states no rights in its record of the book.": "出典にあるこの書籍の書誌情報には、権利についての記載がありません。",
       "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": "出典にあるこの書籍の書誌情報には{year}年の著作権表示があり、権利についてそれ以外の記載はありません。",
-      "{artist} died in {year}.": "{artist}は{year}年に死去。"
+      "{artist} died in {year}.": "{artist}は{year}年に死去。",
+      "The book names this bird {name}, a name that was first given to another bird.": "この書籍はこの鳥を{name}と呼んでいますが、この学名は最初は別の鳥に付けられたものです。"
     },
     "nl": {
       "Historical plates": "Historische platen",
@@ -154,7 +160,8 @@
       "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": "Publiek domein: uiterlijk in 1849 gedrukt, dus de kunstenaar kan niet na 1955 zijn overleden, en dat is meer dan 70 jaar geleden",
       "The source states no rights in its record of the book.": "De bron vermeldt geen rechten in haar beschrijving van het boek.",
       "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": "De bron vermeldt in haar beschrijving van het boek een copyright van {year} en verder niets over rechten.",
-      "{artist} died in {year}.": "{artist} is in {year} overleden."
+      "{artist} died in {year}.": "{artist} is in {year} overleden.",
+      "The book names this bird {name}, a name that was first given to another bird.": "Het boek noemt deze vogel {name}, een naam die eerst aan een andere vogel is gegeven."
     },
     "pl": {
       "Historical plates": "Historyczne ryciny",
@@ -174,7 +181,8 @@
       "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": "Domena publiczna: wydrukowano najpóźniej w 1849 roku, więc autor ryciny nie mógł umrzeć po 1955 roku, czyli od jego śmierci minęło ponad 70 lat",
       "The source states no rights in its record of the book.": "Źródło nie podaje żadnych praw w swoim opisie książki.",
       "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": "Źródło odnotowuje w swoim opisie książki prawo autorskie z {year} roku i nie podaje nic więcej o prawach.",
-      "{artist} died in {year}.": "{artist} – rok śmierci: {year}."
+      "{artist} died in {year}.": "{artist} – rok śmierci: {year}.",
+      "The book names this bird {name}, a name that was first given to another bird.": "Książka nazywa tego ptaka {name}; tę nazwę nadano najpierw innemu ptakowi."
     },
     "pt": {
       "Historical plates": "Pranchas históricas",
@@ -193,7 +201,8 @@
       "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": "Domínio público: impressa até 1849, de modo que quem a fez não pode ter morrido depois de 1955, ou seja, há mais de 70 anos",
       "The source states no rights in its record of the book.": "A fonte não indica direitos em seu registro do livro.",
       "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": "A fonte registra um copyright de {year} em seu registro do livro e não indica mais nada sobre direitos.",
-      "{artist} died in {year}.": "{artist} morreu em {year}."
+      "{artist} died in {year}.": "{artist} morreu em {year}.",
+      "The book names this bird {name}, a name that was first given to another bird.": "O livro chama esta ave de {name}, um nome que foi dado primeiro a outra ave."
     },
     "uk": {
       "Historical plates": "Історичні ілюстрації",
@@ -213,7 +222,8 @@
       "Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago": "Суспільне надбання: надруковано не пізніше 1849 року, тож автор не міг померти після 1955 року, тобто від його смерті минуло понад 70 років",
       "The source states no rights in its record of the book.": "Джерело не зазначає жодних прав у своєму записі про книжку.",
       "The source notes a copyright of {year} in its record of the book and says nothing else about rights.": "Джерело зазначає у своєму записі про книжку авторське право {year} року і більше нічого про права.",
-      "{artist} died in {year}.": "{artist}: рік смерті — {year}."
+      "{artist} died in {year}.": "{artist}: рік смерті — {year}.",
+      "The book names this bird {name}, a name that was first given to another bird.": "Книжка називає цього птаха {name}; цю назву спершу було дано іншому птахові."
     }
   }
 }

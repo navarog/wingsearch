@@ -258,6 +258,8 @@ and quotes the name where the line says so,
 a file of Wikimedia Commons that was found later by the bird's name quotes the words of its own page that give the card's scientific name,
 and is held back where its file was uploaded again,
 a credit says what the record of a book holds about rights exactly where that record gives no statement of them,
+a plate whose book's record says only that no copyright issue is known stands on years that were read,
+a name that a plate's book gives its bird and that was first given to another bird is in the credit and is quoted where it is given and where another text says whose it was,
 a plate that is held back has a reason and no picture,
 a plate whose painted scene was left out says so in its record and in its credit,
 and only such a plate does,
@@ -277,6 +279,8 @@ on the committed record,
 on records changed so that each rule in turn is broken (the message has to name the field),
 on a record whose credit is changed to "artist not named",
 which is refused without the quoted lettering of its plate and beside the ground that rests on the artist and taken otherwise,
+on a record of a book whose only ground would be the words "No Known Copyright Issues",
+on a name of another bird that is not quoted from the plate's book or from another text with its note,
 a licence with NC or ND,
 a licence that is not listed,
 a ported one,
@@ -487,9 +491,10 @@ with no cookie written and the question still there at the end;
 a made-up plate from a book at the Internet Archive,
 whose credit names the library that scanned it and that source,
 and a second one whose credit says when its painter died and that the source states no rights;
-five plates from books as the build ships them,
+six plates from books as the build ships them,
 one for each way such a credit says why its plate is in the public domain,
-one whose source states no rights and one whose plate names no artist,
+one whose source states no rights,
+one whose plate names no artist and one whose book gives the bird a name that was first given to another bird,
 on the page and in the bird's row of the list,
 in two languages;
 a plate whose painted scene was left out,
@@ -4083,11 +4088,11 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
-488 public-domain plates from old bird books (452 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+490 public-domain plates from old bird books (454 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 14.9 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 488 of the 747 bird and hummingbird cards (65.3%).
-408 are files of Wikimedia Commons and 80 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+a plate for 490 of the 747 bird and hummingbird cards (65.6%).
+408 are files of Wikimedia Commons and 82 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 24 plates have a record and are held back ("A plate can be held back" below).
 Chosen,
@@ -4134,10 +4139,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `test/plates.test.mjs` fails on a translation that loses one.
   The other packs' texts and the dialog's title are as they were.
 - **The credit is under the plate on the bird's page.**
-  `assets/data/plates.json` (157 kB, 14 kB gzipped) is not in the bundle.
+  `assets/data/plates.json` (158 kB, 14 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (40 of the 488 show no work,
+  artist · work · year (40 of the 490 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -4169,7 +4174,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 264 of the 488),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 266 of the 490),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -4225,6 +4230,19 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     No plate of the pack has the third today: the one record with such a painter is held back, and the made-up plate of the tests shows both sentences.
     **The six plates said "The source states no rights" until the line in the description was read**: the check read the names of the record's fields and not their words.
     The sentences have `{year}`, and `{artist}` and `{year}`, where the year and the name go, and a translation that has lost a place is not used.
+    **A fourth sentence stands in the same place and is about the bird's name, not about the ground**: "The book names this bird Phalacrocorax dilophus, a name that was first given to another bird."
+    (`nameOfAnother` in the record and in the credit, `NAME_OF_ANOTHER` with `{name}` where the name goes).
+    A reader who looks such a name up finds the other bird, so the credit says it.
+    One plate has it,
+    the Double-Crested Cormorant's (card 99):
+    Audubon's octavo edition heads its account *Phalacrocorax dilophus*,
+    and the British Museum's *Catalogue of the Birds* enters the plate under *Phalacrocorax auritus* and marks that name "nec Vieill.
+    1817", not Vieillot's bird of that name.
+    The plate prints the card's English name, which is what ties it to the card.
+    The import takes the field only where the record quotes the name twice under `read.name`:
+    where the plate or its own book gives it,
+    and where another fetched text says whose it was first,
+    with a `note` that says how those words are read.
     The year of a plate is not said again in the ground: it is in the first line of the credit.
 - **Beak direction.**
   A plate is never flipped: the bird faces as it was drawn, on an edited plate and on one whose painted scene was left out too.
@@ -4360,19 +4378,19 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is what ties the plate to the card.
   `check-fetched.py` finds the first two in the fetched files; the third was read on the fetched picture when the record was written, and no script reads it, which the script says with a count.
   **An old book prints old names.**
-  Where the words a plate prints hold neither the card's English name nor its scientific name (48 of the plates from books that have a record),
+  Where the words a plate prints hold neither the card's English name nor its scientific name (49 of the plates from books that have a record),
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
-  for 28 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
+  for 29 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
   the volume's own list of illustrations for card 65,
-  and a second book for eight cards).
+  and a second book for nine cards).
   Cassin's Finch's plate (65) prints no name of a bird, only its number and "Fig.
   I": the list of illustrations gives that figure as *Carpodacus cassinii*, the species word of the card's *Haemorhous cassinii* under another genus.
   A reader who has only the cut,
   the scan and the card's names cannot have such a tie and may hold the plate for its name alone;
   the tie in print that the record quotes answers that,
   and the look at a cut is about the cut and the picture.
-  The eight are cards 305 and 466 and the six whose plate the British Museum's *Catalogue of the Birds* enters by book, volume and plate number (55, 70, 98, 119, 316 and 673).
-  Three of the six stand there under the card's scientific name.
+  The nine are cards 305 and 466 and the seven whose plate the British Museum's *Catalogue of the Birds* enters by book, volume and plate number (55, 70, 98, 119, 316, 665 and 673).
+  Four of the seven stand there under the card's scientific name.
   The Savanna Hawk's (673), which Temminck's book heads *Falco rutilans*, stands in an account whose list of names has the card's *Buteogallus meridionalis*.
   The Bullfinch's (55) stands under *Pyrrhula europaea*, which is read as the western race of the card's *Pyrrhula pyrrhula*: that tie is a reading, and its line says what it rests on.
   The line of card 316 says that the last step of its tie rests on Wikispecies, whose page is not among the fetched files.
@@ -4388,6 +4406,16 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and a notice is taken only beside `us-before-1929` and only of a year before 1929,
   where it cannot matter;
   beside another ground the import says that it is for the site owner to rule on.
+  **"No Known Copyright Issues" in the record of a book neither opens nor shuts a plate** (the site owner's ruling).
+  It is what a library says of its scan, that it knows of no issue, and not the source's statement that the plate is in the public domain.
+  It is recorded as what the record says,
+  under `pageSays.licence` with its field,
+  and no ground rests on it:
+  the import takes it beside a ground that rests on years that were read and refuses it beside `before-1870` and `old-publication`,
+  which rest on the source's word,
+  so that a record whose only ground would be those words is refused.
+  One plate of the pack has such a record: the Red-Legged Seriema's (card 665), from the fifth volume of Temminck's *Nouveau recueil*, which stands on the volume's year, 1838.
+  Its credit says nothing of rights: the source said something, and it is no ground.
   **`check-fetched.py` reads the words of a book's record,
   not only the names of its fields**:
   every field of the fetched record that speaks of rights,
@@ -4400,7 +4428,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   someone in print by 1849 was 16 or older then and nobody is known to have lived past 122,
   so the artist died by 1955,
   more than 70 years ago (the numbers are `PRINTED_BY` and `PAINTER_DEAD_BY` in the import, and the credit prints the two years).
-  It asks for one year that was read, not a span and not "c."; eight plates have it.
+  It asks for one year that was read, not a span and not "c."; nine plates have it.
   The year is quoted from the volume, or from the plate's own line where a volume binds the numbers of several years (the *Magasin de Zoologie*'s, card 656).
   (For the two from Spix's *Avium species novae* the record of the volume names an illustrator with his dates,
   "Schmidt, Matthias, 1749-1823",
@@ -4424,6 +4452,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Two plates from books have a `holeArea` of their own too, the Dickcissel's and the European Goldfinch's, where the first cut kept bare paper that the drawing closes in.
   One has a `minArea` of its own, the Orange-Breasted Bunting's, where the first cut kept two strips of the page's edge.
   Cassin's Finch's has a box around the lower of its plate's two figures, a `threshold` that keeps the pale belly and a `holeArea` that opens a patch of bare paper.
+  Two more have a `threshold` of 30: the Double-Crested Cormorant's, cut from a box that ends the page above the initials under the picture, and the Red-Legged Seriema's.
   A plate whose painted scene was left out has settings of its own (`wash`, `white`, `leaveOut`; see "A painted scene is left out, and the credit says so" below).
   The import takes no 0 for such a number, so the plate that was cut with no gap filled at all (the Rufous Hornero's, card 670) says `1e-07`, from which the cutter makes the same bytes.
   `cut-plate.py --check <folder>` cuts every picture that has a record again from the fetched files and compares the bytes with the record's `picture`,
@@ -4796,7 +4825,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   "Also on the plate",
   the sentence about the beak,
   the credits list's second paragraph,
-  the five grounds and the three sentences a ground can have beside it) is translated in German,
+  the five grounds,
+  the three sentences a ground can have beside it and the sentence about a name that was first another bird's) is translated in German,
   Danish,
   Spanish,
   French,

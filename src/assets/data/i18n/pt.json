@@ -6074,6 +6074,9 @@
     },
     "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file as it was fetched by a program that names itself to the server, with its address, the time of the request and its checksum.": {
       "Translated": "As digitaliza\u00e7\u00f5es s\u00e3o arquivos do Wikimedia Commons ou p\u00e1ginas de livros do Internet Archive. Quando a p\u00e1gina de um arquivo indica a biblioteca, o museu ou outra entidade de onde vem a digitaliza\u00e7\u00e3o, o cr\u00e9dito tamb\u00e9m indica; em um livro do Internet Archive, \u00e9 a biblioteca que o registro do livro indica ali como contribuidora. O reposit\u00f3rio do site lista cada arquivo tal como foi baixado por um programa que se identifica ao servidor, com seu endere\u00e7o, a hora do download e sua soma de verifica\u00e7\u00e3o."
+    },
+    "The book names this bird {name}, a name that was first given to another bird.": {
+      "Translated": "O livro chama esta ave de {name}, um nome que foi dado primeiro a outra ave."
     }
   },
   "parameters": {
