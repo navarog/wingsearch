@@ -111,9 +111,11 @@ paint has the bird's own colour (the halo check says so); whether a kept perch i
 touches; whether a ground patch lies under the feet; a straight cut of 34 card px or less; whether
 a bird is drawn swimming (rule 7). The closer look of `plate_view.py verify` is made for the first
 four of these: it shows, enlarged, the outermost points of what is kept, every stretch where a
-mask's outline runs along a prompt box, and the seams between two masks. It does not show a part
-that a mask leaves out in the middle of the shape (a claw that points inward, paper inside a neck's
-loop): for those the whole scan with the masks' outlines is the place to look.
+mask's outline runs along a prompt box, and the seams between two masks. It does not go to a part
+that a mask leaves out in the middle of the shape (a claw that points inward, a toe in the middle
+of a foot, paper inside a neck's loop): the whole scan with the masks' outlines says where those
+are, and `plate_view.py pair` draws each foot and each such loop enlarged. Under a kept patch of
+ground a part outside the mask shows only in the panel with the outlines.
 
 ## Where the numbers come from
 

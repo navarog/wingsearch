@@ -86,6 +86,7 @@ python $S/plate_style.py measure --record <work>/<id>.json --scan <scan> [--pict
 # 3. verify: before and after as the site draws them, the closer look, and the numbers.
 #    Whoever looks has not made the masks.
 python $S/plate_view.py verify --record <work>/<id>.json --scan <scan> --before <pack>/<id>.webp --after <work>/made/<id>.webp --out <work>/views
+python $S/plate_view.py pair --record <work>/<id>.json --scan <scan> --after <work>/made/<id>.webp --box x0,y0,x1,y1 --out <work>/views   # any other part, enlarged the same way
 
 # 4. pin: the edit into the pack's record, the masks into masks/, the picture into the pack
 python $S/plate_style.py pin --record <work>/<id>.json --scan <scan> --picture <work>/made/<id>.webp
@@ -202,9 +203,23 @@ The places are
   outside a box, so a part that reaches past it ends there in a straight line;
 - the seams between two masks: where a foot meets a branch, a see-through crack can open.
 
-What it does not show is a part that a mask leaves out in the middle of the shape: a claw that
-points inward between two legs, scan paper inside a neck's loop.
-For those the whole scan with the masks' outlines (`<id>-verify-scan.png`) is the place to look.
+What it does not go to is a part that a mask leaves out in the middle of the shape: a claw that
+points inward between two legs, a toe in the middle of a foot, ground kept between two legs, scan
+paper inside a neck's loop.
+Such a part is on a page only by chance, at its edge.
+The whole scan with the masks' outlines (`<id>-verify-scan.png`) says where those parts are and is
+too small to judge a claw by.
+So every foot, and every loop that the bird closes, is drawn with `plate_view.py pair --box`,
+which enlarges any part of the scan in the same four panels (the box in scan pixels; the smaller
+the box, the larger the part).
+
+Two more limits are in the pages themselves.
+Where a soft patch of ground is kept, a part that the bird's mask left out still shows through
+the patch in the result: only the second panel, the scan with the outlines, shows that the
+outline stops short of it.
+And a place's window is a fixed share of what is kept (14% of its longer side), so on a large
+scan it is some hundred scan pixels wide, the scan is drawn at about its own size and a claw's tip
+is a pixel or two of the result: there too a `pair` with a small box is the closer look.
 
 ## Making masks
 
