@@ -296,7 +296,7 @@ test('with nothing chosen, nothing of the pack is requested, and the panel has n
   await grackle.click()
   const dialog = page.getByRole('dialog')
   await expect(dialog.locator('app-bird-card .title')).toHaveText(GRACKLE.names.en)
-  await expect(dialog.getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
+  await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
   await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
   await expect(pagePlate(dialog)).toHaveCount(0)
   await expect(page.locator('.card-page.with-plate')).toHaveCount(0)
@@ -307,7 +307,7 @@ test('with nothing chosen, nothing of the pack is requested, and the panel has n
   await expect(art(woodpecker)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${WOODPECKER.id}\\.webp`))
   await woodpecker.click()
   await expect(dialog.locator('app-bird-card .title')).toHaveText(WOODPECKER.names.en)
-  await expect(dialog.getByRole('navigation')).toBeVisible()
+  await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()
   await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
   await expect(pagePlate(dialog)).toHaveCount(0)
 
@@ -344,7 +344,7 @@ test('with another pack chosen, no plate picture and no credits file is requeste
   await robin.click()
   const dialog = page.getByRole('dialog')
   await expect(dialog.locator('app-bird-card .title')).toHaveText(ROBIN.name)
-  await expect(dialog.getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
+  await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
   await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
   await expect(pagePlate(dialog)).toHaveCount(0)
   await page.keyboard.press('Escape')
@@ -430,7 +430,7 @@ for (const language of ['en', 'de'] as const) {
       await expect(vulture.locator('.beak')).toHaveCount(0)
       await vulture.click()
       await expect(dialog.locator('app-bird-card .title')).toHaveText(VULTURE.names[language])
-      await expect(dialog.getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
+      await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
       await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
       await expect(pagePlate(dialog)).toHaveCount(0)
       await page.keyboard.press('Escape')
@@ -443,7 +443,7 @@ for (const language of ['en', 'de'] as const) {
       await expect(booby.locator('.beak')).toHaveCount(0)
       await booby.click()
       await expect(dialog.locator('app-bird-card .title')).toHaveText(BOOBY.names[language])
-      await expect(dialog.getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
+      await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
       await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
       await expect(pagePlate(dialog)).toHaveCount(0)
 

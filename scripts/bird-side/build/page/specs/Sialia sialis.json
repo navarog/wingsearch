@@ -1,0 +1,364 @@
+{
+ "bird": "Sialia sialis",
+ "slug": "eastern-bluebird",
+ "sheet": "page-long.css",
+ "name": "Eastern Bluebird",
+ "works": [
+  "coues1903"
+ ],
+ "intro": {
+  "id": "intro",
+  "say": "The book also calls it Wilson’s Bluebird and the Blue Robin. Some of what follows the book says of all bluebirds, or of one form of this bird. The small “i” beside each fact says which.",
+  "on": [
+   "H:s",
+   "H:r",
+   "H:f"
+  ]
+ },
+ "hero": {
+  "figure": "coues-fig122",
+  "alt": "An old black-and-white drawing of the head of a small bird, seen from the side, with a short pointed bill.",
+  "caption": {
+   "id": "cap1",
+   "quote": "cap122",
+   "from": "Fig. 122.",
+   "to": "nat. size."
+  },
+  "credit": "From Coues, 1903, vol. 1, p. 257. The caption says “Ad nat. del. E. C”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name."
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "It comes as one of the early signs of spring, or in mild winter weather.",
+    "on": [
+     "spring"
+    ]
+   },
+   "more": {
+    "id": "ff1q",
+    "quote": "spring",
+    "from": "bringing its bit of blue sky",
+    "to": "voluble song."
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "It nests in hollows of trees and posts, and in bird-boxes.",
+    "on": [
+     "nest"
+    ]
+   },
+   "more": {
+    "id": "ff2b",
+    "say": "The nest is loosely built of all sorts of things.",
+    "on": [
+     "nest"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "Bluebirds are found only in America.",
+    "on": [
+     "america"
+    ]
+   },
+   "more": {
+    "id": "ff3b",
+    "say": "They seem to have no exact match in the other half of the world.",
+    "on": [
+     "america"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "quote": "range",
+    "from": "abundant and familiar, almost domestic",
+    "to": "abundant and familiar, almost domestic"
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "It raises two or three broods in one season.",
+    "on": [
+     "broods"
+    ]
+   },
+   "more": {
+    "id": "ff5b",
+    "say": "Its 4–6 eggs are pale bluish, now and then whitish, and unmarked.",
+    "on": [
+     "eggs"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Blue is the chief colour of the bluebirds as a group.",
+   "on": [
+    "blue"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "Young birds that have just grown their feathers are brown, turning blue on the wings and tail.",
+   "on": [
+    "young"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "Bluebirds easily become half tame.",
+   "on": [
+    "genus"
+   ],
+   "why": "kept in reserve"
+  },
+  {
+   "say": "Bluebirds have a sweet, warbling song.",
+   "on": [
+    "genus"
+   ],
+   "why": "kept in reserve"
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "delapouite/flying-beetle",
+    "word": {
+     "id": "eat1",
+     "word": "genus",
+     "from": "insects",
+     "to": "insects"
+    },
+    "whose": true
+   },
+   {
+    "icon": "lorc/blackcurrant",
+    "word": {
+     "id": "eat2",
+     "word": "genus",
+     "from": "berries",
+     "to": "berries"
+    },
+    "whose": true
+   }
+  ],
+  "tiles_note": "A beetle stands for “insects”, a sprig of blackcurrants for “berries”.",
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "Bluebirds feed on insects and berries, says the book of all of them.",
+     "on": [
+      "genus"
+     ]
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "len"
+  },
+  "bars": [],
+  "wingspan": {
+   "id": "span",
+   "number": "ext"
+  },
+  "weight": {
+   "id": "weight",
+   "none": "The book we read for this bird gives no weight in its account of it.",
+   "looked": "Coues, 1903, vol. 1, p. 257: none. Wikidata, item Q600880, as it stood on 4 December 2026 at 21:06 UTC: no mass."
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "The male in full plumage is rich azure-blue. His throat, breast and sides are chestnut. His belly is white or bluish-white.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "Young birds that have just grown their feathers are brown, turning blue on the wings and tail. Their backs are sharply marked with whitish lines.",
+     "on": [
+      "young"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "Blue is the chief colour of the bluebirds as a group.",
+     "on": [
+      "blue"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": [
+      "su-USB",
+      "CAN"
+     ],
+     "kind": "breeds",
+     "word": {
+      "id": "map1",
+      "word": "range",
+      "from": "Eastern U. S. and Canada",
+      "to": "Eastern U. S. and Canada"
+     },
+     "why": {
+      "id": "map1w",
+      "quote": "spring",
+      "from": "breeds throughout its range",
+      "to": "breeds throughout its range"
+     }
+    },
+    {
+     "area": "US-AZ",
+     "kind": "lives",
+     "word": {
+      "id": "map2",
+      "word": "frange",
+      "from": "S. Arizona",
+      "to": "S. Arizona"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "range",
+      "from": "W. often to the Rocky Mts.",
+      "to": "W. often to the Rocky Mts."
+     },
+     "why": "a limit (“W. … to”), and mountains; no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "spring",
+      "from": "wintering in the Middle States and beyond",
+      "to": "wintering in the Middle States and beyond"
+     },
+     "why": "no area of the map’s set has the name “Middle States”; “beyond” is a direction"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "frange",
+      "from": "and southward",
+      "to": "and southward"
+     },
+     "why": "a direction, not a land"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "The United States (without Alaska and Hawaii) and Canada are filled whole, though the book says “Eastern”. Arizona is filled whole for “S. Arizona”, which the book says of one form of the bird, the Azure Bluebird.",
+   "on": [
+    "range",
+    "frange",
+    "H:f"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It lives in the eastern United States and Canada, west often to the Rocky Mountains.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "It is a migrant, but breeds all through its range. It winters in the Middle States and beyond.",
+     "on": [
+      "spring"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "Its second name, sialis, is a Greek word for a kind of bird.",
+     "on": [
+      "H:s"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its names in the old books, by year",
+  "list": [
+   {
+    "year_of": "coues1903",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "Eastern Bluebird.",
+      "to": "Eastern Bluebird."
+     },
+     {
+      "id": "name2",
+      "word": "H:s",
+      "from": "Wilson’s Bluebird.",
+      "to": "Wilson’s Bluebird."
+     },
+     {
+      "id": "name3",
+      "word": "H:s",
+      "from": "Blue Robin.",
+      "to": "Blue Robin."
+     },
+     {
+      "id": "name4",
+      "word": "H:f",
+      "from": "Azure Bluebird.",
+      "to": "Azure Bluebird.",
+      "whose": true
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "The food (“insects and berries”), “found only in America” and “blue is the chief colour” are what the book says of the genus, the bluebirds, not of this bird alone. The opening lines say so and each ⓘ repeats it. The heading of the genus stands on p. 256, whose picture was not fetched; the passages are from p. 257, under the running head “BLUEBIRDS”.",
+  "The map fills the United States (without Alaska and Hawaii) and Canada whole for “Eastern U. S. and Canada”: the rule fills an area that is named in part. The West and the far north are coloured for a bird of the East. “Eastern” may be meant of Canada too; the set has a group “Eastern Canada”, which was not taken because the book’s words hold “Canada”, and the reading would be the writer’s. The sentence under the map says so. Listed for the work that reads a second book.",
+  "The whole range is “Breeds”, for “breeds throughout its range”; the book’s “wintering in the Middle States and beyond” is listed and not drawn (no area has that name).",
+  "Arizona is “Lives” for “S. Arizona and southward”, which the book says of the form azurea, the Azure Bluebird: a fact of one form on the bird’s page (the mock-ups’ decision 5). Arizona is filled whole for “S. Arizona”.",
+  "The picture is of the head only (fig. 122, “Bluebird, nat. size”). It bears only the initials “E. C” in its caption; the page says so in the words used for the Acorn Woodpecker’s fig. 409. The caption’s last mark is unclear in the scan (the first reading has “E. C-)”); the page quotes it without that mark.",
+  "A sprig of blackcurrants stands for “berries”: the book does not say which berries. A beetle stands for “insects”.",
+  "“Harbingers of spring” is given as “signs of spring”; “peculiar to America” as “found only in America”; “no exact representatives in the other hemisphere” as “no exact match in the other half of the world”; “miscellaneous materials” as “all sorts of things”: the site’s own plain words for the book’s.",
+  "“Shaft-lines”: the print divides the word at a line end, at its hyphen. It is set with the hyphen; in this volume’s text layer “shaft-lines” stands eleven times inside a line and never as one word (text layer only, not read on the pictures).",
+  "No weight: Wikidata has no mass for this bird (item Q600880, read on 4 December 2026).",
+  "The length and the spread of the wings stand in the book’s description of the grown male (“♂, in full plumage:”), some lines after the mark. The page first gave them as the bird’s. A reader who was given the figure and a cut-out of the print, and neither the label nor the passage, said “the male”; the label in the data, the line under the figure and the row of the ruler now name the male. The passage in the data begins after the mark, so the mark itself is not among the proved words: what holds it is the reader’s answer, which quotes it."
+ ]
+}

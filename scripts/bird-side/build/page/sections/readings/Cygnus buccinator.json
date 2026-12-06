@@ -1,0 +1,1143 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "big1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the heaviest of North America’s native birds alive today, and the largest waterfowl still living.",
+   "key_sha256": "2960972e2a3718b9233bc0446800730597f252552a6c9eb42c58d5748d6c7af4",
+   "note": "Matches \"The heaviest living […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "big1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article calls it the world’s heaviest bird that flies, by average weight; a survey of trumpeters in winter put it second, behind the Andean condor.",
+   "key_sha256": "94d4c9e0d559722732867e6cb1cdea37cb622d029ec0bb8d39292f78140d0b96",
+   "note": "Matches \"in terms of […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its cry sounds like a trumpet, and from that it has its name. It is a loud bird, and somewhat musical.",
+   "key_sha256": "e8277f28e4ebfe4857183073fb8a22e054daeca817c5b52696c12d3d5bf6a526",
+   "note": "Matches \"loud and somewhat […].\"",
+   "rests_on": [
+    "wp:Description/p6/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fewer than 70 wild birds were known by 1933, and it seemed about to die out. Then surveys from the air found several thousand more around the Copper River in Alaska.",
+   "key_sha256": "3c6496fe9e67b2138098ac4b506fa1db19620839aef941bb856b0226739645d7",
+   "note": "Matches \"By 1933, fewer […].\"",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: usually 138–165 cm",
+   "key_sha256": "7589243527ecb9b476f17d84362a8ed4431bb60c7ba96dde9ac9d92f3e802e46",
+   "note": "Matches \"Adults usually measure […]\"; the hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "mass",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: usually 7–13.6 kg",
+   "key_sha256": "79b399d46d043e464a14677dd65f3c26014eb1bb2202305de8c18f1ce5575ff1",
+   "note": "Matches \"The weight of […]\"; 'usually' renders 'typically'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 185–304.8 cm",
+   "key_sha256": "ea862564a4e1e1b714eed35303aff75cfbeeffab56d6ed45b0f3fdaba48f80b8",
+   "note": "Matches \"with a wingspan […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 10.5–12 cm",
+   "key_sha256": "a983159225254e92871c8573ee668f69451f03f8ac0be7d0d2fe235c8d1f3d6e",
+   "note": "Matches \"The bill measures […].\"",
+   "rests_on": [
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "mass-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: 10.9–12.7 kg",
+   "key_sha256": "7bf61fced1d2ca71e8d2f706856a354e82a1c0371dd752ecc3522cb5e062814f",
+   "note": "Matches \"average weights in […]\"; the figure is given as an average and keeps the source's span.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "mass-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: 9.4–10.3 kg",
+   "key_sha256": "bf94a755272a4b3347b78de90dceafed7f04a92c257bcdc24f3ab3bd2481ae8a",
+   "note": "Matches \"and from 9.4 […] ... in females\", given as an average weight.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "mass-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The largest male known: 17.2 kg",
+   "key_sha256": "aa99a00bb624968fae346c5f54016808ea29dfd41b18c4a3f9aed908596f8207",
+   "note": "The grounds say \"the largest known […]\". The figure, unit and subject all match.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is white all over. Its bill is black, large and shaped like a wedge; around the mouth it can have a thin line of salmon-pink.",
+   "key_sha256": "50c6a7aff6d3401181a494ebe85ce6b0ccb6c4af4e2cb79eb69c1923e8dd4cbf",
+   "note": "\"Adult plumage is […]\" and \"large, wedge-shaped […]\". The line keeps the hedge \"can\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds, called cygnets, are light grey with pinkish legs; they turn white after about a year.",
+   "key_sha256": "f4d620085ce779fe4b671168f03f4c65c4f8472010549dbabfee139527a9cbe7",
+   "note": "\"cygnets have light […]\". The line keeps \"about\".",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mute swan, brought to North America by people, is hardly smaller. It has an orange bill and typically holds its neck curved, while a trumpeter’s is straight.",
+   "key_sha256": "711d1df4f6c00066bba3b6477654bf14c747822f927792c0d596abfc01257eb6",
+   "note": "\"introduced to North […]\", \"orange bill\" and \"neck, which is […]\". The line keeps \"typically\".",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on big shallow ponds, lakes that are left in peace, unspoilt wetlands, marshes, and rivers that are wide and slow.",
+   "key_sha256": "34b0dadfa9e5dcef5603209b162a1a133617bd87df8821d7bd8ba2f67932c674",
+   "note": "\"large and shallow […]\". The line leaves out the region, which is allowed.",
+   "rests_on": [
+    "wp:Range_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For nesting it likes shallow, clean water with room enough to take off, food it can reach and rely on, and few people or none.",
+   "key_sha256": "c620bcb6c976fbf307ffdc2374c6d9a83aa1deae82d4e5a54ff431ab0b083cfe",
+   "note": "\"enough surface water ... to take off, ... accessible and reliable […]\".",
+   "rests_on": [
+    "wp:Range_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats water plants almost wholly, and now and then insects.",
+   "key_sha256": "f74f16533cc8e91ac6bb556a32f561d1cad10e2ebc39e6fc9d75731add93a6d9",
+   "note": "\"almost entirely aquatic […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds as it swims; to reach food under water it sometimes tips up or dabbles.",
+   "key_sha256": "7337362d4379008803a95b036fa6a8798b9e716abb193dd3bde693f589f5177b",
+   "note": "\"feed while swimming […]\". The line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also digs into the mud under water to get roots and tubers.",
+   "key_sha256": "aa59fb535ba10fdd2a91ba2a2c6b9d5287a53e21a31e5176614832b160c3680d",
+   "note": "\"dig into muddy […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter, grasses and grain in the fields may be on its menu too.",
+   "key_sha256": "cc46593562891360c8af5f6e4ed48d24e2a107753fbff3e1f926ed6ccecbc8ac",
+   "note": "\"In winter, they […]\". The line keeps \"may\".",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds at first also eat small crustaceans, fish eggs, small fish and insects, which give them more protein; over their first few months they change to plants.",
+   "key_sha256": "906621e2c31ca9e5a2fc0680c5c3cfa28b68fa073bd2bd2fa2668f07c171e07f",
+   "note": "The line matches 'The young initially […].'",
+   "rests_on": [
+    "wp:Diet/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "99876da8cb11c3c7ad1da0333348340ecb338476bc82c34dc7d3daf4b7a3479a",
+   "note": "The figure 'four to six eggs' is right, but the sentence's hedge 'Typically' is lost, so the bare '4–6 eggs' reads as a fixed rule."
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Days on the eggs: 32–37 days",
+   "key_sha256": "d7323012790d5a90a7a73da6fd21c99228176e3537a26f5abdad0a06dfc6160f",
+   "note": "The figure '32 to 37 days' is right, but it stands under the sentence's 'Typically', which the line drops."
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "build",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to build the nest: 11–35 days",
+   "key_sha256": "31e1276a7c51a70977fbba6f3b6953dc8301ca8d41e5bbe1f0fd9c079076edc8",
+   "note": "The line matches 'takes place over […]', with the same number, unit and span.",
+   "rests_on": [
+    "wp:Nesting_and_incubation_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "nestw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest, across: 1.2–3.6 m",
+   "key_sha256": "44cc96a48d28d57c1b33f7ab5920fecf40487d9147c4727f9cffe6e534d72753",
+   "note": "The line matches '(1.2 to 3.6 […] 'across' is a plain word for diameter.",
+   "rests_on": [
+    "wp:Nesting_and_incubation_behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest commonly has water all round it or near by. That can keep enemies away, and food and water are near when the young hatch.",
+   "key_sha256": "983148318aaf25a8caf6be145fab03e55bb59ea8834aa1e919f6148e19a57741",
+   "note": "'It is common […]' carries 'commonly'. 'Reduce the risk […]', 'foraging sources' and 'nearby water for […]' carry the rest.",
+   "rests_on": [
+    "wp:Nesting_and_incubation_behaviour/p1/s3",
+    "wp:Nesting_and_incubation_behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female does most of the sitting on the eggs. About every 20 minutes she stands up, reaches under herself and with her bill rolls the eggs over.",
+   "key_sha256": "6ee7144960670a3336eebab2a6373de021248bca533d53f06d0b3b4e39ffc9f4",
+   "note": "'The female that […]' and 'around every 20 […]' carry both parts. Only the framing 'it has been observed' is left out.",
+   "rests_on": [
+    "wp:Nesting_and_incubation_behaviour/p4/s1",
+    "wp:Nesting_and_incubation_behaviour/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "She leaves only for short breaks of around 20 minutes, and first covers the eggs with plants; if she does not, the male will.",
+   "key_sha256": "e22a24668c3b146ade4df608e76d1a9b2a509d6c08e70ff9d01e9d296712e645",
+   "note": "The line matches 'only leaves... for brief recesses […]' and 'if the female […]'.",
+   "rests_on": [
+    "wp:Nesting_and_incubation_behaviour/p4/s4",
+    "wp:Nesting_and_incubation_behaviour/p4/s5",
+    "wp:Nesting_and_incubation_behaviour/p4/s6"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within two days the young can swim, and after two weeks at most they can usually feed themselves.",
+   "key_sha256": "529ce53f70bac7c071ac1043a89b3a63df66c8030bf54305f08a0b679e9650fd",
+   "note": "The line matches 'able to swim […]', and the hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Females/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They fledge at roughly three to four months of age and mostly stay with their parents through the first full winter of their lives.",
+   "key_sha256": "adfec74615e451bbd9e6443d29b2ef6036c65755fe8949cebb1447f0dce7aafe",
+   "note": "The line matches 'roughly 3 to […]' and 'Fledglings tend to […]', with 'mostly' standing for 'tend to'.",
+   "rests_on": [
+    "wp:Females/p2/s5",
+    "wp:Females/p2/s6"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "pairage",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when most pairs form: 5–7 years",
+   "key_sha256": "bc722731ba84464b23e20ef8371d5aaf53b847d22012c9445c93d922f8014ee6",
+   "note": "The ground says 'Most pair bonds […].' The figure, unit, span and the hedge 'most' all match.",
+   "rests_on": [
+    "wp:Courtship_and_mate_choice_behaviours/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "age-c",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In captivity, lived to: 33 years",
+   "key_sha256": "98d78cf9283dd5d0bbcf7eff322fcea49b93fb7639e1569ee549bdf71dd10865",
+   "note": "The ground says 'In captivity, members […].' The line matches.",
+   "rests_on": [
+    "wp:Predators_and_mortality/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "age-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wild, lived to at […]",
+   "key_sha256": "f559651a57355859f7d22df8b0bfdd5dc04070ec8753e3b7060def4655f28ca6",
+   "note": "The ground says 'in the wild […].' The line keeps the 'at least'."
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like other swans it often pairs for life. Both parents help to raise the young, but it is mainly the female that sits on the eggs.",
+   "key_sha256": "05d651d600096558b12ba109f9104c20e6d83c0fbaed57e04da8effedcf1b2af",
+   "note": "The ground says 'often mate for life', 'both parents participate […]' and 'primarily the female […] line keeps the hedges 'often' and 'mainly'.",
+   "rests_on": [
+    "wp:Courtship_and_mate_choice_behaviours/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The classic trumpet call carries a long way and is the call most often heard. It generally comes when a bird is alarmed or feels in danger, and acts as a warning.",
+   "key_sha256": "e12a183ec98dc92d6a7085c24a4312551f40d07f5bb95c5879fba07ea1aa9ca5",
+   "note": "The ground says 'can be heard […]' and 'acts as a warning.' The line keeps 'generally'.",
+   "rests_on": [
+    "wp:Courtship_and_mate_choice_behaviours/p4/s3",
+    "wp:Courtship_and_mate_choice_behaviours/p4/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When their eggs or young are in danger, parent swans can turn quite fierce. First they bob their heads and hiss; if that fails they fight, beating the enemy with their strong wings.",
+   "key_sha256": "ea67efa8e11188275d1e1c17fbb6ffc6b996bdf61ae71b90010a1076987b9e7e",
+   "note": "The ground says 'can be quite […]' and 'If this is […].' The line matches.",
+   "rests_on": [
+    "wp:Predators_and_mortality/p2/s1",
+    "wp:Predators_and_mortality/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adults have beaten enemies as heavy as themselves, such as coyotes.",
+   "key_sha256": "5ad6995b26da88e707c3ab4f2ee0ba6e9565aeb7af49d2d9ad5e467ef8c0b378",
+   "note": "The ground says 'Adults have managed […].' 'As heavy as themselves' is a fair plain rendering.",
+   "rests_on": [
+    "wp:Predators_and_mortality/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding waters lie in the north-west and the middle of North America. Alaska has the most breeding pairs.",
+   "key_sha256": "0b3d1b1056da719c5a9cb902f5d8eeacfa1a78a1db071ea8b938ce090d253032",
+   "note": "The ground places the breeding habitat of ponds, lakes, wetlands, rivers and marshes […].' It also says 'The largest numbers […].'",
+   "rests_on": [
+    "wp:Range_and_habitat/p2/s1",
+    "wp:Range_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "For the winter it moves to the southern edge of Canada, to the east of the north-western United States, and to the northern end of the region round Puget Sound in Washington state.",
+   "key_sha256": "5bf846c43b8fc41c76a651d7df0dd53939bb35e7131400cc8dfb31a6377b9595",
+   "note": "The ground says 'the eastern part […].' The line's 'to the east of the north-western United States' can be read as a region outside and east of it; the rest matches 'southern tier of Canada' and 'northern area of […]'."
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Natural populations fly in V-shaped flocks when they migrate; released ones mostly stay where they are.",
+   "key_sha256": "37fc133071fde1c0672c0348a4d4b924c738322ffe17499323c2dbec3983589c",
+   "note": "The ground says 'Natural populations migrate […]' and 'Released populations are […].' The line keeps 'mostly'.",
+   "rests_on": [
+    "wp:Range_and_habitat/p2/s4",
+    "wp:Range_and_habitat/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once its range reached south to southern California and Texas. It is now counted as gone from Mexico.",
+   "key_sha256": "f4539f7e653fbe6acd13ed574da46fc8a9cea26dd2584b0e4e10aff1c9cd6866",
+   "note": "'Historically, the range ... extended as far […]' and 'currently considered extirpated […]' carry both sentences.",
+   "rests_on": [
+    "wp:Range_and_habitat/p3/s2",
+    "wp:Range_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "pop33",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Known in the wild by 1933: fewer […] birds",
+   "key_sha256": "87c63e56d11e152eb5f0fc4e086da83ac65736074c6186e54e35bca1bc305923",
+   "note": "'By 1933, fewer […]' matches the figure, its hedge and its name.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "pop10",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild in North America by 2010: over 46,000 birds",
+   "key_sha256": "e6341bda2ed627a75919e099203abdbfabd88850e32627f1aa53270d9459ce3d",
+   "note": "'restored the North […]' matches the figure, its hedge and its name.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 19th century and the early 20th it was hunted heavily: as game or for its meat, for its quills and feathers, and for its soft skin, which went into powder puffs.",
+   "key_sha256": "1463cf3bf2d0fbab11bf1822db0075f0a3f50ee17fcf27cf7e0af76e30f176b2",
+   "note": "'In the 19 […]' carries every part of the line.",
+   "rests_on": [
+    "wp:Near_extinction_and_rediscovery_in_Alaska/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hudson’s Bay Company took thousands of swans every year; from 1853 to 1877 the total killed was 17,671.",
+   "key_sha256": "90178020c8b6a6e9bbdafda7671d687fedcc1c46b84c8cc5e68b3c2a97d37433",
+   "note": "'captured thousands of […]' matches the line.",
+   "rests_on": [
+    "wp:Near_extinction_and_rediscovery_in_Alaska/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Reintroductions, done with care by the Trumpeter Swan Society and wildlife agencies, slowly brought the wild population of North America back.",
+   "key_sha256": "f6da2b8949c7b1a5154d24963f4dbf860968bf8b3dd9e21443187b2d3dc60d0c",
+   "note": "'Careful reintroductions by […]' carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is hurt by lead poisoning unusually easily. In Idaho’s Chain Lakes, where there was mining in the past, 52 swans a year, on average, died from lead between 2005 and 2021.",
+   "key_sha256": "cb0bac6ebb893d9649c8b7f72a7a3210336b749565411f915afb82dba044dcd0",
+   "note": "The ground says 'unusually sensitive to […] ... while young'. The line drops 'while young' and states the sensitivity generally. The Chain Lakes figure matches 'average of 52 […]' and 'historic mining'."
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Quite possibly no flying bird alive today lays a bigger egg. One weighs about 320 grams, on average.",
+   "key_sha256": "67f089ddc3b7389b2a3e51232847f8f74cb20c31382e96326b285e9f9b0deca3",
+   "note": "'quite possibly the […]' keeps its hedge, and the line's 'about 320 grams, on average' matches 'weigh about 320 grams' in a sentence of averages.",
+   "rests_on": [
+    "wp:Nesting_and_incubation_behaviour/p3/s4",
+    "wp:Nesting_and_incubation_behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They are about a fifth bigger and heavier than the eggs of an Andean condor, a bird of similar weight.",
+   "key_sha256": "bd4bca34db4005f5ae4c8863fa9d56c19d03befd3a8263d2385b40fa512ef1b8",
+   "note": "'about 20% larger […]' carries 'about a fifth bigger and heavier'.",
+   "rests_on": [
+    "wp:Nesting_and_incubation_behaviour/p3/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "To build the nest, the male turns his back to it and throws plant stuff over his shoulder, coming nearer and nearer.",
+   "key_sha256": "01139c18be6c22d905bdb7b86bdcbec42f1183399c645735e628c348f89eb030",
+   "note": "The ground says the males 'use […]'. It does not state that the purpose is 'to build the nest', so the line adds that reason."
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1701 Antoine de la Mothe Cadillac reported swans in summer on the Detroit River, so many that the rushes they crowded among could be mistaken for lilies.",
+   "key_sha256": "f7b3dce267503ddef91a30e1ae9f748c8ddfcc5300990addd9130f360477d598",
+   "note": "The grounds give \"Antoine de la […]\", which is the Detroit River. They also give the quote about rushes that \"might be taken […]\".",
+   "rests_on": [
+    "wp:Historical_range/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A writer of 1984 took the report for one of trumpeters that must have been breeding there.",
+   "key_sha256": "23ff1f96684e85bc8e36385aa76c270eb5642e57606ad8b3f3e14852f0055b3e",
+   "note": "\"In 1984, Harry […]…\" and \"He cited historical […] … Cadillac's 1701 report\" carry the line.",
+   "rests_on": [
+    "wp:Historical_range/p2/s1",
+    "wp:Historical_range/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its second scientific name, buccinator, comes from bucina, a certain kind of military trumpet.",
+   "key_sha256": "27bd852ac49eb9041f0da557f3fe0c1f231d1815c6136301f0e455d3d3cac4bb",
+   "note": "\"The etymology of […].\" Calling it the second scientific name is a plain wording of 'species name'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives the Latin so: buccinator, a trumpeter; buccina, a trumpet; bucca, the cheek.",
+   "key_sha256": "2504a966be6df55c2c1c325c28a4abfc9729b2123cc6bddc7854c13ae87bf2f2",
+   "note": "The line matches Coues 1903: \"Lat. buccinator, a trumpeter; buccina, a trumpet; bucca, the cheek.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Richardson, a Scottish naturalist, described it formally in 1831 and coined the name Cygnus buccinator.",
+   "key_sha256": "a32f9861848f43fd127e2b9e5fa09d8fa2831669961ec9d47800a0b91ce8e3e8",
+   "note": "\"formally described in […]\" and \"Richardson coined the […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: Lewis and Clark discovered it on the Columbia River in 1805–6 and described it as distinct from the common swan.",
+   "key_sha256": "b9e9d50f0c986634fbbcc097d26e386f0fcf09b9483f9d47eec3d76e8310e2cf",
+   "note": "Coues 1903 says \"discovered in 1805–6 on the Columbia River by Lewis and Clark, who described it as distinct from the common Swan\".",
+   "rests_on": [
+    "found"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called simply the trumpeter. Its close relative and counterpart is the whooper swan of Eurasia; some authorities have even counted the two as one species.",
+   "key_sha256": "d8bcdb6d294fed5bde9b1ded1e2f4bd25c51c8d8202847d999743d2edde2305c",
+   "note": "The grounds give \"or simply the trumpeter\" and \"American counterpart and […] … of Eurasia\". They also say it \"has even been […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The averages reported differ, possibly with the season, the food and the age of the birds; so each is a span.",
+   "key_sha256": "2d14accf520475b868523cb1beabb9f57079df1ad28a10a0591010b5c60ed00e",
+   "note": "The line keeps the hedge: \"Possibly due to […]\". The two averages on the page are both spans.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a 1903 book, which says “interior North America”; so the whole continent is filled, Mexico with it. A line below says the bird is now counted as gone from Mexico.",
+   "key_sha256": "7cfa9b3628082ad2b86bd475c1f85ca6ee355e5ec90d809d925b378b7d644a5b",
+   "note": "The book says the bird \"chiefly inhabits interior North America from the Mississippi valley westward\". That hedged, interior, western range does not carry filling the whole continent, Mexico with it, though the note's 'so' presents it as following. The Mexico line is right: \"currently considered extirpated […]\"."
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America’s heaviest bird",
+   "key_sha256": "aec2841afd3cdeccaf66ef701573cc461d767a237d50e6475c22a42a178cef61",
+   "note": "\"The heaviest living […]\" carries the title. It drops 'living' and 'native', but that is plainer wording, not a new claim.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p6/s2",
+    "wp:lead/p1/s4",
+    "cap625"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "No waterfowl in the world has a larger one.",
+   "key_sha256": "7ea0cdb3a68dba27d55f215d8ee36133f3f42787d87420a4079bad107ad1b52c",
+   "note": "The grounds say \"the trumpeter swan […],\" and the line says no more than that.",
+   "rests_on": [
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5af0ff1a1a8cafe7dedcc5ee3fbf5343420ea78dedfa642d9aaebf6999d96a24",
+   "note": "Everything under the title is size (length, weight, wingspan, bill) or look (white plumage, black wedge-shaped bill, grey cygnets, how it differs from the mute swan), so the title claims nothing extra.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:Description/p3/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p2/s4",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s2",
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The words only introduce what the card prints, \"nest: ground,\" and add nothing.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs, calls and courage",
+   "key_sha256": "16f7bfca05da4dee5f30dcbcff2262240d586b363c1d331f44781cd68cb408cb",
+   "note": "The grounds cover pair bonds (\"often mate for life\"), the trumpet call and defence of the young (\"quite aggressive... physically combat the predator\"). \"Courage\" is a plain word for parents fighting predators as heavy as themselves; the lifespan figures go unnamed, which is an allowed omission.",
+   "rests_on": [
+    "wp:Courtship_and_mate_choice_behaviours/p1/s2",
+    "wp:Predators_and_mortality/p3/s1",
+    "wp:Predators_and_mortality/p3/s1",
+    "wp:Courtship_and_mate_choice_behaviours/p1/s1",
+    "wp:Courtship_and_mate_choice_behaviours/p4/s3",
+    "wp:Courtship_and_mate_choice_behaviours/p4/s5",
+    "wp:Predators_and_mortality/p2/s1",
+    "wp:Predators_and_mortality/p2/s2",
+    "wp:Predators_and_mortality/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "99876da8cb11c3c7ad1da0333348340ecb338476bc82c34dc7d3daf4b7a3479a",
+   "note": "The figure 4–6 eggs matches \"four to six eggs\", but the line drops the sentence's \"Typically\". The small line under the figure (label-4) puts it back, but the figure line alone does not carry it."
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Days on the eggs, typically: 32–37 days",
+   "key_sha256": "d122e8b3393fcca11413d91239d4e482c61e0d10bf0b526eb2a0386287e35884",
+   "note": "\"Typically … incubate them for […]\": the figure, the unit and the hedge all match."
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the winter it moves to the southern edge of Canada, to the north-western United States (its eastern part), and to the northern end of the region round Puget Sound in Washington state.",
+   "key_sha256": "d09ccb40157d7dc440cb17ea96792c1bc79475e37b292dc3d173db1d83865cf1",
+   "note": "\"southern tier of […]\" is carried faithfully, with omissions only.",
+   "rests_on": [
+    "wp:Range_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A young swan is unusually easily poisoned by lead, from swallowing discarded lead shot. In Idaho’s Chain Lakes, where there was mining in the past, 52 swans a year, on average, died from lead between 2005 and 2021.",
+   "key_sha256": "b8bf0bc08168578a8ea9625ba744c73e5eaf70464db3bc709aac3903b1fc2c22",
+   "note": "\"unusually sensitive to […] … while young\" and \"Due to historic […]\" in the Chain Lakes carry the line.",
+   "rests_on": [
+    "wp:Near_extinction_and_rediscovery_in_Alaska/p1/s2",
+    "wp:Idaho/p1/s1",
+    "wp:Idaho/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The swans do not carry building stuff straight to the nest. The male faces the other way and throws it over his shoulder, coming nearer and nearer to the nest.",
+   "key_sha256": "0e3fb367430f52dfdc90faa14dd47dbd27891cbdeed935328958e21179eb3325",
+   "note": "\"do not bring […]\" and \"males … facing away from […]\" match.",
+   "rests_on": [
+    "wp:Nesting_and_incubation_behaviour/p2/s2",
+    "wp:Nesting_and_incubation_behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a 1903 book. For the book’s words “interior North America” it fills the whole continent, which is more than the book says, and Mexico with it. A line below says the bird is now counted as gone from Mexico.",
+   "key_sha256": "dcdc4ee3514081cdb060c75adc6c16547fb5175200986048b2ae477622e12479",
+   "note": "The map spans \"177° W to 2° W, 86° N to 1° N\" for the 1903 book's \"interior North America\". The note rightly says this is more than the book (\"chiefly … interior\") says and takes in Mexico. The page line does say \"now counted as gone from Mexico\", from \"currently considered extirpated […]\"."
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Typically, the article says.",
+   "key_sha256": "68d57fb8a4016c764c8cdca1c1af051d3f9602d8763e5e087115ef0849add36a",
+   "note": "The article's sentence begins \"Typically a female […]\", so the label is true of the 4–6 eggs figure."
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "603",
+   "verdict": "true",
+   "line": "Eggs in a clutch, typically: 4–6 eggs",
+   "key_sha256": "277936591abdb721155273bf6607bf447ee8df619f6a4e1628e9c10bc2d7874c",
+   "note": "The source says \"Typically a female […]\". The line keeps the hedge \"typically\", the 4–6 span and the unit of eggs.",
+   "rests_on": [
+    "wp:Nesting_and_incubation_behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "Days the eggs are sat on: 32–37 days",
+   "key_sha256": "9bb15587021e16390d027bde692a6416278f42ee1ce95573fe8954c46ba7e8f7",
+   "note": "The sentence says \"Typically a female […].\" The figure keeps the span but drops the hedge \"Typically\".",
+   "rests_on": [
+    "wp:Nesting_and_incubation_behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "age-w",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Greatest age known in the wild, at least: 24 years",
+   "key_sha256": "942495a946194a1e8edc5034b71b0165e17be9abd34c4254256ed842a97dd0ce",
+   "note": "The sentence says \"in the wild […]\". The figure keeps the number, the unit and the hedge \"at least\".",
+   "rests_on": [
+    "wp:Predators_and_mortality/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The book says “interior North America”. For those words the map fills North America; the legend keeps the book’s words.",
+   "key_sha256": "2695d17b0ab71871ab2cca064f6f603ef1c5c4f583279afba89a16d3cbc79cf0",
+   "note": "The book says the swan \"chiefly inhabits interior North America from the Mississippi valley westward\". Filling all of North America claims more than the interior, and it drops the hedge \"chiefly\".",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "North America and Ontario are filled from a 1903 book. Two lands are marked for words of Wikipedia’s: Alaska, where the most pairs breed, and Mexico, “not here”, where the bird is counted as gone.",
+   "key_sha256": "63abf6ab8382e388fe3ef9423a2e2b935175fb078c3842ec25ca081732c76b49",
+   "note": "North America and Ontario are named in the 1903 Coues book. Wikipedia says \"The largest numbers […]\" and the bird is \"currently considered […]\", which the note renders fairly as \"counted as gone\".",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:Range_and_habitat/p2/s2",
+    "wp:Range_and_habitat/p3/s5",
+    "wp:Range_and_habitat/p2/s1",
+    "wp:Range_and_habitat/p2/s2",
+    "wp:Range_and_habitat/p3/s2",
+    "wp:Range_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”.",
+   "key_sha256": "a2dad2ff58fe801db9973fa9a6bbe23ba6ad1e9c306b583e69ad63ff981efbbe",
+   "note": "\"The largest numbers […]\" says the bird breeds in Alaska, which carries the \"Breeds\" fill.",
+   "rests_on": [
+    "wp:Range_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Mexico”.",
+   "key_sha256": "f332d1951fb3eaab7cb7c834e72a340d33415dd69a791a5f5aceb0d6befcaf12",
+   "note": "\"currently considered extirpated […]\" says the bird is missing there, which carries \"Not here\".",
+   "rests_on": [
+    "wp:Range_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "fb283387ed14e55be0e6e24cff44efba677baec34b37f835c4f99bb04118e31d",
+   "note": "The sentence speaks only of no longer being \"listed as threatened […]\". That is a state listing, not a Red List status, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Minnesota/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "802",
+   "verdict": "true",
+   "line": "Days the eggs are sat on, typically: 32–37 days",
+   "key_sha256": "adb97c8da4c0d0fd8ca40f043432ede4fb3c1df87548ad12a12189529c8fd397",
+   "note": "The source says the female will \"typically\" \"incubate them for […]\". The number, unit, span and hedge all match, and \"days the eggs are sat on\" is a fair plain wording of incubation.",
+   "rests_on": [
+    "wp:Nesting_and_incubation_behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "which",
+   "kind": "say",
+   "round": "802",
+   "verdict": "true",
+   "line": "The book says “interior North America”. For those words the map fills the continent, which is more land than the book means; the legend keeps the book’s words.",
+   "key_sha256": "53118468c9f0581850495814df240d5ebda1bcb45736904a8bfb5b80c061cc57",
+   "note": "The 1903 book does contain the words \"interior North America\", in \"chiefly inhabits interior North America from the Mississippi valley westward\". The line openly says that filling the whole continent is more than the book means. It quotes the words rather than claiming the bird lives everywhere there, so losing \"chiefly\" and \"from the Mississippi valley westward\" does not overstate the grounds.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "which",
+   "kind": "say",
+   "round": "803",
+   "verdict": "doubt",
+   "line": "The book says “interior North America”. For those words the map fills the continent, which is more land than the book means; the legend keeps the book’s words.",
+   "key_sha256": "d6daadc747af715b7aea48cfcbaf60c03d386bce143783f5e4e772768637f9ec",
+   "note": "The book does say \"chiefly inhabits interior North America\", and the map does fill \"Lives: North America\" over a picture spanning 177° W to 2° W, which is more than the book means. But the map's words as given read \"North America\", not \"interior North America\", and neither \"interior\" nor \"chiefly\" appears in the \"named in the book, not drawn\" list, so the grounds do not show that the legend keeps the book's words.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "which",
+   "kind": "say",
+   "round": "804",
+   "verdict": "true",
+   "line": "The book says “interior North America”. For those words the map fills the continent, which is more land than the book means; the legend keeps the book’s words.",
+   "key_sha256": "2eabf1c32ba633aa03a25b9528e73767ac7ba91914959430c22e1b90d4e5f718",
+   "note": "The book does print \"chiefly inhabits interior North America\", and the legend gives \"Lives: 'interior North America' (the book's words), on the map: North America\", so the line rightly says the map fills more than \"interior\" means. The line only quotes those words and does not claim the bird lives there, so leaving out \"chiefly\" adds nothing.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c564208fefaae6e167cc2fc2653c77efcf53e4632dbd18ea4d56e7f0d504fea4",
+   "note": "\"Currently considered extirpated […]\" speaks of one country's range, not a Red List status of the bird, and gives no year.",
+   "rests_on": [
+    "wp:Range_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c0db84785dbc9bacfe5646e8fd4af62c4894821e48edfae84762e9fdd3f2cd85",
+   "note": "\"Nearly extirpated in […], with \"fewer than 70 […]\", is history of numbers in one country, not a Red List status or a newer year.",
+   "rests_on": [
+    "wp:Near_extinction_and_rediscovery_in_Alaska/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus buccinator",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f5d2915c6beaf9185fcd84f71cbb7c8f7062ddf0e8f5bf6b8d6ca23d77bb0bd9",
+   "note": "Lumsden's 1984 view that the swans \"may have […]\" is a regional history; the 1984 date is of his paper, not of a Red List assessment, and no Red List status is named.",
+   "rests_on": [
+    "wp:Historical_range/p2/s1"
+   ]
+  }
+ ]
+}

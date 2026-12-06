@@ -454,7 +454,7 @@ test('the card of the same bird on two days with different answers is the same: 
     const keptBefore = await tab.evaluate(() => [localStorage.getItem('wingsearch.daily'), sessionStorage.length, document.cookie])
     await opener(tab, bird).click()
     await expectCard(tab, bird)
-    await expect(cardPage(tab).getByRole('navigation')).toBeVisible()   // the species links, so the page is whole
+    await expect(cardPage(tab).locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is whole
     await tab.waitForLoadState('networkidle')
     const seen = {
       drawn: await laidOver(tab),
@@ -559,7 +559,7 @@ test('a link in the card to another card leads to that card\'s address, and Back
   await opener(page, from['Common name']).click()
   await expectCard(page, from['Common name'])
   // The other sites' links are there, as on a card of the list, each for a new tab.
-  const outside = cardPage(page).getByRole('navigation').locator('a')
+  const outside = cardPage(page).locator('app-species-links').getByRole('navigation').locator('a')
   expect(await outside.count()).toBeGreaterThan(0)
   for (const link of await outside.all()) await expect(link).toHaveAttribute('target', '_blank')
 

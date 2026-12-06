@@ -1,0 +1,68 @@
+{
+ "bird": "Calcarius ornatus",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "British America",
+   "fact": "map1"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "U. S.",
+   "fact": "map2"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mexico",
+   "fact": "map3"
+  },
+  {
+   "area": "US-ND",
+   "kind": "breeds",
+   "words": "breeds in profusion on prairies of Dakotas",
+   "fact": "map4"
+  },
+  {
+   "area": "US-SD",
+   "kind": "breeds",
+   "words": "breeds in profusion on prairies of Dakotas",
+   "fact": "map4"
+  },
+  {
+   "area": "US-MT",
+   "kind": "breeds",
+   "words": "Montana",
+   "fact": "map5"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "interior plains",
+   "why": "plains, not an area of the map’s set; the three lands the book names with them are filled as whole areas, not only their plains (Canada, the main part of the United States, Mexico)",
+   "fact": "nd1"
+  },
+  {
+   "words": "whole Upper Missouri and Saskatchewan regions",
+   "why": "regions, which the book names without saying where they end; such a region is no area of the map’s set, whose Missouri is a state and whose Saskatchewan is a province",
+   "fact": "nd2"
+  },
+  {
+   "words": "S. to Kansas or farther",
+   "why": "a limit (“S. to”): the book says how far south it breeds, not that it breeds all through that state",
+   "fact": "nd3"
+  },
+  {
+   "words": "has occurred in Massachusetts",
+   "why": "the book says it has occurred there, not that it lives there",
+   "fact": "nd4"
+  },
+  {
+   "words": "rarely W. of the Rocky Mts.",
+   "why": "a side of a mountain range, not an area of the map’s set",
+   "fact": "nd5"
+  }
+ ]
+}

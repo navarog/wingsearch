@@ -1,0 +1,69 @@
+{
+ "bird": "Cygnus buccinator",
+ "fills": [
+  {
+   "area": "con-north-america",
+   "kind": "lives",
+   "words": "interior North America",
+   "fact": "map1"
+  },
+  {
+   "area": "CA-ON",
+   "kind": "lives",
+   "words": "Ontario",
+   "fact": "map2"
+  },
+  {
+   "area": "su-USK",
+   "kind": "breeds",
+   "words": "Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from the Mississippi valley westward",
+   "why": "the valley of a river and a direction, not a land; the map’s set has the state of Mississippi, which is not the valley",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. to the Fur countries",
+   "why": "a limit (“N. to”), and no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "Great Lakes",
+   "why": "lakes, not a land",
+   "fact": "nd3"
+  },
+  {
+   "words": "Hudson’s Bay",
+   "why": "a bay, not a land",
+   "fact": "nd4"
+  },
+  {
+   "words": "casual on Atlantic coast",
+   "why": "a coast; no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "Breeds N. from Wyoming and the Dakotas",
+   "why": "a limit (“N. from”): the book says from where northward it breeds, not that it breeds all through those states",
+   "fact": "nd6"
+  },
+  {
+   "words": "winters from Washington to Arizona, Gulf of Mexico and southern California",
+   "why": "the ends of a stretch (“from … to”), which are limits: the book does not name the lands between them; the Gulf of Mexico is a sea",
+   "fact": "nd7"
+  }
+ ],
+ "not_here": [
+  {
+   "area": "MEX",
+   "words": "Mexico",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ]
+}

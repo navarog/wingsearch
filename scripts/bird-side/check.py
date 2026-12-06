@@ -1,0 +1,742 @@
+#!/usr/bin/env python3
+"""check.py: holds the bird pages of the repository to their record. Needs no pinned source and makes no request.
+
+    python3 -I scripts/bird-side/check.py                  everything below; exit 1 with the list of what is wrong
+    python3 -I scripts/bird-side/check.py --only <slug>    the same for one bird (and no test of the build's own)
+
+`npm run test:data` runs it (test/bird-side.test.mjs), and so does take-in.py after it has written. It reads what
+take-in.py wrote and nothing else, and says of every bird's page:
+
+  the files     every file take-in.py wrote has the SHA-256 it was written with, and its folders hold no other file;
+  the page      the pieces of a page (pieces.py) give the page that was handed over, byte for byte;
+  the texts     every text of the page stands in an element that says what it is; every statement has its line of
+                the record and every line its statement, word for word; so has every other text, and every title
+                and name; a fixed word is on the approved list;
+  the readings  every line of ours (a plain sentence, a figure with its name, a note of what was not found, a title,
+                a name) was read true by a second reader on the words it has today, and so was every place of the
+                map that rests on a sentence of Wikipedia's;
+  the sources   a line of a book is the proved passage, and exact words stand in it; a line of Wikipedia's keeps the
+                revision, the place and the hash of its sentence and none of its words, and its box names both; the
+                status is Wikidata's, with what it means; what the card prints is what the site's card data says;
+  the map       the drawing is what the rule makes of the list beside the page, on the base that draws no border;
+                nothing but the coast and the rings round small areas can get a stroke; a place that rests on
+                Wikipedia is marked so;
+  the markup    what the site puts into its page holds no script, no handler, no link but to the listed hosts, no
+                file of its own, and no element or attribute but those the pages are made of; a map's own style
+                sheet has no rule that begins anywhere but at a map, and sets nothing but a fill, a stroke and
+                the map's place;
+  the order     the parts stand in the one order, and the bird is a card of the site.
+
+Then it runs the build's own tests that need no pinned source: of the map's rule, of the page's maps (on the pages
+put together from the repository's pieces) and of the base's borders.
+
+What it cannot see is said in the repository's guide: whether a line is true to Wikipedia's sentence (the sentences
+are not in a repository), and the key of a reading, which holds the grounds. Those are checked where the pinned
+sources are, by with-sources.py. And the hashes it holds the files and the pages to are a file of the repository
+(taken-in.json): a change that also puts them right is not seen here. A change of that file that no take-in made is
+for the reader of the change to refuse, or to run with-sources.py on.
+
+Standard library only.
+"""
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+from html.parser import HTMLParser
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import pieces  # noqa: E402
+from pieces import Refused, sha256  # noqa: E402
+
+BUILD_PAGE = os.path.join(HERE, 'build', 'page')
+BUILD_TOOLS = os.path.join(HERE, 'build', 'tools')
+SPECS_FIRST = pieces.BUILD + '/page/specs'
+READINGS = pieces.BUILD + '/page/sections/readings.json'
+READINGS_FOLDER = pieces.BUILD + '/page/sections/readings'
+CARDS = ('src/assets/data/master.json', 'src/assets/data/hummingbirds.json')
+
+# What a reading keeps in the place of a row of Wikipedia's words.
+CUT_OUT = '[…]'
+READ_IN_THE_FIRST_LAYOUT = 'read in the first layout (the map and its lines are that layout’s, unchanged)'
+
+# The elements and the attributes the pages are made of. The site puts the part into its page as it is, past the
+# framework's own cleaner, so this list is the gate: anything else stops the check.
+TAGS = {'a', 'b', 'blockquote', 'button', 'circle', 'div', 'figcaption', 'figure', 'footer', 'g', 'h2', 'i', 'img', 'li', 'main',
+        'nav', 'ol', 'p', 'path', 'section', 'small', 'span', 'style', 'svg', 'title', 'ul', 'use'}
+ATTRIBUTES = {'alt', 'aria-hidden', 'aria-label', 'aria-labelledby', 'class', 'cx', 'cy', 'd', 'height', 'href', 'id', 'popover',
+              'popovertarget', 'popovertargetaction', 'r', 'rel', 'role', 'style', 'target', 'type', 'viewbox', 'width', 'x', 'xmlns'}
+STYLE_OF_AN_ELEMENT = re.compile(r'(?:(?:left|width):[\d.]+%|opacity:[\d.]+|white-space:normal|padding:[\d.]+px [\d.]+(?:px)?)'
+                                 r'(?:;(?:(?:left|width):[\d.]+%|opacity:[\d.]+|white-space:normal|padding:[\d.]+px [\d.]+(?:px)?))*;?')
+# The map's own style sheet. A style in a drawing holds for the whole page, so it is read for what it may hold: each
+# rule begins at a map (the map's class, the group of its lands, the id of a bird's own lands) and goes down from
+# there, and sets nothing but how a land or a mark is filled and stroked and how the map lies in its place.
+NEVER_IN_A_STYLE = r'[<@\\]|url|expression|import|behavior|binding'
+MAP_SELECTOR = re.compile(r'(?:\.rangemap|\.rm-b|#map-[a-z0-9-]+-b)(?![A-Za-z0-9_-])(?:[ .#:A-Za-z0-9_-]|\([ .#:,A-Za-z0-9_-]*\))*')
+MAP_PROPERTIES = {'background', 'display', 'fill', 'height', 'shape-rendering', 'stroke', 'stroke-linejoin', 'stroke-width', 'vector-effect', 'width'}
+MAP_VALUE = re.compile(r'[A-Za-z0-9_ .,#%()-]+')
+A_RULE = re.compile(r'([^{}]*)\{([^{}]*)\}')
+NEVER_IN_MARKUP = (r'<\s*script', r'javascript\s*:', r'vbscript\s*:', r'data\s*:', r'<\s*(?:iframe|object|embed|link|meta|base|form|input|'
+                   r'textarea|foreignobject|math|template|frame|audio|video|source|animate|set)\b', r'@import', r'expression\s*\(', r'url\s*\(',
+                   r'<\?', r'<!\[', r'<!doctype')
+MACHINE = re.compile(r'/home/(?!someone\b)|/fast/|/Users/|/local/|/tmp/|[A-Z]:\\\\')
+
+
+def build():
+    """The build's own modules, loaded from the repository: its reader of a page, its lists, its rule of the map."""
+    for folder in (BUILD_TOOLS, BUILD_PAGE):
+        if folder not in sys.path:
+            sys.path.insert(0, folder)
+    import test_sections as theirs
+    return theirs
+
+
+class Markup(HTMLParser):
+    """What the site puts into its page, read as a browser's reader of HTML sees it."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.bad, self.ids, self.opens, self.fragments, self.stack, self.styles = [], [], [], [], [], []
+        self.in_style = False
+
+    def handle_starttag(self, tag, attrs):
+        if tag not in TAGS:
+            self.bad.append('an element the pages are not made of: <%s>' % tag)
+        if tag == 'style':
+            self.in_style = True
+            if self.stack[-1:] != ['svg']:
+                self.bad.append('a <style> that is not the map’s own')
+        for name, value in attrs:
+            value = value or ''
+            if name.startswith('on'):
+                self.bad.append('a handler: %s="%s"' % (name, value[:40]))
+            elif not (name in ATTRIBUTES or re.fullmatch(r'data-[a-z-]+', name)):
+                self.bad.append('an attribute the pages are not made of: %s on <%s>' % (name, tag))
+            if name == 'href':
+                if tag == 'use':
+                    self.fragments.append(value)
+                    if not re.fullmatch(r'#map-[a-z0-9-]+-b', value):
+                        self.bad.append('<use> draws something other than the page’s own map: %s' % value[:60])
+                elif tag != 'a':
+                    self.bad.append('a link on <%s>' % tag)
+                elif value.startswith('#'):
+                    self.fragments.append(value)
+                else:
+                    m = re.match(r'https://([^/?#@:\\]+)/', value)
+                    if not m:
+                        self.bad.append('a link that is no https address of a listed host: %s' % value[:80])
+                    elif m.group(1) not in HOSTS:
+                        self.bad.append('a link to a host that is not listed: %s' % value[:80])
+            if name == 'style' and not STYLE_OF_AN_ELEMENT.fullmatch(value):
+                self.bad.append('a style on an element that is not a bar’s width or place: %s' % value[:60])
+            if name == 'target' and value != '_blank':
+                self.bad.append('a link opens in %s' % value[:30])
+            if name == 'id':
+                self.ids.append(value)
+            if name == 'popovertarget':
+                self.opens.append(value)
+        if tag == 'a' and dict(attrs).get('target') and 'noopener' not in (dict(attrs).get('rel') or ''):
+            self.bad.append('a link that opens a tab without rel="noopener"')
+        if tag == 'img' and any(n in ('src', 'srcset') for n, _ in attrs):
+            self.bad.append('a picture with an address of its own')
+        if tag not in ('img', 'use', 'circle', 'path'):
+            self.stack.append(tag)
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if tag not in ('img', 'use', 'circle', 'path'):
+            self.stack.pop()
+
+    def handle_endtag(self, tag):
+        if tag == 'style':
+            self.in_style = False
+        if tag in self.stack:
+            while self.stack.pop() != tag:
+                pass
+
+    def handle_data(self, data):
+        if self.in_style:
+            self.styles.append(data)
+
+    def handle_comment(self, data):
+        if data not in ('base', '/base'):
+            self.bad.append('a comment: <!--%s-->' % data[:40])
+
+    def handle_decl(self, decl):
+        self.bad.append('a declaration: <!%s>' % decl[:40])
+
+    def handle_pi(self, data):
+        self.bad.append('a processing instruction')
+
+    def unknown_decl(self, data):
+        self.bad.append('a declaration: <![%s' % data[:40])
+
+
+HOSTS = set()
+
+
+def map_style_problems(css):
+    """What is wrong with a map's own style sheet, as the app's gate reads it (bird-side-markup.ts)."""
+    never = re.search(NEVER_IN_A_STYLE, css, re.I)
+    if never:
+        return ['the map’s style holds more than rules of fill and stroke: %s' % never.group(0)]
+    bad = []
+    for selector, declarations in A_RULE.findall(css):
+        if not MAP_SELECTOR.fullmatch(selector.strip()):
+            bad.append('a rule of the map’s style that does not begin at a map: %s' % selector.strip()[:60])
+        for declaration in filter(None, (d.strip() for d in declarations.split(';'))):
+            name, colon, value = declaration.partition(':')
+            if not (colon and name.strip() in MAP_PROPERTIES and MAP_VALUE.fullmatch(value.strip())):
+                bad.append('a rule of the map’s style that sets more than a fill, a stroke or the map’s place: %s' % declaration[:60])
+    if A_RULE.sub('', css).strip():
+        bad.append('the map’s style holds something outside its rules')
+    return bad
+
+
+def markup_problems(part, boxes):
+    """What is wrong with the markup the site puts into its page. No word of it is judged here, only what it can do."""
+    both = part + boxes
+    bad = []
+    for pattern in NEVER_IN_MARKUP:
+        m = re.search(pattern, both, re.I)
+        if m:
+            bad.append('the markup holds “%s”' % both[max(0, m.start() - 20):m.end() + 30].replace('\n', ' '))
+    reader = Markup()
+    reader.feed(both)
+    reader.close()
+    bad += reader.bad
+    twice = sorted({i for i in reader.ids if reader.ids.count(i) > 1})
+    if twice:
+        bad.append('an id stands twice: %s' % ', '.join(twice[:5]))
+    ids = set(reader.ids)
+    for target in sorted(set(reader.opens) - ids):
+        bad.append('a button opens the box %s, which is not there' % target)
+    for fragment in sorted({f for f in reader.fragments if f[1:] not in ids}):
+        bad.append('a link inside the page goes to %s, which is not there' % fragment)
+    for style in reader.styles:
+        bad += map_style_problems(style)
+    return bad
+
+
+def fits(line, present):
+    """Whether a reading's line is the present words. Where the readings cut a row of Wikipedia's words out, the cut
+    stands for words, and what is left must fit."""
+    if CUT_OUT not in line:
+        return line == present
+    return re.fullmatch('.+'.join(re.escape(p) for p in line.split(CUT_OUT)), present, re.S) is not None
+
+
+def strokes(css):
+    """The selectors of the rules that draw a stroke, as the build's test of the map reads them."""
+    return [sel.strip() for sel, decl in re.findall(r'([^{}]+)\{([^{}]*)\}', css) if re.search(r'(^|;)\s*stroke\s*:\s*(?!none)', decl)]
+
+
+def says_under(node, key):
+    out = []
+    if isinstance(node, dict):
+        for k, v in node.items():
+            out += [v] if k == key and isinstance(v, str) else says_under(v, key)
+    elif isinstance(node, list):
+        for v in node:
+            out += says_under(v, key)
+    return out
+
+
+class Check:
+    def __init__(self, repo=None):
+        global HOSTS
+        self.repo = repo or pieces.Repo()
+        self.theirs = build()
+        self.first, self.sections, self.make = self.theirs.first, self.theirs.sections, self.theirs.make
+        self.map_rule = self.sections.map_rule
+        HOSTS = set(self.theirs.HOSTS)
+        self.said = []                                   # (kind, words)
+        self._pieces = None
+
+    def wrong(self, kind, words):
+        self.said.append((kind, words))
+
+    # ---- the files ----
+
+    def files(self):
+        repo = self.repo
+        try:
+            manifest = repo.json(pieces.MANIFEST)
+        except (FileNotFoundError, ValueError):
+            self.wrong('files', '%s is missing or cannot be read: run scripts/bird-side/take-in.py on a hand-over' % pieces.MANIFEST)
+            return None
+        for rel, was in sorted(manifest['files'].items()):
+            if not repo.has(rel):
+                self.wrong('files', '%s is missing; scripts/bird-side/take-in.py wrote it' % rel)
+            elif sha256(repo.bytes(rel)) != was:
+                self.wrong('files', '%s is not the file scripts/bird-side/take-in.py wrote: it is never changed by hand' % rel)
+        known = set(manifest['files']) | {pieces.MANIFEST}
+        for folder in pieces.OWNED:
+            for rel in repo.files(folder):
+                if rel not in known and '/__pycache__/' not in rel:
+                    self.wrong('files', '%s lies in a folder of scripts/bird-side/take-in.py and is no file it wrote' % rel)
+        for rel in repo.files(pieces.SITE_FONTS):
+            if pieces.served_font(rel) and rel not in known:
+                self.wrong('files', '%s is named as a font of the pages’ signs and is no file scripts/bird-side/take-in.py wrote' % rel)
+        try:
+            index = repo.json(pieces.INDEX)['birds']
+        except (FileNotFoundError, ValueError, KeyError):
+            index = None
+        if index != {manifest['pages'][slug]['bird']: slug for slug in manifest['birds']}:
+            self.wrong('files', '%s does not name the birds that were taken in' % pieces.INDEX)
+        return manifest
+
+    def the_pieces(self):
+        if self._pieces is None:
+            repo = self.repo
+            self._pieces = (repo.fonts(), repo.sheets(), pieces.base_block(repo.text(pieces.MAP_BASE)))
+        return self._pieces
+
+    def page(self, slug):
+        repo = self.repo
+        fonts, sheets, block = self.the_pieces()
+        doc = repo.json('%s/%s.json' % (pieces.APP_DATA, slug))
+        figures = {n: repo.bytes('%s/%s.webp' % (pieces.APP_FILES, n)) for n in {n for _, n in pieces.PICTURE_OUT.findall(doc['part'] + doc['boxes'])}}
+        return doc, pieces.rebuild(repo.text('%s/pages/%s.html' % (pieces.RECORD, slug)), doc['part'], doc['boxes'], fonts, sheets, figures, block)
+
+    def readings(self):
+        repo, out = self.repo, []
+        for rel in [READINGS] + [r for r in repo.files(READINGS_FOLDER) if r.endswith('.json')]:
+            out += repo.json(rel)['readings']
+        return out
+
+    # ---- a bird ----
+
+    def bird(self, slug, manifest, folder, cards, readings, approved):
+        first, sections, repo = self.first, self.sections, self.repo
+        name = manifest['pages'][slug]['bird']
+        wrong = lambda kind, words: self.wrong(kind, '%s: %s' % (slug, words))
+        try:                                             # what the site puts into its page is looked at first, and whatever else is wrong
+            given = repo.json('%s/%s.json' % (pieces.APP_DATA, slug))
+            for words in markup_problems(given['part'], given['boxes']):
+                wrong('markup', words)
+        except (FileNotFoundError, KeyError, ValueError, TypeError):
+            wrong('page', 'the file the site is given is missing or cannot be read')
+            return
+        try:
+            doc, page = self.page(slug)
+        except (Refused, FileNotFoundError, KeyError, ValueError) as e:
+            wrong('page', 'the page cannot be put together from the repository’s pieces (%s)' % (str(e) or type(e).__name__))
+            return
+        if sha256(page.encode('utf-8')) != manifest['pages'][slug]['sha256']:
+            wrong('page', 'the page put together from the repository’s pieces is not the page that was taken in')
+        if sorted(doc) != ['bird', 'boxes', 'labels', 'part', 'sheets', 'slug'] or doc['bird'] != name or doc['slug'] != slug:
+            wrong('page', 'the file the site is given is not of its shape, or names another bird')
+        path = os.path.join(folder, slug + '.html')
+        with open(path, 'w', encoding='utf-8', newline='') as f:
+            f.write(page)
+        p = first.Page(path)
+        facts = pieces.tsv_rows(repo.text('%s/facts/%s.tsv' % (pieces.RECORD, slug)))
+        texts = pieces.tsv_rows(repo.text('%s/texts/%s.tsv' % (pieces.RECORD, slug)))
+        part, boxes = doc['part'], doc['boxes']
+
+        # the texts
+        for text in p.loose:
+            wrong('loose', 'a text outside every mark: “%s”' % str(text)[:120])
+        on_page = {(i, t) for i, t in p.of('data-fact')}
+        in_record = {(r['fact'], first.norm(r['shown'])) for r in facts}
+        if any(r['bird'] != name or r['page'] != 'sections/%s.html' % slug for r in facts):
+            wrong('line', 'a line of the record is of another bird or page')
+        for i, t in sorted(on_page - in_record):
+            wrong('statement', 'the statement %s stands on the page and has no line of the record that says the same: “%s”' % (i, t[:120]))
+        for i, t in sorted(in_record - on_page):
+            wrong('line', 'the line %s of the record has no statement on the page that says the same: “%s”' % (i, t[:120]))
+        marks = self.theirs.TEXT_MARKS
+        on_page = {(m, v, t) for m, v, t in p.marked if m in marks}
+        on_page |= {('alt', fig, alt) for fig, alt in p.alts} | {('map-words', i[:-2], t) for i, t in p.svg_titles if i == 'map-%s-t' % slug}
+        in_record = {(r['mark'], r['key'], first.norm(r['text'])) for r in texts if r['mark'] != 'name'}
+        for m, k, t in sorted(on_page - in_record):
+            wrong('text', 'a text of the page (%s %s) has no line of the record that says the same: “%s”' % (m, k, t[:120]))
+        for m, k, t in sorted(in_record - on_page):
+            wrong('text', 'a line of the record (%s %s) has no text on the page that says the same: “%s”' % (m, k, t[:120]))
+        labels = {t for _, t in p.of('data-label')} | set(p.names)
+        own = {t for t in labels if t not in approved and not re.fullmatch(r'[\d.,]+', t) and not t.startswith('Where this is from: ')}
+        names = {first.norm(r['text']) for r in texts if r['mark'] == 'name'}
+        for t in sorted(own - names):
+            wrong('label', 'a word of the page that is neither on the approved list of fixed words nor a title or a name of the record: “%s”' % t[:120])
+        for t in sorted(t for t in names - labels if not re.fullmatch(r'[\d.,]+', t)):
+            wrong('name', 'a title or a name of the record is not on the page: “%s”' % t[:120])
+        # the site's own words are the ones the site translates: the file names them, and no title of the page among them
+        # (the page as it was handed over has a frame of its own around the part, with words the site does not draw)
+        named = given.get('labels')
+        if named != pieces.fixed_words(self.repo.text(pieces.LABELS).split('\n'), part, boxes) or not set(named) <= labels:
+            wrong('label', 'the fixed words the file names for the translation are not the fixed words the part draws')
+        opened = set(re.findall(r'popovertarget="([^"]+)"', part))
+        if len(opened) != boxes.count('<div popover '):
+            wrong('text', '%d boxes, and %d marks that open one' % (boxes.count('<div popover '), len(opened)))
+
+        # the readings
+        mine = [x for x in readings if x.get('bird') == name and x.get('verdict') == 'true']
+        name_rows = [r['text'] for r in texts if r['mark'] == 'name']
+        figures = [r['shown'] for r in facts if r['kind'] == 'fig']
+        try:
+            first_layout = says_under(repo.json('%s/%s.json' % (SPECS_FIRST, name)).get('lives', {}), 'say')
+        except (FileNotFoundError, ValueError):
+            first_layout = []
+        seen = set()
+        for r in facts:
+            if r['fact'] in seen or r['kind'] not in ('say', 'fig', 'none'):
+                continue
+            seen.add(r['fact'])
+            shown, verdict = r['shown'], r['second_reader']
+            if verdict == READ_IN_THE_FIRST_LAYOUT:
+                if r['kind'] != 'say' or shown not in first_layout:
+                    wrong('reading', 'the line %s is said to be read in the first layout, and is no line of that layout’s map: “%s”' % (r['fact'], shown[:100]))
+                continue
+            m = re.fullmatch(r'true \(round (.+)\)', verdict)
+            if not m:
+                wrong('reading', 'the line %s was not read true by a second reader (the record says “%s”): “%s”' % (r['fact'], verdict, shown[:100]))
+                continue
+            of_round = [x for x in mine if str(x.get('round')) == m.group(1) and x.get('kind') == r['kind']]
+            if r['kind'] == 'say':
+                ok = any(fits(x['line'], shown) for x in of_round)
+            elif r['kind'] == 'fig':
+                ok = any(fits(x['line'], '%s: %s' % (n, shown)) for x in of_round for n in name_rows)
+            else:
+                ok = any(fits(x['line'].split(' Read for it: ')[0], '%s %s' % (lead, shown)) for x in of_round for lead in (sections.NOT_SHOWN, sections.NOT_FOUND))
+            if not ok:
+                wrong('reading', 'the line %s has no reading of round %s on the words it has today: “%s”' % (r['fact'], m.group(1), shown[:100]))
+        for text in name_rows:
+            ok = any(x.get('kind') in ('label', 'note') and fits(x['line'], text) for x in mine)
+            ok = ok or any(x.get('kind') == 'fig' and (fits(x['line'], '%s: %s' % (text, f)) or (CUT_OUT not in x['line'] and x['line'].endswith(' %s: %s' % (text, f))))
+                           for x in mine for f in figures)
+            if not ok:
+                wrong('reading', 'a title or a name was read by no second reader on the words it has today: “%s”' % text[:100])
+
+        # the sources
+        try:
+            data = self.make.Bird(name)
+        except (SystemExit, Exception) as e:                                       # noqa: B014
+            data = None
+            wrong('source', 'the proved data of the bird cannot be read (%s)' % e)
+        by_fact = {}
+        for r in facts:
+            by_fact.setdefault(r['fact'], []).append(r)
+        the_boxes = self.theirs.boxes_of(page)
+        sources_part = re.search(r'<section class="part p-sources.*?</section>', part, re.S)
+        sources_part = sources_part.group(0) if sources_part else ''
+        if not sources_part:
+            wrong('source', 'the page has no part with its sources')
+        for r in facts:
+            who, kind = 'the line %s' % r['fact'], r['source_kind']
+            if kind == 'book':
+                if r['licence'] != 'public domain':
+                    wrong('source', '%s: a book’s line that does not say “public domain”' % who)
+                if data is None:
+                    continue
+                try:
+                    e = data.entry(r['entry'])
+                    passage = self.make.words(e)
+                except (SystemExit, KeyError, Exception):                          # noqa: B014
+                    wrong('source', '%s: the proved data has no passage %s' % (who, r['entry']))
+                    continue
+                if r['passage'] != passage:
+                    wrong('source', '%s: the record’s passage is not the passage %s of the proved data' % (who, r['entry']))
+                if r['kind'] in ('quote', 'word'):
+                    all_of_it = [x['passage'] for x in by_fact[r['fact']] if x['source_kind'] == 'book']
+                    if not any(first.norm(r['shown']) in first.norm(w) for w in all_of_it):
+                        wrong('source', '%s: “%s” does not stand in its passage of the book' % (who, r['shown'][:100]))
+                if r['kind'] == 'number' and r['shown'] != first.book_figure(e)[0]:
+                    wrong('source', '%s: the page shows %s, the book’s figure is %s' % (who, r['shown'], first.book_figure(e)[0]))
+            elif kind == 'wikipedia':
+                if r['passage']:
+                    wrong('source', '%s: the record keeps words of Wikipedia’s as a passage' % who)
+                if not re.fullmatch(r'\d+', r['source_revision']) or not re.fullmatch(r'[0-9a-f]{64}', r['sentence_sha256']) or not r['entry'].startswith('wp:'):
+                    wrong('source', '%s: a line of Wikipedia’s without its revision, its place or the hash of its sentence' % who)
+                if not r['licence'].startswith('CC BY-SA 4.0'):
+                    wrong('source', '%s: a line of Wikipedia’s that does not name CC BY-SA 4.0' % who)
+                if not r['scan'].endswith('oldid=' + r['source_revision']):
+                    wrong('source', '%s: the address of the article is not that of its revision' % who)
+                place = '<p class="looked" data-source="wikipedia" data-of="%s">%s, as the article stood on ' % (html.escape(r['entry']), html.escape(r['book']))
+                holds = [b for b in the_boxes.values() if place in b]
+                if not holds:
+                    wrong('source', '%s: no box names the place of Wikipedia’s sentence (%s)' % (who, r['entry']))
+                elif not any('href="%s' % html.escape(r['scan']) in b for b in holds):
+                    wrong('source', '%s: the box that names the sentence does not link the revision' % who)
+                if html.escape(r['scan']) not in sources_part:
+                    wrong('source', '%s: the sources at the end do not link the revision of the article' % who)
+            elif kind == 'wikidata':
+                if not re.fullmatch(r'\d+', r['source_revision']) or not r['scan'].endswith('oldid=' + r['source_revision']) or r['licence'] != 'CC0 1.0':
+                    wrong('source', '%s: a value of Wikidata’s without its revision or its licence' % who)
+                elif html.escape(r['scan']) not in sources_part:
+                    wrong('source', '%s: the sources at the end do not link the revision of Wikidata’s item' % who)
+            elif kind == 'card':
+                card = cards.get(name)
+                value = {'card:nest': (card or {}).get('Nest type')}.get(r['entry'])
+                if card is None or value is None or str(value).lower() != r['shown'].lower():
+                    wrong('source', '%s: the page shows “%s” as what the card prints, the site’s card data says “%s”' % (who, r['shown'], value))
+            elif kind != 'none':
+                wrong('source', '%s: a source of no listed kind (%s)' % (who, kind))
+        status = [r for r in facts if r['kind'] == 'wd' and r['entry'] == 'wd:P141']
+        if len(status) != 1 or status[0]['source_kind'] != 'wikidata':
+            wrong('source', 'not one status, read from Wikidata')
+        else:
+            word = status[0]['shown']
+            means = sections.STATUS_MEANS.get(word.lower())
+            page_labels = [t for _, t in p.of('data-label')]
+            if means is None or means not in page_labels:
+                wrong('source', 'the page does not say what the status “%s” means, in the build’s words' % word)
+            if sections.STATUS_FROM not in page_labels:
+                wrong('source', 'the page does not say that the status was read from Wikidata alone')
+            years = [t for i, t in p.of('data-wd') if i == 'wd:P141:year']
+            if len(years) != 1 or not any(re.fullmatch(re.escape(w).replace('%d', r'\d{4}'), years[0]) for w in sections.STATUS_WHEN.values()):
+                wrong('source', 'the page does not give the year of the status as the build words it')
+            if '<div class="sx-tile sx-status" data-status="%s">' % html.escape(word.lower()) not in part:
+                wrong('source', 'the tile of the status is not marked with the status the record has (%s)' % word)
+
+        # the map
+        self.map(slug, name, page, part, the_boxes, facts, mine, wrong)
+
+        # the markup (what it can do was looked at before the page was put together)
+        if set(doc.get('sheets', [])) - {pieces.sheet_class(n) for n in self.the_pieces()[1]}:
+            wrong('markup', 'the file names a style sheet the build does not have')
+        for where, text in (('the page', part + boxes), ('the record’s lines', repo.text('%s/facts/%s.tsv' % (pieces.RECORD, slug))),
+                            ('the record’s texts', repo.text('%s/texts/%s.tsv' % (pieces.RECORD, slug)))):
+            m = MACHINE.search(text)
+            if m:
+                wrong('path', '%s holds a path of a machine: “%s”' % (where, text[max(0, m.start() - 30):m.end() + 30]))
+
+        # the order, and the card
+        ids = re.findall(r'<section class="part[^"]*" id="([a-z]+)"', part)
+        if not ids or ids[0] != 'lead' or ids[-1] != 'sources' or ids[:-1] != [k for k in sections.ORDER if k in ids]:
+            wrong('order', 'the parts do not stand in the one order: %s' % ', '.join(ids))
+        jump = re.search(r'<nav class="sx-jump".*?</nav>', part, re.S)
+        if not jump or re.findall(r'<a href="#([a-z]+)" data-label>', jump.group(0)) != ids[:-1]:
+            wrong('order', 'the row of names at the top is not the parts')
+        card = cards.get(name)
+        common = [t for i, t in p.of('data-card') if i == 'common']
+        if card is None:
+            wrong('card', '%s is no card of the site' % name)
+        elif common != [card['Common name']] or [t for i, t in p.of('data-card') if i == 'scientific'] != [name]:
+            wrong('card', 'the page’s names are not the card’s (%s, %s)' % (card['Common name'], name))
+
+    def map(self, slug, name, page, part, the_boxes, facts, readings, wrong):
+        sections, map_rule, repo = self.sections, self.map_rule, self.repo
+        try:
+            bm = repo.json('%s/map/%s.json' % (pieces.RECORD, name))
+        except (FileNotFoundError, ValueError):
+            wrong('map', 'the list of the map is missing')
+            return
+        m = re.search(r'<svg id="map-%s" class="rangemap".*?</svg>' % re.escape(slug), page, re.S)
+        if not m:
+            wrong('map', 'the page has no map')
+            return
+        svg = m.group(0)
+        try:
+            drawn = map_rule.render(bm, 'map-' + slug, shared_css=True)
+        except (SystemExit, Exception) as e:                                       # noqa: B014
+            drawn = None
+            wrong('map', 'the rule cannot draw the list of the map (%s)' % e)
+        if drawn is not None and drawn != svg:
+            wrong('map', 'the map on the page is not what the rule draws from the list beside it')
+        css = ''.join(re.findall(r'<style>(.*?)</style>', svg, re.S))
+        if map_rule.SHARED_CSS not in css:
+            wrong('map', 'the map’s rules are not the rule’s own')
+        if strokes(css.replace(map_rule.SHARED_CSS, '')):
+            wrong('map', 'the bird’s own rules draw a stroke: %s' % ', '.join(strokes(css.replace(map_rule.SHARED_CSS, '')))[:120])
+        if [s for s in strokes(css) if '.mk' not in s] != ['.rm-b .coast path']:
+            wrong('map', 'the map draws a stroke on more than the coast')
+        outside_marks = re.sub(r'<g class="marks">.*?</g>', '', svg, flags=re.S).split(pieces.BASE_TO)[-1]
+        if re.search(r'\sstroke(-width)?=', outside_marks):
+            wrong('map', 'the map draws a stroke by an attribute')
+        if re.search(r'class="[^"]*\b(border|boundary|frontier)\b', svg):
+            wrong('map', 'the map names a border')
+        box = the_boxes.get('p-%s-map' % slug, '')
+        begins = re.match(r'<div popover id="p-%s-map" class="pop" aria-label="About this map"><button\b[^>]*>Close</button><p class="mapnote" data-source="site">([^<]*)</p>'
+                          % re.escape(slug), box)
+        if not begins or html.unescape(begins.group(1)) != sections.MAP_DRAWS_NO_BORDERS or page.count(html.escape(sections.MAP_DRAWS_NO_BORDERS)) != 1:
+            wrong('map', 'the box “About this map” does not begin with the sentence that the map draws no borders, once on the page')
+        # the places that rest on a sentence of Wikipedia's
+        wiki = [f for f in bm.get('fills', []) + bm.get('not_here', []) if f.get('source') == 'wikipedia']
+        ids = {f['fact'] for f in wiki}
+        legend = re.search(r'<ul class="legend">.*?</ul><p class="which">', page, re.S)
+        legend = legend.group(0) if legend else ''
+        marked = {fid for fid in re.findall(r'<li>“<span class="st" data-fact="([^"]+)">', legend)
+                  if re.search(r'data-fact="%s">[^<]*</span>”<span class="tie">.*?</span> <span class="sx-wpmark"><span data-label>%s</span></span> <span class="as">'
+                               % (re.escape(fid), re.escape(sections.MAP_WIKIPEDIAS)), legend, re.S)
+                  and re.search(r'data-fact="%s">[^<]*</span>”<span class="tie">(?:(?!</li>).)*?<span class="sx-wpmark">' % re.escape(fid), legend, re.S)}
+        if marked != ids or page.count('class="sx-wpmark"') != len(ids):
+            wrong('map', 'the legend’s marks “Wikipedia” are not on the places that rest on a sentence of Wikipedia’s (%s marked, the list has %s)'
+                  % (', '.join(sorted(marked)) or 'none', ', '.join(sorted(ids)) or 'none'))
+        note = '<p class="mapnote" data-source="site">%s</p><p class="mapnote" data-label>%s</p>' % (html.escape(sections.MAP_DRAWS_NO_BORDERS), html.escape(sections.MAP_WIKIPEDIA_NOTE))
+        if (note in box) != bool(wiki):
+            wrong('map', 'the box “About this map” %s what a place marked “Wikipedia” is' % ('does not say' if wiki else 'says'))
+        shown_of = {r['fact']: r for r in facts}
+        areas = map_rule.areas()
+        for f in wiki:
+            r = shown_of.get(f['fact'])
+            if r is None or r['kind'] != 'wpw' or r['source_kind'] != 'wikipedia':
+                wrong('map', 'the place %s of the map rests on Wikipedia and has no line of Wikipedia’s words in the record' % f['fact'])
+                continue
+            area = areas.get(f['area'], {}).get('name', '')
+            if not any(x.get('kind') == 'map' and ('“%s”.' % r['shown']) in x['line'] and ('“%s”' % area) in x['line'] for x in readings):
+                wrong('reading', 'the place %s of the map (%s, for “%s”) was read by no second reader' % (f['fact'], area, r['shown']))
+            if '<span data-area="%s">%s</span>' % (f['area'], html.escape(area)) not in legend:
+                wrong('map', 'the legend does not name the area %s' % f['area'])
+
+    # ---- what every page shares ----
+
+    def shared(self, manifest):
+        repo, map_rule = self.repo, self.map_rule
+        base = repo.text(pieces.MAP_BASE)
+        if base != repo.text(pieces.MAP + '/base.svg'):
+            self.wrong('map', 'the map base the site serves (%s) is not the base of the map’s folder' % pieces.MAP_BASE)
+        if strokes(''.join(re.findall(r'<style>(.*?)</style>', base, re.S))) != ['.coast path']:
+            self.wrong('map', 'the map base draws a stroke on more than the coast')
+        css = repo.text(pieces.PART_CSS)
+        used = [[n for n in re.findall(r'\{\{css:([^}]+)\}\}', repo.text('%s/pages/%s.html' % (pieces.RECORD, slug)))] for slug in manifest['birds']
+                if repo.has('%s/pages/%s.html' % (pieces.RECORD, slug))]
+        try:
+            if css != pieces.site_css(repo.sheets(), used):
+                self.wrong('markup', '%s is not what the pages’ own style sheets give' % pieces.PART_CSS)
+        except Refused as e:
+            self.wrong('markup', 'the pages’ style sheets cannot be made into the site’s (%s)' % e)
+        reach = [s for s in strokes(css) if re.search(r'rangemap|rm-|coast|land|over|\.mk|map', s)]
+        if [s for s in reach if '.mk' not in s and re.sub(r'^%s\S* ' % pieces.HOST, '', s) != '.rm-b .coast path']:
+            self.wrong('map', 'the style sheet the site serves draws a stroke on more than the coast')
+        if re.search(r'prefers-color-scheme|@import|url\(|expression', css):
+            self.wrong('markup', 'the style sheet the site serves holds a dark theme, or asks for a file')
+        if any(not s.startswith(pieces.HOST) for sel, _ in re.findall(r'([^{}@]+)\{([^{}]*)\}', css.split('*/', 1)[-1]) for s in pieces._selectors(sel) if s.strip()):
+            self.wrong('markup', 'a rule of the style sheet the site serves reaches outside the part')
+        for rel in sorted(manifest['files']):
+            if rel.endswith(('.json', '.tsv', '.txt', '.md', '.html', '.css', '.svg')) and not rel.startswith(pieces.BUILD + '/tools/'):
+                m = MACHINE.search(repo.text(rel))
+                if m and rel not in (pieces.BUILD + '/README.md', pieces.BUILD + '/README-SECTIONS.md'):
+                    text = repo.text(rel)
+                    self.wrong('path', '%s holds a path of a machine: “%s”' % (rel, text[max(0, m.start() - 30):m.end() + 30]))
+
+    def run(self, only=None):
+        manifest = self.files()
+        if manifest is None:
+            return self.said
+        cards = {}
+        for rel in CARDS:
+            for card in self.repo.json(rel):
+                cards.setdefault(card['Scientific name'], card)
+        readings = self.readings()
+        approved = set(self.repo.text(pieces.LABELS).split('\n'))
+        with tempfile.TemporaryDirectory(prefix='bird-side-check-') as folder:
+            for slug in manifest['birds']:
+                if only and slug not in only:
+                    continue
+                self.bird(slug, manifest, folder, cards, readings, approved)
+        self.shared(manifest)
+        return self.said
+
+
+def problems(repo=None, only=None):
+    """[(kind, what is wrong)] for the repository, or for a copy of it changed in memory."""
+    return Check(repo).run(only)
+
+
+def pages_in(folder, repo=None):
+    """Writes every page, put together from the repository's pieces, into a folder; gives the slugs."""
+    check = Check(repo)
+    manifest = check.repo.json(pieces.MANIFEST)
+    for slug in manifest['birds']:
+        with open(os.path.join(folder, slug + '.html'), 'w', encoding='utf-8', newline='') as f:
+            f.write(check.page(slug)[1])
+    return manifest['birds']
+
+
+# The build's own tests that need no pinned source. One test of the borders reads Natural Earth's layer of disputed
+# areas (NATURAL_EARTH_DIR); without the layer it is left out here and said so, and with-sources.py runs it.
+# A test that skips itself is named with its reason, so that "3 skipped" is not left for a reader to work out.
+NEEDS_THE_LAYERS = 'test_the_list_names_every_piece_of_the_1_50m_layer'
+# The tests of the pages' maps that draw a page in a browser are not run here: the check starts none.
+NO_BROWSER_HERE = ('PAGE_MAPS_NO_BROWSER is set', 'needs a browser, which this check does not start; the site’s browser tests take a picture of every map '
+                   'as it stands in the site’s page and hand it to the same measure (scripts/bird-side/site-maps.py, e2e/bird-side.spec.ts)')
+RUNNER = r'''
+import os, sys, unittest
+tools, name, leave = sys.argv[1], sys.argv[2], [n for n in sys.argv[3:] if n]
+sys.path.insert(0, tools)
+module = __import__(name)
+def flat(suite):
+    for t in suite:
+        if isinstance(t, unittest.TestSuite):
+            yield from flat(t)
+        else:
+            yield t
+suite = unittest.TestSuite(t for t in flat(unittest.defaultTestLoader.loadTestsFromModule(module)) if t._testMethodName not in leave)
+result = unittest.TextTestRunner(verbosity=0, stream=sys.stdout).run(suite)
+print('RAN %d SKIPPED %d' % (result.testsRun, len(result.skipped)))
+for test, why in result.skipped:
+    print('SKIPPED %s: %s' % (getattr(test, '_testMethodName', None) or str(test), ' '.join(str(why).split())))
+sys.exit(0 if result.wasSuccessful() else 1)
+'''
+
+
+def build_tests():
+    """Runs the build's tests of the map on the repository. Gives (the lines to print, whether all passed)."""
+    said, ok = [], True
+    layers = os.environ.get('NATURAL_EARTH_DIR')
+    with tempfile.TemporaryDirectory(prefix='bird-side-pages-') as folder:
+        pages_in(folder)
+        env = dict(os.environ, PAGE_MAPS_NO_BROWSER='1', PAGE_MAPS_PAGES=folder, MAP_BIRDS=os.path.join(pieces.REPO, *(pieces.RECORD + '/map').split('/')),
+                   BIRD_MAP_DIR=os.path.join(pieces.REPO, *pieces.MAP.split('/')), PYTHONDONTWRITEBYTECODE='1')
+        for name, leave, what in (('test_map', '', 'the rule of the map'), ('test_page_maps', '', 'the maps of the pages, without a browser'),
+                                  ('test_borders', '' if layers else NEEDS_THE_LAYERS, 'the borders of the base')):
+            done = subprocess.run([sys.executable, '-I', '-B', '-c', RUNNER, BUILD_TOOLS, name, leave], env=env, cwd=folder,
+                                  stdout=subprocess.PIPE, stderr=subprocess.STDOUT, universal_newlines=True)
+            ran = re.search(r'RAN (\d+) SKIPPED (\d+)', done.stdout)
+            said.append('  build/tools/%s.py (%s): %s%s' % (name, what, ('%s tests, %s skipped' % ran.groups()) if ran else 'did not run',
+                                                           '' if done.returncode == 0 else ' — FAILED'))
+            for test, why in re.findall(r'^SKIPPED ([^:\n]+): (.*)$', done.stdout, re.M):
+                said.append('    skipped: %s (%s)' % (test, NO_BROWSER_HERE[1] if why == NO_BROWSER_HERE[0] else why))
+            if leave:
+                said.append('    left out: %s, which reads Natural Earth’s layers (NATURAL_EARTH_DIR); scripts/bird-side/with-sources.py runs it' % leave)
+            if done.returncode != 0:
+                ok = False
+                said += ['    ' + line for line in done.stdout.split('\n')[-60:]]
+    return said, ok
+
+
+def main(argv):
+    if '--pages' in argv:
+        # The pages as they were handed over, put together from the repository's pieces: for a browser test that
+        # holds the part on the site to the page that was read and passed. Each is the page by its SHA-256, or none is written.
+        folder = argv[argv.index('--pages') + 1] if argv.index('--pages') + 1 < len(argv) else ''
+        if not os.path.isdir(folder):
+            print('check: --pages needs a folder that is there')
+            return 2
+        check = Check()
+        manifest = check.repo.json(pieces.MANIFEST)
+        made = {slug: check.page(slug)[1].encode('utf-8') for slug in manifest['birds']}
+        differ = [slug for slug, data in made.items() if sha256(data) != manifest['pages'][slug]['sha256']]
+        if differ:
+            print('check: these pages do not come back from the repository’s pieces as they were handed over: %s' % ', '.join(differ))
+            return 1
+        for slug, data in made.items():
+            with open(os.path.join(folder, slug + '.html'), 'wb') as f:
+                f.write(data)
+        print('check: wrote the %d pages as they were handed over' % len(made))
+        return 0
+    only = [argv[i + 1] for i, a in enumerate(argv) if a == '--only' and i + 1 < len(argv)]
+    said = problems(only=only or None)
+    if said:
+        print('check: %d things are wrong.' % len(said))
+        for kind, words in said[:200]:
+            print('  [%s] %s' % (kind, words))
+        if len(said) > 200:
+            print('  … and %d more' % (len(said) - 200))
+    else:
+        manifest = pieces.Repo().json(pieces.MANIFEST)
+        print('check: %d birds; every page is the page that was taken in, and every text of it has its line of the record.' % len(only or manifest['birds']))
+    ok = True
+    if not only and '--no-build-tests' not in argv:
+        lines, ok = build_tests()
+        print('The build’s own tests that need no pinned source:')
+        print('\n'.join(lines))
+    return 1 if said or not ok else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

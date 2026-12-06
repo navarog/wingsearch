@@ -1,0 +1,406 @@
+{
+ "bird": "Passer montanus",
+ "slug": "eurasian-tree-sparrow",
+ "sheet": "page-long.css",
+ "name": "Eurasian Tree Sparrow",
+ "works": [
+  "saunders1899"
+ ],
+ "cite_every_page": true,
+ "intro": {
+  "id": "intro",
+  "say": "The book calls it the Tree-Sparrow. It is clearly smaller than the House-Sparrow.",
+  "on": [
+   "H:s",
+   "smaller"
+  ]
+ },
+ "hero": {
+  "figure": "saunders-p181",
+  "alt": "An old black-and-white engraving of a small bird standing on a rough branch, seen from the side. It has a dark patch on its pale cheek and a dark throat.",
+  "credit": "From Saunders, 1899, p. 181, at the head of the bird’s account. No maker’s name was read on the picture."
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "In winter it goes to main roads and even to the streets of towns, for the horse-droppings.",
+    "on": [
+     "food"
+    ]
+   },
+   "more": {
+    "id": "ff1q",
+    "quote": "food",
+    "from": "while in winter both young and old",
+    "to": "for the horse-droppings."
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "It looks like the House-Sparrow, and so it has very likely often been overlooked.",
+    "on": [
+     "overlooked"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "Almost any hole will do for its nest.",
+    "on": [
+     "nest"
+    ]
+   },
+   "more": {
+    "id": "ff3b",
+    "say": "It nests in the rotten wood of trees, in the thatch of barns, under roof tiles, under the tops of old walls and in sea-cliffs.",
+    "on": [
+     "nest"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "About 1869 it reached the Færoes, and there its numbers grew very much.",
+    "on": [
+     "europe"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "The male and the female are feathered alike.",
+    "on": [
+     "sexes"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It has bred with the House-Sparrow: in captivity, and now and then in the wild.",
+   "on": [
+    "hybrid"
+   ],
+   "why": "kept in reserve; five are on the page"
+  },
+  {
+   "say": "Two, and even three, broods are raised in a season.",
+   "on": [
+    "broods"
+   ],
+   "why": "kept in reserve"
+  },
+  {
+   "say": "In Hungary and Slavonia it is more plentiful than the House-Sparrow.",
+   "on": [
+    "europe"
+   ],
+   "why": "kept in reserve"
+  },
+  {
+   "say": "It was brought to Java less than a century before the book. There it changed so much that it was given a name of its own.",
+   "on": [
+    "asia"
+   ],
+   "why": "on the page under “The name”"
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "delapouite/caterpillar",
+    "word": {
+     "id": "eat1",
+     "word": "food",
+     "from": "caterpillars",
+     "to": "caterpillars"
+    }
+   },
+   {
+    "icon": "delapouite/flying-beetle",
+    "word": {
+     "id": "eat2",
+     "word": "food",
+     "from": "other insects",
+     "to": "other insects"
+    }
+   },
+   {
+    "icon": "delapouite/cabbage",
+    "word": {
+     "id": "eat3",
+     "word": "food",
+     "from": "soft vegetables",
+     "to": "soft vegetables"
+    }
+   },
+   {
+    "icon": "delapouite/plant-seed",
+    "word": {
+     "id": "eat4",
+     "word": "food",
+     "from": "small seeds",
+     "to": "small seeds"
+    }
+   },
+   {
+    "icon": "delapouite/horse-head",
+    "word": {
+     "id": "eat5",
+     "word": "food",
+     "from": "horse-droppings",
+     "to": "horse-droppings"
+    }
+   }
+  ],
+  "tiles_note": "A beetle stands for “other insects”, a cabbage for “soft vegetables”, a horse’s head for “horse-droppings”, one sprouting seed for “small seeds”.",
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "The young are fed on caterpillars, other insects and soft vegetables.",
+     "on": [
+      "food"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb2",
+     "say": "Later, the young and their parents live mostly on small seeds.",
+     "on": [
+      "food"
+     ]
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "len"
+  },
+  "bars": [],
+  "wingspan": {
+   "id": "span",
+   "wikidata": "span"
+  },
+  "weight": {
+   "id": "weight",
+   "wikidata": "weight"
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "In the grown bird the top of the head and the back of the neck are warm reddish-brown. Its cheeks and the feathers over its ears are white, with a three-cornered black patch.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "White tips on some wing feathers make two clear bands. Its chin and throat are black.",
+     "on": [
+      "look2"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "In the young bird the feathers are duller, and the bands on the wings are tinged with buff.",
+     "on": [
+      "young"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look4",
+     "say": "The male has a slight, rather pleasant song. The usual call is a shrill chirp.",
+     "on": [
+      "song"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": "con-europe",
+     "kind": "lives",
+     "word": {
+      "id": "map1",
+      "word": "europe",
+      "from": "Throughout the rest of northern and temperate Europe",
+      "to": "generally distributed"
+     }
+    },
+    {
+     "area": [
+      "DZA",
+      "TUN"
+     ],
+     "kind": "lives",
+     "word": {
+      "id": "map3",
+      "word": "africa",
+      "from": "In Algeria and Tunisia it is rare",
+      "to": "In Algeria and Tunisia it is rare"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd5",
+      "word": "asia",
+      "from": "throughout the greater part of Asia",
+      "to": "58° N. lat."
+     },
+     "why": "a part of Asia, bounded by a line of latitude (“south of about 58° N. lat.”); the map draws whole areas and no such line"
+    },
+    {
+     "word": {
+      "id": "nd1",
+      "word": "asia",
+      "from": "down to the Philippines and the Malay Peninsula",
+      "to": "down to the Philippines and the Malay Peninsula"
+     },
+     "why": "a limit (“down to”): the book says how far south it goes, not that it is found all through those lands"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "asia",
+      "from": "in Java, where it was introduced",
+      "to": "in Java, where it was introduced"
+     },
+     "why": "an island; no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "africa",
+      "from": "it is said to visit Egypt and Arabia",
+      "to": "it is said to visit Egypt and Arabia"
+     },
+     "why": "the book only passes on what is said (“it is said to visit”); it does not itself say that the bird is found there"
+    },
+    {
+     "word": {
+      "id": "nd4",
+      "word": "america",
+      "from": "Imported specimens, or their descendants, have been obtained in North America.",
+      "to": "Imported specimens, or their descendants, have been obtained in North America."
+     },
+     "why": "the book says only that birds brought there, or their descendants, have been obtained; it does not say where in North America, or that the bird has spread there"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "Europe is filled whole. The book says less: in Portugal the bird had not yet been obtained. Asia is not filled: the book speaks of the greater part of Asia south of about 58° N., and the map draws whole areas. Of Arabia, which is part of Asia, it only says that the bird is said to visit it.",
+   "on": [
+    "europe",
+    "south",
+    "asia",
+    "africa"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "Besides the Færoes and Norway, it is found generally through the rest of northern and temperate Europe. In most parts of the south it may be called common, though only in some places.",
+     "on": [
+      "europe",
+      "southcommon"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "In Asia it is found through the greater part of the land south of about 58° N.",
+     "on": [
+      "asia"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "In Norway it had spread beyond the Arctic circle when the book was written.",
+     "on": [
+      "europe"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv4",
+     "say": "In Ireland it was unknown until 1852. When the book was written it stayed all year near Dublin, and its numbers were growing.",
+     "on": [
+      "isles"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "It was brought to Java less than a century before the book. There it changed so much that M. Dubois named it var. malaccensis.",
+     "on": [
+      "asia"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its names in the old books, by year",
+  "list": [
+   {
+    "year_of": "saunders1899",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "THE TREE-SPARROW.",
+      "to": "THE TREE-SPARROW."
+     },
+     {
+      "id": "name2",
+      "word": "H:s",
+      "from": "Passer montánus",
+      "to": "Passer montánus"
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "The weight (26±6 g) and the wingspan (21±1 cm) are Wikidata’s, not a book’s. Wikidata cites an item that describes a Finnish book edition (“Suomen linnut”, 2022, page 648); we have read that item and not the book. The page says so beside each figure.",
+  "Wikidata’s “26±6” is shown as it stands. What the ± means there (a spread, a margin) the item page does not say; the wingspan’s line is drawn at 21 cm.",
+  "The map fills Europe whole for “the rest of northern and temperate Europe” (the rule: an area named in part is filled whole). So Portugal, where the book says the bird was not yet obtained, is coloured. Asia was filled whole at first for “the greater part of Asia south of about 58° N. lat.”; a fresh reader found that fill false (the area holds Arabia, of which the book only says that the bird is said to visit it), and Asia is now listed under the map as not drawn: the book’s words are bounded by a line of latitude and name no land of Asia that the map could fill. So the map shows less than the book says. (Of the islands of the Mediterranean the book says only that the bird is not common there.) The sentence under the map says so.",
+  "England, Wales, Scotland, Ireland, the Færoes, Norway, Hungary, Spain and France, which the book names one by one, lie inside the Europe that is filled and are not listed in the legend: they would change nothing in the picture. “Resident … near Dublin” is not drawn as “All year”: one small patch of “All year” in a Europe of “Lives” would read as if the bird left the rest in winter, which the book does not say.",
+  "A horse’s head stands for “horse-droppings”, a cabbage for “soft vegetables”, a beetle for “other insects”: the nearest icons found, by name, in the lists of two of the collection’s makers (Lorc, Delapouite). The lists of its other makers were not read.",
+  "“horse-droppings” is a tile under “What it eats”. The book says, in its sentence on the bird’s food, that in winter the birds go to rick-yards, highroads and streets of towns “for the horse-droppings”. That the bird eats them is the natural reading, not the book’s own statement; the fun fact keeps to the book’s words. Put to the owner as a decision; ruled 5 Dec 2026: it stands as built.",
+  "“The preceding species”, with which the book compares this bird, is not named in the passages held; the page does not say which bird it is. Only where the book itself writes “the House-Sparrow” does the page.",
+  "“Under the coping of old walls” is given as “under the tops of old walls”; “multiplied exceedingly” as “its numbers grew very much”; “a resident and increasing species” as “stayed all year … and its numbers were growing”; the book’s “now” (1899) is given as “when the book was written”: the site’s own plain words for the book’s.",
+  "The picture’s maker: the record of the first twenty says that the book names none; on the picture itself no name was read. Kept on “70 years from publication” (1899).",
+  "A reader who was shown the food pictures without the line under them said of the horse’s head under “horse-droppings”: “does not fit”; it shows a horse’s head and nothing of droppings. The picture stands as the page was built, and the line under the tiles says that a horse’s head stands for “horse-droppings”. The same reader called one sprouting seed under “small seeds” a stand-in; the line now names it too. Whether the horse’s head stays is the owner’s to say."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "about": "What the Wikidata item page of the bird gives for a weight and a wingspan, read by tools/wikidata_weight.py from the copy of the page named here. Wikidata’s data is CC0 1.0. A figure is shown on a page only when `shown` is true.",
+ "scientific": "Batrachostomus moniliger",
+ "item": "Q1267780",
+ "label": "Sri Lanka Frogmouth",
+ "page": {
+  "file": "www.wikidata.org/Q1267780.extract.html",
+  "url": "https://www.wikidata.org/wiki/Q1267780",
+  "sha256": "ad425e046fbfd9af9851bfd9e8247fd64faa198ce5c0db4f71a1cbeb62b971fb",
+  "bytes": 501,
+  "fetched": "2026-12-04T21:05:38Z",
+  "fetched_by": "an earlier part of this work (read here from the fetch tool’s cache)",
+  "log_line": 4557,
+  "extract_of": {
+   "sha256": "e8ca71f81906bd08259d04e43864fb9dee0a549730feb520c33f13dbf3b94490",
+   "bytes": 420799,
+   "groups": [
+    "P2067",
+    "P2050"
+   ],
+   "made_by": "tools/wikidata_weight.py extract; the whole page is not kept here"
+  }
+ },
+ "mass": [],
+ "wingspan": [],
+ "papers": {}
+}

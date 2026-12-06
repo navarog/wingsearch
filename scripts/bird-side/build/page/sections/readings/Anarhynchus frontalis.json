@@ -1,0 +1,15 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of this bird’s page in sections, held to the very words read and the words they rest on.",
+ "readings": [
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Wrybill”, the revision of 17 May 2026: no sentence gives one. Wikidata, item Q901136, as it stood on 20 November 2026: no wingspan. Buller, 1873, pp. 216–220, and Buller, 1888, vol. 2, pp. 9–10: the folded wing only (“wing, from flexure, 4·75”).",
+   "key_sha256": "dd1e73180e3405eb986977776af78d5b24596e5874cc81c46c32d74114c38c4f",
+   "note": "No sentence, box row, caption or list item of the 17 May 2026 article gives a wingspan; it gives only length (20 to 21 cm) and weight. The Wikidata item Q901136 of 20 November 2026 has no P2050 statement, and the Buller passages give only \"wing, from flexure, 4·75\". The page ranges (1873 pp. 216–220; 1888 vol. 2 pp. 9–10) cannot be fully checked: the passages shown run to p. 219 and to pp. 9–10."
+  }
+ ]
+}

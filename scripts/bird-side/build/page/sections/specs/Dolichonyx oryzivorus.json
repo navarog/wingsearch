@@ -1,0 +1,873 @@
+{
+ "bird": "Dolichonyx oryzivorus",
+ "slug": "bobolink",
+ "name": "Bobolink",
+ "sources": {
+  "wikipedia": "Bobolink",
+  "wikidata": "Q591831"
+ },
+ "why": [
+  "The lead is the male’s song: the 1903 book says the bird is noted for it, and Wikipedia’s article gives a whole section and a list of poets to it. The second thing it is known for, its long journey, stands under Behaviour with the figures of one tracked bird.",
+  "Its numbers are falling, and the article has figures for that: they stand under Conservation as figures and as a ruler. The 1903 book gives male and female measures (a ruler), the old names and the old view of how the male turns black."
+ ],
+ "hero": {
+  "figure": "coues-fig314",
+  "alt": "An old black-and-white picture from the book: a bird that is black on the head, breast and belly and pale on the back of its neck, its shoulders and its lower back, perched on a stump among leafy twigs.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap314"
+  },
+  "credit": "From Coues, 1903, p. 465. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A song like no other",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is noted for the male’s song: a 1903 book calls it “mad music”, a “delirious song” that has set many poets to writing verse.",
+      "on": [
+       "genus",
+       "song"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A writer quoted in Wikipedia’s article, Arthur Bent, held that no description can give an idea of it, and that the mockingbird itself, famed as it is, cannot copy it.",
+      "on": [
+       "wp:Calls/p1/s3",
+       "wp:Calls/p2/s1",
+       "wp:Calls/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Males have two types of song. They sing each alone, or both together as a compound song; they sing perched and in flight, the compound songs more likely in flight.",
+      "on": [
+       "wp:Calls/p1/s1",
+       "wp:Calls/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Poets took it up: Emily Dickinson wrote many poems about it or naming it, and William Cullen Bryant wrote “Robert of Lincoln”.",
+      "on": [
+       "wp:Media_references/p1/s1",
+       "wp:Media_references/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16–18",
+        "unit": "cm",
+        "as": "16–18 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "mass",
+        "fig": "28",
+        "unit": "g",
+        "as": "about 28 g",
+        "on": [
+         "wp:Description/p2/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "A male’s wings, spread",
+       "stat": {
+        "id": "span",
+        "number": "extm"
+       },
+       "whose": "From a 1903 book.",
+       "also": {
+        "label": "A female’s:",
+        "stat": {
+         "id": "spanf",
+         "number": "extf"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length",
+        "stat": {
+         "id": "lenm",
+         "number": "lenm"
+        }
+       },
+       {
+        "label": "A female’s length",
+        "stat": {
+         "id": "lenf",
+         "number": "lenf"
+        },
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "A male’s wings, spread"
+       },
+       {
+        "of": "spanf",
+        "label": "A female’s wings, spread",
+        "other": true
+       }
+      ],
+      "note": "All four are a 1903 book’s measures, turned from inches."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown male is mostly black, with a creamy nape and white on the shoulders, the lower back and the rump. The bill is short, like a finch’s.",
+      "on": [
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A grown female is light brown for the most part, streaked with black on flanks and back; her head has dark stripes, and her wings and tail are darker.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A 1903 book: the male wears his full dress of black, white and buff only for a short time. In autumn he is coloured like the female and the young: yellowish-brown above, brownish-yellow below.",
+      "on": [
+       "dress",
+       "fall"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its old nesting grounds were the Great Plains of Canada and the United States: prairies of tall grass and of mixed grass.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Since those prairies were developed, it breeds in open grassy fields, above all hay fields, in North America’s northern half.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution_and_movements/p2/s1",
+        "from": "grains"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "Three stalks of a cereal stand for “grains”, a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It looks for food on the ground or near it, and eats mainly seeds and insects.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is nicknamed the “armyworm bird”, for it eats armyworms in large numbers and so keeps a pest down in a natural way.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "On migration it often travels in flocks and feeds on rice and cultivated grain, so that farmers in some areas count it a pest.",
+      "on": [
+       "wp:Distribution_and_movements/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "A 1903 book: after midsummer it feeds on wild oats and rice, does great harm to them while the grain is “in the milk”, and becomes extremely fat.",
+      "on": [
+       "food"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–7",
+        "unit": "eggs",
+        "as": "three to seven eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "others": [
+         {
+          "id": "clutch-book",
+          "word": "eggs",
+          "from": "eggs 4–7, usually 5 or 6",
+          "to": "eggs 4–7, usually 5 or 6"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest alone: a cup on the ground.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: the nest is on the ground or close to it, artfully hidden in the grass, made of weed stems, grasses and finer stuff.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book counts 4 to 7 eggs, usually 5 or 6, and has it breed in June and July.",
+      "on": [
+       "eggs",
+       "may"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Where the habitat is very good, males often have more than one mate. The young are fed by both parents, and such a male brings food to several nests.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "A long journey",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "One tracked bird, over a year",
+       "stat": {
+        "id": "yearkm",
+        "fig": "19,000",
+        "unit": "km",
+        "as": "19,000 km",
+        "on": [
+         "wp:Distribution_and_movements/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "The same bird, in a single day, up to",
+       "stat": {
+        "id": "daykm",
+        "fig": "1,800",
+        "unit": "km",
+        "as": "1,800 km",
+        "on": [
+         "wp:Distribution_and_movements/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It migrates a long way and winters in the south of South America. The tracked bird often flew a long stretch in one day, then stopped for days or weeks to recover.",
+      "on": [
+       "wp:Distribution_and_movements/p1/s2",
+       "wp:Distribution_and_movements/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A 1903 book: it migrates mostly at night; in May and early September one may hear the mellow, metallic “chink” of the birds passing unseen.",
+      "on": [
+       "night"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Besides the songs, nine call notes are on record. Several belong to the female alone, among them a whining call that solicits and a “quipt” call of defence.",
+      "on": [
+       "wp:Calls/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "CAN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Chiefly eastern U. S. and Canada",
+       "to": "Chiefly eastern U. S. and Canada"
+      }
+     },
+     {
+      "area": [
+       "US-MT",
+       "US-ID",
+       "US-WA",
+       "US-UT",
+       "US-NV"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "occurs in Montana, Idaho, Washington, Utah, Nevada, etc.",
+       "to": "occurs in Montana, Idaho, Washington, Utah, Nevada, etc."
+      }
+     },
+     {
+      "area": "sub-caribbean",
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "winter",
+       "from": "In the West Indies, where this bird retires in winter",
+       "to": "In the West Indies, where this bird retires in winter"
+      }
+     },
+     {
+      "area": [
+       "BLZ",
+       "GTM",
+       "HND",
+       "SLV",
+       "NIC",
+       "CRI",
+       "PAN",
+       "con-south-america"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map4",
+       "word": "winter",
+       "from": "Central and South America",
+       "to": "Central and South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "N. to 54° in the region of the Saskatchewan",
+       "to": "N. to 54° in the region of the Saskatchewan"
+      },
+      "why": "a limit (“N. to”): the book says how far north it goes, not a land it fills"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "W. not ordinarily beyond the central plains",
+       "to": "W. not ordinarily beyond the central plains"
+      },
+      "why": "a limit (“not … beyond”), and plains, which are no area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "sometimes S. to the Gulf States",
+       "to": "sometimes S. to the Gulf States"
+      },
+      "why": "a limit (“S. to”), and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range",
+       "from": "breeds mainly in about the northern half of its N. Am. range",
+       "to": "breeds mainly in about the northern half of its N. Am. range"
+      },
+      "why": "a half of a range, not a land with a name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "may",
+       "from": "spreading over meadows of the Middle and Northern States",
+       "to": "from the Atlantic to Kansas and Dakota"
+      },
+      "why": "“the Middle and Northern States” are groups of states that the map’s set does not have under those names, and “from the Atlantic to Kansas and Dakota” gives the ends of a stretch, which are limits; the United States is already filled, as “Lives”"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Chiefly eastern U. S. and Canada”; the map fills all of Canada and the main part of the United States. The book says “Central and South America”; for Central America the map fills the seven lands from Belize and Guatemala to Panama, and not Mexico.",
+    "on": [
+     "range",
+     "winter"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a 1903 book. For its “Chiefly eastern U. S. and Canada” the map fills Canada and the main part of the United States, which is more land than the book means. For the book’s winter lands it fills the West Indies, Central America and South America. A line below says where in South America it mainly winters.",
+    "of": [
+     "map1",
+     "map3",
+     "map4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "In summer it breeds in North America: over much of the northern United States and of Canada’s south.",
+      "on": [
+       "wp:Distribution_and_movements/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It winters in the south of South America, mainly in Bolivia, Argentina and Paraguay.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book has it winter in the West Indies and in Central and South America.",
+      "on": [
+       "winter"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In Canada it is considered threatened, and it is at risk throughout its range.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Yearly fall over most of the range where it breeds, 1966 to 2015: more than",
+       "stat": {
+        "id": "fall",
+        "fig": "1.5",
+        "unit": "%",
+        "as": "1.5%",
+        "on": [
+         "wp:Distribution_and_movements/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "In Vermont, 1966 to 2007: a fall of",
+       "stat": {
+        "id": "vt",
+        "fig": "75",
+        "unit": "%",
+        "as": "75%",
+        "on": [
+         "wp:Status_and_conservation/p2/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Hay cut 1.5 weeks later can raise survival by",
+       "stat": {
+        "id": "hay",
+        "fig": "20",
+        "unit": "%",
+        "as": "20%",
+        "on": [
+         "wp:Status_and_conservation/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are falling fast, through such things as more intensive farming and the loss of habitat.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Status_and_conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Hay fields suit it for nesting. But when a field is cut early, or more than once a season, the young may not have time enough to fledge.",
+      "on": [
+       "wp:Status_and_conservation/p2/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Grown birds, down by",
+        "stat": {
+         "id": "bis-a",
+         "fig": "62",
+         "unit": "%",
+         "as": "as much as 62%",
+         "on": [
+          "wp:Status_and_conservation/p3/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Young birds, down by",
+        "stat": {
+         "id": "bis-j",
+         "fig": "84",
+         "unit": "%",
+         "as": "as much as 84%",
+         "on": [
+          "wp:Status_and_conservation/p3/s1"
+         ],
+         "q": "up to"
+        },
+        "other": true
+       }
+      ],
+      "note": "What a 2021 study found where American bison had been brought back across the United States."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "No other land bird is known to pass through the Galápagos Islands on migration every year, though they lie over 2,000 km from its main route.",
+      "on": [
+       "wp:Distribution_and_movements/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Charles Darwin collected one there in 1835.",
+      "on": [
+       "wp:Distribution_and_movements/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A 1903 book held that the change to the black dress comes in spring without a moult: the yellow ends of the feathers drop off, it says, and bring the black to the surface.",
+      "on": [
+       "change",
+       "dress"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It grew in numbers in the days when horses were the main means of transport, because they needed larger supplies of hay.",
+      "on": [
+       "wp:Status_and_conservation/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its many names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Bob o’ Lincoln”, a way of writing its call, gave it its English name.",
+      "on": [
+       "wp:Taxonomy/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book: “Bobolink” and “Meadow-wink” imitate its cry; “Skunk Blackbird” notes that its colours are like that animal’s.",
+      "on": [
+       "names"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "“Rice bird” is an old name for it: it tends to feed on cultivated grain in winter and on migration.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In Jamaica, on one of its main routes, it is called the “butter-bird”; at least in the past it was collected there as food, fattened on rice.",
+      "on": [
+       "wp:Distribution_and_movements/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Dolichonyx joins Ancient Greek words meaning “long” and “claw” or “nail”; oryzivorus joins the Latin for “rice” and “eating”.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A 1903 book lists more names: Maybird; Reed-bird in the Middle States; Rice-bird and Butter-bird in the Southern States.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s4",
+   "why": "another status, of one country and in general words: “considered threatened in Canada”, “at risk throughout […]”; no Red List status, no year; shown in the status tile (status-wp)"
+  },
+  {
+   "on": "wp:Status_and_conservation/p2/s2",
+   "why": "“a species at […]”: the same as the sentence shown (status-wp); no Red List status, no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 1903 book calls it abundant in the marshes and meadows of the eastern United States.",
+   "on": [
+    "genus"
+   ],
+   "why": "moved out for length; true of 1903, and Conservation says its numbers are falling"
+  },
+  {
+   "say": "In Florida the fall armyworm is commoner than the true armyworm, and is what it most often eats there.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "moved out for length"
+  },
+  {
+   "say": "A 1903 book: the “delirious song” is heard only while the males are on their way to their breeding grounds, before the midsummer change of feather.",
+   "on": [
+    "song"
+   ],
+   "why": "moved out for length; the lead quotes the same passage"
+  },
+  {
+   "say": "Though it migrates so far, it has rarely been seen in Europe; most of the records there come from the British Isles.",
+   "on": [
+    "wp:Distribution_and_movements/p2/s2"
+   ],
+   "why": "moved out for length"
+  },
+  {
+   "say": "Carl Linnaeus described it in 1758 and put it among the finches. Today its genus holds no other species.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "moved out for length"
+  },
+  {
+   "say": "The study also […] do the same harm, so the two could likely live side by side under the right conditions.",
+   "on": [
+    "wp:Status_and_conservation/p3/s3"
+   ],
+   "why": "the ruler shows the falls; left out for length"
+  },
+  {
+   "say": "In the 1800s it was killed in large numbers […], like many birds.",
+   "on": [
+    "wp:Status_and_conservation/p1/s1"
+   ],
+   "why": "left out for length; the names part says it was collected as food in Jamaica"
+  },
+  {
+   "say": "It has been thought to carry the parasites of bird malaria to the Galápagos Islands.",
+   "on": [
+    "wp:Distribution_and_movements/p4/s3"
+   ],
+   "why": "a hypothesis; not a fact a child would repeat"
+  },
+  {
+   "say": "In 1897 a baseball club of Grand Rapids was renamed the Bob-o-links.",
+   "on": [
+    "wp:Media_references/p6/s1"
+   ],
+   "why": "about a club, not the bird"
+  },
+  {
+   "say": "Its tail feathers are stiff and very sharp, almost like a woodpecker’s.",
+   "on": [
+    "tailg",
+    "genus"
+   ],
+   "why": "the book’s, of the genus; on the first layout’s page"
+  },
+  {
+   "say": "In May the birds pass north and spread over the meadows of the Middle and Northern States, from the Atlantic to Kansas and Dakota.",
+   "on": [
+    "may"
+   ],
+   "why": "the range part gives Wikipedia’s lines; the book’s words stand in the map’s list"
+  },
+  {
+   "say": "Wikidata calls it active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the 1903 book says it migrates mostly at night; nothing gained"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The status: Wikidata’s item has two statements of the Red List status, Near Threatened (Red List 2025.2, the preferred rank) and Least Concern (Red List 2021.3). The page shows the one the reader tool takes; the build should show Near Threatened, 2025.",
+  "S3: no sentence of the article names a Red List status, the IUCN or a year of listing. Two speak of Canada: “considered threatened in […]” (the opening) and “a species at […]”. The first stands beside Wikidata’s status (the status tile’s second line, id status-wp), as another list’s status.",
+  "The sentence wp:lead/p1/s3 is two sentences of the article in one place (the cutter did not split after “U.S.”); the lines cite it as it is cut.",
+  "The length: Wikipedia’s 16–18 cm for adults; the 1903 book’s 17.8–19.1 cm for the male and 16.5–17.8 cm for the female (the ruler). The book’s male is a little longer than Wikipedia’s span. Both are shown, each with its source.",
+  "The wingspan is the 1903 book’s (male and female). Wikipedia’s article has a list under “Measurements:” which the reader tool does not read; the page does not say that Wikipedia has no wingspan.",
+  "The weight is Wikipedia’s (about 28 g). Wikidata’s only mass is 2.75 gram, marked as a weight at birth: not shown.",
+  "The clutch: Wikipedia’s three to seven eggs is the figure; the 1903 book’s “eggs 4–7, usually 5 or 6” is in the box and in a line.",
+  "The second fun fact (black in spring “without moult”) is a view of the book of 1903; the line says “held” and “it says”.",
+  "Arthur Bent’s words on the song are a third writer’s, quoted in the article; they are not shown as a block of Wikipedia’s words but told in our own (lead1b).",
+  "“greater than 1.5%” and “up to 1,100 […])”: the generator cannot take these hedges into the figure (“greater than” is not one it knows; “up to” stands before the miles), so they stand in the names over the figures (“more than”, “up to”).",
+  "The food pictures: the beetle for “insects” has been read as a stand-in (the note names it); the ears of wheat under Wikipedia’s word “grains” have not been read yet. The first layout’s pictures for the book’s “wild oats” and “rice” were both stand-ins and are not reused.",
+  "S1: Wikipedia’s sentence on the range names Canada and the United States as breeding lands and Paraguay, Argentina and Bolivia as the main winter lands. The book’s map already fills all five (the first two as “lives”, the three inside a South America filled as “winters”), so no fill is added: a sentence adds a fill where the map has none, it does not paint over a book’s. No sentence says the bird is missing from the Caribbean or Central America, so nothing is taken away; the map shows more winter land than Wikipedia’s sentence, and the line under the map says so."
+ ]
+}

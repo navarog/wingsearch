@@ -1,0 +1,1370 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Agelaius phoeniceus",
+ "common": "Red-Winged Blackbird",
+ "card": {
+  "id": 207,
+  "common": "Red-Winged Blackbird",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 33,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Blackbird flocks can include hundreds of thousands of birds",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, you may also lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 524,
+   "page": "468",
+   "lines": [
+    [
+     524,
+     45
+    ],
+    [
+     524,
+     48
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 524,
+     "page": "468",
+     "text_layer": "A. phoeni'ceus. (Gr. (^oiviKeos, jjhoinikeos, Lat. phamiceiis, red, of a color introducfnl in Greece by the Phceniciaus. Fig. 310.) Blackbird. Marsh Blackbird. Swamp Blackbird. Red-winged Blackbird. Red-and-buff-shouldered Marsh Blackbird. Maize-thief. Hussar.",
+     "text": "A. phœni'ceus. (Gr. φοινίκεος, phoinikeos, Lat. phœniceus, red, of a color introduced in Greece by the Phœnicians. Fig. 316.) Blackbird. Marsh Blackbird. Swamp Blackbird. Red-winged Blackbird. Red-and-buff-shouldered Marsh Blackbird. Maize-thief. Hussar.",
+     "differences": [
+      {
+       "text_layer": "phoeni'ceus",
+       "scan": "phœni'ceus"
+      },
+      {
+       "text_layer": "(^oiviKeos",
+       "scan": "φοινίκεος"
+      },
+      {
+       "text_layer": "jjhoinikeos",
+       "scan": "phoinikeos"
+      },
+      {
+       "text_layer": "phamiceiis",
+       "scan": "phœniceus"
+      },
+      {
+       "text_layer": "introducfnl",
+       "scan": "introduced"
+      },
+      {
+       "text_layer": "Phceniciaus",
+       "scan": "Phœnicians"
+      },
+      {
+       "text_layer": "Fig. 310.",
+       "scan": "Fig. 316."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. phœniceus, “Red-winged Blackbird”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n521/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "f",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     41
+    ],
+    [
+     525,
+     41
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "A. p. sonorien'sis. (Lat. of Sonora.) SoNORAN Red-wing.",
+     "text": "A. p. sonorien'sis. (Lat. of Sonora.) Sonoran Red-wing.",
+     "differences": [
+      {
+       "text_layer": "SoNORAN",
+       "scan": "Sonoran"
+      }
+     ]
+    }
+   ],
+   "level": "form",
+   "speaks_of": "the form A. p. sonoriensis, “Sonoran Red-wing”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "of": "of the form sonoriensis",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "b",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     49
+    ],
+    [
+     525,
+     49
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "A. p. bryant'i. (To II. Bryant.) Baham.\\n Rkd-wing.",
+     "text": "A. p. bryant'i. (To H. Bryant.) Bahaman Red-wing.",
+     "differences": [
+      {
+       "text_layer": "(To II. Bryant.)",
+       "scan": "(To H. Bryant.)"
+      },
+      {
+       "text_layer": "Baham.\\n Rkd-wing.",
+       "scan": "Bahaman Red-wing."
+      }
+     ]
+    }
+   ],
+   "level": "form",
+   "speaks_of": "the form A. p. bryanti, “Bahaman Red-wing”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "of": "of the form bryanti",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: the mark after “bryant” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "bryant'i (straight apostrophe ' between t and i)",
+        "picture_has": "bryant′i (a thin slanting stroke set high between t and i, leaning from upper right to lower left: a stress-accent mark shaped like a prime ′; it is neither a curly apostrophe ’ nor an upright straight ')",
+        "class": "other"
+       }
+      ],
+      "note": "Enlarged 4x and 12x. All letters, capitals, full stops, brackets and the hyphen agree: bold 'A. p. bryant′i.' then '(To H. Bryant.)' then 'BAHAMAN RED-WING.' in small capitals (given in upper and lower case; not counted). The only point is the mark in bryant'i: the print has a prime-like accent stroke, not a curly apostrophe, so class 'quotes' does not apply as defined; if a straight ' is the accepted way to give this accent mark, there is no other difference. The line goes on after the given words ('Somewhat smaller than A. p.'). No printed page number is shown in the cut-out.",
+      "words": "A. p. bryant'i. (To H. Bryant.) Bahaman Red-wing.",
+      "then": "kept: the mark after “bryant” is the book's stress mark, a slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the other readings of such headings did not count it as a difference"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g",
+   "volume": "coues1903-1",
+   "leaf": 524,
+   "page": "468",
+   "lines": [
+    [
+     524,
+     25
+    ],
+    [
+     524,
+     27
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 524,
+     "page": "468",
+     "text_layer": "AGELiE'US.",
+     "text": "AGELÆ'US.",
+     "differences": [
+      {
+       "text_layer": "AGELiE'US",
+       "scan": "AGELÆ'US"
+      }
+     ]
+    },
+    {
+     "leaf": 524,
+     "page": "468",
+     "text_layer": "agelaios, gregarious",
+     "text": "agelaios, gregarious",
+     "differences": []
+    },
+    {
+     "leaf": 524,
+     "page": "468",
+     "text_layer": "Red-wing Marsh Blackbirds. Maize-birds. Maizers.",
+     "text": "Red-wing Marsh Blackbirds. Maize-birds. Maizers.",
+     "differences": []
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Agelæus, “Red-wing Marsh Blackbirds”: the genus of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n521/mode/1up",
+   "of": "of the genus Agelæus (the book’s “Red-wing Marsh Blackbirds”), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "flocks",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     12
+    ],
+    [
+     525,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "From its general dispersion in low or wet thickets or fields, swamps, and marshes, the Blackbird collects in August and September in immense flocks, thronging extensive tracts of wild oats and other aquatic plants in marshes and along water courses, also visiting and doing much damage to grain-fields.",
+     "text": "From its general dispersion in low or wet thickets or fields, swamps, and marshes, the Blackbird collects in August and September in immense flocks, thronging extensive tracts of wild oats and other aquatic plants in marshes and along water courses, also visiting and doing much damage to grain-fields.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     23
+    ],
+    [
+     525,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "At other seasons the \" maize-thief\" is innocuous, if not positively beneficial, as it destroys its share of injurious insects and seeds of troublesome weeds.",
+     "text": "At other seasons the “maize-thief” is innocuous, if not positively beneficial, as it destroys its share of injurious insects and seeds of troublesome weeds.",
+     "differences": [
+      {
+       "text_layer": "\" maize-thief\"",
+       "scan": "“maize-thief”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     27
+    ],
+    [
+     525,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "Nest usually in reeds or bushes near the ground, or in a tussock of grass, or on the ground; occasionally in small trees, vines, and shrubbery",
+     "text": "Nest usually in reeds or bushes near the ground, or in a tussock of grass, or on the ground; occasionally in small trees, vines, and shrubbery",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     35
+    ],
+    [
+     525,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "Eggs 2-6, usually 3 or 4",
+     "text": "Eggs 2–6, usually 3 or 4",
+     "differences": [
+      {
+       "text_layer": "2-6",
+       "scan": "2–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     39
+    ],
+    [
+     525,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "The usual note is a guttural chuclc; in the breeding season the *' creaking chorus\" makes an indescribable medley.",
+     "text": "The usual note is a guttural chuck; in the breeding season the “creaking chorus” makes an indescribable medley.",
+     "differences": [
+      {
+       "text_layer": "chuclc",
+       "scan": "chuck"
+      },
+      {
+       "text_layer": "*' creaking chorus\"",
+       "scan": "“creaking chorus”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extm",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     4
+    ],
+    [
+     525,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "Extremes: $, length 8.25-9.85; extent 13.60-15.;30; wing 4.35-5.00; tail 3.12-3.90; bill 075-1.00; average: Length 9.00; extent 14.50",
+     "text": "Extremes: ♂, length 8.25–9.85; extent 13.60–15.30; wing 4.35–5.00; tail 3.12–3.90; bill 0.75–1.00; average: Length 9.00; extent 14.50",
+     "differences": [
+      {
+       "text_layer": "$,",
+       "scan": "♂,"
+      },
+      {
+       "text_layer": "15.;30",
+       "scan": "15.30"
+      },
+      {
+       "text_layer": "bill 075",
+       "scan": "bill 0.75"
+      },
+      {
+       "text_layer": "8.25-9.85",
+       "scan": "8.25–9.85"
+      },
+      {
+       "text_layer": "13.60-15.30",
+       "scan": "13.60–15.30"
+      },
+      {
+       "text_layer": "4.35-5.00",
+       "scan": "4.35–5.00"
+      },
+      {
+       "text_layer": "3.12-3.90",
+       "scan": "3.12–3.90"
+      },
+      {
+       "text_layer": "0.75-1.00",
+       "scan": "0.75–1.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "label": "Extent, male, average",
+   "value": "14.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "36.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extf",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     6
+    ],
+    [
+     525,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "9, length 7.35-8.55; extent 11.85-13.55; wing 3.65-4.25; tail 2.65-3.20; bill 0.70-0.80; average: Length 7.65; extent 12.35",
+     "text": "♀, length 7.35–8.55; extent 11.85–13.55; wing 3.65–4.25; tail 2.65–3.20; bill 0.70–0.80; average: Length 7.65; extent 12.35",
+     "differences": [
+      {
+       "text_layer": "9, length",
+       "scan": "♀, length"
+      },
+      {
+       "text_layer": "7.35-8.55",
+       "scan": "7.35–8.55"
+      },
+      {
+       "text_layer": "11.85-13.55",
+       "scan": "11.85–13.55"
+      },
+      {
+       "text_layer": "3.65-4.25",
+       "scan": "3.65–4.25"
+      },
+      {
+       "text_layer": "2.65-3.20",
+       "scan": "2.65–3.20"
+      },
+      {
+       "text_layer": "0.70-0.80",
+       "scan": "0.70–0.80"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "label": "Extent, female, average",
+   "value": "12.35",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "31.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     9
+    ],
+    [
+     525,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "Temperate X. Am., N. to lat. 62°, but chiefly E. of the Eocky Mts.; breeding anywhere in its range, wintering from about lat. 35° S. to Central America; accidental iu Europe.",
+     "text": "Temperate N. Am., N. to lat. 62°, but chiefly E. of the Rocky Mts.; breeding anywhere in its range, wintering from about lat. 35° S. to Central America; accidental in Europe.",
+     "differences": [
+      {
+       "text_layer": "X. Am.",
+       "scan": "N. Am."
+      },
+      {
+       "text_layer": "Eocky",
+       "scan": "Rocky"
+      },
+      {
+       "text_layer": "iu Europe",
+       "scan": "in Europe"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "frange",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     45
+    ],
+    [
+     525,
+     46
+    ]
+   ],
+   "heading": "f",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "Southwestern U. S., from tiie valley of the Lower liio Grande to that of the Lower Colorado in southern California; south into Mexico.",
+     "text": "Southwestern U. S., from the valley of the Lower Rio Grande to that of the Lower Colorado in southern California; south into Mexico.",
+     "differences": [
+      {
+       "text_layer": "tiie",
+       "scan": "the"
+      },
+      {
+       "text_layer": "liio",
+       "scan": "Rio"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "of": "of the form sonoriensis",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap316",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     52
+    ],
+    [
+     525,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "Fig. 316",
+     "text": "Fig. 316.",
+     "differences": [
+      {
+       "text_layer": "Fig. 316",
+       "scan": "Fig. 316."
+      }
+     ]
+    },
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "■Marsh Blackbird, ^f, reduced (Sheppard del.",
+     "text": "— Marsh Blackbird, ♂, reduced. (Sheppard del.",
+     "differences": [
+      {
+       "text_layer": "■Marsh",
+       "scan": "— Marsh"
+      },
+      {
+       "text_layer": "^f",
+       "scan": "♂"
+      },
+      {
+       "text_layer": "reduced (",
+       "scan": "reduced. ("
+      }
+     ],
+     "joins": "runs on; the text layer has the lines out of order"
+    },
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "Nichols sc.)",
+     "text": "Nichols sc.)",
+     "differences": [],
+     "joins": "runs on; the text layer has the lines out of order"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account, below the headings of the forms in the text layer",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "brange",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 526,
+   "page": "470",
+   "lines": [
+    [
+     526,
+     1
+    ],
+    [
+     526,
+     2
+    ]
+   ],
+   "heading": "b",
+   "parts": [
+    {
+     "leaf": 526,
+     "page": "470",
+     "text_layer": "Bahamas and southern Flurida to Louisiana, S. to Yucatan and Nicaragua.",
+     "text": "Bahamas and southern Florida to Louisiana, S. to Yucatan and Nicaragua.",
+     "differences": [
+      {
+       "text_layer": "Flurida",
+       "scan": "Florida"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n523/mode/1up"
+   ],
+   "of": "of the form bryanti",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_male",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 524,
+   "page": "468",
+   "lines": [
+    [
+     524,
+     32
+    ],
+    [
+     524,
+     33
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 524,
+     "page": "468",
+     "text_layer": "Our three species are very closely related: ^ uniform lustrous black, with bend of wing red",
+     "text": "Our three species are very closely related: ♂ uniform lustrous black, with bend of wing red",
+     "differences": [
+      {
+       "text_layer": "related: ^ uniform",
+       "scan": "related: ♂ uniform"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n521/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n521/mode/1up"
+   ],
+   "of": "of the genus Agelæus (the book’s “Red-wing Marsh Blackbirds”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_female",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 524,
+   "page": "468",
+   "lines": [
+    [
+     524,
+     34
+    ],
+    [
+     524,
+     37
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 524,
+     "page": "468",
+     "text_layer": "9 everywhere streaked; above blackish -brown with pale streaks, inclining on head to form median and superciliary stripes; below, whitish, with many sharp dusky streaks; sides of head, throat, and bend of wing, tinged with reddish or fulvous",
+     "text": "♀ everywhere streaked; above blackish-brown with pale streaks, inclining on head to form median and superciliary stripes; below, whitish, with many sharp dusky streaks; sides of head, throat, and bend of wing, tinged with reddish or fulvous",
+     "differences": [
+      {
+       "text_layer": "9 everywhere",
+       "scan": "♀ everywhere"
+      },
+      {
+       "text_layer": "blackish -brown",
+       "scan": "blackish-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n521/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n521/mode/1up"
+   ],
+   "of": "of the genus Agelæus (the book’s “Red-wing Marsh Blackbirds”), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "male",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 524,
+   "page": "468",
+   "lines": [
+    [
+     524,
+     48
+    ],
+    [
+     524,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 524,
+     "page": "468",
+     "text_layer": "$: Lesser wing-coverts scarlet, like arterial blood, broadly bordered by brownisli-yellow, or brownish-white",
+     "text": "♂: Lesser wing-coverts scarlet, like arterial blood, broadly bordered by brownish-yellow, or brownish-white",
+     "differences": [
+      {
+       "text_layer": "$: Lesser",
+       "scan": "♂: Lesser"
+      },
+      {
+       "text_layer": "brownisli-yellow",
+       "scan": "brownish-yellow"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n521/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n521/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenm",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     4
+    ],
+    [
+     525,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "Extremes: $, length 8.25-9.85; extent 13.60-15.;30; wing 4.35-5.00; tail 3.12-3.90; bill 075-1.00; average: Length 9.00",
+     "text": "Extremes: ♂, length 8.25–9.85; extent 13.60–15.30; wing 4.35–5.00; tail 3.12–3.90; bill 0.75–1.00; average: Length 9.00",
+     "differences": [
+      {
+       "text_layer": "$,",
+       "scan": "♂,"
+      },
+      {
+       "text_layer": "15.;30",
+       "scan": "15.30"
+      },
+      {
+       "text_layer": "bill 075",
+       "scan": "bill 0.75"
+      },
+      {
+       "text_layer": "8.25-9.85",
+       "scan": "8.25–9.85"
+      },
+      {
+       "text_layer": "13.60-15.30",
+       "scan": "13.60–15.30"
+      },
+      {
+       "text_layer": "4.35-5.00",
+       "scan": "4.35–5.00"
+      },
+      {
+       "text_layer": "3.12-3.90",
+       "scan": "3.12–3.90"
+      },
+      {
+       "text_layer": "0.75-1.00",
+       "scan": "0.75–1.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "label": "Length, male, average",
+   "value": "9.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "22.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenf",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     6
+    ],
+    [
+     525,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "9, length 7.35-8.55; extent 11.85-13.55; wing 3.65-4.25; tail 2.65-3.20; bill 0.70-0.80; average: Length 7.65",
+     "text": "♀, length 7.35–8.55; extent 11.85–13.55; wing 3.65–4.25; tail 2.65–3.20; bill 0.70–0.80; average: Length 7.65",
+     "differences": [
+      {
+       "text_layer": "9, length",
+       "scan": "♀, length"
+      },
+      {
+       "text_layer": "7.35-8.55",
+       "scan": "7.35–8.55"
+      },
+      {
+       "text_layer": "11.85-13.55",
+       "scan": "11.85–13.55"
+      },
+      {
+       "text_layer": "3.65-4.25",
+       "scan": "3.65–4.25"
+      },
+      {
+       "text_layer": "2.65-3.20",
+       "scan": "2.65–3.20"
+      },
+      {
+       "text_layer": "0.70-0.80",
+       "scan": "0.70–0.80"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "label": "Length, female, average",
+   "value": "7.65",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "southern",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     8
+    ],
+    [
+     525,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "Southern-bred birds are much smaller as well as glossier",
+     "text": "Southern-bred birds are much smaller as well as glossier",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "hordes",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     19
+    ],
+    [
+     525,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "Thousands are destroyed by boys and pot-hunters, but the hosts scarcely diminish, and every known artifice fails to protect the crops from the invasion of the dusky hordes.",
+     "text": "Thousands are destroyed by boys and pot-hunters, but the hosts scarcely diminish, and every known artifice fails to protect the crops from the invasion of the dusky hordes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lining",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     30
+    ],
+    [
+     525,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "a bulky structure of coarse fil)rous materials",
+     "text": "a bulky structure of coarse fibrous materials",
+     "differences": [
+      {
+       "text_layer": "fil)rous",
+       "scan": "fibrous"
+      }
+     ]
+    },
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "lined with finer grasses, sometimes hair, occasionally snake skins",
+     "text": "lined with finer grasses, sometimes hair, occasionally snake skins",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggmarks",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 525,
+   "page": "469",
+   "lines": [
+    [
+     525,
+     36
+    ],
+    [
+     525,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 525,
+     "page": "469",
+     "text_layer": "color pale bluisli, bluish-green, or smoky-gray, fantastically dotted, blotched, clouded, and scrawled over with dark or even blackish-brown, and paler or purplish shell-marks",
+     "text": "color pale bluish, bluish-green, or smoky-gray, fantastically dotted, blotched, clouded, and scrawled over with dark or even blackish-brown, and paler or purplish shell-marks",
+     "differences": [
+      {
+       "text_layer": "bluisli",
+       "scan": "bluish"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n522/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "flocks",
+     "food",
+     "nest",
+     "eggs",
+     "voice",
+     "extm",
+     "extf",
+     "range",
+     "frange",
+     "cap316",
+     "brange",
+     "g_male",
+     "g_female",
+     "male",
+     "lenm",
+     "lenf",
+     "southern",
+     "hordes",
+     "lining",
+     "eggmarks"
+    ]
+   }
+  }
+ },
+ "left_out": [
+  {
+   "part": "map",
+   "why": "no map: the book gives the range as a region and its limits, in the words shown here; the lands it names stand at the edge of that region (limits, outlying or single records), and a map tinting only those would show the edge and not the range. A region is not drawn: only lands a book names are tinted",
+   "item": "range",
+   "words": "Temperate N. Am., N. to lat. 62°"
+  }
+ ],
+ "dropped": [],
+ "uses": [
+  "flocks",
+  "food",
+  "nest",
+  "eggs",
+  "voice",
+  "extm",
+  "extf",
+  "range",
+  "frange",
+  "cap316",
+  "brange",
+  "g_male",
+  "g_female",
+  "male",
+  "lenm",
+  "lenf",
+  "southern",
+  "hordes",
+  "lining",
+  "eggmarks"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "about": "What the Wikidata item page of the bird gives for a weight and a wingspan, read by tools/wikidata_weight.py from the copy of the page named here. Wikidata’s data is CC0 1.0. A figure is shown on a page only when `shown` is true.",
+ "scientific": "Agelaius phoeniceus",
+ "item": "Q754043",
+ "label": "Red-winged Blackbird",
+ "page": {
+  "file": "www.wikidata.org/Q754043.extract.html",
+  "url": "https://www.wikidata.org/wiki/Q754043",
+  "sha256": "617adcaaadd9492e76a43104db88d9af2d9741268919ed76eaab385d1e1dde37",
+  "bytes": 501,
+  "fetched": "2026-12-04T21:05:28Z",
+  "fetched_by": "an earlier part of this work (read here from the fetch tool’s cache)",
+  "log_line": 4555,
+  "extract_of": {
+   "sha256": "8d1699017c223efad7ddb0ebf0b057002ba2b8170c729f514d2fca56d471eff1",
+   "bytes": 576287,
+   "groups": [
+    "P2067",
+    "P2050"
+   ],
+   "made_by": "tools/wikidata_weight.py extract; the whole page is not kept here"
+  }
+ },
+ "mass": [],
+ "wingspan": [],
+ "papers": {}
+}

@@ -1,0 +1,975 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Calcarius ornatus",
+ "common": "Chestnut-Collared Longspur",
+ "card": {
+  "id": 70,
+  "common": "Chestnut-Collared Longspur",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 25,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "This bird's population dropped by 82% between 1966 and 2015.",
+  "power": "Draw 2 new bonus cards and keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 455,
+   "page": "399",
+   "lines": [
+    [
+     455,
+     26
+    ],
+    [
+     455,
+     27
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 455,
+     "page": "399",
+     "text_layer": "C. orna'tus. (Lat. ornatus, adorned. Fig. 265.) Chestxut-collared Longspur. Black-shouldered Longspur. White-tailed Longsplr.",
+     "text": "C. orna'tus. (Lat. ornatus, adorned. Fig. 265.) Chestnut-collared Longspur. Black-shouldered Longspur. White-tailed Longspur.",
+     "differences": [
+      {
+       "text_layer": "Chestxut",
+       "scan": "Chestnut"
+      },
+      {
+       "text_layer": "Longsplr",
+       "scan": "Longspur"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. ornatus, “Chestnut-collared Longspur”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n452/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "coues1903-1",
+   "leaf": 452,
+   "page": "396",
+   "lines": [
+    [
+     452,
+     43
+    ],
+    [
+     452,
+     44
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 452,
+     "page": "396",
+     "text_layer": "CALCA'RIUS. (Lat. calcar, a spur; in plural calcaria, from calx, genitive calcis, tlie heel; i.e., the hind claw lengthened and straightened.) LoNGSPURS.",
+     "text": "CALCA'RIUS. (Lat. calcar, a spur; in plural calcaria, from calx, genitive calcis, the heel; i. e., the hind claw lengthened and straightened.) Longspurs.",
+     "differences": [
+      {
+       "text_layer": "tlie heel",
+       "scan": "the heel"
+      },
+      {
+       "text_layer": "i.e., the",
+       "scan": "i. e., the"
+      },
+      {
+       "text_layer": "LoNGSPURS",
+       "scan": "Longspurs"
+      }
+     ]
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Calcarius, “Longspurs”: the genus of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n449/mode/1up",
+   "of": "of the genus Calcarius (the Longspurs), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "fam",
+   "volume": "coues1903-1",
+   "leaf": 429,
+   "page": "373",
+   "lines": [
+    [
+     429,
+     1
+    ],
+    [
+     429,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 429,
+     "page": "373",
+     "text_layer": "Family FRINGILLID^: Finches, etc.",
+     "text": "Family FRINGILLIDÆ: Finches, etc.",
+     "differences": [
+      {
+       "text_layer": "FRINGILLID^:",
+       "scan": "FRINGILLIDÆ:"
+      }
+     ]
+    }
+   ],
+   "level": "family",
+   "speaks_of": "the family Fringillidæ, “Finches, etc.”: the family of the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n426/mode/1up",
+   "of": "of the family Fringillidæ (the Finches and their kin), not of this bird alone",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "flight",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 456,
+   "page": "400",
+   "lines": [
+    [
+     456,
+     26
+    ],
+    [
+     456,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "400",
+     "text_layer": "In the breeding season the birds are fond of soaring and singing as they fly, rising to great height and letting themselves down with the wings held like parachutes; they curiously resemble butterflies when so engaged.",
+     "text": "In the breeding season the birds are fond of soaring and singing as they fly, rising to great height and letting themselves down with the wings held like parachutes; they curiously resemble butterflies when so engaged.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "song",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 456,
+   "page": "400",
+   "lines": [
+    [
+     456,
+     29
+    ],
+    [
+     456,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "400",
+     "text_layer": "Ordinary flight wayward and vacillating; song weak and twittering, but pleasing. The birds flock as soon as young are fairly on wing, and leave the northern prairies in October.",
+     "text": "Ordinary flight wayward and vacillating; song weak and twittering, but pleasing. The birds flock as soon as young are fairly on wing, and leave the northern prairies in October.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 455,
+   "page": "399",
+   "lines": [
+    [
+     455,
+     27
+    ],
+    [
+     455,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 455,
+     "page": "399",
+     "text_layer": "^, in full dress: Cervical collar intense chestnut. Crown black; a whitish spot on nape, and broad white superciliary stripe.",
+     "text": "♂, in full dress: Cervical collar intense chestnut. Crown black; a whitish spot on nape, and broad white superciliary stripe.",
+     "differences": [
+      {
+       "text_layer": "^, in full dress",
+       "scan": "♂, in full dress"
+      }
+     ]
+    },
+    {
+     "leaf": 455,
+     "page": "399",
+     "text_layer": "Breast and belly lustrous black, often mixed with intense ferruginous or mahogany feathers, sometimes largely overlaid with this rich sienna color.",
+     "text": "Breast and belly lustrous black, often mixed with intense ferruginous or mahogany feathers, sometimes largely overlaid with this rich sienna color.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n452/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n452/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 456,
+   "page": "400",
+   "lines": [
+    [
+     455,
+     27
+    ],
+    [
+     456,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 455,
+     "page": "399",
+     "text_layer": "^, in full dress:",
+     "text": "♂, in full dress:",
+     "differences": [
+      {
+       "text_layer": "^, in full dress:",
+       "scan": "♂, in full dress:"
+      }
+     ]
+    },
+    {
+     "leaf": 456,
+     "page": "400",
+     "text_layer": "Length 5.75-6.00, rarely 6.25",
+     "text": "Length 5.75–6.00, rarely 6.25",
+     "differences": [
+      {
+       "text_layer": "5.75-6.00",
+       "scan": "5.75–6.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n452/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "5.75–6.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.6–15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 456,
+   "page": "400",
+   "lines": [
+    [
+     455,
+     27
+    ],
+    [
+     456,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 455,
+     "page": "399",
+     "text_layer": "^, in full dress:",
+     "text": "♂, in full dress:",
+     "differences": [
+      {
+       "text_layer": "^, in full dress:",
+       "scan": "♂, in full dress:"
+      }
+     ]
+    },
+    {
+     "leaf": 456,
+     "page": "400",
+     "text_layer": "extent 10.25-10.75, rarely 11.00",
+     "text": "extent 10.25–10.75, rarely 11.00",
+     "differences": [
+      {
+       "text_layer": "10.25-10.75",
+       "scan": "10.25–10.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n452/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "10.25–10.75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "26.0–27.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 456,
+   "page": "400",
+   "lines": [
+    [
+     456,
+     19
+    ],
+    [
+     456,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "400",
+     "text_layer": "A beautiful species of interior plains, British America and U. S. and Mexico; breeds in profusion on prairies of Dakotas, Montana, and whole Upper Missouri and Saskatchewan regions, S. to Kansas or fiirther; has occurred in Massachusetts; rarely W. of the Rocky Mts.",
+     "text": "A beautiful species of interior plains, British America and U. S. and Mexico; breeds in profusion on prairies of Dakotas, Montana, and whole Upper Missouri and Saskatchewan regions, S. to Kansas or farther; has occurred in Massachusetts; rarely W. of the Rocky Mts.",
+     "differences": [
+      {
+       "text_layer": "fiirther",
+       "scan": "farther"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 456,
+   "page": "400",
+   "lines": [
+    [
+     456,
+     22
+    ],
+    [
+     456,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "400",
+     "text_layer": "Breeds in June and July; nest on ground, sunken flush with surface, of a few grasses and weed-stalks",
+     "text": "Breeds in June and July; nest on ground, sunken flush with surface, of a few grasses and weed-stalks",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 456,
+   "page": "400",
+   "lines": [
+    [
+     456,
+     23
+    ],
+    [
+     456,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "400",
+     "text_layer": "eggs usually 4",
+     "text": "eggs usually 4",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap265",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 455,
+   "page": "399",
+   "lines": [
+    [
+     455,
+     52
+    ],
+    [
+     455,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 455,
+     "page": "399",
+     "text_layer": "Fig. jllared Longspur. (L. A. Fuertes.)",
+     "text": "Fig. 265. — Chestnut-collared Longspur. (L. A. Fuertes.)",
+     "differences": [
+      {
+       "text_layer": "Fig. jllared",
+       "scan": "Fig. 265. — Chestnut-collared"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n452/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n452/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g_habits",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 452,
+   "page": "396",
+   "lines": [
+    [
+     452,
+     48
+    ],
+    [
+     452,
+     50
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 452,
+     "page": "396",
+     "text_layer": "Sexes very unlike: ^ with black liood and chestnut cervical collar. Gregarious, terrestrial; nest on the ground; eggs 3-6, colored.",
+     "text": "Sexes very unlike: ♂ with black hood and chestnut cervical collar. Gregarious, terrestrial; nest on the ground; eggs 3–6, colored.",
+     "differences": [
+      {
+       "text_layer": "unlike: ^ with",
+       "scan": "unlike: ♂ with"
+      },
+      {
+       "text_layer": "liood",
+       "scan": "hood"
+      },
+      {
+       "text_layer": "3-6",
+       "scan": "3–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n449/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n449/mode/1up"
+   ],
+   "of": "of the genus Calcarius (the Longspurs), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "fam_food",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 430,
+   "page": "374",
+   "lines": [
+    [
+     430,
+     9
+    ],
+    [
+     430,
+     11
+    ]
+   ],
+   "heading": "fam",
+   "parts": [
+    {
+     "leaf": 430,
+     "page": "374",
+     "text_layer": "They are all granivorous — seed-eaters, but many feed extensively ou buds, fruits, and other soft vegetable substances, as well as on insects.",
+     "text": "They are all granivorous — seed-eaters, but many feed extensively on buds, fruits, and other soft vegetable substances, as well as on insects.",
+     "differences": [
+      {
+       "text_layer": "extensively ou buds",
+       "scan": "extensively on buds"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n427/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n427/mode/1up"
+   ],
+   "of": "of the family Fringillidæ (the Finches and their kin), not of this bird alone",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "flighttail",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 456,
+   "page": "400",
+   "lines": [
+    [
+     456,
+     2
+    ],
+    [
+     456,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "400",
+     "text_layer": "in Hicht the \" white tail\" is very conspicuous",
+     "text": "in flight the “white tail” is very conspicuous",
+     "differences": [
+      {
+       "text_layer": "in Hicht the \" white tail\"",
+       "scan": "in flight the “white tail”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 456,
+   "page": "400",
+   "lines": [
+    [
+     456,
+     4
+    ],
+    [
+     456,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "400",
+     "text_layer": "?, in full dress: Rather smaller; size averaging about the lesser figures just given.",
+     "text": "♀, in full dress: Rather smaller; size averaging about the lesser figures just given.",
+     "differences": [
+      {
+       "text_layer": "?, in full dress",
+       "scan": "♀, in full dress"
+      }
+     ]
+    },
+    {
+     "leaf": 456,
+     "page": "400",
+     "text_layer": "Thus an obscure bird: but observe generic characters, and extensively loliite tail.",
+     "text": "Thus an obscure bird: but observe generic characters, and extensively white tail.",
+     "differences": [
+      {
+       "text_layer": "loliite",
+       "scan": "white"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "veiled",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 456,
+   "page": "400",
+   "lines": [
+    [
+     456,
+     10
+    ],
+    [
+     456,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "400",
+     "text_layer": "Adult $ , after fall moult: The full dress is confined to the breeding season; afterward, the colors are much obscured. Cervical collar and black of head and belly veiled by gray ends of the feathers, but visible on raising the plumage.",
+     "text": "Adult ♂, after fall moult: The full dress is confined to the breeding season; afterward, the colors are much obscured. Cervical collar and black of head and belly veiled by gray ends of the feathers, but visible on raising the plumage.",
+     "differences": [
+      {
+       "text_layer": "Adult $ ,",
+       "scan": "Adult ♂,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 456,
+   "page": "400",
+   "lines": [
+    [
+     456,
+     25
+    ],
+    [
+     456,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "400",
+     "text_layer": "Young covered with whitish down.",
+     "text": "Young covered with whitish down.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "whitetail",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 456,
+   "page": "400",
+   "lines": [
+    [
+     456,
+     28
+    ],
+    [
+     456,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 456,
+     "page": "400",
+     "text_layer": "The white tail shows very conspicuously.",
+     "text": "The white tail shows very conspicuously.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n453/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "flight",
+     "song",
+     "look",
+     "len",
+     "ext",
+     "range",
+     "nest",
+     "eggs",
+     "cap265",
+     "g_habits",
+     "fam_food",
+     "flighttail",
+     "female",
+     "veiled",
+     "young",
+     "whitetail"
+    ]
+   }
+  }
+ },
+ "left_out": [
+  {
+   "part": "What it eats",
+   "why": "the account says nothing of food"
+  },
+  {
+   "part": "map",
+   "why": "no map: the book gives the range as a region, in the words shown here; the lands it names beside that are parts, limits and single places of it, and a map tinting only those would show them and not the range. A region is not drawn: only lands a book names are tinted",
+   "item": "range",
+   "words": "interior plains, British America and U. S. and Mexico"
+  }
+ ],
+ "dropped": [],
+ "uses": [
+  "flight",
+  "song",
+  "look",
+  "len",
+  "ext",
+  "range",
+  "nest",
+  "eggs",
+  "cap265",
+  "g_habits",
+  "fam_food",
+  "flighttail",
+  "female",
+  "veiled",
+  "young",
+  "whitetail"
+ ]
+}
