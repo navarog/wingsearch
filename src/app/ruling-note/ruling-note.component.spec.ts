@@ -315,6 +315,45 @@ describe('RulingNoteComponent', () => {
       expect(document.activeElement).toBe(mark())
     })
 
+    // The page behind used to close here: the key was heard only on the note itself, and the
+    // mouse over the mark leaves the focus where it was.
+    it('closes a box that the mouse opened while the focus is elsewhere on the page, and goes no further', () => {
+      show(LINKED)
+      const elsewhere = el.querySelector<HTMLElement>('.elsewhere')
+      elsewhere.focus()
+      pointer('pointerenter', 'mouse')
+      expect(open()).toBe(true)
+      const event = key('Escape', elsewhere)
+
+      expect(open()).toBe(false)
+      expect(heard).not.toHaveBeenCalled()
+      expect(event.defaultPrevented).toBe(true)
+      expect(document.activeElement).toBe(elsewhere)
+    })
+
+    // A press on a button does not give it the focus in every browser.
+    it('closes a box that a press opened without the focus coming to the mark, and goes no further', () => {
+      show(LINKED)
+      mark().click()
+      expect(open()).toBe(true)
+      expect(document.activeElement).not.toBe(mark())
+      const event = key('Escape', document.body)
+
+      expect(open()).toBe(false)
+      expect(heard).not.toHaveBeenCalled()
+      expect(event.defaultPrevented).toBe(true)
+    })
+
+    it('is the page\'s own key again once the box has closed', () => {
+      show(LINKED)
+      pointer('pointerenter', 'mouse')
+      key('Escape', document.body)
+      const event = key('Escape', document.body)
+
+      expect(heard).toHaveBeenCalledTimes(1)
+      expect(event.defaultPrevented).toBe(false)
+    })
+
     it('is left alone while the box is closed', () => {
       show(LINKED)
       const event = key('Escape', mark())
@@ -323,12 +362,23 @@ describe('RulingNoteComponent', () => {
       expect(event.defaultPrevented).toBe(false)
     })
 
+    it('is left alone once the note is gone from the page with its box open', () => {
+      show(LINKED)
+      mark().click()
+      fixture.destroy()
+      const event = key('Escape', document.body)
+
+      expect(heard).toHaveBeenCalledTimes(1)
+      expect(event.defaultPrevented).toBe(false)
+    })
+
     it('leaves every other key alone', () => {
       show(LINKED)
       mark().focus()
-      key('Tab', mark())
+      const event = key('Tab', mark())
 
       expect(heard).toHaveBeenCalledTimes(1)
+      expect(event.defaultPrevented).toBe(false)
       expect(open()).toBe(true)
     })
 

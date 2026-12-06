@@ -289,6 +289,62 @@ for (const place of WALKED) {
   })
 }
 
+for (const place of WALKED) {
+  // The mouse over the mark leaves the focus where it was, so the key is pressed with the focus
+  // outside the note. The page behind used to close on it.
+  test(`${place}: Escape closes a note the mouse opened while the focus is elsewhere, and not the page`, async ({ page, isMobile }) => {
+    test.skip(isMobile, 'a finger does not hover; the next test is for both')
+    const rulings = await PLACES[place](page)
+    const first = rulings.first()
+    const behind = place === 'a bird\'s page' ? `card/${BIRD.id}` : 'rulings'
+    await settled(page)
+    await mark(first).scrollIntoViewIfNeeded()
+
+    await mark(first).hover()
+    await expect(box(first)).toBeVisible()
+    expect(await first.evaluate(ruling => ruling.querySelector('app-ruling-note').contains(document.activeElement)),
+      'the focus is not in the note').toBe(false)
+
+    await page.keyboard.press('Escape')
+    await expect(box(first)).toBeHidden()
+    await expect(first).toBeVisible()
+    await expectPath(page, behind)
+
+    // With the note closed, Escape is the page's own key again.
+    await page.keyboard.press('Escape')
+    await expect(dialog(page)).toHaveCount(0)
+    await expectPath(page, '')
+  })
+
+  // Not every browser gives a pressed button the focus (Safari does not). There is no such
+  // browser here, so the press is made that way: the mark's mousedown is cancelled.
+  test(`${place}: Escape closes a note that a press opened without the focus coming to the mark, and not the page`, async ({ page }) => {
+    const rulings = await PLACES[place](page)
+    const first = rulings.first()
+    const behind = place === 'a bird\'s page' ? `card/${BIRD.id}` : 'rulings'
+    await settled(page)
+    await mark(first).scrollIntoViewIfNeeded()
+    await mark(first).evaluate(button => button.addEventListener('mousedown', event => event.preventDefault()))
+
+    await mark(first).click()
+    await expect(box(first)).toBeVisible()
+    await expect(mark(first)).not.toBeFocused()
+    // The mouse goes away, and the note stays: the press has pinned it.
+    await page.mouse.move(2, 2)
+    await page.waitForTimeout(500)
+    await expect(box(first)).toBeVisible()
+
+    await page.keyboard.press('Escape')
+    await expect(box(first)).toBeHidden()
+    await expect(first).toBeVisible()
+    await expectPath(page, behind)
+
+    await page.keyboard.press('Escape')
+    await expect(dialog(page)).toHaveCount(0)
+    await expectPath(page, '')
+  })
+}
+
 // ---- where the marks lie ----
 
 interface Lie {

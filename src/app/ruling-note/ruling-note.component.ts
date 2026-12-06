@@ -33,7 +33,10 @@ let notes = 0
  * keeps Tab going from the button to the link in the box inside a dialog that holds the focus.
  *
  * Escape closes the box and stops there: the dialog or the page behind would close on the same
- * key. With the box closed the key is not touched.
+ * key. It is heard on the document for as long as the box is open, and not on the note alone,
+ * because the box can be open while the focus is somewhere else: under the mouse, or after a
+ * press in a browser that does not give a pressed button the focus. With the box closed the key
+ * is not touched.
  */
 @Component({
   standalone: false,
@@ -78,6 +81,23 @@ export class RulingNoteComponent implements OnDestroy {
   private readonly follow = () => this.placeSoon()
   private readonly pressElsewhere = (event: Event) => {
     if (!this.host.nativeElement.contains(event.target as Node)) this.hide()
+  }
+  /**
+   * Escape, heard on the document while the box is open and before the page hears it: the dialog
+   * behind listens for the same key on the document's body.
+   */
+  private readonly escape = (event: KeyboardEvent) => {
+    if (event.key !== 'Escape') return
+    event.stopPropagation()
+    event.preventDefault()
+    const inBox = this.box.nativeElement.contains(document.activeElement)
+    this.hide()
+    if (!inBox) return
+    // The focus was on the link, which is gone with the box: it goes back to the mark, and that
+    // is not the keyboard arriving at the mark, which would open the box again.
+    this.returning = true
+    this.mark.nativeElement.focus({ preventScroll: true })
+    this.returning = false
   }
 
   get address(): boolean {
@@ -130,22 +150,6 @@ export class RulingNoteComponent implements OnDestroy {
     if (!this.host.nativeElement.contains(event.relatedTarget as Node | null)) this.hide()
   }
 
-  @HostListener('keydown.escape', ['$event'])
-  onEscape(event: Event) {
-    if (!this.open()) return
-    // The dialog behind listens for the same key further up; the box takes it first.
-    event.stopPropagation()
-    event.preventDefault()
-    const inBox = this.box.nativeElement.contains(document.activeElement)
-    this.hide()
-    if (!inBox) return
-    // The focus was on the link, which is gone with the box: it goes back to the mark, and that
-    // is not the keyboard arriving at the mark, which would open the box again.
-    this.returning = true
-    this.mark.nativeElement.focus({ preventScroll: true })
-    this.returning = false
-  }
-
   sourceFollowed() {
     if (this.counted) {
       this.analytics.sendEvent('Ruling source', { event_category: 'engagement', event_label: this.ruling.id })
@@ -177,6 +181,7 @@ export class RulingNoteComponent implements OnDestroy {
     window.addEventListener('scroll', this.follow, { capture: true, passive: true })
     window.addEventListener('resize', this.follow, { passive: true })
     document.addEventListener('pointerdown', this.pressElsewhere, true)
+    document.addEventListener('keydown', this.escape, true)
   }
 
   private hide() {
@@ -191,6 +196,7 @@ export class RulingNoteComponent implements OnDestroy {
     window.removeEventListener('scroll', this.follow, { capture: true })
     window.removeEventListener('resize', this.follow)
     document.removeEventListener('pointerdown', this.pressElsewhere, true)
+    document.removeEventListener('keydown', this.escape, true)
   }
 
   private placeSoon() {
