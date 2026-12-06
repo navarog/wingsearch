@@ -734,6 +734,11 @@ test('a plate from a book that prints neither name of its card has a line that s
     assert.ok(said, 'scripts/plates/README.md no longer has the paragraph about the names the plates print')
     assert.deepEqual(said.slice(1).map(Number), [lines.length,
         lines.filter(id => everything[id].read.name.some(entry => entry.in !== undefined)).length, new Set(named.map(([id]) => id)).size])
+    // The project notes give the first two of them too.
+    const noted = read('CLAUDE.md').replace(/\s+/g, ' ')
+        .match(/scientific name \((\d+) of the plates from books that have a record\), .*? for (\d+) of them the record quotes that name under `read\.name`/)
+    assert.ok(noted, 'CLAUDE.md no longer has the sentences about the names the plates print')
+    assert.deepEqual(noted.slice(1).map(Number), said.slice(1, 3).map(Number), 'CLAUDE.md')
 
     // And the rule can fail: a line taken out, a quote taken out, a quote from a file that is not in the table, a
     // line for a plate that needs none, and a remark put into the plate's words.
@@ -2235,6 +2240,10 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         Object.values(manifest).filter(credit => credit.scan).length,
     ], 'scripts/plates/README.md')
     assert.equal(licensed.length, under('CC BY 2.0') + under('CC BY-SA 4.0'), 'a licence the paragraph does not count')
+    // Both texts name the one plate whose page says it in another field than its file history.
+    const otherVersions = Object.keys(held).filter(id => held[id].why.includes('"Other versions" field'))
+    const named = readme.match(/in its file history or, for card (\d+), in its "Other versions" field/)
+    assert.deepEqual(named?.slice(1), otherVersions, 'scripts/plates/README.md, the plate whose page says it in "Other versions"')
     // The grounds, counted the same way: the README's table of grounds gives a number for each.
     for (const ground of GROUNDS) {
         const row = readme.match(new RegExp(`\\| \`${ground}\` \\|[^|]*\\| (\\d+) \\|`))
@@ -2261,6 +2270,151 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.ok(read(path).replace(/\s+/g, ' ').includes(share), `${path} does not say "${share}"`)
     const heldNote = notes.match(/Another (\d+) plates have a record and are held back/)
     assert.equal(Number(heldNote?.[1]), Object.keys(held).length, 'CLAUDE.md: the plates that are held back')
+
+    // The other numbers of that section, each counted here as its sentence means it. Which way a card
+    // faces is read as the beak filter reads it: a card with two birds that face left faces left, and a
+    // card that faces neither way is opposite to no plate. The survey read the plates it picked, which
+    // are the plates whose record has its reading. Some of the numbers are written as a word ("six
+    // plates have it"), which is read as its number. A string is the same as the English one in the
+    // languages whose translations (strings.json) bring no text for it.
+    const side = faces => /^L+$/.test(faces) ? 'L' : /^R+$/.test(faces) ? 'R' : null
+    const credits = Object.values(manifest)
+    const readings = Object.values(plates).filter(plate => plate.plateFaces !== undefined)
+    const WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',
+        'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty']
+    const number = typed => /^\d+$/.test(typed) ? Number(typed) : WORDS.indexOf(typed.toLowerCase())
+    const scannedBy = name => credits.filter(credit => credit.scan === name).length
+    const worker = json('ngsw-config.json').dataGroups.find(group => group.name === 'plates').cacheConfig
+    const sameAsEnglish = string => Object.entries(listed.translations).filter(([language, texts]) => language !== 'about' && !texts[string]).length
+    // The plates that are held back for the licence their page states, by the two reasons the held list gives.
+    const heldFor = reason => Object.keys(held).filter(id => reason.test(held[id].why))
+    const unclear = heldFor(/^The page states a licence without saying clearly whom it asks to be named\./)
+    const uncredited = heldFor(/^The page states a licence that asks for credit, and the record does not hold the credit yet:/)
+    const shareAlike = Object.keys(held).filter(id => /^CC-BY-SA-/.test(held[id].licence ?? ''))
+    // A plate under a licence "came in this way" where its record quotes the page's Flickr review for the licence and
+    // its credit names the library under CC BY 2.0.
+    const fromFlickr = Object.keys(plates).filter(id => plates[id].licence && titleOf(plates[id].licence) === 'CC BY 2.0'
+        && plates[id].licence.author === 'Biodiversity Heritage Library' && plates[id].read.licence.some(entry => entry.field === 'Flickr review'))
+    // The plates that are held back until the cut that leaves their painted scene out is brought in, and the painted
+    // scenes that were skipped, by the reason their row begins with.
+    const sceneWaits = heldFor(SCENE_WAITS)
+    const HAS_PLATE = /^The bird has a plate already/
+    const skippedFor = fits => scenes.filter(row => row.state === 'skipped' && fits(row)).length
+    const sentences = [
+        ['where the plates come from', /(\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive \(/,
+            [from(COMMONS), from(ARCHIVE)]],
+        ['how many credits show no work', /artist · work · year \((\d+) of the (\d+) show no work,/,
+            [credits.filter(credit => !credit.work).length, total]],
+        ['how many credits name who the scan comes from', /\(`scan` in `plates\.json`, (\d+) of the (\d+)\)/,
+            [credits.filter(credit => credit.scan).length, total]],
+        ['which way the survey read the plates', /it calls (\d+) of the (\d+) plates it read opposite to the printed card and (\d+) unclear,/, [
+            readings.filter(plate => side(plate.plateFaces) && side(plate.printedFaces) && side(plate.plateFaces) !== side(plate.printedFaces)).length,
+            readings.length,
+            readings.filter(plate => plate.plateFaces === 'U').length,
+        ]],
+        ['how many plates from Wikimedia Commons the survey picked and how many were found later',
+            /(\d+) of the plates from Wikimedia Commons that have a record were picked by the plate survey [^.]*\. The other (\d+) were found later by the bird's name,/,
+            [FIRST_IMPORT.length, foundByName.length]],
+        ['how many versions the file of Pesquet\'s Parrot has', /Pesquet's Parrot's file \(card (\d+)\) has (\w+),/,
+            Object.keys(everything).filter(id => everything[id].bird === 'Pesquet\'s Parrot').flatMap(id => [Number(id), everything[id].pageSays.versions])],
+        ['how many files found by the bird\'s name were cut with one of the cutter\'s numbers set',
+            /for (\w+) of the files found by the bird's name, one of the cutter's own numbers \(`threshold`[^)]*`holeArea`/,
+            [foundByName.filter(id => ['threshold', 'holeArea'].some(setting => setting in (everything[id].cut ?? {}))).length]],
+        ['when the pictures were cut', /\(the pictures of the first (\d+) were cut on 3 December [^;]*; those of the (\d+) files found later were cut on 5 December/,
+            [FIRST_IMPORT.length, foundByName.length]],
+        ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
+        ['why plates are held back', new RegExp('(\\d+) are held back: (\\d+) whose file was changed after the scan was made '
+            + '\\(the page says so, in its file history or, for card (\\d+), in its "Other versions" field\\), '
+            + '(\\d+) whose file carries a copyright notice in its embedded data \\([^)]*\\), '
+            + '(\\d+) whose page states a licence without saying clearly whom it asks to be named \\([^()]*, card (\\d+), [^()]*\\), '
+            + '(\\d+) whose page states a licence that asks for credit while its record does not hold the credit yet \\([^()]*, card (\\d+), [^()]*\\), '
+            + '(\\d+) whose page says that the plate shows another bird than the card\'s \\(the Emu\'s, card 286: .*?\\), '
+            + '(\\d+) whose cut loses a pale bird with the paper, (\\d+) whose bird cannot be taken out of its painted scene whole, '
+            + 'and (\\d+) whose cut with the painted scene left out is not in the pack yet \\([^()]*, card (\\d+)\\)\\.'), [
+            Object.keys(held).length, why(/^The file is not the scan as it was made\./), ...otherVersions.map(Number),
+            why(/^The file's embedded data names .* copyright/),
+            unclear.length, ...unclear.map(Number), uncredited.length, ...uncredited.map(Number),
+            why(/^The plate shows another bird than the card's\./), why(/^The cut loses the bird\./),
+            why(/^The plate is a painted scene, and its bird cannot be taken out of it whole\./), sceneWaits.length, ...sceneWaits.map(Number),
+        ]],
+        ['whose scans the plates under a licence are', /The (\d+) plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2\.0,/,
+            [fromFlickr.length]],
+        ['for how many plates under a licence the records hold no other scan', /They hold none for these (\d+),/, [licensed.length]],
+        ['how many plates are under CC BY-SA', /(\w+) plates? of the pack (?:is|are) under CC BY-SA today: the (\w+) candidates? \(card (\d+)\) (?:is|are) held back/,
+            [under('CC BY-SA 4.0'), shareAlike.length, ...shareAlike.map(Number)]],
+        ['what became of the painted scenes of the books', new RegExp('found (\\d+) such plates, .*? '
+            + '(\\d+) are in the pack with the scene left out \\(`in`, with the batch\\), '
+            + '(\\d+) were cut with the scene left out and are not in the pack yet \\(`waits`[^()]*\\), '
+            + '(\\d+) were not cut because the bird has a plate already, '
+            + '(\\d+) because of what was known of the plate before any cutting \\([^()]*\\), '
+            + 'and (\\d+) were cut and are `skipped` because the bird cannot be taken out of its painted scene whole,'), [
+            scenes.length, scenesIn.length, scenesWaiting.length, skippedFor(row => HAS_PLATE.test(row.why)),
+            skippedFor(row => !HAS_PLATE.test(row.why) && !NOT_WHOLE.test(row.why)), skippedFor(row => NOT_WHOLE.test(row.why)),
+        ]],
+        ['on how many plates the French national library has which name',
+            /"Gallica Digital Library" on (\w+) plates and "Bibliothèque nationale de France" on a third\./, [scannedBy('Gallica Digital Library')]],
+        ['how many plates say that the source notes a copyright', /the (\w+) plates of Cassin's \*Illustrations\*, whose record at the Internet Archive/,
+            [credits.filter(credit => credit.rights === 'notice' && credit.work.startsWith('Illustrations of the Birds')).length]],
+        ['how many plates say that the source states no rights, or when their painter died',
+            /(\w+) plates? of the pack ha(?:s|ve) the first or the third today:/,
+            [credits.filter(credit => credit.rights === 'none' || credit.ground !== 'artist' && credit.last && credit.died).length]],
+        ['how many records name a painter who died less than 100 years ago',
+            /no record of the pack says nothing about rights at all, the (\w+) records? with such a painter (?:is|are) held back,/,
+            [Object.values(everything).filter(plate => plate.evidence?.painter).length]],
+        ['how many plates have the fifth ground', /not "c\."; (\w+) plates have it\./, [credits.filter(credit => credit.ground === 'printed-by-1849').length]],
+        ['how many of those are from Spix\'s book', /\(For the (\w+) from Spix's \*Avium species novae\*/,
+            [credits.filter(credit => credit.ground === 'printed-by-1849' && credit.work === 'Avium species novae').length]],
+        ['how many dropped birds have a record after all', /(\w+) of the birds the review left out have a record after all,/,
+            [Object.keys(decisions.again).filter(id => id !== 'about').length]],
+        ['how the service worker keeps the plates', /\(up to (\d+) entries, (\d+) days\) and served from that cache when the network has not answered within (\d+) s\./,
+            [worker.maxSize, parseInt(worker.maxAge), parseInt(worker.timeout)]],
+        ['how large the credits file is', /`assets\/data\/plates\.json` \((\d+) kB, \d+ kB gzipped\) is not in the bundle\./,
+            [Math.round(readFileSync(join(root, 'src/assets/data/plates.json')).length / 1000)]],
+        ['in how many languages "via" is the English word', /\("Scan" in German and Dutch, "via" in (\w+) languages\)/, [sameAsEnglish('{institution}, via {source}')]],
+    ]
+    for (const [what, sentence, counted] of sentences) {
+        const typed = notes.match(sentence)
+        assert.ok(typed, `CLAUDE.md no longer has the sentence that says ${what}`)
+        assert.deepEqual(typed.slice(1).map(number), counted, `CLAUDE.md, ${what}`)
+    }
+    // "No record of the pack says nothing about rights at all", and a record with such a painter "is held back".
+    assert.deepEqual(Object.keys(plates).filter(id => plates[id].pageSays?.rights === 'none' || plates[id].evidence?.painter), [])
+    // "The 35 plates that came in this way": they are every plate of the pack whose credit names a licence.
+    assert.equal(fromFlickr.length, licensed.length)
+    // "The plates from Wikimedia Commons that have a record": the survey's and those found later are all of them.
+    assert.equal(FIRST_IMPORT.length + foundByName.length, Object.values(everything).filter(plate => plate.source.name === COMMONS).length)
+    // "On a third": the library's other name is on one plate.
+    assert.equal(scannedBy('Bibliothèque nationale de France'), 1)
+    // "The six plates of Cassin's Illustrations": no plate of another book says that the source notes a copyright.
+    assert.deepEqual(credits.filter(credit => credit.rights === 'notice' && !credit.work.startsWith('Illustrations of the Birds')), [])
+    // "180 days" and "within 4 s": the worker's settings are written in days and in seconds.
+    assert.match(`${worker.maxAge} ${worker.timeout}`, /^\d+d \d+s$/)
+    // "Scan" in German and Dutch: the two languages whose translations bring no word for it.
+    assert.deepEqual(Object.keys(listed.translations).filter(language => language !== 'about' && !listed.translations[language].Scan), ['de', 'nl'])
+    // "All of them files of Wikimedia Commons": the credits that show no work.
+    assert.deepEqual(Object.keys(manifest).filter(id => !manifest[id].work && plates[id].source.name !== COMMONS), [])
+    // "The Black Vulture's, card 32, under CC BY-SA 4.0": each plate that is held back for its licence is named with
+    // its bird and with the licence its line of the held list states, and no other line of that list states one.
+    const spoken = licence => licence.replace(/^CC-/, 'CC ').replace(/-(?=\d)/, ' ')
+    for (const id of [...unclear, ...uncredited])
+        assert.ok(notes.includes(`(the ${held[id].bird}'s, card ${id}, under ${spoken(held[id].licence)}`), `CLAUDE.md, the licence of the plate of card ${id}`)
+    assert.deepEqual(Object.keys(held).filter(id => held[id].licence), [...unclear, ...uncredited].sort((a, b) => a - b))
+})
+
+// The README and the project notes say what the Emu's page says of its plate, and say it in the page's
+// own words: the two passages that the Emu's line of decisions.json quotes. The first of them is that
+// line's `words`, which scripts/plates/check-fetched.py finds on the fetched page.
+test('what the README and the project notes say of the Emu\'s page is what its line of the held list quotes', () => {
+    const emu = held['286']
+    assert.equal(emu?.bird, 'Emu', 'the Emu\'s plate is no longer held back: the two texts say it is, and why')
+    const quoted = [...emu.why.matchAll(/"([^"]+)"/g)].map(passage => passage[1])
+    assert.equal(quoted.length, 2)
+    assert.equal(quoted[0], emu.words)
+    for (const path of ['scripts/plates/README.md', 'CLAUDE.md']) {
+        const said = read(path).replace(/\s+/g, ' ').match(/card 286: its page says the plate is "([^"]+)", and that "([^"]+)"\)/)
+        assert.ok(said, `${path} no longer says what the Emu's page says of its plate`)
+        assert.deepEqual(said.slice(1), quoted, path)
+    }
 })
 
 // The offline cache. Listing the plates in the service worker's asset group would put a hash line

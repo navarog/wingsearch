@@ -232,6 +232,60 @@ The headings must come in order,
 a ruling's link must draw the next card anew,
 and for a visitor who has not chosen the historical plates the page of a bird that has a plate must show none and ask for none.
 
+[fan-art-section.spec.ts](fan-art-section.spec.ts) is about the "Fan art" part of that page.
+The players' pictures in it are made up:
+the pack has none,
+so the test answers the request for the players' file with records of its own and the requests for their pictures with a flat colour it makes when it runs.
+Four birds are opened,
+one with Robbie's drawing,
+one with a card in the Fan Art Pack,
+one with a made-up picture from a player and one with nothing,
+each with the silhouettes,
+with Robbie's birds and with the historical plates chosen as "Bird display":
+the part must hold the same pictures,
+credits,
+headings and link each time,
+and the card at the top must follow the choice.
+The same must hold when the choice is changed in the select during the visit.
+A bird with Robbie's drawing and a player's picture must show both, Robbie's first, each in a place of its file's shape.
+A hummingbird's page must have the part and a bonus card's dialog must not.
+A player's name that is written as markup must be shown as the letters it is.
+A made-up picture that is shown by its artist's permission must be credited with the name and the sentence that says so, and with no name of a licence and no link to one.
+The link's address is read letter for letter for a name with an apostrophe and for names with a letter outside the plain Latin ones,
+and must be the same in German,
+from a filtered list and with the plates chosen.
+Every link of the part is pressed with the stand-in for the analytics tag listening (the press is kept from opening anything), and the tag must hear of nothing.
+On a first visit,
+with the cookie question unanswered,
+at 1280x800,
+1000x800 and 390x844,
+every link of the part must take a press at the middle of each of its lines,
+and the link to the form must be 44px tall.
+At 320, 390, 768, 1280 and 1920px nothing of the part may lie on anything else of the page or reach out of the sheet, and the page's parts must stand in their order.
+The Acorn Woodpecker's page goes on with the part about the bird itself, which must come after the fan art, and after the plate where one is shown.
+With the pictures held back until the page is shown, nothing may move when they arrive: no layout shift, every element where it was, and the card's place is written into the report.
+That test opens the American Avocet, whose page ends with the fan art: the part about the bird itself puts a picture of its own in late, which [bird-side.spec.ts](bird-side.spec.ts) holds.
+The page must not be shown before the players' file has answered;
+with a file that never answers it must be shown after its three seconds,
+and when the file then comes nothing outside the part may move.
+With such a file the first card opened from the list must be held for those three seconds and the three cards opened after it for less than half of them,
+by the page's own clock,
+with one request for the file in the whole visit;
+when the file then comes,
+the page that is open must say what it brought.
+After a file that could not be fetched,
+a page that goes on to another card by a ruling's link must ask for the file again and say what it holds on that card,
+and on the first card again after Back,
+with the part still the one the page was made with.
+A picture that does not arrive must leave its place and its credit standing and no broken picture.
+A picture of the part must be `loading="lazy"`,
+with its file's size written on it,
+and asked for once,
+also after the page was scrolled away from it and back;
+when the browser asks for it is not held (Chromium asks before any scrolling),
+and how far below the first screen its place begins is written into the report.
+And the page a card's address is served with, with scripts switched off, must show the part as text with the same link.
+
 [card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) is the one spec that runs in a browser with its scrollbars drawn:
 Playwright starts Chromium with `--hide-scrollbars`,
 and this file starts it without (`launchOptions` at the top of the file, which gives it a browser of its own).
@@ -595,6 +649,65 @@ its source and the link to its scan,
 and no row for a plate that is held back,
 `ngsw.json` lists no plate,
 and no test makes a request to a host of Wikimedia or of the Internet Archive.
+
+With the cookie question unanswered,
+one test walks everything the pack adds or moves,
+at 1280×800,
+900×800 and 390×844:
+the "Bird display" field with Reset beside it,
+the Fan Art toggle while the site has that filter (`FAN_ART_FILTER`; hidden, the walk requires that it is not in the panel),
+the three options,
+a pack's note with Close and "Plate credits",
+the list of credits with the links to the scans' pages in its first two rows,
+its first link to a licence's text and Close,
+the cards of the list's first page that show a plate and the printed-direction marker on each,
+the page's plate,
+the link to the scan's page and "Plate credits" under it,
+the link to the licence's text under the plate of the first of those cards whose scan is under a licence that asks for credit,
+and the question's own two buttons,
+under the open panel and again at the end.
+For each part it asks the browser what a press would land on,
+at the part's middle,
+4px inside its left end,
+its right end and its upper edge and 8px inside its lower edge,
+where the part stands and again scrolled to the lower edge of the window,
+and then presses the part at its middle,
+with the mouse or,
+on the phone,
+with a finger.
+The edges are asked about because two things that overlap by a part can each still own their middle:
+the question laid over a strip along the top of the first row of cards takes the presses there and none at a card's middle.
+8px and not 4px at the lower edge,
+because a button of Material's takes presses 6px above and below its own box:
+at the two wide sizes Reset stands right under the "Bird display" field,
+and the lowest 6px of the field's empty hint line are Reset's by that.
+A link in running text is asked about across each of its lines only.
+What the five points do not see is an overlap at a corner, which reaches the middle of no edge, and a strip along an edge that ends before the point there.
+The page itself says where each press landed, by a listener that hears a click before anything else does.
+A press on a link to a scan's page,
+on a link to a licence's text or on one of the question's buttons is stopped once it has been heard,
+because a link would open another site and a button would answer the question;
+every other press goes on to do what it does,
+and the test checks that it did.
+At the end no cookie is written, no second tab is open and the question is still there.
+The two wide sizes run in the desktop project and the phone's size in the phone project.
+The dialogs and the select's list are drawn in the browser's top layer,
+which the question is not in,
+so nothing done to the question's place in the page can lay it over them;
+there the walk guards against whatever is put into that layer after them.
+After a press with the mouse the test moves the mouse away:
+left on Reset it keeps Reset's tooltip up,
+and with Reset at the lower edge of the window that tooltip has no room under it,
+is drawn above it,
+over the "Bird display" field,
+and takes a press at the field's middle (known, and not mended).
+A tap brings a tooltip up as well,
+for a tenth of a second:
+the browser sends a mouse's events after a tap,
+and the tests' phone has a desktop's user agent,
+by which Material shows a tooltip to a mouse (with a phone's user agent a tap brings none).
+After either kind of press the walk goes on when no tooltip is left.
+With `E2E_PICTURES=<folder>` the walk leaves a picture of each of its states in that folder.
 
 [plates-licence.spec.ts](plates-licence.spec.ts) is about a plate whose scan is under a licence that asks for credit.
 With the plates chosen,

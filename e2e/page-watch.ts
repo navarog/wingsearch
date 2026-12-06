@@ -40,7 +40,10 @@ export const watchThePage = () => {
         after: performance.now() - pageSince,
         shown: Array.from(page.querySelectorAll('.sheet > *, app-card-page-bar .back'))
           .some(el => el.checkVisibility({ visibilityProperty: true })),
-        pictures: Array.from(page.querySelectorAll<HTMLImageElement>('.sheet img')).filter(picture => !picture.complete).length,
+        // Not the pictures of the "Fan art" part: they are asked for when a reader comes near them,
+        // and their places are held, so the page does not wait for them.
+        pictures: Array.from(page.querySelectorAll<HTMLImageElement>('.sheet img'))
+          .filter(picture => !picture.complete && !picture.closest('app-fan-art .piece')).length,
         fonts: document.fonts.status === 'loading',
         faces: Array.from(document.fonts).filter(face => face.status === 'loaded').length,
       })
