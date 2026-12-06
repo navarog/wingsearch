@@ -1045,6 +1045,46 @@ describe('DailyPageComponent', () => {
       expect(games).toEqual([['start', 8], ['finish', 8]])
     })
 
+    // A start that was sent is not left without its finish: the game is the one that was begun.
+    it('is told the end of a game whose results were cleared half-way, when it is played to its end on the same page', () => {
+      open({ accepted: false })
+      guess(wrong(1)[0])
+      expect(games).toEqual([['start', 8]])
+      page.clearStats()
+      fixture.detectChanges()
+      guess(wrong(2)[1])
+      expect(games).withContext('the first guess of the game played again is no second start').toEqual([['start', 8]])
+      guess(answer())
+      expect(page.game().result).toBe('won')
+      expect(games).toEqual([['start', 8], ['finish', 8]])
+      // And nothing more however often it is cleared and played again.
+      page.clearStats()
+      fixture.detectChanges()
+      guess(wrong(1)[0])
+      page.giveUp()
+      expect(games).toEqual([['start', 8], ['finish', 8]])
+    })
+
+    it('is told of a game that is first played after the results were cleared, before any guess of the day', () => {
+      open({ accepted: false })
+      page.clearStats()
+      fixture.detectChanges()
+      guess(wrong(1)[0], answer())
+      expect(games).toEqual([['start', 8], ['finish', 8]])
+    })
+
+    // Nothing is kept for the count, so a page that is loaded again knows a game only by its record,
+    // and the record is what "Clear my results" removes: the game played after that is a game.
+    it('is told a second start where the results were cleared and the page was loaded again: nothing is kept that could say', () => {
+      open({ accepted: false })
+      guess(wrong(1)[0])
+      page.clearStats()
+      fixture.destroy()
+      open({ accepted: false })
+      guess(wrong(1)[0], answer())
+      expect(games).toEqual([['start', 8], ['start', 8], ['finish', 8]])
+    })
+
     it('is told of the next day\'s game by its own number when the day turns while the page is open', () => {
       open({ accepted: false, hour: 23, minute: 59 })
       guess(answer())
@@ -1062,8 +1102,7 @@ describe('DailyPageComponent', () => {
       const kept = 'Your results and streak are kept in this browser, whatever you answered about cookies.'
       const analytics = 'If you accepted cookies, Google Analytics counts that you opened the day\'s puzzle, the number of each guess, '
         + 'and whether you solved it, gave up or shared it. It is never sent a bird\'s name or anything you typed.'
-      const all = 'Every game is counted without cookies when it starts and when it ends, with the puzzle\'s number and nothing '
-        + 'of your guesses.'
+      const all = 'Every game is counted without cookies at its start and its end, with the puzzle\'s number alone.'
       const said = (sheet: string) =>
         [...element.querySelectorAll(`${sheet} .kept, ${sheet} .counted`)].map(line => line.textContent.trim())
 

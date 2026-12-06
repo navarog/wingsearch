@@ -183,7 +183,7 @@ The rows from `Guess today's bird` to `Start guessing` are the page of Birdle, t
 
 Until a row is translated the site shows the English sentence, so the page works in every language from the start.
 
-One more row of Birdle's stands further down the sheet, after the rows about counting without cookies: `Every game is counted without cookies when it starts and when it ends, with the puzzle's number and nothing of your guesses.` It stands in the how-to-play and results sheets, before the sentence about Google Analytics, once the site counts Birdle's games.
+One more row of Birdle's stands further down the sheet, after the rows about counting without cookies: `Every game is counted without cookies at its start and its end, with the puzzle's number alone.` It stands in the how-to-play and results sheets, before the sentence about Google Analytics, once the site counts Birdle's games.
 
 The three rows about counting without cookies (`May Google Analytics count your visit too?` and the two sentences after it in the table above) say exactly what the site sends, so please keep each fact as it is: every visit, no cookies, the site the visitor came from, the country, and in the second sentence the kind of page and the games of the puzzle, whose name the site puts where the sentence says `{name}`. They say nothing of who can see the counts, and a translation should not either.
 

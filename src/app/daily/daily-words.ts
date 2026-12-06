@@ -108,8 +108,9 @@ export const WORDS = {
     + 'and whether you solved it, gave up or shared it. It is never sent a bird\'s name or anything you typed.',
   // What the count without cookies is told of a game, for every visitor: the two requests of
   // CountService.birdle. Shown only while the site has a views address (see count.service.ts).
-  countedAll: 'Every game is counted without cookies when it starts and when it ends, with the puzzle\'s number and nothing '
-    + 'of your guesses.',
+  // Two lines of the how-to-play sheet on a phone 390px wide, which then still shows all it says
+  // on a screen 844px tall: a longer sentence is a third line, and the sheet's last line is cut.
+  countedAll: 'Every game is counted without cookies at its start and its end, with the puzzle\'s number alone.',
   notKept: 'This browser does not let the page keep anything, so your results and streak last only until the page is closed.',
   clear: 'Clear my results',
   clearSure: 'Clear every result and the streak?',

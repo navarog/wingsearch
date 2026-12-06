@@ -207,8 +207,10 @@ export class DailyPageComponent {
   readonly said = signal('')
   readonly shareNote = signal('')
   readonly shareFallback = signal('')
-  /** The puzzle whose results the visitor cleared on this page: nothing more is sent for it. */
+  /** The puzzle whose results the visitor cleared on this page: Analytics is sent nothing more for it. */
   private uncounted: number | null = null
+  /** What the count without cookies was told while this page was open, as `start 12`. */
+  private readonly toldGames = new Set<string>()
   /** The card that is open over the puzzle, if one is. */
   private card: OpenCard | null = null
   /** The page has been taken down: the address is no longer the puzzle's. */
@@ -434,12 +436,17 @@ export class DailyPageComponent {
   }
 
   /**
-   * Tells the count without cookies that this puzzle's game began or ended. Not for a puzzle whose
-   * results the visitor cleared on this page: a game played again here is the same game.
+   * Tells the count without cookies that this puzzle's game began or ended: each once for a puzzle
+   * while this page is open. So a game played again here after the results were cleared is the
+   * same game, and one that was cleared half-way has its end counted when it is played to it:
+   * a start that was sent is not left without its finish.
    */
   private countGame(what: 'start' | 'finish') {
-    if (this.number() !== this.uncounted)
-      this.cookieless.birdle(what, this.number())
+    const game = `${what} ${this.number()}`
+    if (this.toldGames.has(game))
+      return
+    this.toldGames.add(game)
+    this.cookieless.birdle(what, this.number())
   }
 
   /** Whether this puzzle's game is one Analytics is told about: its first guess was counted. */
@@ -655,9 +662,10 @@ export class DailyPageComponent {
   }
 
   /**
-   * Removes everything the browser kept for the puzzle, today's game with it. What was sent for
-   * today's puzzle is forgotten too, so for as long as the page stays open nothing more is sent
-   * for it: a game played again on the same page is not counted a second time.
+   * Removes everything the browser kept for the puzzle, today's game with it. What Analytics was
+   * sent for today's puzzle is forgotten too, so for as long as the page stays open it is sent
+   * nothing more for it: a game played again on the same page is not counted a second time. The
+   * count without cookies keeps its own "once" for the page (`toldGames`).
    */
   clearStats() {
     this.uncounted = this.number()
