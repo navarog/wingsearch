@@ -93,12 +93,15 @@ test('Photographer pays 6 points for 6+ birds, as its printed cards and the publ
 // that is the value now", and the second, on 10 January 2023, "It was unintentional, so you
 // could play with either, but we're officially saying the most recent card is the real card."
 // Both exchanges are in the kept comments. No printed card of the Asia expansion was read for
-// this card. So the row stays at 7, and ruling 20230110 under the card names the 6 of the Asia
-// printing. Lithuanian says 6 (TRANSLATION_EXCEPTIONS below).
-test('Anatomist keeps the points of the base game\'s card, and its ruling says what the Asia printing pays', () => {
+// this card. So the row stays at 7, and the row's note and ruling 20230110 under the card name
+// the 6 of the Asia printing. The note is the English one: a language that has a note of its
+// own for the card (German, Lithuanian, Polish, Portuguese, Ukrainian) shows that note, and the
+// ruling in English under it. Lithuanian says 6 (TRANSLATION_EXCEPTIONS below).
+test('Anatomist keeps the points of the base game\'s card, and says what the Asia printing pays', () => {
   const card = byId[1000]
   assert.equal(card?.['Bonus card'], 'Anatomist')
   assert.equal(card.VP, '2 to 3 birds: 3[point]; 4+ birds: 7[point]')
+  assert.match(card.Note, /The Asia expansion's printing of this card gives 6 points for 4\+ birds\./)
 
   const ruling = card.rulings.find(r => r.id === '20230110')
   assert.ok(ruling, 'ruling 20230110 is no longer under Anatomist')
