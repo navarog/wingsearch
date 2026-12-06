@@ -4371,7 +4371,14 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   and the link,
   and no player's picture.
   A player's picture would be one more line of `ngsw.json` each, as files of the `assets` group.
-  `test/offline-pictures.test.mjs` pins that the folder has no picture yet (`NO_PICTURE_YET`); the pin fails with the first picture, which is the day to decide how the worker keeps them.
+  `test/offline-pictures.test.mjs` takes the folder without a picture and with pictures (`MAY_BE_EMPTY`),
+  so that a player's first picture can be taken in by one commit,
+  and a take-down of the last by one too.
+  Without a picture the folder has to be there and the build has to copy a picture that is put into it;
+  with pictures it is a folder of bird pictures like the others;
+  either way no group the worker fetches by itself may reach it.
+  The repository is in one of the two states at a time, so the test's last part tries its rule on both.
+  Nothing fails as the pack grows: whether many such pictures stay files of the `assets` group or become a data group, as the plates are, is still to be decided.
 
 ### Asset packs (hidden feature)
 
