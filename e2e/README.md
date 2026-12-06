@@ -594,10 +594,12 @@ the "Bird display" field with Reset beside it,
 the Fan Art toggle while the site has that filter (`FAN_ART_FILTER`; hidden, the walk requires that it is not in the panel),
 the three options,
 a pack's note with Close and "Plate credits",
-the list of credits with its first two links and Close,
+the list of credits with the links to the scans' pages in its first two rows,
+its first link to a licence's text and Close,
 the cards of the list's first page that show a plate and the printed-direction marker on each,
 the page's plate,
 the link to the scan's page and "Plate credits" under it,
+the link to the licence's text under the plate of the first of those cards whose scan is under a licence that asks for credit,
 and the question's own two buttons,
 under the open panel and again at the end.
 For each part it asks the browser what a press would land on,
@@ -618,8 +620,9 @@ and the lowest 6px of the field's empty hint line are Reset's by that.
 A link in running text is asked about across each of its lines only.
 What the five points do not see is an overlap at a corner, which reaches the middle of no edge, and a strip along an edge that ends before the point there.
 The page itself says where each press landed, by a listener that hears a click before anything else does.
-A press on a link to a scan's page or on one of the question's buttons is stopped once it has been heard,
-because the first would open another site and the second would answer the question;
+A press on a link to a scan's page,
+on a link to a licence's text or on one of the question's buttons is stopped once it has been heard,
+because a link would open another site and a button would answer the question;
 every other press goes on to do what it does,
 and the test checks that it did.
 At the end no cookie is written, no second tab is open and the question is still there.

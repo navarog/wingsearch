@@ -1236,18 +1236,21 @@ test('before the cookie question is answered, the choice lasts for the visit onl
 // visitor goes through everything the pack adds or moves: the "Bird display" field with Reset beside
 // it (and the Fan Art toggle, while the site has that filter: src/app/store/fan-art-filter.ts), the
 // three options, the pack's note, the list of credits, the cards that show a plate with the printed
-// beak direction on them, the page's plate with its credit, and the question's own two buttons,
-// under the open panel and again at the end. For each it asks the browser what a press would land
-// on, at the part's middle and just inside each of its four edges (two things that overlap by a
-// part can each still own their middle: a question that stood too low would lie over a strip along
-// the upper edge of the first row of cards), as the part stands and again scrolled to the lower
-// edge of the window, which is where scrolling down to it, or tabbing to it, leaves it. Then it
-// presses the part there for real, at its middle, with the mouse or with a finger.
+// beak direction on them, the page's plate with its credit (the link to the scan's page and, where
+// the scan is under a licence that asks for credit, the link to the licence's text, each in the
+// list of credits too), and the question's own two buttons, under the open panel and again at the
+// end. For each it asks the browser what a press would land on, at the part's middle and just
+// inside each of its four edges (two things that overlap by a part can each still own their
+// middle: a question that stood too low would lie over a strip along the upper edge of the first
+// row of cards), as the part stands and again scrolled to the lower edge of the window, which is
+// where scrolling down to it, or tabbing to it, leaves it. Then it presses the part there for
+// real, at its middle, with the mouse or with a finger.
 //
 // The page says where each press landed, by a listener that hears a click before anything else
-// does. Three kinds of press would end the walk, so that listener stops them once it has heard
-// them: a link to a scan's page would open another site in a new tab, and either button of the
-// question would answer it. Every other press goes on to do what it does, and the walk checks that.
+// does. Some presses would end the walk, so that listener stops them once it has heard them: a
+// link to a scan's page or to a licence's text would open another site in a new tab, and either
+// button of the question would answer it. Every other press goes on to do what it does, and the
+// walk checks that.
 interface Walk {
   describe: (el: Element | null) => string
   /** The part the next press is meant for, and whether the press is stopped once it has been heard. */
@@ -1398,6 +1401,10 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await expect(tiles(page)).toHaveCount(18)
   const question = page.getByRole('region', { name: 'May we count your visit?' })
   await expect(question).toBeVisible()
+  // The plates whose scan is under a licence that asks for credit, by the build's own file of
+  // credits (the test asks for it, not the page): their credits have a second link.
+  const credits: Record<string, { licence?: unknown }> = (await (await page.request.get('assets/data/plates.json')).json()).plates
+  const underLicence = Object.keys(credits).filter(id => credits[id].licence)
 
   // The field, in the open panel, with what stands beside it. It counts as its whole form field:
   // a press on its label is a press on the field. Reset empties the search text, and the field
@@ -1446,8 +1453,10 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
     }
   }
 
-  // The note of the plates, and the list of credits it leads to: the links of its first two
-  // rows, which a press must find and must not follow, and Close.
+  // The note of the plates, and the list of credits it leads to: the links to the scans' pages
+  // in its first two rows, which a press must find and must not follow, and Close. A row whose
+  // scan is under a licence has a link to the licence's text as well: the list has one for
+  // every such credit, and the first of them is pressed the same way.
   await expect(note).toContainText(PLATES_ABOUT)
   await reach(note.getByRole('button', { name: 'Close' }), 'the note of the plates: Close')
   await picture('note')
@@ -1456,8 +1465,11 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await expect(list.locator('li').nth(1)).toBeVisible()
   await picture('credits')
   for (const row of [0, 1]) {
-    await press(list.locator('li').nth(row).getByRole('link'), `the list of credits: the link of row ${row + 1}`, true)
+    await press(list.locator('li').nth(row).locator('.source').getByRole('link'), `the list of credits: the link of row ${row + 1}`, true)
   }
+  const licences = list.locator('li .licence').getByRole('link')
+  await expect(licences, 'links to a licence\'s text in the list of credits').toHaveCount(underLicence.length)
+  if (underLicence.length) await press(licences.first(), 'the list of credits: the first link to a licence\'s text', true)
   await press(list.getByRole('button', { name: 'Close' }), 'the list of credits: Close')
   await expect(list).toHaveCount(0)
   await press(note.getByRole('button', { name: 'Close' }), 'the note of the plates: Close')
@@ -1476,8 +1488,12 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await expect(platesInGrid(page).first()).toBeVisible()
   await page.evaluate(() => document.fonts.ready)
   const withPlate = tiles(page).locator('mat-card').filter({ has: page.locator('.content-wrapper[style*="birds-plates/"]') })
-  const cards = await Promise.all((await withPlate.all())
-    .map(async card => ({ card, marker: card.locator('.beak.printed'), name: await card.getAttribute('aria-label') })))
+  const cards = await Promise.all((await withPlate.all()).map(async card => ({
+    card,
+    marker: card.locator('.beak.printed'),
+    name: await card.getAttribute('aria-label'),
+    id: /birds-plates\/(\d+)\.webp/.exec(await card.locator('.content-wrapper[style*="birds-plates/"]').getAttribute('style'))[1],
+  })))
   expect(cards.length, 'cards of the first 18 that show a plate').toBeGreaterThan(3)
   await picture('cards')
   for (const { card, marker, name } of cards) {
@@ -1503,7 +1519,7 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await opened(cards[0].name)
   await press(pagePlate(sheet).locator('.frame'), 'the page: the plate')
   await expect(page.getByRole('dialog')).toHaveCount(1)
-  await press(credit(sheet).getByRole('link'), 'the page: the link to the scan\'s page', true)
+  await press(credit(sheet).locator('.source').getByRole('link'), 'the page: the link to the scan\'s page', true)
   await picture('page')
   await press(credit(sheet).getByRole('button', { name: CREDITS_NAME }), 'the page: "Plate credits"')
   await expect(list.locator('li').nth(1)).toBeVisible()
@@ -1514,9 +1530,19 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await expect(page.locator('app-consent button')).toHaveCount(2)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
-  const last = cards[cards.length - 1]
-  await press(last.card, `the card of the ${last.name}`)
-  await opened(last.name)
+  // A second page, opened by a press on the card itself: the first of these cards whose scan is
+  // under a licence, where one is, and the last card otherwise. Under such a plate the credit has
+  // the link to the licence's text.
+  const second = cards.find(({ id }) => underLicence.includes(id)) ?? cards[cards.length - 1]
+  await press(second.card, `the card of the ${second.name}`)
+  await opened(second.name)
+  const licence = credit(sheet).locator('.licence').getByRole('link')
+  const licensed = underLicence.includes(second.id)
+  await expect(licence, `links to a licence's text under the plate of the ${second.name}`).toHaveCount(licensed ? 1 : 0)
+  if (licensed) {
+    await press(licence, 'the page: the link to the licence\'s text', true)
+    await picture('licence')
+  }
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
