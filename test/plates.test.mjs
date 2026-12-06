@@ -6,7 +6,8 @@
 //   scripts/plates/records.json               the record of each plate: its credit (artist, work, date), the
 //                                             source and its page, the scan's page, the two files it was fetched
 //                                             as, the ground on which it is in the public domain, what that rests
-//                                             on, where each thing the site shows was read, and the picture's hash
+//                                             on, the licence that asks for credit where the scan's page states
+//                                             one, where each thing the site shows was read, and the picture's hash
 //   scripts/plates/fetched.tsv                every file that was fetched: address, time, size and SHA-256
 //   scripts/plates/decisions.json             "held": the plates that have a record and are held back, each with
 //                                             the reason; and the hand review of the plates that came from the
@@ -15,9 +16,10 @@
 //   src/assets/data/extra-assets.json         the index the cards read to decide whether to ask for a picture
 //
 // scripts/plates/import-plates.py is the rule: it reads the records, the held list and the pictures and
-// refuses a plate whose record lacks what its ground needs. The tests further down run it, on the committed
-// record, on records changed so that each rule in turn is broken, on a plate that is held back and brought
-// back, and on two made-up plates from a book at the Internet Archive.
+// refuses a plate whose record lacks what its ground or its licence needs. The tests further down run it, on
+// the committed record, on records changed so that each rule in turn is broken, on a plate that is held back
+// and brought back, on two made-up plates from a book at the Internet Archive and on a made-up plate that
+// rests on a licence alone.
 //
 // The fetched files themselves are not in the repository. scripts/plates/check-fetched.py holds the table
 // and every quoted word to them; with PLATES_FETCHED=<folder> set to where they are kept, this test runs it,
@@ -33,6 +35,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_FACTS_RECORD, MADE_UP_ID, MADE_UP_RECORD, flatPicture } from '../e2e/made-up-plate.mjs'
+import { LICENSED_CREDIT, LICENSED_ID, LICENSED_RECORD } from '../e2e/made-up-licensed-plate.mjs'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const json = path => JSON.parse(readFileSync(join(root, path), 'utf8'))
@@ -84,11 +87,44 @@ test('every picture is the file its record describes, cut to the card', () => {
 // What the site shows of a record. The import writes it; a credit changed by hand, or a record
 // changed without running the import, fails here (and so does the import's own --check, below).
 // "scan" is the institution that made the scan, or the citation it asks for.
+// "licence" is the licence that asks for credit, where the scan's page states one: its name and
+// version, the address of its text, whom it asks to be named, and "sameLicence" for a licence
+// that asks that a changed picture is offered under the same licence.
 const scanOf = plate => plate.scan.cite ?? plate.scan.by
 const COMMONS = 'Wikimedia Commons'
 const ARCHIVE = 'Internet Archive'
 // Beside a ground that rests on a year, a painter who is known to have died less than 100 years ago.
 const painterOf = plate => plate.ground === 'artist' ? undefined : plate.evidence.painter
+// The licences the site owner allowed, by version, with the address of each one's text. NC and ND
+// are not among them and never will be; another version is listed once its text has been read.
+// "states" is how a page's words name each. What stands after the version is part of the licence:
+// a port (cc-by-2.0-de, "Attribution 2.0 Germany") is the licence as one country's law has it,
+// which is another text, and "Generic", "Unported" and "International" name the text that is none.
+// A port's code can also stand after a space in small letters, which is how Wikimedia Commons writes
+// a port's short name ("CC BY-SA 3.0 de"), or in brackets ("CC BY 2.0 (DE)"); two small letters are
+// a code where the statement ends with them or "license", "licence" or "deed" follows.
+const NO_PORT = String.raw`(?![\w,-])(?!\s+(?!Generic\b|Unported\b|International\b)[A-Z])`
+    + String.raw`(?!\s*\((?!(?:Generic|Unported|International)\))[A-Za-z][\w-]*\))`
+    + String.raw`(?!\s+[a-z]{2}(?![\w-])\s*(?:$|[|,;.)\]"]|licen[cs]e\b|deed\b))`
+const LICENCES = {
+    'CC BY 2.0': {
+        url: 'https://creativecommons.org/licenses/by/2.0/',
+        states: new RegExp(String.raw`(?:[Aa]ttribution 2\.0|[Cc][Cc]-[Bb][Yy]-2\.0)${NO_PORT}`),
+    },
+    'CC BY-SA 4.0': {
+        url: 'https://creativecommons.org/licenses/by-sa/4.0/',
+        states: new RegExp(String.raw`(?:[Aa]ttribution-[Ss]hare ?[Aa]like 4\.0|[Cc][Cc]-[Bb][Yy]-[Ss][Aa]-4\.0)${NO_PORT}`),
+        sameLicence: true,
+    },
+}
+const titleOf = licence => `${licence.name} ${licence.version}`
+const licenceOf = plate => ({
+    name: plate.licence.name,
+    version: plate.licence.version,
+    url: plate.licence.url,
+    author: plate.licence.author,
+    ...(LICENCES[titleOf(plate.licence)]?.sameLicence ? { sameLicence: true } : {}),
+})
 const creditOf = plate => ({
     artist: plate.artist,
     ...(plate.work === undefined ? {} : { work: plate.work }),
@@ -96,11 +132,12 @@ const creditOf = plate => ({
     source: plate.source.name,
     ...(scanOf(plate) === undefined ? {} : { scan: scanOf(plate) }),
     page: plate.scan.page,
-    ground: plate.ground,
+    ...(plate.ground === undefined ? {} : { ground: plate.ground }),
     ...(plate.ground === 'artist' ? { last: plate.evidence.last, died: plate.evidence.died } : {}),
     ...(painterOf(plate) ? { last: painterOf(plate).who, died: painterOf(plate).died } : {}),
     ...(plate.pageSays.rights === undefined ? {} : { rights: plate.pageSays.rights }),
     ...(plate.pageSays.copyrightNotice === undefined ? {} : { noticeYear: plate.pageSays.copyrightNotice.year }),
+    ...(plate.licence === undefined ? {} : { licence: licenceOf(plate) }),
     ...(plate.also === undefined ? {} : { also: plate.also }),
     // Whether the plate has a larger picture for a card's page, and whether an upscaler enlarged it.
     ...(plate.large === undefined ? {} : { large: plate.large.upscaled ? 'upscaled' : 'scan' }),
@@ -114,7 +151,7 @@ test('the credits the site shows are what the records give', () => {
 // The credit a visitor is shown: who, what, when, from where, and why it may be shown. A work and
 // the institution that made the scan are the two things a record may lack; each is then left out,
 // not guessed.
-test('every credit names an artist, a date, the source, the scan\'s page and a ground', () => {
+test('every credit names an artist, a date, the source, the scan\'s page and a ground or a licence', () => {
     for (const [id, plate] of Object.entries(manifest)) {
         assert.ok(plate.artist?.trim(), `${id}: no artist`)
         assert.ok(plate.year?.trim(), `${id}: no year`)
@@ -122,7 +159,8 @@ test('every credit names an artist, a date, the source, the scan\'s page and a g
         assert.match(plate.page, /^https:\/\/\S+$/, `${id}: page`)
         assert.ok(plate.work === undefined || plate.work.trim(), `${id}: empty work`)
         assert.ok(plate.scan === undefined || plate.scan.trim(), `${id}: empty scan`)
-        assert.ok(GROUNDS.includes(plate.ground), `${id}: ground ${plate.ground}`)
+        assert.ok(plate.ground !== undefined || plate.licence !== undefined, `${id}: neither a ground nor a licence`)
+        assert.ok(plate.ground === undefined || GROUNDS.includes(plate.ground), `${id}: ground ${plate.ground}`)
         // A year of death goes with the artist ground; beside another ground it is the fact the credit
         // adds, that the painter is known to have died less than 100 years ago.
         if (plate.ground === 'artist') assert.ok(plate.last?.trim() && plate.died <= 1925, `${id}: the artist ground without its year of death`)
@@ -155,6 +193,23 @@ test('every plate is a file on Wikimedia Commons or a leaf of a book at the Inte
         if (plate.pageSays.licence !== undefined) assert.ok(plate.pageSays.licenceField?.trim(), `${id}: the field the statement stands in`)
         assert.ok(plate.pageSays.rights === undefined || ['none', 'notice'].includes(plate.pageSays.rights), `${id}: rights ${plate.pageSays.rights}`)
         assert.equal(plate.pageSays.rights === 'notice', plate.pageSays.copyrightNotice !== undefined, `${id}: a notice and its words go together`)
+    }
+})
+
+// A plate under a licence that asks for credit: the site owner allowed Creative Commons Attribution,
+// with or without ShareAlike, and nothing with NC or ND. What the licence asks for is in the credit:
+// its name and version, the address of its text, and whom it asks to be named.
+test('a credit under a licence names one the site owner allowed, the address of its text and whom to name', () => {
+    const licensed = Object.entries(manifest).filter(([, plate]) => plate.licence)
+    assert.ok(licensed.length > 0, 'no plate of the pack is under a licence')
+    for (const [id, { licence }] of licensed) {
+        const allowed = LICENCES[titleOf(licence)]
+        assert.ok(allowed, `${id}: ${titleOf(licence)} is not a licence the site owner allowed`)
+        assert.doesNotMatch(titleOf(licence), /NC|ND/, `${id}: a licence with NC or ND`)
+        assert.equal(licence.url, allowed.url, `${id}: not the address of the text of ${titleOf(licence)}`)
+        assert.ok(licence.author?.trim(), `${id}: nobody to name`)
+        assert.equal(licence.sameLicence, allowed.sameLicence, `${id}: sameLicence`)
+        assert.deepEqual(Object.keys(licence).sort(), ['author', 'name', 'url', 'version', ...(allowed.sameLicence ? ['sameLicence'] : [])].sort(), id)
     }
 })
 
@@ -505,6 +560,16 @@ test('what a credit shows is in the words its record quotes', () => {
         }
         for (const species of plate.also ?? [])
             assert.ok(wordsOf(plate, 'also').some(words => plain(words).includes(plain(species))), `${id}: ${species}`)
+        // The licence, and whom it asks to be named: both in the page's words.
+        if (plate.licence !== undefined) {
+            // Every passage quoted for the licence states it: one that named a port would be another licence.
+            assert.ok(wordsOf(plate, 'licence').length > 0 && wordsOf(plate, 'licence').every(words => LICENCES[titleOf(plate.licence)].states.test(words)),
+                `${id}: ${titleOf(plate.licence)} is not what each of ${JSON.stringify(wordsOf(plate, 'licence'))} states`)
+            assert.ok(wordsOf(plate, 'licenceAuthor').some(words => words.includes(plate.licence.author)),
+                `${id}: "${plate.licence.author}" is not in the words quoted`)
+        } else {
+            assert.deepEqual([plate.read.licence, plate.read.licenceAuthor], [undefined, undefined], `${id}: words for a licence the record does not have`)
+        }
     }
 })
 
@@ -549,15 +614,23 @@ test('a plate that is held back has a record and a reason, and no picture, credi
         assert.equal(manifest[id], undefined, `${id} ${entry.bird}: held back, and in the credits`)
         assert.equal(index[id], undefined, `${id} ${entry.bird}: held back, and in the index`)
         // The reason rests on the page's own words, on the licence the page states, or on what a look at the cut showed.
-        assert.equal([entry.words, entry.licence, entry.seen].filter(basis => basis?.trim()).length, 1,
-            `${id}: the page's words, its licence or what was seen on the cut, and one of the three`)
+        // A plate held for the licence its page states may quote the page for it as well.
+        assert.equal([entry.licence ?? entry.words, entry.seen].filter(basis => basis?.trim()).length, 1,
+            `${id}: the page's words or its licence, or what was seen on the cut, and not both`)
         if (entry.seen) assert.ok(entry.why.includes(entry.seen) && fromABook(everything[id]), `${id}: what was seen is not in the reason`)
         if (entry.licence) assert.ok(everything[id].pageSays.licence.split(' | ').includes(entry.licence), `${id}: ${entry.licence} is not a tag of the page`)
     }
     // The pack is what is left: counted, not typed.
     assert.equal(ids.length, Object.keys(everything).length - Object.keys(held).length)
-    // A page that states a licence that asks for credit is not in the pack.
-    for (const [id, plate] of Object.entries(plates)) assert.doesNotMatch(plate.pageSays.licence ?? '', /CC-BY/, id)
+    // A page that states a licence that asks for credit: that licence, and no other, is in the record
+    // and in the credit. No page of the pack states one with NC or ND.
+    for (const [id, plate] of Object.entries(plates)) {
+        const statement = plate.pageSays.licence ?? ''
+        const stated = statement.match(/CC-BY[\w.-]*/g) ?? []
+        assert.deepEqual(stated, plate.licence ? [titleOf(plate.licence).replaceAll(' ', '-')] : [], `${id}: the licence its page states`)
+        assert.equal(manifest[id].licence !== undefined, stated.length > 0, `${id}: the credit and the page`)
+        assert.doesNotMatch(statement, /\b(?:NC|ND)\b|NonCommercial|NoDeriv/i, `${id}: NC or ND`)
+    }
 })
 
 // "The artist died more than 100 years ago" has to hold for everyone the source names as an artist,
@@ -662,6 +735,11 @@ test('a plate from a book that prints neither name of its card has a line that s
     assert.ok(said, 'scripts/plates/README.md no longer has the paragraph about the names the plates print')
     assert.deepEqual(said.slice(1).map(Number), [lines.length,
         lines.filter(id => everything[id].read.name.some(entry => entry.in !== undefined)).length, new Set(named.map(([id]) => id)).size])
+    // The project notes give the first two of them too.
+    const noted = read('CLAUDE.md').replace(/\s+/g, ' ')
+        .match(/scientific name \((\d+) of the plates from books that have a record\), .*? for (\d+) of them the record quotes that name under `read\.name`/)
+    assert.ok(noted, 'CLAUDE.md no longer has the sentences about the names the plates print')
+    assert.deepEqual(noted.slice(1).map(Number), said.slice(1, 3).map(Number), 'CLAUDE.md')
 
     // And the rule can fail: a line taken out, a quote taken out, a quote from a file that is not in the table, a
     // line for a plate that needs none, and a remark put into the plate's words.
@@ -852,6 +930,9 @@ const withNoRights = change => changed(NOTICE, plate => {
 const TURNED = some(plate => plate.cut?.turn)
 const WITH_WORK = some(plate => plate.work !== undefined)
 const WITH_INSTITUTION = some(plate => plate.scan.by !== undefined)
+// A plate whose page states CC BY 2.0 beside its public-domain mark, and that is credited for it.
+const LICENSED = some(plate => plate.licence !== undefined && plate.ground !== undefined)
+const underLicence = change => changed(LICENSED, plate => change(plate.licence, plate))
 const changed = (id, change) => {
     const plate = structuredClone(everything[id])
     change(plate)
@@ -1044,15 +1125,89 @@ const REFUSED = [
     ['a cut with a setting the cutter does not have', changed(TURNED, plate => { plate.cut.flip = true }), /"cut": the settings the picture was cut with/],
     ['a box that is no box', changed(TURNED, plate => { plate.cut.box = [10, 10, 5, 400] }), /"cut": the settings the picture was cut with/],
 
-    // A licence that asks for credit is a ground the owner has not allowed yet.
-    ['a licence that asks for credit', changed(ONE, plate => {
-        delete plate.ground
-        delete plate.evidence
-        plate.licence = { name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/' }
-        plate.pageSays.licence = 'This file is licensed under the Creative Commons Attribution 4.0 International license.'
-    }), /"licence": CC BY 4\.0 asks for credit, and no such licence is allowed yet\. Only the five public-domain grounds are/],
-    ['a licence beside a ground', changed(ONE, plate => { plate.licence = { name: 'CC0', url: 'https://creativecommons.org/publicdomain/zero/1.0/' } }),
-        /"ground" and "licence": a plate rests on one or the other, not on both/],
+    // A licence that asks for credit: its name, its version, the address of its text and whom it asks
+    // to be named, with the page's words for the licence and for that name.
+    ['licence: no name', underLicence(licence => delete licence.name), /"licence\.name": the licence's short name/],
+    ['licence: no version', underLicence(licence => delete licence.version), /"licence\.version": the licence's version/],
+    ['licence: no address of its text', underLicence(licence => delete licence.url), /"licence\.url": the address of the licence's text/],
+    ['licence: nobody to name', underLicence(licence => { licence.author = ' ' }), /"licence\.author": whom the licence asks to be named, in the words of the scan's page/],
+    ['licence: a name and nothing else', changed(LICENSED, plate => { plate.licence = 'CC BY 2.0' }),
+        /"licence": "name", the licence's short name, as ALLOWED_LICENCES lists it; "version", .*; "url", .*; "author", whom the licence asks to be named/],
+    ['licence: the name and the version in one', underLicence(licence => { licence.name = 'CC BY 2.0'; delete licence.version }), /"licence\.version": the licence's version/],
+    ['licence: another address than that of its text', underLicence(licence => { licence.url = 'https://creativecommons.org/licenses/by/4.0/' }),
+        /"licence\.url": the text of CC BY 2\.0 is at https:\/\/creativecommons\.org\/licenses\/by\/2\.0\//],
+    ['licence: no words of the page for the licence', changed(LICENSED, plate => delete plate.read.licence), /"read\.licence": the words of a fetched page that state it/],
+    ['licence: no words of the page for whom to name', changed(LICENSED, plate => { plate.read.licenceAuthor = [] }), /"read\.licenceAuthor": the words of a fetched page that state it/],
+    ['licence: the one to name is not in the words quoted', underLicence(licence => { licence.author = 'Somebody Else' }),
+        /"read\.licenceAuthor": the words of the page that name Somebody Else, whom the record says the licence asks to be named/],
+    ['words for a licence the record does not have', changed(ONE, plate => { plate.read.licence = [{ field: 'Licensing', words: 'CC BY 2.0' }] }),
+        /"read\.licence": words for something the record does not show/],
+
+    // Only the licences the site owner allowed, by version. NC and ND never.
+    ['licence: a version that is not listed', underLicence((licence, plate) => {
+        licence.version = '4.0'
+        licence.url = 'https://creativecommons.org/licenses/by/4.0/'
+        plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-4.0')
+    }), /"licence": CC BY 4\.0 is not a licence the site owner has allowed, which are CC BY 2\.0, CC BY-SA 4\.0\. A licence is allowed by version/],
+    ['licence: one that asks for no credit and is not listed', changed(ONE, plate => {
+        plate.licence = { name: 'CC0', version: '1.0', url: 'https://creativecommons.org/publicdomain/zero/1.0/', author: 'Somebody' }
+    }), /"licence": CC0 1\.0 is not a licence the site owner has allowed/],
+    ['licence: NC', underLicence(licence => { licence.name = 'CC BY-NC' }),
+        /"licence": CC BY-NC 2\.0 keeps commercial use back \(NC\) or allows no changed picture \(ND\)\. Such a licence stays out of the pack/],
+    ['licence: ND', underLicence(licence => { licence.name = 'CC BY-ND' }), /"licence": CC BY-ND 2\.0 keeps commercial use back \(NC\) or allows no changed picture \(ND\)/],
+    ['licence: NC and SA', underLicence(licence => { licence.name = 'CC BY-NC-SA'; licence.version = '4.0' }), /"licence": CC BY-NC-SA 4\.0 keeps commercial use back/],
+    ['a page that states an NC licence, whatever the record says', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-NC-2.0') }),
+        /"pageSays\.licence": the page states CC BY-NC 2\.0\. A licence that keeps commercial use back \(NC\) or allows no changed picture \(ND\) stays out of the pack; hold the plate back/],
+    ['a page that states an ND licence beside its public-domain mark', changed(ONE, plate => { plate.pageSays.licence += ' | CC-BY-ND-4.0' }),
+        /"pageSays\.licence": the page states CC BY-ND 4\.0\. A licence that keeps commercial use back/],
+    ['a page that states an NC licence in words', changed(ONE, plate => { plate.pageSays.licence += ' | Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported' }),
+        /"pageSays\.licence": the page states CC BY-NC-SA 3\.0\. A licence that keeps commercial use back/],
+
+    // A page whose licence statement is not clear, or contradicts itself, keeps its plate out.
+    ['unclear: the page names a licence without a version', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY') }),
+        /"pageSays\.licence": the page states CC BY and gives no version\. Which licence the plate is under is not clear, and such a plate stays out of the pack/],
+    ['unclear: the words quoted name no licence', changed(LICENSED, plate => { plate.read.licence = [{ field: 'Licensing', words: 'This file is licensed under a Creative Commons license.' }] }),
+        /"read\.licence": the words of the page that name CC BY 2\.0, with its version/],
+    ['unclear: the words quoted name a licence without its version',
+        changed(LICENSED, plate => { plate.read.licence = [{ field: 'Licensing', words: 'This file is licensed under the Creative Commons Attribution license.' }] }),
+        /"read\.licence": the quoted words name CC BY, and the record says CC BY 2\.0\. Words that name another licence, or none with its version/],
+    ['contradiction: the page states two licences', changed(LICENSED, plate => { plate.pageSays.licence += ' | CC-BY-SA-4.0' }),
+        /"pageSays\.licence": the page states CC BY 2\.0, CC BY-SA 4\.0, and the record says CC BY 2\.0\. A page that states another licence, or a second one beside it, does not say clearly/],
+    ['contradiction: the page states another licence than the record', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-SA-4.0') }),
+        /"pageSays\.licence": the page states CC BY-SA 4\.0, and the record says CC BY 2\.0\./],
+    ['contradiction: the words quoted name a second licence', changed(LICENSED, plate => {
+        plate.read.licence.push({ field: 'Permission', words: 'Licensed under the Creative Commons Attribution-Share Alike 4.0 International license.' })
+    }), /"read\.licence": the quoted words name CC BY-SA 4\.0, and the record says CC BY 2\.0\./],
+    ['a licence the page does not state', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0 | ', '') }),
+        /"pageSays\.licence": the source's own statement of CC BY 2\.0/],
+    // What stands after the version is part of the licence. A port is the licence as one country's law
+    // has it: another text at another address, and none is listed. The credit would link the wrong text.
+    ['a port: the tag of the page names CC BY 2.0 as Germany has it', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-2.0-DE') }),
+        /"pageSays\.licence": the page states CC BY 2\.0 DE, and the record says CC BY 2\.0\. .* stays out of the pack\. A ported licence is the licence as the law of one country has it: another text at another address, and ALLOWED_LICENCES lists none/],
+    ['a port: the words quoted name it', changed(LICENSED, plate => {
+        plate.read.licence = [{ field: 'Licensing', words: 'This file is licensed under the Creative Commons Attribution 2.0 Germany license.' }]
+    }), /"read\.licence": the quoted words name CC BY 2\.0 Germany, and the record says CC BY 2\.0\. .*\. A ported licence is the licence as the law of one country has it/],
+    ['a port: the record names it too', underLicence((licence, plate) => {
+        licence.version = '2.0 DE'
+        licence.url = 'https://creativecommons.org/licenses/by/2.0/de/'
+        plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-2.0-DE')
+    }), /"licence": CC BY 2\.0 DE is not a licence the site owner has allowed, which are CC BY 2\.0, CC BY-SA 4\.0\./],
+    ['a port: the page states it by the address of its text', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'https://creativecommons.org/licenses/by/2.0/fr/') }),
+        /"pageSays\.licence": the page states CC BY 2\.0 FR, and the record says CC BY 2\.0\./],
+    // Wikimedia Commons writes the short name of a port with a space and small letters ("CC BY-SA 3.0 de"),
+    // and a code can stand in brackets.
+    ['a port: the words quoted are the short name Wikimedia Commons gives one', changed(LICENSED, plate => { plate.read.licence = [{ field: 'Licensing', words: 'CC BY 2.0 de' }] }),
+        /"read\.licence": the quoted words name CC BY 2\.0 DE, and the record says CC BY 2\.0\. .*\. A ported licence is the licence as the law of one country has it/],
+    ['a port: the page states it by that short name', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC BY 2.0 de') }),
+        /"pageSays\.licence": the page states CC BY 2\.0 DE, and the record says CC BY 2\.0\./],
+    ['a port: its code stands in brackets', changed(LICENSED, plate => { plate.read.licence = [{ field: 'Licensing', words: 'This file is licensed under CC BY 2.0 (DE).' }] }),
+        /"read\.licence": the quoted words name CC BY 2\.0 DE, and the record says CC BY 2\.0\./],
+    // One tag that offers several versions states the record's where that is among them (the test
+    // after this list shows one that passes), and its first otherwise.
+    ['a tag that offers several versions, and the record\'s is not among them', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-2.5,1.0') }),
+        /"pageSays\.licence": the page states CC BY 2\.5, and the record says CC BY 2\.0\./],
+    ['licence: the one to name is a part of the name the page gives', underLicence(licence => { licence.author = 'Library' }),
+        /"read\.licenceAuthor": the words of the page that name Library, whom the record says the licence asks to be named: the name whole, and not a part of a longer name/],
 
     // The picture and the card.
     ['a picture that is not the one of the record', changed(ONE, plate => { plate.picture.sha256 = plate.picture.sha256.replace(/^./, c => c === '0' ? '1' : '0') }),
@@ -1084,11 +1239,21 @@ const REFUSED = [
     ['an institution that is an empty text', changed(WITH_INSTITUTION, plate => { plate.scan.by = ' ' }), /"scan\.by": empty/],
     ['a citation without the institution that asks for it', changed(ONE, plate => { plate.scan.cite = 'Shelf 12' }), /"scan\.cite": the citation the institution in "scan\.by" asks for/],
 
-    // A page that states a licence that asks for credit beside its public-domain mark: not until the pack can credit one.
-    ['a page that states CC-BY-2.0 beside the public-domain mark', changed(ONE, plate => { plate.pageSays.licence += ' | CC-BY-2.0' }),
-        /"pageSays\.licence": the page states CC-BY-2\.0, a licence that asks for credit, and the pack cannot credit a licence yet; hold the plate back/],
-    ['a page that states CC-BY-SA-4.0', changed(LINKED, plate => { plate.pageSays.licence = 'CC-BY-SA-4.0 | ' + plate.pageSays.licence }),
-        /"pageSays\.licence": the page states CC-BY-SA-4\.0, a licence that asks for credit/],
+    // A page that states a licence that asks for credit beside its public-domain mark, and a record
+    // that does not have it: a plate is not shown without the credit its page asks for.
+    ['a page that states CC-BY-2.0 beside the public-domain mark, and a record without the licence', changed(ONE, plate => { plate.pageSays.licence += ' | CC-BY-2.0' }),
+        /"pageSays\.licence": the page states CC BY 2\.0, a licence that asks for credit, and the record has no "licence"\. Give it the licence's name, version, address and whom it asks to be named, or hold the plate back/],
+    ['a page that states CC-BY-SA-4.0, and a record without the licence', changed(LINKED, plate => { plate.pageSays.licence = 'CC-BY-SA-4.0 | ' + plate.pageSays.licence }),
+        /"pageSays\.licence": the page states CC BY-SA 4\.0, a licence that asks for credit, and the record has no "licence"/],
+    ['a licensed plate whose record lost the licence', changed(LICENSED, plate => { delete plate.licence; delete plate.read.licence; delete plate.read.licenceAuthor }),
+        /"pageSays\.licence": the page states CC BY 2\.0, a licence that asks for credit, and the record has no "licence"/],
+    ['a page that states a ported licence, and a record without the licence', changed(ONE, plate => { plate.pageSays.licence += ' | CC-BY-SA-3.0-DE' }),
+        /"pageSays\.licence": the page states CC BY-SA 3\.0 DE, a licence that asks for credit, and the record has no "licence"/],
+    // A licence can be stated by the address of its text and nothing else, as a library's record does.
+    ['a page that states a licence by its address, and a record without the licence', changed(ONE, plate => { plate.pageSays.licence += ' | https://creativecommons.org/licenses/by/2.0/' }),
+        /"pageSays\.licence": the page states CC BY 2\.0, a licence that asks for credit, and the record has no "licence"/],
+    ['a page that states an NC licence by its address', changed(ONE, plate => { plate.pageSays.licence += ' | http://creativecommons.org/licenses/by-nc/2.0/' }),
+        /"pageSays\.licence": the page states CC BY-NC 2\.0\. A licence that keeps commercial use back/],
 
     // What the first import refused, each as the hand review recorded it (scripts/plates/decisions.json,
     // "credit" and "drop"): the reason those plates stand on another ground, or are left out.
@@ -1111,7 +1276,7 @@ const REFUSED = [
         /published in 1905, which is not more than 140 years ago[^]*the source's statement that the author died more than 70 years ago/],
 ]
 
-test('the import refuses a record that lacks what its ground needs, and names the field', needsPython, async () => {
+test('the import refuses a record that lacks what its ground or its licence needs, and names the field', needsPython, async () => {
     // The records that are changed below pass as they are.
     const unchanged = Object.fromEntries([...new Set(REFUSED.flatMap(([, records]) => Object.keys(records)))]
         .filter(id => id in plates).map(id => [id, plates[id]]))
@@ -1128,6 +1293,35 @@ test('the import refuses a record that lacks what its ground needs, and names th
         assert.match(runs[i].stderr, /nothing written\.\n$/, what)
         assert.equal(runs[i].stdout, '', what)
     })
+})
+
+// A file of Wikimedia Commons can be offered under several versions of one licence at once, which its
+// page states with one tag and one sentence. Such a page states the record's version where that is
+// among them. No plate of the pack has such a page, so a licensed plate's record is changed into one.
+test('one tag that offers several versions of a licence states the record\'s version, where that is among them', needsPython, async () => {
+    const offered = changed(LICENSED, plate => {
+        plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-2.5,2.0,1.0')
+        plate.read.licence = [{ field: 'Licensing', words: 'This file is licensed under the Creative Commons Attribution 2.5 Generic, 2.0 Generic and 1.0 Generic license.' }]
+    })
+    assert.match(offered[LICENSED].pageSays.licence, /CC-BY-2\.5,2\.0,1\.0/)
+    const run = await runImport(offered)
+    assert.equal(run.code, 0, run.stderr)
+    assert.match(run.stderr, /^1 plates pass: .*; 1 under a licence that asks for credit, 1 CC BY 2\.0; /m)
+})
+
+// Two small letters after a version are a port's code where the statement ends with them ("CC BY 2.0 de", which
+// the list above shows refused). In running words they are a word, and "(Generic)" names the text that is no port.
+test('two small letters in running words after a licence\'s version are not a port, and neither is "Generic" in brackets', needsPython, async () => {
+    for (const words of ['It was confirmed to be licensed under the terms of the cc-by-2.0 in 2012.', 'This file is licensed under the cc-by-2.0 (Generic).']) {
+        assert.match(words, LICENCES['CC BY 2.0'].states, words)
+        const run = await runImport(changed(LICENSED, plate => { plate.read.licence = [{ field: 'Licensing', words }] }))
+        assert.equal(run.code, 0, `${words}: ${run.stderr}`)
+        assert.match(run.stderr, /^1 plates pass: .*; 1 under a licence that asks for credit, 1 CC BY 2\.0; /m)
+    }
+    // And the test's own reading of a quoted passage agrees with the import's on the ports of the list above.
+    for (const words of ['CC BY 2.0 de', 'CC BY 2.0 de | CC-PD-Mark', 'This file is licensed under CC BY 2.0 (DE).', 'cc-by-2.0 de license', 'CC BY 2.0 DE',
+        'Creative Commons Attribution 2.0 Germany', 'cc-by-2.0-de'])
+        assert.doesNotMatch(words.replace(/CC BY 2\.0/, 'cc-by-2.0'), LICENCES['CC BY 2.0'].states, words)
 })
 
 // Leaving a plate out and bringing it back is one line in decisions.json ("held") and one run of the
@@ -1185,17 +1379,22 @@ test('one line holds a plate back, the picture and the credit go, and taking the
 
 // The plates that are held back today. Without its line, a plate whose file was changed after the
 // scan lacks nothing but its picture, which is no longer in the tree: the record still pins it. So
-// does a plate that is held back for what its cut shows. A plate whose page states a licence that
-// asks for credit is refused with or without its line.
+// does a plate that is held back for what its cut shows. A plate that is held for the licence its
+// page states has no licence in its record, because its page does not say clearly whom to name or
+// because the record was written while the pack could credit no licence (card 312, found by the
+// bird's name), and is refused for that with or without its line.
 test('without its line a plate that is held back lacks only its picture, or is refused for the licence its page states', needsPython, async () => {
-    const withWords = Object.keys(held).filter(id => held[id].words)
     const withLicence = Object.keys(held).filter(id => held[id].licence)
+    const withWords = Object.keys(held).filter(id => held[id].words && !held[id].licence)
     const withSeen = Object.keys(held).filter(id => held[id].seen)
     assert.ok(withWords.length > 0 && withLicence.length > 0 && withSeen.length > 0)
     assert.equal(withWords.length + withLicence.length + withSeen.length, Object.keys(held).length)
+    for (const id of withLicence) assert.equal(everything[id].licence, undefined, `${id}: held for its licence, with a licence in its record`)
     const runs = await Promise.all([withWords[0], withLicence[0], withSeen[0]].map(id => runImport({ [id]: everything[id] })))
     assert.match(runs[0].stderr, new RegExp(`^${withWords[0]} .*: the picture ${withWords[0]}\\.webp is not there\\n1 problem\\(s\\); nothing written\\.\\n$`))
-    assert.match(runs[1].stderr, /"pageSays\.licence": the page states CC-BY[\w.-]+, a licence that asks for credit, and the pack cannot credit a licence yet/)
+    assert.match(runs[1].stderr, /"pageSays\.licence": the page states CC BY[\w.-]* [\d.]+, a licence that asks for credit, and the record has no "licence"/)
+    for (const id of withLicence.slice(1))
+        assert.match((await runImport({ [id]: everything[id] })).stderr, new RegExp(`^${id} .*"pageSays\\.licence": the page states CC BY[\\w.-]* [\\d.]+, a licence that asks for credit, and the record has no "licence"`))
     // A plate that is held back for what its cut shows lacks nothing but its picture either.
     assert.match(runs[2].stderr, new RegExp(`^${withSeen[0]} .*: the picture ${withSeen[0]}\\.webp is not there\\n1 problem\\(s\\); nothing written\\.\\n$`))
     // Held back, each passes: its record is whole.
@@ -1234,6 +1433,49 @@ test('a made-up plate from a book passes: the book\'s record, the leaf, and a pi
         const small = flatPicture(300, 300)
         const uncut = await runImport({ [MADE_UP_ID]: { ...madeUp, picture: { bytes: small.length, sha256: sha256(small) } } }, { pictures })
         assert.match(uncut.stderr, /the picture is \(300, 300\), not a WebP with transparency of \(446, 684\): it is not cut to the card/)
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// A plate can rest on a licence alone: no public-domain ground, and a licence that asks for credit.
+// No plate of the pack does today, so this one is made up as well (e2e/made-up-licensed-plate.mjs):
+// a museum's photograph of a plate, under CC BY-SA 4.0. That licence also asks that a changed
+// picture is offered under the same licence, which the credit carries as "sameLicence" so that
+// the site says so. A plate under CC BY 2.0 has no such mark.
+test('a plate that rests on a licence alone passes, and a ShareAlike licence is marked in its credit', needsPython, async () => {
+    const pictures = mkdtempSync(join(tmpdir(), 'plates-pictures-'))
+    try {
+        const picture = flatPicture()
+        writeFileSync(join(pictures, `${LICENSED_ID}.webp`), picture)
+        const licensed = { ...structuredClone(LICENSED_RECORD), picture: { bytes: picture.length, sha256: sha256(picture) } }
+        assert.equal(licensed.ground, undefined)
+        assert.doesNotMatch(licensed.pageSays.licence, /PD|[Pp]ublic domain/, 'the made-up page says nothing about the public domain')
+
+        const run = await runImport({ [LICENSED_ID]: licensed }, { pictures, mode: [] })
+        assert.equal(run.code, 0, run.stderr)
+        assert.deepEqual(run.written.credits, { [LICENSED_ID]: LICENSED_CREDIT })
+        assert.match(run.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849; 1 under a licence that asks for credit, 1 CC BY-SA 4\.0; /m)
+        assert.equal(manifest[LICENSED].licence.sameLicence, undefined, 'CC BY 2.0 does not ask for the same licence')
+
+        // It is held to the rule for licences: without whom to name, or under NC, it is refused.
+        const nobody = structuredClone(licensed)
+        delete nobody.licence.author
+        const refused = await runImport({ [LICENSED_ID]: nobody }, { pictures, mode: [] })
+        assert.match(refused.stderr, /"licence\.author": whom the licence asks to be named/)
+        assert.equal(refused.written, undefined)
+        const nonCommercial = structuredClone(licensed)
+        nonCommercial.licence.name = 'CC BY-NC-SA'
+        assert.match((await runImport({ [LICENSED_ID]: nonCommercial }, { pictures })).stderr, /"licence": CC BY-NC-SA 4\.0 keeps commercial use back/)
+        // And with neither a ground nor a licence there is nothing it could rest on.
+        const neither = structuredClone(licensed)
+        delete neither.licence
+        delete neither.read.licence
+        delete neither.read.licenceAuthor
+        neither.pageSays.licence = 'All rights reserved.'
+        const bare = await runImport({ [LICENSED_ID]: neither }, { pictures })
+        assert.match(bare.stderr, /"pageSays\.licence": the source's own statement that the plate is in the public domain/)
+        assert.match(bare.stderr, /"ground": None is none of artist, before-1870, us-before-1929, old-publication/)
     } finally {
         rmSync(pictures, { recursive: true, force: true })
     }
@@ -1464,14 +1706,16 @@ test('the strings of the switch and of the info button the plates once had are i
 })
 
 // `{plates}` and `{birds}` in a string are where the site puts a number, `{institution}` and
-// `{source}` where it puts a name, `{artist}` and `{year}` a name and a year of death. A
-// translation that loses one, or misspells it, shows a sentence without its number and nothing
-// else notices; the lines with the names fall back to English.
+// `{source}` where it puts a name, `{artist}` and `{year}` a name and a year of death, `{licence}`
+// and `{author}` a licence's name and whom the licence asks to be named. A translation that loses
+// one, or misspells it, shows a sentence without its number and nothing else notices; the lines
+// with the names fall back to English.
 const places = text => (text.match(/\{[^{}]*\}/g) ?? []).sort()
 
 test('a translation keeps the places for the numbers and the names', () => {
     const withPlaces = strings.filter(string => places(string).length > 0)
-    assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{year}'], ['{artist}', '{year}']], 'the strings with places')
+    assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{year}'], ['{artist}', '{year}'],
+        ['{author}', '{licence}']], 'the strings with places')
     for (const string of withPlaces) {
         for (const language of languages) {
             const translated = other[language][string]?.Translated
@@ -1529,7 +1773,9 @@ test('what the list of all credits says about the pack is true of it', () => {
     const reasons = [
         /^The file is not the scan as it was made\./,
         /^The file's embedded data names .* copyright/,
-        /^The page states a licence that the pack cannot credit yet\.$/,
+        // A licence that the site cannot credit yet: the page does not say clearly whom it asks to be named, or the
+        // record does not hold the credit (a record written while the pack could credit no licence).
+        /^The page states a licence (?:without saying clearly whom it asks to be named\.|that asks for credit, and the record does not hold the credit yet:)/,
         /^The plate shows another bird than the card's\./,
         /^The cut loses the bird\./,
         /^The plate is a painted scene\./,
@@ -1537,6 +1783,22 @@ test('what the list of all credits says about the pack is true of it', () => {
     assert.deepEqual(Object.keys(held).filter(id => !reasons.some(reason => reason.test(held[id].why))), [])
     for (const reason of reasons)
         assert.ok(Object.values(held).some(entry => reason.test(entry.why)), `no plate is held back for ${reason}`)
+
+    // "All in the public domain", in the pack's note and at the head of the list: every plate of the
+    // pack has a public-domain ground, the ones whose scan is under a licence too. A plate that
+    // rests on a licence alone passes the import, and the day one is added these two sentences are
+    // no longer true of the pack: reword them (scripts/plates/strings.json) with that plate.
+    says('These pictures are plates from old bird books, all in the public domain.')
+    says('The bird pictures are plates from old bird books, all in the public domain.')
+    assert.deepEqual(Object.keys(plates).filter(id => !GROUNDS.includes(plates[id].ground)), [], 'plates without a public-domain ground')
+
+    // What a licence asks for, and what was done to the picture. Every licensed credit has the three
+    // things the sentence names (the test of the credits above holds them), and every picture is
+    // the survey's cut of the scan and nothing else (the first import's hash above holds that).
+    says('the credit names the licence, with a link to its text, and whom the licence asks to be named.')
+    says('it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.')
+    assert.ok(Object.values(manifest).some(credit => credit.licence), 'the list speaks of a licence, and no plate has one')
+
     // "A recent copyright notice": the notice a plate is held back for is of a year from which a copyright can
     // still run, and the one notice the pack shows a plate beside is of a year from which none can (the credit
     // of such a plate says so, with the year).
@@ -1626,16 +1888,25 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const total = Object.keys(plates).length
     const why = pattern => Object.values(held).filter(entry => pattern.test(entry.why)).length
     const readme = read('scripts/plates/README.md').replace(/\s+/g, ' ')
-    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. (\d+) more have a record and are held back: (\d+) whose file was changed after the scan was made, (\d+) whose file carries a copyright notice, (\d+) whose page states a licence that asks for credit, (\d+) whose page says that the plate shows another bird, (\d+) whose cut loses a pale bird with the paper, and (\d+) whose bird stands in a painted scene\. (\d+) credits name who the scan comes from\./)
+    const licensed = Object.values(manifest).filter(credit => credit.licence)
+    const under = title => licensed.filter(credit => titleOf(credit.licence) === title).length
+    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. The scans of (\d+) of them are under a licence that asks for credit, (\d+) under CC BY 2\.0 and (\d+) under CC BY-SA 4\.0, and their credits name it\. (\d+) more have a record and are held back: (\d+) whose file was changed after the scan was made, (\d+) whose file carries a copyright notice, (\d+) whose page states a licence without saying clearly whom it asks to be named, (\d+) whose page states a licence that its record does not credit yet, (\d+) whose page says that the plate shows another bird, (\d+) whose cut loses a pale bird with the paper, and (\d+) whose bird stands in a painted scene\. (\d+) credits name who the scan comes from\./)
     assert.ok(said, 'scripts/plates/README.md no longer has the paragraph with the pack\'s numbers')
     const from = source => Object.values(plates).filter(plate => plate.source.name === source).length
     assert.deepEqual(said.slice(1).map(Number), [
-        total, total - hummingbirds, hummingbirds, from(COMMONS), from(ARCHIVE), Object.keys(held).length,
+        total, total - hummingbirds, hummingbirds, from(COMMONS), from(ARCHIVE),
+        licensed.length, under('CC BY 2.0'), under('CC BY-SA 4.0'), Object.keys(held).length,
         why(/^The file is not the scan as it was made\./), why(/^The file's embedded data names .* copyright/),
-        why(/^The page states a licence that the pack cannot credit yet\.$/), why(/^The plate shows another bird than the card's\./),
+        why(/^The page states a licence without saying clearly whom it asks to be named\./),
+        why(/^The page states a licence that asks for credit, and the record does not hold the credit yet:/), why(/^The plate shows another bird than the card's\./),
         why(/^The cut loses the bird\./), why(/^The plate is a painted scene\./),
         Object.values(manifest).filter(credit => credit.scan).length,
     ], 'scripts/plates/README.md')
+    assert.equal(licensed.length, under('CC BY 2.0') + under('CC BY-SA 4.0'), 'a licence the paragraph does not count')
+    // Both texts name the one plate whose page says it in another field than its file history.
+    const otherVersions = Object.keys(held).filter(id => held[id].why.includes('"Other versions" field'))
+    const named = readme.match(/in its file history or, for card (\d+), in its "Other versions" field/)
+    assert.deepEqual(named?.slice(1), otherVersions, 'scripts/plates/README.md, the plate whose page says it in "Other versions"')
     // The grounds, counted the same way: the README's table of grounds gives a number for each.
     for (const ground of GROUNDS) {
         const row = readme.match(new RegExp(`\\| \`${ground}\` \\|[^|]*\\| (\\d+) \\|`))
@@ -1643,15 +1914,18 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.equal(Number(row[1]), Object.values(plates).filter(plate => plate.ground === ground).length, `scripts/plates/README.md, ${ground}`)
     }
 
-    const front = read('README.md').match(/The (\d+) plates are in the public domain;.* A further (\d+) plates have a record and are held back,/)
+    const front = read('README.md').match(/The (\d+) plates are in the public domain; the scans of (\d+) of them are also under a Creative Commons licence.* A further (\d+) plates have a record and are held back,/)
     assert.ok(front, 'README.md no longer has the sentences with the pack\'s numbers')
-    assert.deepEqual(front.slice(1).map(Number), [total, Object.keys(held).length], 'README.md')
+    assert.deepEqual(front.slice(1).map(Number), [total, licensed.length, Object.keys(held).length], 'README.md')
 
     const megabytes = (ids.reduce((sum, id) => sum + plates[id].picture.bytes, 0) / 1e6).toFixed(1)
     const notes = read('CLAUDE.md').replace(/\s+/g, ' ')
     const noted = notes.match(/(\d+) public-domain plates from old bird books \((\d+) birds, (\d+) hummingbirds\) in `assets\/cards\/birds-plates\/<id>\.webp`, ([\d.]+) MB/)
     assert.ok(noted, 'CLAUDE.md no longer has the sentence with the pack\'s numbers')
     assert.deepEqual(noted.slice(1), [total, total - hummingbirds, hummingbirds].map(String).concat(megabytes), 'CLAUDE.md')
+    const more = notes.match(/The scans of (\d+) of them are under a licence that asks for credit, which their credits name .*? Another (\d+) plates have a record and are held back/)
+    assert.ok(more, 'CLAUDE.md no longer has the sentences with the numbers of licensed and of held plates')
+    assert.deepEqual(more.slice(1).map(Number), [licensed.length, Object.keys(held).length], 'CLAUDE.md')
     // And how many of the site's bird and hummingbird cards that is, which the front README and the notes say as a share.
     const cards = json('src/assets/data/master.json').length + json('src/assets/data/hummingbirds.json').length
     const share = `${total} of the ${cards} bird and hummingbird cards (${(100 * total / cards).toFixed(1)}%)`
@@ -1659,6 +1933,137 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.ok(read(path).replace(/\s+/g, ' ').includes(share), `${path} does not say "${share}"`)
     const heldNote = notes.match(/Another (\d+) plates have a record and are held back/)
     assert.equal(Number(heldNote?.[1]), Object.keys(held).length, 'CLAUDE.md: the plates that are held back')
+
+    // The other numbers of that section, each counted here as its sentence means it. Which way a card
+    // faces is read as the beak filter reads it: a card with two birds that face left faces left, and a
+    // card that faces neither way is opposite to no plate. The survey read the plates it picked, which
+    // are the plates whose record has its reading. Some of the numbers are written as a word ("six
+    // plates have it"), which is read as its number. A string is the same as the English one in the
+    // languages whose translations (strings.json) bring no text for it.
+    const side = faces => /^L+$/.test(faces) ? 'L' : /^R+$/.test(faces) ? 'R' : null
+    const credits = Object.values(manifest)
+    const readings = Object.values(plates).filter(plate => plate.plateFaces !== undefined)
+    const WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',
+        'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty']
+    const number = typed => /^\d+$/.test(typed) ? Number(typed) : WORDS.indexOf(typed.toLowerCase())
+    const scannedBy = name => credits.filter(credit => credit.scan === name).length
+    const worker = json('ngsw-config.json').dataGroups.find(group => group.name === 'plates').cacheConfig
+    const sameAsEnglish = string => Object.entries(listed.translations).filter(([language, texts]) => language !== 'about' && !texts[string]).length
+    // The plates that are held back for the licence their page states, by the two reasons the held list gives.
+    const heldFor = reason => Object.keys(held).filter(id => reason.test(held[id].why))
+    const unclear = heldFor(/^The page states a licence without saying clearly whom it asks to be named\./)
+    const uncredited = heldFor(/^The page states a licence that asks for credit, and the record does not hold the credit yet:/)
+    const shareAlike = Object.keys(held).filter(id => /^CC-BY-SA-/.test(held[id].licence ?? ''))
+    // A plate under a licence "came in this way" where its record quotes the page's Flickr review for the licence and
+    // its credit names the library under CC BY 2.0.
+    const fromFlickr = Object.keys(plates).filter(id => plates[id].licence && titleOf(plates[id].licence) === 'CC BY 2.0'
+        && plates[id].licence.author === 'Biodiversity Heritage Library' && plates[id].read.licence.some(entry => entry.field === 'Flickr review'))
+    const sentences = [
+        ['where the plates come from', /(\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive \(/,
+            [from(COMMONS), from(ARCHIVE)]],
+        ['how many credits show no work', /artist · work · year \((\d+) of the (\d+) show no work,/,
+            [credits.filter(credit => !credit.work).length, total]],
+        ['how many credits name who the scan comes from', /\(`scan` in `plates\.json`, (\d+) of the (\d+)\)/,
+            [credits.filter(credit => credit.scan).length, total]],
+        ['which way the survey read the plates', /it calls (\d+) of the (\d+) plates it read opposite to the printed card and (\d+) unclear,/, [
+            readings.filter(plate => side(plate.plateFaces) && side(plate.printedFaces) && side(plate.plateFaces) !== side(plate.printedFaces)).length,
+            readings.length,
+            readings.filter(plate => plate.plateFaces === 'U').length,
+        ]],
+        ['how many plates from Wikimedia Commons the survey picked and how many were found later',
+            /(\d+) of the plates from Wikimedia Commons that have a record were picked by the plate survey [^.]*\. The other (\d+) were found later by the bird's name,/,
+            [FIRST_IMPORT.length, foundByName.length]],
+        ['how many versions the file of Pesquet\'s Parrot has', /Pesquet's Parrot's file \(card (\d+)\) has (\w+),/,
+            Object.keys(everything).filter(id => everything[id].bird === 'Pesquet\'s Parrot').flatMap(id => [Number(id), everything[id].pageSays.versions])],
+        ['how many files found by the bird\'s name were cut with one of the cutter\'s numbers set',
+            /for (\w+) of the files found by the bird's name, one of the cutter's own numbers \(`threshold`[^)]*`holeArea`/,
+            [foundByName.filter(id => ['threshold', 'holeArea'].some(setting => setting in (everything[id].cut ?? {}))).length]],
+        ['when the pictures were cut', /\(the pictures of the first (\d+) were cut on 3 December [^;]*; those of the (\d+) files found later were cut on 5 December/,
+            [FIRST_IMPORT.length, foundByName.length]],
+        ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
+        ['why plates are held back', new RegExp('(\\d+) are held back: (\\d+) whose file was changed after the scan was made '
+            + '\\(the page says so, in its file history or, for card (\\d+), in its "Other versions" field\\), '
+            + '(\\d+) whose file carries a copyright notice in its embedded data \\([^)]*\\), '
+            + '(\\d+) whose page states a licence without saying clearly whom it asks to be named \\([^()]*, card (\\d+), [^()]*\\), '
+            + '(\\d+) whose page states a licence that asks for credit while its record does not hold the credit yet \\([^()]*, card (\\d+), [^()]*\\), '
+            + '(\\d+) whose page says that the plate shows another bird than the card\'s \\(the Emu\'s, card 286: .*?\\), '
+            + '(\\d+) whose cut loses a pale bird with the paper, and (\\d+) whose bird stands in a painted scene\\.'), [
+            Object.keys(held).length, why(/^The file is not the scan as it was made\./), ...otherVersions.map(Number),
+            why(/^The file's embedded data names .* copyright/),
+            unclear.length, ...unclear.map(Number), uncredited.length, ...uncredited.map(Number),
+            why(/^The plate shows another bird than the card's\./), why(/^The cut loses the bird\./), why(/^The plate is a painted scene\./),
+        ]],
+        ['whose scans the plates under a licence are', /The (\d+) plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2\.0,/,
+            [fromFlickr.length]],
+        ['for how many plates under a licence the records hold no other scan', /They hold none for these (\d+),/, [licensed.length]],
+        ['how many plates are under CC BY-SA', /(\w+) plates? of the pack (?:is|are) under CC BY-SA today: the (\w+) candidates? \(card (\d+)\) (?:is|are) held back/,
+            [under('CC BY-SA 4.0'), shareAlike.length, ...shareAlike.map(Number)]],
+        ['how many plates were cut as a trial', /(\w+) such plates from books were cut to see what the cutter makes of them,/,
+            [why(/^The plate is a painted scene\./)]],
+        ['on how many plates the French national library has which name',
+            /"Gallica Digital Library" on (\w+) plates and "Bibliothèque nationale de France" on a third\./, [scannedBy('Gallica Digital Library')]],
+        ['how many plates say that the source notes a copyright', /the (\w+) plates of Cassin's \*Illustrations\*, whose record at the Internet Archive/,
+            [credits.filter(credit => credit.rights === 'notice' && credit.work.startsWith('Illustrations of the Birds')).length]],
+        ['how many plates say that the source states no rights, or when their painter died',
+            /(\w+) plates? of the pack ha(?:s|ve) the first or the third today:/,
+            [credits.filter(credit => credit.rights === 'none' || credit.ground !== 'artist' && credit.last && credit.died).length]],
+        ['how many records name a painter who died less than 100 years ago',
+            /no record of the pack says nothing about rights at all, the (\w+) records? with such a painter (?:is|are) held back,/,
+            [Object.values(everything).filter(plate => plate.evidence?.painter).length]],
+        ['how many plates have the fifth ground', /not "c\."; (\w+) plates have it\./, [credits.filter(credit => credit.ground === 'printed-by-1849').length]],
+        ['how many of those are from Spix\'s book', /\(For the (\w+) from Spix's \*Avium species novae\*/,
+            [credits.filter(credit => credit.ground === 'printed-by-1849' && credit.work === 'Avium species novae').length]],
+        ['how many dropped birds have a record after all', /(\w+) of the birds the review left out have a record after all,/,
+            [Object.keys(decisions.again).filter(id => id !== 'about').length]],
+        ['how the service worker keeps the plates', /\(up to (\d+) entries, (\d+) days\) and served from that cache when the network has not answered within (\d+) s\./,
+            [worker.maxSize, parseInt(worker.maxAge), parseInt(worker.timeout)]],
+        ['how large the credits file is', /`assets\/data\/plates\.json` \((\d+) kB, \d+ kB gzipped\) is not in the bundle\./,
+            [Math.round(readFileSync(join(root, 'src/assets/data/plates.json')).length / 1000)]],
+        ['in how many languages "via" is the English word', /\("Scan" in German and Dutch, "via" in (\w+) languages\)/, [sameAsEnglish('{institution}, via {source}')]],
+    ]
+    for (const [what, sentence, counted] of sentences) {
+        const typed = notes.match(sentence)
+        assert.ok(typed, `CLAUDE.md no longer has the sentence that says ${what}`)
+        assert.deepEqual(typed.slice(1).map(number), counted, `CLAUDE.md, ${what}`)
+    }
+    // "No record of the pack says nothing about rights at all", and a record with such a painter "is held back".
+    assert.deepEqual(Object.keys(plates).filter(id => plates[id].pageSays?.rights === 'none' || plates[id].evidence?.painter), [])
+    // "The 35 plates that came in this way": they are every plate of the pack whose credit names a licence.
+    assert.equal(fromFlickr.length, licensed.length)
+    // "The plates from Wikimedia Commons that have a record": the survey's and those found later are all of them.
+    assert.equal(FIRST_IMPORT.length + foundByName.length, Object.values(everything).filter(plate => plate.source.name === COMMONS).length)
+    // "On a third": the library's other name is on one plate.
+    assert.equal(scannedBy('Bibliothèque nationale de France'), 1)
+    // "The six plates of Cassin's Illustrations": no plate of another book says that the source notes a copyright.
+    assert.deepEqual(credits.filter(credit => credit.rights === 'notice' && !credit.work.startsWith('Illustrations of the Birds')), [])
+    // "180 days" and "within 4 s": the worker's settings are written in days and in seconds.
+    assert.match(`${worker.maxAge} ${worker.timeout}`, /^\d+d \d+s$/)
+    // "Scan" in German and Dutch: the two languages whose translations bring no word for it.
+    assert.deepEqual(Object.keys(listed.translations).filter(language => language !== 'about' && !listed.translations[language].Scan), ['de', 'nl'])
+    // "All of them files of Wikimedia Commons": the credits that show no work.
+    assert.deepEqual(Object.keys(manifest).filter(id => !manifest[id].work && plates[id].source.name !== COMMONS), [])
+    // "The Black Vulture's, card 32, under CC BY-SA 4.0": each plate that is held back for its licence is named with
+    // its bird and with the licence its line of the held list states, and no other line of that list states one.
+    const spoken = licence => licence.replace(/^CC-/, 'CC ').replace(/-(?=\d)/, ' ')
+    for (const id of [...unclear, ...uncredited])
+        assert.ok(notes.includes(`(the ${held[id].bird}'s, card ${id}, under ${spoken(held[id].licence)}`), `CLAUDE.md, the licence of the plate of card ${id}`)
+    assert.deepEqual(Object.keys(held).filter(id => held[id].licence), [...unclear, ...uncredited].sort((a, b) => a - b))
+})
+
+// The README and the project notes say what the Emu's page says of its plate, and say it in the page's
+// own words: the two passages that the Emu's line of decisions.json quotes. The first of them is that
+// line's `words`, which scripts/plates/check-fetched.py finds on the fetched page.
+test('what the README and the project notes say of the Emu\'s page is what its line of the held list quotes', () => {
+    const emu = held['286']
+    assert.equal(emu?.bird, 'Emu', 'the Emu\'s plate is no longer held back: the two texts say it is, and why')
+    const quoted = [...emu.why.matchAll(/"([^"]+)"/g)].map(passage => passage[1])
+    assert.equal(quoted.length, 2)
+    assert.equal(quoted[0], emu.words)
+    for (const path of ['scripts/plates/README.md', 'CLAUDE.md']) {
+        const said = read(path).replace(/\s+/g, ' ').match(/card 286: its page says the plate is "([^"]+)", and that "([^"]+)"\)/)
+        assert.ok(said, `${path} no longer says what the Emu's page says of its plate`)
+        assert.deepEqual(said.slice(1), quoted, path)
+    }
 })
 
 // The offline cache. Listing the plates in the service worker's asset group would put a hash line

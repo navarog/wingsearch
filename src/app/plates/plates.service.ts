@@ -9,6 +9,23 @@ import { PLATES } from '../store/asset-packs'
 /** Why a plate is in the public domain. `scripts/plates/import-plates.py` decides which applies. */
 export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication' | 'printed-by-1849'
 
+/**
+ * A licence that asks for credit, where the page of a plate's scan states one. The site owner
+ * allows Creative Commons Attribution, with or without ShareAlike, and nothing with NC or ND;
+ * `scripts/plates/import-plates.py` holds the records to that.
+ */
+export interface PlateLicence {
+  /** Its short name and its version: "CC BY" and "2.0" */
+  name: string
+  version: string
+  /** The address of the licence's text */
+  url: string
+  /** Whom the licence asks to be named, as the scan's page names them */
+  author: string
+  /** The licence asks that a changed picture is offered under the same licence, and the cut plate is */
+  sameLicence?: boolean
+}
+
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
 export interface PlateCredit {
   artist: string
@@ -22,7 +39,8 @@ export interface PlateCredit {
   scan?: string
   /** The scan's own page at that source: a file page, or the leaf of a book */
   page: string
-  ground: PlateGround
+  /** Why the plate is in the public domain. A plate that rests on its licence alone has none. */
+  ground?: PlateGround
   /**
    * For the `artist` ground: the artist who died last, and when. Beside a ground that rests on a
    * year: the artist who is known to have died less than 100 years ago, which the credit then says.
@@ -36,6 +54,8 @@ export interface PlateCredit {
    */
   rights?: 'none' | 'notice'
   noticeYear?: number
+  /** The licence the scan's page states, beside the ground or in its place */
+  licence?: PlateLicence
   /** Scientific names of other species drawn on the same plate */
   also?: string[]
   /**
@@ -146,6 +166,33 @@ export const scanWords = (credit: Pick<PlateCredit, 'scan'>, translated: string)
   const whole = (text: string) => text.split('{source}').length === 2 && text.split('{institution}').length === 2
   const [before, after] = (whole(translated) ? translated : SCAN_VIA).split('{source}')
   return [before.replace('{institution}', credit.scan), after.replace('{institution}', credit.scan)]
+}
+
+/**
+ * The line of a plate whose scan is under a licence that asks for credit, in English: a key of the
+ * `Other` translation sheet. It names the licence, whose name is the link to its text, and whom
+ * the licence asks to be named, and says that the picture is not the scan as it was: every plate
+ * was cut to the card. The same line stands under a card's plate and in the list of all credits.
+ */
+export const LICENCE_LINE = 'Adapted (cut to the card) from a scan by {author} under {licence}.'
+
+/** What follows that line where the licence asks that a changed picture is offered under the same licence. */
+export const SAME_LICENCE = 'This cut picture is offered under the same licence.'
+
+/** "CC BY 2.0": the words of the link to the licence's text. */
+export const licenceName = (licence: PlateLicence): string => `${licence.name} ${licence.version}`
+
+/**
+ * The words before and after the licence's name in that line, which is a link and so cannot be
+ * part of a text. A translation that has lost the place of the licence or of the name is not
+ * used: the credit a licence asks for would be short of one of them.
+ */
+export const licenceWords = (licence: PlateLicence, translated: string, sameLicence: string): [string, string] => {
+  const whole = (text: string) => text.split('{licence}').length === 2 && text.split('{author}').length === 2
+  const [before, after] = (whole(translated) ? translated : LICENCE_LINE).split('{licence}')
+  // A function, because a name is not a pattern: "$&" in one would otherwise be read as one.
+  const named = (text: string) => text.replace('{author}', () => licence.author)
+  return [named(before), named(after) + (licence.sameLicence ? ` ${sameLicence}` : '')]
 }
 
 /** "(Edward Lear, 1888)" after the `artist` ground, nothing after the others. */

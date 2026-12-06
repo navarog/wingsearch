@@ -1,12 +1,14 @@
 import { Component, Input, inject } from '@angular/core'
 import { BirdCard } from '../../store/app.interfaces'
-import { continentsOf, foodCostIcons, habitatIcons, nestIcon, wingspanText } from '../../store/card-words'
+import {
+  continentsOf, foodCostIcons, habitatIcons, nestIcon, POWER_TITLES, powerIcons, wingspanText
+} from '../../store/card-words'
 import { beakDirectionIcons } from '../../store/fan-art'
 import { TranslatePipe } from '../../translate.pipe'
 
 /**
- * What a bird's card says, a tile each, in the card's own symbols and numbers. On the card's page it
- * stands open beside the card on a wide screen and inside a fold on a phone.
+ * What a bird's card says, a tile each, in the card's own symbols and numbers, and under them the
+ * card's power in words. On the card's page it is inside a fold, which is closed when the page opens.
  */
 @Component({
   standalone: false,
@@ -20,9 +22,9 @@ export class CardTilesComponent {
   @Input()
   card: BirdCard
 
-  // For the one thing a screen reader is told in words. Through the pipe's `transform()` and not
-  // `| translate`: the pipe is pure, so it would not run again when the language file arrives, and on a
-  // card's own address the page is drawn before it has.
+  // For the words a beak that faces neither way is read out with, and the words that open the power.
+  // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again
+  // when the language file arrives, and on a card's own address the page is drawn before it has.
   words(text: string): string {
     return this.translate.transform(text)
   }
@@ -49,5 +51,19 @@ export class CardTilesComponent {
 
   get continents(): { name: string, icon: string }[] {
     return continentsOf(this.card)
+  }
+
+  /** The power's text, in the language of the card; nothing for a bird that has no power. */
+  get power(): string {
+    return this.card.Color && this.card['Power text'] ? String(this.card['Power text']) : ''
+  }
+
+  /** The words the card opens its power with, which say its kind: a brown power is "when activated". */
+  get powerTitle(): string {
+    return this.words(POWER_TITLES[this.card.Color])
+  }
+
+  get powerIcons(): string {
+    return powerIcons(this.card)
   }
 }

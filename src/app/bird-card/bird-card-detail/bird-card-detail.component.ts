@@ -4,17 +4,18 @@ import {
 } from '@angular/core'
 import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog'
 import { Store } from '@ngrx/store'
-import { combineLatest, Observable, Subscription } from 'rxjs'
+import { combineLatest, firstValueFrom, Observable, Subscription } from 'rxjs'
 import { map, take } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard, isHummingbirdCard } from '../../store/app.interfaces'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
-import { beakDirectionIcons, fanArtBeakDiffers, hasFanArtCard } from '../../store/fan-art'
-import { POWER_TITLES, powerIcons } from '../../store/card-words'
+import { CommunityArtService } from '../../fan-art/community-art.service'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
+import { BirdSide, BirdSideService } from '../../bird-side/bird-side.service'
+import { CardPageData } from '../card-page-dialog'
 import { SpeciesLinksService } from '../../species-links/species-links.service'
 import { TranslatePipe } from '../../translate.pipe'
 
-/** Up to this width the page is one column and the card's numbers are folded under one line. */
+/** Up to this width the page is one column, and the rulings a card shares with others are folded under one line. */
 export const PHONE = '(max-width: 760px)'
 
 /**
@@ -40,11 +41,7 @@ const SCROLL_KEYS: Record<string, number> = {
   styleUrls: ['./bird-card-detail.component.scss']
 })
 export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDestroy {
-  data = inject<{
-    card: BirdCard;
-    // Whether the card was opened from a rules question, which is where the bar's way back then leads.
-    fromQuestion?: boolean;
-}>(MAT_DIALOG_DATA)
+  data = inject<CardPageData>(MAT_DIALOG_DATA)
   private store = inject<Store<{
     app: AppState;
 }>>(Store)
@@ -52,6 +49,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private translate = inject(TranslatePipe)
   private plates = inject(PagePlates)
   private species = inject(SpeciesLinksService)
+  private birdSides = inject(BirdSideService)
+  private communityArt = inject(CommunityArtService)
   private dialogRef = inject(MatDialogRef, { optional: true })
   private injector = inject(Injector)
   private zone = inject(NgZone)
@@ -63,6 +62,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   phone = false
   bonusCards$: Observable<BonusCard[]>
   plate$: Observable<Plate | null>
+  /** What old books say about the bird itself, for the few birds the site has it for. */
+  side$: Observable<BirdSide | null>
 
   /**
    * The card, as a list of one. The template draws the card component once per item, keyed by the
@@ -146,6 +147,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     this.cards = [this.data.card]
     this.initBonuses()
     this.plate$ = this.plates.plateOf(this.data.card.id)
+    this.side$ = this.birdSides.sideOf(this.data.card['Scientific name'])
     this.linksAnswer?.unsubscribe()
     this.links.set('pending')
     // The answer comes while this line runs when the language's file is already here, which is every
@@ -167,6 +169,15 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // After `WHOLE_WITHIN` the page shows what it has: a file that never answers must not keep a card
   // from being read. The bird's own picture and the other backgrounds are not waited for: they take no
   // room, so nothing moves when they come. Neither are the species links, whose place is held.
+  //
+  // The file that says which pictures players have sent of the bird is waited for as well: the "Fan
+  // art" part draws them from it, and says from it that a bird has none, so a page shown before it
+  // has answered would change under the reader. It is asked for once a visit, so every card after
+  // the first has the answer at once; a file that cannot be fetched answers too. A request that
+  // does not answer is waited for by the first page of the visit, for that page's own limit, and by
+  // no page after it (`ANSWER_WITHIN` of `CommunityArtService`): the part shows what the file
+  // brings when it comes. The pictures of that part are not waited for: each has its place, at its
+  // own shape, before it arrives.
   //
   // `again` is the card the page already has, come in the visitor's language. A page that is shown is
   // not taken away for it: its words change where they stand, as they did before pages were held back.
@@ -194,14 +205,17 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
         if (!sheet || held !== this.held)
           return
         sheet.getBoundingClientRect()
-        // Not the plate's picture: its place is held, a frame of the shape of what the plate shows.
+        // Not the plate's picture, and not a picture of the "Fan art" part: the plate's place is held, a frame
+        // of the shape of what the plate shows, and the place of each picture of the part at the picture's
+        // shape; those of the part are only asked for when they come near the screen.
         const pictures = Array.from(sheet.querySelectorAll('img'))
-          .filter(picture => !picture.complete && !picture.closest('app-page-plate'))
+          .filter(picture => !picture.complete && !picture.closest('app-page-plate, app-fan-art .piece'))
         const arrived = (picture: HTMLImageElement) => new Promise<void>(done => {
           picture.addEventListener('load', () => done(), { once: true })
           picture.addEventListener('error', () => done(), { once: true })
         })
-        Promise.all([document.fonts?.ready, ...pictures.map(arrived)]).then(frame).then(frame).then(show, show)
+        const playersPictures = firstValueFrom(this.communityArt.art())
+        Promise.all([document.fonts?.ready, playersPictures, ...pictures.map(arrived)]).then(frame).then(frame).then(show, show)
       }, { injector: this.injector })
     })
   }
@@ -250,35 +264,6 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // bird by replacing `data`, so anything worked out once would describe the previous card.
   get hummingbird(): boolean {
     return isHummingbirdCard(this.data.card)
-  }
-
-  get powerTitle(): string {
-    return this.words(POWER_TITLES[this.data.card.Color])
-  }
-
-  get powerIcons(): string {
-    return powerIcons(this.data.card)
-  }
-
-  // The card's own rule: on a coloured power the symbols are drawn in their dark and glowing forms.
-  get powerOnColor(): boolean {
-    return this.data.card.Color !== 'white'
-  }
-
-  get hasFanArtCard(): boolean {
-    return hasFanArtCard(this.data.card)
-  }
-
-  get fanArtBeakDiffers(): boolean {
-    return fanArtBeakDiffers(this.data.card)
-  }
-
-  get fanArtBeakIcons(): string {
-    return beakDirectionIcons(this.data.card['Fan art beak direction'])
-  }
-
-  get regularBeakIcons(): string {
-    return beakDirectionIcons(this.data.card['Beak direction'])
   }
 
   // The heading the dialog always gave the general rulings a card shares with others.

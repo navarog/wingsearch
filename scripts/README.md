@@ -8,7 +8,8 @@ broken script here cannot break the site, and nothing here needs to be fast, her
 free. The one exception is `images/index-extra-assets.sh`, which CI runs into a temp file to
 check that it still reproduces the committed `extra-assets.json`. [bird-art/](bird-art/) is
 not run by a build either, but it is covered by the tests, which run it on pictures they draw
-themselves.
+themselves. And [bird-side/](bird-side/)
+has a generator and a check that CI runs, to hold a part of a few birds' pages to its record.
 
 [docs/](docs/) is run by a data test as well, on the two guide files.
 
@@ -220,6 +221,18 @@ the spec's floors to move with it.
 control query returned before suggestions existed, and is the reference the spec compares
 against. Regenerating it to make a failing spec pass defeats the point of it.
 
+## [bird-side/](bird-side/) — what old books say about a bird
+
+The part "The bird" at the end of a few birds' pages. `specs/` is what each page says and `data/` the
+passages it rests on, copied out of the scans of old books; `make.mjs` writes from the two the files
+the app reads (`src/assets/data/bird-side/`) and the record of every statement (`record/FACTS.tsv`),
+and `check.mjs` holds the pages to that record. Both run in CI, inside `npm run test:data`
+(`test/bird-side.test.mjs`), with no package and no request. `proof/proof.py` proves the passages
+letter for letter against the scans; that one needs the books, which are not in the repository, and
+is run by hand. So is `add-labels.py`, which adds the rows of `labels.txt` to the translation workbooks
+and needs the spreadsheet packages. **Every statement needs its record**: [bird-side/README.md](bird-side/README.md) has
+the rule and how a bird is added.
+
 ## [bird-art/](bird-art/) — pictures players sent
 
 `bird-art.mjs` is the way a bird picture that a player sent through the issue form gets into
@@ -236,6 +249,22 @@ encodes the pictures: no Python, and no dependency the repository did not have. 
 works on local files and asks no server for anything. `test/bird-art.test.mjs` holds the pack's
 pictures, their records and the card data to each other, and `e2e/bird-art.spec.ts` runs the
 commands on shapes it draws when it runs.
+
+The form itself is `.github/ISSUE_TEMPLATE/bird-art.yml`. `form.mjs` reads the issues it makes,
+so the two are one contract (the fields' ids, labels, order and kinds, the two licences, the
+three boxes), and `test/bird-art-form.test.mjs` fails when one side changes without the other.
+`issue-form.mjs` is that test's reader of the form: the repository has no YAML library, so the
+form is written in a small part of YAML and the reader refuses the rest.
+
+## [fan-art/](fan-art/) — the words of a bird's "Fan art" part
+
+`add-strings.py` puts the strings of the "Fan art" part of a bird's page into the `Other` sheet
+of `i18n/template.xlsx`, has `transform/sync-i18n-sheets.py` copy them into every language's
+workbook and regenerates the language JSON; `--check` writes nothing and says what is missing.
+`list-strings.mjs` is where it gets them: what the part's template hands to the translation and
+the sentences of `src/app/fan-art/fan-art-words.ts`. It only adds rows and writes no
+translation. `test/fan-art-section.test.mjs` fails while a string has no row. Both need Node
+22.18 or newer, which runs the part's TypeScript as it is.
 
 ## [daily/](daily/) — the daily puzzle's schedule and words
 

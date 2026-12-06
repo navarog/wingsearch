@@ -2,8 +2,8 @@
 // browser can hold, because they are about files beside the app:
 //
 // - Its words. Every string the page hands to the translation is a row of the `Other` sheet in
-//   every language's workbook, so a translator is shown it; and the fold's line on a phone,
-//   "The card in words", is translated in all eleven.
+//   every language's workbook, so a translator is shown it; and the line of the fold over what the
+//   card says, "The card in words", is translated in all eleven.
 // - Its plate. Where the site has a historical plate for a card and the visitor has chosen the
 //   plates, the page shows it at its end, and asks for the picture only when it comes into view
 //   (page-plate.spec.ts). The service worker must not fetch plates ahead of time either: they are
@@ -30,6 +30,8 @@ const TEMPLATES = [
   'src/app/bird-card/bird-card-detail/bird-card-detail.component.html',
   'src/app/bird-card/card-page-bar/card-page-bar.component.html',
   'src/app/bird-card/card-tiles/card-tiles.component.html',
+  // The "Fan art" part, which holds what the page says of the Fan Art Pack.
+  'src/app/fan-art/fan-art.component.html',
 ];
 const PLATE_TEMPLATE = 'src/app/page-plate/page-plate.component.html';
 const wordsOf = file => [...read(file).matchAll(/words\('((?:[^'\\]|\\.)+)'\)/g)].map(([, text]) => text.replace(/\\'/g, '\''));
@@ -68,9 +70,14 @@ test('the page takes its words from the translation, and the test finds them', (
 // The tiles are the card's symbols and numbers. The site has no translated word for what they are,
 // so a word under a tile would be English in every language until someone translates it: the two
 // they hand over are rows the sheets had before the page, read out for a beak that faces neither way.
+// The row under them is the card's power in the card's own words: its text from the card, and the
+// words that open it from the table of the five kinds, which the card itself is drawn with.
 test('the tiles add no word of their own', () => {
   const tiles = 'src/app/bird-card/card-tiles/card-tiles.component.html';
   assert.deepEqual(wordsOf(tiles).sort(), ['Beak direction', 'Neither']);
+  assert.match(read(tiles), /\{\{powerTitle\}\}/, 'the power\'s row no longer opens with the words of its kind');
+  assert.match(read('src/app/bird-card/card-tiles/card-tiles.component.ts'), /this\.words\(POWER_TITLES\[this\.card\.Color\]\)/,
+    'the words that open the power are no longer the table\'s, read through words()');
   // Nothing written between the tags either: what is left of the template without its tags, its
   // comments and its `{{ }}` and `@` blocks has no letter in it.
   const plain = read(tiles).replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, '').replace(/\{\{[\s\S]*?\}\}/g, '')

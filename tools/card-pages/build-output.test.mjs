@@ -11,7 +11,7 @@ import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs'
 import { join, dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
-  SITE, PREVIEW, RULINGS_FILE, RULINGS_URL, DAILY_FILE, DAILY_URL, DAILY_TITLE, cardUrl, loadCards, previewFile, previewUrl,
+  SITE, PREVIEW, RULINGS_FILE, RULINGS_URL, DAILY_FILE, DAILY_URL, DAILY_TITLE, cardUrl, loadCards, plainText, previewFile, previewUrl,
 } from './card-pages.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
@@ -64,6 +64,26 @@ test('titles and descriptions are unique', () => {
   assert.equal(new Set(titles).size, titles.length)
   const descriptions = all.map(html => first(html, /<meta name="description" content="([^"]*)">/))
   assert.equal(new Set(descriptions).size, descriptions.length)
+})
+
+// In the app a bird's page shows the power on the drawn card, and keeps it in words under a fold
+// that is closed when the page opens. A crawler, a link preview and a reader without JavaScript get
+// this file instead, where nothing is folded: it has to say the power, with its kind in words, once.
+test('every bird\'s page says its power in words, with its kind, once', () => {
+  const KINDS = { brown: 'When activated', white: 'When played', pink: 'Once between turns', teal: 'Round end', yellow: 'Game end' }
+  const words = html => unescape(html.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').replace(/\s+([;:,.])/g, '$1')
+  const birds = pages.filter(({ card }) => card.Color && card['Power text'])
+  assert.ok(birds.length > 600, `birds with a power: ${birds.length}`)
+  for (const { card, html } of birds) {
+    const page = words(first(html, /<app-root>([\s\S]*)<\/app-root>/))
+    const power = words(plainText(card['Power text']))
+    assert.ok(power.length > 10 && KINDS[card.Color], `${card.id}: a power of a kind the page has words for`)
+    assert.equal(page.split(`${KINDS[card.Color]}: ${power}`).length - 1, 1, `${card.id} ${nameOf(card)}: "${KINDS[card.Color]}: ${power}"`)
+    assert.equal(page.split(power).length - 1, 1, `${card.id} ${nameOf(card)}: the power's words a second time`)
+  }
+  // And a bird without one says so, so that the page of no bird is silent about its power.
+  for (const { card, html } of pages.filter(({ card }) => card.CardType === 'Bird' && !card['Power text']))
+    assert.ok(words(first(html, /<app-root>([\s\S]*)<\/app-root>/)).includes('This bird has no power.'), `${card.id} ${nameOf(card)}`)
 })
 
 // /rulings is a route of the app. Pages serves rulings.html for it with status 200; without the

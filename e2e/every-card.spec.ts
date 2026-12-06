@@ -4,7 +4,8 @@ import { test, expect } from './fixtures'
 
 // Every bird and every hummingbird card has a page, and each one is opened here, in English, at
 // both sizes: nothing may reach past its box sideways, no picture may be broken, no heading may be
-// empty and no part may be a heading with nothing under it. Then the cards with the longest
+// empty, no part may be a heading with nothing under it, and the power the drawn card shows is in
+// words once beside it, as the last row under the fold. Then the cards with the longest
 // strings are opened in each of the other languages, and the cards with the widest values at the
 // widths where a page has least room. Last, the same for a visitor who has chosen the historical
 // plates: the page of every card that has a plate, which then has one part more.
@@ -54,7 +55,8 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
     return !!art && new RegExp(`/${id}\\.webp`).test(art.style.backgroundImage)
       && sheet().querySelector('h1')?.textContent === name
       && !sheet().querySelector('.rail.links-pending')
-      && [...sheet().querySelectorAll('img')].every(img => img.complete)
+      // Not the pictures of the fan art, which are asked for when they come near the screen: further down.
+      && [...sheet().querySelectorAll('img')].every(img => img.complete || !!img.closest('app-fan-art .piece'))
       // With the plates chosen: the credit under the page's plate has arrived.
       && (!plate || !!sheet().querySelector('app-page-plate figcaption .credit'))
   }
@@ -72,9 +74,17 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
       await frame()
     }
   }
-  // On a phone the tiles and the related rulings are folded; both are looked at open.
+  // The pictures of the fan art are asked for when their places come near the screen, as a reader gets there.
+  const art = () => [...sheet().querySelectorAll<HTMLImageElement>('app-fan-art .piece img')]
+  for (const picture of art()) picture.scrollIntoView({ block: 'nearest' })
+  while (!art().every(picture => picture.complete)) {
+    if (performance.now() - since > 15000) return [`the fan art on the page of ${name} was not there after 15 s`]
+    await frame()
+  }
+  // What the card says is folded at every width, and on a phone the related rulings are too; both
+  // are looked at open.
   const fold = sheet().querySelector<HTMLDetailsElement>('details.fold')
-  for (const folded of openFold ? sheet().querySelectorAll('details') : []) {
+  for (const folded of sheet().querySelectorAll<HTMLDetailsElement>(openFold ? 'details' : 'details.fold')) {
     if (folded.open) continue
     folded.querySelector('summary').click()
     await frame()
@@ -113,7 +123,8 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
   }
   for (const [selector, what] of [['.tile', 'its tile'], ['app-bonus-strip li', 'its bonus card\'s place'], ['.rules', 'the rulings'],
     ['details.related', 'the related rulings\' fold'], ['.species-links', 'the links under the card'],
-    ['.note', 'the appendix entry'], ['.power', 'the power'], ['.fan-art', 'the Fan Art line'], ['.head', 'the name\'s column'],
+    ['.note', 'the appendix entry'], ['.tiles > .power', 'the power\'s row'], ['.fan-art', 'the Fan Art line'], ['app-fan-art', 'the fan art'],
+    ['app-fan-art .piece', 'a picture of the fan art and its credit'], ['.head', 'the name\'s column'],
     ['.rail', 'the card\'s column'], ['app-page-plate', 'the plate\'s place'], ['app-page-plate figcaption', 'the plate\'s credit']])
     for (const box of paper.querySelectorAll(selector)) within(box, what)
   // The plate: there exactly when the plates are chosen, in a frame of the shape of its bird, its credit
@@ -172,6 +183,36 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
       if (!line.textContent.trim()) found.push('an empty line in the plate\'s credit')
   }
   if (fold?.open && paper.querySelectorAll('.fold .tile').length !== 8) found.push('the open fold does not hold eight tiles')
+  // The fan art: one part on every page, with the way to send a picture, and each picture in a place of its own shape.
+  if (paper.querySelectorAll(':scope > app-fan-art').length !== 1) found.push('the page does not have one "Fan art" part')
+  if (paper.querySelectorAll('app-fan-art .submit a[href^="https://github.com/navarog/wingsearch/issues/new?"]').length !== 1)
+    found.push('the fan art has no way to send a picture')
+  for (const piece of paper.querySelectorAll('app-fan-art .piece')) {
+    const place = piece.querySelector('.frame').getBoundingClientRect()
+    const picture = piece.querySelector('img')
+    if (!picture) found.push('a place of the fan art without its picture')
+    else if (Math.abs(place.height / place.width - picture.naturalHeight / picture.naturalWidth) > 0.02)
+      found.push('a place of the fan art is not its picture\'s shape')
+  }
+
+  // The power: what the drawn card says, in words once beside the card, as the last row under the
+  // fold. A hummingbird card has no power, and its page has no fold. (That the fold is closed when
+  // a page opens is held in card-page.spec.ts: here one page is moved from card to card, and the
+  // fold stays as the test left it.)
+  const said = (el: Element) => (el.textContent + ' ' + [...el.querySelectorAll('img')].map(img => img.alt).join(' '))
+    .replace(/\s+/g, ' ').trim().toLowerCase()
+  const onCard = paper.querySelector('.card-content .power-row .text')
+  const rows = [...paper.querySelectorAll('.power')].filter(row => !row.closest('.card-content'))
+  if (rows.length !== (onCard ? 1 : 0)) found.push(`the power is beside the card ${rows.length} times`)
+  for (const row of rows) {
+    if (!fold || row !== fold.querySelector('.tiles')?.lastElementChild || fold.lastElementChild !== row.closest('app-card-tiles'))
+      found.push('the power is not the last row under the fold')
+    if (said(row.querySelector('.power-text')) !== said(onCard)) found.push('the power\'s row does not say what the card says')
+    if (row.scrollWidth > row.clientWidth) found.push('the power\'s words reach past their row')
+    // A page without the fold is named by the two lines about it, and not by an error of this reading.
+    const [box, frame] = [row.getBoundingClientRect(), fold?.getBoundingClientRect()]
+    if (!frame || !box.height || box.bottom > frame.bottom + 0.5) found.push('the power\'s row is not inside the open fold')
+  }
 
   // Pictures: the ones in the text, and the ones that are backgrounds (the bird itself is one).
   for (const img of paper.querySelectorAll('img'))
@@ -271,9 +312,9 @@ test.describe('the cards with the longest strings, in each other language', () =
       const problems: string[] = []
       for (const card of cards) problems.push(...await visit(page, card, isMobile))
       expect(problems).toEqual([])
-      // The fold's line is in the reader's language.
+      // The fold's line is in the reader's language, at both sizes: the fold is there at every width.
       expect(line, `the ${language} file translates the fold's line`).toBeTruthy()
-      if (isMobile) await expect(page.locator('.card-page details.fold summary')).toHaveText(line)
+      await expect(page.locator('.card-page details.fold summary')).toHaveText(line)
     })
   }
 })
@@ -346,8 +387,9 @@ test.describe('with the historical plates chosen, the page of every card that ha
   }
 
   // The longest credits: the long name of a library, a second species, a library's citation, a hummingbird's,
-  // and the longest of all, from a book with a long title whose credit has a sentence after its ground.
-  const LONGEST = [497, 593, 95, 110, 692, 2002, 2].map(id => WITH_PLATE.find(card => card.id === id))
+  // the longest of a bird's page, from a book with a long title whose credit has a sentence after its ground,
+  // and a bird's and a hummingbird's whose scan is under a licence that asks for credit.
+  const LONGEST = [497, 593, 95, 110, 692, 2002, 2, 269, 2017].map(id => WITH_PLATE.find(card => card.id === id))
   const WIDTHS = [[320, 640], [360, 740], [761, 800], [1024, 768], [1199, 800], [1200, 800], [1423, 800], [1424, 900], [1920, 1080]]
   for (const [width, height] of WIDTHS) {
     test(`${width}px wide: the plates with the longest credits`, async ({ page, isMobile }) => {
