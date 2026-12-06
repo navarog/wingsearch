@@ -302,15 +302,28 @@ and asked for once,
 also after the page was scrolled away from it and back;
 when the browser asks for it is not held (Chromium asks before any scrolling),
 and how far below the first screen its place begins is written into the report.
+On a card's own address that one request is the served page's,
+which has the drawing as a plain picture,
+so the test that holds the part's pictures back opens its card from the list,
+where the part asks for both itself.
 And the page a card's address is served with,
 with scripts switched off,
 must show the part with the same link:
-a credit with its picture drawn over it (the page names the picture inside `<noscript>`),
+a credit with its picture drawn over it,
 the sentence on a bird without a picture,
 a bird with a card in the Fan Art Pack among them,
 nothing of the pack,
 and the beak of the pack's card once,
 before the part.
+The same page in a browser that runs the app is what a visitor is shown until the app has started,
+so one test holds the app's scripts back,
+and at first the stylesheet with them:
+the drawing must be there with its credit,
+220px wide as its own size says,
+with the page no wider than the window;
+with the stylesheet it must stand over its credit;
+and once the app has started and drawn its part,
+the drawing must have been asked for once in all.
 
 [card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) is the one spec that runs in a browser with its scrollbars drawn:
 Playwright starts Chromium with `--hide-scrollbars`,
@@ -345,6 +358,14 @@ or else the sentence "No fan art for this bird yet.",
 then the link to the form and its note,
 and nothing else.
 So a heading, a credit or a note that stands under no picture fails with the card's name, and so does a bird without a picture whose part does not say so.
+The heading,
+the sentence,
+the link and the note are the lines that stand without a picture,
+and each must say its own words and hold nothing else (in the other languages, the words of the page's language):
+a credit that is written into one of them,
+or in the place of its words,
+fails too.
+One test plants such a credit in a copy of two pages' parts, beside the lines and inside them, and requires the rule to name each.
 The line about the beak of a Fan Art Pack card must be on the page of exactly the birds whose pack card has a beak that counts another way,
 which the test reads from the card data's two codes,
 under the fold's line and in sight,
@@ -554,7 +575,9 @@ The tests open the list on a first visit,
 a search that finds nothing,
 the filter panel with its switches off and on (also at 700px wide, and with the header darkened by the keyboard and by the pointer),
 the list of expansions with one switched off,
-a bonus card and a bird's page,
+a bonus card,
+a bird's page,
+and the page of a bird whose Fan Art Pack card faces another way (the line about that beak must be in the page's ink and its note in the page's soft brown),
 and fail on any text on a plain ground that is under its line.
 They also hold "off" to looking off:
 the picture of a count and of an expansion at half strength,

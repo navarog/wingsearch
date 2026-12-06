@@ -195,11 +195,12 @@ the switch's template is under the flag's `@if`,
 and the card data's three columns,
 the strings in every language file,
 the switch's analytics event and its icon are still there.
-`test/card-page.test.mjs` holds two things about a bird's page that are about files beside the app:
+`test/card-page.test.mjs` holds three things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
 with the fold's line translated in all eleven and the tiles handing over no word of their own,
-and no group the worker fetches by itself reaches a plate or the plates' credits,
-and the plates' pictures are kept as a data group and not as hashed files (see "A bird's page").
+no group the worker fetches by itself reaches a plate or the plates' credits,
+and the plates' pictures are kept as a data group and not as hashed files (see "A bird's page"),
+and every colour and the measure that the stylesheet of a part of the page names as the page's own does has the page's value.
 `test/fan-art-section.test.mjs` holds the "Fan art" part of a bird's page to the files beside the app (see "The Fan art part of a bird's page"):
 the link to the issue form names the bird and the card and nothing else,
 for every card,
@@ -472,7 +473,12 @@ and the part on the page a card's address is served with,
 in a browser that runs no script:
 each credit under its picture,
 or the sentence,
-and the beak of the pack's card with the card's facts.
+and the beak of the pack's card with the card's facts;
+and that page in a browser that runs the app,
+with the app's scripts held back:
+the drawing with its credit,
+no wider than it is drawn with the stylesheet held back too,
+and asked for once by the served page and the app's part together.
 `e2e/card-page-scrollbar.spec.ts` is the one spec that runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
 `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
 of the cards with the longest strings in each other language and of the cards with the widest values at more widths between 320px and 1920px,
@@ -1870,6 +1876,7 @@ A bonus card keeps its dialog.
   It is outside the fold and in sight when the page opens: the fold holds what the drawn card says, and this is about a card that is not drawn.
   Every other bird's page, and every hummingbird's, has nothing there.
   Its words are rows the sheets had, read through `words()`, and its styles are in a stylesheet of its own, because the page's is near the size at which the build warns.
+  That stylesheet writes the page's ink, its soft brown and its measure again, as the other parts of the page do theirs; `test/card-page.test.mjs` holds each copy to the page's value.
   The page written at build time says the same in one sentence of words, after the card's facts (`describePackBeak` in `tools/card-pages/card-pages.mjs`).
 - **The bar names the card only while the page's heading is out of view.**
   An `IntersectionObserver` rooted in the scroller,
@@ -2766,7 +2773,9 @@ the list on a first visit,
 a search that finds nothing,
 the filter panel with its switches off and on,
 the list of expansions with one switched off,
-a bonus card and a bird's page.
+a bonus card,
+a bird's page,
+and the line about another beak on the page of a bird that has one.
 Nothing else is held by it: not the rules question page, and not what the historical plates add to a visit (their note, the list of credits, the credit under a plate).
 The bird side of a bird's page is held to the same line by its own spec, `e2e/bird-side.spec.ts`, with every box behind a small "i" opened.
 `e2e/contrast.ts` is the measure: for every text, its colour and each ground under it, at the strength the elements above give them.
@@ -3438,6 +3447,15 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   a place without a picture,
   a part without a picture that does not say so,
   and a sentence that the link does not follow.
+  **The heading,
+  the sentence,
+  the link and the note are the four lines that stand without a picture,
+  so each is held to its own words**:
+  the rule names anything that is put into one of them and a line that says something else,
+  because a credit written into the note,
+  or in the place of its words,
+  is a credit under no picture all the same.
+  The tests hand the rule the words (in the browser test of every card, in the language of the page), and the pages written at build time are held to the same lines letter for letter, the note once.
   The app does not use it.
   `fan-art.spec.ts` draws the part of every bird and hummingbird card and reads it with the rule,
   `e2e/every-card.spec.ts` reads the part of every card's page with it in a browser,
@@ -3502,7 +3520,7 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   the link-preview pictures are drawn from the card,
   which the part's pictures are never on,
   and the page written at build time is the bird's page too,
-  served at the bird's own address (it names the picture for a reader without scripts, see below).
+  served at the bird's own address (see below).
   `test/fan-art-section.test.mjs` fails on an `innerHTML` in the part's template.
 - **Nothing moves when a picture arrives.**
   A picture's place (`.frame`) has the shape of its file from the start (671×1028 for Robbie's drawings, 680×1020 for a player's picture, written in `fan-art.ts`),
@@ -3526,10 +3544,18 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   each picture with its line of credit under it,
   or the sentence that there is nothing,
   and the same link.
-  **The picture is written inside `<noscript>`.**
-  A reader without scripts, for whom that page is the page, gets the picture over its credit.
-  A browser that runs the app does not ask for the picture there, so the app's own part still asks for each picture once.
-  The price is the moment before the app starts in such a browser: the page's text is on screen then, and in it the credit of a bird that has a picture stands without the picture.
+  **The picture is a plain `<img>`, for whoever is shown that page**: a reader without scripts, for whom it is the page, and a browser that runs the app, until the app starts.
+  Inside `<noscript>` only the first of the two would get it, and the second would show the credit of a bird that has a picture without the picture until the app had started.
+  Such a browser asks for the picture while it reads the page,
+  and the app's own part then draws it without asking again:
+  one request for the drawing on a card's own address,
+  in the test browser too,
+  which keeps no file from one request to the next (measured in ten loads at each of the two sizes).
+  **The size written on the picture is the size it is drawn at** (220px wide, `FAN_ART_WIDE`, in the shape of its file) and not the file's:
+  the stylesheet that narrows a picture arrives after the page is first drawn,
+  and the file is 671 or 680px wide,
+  wider than a phone's screen.
+  Until that stylesheet is there the picture and its credit are in one row of the list, and with it the credit stands under the picture.
   Until 6 December 2026 these pages had every credit as text and no picture.
   The beak of the Fan Art Pack's card is one sentence after the card's facts (`renderPackBeak`).
   The generator has its own copy of the words and of the link's function; `test/fan-art-section.test.mjs` holds the two to each other for every card.
