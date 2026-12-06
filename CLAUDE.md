@@ -203,6 +203,22 @@ a card's page or the card data (see "What the service worker keeps for a visit w
 `test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
+`test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card, and says in its comments where each line was read.
+Photographer pays 6 points for 6+ birds:
+the data said 7 from 2020 to December 2026,
+a number that no printed card that was read shows,
+and 6 is what the publisher's Bonus Cards Update Pack prints,
+what the Asia expansion's English card prints on the publisher's photo in the design diary on its page of that expansion,
+what the French card prints on a player's photo,
+and what the publisher says in the answer that ruling 20220610 cites,
+which the test reads in the comments the repository keeps.
+Anatomist has two printings and one row: the row keeps the 7 points for 4+ birds of the base game's card, and its note and ruling 20230110 name the 6 of the Asia expansion's printing.
+The test also holds the other lines of the Update Pack,
+score bands that do not overlap,
+and every translation that keeps the English counts of birds to the English points,
+with the rows that say otherwise listed by name:
+German and Lithuanian say 4 and 7 for Photographer,
+were not checked against a printed card and were left as they are.
 `test/ruling-notes.test.mjs` holds three things about the note beside a ruling that are about files beside the app (see "The note beside a ruling"):
 every ruling the site shows,
 and every row of `rulings.tsv`,
@@ -586,6 +602,14 @@ that nothing the card adds tells one day from another or the day's bird from any
 and that the button moves nothing in a row.
 `e2e/daily-wingspan.spec.ts` holds the number in the wingspan's tile to the line of the points' and the eggs'.
 `e2e/daily-reveal.spec.ts` holds the card in the reveal to the list's card of the same bird, its size at four widths, the text a game shares, and the page standing still while the reveal arrives.
+`e2e/bonus-points.spec.ts` holds the scoring lines of two bonus cards as their dialogs draw them,
+Photographer's 3 and 6 points and Anatomist's 3 and 7,
+and the sentence in Anatomist's note about the Asia expansion's printing:
+once,
+at the note's end,
+and on a first visit at 1280,
+1000 and 390px on screen,
+with a press at the middle of each of its lines landing on the note.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
