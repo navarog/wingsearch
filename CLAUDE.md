@@ -1606,6 +1606,11 @@ So every ruling, in every place the site shows one, has a small mark after its s
   the box can be open while the focus is somewhere else (under the mouse, or after a press in a browser that does not give a pressed button the focus),
   and the dialogs listen on the document's body.
   Heard on the note alone, Escape closed the page behind an open note in those two cases.
+  **The key is stopped and never cancelled** (no `preventDefault`):
+  zone.js keeps one listener of the browser's for all the capturing key listeners of the document,
+  the first of them is the CDK's and is passive,
+  and a key cancelled from there is a console error on the built site,
+  which the unit specs cannot see and every browser test fails on.
   When the focus was on the link it goes back to the mark, and `returning` keeps that from opening the box again.
 - **Another ruling in its place closes it.**
   A bird's page is used again for the next card and its lists keep each place (`track $index`),

@@ -360,6 +360,8 @@ describe('RulingNoteComponent', () => {
 
     afterEach(() => document.body.removeEventListener('keydown', heard))
 
+    // The key is stopped on its way and never cancelled: where the note hears it, the browser
+    // lets no listener cancel a key (see the component), and says so in the console.
     it('closes the open box and goes no further, so that the page behind stays', () => {
       show(LINKED)
       mark().focus()
@@ -367,7 +369,7 @@ describe('RulingNoteComponent', () => {
 
       expect(open()).toBe(false)
       expect(heard).not.toHaveBeenCalled()
-      expect(event.defaultPrevented).toBe(true)
+      expect(event.defaultPrevented).toBe(false)
       expect(document.activeElement).toBe(mark())
     })
 
@@ -396,7 +398,7 @@ describe('RulingNoteComponent', () => {
 
       expect(open()).toBe(false)
       expect(heard).not.toHaveBeenCalled()
-      expect(event.defaultPrevented).toBe(true)
+      expect(event.defaultPrevented).toBe(false)
       expect(document.activeElement).toBe(elsewhere)
     })
 
@@ -410,7 +412,7 @@ describe('RulingNoteComponent', () => {
 
       expect(open()).toBe(false)
       expect(heard).not.toHaveBeenCalled()
-      expect(event.defaultPrevented).toBe(true)
+      expect(event.defaultPrevented).toBe(false)
     })
 
     it('is the page\'s own key again once the box has closed', () => {

@@ -88,12 +88,15 @@ export class RulingNoteComponent implements OnChanges, OnDestroy {
   }
   /**
    * Escape, heard on the document while the box is open and before the page hears it: the dialog
-   * behind listens for the same key on the document's body.
+   * behind listens for the same key on the document's body. The key is stopped and not cancelled.
+   * zone.js keeps one listener of the browser's for all the capturing key listeners of the
+   * document, the first of them is the CDK's own (it watches which device the visitor uses) and
+   * is passive, and a passive listener cannot cancel: the browser writes an error to the console
+   * instead. Escape has nothing to cancel here.
    */
   private readonly escape = (event: KeyboardEvent) => {
     if (event.key !== 'Escape') return
     event.stopPropagation()
-    event.preventDefault()
     const inBox = this.box.nativeElement.contains(document.activeElement)
     this.hide()
     if (!inBox) return
