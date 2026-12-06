@@ -62,10 +62,13 @@ const BARBET = 376
 // species on the plate, a library's citation. And a hummingbird's, which has no sentence about a beak.
 // Of the plates from books: one of the six from the book with the longest title, whose credit also
 // has a sentence after its ground and is the longest of a bird's page, and one with the longest ground.
-// The last two are a bird and a hummingbird whose scan is under a licence that asks for credit,
+// The next two are a bird and a hummingbird whose scan is under a licence that asks for credit,
 // which is one line more (plates-licence.spec.ts holds what that line says): the hummingbird's is
 // the longest of a hummingbird's page.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 401, 269, 2017]
+// The last two have a sentence after their ground that came later: the longest ground with the
+// sentence that the source states no rights, and the sentence about a name that was first given to
+// another bird.
+const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 401, 269, 2017, 656, 99]
 // The languages that have words of their own for the credit.
 const WORDED = ['en', 'de', 'dk', 'es', 'fr', 'jp', 'nl', 'pl', 'pt', 'uk']
 // The four of them whose words take the most room on a phone.
@@ -1215,7 +1218,7 @@ for (const [width, height] of [[390, 844], [320, 568]]) {
           await page.evaluate(() => document.fonts.ready)
           await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
           if (id < 2000) await expect(credit(dialog).locator('.note')).toHaveText(words(BEAK_NOTE))
-          await expect(facts(dialog)).toHaveCount(manifest[id].rights ? 4 : 3)
+          await expect(facts(dialog)).toHaveCount(3 + (manifest[id].rights ? 1 : 0) + (manifest[id].nameOfAnother ? 1 : 0))
           await expect(credit(dialog).locator('.also')).toHaveCount(manifest[id].also ? 1 : 0)
           await credit(dialog).getByRole('button').scrollIntoViewIfNeeded()
 
@@ -1817,7 +1820,8 @@ test('the credits list names every plate, with its artist, who made its scan, it
     target: item.querySelector('a')?.getAttribute('target') ?? '',
   })))
   const written = Object.values(manifest) as {
-    artist: string, work?: string, year: string, source: string, scan?: string, page: string, rights?: string, noticeYear?: number
+    artist: string, work?: string, year: string, source: string, scan?: string, page: string, rights?: string, noticeYear?: number,
+    nameOfAnother?: string
   }[]
   expect(rows.filter(r => !r.bird)).toEqual([])
   expect(rows.map(r => r.credit).sort()).toEqual(written.map(c => [c.artist, c.work, c.year].filter(Boolean).join(' · ')).sort())
@@ -1835,8 +1839,13 @@ test('the credits list names every plate, with its artist, who made its scan, it
     .map(c => c.rights === 'notice' ? noticeOf(c.noticeYear)(text => text) : RIGHTS_NONE)
   expect(aboutRights.length, 'plates whose source gives no statement of rights').toBeGreaterThan(0)
   expect(aboutRights.join(' '), 'a notice without its year').not.toMatch(/[{}]|undefined/)
-  const said = (await dialog.locator('li .fact').allTextContents()).map(text => text.trim()).filter(text => / rights\.$/.test(text))
+  const sentences = (await dialog.locator('li .fact').allTextContents()).map(text => text.trim())
+  const said = sentences.filter(text => / rights\b/.test(text))
   expect(said.sort()).toEqual(aboutRights.sort())
+  // And the sentence that a book's name for the bird was first given to another bird, in the rows whose credit names such a name.
+  const otherNames = written.filter(c => c.nameOfAnother).map(c => namedAs(c.nameOfAnother)(text => text))
+  expect(otherNames.length, 'plates whose book gives the bird a name that was first another bird\'s').toBeGreaterThan(0)
+  expect(sentences.filter(text => / another bird\.$/.test(text)).sort()).toEqual(otherNames.sort())
   expect(rows.filter(r => !r.ground.startsWith('Public domain: '))).toEqual([])
   expect(rows.filter(r => !r.href.startsWith('https://') || r.target !== '_blank')).toEqual([])
   expect(new Set(rows.map(r => r.href)).size, 'one scan per bird').toBe(count)
