@@ -1,0 +1,25 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of this bird’s page in sections, held to the very words read and the words they rest on.",
+ "readings": [
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Sri Lanka frogmouth”, the revision of 29 August 2026: no sentence gives one. Wikidata, item Q1267780, as it stood on 21 August 2026: no wingspan. Blanford, 1895, pp. 196–197: the only measure of a wing is “wing 4·75”; no spread of the wings is given.",
+   "key_sha256": "d14bf3a514115c7cb94ca2f9a20e58d0fd666ec16d36c5af12d5e3561d68b468",
+   "note": "No sentence, box row, caption or list in the article gives a wingspan, and Wikidata lists only P141 and P181, no P2050. Blanford's [size] passage gives only \"wing 4·75\" among tail, tarsus and bill, with no spread, and the account runs over pp. 196–197."
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Sri Lanka frogmouth”, the revision of 29 August 2026: no sentence gives one. Wikidata, item Q1267780, as it stood on 21 August 2026: no mass. Blanford, 1895, pp. 196–197: none.",
+   "key_sha256": "6c03e799ed213a839182ede33b362d0c388f9f7c4c26cad887ce27d3e09a8a2a",
+   "note": "Nothing in the article's sentences, box, captions or lists gives a weight, and Wikidata has no P2067 statement. Blanford's passages, including [size] \"Length about 9; tail 4·5; wing 4·75…\", give no weight."
+  }
+ ]
+}

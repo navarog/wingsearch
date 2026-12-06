@@ -1,0 +1,989 @@
+{
+ "bird": "Cygnus buccinator",
+ "slug": "trumpeter-swan",
+ "name": "Trumpeter Swan",
+ "sources": {
+  "wikipedia": "Trumpeter_swan",
+  "wikidata": "Q733375"
+ },
+ "why": [
+  "The lead is its weight: Wikipedia’s article opens with it (the heaviest living […]), and the size part shows it as a ruler of male, female and the largest male known. Its trumpet call and its near loss stand beside it.",
+  "The article is long and full of figures, so the page shows them: the nest and the eggs, the ages, the numbers of 1933 and 2010. The 1903 book gives the old measures (in the boxes), the old range (the map) and how it came by its name."
+ ],
+ "hero": {
+  "figure": "coues-fig625",
+  "alt": "An old black-and-white picture from the book: three white swans on dark water, two large ones in front and a smaller one behind.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap625"
+  },
+  "credit": "From Coues, 1903, p. 894. The caption says the picture is from “Wild Fowl of North America,” by D. G. Elliot. The picture is signed in its lower left corner: D. G. Elliot and Edwin Sheppard."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "North America’s heaviest bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "big1",
+      "say": "It is the heaviest of North America’s native birds alive today, and the largest waterfowl still living.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "big1b",
+      "say": "The article calls it the world’s heaviest bird that flies, by average weight; a survey of trumpeters in winter put it second, behind the Andean condor.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its cry sounds like a trumpet, and from that it has its name. It is a loud bird, and somewhat musical.",
+      "on": [
+       "wp:Description/p6/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Fewer than 70 wild birds were known by 1933, and it seemed about to die out. Then surveys from the air found several thousand more around the Copper River in Alaska.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "138–165",
+        "unit": "cm",
+        "as": "usually measure 138–165 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "usually",
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "mass",
+        "fig": "7–13.6",
+        "unit": "kg",
+        "as": "typically 7–13.6 kg",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "185–304.8",
+        "unit": "cm",
+        "as": "185 to 304.8 cm",
+        "on": [
+         "wp:lead/p1/s2"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Its bill",
+       "stat": {
+        "id": "bill",
+        "fig": "10.5–12",
+        "unit": "cm",
+        "as": "10.5–12 cm",
+        "on": [
+         "wp:Description/p3/s5"
+        ]
+       },
+       "whose": "No waterfowl in the world has a larger one."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "mass-m",
+         "fig": "10.9–12.7",
+         "unit": "kg",
+         "as": "10.9 to 12.7 kg",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "A female, on average",
+        "stat": {
+         "id": "mass-f",
+         "fig": "9.4–10.3",
+         "unit": "kg",
+         "as": "9.4 to 10.3 kg",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        },
+        "other": true
+       },
+       {
+        "label": "The largest male known",
+        "stat": {
+         "id": "mass-max",
+         "fig": "17.2",
+         "unit": "kg",
+         "as": "17.2 kg",
+         "on": [
+          "wp:Description/p2/s4"
+         ]
+        }
+       }
+      ],
+      "note": "The averages reported differ, possibly with the season, the food and the age of the birds; so each is a span."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is white all over. Its bill is black, large and shaped like a wedge; around the mouth it can have a thin line of salmon-pink.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Young birds, called cygnets, are light grey with pinkish legs; they turn white after about a year.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The mute swan, brought to North America by people, is hardly smaller. It has an orange bill and typically holds its neck curved, while a trumpeter’s is straight.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds on big shallow ponds, lakes that are left in peace, unspoilt wetlands, marshes, and rivers that are wide and slow.",
+      "on": [
+       "wp:Range_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For nesting it likes shallow, clean water with room enough to take off, food it can reach and rely on, and few people or none.",
+      "on": [
+       "wp:Range_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats water plants almost wholly, and now and then insects.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It feeds as it swims; to reach food under water it sometimes tips up or dabbles.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It also digs into the mud under water to get roots and tubers.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In winter, grasses and grain in the fields may be on its menu too.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "Young birds at first also eat small crustaceans, fish eggs, small fish and insects, which give them more protein; over their first few months they change to plants.",
+      "on": [
+       "wp:Diet/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, typically",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "four to six eggs",
+        "on": [
+         "wp:Nesting_and_incubation_behaviour/p3/s1"
+        ],
+        "others": [
+         {
+          "id": "clutch-book",
+          "word": "eggs",
+          "from": "Eggs 2–7, white or whitish",
+          "to": "Eggs 2–7, white or whitish"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on, typically",
+       "stat": {
+        "id": "incub",
+        "fig": "32–37",
+        "unit": "days",
+        "as": "32 to 37 days",
+        "on": [
+         "wp:Nesting_and_incubation_behaviour/p3/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days to build the nest",
+       "stat": {
+        "id": "build",
+        "fig": "11–35",
+        "unit": "days",
+        "as": "11 to 35 days",
+        "on": [
+         "wp:Nesting_and_incubation_behaviour/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "The nest, across",
+       "stat": {
+        "id": "nestw",
+        "fig": "1.2–3.6",
+        "unit": "m",
+        "as": "1.2 to 3.6m",
+        "on": [
+         "wp:Nesting_and_incubation_behaviour/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest commonly has water all round it or near by. That can keep enemies away, and food and water are near when the young hatch.",
+      "on": [
+       "wp:Nesting_and_incubation_behaviour/p1/s3",
+       "wp:Nesting_and_incubation_behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female does most of the sitting on the eggs. About every 20 minutes she stands up, reaches under herself and with her bill rolls the eggs over.",
+      "on": [
+       "wp:Nesting_and_incubation_behaviour/p4/s1",
+       "wp:Nesting_and_incubation_behaviour/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "She leaves only for short breaks of around 20 minutes, and first covers the eggs with plants; if she does not, the male will.",
+      "on": [
+       "wp:Nesting_and_incubation_behaviour/p4/s4",
+       "wp:Nesting_and_incubation_behaviour/p4/s5",
+       "wp:Nesting_and_incubation_behaviour/p4/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Within two days the young can swim, and after two weeks at most they can usually feed themselves.",
+      "on": [
+       "wp:Females/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "They fledge at roughly three to four months of age and mostly stay with their parents through the first full winter of their lives.",
+      "on": [
+       "wp:Females/p2/s5",
+       "wp:Females/p2/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Pairs, calls and courage",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Age when most pairs form",
+       "stat": {
+        "id": "pairage",
+        "fig": "5–7",
+        "unit": "years",
+        "as": "5 to 7 years",
+        "on": [
+         "wp:Courtship_and_mate_choice_behaviours/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "In captivity, lived to",
+       "stat": {
+        "id": "age-c",
+        "fig": "33",
+        "unit": "years",
+        "as": "33 years",
+        "on": [
+         "wp:Predators_and_mortality/p3/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Greatest age known in the wild, at least",
+       "stat": {
+        "id": "age-w",
+        "fig": "24",
+        "unit": "years",
+        "as": "24 years",
+        "on": [
+         "wp:Predators_and_mortality/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Like other swans it often pairs for life. Both parents help to raise the young, but it is mainly the female that sits on the eggs.",
+      "on": [
+       "wp:Courtship_and_mate_choice_behaviours/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The classic trumpet call carries a long way and is the call most often heard. It generally comes when a bird is alarmed or feels in danger, and acts as a warning.",
+      "on": [
+       "wp:Courtship_and_mate_choice_behaviours/p4/s3",
+       "wp:Courtship_and_mate_choice_behaviours/p4/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "When their eggs or young are in danger, parent swans can turn quite fierce. First they bob their heads and hiss; if that fails they fight, beating the enemy with their strong wings.",
+      "on": [
+       "wp:Predators_and_mortality/p2/s1",
+       "wp:Predators_and_mortality/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Adults have beaten enemies as heavy as themselves, such as coyotes.",
+      "on": [
+       "wp:Predators_and_mortality/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "interior North America",
+       "to": "interior North America"
+      }
+     },
+     {
+      "area": "CA-ON",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "Ontario",
+       "to": "Ontario"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "from the Mississippi valley westward",
+       "to": "from the Mississippi valley westward"
+      },
+      "why": "the valley of a river and a direction, not a land; the map’s set has the state of Mississippi, which is not the valley"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "N. to the Fur countries",
+       "to": "N. to the Fur countries"
+      },
+      "why": "a limit (“N. to”), and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "Great Lakes",
+       "to": "Great Lakes"
+      },
+      "why": "lakes, not a land"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range",
+       "from": "Hudson’s Bay",
+       "to": "Hudson’s Bay"
+      },
+      "why": "a bay, not a land"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range",
+       "from": "casual on Atlantic coast",
+       "to": "casual on Atlantic coast"
+      },
+      "why": "a coast; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range",
+       "from": "Breeds N. from Wyoming and the Dakotas",
+       "to": "Breeds N. from Wyoming and the Dakotas"
+      },
+      "why": "a limit (“N. from”): the book says from where northward it breeds, not that it breeds all through those states"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range",
+       "from": "winters from Washington to Arizona, Gulf of Mexico and southern California",
+       "to": "winters from Washington to Arizona, Gulf of Mexico and southern California"
+      },
+      "why": "the ends of a stretch (“from … to”), which are limits: the book does not name the lands between them; the Gulf of Mexico is a sea"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “interior North America”. For those words the map fills the continent, which is more land than the book means; the legend keeps the book’s words.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-USK",
+     "kind": "breeds",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Range_and_habitat/p2/s2",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "not-here",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Range_and_habitat/p3/s5",
+      "from": "Mexico"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "North America and Ontario are filled from a 1903 book. Two lands are marked for words of Wikipedia’s: Alaska, where the most pairs breed, and Mexico, “not here”, where the bird is counted as gone.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding waters lie in the north-west and the middle of North America. Alaska has the most breeding pairs.",
+      "on": [
+       "wp:Range_and_habitat/p2/s1",
+       "wp:Range_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the winter it moves to the southern edge of Canada, to the north-western United States (its eastern part), and to the northern end of the region round Puget Sound in Washington state.",
+      "on": [
+       "wp:Range_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Natural populations fly in V-shaped flocks when they migrate; released ones mostly stay where they are.",
+      "on": [
+       "wp:Range_and_habitat/p2/s4",
+       "wp:Range_and_habitat/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Once its range reached south to southern California and Texas. It is now counted as gone from Mexico.",
+      "on": [
+       "wp:Range_and_habitat/p3/s2",
+       "wp:Range_and_habitat/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Known in the wild by 1933: fewer than",
+       "stat": {
+        "id": "pop33",
+        "fig": "70",
+        "unit": "birds",
+        "as": "70 wild individuals",
+        "on": [
+         "wp:lead/p1/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Wild in North America by 2010",
+       "stat": {
+        "id": "pop10",
+        "fig": "46,000",
+        "unit": "birds",
+        "as": "over 46,000 birds",
+        "on": [
+         "wp:lead/p1/s5"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the 19th century and the early 20th it was hunted heavily: as game or for its meat, for its quills and feathers, and for its soft skin, which went into powder puffs.",
+      "on": [
+       "wp:Near_extinction_and_rediscovery_in_Alaska/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Hudson’s Bay Company took thousands of swans every year; from 1853 to 1877 the total killed was 17,671.",
+      "on": [
+       "wp:Near_extinction_and_rediscovery_in_Alaska/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Reintroductions, done with care by the Trumpeter Swan Society and wildlife agencies, slowly brought the wild population of North America back.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "A young swan is unusually easily poisoned by lead, from swallowing discarded lead shot. In Idaho’s Chain Lakes, where there was mining in the past, 52 swans a year, on average, died from lead between 2005 and 2021.",
+      "on": [
+       "wp:Near_extinction_and_rediscovery_in_Alaska/p1/s2",
+       "wp:Idaho/p1/s1",
+       "wp:Idaho/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Quite possibly no flying bird alive today lays a bigger egg. One weighs about 320 grams, on average.",
+      "on": [
+       "wp:Nesting_and_incubation_behaviour/p3/s4",
+       "wp:Nesting_and_incubation_behaviour/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "They are about a fifth bigger and heavier than the eggs of an Andean condor, a bird of similar weight.",
+      "on": [
+       "wp:Nesting_and_incubation_behaviour/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The swans do not carry building stuff straight to the nest. The male faces the other way and throws it over his shoulder, coming nearer and nearer to the nest.",
+      "on": [
+       "wp:Nesting_and_incubation_behaviour/p2/s2",
+       "wp:Nesting_and_incubation_behaviour/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1701 Antoine de la Mothe Cadillac reported swans in summer on the Detroit River, so many that the rushes they crowded among could be mistaken for lilies.",
+      "on": [
+       "wp:Historical_range/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A writer of 1984 took the report for one of trumpeters that must have been breeding there.",
+      "on": [
+       "wp:Historical_range/p2/s1",
+       "wp:Historical_range/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its second scientific name, buccinator, comes from bucina, a certain kind of military trumpet.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book gives the Latin so: buccinator, a trumpeter; buccina, a trumpet; bucca, the cheek.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "John Richardson, a Scottish naturalist, described it formally in 1831 and coined the name Cygnus buccinator.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book: Lewis and Clark discovered it on the Columbia River in 1805–6 and described it as distinct from the common swan.",
+      "on": [
+       "found"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is also called simply the trumpeter. Its close relative and counterpart is the whooper swan of Eurasia; some authorities have even counted the two as one species.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Minnesota/p1/s1",
+   "why": "a state’s own list (Minnesota: “no longer listed […]” as of 2013), not the Red List and not a status of the species; nothing added to the status tile"
+  },
+  {
+   "on": "wp:Range_and_habitat/p3/s5",
+   "why": "says where the bird is gone from (Mexico; the map leaves that land plain for it): no status on a list, no year"
+  },
+  {
+   "on": "wp:Near_extinction_and_rediscovery_in_Alaska/p2/s3",
+   "why": "history: nearly gone from the United States early in the twentieth century; no status on a list"
+  },
+  {
+   "on": "wp:Historical_range/p2/s1",
+   "why": "one writer’s view of 1984 on how the bird was lost from eastern Canada; no status on a list"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The tundra swan looks more like it but is clearly smaller, and a tundra swan’s neck may be only half as long as a male trumpeter’s.",
+   "on": [
+    "wp:Description/p5/s1",
+    "wp:Description/p5/s2"
+   ],
+   "why": "moved out for length"
+  },
+  {
+   "say": "Mute swans are often found all year in built-up places near people. Trumpeters are usually found only in unspoilt wetlands where people disturb them very little, above all when they breed.",
+   "on": [
+    "wp:Description/p4/s3"
+   ],
+   "why": "moved out for length"
+  },
+  {
+   "say": "It takes leaves and stems alike, of plants under the water and of plants that stand out of it.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "moved out for length"
+  },
+  {
+   "say": "It often feeds by night as well as in daylight.",
+   "on": [
+    "wp:Diet/p1/s6"
+   ],
+   "why": "moved out for length"
+  },
+  {
+   "say": "Some birds find a mate only when nearly 20 years of age. Now and then a male whose mate has died may never take another.",
+   "on": [
+    "wp:Courtship_and_mate_choice_behaviours/p1/s2",
+    "wp:Courtship_and_mate_choice_behaviours/p1/s4"
+   ],
+   "why": "moved out for length"
+  },
+  {
+   "say": "A pair near breeding time calls in a duet. It can start as two solos and grow into calls so nearly together, and so alike in pitch, that the two birds are very hard to tell apart.",
+   "on": [
+    "wp:Courtship_and_mate_choice_behaviours/p4/s6",
+    "wp:Courtship_and_mate_choice_behaviours/p4/s7",
+    "wp:Courtship_and_mate_choice_behaviours/p4/s8"
+   ],
+   "why": "moved out for length"
+  },
+  {
+   "say": "A 1903 book has it winter from Washington to Arizona, the Gulf of Mexico and southern California.",
+   "on": [
+    "range"
+   ],
+   "why": "moved out for length; the words stand in the map’s list"
+  },
+  {
+   "say": "A 1903 book: grown birds are white, with or without a wash of rusty colour on the head; the bill and feet are all black.",
+   "on": [
+    "look"
+   ],
+   "why": "Wikipedia’s line on the look stands; the book’s is in the first layout"
+  },
+  {
+   "say": "A swan’s neck is longer than its body and has 22–24 bones.",
+   "on": [
+    "neck"
+   ],
+   "why": "said of the swans as a group; the page has much of this swan alone"
+  },
+  {
+   "say": "On land, the book says, swans waddle worse than geese.",
+   "on": [
+    "waddle"
+   ],
+   "why": "said of the swans as a group; three fun facts of this swan alone were taken"
+  },
+  {
+   "say": "The book says poets made up the singing of swans.",
+   "on": [
+    "poets"
+   ],
+   "why": "said of the swans as a group"
+  },
+  {
+   "say": "A young bird may have as […] a 40% chance of surviving; a grown one’s chance of living through a year is usually 80 to 100%, unless people hunt it.",
+   "on": [
+    "wp:Predators_and_mortality/p3/s2",
+    "wp:Predators_and_mortality/p3/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Ravens, raccoons, wolverines, bears, coyotes, wolves, pumas and river otters take its eggs.",
+   "on": [
+    "wp:Predators_and_mortality/p1/s1"
+   ],
+   "why": "a long list; the page says how the parents defend the nest"
+  },
+  {
+   "say": "In Ontario 584 birds have […] since 1982; as of 2021 there were between 2,500 and 3,000.",
+   "on": [
+    "wp:Ontario/p1/s1",
+    "wp:Ontario/p1/s3",
+    "wp:Ontario/p1/s5"
+   ],
+   "why": "one province’s numbers; the page gives the continent’s"
+  },
+  {
+   "say": "From 1968 to […] count rose from 3,722 to about 46,225 birds.",
+   "on": [
+    "wp:Range_and_habitat/p1/s4"
+   ],
+   "why": "the opening’s “over 46,000 birds […]” is shown as the figure; 3,722 stands in its sentence without a unit word beside it"
+  },
+  {
+   "say": "Around the Great Lakes a growing population of mute swans, which are not native, competes with it for habitat.",
+   "on": [
+    "wp:Reintroduction/p2/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The birds found in Alaska gave vital stock for bringing the swan back to other parts of its old range.",
+   "on": [
+    "wp:Near_extinction_and_rediscovery_in_Alaska/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It can cross with the whooper swan, and such birds have been seen in the wild.",
+   "on": [
+    "wp:Courtship_and_mate_choice_behaviours/p6/s1"
+   ],
+   "why": "left out for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The article is not at one with itself on the weight’s rank: one sentence calls it, “in terms of […]; the next says one survey of […]. The line under the lead gives both.",
+  "The wingspan: the opening says 185 to 304.8 cm; the Description gives the same centimetres with other feet and inches, and 3.1 m for the largest male known. The centimetres are shown. The 1903 book has “extent 8 feet or more” (243.8 cm, in the box); the game card prints 203 cm (not shown); Wikidata’s 245 cm cites a work this site only links (not shown).",
+  "The length: Wikipedia’s usual 138–165 cm (large males over 180 cm); the 1903 book’s “5 feet or more” (152.4 cm) is in the box.",
+  "The weight: Wikipedia’s figures are shown (typically 7–13.6 kg; reported averages of males 10.9 to 12.7 kg, of females 9.4 to 10.3 kg). Wikidata has 11.4 kg for a grown male and 10.3 kg for a grown female, citing a paper; both fall within Wikipedia’s spans and are not shown a second time.",
+  "The bill and the tarsus have the same figure in the article (10.5–12 cm), in two sentences close together; one of the two may be a slip of the article’s. The page shows the bill’s as the article gives it, and no tarsus.",
+  "The clutch: Wikipedia’s “typically … four to six eggs” is the figure; the 1903 book’s “Eggs 2–7” is in the box. The word “Typically” stands at the head of the sentence, eleven words from the figure, so the generator cannot take it as the figure’s hedge (q). Two second readers doubted the bare “Eggs in a clutch: 4–6 eggs”; the name over the figure now reads “Eggs in a clutch, typically” (and “Days on the eggs, typically” beside it), which the checker’s nesting test does not yet allow (a request is written).",
+  "“Fewer than 70” (by 1933) is the number of wild birds then known; the article says several thousand more were found in Alaska later (the opening says by surveys from the air; another section says a survey of the 1950s). The figure’s name says “known … fewer than”, and the lead tells the finding.",
+  "S1: the book’s “interior North America” fills the continent whole, Mexico with it. Wikipedia: “currently considered extirpated […]” (map_wikipedia: Mexico, “not here”) and “The largest numbers […]” (Alaska, “breeds”). The wintering lands the article names are parts of states or one lake and are not drawn. map_note is true of the book’s map; map_note_s1 is the line for the map with the two fills.",
+  "S3: no sentence of the article names a Red List status or the IUCN. One names a state’s list (Minnesota, “no longer listed […]” as of 2013): listed in status_read, nothing added.",
+  "The third fun fact: that the swans of 1701 on the Detroit River were trumpeters is the judgement of a writer of 1984, as the article reports it (“what must have […]”); the second line says so.",
+  "No food picture: the build has no icon of a water plant, and a picture of grain alone would show the least of its food.",
+  "The article’s sections “Males” and “Females” and parts of the courtship text are written loosely; the page takes from them only what is said plainly (who sits, who builds, when the young swim and fledge)."
+ ]
+}

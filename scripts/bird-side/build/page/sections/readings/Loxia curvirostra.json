@@ -1,0 +1,949 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crossbills have a bill whose tips cross. It lets them get the seeds out of the cones of conifers, and out of other fruits.",
+   "key_sha256": "ba543e0e83143673c1c9d276a2818538fc0012d7a69a594264520cee7a2ca277",
+   "note": "The grounds say 'mandibles, crossed at […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "bill1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of the crossbills that their crossed points are unique among birds.",
+   "key_sha256": "fe3072ea1cded33642d4f0940ad43647e7290ac61de82377be589d68ea91b031",
+   "note": "The 1903 Coues entry for the genus Loxia ('Crossbills') says 'their points crossed (unique among birds)'. The source kind and year match.",
+   "rests_on": [
+    "crossed",
+    "H:g"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "bill2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crossed tips give leverage: with them a crossbill parts the scales of a cone and takes out the seeds it feeds on.",
+   "key_sha256": "8d746c08cbdf8c9bf950ff817cc2f70cf077e263651a9a356155d67e093f19c5",
+   "note": "The line follows 'Using their crossed […]' closely.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "bill3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: in nestlings the points of the bill are not crossed. The bill gets its full shape only when the bird is grown.",
+   "key_sha256": "4f9f02e76739b2fbf1e8e3758438c5596909f90244f0dd4f64fef579df0a058a",
+   "note": "The grounds say 'The conformation is only completed at maturity, for in nestlings the points of the bill are not crossed'. The line keeps both parts, and the source is the 1903 Coues book.",
+   "rests_on": [
+    "nestlings"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is usually red or orange, a female green or yellow, but the colours vary a great deal. Young birds are streaked and greyish-green.",
+   "key_sha256": "1a0d7a92ea601ca0f8d8d22c9e92088a11cf7f5fe4a8a0b5b6d3a1919516fe7a",
+   "note": "'Tend to be' becomes 'usually', which keeps the hedge. 'There is much variation' and 'juveniles are greyish […]' are kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book on the American form: the male’s red is usually tile-red or cinnabar.",
+   "key_sha256": "dc518f942c0d958bd873b9a347e68f367f84fdaeff3d68ad532d00c20278d307",
+   "note": "'It is usually tile-red or cinnabar' is right. But the grounds name only 'the form minor'. 'The American form' is inferred from the book's title and may suggest it is the only American form."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings are brownish-black all over; a similar crossbill, the two-barred, has two bright white bars on each.",
+   "key_sha256": "66590cdf02c7079521100d6dc36b69be9f2ea1a7c44007aa02d53ae2793bcace",
+   "note": "This matches 'two bright white […]' for the two-barred crossbill and 'entirely brownish-black' wings for the red crossbill.",
+   "rests_on": [
+    "wp:Identification/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in conifer forests of many kinds.",
+   "key_sha256": "b7fb74aa132e0f5d9f37f85578661bc0eb08248cd71cf846ce94aa31dca0ce10",
+   "note": "The grounds say 'breed in a […]'. Leaving out 'across North America […]' is allowed.",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside breeding a type may be seen feeding on many kinds of conifer, but each breeds best in only one particular kind of conifer forest.",
+   "key_sha256": "dc2441bc8fe59b8cded57b1697fa10a033a7b3956ff2eeffd4167fd1092ceff8",
+   "note": "The line follows 'may be seen […]' and 'optimal breeding success […]', with the hedges kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conifer seeds are its main food. Where it goes, and where it turns up, is tied very closely to where they are to be had.",
+   "key_sha256": "22b5dd588e6b661bd0b2c97ad30ada202835951aa73aa23fd5184e679f95f6b1",
+   "note": "The grounds say 'movements and occurrence […]'. The line says the same.",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says crossbills feed mostly on pine seeds, which they husk out of the cones with skill.",
+   "key_sha256": "105fd5db184d57cf9bb66691f5285b61fdd747553d56d744ace16f0448279f7e",
+   "note": "Coues 1903: 'feed principally upon pine seeds, which they skilfully husk out of the cones'. This is said of the genus, which matches the line's 'crossbills'.",
+   "rests_on": [
+    "gfood"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tongue works as a scoop at the same time, the book says: it takes the seed or pip laid bare in a pine-cone or a fleshy fruit.",
+   "key_sha256": "2988c8849dce6ad0f4e313c33646c3003b62834a8d1aefab3a39907c78def18a",
+   "note": "Same Coues 1903 page: 'the tongue comes into play at the same time as a scoop to secure the seed or pip thus exposed in a pine-cone or fleshy fruit'.",
+   "rests_on": [
+    "tool"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book counts 3 to 4 eggs for the American form; Wikidata gives a clutch size of 3.5.",
+   "key_sha256": "a72dae48437302891bece1b0ded4a21f2016e70eb01f1109d9a42fb8d1d1b273",
+   "note": "Coues 1903 gives 'eggs 3–4' of the form minor. Wikidata says 'litter size: 3.5', and its stated source is about clutch size, so 'clutch size' is a fair rendering.",
+   "rests_on": [
+    "eggs",
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual nesting time is late summer, from June to September: that is when most kinds of conifer ripen their seeds. But where it finds a good crop of cones it may nest in any month.",
+   "key_sha256": "0d87a28404087c452aff4cf3f9df26816538b7d792c6cab1bc803a6b208edbcb",
+   "note": "'typically nest in […]'. The hedges 'typically' and 'may' are kept.",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p1/s3"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on the American form: it often nests in winter or early spring, when snow still covers the ground.",
+   "key_sha256": "105f03c62cda1bbe1e12a9fd7406c70130e238a2e1e7d5d3ecc5ab75366737d3",
+   "note": "Coues 1903 on minor: 'Nesting often in winter or early spring when snow still covers the ground'. The hedge 'often' is kept.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book: the nest sits in a fork or among the twigs of a tree, on a mass of twigs and strips of bark, and is felted inside with finer stuff.",
+   "key_sha256": "707feda8cceda3af19d9ebd800895ed718d505bade2eab3ff409dfdf54927b34",
+   "note": "Coues 1903: 'nest in forks or among twigs of a tree, founded on a mass of twigs and bark-strips, the inside felted of finer materials'.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is counted a nomad. The seed crop of conifers may differ a great deal from one year to the next, and when the cones fail where it is, it spreads far and wide to feed and to breed.",
+   "key_sha256": "f52d8971bc27e7f14211593810f9525a654102b1fd2e48a59d68bce43eb505eb",
+   "note": "'considered nomadic … conifer seed production […]'. Leaving out 'highly irruptive' is allowed.",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p2/s1"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A few populations stay put and make no great journeys; the Newfoundland crossbill is one.",
+   "key_sha256": "a0539b366bae2df475e0a45a302b711b1ad1eae09f471076b39661b880f2a653",
+   "note": "'A few populations […]'.",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p2/s4"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season birds of different types may gather in one flock, and may also join crossbills of other species.",
+   "key_sha256": "5090e63390dbcfe279eb38f9dfe1bc5c34be818634dfc1c9db2f7e080d1f164e",
+   "note": "'When they are […]'. Both hedges 'may' are kept.",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p2/s5"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book on the American form: its flocks are unwary but timid, and usually include some birds of the other species.",
+   "key_sha256": "26ac8bf171c219d895f05f9f1eb9aaf2582893a4d79fc40f680dc65824d46195",
+   "note": "Coues 1903 on minor: 'in unwary but timid flocks, usually including some individuals of the other species'. The hedges 'usually' and 'some' are kept.",
+   "rests_on": [
+    "flocks"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of all types look essentially the same, but their calls and songs differ slightly. They are typically told apart by a one-note “chip” call, which they give often.",
+   "key_sha256": "cd817efbe601cc1b7547f855377d981d281c19a6c100e5ed76b269e470a5ecea",
+   "note": "Grounds: types \"are essentially […]\" and \"are identified by […]\". The line leaves out that these calls \"differ considerably\", which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s5",
+    "wp:Taxonomy_and_systematics/p2/s6"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It breeds in conifer forests right across Eurasia and North America.",
+   "key_sha256": "028d9a352aea7ac0d2354b5102fd91cfbe6b220202f61539e06c79f0f938e9d2",
+   "note": "Grounds say it breeds \"in a variety […]\". \"Right across\" can be read as the whole of both continents, which is more than plain \"across\" carries."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the British Isles it arrives in numbers only very rarely; writers remarked on such arrivals as far back as the 13th century.",
+   "key_sha256": "be382f7a825cfeabbe4988ff581a1c630ce905cd041edcb3b9ce186aa7913275",
+   "note": "Grounds: \"irruptions in the […]\".",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p3/s1"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Out of these arrivals came lasting colonies of breeding birds: in England in the twentieth century, in Ireland more recently.",
+   "key_sha256": "469c51848702980e3888489c9a0d0de3250df60f25f3ac741b70a3cc5fadae81",
+   "note": "Grounds: irruptions \"led in […]\".",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p3/s2"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In many areas of its range it is counted irregular: it may be there in certain years and absent in others.",
+   "key_sha256": "d62437636572525ace44bd651fd87196a7830525efc4195bd7036f63501a58fc",
+   "note": "Grounds: \"considered irregular because […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p2/s2"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In 1254 a chronicler wrote of wonderful birds, never seen in England before, that came in the fruit season and ate the pips of the apples and no other part.",
+   "key_sha256": "d134902cad2c85ef2758d0d81a79dfa73b3ce0f04c4c1e715cc31cb43d3441d2",
+   "note": "Grounds say the irruption \"was in 1254\" and quote Matthew Paris writing \"In 1254 […] ... appeared\". They do not say he wrote in 1254, yet \"In 1254 a chronicler wrote\" can be read that way. The rest matches \"never before been […] ... but no other part\"."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They had crossed beaks, he wrote, and with them they split the apples as if with forceps or a knife.",
+   "key_sha256": "21cc6bcb7759146b7a863a20a91f8c53a9e7d2f24db65ac0aa22c7f6e65b2f7d",
+   "note": "Grounds: \"the parts of […]\".",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p3/s7"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the subspecies of Cyprus, North Africa and the Balearic islands the males are yellower, and in a Balkan type they are deep purple-pink. That only reflects the differing amounts of pigment in the cones they eat; the pigment passes into the feathers.",
+   "key_sha256": "f3f47e81e1fe370f9facaf2e0289a557d2776e42c5833b018b60a55c1cf6d3a4",
+   "note": "Grounds: \"Balearic, North African […]\". The line's \"only reflects\" stands for \"merely reflects the […] ... transferred to the feathers\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p5/s3"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In captivity the European crossbill is well known to lose its red, says a 1903 book.",
+   "key_sha256": "32c9472424fc8e177d49a6f104b237653424fd35f4e5dee789959ddd429d1488",
+   "note": "Grounds: Coues, Key to North American Birds, 1903, says \"in captivity the European species of which ours is a variety is well known to lose the red tints\". The kind of source and the year match.",
+   "rests_on": [
+    "captive"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In North America it is called the red crossbill, in Europe the common crossbill.",
+   "key_sha256": "c83e13efa7c80cf8009b7ca1c61d04fb4c37d4481217f1e42551c52617c67513",
+   "note": "Grounds: known as \"red […].",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book calls the bird of North America the American Red Crossbill.",
+   "key_sha256": "45e3c8d27ae4eae031f4171eb1b7d9071025699f38980dbc02a462ed69a09b87",
+   "note": "The ground gives \"American Red Crossbill\" only as the name of the form minor. The same book also names a Mexican Crossbill (stricklandi), so calling minor \"the bird of North America\" may say more than the ground carries."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Both of its scientific names are about the bill: Loxia is from loxos, Ancient Greek for “crosswise”, and the Latin curvirostra means “curved bill”.",
+   "key_sha256": "c347d752b20c8f49a18155570ac730e4d31edce2c2fb26d0cd66467a6badfce5",
+   "note": "The ground says Loxia is from loxos, \"crosswise\", and […]\". It does not say that \"crosswise\" refers to the bill, so \"both … are about the bill\" goes a little beyond it."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, described it in 1758.",
+   "key_sha256": "e012b3e30c0294f226714a090f8d0827668c8ffa4cd1740ed7b74c1b9030a1e4",
+   "note": "\"formally described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 10 types have been found so far in North America and 18 in Eurasia. Many keep to one kind of conifer, or to a few that are alike.",
+   "key_sha256": "6b160e72ce3352d023424ffb769a3d8cc3a22114663758407ad325185bbd303a",
+   "note": "\"about 10 North […]\"; the hedges \"about\" and \"so far\" are kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They are called types because a call note is what tells them apart, and it has not yet been proven for all of them that their genes differ.",
+   "key_sha256": "d774b2bd910a8a3daa0cb6b767b2f46c3a4835b89715a241d31d08d72a8b2259",
+   "note": "\"referred to as […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three other crossbills, the Scottish, the parrot and the Cassia, were formerly counted as subspecies of it.",
+   "key_sha256": "1a5ea03efb572707e655740f786b50b4d47f77c348dba1c1259576489f0d377e",
+   "note": "\"parrot, Scottish, and […]\".",
+   "rests_on": [
+    "wp:Identification/p2/s1",
+    "wp:Identification/p2/s2"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Red crossbill”, the revision of 18 November 2026: no sentence speaks of either. Wikidata, item Q26552, as it stood on 20 September 2026: the status alone. Coues, 1903, vol. 1, pp. 384–386: nothing on either.",
+   "key_sha256": "09167021887c92462d3fd0ea3c000d247dc2f43d55da64a203649f1d56d9accc",
+   "note": "No article sentence speaks of a threat or a population trend. Wikidata gives only P141 \"least concern\", which the line names as \"the status alone\", and no book passage speaks of either. The page range 384–386 cannot be checked from the passages."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The length and the wing are a 1903 book’s, for the American form; the spread of the wings is Wikidata’s.",
+   "key_sha256": "628c6e2198f69340c4c7409954bf5e38b81565b1dba31f9bfabc8e54a92d8593",
+   "note": "Coues gives \"Length about 6.00\" and \"wing 3.50\" for the form minor, which match about 15.2 cm and 8.9 cm with the hedge kept. Wikidata gives \"wingspan: 29 centimetre\".",
+   "rests_on": [
+    "len",
+    "wing",
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A tree stands for “pine seeds”, which are a 1903 book’s words.",
+   "key_sha256": "d16ef7116ef0046a07f9fb55234ea49e1cb9a889d62ee174a297c12655d1589f",
+   "note": "\"pine seeds\" is Coues 1903's wording, of the genus. But the picture was never checked against the word (\"held against the word: unread\"), so it is not shown that a tree stands for it."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a 1903 book on North American birds and shows that continent alone. Eurasia, where the line below says it breeds too, is not drawn.",
+   "key_sha256": "5f40baea4a6d2ae651ff508efd6062fec9f826043ed87fdc9101a8a3b9f2d90f",
+   "note": "The map is drawn from Coues's Key to North American Birds, and \"The picture shows: North America\" with Mexico inside it. The article line says \"across North America […] is indeed not drawn."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The crossed bill",
+   "key_sha256": "a2dd774a3f9d39416120f6b77abd7fe17be521ce98cf10c501a2bb55bf97a7d6",
+   "note": "Every statement under the title is about the bill: \"mandibles, crossed at […]\", \"their points crossed (unique among birds)\", the leverage and pliers passages, and the nestling bill.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "crossed",
+    "H:g",
+    "wp:Description/p1/s2",
+    "tool",
+    "nestlings",
+    "cap245"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "647d28cb4e072f919cfa446d011a3093a0747f50fdda19cc2a043a9c647ee7c0",
+   "note": "\"Length about 6.00\" is the bird's length, so \"How long\" names it rightly. 6.00 inches is about 15.2 cm, and the figure keeps the \"about\".",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a 1903 book, for the American form.",
+   "key_sha256": "26c0c4e4c2c5f4cdbe02772c5d8aa631e2ccdf180bb2d891bc04bef3f0b12883",
+   "note": "The source is Coues, Key to North American Birds, 1903, and the figure is given \"of the form minor\". The book's title supports calling minor the American form.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "9f44fe2fde268f221cca7a0de6b4cefd70798223b84ec2d5d4accb380f8a3bcc",
+   "note": "Wikidata says \"wingspan: 29 centimetre\", which is what \"Wings spread\" names.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "d5e16378add806ae58cac3bce6ace01453cdb2ed934b1a7dd3119c7d93aa28cb",
+   "note": "The 29 cm comes from Wikidata's item Q26552, \"wingspan: 29 centimetre\", so calling it Wikidata's figure is right.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "4b8ba7def0d43453ba3e79b1ef260ba9693dd8bc2b3f34636837a861e3415318",
+   "note": "\"Length about 6.00\" is the length, and the row name \"Its length\" claims nothing more.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One wing",
+   "key_sha256": "30ffc26218c13cea13c197ff6a3bab5fb5db6ba0e51df2e61bb47b03e7b2de6f",
+   "note": "Coues gives \"wing 3.50\", the length of a single wing (3.50 in is about 8.9 cm), not the span. \"One wing\" names it rightly.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "d645c715183f02438e75edd5460ac09b2c4339ad4b02be18978149a28eea6f89",
+   "note": "\"wingspan: 29 centimetre\" from Wikidata matches \"Its wings, spread\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "08e2299a0dd19ecd6ee91350ca9081b6bbfffa7017727a788c96460aa21d31cf",
+   "note": "The part holds length, wingspan and wing figures (size) and the plumage and wing-colour statements (look). The title claims nothing beyond these."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "eb221ae85dbb8f8b5b214c81ea536c74ea35a2e9a6eb9ec7b785b7e1cdda062a",
+   "note": "Coues's \"eggs 3–4\" for the form minor gives the number of eggs laid, which is a clutch. The name adds nothing beyond that.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s words, for the American form.",
+   "key_sha256": "8233cc18cf61d901463d9a030664d2311149fba496802e2abd783baddea1fa67",
+   "note": "The ground cites Coues, Key to North American Birds, 1903, p. 386, 'of the form minor', for 'eggs 3–4'. So 'a 1903 book' and 'the American form' are both carried.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a649ac075d38d85f114cf2201c8baccf93be79551c14c6a098ad771d83b81e98",
+   "note": "The lines under it are about nomadic movements, residency, flocking and Coues's 'unwary but timid flocks' (behaviour), and about calls and songs ('chip' calls, voice). The title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p2/s1",
+    "wp:Breeding_and_irruption/p2/s4",
+    "wp:Breeding_and_irruption/p2/s5",
+    "flocks",
+    "wp:Taxonomy_and_systematics/p2/s5",
+    "wp:Taxonomy_and_systematics/p2/s6"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Names and types",
+   "key_sha256": "1b1396e30ef1412461495c19cb0d38ffb174ce9aaf70b402bcee93069e6b23a7",
+   "note": "The lines under it give the common names, Coues's 'American Red Crossbill', the etymology and Linnaeus's description (names), and the call types and former subspecies (types). The title fits what stands under it."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book on the form it calls the American Red Crossbill: the male’s red is usually tile-red or cinnabar.",
+   "key_sha256": "86b6b1e4e19dd3ed312b9528dbb4724176e0e8dd3311c8c8985b4c442283ae14",
+   "note": "Coues 1903, of the form minor ('American Red Crossbill'): 'It is usually tile-red or cinnabar'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "red",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It breeds across Eurasia and North America, in conifer forests.",
+   "key_sha256": "18af0cd5fdcf82ab36a7a161ae7e31078fa137bf4180ce6b7be96bcd087c6a34",
+   "note": "'Red crossbills breed […].'",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A chronicler wrote that in 1254 wonderful birds, never seen in England before, came in the fruit season and ate the pips of the apples and no other part.",
+   "key_sha256": "adc809648bc3b922f8858f2fb13c9b4512a626ddf974b20c67324611a9234511",
+   "note": "Matthew Paris, a chronicler, as cited by Bewick: 'In 1254, in […]'. Dropping 'chiefly in the orchards' is only an omission.",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p3/s3",
+    "wp:Breeding_and_irruption/p3/s5",
+    "wp:Breeding_and_irruption/p3/s6"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "A 1903 book has two forms of it: one it calls the American Red Crossbill, the other the Mexican Crossbill.",
+   "key_sha256": "bb65f465190a753299a62097320eb05ddd9c11ee5e73fb98a924990a4c79c2b3",
+   "note": "The grounds show Coues 1903 naming 'American Red Crossbill' (minor, p. 385) and 'Mexican Crossbill' (stricklandi, p. 386). They do not show that these are the only forms of it the book has, which 'has two forms' can be read to claim."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its scientific names: Loxia is from loxos, Ancient Greek for “crosswise”, and the Latin curvirostra means “curved bill”.",
+   "key_sha256": "eca857e58d6c869f1cf8f0c5e342c943feb28ff8bb30736cd3e49e0280be7435",
+   "note": "'The genus name […]\".'",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a 1903 book on North American birds and shows that continent alone. Eurasia, where the line below says it breeds too, is not drawn.",
+   "key_sha256": "630672fe74c66b69f70eeffd2569788bf01de943d026bdc6fe09e18f7fe71e5a",
+   "note": "The map rule fills only from Coues 1903, Key to North American Birds, and 'The picture shows: North America'. The line beside it says it breeds 'across North America […]', so Eurasia is rightly said to be undrawn."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1669cebffa6d9f09580029e12f7aaec5db2804abb82215db9ae6d83c96e75480",
+   "note": "Under the title stand the length (about 6.00), the wingspan (29 cm), the wing (3.50), the colours of male, female and young, and the dark wings. All are size or look.",
+   "rests_on": [
+    "len",
+    "wd:P2050",
+    "wing",
+    "wp:Description/p1/s3",
+    "red",
+    "H:s",
+    "wp:Identification/p1/s2"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Names and types",
+   "key_sha256": "88fa4b8854edd45a693b3908c959ea4c384e3851b77a4f2e29a947882e0eadd6",
+   "note": "Under the title stand the common names, the 1903 book's forms, the etymology, Linnaeus's description, the call 'types', and the species formerly counted as subspecies. All are names or types, and the title claims nothing more."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A 1903 book calls one form of it the American Red Crossbill and another the Mexican Crossbill.",
+   "key_sha256": "4ec40e82c23e462dc9ca28ba4031913e9e7df1b02479141952e5058e0823f023",
+   "note": "The grounds give \"American Red Crossbill\" for the form minor and \"Mexican Crossbill\" for the form stricklandi, both from Coues, Key to North American Birds, vol. 1, 1903. A book of 1903 is the right kind of source and year.",
+   "rests_on": [
+    "H:s",
+    "H:f"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Names and types",
+   "key_sha256": "f1ed656117b454f4bf061294060eaab8038bbcaa8efac7d954f053422ccba68a",
+   "note": "The lines under the title give the bird's common names, its book names, the meaning of its scientific name and its description, which are names. They also give the call types and the former subspecies, which are types. The title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "H:s",
+    "H:f",
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Identification/p2/s1",
+    "wp:Identification/p2/s2"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "North America is filled from a 1903 book on the birds of that continent; Europe and Asia for one word of Wikipedia’s, “Eurasia”. A land is filled whole, though the bird breeds only in conifer forests.",
+   "key_sha256": "c8040a4c1202c2eca5b33a6ae211a69ffc41ad3eb705e1ea9dc64885e7d4a5a1",
+   "note": "The 1903 Coues 'Key to North American Birds' and the single word 'Eurasia' match the grounds. But the line says the bird 'breeds only in conifer forests', and the sentence says only that red crossbills 'breed […]'; the 'only' is not carried.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "frange",
+    "wp:Breeding_and_irruption/p1/s1",
+    "wp:Breeding_and_irruption/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the areas “Europe” and “Asia” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Eurasia”.",
+   "key_sha256": "d1e24c8bb577045dff6a055149f8b1e52b9231686eaa92d4446ef02b914e34bd",
+   "note": "'Red crossbills breed […]' says the bird breeds across Eurasia, so filling Europe and Asia under 'Breeds' is carried.",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "802",
+   "verdict": "true",
+   "line": "North America is filled from a 1903 book on the birds of that continent; Europe and Asia for one word of Wikipedia’s, “Eurasia”. A land is filled whole, though the bird breeds in conifer forests.",
+   "key_sha256": "2f58535592ddd9c439ac1261f0dbf77d7532bf6428298645e299a49ada6276ae",
+   "note": "The map's North America fills (and the Mexico, United States and Maine fills) rest on Coues, Key to North American Birds, vol. 1, 1903, p. 386. Europe and Asia rest on the single word \"Eurasia\" in \"breed in a […]\", which also carries \"conifer forests\"; the note adds nothing beyond these grounds.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "frange",
+    "wp:Breeding_and_irruption/p1/s1",
+    "wp:Breeding_and_irruption/p1/s1"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "A 1903 book on the American form: its flocks are unwary but timid, and usually include some birds of “the other species”, as the book puts it.",
+   "key_sha256": "10ae19f2180064db36bd32ccc6e4d6844c58fb28b49ae082af369bc384d104a7",
+   "note": "Coues, Key to North American Birds, vol. 1, 1903, p. 386, of the form minor, says \"in unwary but timid flocks, usually including some individuals of the other species\". The line keeps \"usually\" and \"some\", and quotes \"the other species\" as the book's own words.",
+   "rests_on": [
+    "flocks"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Red crossbill”, the revision of 18 November 2026: no sentence speaks of either. Wikidata, item Q26552, as it stood on 20 September 2026: the status alone. Coues, 1903, vol. 1, pp. 384–386: nothing on either.",
+   "key_sha256": "babbe1dde505e94686e313c3a301d52450f1650de39d1889da0e1360fe44113e",
+   "note": "No sentence, list, table, caption or box row of the article speaks of a threat or a population trend; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata gives only P141 least concern, and none of the Coues passages from pp. 384–386 speaks of threats or numbers."
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "0d9a2ab0dc7ecda8857928fe094f965cda33266143db3e73794dec4213992cfb",
+   "note": "The title stands over nomadic and irruptive movements, resident populations and flocking (behaviour), and over differences in calls, songs and \"chip\" calls (voice). It claims nothing beyond these.",
+   "rests_on": [
+    "wp:Breeding_and_irruption/p2/s1",
+    "wp:Breeding_and_irruption/p2/s4",
+    "wp:Breeding_and_irruption/p2/s5",
+    "flocks",
+    "wp:Taxonomy_and_systematics/p2/s5",
+    "wp:Taxonomy_and_systematics/p2/s6"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "fix3",
+   "verdict": "doubt",
+   "line": "A 1903 book counts 3 to 4 eggs for the American form.",
+   "key_sha256": "f09f66f6504deb7cf8160d0e5366e2b1c7bdb93f5b9766f7f59d98b3f8ecd236",
+   "note": "The grounds give 'eggs 3–4' from Coues's 1903 Key to North American Birds, but only 'of the form minor'. Calling it 'the American form' adds that minor is the one American form, which the grounds do not say.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Loxia curvirostra",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "fix4",
+   "verdict": "true",
+   "line": "A 1903 book counts 3 to 4 eggs for the form it calls minor.",
+   "key_sha256": "ede9f9c155ea428bf8a6761cfe08fee612b6f0b5f4f4513429700cc53d5d08d8",
+   "note": "The grounds read \"eggs 3–4\" from Coues, Key to North American Birds, 1903, said of the form minor. The line gives the same span, the right year and a book as the source, and the same form.",
+   "rests_on": [
+    "eggs"
+   ]
+  }
+ ]
+}

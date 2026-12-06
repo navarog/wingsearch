@@ -1,0 +1,51 @@
+{
+ "bird": "Sialia sialis",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Eastern U. S. and Canada",
+   "fact": "map1",
+   "why": "“breeds throughout its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Eastern U. S. and Canada",
+   "fact": "map1",
+   "why": "“breeds throughout its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "lives",
+   "words": "S. Arizona",
+   "fact": "map2"
+  },
+  {
+   "area": "BMU",
+   "kind": "lives",
+   "words": "Bermuda",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "W. often to the Rocky Mts.",
+   "why": "a limit (“W. … to”), and mountains; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "wintering in the Middle States and beyond",
+   "why": "no area of the map’s set has the name “Middle States”; “beyond” is a direction",
+   "fact": "nd2"
+  },
+  {
+   "words": "and southward",
+   "why": "a direction, not a land",
+   "fact": "nd3"
+  }
+ ]
+}

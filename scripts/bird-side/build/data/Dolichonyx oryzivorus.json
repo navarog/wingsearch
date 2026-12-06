@@ -1,0 +1,1165 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Dolichonyx oryzivorus",
+ "common": "Bobolink",
+ "card": {
+  "id": 47,
+  "common": "Bobolink",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 30,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Emily Dickinson wrote poems about these birds as rowdy choristers in her church of nature.",
+  "power": "Lay 1 [egg] on each of your birds with a [ground] nest.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "g",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     13
+    ],
+    [
+     521,
+     13
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "DOLICHO'NYX. (Gr. 8o\\ix6s, dolichos, long; 6W|, onux, claw.) Bobolinks.",
+     "text": "DOLICHO'NYX. (Gr. δολιχός, dolichos, long; ὄνυξ, onux, claw.) Bobolinks.",
+     "differences": [
+      {
+       "text_layer": "8o\\ix6s",
+       "scan": "δολιχός"
+      },
+      {
+       "text_layer": "6W|",
+       "scan": "ὄνυξ"
+      }
+     ]
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Dolichonyx, “one remarkable species”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "of": "of the genus",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     20
+    ],
+    [
+     521,
+     22
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "D. oryzi'vorus. (Gr. opv^a, oruza, Lat. oryza, rice; roro, I devour. Fig. 314.) BOBOLINK. Meadow-wink. Maybird. Skunk Blackbird, Northern States. Reed-bird, Middle States. Rice-bird and Butter-bird, Southern States",
+     "text": "D. oryzi'vorus. (Gr. ὄρυζα, oruza, Lat. oryza, rice; voro, I devour. Fig. 314.) BOBOLINK. Meadow-wink. Maybird. Skunk Blackbird, Northern States. Reed-bird, Middle States. Rice-bird and Butter-bird, Southern States",
+     "differences": [
+      {
+       "text_layer": "opv^a",
+       "scan": "ὄρυζα"
+      },
+      {
+       "text_layer": "roro",
+       "scan": "voro"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "D. oryzivorus, “Bobolink”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "song",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     39
+    ],
+    [
+     521,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "The \"delirious song,\" which has stimulated so many poets to the exercise of their versifying craft, is only heard while the males are trooping their way to their breeding-grounds, and before the midsummer change of feather.",
+     "text": "The “delirious song,” which has stimulated so many poets to the exercise of their versifying craft, is only heard while the males are trooping their way to their breeding-grounds, and before the midsummer change of feather.",
+     "differences": [
+      {
+       "text_layer": "\"delirious song,\"",
+       "scan": "“delirious song,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "genus",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     18
+    ],
+    [
+     521,
+     19
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "One remarkable species noted for the peculiar changes of plumage and the \" mad music\" of the ^; abundant iu marsh and meadow of eastern U. S.",
+     "text": "One remarkable species noted for the peculiar changes of plumage and the “mad music” of the ♂; abundant in marsh and meadow of eastern U. S.",
+     "differences": [
+      {
+       "text_layer": "\" mad music\"",
+       "scan": "“mad music”"
+      },
+      {
+       "text_layer": "^;",
+       "scan": "♂;"
+      },
+      {
+       "text_layer": "iu marsh",
+       "scan": "in marsh"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "may",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 522,
+   "page": "466",
+   "lines": [
+    [
+     522,
+     4
+    ],
+    [
+     522,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 522,
+     "page": "466",
+     "text_layer": "In May, the vivacious, voluble, and eccentric \"Bobolinks\" pass North, spreading over meadows of the Middle and Northern States from the Atlantic to Kansas and Dakota, perfecting their black dress, and breeding in June and July.",
+     "text": "In May, the vivacious, voluble, and eccentric “Bobolinks” pass North, spreading over meadows of the Middle and Northern States from the Atlantic to Kansas and Dakota, perfecting their black dress, and breeding in June and July.",
+     "differences": [
+      {
+       "text_layer": "\"Bobolinks\"",
+       "scan": "“Bobolinks”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 522,
+   "page": "466",
+   "lines": [
+    [
+     522,
+     6
+    ],
+    [
+     522,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 522,
+     "page": "466",
+     "text_layer": "After the midsummer change the \"Eeed-bird\" or \" llice-bird \" comes back, thronging the marshes in immense flocks with Blackbirds, has simply a clinking Bote, feeds on wild oats and rice, to which it is highly destructive while the grain is in the milk, becomes extremely fat, and is accounted a great delicacy for the table, as well as a pest in the field.",
+     "text": "After the midsummer change the “Reed-bird” or “Rice-bird” comes back, thronging the marshes in immense flocks with Blackbirds, has simply a clinking note, feeds on wild oats and rice, to which it is highly destructive while the grain is in the milk, becomes extremely fat, and is accounted a great delicacy for the table, as well as a pest in the field.",
+     "differences": [
+      {
+       "text_layer": "\"Eeed-bird\" or \" llice-bird \"",
+       "scan": "“Reed-bird” or “Rice-bird”"
+      },
+      {
+       "text_layer": "clinking Bote",
+       "scan": "clinking note"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "names",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 522,
+   "page": "466",
+   "lines": [
+    [
+     522,
+     14
+    ],
+    [
+     522,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 522,
+     "page": "466",
+     "text_layer": "The names \" Bobolink \" and \" Meadow- wink \" are in imitation of its cry; \" Skunk Blackbird \" notes the resemblance in ccdor to the obnoxious quadruped.",
+     "text": "The names “Bobolink” and “Meadow-wink” are in imitation of its cry; “Skunk Blackbird” notes the resemblance in color to the obnoxious quadruped.",
+     "differences": [
+      {
+       "text_layer": "\" Bobolink \" and \" Meadow- wink \"",
+       "scan": "“Bobolink” and “Meadow-wink”"
+      },
+      {
+       "text_layer": "\" Skunk Blackbird \"",
+       "scan": "“Skunk Blackbird”"
+      },
+      {
+       "text_layer": "ccdor",
+       "scan": "color"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "night",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 522,
+   "page": "466",
+   "lines": [
+    [
+     522,
+     16
+    ],
+    [
+     522,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 522,
+     "page": "466",
+     "text_layer": "The migrations are performed mostly at night, when in May and early September one may hear the mellow metallic \"chink\" of the invisible passengers.",
+     "text": "The migrations are performed mostly at night, when in May and early September one may hear the mellow metallic “chink” of the invisible passengers.",
+     "differences": [
+      {
+       "text_layer": "\"chink\"",
+       "scan": "“chink”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "winter",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 522,
+   "page": "466",
+   "lines": [
+    [
+     522,
+     13
+    ],
+    [
+     522,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 522,
+     "page": "466",
+     "text_layer": "In the West Indies, where this bird retires in winter, as it does also to Central and South America",
+     "text": "In the West Indies, where this bird retires in winter, as it does also to Central and South America",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extm",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     48
+    ],
+    [
+     521,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "^: Length 7.00-7.50; extent 11.50-12.25",
+     "text": "♂: Length 7.00–7.50; extent 11.50–12.25",
+     "differences": [
+      {
+       "text_layer": "^:",
+       "scan": "♂:"
+      },
+      {
+       "text_layer": "7.00-7.50",
+       "scan": "7.00–7.50"
+      },
+      {
+       "text_layer": "11.50-12.25",
+       "scan": "11.50–12.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "11.50–12.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "29.2–31.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extf",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     49
+    ],
+    [
+     521,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "9: Length (5.50-7.00; extent 10.50-11.25",
+     "text": "♀: Length 6.50–7.00; extent 10.50–11.25",
+     "differences": [
+      {
+       "text_layer": "9: Length (5.50",
+       "scan": "♀: Length 6.50"
+      },
+      {
+       "text_layer": "6.50-7.00",
+       "scan": "6.50–7.00"
+      },
+      {
+       "text_layer": "10.50-11.25",
+       "scan": "10.50–11.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up"
+   ],
+   "label": "Extent, female",
+   "value": "10.50–11.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "26.7–28.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     50
+    ],
+    [
+     522,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "Chiefly eastern U. S. and Can-",
+     "text": "Chiefly eastern U. S. and Can",
+     "differences": [
+      {
+       "text_layer": "and Can-",
+       "scan": "and Can"
+      }
+     ]
+    },
+    {
+     "leaf": 522,
+     "page": "466",
+     "text_layer": "ada; X. to 54° in the region of the Saskatchewan, W. not ordinarily beyond the central plains, but occurs in Montana, Idaho, Washington, Utah, Nevada, etc. Winters wholly extralimital; breeds mainly in about the northern half of its N. Am. range, but sometimes S. to the Gulf States.",
+     "text": "ada; N. to 54° in the region of the Saskatchewan, W. not ordinarily beyond the central plains, but occurs in Montana, Idaho, Washington, Utah, Nevada, etc. Winters wholly extralimital; breeds mainly in about the northern half of its N. Am. range, but sometimes S. to the Gulf States.",
+     "differences": [
+      {
+       "text_layer": "X. to 54°",
+       "scan": "N. to 54°"
+      }
+     ],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 522,
+   "page": "466",
+   "lines": [
+    [
+     522,
+     18
+    ],
+    [
+     522,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 522,
+     "page": "466",
+     "text_layer": "Nest on the ground or close to it, artfully concealed in the grass, composed of weed stems, grasses, and finer materials",
+     "text": "Nest on the ground or close to it, artfully concealed in the grass, composed of weed stems, grasses, and finer materials",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 522,
+   "page": "466",
+   "lines": [
+    [
+     522,
+     20
+    ],
+    [
+     522,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 522,
+     "page": "466",
+     "text_layer": "eggs 4-7, usually 5 or 6",
+     "text": "eggs 4–7, usually 5 or 6",
+     "differences": [
+      {
+       "text_layer": "4-7",
+       "scan": "4–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n519/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap314",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     52
+    ],
+    [
+     521,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "Fio 314 —Bobolink, jf, reduced.",
+     "text": "Fig. 314. — Bobolink, ♂, reduced.",
+     "differences": [
+      {
+       "text_layer": "Fio 314 —Bobolink, jf,",
+       "scan": "Fig. 314. — Bobolink, ♂,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexg",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     13
+    ],
+    [
+     521,
+     14
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "Sexes unlike, but only in the breeding season: ^ black, buff, and white; 9 brownish and yellowish.",
+     "text": "Sexes unlike, but only in the breeding season: ♂ black, buff, and white; ♀ brownish and yellowish.",
+     "differences": [
+      {
+       "text_layer": "^ black",
+       "scan": "♂ black"
+      },
+      {
+       "text_layer": "9 brownish",
+       "scan": "♀ brownish"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tailg",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     16
+    ],
+    [
+     521,
+     17
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "Tail stiffened, with rigid very acute feathers, almost like a Woodpecker's, shorter than wing.",
+     "text": "Tail stiffened, with rigid very acute feathers, almost like a Woodpecker’s, shorter than wing.",
+     "differences": [
+      {
+       "text_layer": "Woodpecker's",
+       "scan": "Woodpecker’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "dress",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     27
+    ],
+    [
+     521,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "The faultless full dress of black, white, and buff is worn only for a brief period; and even in spring and summer, nn)St males are found to have yellowish t<juches in the black, especially of the under parts.",
+     "text": "The faultless full dress of black, white, and buff is worn only for a brief period; and even in spring and summer, most males are found to have yellowish touches in the black, especially of the under parts.",
+     "differences": [
+      {
+       "text_layer": "nn)St males",
+       "scan": "most males"
+      },
+      {
+       "text_layer": "t<juches",
+       "scan": "touches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "change",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     32
+    ],
+    [
+     521,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "The change occurs in spring by aptosochromatism, without moult; the yellow ends of the feathers are dro))ped, bringing the black to the surface.",
+     "text": "The change occurs in spring by aptosochromatism, without moult; the yellow ends of the feathers are dropped, bringing the black to the surface.",
+     "differences": [
+      {
+       "text_layer": "dro))ped",
+       "scan": "dropped"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "fall",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     41
+    ],
+    [
+     521,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "<J in fall, 9 > J^nd young, entirely difl'erent in color: Yellowish-brown above, brownish-yellow below",
+     "text": "♂ in fall, ♀, and young, entirely different in color: Yellowish-brown above, brownish-yellow below",
+     "differences": [
+      {
+       "text_layer": "<J in fall, 9 > J^nd young",
+       "scan": "♂ in fall, ♀, and young"
+      },
+      {
+       "text_layer": "difl'erent",
+       "scan": "different"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenm",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     48
+    ],
+    [
+     521,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "^: Length 7.00-7.50",
+     "text": "♂: Length 7.00–7.50",
+     "differences": [
+      {
+       "text_layer": "^:",
+       "scan": "♂:"
+      },
+      {
+       "text_layer": "7.00-7.50",
+       "scan": "7.00–7.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "7.00–7.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.8–19.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenf",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 521,
+   "page": "465",
+   "lines": [
+    [
+     521,
+     49
+    ],
+    [
+     521,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 521,
+     "page": "465",
+     "text_layer": "9: Length (5.50-7.00",
+     "text": "♀: Length 6.50–7.00",
+     "differences": [
+      {
+       "text_layer": "9: Length (5.50",
+       "scan": "♀: Length 6.50"
+      },
+      {
+       "text_layer": "6.50-7.00",
+       "scan": "6.50–7.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n518/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "6.50–7.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "16.5–17.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "song",
+     "genus",
+     "may",
+     "food",
+     "names",
+     "night",
+     "winter",
+     "extm",
+     "extf",
+     "range",
+     "nest",
+     "eggs",
+     "cap314",
+     "sexg",
+     "tailg",
+     "dress",
+     "change",
+     "fall",
+     "lenm",
+     "lenf"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "song",
+  "genus",
+  "may",
+  "food",
+  "names",
+  "night",
+  "winter",
+  "extm",
+  "extf",
+  "range",
+  "nest",
+  "eggs",
+  "cap314",
+  "sexg",
+  "tailg",
+  "dress",
+  "change",
+  "fall",
+  "lenm",
+  "lenf"
+ ]
+}

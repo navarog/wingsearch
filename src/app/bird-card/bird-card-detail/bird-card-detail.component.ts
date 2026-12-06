@@ -62,7 +62,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   phone = false
   bonusCards$: Observable<BonusCard[]>
   plate$: Observable<Plate | null>
-  /** What old books say about the bird itself, for the few birds the site has it for. */
+  /** The part about the bird itself (what Wikipedia, Wikidata and old books say of it), for the birds the site has it for. */
   side$: Observable<BirdSide | null>
 
   /**
@@ -295,9 +295,20 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // a click beside the card always did. The button has to be pressed there and let go there as well: a
   // click on the page is also what a browser reports when a selection of text is dragged out of the
   // sheet and let go beside it, and when one is begun beside the sheet and let go on the text.
+  //
+  // A press beside an open box of the part about the bird closes the box, which the browser sees to. It
+  // is not also a press on the page's background, wherever beside the box it lands.
   onPress(event: MouseEvent) {
-    this.pressedOnBackground = event.target === event.currentTarget
+    this.pressedOnBackground = event.target === event.currentTarget && !this.boxOpen()
     this.releasedOnBackground = false
+  }
+
+  private boxOpen(): boolean {
+    try {
+      return !!this.content?.nativeElement.querySelector(':popover-open')
+    } catch {
+      return false                // a browser that does not know such boxes opens none
+    }
   }
 
   onRelease(event: MouseEvent) {

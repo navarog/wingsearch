@@ -1,0 +1,47 @@
+{
+ "about": "The five fixed lines that say what a Red List status means are this site’s own wording (they have no pinned source: no page of the IUCN’s was read). Each was read once by a second reader in a fresh context, who judged by what it knows of the Red List’s categories whether the line is true and plain. The checker holds the lines of the generator to the SHA-256 kept here.",
+ "read": "2026-12-05",
+ "round": "1",
+ "lines": [
+  {
+   "status": "least concern",
+   "line": "Least Concern: the Red List’s name for a species that is not threatened, and not close to it.",
+   "sha256": "38ccc0c642cf416a27e0c80d887046a2b5d82844264be1837d5652479c1203c9",
+   "verdict": "true",
+   "plain": "yes",
+   "note": ""
+  },
+  {
+   "status": "near threatened",
+   "line": "Near Threatened: the Red List’s name for a species that is not threatened now, but close to it.",
+   "sha256": "23d1f08a5354c2fd783e88e62ab8bcfb393194a75be4a3040c9ec4c0a23bb4db",
+   "verdict": "true",
+   "plain": "yes",
+   "note": "The category also covers species likely to become threatened soon. 'Close to it' covers that fairly."
+  },
+  {
+   "status": "vulnerable",
+   "line": "Vulnerable: the Red List’s name for a species at high risk of dying out in the wild.",
+   "sha256": "57161d7b5df6f309668eb2d2918c1254282389df31dffebdf3e4b4f01bf6e4d6",
+   "verdict": "true",
+   "plain": "yes",
+   "note": ""
+  },
+  {
+   "status": "endangered",
+   "line": "Endangered: the Red List’s name for a species at very high risk of dying out in the wild.",
+   "sha256": "fd658fb8737b67b589e39b89e8be50d33101b0a23d4132b424e676c76a13ceae",
+   "verdict": "true",
+   "plain": "yes",
+   "note": ""
+  },
+  {
+   "status": "critically endangered",
+   "line": "Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.",
+   "sha256": "a071e9354ddadf7083e5a4ef967685193823fffce94a9cced359a53d44464338",
+   "verdict": "true",
+   "plain": "yes",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,816 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Meliphaga lewinii",
+ "common": "Lewin's Honeyeater",
+ "card": {
+  "id": 305,
+  "common": "Lewin's Honeyeater",
+  "set": "oceania",
+  "points": 5.0,
+  "wingspan_cm": 29,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Artist John Lewin came to New South Wales in 1800 to record the birds and insects there.",
+  "power": "Choose 1 other player. You both gain 1 [nectar] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [
+  {
+   "name": "Ptilotis lewinii",
+   "kind": "scientific, an older name",
+   "from": "Wikidata, item Q657063 (Lewin’s Honeyeater), statement “original combination”: Ptilotis lewinii; read on 4 Dec 2026. Wikidata’s data is under CC0 1.0"
+  }
+ ],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 517,
+   "page": "503",
+   "lines": [
+    [
+     517,
+     1
+    ],
+    [
+     517,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 517,
+     "page": "503",
+     "text_layer": "Sp.306. PTILOTIS LEWINII, Swainson. Lewin’s Honny-narter.",
+     "text": "Sp. 306. PTILOTIS LEWINII, Swainson. Lewin’s Honey-eater.",
+     "differences": [
+      {
+       "text_layer": "Sp.306.",
+       "scan": "Sp. 306."
+      },
+      {
+       "text_layer": "Honny-narter",
+       "scan": "Honey-eater"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Ptilotis lewinii, Swainson, “Lewin's Honey-eater”: the card's bird under its older name",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "gould1865-1",
+   "leaf": 516,
+   "page": "502",
+   "lines": [
+    [
+     516,
+     12
+    ],
+    [
+     516,
+     12
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 516,
+     "page": "502",
+     "text_layer": "Genus PTILOTIS, Swainson.",
+     "text": "Genus PTILOTIS, Swainson.",
+     "differences": []
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Ptilotis, Swainson: the group the book puts this bird in",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n515/mode/1up",
+   "of": "of the genus",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 517,
+   "page": "503",
+   "lines": [
+    [
+     517,
+     26
+    ],
+    [
+     517,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 517,
+     "page": "503",
+     "text_layer": "It is not celebrated for the richness of its notes or for the volubility of its song, but its presence, when not visible among the foliage, is always to be detected by the loud ringing whistle note, which it continually pours forth during the months of spring and summer.",
+     "text": "It is not celebrated for the richness of its notes or for the volubility of its song, but its presence, when not visible among the foliage, is always to be detected by the loud ringing whistle note, which it continually pours forth during the months of spring and summer.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lewin",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 517,
+   "page": "503",
+   "lines": [
+    [
+     517,
+     7
+    ],
+    [
+     517,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 517,
+     "page": "503",
+     "text_layer": "This bird is certainly the Meliphagu chrysotis of Lewin’s “ Birds of New Holland,” where it is beautifully figured",
+     "text": "This bird is certainly the Meliphaga chrysotis of Lewin’s “Birds of New Holland,” where it is beautifully figured",
+     "differences": [
+      {
+       "text_layer": "Meliphagu",
+       "scan": "Meliphaga"
+      },
+      {
+       "text_layer": "“ Birds",
+       "scan": "“Birds"
+      }
+     ]
+    },
+    {
+     "leaf": 517,
+     "page": "503",
+     "text_layer": "I shall, therefore, adopt the specific name Lew?nit proposed for it by Swainson.",
+     "text": "I shall, therefore, adopt the specific name Lewinii proposed for it by Swainson.",
+     "differences": [
+      {
+       "text_layer": "Lew?nit",
+       "scan": "Lewinii"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "common",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 517,
+   "page": "503",
+   "lines": [
+    [
+     517,
+     14
+    ],
+    [
+     517,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 517,
+     "page": "503",
+     "text_layer": "The Yellow-eared Honey-eater is very common in New South Wales, where it inhabits the thick brushes. I found it especially abundant in all parts of the river Hunter, as well as on the Liverpool and other ranges. No examples came under my notice in South Australia, and I do not believe that. it extends so far to the westward.",
+     "text": "The Yellow-eared Honey-eater is very common in New South Wales, where it inhabits the thick brushes. I found it especially abundant in all parts of the river Hunter, as well as on the Liverpool and other ranges. No examples came under my notice in South Australia, and I do not believe that it extends so far to the westward.",
+     "differences": [
+      {
+       "text_layer": "that. it",
+       "scan": "that it"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tame",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 517,
+   "page": "503",
+   "lines": [
+    [
+     517,
+     21
+    ],
+    [
+     517,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 517,
+     "page": "503",
+     "text_layer": "It prefers low shrubby trees to those of a larger growth. I have often been permitted to approach within a few yards of it while threading the dense brushes without causing it the least alarm.",
+     "text": "It prefers low shrubby trees to those of a larger growth. I have often been permitted to approach within a few yards of it while threading the dense brushes without causing it the least alarm.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 517,
+   "page": "503",
+   "lines": [
+    [
+     517,
+     24
+    ],
+    [
+     517,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 517,
+     "page": "503",
+     "text_layer": "Like the rest of its genus, this species feeds on insects, the pollen of flowers, and occasionally fruits and berries.",
+     "text": "Like the rest of its genus, this species feeds on insects, the pollen of flowers, and occasionally fruits and berries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 518,
+   "page": "504",
+   "lines": [
+    [
+     518,
+     3
+    ],
+    [
+     518,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 518,
+     "page": "504",
+     "text_layer": "I found a nest of this species in a gully under the Liverpool range; it was placed in the thickest part of one of the creeping plants which overhung a small pool of water; like that of the rest of the genus, it was cup-shaped in form, suspended by the brim, and very neatly made of sticks and lined with very fine twigs",
+     "text": "I found a nest of this species in a gully under the Liverpool range; it was placed in the thickest part of one of the creeping plants which overhung a small pool of water; like that of the rest of the genus, it was cup-shaped in form, suspended by the brim, and very neatly made of sticks and lined with very fine twigs",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n517/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n517/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 518,
+   "page": "504",
+   "lines": [
+    [
+     518,
+     8
+    ],
+    [
+     518,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 518,
+     "page": "504",
+     "text_layer": "the eggs are two in number, of a pearly white spotted with purplish brown, the spots forming a zone at the larger end; they are eleven and a half lines long by eight lines broad.",
+     "text": "the eggs are two in number, of a pearly white spotted with purplish brown, the spots forming a zone at the larger end; they are eleven and a half lines long by eight lines broad.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n517/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n517/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 518,
+   "page": "504",
+   "lines": [
+    [
+     518,
+     12
+    ],
+    [
+     518,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 518,
+     "page": "504",
+     "text_layer": "Upper surface olive-green; under surface the same colour but paler; behind the ears an oval spot of fine yellow; region of the eyes blackish; below the eye a narrow stripe of yellow; bill black at the tip, yellow at the base; legs purplish fleshcolour; irides dark lead-colour; gape white.",
+     "text": "Upper surface olive-green; under surface the same colour but paler; behind the ears an oval spot of fine yellow; region of the eyes blackish; below the eye a narrow stripe of yellow; bill black at the tip, yellow at the base; legs purplish flesh-colour; irides dark lead-colour; gape white.",
+     "differences": [
+      {
+       "text_layer": "fleshcolour",
+       "scan": "flesh-colour"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n517/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n517/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "gbrush",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 516,
+   "page": "502",
+   "lines": [
+    [
+     516,
+     26
+    ],
+    [
+     516,
+     29
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 516,
+     "page": "502",
+     "text_layer": "while the P. chrysotis, P. chrysops, and P. fusca are almost entirely confined to the brushes and seek honey and insects from among the hanging festoons of Tecoma and other beautiful creepers.",
+     "text": "while the P. chrysotis, P. chrysops, and P. fusca are almost entirely confined to the brushes and seek honey and insects from among the hanging festoons of Tecoma and other beautiful creepers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n515/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n515/mode/1up"
+   ],
+   "of": "of three species of the genus, P. chrysotis among them",
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "gsize",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 516,
+   "page": "502",
+   "lines": [
+    [
+     516,
+     29
+    ],
+    [
+     516,
+     33
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 516,
+     "page": "502",
+     "text_layer": "The members of this group are principally Australian, but some inhabit New Guinea and the adjacent islands; they are generally alike in plumage, but the females are smaller than the males, and the young assume the adult livery from the nest.",
+     "text": "The members of this group are principally Australian, but some inhabit New Guinea and the adjacent islands; they are generally alike in plumage, but the females are smaller than the males, and the young assume the adult livery from the nest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n515/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n515/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "syn1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 517,
+   "page": "503",
+   "lines": [
+    [
+     517,
+     3
+    ],
+    [
+     517,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 517,
+     "page": "503",
+     "text_layer": "Meliphaga chrysotis, Lewin, Birds of New Holl., pl. 5.",
+     "text": "Meliphaga chrysotis, Lewin, Birds of New Holl., pl. 5.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "syn2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 517,
+   "page": "503",
+   "lines": [
+    [
+     517,
+     4
+    ],
+    [
+     517,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 517,
+     "page": "503",
+     "text_layer": "Piilotis lewinii, Swains. Class. of Birds, vol. ii. p. 326.",
+     "text": "Ptilotis lewinii, Swains. Class. of Birds, vol. ii. p. 326.",
+     "differences": [
+      {
+       "text_layer": "Piilotis",
+       "scan": "Ptilotis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "syn3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 517,
+   "page": "503",
+   "lines": [
+    [
+     517,
+     5
+    ],
+    [
+     517,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 517,
+     "page": "503",
+     "text_layer": "Spot-eared Creeper, Shaw, Gen. Zool., vol. viii. p. 244.",
+     "text": "Spot-eared Creeper, Shaw, Gen. Zool., vol. viii. p. 244.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "syn4",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 517,
+   "page": "503",
+   "lines": [
+    [
+     517,
+     6
+    ],
+    [
+     517,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 517,
+     "page": "503",
+     "text_layer": "Ptilotis chrysotis, Gould, Birds of Australia, fol., vol. iv. pl. 32.",
+     "text": "Ptilotis chrysotis, Gould, Birds of Australia, fol., vol. iv. pl. 32.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 517,
+   "page": "503",
+   "lines": [
+    [
+     517,
+     31
+    ],
+    [
+     518,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 517,
+     "page": "503",
+     "text_layer": "The sexes are alike in colour, but the female presents the same disparity of size that is observable between the sexes of the other species of the genus; the young at an early age",
+     "text": "The sexes are alike in colour, but the female presents the same disparity of size that is observable between the sexes of the other species of the genus; the young at an early age",
+     "differences": []
+    },
+    {
+     "leaf": 518,
+     "page": "504",
+     "text_layer": "assume the plumage of the adults, but the colour is not so rich or decided.",
+     "text": "assume the plumage of the adults, but the colour is not so rich or decided.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n516/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n517/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice",
+     "lewin",
+     "common",
+     "tame",
+     "food",
+     "nest",
+     "eggs",
+     "look",
+     "gbrush",
+     "gsize",
+     "syn1",
+     "syn2",
+     "syn3",
+     "syn4",
+     "sexes"
+    ]
+   }
+  }
+ },
+ "left_out": [
+  {
+   "part": "plate",
+   "why": "the handbook has no pictures"
+  },
+  {
+   "part": "measurements",
+   "why": "the account gives none but the size of the eggs, in lines"
+  }
+ ],
+ "dropped": [],
+ "uses": [
+  "voice",
+  "lewin",
+  "common",
+  "tame",
+  "food",
+  "nest",
+  "eggs",
+  "look",
+  "gbrush",
+  "gsize",
+  "syn1",
+  "syn2",
+  "syn3",
+  "syn4",
+  "sexes"
+ ]
+}

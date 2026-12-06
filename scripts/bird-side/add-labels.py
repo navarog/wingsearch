@@ -1,25 +1,28 @@
 #!/usr/bin/env python3
-"""Adds the labels of the bird side to the translation workbooks.
+"""Adds the fixed words of the bird pages to the translation workbooks.
 
-The site's own words under "The bird" are the lines of labels.txt, and each is a row of the Other
-sheet of every workbook. The workbooks are binary and several branches edit them, so the rows are
-added by a script that can be run again and not by hand: on a newer master, take master's
-i18n/*.xlsx and src/assets/data/i18n/*.json and run this once more.
+The site's own words in the part about the bird are the lines of build/page/sections/labels-approved.txt,
+which comes in with the pages (take-in.py), and each is a row of the Other sheet of every workbook. The
+workbooks are binary and several branches edit them, so the rows are added by a script that can be run
+again and not by hand: on a newer master, take master's i18n/*.xlsx and src/assets/data/i18n/*.json and
+run this once more. take-in.py says when a newer hand-over brings a line that has no row yet.
 
     scripts/bird-side/add-labels.py            # template, every language workbook, the language JSON
     scripts/bird-side/add-labels.py --check    # report what is missing, write nothing
 
 It does three things, each a no-op when already done:
 
-  1. appends the labels that i18n/template.xlsx lacks to its Other sheet, in the order of
-     labels.txt (the English text is the key; the Translated cell is left empty);
+  1. appends the lines that i18n/template.xlsx lacks to its Other sheet, in the order of the list
+     (the English text is the key; the Translated cell is left empty);
   2. runs scripts/transform/sync-i18n-sheets.py, which copies the template's new Other rows into
      every language workbook;
   3. runs scripts/transform/run.py language-to-json, which regenerates src/assets/data/i18n/*.json.
 
-It only ever adds: a label taken out of labels.txt keeps its row until the row is removed by hand.
-A label nobody has translated is shown in English. The books' words are not labels and are not
-translated.
+It only ever adds: a line that leaves the list keeps its row until the row is removed by hand. (The
+rows of the first layout of this part that the pages in sections no longer draw are still there.)
+A line nobody has translated is shown in English. A page's own texts, its statements, its titles and
+the books' words, are no rows and are not translated: of what a page marks as a label the site hands
+to its translation only what the page's file names under "labels", which are lines of this list.
 
 Needs the transform group of scripts/requirements.txt (openpyxl, pandas, simplejson).
 """
@@ -44,9 +47,9 @@ def load(path, name):
 
 
 def labels():
-    """The labels of labels.txt, in its order: every line that is not empty and not a comment."""
-    with open(os.path.join(HERE, 'labels.txt'), encoding='utf-8') as f:
-        return [line.strip() for line in f if line.strip() and not line.startswith('#')]
+    """The lines of the approved list, in its order. A line is a label as it stands: the list has no comments."""
+    with open(os.path.join(HERE, 'build', 'page', 'sections', 'labels-approved.txt'), encoding='utf-8') as f:
+        return [line for line in f.read().split('\n') if line.strip()]
 
 
 def main():

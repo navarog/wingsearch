@@ -1,0 +1,77 @@
+{
+ "bird": "Anthus spragueii",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Central portions of the U. S.",
+   "fact": "map1"
+  },
+  {
+   "area": "US-ND",
+   "kind": "breeds",
+   "words": "breeding in profusion in Dakota",
+   "fact": "map2"
+  },
+  {
+   "area": "US-SD",
+   "kind": "breeds",
+   "words": "breeding in profusion in Dakota",
+   "fact": "map2"
+  },
+  {
+   "area": "US-MT",
+   "kind": "breeds",
+   "words": "Montana",
+   "fact": "map3"
+  },
+  {
+   "area": "CA-AB",
+   "kind": "breeds",
+   "words": "Alberta",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-SK",
+   "kind": "breeds",
+   "words": "Saskatchewan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-MB",
+   "kind": "breeds",
+   "words": "Manitoba",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "adjoining British Provinces",
+   "why": "no area of the map’s set has that name, and the book does not say here which provinces it means",
+   "fact": "nd1"
+  },
+  {
+   "words": "from E. edge of the high Central Plains to the Rocky Mts.",
+   "why": "limits told by plains and a mountain range, not areas of the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "from the valleys of the Red River of the North and of the Saskatchewan",
+   "why": "a limit told by the valleys of two rivers; a river’s valley is no area of the map’s set (the set’s Saskatchewan is a province)",
+   "fact": "nd3"
+  },
+  {
+   "words": "to Texas and the table lands of Mexico",
+   "why": "a limit (“to”): the book says how far the range reaches, not that the bird lives all through Mexico; Texas lies inside the land already filled",
+   "fact": "nd4"
+  },
+  {
+   "words": "accidental in South Carolina",
+   "why": "the book says it came there by accident, not that it lives there",
+   "fact": "nd5"
+  }
+ ]
+}

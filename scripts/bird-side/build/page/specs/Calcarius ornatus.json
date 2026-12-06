@@ -1,0 +1,411 @@
+{
+ "bird": "Calcarius ornatus",
+ "slug": "chestnut-collared-longspur",
+ "name": "Chestnut-collared Longspur",
+ "works": [
+  "coues1903"
+ ],
+ "cite_every_page": true,
+ "intro": {
+  "id": "form",
+  "say": "The book also calls it the Black-shouldered Longspur and the White-tailed Longspur. Some facts below it tells of the bird’s whole genus or family; the small “i” beside each fact says which.",
+  "on": [
+   "H:s",
+   "H:g",
+   "H:fam"
+  ]
+ },
+ "hero": {
+  "figure": "coues-fig265",
+  "alt": "An old black-and-white drawing: a small bird with a dark breast and a striped head, standing on the ground among low plants.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap265"
+  },
+  "credit": "From Coues, 1903, p. 399. The caption names L. A. Fuertes."
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "In the breeding season it sings as it flies. It rises to a great height and lets itself down with its wings held like parachutes.",
+    "on": [
+     "flight"
+    ]
+   },
+   "more": {
+    "id": "ff1q",
+    "quote": "flight",
+    "from": "they curiously resemble butterflies",
+    "to": "when so engaged."
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "The name of its genus comes from the Latin calcar, a spur. The book explains it by the hind claw, lengthened and straightened.",
+    "on": [
+     "H:g"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "In flight its “white tail” is very easy to see.",
+    "on": [
+     "flighttail",
+     "whitetail"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "The male wears his full dress only in the breeding season. Afterwards the grey ends of the feathers veil his collar and the black of his head and belly.",
+    "on": [
+     "veiled"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "Its nest is on the ground, sunk level with the surface.",
+    "on": [
+     "nest"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its song is weak and twittering, but pleasing.",
+   "on": [
+    "song"
+   ],
+   "why": "kept in reserve"
+  },
+  {
+   "say": "The young are covered with whitish down.",
+   "on": [
+    "young"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "The birds flock as soon as the young are fairly on the wing, and leave the northern prairies in October.",
+   "on": [
+    "song"
+   ],
+   "why": "on the page under “Where it lives”"
+  },
+  {
+   "say": "It usually lays 4 eggs.",
+   "on": [
+    "eggs"
+   ],
+   "why": "kept in reserve"
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "delapouite/plant-seed",
+    "word": {
+     "id": "eat1",
+     "word": "fam_food",
+     "from": "seed-eaters",
+     "to": "seed-eaters"
+    },
+    "whose": true
+   }
+  ],
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "The book says of the whole family of the finches that they are all seed-eaters.",
+     "on": [
+      "fam_food",
+      "H:fam"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb2",
+     "say": "Many of the family, it says, also feed much on buds, fruits and other soft plant matter, and on insects.",
+     "on": [
+      "fam_food"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb3",
+     "none": "The book does not say what this one bird eats.",
+     "looked": "Coues, 1903, vol. 1, pp. 399–400, the bird’s own account: no food named."
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "len"
+  },
+  "bars": [],
+  "wingspan": {
+   "id": "span",
+   "number": "ext"
+  },
+  "weight": {
+   "id": "weight",
+   "none": "The book we read for this bird gives no weight in its account of it.",
+   "looked": "Coues, 1903, vol. 1, pp. 399–400: none. Wikidata, item Q927367, the copy fetched on 4 December 2026 at 21:05 UTC: one mass, 2.03 gram, marked “birth weight”; none of a grown bird."
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "The male in full dress has a neck collar of intense chestnut and a black crown.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "In full dress his breast and belly are glossy black, often mixed with deep rusty or mahogany feathers.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "The female is rather smaller. The book calls her “an obscure bird”, but with much white in the tail.",
+     "on": [
+      "female"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look4",
+     "say": "The young are covered with whitish down.",
+     "on": [
+      "young"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": "CAN",
+     "kind": "lives",
+     "word": {
+      "id": "map1",
+      "word": "range",
+      "from": "British America",
+      "to": "British America"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "word": {
+      "id": "map2",
+      "word": "range",
+      "from": "U. S.",
+      "to": "U. S."
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "word": {
+      "id": "map3",
+      "word": "range",
+      "from": "Mexico",
+      "to": "Mexico"
+     }
+    },
+    {
+     "area": [
+      "US-ND",
+      "US-SD"
+     ],
+     "kind": "breeds",
+     "word": {
+      "id": "map4",
+      "word": "range",
+      "from": "breeds in profusion on prairies of Dakotas",
+      "to": "breeds in profusion on prairies of Dakotas"
+     }
+    },
+    {
+     "area": "US-MT",
+     "kind": "breeds",
+     "word": {
+      "id": "map5",
+      "word": "range",
+      "from": "Montana",
+      "to": "Montana"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "range",
+      "from": "interior plains",
+      "to": "interior plains"
+     },
+     "why": "plains, not an area of the map’s set; the three lands the book names with them are filled as whole areas, not only their plains (Canada, the main part of the United States, Mexico)"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "range",
+      "from": "whole Upper Missouri and Saskatchewan regions",
+      "to": "whole Upper Missouri and Saskatchewan regions"
+     },
+     "why": "regions, which the book names without saying where they end; such a region is no area of the map’s set, whose Missouri is a state and whose Saskatchewan is a province"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "range",
+      "from": "S. to Kansas or farther",
+      "to": "S. to Kansas or farther"
+     },
+     "why": "a limit (“S. to”): the book says how far south it breeds, not that it breeds all through that state"
+    },
+    {
+     "word": {
+      "id": "nd4",
+      "word": "range",
+      "from": "has occurred in Massachusetts",
+      "to": "has occurred in Massachusetts"
+     },
+     "why": "the book says it has occurred there, not that it lives there"
+    },
+    {
+     "word": {
+      "id": "nd5",
+      "word": "range",
+      "from": "rarely W. of the Rocky Mts.",
+      "to": "rarely W. of the Rocky Mts."
+     },
+     "why": "a side of a mountain range, not an area of the map’s set"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "The book says “interior plains” of three lands; the map fills each land whole. “British America” is drawn as Canada, “U. S.” as the United States without Alaska and Hawaii, “Dakotas” as North Dakota and South Dakota: the site’s own matches.",
+   "on": [
+    "range"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It is a bird of the interior plains of British America, the United States and Mexico.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "It breeds in great numbers on the prairies of the Dakotas and Montana, and of the whole Upper Missouri and Saskatchewan regions.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "The birds flock as soon as the young are fairly on the wing, and leave the northern prairies in October.",
+     "on": [
+      "song"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv4",
+     "say": "It has occurred in Massachusetts, and is rarely found west of the Rocky Mountains.",
+     "on": [
+      "range"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "Its second name, ornatus, is Latin for “adorned”.",
+     "on": [
+      "H:s"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its English names in the book",
+  "list": [
+   {
+    "year_of": "coues1903",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "Chestnut-collared Longspur.",
+      "to": "Chestnut-collared Longspur."
+     },
+     {
+      "id": "name2",
+      "word": "H:s",
+      "from": "Black-shouldered Longspur.",
+      "to": "Black-shouldered Longspur."
+     },
+     {
+      "id": "name3",
+      "word": "H:s",
+      "from": "White-tailed Longspur.",
+      "to": "White-tailed Longspur."
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "What it eats is from the book’s account of the family (“They are all granivorous — seed-eaters, but many feed extensively on buds, fruits, and other soft vegetable substances, as well as on insects.”); the bird’s own account names no food. The tile shows the family’s word, the lines under it say whose it is, and a note says that the book is silent on this one bird.",
+  "The map fills Canada, the United States (without Alaska and Hawaii) and Mexico whole for the book’s “interior plains, British America and U. S. and Mexico”: the Arctic, both coasts and the south of Mexico with them. The legend keeps the book’s words and the line beside the map says so.",
+  "“British America” is drawn as Canada, “U. S.” as the map set’s “United States (main part)”, “Dakotas” as North Dakota and South Dakota: the site’s own matches, from general knowledge, not from a source. British America of the book’s day also held lands that are not in Canada’s shape of today or were joined to it later.",
+  "“Whole Upper Missouri and Saskatchewan regions” is not drawn, although the map’s set has a state named Missouri and a province named Saskatchewan: the book names regions and does not say where they end. (The writer took them for the country along two rivers; a second reader pointed out that the book does not write “river”, and the reason on the page no longer says so.) If the owner wants the province filled as “Breeds”, it is one line in the spec (put to the owner as a decision; ruled 5 Dec 2026: it stands as built).",
+  "“S. to Kansas or farther” is a limit and is not drawn; Kansas lies inside the United States, which is filled as “Lives”.",
+  "The length and the wingspan are the book’s usual ranges (“Length 5.75–6.00, rarely 6.25; extent 10.25–10.75, rarely 11.00”); the “rarely” figures are not drawn. Each range is drawn as two bars from the same start. The figures close the book’s description of the male in full dress. The page first gave them as the bird’s; after a second reading both labels say “male”, the ruler’s rows read “A male” and “A male’s wings, spread”, and the passages were cut anew with their mark (“♂, in full dress: … Length 5.75–6.00, rarely 6.25”). The book gives the female no figures of her own: a second reader of the print noted that it says of her only that she is rather smaller, about the lesser of the male’s figures; that sentence is not a passage of the page and the page draws no bar for her.",
+  "Wikidata’s one mass for this bird (2.03 gram) is marked “birth weight”; it is not shown.",
+  "The genus’s name (fun fact 2) is from the heading of the genus; its ⓘ says so. “Cervical collar” is given as “neck collar”, “lustrous” as “glossy”, “intense ferruginous” as “deep rusty”, “conspicuous” as “easy to see”: the site’s own plain words.",
+  "The picture (fig. 265) is credited as its caption does: “(L. A. Fuertes.)”.",
+  "“In flight the “white tail” is very conspicuous” stands in the description of the male in full dress; the book says again, where it tells of the birds’ flight, “The white tail shows very conspicuously.” Fun fact 3 rests on both.",
+  "Words the second readers marked as ones a child of ten may not know, kept because they are the book’s own words or the name of a thing: Longspur, genus, breeding season, spur, full dress, veil, plant matter, chestnut, crown, obscure, down, interior, British America, breeds, prairies, Upper Missouri, Saskatchewan, flock, fairly on the wing, occurred, adorned, glossy, mahogany.",
+  "The seed picture under “seed-eaters” is the least sure of the food pictures: a reader who saw it without its name called it a bean, and said it could also be a sprouting seed or a fruit on a stem; the reader who held it against the word called it fitting."
+ ]
+}

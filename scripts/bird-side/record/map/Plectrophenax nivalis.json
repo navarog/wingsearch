@@ -1,0 +1,119 @@
+{
+ "bird": "Plectrophenax nivalis",
+ "fills": [
+  {
+   "area": "GBR",
+   "kind": "winters",
+   "words": "a cold-weather visitor to the British Islands",
+   "fact": "map1"
+  },
+  {
+   "area": "IRL",
+   "kind": "winters",
+   "words": "a cold-weather visitor to the British Islands",
+   "fact": "map1"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "breeds",
+   "words": "on several of the higher mountains of the Scottish mainland, where they undoubtedly bred",
+   "fact": "map2"
+  },
+  {
+   "area": "FRO",
+   "kind": "breeds",
+   "words": "In the Færoes many Snow-Buntings breed, and in winter they are abundant there",
+   "fact": "map3"
+  },
+  {
+   "area": "su-NSV",
+   "kind": "breeds",
+   "words": "In Spitsbergen",
+   "fact": "map4",
+   "why": "“in the Færoes, Spitsbergen, and the high north, the nest is often but little above sea-level”",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "Siberia",
+   "fact": "map5"
+  },
+  {
+   "area": "ISL",
+   "kind": "all-year",
+   "words": "throughout the year in Iceland",
+   "fact": "map6"
+  },
+  {
+   "area": "NLD",
+   "kind": "winters",
+   "words": "the Netherlands, Germany, Poland, Ukraine",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DEU",
+   "kind": "winters",
+   "words": "the Netherlands, Germany, Poland, Ukraine",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "POL",
+   "kind": "winters",
+   "words": "the Netherlands, Germany, Poland, Ukraine",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "UKR",
+   "kind": "winters",
+   "words": "the Netherlands, Germany, Poland, Ukraine",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Franz Josef Land",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "Novaya Zemlya",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the Arctic regions generally",
+   "why": "a region of the world; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "Grinell Land in 82° 33' N.",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "the Shetlands",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "migrating southwards in winter to Georgia in North America, Japan, Northern China, Turkestan, South Russia, the shores of the Mediterranean, Malta, Northern Africa",
+   "why": "limits (“southwards … to”): the book says how far south it goes in winter, not that it winters all through these lands",
+   "fact": "nd6"
+  },
+  {
+   "words": "occasionally to the Azores",
+   "why": "a limit (“to”), reached only now and then (“occasionally”)",
+   "fact": "nd7"
+  },
+  {
+   "words": "as far as the central portions of Europe",
+   "why": "a limit (“as far as”): the book says how far its yearly visits reach",
+   "fact": "nd8"
+  }
+ ]
+}

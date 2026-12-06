@@ -1,0 +1,679 @@
+{
+ "bird": "Anthus spragueii",
+ "slug": "spragues-pipit",
+ "name": "Sprague's Pipit",
+ "sources": {
+  "wikipedia": "Sprague%27s_pipit",
+  "wikidata": "Q1588724"
+ },
+ "why": [
+  "Both sources begin in the air: the article’s song high in the sky, and the 1903 book’s “Sky Pipit” whose song flight it sets beside the Skylark’s. So the lead is the song from the sky.",
+  "The article is short and gives its measures only as a list, so the ruler is the book’s (length, wings, hind claw). The article’s strength is where the bird breeds and how it is listed; the range and the status carry that."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The song from the sky",
+   "tiles": [
+    {
+     "line": {
+      "id": "sky1",
+      "say": "It sings high up in the sky, a little like a skylark or a goldfinch. For a songbird, that is unusual.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "sky2",
+      "say": "Its descending song, heard from overhead, is all its own. The bird is told by it more often than by a sight of it on the ground.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sky3",
+      "say": "A 1903 book calls it the Sky Pipit. Its soaring flight as it sings, and the song itself, the book says, have all that made the Skylark of Europe famous.",
+      "on": [
+       "H:s",
+       "song"
+      ]
+     },
+     "more": {
+      "id": "sky3q",
+      "quote": "song",
+      "from": "no less worthy",
+      "to": "in poetry"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "number": "len"
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "stat": {
+         "id": "span",
+         "number": "ext"
+        },
+        "kind": "span"
+       },
+       {
+        "label": "Its hind claw",
+        "stat": {
+         "id": "claw",
+         "number": "claw"
+        },
+        "other": true
+       }
+      ],
+      "note": "All three are a 1903 book’s measures."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female look alike, and their colours hide them well: buffy brown with darker streaks. The bill is slender; the legs are pinkish to yellow.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A 1903 book: the grown bird is streaked above with dark brown and grey, and the grey is the edging of the feathers.",
+      "on": [
+       "look"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "In summer, the book says, the grey edgings wear away and the bird becomes darker above.",
+      "on": [
+       "wear"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "In the grown bird, says the 1903 book, the two outer pairs of tail feathers are all or mostly pure white.",
+      "on": [
+       "tail"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "The same book: the sexes cannot be told apart, but the female is rather smaller than the male.",
+      "on": [
+       "sexes"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds on North America’s prairies, the short-grass and the mixed-grass kinds.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In summer it lives mainly on native grassland.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "That marks it off from the buff-bellied pipit’s American subspecies, which breed elsewhere: in the Arctic and in the north of the Rocky Mountains.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "For breeding it picks land that people disturb very little, whether by grazing, by haymaking or by other development.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/plant-seed",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”, a sprouting seed for “seeds”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is insects of various kinds and spiders; seeds too, sometimes.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "While breeding, the grown birds live almost wholly on insects, and insects are what they bring their young.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A 1903 book says of all the pipits that they are insect-eaters.",
+      "on": [
+       "g_food",
+       "H:g"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "Four to six eggs are typically laid",
+        "on": [
+         "wp:Reproduction/p1/s4"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on, on average",
+       "stat": {
+        "id": "incub",
+        "fig": "13–14",
+        "unit": "days",
+        "as": "13–14 days",
+        "on": [
+         "wp:Reproduction/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book counts 4–5 eggs.",
+      "on": [
+       "eggs"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is on the ground: a little cup made of grass.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has it built of fine dried grasses and sometimes arched over.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season1",
+      "say": "Breeding may begin in late April already, and lasts into the middle or the end of August.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "season1b",
+      "say": "Mostly it raises one brood. A second brood, or a new nest after the first, has been recorded now and then.",
+      "on": [
+       "wp:Reproduction/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Central portions of the U. S.",
+       "to": "Central portions of the U. S."
+      }
+     },
+     {
+      "area": [
+       "US-ND",
+       "US-SD"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "breeding in profusion in Dakota",
+       "to": "breeding in profusion in Dakota"
+      }
+     },
+     {
+      "area": "US-MT",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "range",
+       "from": "Montana",
+       "to": "Montana"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "adjoining British Provinces",
+       "to": "adjoining British Provinces"
+      },
+      "why": "no area of the map’s set has that name, and the book does not say here which provinces it means"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "from E. edge of the high Central Plains to the Rocky Mts.",
+       "to": "from E. edge of the high Central Plains to the Rocky Mts."
+      },
+      "why": "limits told by plains and a mountain range, not areas of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "from the valleys of the Red River of the North and of the Saskatchewan",
+       "to": "from the valleys of the Red River of the North and of the Saskatchewan"
+      },
+      "why": "a limit told by the valleys of two rivers; a river’s valley is no area of the map’s set (the set’s Saskatchewan is a province)"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range",
+       "from": "to Texas and the table lands of Mexico",
+       "to": "to Texas and the table lands of Mexico"
+      },
+      "why": "a limit (“to”): the book says how far the range reaches, not that the bird lives all through Mexico; Texas lies inside the land already filled"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range",
+       "from": "accidental in South Carolina",
+       "to": "accidental in South Carolina"
+      },
+      "why": "the book says it came there by accident, not that it lives there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "“Dakota” is drawn as North Dakota and South Dakota: the site’s own match of an old name. The United States is filled whole, without Alaska and Hawaii, though the book says “central portions”.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CA-AB",
+     "kind": "breeds",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Range/p1/s2",
+      "from": "Alberta"
+     }
+    },
+    {
+     "area": "CA-SK",
+     "kind": "breeds",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Range/p1/s2",
+      "from": "Saskatchewan"
+     }
+    },
+    {
+     "area": "CA-MB",
+     "kind": "breeds",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Range/p1/s2",
+      "from": "Manitoba"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "A 1903 book says “central portions” of the United States; the map fills the country whole, without Alaska and Hawaii. North Dakota, South Dakota and Montana are marked as breeding lands, for the book’s “Dakota and Montana”. Alberta, Saskatchewan and Manitoba are marked as breeding lands for one sentence of Wikipedia’s; it speaks of the south of the first two and the south-west of the third, and each province is filled whole. Mexico, where the bird also spends the winter, is not filled; the lines below name it.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds on the northern Great Plains, in the middle of North America. In Canada that is the south of Saskatchewan and of Alberta, and the south-west of Manitoba.",
+      "on": [
+       "wp:Range/p1/s1",
+       "wp:Range/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Its breeding lands in the United States are parts of the two Dakotas and of Montana, and Minnesota’s Red River Valley.",
+      "on": [
+       "wp:Range/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the winter it goes to the north of Mexico and the south-west of the United States.",
+      "on": [
+       "wp:Range/p2/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Inland Mexico has it, and so does the Atlantic coast between Tamaulipas and the middle of Veracruz.",
+      "on": [
+       "wp:Range/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In October 2016 one was found in Connecticut, the first ever there. That suggests it could stray to other places too.",
+      "on": [
+       "wp:Range/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "In Canada it was listed as “threatened” in 1999; the listing under the country’s Species at Risk Act followed on 5 June 2003.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The listing of 1999 was made by COSEWIC, Canada’s committee on endangered wildlife. In May 2000 the status was looked at again and confirmed.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In the United States, Wikipedia’s article says, the bird is a candidate for the list of the Endangered Species Act, a law of 1973: it could be listed as “threatened” or “endangered”, but cases of higher priority come first.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its nest has a roof: dead plants that still stand are folded over the cup. One opening leads in.",
+      "on": [
+       "wp:Reproduction/p1/s2",
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The colours of the pipits are “niggled”, a 1903 book says: broken up in streaks and spots.",
+      "on": [
+       "g_niggled"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book says that in every pipit the hind claw is lengthened and straightened.",
+      "on": [
+       "g_claw"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name honours Isaac Sprague, an illustrator of plants.",
+      "on": [
+       "wp:lead/p1/s7",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book gives it three English names: Sky Pipit, Sprague’s Pipit and Missouri Titlark.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The name of its genus, the 1903 book says, is the Latin anthus, “a kind of bird”.",
+      "on": [
+       "H:g"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Its family is the Motacillidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "another list’s status with a year: “threatened” in Canada (COSEWIC, 1999; confirmed May 2000); shown in the status tile (status-wp) and in the line con1"
+  },
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "another list’s status with a day: “threatened” under Canada’s Species at Risk Act, 5 June 2003; shown in the status tile (status-wp)"
+  },
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "a candidate for […]” in the United States; no status given; shown as the line con2"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the United […] in parts of Arizona, New Mexico and Texas, and casually in southern California; occasionally or very rarely farther east.",
+   "on": [
+    "wp:Range/p2/s2"
+   ],
+   "why": "a long list of parts of states with three different hedges; any short line would say more or less than the sentence"
+  },
+  {
+   "say": "It is uncommon in Mexico’s Central Volcanic belt […] Tabasco and a vagrant to southern Guerrero.",
+   "on": [
+    "wp:Range/p2/s5"
+   ],
+   "why": "detail of the edge of the winter range; the sentence abbreviates and misspells a name"
+  },
+  {
+   "say": "A male with more than one mate has been recorded now and then.",
+   "on": [
+    "wp:Reproduction/p2/s1"
+   ],
+   "why": "the article’s word is “polygyny”; a plain wording would be the site’s own gloss"
+  },
+  {
+   "say": "The pipits, a 1903 book says, are birds of the ground that go more or less in flocks, and they migrate.",
+   "on": [
+    "g_food",
+    "H:g"
+   ],
+   "why": "of the genus; the page has no Behaviour part to carry it, and the range says that it migrates"
+  },
+  {
+   "say": "Below, the grown bird is dull whitish, with sharp dusky streaks on the breast.",
+   "on": [
+    "below"
+   ],
+   "why": "the look has four tiles already"
+  },
+  {
+   "say": "Wikidata has one mass, 2.47 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "not a grown bird’s weight, and nothing read says whether an egg or a hatchling was weighed"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Sprague’s pipit”, the revision of 17 October 2026: its section Description gives a weight in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, pp. 303–304: none. Wikidata, item Q1588724, as it stood on 22 September 2026: one mass, 2.47 gram, marked “birth weight”; none of a grown bird.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "No Behaviour part: the article has no section on behaviour, and what it says of the song is the lead. The book’s line on the habits of all pipits is kept among the candidates.",
+  "Length, wingspan and hind claw are the book’s (1903, in inches, shown in centimetres). The article’s Description is a list of measurements that was not cut into sentences, so no figure of Wikipedia’s can be cited for them.",
+  "The clutch: Wikipedia “Four to six […]”, the 1903 book “eggs 4–5”, Wikidata 4.5 (a mean, by its look; the item does not say so). All three are on the page, each named.",
+  "Days on the eggs: Wikipedia’s “average incubation time […]” is shown with “on average” in its label; Wikidata’s 13 days cites the Handbook of the Birds of the World and is not shown.",
+  "Wikidata’s only mass (2.47 gram, “birth weight”) is not shown: see “Looked for, and not found”.",
+  "S1: the book’s map has nothing in Canada (“adjoining British Provinces” could not be drawn). Alberta, Saskatchewan and Manitoba are added as “breeds” from wp:Range/p1/s2, which says “southern Alberta, southern […]”; each province is filled whole, as the book’s states are, and the note says so. Nothing is added for winter: the one sentence that says “winter” names “northern Mexico” and “the southwestern United States”, parts of countries; the sentences that name states say “occurs” or “is found”, hedge several (“casually”, “occasionally”, “very rarely”), and give Mexican states only as the ends of a stretch, so filling the named ones would draw holes between them.",
+  "The book fills the United States whole for “central portions”; the article’s winter range covers only the south-west and its breeding range four northern states. The map therefore shows more of the United States than either source means. It is the first layout’s map, copied unchanged.",
+  "S3: three sentences name statuses of national lists (Canada 1999, confirmed 2000; Canada’s Species at Risk Act 2003; United States candidate). None is a Red List status; Wikidata’s “vulnerable” (2021) stands, and Canada’s “threatened” with its years is added to the status tile as Wikipedia’s.",
+  "“Their colours hide them well” stands for the article’s “cryptically coloured”; “a roof” for its “canopy”; “an illustrator of plants” for “botanical illustrator”.",
+  "The three fun facts: the roofed nest is this bird’s (Wikipedia); the “niggled” colours and the hind claw are the book’s account of all pipits, and each line says so."
+ ]
+}

@@ -1,0 +1,854 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Icteria virens",
+ "common": "Yellow-Breasted Chat",
+ "card": {
+  "id": 259,
+  "common": "Yellow-Breasted Chat",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 25,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Because these birds like dense thickets, they are more often heard than seen.",
+  "power": "If this bird is to the right of all other birds in its habitat, move it to another habitat.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "g",
+   "volume": "coues1903-1",
+   "leaf": 394,
+   "page": "338",
+   "lines": [
+    [
+     394,
+     39
+    ],
+    [
+     394,
+     40
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "338",
+     "text_layer": "ICTE'RIA. (Gr. iKrepos, ikteros, the jaundice; hence, yellowness; from the l)ird's golden breast.) Chats.",
+     "text": "ICTE'RIA. (Gr. ἴκτερος, ikteros, the jaundice; hence, yellowness; from the bird’s golden breast.) Chats.",
+     "differences": [
+      {
+       "text_layer": "iKrepos",
+       "scan": "ἴκτερος"
+      },
+      {
+       "text_layer": "l)ird's",
+       "scan": "bird's"
+      },
+      {
+       "text_layer": "bird's",
+       "scan": "bird’s"
+      }
+     ]
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Icteria",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n391/mode/1up",
+   "of": "of the genus",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "from the bird's golden breast.) (straight apostrophe ')",
+        "picture_has": "from the bird’s golden breast.) (curly apostrophe ’)",
+        "class": "quotes"
+       }
+      ],
+      "note": "Only difference is the straight apostrophe in 'bird's' where the print has a typographic (curly) apostrophe. Letters and punctuation otherwise agree. The stress mark in ICTE'RIA is printed as a slanted prime-like stroke; not counted as a difference. The Greek word reads as iota with breathing and acute, then κτερος with final sigma, agreeing with the words; the breathing over the iota is very small at this size and looks like a smooth breathing, but smooth versus rough cannot be decided with certainty.",
+      "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Read at 250% and the Greek word at 500% and 1000%. Print: \"ICTE'RIA. (Gr. ἴκτερος, ikteros, the jaundice; hence, yellowness; from the bird’s golden / breast.) CHATS.\" The first Greek letter carries a comma-shaped (smooth) breathing followed by an acute, as in words (U+1F34); final sigma; curly apostrophe in bird’s.",
+       "words": "ICTE'RIA. (Gr. ἴκτερος, ikteros, the jaundice; hence, yellowness; from the bird’s golden breast.) Chats."
+      },
+      "words": "ICTE'RIA. (Gr. ἴκτερος, ikteros, the jaundice; hence, yellowness; from the bird's golden breast.) Chats."
+     }
+    ]
+   }
+  },
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 394,
+   "page": "338",
+   "lines": [
+    [
+     394,
+     47
+    ],
+    [
+     394,
+     48
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "338",
+     "text_layer": "I. vi'rens. (Lat. rirens, being green. Figs. 195, 196.) Yellow-breasted Chat. Polyglot. Clown. Charlatan. Mountebank.",
+     "text": "I. vi'rens. (Lat. virens, being green. Figs. 195, 196.) Yellow-breasted Chat. Polyglot. Clown. Charlatan. Mountebank.",
+     "differences": [
+      {
+       "text_layer": "rirens",
+       "scan": "virens"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "I. virens, “Yellow-breasted Chat”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n391/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "f",
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "page": "339",
+   "lines": [
+    [
+     395,
+     19
+    ],
+    [
+     395,
+     19
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "I. V. longicau'da. (Lat. longus, long; cnuda, tail.) Long-tailep Chat.",
+     "text": "I. v. longicau'da. (Lat. longus, long; cauda, tail.) Long-tailed Chat.",
+     "differences": [
+      {
+       "text_layer": "I. V.",
+       "scan": "I. v."
+      },
+      {
+       "text_layer": "cnuda",
+       "scan": "cauda"
+      },
+      {
+       "text_layer": "Long-tailep",
+       "scan": "Long-tailed"
+      }
+     ]
+    }
+   ],
+   "level": "form",
+   "speaks_of": "the form I. v. longicauda, “Long-tailed Chat”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+   "of": "of the form longicauda",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "rh",
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "page": "339",
+   "lines": [
+    [
+     395,
+     0
+    ],
+    [
+     395,
+     0
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "MNIOTILTID.E: AMERICAN WARBLERS.",
+     "text": "MNIOTILTIDÆ: AMERICAN WARBLERS.",
+     "differences": [
+      {
+       "text_layer": "MNIOTILTID.E",
+       "scan": "MNIOTILTIDÆ"
+      }
+     ]
+    }
+   ],
+   "level": "running head",
+   "speaks_of": "“Mniotiltidæ: American Warblers”, the running head of the page: the family the book puts the chats in",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "open",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "page": "339",
+   "lines": [
+    [
+     395,
+     11
+    ],
+    [
+     395,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "An exclusive inhabitant of low tangled undergrowth, and oftener heard than seen, except during the mating season, when it performs the extravagant aerial evolutions for which, as well as for the variety and volubility of its song, it is noted.",
+     "text": "An exclusive inhabitant of low tangled undergrowth, and oftener heard than seen, except during the mating season, when it performs the extravagant aërial evolutions for which, as well as for the variety and volubility of its song, it is noted.",
+     "differences": [
+      {
+       "text_layer": "aerial",
+       "scan": "aërial"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "page": "339",
+   "lines": [
+    [
+     395,
+     15
+    ],
+    [
+     395,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "Nest in crotch of a bush near the ground",
+     "text": "Nest in crotch of a bush near the ground",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "page": "339",
+   "lines": [
+    [
+     395,
+     16
+    ],
+    [
+     395,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "eggs 3-5, very variable in size and markings",
+     "text": "eggs 3–5, very variable in size and markings",
+     "differences": [
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "genus",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 394,
+   "page": "338",
+   "lines": [
+    [
+     394,
+     44
+    ],
+    [
+     394,
+     45
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "338",
+     "text_layer": "Of largest size for this family. Form stout. Coloration simple, chiefly olive, yellow, and white. Sexes alike.",
+     "text": "Of largest size for this family. Form stout. Coloration simple, chiefly olive, yellow, and white. Sexes alike.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n391/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n391/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 394,
+   "page": "338",
+   "lines": [
+    [
+     394,
+     48
+    ],
+    [
+     394,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 394,
+     "page": "338",
+     "text_layer": "Adult ^ 9 '■ Bright olive-green, below golden -yelhnv, belly abruptly white",
+     "text": "Adult ♂ ♀: Bright olive-green, below golden-yellow, belly abruptly white",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9 '■",
+       "scan": "Adult ♂ ♀:"
+      },
+      {
+       "text_layer": "golden -yelhnv",
+       "scan": "golden-yellow"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n391/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n391/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "page": "339",
+   "lines": [
+    [
+     395,
+     3
+    ],
+    [
+     395,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "Length about 7.50",
+     "text": "Length about 7.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up"
+   ],
+   "label": "Length",
+   "value": "7.50",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "page": "339",
+   "lines": [
+    [
+     395,
+     3
+    ],
+    [
+     395,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "extent about 10.00",
+     "text": "extent about 10.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "10.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "page": "339",
+   "lines": [
+    [
+     395,
+     8
+    ],
+    [
+     395,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "Eastern U. S., N. to Massachusetts, S. Minnesota, and S. Ontario; breeds throughout its range; winters through E. Mexico to Central America.",
+     "text": "Eastern U. S., N. to Massachusetts, S. Minnesota, and S. Ontario; breeds throughout its range; winters through E. Mexico to Central America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "frange",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "page": "339",
+   "lines": [
+    [
+     395,
+     24
+    ],
+    [
+     395,
+     24
+    ]
+   ],
+   "heading": "f",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "Middle and Western Provinces of the U. S.",
+     "text": "Middle and Western Provinces of the U. S.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up"
+   ],
+   "of": "of the form longicauda",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap195",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "page": "339",
+   "lines": [
+    [
+     395,
+     4
+    ],
+    [
+     395,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "Fig. 195. — Yellow-breasted Chat.",
+     "text": "Fig. 195. — Yellow-breasted Chat.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap196",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "page": "339",
+   "lines": [
+    [
+     395,
+     29
+    ],
+    [
+     395,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "Fio. 196. — Yellow-breasted Chat, nat.",
+     "text": "Fig. 196. — Yellow-breasted Chat, nat.",
+     "differences": [
+      {
+       "text_layer": "Fio.",
+       "scan": "Fig."
+      }
+     ]
+    },
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "s'ze. (Ad. nat. del. E. c.)",
+     "text": "size. (Ad. nat. del. E. C.)",
+     "differences": [
+      {
+       "text_layer": "s'ze.",
+       "scan": "size."
+      },
+      {
+       "text_layer": "E. c.)",
+       "scan": "E. C.)"
+      }
+     ],
+     "joins": "runs on; the text layer has the lines out of order"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account, below the heading of the form",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "same",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "page": "339",
+   "lines": [
+    [
+     395,
+     5
+    ],
+    [
+     395,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "Little diflference with age, sex, or season in the plumage of tins rich bird",
+     "text": "Little difference with age, sex, or season in the plumage of this rich bird",
+     "differences": [
+      {
+       "text_layer": "diflference",
+       "scan": "difference"
+      },
+      {
+       "text_layer": "tins rich",
+       "scan": "this rich"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "bill",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 395,
+   "page": "339",
+   "lines": [
+    [
+     395,
+     3
+    ],
+    [
+     395,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 395,
+     "page": "339",
+     "text_layer": "bill blue-black; feet plumbeous.",
+     "text": "bill blue-black; feet plumbeous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n392/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "open",
+     "nest",
+     "eggs",
+     "genus",
+     "look",
+     "len",
+     "ext",
+     "range",
+     "frange",
+     "cap195",
+     "cap196",
+     "same",
+     "bill"
+    ]
+   }
+  }
+ },
+ "left_out": [
+  {
+   "part": "What it eats",
+   "why": "the account says nothing of food"
+  }
+ ],
+ "dropped": [],
+ "uses": [
+  "open",
+  "nest",
+  "eggs",
+  "genus",
+  "look",
+  "len",
+  "ext",
+  "range",
+  "frange",
+  "cap195",
+  "cap196",
+  "same",
+  "bill"
+ ]
+}
