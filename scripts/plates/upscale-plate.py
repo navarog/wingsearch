@@ -257,6 +257,10 @@ def main():
                   f"picture of its own pixels; nothing to enlarge (below {cut.UPSCALE_BELOW}, or where the scan has too little "
                   f"for a larger picture of its own, only)", file=sys.stderr)
             continue
+        if record.get("licence") is not None:
+            print(f"{key} {record['bird']}: its scan is under a licence that asks for credit, and its credit says that the picture was "
+                  f"cut from the scan and nothing in it redrawn; such a plate is not enlarged", file=sys.stderr)
+            continue
         net = net or network(args.model)
         started = time.time()
         made = picture(cut, ex, enlarge(net, crop))

@@ -705,6 +705,11 @@ def large_problems(key, record, larger, held=False):
             return ['"large.upscaled": the upscaler ("by"), its release ("tag"), the weight file ("weights") and its SHA-256, the '
                     f'factor ({" or ".join(map(str, FACTORS))}) and what the picture is from its cut when made small again ("small": mean and worst)']
         most = upscaled['factor']
+        # The credit of a scan under a licence says that the picture was cut and that nothing in it was
+        # redrawn. An enlarged picture holds pixels that are not the scan's, so such a plate has none.
+        if record.get('licence') is not None:
+            found.append('"large.upscaled": the scan is under a licence that asks for credit, and its credit says that the picture was cut '
+                         'from the scan and nothing in it redrawn: such a plate is not enlarged by an upscaler')
         past = [f'{name} {small[name]} (at most {SMALL_AGAIN[name]})' for name in SMALL_AGAIN if small[name] > SMALL_AGAIN[name]]
         if past:
             found.append(f'"large.upscaled.small": made small again the enlarged picture is too far from its cut: {", ".join(past)}')

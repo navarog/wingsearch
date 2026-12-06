@@ -411,6 +411,17 @@ test('the import holds an enlarged picture to its upscaler: named whole, twice a
     for (const name of ['by', 'tag', 'weights', 'sha256', 'factor', 'small'])
         await refused(large => { delete large.upscaled[name] }, /"large\.upscaled": the upscaler \("by"\), its release/)
 
+    // A plate whose scan is under a licence that asks for credit: its credit says that the picture was cut from the
+    // scan and nothing in it redrawn, so it is never enlarged.
+    const licensed = some(plate => plate.licence && plate.large && !plate.large.upscaled, 'under a licence, with a larger picture from its scan')
+    const underLicence = await importOf(changed(licensed, plate => {
+        plate.large.upscaled = structuredClone(upscaled)
+        plate.large.scan = [Math.ceil(plate.large.size[0] / 2), Math.ceil(plate.large.size[1] / 2)]
+    }))
+    assert.notEqual(underLicence.code, 0)
+    assert.match(underLicence.stderr, new RegExp(`^${licensed} .*"large\\.upscaled": the scan is under a licence that asks for credit`, 'm'))
+    assert.match(upscaler, /if record\.get\("licence"\) is not None:\n\s+print\([^\n]+\n[^\n]+\n\s+continue/)
+
     for (const id of enlarged.slice(0, 1)) {
         const real = await importOf({ [id]: plates[id] }, { mode: [] })
         assert.equal(real.code, 0, real.stderr)

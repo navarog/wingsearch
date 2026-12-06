@@ -400,12 +400,11 @@ test.describe('with three device pixels to a CSS pixel', () => {
       await guess(page, wrongGuessThat(large, DAY))
       await guess(page, bird['Common name'])
       await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
-      const picture = reveal(page).locator('.plate img')
-      await expect.poll(() => picture.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true)
-      await expect(picture).toHaveAttribute('src', `assets/cards/birds-plates/${bird.id}.webp`)
-      const drawn = (img: HTMLImageElement) => [img.currentSrc.split('/').slice(-2).join('/'), img.naturalWidth, img.naturalHeight]
-      expect(await picture.evaluate(drawn))
-        .toEqual([`birds-plates/${bird.id}.webp`, PICTURE.width, PICTURE.height])
+      // The reveal is the bird's card as the list draws it: painted with the card's picture, as a tile is.
+      const painted = reveal(page).locator('.card app-bird-card .content-wrapper')
+      await expect(painted).toHaveCount(1)
+      await expect.poll(() => painted.evaluate(wrapper => getComputedStyle(wrapper).backgroundImage))
+        .toMatch(new RegExp(`/assets/cards/birds-plates/${bird.id}\\.webp"\\)$`))
       const thumbs = await rows(page).locator('img.thumb')
         .evaluateAll((pictures: HTMLImageElement[]) => pictures.map(thumb => thumb.currentSrc))
       expect(thumbs.length).toBe(2)

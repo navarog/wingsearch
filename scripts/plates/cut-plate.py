@@ -90,15 +90,17 @@ PAGE_BOX = (644, 1020)
 # taller) than the bird's box in the card's picture.
 WORTH = 1.25
 # The WebP quality of a larger picture. The card's picture is written at 80. At 80 the larger
-# pictures of the pack came to 47 MB, and they were to stay under 40: of the two ways there, fewer
-# pixels or a lower quality, the lower quality stays closer to the scan on a phone's screen
-# (measured on 23 plates; the README has the numbers). So a picture that was made smaller than the
-# bird is in the scan is written at LARGE_QUALITY. One that was not, because the scan has no more
-# (the scan's pixels as they are, or enlarged by an upscaler), is written at WHOLE_QUALITY, as
-# the card's picture is: it has the fewest pixels, a screen enlarges it the most, and at the lower
-# quality some of these were farther from the scan in colour than the card's picture is.
-LARGE_QUALITY = 55
-WHOLE_QUALITY = 80
+# pictures of the pack are more than 50 MB, and they were to stay under 40: of the two ways there,
+# fewer pixels or a lower quality, the lower quality stays closer to the scan on a phone's screen
+# (the README has the numbers). There are three kinds of larger picture, and each has its quality.
+# One that was made smaller than the bird is in the scan has the most pixels and loses the least
+# at a low quality: LARGE_QUALITY. One that has the scan's pixels as they are has the fewest, a
+# screen enlarges it the most, and a low quality shows in it: WHOLE_QUALITY. One that an upscaler
+# enlarged is written at the card's own quality, ENLARGED_QUALITY: it is looked at before it is
+# taken, and what was looked at is the file.
+LARGE_QUALITY = 45
+WHOLE_QUALITY = 70
+ENLARGED_QUALITY = 80
 # Where the scan's cut-out is less than this share of what PAGE_BOX would take, or too little for
 # a larger picture at all (WORTH), an upscaler may enlarge it (upscale-plate.py), to PAGE_BOX at
 # most and to no more than its own factor.
@@ -309,7 +311,9 @@ def to_page(ex):
 
 def quality(size, scan):
     """The WebP quality a larger picture of this size is written at, for a bird of that size in the scan."""
-    return LARGE_QUALITY if size[0] < scan[0] or size[1] < scan[1] else WHOLE_QUALITY
+    if size[0] < scan[0] or size[1] < scan[1]:
+        return LARGE_QUALITY
+    return WHOLE_QUALITY if tuple(size) == tuple(scan) else ENLARGED_QUALITY
 
 
 def outline(ex, size):
