@@ -1004,7 +1004,7 @@ the title and what the browser stores are compared;
 and before the game is over a history entry that names the day's bird and one that names a bird that was not guessed give the same page and the same requests,
 with no card,
 while after the end the first opens the card.
-The drawn content is everything laid over the page, written out element by element with each tag's attributes in the order of their names, and not its `innerHTML`.
+The drawn content is the `innerHTML` of a copy of everything laid over the page, made with each tag's attributes in the order of their names, and not the page's own `innerHTML`.
 A browser writes a `style` that a script has set down as an attribute only when something first reads the element's attributes,
 so in `innerHTML` the dialog's `style` stood before its id and its role when the snapshot for Playwright's trace was taken before the page's next drawing,
 and after them otherwise,
