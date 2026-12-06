@@ -640,6 +640,65 @@ and no row for a plate that is held back,
 `ngsw.json` lists no plate,
 and no test makes a request to a host of Wikimedia or of the Internet Archive.
 
+With the cookie question unanswered,
+one test walks everything the pack adds or moves,
+at 1280×800,
+900×800 and 390×844:
+the "Bird display" field with Reset beside it,
+the Fan Art toggle while the site has that filter (`FAN_ART_FILTER`; hidden, the walk requires that it is not in the panel),
+the three options,
+a pack's note with Close and "Plate credits",
+the list of credits with the links to the scans' pages in its first two rows,
+its first link to a licence's text and Close,
+the cards of the list's first page that show a plate and the printed-direction marker on each,
+the page's plate,
+the link to the scan's page and "Plate credits" under it,
+the link to the licence's text under the plate of the first of those cards whose scan is under a licence that asks for credit,
+and the question's own two buttons,
+under the open panel and again at the end.
+For each part it asks the browser what a press would land on,
+at the part's middle,
+4px inside its left end,
+its right end and its upper edge and 8px inside its lower edge,
+where the part stands and again scrolled to the lower edge of the window,
+and then presses the part at its middle,
+with the mouse or,
+on the phone,
+with a finger.
+The edges are asked about because two things that overlap by a part can each still own their middle:
+the question laid over a strip along the top of the first row of cards takes the presses there and none at a card's middle.
+8px and not 4px at the lower edge,
+because a button of Material's takes presses 6px above and below its own box:
+at the two wide sizes Reset stands right under the "Bird display" field,
+and the lowest 6px of the field's empty hint line are Reset's by that.
+A link in running text is asked about across each of its lines only.
+What the five points do not see is an overlap at a corner, which reaches the middle of no edge, and a strip along an edge that ends before the point there.
+The page itself says where each press landed, by a listener that hears a click before anything else does.
+A press on a link to a scan's page,
+on a link to a licence's text or on one of the question's buttons is stopped once it has been heard,
+because a link would open another site and a button would answer the question;
+every other press goes on to do what it does,
+and the test checks that it did.
+At the end no cookie is written, no second tab is open and the question is still there.
+The two wide sizes run in the desktop project and the phone's size in the phone project.
+The dialogs and the select's list are drawn in the browser's top layer,
+which the question is not in,
+so nothing done to the question's place in the page can lay it over them;
+there the walk guards against whatever is put into that layer after them.
+After a press with the mouse the test moves the mouse away:
+left on Reset it keeps Reset's tooltip up,
+and with Reset at the lower edge of the window that tooltip has no room under it,
+is drawn above it,
+over the "Bird display" field,
+and takes a press at the field's middle (known, and not mended).
+A tap brings a tooltip up as well,
+for a tenth of a second:
+the browser sends a mouse's events after a tap,
+and the tests' phone has a desktop's user agent,
+by which Material shows a tooltip to a mouse (with a phone's user agent a tap brings none).
+After either kind of press the walk goes on when no tooltip is left.
+With `E2E_PICTURES=<folder>` the walk leaves a picture of each of its states in that folder.
+
 [plates-licence.spec.ts](plates-licence.spec.ts) is about a plate whose scan is under a licence that asks for credit.
 With the plates chosen,
 the American Avocet's page has under its plate,
