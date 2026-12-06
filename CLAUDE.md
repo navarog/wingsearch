@@ -311,6 +311,9 @@ every mask is the 1-bit file its record pins and no mask is left over,
 every credit says what the record's operations make and nothing else,
 no edit has an operation that changes a colour and no licensed plate has an edit,
 the three plates that were looked at and left are the files they were,
+a plate that the folder's README lists as looked at and left in a later batch,
+or as not mended,
+has no edit and is the cutter's own picture,
 the tool is plain code that loads the cutter and names no model outside the mask step,
 its folder holds no weights,
 every note a file of the tool names is a file of the repository,
@@ -514,7 +517,7 @@ a press at the middle of the link on a first visit,
 with the cookie question unanswered;
 and nothing of the pack asked for on such a bird's page with the silhouettes chosen.
 `e2e/plates-edited.spec.ts` holds the plates that were edited after the cut,
-on the six that were edited first:
+on the six that were edited first and on the first that was only cut again:
 the line that says so and what was done,
 under the page's plate after the line where the scan is from and in the bird's row of the credits list,
 with the edited picture drawn on the card and in the plate's place;
@@ -4792,7 +4795,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Lithuanian and Turkish show them in English.
   The three strings about a licence (the credit's line, the sentence about the same licence and the list's third paragraph) came later and without translations:
   every language shows them in English until its translators have them.
-  So did the six about a plate that was edited after the cut: the line `Edited for Wingsearch: {what}`, the four things that can have been done and the list's first paragraph as it reads since.
+  So did the six about a plate that was edited after the cut: the line `Edited for Wingsearch: {what}`, the four things that can have been done and the list's first paragraph as it read then.
+  That paragraph was reworded once more, and again without translations, when the first plate came that was only cut again: it now names a new cut among the things this site did to some plates.
   And so did the three that came with the painted scenes:
   the sentence that a plate's painted scene was removed,
   the sentence about such plates that follows the list's first paragraph,
@@ -4808,6 +4812,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the list's first paragraph went that way when "is otherwise shown as it was drawn" stopped being true,
   and its last paragraph when "are held back for now" did,
   and nine languages that had them translated read the new ones in English until their translators have them.
+  The first paragraph went that way a second time when a plate's credit first said "recut" and nothing else:
+  its sentence named three things this site did to some plates and a new cut was not among them,
+  and no language had translated it.
   `test/plates.test.mjs` fails if one of the old switch's two strings or a retired string comes back into a language file, or is still in the app.
 
 ## Data pipeline

@@ -744,6 +744,34 @@ Three plates were looked at with them and are good as they are: the Alpine Swift
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
 they were; `test/plate-style.test.mjs` holds that.
 
+<!-- the plates the checks flag -->
+**The plates the checks flag.** The tool's checks (`style/plate_style.py measure`) were then run over
+every picture of the pack, and the plates they flag are gone through in batches, each plate by the
+same three steps: an examiner decides by the rules, the tool makes the picture, and a verifier who
+has not seen the examiner's work looks at it beside the scan. The rows of the table above from the
+Black-Bellied Whistling-Duck's on are of the first batch, which also took plates whose fault only
+the eye had found. A flag says where the code counts something and not what it is: where the mark
+lies on the picture's own drawing, the plate stays byte for byte.
+
+Looked at in a batch and left as they are:
+
+<!-- left -->
+- Lesser Whitethroat (160): what the check counts are the stamens, sepals and bud stalks of the cherry branch's white blossoms
+- Loggerhead Shrike (164): what the check counts are pieces of the vine's own thin stem and tendrils
+- Western Meadowlark (240): not examined: its scan is under a licence that asks for credit, and no such plate is edited after the cut
+<!-- /left -->
+
+Faulted and not mended, because the tool cannot make the edit cleanly or because a verifier sent
+the edit back twice; each is in the pack as it was:
+
+<!-- not mended -->
+
+<!-- /not mended -->
+
+Neither kind has an `edit`, and the file of each is the picture the cutter makes;
+`test/plate-style.test.mjs` holds the two lists to that.
+<!-- /the plates the checks flag -->
+
 A plate that is edited and then held back keeps its `edit` with its record. The import takes its
 picture out of the pack, and to bring it back the folder has to hold the edited picture, which is
 the one the record pins for the pack.

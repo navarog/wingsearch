@@ -928,14 +928,16 @@ With the silhouettes chosen, the Avocet's page has no plate and asks for no plat
 
 [plates-edited.spec.ts](plates-edited.spec.ts) is about the plates that this site edited after they were cut to the card (`scripts/plates/style/`).
 With the plates chosen,
-the page of each of the six that were edited first has under its plate,
+the page of each of the six that were edited first,
+and of the first plate that was only cut again,
+has under its plate,
 after the line about the scan and before the ground,
 the line "Edited for Wingsearch:" with what was done,
 which is what the build's file of credits says of that plate;
 the line lies inside the credit,
 and the card and the plate's place are painted with the pack's file of that bird.
 The three plates that were looked at with them and left as they are have no such line.
-The credits list has the line in the rows of those six,
+The credits list has the line in the rows of those seven,
 in as many rows as the build's file of credits has edited plates and in none of the three,
 and says above its rows what was done to some plates and how,
 and after that,

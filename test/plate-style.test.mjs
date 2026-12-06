@@ -451,6 +451,58 @@ test('the plates the READMEs name as edited are the edited plates of the pack, e
         assert.match(section, new RegExp(`\\(${id}\\)`), `scripts/plates/README.md no longer names the plate ${id} that was left as it is`)
 })
 
+// A later pass over the plates looks at more of them than it edits. The folder's README names, between
+// two pairs of marks, the plates that were looked at and are good as they are, and the plates that are
+// faulted and could not be mended and so stay as they were. Such a plate has no edit: its file is the
+// picture the cutter makes, and its credit says nothing of an edit. A plate that is edited later
+// leaves its list in the same commit.
+const LEFT_LISTS = ['left', 'not mended']
+const leftRows = text => LEFT_LISTS.map(mark => {
+    const from = text.indexOf(`<!-- ${mark} -->`), to = text.indexOf(`<!-- /${mark} -->`)
+    assert.ok(from >= 0 && to > from, `scripts/plates/README.md has no list between <!-- ${mark} --> and <!-- /${mark} -->`)
+    return [mark, text.slice(from + `<!-- ${mark} -->`.length, to).split('\n').filter(line => line.trim())]
+})
+const leftProblems = (text, { records, credits, pack }) => {
+    const found = []
+    const seen = new Set()
+    for (const [mark, rows] of leftRows(text)) {
+        for (const row of rows) {
+            const named = /^- ([^()]+) \((\d+)\): \S/.exec(row)
+            if (!named) { found.push(`the list "${mark}": a row that is not "- Bird (card): why": ${row}`); continue }
+            const [, bird, id] = named
+            if (seen.has(id)) found.push(`${id} ${bird}: named twice`)
+            seen.add(id)
+            if (records[id]?.bird !== bird) { found.push(`${id}: the record's bird is ${records[id]?.bird}, not ${bird}`); continue }
+            if (records[id].edit) found.push(`${id} ${bird}: the list "${mark}" names a plate that has an edit`)
+            if (pack[id]?.bytes !== records[id].picture.bytes || pack[id]?.sha256 !== records[id].picture.sha256)
+                found.push(`${id} ${bird}: the list "${mark}" names it, and its file is not the picture the cutter makes`)
+            if (credits[id]?.edited !== undefined) found.push(`${id} ${bird}: the list "${mark}" names it, and its credit says it was edited`)
+        }
+    }
+    return found
+}
+
+test('a plate the README lists as looked at and left, or as not mended, has no edit and is the cutter\'s own picture', () => {
+    const readme = read('scripts/plates/README.md')
+    assert.deepEqual(leftProblems(readme, now), [])
+
+    // The rule finds each fault: a listed plate that has an edit, one whose file is another picture, one whose
+    // credit speaks of an edit, a row under another bird's name, a row that is no row, and a plate named twice.
+    const [[, [first]]] = leftRows(readme).filter(([, rows]) => rows.length)
+    assert.ok(first, 'neither list names a plate')
+    const [, bird, id] = /^- ([^()]+) \((\d+)\):/.exec(first)
+    const planted = change => { const copy = structuredClone({ records: now.records, credits: now.credits, pack: now.pack }); change(copy); return leftProblems(readme, copy) }
+    assert.match(planted(copy => { copy.records[id].edit = { outcome: 'fade' } }).join('\n'), new RegExp(`^${id} ${bird}: the list "[a-z ]+" names a plate that has an edit$`, 'm'))
+    assert.match(planted(copy => { copy.pack[id].sha256 = '0'.repeat(64) }).join('\n'), new RegExp(`^${id} ${bird}: the list "[a-z ]+" names it, and its file is not the picture the cutter makes$`, 'm'))
+    assert.match(planted(copy => { copy.credits[id].edited = ['recut'] }).join('\n'), new RegExp(`^${id} ${bird}: the list "[a-z ]+" names it, and its credit says it was edited$`, 'm'))
+    assert.match(leftProblems(readme.replace(first, first.replace(bird, 'Another Bird')), now).join('\n'), new RegExp(`^${id}: the record's bird is ${bird}, not Another Bird$`, 'm'))
+    assert.match(leftProblems(readme.replace(first, `${first}\n- a row without a card`), now).join('\n'), /a row that is not "- Bird \(card\): why"/)
+    assert.match(leftProblems(readme.replace(first, `${first}\n${first}`), now).join('\n'), new RegExp(`^${id} ${bird}: named twice$`, 'm'))
+    // And a plate of either list is in no row of the table of the edited plates.
+    for (const [, rows] of leftRows(readme))
+        for (const row of rows) assert.ok(!edited.includes(/\((\d+)\)/.exec(row)[1]), `${row}: listed as left, and edited`)
+})
+
 // ---- With the scans at hand: every edited picture, made again ------------------------------------------
 const canEdit = hasPython && spawnSync(python, ['-c', 'import numpy, PIL, scipy']).status === 0
 const withScans = {
