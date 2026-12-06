@@ -62,7 +62,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   phone = false
   bonusCards$: Observable<BonusCard[]>
   plate$: Observable<Plate | null>
-  /** What old books say about the bird itself, for the few birds the site has it for. */
+  /** The part about the bird itself (what Wikipedia, Wikidata and old books say of it), for the birds the site has it for. */
   side$: Observable<BirdSide | null>
 
   /**

@@ -37,6 +37,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   private sides = inject(BirdSideService)
 
   @Input() side: BirdSide | null
+  /** The id of the card whose page the part ends: the card's address is `card/<id>`, from the site's base. */
+  @Input() card: number | null = null
 
   // The part's own texts are English in every language of the site.
   @HostBinding('attr.lang') readonly lang = 'en'
@@ -112,12 +114,15 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
     this.names = Array.from(nodes.querySelectorAll('[aria-label]'))
       .map((element): [Element, string] => [element, element.getAttribute('aria-label')])
       .filter(([, name]) => own.has(name))
-    const here = location.pathname + location.search
+    // The card's own address, with what the address bar holds of the view. It is not always the address
+    // bar's: a guessed bird's card is open over the daily puzzle at the puzzle's address, and a place
+    // of the part opened in a tab of its own from there has to be the bird's page and not the puzzle.
+    const here = this.card === null ? location.pathname + location.search : `card/${this.card}${location.search}`
     for (const link of Array.from(nodes.querySelectorAll('a[href]'))) {
       const address = link.getAttribute('href')
       if (address.startsWith('#')) {
         // A place of the part. The site's addresses all start from one base, which is not this page's:
-        // the link is given the page's own address, for a reader who copies it or opens it in a tab.
+        // the link is given the card's address, for a reader who copies it or opens it in a tab.
         this.jumps.set(link, address.slice(1))
         link.setAttribute('href', here + address)
       } else {

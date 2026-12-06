@@ -1287,6 +1287,12 @@ cannot lie over it whatever its `z-index`;
 the test is there for what is added to the page itself.
 For the same reason a test that looks for an element outside every box has to ask for `app-bird-side [popover]`: the page itself is inside an element that carries `popover`.)
 A name of the row at the top must bring its part under the page's bar and take the keyboard there, with the address and the history as they were.
+Each name's link must be the card's own address with the part's place, for a reader who opens it in a tab of its own.
+A guessed bird's card over the daily puzzle is the same page at the puzzle's address:
+there the part must be drawn,
+every name of the row must still be the card's address and not the puzzle's,
+a press on one must scroll the card and add no step to the history,
+and Back must close the card and leave the puzzle as it was.
 A picture and the lands of the map must be asked for only when their place comes near,
 each once,
 their place must have its size before,
@@ -1313,6 +1319,7 @@ every part of the sheet must begin where it began once the credit is there:
 at the widths of each layout in English,
 and in every language on a screen 320px wide,
 where a credit is narrowest.
+Both tests open every bird that has the part and a plate, read from the part's index and the file of credits, so a plate that is added or held back needs no line there; their time follows that list.
 The credit must be inside the room the page held for it, and below 1200px that room must be the room of the plate's narrowest column.
 A card's page holds back what its sheet holds until its symbols and its fonts are here, and the part's file arrives before that moment or after it.
 With the symbols and the fonts held back, the page writes down every frame, and none may draw anything of the part while the page is held back.

@@ -3,6 +3,7 @@ import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSyn
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { Browser, BrowserContext, Page, chromium } from '@playwright/test'
+import { ZONE, answerOf, guess, openDaily, rows } from './daily'
 import { test, expect, expectPath, birdTile, searchBox } from './fixtures'
 import { type PaintedText, paintedTexts } from './contrast'
 import { type Shift, watchThePage } from './page-watch'
@@ -40,7 +41,9 @@ const BIRDS = Object.entries(JSON.parse(repo('src/assets/data/bird-side/index.js
 const the = (slug: string) => BIRDS.find(bird => bird.slug === slug)
 const THREE = [the('trumpeter-swan'), the('red-junglefowl'), the('sri-lanka-frogmouth')]
 const PLATES: Record<string, unknown> = JSON.parse(repo('src/assets/data/plates.json')).plates
-const WITH_PLATE = [the('red-junglefowl'), the('wrybill')]
+// Every bird that has the part and a historical plate, read from the two files the build ships: a plate that is
+// added to the pack, or held back, changes this list and no line of this file.
+const WITH_PLATE = BIRDS.filter(bird => bird.id in PLATES)
 const OTHER_LANGUAGES = readdirSync(join(ROOT, 'src/assets/data/i18n')).map(file => file.replace(/\.json$/, ''))
 /**
  * The marks of a text that is a line of the record without being a statement: a passage and where it stands,
@@ -574,7 +577,8 @@ test('a name of the row at the top leads to its part, under the page’s bar, an
   const steps = await page.evaluate(() => history.length)
   for (const part of ['range', 'names', 'lead']) {
     const link = side(page).locator(`.sx-jump a[href$="#${part}"]`)
-    await expect(link).toHaveAttribute('href', new RegExp(`/wingsearch/card/${id}#${part}$`))
+    // The card's own address, from the site's base, for a reader who opens the name in a tab of its own.
+    expect(await link.evaluate((a: HTMLAnchorElement) => a.href)).toBe(new URL(`card/${id}#${part}`, baseURL).href)
     await link.focus()
     await page.keyboard.press('Enter')
     const place = side(page).locator(`[id="${part}"]`)
@@ -590,6 +594,59 @@ test('a name of the row at the top leads to its part, under the page’s bar, an
   // Tab goes on from the part, not from the row at the top.
   await page.keyboard.press('Tab')
   expect(await page.evaluate(() => !!document.activeElement.closest('#lead'))).toBe(true)
+})
+
+// A guessed bird's card opens over the daily puzzle, at the puzzle's address (e2e/daily-card.spec.ts
+// holds that). It is the page the list opens, so a bird that has the part has it there too. The row
+// of names carried the address bar's address, which is the puzzle's there: a name opened in a tab
+// of its own opened the puzzle and not the bird. It carries the card's.
+test.describe('over the daily puzzle', () => {
+  test.use(ZONE)
+
+  test('a guessed bird’s card ends with the part, whose row of names carries the card’s address and scrolls the card', async ({
+    page, baseURL, isMobile,
+  }) => {
+    // A bird that has the part and is not the day's: guessed, it is a row with a button.
+    const { id, name, slug } = BIRDS.find(bird => bird.name !== answerOf()['Common name'])
+    await openDaily(page)
+    await guess(page, name)
+    const opener = rows(page).getByRole('button', { name: `Open the card of ${name}`, exact: true })
+    if (isMobile) await opener.tap()
+    else await opener.click()
+    await expect(side(page).locator('#sources')).toBeAttached()
+    await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+    await expect(page.locator('.mat-mdc-dialog-surface')).toHaveCSS('transform', 'none')
+    await expectPath(page, 'birdle')
+    await expect(side(page).locator(`[id^="p-${slug}-"]`).first()).toBeAttached()
+
+    // Every name of the row: a place of this bird's page, by the card's address and not the puzzle's.
+    const names = side(page).locator('.sx-jump a')
+    const places = await side(page).locator('main > section[id]').evaluateAll(all => all.map(part => part.id).filter(part => part !== 'sources'))
+    expect(places.length).toBeGreaterThanOrEqual(PARTS.length - 1)
+    expect(await names.evaluateAll(all => all.map((a: HTMLAnchorElement) => a.href)))
+      .toEqual(places.map(part => new URL(`card/${id}#${part}`, baseURL).href))
+
+    // A press scrolls the card under its bar and adds no step to the history.
+    const steps = await page.evaluate(() => history.length)
+    const link = side(page).locator('.sx-jump a[href$="#range"]')
+    await link.scrollIntoViewIfNeeded()
+    if (isMobile) await link.tap()
+    else await link.click()
+    await expect(side(page).locator('[id="range"]')).toBeFocused()
+    await expect.poll(() => page.evaluate(() => {
+      const bar = document.querySelector('.card-page .page-bar').getBoundingClientRect().bottom
+      return Math.round(document.getElementById('range').getBoundingClientRect().top - bar)
+    }), 'the part “range” begins under the bar').toBe(8)
+    await expectPath(page, 'birdle')
+    expect(new URL(page.url()).hash).toBe('')
+    expect(await page.evaluate(() => history.length), 'steps of the history').toBe(steps)
+
+    // Back closes the card, and the puzzle is as it was left.
+    await page.goBack()
+    await expect(page.locator('.card-page-panel')).toHaveCount(0)
+    await expect(rows(page)).toHaveCount(1)
+    await expectPath(page, 'birdle')
+  })
 })
 
 // ---- what is asked for, and when ----
@@ -808,7 +865,7 @@ test('the map on the site draws the coast and no other line, and leaves no seam 
 
 // ---- another language ----
 
-test('in another language of the site the part is in English and says so, and its fixed words follow a translation', async ({
+test('in another language of the site the part stays English, marked so for a screen reader, and its fixed words follow a translation', async ({
   page, context, baseURL,
 }) => {
   await visitor(context, baseURL, false, 'de')
@@ -1223,10 +1280,11 @@ async function plateWithLateCredit(page: Page, context: BrowserContext, baseURL:
 test('with the historical plates chosen, nothing under the plate of a bird’s page moves when the plate’s credit arrives', async ({
   page, context, baseURL, isMobile,
 }) => {
-  test.setTimeout(240_000)
-  expect(WITH_PLATE.filter(bird => !(bird.id in PLATES)), 'birds that have a plate and the part').toEqual([])
-  const { withAndWithout } = await plateWithLateCredit(page, context, baseURL)
   const widths = isMobile ? [[320, 640], [390, 844], [760, 900]] : [[761, 800], [900, 800], [1199, 800], [1200, 800], [1280, 800], [1440, 800]]
+  // A page is opened for every bird at every width, and once more: the time follows the list.
+  test.setTimeout(60_000 + WITH_PLATE.length * (widths.length + 1) * 4_000)
+  expect(WITH_PLATE.length, 'birds that have a plate and the part').toBeGreaterThanOrEqual(2)
+  const { withAndWithout } = await plateWithLateCredit(page, context, baseURL)
   for (const { id, name } of WITH_PLATE) {
     // The plate's narrowest column, at 1200px: the room the page holds there, and how wide the credit is.
     const column = (await withAndWithout(id, 1200, 800)).after
@@ -1254,7 +1312,7 @@ test('in every language, the credit of a plate that the part follows is inside t
   page, context, baseURL, isMobile,
 }) => {
   test.skip(!isMobile, 'a phone: the narrowest credit is on its narrowest screen')
-  test.setTimeout(240_000)
+  test.setTimeout(60_000 + WITH_PLATE.length * OTHER_LANGUAGES.length * 4_000)
   const { withAndWithout, inLanguage } = await plateWithLateCredit(page, context, baseURL)
   for (const language of OTHER_LANGUAGES) {
     await inLanguage(language)

@@ -438,6 +438,25 @@ describe('BirdSideComponent', () => {
       expect(host.querySelector('#range').hasAttribute('tabindex')).toBeFalse()
     })
 
+    // A guessed bird's card is open over the daily puzzle, at the puzzle's address. A place of the part
+    // that carried the address bar's there opened the puzzle in a tab of its own, and not the bird.
+    it('to another place carries the address of the card whose page it is on, which the address bar does not always hold', () => {
+      fixture.componentRef.setInput('card', 182)
+      draw(MADE_UP)
+      const places = Array.from(host.querySelectorAll<HTMLAnchorElement>('.sx-jump a'))
+
+      expect(places.map(link => link.getAttribute('href'))).toEqual([`card/182${location.search}#lead`, `card/182${location.search}#range`])
+      // From the site's base, like every address of the site: a card's address is not a folder.
+      expect(places.map(link => new URL(link.href).pathname)).toEqual(Array(2).fill(new URL('card/182', document.baseURI).pathname))
+      // It is still a place of the part to a press.
+      const click = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 })
+      places[1].dispatchEvent(click)
+      expect(click.defaultPrevented).toBeTrue()
+      expect(document.activeElement).toBe(host.querySelector('#range'))
+      // And a link that leaves the site is told from it by its address, as before.
+      expect(host.querySelector<HTMLAnchorElement>('.src a').target).toBe('_blank')
+    })
+
     it('to another place is left to the browser when the visitor asks for a tab of its own', () => {
       draw(MADE_UP)
       const link = host.querySelector<HTMLAnchorElement>('.sx-jump a')
