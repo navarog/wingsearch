@@ -111,6 +111,8 @@ test('the service is the one place that sends a count, and its code touches no c
 
 const { strings, translations } = JSON.parse(read('scripts/count/strings.json'))
 const [HEADING, VISITS_LINE, VIEWS_LINE, BIRDLE_LINE] = Object.keys(strings)
+/** The heading the question has on a site that counts nothing without cookies: a row the sheets had before the count. */
+const OLD_HEADING = 'May we count your visit?'
 const LANGUAGES = fs.readdirSync(path.join(root, 'src/assets/data/i18n')).filter(name => name.endsWith('.json')).sort()
 const other = language => JSON.parse(read(`src/assets/data/i18n/${language}`)).other
 
@@ -177,7 +179,6 @@ test('no sentence about the count offers a visitor a look at the numbers', () =>
 // (four merges of master each brought such a test). e2e/count-lines.ts reads the lines of the build
 // under test, and is the one file of the browser tests that writes the headings.
 test('no browser test writes the cookie question\'s heading itself: each asks e2e/count-lines.ts for it', () => {
-  const OLD_HEADING = 'May we count your visit?'
   const lines = read('e2e/count-lines.ts')
   for (const heading of [HEADING, OLD_HEADING])
     assert.ok(lines.includes(`'${heading}'`), `e2e/count-lines.ts holds the heading "${heading}"`)
@@ -187,4 +188,31 @@ test('no browser test writes the cookie question\'s heading itself: each asks e2
       .map((text, at) => [HEADING, OLD_HEADING].some(heading => text.includes(heading)) ? `${file}:${at + 1}` : '')
       .filter(Boolean))
   assert.deepEqual(own, [], 'a browser test that names the heading itself: import QUESTION from e2e/count-lines.ts in its place')
+})
+
+// A translator reads i18n/README.md beside the sheet. The rows of the count have notes there, and
+// two paragraphs: where Birdle's sentence stands, and that these rows say exactly what the site
+// sends and nothing of who can see the counts. The strings tool writes the workbooks and the
+// language files and not this file, so a merge that takes the whole folder from another branch
+// takes the notes away without a word (one did).
+test('i18n/README.md has a note for each row of the count, and tells translators to keep each fact and to say nothing of who sees the counts', () => {
+  const lines = read('i18n/README.md').split('\n')
+  const at = text => lines.findIndex(line => line.startsWith(`| ${text}|`))
+  const note = text => at(text) < 0 ? '' : lines[at(text)].slice(`| ${text}|`.length).replace(/\|\s*$/, '').trim()
+  const lost = 'a merge takes the workbooks and the language files from the other side, never this file'
+
+  for (const text of [HEADING, VISITS_LINE, VIEWS_LINE])
+    assert.ok(note(text), `i18n/README.md has no row with a note for "${text}": ${lost}`)
+  assert.match(note(OLD_HEADING), /counts nothing/,
+    `the row of "${OLD_HEADING}" says that it is the heading of a site that counts nothing without cookies: ${lost}`)
+  assert.equal(at(HEADING), at(OLD_HEADING) + 1,
+    'the heading the published site shows is the row after the old heading, which is what the old heading\'s note says')
+
+  const paragraphs = lines.filter(line => line && !line.startsWith('|'))
+  assert.ok(paragraphs.some(line => line.includes(`\`${BIRDLE_LINE}\``)),
+    `i18n/README.md has no paragraph that names Birdle's sentence about the count, "${BIRDLE_LINE}": ${lost}`)
+  const facts = paragraphs.find(line => line.includes(`\`${HEADING}\``) && /say exactly what the site sends/.test(line))
+  assert.ok(facts, `i18n/README.md has no paragraph that says the rows of the count say exactly what the site sends: ${lost}`)
+  assert.match(facts, /nothing of who can see the counts/,
+    'that paragraph tells translators that the rows say nothing of who can see the counts, and that a translation should not either')
 })

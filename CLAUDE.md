@@ -185,6 +185,7 @@ that no script comes from another host,
 what the service's code reads of the page and that it names no cookie and no store,
 the four sentences about the count,
 which are rows of every language file and keep their names in every translation,
+the notes that `i18n/README.md` has for translators about those rows,
 and that no browser test writes the cookie question's heading itself (see "The count without cookies").
 `test/fan-art-filter.test.mjs` holds the flag that hides the Fan Art Pack filter to being one line and no setting (see "The Fan Art Pack"):
 the file that holds it reads nothing,
@@ -2949,6 +2950,9 @@ That request is the whole count: no script of the counter's is loaded, and Googl
   A local build, which sends nothing, shows what the published site says, because it is the same build.
   No page links to the counter, and no sentence offers a look at the numbers: the counts are the owner's.
   The four sentences are rows of the `Other` sheets, from `scripts/count/strings.json` by `scripts/count/add-strings.py`, which works as the plates' script does.
+  `i18n/README.md` tells translators about them: a note for each row, where Birdle's sentence stands, and that the rows say exactly what the site sends and nothing of who can see the counts.
+  The script does not write that file.
+  **A merge that takes the workbooks and the language files from `master` takes those 23 files and not the folder**, or the notes go with it, as they did once; `test/count.test.mjs` fails then.
   The three of the question and the footer are translated in the nine languages that have the rest of the question translated,
   by machine,
   read by no native speaker;
