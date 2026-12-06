@@ -4040,18 +4040,6 @@
     },
     "What was measured:": {
       "Translated": null
-    },
-    "May Google Analytics count your visit too?": {
-      "Translated": null
-    },
-    "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
-      "Translated": null
-    },
-    "It also counts the kind of page you open and each {name} game started and finished.": {
-      "Translated": null
-    },
-    "Every game is counted without cookies when it starts and when it ends, with the puzzle's number and nothing of your guesses.": {
-      "Translated": null
     }
   },
   "parameters": {

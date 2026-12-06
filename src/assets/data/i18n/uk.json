@@ -4948,18 +4948,6 @@
     },
     "What was measured:": {
       "Translated": null
-    },
-    "May Google Analytics count your visit too?": {
-      "Translated": "\u0427\u0438 \u043c\u043e\u0436\u0435 Google Analytics \u0442\u0430\u043a\u043e\u0436 \u0432\u0440\u0430\u0445\u0443\u0432\u0430\u0442\u0438 \u0432\u0430\u0448 \u0432\u0456\u0437\u0438\u0442?"
-    },
-    "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
-      "Translated": "\u041a\u043e\u0436\u0435\u043d \u0432\u0456\u0437\u0438\u0442 \u0440\u0430\u0445\u0443\u0454\u0442\u044c\u0441\u044f \u0431\u0435\u0437 cookie \u0441\u0435\u0440\u0432\u0456\u0441\u043e\u043c GoatCounter: \u0441\u0430\u0439\u0442, \u0437 \u044f\u043a\u043e\u0433\u043e \u0432\u0438 \u043f\u0440\u0438\u0439\u0448\u043b\u0438, \u0456 \u0432\u0430\u0448\u0430 \u043a\u0440\u0430\u0457\u043d\u0430."
-    },
-    "It also counts the kind of page you open and each {name} game started and finished.": {
-      "Translated": "\u0422\u0430\u043a\u043e\u0436 \u0440\u0430\u0445\u0443\u0454\u0442\u044c\u0441\u044f \u0442\u0438\u043f \u0441\u0442\u043e\u0440\u0456\u043d\u043a\u0438, \u044f\u043a\u0443 \u0432\u0438 \u0432\u0456\u0434\u043a\u0440\u0438\u0432\u0430\u0454\u0442\u0435, \u0456 \u043a\u043e\u0436\u043d\u0430 \u0440\u043e\u0437\u043f\u043e\u0447\u0430\u0442\u0430 \u0439 \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043d\u0430 \u0433\u0440\u0430 {name}."
-    },
-    "Every game is counted without cookies when it starts and when it ends, with the puzzle's number and nothing of your guesses.": {
-      "Translated": null
     }
   },
   "parameters": {

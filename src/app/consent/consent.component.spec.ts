@@ -109,8 +109,16 @@ describe('ConsentComponent and the count without cookies', () => {
     const fixture = TestBed.createComponent(ConsentComponent)
     fixture.detectChanges()
     const element: HTMLElement = fixture.nativeElement
+    const card = element.querySelector('mat-card')
     return {
       element,
+      /** How wide the question may get, and how far its heading and its sentence keep from the falcon at its right. */
+      shape: {
+        widest: getComputedStyle(card).maxWidth,
+        headingKeeps: getComputedStyle(element.querySelector('#consent-heading')).paddingRight,
+        textKeeps: getComputedStyle(element.querySelector('.text')).paddingRight,
+        textLeast: getComputedStyle(element.querySelector('.text')).minHeight,
+      },
       heading: element.querySelector('#consent-heading').textContent.trim(),
       line: element.querySelector('.counted')?.textContent.trim() ?? null,
       text: element.querySelector('.text').textContent.trim(),
@@ -119,7 +127,7 @@ describe('ConsentComponent and the count without cookies', () => {
   }
 
   it('is the question it always was where nothing is counted without cookies, with no line about a count', () => {
-    for (const count of [null, { countsVisits: false, countsViews: false }]) {
+    for (const count of [null, { countsVisits: false, countsViews: false }, { countsVisits: false, countsViews: true }]) {
       const { heading, line, text, all } = show(count)
 
       expect(heading).toBe('May we count your visit?')
@@ -127,6 +135,22 @@ describe('ConsentComponent and the count without cookies', () => {
       expect(text).toBe(GA)
       expect(all).not.toContain('GoatCounter')
       expect(all).not.toContain('without cookies')
+      TestBed.resetTestingModule()
+    }
+  })
+
+  // The question grew wider for its line about the count. Without the line it is the box it was:
+  // 347px at the most, with the heading and the sentence one text that keeps clear of the falcon.
+  it('has the shape it always had where nothing is counted, and is wider only with its line about the count', () => {
+    expect(show({ countsVisits: false, countsViews: false }).shape)
+      .toEqual({ widest: '347px', headingKeeps: '82px', textKeeps: '82px', textLeast: '0px' })
+    TestBed.resetTestingModule()
+    expect(show(null).shape).toEqual({ widest: '347px', headingKeeps: '82px', textKeeps: '82px', textLeast: '0px' })
+    TestBed.resetTestingModule()
+
+    for (const countsViews of [false, true]) {
+      expect(show({ countsVisits: true, countsViews }).shape)
+        .toEqual({ widest: '460px', headingKeeps: '0px', textKeeps: '82px', textLeast: '84px' })
       TestBed.resetTestingModule()
     }
   })

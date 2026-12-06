@@ -32,6 +32,11 @@ export class ConsentComponent {
     return this.t(this.count.countsVisits ? COUNT_WORDS.heading : 'May we count your visit?')
   }
 
+  /** Visits are counted without cookies: the question has its line about that, and is wider for it. */
+  get counting(): boolean {
+    return this.count.countsVisits
+  }
+
   /** What is counted whatever the answer, or nothing where nothing is. */
   counted(): string {
     return countLine(this.count, text => this.t(text))
