@@ -104,7 +104,6 @@ test('the score bands of a bonus card do not overlap, and pay more as they go up
 // while English itself is in doubt, a translation that disagrees with it proves nothing.
 const TRANSLATION_EXCEPTIONS = {
   'de 1009': 'Diet Specialist: 8 points for 4+ birds, English 6',
-  'de 1040': 'Endangered Species Protector: the VP cell holds explanatory text',
   'fr 1008': 'Citizen Scientist: 7 points for 7+ birds, English 6',
   'lt 1017': 'Historian: 3 points per bird, English 2',
   'pl 1007': 'Cartographer: 8 points for 4+ birds, English 7',

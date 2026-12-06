@@ -182,6 +182,16 @@ and American Wigeon's beak,
 which counts both ways),
 each with the text it replaced,
 and looks for the same kinds of slip in all 150 cards of the six packs.
+`test/de-asia-bonus-cards.test.mjs` holds the German bonus cards of the Asia expansion (ids 1039 to 1049) to their two fields (see "Internationalization"):
+the card's entry in the German appendix is its `Note`,
+character for character,
+and `VP` is a points line only where one was read on a German card (two cards, each with where) and is empty on the other nine,
+which then show the English line;
+it tries the check on copies of the file with one fault each,
+and runs `scripts/transform/de-asia-bonus-cards.py`,
+the script that changed the workbook,
+on the workbook,
+on a copy put back to what it was and on copies it has to stop at.
 `test/fan-art-filter.test.mjs` holds the flag that hides the Fan Art Pack filter to being one line and no setting (see "The Fan Art Pack"):
 the file that holds it reads nothing,
 only a Karma spec calls `tryFanArtFilter`,
