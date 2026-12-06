@@ -24,7 +24,10 @@ const KERERU: Card = { id: 300, name: 'Kererū' }
 // Nothing: no drawing, no card in the pack, no plate.
 const WIGEON: Card = { id: 618, name: 'Chiloé Wigeon' }
 // Robbie's drawing, a card in the pack and a plate: with a made-up picture, every kind of thing at once.
+// Its page goes on after the fan art: it is one of the few birds with the part about the bird itself.
 const WOODPECKER: Card = { id: 2, name: 'Acorn Woodpecker' }
+// The same kinds of thing, on a page that ends with the fan art.
+const AVOCET: Card = { id: 3, name: 'American Avocet' }
 const WOODSTAR: Card = { id: 2000, name: 'Amethyst Woodstar' }
 // A card of the Fan Art Pack with a ruling that links to the Common Moorhen's card, which has nothing.
 const KINGFISHER: Card = { id: 27, name: 'Belted Kingfisher' }
@@ -511,10 +514,12 @@ const linePressesMissed = (page: Page): Promise<{ tried: number, missed: string[
 
 // The parts a bird's page has, in the page's order, and a hummingbird's. `how` is the appendix entry,
 // which the Acorn Woodpecker and Abbott's Booby have and the other birds here do not. With the plates
-// chosen the plate is one part more, after the fan art.
+// chosen the plate is one part more, after the fan art. The Acorn Woodpecker's page goes on with
+// the part about the bird itself, `bird-side`, which is the last part of a page that has it.
 const BIRD_PARTS = ['rail', 'head', 'bonus', 'rulings', 'fan art']
 const WITH_ENTRY = ['rail', 'head', 'how', 'bonus', 'rulings', 'fan art']
 const HUMMINGBIRD_PARTS = ['rail', 'head', 'bonus', 'fan art']
+const BIRD_SIDE = 'bird-side'
 // A name of the longest kind the import takes, in one word: it has to break inside the picture's width.
 const LONG = { name: `${'Wilhelmina'.repeat(4)} ${'Featherstonehaugh'.repeat(3)}`.slice(0, 80), link: 'https://example.org/a-long-name' }
 
@@ -526,16 +531,18 @@ for (const width of [320, 390, 768, 1280, 1920]) {
     expect(LONG.name.length, 'the longest name the import takes').toBe(80)
     await players(page, { [WOODPECKER.id]: record(WOODPECKER, LONG), [KERERU.id]: record(KERERU), [WOODSTAR.id]: record(WOODSTAR, LONG) })
     const cases: [Card, string, string[]][] = [
-      [WOODPECKER, 'silhouette', WITH_ENTRY], [REDSTART, 'silhouette', BIRD_PARTS], [BOOBY, 'silhouette', WITH_ENTRY],
+      [WOODPECKER, 'silhouette', [...WITH_ENTRY, BIRD_SIDE]], [REDSTART, 'silhouette', BIRD_PARTS], [BOOBY, 'silhouette', WITH_ENTRY],
       [KERERU, 'silhouette', BIRD_PARTS], [WIGEON, 'silhouette', BIRD_PARTS], [WOODSTAR, 'silhouette', HUMMINGBIRD_PARTS],
       // With a plate on the page as well.
-      [WOODPECKER, 'plates', [...WITH_ENTRY, 'hero']], [WOODSTAR, 'plates', [...HUMMINGBIRD_PARTS, 'hero']],
+      [WOODPECKER, 'plates', [...WITH_ENTRY, 'hero', BIRD_SIDE]], [WOODSTAR, 'plates', [...HUMMINGBIRD_PARTS, 'hero']],
       [REDSTART, 'robbie', BIRD_PARTS],
     ]
     for (const [card, choice, parts] of cases) {
       await context.clearCookies()
       await returning(context, baseURL, choice === 'silhouette' ? {} : { assetPack: choice })
       await open(page, card)
+      // The part about the bird itself is put in when its file has come, which can be after the page is shown.
+      if (parts.includes(BIRD_SIDE)) await expect(sheet(page).locator('> app-bird-side')).toHaveCount(1)
       // What the card says is folded, and on a phone the related rulings are too; both are looked at
       // open, which is when the page is longest.
       await sheet(page).locator('details').evaluateAll((folds: HTMLDetailsElement[]) => folds.forEach(fold => fold.open = true))
@@ -573,25 +580,33 @@ const cardPlace = (page: Page) => sheet(page).locator('.card-content').evaluate(
 })
 const shifts = (page: Page) => page.evaluate(() => (window as unknown as { shifts: Shift[] }).shifts.filter(shift => shift.inPage))
 
+// The bird is the American Avocet: Robbie's drawing, a made-up player's picture and a card in the pack,
+// on a page that ends with the fan art. The Acorn Woodpecker has the same, and its page goes on with
+// the part about the bird itself, which puts a picture of its own in when its place comes into
+// view: every element of the sheet is compared here, and that part's arrivals are not this test's
+// (e2e/bird-side.spec.ts holds them). That nothing under the fan art moves is held by the part's own
+// box, which is compared like every other.
 test('nothing on the page moves when the part\'s pictures arrive', async ({ page, context, baseURL }, testInfo) => {
   await returning(context, baseURL)
   await page.addInitScript(watchThePage)
-  await page.route(FILE, route => route.fulfill({ json: { pictures: { [WOODPECKER.id]: record(WOODPECKER) } } }))
+  await page.route(FILE, route => route.fulfill({ json: { pictures: { [AVOCET.id]: record(AVOCET) } } }))
   // Both pictures are held back until the test lets them go: Robbie's drawing, which is a file of
   // the site, and the player's, which is made up. The silhouettes are chosen, so the card at the
   // top is painted with neither.
   let release: () => void
   const released = new Promise<void>(done => release = done)
   const asked: string[] = []
-  await page.route(/\/assets\/cards\/birds-(robbie|community)\/2\.webp$/, async route => {
+  await page.route(/\/assets\/cards\/birds-(robbie|community)\/3\.webp$/, async route => {
     asked.push(route.request().url().replace(/^.*\/assets\//, 'assets/'))
     await released
     if (/community/.test(route.request().url())) await route.fulfill({ contentType: 'image/webp', body: flatPicture(680, 1020, [91, 127, 154, 255]) })
     else await route.continue()
   })
 
-  await open(page, WOODPECKER)
-  expect(await cardArt(page)).toBe('assets/cards/birds/2.webp')
+  await open(page, AVOCET)
+  expect(await cardArt(page)).toBe('assets/cards/birds/3.webp')
+  await expect(sheet(page).locator('> app-bird-side'), 'a page that ends with the fan art').toHaveCount(0)
+  await expect(part(page).locator('.fan-art h3'), 'the bird has a card in the pack').toHaveText('Fan Art Pack')
   // The page is shown without waiting for them: their places are there, empty, at the pictures' shape.
   const before = { card: await cardPlace(page), all: await places(page) }
   await part(page).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }))
@@ -606,7 +621,7 @@ test('nothing on the page moves when the part\'s pictures arrive', async ({ page
   expect(after.card, 'the card at the top').toBe(before.card)
   expect(await shifts(page), 'layout shifts inside the page').toEqual([])
   // Each picture was asked for once.
-  expect(asked.sort()).toEqual(['assets/cards/birds-community/2.webp', 'assets/cards/birds-robbie/2.webp'])
+  expect(asked.sort()).toEqual(['assets/cards/birds-community/3.webp', 'assets/cards/birds-robbie/3.webp'])
   testInfo.annotations.push({ type: 'measured', description: `the card stands at ${before.card} of the sheet before the pictures and at ${after.card} after; `
     + `${Object.keys(before.all).length} elements compared` })
 })
