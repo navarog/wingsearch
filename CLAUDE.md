@@ -3648,6 +3648,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
   for 21 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume, and a second book for seven cards).
   The seven are cards 305 and 466 and the five whose plate the British Museum's *Catalogue of the Birds* enters by book, volume and plate number (55, 70, 98, 119 and 316).
+  Three of the five stand there under the card's scientific name.
+  The Bullfinch's (55) stands under *Pyrrhula europaea*, which is read as the western race of the card's *Pyrrhula pyrrhula*: that tie is a reading, and its line says what it rests on.
   The line of card 316 says that the last step of its tie rests on Wikispecies, whose page is not among the fetched files.
   `test/plates.test.mjs` fails on such a plate without a line and on a line that says a name is quoted where none is; that the old name is the card's bird is still a judgement, written down there.
   `evidence.names` is `printed` for these plates: the artists are those the plate prints, each with a year of death quoted from a fetched page.

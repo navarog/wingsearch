@@ -569,6 +569,26 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   shows a bird in its scene at all, it does, but whether the plates from books whose scene fills
   the page are taken in too, and the list of credits says only that those are held back for now.
 
+The five plates from books that came in last (the Bullfinch's, card 55, the Chestnut-Collared
+Longspur's, 70, the Dickcissel's, 98, the European Goldfinch's, 119, and the New Holland
+Honeyeater's, 316) were each looked at beside the scan twice, the second time by a reader who
+had only the cut, the scan and the card's names. No white part of a bird is gone as on the ten
+plates above. What is known of them and kept:
+
+- Bare paper that the drawing closes in: the patch of about 75 pixels on the Goldfinch's plate
+  (the table above), and slivers of up to 60 pixels between the leaves of the Honeyeater's.
+- Small pale bits that went with the paper: a hole of about 20 pixels at the throat of the
+  Goldfinch's young bird, a notch under the bill in the pale throat of the Dickcissel's female,
+  and the white tips of the Honeyeaters' tails, which are thin. Of the plants, the Longspur's
+  pink flower head is a little ragged, and an unopened flower spike beside the Honeyeaters is
+  mostly gone. On the site's white ground none of this shows.
+- The figure numbers 1 and 2 that are engraved beside the two Dickcissels are in the cut as
+  specks of four or five faint pixels each, which cannot be read. A small spider drawn beside
+  the Longspur's plant is not in the cut.
+- The Bullfinches are small inside their larch bough with its nest, and the Longspur is small
+  beside its plant, because the cutter lays the whole drawing into the card's picture box. The
+  bough ends straight where it runs off the page.
+
 The plates found by the bird's name were looked at in the same way, each twice, and their
 pictures were then searched for paper kept as picture ("The plates found by the bird's name",
 below). What is known of them and kept:
