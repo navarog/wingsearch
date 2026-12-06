@@ -222,6 +222,7 @@ a card reached from such a card through a ruling's link must lead back to the qu
 and after a reload the same card must read "All cards" and lead to the list,
 where Back is the card again and then the question.
 The longer words must stand where "All cards" stands and be drawn like it, with the card's name and Close beside them inside the screen, at 320px wide too.
+A page's boxes are read only once the page has its size: a dialog opens at four fifths of its size and grows for 150 ms, and the file's `shown()` waits until it has.
 With the cookie question unanswered the way back and Close must each take their own press, at the middle and at both ends, at 1280, 1000 and 390px wide.
 Escape and a click beside the sheet return to the question and its rulings too;
 a click beside the sheet closes the page,
@@ -1043,6 +1044,11 @@ the title and what the browser stores are compared;
 and before the game is over a history entry that names the day's bird and one that names a bird that was not guessed give the same page and the same requests,
 with no card,
 while after the end the first opens the card.
+The drawn content is the `innerHTML` of a copy of everything laid over the page, made with each tag's attributes in the order of their names, and not the page's own `innerHTML`.
+A browser writes a `style` that a script has set down as an attribute only when something first reads the element's attributes,
+so in `innerHTML` the dialog's `style` stood before its id and its role when the snapshot for Playwright's trace was taken before the page's next drawing,
+and after them otherwise,
+and the same card on two days then differed by that order and nothing else.
 A ruling's link in the card to another card leaves for that card's address,
 where the list's page shows it with the window held once;
 Back returns to the card over the puzzle and Back again to the puzzle,
@@ -1082,6 +1088,7 @@ be whole on the screen's width with nothing over it and over nothing,
 hold no text smaller than 7px or cut short,
 and the page must be no wider than the screen.
 Before the game is over the page must hold no card and ask for none of its files.
+The bird's name is looked for once the page has drawn the emptied guess box: it puts the list of the letters typed before away a moment after the key, not within it.
 While the reveal arrives every frame is read:
 nothing that is laid out may change its place after the first frame that shows the reveal,
 and for a visitor who asked for reduced motion nothing may animate.
