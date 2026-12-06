@@ -11,6 +11,13 @@ export type Shift = { value: number, inPage: boolean, what: string }
 /** One frame of a page: how long after the page came, whether its content is drawn, what is outstanding. */
 export type Frame = {
   after: number, shown: boolean, pictures: number, fonts: boolean, faces: number,
+  /** The browser's own clock for the frame, in milliseconds: the one a stylesheet's animation runs by. */
+  clock: number,
+  /**
+   * How strongly the page's bar is seen, from 0 to 1. A page is put into the document in a frame
+   * in which it is not seen: its dialog fades in from the frame after.
+   */
+  barSeen: number,
   /** Whether the bar's cross is drawn: the character, in the bar, with a box. */
   control: boolean,
   /** How strongly the sign of a page that waits is seen, from 0 to 1. 0 when the page has no sign. */
@@ -67,8 +74,13 @@ export const watchThePage = () => {
       if (!page || frames.length === 600) return
       const cross = page.querySelector('app-card-page-bar .close .cross')
       const sign = document.querySelector('app-card-page-sign .sign')
+      let barSeen = page.querySelector('app-card-page-bar') ? 1 : 0
+      for (let el = page.querySelector('app-card-page-bar'); el; el = el.parentElement)
+        barSeen *= Number(getComputedStyle(el).opacity)
       frames.push({
         after: performance.now() - pageSince,
+        clock: document.timeline.currentTime as number,
+        barSeen,
         shown: Array.from(page.querySelectorAll('.sheet > *')).some(el => el.checkVisibility({ visibilityProperty: true })),
         pictures: Array.from(page.querySelectorAll<HTMLImageElement>('.sheet img')).filter(picture => !picture.complete).length,
         fonts: document.fonts.status === 'loading',

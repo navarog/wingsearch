@@ -1,6 +1,6 @@
 import { TestBed, ComponentFixture } from '@angular/core/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
-import { CardPageSignComponent, LOADING, SAYS_SO_AFTER } from './card-page-sign.component'
+import { CardPageSignComponent, COUNTING, LOADING, SAYS_SO_AFTER } from './card-page-sign.component'
 import { TranslatePipe } from '../../translate.pipe'
 
 // What the empty sheet of a card's page says while the page waits: the card's name and one line,
@@ -22,6 +22,13 @@ describe('CardPageSignComponent', () => {
   }
   const seen = (el: HTMLElement) => el.querySelector<HTMLElement>('.sign')
   const status = (el: HTMLElement) => el.querySelector<HTMLElement>('[role="status"]')
+  const frame = () => new Promise<void>(done => requestAnimationFrame(() => done()))
+  /** The sign's half second has begun to count. */
+  const counting = async (el: HTMLElement) => {
+    for (let frames = 0; frames < 10 && !el.classList.contains(COUNTING); frames++)
+      await frame()
+    expect(el.classList.contains(COUNTING)).toBe(true)
+  }
   /** The browser says the sign has begun to show. */
   const begins = (el: HTMLElement) => {
     seen(el).dispatchEvent(new AnimationEvent('animationstart', { animationName: 'sign' }))
@@ -47,18 +54,50 @@ describe('CardPageSignComponent', () => {
     expect(seen(el).getAttribute('aria-hidden')).toBe('true')
   })
 
-  // The wait is the browser's: the delay of an animation, counted from the frame the sign was
-  // first drawn in, and not a timer of the page's, which a busy page comes to late.
-  it('is not seen at first, and waits half a second by the stylesheet\'s clock', () => {
+  // The wait is the browser's: the delay of an animation, and not a timer of the page's, which a
+  // busy page comes to late.
+  it('is not seen at first, and waits half a second by the stylesheet\'s clock', async () => {
     const el = sign()
     const style = getComputedStyle(seen(el))
 
     expect(SAYS_SO_AFTER).toBe(500)
     expect(style.opacity).toBe('0')
+    await counting(el)
+    expect(style.opacity).toBe('0')
     // The stylesheet's `sign`, under the name Angular gives a component's keyframes.
     expect(style.animationName).toMatch(/(^|_)sign$/)
     expect(style.animationDelay).toBe('0.5s')
     expect(style.animationFillMode).toBe('forwards')
+  })
+
+  // A page is put into the document in a frame in which it is not seen: its dialog fades in from
+  // the frame after. The stylesheet's clock runs from the frame an element is first given its
+  // animation in, so the sign gives itself the animation in its second frame. Counted from its
+  // first, the half second was over 0.1 to 0.25 s after the bar was first seen on a slow device,
+  // where that unseen frame takes long to draw.
+  it('begins to count in its second frame, the first in which its page can be seen', async () => {
+    const el = sign()
+    const clock = () => seen(el).getAnimations().length
+
+    expect(el.classList.contains(COUNTING)).toBe(false)
+    expect(clock()).toBe(0)
+    // A frame callback that is asked for now runs after the sign's own of the same frame.
+    await frame()
+    expect(el.classList.contains(COUNTING)).toBe(false)
+    expect(clock()).toBe(0)
+    await frame()
+    expect(el.classList.contains(COUNTING)).toBe(true)
+    expect(clock()).toBe(1)
+  })
+
+  it('does not begin to count once it is taken out of the page', async () => {
+    const el = sign()
+    fixture.destroy()
+    await frame()
+    await frame()
+    await frame()
+
+    expect(el.classList.contains(COUNTING)).toBe(false)
   })
 
   it('is seen once the half second is over, and stays', async () => {
@@ -69,6 +108,7 @@ describe('CardPageSignComponent', () => {
     const ended = new Promise<void>(done => seen(el).addEventListener('animationend', () => done(), { once: true }))
 
     expect(await started).toBeGreaterThanOrEqual(SAYS_SO_AFTER - 20)
+    expect(el.classList.contains(COUNTING)).toBe(true)
     await ended
     expect(getComputedStyle(seen(el)).opacity).toBe('1')
   })

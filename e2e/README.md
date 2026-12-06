@@ -297,8 +297,8 @@ It holds the card's symbols back,
 reads every frame the page draws ([page-watch.ts](page-watch.ts)),
 and requires:
 the cross in the bar in every frame from the bar's first;
-no sign in a frame less than half a second after the first,
-by the clock of the sign's own animation;
+no sign in a frame less than half a second after the first frame in which the page can be seen,
+by the browser's clock and by the clock of the sign's own animation (a page is in the document a frame before it is seen, and the half second must not count from that one);
 then the card's name and "Loading…" over the empty sheet,
 in a font of the device,
 taking no room and no press;

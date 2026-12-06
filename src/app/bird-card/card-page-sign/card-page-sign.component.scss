@@ -28,6 +28,11 @@ $soft: #73675d;
     font: 400 20px/1.3 system-ui, sans-serif;
     color: $ink;
     opacity: 0;
+}
+
+// The half second begins to count when the component says so, in the first frame the page can be
+// seen in (`COUNTING` in the component), and not in the frame the sign is put into the document.
+:host(.counting) .sign {
     animation: sign 0.4s ease-in forwards;
 }
 
@@ -51,7 +56,7 @@ $soft: #73675d;
 
 // For a visitor who asked for less motion it does not fade: it is there when the half second is over.
 @media (prefers-reduced-motion: reduce) {
-    .sign {
+    :host(.counting) .sign {
         animation-duration: 1ms;
     }
 }

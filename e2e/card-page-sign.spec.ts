@@ -98,13 +98,22 @@ function read(all: Frame[]) {
   const held = first < 0 ? all : all.slice(0, first)
   const seen = all.filter(frame => frame.sign > 0)
   const said = all.map(frame => frame.told)
+  // The first frame in which the page can be seen. It is in the document a frame or two before:
+  // a dialog fades in, and in the frame it is made in it is not seen at all.
+  const inSight = all.find(frame => frame.barSeen > 0)
   return {
     /** Frames in which the bar had no cross. */
     withoutCross: all.filter(frame => !frame.control).map(frame => Math.round(frame.after)),
-    /** For how long the sheet was empty, from the page's first frame to the first with its content. */
-    emptyFor: first < 0 ? Infinity : all[first].after - all[0].after,
+    /** For how long the sheet was empty in sight: from the first frame the page is seen in to the first with its content. */
+    emptyFor: first < 0 || !inSight ? Infinity : all[first].clock - inSight.clock,
     held,
     seen,
+    /**
+     * Frames in which the sign was seen sooner than half a second after the page was first seen, by
+     * the browser's clock, each with how long after. A sign cannot be seen before the page is.
+     */
+    soon: seen.filter(frame => !inSight || frame.clock - inSight.clock < SAYS_SO_AFTER - 1)
+      .map(frame => inSight ? Math.round(frame.clock - inSight.clock) : -1),
     /** Frames in which the sign was seen before its clock had run half a second. */
     early: seen.filter(frame => !(frame.signClock > SAYS_SO_AFTER)).map(frame => Math.round(frame.after)),
     /** Frames in which the sign was not whole though its clock had run the half second and the fade. */
@@ -157,13 +166,15 @@ test('a page whose files are late has its cross from the first frame, and after 
     const load = read(await frames(page))
     expect(load.held.length, 'frames in which the sheet was empty').toBeGreaterThan(10)
     expect(load.withoutCross, 'frames in which the bar had no cross, by when they came').toEqual([])
-    // The half second is counted from the page's first frame: there the sign's clock has hardly run.
+    // The half second is counted from the first frame in which the page can be seen, not from the
+    // frame before it, in which the page is put into the document: how long the browser takes to
+    // draw that one is the device's, and on a slow one the sign came a tenth of a second after the bar.
+    expect(load.soon, 'frames with the sign sooner than half a second after the page was first seen, by how long after').toEqual([])
     expect(load.held[0].sign).toBe(0)
-    expect(load.held[0].signClock ?? 0, 'the sign\'s clock in the page\'s first frame').toBeLessThan(150)
+    expect(load.held[0].signClock, 'the sign\'s clock in the frame the page is put into the document').toBeNull()
     expect(load.early, 'frames in which the sign was seen before its half second, by when they came').toEqual([])
     expect(load.late, 'frames in which the sign was not whole after its fade, by when they came').toEqual([])
     expect(load.seen.length, 'frames in which the sign was seen').toBeGreaterThan(5)
-    expect(load.seen[0].after, 'when the sign was first seen, in ms after the page came').toBeGreaterThan(SAYS_SO_AFTER - 100)
     // Told once, and only from when the sign had begun to show; gone with the sign.
     expect(load.told).toEqual(['Loading…', ''])
     expect(load.toldEarly, 'frames in which the line had words before the sign showed').toEqual([])
@@ -266,6 +277,7 @@ test('a page that is shown within half a second shows no sign and tells a screen
   }
   for (const load of loads) {
     expect(load.withoutCross, 'frames in which the bar had no cross').toEqual([])
+    expect(load.soon, 'frames with the sign sooner than half a second after the page was first seen').toEqual([])
     expect(load.early, 'frames in which the sign was seen before its half second').toEqual([])
     expect(load.toldEarly, 'frames in which the line had words before the sign showed').toEqual([])
     expect(load.both, 'frames with the page\'s content and the sign').toEqual([])
@@ -290,6 +302,7 @@ test('for a visitor who asked for less motion the sign does not fade: it is ther
   if (timing) expect(timing).toEqual({ animationDelay: '0.5s', animationDuration: '0.001s' })
   const load = read(await frames(page))
   expect(load.early).toEqual([])
+  expect(load.soon, 'frames with the sign sooner than half a second after the page was first seen').toEqual([])
   // No frame in which it is half there, but for the one the browser draws it in.
   expect(load.seen.filter(frame => frame.sign < 1).length, 'frames in which the sign was faint').toBeLessThanOrEqual(1)
   expect(load.told).toEqual(['Loading…', ''])

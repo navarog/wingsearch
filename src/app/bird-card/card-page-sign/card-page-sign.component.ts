@@ -1,4 +1,4 @@
-import { Component, Input, inject, signal } from '@angular/core'
+import { Component, ElementRef, Input, NgZone, OnDestroy, inject, signal } from '@angular/core'
 import { TranslatePipe } from '../../translate.pipe'
 
 /**
@@ -10,18 +10,28 @@ export const SAYS_SO_AFTER = 500
 /** The one line of words the sign has. A row of the `Other` sheet, English until it is translated. */
 export const LOADING = 'Loading…'
 
+/** The class the sign gives itself when its half second begins to count (the stylesheet's `:host(.counting)`). */
+export const COUNTING = 'counting'
+
 /**
  * What the sheet of a card's page says while it waits for its symbols and its fonts: the card's
  * name and "Loading…", over the empty sheet. The page puts it in while its content is held back
  * (`arriving`) and takes it out when the page is shown.
  *
  * It is in the page from the first frame and is not seen then: it fades in `SAYS_SO_AFTER` after
- * that frame, so a page that is shown sooner, which is every page on an ordinary connection, never
- * shows it. The wait is the delay of an animation of the stylesheet and no timer of the page's:
- * the browser counts it from the frame it first drew the page in, and goes on counting while the
- * page's own code is busy, which on a slow device it is for most of that half second. A timer
- * started by the code counted from when the code got to it, and came due only when the code had a
- * moment for it: on such a device the sign was up to half a second late.
+ * the first frame in which the page can be seen, so a page that is shown sooner, which is every
+ * page on an ordinary connection, never shows it. The wait is the delay of an animation of the
+ * stylesheet and no timer of the page's: the browser goes on counting while the page's own code is
+ * busy, which on a slow device it is for most of that half second. A timer started by the code
+ * counted from when the code got to it, and came due only when the code had a moment for it: on
+ * such a device the sign was up to half a second late.
+ *
+ * The animation begins in the sign's second frame (`COUNTING`), not in its first. A page is put
+ * into the document in a frame in which it is not seen yet: its dialog fades in from the frame
+ * after. A stylesheet's animation counts from the frame its element is first given its style in,
+ * which is that unseen one, and how long the browser takes to draw that frame is the device's: with
+ * the processor slowed four times it was 0.3 to 0.5 s, so the sign came 0.1 to 0.25 s after the
+ * bar was first seen, and faintly on pages that were not late at all.
  *
  * A screen reader is told the line once, when the sign begins to show (`animationstart`), by a
  * status line that is in the page before it has words. The sign itself is for the eye.
@@ -36,10 +46,26 @@ export const LOADING = 'Loading…'
   templateUrl: './card-page-sign.component.html',
   styleUrls: ['./card-page-sign.component.scss']
 })
-export class CardPageSignComponent {
+export class CardPageSignComponent implements OnDestroy {
   private translate = inject(TranslatePipe)
+  private host: HTMLElement = inject(ElementRef).nativeElement
+  private frame = 0
 
   readonly after = SAYS_SO_AFTER
+
+  constructor() {
+    // The class is the sign's own and changes nothing Angular draws, so the two frames are waited
+    // for outside it, and the class is on in the frame it is set in.
+    inject(NgZone).runOutsideAngular(() => {
+      this.frame = requestAnimationFrame(() => {
+        this.frame = requestAnimationFrame(() => this.host.classList.add(COUNTING))
+      })
+    })
+  }
+
+  ngOnDestroy(): void {
+    cancelAnimationFrame(this.frame)
+  }
 
   /** The card's name, in the language the page has it in at the moment. */
   @Input()

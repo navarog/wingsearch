@@ -402,7 +402,7 @@ the same after the card was loaded again,
 and one step for a cross that is pressed twice.
 `e2e/card-page-sign.spec.ts` holds a page whose files are late:
 the cross in the bar in every frame,
-the card's name and "Loading…" on the empty sheet once the wait is half a second long and not before,
+the card's name and "Loading…" on the empty sheet once the page has been seen for half a second and not before,
 told to a screen reader once,
 nothing of it on a page that is shown sooner,
 and that such a page can be left while it waits.
@@ -1967,13 +1967,15 @@ A bonus card keeps its dialog.
   over the empty sheet.
   It takes no room and no press (`position: absolute`, `pointer-events: none`), and goes with the class `arriving`, in the frame the page is shown in.
   It is not seen at first.
-  The half second is the delay of an animation of its stylesheet (`SAYS_SO_AFTER`),
-  which the browser counts from the frame the sign was first drawn in,
-  and not a timer of the page's,
-  which a busy page comes to late;
-  it then fades in over 0.4 s,
-  slowly at first (`ease-in`),
-  so a page that arrives just after the half second has shown next to nothing of it.
+  The half second is the delay of an animation of its stylesheet (`SAYS_SO_AFTER`), which the browser counts by itself, and not a timer of the page's, which a busy page comes to late.
+  **It is counted from the first frame in which the page can be seen**: the sign gives itself the animation in its second frame (the class `counting`), not in its first.
+  A page is put into the document in a frame in which it is not seen yet (its dialog fades in from the frame after),
+  a stylesheet's animation counts from the frame its element is first given it in,
+  and how long the browser takes to draw that unseen frame is the device's:
+  with the processor slowed four times it was 0.3 to 0.5 s,
+  so the sign came 0.1 to 0.25 s after the bar was first seen,
+  and faintly on pages that were not late.
+  The sign then fades in over 0.4 s, slowly at first (`ease-in`), so a page that arrives just after the half second has shown next to nothing of it.
   A page that is shown within the half second never shows it, and on an ordinary connection that is every page.
   A screen reader is told "Loading…" once, when the sign begins to show (`animationstart` fills a `role="status"` line that was empty until then), and not the card's name, which the dialog is named by.
   With reduced motion the sign does not fade: it is there when the half second is over.
