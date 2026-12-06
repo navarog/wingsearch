@@ -2575,7 +2575,7 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   `material-icons.woff2` is not the package's file either.
   The package's file has 2,189 icons in 128,352 bytes,
   which was 40% of the font bytes of a first visit;
-  [scripts/fonts/subset-material-icons.py](scripts/fonts/subset-material-icons.py) cuts it down to the icons named in `src/assets/fonts/material-icons.list` (six, 1,300 bytes),
+  [scripts/fonts/subset-material-icons.py](scripts/fonts/subset-material-icons.py) cuts it down to the icons named in `src/assets/fonts/material-icons.list`,
   with their outlines and metrics copied as they are,
   so each is drawn exactly as before.
   A `<mat-icon>` names its icon in text and the font turns the name into the glyph,
