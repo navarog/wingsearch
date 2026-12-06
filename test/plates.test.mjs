@@ -53,8 +53,10 @@ const ids = onDisk.filter(name => name.endsWith('.webp')).map(name => name.slice
 const numeric = (a, b) => Number(a) - Number(b)
 const difference = (a, b) => a.filter(id => !b.includes(id)).sort(numeric)
 
+// And one folder, `large`: the larger pictures a card's page draws on a screen with more device
+// pixels, which test/plates-large.test.mjs holds to their records.
 test('the pack directory holds nothing but <id>.webp', () => {
-    assert.deepEqual(onDisk.filter(name => !/^[1-9]\d*\.webp$/.test(name)), [])
+    assert.deepEqual(onDisk.filter(name => !/^[1-9]\d*\.webp$/.test(name) && name !== 'large'), [])
 })
 
 test('every picture has a record, a credit and an index entry, and the other way round', () => {
@@ -100,6 +102,8 @@ const creditOf = plate => ({
     ...(plate.pageSays.rights === undefined ? {} : { rights: plate.pageSays.rights }),
     ...(plate.pageSays.copyrightNotice === undefined ? {} : { noticeYear: plate.pageSays.copyrightNotice.year }),
     ...(plate.also === undefined ? {} : { also: plate.also }),
+    // Whether the plate has a larger picture for a card's page, and whether an upscaler enlarged it.
+    ...(plate.large === undefined ? {} : { large: plate.large.upscaled ? 'upscaled' : 'scan' }),
 })
 
 test('the credits the site shows are what the records give', () => {
@@ -764,7 +768,8 @@ const run = args => new Promise(resolve => execFile(python, [script, ...args], {
     (error, stdout, stderr) => resolve({ code: error ? error.code : 0, stdout, stderr })))
 const writtenIn = folder => ({
     credits: JSON.parse(readFileSync(join(folder, 'out/data/plates.json'), 'utf8')).plates,
-    pictures: Object.fromEntries(readdirSync(join(folder, 'out/cards/birds-plates'))
+    // The cards' pictures: the folder also holds the folder of the larger pictures.
+    pictures: Object.fromEntries(readdirSync(join(folder, 'out/cards/birds-plates')).filter(name => name.endsWith('.webp'))
         .map(name => [name, readFileSync(join(folder, 'out/cards/birds-plates', name))])),
 })
 

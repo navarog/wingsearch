@@ -1,0 +1,576 @@
+// The larger pictures of the historical plates, which a card's page draws on a screen with more
+// device pixels than CSS pixels.
+//
+// A plate's picture is cut to the card: 446 by 684 pixels, with at most 355 by 340 of them for the
+// bird. The page of a card draws the bird larger than that, and on a phone, which has two or three
+// device pixels to a CSS pixel, the bird was soft. So a plate can have a second file,
+//   src/assets/cards/birds-plates/large/<id>.webp
+// which holds the bird's box alone with more pixels: cut by scripts/plates/cut-plate.py from the
+// same scan with the same settings and never enlarged, or, where the scan has too few pixels,
+// enlarged by scripts/plates/upscale-plate.py at most twice and held to its cut.
+//
+// These have to agree, and nothing but this test makes them:
+//   the files of that folder
+//   scripts/plates/records.json       "large" in a plate's record: the file's size, bytes and SHA-256,
+//                                     the bird's size in the scan, and for an enlarged file the upscaler
+//   src/assets/data/plates.json       "large" in a plate's credit, which is how the page knows of the file
+//   src/assets/data/plate-boxes.json  the bird's box in the card's picture, which is where the page lays it
+//   scripts/plates/cut-plate.py       the rule: the box a larger picture is fitted into, and the bounds
+//   scripts/plates/import-plates.py   which refuses a file without a record, a record without its
+//                                     file and a picture with more pixels than the rule allows
+//
+// That a file is the cut of its scan needs the scan: with PLATES_FETCHED set to the folder that
+// holds the fetched files, test/plates.test.mjs runs `cut-plate.py --check`, which cuts every
+// larger picture again and compares the bytes, and this test runs the same check on changed copies.
+// Without the scans a file is held to the bytes its record pins.
+//
+// A Node test because it lists a directory, hashes files and runs those scripts. Run it with `npm run test:data`.
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { execFile, spawnSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const root = fileURLToPath(new URL('../', import.meta.url))
+const read = path => readFileSync(join(root, path), 'utf8')
+const json = path => JSON.parse(read(path))
+const sha256 = data => createHash('sha256').update(data).digest('hex')
+
+const packDir = join(root, 'src/assets/cards/birds-plates')
+const largeDir = join(packDir, 'large')
+const everything = json('scripts/plates/records.json').plates
+const held = Object.fromEntries(Object.entries(json('scripts/plates/decisions.json').held).filter(([id]) => id !== 'about'))
+const plates = Object.fromEntries(Object.entries(everything).filter(([id]) => !(id in held)))
+const credits = json('src/assets/data/plates.json').plates
+const boxes = json('src/assets/data/plate-boxes.json').boxes
+
+const onDisk = existsSync(largeDir) ? readdirSync(largeDir) : []
+const ids = onDisk.filter(name => name.endsWith('.webp')).map(name => name.slice(0, -'.webp'.length))
+const numeric = (a, b) => Number(a) - Number(b)
+const difference = (a, b) => a.filter(id => !b.includes(id)).sort(numeric)
+const pinned = Object.keys(plates).filter(id => plates[id].large)
+const enlarged = pinned.filter(id => plates[id].large.upscaled)
+const fromTheScan = pinned.filter(id => !plates[id].large.upscaled)
+
+// ---- The rule, as the cutter has it ----------------------------------------------------------------
+const cutter = read('scripts/plates/cut-plate.py')
+const numberOf = (source, name) => {
+    const found = source.match(new RegExp(`^${name} = ([\\d.]+)\\b`, 'm'))
+    assert.ok(found, `no ${name}`)
+    return Number(found[1])
+}
+const pairOf = (source, name) => {
+    const found = source.match(new RegExp(`^${name} = \\((\\d+), (\\d+)\\)`, 'm'))
+    assert.ok(found, `no ${name}`)
+    return [Number(found[1]), Number(found[2])]
+}
+const boundsOf = source => {
+    const found = source.match(/^SMALL_AGAIN = (\{[^}]*\})/m)
+    assert.ok(found, 'no SMALL_AGAIN')
+    return JSON.parse(found[1].replace(/'/g, '"'))
+}
+const PAGE_BOX = pairOf(cutter, 'PAGE_BOX')
+const WORTH = numberOf(cutter, 'WORTH')
+const UPSCALE_BELOW = numberOf(cutter, 'UPSCALE_BELOW')
+const SMALL_AGAIN = boundsOf(cutter)
+
+// Python's round(): a half goes to the even number. The sizes are made by the cutter, in Python.
+const round = x => {
+    const floor = Math.floor(x)
+    return x - floor > 0.5 ? floor + 1 : x - floor < 0.5 ? floor : floor + floor % 2
+}
+/** The size of the larger picture for a bird of that size in the scan: fitted into PAGE_BOX, and at most `most` times the scan. */
+const pageSize = ([width, height], most = 1) => {
+    const scale = Math.min(PAGE_BOX[0] / width, PAGE_BOX[1] / height, most)
+    return [Math.max(1, round(width * scale)), Math.max(1, round(height * scale))]
+}
+/** How much of what PAGE_BOX would take the scan has of the bird. */
+const share = ([width, height]) => Math.max(width / PAGE_BOX[0], height / PAGE_BOX[1])
+
+test('the rule can be read: the box, what is worth a second file, where an upscaler may help, and its bounds', () => {
+    assert.deepEqual(PAGE_BOX, [644, 1020])
+    assert.ok(WORTH > 1 && WORTH < 2, 'WORTH')
+    assert.ok(UPSCALE_BELOW > 0.5 && UPSCALE_BELOW < 1, 'UPSCALE_BELOW')
+    assert.deepEqual(Object.keys(SMALL_AGAIN).sort(), ['mean', 'worst'])
+    assert.ok(SMALL_AGAIN.mean > 0 && SMALL_AGAIN.mean < SMALL_AGAIN.worst && SMALL_AGAIN.worst < 32, 'SMALL_AGAIN')
+})
+
+// The box is twice what a phone draws. On a screen 390 CSS pixels wide the plate's frame is 358 wide
+// (e2e/plate-large.spec.ts measures it), and the page lays the bird's box into the frame less a margin
+// on each side, in a frame that is at most GREATEST eightieths of its width tall (plate-frame.ts).
+test('the box the larger pictures are fitted into is twice what a phone 390 pixels wide draws of a bird', () => {
+    const frame = read('src/app/page-plate/plate-frame.ts')
+    const constant = name => Number(frame.match(new RegExp(`^export const ${name} = ([\\d.]+)$`, 'm'))[1])
+    const [margin, steps, greatest] = [constant('MARGIN'), constant('STEPS'), constant('GREATEST')]
+    const PHONE_FRAME = 358
+    assert.deepEqual(PAGE_BOX, [Math.floor(2 * PHONE_FRAME * (1 - 2 * margin)), Math.floor(2 * PHONE_FRAME * (greatest / steps - 2 * margin))])
+})
+
+// ---- Files and records, in both directions ---------------------------------------------------------
+test('the folder of the larger pictures holds nothing but <id>.webp', () => {
+    assert.deepEqual(onDisk.filter(name => !/^[1-9]\d*\.webp$/.test(name)), [])
+})
+
+test('every larger picture has a record that pins it, and every record that pins one has its picture', () => {
+    assert.deepEqual(
+        { pictureWithoutRecord: difference(ids, pinned), recordWithoutPicture: difference(pinned, ids) },
+        { pictureWithoutRecord: [], recordWithoutPicture: [] },
+    )
+    assert.ok(ids.length > 0, 'there is no larger picture')
+    // A plate that is held back has no picture in the pack, and no larger one either.
+    for (const id of Object.keys(held))
+        assert.ok(!existsSync(join(largeDir, `${id}.webp`)), `${id} ${everything[id].bird}: held back, and its larger picture is in the pack`)
+    // A larger picture is the larger picture of a plate: the card's picture is there too.
+    for (const id of ids) assert.ok(existsSync(join(packDir, `${id}.webp`)), `${id}: a larger picture and no picture`)
+})
+
+test('every larger picture is the file its record pins: its bytes, its SHA-256 and its size', () => {
+    for (const id of ids) {
+        const data = readFileSync(join(largeDir, `${id}.webp`))
+        const { size, bytes, sha256: digest } = plates[id].large
+        assert.deepEqual({ bytes: data.length, sha256: sha256(data) }, { bytes, sha256: digest }, `${id}: not the larger picture of the record`)
+        // A WebP with alpha has the extended header, whose canvas size is two 24-bit numbers less one. A larger
+        // picture is the bird's box alone, so a plate with a ground behind its bird fills it: every pixel is drawn,
+        // and the file is plain lossy data, whose frame header has the size as two 14-bit numbers.
+        const kind = data.toString('latin1', 0, 4) + data.toString('latin1', 8, 16)
+        if (kind === 'RIFFWEBPVP8 ') {
+            assert.equal(data.toString('hex', 23, 26), '9d012a', `${id}: not a lossy frame`)
+            assert.deepEqual([data.readUInt16LE(26) & 0x3fff, data.readUInt16LE(28) & 0x3fff], size, `${id}: frame`)
+        } else {
+            assert.equal(kind, 'RIFFWEBPVP8X', `${id}: not a WebP the cutter writes`)
+            assert.deepEqual([1 + data.readUIntLE(24, 3), 1 + data.readUIntLE(27, 3)], size, `${id}: canvas`)
+        }
+    }
+})
+
+// ---- What a larger picture may be ------------------------------------------------------------------
+const isPair = value => Array.isArray(value) && value.length === 2 && value.every(n => Number.isInteger(n) && n > 0)
+
+test('a larger picture that comes from the scan never has more pixels than the scan has of the bird', () => {
+    assert.ok(fromTheScan.length > 0)
+    for (const id of fromTheScan) {
+        const { size, scan, ...rest } = plates[id].large
+        assert.ok(isPair(size) && isPair(scan), `${id}: size and scan`)
+        assert.deepEqual(Object.keys(rest).sort(), ['bytes', 'sha256'], `${id}: what the record pins`)
+        // A scale of 1 at most, each way: a pixel of the file is a pixel of the scan, or several made into one.
+        assert.ok(size[0] <= scan[0] && size[1] <= scan[1], `${id} ${plates[id].bird}: ${size} is more than the scan's ${scan}`)
+        assert.deepEqual(size, pageSize(scan), `${id} ${plates[id].bird}: not the scan's ${scan} fitted into ${PAGE_BOX}`)
+    }
+})
+
+test('a larger picture is worth its file: at least a quarter wider than the bird is in the card\'s picture', () => {
+    for (const id of pinned) {
+        const [, , width] = boxes[id]
+        assert.ok(plates[id].large.size[0] >= WORTH * width, `${id} ${plates[id].bird}: ${plates[id].large.size[0]} wide, and the card's picture has ${width}`)
+    }
+})
+
+// The upscaler: one network, named with its release and its weight file, and nothing else.
+const upscaler = read('scripts/plates/upscale-plate.py')
+const named = name => {
+    const found = upscaler.match(new RegExp(`^    "${name}": "([^"]+)",$`, 'm'))
+    assert.ok(found, `upscale-plate.py names no ${name}`)
+    return found[1]
+}
+const UPSCALER = { by: named('by'), tag: named('tag'), weights: named('weights'), sha256: named('sha256') }
+const FACTOR = numberOf(upscaler, 'FACTOR')
+
+test('a larger picture that an upscaler enlarged says by what, is at most twice its cut, and is its cut when made small again', () => {
+    assert.equal(FACTOR, 2)
+    for (const id of enlarged) {
+        const { size, scan, upscaled } = plates[id].large
+        const { small, ...by } = upscaled
+        assert.deepEqual(by, { ...UPSCALER, factor: FACTOR }, `${id}: the upscaler`)
+        // Only where the scan has too little, and never past what the page draws or twice the scan.
+        // (the scan has less than UPSCALE_BELOW of the page's box, or too little for a larger picture of its own pixels to be worth a file)
+        const tooLittle = share(scan) < UPSCALE_BELOW || pageSize(scan)[0] < WORTH * boxes[id][2]
+        assert.ok(tooLittle, `${id} ${plates[id].bird}: the scan has ${share(scan).toFixed(2)} of the page's pixels, enough for a cut`)
+        assert.ok(size[0] <= FACTOR * scan[0] && size[1] <= FACTOR * scan[1], `${id}: more than ${FACTOR} times the scan`)
+        assert.deepEqual(size, pageSize(scan, FACTOR), `${id} ${plates[id].bird}: not the scan's ${scan} enlarged and fitted into ${PAGE_BOX}`)
+        assert.deepEqual(Object.keys(small).sort(), ['mean', 'worst'], `${id}: what it is from its cut`)
+        for (const name of ['mean', 'worst'])
+            assert.ok(small[name] >= 0 && small[name] <= SMALL_AGAIN[name], `${id} ${plates[id].bird}: ${name} ${small[name]} is past ${SMALL_AGAIN[name]}`)
+    }
+})
+
+// The page lays the larger picture where the bird's box of the card's picture lies and has it fill
+// that place, so the two have to be one shape: the same cut at two sizes.
+test('a larger picture has the shape of the bird\'s box in the card\'s picture', () => {
+    for (const id of pinned) {
+        const [, , width, height] = boxes[id]
+        const [large, tall] = plates[id].large.size
+        assert.ok(Math.abs(large / tall / (width / height) - 1) < 0.01, `${id} ${plates[id].bird}: ${large} by ${tall} against a box of ${width} by ${height}`)
+    }
+})
+
+test('the credits say which plates have a larger picture, and which of those an upscaler enlarged', () => {
+    for (const [id, credit] of Object.entries(credits)) {
+        const large = plates[id].large
+        assert.equal(credit.large, large ? (large.upscaled ? 'upscaled' : 'scan') : undefined, `${id} ${plates[id].bird}`)
+    }
+    assert.equal(Object.values(credits).filter(credit => credit.large).length, ids.length)
+})
+
+// ---- The upscaler's script -------------------------------------------------------------------------
+// It is the one place where a picture of the pack gets pixels that are not the scan's, so what it can
+// reach is held here: the cutter for the cut, the outline and the bounds; PyTorch; and the two files
+// of the network, each by its SHA-256. A weight file can hold a program, so the weights are read as
+// numbers only.
+test('the upscaler reads its weights as numbers only, knows its two files by their SHA-256 and reaches nothing else', () => {
+    const modules = [...new Set([...upscaler.matchAll(/^\s*(?:import|from)\s+([\w.]+)/gm)].map(match => match[1]))].sort()
+    assert.deepEqual(modules, ['PIL', 'argparse', 'hashlib', 'importlib.util', 'io', 'json', 'numpy', 'pathlib', 'sys', 'time', 'torch', 'types'])
+    assert.doesNotMatch(upscaler, /urlopen|requests|curl|wget|subprocess|socket|http\.client|pickle|hub\.load|download/i)
+    const loads = [...upscaler.matchAll(/torch\.load\(([^\n]*)\)/g)].map(match => match[1])
+    assert.equal(loads.length, 1)
+    assert.match(loads[0], /weights_only=True/)
+    // The two files, and the cutter beside this script, are everything it loads as code or weights.
+    assert.deepEqual([...upscaler.matchAll(/spec_from_file_location\("(\w+)"/g)].map(match => match[1]).sort(), ['cut_plate', 'network_swin2sr'])
+    assert.match(named('sha256'), /^[0-9a-f]{64}$/)
+    assert.match(named('networkSha256'), /^[0-9a-f]{64}$/)
+    // The outline and the bounds are the cutter's, not a copy.
+    for (const name of ['cut.outline(', 'cut.small_again(', 'cut.SMALL_AGAIN', 'cut.page_size(', 'cut.small(', 'cut.LARGE_QUALITY'])
+        assert.ok(upscaler.includes(name), name)
+    // Neither the weights nor the network's code are in the repository.
+    assert.deepEqual(readdirSync(join(root, 'scripts/plates')).filter(name => /\.(pth|pt|ckpt|safetensors|onnx|bin)$/.test(name) || name === named('network')), [])
+})
+
+test('the README names the upscaler as the script has it: the project, the release, the weight file and its SHA-256', () => {
+    const readme = read('scripts/plates/README.md')
+    for (const word of [named('project'), UPSCALER.tag, UPSCALER.weights, UPSCALER.sha256, named('network'), named('networkSha256'), 'Apache License 2.0'])
+        assert.ok(readme.includes(word), `scripts/plates/README.md does not have ${word}`)
+})
+
+// ---- The import, which refuses what breaks the rule ------------------------------------------------
+const script = 'scripts/plates/import-plates.py'
+const python = process.env.PYTHON || 'python3'
+const hasPython = spawnSync(python, ['--version']).status === 0
+const needsPython = { skip: !hasPython && !process.env.CI && `needs ${python}` }
+const run = args => new Promise(resolve => execFile(python, [script, ...args], { cwd: root, timeout: 120000 },
+    (error, stdout, stderr) => resolve({ code: error ? error.code : 0, stdout, stderr })))
+
+test('the import has the cutter\'s numbers', () => {
+    const source = read(script)
+    assert.deepEqual(pairOf(source, 'PAGE_BOX'), PAGE_BOX)
+    assert.deepEqual(boundsOf(source), SMALL_AGAIN)
+    assert.match(source, new RegExp(`^FACTORS = \\(${FACTOR},\\)`, 'm'))
+})
+
+const some = (wanted, what) => {
+    const id = Object.keys(plates).find(key => wanted(plates[key]))
+    assert.ok(id, `no plate in the pack ${what}`)
+    return id
+}
+
+/**
+ * Runs the import on a folder of its own, which it writes into (`mode` `--list`: writes nothing):
+ * these records, with their pictures and larger pictures copied from the pack into a folder that
+ * `prepare` may change first.
+ */
+async function importOf(records, { heldBack = {}, mode = [], prepare = () => {} } = {}) {
+    const folder = mkdtempSync(join(tmpdir(), 'plates-large-'))
+    try {
+        const pictures = join(folder, 'pictures')
+        mkdirSync(join(pictures, 'large'), { recursive: true })
+        for (const id of Object.keys(records)) {
+            if (existsSync(join(packDir, `${id}.webp`))) copyFileSync(join(packDir, `${id}.webp`), join(pictures, `${id}.webp`))
+            if (existsSync(join(largeDir, `${id}.webp`))) copyFileSync(join(largeDir, `${id}.webp`), join(pictures, 'large', `${id}.webp`))
+        }
+        prepare(pictures)
+        writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: records }))
+        writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: heldBack }))
+        const result = await run([...mode, '--records', join(folder, 'records.json'),
+            '--decisions', join(folder, 'decisions.json'), '--pictures', pictures, '--out', join(folder, 'out')])
+        const out = join(folder, 'out/cards/birds-plates')
+        return {
+            ...result,
+            written: existsSync(out) ? readdirSync(out).sort() : [],
+            writtenLarge: existsSync(join(out, 'large')) ? readdirSync(join(out, 'large')).sort() : [],
+            credits: existsSync(join(folder, 'out/data/plates.json')) ? JSON.parse(readFileSync(join(folder, 'out/data/plates.json'), 'utf8')).plates : {},
+        }
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+}
+const changed = (id, change) => {
+    const copy = structuredClone(plates[id])
+    change(copy)
+    return { [id]: copy }
+}
+
+test('the import passes a plate with its larger picture and writes both, and the credit says so', needsPython, async () => {
+    const plain = some(plate => plate.large && !plate.large.upscaled, 'with a larger picture from its scan')
+    const without = some(plate => !plate.large, 'without a larger picture')
+    const result = await importOf({ [plain]: plates[plain], [without]: plates[without] }, { mode: [] })
+    assert.equal(result.code, 0, result.stderr)
+    assert.deepEqual(result.written, [`${plain}.webp`, `${without}.webp`, 'large'].sort())
+    assert.deepEqual(result.writtenLarge, [`${plain}.webp`])
+    assert.equal(result.credits[plain].large, 'scan')
+    assert.equal(result.credits[without].large, undefined)
+    assert.match(result.stderr, /^1 larger pictures for a card's page, \d+ bytes, 0 of them enlarged by an upscaler$/m)
+})
+
+test('the import refuses a larger picture without a record, a record without its picture, and a picture that is not the one pinned', needsPython, async () => {
+    const plain = some(plate => plate.large && !plate.large.upscaled, 'with a larger picture from its scan')
+    const other = some((plate, id) => plate.large && plate !== plates[plain], 'with a second larger picture')
+
+    // A file in the folder, and nothing in the record.
+    const noRecord = await importOf(changed(plain, plate => delete plate.large))
+    assert.notEqual(noRecord.code, 0)
+    assert.match(noRecord.stderr, new RegExp(`^${plain} .*: large/${plain}\\.webp: a larger picture, and the record has no "large" that pins it$`, 'm'))
+
+    // The record pins a file that is not there.
+    const noPicture = await importOf({ [plain]: plates[plain] }, { prepare: pictures => rmSync(join(pictures, 'large', `${plain}.webp`)) })
+    assert.notEqual(noPicture.code, 0)
+    assert.match(noPicture.stderr, new RegExp(`^${plain} .*: the larger picture large/${plain}\\.webp is not there$`, 'm'))
+
+    // Another plate's larger picture under this plate's name: not the bytes the record pins.
+    const swapped = await importOf({ [plain]: plates[plain] },
+        { prepare: pictures => copyFileSync(join(largeDir, `${other}.webp`), join(pictures, 'large', `${plain}.webp`)) })
+    assert.notEqual(swapped.code, 0)
+    assert.match(swapped.stderr, new RegExp(`^${plain} .*: (the larger picture is \\(\\d+, \\d+\\), not a WebP of|"large": the bytes and the SHA-256 are not those of the larger picture file)`, 'm'))
+
+    // One byte of the file changed.
+    const touched = await importOf({ [plain]: plates[plain] }, {
+        prepare: pictures => {
+            const path = join(pictures, 'large', `${plain}.webp`)
+            const data = readFileSync(path)
+            data[data.length - 1] ^= 1
+            writeFileSync(path, data)
+        },
+    })
+    assert.match(touched.stderr, new RegExp(`^${plain} .*: "large": the bytes and the SHA-256 are not those of the larger picture file$`, 'm'))
+
+    // A file in the pack's folder for a plate that has no record at all.
+    const stray = await importOf({ [plain]: plates[plain] }, {
+        mode: ['--list'],
+        prepare: pictures => {
+            mkdirSync(join(pictures, '../out/cards/birds-plates/large'), { recursive: true })
+            copyFileSync(join(largeDir, `${other}.webp`), join(pictures, '../out/cards/birds-plates/large', `${other}.webp`))
+        },
+    })
+    assert.notEqual(stray.code, 0)
+    assert.match(stray.stderr, new RegExp(`^large/${other}\\.webp: a picture in the pack that has no record$`, 'm'))
+})
+
+test('the import refuses a larger picture with more pixels than the scan, and one that is not the size the rule gives', needsPython, async () => {
+    const plain = some(plate => plate.large && !plate.large.upscaled, 'with a larger picture from its scan')
+    const { size, scan } = plates[plain].large
+
+    // A scale above 1: the record says the bird is smaller in the scan than the picture is.
+    const above = await importOf(changed(plain, plate => { plate.large.scan = [size[0] - 1, size[1] - 1] }))
+    assert.notEqual(above.code, 0)
+    assert.match(above.stderr, new RegExp(`^${plain} .*: "large\\.size": ${size[0]} by ${size[1]} is more than the scan has for the bird \\(${size[0] - 1} by ${size[1] - 1}\\): a larger picture is never enlarged$`, 'm'))
+
+    // Not fitted into the box: a scan that has more, and a picture that does not use it. (Shown on a plate whose
+    // picture is the scan's own pixels: one that fills the box already would be the same size from a larger scan.)
+    const own = some(plate => plate.large && !plate.large.upscaled && plate.large.size.join() === plate.large.scan.join(), 'at the scan\'s own pixels')
+    const [wide, tall] = plates[own].large.scan
+    const short = await importOf(changed(own, plate => { plate.large.scan = [wide * 3, tall * 3] }))
+    assert.notEqual(short.code, 0, 'the picture of a larger scan passed')
+    assert.match(short.stderr, new RegExp(`^${own} .*: "large\\.size": .* is not what the rule gives for a bird of ${wide * 3} by ${tall * 3} in the scan`, 'm'))
+
+    // A record that lacks a part.
+    for (const name of ['size', 'bytes', 'sha256', 'scan']) {
+        const lacking = await importOf(changed(plain, plate => delete plate.large[name]))
+        assert.match(lacking.stderr, new RegExp(`^${plain} .*: "large": the size of the larger picture, its bytes and its SHA-256`, 'm'), name)
+    }
+})
+
+test('the import holds an enlarged picture to its upscaler: named whole, twice at most, and within the bounds', needsPython, async () => {
+    // Where the pack has an enlarged picture, that one; and a made-up record of one either way, which
+    // is enough for the import: it reads the record and the file's bytes, and no pixel.
+    const plain = some(plate => plate.large && !plate.large.upscaled, 'with a larger picture from its scan')
+    const upscaled = { ...UPSCALER, factor: FACTOR, small: { mean: SMALL_AGAIN.mean / 2, worst: SMALL_AGAIN.worst / 2 } }
+    const { size } = plates[plain].large
+    const half = [Math.ceil(size[0] / 2), Math.ceil(size[1] / 2)]
+    const asEnlarged = change => changed(plain, plate => {
+        plate.large.upscaled = structuredClone(upscaled)
+        plate.large.scan = half
+        change?.(plate.large)
+    })
+    // The size the rule gives for that made-up scan has to be the picture's, or the record is refused for its size alone.
+    assert.deepEqual(pageSize(half, FACTOR), size, 'the made-up scan does not give the picture\'s size')
+
+    const passes = await importOf(asEnlarged(), { mode: [] })
+    assert.equal(passes.code, 0, passes.stderr)
+    assert.equal(passes.credits[plain].large, 'upscaled')
+    assert.match(passes.stderr, /^1 larger pictures for a card's page, \d+ bytes, 1 of them enlarged by an upscaler$/m)
+
+    const refused = async (change, message) => {
+        const result = await importOf(asEnlarged(change))
+        assert.notEqual(result.code, 0, `passed: ${message}`)
+        assert.match(result.stderr, message)
+    }
+    await refused(large => { large.upscaled.factor = 4 }, /"large\.upscaled": the upscaler \("by"\), its release/)
+    await refused(large => { large.scan = [half[0] - 2, half[1] - 2] }, /"large\.size": .* is more than 2 times what the scan has for the bird .*: a larger picture is enlarged 2 times at most/)
+    await refused(large => { large.upscaled.small.worst = SMALL_AGAIN.worst + 0.01 }, /"large\.upscaled\.small": made small again the enlarged picture is too far from its cut: worst/)
+    await refused(large => { large.upscaled.small.mean = SMALL_AGAIN.mean + 0.01 }, /"large\.upscaled\.small": made small again the enlarged picture is too far from its cut: mean/)
+    for (const name of ['by', 'tag', 'weights', 'sha256', 'factor', 'small'])
+        await refused(large => { delete large.upscaled[name] }, /"large\.upscaled": the upscaler \("by"\), its release/)
+
+    for (const id of enlarged.slice(0, 1)) {
+        const real = await importOf({ [id]: plates[id] }, { mode: [] })
+        assert.equal(real.code, 0, real.stderr)
+        assert.equal(real.credits[id].large, 'upscaled')
+    }
+})
+
+test('a plate that is held back has no larger picture in the pack: the import takes it out, and the check says so', needsPython, async () => {
+    const plain = some(plate => plate.large && !plate.large.upscaled, 'with a larger picture from its scan')
+    const line = { [plain]: { bird: plates[plain].bird, why: 'a reason, for this test' } }
+    const inThePack = pictures => {
+        const out = join(pictures, '../out/cards/birds-plates')
+        mkdirSync(join(out, 'large'), { recursive: true })
+        copyFileSync(join(packDir, `${plain}.webp`), join(out, `${plain}.webp`))
+        copyFileSync(join(largeDir, `${plain}.webp`), join(out, 'large', `${plain}.webp`))
+    }
+    const check = await importOf({ [plain]: plates[plain] }, { heldBack: line, mode: ['--list'], prepare: inThePack })
+    assert.notEqual(check.code, 0)
+    assert.match(check.stderr, new RegExp(`^large/${plain}\\.webp: the picture of a plate that is held back is in the pack\\.`, 'm'))
+
+    const taken = await importOf({ [plain]: plates[plain] }, { heldBack: line, mode: [], prepare: inThePack })
+    assert.equal(taken.code, 0, taken.stderr)
+    assert.match(taken.stderr, new RegExp(`^${plain} .*: held back, its larger picture is taken out of the pack$`, 'm'))
+    assert.deepEqual([taken.written.filter(name => name.endsWith('.webp')), taken.writtenLarge], [[], []])
+    assert.deepEqual(taken.credits, {})
+})
+
+// ---- The cut, with the scans at hand ---------------------------------------------------------------
+// Whether a larger picture is the cut of its scan can only be said with the scan. With the folder of
+// the fetched files, the cutter's check is run on three plates as they are, which pass, and on
+// changed copies: a pinned hash that is not the cut's, a picture where the scan has too little for
+// one, and an enlarged picture under numbers that are not its own, under another picture's bytes,
+// gone, and with an outline that is not the cutter's.
+const canCut = hasPython && spawnSync(python, ['-c', 'import numpy, PIL, scipy']).status === 0
+test('the cutter\'s check fails on a larger picture that is not the cut of its scan', {
+    skip: (!process.env.PLATES_FETCHED && 'set PLATES_FETCHED to the folder that holds the fetched files')
+        || (!canCut && `needs numpy, pillow and scipy for ${python} (scripts/plates/requirements.txt)`),
+    timeout: 1200000,
+}, () => {
+    const plain = some(plate => plate.large && !plate.large.upscaled, 'with a larger picture from its scan')
+    const without = some(plate => !plate.large, 'without a larger picture')
+    const folder = mkdtempSync(join(tmpdir(), 'plates-large-cut-'))
+    const check = (records, large = largeDir) => {
+        writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: records }))
+        return spawnSync(python, ['scripts/plates/cut-plate.py', '--check', process.env.PLATES_FETCHED, '--records', join(folder, 'records.json'),
+            '--large-in', large], { cwd: root, encoding: 'utf8' })
+    }
+    try {
+        const three = { [plain]: plates[plain], [without]: plates[without], ...Object.fromEntries(enlarged.slice(0, 1).map(id => [id, plates[id]])) }
+        const passes = check(three)
+        assert.equal(passes.status, 0, passes.stderr)
+        assert.match(passes.stdout, new RegExp(`^${Object.keys(three).length} pictures are what this script cuts .* and so are 1 larger pictures; ${enlarged.slice(0, 1).length} larger pictures that an upscaler enlarged`))
+
+        const otherHash = check(changed(plain, plate => { plate.large.sha256 = plate.large.sha256.replace(/^./, c => c === '0' ? '1' : '0') }))
+        assert.notEqual(otherHash.status, 0)
+        assert.match(otherHash.stderr, new RegExp(`^${plain} .*: the larger picture is not what this script cuts from the scan$`, 'm'))
+
+        const otherScan = check(changed(plain, plate => { plate.large.scan = [plate.large.scan[0] + 1, plate.large.scan[1]] }))
+        assert.match(otherScan.stderr, new RegExp(`^${plain} .*: "large\\.scan": the bird is \\d+ by \\d+ pixels in the scan`, 'm'))
+
+        for (const id of enlarged.slice(0, 1)) {
+            // Numbers that are not the picture's own.
+            const otherNumbers = check(changed(id, plate => { plate.large.upscaled.small.mean += 0.5 }))
+            assert.notEqual(otherNumbers.status, 0)
+            assert.match(otherNumbers.stderr, new RegExp(`^${id} .*: "large\\.upscaled\\.small": made small again the picture is`, 'm'))
+            // Another picture under its name: here the larger picture of another plate.
+            const elsewhere = join(folder, 'large')
+            mkdirSync(elsewhere)
+            copyFileSync(join(largeDir, `${plain}.webp`), join(elsewhere, `${id}.webp`))
+            const otherPicture = check({ [id]: plates[id] }, elsewhere)
+            assert.notEqual(otherPicture.status, 0)
+            assert.match(otherPicture.stderr, new RegExp(`^${id} .*: "large": the size, the bytes or the SHA-256 are not those of the larger picture in the pack$`, 'm'))
+            // And no picture at all.
+            rmSync(join(elsewhere, `${id}.webp`))
+            assert.match(check({ [id]: plates[id] }, elsewhere).stderr, /enlarged by an upscaler and is not in the pack to be read/)
+            // The same picture with an outline that is not the cutter's: every pixel drawn, also where the cut keeps
+            // nothing. The record pins that file, so only the outline is wrong.
+            const filled = spawnSync(python, ['-c', [
+                'import hashlib, io, json, sys',
+                'from PIL import Image',
+                'picture = Image.open(sys.argv[1]).convert("RGB")',
+                'data = io.BytesIO(); picture.save(data, "WEBP", quality=55, method=6)',
+                'open(sys.argv[2], "wb").write(data.getvalue())',
+                'print(json.dumps({"bytes": len(data.getvalue()), "sha256": hashlib.sha256(data.getvalue()).hexdigest()}))',
+            ].join('\n'), join(largeDir, `${id}.webp`), join(elsewhere, `${id}.webp`)], { encoding: 'utf8' })
+            assert.equal(filled.status, 0, filled.stderr)
+            const otherOutline = check(changed(id, plate => Object.assign(plate.large, JSON.parse(filled.stdout))), elsewhere)
+            assert.notEqual(otherOutline.status, 0)
+            assert.match(otherOutline.stderr, new RegExp(`^${id} .*: the outline of the larger picture is not this cutter's`, 'm'))
+        }
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+})
+
+// ---- Who asks for a larger picture -----------------------------------------------------------------
+// The page of a card, for its plate, on a screen with one and a half device pixels to a CSS pixel or
+// more: a `<source>` of the plate's `<picture>` with that media condition. The page's stylesheet lays
+// the picture by the same condition, because the larger picture lies elsewhere in the frame than the
+// card's picture, so the two conditions have to be one.
+test('the page hands the larger picture over by one media condition, which its stylesheet shares', () => {
+    const condition = read('src/app/page-plate/plate-frame.ts').match(/^export const DENSE_SCREEN = '([^']+)'$/m)?.[1]
+    assert.equal(condition, '(min-resolution: 1.5dppx)')
+    const styles = read('src/app/page-plate/page-plate.component.scss')
+    const media = [...styles.matchAll(/@media ([^{]+?)\s*\{/g)].map(match => match[1])
+    assert.deepEqual(media, [condition, condition], 'the stylesheet\'s conditions: the picture\'s place, and the line of an upscaled picture')
+    const template = read('src/app/page-plate/page-plate.component.html')
+    assert.match(template, /<source \[attr\.srcset\]="plate\.larger" \[attr\.media\]="dense"/)
+    assert.match(read('src/app/page-plate/page-plate.component.ts'), /readonly dense = DENSE_SCREEN$/m)
+    // The card's picture stays the `<img>`'s own address: a screen the condition does not fit asks for nothing else.
+    assert.match(template, /<img \[src\]="address"/)
+    assert.doesNotMatch(template, /<img[^>]*srcset/)
+})
+
+const sourcesOf = folder => readdirSync(join(root, folder), { recursive: true, withFileTypes: true })
+    .filter(entry => entry.isFile() && /\.(ts|html|scss)$/.test(entry.name) && !/\.spec\.ts$/.test(entry.name))
+    .map(entry => join(entry.parentPath, entry.name).slice(root.length))
+
+test('nothing but the plate of a card\'s page names a larger picture', () => {
+    // One place makes the address, and one place asks the pack for it.
+    const naming = sourcesOf('src/app').filter(path => /birds-[^'"`]*\/large\//.test(read(path)))
+    assert.deepEqual(naming, ['src/app/plates/plates.service.ts'])
+    const asking = sourcesOf('src/app').filter(path => /\.larger\(/.test(read(path)))
+    assert.deepEqual(asking, ['src/app/page-plate/page-plates.service.ts'])
+    // The cards, the tiles and the daily puzzle take a picture's address from here, and it names the pack's own folder.
+    const packs = read('src/app/store/asset-packs.ts')
+    assert.doesNotMatch(packs, /large/)
+    assert.doesNotMatch(read('src/app/daily/daily-picture.ts'), /large/)
+})
+
+test('no visitor is sent a larger picture ahead of the page that draws it: no preload, and no list of the service worker', () => {
+    const index = read('src/index.html')
+    assert.doesNotMatch(index, /birds-plates/)
+    assert.deepEqual([...index.matchAll(/<link[^>]+rel="(?:preload|prefetch)"[^>]*>/g)].filter(([link]) => /cards\//.test(link)), [])
+    const config = json('ngsw-config.json')
+    // The asset groups leave the whole folder of the pack out, the larger pictures with it.
+    for (const group of config.assetGroups) {
+        const files = group.resources.files ?? []
+        assert.deepEqual(files.filter(pattern => !pattern.startsWith('!') && /birds-plates|\/large\b/.test(pattern)), [], group.name)
+        if (files.some(pattern => pattern === '/assets/**')) assert.ok(files.includes('!/assets/cards/birds-plates/**'), group.name)
+    }
+    // They are kept as they are seen, with the cards' pictures, and the group has room for both of every plate.
+    const group = config.dataGroups.find(data => data.urls.includes('/assets/cards/birds-plates/**'))
+    assert.equal(group?.cacheConfig.strategy, 'freshness')
+    assert.ok(group.cacheConfig.maxSize >= Object.keys(plates).length + ids.length, 'the data group has no room for every plate in both sizes')
+})
+
+// ---- The numbers the notes give --------------------------------------------------------------------
+test('the numbers the README and the project notes give for the larger pictures are the records\'', () => {
+    const bytes = ids.reduce((sum, id) => sum + plates[id].large.bytes, 0)
+    const megabytes = (bytes / 1e6).toFixed(1)
+    const without = Object.keys(plates).length - pinned.length
+    for (const path of ['scripts/plates/README.md', 'CLAUDE.md']) {
+        const text = read(path).replace(/\s+/g, ' ')
+        assert.ok(text.includes(`${pinned.length} of the ${Object.keys(plates).length} plates have a larger picture`), `${path}: ${pinned.length} of the ${Object.keys(plates).length}`)
+        assert.ok(text.includes(`${fromTheScan.length} from the scan's own pixels`), `${path}: ${fromTheScan.length} from the scan`)
+        assert.ok(text.includes(`${enlarged.length} enlarged by an upscaler`), `${path}: ${enlarged.length} enlarged`)
+        assert.ok(text.includes(`${without} keep the card's picture`), `${path}: ${without} without`)
+        assert.ok(text.includes(`${megabytes} MB`), `${path}: ${megabytes} MB`)
+    }
+    // Under 40 MB in all: the quality was chosen for that.
+    assert.ok(bytes < 40e6, `the larger pictures are ${bytes} bytes`)
+})

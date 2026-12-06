@@ -20,6 +20,16 @@ place in the index, and this script takes its picture out of the pack if it find
 bring it back, take its line out of "held" and run this script with the folder that holds its
 picture (--pictures); the record still pins the picture's size and SHA-256.
 
+A plate can have a larger picture, for a card's page on a screen with more device pixels than CSS
+pixels (src/assets/cards/birds-plates/large/<id>.webp): the bird's box alone, cut by
+scripts/plates/cut-plate.py from the same scan with more of the scan's pixels, or, where the scan
+has too few, enlarged by the upscaler's script beside it. Its record pins it under "large": the picture's size, bytes and SHA-256, the
+size of the bird in the scan and, for an enlarged one, the upscaler under "upscaled". A larger
+picture without that entry is refused, and so is an entry without its picture, a picture that has
+more pixels than the scan (or, enlarged, more than the upscaler's factor times the scan's), and
+one that is larger than the page draws. A plate that is held back has no larger picture in the
+pack either.
+
 This script reads the records, the list of plates that are held back, the pictures and the card
 data (to see that a card id still belongs to the bird the plate was picked for), and nothing else.
 It asks no server for anything and needs no page of any source at hand: what a page said is in the
@@ -31,8 +41,8 @@ and it then runs scripts/images/index-extra-assets.sh, so extra-assets.json list
 test/plates.test.mjs holds the record, the pictures and both files to each other.
 
 To add plates, put their records into records.json and pass the folder that holds their pictures,
-named <id>.webp and already cut to the card (446 by 684, with transparency). A picture that is not
-in that folder is looked for in the pack:
+named <id>.webp and already cut to the card (446 by 684, with transparency), with the larger
+pictures in its folder large/. A picture that is not in that folder is looked for in the pack:
 
     scripts/plates/import-plates.py --pictures <folder>
 
@@ -59,6 +69,13 @@ MANIFEST = 'data/plates.json'
 RECORDS = REPO / 'scripts/plates/records.json'
 DECISIONS = REPO / 'scripts/plates/decisions.json'
 CARD_SIZE = (446, 684)
+# The larger pictures, for a card's page: a folder of the pack. The three numbers below are
+# the cutter's (scripts/plates/cut-plate.py), which says what they are; the data test of the larger
+# pictures holds the copies to it.
+LARGE = 'large'
+PAGE_BOX = (644, 1020)           # the bird's box is fitted into this, and never enlarged
+SMALL_AGAIN = {'mean': 0.9, 'worst': 4.0}     # how close an enlarged picture stays to its cut, made small again (the cutter's small_again())
+FACTORS = (2,)                   # what an upscaler may enlarge a cut by
 
 # The grounds, as dates. Fixed years and not "years ago": a rule that loosens by itself
 # every January is one nobody decided.
@@ -148,6 +165,15 @@ def webp_size(data):
     if data[:4] != b'RIFF' or data[8:16] != b'WEBPVP8X':
         return None
     return (1 + int.from_bytes(data[24:27], 'little'), 1 + int.from_bytes(data[27:30], 'little'))
+
+
+def picture_size(data):
+    """Size of a WebP as the cutter writes one: with the extended header where the picture has transparency, and as
+    plain lossy data where every pixel of it is drawn (a larger picture is the bird's box alone, and a plate with a
+    ground behind its bird fills that box)."""
+    if data[:4] == b'RIFF' and data[8:16] == b'WEBPVP8 ' and data[23:26] == b'\x9d\x01\x2a':
+        return (int.from_bytes(data[26:28], 'little') & 0x3fff, int.from_bytes(data[28:30], 'little') & 0x3fff)
+    return webp_size(data)
 
 
 def card_names():
@@ -471,6 +497,52 @@ def record_problems(key, record, cards, picture, held=False):
     return found
 
 
+def page_size(cw, ch, most=1):
+    """The cutter's rule: the size of the larger picture for a bird of cw by ch pixels in the scan."""
+    s = min(PAGE_BOX[0] / cw, PAGE_BOX[1] / ch, most)
+    return [max(1, round(cw * s)), max(1, round(ch * s))]
+
+
+def large_problems(key, record, larger, held=False):
+    """What is wrong with the plate's larger picture, as sentences that name the field. `larger` is the file's bytes or None."""
+    entry = record.get('large')
+    if entry is None:
+        return [f'{LARGE}/{key}.webp: a larger picture, and the record has no "large" that pins it'] if larger is not None else []
+    pair = lambda value: isinstance(value, list) and len(value) == 2 and all(isinstance(n, int) and n > 0 for n in value)
+    if not (isinstance(entry, dict) and pair(entry.get('size')) and pair(entry.get('scan'))
+            and isinstance(entry.get('bytes'), int) and SHA256.fullmatch(text(entry.get('sha256')))):
+        return ['"large": the size of the larger picture, its bytes and its SHA-256, and the size of the bird in the scan ("scan")']
+    found = []
+    size, scan, most = entry['size'], entry['scan'], 1
+    upscaled = entry.get('upscaled')
+    if upscaled is not None:
+        small = upscaled.get('small') if isinstance(upscaled, dict) else None
+        if not (isinstance(upscaled, dict) and all(text(upscaled.get(name)) for name in ('by', 'tag', 'weights'))
+                and SHA256.fullmatch(text(upscaled.get('sha256'))) and upscaled.get('factor') in FACTORS
+                and isinstance(small, dict) and all(isinstance(small.get(name), (int, float)) for name in SMALL_AGAIN)):
+            return ['"large.upscaled": the upscaler ("by"), its release ("tag"), the weight file ("weights") and its SHA-256, the '
+                    f'factor ({" or ".join(map(str, FACTORS))}) and what the picture is from its cut when made small again ("small": mean and worst)']
+        most = upscaled['factor']
+        past = [f'{name} {small[name]} (at most {SMALL_AGAIN[name]})' for name in SMALL_AGAIN if small[name] > SMALL_AGAIN[name]]
+        if past:
+            found.append(f'"large.upscaled.small": made small again the enlarged picture is too far from its cut: {", ".join(past)}')
+    if size[0] > most * scan[0] or size[1] > most * scan[1]:
+        found.append(f'"large.size": {size[0]} by {size[1]} is more than ' + ('the scan has' if most == 1 else f'{most} times what the scan has')
+                     + f' for the bird ({scan[0]} by {scan[1]}): a larger picture is ' + ('never enlarged' if most == 1 else f'enlarged {most} times at most'))
+    elif size != page_size(*scan, most):
+        found.append(f'"large.size": {size[0]} by {size[1]} is not what the rule gives for a bird of {scan[0]} by {scan[1]} in the scan, '
+                     f'which is {" by ".join(map(str, page_size(*scan, most)))} (fitted into {PAGE_BOX[0]} by {PAGE_BOX[1]})')
+    if held:
+        return found
+    if larger is None:
+        found.append(f'the larger picture {LARGE}/{key}.webp is not there')
+    elif picture_size(larger) != tuple(size):
+        found.append(f'the larger picture is {picture_size(larger)}, not a WebP of {tuple(size)}')
+    elif [len(larger), hashlib.sha256(larger).hexdigest()] != [entry['bytes'], entry['sha256']]:
+        found.append('"large": the bytes and the SHA-256 are not those of the larger picture file')
+    return found
+
+
 def credit(record):
     """The plate's entry in plates.json: what the site shows."""
     evidence = record.get('evidence') or {}
@@ -491,6 +563,9 @@ def credit(record):
         'rights': (record.get('pageSays') or {}).get('rights'),
         'noticeYear': ((record.get('pageSays') or {}).get('copyrightNotice') or {}).get('year'),
         'also': record.get('also'),
+        # Whether the plate has a larger picture for a card's page, and whether an upscaler enlarged
+        # it, which the credit then says.
+        'large': ('upscaled' if 'upscaled' in record['large'] else 'scan') if record.get('large') else None,
     }
     return {name: value for name, value in entry.items() if value is not None}
 
@@ -526,7 +601,8 @@ def main():
     parser.add_argument('--records', type=Path, default=RECORDS, help='the record file (default: records.json here)')
     parser.add_argument('--decisions', type=Path, default=DECISIONS,
                         help='the file whose "held" lists the plates that are held back (default: decisions.json here)')
-    parser.add_argument('--pictures', type=Path, help='a folder that holds <id>.webp; what is not there is looked for in the pack')
+    parser.add_argument('--pictures', type=Path,
+                        help='a folder that holds <id>.webp, and large/<id>.webp for a larger picture; what is not there is looked for in the pack')
     parser.add_argument('--out', type=Path, help='write plates.json and the pictures under this folder, not into src/assets')
     args = parser.parse_args()
 
@@ -538,7 +614,7 @@ def main():
     pack = target / PACK
     cards = card_names()
 
-    problems, data = [], {}
+    problems, data, larger = [], {}, {}
     for key, entry in held.items():
         if key not in everything:
             problems.append(f'{key}: held back in {args.decisions.name}, and there is no such record')
@@ -549,8 +625,13 @@ def main():
         path = next((path for path in paths if path.exists()), None)
         if key not in held:
             data[key] = path.read_bytes() if path else None
+        paths = [folder / LARGE / f'{key}.webp' for folder in (args.pictures, pack) if folder]
+        path = next((path for path in paths if path.exists()), None)
+        if key not in held:
+            larger[key] = path.read_bytes() if path else None
         problems += [f"{key} {record.get('bird', '')}: {problem}"
-                     for problem in record_problems(key, record, cards, data.get(key), held=key in held)]
+                     for problem in record_problems(key, record, cards, data.get(key), held=key in held)
+                     + large_problems(key, record, larger.get(key), held=key in held)]
     by_scan = {}
     for key, record in everything.items():
         by_scan.setdefault((record.get('scan') or {}).get('page'), []).append(key)
@@ -558,14 +639,18 @@ def main():
                  for page, keys in by_scan.items() if page and len(keys) > 1]
     writing = not (args.list or args.check)
     if pack.is_dir():
-        for path in sorted(pack.glob('*')):
+        for path in sorted(pack.glob('*')) + sorted((pack / LARGE).glob('*')):
+            name = str(path.relative_to(pack))
+            if path == pack / LARGE and path.is_dir():
+                continue
             if path.stem in held and path.suffix == '.webp':
                 # In a run that writes, the picture of a plate that is held back is taken out below.
                 if not writing:
-                    problems.append(f'{path.name}: the picture of a plate that is held back is in the pack. '
+                    problems.append(f'{name}: the picture of a plate that is held back is in the pack. '
                                     f'Run scripts/plates/import-plates.py, which takes it out.')
             elif path.stem not in records or path.suffix != '.webp':
-                problems.append(f'{path.name}: a picture in the pack that has no record')
+                problems.append(f'{name}: a picture in the pack that has no record')
+            # A larger picture whose plate has a record that does not pin it is found with the record, above.
     if problems:
         sys.exit('\n'.join(problems) + f'\n{len(problems)} problem(s); nothing written.')
 
@@ -586,10 +671,14 @@ def main():
         pack.mkdir(parents=True, exist_ok=True)
         for key in records:
             (pack / f'{key}.webp').write_bytes(data[key])
+            if larger[key] is not None:
+                (pack / LARGE).mkdir(exist_ok=True)
+                (pack / LARGE / f'{key}.webp').write_bytes(larger[key])
         for key in held:
-            if (pack / f'{key}.webp').exists():
-                (pack / f'{key}.webp').unlink()
-                print(f"{key} {everything[key]['bird']}: held back, its picture is taken out of the pack", file=sys.stderr)
+            for path, what in ((pack / f'{key}.webp', 'its picture'), (pack / LARGE / f'{key}.webp', 'its larger picture')):
+                if path.exists():
+                    path.unlink()
+                    print(f"{key} {everything[key]['bird']}: held back, {what} is taken out of the pack", file=sys.stderr)
         (target / MANIFEST).parent.mkdir(parents=True, exist_ok=True)
         (target / MANIFEST).write_text(manifest)
         if not args.out:
@@ -598,6 +687,9 @@ def main():
     grounds = [record['ground'] for record in records.values()]
     print(f"{len(records)} plates pass: " + ', '.join(f'{grounds.count(ground)} {ground}' for ground in GROUNDS)
           + f"; {sum(len(picture) for picture in data.values())} bytes of pictures; {len(held)} held back", file=sys.stderr)
+    print(f"{sum(picture is not None for picture in larger.values())} larger pictures for a card's page, "
+          + f"{sum(len(picture) for picture in larger.values() if picture is not None)} bytes, "
+          + f"{sum('upscaled' in (record.get('large') or {}) for record in records.values())} of them enlarged by an upscaler", file=sys.stderr)
 
 
 if __name__ == '__main__':
