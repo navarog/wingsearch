@@ -1,18 +1,55 @@
 <figure class="plate">
-  <div #frame class="frame">
-    @if (picture(); as address) {
-      <img [src]="address" [alt]="name + ': ' + credit" width="446" height="684" decoding="async">
+  <!-- Where the pack says where its birds are, the frame has the shape of this plate's bird and the
+       picture is laid in it so that the bird fills it up to the margin (plate-frame.ts); what the
+       frame cuts off is the empty part of the picture. Its height is known from the start. -->
+  <div #frame class="frame" [style.aspect-ratio]="shape">
+    @if (plate.credit && picture(); as address) {
+      <img [src]="address" [alt]="name + ': ' + credit" width="446" height="684" decoding="async" [style]="placed">
     }
   </div>
+  <!-- The credit's place is there before the credit is: where something stands under the plate the
+       page holds the room of the longest credit (the `caption-room` the page sets), so that nothing
+       under it moves when the file of credits arrives. -->
   <figcaption>
-    <span class="credit">{{credit}}</span>
-    <span class="source">{{words('Source')}}: <a [href]="plate.credit.page" target="_blank" rel="noopener noreferrer"
-      >{{plate.credit.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
-    @if (ground) {
-      <span class="ground">{{ground}}</span>
-    }
-    @if (plate.credit.also?.length) {
-      <span class="also">{{words('Also on the plate')}}: <i>{{plate.credit.also.join(', ')}}</i></span>
+    @if (plate.credit) {
+      <span class="credit">{{credit}}</span>
+      <!-- A plate whose painted scene was left out says so before anything else about it. -->
+      @if (sceneRemoved) {
+        <span class="scene-removed">{{sceneRemoved}}</span>
+      }
+      <!-- One line for where the scan is from. Where its page names who the scan comes from, that
+           name comes first and the source's name, which is the link to the page, after it. -->
+      @if (plate.credit.scan) {
+        <span class="source">{{words('Scan')}}: {{scan[0]}}<a [href]="plate.credit.page" target="_blank" rel="noopener noreferrer"
+          >{{plate.credit.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{scan[1]}}</span>
+      } @else {
+        <span class="source">{{words('Source')}}: <a [href]="plate.credit.page" target="_blank" rel="noopener noreferrer"
+          >{{plate.credit.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
+      }
+      <!-- A licence that asks for credit: its name, which is the link to its text, whom it asks to
+           be named, and that the picture was cut to the card. The same line as in the list of credits. -->
+      @if (plate.credit.licence; as licence) {
+        <span class="licence">{{licenceWords[0]}}<a [href]="licence.url" target="_blank" rel="noopener noreferrer"
+          >{{licenceName}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceWords[1]}}</span>
+      }
+      <!-- A plate that this site edited after the cut says so, and what was done, in the words of
+           the tool that did it. The same line as in the list of credits. -->
+      @if (edited) {
+        <span class="edited">{{edited}}</span>
+      }
+      @if (ground) {
+        <span class="ground">{{ground}}</span>
+      }
+      @for (fact of facts; track fact) {
+        <span class="ground fact">{{fact}}</span>
+      }
+      @if (plate.credit.also?.length) {
+        <span class="also">{{words('Also on the plate')}}: <i>{{plate.credit.also.join(', ')}}</i></span>
+      }
+      @if (beakNote) {
+        <span class="note">{{words('The plate may face the other way than the printed card. The beak icon shows the printed direction.')}}</span>
+      }
+      <button type="button" class="all" (click)="openCredits()">{{words('Plate credits')}}</button>
     }
   </figcaption>
 </figure>

@@ -417,6 +417,64 @@ test('every Latin and Cyrillic letter of every language has a glyph in Jost, Ope
   }
 });
 
+// The part about the bird at the end of some birds' pages (scripts/bird-side) prints the words of
+// old books and the names Wikipedia gives. Its text is set in Jost, then in the pages' own small
+// fonts for a few signs (Bird Side Signs), then in Open Sans, as the component's stylesheet says.
+// These are the characters of its pages that none of the three has in any file, so that a browser
+// takes them from a font of the device. There are none. Before the sign fonts came with the pages
+// there were four, and with the twenty pages there would have been five.
+const BIRD_SIDE_NO_GLYPH = '';
+const BIRD_SIDE_SHEET = 'src/app/bird-side/bird-side.component.scss';
+
+test('the pages of the bird side use no character that their text’s fonts lack', () => {
+  const dir = path.join(root, 'src/assets/data/bird-side');
+  const pages = fs.readdirSync(dir).filter(f => f.endsWith('.json') && f !== 'index.json');
+  assert.ok(pages.length >= 20, 'the pages of the bird side');
+  const used = new Map(); // character -> a file that uses it
+  const walk_ = (node, file) => {
+    if (typeof node === 'string') {
+      for (const ch of node) if (ch.codePointAt(0) > 0x7e && !/\s/u.test(ch) && !used.has(ch)) used.set(ch, file);
+    } else if (node && typeof node === 'object') {
+      for (const value of Object.values(node)) walk_(value, file);
+    }
+  };
+  for (const file of pages) walk_(JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')), file);
+  assert.ok(used.size > 10, `only ${used.size} characters found`);
+
+  // The fonts of the part's text are the ones the component's stylesheet names, in its order.
+  const text = /--text:\s*([^;]+);/.exec(uncomment(fs.readFileSync(path.join(root, BIRD_SIDE_SHEET), 'utf8')));
+  assert.ok(text, `${BIRD_SIDE_SHEET} names the fonts of the part's text (--text)`);
+  const families = text[1].split(',').map(name => name.trim().replace(/^['"]|['"]$/g, ''));
+  assert.deepEqual(families, ['Jost', 'Bird Side Signs', 'Open Sans', 'sans-serif']);
+
+  const faces = fontFaces();
+  const signs = faces.filter(f => f.family === 'Bird Side Signs');
+  assert.equal(signs.length, 3, 'the three files of the signs are declared');
+  for (const face of signs) {
+    // Each for exactly the signs it holds: a wider range would have a page without a sign download the file.
+    assert.ok(face.ranges, `${rel(face.file)} needs a unicode-range`);
+    const inRange = [...codePoints(face.file)].filter(c => c > 0x20 && face.ranges.some(([a, b]) => c >= a && c <= b)).sort((a, b) => a - b);
+    const range = face.ranges.flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => a + i)).sort((a, b) => a - b);
+    assert.deepEqual(range, inRange, `${rel(face.file)}: the unicode-range names a character the file does not hold`);
+    assert.deepEqual([...codePoints(face.file)].filter(c => c > 0x20 && c !== 0xa0 && !range.includes(c)), [],
+      `${rel(face.file)} holds a character its unicode-range leaves out`);
+  }
+  for (const style of ['normal', 'italic']) {
+    // The signs have one face, which a browser slants for a text in italics.
+    const mine = [...faces.filter(f => (f.family === 'Jost' || f.family === 'Open Sans') && f.style === style), ...signs];
+    const missing = [...used.keys()].filter(ch => !hasGlyph(mine, ch.codePointAt(0))).sort();
+    assert.deepEqual(missing.map(ch => `${ch} (${used.get(ch)})`), [...BIRD_SIDE_NO_GLYPH].sort().map(ch => `${ch} (${used.get(ch)})`),
+      `Jost, the signs and Open Sans, ${style}: characters of the bird side without a glyph`);
+  }
+  // A sign goes to the pages' own font and not to Open Sans, which draws two of the eight in another shape:
+  // so every character the signs' ranges name is one Jost does not hold.
+  const jost = faces.filter(f => f.family === 'Jost');
+  for (const face of signs)
+    for (const [a, b] of face.ranges)
+      for (let c = a; c <= b; c++)
+        assert.ok(!hasGlyph(jost, c), `U+${c.toString(16).toUpperCase()} is in Jost: the sign font would never draw it`);
+});
+
 // ---- The service worker and the fonts ----
 
 // Most fonts are in the worker's lazy group: kept once a page has asked for them through the

@@ -1,0 +1,1019 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is noted for the male’s song: a 1903 book calls it “mad music”, a “delirious song” that has set many poets to writing verse.",
+   "key_sha256": "9324a4c850ca9f0dce7fd4ea6c2ce3c14f76a3994729a035bbf8200123c9e603",
+   "note": "The 1903 Coues book gives \"mad music\" of the ♂ and the \"delirious song,\" which \"has stimulated so many poets to the exercise of their versifying craft\"; the line matches.",
+   "rests_on": [
+    "genus",
+    "song"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A writer quoted in Wikipedia’s article, Arthur Bent, held that no description can give an idea of it, and that the mockingbird itself, famed as it is, cannot copy it.",
+   "key_sha256": "a5594fa4560686b6d76a025763a32e211f22793598506f200f86924fac882a43",
+   "note": "Bent wrote \"No description … is adequate to […]\"; the line puts this in plainer words.",
+   "rests_on": [
+    "wp:Calls/p1/s3",
+    "wp:Calls/p2/s1",
+    "wp:Calls/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males have two types of song. They sing each alone, or both together as a compound song; they sing perched and in flight, the compound songs more likely in flight.",
+   "key_sha256": "e7227bca26420761835e2e99f616131c0b195b9eec42e8ea16f4d021ed9ffe70",
+   "note": "The grounds say \"two song types … both alone and […]\" and \"compound songs are […]\"; the line matches.",
+   "rests_on": [
+    "wp:Calls/p1/s1",
+    "wp:Calls/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Poets took it up: Emily Dickinson wrote many poems about it or naming it, and William Cullen Bryant wrote “Robert of Lincoln”.",
+   "key_sha256": "2d719c4f15ad652585526ec6056b429efd01a3206a6fa9f8c7275123fa95ae39",
+   "note": "The grounds say \"Emily Dickinson penned […]\" and that Bryant wrote \"Robert of Lincoln\"; the line matches.",
+   "rests_on": [
+    "wp:Media_references/p1/s1",
+    "wp:Media_references/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 16–18 cm",
+   "key_sha256": "d470ae047fb463428db0c8a270afbc41b4060e125b6b1624594ce46ea1cd5e6d",
+   "note": "The sentence says \"Adults are 16 […] … long\"; the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "mass",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 28 g",
+   "key_sha256": "7e297173df79369cc4bfe3ed8346d1d80d7bc5d5ea2c91f521a08f5c27f66964",
+   "note": "The sentence says \"weigh about 28 g\"; the hedge is kept.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is mostly black, with a creamy nape and white on the shoulders, the lower back and the rump. The bill is short, like a finch’s.",
+   "key_sha256": "88bbefac6dbf059fc9d7f807461cb80c619763bbd5f61a9fc7ad4ee67433d513",
+   "note": "The grounds give \"mostly black with […]\" and \"short finch-like bills\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female is light brown for the most part, streaked with black on flanks and back; her head has dark stripes, and her wings and tail are darker.",
+   "key_sha256": "37a15ccda23a9417c5d7d407df6d14a6730d189e51f85ef851e975eb0b467c42",
+   "note": "The grounds give \"mostly light brown […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the male wears his full dress of black, white and buff only for a short time. In autumn he is coloured like the female and the young: yellowish-brown above, brownish-yellow below.",
+   "key_sha256": "67f819cdae23143ee9192e34c9d3325cfddb366b921f152dc64fd1466676e691",
+   "note": "Coues 1903 says the full dress \"is worn only for a brief period\" and the \"♂ in fall, ♀, and young\" are \"Yellowish-brown above, brownish-yellow below\"; the line matches.",
+   "rests_on": [
+    "dress",
+    "fall"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its old nesting grounds were the Great Plains of Canada and the United States: prairies of tall grass and of mixed grass.",
+   "key_sha256": "7795b759e40efeb618bbc92807e39bb1549373bdcaf7d7fb3ea91944e06da76b",
+   "note": "The grounds say they \"historically nested in […]\"; the line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Since those prairies were developed, it breeds in open grassy fields, above all hay fields, in North America’s northern half.",
+   "key_sha256": "4e2a3d2ce1d20d85ec35c3f584f73eae35c882941fe08a5e09c0fe39d8f2aaa3",
+   "note": "The ground says only \"Since the development […]\" and never names prairies. The line's \"those prairies\" adds a thing the given words do not carry."
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article says that in Canada it is considered threatened, and that it is at risk throughout its range.",
+   "key_sha256": "7e8185d08b6b8b27f906d26a8fda83be8d004a8ee0b3bcfc3b969dd844ad2dff",
+   "note": "The ground says \"they are considered […]\", and the line follows it."
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food on the ground or near it, and eats mainly seeds and insects.",
+   "key_sha256": "de3c2799cc84d0da91ab69ebc3aa74a9c45d9bfaa69ce2f7099e1ba269e6b74f",
+   "note": "The ground says \"forage on or […]\", and the line keeps the \"mainly\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is nicknamed the “armyworm bird”, for it eats armyworms in large numbers and so keeps a pest down in a natural way.",
+   "key_sha256": "82697ebd2a9b76648b14dbb84e29f32f8e511e03aaff19b2873e595c0cd5db8f",
+   "note": "The ground says nicknamed \"armyworm bird\" \"because […]\", which the line follows.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration it often travels in flocks and feeds on rice and cultivated grain, so that farmers in some areas count it a pest.",
+   "key_sha256": "c942e4d53b226718c3ab56654bd9211374060898a20caf8fad3c5a38d62efb7f",
+   "note": "The ground says \"often migrate in […]\". The hedges \"often\" and \"some\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_movements/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: after midsummer it feeds on wild oats and rice, does great harm to them while the grain is “in the milk”, and becomes extremely fat.",
+   "key_sha256": "fa5e51f4eff7f49dc86535c08830c091b68eafada4bcd19d326fac3327f091af",
+   "note": "Coues 1903 says after the midsummer change it \"feeds on wild oats and rice, to which it is highly destructive while the grain is in the milk, becomes extremely fat\". The book and year match.",
+   "rests_on": [
+    "food"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–7 eggs",
+   "key_sha256": "a32d1d45b70c885e6f10d7d6500b6c66569bbd5696d2580d853e932a1384ccc0",
+   "note": "The ground says \"lay three to […]\", which matches 3–7 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest alone: a cup on the ground.",
+   "key_sha256": "f22b72314e5ebf6c36cdf028c1a1606541ce6172ffeef1d11e444b9fac2f08aa",
+   "note": "The ground says \"Females construct their […]\", which the line follows.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the nest is on the ground or close to it, artfully hidden in the grass, made of weed stems, grasses and finer stuff.",
+   "key_sha256": "9d47f09d388d6990387e1b3f00c0478ae31f1aa92104412f582072dfdf817af1",
+   "note": "Coues 1903 says \"Nest on the ground or close to it, artfully concealed in the grass, composed of weed stems, grasses, and finer materials\". The line matches it, and the year matches.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book counts 4 to 7 eggs, usually 5 or 6, and has it breed in June and July.",
+   "key_sha256": "c0643484acb63b007d671c8349f1b180d0fdac5872f0bb454074dce97748fb6c",
+   "note": "Coues 1903 says \"eggs 4–7, usually 5 or 6\" and \"breeding in June and July\". The line matches both.",
+   "rests_on": [
+    "eggs",
+    "may"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where the habitat is very good, males often have more than one mate. The young are fed by both parents, and such a male brings food to several nests.",
+   "key_sha256": "88cc3a03906b2c5f516c02afd639722ea1cdf6f96e4c76b78378595265ed5b54",
+   "note": "\"In high-quality […]\" and \"Both parents feed […]\" carry the line, and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "yearkm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One tracked bird, over a year: 19,000 km",
+   "key_sha256": "e634e89010568ab60ee07907c219815d15963cff664d572a23cd6039672cb036",
+   "note": "\"One bird was […]\" matches the figure, its unit and its subject.",
+   "rests_on": [
+    "wp:Distribution_and_movements/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "daykm",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In a single day, up to: 1,800 km",
+   "key_sha256": "0a62ee2b9b3a6c7b4852115e50a27c2786ad059f930e30d3f7f5d9f5df551d2c",
+   "note": "The number and the \"up to\" match \"up to 1,100 […]\". But the grounds say this of \"One bird\" that was tracked, and the figure's name does not say so, so it can be read as true of the species."
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates a long way and winters in the south of South America. The tracked bird often flew a long stretch in one day, then stopped for days or weeks to recover.",
+   "key_sha256": "d41bdd2f9eda295bc792ecd85dcf824514386e3ada3f17f7eb52a47ab35d4981",
+   "note": "\"migrates long distances […]\" and \"often flying long distances… in a single […]\" carry the line, and it keeps \"often\" and the tracked bird.",
+   "rests_on": [
+    "wp:Distribution_and_movements/p1/s2",
+    "wp:Distribution_and_movements/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: it migrates mostly at night; in May and early September one may hear the mellow, metallic “chink” of the birds passing unseen.",
+   "key_sha256": "fedf6fca78ce869d0e9d1238fa6945e61660f02da3cf3cc12c97a8ed866587ab",
+   "note": "Coues 1903 says \"performed mostly at night, when in May and early September one may hear the mellow metallic 'chink' of the invisible passengers\". The year and the hedges are kept.",
+   "rests_on": [
+    "night"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides the songs, nine call notes are on record. Several belong to the female alone, among them a whining call that solicits and a “quipt” call of defence.",
+   "key_sha256": "9f648468792aa50036e1c94d20e98d93f7b1e8df1b752f26f8e12011ec4a8a6a",
+   "note": "\"Nine additional call […]\" carries the line.",
+   "rests_on": [
+    "wp:Calls/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it breeds in North America: over much of the northern United States and of Canada’s south.",
+   "key_sha256": "b00423eb0277f11b22b8b0205c0666c3edf45098f6dc55d0341c405a8e4cfac2",
+   "note": "\"breeds in the […]\" carries the line, and \"much of\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_movements/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It winters in the south of South America, mainly in Bolivia, Argentina and Paraguay.",
+   "key_sha256": "0b2e678a57b60a9e8f982f28d6236ed3d7299fcb9a8d5ac772b707b570523ad0",
+   "note": "\"winter in southern […]\" carries the line: \"primarily\" becomes \"mainly\", and only the order of the lands is changed.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it winter in the West Indies and in Central and South America.",
+   "key_sha256": "eb14658efcb08ec3378097615fe0e573ab3bee2b9e5db867498352f49528df2d",
+   "note": "Coues 1903: \"In the West Indies, where this bird retires in winter, as it does also to Central and South America\".",
+   "rests_on": [
+    "winter"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Fall of its numbers each year, 1966 to 2015: more than: 1.5%",
+   "key_sha256": "14381b6d5fb0120696c79e50fdaf82e72d073662ac10d6ada76e840bd0443d88",
+   "note": "The figure matches \"greater than 1.5 […]\" from 1966 to 2015. But the grounds limit it to \"throughout most of […]\", and the name \"Fall of its numbers each year\" drops that, so it can be read as the whole species."
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "vt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Vermont, 1966 to 2007: a fall of: 75%",
+   "key_sha256": "0f508b59aa66f9db22c4cc2ccccebf3ff21239cf7a79139f93c1b02ab87640f1",
+   "note": "Matches 'a 75% decline […]' in Vermont.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "hay",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hay cut 1.5 weeks later can raise survival by: 20%",
+   "key_sha256": "53e83b039b0f2658d8e07652fb57be5f6dc2b33efe5aabe2a300108e5dcaa7c8",
+   "note": "Matches 'Delaying hay harvests […]%'. The hedge 'can' is kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s6"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are falling fast, through such things as more intensive farming and the loss of habitat.",
+   "key_sha256": "d2a1b6882d1315fd94cefcf11cad999f90f05c3c4d4ee6cd0b04abc3baa6617e",
+   "note": "Matches 'rapidly declining due […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hay fields suit it for nesting. But when a field is cut early, or more than once a season, the young may not have time enough to fledge.",
+   "key_sha256": "d2c6b49746ec6559cc3e4d8fa5e1c0faf6b55475e7c655c361663ef8409720ce",
+   "note": "Matches 'hay fields are […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s5"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "bis-a",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds, down by: up to 62%",
+   "key_sha256": "c147ce47c09849c63005b498525281d20ff057e6ded4de5a9098c71db053d303",
+   "note": "Matches 'adult populations dropping […]%'. 'Up to' keeps the hedge.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "bis-j",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds, down by: up to 84%",
+   "key_sha256": "c27cb249898f100f2aaf2da820d278847ad09646d5a08fdc11a709042e229079",
+   "note": "Matches 'juvenile populations as […]%'. 'Up to' keeps the hedge.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other land bird is known to pass through the Galápagos Islands on migration every year, though they lie over 2,000 km from its main route.",
+   "key_sha256": "947d6f91228f7e82b43028121b4e7503c82cb05bccd9402ad47e710dd4111d82",
+   "note": "Matches 'the only species […]'.",
+   "rests_on": [
+    "wp:Distribution_and_movements/p4/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Charles Darwin collected one there in 1835.",
+   "key_sha256": "569295b72ece28331c6a05fe309859ecb282b20aa0d3a9130b0065b64660e6f6",
+   "note": "Matches 'A bobolink was […]'.",
+   "rests_on": [
+    "wp:Distribution_and_movements/p4/s2"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book held that the male turns black in spring without a moult: the yellow ends of his feathers drop off, it says, and bring the black to the surface.",
+   "key_sha256": "1eca53ff6700a5d4a029cd9ad514e3c09726dc70a959dd2065f34e1c81935274",
+   "note": "The 1903 Coues book is correctly named, and 'in spring... without moult', 'yellow ends of the feathers are dropped' and 'black to the surface' match. But the passage only says 'The change' and never names the male, so 'the male turns black' is not shown by the grounds."
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It grew in numbers in the days when horses were the main means of transport, because they needed larger supplies of hay.",
+   "key_sha256": "369a36e60543426725ff25276f848144d0027560f88192cc9aa20a29c0179dfe",
+   "note": "Matches 'increased in numbers […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s7"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Bob o’ Lincoln”, a way of writing its call, gave it its English name.",
+   "key_sha256": "2061aa6d30c04ed674b3db14af27b1ca06638f2a83af7540ba60360c718b535a",
+   "note": "The grounds say the name \"bobolink\" \"is […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: “Bobolink” and “Meadow-wink” imitate its cry; “Skunk Blackbird” notes that its colours are like that animal’s.",
+   "key_sha256": "f43544cc939ecdb5cf21b6c70851b6ed312443da860b0b5bf391dac88aeb5468",
+   "note": "Coues 1903 says \"Bobolink\" and \"Meadow-wink\" are \"in imitation of its cry\" and \"Skunk Blackbird\" notes \"the resemblance in color to the obnoxious quadruped\". The name itself shows that the quadruped is the skunk.",
+   "rests_on": [
+    "names"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Rice bird” is an old name for it: it tends to feed on cultivated grain in winter and on migration.",
+   "key_sha256": "767172174271e4ce20f873e573b87c6be6fc0a9661fddaacc3e44a21cdf43729",
+   "note": "The grounds say \"An old name … 'rice bird', from […]\". The line keeps the word \"tendency\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Jamaica, on one of its main routes, it is called the “butter-bird”; at least in the past it was collected there as food, fattened on rice.",
+   "key_sha256": "aea5fbc3e599d5cd316de626ddff59d7484e1ae7772e6907a140b43f998c825b",
+   "note": "The grounds say \"One of the […] … rice\". The line keeps the hedge.",
+   "rests_on": [
+    "wp:Distribution_and_movements/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dolichonyx joins Ancient Greek words meaning “long” and “claw” or “nail”; oryzivorus joins the Latin for “rice” and “eating”.",
+   "key_sha256": "b84b6f8f2c86f1eb8214ce2e8ddfde9793da40ce2d90da7d31754306a0746942",
+   "note": "The grounds give dolikhos \"long\", onux \"claw\" or \"nail\", oryza \"rice\" and -vorus \"eating\". The line matches all four.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists more names: Maybird; Reed-bird in the Middle States; Rice-bird and Butter-bird in the Southern States.",
+   "key_sha256": "42b62361c633e4a0d2001f32bf9e396957f41ef7a3cea9894c945a4bab39095e",
+   "note": "Coues lists \"Maybird\", \"Reed-bird, Middle States\" and \"Rice-bird and Butter-bird, Southern States\". The line gives no region for Maybird, so it adds none.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "All four are a 1903 book’s measures, turned from inches.",
+   "key_sha256": "d7fda2cc2db90fb75457ec1306d5f56bf2df5b56f5a8bfd83ffcf2813a6cfb49",
+   "note": "The four figures are Coues 1903: length ♂ 7.00–7.50 in, length ♀ 6.50–7.00 in, extent ♂ 11.50–12.25 in, extent ♀ 10.50–11.25 in. Each converts correctly to the cm shown.",
+   "rests_on": [
+    "lenm",
+    "lenf",
+    "extm",
+    "extf"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "6773524bd4273d8552a7f6f4b01288e2faa0cbb56b106bf89812d6be6c55fb14",
+   "note": "The picture under \"insects\" was read as \"a scarab beetle … wings spread\" and was judged a \"stand-in\" for the word. That carries \"A beetle stands for 'insects'\".",
+   "rests_on": [
+    "wp:Distribution_and_movements/p2/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a 1903 book. It colours Canada and the main part of the United States “lives”; the first line below says it breeds there in summer. It colours all South America “winters”; the second line says the south of it.",
+   "key_sha256": "cf672c42b7e21ef4a08a621bac28e08b4f9dd7f18e496e70c4f4b97d356a3f5f",
+   "note": "The first line below says it breeds \"across much of […]\". The note's \"breeds there\" points back to all of Canada and the main part of the US, so it loses \"much of\" and the southern/northern limits. The note qualifies only the second line in this way."
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "What a 2021 study found where American bison had been brought back across the United States.",
+   "key_sha256": "f6059b4c7fc1d3f5273f7210d31a1ecd4fd71321b4633256410d7dc32a1b12fc",
+   "note": "The grounds say \"A 2021 study […]\". The title claims no more than that.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A song like no other",
+   "key_sha256": "5858b6e71b9338046b9faea0bae2e273ce17f1c1fdd7256ae9811b3c607834a1",
+   "note": "Bent's words \"It is unique […]\" support \"like no other\", and the part does speak of the male's song.",
+   "rests_on": [
+    "genus",
+    "song",
+    "wp:Calls/p1/s3",
+    "wp:Calls/p2/s1",
+    "wp:Calls/p2/s2",
+    "wp:Calls/p1/s1",
+    "wp:Calls/p1/s2",
+    "wp:Media_references/p1/s1",
+    "wp:Media_references/p1/s3",
+    "cap314"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wings, spread",
+   "key_sha256": "80672858e0ae07b0c1885694fb6ef7cda86912796915b8e7381fa8376da18530",
+   "note": "Coues gives \"♂ … extent 11.50–12.25\". Extent is the spread of the wings, and those inches come to 29.2–31.1 cm.",
+   "rests_on": [
+    "extm"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From a 1903 book.",
+   "key_sha256": "1fbe100f59852b5cd08ce894713ab7b8d961519dd894796a39c4f6c8f37f2860",
+   "note": "The figure rests on Elliott Coues, Key to North American Birds, 1903, which is a book of that year.",
+   "rests_on": [
+    "extm"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s:",
+   "key_sha256": "df03db787aa2644fdaa1aa47e780e199770438ff6229413187288eb0cc781b83",
+   "note": "Coues gives \"♀ … extent 10.50–11.25\", which is 26.7–28.6 cm. This is the female's wing spread, following the male's figure.",
+   "rests_on": [
+    "extf"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length",
+   "key_sha256": "774b731f2de5ad357c1e08f2f1d82545a9c6cd2b112fa959123ca7c248a2b99a",
+   "note": "Coues gives \"♂: Length 7.00–7.50\", which is 17.8–19.1 cm.",
+   "rests_on": [
+    "lenm"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length",
+   "key_sha256": "9c3cfb1022b2ca545598a562eb44a5ece43ed2644fd44d79385b87458be1c07a",
+   "note": "Coues gives \"♀: Length 6.50–7.00\", which is 16.5–17.8 cm.",
+   "rests_on": [
+    "lenf"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wings, spread",
+   "key_sha256": "c50d8fe3525a523ac526cf631fbd3b7d48015c891029879a4d3704995cac3167",
+   "note": "Coues gives \"♂ … extent 11.50–12.25\", which is 29.2–31.1 cm. This is the male's wingspan.",
+   "rests_on": [
+    "extm"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s wings, spread",
+   "key_sha256": "4c59ef22b90ad33de3b18d2347ac79cd8676cec33770649150961c62e8304eb3",
+   "note": "Coues gives \"♀ … extent 10.50–11.25\", which is 26.7–28.6 cm. This is the female's wingspan.",
+   "rests_on": [
+    "extf"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "92d60cbf9125950a41c6be5cb3fe5da913de9a994925d4e5011d0b8dd12ad316",
+   "note": "The part gives lengths, weight, wingspans and plumage (\"mostly black with […]…\", \"mostly light brown…\"), so \"Size and look\" claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "extm",
+    "extf",
+    "lenm",
+    "lenf",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3",
+    "dress",
+    "fall"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the page shows \"ground\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A long journey",
+   "key_sha256": "ac48a00c63367f4bb1a85c7f3bbcaa116983d4d4c7929ca61f27f608ff244ecd",
+   "note": "\"migrates long distances\" and \"tracked migrating 12,000 […]\" carry \"A long journey\". The call-note line beside it is off-topic, but the title claims nothing false of it.",
+   "rests_on": [
+    "wp:Distribution_and_movements/p1/s3",
+    "wp:Distribution_and_movements/p1/s3",
+    "wp:Distribution_and_movements/p1/s2",
+    "wp:Distribution_and_movements/p1/s3",
+    "night",
+    "wp:Calls/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its many names",
+   "key_sha256": "0d03d427be933fc3fb40df32b8399f5da66f45bab94e118280a8364db8991e61",
+   "note": "The grounds give many names: bobolink, Meadow-wink, Skunk Blackbird, rice bird, butter-bird, Maybird and Reed-bird, plus the meaning of the scientific name. \"Its many names\" claims no more than that.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8",
+    "names",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_movements/p3/s2",
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Since those prairies were developed, it breeds in open grassy fields, above all hay fields, in North America’s northern half.",
+   "key_sha256": "b3bbf067eca784e9a2735a91751faf7935d2dde740c5c132a0ea9aa946bf79be",
+   "note": "The grounds say that since the development […], breeding habitats include \"open grassy fields […]\". The line matches, with \"those prairies\" pointing back to the tallgrass and mixed […].",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "daykm",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "The same bird, in a single day, up to: 1,800 km",
+   "key_sha256": "0da9546f7a6957b2e2809be43bc14b37aa1071efb448bc035e18404da345c00e",
+   "note": "The grounds say one bird was tracked \"flying long distances […]\". The figure keeps \"up to\", the km value and \"a single day\", and \"the same bird\" is that one tracked bird.",
+   "rests_on": [
+    "wp:Distribution_and_movements/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Yearly fall in most of its […], 1966 to 2015: more than: 1.5%",
+   "key_sha256": "12509215b6962eb7ea2a44b5192a158ed5b741fad9be8783702dd24148e0a18b",
+   "note": "The grounds say \"from 1966 to […]\". The span, the \"more than\", the yearly rate and \"most of its […]\" all match."
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A 1903 book held that the change to the black dress comes in spring without a moult: the yellow ends of the feathers drop off, it says, and bring the black to the surface.",
+   "key_sha256": "fce533b14395200eeee99e4b8c6f12d3686ade3cf103c2a4b1998596fd4378c9",
+   "note": "Coues, Key to North American Birds, 1903, says \"The change occurs in spring by aptosochromatism, without moult; the yellow ends of the feathers are dropped, bringing the black to the surface.\" The line names the source rightly as a 1903 book and keeps \"it says\".",
+   "rests_on": [
+    "change",
+    "dress"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a 1903 book. It colours Canada and the main part of the United States “lives”; the first line below says where in them it breeds in summer. It colours all South America “winters”; the second line says the south of it.",
+   "key_sha256": "8ad552d1ce3f3c724edcb48e335b282146d92048ef04f005bc8229332c196320",
+   "note": "The map rule shows \"Lives: United States (main part), Canada\" and \"Winters: … South America\", from Coues 1903 (\"Chiefly eastern U. S. and Canada\"; \"retires in winter … to Central and South America\"). The two lines below speak of summer breeding in northern US and southern Canada, and of wintering in southern […], as the note says; leaving out the Central American and Caribbean fills is only an omission."
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "In Canada it is considered threatened, and it is at risk throughout its range.",
+   "key_sha256": "6d70557448a851f16f792b53f2e9b4720e88b56ccf39785f91f1f87175b9ffd3",
+   "note": "The grounds say \"they are considered […]\", and the line says just that.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "fall",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Yearly fall over most of the range where it breeds, 1966 to 2015: more than: 1.5%",
+   "key_sha256": "0362638bf101c5788861ffcff682ed88f988f698d127c3abc459a895ccb73ebc",
+   "note": "The grounds say \"from 1966 to 2015 ... a greater than […]\". The figure, the span, \"more than\" and \"most of\" all match.",
+   "rests_on": [
+    "wp:Distribution_and_movements/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The map is filled from a 1903 book: Canada and the United States, each whole, as the lands where it lives, and the West Indies, Central America and all of South America as winter lands. A line below says where in South America it mainly winters.",
+   "key_sha256": "7e0014006075fc63ce7da1a95299f556bfa6321445cbeeaf1a63cbb1daed5d91",
+   "note": "The book says \"Chiefly eastern U. S. and Canada\" and \"W. not ordinarily beyond the central plains\", but the note says Canada and the United States are each filled whole, which drops the \"chiefly\" hedge. The winter fill (\"West Indies ... Central and South America\") and the line on Paraguay, Argentina and Bolivia are carried by the grounds.",
+   "rests_on": [
+    "range",
+    "winter",
+    "winter",
+    "wp:Distribution_and_movements/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2025). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0703ae98a9d4f8e624ffd83e5822f2319e4da76e57ddcfdc376f464648c952ea",
+   "note": "The sentence \"a species at […]\" gives only a provincial and national status, not a Red List one. It states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "802",
+   "verdict": "doubt",
+   "line": "The map is filled from a 1903 book. For its “Chiefly eastern U. S. and Canada” the map fills Canada and the United States, each whole, which is more land than the book means; the West Indies, Central America and all of South America are the book’s winter lands. A line below says where in South America it mainly winters.",
+   "key_sha256": "df424a2673dd7052fe89f44d94f755e90f52b2f457ead972e000e0ae1a0a19fa",
+   "note": "The 1903 Coues book and its winter lands (\"In the West Indies, where this bird retires in winter, as it does also to Central and South America\") are rightly given, and the map's lists match. But \"all of South America\" claims more than the book's bare \"South America\", and \"each whole\" sits loosely with the map's \"United States (main part)\".",
+   "rests_on": [
+    "range",
+    "winter",
+    "winter",
+    "wp:Distribution_and_movements/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "803",
+   "verdict": "true",
+   "line": "The map is filled from a 1903 book. For its “Chiefly eastern U. S. and Canada” the map fills Canada and the main part of the United States, which is more land than the book means. For the book’s winter lands it fills the West Indies, Central America and South America. A line below says where in South America it mainly winters.",
+   "key_sha256": "2ef567fd5c10f48aeb7bcf6cad4abf8cf25a61a7af8b8c371b70c7668a241d10",
+   "note": "The map rule lists \"Lives: United States (main part), Canada\" for the 1903 Coues book's \"Chiefly eastern U. S. and Canada\", and the note admits this is more land than the book means. It also lists \"Winters: Caribbean … Central America … South America\", matching \"West Indies … Central and South America\", and the line below (\"primarily Paraguay, Argentina […]\") is as the note says.",
+   "rests_on": [
+    "range",
+    "winter",
+    "winter",
+    "wp:Distribution_and_movements/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "which",
+   "kind": "say",
+   "round": "811",
+   "verdict": "true",
+   "line": "The book says “Chiefly eastern U. S. and Canada”; the map fills all of Canada and the main part of the United States. The book says “Central and South America”; for Central America the map fills the seven lands from Belize and Guatemala to Panama, and not Mexico.",
+   "key_sha256": "848bbbe887d6d743e401fbcf7e321212d79a4914be4335b08fed90f1bf30697e",
+   "note": "The line quotes the book correctly (\"Chiefly eastern U. S. and Canada\", \"Central and South America\"). It describes the map as its legend gives it: \"United States (main part), Canada\" and Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama, which are seven lands with no Mexico. It says only what the map does and makes no claim that the book names all of Canada.",
+   "rests_on": [
+    "range",
+    "winter"
+   ]
+  },
+  {
+   "bird": "Dolichonyx oryzivorus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "Three stalks of a cereal stand for “grains”, a beetle for “insects”.",
+   "key_sha256": "9789a871820d608a2291a9ba9df76e8a340629a7f913285ba9f4edf4a8a173f1",
+   "note": "The grounds describe the picture under “grains” as “Three stalks of a cereal plant… like wheat or barley” and the one under “insects” as “a scarab beetle”, both held as stand-ins, so “stand for” fits. Both words are on the page and in the sentences: “cultivated grains” and “seeds and insects”.",
+   "rests_on": [
+    "wp:Distribution_and_movements/p2/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  }
+ ]
+}

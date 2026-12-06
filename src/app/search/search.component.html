@@ -1,4 +1,5 @@
-<mat-expansion-panel (window:resize)="onResize()">
+<div class="search-area" [class.expanded]="panel.expanded">
+<mat-expansion-panel #panel (window:resize)="onResize()">
   <mat-expansion-panel-header collapsedHeight="84px" expandedHeight="84px">
     <mat-panel-title (keydown)="onKeyDown($event)">
       <mat-form-field appAnalyticsEvent="Main search" appearance="fill" (click)="$event.stopPropagation()">
@@ -321,30 +322,34 @@
       </div>
       <!-- Beside the sets because that is where a player looks for a product, but a filter rather
            than a set: it narrows the birds to the 255 the Fan Art Pack has a card for, so Reset
-           clears it and no cookie keeps it. The count is how many of the birds on display have one. -->
-      <div class="fan-art-wrapper">
-        <span appAnalyticsEvent="Toggle fan art" class="pointer fan-art-toggle" role="button" tabindex="0"
-          [attr.aria-pressed]="!!query.fanArt" [ngClass]="{inactive: !query.fanArt}"
-          (click)="toggleFanArt()" (keydown.enter)="toggleFanArt()"
-          (keydown.space)="$event.preventDefault(); toggleFanArt()"
-          matTooltip="{{'Birds with a Fan Art Pack card' | translate}}">
-          <mat-icon>palette</mat-icon>
-          {{'Fan Art Pack' | translate}}
-          <span class="fan-art-count">{{fanArtCards | async}}</span>
-        </span>
-      </div>
+           clears it and no cookie keeps it. The count is how many of the birds on display have one.
+           Not drawn while the filter is hidden (store/fan-art-filter.ts): no row, no room, no
+           Tab stop and no word for a screen reader. -->
+      @if (hasFanArtFilter) {
+        <div class="fan-art-wrapper">
+          <span appAnalyticsEvent="Toggle fan art" class="pointer fan-art-toggle" role="button" tabindex="0"
+            [attr.aria-pressed]="!!query.fanArt" [ngClass]="{inactive: !query.fanArt}"
+            (click)="toggleFanArt()" (keydown.enter)="toggleFanArt()"
+            (keydown.space)="$event.preventDefault(); toggleFanArt()"
+            matTooltip="{{'Birds with a Fan Art Pack card' | translate}}">
+            <mat-icon>palette</mat-icon>
+            {{'Fan Art Pack' | translate}}
+            <span class="fan-art-count">{{fanArtCards | async}}</span>
+          </span>
+        </div>
+      }
       @if (query.main.toLowerCase() === 'images') {
         <div class="assetPack-wrapper">
           <mat-form-field class="assetPack-select">
             <mat-label>Bird display</mat-label>
             <mat-select [(ngModel)]="assetPack" (ngModelChange)="assetPackChange($event)">
               <mat-select-trigger>
-                {{currentAssetPackDisplay()}}
+                {{assetPackName(currentAssetPackDisplay())}}
               </mat-select-trigger>
               @for (pack of assetPacks; track pack) {
                 <mat-option class="assetPack-option"
                   [value]="pack.value" appAnalyticsEvent="Toggle Asset Pack" [eventLabel]="pack.value">
-                  {{pack.display}}
+                  {{assetPackName(pack.display)}}
                 </mat-option>
               }
             </mat-select>
@@ -360,3 +365,14 @@
     </div>
   </div>
 </mat-expansion-panel>
+<div class="below-panel">
+  <!-- How a search that found nothing was read as a sentence: a chip for each phrase that became a
+       filter. Outside the panel header, which is itself a button, and under it rather than in the filter
+       form, so that it is in view with the panel closed. -->
+  <app-understood [read]="understood | async" (removed)="readAsText($event.words, $event.index, $event.touch)"></app-understood>
+  <!-- The cookie question of a first visit (app.component.html). It is laid out here, with the row of
+       chips, so that the two can never share room: beside the row under the closed panel on a wide
+       screen, after it everywhere else. -->
+  <ng-content></ng-content>
+</div>
+</div>

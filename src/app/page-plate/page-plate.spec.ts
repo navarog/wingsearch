@@ -2,16 +2,20 @@ import { NO_ERRORS_SCHEMA } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
+import { MatDialog } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
-import { firstValueFrom } from 'rxjs'
+import { firstValueFrom, lastValueFrom } from 'rxjs'
+import { take, toArray } from 'rxjs/operators'
 import { PagePlateComponent } from './page-plate.component'
-import { GROUND_TEXT, PLATE_PACK, PagePlates, Plate, PlateCredit, PlatePack, creditLine, groundDetail } from './page-plates.service'
+import { PagePlates, Plate } from './page-plates.service'
+import { GROUND_TEXT, PLATE_PACK, PlateCredit, PlatePack, creditLine, groundDetail } from '../plates/plates.service'
 import { TranslatePipe } from '../translate.pipe'
 import ExtraAssets from '../../assets/data/extra-assets.json'
 import { birdCards } from '../store/card-data'
 
 // A stand-in pack of two plates: one for a bird, one for a hummingbird card. The pictures are two the
 // site has anyway (the cards' silhouettes), so the browser the specs run in has something to load.
+// The plates the site ships are held to the same things in src/app/plates/plates.spec.ts.
 const STAND_IN: PlatePack = {
   cards: { 2: true, 2000: true },
   picture: id => `assets/cards/birds/${id}.webp`,
@@ -60,17 +64,24 @@ const requested = (address: string) => {
   return asked.some(name => name.endsWith(address))
 }
 
+// The answer once the file of credits has been heard from: what follows the plate's place.
+const answer = (plates: PagePlates, id: number) =>
+  lastValueFrom(plates.plateOf(id).pipe(take(2), toArray())).then(seen => seen[seen.length - 1])
+
 describe('the plate of a card\'s page', () => {
   let http: HttpTestingController
 
-  const configure = (pack?: PlatePack) => {
+  // The plate is shown to a visitor who has chosen the plates for the cards, so that is the choice here.
+  const configure = (pack?: PlatePack, assetPack = 'plates') => {
     TestBed.configureTestingModule({
       declarations: [PagePlateComponent],
       providers: [
-        provideMockStore({ initialState: { app: { translatedContent: {} } } }),
+        provideMockStore({ initialState: { app: { translatedContent: {}, assetPack } } }),
         provideHttpClient(),
         provideHttpClientTesting(),
         TranslatePipe,
+        // The caption's way to the list of every credit opens a dialog, which is not under test here.
+        { provide: MatDialog, useValue: { open: () => undefined } },
         ...(pack ? [{ provide: PLATE_PACK, useValue: pack }] : []),
       ],
       // The link's icon comes from Material's registry, which is not what is under test.
@@ -104,12 +115,16 @@ describe('the plate of a card\'s page', () => {
       configure(STAND_IN)
       const plates = TestBed.inject(PagePlates)
 
-      const woodpecker = firstValueFrom(plates.plateOf(2))
+      // At once the plate's place, without a credit and so without a picture to show; the credit follows.
+      const woodpecker = lastValueFrom(plates.plateOf(2).pipe(take(2), toArray()))
       http.expectOne('stand-in/plates.json').flush(CREDITS)
-      expect(await woodpecker).toEqual({ picture: 'assets/cards/birds/2.webp', credit: CREDITS.plates[2] })
+      expect(await woodpecker).toEqual([
+        { picture: 'assets/cards/birds/2.webp', credit: null },
+        { picture: 'assets/cards/birds/2.webp', credit: CREDITS.plates[2] },
+      ])
 
       // The file is asked for once: the second card's credit comes from the same answer.
-      expect(await firstValueFrom(plates.plateOf(2000))).toEqual({ picture: 'assets/cards/birds/2000.webp', credit: CREDITS.plates[2000] })
+      expect(await answer(plates, 2000)).toEqual({ picture: 'assets/cards/birds/2000.webp', credit: CREDITS.plates[2000] })
       // A card the pack does not list has none, and the file would not have been asked for either.
       expect(await firstValueFrom(plates.plateOf(3))).toBeNull()
     })
@@ -118,7 +133,7 @@ describe('the plate of a card\'s page', () => {
       configure({ ...STAND_IN, cards: { 2: true, 2000: true, 3: true } })
       const plates = TestBed.inject(PagePlates)
 
-      const uncredited = firstValueFrom(plates.plateOf(3))
+      const uncredited = answer(plates, 3)
       http.expectOne('stand-in/plates.json').flush(CREDITS)
       expect(await uncredited).toBeNull()
     })
@@ -127,26 +142,33 @@ describe('the plate of a card\'s page', () => {
       configure(STAND_IN)
       const plates = TestBed.inject(PagePlates)
 
-      const offline = firstValueFrom(plates.plateOf(2))
+      const offline = answer(plates, 2)
       http.expectOne('stand-in/plates.json').flush(null, { status: 504, statusText: 'Gateway Timeout' })
       expect(await offline).toBeNull()
 
-      const online = firstValueFrom(plates.plateOf(2))
+      const online = answer(plates, 2)
       http.expectOne('stand-in/plates.json').flush(CREDITS)
       expect((await online).credit.artist).toBe('A. Painter')
     })
 
-    it('does not look at which pictures the visitor has chosen for the cards', async () => {
-      configure(STAND_IN)
+    // This used to say the opposite: a plate for every visitor, whatever pictures they had chosen.
+    // The plates are a choice of the "Bird display" list, and a visitor who has not made it is shown
+    // none and asks the server for nothing of the pack.
+    it('answers none, and asks for nothing, unless the visitor has chosen the plates for the cards', async () => {
+      configure(STAND_IN, 'silhouette')
       const plates = TestBed.inject(PagePlates)
       const store = TestBed.inject(MockStore)
 
-      for (const assetPack of ['silhouette', 'robbie', 'plates']) {
+      for (const assetPack of ['silhouette', 'robbie', undefined]) {
         store.setState({ app: { translatedContent: {}, assetPack } })
-        const plate = firstValueFrom(plates.plateOf(2))
-        http.match('stand-in/plates.json').forEach(request => request.flush(CREDITS))
-        expect((await plate)?.picture).toBe('assets/cards/birds/2.webp')
+        expect(await firstValueFrom(plates.plateOf(2))).withContext(String(assetPack)).toBeNull()
+        http.expectNone('stand-in/plates.json')
       }
+
+      store.setState({ app: { translatedContent: {}, assetPack: 'plates' } })
+      const plate = answer(plates, 2)
+      http.expectOne('stand-in/plates.json').flush(CREDITS)
+      expect((await plate)?.picture).toBe('assets/cards/birds/2.webp')
     })
 
     it('writes the credit as artist, work and year, leaving out what is not known', () => {
@@ -155,7 +177,7 @@ describe('the plate of a card\'s page', () => {
     })
 
     it('has words for every ground a plate can be in the public domain on, and names the artist only where that is the ground', () => {
-      for (const ground of ['artist', 'before-1870', 'us-before-1929', 'old-publication'] as const)
+      for (const ground of ['artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849'] as const)
         expect(GROUND_TEXT[ground]).withContext(ground).toMatch(/^Public domain: /)
       expect(groundDetail(CREDITS.plates[2])).toBe(' (A. Painter, 1890)')
       expect(groundDetail(CREDITS.plates[2000])).toBe('')
@@ -202,6 +224,8 @@ describe('the plate of a card\'s page', () => {
       expect(el.querySelector('figcaption .source').textContent.trim()).toBe('Source: Wikimedia Commons')
       expect(el.querySelector('figcaption .ground').textContent.trim())
         .toBe('Public domain: the artist died more than 100 years ago (A. Painter, 1890)')
+      // This ground says it all: no sentence beside it.
+      expect(el.querySelector('figcaption .fact')).toBeNull()
       const link = el.querySelector<HTMLAnchorElement>('figcaption a')
       expect(link.textContent.trim()).toBe('Wikimedia Commons')
       expect(link.href).toBe('https://commons.wikimedia.org/wiki/File:Stand-in_plate_2.jpg')
@@ -241,6 +265,41 @@ describe('the plate of a card\'s page', () => {
       expect(el.querySelector('figcaption .ground').textContent.trim())
         .toBe('Public domain: made before 1870, and the source states that its artist died more than 100 years ago')
       expect(el.querySelector('figcaption .also').textContent.trim()).toBe('Also on the plate: Calliphlox mitchellii')
+    })
+
+    // What a ground can have beside it, each a line of its own after the ground and before
+    // whatever else the credit has.
+    it('says after the ground what the ground has beside it for this plate', () => {
+      const credit: PlateCredit = {
+        artist: 'C. Painter', work: 'Birds of a Stand-in Marsh', year: '1918', source: 'A Stand-in Archive', scan: 'A Stand-in Library',
+        page: 'https://archive.example/stand-in/leaf/45', ground: 'us-before-1929', last: 'C. Painter', died: 1927, rights: 'none',
+        also: ['Calliphlox mitchellii'],
+      }
+      const el = show({ picture: 'assets/cards/birds/2.webp?plate-facts', credit }, 'Acorn Woodpecker')
+
+      expect(Array.from(el.querySelectorAll('figcaption > span')).map(line => line.textContent.replace(/\s+/g, ' ').trim())).toEqual([
+        'C. Painter · Birds of a Stand-in Marsh · 1918',
+        'Scan: A Stand-in Library, via A Stand-in Archive',
+        'Public domain: published in the United States before 1929',
+        'C. Painter died in 1927.',
+        'The source states no rights in its record of the book.',
+        'Also on the plate: Calliphlox mitchellii',
+      ])
+    })
+
+    it('says after the ground that the record of the book holds a copyright notice of long ago, with its year', () => {
+      const credit: PlateCredit = {
+        artist: 'C. Painter', work: 'Birds of a Stand-in Marsh', year: '1862', source: 'A Stand-in Archive', scan: 'A Stand-in Library',
+        page: 'https://archive.example/stand-in/leaf/45', ground: 'us-before-1929', rights: 'notice', noticeYear: 1855,
+      }
+      const el = show({ picture: 'assets/cards/birds/2.webp?plate-notice', credit }, 'Acorn Woodpecker')
+
+      expect(Array.from(el.querySelectorAll('figcaption > span')).map(line => line.textContent.replace(/\s+/g, ' ').trim())).toEqual([
+        'C. Painter · Birds of a Stand-in Marsh · 1862',
+        'Scan: A Stand-in Library, via A Stand-in Archive',
+        'Public domain: published in the United States before 1929',
+        'The source notes a copyright of 1855 in its record of the book and says nothing else about rights.',
+      ])
     })
 
     it('waits again when the page moves on to another card\'s plate', async () => {

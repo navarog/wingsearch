@@ -1,5 +1,6 @@
 import { Page } from '@playwright/test'
 import { test, expect, tiles, openFilters } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // The visit-counting question used to float in the bottom corner. On a first visit it lay over
 // the bottom of the open filter panel: at 1280x800 over the promo packs, the Fan Art Pack toggle
@@ -8,7 +9,7 @@ import { test, expect, tiles, openFilters } from './fixtures'
 // the question still unanswered and check, for every control in it, that the point a tap at its
 // centre would hit belongs to that control.
 
-const banner = (page: Page) => page.getByRole('region', { name: 'May we count your visit?' })
+const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
 
 /**
  * Everything in the panel a player can tap: the toggles (`.pointer`), the language help icon, the

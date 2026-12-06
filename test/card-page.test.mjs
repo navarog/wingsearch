@@ -1,15 +1,17 @@
-// The page of a card (src/app/bird-card/bird-card-detail) has two things that no spec in the
+// The page of a card (src/app/bird-card/bird-card-detail) has three things that no spec in the
 // browser can hold, because they are about files beside the app:
 //
 // - Its words. Every string the page hands to the translation is a row of the `Other` sheet in
-//   every language's workbook, so a translator is shown it; and the fold's line on a phone,
-//   "The card in words", is translated in all eleven.
-// - Its plate. Where the site has a historical plate for a card, the page shows it at its end,
-//   and asks for the picture only when it comes into view (page-plate.spec.ts). The service worker
-//   must not fetch plates ahead of time either: they are a picture for each card, like the birds'
-//   own, and are kept once a visit has shown them. The site has no plate yet, so this is held on
-//   the addresses the page would ask for, with a stand-in pack of two cards. The words of a
-//   plate's credit are rows that come with the plates: they are asked for once the site has one.
+//   every language's workbook, so a translator is shown it; and the line of the fold over what the
+//   card says, "The card in words", is translated in all eleven.
+// - Its plate. Where the site has a historical plate for a card and the visitor has chosen the
+//   plates, the page shows it at its end, and asks for the picture only when it comes into view
+//   (page-plate.spec.ts). The service worker must not fetch plates ahead of time either: they are
+//   a picture for each card, like the birds' own, and are kept once a visit has shown them. This
+//   is held on the addresses the page asks for, for a bird and a hummingbird card. The words of a
+//   plate's credit are rows that come with the plates: they are asked for while the site has one.
+// - Its inks. A component's stylesheet cannot read another's, so each part of the page writes the
+//   page's colours and its measure again. Each is held to the page's value here.
 // Run with `npm run test:data`.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -30,6 +32,10 @@ const TEMPLATES = [
   'src/app/bird-card/bird-card-detail/bird-card-detail.component.html',
   'src/app/bird-card/card-page-bar/card-page-bar.component.html',
   'src/app/bird-card/card-tiles/card-tiles.component.html',
+  // The line about the beak of a bird's Fan Art Pack card, under the fold over what the card says.
+  'src/app/bird-card/pack-beak/pack-beak.component.html',
+  // The "Fan art" part.
+  'src/app/fan-art/fan-art.component.html',
 ];
 const PLATE_TEMPLATE = 'src/app/page-plate/page-plate.component.html';
 const wordsOf = file => [...read(file).matchAll(/words\('((?:[^'\\]|\\.)+)'\)/g)].map(([, text]) => text.replace(/\\'/g, '\''));
@@ -38,21 +44,27 @@ const WORDS = [...new Set([...TEMPLATES.flatMap(wordsOf), ...powerTitles])];
 
 // The words of a plate's credit: the ones its template hands over, and the grounds, which it takes
 // from a table. A ground's text can be written as two strings joined by `+`.
-const plateService = read('src/app/page-plate/page-plates.service.ts');
+const plateService = read('src/app/plates/plates.service.ts');
 const grounds = [...plateService.match(/GROUND_TEXT[^=]*=\s*\{([\s\S]+?)\n\}/)[1].matchAll(/:\s*((?:'(?:[^'\\]|\\.)*'\s*\+?\s*)+)/g)]
   .map(([, joined]) => [...joined.matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(([, part]) => part).join(''));
-const PLATE_WORDS = [...new Set([...wordsOf(PLATE_TEMPLATE), ...grounds])];
+// And the three sentences a ground can have beside it, which the credit takes from three constants.
+const facts = [...plateService.matchAll(/export const (?:RIGHTS_NONE|RIGHTS_NOTICE|ARTIST_DIED) = '((?:[^'\\]|\\.)+)'/g)].map(([, text]) => text);
+const PLATE_WORDS = [...new Set([...wordsOf(PLATE_TEMPLATE), ...grounds, ...facts])];
 // Whether the site has plates: the entry of extra-assets.json the page reads.
 const hasPlates = 'plates' in JSON.parse(read('src/assets/data/extra-assets.json'));
 
 test('the page takes its words from the translation, and the test finds them', () => {
   assert.ok(LANGUAGES.length === 11, `eleven languages beside English, found ${LANGUAGES.length}`);
-  for (const word of ['The card in words', 'All cards', 'Beak direction', 'Neither', 'Fan Art Pack', 'WHEN ACTIVATED', 'GAME END'])
+  for (const word of ['The card in words', 'All cards', 'Beak direction', 'Neither', 'Fan Art card', 'Regular card',
+    'The beak filter uses the regular card.', 'Fan art', 'No fan art for this bird yet.', 'WHEN ACTIVATED', 'GAME END'])
     assert.ok(WORDS.includes(word), `"${word}" is no longer among the page's words: ${WORDS.join(' | ')}`);
   for (const word of ['Source', 'Also on the plate', 'Public domain: the artist died more than 100 years ago',
     'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago'])
     assert.ok(PLATE_WORDS.includes(word), `"${word}" is no longer among the words of a plate's credit: ${PLATE_WORDS.join(' | ')}`);
-  assert.equal(grounds.length, 4, `the four grounds: ${grounds.join(' | ')}`);
+  assert.equal(grounds.length, 5, `the five grounds: ${grounds.join(' | ')}`);
+  assert.deepEqual(facts, ['The source states no rights in its record of the book.',
+    'The source notes a copyright of {year} in its record of the book and says nothing else about rights.', '{artist} died in {year}.'],
+    'the three sentences a ground can have beside it');
   // A word written into a template as plain text would be English for everyone. The headings the
   // dialog always had in English are the ones allowed to stay so.
   for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {
@@ -63,9 +75,14 @@ test('the page takes its words from the translation, and the test finds them', (
 // The tiles are the card's symbols and numbers. The site has no translated word for what they are,
 // so a word under a tile would be English in every language until someone translates it: the two
 // they hand over are rows the sheets had before the page, read out for a beak that faces neither way.
+// The row under them is the card's power in the card's own words: its text from the card, and the
+// words that open it from the table of the five kinds, which the card itself is drawn with.
 test('the tiles add no word of their own', () => {
   const tiles = 'src/app/bird-card/card-tiles/card-tiles.component.html';
   assert.deepEqual(wordsOf(tiles).sort(), ['Beak direction', 'Neither']);
+  assert.match(read(tiles), /\{\{powerTitle\}\}/, 'the power\'s row no longer opens with the words of its kind');
+  assert.match(read('src/app/bird-card/card-tiles/card-tiles.component.ts'), /this\.words\(POWER_TITLES\[this\.card\.Color\]\)/,
+    'the words that open the power are no longer the table\'s, read through words()');
   // Nothing written between the tags either: what is left of the template without its tags, its
   // comments and its `{{ }}` and `@` blocks has no letter in it.
   const plain = read(tiles).replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, '').replace(/\{\{[\s\S]*?\}\}/g, '')
@@ -121,9 +138,9 @@ const matcher = patterns => file => patterns.reduce((is, p) =>
   p.startsWith('!') ? is && !patternToRegex(p.slice(1)).test(file) : is || patternToRegex(p).test(file), false);
 
 // The addresses the page asks for, read from the one place that writes them.
-const service = read('src/app/page-plate/page-plates.service.ts');
-const pack = service.match(/const PACK = '([^']+)'/)?.[1];
-const pictureOf = id => '/' + service.match(/picture: id => `([^`]+)`/)[1].replace('${PACK}', pack).replace('${id}', id);
+const service = plateService;
+const pack = read('src/app/store/asset-packs.ts').match(/export const PLATES = '([^']+)'/)?.[1];
+const pictureOf = id => '/' + service.match(/picture: id => `([^`]+)`/)[1].replace('${PLATES}', pack).replace('${id}', id);
 const credits = '/' + service.match(/credits: '([^']+)'/)[1];
 // A stand-in pack of two cards: a bird and a hummingbird card.
 const STAND_IN = [pictureOf(2), pictureOf(2000), credits];
@@ -133,16 +150,55 @@ test('the plate\'s addresses are the ones the test holds', () => {
   assert.deepEqual(STAND_IN, ['/assets/cards/birds-plates/2.webp', '/assets/cards/birds-plates/2000.webp', '/assets/data/plates.json']);
 });
 
+// "Kept" is one of two things. A group of files the worker fetches on request (`lazy`) keeps a file
+// once a request for it has passed through the worker, and lists every file with its hash in
+// ngsw.json, which every visitor's worker downloads. A data group keeps an answer as it is seen and
+// lists nothing. The plates' pictures are a data group for that reason (a line for each of several
+// hundred pictures that most visitors never ask for), and must then be in no group of files, or
+// the lines would be there all the same.
 test('the service worker fetches no plate and no credit ahead of time, and keeps them once a visit has asked for them', () => {
-  const { assetGroups } = JSON.parse(read('ngsw-config.json'));
+  const { assetGroups, dataGroups = [] } = JSON.parse(read('ngsw-config.json'));
   const ahead = assetGroups.filter(group => group.installMode === 'prefetch');
   const onRequest = assetGroups.filter(group => group.installMode === 'lazy');
   assert.ok(ahead.length && onRequest.length, 'ngsw-config.json has groups of both kinds');
   for (const file of STAND_IN) {
     for (const group of ahead)
       assert.equal(matcher(group.resources.files)(file), false, `the ${group.name} group would fetch ${file} for every visitor`);
-    assert.ok(onRequest.some(group => matcher(group.resources.files)(file)), `no group keeps ${file} once it has been shown`);
+    const asFile = onRequest.some(group => matcher(group.resources.files)(file));
+    const asData = dataGroups.some(group => matcher(group.urls)(file));
+    assert.ok(asFile || asData, `no group keeps ${file} once it has been shown`);
+    assert.ok(!(asFile && asData), `${file} is in a group of files and in a data group: the first answers, and lists it in ngsw.json`);
   }
+  // The pictures are kept as data, the file of credits as a file: one line in ngsw.json, not hundreds.
+  assert.ok(dataGroups.some(group => matcher(group.urls)(STAND_IN[0])), 'the plates\' pictures are no longer a data group');
+  assert.ok(onRequest.some(group => matcher(group.resources.files)(credits)), 'the file of credits is no longer kept as a file');
   // The control: the same reading does find what the worker fetches by itself.
   assert.ok(ahead.some(group => matcher(group.resources.files)('/assets/icons/png/point.webp')), 'the matcher finds nothing at all');
+});
+
+// ---- the inks ----
+
+// The parts of the page are components with stylesheets of their own, and each names the colours it
+// sets its text in, and how wide a block of text gets, as the page's stylesheet does: `$ink`, `$soft`
+// and the others. The values are written again in each, so a colour of the page that is changed is
+// changed in one place and stays in the others, as the bird side's soft brown did (test/bird-side.test.mjs
+// holds that part). The line about the beak of a Fan Art Pack card and the "Fan art" part are two
+// more copies.
+test('what a part of the page names as the page\'s stylesheet does has the page\'s value', () => {
+  const named = file => Object.fromEntries([...read(file).matchAll(/^\$([a-z-]+):\s*([^;]+);/gm)].map(([, name, value]) => [name, value.trim()]));
+  const page = named('src/app/bird-card/bird-card-detail/bird-card-detail.component.scss');
+  assert.deepEqual([page.ink, page.soft, page.measure], ['#4a4139', '#73675d', '540px'], 'the test reads the page\'s names');
+  const PARTS = {
+    'src/app/bird-card/pack-beak/pack-beak.component.scss': ['ink', 'soft', 'measure'],
+    'src/app/fan-art/fan-art.component.scss': ['ink', 'soft', 'line', 'link', 'measure'],
+    'src/app/bird-card/card-tiles/card-tiles.component.scss': ['paper', 'line'],
+    'src/app/bird-card/card-page-bar/card-page-bar.component.scss': ['ink', 'line'],
+    'src/app/bonus-card/bonus-strip/bonus-strip.component.scss': ['paper', 'soft'],
+  };
+  for (const [file, names] of Object.entries(PARTS)) {
+    const part = named(file);
+    const shared = Object.keys(part).filter(name => name in page);
+    assert.deepEqual(shared, names, `${file}: what it names as the page does`);
+    assert.deepEqual(Object.fromEntries(shared.map(name => [name, part[name]])), Object.fromEntries(shared.map(name => [name, page[name]])), file);
+  }
 });

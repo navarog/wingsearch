@@ -1,0 +1,1006 @@
+{
+ "bird": "Agelaius phoeniceus",
+ "slug": "red-winged-blackbird",
+ "name": "Red-winged Blackbird",
+ "sources": {
+  "wikipedia": "Red-winged_blackbird",
+  "wikidata": "Q754043"
+ },
+ "hero": {
+  "figure": "coues-fig316",
+  "alt": "An old black-and-white engraving: a dark bird with a pale patch at the shoulder of each wing, perched on a bent, jointed stalk among long leaves.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap316"
+  },
+  "credit": "From Coues, 1903, p. 469. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols."
+ },
+ "why": [
+  "The bird is named for the male’s red shoulders, and the article tells what they are for: an experiment in which they were dyed black, with two figures. So the lead is the shoulders, and the two figures stand on one ruler.",
+  "The article is very long (428 sentences), with numbers for male and female throughout, so size and weight are rulers of the two sexes. Its long passages on moult and on pest control are left to the article; the page keeps one line on farms and the old law about bachelors."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red shoulders",
+   "tiles": [
+    {
+     "line": {
+      "id": "red1",
+      "say": "The grown male is mainly black, with red patches on his shoulders. They gave the bird its name, and they show when he flies or displays.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "red2",
+      "say": "Between males the patches are a threat signal, and they are vital for holding a territory. When male meets female they matter little, if at all.",
+      "on": [
+       "wp:Role_of_wing_spots/p1/s5",
+       "wp:Role_of_wing_spots/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males that lost their territory after their red patches were dyed black",
+        "stat": {
+         "id": "dyed",
+         "fig": "64",
+         "unit": "%",
+         "as": "64%",
+         "on": [
+          "wp:Role_of_wing_spots/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Males of the control group that lost theirs",
+        "stat": {
+         "id": "ctrl",
+         "fig": "8",
+         "unit": "%",
+         "as": "8%",
+         "on": [
+          "wp:Role_of_wing_spots/p1/s3"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "Both figures are from one experiment."
+     }
+    },
+    {
+     "line": {
+      "id": "many1",
+      "say": "Some claim it is the most numerous land bird alive in North America. In peak years the breeding pairs of North and Central America together may pass 250 million.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long, a male",
+        "stat": {
+         "id": "len-m",
+         "fig": "22–24",
+         "unit": "cm",
+         "as": "22–24 cm",
+         "on": [
+          "wp:Description/p1/s5"
+         ],
+         "others": [
+          {
+           "id": "len-m-book",
+           "number": "lenm"
+          }
+         ]
+        }
+       },
+       {
+        "label": "How long, a female",
+        "stat": {
+         "id": "len-f",
+         "fig": "17–18",
+         "unit": "cm",
+         "as": "17–18 cm",
+         "on": [
+          "wp:Description/p1/s5"
+         ],
+         "others": [
+          {
+           "id": "len-f-book",
+           "number": "lenf"
+          }
+         ]
+        },
+        "other": true
+       },
+       {
+        "label": "Wings spread, approximately",
+        "stat": {
+         "id": "span",
+         "fig": "31–40",
+         "unit": "cm",
+         "as": "between 31 and 40 cm",
+         "on": [
+          "wp:Description/p4/s2"
+         ],
+         "others": [
+          {
+           "id": "span-m-book",
+           "number": "extm"
+          },
+          {
+           "id": "span-f-book",
+           "number": "extf"
+          }
+         ]
+        },
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How heavy, a male",
+        "stat": {
+         "id": "w-m",
+         "fig": "64",
+         "unit": "g",
+         "as": "64 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "How heavy, a female",
+        "stat": {
+         "id": "w-f",
+         "fig": "41.5",
+         "unit": "g",
+         "as": "41.5 g",
+         "on": [
+          "wp:Description/p1/s5"
+         ]
+        },
+        "other": true
+       },
+       {
+        "label": "The largest males",
+        "stat": {
+         "id": "w-max",
+         "fig": "82",
+         "unit": "g",
+         "as": "up to 82 g",
+         "on": [
+          "wp:Description/p1/s6"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Smallest females, down to",
+        "stat": {
+         "id": "w-min",
+         "fig": "29",
+         "unit": "g",
+         "as": "29 g",
+         "on": [
+          "wp:Description/p1/s6"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "heavy1",
+      "say": "A male is 50% heavier than a female.",
+      "on": [
+       "wp:Description/p4/s5"
+      ]
+     },
+     "more": {
+      "id": "heavy1b",
+      "say": "Another passage of the same article gives other weights: 65 to 80 g for males and about 35 g for females.",
+      "on": [
+       "wp:Description/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is black all over but for the red shoulder and a yellow bar on the wing. The female is a plain dark brown.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open, grassy places. It generally likes wetlands best: marshes of fresh water and of salt water, above all where cattail grows.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Dry uplands have it too: meadows, old fields and prairies.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In the breeding season swamps hold the nesting birds most densely. Yet the greater part nest in uplands, because there is so much more upland.",
+      "on": [
+       "wp:Preferences_by_habitat_types_during_the_breeding_season/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "A 1903 book finds it spread through low or wet thickets and fields, swamps and marshes.",
+      "on": [
+       "flocks"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/plant-seed",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A sprouting seed stands for “seeds”, a sack beside a heap of loose grains for “grain”, a flying beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats both plants and animals, plants mostly: weed seeds, and grain left as waste, such as rice and corn. Small animals, insects among them, make up about a quarter, and a good deal more when it breeds.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Ohio’s nesting birds, about 8 million of them, and their chicks probably eat over 5.4 million kilograms of insects in one breeding season.",
+      "on": [
+       "wp:Positives:_weed_control_and_harmful_insects/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It likes insects best, such as flies, moths, butterflies, damselflies and dragonflies. But it also takes spiders, worms, molluscs, snails, frogs, carrion and eggs.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s1",
+        "from": "three or four, rarely five"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "11–12",
+        "unit": "days",
+        "as": "11 to 12 days",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days in the nest after hatching",
+       "stat": {
+        "id": "fledge",
+        "fig": "11–14",
+        "unit": "days",
+        "as": "11 to 14 days",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale bluish green, with marks of brown, purple or black, most of them round the larger end.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book counts 2 to 6 eggs, usually 3 or 4.",
+      "on": [
+       "eggs"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest all by herself, in three to six days: a basket made of mosses, sedge and grasses, lined with mud and tied to the grasses or branches around it.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Only the female sits on the eggs. The chicks hatch blind and naked.",
+      "on": [
+       "wp:Breeding/p2/s4",
+       "wp:Breeding/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "care1b",
+      "say": "Each season a pair brings up two or three clutches, and builds a fresh nest for every one.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Females one territorial male may defend",
+       "stat": {
+        "id": "harem",
+        "fig": "10",
+        "unit": "females",
+        "as": "up to 10 females",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Longest life known in the wild",
+       "stat": {
+        "id": "age",
+        "fig": "15.8",
+        "unit": "years",
+        "as": "15.8 years",
+        "on": [
+         "wp:Territorial/p3/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It defends its territory fiercely against other animals, and attacks even birds much bigger than itself. In the breeding season males swoop at people who come too close to the nests.",
+      "on": [
+       "wp:Territorial/p1/s1",
+       "wp:Territorial/p1/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "song",
+      "wpq": "wp:Vocalizations/p1/s2",
+      "from": "The male",
+      "to": "a scratchy oak-a-lee"
+     },
+     "lead_in": "Its voice, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It has a throaty call, and a whistle that is high and slurred. The female sings too, typically a scolding chatter.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "A 1903 book: the usual note is a guttural “chuck”, and when the birds are breeding the “creaking chorus” makes a medley beyond describing.",
+      "on": [
+       "voice"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Temperate N. Am.",
+       "to": "Temperate N. Am."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "N. to lat. 62°",
+       "to": "N. to lat. 62°"
+      },
+      "why": "a limit told by a line of latitude; the map draws whole areas and no such line"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "chiefly E. of the Rocky Mts.",
+       "to": "chiefly E. of the Rocky Mts."
+      },
+      "why": "a side of a mountain range, not an area of the map’s set"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "wintering from about lat. 35° S. to Central America",
+       "to": "wintering from about lat. 35° S. to Central America"
+      },
+      "why": "limits (a line of latitude, and “to”): the book says between which limits it winters; the map draws whole areas and no line of latitude"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range",
+       "from": "accidental in Europe",
+       "to": "accidental in Europe"
+      },
+      "why": "the book says it came there by accident, not that it lives there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Temperate N. Am.”: the temperate part of North America. For those words the map fills Canada and the main part of the United States, each whole, which is more land than the book means.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-AK",
+     "kind": "lives",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Alaska"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "GTM",
+     "kind": "lives",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Guatemala"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "A 1903 book says “Temperate N. Am.”. For those words Canada and the main part of the United States are each filled whole, which is more land than the book means. Alaska, Mexico and Guatemala are filled for one sentence of Wikipedia’s, which has the bird breeding from Alaska south to Mexico and Guatemala; each is filled whole. The small cut-off populations farther south, named in the line below, are not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds from Newfoundland and Alaska in the north down to Florida, Mexico and Guatemala. There are also cut-off populations in the west of El Salvador and the north-west of Honduras and of Costa Rica.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Birds that breed in the north, in Canada and the border states of the United States, fly south for the winter. Those near the Gulf and Pacific coasts, and the birds of Middle America, stay all year.",
+      "on": [
+       "wp:Migration/p1/s1",
+       "wp:Migration/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Many birds from the north of the United States, above all from the Great Lakes, travel nearly 1,200 km on migration.",
+      "on": [
+       "wp:Migration/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is among the most numerous and most widespread birds of North America, and not much has been done to shield it from the loss of habitat and the growth of towns.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A study in Illinois found that the population doubled from 1908 to 1958. In Ohio the breeding populations fell markedly between 1966 and 1996.",
+      "on": [
+       "wp:Conservation_status/p2/s1",
+       "wp:Conservation_status/p4/s1",
+       "wp:Conservation_status/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "It can lay farm fields waste; sorghum, sunflower, rice and corn may all be harmed. Yet a writer of 1900, judging by stomach contents, called it decidedly useful: the harmful insects and the seeds of herbs it clears far outweigh the grain it eats.",
+      "on": [
+       "wp:Negative_aspects:_consumption_of_cultivated_grains/p1/s1",
+       "wp:Negative_aspects:_consumption_of_cultivated_grains/p1/s3",
+       "wp:Positives:_weed_control_and_harmful_insects/p2/s1",
+       "wp:Positives:_weed_control_and_harmful_insects/p2/s2",
+       "wp:Positives:_weed_control_and_harmful_insects/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "One of its names in a 1903 book is “Maize-thief”. At other seasons, the book says, the “maize-thief” is harmless, if not positively useful.",
+      "on": [
+       "H:s",
+       "food"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "As early as 1667 the settlers of Massachusetts Bay passed laws against blackbirds, to save their corn. One law, by Henry David Thoreau’s account, made every unmarried man of a town kill six of the birds; until he had, he could not marry.",
+      "on": [
+       "wp:Pest_control_history/p1/s1",
+       "wp:Pest_control_history/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The plan failed: blackbirds breed much faster than people marry.",
+      "on": [
+       "wp:Pest_control_history/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the winter that ran from 1975 into 1976, a roost of mixed kinds of birds in western Tennessee, near Milan, grew to 11 million birds. Red-winged blackbirds were seen resting in it.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book says its nest is lined with finer grasses, sometimes with hair, and now and then with snake skins.",
+      "on": [
+       "lining"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus gave it its formal description in 1766, under the name Oriolus phoeniceus. In 1816 Louis Pierre Vieillot moved it, together with the rest of the American blackbirds, into the genus Agelaius.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Agelaius comes from an Ancient Greek word, agelaios, that means “gregarious”. Phoeniceus is Latin for “crimson” or “red”.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its Lakota name, wabloša, means “wings of red”.",
+      "on": [
+       "wp:Relationship_with_humans/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Among its English names in a 1903 book are Marsh Blackbird, Swamp Blackbird, Maize-thief and Hussar.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Its subspecies number from 20 to 24, depending on the authority followed. Most look much alike.",
+      "on": [
+       "wp:Subspecies/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "“a species of […]”: the same status as Wikidata’s; no year, no list named"
+  },
+  {
+   "on": "wp:Relationship_with_humans/p1/s4",
+   "why": "names the IUCN Red List, but of another bird (the rusty blackbird); nothing of this bird’s status"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s5",
+   "why": "a law of protection with a year (the Migratory Bird […]), not a status; told in the line con2b"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Loose winter flocks can number more than a million birds.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "the roost of 11 million is the fun fact; one line on huge flocks is enough"
+  },
+  {
+   "say": "In 2009 a United States agency reported poisoning over […].",
+   "on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ],
+   "why": "true to the article, but a hard fact for a child’s page with no room to explain it; the conservation part has four tiles"
+  },
+  {
+   "say": "Females near the Great […] farther than males.",
+   "on": [
+    "wp:Migration/p2/s2",
+    "wp:Migration/p2/s3"
+   ],
+   "why": "the article’s sentence is unclear about what the 230 km are measured against"
+  },
+  {
+   "say": "Migration begins in […], now and then as early as August.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "the range part is full"
+  },
+  {
+   "say": "Astaxanthin and canthaxanthin, two red pigments the bird makes itself, colour the wing patches.",
+   "on": [
+    "wp:Staining_of_red_spots_and_yellow_bands/p1/s1"
+   ],
+   "why": "hard words for a child of ten; the lead tells what the patches are for"
+  },
+  {
+   "say": "Mobbing often hits large animals and […] things by mistake.",
+   "on": [
+    "wp:Breeding/p6/s9"
+   ],
+   "why": "a good fun fact; three are on the page"
+  },
+  {
+   "say": "An Ojibwa name for it means, word for word, a bird with […] little shoulder-blade.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s1"
+   ],
+   "why": "the article’s translation has a swear word in it; the Lakota name stands instead"
+  },
+  {
+   "say": "Birds bred in the south are much smaller, and glossier too.",
+   "on": [
+    "southern"
+   ],
+   "why": "the first layout’s line; the size part has four tiles"
+  },
+  {
+   "say": "Wikidata says it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is an item without a readable name; the article says only that it migrates mainly by day"
+  },
+  {
+   "say": "Its eggs measure 24.8 mm by 17.55 mm.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "two numbers in one figure; the nesting part is full"
+  },
+  {
+   "say": "A male whose patches had been dyed before he found a mate was still able to win females and breed.",
+   "on": [
+    "wp:Role_of_wing_spots/p1/s4"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "It is also among the wild birds that have been studied best in all the world.",
+   "on": [
+    "wp:lead/p2/s2"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "Young birds look like the female, though paler underneath. The grown bird’s feathers come only at thirteen to fifteen months of age: in the year after its birth, once that year’s breeding season is over.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s6"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "Where there is not much water it lives in open fields, often farmland, and in thin deciduous woods.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s5"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "A study in Wood County, Ohio, from 1964 to 1968, found territorial males 2.89 times as dense in wetland as in upland.",
+   "on": [
+    "wp:Preferences_by_habitat_types_during_the_breeding_season/p1/s3"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "It picks insects off plants or catches them in the air. Sometimes it opens holes in the bases of water plants with its small beak, to get at insects hidden inside.",
+   "on": [
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "It eats corn while the grain ripens. Once the grain is hard it is fairly safe: the bird’s beak and gut are not made for whole, hard corn.",
+   "on": [
+    "wp:Diet/p3/s4"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "Blackberries, blueberries and other fruit are eaten when in season.",
+   "on": [
+    "wp:Diet/p3/s1"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "It sits among cattails, rushes, grasses or sedge, or in an alder or willow bush, from 7.6 cm to 4.3 m above the water.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "Males perch high, on telephone lines, fences, bushes and trees, where they are easy to notice. Females tend to keep low, moving through the plants and building their nests.",
+   "on": [
+    "wp:Behavior/p1/s3",
+    "wp:Behavior/p1/s4"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "It is spread widely over North America, but not in dry desert, on high mountain ranges, or in arctic or thickly wooded regions.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "In winter it may be found as far to the north as British Columbia and Pennsylvania.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "It can live in many kinds of places, and many populations get over the loss of natural habitat. But it thrives in wetlands, and as natural wetlands are destroyed its numbers are likely to shrink.",
+   "on": [
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s4"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "A treaty that Canada and the United States made in 1918, later widened to take in Mexico, protects it by law in the United States; its name is Migratory Bird Treaty Act. Even so it may be killed when it preys, or is about to prey, on crops, livestock, wildlife, or trees that were planted for ornament or shade.",
+   "on": [
+    "wp:Conservation_status/p1/s5",
+    "wp:Conservation_status/p1/s6"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "A 1903 book: in August and September it gathers in immense flocks.",
+   "on": [
+    "flocks"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  },
+  {
+   "say": "A 1903 book adds that this red was a colour the Phœnicians brought into Greece.",
+   "on": [
+    "H:s"
+   ],
+   "why": "left out to keep the page near the length of the others; the part says the main thing without it"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch has no figure of its own. The article writes “three or four […]”; the figure gate wants the numbers of the words to be exactly the figure’s, and no figure can hold a third, rarer number. The clutch therefore stands in a line (eggs1), the wanted figure is kept in the spec under “clutch_wanted” (the generator ignores it), and a request is written. Until the gate is changed the checker’s test “nesting without the clutch” fails for this bird.",
+  "Weights: one sentence of the article gives 64 g for the male and 41.5 g for the female (shown on the ruler), another 65 to 80 g and about 35 g (shown in a line under it). The article does not say which is right.",
+  "Wingspan: the article’s “between 31 and […] … approximately”; the hedge stands after the figure, so it is in the row’s name. The 1903 book’s averages (36.8 cm male, 31.4 cm female) are in the box.",
+  "The nest’s lining: the article says mud, the 1903 book finer grasses, sometimes hair, occasionally snake skins. Both are on the page, each named.",
+  "The clutch: the article’s three or four […]; the book’s 2–6, usually 3 or 4. Both are on the page.",
+  "“The most numerous land bird” is told as a claim, as the article tells it (“Claims have been made …”).",
+  "The law of 1667 and the bachelors: the article speaks of “blackbird populations”, not of this species by name, in its section on this bird’s control; the fun fact says “blackbirds”.",
+  "The roost of 11 million was a mixed roost; the fact says so and does not say how many were red-winged blackbirds.",
+  "The control group of the dyeing experiment: the article says “control subjects”; the row’s name says “the control group” and does not say what was done to them.",
+  "Parts of the article read like a rough translation (the sections on moult, on pest control and on migration; wp:Migration/p1/s9 runs two sentences together). The page tells the “nearly 1,200 km” of that sentence in a line of its own (as a figure the build would show it as “about 1,200 km”, which a reader doubted) and takes nothing else from it.",
+  "S1: the book’s map fills Canada and the main part of the United States. Alaska, Mexico and Guatemala are added from wp:lead/p1/s2 (“It breeds from […]”). They are marked “lives”, like the book’s two lands, not “breeds”: a whole land filled as breeding ground would say more than the sentence, and the first layout chose “lives” for the same reason. El Salvador, Honduras and Costa Rica are named only for parts with isolated populations and are not drawn.",
+  "S3: the article’s “species of least-concern” is the same as Wikidata’s and has no year; nothing is added to the status tile.",
+  "The hero picture is the first layout’s (fig. 316 of the 1903 book), copied unchanged.",
+  "Icons: “grain” under delapouite/grain and “seeds” under delapouite/plant-seed are not yet read by a reader of pictures; the first layout’s reader was unsure of the seed picture."
+ ]
+}

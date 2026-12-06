@@ -1,0 +1,255 @@
+#!/usr/bin/env python3
+"""Holds the records to the files they were read from.
+
+    scripts/plates/check-fetched.py <folder>
+
+<folder> is wherever the fetched files are kept: every file under it is looked at, and a file is
+known by its SHA-256, not by its name. The files themselves are not in the repository. What is in
+it is scripts/plates/fetched.tsv, one row for every file that was fetched: its address, the time
+of the request, its size and its SHA-256.
+
+    --records <file>  --decisions <file>  --table <file>    other files than the three beside
+                                                            this script (the tests use these)
+
+For every row this script finds the file with that size and hash. For every plate's record it then
+looks up each thing the record says it read ("read" in records.json): the words have to be in the
+text of the page the entry names, which is the plate's own file page unless the entry gives the
+address of another fetched page under "in". The same goes for the words of the hand review
+(decisions.json): the years of death under "artists" and the reason of a plate under "held", where
+that reason rests on the page's words.
+
+It reads those three files and the folder, asks no server for anything, and writes nothing. It ends
+with an error when a file is missing or a quoted word is not on its page.
+
+The text of a page is what a reader sees and the words of its tooltips (the "title" of a link:
+Wikimedia Commons puts a person's life dates there). A file that is plain text, as the text of a
+scan is, is read as it stands. Words are compared with every space taken out, because a page
+breaks its lines where it likes.
+
+A plate from a book at the Internet Archive rests on the book's record there, which is not a page
+of words but a list of fields. A quote that names a "field" is held to that field of the record: the
+words are one of its values, whole. What the record says about rights is held to it the same way:
+the statement under "pageSays.licence" is the value of the field the record names, and a copyright
+notice under "pageSays.copyrightNotice" is a value of the field it names. Then the other way
+round: every field of the fetched record whose name or whose value speaks of rights (copyright, a
+licence, the public domain) has to be one of those two quotes. So a record that says the source
+states no rights ("pageSays.rights": "none") is refused if the fetched record says anything about
+rights anywhere, and one that quotes a notice is refused if the record says more than that notice.
+The first form of this check read the names of the fields and not their values, and passed
+"Copyright 1855 by John Cassin", which stands in a description. A quote with an address under "in"
+is looked for in that file, which for such a book is the text of a scan (a title page, the heading
+of a plate's text).
+
+A file of Wikimedia Commons can be uploaded again under the same name, and its file page lists
+every version in its file history, each with the uploader's words for it. A record says how many
+versions the page lists where there are more than one ("pageSays.versions"), and this script counts
+them on the fetched page: a record that says nothing of a second version, or another number than
+the page's, is refused. What a newer version changed is for a reader to judge from the entry's
+words; a plate whose current version is not the scan as it was made is held back, with those words
+in its line under "held". The count is here because nothing else made anyone read the history: a
+record was written for the pack that said nothing of versions while its page listed two, the
+current one with the words "higher resolution, color, brightness".
+
+Words that a record quotes from the plate itself ("on": "plate": the line that names who drew it,
+the name under the bird) are printed in the picture and in no text. This script counts them and
+does not read them; they are for a reader with the picture at hand.
+"""
+import argparse
+import gzip
+import hashlib
+import html
+import json
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+COLUMNS = ['card_id', 'what', 'address', 'log_time_utc', 'bytes', 'sha256']
+
+
+ARCHIVE_RECORD = 'https://archive.org/metadata/'
+COMMONS_FILE = 'https://commons.wikimedia.org/wiki/File:'
+# A field of a book's record that says something about rights: by its name, or by what it holds.
+ABOUT_RIGHTS = re.compile(r'copyright|rights|licen[cs]e|public domain|\(c\)|©', re.I)
+
+
+def page_words(raw):
+    """The words of a page: its text without the markup, then the words of its tooltips."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    page = raw.decode('utf-8', 'replace')
+    if not page.lstrip().startswith('<'):
+        # Plain text, as the Internet Archive serves the text of a scan: it has no markup to take
+        # out, and a "<" and a later ">" that the machine read into it are letters of it.
+        return page
+    page = re.sub(r'(?is)<(script|style)\b.*?</\1\s*>', ' ', page)
+    tooltips = re.findall(r'(?is)\stitle="([^"]*)"', page)
+    return html.unescape(re.sub(r'(?s)<[^>]*>', ' ', page) + ' ' + ' '.join(tooltips))
+
+
+def versions(raw):
+    """How many versions the file history of a file page of Wikimedia Commons lists, or None without the list."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    history = re.search(r'(?is)<table\b[^>]*\bclass="[^"]*\bfilehistory\b[^"]*"[^>]*>(.*?)</table\s*>', raw.decode('utf-8', 'replace'))
+    # A row of the list is a version; the row of headings has no cell of its own.
+    return len(re.findall(r'(?is)<tr\b[^>]*>\s*<td\b', history.group(1))) if history else None
+
+
+def squash(words):
+    """Words without spaces and without the marks that say which way text runs."""
+    return re.sub(r'[\s\u200b\u200e\u200f\u2060\ufeff]+', '', words)
+
+
+def rows(path=HERE / 'fetched.tsv'):
+    lines = path.read_text().split('\n')
+    if lines[0].split('\t') != COLUMNS:
+        sys.exit(f'{path.name}: the first line is not {COLUMNS}')
+    return [dict(zip(COLUMNS, line.split('\t'))) for line in lines[1:] if line]
+
+
+def record_fields(raw):
+    """The fields of a book's record at the Internet Archive, each as the list of its values."""
+    fields = json.loads(raw).get('metadata') or {}
+    return {name: [str(value) for value in (values if isinstance(values, list) else [values])] for name, values in fields.items()}
+
+
+def quotes(records, decisions):
+    """Every (who says it, address of the page, words, field) the records and the hand review quote.
+
+    `field` is the field of a book's record the words are a value of, or None for words of a page's text."""
+    for key, record in records.items():
+        page = record['fetched']['page']['address']
+        for name, entries in (record.get('read') or {}).items():
+            for entry in entries:
+                if 'on' in entry:
+                    continue   # printed on the plate: see on_the_plates()
+                of_record = page.startswith(ARCHIVE_RECORD) and 'in' not in entry
+                yield f'{key} read.{name}', entry.get('in', page), entry['words'], entry.get('field', '') if of_record else None
+        says = record.get('pageSays') or {}
+        if page.startswith(ARCHIVE_RECORD) and 'licence' in says:
+            yield f'{key} pageSays.licence', page, says['licence'], says.get('licenceField', '')
+        if page.startswith(ARCHIVE_RECORD) and isinstance(says.get('copyrightNotice'), dict):
+            yield f'{key} pageSays.copyrightNotice', page, says['copyrightNotice'].get('words', ''), says['copyrightNotice'].get('field', '')
+    for field, entry in decisions.get('artists', {}).items():
+        if isinstance(entry, dict):
+            for person in entry.get('read', []):
+                if 'in' in person:
+                    yield f'decisions.json artists {field!r}', person['in'], person['words'], None
+    for key, entry in decisions.get('held', {}).items():
+        if isinstance(entry, dict) and 'words' in entry:
+            yield f'decisions.json held {key}', records[key]['fetched']['page']['address'], entry['words'], None
+
+
+def on_the_plates(records):
+    return sum(1 for record in records.values() for entries in (record.get('read') or {}).values() for entry in entries if 'on' in entry)
+
+
+def about_rights(fields):
+    """Every (field, value) of a book's record that speaks of rights, by the field's name or by the value's words."""
+    return [(name, value) for name, values in fields.items() for value in values if ABOUT_RIGHTS.search(name) or ABOUT_RIGHTS.search(value)]
+
+
+def stated(record):
+    """The (field, value) pairs a plate's record quotes as what the book's record says about rights."""
+    says = record.get('pageSays') or {}
+    notice = says.get('copyrightNotice') if isinstance(says.get('copyrightNotice'), dict) else {}
+    return [pair for pair in ((says.get('licenceField'), says.get('licence')), (notice.get('field'), notice.get('words'))) if pair[1]]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
+    parser.add_argument('folder', type=Path, help='the folder that holds the fetched files')
+    parser.add_argument('--records', type=Path, default=HERE / 'records.json')
+    parser.add_argument('--decisions', type=Path, default=HERE / 'decisions.json')
+    parser.add_argument('--table', type=Path, default=HERE / 'fetched.tsv')
+    args = parser.parse_args()
+    if not args.folder.is_dir():
+        sys.exit(f'{args.folder} is not a folder (the folder that holds the fetched files)')
+    table = rows(args.table)
+    records = json.loads(args.records.read_text())['plates']
+    decisions = json.loads(args.decisions.read_text())
+
+    # A file is hashed only if a row has its size.
+    sizes = {int(row['bytes']) for row in table}
+    found = {}
+    for path in args.folder.rglob('*'):
+        if path.is_file() and not path.is_symlink() and path.stat().st_size in sizes:
+            found.setdefault(hashlib.sha256(path.read_bytes()).hexdigest(), path)
+
+    problems = []
+    by_address = {}
+    for row in table:
+        path = found.get(row['sha256'])
+        if path is None:
+            problems.append(f"{row['address']}: no file of {row['bytes']} bytes with SHA-256 {row['sha256']}")
+        elif row['what'] != 'rendition':
+            by_address[row['address']] = path
+
+    words_of, fields_of, checked = {}, {}, 0
+    for who, address, words, field in quotes(records, decisions):
+        if address not in by_address:
+            if not any(row['address'] == address and row['what'] != 'rendition' for row in table):
+                problems.append(f'{who}: {address} is not a page of fetched.tsv')
+            continue
+        checked += 1
+        if field is not None:
+            if address not in fields_of:
+                fields_of[address] = record_fields(by_address[address].read_bytes())
+            if words not in fields_of[address].get(field, []):
+                problems.append(f'{who}: the record has no {field!r} that is {words!r} ({address})')
+            continue
+        if address not in words_of:
+            words_of[address] = squash(page_words(by_address[address].read_bytes()))
+        if squash(words) not in words_of[address]:
+            problems.append(f'{who}: the page does not say {words!r} ({address})')
+
+    # What the record of a book says about rights, in the name of a field or in its words, is what the
+    # plate's record quotes of it, all of it: nothing where the plate's record says the source states
+    # no rights, the notice and nothing else where it quotes a notice, the statement where it quotes one.
+    for key, record in records.items():
+        address = record['fetched']['page']['address']
+        rights = (record.get('pageSays') or {}).get('rights')
+        if not address.startswith(ARCHIVE_RECORD):
+            if rights is not None:
+                problems.append(f'{key} pageSays.rights: {rights!r} is for the record of a book at the Internet Archive')
+            continue
+        if address not in by_address:
+            continue
+        if address not in fields_of:
+            fields_of[address] = record_fields(by_address[address].read_bytes())
+        checked += 1
+        quoted = stated(record)
+        for name, value in about_rights(fields_of[address]):
+            if (name, value) not in quoted:
+                problems.append(f'{key} pageSays: the record of the book speaks of rights in words the plate\'s record does not quote, '
+                                f'under {name!r}: {value!r} ({address})')
+
+    # The file history of a file page of Wikimedia Commons lists as many versions as the record says:
+    # one where it says nothing. So a file that was uploaded again cannot come into the pack unread.
+    histories = 0
+    for key, record in records.items():
+        address = record['fetched']['page']['address']
+        if not address.startswith(COMMONS_FILE) or address not in by_address:
+            continue
+        histories += 1
+        said = (record.get('pageSays') or {}).get('versions', 1)
+        listed = versions(by_address[address].read_bytes())
+        if listed is None:
+            problems.append(f'{key} pageSays.versions: the fetched page has no file history to count ({address})')
+        elif listed != said:
+            problems.append(f'{key} pageSays.versions: the file history of the fetched page lists {listed} version(s) and the record says '
+                            f'{said if "versions" in (record.get("pageSays") or {}) else "nothing of a second one"}; '
+                            f'a record gives the number where there is more than one, and whoever writes it reads what the entry of the '
+                            f'current version says ({address})')
+
+    if problems:
+        sys.exit('\n'.join(problems) + f'\n{len(problems)} problem(s).')
+    print(f'{len(table)} files are there with the size and SHA-256 of their rows; '
+          f'{checked} quoted passages are on the pages and in the records they name. '
+          f'{on_the_plates(records)} more are quoted from the plates themselves, which this does not read. '
+          f'{histories} file histories list the number of versions their records say.')
+
+
+if __name__ == '__main__':
+    main()

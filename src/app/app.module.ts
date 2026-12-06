@@ -43,6 +43,7 @@ import { BirdCardDetailComponent } from './bird-card/bird-card-detail/bird-card-
 import { BonusCardDetailComponent } from './bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { AppEffects } from './store/app.effects'
 import { TranslatePipe } from './translate.pipe'
+import { UnderstoodComponent } from './search/understood/understood.component'
 import { LanguageDialogComponent } from './search/language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './search/asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsEventDirective } from './analytics-event.directive'
@@ -52,9 +53,14 @@ import { RulingSourcePipe } from './ruling-source.pipe'
 import { FitTextDirective} from './fittext.directive'
 import { SafePipe } from './safe.pipe'
 import { SpeciesLinksComponent } from './species-links/species-links.component'
+import { DailyLinkComponent } from './daily/daily-link.component'
+import { PlateCreditsDialogComponent } from './plates/plate-credits-dialog.component'
 import { PagePlateComponent } from './page-plate/page-plate.component'
+import { FanArtComponent } from './fan-art/fan-art.component'
+import { BirdSideComponent } from './bird-side/bird-side.component'
 import { CardPageBarComponent } from './bird-card/card-page-bar/card-page-bar.component'
 import { CardTilesComponent } from './bird-card/card-tiles/card-tiles.component'
+import { PackBeakComponent } from './bird-card/pack-beak/pack-beak.component'
 import { BonusStripComponent } from './bonus-card/bonus-strip/bonus-strip.component'
 import { RulingFinderComponent } from './ruling-finder/ruling-finder.component'
 import { RulingFinderLinkComponent } from './ruling-finder/ruling-finder-link.component'
@@ -65,6 +71,7 @@ import { SitePlatformLocation } from './browser-history'
   declarations: [
     AppComponent,
     SearchComponent,
+    UnderstoodComponent,
     DisplayComponent,
     BonusCardOptionComponent,
     BirdCardComponent,
@@ -86,9 +93,14 @@ import { SitePlatformLocation } from './browser-history'
     FitTextDirective,
     SafePipe,
     SpeciesLinksComponent,
+    DailyLinkComponent,
+    PlateCreditsDialogComponent,
     PagePlateComponent,
+    FanArtComponent,
+    BirdSideComponent,
     CardPageBarComponent,
     CardTilesComponent,
+    PackBeakComponent,
     BonusStripComponent,
     RulingFinderComponent,
     RulingFinderLinkComponent,

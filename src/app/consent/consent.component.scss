@@ -23,6 +23,16 @@ mat-card {
     background-position: right bottom;
 }
 
+// With its line about the count without cookies (`.counting`) the question is 460px. At 347px
+// that line took three lines of text, and four in the longest languages, and the question grew by
+// as much: on a first visit it stands in the room under the search panel, so the cards started 70
+// to 90px further down. At this width the line is two lines in every language of the site, the
+// sentence under it at most four, and the question is one height in all of them. A site that
+// counts nothing has no such line, and its question is the size it always was.
+mat-card.counting {
+    max-width: 460px;
+}
+
 mat-card-actions {
     display: flex;
     // MDC reserves 52px here for a row of icon buttons. This row is one text link, and v9's
@@ -37,7 +47,13 @@ mat-card-actions {
     border: none;
     background: none;
     font: inherit;
-    color: darkgreen;
+    // A shade under `darkgreen` (#006400), which is 4.5 to 1 only on the lighter parts of the
+    // picture the question stands on. The picture has a darker patch at its lower left, which is
+    // where the choices are: how much of it shows depends on the question's size, and at the
+    // size it has now `darkgreen` on it was 4.47 to 1. This green is 4.5 to 1 and more on the
+    // darkest place of the picture that is as large as a choice's word, at every size the
+    // picture is drawn in.
+    color: #005a00;
     text-decoration: underline;
     text-decoration-style: dotted;
     cursor: pointer;
@@ -48,16 +64,36 @@ mat-card-actions {
 }
 
 .body {
-    display: flex;
     // MDC's `mat-card` has no padding of its own (v9's `.mat-card` had 16px), and this text
     // is a bare div rather than a `mat-card-content`, so nothing else supplies one.
     padding: 16px;
+}
 
-    img {
-        max-width: 55px;
-    }
+// The heading keeps clear of the falcon as the sentence under it does: the two were one text.
+#consent-heading {
+    display: block;
+    padding-right: 82px;
+}
+
+// What is counted whatever the answer. It stands above the falcon and so has the card's whole
+// width, and the heading over it too: the picture is 148px tall from the card's foot, and the
+// sentence under this one and the two buttons are never less than that (the sentence's least
+// height below sees to it).
+.counted {
+    margin: 2px 0 8px;
+}
+
+.counting #consent-heading {
+    padding-right: 0;
 }
 
 .text {
+    margin: 0;
     padding-right: 82px;
+}
+
+.counting .text {
+    // The falcon's 148px less the buttons' row (48px) and the 16px above it: the line above
+    // this sentence never reaches down to the picture.
+    min-height: 84px;
 }

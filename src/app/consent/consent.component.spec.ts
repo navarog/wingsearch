@@ -3,6 +3,7 @@ import { NO_ERRORS_SCHEMA, provideZonelessChangeDetection } from '@angular/core'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { ConsentComponent } from './consent.component'
 import { AnalyticsService } from '../analytics.service'
+import { COUNT_WORDS, CountService } from '../count.service'
 import { TranslatePipe } from '../translate.pipe'
 
 describe('ConsentComponent', () => {
@@ -85,5 +86,141 @@ describe('ConsentComponent with the real translation lookup', () => {
     await fixture.whenStable()
 
     expect(heading()).toBe('Dürfen wir deinen Besuch zählen?')
+  })
+})
+
+// Visits are counted without cookies for every visitor, so the question is no longer the place
+// where counting begins: its heading asks about Google Analytics alone and a line above its
+// text says what is counted anyway. What it says follows what the build sends, never ahead of it.
+describe('ConsentComponent and the count without cookies', () => {
+  const GA = 'If you accept, Google Analytics counts visits and which features get used. '
+    + 'Your language and expansion settings are kept in cookies on this device either way.'
+
+  function show(count: Partial<CountService> | null, translated: Record<string, string> = {}) {
+    TestBed.configureTestingModule({
+      declarations: [ConsentComponent],
+      providers: [
+        { provide: AnalyticsService, useValue: {} },
+        { provide: TranslatePipe, useValue: { transform: (text: string) => translated[text] ?? text } },
+        ...(count ? [{ provide: CountService, useValue: count }] : []),
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    const fixture = TestBed.createComponent(ConsentComponent)
+    fixture.detectChanges()
+    const element: HTMLElement = fixture.nativeElement
+    const card = element.querySelector('mat-card')
+    return {
+      element,
+      /** How wide the question may get, and how far its heading and its sentence keep from the falcon at its right. */
+      shape: {
+        widest: getComputedStyle(card).maxWidth,
+        headingKeeps: getComputedStyle(element.querySelector('#consent-heading')).paddingRight,
+        textKeeps: getComputedStyle(element.querySelector('.text')).paddingRight,
+        textLeast: getComputedStyle(element.querySelector('.text')).minHeight,
+      },
+      heading: element.querySelector('#consent-heading').textContent.trim(),
+      line: element.querySelector('.counted')?.textContent.trim() ?? null,
+      text: element.querySelector('.text').textContent.trim(),
+      all: element.textContent,
+    }
+  }
+
+  it('is the question it always was where nothing is counted without cookies, with no line about a count', () => {
+    for (const count of [null, { countsVisits: false, countsViews: false }, { countsVisits: false, countsViews: true }]) {
+      const { heading, line, text, all } = show(count)
+
+      expect(heading).toBe('May we count your visit?')
+      expect(line).toBeNull()
+      expect(text).toBe(GA)
+      expect(all).not.toContain('GoatCounter')
+      expect(all).not.toContain('without cookies')
+      TestBed.resetTestingModule()
+    }
+  })
+
+  // The question grew wider for its line about the count. Without the line it is the box it was:
+  // 347px at the most, with the heading and the sentence one text that keeps clear of the falcon.
+  it('has the shape it always had where nothing is counted, and is wider only with its line about the count', () => {
+    expect(show({ countsVisits: false, countsViews: false }).shape)
+      .toEqual({ widest: '347px', headingKeeps: '82px', textKeeps: '82px', textLeast: '0px' })
+    TestBed.resetTestingModule()
+    expect(show(null).shape).toEqual({ widest: '347px', headingKeeps: '82px', textKeeps: '82px', textLeast: '0px' })
+    TestBed.resetTestingModule()
+
+    for (const countsViews of [false, true]) {
+      expect(show({ countsVisits: true, countsViews }).shape)
+        .toEqual({ widest: '460px', headingKeeps: '0px', textKeeps: '82px', textLeast: '84px' })
+      TestBed.resetTestingModule()
+    }
+  })
+
+  it('asks about Google Analytics alone and says what is counted of every visit, where visits are counted', () => {
+    const { heading, line, text, all } = show({ countsVisits: true, countsViews: false })
+
+    expect(heading).toBe('May Google Analytics count your visit too?')
+    expect(line).toBe('Every visit is counted without cookies by GoatCounter: the site you came from and your country.')
+    expect(text).toBe(GA)
+    // Nothing is said of what is not counted yet.
+    expect(all).not.toContain('kind of page')
+    expect(all).not.toContain('Birdle')
+  })
+
+  it('adds the kinds of pages and Birdle\'s games only where they are counted', () => {
+    const { heading, line, text } = show({ countsVisits: true, countsViews: true })
+
+    expect(heading).toBe('May Google Analytics count your visit too?')
+    expect(line).toBe('Every visit is counted without cookies by GoatCounter: the site you came from and your country. '
+      + 'It also counts the kind of page you open and each Birdle game started and finished.')
+    expect(text).toBe(GA)
+  })
+
+  it('shows the heading and the line through the translation lookup', () => {
+    const { heading, line } = show({ countsVisits: true, countsViews: true }, {
+      [COUNT_WORDS.heading]: 'Darf Google Analytics deinen Besuch auch zählen?',
+      [COUNT_WORDS.visits]: 'Jeder Besuch wird gezählt.',
+      [COUNT_WORDS.views]: 'Auch die Art der Seite und jede {name}-Partie.',
+    })
+
+    expect(heading).toBe('Darf Google Analytics deinen Besuch auch zählen?')
+    expect(line).toBe('Jeder Besuch wird gezählt. Auch die Art der Seite und jede Birdle-Partie.')
+  })
+
+  it('offers no link and no word about looking at the counts', () => {
+    const { element, all } = show({ countsVisits: true, countsViews: true })
+
+    expect(element.querySelectorAll('a').length).toBe(0)
+    expect(all).not.toMatch(/dashboard|statistics|numbers|public|see (the|them|it)|look at/i)
+  })
+
+  it('switches the line\'s language when the language file arrives while it is showing', async () => {
+    TestBed.configureTestingModule({
+      declarations: [ConsentComponent],
+      providers: [
+        provideZonelessChangeDetection(),
+        provideMockStore({ initialState: { app: { translatedContent: {} } } }),
+        TranslatePipe,
+        { provide: AnalyticsService, useValue: {} },
+        { provide: CountService, useValue: { countsVisits: true, countsViews: false } },
+      ],
+      schemas: [NO_ERRORS_SCHEMA],
+    })
+    const fixture = TestBed.createComponent(ConsentComponent)
+    const line = () => fixture.nativeElement.querySelector('.counted').textContent.trim()
+    const heading = () => fixture.nativeElement.querySelector('#consent-heading').textContent.trim()
+    fixture.autoDetectChanges()
+    await fixture.whenStable()
+    expect(line()).toBe(COUNT_WORDS.visits)
+
+    TestBed.inject(MockStore).setState({
+      app: { translatedContent: {
+        [COUNT_WORDS.visits]: { Translated: 'Elk bezoek wordt zonder cookies geteld.' },
+        [COUNT_WORDS.heading]: { Translated: 'Mag Google Analytics je bezoek ook tellen?' },
+      } },
+    })
+    await fixture.whenStable()
+
+    expect(line()).toBe('Elk bezoek wordt zonder cookies geteld.')
+    expect(heading()).toBe('Mag Google Analytics je bezoek ook tellen?')
   })
 })

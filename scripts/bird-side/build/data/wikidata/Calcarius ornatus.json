@@ -1,0 +1,56 @@
+{
+ "about": "What the Wikidata item page of the bird gives for a weight and a wingspan, read by tools/wikidata_weight.py from the copy of the page named here. Wikidata’s data is CC0 1.0. A figure is shown on a page only when `shown` is true.",
+ "scientific": "Calcarius ornatus",
+ "item": "Q927367",
+ "label": "Chestnut-collared Longspur",
+ "page": {
+  "file": "www.wikidata.org/Q927367.extract.html",
+  "url": "https://www.wikidata.org/wiki/Q927367",
+  "sha256": "84c29c6f3172aa0114669cfbb8c54b7e6644847486d3c37f0f4544a56536297a",
+  "bytes": 4115,
+  "fetched": "2026-12-04T21:05:54Z",
+  "fetched_by": "an earlier part of this work (read here from the fetch tool’s cache)",
+  "log_line": 4560,
+  "extract_of": {
+   "sha256": "b41fbc2f5f61b1327e4f928071352ff92713abd9efb0a70e029db1a7e791d00f",
+   "bytes": 475400,
+   "groups": [
+    "P2067",
+    "P2050"
+   ],
+   "made_by": "tools/wikidata_weight.py extract; the whole page is not kept here"
+  }
+ },
+ "mass": [
+  {
+   "statement": "Q927367$61bb37a5-0dab-400e-b17f-2fe9d512a124",
+   "value": "2.03 gram",
+   "unit": "gram",
+   "figure": "2.03",
+   "qid": "",
+   "qualifiers": [
+    {
+     "property": "object of statement has role",
+     "pid": "P3831",
+     "value": "birth weight",
+     "qid": "Q4128476"
+    }
+   ],
+   "references": [
+    [
+     {
+      "property": "stated in",
+      "pid": "P248",
+      "value": "AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING",
+      "qid": "Q56946309"
+     }
+    ]
+   ],
+   "references_the_page_counts": 1,
+   "shown": false,
+   "not_shown_because": "marked “birth weight”: not the weight of a grown bird"
+  }
+ ],
+ "wingspan": [],
+ "papers": {}
+}

@@ -1,0 +1,169 @@
+@use 'daily';
+
+:host {
+    display: block;
+}
+
+// On a phone: the picture at the left, the name over the seven tiles. From 900px the row is one
+// line, and the tiles of every row stand in the same columns under the labels of the board.
+.row {
+    @include daily.panel;
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    grid-template-areas: 'thumb who' 'thumb tiles';
+    gap: 4px 8px;
+    padding: 8px;
+
+    &:focus-visible {
+        outline: 3px solid #0b57d0;
+        outline-offset: 2px;
+    }
+}
+
+// The row's one button, which opens the bird's card. Its box is the picture's column and the row's
+// padding around it, so it is as tall as the row and, on a phone, 52px wide; the picture stands in
+// it where it stood before there was a button, and nothing else in the row has moved.
+.open {
+    grid-area: thumb;
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    margin: -8px -4px -8px -8px;
+    padding: 8px 4px 8px 8px;
+    border: 0;
+    border-radius: 10px 0 0 10px;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+
+    // Inside the box: around it, the ring would be the row's own, which is for the row's sentence.
+    &:focus-visible {
+        outline: 3px solid #0b57d0;
+        outline-offset: -3px;
+    }
+}
+
+// Under the pointer, the button's ground darkens and the line under the name grows heavier,
+// whichever of the two the pointer is on. Nothing changes its size.
+.open:hover, .row:has(.name:hover) .open {
+    background-color: rgba(0, 0, 0, 0.07);
+}
+
+.thumb {
+    flex: none;
+    display: block;
+    width: 40px;
+    height: auto;
+    border-radius: 3px;
+
+    // A picture that did not arrive keeps its room and shows nothing, not the browser's broken picture.
+    &.lost {
+        visibility: hidden;
+    }
+}
+
+.who {
+    grid-area: who;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 8px;
+    min-width: 0;
+}
+
+.label {
+    font-family: Jost, sans-serif;
+    font-size: 12px;
+    line-height: 16px;
+    color: daily.$quiet;
+}
+
+// The name is the label of the row's button. The thin line under it is the sign that it can be
+// pressed, for a finger too, which has no pointer to hold over it.
+.name {
+    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-size: 22px;
+    line-height: 22px;
+    color: daily.$ink;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+    text-decoration-color: rgba(31, 31, 31, 0.45);
+}
+
+.name:hover, .row:has(.open:hover) .name, .row:has(.open:focus-visible) .name {
+    text-decoration-thickness: 2px;
+    text-decoration-color: currentColor;
+}
+
+.note {
+    flex-basis: 100%;
+    font-family: Jost, sans-serif;
+    font-size: 13px;
+    line-height: 18px;
+    font-weight: 500;
+    color: #8a3b00;
+}
+
+.tiles {
+    grid-area: tiles;
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 4px;
+}
+
+@media (min-width: 900px) {
+    .row {
+        grid-template-columns: 52px minmax(0, 1fr) var(--tiles-width);
+        grid-template-areas: 'thumb who tiles';
+        align-items: center;
+        gap: 12px;
+        padding: 8px 12px;
+        --tile-height: 72px;
+        --tile-icon: 22px;
+        --tile-text: 19px;
+        --tile-word: 13px;
+        --tile-mark: 22px;
+    }
+
+    .open {
+        margin: -8px -6px -8px -12px;
+        padding: 8px 6px 8px 12px;
+    }
+
+    .thumb {
+        width: 52px;
+    }
+
+    .who {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .name {
+        font-size: 26px;
+        line-height: 26px;
+    }
+
+    .tiles {
+        gap: 6px;
+    }
+}
+
+// A new row's tiles turn over one after another. Nothing moves for a visitor who asked for that.
+@media (prefers-reduced-motion: no-preference) {
+    .fresh app-daily-tile {
+        animation: turn 0.4s ease-out backwards;
+        animation-delay: calc(var(--i) * 80ms);
+    }
+
+    @keyframes turn {
+        from {
+            transform: rotateX(90deg);
+            opacity: 0;
+        }
+    }
+}

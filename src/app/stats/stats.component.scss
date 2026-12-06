@@ -28,7 +28,9 @@
     font-family: Pangolin, sans-serif;
     text-transform: uppercase;
     font-size: 28px;
-    color: #666666;
+    // Not the #666666 of the other counts on the page: from 600px these stand in the panel's header,
+    // which turns #dbdcd8 while the keyboard is on it, and the small ones were 4.17 to 1 there.
+    color: #606060;
     display: flex;
     align-items: center;
     margin-right: 16px;
@@ -71,9 +73,15 @@
     justify-content: center;
 }
 
+// Switched off, or left out because the birds are (`ignore`): the picture is drawn at half strength,
+// and with it the stroke through an excluded habitat. The number keeps its colour. At half strength
+// with the picture it was 2 to 1 on the panel, and it is a number a player reads: text needs 4.5 to 1.
 .inactive,
 .ignore {
-    opacity: 0.5;
+    picture,
+    &::before {
+        opacity: 0.5;
+    }
 }
 
 .exclude {

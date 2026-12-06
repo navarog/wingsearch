@@ -1,0 +1,86 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "bird-side/1",
+ "title": "The bird side of a page: one bird's quotations, numbers, headings and how the page uses them",
+ "type": "object",
+ "required": ["schema", "scientific", "headings", "items", "page", "uses"],
+ "properties": {
+  "schema": {"const": "bird-side/1"},
+  "shared": {"type": "boolean", "description": "true for _shared.json: what the file shows once for all birds"},
+  "scientific": {"type": "string"},
+  "common": {"type": "string"},
+  "card": {"type": "object", "description": "the card's values, copied from the site's data, with where they were read (from)"},
+  "names": {"type": "array", "items": {"type": "object", "required": ["name", "kind", "from"],
+            "properties": {"name": {"type": "string"}, "kind": {"type": "string"}, "from": {"type": "string", "description": "where the older or printed name comes from; no name is made up"}}}},
+  "headings": {"type": "array", "items": {"$ref": "#/$defs/heading"}},
+  "items": {"type": "array", "items": {"$ref": "#/$defs/item"}},
+  "page": {"type": "object", "description": "which items the page shows where: plate, opening, compare, eats, built, lives, name"},
+  "uses": {"type": "array", "items": {"type": "string"}},
+  "left_out": {"type": "array", "items": {"type": "object", "required": ["part", "why"]}},
+  "dropped": {"type": "array", "items": {"type": "object", "required": ["volume", "leaf", "page", "why", "passages"],
+              "properties": {"passages": {"type": "integer", "description": "how many of the proposed passages (counts.py checks the number)"},
+                             "stretches": {"type": "integer", "description": "how many stretches of the page are left out"}}}}
+ },
+ "$defs": {
+  "part": {
+   "type": "object",
+   "required": ["leaf", "page", "text_layer", "text", "differences"],
+   "properties": {
+    "leaf": {"type": "integer", "description": "the leaf of the scan (its number in the scan's text file)"},
+    "page": {"type": "string", "description": "the printed page number of that leaf"},
+    "text_layer": {"type": "string", "description": "the words exactly as the scan's text layer has them (after the three normalisations of proof.py)"},
+    "text": {"type": "string", "description": "the words as the page shows them: text_layer with the differences applied"},
+    "differences": {"type": "array", "items": {"type": "object", "required": ["text_layer", "scan"],
+                    "properties": {"text_layer": {"type": "string"}, "scan": {"type": "string", "description": "what the picture of the page has there"}}}},
+    "joins": {"type": "string", "enum": ["continues", "continues; the word is divided between the pages",
+              "runs on; the text layer has other lines between", "runs on in the middle of a word; the text layer has other lines between",
+              "runs on; the text layer has the lines out of order"]}
+   }
+  },
+  "checks": {
+   "type": "object",
+   "required": ["words_script", "words_scan", "words_second_reading"],
+   "properties": {
+    "words_script": {"type": "string", "description": "'proved', or 'refused: …' (what proof.py found)"},
+    "words_scan": {"type": "string", "description": "the first reading against the picture of the page"},
+    "words_second_reading": {"type": "string"},
+    "second_reading_found": {"type": "array"}
+   }
+  },
+  "heading": {
+   "type": "object",
+   "required": ["id", "volume", "leaf", "page", "lines", "parts", "level", "speaks_of", "scan", "checks"],
+   "properties": {
+    "id": {"type": "string"}, "volume": {"type": "string", "description": "a key of tools/books.json"},
+    "leaf": {"type": "integer"}, "page": {"type": "string"}, "page_from": {"const": "read on the picture"},
+    "lines": {"type": "array"}, "parts": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/part"}},
+    "level": {"type": "string", "description": "species, form, genus, running head, plate …"},
+    "speaks_of": {"type": "string", "description": "which species or form the heading names, by the book's name"},
+    "of": {"type": "string", "description": "a short label, required when the heading is of a form or of the genus (\"of the form bairdi\"); every quotation and number under the heading carries it"},
+    "scan": {"type": "string"}, "checks": {"$ref": "#/$defs/checks"}
+   }
+  },
+  "item": {
+   "type": "object",
+   "required": ["id", "kind", "volume", "leaf", "page", "lines", "heading", "parts", "scan", "scans", "checks"],
+   "properties": {
+    "id": {"type": "string"}, "kind": {"enum": ["quotation", "number"]},
+    "volume": {"type": "string"}, "leaf": {"type": "integer"}, "page": {"type": "string"}, "page_from": {"const": "read on the picture"},
+    "lines": {"type": "array"}, "heading": {"type": "string", "description": "the id of the heading the words stand under"},
+    "heading_note": {"type": "string"}, "by": {"type": "string", "description": "whose words they are, when the book transcribes another writer"},
+    "of": {"type": "string", "description": "which form, or the genus, the words are of, when not the whole species: printed at the quotation"},
+    "role": {"type": "string"},
+    "cut": {"type": "object", "required": ["start", "end"], "description": "whether the quotation begins and ends inside a sentence of the book; the page marks it with …",
+            "properties": {"start": {"type": "boolean"}, "end": {"type": "boolean"}}},
+    "cut_from": {"const": "read on the picture", "description": "the cut is read on the page picture (a caption; or the text layer garbles the sentence end beside the words), not the script's finding"},
+    "parts": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/part"}},
+    "scan": {"type": "string"}, "scans": {"type": "array", "items": {"type": "string"}},
+    "label": {"type": "string"}, "value": {"type": "string", "description": "the book's own figure"},
+    "unit": {"type": "string", "description": "the book's own unit"}, "qualifier": {"type": "string", "description": "a word of the book that limits the figure: about, over, or more"},
+    "qualifier_place": {"enum": ["before", "after"], "description": "where the qualifier stands in the book: before the figure (the default) or after the figure and its unit"},
+    "conversion": {"type": "object", "required": ["unit", "factor", "decimals", "value", "how"]},
+    "checks": {"$ref": "#/$defs/checks"}
+   }
+  }
+ }
+}

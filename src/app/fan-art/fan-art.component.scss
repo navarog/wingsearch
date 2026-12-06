@@ -1,0 +1,154 @@
+// The "Fan art" part of a bird's page: a row of pictures, each with its credit under it, or the
+// sentence that the bird has none, and the way to send a picture. It is set as the page's other
+// parts are: the colours and the faces are the page's (bird-card-detail.component.scss).
+$ink: #4a4139;
+$soft: #73675d;
+$line: #c7c1b3;
+$link: #33627a;
+// The widest a block of running text gets on the page.
+$measure: 540px;
+// The widest a picture is drawn. The files are 671 and 680 pixels wide, three times this.
+$picture: 220px;
+
+// A part of the page's sheet like the rulings above it, and as far from them.
+:host {
+    display: block;
+    padding-top: 38px;
+}
+
+.art {
+    font-family: Jost, sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 1.58;
+    letter-spacing: normal;
+    color: $ink;
+}
+
+// The page's own heading of a part.
+h2 {
+    margin: 0 0 4px;
+    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-size: 27px;
+    font-weight: normal;
+    line-height: 1.15;
+    letter-spacing: 0.02em;
+    color: #666666;
+}
+
+a {
+    color: $link;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+        text-decoration: underline;
+    }
+
+    // The mark of a link that leaves the site, sized by the letters beside it.
+    mat-icon {
+        width: 0.75em;
+        height: 0.75em;
+        margin-left: 0.25em;
+        vertical-align: baseline;
+    }
+}
+
+// ---- the pictures ----
+
+// One beside the other, and on the next line where the row is full. A picture is never wider than
+// the row, so on the narrowest phone it is as wide as the page's column.
+.pictures {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 24px;
+    margin: 8px 0 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+        width: min(100%, #{$picture});
+    }
+}
+
+.piece {
+    margin: 0;
+}
+
+// The picture's place. The template gives it the shape of the picture's file, so it is as tall
+// before the picture arrives as after. Drawn as the page's plate is: white paper, a fine line.
+.frame {
+    border: 1px solid $line;
+    border-radius: 4px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(40, 30, 20, 0.18);
+    overflow: hidden;
+
+    img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
+
+// The credit: who made the picture, and for a player's picture its licence.
+figcaption {
+    display: flex;
+    flex-direction: column;
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.45;
+    color: $soft;
+
+    // A name is its sender's text, up to 80 characters of anything: it breaks where it has to.
+    .by {
+        color: $ink;
+        overflow-wrap: anywhere;
+    }
+}
+
+// ---- nothing yet, and the way to send a picture ----
+
+.none {
+    max-width: $measure;
+    margin: 0;
+}
+
+.submit {
+    margin: 6px 0 0;
+    font-weight: 400;
+
+    // Tall enough for a finger.
+    a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+}
+
+.submit-note {
+    max-width: $measure;
+    margin: 0;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.45;
+    color: $soft;
+}
+
+// ---- a phone ----
+
+@media (max-width: 760px) {
+    :host {
+        padding-top: 24px;
+    }
+
+    .art {
+        font-size: 16px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}

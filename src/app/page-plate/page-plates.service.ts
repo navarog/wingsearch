@@ -1,116 +1,99 @@
 import { HttpClient } from '@angular/common/http'
-import { Injectable, InjectionToken, inject } from '@angular/core'
-import { Observable, of } from 'rxjs'
-import { catchError, map, shareReplay } from 'rxjs/operators'
-import ExtraAssets from '../../assets/data/extra-assets.json'
+import { Injectable, inject } from '@angular/core'
+import { Store } from '@ngrx/store'
+import { Observable, combineLatest, of } from 'rxjs'
+import { catchError, distinctUntilChanged, map, shareReplay, startWith, switchMap } from 'rxjs/operators'
+import { PLATE_PACK, PlateCredit, PlatesService } from '../plates/plates.service'
+import { AppState } from '../store/app.interfaces'
+import { pageShowsPlate } from '../store/asset-packs'
+import { PlateBox, heightAt } from './plate-frame'
 
-/** Why a plate is in the public domain. */
-export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication'
-
-/** One plate's entry in the credits file, keyed there by card id. */
-export interface PlateCredit {
-  artist: string
-  /** The book or series the plate comes from, where it is known */
-  work?: string
-  /** A year, a span of years, or what is known instead: `c. 1800`, `before 1851` */
-  year: string
-  /** What the source is called: "Wikimedia Commons", or a library */
-  source: string
-  /** The scan's own page at that source: the page the picture was cut from */
-  page: string
-  ground: PlateGround
-  /** For the `artist` ground: the artist who died last, and when */
-  last?: string
-  died?: number
-  /** Scientific names of other species drawn on the same plate */
-  also?: string[]
-}
-
-/** A card's plate: the picture and who made it. The page never shows the one without the other. */
+/**
+ * A card's plate: the picture and who made it. The page never shows the one without the other, so
+ * while the file of credits is on its way (`credit` is `null`) it holds the plate's place and asks
+ * for no picture.
+ */
 export interface Plate {
   picture: string
-  credit: PlateCredit
+  credit: PlateCredit | null
+  /**
+   * The frame the page draws the picture in, where the pack says where its birds are. A pack that
+   * does not (the specs' stand-ins) has none, and its pictures are drawn whole.
+   */
+  frame?: PlateFrame
 }
-
-/** Where the plates are: which cards have one, each picture's address, and the file of credits. */
-export interface PlatePack {
-  /** The cards that have a plate, by id. In the bundle, so asking costs no request. */
-  cards: Record<string, unknown>
-  picture: (id: number) => string
-  /** `{ plates: { "<id>": PlateCredit } }` */
-  credits: string
-}
-
-/** The pack's name in `extra-assets.json`, and in the folder of its pictures. */
-const PACK = 'plates'
 
 /**
- * The plates the site has. The index is the `plates` entry of `extra-assets.json`, the pictures are
- * `assets/cards/birds-plates/<id>.webp` and the credits `assets/data/plates.json`. A build without
- * that entry has no plate for any card and never asks for the other two.
+ * The frame of a plate on the page (plate-frame.ts): its height, which is known from the start
+ * and never changes, so that nothing on the page moves, and the box of the bird in the picture,
+ * which arrives with the credit (`null` until then; no picture is drawn before it either).
  */
-export const PLATE_PACK = new InjectionToken<PlatePack>('the plates the site has', {
-  providedIn: 'root',
-  factory: () => ({
-    cards: (ExtraAssets as Record<string, Record<string, unknown>>)[PACK] ?? {},
-    picture: id => `assets/cards/birds-${PACK}/${id}.webp`,
-    credits: 'assets/data/plates.json',
-  }),
-})
-
-/** "John Gould · The Birds of Europe · 1837": names, titles and years, so the same in every language. */
-export const creditLine = (credit: PlateCredit): string =>
-  [credit.artist, credit.work, credit.year].filter(Boolean).join(' · ')
-
-/**
- * The grounds in words. Like `Source` and `Also on the plate`, these are rows of the `Other`
- * translation sheet that come with the plates themselves: the site has no plate without them.
- */
-export const GROUND_TEXT: Record<PlateGround, string> = {
-  artist: 'Public domain: the artist died more than 100 years ago',
-  'before-1870': 'Public domain: made before 1870, and the source states that its artist died more than 100 years ago',
-  'us-before-1929': 'Public domain: published in the United States before 1929',
-  'old-publication': 'Public domain: published more than 140 years ago, and the source states that its author ' +
-    'died more than 70 years ago',
+export interface PlateFrame {
+  /** In eightieths of the frame's width. */
+  height: number
+  box: PlateBox | null
 }
 
-/** "(Edward Lear, 1888)" after the `artist` ground, nothing after the others. */
-export const groundDetail = (credit: PlateCredit): string =>
-  credit.ground === 'artist' && credit.last ? ` (${credit.last}, ${credit.died})` : ''
+type PlateBoxes = Record<string, PlateBox>
 
 /**
- * Whether there is a plate for a card, and what its credit is: the one question the card's page asks.
- * The plate belongs to the page, not to the card's art, so the answer does not depend on which
- * pictures the visitor has chosen for the cards.
+ * Whether a card's page shows a plate, and what its credit is: the one question the page asks.
+ * The answer is `null` for a card the pack has no plate for and for a visitor who has not chosen
+ * the plates (`pageShowsPlate`), at once and with no request. Otherwise it is the plate, first
+ * without its credit and then, once the credits are here, with it, or `null` if the file has no
+ * credit for the card or cannot be fetched. Where the pack frames its birds the same holds for
+ * the file of boxes: it is asked for with the credits, and a plate without its box is no plate.
  */
 @Injectable({ providedIn: 'root' })
 export class PagePlates {
+  private store = inject<Store<{ app: AppState }>>(Store)
   private http = inject(HttpClient)
+  private credits = inject(PlatesService)
   private pack = inject(PLATE_PACK)
 
-  private file: Observable<Record<string, PlateCredit>> | null = null
+  private file: Observable<PlateBoxes> | null = null
 
-  /** The credits, fetched the first time a card with a plate is opened and kept for the session. */
-  private credits(): Observable<Record<string, PlateCredit>> {
-    if (!this.file)
-      this.file = this.http.get<{ plates: Record<string, PlateCredit> }>(this.pack.credits).pipe(
-        map(file => file?.plates ?? {}),
-        // Without the credits there is no plate. Forgetting the failure lets the next card ask again.
-        catchError(() => {
-          this.file = null
-          return of({})
-        }),
-        shareReplay(1),
-      )
-    return this.file
-  }
-
-  /** The card's plate with its credit, or `null`: at once for a card without one, and with no request. */
   plateOf(id: number): Observable<Plate | null> {
     if (!this.pack.cards[id])
       return of(null)
-    return this.credits().pipe(
-      map(credits => credits[id] ? { picture: this.pack.picture(id), credit: credits[id] } : null),
+    const picture = this.pack.picture(id)
+    const height = this.frameHeight(id)
+    const framed = (box: PlateBox | null) => height === null ? {} : { frame: { height, box } }
+    return this.store.select(({ app }) => pageShowsPlate(app.assetPack)).pipe(
+      distinctUntilChanged(),
+      switchMap(shown => shown
+        ? combineLatest([this.credits.credits(), height === null ? of(null) : this.boxes()]).pipe(
+          map(([credits, boxes]): Plate | null =>
+            credits[id] && (!boxes || boxes[id]) ? { picture, credit: credits[id], ...framed(boxes?.[id]) } : null),
+          startWith<Plate | null>({ picture, credit: null, ...framed(null) }),
+        )
+        : of(null)),
+    )
+  }
+
+  /**
+   * The height of a card's frame, from the pack's text of heights, which is in the bundle: the
+   * page asks before any file is here. `null` for a pack that has no such text, or whose text is
+   * not one character for each of its cards: a text that is out of step with the cards would
+   * give every card after the gap another card's frame.
+   */
+  private frameHeight(id: number): number | null {
+    const { frames, boxes, cards } = this.pack
+    // The keys of an object that are whole numbers come in the order of the numbers.
+    const ids = Object.keys(cards)
+    return frames && boxes && frames.length === ids.length ? heightAt(frames, ids.indexOf(String(id))) : null
+  }
+
+  /** Every box, by card id. Like the credits: fetched when the first plate is shown and kept for the session. */
+  private boxes(): Observable<PlateBoxes> {
+    return this.file ??= this.http.get<{ boxes: PlateBoxes }>(this.pack.boxes).pipe(
+      map(file => file?.boxes ?? {}),
+      // Forgetting the failure lets the next card ask again.
+      catchError(() => {
+        this.file = null
+        return of({} as PlateBoxes)
+      }),
+      shareReplay(1),
     )
   }
 }

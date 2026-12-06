@@ -1,0 +1,165 @@
+// The frame of the part about the bird on the site.
+//
+// How the part is set is not here: its style sheet is `assets/bird-side/part.css`, made with the pages
+// by `scripts/bird-side/take-in.py` and never changed by hand. Here is only what the site has to say
+// of the element that holds the part, because the handed-over page says it of a document of its own.
+// Each rule outweighs the part's sheet, whichever of the two the browser was given first.
+
+// Eight signs that no font of the site holds: the books' marks for female and male, an arrow and a
+// square, a fraction, and three Greek letters with a breathing and an accent. The pages bring a small
+// font for them, made from open fonts (`src/assets/fonts/README.md`). A range each, so that a page
+// without the signs asks for none of the three files.
+@font-face {
+    font-family: 'Bird Side Signs';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../../assets/fonts/bird-side-signs-a.otf') format('opentype');
+    unicode-range: U+2192, U+25A0, U+2640, U+2642;
+}
+
+@font-face {
+    font-family: 'Bird Side Signs';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../../assets/fonts/bird-side-signs-b.otf') format('opentype');
+    unicode-range: U+2153;
+}
+
+@font-face {
+    font-family: 'Bird Side Signs';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../../assets/fonts/bird-side-signs-c.otf') format('opentype');
+    unicode-range: U+1F15, U+1F34, U+1F44;
+}
+
+// The no-break space that ties a small "i" to a number set in the headings' face. The site declares that
+// face for a range without the space, so that the space went to a font of the device, of another width
+// on every device; a handed-over page has the face whole. It is the same file under a name of its own,
+// for that one character: the site's face is left as it is for every other page.
+@font-face {
+    font-family: 'Bird Side Head Space';
+    font-style: normal;
+    font-display: swap;
+    src: url('../../assets/fonts/CardenioModern-Bold.otf') format('opentype');
+    unicode-range: U+00A0;
+}
+
+:host:not(.no-frame):not(.no-sheet) {
+    display: block;
+    // A handed-over page lies on a ground of its own colour. Here the page's sheet is the paper.
+    background: none;
+    // The faces by the names the site's style sheet gives them. The signs come before Open Sans, which
+    // holds two of the eight in another shape: on a handed-over page the small font draws all eight.
+    // The headings' face is the part's own list with the space behind it, and without the site's second
+    // face for headings: nothing of the part is set in that one, and the space cost a visitor its file.
+    --head: CardenioModernBold, 'Bird Side Head Space', sans-serif;
+    --text: Jost, 'Bird Side Signs', 'Open Sans', sans-serif;
+    // A handed-over page's sheet is 1152px at its widest, and the part 1064px. The site's sheet is
+    // wider than that where a plate has a column of its own.
+    max-width: 1064px;
+}
+
+// A browser that does not know the boxes behind a small "i" (Firefox before 125) would print every
+// box, one after the other, under the sources. There the boxes and their buttons are left out; every
+// source is still named in the list at the end of the part.
+@supports not selector(:popover-open) {
+    :host ::ng-deep [popover],
+    :host ::ng-deep .tie {
+        display: none;
+    }
+}
+
+// A picture whose file has not been asked for yet shows its description in the picture's place. It is
+// there for a screen reader; a reader who scrolls fast would see it flash before the picture.
+:host ::ng-deep img[data-figure]:not([src]) {
+    color: transparent;
+}
+
+// The part on paper.
+@media print {
+    // The page around it. A card's page is a dialog the size of the window with its own scroller, so
+    // a printer is given its first screen and nothing else; that is how every other card's page
+    // prints. The part is at the end of the page and is there to be read, so where a page has it the
+    // dialog, its scroller and the pinned list behind them are let go on paper, and the page runs
+    // over as many sheets as it needs. These rules are about elements outside the component, so they
+    // are global (`::ng-deep`), and they are here and not in the site's stylesheet so that they exist
+    // only once a part has been drawn: the site's stylesheet, and the part of it that is written
+    // into every page, stay as they were. `!important` because Material and the CDK write several of
+    // these inline or in stylesheets that come later.
+    ::ng-deep html:has(app-bird-side) {
+        position: static !important;
+        height: auto !important;
+        overflow: visible !important;
+
+        body {
+            width: auto !important;
+            height: auto !important;
+        }
+
+        // The list behind the page, and the bar that leads back to it.
+        .flycatcher,
+        .cdk-overlay-backdrop,
+        .card-page .page-bar {
+            display: none !important;
+        }
+
+        .cdk-overlay-container,
+        .cdk-global-overlay-wrapper,
+        .cdk-overlay-pane,
+        .mat-mdc-dialog-container,
+        .mat-mdc-dialog-inner-container,
+        .mat-mdc-dialog-surface,
+        .mat-mdc-dialog-component-host,
+        .card-page {
+            position: static !important;
+            display: block !important;
+            width: auto !important;
+            height: auto !important;
+            max-height: none !important;
+            overflow: visible !important;
+        }
+
+        // The wrapper is in the browser's top layer, where an element is placed against the window
+        // whatever its `position`: from the top of the first sheet, as wide as the sheet.
+        .cdk-global-overlay-wrapper {
+            position: absolute !important;
+            inset: 0 auto auto 0 !important;
+            width: 100% !important;
+            margin: 0 !important;
+        }
+
+        .card-page .sheet {
+            margin: 0 auto;
+            box-shadow: none;
+
+            // A heading is not left alone at the foot of a sheet.
+            h2 {
+                break-after: avoid;
+            }
+        }
+    }
+
+    // A sheet's end never falls inside a picture with its lines, a statement with what follows it or
+    // a line of a list.
+    :host ::ng-deep figure,
+    :host ::ng-deep li,
+    :host ::ng-deep p {
+        break-inside: avoid;
+    }
+
+    // A browser leaves backgrounds out on paper; the bars, the keys of the map and the sea are backgrounds.
+    :host ::ng-deep * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    // The small "i" opens a box, which paper cannot; nor can paper follow the row of part names.
+    :host ::ng-deep .tie,
+    :host ::ng-deep .sx-jump {
+        display: none !important;
+    }
+}

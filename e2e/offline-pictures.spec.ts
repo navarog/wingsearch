@@ -1,4 +1,6 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
+import { DAILY_TITLE } from '../src/app/daily/daily-route'
+import { ZONE, answerOf, guess, openDaily, reveal, rows, wrongGuesses } from './daily'
 import { test, expect, tiles, openFilters, SiteGuard } from './fixtures'
 
 // A visitor who comes back without a connection. With offline-fonts.spec.ts these are the specs
@@ -169,6 +171,9 @@ test(WHOLE, async ({ page, context, guard, baseURL }) => {
   // The links to eBird and Wikipedia under an opened card: their list is fetched when a card is
   // first opened, and they lead to other sites. Without a connection the row is not drawn.
   guard.mayFail.push(/\/assets\/data\/species\/en\.json$/)
+  // The file of the pictures players sent is fetched when a bird's page is first opened, too.
+  // Without it the page's "Fan art" part has no player's picture and does not say that there is none.
+  guard.mayFail.push(/\/assets\/data\/community-art\.json$/)
   // The birds of the cards the list makes ready below the screen, which no visit has shown.
   guard.mayFail.push(notShown(birds))
   // The birds of the first screen are there as well: the worker has them from the visit.
@@ -212,6 +217,8 @@ test(BY_ITSELF, async ({ page, context, guard, baseURL }) => {
   // Nobody has seen a card yet, so no bird's own picture is kept. A card is then drawn without
   // its bird, and without a broken picture in its place: the bird is a background of the card.
   guard.mayFail.push(/\/assets\/cards\/birds\/\d+\.webp$/, /\/assets\/data\/species\/en\.json$/)
+  // Nor has anybody opened a bird's page, which is what fetches the file of the players' pictures.
+  guard.mayFail.push(/\/assets\/data\/community-art\.json$/)
   const birds: string[] = []
   context.on('requestfailed', request => {
     if (/\/assets\/cards\/birds\/\d+\.webp$/.test(request.url())) birds.push(request.url())
@@ -220,4 +227,63 @@ test(BY_ITSELF, async ({ page, context, guard, baseURL }) => {
   await expectWholeFirstScreen(page, lost)
   expect(birds.length, 'bird pictures that could not be loaded').toBeGreaterThanOrEqual(12)
   expect(guard.blockedAnalytics).toEqual([])
+})
+
+// Birdle, the daily puzzle, is a page of its own and its code is not in the first load: the worker
+// fetches it by itself, like the other scripts. So a visitor who has the worker and has never
+// opened the puzzle can open it and play it without a connection. The birds' own pictures are
+// only the ones this browser has been shown; beside a guess and in the reveal a picture may be
+// missing, and then nothing is drawn in its place, as on a card of the list.
+test.describe('the daily puzzle', () => {
+  test.use(ZONE)
+
+  const PLAYED = 'opens and is played without a connection, with nothing broken where a bird\'s picture is missing'
+  test(PLAYED, async ({ page, context, guard, baseURL }) => {
+    test.setTimeout(150_000)
+    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+    const upFront = await fetchedUpFront(page, baseURL)
+    // The worker with what it fetched by itself and nothing else: no page of the app was opened.
+    await page.goto('robots.txt')
+    await page.evaluate(() => navigator.serviceWorker.register('ngsw-worker.js'))
+    await expect.poll(() => keptFiles(page, baseURL), { timeout: 90_000 }).toEqual(upFront)
+
+    await goOffline(page, context, guard)
+    const lost = lostRequests(context, guard, baseURL)
+    guard.mayFail.push(/\/assets\/cards\/birds\/\d+\.webp$/)
+    const response = await openDaily(page)
+    expect(response.status(), 'the answer to /birdle without a connection').toBe(200)
+    expect(response.fromServiceWorker(), 'answered by the service worker').toBe(true)
+    // The worker answers with the list's page, whose title is the list's; the app puts the puzzle's there.
+    await expect(page).toHaveTitle(DAILY_TITLE)
+
+    await guess(page, wrongGuesses(1)[0])
+    await guess(page, answerOf()['Common name'])
+    await expect(reveal(page).locator('.result')).toHaveText('Solved in 2!')
+    await expect(rows(page)).toHaveCount(2)
+
+    // The two birds' pictures are not kept: nobody has been shown them here. Each is asked for and
+    // does not arrive. Beside a guess it is not drawn. The reveal's card is the list's own and
+    // paints its bird as a background, so nothing stands in the bird's place there, and the card
+    // has every symbol: those the worker fetched by itself.
+    const pictures = page.locator('app-daily-row img.thumb')
+    await expect(pictures).toHaveCount(2)
+    await expect.poll(() => pictures.evaluateAll((all: HTMLImageElement[]) => all.every(picture => picture.complete))).toBe(true)
+    const drawn = await pictures.evaluateAll((all: HTMLImageElement[]) =>
+      all.map(picture => `${picture.naturalWidth > 0 ? 'arrived' : 'missing'}, ${getComputedStyle(picture).visibility}`))
+    expect(drawn, 'the pictures of the two guesses').toEqual(Array(2).fill('missing, hidden'))
+    const card = reveal(page).locator('.card')
+    await expect(card.locator('app-bird-card .title')).toHaveText(answerOf()['Common name'])
+    const symbols = card.locator('app-bird-card img')
+    await expect.poll(() => symbols.evaluateAll((all: HTMLImageElement[]) => all.every(picture => picture.complete))).toBe(true)
+    const broken = await symbols.evaluateAll((all: HTMLImageElement[]) =>
+      all.filter(picture => !picture.naturalWidth).map(picture => picture.getAttribute('src')))
+    expect(await symbols.count(), 'symbols on the reveal\'s card').toBeGreaterThan(3)
+    expect(broken, 'symbols of the reveal\'s card that did not arrive').toEqual([])
+    // The reveal arrives with a movement; its card is measured once that has ended.
+    await expect.poll(() => page.evaluate(() => document.getAnimations().length), { message: 'movements still running' }).toBe(0)
+    const box = await card.boundingBox()
+    expect(box.height / box.width, 'the shape of the card without its bird').toBeCloseTo(43 / 28, 2)
+    expect(lost, 'requests that failed without a connection').toEqual([])
+    expect(guard.blockedAnalytics).toEqual([])
+  })
 })

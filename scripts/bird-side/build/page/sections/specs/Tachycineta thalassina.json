@@ -1,0 +1,818 @@
+{
+ "bird": "Tachycineta thalassina",
+ "slug": "violet-green-swallow",
+ "name": "Violet-Green Swallow",
+ "sources": {
+  "wikipedia": "Violet-green_swallow",
+  "wikidata": "Q1059968"
+ },
+ "why": [
+  "The lead is the name: Wikipedia says the bird is called after the colours of its back and rump, and tells it from the tree swallow by white patches; the 1903 book has the same colours in its own words. There is no picture in the book, so the words must carry the look.",
+  "Wikipedia gives few figures (a length, a clutch, the weeks in the nest) and many things seen once by a watcher; three of these are the fun facts, each with its year where the article gives one."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A swallow in violet and green",
+   "tiles": [
+    {
+     "line": {
+      "id": "name1",
+      "say": "Its name comes from the shimmering colours of its rump and back.",
+      "on": [
+       "wp:Colours/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "name1b",
+      "say": "It is best told by glossy green on its back and crown, and by hints of purple on its upper tail, rump and nape.",
+      "on": [
+       "wp:Colours/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "patch1",
+      "say": "It looks very much like the tree swallow. White patches on each side of its rump, which seem to part the green back from the purple tail, tell it apart.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "book1",
+      "say": "A 1903 book calls it “a lovely species”: the grown male pure silky white below, and rich velvety-green above, mixed with a little violet-purple.",
+      "on": [
+       "open",
+       "look"
+      ]
+     },
+     "more": {
+      "id": "book1b",
+      "say": "The book says these rich colours have no gloss or sheen.",
+      "on": [
+       "opaque"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, on average",
+       "stat": {
+        "id": "len",
+        "fig": "12–13",
+        "unit": "cm",
+        "as": "12–13 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "number": "ext"
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "span-wd",
+         "wd": "P2050"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "other": true
+       }
+      ],
+      "note": "The length is Wikipedia’s average; the wings are a 1903 book’s measure."
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "Males and females differ more than in many other swallows: grown males are the brighter. A female’s head is bronze more than green, and her white cheeks stand out less.",
+      "on": [
+       "wp:Colours/p2/s1",
+       "wp:Colours/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Across its range it can be found in mixed, coniferous and deciduous forests, and also in canyons and near large cliffs.",
+      "on": [
+       "wp:Habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Where it breeds and where it does not are much alike, except that it usually breeds lower down.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "ants"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s3",
+        "from": "flies"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Like other swallows it is a specialist hunter of insects in the air: it catches its prey and eats it while flying.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Most other swallows feed lower in the sky; this one is known to go higher.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Stomachs that were looked into held a wide range of food: flies, beetles, ants and other insects, and spiders too.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, on average",
+       "stat": {
+        "id": "clutch",
+        "fig": "5",
+        "unit": "eggs",
+        "as": "5 eggs",
+        "on": [
+         "wp:Reproduction/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says of its genus:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "Eggs 3–6",
+         "to": "Eggs 3–6"
+        }
+       }
+      },
+      {
+       "kicker": "Weeks in the nest",
+       "stat": {
+        "id": "weeks",
+        "fig": "3",
+        "unit": "weeks",
+        "as": "approximately three weeks",
+        "q": "about",
+        "on": [
+         "wp:Reproduction/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It is a secondary cavity nester: it typically nests in natural holes, or in a nest that others have used before.",
+      "on": [
+       "wp:Nesting_sites/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Tree holes dug out by other animals, or cracks in big cliffs, hold most of its nests.",
+      "on": [
+       "wp:Nesting_sites/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Depending on the place, the birds mate in mid-May and the eggs are there by the beginning of June; they hatch after a couple of weeks of sitting.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The female lays about one egg a day.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "call1",
+      "say": "Much about its calls is still unknown. The little that is known points to two main kinds: twitter calls and chee-chee calls.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:Vocalizations/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "guard1",
+      "say": "To keep other males from his mate, a male spends more time guarding her than guarding the nest, unlike tree swallows.",
+      "on": [
+       "wp:Intraspecific_paternity-defence/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sun1",
+      "say": "It has been seen sunbathing: wings and tail set a certain way, as if in a trance, and now and then losing its balance.",
+      "on": [
+       "wp:Sunbathing/p1/s1",
+       "wp:Sunbathing/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "CAN"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Middle and Western Provinces, U. S., and adjoining portions of British America",
+       "to": "Middle and Western Provinces, U. S., and adjoining portions of British America"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range",
+       "from": "Breeds throughout its range",
+       "to": "Breeds throughout its range"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "E. to the Upper Missouri",
+       "to": "E. to the Upper Missouri"
+      },
+      "why": "a limit (“E. to”) and a river, not a land"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "N. to the Yukon",
+       "to": "N. to the Yukon"
+      },
+      "why": "a limit (“N. to”): the book says how far north it goes"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range",
+       "from": "S. in winter to Costa Rica",
+       "to": "S. in winter to Costa Rica"
+      },
+      "why": "a limit (“S. … to”): the book says how far south it goes in winter, not that it winters all through that land"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range",
+       "from": "winters extralimital",
+       "to": "winters extralimital"
+      },
+      "why": "a word, not a land: it winters outside the limits the book keeps to"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States (without Alaska and Hawaii) and Canada are filled whole. The book means the middle and western parts of the one and the adjoining parts of the other. “British America” is drawn as Canada.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s4",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": "US-AK",
+     "kind": "lives",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "Alaska"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "From a 1903 book: the United States and Canada, each filled whole, though the book names only parts of them. For sentences of Wikipedia’s: Mexico, for the winter, and Alaska.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is mostly a bird of western North America; in the east it is a rare sight.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its whole range runs from Mexico up to central Alaska, and east into Texas, the Dakotas, Montana and southwestern Alberta.",
+      "on": [
+       "wp:Distribution/p1/s2",
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It breeds over almost all of that range; its winter range is limited to Mexico.",
+      "on": [
+       "wp:Distribution/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A 1903 book has it go south in winter as far as Costa Rica.",
+      "on": [
+       "range"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It depends on large trees, so the way forests are managed affects it strongly.",
+      "on": [
+       "wp:Nesting_sites/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Besides natural hollows, it has also been seen using nest boxes that people put up.",
+      "on": [
+       "wp:Nesting_sites/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 1981 and 1982, three pairs were seen sharing nest boxes with western bluebirds. They guarded the nest, carried droppings out and fed the young bluebirds; the bluebird parents did not resist.",
+      "on": [
+       "wp:Interspecific_cooperation/p1/s2",
+       "wp:Interspecific_cooperation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It is believed the swallows gain by it: they inherit the nest box once the bluebirds have left.",
+      "on": [
+       "wp:Interspecific_cooperation/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Near Death Valley in California, in 1965, watchers found three swallows lying as if dead on a dune one morning, after a cold, windy night. They were in torpor, and in the end all three flew off, awkwardly.",
+      "on": [
+       "wp:Torpor/p1/s2",
+       "wp:Torpor/p1/s3",
+       "wp:Torpor/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book says swallows scarcely use their feet to get about: the feet are short, small and weak, and very badly formed for walking.",
+      "on": [
+       "feet"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A 1903 book explains its names: Tachycineta from a Greek word for moving rapidly, thalassina from a Greek word for sea-green.",
+      "on": [
+       "H:g",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The book calls the birds of its genus Iris Swallows, or Violet-velvet Swallows.",
+      "on": [
+       "H:g"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The genus Tachycineta holds nine species, the tree swallows of the New World; this is one of the two that breed in North America.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Seen in flight, the white patches can sometimes pass for one unbroken stripe.",
+   "on": [
+    "wp:Colours/p1/s5"
+   ],
+   "why": "the patches are told once, in the lead"
+  },
+  {
+   "say": "It is white below, as many swallows are; its white runs on into patches at the sides of […] that almost meet where the tail begins, and onto the cheeks, partly round the eye.",
+   "on": [
+    "wp:Colours/p1/s4",
+    "wp:Colours/p1/s6"
+   ],
+   "why": "the lead has the patches, the line on males and females the cheeks"
+  },
+  {
+   "say": "The rest of the wing, below the green of the back, is greyish bronze.",
+   "on": [
+    "wp:Colours/p1/s3"
+   ],
+   "why": "a mark for the birdwatcher’s hand-book"
+  },
+  {
+   "say": "The notch in its tail is slightly shallower than the tree swallow’s, but deeper than the rather flat tail of […].",
+   "on": [
+    "wp:Colours/p1/s7"
+   ],
+   "why": "needs two other swallows to be known"
+  },
+  {
+   "say": "It is slightly shorter than some others of its genus, and looks more compact in flight.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the length stands as a figure"
+  },
+  {
+   "say": "Females vary: most are plainly duller, but some come close to the males in brightness.",
+   "on": [
+    "wp:Colours/p2/s3"
+   ],
+   "why": "a fine point after the line on males and females"
+  },
+  {
+   "say": "A young bird is white below […], like other young swallows; a 1903 book has very young birds dark mouse-gray above and white below.",
+   "on": [
+    "wp:Colours/p2/s5",
+    "young"
+   ],
+   "why": "the page was to stay short; the grown bird’s colours are its mark"
+  },
+  {
+   "say": "A 1903 book has the female and young birds differ simply in less purity and intensity of the colours above.",
+   "on": [
+    "female"
+   ],
+   "why": "Wikipedia’s line on males and females says more"
+  },
+  {
+   "say": "On rare occasions it has been seen feeding along the ground, but that is an exception.",
+   "on": [
+    "wp:Diet/p1/s4"
+   ],
+   "why": "an exception to what the line on its hunting says"
+  },
+  {
+   "say": "It usually reaches its breeding area weeks before breeding starts.",
+   "on": [
+    "wp:Reproduction/p1/s1"
+   ],
+   "why": "the dates of May and June stand"
+  },
+  {
+   "say": "A pair more often breeds once in a season, but a second brood has been seen now and then.",
+   "on": [
+    "wp:Reproduction/p1/s6"
+   ],
+   "why": "the nesting part was full"
+  },
+  {
+   "say": "Pairs typically breed in nests of their own, but cliffs can hold large colonies nesting side by side.",
+   "on": [
+    "wp:Nesting_sites/p1/s6"
+   ],
+   "why": "the nesting part was full"
+  },
+  {
+   "say": "Some pairs will even take nests over from other kinds of birds.",
+   "on": [
+    "wp:Nesting_sites/p1/s2"
+   ],
+   "why": "told with the fights for nest holes, which are not shown"
+  },
+  {
+   "say": "A 1903 book lists it among the swallows that nest in holes in trees or rocks not made by the birds, fairly furnished with soft material.",
+   "on": [
+    "holes"
+   ],
+   "why": "agrees with Wikipedia’s lines on the nest"
+  },
+  {
+   "say": "The chee-chee call is heard most when one swallow meets another: while feeding, in chases in the air, or on the way to a nest. Twitter calls have been heard in flight only.",
+   "on": [
+    "wp:Chee-chee_calls/p1/s1",
+    "wp:Twitter_calls/p1/s2"
+   ],
+   "why": "the article itself says little is known of the calls"
+  },
+  {
+   "say": "In 1974 a pair tried to take over a nest hole where a pair of mountain chickadees had fledglings; after several fights in the air the chickadees won their nest back.",
+   "on": [
+    "wp:Interspecific_competition/p1/s2",
+    "wp:Interspecific_competition/p1/s3",
+    "wp:Interspecific_competition/p1/s4"
+   ],
+   "why": "one watcher’s story; the help given to bluebirds is the stranger one"
+  },
+  {
+   "say": "A shortage of good nest holes may be what leads it to fight other birds for them.",
+   "on": [
+    "wp:Interspecific_competition/p1/s7"
+   ],
+   "why": "a “may” about fights that the page does not tell"
+  },
+  {
+   "say": "A swallow was once seen laying an egg in a bluebirds’ nest box that was in use; the next day the egg lay smashed below the nest.",
+   "on": [
+    "wp:Interspecific_egg-dumping/p1/s2",
+    "wp:Interspecific_egg-dumping/p1/s4"
+   ],
+   "why": "one observation, and a sad end for a child’s page"
+  },
+  {
+   "say": "Looked at closely, the three swallows in torpor moved a little, opening their eyes for one thing, but did not struggle when handled; they seemed chilled for about 45 […] sunrise.",
+   "on": [
+    "wp:Torpor/p1/s4",
+    "wp:Torpor/p1/s6"
+   ],
+   "why": "the fun fact tells the morning in two sentences"
+  },
+  {
+   "say": "Sunbathing is short, and typically comes near the end […], after the load of parasites has grown.",
+   "on": [
+    "wp:Sunbathing/p1/s4"
+   ],
+   "why": "a detail after the line on sunbathing"
+  },
+  {
+   "say": "Breeding with tree swallows and with barn swallows has […]; young were not seen.",
+   "on": [
+    "wp:Hybridization/p1/s2"
+   ],
+   "why": "rare, the article says, and little studied"
+  },
+  {
+   "say": "The subspecies with the shorter wings breeds farther south, in western […].",
+   "on": [
+    "wp:Subspecies/p1/s3"
+   ],
+   "why": "the names part has two tiles; the map does not draw states of Mexico for it"
+  },
+  {
+   "say": "A 1903 book says of swallows that a few warm days in February and March often lure them north, only for the cold to drive them back: “One Swallow does not make a summer.”",
+   "on": [
+    "adage"
+   ],
+   "why": "said of swallows “with us”, not of this bird; a fun fact of the first layout that gave way to facts of this species"
+  },
+  {
+   "say": "A 1903 book calls swallows unsurpassed in powers of flight.",
+   "on": [
+    "flight"
+   ],
+   "why": "said of the family"
+  },
+  {
+   "say": "Wikidata gives a clutch of 4.9, from a study of clutch sizes.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "beside Wikipedia’s average of 5 it adds nothing"
+  },
+  {
+   "say": "Long pointed wings and a slim, streamlined body mark the swallows, a build that evolved for catching insects in flight; this one is no exception.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ],
+   "why": "said of all swallows; the ruler shows the wings against the body"
+  },
+  {
+   "say": "Its habitat changes with the region and with the height of the land.",
+   "on": [
+    "wp:Habitat/p1/s1"
+   ],
+   "why": "the list of habitats says it"
+  },
+  {
+   "say": "It has also been seen nesting around buildings, where more people have settled.",
+   "on": [
+    "wp:Habitat/p1/s4"
+   ],
+   "why": "the page was over its length"
+  },
+  {
+   "say": "In the weeks after hatching the parents feed the young, whose feathers slowly start to grow.",
+   "on": [
+    "wp:Reproduction/p1/s4"
+   ],
+   "why": "true of most songbirds; the weeks in the nest stand as a figure"
+  },
+  {
+   "say": "Research has shown that warming the feathers while basking can keep parasites on the body in check.",
+   "on": [
+    "wp:Sunbathing/p1/s3"
+   ],
+   "why": "said of basking in general; the page was over its length"
+  },
+  {
+   "say": "It has two subspecies, which differ in where they breed and in the length of their wings.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the page was over its length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs. Wikipedia gives it only in a table of measurements, which this page does not cite.",
+   "looked": "Wikipedia, “Violet-green swallow”, the revision of 17 October 2026: a table under the heading “Standard measurements” has a row for the mass of the male and of the female; no sentence gives a weight, and this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, pp. 353–354: none. Wikidata, item Q1059968, as it stood on 5 December 2026: no mass.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "No picture: the 1903 book has no drawing of this bird on the pages of its account (the first layout’s note says what was looked at). The page has none.",
+  "Gloss: Wikipedia calls the colours of the back and rump “iridescent” and the green “glossy”; the 1903 book says of the male “These rich colors opaque, without gloss or sheen”, and gives gloss only to the wings and tail. Both stand in the lead, each as its source’s.",
+  "The length: Wikipedia “an average body […]”; the 1903 book’s male 11.4 to 14.0 cm. Wikipedia’s stands on the face with “on average” in its name, the book’s in the box.",
+  "The wings: Wikipedia gives no wingspan. The 1903 book’s measure (29.2 to 31.8 cm) stands on the face. The first layout found it to be the grown male’s (the book’s description begins “Adult ♂:”) and the figure’s box says so (“What was measured: Extent, male”); the name over the figure and the ruler’s row said “A male’s wings” at first, and the second readers doubted it, because the passage they are given (“extent 11.50–12.50”) does not hold the mark: the name is now “Wings spread”, and the box alone says “male”. Wikidata’s 0.271 metre (from a paper on the flight of birds) stands under it and is smaller than the book’s span. Neither is corrected.",
+  "The clutch: Wikipedia “The average clutch […]”; the book, of the genus, “Eggs 3–6”; Wikidata 4.9 (not shown).",
+  "Winter: Wikipedia says “the winter range […]”; the 1903 book “S. in winter to Costa Rica”. The line gives Wikipedia’s and the small line under it the book’s.",
+  "S1: the book’s map fills the United States (main part) and Canada as “Breeds”. Wikipedia’s sentence wp:Distribution/p1/s4 names Mexico as the land of the winter range: added as “Winters”. The sentence wp:Distribution/p1/s3 has the range border the west coast […]: Alaska, which the book’s fill of the United States leaves out, is added as “Lives” (filled whole for a part, as the book’s lands are). British Columbia, Alberta, Montana, the […] lie inside the book’s fill and are not named again.",
+  "What the book says of the feet it says of all swallows (the family); the fun fact says “swallows”. The names Iris Swallows and Violet-velvet Swallows it gives to the genus.",
+  "“Secondary cavity nester” is kept as the article’s term and explained in the same line with the article’s own explanation.",
+  "Conservation: the article has one sentence on what affects the bird (forest management) and none on its numbers or its status; the status is Wikidata’s alone."
+ ]
+}

@@ -1,4 +1,5 @@
-import { Component, OnInit, inject } from '@angular/core'
+import { Component, DestroyRef, OnInit, inject } from '@angular/core'
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import {
   BirdCard, BonusCard, RulingCard, isBirdCard, isHummingbirdCard, isBonusCard, isRulingCard
@@ -9,6 +10,7 @@ import { filter } from 'rxjs/operators'
 import { MatDialog } from '@angular/material/dialog'
 import { scroll } from '../store/app.actions'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
+import { cardPageDialog, holdWidthBehind, releaseWidthBehind } from '../bird-card/card-page-dialog'
 import { TO_THE_LIST } from '../bird-card/card-page-bar/card-page-bar.component'
 import { BonusCardDetailComponent } from '../bonus-card/bonus-card-detail/bonus-card-detail.component'
 import { AnalyticsService } from '../analytics.service'
@@ -32,6 +34,7 @@ export class DisplayComponent implements OnInit {
   private router = inject(Router)
   private route = inject(ActivatedRoute)
   private title = inject(Title)
+  private destroyRef = inject(DestroyRef)
 
   cards$: Observable<(BirdCard | BonusCard | RulingCard)[]>
   selectedCard$: Observable<BirdCard | BonusCard>
@@ -66,7 +69,10 @@ export class DisplayComponent implements OnInit {
     // through a reload or a Back from another site. Set on NavigationEnd, once the entry is current.
     // The rules question page pins the page behind its dialog in the same way, so its entry is
     // 'manual' too.
-    this.router.events.pipe(filter(event => event instanceof NavigationEnd)).subscribe((event: NavigationEnd) => {
+    // Both subscriptions end with the component: the list is taken off the page while the daily
+    // puzzle is shown (AppComponent) and drawn anew afterwards, and a list that is gone must not go
+    // on opening dialogs.
+    this.router.events.pipe(filter(event => event instanceof NavigationEnd), takeUntilDestroyed()).subscribe((event: NavigationEnd) => {
       const url = event.urlAfterRedirects
       const onCard = url.startsWith('/card/')
       if ('scrollRestoration' in history)
@@ -76,7 +82,7 @@ export class DisplayComponent implements OnInit {
   }
 
   ngOnInit(): void {
-    this.selectedCard$.subscribe(card => {
+    this.selectedCard$.pipe(takeUntilDestroyed(this.destroyRef)).subscribe(card => {
       this.restoreHomeTitle(card)
       if (!card) {
         this.dialog.closeAll()
@@ -122,7 +128,8 @@ export class DisplayComponent implements OnInit {
 
   // A card's dialog was closed. By the person, the address still names the card, and closing is
   // leaving it. By `closeAll()` above, the address has already moved off the card (Back), and going
-  // anywhere from here would undo that: Back to a rules question used to end on the list.
+  // anywhere from here would undo that: Back to a rules question used to end on the list, and Back
+  // to the daily puzzle that linked to the card would.
   private leaveCard() {
     if (this.selectedCardType !== null) this.router.navigateByUrl(this.returnUrl)
   }
@@ -158,29 +165,22 @@ export class DisplayComponent implements OnInit {
   }
 
   // A bird's or a hummingbird's page: the dialog, the size of the window, with the site's background
-  // behind it in place of the dimmed list. The size is the overlay's own (`100%`), not the window's
-  // (`100vw`).
+  // behind it in place of the dimmed list (`cardPageDialog`, which the daily puzzle opens a card with
+  // as well).
   private openPage(card: BirdCard, id: string) {
     const pages = [this.BIRD_DIALOG_ID, this.HUMMINGBIRD_DIALOG_ID]
     this.holdListWidth()
-    this.dialog.open(BirdCardDetailComponent, {
-      data: { card },
-      panelClass: ['card-detail-panel', 'card-page-panel'],
-      backdropClass: 'card-page-backdrop',
-      closeOnNavigation: false,
-      height: '100%',
-      width: '100%',
-      maxWidth: '100%',
-      id,
-      autoFocus: 'dialog',
-      ariaLabelledBy: 'bird-dialog-title',
-    }).afterClosed().subscribe(how => {
+    // The page is told whether it was opened from a rules question: the way back in its bar then
+    // reads "Back to the question" and closes the page as Close does.
+    const page = this.dialog.open(BirdCardDetailComponent, cardPageDialog(id, { card, fromQuestion: isRulingsUrl(this.returnUrl) }))
+    page.afterClosed().subscribe(how => {
       if (pages.every(other => other === id || !this.dialog.getDialogById(other)))
         this.releaseListWidth()
       if (![...pages, this.BONUS_DIALOG_ID].every(other => other === id || !this.dialog.getDialogById(other)))
         return
-      // "All cards" in the page's bar leads to the list, as it says, also from a card that was opened
-      // from a rules question. Closed in any other way, the card goes back to where it was opened.
+      // "All cards" in the page's bar leads to the list, as it says. Closed in any other way, the card
+      // goes back to where it was opened from. On a card that was opened from a rules question the
+      // bar has no "All cards": its way back names the question and closes the page the other way.
       if (how === TO_THE_LIST) this.router.navigateByUrl('/')
       else this.leaveCard()
     })
@@ -193,17 +193,14 @@ export class DisplayComponent implements OnInit {
   // closes: over three seconds each with the whole list scrolled in, against under half a second.
   // So the list is held at the width it has until the page has closed and its scrollbar is back.
   private holdListWidth() {
-    const body = document.body
-    if (!body.style.width)
-      body.style.width = `${body.getBoundingClientRect().width}px`
+    holdWidthBehind(document)
   }
 
   // The scrollbar has to be back before the list is let go: a browser finds out that a window needs
   // one by laying the page out without it first, and that pass is the whole list at the wider width
   // again unless the list is still held. Asking for a measure is what makes the browser do it now.
   private releaseListWidth() {
-    document.documentElement.getBoundingClientRect()
-    document.body.style.removeProperty('width')
+    releaseWidthBehind(document)
   }
 
   openBonusDialog(card: BonusCard) {

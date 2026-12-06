@@ -1,0 +1,64 @@
+{
+ "bird": "Passer montanus",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "Throughout the rest of northern and temperate Europe it is generally distributed",
+   "fact": "map1"
+  },
+  {
+   "area": "DZA",
+   "kind": "lives",
+   "words": "In Algeria and Tunisia it is rare",
+   "fact": "map3"
+  },
+  {
+   "area": "TUN",
+   "kind": "lives",
+   "words": "In Algeria and Tunisia it is rare",
+   "fact": "map3"
+  },
+  {
+   "area": "PHL",
+   "kind": "lives",
+   "words": "the Philippines",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-MO",
+   "kind": "lives",
+   "words": "Missouri",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "throughout the greater part of Asia south of about 58° N. lat.",
+   "why": "a part of Asia, bounded by a line of latitude (“south of about 58° N. lat.”); the map draws whole areas and no such line",
+   "fact": "nd5"
+  },
+  {
+   "words": "down to the Philippines and the Malay Peninsula",
+   "why": "a limit (“down to”): the book says how far south it goes, not that it is found all through those lands",
+   "fact": "nd1"
+  },
+  {
+   "words": "in Java, where it was introduced",
+   "why": "an island; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "it is said to visit Egypt and Arabia",
+   "why": "the book only passes on what is said (“it is said to visit”); it does not itself say that the bird is found there",
+   "fact": "nd3"
+  },
+  {
+   "words": "Imported specimens, or their descendants, have been obtained in North America.",
+   "why": "the book says only that birds brought there, or their descendants, have been obtained; it does not say where in North America, or that the bird has spread there",
+   "fact": "nd4"
+  }
+ ]
+}

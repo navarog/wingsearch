@@ -1,0 +1,29 @@
+<!-- Always in the page, so that a screen reader announces the filters when they appear. -->
+<p class="visually-hidden" role="status">
+  @if (read?.chips.length) {
+    {{ t('Filter understood') }}:
+    @for (chip of read.chips; track chip.words; let last = $last) {
+      {{ labelOf(chip) }}{{ last ? '' : ',' }}
+    }
+  }
+</p>
+@if (shown) {
+  <div class="understood">
+    <!-- A real button each: one tap, or Enter, Space, Delete or Backspace, removes it. The name is an
+         aria-label because text hidden inside the button is read with a gap before its full stop. -->
+    @for (chip of read.chips; track chip.words; let index = $index) {
+      <button type="button" class="understood-chip" [attr.aria-label]="nameOf(chip)"
+        (pointerdown)="onPointerDown($event)" (pointercancel)="forgetPress()"
+        (click)="onClick(chip.words, index)" (keydown)="onKeyDown($event, chip.words, index)">
+        <span class="understood-label">{{ labelOf(chip) }}</span>
+        <mat-icon aria-hidden="true">close</mat-icon>
+      </button>
+    }
+    @if (read.text) {
+      <span class="understood-note">{{ t(read.either ? 'Searched for any of' : 'Searched for') }} “{{ read.text }}”</span>
+    }
+    @if (read.unused) {
+      <span class="understood-note">{{ t('Not used') }}: “{{ read.unused }}”</span>
+    }
+  </div>
+}

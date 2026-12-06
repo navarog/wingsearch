@@ -5,6 +5,7 @@ import { filter } from 'rxjs/operators'
 import { AnalyticsService } from './analytics.service'
 import { onBackOrForward, onShownAgain, ownHistory } from './browser-history'
 import { CookiesService } from './cookies.service'
+import { isDailyUrl } from './daily/daily-route'
 import { isRulingsUrl } from './store/router'
 import {
   AddressView, Home, QUESTION, changedFields, fromParams, questionIn, searchWithView, searchWithoutView, toParams
@@ -140,6 +141,11 @@ export class ViewAddressService {
           // A question belongs to the rules question page: an entry of any other page holds none.
           if (!this.onRulesPage())
             this.asked = ''
+          // The daily puzzle is not a view of the list, and its address is the one people share:
+          // it carries nothing of the list's search or filters. The list's own entry in the
+          // history keeps them, so Back shows the list as it was left.
+          if (isDailyUrl(this.routerUrl))
+            this.view = fromParams('', this.home)
         }
         this.write('replace')
         this.analytics.pageAddress()
@@ -181,7 +187,10 @@ export class ViewAddressService {
   show(view: AddressView, step = true) {
     const changed = changedFields(this.view, view)
     this.view = copy(view)
-    const control = changed.length === 1 && CONTINUOUS.includes(changed[0]) ? changed[0] : null
+    // A removed chip is forgotten when its words leave the search box (SearchComponent.onQueryChange):
+    // that is part of the typing that took them out, not a step of its own.
+    const moved = changed.includes('main') ? changed.filter(field => field !== 'asText') : changed
+    const control = moved.length === 1 && CONTINUOUS.includes(moved[0]) ? moved[0] : null
     const sameRun = control !== null && control === this.lastControl
     if (changed.length)
       this.lastControl = control

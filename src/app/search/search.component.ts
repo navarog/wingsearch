@@ -1,8 +1,9 @@
-import { ChangeDetectorRef, Component, OnInit, ViewChild, inject } from '@angular/core'
+import { ChangeDetectorRef, Component, ElementRef, Injector, OnInit, ViewChild, afterNextRender, inject } from '@angular/core'
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop'
 import { Store } from '@ngrx/store'
 import { search, bonusCardSearch, changeLanguage, resetLanguage, changeAssetPack } from '../store/app.actions'
-import { AppState, BonusCard, SearchQuery } from '../store/app.interfaces'
+import { AppState, BonusCard, SearchQuery, Understood } from '../store/app.interfaces'
+import { stillTyped } from '../store/sentence-search'
 import { AddressView, RANGE_STEPS, defaultQuery } from '../store/view-address'
 import { choose, everything, showsEverything } from '../store/filter-choice'
 import { ViewAddressService } from '../view-address.service'
@@ -17,12 +18,19 @@ import { MatDialog } from '@angular/material/dialog'
 import { LanguageDialogComponent } from './language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsService } from '../analytics.service'
+import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
+import { fanArtFilter } from '../store/fan-art-filter'
+import { TranslatePipe } from '../translate.pipe'
+import { showsRow } from './understood/understood.component'
 
 @Component({
   standalone: false,
   selector: 'app-search',
   templateUrl: './search.component.html',
-  styleUrls: ['./search.component.scss']
+  styleUrls: ['./search.component.scss'],
+  // While the row of chips shows anything, what follows the form follows the row: the page's shell
+  // does not pull the links up into the room under the panel then (app.component.scss).
+  host: { '[class.with-chips]': 'showsRow()' }
 })
 export class SearchComponent implements OnInit {
   private store = inject<Store<{
@@ -31,8 +39,11 @@ export class SearchComponent implements OnInit {
   private cookies = inject(CookiesService)
   dialog = inject(MatDialog)
   private analytics = inject(AnalyticsService)
+  private host: ElementRef<HTMLElement> = inject(ElementRef)
+  private injector = inject(Injector)
   private address = inject(ViewAddressService)
   private changeDetector = inject(ChangeDetectorRef)
+  private translate = inject(TranslatePipe)
 
   constructor() {
     const store = this.store
@@ -41,6 +52,7 @@ export class SearchComponent implements OnInit {
     this.bonusCards = this.store.select(({ app }) => app.bonusCards)
     this.rulingCards = this.store.select(({ app }) => app.displayedStats.rulingCards)
     this.fanArtCards = this.store.select(({ app }) => app.displayedStats.fanArtCards)
+    this.understood = this.store.select(({ app }) => app.understood)
     // The view the address asks for: on the plain address, nothing filtered and the sets and
     // language the visitor keeps in cookies.
     this.take(this.address.current)
@@ -74,9 +86,12 @@ export class SearchComponent implements OnInit {
     { value: 'americas', display: 'Americas expansion' },
   ]
 
+  // The "Bird display" select, which the form shows only while the search text is `images`. The
+  // names are translated by `assetPackName`; only the plates' is in the translation sheets.
   readonly assetPacks = [
-    { value: 'silhouette', display: 'Silhouettes' },
+    { value: SILHOUETTES, display: 'Silhouettes' },
     { value: 'robbie', display: 'Robbie\'s birds' },
+    { value: PLATES, display: 'Historical plates' },
     ...LOCAL_PACKS, // packs that only a local build has; the public site has none (store/local-packs.ts)
   ]
 
@@ -129,6 +144,9 @@ export class SearchComponent implements OnInit {
   bonusCards: Observable<BonusCard[]>
   rulingCards: Observable<number>
   fanArtCards: Observable<number>
+  // How the reducer read the search box as a sentence, or null when it did not (see sentence-search.ts).
+  understood: Observable<Understood>
+  readonly showsRow = this.store.selectSignal(({ app }) => showsRow(app.understood))
 
   canFitStats: boolean
 
@@ -175,7 +193,7 @@ export class SearchComponent implements OnInit {
 
   language = 'en'
   selectedExpansions = ['core', 'european', 'oceania', 'asia', 'americas']
-  assetPack = 'silhouette'
+  assetPack = DEFAULT_ASSET_PACK
 
   @ViewChild(MatAutocompleteTrigger)
   autocomplete: MatAutocompleteTrigger
@@ -267,6 +285,13 @@ export class SearchComponent implements OnInit {
   }
 
   onQueryChange() {
+    // A removed chip stays plain text for as long as its words are in the box, and no longer:
+    // typed again later, or after the box was cleared, they are read as the filter again.
+    if (this.query.asText?.length) {
+      const asText = stillTyped(this.query.main, this.query.asText)
+      if (asText.length !== this.query.asText.length)
+        this.query = { ...this.query, asText }
+    }
     this.store.dispatch(search(this.query))
     this.address.show({ query: this.query, language: this.language })
   }
@@ -299,6 +324,27 @@ export class SearchComponent implements OnInit {
       this.store.dispatch(resetLanguage({ expansion: this.query.expansion }))
     else
       this.store.dispatch(changeLanguage({ language, expansion: this.query.expansion, promoPack: this.query.promoPack }))
+  }
+
+  /**
+   * Removes a chip: the words it was read from are searched as plain text from here on. The panel's
+   * own controls are not involved -- a sentence never sets them (see `searchSentence` in the reducer).
+   * `index` is the chip's place in the row, which is where the keyboard focus goes next. `touch` says a
+   * finger removed the chip.
+   */
+  readAsText(words: string, index: number, touch = false) {
+    this.query = { ...this.query, asText: [...(this.query.asText ?? []), words] }
+    this.onQueryChange()
+    // The button that had the focus is gone. Leaving the focus on nothing would send a keyboard or
+    // screen reader user back to the top of the page, so it goes to the chip now in that place, or
+    // to the search box after the last one. Not after a tap, though: a phone opens its keyboard for a
+    // focused text box, over the result the tap was made to see.
+    afterNextRender(() => {
+      const chips = this.host.nativeElement.querySelectorAll<HTMLElement>('.understood-chip')
+      const next = chips[Math.min(index, chips.length - 1)]
+        || (touch ? null : this.host.nativeElement.querySelector<HTMLElement>('input'))
+      next?.focus()
+    }, { injector: this.injector })
   }
 
   onBonusChange() {
@@ -344,6 +390,7 @@ export class SearchComponent implements OnInit {
 
   clearFilter() {
     // Everything but the sets, which say what the player owns rather than what they are looking for.
+    // The removed chips go with the text they were read from.
     this.take({
       query: { ...defaultQuery(), expansion: this.query.expansion, promoPack: this.query.promoPack },
       language: this.language,
@@ -455,7 +502,15 @@ export class SearchComponent implements OnInit {
     }
   }
 
+  // Whether the form has the Fan Art Pack switch at all (store/fan-art-filter.ts).
+  get hasFanArtFilter(): boolean {
+    return fanArtFilter()
+  }
+
   toggleFanArt() {
+    // The switch is the only thing that calls this, and it is not drawn while the filter is hidden.
+    if (!this.hasFanArtFilter)
+      return
     this.query = { ...this.query, fanArt: !this.query.fanArt }
     this.onQueryChange()
   }
@@ -478,15 +533,18 @@ export class SearchComponent implements OnInit {
     this.dialog.open(LanguageDialogComponent, { closeOnNavigation: true, maxWidth: 'min(700px, 80vw)' })
   }
 
+  // Remembered like the language: only a choice that differs from the default is stored, so the
+  // default can change later for everyone who never chose. Every pack but the silhouettes says
+  // what it is in a dialog.
   assetPackChange(assetPack: string) {
-    if (assetPack === 'silhouette') {
+    this.assetPack = assetPack
+    if (assetPack === DEFAULT_ASSET_PACK)
       this.cookies.deleteCookie('assetPack')
-      this.store.dispatch(changeAssetPack({ assetPack }))
-    } else {
+    else
       this.cookies.setCookie('assetPack', assetPack, 180)
-      this.store.dispatch(changeAssetPack({ assetPack }))
+    this.store.dispatch(changeAssetPack({ assetPack }))
+    if (assetPack !== SILHOUETTES)
       this.dialog.open(AssetPackDialogComponent, { closeOnNavigation: true, maxWidth: 'min(700px, 80vw)', data: {assetPack} })
-    }
   }
 
   // The text alternatives of the icons in the language and expansion choices: the same names the
@@ -501,6 +559,14 @@ export class SearchComponent implements OnInit {
 
   currentAssetPackDisplay() {
     return this.assetPacks.find(a => a.value === this.assetPack).display
+  }
+
+  // A pack's name in the site's language, for the closed field and for the list. A method and not
+  // `| translate` in the template: that pipe is pure, so it does not run again when the language
+  // file arrives or the language is changed, and the select can be on screen through both (a page
+  // opened at `?find=images` draws it before the file is there).
+  assetPackName(display: string): string {
+    return this.translate.transform(display)
   }
 
   expansionChange(selectedExpansions: string[]) {

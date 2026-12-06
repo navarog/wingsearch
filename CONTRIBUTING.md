@@ -25,16 +25,28 @@ They write straight into [src/assets/data](./src/assets/data/) — commit that J
 
 ## Bird pictures
 
-The public site shows the birds as silhouettes ([src/assets/cards/birds](./src/assets/cards/birds)) or as Robbie's hand-drawn pictures ([src/assets/cards/birds-robbie](./src/assets/cards/birds-robbie)). The choice is the "Bird display" select, which the filter panel shows while the search text is `images`.
+The public site shows the birds as silhouettes ([src/assets/cards/birds](./src/assets/cards/birds)), as Robbie's hand-drawn pictures ([src/assets/cards/birds-robbie](./src/assets/cards/birds-robbie)) or as plates from old bird books that are in the public domain ([src/assets/cards/birds-plates](./src/assets/cards/birds-plates), see [scripts/plates](./scripts/plates/README.md)). The choice is the "Bird display" select, which the filter panel shows while the search text is `images`.
 
 The repository also holds a pack of AI-made pictures ([src/assets/cards/birds-diffusion](./src/assets/cards/birds-diffusion), made with Stable Diffusion by the scripts in [scripts/images/ai-bird-art](./scripts/images/ai-bird-art)). It is for local builds only. Stonemaier Games' [page of fan projects](https://stonemaiergames.com/games/wingspan/wingspan-fan-creations/), which lists this site, says: "No AI-generated content of any kind is allowed." So the build that is published leaves the pack out: none of its pictures, and no entry in the select. To see it on your own machine:
 
 ```bash
-npm run start:ai-pack   # the dev server, with the pack as a third choice: "AI-made (Stable Diffusion)"
+npm run start:ai-pack   # the dev server, with the pack as one more choice: "AI-made (Stable Diffusion)"
 npm run build:ai-pack   # a production build with the pack, in dist/wingsearch-ai-pack
 ```
 
 Do not run either of them in a workflow: `npm run test:data` fails on that. And do not copy a picture of that pack into another folder: `npm run test:data` fails on a copy anywhere under `src`, and `npm run test:pages` on one that reached the build.
+
+### Sending your own picture
+
+A picture of a bird that you made yourself is sent with the ["Bird art" form](https://github.com/navarog/wingsearch/issues/new?template=bird-art.yml). It opens an issue, so it needs a GitHub account, and everything in it is public. The form asks for:
+
+- the bird, and the number of its page on Wingsearch (the number at the end of the page's address) if you know it;
+- the picture, dragged into the form's text box: one PNG or JPEG file of at most 10 MB, upright, 2 wide by 3 tall, at least 900 by 1350 pixels, on a transparent or plain background, with the top fifth and the bottom quarter clear, because the card prints the bird's name and its power there;
+- the name to show with the picture, and a link for it if you like;
+- one of two licences: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), under which anyone may use the picture with credit to you, or "Wingsearch only", which lets Wingsearch fit the picture to the card, show it with your credit and keep its file in this repository, and allows nothing else (the repository is public, so the file can be seen on GitHub and is copied when someone forks the repository there, as with any public repository);
+- three statements, all of them needed: "I made this myself", "It is not AI-generated", "I'm 13 or over".
+
+The picture must show the bird of the card, be made by hand (drawn or painted, on paper or on a screen) and carry no watermark of another site. The maintainer reviews it, with the help of an AI assistant, and answers in the issue; a picture is shown only after it has passed. It stays yours under either licence, and it is not under the licence of this repository. Whichever you choose, what you upload to GitHub is under GitHub's own terms as well, which say in section D.4 (read on 4 December 2026): "You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates." Ask in the issue and the picture is taken off the site and out of the repository's files; the repository's history, which is public, keeps the copy it has. What happens to a picture on the maintainer's side is in [scripts/bird-art](./scripts/bird-art/README.md).
 
 ## Submit a pull request
 1. Make your change, add tests, and make sure the tests still pass.

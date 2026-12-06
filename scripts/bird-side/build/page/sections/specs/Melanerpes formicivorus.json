@@ -1,0 +1,863 @@
+{
+ "bird": "Melanerpes formicivorus",
+ "slug": "acorn-woodpecker",
+ "name": "Acorn Woodpecker",
+ "sources": {
+  "wikipedia": "Acorn_woodpecker",
+  "wikidata": "Q368657"
+ },
+ "why": [
+  "The lead is the acorn store: it is what the bird is named and known for, and Wikipedia and a book of the 1850s tell the same thing 170 years apart, so the page sets them side by side.",
+  "Its family life is the second thing no other page has: groups of up […] with several breeding males and females at one nest, shown as three figures. Wikipedia gives no clutch, so the eggs stand in an old book’s words."
+ ],
+ "hero": {
+  "figure": "cassin-plate2",
+  "alt": "An old coloured plate: two black, white and red woodpeckers on the trunk of a tree.",
+  "credit": "Plate 2 of Cassin, 1853–55: drawn by Geo. G. White, put on stone by W. E. Hitchcock, printed and coloured by J. T. Bowen."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The acorn store",
+   "tiles": [
+    {
+     "line": {
+      "id": "gran1",
+      "say": "It stores acorns in a “granary”: usually a big tree or some other thing of wood, with hundreds to thousands of separately drilled holes. Many populations do this.",
+      "on": [
+       "wp:Food_and_feeding/p2/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "gran1b",
+      "say": "Fence posts, utility poles and pine cones may serve as well.",
+      "on": [
+       "wp:Food_and_feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "gran2",
+      "say": "Each acorn is wedged in tight, which makes it harder for other animals to pull out.",
+      "on": [
+       "wp:Food_and_feeding/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "gran2b",
+      "say": "A book of the 1850s found the same: an acorn is fitted in so tightly that it is hard to get out.",
+      "on": [
+       "c_holes"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "gran3",
+      "say": "As the acorns dry they shrink. The birds keep checking the store and shift loose ones into smaller holes.",
+      "on": [
+       "wp:Food_and_feeding/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "gran4",
+      "say": "A granary is used again every year, and the birds never stop adding holes.",
+      "on": [
+       "wp:Food_and_feeding/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20",
+        "unit": "cm",
+        "as": "around 20 cm",
+        "on": [
+         "wp:lead/p1/s1"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "len-book",
+          "number": "k_len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "85",
+        "unit": "g",
+        "as": "85 g",
+        "on": [
+         "wp:lead/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "number": "k_ext"
+       },
+       "whose": "From a 1903 book, for the form it calls the Arizona Acorn Woodpecker."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its tail, wings, back and head are brownish-black; its rump, belly, throat and forehead are white.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A grown male’s red cap begins at the forehead; a female has a black patch between the two.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Fledglings have dark eyes at first; after a few months they are white.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in woods with oaks, near coasts and in foothills.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the northern part of its range it may live low down. In Central America it is rarely met below 1,000 m, and it breeds as high as the trees go.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book says of its Arizona form that it is not particularly a bird of oak woods: the writer found it plentiful in the pine woods about Fort Whipple, where it breeds.",
+      "on": [
+       "k_pines"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat1",
+        "word": "b_acorns",
+        "from": "acorns",
+        "to": "acorns"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "word": "b_fruit",
+        "from": "Fruit",
+        "to": "Fruit"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat3",
+        "word": "b_ants",
+        "from": "Ants",
+        "to": "Ants"
+       }
+      }
+     ],
+     "tiles_note": "Cherries stand for “Fruit”."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Acorns",
+        "stat": {
+         "id": "pc1",
+         "number": "b_acorns"
+        }
+       },
+       {
+        "label": "Fruit",
+        "stat": {
+         "id": "pc2",
+         "number": "b_fruit"
+        }
+       },
+       {
+        "label": "Ants",
+        "stat": {
+         "id": "pc3",
+         "number": "b_ants"
+        }
+       }
+      ],
+      "note": "Each bar is a share of the food, as a book of 1911 found it for the California woodpecker. Together the three are not all of it."
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats many kinds of food. Most of it is tree sap, insects and acorns, both green and ripe.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In California acorns are half of its diet or more; in New Mexico and Arizona a quarter to a half.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "c_eggs",
+        "from": "four or five",
+        "to": "four or five",
+        "others": [
+         {
+          "id": "clutch-b2",
+          "word": "k_fnest",
+          "from": "eggs 4, 5 or more",
+          "to": "eggs 4, 5 or more"
+         }
+        ]
+       },
+       "whose": "The words of a book of 1853–55."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it digs a hole into dead wood: a dead tree, or the dead part of one.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Where a group has two or more breeding females, one nest hole holds the eggs of them all.",
+      "on": [
+       "wp:Breeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Before laying her own, a female usually destroys whatever eggs are already there. This stops once every female has begun to lay.",
+      "on": [
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Family life",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Birds in one family group",
+       "stat": {
+        "id": "group",
+        "fig": "15",
+        "unit": "birds",
+        "as": "up to 15 individuals",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Breeding males in one group",
+       "stat": {
+        "id": "males",
+        "fig": "8",
+        "unit": "males",
+        "as": "up to eight cobreeding males",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Females nesting together",
+       "stat": {
+        "id": "females",
+        "fig": "4",
+        "unit": "females",
+        "as": "up to four joint-nesting females",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It lives and breeds in family groups. A group may be one pair, or several males and females that all breed, with young of earlier broods that help at the nest and do not breed.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "In most nests, though, there is only one female that breeds, with 1 to 3 males.",
+      "on": [
+       "wp:Breeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In a group the females that breed are usually sisters, and the males often brothers.",
+      "on": [
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It defends its resources against squirrels, flickers, jays and other birds.",
+      "on": [
+       "wp:Food_and_feeding/p2/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-TX",
+      "kind": "all-year",
+      "word": {
+       "id": "map1",
+       "word": "k_range",
+       "from": "W. Texas",
+       "to": "W. Texas"
+      }
+     },
+     {
+      "area": "US-NM",
+      "kind": "all-year",
+      "word": {
+       "id": "map2",
+       "word": "k_range",
+       "from": "New Mexico",
+       "to": "New Mexico"
+      }
+     },
+     {
+      "area": "US-AZ",
+      "kind": "all-year",
+      "word": {
+       "id": "map3",
+       "word": "k_range",
+       "from": "Arizona",
+       "to": "Arizona"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "all-year",
+      "word": {
+       "id": "map4",
+       "word": "k_range",
+       "from": "S. into Mexico",
+       "to": "S. into Mexico"
+      }
+     },
+     {
+      "area": "US-CA",
+      "kind": "lives",
+      "word": {
+       "id": "map5",
+       "word": "k_frange",
+       "from": "abundant in California",
+       "to": "abundant in California"
+      }
+     },
+     {
+      "area": "US-OR",
+      "kind": "lives",
+      "word": {
+       "id": "map6",
+       "word": "k_frange",
+       "from": "N. to 44° in Oregon",
+       "to": "N. to 44° in Oregon"
+      }
+     },
+     {
+      "area": "MX-BCN",
+      "kind": "lives",
+      "word": {
+       "id": "map7",
+       "word": "k_frange",
+       "from": "N. Lower Cal.",
+       "to": "N. Lower Cal."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "k_range",
+       "from": "contiguous parts of California E. of the Sierras Nevadas",
+       "to": "contiguous parts of California E. of the Sierras Nevadas"
+      },
+      "why": "a part of a state; California is filled from the passage on the California form"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "r_range",
+       "from": "to Colombia",
+       "to": "to Colombia"
+      },
+      "why": "a limit (“to”), said of the whole genus; not a land the book says this bird lives in"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "“All year” is drawn where the book says “common resident”. A state is filled whole, even where the book names a part of it.",
+    "on": [
+     "k_range",
+     "k_frange"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "lives",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "parts of Colombia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States and Mexico are filled from a book of 1903; Central America and Colombia from a sentence of Wikipedia’s. A land is filled whole, also where only parts of it are meant.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "map6",
+     "map7",
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives all across Central America; northward its range reaches the west of the United States, southward parts of Colombia.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In south-eastern Arizona, where acorns are less sure, two ways of life may be found close together: some pair up, build no granary and migrate when breeding is over; others stay as groups and keep one.",
+      "on": [
+       "wp:Food_and_feeding/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Like many other species, it is threatened where its habitat is lost or spoiled.",
+      "on": [
+       "wp:Threats_and_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In built-up areas, species that are not native compete with it for nest holes; that threat goes on.",
+      "on": [
+       "wp:Threats_and_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its future depends on mature forests whose oaks can bear large crops, with places to nest, to roost and to store food.",
+      "on": [
+       "wp:Threats_and_status/p1/s3",
+       "wp:Threats_and_status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The call of the cartoon character Woody Woodpecker is believed to be copied from this bird’s; his looks come from another woodpecker.",
+      "on": [
+       "wp:Popular_culture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The call sounds almost like laughing.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "With an acorn in every hole, the bark of a big pine looks as if it were studded with brass nails, says a book of the 1850s.",
+      "on": [
+       "c_holes",
+       "c_nails"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1911 book on the California woodpecker, a form of this bird, reports that no wood-boring grubs were found. So it seems to peck wood only to make places for storing food, not to find insects.",
+      "on": [
+       "b_larvae",
+       "H:b"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name, formicivorus, means “ant-eating”: Latin formica, an ant, and -vorus, eating.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "H:ks"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1911 book calls the name not well chosen: this bird eats fewer ants than most other woodpeckers.",
+      "on": [
+       "b_name"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "William Swainson, an English naturalist, described it for science in 1827 from a specimen taken in Mexico.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Seven subspecies of it are recognised.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Old books give it other names: the Californian Woodpecker (1850s), the Ant-eating Woodpecker (1903), the California Woodpecker (1911).",
+      "on": [
+       "H:c",
+       "H:ks",
+       "b_cap"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Threats_and_status/p1/s1",
+   "why": "says “threatened by habitat […]”: a threat, not a Red List status; no status word, no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is the noisiest woodpecker of California.",
+   "on": [
+    "c_noisy"
+   ],
+   "why": "one writer’s word of 1853 for California; the fun facts are full"
+  },
+  {
+   "say": "In flight it flaps a few times and then drops a foot or so.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "a plain line; the behaviour part is full with the family"
+  },
+  {
+   "say": "Caring for nestlings by more than two birds is thought to […].",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "true of birds at large, not of this species"
+  },
+  {
+   "say": "Some tropical populations store no food at all […] it in other natural […].",
+   "on": [
+    "wp:Food_and_feeding/p3/s3"
+   ],
+   "why": "a good line; left out for length, the lead already says “many populations”"
+  },
+  {
+   "say": "Its name means “ant-eater”. But it eats fewer ants than most other woodpeckers.",
+   "on": [
+    "H:ks",
+    "b_name"
+   ],
+   "why": "a fun fact of the first layout; it stands under Its names now"
+  },
+  {
+   "say": "They prefer large trees: room for more holes and more acorns, and a better chance that the store lasts the winter.",
+   "on": [
+    "wp:Food_and_feeding/p2/s4",
+    "wp:Food_and_feeding/p2/s5"
+   ],
+   "why": "left out for length; the lead has four tiles"
+  },
+  {
+   "say": "A 1903 book saw eyes that were white, and often rosy, creamy, yellowish, milky, bluish or brown.",
+   "on": [
+    "k_eyes"
+   ],
+   "why": "the book’s list of eye colours; the page keeps Wikipedia’s line on the eyes"
+  },
+  {
+   "say": "the passage quoted whole",
+   "on": [
+    "b_oaks"
+   ],
+   "why": "the food part and the lead already tie the bird to oaks"
+  },
+  {
+   "say": "It often lives where several kinds of oak grow: they need not all have a poor crop in the same year, which evens out the supply.",
+   "on": [
+    "wp:Food_and_feeding/p1/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A book of the 1850s: the nest is dug out in the body of a tree, from six inches to two feet deep.",
+   "on": [
+    "c_nest"
+   ],
+   "why": "left out for length; the depth is given in inches and feet"
+  },
+  {
+   "say": "If every breeder of one sex in a group dies, birds from elsewhere that are not related fill the gap; so inbreeding is rare.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A book of the 1850s names jays, mice and squirrels as robbers of the store; one of 1911 says the jays’ raids cause endless quarrels.",
+   "on": [
+    "c_stored",
+    "b_jays"
+   ],
+   "why": "left out for length; the lead’s book line already tells of the tight fit"
+  },
+  {
+   "say": "People who live near it are encouraged to keep old stands of oak, or of pine and oak, and to leave dead limbs and snags standing.",
+   "on": [
+    "wp:Threats_and_status/p1/s5"
+   ],
+   "why": "advice to residents, not a fact about the bird"
+  },
+  {
+   "say": "Its genus name, Melanerpes, comes from Greek words for “black” and “a creeper”.",
+   "on": [
+    "H:kg"
+   ],
+   "why": "the genus name; the page keeps the species name"
+  },
+  {
+   "say": "At the Hastings reservation in California they sometimes breed twice: in spring as usual and, in one year of three, again in August, when the new crop of acorns comes.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5"
+   ],
+   "why": "true of one study site; left out for length"
+  },
+  {
+   "say": "A 1903 book calls it a common resident of the south-west of the United States, and […] Mexico.",
+   "on": [
+    "k_range"
+   ],
+   "why": "the legend of the map says it in the book’s own words"
+  },
+  {
+   "say": "“closely studded with brass nails … being visible.”",
+   "on": [
+    "c_nails"
+   ],
+   "why": "the head line already tells it"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: Wikipedia’s article gives no number of eggs. The page shows a book’s words (“four or five”, Cassin 1853–55, in words Cassin copies from Dr Heermann) under “Eggs in a clutch”, with Coues’s “eggs 4, 5 or more” (1903) in its box. The figure is therefore a book’s exact words, not a figure of Wikipedia’s.",
+  "Length: Wikipedia says around 20 cm, the 1903 book 9.50 inches (24.1 cm) as an average of male and female of its Arizona form. Wikipedia’s stands on the face, the book’s in its box.",
+  "Wingspan: Wikipedia’s running text gives none (its list of measurements is not read by the tool); the page shows the 1903 book’s 18.00 inches (45.7 cm), named as the book’s.",
+  "The shares of food (53.30, a little less than 23, 8.09 per cent) are Beal’s of 1911 for the California form, from 84 stomachs; Wikipedia says 50% or more in California and 25–50% in Arizona and […]. Both are shown, each as what it is.",
+  "S1: Wikipedia’s opening sentence names Central America and parts of Colombia; the book’s map stops at Mexico. map_wikipedia adds Central America (the sub-region) and Colombia (the country, filled whole for “parts of Colombia”) as “lives”. map_note is true of the book’s map alone; map_note_s1 is the line for the map with these two fills drawn.",
+  "S3: the article names no Red List status and no year; one sentence says the bird is “threatened by habitat loss”, which the page gives as a threat in its own words.",
+  "Wikipedia’s sentence on granaries has a slip (“wood tri on buildings”); the page does not name buildings.",
+  "“A book of the 1850s”: Cassin’s Illustrations, 1853–55; the passages are Dr Heermann’s words of 1853 as Cassin transcribes them. The page names the book, not Heermann.",
+  "S1: “Central America” is drawn as the seven lands from Belize and Guatemala to Panama. Mexico, which the map’s own area of that name would take in, keeps the book’s fill (“All year”): a sentence of Wikipedia’s does not paint over a book’s fill."
+ ]
+}

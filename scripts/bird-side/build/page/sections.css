@@ -1,0 +1,195 @@
+
+/* ==== The bird side in sections (sections.py). Read after page.css: the same colours, fonts, bars, rulers,
+   food tiles, map and boxes; what is new is how the parts stand (a phone first, a grid at a desk's width),
+   the tiles of a part, the block of Wikipedia's own words, the status, and a dark theme. ==== */
+
+/* ---- the top bar: only the “×”, on the right (ruled 5 Dec 2026; the mock-up’s button back to the list of cards is gone) ---- */
+.sx-bar { justify-content: flex-end; }
+
+/* ---- the way to a part: one row of names under the top ---- */
+.sx-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.sx-jump a { position: relative; display: inline-flex; align-items: center; min-height: 36px; padding: 2px 13px; border: 1px solid var(--line);
+  border-radius: 18px; background: var(--white); color: var(--ink); font: 400 0.9375rem/1.2 var(--text); text-decoration: none; }
+.sx-jump a::after { content: ''; position: absolute; inset: -4px -1px; }    /* 36 px to the eye; counted from inside the 1 px border, so 34 + 8 = 42 px to a finger; rows stand 8 px apart */
+.sx-jump a:hover, .sx-jump a:focus-visible { border-color: var(--soft); outline: none; }
+.sx-jump a:focus-visible, .sx-links a:focus-visible { box-shadow: 0 0 0 3px rgba(51, 98, 122, .45); }
+.sx-part { scroll-margin-top: 60px; }
+
+/* ---- a part: its sign and heading, then its tiles, a hairline between two ---- */
+.sx-part > h2, .sx-sources > h2 { display: flex; align-items: center; gap: 10px; }
+.sx-sign { flex: none; width: 1.75rem; height: 1.75rem; fill: var(--soft); }
+.sx-tile { padding: 12px 0; border-top: 1px solid var(--line); }
+.sx-leadtext > h2 + .sx-tile { border-top: 0; padding-top: 0; }                 /* the opening line stands right under its heading */
+.sx-part > .sx-tile:last-child { padding-bottom: 0; }
+.sx-line { margin: 0; font: 400 1.1875rem/1.4 var(--text); color: var(--dark); }
+.sx-line.big { font: 400 1.4375rem/1.34 var(--text); }
+.sx-more { margin: 16px 0 0; font: 300 1.0625rem/1.45 var(--text); color: var(--ink); }
+/* A line and the smaller line under it may both end in an (i), one right under the other. The two lines stand 16 px
+   apart (4 px before), and so do a fun fact and its second line, so that each (i) keeps 40 px or more of its own in
+   height (measured by hit test, tools/shoot_sections.mjs; the second reading's note 22: at 14 px the upper one of
+   two kept 39.75 px). */
+.sx .facts .big + .more { margin-top: 16px; }
+.sx .note { margin-top: 6px; }
+
+/* the opening part: what the bird is known for, and its picture where a book has one */
+.sx-lead .kicker { margin-bottom: 2px; }
+.sx-leadrow .hero { margin: 18px auto 0; max-width: 420px; }
+.sx-leadrow .hero.tall { max-width: 290px; }
+
+/* figures: a small spaced line over each, the number large, the unit small beside it */
+.sx-figs { display: flex; flex-wrap: wrap; gap: 14px 36px; }
+.sx-fig { min-width: 0; }
+.sx-figs { container-type: inline-size; }
+.sx-fig .n { font: 3.125rem/1.02 var(--head); letter-spacing: .01em; color: var(--dark); white-space: nowrap; }
+/* a figure does not outgrow its tile when the reader's text is set larger: at the usual size this changes nothing from 320 px up */
+.sx-fig .n:not(.w) { font-size: min(3.125rem, 17.5cqi); white-space: normal; }     /* and where a line of figure, unit and (i) is still too long, the unit goes down with its (i) */
+.sx-fig .n small { font: 400 1.1875rem/1 var(--text); letter-spacing: 0; margin-left: 5px; }
+.sx-fig .n small.q { margin: 0 6px 0 0; }
+.sx-fig .n .tie { margin-left: 2px; }
+.sx-fig .whose, .sx-status .whose { margin: 6px 0 0; font: 400 0.9375rem/1.4 var(--text); color: var(--soft); }
+/* a second figure under the first: far enough below it that each “i” keeps the 40 px a finger needs */
+.sx-fig .also { margin: 16px 0 0; font: 400 1rem/1.4 var(--text); color: var(--ink); }
+/* a figure a source writes in words: smaller, and it may break into lines */
+.sx-fig .n.w { font-size: 1.875rem; line-height: 1.15; white-space: normal; text-wrap: balance; }
+/* a ruler in a tile: the name and the figure on one line, the bar under them across the tile; every bar and the
+   numbers under them end at the same place, short of the edge, where the unit stands */
+.sx-ruler .ruler { margin: 0; max-width: 40rem; }
+.sx-ruler .r-row { grid-template-columns: minmax(0, 1fr) auto; column-gap: 14px; align-items: end; min-height: 0; padding-top: 8px; }
+.sx-ruler .r-row:first-child { padding-top: 0; }
+.sx-ruler .r-row .r-name { grid-column: 1; grid-row: 1; padding-top: 0; font-size: 1rem; }
+.sx-ruler .r-row .r-val { grid-column: 2; grid-row: 1; text-align: right; }
+.sx-ruler .r-row .r-track { grid-column: 1 / -1; grid-row: 2; height: 30px; margin: 3px 3.25rem 0 0; }
+.sx-ruler .r-bar { top: 6px; }
+.sx-ruler .r-span { top: 14px; }
+.sx-ruler .r-axis { padding-top: 0; }
+.sx-ruler .r-axis .r-name { display: none; }
+.sx-ruler .r-axis .r-track { grid-row: 1; height: 22px; margin-top: 0; }
+.sx-ruler .r-axis .r-val { grid-column: 1 / -1; grid-row: 1; justify-self: end; width: 3.25rem; padding: 2px 0 0; text-align: right; }
+.sx-ruler.u-wide .r-row .r-track { margin-right: 5.5rem; }
+.sx-ruler.u-wide .r-axis .r-val { width: 5.5rem; }
+/* numbers of five figures: on the narrowest phone the axis keeps its first and its last number (the lines between stay) */
+/* A ruler narrower than its six numbers need keeps its first and its last. The ruler's own width decides, in rem, so that it holds
+   in a narrow column and at any text size; the class says how many rem the numbers need (sections.py, ruler). */
+.sx-ruler .r-axis .r-track { container-type: inline-size; }
+@container (max-width: 5.99rem) { .sx-ruler.ax-6 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 6.49rem) { .sx-ruler.ax-6-5 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 6.99rem) { .sx-ruler.ax-7 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 7.49rem) { .sx-ruler.ax-7-5 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 7.99rem) { .sx-ruler.ax-8 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 8.49rem) { .sx-ruler.ax-8-5 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 8.99rem) { .sx-ruler.ax-9 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 9.49rem) { .sx-ruler.ax-9-5 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 9.99rem) { .sx-ruler.ax-10 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 10.49rem) { .sx-ruler.ax-10-5 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 10.99rem) { .sx-ruler.ax-11 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 11.49rem) { .sx-ruler.ax-11-5 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 11.99rem) { .sx-ruler.ax-12 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 12.49rem) { .sx-ruler.ax-12-5 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 12.99rem) { .sx-ruler.ax-13 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 13.49rem) { .sx-ruler.ax-13-5 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 13.99rem) { .sx-ruler.ax-14 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 14.49rem) { .sx-ruler.ax-14-5 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 14.99rem) { .sx-ruler.ax-15 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 15.49rem) { .sx-ruler.ax-15-5 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+@container (max-width: 15.99rem) { .sx-ruler.ax-16 .r-axis .t:not(:first-child):not(:last-child) { display: none; } }
+.sx-food .tiles { margin: 0; }
+.sx-food .tile { flex: 1 1 6.5rem; min-width: min-content; max-width: 11.875rem; }
+
+/* Wikipedia's own words: the block carries its licence */
+.sx-wp { margin: 0; padding: 12px 14px 8px 16px; border: 1px solid var(--line); border-left: 4px solid var(--soft); border-radius: 0 12px 12px 0; background: var(--white); }
+.sx-wp > p:not(.kicker) { margin: 4px 0 6px; font: italic 400 1.1875rem/1.45 var(--text); color: var(--dark); }
+.sx-wp footer { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; font: 400 0.9375rem/1.3 var(--text); }
+.sx-cc { display: inline-block; padding: 2px 10px; border: 1px solid var(--soft); border-radius: 12px; font: 600 0.8125rem/1.5 var(--text); letter-spacing: .08em;
+  text-transform: uppercase; color: var(--ink); }                               /* it may break: at large text on a narrow phone it is wider than the block */
+.sx-wp footer a { display: inline-block; padding: 12px 0; }
+
+/* the Red List status, in words */
+.sx-statusword { margin: 2px 0 0; font: 2.375rem/1.05 var(--head); letter-spacing: .03em; text-transform: uppercase; color: var(--dark); }
+.sx-statusword .tie { letter-spacing: 0; text-transform: none; }
+.sx-means { margin: 8px 0 0; font: 400 1.0625rem/1.4 var(--text); color: var(--ink); }
+
+/* what a sentence of the article says of the status, under Wikidata's (S3) */
+.sx-also { margin: 12px 0 0; padding-top: 10px; border-top: 1px dashed var(--line); font: 400 1.0625rem/1.45 var(--text); color: var(--ink); }
+.sx-also .kicker { display: block; margin-bottom: 2px; }
+
+/* what the game card prints: dashed, like the box of the game's side above */
+.sx-card { margin: 0; padding: 12px 0 0; border-top: 1px dashed var(--line); font: 400 1rem/1.45 var(--text); color: var(--soft); }
+.sx-card b { font-weight: 600; color: var(--ink); }
+
+/* the map, as the build gives it */
+.sx-map { margin: 0 0 14px; }
+.sx-map .about { position: relative; margin-top: 16px; }    /* 16 px above, so that its area does not lie over that of the (i) of the line before it */
+.sx-map .about::after { content: ''; position: absolute; inset: -6px -1px; }    /* 32 px to the eye; from inside the border 30 + 12 = 42 px to a finger */
+/* a place of the legend that rests on a sentence of Wikipedia's carries a small mark; “Not here” is plain land with a thin edge (S1) */
+.sx-wpmark { display: inline-block; margin-left: 4px; padding: 0 8px; border: 1px solid var(--soft); border-radius: 10px; font: 600 0.75rem/1.7 var(--text);
+  letter-spacing: .06em; text-transform: uppercase; color: var(--ink); vertical-align: 2px; white-space: nowrap; }
+.sw.not-here { background: #e4dfd2; box-shadow: inset 0 0 0 1px #8a8173; }
+/* a line in brackets under a place of the legend ends on an (i) of its own: room under it, so that the (i) of the place below keeps its 42 px */
+.sx .legend .places .as:has(.i) { padding-bottom: 20px; }
+.sx .p-sources li.nf { padding-bottom: 20px; }       /* a note of what was not found ends in an (i), and the next note stands right under it */
+.sx .legend .places li:last-child .as:has(.i) { padding-bottom: 0; }
+/* the (i): page.css gives its area an inset of 9 px, counted from inside the 1 px border of a ring of 24 px: 22 + 18 = 40 px.
+   One pixel more makes it 42 px, as a hit test finds it (tools/shoot_sections.mjs). Where two (i) would stand in lines
+   one right under the other their areas would meet and the upper one keep less: so a line that follows another gets
+   16 px above it (.sx-more, .sx-fig .also, the map's box) and a line in brackets of a legend 20 px under it. */
+.sx .i::after { inset: -10px; }
+
+/* the links out, and the sources */
+.sx-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--line); }
+.sx-links .title { flex: 1 0 100%; font: 600 0.8125rem/1.4 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--soft); }
+.sx-links .links { display: flex; flex-wrap: wrap; gap: 10px; }
+.sx-links a { display: inline-flex; align-items: center; min-height: 42px; padding: 4px 18px; border: 1px solid var(--line); border-radius: 21px; background: var(--white);
+  color: var(--link); font: 400 1.0625rem/1.2 var(--text); text-decoration: none; }
+.sx-links a:hover, .sx-links a:focus-visible { border-color: var(--soft); outline: none; }
+.sx-sources .sx-sign { width: 1.5rem; height: 1.5rem; }
+.sx-sources li a { white-space: nowrap; }
+.sx-sources li { overflow-wrap: anywhere; }                                      /* an address or a path in a source is one long word */
+
+/* ---- wider than a phone ---- */
+@media (min-width: 47.51em) {
+  .sx-line { font-size: 1.25rem; }
+  .sx-line.big { font-size: 1.625rem; }
+  .sx-more { font-size: 1.125rem; }
+  .sx-fig .n { font-size: 3.75rem; }
+  .sx-fig .n:not(.w) { font-size: min(3.75rem, 17.5cqi); }
+  .sx-fig .n small { font-size: 1.3125rem; }
+  .sx-statusword { font-size: 2.75rem; }
+  .sx-sign { width: 2rem; height: 2rem; }
+  .sx-figs { gap: 16px 48px; }
+  .sx-links { margin-top: 44px; padding-top: 24px; }
+  .sx-links .title { flex: none; }
+}
+
+/* ---- a desk: the parts in two columns, in their order row by row; a part marked wide takes the row ---- */
+@media (min-width: 56.26em) {
+  .sx-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; align-items: start; }
+  /* a wide part sets its tiles in two columns of its own, read down the left and then down the right; its heading, the map and the fun facts take the width */
+  .sx-wide { grid-column: 1 / -1; column-count: 2; column-gap: 56px; }
+  .sx-wide > h2, .sx-wide > .sx-map, .sx-wide > .facts { column-span: all; }
+  .sx-wide > .sx-tile, .sx-wide > .sx-card { break-inside: avoid; }
+  .sx-lead { column-count: 1; }
+  .sx-leadrow { display: grid; grid-template-columns: minmax(0, 1fr) 380px; column-gap: 56px; align-items: start; }
+  .sx-leadrow .hero, .sx-leadrow .hero.tall { margin: 0; max-width: none; }
+  .sx-leadrow .hero.tall .mat { max-width: 300px; margin: 0 auto; }
+  .sx-leadtext { max-width: 46em; }
+  .sx-fun .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); column-gap: 56px; }
+  .sx-fun .facts > li, .sx-fun .facts > li:first-child { border-top: 0; padding-top: 4px; }
+}
+
+/* ---- dark: the same page on dark paper. The four colours of the map and the bars are steps of the same hues,
+   chosen for the dark ground (each at least 3:1 against land and sea, each pair told apart with and without
+   colour vision; measured, not judged by eye). A picture from a book keeps its own light paper. ---- */
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #211e1a; --ink: #e2dbcf; --dark: #f3eee4; --soft: #b3a999; --line: #4d463d; --link: #8fc3dd; --white: #2c2823; --behind: #0f2a27;
+    --bird: #36b3a2; --other: #9a9082; --veg: #36b3a2; --animal: #d77e49; }
+  .sheet { box-shadow: 0 6px 30px rgba(0, 0, 0, .55); }
+  .pop { box-shadow: 0 10px 40px rgba(0, 0, 0, .6); }
+  .pop::backdrop { background: rgba(0, 0, 0, .55); }
+  .i:focus-visible { box-shadow: 0 0 0 3px rgba(143, 195, 221, .5); }
+  .sx-jump a:focus-visible, .sx-links a:focus-visible { box-shadow: 0 0 0 3px rgba(143, 195, 221, .5); }
+  .mat { background: #ece7db; border-color: var(--line); box-shadow: none; }
+  .rangemap { --map-sea: #211e1a; --map-land: #342f29; --map-line: #7a7163; --map-state-line: #211e1a;
+    --map-lives: #36b3a2; --map-breeds: #d77e49; --map-winters: #7193df; --map-allyear: #b2659a; }
+  .sw.lives { background: #36b3a2; } .sw.breeds { background: #d77e49; } .sw.winters { background: #7193df; } .sw.all-year { background: #b2659a; }
+  .sw.not-here { background: #342f29; box-shadow: inset 0 0 0 1px #9a9082; }
+}

@@ -3,7 +3,16 @@ import { test as base, expect, Page, Request } from '@playwright/test'
 // Every site ships a Google Analytics tag with the real property id, and a local build would
 // send real hits. Every context blocks these hosts, and every test fails if a request to one
 // of them got through.
+//
+// The count without cookies (src/app/count.service.ts) is not on this list, and is no exception to
+// the guard below either: the site sends it under its published name alone, so a build served
+// here never asks the counter for anything, and a test in which it did would fail as for any
+// other host. The tests of the count show the build under that name and answer the counter with
+// a stand-in (count-stand-in.ts, count.spec.ts).
 export const ANALYTICS = /google-analytics\.com|googletagmanager\.com|analytics\.google\.com/
+
+/** Every host of the counter's: the tests' stand-ins for it, the real ones, and the host its own script is served from. */
+export const COUNTER = /^https?:\/\/(?:[a-z0-9-]+\.)*(?:count\.invalid|goatcounter\.com|zgo\.at)(?::\d+)?(?:\/|$)/
 
 export interface SiteGuard {
   /** Requests to the analytics hosts that the browser attempted and the block stopped. */
@@ -15,6 +24,11 @@ export interface SiteGuard {
    * a connection and the service worker has not kept. Empty unless a test adds to it.
    */
   mayFail: RegExp[]
+  /**
+   * Console errors a test expects: what the router says of an address the app has no route for.
+   * Empty unless a test adds to it.
+   */
+  maySay: RegExp[]
 }
 
 /** True for an address the browser has to ask a server for (not `data:`, `blob:` or `about:`). */
@@ -26,17 +40,17 @@ const fetched = (url: string) => /^(https?|wss?):/.test(url)
  * site's own files that failed or came back 4xx/5xx; a request to an analytics host that
  * was not blocked; a request to any other host at all.
  *
- * The site serves everything it shows, its fonts included, so the only requests that may leave
- * it are the analytics tag's after a visitor accepts. Every request to another host is refused
- * here: nothing a test does reaches Google Fonts or any other server, and a page that asks one
- * fails its test.
+ * The site serves everything it shows, its fonts included. The requests that may leave it are
+ * the analytics tag's after a visitor accepts, and, from the published site alone, the count
+ * without cookies. Every request to another host is refused here: nothing a test does reaches
+ * Google Fonts, the counter or any other server, and a page that asks one fails its test.
  */
 export const test = base.extend<{ guard: SiteGuard }>({
   guard: [async ({ context, page, baseURL }, use) => {
     const origin = new URL(baseURL).origin
     const own = (url: string) => url.startsWith(origin)
     const problems: string[] = []
-    const guard: SiteGuard = { blockedAnalytics: [], requests: [], mayFail: [] }
+    const guard: SiteGuard = { blockedAnalytics: [], requests: [], mayFail: [], maySay: [] }
     const expected = (url: string) => guard.mayFail.some(pattern => pattern.test(url))
     const leaked: string[] = []
     const otherHosts: string[] = []
@@ -64,7 +78,8 @@ export const test = base.extend<{ guard: SiteGuard }>({
       if (!own(url) || response.status() < 400 || expected(url)) return
       // An address the site has no file for is served by 404.html with status 404, exactly as on
       // GitHub Pages, and the app then routes on the address bar. That is not a failure; anything
-      // else 4xx is. (A card's address has a file, card/<id>.html, and is answered with 200.)
+      // else 4xx is. (A card's address and the daily puzzle's have a file, card/<id>.html and
+      // birdle.html, and are answered with 200.)
       if (response.request().isNavigationRequest() && response.status() === 404) return
       problems.push(`HTTP ${response.status()}: ${url}`)
     })
@@ -74,13 +89,14 @@ export const test = base.extend<{ guard: SiteGuard }>({
       // "Failed to load resource" duplicates the response checks above, which know whose
       // resource it was; the deep-link 404 would otherwise show up here too.
       if (/^Failed to load resource/.test(message.text())) return
+      if (guard.maySay.some(pattern => pattern.test(message.text()))) return
       problems.push(`console error: ${message.text()} (${message.location().url})`)
     })
 
     await use(guard)
 
     expect(leaked, 'requests to another host that were not blocked').toEqual([])
-    expect(otherHosts, 'requests to a host that is neither the site nor its analytics').toEqual([])
+    expect(otherHosts, 'requests to a host that is neither the site nor Google Analytics (the counter\'s host among them)').toEqual([])
     expect(problems, 'errors while the page was open').toEqual([])
   }, { auto: true }],
 })
@@ -109,6 +125,31 @@ export const birdTile = (page: Page, name: string) =>
 // textContent, not innerText: on a phone the stats bar sits inside the collapsed filter panel.
 export const birdCount = async (page: Page) =>
   Number((await page.locator('.stats-entry', { has: page.getByAltText('birds', { exact: true }) }).textContent()).trim())
+
+/**
+ * What a press on each control among `selector` would hit instead of it: tried at the middle of the
+ * control and just inside either end, because two things that overlap by a part can each still own
+ * their middle. Each control is first brought on screen, as a player scrolls to it.
+ */
+export const pressesMissed = (page: Page, selector: string): Promise<{ tried: number, missed: string[] }> =>
+  page.evaluate(selector => {
+    const name = (el: Element) => el.getAttribute('aria-label') || el.textContent.trim().replace(/\s+/g, ' ').slice(0, 40)
+    const missed: string[] = []
+    let tried = 0
+    for (const el of Array.from(document.querySelectorAll(selector))) {
+      el.scrollIntoView({ block: 'nearest', behavior: 'instant' })
+      const box = el.getBoundingClientRect()
+      const y = box.top + box.height / 2
+      for (const x of [box.left + box.width / 2, box.left + 4, box.right - 4]) {
+        tried++
+        const hit = document.elementFromPoint(x, y)
+        if (!hit || !el.contains(hit))
+          missed.push(`"${name(el)}" at ${Math.round(x)}, ${Math.round(y)} would hit `
+            + (hit ? `<${hit.tagName.toLowerCase()} class="${hit.className}">` : 'nothing'))
+      }
+    }
+    return { tried, missed }
+  }, selector)
 
 /** Opens the filter panel. Its header holds the search box, so this goes through the keyboard. */
 export async function openFilters(page: Page) {

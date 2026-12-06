@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing'
-import { ChangeDetectorRef, NO_ERRORS_SCHEMA } from '@angular/core'
+import { ChangeDetectorRef, Component, ElementRef, NO_ERRORS_SCHEMA } from '@angular/core'
 import { Router } from '@angular/router'
 import { NEVER } from 'rxjs'
 import { FormsModule, ReactiveFormsModule } from '@angular/forms'
@@ -18,10 +18,13 @@ import { TranslatePipe } from '../translate.pipe'
 import { MatDialog } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { SearchComponent } from './search.component'
+import { UnderstoodComponent } from './understood/understood.component'
 import { CookiesService } from '../cookies.service'
 import { AnalyticsService } from '../analytics.service'
 import { AnalyticsEventDirective } from '../analytics-event.directive'
-import { bonusCardSearch, changeLanguage, resetLanguage, search } from '../store/app.actions'
+import { bonusCardSearch, changeAssetPack, changeLanguage, resetLanguage, search } from '../store/app.actions'
+import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
+import { tryFanArtFilter } from '../store/fan-art-filter'
 import { LANGUAGES, defaultQuery } from '../store/view-address'
 import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
@@ -36,6 +39,7 @@ describe('SearchComponent', () => {
   let bar: FakeAddressBar
   let cookieJar: { [name: string]: string }
   let component: SearchComponent
+  let dialog: jasmine.SpyObj<MatDialog>
 
   const dispatched = (type: string) => (store.dispatch as jasmine.Spy).calls.allArgs().map(args => args[0])
     .filter(action => action.type === type)
@@ -56,15 +60,20 @@ describe('SearchComponent', () => {
     cookies.hasConsent.and.callFake(() => !!cookieJar.consent)
     analytics = jasmine.createSpyObj('AnalyticsService', ['pageAddress', 'setLanguage'])
     changeDetector = jasmine.createSpyObj('ChangeDetectorRef', ['markForCheck'])
+    dialog = jasmine.createSpyObj('MatDialog', ['open'])
     TestBed.configureTestingModule({
       providers: [
-        provideMockStore({ initialState: { app: { displayedStats: { rulingCards: 0, fanArtCards: 0 } } } }),
+        provideMockStore({ initialState: { app: { displayedStats: { rulingCards: 0, fanArtCards: 0 }, translatedContent: {} } } }),
+        TranslatePipe,
         { provide: CookiesService, useValue: cookies },
-        { provide: MatDialog, useValue: {} },
+        { provide: MatDialog, useValue: dialog },
         { provide: AnalyticsService, useValue: analytics },
         { provide: ADDRESS_BAR, useValue: bar },
         { provide: Router, useValue: { events: NEVER } },
         { provide: ChangeDetectorRef, useValue: changeDetector },
+        // Not rendered, so there is no host element to inject: the component only looks in it for
+        // the chip to focus next.
+        { provide: ElementRef, useValue: new ElementRef(document.createElement('div')) },
       ],
     })
     store = TestBed.inject(MockStore)
@@ -78,8 +87,16 @@ describe('SearchComponent', () => {
     cookieJar = {}
   })
 
+  // A spec that tries the Fan Art Pack filter one way or the other says so itself; every other one
+  // runs with the flag as it is (store/fan-art-filter.ts).
+  afterEach(() => tryFanArtFilter())
+
+  // The filter is hidden. These hold what the form does with it when the flag is set.
   describe('the Fan Art Pack filter', () => {
-    beforeEach(() => open())
+    beforeEach(() => {
+      tryFanArtFilter(true)
+      open()
+    })
 
     it('starts off', () => {
       expect(component.query.fanArt).toBe(false)
@@ -108,6 +125,65 @@ describe('SearchComponent', () => {
       component.toggleFanArt()
 
       expect(cookies.setCookie).not.toHaveBeenCalled()
+    })
+  })
+
+  // The form while the filter is hidden: it has no way to ask for it, and what an address from
+  // before asks for is not taken over.
+  describe('the Fan Art Pack filter, hidden', () => {
+    beforeEach(() => tryFanArtFilter(false))
+
+    it('is not something the form can switch on', () => {
+      open()
+      const searches = dispatched(search.type).length
+      component.toggleFanArt()
+
+      expect(component.query.fanArt).toBe(false)
+      expect(dispatched(search.type).length).toBe(searches)
+      expect(bar.writes).toEqual([])
+    })
+
+    it('is left out of the view an address asks for, and the rest of that view is searched', () => {
+      open('?find=heron&nest=bowl&eggs=2-4&fanart=on&expansion=base,european&lang=de')
+
+      expect(component.query.fanArt).toBe(false)
+      expect(lastSearch().fanArt).toBe(false)
+      expect(lastSearch().main).toBe('heron')
+      expect(lastSearch().nest).toEqual({ bowl: true, cavity: false, ground: false, none: false, platform: false, wild: false })
+      expect(lastSearch().eggs).toEqual({ min: 2, max: 4 })
+      expect(component.eggs).toEqual({ min: 2, max: 4 })
+      expect(component.selectedExpansions).toEqual(['core', 'european'])
+      expect(component.language).toBe('de')
+      expect(dispatched(search.type).every(action => !action.fanArt)).toBe(true)
+    })
+
+    it('searches for everything at an address that asks for the filter alone, and keeps no cookie for it', () => {
+      open('?fanart=on')
+
+      expect(lastSearch()).toEqual({ ...defaultQuery(), type: search.type })
+      expect(cookies.setCookie).not.toHaveBeenCalled()
+      expect(cookies.deleteCookie).not.toHaveBeenCalled()
+    })
+
+    it('is not there for Reset to clear: Reset leaves the address plain', () => {
+      open('?find=heron&fanart=on')
+      component.clearFilter()
+
+      expect(component.query).toEqual(defaultQuery())
+      expect(lastSearch()).toEqual({ ...defaultQuery(), type: search.type })
+      expect(bar.search()).toBe('')
+    })
+
+    it('is not in the view that Back and Forward hand to the form', () => {
+      open('?find=heron')
+      bar.entries = ['?find=owl&fanart=on', '?find=heron']
+      bar.index = 1
+      bar.back()
+
+      expect(component.query.main).toBe('owl')
+      expect(component.query.fanArt).toBe(false)
+      expect(lastSearch().main).toBe('owl')
+      expect(lastSearch().fanArt).toBe(false)
     })
   })
 
@@ -201,6 +277,16 @@ describe('SearchComponent', () => {
       expect(lastSearch()).toEqual({ ...component.query, type: search.type })
     })
 
+    // A sentence in the address (store/sentence-search.ts): the form takes the text as it was typed and the
+    // chips that were removed from it, and no filter of the panel, because a sentence never sets one.
+    it('starts with the sentence it carries and the chips that were removed from it, and no filter set', () => {
+      open('?find=cheap%20wetland%20birds%20that%20tuck&plain=wetland')
+
+      expect(component.query).toEqual({ ...defaultQuery(), main: 'cheap wetland birds that tuck', asText: ['wetland'] })
+      expect(lastSearch()).toEqual({ ...component.query, type: search.type })
+      expect(bar.writes).toEqual([])
+    })
+
     it('takes the bonus cards it names out of the ones on offer', () => {
       open('?bonus=1016,1000&expansion=base')
 
@@ -238,6 +324,8 @@ describe('SearchComponent', () => {
     })
 
     it('stores a set the visitor switches off', () => {
+      // The link's filter is the Fan Art Pack's, which the address has only with the flag set.
+      tryFanArtFilter(true)
       open('?fanart=on')
       component.expansionChange(['core', 'european', 'oceania', 'americas'])
 
@@ -314,6 +402,8 @@ describe('SearchComponent', () => {
     })
 
     it('load the language of the entry, without storing or reporting it', () => {
+      // The filter that makes the second entry is the Fan Art Pack's, which the form has only with the flag set.
+      tryFanArtFilter(true)
       open()
       component.query.main = 'owl'
       component.onQueryChange()
@@ -338,13 +428,231 @@ describe('SearchComponent', () => {
       expect(analytics.setLanguage).not.toHaveBeenCalled()
     })
   })
+
+  // The historical plates are one more value of the "Bird display" select, beside the silhouettes
+  // and the hand-drawn birds.
+  describe('the bird display choice', () => {
+    const packs = () => (store.dispatch as jasmine.Spy).calls.allArgs().map(args => args[0])
+      .filter(action => action.type === changeAssetPack.type).map(action => action.assetPack)
+
+    it('offers the silhouettes first and the historical plates last', () => {
+      open()
+
+      expect(component.assetPacks).toEqual([
+        { value: 'silhouette', display: 'Silhouettes' },
+        { value: 'robbie', display: 'Robbie\'s birds' },
+        { value: 'plates', display: 'Historical plates' },
+      ])
+    })
+
+    it('is on the silhouettes for a visitor who has chosen nothing', () => {
+      open()
+
+      expect(component.assetPack).toBe('silhouette')
+      expect(component.currentAssetPackDisplay()).toBe('Silhouettes')
+    })
+
+    it('shows the plates when they are chosen, and remembers the choice on the device', () => {
+      open()
+      component.assetPackChange('plates')
+
+      expect(component.assetPack).toBe('plates')
+      expect(component.currentAssetPackDisplay()).toBe('Historical plates')
+      expect(packs()).toEqual(['plates'])
+      expect(cookies.setCookie).toHaveBeenCalledOnceWith('assetPack', 'plates', 180)
+    })
+
+    // Like the two other packs: the dialog says what the pictures are and that they are not the game's art.
+    it('opens the pack\'s dialog for the plates', () => {
+      open()
+      component.assetPackChange('plates')
+
+      expect(dialog.open).toHaveBeenCalledTimes(1)
+      expect(dialog.open.calls.mostRecent().args[0]).toBe(AssetPackDialogComponent)
+      expect(dialog.open.calls.mostRecent().args[1].data).toEqual({ assetPack: 'plates' })
+    })
+
+    it('goes back to the silhouettes when they are chosen again, forgets the choice and opens no dialog', () => {
+      open()
+      component.assetPackChange('plates')
+      component.assetPackChange('silhouette')
+
+      expect(component.assetPack).toBe('silhouette')
+      expect(packs()).toEqual(['plates', 'silhouette'])
+      expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('assetPack')
+      expect(dialog.open).toHaveBeenCalledTimes(1)
+    })
+
+    it('comes back with the plates for a visitor who chose them before', () => {
+      cookieJar = { assetPack: 'plates' }
+      open()
+
+      expect(component.assetPack).toBe('plates')
+    })
+
+    it('leaves the two other packs as they were: stored, dispatched, and announced', () => {
+      open()
+      component.assetPackChange('robbie')
+
+      expect(packs()).toEqual(['robbie'])
+      expect(cookies.setCookie).toHaveBeenCalledOnceWith('assetPack', 'robbie', 180)
+      expect(dialog.open).toHaveBeenCalledTimes(1)
+      expect(dialog.open.calls.mostRecent().args[0]).toBe(AssetPackDialogComponent)
+      expect(dialog.open.calls.mostRecent().args[1].data).toEqual({ assetPack: 'robbie' })
+
+      component.assetPackChange('silhouette')
+      expect(packs()).toEqual(['robbie', 'silhouette'])
+      expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('assetPack')
+      expect(dialog.open).toHaveBeenCalledTimes(1)
+    })
+
+    it('is one choice: the plates replace another pack rather than adding to it', () => {
+      open()
+      component.assetPackChange('robbie')
+      component.assetPackChange('plates')
+      component.assetPackChange('silhouette')
+
+      expect(packs()).toEqual(['robbie', 'plates', 'silhouette'])
+      expect(cookies.setCookie.calls.allArgs()).toEqual([['assetPack', 'robbie', 180], ['assetPack', 'plates', 180]])
+    })
+
+    it('names a pack in the site\'s language as soon as the language file says how, and in English until then', () => {
+      open()
+      expect(component.assetPackName('Historical plates')).toBe('Historical plates')
+
+      store.setState({ app: {
+        displayedStats: { rulingCards: 0, fanArtCards: 0 },
+        translatedContent: { 'Historical plates': { Translated: 'Historische Bildtafeln' } },
+      } })
+      expect(component.assetPackName('Historical plates')).toBe('Historische Bildtafeln')
+      expect(component.assetPackName('Silhouettes')).toBe('Silhouettes')
+    })
+
+    it('is not a filter: it changes no search, and Reset leaves it alone', () => {
+      open()
+      const searches = () => (store.dispatch as jasmine.Spy).calls.allArgs().filter(args => args[0].type === search.type).length
+      const before = searches()
+      component.assetPackChange('plates')
+      expect(searches()).toBe(before)
+
+      component.clearFilter()
+      expect(component.assetPack).toBe('plates')
+      expect(packs()).toEqual(['plates'])
+      expect(cookies.deleteCookie).not.toHaveBeenCalled()
+    })
+  })
+
+  // The chips under the search box (see sentence-search.ts). Removing one never touches a filter of
+  // the form: it only tells the reducer to leave those words to the text search.
+  describe('a chip removed from a sentence', () => {
+    const type = (text: string) => {
+      component.query.main = text
+      component.onQueryChange()
+    }
+
+    beforeEach(() => open())
+
+    it('starts with no phrase turned back into text', () => {
+      expect(lastSearch().asText).toEqual([])
+    })
+
+    it('searches again with the chip\'s words as plain text, and the form as it was', () => {
+      type('cheap wetland birds that tuck')
+      const before = lastSearch()
+      component.readAsText('wetland', 1)
+
+      expect(lastSearch().asText).toEqual(['wetland'])
+      expect({ ...lastSearch(), asText: [] }).toEqual({ ...before, asText: [] })
+      expect(component.query.main).toBe('cheap wetland birds that tuck')
+    })
+
+    it('keeps it as text while its words are still in the box', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+      component.readAsText('cheap', 0)
+      type('cheap wetland birds that tuck cards')
+
+      expect(lastSearch().asText).toEqual(['wetland', 'cheap'])
+    })
+
+    it('forgets it once its words are edited away', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+      component.readAsText('cheap', 0)
+      type('cheap forest birds that tuck')
+
+      expect(lastSearch().asText).toEqual(['cheap'])
+    })
+
+    it('forgets all of them when the box is cleared', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+      type('')
+      type('wetland birds under 30cm')
+
+      expect(lastSearch().asText).toEqual([])
+    })
+
+    it('forgets them on Reset', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+      component.clearFilter()
+
+      expect(lastSearch().asText).toEqual([])
+      expect(lastSearch().main).toBe('')
+      expect(bar.search()).toBe('')
+    })
+
+    // The view in the address (ViewAddressService): the sentence is the search text, as it was typed, and
+    // a removed chip is a step of its own beside it.
+    it('writes the sentence to the address as it was typed, and nothing for the filters it was read as', () => {
+      type('Cheap wetland birds, that tuck')
+
+      expect(bar.search()).toBe('?find=Cheap%20wetland%20birds,%20that%20tuck')
+    })
+
+    it('writes a removed chip to the address as a step of its own, which Back undoes and Forward repeats', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+
+      expect(bar.entries).toEqual([
+        '', '?find=cheap%20wetland%20birds%20that%20tuck', '?find=cheap%20wetland%20birds%20that%20tuck&plain=wetland',
+      ])
+
+      bar.back()
+
+      expect(component.query.asText).toEqual([])
+      expect(lastSearch().asText).toEqual([])
+      expect(lastSearch().main).toBe('cheap wetland birds that tuck')
+
+      bar.forward()
+
+      expect(lastSearch().asText).toEqual(['wetland'])
+    })
+
+    it('takes a forgotten chip out of the address with the letter that took its words out of the box', () => {
+      type('cheap wetland birds that tuck')
+      component.readAsText('wetland', 1)
+      component.readAsText('cheap', 0)
+      type('cheap forest birds that tuck')
+
+      expect(bar.search()).toBe('?find=cheap%20forest%20birds%20that%20tuck&plain=cheap')
+    })
+  })
 })
+
+// What the page hands to the search form: the question of a first visit.
+@Component({
+  selector: 'app-page-with-question',
+  template: '<app-search class="with-question"><section class="handed-in">May we count your visit?</section></app-search>',
+  standalone: false,
+})
+class PageWithQuestionComponent {}
 
 // Rendered for real this time, because the keyboard handling lives in the template: the toggle is a
 // span with role="button", so Enter and Space both have to be wired up by hand.
 describe('SearchComponent template', () => {
   let fixture: ComponentFixture<SearchComponent>
-  let toggle: HTMLElement
   let cookies: jasmine.SpyObj<CookiesService>
   let sendEvent: jasmine.Spy
 
@@ -358,14 +666,16 @@ describe('SearchComponent template', () => {
         MatChipsModule, MatExpansionModule, MatFormFieldModule, MatInputModule, MatIconModule,
         MatSelectModule, MatTooltipModule, NgxSliderModule,
       ],
-      declarations: [SearchComponent, TranslatePipe, AnalyticsEventDirective],
+      declarations: [SearchComponent, UnderstoodComponent, TranslatePipe, PageWithQuestionComponent, AnalyticsEventDirective],
       providers: [
+        TranslatePipe,
         provideMockStore({ initialState: { app: {
           activeBonusCards: [], bonusCards: [], translatedContent: {},
           displayedStats: { rulingCards: 0, fanArtCards: 255 },
         } } }),
+        TranslatePipe,
         { provide: CookiesService, useValue: cookies },
-        { provide: MatDialog, useValue: {} },
+        { provide: MatDialog, useValue: jasmine.createSpyObj('MatDialog', ['open']) },
         { provide: AnalyticsService, useValue: { pageAddress: () => {}, sendEvent } },
         { provide: ADDRESS_BAR, useValue: new FakeAddressBar() },
         { provide: Router, useValue: { events: NEVER } },
@@ -375,41 +685,197 @@ describe('SearchComponent template', () => {
     })
     fixture = TestBed.createComponent(SearchComponent)
     fixture.detectChanges()
-    toggle = fixture.nativeElement.querySelector('.fan-art-toggle')
   })
 
-  const press = (key: string) => {
-    const event = new KeyboardEvent('keydown', { key, cancelable: true, bubbles: true })
-    toggle.dispatchEvent(event)
+  afterEach(() => tryFanArtFilter())
+
+  /** The form drawn anew, with the Fan Art Pack filter shown or hidden (store/fan-art-filter.ts). */
+  const drawnWithFilter = (shown: boolean) => {
+    fixture.destroy()
+    tryFanArtFilter(shown)
+    fixture = TestBed.createComponent(SearchComponent)
     fixture.detectChanges()
-    return event
   }
 
-  it('shows the count of birds on display that have a Fan Art card', () => {
-    expect(toggle.textContent).toContain('Fan Art Pack')
-    expect(toggle.querySelector('.fan-art-count').textContent.trim()).toBe('255')
+  // The filter is hidden. These hold its switch as it is when the flag is set.
+  describe('the Fan Art Pack switch', () => {
+    let toggle: HTMLElement
+
+    beforeEach(() => {
+      drawnWithFilter(true)
+      toggle = fixture.nativeElement.querySelector('.fan-art-toggle')
+    })
+
+    const press = (key: string) => {
+      const event = new KeyboardEvent('keydown', { key, cancelable: true, bubbles: true })
+      toggle.dispatchEvent(event)
+      fixture.detectChanges()
+      return event
+    }
+
+    it('shows the count of birds on display that have a Fan Art card', () => {
+      expect(toggle.textContent).toContain('Fan Art Pack')
+      expect(toggle.querySelector('.fan-art-count').textContent.trim()).toBe('255')
+    })
+
+    it('toggles on click, and reports its state', () => {
+      expect(toggle.getAttribute('aria-pressed')).toBe('false')
+      toggle.click()
+      fixture.detectChanges()
+
+      expect(fixture.componentInstance.query.fanArt).toBe(true)
+      expect(toggle.getAttribute('aria-pressed')).toBe('true')
+    })
+
+    it('toggles on Enter', () => {
+      press('Enter')
+
+      expect(fixture.componentInstance.query.fanArt).toBe(true)
+    })
+
+    it('toggles on Space without scrolling the page', () => {
+      const event = press(' ')
+
+      expect(fixture.componentInstance.query.fanArt).toBe(true)
+      expect(event.defaultPrevented).toBe(true)
+    })
+
+    it('stands between the promo packs and Reset, and is a stop for Tab', () => {
+      const wrapper: HTMLElement = fixture.nativeElement.querySelector('.fan-art-wrapper')
+
+      expect(wrapper.previousElementSibling.querySelector('[aria-label="Toggle Birds of U.S.A."]')).not.toBeNull()
+      expect(wrapper.nextElementSibling.getAttribute('aria-label')).toBe('Reset all filters')
+      expect(toggle.tabIndex).toBe(0)
+    })
   })
 
-  it('toggles on click, and reports its state', () => {
-    expect(toggle.getAttribute('aria-pressed')).toBe('false')
-    toggle.click()
-    fixture.detectChanges()
+  describe('with the Fan Art Pack filter hidden', () => {
+    const form = () => fixture.nativeElement as HTMLElement
 
-    expect(fixture.componentInstance.query.fanArt).toBe(true)
-    expect(toggle.getAttribute('aria-pressed')).toBe('true')
+    beforeEach(() => drawnWithFilter(false))
+
+    it('draws no switch, no count and no row for it', () => {
+      expect(form().querySelector('.fan-art-toggle, .fan-art-wrapper, .fan-art-count')).toBeNull()
+      expect(form().querySelector('[appanalyticsevent="Toggle fan art"]')).toBeNull()
+      expect(form().querySelector('[aria-pressed]')).toBeNull()
+    })
+
+    it('says nothing of the pack, to the eye or to a screen reader', () => {
+      const said = [
+        form().textContent,
+        ...Array.from(form().querySelectorAll('*')).flatMap(el => Array.from(el.attributes).map(attribute => attribute.value)),
+      ].join(' ')
+
+      expect(said).not.toMatch(/fan\s*art|palette/i)
+      expect(form().textContent).not.toContain('255')
+    })
+
+    it('has Reset right after the promo packs, with no stop for Tab between them', () => {
+      const packs: HTMLElement = form().querySelector('[aria-label="Toggle Birds of U.S.A."]').closest('div')
+      const reset: HTMLElement = form().querySelector('button[aria-label="Reset all filters"]')
+
+      expect(packs.nextElementSibling).toBe(reset)
+      expect(packs.querySelector('[tabindex], button, a, input, select')).toBeNull()
+    })
+
+    it('keeps the "Bird display" select between the promo packs and Reset when the search text is "images"', () => {
+      const input: HTMLInputElement = form().querySelector('mat-panel-title input')
+      input.value = 'images'
+      input.dispatchEvent(new Event('input'))
+      fixture.detectChanges()
+      const packs: HTMLElement = form().querySelector('[aria-label="Toggle Birds of U.S.A."]').closest('div')
+
+      expect(packs.nextElementSibling.classList).toContain('assetPack-wrapper')
+      expect(packs.nextElementSibling.nextElementSibling.getAttribute('aria-label')).toBe('Reset all filters')
+    })
   })
 
-  it('toggles on Enter', () => {
-    press('Enter')
+  // The plates have no control of their own in the panel. They are a value of the "Bird display"
+  // select, which is only there while the search text is `images`.
+  describe('the bird display select', () => {
+    const select = () => fixture.nativeElement.querySelector('.assetPack-select') as HTMLElement
+    const type = (text: string) => {
+      const input: HTMLInputElement = fixture.nativeElement.querySelector('mat-panel-title input')
+      input.value = text
+      input.dispatchEvent(new Event('input'))
+      fixture.detectChanges()
+    }
+    // ngModel hands the select its value a tick after it is drawn.
+    const settle = async () => {
+      await fixture.whenStable()
+      fixture.detectChanges()
+    }
+    // The open list is a popover of its own, outside the form field.
+    const options = () => Array.from(document.querySelectorAll<HTMLElement>('mat-option'))
+    const optionNames = async () => {
+      (select().querySelector('.mat-mdc-select-trigger') as HTMLElement).click()
+      fixture.detectChanges()
+      await settle()
+      return options().map(option => option.textContent.trim())
+    }
+    /** The name the closed field shows. */
+    const fieldName = () => select().querySelector('.mat-mdc-select-value-text').textContent.trim()
+    /** What the store holds once a language file has arrived (`{}` in English). */
+    const languageFile = (translatedContent: { [key: string]: { Translated: string } }) => {
+      TestBed.inject(MockStore).setState({ app: {
+        activeBonusCards: [], bonusCards: [], displayedStats: { rulingCards: 0, fanArtCards: 255 }, translatedContent,
+      } })
+      fixture.detectChanges()
+    }
 
-    expect(fixture.componentInstance.query.fanArt).toBe(true)
-  })
+    it('leaves the panel without a switch or a credits button for the plates', () => {
+      expect(fixture.nativeElement.querySelector('.plates-toggle, .plates-credits, .plates-wrapper')).toBeNull()
+      expect(fixture.nativeElement.textContent).not.toMatch(/historical plates|(picture|plate) credits/i)
+    })
 
-  it('toggles on Space without scrolling the page', () => {
-    const event = press(' ')
+    it('is not there until the search text is "images"', () => {
+      expect(select()).toBeNull()
 
-    expect(fixture.componentInstance.query.fanArt).toBe(true)
-    expect(event.defaultPrevented).toBe(true)
+      type('images')
+      expect(select()).not.toBeNull()
+
+      type('image')
+      expect(select()).toBeNull()
+    })
+
+    it('lists the silhouettes first and the historical plates last', async () => {
+      type('images')
+      await settle()
+
+      expect(fieldName()).toBe('Silhouettes')
+      expect(await optionNames()).toEqual(['Silhouettes', 'Robbie\'s birds', 'Historical plates'])
+    })
+
+    it('names the plates in the site\'s language, and leaves the other names as they are', async () => {
+      languageFile({ 'Historical plates': { Translated: 'Historische Bildtafeln' } })
+      type('images')
+      await settle()
+
+      expect(await optionNames()).toEqual(['Silhouettes', 'Robbie\'s birds', 'Historische Bildtafeln'])
+    })
+
+    // The select can be on screen before the language file is there (a page opened at
+    // `?find=images` draws it at once) and while the language is changed in the same panel. A
+    // name that went through the pure `translate` pipe stayed as it was drawn.
+    it('follows the language while it is on screen, in the closed field and in the list', async () => {
+      type('images')
+      await settle()
+      await optionNames()
+      options()[2].click()
+      fixture.detectChanges()
+      await settle()
+      expect(fieldName()).toBe('Historical plates')
+
+      languageFile({ 'Historical plates': { Translated: 'Historische Bildtafeln' } })
+      expect(fieldName()).toBe('Historische Bildtafeln')
+      expect(await optionNames()).toEqual(['Silhouettes', 'Robbie\'s birds', 'Historische Bildtafeln'])
+
+      // Back to English with the list still open.
+      languageFile({})
+      expect(options().map(option => option.textContent.trim()))
+        .toEqual(['Silhouettes', 'Robbie\'s birds', 'Historical plates'])
+      expect(fieldName()).toBe('Historical plates')
+    })
   })
 
   // The search field and its clear button are inside the panel's header, and the header opens or
@@ -886,6 +1352,173 @@ describe('SearchComponent template', () => {
         fixture.detectChanges()
       }
       expect(told()).toEqual([])
+    })
+  })
+
+  // The chips under the search box. The mock store stands in for the reducer: it says how the box was
+  // read, before and after a chip is removed.
+  describe('the chips of a sentence', () => {
+    const CHEAP = { words: 'cheap', label: [{ key: 'food cost' }, { text: '≤ 1' }] }
+    const WETLAND = { words: 'wetland', label: [{ key: 'Wetland' }] }
+    const reading = (chips: typeof CHEAP[]) => ({ app: {
+      activeBonusCards: [], bonusCards: [], translatedContent: {},
+      displayedStats: { rulingCards: 0, fanArtCards: 255 },
+      understood: chips && { chips, text: 'tuck', either: false, unused: '' },
+    } })
+    const chips = (): HTMLButtonElement[] => Array.from(fixture.nativeElement.querySelectorAll('button.understood-chip'))
+    const show = (understood: typeof CHEAP[]) => {
+      TestBed.inject(MockStore).setState(reading(understood))
+      fixture.detectChanges()
+    }
+    // Removes the chip at `index`; the store then answers with what is left.
+    const remove = async (index: number, left: typeof CHEAP[]) => {
+      chips()[index].focus()
+      chips()[index].click()
+      show(left)
+      await fixture.whenStable()
+    }
+
+    beforeEach(() => {
+      // Focus only moves in a document.
+      document.body.appendChild(fixture.nativeElement)
+      fixture.componentInstance.query.main = 'cheap wetland birds that tuck'
+    })
+
+    afterEach(() => fixture.nativeElement.remove())
+
+    it('are not there until the search is read as a sentence', () => {
+      expect(chips()).toEqual([])
+
+      show([CHEAP, WETLAND])
+
+      expect(chips().length).toBe(2)
+    })
+
+    // The page pulls the two links that follow the form up into the room the form keeps under its
+    // panel, and that room is the row's too. The page's stylesheet cannot see into the form, so the
+    // form says on itself whether its row shows anything, and the links follow it in the flow then.
+    it('are told of on the form itself, for as long as the row shows anything', () => {
+      const form: HTMLElement = fixture.nativeElement
+      expect(form.classList).not.toContain('with-chips')
+
+      show([CHEAP, WETLAND])
+      expect(form.classList).toContain('with-chips')
+      expect(form.querySelector('app-understood .understood')).toBeTruthy()
+
+      show(null)
+      expect(form.classList).not.toContain('with-chips')
+      expect(form.querySelector('app-understood .understood')).toBeNull()
+    })
+
+    it('are told of when the row holds no chip and only a note about the words', () => {
+      const form: HTMLElement = fixture.nativeElement
+      const note = (understood: { chips: typeof CHEAP[], text: string, either: boolean, unused: string }) => {
+        TestBed.inject(MockStore).setState({ app: { ...reading(null).app, understood } })
+        fixture.detectChanges()
+      }
+
+      note({ chips: [], text: 'white stork', either: false, unused: 'eggs' })
+      expect(form.classList).toContain('with-chips')
+      expect(form.querySelectorAll('app-understood .understood-note').length).toBe(2)
+
+      // A reading with nothing to say draws no row, and the form says nothing.
+      note({ chips: [], text: '', either: false, unused: '' })
+      expect(form.classList).not.toContain('with-chips')
+      expect(form.querySelector('app-understood .understood')).toBeNull()
+    })
+
+    it('sit outside the panel header, which is a button itself', () => {
+      show([CHEAP, WETLAND])
+
+      expect(chips()[0].closest('mat-expansion-panel-header')).toBeNull()
+      expect(chips()[0].closest('mat-expansion-panel')).toBeNull()
+    })
+
+    it('turn their words into plain text when removed', () => {
+      show([CHEAP, WETLAND])
+      chips()[1].click()
+
+      expect(fixture.componentInstance.query.asText).toEqual(['wetland'])
+    })
+
+    it('pass the focus to the chip that takes the removed one\'s place', async () => {
+      show([CHEAP, WETLAND])
+      await remove(0, [WETLAND])
+
+      expect(document.activeElement).toBe(chips()[0])
+    })
+
+    it('pass the focus to the chip before when the last one is removed', async () => {
+      show([CHEAP, WETLAND])
+      await remove(1, [CHEAP])
+
+      expect(document.activeElement).toBe(chips()[0])
+    })
+
+    it('pass the focus to the search box when none is left', async () => {
+      show([WETLAND])
+      await remove(0, null)
+
+      expect(chips()).toEqual([])
+      expect(document.activeElement).toBe(fixture.nativeElement.querySelector('mat-panel-title input'))
+    })
+
+    it('leave the search box alone when a finger removed the last one: a phone would open its keyboard', async () => {
+      show([WETLAND])
+      chips()[0].focus()
+      chips()[0].dispatchEvent(new PointerEvent('pointerdown', { pointerType: 'touch', bubbles: true }))
+      chips()[0].click()
+      show(null)
+      await fixture.whenStable()
+
+      expect(chips()).toEqual([])
+      expect(fixture.componentInstance.query.asText).toEqual(['wetland'])
+      expect(document.activeElement).not.toBe(fixture.nativeElement.querySelector('mat-panel-title input'))
+    })
+
+    it('still pass the focus to the next chip after a tap', async () => {
+      show([CHEAP, WETLAND])
+      chips()[0].focus()
+      chips()[0].dispatchEvent(new PointerEvent('pointerdown', { pointerType: 'touch', bubbles: true }))
+      chips()[0].click()
+      show([WETLAND])
+      await fixture.whenStable()
+
+      expect(document.activeElement).toBe(chips()[0])
+    })
+  })
+
+  // On a first visit the page hands the form its question about counting the visit. Laid out by the
+  // page it stood over the right end of the row of chips and took the clicks meant for a chip there.
+  // The form gives both their place under the panel, so they have to be children of one box, in the
+  // order they are read in: the row, then the question.
+  describe('what the page hands to the form', () => {
+    let page: ComponentFixture<PageWithQuestionComponent>
+    let below: HTMLElement
+
+    beforeEach(() => {
+      page = TestBed.createComponent(PageWithQuestionComponent)
+      page.detectChanges()
+      below = page.nativeElement.querySelector('.search-area > .below-panel')
+    })
+
+    it('stands under the panel, in one box with the row of chips and after it', () => {
+      expect(below).toBeTruthy()
+      expect(Array.from(below.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood', 'section'])
+      expect(below.previousElementSibling.tagName.toLowerCase()).toBe('mat-expansion-panel')
+    })
+
+    it('is outside the panel and its header, which is a button itself', () => {
+      const handedIn = page.nativeElement.querySelector('.handed-in')
+
+      expect(handedIn.closest('mat-expansion-panel')).toBeNull()
+      expect(handedIn.closest('mat-expansion-panel-header')).toBeNull()
+    })
+
+    it('leaves the box holding only the row when the page hands in nothing', () => {
+      const own: HTMLElement = fixture.nativeElement.querySelector('.search-area > .below-panel')
+
+      expect(Array.from(own.children).map(el => el.tagName.toLowerCase())).toEqual(['app-understood'])
     })
   })
 })

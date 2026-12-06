@@ -1,0 +1,899 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Poecile gambeli",
+   "fact": "big1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A white line runs through the side of its black cap. That tells it from every other North American chickadee: theirs is a solid black cap.",
+   "key_sha256": "eedb9ba99e67930fa3f83ecfb5f16fbe9b3276b666608f2cce554b734fe1fd21",
+   "note": "Grounds: \"marked with a […].\" The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "big1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: a conspicuous white stripe over the eye, in the black cap, usually meeting the stripe of the other side across the forehead.",
+   "key_sha256": "dcb33e23da82d91e2c332a9bc2766095b0c06fb207e2110e9ca108a96f8bdd42",
+   "note": "\"A conspicuous white superciliary stripe in the black cap, usually meeting its fellow across forehead\": 'superciliary' is rendered as 'over the eye' and the 'usually' is kept. The source is Coues, 1903, as the line names it.",
+   "rests_on": [
+    "stripe"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small songbird of the tit family, and a bird of the mountains.",
+   "key_sha256": "ddd9931d8f09fc24da97bd63f23c0f31d32a84f2dcc9af7ff8cf975fc25c63db",
+   "note": "\"a small songbird […]\" and \"Common inhabitants of […]\" carry both halves of the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a very active bird: it grasps small twigs and often hangs upside down.",
+   "key_sha256": "36ac5dc1e2bd5a1c661bbe27bb55297fbe510ca86baca25a100e23380125c3d9",
+   "note": "\"very active birds […]\": the 'often' is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 13–15 cm",
+   "key_sha256": "6cbf836a41ebfa063e7e0e4a0ef0157d93e9bd5f597167c066e336bfda08572b",
+   "note": "\"the overall length […])\": the span and unit match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, a typical adult: 19 cm",
+   "key_sha256": "1ec95fa0dca76e5360d5911a4bea722625bc31575df05a440e39efde2501c34a",
+   "note": "\"The typical adult […])\": the figure is the wingspan and 'typical adult' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female alike have a black cap, a black stripe behind the eye and white eyebrows.",
+   "key_sha256": "bfdb123b455fa02b9c60c1a0e4da17ae827bc3b5cbebf1c1b7b8edb699800678",
+   "note": "\"Adults of both […]\" carries 'male and female alike' and each mark.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The back and flanks are grey and the underparts a paler grey; the bill is short and black, and there is a black bib.",
+   "key_sha256": "e90b5ffa819ab1ae5518b944c27889ff49f34e60f1624e77eb3185bbe22c9874",
+   "note": "\"backs and flanks […] ... paler gray underparts; ... a short black […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in mountain country, at many heights and in many kinds of ecosystem.",
+   "key_sha256": "421fdef491e624ac3358b61e1779154d656e44b197598f6dc332efc20ac62ff5",
+   "note": "\"live across a […]\" is plainly restated as many heights and many kinds of ecosystem in mountain country.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: chiefly in alpine regions.",
+   "key_sha256": "63329de19bfbc1869bd82a805b297e764e7951afb961a6011a3276810150c5bd",
+   "note": "\"chiefly in alpine regions\": the 'chiefly' is kept, and the source is Coues, 1903, as the line names it.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in towns seem to get used to new things quickly, which may let the species nest well among people.",
+   "key_sha256": "e42b9c01e80b3525ca639e903dfadff5bd3ee48ff1bb015ab2e7593bdf8ce83e",
+   "note": "\"appear to be […]\". The line keeps both hedges as \"seem\" and \"may\".",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer and the breeding season it eats mainly insects; it takes seeds all year, of conifers and of other plants.",
+   "key_sha256": "d6b6ce1c7b61b6fd6c0fc72aa87876c63fe83a6cae39012fde4a15737434476a",
+   "note": "\"primary diet is […]\". The line matches this.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It clings to tree trunks and to the underside of branches, searching the bark for food, and hammers seeds open with its beak.",
+   "key_sha256": "00108ed89c9a7d3810f57f5bd42382997ea0d286dadb398e3d5f8f1be4318748",
+   "note": "\"cling to the […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many kinds of insects: the article names beetles, caterpillars, pupae and insect eggs, and counts spiders with them.",
+   "key_sha256": "66ce3fe0841f0bc9b079b91bc1a8ad71bef9fe7ac3459bee29300ab98183379a",
+   "note": "\"a wide variety […]\" and \"include caterpillars, beetles […]\". The line gives the same list and makes clear that spiders are counted with them.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only 30 per cent of its food is plants; the rest is insects. Eating so many, it helps to keep insect numbers in check.",
+   "key_sha256": "02ca38f01db244edb4cf749fc9ffd1f7ac864794b7b78738c740ea3286eed947",
+   "note": "\"only 30 percent […]\" and \"help to manage […]\". The line matches both.",
+   "rests_on": [
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s7"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 5–9 eggs",
+   "key_sha256": "a33f434b2e6062545f0a05b185e93e6e7edb9722a38c938eba5f0b1750dcbf8c",
+   "note": "The ground says \"the average clutch […]\". The figure drops \"average\" and can be read as the full range of clutch sizes."
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 14 days",
+   "key_sha256": "cee26d8f64b648c0c58903adb11f87a3168b6a0a63b0c435eea538375a3340a8",
+   "note": "\"Incubation by the […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "nestdays",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the young stay in the nest: 21 days",
+   "key_sha256": "abcf272ac7ba821360fe77374da2b59b434e0dfc4db104f895ff1967cb9a2ead",
+   "note": "\"stay in the […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds its nest in a cavity. Nests are commonly found in wood; but it cannot dig into wood that has not gone soft, so it also uses holes that formed by themselves or that another species made.",
+   "key_sha256": "a45191d87dfd4f0f695a55fca8b8982dd96ae935f2fdfb775491d8e57d172f1e",
+   "note": "\"build their nests […]\", \"common to find nests... in wood\", \"cannot burrow into […]\". The line matches all of these.",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on average between 13 and 27 centimetres deep, and may be used for several years.",
+   "key_sha256": "45173e625744e551e3e13f8c7a88df8c501c3bc6d0ba68417fdde133d942382d",
+   "note": "\"average depth... falls between 13 […]\" and \"may use a […]\". The line keeps both \"average\" and \"may\".",
+   "rests_on": [
+    "wp:Nesting/p1/s6",
+    "wp:Nesting/p1/s7"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white with speckles the colour of terracotta; now and then one has no such colour at all.",
+   "key_sha256": "3d139499b10611c1f3e44fefae2e09325ce5eafe5aca1112c68cfb0106c218d0",
+   "note": "Matches \"white, but are […]\" and \"Occasionally ... an egg without […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair raises one or two broods a year. The female sits on the eggs, and both parents feed the young in the nest.",
+   "key_sha256": "17a4e933a4508fce3edcc96f100df08c6cc7aeef79dca0a3fa8d4fd408206e6a",
+   "note": "Carried by \"producing 1 to […]\", \"Incubation by the female\" and \"stay in […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It goes about in small groups or in pairs; once breeding is over it may join feeding flocks of several species.",
+   "key_sha256": "e2f17130a3fa8a37da2dc5c1066543c698a693ef71a1c83e4ec7a973eee76c6b",
+   "note": "Matches \"travel in pairs […]\", and keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds often leave the groups of adults to feed in summer, and come back to flock with the older birds in winter.",
+   "key_sha256": "68afc2c8168903c0b173500c59afc05f4cfe662a07dfa90f3e1868f3af42ec98",
+   "note": "Matches \"Juvenile birds often […]\", and keeps \"often\".",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "When a female picks a mate, the more dominant male tends to win: a big male that calls loudly is chosen over smaller, quieter ones.",
+   "key_sha256": "8bcd348570038675dbda6662fceced480605501ec6a644f0b7718f142e703ff8",
+   "note": "The source says loud, large males \"tend to be chosen\". The line's second clause, \"is chosen over smaller, quieter ones\", drops that hedge and can be read as a firm rule."
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hides food for later (food-caching), and some evidence points to a sense of place for where the food is hidden.",
+   "key_sha256": "2e497a19cf7e2f730193fcca4717fb6a26467999a69faaccf8c476220d8159de",
+   "note": "The grounds name \"behaviors like food-caching\" and say \"There is some […]\"; the line keeps \"some evidence\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recent studies indicate that black-capped chickadees get the upper hand over it where the two flock together.",
+   "key_sha256": "c162039d0cc42d56c8f7d3ca52ae43aa26269f7a6a9c7824c2a6b826a519f53b",
+   "note": "Matches \"Recent studies have […]\".",
+   "rests_on": [
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common in mountain country in the west of Canada and the United States. Its range reaches from California and the Rocky Mountain States of the United States north to the southern Yukon.",
+   "key_sha256": "99e393f4109117f7c385d335440a8ae2bda02f6061857c720c37ed4e584a80fd",
+   "note": "Matches \"Common inhabitants of […]\" and \"range extends from […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: from the eastern foot-hills of the Rocky Mountains to the Pacific, and from British Columbia to Lower California.",
+   "key_sha256": "7edf283b0285436ecfeb45cd4892db5271fbeaa6784ced5a7c7cf59c64d52122",
+   "note": "The ground is Coues, Key to North American Birds, 1903: \"from Eastern foot-hills of the Rocky Mts. to the Pacific, British Columbia to Lower California\". Leaving out \"chiefly in alpine regions\" is an omission, not a fault.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whether it migrates is not well recorded: a few birds may go downhill to the foothills for the winter and uphill again for the summer.",
+   "key_sha256": "056464ff8dcec27fb647cc35116e1b55f28dc743988c7eaa7cf0e6f9e3a8cba3",
+   "note": "Matches \"A few mountain […]\", and keeps \"a few\" and \"may\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of its whole family that most are hardy birds that bear the hard winter without trouble, and so none truly migrates.",
+   "key_sha256": "f8f2566ede5c8eca10878a218406b915142b286cd71e76bff21e7aba55c0a92c",
+   "note": "The 1903 Coues book says of the family: \"Most of them are hardy birds, enduring the rigors of winter without inconvenience, and consequently none are properly migratory.\" The line keeps both \"most\" and \"properly\" (as \"truly\").",
+   "rests_on": [
+    "hardy",
+    "H:fam"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it common in the mountains where it lives.",
+   "key_sha256": "68ee42e98720835edf62fc71937a8983b77bff0c124654a05f644e3b25925ba2",
+   "note": "Wikipedia says \"Common inhabitants of […]\", which carries \"common in the mountains where it lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it can live is often set by nesting places: its populations keep to spots with good sites and plenty of cavities.",
+   "key_sha256": "f370d8c6b801c7847275b5eeebc3e3b8cc275d2f56b6d697398a7f53e9070e05",
+   "note": "The source says populations \"are often […]\". The line keeps \"often\", and the clause after the colon only explains it.",
+   "rests_on": [
+    "wp:Nesting/p1/s8"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Listen to its song and you may hear the word “Cheeseburger”, whistled.",
+   "key_sha256": "e49c509d280f18ee07c82aaf872de4825f0a3d329ca80c8dce2acc7422a6dba6",
+   "note": "The source says \"Their song sounds […]'.\" The line's \"you may hear\" adds nothing.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inside the nest the female builds a seal for the entrance, out of fur and other things she collects.",
+   "key_sha256": "8c577107732fa7550a0d0636e22020c33ed9bce51acfa07cc2731a0d2b59d150",
+   "note": "The source says the female \"builds a seal […]\". \"Such as\" carries \"fur and other things\".",
+   "rests_on": [
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When she is away from the nest, the seal protects her newly laid eggs. If the hole is large she may also use such things to insulate the nest.",
+   "key_sha256": "c1569322edecff34113d748346b2c5cf7747d7b02ec7dcd26d59b414031575fd",
+   "note": "The source says the seal is \"protection for her […]\" and she \"also may […]\". The line keeps \"may\".",
+   "rests_on": [
+    "wp:Nesting/p1/s4",
+    "wp:Nesting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of the whole family of titmice and chickadees that they take very little notice of people, and eat everything.",
+   "key_sha256": "2fb2b2cac2355fb5c481c28e4dd579026d6dfb491d6174bf50170b4067cf6e7b",
+   "note": "The 1903 Coues book, of the family Paridæ, says \"very heedless of man’s presence; and eat everything\", which matches the line.",
+   "rests_on": [
+    "ditty",
+    "H:fam"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its second scientific name, gambeli, honours the naturalist William Gambel.",
+   "key_sha256": "201ac42958a2c51d39352e19d3b640a29df62df675f0b3b2508e95faa15a5e35",
+   "note": "The source says \"The specific name […].\" The specific name is the second part of the scientific name, gambeli.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: named for Wm. Gambel, who first described it, as P. montanus. The book also calls the bird Gambel’s Chickadee.",
+   "key_sha256": "84cbaf9b88baf17961c970d38fa8d68d90ef425b23df1ee379b5bb72a6305657",
+   "note": "The 1903 Coues book says \"To Wm. Gambel, its original describer as P. montanus… Gambel’s Chickadee\", which matches the line.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With most other tits it once stood in the genus Parus; DNA data and its build suggest that a genus apart, Poecile, shows these birds’ kinship better.",
+   "key_sha256": "c23e1b7932c574f199f75ca8943850b63d71bbaad2fe3364f4c5330d457ffcaf",
+   "note": "The source says it was \"formerly placed […]\" and that \"mtDNA cytochrome b […]\". The line keeps \"suggest\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its sister species is the black-capped chickadee; that is what studies of the birds’ molecules have shown.",
+   "key_sha256": "e3dbe6170cfe8d948d1abced4816da29e31761a8aa39a28366693251db5fe7a0",
+   "note": "The ground says 'Molecular phylogenetic studies […]'. The line says only that, in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Mountain chickadee”, the revision of 18 May 2026: no sentence gives a weight. Wikidata, item Q973320, as it stood on 15 November 2026: no mass. Coues, 1903, vol. 1, pp. 271–272 (this bird) and p. 267 (the family): none.",
+   "key_sha256": "600fdcaaf520146d5bb07bbfc3c19a35da3fb5942724ff5cd9e0d76534cc616c",
+   "note": "No article sentence gives a weight, and Wikidata has no P2067 (mass), only P141. The Coues passages on pp. 267, 271 and 272 give length, extent and egg size but no weight."
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Mountain chickadee”, the revision of 18 May 2026: no sentence speaks of either. Wikidata, item Q973320, as it stood on 15 November 2026: the status alone. Coues, 1903, vol. 1, pp. 271–272: nothing on either.",
+   "key_sha256": "19912da6d708ad6b5522a2aa9aad3bd824db6f414de882b77645e89f123bbba7",
+   "note": "The article names no threat and no rise or fall in numbers. 'Populations are often […]' describes where the bird lives, not a threat or a trend. Wikidata has only P141 least concern, and the Coues passages say nothing on either."
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two sources side by side: Wikipedia’s article and a 1903 book.",
+   "key_sha256": "9787a4c57f49d264462d193f056f953c46df67a7f54966b08a61cb4cb7c53717",
+   "note": "The rows beside the note come from the Wikipedia sentence 'The typical adult […] from Coues, Key to North American Birds, 1903, p. 271 ('Length about 5.00', 'extent 8.30'). So the note names the right kinds of source and the right year."
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a 1903 book and colours the United States alone. The first line below says the bird lives in western Canada too, north to the southern Yukon.",
+   "key_sha256": "309393a28a7c71abde27aaed2b6027e61e6d39553c0efe4f173fefbe2bd3b8dc",
+   "note": "The map rule shows 'Lives: United States (main part)' from Coues 1903, and Wikipedia says the range 'extends from […]'. But the first page line listed in the grounds is Coues's 'U. S., from Eastern foot-hills…', which names British Columbia, not the Yukon. It is unclear which line is 'the first line below'."
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white eyebrow",
+   "key_sha256": "86441c7c2e93f979f67c9444b1ee117d0f37e5a513e56362fa8ea473ae2463bb",
+   "note": "Under the title stand 'a white line […]' and Coues's 'conspicuous white superciliary stripe', and a superciliary stripe is an eyebrow stripe. These carry 'The white eyebrow' as what the bird is known for.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "stripe",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Behavior/p1/s6",
+    "cap132"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "c03e002f153f190bdd9f058906242cf08e83a08070dbd47831be906cd47c2b4c",
+   "note": "The 13–15 cm under it is from 'the overall length […])'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in a 1903 book",
+   "key_sha256": "1f58fb11db594e9c15839444c13b7948a8c1ba9fa2b7959038fdd7b223380c87",
+   "note": "It stands over 'Length about 5.00' from Coues, Key to North American Birds, vol. 1, 1903, p. 271. The figure is a length, and the source is a book of 1903.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "31f9eb52b77d4c571ef4f48f41c92bd358749e04cf3233676a0f91e8b80ef255",
+   "note": "The 19 cm under it is from 'The typical adult […])', which is the wings spread. Leaving out 'typical adult' is an omission, not a claim.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its wings in a 1903 book",
+   "key_sha256": "07aa4ad39c35115efb467f43fbcae5943b93b47b5bd12de5bbf6a7b9f2809009",
+   "note": "The figure is Coues's 'extent 8.30', the spread of both wings. 'Its wings', without 'spread', can be read as the length of one wing, which is the wing-for-wingspan fault."
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b1c94cd42a8c558882dfc90fd79e8b5873fa7a2e09c10759dbc875b9e639187b",
+   "note": "The title 'Size and look' fits what stands under it: the length, wingspan and Coues 'Length'/'extent' figures, and the plumage of the black cap, eye stripe, white eyebrows, grey back, short black bill and black bib. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "len",
+    "ext",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The words lead into what the card prints, 'nest: cavity', and add nothing.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call and its song, in Wikipedia’s words",
+   "key_sha256": "a32df54cc4fd0dfdfd07394a98d81e6e9e04479f756f1859a7be92127a582b94",
+   "note": "The block is Wikipedia's own sentence, 'Their call is […]…'. It gives both a call and a song, as the label says.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Voice and ways",
+   "key_sha256": "e52e3f9f1a200cada4d087e0fd3f62d34db75c02a9a0c8f469736e9b0a26d11f",
+   "note": "'Voice and ways' stands over the call and song sentence and over behaviour: pairs or small groups, juveniles foraging apart, mate choice, food-caching and dominance in mixed flocks. The title claims no more than these."
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch, on average: 5–9 eggs",
+   "key_sha256": "33d396033863aa4871274762cf7f4814a53c0f27738623a3006b2195201d7417",
+   "note": "\"the average clutch […]\". The line has the same span and unit, and keeps \"on average\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "When a female picks a mate, the more dominant male tends to win: a big male that calls loudly tends to be chosen over smaller, quieter ones.",
+   "key_sha256": "a9f3448532d38a3503cc25406ca438523a1b7faeb03cea922a6edfc2a4b7e8fe",
+   "note": "\"they tend to […]\" and \"Males with a […]\". Both hedges (\"tend to\") are kept, and nothing is added.",
+   "rests_on": [
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Two sources side by side: Wikipedia’s article and a 1903 book.",
+   "key_sha256": "afaee3c10fb43d57a6f8db34a192cfbb1ddc6e8c3498ddee9fd16c25072ff469",
+   "note": "The rows rest on the Wikipedia sentence and on Coues, Key to North American Birds, 1903. That is the kind of source and the year the line names.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "len",
+    "wp:Description/p1/s3",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a 1903 book and colours the United States alone. Wikipedia’s article, in a line under the map, has the bird in western Canada too, north to the southern Yukon.",
+   "key_sha256": "b22cd0d937e273d4e9a9d30ef53a4fe33b3813bfaf806153bd6fc0e43ac23214",
+   "note": "The map's rule says \"Lives: United States (main part)\", with \"British Columbia to Lower California\" \"named in the book, not drawn\". Wikipedia has \"western United States […]\", which carries \"western Canada too, north to the southern Yukon\"."
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its wings, spread, in a 1903 book",
+   "key_sha256": "1b829959bade325032425fbb5b0235b5010c3ddaa6036a37d044ea259c44562f",
+   "note": "Coues gives \"extent 8.30\", which comes to about 21.1 cm. \"Wings, spread\" is a plain wording of \"extent\", and the 1903 date matches the cited volume.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Voice and ways",
+   "key_sha256": "c4ba92176d64cdecc6bb256ee7b1f55e28a3d35587312ccfdbba172167715df6",
+   "note": "The part holds the call and song (\"chick-adee-dee-dee\", \"fee-bee-bay\") and behaviour: flocking, mate choice, food-caching and dominance in mixed flocks. \"Voice and ways\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s3",
+    "wp:Behavior/p1/s4",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s5",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2",
+    "wp:Behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "801",
+   "verdict": "false",
+   "line": "The United States are filled from a 1903 book, Canada for a word of Wikipedia’s. Both are filled whole; the bird lives only in the mountains of their west, as the first line below says.",
+   "key_sha256": "f85312e26969c90251a1bd8c0ec6ce8f18dd0341954a51d460001cc4402df9e4",
+   "note": "The note says the bird lives \"only in the mountains of their west\". Wikipedia says only \"common inhabitants of […]\", and Coues says \"chiefly in alpine regions\", so the \"only\" goes against Coues's hedge. The first line below does not say \"only\" either. The 1903 date and kind of source for Coues are right.",
+   "rests_on": [
+    "range",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Canada”.",
+   "key_sha256": "dc9ac3bbba2c71a23d14b04fdd404d5c3161b3674c145913bf8adc93c753dff0",
+   "note": "The sentence says the bird is a common inhabitant of \"the mountainous […]\" and that its range reaches \"from the southern Yukon\". That states it lives in Canada, which carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "802",
+   "verdict": "true",
+   "line": "The United States are filled from a 1903 book, Canada for a word of Wikipedia’s. Both are filled whole, though the first line below places the bird in the mountain country of their west.",
+   "key_sha256": "5e95433db32bc2850d184ec0cb9f410e1498a5b3617c1c466afdcbe847e20771",
+   "note": "The grounds carry each part: the United States fill comes from Coues, Key to North American Birds, 1903; the Canada fill comes from Wikipedia's 'western United States […]'; and the map lists both as filled whole. The note's own caveat matches the page line 'common in mountain country in the west of Canada and the United States', though the grounds cannot show that this line stands first below the map.",
+   "rests_on": [
+    "range",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “beetles”.",
+   "key_sha256": "db5ff03387c064d70542af2cc54447c6f352d4d3f381a3d2924dea2dc5ecc980",
+   "note": "The picture under “beetles” is described as a beetle that “looks like an Egyptian scarab” and is judged a “stand-in”. The line says only that it stands for the word “beetles”, which the sentence names (“caterpillars, beetles, insect eggs…”), and it does not claim the bird eats scarabs.",
+   "rests_on": [
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "big1",
+   "kind": "say",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "A white line runs through the side of its black cap. By that line it can be told from the other chickadees of North America.",
+   "key_sha256": "617c74c431a4e9b6b5e0cfb509a605da6f96be5edee290a6dfb577999a5b5f05",
+   "note": "The ground says it is 'marked with a […]' and 'can be distinguished […]' by it; the line says only this.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Mountain chickadee”, the revision of 18 May 2026: no sentence gives a weight. Wikidata, item Q973320, as it stood on 15 November 2026: no mass. Coues, 1903, vol. 1, pp. 271–272 (this bird) and p. 267 (the family): none.",
+   "key_sha256": "da89be385e64331548bea6021ca0cb93634e0d6f32763947771554ac0d361790",
+   "note": "No weight appears in the article's sentences, box, captions or lists. The Wikidata statements give only P141, with no P2067 mass. The Coues passages give length, extent and eggs but no weight; the page numbers cannot be checked from the file."
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Mountain chickadee”, the revision of 18 May 2026: no sentence speaks of either. Wikidata, item Q973320, as it stood on 15 November 2026: the status alone. Coues, 1903, vol. 1, pp. 271–272: nothing on either.",
+   "key_sha256": "082bb96a929742740bec29f2b4a5365fbf7ae75cd04d48b770fc993f477aa05e",
+   "note": "No sentence of the article names a threat or a rise or fall in numbers. 'populations are often […]' speaks of where they live, not of a trend or threat. The box gives only 'Least Concern (IUCN 3.1)', Wikidata gives only the status, and the Coues passages say nothing on either."
+  },
+  {
+   "bird": "Poecile gambeli",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "The white eyebrow",
+   "key_sha256": "e01f63bed311903238e085ec81e67f645bf00783a63477a3ee64641d46bfd434",
+   "note": "'The white eyebrow' stands over 'a white line […]' and Coues's 'conspicuous white superciliary stripe in the black cap', which is an eyebrow stripe. The grounds give it as the mark that tells the bird from other chickadees, so 'known for' holds.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "stripe",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Behavior/p1/s6",
+    "cap132"
+   ]
+  }
+ ]
+}

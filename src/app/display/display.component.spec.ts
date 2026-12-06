@@ -154,9 +154,12 @@ describe('DisplayComponent, the list behind a card\'s page', () => {
 describe('DisplayComponent leaving a card', () => {
   const osprey = { id: 182, CardType: 'Bird', 'Common name': 'Osprey' }
   const anatomist = { id: 1000, CardType: 'Bonus', 'Bonus card': 'Anatomist' }
+  const woodstar = { id: 2000, CardType: 'Hummingbird', 'Common name': 'Amethyst Woodstar' }
   let card$: BehaviorSubject<unknown>
   let events$: Subject<unknown>
   let closed: Subject<void>[]
+  // What each dialog was opened with: its `data` is what the card's page is told.
+  let opened: { data: { card: unknown, fromQuestion?: boolean } }[]
   let navigateByUrl: jasmine.Spy
   const scrollRestoration = history.scrollRestoration
 
@@ -166,13 +169,15 @@ describe('DisplayComponent leaving a card', () => {
     card$ = new BehaviorSubject<unknown>(undefined)
     events$ = new Subject<unknown>()
     closed = []
+    opened = []
     navigateByUrl = jasmine.createSpy('navigateByUrl')
     TestBed.configureTestingModule({
       providers: [
         { provide: Store, useValue: { select: (s: unknown) => s === selectCard ? card$ : of([]), dispatch: () => {} } },
         { provide: MatDialog, useValue: {
-          open: () => {
+          open: (_: unknown, config: { data: { card: unknown, fromQuestion?: boolean } }) => {
             closed.push(new Subject<void>())
+            opened.push(config)
             return { afterClosed: () => closed[closed.length - 1] }
           },
           closeAll: () => {},
@@ -222,10 +227,58 @@ describe('DisplayComponent leaving a card', () => {
     expect(navigateByUrl).toHaveBeenCalledOnceWith('/rulings')
   })
 
-  // "All cards", in the bar of a bird's page, says where it leads. Close and Escape go back to the
-  // question; this goes to the list.
-  it('goes to the list from "All cards", also when the card was opened from a rules question', () => {
+  // The way back in the bar of a bird's page says where it leads, and the bar is told which that is
+  // when the page is opened: the question, for a card that was opened from one, and else the list.
+  // The bar then reads "Back to the question" and closes the page as Close does, or reads "All
+  // cards" and closes it with the word for the list (card-page-bar.component.spec.ts).
+  it('tells a card\'s page that it was opened from a rules question, and the way back there returns to the question', () => {
     visit('/rulings')
+    card$.next(osprey)
+    visit('/card/182')
+
+    expect(opened[0].data).toEqual({ card: osprey, fromQuestion: true })
+    // What the bar's way back closes the page with on such a card: what Close closes it with.
+    ;(closed[0] as Subject<unknown>).next('')
+    expect(navigateByUrl).toHaveBeenCalledOnceWith('/rulings')
+  })
+
+  it('tells the page of a hummingbird card the same, and a page reached from the question through another card', () => {
+    visit('/rulings')
+    card$.next(anatomist)
+    visit('/card/1000')
+    card$.next(woodstar)
+    visit('/card/2000')
+    card$.next(osprey)
+    visit('/card/182')
+
+    expect(opened.map(dialog => dialog.data.fromQuestion)).toEqual([undefined, true, true])
+  })
+
+  it('tells a card\'s page nothing of a question when it was opened from the list or is where the visit started', () => {
+    card$.next(osprey)
+    visit('/card/182')
+    expect(opened[0].data).toEqual({ card: osprey, fromQuestion: false })
+    card$.next(undefined)
+
+    visit('/')
+    card$.next(woodstar)
+    visit('/card/2000')
+    expect(opened[1].data).toEqual({ card: woodstar, fromQuestion: false })
+  })
+
+  // A card of the list, after a question was asked and left: the question is no longer where the
+  // card was opened from.
+  it('tells a card\'s page nothing of a question that was left for the list before the card was opened', () => {
+    visit('/rulings')
+    visit('/')
+    card$.next(osprey)
+    visit('/card/182')
+
+    expect(opened[0].data.fromQuestion).toBe(false)
+  })
+
+  it('goes to the list from "All cards"', () => {
+    visit('/')
     card$.next(osprey)
     visit('/card/182')
     ;(closed[0] as Subject<unknown>).next(TO_THE_LIST)
@@ -252,6 +305,88 @@ describe('DisplayComponent leaving a card', () => {
     expect(history.scrollRestoration).toBe('auto')
     visit('/card/182')
     expect(history.scrollRestoration).toBe('manual')
+  })
+})
+
+// The same for each kind of card, and for a card of one kind opened over a card of another. The
+// daily puzzle's solved page links to its bird's card, and the list is not on the page while the
+// puzzle is: the list drawn for that card has heard of no page before it. So closing the card leads
+// to the list, and Back to the puzzle, which closes the card because the address has left it, leads
+// nowhere from here.
+describe('DisplayComponent, a card of each kind that has closed', () => {
+  const osprey = { id: 182, CardType: 'Bird', 'Common name': 'Osprey' }
+  const woodstar = { id: 2000, CardType: 'Hummingbird', 'Common name': 'Amethyst Woodstar' }
+  const anatomist = { id: 1000, CardType: 'Bonus', 'Bonus card': 'Anatomist' }
+  const kinds: [string, unknown, string][] = [
+    ['a bird\'s page', osprey, '0'], ['a hummingbird\'s page', woodstar, '2'], ['a bonus card\'s dialog', anatomist, '1'],
+  ]
+  let card$: BehaviorSubject<unknown>
+  let open: Map<string, Subject<void>>
+  let navigateByUrl: jasmine.Spy
+  const close = (id: string) => {
+    const closed = open.get(id)
+    open.delete(id)
+    closed.next()
+    closed.complete()
+  }
+
+  beforeEach(() => {
+    card$ = new BehaviorSubject<unknown>(undefined)
+    open = new Map()
+    navigateByUrl = jasmine.createSpy('navigateByUrl')
+    TestBed.configureTestingModule({
+      providers: [
+        { provide: Store, useValue: { select: (s: unknown) => s === selectCard ? card$ : of([]), dispatch: () => {} } },
+        { provide: MatDialog, useValue: {
+          open: (_: unknown, config: { id: string }) => {
+            open.set(config.id, new Subject<void>())
+            return { afterClosed: () => open.get(config.id) }
+          },
+          closeAll: () => {},
+          getDialogById: (id: string) => open.has(id) ? { componentInstance: { showCard: () => {} } } : undefined,
+        } },
+        // No address is heard of: the list as it is drawn for a card that the puzzle linked to.
+        { provide: Router, useValue: { navigateByUrl, events: NEVER } },
+        { provide: ActivatedRoute, useValue: {} },
+        { provide: AnalyticsService, useValue: { sendEvent: () => {} } },
+      ]
+    })
+    TestBed.runInInjectionContext(() => new DisplayComponent()).ngOnInit()
+  })
+
+  afterEach(() => document.body.style.removeProperty('width'))
+
+  for (const [kind, card, id] of kinds) {
+    it(`leads to the list when ${kind} is closed by the visitor`, () => {
+      card$.next(card)
+      close(id)
+      expect(navigateByUrl.calls.allArgs()).toEqual([['/']])
+    })
+
+    it(`leads nowhere when ${kind} closes because the address has left the card`, () => {
+      card$.next(card)
+      card$.next(undefined)
+      close(id)
+      expect(navigateByUrl).not.toHaveBeenCalled()
+    })
+  }
+
+  it('leads nowhere when a bonus card closes under a page that is still open', () => {
+    card$.next(anatomist)
+    card$.next(osprey)
+    close('1')
+    expect(navigateByUrl).not.toHaveBeenCalled()
+    close('0')
+    expect(navigateByUrl.calls.allArgs()).toEqual([['/']])
+  })
+
+  it('leads nowhere when a page closes under a bonus card that is still open', () => {
+    card$.next(osprey)
+    card$.next(anatomist)
+    close('0')
+    expect(navigateByUrl).not.toHaveBeenCalled()
+    close('1')
+    expect(navigateByUrl.calls.allArgs()).toEqual([['/']])
   })
 })
 

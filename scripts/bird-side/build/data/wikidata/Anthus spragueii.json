@@ -1,0 +1,56 @@
+{
+ "about": "What the Wikidata item page of the bird gives for a weight and a wingspan, read by tools/wikidata_weight.py from the copy of the page named here. Wikidata’s data is CC0 1.0. A figure is shown on a page only when `shown` is true.",
+ "scientific": "Anthus spragueii",
+ "item": "Q1588724",
+ "label": "Sprague's Pipit",
+ "page": {
+  "file": "www.wikidata.org/Q1588724.extract.html",
+  "url": "https://www.wikidata.org/wiki/Q1588724",
+  "sha256": "70da0f5dafdb32fbf39b808ec251ca574614565859d9bf3cead4039d22429e09",
+  "bytes": 4107,
+  "fetched": "2026-12-04T21:05:33Z",
+  "fetched_by": "an earlier part of this work (read here from the fetch tool’s cache)",
+  "log_line": 4556,
+  "extract_of": {
+   "sha256": "deb5785c0723c60849146189a12f66b934f8f6ef7957913ac1fe3f77f03232b6",
+   "bytes": 456220,
+   "groups": [
+    "P2067",
+    "P2050"
+   ],
+   "made_by": "tools/wikidata_weight.py extract; the whole page is not kept here"
+  }
+ },
+ "mass": [
+  {
+   "statement": "Q1588724$be1fd59b-af9a-416f-a46d-8b075b0a5ef8",
+   "value": "2.47 gram",
+   "unit": "gram",
+   "figure": "2.47",
+   "qid": "",
+   "qualifiers": [
+    {
+     "property": "object of statement has role",
+     "pid": "P3831",
+     "value": "birth weight",
+     "qid": "Q4128476"
+    }
+   ],
+   "references": [
+    [
+     {
+      "property": "stated in",
+      "pid": "P248",
+      "value": "AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING",
+      "qid": "Q56946309"
+     }
+    ]
+   ],
+   "references_the_page_counts": 1,
+   "shown": false,
+   "not_shown_because": "marked “birth weight”: not the weight of a grown bird"
+  }
+ ],
+ "wingspan": [],
+ "papers": {}
+}
