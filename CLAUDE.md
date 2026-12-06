@@ -3809,7 +3809,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the list of plates that are held back;
   the import reads that list and nothing else of the file,
   the test holds the records to the rest.
-  Twenty-two of the birds the review left out have a record after all,
+  22 of the birds the review left out have a record after all,
   of another scan or another plate,
   from a book at the Internet Archive;
   `again` in that file names each with why the reason for the drop does not hold for it,
@@ -3883,8 +3883,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   a quarter turn for a plate bound sideways,
   a box for a page that holds more than the plate (Cassin's tint blocks, a sheet with a second print pasted on it),
   and,
-  for eight of the files found by the bird's name and two plates from books (the Dickcissel's and the European Goldfinch's),
-  one of the cutter's own numbers (`threshold` where a pale part of the bird went with the paper, `holeArea` where paper was kept that the drawing closes in or a white part of the bird was not).
+  for eight of the files found by the bird's name,
+  one of the cutter's own numbers (`threshold` where a pale part of the bird went with the paper, `holeArea` where paper was kept between a bird's legs or a white part of the bird was not).
+  Two plates from books have a `holeArea` of their own too, the Dickcissel's and the European Goldfinch's, where the first cut kept bare paper that the drawing closes in.
   The import takes no 0 for such a number, so the plate that was cut with no gap filled at all (the Rufous Hornero's, card 670) says `1e-07`, from which the cutter makes the same bytes.
   `cut-plate.py --check <folder>` cuts every picture that has a record again from the fetched files and compares the bytes;
   it needs numpy,
