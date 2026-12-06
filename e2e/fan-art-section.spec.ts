@@ -26,7 +26,8 @@ interface Card { id: number, name: string }
 // The birds the tests name, and what each is by the card data and the indexes of Robbie's drawings
 // and of the plates. A test names a bird where it answers the request for the players' file
 // itself, so that what the build has from players does not reach it, or where a player's picture
-// of the bird would change nothing in what it holds (the link to the form, the card's own picture).
+// of the bird would change nothing in what it holds (the card's own picture under each choice of
+// "Bird display", the address of the form's link, Robbie's drawing as the part's first picture).
 // Robbie has drawn it. The Fan Art Pack has no card of it; the historical plates have one.
 const REDSTART: Card = { id: 10, name: 'American Redstart' }
 // A card of the Fan Art Pack whose beak faces the other way, and no drawing by Robbie. An apostrophe in the name.
@@ -451,6 +452,10 @@ test('a picture that is shown by its artist\'s permission says whose it is, and 
 test('the link opens the site\'s issue form with the bird\'s English name and the card\'s id, and nothing of the visitor',
   async ({ page, context, baseURL }) => {
     await returning(context, baseURL)
+    // The players' file is the test's own, with no picture in it. The test counts the links of the
+    // part that say where they lead, and a player's name with a link is a link of the part too,
+    // in the player's own words.
+    await players(page, {})
     // A name with an apostrophe.
     await open(page, BOOBY)
     expect(await formLink(page)).toEqual({
