@@ -352,6 +352,35 @@ belongs to that control (the ends as well, because two things that overlap by a 
 and the same for the line above the results,
 which is no control but has a place of its own.
 
+[ruling-note.spec.ts](ruling-note.spec.ts) covers the note beside a ruling,
+the small mark after a ruling's source that says its text is the site's summary,
+in the four places a ruling is shown (a bird's page, a bonus card's dialog, the list's panel and the rules question page),
+each on a first visit with the cookie banner unanswered:
+every ruling has one mark,
+closed and named "About this text",
+and its box says what the text is,
+adds that it was drafted with a language model for a ruling whose record shows that and for no other,
+and gives the original as a link to the address the source's own icon has,
+or the document's name without a link;
+on a bird's page and on the rules question page the box opens under the mouse and stays while the mouse crosses to its link,
+opens on a tap inside the screen with a link 44px tall,
+and with the keyboard opens on Tab,
+closes on Escape with the page behind still open,
+is opened and closed by Enter and by Space,
+and with no box open Escape closes the page;
+and at 1280x800,
+at 900px wide and at 390x844 every mark is at least 24px (44px where a finger presses),
+lies on no part of its source's control,
+takes a press at its middle,
+is inside the window,
+leaves every other control of the place its own middle,
+makes a ruling no taller than whole lines,
+and every box,
+opened in turn,
+is inside the window and clear of its mark with its link taking a press;
+on the list also with the banner answered.
+No link to a source is followed.
+
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
 with the cookie banner unanswered,
 at both sizes and at 320px wide,

@@ -81,6 +81,18 @@ including its rule with the filter panel,
 and `sentence-search.eval.spec.ts`,
 which measures the search on 398 queries and holds it to floors.
 `src/app/ruling-source.pipe.spec.ts` checks that every site the rulings cite has a spoken name (see "Routing and card detail").
+`src/app/ruling-note/ruling-note.component.spec.ts` holds the note beside a ruling (see "The note beside a ruling"):
+what it says of a ruling by its record and by its source,
+its name for a screen reader,
+when it shows,
+what Escape does and what Analytics hears.
+`src/app/store/ruling-notes.spec.ts` holds what the note is told (`modelDrafted`) to being the same wherever one text of one ruling is shown and to reaching the list's panels and the rules question page.
+The specs of the four places that show a ruling (`bird-card-detail.component.spec.ts`,
+`bonus-card-detail.component.spec.ts`,
+`ruling-card.component.spec.ts`,
+`ruling-finder.component.spec.ts`) each hold every ruling the place can show to having one note,
+after its source,
+with that ruling handed to it.
 `src/app/offline-files.spec.ts` covers handing the files a first visit has loaded to the service worker (see "What the service worker keeps for a visit without a connection").
 `src/app/store/view-address.spec.ts` and `src/app/view-address.service.spec.ts` cover the view kept in the address,
 and the rules question kept there with it:
@@ -164,6 +176,14 @@ a card's page or the card data (see "What the service worker keeps for a visit w
 `test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
+`test/ruling-notes.test.mjs` holds three things about the note beside a ruling that are about files beside the app (see "The note beside a ruling"):
+every ruling the site shows,
+and every row of `rulings.tsv`,
+has a source the note can give (an `https` address of one of the four sites the rulings cite, written as a browser writes it, or the name of a document the test knows; no address is opened);
+the card data says "drafted with a language model" of exactly the rows `scripts/rulings/drafted.py` finds a record for,
+and the record of commits fits the rows as they are;
+and the note's words are rows of every workbook and every language file,
+with no word written in the note's template.
 `test/fan-card-corrections.test.mjs` pins nine fields of the fan-designed promo packs that were corrected against the publisher's card files (eight slips of punctuation,
 and American Wigeon's beak,
 which counts both ways),
@@ -348,6 +368,18 @@ with the cookie question unanswered,
 every line of such a credit and of its row taking a tap at its middle at 1280,
 1000 and 390px),
 and the daily puzzle (see "The daily puzzle").
+`e2e/ruling-note.spec.ts` holds the note beside a ruling in the four places that show one (see "The note beside a ruling"),
+each on a first visit:
+the mark,
+its name and what its box says;
+on a bird's page and on the rules question page the mouse,
+a finger and the keyboard,
+with Escape closing the box and then the page;
+and at the two usual sizes and at 900px wide that a mark is a finger's size where a finger presses,
+lies on no other control,
+takes a press at its middle,
+makes no line taller (a ruling is taller only by a whole line, where the source's icon and the mark go to a line of their own),
+and that every box is inside the window with its link taking a press.
 `e2e/daily-card.spec.ts` holds a bird's card opened over the puzzle,
 from a row's button and from the reveal's card:
 the ways in,
@@ -1185,6 +1217,8 @@ Those numbers move whenever `rulings.tsv` or a general predicate changes, exactl
 Not the rulings view above.
 That one adds rulings to the card search's result by the search's own text matching; this one ranks every ruling against a sentence and shows nothing else.
 **Nothing on it is written by the app**: a result is a ruling's stored text, the cards it is filed under (links to `/card/<id>`) and its source as the card dialogs link it.
+That stored text is the site's summary of an answer,
+which the page's introduction says ("each in this site's summary") and the note beside each result says of that result (see "The note beside a ruling").
 An offline experiment on the publisher's FAQ threads settled that before any of this was built: no generated answer on the site, a search that shows existing rulings, yes.
 
 [src/app/store/ruling-finder.ts](src/app/store/ruling-finder.ts) is the search:
@@ -1435,6 +1469,89 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   a result's card in a new tab) and fails if a request to an analytics host holds `ask=` or a word of the question.
   The page's own events do not hold it either: `Rules questions`, `Rules question`, `Ruling source` with the ruling's id, `Ruling card link` with the card's name.
   The last is sent only for a click that does not move this tab (Ctrl or Cmd held): on a plain click the router closes the dialog, and with it the link's listener, before the listener runs.
+
+### The note beside a ruling
+
+A ruling's text is not the answer the publisher gave: it is the site's summary of it, and since the rulings pipeline most of those summaries were drafted with a language model.
+So every ruling, in every place the site shows one, has a small mark after its source, and the mark shows a box that says so, with the original one press away.
+[src/app/ruling-note/](src/app/ruling-note/) is the one part for all of them.
+
+- **Four places show a ruling,
+  and each hands it to `app-ruling-note`**:
+  the `#rule` template of a bird's page,
+  the bonus card's dialog,
+  the list's panel (`RulingCardComponent`) and the rules question page.
+  **A new place that shows a ruling's text puts the note beside it**, after the source, and gets a spec like the four places have: every ruling it can show, one note, that ruling handed to it.
+- **What it says is true of the row it stands on.**
+  Of every ruling: "This text is the site's summary of the ruling."
+  Of a ruling whose record shows it (`Ruling.modelDrafted`), also: "It was drafted with a language model."
+  Then the source:
+  "The original:" and a link named after the source's site (`rulingSite()`, the names `RulingSourcePipe` speaks) where the source is an address,
+  "Source:" and the document's name where it is one.
+  On 6 Dec 2026 `rulings.tsv` had 590 rows; 462 had the second sentence, 582 had an address and 8 a document's name.
+  The words are `NOTE_WORDS` in `ruling-note-words.ts`,
+  rows of the `Other` sheet (`scripts/rulings/add-strings.py` adds them; none is translated),
+  read through `words()` because a card's page can be drawn before its language file is there.
+- **`modelDrafted` is a record, not a guess.**
+  [scripts/rulings/drafted.py](scripts/rulings/drafted.py) says of each row of `rulings.tsv` whether a file of that folder shows a model drafted its text,
+  on one of three grounds:
+  `proposal` (the text is an accepted proposal's in `proposals.json`, or the row has the id and a card of one),
+  `curation` (the text is an entry of that card's applied plan in `curation.json` that `curate.py` rewrote or merged) and `commit` (`model-edits.json` lists the row with the commit that first held its present text and the model that commit names as co-author).
+  The notebook imports it and writes the field: `true` on a card's own ruling where it holds and nothing otherwise, `true` or `false` on every row of `general.json`.
+  **A row without a ground gets no such sentence, and that says nothing about who wrote it**: the texts that stood in the file before the pipeline (30 August 2026) have no writer the repository names.
+  The first two grounds follow the pipeline by themselves.
+  The third is a list of hashes of texts:
+  a text that a person edits later no longer fits its record,
+  loses the sentence,
+  and `drafted.py --check` (which `test/ruling-notes.test.mjs` runs) fails until `drafted.py --record` has written the list again.
+  `--record` is the one mode that reads git, and it needs the whole history.
+  **After texts were changed in a commit that names a model as co-author, run it, then the notebook.**
+  Rows that share an id and a text never disagree,
+  which is what lets the list's panels and the rules question page,
+  which show such a ruling once,
+  carry the field over (`rulings.ts`, `ruling-finder.ts`; `ruling-notes.spec.ts`).
+- **A source that is a document's name stays a name.**
+  Eight rows cite "Oceania Expansion rulebook",
+  "European Expansion" or "Card update pack.",
+  and the repository holds no address for any of them,
+  so the note shows the name without a link,
+  as the places themselves do.
+  `test/ruling-notes.test.mjs` knows those three and the four sites; a source of another kind fails there until someone has decided what the note shows for it.
+- **The box is a `popover`** (`popover="manual"`),
+  placed by the component in the window's coordinates:
+  under the mark,
+  over it where the window has no room below and has it above,
+  and sideways never nearer than 8px to an edge.
+  The rulings of a bird's page stand in columns inside a scroller that cuts off what reaches out of it, so a box laid out among them would be cut.
+  In the document the box stays where it is written, after its button, which is what keeps Tab going from the mark to the link in the box inside a dialog that holds the focus.
+  A browser without `popover` gets the same box by its class, fixed in the window (not tried in such a browser).
+- **It shows on the mouse over it, on the keyboard's focus and on a press.**
+  Only a mouse hovers: a finger's press reports a pointer too, and the click that follows opens the box.
+  A press pins the box until the next press or a press anywhere else; the mouse and the focus only show it, and the mouse has `LEAVE_DELAY` (300 ms) to cross to the link.
+  **Escape closes the open box and stops there** (`stopPropagation`),
+  because the dialog or the page behind closes on the same key;
+  with the box closed the key is not touched,
+  so a second Escape closes the page.
+  When the focus was on the link it goes back to the mark, and `returning` keeps that from opening the box again.
+- **The mark is 24px for a mouse and 44px for a finger, and takes no room of a line.**
+  Below 600px or on a coarse pointer the button is 44 by 44px with negative margins, so a ruling's lines are as tall as without it.
+  In a bird's page and a bonus card's dialog the source's icon and the mark are in one `.marks` span that does not break,
+  so the two go to the next line together when the text's last line has no room for both:
+  that is the one way a ruling gets taller,
+  by a whole line.
+  The source's link is therefore no longer a child of `.ruling` itself, which two tests' selectors had to follow.
+  The icon is `info_outline` of the icon font (see "Fonts are files of the site" for how an icon is added).
+- **For a screen reader** the mark is a button named "About this text" with `aria-expanded` and `aria-controls`,
+  and it is described by the box's sentences (`aria-describedby`) whether the box is drawn or not;
+  the box is a `role="note"` named by its title.
+- **Analytics hears nothing of the note being opened.**
+  The link in the box sends `Ruling source` with the ruling's id exactly where the source's own link beside it does (`[counted]="true"`: the list's panel and the rules question page),
+  so a visit to a source is counted the same from either link;
+  on a bird's page and in a bonus card's dialog neither link sends anything.
+- **Room for one more sentence.**
+  What a place puts between the tags of `app-ruling-note` is drawn after the note's own sentences and before the source (`<ng-content>` in `.says`), as a `.line`.
+  That is where a line about a translated text would go; nothing uses it yet.
+- **Not the note's business**: the headings stay "Official rulings", and no ruling's text, order or source was changed for it.
 
 ### Card model and the CardType discriminator
 
@@ -3933,6 +4050,8 @@ every merged ruling would be re-appended on the next run,
 forever.
 
 After a run: read the TSV diff, then the queues (`proposals.json` entries with `"review": "pending"`, `curation.json` plans with `confidence != high` or a non-empty `warnings`).
+The note beside a ruling says "drafted with a language model" of a row that a proposal or a plan accounts for without anything being run (see "The note beside a ruling");
+a text edited by hand afterwards in a commit that names a model as co-author needs `scripts/rulings/drafted.py --record` and the notebook once more.
 If `rulings.spec.ts` failed, a general ruling's fan-out changed — update the pinned counts in the same commit and say why.
 
 ### Species mapping
