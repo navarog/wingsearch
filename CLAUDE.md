@@ -490,6 +490,7 @@ then,
 with the historical plates chosen,
 the page of every card that has one,
 which also holds the frame of each plate to its bird (in the middle, up to the margin, and no taller than the bird takes) and each credit to the room the page keeps for it.
+On a bird whose page ends with the part about the bird itself it waits for that part and for the part's pictures, which are asked for when their places come near, so the part is held to the same.
 `e2e/plate-frame.spec.ts` holds the frame of the page's plate on the build:
 that the boxes a build ships are the boxes of what a browser draws of each picture;
 that the bird fills its frame up to the margin at 1280x800,
@@ -2237,6 +2238,11 @@ The first layout of this part, for three birds and from old books alone, is gone
   And a press beside an open box that lands on the page's ground closes the box and not the page (`boxOpen()` in `BirdCardDetailComponent`).
   A browser that does not know the popover (Firefox before 125) gets the part without the boxes and their "i"; every source is still named in the list at the end.
   **The CDK's overlay itself carries `popover`**, so a test that looks for a box asks for `app-bird-side [popover]`: `closest('[popover]')` is true of every element of a card's page.
+- **A page with the part has three `navigation` landmarks.**
+  A passed page ends, before its sources, with its own row of links to eBird, All About Birds and Wikipedia, under the name the species links under the card have.
+  For every bird they are the addresses of the site's species links in English, so on the site the links stand twice: under the card, in the reader's language, and at the end of the part.
+  The third is the row of the parts' names.
+  A test that means the species links asks for `app-species-links`, not for the page's one `navigation`.
 - **A name of the row at the top scrolls the page; it adds no entry to the history.**
   The page scrolls inside the dialog under a bar that stays, and its address is the card's, so the component scrolls the section under the bar itself and gives it the keyboard.
   The link's `href` is the page's own address with the section's fragment, for a reader who opens it in a tab of its own; a page that is opened with such a fragment does not scroll to it.

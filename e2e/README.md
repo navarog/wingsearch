@@ -312,6 +312,7 @@ the bird's own included,
 no heading may be empty and no heading may have nothing under it.
 The power the drawn card shows must be in words once beside the card, as the last row under the fold, saying what the card says; a card without a power has no such row.
 The cards are opened one after another in one page, the way Back and Forward move between cards, and a failure names the card.
+A page that ends with the part about the bird itself is looked at with the part there and its pictures loaded: they are asked for when their places come near, so the test scrolls to each.
 Then,
 in each of the other eleven languages,
 the cards with the longest translated name,

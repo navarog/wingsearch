@@ -22,6 +22,10 @@ const BIRDS: Card[] = MASTER.map(named)
 const HUMMINGBIRDS: Card[] = data('hummingbirds.json').map(named)
 // The cards that have a historical plate: the keys of the file of credits.
 const WITH_PLATE: Card[] = [...BIRDS, ...HUMMINGBIRDS].filter(card => card.id in data('plates.json').plates)
+// The birds whose page ends with the part about the bird itself: the part's index names them by their
+// scientific names, each with the name its files and the ids of its boxes begin with.
+const SIDES: Record<string, string> = data('bird-side/index.json').birds
+const sideOf = (id: number) => SIDES[String(MASTER.find(card => Number(card.id) === id)?.['Scientific name'])] ?? null
 // Where the bird is in each plate's picture of 446 by 684 pixels: left, top, width, height. The page frames the bird.
 const BOXES: Record<string, number[]> = data('plate-boxes.json').boxes
 // The languages of the language select, without English.
@@ -34,7 +38,7 @@ const CHUNK = 101
  * and returns what is wrong with it. All of it runs in the page: 747 cards are too many to be
  * asked about one question at a time.
  */
-const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page.evaluate(async ({ id, name, openFold, plate, box }) => {
+const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page.evaluate(async ({ id, name, openFold, plate, box, side }) => {
   // The picture of the page's plate is drawn larger than its frame, which cuts it: the frame is
   // held to its place like every other box, and the picture to its frame further down.
   const SKIPPED = 'app-bird-card, app-hummingbird-card, app-bonus-card, app-page-plate .frame img'
@@ -80,6 +84,20 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
   while (!art().every(picture => picture.complete)) {
     if (performance.now() - since > 15000) return [`the fan art on the page of ${name} was not there after 15 s`]
     await frame()
+  }
+  // The part about the bird itself, on a bird that has one, arrives after its page, and its pictures are
+  // asked for when their places come near the screen too.
+  if (side) {
+    const figures = () => [...sheet().querySelectorAll<HTMLImageElement>('app-bird-side img[data-figure]')]
+    while (!sheet().querySelector(`app-bird-side [id^="p-${side}-"]`)) {
+      if (performance.now() - since > 15000) return [`the part about the bird on the page of ${name} was not there after 15 s`]
+      await frame()
+    }
+    for (const picture of figures()) picture.scrollIntoView({ block: 'nearest' })
+    while (!figures().every(picture => picture.hasAttribute('src') && picture.complete)) {
+      if (performance.now() - since > 15000) return [`a picture of the part about the bird on the page of ${name} was not there after 15 s`]
+      await frame()
+    }
   }
   // What the card says is folded at every width, and on a phone the related rulings are too; both
   // are looked at open.
@@ -231,7 +249,7 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
       found.push(`nothing under the heading "${heading.textContent.trim()}"`)
   }
   return found.map(problem => `${name} (${id}): ${problem}`)
-}, { ...card, openFold, plate, box: plate ? BOXES[card.id] : null })
+}, { ...card, openFold, plate, box: plate ? BOXES[card.id] : null, side: sideOf(card.id) })
 
 /** Opens the first card from its address, as a visitor with the banner answered, and waits for the page. */
 async function start(page: Page, card: Card) {

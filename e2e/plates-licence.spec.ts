@@ -414,7 +414,7 @@ test('with the silhouettes chosen, the page of a bird whose plate is under a lic
   await page.goto(`card/${AVOCET.id}`)
   const dialog = page.getByRole('dialog')
   await expect(dialog.locator('app-bird-card .title')).toHaveText(AVOCET.name)
-  await expect(dialog.getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
+  await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
   await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
   await expect(pagePlate(dialog)).toHaveCount(0)
   await expect(dialog.getByRole('link', { name: CC_BY.name })).toHaveCount(0)
