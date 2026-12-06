@@ -732,10 +732,16 @@ describe('FanArtComponent', () => {
         },
       }
       // A control, with the kinds of bird it is tried on; it is handed the first bird of each.
+      // A control that is not run says so in its name, and in a line of the run's own output as
+      // well: the output of a run in the workflow counts the specs that were not run and names none.
       const control = (name: string, kinds: (keyof typeof KIND)[], body: (...cards: BirdCard[]) => void) => {
         const none = kinds.filter(kind => !KIND[kind].card).map(kind => `no ${KIND[kind].is}`).join(' and ')
-        if (none) it(`${name} (not tried: the site has ${none})`, () => pending(`the site has ${none}`))
-        else it(name, () => body(...kinds.map(kind => KIND[kind].card)))
+        if (none) {
+          it(`${name} (not tried: the site has ${none})`, () => {
+            console.log(`not tried: the site has ${none}, so the rule was not tried on "${name}"`)
+            pending(`the site has ${none}`)
+          })
+        } else it(name, () => body(...kinds.map(kind => KIND[kind].card)))
       }
 
       const planted = (card: BirdCard, plant: (section: HTMLElement) => void): string[] => {
