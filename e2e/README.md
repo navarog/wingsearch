@@ -790,6 +790,10 @@ the picture must be whole and in its own shape,
 and the bird must stand in the middle with its margin,
 by where the picture lies in the frame and again by the pixels of a screenshot of the frame that are not white;
 nothing may scroll sideways and the credit must begin right under the frame.
+A screenshot of an element begins at the whole pixel at or before the element's corner,
+and the frame's corner lies on whatever part of a pixel the text above it puts it,
+so the test counts that part of a pixel into where it looks for the bird;
+without it the test passed or failed by the height of a part of the page above the plate.
 With the file of boxes and the file of credits both held back,
 the frame must have its height before either is there,
 and nothing in the page may move when the first arrives,
