@@ -5,10 +5,21 @@ import { Observable, combineLatest } from 'rxjs'
 import { map } from 'rxjs/operators'
 import { AppState } from '../store/app.interfaces'
 import {
-  GROUND_TEXT, LICENCE_LINE, PlateCredit, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, creditLine, groundDetail,
-  groundFacts, licenceName, licenceWords, scanWords,
+  GROUND_TEXT, LICENCE_LINE, PlateCredit, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, creditLine, editedLine,
+  groundDetail, groundFacts, licenceName, licenceWords, scanWords,
 } from './plates.service'
 import { TranslatePipe } from '../translate.pipe'
+
+/**
+ * The list's first paragraph, a key of the `Other` translation sheet: what the pictures are, and
+ * what this site did to some of them after they were cut to the card. Every part of it is a
+ * sentence about the pack, which `test/plate-style.test.mjs` holds the records to. Here and not in
+ * the template because it holds an apostrophe.
+ */
+export const ABOUT_THE_PICTURES = 'The bird pictures are plates from old bird books, all in the public domain. ' +
+  'Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; ' +
+  'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code ' +
+  'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.'
 
 export interface PlateCreditRow {
   id: number
@@ -20,7 +31,7 @@ export interface PlateCreditRow {
   ground?: string
   /** " (Edward Lear, 1888)" or nothing */
   detail: string
-  /** The credit itself, for the sentences its ground has beside it */
+  /** The credit itself, for the sentences its ground has beside it and for what was done to an edited plate */
   credit: PlateCredit
   /** What the source is called, and the scan's page there */
   source: string
@@ -35,8 +46,9 @@ export interface PlateCreditRow {
 /**
  * The credits list, "Plate credits": every historical plate with its artist, work, year, who made
  * the scan where its page says, its source with a link to the scan's page, the licence of the scan
- * where its page states one that asks for credit, and the ground on which it is public domain,
- * with the facts that ground has beside it. Built from `assets/data/plates.json`, the manifest
+ * where its page states one that asks for credit, what this site did to the picture after the cut
+ * where it did anything, and the ground on which it is public domain, with the facts that ground
+ * has beside it. Built from `assets/data/plates.json`, the manifest
  * `test/plates.test.mjs` holds to the pictures, so a plate cannot ship without appearing here.
  */
 @Component({
@@ -49,6 +61,8 @@ export class PlateCreditsDialogComponent {
   private plates = inject(PlatesService)
   private store = inject<Store<{ app: AppState }>>(Store)
   private translate = inject(TranslatePipe)
+
+  readonly about = ABOUT_THE_PICTURES
 
   /**
    * The words of the line that names the source, in the site's language. A method, as in the
@@ -74,6 +88,11 @@ export class PlateCreditsDialogComponent {
    */
   licenceLine(row: PlateCreditRow): [string, string] {
     return licenceWords(row.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE))
+  }
+
+  /** What this site did to a row's picture after the cut, as under a card's plate; nothing for a plate that was not edited. */
+  edited(row: PlateCreditRow): string {
+    return editedLine(row.credit, text => this.words(text))
   }
 
   /** What a row's ground has beside it, as under a card's plate: what the record of the book says of rights, the year an artist died. */

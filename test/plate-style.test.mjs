@@ -360,6 +360,79 @@ test('the tool, the import and the site have the same words for what was done, i
     const table = /^EDITED_WORDS = \(((?:[^\n]*\n)*?[^\n]*)\)\n\n/m.exec(theImport)?.[1] ?? ''
     assert.deepEqual([...table.matchAll(/\('([a-z ]+)', '([a-z-]+)'\)/g)].map(match => [match[1], match[2]]), WORDS)
     assert.doesNotMatch(table, /levels/)
+    // The site: the line and the words are keys of the translation sheets, so each is written out in
+    // the service that puts the line together, and listed in strings.json in the same order.
+    const service = read('src/app/plates/plates.service.ts')
+    assert.match(service, new RegExp(`^export const EDITED_LINE = '${CREDIT}\\{what\\}'$`, 'm'))
+    const site = /^export const EDITED_WORDS = \[([^\]\n]*)\]$/m.exec(service)?.[1] ?? ''
+    assert.deepEqual([...site.matchAll(/'([a-z ]+)'/g)].map(match => match[1]), WORDS.map(([words]) => words))
+    const listed = Object.keys(json('scripts/plates/strings.json').strings)
+    assert.deepEqual(listed.slice(listed.indexOf(`${CREDIT}{what}`)).slice(0, 1 + WORDS.length), [`${CREDIT}{what}`, ...WORDS.map(([words]) => words)])
+})
+
+// The list of all credits tells a visitor what was done to some plates and how. Each of its
+// sentences is about the pack, so the records are held to it here: a plate that is edited in
+// another way, or a background that was taken away without the bird's mask, fails until the
+// sentence says so (scripts/plates/strings.json, and its key in the credits list).
+test('what the list of all credits says about the edited plates is true of them', () => {
+    const strings = Object.keys(json('scripts/plates/strings.json').strings)
+    const says = words => assert.ok(strings.some(string => string.includes(words)), `no string says "${words}"`)
+    const done = Object.fromEntries(edited.map(id => [id, wordsOf(now.records[id].edit.ops)]))
+    assert.ok(edited.length > 0, 'the list speaks of edited plates, and the pack has none')
+
+    // "Each was cut to the card from a scan. On some, this site took away a frame or a painted
+    // background or softened a cut edge; the credit of such a plate says so." A recut is a cut;
+    // the three other words are the three things the sentence names, and each is true of a plate.
+    says('Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; '
+        + 'the credit of such a plate says so.')
+    const named = ['frame removed', 'background removed', 'edges softened']
+    for (const id of edited) {
+        assert.deepEqual(done[id].filter(words => words !== 'recut' && !named.includes(words)), [], `${id}: edited in a way the list does not name`)
+        assert.ok(done[id].some(words => named.includes(words)), `${id}: an edited plate from which nothing was taken away and no edge softened`)
+        assert.deepEqual(now.credits[id]?.edited ?? (now.held.includes(id) ? done[id] : undefined), done[id], `${id}: its credit does not say so`)
+    }
+    for (const words of named)
+        assert.ok(edited.some(id => done[id].includes(words)), `the list says "${words}" of some plate, and it is true of none`)
+
+    // "Where a background was taken away, a program marked the bird's outline and plain code
+    // removed the rest." The program's outline is the mask named "bird", which the record pins
+    // with the model that made it and the boxes and points it was made from (the rule above holds
+    // those); the operation that takes the background away keeps it, and what the operation does
+    // with it is the tool's plain code (the test of the tool's imports above).
+    says("Where a background was taken away, a program marked the bird's outline and plain code removed the rest.")
+    for (const id of edited) {
+        const edit = now.records[id].edit
+        for (const op of edit.ops.filter(op => op.op === 'remove-background')) {
+            assert.ok(op.keep?.includes('bird'), `${id}: a background was taken away without the bird's mask`)
+            assert.ok(edit.masks?.bird && edit.maskModel?.name === MASK_MODEL.name && edit.prompts?.bird?.length > 0,
+                `${id}: the bird's mask is not one the record says a program made`)
+        }
+    }
+
+    // "Nothing was drawn, filled, repainted, recoloured or mirrored." An edit is made of the tool's
+    // operations and of nothing else, and the pack takes all of them but the one that changes a
+    // colour. With the scans at hand the tool's own check holds each picture to its scan's pixels
+    // (the last two tests); here the operations are held to the list.
+    says('Nothing was drawn, filled, repainted, recoloured or mirrored.')
+    assert.match(read(`${styleDir}/plate_style.py`), /^OPS = \("recut", "remove-frame", "remove-background", "fade", "levels"\)$/m)
+    for (const id of edited)
+        assert.deepEqual(now.records[id].edit.ops.map(op => op.op).filter(op => !WORDS.some(([, known]) => known === op)), [], `${id}: an operation the pack does not take`)
+})
+
+// The two READMEs say which plates were edited and how many. They are the pack's.
+test('the plates the READMEs name as edited are the edited plates of the pack, each with the words its credit adds', () => {
+    const count = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve']
+    const shown = edited.filter(id => !now.held.includes(id))
+    const front = /\. (\w+) were then edited for the site: /.exec(read('README.md'))?.[1]
+    assert.equal(front, count[shown.length] ?? String(shown.length), 'README.md: how many plates were edited for the site')
+
+    const readme = read('scripts/plates/README.md')
+    const section = readme.slice(readme.indexOf('\n## The edit\n'), readme.indexOf('\n## The frame on a card\'s page\n'))
+    const rows = [...section.matchAll(/^\| [^|(]+ \((\d+)\) \|[^|]*\| ([a-z, ]+) \|$/gm)].map(match => [match[1], match[2]])
+    assert.deepEqual(rows.sort(([a], [b]) => numeric(a, b)), edited.map(id => [id, wordsOf(now.records[id].edit.ops).join(', ')]),
+        'scripts/plates/README.md, the table of the plates that were edited')
+    for (const id of Object.keys(AS_THEY_WERE))
+        assert.match(section, new RegExp(`\\(${id}\\)`), `scripts/plates/README.md no longer names the plate ${id} that was left as it is`)
 })
 
 // ---- With the scans at hand: every edited picture, made again ------------------------------------------

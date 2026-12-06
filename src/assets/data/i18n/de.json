@@ -5618,9 +5618,6 @@
     "The plate may face the other way than the printed card. The beak icon shows the printed direction.": {
       "Translated": "Die Tafel kann in die andere Richtung zeigen als die gedruckte Karte. Das Schnabelsymbol zeigt die gedruckte Richtung."
     },
-    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
-      "Translated": "Die Vogelbilder sind Tafeln aus alten Vogelb\u00fcchern und alle gemeinfrei. Jede wurde aus einem Scan auf das Kartenformat zugeschnitten und wird sonst so gezeigt, wie sie gezeichnet wurde."
-    },
     "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
       "Translated": "Die Scans sind Dateien von Wikimedia Commons oder Seiten von B\u00fcchern im Internet Archive. Wo die Seite einer Datei die Bibliothek, das Museum oder eine andere Stelle nennt, von der der Scan stammt, nennt sie auch der Nachweis; bei einem Buch im Internet Archive ist es die Bibliothek, die der Datensatz des Buches dort als beitragende Einrichtung nennt. Das Repository der Website f\u00fchrt jede Datei mit Adresse und Pr\u00fcfsumme auf, so wie sie am 4. oder 5. Dezember 2026 von einem Programm abgerufen wurde, das sich dem Server zu erkennen gibt."
     },
@@ -6243,6 +6240,24 @@
       "Translated": null
     },
     "Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.": {
+      "Translated": null
+    },
+    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
+      "Translated": null
+    },
+    "Edited for Wingsearch: {what}": {
+      "Translated": null
+    },
+    "recut": {
+      "Translated": null
+    },
+    "frame removed": {
+      "Translated": null
+    },
+    "background removed": {
+      "Translated": null
+    },
+    "edges softened": {
       "Translated": null
     }
   },

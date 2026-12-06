@@ -58,6 +58,11 @@ export interface PlateCredit {
   licence?: PlateLicence
   /** Scientific names of other species drawn on the same plate */
   also?: string[]
+  /**
+   * What this site did to the picture after it was cut to the card, in the fixed words of the tool
+   * that did it (`scripts/plates/style/plate_style.py`) and in its order. None for most plates.
+   */
+  edited?: string[]
 }
 
 export type PlateCredits = Record<string, PlateCredit>
@@ -173,6 +178,34 @@ export const licenceWords = (licence: PlateLicence, translated: string, sameLice
   // A function, because a name is not a pattern: "$&" in one would otherwise be read as one.
   const named = (text: string) => text.replace('{author}', () => licence.author)
   return [named(before), named(after) + (licence.sameLicence ? ` ${sameLicence}` : '')]
+}
+
+/**
+ * The line of a plate that this site edited after it was cut to the card, in English: a key of the
+ * `Other` translation sheet. What was done goes where the braces are.
+ */
+export const EDITED_LINE = 'Edited for Wingsearch: {what}'
+
+/**
+ * What can have been done, in the tool's fixed words and its order: each a key of the `Other`
+ * translation sheet. The import writes them into a plate's credit from the operations of its
+ * record, and `test/plate-style.test.mjs` holds this list to the tool's and the import's.
+ */
+export const EDITED_WORDS = ['recut', 'frame removed', 'background removed', 'edges softened']
+
+/**
+ * "Edited for Wingsearch: background removed, edges softened", in the reader's language, under a
+ * card's plate and in the list of all credits; nothing for a plate that was not edited. `words` is
+ * the translation; a line that has lost the place of what was done is not used, because the credit
+ * would then say that a plate was edited and not how.
+ */
+export const editedLine = (credit: Pick<PlateCredit, 'edited'>, words: (text: string) => string): string => {
+  if (!credit.edited?.length)
+    return ''
+  const translated = words(EDITED_LINE)
+  const what = credit.edited.map(word => words(word)).join(', ')
+  // A function, because a translation is not a pattern: "$&" in one would otherwise be read as one.
+  return (translated.split('{what}').length === 2 ? translated : EDITED_LINE).replace('{what}', () => what)
 }
 
 /** "(Edward Lear, 1888)" after the `artist` ground, nothing after the others. */

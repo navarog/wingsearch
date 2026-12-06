@@ -1714,7 +1714,9 @@ const appSource = [
     ...platesSources,
     read('src/app/search/search.component.html'),
     read('src/app/search/search.component.ts'),
-].join('\n').replace(/'\s*\+\s*'/g, '')   // a long string split over two lines in TypeScript
+].join('\n')
+    .replace(/'\s*\+\s*'/g, '')   // a long string split over two lines in TypeScript
+    .replace(/\\'/g, "'")          // an apostrophe in a string, which TypeScript writes with a backslash before it
 
 test('every plates string is used by the app, and every string the plates templates translate is listed', () => {
     assert.deepEqual(strings.filter(string => !appSource.includes(`'${string}'`)), [], 'listed but not used')
@@ -1744,11 +1746,19 @@ test('every language file knows every plates string', () => {
 // of the "Bird display" select now, and the switch's label and tooltip went with it. The credit
 // was behind an info button under the card until a card got a page of its own, where the credit
 // stands under the plate; the button's name and the sentence that pointed to it went with it.
-test('the strings of the switch and of the info button the plates once had are in no language file', () => {
+// And the list of all credits said that each plate "is otherwise shown as it was drawn" until some
+// plates were edited after the cut. A sentence that is reworded gets a new key; the old one is
+// listed under `retired` in strings.json, and add-strings.py takes its row out of the workbooks.
+test('the strings of the switch and of the info button the plates once had, and every string that was retired since, are in no language file', () => {
+    const since = Object.keys(listed.retired.strings)
+    assert.ok(since.includes('The bird pictures are plates from old bird books, all in the public domain. '
+        + 'Each was cut to the card from a scan and is otherwise shown as it was drawn.'))
     const retired = [
         'Bird pictures: historical plates', 'Show a plate from an old bird book on every bird that has one', 'Plate credit',
         'These pictures are plates from old bird books, all in the public domain. Open a bird and use the info button under its picture to see the credit of its plate.',
+        ...since,
     ]
+    assert.deepEqual(retired.filter(string => appSource.includes(`'${string}'`)), [], 'still in the app')
     assert.deepEqual(retired.filter(string => strings.includes(string)), [], 'still listed in strings.json')
     for (const language of languages)
         assert.deepEqual(retired.filter(string => string in other[language]), [], language)
@@ -1758,13 +1768,14 @@ test('the strings of the switch and of the info button the plates once had are i
 // `{source}` where it puts a name, `{artist}` and `{year}` a name and a year of death, `{licence}`
 // and `{author}` a licence's name and whom the licence asks to be named. A translation that loses
 // one, or misspells it, shows a sentence without its number and nothing else notices; the lines
-// with the names fall back to English.
+// with the names fall back to English. `{what}` is where the line of an edited plate says what was
+// done to it, and that line falls back to English too.
 const places = text => (text.match(/\{[^{}]*\}/g) ?? []).sort()
 
 test('a translation keeps the places for the numbers and the names', () => {
     const withPlaces = strings.filter(string => places(string).length > 0)
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{year}'], ['{artist}', '{year}'],
-        ['{author}', '{licence}']], 'the strings with places')
+        ['{author}', '{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {
         for (const language of languages) {
             const translated = other[language][string]?.Translated
@@ -1842,11 +1853,13 @@ test('what the list of all credits says about the pack is true of it', () => {
     assert.deepEqual(Object.keys(plates).filter(id => !GROUNDS.includes(plates[id].ground)), [], 'plates without a public-domain ground')
 
     // What a licence asks for, and what was done to the picture. Every licensed credit has the three
-    // things the sentence names (the test of the credits above holds them), and every picture is
-    // the survey's cut of the scan and nothing else (the first import's hash above holds that).
+    // things the sentence names (the test of the credits above holds them), and the picture of a
+    // licensed plate is the cut of its scan and nothing else: no such plate is edited after the cut
+    // (the import refuses an `edit` beside a `licence`, and plate-style.test.mjs plants one).
     says('the credit names the licence, with a link to its text, and whom the licence asks to be named.')
     says('it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.')
     assert.ok(Object.values(manifest).some(credit => credit.licence), 'the list speaks of a licence, and no plate has one')
+    assert.deepEqual(Object.keys(plates).filter(id => plates[id].licence && plates[id].edit), [], 'a licensed plate that was edited after the cut')
 
     // "A recent copyright notice": the notice a plate is held back for is of a year from which a copyright can
     // still run, and the one notice the pack shows a plate beside is of a year from which none can (the credit

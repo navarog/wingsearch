@@ -578,7 +578,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   their scene taken away since (the American White Pelican, card 12, which was kept whole as a
   rectangle with its border, the Anhinga, 14, and the American Bittern, 4: "The edit", below);
   whether they were among the 22 was not written down.
-  Nobody has gone through all 392 for this. So the question that is open is not whether the site
+  Nobody has gone through all 391 for this. So the question that is open is not whether the site
   shows a bird in its scene at all, it does, but whether the plates from books whose scene fills
   the page are taken in too, and the list of credits says only that those are held back for now.
 
@@ -928,11 +928,12 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
 
 The option's name, the text of the note that opens when it is chosen,
 the credit's words, the four paragraphs of the list of credits, the five grounds, the three
-sentences a ground can have beside it and the two about a licence are in `strings.json`, under `strings`. `add-strings.py` appends any that are missing to the `Other` sheet
-of `i18n/template.xlsx`, runs `scripts/transform/sync-i18n-sheets.py` to copy them into every
-language's workbook, and regenerates `src/assets/data/i18n/*.json`. It adds nothing that is
-already there, so it can be run again after `master` has changed a workbook; `--check` only
-reports.
+sentences a ground can have beside it, the two about a licence, and the line of an edited plate
+with its four words are in `strings.json`, under `strings`. `add-strings.py` appends any that are
+missing to the `Other` sheet of `i18n/template.xlsx`, runs
+`scripts/transform/sync-i18n-sheets.py` to copy them into every language's workbook, and
+regenerates `src/assets/data/i18n/*.json`. It adds nothing that is already there, so it can be
+run again after `master` has changed a workbook; `--check` only reports.
 
 Some strings come with translations, under `translations` in the same file, one section per
 language. The script writes each into its workbook's `Translated` cell if that cell is empty, and
@@ -943,15 +944,27 @@ Japanese, Dutch, Polish, Portuguese, Ukrainian), except where the word is the sa
 one; no native speaker has read those translations. Lithuanian and Turkish are still in English.
 The three strings about a licence (the credit's line, the sentence about the same licence and the
 list's paragraph) came later and without translations, and show in English in every language.
+So do the six about a plate that was edited after the cut: the line "Edited for Wingsearch:
+{what}", the four things that can have been done ("recut", "frame removed", "background removed",
+"edges softened", which are the words `style/plate_style.py` writes into a record and the import
+into a credit) and the first paragraph of the list of credits, which says since then what was
+done to some plates and how.
 The names of artists, works, libraries and sources are not strings: they are printed as the record
 has them, in every language.
 
 When a string is reworded, its old wording has to leave the workbooks, or translators keep being
-shown a row nothing uses. The script only adds. So: take the twelve workbooks and the language
-files as the default branch has them, and run the script again.
+shown a row nothing uses, and the old translations go on saying the old thing. A wording that the
+default branch's workbooks never had leaves by taking the twelve workbooks and the language files
+as the default branch has them and running the script again. A wording they have is listed under
+`retired` in `strings.json`, with why: the script takes its row out of the template and out of
+every language's workbook, with whatever was written in it, and `test/plates.test.mjs` fails
+while a language file still has it or the app still shows it. The first paragraph of the list of
+credits went that way when it stopped being true ("... and is otherwise shown as it was drawn"):
+its new wording is a new row, and its nine translations were not carried over.
 
 `{plates}` and `{birds}` in a string are where the site puts a number, `{institution}` and
 `{source}` where it puts a name, `{artist}` and `{year}` a name and a year of death, `{licence}`
-and `{author}` a licence's name (the link to its text) and whom the licence asks to be named. A
-translation may move them and must keep both; `test/plates.test.mjs` fails on one that does not,
-and the site prints the English line in the place of one that lost a name.
+and `{author}` a licence's name (the link to its text) and whom the licence asks to be named,
+`{what}` what was done to an edited plate. A translation may move them and must keep each;
+`test/plates.test.mjs` fails on one that does not, and the site prints the English line in the
+place of one that lost a name.

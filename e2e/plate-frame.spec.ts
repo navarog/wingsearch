@@ -24,13 +24,15 @@ const STEP = 1 / 80
 
 // The plates the tests open. `box` is where the bird is in the picture (left, top, width, height)
 // and `tall` the frame's height in eightieths of its width, as the rule gives it for that box.
-interface Framed { id: number, name: string, box: number[], tall: number }
+// `faint` is for a plate this site edited so that a cut edge fades to nothing: so many rows of the box at
+// that side are too faint for a screenshot to tell from the frame's white, and by the pixels the bird ends there.
+interface Framed { id: number, name: string, box: number[], tall: number, faint?: { bottom: number } }
 // The three widest birds of the pack. The first two are wider than the lowest frame, which is twice
 // as wide as tall: they stand in it with more room above and below.
 const WIDEST: Framed[] = [
   { id: 140, name: 'Greater Roadrunner', box: [73, 195, 355, 152], tall: 40 },
   { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 },
-  { id: 4, name: 'American Bittern', box: [73, 190, 355, 162], tall: 41 },
+  { id: 3, name: 'American Avocet', box: [73, 186, 355, 170], tall: 43 },
 ]
 // The three narrowest. All are taller than the tallest frame, which is the last step under the
 // picture's own shape: they stand in it with more room at their sides.
@@ -40,8 +42,10 @@ const TALLEST: Framed[] = [
   { id: 369, name: 'Brown Shrike', box: [171, 101, 159, 340], tall: 122 },
 ]
 // Between them: a tall plate whose frame is its own (and whose credit is the longest of the pack),
-// a wide one, and a hummingbird's, which is nearly square.
-const WOODPECKER: Framed = { id: 2, name: 'Acorn Woodpecker', box: [139, 101, 223, 340], tall: 118 }
+// a wide one, and a hummingbird's, which is nearly square. The first is one of the edited plates:
+// the trunk it sits on fades where it was cut, and the last three rows of that are fainter than
+// the white a screenshot is read against.
+const WOODPECKER: Framed = { id: 2, name: 'Acorn Woodpecker', box: [139, 101, 223, 339], tall: 118, faint: { bottom: 3 } }
 const GRACKLE: Framed = { id: 83, name: 'Common Grackle', box: [73, 141, 355, 259], tall: 61 }
 const WOODSTAR: Framed = { id: 2000, name: 'Amethyst Woodstar', box: [88, 101, 326, 340], tall: 84 }
 const ROADRUNNER = WIDEST[0]
@@ -246,20 +250,25 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 
         // The same by what is on the screen: the pixels of the frame that are not white are the
         // bird, and they reach from margin to margin. A plate's edge is soft and the picture is
-        // drawn at another size than its own, so the drawn box may end three pixels short or one over.
+        // drawn at another size than its own, so the drawn box may end three pixels short. It may
+        // end in the pixel after the one its edge is in: a phone's screenshot is scaled from 2.75
+        // device pixels to one, and a hard dark edge (the ground under the American Avocet's
+        // feet) then reaches faintly into the next row. An edge that fades ends where it is too
+        // faint to see.
         await expect(pagePlate(page).locator('img')).toBeVisible()
         const seen = drawn(await frameOf(page).screenshot({ scale: 'css', animations: 'disabled' }))
         const border = at.inner.left - at.line.left
+        const faint = (plate.faint?.bottom ?? 0) * at.picture.width / PICTURE.width
         const expected = {
           left: border + room.left, right: border + at.inner.width - room.right,
-          top: border + room.top, bottom: border + at.inner.height - room.bottom,
+          top: border + room.top, bottom: border + at.inner.height - room.bottom - faint,
         }
         for (const side of ['left', 'top'] as const) {
-          expect(seen[side], `${said}: the ${side} of what is drawn`).toBeGreaterThan(expected[side] - 1.5)
+          expect(seen[side], `${said}: the ${side} of what is drawn`).toBeGreaterThanOrEqual(expected[side] - 2)
           expect(seen[side], `${said}: the ${side} of what is drawn`).toBeLessThan(expected[side] + 3.5)
         }
         for (const side of ['right', 'bottom'] as const) {
-          expect(seen[side], `${said}: the ${side} of what is drawn`).toBeLessThan(expected[side] + 1.5)
+          expect(seen[side], `${said}: the ${side} of what is drawn`).toBeLessThanOrEqual(expected[side] + 2)
           expect(seen[side], `${said}: the ${side} of what is drawn`).toBeGreaterThan(expected[side] - 3.5)
         }
 
