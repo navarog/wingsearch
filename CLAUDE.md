@@ -530,6 +530,8 @@ that on paper the plate is the picture the screen has,
 where that picture lies,
 printed from one device pixel and from two,
 the first time and again;
+that the plate follows a screen whose device pixels change under an open page,
+with each file in its own place;
 that the list,
 the card on its page,
 the pack's note,
@@ -2007,6 +2009,12 @@ A bonus card keeps its dialog.
     and reads from the printed file which picture lies where (`e2e/pdf-pictures.mjs`):
     the bird is on the same place of the same sheet in all six.
     Tried in headless Chromium only: not with a print dialog, and not in Firefox or Safari.
+    **A screen that changes under an open page** (a window zoomed past one and a half, or moved to another monitor) is followed by the same answer:
+    the component draws the other file,
+    as an element of its own,
+    where that file belongs.
+    `e2e/plate-large.spec.ts` changes the device pixels of an open page through the browser's debugging interface and holds the plate to it, to the larger picture and back.
+    That interface alone tells no media query list of the change, so the test makes the window a pixel narrower and wide again after it; a real zoom and a second monitor were not tried.
     A screen with one device pixel to a CSS pixel asks for the card's file and nothing else, as before.
     The frame,
     the bird's place,

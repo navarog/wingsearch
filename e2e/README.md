@@ -818,6 +818,14 @@ from two it has to be the larger picture;
 and the bird has to be on the same place of the same sheet in all six prints,
 to a point.
 The reader reads the PDFs a browser writes and refuses a file it cannot read.
+A screen that changes under an open page:
+a page opened with one device pixel is given two,
+one and two again,
+through the browser's debugging interface,
+and each time the plate has to be one picture,
+the larger one from two device pixels and the card's at one,
+with the bird where it was to a twentieth of a pixel.
+That interface alone tells no media query list of the change, so the test makes the window a pixel narrower and wide again after it; a real zoom and a second monitor were not tried.
 With three device pixels to a CSS pixel the list,
 the card on its page,
 the pack's note,

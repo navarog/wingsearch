@@ -525,6 +525,50 @@ test('on paper the plate is the picture the screen has, where that picture lies:
 // Only a card's page has a larger picture. Everything else that shows a plate shows the card's
 // picture, on a screen with three device pixels as on any other: the tiles of the list, the card
 // on its page, the note of the pack and the list of credits.
+// A screen can change under an open page: the window is zoomed past one and a half, or moved to
+// another monitor. The plate follows it, and never draws one file in the other's place. The test
+// changes the device pixels through the browser's debugging interface. That alone tells no media
+// query list of the change, as a zoom does, so the window is made a pixel narrower and wide again
+// after it, and then the lists are told. A real zoom and a second monitor were not tried.
+test('a screen whose device pixels change under an open page: the plate follows, each file in its own place', async ({
+  browser, baseURL, isMobile,
+}) => {
+  test.skip(isMobile, 'a window on a desk')
+  const id = FROM_SCAN[FROM_SCAN.length >> 1]
+  const size = { width: 1280, height: 800 }
+  const { context, page, requests } = await screen(browser, baseURL, size, 1, false)
+  try {
+    await openPlate(page, id)
+    const session = await context.newCDPSession(page)
+    const turnTo = async (dpr: number) => {
+      for (const width of [size.width, size.width - 1, size.width])
+        await session.send('Emulation.setDeviceMetricsOverride', { ...size, width, deviceScaleFactor: dpr, mobile: false })
+      await expect.poll(() => page.evaluate(() => devicePixelRatio)).toBe(dpr)
+    }
+    /** The one picture the plate draws, from the file and in the way that are expected; answers with the bird's box. */
+    const drawn = async (file: RegExp, fit: string, when: string) => {
+      await expect.poll(() => drawnFrom(page), `${when}: the file`).toMatch(file)
+      await expect(pagePlate(page).locator('img'), `${when}: one picture`).toHaveCount(1)
+      await expect(pagePlate(page).locator('img'), `${when}: how the picture fills its place`).toHaveCSS('object-fit', fit)
+      return (await everything(page, BOXES[id])).bird
+    }
+    const first = await drawn(PLATE, 'cover', 'opened with one device pixel')
+    expect(requests.filter(url => LARGER.test(url)), 'requests for a larger picture with one device pixel').toEqual([])
+    for (const [dpr, file, fit] of [[2, LARGER, 'fill'], [1, PLATE, 'cover'], [2, LARGER, 'fill']] as const) {
+      await turnTo(dpr)
+      const bird = await drawn(file, fit, `changed to ${dpr} device pixel${dpr === 1 ? '' : 's'}`)
+      for (const side of [0, 1, 2, 3])
+        expect(Math.abs(bird[side] - first[side]), `at ${dpr}: the bird's box, ${['left', 'top', 'width', 'height'][side]}`)
+          .toBeLessThan(0.05)
+    }
+    expect(requests.filter(url => LARGER.test(url)).map(url => LARGER.exec(url)[1]), 'the larger pictures that were asked for')
+      .toContain(String(id))
+    expect(new Set(requests.filter(url => LARGER.test(url))).size, 'larger pictures of other plates').toBe(1)
+  } finally {
+    await context.close()
+  }
+})
+
 test.describe('with three device pixels to a CSS pixel', () => {
   test.use({ deviceScaleFactor: 3 })
 
