@@ -20,6 +20,14 @@ and a licence for the scan. The record then names the licence, its version, the 
 and whom it asks to be named, and quotes the page for the licence and for that name. Only the
 licences of ALLOWED_LICENCES pass, and a page whose statement is not clear keeps its plate out.
 
+A plate can be edited after the cutter has cut it ("edit" in the record): a frame or a painted
+background taken away, a cut edge softened, by scripts/plates/style/plate_style.py. "picture" is
+then still what the cutter makes, and "edit" holds what was done (the operations, the masks they
+use with their hashes), the words the credit adds and the size and SHA-256 of the edited picture,
+which is the pack's file. This script holds the form of an "edit", takes none that changes a
+colour, and writes the credit's added words ("edited" in plates.json) from the operations; the
+tool is what makes an edited picture again from its scan.
+
 A plate can be held back: it keeps its record, and scripts/plates/decisions.json names it under
 "held" with the reason. A plate that is held back has no picture in the pack, no credit and no
 place in the index, and this script takes its picture out of the pack if it finds it there. To
@@ -167,6 +175,16 @@ READ = ('artist', 'work', 'date', 'died', 'also', 'scanBy', 'licence', 'licenceA
 # What a record may quote besides, as part of what its ground rests on: where the book was published,
 # and the name printed on the plate, which ties the plate to the bird.
 READ_BESIDES = ('publishedIn', 'name', 'rights')
+# An edited plate. The outcomes that make a picture, the operations a plate of the pack may have
+# ("levels", the tool's one operation that changes a colour, is not among them: the site says of
+# its plates that nothing was recoloured), and what the credit says of each, in the order it says them.
+EDIT_OUTCOMES = {'fade': ('fade', 'remove-frame'), 'remove-background': ('remove-background', 'fade', 'remove-frame'),
+                 'recut': ('recut', 'remove-frame', 'remove-background', 'fade')}
+EDIT_OPS = ('recut', 'remove-frame', 'remove-background', 'fade')
+EDITED = 'Edited for Wingsearch: '
+EDITED_WORDS = (('recut', 'recut'), ('frame removed', 'remove-frame'), ('background removed', 'remove-background'),
+                ('edges softened', 'fade'))
+
 # The settings of a cut (scripts/plates/cut-plate.py): a quarter turn for a plate bound sideways, a
 # box of the page, and the cutter's own three numbers.
 CUT = {'turn': lambda value: value in (90, 180, 270),
@@ -574,6 +592,62 @@ def notice_problems(record):
     return []
 
 
+def edited_words(ops):
+    """What an edited plate's credit adds, from its operations: a ground patch's soft rim is a softened edge too."""
+    did = {op.get('op') for op in ops}
+    if any(op.get('op') == 'remove-background' and op.get('ground') for op in ops):
+        did.add('fade')
+    return [words for words, op in EDITED_WORDS if op in did]
+
+
+def edit_problems(key, record):
+    """What is wrong with the record of an edited plate ("edit"), as sentences that name the field."""
+    edit = record.get('edit')
+    if edit is None:
+        return []
+    if not isinstance(edit, dict):
+        return ['"edit": what was done to the cutter\'s picture; leave the field out for a plate that is not edited']
+    found = []
+    pinned = record.get('picture') or {}
+    if not (isinstance(pinned.get('bytes'), int) and SHA256.fullmatch(text(pinned.get('sha256')))):
+        found.append('"picture": the size and SHA-256 of the picture as the cutter cuts it, also for a plate that is edited')
+    ops = edit.get('ops')
+    if not (isinstance(ops, list) and ops and all(isinstance(op, dict) for op in ops)):
+        return found + ['"edit.ops": the operations, in order']
+    names = [op.get('op') for op in ops]
+    if 'levels' in names:
+        found.append('"edit.ops": a levels operation changes the picture\'s colours, and the site says that nothing was recoloured')
+    elif any(name not in EDIT_OPS for name in names):
+        found.append(f'"edit.ops": the operations of scripts/plates/style/plate_style.py ({", ".join(EDIT_OPS)})')
+    outcome = edit.get('outcome')
+    if outcome not in EDIT_OUTCOMES:
+        found.append(f'"edit.outcome": {", ".join(EDIT_OUTCOMES)}; a plate that is left as it is has no "edit"')
+    elif outcome not in names and not (outcome == 'fade' and 'remove-frame' in names):
+        found.append(f'"edit.outcome": {outcome}, and no such operation')
+    elif any(name in EDIT_OPS and name not in EDIT_OUTCOMES[outcome] for name in names):
+        found.append(f'"edit.outcome": {outcome}, with an operation that is more than that')
+    if not text(edit.get('why')):
+        found.append('"edit.why": why the plate was edited, in a sentence')
+    masks = edit.get('masks') or {}
+    if not (isinstance(masks, dict) and all(isinstance(mask, dict) and mask.get('file') == f'{key}.{name}.png'
+                                             and SHA256.fullmatch(text(mask.get('sha256'))) for name, mask in masks.items())):
+        found.append(f'"edit.masks": each mask\'s file ({key}.<name>.png, in scripts/plates/style/masks) and SHA-256')
+    elif 'bird' not in masks and any(name in ('fade', 'remove-background') for name in names):
+        found.append('"edit.masks": a fade or a removed background needs the bird\'s mask: the bird is what they leave alone')
+    kept = {name for op in ops if op.get('op') == 'remove-background' for name in op.get('keep') or []}
+    if isinstance(masks, dict) and kept - set(masks):
+        found.append(f'"edit.ops": keeps {", ".join(sorted(kept - set(masks)))}, of which "edit.masks" has no mask')
+    if edit.get('credit') != EDITED + ', '.join(edited_words(ops)):
+        found.append(f'"edit.credit": "{EDITED}{", ".join(edited_words(ops))}", which is what the operations did')
+    made = edit.get('picture') or {}
+    if not (isinstance(made.get('bytes'), int) and SHA256.fullmatch(text(made.get('sha256')))):
+        found.append('"edit.picture": the size and SHA-256 of the edited picture')
+    if record.get('licence') is not None:
+        found.append('"edit": a plate whose scan is under a licence that asks for credit is not edited: its credit says '
+                     'that the picture was cut to the card, and nothing else')
+    return found
+
+
 def record_problems(key, record, cards, picture, held=False):
     """Everything that keeps this plate out, as sentences that name the field. `picture` is the file's bytes or None.
 
@@ -640,7 +714,10 @@ def record_problems(key, record, cards, picture, held=False):
     if cut is not None and not (isinstance(cut, dict) and cut and all(name in CUT and CUT[name](value) for name, value in cut.items())):
         found.append(f'"cut": the settings the picture was cut with ({", ".join(CUT)}); leave the field out for a cut without any')
 
-    pinned = record.get('picture') or {}
+    found += edit_problems(key, record)
+    # The pack's file of an edited plate is the edited picture; "picture" stays what the cutter makes.
+    edit = record.get('edit')
+    pinned = (edit.get('picture') if isinstance(edit, dict) else None) or record.get('picture') or {}
     if held:
         if not (isinstance(pinned.get('bytes'), int) and SHA256.fullmatch(text(pinned.get('sha256')))):
             found.append('"picture": the size and SHA-256 of the picture as it was cut')
@@ -649,7 +726,9 @@ def record_problems(key, record, cards, picture, held=False):
     elif webp_size(picture) != CARD_SIZE:
         found.append(f'the picture is {webp_size(picture)}, not a WebP with transparency of {CARD_SIZE}: it is not cut to the card')
     elif [len(picture), hashlib.sha256(picture).hexdigest()] != [pinned.get('bytes'), pinned.get('sha256')]:
-        found.append('"picture": the size and SHA-256 are not those of the picture file')
+        found.append('"edit.picture": the size and SHA-256 are not those of the picture file: the pack\'s file of an edited plate is its edited picture'
+                     if edit is not None else
+                     '"picture": the size and SHA-256 are not those of the picture file (a picture that was edited after the cut needs its "edit")')
     return found
 
 
@@ -674,6 +753,8 @@ def credit(record):
         'noticeYear': ((record.get('pageSays') or {}).get('copyrightNotice') or {}).get('year'),
         'licence': licence_credit(record),
         'also': record.get('also'),
+        # What this site did to the picture after it was cut, in the words the credit shows.
+        'edited': edited_words(record['edit']['ops']) if record.get('edit') else None,
     }
     return {name: value for name, value in entry.items() if value is not None}
 
@@ -700,7 +781,8 @@ def manifest_text(records):
     return ('{\n "about": "Credits of the historical plates in assets/cards/birds-plates, by card id. \\"scan\\" is the '
             'institution that made the scan, where the scan\'s page names one. \\"licence\\" is the licence that '
             'the scan\'s page states and that asks for credit, with whom it asks to be named; the picture was cut to the '
-            'card, so it is an adapted one. '
+            'card, so it is an adapted one. \\"edited\\" is what this site did to a picture after it was cut, in the '
+            'words the credit shows after \\"Edited for Wingsearch\\"; nothing in such a picture was drawn or recoloured. '
             'Written by scripts/plates/import-plates.py from scripts/plates/records.json; do not edit by hand.",\n'
             f' "plates": {one_per_line({key: credit(record) for key, record in records.items()})}\n}}\n')
 
@@ -719,6 +801,8 @@ def summary(record):
         rights = {'none': '; the source states no rights',
                   'notice': f"; the source's record notes a copyright of {(says.get('copyrightNotice') or {}).get('year')} and nothing else about rights"}.get(says.get('rights'), '')
         rests = f"{ground}: latest year {evidence['latest']}{place}{painter}{rights}"
+    if record.get('edit'):
+        rests += ' | edited: ' + ', '.join(edited_words(record['edit']['ops']))
     return f'{rests} | {under}' if under else rests
 
 
@@ -804,6 +888,7 @@ def main():
     print(f"{len(records)} plates pass: " + ', '.join(f'{grounds.count(ground)} {ground}' for ground in GROUNDS)
           + f"; {len(licences)} under a licence that asks for credit"
           + ''.join(f', {licences.count(name)} {name}' for name in dict.fromkeys(licences))
+          + f"; {sum(1 for record in records.values() if record.get('edit'))} edited"
           + f"; {sum(len(picture) for picture in data.values())} bytes of pictures; {len(held)} held back", file=sys.stderr)
 
 

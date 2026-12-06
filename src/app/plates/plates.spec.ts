@@ -16,10 +16,10 @@ import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES, pageShowsPlate } from '../stor
 import { TranslatePipe } from '../translate.pipe'
 import { PagePlateComponent } from '../page-plate/page-plate.component'
 import { PagePlates, Plate } from '../page-plate/page-plates.service'
-import { PlateCreditsDialogComponent } from './plate-credits-dialog.component'
+import { ABOUT_THE_PICTURES, PlateCreditsDialogComponent } from './plate-credits-dialog.component'
 import {
-  ARTIST_DIED, GROUND_TEXT, LICENCE_LINE, PlateCredit, PlateCredits, PlateLicence, RIGHTS_NONE, RIGHTS_NOTICE, SAME_LICENCE, SCAN_VIA,
-  creditLine, groundDetail, groundFacts, licenceName, licenceWords, scanWords,
+  ARTIST_DIED, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINE, PlateCredit, PlateCredits, PlateLicence, RIGHTS_NONE, RIGHTS_NOTICE,
+  SAME_LICENCE, SCAN_VIA, creditLine, editedLine, groundDetail, groundFacts, licenceName, licenceWords, scanWords,
 } from './plates.service'
 import PlatesFile from '../../assets/data/plates.json'
 import BoxesFile from '../../assets/data/plate-boxes.json'
@@ -166,6 +166,61 @@ describe('historical plates', () => {
         expect(licensed.length).toBeGreaterThan(0)
         expect(licensed.filter(credit => texts[licenceName(credit.licence)] !== credit.licence.url)).toEqual([])
         expect(licensed.filter(credit => !credit.licence.author?.trim())).toEqual([])
+      })
+    })
+
+    // A plate that this site edited after it was cut to the card says so in its credit, and what
+    // was done, in the fixed words of the tool that did it (scripts/plates/style/plate_style.py).
+    describe('editedLine()', () => {
+      const english = (words: string) => words
+
+      it('says nothing of a plate that was not edited', () => {
+        expect(editedLine({}, english)).toBe('')
+        expect(editedLine({ edited: [] }, english)).toBe('')
+        expect(editedLine(credits[card('American Robin').id], english)).toBe('')
+      })
+
+      it('says what was done, in the order the credit has it', () => {
+        expect(editedLine({ edited: ['edges softened'] }, english)).toBe('Edited for Wingsearch: edges softened')
+        expect(editedLine({ edited: ['recut', 'background removed', 'edges softened'] }, english))
+          .toBe('Edited for Wingsearch: recut, background removed, edges softened')
+        expect(editedLine(credits[card('Asian Koel').id], english)).toBe('Edited for Wingsearch: frame removed, edges softened')
+      })
+
+      it('puts what was done where a language wants it, in that language\'s words', () => {
+        const german: Record<string, string> = {
+          [EDITED_LINE]: 'Für Wingsearch bearbeitet ({what})', 'frame removed': 'Rahmen entfernt', 'edges softened': 'Kanten weich gemacht',
+        }
+        expect(editedLine({ edited: ['frame removed', 'edges softened'] }, text => german[text] ?? text))
+          .toBe('Für Wingsearch bearbeitet (Rahmen entfernt, Kanten weich gemacht)')
+        // A word without a translation stays English beside the ones that have one.
+        expect(editedLine({ edited: ['background removed', 'edges softened'] }, text => german[text] ?? text))
+          .toBe('Für Wingsearch bearbeitet (background removed, Kanten weich gemacht)')
+      })
+
+      // The credit is not left saying that a plate was edited without saying how.
+      it('does not use a translation of the line that has lost the place of what was done', () => {
+        for (const broken of ['Für Wingsearch bearbeitet', '{what} und {what}', '{was}', '']) {
+          const words = (text: string) => text === EDITED_LINE ? broken : text
+          expect(editedLine({ edited: ['recut'] }, words)).withContext(broken).toBe('Edited for Wingsearch: recut')
+        }
+        // A translation is a text and not a pattern.
+        expect(editedLine({ edited: ['recut'] }, text => text === 'recut' ? 'A $& B $1' : text)).toBe('Edited for Wingsearch: A $& B $1')
+      })
+
+      it('has a word for everything the manifest says was done to a plate, in the tool\'s order', () => {
+        // Which plates were edited is the records' matter, and test/plate-style.test.mjs holds the
+        // manifest to them. No plate is named or counted here, so that a later edit changes nothing here.
+        const edited = Object.keys(credits).filter(id => credits[id].edited)
+        expect(edited.length).toBeGreaterThan(0)
+        expect(edited.flatMap(id => credits[id].edited).filter(words => !EDITED_WORDS.includes(words))).toEqual([])
+        // In the tool's order, whatever was done, and something was.
+        for (const id of edited) {
+          expect(credits[id].edited.length).withContext(id).toBeGreaterThan(0)
+          expect(credits[id].edited).withContext(id).toEqual(EDITED_WORDS.filter(words => credits[id].edited.includes(words)))
+        }
+        // A plate whose scan is under a licence that asks for credit says that it was cut to the card, and nothing else was done to it.
+        expect(edited.filter(id => credits[id].licence)).toEqual([])
       })
     })
 
@@ -496,6 +551,58 @@ describe('historical plates', () => {
       expect(line()).toBe(LICENSED_LINE)
     })
 
+    // A plate that was edited after the cut: one line more, after where the scan is from and before
+    // the ground, in the tool's words.
+    it('says under an edited plate that this site edited it and what was done', () => {
+      const el = show(card('Asian Koel'))
+
+      expect(caption(el)).toEqual([
+        'François-Nicolas Martinet · Iconographia Zoologica · before 1804',
+        'Scan: Special Collections of the University of Amsterdam, via Wikimedia Commons',
+        'Edited for Wingsearch: frame removed, edges softened',
+        'Public domain: the artist died more than 100 years ago (François-Nicolas Martinet, 1804)',
+        'The plate may face the other way than the printed card. The beak icon shows the printed direction.',
+      ])
+      expect(el.querySelector('figcaption .edited').className).toBe('edited')
+
+      TestBed.resetTestingModule()
+      expect(text(show(card('American Bittern')).querySelector('figcaption .edited')))
+        .toBe('Edited for Wingsearch: recut, background removed, edges softened')
+    })
+
+    it('has no such line under a plate that was not edited', () => {
+      for (const name of ['American Robin', 'American Crow', 'Alpine Swift']) {
+        const el = show(card(name))
+        expect(credits[card(name).id].edited).withContext(name).toBeUndefined()
+        expect(el.querySelector('figcaption .edited')).withContext(name).toBeNull()
+        expect(text(el.querySelector('figcaption'))).withContext(name).not.toContain('Edited')
+        TestBed.resetTestingModule()
+      }
+    })
+
+    it('follows a late language file in the line about the edit, and keeps what was done', () => {
+      const el = show(card('Anhinga'))
+      const line = () => text(el.querySelector('figcaption .edited'))
+      const again = () => {
+        fixture.componentRef.injector.get(ChangeDetectorRef).markForCheck()
+        fixture.detectChanges()
+      }
+      expect(line()).toBe('Edited for Wingsearch: background removed, edges softened')
+
+      store.setState(state(PLATES, { translatedContent: {
+        [EDITED_LINE]: { Translated: 'Für Wingsearch bearbeitet: {what}' },
+        'background removed': { Translated: 'Hintergrund entfernt' },
+        'edges softened': { Translated: 'Kanten weich gemacht' },
+      } }))
+      again()
+      expect(line()).toBe('Für Wingsearch bearbeitet: Hintergrund entfernt, Kanten weich gemacht')
+
+      // A translation that has lost the place of what was done: the English line.
+      store.setState(state(PLATES, { translatedContent: { [EDITED_LINE]: { Translated: 'Für Wingsearch bearbeitet' } } }))
+      again()
+      expect(line()).toBe('Edited for Wingsearch: background removed, edges softened')
+    })
+
     it('names a library with the citation it asks for', () => {
       const el = show(card('Toco Toucan'))
 
@@ -592,6 +699,8 @@ describe('historical plates', () => {
         'George G. White and William E. Hitchcock · '
           + 'Illustrations of the Birds of California, Texas, Oregon, British and Russian America · 1862',
         'Scan: University of Pittsburgh Library System, via Internet Archive',
+        // The plate is one that was edited after the cut: its trunk fades where it was cut.
+        'Edited for Wingsearch: edges softened',
         'Public domain: published in the United States before 1929',
         'The source notes a copyright of 1855 in its record of the book and says nothing else about rights.',
       ])
@@ -903,6 +1012,53 @@ describe('historical plates', () => {
       expect(all.filter(found => found.querySelector('.licence')).length).toBe(licensed)
       // One link to the licence's text in such a row, beside the one to the scan's page.
       expect(all.filter(found => found.querySelector('.licence') && found.querySelectorAll('a').length !== 2)).toEqual([])
+    })
+
+    // The second place an edit is told, in the words of the first.
+    it('says what was done in the rows of the plates that were edited, in the words of the credit under the plate, and in no other', () => {
+      const all = rows(open())
+      const row = (name: string) => all.find(found => text(found.querySelector('.bird')) === name)
+
+      expect(Array.from(row('Asian Koel').querySelectorAll(':scope > span')).map(text)).toEqual([
+        'Asian Koel',
+        'François-Nicolas Martinet · Iconographia Zoologica · before 1804',
+        'Scan: Special Collections of the University of Amsterdam, via Wikimedia Commons',
+        'Edited for Wingsearch: frame removed, edges softened',
+        'Public domain: the artist died more than 100 years ago (François-Nicolas Martinet, 1804)',
+      ])
+      expect(text(row('Andean Condor').querySelector('.edited'))).toBe('Edited for Wingsearch: background removed, edges softened')
+      expect(row('American Robin').querySelector('.edited')).toBeNull()
+      const edited = Object.values(credits).filter(credit => credit.edited)
+      expect(edited.length).toBe(6)
+      expect(all.filter(found => found.querySelector('.edited')).length).toBe(edited.length)
+    })
+
+    it('says above the rows what the pictures are, what was done to some of them and how', () => {
+      const paragraphs = Array.from(open().querySelectorAll('.plate-credits > p')).map(text)
+
+      expect(paragraphs[0]).toBe(ABOUT_THE_PICTURES)
+      expect(paragraphs[0]).toBe('The bird pictures are plates from old bird books, all in the public domain. '
+        + 'Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; '
+        + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
+        + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.')
+    })
+
+    it('follows a language file that arrives after the list is drawn, in the line about an edit', () => {
+      configure(SILHOUETTES, [PlateCreditsDialogComponent])
+      const fixture = TestBed.createComponent(PlateCreditsDialogComponent)
+      fixture.detectChanges()
+      http.expectOne(MANIFEST).flush(PlatesFile)
+      fixture.detectChanges()
+      const koel = rows(fixture.nativeElement).find(row => text(row.querySelector('.bird')) === 'Asian Koel')
+      expect(text(koel.querySelector('.edited'))).toBe('Edited for Wingsearch: frame removed, edges softened')
+
+      store.setState(state(SILHOUETTES, { translatedContent: {
+        [EDITED_LINE]: { Translated: 'Zmieniono dla Wingsearch: {what}' },
+        'frame removed': { Translated: 'usunięto ramkę' },
+      } }))
+      fixture.detectChanges()
+
+      expect(text(koel.querySelector('.edited'))).toBe('Zmieniono dla Wingsearch: usunięto ramkę, edges softened')
     })
 
     it('says above the rows what a licence\'s credit names and what was done to the picture', () => {

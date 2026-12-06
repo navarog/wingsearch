@@ -28,6 +28,11 @@
         <span class="licence">{{licenceWords[0]}}<a [href]="licence.url" target="_blank" rel="noopener noreferrer"
           >{{licenceName}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceWords[1]}}</span>
       }
+      <!-- A plate that this site edited after the cut says so, and what was done, in the words of
+           the tool that did it. The same line as in the list of credits. -->
+      @if (edited) {
+        <span class="edited">{{edited}}</span>
+      }
       @if (ground) {
         <span class="ground">{{ground}}</span>
       }

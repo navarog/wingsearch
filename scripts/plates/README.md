@@ -13,7 +13,8 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 | `check-fetched.py` | finds every file of that table, and every passage a record quotes, in a folder that holds the fetched files |
 | `import-plates.py` | checks every record and its picture, and writes the credits the site shows |
 | `cut-plate.py` | cuts a scan to the card: the cutter every picture of the pack was cut with. `--check` cuts them all again and compares |
-| `requirements.txt` | the three packages the cutter needs, pinned; nothing else in this folder needs a package |
+| `style/` | the tool that edits a plate after the cut (a frame or a painted background taken away, a cut edge softened), its rules and the masks it reads: [style/README.md](style/README.md). `plate_style.py check` makes every edited picture again and compares |
+| `requirements.txt` | the three packages the cutter and `style/plate_style.py` need, pinned; nothing else in this folder needs a package, but for the one step that makes a mask (`style/requirements-mask.txt`) |
 | `plate-boxes.mjs` | measures where the bird is in every picture and writes the two files a card's page frames its plate with. `--check` writes nothing |
 | `webp-alpha.mjs` | reads which pixels of a WebP picture are drawn, from the file's own bytes; `plate-boxes.mjs` measures with it |
 | `decisions.json` | `held`: the plates that have a record and are held back, each with the reason. And the hand review of the plates the plate survey proposed: which were left out and why, which credits the survey had wrong, who each scan's Artist field names; under `again`, the birds it left out that have a plate from another scan |
@@ -23,7 +24,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 475 plates: 439 birds and 36 hummingbirds; 408 are files of Wikimedia Commons and 67 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 26 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, and 5 whose bird stands in a painted scene. 250 credits name who the scan comes from.
+The pack holds 475 plates: 439 birds and 36 hummingbirds; 408 are files of Wikimedia Commons and 67 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 26 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, and 5 whose bird stands in a painted scene. 251 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -39,10 +40,12 @@ times are in it. The pictures themselves were cut a day earlier, by the plate su
 fetch of the same renditions; every rendition in the table is byte for byte the file its picture
 was cut from ("Where the first 403 plates come from", below). So the table says what each file was
 when it was fetched on 4 December, not that this was the only time anyone asked for it.
-That is the first 403 records. Nineteen more are of files that were found later, by the bird's
-name ("The plates found by the bird's name", below): their file pages and renditions were fetched
-in the same way on 4 December 2026, one rendition on 5 December, each once, and their pictures
-were cut here on 5 December from those very files.
+That is the 402 records that are still of the first import's 403. Nineteen more are of files that
+were found later, by the bird's name ("The plates found by the bird's name", below): their file
+pages and renditions were fetched in the same way on 4 December 2026, one rendition on 5 December,
+each once, and their pictures were cut here on 5 December from those very files. One record, the
+American Bittern's (card 4), was of the first import and is now of another file, a wider scan of
+the same plate, fetched on 5 December ("The American Bittern's wider scan", below).
 
 **Leaves of books at the Internet Archive.** For each book the table has its record at the Archive
 (`https://archive.org/metadata/<item>`), for each plate the picture of its leaf from the Archive's
@@ -83,7 +86,8 @@ One entry per plate, by card id:
 | `pageSays` | the source's page in its own words: who it names as the artist (`artist`), its dates (`date`, `publicationDate`), and its licence or public-domain statement (`licence`); where it links the artists to people with life dates, their names and years of death (`people`). For a book: the fields of its record, and in the place of `licence`, where the record gives no statement of rights, `rights`: `"none"` where it says nothing about rights at all, `"notice"` where all it says is a copyright notice of long ago, which is then quoted under `copyrightNotice` with the field it stands in and its year |
 | `also` | other species plainly visible on the plate, by scientific name |
 | `cut` | the settings the picture was cut with, where it was not cut with none ("The cut", below) |
-| `picture` | size and SHA-256 of `src/assets/cards/birds-plates/<id>.webp` |
+| `picture` | size and SHA-256 of the picture the cutter makes from the scan. Where the plate has no `edit`, that is `src/assets/cards/birds-plates/<id>.webp` |
+| `edit` | only where the plate was edited after the cut ("The edit", below): the outcome, one sentence on why, the operations, the masks with their hashes, the model the masks were made with and its prompts, the words the credit adds, and under `edit.picture` the size and SHA-256 of the edited picture, which is then the pack's file |
 | `grade`, `speciesCheck`, `plateFaces`, `printedFaces` | notes of the plate survey on the plates it picked; nothing reads them. A plate found later by the bird's name has a `grade` only, the note made when it was found, and a plate from a book has none of the four |
 
 ## Every value the site shows is quoted from a fetched page
@@ -296,8 +300,8 @@ record left out. So a new record is not done when the import passes it. It is do
 
 **The `artist` ground counts everyone the source names as an artist,** not only the artist the
 credit prints. What a record accounts for by itself is the page's Artist field. A page can name
-people elsewhere: the engravers in a Date field (card 4), the author of the book in a Description
-(card 310). Those are counted only where the hand review says who they are, and for most plates it
+people elsewhere: the engravers in a Date field (the page of the scan the American Bittern's plate
+first came from, card 4), the author of the book in a Description (card 310). Those are counted only where the hand review says who they are, and for most plates it
 does not, because they did not make the picture. One did matter: the page of the Toco Toucan's
 plate (card 692) has John Gould in its Artist field and says in its Description that the
 illustration is by Edward Lear. The review now credits Lear and counts both, and
@@ -408,8 +412,10 @@ have the same line, after the line with the link to the scan's page:
 "Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0."
 The licence's name is the link to its text. "Adapted" is said of every licensed plate, because
 every picture of the pack is cut to the card from its scan: the paper around the bird is taken
-out and the picture is cropped and resized, by plain code. Nothing is redrawn, recoloured, flipped
-or retouched, and the list of credits says so above its rows.
+out and the picture is cropped and resized, by plain code. In the cut nothing is redrawn,
+recoloured, flipped or retouched, and the list of credits says so of these plates above its rows.
+That is the whole of what was done to a licensed plate: none of them is edited after the cut, and
+the import refuses a record with a licence and an `edit` ("The edit", below).
 
 **What the licences ask, and where the credit meets it.** CC BY 2.0, section 4: the address of the
 licence with every copy (the link); the name of the original author and the title of the work
@@ -469,6 +475,8 @@ from, the book's record and a picture of one of its leaves, when a fact beside a
 whole, when the settings of a cut are not ones the cutter has, when a
 card id no longer belongs to the bird the plate was picked for, when one scan is used for two
 birds, when a picture is missing, is not the one the record describes, or is not cut to the card,
+when the `edit` of an edited plate is not whole, has an operation the pack does not take or a
+credit that is not what its operations make ("The edit", below),
 when a licence is not one the pack can credit or its page does not state it clearly ("A licence
 that asks for credit", above), and when the pack holds a picture without a record.
 
@@ -476,17 +484,22 @@ To add a plate: fetch its scan and the scan's page, add their rows to `fetched.t
 to the card with `cut-plate.py` (446 by 684, WebP with transparency; nothing redrawn, recoloured,
 mirrored or retouched), look at the cut, write its record into `records.json` with the picture's
 size and SHA-256, the settings of the cut and the page's words for everything the credit shows,
-and run the import with the folder the picture is in:
+and run the import with the folder the picture is in. Then judge the picture by the rules of
+`style/` (examine, apply, verify: [style/README.md](style/README.md)); where it is edited, the
+plate's record gets its `edit`, with the operations, the masks and the edited picture's hash, and
+its credit says what was done:
 
 ```bash
 scripts/plates/cut-plate.py <scan> <folder>/<id>.webp [--turn 90] [--box left,top,right,bottom]
 scripts/plates/import-plates.py --pictures <folder with <id>.webp>
+scripts/plates/style/plate_style.py pin --record <work>/<id>.json --scan <scan> --picture <work>/made/<id>.webp   # an edited plate only
+scripts/plates/import-plates.py
 node scripts/plates/plate-boxes.mjs
 ```
 
 The last line measures the pack's pictures for the frame a card's page draws around the bird
 ("The frame on a card's page" below). It is run after every import that adds a picture, takes one
-out or brings a picture that was cut again; `npm run test:data` fails until it has been.
+out or brings a picture that was cut again or edited; `npm run test:data` fails until it has been.
 
 ## The cut
 
@@ -496,13 +509,16 @@ darker or more saturated than the paper, drops small things (a caption, a plate 
 and scales what is left into the card's picture box. No model is in it, and no pixel is redrawn,
 recoloured or mirrored: a pixel of the scan is kept or left out. It needs numpy, pillow and scipy
 in the versions `requirements.txt` pins, because another version may round a pixel another way.
+What is said here is said of the cut. Some plates are edited after it, and that is the next
+section's.
 
 ```bash
 scripts/plates/cut-plate.py --check <folder with the fetched files> --jobs 8
 ```
 
-cuts every picture again from the file its record names and compares the bytes: the 403 of the
-first import, every plate from a book and every plate found by the bird's name, held back or not.
+cuts every picture again from the file its record names and compares the bytes: the 402 of the
+first import, every plate from a book and every plate found later, held back or not. For a plate
+that was edited afterwards it cuts the picture the edit began with, the record's `picture`.
 With `PLATES_FETCHED=<folder>` the data test runs it.
 
 A page of a book is not a file someone cropped to the plate: it has a caption, a plate number,
@@ -544,20 +560,24 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   legs stand apart from it), the plate is held back, for the reason the hand review left such
   plates out of the first import. Where only part of the bird is white and the rest still reads,
   the plate is in the pack: on the site's white ground the missing part reads as white. Thirteen
-  plates are of that kind: the head of the Bald Eagle, the flanks of the eiders, the shoulders
+  plates are of that kind: the head of the Bald Eagle, the flanks of the two eiders (the King
+  Eider's plate, card 485, and the Common Eider's, 501), the shoulders
   and thighs of the Pacific Sea-Eagle (card 466), the bellies of the Dovekies (477), the flank
-  and collar of the Red-Breasted Merganser (199), the neck of the Grey Heron (142), the ruff and
-  the wing patch of the Andean Condor (604), the neck stripes of the Lineated Woodpeckers (644),
+  and collar of the Red-Breasted Merganser (199), the neck of the Grey Heron (142), the neck
+  stripes of the Lineated Woodpeckers (644),
   the head and neck of the Orinoco Goose (657), the thigh patch of the Great Cormorant (393),
   and three of the five plates that came in last, whose missing parts are listed below: the
   tail feathers and the throat of the Chestnut-Collared Longspur (70), the chin and throat of
   the Dickcissels (98) and the tail tips of a New Holland Honeyeater (316). On a ground that
   is not white each of these would show a hole. The thirteen are plates from books.
+  A fourteenth was of that kind until it was edited: the Andean Condor (604), whose ruff and wing
+  patch the cut took with their drawing, and which now shows them in the scan's own cream ("The
+  edit", below).
   Of the 35 plates under a licence, laid on a coloured ground, three are of that kind too: the
   flanks and breast of the Maned Duck (311), the neck of the Pink-Eared Duck (324) and the neck
   and the white of the tail of the Great Hornbill (394).
 - A plate whose drawing runs to the edge of the page ends there in a straight line. Those are in
-  the pack as they are.
+  the pack as they are, but for the ones that were edited since and fade there ("The edit", below).
 - A plate whose bird stands in a painted scene has no paper behind the bird to tell from it. Five
   such plates from books were cut as a trial (one each from Audubon's water birds, Gould's
   *Australia*, Buller's *History of the Birds of New Zealand*, Sharpe's *Monograph of the
@@ -567,8 +587,11 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   that stand in a vignette of ground, water and sky, which the survey's cutter kept with the bird:
   the American Oystercatcher (card 9), the Common Kingfisher (84), the House Sparrow (152), the
   Common Cuckoo (81), the Snowy Owl (224), the Wrybill (357) and the Malleefowl (310) are seven of
-  at least 22, and the American White Pelican (12) is kept whole as a rectangle with its border.
-  Nobody has gone through all 392 for this. So the question that is open is not whether the site
+  at least 22 that were counted before any plate was edited. Three plates of that kind have had
+  their scene taken away since (the American White Pelican, card 12, which was kept whole as a
+  rectangle with its border, the Anhinga, 14, and the American Bittern, 4: "The edit", below);
+  whether they were among the 22 was not written down.
+  Nobody has gone through all 391 for this. So the question that is open is not whether the site
   shows a bird in its scene at all, it does, but whether the plates from books whose scene fills
   the page are taken in too, and the list of credits says only that those are held back for now.
 
@@ -628,6 +651,84 @@ below). What is known of them and kept:
   the record is of the large one, by Seligmann after Edwards: a brown bird with a yellow belly
   and white spots, the hen or a young bird, not the red cock.
 
+## The edit
+
+Some plates are edited after the cut, so that the plates sit in one picture style: the whole bird,
+no frame, caption or plate number, no painted scene, and a cut edge of ground or perch that fades
+softly. The tool, its rules, its checks and its tests are in [style/](style/README.md); this is
+what the pack keeps of an edit.
+
+**What an edit does.** `style/plate_style.py` loads the cutter above as a module and changes the
+opacity of the cut and nothing else: `remove-frame` (the scan is cut again from a box just inside
+a drawn frame), `recut` (cut again with other settings), `remove-background` (what lies outside
+the bird's mask, and a perch's, is made clear; a soft ground patch may be kept under the feet) and
+`fade` (a straight cut edge fades to nothing over 28 pixels of the card). Every pixel that shows
+is a pixel of the scan, scaled to the card. Nothing is drawn, filled, repainted, recoloured or
+mirrored, and the bird itself is never faded. The tool has one operation that changes colour,
+`levels` (every pixel times one number); the pack takes no plate with it, and the import refuses
+one.
+
+**Where the bird is.** For a `remove-background` something has to say which pixels are the bird.
+That is a mask: a 1-bit picture the size of the scan, made once by `style/make_masks.py` with a
+segmentation model (HQ-SAM, ViT-B) from boxes and points that the record keeps. The mask says
+where the bird is and does nothing else: plain code multiplies a scan pixel's opacity by it. The
+masks are files of this repository (`style/masks/<card id>.<name>.png`), each pinned by its
+SHA-256 in the plate's record, so **a picture is made again from its scan, its record and its
+masks with no model running**. The model's weights and code are not in the repository
+([style/README.md](style/README.md) says where the weights come from), and nothing in a build, a
+test run or CI runs that step.
+
+**What the record holds.** `picture` stays what the cutter makes from the scan with the record's
+`cut`, and `cut-plate.py --check` goes on comparing it. Beside it, `edit`:
+
+| field | what it holds |
+|---|---|
+| `outcome` | `fade`, `remove-background` or `recut` |
+| `why` | one sentence on what the picture needed |
+| `ops` | the operations, in order, with their numbers |
+| `masks` | for each mask its file, its SHA-256 and what the mask step measured |
+| `maskModel`, `prompts` | the model the masks were made with, by the SHA-256 of its weights, and the boxes and points it was given |
+| `credit` | the words the credit adds: "Edited for Wingsearch: " and what was done |
+| `picture` | size and SHA-256 of the edited picture, which is the file in `src/assets/cards/birds-plates` |
+
+The import compares the pack's file with `edit.picture` where a record has an `edit` and with
+`picture` where it has none, holds the form of an edit, and writes what was done into the plate's
+credit (`edited` in `plates.json`): "recut", "frame removed", "background removed", "edges
+softened", in that order. It reads no mask and no scan. A plate whose scan is under a licence that
+asks for credit is not edited: its credit says that the picture was cut to the card, and that is
+all that was done to it.
+
+```bash
+scripts/plates/style/plate_style.py check --scans <folder with the fetched files>
+```
+
+makes every edited picture again from the fetched file, the record's operations and the masks, and
+compares the bytes with `edit.picture` and with the pack's file; it needs the cutter's three
+packages and nothing else. `test/plate-style.test.mjs` runs it with `PLATES_FETCHED=<folder>`, and
+without the scans holds what can be held: that a picture of the pack which is not the cutter's has
+an `edit` that pins it, that every mask is the file its record pins and no mask is left over, and
+that every credit is what its operations make.
+
+**The plates that were edited**, each looked at beside its scan by a verifier who had not made its
+masks:
+
+| plate | what was done | its credit adds |
+|---|---|---|
+| Acorn Woodpecker (2) | the trunk ended in a straight cut at the bottom of the picture: it fades | edges softened |
+| American Bittern (4) | cut again from a wider scan, in which no claw is cut ("The American Bittern's wider scan", below); the painted grass and water taken away, a soft patch of ground kept under the feet | recut, background removed, edges softened |
+| American White Pelican (12) | the plate was kept whole as a rectangle of painted sky and water with its border: the scene is taken away, a soft patch of ground kept under the feet | background removed, edges softened |
+| Anhinga (14) | the painted scene behind the two birds is taken away; the birds and the trunk they sit on stay, and the trunk fades where it was cut | background removed, edges softened |
+| Andean Condor (604) | the cut took the pale ruff and the pale wing feathers for paper, drawing and all, and left scan paper between the legs: the bird's own mask stands, so those parts show as the scan has them, and the rock fades where the plate's bottom line cut it | background removed, edges softened |
+| Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
+
+Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
+American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
+they were; `test/plate-style.test.mjs` holds that.
+
+A plate that is edited and then held back keeps its `edit` with its record. The import takes its
+picture out of the pack, and to bring it back the folder has to hold the edited picture, which is
+the one the record pins for the pack.
+
 ## The frame on a card's page
 
 A picture of the pack is the card's picture box, 446 by 684 pixels, and the cutter lays the bird
@@ -644,7 +745,8 @@ node scripts/plates/plate-boxes.mjs --check    # measure, write nothing, fail if
 ```
 
 It writes two files and changes nothing else. No picture is written, and none is redrawn,
-recoloured or retouched: a picture is measured, nothing else.
+recoloured or retouched: a picture is measured, nothing else. Run it again after a plate was
+edited: an edited picture has another box.
 
 | | |
 |---|---|
@@ -710,7 +812,8 @@ The next run of the import takes its picture out of the pack, and with it the cr
 place in the index; the site's count of plates, the list of credits and the note that opens when
 the pack is chosen follow, because they are counted from those. To bring the plate back, take the
 line out and run the import with the folder that holds its picture. The record still pins the
-picture's size and SHA-256, so only the same picture comes back. `test/plates.test.mjs` does both,
+picture's size and SHA-256 (for a plate that was edited, the edited picture's: `edit.picture`),
+so only the same picture comes back. `test/plates.test.mjs` does both,
 on a plate that is in the pack and on one that is held back.
 
 A plate that will never be shown is another matter: its record and picture go, and `drop` in
@@ -723,7 +826,8 @@ import on the committed record, on records changed so that each rule in turn is 
 that is held back and brought back, on two made-up plates from a book at the Internet Archive,
 one of them with both facts beside its ground, and on a made-up plate that rests on a licence
 alone. With `PLATES_FETCHED=<folder>` it also runs `check-fetched.py` and `cut-plate.py --check`
-on that folder.
+on that folder. `test/plate-style.test.mjs` holds the plates that were edited after the cut ("The
+edit", above).
 
 ## Where the first 403 plates come from
 
@@ -731,20 +835,25 @@ They were picked by the plate survey, a separate working folder that is not part
 repository. For each bird it searched Wikimedia Commons for a public-domain natural-history plate
 of that species, graded what it found ("good" or "usable"), re-checked the licence of each pick
 and cut the scan to the card. The cutting is plain code: colour distance from the paper, cropping,
-resizing. Nothing is redrawn, recoloured, flipped or retouched, and no picture here was made or
-edited by an AI model. `records.json` names the survey's commit. The plates from books at the
+resizing. In the cut nothing is redrawn, recoloured, flipped or retouched. A plate that was edited
+afterwards says so in its credit: a frame or a painted background was taken away, or a cut edge
+softened, by plain code, and where a background was taken away a segmentation model marked where
+the bird is ("The edit", above). No picture here was made by an AI model, and no model drew,
+filled or recoloured a pixel of one. `records.json` names the survey's commit. The plates from books at the
 Internet Archive are not the survey's: they were found by a search of the Archive's bird books for
 the birds that had no plate, and cut here.
 
 The survey's picks are where the list of files comes from; its reading of the pages is not what
-the records rest on. Every one of the 403 renditions and file pages is in `fetched.tsv` as it was
-fetched on 4 December 2026. Each rendition is byte for byte the file the survey cut, and the
+the records rest on. Every one of their renditions and file pages is in `fetched.tsv` as it was
+fetched on 4 December 2026 (402 of each, since the American Bittern's plate is taken from another
+file: "The American Bittern's wider scan", below). Each rendition is byte for byte the file the survey cut, and the
 survey's cutter, which is `cut-plate.py` here, cuts the pack's exact picture from it. Each record was then brought up
 to its page as fetched: titles lost an author's name the survey had put before them, years the
 survey had worked out gave way to the page's own date, and a year of death no file page states is
 quoted from the person's own page on Wikimedia Commons. `test/plates.test.mjs` holds what was kept
 of the first import (the bird, the file, the picture and the survey's notes of every plate) by
-hash.
+hash. The hash was renewed once, for card 4 alone, and the test shows that it was: with the line
+the first import had for that card put back, the 403 lines give the hash the test had before.
 
 **Which way a plate faces is not checked.** `plateFaces` is the survey's automatic reading of each
 plate. The survey calls these calls noisy (of 409 scans it read twice, 99 came out opposite), and a
@@ -813,6 +922,32 @@ white or pale parts, or a pale perch.
 the survey, and nobody made those readings for these plates. `grade` is the note made when the
 plate was found, in the survey's two words.
 
+## The American Bittern's wider scan
+
+The plate survey picked a scan of Audubon's plate of the American Bittern (card 4, the file
+"Botaurus lentiginosus (Audubon).jpg") that ends at the bottom through the tip of one of the
+bird's claws, and the cut of it lost the legs. Wikimedia Commons has a wider scan of the same
+plate, "337 American Bittern.jpg" (plate 337 of *The Birds of America*), in which both birds are
+whole. The record of card 4 is of that file now.
+
+- Its file page and its rendition, 960 pixels wide, were fetched on 5 December 2026, each once and
+  by its own address, and are the card's two rows of `fetched.tsv`; the rows of the first file are
+  gone from the table, because no record rests on them any more.
+- It is held to the rules of a file found later ("The plates found by the bird's name", above),
+  and `test/plates.test.mjs` counts it among those: the record quotes, under `read.name`, the
+  words of the file page that give the card's scientific name (the category "Botaurus lentiginosus
+  (illustrations)"), its file history lists one version, and it has a `grade` and none of the
+  survey's readings. It differs from the nineteen in one thing: its bird had a plate before.
+- The credit is the new page's: the artist with his dates, the work from the page's category
+  "The Birds of America", the page's date ("between 1827 and 1838"), and the University of
+  Pittsburgh, which the page's Source field names as where the scan comes from. The first file's
+  page named nobody for the scan, and its date field was a sentence about the engraving; the hand
+  review's correction of that date (`credit` in `decisions.json`) went with the file.
+- `picture` is what the cutter makes of the new rendition with no settings, and the plate's
+  `edit` begins with a `recut` ("The edit", above).
+- The plate left the list of the first import in `test/plates.test.mjs`, and the hash over that
+  list was renewed for this card alone.
+
 ## The hand review
 
 `decisions.json` is the record of looking at every pick of the survey beside its source scan:
@@ -847,11 +982,12 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
 
 The option's name, the text of the note that opens when it is chosen,
 the credit's words, the four paragraphs of the list of credits, the five grounds, the three
-sentences a ground can have beside it and the two about a licence are in `strings.json`, under `strings`. `add-strings.py` appends any that are missing to the `Other` sheet
-of `i18n/template.xlsx`, runs `scripts/transform/sync-i18n-sheets.py` to copy them into every
-language's workbook, and regenerates `src/assets/data/i18n/*.json`. It adds nothing that is
-already there, so it can be run again after `master` has changed a workbook; `--check` only
-reports.
+sentences a ground can have beside it, the two about a licence, and the line of an edited plate
+with its four words are in `strings.json`, under `strings`. `add-strings.py` appends any that are
+missing to the `Other` sheet of `i18n/template.xlsx`, runs
+`scripts/transform/sync-i18n-sheets.py` to copy them into every language's workbook, and
+regenerates `src/assets/data/i18n/*.json`. It adds nothing that is already there, so it can be
+run again after `master` has changed a workbook; `--check` only reports.
 
 Some strings come with translations, under `translations` in the same file, one section per
 language. The script writes each into its workbook's `Translated` cell if that cell is empty, and
@@ -862,15 +998,27 @@ Japanese, Dutch, Polish, Portuguese, Ukrainian), except where the word is the sa
 one; no native speaker has read those translations. Lithuanian and Turkish are still in English.
 The three strings about a licence (the credit's line, the sentence about the same licence and the
 list's paragraph) came later and without translations, and show in English in every language.
+So do the six about a plate that was edited after the cut: the line "Edited for Wingsearch:
+{what}", the four things that can have been done ("recut", "frame removed", "background removed",
+"edges softened", which are the words `style/plate_style.py` writes into a record and the import
+into a credit) and the first paragraph of the list of credits, which says since then what was
+done to some plates and how.
 The names of artists, works, libraries and sources are not strings: they are printed as the record
 has them, in every language.
 
 When a string is reworded, its old wording has to leave the workbooks, or translators keep being
-shown a row nothing uses. The script only adds. So: take the twelve workbooks and the language
-files as the default branch has them, and run the script again.
+shown a row nothing uses, and the old translations go on saying the old thing. A wording that the
+default branch's workbooks never had leaves by taking the twelve workbooks and the language files
+as the default branch has them and running the script again. A wording they have is listed under
+`retired` in `strings.json`, with why: the script takes its row out of the template and out of
+every language's workbook, with whatever was written in it, and `test/plates.test.mjs` fails
+while a language file still has it or the app still shows it. The first paragraph of the list of
+credits went that way when it stopped being true ("... and is otherwise shown as it was drawn"):
+its new wording is a new row, and its nine translations were not carried over.
 
 `{plates}` and `{birds}` in a string are where the site puts a number, `{institution}` and
 `{source}` where it puts a name, `{artist}` and `{year}` a name and a year of death, `{licence}`
-and `{author}` a licence's name (the link to its text) and whom the licence asks to be named. A
-translation may move them and must keep both; `test/plates.test.mjs` fails on one that does not,
-and the site prints the English line in the place of one that lost a name.
+and `{author}` a licence's name (the link to its text) and whom the licence asks to be named,
+`{what}` what was done to an edited plate. A translation may move them and must keep each;
+`test/plates.test.mjs` fails on one that does not, and the site prints the English line in the
+place of one that lost a name.

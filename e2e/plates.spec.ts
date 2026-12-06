@@ -26,10 +26,12 @@ const GRACKLE = {
   detail: ' (Mark Catesby, 1749)',
   scan: 'https://commons.wikimedia.org/wiki/File:The_natural_history_of_Carolina,_Florida_and_the_Bahama_Islands_(T._12)_BHL42116952.jpg',
 }
-// A plate whose page names nobody who made the scan, and that is public domain by its artist's
-// death: the list names him and the year.
+// A plate that this site edited after it was cut to the card, and that is public domain by its
+// artist's death: the list names him and the year, and says what was done.
 const BITTERN = {
   name: 'American Bittern',
+  scanBy: 'University of Pittsburgh',
+  edited: 'Edited for Wingsearch: recut, background removed, edges softened',
   ground: 'Public domain: the artist died more than 100 years ago',
   detail: ' (John James Audubon, 1851)',
 }
@@ -112,7 +114,8 @@ const CROW = {
 // stands on the year and the place, and the credit says that the source notes a copyright of
 // 1855 and nothing else about rights. (It said "The source states no rights" until that line was
 // read in the fetched record.) Its credit is also the longest of the pack: the book's title
-// takes three lines, and the sentence two to four.
+// takes three lines, and the sentence two to four; and the plate is one that this site edited
+// after the cut (the trunk fades where it was cut), which its credit says in a line of its own.
 const WOODPECKER = {
   id: 2,
   scientific: 'Melanerpes formicivorus',
@@ -124,6 +127,7 @@ const WOODPECKER = {
   ground: 'Public domain: published in the United States before 1929',
   detail: '',
   facts: [noticeOf(1855)],
+  edited: 'Edited for Wingsearch: edges softened',
   scan: 'https://archive.org/details/illustrationsofb00cass/page/n23/mode/1up',
 }
 // Has a plate and a picture in Robbie's pack. The page of its scan names nobody who made the scan.
@@ -152,7 +156,9 @@ const sourceLine = (say: (text: string) => string, source = 'Wikimedia Commons')
 // The list of all credits: its four paragraphs.
 const LIST_ABOUT = [
   'The bird pictures are plates from old bird books, all in the public domain. '
-    + 'Each was cut to the card from a scan and is otherwise shown as it was drawn.',
+    + 'Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; '
+    + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
+    + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.',
   'The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names '
     + 'the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet '
     + 'Archive it is the library that the record of the book there names as its contributor. The repository of this '
@@ -877,6 +883,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       const dialog = page.getByRole('dialog')
       await expect(facts(dialog)).toHaveText([
         WOODPECKER.credit, scanLine(text => text, WOODPECKER.scanBy, ARCHIVE), WOODPECKER.ground, ...inEnglish(WOODPECKER.facts)])
+      // The plate is one that was edited after the cut, and its credit says so in a line of its own.
+      await expect(credit(dialog).locator('.edited')).toHaveText(WOODPECKER.edited)
       await page.evaluate(() => document.fonts.ready)
 
       /** The parts under `root` that match, each scrolled into view, with the lines of it that a tap at their middle would miss. */
@@ -898,16 +906,17 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         return found
       }, selector)
 
-      const under = await missed(credit(dialog), '.credit, .source, .source a, .ground, .note, button.all')
-      expect(under.length, 'the parts of the credit under the plate').toBe(7)
+      const under = await missed(credit(dialog), '.credit, .source, .source a, .edited, .ground, .note, button.all')
+      expect(under.length, 'the parts of the credit under the plate').toBe(8)
       expect(under.filter(part => !part.lines || part.missed.length), 'parts of the credit a tap would miss').toEqual([])
 
       // The list of every credit, and the bird's row in it.
       await credit(dialog).getByRole('button', { name: CREDITS_NAME }).click()
       const row = creditsList(page).locator('li').filter({ has: page.locator(`a[href="${WOODPECKER.scan}"]`) })
       await expect(row.locator('.ground')).toHaveText([WOODPECKER.ground, ...inEnglish(WOODPECKER.facts)])
-      const inList = await missed(row, '.bird, .credit, .source, .source a, .ground')
-      expect(inList.length, 'the parts of the row in the list').toBe(6)
+      await expect(row.locator('.edited')).toHaveText(WOODPECKER.edited)
+      const inList = await missed(row, '.bird, .credit, .source, .source a, .edited, .ground')
+      expect(inList.length, 'the parts of the row in the list').toBe(7)
       expect(inList.filter(part => !part.lines || part.missed.length), 'parts of the row a tap would miss').toEqual([])
       await creditsList(page).getByRole('button', { name: 'Close' }).click()
       await expect(creditsList(page)).toHaveCount(0)
@@ -1625,9 +1634,16 @@ test('the credits list names every plate, with its artist, who made its scan, it
   await expect(row.getByRole('link')).toHaveText('Wikimedia Commons')
   await expect(row.getByRole('link')).toHaveAttribute('href', CONDOR.scan)
   // One whose page names nobody: the source alone.
+  const byNobody = dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${ROBIN.name}$`) }) })
+  await expect(byNobody.locator('.source')).toHaveText(sourceLine(text => text))
+  await expect(byNobody.locator('.ground')).toHaveText(ROBIN.ground + ROBIN.detail)
+  await expect(byNobody.locator('.edited')).toHaveCount(0)
+  // A plate that this site edited after the cut: what was done, after where the scan is from and before the ground.
   const byArtist = dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${BITTERN.name}$`) }) })
-  await expect(byArtist.locator('.source')).toHaveText(sourceLine(text => text))
+  await expect(byArtist.locator('.source')).toHaveText(scanLine(text => text, BITTERN.scanBy))
+  await expect(byArtist.locator('.edited')).toHaveText(BITTERN.edited)
   await expect(byArtist.locator('.ground')).toHaveText(BITTERN.ground + BITTERN.detail)
+  await expect(byArtist.locator('span')).toHaveClass(['bird', 'credit', 'source', 'edited', 'ground'])
   // A plate from a book at the Internet Archive: the library its record names, then the Archive,
   // which is the link to the leaf; and after its ground the sentence that ground has beside it.
   const fromABook = dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${WOODPECKER.names.en}$`) }) })
