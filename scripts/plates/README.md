@@ -8,7 +8,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 
 | | |
 |---|---|
-| `records.json` | the record of every plate: its credit, where it comes from, the two files it was fetched as, why it may be shown, what that rests on, and where each thing the site shows was read |
+| `records.json` | the record of every plate: its credit, where it comes from, the two files it was fetched as, why it may be shown, what that rests on, the licence that asks for credit where its page states one, and where each thing the site shows was read |
 | `fetched.tsv` | every file that was fetched for the pack: its address, the time of the request, its size and its SHA-256 |
 | `check-fetched.py` | finds every file of that table, and every passage a record quotes, in a folder that holds the fetched files |
 | `import-plates.py` | checks every record and its picture, and writes the credits the site shows |
@@ -23,7 +23,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 454 plates: 431 birds and 23 hummingbirds; 373 are files of Wikimedia Commons and 81 are leaves of books at the Internet Archive. 19 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 58 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 37 whose page states a licence that asks for credit, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, and 2 whose bird cannot be taken out of its painted scene whole. 229 credits name who the scan comes from.
+The pack holds 489 plates: 453 birds and 36 hummingbirds; 408 are files of Wikimedia Commons and 81 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 19 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 23 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, and 2 whose bird cannot be taken out of its painted scene whole. 264 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -59,7 +59,8 @@ other requests, which are not in the table.
 
 ## What a plate needs
 
-A plate can come from any source that is in the public domain and that gives the same record. A
+A plate can come from any source that is in the public domain, or under one of the two licences
+the pack can credit ("A licence that asks for credit", below), and that gives the same record. A
 file on Wikimedia Commons is one such source; a book at the Internet Archive, with the leaf the
 plate is on, is the other the pack has ("A plate from a book at the Internet Archive", below). The
 record is ours: it is written into `records.json`, and the import reads it from there, not from a
@@ -74,8 +75,9 @@ One entry per plate, by card id:
 | `source.name`, `source.page` | what the source is called, and the address of its page for the plate. For a book: the book's record |
 | `scan.page` | the address of the scan's own page. For a book: the leaf. For a file on Wikimedia Commons the file page is both, and `scan.file` and `scan.original` are the file's name and address |
 | `scan.by`, `scan.cite` | the library, museum or other holder the scan comes from, where the scan's page names one (below); and the citation it asks for, which the credit then prints in the place of the name |
-| `ground` | why the plate is in the public domain: one of the five grounds below |
+| `ground` | why the plate is in the public domain: one of the five grounds below. A plate that rests on a licence alone has none |
 | `evidence` | what the ground rests on, and `evidence.read`: where that was read |
+| `licence` | the licence that asks for credit, where the scan's page states one, beside the ground or in its place: `name` and `version` ("CC BY", "2.0"), `url` (the address of its text) and `author` (whom it asks to be named, as the page names them) |
 | `fetched` | the two files the plate rests on, by address and SHA-256: the scan's page, and the rendition the picture is cut from. Both are rows of `fetched.tsv`. For a plate from a book the page is the book's record, one row that the plates of the book share |
 | `read` | where each thing the site shows was read, in the words of a fetched page (below) |
 | `pageSays` | the source's page in its own words: who it names as the artist (`artist`), its dates (`date`, `publicationDate`), and its licence or public-domain statement (`licence`); where it links the artists to people with life dates, their names and years of death (`people`). For a book: the fields of its record, and in the place of `licence`, where the record gives no statement of rights, `rights`: `"none"` where it says nothing about rights at all, `"notice"` where all it says is a copyright notice of long ago, which is then quoted under `copyrightNotice` with the field it stands in and its year |
@@ -87,8 +89,8 @@ One entry per plate, by card id:
 
 ## Every value the site shows is quoted from a fetched page
 
-The artist, the work, the year, a year of death, the name of who the scan comes from: each is either
-stated by a file that was fetched, or not shown. `read` is where the record says which file and
+The artist, the work, the year, a year of death, the name of who the scan comes from, a licence and
+whom it asks to be named: each is either stated by a file that was fetched, or not shown. `read` is where the record says which file and
 quotes its words:
 
 ```json
@@ -217,10 +219,10 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 398 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
+| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 418 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 18 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 29 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
-| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 3 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
+| `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 18 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 6 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page), and the same year in `evidence.latest` |
 
 **`printed-by-1849` is arithmetic, and it is there for plates whose artist's year of death was
@@ -318,19 +320,126 @@ publication date (`old-publication`) if that is early enough, and is left out if
 
 ## A licence that asks for credit
 
-The pack is public domain only. A plate whose page states a licence that asks for credit (CC BY,
-CC BY-SA) is refused by the import, also where the page shows a public-domain mark beside it, and
-such plates are held back until the site can credit a licence.
+The page of a scan can state a licence that asks for credit, in the place of a public-domain mark
+or beside one. The site owner decided on 4 December 2026 that such a plate may be in the pack on
+three conditions: it is credited in both places a credit stands (under the plate on the bird's
+page, and in the list of all credits) with the author, the licence and the link to the source; the
+credit says "adapted" where the picture was changed; and a licence with NC (no commercial use) or
+ND (no changed picture) stays out, as does a plate whose licence is not clear. A public-domain
+scan of the same plate comes first wherever there is one.
 
-The record has room for one: `licence` (`name` and `url`) in the place of `ground`, and the import
-has a list, `ALLOWED_LICENCES`, which is empty. **Adding a licence to that list is not what
-allowing it takes.** A credit is written from a ground, and the site has words for the five
-grounds and nothing else. A plate under a licence needs, in the credit under the page's plate and in the
-list of credits, in every language: the author the licence asks to be named, the licence's name
-with a link to its text, the link to the source, and "adapted" where the scan was cut to the card.
-That is a field in `plates.json`, words in both templates, strings in the workbooks and tests for
-each, and only then a line in `ALLOWED_LICENCES`. NC and ND licences, and a plate whose licence is
-not clear, stay out.
+**Which licences.** `ALLOWED_LICENCES` in the import lists them by version, as the pages of the
+pack's scans state them. Nothing else passes:
+
+| licence | the address of its text, which the credit links | what it asks |
+|---|---|---|
+| CC BY 2.0 | `https://creativecommons.org/licenses/by/2.0/` | credit |
+| CC BY-SA 4.0 | `https://creativecommons.org/licenses/by-sa/4.0/` | credit, and that a changed picture is offered under the same licence |
+
+Another version is another text: read it, then list it, with the address of its text. So is a
+port, the licence as the law of one country has it (`CC-BY-2.0-DE`, "Creative Commons Attribution
+2.0 Germany", `…/licenses/by/2.0/de/`): what stands after a licence's version is read as part of
+the licence, "Generic", "Unported" and "International" are the names of the text that is no port,
+and no port is listed. A port's code is also read after a space in small letters, which is how
+Wikimedia Commons writes the short name of a port ("CC BY-SA 3.0 de"), and in brackets
+("CC BY 2.0 (DE)"). Two small letters are a code where the statement ends with them or where
+"license", "licence" or "deed" follows; in running words they can be a word ("in 2012") and are
+left alone. A country's name in small letters ("attribution 2.0 germany") is not read.
+The rule reads Creative Commons BY licences, by their tag, their name in
+words or the address of their text, and no other licence: one that asks for credit and is not of
+that family (the GNU Free Documentation License, the Free Art License, the "Attribution" tag of
+Wikimedia Commons) is for whoever writes the record to see. The texts were read on 5 December
+2026, as they were fetched by the program that fetched the scans:
+
+| address | fetched (UTC) | bytes | SHA-256 |
+|---|---|---|---|
+| `https://creativecommons.org/licenses/by/2.0/legalcode` | 2026-12-05T06:07:49Z | 35482 | `54e90165f210762daf5f11041456363b31123e0b9eafb25f07129f401f393d89` |
+| `https://creativecommons.org/licenses/by-sa/4.0/legalcode` | 2026-12-05T06:07:52Z | 52403 | `90c4db6769d059f7c42902c51ce3a8f91784b488642d63b752060054df7a21d3` |
+| `https://creativecommons.org/licenses/by/2.0/` | 2026-12-05T06:07:55Z | 32580 | `f60009ab2cba4c6fd92e65100591ec361de2f79ba54a73f1f071052950d88e95` |
+| `https://creativecommons.org/compatible-licenses/` | 2026-12-05T06:21:16Z | 42155 | `58caaf8692eeb9a1c30cf2cc1df2de1229dec053f64d70e0324a3ce457b3a217` |
+
+**What the record holds.** `licence`, with the licence's `name` and `version`, the `url` of its
+text and the `author` it asks to be named; `read.licence`, the page's words that state the licence
+with its version; and `read.licenceAuthor`, the page's words that name that author. The name is
+taken from the page and has to be in the quoted words as it is printed, whole: "Library" is not
+the name in "the Biodiversity Heritage Library", because a word with a capital stands before it.
+That the page gives no fuller name elsewhere is for whoever writes the record:
+
+```json
+"licence": { "name": "CC BY", "version": "2.0", "url": "https://creativecommons.org/licenses/by/2.0/", "author": "Biodiversity Heritage Library" },
+"read": {
+  "licence":       [{ "field": "Licensing", "words": "This file is licensed under the Creative Commons Attribution 2.0 Generic license." }],
+  "licenceAuthor": [{ "field": "Credit", "words": "This file comes from the Biodiversity Heritage Library" }]
+}
+```
+
+A plate whose page states a public-domain mark and a licence keeps its `ground` and has the
+`licence` beside it: the plate is in the public domain, and the scan is credited as the library
+that offers it asks. All 35 licensed plates of the pack are of this kind. Their scans were posted
+by the Biodiversity Heritage Library under CC BY 2.0, the page of each says so in its licensing
+section and in the review of the upload, and it names the library as where the file comes from.
+A plate can also rest on a licence alone, with no `ground`. None does today, and the day one is
+added the site's two sentences "all in the public domain" have to be reworded with it
+(`test/plates.test.mjs` fails until then).
+
+**What the import refuses.** A `licence` without its name, version, address or author, or without
+the page's words for the licence and for the author; an author who is not in the words quoted, or
+only as a part of a longer name; a licence, a version or a port that `ALLOWED_LICENCES` does not
+list; any licence with NC or ND, in the record or on the page; an address that is not that of the
+licence's text; a page that names a licence without its version, that states another licence than
+the record's, or a second one beside it; and a page that states a licence that asks for credit
+while the record has none. Each message names the field, and `test/plates.test.mjs` shows each
+refusal on a changed copy of a record.
+
+One tag that offers several versions of one licence is not a second licence. Wikimedia Commons
+writes `CC-BY-SA-4.0,3.0,2.5,2.0,1.0` for a file that is offered under each of them, and in words
+"3.0 Unported, 2.5 Generic, 2.0 Generic and 1.0 Generic". Such a page states the record's version
+where that is among them, and the first of them otherwise. No page of the pack has such a tag;
+the test shows the rule on a changed copy of a record.
+
+**What the site shows.** The credit under the plate and the plate's row in the list of credits
+have the same line, after the line with the link to the scan's page:
+"Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0."
+The licence's name is the link to its text. "Adapted" is said of every licensed plate, because
+every picture of the pack is cut to the card from its scan: the paper around the bird is taken
+out and the picture is cropped and resized, by plain code. Nothing is redrawn, recoloured, flipped
+or retouched, and the list of credits says so above its rows.
+
+**What the licences ask, and where the credit meets it.** CC BY 2.0, section 4: the address of the
+licence with every copy (the link); the name of the original author and the title of the work
+where they are supplied (the name the page gives, and the credit's first line; the scan's own
+title is on the page the source link leads to); the address the licensor ties to the work (the
+link to the scan's page); for a changed work, a credit that says how the work was used ("Adapted
+(cut to the card) from a scan by"); and that credit where the other credits stand, no less
+prominent (it is a line of the same caption). CC BY-SA 4.0, section 3(a), asks for the same things and that a changed
+picture is marked as changed.
+
+**The same licence.** CC BY-SA 4.0, section 3(b), also asks that whoever shares a changed picture
+offers their own part in it under the same licence, a later version of it or a licence Creative
+Commons lists as compatible, names that licence with its address, and puts no further terms on
+the picture. So: **a picture in `src/assets/cards/birds-plates` that was cut from a scan under
+CC BY-SA 4.0 is offered, as it is cut, under CC BY-SA 4.0,
+<https://creativecommons.org/licenses/by-sa/4.0/>**, and its credit on the site ends "This cut
+picture is offered under the same licence." The repository's README says under "License" that the
+plates are not under the repository's own licence. No plate of the pack is under CC BY-SA today;
+`test/plates.test.mjs` shows the rule on a made-up one.
+
+**Two plates are still held for a licence.** The page of the Black Vulture's plate (card 32)
+states CC BY-SA 4.0 in the words "I, the copyright holder of this work, hereby publish it under
+the following license". It names that holder nowhere but as the account that put the file there,
+its source field says that the file comes from Gallica Digital Library, and its permission field
+says that the file is free of known restrictions under copyright law. So the page does not say
+whom the licence asks to be named, and its statements do not fit each other: a plate with an
+unclear licence, which stays out. Its line under `held` says so.
+The Many-Colored Fruit-Dove's plate (card 312) is one of the plates found by the bird's name
+(below). Its page states CC BY 2.0 beside its public-domain mark, and its record was written
+while the pack could credit no licence: it holds neither `licence` nor the page's words for the
+licence and for whom it asks to be named. The plate is held back until its record holds them, as
+the records of the 35 do, and its line under `held` says so.
+
+**Public domain first.** Before a plate under a licence is added, look for a public-domain scan of
+the same plate, and take that one. The import cannot look: it sees one record per card. For the 35
+the records hold no other scan of the same plate; nobody searched Wikimedia Commons for one.
 
 ## The import
 
@@ -347,7 +456,7 @@ shows) and runs `scripts/images/index-extra-assets.sh`, so `extra-assets.json` l
 the other packs.
 
 It refuses, naming the plate and the field, when a record lacks what its ground needs (the table
-above), when a credit has no artist, no date, no source or no page of the scan, when a value the
+above) or what its licence needs, when a credit has no artist, no date, no source or no page of the scan, when a value the
 site shows has no words under `read`, when a record does not name its two fetched files, when a
 plate from a book does not name the book's page, a leaf of that book, the library its scan comes
 from, the book's record and a picture of one of its leaves, when a fact beside a ground is not
@@ -356,8 +465,8 @@ painted scene left out and its record does not say `edit`, or says it without th
 that brings the plate in ("Painted scenes", below), when a
 card id no longer belongs to the bird the plate was picked for, when one scan is used for two
 birds, when a picture is missing, is not the one the record describes, or is not cut to the card,
-when a page states a licence that asks for credit, and when the pack holds a picture without a
-record.
+when a licence is not one the pack can credit or its page does not state it clearly ("A licence
+that asks for credit", above), and when the pack holds a picture without a record.
 
 To add a plate: fetch its scan and the scan's page, add their rows to `fetched.tsv`, cut the scan
 to the card with `cut-plate.py` (446 by 684, WebP with transparency; nothing redrawn, recoloured,
@@ -438,7 +547,10 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   and collar of the Red-Breasted Merganser (199), the neck of the Grey Heron (142), the ruff and
   the wing patch of the Andean Condor (604), the neck stripes of the Lineated Woodpeckers (644),
   the head and neck of the Orinoco Goose (657) and the thigh patch of the Great Cormorant (393).
-  On a ground that is not white each of these would show a hole.
+  On a ground that is not white each of these would show a hole. The ten are plates from books.
+  Of the 35 plates under a licence, laid on a coloured ground, three are of that kind too: the
+  flanks and breast of the Maned Duck (311), the neck of the Pink-Eared Duck (324) and the neck
+  and the white of the tail of the Great Hornbill (394).
 - A plate whose drawing runs to the edge of the page ends there in a straight line. Those are in
   the pack as they are.
 - A plate whose bird stands in a painted scene has no paper behind the bird to tell from it, and
@@ -449,7 +561,7 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   sky, which the survey's cutter kept with the bird: the American Oystercatcher (card 9), the
   Common Kingfisher (84), the House Sparrow (152), the Common Cuckoo (81), the Snowy Owl (224),
   the Wrybill (357) and the Malleefowl (310) are seven of at least 22, and the American White
-  Pelican (12) is kept whole as a rectangle with its border. Nobody has gone through all 357 for
+  Pelican (12) is kept whole as a rectangle with its border. Nobody has gone through all 392 for
   this. Those pictures are the plain cut, as they were, and their credits say nothing of an edit.
 
 The plates found by the bird's name were looked at in the same way, each twice, and their
@@ -619,7 +731,11 @@ or, for card 303, in its "Other versions" field), the file carries a copyright n
 embedded data (two plates: the Savannah Sparrow's, card 216, names a photographer with "©2012",
 and the Common Crane's, card 500, names the library that gave the scan as the holder of a
 copyright with "all rights reserved", in data that dates itself to 2 November 2012; the notice of 1855 in the record of Cassin's book is
-another matter, see "What a ground can have beside it"), the page states a licence that asks for credit, the page says
+another matter, see "What a ground can have beside it"), the page states a licence that the pack
+does not credit yet (two plates: the Black Vulture's, card 32, above, whose page does not say
+clearly whom the licence asks to be named, and the Many-Colored Fruit-Dove's, card 312, which was
+found by the bird's name and whose record, written while the pack could credit no licence, does
+not hold the credit), the page says
 that the plate shows another bird than the card's (the Emu's plate, card 286, which its page calls
 a plate of the King Island emu), the cut loses a pale bird with the paper, and, for a plate from a
 book, the bird cannot be taken out of its painted scene whole ("Painted scenes", above):
@@ -643,9 +759,10 @@ Do not edit a credit in `plates.json` by hand. `test/plates.test.mjs` (`npm run 
 the pictures, `records.json`, `fetched.tsv`, `plates.json`, `extra-assets.json` and
 `decisions.json` to each other, in both directions, with the hash of every picture; it runs the
 import on the committed record, on records changed so that each rule in turn is broken, on a plate
-that is held back and brought back, and on two made-up plates from a book at the Internet Archive,
-one of them with both facts beside its ground. With `PLATES_FETCHED=<folder>` it also runs
-`check-fetched.py` and `cut-plate.py --check` on that folder.
+that is held back and brought back, on two made-up plates from a book at the Internet Archive,
+one of them with both facts beside its ground, and on a made-up plate that rests on a licence
+alone. With `PLATES_FETCHED=<folder>` it also runs `check-fetched.py` and `cut-plate.py --check`
+on that folder.
 
 ## Where the first 403 plates come from
 
@@ -772,9 +889,9 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
 ## The strings
 
 The option's name, the text of the note that opens when it is chosen,
-the credit's words, the sentence that a plate was edited, the three paragraphs of the list of
-credits, the five grounds and the three
-sentences a ground can have beside it are in `strings.json`, under `strings`. `add-strings.py` appends any that are missing to the `Other` sheet
+the credit's words, the sentence that a plate was edited, the four paragraphs of the list of
+credits, the five grounds, the three sentences a ground can have beside it and the two about a
+licence are in `strings.json`, under `strings`. `add-strings.py` appends any that are missing to the `Other` sheet
 of `i18n/template.xlsx`, runs `scripts/transform/sync-i18n-sheets.py` to copy them into every
 language's workbook, and regenerates `src/assets/data/i18n/*.json`. It adds nothing that is
 already there, so it can be run again after `master` has changed a workbook; `--check` only
@@ -786,10 +903,12 @@ never changes a cell that has a text: a translator who words one better in the w
 wording. A string without a translation shows in English until a translator fills it in. Today
 every string of the feature is translated in nine languages (German, Danish, Spanish, French,
 Japanese, Dutch, Polish, Portuguese, Ukrainian), except where the word is the same as the English
-one, and except three that came with the painted scenes: the sentence that a plate was edited,
-and the first and the third paragraph of the list of credits, which were reworded. Those three
-are in English in every language until a translator writes them. No native speaker has read the
-translations. Lithuanian and Turkish are still in English.
+one, and except six: three that came with the painted scenes (the sentence that a plate was
+edited, and the first and the last paragraph of the list of credits, which were reworded), and
+the three about a licence (the credit's line, the sentence about the same licence and the list's
+third paragraph), which came later and without translations. Those six are in English in every
+language until a translator writes them. No native speaker has read the translations. Lithuanian
+and Turkish are still in English.
 The names of artists, works, libraries and sources are not strings: they are printed as the record
 has them, in every language.
 
@@ -801,5 +920,7 @@ English until a translator has written it anew. A translation of the old wording
 over to the new one: it would say what the old sentence said.
 
 `{plates}` and `{birds}` in a string are where the site puts a number, `{institution}` and
-`{source}` where it puts a name, `{artist}` and `{year}` a name and a year of death. A translation
-may move them and must keep both; `test/plates.test.mjs` fails on one that does not.
+`{source}` where it puts a name, `{artist}` and `{year}` a name and a year of death, `{licence}`
+and `{author}` a licence's name (the link to its text) and whom the licence asks to be named. A
+translation may move them and must keep both; `test/plates.test.mjs` fails on one that does not,
+and the site prints the English line in the place of one that lost a name.

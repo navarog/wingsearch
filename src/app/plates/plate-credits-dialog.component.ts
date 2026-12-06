@@ -5,7 +5,8 @@ import { Observable, combineLatest } from 'rxjs'
 import { map } from 'rxjs/operators'
 import { AppState } from '../store/app.interfaces'
 import {
-  GROUND_TEXT, PlateCredit, PlatesService, SCAN_VIA, creditLine, editWords, groundDetail, groundFacts, scanWords,
+  GROUND_TEXT, LICENCE_LINE, PlateCredit, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, creditLine, editWords, groundDetail,
+  groundFacts, licenceName, licenceWords, scanWords,
 } from './plates.service'
 import { TranslatePipe } from '../translate.pipe'
 
@@ -15,8 +16,8 @@ export interface PlateCreditRow {
   name: string
   /** "John Gould · The Birds of Europe · 1837" */
   line: string
-  /** A key of the `Other` translation sheet */
-  ground: string
+  /** A key of the `Other` translation sheet; nothing for a plate that rests on its licence alone */
+  ground?: string
   /** " (Edward Lear, 1888)" or nothing */
   detail: string
   /** The credit itself, for the sentences its ground has beside it */
@@ -26,16 +27,18 @@ export interface PlateCreditRow {
   page: string
   /** Who made the scan, where the scan's page says */
   scan?: string
+  /** The licence the scan's page states, where it states one that asks for credit */
+  licence?: PlateLicence
   also?: string[]
 }
 
 /**
  * The credits list, "Plate credits": every historical plate with its artist, work, year, that it
  * was edited for this site where it was, who made the scan where its page says, its source with a
- * link to the scan's page, and the ground on which it is public domain, with the facts that ground
- * has beside it. Built from
- * `assets/data/plates.json`, the manifest `test/plates.test.mjs` holds to the pictures, so a plate
- * cannot ship without appearing here.
+ * link to the scan's page, the licence of the scan where its page states one that asks for credit,
+ * and the ground on which it is public domain, with the facts that ground has beside it. Built
+ * from `assets/data/plates.json`, the manifest `test/plates.test.mjs` holds to the pictures, so a
+ * plate cannot ship without appearing here.
  */
 @Component({
   standalone: false,
@@ -66,6 +69,19 @@ export class PlateCreditsDialogComponent {
     return editWords(row.credit, text => this.words(text))
   }
 
+  /** "CC BY 2.0", the words of the link to a licence's text. */
+  licenceName(licence: PlateLicence): string {
+    return licenceName(licence)
+  }
+
+  /**
+   * The words before and after that link, as under a card's plate: whom the licence asks to be
+   * named, and that the picture was cut to the card.
+   */
+  licenceLine(row: PlateCreditRow): [string, string] {
+    return licenceWords(row.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE))
+  }
+
   /** What a row's ground has beside it, as under a card's plate: what the record of the book says of rights, the year an artist died. */
   facts(row: PlateCreditRow): string[] {
     return groundFacts(row.credit, text => this.words(text))
@@ -90,6 +106,7 @@ export class PlateCreditsDialogComponent {
           source: credit.source,
           page: credit.page,
           scan: credit.scan,
+          licence: credit.licence,
           also: credit.also,
         }
       })),
