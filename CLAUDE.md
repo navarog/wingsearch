@@ -4810,6 +4810,12 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the list's first paragraph went that way when "is otherwise shown as it was drawn" stopped being true,
   and its last paragraph when "are held back for now" did,
   and nine languages that had them translated read the new ones in English until their translators have them.
+  The list's second paragraph went that way as well,
+  when files that were fetched on a later day came into the record:
+  it named the two days on which the files were fetched,
+  and it names no day now,
+  because the table has the time of each file.
+  That one came with a translation for each of the nine languages, so none of them lost the paragraph.
   `test/plates.test.mjs` fails if one of the old switch's two strings or a retired string comes back into a language file, or is still in the app.
 
 ## Data pipeline

@@ -2101,10 +2101,12 @@ test('the translations that came with the strings are in the language files', ()
     }
 })
 
-// The list of all credits says where the scans are from, when the listed files were fetched and
-// why a plate is held back. Each of those is a sentence about the pack, so the pack is held to it
-// here: a plate from another source, a file fetched on another day or a new reason for holding a
-// plate back fails until the sentence says so.
+// The list of all credits says where the scans are from, what the repository lists of every fetched
+// file and why a plate is held back. Each of those is a sentence about the pack, so the pack is held
+// to it here: a plate from another source, a row of the table without the time of its request or a new
+// reason for holding a plate back fails until the sentence says so. The sentence about the files named
+// the two days on which they were fetched until files of a later day came; it names no day now, and
+// the table has the time of each.
 test('what the list of all credits says about the pack is true of it', () => {
     const says = words => assert.ok(strings.some(string => string.includes(words)), `no string says "${words}"`)
 
@@ -2118,8 +2120,14 @@ test('what the list of all credits says about the pack is true of it', () => {
     for (const [id, plate] of Object.entries(plates))
         if (plate.source.name === ARCHIVE) assert.deepEqual(plate.read.scanBy, [{ field: 'contributor', words: manifest[id].scan }], id)
 
-    says('The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026')
-    assert.deepEqual(table.filter(row => !/^2026-12-0[45]T/.test(row.log_time_utc)).map(row => row.address), [])
+    says('The repository of this site lists every file as it was fetched by a program that names itself to the server, '
+        + 'with its address, the time of the request and its checksum.')
+    assert.deepEqual(strings.filter(string => /\b\d{1,2} (?:or \d{1,2} )?December 2026\b/.test(string)), [], 'a string of the site names a day of fetching')
+    // Each row has its address, the time of its request, to the second and in UTC, a size and a SHA-256.
+    const aTime = time => /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(time) && new Date(time).toISOString() === time.replace('Z', '.000Z')
+    assert.deepEqual(table.filter(row => !aTime(row.log_time_utc)).map(row => row.address), [], 'a row without the time of its request')
+    assert.deepEqual(table.filter(row => !/^https:\/\/\S+$/.test(row.address) || !/^[1-9]\d*$/.test(row.bytes) || !/^[0-9a-f]{64}$/.test(row.sha256))
+        .map(row => row.address), [], 'a row without its address, its size or its checksum')
     assert.equal(new Set(table.map(row => row.address)).size, table.length, 'an address is in the table twice')
 
     says('where the file was changed after the scan was made, where the file carries a recent copyright notice, '
