@@ -173,8 +173,11 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   // The file that says which pictures players have sent of the bird is waited for as well: the "Fan
   // art" part draws them from it, and says from it that a bird has none, so a page shown before it
   // has answered would change under the reader. It is asked for once a visit, so every card after
-  // the first has the answer at once; a file that cannot be fetched answers too. The pictures of
-  // that part are not waited for: each has its place, at its own shape, before it arrives.
+  // the first has the answer at once; a file that cannot be fetched answers too. A request that
+  // does not answer is waited for by the first page of the visit, for that page's own limit, and by
+  // no page after it (`ANSWER_WITHIN` of `CommunityArtService`): the part shows what the file
+  // brings when it comes. The pictures of that part are not waited for: each has its place, at its
+  // own shape, before it arrives.
   //
   // `again` is the card the page already has, come in the visitor's language. A page that is shown is
   // not taken away for it: its words change where they stand, as they did before pages were held back.
