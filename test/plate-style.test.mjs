@@ -431,12 +431,13 @@ test('what the list of all credits says about the edited plates is true of them'
         assert.deepEqual(now.records[id].edit.ops.map(op => op.op).filter(op => !WORDS.some(([, known]) => known === op)), [], `${id}: an operation the pack does not take`)
 })
 
-// The two READMEs say which plates were edited and how many. They are the pack's.
+// The front README says that plates were edited, and the folder's README says which. They are the
+// pack's. The front README gives no number of them: every batch of edits would have to change it,
+// and two batches that are made side by side would change the same word.
 test('the plates the READMEs name as edited are the edited plates of the pack, each with the words its credit adds', () => {
-    const count = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve']
     const shown = edited.filter(id => !now.held.includes(id))
     const front = /\. (\w+) were then edited for the site: /.exec(read('README.md'))?.[1]
-    assert.equal(front, count[shown.length] ?? String(shown.length), 'README.md: how many plates were edited for the site')
+    assert.equal(front, shown.length ? 'Some' : undefined, 'README.md: that plates were edited for the site, without their number')
 
     const readme = read('scripts/plates/README.md')
     const section = readme.slice(readme.indexOf('\n## The edit\n'), readme.indexOf('\n## The frame on a card\'s page\n'))

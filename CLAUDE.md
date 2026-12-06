@@ -280,7 +280,8 @@ every note a file of the tool names is a file of the repository,
 the tool,
 the import and the site have the same words in the same order,
 what the list of credits says about the edited plates is true of them,
-and the two READMEs name the plates that were edited.
+and the folder's README names the plates that were edited,
+while the front README says that some were and gives no number.
 It plants each of those faults in a copy of the pack's state and fails on one that is not found, and runs the import on one edited plate, as it is and broken.
 With `PLATES_FETCHED=<folder>` and the cutter's three packages it runs `scripts/plates/style/plate_style.py check`,
 which makes every edited picture again from its scan,
@@ -426,11 +427,13 @@ arrives after the page is drawn;
 a press at the middle of the link on a first visit,
 with the cookie question unanswered;
 and nothing of the pack asked for on such a bird's page with the silhouettes chosen.
-`e2e/plates-edited.spec.ts` holds the six plates that were edited after the cut:
+`e2e/plates-edited.spec.ts` holds the plates that were edited after the cut,
+on the six that were edited first:
 the line that says so and what was done,
 under the page's plate after the line where the scan is from and in the bird's row of the credits list,
 with the edited picture drawn on the card and in the plate's place;
 no such line for the three plates that were looked at and left;
+as many rows of the list with the line as the build's file of credits has edited plates;
 the list's first paragraph;
 the line following the language file under the plate and in the list;
 and nothing of an edited plate for a visitor who has not chosen the plates.
@@ -4085,7 +4088,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   caption or plate number,
   no painted scene behind the bird,
   and a cut edge of ground or perch that fades.
-  Six are:
+  Which plates are edited is in the records (a record with an `edit`) and in the table of the folder's README; no test types the whole list.
+  The first six are:
   the Acorn Woodpecker's (card 2) and the Asian Koel's (359),
   whose perch fades where it was cut,
   the Koel's from a box inside the frame that was drawn round it;

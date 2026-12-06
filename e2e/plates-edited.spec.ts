@@ -10,8 +10,13 @@ import { test, expect } from './fixtures'
 //
 // That every line of such a credit takes a tap at its middle on a first visit, that nothing in
 // the page moves when the credit arrives late and that the room the page holds is enough for it
-// are held in plates.spec.ts, on the Acorn Woodpecker's plate, which is one of these six and has
+// are held in plates.spec.ts, on the Acorn Woodpecker's plate, which is one of these and has
 // the longest credit of the pack.
+//
+// The plates this spec opens are the six that were edited first, which between them have every
+// word a credit can add. Which plates of a build were edited is not typed here: the build's file
+// of credits says it (test/plate-style.test.mjs holds that file to the records), so a plate that
+// is edited later changes nothing in this spec.
 const EDITED_LINE = 'Edited for Wingsearch: {what}'
 const EDITED = [
   { id: 2, name: 'Acorn Woodpecker', done: ['edges softened'] },
@@ -63,9 +68,8 @@ test('the credit under an edited plate says that this site edited it and what wa
 }) => {
   test.setTimeout(120_000)
   const manifest = (await (await request.get('assets/data/plates.json')).json()).plates
-  // The six of this spec are the plates the build says were edited, each with what was done.
-  expect(Object.keys(manifest).filter(id => manifest[id].edited).map(Number)).toEqual(EDITED.map(plate => plate.id))
-  for (const plate of EDITED) expect(manifest[plate.id].edited, plate.name).toEqual(plate.done)
+  // The plates of this spec are among the ones the build says were edited, each with what was done.
+  for (const plate of EDITED) expect(manifest[plate.id]?.edited, plate.name).toEqual(plate.done)
   await withPlates(context, baseURL)
 
   for (const plate of EDITED) {
@@ -107,8 +111,11 @@ test('the credit under an edited plate says that this site edited it and what wa
 })
 
 test('the list of all credits says what was done in the rows of the edited plates and of no other, and above its rows what was done and how', async ({
-  page, context, baseURL,
+  page, context, baseURL, request,
 }) => {
+  const manifest = (await (await request.get('assets/data/plates.json')).json()).plates
+  const editedInTheBuild = Object.keys(manifest).filter(id => manifest[id].edited)
+  expect(editedInTheBuild.length).toBeGreaterThanOrEqual(EDITED.length)
   await withPlates(context, baseURL)
   const dialog = await openCard(page, EDITED[0].id)
   await credit(dialog).getByRole('button', { name: CREDITS_NAME }).click()
@@ -116,7 +123,8 @@ test('the list of all credits says what was done in the rows of the edited plate
   await expect(list.getByRole('heading', { name: CREDITS_NAME })).toBeVisible()
 
   await expect(list.locator('.plate-credits > p').first()).toHaveText(LIST_ABOUT)
-  await expect(list.locator('li .edited')).toHaveCount(EDITED.length)
+  // As many rows have the line as the build has edited plates: no other row has it.
+  await expect(list.locator('li .edited')).toHaveCount(editedInTheBuild.length)
   for (const plate of EDITED) {
     const row = list.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${plate.name}$`) }) })
     await expect(row.locator('.edited'), plate.name).toHaveText(editedLine(text => text, plate.done))

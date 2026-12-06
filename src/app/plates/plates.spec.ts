@@ -208,14 +208,17 @@ describe('historical plates', () => {
         expect(editedLine({ edited: ['recut'] }, text => text === 'recut' ? 'A $& B $1' : text)).toBe('Edited for Wingsearch: A $& B $1')
       })
 
-      it('has a word for everything the manifest says was done to a plate, and the manifest says it of six plates', () => {
+      it('has a word for everything the manifest says was done to a plate, in the tool\'s order', () => {
+        // Which plates were edited is the records' matter, and test/plate-style.test.mjs holds the
+        // manifest to them. No plate is named or counted here, so that a later edit changes nothing here.
         const edited = Object.keys(credits).filter(id => credits[id].edited)
+        expect(edited.length).toBeGreaterThan(0)
         expect(edited.flatMap(id => credits[id].edited).filter(words => !EDITED_WORDS.includes(words))).toEqual([])
-        // In the tool's order, whatever was done.
-        for (const id of edited)
+        // In the tool's order, whatever was done, and something was.
+        for (const id of edited) {
+          expect(credits[id].edited.length).withContext(id).toBeGreaterThan(0)
           expect(credits[id].edited).withContext(id).toEqual(EDITED_WORDS.filter(words => credits[id].edited.includes(words)))
-        const names = edited.map(id => initialState.birdCards.find(c => c.id === Number(id))['Common name']).sort()
-        expect(names).toEqual(['Acorn Woodpecker', 'American Bittern', 'American White Pelican', 'Andean Condor', 'Anhinga', 'Asian Koel'])
+        }
         // A plate whose scan is under a licence that asks for credit says that it was cut to the card, and nothing else was done to it.
         expect(edited.filter(id => credits[id].licence)).toEqual([])
       })

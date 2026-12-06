@@ -739,14 +739,17 @@ With the silhouettes chosen, the Avocet's page has no plate and asks for no plat
 
 [plates-edited.spec.ts](plates-edited.spec.ts) is about the plates that this site edited after they were cut to the card (`scripts/plates/style/`).
 With the plates chosen,
-the page of each of the six has under its plate,
+the page of each of the six that were edited first has under its plate,
 after the line about the scan and before the ground,
 the line "Edited for Wingsearch:" with what was done,
 which is what the build's file of credits says of that plate;
 the line lies inside the credit,
 and the card and the plate's place are painted with the pack's file of that bird.
 The three plates that were looked at with them and left as they are have no such line.
-The credits list has the line in the rows of the six and in no other, and says above its rows what was done to some plates and how.
+The credits list has the line in the rows of those six,
+in as many rows as the build's file of credits has edited plates and in none of the three,
+and says above its rows what was done to some plates and how.
+The spec types no list of all edited plates, so a plate that is edited later changes nothing in it.
 In German, Polish and Japanese the line reads as the language file has it, under the plate and in the list, which is in English until a translator has the rows.
 With the silhouettes chosen, the page of an edited plate has no plate, says nothing of an edit and asks for nothing of the pack.
 That every line of such a credit takes a press at its middle on a first visit (at 1280, 1000 and 390px),
@@ -770,11 +773,11 @@ the picture must be whole and in its own shape,
 and the bird must stand in the middle with its margin,
 by where the picture lies in the frame and again by the pixels of a screenshot of the frame that are not white;
 nothing may scroll sideways and the credit must begin right under the frame.
+The screenshot is read in the pixels of the device, of which the phone has three to a CSS pixel each way: scaled down to CSS pixels, a hard dark edge shows a row further out than it is drawn.
+One of the nine is a plate this site edited, whose perch fades where it was cut: by the pixels it ends where the fade is too faint to tell from the frame's white, which the spec says for that plate.
 With the file of boxes and the file of credits both held back,
 the frame must have its height before either is there,
 and nothing in the page may move when the first arrives,
-The screenshot is read in the pixels of the device, of which the phone has three to a CSS pixel each way: scaled down to CSS pixels, a hard dark edge shows a row further out than it is drawn.
-One of the nine is a plate this site edited, whose perch fades where it was cut: by the pixels it ends where the fade is too faint to tell from the frame's white, which the spec says for that plate.
 when the second does and when the picture is drawn,
 with the boxes last on two pages and the credits last on two.
 What a card on the page does inside itself is left out there: a card fits its own text when its symbols arrive, and `fit-text.spec.ts` and `card-page.spec.ts` hold that.
