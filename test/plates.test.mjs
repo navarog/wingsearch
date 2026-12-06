@@ -1555,14 +1555,21 @@ test('a plate that rests on a licence alone passes, and a ShareAlike licence is 
 
 // The painted scenes. The search of the books at the Internet Archive found 90 plates whose bird stands in a
 // painted scene. "scenes" in decisions.json has a row for each, by its leaf, with what became of it: brought in
-// with its scene left out ("in", with the batch it came with), or skipped, with the reason. The rows are held
-// to the pack here, in both directions: a plate that was brought in has the record of that leaf, the record
-// says the edit, the plate is in the pack and its credit says "edited"; and no other record and no other
-// credit says so. The import refuses the same on its own; this holds the committed files to it, and the list
-// to being whole.
+// with its scene left out ("in", with the batch it came with), skipped, with the reason, or cut with the scene
+// left out and not in the pack yet ("waits", with what is to be looked at first and the settings of the cut).
+// The rows are held to the pack here, in both directions: a plate that was brought in has the record of that
+// leaf, the record says the edit, the plate is in the pack and its credit says "edited"; and no other record
+// and no other credit says so. The import refuses the same on its own; this holds the committed files to it,
+// and the list to being whole.
 const scenes = decisions.scenes.plates
 const scenesIn = scenes.filter(row => row.state === 'in')
+const scenesWaiting = scenes.filter(row => row.state === 'waits')
 const NOT_WHOLE = /^The bird cannot be taken out of its painted scene whole[.:]/
+// What a row that waits begins with, and what the line of the held list begins with where such a plate has a record.
+const WAITS = /^Cut with its scene left out, and not in the pack yet\. To be looked at first: \S/
+const SCENE_WAITS = /^The plate is a painted scene, and the cut that leaves its scene out is not in the pack yet/
+// The settings a cut can have (CUT in scripts/plates/import-plates.py).
+const CUT_SETTINGS = ['turn', 'box', 'threshold', 'minArea', 'holeArea', 'wash', 'washTolerance', 'white', 'leaveOut']
 test('every painted scene of the books has its state, and the ones that were brought in say that they were edited', () => {
     assert.equal(scenes.length, 90, 'the painted scenes the search found')
     const names = new Map([...json('src/assets/data/master.json'), ...json('src/assets/data/hummingbirds.json')].map(card => [card.id, card['Common name']]))
@@ -1573,6 +1580,11 @@ test('every painted scene of the books has its state, and the ones that were bro
         if (row.state === 'in') {
             assert.deepEqual(Object.keys(row), ['card', 'bird', 'leaf', 'state', 'batch'], where)
             assert.ok(Number.isInteger(row.batch) && row.batch >= 1, where)
+        } else if (row.state === 'waits') {
+            assert.deepEqual(Object.keys(row), ['card', 'bird', 'leaf', 'state', 'why', 'cut'], where)
+            assert.match(row.why, WAITS, `${where}: what is to be looked at`)
+            assert.ok(row.cut && typeof row.cut === 'object' && !Array.isArray(row.cut), `${where}: the settings of the cut`)
+            assert.deepEqual(Object.keys(row.cut).filter(setting => !CUT_SETTINGS.includes(setting)), [], `${where}: a setting the cutter does not have`)
         } else {
             assert.deepEqual(Object.keys(row), ['card', 'bird', 'leaf', 'state', 'why'], where)
             assert.equal(row.state, 'skipped', where)
@@ -1608,11 +1620,24 @@ test('every painted scene of the books has its state, and the ones that were bro
         // Skipped for another plate of the same bird: that one was brought in.
         if (/^Another plate of this bird was brought in/.test(row.why)) assert.ok(broughtIn.includes(id), `${id}: skipped for a plate that was not brought in`)
     }
-    // A record that is held back for its painted scene is one of the scenes that were skipped for it.
+    // A plate that waits is not in the pack: no picture, no credit, and no record that says it was edited. Where
+    // its leaf has a record, that record is of the plain cut and is held back, and its line says why.
+    assert.equal(new Set(scenesWaiting.map(row => row.card)).size, scenesWaiting.length, 'two plates wait for one card')
+    for (const row of scenesWaiting) {
+        const id = String(row.card)
+        assert.ok(!(id in plates), `${id}: its plate waits, and the pack has a plate of the bird`)
+        assert.ok(!broughtIn.includes(id), `${id}: one plate of the bird waits and another was brought in`)
+        if (id in everything) {
+            assert.equal(everything[id].scan.page, row.leaf, `${id}: the record is of another leaf than the one that waits`)
+            assert.match(held[id]?.why ?? '', SCENE_WAITS, `${id}: its plate waits, and the line that holds its record back does not say so`)
+        }
+    }
+    // A record that is held back for its painted scene is one of the scenes that were skipped for it, or one that waits.
     for (const [id, entry] of Object.entries(held)) {
         if (!/^The plate is a painted scene/.test(entry.why)) continue
         const row = scenes.find(row => row.leaf === everything[id].scan.page)
-        assert.ok(row?.state === 'skipped' && NOT_WHOLE.test(row.why), `${id}: held back for its painted scene, which "scenes" does not skip for that`)
+        if (SCENE_WAITS.test(entry.why)) assert.equal(row?.state, 'waits', `${id}: held back until its cut is brought in, and "scenes" has no cut of it that waits`)
+        else assert.ok(row?.state === 'skipped' && NOT_WHOLE.test(row.why), `${id}: held back for its painted scene, which "scenes" does not skip for that`)
     }
 })
 
@@ -1983,7 +2008,7 @@ test('what the list of all credits says about the pack is true of it', () => {
         + 'where its page states a licence that this site cannot credit yet, '
         + 'where its page says that the plate shows another bird, '
         + 'where cutting the plate to the card loses a pale bird with the paper, '
-        + 'or where a bird cannot be taken out of its painted scene whole.')
+        + 'where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.')
     const reasons = [
         /^The file is not the scan as it was made\./,
         /^The file's embedded data names .* copyright/,
@@ -1994,7 +2019,7 @@ test('what the list of all credits says about the pack is true of it', () => {
         /^The cut loses the bird\./,
     ]
     const sceneKept = /^The plate is a painted scene, and its bird cannot be taken out of it whole\./
-    assert.deepEqual(Object.keys(held).filter(id => ![...reasons, sceneKept].some(reason => reason.test(held[id].why))), [])
+    assert.deepEqual(Object.keys(held).filter(id => ![...reasons, sceneKept, SCENE_WAITS].some(reason => reason.test(held[id].why))), [])
     for (const reason of reasons)
         assert.ok(Object.values(held).some(entry => reason.test(entry.why)), `no plate is held back for ${reason}`)
     // "Where a bird cannot be taken out of its painted scene whole": such a plate need not have a record. The list of
@@ -2031,6 +2056,12 @@ test('what the list of all credits says about the pack is true of it', () => {
     // of the files of Wikimedia Commons, and the pack shows plates of that source whose bird stands in a vignette of
     // ground, water and sky.
     assert.deepEqual(Object.keys(held).filter(id => sceneKept.test(held[id].why) && everything[id].source.name !== ARCHIVE), [])
+    // "Or where a painted scene is not removed yet": a plate whose cut with the scene left out waits. Its record, where
+    // it has one, is held back; the sentence stands while a painted scene waits, and goes with the last one.
+    assert.equal(scenesWaiting.length > 0, strings.some(string => string.includes('or where a painted scene is not removed yet.')),
+        'the list says that a painted scene is not removed yet exactly while one waits')
+    assert.deepEqual(Object.keys(held).filter(id => SCENE_WAITS.test(held[id].why)),
+        scenesWaiting.map(row => String(row.card)).filter(id => id in everything))
 
     // The first paragraph: where a credit says that the plate was edited, the bird stood in a painted scene and the
     // scene around it was removed. It speaks of the credit and not of every bird in a scene, because the pack has
@@ -2121,7 +2152,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const readme = read('scripts/plates/README.md').replace(/\s+/g, ' ')
     const licensed = Object.values(manifest).filter(credit => credit.licence)
     const under = title => licensed.filter(credit => titleOf(credit.licence) === title).length
-    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. The scans of (\d+) of them are under a licence that asks for credit, (\d+) under CC BY 2\.0 and (\d+) under CC BY-SA 4\.0, and their credits name it\. (\d+) of the leaves were cut with their painted scene left out, and their credits say that they were edited\. (\d+) more have a record and are held back: (\d+) whose file was changed after the scan was made, (\d+) whose file carries a copyright notice, (\d+) whose page states a licence without saying clearly whom it asks to be named, (\d+) whose page states a licence that its record does not credit yet, (\d+) whose page says that the plate shows another bird, (\d+) whose cut loses a pale bird with the paper, and (\d+) whose bird cannot be taken out of its painted scene whole\. (\d+) credits name who the scan comes from\./)
+    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. The scans of (\d+) of them are under a licence that asks for credit, (\d+) under CC BY 2\.0 and (\d+) under CC BY-SA 4\.0, and their credits name it\. (\d+) of the leaves were cut with their painted scene left out, and their credits say that they were edited\. (\d+) more have a record and are held back: (\d+) whose file was changed after the scan was made, (\d+) whose file carries a copyright notice, (\d+) whose page states a licence without saying clearly whom it asks to be named, (\d+) whose page states a licence that its record does not credit yet, (\d+) whose page says that the plate shows another bird, (\d+) whose cut loses a pale bird with the paper, (\d+) whose bird cannot be taken out of its painted scene whole, and (\d+) whose cut with the painted scene left out is not in the pack yet\. (\d+) credits name who the scan comes from\./)
     assert.ok(said, 'scripts/plates/README.md no longer has the paragraph with the pack\'s numbers')
     const from = source => Object.values(plates).filter(plate => plate.source.name === source).length
     assert.deepEqual(said.slice(1).map(Number), [
@@ -2130,7 +2161,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         why(/^The file is not the scan as it was made\./), why(/^The file's embedded data names .* copyright/),
         why(/^The page states a licence without saying clearly whom it asks to be named\./),
         why(/^The page states a licence that asks for credit, and the record does not hold the credit yet:/), why(/^The plate shows another bird than the card's\./),
-        why(/^The cut loses the bird\./), why(/^The plate is a painted scene, and its bird cannot be taken out of it whole\./),
+        why(/^The cut loses the bird\./), why(/^The plate is a painted scene, and its bird cannot be taken out of it whole\./), why(SCENE_WAITS),
         Object.values(manifest).filter(credit => credit.scan).length,
     ], 'scripts/plates/README.md')
     assert.equal(licensed.length, under('CC BY 2.0') + under('CC BY-SA 4.0'), 'a licence the paragraph does not count')

@@ -540,11 +540,11 @@ One test serves a made-up plate in the place of a real one:
 the credit that `scripts/plates/import-plates.py` writes for a plate from a book at the Internet Archive ([made-up-plate.mjs](made-up-plate.mjs);
 `test/plates.test.mjs` runs the import on its record) and a picture of one flat colour made by the test.
 The card and the page must show that picture, and its credit and the credits list must name the library that scanned the book and the source, and link to the leaf.
-A second made-up plate has two sentences beside a ground that rests on the year of publication:
-its painter died less than 100 years ago,
-and its source states no rights,
-which no plate of the pack has today.
-Its credit and its row in the list must say when he died and that the source states no rights, each in a sentence of its own after the ground, in English and in German.
+A second made-up plate has what no plate of the pack has today,
+a ground that rests on the year of publication beside a painter who died less than 100 years ago:
+its credit and its row in the list must say when he died and that the source states no rights,
+each in a sentence of its own after the ground,
+in English and in German.
 
 The plates from books at the Internet Archive are opened as the build ships them,
 in English and in German,
@@ -555,7 +555,6 @@ which is the ground whose words are arithmetic) and the Acorn Woodpecker (publis
 from a book whose record holds nothing about rights but a copyright notice of 1855,
 which the credit says in a sentence after the ground,
 with the year).
-A fourth, the Northern Bobwhite, was published in the United States in 1918 and painted by Louis Agassiz Fuertes, who died in 1927: its credit must say so in a sentence after the ground.
 Each page must show the plate whole,
 loaded from the site,
 with the library the book's record names,
@@ -662,7 +661,7 @@ and by no page of a visitor who has chosen nothing or another pack,
 nor by the list;
 a page whose boxes cannot be had has no plate and is whole without it.
 And with the cookie question unanswered,
-on the page of a plate in the lowest frame,
+on the page of the widest plate,
 where everything under the frame has moved the most,
 every line of the credit,
 its link and its button take a tap at their middle at the same three sizes.

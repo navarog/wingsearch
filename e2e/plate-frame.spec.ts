@@ -25,12 +25,12 @@ const STEP = 1 / 80
 // The plates the tests open. `box` is where the bird is in the picture (left, top, width, height)
 // and `tall` the frame's height in eightieths of its width, as the rule gives it for that box.
 interface Framed { id: number, name: string, box: number[], tall: number }
-// The three widest birds of the pack. All three are wider than the lowest frame, which is twice
+// The three widest birds of the pack. The first two are wider than the lowest frame, which is twice
 // as wide as tall: they stand in it with more room above and below.
 const WIDEST: Framed[] = [
-  { id: 325, name: 'Plains-Wanderer', box: [73, 201, 355, 140], tall: 40 },
   { id: 140, name: 'Greater Roadrunner', box: [73, 195, 355, 152], tall: 40 },
   { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 },
+  { id: 4, name: 'American Bittern', box: [73, 190, 355, 162], tall: 41 },
 ]
 // The three narrowest. All are taller than the tallest frame, which is the last step under the
 // picture's own shape: they stand in it with more room at their sides.
@@ -44,7 +44,7 @@ const TALLEST: Framed[] = [
 const WOODPECKER: Framed = { id: 2, name: 'Acorn Woodpecker', box: [139, 101, 223, 340], tall: 118 }
 const GRACKLE: Framed = { id: 83, name: 'Common Grackle', box: [73, 141, 355, 259], tall: 61 }
 const WOODSTAR: Framed = { id: 2000, name: 'Amethyst Woodstar', box: [88, 101, 326, 340], tall: 84 }
-const ROADRUNNER = WIDEST[1]
+const ROADRUNNER = WIDEST[0]
 const SHOWN = [...WIDEST, GRACKLE, WOODSTAR, WOODPECKER, ...TALLEST]
 
 const BOXES = /\/assets\/data\/plate-boxes\.json$/
@@ -347,7 +347,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       const shifts = async () => (await page.evaluate(() => (window as unknown as { shifts: Shift[] }).shifts))
         .filter(shift => shift.inPage && !shift.inCard)
 
-      // A plate in the lowest frame, a tall one with the longest credit, the narrowest, and a hummingbird's;
+      // The widest plate, a tall one with the longest credit, the narrowest, and a hummingbird's;
       // the file that comes last is the credits for two of them and the boxes for the other two.
       for (const [plate, last] of [[ROADRUNNER, 'credits'], [WOODPECKER, 'boxes'], [TALLEST[0], 'credits'], [WOODSTAR, 'boxes']] as const) {
         const first = last === 'credits' ? 'boxes' : 'credits'
@@ -464,7 +464,7 @@ test('a page whose plate cannot be framed, because the file of boxes cannot be h
 // and the "Plate credits" button now stand where the frame used to reach. A visitor who has not
 // answered the cookie question has the question on the page too, so each of them is hit at its
 // middle there, line by line, at 1280x800, at a width where the question is pulled up under the
-// closed panel, and at 390x844, on the page of a plate in the lowest frame, where they have moved the most.
+// closed panel, and at 390x844, on the page of the widest plate, where they have moved the most.
 for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
   test(`with the cookie question unanswered, everything under the frame of a wide plate takes a tap at its middle, ${width}px wide`,
     async ({ page, context, isMobile }) => {

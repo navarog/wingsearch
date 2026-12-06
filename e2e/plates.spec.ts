@@ -84,7 +84,6 @@ type Say = (text: string) => string
 // A sentence beside a ground, in the words of a language.
 type Fact = (say: Say) => string
 const noticeOf = (year: number): Fact => say => say(RIGHTS_NOTICE).replace('{year}', String(year))
-const diedIn = (artist: string, year: number): Fact => say => say(ARTIST_DIED).replace('{artist}', artist).replace('{year}', String(year))
 const inEnglish = (facts: Fact[]) => facts.map(fact => fact(text => text))
 // The artists are those the plate itself prints, and the one who died last did so more than 100 years ago.
 const OWL = {
@@ -142,18 +141,6 @@ const COOT = {
   scan: 'https://archive.org/details/birdsofamericafr05audu/page/n192/mode/1up',
 }
 const EDITED = 'Edited for Wingsearch: painted scene removed.'
-// Published in Washington in 1918 and painted by an artist who died in 1927, which is less than 100
-// years ago: the plate stands on the year and the place, and the credit says when he died, in a
-// sentence of its own after the ground. Its painted scene was left out too.
-const BOBWHITE = {
-  id: 174,
-  credit: 'Louis Agassiz Fuertes · The Book of Birds · 1918',
-  scanBy: 'Smithsonian Libraries',
-  ground: 'Public domain: published in the United States before 1929',
-  detail: '',
-  facts: [diedIn('Louis Agassiz Fuertes', 1927)],
-  scan: 'https://archive.org/details/bookofbirdscommo00nati/page/n67/mode/1up',
-}
 // Has a plate and a picture in Robbie's pack. The page of its scan names nobody who made the scan.
 const ROBIN = {
   id: 11,
@@ -193,7 +180,7 @@ const LIST_ABOUT = [
   'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, '
     + 'where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, '
     + 'where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird '
-    + 'with the paper, or where a bird cannot be taken out of its painted scene whole.',
+    + 'with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.',
 ]
 const NOT_OFFICIAL = 'Note that this asset pack is not an official art that comes with Wingspan.'
 
@@ -789,9 +776,10 @@ test('a made-up plate from a book shows its picture; its credit names who scanne
   await expect(row.getByRole('link')).toHaveAttribute('href', 'https://archive.org/details/madeuphistoryofshorebirds/page/n123/mode/1up')
 })
 
-// The second made-up plate has two sentences beside its ground: its painter died less than 100
-// years ago, and its source states no rights, which no plate of the pack has today. The credit
-// says each in a sentence of its own, under the plate and in the list, in the visitor's language.
+// The second made-up plate has what no plate of the pack has today: a ground that rests on the
+// year of publication beside a painter who died less than 100 years ago. The credit says when he
+// died, and that the source states no rights, each in a sentence of its own, under the plate and
+// in the list, in the visitor's language.
 for (const language of ['en', 'de'] as const) {
   test(`a made-up plate whose painter died less than 100 years ago: the credit says the year beside the ground (${language})`,
     async ({ page, context, baseURL, request }) => {
@@ -827,20 +815,19 @@ for (const language of ['en', 'de'] as const) {
 }
 
 // The plates from books at the Internet Archive, as the build ships them: one for each way such a
-// credit says why its plate is in the public domain, and one whose credit says beside its ground
-// when its painter died. Under the plate on the bird's page and in the bird's row of the list, the
-// same words, in both languages.
+// credit says why its plate is in the public domain. Under the plate on the bird's page and in the
+// bird's row of the list, the same words, in both languages.
 for (const language of ['en', 'de'] as const) {
   test(`a plate from a book at the Internet Archive: its credit says why it is public domain, on its page and in the list (${language})`,
     async ({ page, context, baseURL, request }) => {
       test.setTimeout(90_000)
       const words = await wordsOf(request, language)
       if (language !== 'en')
-        for (const text of [CROW.ground, RIGHTS_NOTICE, ARTIST_DIED]) expect(words(text), `the German for "${text}"`).not.toBe(text)
+        for (const text of [CROW.ground, RIGHTS_NOTICE]) expect(words(text), `the German for "${text}"`).not.toBe(text)
       const seen = watch(context)
       await withPlates(context, baseURL, language)
 
-      const birds = [OWL, CROW, WOODPECKER, BOBWHITE]
+      const birds = [OWL, CROW, WOODPECKER]
       for (const bird of birds) {
         const dialog = await openCard(page, bird.id)
         await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
@@ -877,7 +864,7 @@ for (const language of ['en', 'de'] as const) {
       }
 
       await page.waitForLoadState('networkidle')
-      // The list behind each page is painted with plates too, so these four are among those that were loaded.
+      // The list behind each page is painted with plates too, so these three are among those that were loaded.
       expect(seen.loaded).toEqual(expect.arrayContaining(birds.map(bird => bird.id)))
       expect(seen.credits.length, 'the credits file is fetched once for each page that was loaded').toBe(birds.length)
       expect(seen.sources, 'requests the page made to the sources of the scans').toEqual([])
