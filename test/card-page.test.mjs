@@ -2,9 +2,9 @@
 // browser can hold, because they are about files beside the app:
 //
 // - Its words. Every string the page hands to the translation is a row of the `Other` sheet in
-//   every language's workbook, so a translator is shown it; and the fold's line on a phone,
-//   "The card in words", is translated in all eleven. The bar hands over one, the name of its
-//   cross, and the sign of a page that waits one, its line.
+//   every language's workbook, so a translator is shown it; and the line of the fold over what the
+//   card says, "The card in words", is translated in all eleven. The bar hands over one, the name
+//   of its cross, and the sign of a page that waits one, its line.
 // - Its plate. Where the site has a historical plate for a card and the visitor has chosen the
 //   plates, the page shows it at its end, and asks for the picture only when it comes into view
 //   (page-plate.spec.ts). The service worker must not fetch plates ahead of time either: they are
@@ -71,15 +71,30 @@ test('the page takes its words from the translation, and the test finds them', (
   }
 });
 
-// The bar has one control, the cross, and one word, its name for a screen reader. The two ways back
-// it used to have are gone, words and all: "All cards" is still a row, because the daily puzzle's
-// page has a link of that name, and "Back to the question" never was one.
+// The bar has one control, the cross, and one word, its name for a screen reader. The ways back it
+// used to have are gone, words and all: "All cards" is still a row, because the daily puzzle's
+// page has a link of that name; "Back to the question" never was one; and "Back to {name}", which
+// read "Back to Birdle" on a card that was opened from the puzzle, was a row that nothing else
+// read, so it is taken out of every workbook and every language file
+// (scripts/card-page/strings.py), and nothing the site is built from may ask for it again.
 test('the bar hands over the name of its cross and no other word', () => {
   assert.deepEqual(wordsOf(BAR), ['Close']);
   const plain = read(BAR).replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, '').replace(/\{\{[\s\S]*?\}\}/g, '');
   assert.equal(plain.replace(/\s+/g, ''), '×', 'what the bar\'s template prints beside the card\'s name is the cross');
   for (const file of TEMPLATES)
-    assert.doesNotMatch(read(file).replace(/<!--[\s\S]*?-->/g, ''), /All cards|Back to the question/, `${file} still has a way back in words`);
+    assert.doesNotMatch(read(file).replace(/<!--[\s\S]*?-->/g, ''), /All cards|Back to/, `${file} still has a way back in words`);
+});
+
+test('the row of the way back from the puzzle is gone from every language file, and from what the site is built from', () => {
+  const GONE = 'Back to {name}';
+  assert.match(read('scripts/card-page/strings.py'), /^GONE = \['Back to \{name\}'\]$/m, 'the row scripts/card-page/strings.py takes out');
+  for (const language of LANGUAGES)
+    assert.ok(!(GONE in other(language)), `${language}.json has the row "${GONE}" again: run scripts/card-page/strings.py`);
+  // Every file under src/app, the specs left out: a spec may say what is gone.
+  const files = fs.readdirSync(path.join(root, 'src/app'), { recursive: true })
+    .filter(file => /\.(ts|html)$/.test(file) && !/\.spec\.ts$/.test(file)).map(file => `src/app/${file}`);
+  assert.ok(files.length > 100, `the files of the app, found ${files.length}`);
+  for (const file of files) assert.ok(!read(file).includes(GONE), `${file} asks for "${GONE}", which has no row`);
 });
 
 // The sign's line is the one string this page added to the sheets. It is drawn while the page
@@ -97,9 +112,14 @@ test('the sign of a page that waits has its line from the translation, and no ot
 // The tiles are the card's symbols and numbers. The site has no translated word for what they are,
 // so a word under a tile would be English in every language until someone translates it: the two
 // they hand over are rows the sheets had before the page, read out for a beak that faces neither way.
+// The row under them is the card's power in the card's own words: its text from the card, and the
+// words that open it from the table of the five kinds, which the card itself is drawn with.
 test('the tiles add no word of their own', () => {
   const tiles = 'src/app/bird-card/card-tiles/card-tiles.component.html';
   assert.deepEqual(wordsOf(tiles).sort(), ['Beak direction', 'Neither']);
+  assert.match(read(tiles), /\{\{powerTitle\}\}/, 'the power\'s row no longer opens with the words of its kind');
+  assert.match(read('src/app/bird-card/card-tiles/card-tiles.component.ts'), /this\.words\(POWER_TITLES\[this\.card\.Color\]\)/,
+    'the words that open the power are no longer the table\'s, read through words()');
   // Nothing written between the tags either: what is left of the template without its tags, its
   // comments and its `{{ }}` and `@` blocks has no letter in it.
   const plain = read(tiles).replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]*>/g, '').replace(/\{\{[\s\S]*?\}\}/g, '')
@@ -113,7 +133,8 @@ test('every word of the page is a row of the Other sheet in every language', () 
     const rows = other(language);
     for (const word of WORDS) if (!(word in rows)) missing.push(`${language}: "${word}"`);
   }
-  assert.deepEqual(missing, [], 'add the row to the Other sheet of i18n/template.xlsx, run scripts/transform/sync-i18n-sheets.py, then the language notebook');
+  assert.deepEqual(missing, [], 'for the sign\'s line run scripts/card-page/strings.py; for another word add the row to the Other sheet of '
+    + 'i18n/template.xlsx, run scripts/transform/sync-i18n-sheets.py, then the language notebook');
 });
 
 // The site has no plate until the pack arrives, and the pack brings these rows with it: the same

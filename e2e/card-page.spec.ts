@@ -1,10 +1,10 @@
-import { Locator, Page } from '@playwright/test'
+import { Locator, Page, Request } from '@playwright/test'
 import { test, expect, expectPath, searchBox, tiles } from './fixtures'
 import { type Frame, holdBack, watchThePage } from './page-watch'
 
 // The page of a bird or a hummingbird card. It is the card's dialog at the size of the window:
-// a bar that stays at the top, and under it a sheet with the card, its name and numbers, the
-// power and the appendix entry, the bonus cards, the rulings. back-forward.spec.ts,
+// a bar that stays at the top, and under it a sheet with the card, its name, what the card says
+// under one line, the appendix entry, the bonus cards, the rulings. back-forward.spec.ts,
 // keyboard-and-names.spec.ts and view-address.spec.ts hold what the dialog did before (the
 // address, Back and Forward, the focus, the view in the address); this file holds what the page
 // adds: the first request, the first screen, a phone, the bar and its cross, the keyboard.
@@ -18,6 +18,12 @@ const MOORHEN = { id: 88, name: 'Common Moorhen' }
 const WOODCOCK = { id: 13, name: 'American Woodcock' }
 // One of the three birds the site has no species links for.
 const PIPIT = { id: 264, name: 'Australasian Pipit' }
+// The card the page was looked at on when its power stood on it twice.
+const BOOBY = { id: 263, name: 'Abbott\'s Booby' }
+const BOOBY_POWER = 'Draw 3 bonus cards, then discard 2. You may discard bonus cards you did not draw this turn.'
+// A bird of a fan-designed pack, and one that has no power.
+const FLYCATCHER = { id: 573, name: 'Acadian Flycatcher' }
+const SWAN = { id: 235, name: 'Trumpeter Swan' }
 // Thirteen rulings and a Fan Art card: every part a page can have, and one of the longest pages.
 const VULTURE = { id: 237, name: 'Turkey Vulture' }
 const WOODSTAR = { id: 2000, name: 'Amethyst Woodstar' }
@@ -124,7 +130,7 @@ test('an address that names no card is answered as an unknown address, and shows
 // ---- a wide screen ----
 
 for (const [width, height] of [[1280, 800], [1920, 1080]]) {
-  test(`at ${width}x${height} the first screen holds the card, the name, the numbers, the power and the start of the appendix entry`,
+  test(`at ${width}x${height} the first screen holds the card, the name, the line the card's words are under and the start of the appendix entry`,
     async ({ page, isMobile }) => {
       test.skip(isMobile, 'a wide screen')
       await page.setViewportSize({ width, height })
@@ -132,24 +138,32 @@ for (const [width, height] of [[1280, 800], [1920, 1080]]) {
 
       const card = await box(sheet(page).locator('.card-content'))
       const name = await box(sheet(page).locator('h1'))
-      const numbers = await box(sheet(page).locator('app-card-tiles'))
-      const power = await box(sheet(page).locator('.how > .power'))
+      const fold = sheet(page).locator('details.fold')
+      const numbers = await box(fold)
       const entry = await box(sheet(page).locator('.note > div'))
-      for (const [what, part] of Object.entries({ card, name, numbers, power }))
+      for (const [what, part] of Object.entries({ card, name, fold: numbers }))
         expect(part.y + part.height, `the ${what} ends on the first screen`).toBeLessThanOrEqual(height)
       // The appendix entry has begun: its heading and three of its lines.
       const lineHeight = await sheet(page).locator('.note > div').evaluate(el => parseFloat(getComputedStyle(el).lineHeight))
       expect(entry.y + 3 * lineHeight, 'three lines of the appendix entry').toBeLessThanOrEqual(height)
 
-      // The numbers stand open, in the card's own symbols.
-      await expect(sheet(page).locator('details')).toHaveCount(0)
-      expect(await symbols(sheet(page).locator('app-card-tiles .tile'))).toEqual(WOODPECKER_TILES)
-      for (const tile of await sheet(page).locator('app-card-tiles .tile').all()) await expect(tile).toBeVisible()
+      // The card says its numbers and its power, so the page does not say them again beside it:
+      // they are under one line, closed when the page opens, and the power has no box of its own.
+      await expect(sheet(page).locator('details')).toHaveCount(1)
+      await expect(fold.locator('summary')).toHaveText('The card in words')
+      expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
+      expect(numbers.height, 'the closed fold is one line high').toBeLessThan(60)
+      await expect(sheet(page).locator('app-card-tiles')).toHaveCount(1)
+      await expect(sheet(page).locator('.head > app-card-tiles, .how .power')).toHaveCount(0)
+      for (const tile of await fold.locator('.tile').all()) await expect(tile).toBeHidden()
+      expect(await symbols(fold.locator('.tile'))).toEqual(WOODPECKER_TILES)
 
       // The text is beside the card, in a column made for reading: wider than the 360px the dialog
       // gave it, and a line of the appendix entry is neither a newspaper column nor the width of
       // the window.
-      expect(power.x, 'the power stands beside the card').toBeGreaterThan(card.x + card.width)
+      expect(numbers.x, 'the fold stands beside the card').toBeGreaterThan(card.x + card.width)
+      expect(entry.x, 'the appendix entry stands beside the card').toBeGreaterThan(card.x + card.width)
+      expect(entry.y, 'and under the fold').toBeGreaterThan(numbers.y + numbers.height)
       expect(entry.width).toBeGreaterThan(480)
       expect(entry.width).toBeLessThan(600)
       const lines = await lineLengths(sheet(page).locator('.note > div'))
@@ -168,7 +182,7 @@ for (const [width, height] of [[1280, 800], [1920, 1080]]) {
         const rect = el.getBoundingClientRect()
         return { right: rect.right - parseFloat(getComputedStyle(el).paddingRight), width: rect.width }
       })
-      expect(Math.abs(numbers.x + numbers.width - paper.right), 'the numbers reach the sheet\'s right-hand edge').toBeLessThan(1)
+      expect(Math.abs(numbers.x + numbers.width - paper.right), 'the fold reaches the sheet\'s right-hand edge').toBeLessThan(1)
       expect(paper.width, 'the sheet').toBeLessThanOrEqual(width)
     })
 }
@@ -236,15 +250,19 @@ test('on a phone nothing reaches past the screen sideways, the bonus cards scrol
     expect(await page.evaluate(() => !!document.elementFromPoint(innerWidth / 2, 20)?.closest('app-card-page-bar'))).toBe(true)
   })
 
-test('on a phone the card\'s numbers are under one line, which opens and closes from the keyboard', async ({ page, isMobile }) => {
-  test.skip(!isMobile, 'a phone')
+// ---- what the card says, under one line ----
+
+// At both sizes: on a phone the fold was always there, and on a wide screen the tiles stood open
+// beside the card until the power's box went.
+test('what the card says is under one line, which opens and closes from the keyboard: the tiles, and the power last', async ({ page }) => {
   await open(page, WOODPECKER)
   const fold = sheet(page).locator('details.fold')
   const line = fold.locator('summary')
   await expect(line).toHaveText('The card in words')
   expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
   await expect(fold.locator('.tile').first()).toBeHidden()
-  // Under the fold comes the power: the fold is one line high.
+  await expect(fold.locator('.power')).toBeHidden()
+  // Under the fold comes the appendix entry: the fold is one line high.
   expect((await box(fold)).height).toBeLessThan(60)
 
   await line.focus()
@@ -255,8 +273,171 @@ test('on a phone the card\'s numbers are under one line, which opens and closes 
   await expect(fold.locator('.tile').nth(0)).toHaveText('5')
   await expect(fold.locator('.tile').nth(5)).toHaveText('46 cm')
 
+  // The power is the last row: under the two rows of tiles, as wide as the four of them, inside
+  // the fold's frame, and nothing of the fold comes after it.
+  const rows = fold.locator('.tiles > li')
+  await expect(rows).toHaveCount(9)
+  const power = rows.last()
+  await expect(power).toHaveClass('power')
+  await expect(power).toBeVisible()
+  await expect(power).toHaveText('WHEN ACTIVATED: Gain 1 from the birdfeeder, if available. You may cache it on this bird.')
+  // What a screen reader says first is the kind of the power, in the card's words.
+  await expect(power.locator('strong')).toHaveText('WHEN ACTIVATED:')
+  expect(await symbols(power)).toEqual([['seed']])
+  const frame = await box(fold)
+  const at = { row: await box(power), first: await box(rows.first()), last: await box(rows.nth(7)) }
+  expect(at.row.y, 'the power is under the tiles').toBeGreaterThanOrEqual(at.last.y + at.last.height)
+  expect(Math.abs(at.row.x - at.first.x), 'it begins where the first tile begins').toBeLessThan(1)
+  expect(Math.abs(at.row.x + at.row.width - (at.last.x + at.last.width)), 'and ends where the last tile ends').toBeLessThan(1)
+  expect(at.row.y + at.row.height, 'it ends inside the fold').toBeLessThanOrEqual(frame.y + frame.height + 0.5)
+  expect(frame.y + frame.height - (at.row.y + at.row.height), 'and is the last thing in it').toBeLessThan(3)
+  // Its words are set at a size made for reading, and none reaches past the row.
+  expect(await power.evaluate(el => parseFloat(getComputedStyle(el).fontSize))).toBeGreaterThanOrEqual(17)
+  expect(await power.evaluate(el => el.scrollWidth - el.clientWidth)).toBe(0)
+  expect(await scroller(page).evaluate(el => el.scrollWidth - el.clientWidth), 'nothing reaches sideways').toBe(0)
+
   await page.keyboard.press('Space')
   expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
+  await expect(power).toBeHidden()
+})
+
+// On a first visit the cookie question is part of the list and waits there while a card is opened
+// from a tile. The page lies over it. The fold's line is a control at every width now (from 761px
+// the tiles stood open and there was no line to press), so at each size it has to take a press of
+// its own, at its middle and just inside both ends, and that press has to open it.
+async function expectFoldTakesItsPress(page: Page) {
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeInViewport({ ratio: 1 })
+  await tiles(page).first().locator('mat-card').click()
+  await shown(page, BOOBY)
+
+  const fold = sheet(page).locator('details.fold')
+  await expect(fold.locator('summary')).toBeInViewport({ ratio: 1 })
+  const pressed = await misses(page, '.card-page details.fold summary')
+  expect(pressed.checked, 'the line of the fold').toBe(1)
+  expect(pressed.misses, 'a press the fold\'s line would miss').toEqual([])
+  // The press itself, where a mouse or a finger lands: the middle of the line.
+  const line = await box(fold.locator('summary'))
+  await page.mouse.click(line.x + line.width / 2, line.y + line.height / 2)
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(true)
+  await expect(fold.locator('.tiles > li').last()).toHaveText(`WHEN PLAYED: ${BOOBY_POWER}`)
+  // Open, the line is where it was and closes the fold again.
+  expect((await misses(page, '.card-page details.fold summary')).misses, 'with the fold open').toEqual([])
+  await page.mouse.click(line.x + line.width / 2, line.y + line.height / 2)
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
+
+  // The power's box went from under the fold, and on a phone everything after it moved up by the
+  // box's height. Each link, button and fold line of the page, brought into view, still takes a
+  // press at its middle: on this card, and on one that has every part a page can have.
+  const booby = await missedInPage(page)
+  expect(booby.checked, `links, buttons and fold lines of ${BOOBY.name}'s page`).toBeGreaterThanOrEqual(5)
+  expect(booby.missed, `a press ${BOOBY.name}'s page would miss`).toEqual([])
+  await open(page, VULTURE)
+  const vulture = await missedInPage(page)
+  expect(vulture.checked, `links, buttons and fold lines of ${VULTURE.name}'s page`).toBeGreaterThan(booby.checked)
+  expect(vulture.missed, `a press ${VULTURE.name}'s page would miss`).toEqual([])
+  // The cookie question is still there to answer, behind the page.
+  await expect(page.locator('app-consent button')).toHaveCount(2)
+}
+
+/**
+ * The links, buttons and fold lines of the open page that would not take a press at their middle,
+ * each brought into view first. A link broken over two lines is pressed on its first line.
+ */
+function missedInPage(page: Page): Promise<{ checked: number, missed: string[] }> {
+  return page.evaluate(() => {
+    const describe = (el: Element) => (el.getAttribute('aria-label') || el.textContent.trim().replace(/\s+/g, ' ').slice(0, 30))
+      + ` <${el.tagName.toLowerCase()} class="${el.className}">`
+    const missed: string[] = []
+    let checked = 0
+    for (const el of Array.from(document.querySelectorAll('.card-page a, .card-page button, .card-page summary'))) {
+      if (!el.checkVisibility()) continue
+      el.scrollIntoView({ block: 'center', inline: 'center', behavior: 'instant' })
+      const at = el.getClientRects()[0]
+      if (!at || !at.width || !at.height) continue
+      checked++
+      const hit = document.elementFromPoint(at.left + at.width / 2, at.top + at.height / 2)
+      if (!hit || !(el === hit || el.contains(hit))) missed.push(`${describe(el)}, hit: ${hit ? describe(hit) : 'nothing'}`)
+    }
+    return { checked, missed }
+  })
+}
+
+test('with the cookie question unanswered, the line over what the card says takes its own press', async ({ page }) => {
+  await expectFoldTakesItsPress(page)
+})
+
+test.describe('the fold at 1000px wide', () => {
+  test.use({ viewport: { width: 1000, height: 800 } })
+  test.skip(({ isMobile }) => isMobile, 'a window\'s width, which the desktop has: the phone would only run the same again')
+
+  test('with the cookie question unanswered, the line over what the card says takes its own press', async ({ page }) => {
+    await expectFoldTakesItsPress(page)
+  })
+})
+
+/** Where a card's page holds some words: each innermost element that has them, where it is, and whether it can be seen. */
+const whereItSays = (page: Page, words: string) => sheet(page).getByText(words).evaluateAll(holders => holders.map(el => ({
+  onCard: !!el.closest('.card-content'),
+  lastRowOfFold: !!el.closest('details.fold') && el.closest('li') === el.closest('ul')?.lastElementChild
+    && el.closest('app-card-tiles') === el.closest('details.fold').lastElementChild,
+  seen: el.checkVisibility(),
+})))
+
+// The owner's page: the power stood on the drawn card and again in a box under "The card in words".
+// The box is gone. The words are the last row under the fold, for whoever opens it.
+test('a card\'s power is on its page once beside the drawn card: the last row under the closed fold, and no box', async ({ page }) => {
+  await open(page, BOOBY)
+  const ON_CARD = { onCard: true, lastRowOfFold: false, seen: true }
+  expect(await whereItSays(page, BOOBY_POWER), 'as the page opens').toEqual([ON_CARD, { onCard: false, lastRowOfFold: true, seen: false }])
+  await expect(sheet(page).locator('.how .power, .sheet > .power')).toHaveCount(0)
+  // The reader sees the words once: on the card.
+  await expect(sheet(page).getByText(BOOBY_POWER).filter({ visible: true })).toHaveCount(1)
+
+  await sheet(page).locator('details.fold summary').click()
+  expect(await whereItSays(page, BOOBY_POWER), 'with the fold open').toEqual([ON_CARD, { onCard: false, lastRowOfFold: true, seen: true }])
+  const row = sheet(page).locator('details.fold .tiles > li').last()
+  await expect(row).toHaveText(`WHEN PLAYED: ${BOOBY_POWER}`)
+  // The symbol that stands beside this power on the card stands before its words here.
+  expect(await symbols(row.locator('.power-icons'))).toEqual([['bonus_cards']])
+
+  // A bird of a fan-designed pack is a bird: the same row, and no box.
+  await page.goto(`card/${FLYCATCHER.id}`)
+  await shown(page, FLYCATCHER)
+  const said = (await sheet(page).locator('.card-content .power-row .text').innerText()).replace(/\s+/g, ' ').trim()
+  expect(said.length, 'the power on the drawn card').toBeGreaterThan(40)
+  await expect(sheet(page).locator('.how .power, .sheet > .power')).toHaveCount(0)
+  const fold = sheet(page).locator('details.fold')
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
+  await expect(fold.locator('.tiles > li').last()).toHaveClass('power')
+  await expect(fold.locator('.tiles > li').last()).toBeHidden()
+  await fold.locator('summary').click()
+  expect((await fold.locator('.tiles > li').last().innerText()).replace(/\s+/g, ' ').trim().toLowerCase()).toBe(said.toLowerCase())
+
+  // A bird without a power has the eight tiles under the fold and no ninth row.
+  await page.goto(`card/${SWAN.id}`)
+  await shown(page, SWAN)
+  await expect(sheet(page).locator('details.fold .tiles > li')).toHaveCount(8)
+  await expect(sheet(page).locator('.tiles .power, .how .power')).toHaveCount(0)
+})
+
+// In another language the row is in that language: the power's kind from the language's sheet, its
+// text from the language's card, as the drawn card has them.
+test('the power\'s row is in the reader\'s language', async ({ page, context, baseURL }) => {
+  await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'de', url: baseURL }])
+  await page.goto(`card/${WOODPECKER.id}`)
+  await expect(sheet(page).locator('.card-content .title')).toHaveText('Eichelspecht')
+  const fold = sheet(page).locator('details.fold')
+  await expect(fold.locator('summary')).toHaveText('Die Karte in Worten')
+  expect(await fold.evaluate((el: HTMLDetailsElement) => el.open)).toBe(false)
+  await fold.locator('summary').click()
+  const row = fold.locator('.tiles > li').last()
+  await expect(row.locator('strong')).toHaveText('Bei Aktivierung:')
+  const onCard = (await sheet(page).locator('.card-content .power-row .text').innerText()).replace(/\s+/g, ' ').trim()
+  expect(onCard).toMatch(/^bei aktivierung: \S/i)
+  expect((await row.innerText()).replace(/\s+/g, ' ').trim().toLowerCase()).toBe(onCard.toLowerCase())
+  await expect(sheet(page).locator('.how .power')).toHaveCount(0)
 })
 
 test('on a phone the related rulings are under their heading and their number, which opens from the keyboard',
@@ -368,6 +549,56 @@ function moved(before: Place[], after: Place[]) {
 const twoFrames = (page: Page) =>
   page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
 
+/**
+ * Opens the fold over what the card says and holds its last row, the power in words, to being whole
+ * in the frame that first draws it: every symbol of the row is here, opening the fold asks for no
+ * symbol and no font, and some frames later the row and everything in it are where they were.
+ */
+async function expectPowerRowWhole(page: Page, name: string) {
+  const fold = sheet(page).locator('details.fold')
+  await expect(fold.locator('summary')).toBeVisible()
+  // In the page, and not drawn: a fold without the row would otherwise be found only by what reads it below.
+  const underFold = fold.locator('.tiles > li.power')
+  await expect(underFold, `the power's row of ${name}, under its fold`).toHaveCount(1)
+  await expect(underFold, `the power's row of ${name} while its fold is closed`).toBeHidden()
+  const asked: string[] = []
+  const note = (request: Request) => {
+    if (/\/assets\/icons\/|\/media\/[^/]+\.(woff2?|otf|ttf)$/.test(request.url())) asked.push(request.url())
+  }
+  page.on('request', note)
+  // Read in the page, on the next frame: after a press on the line that is the first frame with the row in it.
+  const read = (press: boolean) => fold.evaluate((el: HTMLDetailsElement, press) =>
+    new Promise<{ open: boolean, drawn: boolean, missing: string[], pictures: number, places: string[] }>(done => {
+      if (press) el.querySelector('summary').click()
+      requestAnimationFrame(() => {
+        const row = el.querySelector('.tiles > li.power')
+        const pictures = Array.from(row.querySelectorAll('img'))
+        done({
+          open: el.open,
+          drawn: row.checkVisibility({ visibilityProperty: true }),
+          pictures: pictures.length,
+          missing: pictures.filter(picture => !picture.complete || !picture.naturalWidth).map(picture => picture.alt),
+          places: [row, ...Array.from(row.querySelectorAll('*'))].map(part => {
+            const { x, y, width, height } = part.getBoundingClientRect()
+            return `${part.tagName.toLowerCase()}: ${x},${y} ${width}x${height}`
+          }),
+        })
+      })
+    }), press)
+
+  const first = await read(true)
+  expect(first.open && first.drawn, `the power's row of ${name} is drawn once its fold is open`).toBe(true)
+  expect(first.pictures, `symbols in the power's row of ${name}`).toBeGreaterThan(0)
+  expect(first.missing, `symbols of the power's row of ${name} that are not here in its first frame`).toEqual([])
+  await page.waitForLoadState('networkidle')
+  await page.evaluate(() => document.fonts.ready)
+  await twoFrames(page)
+  const later = await read(false)
+  expect(later.places, `where the power's row of ${name} and its parts are, some frames after the first`).toEqual(first.places)
+  expect(asked, `symbols and fonts asked for once the fold of ${name} was open`).toEqual([])
+  page.off('request', note)
+}
+
 for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [761, 800], [900, 800], [1280, 800]]) {
   test(`nothing in a card's page moves while its pictures, its fonts and its links arrive, ${width}px wide`,
     async ({ page, isMobile }) => {
@@ -438,6 +669,10 @@ for (const [width, height] of [[320, 640], [360, 740], [390, 844], [600, 900], [
       expect(moved(before, await places(page)), `what moved in the page of ${card.name} when its links arrived`).toEqual([])
       const shifts = await page.evaluate(() => (window as unknown as { shifts: { inPage: boolean }[] }).shifts)
       expect(shifts.filter(shift => shift.inPage), `layout shifts inside the page of ${card.name}`).toEqual([])
+      // The power in words is the last row under the line "The card in words", and that fold was
+      // closed through all of the above. Its symbols are symbols of the sheet and were waited for
+      // with the rest, so the row is whole from the frame that first draws it and stays where it is.
+      if (card === KINGFISHER || card === PIPIT) await expectPowerRowWhole(page, card.name)
     }
   })
 }

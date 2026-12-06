@@ -1,6 +1,5 @@
-import { Component, Input, inject } from '@angular/core'
+import { Component, EventEmitter, Input, Output, inject } from '@angular/core'
 import { TranslatePipe } from '../../translate.pipe'
-import { WayBackService } from '../../way-back.service'
 
 /**
  * The bar that stays at the top of a card's page: the card's name once the page's own heading has
@@ -14,7 +13,6 @@ import { WayBackService } from '../../way-back.service'
 })
 export class CardPageBarComponent {
   private translate = inject(TranslatePipe)
-  private wayBack = inject(WayBackService)
 
   @Input()
   name: string
@@ -23,11 +21,13 @@ export class CardPageBarComponent {
   @Input()
   named = false
 
-  // Back to where the visitor came from: the list, a rules question, the daily puzzle, another
-  // card. Escape, a click beside the sheet and the browser's Back lead to the same place.
-  leave(press: MouseEvent) {
-    this.wayBack.leave(press)
-  }
+  /**
+   * The cross was pressed, with the press itself. The bar closes nothing: the page it is the bar of
+   * leaves the card, for where the visitor came from (the list, a rules question, the daily puzzle,
+   * another card), where Escape, a click beside the sheet and the browser's Back lead as well.
+   */
+  @Output()
+  readonly left = new EventEmitter<MouseEvent>()
 
   // Through the pipe's `transform()` and not `| translate`: the pipe is pure, so it would not run again
   // when the language file arrives, and on a card's own address the page is drawn before it has.

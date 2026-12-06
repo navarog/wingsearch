@@ -59,6 +59,9 @@ export const WORDS = {
   oneGuessLeft: 'One guess left.',
   twin: 'Same clues, another bird',
   todaysBird: 'Today\'s bird',
+  // What the button of a guess's row is called, which holds the bird's picture, and the day's bird's
+  // card in the reveal: either opens the bird's card.
+  openCard: 'Open the card of {bird}',
 
   legend: 'What the tiles say',
   legendHit: 'the same as today\'s bird',
@@ -83,7 +86,6 @@ export const WORDS = {
   solvedIn: 'Solved in {n}!',
   outOfGuesses: 'Out of guesses',
   gaveUp: 'Not this time',
-  seeCard: 'See the whole card',
   share: 'Share',
   shareSays: 'What is shared: the squares, the number of the puzzle and the link. No names and no clues.',
   sharedDone: 'Shared.',
@@ -91,7 +93,6 @@ export const WORDS = {
   shareFailed: 'Could not copy. Select the text below and copy it.',
   shareText: 'The text to share',
   nextBird: 'Next bird in {h} h {m} min',
-  picture: 'Picture of {name}',
 
   played: 'Played',
   won: 'Won',

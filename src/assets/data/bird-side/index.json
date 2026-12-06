@@ -1,0 +1,8 @@
+{
+ "about": "The birds whose page has a part about the bird itself, by scientific name, and the name of each one’s file in this folder. Written by scripts/bird-side/make.mjs.",
+ "birds": {
+  "Anarhynchus frontalis": "anarhynchus-frontalis",
+  "Falco peregrinus": "falco-peregrinus",
+  "Melanerpes formicivorus": "melanerpes-formicivorus"
+ }
+}

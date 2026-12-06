@@ -1,4 +1,5 @@
 import { Page } from '@playwright/test'
+import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, tiles, openFilters, searchBox } from './fixtures'
 import { PaintedText, contrast, onPictures, paintedTexts, rgb } from './contrast'
 
@@ -6,16 +7,17 @@ import { PaintedText, contrast, onPictures, paintedTexts, rgb } from './contrast
 // a symbol of the icon font (contrast.ts has the measure). A switched-off filter used to be drawn at
 // half strength, words and picture together, which left its number at 2 to 1: the habitat counts as
 // the page opens, the rulings switch, the Fan Art Pack's, the name of an expansion that is switched
-// off. These tests read what the browser painted, on the views named in their titles, and fail on any
+// off. (The Fan Art Pack's switch is drawn only while the site has that filter,
+// src/app/store/fan-art-filter.ts: it is read here when it is there, and must not be there otherwise.) These tests read what the browser painted, on the views named in their titles, and fail on any
 // text of the page's own that is under its line. Each runs at 1280x800 and at 390x844. A view they
 // do not open is not held: the rules question page and what the historical plates add to a visit,
 // for two.
 //
 // Not held to the line here: the faces of the cards, which follow the printed cards, and text on a
-// picture. Two places on a picture are held all the same, by the pixels under their letters: the
-// power on a bird's page and the cookie question. The footer's text is on a picture too and is not
-// looked at. Two things on a picture are known to be under 3 to 1 and are left as they are: the
-// site's name over the background, and the white cross that closes a bonus card.
+// picture. One place on a picture is held all the same, by the pixels under its letters: the cookie
+// question. The footer's text is on a picture too and is not looked at. Two things on a picture are
+// known to be under 3 to 1 and are left as they are: the site's name over the background, and the
+// white cross that closes a bonus card.
 
 const say = (text: PaintedText) => `${text.where} "${text.text}": ${text.color} on ${text.ground} is `
   + `${text.ratio.toFixed(2)} to 1, and ${text.size}px${text.icon ? ' of the icon font' : ''} needs ${text.line}`
@@ -25,6 +27,10 @@ const faint = (texts: PaintedText[]) => texts.filter(text => !text.face && text.
 
 const at = (texts: PaintedText[], place: string) => texts.filter(text => text.where.includes(place))
 const symbol = (texts: PaintedText[], name: string) => texts.filter(text => text.icon && text.text.endsWith(name))
+
+// The switches of the panel that are a symbol and words, and their symbols.
+const SWITCHES = FAN_ART_FILTER ? ['rulings-toggle', 'fan-art-toggle'] : ['rulings-toggle']
+const SYMBOLS = FAN_ART_FILTER ? ['gavel', 'palette'] : ['gavel']
 
 /** Nothing is still fading or sliding: a text half-way through a fade measures fainter than it is. */
 async function settled(page: Page) {
@@ -49,12 +55,13 @@ async function expectSwitchedOffReadable(page: Page) {
   await settled(page)
   const texts = await paintedTexts(page, { root: 'mat-expansion-panel' })
 
-  // What this is about is on the page: the three habitats nobody has filtered by, and the two switches.
+  // What this is about is on the page: the three habitats nobody has filtered by, and the switches.
   expect(at(texts, 'stats-entry.inactive'), 'habitat counts that are switched off').toHaveLength(3)
   expect(at(texts, 'rulings-toggle.inactive'), 'the rulings switch, off').toHaveLength(1)
-  expect(at(texts, 'fan-art-toggle.inactive'), 'the Fan Art Pack switch, off').toHaveLength(1)
-  expect(at(texts, 'fan-art-count'), 'the count beside it').toHaveLength(1)
-  expect([...symbol(texts, 'gavel'), ...symbol(texts, 'palette')], 'the two symbols').toHaveLength(2)
+  expect(at(texts, 'fan-art-toggle.inactive'), 'the Fan Art Pack switch, off').toHaveLength(FAN_ART_FILTER ? 1 : 0)
+  expect(at(texts, 'fan-art-count'), 'the count beside it').toHaveLength(FAN_ART_FILTER ? 1 : 0)
+  expect(SYMBOLS.flatMap(name => symbol(texts, name)), 'the switches\' symbols').toHaveLength(SYMBOLS.length)
+  expect(symbol(texts, 'palette'), 'the Fan Art Pack switch\'s symbol').toHaveLength(FAN_ART_FILTER ? 1 : 0)
   expect(faint(texts)).toEqual([])
   return texts
 }
@@ -66,7 +73,7 @@ test('switched off, the counts and the two switches of the filter panel can be r
   // From 600px the counts stand in the panel's header, and the keyboard that opened the panel is
   // still on it: the header is darker then, and that is the ground the counts were just held to.
   if (await page.locator('mat-expansion-panel-header app-stats').count())
-    expect(at(texts, 'stats-entry.inactive')[0].ground).not.toBe(at(texts, 'fan-art-toggle')[0].ground)
+    expect(at(texts, 'stats-entry.inactive')[0].ground).not.toBe(at(texts, 'rulings-toggle')[0].ground)
 })
 
 test.describe('at 700px wide, where the panel is white and the counts are in its header', () => {
@@ -92,7 +99,7 @@ test('switched off still looks switched off beside switched on', async ({ page, 
   await stat(page, GRASSLAND).click()
   await stat(page, BONUSES).click()
   await page.locator('.rulings-toggle').click()
-  await page.locator('.fan-art-toggle').click()
+  if (FAN_ART_FILTER) await page.locator('.fan-art-toggle').click()
   await expect(page.locator('app-ruling-card').first()).toBeAttached()
   await settled(page)
   expect(await strength(page, FOREST), 'a habitat birds must have').toBe('1')
@@ -104,13 +111,13 @@ test('switched off still looks switched off beside switched on', async ({ page, 
   expect(at(on, 'app-ruling-card').length, 'texts of the rulings in the list').toBeGreaterThan(50)
   expect(faint(on)).toEqual([])
 
-  // The two switches have no picture, only a colour. On and off are as far apart as two greys can
+  // The switches have no picture, only a colour. On and off are as far apart as two greys can
   // be told apart at a glance: 2 to 1 between them, measured the way text is measured against a ground.
-  for (const place of ['rulings-toggle', 'fan-art-toggle']) {
+  for (const place of SWITCHES) {
     const [was, is] = [at(off, place)[0], at(on, place)[0]]
     expect(contrast(rgb(was.color), rgb(is.color)), `${place}: off (${was.color}) beside on (${is.color})`).toBeGreaterThanOrEqual(2)
   }
-  for (const name of ['gavel', 'palette']) {
+  for (const name of SYMBOLS) {
     const [was, is] = [symbol(off, name)[0], symbol(on, name)[0]]
     expect(contrast(rgb(was.color), rgb(is.color)), `${name}: off (${was.color}) beside on (${is.color})`).toBeGreaterThanOrEqual(2)
   }
@@ -198,23 +205,29 @@ test('an opened bonus card, its note and its rulings', async ({ page, baseURL })
   expect(faint(texts)).toEqual([])
 })
 
-test("a bird's page: its power on the brown band, and the headings of its rulings", async ({ page, baseURL }) => {
+test("a bird's page: its power in words under the fold, and the headings of its rulings", async ({ page, baseURL }) => {
   await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
-  // Osprey: a brown power, the darkest of the bands, and rulings it shares with other birds, each
-  // under a heading.
+  // Osprey: a brown power, and rulings it shares with other birds, each under a heading.
   await page.goto('card/182')
-  await expect(page.locator('.card-page .power.brown')).toBeVisible()
+  await expect(page.locator('.card-page details.fold summary')).toBeVisible()
   await expect(page.locator('app-species-links a').first()).toBeVisible()
-  // On a phone the tiles and the related rulings are folded away; a visitor opens them.
+  // What the card says is folded away, and on a phone the related rulings are too; a visitor opens them.
   await page.evaluate(() => document.querySelectorAll('details').forEach(fold => { fold.open = true }))
+  await expect(page.locator('.card-page .tiles > li.power')).toBeVisible()
   await settled(page)
 
-  const texts = await paintedTexts(page, { root: '.cdk-overlay-container', mark: true })
-  const power = at(texts, 'power-text').concat(at(texts, 'span.intro')).filter(text => !text.face)
-  expect(power.length, 'texts of the power beside the card').toBeGreaterThanOrEqual(3)
-  expect(power.map(text => text.ground), 'the band is a picture').toEqual(power.map(() => null))
-  await onPictures(page, texts, text => power.includes(text))
-  expect(power.map(text => text.ratio), 'the band was measured under each').not.toContain(null)
+  const texts = await paintedTexts(page, { root: '.cdk-overlay-container' })
+  // Beside the drawn card the power stands once, in words: the last row under the fold, the words of
+  // its kind and then its text. The row is on the tiles' paper whatever the kind of the power, so it
+  // is read like any other text of the page and no band is under it.
+  const power = at(texts, 'app-card-tiles').filter(text => /strong\.kind|span\.power-text/.test(text.where))
+  // The Osprey's text has a symbol in it, so it is two runs of words.
+  expect(power.map(text => text.text.slice(0, 14)), 'the kind of the power, then its text')
+    .toEqual(['WHEN ACTIVATED', 'All players ga', 'from the suppl'])
+  expect(power.map(text => text.face), 'not on the face of a card').toEqual([null, null, null])
+  expect(power.map(text => text.ground), 'on paper, not on a picture').not.toContain(null)
+  expect(Math.min(...power.map(text => text.ratio)), 'the row on its paper').toBeGreaterThanOrEqual(4.5)
+  expect(texts.filter(text => !text.face && text.ground === null), 'nothing of the page beside the cards is on a picture').toEqual([])
 
   const headings = at(texts, 'div.ruling h3')
   expect(headings.length, 'headings of the rulings').toBeGreaterThan(0)

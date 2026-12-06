@@ -9,13 +9,14 @@ import { map, take } from 'rxjs/operators'
 import { AppState, BirdCard, BonusCard, isHummingbirdCard } from '../../store/app.interfaces'
 import { compatibleBonusCards } from '../../store/carousel-bonuses'
 import { beakDirectionIcons, fanArtBeakDiffers, hasFanArtCard } from '../../store/fan-art'
-import { POWER_TITLES, powerIcons } from '../../store/card-words'
 import { PagePlates, Plate } from '../../page-plate/page-plates.service'
+import { BirdSide, BirdSideService } from '../../bird-side/bird-side.service'
+import { CardPageData } from '../card-page-dialog'
 import { SpeciesLinksService } from '../../species-links/species-links.service'
 import { TranslatePipe } from '../../translate.pipe'
 import { WayBackService } from '../../way-back.service'
 
-/** Up to this width the page is one column and the card's numbers are folded under one line. */
+/** Up to this width the page is one column, and the rulings a card shares with others are folded under one line. */
 export const PHONE = '(max-width: 760px)'
 
 /**
@@ -34,7 +35,8 @@ const SCROLL_KEYS: Record<string, number> = {
  * `DisplayComponent` opens it as a dialog the size of the window, over the list, so the list behind it
  * keeps its place. The page does not close itself: its cross, Escape and a click beside the sheet leave
  * the card for where the visitor came from (WayBackService), as the browser's Back does, and the
- * address they end at closes the page.
+ * address they end at closes the page. The daily puzzle opens the same page over itself, without an
+ * address of the card's, and hands it its own way out (`CardPageData.leave`).
  */
 @Component({
   standalone: false,
@@ -43,9 +45,7 @@ const SCROLL_KEYS: Record<string, number> = {
   styleUrls: ['./bird-card-detail.component.scss']
 })
 export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDestroy {
-  data = inject<{
-    card: BirdCard;
-}>(MAT_DIALOG_DATA)
+  data = inject<CardPageData>(MAT_DIALOG_DATA)
   private store = inject<Store<{
     app: AppState;
 }>>(Store)
@@ -54,6 +54,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   private plates = inject(PagePlates)
   private species = inject(SpeciesLinksService)
   private wayBack = inject(WayBackService)
+  private birdSides = inject(BirdSideService)
   private injector = inject(Injector)
   private zone = inject(NgZone)
 
@@ -64,6 +65,8 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
   phone = false
   bonusCards$: Observable<BonusCard[]>
   plate$: Observable<Plate | null>
+  /** What old books say about the bird itself, for the few birds the site has it for. */
+  side$: Observable<BirdSide | null>
 
   /**
    * The card, as a list of one. The template draws the card component once per item, keyed by the
@@ -150,6 +153,7 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     this.cards = [this.data.card]
     this.initBonuses()
     this.plate$ = this.plates.plateOf(this.data.card.id)
+    this.side$ = this.birdSides.sideOf(this.data.card['Scientific name'])
     this.linksAnswer?.unsubscribe()
     this.links.set('pending')
     // The answer comes while this line runs when the language's file is already here, which is every
@@ -256,19 +260,6 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     return isHummingbirdCard(this.data.card)
   }
 
-  get powerTitle(): string {
-    return this.words(POWER_TITLES[this.data.card.Color])
-  }
-
-  get powerIcons(): string {
-    return powerIcons(this.data.card)
-  }
-
-  // The card's own rule: on a coloured power the symbols are drawn in their dark and glowing forms.
-  get powerOnColor(): boolean {
-    return this.data.card.Color !== 'white'
-  }
-
   get hasFanArtCard(): boolean {
     return hasFanArtCard(this.data.card)
   }
@@ -325,8 +316,21 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
 
   onClick(event: MouseEvent) {
     if (this.pressedOnBackground && this.releasedOnBackground && event.target === event.currentTarget)
-      this.wayBack.leave(event)
+      this.leave(event)
     this.pressedOnBackground = this.releasedOnBackground = false
+  }
+
+  /**
+   * The visitor asks to leave the card: by the cross of the bar or by a click beside the sheet, with
+   * the press. A card that is open because the address names it is left for where the visitor came
+   * from, as the browser's Back leaves it (WayBackService), and the address it ends at closes the
+   * page. A page that was opened another way, over the daily puzzle, is handed its own way out.
+   */
+  leave(by?: Event) {
+    if (this.data.leave)
+      this.data.leave(by)
+    else
+      this.wayBack.leave(by)
   }
 
   ngAfterViewChecked(): void {

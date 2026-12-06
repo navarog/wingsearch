@@ -3,34 +3,31 @@ import { NO_ERRORS_SCHEMA } from '@angular/core'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { CardPageBarComponent } from './card-page-bar.component'
 import { TranslatePipe } from '../../translate.pipe'
-import { WayBackService } from '../../way-back.service'
 
 // The bar of a card's page: the card's name, and one control, the cross. The cross closes nothing
-// itself: it asks to leave the card, and where that leads is WayBackService's (way-back.service.spec.ts).
+// itself: the bar tells the page that it was pressed, and the page leaves the card
+// (bird-card-detail.component.spec.ts; where that leads is way-back.service.spec.ts).
 describe('CardPageBarComponent', () => {
   let fixture: ComponentFixture<CardPageBarComponent>
   let store: MockStore
-  let left: jasmine.Spy
+  let left: MouseEvent[]
 
   const app = (translatedContent = {}) => ({ app: { translatedContent, language: 'en' } })
   const bar = (named = false): HTMLElement => {
     fixture = TestBed.createComponent(CardPageBarComponent)
     fixture.componentRef.setInput('name', 'Bronzed Cowbird')
     fixture.componentRef.setInput('named', named)
+    left = []
+    fixture.componentInstance.left.subscribe(press => left.push(press))
     fixture.detectChanges()
     return fixture.nativeElement
   }
   const cross = (el: HTMLElement) => el.querySelector<HTMLButtonElement>('button.close')
 
   beforeEach(() => {
-    left = jasmine.createSpy('leave')
     TestBed.configureTestingModule({
       declarations: [CardPageBarComponent],
-      providers: [
-        provideMockStore({ initialState: app() }),
-        { provide: WayBackService, useValue: { leave: left } },
-        TranslatePipe,
-      ],
+      providers: [provideMockStore({ initialState: app() }), TranslatePipe],
       // Material's button is left undrawn: the cross is the page's own text.
       schemas: [NO_ERRORS_SCHEMA],
     })
@@ -44,10 +41,10 @@ describe('CardPageBarComponent', () => {
     expect(Array.from(el.children).map(child => child.className)).toEqual(['bar-name', 'close'])
     expect(el.querySelector('.bar-name').textContent).toBe('Bronzed Cowbird')
     expect(cross(el).type).toBe('button')
-    // Nothing of the two ways back the bar used to have.
+    // Nothing of the ways back the bar used to have, each with its own words.
     expect(el.querySelector('.back')).toBeNull()
     expect(el.textContent).not.toContain('All cards')
-    expect(el.textContent).not.toContain('Back to the question')
+    expect(el.textContent).not.toContain('Back to')
   })
 
   // A character of whatever font the device has, and not the name of an icon for the icon font to
@@ -65,16 +62,15 @@ describe('CardPageBarComponent', () => {
 
   // With the press itself, by which the second press of a double press is told from a press of its own
   // (way-back.service.spec.ts).
-  it('asks to leave the card when the cross is pressed, and says with which press', () => {
+  it('tells the page when the cross is pressed, and with which press', () => {
     const el = bar()
 
     cross(el).click()
-    expect(left).toHaveBeenCalledTimes(1)
-    expect(left.calls.mostRecent().args[0]).toBeInstanceOf(MouseEvent)
+    expect(left.length).toBe(1)
+    expect(left[0]).toBeInstanceOf(MouseEvent)
     const second = new MouseEvent('click', { detail: 2, bubbles: true })
     cross(el).dispatchEvent(second)
-    expect(left).toHaveBeenCalledTimes(2)
-    expect(left.calls.mostRecent().args[0]).toBe(second)
+    expect(left).toEqual([left[0], second])
   })
 
   it('shows the card\'s name only when it is told to, and keeps it from a screen reader, which has the page\'s heading', () => {

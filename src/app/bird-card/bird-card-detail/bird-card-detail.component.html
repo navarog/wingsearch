@@ -7,7 +7,8 @@
 <div #content matDialogContent class="detail-container card-page" [class.phone]="phone" [class.with-plate]="!!plate"
   [class.arriving]="arriving()" (mousedown)="onPress($event)" (mouseup)="onRelease($event)" (click)="onClick($event)">
   <!-- The name is in the bar only while the page's own heading is out of view. -->
-  <app-card-page-bar class="page-bar" [name]="data.card['Common name']" [named]="nameInBar()"></app-card-page-bar>
+  <app-card-page-bar class="page-bar" [name]="data.card['Common name']" [named]="nameInBar()"
+    (left)="leave($event)"></app-card-page-bar>
 
   <article class="sheet" [class.hummingbird]="hummingbird" [attr.aria-busy]="arriving() ? 'true' : null">
     <!-- The card as the app draws it. What stands under the picture is a line each, inside the card's
@@ -29,8 +30,10 @@
     </div>
 
     <!-- The name, which is also the dialog's name (DisplayComponent opens it with aria-labelledby on
-         this id), and the card's numbers. On a phone the card above carries the name, so the heading
-         is for screen readers only there, and the numbers are folded under one line. -->
+         this id). On a phone the card above carries the name, so the heading is for screen readers
+         only there. Under it, what the card says: its numbers and, last, its power in words. The
+         card itself shows all of that, so it is under one line, closed when the page opens, at
+         every width, and the page says nothing of the card twice. -->
     <div class="head">
       <h1 id="bird-dialog-title" class="name" [class.visually-hidden]="phone">{{data.card['Common name']}}</h1>
       @if (data.card['Native name']) {
@@ -38,36 +41,19 @@
       }
       <div class="scientific">{{data.card['Scientific name']}}</div>
       @if (!hummingbird) {
-        @if (phone) {
-          <details class="fold">
-            <summary>{{words('The card in words')}}</summary>
-            <app-card-tiles [card]="data.card"></app-card-tiles>
-          </details>
-        } @else {
+        <details class="fold">
+          <summary>{{words('The card in words')}}</summary>
           <app-card-tiles [card]="data.card"></app-card-tiles>
-        }
+        </details>
       }
     </div>
 
-    @if ((data.card.Color && data.card['Power text']) || data.card.Note) {
+    @if (data.card.Note) {
       <div class="how">
-        @if (data.card.Color && data.card['Power text']) {
-          <div class="power" [ngClass]="data.card.Color.toLowerCase()">
-            @if (powerIcons) {
-              <span class="power-icons" [innerHTML]="powerIcons | iconize"></span>
-            }
-            <span class="power-text">
-              <span class="intro">{{powerTitle}}: </span>
-              <span [innerHTML]="data.card['Power text'] | iconize:powerOnColor:powerOnColor"></span>
-            </span>
-          </div>
-        }
-        @if (data.card.Note) {
-          <div class="note">
-            <h2>Appendix entry</h2>
-            <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher></div>
-          </div>
-        }
+        <div class="note">
+          <h2>Appendix entry</h2>
+          <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher></div>
+        </div>
       </div>
     }
 
@@ -124,10 +110,17 @@
       </div>
     }
 
-    <!-- The plate, where the site has one for this card: beside the name on a wide screen, at the end
-         of the page on a phone. Without one the part is left out and the sheet is narrower. -->
+    <!-- The plate, where the site has one for this card: beside the name on a wide screen, after
+         everything the card says on a narrower one. Without one the part is left out and the sheet
+         is narrower. -->
     @if (plate) {
       <app-page-plate class="hero" [plate]="plate" [name]="data.card['Common name']" [beakNote]="!hummingbird"></app-page-plate>
+    }
+
+    <!-- The bird side: what old books say about the bird itself, after everything the card says. Only
+         the few birds the site has it for have this part; for every other the page ends above. -->
+    @if (side$ | async; as side) {
+      <app-bird-side class="bird-side" [side]="side" [name]="data.card['Common name']"></app-bird-side>
     }
   </article>
 </div>

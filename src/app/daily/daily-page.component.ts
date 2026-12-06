@@ -1,13 +1,18 @@
-import { DOCUMENT, NgTemplateOutlet } from '@angular/common'
+import { BlockScrollStrategy, createBlockScrollStrategy } from '@angular/cdk/overlay'
+import { DOCUMENT, Location, NgTemplateOutlet } from '@angular/common'
 import {
   ChangeDetectionStrategy, Component, DestroyRef, ElementRef, Injector, TemplateRef, afterNextRender, computed, effect, inject, input,
-  signal, untracked, viewChild,
+  signal, untracked, viewChild, viewChildren,
 } from '@angular/core'
 import { toSignal } from '@angular/core/rxjs-interop'
+import { MatDialog, MatDialogRef } from '@angular/material/dialog'
 import { RouterLink } from '@angular/router'
 import { Store } from '@ngrx/store'
+import { take } from 'rxjs/operators'
 import ExtraAssets from '../../assets/data/extra-assets.json'
 import { AnalyticsService } from '../analytics.service'
+import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
+import { cardPageDialog, holdWidthBehind, releaseWidthBehind } from '../bird-card/card-page-dialog'
 import { AppState, BirdCard } from '../store/app.interfaces'
 import { birdCards as englishBirds } from '../store/card-data'
 import { CLUES, GUESS_LIMIT, allMatch, valuesOf } from './daily-clues'
@@ -15,7 +20,7 @@ import { HINT_AFTER, answerOf, gameOf, guessable, wasSent, withGiveUp, withGuess
 import { DailyHelpComponent } from './daily-help.component'
 import { DailyLegendComponent } from './daily-legend.component'
 import { birdFinder } from './daily-names'
-import { PackIndex, guessPicture, revealPicture } from './daily-picture'
+import { PackIndex, guessPicture } from './daily-picture'
 import { Progress, SENT, STORAGE_KEY, emptyProgress, hasPlayed, openProgressStore, statsOf } from './daily-progress'
 import { DailyRevealComponent } from './daily-reveal.component'
 import { DAILY_NAME } from './daily-route'
@@ -33,6 +38,30 @@ const OPTIONS = 8
 const UNDER_BOX = 8
 
 /**
+ * The mark of a history entry on which a bird's card is open over the puzzle: the bird's id, in the
+ * entry's state. Not in the address, which stays the puzzle's own whatever is open.
+ */
+export const CARD_MARK = 'birdleCard'
+/** Beside the mark, where the card was opened from when that was the reveal and not a row: the keyboard returns there. */
+export const FROM_REVEAL = 'birdleReveal'
+/** The id of that card's dialog. Not one of the list's ('0', '1', '2'), which can open while this one closes. */
+export const CARD_DIALOG = 'birdle-card'
+
+/** The bird a history entry's state names, or null. The state holds whatever else was put there, the router's numbers too. */
+const cardIn = (state: unknown): number | null => {
+  const id = (state as Record<string, unknown> | null)?.[CARD_MARK]
+  return typeof id === 'number' && Number.isInteger(id) ? id : null
+}
+
+/** A card that is open over the puzzle: whose it is, where it was opened from, its dialog, and what holds the puzzle still behind it. */
+interface OpenCard {
+  id: number
+  fromReveal: boolean
+  page: MatDialogRef<BirdCardDetailComponent>
+  pin: BlockScrollStrategy
+}
+
+/**
  * Birdle, "Guess today's bird": the page at `/birdle`.
  *
  * Everything it shows is worked out from the card data, the visitor's clock and what the browser
@@ -47,6 +76,16 @@ const UNDER_BOX = 8
  * its first guess: one that was started before the visitor accepted sends none of the later
  * events, so every count is a part of the count before it. Which of them a puzzle has sent is
  * kept with the game, so a page loaded again sends nothing twice.
+ *
+ * **A bird's card** opens over the puzzle from the button of a guess's row and, once the game is
+ * over, from the day's bird's card in the reveal: the page the list opens for a card
+ * (`cardPageDialog`), with a way out of its own. The address stays
+ * `/birdle`. Opening adds one entry to the history, told apart by a mark in its state
+ * (`CARD_MARK`), so Back closes the card, Forward opens it again, and a page loaded again on that
+ * entry shows the puzzle with the card open: the browser keeps an entry's state. The cross in the
+ * card's bar, Escape and a click beside the sheet go Back, so they end where Back ends: at the
+ * puzzle as it was. Nothing is sent for it, and nothing of it is in the address for another
+ * script to read.
  */
 @Component({
   selector: 'app-daily-page',
@@ -64,6 +103,8 @@ export class DailyPageComponent {
   private readonly analytics = inject(AnalyticsService)
   private readonly document = inject(DOCUMENT)
   private readonly injector = inject(Injector)
+  private readonly location = inject(Location)
+  private readonly dialog = inject(MatDialog)
   readonly w = useWords()
   readonly words = WORDS
   readonly name = DAILY_NAME
@@ -106,6 +147,7 @@ export class DailyPageComponent {
         id: bird.id,
         label,
         name: bird['Common name'],
+        opens: this.w(WORDS.openCard, { bird: bird['Common name'] }),
         picture: guessPicture(bird.id, this.chosen(), this.packs).url,
         tiles,
         note: twin ? this.w(WORDS.twin) : '',
@@ -116,7 +158,8 @@ export class DailyPageComponent {
 
   /** The day's bird's own values, as tiles, for the reveal of a game that did not find them. */
   readonly answerTiles = computed(() => ownTiles(valuesOf(this.game().answer), this.w))
-  readonly answerPicture = computed(() => revealPicture(this.game().answer.id, this.chosen(), this.packs))
+  /** What the day's bird's card is called as a button, in the reveal: the name a row's button has. */
+  readonly answerOpens = computed(() => this.w(WORDS.openCard, { bird: this.game().answer['Common name'] }))
 
   /** The hints shown so far, as sentences. */
   readonly hints = computed(() => {
@@ -160,6 +203,10 @@ export class DailyPageComponent {
   readonly shareFallback = signal('')
   /** The puzzle whose results the visitor cleared on this page: nothing more is sent for it. */
   private uncounted: number | null = null
+  /** The card that is open over the puzzle, if one is. */
+  private card: OpenCard | null = null
+  /** The page has been taken down: the address is no longer the puzzle's. */
+  private gone = false
 
   private readonly input = viewChild<ElementRef<HTMLInputElement>>('guessInput')
   private readonly guessBox = viewChild<ElementRef<HTMLElement>>('guessBox')
@@ -167,6 +214,7 @@ export class DailyPageComponent {
   private readonly rowList = viewChild<ElementRef<HTMLElement>>('rowList')
   private readonly keepGuessing = viewChild<ElementRef<HTMLElement>>('keepGuessing')
   private readonly reveal = viewChild(DailyRevealComponent)
+  private readonly rowParts = viewChildren(DailyRowComponent)
   private readonly help = viewChild.required(DailyHelpComponent)
   private readonly statsSheet = viewChild.required(DailyStatsComponent)
 
@@ -183,10 +231,15 @@ export class DailyPageComponent {
     }
     this.document.addEventListener('visibilitychange', onShown)
     window.addEventListener('storage', onStored)
+    // Back and Forward: the entry the browser is on now says whether a card is open over the puzzle.
+    // Through Angular's Location, which hears of both before the site ends the event (browser-history.ts).
+    const moves = this.location.subscribe(() => this.followEntry())
     inject(DestroyRef).onDestroy(() => {
       window.clearInterval(timer)
       this.document.removeEventListener('visibilitychange', onShown)
       window.removeEventListener('storage', onStored)
+      moves.unsubscribe()
+      this.leave()
     })
 
     // Counted once for each puzzle this browser shows, from the moment the visitor accepts.
@@ -196,14 +249,147 @@ export class DailyPageComponent {
         untracked(() => this.count(SENT.view, 'puzzle_view'))
     })
 
+    // A language file that arrives while a card is open: the card is handed over again in that
+    // language, as the list hands over the card of an address.
+    effect(() => {
+      const birds = this.byId()
+      untracked(() => {
+        const bird = this.card && birds.get(this.card.id)
+        if (bird && bird !== this.card.page.componentInstance?.data.card)
+          this.card.page.componentInstance?.showCard(bird)
+      })
+    })
+
     // A visitor who has not played here yet is shown how.
     const newcomer = !hasPlayed(this.progress())
     afterNextRender(() => {
+      // A page loaded again on the entry of an open card, or reached by Back from another page:
+      // the card is open over the puzzle, and has the keyboard.
+      if (this.followEntry())
+        return
       if (newcomer)
         this.help().open(true)
       else
         this.focusGuess(true)
     })
+  }
+
+  /**
+   * A row's button was pressed, or the card in the reveal: the bird's card opens over the puzzle.
+   * That is a step of its own in the history, so Back closes the card, and the entry before it is
+   * the puzzle as it was left. The address is the same on both: the new entry is told by the mark
+   * in its state.
+   */
+  showCard(id: number, fromReveal = false) {
+    if (this.card || !this.shown(id))
+      return
+    this.location.go(this.location.path(true), '', { [CARD_MARK]: id, ...(fromReveal ? { [FROM_REVEAL]: true } : {}) })
+    this.followEntry()
+  }
+
+  /**
+   * The bird with this id, if the page shows it: a bird of today's rows, or the day's bird once
+   * the game is over. Until then the day's bird is no different from a bird that was not guessed.
+   */
+  private shown(id: number): BirdCard | undefined {
+    const game = this.game()
+    return game.guesses.find(bird => bird.id === id) ?? (game.result && game.answer.id === id ? game.answer : undefined)
+  }
+
+  /**
+   * Shows what the history entry the browser is on says: the card of the bird it names, open over
+   * the puzzle, or no card. Answers whether a card is open, or about to be. A mark that names no
+   * bird the page shows today (an entry of another day) opens nothing.
+   */
+  private followEntry(): boolean {
+    const state = this.location.getState()
+    const id = cardIn(state)
+    const bird = id === null ? undefined : this.shown(id)
+    const fromReveal = !!(state as Record<string, unknown> | null)?.[FROM_REVEAL]
+    if (!bird) {
+      this.card?.page.close()
+      return false
+    }
+    if (this.card?.id === id)
+      return true
+    if (this.card) {
+      this.card.id = id
+      this.card.fromReveal = fromReveal
+      this.card.page.componentInstance.showCard(bird)
+      return true
+    }
+    // Reached by Back from a card of the list's (a link in this card leads to one), the list's card
+    // is still closing and has the page pinned; a second dialog over it would pin nothing.
+    this.dialog.afterAllClosed.pipe(take(1)).subscribe(() => {
+      if (!this.gone && !this.card && cardIn(this.location.getState()) === id)
+        this.openCard(bird, fromReveal)
+    })
+    return true
+  }
+
+  /** Opens the page the list opens for a card, over the puzzle. */
+  private openCard(bird: BirdCard, fromReveal: boolean) {
+    const pin = createBlockScrollStrategy(this.injector)
+    holdWidthBehind(this.document)
+    const page = this.dialog.open(BirdCardDetailComponent, {
+      // The page's cross and a click beside its sheet close it, as Escape does, and a card that
+      // has closed goes Back (`cardClosed`): no address names this card for the page to leave by.
+      ...cardPageDialog(CARD_DIALOG, { card: bird, leave: () => this.card?.page.close() }),
+      // The dialog's usual way of holding the page behind it, made here so that `leave` can end it at once.
+      scrollStrategy: pin,
+    })
+    const card = this.card = { id: bird.id, fromReveal, page, pin }
+    // The page behind an open card is pinned and reads as scrolled to the top. Left to restore
+    // that, Forward to this entry would put the puzzle at its top before the card opens.
+    const history = this.document.defaultView.history
+    if ('scrollRestoration' in history)
+      history.scrollRestoration = 'manual'
+    page.afterClosed().subscribe(() => this.cardClosed(card))
+  }
+
+  /**
+   * The card has closed. By the visitor (the cross in its bar, Escape, a click beside the
+   * sheet), the browser is still on the card's entry, and leaves it the way Back does. By Back,
+   * it already has. Either way the keyboard returns to what opened the card: the button of the
+   * bird's row, or the card in the reveal.
+   */
+  private cardClosed(card: OpenCard) {
+    if (this.card === card)
+      this.card = null
+    if (this.gone)
+      return
+    releaseWidthBehind(this.document)
+    if (cardIn(this.location.getState()) === card.id) {
+      // A tab whose history begins at this entry has nothing to go back to: the mark is taken off.
+      if (this.document.defaultView.history.length > 1)
+        this.location.back()
+      else
+        this.location.replaceState(this.location.path(true))
+    }
+    const row = this.rowParts().find(part => part.bird() === card.id)
+    if (card.fromReveal && this.reveal())
+      this.reveal().focusCard()
+    else if (row)
+      row.focusOpener()
+    else
+      // Neither is on the page any more: midnight passed while the card was open.
+      this.focusGuess(true)
+  }
+
+  /**
+   * The page is taken down. With a card open, the address has gone to another page (a link in the
+   * card leads to another card, which the list opens): the puzzle lets go of the window now and
+   * not when its dialog has finished closing. The list's card opens in the same pass, and a window
+   * that another dialog still holds is not held for it once that dialog is gone.
+   */
+  private leave() {
+    this.gone = true
+    if (!this.card)
+      return
+    this.card.pin.disable()
+    releaseWidthBehind(this.document)
+    this.document.defaultView.scrollTo(0, 0)
+    this.card.page.close()
   }
 
   /** Reads the clock: which puzzle it is, and how long until the next. */
