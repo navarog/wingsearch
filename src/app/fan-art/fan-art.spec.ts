@@ -624,7 +624,12 @@ describe('FanArtComponent', () => {
     const add = (id: string | number, file: string) => (FILES[Number(id)] ??= []).push(file)
     Object.keys(extraAssets.robbie).forEach(id => add(id, `assets/cards/birds-robbie/${id}.webp`))
     Object.keys(shippedArt.pictures).forEach(id => add(id, `assets/cards/birds-community/${id}.webp`))
-    const RULE = { none: 'No fan art for this bird yet.', form: 'https://github.com/navarog/wingsearch/issues/new?' }
+    // The words of the part's four lines that stand without a picture, and the form its link opens.
+    const RULE = {
+      heading: 'Fan art', none: 'No fan art for this bird yet.', link: 'Submit your art',
+      note: 'You need a GitHub account. The picture must be your own work and not made with AI.',
+      form: 'https://github.com/navarog/wingsearch/issues/new?',
+    }
     const SHIPPED = shippedArt as unknown as CommunityArt
 
     const first = (wrong: string[]) => `${wrong.length} of ${birds.length} cards, the first of them:\n${wrong.slice(0, 8).join('\n')}\n`
@@ -755,6 +760,56 @@ describe('FanArtComponent', () => {
           ])
         expect(planted(WIGEON, section => section.querySelector('h2').after('A word about the pictures')))
           .toEqual(['the text "A word about the pictures" stands under no picture'])
+      })
+
+      // The heading, the sentence, the link and the note are the four places of the part where words
+      // stand without a picture. A credit that is written into one of them is under no picture too,
+      // and the part's elements are then the ones of a part that is right.
+      it('a credit or a small heading put into the heading, into the line of the link or into the note', () => {
+        const CREDIT = 'Illustrated by McKay Anderson (@geeksprout.gaming)'
+        const credit = () => make(`<small class="credit">${CREDIT}</small>`)
+        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('h2').append(credit())))
+          .toEqual([
+            `the credit "${CREDIT}" (small.credit) stands in the part's heading, under no picture`,
+            `the part's heading says "Fan art ${CREDIT}" and not "Fan art"`,
+          ])
+        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('.submit').prepend(make('<h3>Fan Art Pack</h3>'), credit())))
+          .toEqual([
+            'the heading "Fan Art Pack" (h3) stands in the line of the link that sends a picture, under no picture',
+            `the credit "${CREDIT}" (small.credit) stands in the line of the link that sends a picture, under no picture`,
+          ])
+        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('.submit').prepend('Fan Art Pack: ')))
+          .toEqual(['the text "Fan Art Pack:" stands in the line of the link that sends a picture, under no picture'])
+        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('.submit a').append(credit())))
+          .toEqual([
+            `the credit "${CREDIT}" (small.credit) stands in the line of the link that sends a picture, under no picture`,
+            `the link that sends a picture says "Submit your art ${CREDIT}" and not "Submit your art"`,
+          ])
+        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('.submit-note').append(credit())))
+          .toEqual([
+            `the credit "${CREDIT}" (small.credit) stands in the note about sending a picture, under no picture`,
+            `the note about sending a picture says "${RULE.note.slice(0, 67)}…" and not "${RULE.note}"`,
+          ])
+        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('.none').append(credit())))
+          .toEqual([
+            `the part says "${`No fan art for this bird yet. ${CREDIT}`.slice(0, 67)}…" where a bird without a picture says `
+              + '"No fan art for this bird yet."',
+            `the credit "${CREDIT}" (small.credit) stands in the sentence that the bird has no fan art, under no picture`,
+          ])
+        // The same beside a picture.
+        expect(planted(REDSTART, section => section.querySelector('.submit-note').append(credit())).length).toBe(2)
+      })
+
+      it('other words in the heading, in the link or in the note: a credit in the place of one of them', () => {
+        const CREDIT = 'Fan Art Pack: illustrated by McKay Anderson (@geeksprout.gaming)'
+        expect(planted(LAUGHINGTHRUSH, section => { section.querySelector('.submit-note').textContent = CREDIT }))
+          .toEqual([`the note about sending a picture says "${CREDIT}" and not "${RULE.note}"`])
+        expect(planted(LAUGHINGTHRUSH, section => { section.querySelector('h2').textContent = 'Fan Art Pack' }))
+          .toEqual(['the part\'s heading says "Fan Art Pack" and not "Fan art"'])
+        expect(planted(LAUGHINGTHRUSH, section => { section.querySelector('.submit a').textContent = CREDIT }))
+          .toEqual([`the link that sends a picture says "${CREDIT}" and not "Submit your art"`])
+        expect(planted(LAUGHINGTHRUSH, section => { section.querySelector('.submit-note').textContent = ' ' }))
+          .toEqual(['the note about sending a picture has no words'])
       })
 
       it('a bird without a picture whose part does not say so', () => {

@@ -51,6 +51,9 @@ const short = text => text.length > 70 ? text.slice(0, 67) + '…' : text
 // to be. The part is its heading; then either the pictures, each with its credit under it, or the
 // sentence that the bird has none; then the link that sends a picture; then the note about sending
 // one. Any other line is a heading, a credit or a note that stands under no picture.
+// The heading, the sentence, the link's line and the note stand without a picture, so each is held
+// to its own words, letter for letter: a credit written as one of them, or in the place of one, is
+// another line and is named.
 // `has` says whether an address is a picture the site has.
 function partFaults(html, has = () => true) {
   const faults = []
@@ -60,7 +63,7 @@ function partFaults(html, has = () => true) {
     pictures: line => /^<ul class="card-summary-art">.*<\/ul>$/.test(line),
     none: line => line === '<p>No fan art for this bird yet.</p>',
     submit: line => /^<p><a href="https:\/\/github\.com\/navarog\/wingsearch\/issues\/new\?[^"]+" target="_blank" rel="noopener noreferrer">Submit your art<\/a> \(opens GitHub in a new tab\)<\/p>$/.test(line),
-    note: line => /^<p class="card-summary-note">[^<]+<\/p>$/.test(line),
+    note: line => line === '<p class="card-summary-note">You need a GitHub account. The picture must be your own work and not made with AI.</p>',
   }
   const rest = lines.slice(1)
   for (const line of rest) {
@@ -93,6 +96,7 @@ function partFaults(html, has = () => true) {
     if (pieces && !is.pictures(before ?? '')) faults.push('the pictures are not followed by the way to send a picture')
     if (!is.note(rest[submit + 1] ?? '')) faults.push('the way to send a picture is not followed by the note about it')
   }
+  if (rest.filter(is.note).length > 1) faults.push('the note about sending a picture stands more than once')
   return faults
 }
 
@@ -383,6 +387,23 @@ test('the rule finds a fault of each kind that is planted in a part', () => {
   assert.deepEqual(planted(nothing, lines => lines.splice(2, 0, '<p>Beak direction: Fan Art card right, regular card left.</p>')), [
     'the text "Beak direction: Fan Art card right, regular card left." stands under no picture',
     'the sentence that the bird has no fan art is not followed by the way to send a picture',
+  ])
+  // A credit written as the note is written, which stands without a picture: after the heading,
+  // under a picture's row, in the note's place and as a second note at the end.
+  const asNote = '<p class="card-summary-note">Illustrated by McKay Anderson (@geeksprout.gaming)</p>'
+  const underNoPicture = 'the text "Illustrated by McKay Anderson (@geeksprout.gaming)" stands under no picture'
+  assert.deepEqual(planted(nothing, lines => lines.splice(1, 0, asNote)), [underNoPicture])
+  assert.deepEqual(planted(drawn, lines => lines.splice(2, 0, asNote)), [underNoPicture, 'the pictures are not followed by the way to send a picture'])
+  assert.deepEqual(planted(nothing, lines => lines.splice(3, 1, asNote)), [underNoPicture, 'the way to send a picture is not followed by the note about it'])
+  assert.deepEqual(planted(nothing, lines => lines.push(asNote)), [underNoPicture])
+  assert.deepEqual(planted(drawn, lines => lines.push(asNote)), [underNoPicture])
+  // The note twice, and a credit in the heading or in the link's line.
+  assert.deepEqual(planted(nothing, lines => lines.push(lines[3])), ['the note about sending a picture stands more than once'])
+  assert.deepEqual(planted(nothing, lines => { lines[0] = '<h2>Fan art <small>Illustrated by McKay Anderson</small></h2>' }),
+    ['the part does not begin with its heading'])
+  assert.deepEqual(planted(nothing, lines => { lines[2] = lines[2].replace('<p>', '<p>Illustrated by McKay Anderson. ') }), [
+    `the text "${short('Illustrated by McKay Anderson. Submit your art (opens GitHub in a new tab)')}" stands under no picture`,
+    'the part does not have the way to send a picture once',
   ])
   // A bird without a picture whose part does not say so.
   assert.deepEqual(planted(nothing, lines => lines.splice(1, 1)), ['the part has no picture and does not say that the bird has no fan art'])

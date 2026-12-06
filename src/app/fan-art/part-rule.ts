@@ -8,12 +8,22 @@
 // The rule (the site's owner, 6 Dec 2026): no page shows, in this part, a credit, a heading or a
 // note with no picture under it, and a part without a picture says "No fan art for this bird yet.",
 // followed by the way to send one.
+//
+// Four things of the part stand without a picture: its heading, that sentence, the link and the
+// note under the link. Each is its own words and nothing else, so a credit that is written into one
+// of them is found as it is found beside them.
 
 export interface PartRule {
   /** The addresses of the pictures the site has. A picture of the part has to be one of them; not looked at when left out. */
   files?: string[]
+  /** The part's heading, in the page's language. Any words will do when left out. */
+  heading?: string
   /** The sentence of a bird without a picture, in the page's language. Any words will do when left out. */
   none?: string
+  /** What the link that sends a picture says, in the page's language. Any words will do when left out. */
+  link?: string
+  /** The note under that link, in the page's language. Any words will do when left out. */
+  note?: string
   /** What the address of the way to send a picture begins with. Any address will do when left out. */
   form?: string
 }
@@ -26,6 +36,10 @@ export interface PartRule {
  * sending one. Nothing else has a place in it. So a heading, a credit, a caption or a note that
  * stands under no picture is named here, whatever it is called, and so is a part without a picture
  * that does not say so, or says so and is not followed by the link.
+ *
+ * The heading, the sentence, the link and the note are held to their own words: to the ones the
+ * rule is given, and to holding no element that says anything else. They are the four places of
+ * the part where words stand without a picture, so a credit put inside one of them is named too.
  *
  * A picture's place that holds no picture is named as well. The app leaves a place so, with its
  * credit, when a picture's file does not arrive on a visit; a test that draws every bird meets no
@@ -44,6 +58,19 @@ export function partFaults(part: Element, rule: PartRule = {}): string[] {
     : el.tagName === 'FIGCAPTION' || /credit|caption/i.test(classOf(el)) ? 'credit' : 'text'
   // Words written straight into an element, beside its children.
   const loose = (el: Element) => Array.from(el.childNodes).filter(node => node.nodeType === 3 && said(node)).map(said)
+  // The part's own lines stand without a picture: the heading, the sentence, the link and the note.
+  // Each is its words and nothing else. An element in one of them that says something is a heading,
+  // a credit or a note under no picture, as it is beside them. `own` is what the line is made of.
+  const inside = (line: Element, what: string, own: Element[] = []) => {
+    const others = Array.from(line.querySelectorAll('*')).filter(el => !own.includes(el) && said(el))
+    // One that stands inside another is said with that one.
+    for (const el of others.filter(one => !others.some(other => other !== one && other.contains(one))))
+      faults.push(`the ${kind(el)} "${short(said(el))}" (${named(el)}) stands in ${what}, under no picture`)
+  }
+  // And its words are the ones the rule gives, where it gives them.
+  const says = (line: Element, what: string, expected: string | undefined) => {
+    if (expected !== undefined && said(line) !== expected) faults.push(`${what} says "${short(said(line))}" and not "${expected}"`)
+  }
 
   const section = part.matches('section.art') ? part : part.querySelector('section.art')
   if (!section) return ['the part is not drawn']
@@ -56,6 +83,10 @@ export function partFaults(part: Element, rule: PartRule = {}): string[] {
   const note = children.filter(el => is(el, 'P', 'submit-note'))
 
   if (!heading || !said(heading)) faults.push('the part does not begin with its heading')
+  else {
+    inside(heading, 'the part\'s heading')
+    says(heading, 'the part\'s heading', rule.heading)
+  }
 
   // Whatever else stands in the part stands under no picture: a small heading, a credit, a note.
   for (const el of children) {
@@ -102,6 +133,7 @@ export function partFaults(part: Element, rule: PartRule = {}): string[] {
     if (!said(sentence)) faults.push('the sentence that the bird has no fan art has no words')
     else if (rule.none !== undefined && said(sentence) !== rule.none)
       faults.push(`the part says "${short(said(sentence))}" where a bird without a picture says "${rule.none}"`)
+    if (said(sentence)) inside(sentence, 'the sentence that the bird has no fan art')
   }
 
   // Last, always, the way to send a picture and the note about it.
@@ -114,6 +146,20 @@ export function partFaults(part: Element, rule: PartRule = {}): string[] {
     const href = links[0]?.getAttribute('href') ?? ''
     if (links.length !== 1 || !said(links[0]) || !href || (rule.form !== undefined && !href.startsWith(rule.form)))
       faults.push('the way to send a picture is not one link to the form')
+    else {
+      // The line is the link and nothing beside it, and the link is its words.
+      const line = 'the line of the link that sends a picture'
+      for (const text of loose(way)) faults.push(`the text "${short(text)}" stands in ${line}, under no picture`)
+      inside(way, line, [links[0]])
+      says(links[0], 'the link that sends a picture', rule.link)
+    }
+  }
+  for (const line of note) {
+    if (!said(line)) faults.push('the note about sending a picture has no words')
+    else {
+      inside(line, 'the note about sending a picture')
+      says(line, 'the note about sending a picture', rule.note)
+    }
   }
   const before = pictures[0] ?? none[0]
   if (before && submit[0] && before.nextElementSibling !== submit[0]) {

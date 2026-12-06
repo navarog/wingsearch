@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { Page } from '@playwright/test'
 import { test, expect } from './fixtures'
-import { partFaults } from '../src/app/fan-art/part-rule'
+import { partFaults, PartRule } from '../src/app/fan-art/part-rule'
 
 // Every bird and every hummingbird card has a page, and each one is opened here, in English, at
 // both sizes: nothing may reach past its box sideways, no picture may be broken, no heading may be
@@ -40,6 +40,18 @@ const OTHER_BEAK = new Set(MASTER.filter(card => card['Fan Art Pack?'] && card['
 // The words the tests below read on a page, in English; a test in another language hands over that language's.
 const WORDS = ['No fan art for this bird yet.', 'Fan Art card', 'Regular card', 'Neither', 'The beak filter uses the regular card.']
 type Say = (text: string) => string
+// What the "Fan art" part of a card's page is held to (src/app/fan-art/part-rule.ts): the pictures
+// the build has of the bird, the form its link opens, and the words of its four lines that stand
+// without a picture, in the page's language. With the words, a credit that is written into the
+// heading, the link's line or the note is found as one beside them is.
+const partRule = (card: Card, say: Say = text => text): PartRule => ({
+  files: fanArtOf(card),
+  heading: say('Fan art'),
+  none: say('No fan art for this bird yet.'),
+  link: say('Submit your art'),
+  note: say('You need a GitHub account. The picture must be your own work and not made with AI.'),
+  form: 'https://github.com/navarog/wingsearch/issues/new?',
+})
 const BIRDS: Card[] = MASTER.map(named)
 const HUMMINGBIRDS: Card[] = data('hummingbirds.json').map(named)
 // The cards that have a historical plate: the keys of the file of credits.
@@ -57,7 +69,7 @@ const CHUNK = 101
  * asked about one question at a time.
  */
 const visit = (page: Page, card: Card, openFold: boolean, plate = false, say: Say = text => text) => page.evaluate(async (
-  { id, name, openFold, plate, box, fanArt, otherBeak, words }) => {
+  { id, name, openFold, plate, box, fanArt, fanArtRule, otherBeak, words }) => {
   // The picture of the page's plate is drawn larger than its frame, which cuts it: the frame is
   // held to its place like every other box, and the picture to its frame further down.
   const SKIPPED = 'app-bird-card, app-hummingbird-card, app-bonus-card, app-page-plate .frame img'
@@ -219,8 +231,7 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false, say: Sa
   // a bird the build has no picture of gets the sentence, and after it the way to send one.
   const rule = (window as unknown as { partFaults: (part: Element, rule: object) => string[] }).partFaults
   for (const part of paper.querySelectorAll(':scope > app-fan-art')) {
-    for (const fault of rule(part, { files: fanArt, none: words['No fan art for this bird yet.'], form: 'https://github.com/navarog/wingsearch/issues/new?' }))
-      found.push(`in the fan art, ${fault}`)
+    for (const fault of rule(part, fanArtRule)) found.push(`in the fan art, ${fault}`)
     const shown = [...part.querySelectorAll<HTMLImageElement>('.piece img')].filter(picture => picture.naturalWidth > 0)
       .map(picture => picture.getAttribute('src'))
     if (shown.join() !== fanArt.join()) found.push(`the fan art shows ${shown.join(', ') || 'no picture'}, and the build has ${fanArt.join(', ') || 'none'} of the bird`)
@@ -305,7 +316,8 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false, say: Sa
   }
   return found.map(problem => `${name} (${id}): ${problem}`)
 }, {
-  ...card, openFold, plate, box: plate ? BOXES[card.id] : null, fanArt: fanArtOf(card), otherBeak: OTHER_BEAK.has(card.id),
+  ...card, openFold, plate, box: plate ? BOXES[card.id] : null, fanArt: fanArtOf(card), fanArtRule: partRule(card, say),
+  otherBeak: OTHER_BEAK.has(card.id),
   words: Object.fromEntries(WORDS.map(text => [text, say(text)])),
 })
 
@@ -338,6 +350,53 @@ test.describe('every card\'s page, in English', () => {
     expect(OTHER_BEAK.size).toBeGreaterThan(0)
     test.info().annotations.push({ type: 'measured', description: `${withArt} of ${BIRDS.length + HUMMINGBIRDS.length} cards have a picture `
       + `for the "Fan art" part in this build, and ${OTHER_BEAK.size} birds a Fan Art Pack card with another beak` })
+  })
+
+  // The control of the part's rule, on a page as a browser draws it: the rule every page above is
+  // read with, with the same words, has to name a credit that stands under no picture wherever it
+  // is put. Each fault is planted in a copy of the part of a page that is right.
+  test('the rule of the "Fan art" part finds a credit that is put beside the part\'s lines, and one that is put into them', async ({ page, isMobile }) => {
+    const bird = BIRDS.find(card => card.name === 'White-Crested Laughingthrush')
+    const drawn = BIRDS.find(card => card.name === 'American Redstart')
+    await start(page, bird)
+    const CREDIT = 'Illustrated by McKay Anderson (@geeksprout.gaming)'
+    for (const card of [bird, drawn]) {
+      expect(await visit(page, card, isMobile), `${card.name}, as the page is`).toEqual([])
+      const found = await page.evaluate(({ rule, credit }) => {
+        const faults = (window as unknown as { partFaults: (part: Element, rule: object) => string[] }).partFaults
+        const part = document.querySelector('.card-page .sheet > app-fan-art')
+        const planted = (plant: (section: Element) => void) => {
+          const copy = part.cloneNode(true) as Element
+          plant(copy.querySelector('section'))
+          return faults(copy, rule)
+        }
+        const small = () => Object.assign(document.createElement('small'), { className: 'credit', textContent: credit })
+        const heading = () => Object.assign(document.createElement('h3'), { textContent: 'Fan Art Pack' })
+        return {
+          asItIs: planted(() => undefined),
+          besideTheHeading: planted(section => section.querySelector('h2').after(heading(), small())),
+          inTheHeading: planted(section => section.querySelector('h2').append(small())),
+          inTheLinksLine: planted(section => section.querySelector('.submit').prepend(heading(), small())),
+          inTheLink: planted(section => section.querySelector('.submit a').append(small())),
+          inTheNote: planted(section => section.querySelector('.submit-note').append(small())),
+          asTheNote: planted(section => { section.querySelector('.submit-note').textContent = `Fan Art Pack: ${credit}` }),
+        }
+      }, { rule: partRule(card), credit: CREDIT })
+
+      expect(found.asItIs, card.name).toEqual([])
+      const said = (faults: string[]) => faults.join('; ')
+      expect(said(found.besideTheHeading), card.name).toContain(`the credit "${CREDIT}" (small.credit) stands under no picture`)
+      expect(said(found.inTheHeading), card.name).toContain(`the credit "${CREDIT}" (small.credit) stands in the part's heading, under no picture`)
+      expect(said(found.inTheLinksLine), card.name)
+        .toContain(`the credit "${CREDIT}" (small.credit) stands in the line of the link that sends a picture, under no picture`)
+      expect(said(found.inTheLinksLine), card.name)
+        .toContain('the heading "Fan Art Pack" (h3) stands in the line of the link that sends a picture, under no picture')
+      expect(said(found.inTheLink), card.name)
+        .toContain(`the credit "${CREDIT}" (small.credit) stands in the line of the link that sends a picture, under no picture`)
+      expect(said(found.inTheNote), card.name).toContain(`the credit "${CREDIT}" (small.credit) stands in the note about sending a picture, under no picture`)
+      expect(found.asTheNote, card.name).toEqual([`the note about sending a picture says "Fan Art Pack: ${CREDIT}" and not `
+        + '"You need a GitHub account. The picture must be your own work and not made with AI."'])
+    }
   })
 
   for (const [which, cards] of chunks) {
