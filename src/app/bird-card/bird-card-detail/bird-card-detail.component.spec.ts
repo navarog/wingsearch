@@ -1031,12 +1031,12 @@ describe('BirdCardDetailComponent', () => {
       const woodpecker = byName('Acorn Woodpecker')
       const el = open(woodpecker)
       // Until then the page is the page of the card alone.
-      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'fan-art'])
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art'])
 
       http.expectOne(FILE).flush(SIDE)
       fixture.detectChanges()
 
-      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'fan-art', 'app-bird-side'])
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-bird-side'])
       const side = fixture.debugElement.query(node => node.name === 'app-bird-side')
       expect(side.properties['side']).toEqual(SIDE)
       // The bird's own bar on the ruler is named as the card names the bird.
@@ -1049,7 +1049,7 @@ describe('BirdCardDetailComponent', () => {
       fixture.detectChanges()
 
       expect(el.querySelector('app-bird-side')).toBeNull()
-      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'fan-art'])
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art'])
     })
 
     it('follows the page to the next bird', () => {
