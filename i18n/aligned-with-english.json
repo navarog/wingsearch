@@ -1,0 +1,34 @@
+{
+  "about": [
+    "Lines of the translation workbooks whose numbers a script set to the numbers of the English card.",
+    "No printed card of the language was read for a line that is listed here: it says what the English card says, in the words the language's own cards use for such a line.",
+    "scripts/transform/align-with-english.py writes exactly these lines into the workbooks, and test/aligned-with-english.test.mjs holds the list to the workbooks, the language files and the English cards.",
+    "A line leaves this list on the day a printed card of its language is read: i18n/README.md says how."
+  ],
+  "lines": [
+    {
+      "language": "de",
+      "card": 1023,
+      "name": "Photographer",
+      "field": "VP",
+      "was": "4 - 5 Vögel: 4[point]; 6+ Vögel: 7[point]",
+      "line": "4 - 5 Vögel: 3[point]; 6+ Vögel: 6[point]",
+      "english": "4 to 5 birds: 3[point]; 6+ birds: 6[point]",
+      "wording": [1018, 1022],
+      "basis": "aligned with English, no printed card read",
+      "date": "2026-12-06"
+    },
+    {
+      "language": "lt",
+      "card": 1023,
+      "name": "Photographer",
+      "field": "VP",
+      "was": "4–5 paukščiai: 4[point]; 6+ paukščiai: 7[point]",
+      "line": "4–5 paukščiai: 3[point]; 6+ paukščiai: 6[point]",
+      "english": "4 to 5 birds: 3[point]; 6+ birds: 6[point]",
+      "wording": [1018, 1022],
+      "basis": "aligned with English, no printed card read",
+      "date": "2026-12-06"
+    }
+  ]
+}
