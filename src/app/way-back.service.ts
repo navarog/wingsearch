@@ -12,10 +12,14 @@ import { ownHistory } from './browser-history'
 export const NOWHERE_AFTER = 1000
 
 /**
- * Whether a press or a key is a wish of its own to leave a card. The second press of a double press
- * and the repeats of a key that is held down are the wish the first one was, and by the time they
- * come the first may have led to the card before, which has its cross in the same place: counted,
- * they went one step further than was asked.
+ * Whether a press or a key is a wish of its own to leave a card. The second and later presses of a
+ * multiple press and the repeats of an Escape that is held down are the wish the first one was, and
+ * by the time they come the first may have led to the card before, which has its cross in the same
+ * place: counted, they went one step further than was asked.
+ *
+ * Enter and Space on a cross come here as clicks, which do not say what key they came from. Space
+ * makes one click, when it is let go; a browser makes one at every repeat of Enter, and the bar of
+ * a card's page cancels those (`CardPageBarComponent.onEnter`).
  */
 export const ownWish = (by?: Event) => !(by instanceof MouseEvent && by.detail > 1 || by instanceof KeyboardEvent && by.repeat)
 

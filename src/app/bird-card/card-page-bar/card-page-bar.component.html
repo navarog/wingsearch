@@ -5,6 +5,7 @@
 <!-- The cross is a character of the device's own font, not an icon of the icon font: it is drawn
      with the bar, whatever file is late, and a late icon font spelt the icon's name out in letters.
      The button does not close the page itself: it tells the page, which leaves the card. -->
-<button mat-icon-button type="button" class="close" [attr.aria-label]="words('Close')" (click)="left.emit($event)">
+<button mat-icon-button type="button" class="close" [attr.aria-label]="words('Close')"
+        (keydown.enter)="onEnter($event)" (click)="left.emit($event)">
   <span class="cross" aria-hidden="true">×</span>
 </button>

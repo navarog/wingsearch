@@ -672,6 +672,52 @@ test('an Escape that is held is one step', async ({ page }) => {
   await theList(page)
 })
 
+// A browser clicks the button that has the keyboard at every repeat of Enter, and such a click says
+// nothing of the key it came from. An Enter that pressed the cross presses nothing else while it is
+// held: not the cross of the card before, which has the keyboard after the step.
+test('Enter that is held on the cross is one step', async ({ page }) => {
+  await twoCardsDeep(page)
+  await close(page).focus()
+  await page.keyboard.down('Enter')
+  await shown(page, KINGFISHER)
+  await expect(close(page), 'the cross of the first card').toBeFocused()
+  await page.keyboard.down('Enter')
+  await page.keyboard.down('Enter')
+  await page.keyboard.up('Enter')
+  await stays(page)
+  await page.keyboard.press('Enter')
+  await theList(page)
+})
+
+// And not the button the card was opened with. Over the puzzle that is a real button, the one of
+// the guess's row, and it has the keyboard again when the card is left: the repeats of the Enter
+// that left the card opened the card again.
+test('Enter that is held on the cross of a card over the puzzle does not open the card again from the row it gives the keyboard back to',
+  async ({ page }) => {
+    await openDaily(page)
+    const [bird] = wrongGuesses(1)
+    await guess(page, bird)
+    await atRest(page)
+    await rowButton(page, bird).click()
+    await shownOverPuzzle(page, bird)
+    const at = await entryAt(page)
+
+    await close(page).focus()
+    await page.keyboard.down('Enter')
+    await expect(overPuzzle(page)).toHaveCount(0)
+    await expect(rowButton(page, bird)).toBeFocused()
+    // The key is still down, and repeats on the row's button.
+    await page.keyboard.down('Enter')
+    await page.keyboard.down('Enter')
+    await page.keyboard.up('Enter')
+    await page.waitForTimeout(400)
+    await expect(overPuzzle(page)).toHaveCount(0)
+    expect(await entryAt(page), 'the entry the browser is on').toBe(at - 1)
+    // Let go and pressed again, the key opens the card as it always did.
+    await page.keyboard.press('Enter')
+    await shownOverPuzzle(page, bird)
+  })
+
 // Space clicks a button once, when the key is let go, however long it was down.
 test('Space that is held on the cross is one step', async ({ page }) => {
   await twoCardsDeep(page)

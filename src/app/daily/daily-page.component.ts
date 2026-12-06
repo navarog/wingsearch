@@ -367,8 +367,8 @@ export class DailyPageComponent {
    * the three and Back end at the same place in the same way, with the puzzle where the browser
    * and the page put it, and no entry is added.
    *
-   * A press or a key that is no wish of its own (the second press of a double press, a key that is
-   * held) is not counted, and neither is a wish made again before the step is made: a second step
+   * A press or a key that is no wish of its own (the second press of a double press, an Escape that
+   * is held) is not counted, and neither is a wish made again before the step is made: a second step
    * would leave the puzzle. A tab whose history begins at the card's entry has nothing to step back
    * to, and a step that is not heard of within `NOWHERE_AFTER` had nothing either (a browser keeps
    * a limited number of entries, and a visitor can clear them): the card then closes where it

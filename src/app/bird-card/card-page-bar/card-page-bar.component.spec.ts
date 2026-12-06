@@ -73,6 +73,63 @@ describe('CardPageBarComponent', () => {
     expect(left).toEqual([left[0], second])
   })
 
+  // A browser makes a click of every keydown of Enter that is not cancelled, on whatever button or
+  // link has the keyboard, the repeats of a held key among them, and the click does not say which
+  // it came from. Whether a key was cancelled is what the browser goes by.
+  describe('Enter that is held', () => {
+    const key = (on: EventTarget, name: string, repeat = false) => {
+      const event = new KeyboardEvent('keydown', { key: name, repeat, bubbles: true, cancelable: true })
+      on.dispatchEvent(event)
+      return event.defaultPrevented
+    }
+    const letGo = (name: string) => document.body.dispatchEvent(new KeyboardEvent('keyup', { key: name, bubbles: true }))
+    // What the keyboard is on when the repeats come and the card is gone: the button it was opened with.
+    let opener: HTMLButtonElement
+
+    beforeEach(() => {
+      opener = document.createElement('button')
+      document.body.appendChild(opener)
+    })
+    afterEach(() => {
+      letGo('Enter')
+      opener.remove()
+    })
+
+    it('lets the first Enter press the cross and no repeat of it', () => {
+      const el = bar()
+
+      expect(key(cross(el), 'Enter')).toBe(false)
+      expect(key(cross(el), 'Enter', true)).toBe(true)
+      expect(key(cross(el), 'Enter', true)).toBe(true)
+    })
+
+    it('lets no repeat of an Enter that pressed the cross press what has the keyboard next, until a key is let go', () => {
+      const el = bar()
+
+      key(cross(el), 'Enter')
+      // The card is left, and its bar with it.
+      fixture.destroy()
+      expect(key(opener, 'Enter', true)).toBe(true)
+      expect(key(opener, 'Enter', true)).toBe(true)
+      letGo('Enter')
+      expect(key(opener, 'Enter', true)).toBe(false)
+      expect(key(opener, 'Enter')).toBe(false)
+    })
+
+    it('leaves alone an Enter that was pressed elsewhere, and Space and Escape on the cross', () => {
+      const el = bar()
+
+      expect(key(opener, 'Enter')).toBe(false)
+      expect(key(opener, 'Enter', true)).toBe(false)
+      letGo('Enter')
+      expect(key(cross(el), ' ')).toBe(false)
+      expect(key(cross(el), ' ', true)).toBe(false)
+      expect(key(opener, ' ', true)).toBe(false)
+      expect(key(cross(el), 'Escape', true)).toBe(false)
+      expect(left).toEqual([])
+    })
+  })
+
   it('shows the card\'s name only when it is told to, and keeps it from a screen reader, which has the page\'s heading', () => {
     const hidden = bar(false).querySelector('.bar-name')
     expect(hidden.classList.contains('shown')).toBe(false)
