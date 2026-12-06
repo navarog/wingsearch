@@ -17,7 +17,8 @@ import { TranslatePipe } from '../translate.pipe'
  * the template because it holds an apostrophe.
  */
 export const ABOUT_THE_PICTURES = 'The bird pictures are plates from old bird books, all in the public domain. ' +
-  'Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; ' +
+  'Each was cut to the card from a scan. ' +
+  'On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; ' +
   'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code ' +
   'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.'
 
