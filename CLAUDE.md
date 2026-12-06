@@ -55,9 +55,11 @@ which a compiler-flag default silently broke during the Angular 22 upgrade (see 
 `src/app/translate.pipe.spec.ts` holds the pipe that says a text in the visitor's language (see "Internationalization"):
 that the rows of a language file are read once,
 however many pipes there are and whether they were made before the file arrived or after it,
+and not again when something else in the store changes,
 that the table of a long language file is ready in well under a second,
 that a key the file writes with another kind of space is found by the text with a plain one,
 that a text without a translation comes back in English,
+also one that the language before had a translation for,
 and that what reads its words through a method is drawn again when the language file arrives after it is on screen.
 `src/app/store/fan-art.spec.ts`,
 `bird-card-detail.component.spec.ts` and `search.component.spec.ts` cover the Fan Art Pack filter and what a bird's page tells of the pack's card;
@@ -3134,7 +3136,7 @@ The things worth knowing before touching it:
   The row of the two links is the one thing under the panel that is not in there:
   it follows the form,
   pulled up into the room only while the form's row of chips shows nothing (see "Reading a search as a sentence").
-- `TranslatePipe` keeps its lookup in a signal.
+- The lookup that `TranslatePipe` reads is kept in a signal.
   The banner is usually on screen before the language file arrives and calls `transform()` from a method, so a plain field left it in English.
 
 ### The count without cookies
