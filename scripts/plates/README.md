@@ -24,7 +24,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 486 plates: 450 birds and 36 hummingbirds; 408 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 24 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 262 credits name who the scan comes from.
+The pack holds 487 plates: 451 birds and 36 hummingbirds; 408 are files of Wikimedia Commons and 79 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 24 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 263 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -53,11 +53,13 @@ book reader, and for some volumes the text of the scan, where a record quotes a 
 account of a plate. The address of a leaf's picture asks for a width of 960 pixels (`_w960`), and
 the reader answers with the next size it has, not with that width: the files are between 1,011
 and 1,887 pixels wide, and none is 960. Whoever cuts a plate again cuts it from the file the table
-pins by its hash, whatever its width. They were fetched on 4 and 5 December 2026, one request at a time and at
+pins by its hash, whatever its width. They were fetched from 4 to 6 December 2026, one request at a time and at
 least three seconds apart, by a program that tells the Archive this repository and the AI model
 that is asking. The table lists the files the records rest on, each with the time of the request
 that the copy the record quotes came from. The records of three of the books had been asked for
-once before and were asked for again; every other file was fetched once. Finding the books took
+once before and were asked for again, and the picture of one leaf, the Orange-Breasted Bunting's,
+had been asked for the day before under another address of the same page, which the table does
+not have; every other file was fetched once. Finding the books took
 other requests, which are not in the table.
 
 ## What a plate needs
@@ -187,7 +189,7 @@ The record of such a plate is the same record, read from other files:
   beside a quoted "del." line would pass.
 - **The name the plate prints is what ties the plate to the card, and an old book prints old
   names.** Where the printed words hold the card's English name or its scientific name, that is
-  the tie. Where they hold neither (46 of the plates from books that have a record: an older
+  the tie. Where they hold neither (47 of the plates from books that have a record: an older
   genus, an older English or a French name, a species word of another gender, or a name that is no
   longer the bird's at all), the plate has a line under `species` in `decisions.json` that says
   which name ties it to the bird and where that name stands. For 27 of them the name is not on the
@@ -246,16 +248,20 @@ The ground says what must be true. The record says where that was read.
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 18 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `us-before-1929` | the plate was published in the United States before 1929 | 27 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 18 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
-| `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 7 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page), and the same year in `evidence.latest` |
+| `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 8 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, and the same year in `evidence.latest` |
 
 **`printed-by-1849` is arithmetic, and it is there for plates whose artist's year of death was
 read nowhere.** Someone whose plate was in print in 1849 was by then no younger than 16, and nobody
 is known to have lived past 122: 1849 − 16 + 122 = 1955. So the artist died in 1955 at the latest,
 more than 70 years ago, whoever the artist was. The import has the three numbers (`PRINTED_BY`,
 `PAINTER_DEAD_BY`), and the credit prints the two years. The ground asks for one year that was
-read, not "c. 1840" and not a span: the seven plates are from Temminck's *Nouveau recueil* (1838),
-Des Murs' *Iconographie ornithologique* (1849) and Spix's *Avium species novae* (its second volume,
-1825, and the first in the edition of 1838). For the two plates of Spix a year of death was read
+read, not "c. 1840" and not a span: the eight plates are from Temminck's *Nouveau recueil* (1838),
+Des Murs' *Iconographie ornithologique* (1849), Spix's *Avium species novae* (its second volume,
+1825, and the first in the edition of 1838) and the *Magasin de Zoologie* (1841). The volume of
+the *Magasin* binds the journal's numbers of several years, so that neither its record, which
+gives "1839 - 1844", nor its title page has the plate's year: the year is quoted from the plate's
+own line, "Mag. de Zoologie. 1841.", and from the foot of the first page of the plate's text,
+which the text of the scan has as "1841. 3", with the record's span beside them. For the two plates of Spix a year of death was read
 and is not counted: the title pages say that the plates were engraved by "M. Schmid" of Munich
 ("Mich. Schmid" in the first volume), and the record of each volume at the Archive names an
 illustrator with his dates, "Schmidt, Matthias, 1749-1823, ill". Whether the two are one man is a
@@ -287,7 +293,7 @@ and the credit then says each in a sentence of its own, under the plate and in t
 
 | in the record | the credit adds | plates |
 |---|---|---|
-| `pageSays.rights`: `"none"` | "The source states no rights in its record of the book." The plate stands on the years that were read, and on nothing the source says | 0: no record of the pack says nothing about rights at all; the tests show it on a made-up plate |
+| `pageSays.rights`: `"none"` | "The source states no rights in its record of the book." The plate stands on the years that were read, and on nothing the source says | 1: the Orange-Breasted Bunting's (card 656), from the *Magasin de Zoologie*, whose record at the Archive has no field that speaks of rights. Its ground rests on a year that was read on the plate itself, which is where the site owner allows such a plate. The tests show the sentence on a made-up plate as well |
 | `pageSays.rights`: `"notice"`, with `pageSays.copyrightNotice`: `{"field": …, "words": …, "year": …}` | "The source notes a copyright of 1855 in its record of the book and says nothing else about rights." The plate stands on the years that were read. Cassin's *Illustrations* (Philadelphia, 1862): its record at the Archive has no field about rights, and one line of its description is "Copyright 1855 by John Cassin" | 6 |
 | `evidence.painter`: `{"who": …, "died": …}` beside a ground that rests on a year | "Louis Agassiz Fuertes died in 1927." The ground holds as it is written (published in the United States before 1929), and the credit does not leave out that the painter died less than 100 years ago. `read.died` quotes the words that give the year | 0: the one record that has it is held back |
 
@@ -550,13 +556,14 @@ its own, "Painted scenes" below, and is not counted in this table):
 | Gould, *The Birds of Australia*, *The Birds of Great Britain*, *Birds of Asia*, *A Century of Birds from the Himalaya Mountains* | as they are |
 | Cassin, *Illustrations of the Birds of California, Texas, Oregon, British and Russian America* (1862) | the plates are printed on a tint block, whose edge the cutter takes for a drawn line. Five were cut from a box set just inside the block (`box`, in pixels of the page); the sixth is bound sideways, was turned, and needed no box |
 | Temminck, *Nouveau recueil de planches coloriées d'oiseaux*; Des Murs, *Iconographie ornithologique*; Spix, *Avium species novae* | as they are |
+| *Magasin de Zoologie*, second series (one plate, the Orange-Breasted Bunting's, card 656) | with a larger `minArea` (0.02): the cutter's own number kept two strips of the page's edge |
 | Fisher, *The Hawks and Owls of the United States*; Sharpe, *Monograph of the Paradiseidae*; Buller, *A History of the Birds of New Zealand* (one plate each, all three held back) | as they are |
 | *The Book of Birds* (one plate, held back) | the page has four pictures: a box around the one of the card's bird |
 
 `threshold`, `minArea` and `holeArea` are the cutter's own three numbers. No plate of the first
 import needed another value than the cutter's own, and of the plates from books that were cut
-plainly two did: the Dickcissel's and the European Goldfinch's, each a smaller `holeArea` (the
-table above). The plates whose painted scene was left out have settings of their own ("Painted
+plainly three did: the Dickcissel's and the European Goldfinch's, each a smaller `holeArea`, and
+the Orange-Breasted Bunting's, a larger `minArea` (the table above). The plates whose painted scene was left out have settings of their own ("Painted
 scenes", below).
 
 A file of Wikimedia Commons that was found by the bird's name is a scan as someone uploaded it:
@@ -665,6 +672,18 @@ found nothing of the bird left out. A speck under a hind claw, a little darker t
 paper, is kept (a search of the picture for patches of the page's own colour of 40 pixels and
 more finds none). The name pencilled under the caption, the scale line and the plate number
 are not in the cut.
+
+The Orange-Breasted Bunting's plate (card 656), a leaf of the second series of the *Magasin de
+Zoologie* (Oiseaux, pl. 22, lettered "Mag. de Zoologie. 1841.", "Passerina (Spiza)
+Leclancherii. Lafresnaye." and "Prêtre del."), was cut on 6 December 2026 with `minArea` 0.02
+and looked at beside its scan in the same way; both looks take it, and a third look at the scan
+with every pixel the cut leaves out painted over found the bird whole. The pale perch is ragged
+at both ends, where its wood went with the paper, and a speck of a few pixels is kept beside
+the throat. "gr. nat." beside the foot and the caption are not in the cut. The credit names
+"Prêtre", as the plate is lettered: nothing that was fetched says that the Prêtre of this
+journal is the Jean Gabriel Prêtre of Temminck's plates, so the name stays as it is lettered.
+It is the first plate of the pack whose source states no rights ("What a ground can have beside
+it", above).
 
 The plates found by the bird's name were looked at in the same way, each twice, and their
 pictures were then searched for paper kept as picture ("The plates found by the bird's name",

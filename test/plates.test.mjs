@@ -979,9 +979,10 @@ const PRINTED = some(plate => plate.ground === 'artist' && plate.evidence.names 
 const BY_1849 = some(plate => plate.ground === 'printed-by-1849')
 const US_BOOK = some(plate => plate.ground === 'us-before-1929' && fromABook(plate) && plate.pageSays.licence !== undefined)
 const NOTICE = some(plate => plate.pageSays.rights === 'notice')
-// No plate of the pack rests on a record that says nothing about rights at all. The rule for one is shown on the
-// plate with a notice, made into one. (That its record does hold words about rights is what check-fetched.py
-// finds, in the fetched file; the import reads no fetched file.)
+// One plate of the pack rests on a record that says nothing about rights at all (the Orange-Breasted Bunting's, on
+// the ground that it was in print by 1849). The rule for such a record is shown on a plate that was published in the
+// United States, the plate with a notice, made into one. (That its record does hold words about rights is what
+// check-fetched.py finds, in the fetched file; the import reads no fetched file.)
 const noRightsAtAll = plate => {
     plate.pageSays.rights = 'none'
     delete plate.pageSays.copyrightNotice
@@ -1831,9 +1832,10 @@ test('a record that says the source states no rights is refused when the fetched
 })
 
 // The pack's real plates with a fact beside their ground, held to the kind of record that may have one. The six
-// plates of Cassin's Illustrations are the ones: the record of the book has no field about rights, and one line of
+// plates of Cassin's Illustrations are of one kind: the record of the book has no field about rights, and one line of
 // its description is "Copyright 1855 by John Cassin". The credit says that, with the year, and not that the source
-// states no rights, which is what it said until a reader of the fetched record found the line.
+// states no rights, which is what it said until a reader of the fetched record found the line. The plate of the
+// Magasin de Zoologie is of the other: the record of its volume says nothing about rights at all, and the credit says so.
 test('a credit says what the record of the book holds about rights exactly where that record gives no statement of them', () => {
     const unstated = Object.keys(plates).filter(id => plates[id].pageSays.rights !== undefined)
     assert.ok(unstated.length > 0, 'no plate of the pack rests on a record that gives no statement of rights')
@@ -2428,6 +2430,10 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
     const fetchedLater = commonsFiles.filter(row => !row.log_time_utc.startsWith('2026-12-04T'))
+    // The days of December 2026 on which the files of the Internet Archive were fetched, in their order.
+    const archiveFiles = table.filter(row => /^https:\/\/(?:[a-z0-9]+\.)*archive\.org\//.test(row.address))
+    assert.deepEqual(archiveFiles.filter(row => !row.log_time_utc.startsWith('2026-12-')).map(row => row.address), [], 'a file of the Internet Archive of another month')
+    const archiveDays = [...new Set(archiveFiles.map(row => Number(row.log_time_utc.slice(8, 10))))].sort((a, b) => a - b)
     const sentences = [
         ['where the plates come from', /(\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive \(/,
             [from(COMMONS), from(ARCHIVE)]],
@@ -2489,12 +2495,15 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             /"Gallica Digital Library" on (\w+) plates and "Bibliothèque nationale de France" on a third\./, [scannedBy('Gallica Digital Library')]],
         ['how many plates say that the source notes a copyright', /the (\w+) plates of Cassin's \*Illustrations\*, whose record at the Internet Archive/,
             [credits.filter(credit => credit.rights === 'notice' && credit.work.startsWith('Illustrations of the Birds')).length]],
-        ['how many plates say that the source states no rights, or when their painter died',
-            /(\w+) plates? of the pack ha(?:s|ve) the first or the third today:/,
-            [credits.filter(credit => credit.rights === 'none' || credit.ground !== 'artist' && credit.last && credit.died).length]],
+        ['how many plates say that the source states no rights', /(\w+) plates? of the pack ha(?:s|ve) the first:/,
+            [credits.filter(credit => credit.rights === 'none').length]],
+        ['how many plates say when their painter died', /(\w+) plates? of the pack ha(?:s|ve) the third today:/,
+            [credits.filter(credit => credit.ground !== 'artist' && credit.last && credit.died).length]],
         ['how many records name a painter who died less than 100 years ago',
-            /no record of the pack says nothing about rights at all, the (\w+) records? with such a painter (?:is|are) held back,/,
+            /the (\w+) records? with such a painter (?:is|are) held back,/,
             [Object.values(everything).filter(plate => plate.evidence?.painter).length]],
+        ['on which days the files of the books were fetched', /the leaves and records of the books at the Internet Archive from (\d+) to (\d+) December,/,
+            [archiveDays[0], archiveDays.at(-1)]],
         ['how many plates have the fifth ground', /not "c\."; (\w+) plates have it\./, [credits.filter(credit => credit.ground === 'printed-by-1849').length]],
         ['how many of those are from Spix\'s book', /\(For the (\w+) from Spix's \*Avium species novae\*/,
             [credits.filter(credit => credit.ground === 'printed-by-1849' && credit.work === 'Avium species novae').length]],
@@ -2516,7 +2525,17 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.deepEqual(fetchedLater.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
         ['2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition'],
         'CLAUDE.md names the files of Wikimedia Commons that were not fetched on 4 December: these are the ones the table has')
-    assert.deepEqual(Object.keys(plates).filter(id => plates[id].pageSays?.rights === 'none' || plates[id].evidence?.painter), [])
+    // "One plate of the pack has the first", and which: the notes name each plate whose source states no rights by its
+    // card. The site owner allows such a plate where its ground rests on a year that was read on the plate itself, so
+    // each of them quotes that year from its plate. No plate of the pack names a painter who died less than 100 years ago.
+    const noRights = Object.keys(plates).filter(id => plates[id].pageSays?.rights === 'none')
+    for (const id of noRights) {
+        assert.ok(notes.includes(`the ${plates[id].bird}'s (card ${id})`), `CLAUDE.md does not name card ${id}, whose source states no rights`)
+        assert.ok(['us-before-1929', 'printed-by-1849'].includes(plates[id].ground), `${id}: the source states no rights, and the ground does not rest on a year`)
+        assert.ok(plates[id].read.date.some(entry => entry.on === 'plate' && entry.words.includes(String(plates[id].evidence.latest))),
+            `${id}: the source states no rights, and the record does not quote the year of its ground from the plate itself`)
+    }
+    assert.deepEqual(Object.keys(plates).filter(id => plates[id].evidence?.painter), [])
     // "The 35 plates that came in this way": they are every plate of the pack whose credit names a licence.
     assert.equal(fromFlickr.length, licensed.length)
     // "The plates from Wikimedia Commons that have a record": the survey's, those found later and the one wider scan are all of them.

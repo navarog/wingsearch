@@ -485,8 +485,8 @@ with no cookie written and the question still there at the end;
 a made-up plate from a book at the Internet Archive,
 whose credit names the library that scanned it and that source,
 and a second one whose credit says when its painter died and that the source states no rights;
-three plates from books as the build ships them,
-one for each way such a credit says why its plate is in the public domain,
+four plates from books as the build ships them,
+one for each way such a credit says why its plate is in the public domain and one whose source states no rights,
 on the page and in the bird's row of the list,
 in two languages;
 a plate whose painted scene was left out,
@@ -4080,11 +4080,11 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
-486 public-domain plates from old bird books (450 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+487 public-domain plates from old bird books (451 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 14.8 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 486 of the 747 bird and hummingbird cards (65.1%).
-408 are files of Wikimedia Commons and 78 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+a plate for 487 of the 747 bird and hummingbird cards (65.2%).
+408 are files of Wikimedia Commons and 79 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 24 plates have a record and are held back ("A plate can be held back" below).
 Chosen,
@@ -4134,7 +4134,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `assets/data/plates.json` (157 kB, 14 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (40 of the 486 show no work,
+  artist · work · year (40 of the 487 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
@@ -4164,7 +4164,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 262 of the 486),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 263 of the 487),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -4215,10 +4215,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     (`last` and `died` beside a ground that rests on a year:
     the plate is in the public domain because it was published in the United States before 1929,
     and the credit does not leave out that its painter died less than 100 years ago).
-    No plate of the pack has the first or the third today:
-    no record of the pack says nothing about rights at all,
-    the one record with such a painter is held back,
-    and the made-up plate of the tests shows both.
+    One plate of the pack has the first: the Orange-Breasted Bunting's (card 656), from the *Magasin de Zoologie*, whose record at the Internet Archive has no field that speaks of rights.
+    The site owner allows such a plate where its ground rests on a year that was read on the plate itself, and this one prints its year, 1841.
+    No plate of the pack has the third today: the one record with such a painter is held back, and the made-up plate of the tests shows both sentences.
     **The six plates said "The source states no rights" until the line in the description was read**: the check read the names of the record's fields and not their words.
     The sentences have `{year}`, and `{artist}` and `{year}`, where the year and the name go, and a translation that has lost a place is not used.
     The year of a plate is not said again in the ground: it is in the first line of the credit.
@@ -4356,7 +4355,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is what ties the plate to the card.
   `check-fetched.py` finds the first two in the fetched files; the third was read on the fetched picture when the record was written, and no script reads it, which the script says with a count.
   **An old book prints old names.**
-  Where the words a plate prints hold neither the card's English name nor its scientific name (46 of the plates from books that have a record),
+  Where the words a plate prints hold neither the card's English name nor its scientific name (47 of the plates from books that have a record),
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
   for 27 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume, and a second book for eight cards).
   The eight are cards 305 and 466 and the six whose plate the British Museum's *Catalogue of the Birds* enters by book, volume and plate number (55, 70, 98, 119, 316 and 673).
@@ -4388,7 +4387,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   someone in print by 1849 was 16 or older then and nobody is known to have lived past 122,
   so the artist died by 1955,
   more than 70 years ago (the numbers are `PRINTED_BY` and `PAINTER_DEAD_BY` in the import, and the credit prints the two years).
-  It asks for one year that was read, not a span and not "c."; seven plates have it.
+  It asks for one year that was read, not a span and not "c."; eight plates have it.
+  The year is quoted from the volume, or from the plate's own line where a volume binds the numbers of several years (the *Magasin de Zoologie*'s, card 656).
   (For the two from Spix's *Avium species novae* the record of the volume names an illustrator with his dates,
   "Schmidt, Matthias, 1749-1823",
   and the title page an engraver "M. Schmid";
@@ -4409,6 +4409,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   for eight of the files found by the bird's name,
   one of the cutter's own numbers (`threshold` where a pale part of the bird went with the paper, `holeArea` where paper was kept between a bird's legs or a white part of the bird was not).
   Two plates from books have a `holeArea` of their own too, the Dickcissel's and the European Goldfinch's, where the first cut kept bare paper that the drawing closes in.
+  One has a `minArea` of its own, the Orange-Breasted Bunting's, where the first cut kept two strips of the page's edge.
   A plate whose painted scene was left out has settings of its own (`wash`, `white`, `leaveOut`; see "A painted scene is left out, and the credit says so" below).
   The import takes no 0 for such a number, so the plate that was cut with no gap filled at all (the Rufous Hornero's, card 670) says `1e-07`, from which the cutter makes the same bytes.
   `cut-plate.py --check <folder>` cuts every picture that has a record again from the fetched files and compares the bytes with the record's `picture`,
@@ -4596,7 +4597,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the American Bittern's,
   from its wider scan,
   on 6 December),
-  the leaves and records of the books at the Internet Archive on 4 and 5 December,
+  the leaves and records of the books at the Internet Archive from 4 to 6 December,
   and `scripts/plates/fetched.tsv` lists every file with its address,
   the time,
   its size and its SHA-256,

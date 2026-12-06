@@ -130,6 +130,18 @@ const WOODPECKER = {
   edited: 'Edited for Wingsearch: edges softened',
   scan: 'https://archive.org/details/illustrationsofb00cass/page/n23/mode/1up',
 }
+// In print in 1841, in a volume whose record at the Archive has no field that speaks of rights: the
+// plate stands on the year, which is printed on the plate itself, and the credit says that the
+// source states no rights. The first plate of the pack with that sentence.
+const BUNTING = {
+  id: 656,
+  credit: 'Prêtre · Magasin de Zoologie · 1841',
+  scanBy: 'Natural History Museum Library, London',
+  ground: 'Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago',
+  detail: '',
+  facts: [(say => say(RIGHTS_NONE)) as Fact],
+  scan: 'https://archive.org/details/magasindezoologi12pari/page/n126/mode/1up',
+}
 // A plate from a book whose bird stood in a painted scene. The scene was left out when the plate was
 // cut to the card, which is an edit of the plate, and the credit says so in a line of its own, under
 // the artist, the work and the year. (It is not one of the plates that were edited after the cut,
@@ -825,19 +837,19 @@ for (const language of ['en', 'de'] as const) {
 }
 
 // The plates from books at the Internet Archive, as the build ships them: one for each way such a
-// credit says why its plate is in the public domain. Under the plate on the bird's page and in the
-// bird's row of the list, the same words, in both languages.
+// credit says why its plate is in the public domain, and one whose source states no rights. Under
+// the plate on the bird's page and in the bird's row of the list, the same words, in both languages.
 for (const language of ['en', 'de'] as const) {
   test(`a plate from a book at the Internet Archive: its credit says why it is public domain, on its page and in the list (${language})`,
     async ({ page, context, baseURL, request }) => {
-      test.setTimeout(90_000)
+      test.setTimeout(120_000)
       const words = await wordsOf(request, language)
       if (language !== 'en')
-        for (const text of [CROW.ground, RIGHTS_NOTICE]) expect(words(text), `the German for "${text}"`).not.toBe(text)
+        for (const text of [CROW.ground, RIGHTS_NOTICE, RIGHTS_NONE]) expect(words(text), `the German for "${text}"`).not.toBe(text)
       const seen = watch(context)
       await withPlates(context, baseURL, language)
 
-      const birds = [OWL, CROW, WOODPECKER]
+      const birds = [OWL, CROW, WOODPECKER, BUNTING]
       for (const bird of birds) {
         const dialog = await openCard(page, bird.id)
         await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
@@ -874,7 +886,7 @@ for (const language of ['en', 'de'] as const) {
       }
 
       await page.waitForLoadState('networkidle')
-      // The list behind each page is painted with plates too, so these three are among those that were loaded.
+      // The list behind each page is painted with plates too, so these are among those that were loaded.
       expect(seen.loaded).toEqual(expect.arrayContaining(birds.map(bird => bird.id)))
       expect(seen.credits.length, 'the credits file is fetched once for each page that was loaded').toBe(birds.length)
       expect(seen.sources, 'requests the page made to the sources of the scans').toEqual([])
