@@ -1229,6 +1229,347 @@ test('before the cookie question is answered, the choice lasts for the visit onl
   await expect(platesInGrid(page)).toHaveCount(0)
 })
 
+// On a first visit the cookie question is part of the page: under the search panel, and from 850px
+// in the room the closed panel keeps free under it, above the first row of cards. Whatever it lay
+// over would lose its presses to it, and no other test of this file would notice: they answer the
+// question first, or press where it is not. So this walks, with the question unanswered, the way a
+// visitor goes through everything the pack adds or moves: the "Bird display" field with Reset beside
+// it (and the Fan Art toggle, while the site has that filter: src/app/store/fan-art-filter.ts), the
+// three options, the pack's note, the list of credits, the cards that show a plate with the printed
+// beak direction on them, the page's plate with its credit (the link to the scan's page and, where
+// the scan is under a licence that asks for credit, the link to the licence's text, each in the
+// list of credits too), and the question's own two buttons, under the open panel and again at the
+// end. For each it asks the browser what a press would land on, at the part's middle and just
+// inside each of its four edges (two things that overlap by a part can each still own their
+// middle: a question that stood too low would lie over a strip along the upper edge of the first
+// row of cards), as the part stands and again scrolled to the lower edge of the window, which is
+// where scrolling down to it, or tabbing to it, leaves it. Then it presses the part there for
+// real, at its middle, with the mouse or with a finger.
+//
+// The page says where each press landed, by a listener that hears a click before anything else
+// does. Some presses would end the walk, so that listener stops them once it has heard them: a
+// link to a scan's page or to a licence's text would open another site in a new tab, and either
+// button of the question would answer it. Every other press goes on to do what it does, and the
+// walk checks that.
+interface Walk {
+  describe: (el: Element | null) => string
+  /** The part the next press is meant for, and whether the press is stopped once it has been heard. */
+  wanted: { part: Element, stopped: boolean } | null
+  /** Where the last press landed. */
+  landed: { own: boolean, on: string } | null
+}
+/**
+ * A point of a part and what a press there would land on: its middle, a point just inside its left
+ * or its right end at the same height (`across`), or one just inside its upper or its lower edge.
+ */
+interface Hit { x: number, y: number, middle: boolean, across: boolean, onScreen: boolean, own: boolean, on: string }
+
+/** With `E2E_PICTURES=<folder>` the walk leaves a picture of each of its states there. */
+const PICTURES = process.env.E2E_PICTURES
+
+async function expectEverythingOfThePackTakesItsPress(page: Page, context: BrowserContext, hasTouch: boolean) {
+  await page.addInitScript(() => {
+    const walk: Walk = {
+      describe: el => !el ? 'nothing'
+        : `<${el.tagName.toLowerCase()}${typeof el.className === 'string' && el.className ? ` class="${el.className}"` : ''}>`
+          + (el.closest('app-consent') ? ', a part of the cookie question' : ''),
+      wanted: null,
+      landed: null,
+    }
+    Object.assign(window, { walk })
+    window.addEventListener('click', event => {
+      if (!walk.wanted) return
+      const { part, stopped } = walk.wanted
+      walk.wanted = null
+      walk.landed = { own: part.contains(event.target as Node), on: walk.describe(event.target as Element) }
+      if (stopped) {
+        event.preventDefault()
+        event.stopImmediatePropagation()
+      }
+    }, true)
+  })
+  /** Parts that had a point on screen as they stood, parts tried at the lower edge, and real presses. */
+  const checked = { asItStands: 0, atTheLowerEdge: 0, pressed: 0 }
+
+  /** Waits until `part` stands still: a list or a dialog that is still opening moves under a press. */
+  const still = (part: Locator, name: string) => expect.poll(() => part.evaluate(el => new Promise<boolean>(done => {
+    const place = () => JSON.stringify(el.getBoundingClientRect())
+    const before = place()
+    let moving = false
+    for (let at = el; at; at = at.parentElement) moving ||= at.getAnimations().some(animation => animation.playState === 'running')
+    requestAnimationFrame(() => requestAnimationFrame(() => done(!moving && place() === before)))
+  })), `${name} stands still`).toBe(true)
+
+  /**
+   * What a press on `part` would land on, where the part is now or scrolled to the lower edge of
+   * the window: at its middle, 4px inside its left end, its right end and its upper edge, and 8px
+   * inside its lower edge. 8px there, because a button of Material's takes presses 6px above and
+   * below its own box: on the two wide screens Reset stands right under the "Bird display" field,
+   * and the lowest 6px of the field's empty hint line are Reset's by that (on the phone the two
+   * share a line while the Fan Art toggle is hidden). A link in running text can be broken over
+   * two lines, and the middle of the box around both is on neither, so such a link is tried line
+   * by line, and across each line only: the letters of the lines above and below it reach into a
+   * line's own box.
+   */
+  const hits = (part: Locator, toTheLowerEdge: boolean): Promise<Hit[]> => part.evaluate((el, toTheLowerEdge) => {
+    const { describe } = (window as unknown as { walk: Walk }).walk
+    if (toTheLowerEdge) el.scrollIntoView({ block: 'end', behavior: 'instant' })
+    const inline = getComputedStyle(el).display === 'inline'
+    const lines = inline ? [...el.getClientRects()].filter(line => line.width && line.height) : [el.getBoundingClientRect()]
+    return lines.flatMap(line => {
+      const [midX, midY] = [line.left + line.width / 2, line.top + line.height / 2]
+      const [inset, insetBelow] = [(side: number) => Math.min(4, side / 4), Math.min(8, line.height / 4)]
+      const points = [[midX, midY], [line.left + inset(line.width), midY], [line.right - inset(line.width), midY]]
+      if (!inline) points.push([midX, line.top + inset(line.height)], [midX, line.bottom - insetBelow])
+      return points.map(([x, y], point) => {
+        const at = document.elementFromPoint(x, y)
+        // On screen: in the window, by a whole pixel (asked about a point in the window's last row
+        // of pixels, the middle of a part that is half below the screen, the browser answers that
+        // nothing is there), and in every box that scrolls the part, as the list of credits does:
+        // a row below the lower edge of that list is in the window and not to be seen. A box that
+        // is fixed to the window (a dialog's layer, the list of a select) is cut by nothing above it.
+        let onScreen = x >= 0 && y >= 0 && x <= innerWidth - 1 && y <= innerHeight - 1
+        for (let inner = el; onScreen && inner.parentElement && getComputedStyle(inner).position !== 'fixed'; inner = inner.parentElement) {
+          if (getComputedStyle(inner.parentElement).overflowY === 'visible') continue
+          const shown = inner.parentElement.getBoundingClientRect()
+          onScreen = x >= shown.left && x <= shown.right && y >= shown.top && y <= shown.bottom
+        }
+        return { x, y, middle: point === 0, across: point < 3, onScreen, own: !!at && el.contains(at), on: describe(at) }
+      })
+    })
+  }, toTheLowerEdge)
+  const place = (hit: Hit) => `${Math.round(hit.x)},${Math.round(hit.y)}`
+
+  /** `part` as it stands: wherever one of its points is on screen, a press there is its own. */
+  const reachAsItStands = async (part: Locator, name: string) => {
+    await still(part, name)
+    const standing = (await hits(part, false)).filter(hit => hit.onScreen)
+    for (const hit of standing) expect(hit.own, `${name}, as it stands: a press at ${place(hit)} lands on ${hit.on}`).toBe(true)
+    if (standing.length) checked.asItStands++
+  }
+  /**
+   * `part` scrolled to the lower edge of the window: its middle and its two ends are on screen, and
+   * a press at each of its points that is on screen is its own (the upper edge of a part taller
+   * than the window is above it). Returns its middle.
+   */
+  const reachAtTheLowerEdge = async (part: Locator, name: string) => {
+    const lowered = await hits(part, true)
+    expect(lowered.length, `${name} has a box`).toBeGreaterThan(0)
+    for (const hit of lowered) {
+      const where = `${name}, scrolled to the lower edge of the window`
+      if (hit.across) expect(hit.onScreen, `${where}: ${place(hit)} is not on screen`).toBe(true)
+      if (hit.onScreen) expect(hit.own, `${where}: a press at ${place(hit)} lands on ${hit.on}`).toBe(true)
+    }
+    checked.atTheLowerEdge++
+    return lowered.find(hit => hit.middle)
+  }
+  const reach = async (part: Locator, name: string) => {
+    await reachAsItStands(part, name)
+    return reachAtTheLowerEdge(part, name)
+  }
+  /** Both, and then a real press at the middle, where the part then is: a click of the mouse, or a tap on a touch screen. */
+  const press = async (part: Locator, name: string, stopped = false) => {
+    const at = await reach(part, name)
+    await part.evaluate((el, stopped) => {
+      const walk = (window as unknown as { walk: Walk }).walk
+      walk.wanted = { part: el, stopped }
+      walk.landed = null
+    }, stopped)
+    if (hasTouch) await page.touchscreen.tap(at.x, at.y)
+    else await page.mouse.click(at.x, at.y)
+    await expect.poll(() => page.evaluate(() => (window as unknown as { walk: Walk }).walk.landed),
+      `${name}: where the press at ${place(at)} landed`).toMatchObject({ own: true })
+    checked.pressed++
+    // The mouse goes on, as a visitor's does. Left on Reset, or on the Fan Art toggle, it keeps
+    // their tooltip up. With Reset at the lower edge of the window its tooltip has no room under
+    // it and is drawn above it, over the "Bird display" field, where it takes the field's presses
+    // (known, and another matter than the question: the tooltip goes when the mouse does).
+    if (!hasTouch) await page.mouse.move(0, 0)
+    // A tap brings such a tooltip up as well, for a tenth of a second: the browser sends a
+    // mouse's events after a tap, and the tests' phone has a desktop's user agent, by which
+    // Material shows a tooltip to a mouse (with a phone's user agent a tap brings none). The
+    // tooltip is on the page before the press is heard, so the walk goes on when none is left.
+    await expect(page.locator('mat-tooltip-component')).toHaveCount(0)
+  }
+  const picture = async (state: string) => {
+    if (!PICTURES) return
+    const { width, height } = page.viewportSize()
+    await page.screenshot({ path: `${PICTURES}/first-visit-${state}-${width}x${height}.png`, scale: 'css' })
+  }
+
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  const question = page.getByRole('region', { name: 'May we count your visit?' })
+  await expect(question).toBeVisible()
+  // The plates whose scan is under a licence that asks for credit, by the build's own file of
+  // credits (the test asks for it, not the page): their credits have a second link.
+  const credits: Record<string, { licence?: unknown }> = (await (await page.request.get('assets/data/plates.json')).json()).plates
+  const underLicence = Object.keys(credits).filter(id => credits[id].licence)
+
+  // The field, in the open panel, with what stands beside it. It counts as its whole form field:
+  // a press on its label is a press on the field. Reset empties the search text, and the field
+  // goes with the word `images`. While the site has the Fan Art Pack filter its toggle stands
+  // before the field: it is pressed on, and Reset puts it back. Hidden, it is not in the panel.
+  const field = page.locator('.assetPack-select')
+  const fanArt = page.locator('.fan-art-toggle')
+  await searchBox(page).fill('images')
+  await openFilters(page)
+  await page.evaluate(() => document.fonts.ready)
+  await reach(field, 'the "Bird display" field')
+  // The question follows the open panel, right under the field: its buttons are its own there too.
+  const answers = ['Accept', 'Decline'].map(name => ({ name, button: question.getByRole('button', { name }) }))
+  for (const { name, button } of answers) await reach(button, `the cookie question under the open panel: ${name}`)
+  await picture('field')
+  await expect(fanArt, 'the Fan Art toggle is in the panel').toHaveCount(FAN_ART_FILTER ? 1 : 0)
+  if (FAN_ART_FILTER) {
+    await press(fanArt, 'the Fan Art Pack toggle')
+    await expect(fanArt).toHaveAttribute('aria-pressed', 'true')
+  }
+  await press(page.getByRole('button', { name: 'Reset all filters' }), 'Reset')
+  if (FAN_ART_FILTER) await expect(fanArt).toHaveAttribute('aria-pressed', 'false')
+  await expect(field).toHaveCount(0)
+  await searchBox(page).fill('images')
+
+  // Its list. Each option is chosen by a press of its own: the silhouettes open nothing, each
+  // of the two packs opens its note.
+  const options = page.getByRole('option')
+  const note = packDialog(page)
+  const names = ['Silhouettes', 'Robbie\'s birds', PLATES_NAME]
+  for (const name of names) {
+    await press(field, 'the "Bird display" field')
+    await expect(options).toHaveText(names)
+    if (name === names[0]) {
+      for (const [at, option] of (await options.all()).entries()) await reach(option, `the option "${names[at]}"`)
+      await picture('list')
+    }
+    await press(page.getByRole('option', { name, exact: true }), `the option "${name}"`)
+    await expect(options).toHaveCount(0)
+    await expect(packField(page)).toHaveText(name)
+    if (name === 'Silhouettes') await expect(page.getByRole('dialog')).toHaveCount(0)
+    if (name === 'Robbie\'s birds') {
+      await expect(note).toContainText('This fan art is drawn by Robbie')
+      await press(note.getByRole('button', { name: 'Close' }), 'the note of Robbie\'s birds: Close')
+      await expect(note).toHaveCount(0)
+    }
+  }
+
+  // The note of the plates, and the list of credits it leads to: the links to the scans' pages
+  // in its first two rows, which a press must find and must not follow, and Close. A row whose
+  // scan is under a licence has a link to the licence's text as well: the list has one for
+  // every such credit, and the first of them is pressed the same way.
+  await expect(note).toContainText(PLATES_ABOUT)
+  await reach(note.getByRole('button', { name: 'Close' }), 'the note of the plates: Close')
+  await picture('note')
+  await press(note.getByRole('button', { name: CREDITS_NAME }), 'the note of the plates: "Plate credits"')
+  const list = creditsList(page)
+  await expect(list.locator('li').nth(1)).toBeVisible()
+  await picture('credits')
+  for (const row of [0, 1]) {
+    await press(list.locator('li').nth(row).locator('.source').getByRole('link'), `the list of credits: the link of row ${row + 1}`, true)
+  }
+  const licences = list.locator('li .licence').getByRole('link')
+  await expect(licences, 'links to a licence\'s text in the list of credits').toHaveCount(underLicence.length)
+  if (underLicence.length) await press(licences.first(), 'the list of credits: the first link to a licence\'s text', true)
+  await press(list.getByRole('button', { name: 'Close' }), 'the list of credits: Close')
+  await expect(list).toHaveCount(0)
+  await press(note.getByRole('button', { name: 'Close' }), 'the note of the plates: Close')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+
+  // The cards, with the search emptied and the panel closed again, as a visit begins: every card
+  // of the first 18 that shows a plate, and the printed beak direction on it. All of them as they
+  // stand first, because scrolling to one moves the others.
+  await searchBox(page).fill('')
+  await page.locator('mat-expansion-panel-header').press('Enter')
+  await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'false')
+  await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
+    .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
+  await page.evaluate(() => window.scrollTo(0, 0))
+  await expect(tiles(page)).toHaveCount(18)
+  await expect(platesInGrid(page).first()).toBeVisible()
+  await page.evaluate(() => document.fonts.ready)
+  const withPlate = tiles(page).locator('mat-card').filter({ has: page.locator('.content-wrapper[style*="birds-plates/"]') })
+  const cards = await Promise.all((await withPlate.all()).map(async card => ({
+    card,
+    marker: card.locator('.beak.printed'),
+    name: await card.getAttribute('aria-label'),
+    id: /birds-plates\/(\d+)\.webp/.exec(await card.locator('.content-wrapper[style*="birds-plates/"]').getAttribute('style'))[1],
+  })))
+  expect(cards.length, 'cards of the first 18 that show a plate').toBeGreaterThan(3)
+  await picture('cards')
+  for (const { card, marker, name } of cards) {
+    await reachAsItStands(card, `the card of the ${name}`)
+    await reachAsItStands(marker, `the printed beak direction on the card of the ${name}`)
+  }
+  for (const { card, marker, name } of cards) {
+    await reachAtTheLowerEdge(card, `the card of the ${name}`)
+    await reachAtTheLowerEdge(marker, `the printed beak direction on the card of the ${name}`)
+  }
+
+  // A press on the marker opens the card's page, as a press anywhere on the card does. On the
+  // page: the plate, which takes its press and does nothing with it, the link to the scan's page
+  // and the button to the list of credits.
+  const sheet = page.getByRole('dialog').filter({ has: page.locator('.card-page') })
+  const opened = async (name: string) => {
+    await expect(sheet.locator('app-bird-card .title')).toHaveText(name)
+    await expect(credit(sheet).locator('.credit')).not.toBeEmpty()
+    await expect(sheet.locator('.rail.links-pending')).toHaveCount(0)
+    await page.evaluate(() => document.fonts.ready)
+  }
+  await press(cards[0].marker, `the printed beak direction on the card of the ${cards[0].name}`)
+  await opened(cards[0].name)
+  await press(pagePlate(sheet).locator('.frame'), 'the page: the plate')
+  await expect(page.getByRole('dialog')).toHaveCount(1)
+  await press(credit(sheet).locator('.source').getByRole('link'), 'the page: the link to the scan\'s page', true)
+  await picture('page')
+  await press(credit(sheet).getByRole('button', { name: CREDITS_NAME }), 'the page: "Plate credits"')
+  await expect(list.locator('li').nth(1)).toBeVisible()
+  await press(list.getByRole('button', { name: 'Close' }), 'the list of credits over the page: Close')
+  await expect(list).toHaveCount(0)
+  // Behind the page the question is still there. Not asked for by its role: behind an open dialog
+  // the page is hidden from a screen reader, and the question with it.
+  await expect(page.locator('app-consent button')).toHaveCount(2)
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  // A second page, opened by a press on the card itself: the first of these cards whose scan is
+  // under a licence, where one is, and the last card otherwise. Under such a plate the credit has
+  // the link to the licence's text.
+  const second = cards.find(({ id }) => underLicence.includes(id)) ?? cards[cards.length - 1]
+  await press(second.card, `the card of the ${second.name}`)
+  await opened(second.name)
+  const licence = credit(sheet).locator('.licence').getByRole('link')
+  const licensed = underLicence.includes(second.id)
+  await expect(licence, `links to a licence's text under the plate of the ${second.name}`).toHaveCount(licensed ? 1 : 0)
+  if (licensed) {
+    await press(licence, 'the page: the link to the licence\'s text', true)
+    await picture('licence')
+  }
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+
+  // The question's own two buttons take their presses too, and nothing on the way has answered it.
+  for (const { name, button } of answers) await press(button, `the cookie question: ${name}`, true)
+  await expect(question).toBeVisible()
+  expect(context.pages().length, 'tabs: a press on a link to a scan was not followed').toBe(1)
+  expect(await context.cookies(), 'cookies written on the way').toEqual([])
+  return checked
+}
+
+for (const [width, height] of [[1280, 800], [900, 800], [390, 844]]) {
+  test(`with the cookie question unanswered, everything the plates add takes its own press, at ${width}x${height}`,
+    async ({ page, context, hasTouch, isMobile, guard }) => {
+      test.skip(isMobile !== width < 600, 'a phone\'s screen on the phone, the two wide ones on the desktop')
+      test.setTimeout(120_000)
+      await page.setViewportSize({ width, height })
+      const checked = await expectEverythingOfThePackTakesItsPress(page, context, hasTouch)
+      expect(guard.blockedAnalytics, 'requests to an analytics host').toEqual([])
+      // Enough parts were on screen as they stood for that half of the walk to mean something.
+      expect(checked.asItStands, 'parts with a point on screen as they stood').toBeGreaterThanOrEqual(15)
+      expect(checked.atTheLowerEdge, 'parts tried at the lower edge of the window').toBeGreaterThanOrEqual(40)
+      // One of the presses is the Fan Art toggle's, while the site has that filter.
+      expect(checked.pressed, 'real presses').toBeGreaterThanOrEqual(FAN_ART_FILTER ? 22 : 21)
+    })
+}
+
 // A display option, not a filter: the same cards in the same order, and Reset does not undo it.
 test('choosing the plates changes no search result, and Reset leaves the choice alone', async ({ page }) => {
   const titles = () => tiles(page).locator('.title').allTextContents()
