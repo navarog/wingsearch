@@ -1,0 +1,14 @@
+<!-- Where the Fan Art Pack's card of this bird faces another way than the regular card: both
+     directions, and the one the beak filter reads. Nothing for any other bird. -->
+@if (differs) {
+  <div class="pack-beak">
+    <div class="beak-label">{{words('Beak direction')}}</div>
+    <div class="beak-directions">
+      <span class="direction">{{words('Fan Art card')}}
+        <span class="icons" [innerHTML]="fanArtBeakIcons || words('Neither') | iconize"></span></span>
+      <span class="direction">{{words('Regular card')}}
+        <span class="icons" [innerHTML]="regularBeakIcons || words('Neither') | iconize"></span></span>
+    </div>
+    <div class="beak-note">{{words('The beak filter uses the regular card.')}}</div>
+  </div>
+}

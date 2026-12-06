@@ -250,10 +250,20 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         // drawn at another size than its own, so the drawn box may end three pixels short or one over.
         await expect(pagePlate(page).locator('img')).toBeVisible()
         const seen = drawn(await frameOf(page).screenshot({ scale: 'css', animations: 'disabled' }))
+        // A picture of an element begins at the whole pixel at or before the element's corner, and
+        // the frame's corner lies on whatever part of a pixel the text above it puts it. Counted
+        // from the picture's corner, everything in the frame is that part of a pixel further right
+        // and further down. (Left out, a bird was found up to a pixel lower than it was looked for:
+        // the test passed or failed by the height of a part of the page above the plate.)
+        const corner = await frameOf(page).evaluate(frame => {
+          const { left, top } = frame.getBoundingClientRect()
+          return { left, top }
+        })
+        const shift = { x: corner.left - Math.floor(corner.left + 1e-3), y: corner.top - Math.floor(corner.top + 1e-3) }
         const border = at.inner.left - at.line.left
         const expected = {
-          left: border + room.left, right: border + at.inner.width - room.right,
-          top: border + room.top, bottom: border + at.inner.height - room.bottom,
+          left: border + room.left + shift.x, right: border + at.inner.width - room.right + shift.x,
+          top: border + room.top + shift.y, bottom: border + at.inner.height - room.bottom + shift.y,
         }
         for (const side of ['left', 'top'] as const) {
           expect(seen[side], `${said}: the ${side} of what is drawn`).toBeGreaterThan(expected[side] - 1.5)

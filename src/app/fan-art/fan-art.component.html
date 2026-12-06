@@ -1,5 +1,8 @@
-<!-- The "Fan art" part of a bird's page: the pictures, what the Fan Art Pack adds, and the way to send
-     a picture. The same for every choice of "Bird display". -->
+<!-- The "Fan art" part of a bird's page: the pictures the site has of the bird, each with its credit
+     under it, or the sentence that it has none, and the way to send a picture. The same for every
+     choice of "Bird display".
+     A credit stands under a picture's place and nowhere else. Nothing else here says anything about
+     a picture: no heading, no credit and no note of a picture the site does not have. -->
 <section class="art">
   <h2>{{words('Fan art')}}</h2>
 
@@ -39,30 +42,9 @@
         </li>
       }
     </ul>
-  }
-
-  @if (hasFanArtCard) {
-    <!-- The Fan Art Pack's card for this bird is mechanically the same card, so what it adds is
-         its own flavour text, and on 40 birds a beak facing another way -- which matters to the
-         beak-direction goals. The flavour text exists in English only, whatever the language.
-         The site has no picture of the pack's card. -->
-    <div class="fan-art">
-      <h3>{{words('Fan Art Pack')}}</h3>
-      <div class="fan-art-flavor" lang="en">{{card['Fan Art flavor text']}}</div>
-      @if (fanArtBeakDiffers) {
-        <div class="fan-art-beak-label">{{words('Beak direction')}}</div>
-        <div class="fan-art-beak">
-          <span class="direction">{{words('Fan Art card')}}
-            <span class="icons" [innerHTML]="fanArtBeakIcons || words('Neither') | iconize"></span></span>
-          <span class="direction">{{words('Regular card')}}
-            <span class="icons" [innerHTML]="regularBeakIcons || words('Neither') | iconize"></span></span>
-        </div>
-        <div class="fan-art-beak-note">{{words('The beak filter uses the regular card.')}}</div>
-      }
-    </div>
-  }
-
-  @if (none) {
+  } @else {
+    <!-- No picture to show: the part says so. It is one or the other, so the heading never stands
+         over nothing, whatever is known of the players' pictures at the moment. -->
     <p class="none">{{words('No fan art for this bird yet.')}}</p>
   }
 
