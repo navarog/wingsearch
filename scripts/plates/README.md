@@ -739,6 +739,7 @@ masks:
 | Common Sandpiper (373) | a painted frame with ruled lines ran round the picture, with scraps of the plate's lettering on and over it: the scan is cut from a box just inside it, and the mound the bird stands on fades where it ran into the frame | frame removed, edges softened |
 | Hermit Thrush (146) | the cut kept a piece of the engraver's line of lettering under the trunk's end: the scan is cut again from a page that ends above the line, with a smaller `minArea`, which keeps the berries beside the trunk | recut |
 | Killdeer (157) | the cut kept rests of the caption under the ground and the engraver's two lines along its lower edge, and the strip of rocks ended in the print's straight edges: the scan is cut again from a page that ends above the lettering, and the ground fades at the bottom, the right and the low left | recut, edges softened |
+| Mourning Dove (172) | pieces of the plate's caption were left under the picture, and the spray the doves sit in ended in the plate's own straight edges: the scan is cut again from a page that ends above the caption, and the spray fades at the right and at the bottom | recut, edges softened |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
