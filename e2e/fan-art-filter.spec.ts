@@ -1,6 +1,7 @@
 import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, tiles, searchBox, openFilters } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // The Fan Art Pack filter narrows the birds to the 255 that have a card in the publisher's Fan Art
 // Pack. It is hidden behind one flag (src/app/store/fan-art-filter.ts), because the site has no
@@ -218,8 +219,10 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await page.goto(`./card/${OSPREY.id}?nest=platform&fanart=on`)
     await expect(page.getByRole('dialog').locator('app-bird-card .title')).toHaveText(OSPREY.name)
     await expect.poll(() => address(page)).toBe(`card/${OSPREY.id}?nest=platform`)
-    // A bird's page still says what the Fan Art card is like: that is not the filter.
-    await expect(page.getByRole('dialog').locator('.fan-art')).toHaveCount(1)
+    // The bird's page is whole, with its "Fan art" part: that is not the filter. (The part says
+    // nothing of the bird's card in the Fan Art Pack, of which the site has no picture.)
+    await expect(page.getByRole('dialog').locator('app-fan-art')).toHaveCount(1)
+    await expect(page.getByRole('dialog').locator('app-fan-art')).not.toContainText('Fan Art Pack')
 
     const close = page.getByRole('dialog').getByRole('button', { name: 'Close' })
     await expect(close).toHaveCount(1)
@@ -337,7 +340,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeVisible()
+      await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
       await openFilters(page)
       await page.evaluate(() => document.fonts.ready)
 
@@ -360,7 +363,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       // The rulings switch, two beaks, the language, the expansions, six promo packs, eight slider handles and Reset.
       expect(pressed.tried, 'controls pressed').toBeGreaterThanOrEqual(19)
       expect(pressed.missed).toEqual([])
-      await expect(page.getByRole('region', { name: 'May we count your visit?' })).toHaveCount(1)
+      await expect(page.getByRole('region', { name: QUESTION })).toHaveCount(1)
     })
   }
 })

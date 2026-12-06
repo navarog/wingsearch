@@ -72,10 +72,16 @@ test('every picture has a record, a credit and an index entry, and the other way
     assert.ok(ids.length > 0, 'the pack is empty')
 })
 
+// A plate that was edited after the cut (scripts/plates/style) has an "edit" in its record: "picture" is
+// still what the cutter makes from the scan, and the pack's file is "edit.picture", the edited picture.
+// test/plate-style.test.mjs holds the edit itself.
+const fileOf = plate => plate.edit?.picture ?? plate.picture
+
 test('every picture is the file its record describes, cut to the card', () => {
     for (const id of ids) {
         const data = readFileSync(join(packDir, `${id}.webp`))
-        assert.deepEqual({ bytes: data.length, sha256: sha256(data) }, plates[id].picture, `${id}: not the picture of the record`)
+        assert.deepEqual({ bytes: data.length, sha256: sha256(data) }, fileOf(plates[id]),
+            `${id}: not the picture of the record${plates[id].edit ? ' ("edit.picture": the plate was edited after the cut)' : ''}`)
         // A WebP with alpha has the extended header, whose canvas size is two 24-bit numbers less one.
         assert.equal(data.toString('latin1', 0, 4) + data.toString('latin1', 8, 16), 'RIFFWEBPVP8X', `${id}: not a WebP with alpha`)
         assert.deepEqual([1 + data.readUIntLE(24, 3), 1 + data.readUIntLE(27, 3)], [446, 684], `${id}: canvas`)
@@ -115,6 +121,13 @@ const LICENCES = {
         sameLicence: true,
     },
 }
+// What the credit of an edited plate says was done, from the edit's operations, in the tool's fixed words
+// and order. A background that is taken away with a ground patch kept has that patch's rim softened.
+const EDITED_WORDS = [['recut', 'recut'], ['frame removed', 'remove-frame'], ['background removed', 'remove-background'], ['edges softened', 'fade']]
+const editedWords = ops => {
+    const done = new Set(ops.flatMap(op => op.op === 'remove-background' && op.ground ? [op.op, 'fade'] : [op.op]))
+    return EDITED_WORDS.filter(([, op]) => done.has(op)).map(([words]) => words)
+}
 const titleOf = licence => `${licence.name} ${licence.version}`
 const licenceOf = plate => ({
     name: plate.licence.name,
@@ -137,7 +150,8 @@ const creditOf = plate => ({
     ...(plate.pageSays.copyrightNotice === undefined ? {} : { noticeYear: plate.pageSays.copyrightNotice.year }),
     ...(plate.licence === undefined ? {} : { licence: licenceOf(plate) }),
     ...(plate.also === undefined ? {} : { also: plate.also }),
-    ...(plate.edit === undefined ? {} : { edited: plate.edit }),
+    ...(plate.scene === undefined ? {} : { scene: plate.scene }),
+    ...(plate.edit === undefined ? {} : { edited: editedWords(plate.edit.ops) }),
 })
 
 test('the credits the site shows are what the records give', () => {
@@ -215,11 +229,21 @@ test('a credit under a licence names one the site owner allowed, the address of 
 // The first 403 plates were cut by the plate survey. On 4 Dec 2026 each file page and each rendition
 // was fetched again, and every credit and every word of a page in the record was brought up to the
 // page as fetched, so those are no longer the first import's. What is: which file each plate is, its
-// picture, the survey's grade and its reading of the picture. They are kept here by one hash over all
-// 403, written out of the records as the survey's import wrote them. A plate added later is not one of
+// picture, the survey's grade and its reading of the picture. They are kept here by one hash over
+// them, written out of the records as the survey's import wrote them. A plate added later is not one of
 // these and does not disturb them; changing one of these on purpose means taking it off this list.
+//
+// One was taken off, on 6 Dec 2026: the American Bittern (card 4). The file the survey picked is a scan of
+// Audubon's plate that cuts through the tip of one of the bird's claws, and the survey's cut of it lost the
+// legs. The plate now comes from a wider scan of the same plate, another file of Wikimedia Commons, so its
+// file, its page and its picture are no longer the first import's, and it is held as a file found later
+// (the next section). The hash was renewed for that card alone: with the line the first import had for
+// card 4 put back in its place, the 403 lines still give the hash this test had before.
+//
+// A plate of this list that was edited after the cut (the Asian Koel's frame, a painted background) is
+// still the survey's file and the survey's cut: "picture" is that cut, and the edit is beside it.
 const GROUNDS = ['artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849']
-const FIRST_IMPORT = `3 4 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 40 41 42 43 44 45 46 47 48 49 50
+const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 40 41 42 43 44 45 46 47 48 49 50
 51 53 54 56 58 59 62 63 64 67 69 72 73 75 76 77 78 79 80 81 83 84 86 87 88 89 90 91 92 93 94 95 96 97 100 101 102 103
 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 120 121 122 123 128 129 130 131 132 133 134 136 137 141
 144 145 146 148 149 150 152 153 155 157 161 162 163 166 167 169 172 175 176 178 179 180 181 182 183 184 185 186 188
@@ -233,8 +257,27 @@ const FIRST_IMPORT = `3 4 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 2
 563 565 566 570 572 573 574 577 579 580 581 585 586 591 593 594 595 597 601 614 624 648 663 675 692 703 2000 2002 2003
 2004 2006 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 2027 2028
 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039`.split(/\s+/)
-const FIRST_IMPORT_KEPT_SHA256 = '6b587eac343e02573403fc651cfb85a9324e0a2f609c92b60a46b0b0c7428b7e'
-const FIRST_IMPORT_COUNTS = { plates: 403, good: 164, usable: 239, bytes: 12656174 }
+const FIRST_IMPORT_KEPT_SHA256 = '74942c4255c9cb781bffe6224545373ef82600c85739a4ceeb35141addc04b5a'
+const FIRST_IMPORT_COUNTS = { plates: 402, good: 164, usable: 238, bytes: 12633504 }
+// The plate that left the list, as the first import had it, and the hash and the numbers of the list with it.
+const LEFT_THE_FIRST_IMPORT = {
+    id: '4',
+    after: '3',
+    kept: {
+        bird: 'American Bittern',
+        scientific: 'Botaurus lentiginosus',
+        file: 'Botaurus lentiginosus (Audubon).jpg',
+        page: 'https://commons.wikimedia.org/wiki/File:Botaurus_lentiginosus_(Audubon).jpg',
+        original: 'https://upload.wikimedia.org/wikipedia/commons/a/a7/Botaurus_lentiginosus_%28Audubon%29.jpg',
+        grade: 'usable',
+        speciesCheck: 'yes',
+        plateFaces: 'R',
+        printedFaces: 'R',
+        bytes: 22670,
+        sha256: '21fcb4b3c8bab2893b287f3e7f32981581fb1627c966d7806cb87acc8e698805',
+    },
+}
+const FIRST_IMPORT_WAS = { sha256: '6b587eac343e02573403fc651cfb85a9324e0a2f609c92b60a46b0b0c7428b7e', plates: 403, usable: 239, bytes: 12656174 }
 
 // JSON as Python's json.dumps(value, ensure_ascii=False) writes it, which is how the survey's import wrote its files.
 const dump = value => Array.isArray(value) ? `[${value.map(dump).join(', ')}]`
@@ -243,7 +286,7 @@ const dump = value => Array.isArray(value) ? `[${value.map(dump).join(', ')}]`
         : JSON.stringify(value)
 const onePerLine = entries => `{\n${entries.map(([key, value]) => ` ${JSON.stringify(key)}: ${dump(value)}`).join(',\n')}\n }`
 
-test('the first 403 plates are the files and the pictures the first import had, in the pack or held back', () => {
+test('the plates of the first import are the files and the pictures the first import had, in the pack or held back', () => {
     assert.deepEqual(difference(FIRST_IMPORT, Object.keys(everything)), [], 'a plate of the first import has no record')
     const first = FIRST_IMPORT.map(id => [id, everything[id]])
     const kept = first.map(([id, plate]) => [id, {
@@ -269,6 +312,18 @@ test('the first 403 plates are the files and the pictures the first import had, 
     }, FIRST_IMPORT_COUNTS)
     // For a file on Wikimedia Commons the file page is both the source's page and the scan's.
     for (const [id, plate] of first) assert.equal(plate.scan.page, plate.source.page, id)
+
+    // The hash was renewed for card 4 alone: with its former line back in its place, the list is the first
+    // import's 403 again, hash and numbers. A second plate changed along with it would fail here.
+    const left = LEFT_THE_FIRST_IMPORT
+    assert.ok(!FIRST_IMPORT.includes(left.id) && left.id in everything, 'the plate that left the list still has a record')
+    const before = kept.flatMap(line => line[0] === left.after ? [line, [left.id, left.kept]] : [line])
+    assert.equal(sha256(onePerLine(before)), FIRST_IMPORT_WAS.sha256, 'another plate of the first import than card 4 was changed')
+    assert.deepEqual({ plates: before.length, usable: FIRST_IMPORT_COUNTS.usable + 1, bytes: FIRST_IMPORT_COUNTS.bytes + left.kept.bytes },
+        { plates: FIRST_IMPORT_WAS.plates, usable: FIRST_IMPORT_WAS.usable, bytes: FIRST_IMPORT_WAS.bytes })
+    // And it left for the reason given: the record of card 4 is of another file now.
+    assert.notEqual(everything[left.id].scan.file, left.kept.file)
+    assert.notEqual(everything[left.id].picture.sha256, left.kept.sha256)
 })
 
 // ---- The plates found by the bird's name ----------------------------------------------------------
@@ -893,8 +948,9 @@ test('the import can ask no server for anything, and names no file but the recor
         'data/plates.json', 'decisions.json', 'extra-assets.json', 'hummingbirds.json', 'master.json', 'plates.json', 'records.json',
         'scripts/images/index-extra-assets.sh', 'scripts/plates/decisions.json', 'scripts/plates/import-plates.py',
         'scripts/plates/records.json', 'src/assets/data/plates.json',
-        // Named in its own notes as what cuts a picture. The import does not run it: the one thing it runs is above.
-        'scripts/plates/cut-plate.py',
+        // Named in its own notes as what cuts a picture, and as what edits one after the cut. The import runs
+        // neither: the one thing it runs is above.
+        'scripts/plates/cut-plate.py', 'scripts/plates/style/plate_style.py',
     ].sort())
 })
 
@@ -1444,31 +1500,32 @@ test('a made-up plate from a book passes: the book\'s record, the leaf, and a pi
     }
 })
 
-// A plate whose bird stood in a painted scene is shown with the scene left out. That is an edit, and it is
-// said: the record says "edit", the list of painted scenes in decisions.json brings the plate in, and the
-// credit the import writes says "edited", which the site turns into "Edited for Wingsearch". The two go
-// together, shown here on the made-up plate: an edited plate whose record does not say so is refused, and so
-// is a record that says it of a plate that list does not bring in.
-test('an edited plate says so in its record and its credit, and a plate that was not edited cannot say it', needsPython, async () => {
+// A plate whose bird stood in a painted scene is shown with the scene left out. The plate is then not the plate
+// as it was printed, and it is said: the record says "scene", the list of painted scenes in decisions.json brings
+// the plate in, and the credit the import writes says "scene", which the site turns into "Edited for Wingsearch:
+// painted scene removed." The two go together, shown here on the made-up plate: such a plate whose record does not
+// say so is refused, and so is a record that says it of a plate that list does not bring in. ("edit" in a record
+// is another thing: a plate that was withoutScene after the cut, which test/plate-style.test.mjs holds.)
+test('a plate whose painted scene was left out says so in its record and its credit, and no other plate can say it', needsPython, async () => {
     const pictures = mkdtempSync(join(tmpdir(), 'plates-pictures-'))
     try {
         const picture = flatPicture()
         writeFileSync(join(pictures, `${MADE_UP_ID}.webp`), picture)
         const plain = { ...structuredClone(MADE_UP_RECORD), picture: { bytes: picture.length, sha256: sha256(picture) } }
-        const edited = { ...structuredClone(plain), edit: 'scene' }
+        const withoutScene = { ...structuredClone(plain), scene: 'removed' }
         const row = { card: Number(MADE_UP_ID), bird: plain.bird, leaf: plain.scan.page, state: 'in', batch: 1 }
         const importOf = (plate, rows) => runImport({ [MADE_UP_ID]: plate }, { pictures, mode: [], scenes: { plates: rows } })
 
         // Said in both places, it passes, and the credit carries the word.
-        const said = await importOf(edited, [row])
+        const said = await importOf(withoutScene, [row])
         assert.equal(said.code, 0, said.stderr)
-        assert.deepEqual(said.written.credits, { [MADE_UP_ID]: { ...MADE_UP_CREDIT, edited: 'scene' } })
-        assert.match(said.stderr, /^1 plates pass: .*; 1 edited; /m)
-        // A plate that was not edited has no such word in its credit.
-        const unedited = await importOf(plain, [])
-        assert.equal(unedited.code, 0, unedited.stderr)
-        assert.deepEqual(unedited.written.credits, { [MADE_UP_ID]: MADE_UP_CREDIT })
-        assert.match(unedited.stderr, /^1 plates pass: .*; 0 edited; /m)
+        assert.deepEqual(said.written.credits, { [MADE_UP_ID]: { ...MADE_UP_CREDIT, scene: 'removed' } })
+        assert.match(said.stderr, /^1 plates pass: .*; 1 with a painted scene left out; 0 edited; /m)
+        // A plate whose scene was not left out has no such word in its credit.
+        const asPrinted = await importOf(plain, [])
+        assert.equal(asPrinted.code, 0, asPrinted.stderr)
+        assert.deepEqual(asPrinted.written.credits, { [MADE_UP_ID]: MADE_UP_CREDIT })
+        assert.match(asPrinted.stderr, /^1 plates pass: .*; 0 with a painted scene left out; 0 edited; /m)
 
         const refused = async (what, plate, rows, message) => {
             const run = await importOf(plate, rows)
@@ -1476,39 +1533,39 @@ test('an edited plate says so in its record and its credit, and a plate that was
             assert.match(run.stderr, message, what)
             assert.equal(run.written, undefined, what)
         }
-        // An edited plate without the words.
-        await refused('a painted scene that was brought in, whose record does not say that it was edited', plain, [row],
-            /"edit": the plate is a painted scene that was brought in with its scene left out \("scenes" in decisions\.json\), and the record does not say so/)
-        await refused('a cut that leaves a wash out, in a record that does not say that the plate was edited',
+        // Such a plate without the words.
+        await refused('a painted scene that was brought in, whose record does not say that it was withoutScene', plain, [row],
+            /"scene": the plate is a painted scene that was brought in with its scene left out \("scenes" in decisions\.json\), and the record does not say so/)
+        await refused('a cut that leaves a wash out, in a record that does not say that the plate was withoutScene',
             { ...structuredClone(plain), cut: { wash: [[120, 80]] } }, [],
-            /"edit": the cut leaves a painted wash out \("cut\.wash"\), so the record says what was left out/)
-        await refused('a cut that leaves a rectangle of the page out, in a record that does not say that the plate was edited',
+            /"scene": the cut leaves a painted wash out \("cut\.wash"\), so the record says what was left out/)
+        await refused('a cut that leaves a rectangle of the page out, in a record that does not say that the plate was withoutScene',
             { ...structuredClone(plain), cut: { leaveOut: [[100, 80, 130, 110]] } }, [],
-            /"edit": the cut leaves out what is drawn in a part of the page \("cut\.leaveOut"\), which is an edit of the plate/)
-        // The words without an edit.
-        await refused('a record that says "edit" of a plate the list of painted scenes does not name', edited, [],
-            /"edit": the record says that the plate was edited, and "scenes" in decisions\.json does not bring it in/)
-        await refused('a record that says "edit" of a painted scene that was skipped', edited, [{ ...row, state: 'skipped', why: 'a reason, for this test' }],
-            /"edit": the record says that the plate was edited, and "scenes" in decisions\.json does not bring it in/)
-        await refused('a record that says "edit" of another leaf than the one that was brought in', edited,
-            [{ ...row, leaf: plain.scan.page.replace('n123', 'n124') }], /"edit": "scenes" in decisions\.json brings in another leaf for this card/)
-        // An edit the site has no words for.
-        await refused('an edit the site has no words for', { ...structuredClone(plain), edit: 'recoloured' }, [row],
-            /"edit": 'recoloured' is not something the site has words for \(scene\)/)
+            /"scene": the cut leaves out what is drawn in a part of the page \("cut\.leaveOut"\), which is an edit of the plate/)
+        // The words without such a plate.
+        await refused('a record that says "scene" of a plate the list of painted scenes does not name', withoutScene, [],
+            /"scene": the record says that the plate's painted scene was left out, and "scenes" in decisions\.json does not bring it in/)
+        await refused('a record that says "scene" of a painted scene that was skipped', withoutScene, [{ ...row, state: 'skipped', why: 'a reason, for this test' }],
+            /"scene": the record says that the plate's painted scene was left out, and "scenes" in decisions\.json does not bring it in/)
+        await refused('a record that says "scene" of another leaf than the one that was brought in', withoutScene,
+            [{ ...row, leaf: plain.scan.page.replace('n123', 'n124') }], /"scene": "scenes" in decisions\.json brings in another leaf for this card/)
+        // Something left out that the site has no words for.
+        await refused('something left out that the site has no words for', { ...structuredClone(plain), scene: 'recoloured' }, [row],
+            /"scene": 'recoloured' is not something the site has words for \(removed\)/)
         // A painted scene that the list brings in and that has no record.
         const other = { ...row, card: 5, bird: 'American Coot' }
-        const noRecord = await importOf(edited, [row, other])
+        const noRecord = await importOf(withoutScene, [row, other])
         assert.match(noRecord.stderr, /^5 American Coot: "scenes" in decisions\.json brings the plate in, and there is no such record$/m)
         // The places of a wash are whole pixels of the page.
         for (const wash of [[], [[120]], [[120.5, 80]], [[-1, 80]], '120,80'])
-            await refused(`a wash at ${JSON.stringify(wash)}`, { ...structuredClone(edited), cut: { wash } }, [row], /"cut": the settings the picture was cut with/)
+            await refused(`a wash at ${JSON.stringify(wash)}`, { ...structuredClone(withoutScene), cut: { wash } }, [row], /"cut": the settings the picture was cut with/)
         // What is left out is a list of boxes of the page.
         for (const leaveOut of [[], [100, 80, 130, 110], [[130, 80, 100, 110]], [[100, 80, 130]], [[100.5, 80, 130, 110]], '100,80,130,110'])
-            await refused(`a rectangle to leave out at ${JSON.stringify(leaveOut)}`, { ...structuredClone(edited), cut: { leaveOut } }, [row],
+            await refused(`a rectangle to leave out at ${JSON.stringify(leaveOut)}`, { ...structuredClone(withoutScene), cut: { leaveOut } }, [row],
                 /"cut": the settings the picture was cut with/)
-        const leftOut = await importOf({ ...structuredClone(edited), cut: { leaveOut: [[100, 80, 130, 110], [300, 90, 320, 120]] } }, [row])
+        const leftOut = await importOf({ ...structuredClone(withoutScene), cut: { leaveOut: [[100, 80, 130, 110], [300, 90, 320, 120]] } }, [row])
         assert.equal(leftOut.code, 0, leftOut.stderr)
-        const washed = await importOf({ ...structuredClone(edited), cut: { wash: [[120, 80], [300, 90]], washTolerance: 30, white: [[200, 400]] } }, [row])
+        const washed = await importOf({ ...structuredClone(withoutScene), cut: { wash: [[120, 80], [300, 90]], washTolerance: 30, white: [[200, 400]] } }, [row])
         assert.equal(washed.code, 0, washed.stderr)
     } finally {
         rmSync(pictures, { recursive: true, force: true })
@@ -1563,7 +1620,7 @@ test('a plate that rests on a licence alone passes, and a ShareAlike licence is 
 // with its scene left out ("in", with the batch it came with), skipped, with the reason, or cut with the scene
 // left out and not in the pack yet ("waits", with what is to be looked at first and the settings of the cut).
 // The rows are held to the pack here, in both directions: a plate that was brought in has the record of that
-// leaf, the record says the edit, the plate is in the pack and its credit says "edited"; and no other record
+// leaf, the record says "scene", the plate is in the pack and its credit says "scene"; and no other record
 // and no other credit says so. The import refuses the same on its own; this holds the committed files to it,
 // and the list to being whole.
 const scenes = decisions.scenes.plates
@@ -1575,7 +1632,7 @@ const WAITS = /^Cut with its scene left out, and not in the pack yet\. To be loo
 const SCENE_WAITS = /^The plate is a painted scene, and the cut that leaves its scene out is not in the pack yet/
 // The settings a cut can have (CUT in scripts/plates/import-plates.py).
 const CUT_SETTINGS = ['turn', 'box', 'threshold', 'minArea', 'holeArea', 'wash', 'washTolerance', 'white', 'leaveOut']
-test('every painted scene of the books has its state, and the ones that were brought in say that they were edited', () => {
+test('every painted scene of the books has its state, and the ones that were brought in say that their scene was left out', () => {
     assert.equal(scenes.length, 90, 'the painted scenes the search found')
     const names = new Map([...json('src/assets/data/master.json'), ...json('src/assets/data/hummingbirds.json')].map(card => [card.id, card['Common name']]))
     for (const row of scenes) {
@@ -1605,16 +1662,16 @@ test('every painted scene of the books has its state, and the ones that were bro
     for (const row of scenesIn) {
         const id = String(row.card)
         assert.equal(everything[id]?.scan.page, row.leaf, `${id}: the record is not of the leaf that was brought in`)
-        assert.equal(everything[id].edit, 'scene', `${id}: the record does not say that the plate was edited`)
+        assert.equal(everything[id].scene, 'removed', `${id}: the record does not say that the plate's painted scene was left out`)
         assert.ok(id in plates, `${id}: brought in and held back`)
-        assert.equal(manifest[id].edited, 'scene', `${id}: the credit does not say that the plate was edited`)
+        assert.equal(manifest[id].scene, 'removed', `${id}: the credit does not say that the plate's painted scene was left out`)
         assert.equal(everything[id].source.name, ARCHIVE, id)
     }
     const broughtIn = scenesIn.map(row => String(row.card)).sort()
-    assert.deepEqual(Object.keys(everything).filter(id => everything[id].edit !== undefined).sort(), broughtIn, 'the records that say "edit"')
-    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].edited !== undefined).sort(), broughtIn, 'the credits that say "edited"')
-    // A setting that leaves a painted wash or a rectangle of the page out is an edit, whatever else the record says.
-    assert.deepEqual(Object.keys(everything).filter(id => (everything[id].cut?.wash || everything[id].cut?.leaveOut) && everything[id].edit !== 'scene'), [])
+    assert.deepEqual(Object.keys(everything).filter(id => everything[id].scene !== undefined).sort(), broughtIn, 'the records that say "scene"')
+    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].scene !== undefined).sort(), broughtIn, 'the credits that say "scene"')
+    // A setting that leaves a painted wash or a rectangle of the page out is said, whatever else the record says.
+    assert.deepEqual(Object.keys(everything).filter(id => (everything[id].cut?.wash || everything[id].cut?.leaveOut) && everything[id].scene !== 'removed'), [])
 
     for (const row of scenes.filter(row => row.state === 'skipped')) {
         const id = String(row.card)
@@ -1625,7 +1682,7 @@ test('every painted scene of the books has its state, and the ones that were bro
         // Skipped for another plate of the same bird: that one was brought in.
         if (/^Another plate of this bird was brought in/.test(row.why)) assert.ok(broughtIn.includes(id), `${id}: skipped for a plate that was not brought in`)
     }
-    // A plate that waits is not in the pack: no picture, no credit, and no record that says it was edited. Where
+    // A plate that waits is not in the pack: no picture, no credit, and no record that says its scene was left out. Where
     // its leaf has a record, that record is of the plain cut and is held back, and its line says why.
     assert.equal(new Set(scenesWaiting.map(row => row.card)).size, scenesWaiting.length, 'two plates wait for one card')
     for (const row of scenesWaiting) {
@@ -1790,14 +1847,17 @@ test('the cutter asks no server for anything and holds nothing that makes or cha
     assert.ok(settings.length > 0)
     // The plate survey cut the first plates with the cutter's own numbers, from the scan as it is. A plate that was
     // cut later can have settings, whichever source it is from: a leaf of a book, or a file found by the bird's name.
+    // Where a plate of the first import was edited afterwards and the edit cuts the scan again (the box inside the
+    // Asian Koel's frame), that box is in the edit's operations ("edit.ops"), and "picture" is still the survey's cut.
     for (const id of FIRST_IMPORT) assert.equal(everything[id].cut, undefined, `${id} ${everything[id].bird}: a plate of the first import has no settings`)
     for (const source of [ARCHIVE, COMMONS])
         assert.ok(settings.some(plate => plate.source.name === source), `no plate from ${source} has settings`)
 })
 
 // With the folder that holds the fetched files at hand, and the cutter's three packages, every
-// picture of the record is cut again and compared: the 403 of the first import, those from the books and
-// those found by the bird's name.
+// picture of the record is cut again and compared: those of the first import, those from the books and
+// those found by the bird's name. For a plate that was edited after the cut, this is the cut the edit
+// began with; test/plate-style.test.mjs makes the edited pictures again.
 const canCut = hasPython && spawnSync(python, ['-c', 'import numpy, PIL, scipy']).status === 0
 test('every picture is what the cutter makes of the fetched file with the record\'s settings', {
     skip: (!process.env.PLATES_FETCHED && 'set PLATES_FETCHED to the folder that holds the fetched files')
@@ -1808,11 +1868,11 @@ test('every picture is what the cutter makes of the fetched file with the record
         { cwd: root, encoding: 'utf8' })
     assert.equal(run.status, 0, run.stderr)
     assert.match(run.stdout, new RegExp(`^${Object.keys(everything).length} pictures are what this script cuts`))
-    // The plates that were edited, measured: nothing of what is kept whole is another pixel than the scan's. The
-    // script says how many pixels that is and how large a share of what the cards draw, and the documents that give
-    // those numbers give the script's.
-    const edited = Object.values(everything).filter(plate => plate.edit).length
-    const measured = run.stdout.match(new RegExp(`^${edited} of them are plates that were edited: (\\d+) of the (\\d+) pixels their cards draw are kept whole `
+    // The plates whose painted scene was left out, measured: nothing of what is kept whole is another pixel than the
+    // scan's. The script says how many pixels that is and how large a share of what the cards draw, and the documents
+    // that give those numbers give the script's.
+    const withoutScene = Object.values(everything).filter(plate => plate.scene).length
+    const measured = run.stdout.match(new RegExp(`^${withoutScene} of them are plates whose painted scene was left out: (\\d+) of the (\\d+) pixels their cards draw are kept whole `
         + `\\((\\d+\\.\\d)%; from (\\d+\\.\\d)% to (\\d+\\.\\d)% a plate\\), and each of those is the scan's own pixel`, 'm'))
     assert.ok(measured, run.stdout)
     const [whole, drawn, share, least, most] = measured.slice(1)
@@ -1923,7 +1983,9 @@ const appSource = [
     ...platesSources,
     read('src/app/search/search.component.html'),
     read('src/app/search/search.component.ts'),
-].join('\n').replace(/'\s*\+\s*'/g, '')   // a long string split over two lines in TypeScript
+].join('\n')
+    .replace(/'\s*\+\s*'/g, '')   // a long string split over two lines in TypeScript
+    .replace(/\\'/g, "'")          // an apostrophe in a string, which TypeScript writes with a backslash before it
 
 test('every plates string is used by the app, and every string the plates templates translate is listed', () => {
     assert.deepEqual(strings.filter(string => !appSource.includes(`'${string}'`)), [], 'listed but not used')
@@ -1953,11 +2015,19 @@ test('every language file knows every plates string', () => {
 // of the "Bird display" select now, and the switch's label and tooltip went with it. The credit
 // was behind an info button under the card until a card got a page of its own, where the credit
 // stands under the plate; the button's name and the sentence that pointed to it went with it.
-test('the strings of the switch and of the info button the plates once had are in no language file', () => {
+// And the list of all credits said that each plate "is otherwise shown as it was drawn" until some
+// plates were edited after the cut. A sentence that is reworded gets a new key; the old one is
+// listed under `retired` in strings.json, and add-strings.py takes its row out of the workbooks.
+test('the strings of the switch and of the info button the plates once had, and every string that was retired since, are in no language file', () => {
+    const since = Object.keys(listed.retired.strings)
+    assert.ok(since.includes('The bird pictures are plates from old bird books, all in the public domain. '
+        + 'Each was cut to the card from a scan and is otherwise shown as it was drawn.'))
     const retired = [
         'Bird pictures: historical plates', 'Show a plate from an old bird book on every bird that has one', 'Plate credit',
         'These pictures are plates from old bird books, all in the public domain. Open a bird and use the info button under its picture to see the credit of its plate.',
+        ...since,
     ]
+    assert.deepEqual(retired.filter(string => appSource.includes(`'${string}'`)), [], 'still in the app')
     assert.deepEqual(retired.filter(string => strings.includes(string)), [], 'still listed in strings.json')
     for (const language of languages)
         assert.deepEqual(retired.filter(string => string in other[language]), [], language)
@@ -1967,13 +2037,14 @@ test('the strings of the switch and of the info button the plates once had are i
 // `{source}` where it puts a name, `{artist}` and `{year}` a name and a year of death, `{licence}`
 // and `{author}` a licence's name and whom the licence asks to be named. A translation that loses
 // one, or misspells it, shows a sentence without its number and nothing else notices; the lines
-// with the names fall back to English.
+// with the names fall back to English. `{what}` is where the line of an edited plate says what was
+// done to it, and that line falls back to English too.
 const places = text => (text.match(/\{[^{}]*\}/g) ?? []).sort()
 
 test('a translation keeps the places for the numbers and the names', () => {
     const withPlaces = strings.filter(string => places(string).length > 0)
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{year}'], ['{artist}', '{year}'],
-        ['{author}', '{licence}']], 'the strings with places')
+        ['{author}', '{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {
         for (const language of languages) {
             const translated = other[language][string]?.Translated
@@ -2054,15 +2125,17 @@ test('what the list of all credits says about the pack is true of it', () => {
     assert.deepEqual(Object.keys(plates).filter(id => !GROUNDS.includes(plates[id].ground)), [], 'plates without a public-domain ground')
 
     // What a licence asks for, and what was done to the picture. Every licensed credit has the three
-    // things the sentence names (the test of the credits above holds them), and every picture is
-    // the survey's cut of the scan and nothing else (the first import's hash above holds that).
+    // things the sentence names (the test of the credits above holds them), and the picture of a
+    // licensed plate is the cut of its scan and nothing else: no such plate is edited after the cut
+    // (the import refuses an `edit` beside a `licence`, and plate-style.test.mjs plants one).
     says('the credit names the licence, with a link to its text, and whom the licence asks to be named.')
     says('it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.')
     assert.ok(Object.values(manifest).some(credit => credit.licence), 'the list speaks of a licence, and no plate has one')
+    assert.deepEqual(Object.keys(plates).filter(id => plates[id].licence && plates[id].edit), [], 'a licensed plate that was edited after the cut')
     // "It was cut to the card from the scan", and nothing else was done to it: a plate under a licence whose painted
     // scene was left out would be more than cut, and neither this paragraph nor the credit's "Adapted (cut to the
     // card)" would say all that was done to it. No plate is both today; the first that is needs those words changed.
-    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].licence && manifest[id].edited), [], 'a plate under a licence that was edited')
+    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].licence && manifest[id].scene), [], 'a plate under a licence whose painted scene was left out')
 
     // "A recent copyright notice": the notice a plate is held back for is of a year from which a copyright can
     // still run, and the one notice the pack shows a plate beside is of a year from which none can (the credit
@@ -2082,23 +2155,34 @@ test('what the list of all credits says about the pack is true of it', () => {
     assert.deepEqual(Object.keys(held).filter(id => SCENE_WAITS.test(held[id].why)),
         scenesWaiting.map(row => String(row.card)).filter(id => id in everything))
 
-    // The first paragraph: where a credit says that the plate was edited, the bird stood in a painted scene and the
-    // scene around it was removed. It speaks of the credit and not of every bird in a scene, because the pack has
-    // plates of Wikimedia Commons whose vignette the plain cut kept. The plates it is true of are those the list of
-    // painted scenes brings in, and the words the site has for the edit begin as the paragraph quotes them.
-    says('Where a credit says "Edited for Wingsearch", the bird stood in a painted scene and the scene around it was removed; '
-        + 'the bird was not redrawn or recoloured. Every other plate is shown as it was drawn.')
-    assert.ok(scenesIn.length > 0 && scenesIn.every(row => manifest[row.card]?.edited === 'scene'))
-    const editText = /scene: '(Edited for Wingsearch: [^']+)'/.exec(read('src/app/plates/plates.service.ts'))?.[1]
-    assert.ok(editText && strings.includes(editText), 'the words the site has for an edited plate are not a string of the pack')
+    // The first paragraph ends with a sentence about the plates whose painted scene was left out: where a credit says
+    // "painted scene removed", the bird stood in a painted scene and the scene around it was left out as the plate was
+    // cut to the card, and no outline was marked for it. It speaks of the credit and not of every bird in a scene,
+    // because the pack has plates of Wikimedia Commons whose vignette the plain cut kept. The plates it is true of
+    // are those the list of painted scenes brings in, and the words the site has for them end as the sentence quotes
+    // them. "As the plate was cut to the card": the picture of such a plate is the cutter's own (its record has no
+    // "edit", which is what a picture that was changed after the cut has). "No outline was marked for it": the
+    // sentences before it say that a program marked the bird's outline where a background was taken away, which is
+    // true of the plates that were edited after the cut (test/plate-style.test.mjs holds them to it) and of none of
+    // these: a record's masks are part of its "edit".
+    says('Where a credit says "painted scene removed", the bird stood in a painted scene and the scene around it was left out '
+        + 'as the plate was cut to the card; no outline was marked for it.')
+    assert.ok(scenesIn.length > 0 && scenesIn.every(row => manifest[row.card]?.scene === 'removed'))
+    assert.deepEqual(scenesIn.map(row => String(row.card)).filter(id => everything[id].edit !== undefined || fileOf(everything[id]) !== everything[id].picture), [],
+        'a plate whose painted scene was left out, and whose picture is not the cutter\'s own')
+    const sceneText = /removed: '(Edited for Wingsearch: [^']+)'/.exec(read('src/app/plates/plates.service.ts'))?.[1]
+    assert.ok(sceneText && strings.includes(sceneText), 'the words the site has for a plate whose painted scene was left out are not a string of the pack')
+    assert.ok(sceneText.endsWith(': painted scene removed.'), 'the credit\'s line no longer ends with the words the list quotes')
+    // The two parts of the first paragraph are drawn one after the other, in one paragraph of the list.
+    assert.match(read('src/app/plates/plate-credits-dialog.component.html'), /<p>\s*\{\{about \| translate\}\}\s*\{\{aboutAScene \| translate\}\}\s*<\/p>/)
 })
 
-// What is said of an edited plate is what was done and what was measured, and no more. The cutter leaves the scene
+// What is said of a plate whose painted scene was left out is what was done and what was measured, and no more. The cutter leaves the scene
 // out and keeps the scan's own pixels; the measure is of the pixels that are kept whole, which is a share of what a
 // card draws; a pale part of a bird can go with the paper or the wash; the edge of every cut is soft. So no text of
 // the pack says that nothing of the bird was changed, or that nothing is faded or blended, and the texts that give
 // the measure give it as a share.
-test('no text says more of an edited plate than was done and measured', () => {
+test('no text says more of a plate whose painted scene was left out than was done and measured', () => {
     const texts = ['README.md', 'CLAUDE.md', 'scripts/plates/README.md', 'i18n/README.md', 'scripts/plates/cut-plate.py', 'scripts/plates/import-plates.py',
         'scripts/plates/decisions.json', 'src/app/plates/plate-credits-dialog.component.html', 'e2e/plates.spec.ts', 'e2e/README.md']
     const tooMuch = [/nothing of the bird (was|is) changed/i, /no pixel of the bird was changed/i, /(is|are) faded,? (or )?blended/i,
@@ -2123,7 +2207,7 @@ test('what a rectangle that a cut leaves out holds is said for each plate that h
     assert.ok(table.startsWith('<!-- rectangles -->'), 'scripts/plates/README.md no longer has the place for what the rectangles hold')
     const withRectangles = Object.keys(everything).filter(id => everything[id].cut?.leaveOut)
     for (const id of withRectangles) {
-        assert.ok(everything[id].edit, `${id}: a rectangle is left out of a plate that does not say it was edited`)
+        assert.ok(everything[id].scene, `${id}: a rectangle is left out of a plate that does not say that its scene was left out`)
         assert.match(table, new RegExp(`^\\| ${everything[id].bird.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')} \\(${id}\\) \\| \\S`, 'm'),
             `${id} ${everything[id].bird}: scripts/plates/README.md does not say what the rectangles of its cut hold`)
     }
@@ -2134,18 +2218,18 @@ test('what a rectangle that a cut leaves out holds is said for each plate that h
 })
 
 // A white part of a bird goes with the paper, and with a painted scene left out it can go with the wash. The folder's
-// README names the edited plates that are kept with such a part gone: each named is an edited plate of the pack, and
-// the two numbers of the sentence are the number named and the number of edited plates.
-test('the edited plates that the README names as kept with a white part gone are edited plates of the pack', () => {
+// README names the plates of that kind that are kept with such a part gone: each named is such a plate of the pack, and
+// the two numbers of the sentence are the number named and the number of plates whose painted scene was left out.
+test('the plates whose painted scene was left out that the README names as kept with a white part gone are such plates of the pack', () => {
     const said = read('scripts/plates/README.md').replace(/\s+/g, ' ')
         .match(/(\w+) of the (\w+) plates whose painted scene was left out are of that kind as well: (.*?)\. On a ground that is not white/)
-    assert.ok(said, 'scripts/plates/README.md no longer names the edited plates that are kept with a white part gone')
+    assert.ok(said, 'scripts/plates/README.md no longer names the plates whose painted scene was left out that are kept with a white part gone')
     const NUMBER = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 }
     const number = word => NUMBER[word.toLowerCase()] ?? Number(word)
     const named = [...said[3].matchAll(/\((\d+)\)/g)].map(([, id]) => id)
     assert.equal(number(said[1]), named.length, 'the number of plates the sentence names')
     assert.equal(number(said[2]), scenesIn.length, 'the number of plates whose painted scene was left out')
-    assert.deepEqual(named.filter(id => !(plates[id]?.edit)), [], 'named, and not an edited plate of the pack')
+    assert.deepEqual(named.filter(id => !(plates[id]?.scene)), [], 'named, and not a plate of the pack whose painted scene was left out')
     assert.equal(new Set(named).size, named.length)
 })
 
@@ -2255,7 +2339,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.ok(front, 'README.md no longer has the sentences with the pack\'s numbers')
     assert.deepEqual(front.slice(1).map(Number), [total, licensed.length, Object.keys(held).length], 'README.md')
 
-    const megabytes = (ids.reduce((sum, id) => sum + plates[id].picture.bytes, 0) / 1e6).toFixed(1)
+    const megabytes = (ids.reduce((sum, id) => sum + fileOf(plates[id]).bytes, 0) / 1e6).toFixed(1)
     const notes = read('CLAUDE.md').replace(/\s+/g, ' ')
     const noted = notes.match(/(\d+) public-domain plates from old bird books \((\d+) birds, (\d+) hummingbirds\) in `assets\/cards\/birds-plates\/<id>\.webp`, ([\d.]+) MB/)
     assert.ok(noted, 'CLAUDE.md no longer has the sentence with the pack\'s numbers')
@@ -2300,6 +2384,14 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const sceneWaits = heldFor(SCENE_WAITS)
     const HAS_PLATE = /^The bird has a plate already/
     const skippedFor = fits => scenes.filter(row => row.state === 'skipped' && fits(row)).length
+    // The files that were found later by the bird's name, for birds that had no plate: every file of Wikimedia Commons
+    // outside the first import but one, the wider scan of a plate that was in it (the American Bittern's), which is
+    // held to the same rules and was cut a day later.
+    const forBirdsWithoutAPlate = foundByName.filter(id => id !== LEFT_THE_FIRST_IMPORT.id)
+    assert.equal(forBirdsWithoutAPlate.length, foundByName.length - 1, 'the plate that left the first import has no record of a file of Wikimedia Commons')
+    // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
+    const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
+    const fetchedLater = commonsFiles.filter(row => !row.log_time_utc.startsWith('2026-12-04T'))
     const sentences = [
         ['where the plates come from', /(\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive \(/,
             [from(COMMONS), from(ARCHIVE)]],
@@ -2314,14 +2406,20 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         ]],
         ['how many plates from Wikimedia Commons the survey picked and how many were found later',
             /(\d+) of the plates from Wikimedia Commons that have a record were picked by the plate survey [^.]*\. The other (\d+) were found later by the bird's name,/,
-            [FIRST_IMPORT.length, foundByName.length]],
+            [FIRST_IMPORT.length, forBirdsWithoutAPlate.length]],
+        ['how many plates the first import had', /proves with it that the (\d+) plates of that import gave the hash the test held before,/,
+            [FIRST_IMPORT_WAS.plates]],
         ['how many versions the file of Pesquet\'s Parrot has', /Pesquet's Parrot's file \(card (\d+)\) has (\w+),/,
             Object.keys(everything).filter(id => everything[id].bird === 'Pesquet\'s Parrot').flatMap(id => [Number(id), everything[id].pageSays.versions])],
         ['how many files found by the bird\'s name were cut with one of the cutter\'s numbers set',
             /for (\w+) of the files found by the bird's name, one of the cutter's own numbers \(`threshold`[^)]*`holeArea`/,
             [foundByName.filter(id => ['threshold', 'holeArea'].some(setting => setting in (everything[id].cut ?? {}))).length]],
-        ['when the pictures were cut', /\(the pictures of the first (\d+) were cut on 3 December [^;]*; those of the (\d+) files found later were cut on 5 December/,
-            [FIRST_IMPORT.length, foundByName.length]],
+        ['on which day the files of Wikimedia Commons were fetched', new RegExp('were fetched on 4 December 2026 '
+            + '\\((\\w+) files on 5 December: the Red Avadavat\'s rendition, and the file page and the rendition of the American Bittern\'s wider scan\\),'),
+            [fetchedLater.length]],
+        ['when the pictures were cut', new RegExp('\\(the pictures of the first (\\d+) were cut on 3 December [^;]*; '
+            + 'those of the (\\d+) files found later were cut on 5 December [^,]*, and the American Bittern\'s, from its wider scan, on 6 December\\)'),
+            [FIRST_IMPORT.length, forBirdsWithoutAPlate.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
         ['why plates are held back', new RegExp('(\\d+) are held back: (\\d+) whose file was changed after the scan was made '
             + '\\(the page says so, in its file history or, for card (\\d+), in its "Other versions" field\\), '
@@ -2377,11 +2475,15 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         assert.ok(typed, `CLAUDE.md no longer has the sentence that says ${what}`)
         assert.deepEqual(typed.slice(1).map(number), counted, `CLAUDE.md, ${what}`)
     }
-    // "No record of the pack says nothing about rights at all", and a record with such a painter "is held back".
+    // "Three files on 5 December", and which: every other rendition and file page of Wikimedia Commons is of 4 December.
+    assert.ok(commonsFiles.length > 800, 'the table no longer has the files of Wikimedia Commons')
+    assert.deepEqual(fetchedLater.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+        ['2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition'],
+        'CLAUDE.md names the files of Wikimedia Commons that were not fetched on 4 December: these are the ones the table has')
     assert.deepEqual(Object.keys(plates).filter(id => plates[id].pageSays?.rights === 'none' || plates[id].evidence?.painter), [])
     // "The 35 plates that came in this way": they are every plate of the pack whose credit names a licence.
     assert.equal(fromFlickr.length, licensed.length)
-    // "The plates from Wikimedia Commons that have a record": the survey's and those found later are all of them.
+    // "The plates from Wikimedia Commons that have a record": the survey's, those found later and the one wider scan are all of them.
     assert.equal(FIRST_IMPORT.length + foundByName.length, Object.values(everything).filter(plate => plate.source.name === COMMONS).length)
     // "On a third": the library's other name is on one plate.
     assert.equal(scannedBy('Bibliothèque nationale de France'), 1)

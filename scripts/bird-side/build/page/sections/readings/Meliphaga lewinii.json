@@ -1,0 +1,845 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its strong, rattling notes sound like a machine gun. They carry a long way, and tell anyone who hears them that the bird is about.",
+   "key_sha256": "237e9a62266edc7b226e3e3339c687b43946d0361cdbb72f2617fae5c8e0dcb6",
+   "note": "The grounds say \"strong 'machine gun […]\" that \"are heard over […].\" The line says only that.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says much the same of its loud, ringing whistle: even when leaves hide the bird, the note always gives it away.",
+   "key_sha256": "ba20e9b7c7513a3f3fa4514e38b776b055aea37af2c90a71c6ac4bfcfe2ec513",
+   "note": "Gould's 1865 Handbook says \"its presence, when not visible among the foliage, is always to be detected by the loud ringing whistle note.\" The source kind and year match. \"Much the same\" refers only to the note giving the bird away.",
+   "rests_on": [
+    "voice"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It pours the note out continually through the months of spring and summer, says the book.",
+   "key_sha256": "d5f42a3b21e46016641f58927d90de19f600c059d7bca299e8a07b2a62fd9b2d",
+   "note": "The grounds say \"which it continually pours forth during the months of spring and summer.\"",
+   "rests_on": [
+    "voice"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "ear1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its ear-patches are large, yellowish and shaped like a crescent. They tell it apart from other honeyeaters, except for two smaller look-alikes of tropical Queensland.",
+   "key_sha256": "26bd86f93fb793afd9ccf191257ea068eae386630ff318b9aecd998d5e810724",
+   "note": "The grounds say \"large, yellowish, crescent […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "ear1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Those two are the Graceful and the Yellow-spotted Honeyeater. Voice, body size, and the size and shape of the patch help to tell them apart.",
+   "key_sha256": "e48b3d72a1cbe7edcd6d4add2d95a73ee4636c4b760344dbfbda099871ba1ef7",
+   "note": "The grounds say \"Body size, voice […].\" This names the two look-alikes.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 19–22 cm",
+   "key_sha256": "6d45b5a668911207436bfc0a07c88164774656b0a9d875dade6dcef39b1682b6",
+   "note": "The grounds say \"around 19–22 […].\" The line keeps the hedge as \"about\" and the same span and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 2.0–2.7 cm",
+   "key_sha256": "ef12a67e09a248ec4091c03698c344bcf53be4248ecb12fa941d8dea7c65d706",
+   "note": "The grounds say \"the bill is […].\"",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 27–49 g",
+   "key_sha256": "1410909b1e24a6c655cac55ed1797b069ccdbc62d59ddd767a424355045798a8",
+   "note": "The grounds say \"with a weight […] \"around\" in that sentence attaches to the length, not the weight.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a dark greenish-grey bird. The fleshy corners of its mouth, the gape, are creamy yellow.",
+   "key_sha256": "7e479ee974d913920b3c8adbb992e9a5d5705d0e49b6a04c0aa01e34eb0ca5ed",
+   "note": "The grounds say \"dark greenish-grey […]).\"",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eye is blue-grey and its bill black. When it flies, pale yellow edges show on the flight feathers.",
+   "key_sha256": "6642a7e35dd46f770180a8e89216df53597d19bbc93837c99064933cd05288b9",
+   "note": "The grounds say \"The bill is […]\" and \"In flight, the […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look much the same.",
+   "key_sha256": "164e036a4df2b0f1b80dff435024b0bb4dc45bf2ac00bc53abcd06aff1440e12",
+   "note": "\"Both sexes are […]\" carries \"look much the same\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1865 book agrees about the colour, but says the female is the smaller.",
+   "key_sha256": "ca71402b7e4c2ef99efdfcec4539ac61ef6924ff7e332a6414ba72f30c495b38",
+   "note": "Gould says \"the sexes are alike in colour\", which supports the colour part. He says only that \"the female presents the same disparity of size\" as in other species of the genus, and never says which sex is smaller, so \"the female is the smaller\" goes beyond these words."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in wet sclerophyll forest and in rainforest, and often strays into woodland that is more open.",
+   "key_sha256": "996760c42913a9d5a146c57c480205a145faae30a334556271e90ae8e9bc4c34",
+   "note": "This matches \"found in both […]\", and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has it in the thick brushes, where it likes low shrubby trees better than bigger ones.",
+   "key_sha256": "af2caab53dc34ba5c2e6146a81c995a9b4ffdcfdd58c7d2bd5d3227b123bfa0d",
+   "note": "Gould writes \"inhabits the thick brushes\" and \"prefers low shrubby trees to those of a larger growth\". The 1865 date and the kind of source agree with the citation.",
+   "rests_on": [
+    "common",
+    "tame"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mostly stays in one area the whole year. Some birds do move downhill for the cooler months of winter.",
+   "key_sha256": "9730537debce722a1983cc96f4761921face48b9df6448091c1bdd08c0e63cd2",
+   "note": "\"Rather sedentary... tending to stay […]\" carries both sentences, hedges included.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fruit is most of its food, berries and small fruits above all. Nectar and insects are eaten too.",
+   "key_sha256": "b526084497ce58dcc44a36f8327cdabaa2f5765066f7c6446bd313454d463a4d",
+   "note": "This matches \"feed mostly on […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book names insects and the pollen of flowers first, and fruits and berries as taken only occasionally.",
+   "key_sha256": "067e5c68c56c54baa886a9ac49a2ec2f8a54092d39b95765124e086533d9e05e",
+   "note": "Gould writes \"feeds on insects, the pollen of flowers, and occasionally fruits and berries\". That order and the word \"occasionally\" carry the line, and the 1865 citation is right.",
+   "rests_on": [
+    "food"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on tree trunks and up in the top branches. Some of its insects are caught in the air.",
+   "key_sha256": "da078d734b981d135eff0811348191115b0e4bc44d14733fb1e517c21d949707",
+   "note": "This matches \"feed in the […]\" and \"Some insects are […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "9d80eb56e7bedb7b3c14d8595d484af91daa8b859495590c99876b536ffec489",
+   "note": "\"The two to […]\" gives 2–3 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 14 days",
+   "key_sha256": "34aba95fb29be981964d7dc6acbf305a13f7e3ff8d75fc7e78ef10e99ff646b6",
+   "note": "\"Incubated for about […]\" gives the figure, and the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are oval. An 1865 book counts two, pearly white, with purplish-brown spots that form a zone at the larger end.",
+   "key_sha256": "28976edd4f222445d3b2a447056a955da217b95bf3001d42931968e01a0972fe",
+   "note": "'oval eggs' is in the Wikipedia sentence. Gould 1865 says 'two in number, of a pearly white spotted with purplish brown, the spots forming a zone at the larger end'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it builds a large cup of plant matter and other things, and gives it a soft lining.",
+   "key_sha256": "86968c68f327ca4817b34b8788346a5cf34990922499feb117e9fd0c38e0eb21",
+   "note": "'a large cup […]… lined with soft material'. The line only leaves out the spider web.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of the 1865 book found one nest: a neat cup of sticks hung by its brim, in the thickest part of a creeper that overhung a small pool.",
+   "key_sha256": "dd43b3ece77c751fdb0f0b3f70869ab2b690aee66874239009204828774ea615",
+   "note": "Gould 1865: 'I found a nest… placed in the thickest part of one of the creeping plants which overhung a small pool… cup-shaped… suspended by the brim, and very neatly made of sticks'.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents look after the young. Which of them builds the nest, and which sits on the eggs, is unclear.",
+   "key_sha256": "9fac2f1b2cdfe0890720bfcaf4b1b15b817b7354e18aab290af638f54f635bf0",
+   "note": "'It is unclear […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds from September to January. Once hatched, the young stay in the nest for 14 days more.",
+   "key_sha256": "98def974b51b2f50ff3603d2723ad59a9cf8d4d45930b56b91c08a5aeb879a51",
+   "note": "'breed during September […]'. The 'about' in the source hedges the incubation, not the nestling period.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Normally a bird is seen by itself, though loose groups may form.",
+   "key_sha256": "b192501c31542e3bf6f8db9407e6d3accef7584e09ff7312ff2377e91d1c298c",
+   "note": "'normally seen alone […]'. Both the hedge and the 'may' are kept."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "group",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in a loose group: up to 10 birds",
+   "key_sha256": "dbbdd2bab81c5518c0ee1cd79daa1bf7e07bdc4313b54421c771afdea9ed0839",
+   "note": "'loose groups of […]'. The number, the 'up to' and the name all match."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Where it lives, it is often heard calling.",
+   "key_sha256": "ecdda19744dc9aa393bdc07d893d08631202dcbbe6fbdaf7d6f9c2ad492523a5",
+   "note": "The source says 'its call is […]', but the grounds do not show what 'these areas' are. 'Where it lives' may say more than the source."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In eastern Australia it likes the wetter parts best. Its range runs from the north of Queensland down to the middle of Victoria.",
+   "key_sha256": "0136f62cf7abd0202801e4e9a202b6bad3fcc9a8426c49f6a9c5650c986fd0af",
+   "note": "'prefers the wetter […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There it lives in the ranges that follow the east coast.",
+   "key_sha256": "f5008a533403172d1c7a75ac04102c7199f12120d322879d670646651f85e7e4",
+   "note": "'inhabits the ranges […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of the 1865 book saw none in South Australia, and did not believe the bird went so far west.",
+   "key_sha256": "af973e320ef59a3b306ba93b811c06543c9ba66e5709b8c89440bd02b1464645",
+   "note": "Matches \"No examples came under my notice in South Australia, and I do not believe that it extends so far to the westward\" (Gould, 1865).",
+   "rests_on": [
+    "common"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it a common bird.",
+   "key_sha256": "762f03cf7151780aa15a85739039f76eaac30c436e242fd9ac6df8a9ad50b5e8",
+   "note": "Matches \"It is a […]\". The ground does not name its source, but nothing in it goes against the line's Wikipedia attribution.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1865 called it very common in New South Wales.",
+   "key_sha256": "c7c709ef176c4ae67ddf5080d2ad30a9b42c5891ae9b54dc0fd51cf1ebf6fad8",
+   "note": "Matches \"very common in New South Wales\" (Gould, Handbook, 1865).",
+   "rests_on": [
+    "common"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spider web holds its nest together.",
+   "key_sha256": "4db91261e85bfa43f082c2ade076ac2aed30872875521d63dfd407d19da49814",
+   "note": "Matches \"bound together with […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird has brown eyes. A grown bird’s are blue-grey.",
+   "key_sha256": "97a4427d1f450bba2573e5883f49d280ca87733c471b53875ecfff444393154f",
+   "note": "Matches \"Young ... have brown eyes\" and, for adults, \"the eye is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1865 a writer told how he often got within a few yards of one, in dense brush, without alarming it in the least.",
+   "key_sha256": "8af26b0f1cf594cfdac00c26b22a923af37b35670a7654bc1b24ec75a3a6874a",
+   "note": "Matches \"I have often been permitted to approach within a few yards of it while threading the dense brushes without causing it the least alarm\" (1865).",
+   "rests_on": [
+    "tame"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name honours John Lewin, an Australian artist. He was the first to describe the bird, in a book of 1808 on the birds of New Holland.",
+   "key_sha256": "3d46cf9c42162af81e6168ce5cd3fe5b2bd12c32691e45b3636b87a4d954d8c6",
+   "note": "Matches \"commemorates the Australian […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book says the bird is beautifully pictured there, and takes up the name lewinii that Swainson had proposed.",
+   "key_sha256": "9759133f5b451d989d6e1f5723930b0300f9f007913e23434670145306ad7e98",
+   "note": "Matches \"where it is beautifully figured\" and \"adopt the specific name Lewinii proposed for it by Swainson\".",
+   "rests_on": [
+    "lewin"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the Yellow-eared Honeyeater.",
+   "key_sha256": "cf9a9ad8ace595a5d981429593a0e7f1728e74241368d7c918a1c9e2a7f45ee8",
+   "note": "Matches \"Another name is […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The 1865 book uses that name too, and lists an older one: Spot-eared Creeper.",
+   "key_sha256": "ebd79bc2e2e66802036a24c2b6849ba7aa47ec4b10f4f1b97a7ccf82e87d4963",
+   "note": "The 1865 book does use \"Yellow-eared Honey-eater\" and cites \"Spot-eared Creeper, Shaw, Gen. Zool.\". But the grounds give no date for Shaw's work, so they do not show that the name is \"older\"."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has three subspecies.",
+   "key_sha256": "f9a083cc7bdc73026066a983e6e2796a155eb393bd47120e87047f08266b82fb",
+   "note": "The grounds say \"Three subspecies are recognised\", and the line says no more.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan that can be trusted. Read for it: Wikipedia, “Lewin’s honeyeater”, the revision of 13 January 2026: one figure called an average wingspan, smaller than half the bird’s length in the same sentence, so this page does not show it. Gould, 1865, vol. 1, pp. 503–504: none. Wikidata, item Q657063, as it stood on 15 November 2026: none.",
+   "key_sha256": "2feddf22b5f3cb033dd8073c397cb6d8bcdb43cf89ade177d6742506a346ade3",
+   "note": "Wikipedia gives \"average wingspan is […]\" against a length of 19–22 cm, and 8.4–10.6 is under half of 19–22, as the line says. The Gould passages have no wingspan, and the Wikidata file has no P2050 statement even though the tool reads that property."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first row is Wikipedia’s range. The two below are Wikidata’s weights of a grown male and a grown female.",
+   "key_sha256": "4daa423d967b8b94594dc0e3b39fed17b1d350f6994f7d8c918026272f8e0eef",
+   "note": "27–49 g is the Wikipedia sentence's range. 36 g and 32 g are Wikidata's \"adult weight\" figures, marked \"male organism\" and \"female organism\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1865 book’s. A flying beetle stands for “insects”.",
+   "key_sha256": "a6e5068f08fc70879d58b1535a579ba22cc5ceddadbee0992a759624d2bb3998",
+   "note": "All three captions are the words of Gould's 1865 Handbook, p. 503. The beetle picture was \"held against the word: stand-in\" for \"insects\".",
+   "rests_on": [
+    "food",
+    "food",
+    "food"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1865, which names New South Wales alone. The line below gives the range as Wikipedia’s article has it, from Queensland to Victoria; those two states are not filled.",
+   "key_sha256": "dc78a3fc6ac6b17f98a5c650460a260dbfc1714b1f2ce33ccc41cb845d01e27f",
+   "note": "The book names South Australia as well, though only as a place where \"No examples came under my notice\", so \"names New South Wales alone\" can be misread. The map's box of 28°–38° S, 140°–154° E runs into Victoria, so it is unclear that Victoria is not filled."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A voice that gives it away",
+   "key_sha256": "31b2ac04678fcc47b4910d3b357b479553f0073ca22042bf666905c2bf2b27eb",
+   "note": "Wikipedia says the notes \"reveal its presence […]\", and Gould says its presence \"is always to be detected by the loud ringing whistle note\". Both carry the title; the ear-patch lines under it do not go against it.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "voice",
+    "voice",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a male",
+   "key_sha256": "41e51e21599f31b59c92365b1be55cbf857156e0e87322c9e0d6f557bea12759",
+   "note": "The Wikidata mass of 36 gram is marked \"male organism\" and \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a female",
+   "key_sha256": "11655b3c3bc0560502579d218576db3f9ad8c8cb9ed3cfe0996eab6c00f7d89c",
+   "note": "The Wikidata mass of 32 gram is marked \"female organism\" and \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4531bd13c45b4f406a830d03157e4fc2216d25a83fdd1c7b7f827cbbd1107fce",
+   "note": "What stands under the title is length, bill, weights, colour, eye, bill colour and the sexes, all of it size and look."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1865 book agrees about the colour, but says the female is the smaller, as in the other birds of its group.",
+   "key_sha256": "73ad62a3de570aa8e4c73a997020f547084fe219fc47390047e6a8468692d136",
+   "note": "Gould 1865 p. 503 says 'The sexes are alike in colour, but the female presents the same disparity of size… of the other species of the genus'. The genus passage on p. 502 says 'the females are smaller than the males', so the female is the smaller.",
+   "rests_on": [
+    "sexes",
+    "gsize"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Normally a bird is seen by itself, though loose groups of as many as 10 may form.",
+   "key_sha256": "a2e68bbbae8b2dc97d04280da3bff228c70725c5ea413aa3b722c985a6425c2f",
+   "note": "This matches 'normally seen alone […]', and the hedges 'normally' and 'may' are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "In the forests and woodland where it is found, it is often heard calling.",
+   "key_sha256": "131d569b2f892692b43c5fea96e483ba1e4eaf3342c601aebbfd9df35fb19a20",
+   "note": "The source says it is 'found in' rainforest and wet […] but only 'often wanders into […]'. The line counts woodland as where it is found. It is also unclear whether 'its call is […]' covers the woodland."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The 1865 book uses that name too, and lists one more: Spot-eared Creeper.",
+   "key_sha256": "5d042bcc87940114b9b47591c07cc1cb497c1f4877a047f435bf957ee13c9eb7",
+   "note": "Gould does use 'Yellow-eared Honey-eater' and cites 'Spot-eared Creeper, Shaw'. But 'lists one more' can be read as saying that is the only other name, and the grounds show only this one synonym line, not the whole list."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Only New South Wales is filled, from a book of 1865 that calls the bird very common there. The line below gives the range as Wikipedia’s article has it, from Queensland to Victoria; neither of those two states is filled.",
+   "key_sha256": "966dd723a3a97fa22b0c203966ab454b2e8508e2aa8607184aa06550e6a1458d",
+   "note": "The map lists 'Lives: New South Wales' only, from Gould's 'very common in New South Wales'. Wikipedia gives the range 'from northern Queensland […]', and neither state is filled."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0d6cdabd4aa00283b5839e9eb11d41bf0da31cdc15c54d05ab48360aa12db8ab",
+   "note": "Under the title stand the length, bill, weights, colour, gape, eye, bill colour, flight feathers and the sexes' likeness. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "sexes",
+    "gsize"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It is often heard calling in the forests where it is found.",
+   "key_sha256": "0a6483a545a4223032c12ba3a730f1be333bf314e2b9f6052d5e3b08439cacb4",
+   "note": "The grounds say \"its call is […]\", and those areas are the rainforest and wet […] where \"It is found\". The line keeps the hedge \"often\" and only leaves out the woodland.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The 1865 book uses that name too. Another name in its list is Spot-eared Creeper.",
+   "key_sha256": "488bc62c84780416f72cb4e4fa8c20ed6368ef7840af98cf755ea1131371d802",
+   "note": "The 1865 Gould Handbook does list \"Spot-eared Creeper, Shaw\" as a name, and it calls the bird \"Yellow-eared Honey-eater\". But the line's \"that name\" points to a name not shown in the grounds, so it is unclear whether the book carries it."
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The 1865 book calls it the Yellow-eared Honey-eater in its text. Another name in the book’s list of names is Spot-eared Creeper.",
+   "key_sha256": "7f1324e871d650aad1f3cfdf1caae55d5b88a0812c31711f93da418afb6b317d",
+   "note": "The text says \"The Yellow-eared Honey-eater is very common in New South Wales\", and the synonymy entry reads \"Spot-eared Creeper, Shaw, Gen. Zool.\". Both grounds cite Gould's Handbook, 1865, p. 503, which matches the 1865 book.",
+   "rests_on": [
+    "common",
+    "syn3"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "New South Wales is filled from a book of 1865. Queensland and Victoria are filled for one sentence of Wikipedia’s, which has the range run from Queensland’s north to the middle of Victoria. Each state is filled whole, though the bird keeps to the wetter parts in the east.",
+   "key_sha256": "e2449a8288dd71d1c555bb4c78437a56dc537258ba4db50f594bf885c892696c",
+   "note": "The 1865 book's 'very common in New South Wales' and Wikipedia's 'from northern Queensland […]' carry the fills. But 'keeps to the wetter parts' hardens the source's 'prefers the wetter […]'.",
+   "rests_on": [
+    "common",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Queensland”.",
+   "key_sha256": "397220ce21e212e19e488c4a23c2ddb110e39db6a6b50e16221784f2fb8f0cc4",
+   "note": "'from northern Queensland […]' puts the bird's range in Queensland, which carries 'Lives' there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria”.",
+   "key_sha256": "0e67c8d8e96693ce15894cd6f040dd2cf64566e3cf6c6f548ae15e637b9d5b03",
+   "note": "'from northern Queensland […]' puts the range into Victoria, which carries 'Lives' there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "802",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1865. Queensland and Victoria are filled for one sentence of Wikipedia’s, which has the range run from Queensland’s north to the middle of Victoria. Each state is filled whole, though the bird prefers the wetter parts in the east.",
+   "key_sha256": "64bd4403eed938a97189225787dbe5aff7dc77bf27cf1895ea640ac2e01d50c1",
+   "note": "Gould's 1865 Handbook says the bird 'is very common in New South Wales', and Wikipedia's sentence gives 'from northern Queensland […]'. The note's caveat that each state is filled whole though the bird 'prefers the wetter […]' matches that sentence and claims nothing more.",
+   "rests_on": [
+    "common",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1865 book’s. A flying beetle stands for “insects”, a heaped bowl for “occasionally fruits and berries”.",
+   "key_sha256": "bed8b1a88add6e470bb8747c8eb46546af4043b2c8008d1a139ddb7a74d8117f",
+   "note": "Both words come from the sentence cited as John Gould, Handbook to the Birds of Australia, vol. 1, 1865, so \"an 1865 book's\" is right. The pictures are described as a beetle with wings spread and \"a bowl heaped full of small round things\", both held as stand-ins, which \"stands for\" fairly says.",
+   "rests_on": [
+    "food",
+    "food"
+   ]
+  },
+  {
+   "bird": "Meliphaga lewinii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives one figure for it, smaller than half the bird’s length in the same sentence. Read for it: Wikipedia, “Lewin’s honeyeater”, the revision of 13 January 2026: one figure called an average wingspan, smaller than half the bird’s length in the same sentence, so this page does not show it. Gould, 1865, vol. 1, pp. 503–504: none. Wikidata, item Q657063, as it stood on 15 November 2026: none.",
+   "key_sha256": "c7e9d04ba71d453e7a78a672c7cd08d1f9b60aaaceda9b9e79e2e5c19483ec4f",
+   "note": "The article's Description gives \"The average wingspan […])\" in the same sentence as \"around 19–22 […]\". Each end of that span is below half the matching end of the length (9.5–11 cm), and no other wingspan appears in the lists, captions or box. The Wikidata statements (P2050 is read but absent) and the Gould 1865 passages give no wingspan; Gould's only measure is of the eggs."
+  }
+ ]
+}

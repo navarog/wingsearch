@@ -1,0 +1,446 @@
+{
+ "bird": "Loxia curvirostra",
+ "slug": "red-crossbill",
+ "sheet": "page-more.css",
+ "name": "Red Crossbill",
+ "works": [
+  "coues1903"
+ ],
+ "cite_every_page": true,
+ "intro": {
+  "id": "form",
+  "say": "The book writes of the American Red Crossbill.",
+  "on": [
+   "H:s"
+  ]
+ },
+ "hero": {
+  "figure": "coues-fig245",
+  "alt": "An old black-and-white picture from the book: two finches on a pine branch among long needles; the tips of the nearer one’s bill cross.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap245"
+  },
+  "credit": "From Coues, 1903, p. 385. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols."
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "The two halves of a crossbill’s bill bend to opposite sides, and their points cross.",
+    "on": [
+     "crossed",
+     "H:g"
+    ]
+   },
+   "more": {
+    "id": "ff1b",
+    "say": "The book says no other bird has this.",
+    "on": [
+     "crossed"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "At first sight the crossed bill looks like a deformity. The book calls it a handy tool.",
+    "on": [
+     "tool",
+     "nestlings"
+    ]
+   },
+   "more": {
+    "id": "ff2q",
+    "quote": "tool",
+    "from": "it acts like a pair of cutting pliers",
+    "to": "scissors in one"
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "At the same time the tongue works as a scoop. It takes the seed or pip laid bare in a pine-cone or a fleshy fruit.",
+    "on": [
+     "tool"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "In nestlings the points of the bill are not crossed. The bill gets its full shape only when the bird is grown.",
+    "on": [
+     "nestlings"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "It often nests in winter or early spring, when snow still covers the ground.",
+    "on": [
+     "nest"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In cages, the European kind is well known to lose its red.",
+   "on": [
+    "captive"
+   ],
+   "why": "kept in reserve; five are on the page"
+  },
+  {
+   "say": "Its flocks flutter and creep about in the leaves of cone-bearing trees.",
+   "on": [
+    "flocks"
+   ],
+   "why": "on the page under “Where it lives”"
+  },
+  {
+   "say": "Crossbills feed chiefly on pine seeds, which they husk out of the cones.",
+   "on": [
+    "gfood"
+   ],
+   "why": "on the page under “What it eats”"
+  },
+  {
+   "say": "Male crossbills are red; females are brown with an olive or yellowish tinge.",
+   "on": [
+    "sexes"
+   ],
+   "why": "kept in reserve; the page gives the colours of the American bird"
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "lorc/pine-tree",
+    "word": {
+     "id": "eat1",
+     "word": "gfood",
+     "from": "pine seeds",
+     "to": "pine seeds"
+    },
+    "whose": true
+   }
+  ],
+  "tiles_note": "A tree stands for “pine seeds”.",
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "Crossbills feed mostly on pine seeds.",
+     "on": [
+      "gfood",
+      "H:g"
+     ]
+    },
+    "more": {
+     "id": "eatb1b",
+     "say": "They husk the seeds out of the cones with their curious bills, and do it with skill.",
+     "on": [
+      "gfood"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb2",
+     "say": "The bill is also a handy tool for cracking nuts of some kinds and shelling out their kernels.",
+     "on": [
+      "tool",
+      "nestlings"
+     ]
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "len"
+  },
+  "bars": [
+   {
+    "label": "A male’s wing",
+    "num": {
+     "id": "wing",
+     "number": "wing"
+    }
+   }
+  ],
+  "wingspan": {
+   "id": "span",
+   "none": "The book we read for this bird gives no wingspan in its account of it.",
+   "looked": "Coues, 1903, vol. 1, pp. 385–386 (the account of this bird) and p. 384 (the genus): gives the wing (“wing 3.50”), not the spread of both wings. Wikidata, item Q26552, read on 4 December 2026 at 21:06 UTC: one wingspan, 29 centimetre; its one reference is a web address and names no work, and this site takes a figure of Wikidata’s only where a work is named."
+  },
+  "weight": {
+   "id": "weight",
+   "none": "The book we read for this bird gives no weight in its account of it.",
+   "looked": "Coues, 1903, vol. 1, pp. 385–386 (the account of this bird) and p. 384 (the genus): none. Wikidata, item Q26552, read on 4 December 2026 at 21:06 UTC: one mass, 2.95 gram, marked as a weight at birth; none of a grown bird."
+  },
+  "figure": {
+   "figure": "coues-fig246",
+   "alt": "An old black-and-white drawing of the head of a crossbill, seen from the side; the tips of its bill cross.",
+   "caption": {
+    "id": "cap2",
+    "quote": "cap246"
+   },
+   "credit": "From Coues, 1903, p. 386. The caption names L. A. Fuertes."
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "The grown male is red. His wings and tail are blackish, with no white marks.",
+     "on": [
+      "red"
+     ]
+    },
+    "more": {
+     "id": "look1b",
+     "say": "His red is usually tile-red or cinnabar. In some males it is brighter, in others it shades to brownish-red.",
+     "on": [
+      "red"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "The female and the young are a dull greenish-olive, much mixed with grey or dusky.",
+     "on": [
+      "female"
+     ]
+    },
+    "more": {
+     "id": "look2b",
+     "say": "They are brighter and more yellowish on the head and rump.",
+     "on": [
+      "female"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": "con-north-america",
+     "kind": "lives",
+     "word": {
+      "id": "map1",
+      "word": "range",
+      "from": "N. Am., alpine and northerly",
+      "to": "N. Am., alpine and northerly"
+     }
+    },
+    {
+     "area": "su-USB",
+     "kind": "winters",
+     "word": {
+      "id": "map2",
+      "word": "range",
+      "from": "S. in most of the U. S. in winter",
+      "to": "S. in most of the U. S. in winter"
+     }
+    },
+    {
+     "area": "US-ME",
+     "kind": "all-year",
+     "word": {
+      "id": "map3",
+      "word": "range",
+      "from": "resident in Maine",
+      "to": "resident in Maine"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "word": {
+      "id": "map4",
+      "word": "frange",
+      "from": "on the table lands of Mexico",
+      "to": "on the table lands of Mexico"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "range",
+      "from": "sometimes even to South Carolina and Louisiana",
+      "to": "sometimes even to South Carolina and Louisiana"
+     },
+     "why": "limits (“to”): the book says how far south it sometimes goes in winter"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "range",
+      "from": "mountains S. to Georgia",
+      "to": "mountains S. to Georgia"
+     },
+     "why": "mountains and a limit (“S. to”): the book does not say it fills that state"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "range",
+      "from": "in the Rocky and other mountains of the West",
+      "to": "in the Rocky and other mountains of the West"
+     },
+     "why": "mountains, which the map cannot fill. The map’s set has a “West (United States of America)”, which holds Alaska and Hawaii too; the book’s “the West” is not matched to it"
+    },
+    {
+     "word": {
+      "id": "nd4",
+      "word": "frange",
+      "from": "Southern Rocky Mts.",
+      "to": "Southern Rocky Mts."
+     },
+     "why": "mountains; no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd5",
+      "word": "frange",
+      "from": "westward to the Sierras Nevadas",
+      "to": "westward to the Sierras Nevadas"
+     },
+     "why": "a limit (“to”), and mountains"
+    },
+    {
+     "word": {
+      "id": "nd6",
+      "word": "frange",
+      "from": "to Guatemala",
+      "to": "to Guatemala"
+     },
+     "why": "a limit (“to”): the book says how far south that form goes"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "“All year” is the map’s word for the book’s “resident”; the map draws it for Maine. The book says “N. Am., alpine and northerly”; the map fills North America whole.",
+   "on": [
+    "range"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It lives in North America, in the high mountains and in the north.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "In winter it goes south into most of the United States, sometimes even to South Carolina and Louisiana.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "It stays all year in Maine, in mountains south to Georgia, and in the Rocky and other mountains of the West.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv4",
+     "say": "Its flocks flutter and creep about in the leaves of cone-bearing trees.",
+     "on": [
+      "flocks"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv5",
+     "say": "The book’s Mexican Crossbill lives in the southern Rocky Mountains, and southward on the table lands of Mexico to Guatemala.",
+     "on": [
+      "frange",
+      "H:f"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "Its first name, Loxia, is from the Greek loxos, crooked.",
+     "on": [
+      "H:g"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "nam2",
+     "say": "The Latin curvirostris means curve-billed. The book adds minor, lesser or smaller, for the American bird.",
+     "on": [
+      "H:s"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its English names in the book",
+  "list": [
+   {
+    "year_of": "coues1903",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "American Red Crossbill.",
+      "to": "American Red Crossbill.",
+      "whose": true
+     },
+     {
+      "id": "name2",
+      "word": "H:f",
+      "from": "Mexican Crossbill.",
+      "to": "Mexican Crossbill.",
+      "whose": true
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "The book (Coues, on North American birds) writes of the American Red Crossbill, its form “minor”, and of a Mexican form. The Red Crossbill of Europe and Asia is not in it. The page says at its top that the book writes of the American Red Crossbill, each ⓘ says whose words they are, and in the list of names each of the two English names has a small line under it that says of which form the book gives it; a reader may still take figures and colours for the whole species.",
+  "The crossed bill, the handy tool, the tongue, the nestlings and the food are said by the book of the crossbills as a group (the genus), not of this bird alone. The sentences say “crossbills” or “a crossbill’s bill”, and the food tile says “The book says this of the genus”.",
+  "“The crossed bill looks like a deformity” and “The bill is also a handy tool”: the book’s sentence says “The structures concerned in what would appear at first sight to be a deformity”; that these are the crossed points of the bill is in the sentence before it, which is shown behind the same ⓘ.",
+  "The pine tree stands for “pine seeds”: the nearest icon. Two addresses of a pine cone were asked for and are not there; no list of the icon set was read, so there may be a cone under another name.",
+  "“N. Am., alpine and northerly” fills the map’s North America whole, Greenland to Panama, for a bird of the mountains and the north (decision 3 at its largest). The line under the map says so. (Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.)",
+  "“S. in most of the U. S. in winter” fills the United States (main part) whole as “Winters”, on top of the continent’s “Lives”; Maine is “All year” for “resident in Maine”. The book’s “etc.” after Maine, and its mountains (“mountains S. to Georgia”, “the Rocky and other mountains of the West”), where it is resident too, cannot be drawn: so “All year” is shown for less than the book says.",
+  "Mexico is “Lives” for the Mexican Crossbill’s “on the table lands of Mexico”, inside a continent that is “Lives” already. Limits are listed and not drawn: South Carolina, Louisiana, Georgia, the Sierras Nevadas, Guatemala. (Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.)",
+  "No spread of wings is on the page: the book gives the wing (3.50 inches, drawn as the bar “A male’s wing”), not the spread of both. Wikidata has 29 centimetre with one reference, a web address that names no work, at a host whose robots file closes it to this site’s tool: not taken. (Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.)",
+  "No weight is on the page. Wikidata’s item has one mass, 2.95 gram, marked as a weight at birth: not taken.",
+  "The caption of the first picture calls the birds “Common Crossbill”, the heading of the account “American Red Crossbill”; the page shows the caption as the book prints it.",
+  "“Finches” in the description of the picture is the site’s word for what the picture shows (two small birds with thick bills); the second reader of the pictures agreed. A first description named cones; the reader could not tell cones from buds, and the word was taken out.",
+  "The length and the wing stand in the book’s description of the grown male (“Adult ♂:”), some lines after the mark. The page first gave them as the bird’s. A reader who was given the figure and a cut-out of the print, and neither the label nor the passage, said “the male”; the label in the data, the line under the figure and the row of the ruler now name the male. The passage in the data begins after the mark, so the mark itself is not among the proved words: what holds it is the reader’s answer, which quotes it.",
+  "The line under the tile now says that a tree stands for “pine seeds”: a reader who first said what the picture shows saw a whole conifer and no seed or cone."
+ ]
+}

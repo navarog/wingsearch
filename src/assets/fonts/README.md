@@ -50,6 +50,9 @@ address, and the font file carries the credit and the address.
 | `pangolin-cyrillic-400-normal.woff2` | Pangolin, cyrillic | Kevin Burke | OFL-1.1 | `Pangolin-OFL.txt` | https://github.com/googlefonts/pangolin | `@fontsource/pangolin` 5.3.0 | `files/pangolin-cyrillic-400-normal.woff2` | `028b7dcd43d87fbc18089ef28938d4ba05e531122a4a1bf3d2589dac698148a4` |
 | `pangolin-cyrillic-ext-400-normal.woff2` | Pangolin, cyrillic-ext | Kevin Burke | OFL-1.1 | `Pangolin-OFL.txt` | https://github.com/googlefonts/pangolin | `@fontsource/pangolin` 5.3.0 | `files/pangolin-cyrillic-ext-400-normal.woff2` | `4a768d4d7e68f96ee982b90729731c2f96e9195e1fc6981d4de6b7fa9714be61` |
 | `material-icons.woff2` | Material Icons, the icons the site uses | Google | Apache-2.0 | `MaterialIcons-LICENSE.txt` | https://github.com/google/material-design-icons | `material-icons` 1.13.14 | `iconfont/material-icons.woff2`, subset | `41bcb10135cbd4bcb71ebb6b2240542a887e8c7ec736abd7a8289903278d3c6f` |
+| `bird-side-signs-a.otf` | Bird Side Signs A, the signs → ■ ♀ ♂, made from Source Code Pro Light | Paul D. Hunt, Teo Tuominen | OFL-1.1 | `SourceCodePro-OFL.txt` | https://github.com/adobe-fonts/source-code-pro | the Linux package `adobe-source-code-pro-fonts` 2.030.1.050 | `SourceCodePro-Light.otf`, subset | `0800a4b3a601a848f42b3d866cde07a962f9ff218cb37ddcb94a1c9e267d9489` |
+| `bird-side-signs-b.otf` | Bird Side Signs B, the sign ⅓, made from Cantarell Light | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Light.otf`, subset | `2abd7845b033fd6c3e727831ac22bc969e9ef53396a27c9368c8b2f78f710da2` |
+| `bird-side-signs-c.otf` | Bird Side Signs C, the letters ἕ ἴ ὄ, made from Cantarell Regular | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Regular.otf`, subset | `c2980178e20bb9d388993ca24d843e9c1a2ad7f2b215120eae5829c5b0d61845` |
 
 What each one is used for:
 
@@ -68,6 +71,10 @@ What each one is used for:
 - **Pangolin**: the card counts, the labels of the search form and the names of bonus cards.
 - **Material Icons**: the icons in the search form and on the close button of a card's dialog.
   The file holds only those icons; see "The icon font" below.
+- **Bird Side Signs A, B and C**: eight signs in the part about the bird at the end of some birds'
+  pages, which none of the fonts above holds: the old books' marks for female and male, an arrow
+  and a square, a fraction, and three Greek letters with a breathing and an accent. See "The signs
+  of the bird pages" below.
 
 Japanese text is not covered by any of these and uses the visitor's system font, as before.
 
@@ -115,6 +122,23 @@ package's own stylesheet, which is why the packages' stylesheets are not used.
   character maps and hinting are byte for byte the same and their layout tables hold the same
   rules. Only the `name` table (the instance is named Open Sans Condensed) and the checksum and
   date in `head` differ.
+
+## The signs of the bird pages
+
+The three `bird-side-signs` files come with the pages about the birds themselves and are not made
+here. Each holds a few signs taken from an open font, their outlines untouched, and nothing else:
+`a` from Source Code Pro Light, `b` from Cantarell Light, `c` from Cantarell Regular. Both fonts
+are under the SIL Open Font License 1.1, and `SourceCodePro-OFL.txt` and `Cantarell-OFL.txt` are
+the texts the two fonts came with. Source Code Pro's licence reserves the name "Source", so the
+made files carry names of their own, and each says in its name table what it was made from.
+`scripts/bird-side/build/tools/fonts/README.md` has which file of which package each was made
+from, with its SHA-256, why these fonts were chosen, and the script that makes them again.
+
+`scripts/bird-side/take-in.py` writes the three files and the two licence texts into this folder
+from a hand-over of the pages, and nothing else changes them. A hand-over that brings another file
+changes its bytes here, and `test/fonts.test.mjs` then fails on the row above until the row has the
+new file's SHA-256. `src/app/bird-side/bird-side.component.scss` declares them, each for the range
+of exactly its own signs, so a page without such a sign downloads none of them.
 
 ## How the files were made
 

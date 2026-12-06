@@ -1,0 +1,731 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Buteo lineatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is a hawk of the forest. Its red “shoulders” show when it is perched.",
+   "key_sha256": "5288d2230ff25b74090b29d6815ebecd4378867eeb8344e2eb8c0c9b143184e2",
+   "note": "The grounds say \"forest raptors\" and \"Red 'shoulders' are […]\"; the line keeps both.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a scream, “kee-aah”, usually given three or four times over. You hear it when the bird is courting or defending its territory.",
+   "key_sha256": "223243e7732ea89c3cee06ee207377e132ba443f0a6268498c26ef87777e7848",
+   "note": "The line keeps \"screaming kee-aah call\", the hedge \"usually repeated three […]\" and \"While courting or […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blue jays and Steller’s jays sometimes make a habit of copying that call, and by voice alone the copy is hard to tell from the hawk. Either jay could end up as its prey.",
+   "key_sha256": "b5be3eaff591370716d0bc44739fa06fb56a05e52e55defe121b449eea12b80a",
+   "note": "The line keeps \"sometimes habitually imitate\", \"difficult to distinguish […]\" and \"potential prey species\", the last rendered as \"could end up as its prey\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length: 38–58 cm",
+   "key_sha256": "1f7498fda81b0ef92d6ec6971c9a298ddae14e5be55b1553e78e45be54328ab2",
+   "note": "The ground says \"Males are 38 […] ... long\"; the figure, unit and sex all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length: 47–61 cm",
+   "key_sha256": "f108d28675dc02e5c25301554a3fa24811aa347aae5fba934bbed27cb307db13",
+   "note": "The ground says \"Females ... 47 to 61 cm ... in length\"; this matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 90–127 cm",
+   "key_sha256": "f372d5272e70df1f634afc5b9b664726c55795130d816b946f178fac99879368",
+   "note": "The ground says \"The wingspan can […]\"; this is the wingspan, not the wing, so the figure matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight, on average: 550 g",
+   "key_sha256": "a1ded01d737ba768e7170de40130ea192486525457e41f3528db82aa677f6586",
+   "note": "The ground says males \"weigh on average […]\"; the line keeps the average hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight, the mean: 700 g",
+   "key_sha256": "30df2dcfeaa30521dfe96aa1a2eeafbb1326f1d8f21408278ac1aeaf4a6d2aad",
+   "note": "The ground says females have \"a mean weight […]\"; this matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds have a brownish head, a reddish chest and a pale belly barred with reddish. Their tails, quite long for a hawk of the genus Buteo, carry narrow white bars.",
+   "key_sha256": "ff77df0d74cdf81ed0b4b4620e7f1b6456713912af7326bc1141945c2a941295",
+   "note": "The line follows \"Adults have brownish […]\" and tails \"quite long by […] ... narrow white bars\".",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the east its homes are hardwood stands on bottomland, swamps of deciduous trees that stand in water, and upland forests where deciduous trees and conifers mix.",
+   "key_sha256": "69dbee8b57af5e325c1a2335714e05e3c58f486181ce5b77aacc1fdcfb49fdc7",
+   "note": "The line follows \"In the east ... bottomland hardwood stands […]\" in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the west it lives in woods along rivers and in oak woods, and also in groves of eucalyptus and in some places where people live.",
+   "key_sha256": "34d30e7cf5381b32877a2a341819c5dc92826bd40e86cb636384ea404a51fcee",
+   "note": "Matches 'In the west […]'; 'some' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s5"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not only a bird of deep forest: it turns up too in some suburbs that have houses or other buildings set among the woods.",
+   "key_sha256": "7700881188e9f9d53c186a5ce53762fe1184d1e863d51c8eba71c7122108714c",
+   "note": "Matches 'not exclusively birds […]' and 'in some suburban […]'; 'some' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s4"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "lost",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forest along rivers that the Central Valley of California lost between 1850 and 1977: 98%",
+   "key_sha256": "a85fcc68504183579fb2aba0ce2ead1e224b18a623beeed55a0e6fd44bd7d426",
+   "note": "The grounds say 'riparian forest habitat […]'. The figure, span and place all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks out for prey from a perch in a treetop, or while it soars over the woods. Then it drops straight onto the animal from the air and kills it.",
+   "key_sha256": "b7445a94a3e86fa925dae497a57d02bb33606d696f6a58afb3c3c8b7d4792b43",
+   "note": "Matches 'search for prey […]' and 'kill it by […]'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Small mammals are typically its most common prey, rodents above all. It can also take reptiles (small snakes especially), amphibians, fish, birds and large insects.",
+   "key_sha256": "ab28b4ba8af18e16000f9c73c7b015a6610a195daad759994f809c74d52af918",
+   "note": "Keeps 'typically the most […]'. 'Can also take' matches 'Other prey can include' the same groups, with small snakes singled out.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6",
+    "wp:Food_and_feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crayfish can matter a great deal as prey in some areas.",
+   "key_sha256": "92cfed141ced2ae910f06a15333c7b3a5a358b0106439d6b16728e4f1e372f40",
+   "note": "'In some areas … crayfish can be […]' is kept with its hedges. Leaving out 'where they are common' narrows nothing the line claims.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it sometimes gets used to hunting the birds that gather at bird feeders.",
+   "key_sha256": "499dc88fd3ade03c2ecc8999e2e1aee58840b7e22490149dd947812918cadd06",
+   "note": "Matches 'During winters … sometimes habituate to […]'; 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–4 eggs",
+   "key_sha256": "3dda21ecb8e827c68fe1d31524338be81ae25bd0c77c585e448596fb07d255b9",
+   "note": "'Typically three to […]' is given as 'usually 3–4 eggs', so the hedge and span are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 28–33 days",
+   "key_sha256": "67ed99abca26333999e52ed065f3a87ac011556e72f41fd6d7afbbf86241f2c0",
+   "note": "'The incubation period […]' is given as 28–33 days of sitting on the eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "leave",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their age when the young go from the nest: about 6 weeks",
+   "key_sha256": "c18ee58c99d2c00d4a303b6032762c60ea5a13458122c106b216023f1af16480",
+   "note": "'The young leave […]' is given with the hedge 'about' kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s11"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "dep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their age when they stop depending on the parents: 17–19 weeks",
+   "key_sha256": "37c82011d6f7f1bf6f0695aa6045cfe48cfb81c3200b7324a935a468aaae2266",
+   "note": "The source says the young 'remain dependent on […]'. The figure, unit and span match.",
+   "rests_on": [
+    "wp:Breeding/p2/s11"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The pair builds its nest of sticks in a main fork of a big tree. Often the two use it again year after year, and mend it with sticks each spring.",
+   "key_sha256": "653307915eebc6d409bddcf5a006c073443d778e1ffff9bc68973008bfde5f2d",
+   "note": "The line follows 'builds a stick nest … in a major […]' and 'often use the […]', and it keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are blotchy and often brown to lavender. They do not all hatch at once: between the first chick and the last there can be as much as a week.",
+   "key_sha256": "1795ef0325605e23779cfeae899cfd89ec8b2a5433f8aa5e479553ff80a2f7b2",
+   "note": "The line follows 'blotchy-marked eggs […]' and 'first chick hatching […]'. 'As much as a week' keeps the 'up to'.",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courting pairs soar together in wide circles and call, or soar and dive at one another. These flights usually take place late in the morning or early in the afternoon.",
+   "key_sha256": "8942bcfff6d521566ef92602c867c1e95783cb30180cc688be60278221f494b4",
+   "note": "The line follows 'soaring together in […]' and 'usually occur in […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration it typically travels alone, though sometimes three or more birds make up a small flock. It usually avoids crossing wide water.",
+   "key_sha256": "86c600c2a068ce6490b71df59e2ae11b1bd85d6581308de6c529ea627c4197ab",
+   "note": "The line follows 'typically migrate alone […]' and 'usually avoids crossing […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s7",
+    "wp:Distribution_and_habitat/p4/s8"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "mig",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far most of them travel each way on migration: 300–1,500 km",
+   "key_sha256": "d87b1cc991ba650eb445dd8c497cfff8e5ea4835ecaa37fc63bcff68a900e403",
+   "note": "The source says 'most individuals traveling […]'. The number, unit, span and the hedge 'most' all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the east of North America, along California’s coast, and in Mexico from the north to the north-eastern centre.",
+   "key_sha256": "be0ae81a2ac1c28e3d62af3fbb49facf435b18f7b1f2fc53ae0c7a51f81cd2bd",
+   "note": "The source says 'eastern North America […]'. The line renders this faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Most stay all year where they live. Only the northernmost birds migrate, most of them to central Mexico.",
+   "key_sha256": "8766deff24eb230ffebd2c3c9c0278f8dd2abdb4a4f4f560b75865b773531b4a",
+   "note": "The source says 'a permanent resident […]', which speaks of most of the range, not of most birds. 'Most stay all year' shifts that meaning. The rest follows 'Only northernmost populations […]' and 'mostly to central Mexico'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "rng5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the eastern birds are reported as far south as Jalisco and Veracruz, in Mexico.",
+   "key_sha256": "70af4e57de08faba5d5c3e4813dbd16e984f54c026633236a68af8361cdca8c9",
+   "note": "The source says 'In winter, they […]', and this follows the sentence about eastern populations. The line keeps 'reported'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before 1900 it was among the most common birds of prey in North America. Since then its numbers have dropped steeply as old forests were cleared, above all the wet hardwood forest it prefers.",
+   "key_sha256": "e4a4ebd25a8a18818981586ceb347e0d1e9ee481b74d6e99add15946427466e9",
+   "note": "The line follows 'Prior to 1900 … one of the […]' and 'Population densities have […]'.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Forests have grown back in places and hunting was banned, and so its numbers have become steadier again.",
+   "key_sha256": "e108b64c60d831056286df86555bd491696b0322ed49cadefaea1a3aea3651cf",
+   "note": "Grounds: \"Local forest regrowth […]\". \"In places\" fairly renders \"local\".",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "DDT, a pesticide, made the shells of its eggs thin and easy to break, until the United States outlawed its use.",
+   "key_sha256": "1a7b57fb14a86c2d2e3c6b27315be453dc29ce7a89d25cb7383648016e7d7c7f",
+   "note": "Grounds: \"Before its use […]\" and \"eggs to have […]\".",
+   "rests_on": [
+    "wp:Status/p1/s8",
+    "wp:Status/p1/s9"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Logging and poison from insecticides and from industry still threaten it. The loss of its habitat remains the greatest danger.",
+   "key_sha256": "8da5d20afbc70bf6710e127e178da42e30e9f926db4a9159a7dd39de94ae7cd1",
+   "note": "Grounds: \"logging, poisoning from […]\" and \"habitat loss remains […]\".",
+   "rests_on": [
+    "wp:Status/p1/s7",
+    "wp:Status/p1/s11"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male may do a “sky-dance”: he soars high in the air, then makes a string of steep dives, and after each a wide spiral and a quick climb.",
+   "key_sha256": "b13df4a8da3aa02b4b6a0d5b6923f607c7a7512edf04c00e23dc2f743492e597",
+   "note": "Grounds: \"Males may also […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Florida it sometimes joins forces with American crows. Together they mob predators of both, in the main red-tailed hawks and great horned owls.",
+   "key_sha256": "b452aa16694771c9b9547dee40faadb047e66b538a73d543076ee3a60311215a",
+   "note": "Grounds: \"In Florida ... sometimes collaborate ... with American crows ... cooperatively mob mutual […]\". The words \"sometimes\" and \"in the main\" keep the hedges.",
+   "rests_on": [
+    "wp:Mortality/p1/s12"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can nest within 48 metres of a barred owl and have no quarrel with it, though the two eat much the same food and like the same kind of woods.",
+   "key_sha256": "7283e15db4f2e818f5cb3d3702a0b2c6af8016285f7932f989372f36e43edfd3",
+   "note": "Grounds: \"Despite their highly […]\".",
+   "rests_on": [
+    "wp:Mortality/p1/s11"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Buteo, the name of its genus, is Latin for “buzzard”. Lineatus is Latin too, and means “lined” or “marked with lines”.",
+   "key_sha256": "7c5a9f39e76a794255c0135f3068fedf9f8cd7e230c741a99177c780e15e79bd",
+   "note": "Grounds: \"Buteo is Latin […]'\" and \"lineatus is Latin […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Red-shouldered Buzzard, and also gives the names Winter Hawk, “Chicken Hawk” and “Hen Hawk”.",
+   "key_sha256": "fb285e538d54e4030f45cbcbd1eae8727057ae482dedb2f47767427cc895b3f8",
+   "note": "Grounds: Coues, Key to North American Birds, 1903, which lists \"Red-shouldered Buzzard. Winter Hawk. 'Chicken Hawk.' 'Hen Hawk.'\" The source is a book and the year matches.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A rat stands for “rodents”, a frog for “amphibians”, a beetle for “large insects”.",
+   "key_sha256": "8f6063d9df560f6bb1315789ee0360fae8bb1e6689343ab5eb6f3a3493722632",
+   "note": "The words \"rodents\", \"amphibians\" and \"large insects\" stand in Wikipedia's sentences (\"especially rodents\", \"Other prey can […] ... large insects\"). The pictures are rat, frog and flying-beetle as the line says.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6",
+    "wp:Food_and_feeding/p1/s9",
+    "wp:Food_and_feeding/p1/s9",
+    "wp:Food_and_feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Canada, the main part of the United States and Mexico are each filled whole from a book of 1903. The first line below says less: the east of North America, California’s coast and a part of Mexico. Jalisco and Veracruz are marked “Winters” for a sentence of Wikipedia’s.",
+   "key_sha256": "387861b231daf6266edf68d2fc42283e43119f727142b99d9f317373b38f47e6",
+   "note": "The book says \"Eastern N. Am.\", \"the adjoining British Provinces\" and \"S. into Mexico\". That does not carry Canada and Mexico filled whole, so \"filled whole from a book of 1903\" implies more support than the book gives. Also, \"Winters\" for Jalisco and Veracruz rests on \"In winter, they […]\", which loses the hedge \"reported\".",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Jalisco” and “Veracruz” are filled and listed under “Winters”, for these words of Wikipedia’s: “Jalisco and Veracruz”.",
+   "key_sha256": "4c5936852e249d0b6f45f2390a99b951dbdb6aa1b0a797d5019f37fb829b0233",
+   "note": "The sentence says only that in winter they […]\". This marks the reported southern limit, and the fill as \"Winters\" drops the hedge \"reported\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9421278ce973ed25ee66462cddcc19fe0b0d4234375b57e90d2e07fd649c26f5",
+   "note": "The sentence says only that the species \"is […]\". It states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Red shoulders and a screaming call",
+   "key_sha256": "c4275391c0e55cdb59332d8da71534f6f3063132685244cd617ba200e60ddb7e",
+   "note": "The grounds say red \"shoulders\" are […] perched and speak of \"the distinctive, screaming […]\". The title claims nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s1",
+    "wp:Description/p2/s3",
+    "wp:Breeding/p1/s5",
+    "wp:Food_and_feeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length",
+   "key_sha256": "2af355d4b52a520f2b299c25e9903a1e2b5564105ea4e1dd11d98a29d33d317c",
+   "note": "\"Males are 38 […] ... long\" matches the row name and its figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length",
+   "key_sha256": "890c1541bf547e43c89b55764f05868c11c53996307c26c60b17f843b278cb8a",
+   "note": "\"Females are slightly […] ... in length\" matches the row name and its figure.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wings, spread",
+   "key_sha256": "ba8b7032c9f4c41642b873482808ddc471164408579f76bd8eaefdbade57deee",
+   "note": "\"The wingspan can […]\" is fairly named by \"The wings, spread\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2095621a87f84ab3a364dc1399a85d2ede9611306162ceaaa8f5854dbb28ed91",
+   "note": "Under the title stand lengths, wingspan, weights and plumage (\"brownish heads, reddish chests...\"), which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "3dace5e08a57a2da1cd7324ebe541ff21d15566d660b2f1c90c46ab044b235ab",
+   "note": "The ground cites \"Elliott Coues, Key to North American Birds, vol. 2, 1903\", which is a book of 1903.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "\"The game card: nest: platform\" matches the label and the value shown.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Over most of its range it stays all year. Only the northernmost birds migrate, most of them to central Mexico.",
+   "key_sha256": "50ec3e51f9e2e9e0bb5f6c29ce24f530089641c7f530aa748ae9bf5f54920bcd",
+   "note": "The line follows \"permanent resident throughout […]\" and \"Only northernmost populations […]\". The hedge \"mostly\" is kept as \"most of them\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The map fills Canada, the main part of the United States and Mexico, each whole, for a 1903 book’s “Eastern N. Am.” and “S. into Mexico”: more land than the book’s words cover. The first line below is narrower still: the east of North America, California’s coast and a part of Mexico.",
+   "key_sha256": "9f387147cc161c726790d9ae52a4bba172037b82fdb74da117d508552ad7ce93",
+   "note": "The grounds carry the 1903 date, the map filling Canada, the US main part and Mexico whole, and the book's \"Eastern N. Am.\" and \"S. into Mexico\". But \"narrower still\" can be read as narrower than the book's words, and the first line adds \"along the coast […]\", which the book does not name, so it is only clearly narrower than the map.",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map fills Canada, the main part of the United States and Mexico, each whole, for a 1903 book’s “Eastern N. Am.” and “S. into Mexico”: more land than the book’s words cover. The first line below names less land than the map fills: the east of North America, California’s coast and a part of Mexico.",
+   "key_sha256": "751bc89f217ec5ff0f3a12c516058c45f63383b5d2929379c1b0e969455951a4",
+   "note": "The map grounds read \"Lives: Canada, United States (main part), Mexico\". The book's 1903 words are only \"Eastern N. Am.\" and \"S. into Mexico\", so saying the map fills more land than those words cover is right. The line below names \"the east of North America, along California’s coast, and in Mexico from the north to the north-eastern centre\", which is less than the filled lands, as the note says.",
+   "rests_on": [
+    "range",
+    "range",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo lineatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A rat stands for “rodents”, a frog for “amphibians”, a beetle for “large insects”.",
+   "key_sha256": "0e7b5b9ba793bfa2a1a3fa6cd9af88a08182a783cbda9a7f9ac8a8505f0d337f",
+   "note": "The words \"rodents\", \"amphibians\" and \"large insects\" are in the Wikipedia sentences, and the rat, frog and beetle pictures are each marked a \"stand-in\" for them, which the note says. The reader thought the rodent might look like a mouse, but it is still a rodent, and leaving out the snake picture (which \"fits\") is an allowed omission.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6",
+    "wp:Food_and_feeding/p1/s9",
+    "wp:Food_and_feeding/p1/s9",
+    "wp:Food_and_feeding/p1/s9"
+   ]
+  }
+ ]
+}

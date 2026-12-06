@@ -1,0 +1,72 @@
+{
+ "bird": "Anarhynchus frontalis",
+ "fills": [
+  {
+   "area": "NZ-region-north-island",
+   "kind": "lives",
+   "words": "in both the North and South Islands",
+   "fact": "map1"
+  },
+  {
+   "area": "NZ-region-south-island",
+   "kind": "lives",
+   "words": "in both the North and South Islands",
+   "fact": "map1"
+  },
+  {
+   "area": "NZ-CAN",
+   "kind": "breeds",
+   "words": "the Plains of Canterbury",
+   "fact": "map2",
+   "why": "a young bird, probably about ten days out of the egg, was got on the bed of the Rakaia, a river that crosses these plains",
+   "why_fact": "map2w"
+  },
+  {
+   "area": "NZ-BOP",
+   "kind": "winters",
+   "words": "in the Bay of Plenty",
+   "fact": "map3",
+   "why": "“particularly plentiful during the spring and winter months”",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "NZ-OTA",
+   "kind": "breeds",
+   "words": "Otago",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the mouth of the Kaipara",
+   "why": "the mouth of a water, not a land; no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "the Manukau basin",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "the ocean-beach between Waikanae and Wanganui",
+   "why": "a beach between two places; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "Queen Charlotte’s Sound",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd4"
+  },
+  {
+   "words": "all the snow-rivers that find their outlet eastward",
+   "why": "rivers, not a land",
+   "fact": "nd5"
+  },
+  {
+   "words": "the shingly bed of the Rakaia",
+   "why": "a river bed; the land the book names with it, the Plains of Canterbury, is drawn",
+   "fact": "nd6"
+  }
+ ]
+}

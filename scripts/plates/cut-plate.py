@@ -12,10 +12,12 @@
 This is the cutter of the plate survey that picked the pack's first plates, as it is at the
 survey's commit that records.json names, less two options the pack never used (a mirror image, a
 frame of another size); every picture of the pack was cut by it, and --check shows that it still
-makes each of them byte for byte. No model of any kind is involved, and no pixel of a scan is
+makes each cut byte for byte. No model of any kind is involved, and no pixel of a scan is
 redrawn, recoloured or mirrored: a pixel of the scan is kept or left out, and the kept part is
 scaled to the card. That holds for a painted sky as for the paper: the step that leaves a wash out
-(3a) is arithmetic on the colours of the scan's own pixels. Steps:
+(3a) is arithmetic on the colours of the scan's own pixels. A plate that was edited afterwards is
+that cut with its opacity changed by style/plate_style.py, which loads this file as a module and
+has a check of its own. Steps:
   0. crop a book scan to its page (the largest paper-coloured region);
      A scan with hardly any paper (a painted scene, a tight crop) is kept whole instead.
   1. estimate the paper colour (the commonest colour) and the border colour;
@@ -53,14 +55,14 @@ What a record's "cut" may set, and nothing else:
              in one is left out like the paper, whether it is a mark of the print or a piece of
              the scene.
 A record without "cut" was cut from the whole scan with the defaults. A record that names a wash
-or a rectangle to leave out says under "edit" what was left out, and the credit says that the
+or a rectangle to leave out says under "scene" what was left out, and the credit says that the
 plate was edited.
 
 --check needs the folder that holds the fetched files (they are not in the repository; a file is
 known by its SHA-256, as in check-fetched.py). It reads records.json and decisions.json, cuts
 every plate from the rendition its record names and fails where the bytes are not the picture the
-record pins, for the plates of the pack and for those that are held back. For a plate that was
-edited (a record with "edit") it also measures that no pixel it kept whole was changed: every pixel
+record pins, for the plates of the pack and for those that are held back. For a plate whose painted
+scene was left out (a record with "scene") it also measures that no pixel it kept whole was changed: every pixel
 of the card that is kept whole has to be the scan's own pixel, scaled once (kept_as_scanned()), and
 it says how large a share of what the cards draw those pixels are. The rest lies at an edge of what
 was kept, where the resize reads kept and left-out pixels together. The measure does not say that
@@ -420,11 +422,11 @@ def cut(scan, settings=None):
 
 
 def _cut_again(job):
-    """(what is wrong with the cut, or None; for an edited plate, its pixels kept whole, how many are not the scan's, the pixels it draws)."""
-    key, bird, scan, settings, pinned, edited = job
+    """(what is wrong with the cut, or None; for a plate whose painted scene was left out, its pixels kept whole, how many are not the scan's, the pixels it draws)."""
+    key, bird, scan, settings, pinned, scene_left_out = job
     ex, card = cut_out(scan, settings)
     data = webp_bytes(card)
-    measure = kept_as_scanned(ex, card) if edited else None
+    measure = kept_as_scanned(ex, card) if scene_left_out else None
     if [len(data), hashlib.sha256(data).hexdigest()] != pinned:
         return f"{key} {bird}: the cut is not the picture the record pins", measure
     if measure and measure[1]:
@@ -451,7 +453,7 @@ def check(folder, jobs=1):
             problems.append(f"{key} {record['bird']}: the file its picture was cut from is not in {folder}")
         else:
             work.append((key, record["bird"], scan, record.get("cut"), [record["picture"]["bytes"], record["picture"]["sha256"]],
-                         "edit" in record))
+                         "scene" in record))
     if jobs > 1:
         from concurrent.futures import ProcessPoolExecutor
         with ProcessPoolExecutor(jobs) as pool:
@@ -466,7 +468,7 @@ def check(folder, jobs=1):
     if measures:
         whole, drawn = sum(inside for inside, _, _ in measures), sum(drawn for _, _, drawn in measures)
         shares = [100 * inside / drawn for inside, _, drawn in measures]
-        print(f"{len(measures)} of them are plates that were edited: {whole} of the {drawn} pixels their cards draw are kept whole "
+        print(f"{len(measures)} of them are plates whose painted scene was left out: {whole} of the {drawn} pixels their cards draw are kept whole "
               f"({100 * whole / drawn:.1f}%; from {min(shares):.1f}% to {max(shares):.1f}% a plate), "
               "and each of those is the scan's own pixel after the one resize.")
 

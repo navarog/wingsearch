@@ -1,0 +1,8 @@
+
+/* ---- small lines (comes after the other sheets on a page that shows one; page-more.css has the same three rules) ---- */
+/* whose food a picture shows, where the book says it of the genus or of one form: a small line under the word */
+.tile .of { display: block; font: 400 0.875rem/1.3 var(--text); color: var(--soft); margin-top: 6px; }
+/* a name the book gives to one form of the bird: the same small line, under the name */
+.namelist .of { display: block; font: 400 0.875rem/1.3 var(--text); color: var(--soft); margin: 1px 0 5px; }
+/* a passage over a page break: a link to each page of the scan, the words and the links kept together */
+.pop .src .scans { white-space: nowrap; }

@@ -1,0 +1,1029 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Gallus gallus",
+   "fact": "orig1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This wild bird is the main ancestor of the chicken, in all its many breeds.",
+   "key_sha256": "22d50759a1c42c5286182de36775e33f86906e6d411ab931b1dae4497e375cbd",
+   "note": "The grounds say 'the primary species […]'. 'Main ancestor ... in all its many breeds' says no more than that.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "orig1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three other junglefowl, the grey, the Sri Lankan and the green, gave smaller shares.",
+   "key_sha256": "d883e00cabcd4b55cbd61db0a4e9162ca7baeac5d658947537109162e6bb3319",
+   "note": "The grounds say 'Lesser contributions came […]'. 'Smaller shares' matches 'lesser contributions', and 'the green' is a plain shortening.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "tame-a",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tamed, by molecular evidence: about 8,000 years",
+   "key_sha256": "36fc062c2f07954e3ce3d2b4f2076110d55887e1cd4cca28e55769068041a876",
+   "note": "The grounds say 'about 8,000 years […]'. The number, the hedge and the basis are all kept.",
+   "rests_on": [
+    "wp:Timeline_of_domestication/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "tame-b",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tamed, by a 2020 study of 863 chickens: about 9,500 years",
+   "key_sha256": "cbae0e49e98290ea07725d14cf599a16f727d0d3a8822abdf31f4a11d89d78d9",
+   "note": "The grounds say 'In a 2020 […] ... around 9500 years ago'. The year, the sample size and 'about' match.",
+   "rests_on": [
+    "wp:Timeline_of_domestication/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "dna",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its DNA shared with the chicken, by one study: 71–79%",
+   "key_sha256": "0f585a8e59eac0aee139bdeb06f24aad7793f0235a37662ea1ed5f6d906e0ff0",
+   "note": "The grounds say 'The study also […] span and the 'one study' framing match.",
+   "rests_on": [
+    "wp:Hybridisation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "orig2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For meat and eggs, for their colourful feathers and for company, people all over the world now raise the tame form in tens of billions.",
+   "key_sha256": "c797905c17e9c1450b7abfeb45fa34748653f0d55ea9c2190c91473b25a6d200",
+   "note": "The grounds say 'raised worldwide by […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rooster weighs: about 1.5 kg",
+   "key_sha256": "fd46bb9db176c28b82aadd9b6d0d0e7f0d33640ebee80a51e53aef9a92ba4132",
+   "note": "The grounds say 'males weigh around […]'. The figure, the unit, the hedge and the sex match.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hen weighs: about 1 kg",
+   "key_sha256": "52b3d8758e35641e02328dba2f1d2ddca3f320bd74aa1c786b712c6ab61f2a2c",
+   "note": "The grounds say 'females weigh around […]'. The figure, the unit, the hedge and the sex match.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How long the whole bird […]: 70 cm",
+   "key_sha256": "a2b823513f583bcfb9a31375fbdf1e5ac756b8b2c05070be427698db8a96806c",
+   "note": "The grounds say 'may be as […]', which is a maximum. 'May be: 70 cm' drops 'as long as' and can be read as a typical length rather than an upper bound."
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long tail feathers: up to 28 cm",
+   "key_sha256": "981168e0469e6634b5281c1d56d5cd0bde95cbb85e5805a8fbb18441e05ac287",
+   "note": "The grounds say 'Some of these […]'. 'The long tail feathers: up to 28 cm' keeps 'up to' and refers to the long ones only.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rooster is far brighter than the hen, whose drab colours suit hiding better.",
+   "key_sha256": "abde405c9c5310257a48e39532e7e95259cad7e04587254412d9fea8ab0889d4",
+   "note": "\"much brighter in […]\" carries the line in plainer words.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In direct light the 14 feathers of his tail shimmer green, purple and blue.",
+   "key_sha256": "01b903c345dbc1010de871064fa9fac069ab41cdeeec73435af6de65ce320eee",
+   "note": "The grounds say \"The tail consists […]…\" but do not say whose tail. The line's \"his\" ties it to the male, which this sentence does not name."
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes ground that has been disturbed, and edges, whether nature or people made them.",
+   "key_sha256": "785bf9be7d9c53a31538a597b9b196cff54aca2bec6d072a5508821fb5fe42ce",
+   "note": "\"prefer disturbed habitats […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often found near villages, and where forest grows back after slash-and-burn farming.",
+   "key_sha256": "3cc3fcf1daeedf804956f5c30dadefe27027ad64719f646ea62b19eed4b8f0f5",
+   "note": "\"often are found […]\" keeps the \"often\". \"Villages\" is a plain word for settlements.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book of Philippine birds: it delights in low growth tangled with bamboo and rattan, above all near farmed fields, and generally keeps out of true forest unless clearings are near.",
+   "key_sha256": "0b1949191401b424f2c873bc1e7b1c6cb29438c97a7745bb0667ced6a7ae8c10",
+   "note": "McGregor's 1909 Manual of Philippine Birds says \"Delighting in small growth mixed with a tangle of bamboo and rattan, especially if near cultivated fields… generally avoids true forest unless there be near-by clearings\". The source, year and hedges all match.",
+   "rests_on": [
+    "haunt"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It drinks surface water where there is some, but can do without.",
+   "key_sha256": "e41d4c9ec22b37e48a642a66f8b3d11fcb7e1c41d3079a3ebc14472f32a97dd9",
+   "note": "\"drink surface water […]\" matches.",
+   "rests_on": [
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds eat more plant food than animal food.",
+   "key_sha256": "ef2f63d4a7c4e2a90841b253778f44ada50ab8e01eea1ff3e788753f14f038e6",
+   "note": "\"Plant materials constitute […]\" matches.",
+   "rests_on": [
+    "wp:Diet/p1/s7"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They typically pick fallen fruits and seeds off the ground; now and then they perch in a tree and eat fruit that hangs there.",
+   "key_sha256": "2e92b57f4cee084093bec280079f42c9d317ae1813b1ad079b2f975362e9d6b5",
+   "note": "\"typically eat fallen […]\" matches, with both hedges kept.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "They also catch a wide range of small animals: arthropods, other animals without backbones, and some with, such as small lizards.",
+   "key_sha256": "d8a78351face40bf112dd68af33ac6153ffe411f1330feb88b009f1411f1b2d4",
+   "note": "The grounds say \"a wide variety […]\". \"Small\" is said only of the lizards, so the line's \"small animals\" stretches it over all the prey."
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks eat mostly insects, grown ones and larvae, and earthworms; plants only now and then.",
+   "key_sha256": "31c06319e92adf5c242fd350aba473c0e68b5497767d97d562ab749d9a58eaac",
+   "note": "\"chicks eat mostly […]\" matches, with \"mostly\" kept.",
+   "rests_on": [
+    "wp:Diet/p1/s8"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days an egg takes to develop: 21 days",
+   "key_sha256": "957c6b4ca563e9910a37d461225a5f7e1f46855dd88d570797d044bb357c648c",
+   "note": "\"Eggs take 21 […].\" The figure, the unit and the name all match.",
+   "rests_on": [
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the laying period a hen lays one egg every day.",
+   "key_sha256": "5ad7e5515e3260726d5f64e17f916eee2f26dcb8d723edd59f04d4aee37046f5",
+   "note": "\"During the laying […]\" carries the line exactly.",
+   "rests_on": [
+    "wp:Reproduction/p2/s4"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book: the eggs are light creamy buff, and much smaller than the eggs of tame kinds.",
+   "key_sha256": "bf25e0b2b5fe70072f0e8d861946431920069ff375354fab814ac1038745ca24",
+   "note": "McGregor, A Manual of Philippine Birds, 1909: \"much smaller than with domestic varieties\" and \"light creamy buff\". The book and year are right.",
+   "rests_on": [
+    "eggs",
+    "eggcolor"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The usual nest, says a 1909 book, is a slight hollow dug in the earth, in the shelter of bushes or grass.",
+   "key_sha256": "6b2cfe6cb659c29c212430d002faf11ab85b3eb990acd272ff31a95ac7fb9eea",
+   "note": "\"A slight hollow dug in the earth in the shelter of bushes or grass is the usual nest\" is from McGregor 1909, so the year matches.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the hens look after the eggs and the chicks.",
+   "key_sha256": "310ed3d2d948ec2c256e4ef254e15340c9a38a9f8a0b3ee21920e8f45e1fd900",
+   "note": "\"The eggs and […].\" The \"only\" is in the grounds.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge when roughly 4 to 5 weeks old. When they reach 12 weeks, the mother drives them out of her group.",
+   "key_sha256": "448e7d3dd5f4a706de17c8729159a8892eeec5a15c38f3c63ef08c4f7ed81dc5",
+   "note": "\"fledge in about […]\" keeps its hedge as \"roughly\". \"at 12 weeks […]\" fits \"drives them out of her group\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s6"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males crow to say they are there: the call everyone knows as “cock-a-doodle-doo”.",
+   "key_sha256": "44d2c392b769d73910f5fed4d3772589932c68e2a95181e9c282a0a98a7c30b6",
+   "note": "\"Male birds announce […]'.\" \"Everyone knows\" is a plain rendering of \"well-known\".",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His crow is shorter than a farm rooster’s and breaks off sharply at the end.",
+   "key_sha256": "eb7db9db9d2e569391bcbc7ce64fcfae9dce27d432c214bcc7700a71f5b411e8",
+   "note": "\"a shorter crowing […].\" \"Farm rooster\" is a plainer word for a domestic rooster.",
+   "rests_on": [
+    "wp:Behaviour/p4/s2"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes dust baths regularly; they keep the oil in its feathers in balance.",
+   "key_sha256": "527271afcbdc42545d15ea61cf5eb33cfbf0c91498f6380e2ee99f6cc2fbaffd",
+   "note": "\"regularly bathe in […]\" matches the line.",
+   "rests_on": [
+    "wp:Behaviour/p5/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hardly flies except to get up to its roost at sunset, in a tree or some other high and fairly safe place, and to escape sudden danger by day.",
+   "key_sha256": "3ee54777dbec054d186212cc345119b6b3e33804fe50f067160e1516dffaadfc",
+   "note": "\"almost purely confined […].\" \"Hardly flies except\" keeps the hedge, and leaving out the ground predators is only an omission.",
+   "rests_on": [
+    "wp:Behaviour/p6/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically lives in flocks. A flock has several females and one male, or a few.",
+   "key_sha256": "b4025cb8242d50177d4d17898194f2c7619607c5de18ddcdc149095743b8d28e",
+   "note": "Grounds: \"typically live in […]\". The line keeps \"typically\" and the same make-up.",
+   "rests_on": [
+    "wp:Behaviour/p7/s5"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is shyer of people than the tame chicken is.",
+   "key_sha256": "4737b633ea0a915b2a0d05b817c89e9c693d2b90c903783fcdfb1fff05275001",
+   "note": "Grounds: \"shy of humans […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native from Pakistan and India eastwards, by way of southern China, to Vietnam. In the south-east its range takes in Malaysia, Indonesia, Timor-Leste and the Philippines.",
+   "key_sha256": "024fffa929de6edc07247e9a0d122871962d8aaeb9a360fbeb70f965471afd35",
+   "note": "The grounds run from \"Pakistan, India ... eastwards across southern […]\". The line only leaves out some countries and adds nothing.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have brought it to other lands too: Hawaii, Fiji, Jamaica and Australia among them.",
+   "key_sha256": "dda5c5937b75159589bee5f04dd948aed3aada4181c456ba5504c6664ee4770a",
+   "note": "Grounds: \"introduced in Australia, ... Fiji, Hawaii, Jamaica\". The words \"among them\" mark the list as partial.",
+   "rests_on": [
+    "wp:Range/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild birds of the pure kind are thought to be under threat at forest edges, where free-roaming tame chickens are common and the two interbreed.",
+   "key_sha256": "a92cddd30b93c4c07d1b4ccf7cba2e07871483180bb01548401a0b137f47c3d9",
+   "note": "Grounds: \"thought to be […]\". The hedge \"thought\" is kept, and \"interbreed\" renders hybridisation.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In certain regions the loss of forest to felling and to growing towns has added to declines.",
+   "key_sha256": "a163c81ad9920d2505591d918244d879d8cfef063f4256b7787ed154a2d836da",
+   "note": "Grounds: \"habitat loss due […]\". The line keeps \"certain regions\" and only rewords the rest.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Local populations are also threatened by the pet trade and by hunting for food, above all where the law does not protect the bird.",
+   "key_sha256": "8fc78e02f125f9fd284af7bc1df793c7b2be171d0d87b71cd4ad56f0f72f3f41",
+   "note": "Grounds: \"Hunting for food […]\". The line follows this, with \"above all\" for \"particularly\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its home range the wild bird still matters as a source of eggs and meat.",
+   "key_sha256": "223e8050f6db4ea210872c1dfa5ecf80187c7b3d4740ba62ff9610a8c1a5b9eb",
+   "note": "Grounds: \"undomesticated red junglefowl […]\". \"Still matters\" fairly renders \"still ... important\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When roosters crow, the one of highest rank always goes first. The rest follow, from the next in rank downwards.",
+   "key_sha256": "aa3fca71cff242e7ba370fb722ab29b9c1268f23a5aad046cb184d887ca7ca44",
+   "note": "Grounds: \"The top-ranking […]\". The \"always\" is in the source.",
+   "rests_on": [
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One bird’s crop held about 1,000 termites.",
+   "key_sha256": "71bd8a8d1244f1bc59658d80534f23fb38cc1942a6180277f38bc5e9d09f1f2c",
+   "note": "Grounds: \"about 1,000 individual […]\". The hedge \"about\" and the single bird are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Around 5,000 years ago, early Austronesian peoples began to sail out to Oceania’s islands. Junglefowl, pigs and dogs were the three main animals they carried.",
+   "key_sha256": "62f13ca1f1610e834457f8d93da19421436c8bb4dde67e18190d1a7100cfa8db",
+   "note": "The grounds say junglefowl were 'one […]'. The line keeps the hedge 'around' and the start.",
+   "rests_on": [
+    "wp:Timeline_of_domestication/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Descendants of those birds live all over Micronesia, Melanesia and Polynesia today.",
+   "key_sha256": "895122152c26328c1336aec3eeee272b455dfeb020da6409f1456293c4a08ff3",
+   "note": "The grounds say 'their modern descendants […]'. 'All over' is a plain rendering of 'throughout'.",
+   "rests_on": [
+    "wp:Timeline_of_domestication/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1758, as Phasianus gallus. In Latin, gallus means a cockerel of the farmyard.",
+   "key_sha256": "e42530e38edf9a198f6bb93fb7b918f826465bf05662b26d715fa9694fd2d153",
+   "note": "The grounds say 'formally described in […] ... Carl Linnaeus ... under the binomial […]' and 'gallus is Latin […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4",
+    "syn1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name is Indian red junglefowl. It used to be called the bankiva, too.",
+   "key_sha256": "3a308a6223fe12b67fa9949fc444d94937476d374e02ed13c36df0ae1481d156",
+   "note": "The grounds say 'also known as […])'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1909 book gives two names from the Philippines: La-bú-yu in Lubang and Manila, and generally; ma-noc' i-has' in Bohol.",
+   "key_sha256": "8b1c45ea13d18d5501103b4b94b5ce197463068fd5d5df7c750db3dc180f15a4",
+   "note": "McGregor's 1909 Manual of Philippine Birds, p. 14, gives 'La-bú-yu, Lubang, Manila, and generally; ma-noc' i-has', Bohol'. The line names the right kind of source and year.",
+   "rests_on": [
+    "names"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan of the wild bird. Read for it: Wikipedia, “Red junglefowl”, the revision of 18 November 2026: no sentence gives one. McGregor, 1909, pp. 14–16: the length of one wing only (“wing, flat on rule, 235”). Wikidata, item Q184774, as it stood on 23 November 2026: one wingspan, 704, whose unit the item page does not put in words; its reference names a report, “Determination of body density for twelve bird species”, and nothing read says whether wild birds or farm fowls were measured. So this page does not show it.",
+   "key_sha256": "ccc99b3cafafd9a796ed645c3aab29743b7657bbb4dd2cf02b3db83bda24f6b5",
+   "note": "The Wikipedia text read has no wingspan sentence, and McGregor gives only 'wing, flat on rule, 235'. Wikidata's 'wingspan: 704 Q174789' is cited only to 'Determination of body density for twelve bird species', and nothing read says whether wild birds were measured, so the note's reasons hold."
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Years before today. The two datings do not agree; Wikipedia gives both, and so does this page.",
+   "key_sha256": "5aa801b02f928e23a237f9b58f97f85d2358ba08f7b61bc1e4b29d28388a17cb",
+   "note": "Wikipedia gives 'about 8,000 years […]' and, from the 2020 study of 863 chickens, 'around 9500 years ago'. The two dates differ, and both stand on the page.",
+   "rests_on": [
+    "wp:Timeline_of_domestication/p2/s3",
+    "wp:Timeline_of_domestication/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A pair of cherries stands for “fruits”.",
+   "key_sha256": "468ccd07f5a55e1d3ea65fe230523ac2dc0b3640ac13a236a32e4ae7ec6ca5d1",
+   "note": "The grounds give only that the picture under 'fruits' is 'delapouite/cherry', and no reader's description of it is recorded. Nothing shows that it is a 'pair' of cherries."
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a 1909 book of Philippine birds and shows the Philippines alone. The other lands of the bird’s native range, named in the line below, are not drawn.",
+   "key_sha256": "bbf2808d3419f39ff1d26c999691e4c69d32d02b146bb271246598e23643cacf",
+   "note": "The map's rule says 'Lives: Philippines' and 'The picture shows: Philippines (114° E to 129° E, 19° N to 5° N)', drawn from McGregor 1909 ('found throughout the Philippines'). The other range lands in the line below therefore lie outside the drawing."
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where chickens come from",
+   "key_sha256": "ef548486e5c7d3f96403b12c7ac51b94e14f9b8d8dca3bcda17d1a70e6ec7888",
+   "note": "What stands under the title says the red junglefowl […]', with lesser contributions from other junglefowl, domestication dates, and shared DNA. 'Where chickens come from' claims nothing beyond this.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:Timeline_of_domestication/p2/s3",
+    "wp:Timeline_of_domestication/p3/s1",
+    "wp:Hybridisation/p1/s4",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "d5a32af0709499a4cd699fec9a2ddaf738a9c1c651b4f537cd70dcf500cf5ba3",
+   "note": "Wikidata gives 'mass: 844 gram; sex or gender: male organism; adult weight', which fits the heading 'A rooster weighs'.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "c4fcb3f72f06361c3bc1826a88d3ce635b36507ec842ef6b6aa0dd9f0c1af3b4",
+   "note": "Wikidata gives 'mass: 500 gram; sex or gender: female organism; adult weight', which fits the heading 'A hen weighs'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole bird, at its longest",
+   "key_sha256": "01173ba74353ae572ac2d11171c667b925d653f14b8a8f88cbb60b0dd27ab68d",
+   "note": "'may be as […]' is a maximum, and 'at its longest' keeps that sense."
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One male in a 1909 book",
+   "key_sha256": "4ee6b9bc899cdfb28bf047b04388bb63e5eff9521811b88d4827702017cceb25",
+   "note": "'A male from Mariveles, Bataan measures, 660 in length' comes from McGregor, A Manual of Philippine Birds, 1909, so 'One male in a 1909 book' is right. The label makes no claim about the unit.",
+   "rests_on": [
+    "mlen"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hen in the same book",
+   "key_sha256": "cb22f5564501b84ff235952ef2535ef5b4d373ec925a93b696fe425ada6f3a49",
+   "note": "'Adult female. … Length, 420' is from the same 1909 McGregor book, p. 15.",
+   "rests_on": [
+    "flen"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fd2166f4896f69a4738ff90523b57660e316ab6a5e4665d74ad20c19b0186af7",
+   "note": "Everything under this title is weights, lengths, tail feathers and plumage colour, all matters of size and look."
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "0a7d9d4de8e36ff404989cc4f014a531a291b120e74667e98575117bac131424",
+   "note": "Wikidata's 'litter size: 6' cites a study of 'avian clutch size', so 'Eggs in a clutch' names the figure correctly.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a6775c0ed5ce9bb9ebad3ebc849ec78729b419ccfe9ba8f62877d006ae076cdf",
+   "note": "The lines under this title cover crowing, dust bathing, flight, flocks and shyness, which are behaviour and voice.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p4/s2",
+    "wp:Behaviour/p5/s1",
+    "wp:Behaviour/p6/s1",
+    "wp:Behaviour/p7/s5",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "The whole bird, at its longest: 70 cm",
+   "key_sha256": "0aebf3087e0e0f87457fe09d351c1724720a3769c5653deec63451ba698a4124",
+   "note": "\"may be as […]\" is an upper bound, and \"at its longest: 70 cm\" keeps it as one. The figure, unit and the whole bird as its subject all match."
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In direct light the 14 feathers of the tail shimmer green, purple and blue.",
+   "key_sha256": "a04a25d9c2496b84974fe3dc752f2e0c85d5d80605c63f193800d54fa6d5c23a",
+   "note": "\"The tail consists […]\" is carried in full; only the order of the colours differs.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "They also catch a wide range of animals: arthropods, other animals without backbones, and some with, such as small lizards.",
+   "key_sha256": "148c8299854fdb8d95c1080f32e673a7b082105e686c1158786781d3d1a033cc",
+   "note": "\"capture a wide […]\" is rendered in plainer words. \"Some with [backbones], such as small lizards\" does not go beyond \"vertebrates such as […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”.",
+   "key_sha256": "73b7d9cd8e927c9098abb5d063177bee7744b150d83ca47c5472a4ca424fe42d",
+   "note": "The grounds show the picture under \"fruits\" is delapouite/cherry, and fruits are named in \"eat fallen fruits […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The longest, in Wikipedia’s article",
+   "key_sha256": "9ac37419978e71811841061551b0074c87659c7c30e291fe65d57769dc39d429",
+   "note": "The row stands over 70 cm from \"may be as […]\", which is a greatest length. The grounds do not name the sentence's source; it is unmarked, unlike the Wikidata and book grounds elsewhere, so the Wikipedia attribution is taken as shown."
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d5cee3af21c00ab62cb921b3ce959776be8eaf5f25dcfa8743364787b543d1d9",
+   "note": "Under the title stand weights, lengths and tail feather length (size) and plumage colour and tail iridescence (look). The title claims nothing beyond these."
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its full length: up to 70 cm",
+   "key_sha256": "2002d835cae596c5ccb474e14fc815345accc7b05749e46448c9a0df0bcddd2b",
+   "note": "\"The whole bird […]\": the 70 cm figure, the unit and the whole-bird length all match, and \"up to\" keeps the hedge of \"may be as […]\".",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The Philippines are filled for the book, which says the bird is found throughout them. The other regions the book names are not drawn for it; “About this map” lists them.",
+   "key_sha256": "49bba852d22075c42aad246ac0626c744eda4f8ded184e36f48ee2a27a97e7f4",
+   "note": "\"The jungle fowl is found throughout the Philippines\" carries the fill. The book's other regions (\"Malay and Indian Peninsulas, Indo-Malayan Islands, Indo-Chinese countries\") are said to be listed rather than drawn, which claims nothing more.",
+   "rests_on": [
+    "phil",
+    "range"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "In Singapore it is considered near threatened.",
+   "key_sha256": "d5fea771b810cef71ee3aba6bb1ffcb418db1cc7adcada061b50499cb64f03b8",
+   "note": "The line restates \"is considered near […]\" with nothing added.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The Philippines are filled from a 1909 book of Philippine birds. Fourteen more countries are filled for one sentence of Wikipedia’s, which names the lands of the native range; each is filled whole. Southern China, which it names too, is not drawn; nor are the lands where people have released the bird.",
+   "key_sha256": "13b8a8cf74ce1a63ac28a1a9c659c0233e3c8902e2407e317a7e218d39dc9096",
+   "note": "The map's \"Lives\" list holds 14 countries besides the Philippines, all named in the native-range sentence. Southern China and the introduced lands (Australia, Fiji, Hawaii, etc.) are not in the list, and the book is McGregor's 1909 Manual of Philippine Birds.",
+   "rests_on": [
+    "phil",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p2/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the areas “Pakistan”, “India”, “Nepal”, “Bhutan” and “Bangladesh” are filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan, India, Nepal, Bhutan, and Bangladesh”.",
+   "key_sha256": "174177f607369643b2f95d2cbc7ea247de8a3907536cdcd379ef689be885d876",
+   "note": "\"The native geographic […]\" says the bird lives in these lands.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the areas “Myanmar”, “Thailand”, “Cambodia”, “Laos” and “Vietnam” are filled and listed under “Lives”, for these words of Wikipedia’s: “Myanmar, Thailand, Cambodia, Laos, and Vietnam”.",
+   "key_sha256": "4ee124816df52b9d17b71283790773385f4449a5a31c056d591c6bf0f4f2ce88",
+   "note": "The native range extends \"to Myanmar, Thailand […]\", which carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the areas “Malaysia”, “Singapore”, “Indonesia” and “East Timor” are filled and listed under “Lives”, for these words of Wikipedia’s: “Malaysia, Singapore, the Philippines, Indonesia, and Timor-Leste”.",
+   "key_sha256": "0754d207d7403f20d2ff840b2d63a960f171d35a411f07146b7511e5833e2543",
+   "note": "The native range extends \"into Malaysia, Singapore […]\"; East Timor is Timor-Leste.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "caa1ffe45efb1deb1c034d36d3b4c569d85711c025da6f6df7824bc00c15924c",
+   "note": "The sentence states only \"classified by the […]\", with no other status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "The longest, in Wikipedia’s article",
+   "key_sha256": "8b14b5bb3883c17458255fc41f80012c426b0eb4ed7eaf465cb86b29df8a6bb2",
+   "note": "\"may be as […]\" gives the greatest length in Wikipedia's article, so \"The longest\" fits the 70 cm row under it.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d030e8f1452ce5df7369f748a40bbcf53de41ebdf67acfe1c65aa10079ab9c72",
+   "note": "Everything under the title is weight, length or plumage (\"weigh around 1.5 kilograms\", \"as long as […]\"), so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wd:P2067:1",
+    "wp:Description/p1/s4",
+    "wd:P2067:2",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s4",
+    "mlen",
+    "flen",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "which",
+   "kind": "say",
+   "round": "803",
+   "verdict": "true",
+   "line": "The Philippines are filled for the book, which says the bird is found throughout them. The other regions the book names are not drawn for it; “About this map” lists them.",
+   "key_sha256": "c8663b9f242cd738c8b5b339060d42c705bdaafcbf8d70afe5cbd49a23f5dcd7",
+   "note": "The 1909 McGregor manual says \"found throughout the Philippines\", and the map has the Philippines under \"Lives\". It also lists \"Named in the book, not drawn: Malay and Indian Peninsulas; Indo-Malayan Islands; Indo-Chinese countries\", which matches the line. The heading \"About this map\" is not shown in the grounds, but the list it refers to is there.",
+   "rests_on": [
+    "phil",
+    "range"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "which",
+   "kind": "say",
+   "round": "804",
+   "verdict": "true",
+   "line": "The Philippines are filled for the book, which says the bird is found throughout them. The other regions the book names are not drawn for it; “About this map” lists them.",
+   "key_sha256": "8d0f5f72dc6dd9d314299a861ef2c3733903ef344ad41d38de32ea1e01639620",
+   "note": "The book says 'found throughout the Philippines', and the map lists Lives: Philippines for it. The map also lists 'Named in the book, not drawn: Malay and Indian Peninsulas; Indo-Malayan Islands; Indo-Chinese countries'; the grounds do not show the heading 'About this map', but they do show the list it refers to.",
+   "rests_on": [
+    "phil",
+    "range"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "A sprouting seed stands for “seeds”, cherries for “fruits”.",
+   "key_sha256": "0d225a51474f7469343c8118318ed555162ec26e638e0ffcd5e0022c12ed2608",
+   "note": "The note says the pictures stand for the words, and the grounds mark both as stand-ins: \"a bean or seed that is sprouting\" under \"seeds\" and \"Three round cherries\" under \"fruits\". The page words \"seeds\" and \"fruits\" come from \"typically eat fallen […]\", and the note claims no more than that.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Gallus gallus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan of the wild bird. Read for it: Wikipedia, “Red junglefowl”, the revision of 18 November 2026: no sentence gives one. McGregor, 1909, pp. 14–16: the length of one wing only (“wing, flat on rule, 235”). Wikidata, item Q184774, as it stood on 23 November 2026: one wingspan, 704, whose unit the item page does not put in words; its reference names a report, “Determination of body density for twelve bird species”, and nothing read says whether wild birds or farm fowls were measured. So this page does not show it.",
+   "key_sha256": "8f2217d0739631b0b1b489f3387a274cb45b04b21609f5c88df20eb83127ec9d",
+   "note": "No sentence, list, table, caption or box in the article gives a wingspan; the only overall size is length (\"may be as […]\"). McGregor gives only \"wing, flat on rule, 235\" (p. 15, within pp. 14–16), and Wikidata P2050 reads \"wingspan: 704 Q174789\" with its unit as a bare item id, stated in \"Determination of body density for twelve bird species\" and nothing about wild or domestic birds. The dates match the file headers."
+  }
+ ]
+}

@@ -1,0 +1,950 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sialia sialis",
+ "common": "Eastern Bluebird",
+ "card": {
+  "id": 102,
+  "common": "Eastern Bluebird",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 33,
+  "egg_limit": 5.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Bluebirds struggle to breed when there is a lack of tree cavities. Nest boxes help.",
+  "power": "Play an additional bird in your [grassland]. Pay its normal cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "r",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     0
+    ],
+    [
+     313,
+     0
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "TURDID.E—TURDINjE: BLUEBIRDS.",
+     "text": "TURDIDÆ—TURDINÆ: BLUEBIRDS.",
+     "differences": [
+      {
+       "text_layer": "TURDID.E—TURDINjE",
+       "scan": "TURDIDÆ—TURDINÆ"
+      }
+     ]
+    }
+   ],
+   "level": "running head",
+   "speaks_of": "the bluebirds, the genus Sialia; the heading of the genus stands on p. 256, whose picture was not fetched",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     15
+    ],
+    [
+     313,
+     16
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "S. si'alis. (Gr. o-taXt'f, «/«?/*, a kind of bird. Fig. 122.) Eastern Bluebird. Wilson's Bluebird. Blue Robin.",
+     "text": "S. si'alis. (Gr. σιαλίς, sialis, a kind of bird. Fig. 122.) Eastern Bluebird. Wilson’s Bluebird. Blue Robin.",
+     "differences": [
+      {
+       "text_layer": "o-taXt'f",
+       "scan": "σιαλίς"
+      },
+      {
+       "text_layer": "«/«?/*",
+       "scan": "sialis"
+      },
+      {
+       "text_layer": "Wilson's",
+       "scan": "Wilson’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. sialis, “Eastern Bluebird”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Wilson's Bluebird.",
+        "picture_has": "WILSON’S BLUEBIRD.",
+        "class": "quotes"
+       }
+      ],
+      "note": "Only difference is straight vs typographic (curly) apostrophe. The stress mark in 'si′alis' is a prime-like accent in print; words use a straight apostrophe there. Greek 'σιαλίς' agrees (acute on the second iota; final sigma). All other letters, figures and punctuation agree.",
+      "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Read at 250% and the Greek word at 600%. Print: \"S. si'alis. (Gr. σιαλίς, sialis, a kind of bird. Fig. 122.) EASTERN BLUEBIRD. WILSON’S / BLUEBIRD. BLUE ROBIN.\" Acute on the second iota, no breathing; words write it as U+03AF (iota with tonos), which is the same letter as the acute. Curly apostrophe in WILSON’S.",
+       "words": "S. si'alis. (Gr. σιαλίς, sialis, a kind of bird. Fig. 122.) Eastern Bluebird. Wilson’s Bluebird. Blue Robin."
+      },
+      "words": "S. si'alis. (Gr. σιαλίς, sialis, a kind of bird. Fig. 122.) Eastern Bluebird. Wilson's Bluebird. Blue Robin."
+     }
+    ]
+   }
+  },
+  {
+   "id": "f",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     44
+    ],
+    [
+     313,
+     47
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "S. s. azu'rea.",
+     "text": "S. s. azu'rea.",
+     "differences": []
+    },
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "Azure Bluebird.",
+     "text": "Azure Bluebird.",
+     "differences": []
+    }
+   ],
+   "level": "form",
+   "speaks_of": "the form S. s. azurea, “Azure Bluebird”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "of": "of the form azurea",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "spring",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     38
+    ],
+    [
+     313,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "Migratory, but breeds throughout its range, wintering in tlu- iMiildle States and beyond, whence it comes as one of the early harbingers of spring, or during mild •winter weatlier, bringing its bit of blue sky with cheery, voluble song.",
+     "text": "Migratory, but breeds throughout its range, wintering in the Middle States and beyond, whence it comes as one of the early harbingers of spring, or during mild winter weather, bringing its bit of blue sky with cheery, voluble song.",
+     "differences": [
+      {
+       "text_layer": "tlu- iMiildle",
+       "scan": "the Middle"
+      },
+      {
+       "text_layer": "•winter weatlier",
+       "scan": "winter weather"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "genus",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     5
+    ],
+    [
+     313,
+     8
+    ]
+   ],
+   "heading": "r",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "They are strictly arboricole; frequent the skirts of woods, coppices, waysides, and weedy fields; nest in holes, and lay whole-colored eggs; readily become semi-domesticated; feed upon insects and berries; and have a melodious warbling song.",
+     "text": "They are strictly arboricole; frequent the skirts of woods, coppices, waysides, and weedy fields; nest in holes, and lay whole-colored eggs; readily become semi-domesticated; feed upon insects and berries; and have a melodious warbling song.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     16
+    ],
+    [
+     313,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "(J, in full plumage: Rich azure-blue; ends of wing-quills blackish; throat, breast, and sides of body chestnut; belly and cri.ssum white or bluish-white.",
+     "text": "♂, in full plumage: Rich azure-blue; ends of wing-quills blackish; throat, breast, and sides of body chestnut; belly and crissum white or bluish-white.",
+     "differences": [
+      {
+       "text_layer": "(J, in full plumage",
+       "scan": "♂, in full plumage"
+      },
+      {
+       "text_layer": "cri.ssum",
+       "scan": "crissum"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     20
+    ],
+    [
+     313,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "Length 6.50-7.00",
+     "text": "Length 6.50–7.00",
+     "differences": [
+      {
+       "text_layer": "6.50-7.00",
+       "scan": "6.50–7.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "6.50–7.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "16.5–17.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     21
+    ],
+    [
+     313,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "tent 12.00-13.00",
+     "text": "extent 12.00–13.00",
+     "differences": [
+      {
+       "text_layer": "tent",
+       "scan": "extent"
+      },
+      {
+       "text_layer": "12.00-13.00",
+       "scan": "12.00–13.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "12.00–13.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5–33.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     37
+    ],
+    [
+     313,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "Eastern U. S. and Canada; abundant and familiar, almost domestic; W. often to the Rocky Mts.",
+     "text": "Eastern U. S. and Canada; abundant and familiar, almost domestic; W. often to the Rocky Mts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     40
+    ],
+    [
+     313,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "Nest in natural or artificial hollows of trees, posts, or bird-boxes, loosely constructed of the most miscellaneous materials",
+     "text": "Nest in natural or artificial hollows of trees, posts, or bird-boxes, loosely constructed of the most miscellaneous materials",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     42
+    ],
+    [
+     313,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "<'ggs 4-0, pale bluish, occasionally whitish, unmarked",
+     "text": "eggs 4–6, pale bluish, occasionally whitish, unmarked",
+     "differences": [
+      {
+       "text_layer": "<'ggs 4-0",
+       "scan": "eggs 4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "frange",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     48
+    ],
+    [
+     313,
+     48
+    ]
+   ],
+   "heading": "f",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "S. Arizona and southward.",
+     "text": "S. Arizona and southward.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "of": "of the form azurea",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap122",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     29
+    ],
+    [
+     313,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "122. -Bluebird, nat. size. (Ad",
+     "text": "Fig. 122. — Bluebird, nat. size. (Ad",
+     "differences": [
+      {
+       "text_layer": "122. -Bluebird",
+       "scan": "Fig. 122. — Bluebird"
+      }
+     ]
+    },
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "nat. del. E. c-)",
+     "text": "nat. del. E. C-)",
+     "differences": [
+      {
+       "text_layer": "E. c-)",
+       "scan": "E. C-)"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "blue",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     4
+    ],
+    [
+     313,
+     5
+    ]
+   ],
+   "heading": "r",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "Blue is the principal color of this beautiful genus, which contains 3 species and several subspecies.",
+     "text": "Blue is the principal color of this beautiful genus, which contains 3 species and several subspecies.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "america",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     9
+    ],
+    [
+     313,
+     10
+    ]
+   ],
+   "heading": "r",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "Bluebirds are peculiar to America, and appear to have no exact representatives in the other hemisphere.",
+     "text": "Bluebirds are peculiar to America, and appear to have no exact representatives in the other hemisphere.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "broods",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     42
+    ],
+    [
+     313,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "two or three broods in one season.",
+     "text": "two or three broods in one season.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 313,
+   "page": "257",
+   "lines": [
+    [
+     313,
+     32
+    ],
+    [
+     313,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 313,
+     "page": "257",
+     "text_layer": "Young, newly fledged: Brown, becoming blue on wings and tail; back sharply marked with whitish shaftlines.",
+     "text": "Young, newly fledged: Brown, becoming blue on wings and tail; back sharply marked with whitish shaft-lines.",
+     "differences": [
+      {
+       "text_layer": "shaftlines",
+       "scan": "shaft-lines"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n310/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "plate": {
+   "fig": "coues-fig122",
+   "items": [
+    "cap122"
+   ]
+  },
+  "opening": "spring",
+  "compare": [
+   {
+    "what": "Fact line",
+    "card": "fact_line",
+    "items": [
+     "nest"
+    ],
+    "pairing": "The site’s pairing, not the book’s: the book does not speak of the card, and whether the two agree is not judged here."
+   },
+   {
+    "what": "Food",
+    "card": "food",
+    "items": [
+     "genus"
+    ]
+   },
+   {
+    "what": "Wingspan",
+    "card": "wingspan",
+    "items": [
+     "ext"
+    ]
+   },
+   {
+    "what": "Nest",
+    "card": "nest",
+    "items": [
+     "nest"
+    ]
+   },
+   {
+    "what": "Eggs",
+    "card": "eggs",
+    "items": [
+     "eggs"
+    ]
+   },
+   {
+    "what": "Habitat",
+    "card": "habitats",
+    "items": [
+     "genus"
+    ]
+   },
+   {
+    "what": "Continents",
+    "card": "continents",
+    "items": [
+     "range",
+     "frange"
+    ]
+   }
+  ],
+  "eats": {
+   "items": [
+    "genus"
+   ]
+  },
+  "built": {
+   "items": [
+    "look"
+   ],
+   "numbers": {
+    "items": [
+     "len",
+     "ext"
+    ]
+   }
+  },
+  "lives": {
+   "items": [
+    "range",
+    "frange"
+   ]
+  },
+  "name": {
+   "heads": [
+    "s"
+   ]
+  },
+  "new_layout": {
+   "all": {
+    "items": [
+     "spring",
+     "genus",
+     "look",
+     "len",
+     "ext",
+     "range",
+     "nest",
+     "eggs",
+     "frange",
+     "cap122",
+     "blue",
+     "america",
+     "broods",
+     "young"
+    ]
+   }
+  }
+ },
+ "left_out": [
+  {
+   "part": "map",
+   "why": "no map: the book gives the range as a region and its limits, in the words shown here; the lands it names stand at the edge of that region (limits, outlying or single records), and a map tinting only those would show the edge and not the range. A region is not drawn: only lands a book names are tinted",
+   "item": "range",
+   "words": "Eastern U. S. and Canada"
+  }
+ ],
+ "dropped": [],
+ "uses": [
+  "cap122",
+  "spring",
+  "nest",
+  "genus",
+  "ext",
+  "eggs",
+  "range",
+  "frange",
+  "look",
+  "len",
+  "blue",
+  "america",
+  "broods",
+  "young"
+ ]
+}

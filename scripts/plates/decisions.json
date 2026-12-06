@@ -12,7 +12,8 @@
     "Wikimedia Commons metadata the survey had cached for the file. Each entry says why.",
     "On 4 Dec 2026 every file page was fetched again and every record was brought up to its page: what a record",
     "shows is quoted from a fetched page in the record itself ('read'), and the pages are listed in fetched.tsv.",
-    "Nothing here is applied by retouching a picture: a plate is either shipped as the survey cut it, or left out."
+    "Nothing in this file is applied by retouching a picture: a plate is shipped or left out. A plate that was edited for",
+    "the site after the cut is named as such in its record ('edit' in records.json), not here."
   ],
 
   "drop": {
@@ -117,8 +118,11 @@
       "the reason under 'drop' does not hold for it, or that it holds again and the plate is held back for it.",
       "The entry under 'drop' stays: it is the review of the file that was dropped."
     ],
+    "55":  { "bird": "Bullfinch", "why": "Another plate: the one in Gould's Birds of Great Britain as a library scanned it at the Internet Archive. The plate prints who drew it and put it on stone, and the year of death of each was read." },
     "68":  { "bird": "Cerulean Warbler", "why": "Another scan: the plate of the octavo edition of The Birds of America, in a library's scan at the Internet Archive. Its cut keeps no paper." },
     "82":  { "bird": "Common Goldeneye", "why": "The same plate in a library's scan of Gould's Birds of Europe at the Internet Archive. Its cut loses the drake's white flanks and breast as the first one did, and it is held back for that." },
+    "98":  { "bird": "Dickcissel", "why": "Another plate: the octavo edition of The Birds of America gives the Black-throated Bunting, which is the Dickcissel, a plate of its own (Plate 156); the plate that was dropped is its Townsend's Bunting." },
+    "119": { "bird": "European Goldfinch", "why": "Another plate: the one in Gould's Birds of Europe as a library scanned it at the Internet Archive, which shows the European bird. Its cut keeps no line from the scan's edge." },
     "125": { "bird": "Fish Crow", "why": "Another scan: the plate of the octavo edition of The Birds of America, in a library's scan at the Internet Archive. Its cut keeps no line from the scan's edge." },
     "164": { "bird": "Loggerhead Shrike", "why": "Another scan: the plate of the octavo edition of The Birds of America as a library scanned it, not a retouched copy." },
     "165": { "bird": "Long-Tailed Tit", "why": "Another plate: the one in Gould's Birds of Europe as a library scanned it, not a restored print." },
@@ -190,7 +194,6 @@
   },
 
   "credit": {
-    "4":   { "bird": "American Bittern", "year": "1828–1836", "why": "The Commons date field is a sentence: drawn between 1821 and 1833, engraved by Lizars and Havell between 1828 and 1836. The survey printed the span of every edition of the book." },
     "30":  { "bird": "Black Skimmer", "artist": "Cornelius Nozeman, Christiaan Andreas Sepp and others", "work": "Nederlandsche Vogelen", "why": "The survey's 'and … and others' reads badly, and the book's name already carries its two authors." },
     "40":  { "bird": "Black-Tailed Godwit", "artist": "Cornelius Nozeman, Christiaan Andreas Sepp and others", "work": "Nederlandsche Vogelen", "why": "As 30." },
     "221": { "bird": "Short-Toed Treecreeper", "artist": "Cornelius Nozeman, Christiaan Andreas Sepp and others", "work": "Nederlandsche Vogelen", "why": "As 30." },
@@ -237,10 +240,14 @@
   "species": {
     "about": "Plates that are kept although the name on them is not the card's, and what ties each to its bird. A file of Wikimedia Commons is here where the scan's own title names another species. A plate from a book is here where the words it prints hold neither the card's English name nor its scientific name: the line says which name ties the plate to the bird and where it stands, on the plate or in a text that the record quotes ('read.name', from a file of fetched.tsv). Where a line says that Wikidata lists a name as a synonym, that is Wikidata's entry for the card's species as it was read on 3 December 2026; those entries are not among the fetched files, and no script reads them.",
     "19": { "bird": "Baird's Sparrow", "why": "The plate prints Audubon's English name, Baird's Bunting. The account of the plate in the same volume gives the bird as Emberiza Bairdii, Aud. (quoted under read.name as the scan's text has it): the species word of the card's name, Ammodramus bairdii, under another genus. Wikidata (Q1593784) lists Emberiza bairdii as a synonym of the species." },
+    "55": { "bird": "Bullfinch", "why": "The plate prints Pyrrhula vulgaris, which is not the card's name today; the account of the plate in the same volume is headed Pyrrhula vulgaris, Bullfinch. The British Museum's Catalogue of the Birds (vol. 12, 1888, p. 448) enters this very plate, 'Gould, B. Gt. Br. iii. pl. 41 (1870)', under Pyrrhula europaea, and the same account gives Pyrrhula pyrrhula europaea, Stejn., as another name of it: a three-word name, a race of Pyrrhula pyrrhula, the card's scientific name (all quoted under read.name from the texts of the two scans, as a machine read them). The plate shows the western race of the card's species. The tie is through a second book." },
     "57": { "bird": "Bushtit", "why": "The plate prints Audubon's English name, Chesnut-crowned Titmouse. The account of the plate in the same volume is headed Parus minimus, Towns. (quoted under read.name): the species word of the card's name, Psaltriparus minimus, under another genus. Wikidata (Q2746307) lists Parus minimus as a synonym of the species." },
     "68": { "bird": "Cerulean Warbler", "why": "The plate prints Cærulean Wood-Warbler, Audubon's English name. The account of the plate in the same volume cites Sylvia cerulea, Wils. (quoted under read.name as the scan's text has it): the species word of the card's name, Setophaga cerulea, under another genus. Wikidata (Q25066647) lists Sylvia cerulea as a synonym of the species." },
+    "70": { "bird": "Chestnut-Collared Longspur", "why": "The plate prints Audubon's English name, Chesnut-collared Lark-Bunting. The account of the plate in the same volume is headed Plectrophanes ornatus, Towns., Plate CLIV. The British Museum's Catalogue of the Birds (vol. 12, 1888, p. 586) enters this very plate, 'Audub. B. Amer. 8vo, iii. p. 53, pl. 154 (1841)', under Calcarius ornatus, the card's scientific name (all three quoted under read.name from the texts of the two scans, as a machine read them). The tie is through a second book." },
     "82": { "bird": "Common Goldeneye", "why": "The plate prints Golden Eye with Anas clangula, (Linn.) and Clangula vulgaris, (Leach.): the species word of the card's name, Bucephala clangula, under another genus. Wikidata (Q29865) lists Anas clangula as a synonym of the species." },
     "85": { "bird": "Common Little Bittern", "why": "The plate prints Little Bittern with Botaurus minutus, (Selby.): the species word of the card's name, Ixobrychus minutus, under another genus. Wikidata (Q26129) lists Botaurus minutus as a synonym of the species." },
+    "98": { "bird": "Dickcissel", "why": "The plate prints Audubon's English name, Black-throated Bunting. The account of the plate in the same volume is headed Emberiza americana, Gmel., Plate CLVI. The British Museum's Catalogue of the Birds (vol. 12, 1888, p. 770) enters this very plate, 'id. B. Amer. 8vo, iii. p. 58, pl. 156 (1841)', under Spiza americana, the card's scientific name (all three quoted under read.name from the texts of the two scans, as a machine read them). The tie is through a second book." },
+    "119": { "bird": "European Goldfinch", "why": "The plate prints Goldfinch with Carduelis elegans, (Steph.), which is not the card's name today. The British Museum's Catalogue of the Birds (vol. 12, 1888, p. 186) enters this very plate, 'Gould, B. Eur. iii. pl. 196 (1837)', under Carduelis carduelis, the card's scientific name (quoted under read.name from the text of the Catalogue's scan, as a machine read it). The tie is through a second book." },
     "140": { "bird": "Greater Roadrunner", "why": "The plate prints The Ground Cuckoo, Geococcyx mexicanus (Gm.): the card's genus with another species word. The book's own list of names under that heading holds Saurothera californiana, Less. (both quoted under read.name): the species word of the card's name, Geococcyx californianus. Wikidata (Q634804) lists Saurothera californiana as a synonym of the species." },
     "141": { "bird": "Green Heron", "why": "The scan's title and description on Commons call the bird a Reddish Egret (Egretta rufescens). Commons also files it under Butorides virescens, and the bird drawn has the chestnut neck, dark green back and short yellow legs of a Green Heron, not the grey body and long dark legs of a Reddish Egret." },
     "158": { "bird": "King Rail", "why": "The plate prints Audubon's English name, Great Red-breasted Rail or fresh-water Marsh Hen. The account of the plate in the same volume is headed Rallus elegans, Aud. (quoted under read.name as the scan's text has it): the card's scientific name, Rallus elegans." },
@@ -253,6 +260,7 @@
     "289": { "bird": "Gould's Finch", "why": "The plate prints Amadina Gouldiæ: Gould: the species word of the card's name, Erythrura gouldiae, under another genus. Wikidata (Q21973758) lists Amadina gouldiae as a synonym of the species." },
     "305": { "bird": "Lewin's Honeyeater", "why": "The plate prints Ptilotis chrysotis, which is not a name of the card's bird today. Gould's own Handbook to the Birds of Australia (1865) has the bird as Ptilotis Lewinii, Swainson, Lewin's Honey-eater, and lists under it 'Ptilotis chrysotis, Gould, Birds of Australia, fol., vol. iv. pl. 32' (quoted under read.name from the text of that book's scan, as a machine read it): the species word of the card's name, Meliphaga lewinii, under another genus. The tie is through a second book of the same author. Wikidata (Q657063) lists Ptilotis lewinii as a synonym of the species." },
     "306": { "bird": "Little Penguin", "why": "The plate prints Spheniscus minor: the species word of the card's name, Eudyptula minor, under another genus. The plate's text page is headed Spheniscus minor, Temm., Little Penguin (quoted under read.name): the card's English name." },
+    "316": { "bird": "New Holland Honeyeater", "why": "The plate prints Meliphaga Novæ-Hollandiæ, Vig. & Horsf., which is not the card's name today. The British Museum's Catalogue of the Birds (vol. 9, 1884, p. 253) enters this very plate, 'Gould, B. Austr. iv. pl. 23', in an account that gives Certhia novaehollandiae, Lath., as a name of the same bird, as Gould's own account of the plate does (quoted under read.name from the texts of the two scans, as a machine read them). Wikispecies, which volunteers write, gives Certhia novaehollandiae as an earlier name of Phylidonyris novaehollandiae, the card's scientific name: the last step of the tie rests on Wikispecies (ruled 5 Dec 2026). That is the page of Wikispecies for the species as it was read on 5 December 2026; it is not among the fetched files, and no script reads it." },
     "337": { "bird": "Rufous Owl", "why": "The plate prints Athene rufa: Gould: the species word of the card's name, Ninox rufa, under another genus. Wikidata (Q373033) lists Athene rufa as a synonym of the species." },
     "340": { "bird": "Silvereye", "why": "The plate prints Zosterops dorsalis, Vig. & Horsf.: the card's genus with another species word. The list of names on the plate's text page holds Sylvia lateralis, Lath., and the text says that Z. lateralis would be the more fitting name, which Gould learnt after the plate had been named (all quoted under read.name): the species word of the card's name, Zosterops lateralis. Wikidata (Q313394) lists Sylvia lateralis as a synonym of the species." },
     "393": { "bird": "Great Cormorant", "why": "The plate prints the English name Common Cormorant; the Latin line under it is in the gutter of the scan. The plate's text page is headed Common Cormorant, Phalacrocorax Carbo, Steph. (quoted under read.name): the card's scientific name, Phalacrocorax carbo." },
@@ -300,7 +308,7 @@
       "The plates from books at the Internet Archive whose bird stands in a painted scene: the 90 that the search of",
       "the books found, each by its leaf, with what became of it.",
       "'in': the plate was brought in with its scene left out, with the batch named. The import reads these rows: the",
-      "record of such a plate says so (\"edit\": \"scene\") and its credit says that the plate was edited for Wingsearch;",
+      "record of such a plate says so (\"scene\": \"removed\") and its credit says that the plate was edited for Wingsearch;",
       "no other record may.",
       "'skipped': the plate is not in the pack, and 'why' says why not. A plate was not cut where its bird has a plate",
       "already, where what was known of it keeps it out (a name that was not read on a picture, several species) or",
@@ -309,7 +317,7 @@
       "settings: whole bird, no sky, no rim of the scene round the bird, no kept pixel of another colour than the",
       "scan's. Where no cut passed, 'why' says what was seen.",
       "'waits': a cut passed, and the plate is not in the pack yet: 'why' says what is to be looked at before it is",
-      "brought in, and 'cut' holds the settings its picture was cut with. Such a plate has no record with an edit and",
+      "brought in, and 'cut' holds the settings its picture was cut with. Such a plate has no record that says \"scene\" and",
       "no picture in the pack; where it has a record, of its plain cut, that record is held back."
     ],
     "plates": [

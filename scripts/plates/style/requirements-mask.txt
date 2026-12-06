@@ -1,0 +1,9 @@
+# The mask step only (make_masks.py). plate_style.py does not need these.
+# CPU is enough: one plate takes about 80 seconds on 4 threads.
+numpy==2.5.5
+pillow==13.0.0
+scipy==1.18.1
+torch==2.15.0
+torchvision==0.29.2
+segment-anything-hq==0.3
+timm==1.0.31

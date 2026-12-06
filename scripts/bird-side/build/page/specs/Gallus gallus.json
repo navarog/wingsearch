@@ -1,0 +1,338 @@
+{
+ "bird": "Gallus gallus",
+ "slug": "red-junglefowl",
+ "sheet": "page-more.css",
+ "name": "Red Junglefowl",
+ "works": [
+  "mcgregor1909"
+ ],
+ "cite_every_page": true,
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "The male’s voice is high, and sounds very much like a young tame cock’s.",
+    "on": [
+     "voice"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "Its eggs are much smaller than the eggs of tame kinds.",
+    "on": [
+     "eggs"
+    ]
+   },
+   "more": {
+    "id": "ff2b",
+    "say": "They are a light creamy buff, and shaped like the eggs of tame kinds.",
+    "on": [
+     "eggcolor"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "The grown male has a crimson, fleshy comb on top of his head, and a crimson wattle on each side of his throat.",
+    "on": [
+     "comb"
+    ]
+   },
+   "more": {
+    "id": "ff3b",
+    "say": "Below each ear he has a round flap, light bluish.",
+    "on": [
+     "comb"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "The grown male’s two middle tail feathers curve outward. They are about twice as long as the next pair.",
+    "on": [
+     "tail"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "Its usual nest is a slight hollow dug in the earth, in the shelter of bushes or grass.",
+    "on": [
+     "nest"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It delights in small growth mixed with a tangle of bamboo and rattan, above all near tilled fields.",
+   "on": [
+    "haunt"
+   ],
+   "why": "on the page under “Where it lives”"
+  },
+  {
+   "say": "In Lubang and Manila, and generally, it is called La-bú-yu.",
+   "on": [
+    "names"
+   ],
+   "why": "on the page under “The name”"
+  },
+  {
+   "say": "The hen’s comb is very much smaller, and she has no wattles.",
+   "on": [
+    "hen"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "Its length varies greatly with the growth of the middle tail feathers.",
+   "on": [
+    "varies"
+   ],
+   "why": "on the page under “How it’s built”"
+  }
+ ],
+ "eats": {
+  "none": {
+   "id": "eat0",
+   "none": "What it eats is in no book we have read.",
+   "looked": "McGregor, 1909, pp. 14–16 (the whole account of this bird): no food is named."
+  },
+  "blocks": []
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "mlen"
+  },
+  "bars": [
+   {
+    "num": {
+     "id": "flen",
+     "number": "flen"
+    }
+   },
+   {
+    "label": "The male’s tail",
+    "num": {
+     "id": "mtail",
+     "number": "mtail"
+    }
+   }
+  ],
+  "wingspan": {
+   "id": "span",
+   "none": "Its wingspan is in no book we have read.",
+   "looked": "McGregor, 1909, pp. 14–16: gives the length of one wing (“wing, flat on rule, 235”), not the spread of both wings. Wikidata, item Q184774, read on 4 December 2026 at 21:06 UTC: one wingspan, 704±13 millimetre; its reference names a report, “Determination of body density for twelve bird species”, which we have not read, and nothing we have read says whether wild birds or farm fowls were measured. So this page does not show it."
+  },
+  "weight": {
+   "id": "weight",
+   "wikidata": "mass_m",
+   "also": {
+    "id": "weightf",
+    "wikidata": "mass_f"
+   }
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "The hen’s comb is very much smaller than the cock’s, and she has no wattles.",
+     "on": [
+      "hen"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "The length varies greatly: it depends on how far the middle tail feathers have grown.",
+     "on": [
+      "varies"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": "PHL",
+     "kind": "lives",
+     "word": {
+      "id": "map1",
+      "word": "phil",
+      "from": "throughout the Philippines",
+      "to": "throughout the Philippines"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "range",
+      "from": "Malay and Indian Peninsulas",
+      "to": "Malay and Indian Peninsulas"
+     },
+     "why": "two peninsulas; the map’s set has no area of either name (it has the countries Malaysia and India, which are not the peninsulas)"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "range",
+      "from": "Indo-Malayan Islands",
+      "to": "Indo-Malayan Islands"
+     },
+     "why": "a group of islands; no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "range",
+      "from": "Indo-Chinese countries",
+      "to": "Indo-Chinese countries"
+     },
+     "why": "the book does not name the countries; no area of the map’s set has that name"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "The map shows the Philippines, where the book says the bird is found throughout. The other regions the book names are not drawn; “About this map” lists them.",
+   "on": [
+    "phil",
+    "range"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It is found throughout the Philippines.",
+     "on": [
+      "phil"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "The book also names the Malay and Indian Peninsulas, the Indo-Malayan Islands and the Indo-Chinese countries.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "It delights in small growth mixed with a tangle of bamboo and rattan, above all near farmed fields.",
+     "on": [
+      "haunt"
+     ]
+    },
+    "more": {
+     "id": "liv3b",
+     "say": "It generally keeps out of true forest, unless there are clearings near by.",
+     "on": [
+      "haunt"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "The book’s English name for it is the Red Jungle Fowl.",
+     "on": [
+      "H:s"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "nam2",
+     "say": "In Lubang and Manila, and generally, it is called La-bú-yu. In Bohol it is ma-noc' i-has'.",
+     "on": [
+      "names"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its scientific names in the book’s list, by year",
+  "list": [
+   {
+    "year": {
+     "id": "syn1y",
+     "word": "syn1",
+     "from": "1758",
+     "to": "1758"
+    },
+    "names": [
+     {
+      "id": "syn1",
+      "word": "syn1",
+      "from": "Phasianus gallus",
+      "to": "Phasianus gallus"
+     }
+    ]
+   },
+   {
+    "year": {
+     "id": "syn2y",
+     "word": "syn2",
+     "from": "1813",
+     "to": "1813"
+    },
+    "names": [
+     {
+      "id": "syn2",
+      "word": "syn2",
+      "from": "Gallus bankiva",
+      "to": "Gallus bankiva"
+     }
+    ]
+   },
+   {
+    "year": {
+     "id": "syn3y",
+     "word": "syn3",
+     "from": "1893",
+     "to": "1893"
+    },
+    "names": [
+     {
+      "id": "syn3",
+      "word": "syn3",
+      "from": "Gallus gallus",
+      "to": "Gallus gallus"
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "The page has no picture beside the fun facts: the book (McGregor’s manual of 1909) has no pictures. No picture was taken from anywhere else.",
+  "No food is on the page: the book’s account of the bird (pp. 14–16) names none. No second book was looked for.",
+  "The map shows the Philippines only: the book is a manual of Philippine birds. Its general range (“Malay and Indian Peninsulas, Indo-Malayan Islands, Indo-Chinese countries”) is listed and not drawn: none is named like an area of the map (decision 12). So the map shows a small part of where the book says the bird lives. The bird is on the list for the second book. (Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.)",
+  "No spread of wings is on the page. The book gives the length of one wing (“wing, flat on rule, 235”), not the spread of both. Wikidata has a wingspan, 704 mm give or take 13, and cites “Determination of body density for twelve bird species”, which its item calls a United States Government report published in 1993. The report was not read, and nothing read says whether wild birds or farm fowls were measured. The figure stood on the page at first, as a line marked as Wikidata’s; after the second reading it was taken off until someone has read the report. One key in the spec and one in the record put it back. (Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.)",
+  "The weight is Wikidata’s: 844 g for a grown male, 500 g for a grown female, citing an article of June 2007 (“Avian body sizes in relation to fecundity, mating system, display behavior, and resource sharing”), which was not read.",
+  "The length (66.0 cm) is the male’s, tail and all: the book says the length “varies greatly” with the growth of the middle tail feathers, and the page says so. The female (42.0 cm) and the male’s tail (36.8 cm) are bars of their own. The male’s two figures are of one bird only (“A male from Mariveles, Bataan measures, 660 in length … tail, 368”): the large number is that one male’s, not a middle value of many; the page’s label says “A male”, and the ⓘ shows the book’s words with the place. The female’s 42.0 cm is from Grant’s description, which the manual copies.",
+  "“Tame” stands for the book’s “domestic” (a tame cock, the eggs of tame kinds): the site’s plain word.",
+  "The sentence on the hen’s comb and wattles rests on words of Grant, which the manual copies into its account; the ⓘ says whose words they are, the sentence does not.",
+  "The list of names is the book’s list of scientific names with their years (1758, 1813, 1893). At “Gallus bankiva” the second reader of the passages saw a hairline above the u, took it for a blemish of the print or the scan and not an accent, and said that this cannot be fully certain from the picture.",
+  "The local names (“La-bú-yu”, “ma-noc' i-has'”) are given letter by letter as the book prints them, accents and stress marks included.",
+  "The Philippine islands on which the bird was collected are listed one by one on p. 14 of the book; the page does not print that list and says “throughout the Philippines”, which are the book’s words on p. 16."
+ ]
+}

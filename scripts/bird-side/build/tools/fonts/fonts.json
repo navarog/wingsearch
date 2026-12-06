@@ -1,0 +1,68 @@
+{
+ "about": "every font file of this folder: its SHA-256, the family name, full name and version it carries, and the characters its own character map holds (written by make.py; page.py refuses a file whose SHA-256 is not the one listed)",
+ "files": {
+  "bird-side-signs-a.otf": {
+   "sha256": "0800a4b3a601a848f42b3d866cde07a962f9ff218cb37ddcb94a1c9e267d9489",
+   "bytes": 3772,
+   "family": "Bird Side Signs A",
+   "name": "Bird Side Signs A",
+   "version": "Version 2.030;PS 1.0;hotconv 16.6.51;makeotf.lib2.5.65220",
+   "holds": "U+2192, U+25A0, U+2640, U+2642",
+   "made_from": {
+    "file": "SourceCodePro-Light.otf",
+    "font": "Source Code Pro Light",
+    "sha256": "358e0a350b7ca5835d7316ab416d09233073e8a134a03aa564d0acb5339e601f"
+   }
+  },
+  "bird-side-signs-b.otf": {
+   "sha256": "2abd7845b033fd6c3e727831ac22bc969e9ef53396a27c9368c8b2f78f710da2",
+   "bytes": 2512,
+   "family": "Bird Side Signs B",
+   "name": "Bird Side Signs B",
+   "version": "Version 0.301",
+   "holds": "U+2153",
+   "made_from": {
+    "file": "Cantarell-Light.otf",
+    "font": "Cantarell Light",
+    "sha256": "93051be37e9959aa20edb0dbdb7afabf118ef5908ce4d38e19e5f8fbcc8a0ea5"
+   }
+  },
+  "bird-side-signs-c.otf": {
+   "sha256": "c2980178e20bb9d388993ca24d843e9c1a2ad7f2b215120eae5829c5b0d61845",
+   "bytes": 2872,
+   "family": "Bird Side Signs C",
+   "name": "Bird Side Signs C",
+   "version": "Version 0.301",
+   "holds": "U+1F15, U+1F34, U+1F44",
+   "made_from": {
+    "file": "Cantarell-Regular.otf",
+    "font": "Cantarell Regular",
+    "sha256": "a92f23cdd2b428b228aae94f2f25cf64a5d2c1287a4a3d638a3866fe52a2613c"
+   }
+  },
+  "jost-latin-wght-italic.woff2": {
+   "sha256": "0cadc07f42c10553256ae8fd50fe5eb8b09afe79443f68f50a977fdfc8d25ea8",
+   "bytes": 30700,
+   "family": "Jost",
+   "name": "Jost Italic",
+   "version": "Version 3.710",
+   "holds": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+0300-0301, U+0303-0304, U+0308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215"
+  },
+  "jost-latin-wght-normal.woff2": {
+   "sha256": "7726a5cd6f3c0e876c028ea2a643d45f7aad4b0f164b70966c669f4a4668f4b9",
+   "bytes": 26576,
+   "family": "Jost",
+   "name": "Jost Regular",
+   "version": "Version 3.710",
+   "holds": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+0300-0301, U+0303-0304, U+0308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215"
+  },
+  "open-sans-greek-wdth75-400-normal.woff2": {
+   "sha256": "99ef7fe3332137245b4f7c8db68ae529d27fb2ee2b910a434ef314af53b024c3",
+   "bytes": 9268,
+   "family": "Open Sans Condensed",
+   "name": "Open Sans Condensed",
+   "version": "Version 3.003",
+   "holds": "U+0020, U+00A0, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03CE, U+03D1-03D2, U+03D6"
+  }
+ }
+}

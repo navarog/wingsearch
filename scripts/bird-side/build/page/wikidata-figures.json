@@ -1,0 +1,71 @@
+{
+ "about": "The figures of Wikidata that a page shows, each as its item page gave it when the page was read (the file is in sources/wikidata/, listed in tools/sources.json with its sha256). Wikidata is CC0 1.0. tools/wikidata_figures.py holds every entry against the item page; the lines written for the page (item_line, cites, reference_read, also) are read by a second reader (second/wikidata-lines*.json). Added later; a figure marked “birth weight” is never taken.",
+ "figures": {
+  "Passer montanus": {
+   "weight": {
+    "item": "Q25968",
+    "file": "wikidata/Q25968.html",
+    "property": "mass",
+    "statement_no": 1,
+    "value": "26±6",
+    "unit": "gram",
+    "statement": "mass: 26±6 gram; object of statement has role adult weight; 1 reference: stated in Q140756296 page(s) 648",
+    "item_line": "Wikidata, item Q25968, “Eurasian Tree Sparrow”, as it stood on 4 December 2026 at 21:06 UTC. Wikidata is free for all to use (CC0).",
+    "cites": "Wikidata, which cites a book in Finnish, “Suomen linnut” (2022), page 648.",
+    "reference_file": "wikidata/Q140756296.html",
+    "reference_gives": [
+     ["instance of", "book edition"],
+     ["title", "Suomen linnut (Finnish)"],
+     ["subtitle", "Suuri lintukirja (Finnish)"],
+     ["edition number", "2"],
+     ["publisher", "Readme.fi"],
+     ["publication date", "2022"],
+     ["number of pages", "744"],
+     ["ISBN-13", "978-952-373-366-4"]
+    ],
+    "reference_read": "The reference is another item of Wikidata, Q140756296, read on 5 December 2026 at 01:05 UTC. Its page shows no name for it in English. It says: instance of: book edition; title: Suomen linnut (Finnish); subtitle: Suuri lintukirja (Finnish); edition number: 2; publisher: Readme.fi; publication date: 2022; number of pages: 744; ISBN-13: 978-952-373-366-4. We have not read the book itself."
+   },
+   "span": {
+    "item": "Q25968",
+    "file": "wikidata/Q25968.html",
+    "property": "wingspan",
+    "statement_no": 2,
+    "value": "21±1",
+    "unit": "centimetre",
+    "statement": "wingspan: 21±1 centimetre; 1 reference: stated in Q140756296 page(s) 648",
+    "item_line": "Wikidata, item Q25968, “Eurasian Tree Sparrow”, as it stood on 4 December 2026 at 21:06 UTC. Wikidata is free for all to use (CC0).",
+    "cites": "Wikidata, which cites a book in Finnish, “Suomen linnut” (2022), page 648.",
+    "reference_file": "wikidata/Q140756296.html",
+    "reference_gives": [
+     ["instance of", "book edition"],
+     ["title", "Suomen linnut (Finnish)"],
+     ["subtitle", "Suuri lintukirja (Finnish)"],
+     ["edition number", "2"],
+     ["publisher", "Readme.fi"],
+     ["publication date", "2022"],
+     ["number of pages", "744"],
+     ["ISBN-13", "978-952-373-366-4"]
+    ],
+    "reference_read": "The reference is another item of Wikidata, Q140756296, read on 5 December 2026 at 01:05 UTC. Its page shows no name for it in English. It says: instance of: book edition; title: Suomen linnut (Finnish); subtitle: Suuri lintukirja (Finnish); edition number: 2; publisher: Readme.fi; publication date: 2022; number of pages: 744; ISBN-13: 978-952-373-366-4. We have not read the book itself.",
+    "also_statements": [
+     "wingspan: 21 centimetre; 1 reference: reference URL https://app.bto.org/birdfacts/results/bob15980.htm"
+    ],
+    "also": "Wikidata has another wingspan for this bird: 21 centimetre. Its reference is a web address, https://app.bto.org/birdfacts/results/bob15980.htm. We have not read that page."
+   }
+  },
+  "Plectrophenax nivalis": {
+   "span": {
+    "item": "Q26416",
+    "file": "wikidata/Q26416.html",
+    "property": "wingspan",
+    "statement_no": 1,
+    "value": "35",
+    "unit": "centimetre",
+    "statement": "wingspan: 35 centimetre; 1 reference: reference URL https://app.bto.org/birdfacts/results/bob18500.htm",
+    "item_line": "Wikidata, item Q26416, “Snow Bunting”, as it stood on 4 December 2026 at 21:06 UTC. Wikidata is free for all to use (CC0).",
+    "cites": "Wikidata, which cites a web page that we have not read.",
+    "reference_read": "The reference is a web address and nothing more: https://app.bto.org/birdfacts/results/bob18500.htm. We have not read that page."
+   }
+  }
+ }
+}

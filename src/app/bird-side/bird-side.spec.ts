@@ -1,428 +1,604 @@
-import { NO_ERRORS_SCHEMA } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
+import { Observable, Subject, of } from 'rxjs'
 import { BirdSideComponent } from './bird-side.component'
-import { BIRD_SIDES, BirdSide, BirdSideService, Statement } from './bird-side.service'
+import { ATTRIBUTES, ELEMENTS, MAP_PROPERTIES, readBase, readPart } from './bird-side-markup'
+import { BIRD_SIDES, BirdSide, BirdSideService, MAP_BASE, PART_SHEET_LOADER } from './bird-side.service'
 import { TranslatePipe } from '../translate.pipe'
 import Index from '../../assets/data/bird-side/index.json'
-import Wrybill from '../../assets/data/bird-side/anarhynchus-frontalis.json'
-import Peregrine from '../../assets/data/bird-side/falco-peregrinus.json'
-import Acorn from '../../assets/data/bird-side/melanerpes-formicivorus.json'
+import Swan from '../../assets/data/bird-side/trumpeter-swan.json'
+import Junglefowl from '../../assets/data/bird-side/red-junglefowl.json'
+import Frogmouth from '../../assets/data/bird-side/sri-lanka-frogmouth.json'
 import { birdCards } from '../store/card-data'
 
-// The three pages as the site ships them. The template is drawn from the real files, so every branch
-// of it that a page of the site takes is taken here.
-const PAGES = [Wrybill, Peregrine, Acorn] as unknown as BirdSide[]
-const STATE = { app: { bonusCards: [], birdCards: [], expansion: {}, translatedContent: {}, language: 'en' } }
-
-// What a made text and a statement stand under on the page; what is outside all of them may only be
-// the marks of a quotation and punctuation. e2e/bird-side.spec.ts holds the built site to the same.
-const MARKS = '[data-fact], [data-passage], [data-source], [data-credit], [data-whose], [data-conv], [data-numlabel], '
-  + '[data-looked], [data-axis], [data-card], [data-label]'
-const LOOSE = /^[\s“”…·(),.;:—–-]*$/u
-const outsideEveryMark = (root: Element): string[] => {
-  const out: string[] = []
-  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT)
-  for (let node = walker.nextNode(); node; node = walker.nextNode())
-    if (!node.parentElement.closest(MARKS) && !LOOSE.test(node.textContent))
-      out.push(node.textContent.trim())
-  return out
+// Three parts as the site ships them, and a made-up one that is small enough to read: the shape of a
+// part (the row of part names, a statement with its "i", a picture, a map, a link to a scan, a box).
+const SHIPPED = [Swan, Junglefowl, Frogmouth] as BirdSide[]
+const PART = '<main class="bird sx" id="the-bird" data-top="bird">'
+  + '<p class="kicker" data-label>The bird</p>'
+  + '<nav class="sx-jump" aria-label="On this page"><a href="#lead" data-label>A bird nobody has seen</a>'
+  + '<a href="#range" data-label>Range</a></nav>'
+  + '<section class="part sx-part sx-lead first" id="lead" data-top="lead"><h2 data-label>A bird nobody has seen</h2>'
+  + '<p class="sx-line"><span class="st" data-fact="one">It is made up.</span><span class="tie"> <button type="button" class="i" '
+  + 'popovertarget="p-made-up-one" aria-label="Where this is from: It is made up."><span aria-hidden="true" data-label>i</span>'
+  + '</button></span></p><figure class="hero"><div class="mat">'
+  + '<img width="640" height="464" data-figure="made-up-fig1" alt="A made-up picture."></div></figure></section>'
+  + '<section class="part sx-part sx-range" id="range" data-top="range"><h2 data-label>Range</h2>'
+  + '<svg id="map-made-up" class="rangemap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 50" role="img" '
+  + 'aria-labelledby="map-made-up-t">'
+  + '<title id="map-made-up-t">Map. Lives: nowhere.</title><style>#map-made-up-b :is(#a-AAA){fill:var(--map-lives)}</style>'
+  + '<g id="map-made-up-b" class="rm-b">\n<!--base--><!--/base-->\n</g><use href="#map-made-up-b" x="-3600"/></svg>'
+  + '<p class="src"><a href="https://archive.org/details/made-up" data-label>The scan</a></p></section></main>'
+const BOXES = '<div popover id="p-made-up-one" class="pop" aria-label="Where this is from: It is made up.">'
+  + '<button type="button" class="shut" popovertarget="p-made-up-one" popovertargetaction="hide" data-label>Close</button>'
+  + '<p class="kicker" data-label>The book’s words</p><blockquote data-passage="one">made up</blockquote></div>'
+const MADE_UP: BirdSide = {
+  bird: 'Avis ficta', slug: 'made-up', sheets: ['sheet-page-lines'],
+  labels: ['The bird', 'On this page', 'Range', 'i', 'The scan', 'Close', 'The book’s words'], part: PART, boxes: BOXES,
 }
+const BASE = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 50">\n<!-- lands -->\n<style>.coast path{fill:#eee}</style>\n'
+  + '<!--base-->\n<g class="coast" transform="scale(.1)">\n<path id="a-coast" d="M0 0l9 9z"/>\n</g>\n'
+  + '<g class="land"><path id="a-AAA" d="M0 0l5 5z"/></g>\n<!--/base-->\n</svg>\n'
+const STATE = { app: { bonusCards: [], birdCards: [], expansion: {}, translatedContent: {}, language: 'en' } }
 
 describe('BirdSideService', () => {
   let http: HttpTestingController
   let sides: BirdSideService
+  let sheet: Subject<boolean>
+  let sheetsAsked: number
+  const FILE = 'assets/data/bird-side/made-up.json'
 
   beforeEach(() => {
+    sheetsAsked = 0
     TestBed.configureTestingModule({
       providers: [
         provideHttpClient(), provideHttpClientTesting(),
-        { provide: BIRD_SIDES, useValue: { 'Anarhynchus frontalis': 'anarhynchus-frontalis' } },
+        { provide: BIRD_SIDES, useValue: { 'Avis ficta': 'made-up', 'Avis altera': 'another' } },
+        { provide: PART_SHEET_LOADER, useValue: (): Observable<boolean> => {
+          sheetsAsked++
+          sheet = new Subject<boolean>()
+          return sheet
+        } },
       ],
     })
     http = TestBed.inject(HttpTestingController)
     sides = TestBed.inject(BirdSideService)
   })
 
-  it('answers at once, and asks for nothing, for a bird without a bird side', () => {
+  const arrives = (there = true) => { sheet.next(there); sheet.complete() }
+
+  it('answers at once, and asks for nothing, for a bird without the part', () => {
     let answer: BirdSide | null | undefined
     sides.sideOf('Turdus migratorius').subscribe(side => answer = side)
 
     expect(answer).toBeNull()
     http.expectNone(() => true)
+    expect(sheetsAsked).toBe(0)
   })
 
-  it('fetches a bird\'s file when its page asks, once for the session', () => {
+  it('fetches a bird’s file and the part’s style sheet when its page asks, each once for the session', () => {
     const answers: (BirdSide | null)[] = []
-    sides.sideOf('Anarhynchus frontalis').subscribe(side => answers.push(side))
-    http.expectOne('assets/data/bird-side/anarhynchus-frontalis.json').flush(Wrybill)
-    sides.sideOf('Anarhynchus frontalis').subscribe(side => answers.push(side))
+    sides.sideOf('Avis ficta').subscribe(side => answers.push(side))
+    http.expectOne(FILE).flush(MADE_UP)
+    // Not without the sheet: a part drawn before it would be bare text, laid out anew when it came.
+    expect(answers).toEqual([])
+    arrives()
+    sides.sideOf('Avis ficta').subscribe(side => answers.push(side))
+    sides.sideOf('Avis altera').subscribe(side => answers.push(side))
+    http.expectOne('assets/data/bird-side/another.json').flush({ ...MADE_UP, bird: 'Avis altera' })
 
     http.expectNone(() => true)
-    expect(answers.map(side => side?.bird)).toEqual(['Anarhynchus frontalis', 'Anarhynchus frontalis'])
+    expect(sheetsAsked).toBe(1)
+    expect(answers.map(side => side?.bird)).toEqual(['Avis ficta', 'Avis ficta', 'Avis altera'])
   })
 
   it('answers with nothing when the file cannot be fetched, and asks again for the next page', () => {
     let answer: BirdSide | null | undefined
-    sides.sideOf('Anarhynchus frontalis').subscribe(side => answer = side)
-    http.expectOne('assets/data/bird-side/anarhynchus-frontalis.json').error(new ProgressEvent('error'))
+    sides.sideOf('Avis ficta').subscribe(side => answer = side)
+    http.expectOne(FILE).error(new ProgressEvent('error'))
+    arrives()
     expect(answer).toBeNull()
 
-    sides.sideOf('Anarhynchus frontalis').subscribe(side => answer = side)
-    http.expectOne('assets/data/bird-side/anarhynchus-frontalis.json').flush(Wrybill)
-    expect(answer.bird).toBe('Anarhynchus frontalis')
+    sides.sideOf('Avis ficta').subscribe(side => answer = side)
+    http.expectOne(FILE).flush(MADE_UP)
+    expect(answer.bird).toBe('Avis ficta')
+    expect(sheetsAsked).toBe(1)
   })
 
-  it('knows its birds by scientific names that cards have', () => {
+  it('answers with nothing when the style sheet cannot be had, and asks for it again for the next page', () => {
+    let answer: BirdSide | null | undefined
+    sides.sideOf('Avis ficta').subscribe(side => answer = side)
+    http.expectOne(FILE).flush(MADE_UP)
+    arrives(false)
+    expect(answer).toBeNull()
+
+    sides.sideOf('Avis ficta').subscribe(side => answer = side)
+    http.expectOne(FILE).flush(MADE_UP)
+    arrives()
+    expect(answer.bird).toBe('Avis ficta')
+    expect(sheetsAsked).toBe(2)
+  })
+
+  it('fetches the map base when a map asks, once, and again after it could not be fetched', () => {
+    const answers: (string | null)[] = []
+    sides.mapBase().subscribe(base => answers.push(base))
+    http.expectOne(MAP_BASE).error(new ProgressEvent('error'))
+    sides.mapBase().subscribe(base => answers.push(base))
+    http.expectOne(MAP_BASE).flush(BASE)
+    sides.mapBase().subscribe(base => answers.push(base))
+
+    http.expectNone(() => true)
+    expect(answers).toEqual([null, BASE, BASE])
+  })
+
+  it('knows the birds by their scientific names, each a bird of the card list', () => {
+    const real = TestBed.inject(BIRD_SIDES)
+    expect(real).toBeDefined()
     const names = new Set(birdCards.map(card => card['Scientific name']))
-    for (const bird of Object.keys(Index.birds))
-      expect(names.has(bird)).withContext(bird).toBe(true)
+    expect(Object.keys(Index.birds).filter(name => !names.has(name))).toEqual([])
+    for (const side of SHIPPED)
+      expect((Index.birds as Record<string, string>)[side.bird]).toBe(side.slug)
   })
 })
 
+// How the markup of a part reaches the page: read in a document of its own, held to the lists, and
+// refused whole for one thing out of them.
+describe('the markup of a part', () => {
+  const refused = (markup: string) => readPart(markup).refused
+  const inPart = (more: string) => PART.replace('</main>', more + '</main>') + BOXES
+
+  it('is let in as the site ships it, whole', () => {
+    for (const side of [...SHIPPED, MADE_UP]) {
+      const { nodes, refused: why } = readPart(side.part + side.boxes)
+      expect(why).withContext(side.slug).toBeNull()
+      const read = new DOMParser().parseFromString(`<!doctype html><body>${side.part}${side.boxes}`, 'text/html').body
+      expect(nodes.querySelectorAll('*').length).withContext(side.slug).toBe(read.querySelectorAll('*').length)
+      expect(nodes.textContent).withContext(side.slug).toBe(read.textContent)
+      expect(nodes.querySelectorAll('[data-fact]').length).withContext(side.slug).toBeGreaterThan(0)
+    }
+  })
+
+  // What a file could carry that runs something, fetches something or leaves the part's own ground.
+  const PLANTED: [string, string, RegExp][] = [
+    ['a script', '<script>window.birdSideRan = true</script>', /<script>/],
+    ['a script inside the map', '<svg><script>window.birdSideRan = true</script></svg>', /<script>/],
+    ['a handler on a button', '<button type="button" onclick="window.birdSideRan = true">i</button>', /a handler: onclick/],
+    ['a handler on a picture that cannot load', '<img alt="" data-figure="x" onerror="window.birdSideRan = true">', /a handler: onerror/],
+    ['a link that runs a script', '<a href="javascript:window.birdSideRan = true">The scan</a>', /neither a place of the page nor an https address/],
+    ['a link that runs a script, its letters written as numbers', '<a href="&#106;avascript:window.birdSideRan = true">The scan</a>', /neither a place/],
+    ['a link over plain http', '<a href="http://archive.org/details/x">The scan</a>', /neither a place/],
+    ['a link to a file of the device', '<a href="file:///etc/passwd">The scan</a>', /neither a place/],
+    ['a picture with an address of its own', '<img alt="" src="https://example.org/x.png">', /a picture with an address of its own/],
+    ['a frame', '<iframe srcdoc="<p>x</p>"></iframe>', /<iframe>/],
+    ['a form', '<form action="https://example.org/"><input name="q"></form>', /<form>/],
+    ['an object', '<object data="https://example.org/x"></object>', /<object>/],
+    ['a link to a style sheet', '<link rel="stylesheet" href="x.css">', /<link>/],
+    ['a base for every address', '<base href="https://example.org/">', /<base>/],
+    ['a refresh', '<meta http-equiv="refresh" content="0;url=https://example.org/">', /<meta>/],
+    ['a style sheet outside the map', '<style>body{display:none}</style>', /a <style> that is not the map’s own/],
+    ['a map’s style that fetches a file', '<svg><style>.x{fill:url(https://example.org/x.svg#a)}</style></svg>', /the map’s style holds more/],
+    ['a map’s style that brings in another sheet', '<svg><style>@import "x.css";</style></svg>', /the map’s style holds more/],
+    // A style in a drawing holds for the whole page: it is read for what it may hold.
+    ['a map’s style with a rule for the page around the part', '<svg><style>body{display:none}</style></svg>', /does not begin at a map: body/],
+    ['a map’s style with a rule for the page’s bar beside one for the map', '<svg><style>.rangemap .mk,.page-bar{fill:none}</style></svg>',
+      /does not begin at a map/],
+    ['a map’s style that reaches what stands after the map', '<svg><style>.rangemap ~ *{display:none}</style></svg>', /does not begin at a map/],
+    ['a map’s style that lays the map over the page', '<svg><style>.rangemap{position:fixed}</style></svg>', /sets more than a fill/],
+    ['a map’s style that sets a colour of the page', '<svg><style>.rangemap{--paper:#000}</style></svg>', /sets more than a fill/],
+    ['a map’s style with words outside its rules', '<svg><style>.rangemap{fill:none} body</style></svg>', /something outside its rules/],
+    ['a style that lays an element over the page', '<p style="position:fixed;inset:0">x</p>', /a style on an element/],
+    ['a style that fetches a file', '<p style="background:url(https://example.org/x.png)">x</p>', /a style on an element/],
+    ['a drawing that fetches a file', '<svg><use href="https://example.org/x.svg#a"/></svg>', /neither a place/],
+    ['a link by the old attribute of a drawing', '<svg><use xlink:href="#map-made-up-b"/></svg>', /an attribute the pages are not made of: xlink:href/],
+    ['an attribute that sends a form elsewhere', '<button type="button" formaction="https://example.org/">i</button>', /formaction/],
+    ['a link that opens in the page’s own frame', '<a href="https://archive.org/x/" target="_top">The scan</a>', /a link that opens in _top/],
+    ['a template', '<template><script>window.birdSideRan = true</script></template>', /<template>/],
+    ['mathematics', '<math><mtext><script>window.birdSideRan = true</script></mtext></math>', /<math>/],
+    ['a comment', '<!-- a note -->', /a comment/],
+    ['an attribute for the document’s own frame', '<body onload="window.birdSideRan = true">', /a document’s own frame/],
+  ]
+
+  for (const [what, planted, says] of PLANTED) {
+    it(`is refused whole for ${what}`, () => {
+      const read = readPart(inPart(planted))
+      expect(read.nodes).toBeNull()
+      expect(read.refused).toMatch(says)
+    })
+  }
+
+  it('runs nothing while it is read, whatever it holds', async () => {
+    const all = PLANTED.map(([, planted]) => planted).join('')
+    delete (window as { birdSideRan?: boolean }).birdSideRan
+    expect(refused(inPart(all))).not.toBeNull()
+    await new Promise(done => setTimeout(done, 50))
+    expect((window as { birdSideRan?: boolean }).birdSideRan).toBeUndefined()
+  })
+
+  it('lets a map’s style in when every rule begins at a map and sets a fill, a stroke or the map’s place', () => {
+    const rules = '.rangemap{display:block;width:100%;height:auto;background:var(--map-sea,#f5f6f1)}'
+      + '.rm-b .coast path{fill:var(--map-land,#e4dfd2);stroke:var(--map-line,#c7c1b3);stroke-width:.7px;vector-effect:non-scaling-stroke}'
+      + '.rm-b :is(.land,.over) path{fill:none;shape-rendering:crispEdges}.rangemap .mk.all-year{stroke:var(--map-allyear)}'
+      + '#map-made-up-b :is(#a-AAA,#a-US-CA,#a-su-NLY){fill:var(--map-lives)}'
+    expect(refused(inPart(`<svg><style>${rules}</style></svg>`))).toBeNull()
+    // And the rule is not an empty one: what a map may set is a short list that holds nothing of a page's layout.
+    expect([...MAP_PROPERTIES].filter(name => /position|inset|top|left|content|font|visibility|opacity|transform|z-index|^--/.test(name))).toEqual([])
+  })
+
+  it('is held to lists that name no handler and nothing that runs or fetches', () => {
+    const addresses = ['src', 'srcset', 'action', 'formaction', 'srcdoc', 'ping', 'xlink:href']
+    expect([...ATTRIBUTES].filter(name => name.startsWith('on') || addresses.includes(name))).toEqual([])
+    const runOrFetch = ['script', 'iframe', 'object', 'embed', 'link', 'meta', 'base', 'form', 'input', 'template', 'foreignobject',
+      'image', 'animate', 'set', 'audio', 'video', 'source', 'frame', 'math']
+    expect([...ELEMENTS].filter(name => runOrFetch.includes(name))).toEqual([])
+  })
+
+  describe('the map base', () => {
+    it('gives the lands that stand between its two marks, and a copy for every map', () => {
+      const first = readBase(BASE)
+      expect(first.refused).toBeNull()
+      expect(Array.from(first.nodes.children).map(group => group.getAttribute('class'))).toEqual(['coast', 'land'])
+      expect(first.nodes.querySelector('#a-AAA').namespaceURI).toBe('http://www.w3.org/2000/svg')
+      // The base's own style and its note stay behind: the page's map has the rules.
+      expect(first.nodes.querySelector('style')).toBeNull()
+      expect(readBase(BASE).nodes).not.toBe(first.nodes)
+    })
+
+    const BAD: [string, string][] = [
+      ['a script', BASE.replace('</g>\n<!--/base-->', '</g><script>window.birdSideRan = true</script>\n<!--/base-->')],
+      ['a picture from elsewhere', BASE.replace('<path id="a-AAA"', '<image href="https://example.org/x.png"/><path id="a-AAA"')],
+      ['a handler', BASE.replace('<path id="a-AAA"', '<path onclick="window.birdSideRan = true" id="a-AAA"')],
+      ['a style of its own on a land', BASE.replace('<path id="a-AAA"', '<path style="stroke:#000" id="a-AAA"')],
+      ['a stroke on a land', BASE.replace('<path id="a-AAA"', '<path stroke="#000" id="a-AAA"')],
+      ['one mark alone', BASE.replace('<!--/base-->', '')],
+      ['something that is no picture', '<html><body><p>Not found</p></body></html>'],
+      ['a file that is cut short', BASE.slice(0, 200)],
+    ]
+    for (const [what, file] of BAD) {
+      it(`is refused for ${what}`, () => {
+        const read = readBase(file)
+        expect(read.nodes).toBeNull()
+        expect(read.refused).toBeTruthy()
+      })
+    }
+  })
+})
+
+// The observer the component watches the places of its pictures and of its map with, in the spec's hands.
+class Watcher {
+  static made: Watcher[] = []
+  watched: Element[] = []
+  constructor(private told: (entries: Partial<IntersectionObserverEntry>[]) => void, public options: IntersectionObserverInit) {
+    Watcher.made.push(this)
+  }
+  observe(element: Element) { this.watched.push(element) }
+  unobserve(element: Element) { this.watched = this.watched.filter(e => e !== element) }
+  disconnect() { this.watched = [] }
+  near(element: Element) { this.told([{ target: element, isIntersecting: true }]) }
+}
+
 describe('BirdSideComponent', () => {
   let fixture: ComponentFixture<BirdSideComponent>
+  let host: HTMLElement
+  let http: HttpTestingController
   let store: MockStore
-
-  const draw = (side: BirdSide, name = 'the card’s name'): HTMLElement => {
-    fixture = TestBed.createComponent(BirdSideComponent)
-    fixture.componentRef.setInput('side', side)
-    fixture.componentRef.setInput('name', name)
-    fixture.detectChanges()
-    // In the document, so that the box can be opened and the focus can move.
-    document.body.appendChild(fixture.nativeElement)
-    return fixture.nativeElement
-  }
-  const box = (el: HTMLElement) => el.querySelector<HTMLDialogElement>('dialog.pop')
-  const buttons = (el: HTMLElement) => Array.from(el.querySelectorAll<HTMLButtonElement>('button.i'))
-  // The browser tells of a closing in a task of its own.
-  const closed = (dialog: HTMLDialogElement) =>
-    new Promise<void>(resolve => dialog.addEventListener('close', () => resolve(), { once: true }))
-  // What a press of the mouse or of a finger is made of: the button down, the button up, the click.
-  const pressOn = (target: Element) => {
-    for (const type of ['mousedown', 'mouseup', 'click'])
-      target.dispatchEvent(new MouseEvent(type, { bubbles: true }))
-  }
+  let said: jasmine.Spy
+  const observer = window.IntersectionObserver
 
   beforeEach(() => {
+    Watcher.made = []
+    window.IntersectionObserver = Watcher as unknown as typeof IntersectionObserver
     TestBed.configureTestingModule({
-      declarations: [BirdSideComponent, TranslatePipe],
-      providers: [provideMockStore({ initialState: STATE }), TranslatePipe],
-      schemas: [NO_ERRORS_SCHEMA],
+      declarations: [BirdSideComponent],
+      providers: [
+        provideHttpClient(), provideHttpClientTesting(), provideMockStore({ initialState: STATE }), TranslatePipe,
+        { provide: PART_SHEET_LOADER, useValue: () => of(true) },
+      ],
     })
+    http = TestBed.inject(HttpTestingController)
     store = TestBed.inject(MockStore)
+    said = spyOn(console, 'error')
+    fixture = TestBed.createComponent(BirdSideComponent)
+    host = fixture.nativeElement
+    document.body.appendChild(host)
   })
 
-  afterEach(() => fixture?.nativeElement.remove())
-
-  it('has its parts in one order, under one heading, on every page', () => {
-    for (const side of PAGES) {
-      const el = draw(side)
-      const headings = Array.from(el.querySelectorAll('h1, h2, h3, h4')).map(h => `${h.tagName} ${h.textContent.trim()}`)
-      expect(headings).withContext(side.bird).toEqual([
-        'H2 The bird', 'H3 Fun facts', 'H3 What it eats', 'H3 How it’s built', 'H3 Where it lives', 'H3 The name', 'H3 Sources',
-      ])
-      expect(Array.from(el.querySelectorAll('section')).map(part => part.className.split(' ').pop())).withContext(side.bird)
-        .toEqual(['p-fun', 'p-eats', 'p-built', 'p-lives', 'p-names', 'p-sources'])
-      fixture.nativeElement.remove()
-    }
+  afterEach(() => {
+    fixture.destroy()
+    host.remove()
+    window.IntersectionObserver = observer
   })
 
-  it('draws no text outside a statement, a made text or a label', () => {
-    for (const side of PAGES) {
-      const el = draw(side)
-      for (const button of buttons(el)) {
-        // every box, too
-        fixture.componentInstance.open(statementOf(side, button), { currentTarget: button } as unknown as Event)
-        fixture.detectChanges()
-        expect(outsideEveryMark(el)).withContext(`${side.bird}: ${button.getAttribute('aria-label')}`).toEqual([])
-        box(el).close()
-      }
-      expect(outsideEveryMark(el)).withContext(side.bird).toEqual([])
-      fixture.nativeElement.remove()
-    }
-  })
-
-  it('finds a text outside every mark when there is one', () => {
-    const el = draw(Wrybill as unknown as BirdSide)
-    el.querySelector('.facts li').appendChild(document.createTextNode('It is the only bird of its kind.'))
-
-    expect(outsideEveryMark(el)).toEqual(['It is the only bird of its kind.'])
-  })
-
-  it('names the bird\'s own bar with the name on its card', () => {
-    const el = draw(Wrybill as unknown as BirdSide, 'Schiefschnabel')
-
-    expect(el.querySelector('.p-built .ruler .r-row .r-name [data-card]').textContent).toBe('Schiefschnabel')
-  })
-
-  it('draws a bar as wide as the page\'s file says', () => {
-    const el = draw(Wrybill as unknown as BirdSide)
-    const bars = Array.from(el.querySelectorAll<HTMLElement>('.p-built .ruler [data-bar]'))
-
-    expect(bars.map(bar => [bar.dataset.bar, bar.style.width])).toEqual(
-      Wrybill.built.ruler.rows.map(row => [row.bar.entry, `${row.bar.width}%`]))
-  })
-
-  it('sends its labels through the translation, also when it arrives after the page was drawn', () => {
-    const el = draw(Wrybill as unknown as BirdSide)
-    expect(el.querySelector('.p-fun h3').textContent).toBe('Fun facts')
-
-    store.setState({ app: { ...STATE.app, language: 'de', translatedContent: {
-      'Fun facts': { Translated: 'Wissenswertes' }, 'Where this is from': { Translated: 'Woher das stammt' },
-    } } })
+  const draw = (side: BirdSide | null) => {
+    fixture.componentRef.setInput('side', side)
     fixture.detectChanges()
-
-    expect(el.querySelector('.p-fun h3').textContent).toBe('Wissenswertes')
-    // The books' words are not translated, and a statement is not a label.
-    expect(el.querySelector('.facts [data-fact]').textContent).toBe('Its bill curves to the right.')
-    expect(buttons(el)[1].getAttribute('aria-label')).toBe('Woher das stammt: Its bill curves to the right.')
-  })
-
-  it('gives every "i" a name of its own, and hides what is only drawn', () => {
-    for (const side of PAGES) {
-      const el = draw(side)
-      const names = buttons(el).map(button => button.getAttribute('aria-label'))
-
-      expect(names.length).withContext(side.bird).toBeGreaterThan(20)
-      expect(new Set(names).size).withContext(side.bird).toBe(names.length)
-      expect(names.every(name => name.startsWith('Where this is from: ') && name.length > 22)).withContext(side.bird).toBe(true)
-      expect(buttons(el).every(button => button.type === 'button' && button.getAttribute('aria-haspopup') === 'dialog')).toBe(true)
-      // The icons and the ruler's numbers are for the eye; the words beside them say the same.
-      expect(Array.from(el.querySelectorAll('svg, .r-axis')).every(drawn => drawn.getAttribute('aria-hidden') === 'true')).toBe(true)
-      fixture.nativeElement.remove()
-    }
-  })
-
-  it('holds a picture\'s place at its shape, says what it shows, and puts the picture in once the place is near', async () => {
-    const el = draw(Acorn as unknown as BirdSide)
-    const places = Array.from(el.querySelectorAll<HTMLElement>('.mat [data-place]'))
-    const pictures = [Acorn.fun.picture, Acorn.built.picture]
-
-    // Drawn, and not yet seen: no picture is asked for, and the place carries the description.
-    expect(el.querySelectorAll('img').length).toBe(0)
-    const held = (place: HTMLElement) =>
-      [place.dataset.place, place.getAttribute('role'), place.getAttribute('aria-label'), place.style.aspectRatio]
-    expect(places.map(held)).toEqual(pictures.map(picture => [picture.figure, 'img', picture.alt, `${picture.width} / ${picture.height}`]))
-
-    // One place at a time: a picture whose place only passes by is not asked for.
-    for (const place of places) {
-      place.scrollIntoView()
-      for (let i = 0; i < 100 && !place.querySelector('img'); i++) {
-        await new Promise(resolve => setTimeout(resolve, 25))
-        fixture.detectChanges()
-      }
-    }
-
-    const drawn = Array.from(el.querySelectorAll<HTMLImageElement>('.mat [data-place] > img'))
-    expect(drawn.map(picture => [picture.getAttribute('src'), picture.alt, picture.getAttribute('width'), picture.getAttribute('height')]))
-      .toEqual(pictures.map(picture => [`assets/bird-side/${picture.figure}.webp`, picture.alt, `${picture.width}`, `${picture.height}`]))
-    // The description is the picture's own now, and is not said twice.
-    expect(places.map(place => [place.getAttribute('role'), place.getAttribute('aria-label')])).toEqual([[null, null], [null, null]])
-    expect(pictures.every(picture => picture.alt.length > 30)).toBe(true)
-  })
-
-  it('asks for every picture when the page is about to be printed', () => {
-    const el = draw(Acorn as unknown as BirdSide)
-    expect(el.querySelectorAll('img').length).toBe(0)
-
-    window.dispatchEvent(new Event('beforeprint'))
-    fixture.detectChanges()
-
-    expect(Array.from(el.querySelectorAll('.mat [data-place] > img')).map(picture => picture.getAttribute('src')))
-      .toEqual([Acorn.fun.picture, Acorn.built.picture].map(picture => `assets/bird-side/${picture.figure}.webp`))
-  })
-
-  it('opens a statement\'s passage in a box named after the statement, with "Close" first, and gives the focus back', async () => {
-    const el = draw(Wrybill as unknown as BirdSide)
-    const button = buttons(el).find(b => b.getAttribute('aria-label') === 'Where this is from: Its bill curves to the right.')
-    button.focus()
-    button.click()
-    fixture.detectChanges()
-
-    const dialog = box(el)
-    expect(dialog.open).toBe(true)
-    expect(dialog.matches(':modal')).toBe(true)
-    expect(dialog.getAttribute('aria-label')).toBe('Where this is from: Its bill curves to the right.')
-    expect(document.activeElement).toBe(dialog.querySelector('button.shut'))
-    expect(dialog.querySelector('button.shut').textContent).toBe('Close')
-    // "Close" stands above the text and outside what scrolls.
-    expect(dialog.querySelector('.pop-head button.shut')).not.toBeNull()
-    expect(dialog.querySelector('.pop-body button.shut')).toBeNull()
-    expect(Array.from(dialog.querySelectorAll('blockquote [data-passage]')).map(words => words.textContent)).toEqual(
-      Wrybill.fun.facts[0].head.info.refs.map(ref => Wrybill.passages[ref].words.text))
-    // The link to the scan leaves the site as the site's other outward links do.
-    const scan = dialog.querySelector<HTMLAnchorElement>('.src a')
-    expect([scan.target, scan.rel, scan.href]).toEqual(['_blank', 'noopener noreferrer', Wrybill.passages.right.scan])
-
-    const done = closed(dialog)
-    dialog.querySelector<HTMLButtonElement>('button.shut').click()
-    await done
-    fixture.detectChanges()
-
-    expect(dialog.open).toBe(false)
-    expect(dialog.querySelector('.pop-body')).toBeNull()
-    expect(document.activeElement).toBe(button)
-  })
-
-  it('keeps Escape in the box to itself, and a click beside the box closes it and nothing else', async () => {
-    const el = draw(Wrybill as unknown as BirdSide)
-    const heard = { keys: 0, clicks: 0 }
-    const onKey = () => heard.keys++
-    const onClick = () => heard.clicks++
-    document.body.addEventListener('keydown', onKey)
-    document.body.addEventListener('click', onClick)
-    buttons(el)[1].click()
-    heard.clicks = 0
-    fixture.detectChanges()
-    const dialog = box(el)
-
-    dialog.querySelector('button.shut').dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }))
-    expect(heard.keys).toBe(0)
-    // Any other key is the page's to hear.
-    dialog.querySelector('button.shut').dispatchEvent(new KeyboardEvent('keydown', { key: 'a', bubbles: true }))
-    expect(heard.keys).toBe(1)
-
-    // A press on the box's own ground is a press beside it: the backdrop is the dialog itself.
-    pressOn(dialog.querySelector('.pop-body'))
-    expect(dialog.open).toBe(true)
-    const done = closed(dialog)
-    pressOn(dialog)
-    await done
-    expect(dialog.open).toBe(false)
-    expect(heard.clicks).toBe(0)
-
-    document.body.removeEventListener('keydown', onKey)
-    document.body.removeEventListener('click', onClick)
-  })
-
-  it('leaves the box open when a press only began or only ended beside it', async () => {
-    const el = draw(Wrybill as unknown as BirdSide)
-    buttons(el)[1].click()
-    fixture.detectChanges()
-    const dialog = box(el)
-    const text = dialog.querySelector('.pop-body')
-    const fire = (target: Element, type: string) => target.dispatchEvent(new MouseEvent(type, { bubbles: true }))
-
-    // A selection dragged out of the text and let go beside the box. A browser reports such a click
-    // on the nearest element that holds both ends of the drag, and that is the dialog.
-    fire(text, 'mousedown')
-    fire(dialog, 'mouseup')
-    fire(dialog, 'click')
-    expect(dialog.open).toBe(true)
-    // One begun beside the box and let go on its text.
-    fire(dialog, 'mousedown')
-    fire(text, 'mouseup')
-    fire(dialog, 'click')
-    expect(dialog.open).toBe(true)
-    // A drag is forgotten with its click: the next whole press beside the box closes it.
-    const done = closed(dialog)
-    pressOn(dialog)
-    await done
-    expect(dialog.open).toBe(false)
-  })
-
-  it('hands the keys that scroll from "Close" to the text of the box, and no other key', () => {
-    const el = draw(Wrybill as unknown as BirdSide)
-    buttons(el)[1].click()
-    fixture.detectChanges()
-    const dialog = box(el)
-    const shut = dialog.querySelector('button.shut')
-    const text = dialog.querySelector<HTMLElement>('.pop-body')
-    const scrolled = spyOn(text, 'scrollTo')
-    // True when the key was taken from the browser.
-    const press = (target: Element, key: KeyboardEventInit) => {
-      const event = new KeyboardEvent('keydown', { bubbles: true, cancelable: true, ...key })
-      target.dispatchEvent(event)
-      return event.defaultPrevented
-    }
-
-    expect(['End', 'Home', 'PageDown', 'ArrowUp'].map(key => press(shut, { key }))).toEqual([true, true, true, true])
-    expect(scrolled).toHaveBeenCalledTimes(4)
-    // A key that does not scroll, one that is another command with Ctrl held, and one pressed in the
-    // text itself, which the browser scrolls, are left alone.
-    expect([press(shut, { key: 'a' }), press(shut, { key: 'End', ctrlKey: true }), press(text, { key: 'End' })])
-      .toEqual([false, false, false])
-    expect(scrolled).toHaveBeenCalledTimes(4)
-    dialog.close()
-  })
-
-  it('keeps the text of a box that is opened again before the browser has told of its closing', async () => {
-    const el = draw(Wrybill as unknown as BirdSide)
-    const [, first, second] = buttons(el)
-    first.click()
-    fixture.detectChanges()
-    const dialog = box(el)
-    const done = closed(dialog)
-    dialog.close()
-    second.click()
-    await done
-    fixture.detectChanges()
-
-    expect(dialog.open).toBe(true)
-    expect(dialog.querySelector('.pop-body [data-passage]')).not.toBeNull()
-    expect(dialog.getAttribute('aria-label')).toBe(second.getAttribute('aria-label'))
-  })
-
-  it('shows what was read for, where nothing was found, and the book\'s own figure behind a number and not behind a sentence', () => {
-    const open = (el: HTMLElement, name: string) => {
-      buttons(el).find(b => b.getAttribute('aria-label') === `Where this is from: ${name}`).click()
-      fixture.detectChanges()
-      return box(el)
-    }
-    const el = draw(Wrybill as unknown as BirdSide)
-
-    const none = open(el, 'No book we have read gives its weight.')
-    expect(none.querySelector('.kicker').textContent).toBe('Read for it, and not found')
-    expect(none.querySelector('[data-looked]').textContent).toBe(Wrybill.built.cells[2].statement.info.looked.text)
-    expect(none.querySelector('blockquote')).toBeNull()
-    none.close()
-
-    const figure = open(el, '20.3 cm')
-    expect(figure.querySelector('[data-conv]').textContent)
-      .toBe('The book’s own figure: 8 inches. 1 inch = 2.54 cm, so 8 × 2.54 = 20.3 cm.')
-    expect(figure.querySelector('.conv [data-numlabel]').textContent).toBe('Total length')
-    figure.close()
-    fixture.nativeElement.remove()
-
-    // A plain sentence that rests on the passage of a number shows the passage and no figure: the
-    // sentence is not a number. The falcon's page has such a sentence.
-    const falcon = draw(Peregrine as unknown as BirdSide)
-    expect(Peregrine.passages.len.figure.text).toContain('19.00 inches')
-    const sentence = open(falcon, 'Its size varies a great deal. Males…')
-    expect(sentence.querySelector('[data-passage]').textContent).toBe(Peregrine.passages.len.words.text)
-    expect(sentence.querySelector('[data-conv]')).toBeNull()
-    expect(sentence.querySelector('.conv')).toBeNull()
-  })
-
-  it('closes a box that belongs to the bird before when the page moves to the next bird', () => {
-    const el = draw(Wrybill as unknown as BirdSide)
-    buttons(el)[1].click()
-    fixture.detectChanges()
-    expect(box(el).open).toBe(true)
-
-    fixture.componentRef.setInput('side', Peregrine as unknown as BirdSide)
-    fixture.detectChanges()
-
-    expect(box(el).open).toBe(false)
-  })
-
-  // The statement an "i" belongs to: the one whose name the button carries.
-  function statementOf(side: BirdSide, button: HTMLButtonElement): Statement {
-    const name = button.getAttribute('aria-label').replace('Where this is from: ', '')
-    let hit: Statement
-    const walk = (o: unknown) => {
-      if (!o || typeof o !== 'object' || hit)
-        return
-      const s = o as Statement
-      if (s.fact && s.info?.of === name)
-        hit = s
-      else
-        Object.values(o).forEach(walk)
-    }
-    walk(side)
-    return hit
   }
+  const watcher = () => Watcher.made[Watcher.made.length - 1]
+  const speak = (translated: Record<string, string>) => {
+    const translatedContent = Object.fromEntries(Object.entries(translated).map(([k, v]) => [k, { Translated: v }]))
+    store.setState({ app: { ...STATE.app, translatedContent } })
+    fixture.detectChanges()
+    TestBed.tick()
+  }
+
+  it('draws the part and its boxes as the file has them, and writes no word of its own', () => {
+    for (const side of [...SHIPPED, MADE_UP]) {
+      draw(side)
+      const read = new DOMParser().parseFromString(`<!doctype html><body>${side.part}${side.boxes}`, 'text/html').body
+      expect(host.textContent).withContext(side.slug).toBe(read.textContent)
+      expect(Array.from(host.querySelectorAll('*')).map(e => e.localName)).withContext(side.slug)
+        .toEqual(Array.from(read.querySelectorAll('*')).map(e => e.localName))
+      expect(Array.from(host.children).map(e => e.localName)[0]).toBe('main')
+    }
+    expect(said).not.toHaveBeenCalled()
+    http.expectNone(() => true)
+  })
+
+  it('says that its texts are English, whatever the language of the site', () => {
+    draw(MADE_UP)
+    expect(host.getAttribute('lang')).toBe('en')
+  })
+
+  it('carries the classes of the style sheets that only some pages have, and drops them for the next bird', () => {
+    draw(MADE_UP)
+    expect(host.classList).toContain('sheet-page-lines')
+    draw({ ...MADE_UP, sheets: [] })
+    expect(host.classList).not.toContain('sheet-page-lines')
+  })
+
+  it('draws nothing of a part that holds something out of the lists, and says why', () => {
+    draw({ ...MADE_UP, part: PART.replace('<p class="kicker"', '<p onclick="window.birdSideRan = true" class="kicker"') })
+
+    expect(host.childNodes.length).toBe(0)
+    expect(said).toHaveBeenCalledTimes(1)
+    expect(said.calls.mostRecent().args[0]).toMatch(/was not drawn \(made-up\): a handler: onclick/)
+  })
+
+  it('follows the page to the next bird, and to a bird without the part', () => {
+    draw(MADE_UP)
+    draw(SHIPPED[2])
+    expect(host.querySelector('[data-fact="one"]')).toBeNull()
+    expect(host.querySelector('[data-fact]')).not.toBeNull()
+
+    draw(null)
+    expect(host.childNodes.length).toBe(0)
+  })
+
+  describe('the site’s own words', () => {
+    it('go through the translation, and the page’s own texts do not', () => {
+      // A title carries the mark of the site's words and is none of them: the file does not name it.
+      speak({
+        Close: 'Schließen', Range: 'Verbreitung', 'On this page': 'Auf dieser Seite',
+        'It is made up.': 'NOT THIS', 'A bird nobody has seen': 'NOR THIS', 'Where this is from: It is made up.': 'NOR THIS',
+      })
+      draw(MADE_UP)
+
+      expect(host.querySelector('.shut').textContent).toBe('Schließen')
+      expect(Array.from(host.querySelectorAll('.sx-jump a')).map(a => a.textContent)).toEqual(['A bird nobody has seen', 'Verbreitung'])
+      expect(host.querySelector('h2').textContent).toBe('A bird nobody has seen')
+      expect(host.querySelector('.sx-jump').getAttribute('aria-label')).toBe('Auf dieser Seite')
+      expect(host.querySelector('.i').getAttribute('aria-label')).toBe('Where this is from: It is made up.')
+      expect(host.querySelector('[data-fact="one"]').textContent).toBe('It is made up.')
+    })
+
+    it('are the ones the file names, each of them on the page', () => {
+      for (const side of SHIPPED) {
+        draw(side)
+        const marked = Array.from(host.querySelectorAll('[data-label]')).map(element => element.textContent)
+        const named = Array.from(host.querySelectorAll('[aria-label]')).map(element => element.getAttribute('aria-label'))
+        expect(side.labels.length).toBeGreaterThan(40)
+        expect(side.labels.filter(label => !marked.includes(label) && !named.includes(label))).toEqual([])
+        // What carries the mark and is not named is a title or a name of the page, or a ruler's number.
+        expect(marked.filter(text => !side.labels.includes(text)).length).toBeGreaterThan(5)
+      }
+    })
+
+    it('follow the language when its file arrives after the part is drawn, and when it is changed', () => {
+      draw(MADE_UP)
+      expect(host.querySelector('.shut').textContent).toBe('Close')
+
+      speak({ Close: 'Schließen' })
+      expect(host.querySelector('.shut').textContent).toBe('Schließen')
+      speak({ Close: 'Zamknij' })
+      expect(host.querySelector('.shut').textContent).toBe('Zamknij')
+      speak({})
+      expect(host.querySelector('.shut').textContent).toBe('Close')
+    })
+  })
+
+  describe('a link', () => {
+    it('that leaves the site opens a tab of its own and tells the other site nothing of this one', () => {
+      draw(SHIPPED[0])
+      const out = Array.from(host.querySelectorAll<HTMLAnchorElement>('a'))
+        .filter(a => !a.getAttribute('href').startsWith(location.pathname))
+      expect(out.length).toBeGreaterThan(20)
+      for (const link of out) {
+        expect(link.getAttribute('href')).toMatch(/^https:\/\//)
+        expect(link.target).toBe('_blank')
+        expect(link.rel).toBe('noopener noreferrer')
+      }
+    })
+
+    it('to another place of the part scrolls there and gives the place the keyboard, without a step of the history', () => {
+      draw(MADE_UP)
+      const link = host.querySelector<HTMLAnchorElement>('.sx-jump a:nth-child(2)')
+      // The site's addresses start from one base: the link carries the page's own address.
+      expect(link.getAttribute('href')).toBe(location.pathname + location.search + '#range')
+      const [entries, address] = [history.length, location.href]
+      const click = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 })
+      link.dispatchEvent(click)
+
+      expect(click.defaultPrevented).toBeTrue()
+      expect(document.activeElement).toBe(host.querySelector('#range'))
+      expect([history.length, location.href]).toEqual([entries, address])
+      // The place can take the keyboard only for as long as it has it: the markup is as it was afterwards.
+      expect(host.querySelector('#range').getAttribute('tabindex')).toBe('-1')
+      link.focus()
+      expect(host.querySelector('#range').hasAttribute('tabindex')).toBeFalse()
+    })
+
+    // A guessed bird's card is open over the daily puzzle, at the puzzle's address. A place of the part
+    // that carried the address bar's there opened the puzzle in a tab of its own, and not the bird.
+    it('to another place carries the address of the card whose page it is on, which the address bar does not always hold', () => {
+      fixture.componentRef.setInput('card', 182)
+      draw(MADE_UP)
+      const places = Array.from(host.querySelectorAll<HTMLAnchorElement>('.sx-jump a'))
+
+      expect(places.map(link => link.getAttribute('href'))).toEqual([`card/182${location.search}#lead`, `card/182${location.search}#range`])
+      // From the site's base, like every address of the site: a card's address is not a folder.
+      expect(places.map(link => new URL(link.href).pathname)).toEqual(Array(2).fill(new URL('card/182', document.baseURI).pathname))
+      // It is still a place of the part to a press.
+      const click = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 })
+      places[1].dispatchEvent(click)
+      expect(click.defaultPrevented).toBeTrue()
+      expect(document.activeElement).toBe(host.querySelector('#range'))
+      // And a link that leaves the site is told from it by its address, as before.
+      expect(host.querySelector<HTMLAnchorElement>('.src a').target).toBe('_blank')
+    })
+
+    it('to another place is left to the browser when the visitor asks for a tab of its own', () => {
+      draw(MADE_UP)
+      const link = host.querySelector<HTMLAnchorElement>('.sx-jump a')
+      // The spec's page must not go anywhere either way.
+      host.addEventListener('click', event => event.preventDefault(), { once: true })
+      const click = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0, ctrlKey: true })
+      link.dispatchEvent(click)
+
+      expect(document.activeElement).not.toBe(host.querySelector('#lead'))
+    })
+  })
+
+  describe('a picture', () => {
+    it('is asked for when its place comes near, and has its place and its description before', () => {
+      draw(MADE_UP)
+      const picture = host.querySelector<HTMLImageElement>('img')
+      expect(picture.hasAttribute('src')).toBeFalse()
+      expect([picture.getAttribute('width'), picture.getAttribute('height'), picture.alt]).toEqual(['640', '464', 'A made-up picture.'])
+      // Near is measured from the page that scrolls, and some way ahead of it.
+      expect(watcher().options.rootMargin).toBe('300px 0px')
+      expect(watcher().watched).toContain(picture)
+
+      watcher().near(picture)
+      expect(picture.getAttribute('src')).toBe('assets/bird-side/made-up-fig1.webp')
+      expect(watcher().watched).not.toContain(picture)
+    })
+
+    it('whose name is not a file’s name is never asked for', () => {
+      draw({ ...MADE_UP, part: PART.replace('made-up-fig1', '../../x') })
+      const picture = host.querySelector<HTMLImageElement>('img')
+      expect(watcher().watched).not.toContain(picture)
+      fixture.componentInstance.onPrint()
+      expect(picture.hasAttribute('src')).toBeFalse()
+    })
+
+    it('is asked for with the map when the page is about to be printed', () => {
+      draw(MADE_UP)
+      fixture.componentInstance.onPrint()
+
+      expect(host.querySelector('img').getAttribute('src')).toBe('assets/bird-side/made-up-fig1.webp')
+      http.expectOne(MAP_BASE).flush(BASE)
+      expect(host.querySelectorAll('svg.rangemap g.rm-b path').length).toBe(2)
+    })
+  })
+
+  describe('the map', () => {
+    const lands = () => Array.from(host.querySelectorAll('svg.rangemap g.rm-b > g')).map(group => group.getAttribute('class'))
+
+    it('gets its lands when it comes near and not before, between the two marks of its place', () => {
+      draw(MADE_UP)
+      const map = host.querySelector('svg.rangemap')
+      http.expectNone(MAP_BASE)
+      expect(lands()).toEqual([])
+
+      watcher().near(map)
+      http.expectOne(MAP_BASE).flush(BASE)
+
+      expect(lands()).toEqual(['coast', 'land'])
+      const group = host.querySelector('g.rm-b')
+      const marks = Array.from(group.childNodes).filter(node => node.nodeType === Node.COMMENT_NODE)
+      expect(marks.map(mark => (mark as Comment).data)).toEqual(['base', '/base'])
+      expect(marks[0].compareDocumentPosition(group.querySelector('g')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+      expect(marks[1].compareDocumentPosition(group.querySelector('g.land')) & Node.DOCUMENT_POSITION_PRECEDING).toBeTruthy()
+      // The base's own style is not brought along: what is filled and what is stroked is the page's map's to say.
+      expect(host.querySelectorAll('style').length).toBe(1)
+      expect(said).not.toHaveBeenCalled()
+    })
+
+    it('stays without lands, and says so, when the base holds more than lands', () => {
+      draw(MADE_UP)
+      watcher().near(host.querySelector('svg.rangemap'))
+      http.expectOne(MAP_BASE).flush(BASE.replace('<path id="a-AAA"', '<path stroke="#000" id="a-AAA"'))
+
+      expect(lands()).toEqual([])
+      expect(said.calls.mostRecent().args[0]).toMatch(/left without its lands/)
+    })
+
+    it('stays without lands when the base cannot be fetched, and the next map asks again', () => {
+      draw(MADE_UP)
+      watcher().near(host.querySelector('svg.rangemap'))
+      http.expectOne(MAP_BASE).error(new ProgressEvent('error'))
+      expect(lands()).toEqual([])
+      expect(said).not.toHaveBeenCalled()
+
+      draw({ ...MADE_UP })
+      watcher().near(host.querySelector('svg.rangemap'))
+      http.expectOne(MAP_BASE).flush(BASE)
+      expect(lands()).toEqual(['coast', 'land'])
+    })
+
+    it('of the bird before does not get the lands that arrive after the page has moved on', () => {
+      draw(MADE_UP)
+      watcher().near(host.querySelector('svg.rangemap'))
+      const asked = http.expectOne(MAP_BASE)
+      draw({ ...MADE_UP, slug: 'made-up-too' })
+      asked.flush(BASE)
+
+      expect(lands()).toEqual([])
+    })
+  })
+
+  describe('a box behind a small "i"', () => {
+    const knowsBoxes = typeof HTMLElement.prototype.showPopover === 'function'
+    const escape = () => {
+      const heard = jasmine.createSpy('the page’s own dialog')
+      document.body.addEventListener('keydown', heard)
+      const key = new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true })
+      document.body.dispatchEvent(key)
+      document.body.removeEventListener('keydown', heard)
+      return { heard, key }
+    }
+
+    it('is named as its "i" is, by the first words of its statement', () => {
+      draw(MADE_UP)
+      const button = host.querySelector('button.i')
+      const box = host.querySelector('#' + button.getAttribute('popovertarget'))
+      expect(button.getAttribute('aria-label')).toBe('Where this is from: It is made up.')
+      expect(box.getAttribute('aria-label')).toBe(button.getAttribute('aria-label'))
+      expect(box.querySelector('button').textContent).toBe('Close')
+    })
+
+    it('keeps Escape to itself while it is open, so that the page stays, and does not cancel it', () => {
+      if (!knowsBoxes)
+        return pending('this browser does not know the boxes')
+      draw(MADE_UP)
+      host.querySelector<HTMLElement>('#p-made-up-one').showPopover()
+      expect(fixture.componentInstance.openBox()).toBeTrue()
+
+      const open = escape()
+      expect(open.heard).not.toHaveBeenCalled()
+      // The browser closes the box for a key that nothing cancelled.
+      expect(open.key.defaultPrevented).toBeFalse()
+
+      host.querySelector<HTMLElement>('#p-made-up-one').hidePopover()
+      expect(escape().heard).toHaveBeenCalledTimes(1)
+    })
+
+    it('leaves Escape alone when no box is open, and after the part is gone', () => {
+      draw(MADE_UP)
+      expect(escape().heard).toHaveBeenCalledTimes(1)
+      fixture.destroy()
+      expect(escape().heard).toHaveBeenCalledTimes(1)
+    })
+  })
 })

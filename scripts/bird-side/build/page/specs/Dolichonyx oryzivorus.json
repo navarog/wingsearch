@@ -1,0 +1,497 @@
+{
+ "bird": "Dolichonyx oryzivorus",
+ "slug": "bobolink",
+ "sheet": "page-more.css",
+ "name": "Bobolink",
+ "works": [
+  "coues1903"
+ ],
+ "cite_every_page": true,
+ "hero": {
+  "figure": "coues-fig314",
+  "alt": "An old black-and-white picture from the book: a bird that is black on the head, breast and belly and pale on the back of its neck, its shoulders and its lower back, perched on a stump among leafy twigs.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap314"
+  },
+  "credit": "From Coues, 1903, p. 465. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols."
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "Its names “Bobolink” and “Meadow-wink” copy its cry.",
+    "on": [
+     "names"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "The book says the change to the black dress in spring comes without a moult: no feathers are shed.",
+    "on": [
+     "change",
+     "dress"
+    ]
+   },
+   "more": {
+    "id": "ff2b",
+    "say": "The yellow ends of the feathers drop off, it says, and that brings the black to the surface.",
+    "on": [
+     "change"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "It is also called the “Skunk Blackbird”, because its colours are like that animal’s.",
+    "on": [
+     "names"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "It makes its journeys mostly at night.",
+    "on": [
+     "night"
+    ]
+   },
+   "more": {
+    "id": "ff4b",
+    "say": "In May and early September one may hear the mellow “chink” of the birds passing unseen.",
+    "on": [
+     "night"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "Its Latin name, oryzivorus, is made of the words for rice and “I devour” (I eat up).",
+    "on": [
+     "H:s"
+    ]
+   },
+   "more": {
+    "id": "ff5b",
+    "say": "After midsummer it feeds on wild oats and rice, and becomes extremely fat.",
+    "on": [
+     "food"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its “delirious song” is heard only while the males are on their way to their breeding grounds, before the midsummer change of feather.",
+   "on": [
+    "song"
+   ],
+   "why": "kept in reserve; five are on the page"
+  },
+  {
+   "say": "Its tail feathers are stiff and very sharp, almost like a woodpecker’s.",
+   "on": [
+    "tailg"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "The male wears his full dress of black, white and buff only for a short time.",
+   "on": [
+    "dress"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "Its nest is on the ground or close to it, hidden in the grass.",
+   "on": [
+    "nest"
+   ],
+   "why": "on the page under “Where it lives”"
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "lorc/wheat",
+    "word": {
+     "id": "eat1",
+     "word": "food",
+     "from": "wild oats",
+     "to": "wild oats"
+    }
+   },
+   {
+    "icon": "delapouite/grain",
+    "word": {
+     "id": "eat2",
+     "word": "food",
+     "from": "rice",
+     "to": "rice"
+    }
+   }
+  ],
+  "tiles_note": "Ears of wheat stand for “wild oats”, a sack of grain for “rice”.",
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "After the midsummer change it comes back in huge flocks and feeds on wild oats and rice.",
+     "on": [
+      "food"
+     ]
+    },
+    "more": {
+     "id": "eatb1b",
+     "say": "It does great harm to both while the grain is “in the milk”, as the book puts it.",
+     "on": [
+      "food"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb2",
+     "say": "It becomes extremely fat. People count it a great treat to eat, and a pest in the field.",
+     "on": [
+      "food"
+     ]
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "lenm"
+  },
+  "bars": [
+   {
+    "num": {
+     "id": "lenf",
+     "number": "lenf"
+    }
+   }
+  ],
+  "wingspan": {
+   "id": "span",
+   "number": "extm",
+   "also": {
+    "id": "spanf",
+    "number": "extf"
+   }
+  },
+  "weight": {
+   "id": "weight",
+   "none": "The book we read for this bird gives no weight in its account of it.",
+   "looked": "Coues, 1903, vol. 1, pp. 465–466: none. Wikidata, item Q591831, read on 4 December 2026 at 21:06 UTC: one mass, 2.75 gram, marked as a weight at birth; none of a grown bird."
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "In the breeding season the male is black, buff and white, and the female is brownish and yellowish.",
+     "on": [
+      "sexg",
+      "genus"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "The male wears his full dress of black, white and buff only for a short time.",
+     "on": [
+      "dress"
+     ]
+    },
+    "more": {
+     "id": "look2b",
+     "say": "Even in spring and summer most males have yellowish touches in the black.",
+     "on": [
+      "dress"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "The male in autumn, the female, and the young are coloured quite differently: yellowish-brown above, brownish-yellow below.",
+     "on": [
+      "fall"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look4",
+     "say": "Its tail feathers are stiff and very sharp, almost like a woodpecker’s.",
+     "on": [
+      "tailg",
+      "genus"
+     ]
+    },
+    "more": {
+     "id": "look4b",
+     "say": "The tail is shorter than the wing.",
+     "on": [
+      "tailg",
+      "genus"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": [
+      "su-USB",
+      "CAN"
+     ],
+     "kind": "lives",
+     "word": {
+      "id": "map1",
+      "word": "range",
+      "from": "Chiefly eastern U. S. and Canada",
+      "to": "Chiefly eastern U. S. and Canada"
+     }
+    },
+    {
+     "area": [
+      "US-MT",
+      "US-ID",
+      "US-WA",
+      "US-UT",
+      "US-NV"
+     ],
+     "kind": "lives",
+     "word": {
+      "id": "map2",
+      "word": "range",
+      "from": "occurs in Montana, Idaho, Washington, Utah, Nevada, etc.",
+      "to": "occurs in Montana, Idaho, Washington, Utah, Nevada, etc."
+     }
+    },
+    {
+     "area": "sub-caribbean",
+     "kind": "winters",
+     "word": {
+      "id": "map3",
+      "word": "winter",
+      "from": "In the West Indies, where this bird retires in winter",
+      "to": "In the West Indies, where this bird retires in winter"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN",
+      "con-south-america"
+     ],
+     "kind": "winters",
+     "word": {
+      "id": "map4",
+      "word": "winter",
+      "from": "Central and South America",
+      "to": "Central and South America"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "range",
+      "from": "N. to 54° in the region of the Saskatchewan",
+      "to": "N. to 54° in the region of the Saskatchewan"
+     },
+     "why": "a limit (“N. to”): the book says how far north it goes, not a land it fills"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "range",
+      "from": "W. not ordinarily beyond the central plains",
+      "to": "W. not ordinarily beyond the central plains"
+     },
+     "why": "a limit (“not … beyond”), and plains, which are no area of the map’s set"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "range",
+      "from": "sometimes S. to the Gulf States",
+      "to": "sometimes S. to the Gulf States"
+     },
+     "why": "a limit (“S. to”), and no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd4",
+      "word": "range",
+      "from": "breeds mainly in about the northern half of its N. Am. range",
+      "to": "breeds mainly in about the northern half of its N. Am. range"
+     },
+     "why": "a half of a range, not a land with a name"
+    },
+    {
+     "word": {
+      "id": "nd5",
+      "word": "may",
+      "from": "spreading over meadows of the Middle and Northern States",
+      "to": "from the Atlantic to Kansas and Dakota"
+     },
+     "why": "“the Middle and Northern States” are groups of states that the map’s set does not have under those names, and “from the Atlantic to Kansas and Dakota” gives the ends of a stretch, which are limits; the United States is already filled, as “Lives”"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "The book says “Chiefly eastern U. S. and Canada”; the map fills the main part of the United States and all of Canada. The book says “Central and South America”; for Central America the map fills the seven lands from Belize and Guatemala to Panama, and not Mexico.",
+   "on": [
+    "range",
+    "winter"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It lives mostly in the eastern United States and Canada.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "In May the birds pass north and spread over the meadows of the Middle and Northern States, from the Atlantic to Kansas and Dakota.",
+     "on": [
+      "may"
+     ]
+    },
+    "more": {
+     "id": "liv2b",
+     "say": "There they complete their black dress, and breed in June and July.",
+     "on": [
+      "may"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "For the winter it goes to the West Indies, and to Central and South America.",
+     "on": [
+      "winter"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv4",
+     "say": "Its nest is on the ground or close to it, cleverly hidden in the grass.",
+     "on": [
+      "nest"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "Its first name, Dolichonyx, is made of the Greek words for “long” and “claw”.",
+     "on": [
+      "H:g"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "nam2",
+     "say": "Its second name, oryzivorus, joins oryza, rice, and voro, I devour.",
+     "on": [
+      "H:s"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its English names in the book",
+  "list": [
+   {
+    "year_of": "coues1903",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "BOBOLINK.",
+      "to": "BOBOLINK."
+     },
+     {
+      "id": "name2",
+      "word": "H:s",
+      "from": "Meadow-wink.",
+      "to": "Meadow-wink."
+     },
+     {
+      "id": "name3",
+      "word": "H:s",
+      "from": "Maybird.",
+      "to": "Maybird."
+     },
+     {
+      "id": "name4",
+      "word": "H:s",
+      "from": "Skunk Blackbird, Northern States.",
+      "to": "Skunk Blackbird, Northern States."
+     },
+     {
+      "id": "name5",
+      "word": "H:s",
+      "from": "Reed-bird, Middle States.",
+      "to": "Reed-bird, Middle States."
+     },
+     {
+      "id": "name6",
+      "word": "H:s",
+      "from": "Rice-bird and Butter-bird, Southern States",
+      "to": "Rice-bird and Butter-bird, Southern States"
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "“Chiefly eastern U. S. and Canada” fills the United States (main part) and Canada whole, the far west and the far north included (decision 3). The line under the map says so.",
+  "“U. S.” in a book of 1903 is drawn as today’s United States without Alaska and Hawaii, and “West Indies” as the map’s “Caribbean”: the site’s own matches of old names (decision 4), from general knowledge, not from a source.",
+  "The book’s “Central America” is drawn as the seven lands from Belize and Guatemala to Panama, each filled by its name, and not as the map’s area “Central America”, which also holds Mexico. At first the map’s area was filled, and Mexico was coloured “Winters”; the second reader of the map’s places found that false: the same book sets Mexico and Central America apart (“winters through E. Mexico to Central America”, of the Yellow-breasted Chat). That the book’s “Central America” is these seven lands is a match made by hand, from general knowledge (decision 4). (Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.)",
+  "Montana, Idaho, Washington, Utah and Nevada are filled as “Lives” for “occurs in …, etc.”, inside a United States that is filled already: the colour does not change, and all one can see of it on the map are thin pale lines where the borders of those states run inside the fill. The “etc.” cannot be drawn. (Since then the pages stand on the base that draws no border: the pale lines are gone, and nothing on the map shows the five states apart from the fill round them. The list under the map still names them.)",
+  "Limits are listed and not drawn: “N. to 54° in the region of the Saskatchewan”, “sometimes S. to the Gulf States”. “Breeds mainly in about the northern half of its N. Am. range” names no land, so the map has no “Breeds” colour, though the page’s text says where and when it breeds. (Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.)",
+  "The ear of wheat stands for “wild oats” and the sack of grain for “rice”: near fits; the book’s word stands under each (decision 7). Whether the set has an icon of oats or of a rice plant is not known: no list of the set was read.",
+  "The colours in the breeding season and the tail (three sentences under “How it’s built”) are said by the book of the genus. The book says of that genus “One remarkable species”; each ⓘ shows both passages, so a reader can see why the page says them of this bird.",
+  "No weight is on the page. Wikidata’s item has one mass, 2.75 gram, marked as a weight at birth: not taken (the rule: never a birth weight).",
+  "Length and spread of wings are the male’s (the larger figures); the female’s stand under them. Where the book gives two figures (“7.00–7.50”), the bar ends at the larger; a line under the ruler says so.",
+  "The fifth fun fact (wild oats and rice; extremely fat) says again what “What it eats” says.",
+  "The second fun fact (the change to the black dress comes “without moult”) is a view of the book of 1903; both of its sentences now say “the book says” and “it says”. From general knowledge, not from a page that was read (the second reading says the same): the view did not last; the Bobolink moults before spring, and the black shows as the pale tips of the new feathers wear off. Whether a view of an old book that later study did not keep should stand among the fun facts is the owner’s to say. (Ruled 5 Dec 2026: the fun fact stays, told as the book’s.)",
+  "The book’s “the midsummer change”, “black dress” and “in the milk” are kept as the book’s words; a second reader marked them as hard for a child.",
+  "In the picture stand small initials, which the second reader of the pictures read as “E.S.” and “H.H.N.”; they agree with the caption (“Sheppard del. Nichols sc.”). The credit gives the caption’s words only.",
+  "“Perched on a stump” in the description of the picture is loose: the second reader of the pictures saw a short, upright, broken-off stem, let the word stand, and said that “stub” would be more exact.",
+  "A line under the tiles now says that ears of wheat stand for “wild oats” and a sack of grain for “rice”: a reader who first said what each picture shows called both stand-ins."
+ ]
+}

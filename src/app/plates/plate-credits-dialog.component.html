@@ -3,7 +3,8 @@
 
   <div matDialogContent class="plate-credits">
     <p>
-      {{'The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. Where a credit says "Edited for Wingsearch", the bird stood in a painted scene and the scene around it was removed; the bird was not redrawn or recoloured. Every other plate is shown as it was drawn.' | translate}}
+      {{about | translate}}
+      {{aboutAScene | translate}}
     </p>
     <p>
       {{'The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.' | translate}}
@@ -19,8 +20,8 @@
         <li>
           <span class="bird">{{row.name}}</span>
           <span class="credit">{{row.line}}</span>
-          @if (edited(row); as said) {
-            <span class="edited">{{said}}</span>
+          @if (sceneRemoved(row); as said) {
+            <span class="scene-removed">{{said}}</span>
           }
           @if (row.scan) {
             <span class="source">{{words('Scan')}}:
@@ -34,6 +35,9 @@
           @if (row.licence; as licence) {
             <span class="licence">{{licenceLine(row)[0]}}<a [href]="licence.url" target="_blank" rel="noopener noreferrer"
               >{{licenceName(licence)}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceLine(row)[1]}}</span>
+          }
+          @if (edited(row); as line) {
+            <span class="edited">{{line}}</span>
           }
           @if (row.ground) {
             <span class="ground">{{row.ground | translate}}{{row.detail}}</span>
