@@ -1,0 +1,874 @@
+{
+ "about": "The second reading of every short plain sentence of the bird side. The reader was a language model. It was given the sentence as the page shows it and the passages it rests on, in the book’s exact words, and nothing else of the work, and answered one question: does the sentence say anything the passages do not? `verdict` is “nothing more” or “doubt”; `what` is the reader’s own account; `round` counts the readings a sentence has had (a sentence that was reworded after a doubt was read again). A sentence of a page that is not in this list word for word, with the same passages, counts as not read, and test/bird-side.test.mjs fails.",
+ "readings": [
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff1",
+   "sentence": "Its bill curves to the right.",
+   "passages": [
+    {
+     "entry": "right",
+     "words": "Bill longer than the head, pointed, curved to the right or off side, curled slightly on itself in a leaf-like manner"
+    },
+    {
+     "entry": "always",
+     "words": "At this early stage the peculiar deflection of the bill, although slight, is perceptible; and it is always turned to the right or off side."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff1b",
+   "sentence": "Even at an early stage the bend can be seen, though it is slight. It is always turned to the right.",
+   "passages": [
+    {
+     "entry": "always",
+     "words": "At this early stage the peculiar deflection of the bill, although slight, is perceptible; and it is always turned to the right or off side."
+    }
+   ],
+   "also_given": {
+    "the_line_just_before_it_on_the_page": "Its bill curves to the right."
+   },
+   "verdict": "nothing more",
+   "what": "Nothing counted against it. Noted only: 'Even' is the page's own stress and not a word of the passage, but the passage's 'although slight, is perceptible' carries the same turn, so no new fact. The passage says 'this early stage' (one particular stage, which the passage itself does not name); the page says 'an early stage', which names none either and is not wider. 'the bend' for 'the peculiar deflection of the bill' leans on the line above for whose bend it is. 'always' is the book's own word. 'or off side' is left out and nothing becomes stronger by it.",
+   "round": 4
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff2",
+   "sentence": "When it runs, its legs, seen from the side, seem to spin like the spokes of a wheel.",
+   "passages": [
+    {
+     "entry": "wheel",
+     "words": "They run with marvellous celerity, their little black legs, when viewed sideways, appearing to revolve like the spokes of a wheel."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff3",
+   "sentence": "A writer in the book thought its shut bill would make a tube.",
+   "passages": [
+    {
+     "entry": "syringe",
+     "words": "the closed mandibles would form a tube through which water and insects could be drawn up, as water is sucked up by a syringe."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff3b",
+   "sentence": "Water and insects, the writer thought, could be drawn up through it.",
+   "passages": [
+    {
+     "entry": "syringe",
+     "words": "the closed mandibles would form a tube through which water and insects could be drawn up, as water is sucked up by a syringe."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff4",
+   "sentence": "In 1862 a Mr. Gray wrote that the bent bill was only a fault, and that most of these birds had straight bills.",
+   "passages": [
+    {
+     "entry": "deform",
+     "words": "Mr. G. R. Gray, in his List of New-Zealand Birds (July 1862), pronounced the curved bill a mere deformity, adding “the bill is perfectly straight in most specimens,” a statement which appears to have been purely hypothetical."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff4b",
+   "sentence": "The book says his words about straight bills seem to have been a guess.",
+   "passages": [
+    {
+     "entry": "deform",
+     "words": "Mr. G. R. Gray, in his List of New-Zealand Birds (July 1862), pronounced the curved bill a mere deformity, adding “the bill is perfectly straight in most specimens,” a statement which appears to have been purely hypothetical."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "eatb1",
+   "sentence": "It runs fast round the stones and pushes its bill in sideways at every step.",
+   "passages": [
+    {
+     "entry": "scoop",
+     "words": "A bird endowed with a straight bill, or with an upcurved or decurved one, would be less fitted for the peculiar mode of hunting by which the Anarhynchus obtains its living, as must be at once apparent to any one who has watched this bird running rapidly round the boulders that lie on the surface of the ground and inserting its scoop sidewise at every step, in order to collect the insects and their larvæ that find concealment there."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "eatb1b",
+   "sentence": "That is how it gets at the insects hiding there.",
+   "passages": [
+    {
+     "entry": "scoop",
+     "words": "A bird endowed with a straight bill, or with an upcurved or decurved one, would be less fitted for the peculiar mode of hunting by which the Anarhynchus obtains its living, as must be at once apparent to any one who has watched this bird running rapidly round the boulders that lie on the surface of the ground and inserting its scoop sidewise at every step, in order to collect the insects and their larvæ that find concealment there."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "eatb2",
+   "sentence": "The tip of its bill is strong enough to push between and under stones.",
+   "passages": [
+    {
+     "entry": "thrust",
+     "words": "The horny point of the bill of this bird, from its peculiar form, is sufficiently strong to be used for thrusting between and under stones and pebbles."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "look1",
+   "sentence": "The grown male is dark grey above and pure white below.",
+   "passages": [
+    {
+     "entry": "look",
+     "words": "Adult male. Crown, hind neck, and all the upper surface uniform dark grey, the wing-coverts edged with lighter … forehead, throat, and all the underparts pure white, the upper part of the breast crossed by a broad band of velvety black"
+    }
+   ],
+   "also_given": {
+    "the_line_just_after_it_in_the_same_block_of_the_page": "A broad band of velvety black crosses the top of his breast."
+   },
+   "verdict": "nothing more",
+   "what": "'Adult male' is the grown male. 'all the upper surface uniform dark grey' gives 'dark grey above', and 'all the underparts pure white' gives 'pure white below'. The one break in the white that the book names, 'a broad band of velvety black' on the breast, is in the next line of the page, so 'pure white below' does not stand alone. The book also has the forehead white and the wing-coverts 'edged with lighter'; the page leaves these out, which is less, not more.",
+   "round": 6
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "look1b",
+   "sentence": "A broad band of velvety black crosses the top of his breast.",
+   "passages": [
+    {
+     "entry": "look",
+     "words": "Adult male. Crown, hind neck, and all the upper surface uniform dark grey, the wing-coverts edged with lighter … forehead, throat, and all the underparts pure white, the upper part of the breast crossed by a broad band of velvety black"
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "look2",
+   "sentence": "The female looks much like the male, but her band is much narrower and a duller black.",
+   "passages": [
+    {
+     "entry": "female",
+     "words": "Female. Similar to the male, but with the pectoral band much narrower and of a duller black."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "map2w",
+   "sentence": "a young bird, probably about ten days out of the egg, was got on the bed of the Rakaia, a river that crosses these plains",
+   "passages": [
+    {
+     "entry": "young10",
+     "words": "I have had much pleasure in presenting to the Museum specimens of the adult, and also the young bird in the state in which it may be found probably some ten days from the date on which it emerges from the shell (as figured in the Transactions)."
+    },
+    {
+     "entry": "where",
+     "words": "These specimens were obtained on the shingly bed of the Rakaia, which is one of the largest of the snow rivers that intersect the Plains of Canterbury. The Anarhynchus, be it understood, is not confined to that locality; in fact it is of frequent occurrence, and may be observed during several months of the year at least, near the streams or back-waters of almost any of the rivers, which in their course disclose sandy spots and wide areas of shingle."
+    }
+   ],
+   "also_given": {
+    "where_it_stands_on_the_page": "In the legend of the map, in brackets, under the label “Breeds” and the place “the Plains of Canterbury”. “these plains” means that place. The label is not part of the sentence."
+   },
+   "verdict": "nothing more",
+   "what": "Every part of the sentence has its words in Potts’s two passages. “a young bird, probably about ten days out of the egg” rests on “the young bird in the state in which it may be found probably some ten days from the date on which it emerges from the shell”: the “probably” is kept, and “about” stands for “some”. “was got on the bed of the Rakaia” rests on “These specimens were obtained on the shingly bed of the Rakaia”: no finder is named, as in the book, and the sentence does not say that the spot lay on the plains or that the bird bred there. “a river that crosses these plains” rests on “one of the largest of the snow rivers that intersect the Plains of Canterbury”. One step rests on reading, not on a plain statement: that “These specimens” takes in the young bird named just before (“specimens of the adult, and also the young bird”). I read it so, but the two passages are given as separate pieces and I cannot see that the second follows straight on the first. The book’s words may also cover more than one young specimen; “a young bird was got” says no more than the book in either case.",
+   "round": 7
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "which",
+   "sentence": "The 1873 book names a river, the Rakaia, which crosses the Plains of Canterbury. The two islands and the bay are named in the newer edition of the book (1888).",
+   "passages": [
+    {
+     "entry": "where",
+     "words": "These specimens were obtained on the shingly bed of the Rakaia, which is one of the largest of the snow rivers that intersect the Plains of Canterbury. The Anarhynchus, be it understood, is not confined to that locality; in fact it is of frequent occurrence, and may be observed during several months of the year at least, near the streams or back-waters of almost any of the rivers, which in their course disclose sandy spots and wide areas of shingle."
+    },
+    {
+     "entry": "spread88",
+     "words": "a bird which had up to that period been deemed of rare occurrence was found to have a very general distribution along our shores, in all suitable localities, in both the North and South Islands."
+    },
+    {
+     "entry": "north88",
+     "words": "In the North Island the Wry-billed Plover is particularly plentiful during the spring and winter months on the extensive sand-banks at the mouth of the Kaipara, on the mud-flats of the Manukau basin*, in the Bay of Plenty, and on the ocean-beach between Waikanae and Wanganui, where numerous tidal streams and rivers discharge their waters."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "Nothing counted against it. 'crosses' for 'intersect' means the same. 'names a river' is true of the 1873 passage (it names the Rakaia; other rivers are spoken of without names) and does not say 'only one'. 'The two islands and the bay' point at something elsewhere on the page that I was not given; taken from the passages they can only be the North and South Islands and the Bay of Plenty, all three named in the 1888 passages, so the sentence stands. If the page's 'bay' were the Manukau or the Kaipara it would not stand: the book calls those a 'basin' and a river 'mouth'. The sentence does not say that the 1873 book leaves these names out, which the passages could not show. 'newer edition' for 'second edition' is fine.",
+   "round": 4
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "liv1",
+   "sentence": "It lives along the shores of both islands of New Zealand.",
+   "passages": [
+    {
+     "entry": "spread88",
+     "words": "a bird which had up to that period been deemed of rare occurrence was found to have a very general distribution along our shores, in all suitable localities, in both the North and South Islands."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "liv2",
+   "sentence": "You mostly meet it in small flocks.",
+   "passages": [
+    {
+     "entry": "food88",
+     "words": "It is generally met with in small flocks on the smooth ocean-beach, or on the broad sand-banks and shingle-beds at the mouths of our tidal rivers, where it feeds upon minute crustaceans, fluviatile insects, and other marine life, for the capture of which its peculiar bill is specially adapted."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "Every part stands in the passage. “You mostly meet it” is a plain form of “It is generally met with” (“mostly” for “generally” means the same), and “in small flocks” is the book's own words. The places are left out here but come in liv2b directly underneath, so the block as a whole says what the book says. Only note: the book speaks of the small flocks at those places, so this sentence should not be shown without liv2b under it.",
+   "round": 3
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "liv2b",
+   "sentence": "That is on the smooth ocean beach, or on the broad sandbanks and pebbly beds at the mouths of tidal rivers.",
+   "passages": [
+    {
+     "entry": "food88",
+     "words": "It is generally met with in small flocks on the smooth ocean-beach, or on the broad sand-banks and shingle-beds at the mouths of our tidal rivers, where it feeds upon minute crustaceans, fluviatile insects, and other marine life, for the capture of which its peculiar bill is specially adapted."
+    }
+   ],
+   "also_given": {
+    "the_line_just_before_it_on_the_page": "You mostly meet it in small flocks."
+   },
+   "verdict": "nothing more",
+   "what": "Nothing counted against it. Noted: (1) the book's 'generally' covers the small flocks and the places together; on the page the hedge 'mostly' sits in the line above and reaches the places only through 'That' pointing back at it. Read so (the plain reading) it is the same as the book. (2) 'our' is left out of 'our tidal rivers' (the writer's own country's); bare 'tidal rivers' names a kind of place and claims nothing about rivers elsewhere, so it is not wider as long as the page around it says which country. (3) 'pebbly beds' for 'shingle-beds' means the same. What it feeds on there is left out; nothing becomes stronger by that.",
+   "round": 4
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "liv3",
+   "sentence": "It usually lays its eggs among the pebbles of a river bed, never far from water.",
+   "passages": [
+    {
+     "entry": "nest",
+     "words": "its nesting-place would be discovered with very little difficulty, were it not for the wonderful instinct it exhibits in selecting the ground for depositing its eggs. They are simply laid, without any preparation, amongst the pebbles of some river-bed usually, and never far from water"
+    }
+   ],
+   "also_given": {
+    "the_heading_of_the_account_this_passage_stands_in": "ANARHYNCHUS FRONTALIS. (WRY-BILLED PLOVER.)"
+   },
+   "verdict": "nothing more",
+   "what": "The passage says the eggs are 'simply laid, without any preparation, amongst the pebbles of some river-bed usually, and never far from water'. The page keeps 'usually' and 'never far from water' and adds no number, cause, place or time. The heading of the account shows that 'it' is this bird. The page does not say whose words these are, so it does not take Potts for the book's author. Leaving out 'without any preparation' is less, not more.",
+   "round": 6
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "liv4",
+   "sentence": "A writer in the book supposes it lives nowhere but in New Zealand.",
+   "passages": [
+    {
+     "entry": "beds",
+     "words": "Where we have seen this bird, it has never been far from water; and if, as I presume, the species is peculiar to this country, I can point to our larger river-beds as affording it admirable feeding-grounds."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nam1",
+   "sentence": "The old book calls it the Wry-billed Plover.",
+   "passages": [
+    {
+     "entry": "north88",
+     "words": "In the North Island the Wry-billed Plover is particularly plentiful during the spring and winter months on the extensive sand-banks at the mouth of the Kaipara, on the mud-flats of the Manukau basin*, in the Bay of Plenty, and on the ocean-beach between Waikanae and Wanganui, where numerous tidal streams and rivers discharge their waters."
+    },
+    {
+     "entry": "H:s2",
+     "words": "ANARHYNCHUS FRONTALIS. (WRY-BILLED PLOVER.)"
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nam2",
+   "sentence": "It gets its name from the odd build of its bill, which curves to the right.",
+   "passages": [
+    {
+     "entry": "named",
+     "words": "The structural peculiarity from which this Plover derives its name is thus minutely described by"
+    },
+    {
+     "entry": "namedby",
+     "words": "Potts from a fresh specimen:—Bill longer than the head, pointed, curved to the right or off side"
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nam3",
+   "sentence": "The book gives its native name as Ngutupare.",
+   "passages": [
+    {
+     "entry": "native",
+     "words": "Native name.—Ngutupare."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nam4",
+   "sentence": "Quoy and Gaimard first made it known to science. They got it on the French expedition of 1826–29.",
+   "passages": [
+    {
+     "entry": "first",
+     "words": "The species was first made known to science by MM. Quoy and Gaimard, who obtained it during the French Expedition in the years 1826–29"
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "form",
+   "sentence": "The book writes of the American Peregrine, which it also calls the Duck Hawk.",
+   "passages": [
+    {
+     "entry": "H:s",
+     "words": "F. (R.) peregri'nus an'atum. (Lat. peregrinus, wandering; anatum, genitive plural of anas, a duck. Fig. 460.) American Peregrine Falcon. Duck Hawk. Great-footed Hawk."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "ff1",
+   "sentence": "It makes a habit of striking prey as big as itself, or bigger.",
+   "passages": [
+    {
+     "entry": "prowess",
+     "words": "The Peregrine is a bird of noted prowess, habitually striking a quarry as large as itself or larger, as Grouse, Ducks, Herons, hares, etc."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "ff2",
+   "sentence": "Its Latin name, peregrinus, means “wandering”.",
+   "passages": [
+    {
+     "entry": "H:s",
+     "words": "F. (R.) peregri'nus an'atum. (Lat. peregrinus, wandering; anatum, genitive plural of anas, a duck. Fig. 460.) American Peregrine Falcon. Duck Hawk. Great-footed Hawk."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "ff3",
+   "sentence": "Its upper bill is strongly toothed, and its lower bill deeply notched (a notch is a small cut).",
+   "passages": [
+    {
+     "entry": "tooth",
+     "words": "Tomium of upper mandible strongly toothed, of under mandible deeply notched."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "ff4",
+   "sentence": "Its toes are very long. They give its claws a great grip.",
+   "passages": [
+    {
+     "entry": "toes",
+     "words": "toes very long, giving great grasp to the talons"
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "ff4b",
+   "sentence": "One of its names in the book is the Great-footed Hawk.",
+   "passages": [
+    {
+     "entry": "H:s",
+     "words": "F. (R.) peregri'nus an'atum. (Lat. peregrinus, wandering; anatum, genitive plural of anas, a duck. Fig. 460.) American Peregrine Falcon. Duck Hawk. Great-footed Hawk."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "eatb1",
+   "sentence": "These are the book’s examples of prey as big as the falcon, or bigger.",
+   "passages": [
+    {
+     "entry": "prowess",
+     "words": "The Peregrine is a bird of noted prowess, habitually striking a quarry as large as itself or larger, as Grouse, Ducks, Herons, hares, etc."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "look1",
+   "sentence": "Among the birds of North America, the book says, it is known at a glance.",
+   "passages": [
+    {
+     "entry": "known",
+     "words": "A medium-sized Falcon, about as large as the foregoing, but known at a glance from any bird of N. Am. by slaty-plumbeous or dark bluish-ash of upper parts, black “moustache,” and other marks, taken with its particular size and shape."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "look1b",
+   "sentence": "The signs: dark bluish-grey above, a black “moustache” and other marks, taken with its size and shape.",
+   "passages": [
+    {
+     "entry": "known",
+     "words": "A medium-sized Falcon, about as large as the foregoing, but known at a glance from any bird of N. Am. by slaty-plumbeous or dark bluish-ash of upper parts, black “moustache,” and other marks, taken with its particular size and shape."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "look2",
+   "sentence": "Its size varies a great deal. Males are smaller, on average.",
+   "passages": [
+    {
+     "entry": "len",
+     "words": "Size very variable; length of a good-sized ♀ 19.00"
+    },
+    {
+     "entry": "smaller",
+     "words": "♂ averaging smaller"
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "liv1",
+   "sentence": "In one kind or another, it lives all over the world.",
+   "passages": [
+    {
+     "entry": "cosmo",
+     "words": "This Falcon is the central figure in the whole genus, and in one or another of its geographical guises is cosmopolitan; it is universally but irregularly distributed in N. Am., scarcely to be considered common anywhere; breeds S. to S. Carolina on the Atlantic side, still farther S. in the West, usually in mountainous regions"
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "'in one or another of its geographical guises is cosmopolitan' is the page's sentence in plainer words: 'cosmopolitan', said of an animal, means found all over the world, and 'in one kind or another' stands for 'in one or another of its geographical guises'. The passage stands in the account of the form anatum, but these words are about 'This Falcon' in all its guises, so the page's wider 'it' is the book's own and not a part taken for the whole. 'kind' is a looser word than 'geographical guise' (the same bird as it is in another part of the world), but it claims nothing the book does not.",
+   "round": 6
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "liv2",
+   "sentence": "In North America it is found everywhere, but unevenly, and is hardly common anywhere.",
+   "passages": [
+    {
+     "entry": "cosmo",
+     "words": "This Falcon is the central figure in the whole genus, and in one or another of its geographical guises is cosmopolitan; it is universally but irregularly distributed in N. Am., scarcely to be considered common anywhere; breeds S. to S. Carolina on the Atlantic side, still farther S. in the West, usually in mountainous regions"
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "liv3",
+   "sentence": "In North America it breeds south to South Carolina on the Atlantic side, and still farther south in the West.",
+   "passages": [
+    {
+     "entry": "cosmo",
+     "words": "This Falcon is the central figure in the whole genus, and in one or another of its geographical guises is cosmopolitan; it is universally but irregularly distributed in N. Am., scarcely to be considered common anywhere; breeds S. to S. Carolina on the Atlantic side, still farther S. in the West, usually in mountainous regions"
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "liv3c",
+   "sentence": "It breeds there, usually in mountain country.",
+   "passages": [
+    {
+     "entry": "cosmo",
+     "words": "This Falcon is the central figure in the whole genus, and in one or another of its geographical guises is cosmopolitan; it is universally but irregularly distributed in N. Am., scarcely to be considered common anywhere; breeds S. to S. Carolina on the Atlantic side, still farther S. in the West, usually in mountainous regions"
+    }
+   ],
+   "also_given": {
+    "the_line_just_before_it_on_the_page": "In North America it breeds south to South Carolina on the Atlantic side, and still farther south in the West."
+   },
+   "verdict": "nothing more",
+   "what": "Every claim stands in the passage. \"It breeds\" = \"breeds\"; \"usually\" = \"usually\" (same strength); \"mountain country\" = \"mountainous regions\" (plainer, same meaning). \"there\" takes its place from the line above (North America; south to South Carolina on the Atlantic side, farther south in the West), which repeats the passage's own places. Noted but not counted: the passage leaves open whether \"usually in mountainous regions\" belongs to the breeding as a whole or only to \"still farther S. in the West\"; the page's \"there\" leaves the same thing open over the same places (North America, or the West just named), so it is not wider. The passage is about the form anatum, the North American form, and the page speaks only of North America here, so the subject fits. Small points of wording: \"breeds\" as a verb is a borderline word for the youngest readers; \"mountain country\" might be taken by a child as a nation rather than as land with mountains.",
+   "round": 5
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "liv3b",
+   "sentence": "It nests on cliffs, or in hollows in high trees.",
+   "passages": [
+    {
+     "entry": "nest",
+     "words": "nests on cliffs, niches of “cut banks,” or in hollows in high trees"
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "nam1",
+   "sentence": "Its name in the book is Latin: peregrinus means “wandering”, and anatum means “of ducks”.",
+   "passages": [
+    {
+     "entry": "H:s",
+     "words": "F. (R.) peregri'nus an'atum. (Lat. peregrinus, wandering; anatum, genitive plural of anas, a duck. Fig. 460.) American Peregrine Falcon. Duck Hawk. Great-footed Hawk."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "form",
+   "sentence": "One old book calls it the Californian Woodpecker. Some of what follows is about one kind of it only. The small “i” beside each fact says which.",
+   "passages": [
+    {
+     "entry": "H:c",
+     "words": "THE CALIFORNIAN WOODPECKER."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "First sentence: the book of 1853–55 has the heading 'THE CALIFORNIAN WOODPECKER.', so one old book does use that name. The passage is the heading alone and holds no Latin name; that it stands over this bird's account, and over the whole bird and not one kind of it, I take from the item (no form is given under 'whose'), not from the words. Second and third sentences ('Some of what follows is about one kind of it only' and 'The small i beside each fact says which') speak about the page itself; they cannot be checked against a passage and I did not count them.",
+   "round": 6
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "ff1",
+   "sentence": "In autumn it digs small holes in the bark of pines and oaks, and fits one acorn into each.",
+   "passages": [
+    {
+     "entry": "c_holes",
+     "words": "In the fall season this species is busily engaged in digging small holes in the bark of the pines and oaks, to receive acorns, one of which is placed in each hole, and is so tightly fitted or driven in, that it is with difficulty extracted."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "ff1b",
+   "sentence": "Each acorn sits so tight that it is hard to get out.",
+   "passages": [
+    {
+     "entry": "c_holes",
+     "words": "In the fall season this species is busily engaged in digging small holes in the bark of the pines and oaks, to receive acorns, one of which is placed in each hole, and is so tightly fitted or driven in, that it is with difficulty extracted."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "ff2",
+   "sentence": "The bark of a big pine then looks as if it were stuck full of brass nails.",
+   "passages": [
+    {
+     "entry": "c_nails",
+     "words": "Thus the bark of a large pine, forty or fifty feet high, will present the appearance of being closely studded with brass nails, the heads only being visible."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "ff3",
+   "sentence": "Jays, mice and squirrels take acorns from its winter store.",
+   "passages": [
+    {
+     "entry": "c_stored",
+     "words": "These acorns are thus stored in large quantities, and serve not only the woodpecker during the winter season, but are trespassed on by the jays, mice and squirrels."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "ff4",
+   "sentence": "Its name means “ant-eater”. But it eats fewer ants than most other woodpeckers.",
+   "passages": [
+    {
+     "entry": "H:ks",
+     "words": "M. formici'vorus. (Lat. formica, an ant; voro, I devour. Fig. 409.) Ant-eating Woodpecker. Arizona Acorn Woodpecker."
+    },
+    {
+     "entry": "b_name",
+     "words": "The specific name of this bird, formicivorus, is not well chosen, for it eats fewer ants than most other species of woodpeckers."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "ff5",
+   "sentence": "It seems to peck wood only to make places for storing food, not to find insects.",
+   "passages": [
+    {
+     "entry": "b_larvae",
+     "words": "No wood-boring larvæ were found. This seems to indicate that this bird uses its wood-pecking powers, not to find insects, but only to make places for storing food."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "eatb1",
+   "sentence": "Acorns are its main food: more than half of all it eats in a year.",
+   "passages": [
+    {
+     "entry": "b_acorns",
+     "words": "The principal item of the food of the California woodpecker is acorns. This amounts to 53.30 per cent of the food of the year"
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "eatb2",
+   "sentence": "For its laboratory study of what this bird eats, the book had 84 stomachs.",
+   "passages": [
+    {
+     "entry": "b_84",
+     "words": "For the laboratory investigation of the food of the California woodpecker 84 stomachs were available."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "lookof",
+   "sentence": "The next two are about what the book calls the “Arizona Acorn Woodpecker”.",
+   "passages": [
+    {
+     "entry": "H:ks",
+     "words": "M. formici'vorus. (Lat. formica, an ant; voro, I devour. Fig. 409.) Ant-eating Woodpecker. Arizona Acorn Woodpecker."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "'The next two are about' speaks about the page itself and cannot be checked against a passage; not counted. The rest stands: the book (Coues 1903, p. 595) gives the name 'Arizona Acorn Woodpecker' on that entry, and 'what the book calls' claims no more than that (it does not call it a kind). The book's other name on the same entry, 'Ant-eating Woodpecker', is left out; nothing becomes stronger by it. The sentence does not say which book 'the book' is; that hangs on the page around it.",
+   "round": 4
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "look1",
+   "sentence": "Its bill is black. Its eyes are white, often rosy, creamy, yellowish, milky, bluish or brown.",
+   "passages": [
+    {
+     "entry": "k_eyes",
+     "words": "Bill black; eyes white, often rosy, creamy, yellowish, milky, bluish, or brown."
+    }
+   ],
+   "also_given": {
+    "the_line_just_before_the_two_blocks_on_the_page": "The next two are about what the book calls the “Arizona Acorn Woodpecker”."
+   },
+   "verdict": "nothing more",
+   "what": "The passage reads 'Bill black; eyes white, often rosy, creamy, yellowish, milky, bluish, or brown.' The page gives the same words in the same order and keeps 'often'. The line before the block says these facts are about the 'Arizona Acorn Woodpecker', which is the form the passage is said of, so the subject is not made wider.",
+   "round": 6
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "look2",
+   "sentence": "Its forehead is white. The white runs down in front of the eyes and round the throat, where it turns yellowish.",
+   "passages": [
+    {
+     "entry": "k_crown",
+     "words": "forehead squarely white, continuous with a stripe down in front of eyes and thence broadly encircling throat, there becoming yellowish"
+    }
+   ],
+   "also_given": {
+    "the_line_just_before_the_two_blocks_on_the_page": "The next two are about what the book calls the “Arizona Acorn Woodpecker”.",
+    "the_block_just_before_it": "Its bill is black. Its eyes are white, often rosy, creamy, yellowish, milky, bluish or brown."
+   },
+   "verdict": "nothing more",
+   "what": "'forehead squarely white' gives 'Its forehead is white'. 'continuous with a stripe down in front of eyes and thence broadly encircling throat, there becoming yellowish' gives the white running down in front of the eyes and round the throat and turning yellowish there. The book does not name the colour of the stripe in so many words, but 'continuous with' the white forehead and 'there becoming yellowish' make it white. The page drops 'squarely' and 'broadly', which is less, not more. The line before the two blocks keeps the subject to the 'Arizona Acorn Woodpecker'.",
+   "round": 6
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "liv1",
+   "sentence": "It stays all year in the south-west of the United States, and south into Mexico.",
+   "passages": [
+    {
+     "entry": "k_range",
+     "words": "Southwestern U. S., from W. Texas through New Mexico and Arizona, to contiguous parts of California E. of the Sierras Nevadas, and S. into Mexico, common resident."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "liv2",
+   "sentence": "On the Pacific coast it is very common in California.",
+   "passages": [
+    {
+     "entry": "k_frange",
+     "words": "Pacific Coast region, abundant in California and N. to 44° in Oregon, mostly confined to areas W. of Sierras Nevadas and Cascade Range, but occasionally E. of latter in Oregon; N. Lower Cal."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "nam1",
+   "sentence": "Its second name, formicivorus, is Latin: formica, an ant, and voro, I devour (I eat up).",
+   "passages": [
+    {
+     "entry": "H:ks",
+     "words": "M. formici'vorus. (Lat. formica, an ant; voro, I devour. Fig. 409.) Ant-eating Woodpecker. Arizona Acorn Woodpecker."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "nam2",
+   "sentence": "Its first name, Melanerpes, comes from Greek words for “black” and “a creeper”.",
+   "passages": [
+    {
+     "entry": "H:kg",
+     "words": "MELANER'PES. (Gr. μέλας, melas, black; ἕρπης, herpes, a creeper.) Tricolor Woodpeckers."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "name1",
+   "sentence": "The Californian Woodpecker",
+   "passages": [
+    {
+     "entry": "H:c",
+     "words": "THE CALIFORNIAN WOODPECKER."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 1
+  },
+  {
+   "bird": "Melanerpes formicivorus",
+   "fact": "name6",
+   "sentence": "Balanosphyra formicivora bairdi",
+   "passages": [
+    {
+     "entry": "H:rb",
+     "words": "BALANOSPHYRA FORMICIVORA BAIRDI (Ridgway). CALIFORNIA WOODPECKER."
+    }
+   ],
+   "verdict": "nothing more",
+   "what": "",
+   "round": 2
+  }
+ ]
+}

@@ -87,6 +87,40 @@ $line: #c7c1b3;
     }
 }
 
+// The power in words: the last row, as wide as the four tiles together and on their paper. It is set
+// as the card sets its power: the opening words in the face of the card's name, the text in the
+// card's condensed face, at a size made for reading.
+.power {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 14px 18px 16px;
+    background-color: $paper;
+    font-family: "Open Sans", sans-serif;
+    font-variation-settings: "wdth" 75;
+    font-stretch: 75%;
+    font-size: 18px;
+    line-height: 1.32;
+    color: #2e2924;
+
+    // Predator, flocking, bonus card: one under the other before the text, as on the card.
+    .power-icons {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        flex: none;
+    }
+
+    .kind {
+        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-size: 1.05em;
+        font-weight: normal;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+    }
+}
+
 // A beak that faces neither way: both symbols, faint.
 .neither {
     opacity: 0.25;
@@ -118,5 +152,10 @@ $line: #c7c1b3;
             --symbol: min(17px, 4.2cqw);
             font-size: min(15px, 3.7cqw);
         }
+    }
+
+    .power {
+        padding: 10px 12px 12px;
+        font-size: 17px;
     }
 }

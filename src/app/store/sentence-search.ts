@@ -1,5 +1,6 @@
 import { removeDiacritics } from './cards-search'
 import { SearchQuery } from './app.interfaces'
+import { fanArtFilter } from './fan-art-filter'
 
 /**
  * Reads a search as a sentence: `cheap wetland birds that tuck cards` is the wetland habitat, a food cost
@@ -368,6 +369,8 @@ interface Token {
 interface Vocabulary {
     terms: Map<string, { label: string, filter: Filter, show?: LabelPart[] }>
     longest: number
+    // Whether the Fan Art Pack filter's phrases are among the terms: see `build` in `sentenceReader`.
+    fanArt: boolean
 }
 
 const COMPARE_BEFORE_TABLE = table(Object.entries(COMPARE_BEFORE).flatMap(([op, say]) =>
@@ -716,7 +719,11 @@ export const sentenceReader = (
 
     const build = (): Vocabulary => {
         const terms: Vocabulary['terms'] = new Map()
-        TERMS.forEach(({ say, label, filter, titles, show }) => {
+        // While the Fan Art Pack filter is hidden (fan-art-filter.ts) its phrases are no phrases, in
+        // English or as a translator wrote the label: `fan art` is two words for the text search,
+        // like any other words the reader does not know.
+        const fanArt = fanArtFilter()
+        TERMS.filter(({ filter }) => fanArt || !filter.fanArt).forEach(({ say, label, filter, titles, show }) => {
             const term = { label, filter, show }
             list(say).forEach(phrase => terms.set(phrase, term))
             // The site's own translated labels, read as the phrase they label. English stays alongside:
@@ -726,12 +733,14 @@ export const sentenceReader = (
                 if (phrase && !terms.has(phrase)) terms.set(phrase, term)
             })
         })
-        return { terms, longest: Math.max(...Array.from(terms.keys()).map(phrase => phrase.split(' ').length)) }
+        return { terms, longest: Math.max(...Array.from(terms.keys()).map(phrase => phrase.split(' ').length)), fanArt }
     }
 
     return {
         read: (text: string, asText: string[] = []): Reading => {
-            vocabulary = vocabulary || build()
+            // Built once. The second half is for the specs, which try the reader with the filter both ways.
+            if (!vocabulary || vocabulary.fanArt !== fanArtFilter())
+                vocabulary = build()
             index = index || nameIndex(names(), whole())
             const { runs, longest } = index
             // Split at the commas first, to remember where they were: a comma joins a list.
