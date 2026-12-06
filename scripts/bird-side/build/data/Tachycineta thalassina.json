@@ -1,0 +1,918 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Tachycineta thalassina",
+ "common": "Violet-Green Swallow",
+ "card": {
+  "id": 239,
+  "common": "Violet-Green Swallow",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 36,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Like other swallows, these birds forage in large groups in open areas.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "g",
+   "volume": "coues1903-1",
+   "leaf": 409,
+   "page": "353",
+   "lines": [
+    [
+     409,
+     7
+    ],
+    [
+     409,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "353",
+     "text_layer": "TACHYCINE'TA. (Gr. TaxvKivqros, tachiikmetos, moving rapidly.) Iris Swallows. Violet-velvet Swallows.",
+     "text": "TACHYCINE'TA. (Gr. ταχυκίνητος, tachukinetos, moving rapidly.) Iris Swallows. Violet-velvet Swallows.",
+     "differences": [
+      {
+       "text_layer": "TaxvKivqros",
+       "scan": "ταχυκίνητος"
+      },
+      {
+       "text_layer": "tachiikmetos",
+       "scan": "tachukinetos"
+      }
+     ]
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Tachycineta",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up",
+   "of": "of the genus",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 409,
+   "page": "353",
+   "lines": [
+    [
+     409,
+     38
+    ],
+    [
+     409,
+     38
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "353",
+     "text_layer": "T. thaias'sina. (Gr. BoKacra-Lvo^, thalassinos, sea-green.) Violet-green Swallow.",
+     "text": "T. thalas'sina. (Gr. θαλάσσινος, thalassinos, sea-green.) Violet-green Swallow.",
+     "differences": [
+      {
+       "text_layer": "thaias'sina",
+       "scan": "thalas'sina"
+      },
+      {
+       "text_layer": "BoKacra-Lvo^",
+       "scan": "θαλάσσινος"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "T. thalassina, “Violet-green Swallow”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "fam",
+   "volume": "coues1903-1",
+   "leaf": 406,
+   "page": "350",
+   "lines": [
+    [
+     406,
+     25
+    ],
+    [
+     406,
+     25
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 406,
+     "page": "350",
+     "text_layer": "Family HIRUNDINID JE: Swallows.",
+     "text": "Family HIRUNDINIDÆ: Swallows.",
+     "differences": [
+      {
+       "text_layer": "HIRUNDINID JE:",
+       "scan": "HIRUNDINIDÆ:"
+      }
+     ]
+    }
+   ],
+   "level": "family",
+   "speaks_of": "the family Hirundinidæ, “Swallows”, to which the book puts this bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n403/mode/1up",
+   "of": "of the family",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "open",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 410,
+   "page": "354",
+   "lines": [
+    [
+     410,
+     3
+    ],
+    [
+     410,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 410,
+     "page": "354",
+     "text_layer": "A lovely species.",
+     "text": "A lovely species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n407/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n407/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 409,
+   "page": "353",
+   "lines": [
+    [
+     409,
+     10
+    ],
+    [
+     409,
+     10
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "353",
+     "text_layer": "Eggs S-G, colorless.",
+     "text": "Eggs 3–6, colorless.",
+     "differences": [
+      {
+       "text_layer": "S-G",
+       "scan": "3–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 409,
+   "page": "353",
+   "lines": [
+    [
+     409,
+     38
+    ],
+    [
+     409,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "353",
+     "text_layer": "Adult ^: Entire under parts, including sides of head to just above eyes, and an enlarged fluffy tuft on flanks tending to join its fellow over rump, pure silky white. Upper parts rich velvetygreen, mixed with a little vicdet-purple; crown of head similar, but rather greenish-brown, with purplish tinge.",
+     "text": "Adult ♂: Entire under parts, including sides of head to just above eyes, and an enlarged fluffy tuft on flanks tending to join its fellow over rump, pure silky white. Upper parts rich velvety-green, mixed with a little violet-purple; crown of head similar, but rather greenish-brown, with purplish tinge.",
+     "differences": [
+      {
+       "text_layer": "Adult ^:",
+       "scan": "Adult ♂:"
+      },
+      {
+       "text_layer": "velvetygreen",
+       "scan": "velvety-green"
+      },
+      {
+       "text_layer": "vicdet-purple",
+       "scan": "violet-purple"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 409,
+   "page": "353",
+   "lines": [
+    [
+     409,
+     45
+    ],
+    [
+     409,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "353",
+     "text_layer": "Length 4.50-5.50",
+     "text": "Length 4.50–5.50",
+     "differences": [
+      {
+       "text_layer": "4.50-5.50",
+       "scan": "4.50–5.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "4.50–5.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "11.4–14.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 409,
+   "page": "353",
+   "lines": [
+    [
+     409,
+     45
+    ],
+    [
+     409,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "353",
+     "text_layer": "extent 11.50-12.50",
+     "text": "extent 11.50–12.50",
+     "differences": [
+      {
+       "text_layer": "11.50-12.50",
+       "scan": "11.50–12.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "11.50–12.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "29.2–31.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 409,
+   "page": "353",
+   "lines": [
+    [
+     409,
+     53
+    ],
+    [
+     410,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "353",
+     "text_layer": "Mid.llc and Western Provinces, U. S., and a<ljoining portions of British America; E. to the",
+     "text": "Middle and Western Provinces, U. S., and adjoining portions of British America; E. to the",
+     "differences": [
+      {
+       "text_layer": "Mid.llc",
+       "scan": "Middle"
+      },
+      {
+       "text_layer": "a<ljoining",
+       "scan": "adjoining"
+      }
+     ]
+    },
+    {
+     "leaf": 410,
+     "page": "354",
+     "text_layer": "Upper Missouri, N. to the Yukou, S. iu winter to Costa Rica. Breeds throughout its rauge, and winters extraliuiital.",
+     "text": "Upper Missouri, N. to the Yukon, S. in winter to Costa Rica. Breeds throughout its range, and winters extralimital.",
+     "differences": [
+      {
+       "text_layer": "Yukou",
+       "scan": "Yukon"
+      },
+      {
+       "text_layer": "S. iu winter",
+       "scan": "S. in winter"
+      },
+      {
+       "text_layer": "rauge",
+       "scan": "range"
+      },
+      {
+       "text_layer": "extraliuiital",
+       "scan": "extralimital"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n407/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "feet",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 406,
+   "page": "350",
+   "lines": [
+    [
+     406,
+     40
+    ],
+    [
+     406,
+     42
+    ]
+   ],
+   "heading": "fam",
+   "parts": [
+    {
+     "leaf": 406,
+     "page": "350",
+     "text_layer": "Feet short, small, and weak, illadapted to secure foot-hold, and very badly formed for walking. Swallows scarcely use their feet for locomotion, relying mainly upon their prowess of pinion.",
+     "text": "Feet short, small, and weak, ill-adapted to secure foot-hold, and very badly formed for walking. Swallows scarcely use their feet for locomotion, relying mainly upon their prowess of pinion.",
+     "differences": [
+      {
+       "text_layer": "illadapted",
+       "scan": "ill-adapted"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n403/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n403/mode/1up"
+   ],
+   "of": "of the family",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "flight",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 407,
+   "page": "351",
+   "lines": [
+    [
+     407,
+     13
+    ],
+    [
+     407,
+     15
+    ]
+   ],
+   "heading": "fam",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "351",
+     "text_layer": "Swallows are insectivorous, and therefore migratory in cold and temperate latitudes; unsurpassed in powers of flight, they are enabled to pass with ease and swiftness from one country to another, as the state of the weather may require.",
+     "text": "Swallows are insectivorous, and therefore migratory in cold and temperate latitudes; unsurpassed in powers of flight, they are enabled to pass with ease and swiftness from one country to another, as the state of the weather may require.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n404/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n404/mode/1up"
+   ],
+   "of": "of the family",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "adage",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 407,
+   "page": "351",
+   "lines": [
+    [
+     407,
+     15
+    ],
+    [
+     407,
+     17
+    ]
+   ],
+   "heading": "fam",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "351",
+     "text_layer": "With us a few warm days in February and March often allure them northward, only to be driven back again by the cold, giving rise to the well-known adage: \" One Swallow does not make a summer.\"",
+     "text": "With us a few warm days in February and March often allure them northward, only to be driven back again by the cold, giving rise to the well-known adage: “One Swallow does not make a summer.”",
+     "differences": [
+      {
+       "text_layer": "\" One Swallow does not make a summer.\"",
+       "scan": "“One Swallow does not make a summer.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n404/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n404/mode/1up"
+   ],
+   "of": "of the family",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "holes",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 407,
+   "page": "351",
+   "lines": [
+    [
+     407,
+     26
+    ],
+    [
+     407,
+     31
+    ]
+   ],
+   "heading": "fam",
+   "parts": [
+    {
+     "leaf": 407,
+     "page": "351",
+     "text_layer": "The nesting of our Swallows now presents the following categories of method: —",
+     "text": "The nesting of our Swallows now presents the following categories of method: —",
+     "differences": []
+    },
+    {
+     "leaf": 407,
+     "page": "351",
+     "text_layer": "2. Holes in trees or rocks not made by the birds, fairly furnished with soft material: Progne suhis, Tachycineta bicolor, T. thalassina.",
+     "text": "2. Holes in trees or rocks not made by the birds, fairly furnished with soft material: Progne subis, Tachycineta bicolor, T. thalassina.",
+     "differences": [
+      {
+       "text_layer": "Progne suhis",
+       "scan": "Progne subis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n404/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n404/mode/1up"
+   ],
+   "of": "of three swallows by name, this one among them",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "opaque",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 409,
+   "page": "353",
+   "lines": [
+    [
+     409,
+     43
+    ],
+    [
+     409,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "353",
+     "text_layer": "These rich colors opaque, without gloss or sheen; wiiiiTS and tail blackisli, with violet and i)ur])lish gloss.",
+     "text": "These rich colors opaque, without gloss or sheen; wings and tail blackish, with violet and purplish gloss.",
+     "differences": [
+      {
+       "text_layer": "wiiiiTS",
+       "scan": "wings"
+      },
+      {
+       "text_layer": "blackisli",
+       "scan": "blackish"
+      },
+      {
+       "text_layer": "i)ur])lish",
+       "scan": "purplish"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 409,
+   "page": "353",
+   "lines": [
+    [
+     409,
+     46
+    ],
+    [
+     409,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "353",
+     "text_layer": "The 9 , and immature birds in general, differ simply in less purity and intensity of colors of ujjper parts.",
+     "text": "The ♀, and immature birds in general, differ simply in less purity and intensity of colors of upper parts.",
+     "differences": [
+      {
+       "text_layer": "The 9 , and",
+       "scan": "The ♀, and"
+      },
+      {
+       "text_layer": "ujjper",
+       "scan": "upper"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 409,
+   "page": "353",
+   "lines": [
+    [
+     409,
+     50
+    ],
+    [
+     409,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 409,
+     "page": "353",
+     "text_layer": "Very young birds are like 1'. hicolor, though smaller, being dark mouse-gray above and white btdovv. But traces at least of the special tints speedily ap- ])ear.",
+     "text": "Very young birds are like T. bicolor, though smaller, being dark mouse-gray above and white below. But traces at least of the special tints speedily appear.",
+     "differences": [
+      {
+       "text_layer": "1'. hicolor",
+       "scan": "T. bicolor"
+      },
+      {
+       "text_layer": "btdovv",
+       "scan": "below"
+      },
+      {
+       "text_layer": "ap- ])ear",
+       "scan": "appear"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n406/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "opening": "open",
+  "compare": [
+   {
+    "what": "Wingspan",
+    "card": "wingspan",
+    "items": [
+     "ext"
+    ]
+   },
+   {
+    "what": "Eggs",
+    "card": "eggs",
+    "items": [
+     "eggs"
+    ]
+   },
+   {
+    "what": "Continents",
+    "card": "continents",
+    "items": [
+     "range"
+    ]
+   }
+  ],
+  "built": {
+   "items": [
+    "look"
+   ],
+   "numbers": {
+    "items": [
+     "len",
+     "ext"
+    ]
+   }
+  },
+  "lives": {
+   "items": [
+    "range"
+   ]
+  },
+  "name": {
+   "heads": [
+    "g",
+    "s"
+   ]
+  },
+  "new_layout": {
+   "all": {
+    "items": [
+     "open",
+     "eggs",
+     "look",
+     "len",
+     "ext",
+     "range",
+     "feet",
+     "flight",
+     "adage",
+     "holes",
+     "opaque",
+     "female",
+     "young"
+    ]
+   }
+  }
+ },
+ "left_out": [
+  {
+   "part": "What it eats",
+   "why": "the account says nothing of food"
+  },
+  {
+   "part": "plate",
+   "why": "the book has no figure of this bird on these pages"
+  },
+  {
+   "part": "map",
+   "why": "no map: the book gives the range as a region and its limits, in the words shown here; the lands it names stand at the edge of that region (limits, outlying or single records), and a map tinting only those would show the edge and not the range. A region is not drawn: only lands a book names are tinted",
+   "item": "range",
+   "words": "Middle and Western Provinces, U. S., and adjoining portions of British America"
+  }
+ ],
+ "dropped": [],
+ "uses": [
+  "open",
+  "ext",
+  "eggs",
+  "range",
+  "look",
+  "len",
+  "feet",
+  "flight",
+  "adage",
+  "holes",
+  "opaque",
+  "female",
+  "young"
+ ]
+}

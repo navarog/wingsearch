@@ -1,0 +1,1110 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Gallus gallus",
+ "common": "Red Junglefowl",
+ "card": {
+  "id": 417,
+  "common": "Red Junglefowl",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 75,
+  "egg_limit": 6.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "Chickens were domesticated from this species of junglefowl about 8,000 years ago.",
+  "power": "Count the [egg] on all of your birds. If the total is fewer than 6 [egg], lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "mcgregor1909",
+   "leaf": 36,
+   "page": "14",
+   "lines": [
+    [
+     36,
+     1
+    ],
+    [
+     36,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "14",
+     "text_layer": "3. GALLUS GALLUS (Linnjeus). RED JUNGLE FOWL,",
+     "text": "3. GALLUS GALLUS (Linnæus). RED JUNGLE FOWL.",
+     "differences": [
+      {
+       "text_layer": "Linnjeus",
+       "scan": "Linnæus"
+      },
+      {
+       "text_layer": "FOWL,",
+       "scan": "FOWL."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Gallus gallus (Linnæus), “Red Jungle Fowl”: the card's bird, as found in the Philippines",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "p",
+   "volume": "mcgregor1909",
+   "leaf": 25,
+   "page": "3",
+   "lines": [
+    [
+     25,
+     0
+    ],
+    [
+     25,
+     0
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "3",
+     "text_layer": "PREFACE.",
+     "text": "PREFACE.",
+     "differences": []
+    }
+   ],
+   "level": "running head",
+   "speaks_of": "“Preface”, the running head of the page: the manual on how it was made, not an account of one species",
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 36,
+   "page": "14",
+   "lines": [
+    [
+     36,
+     22
+    ],
+    [
+     36,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "14",
+     "text_layer": "Malay and Indian Peninsulas, Indo-Malayan Islands, Indo-Chinese countries.",
+     "text": "Malay and Indian Peninsulas, Indo-Malayan Islands, Indo-Chinese countries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "phil",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 38,
+   "page": "16",
+   "lines": [
+    [
+     38,
+     4
+    ],
+    [
+     38,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "16",
+     "text_layer": "The jungle fowl is found throughout the Philippines",
+     "text": "The jungle fowl is found throughout the Philippines",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "names",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 36,
+   "page": "14",
+   "lines": [
+    [
+     36,
+     9
+    ],
+    [
+     36,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "14",
+     "text_layer": "La-bu-yu, Lubang, Manila, and generally; ma-noc' i-has', Bohol.",
+     "text": "La-bú-yu, Lubang, Manila, and generally; ma-noc' i-has', Bohol.",
+     "differences": [
+      {
+       "text_layer": "La-bu-yu",
+       "scan": "La-bú-yu"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "comb",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 36,
+   "page": "14",
+   "lines": [
+    [
+     36,
+     24
+    ],
+    [
+     37,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "14",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 37,
+     "page": "15",
+     "text_layer": "Top of head decorated with a deeply emarginated, fleshy comb, crimson in color; a wattle on each side of throat also crimson; a round lappet below each ear light bluish",
+     "text": "Top of head decorated with a deeply emarginated, fleshy comb, crimson in color; a wattle on each side of throat also crimson; a round lappet below each ear light bluish",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up",
+    "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tail",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 36,
+   "page": "14",
+   "lines": [
+    [
+     36,
+     24
+    ],
+    [
+     37,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "14",
+     "text_layer": "Adult male.",
+     "text": "Adult male.",
+     "differences": []
+    },
+    {
+     "leaf": 37,
+     "page": "15",
+     "text_layer": "middle pair of rectrices curved outward and about twice the length of next pair.",
+     "text": "middle pair of rectrices curved outward and about twice the length of next pair.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up",
+    "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "mlen",
+   "kind": "number",
+   "volume": "mcgregor1909",
+   "leaf": 37,
+   "page": "15",
+   "lines": [
+    [
+     37,
+     9
+    ],
+    [
+     37,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "15",
+     "text_layer": "A male from Mariveles, Bataan measures, 660 in length",
+     "text": "A male from Mariveles, Bataan measures, 660 in length",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up"
+   ],
+   "label": "Length, a male",
+   "value": "660",
+   "unit": "mm",
+   "unit_from": "unit",
+   "conversion": {
+    "unit": "cm",
+    "factor": 0.1,
+    "decimals": 1,
+    "value": "66.0",
+    "how": "10 mm = 1 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "mwing",
+   "kind": "number",
+   "volume": "mcgregor1909",
+   "leaf": 37,
+   "page": "15",
+   "lines": [
+    [
+     37,
+     9
+    ],
+    [
+     37,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "15",
+     "text_layer": "A male from Mariveles, Bataan measures, 660 in length; wing, flat on rule, 235",
+     "text": "A male from Mariveles, Bataan measures, 660 in length; wing, flat on rule, 235",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up"
+   ],
+   "label": "Wing, flat on rule, the same male",
+   "value": "235",
+   "unit": "mm",
+   "unit_from": "unit",
+   "conversion": {
+    "unit": "cm",
+    "factor": 0.1,
+    "decimals": 1,
+    "value": "23.5",
+    "how": "10 mm = 1 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "mtail",
+   "kind": "number",
+   "volume": "mcgregor1909",
+   "leaf": 37,
+   "page": "15",
+   "lines": [
+    [
+     37,
+     9
+    ],
+    [
+     37,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "15",
+     "text_layer": "A male from Mariveles, Bataan measures, 660 in length; wing, flat on rule, 235; tail, 368",
+     "text": "A male from Mariveles, Bataan measures, 660 in length; wing, flat on rule, 235; tail, 368",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up"
+   ],
+   "label": "Tail, the same male",
+   "value": "368",
+   "unit": "mm",
+   "unit_from": "unit",
+   "conversion": {
+    "unit": "cm",
+    "factor": 0.1,
+    "decimals": 1,
+    "value": "36.8",
+    "how": "10 mm = 1 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "hen",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 37,
+   "page": "15",
+   "lines": [
+    [
+     37,
+     13
+    ],
+    [
+     37,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "15",
+     "text_layer": "Adult female.",
+     "text": "Adult female.",
+     "differences": []
+    },
+    {
+     "leaf": 37,
+     "page": "15",
+     "text_layer": "Soft parts much the same as those of the male; comb very much smaller, and wattles absent.",
+     "text": "Soft parts much the same as those of the male; comb very much smaller, and wattles absent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up"
+   ],
+   "by": "Grant, as McGregor transcribes him",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "flen",
+   "kind": "number",
+   "volume": "mcgregor1909",
+   "leaf": 37,
+   "page": "15",
+   "lines": [
+    [
+     37,
+     13
+    ],
+    [
+     37,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "15",
+     "text_layer": "Adult female.",
+     "text": "Adult female.",
+     "differences": []
+    },
+    {
+     "leaf": 37,
+     "page": "15",
+     "text_layer": "Length, 420",
+     "text": "Length, 420",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up"
+   ],
+   "by": "Grant, as McGregor transcribes him",
+   "label": "Length, female",
+   "value": "420",
+   "unit": "mm",
+   "unit_from": "unit",
+   "conversion": {
+    "unit": "cm",
+    "factor": 0.1,
+    "decimals": 1,
+    "value": "42.0",
+    "how": "10 mm = 1 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 37,
+   "page": "15",
+   "lines": [
+    [
+     37,
+     42
+    ],
+    [
+     37,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "15",
+     "text_layer": "A slight hollow dug in the earth in the slielter of bushes or grass is the usual nest.",
+     "text": "A slight hollow dug in the earth in the shelter of bushes or grass is the usual nest.",
+     "differences": [
+      {
+       "text_layer": "slielter",
+       "scan": "shelter"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 37,
+   "page": "15",
+   "lines": [
+    [
+     37,
+     43
+    ],
+    [
+     38,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "15",
+     "text_layer": "The eggs are much smaller than with domestic varieties; four from a nest found February 26, 1904, near Mariveles,",
+     "text": "The eggs are much smaller than with domestic varieties; four from a nest found February 26, 1904, near Mariveles,",
+     "differences": []
+    },
+    {
+     "leaf": 38,
+     "page": "16",
+     "text_layer": "Bataan, measure respectively: 47 by 36; 44 by 34; 45 by 35; 46 by 35.",
+     "text": "Bataan, measure respectively: 47 by 36; 44 by 34; 45 by 35; 46 by 35.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up",
+    "https://archive.org/details/manualofphilippi00mcgr/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggcolor",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 38,
+   "page": "16",
+   "lines": [
+    [
+     38,
+     2
+    ],
+    [
+     38,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "16",
+     "text_layer": "In color the eggs are light creamy buff; the shape is similar to tliat found in eggs from the domestic varieties.",
+     "text": "In color the eggs are light creamy buff; the shape is similar to that found in eggs from the domestic varieties.",
+     "differences": [
+      {
+       "text_layer": "tliat",
+       "scan": "that"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 38,
+   "page": "16",
+   "lines": [
+    [
+     38,
+     12
+    ],
+    [
+     38,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "16",
+     "text_layer": "The male has a liigh falsetto voice resembling very much that of a young domestic cock.",
+     "text": "The male has a high falsetto voice resembling very much that of a young domestic cock.",
+     "differences": [
+      {
+       "text_layer": "liigh",
+       "scan": "high"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "haunt",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 38,
+   "page": "16",
+   "lines": [
+    [
+     38,
+     13
+    ],
+    [
+     38,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 38,
+     "page": "16",
+     "text_layer": "Delighting in small growth mixed with a tangle of bamboo and rattan, especially if near cultivated fields, this species generally avoids true forest unless there be near-by clearings.",
+     "text": "Delighting in small growth mixed with a tangle of bamboo and rattan, especially if near cultivated fields, this species generally avoids true forest unless there be near-by clearings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n37/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n37/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "unit",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 25,
+   "page": "3",
+   "lines": [
+    [
+     25,
+     4
+    ],
+    [
+     25,
+     7
+    ]
+   ],
+   "heading": "p",
+   "parts": [
+    {
+     "leaf": 25,
+     "page": "3",
+     "text_layer": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefull;y reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances.",
+     "text": "All measurements are in the metric system. In copied descriptions inches and hundredths have been carefully reduced to millimeters and the English measurements omitted, tenths and hundredths of millimeters being disregarded in most instances.",
+     "differences": [
+      {
+       "text_layer": "carefull;y",
+       "scan": "carefully"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n24/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "syn1",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 36,
+   "page": "14",
+   "lines": [
+    [
+     36,
+     3
+    ],
+    [
+     36,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "14",
+     "text_layer": "Phasia7ius gallvs Linn^us, Syst. Nat. ed. 10 (1758), 1, 158.",
+     "text": "Phasianus gallus Linnæus, Syst. Nat. ed. 10 (1758), 1, 158.",
+     "differences": [
+      {
+       "text_layer": "Phasia7ius gallvs Linn^us",
+       "scan": "Phasianus gallus Linnæus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "syn2",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 36,
+   "page": "14",
+   "lines": [
+    [
+     36,
+     4
+    ],
+    [
+     36,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "14",
+     "text_layer": "Gallus bankiva Temminck, Pig. et Gall. (1813), 2, 87.",
+     "text": "Gallus bankiva Temminck, Pig. et Gall. (1813), 2, 87.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "syn3",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 36,
+   "page": "14",
+   "lines": [
+    [
+     36,
+     5
+    ],
+    [
+     36,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 36,
+     "page": "14",
+     "text_layer": "Gallus gallus Graxt, Cat. Birds Brit. Mus. (1893), 22, 344",
+     "text": "Gallus gallus Grant, Cat. Birds Brit. Mus. (1893), 22, 344",
+     "differences": [
+      {
+       "text_layer": "Graxt",
+       "scan": "Grant"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n35/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "varies",
+   "kind": "quotation",
+   "volume": "mcgregor1909",
+   "leaf": 37,
+   "page": "15",
+   "lines": [
+    [
+     37,
+     8
+    ],
+    [
+     37,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 37,
+     "page": "15",
+     "text_layer": "The length varies greatly, of course, with the development of central rectrices.",
+     "text": "The length varies greatly, of course, with the development of central rectrices.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up",
+   "scans": [
+    "https://archive.org/details/manualofphilippi00mcgr/page/n36/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range",
+     "phil",
+     "names",
+     "comb",
+     "tail",
+     "mlen",
+     "mwing",
+     "mtail",
+     "hen",
+     "flen",
+     "nest",
+     "eggs",
+     "eggcolor",
+     "voice",
+     "haunt",
+     "unit",
+     "syn1",
+     "syn2",
+     "syn3",
+     "varies"
+    ]
+   }
+  }
+ },
+ "left_out": [
+  {
+   "part": "plate",
+   "why": "the manual has no pictures"
+  },
+  {
+   "part": "what it eats",
+   "why": "the account says nothing of food"
+  },
+  {
+   "part": "wingspan",
+   "why": "the manual gives the length, the wing laid flat on a rule and the tail, not the spread of the wings"
+  },
+  {
+   "part": "the list of islands",
+   "why": "p. 14 lists the islands one by one, each with its collectors; the list is not printed here"
+  }
+ ],
+ "dropped": [
+  {
+   "volume": "mcgregor1909",
+   "leaf": 38,
+   "page": "16",
+   "why": "not fit to print",
+   "passages": 1,
+   "stretches": 2,
+   "lines": [
+    [
+     4,
+     6
+    ],
+    [
+     15,
+     17
+    ]
+   ],
+   "note": "2 stretches of the page: the rest of the sentence whose opening words are quoted on this page, and one further sentence. Nothing of either is quoted anywhere. In the count of proposed passages this is 1: the first stretch lies in a passage that is kept for its opening words"
+  }
+ ],
+ "uses": [
+  "range",
+  "phil",
+  "names",
+  "comb",
+  "tail",
+  "mlen",
+  "mwing",
+  "mtail",
+  "hen",
+  "flen",
+  "nest",
+  "eggs",
+  "eggcolor",
+  "voice",
+  "haunt",
+  "unit",
+  "syn1",
+  "syn2",
+  "syn3",
+  "varies"
+ ]
+}

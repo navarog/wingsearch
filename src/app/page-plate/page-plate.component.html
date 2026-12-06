@@ -23,6 +23,10 @@
   <figcaption>
     @if (plate.credit) {
       <span class="credit">{{credit}}</span>
+      <!-- A plate whose painted scene was left out says so before anything else about it. -->
+      @if (sceneRemoved) {
+        <span class="scene-removed">{{sceneRemoved}}</span>
+      }
       <!-- One line for where the scan is from. Where its page names who the scan comes from, that
            name comes first and the source's name, which is the link to the page, after it. -->
       @if (plate.credit.scan) {
@@ -37,6 +41,11 @@
       @if (plate.credit.licence; as licence) {
         <span class="licence">{{licenceWords[0]}}<a [href]="licence.url" target="_blank" rel="noopener noreferrer"
           >{{licenceName}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceWords[1]}}</span>
+      }
+      <!-- A plate that this site edited after the cut says so, and what was done, in the words of
+           the tool that did it. The same line as in the list of credits. -->
+      @if (edited) {
+        <span class="edited">{{edited}}</span>
       }
       @if (ground) {
         <span class="ground">{{ground}}</span>

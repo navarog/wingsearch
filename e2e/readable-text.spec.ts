@@ -2,6 +2,7 @@ import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, tiles, openFilters, searchBox } from './fixtures'
 import { PaintedText, contrast, onPictures, paintedTexts, rgb } from './contrast'
+import { QUESTION, SAYS } from './count-lines'
 
 // The page's own text has to stand out from its ground: 4.5 to 1, and 3 to 1 for large type and for
 // a symbol of the icon font (contrast.ts has the measure). A switched-off filter used to be drawn at
@@ -163,14 +164,14 @@ test('the list as it opens, the cookie question, a search that finds nothing', a
   // A first visit: the question is on the page.
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeVisible()
+  await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
   await settled(page)
   const opened = await paintedTexts(page, { mark: true })
   expect(opened.length).toBeGreaterThan(150)
-  // The question stands on a picture: its heading, its words and its two buttons are held to the
-  // pixels under them.
+  // The question stands on a picture: its heading, the line about the count without cookies (on a
+  // build that counts visits), its words and its two buttons are held to the pixels under them.
   const question = at(opened, 'app-consent')
-  expect(question.length, 'texts of the cookie question').toBe(4)
+  expect(question.length, 'texts of the cookie question').toBe(SAYS.line ? 5 : 4)
   expect(question.map(text => text.ground), 'the question is on a picture').toEqual(question.map(() => null))
   await onPictures(page, opened, text => question.includes(text))
   expect(question.map(text => text.ratio), 'the picture was measured under each').not.toContain(null)
@@ -238,4 +239,30 @@ test("a bird's page: its power in words under the fold, and the headings of its 
   const soft = [...headings, ...at(texts, 'app-bonus-strip span.subtitle'), ...at(texts, 'app-bonus-strip div.bonus-card-condition')]
   expect(soft.length, 'the headings, and the soft lines of the row of bonus cards').toBeGreaterThan(headings.length + 1)
   expect([...new Set(soft.map(text => text.color))], 'one soft brown').toHaveLength(1)
+})
+
+// The line about the beak of a bird's Fan Art Pack card stands under the fold on the birds whose
+// pack card faces another way, which the Osprey's does not. Its stylesheet writes the page's ink
+// and the page's soft brown again: the line is read here, and its two colours are the page's.
+test("a bird whose Fan Art Pack card faces another way: the line about that beak", async ({ page, baseURL }) => {
+  await page.context().addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+  // Abbott's Booby.
+  await page.goto('card/263')
+  await expect(page.locator('.card-page app-pack-beak .beak-note')).toBeVisible()
+  await expect(page.locator('app-species-links a').first()).toBeVisible()
+  await settled(page)
+
+  const texts = await paintedTexts(page, { root: '.cdk-overlay-container' })
+  const words = [...at(texts, 'div.beak-label'), ...at(texts, 'span.direction')]
+  const note = at(texts, 'div.beak-note')
+  expect([...words, ...note].map(text => text.text)).toEqual(['Beak direction', 'Fan Art card', 'Regular card', 'The beak filter uses the regular card.'])
+  expect([...words, ...note].map(text => text.ground), 'on the sheet\'s paper, not on a picture').not.toContain(null)
+  expect(Math.min(...[...words, ...note].map(text => text.ratio)), 'the line on its paper').toBeGreaterThanOrEqual(4.5)
+  // One ink and one soft brown on the page: the appendix entry's, and that of the line over the row of bonus cards.
+  const ink = at(texts, 'app-bird-card-detail div.note div')
+  const soft = at(texts, 'app-bonus-strip span.subtitle')
+  expect(Math.min(ink.length, soft.length), 'the page\'s own running text and its soft line').toBeGreaterThan(0)
+  expect([...new Set([...words, ...ink].map(text => text.color))], 'one ink').toHaveLength(1)
+  expect([...new Set([...note, ...soft].map(text => text.color))], 'one soft brown').toHaveLength(1)
+  expect(faint(texts)).toEqual([])
 })

@@ -1,0 +1,205 @@
+#!/usr/bin/env python3
+"""test_take_in.py: holds take-in.py to its word, with the repository's own pages. Writes nothing in the repository.
+
+    python3 -I scripts/bird-side/test_take_in.py          every case below; exit 1 when one is not as it should be
+
+A hand-over is never in a repository: it lies where the pinned sources are. So this test makes one. It gives the
+repository's pages out again, into a folder of the system's temporary files, in the shape take-in.py reads: the
+build as the repository keeps it, the record put together from each bird's file, each page put together from its
+pieces (pieces.py), each bird's list for the map. Then it runs `take-in.py <folder> --check`, which writes nothing,
+on that folder and on changed copies of it:
+
+  as it was given out        the repository is what the hand-over gives: nothing to change, exit 0. This is the
+                             way in and the way out agreeing: what take-in.py cuts a page into gives the page again;
+  a word of a statement      changed on a page and in the record, as a newer hand-over has it: exit 1, the bird and
+                             the statement named with both readings, and no other bird named;
+  a page's markup alone      changed, with no statement touched: exit 1, and the bird's line says so;
+  a bird less                its page, its lines of the record and its list for the map taken out: exit 1, the bird
+                             named as having no part any more and its files as taken out;
+  a file on neither list     (TAKE, LEFT): refused before anything is planned, exit 2, the file named;
+  a pinned source            (a book's text layer) among the files a list takes: refused, exit 2;
+  a page the record lacks    refused, exit 2.
+
+So a change to take-in.py or to pieces.py that breaks the way in fails in `npm run test:data`
+(test/bird-side.test.mjs runs this), and not on the day a newer hand-over comes. What this test cannot see is a
+hand-over made by a newer generator: that is take-in.py's own run, with check.py after it.
+
+Standard library only. No request.
+"""
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import pieces  # noqa: E402
+
+REPO = pieces.Repo()
+MANIFEST = REPO.json(pieces.MANIFEST)
+BIRDS = MANIFEST['birds']
+NAME = {slug: MANIFEST['pages'][slug]['bird'] for slug in BIRDS}
+
+
+def write(folder, rel, data):
+    path = os.path.join(folder, *rel.split('/'))
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, 'wb') as f:
+        f.write(data.encode('utf-8') if isinstance(data, str) else data)
+
+
+def read(folder, rel):
+    with open(os.path.join(folder, *rel.split('/')), 'rb') as f:
+        return f.read().decode('utf-8')
+
+
+def give_out(folder):
+    """The repository's pages as a hand-over: what take-in.py reads, made from what it wrote."""
+    for rel in MANIFEST['files']:
+        if rel.startswith((pieces.BUILD + '/', pieces.MAP + '/')) or rel in pieces.OWNED_FILES[:2]:
+            write(folder, rel[len(pieces.HOME) + 1:], REPO.bytes(rel))
+    for name, kind in (('FACTS.tsv', 'facts'), ('PAGE-TEXTS.tsv', 'texts')):
+        files = [REPO.text('%s/%s/%s.tsv' % (pieces.RECORD, kind, slug)) for slug in BIRDS]
+        heads = {text.split('\n', 1)[0] for text in files}
+        if len(heads) != 1:
+            raise SystemExit('test_take_in: the files of the record (%s) do not begin with one head' % kind)
+        write(folder, name, heads.pop() + '\n' + ''.join(text.split('\n', 1)[1] for text in files))
+    for slug in BIRDS:
+        write(folder, 'sections/%s.html' % slug, REPO.page(slug))
+        write(folder, 'sections/map/%s.json' % NAME[slug], REPO.bytes('%s/map/%s.json' % (pieces.RECORD, NAME[slug])))
+
+
+def take_in(folder):
+    done = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'take-in.py'), folder, '--check'],
+                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT, universal_newlines=True, env=dict(os.environ, PYTHONDONTWRITEBYTECODE='1'))
+    return done.returncode, done.stdout
+
+
+def a_statement(folder):
+    """(slug, the statement's name in the record, its words) of a plain statement that stands once on its page."""
+    head, *lines = read(folder, 'FACTS.tsv').split('\n')
+    columns = head.split('\t')
+    fact, shown, page = columns.index('fact'), columns.index('shown'), columns.index('page')
+    rows = [line.split('\t') for line in lines if line]
+    for cells in rows:
+        if not re.fullmatch(r'[A-Za-z][A-Za-z ,]+ [a-z]{3,}\.', cells[shown]):
+            continue
+        slug = cells[page][len('sections/'):-len('.html')]
+        piece = 'data-fact="%s">%s</span>' % (cells[fact], cells[shown])
+        # The words are this statement's alone, in the record and on the page.
+        if read(folder, cells[page]).count(piece) == 1 and all(r[fact] == cells[fact] and r[page] == cells[page] for r in rows if cells[shown] in r):
+            return slug, cells[fact], cells[shown]
+    raise SystemExit('test_take_in: no page has a plain statement to change')
+
+
+def copy_of(given):
+    folder = tempfile.mkdtemp(prefix='bird-side-hand-over-')
+    shutil.rmtree(folder)
+    shutil.copytree(given, folder)
+    return folder
+
+
+def birds_named(said):
+    """The birds take-in.py names under what a reader has to look at."""
+    lines = said.split('The birds, and what a reader has to look at:\n', 1)[1].split('\n') if 'The birds, and what a reader has to look at:' in said else []
+    return sorted({line.strip().split(':', 1)[0] for line in lines if line.startswith('  ') and ':' in line and line.strip().split(':', 1)[0] in BIRDS})
+
+
+def cases(given):
+    # ---- as it was given out
+    code, said = take_in(given)
+    yield ('the hand-over as the repository gives it out: nothing to change',
+           code == 0 and 'Nothing to change.' in said and 'take-in: %d birds;' % len(BIRDS) in said, said)
+
+    # ---- a word of a statement, on the page and in the record
+    slug, fact, shown = a_statement(given)
+    new = re.sub(r' [a-z]+\.$', ' otherwise.', shown)
+    folder = copy_of(given)
+    write(folder, 'sections/%s.html' % slug, read(folder, 'sections/%s.html' % slug).replace('data-fact="%s">%s</span>' % (fact, shown), 'data-fact="%s">%s</span>' % (fact, new)))
+    write(folder, 'FACTS.tsv', read(folder, 'FACTS.tsv').replace('\t%s\t' % shown, '\t%s\t' % new))
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    yield ('a word of a statement changed on a page and in the record: the bird and the statement are named, with both readings, and no other bird',
+           code == 1 and '%s: the statement %s reads “%s”; it read “%s”' % (slug, fact, new, shown) in said and birds_named(said) == [slug]
+           and 'would be written' in said, said)
+
+    # ---- a page's markup alone
+    folder = copy_of(given)
+    page = read(folder, 'sections/%s.html' % slug)
+    piece = '<span class="st" data-fact="%s">' % fact
+    changed = page.count(piece) == 1
+    write(folder, 'sections/%s.html' % slug, page.replace(piece, '<span class="st stated" data-fact="%s">' % fact))
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    yield ('a page changed in its markup alone: the bird’s line says that no statement, text or place of the map changed',
+           changed and code == 1 and '%s: the page changed in its markup, and in no statement, text or place of the map' % slug in said
+           and birds_named(said) == [slug], said if changed else 'the statement’s element is not written as this test knows it')
+
+    # ---- a bird less
+    gone = BIRDS[-1]
+    folder = copy_of(given)
+    os.remove(os.path.join(folder, 'sections', gone + '.html'))
+    os.remove(os.path.join(folder, 'sections', 'map', NAME[gone] + '.json'))
+    for name in ('FACTS.tsv', 'PAGE-TEXTS.tsv'):
+        write(folder, name, ''.join(line + '\n' for line in read(folder, name).split('\n') if line and '\tsections/%s.html\t' % gone not in '\t' + line))
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    yield ('a bird less: it is named as having no part any more, and its files as taken out',
+           code == 1 and '%s: no longer has a part' % gone in said and 'take-in: %d birds;' % (len(BIRDS) - 1) in said
+           and all('  out: %s' % rel in said for rel in ('%s/%s.json' % (pieces.APP_DATA, gone), '%s/facts/%s.tsv' % (pieces.RECORD, gone),
+                                                         '%s/pages/%s.html' % (pieces.RECORD, gone), '%s/map/%s.json' % (pieces.RECORD, NAME[gone]))), said)
+
+    # ---- a file on neither list
+    folder = copy_of(given)
+    write(folder, 'somebody-s-notes.txt', 'to be sorted\n')
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    yield ('a file that is on neither list: refused before anything is written, and the file is named',
+           code == 2 and 'refused, and nothing written' in said and 'somebody-s-notes.txt' in said, said)
+
+    # ---- a pinned source among the files a list takes
+    folder = copy_of(given)
+    write(folder, 'build/data/abook00auth_djvu.xml', '<book/>\n')
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    yield ('a book’s text layer among the files a list takes: refused, as a file that never goes into a repository',
+           code == 2 and 'refused, and nothing written' in said and 'abook00auth_djvu.xml' in said and 'never goes into a repository' in said, said)
+
+    # ---- a page the record does not name
+    folder = copy_of(given)
+    shutil.copyfile(os.path.join(folder, 'sections', BIRDS[0] + '.html'), os.path.join(folder, 'sections', 'avis-nova.html'))
+    code, said = take_in(folder)
+    shutil.rmtree(folder)
+    yield ('a page that the record does not name: refused',
+           code == 2 and 'refused, and nothing written' in said and 'avis-nova' in said, said)
+
+
+def main():
+    before = pieces.sha256(REPO.bytes(pieces.MANIFEST))
+    given = tempfile.mkdtemp(prefix='bird-side-hand-over-')
+    wrong = 0
+    try:
+        give_out(given)
+        count = 0
+        for words, right, said in cases(given):
+            count += 1
+            if right:
+                print('ok           %s' % words)
+            else:
+                wrong += 1
+                print('NOT SO       %s\n%s' % (words, ''.join('               %s\n' % line for line in said.split('\n')[:40])))
+    finally:
+        shutil.rmtree(given, ignore_errors=True)
+    # `--check` writes nothing: the repository is what it was.
+    if pieces.sha256(pieces.Repo().bytes(pieces.MANIFEST)) != before:
+        wrong += 1
+        print('NOT SO       the repository’s own list of what was taken in changed while the test ran')
+    print('test_take_in: %d cases, %d as they should be' % (count, count - wrong))
+    return 1 if wrong else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -249,7 +249,7 @@ def main():
             print(f"{key} {record['bird']}: the file its picture was cut from is not in {args.fetched}", file=sys.stderr)
             failed += 1
             continue
-        ex = cut.cut_out(scan, record.get("cut"))
+        ex, _ = cut.cut_out(scan, record.get("cut"))
         crop = cut.bird(ex)
         have = cut.share(*crop.size)
         if not cut.small(*crop.size):

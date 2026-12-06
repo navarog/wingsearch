@@ -1,0 +1,842 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Poecile gambeli",
+ "common": "Mountain Chickadee",
+ "card": {
+  "id": 171,
+  "common": "Mountain Chickadee",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 23,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "Mountain chickadees are generally found in the conifer forests of the American West.",
+  "power": "Cache 1 [seed] from the supply on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "page": "271",
+   "lines": [
+    [
+     327,
+     36
+    ],
+    [
+     327,
+     38
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "271",
+     "text_layer": "P. gani'beli. (ToWm. Gambol, its original describer as P. montanus. Figs. 131, 132.) Mountain Chickadee. Gambel's Chickadee.",
+     "text": "P. gam'beli. (To Wm. Gambel, its original describer as P. montanus. Figs. 131, 132.) Mountain Chickadee. Gambel’s Chickadee.",
+     "differences": [
+      {
+       "text_layer": "gani'beli",
+       "scan": "gam'beli"
+      },
+      {
+       "text_layer": "ToWm. Gambol",
+       "scan": "To Wm. Gambel"
+      },
+      {
+       "text_layer": "Gambel's",
+       "scan": "Gambel’s"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. gambeli, “Mountain Chickadee”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Gambel's Chickadee.",
+        "picture_has": "GAMBEL’S CHICKADEE.",
+        "class": "quotes"
+       }
+      ],
+      "note": "Only difference is straight vs typographic (curly) apostrophe. The stress mark in 'gam′beli' is a prime-like accent in print; words use a straight apostrophe there. A small speck stands between the 1 and 3 of '132' in the scan (looks like '1:32'); it reads as 132. Part of the figure caption ('nat. size. (Ad. nat. del. E. C.)') intrudes at the right of the first line and was ignored. All letters, figures and other punctuation agree.",
+      "then": "corrected: the possessive apostrophe is now set as the print has it and listed among the differences; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Read at 280% and the figure numbers at 700%. Print: \"P. gam'beli. (To Wm. Gam-/bel, its original describer as P. montanus. Figs. 131, 132.) / MOUNTAIN CHICKADEE. GAMBEL’S CHICKADEE.\" Two remarks, neither counted as a difference: (1) the first line of the cut-out also holds, to the right of \"Gam-\", the tail of a figure caption in smaller type, \"nat. size. (Ad. nat. del. E. C.)\"; it belongs to another block and words rightly pass over it (Gam-/bel joined). (2) The figure 132 is blemished: specks stand between the 1 and the 3 and on the 3, so it looks like \"1:32\"; I read it as 132, as words have it.",
+       "words": "P. gam'beli. (To Wm. Gambel, its original describer as P. montanus. Figs. 131, 132.) Mountain Chickadee. Gambel’s Chickadee."
+      },
+      "words": "P. gam'beli. (To Wm. Gambel, its original describer as P. montanus. Figs. 131, 132.) Mountain Chickadee. Gambel's Chickadee."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fam",
+   "volume": "coues1903-1",
+   "leaf": 323,
+   "page": "267",
+   "lines": [
+    [
+     323,
+     16
+    ],
+    [
+     323,
+     16
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 323,
+     "page": "267",
+     "text_layer": "Family PARID^: Titmice, or Chickadees.",
+     "text": "Family PARIDÆ: Titmice, or Chickadees.",
+     "differences": [
+      {
+       "text_layer": "PARID^:",
+       "scan": "PARIDÆ:"
+      }
+     ]
+    }
+   ],
+   "level": "family",
+   "speaks_of": "the family Paridæ, “Titmice, or Chickadees”, to which the book puts this bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n320/mode/1up",
+   "of": "of the family",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "page": "271",
+   "lines": [
+    [
+     327,
+     38
+    ],
+    [
+     327,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "271",
+     "text_layer": "Upper parts ashy-gray, with scarcely a shade, and only on rump, of the ochraceous seen in most other species; under parts similarly grayish -white, without rusty tinge; middle of belly nearly white, the rest more heavily shaded. Wings and tail with comparatively little whitish edging — tail with no more than that of P. carolinensia. Sides of head and neck white; top of head, aud throat, black.",
+     "text": "Upper parts ashy-gray, with scarcely a shade, and only on rump, of the ochraceous seen in most other species; under parts similarly grayish-white, without rusty tinge; middle of belly nearly white, the rest more heavily shaded. Wings and tail with comparatively little whitish edging — tail with no more than that of P. carolinensis. Sides of head and neck white; top of head, and throat, black.",
+     "differences": [
+      {
+       "text_layer": "grayish -white",
+       "scan": "grayish-white"
+      },
+      {
+       "text_layer": "carolinensia",
+       "scan": "carolinensis"
+      },
+      {
+       "text_layer": "aud throat",
+       "scan": "and throat"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "stripe",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "page": "271",
+   "lines": [
+    [
+     327,
+     47
+    ],
+    [
+     327,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "271",
+     "text_layer": "A conspicuous white superciliary stripe in the black cap, usually meeting its fellow across forehead.",
+     "text": "A conspicuous white superciliary stripe in the black cap, usually meeting its fellow across forehead.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "page": "271",
+   "lines": [
+    [
+     327,
+     49
+    ],
+    [
+     327,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "271",
+     "text_layer": "Length about 5.00",
+     "text": "Length about 5.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "page": "271",
+   "lines": [
+    [
+     327,
+     50
+    ],
+    [
+     327,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "271",
+     "text_layer": "extent 8.30",
+     "text": "extent 8.30",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "8.30",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "21.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "page": "271",
+   "lines": [
+    [
+     327,
+     51
+    ],
+    [
+     328,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "271",
+     "text_layer": "U. S., from Eastern foot-lulls of the Rocky Mts. to the Pacific,",
+     "text": "U. S., from Eastern foot-hills of the Rocky Mts. to the Pacific,",
+     "differences": [
+      {
+       "text_layer": "foot-lulls",
+       "scan": "foot-hills"
+      }
+     ]
+    },
+    {
+     "leaf": 328,
+     "page": "272",
+     "text_layer": "British Columbia to Lower California, chiefly in alpine regions.",
+     "text": "British Columbia to Lower California, chiefly in alpine regions.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n325/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap131",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "page": "271",
+   "lines": [
+    [
+     327,
+     52
+    ],
+    [
+     327,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "271",
+     "text_layer": "Fig. 131. — Mountain Chickadee, nat. size. (Ad. nat. del. E. C.)",
+     "text": "Fig. 131. — Mountain Chickadee, nat. size. (Ad. nat. del. E. C.)",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap132",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 327,
+   "page": "271",
+   "lines": [
+    [
+     327,
+     54
+    ],
+    [
+     327,
+     54
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 327,
+     "page": "271",
+     "text_layer": "Mountain Chickadee.",
+     "text": "Fig. 132. — Mountain Chickadee.",
+     "differences": [
+      {
+       "text_layer": "Mountain Chickadee.",
+       "scan": "Fig. 132. — Mountain Chickadee."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n324/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the cut-out given to the second reading showed another line (the text layer places this caption wrongly on the page); the first reading of the caption stands",
+    "second_reading_found": [
+     {
+      "same": null,
+      "note": "words not found in the picture: the picture shows the heading line 'MOUNTAIN CHICKADEE. GAMBEL’S CHICKADEE. Upper' (page-271 species heading), not a caption; there is no 'Fig. 132. —' in it",
+      "then": "the cut-out given to the second reading showed another line (the text layer places this caption wrongly on the page); the first reading of the caption stands",
+      "words": "Fig. 132. — Mountain Chickadee."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hardy",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 323,
+   "page": "267",
+   "lines": [
+    [
+     323,
+     24
+    ],
+    [
+     323,
+     25
+    ]
+   ],
+   "heading": "fam",
+   "parts": [
+    {
+     "leaf": 323,
+     "page": "267",
+     "text_layer": "Most of them are hardy birds, enduring the rigors of winter without inconvenience, and consequently none are properly migratory.",
+     "text": "Most of them are hardy birds, enduring the rigors of winter without inconvenience, and consequently none are properly migratory.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n320/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n320/mode/1up"
+   ],
+   "of": "of the family",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ditty",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 323,
+   "page": "267",
+   "lines": [
+    [
+     323,
+     25
+    ],
+    [
+     323,
+     27
+    ]
+   ],
+   "heading": "fam",
+   "parts": [
+    {
+     "leaf": 323,
+     "page": "267",
+     "text_layer": "They are musical, after a fashion of their own, chirping a quaint ditty; are active, restless, aud very heedless of man's presence; and eat everything.",
+     "text": "They are musical, after a fashion of their own, chirping a quaint ditty; are active, restless, and very heedless of man’s presence; and eat everything.",
+     "differences": [
+      {
+       "text_layer": "aud very",
+       "scan": "and very"
+      },
+      {
+       "text_layer": "man's",
+       "scan": "man’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n320/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n320/mode/1up"
+   ],
+   "of": "of the family",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "holes",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 323,
+   "page": "267",
+   "lines": [
+    [
+     323,
+     28
+    ],
+    [
+     323,
+     29
+    ]
+   ],
+   "heading": "fam",
+   "parts": [
+    {
+     "leaf": 323,
+     "page": "267",
+     "text_layer": "others live in knot-holes, and similar snuggeries that they usually dig out for themselves.",
+     "text": "others live in knot-holes, and similar snuggeries that they usually dig out for themselves.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n320/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n320/mode/1up"
+   ],
+   "of": "of the family",
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "prolific",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 323,
+   "page": "267",
+   "lines": [
+    [
+     323,
+     29
+    ],
+    [
+     323,
+     30
+    ]
+   ],
+   "heading": "fam",
+   "parts": [
+    {
+     "leaf": 323,
+     "page": "267",
+     "text_layer": "They are very prolific, laying numerous eggs, and raising more than one brood a season",
+     "text": "They are very prolific, laying numerous eggs, and raising more than one brood a season",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n320/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n320/mode/1up"
+   ],
+   "of": "of the family",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "trim",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 323,
+   "page": "267",
+   "lines": [
+    [
+     323,
+     31
+    ],
+    [
+     323,
+     33
+    ]
+   ],
+   "heading": "fam",
+   "parts": [
+    {
+     "leaf": 323,
+     "page": "267",
+     "text_layer": "All but one of our species are plainly clad; still they have a pleasing look, with their trim form and the tasteful colors of the head.",
+     "text": "All but one of our species are plainly clad; still they have a pleasing look, with their trim form and the tasteful colors of the head.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n320/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n320/mode/1up"
+   ],
+   "of": "of the family",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 328,
+   "page": "272",
+   "lines": [
+    [
+     328,
+     2
+    ],
+    [
+     328,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 328,
+     "page": "272",
+     "text_layer": "Eggs 0.62 X 0.57, spotted as usual in this genus, or not.",
+     "text": "Eggs 0.62 × 0.57, spotted as usual in this genus, or not.",
+     "differences": [
+      {
+       "text_layer": "0.62 X 0.57",
+       "scan": "0.62 × 0.57"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n325/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n325/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "plate": {
+   "fig": "coues-fig132",
+   "items": [
+    "cap132"
+   ]
+  },
+  "opening": "stripe",
+  "compare": [
+   {
+    "what": "Fact line",
+    "card": "fact_line",
+    "items": [
+     "range"
+    ],
+    "pairing": "The site’s pairing, not the book’s: the book does not speak of the card, and whether the two agree is not judged here."
+   },
+   {
+    "what": "Wingspan",
+    "card": "wingspan",
+    "items": [
+     "ext"
+    ]
+   },
+   {
+    "what": "Continents",
+    "card": "continents",
+    "items": [
+     "range"
+    ]
+   }
+  ],
+  "built": {
+   "items": [
+    "look"
+   ],
+   "numbers": {
+    "items": [
+     "len",
+     "ext"
+    ]
+   },
+   "figures": [
+    {
+     "fig": "coues-fig131",
+     "items": [
+      "cap131"
+     ]
+    }
+   ]
+  },
+  "lives": {
+   "items": [
+    "range"
+   ]
+  },
+  "name": {
+   "heads": [
+    "s"
+   ]
+  },
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "stripe",
+     "len",
+     "ext",
+     "range",
+     "cap131",
+     "cap132",
+     "hardy",
+     "ditty",
+     "holes",
+     "prolific",
+     "trim",
+     "eggs"
+    ]
+   }
+  }
+ },
+ "left_out": [
+  {
+   "part": "What it eats",
+   "why": "the account says nothing of food"
+  },
+  {
+   "part": "nest",
+   "why": "the account gives only the size of the eggs"
+  },
+  {
+   "part": "map",
+   "why": "no map: the book gives the range as a region and its limits, in the words shown here; the lands it names stand at the edge of that region (limits, outlying or single records), and a map tinting only those would show the edge and not the range. A region is not drawn: only lands a book names are tinted",
+   "item": "range",
+   "words": "from Eastern foot-hills of the Rocky Mts. to the Pacific"
+  }
+ ],
+ "dropped": [],
+ "uses": [
+  "cap132",
+  "stripe",
+  "range",
+  "ext",
+  "look",
+  "len",
+  "cap131",
+  "hardy",
+  "ditty",
+  "holes",
+  "prolific",
+  "trim",
+  "eggs"
+ ]
+}

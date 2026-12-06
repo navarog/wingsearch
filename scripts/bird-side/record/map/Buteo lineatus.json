@@ -1,0 +1,40 @@
+{
+ "bird": "Buteo lineatus",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Eastern N. Am.",
+   "fact": "map1"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Eastern N. Am.",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "S. into Mexico",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "one of the commonest Hawks of the U. S.",
+   "why": "the main part of the United States is already filled, for “Eastern N. Am.”",
+   "fact": "nd1"
+  },
+  {
+   "words": "the adjoining British Provinces and along our northern border",
+   "why": "no area of the map’s set has these names; the lands lie inside the lands already filled",
+   "fact": "nd2"
+  },
+  {
+   "words": "Rocky Mts. to Pacific, British Columbia to N. Mexico",
+   "why": "limits told by a mountain range, an ocean and two lands, said of the western form; all inside the lands already filled",
+   "fact": "nd4"
+  }
+ ]
+}

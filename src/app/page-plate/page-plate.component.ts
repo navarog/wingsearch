@@ -3,7 +3,8 @@ import { MatDialog } from '@angular/material/dialog'
 import { TranslatePipe } from '../translate.pipe'
 import { openPlateCredits } from '../plates/plate-credits-dialog.component'
 import {
-  GROUND_TEXT, LICENCE_LINE, SAME_LICENCE, SCAN_VIA, UPSCALED, creditLine, groundDetail, groundFacts, licenceName, licenceWords, scanWords,
+  GROUND_TEXT, LICENCE_LINE, SAME_LICENCE, SCAN_VIA, UPSCALED, creditLine, editedLine, groundDetail, groundFacts, licenceName,
+  licenceWords, scanWords, sceneWords,
 } from '../plates/plates.service'
 import { Plate } from './page-plates.service'
 import { STEPS, placing, placingBox } from './plate-frame'
@@ -11,10 +12,11 @@ import { PLATE_SCREEN } from './plate-screen'
 
 /**
  * A card's plate on the card's page: the picture with its credit under it. The credit is the
- * artist, the work and the year, who the scan comes from where its page says, the source's name
- * as the link to the scan's page, the licence of the scan where its page states one that asks for
- * credit, and the ground on which the plate is in the public domain, with the facts that ground
- * has beside it for this plate.
+ * artist, the work and the year, that the plate's painted scene was left out where it was, who the
+ * scan comes from where its page says, the source's name as the link to the scan's page, the
+ * licence of the scan where its page states one that asks for credit, what this site did to the
+ * picture after the cut where it did anything, and the ground on which the plate is in the public
+ * domain, with the facts that ground has beside it for this plate.
  *
  * The picture is put in when its place comes into view and not before: on a phone it is at the
  * end of the page. While a page has a plate only for a visitor who chose the plates, the card
@@ -121,6 +123,14 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
     return this.plate.larger && this.plate.frame?.box && this.dense() && !this.lost() ? this.plate.larger : null
   }
 
+  /**
+   * "Edited for Wingsearch: painted scene removed." for a plate whose painted scene was left out,
+   * in the reader's language; nothing for any other. (What was done to a plate after the cut is
+   * `edited`, a line of its own.)
+   */
+  get sceneRemoved(): string {
+    return sceneWords(this.plate.credit, text => this.words(text))
+  }
 
   /** The frame's shape, as wide to tall. Nothing where the pack has none for it: the stylesheet's is the whole picture's. */
   get shape(): string | null {
@@ -170,6 +180,11 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
   /** The words before and after that link: whom the licence asks to be named, and that the plate was cut. */
   get licenceWords(): [string, string] {
     return licenceWords(this.plate.credit.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE))
+  }
+
+  /** "Edited for Wingsearch: frame removed, edges softened" for a plate that was edited after the cut; nothing for the others. */
+  get edited(): string {
+    return editedLine(this.plate.credit, text => this.words(text))
   }
 
   /** Why the plate may be shown, in the reader's language; nothing for a plate that rests on its licence alone. */

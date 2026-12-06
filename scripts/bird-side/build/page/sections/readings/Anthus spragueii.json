@@ -1,0 +1,772 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anthus spragueii",
+   "fact": "sky1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings high up in the sky, a little like a skylark or a goldfinch. For a songbird, that is unusual.",
+   "key_sha256": "ba5826fa871072e4488afda5be483a461c8249a4be6be2c6e94d111eb3e216dc",
+   "note": "Matches \"unusual among songbirds […]\"; \"a little like\" keeps the hedge \"somewhat\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "sky2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its descending song, heard from overhead, is all its own. The bird is told by it more often than by a sight of it on the ground.",
+   "key_sha256": "1b9ae09ae6ae315c0795d3944c2966a89120d3bc159452e66bfff632b130b442",
+   "note": "\"Distinctive descending song […]\" carries \"all its own\" and \"from overhead\", and \"more often identified … than by being […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "sky3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Sky Pipit. Its soaring flight as it sings, and the song itself, the book says, have all that made the Skylark of Europe famous.",
+   "key_sha256": "c6602df82d4e214de30a3fd7d72d673e5122729bb81688fff42a0ae2cdf0c8af",
+   "note": "Coues, Key to North American Birds, 1903, gives the name \"Sky Pipit\" and says its \"soaring flight … when singing, and the song itself, possess all the qualities which have made the European Skylark famous\".",
+   "rests_on": [
+    "H:s",
+    "song"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look alike, and their colours hide them well: buffy brown with darker streaks. The bill is slender; the legs are pinkish to yellow.",
+   "key_sha256": "c3c9cef650773a1a3a93bc4dabab4a4dfbac0ecdcb4c14bdf768b6e467f78dd2",
+   "note": "Matches \"Males and females […]\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the grown bird is streaked above with dark brown and grey, and the grey is the edging of the feathers.",
+   "key_sha256": "51ce3327fd3e82e46fb31c0d86a6b98e777abf9196c96b9f5a36596c66d53692",
+   "note": "The 1903 book says of the adult ♂ ♀: \"Above, variegated with numerous streaks of dark brown and gray … the gray constituting the edging of the feathers\".",
+   "rests_on": [
+    "look"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer, the book says, the grey edgings wear away and the bird becomes darker above.",
+   "key_sha256": "d82ef8c67b6bc5f6b60f8ec539b486b804647b9d19fd406e4d745a0d16ed08b2",
+   "note": "Matches \"With reduction of the gray edgings … by wearing away in summer, the bird becomes darker above\"; leaving out the rest is no fault.",
+   "rests_on": [
+    "wear"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the grown bird, says the 1903 book, the two outer pairs of tail feathers are all or mostly pure white.",
+   "key_sha256": "3c56fc2abc53434be62814c059dc34456bb690815a9242bb8ea95aa6b0ae191d",
+   "note": "The adult ♂ ♀ entry says \"two outer pair wholly or mostly pure white\".",
+   "rests_on": [
+    "tail"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book: the sexes cannot be told apart, but the female is rather smaller than the male.",
+   "key_sha256": "f1f1dbb41a487d6761650b0f5016722563df5d49900cddf6d0a641ea8e6af99d",
+   "note": "Matches \"Sexes indistinguishable; ♀ rather smaller than ♂\" from the same 1903 book.",
+   "rests_on": [
+    "sexes"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on North America’s prairies, the short-grass and the mixed-grass kinds.",
+   "key_sha256": "aa78689add87fde2e7ac704cfb7f3102b5de51ed63b435eb3d0b88d8bd369e6b",
+   "note": "Matches \"breeds in the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer it lives mainly on native grassland.",
+   "key_sha256": "b71ebad7f925671c182540da24aa3e1fd3887d48dd6dc7a6880ad25736b581a8",
+   "note": "\"Summer habitat is […]\"; \"mainly\" keeps the hedge, and leaving out the region is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That marks it off from the buff-bellied pipit’s American subspecies, which breed elsewhere: in the Arctic and in the north of the Rocky Mountains.",
+   "key_sha256": "62eb83cb156aa79bc9bd95256c519398286706cb88490a6e64867bdba70deaa2",
+   "note": "The grounds say the American subspecies […]\", in contrast to this bird's prairie habitat.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it picks land that people disturb very little, whether by grazing, by haymaking or by other development.",
+   "key_sha256": "5b3f369ea2ffdd9c5fe5b242b13bd013c264a33e60ecf290846fdf03581a7754",
+   "note": "The grounds say \"habitat with minimal […]\"; the line keeps all three examples and the sense of minimal disturbance.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is insects of various kinds and spiders; seeds too, sometimes.",
+   "key_sha256": "d3a48a70440714eba9bcc795fa50ff407def44580bb9bc534ee2fb21a2e96280",
+   "note": "The grounds say \"various insects, spiders […]\"; the line keeps the hedge \"sometimes\" for seeds.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While breeding, the grown birds live almost wholly on insects, and insects are what they bring their young.",
+   "key_sha256": "eeda6b3be16401064ddc1adef069254a1dd1e323589212d76635ccf11df0c560",
+   "note": "The grounds say \"During the breeding […]\"; the line keeps \"almost\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says of all the pipits that they are insect-eaters.",
+   "key_sha256": "e9286ea304824be6868092c19d87d8e589d1663122b5caacfb953f171b607445",
+   "note": "Coues 1903, p. 302, says of the genus Anthus (the Pipits) that they are \"insectivorous\"; the line rightly says this is of all the pipits.",
+   "rests_on": [
+    "g_food",
+    "H:g"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4–6 eggs",
+   "key_sha256": "c75df6f6f82cc23e072336e28047303603fd63c3a970dc62a01dc6eeefe89ce3",
+   "note": "The grounds say \"Four to six […]\"; \"usually 4–6\" keeps the hedge and the span.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on, on average: 13–14 days",
+   "key_sha256": "eb6c6ae2a3440cceda81217ac3997433cb8acff9ed469a5aa8d65f0f80255247",
+   "note": "The grounds give \"an average incubation […]\"; the line's name, \"on average\" and span all match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book counts 4–5 eggs.",
+   "key_sha256": "2c0c4cde3dfc481ce200d872485a697884ab868fa48661c5b8d51552cf974e23",
+   "note": "Coues 1903, p. 304, gives \"eggs 4–5\".",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on the ground: a little cup made of grass.",
+   "key_sha256": "0dfc2a55d878e2990e86bd64d91922fcc9eb55af2795a9e633824b7746f49383",
+   "note": "The grounds say \"a small cup […]\"; leaving out the canopy is an allowed omission.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it built of fine dried grasses and sometimes arched over.",
+   "key_sha256": "a783fcec9023b2a372d06e29f47b6656d4671c319f17280dbbc51acf2165d33e",
+   "note": "Coues 1903, p. 304, says \"of fine dried grasses, sometimes arched over\"; the line keeps \"sometimes\".",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding may begin in late April already, and lasts into the middle or the end of August.",
+   "key_sha256": "81d68e5e7381a3666649110a5e36fc3c92bb072a0a450947ebe163078df7308b",
+   "note": "The source says \"begins as early […]\". \"May begin in late April already\" keeps the hedge, and \"middle or the end of August\" matches.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "season1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it raises one brood. A second brood, or a new nest after the first, has been recorded now and then.",
+   "key_sha256": "b385a3106776e9ff92d33a3c7ca19de0707e6b9f96c03434fedb1af316e1cdd7",
+   "note": "The source says \"predominantly single-brooded\" and that \"renesting and second […]\". \"Mostly\" and \"now and then\" keep both hedges.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on the northern Great Plains, in the middle of North America. In Canada that is the south of Saskatchewan and of Alberta, and the south-west of Manitoba.",
+   "key_sha256": "487a11ceecbdfbe68b5d6298a738329baac2006ee35dd35fc3e7fe5e427f6024",
+   "note": "The source says \"central northern Great […]\" and \"southern Alberta, southern […]\". The line matches.",
+   "rests_on": [
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding lands in the United States are parts of the two Dakotas and of Montana, and Minnesota’s Red River Valley.",
+   "key_sha256": "790ac09d367a51c2897601cfe5a99aa152e3d3ca169a7147cc493dfdf6d060ab",
+   "note": "The source names parts of Montana, North Dakota and South Dakota, and \"the Red River […]\". \"Parts of\" sums this up correctly.",
+   "rests_on": [
+    "wp:Range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it goes to the north of Mexico and the south-west of the United States.",
+   "key_sha256": "0e2d677191ad04906d462dd4867a8c7e81a3d9d8c305cd4ef5920d121e282dc1",
+   "note": "The source says \"winter in the […]\". The line matches.",
+   "rests_on": [
+    "wp:Range/p2/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inland Mexico has it, and so does the Atlantic coast between Tamaulipas and the middle of Veracruz.",
+   "key_sha256": "f7548e49eda36c98f36b739847f7b3947470ade1e6fde180554e04a313f8df5a",
+   "note": "The source says \"in the interior […]\". \"Inland Mexico\" plainly renders \"the interior\".",
+   "rests_on": [
+    "wp:Range/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In October 2016 one was found in Connecticut, the first ever there. That suggests it could stray to other places too.",
+   "key_sha256": "ce5b9bdc375214b09728b01e851f28f028dfc2b59c6d2fc68be9ee0009e88c01",
+   "note": "The source says \"In October 2016 […]\". The line keeps the hedge.",
+   "rests_on": [
+    "wp:Range/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The listing of 1999 was made by COSEWIC, Canada’s committee on endangered wildlife. In May 2000 the status was looked at again and confirmed.",
+   "key_sha256": "baf7855914fa41696bf139bb1f2b988831efe900a49b0cb4570b3df04c5e4d7e",
+   "note": "The source says \"listed in 1999 […])\" and \"re-examined and […]\". The line matches.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the United States, Wikipedia’s article says, the bird is a candidate for the list of the Endangered Species Act, a law of 1973: it could be listed as “threatened” or “endangered”, but cases of higher priority come first.",
+   "key_sha256": "128eb7b7994cbd1b36facf990b8823b0d37de1682a3bafdd1fbccfef87184246",
+   "note": "The source says the bird is \"a candidate for […]\", and that listing is \"precluded by […]\". The line rightly names a Wikipedia article as its source.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest has a roof: dead plants that still stand are folded over the cup. One opening leads in.",
+   "key_sha256": "836373479f14cb0f191ee3cd2958e92d05692f7eef459cd17b418885ab16a69f",
+   "note": "The source says \"standing dead vegetation […]\" and \"a single entrance […]\". The line matches.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The colours of the pipits are “niggled”, a 1903 book says: broken up in streaks and spots.",
+   "key_sha256": "464a14383ef050bf2e6f225b70331b2cfa89044f8856a32e350c07235272e0ea",
+   "note": "The grounds say \"Coloration 'niggled' — that is to say, broken up in streaks and spots\" of the genus Anthus. The line rightly speaks of the pipits and names the 1903 book.",
+   "rests_on": [
+    "g_niggled"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that in every pipit the hind claw is lengthened and straightened.",
+   "key_sha256": "5fd1f85d5facb70b087b04cc80a02dc1cc0474f8bbcb0c242248bd1b53dc0af0",
+   "note": "The grounds say \"hind claw always lengthened and straightened\" of the genus Anthus. \"In every pipit\" is a fair plain rendering of \"always\" said of the genus.",
+   "rests_on": [
+    "g_claw"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name honours Isaac Sprague, an illustrator of plants.",
+   "key_sha256": "6b145d6a0d452a14dc16ab921e5635e11906473a3fb00d0dd88b5370999f0697",
+   "note": "The grounds say \"named after the […]\"; \"an illustrator of plants\" is plainer wording of the same.",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives it three English names: Sky Pipit, Sprague’s Pipit and Missouri Titlark.",
+   "key_sha256": "2cd04a154eaadf148c0e189ec8745a435f10f5eb4d64dc88577a99c2cbb80556",
+   "note": "The 1903 Coues passage lists \"Sky Pipit. Sprague’s Pipit. Missouri Titlark.\", exactly the three names in the line.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name of its genus, the 1903 book says, is the Latin anthus, “a kind of bird”.",
+   "key_sha256": "b533d3548b2e691334ee2f5d768b117de9c4a0bd222b75cfb2a161d5d9791c74",
+   "note": "The grounds say \"AN'THUS. … anthos, Lat. anthus, a kind of bird.) Pipits.\" The line gives the Latin anthus and its gloss \"a kind of bird\" without adding anything.",
+   "rests_on": [
+    "H:g"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its family is the Motacillidae.",
+   "key_sha256": "21c880bc2c89db83ed666a42b41e79acbb9497a63fd927bd5afa58effc7ed6c9",
+   "note": "Wikipedia says the bird is \"in the family Motacillidae\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the weight of a grown bird. Read for it: Wikipedia, “Sprague’s pipit”, the revision of 17 October 2026: its section Description holds a list of measurements and no sentence, and no sentence elsewhere gives a weight. Coues, 1903, vol. 1, pp. 303–304: none. Wikidata, item Q1588724, as it stood on 22 September 2026: one mass, 2.47 gram, marked “birth weight”; none of a grown bird.",
+   "key_sha256": "0533a57ddd8433b7060eb2f6c9f60384ad681eeb014e0936c92d1e373ed40b23",
+   "note": "No article sentence gives a weight (Description holds only \"Measurements:\"). Wikidata's only mass is 2.47 gram marked \"birth weight\", and no book passage gives a weight."
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "All three are a 1903 book’s measures, taken in inches.",
+   "key_sha256": "2908f54583fb19bf2467dca91ce5c3caa5f2353bf219e6b213fdb3299e8b5b00",
+   "note": "All three conversions match the book's figures read as inches: 6.25–6.75 to 15.9–17.1 cm, 10.00–11.00 to 25.4–27.9 cm, and claw \"about 0.50\" to about 1.3 cm. But the passages as given never name the unit, so \"taken in inches\" is not shown by the grounds."
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "c2812bea802934f593dff2dcef1a38d19fdd5458b72cd607ad72448579326082",
+   "note": "The picture under \"insects\" was read as \"a scarab beetle … wings spread\" and judged a stand-in, which carries \"a flying beetle stands for insects\".",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a 1903 book: the United States whole, without Alaska and Hawaii, and three states marked as breeding lands. Canada, where the bird also breeds, and Mexico, where it also spends the winter, are not filled; the lines below name them.",
+   "key_sha256": "9eb028430e94ebc2980532b9abe46c807602ead634b9eed59d4f8028bd6a9ef5",
+   "note": "The book says only \"Central portions of the U. S.\", yet the note says the map is filled from the book with \"the United States whole\", which can be read as claiming the book covers all of it. The rest holds: \"breeding in profusion in Dakota and Montana\" carries the three breeding states, and Wikipedia carries Canada as a breeding land and northern Mexico as a winter land."
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song from the sky",
+   "key_sha256": "cd3ce392c661b57ecdb047dba66157ed5bbc8b2cb124bf2e6bdeec8dc82a7371",
+   "note": "The grounds say the bird 'sing[s] high in the sky' and is known by its 'descending song heard […]', and Coues praises 'the soaring flight of the Sky Pipit when singing'. The title claims no more than that.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "H:s",
+    "song",
+    "song"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "12ffe5e01a00dc1fa3adff24e80580c7190188d9d67665dc7a153bd4067412ca",
+   "note": "Coues gives 'Length 6.25–6.75', which is 15.9–17.1 cm. The row name matches what the sentence says the figure is; leaving out 'rarely 7.00' is an allowed omission.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "d4dc2765d7cdd54fb3aeb1deceb216706ce52026107ec582ca22fc5b8496d4b3",
+   "note": "Coues gives 'extent 10.00–11.00', the spread of the wings, which is 25.4–27.9 cm. The row name 'Its wings, spread' fits 'extent'.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its hind claw",
+   "key_sha256": "710d01070f94507b2ddc191e7f135d08ea46793655c0041579ea21acf256db91",
+   "note": "Coues gives 'the claw alone about 0.50', which is about 1.3 cm. The row name matches the claw alone, not 'hind toe and claw', and the hedge 'about' is kept.",
+   "rests_on": [
+    "claw"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0ff2c9a78fcf7196260f90f5d341bc1c95f7573fb8594905ff2c8057ba35e200",
+   "note": "Everything under the title is size measurements and plumage, bill, leg and sex descriptions. 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "len",
+    "ext",
+    "claw",
+    "wp:lead/p1/s5",
+    "look",
+    "wear",
+    "tail",
+    "sexes"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "c75cf7f989f93f8359fa80520f586dde81999a0025f01087054944aa0934533c",
+   "note": "Wikidata's item states 'litter size: 4.5', and the label only says that Wikidata has this figure.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the page shows 'ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "All three are a 1903 book’s measures.",
+   "key_sha256": "dc0036eabd9a074cf7a8a4233e02ef1d111bc641b6b1a90b2a71e8d958ccfee7",
+   "note": "All three figures come from Coues 1903, p. 304, and convert correctly: 'Length 6.25–6.75' is 15.9–17.1 cm, 'extent 10.00–11.00' is 25.4–27.9 cm, and 'the claw alone about 0.50' is about 1.3 cm, with the 'about' kept.",
+   "rests_on": [
+    "len",
+    "ext",
+    "claw"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The map is filled from a 1903 book. The book says “central portions” of the United States; the map fills the country whole, without Alaska and Hawaii. Three states are marked as breeding lands, as the book has them. Canada, where the bird also breeds, and Mexico, where it also spends the winter, are not filled; the lines below name them.",
+   "key_sha256": "7cb0123af2a77f8a610d8223b185eb9a5628f4bb68a1f8f6f2b939e307874d53",
+   "note": "The book says only 'breeding in profusion in Dakota and Montana': one name, Dakota, for what the map draws as North and South Dakota. So 'Three states … as the book has them' claims a count of states that the book does not give. The rest is carried: the honest note on 'Central portions of the U. S.', Canada breeding ('southern Alberta, southern […]') and Mexico wintering ('northern Mexico')."
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a 1903 book. The book says “central portions” of the United States; the map fills the country whole, without Alaska and Hawaii. North Dakota, South Dakota and Montana are marked as breeding lands, for the book’s “Dakota and Montana”. Canada, where the bird also breeds, and Mexico, where it also spends the winter, are not filled; the lines below name them.",
+   "key_sha256": "143f1e5cd00d0be9e713c780d552b8d1a33c32c832b2ff86eba3ae57981f469b",
+   "note": "The 1903 Coues book's \"Central portions of the U. S.\" and \"breeding in profusion in Dakota and Montana\" match the map rule, which fills the \"United States (main part)\" and marks North Dakota, South Dakota and Montana as breeding. The note openly says the whole country is filled for \"central portions\". Wikipedia's \"In Canada, Sprague's […]…\" and \"winter in the […]\" carry the Canada and Mexico remarks, and the lines on the page name both."
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "In Canada it was listed as “threatened” in 1999; the listing under the country’s Species at Risk Act followed on 5 June 2003.",
+   "key_sha256": "c41bb11ec0d8a819e6742f204d568d5f94105dd35f54b51b30efe3c7c5b12a9c",
+   "note": "The grounds say COSEWIC listed it in 1999 as \"threatened\" and that it was \"officially listed under […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book says “central portions” of the United States; the map fills the country whole, without Alaska and Hawaii. North Dakota, South Dakota and Montana are marked as breeding lands, for the book’s “Dakota and Montana”. Alberta, Saskatchewan and Manitoba are marked as breeding lands for one sentence of Wikipedia’s; it speaks of the south of the first two and the south-west of the third, and each province is filled whole. Mexico, where the bird also spends the winter, is not filled; the lines below name it.",
+   "key_sha256": "411192221d63c06458b9c80fe1d8edb12497718ff9330cc3d17af37f32a9c16b",
+   "note": "The note says plainly that the whole United States is filled for the book's \"Central portions of the U. S.\" and that each province is filled whole for \"southern Alberta, southern […]\". It also says Mexico is left unfilled though the bird winters in \"northern Mexico\". The grounds show the book as Coues, 1903.",
+   "rests_on": [
+    "range",
+    "range",
+    "range",
+    "wp:Range/p1/s2",
+    "wp:Range/p1/s2",
+    "wp:Range/p1/s2",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s2",
+    "wp:Range/p2/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Alberta” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alberta”.",
+   "key_sha256": "71dc9a5ab13ea46fc3f6ee7d780b9d23e5ce417fef9b40af4c32568672ba70d9",
+   "note": "The sentence says the bird breeds \"in southern Alberta\", so Alberta is a breeding land; the note discloses that the whole province is filled.",
+   "rests_on": [
+    "wp:Range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Saskatchewan” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Saskatchewan”.",
+   "key_sha256": "c8c54b56f72cd9c4d225e68eb83e634759d11bd496ecf79bd4ee9ac3c49ba275",
+   "note": "The sentence says the bird breeds \"in southern Saskatchewan\", so Saskatchewan is a breeding land.",
+   "rests_on": [
+    "wp:Range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Manitoba” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Manitoba”.",
+   "key_sha256": "f68adaf5241c5209b708090f4608e2e89a6b10fb6452bd0b89d5b3a458f400ad",
+   "note": "The sentence says the bird breeds \"in southwest Manitoba\", so Manitoba is a breeding land, though only in part, as the note discloses.",
+   "rests_on": [
+    "wp:Range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "89f98b5713b39fc0e00d824c017ad6c8e20b7185dd154117bb8364bff18af91e",
+   "note": "The sentence speaks only of candidacy under the US \"Endangered Species Act […]\", which is a national law and not a Red List status. It gives no other IUCN status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”, a sprouting seed for “seeds”.",
+   "key_sha256": "b8c473d6b524346c96ca9a073a70316843e8810af9a7c4081d6e86c9c6e7e236",
+   "note": "The readers saw \"a scarab beetle ... wings spread\" and \"like a bean or seed that is sprouting\", and both pictures are held as \"stand-in\" for \"insects\" and \"seeds\". The note only says what the pictures stand for and claims nothing about the diet, so the source's \"sometimes seeds\" is not weakened.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus spragueii",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "Not shown: the weight of a grown bird. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Sprague’s pipit”, the revision of 17 October 2026: its section Description gives a weight in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, pp. 303–304: none. Wikidata, item Q1588724, as it stood on 22 September 2026: one mass, 2.47 gram, marked “birth weight”; none of a grown bird.",
+   "key_sha256": "68c836f595a5d5d0b1fa40e191aab79e425a9557c03e98f1353d89e008189f87",
+   "note": "The article has the weight only in a list under Description (\"Weight: 0.6-0.9 oz (18.2-27 g)\"), and no sentence gives it. Wikidata's only mass is \"2.47 gram\" marked \"birth weight\", and none of the Coues passages give a weight; the file says those are not the whole pages, so the page range cannot be checked beyond them."
+  }
+ ]
+}

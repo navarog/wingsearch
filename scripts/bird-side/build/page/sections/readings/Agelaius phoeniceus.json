@@ -1,0 +1,1276 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "red1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male is mainly black, with red patches on his shoulders. They gave the bird its name, and they show when he flies or displays.",
+   "key_sha256": "387b6129b087144b720b44e688f5877d7bf478ef91be480362af0381efc882d1",
+   "note": "The ground says the name 'is taken from […]' and that they are 'visible when […]'. The line keeps 'mainly' and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "red2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Between males the patches are a threat signal, and they are vital for holding a territory. When male meets female they matter little, if at all.",
+   "key_sha256": "f3e00e4d37db330dafd2706776876fb48606e153482589db9aa77cf2b373e800",
+   "note": "The grounds say 'a sign of […]' and 'vital in the […]'. The line matches each, hedge included.",
+   "rests_on": [
+    "wp:Role_of_wing_spots/p1/s5",
+    "wp:Role_of_wing_spots/p1/s1"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "red2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male whose patches had been dyed before he found a mate was still able to win females and breed.",
+   "key_sha256": "e33dcdc2553a10865800a14d7cd096109740698c34fb3d52af18d49ff2ee53fd",
+   "note": "The ground says 'males whose wings […]'. The line's singular 'a male' is a generic restatement and claims no more than the plural."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "dyed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males that lost their territory after their red patches were dyed black: 64%",
+   "key_sha256": "bd645d029c5ee24d11e609a74e655227de63959ca6fda43450283d3943aff8f3",
+   "note": "The ground says 'dyed black as […]'. The figure and its name match.",
+   "rests_on": [
+    "wp:Role_of_wing_spots/p1/s3"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "ctrl",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males of the control group that lost theirs: 8%",
+   "key_sha256": "5fb4999d88189f44ba15f61facee5be2644e75f3a0a2e95d6a2fa4628b62b0b5",
+   "note": "The ground says 'while only 8 […]', meaning they lost their territories. The figure and its name match.",
+   "rests_on": [
+    "wp:Role_of_wing_spots/p1/s3"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "many1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some claim it is the most numerous land bird alive in North America. In peak years the breeding pairs of North and Central America together may pass 250 million.",
+   "key_sha256": "67d8a83ceac3eda88942c5669a9027f2dadf8f511cc1004ee8e69208711a1328",
+   "note": "The ground's 'Claims have been […]' and 'may exceed 250 […] are kept with their hedges.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "many1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also among the wild birds that have been studied best in all the world.",
+   "key_sha256": "090405daa4ecd5f6b915ac0b0039f0e77523361d0766d994218dd8667128a29e",
+   "note": "The ground says it 'ranks among the […]', and the line says the same."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, a male: 22–24 cm",
+   "key_sha256": "9b0e20df1afd2ec53cc0cc7be38d4f513b20c98311b426109d2ea595dcf1570b",
+   "note": "The ground gives 'his length of […]' for the male. The figure, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, a female: 17–18 cm",
+   "key_sha256": "bba13b27265f3fad585ecf7d6a1aa35c22bb0ca989df16bccb3a236e4cb3cd18",
+   "note": "The ground says the female is '17–18 cm […]'. The figure, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, approximately: 31–40 cm",
+   "key_sha256": "b623c2f31b5a2336e16f81ab9d427a548f1134bdf7c72126a56ad19cadf687f2",
+   "note": "The ground says 'Its wingspan is […] ... approximately'. The span, unit and hedge all match.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a male: 64 g",
+   "key_sha256": "d01b2016f962dec178785c9731158b0079688053fa3830d50043d8267c78670b",
+   "note": "The ground gives the male's \"weight of 64 g\"; the line matches the number, unit and sex.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a female: 41.5 g",
+   "key_sha256": "c1588c0c71d58beb5027fc331047596779ec5bf19d9ad4e84296717f1c06e489",
+   "note": "The ground says the female is \"weighing 41.5 g\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "w-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The largest males: up to 82 g",
+   "key_sha256": "2685e1f5a6491209cfa8ba7321e1a74a5dac7ba832b072330575a2c5f19acd47",
+   "note": "The ground says \"the largest males […]\"; the line keeps \"up to\" and the figure.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "w-min",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The smallest females, as little as […]",
+   "key_sha256": "efdd41ca345605bc33e709962fc379447eb41298dac268797b48118b976ae40e",
+   "note": "The ground says \"The smallest females […]\". The line keeps \"as little as\", which carries the sense of a lower bound, and the figure."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "heavy1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male is 50% heavier than a female.",
+   "key_sha256": "9555dd6096ff1b9ab94cadab1cbb893bd40f0a937b3f0c06bba3ebd72ea70930",
+   "note": "The ground says \"Males are 50 […]\"; the line says no more.",
+   "rests_on": [
+    "wp:Description/p4/s5"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "heavy1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another passage of the same article gives other weights: 65 to 80 g for males and about 35 g for females.",
+   "key_sha256": "a1dc265d1188958200a6f7ae0b083766592b986ebcd8170ffa3532db545eec6a",
+   "note": "The ground gives \"males weighing between […]\", and the line keeps \"about\". The ground is a sentence of the Wikipedia article, but whether it is a different passage of the same article cannot be checked from this ground alone.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is black all over but for the red shoulder and a yellow bar on the wing. The female is a plain dark brown.",
+   "key_sha256": "8baa4f6466b1712ab4b547c07cfd603fbc34f43bca43777f3a7c873e9dbb093a",
+   "note": "The ground says \"the male is […]\"; \"plain\" is a fair word for \"nondescript\".",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds look like the female, though paler underneath. The grown bird’s feathers come only at thirteen to fifteen months of age: in the year after its birth, once that year’s breeding season is over.",
+   "key_sha256": "fea910dd58496f8001f5a2304fb80817b3ccbf635217e7cad07c127b7a9d36ae",
+   "note": "The grounds say \"Young birds resemble […]\"; the line restates both."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in open, grassy places. It generally likes wetlands best: marshes of fresh water and of salt water, above all where cattail grows.",
+   "key_sha256": "5f765f880035c0e387ad591a638fa0ad32b6a98f9c588c1696ab4b18823d3514",
+   "note": "The grounds say \"inhabits open grassy areas\" and \"generally prefers wetlands ... both freshwater and […]\". \"Generally\" is kept, and \"above all\" fairly renders \"particularly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dry uplands have it too: meadows, old fields and prairies.",
+   "key_sha256": "8d0704c8de31c75d9bbc94e774456b4ee4fc46dfdedfae700f60bbbe7378b3fd",
+   "note": "The ground says \"also found in […]\"; the line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where there is not much water it lives in open fields, often farmland, and in thin deciduous woods.",
+   "key_sha256": "4e829ee063b9655eb1b7199f01c1c00260b019e5e9c8197ed6b4b92380275259",
+   "note": "Matches \"areas without much water... open fields – often […]\", and the hedge \"often\" is kept."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season swamps hold the nesting birds most densely. Yet the greater part nest in uplands, because there is so much more upland.",
+   "key_sha256": "44c85141572bd34689bb68bd8beb06e968f44777ba85e10f60eb7357d0fb8238",
+   "note": "Matches \"highest concentrations of nesting... are found in […].\"",
+   "rests_on": [
+    "wp:Preferences_by_habitat_types_during_the_breeding_season/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study in Wood County, Ohio, from 1964 to 1968, found territorial males 2.89 times as dense in wetland as in upland.",
+   "key_sha256": "b40b797f5834e74ce360a2afc154def8cf86d27eccd90dadf3c3a2ea5f6e95ed",
+   "note": "Place, years (1964–1968), figure 2.89 and the territorial-male density comparison all match the sentence."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book finds it spread through low or wet thickets and fields, swamps and marshes.",
+   "key_sha256": "aaf86b604d49e1fc15b46e913a972b412091f941888e2e3ee0a09a180476872c",
+   "note": "The ground cites Coues, Key to North American Birds, 1903, and gives \"general dispersion in low or wet thickets or fields, swamps, and marshes.\"",
+   "rests_on": [
+    "flocks"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both plants and animals, plants mostly: weed seeds, and grain left as waste, such as rice and corn. Small animals, insects among them, make up about a quarter, and a good deal more when it breeds.",
+   "key_sha256": "de7b6abf12990dabf937c77fdd3d4164d74e5dc1dd107b901b73b463aae2ada3",
+   "note": "Matches \"omnivorous\", \"primarily on plant materials\", \"seeds from weeds […]\" and \"about a quarter... considerably more so […]\"; the hedges are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ohio’s nesting birds, about 8 million of them, and their chicks probably eat over 5.4 million kilograms of insects in one breeding season.",
+   "key_sha256": "78e713b5d5827711d70ff7783d7fd68632e645453794e580e5edd917370d6c97",
+   "note": "Keeps \"approximately 8 million\", \"probably\", \"more than 5.4 […]\" and \"during the breeding season.\"",
+   "rests_on": [
+    "wp:Positives:_weed_control_and_harmful_insects/p3/s1"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes insects best, such as flies, moths, butterflies, damselflies and dragonflies. But it also takes spiders, worms, molluscs, snails, frogs, carrion and eggs.",
+   "key_sha256": "da63ce2593304559928c3fcfef3b135c6c38d6e2d201681f36ed6b59e2ad7af1",
+   "note": "Matches \"prefers insects, such […].\"",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It picks insects off plants or catches them in the air. Sometimes it opens holes in the bases of water plants with its small beak, to get at insects hidden inside.",
+   "key_sha256": "18473b9cb03c3351d4692dfd0603f209dd1c37e2096b5083394ed0ff539d0dbc",
+   "note": "Matches \"picking them from […]\" and \"Sometimes... exploring the bases […].\""
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats corn while the grain ripens. Once the grain is hard it is fairly safe: the bird’s beak and gut are not made for whole, hard corn.",
+   "key_sha256": "e6eb7d69bba8bc461d0d29f27ee17e7f63ec272eafbdbe98759c44531cc3df2d",
+   "note": "Matches \"feeds on corn […].\""
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blackberries, blueberries and other fruit are eaten when in season.",
+   "key_sha256": "2fa8db52d214dc54791aacc077d88f35fc3193e6c104b4de8e5daae5af1029f5",
+   "note": "Matches \"In season, red […].\""
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 11–12 days",
+   "key_sha256": "08588e7eb6ff4b375eda02190f051d281bb59989a932e6447cf98eeb56686ee8",
+   "note": "\"hatch in 11 […]\" after incubation matches 11–12 days.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days in the nest after hatching: 11–14 days",
+   "key_sha256": "1da53a62da196bc83bfa58f0323ed94b3f201c1df23dc23183717df8a6e03fb6",
+   "note": "\"ready to leave […]\" carries 11–14 days in the nest after hatching.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three eggs or four make a clutch; five are rare. The eggs are pale bluish green, with marks of brown, purple or black, most of them round the larger end.",
+   "key_sha256": "6edd1805cc32945674ca093eb0148436c5d4a70306ada42c14e7ac85fa7be882",
+   "note": "\"three or four […]\" and \"pale bluish green […]\" match the line."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book counts 2 to 6 eggs, usually 3 or 4.",
+   "key_sha256": "0bea9679ddccc4da9590b10e76d0fb648106ca1288945e184f3dc2cb5189ae0d",
+   "note": "\"Eggs 2–6, usually 3 or 4\" from Coues, Key to North American Birds, 1903, which is a book of that year.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest all by herself, in three to six days: a basket made of mosses, sedge and grasses, lined with mud and tied to the grasses or branches around it.",
+   "key_sha256": "3fc9519e7a1b253807746a194b974163631330df3af7972fd17b83543487af04",
+   "note": "\"constructed entirely by […]\" and \"a basket of […]\" match the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sits among cattails, rushes, grasses or sedge, or in an alder or willow bush, from 7.6 cm to 4.3 m above the water.",
+   "key_sha256": "0179cf3679341f39847c98850e26695cbb70ff0c47a5c519fe234d251028d6bd",
+   "note": "\"built in cattails […]\" and \"7.6 cm (3.0 […]\" match the line."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs. The chicks hatch blind and naked.",
+   "key_sha256": "491eade21ae6b832b529b634bccfe486baf60332ab4f4d570223047545113b42",
+   "note": "\"incubated by the […] \"hatched blind and naked\" match the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "care1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each season a pair brings up two or three clutches, and builds a fresh nest for every one.",
+   "key_sha256": "e357ddf16c97d80b5a2e97d49323cc806c5039d4a846ab1ff0f8cb1e8dce3e4c",
+   "note": "\"Pairs raise two […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "harem",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females one territorial male may defend: up to 10 females",
+   "key_sha256": "f5bc46c719e66cf5d5de2816b3e78a69cdf493089b4aa1eaa45cf41c4dea8c04",
+   "note": "\"territorial males defending […]\" keeps the \"up to\"; the line's \"may\" adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "age",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Longest life known in the wild: 15.8 years",
+   "key_sha256": "cbe244b0692aa30368c2586decf8f079e6fa0e1420b49e44f184a3917dcbed13",
+   "note": "\"maximum longevity ... in the wild […]\" matches the longest life known in the wild.",
+   "rests_on": [
+    "wp:Territorial/p3/s1"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It defends its territory fiercely against other animals, and attacks even birds much bigger than itself. In the breeding season males swoop at people who come too close to the nests.",
+   "key_sha256": "5d7e4e3ac50147c0879012bb325bf32ef1e5c47a0953fcb76938b6fc1f4a1813",
+   "note": "Matches 'aggressively defends its […]' and 'males will swoop […]'. 'Come too close to the nests' is a fair plain rendering of encroaching on the nesting territory.",
+   "rests_on": [
+    "wp:Territorial/p1/s1",
+    "wp:Territorial/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males perch high, on telephone lines, fences, bushes and trees, where they are easy to notice. Females tend to keep low, moving through the plants and building their nests.",
+   "key_sha256": "78871a9a2ddc2c0101cd454a1eea94a746025affd47f3e1d87005c8c053d6c80",
+   "note": "Matches 'perch in high […]' and 'Females tend to […]'."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a throaty call, and a whistle that is high and slurred. The female sings too, typically a scolding chatter.",
+   "key_sha256": "d4dab66bd92d3c62e4907a61f1b5bbaeeab5d02049d24c162c5d3acf7858c39f",
+   "note": "Matches 'calls … are a throaty […]' and 'The female also […]'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the usual note is a guttural “chuck”, and in the breeding […] “creaking chorus” makes a medley beyond describing.",
+   "key_sha256": "44c0390052c038420068f50ed5a6c81ffb6a8352cc1ba69776b3b9b684003ec0",
+   "note": "Matches 'The usual note is a guttural chuck; in the breeding […] “creaking chorus” makes an indescribable medley', from Coues's 1903 book.",
+   "rests_on": [
+    "voice"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It breeds from Newfoundland and Alaska in the north down to Florida, Mexico and Guatemala. Farther south there are cut-off populations in the west of El Salvador and the north-west of Honduras and of Costa Rica.",
+   "key_sha256": "86c63e7c410f498118162571a2fa84d3da7507ac641103f82880ffe1fab9bc47",
+   "note": "The sentence gives 'with isolated populations […]' but does not say they lie 'farther south'. The rest matches 'breeds from Alaska […] … Mexico, and Guatemala'."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is spread widely over North America, but not in dry desert, on high mountain ranges, or in arctic or thickly wooded regions.",
+   "key_sha256": "ec52c0963834954e1cb004c6d862f71fcc3c444d10b07ed2e4eaf808c19bb295",
+   "note": "Matches 'widely spread throughout […]'."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that breed in the north, in Canada and the border states of the United States, fly south for the winter. Those near the Gulf and Pacific coasts, and the birds of Middle America, stay all year.",
+   "key_sha256": "5b22688d249f253e080a82a37320f5672f42f527817220ba32af15320cd15afe",
+   "note": "Matches 'breed in the […]' and 'populations near the […]'.",
+   "rests_on": [
+    "wp:Migration/p1/s1",
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it may be found as far to the north as British Columbia and Pennsylvania.",
+   "key_sha256": "42fcf4dc249811b7a2b65ae619164fa161db5f875fbf7e0fb61b298cdbeff980",
+   "note": "Matches 'It may winter […]', and the hedge 'may' is kept."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "trip",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How far many birds of the northern United States migrate: about 1,200 km",
+   "key_sha256": "272ad3e38ac1c520bd5a1a9af8d042aefcd49266d1ddbe5f1dbefc40be74d811",
+   "note": "The source says 'migrate nearly 1,200 km', which means just under that figure. 'About 1,200 km' loosens this and could be read as possibly more."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is among the most numerous and most widespread birds of North America, and not much has been done to shield it from the loss of habitat and the growth of towns.",
+   "key_sha256": "85139c948d9c76ad81866deaeaac8c5fb1ae0eb126b5c8b6bfa6e305d17b76dd",
+   "note": "Matches 'one of the […]'.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can live in many kinds of places, and many populations get over the loss of natural habitat. But it thrives in wetlands, and as natural wetlands are destroyed its numbers are likely to shrink.",
+   "key_sha256": "118885c9343483677bd66482a996e890d78bad92a284bfa51d8c0ad0ac5c4d18",
+   "note": "Matches \"can survive in […]\", and \"thrive in wetland areas … their population is […]\"."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "A study in Illinois found that the population doubled from 1908 to 1958. In Ohio the breeding populations fell markedly between 1966 and 1996.",
+   "key_sha256": "b2e00d6d0125da928b318f059cec6511f474030d341aca80670c7bdc650110af",
+   "note": "The grounds say only \"the reproductive populations […]\", and the nearest state they name is Illinois. Ohio is never named, so the line adds a place."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Under a law of 1918, its Migratory Bird Treaty Act, the United States protects the bird. Even so it may be killed when it preys, or is about to prey, on crops, livestock, wildlife, or trees that were planted for ornament or shade.",
+   "key_sha256": "1ed07b81a112d224b8d58db3727d155f343c14c9477cd62fccedb7b47a9ff9e5",
+   "note": "The grounds call the Act \"a formal treaty […]\". Calling it the United States' own law (\"its Migratory Bird Treaty Act\") can be read as more than that. The rest matches the quoted exception \"ornamental trees or […]\"."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It can lay farm fields waste; sorghum, sunflower, rice and corn may all be harmed. Yet a writer of 1900, judging by stomach contents, called it decidedly useful: the harmful insects and weed seeds it clears far outweigh the grain it eats.",
+   "key_sha256": "90203fbd68a202b9f8d72b360cba0c4c66e504f0e67993d2bbe065d2b4571fab",
+   "note": "The grounds say \"elimination of harmful […]\"; the line's \"weed seeds\" is not quite the same thing. The rest matches \"can devastate farm fields\", \"may also cause harm\", \"Beal (1900)\" and \"decidedly a useful bird\"."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One of its names in a 1903 book is “Maize-thief”. At other seasons, the book says, the “maize-thief” is harmless, if not positively useful.",
+   "key_sha256": "a9ccddcfba4477478914e162ff05dfcfcf80cd0644fa261f1b10efa1764b1100",
+   "note": "Coues 1903 lists \"Maize-thief\" among the names, and on p. 469 says \"At other seasons the 'maize-thief' is innocuous, if not positively beneficial\".",
+   "rests_on": [
+    "H:s",
+    "food"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As early as 1667 the settlers of Massachusetts Bay passed laws against blackbirds, to save their corn. One law, by Henry David Thoreau’s account, made every unmarried man of a town kill six of the birds; until he had, he could not marry.",
+   "key_sha256": "b459123116ae3535a01ad5fb81c5e1fcf80e1eb00a9421fdd3f6a56865186478",
+   "note": "Matches \"As early as […] … mitigate damage to corn\" and Thoreau's account that \"each single […]\".",
+   "rests_on": [
+    "wp:Pest_control_history/p1/s1",
+    "wp:Pest_control_history/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The plan failed: blackbirds breed much faster than people marry.",
+   "key_sha256": "0e060e74d2921a96707e44a4b34bb6bd4910330800ce38a29994ab5076a0e478",
+   "note": "Matches \"blackbirds reproduce at […]\".",
+   "rests_on": [
+    "wp:Pest_control_history/p1/s3"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the winter that ran from 1975 into 1976, a roost of mixed kinds of birds in western Tennessee, near Milan, grew to 11 million birds. Red-winged blackbirds were seen resting in it.",
+   "key_sha256": "17f5c84d53f8a96d3f3c1feb8f48dadadb513169d766c0b9bb072baf5e43e0d8",
+   "note": "Matches \"In the winter […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: in August and September it gathers in immense flocks.",
+   "key_sha256": "fc3d1c7decd800bd4a88b74c718c433ccee81dae82cb8bcef61938f8fb442311",
+   "note": "Coues 1903, p. 469: \"the Blackbird collects in August and September in immense flocks\"."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says its nest is lined with finer grasses, sometimes with hair, and now and then with snake skins.",
+   "key_sha256": "2b3da4ea92ce2e02c815f00e36d2f7c46ba6518971816b97087935993a9515c4",
+   "note": "Coues 1903, p. 469: \"lined with finer grasses, sometimes hair, occasionally snake skins\"; the line keeps both hedges.",
+   "rests_on": [
+    "lining"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus gave it its formal description in 1766, under the name Oriolus phoeniceus. In 1816 Louis Pierre Vieillot moved it, together with the rest of the American blackbirds, into the genus Agelaius.",
+   "key_sha256": "245b8acedac80033a57379e94dafcf7dc9233cf6b4635bdcb23285d3488f9fd3",
+   "note": "Grounds: \"formally described as […]\" and \"later moved with […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Agelaius comes from an Ancient Greek word, agelaios, that means “gregarious”. Phoeniceus is Latin for “crimson” or “red”.",
+   "key_sha256": "c8fc971eb0ea3d74b8b2ddab7c5b6e2cfb3695c40be1e81ac364bd837d9b3843",
+   "note": "Grounds: \"Ancient Greek agelaios […]'\" and \"phoeniceus, is Latin […]'\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book adds that this red was a colour the Phœnicians brought into Greece.",
+   "key_sha256": "fdb5a3c4caf0a74b9c0346cc4eea4ff686e70f23d00bc8a2f4fd26e2cfea2634",
+   "note": "Coues 1903 gives \"red, of a color introduced in Greece by the Phœnicians\". The source kind and year shown are a book of 1903."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its Lakota name, wabloša, means “wings of red”.",
+   "key_sha256": "a236e18288283c7ce168425875c33926d69a6d935d1df65277742a78f7e2bc8b",
+   "note": "Grounds: \"In the Lakota language ... the bird is […]')\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p4/s1"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its English names in a 1903 book are Marsh Blackbird, Swamp Blackbird, Maize-thief and Hussar.",
+   "key_sha256": "48394f4623fbd532d73100d975b0ee0017954c14e3c7b1bc3df3313036d90f23",
+   "note": "Coues 1903 lists \"Marsh Blackbird. Swamp Blackbird. ... Maize-thief. Hussar.\" among the names. \"Among\" correctly leaves out the others.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its subspecies number from 20 to 24, depending on the authority followed. Most look much alike.",
+   "key_sha256": "ce91fcef61236925deaa155bf901d8207a780b0195317335390f06c8f8337662",
+   "note": "Grounds: \"Depending on the […].\"",
+   "rests_on": [
+    "wp:Subspecies/p1/s1"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both figures are from one experiment.",
+   "key_sha256": "572bb28f9c7bcbf1a18b56a69ce5e04de0f691cea8253c06b35ec8ffa7b4db1e",
+   "note": "Both 64% and 8% come from the one sentence \"When the red […]\".",
+   "rests_on": [
+    "wp:Role_of_wing_spots/p1/s3",
+    "wp:Role_of_wing_spots/p1/s3"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”.",
+   "key_sha256": "5736687bd5ad1f33e9f1e9a2d58cce6aa7703cc597e6f895c4e315c79385e6cf",
+   "note": "The picture under \"insects\" is delapouite/flying-beetle, and the reader held it to be a stand-in. The line rightly calls it a beetle standing for insects, and the grounds name \"insects and other […]\" in the diet.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a 1903 book that says “Temperate N. Am.”: Canada and the main part of the United States, each whole. Alaska, Mexico and Guatemala, where Wikipedia’s article has the bird breeding too, are not filled; the line below names them.",
+   "key_sha256": "6e714c8622e278b6979cc0d7871fea55211c534698f636f66d14cd72f5a058e2",
+   "note": "The Wikipedia sentence does name Alaska, Mexico and Guatemala as breeding lands, and the note discloses the whole fill. But the book limits the range to \"N. to lat. 62°, but chiefly E. of the Rocky Mts.\", so glossing \"Temperate N. Am.\" as all of Canada can read as more than the book says."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red shoulders",
+   "key_sha256": "aa587ecbb64269a796ba757acc9857123e76ad45caa71a1cf82d6cefda8084a2",
+   "note": "Most of what stands under the title is about the red shoulder patches (\"distinctive red shoulder […]\", the dye experiment, the threat signal, Fig. 316 of the male). The title claims nothing beyond that."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1c8c51ef9c2b70632890c441eaf22cee4436663e0eafe0653a56a9b092e16b16",
+   "note": "The title stands over lengths, wingspan and weights ('17–18 cm', '22–24 cm', 'between 31 and […]', '64 g', '41.5 g') and over plumage ('all black with […]', 'nondescript dark brown', 'Young birds resemble […]'). 'Size and look' claims nothing beyond these."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The card prints 'nest: bowl', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice, in Wikipedia’s words",
+   "key_sha256": "a8f6c35ea002854488838cb6822ce43e68f992b625636dc9bd592aad2013e266",
+   "note": "The block under it is Wikipedia's own sentence on the male's song ('a scratchy oak […]'), so 'Its voice, in Wikipedia's words' is accurate. Cutting the quote short does not make the label claim more.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "3accb0f0f865814097b3520a9824099ea90b0ee6bfb050846b2c4a4c69c9bff9",
+   "note": "The title stands over territorial and perching behaviour ('aggressively defends its territory', 'perch in high places'), polygyny, longevity and calls and song ('throaty check', 'scolding chatter', Coues 1903 'guttural chuck'). 'Behaviour and voice' claims nothing beyond these."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It breeds from Newfoundland and Alaska in the north down to Florida, Mexico and Guatemala. There are also cut-off populations in the west of El Salvador and the north-west of Honduras and of Costa Rica.",
+   "key_sha256": "7bde80aa3af6b9071bf557703ecd10aa87d30e02d2dc93b1cfa4a29d9a08cff5",
+   "note": "Matches \"breeds from Alaska […]\". The only change is that the Gulf of Mexico is left out, and leaving things out is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Many birds from the north of the United States, above all from the Great Lakes, travel nearly 1,200 km on migration.",
+   "key_sha256": "1a0ce2fea1f414b17be6fecd7327b86fe26d32449b909ac1284c2cf574646afa",
+   "note": "\"Numerous birds from […]\" is rendered faithfully, and the hedge \"nearly\" is kept.",
+   "rests_on": [
+    "wp:Migration/p1/s9"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A study in Illinois found that the population doubled from 1908 to 1958. In Ohio the breeding populations fell markedly between 1966 and 1996.",
+   "key_sha256": "e9da437ba5e73d8dc1d8b666d2ee3f7fae80ede032a24cd00c5d53bc3a70810d",
+   "note": "\"populations doubled between […]\" in Illinois and \"between 1966 and […]\" for Ohio are both carried.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1",
+    "wp:Conservation_status/p4/s1",
+    "wp:Conservation_status/p4/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A treaty that Canada and the United States made in 1918, later widened to take in Mexico, protects it by law in the United States; its name is Migratory Bird Treaty Act. Even so it may be killed when it preys, or is about to prey, on crops, livestock, wildlife, or trees that were planted for ornament or shade.",
+   "key_sha256": "956878121ba12dfd11d77e7e8aaed384d51d8c616b267ff4af490875dd24f94f",
+   "note": "The grounds carry the 1918 Act as \"a formal treaty […]\". They also carry its \"legal protection in […]\" and the killing exception for \"ornamental trees or […]\"."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It can lay farm fields waste; sorghum, sunflower, rice and corn may all be harmed. Yet a writer of 1900, judging by stomach contents, called it decidedly useful: the harmful insects and the seeds of herbs it clears far outweigh the grain it eats.",
+   "key_sha256": "6dc2e029286de3a314d8d8b8e0be30ef1f8a0a509690606e5353aaabe675c6d5",
+   "note": "\"can devastate farm fields\" and \"may also cause […]\" support the first sentence. Beal (1900), \"Judging by stomach contents ... decidedly a useful bird\", and the service of \"elimination of harmful […]\" from grain support the rest. \"A writer of 1900\" fits \"Beal (1900)\".",
+   "rests_on": [
+    "wp:Negative_aspects:_consumption_of_cultivated_grains/p1/s1",
+    "wp:Negative_aspects:_consumption_of_cultivated_grains/p1/s3",
+    "wp:Positives:_weed_control_and_harmful_insects/p2/s1",
+    "wp:Positives:_weed_control_and_harmful_insects/p2/s2",
+    "wp:Positives:_weed_control_and_harmful_insects/p2/s3"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a 1903 book that says “Temperate N. Am.”. For those words Canada and the main part of the United States are each filled whole, which is more land than the book means. Alaska, Mexico and Guatemala, where Wikipedia’s article has the bird breeding too, are not filled; the line below names them.",
+   "key_sha256": "9d235215e1f47df389fb0d24729bc6ab20f42a8ff6f63dd29a306ba5c024217d",
+   "note": "The map rule gives \"Lives: Canada, United States (main part)\" from Coues 1903's \"Temperate N. Am.\". That fill is more than the book's \"N. to lat. 62°, but chiefly E. of the Rocky Mts.\", and Mexico and Guatemala, both named in the breeding sentence, are not filled. Alaska is not in the filled list, though the picture's 147° W edge leaves slight uncertainty about how it is drawn."
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "w-min",
+   "kind": "fig",
+   "round": "801",
+   "verdict": "true",
+   "line": "Smallest females, down to: 29 g",
+   "key_sha256": "fbdc8da3296bcb4f3916b977772a64be5a1270bc05554a477f4ebccb16032873",
+   "note": "\"The smallest females […]\" is carried by \"Smallest females, down to: 29 g\". The number, the unit and the sex match, and \"down to\" keeps the sense of \"as little as\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "The eggs are pale bluish green, with marks of brown, purple or black, most of them round the larger end.",
+   "key_sha256": "fd2b4e2ae27bc5f631475c06cf8d047cd6b9bac966eb916a610a1672c5e165a0",
+   "note": "The line follows \"pale bluish green […]\" closely.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The book says “Temperate N. Am.”: the temperate part of North America. For those words the map fills Canada and the main part of the United States, each whole.",
+   "key_sha256": "5a09d1c30d95b2084a54edb13badb543549ad68d51572ce23c732b173978f9a1",
+   "note": "The book limits \"Temperate N. Am.\" with \"N. to lat. 62°, but chiefly E. of the Rocky Mts.\". Filling Canada and the main United States each whole goes past those words, and this line does not say so.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "A 1903 book says “Temperate N. Am.”. For those words Canada and the main part of the United States are each filled whole, which is more land than the book means. Alaska, Mexico and Guatemala are filled for one sentence of Wikipedia’s, which has the bird breeding from Alaska south to Mexico and Guatemala; each is filled whole. The small cut-off populations farther south, named in the line below, are not drawn.",
+   "key_sha256": "eaa76d0a62db3f751d4bad7fa3c31f5a916e8f733eeaf71102f8b372ab0ca2e1",
+   "note": "The note says the whole fills of Canada and the United States are \"more land than the book means\". It reports \"It breeds from Alaska ... south to ... Mexico, and Guatemala\" rightly and says the isolated populations are not drawn, as the map description shows.",
+   "rests_on": [
+    "range",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “Alaska”.",
+   "key_sha256": "9b6bda81bdf75e584feb3726a4462ed4f871e1e49ac8859e5a6b6a806fb5e4d2",
+   "note": "\"It breeds from […]...\" says the bird breeds in Alaska, which carries a fill under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”.",
+   "key_sha256": "6adbe027e80ee418649a305e6c580705a9408694dcb4fffe0042afb3320cb442",
+   "note": "\"south to Florida […]\" names Mexico within the breeding range, which carries a fill under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guatemala”.",
+   "key_sha256": "aa8144b3cf524ff6ecb952380ab45889f3f753a99c943364b6cb1a543aaeb860",
+   "note": "\"south to ... Mexico, and Guatemala\" names Guatemala within the breeding range, which carries a fill under Lives.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "922d52c3888775f1375c59ac90e9303dddf7b7a53ad55bf292050cae7589c4cb",
+   "note": "\"It is a […]\" agrees with \"least concern\" and gives no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "989502f51395dd7c9f404d1646e22dfc90dda247b49e069429cdfe350012a854",
+   "note": "The status \"listed as Threatened […]\" belongs to the rusty blackbird, another bird, not to this one.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ea27ecb92c64ea92fddbb67f4cfe0f1f5c31676bc38419116a49e7b4c4a1204c",
+   "note": "The \"Migratory Bird […]\" is protection under law, not a Red List status.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "The red shoulders",
+   "key_sha256": "3778788fcd12c45bc90d1baaf3748f9fc82491228214028b9f7fdb62ea1404ba",
+   "note": "Most of what stands under the title is about the red shoulder patches […]: the name, the threat signal and the dye experiment (64% vs 8%). The abundance claim is not about the shoulders, but the title asserts nothing the grounds contradict.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Role_of_wing_spots/p1/s5",
+    "wp:Role_of_wing_spots/p1/s1",
+    "wp:Role_of_wing_spots/p1/s3",
+    "wp:Role_of_wing_spots/p1/s3",
+    "wp:lead/p2/s1",
+    "cap316"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0db149376d4fc63064a41f236bf1198018cf864a9e61316d14c4f870c8577616",
+   "note": "Everything under the title gives lengths, wingspan, weights and plumage ('male is all […]'), so 'Size and look' fits it.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p4/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s6",
+    "wp:Description/p4/s5",
+    "wp:Description/p4/s4",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "4f8562b7fed92d5b4f45e764212ebbc10a02971c5cb46fe3ae258481ed921186",
+   "note": "The figure is 'three or four […]', taken from 'A clutch consists […].' The title names exactly that.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "0075f5dffddbf5b20eb314f97a65d54e3c23d414325e7e3cd6c69be87b4feb74",
+   "note": "Under the title are polygyny, territorial aggression, song and calls, which fit 'Behaviour and voice'. Longevity (15.8 years) is neither behaviour nor voice, but the title claims nothing against the grounds.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Territorial/p3/s1",
+    "wp:Territorial/p1/s1",
+    "wp:Territorial/p1/s2",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s3",
+    "voice"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "which",
+   "kind": "say",
+   "round": "802",
+   "verdict": "true",
+   "line": "The book says “Temperate N. Am.”: the temperate part of North America. For those words the map fills Canada and the main part of the United States, each whole, which is more land than the book means.",
+   "key_sha256": "9191cd5ac370d3b8e65ff46ad2780799a0dedac23721b6268b0e96b016219cf0",
+   "note": "The book's words \"Temperate N. Am., N. to lat. 62°, but chiefly E. of the Rocky Mts.\" bear out both the gloss \"the temperate part of North America\" and the claim that filling all of Canada and the United States is more land than the book means. The grounds do not show the map itself, so the line's account of what the map fills is taken as the page's own statement.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "which",
+   "kind": "say",
+   "round": "803",
+   "verdict": "doubt",
+   "line": "The book says “Temperate N. Am.”: the temperate part of North America. For those words the map fills Canada and the main part of the United States, each whole, which is more land than the book means.",
+   "key_sha256": "988806378e5237fa49922a73bcf715fae5b42cabe76394705edc167fb83c97d1",
+   "note": "The book's 'Temperate N. Am., N. to lat. 62°, but chiefly E. of the Rocky Mts.' does mean less than all of Canada, and the map lists 'Lives: Canada, United States (main part)'. But the grounds do not show that those two fills come from the words 'Temperate N. Am.' in particular, since the same list also fills Alaska, Mexico and Guatemala. So the line's tie of 'those words' to those fills is not clearly carried.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "which",
+   "kind": "say",
+   "round": "804",
+   "verdict": "true",
+   "line": "The book says “Temperate N. Am.”: the temperate part of North America. For those words the map fills Canada and the main part of the United States, each whole, which is more land than the book means.",
+   "key_sha256": "2ca32b81b2a75fa3ec385737958f9a1484b255791c332ec646838b6b4bc353a1",
+   "note": "The book does print “Temperate N. Am.”, and the legend shows those words filling Canada and the United States (main part) whole. The book itself limits the range (“N. to lat. 62°, but chiefly E. of the Rocky Mts.”), so a fill of all Canada, with the picture reaching 86° N, is more land than the book means.",
+   "rests_on": [
+    "range"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "811",
+   "verdict": "true",
+   "line": "A 1903 book: the usual note is a guttural “chuck”, and when the birds are breeding the “creaking chorus” makes a medley beyond describing.",
+   "key_sha256": "763d042b201b56ebc253ec7959276e922cca477ed94ea42e98679a09ed20b8ae",
+   "note": "The grounds say \"The usual note is a guttural chuck; in the breeding […] 'creaking chorus' makes an indescribable medley\" and cite Coues, Key to North American Birds, 1903. \"When the birds are breeding\" and \"beyond describing\" are plain rewordings, and the source kind and year match.",
+   "rests_on": [
+    "voice"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "811",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "81109445d863ddd1591368bccc8d6bc2444185571d418ba7dcd9a37ed9bea326",
+   "note": "Under the title are polygyny (\"defending up to […]\"), territorial attacks and swooping, the male's song, the calls and the female's song, which are all behaviour or voice. The one exception is the longevity figure (\"15.8 years\"), which is life history, but the title adds no claim the grounds do not carry.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Territorial/p3/s1",
+    "wp:Territorial/p1/s1",
+    "wp:Territorial/p1/s2",
+    "wp:Vocalizations/p1/s2",
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s3",
+    "voice"
+   ]
+  },
+  {
+   "bird": "Agelaius phoeniceus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "A sprouting seed stands for “seeds”, a sack beside a heap of loose grains for “grain”, a flying beetle for “insects”.",
+   "key_sha256": "a37e1a5690fa70e5c1f668a622e40a250d793c125028d33e1aa5af679e9685b5",
+   "note": "The reader's notes carry each picture: \"a bean or seed that is sprouting\", \"a tied sack ... and next to it a heap of loose grains\", and \"a scarab beetle ... wings spread\" (icon flying-beetle). Each picture sits under its word (seeds, grain, insects), and all three words come from the diet sentence.",
+   "rests_on": [
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2",
+    "wp:Diet/p1/s2"
+   ]
+  }
+ ]
+}

@@ -407,7 +407,10 @@ test('the import refuses a larger picture with more pixels than the scan, and on
 test('the import holds an enlarged picture to its upscaler: named whole, twice at most, and within the bounds', needsPython, async () => {
     // Where the pack has an enlarged picture, that one; and a made-up record of one either way, which
     // is enough for the import: it reads the record and the file's bytes, and no pixel.
-    const plain = some(plate => plate.large && !plate.large.upscaled, 'with a larger picture from its scan')
+    // One of even sides, so that a scan of half its size gives exactly its size again, and of a scan that is under no
+    // licence, which an enlarged picture may not be (below).
+    const plain = some(plate => plate.large && !plate.large.upscaled && !plate.licence && plate.large.size.every(side => side % 2 === 0),
+        'with a larger picture from its scan, of even sides, under no licence')
     const upscaled = { ...UPSCALER, factor: FACTOR, small: { mean: SMALL_AGAIN.mean / 2, worst: SMALL_AGAIN.worst / 2 } }
     const { size } = plates[plain].large
     const half = [Math.ceil(size[0] / 2), Math.ceil(size[1] / 2)]
@@ -454,6 +457,35 @@ test('the import holds an enlarged picture to its upscaler: named whole, twice a
     }
 })
 
+// A plate that was edited after the cut: what its card shows is the edit's picture, and a larger picture is the
+// cutter's cut-out alone, which is the plate as it was before the edit (with its painted scene, its frame or the
+// hard edge of its perch). So such a plate has none, in the records, in the pack and in the credits, and the
+// import refuses one. The six edited plates of the pack each had a larger picture of the plain cut until their
+// edit came into the pack; on a phone their pages would have drawn the scene that the card no longer shows.
+test('a plate that was edited after the cut has no larger picture, and the import refuses one', needsPython, async () => {
+    const edited = Object.keys(everything).filter(id => everything[id].edit)
+    assert.ok(edited.length > 0, 'no plate of the records was edited after the cut')
+    assert.deepEqual(edited.filter(id => everything[id].large), [], 'a record with an "edit" and a "large"')
+    assert.deepEqual(edited.filter(id => ids.includes(id)), [], 'a larger picture of an edited plate in the pack')
+    assert.deepEqual(edited.filter(id => credits[id]?.large), [], 'the credit of an edited plate says that it has a larger picture')
+
+    // The import, on an edited plate of the pack: as it is it passes, and with a larger picture under its name
+    // (here another plate's, which is pinned as it is) it is refused for that alone.
+    const id = edited.find(key => plates[key])
+    assert.ok(id, 'no edited plate is in the pack')
+    const asItIs = await importOf({ [id]: plates[id] }, { mode: [] })
+    assert.equal(asItIs.code, 0, asItIs.stderr)
+    assert.equal(asItIs.credits[id].large, undefined)
+    const plain = some(plate => plate.large && !plate.large.upscaled, 'with a larger picture from its scan')
+    const withOne = await importOf(changed(id, plate => { plate.large = structuredClone(plates[plain].large) }), {
+        prepare: pictures => copyFileSync(join(largeDir, `${plain}.webp`), join(pictures, 'large', `${id}.webp`)),
+    })
+    assert.notEqual(withOne.code, 0, 'the import passed a larger picture of an edited plate')
+    assert.match(withOne.stderr, new RegExp(`^${id} .*"large": the plate was edited after the cut`, 'm'))
+    assert.doesNotMatch(withOne.stderr.replace(new RegExp(`^${id} .*"large": the plate was edited after the cut.*$`, 'm'), ''), new RegExp(`^${id} `, 'm'),
+        'and for something else as well')
+})
+
 test('a plate that is held back has no larger picture in the pack: the import takes it out, and the check says so', needsPython, async () => {
     const plain = some(plate => plate.large && !plate.large.upscaled, 'with a larger picture from its scan')
     const line = { [plain]: { bird: plates[plain].bird, why: 'a reason, for this test' } }
@@ -496,7 +528,7 @@ wanted = record["fetched"]["rendition"]["sha256"]
 size = next(int(row.split("\\t")[4]) for row in Path("scripts/plates/fetched.tsv").read_text().split("\\n") if row.endswith(wanted))
 scan = next(path for path in Path(folder).rglob("*") if path.is_file() and not path.is_symlink() and path.stat().st_size == size
             and hashlib.sha256(path.read_bytes()).hexdigest() == wanted)
-ex = cutter.cut_out(scan, record.get("cut"))
+ex, _ = cutter.cut_out(scan, record.get("cut"))
 crop = cutter.bird(ex)
 picture = crop.resize(cutter.page_size(*crop.size, most=2), Image.LANCZOS)
 data = cutter.webp_bytes(picture, cutter.quality(picture.size, crop.size))
@@ -533,6 +565,12 @@ test('the cutter\'s check fails on a larger picture that is not the cut of its s
 
         const otherScan = check(changed(plain, plate => { plate.large.scan = [plate.large.scan[0] + 1, plate.large.scan[1]] }))
         assert.match(otherScan.stderr, new RegExp(`^${plain} .*: "large\\.scan": the bird is \\d+ by \\d+ pixels in the scan`, 'm'))
+
+        // A plate that was edited after the cut, with a larger picture pinned: the cut-out alone is not what its card shows.
+        const edited = Object.keys(plates).find(key => plates[key].edit)
+        const ofAnEdited = check(changed(edited, plate => { plate.large = structuredClone(plates[plain].large) }))
+        assert.notEqual(ofAnEdited.status, 0)
+        assert.match(ofAnEdited.stderr, new RegExp(`^${edited} .*: "large": the plate was edited after the cut`, 'm'))
 
         // The stand-in: a plate with a small scan, its cut-out enlarged plainly and pinned as an upscaler's picture.
         const id = some(plate => plate.large && !plate.large.upscaled && !plate.licence && share(plate.large.scan) < UPSCALE_BELOW, 'with a small scan')

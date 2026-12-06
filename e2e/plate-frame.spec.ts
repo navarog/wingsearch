@@ -1,6 +1,7 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { PNG } from 'pngjs'
 import { test, expect, searchBox, tiles, openFilters } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // The frame of the plate on a card's page (src/app/page-plate/plate-frame.ts). A plate's picture is
 // the card's picture box, 446 by 684 pixels, and the bird fills a part of it. The page draws the
@@ -24,13 +25,15 @@ const STEP = 1 / 80
 
 // The plates the tests open. `box` is where the bird is in the picture (left, top, width, height)
 // and `tall` the frame's height in eightieths of its width, as the rule gives it for that box.
-interface Framed { id: number, name: string, box: number[], tall: number }
+// `faint` is for a plate this site edited so that a cut edge fades to nothing: so many rows of the box at
+// that side are too faint for a screenshot to tell from the frame's white, and by the pixels the bird ends there.
+interface Framed { id: number, name: string, box: number[], tall: number, faint?: { bottom: number } }
 // The three widest birds of the pack. The first two are wider than the lowest frame, which is twice
 // as wide as tall: they stand in it with more room above and below.
 const WIDEST: Framed[] = [
   { id: 140, name: 'Greater Roadrunner', box: [73, 195, 355, 152], tall: 40 },
   { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 },
-  { id: 4, name: 'American Bittern', box: [73, 190, 355, 162], tall: 41 },
+  { id: 462, name: 'Indian Courser', box: [73, 188, 355, 166], tall: 42 },
 ]
 // The three narrowest. All are taller than the tallest frame, which is the last step under the
 // picture's own shape: they stand in it with more room at their sides.
@@ -40,8 +43,10 @@ const TALLEST: Framed[] = [
   { id: 369, name: 'Brown Shrike', box: [171, 101, 159, 340], tall: 122 },
 ]
 // Between them: a tall plate whose frame is its own (and whose credit is the longest of the pack),
-// a wide one, and a hummingbird's, which is nearly square.
-const WOODPECKER: Framed = { id: 2, name: 'Acorn Woodpecker', box: [139, 101, 223, 340], tall: 118 }
+// a wide one, and a hummingbird's, which is nearly square. The first is one of the edited plates:
+// the trunk it sits on fades where it was cut, and the last three rows of that are fainter than
+// the white a screenshot is read against.
+const WOODPECKER: Framed = { id: 2, name: 'Acorn Woodpecker', box: [139, 101, 223, 339], tall: 118, faint: { bottom: 3 } }
 const GRACKLE: Framed = { id: 83, name: 'Common Grackle', box: [73, 141, 355, 259], tall: 61 }
 const WOODSTAR: Framed = { id: 2000, name: 'Amethyst Woodstar', box: [88, 101, 326, 340], tall: 84 }
 const ROADRUNNER = WIDEST[0]
@@ -139,12 +144,14 @@ function around(at: Awaited<ReturnType<typeof lie>>, [left, top, width, height]:
  * The box of what is drawn in a picture of the frame, in CSS pixels from the frame's own corner:
  * every pixel that is not the frame's white. The frame's line and its round corners are left out
  * (five pixels at each edge, which is less than half of the narrowest margin).
+ * `perPixel` is how many pixels of the picture make a CSS pixel, each way.
  */
-function drawn(screenshot: Buffer) {
+function drawn(screenshot: Buffer, perPixel = 1) {
   const { width, height, data } = PNG.sync.read(screenshot)
   const found = { left: width, top: height, right: -1, bottom: -1 }
-  for (let y = 5; y < height - 5; y++) {
-    for (let x = 5; x < width - 5; x++) {
+  const edge = Math.round(5 * perPixel)
+  for (let y = edge; y < height - edge; y++) {
+    for (let x = edge; x < width - edge; x++) {
       const at = (y * width + x) * 4
       if (data[at] > 242 && data[at + 1] > 242 && data[at + 2] > 242) continue
       found.left = Math.min(found.left, x)
@@ -153,7 +160,10 @@ function drawn(screenshot: Buffer) {
       found.bottom = Math.max(found.bottom, y + 1)
     }
   }
-  return { ...found, width, height }
+  return {
+    left: found.left / perPixel, top: found.top / perPixel, right: found.right / perPixel, bottom: found.bottom / perPixel,
+    width: width / perPixel, height: height / perPixel,
+  }
 }
 
 // The script that measures the boxes reads each picture's bytes itself (scripts/plates/webp-alpha.mjs,
@@ -269,12 +279,31 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
         // The same by what is on the screen: the pixels of the frame that are not white are the
         // bird, and they reach from margin to margin. A plate's edge is soft and the picture is
         // drawn at another size than its own, so the drawn box may end three pixels short or one over.
+        // An edge that fades ends where it is too faint to see.
+        // The screenshot is read in the pixels of the device, of which a phone has three to a CSS
+        // pixel each way. Scaled down to CSS pixels, each is a mix of nine, and a hard dark edge
+        // (the ground under the American Avocet's feet) then shows in the row after the one it
+        // ends in: at 390px wide 1.13px past the box where it is drawn 0.80px past it.
         await expect(pagePlate(page).locator('img')).toBeVisible()
-        const seen = drawn(await frameOf(page).screenshot({ scale: 'css', animations: 'disabled' }))
+        const perPixel = await page.evaluate(() => devicePixelRatio)
+        const seen = drawn(await frameOf(page).screenshot({ scale: 'device', animations: 'disabled' }), perPixel)
+        // A picture of an element begins at the whole pixel at or before the element's corner, and
+        // the frame's corner lies on whatever part of a pixel the text above it puts it. Counted
+        // from the picture's corner, everything in the frame is that part of a pixel further right
+        // and further down. (Left out, a bird was found up to a pixel lower than it was looked for:
+        // the test passed or failed by the height of a part of the page above the plate.)
+        // That pixel is a CSS pixel also where the picture is read in the device's: Playwright cuts
+        // the picture out at whole CSS pixels (`enclosingIntRect` in its screenshotter), whatever the scale.
+        const corner = await frameOf(page).evaluate(frame => {
+          const { left, top } = frame.getBoundingClientRect()
+          return { left, top }
+        })
+        const shift = { x: corner.left - Math.floor(corner.left + 1e-3), y: corner.top - Math.floor(corner.top + 1e-3) }
         const border = at.inner.left - at.line.left
+        const faint = (plate.faint?.bottom ?? 0) * at.picture.width / PICTURE.width
         const expected = {
-          left: border + room.left, right: border + at.inner.width - room.right,
-          top: border + room.top, bottom: border + at.inner.height - room.bottom,
+          left: border + room.left + shift.x, right: border + at.inner.width - room.right + shift.x,
+          top: border + room.top + shift.y, bottom: border + at.inner.height - room.bottom + shift.y - faint,
         }
         for (const side of ['left', 'top'] as const) {
           expect(seen[side], `${said}: the ${side} of what is drawn`).toBeGreaterThan(expected[side] - 1.5)
@@ -495,7 +524,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      const question = page.getByRole('region', { name: 'May we count your visit?' })
+      const question = page.getByRole('region', { name: QUESTION })
       await expect(question).toBeVisible()
       // Nothing is kept before the question is answered, so the plates are chosen the way a visitor chooses them.
       await searchBox(page).fill('images')

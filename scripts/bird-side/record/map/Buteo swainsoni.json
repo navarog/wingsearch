@@ -1,0 +1,59 @@
+{
+ "bird": "Buteo swainsoni",
+ "fills": [
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Western N. Am.",
+   "fact": "map1"
+  },
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Western N. Am.",
+   "fact": "map1"
+  },
+  {
+   "area": "su-USK",
+   "kind": "lives",
+   "words": "Western N. Am.",
+   "fact": "map1"
+  },
+  {
+   "area": "ARG",
+   "kind": "winters",
+   "words": "Argentina",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "URY",
+   "kind": "winters",
+   "words": "Uruguay",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Mississippi Valley to the Pacific",
+   "why": "limits told by a river’s valley and an ocean, not areas of the map’s set",
+   "fact": "nd1"
+  },
+  {
+   "words": "occasionally E. through the northern States to New England",
+   "why": "the book says it comes there only occasionally; the lands lie inside the main part of the United States, which is already filled",
+   "fact": "nd2"
+  },
+  {
+   "words": "N. to Hudson’s Bay and the Fur countries, including Alaska",
+   "why": "a limit (“N. to”); Alaska is already filled, and no area of the map’s set is named Hudson’s Bay or the Fur countries",
+   "fact": "nd3"
+  },
+  {
+   "words": "S. to Central and South America",
+   "why": "a limit (“S. to”): the book says how far south the range reaches, not that the bird lives all through Central or South America",
+   "fact": "nd4"
+  }
+ ]
+}

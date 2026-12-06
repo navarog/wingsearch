@@ -1,0 +1,349 @@
+{
+ "bird": "Tachycineta thalassina",
+ "slug": "violet-green-swallow",
+ "sheet": "page-long.css",
+ "name": "Violet-Green Swallow",
+ "works": [
+  "coues1903"
+ ],
+ "cite_every_page": true,
+ "intro": {
+  "id": "intro",
+  "say": "The book calls it “a lovely species”. Some of what follows the book says of all swallows, or of this bird’s nearest kin. The small “i” beside each fact says which.",
+  "on": [
+   "open",
+   "H:fam",
+   "H:g"
+  ]
+ },
+ "no_picture": {
+  "id": "nopic",
+  "none": "The book has no picture of this bird on the pages of its account.",
+  "looked": "Coues, 1903, vol. 1, pp. 353–354, looked at on the pictures of the pages: the two drawings there are lettered “White-bellied Swallow” (Fig. 209) and “Cliff Swallow” (Fig. 210), and the heading of this bird names no figure, where the heading of the White-bellied Swallow names Fig. 209. The rest of the book was not searched."
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "Swallows hardly use their feet to get about. They trust mainly to their wings.",
+    "on": [
+     "feet"
+    ]
+   },
+   "more": {
+    "id": "ff1b",
+    "say": "Their feet are short, small and weak, and very badly made for walking.",
+    "on": [
+     "feet"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "No birds fly better than swallows. They are able to pass easily and swiftly from one country to another, as the weather may ask.",
+    "on": [
+     "flight"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "It nests in holes in trees or rocks that it did not make itself, and lines them fairly well with soft stuff.",
+    "on": [
+     "holes"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "Its second name, thalassina, is from a Greek word for sea-green.",
+    "on": [
+     "H:s"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "The book says that “with us” a few warm days in February and March often draw swallows north. Then the cold drives them back.",
+    "on": [
+     "adage"
+    ]
+   },
+   "more": {
+    "id": "ff5q",
+    "quote": "adage",
+    "from": "“One Swallow does not make a summer.”",
+    "to": "“One Swallow does not make a summer.”"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The book calls it “a lovely species”.",
+   "on": [
+    "open"
+   ],
+   "why": "on the page, in the opening lines"
+  },
+  {
+   "say": "Its rich colours do not shine: they have no gloss or sheen.",
+   "on": [
+    "opaque"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "Very young birds are dark mouse-gray above and white below.",
+   "on": [
+    "young"
+   ],
+   "why": "kept in reserve"
+  },
+  {
+   "say": "Its nearest kin lay 3–6 colourless eggs.",
+   "on": [
+    "eggs"
+   ],
+   "why": "kept in reserve"
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "delapouite/flying-beetle",
+    "word": {
+     "id": "eat1",
+     "word": "flight",
+     "from": "insectivorous",
+     "to": "insectivorous"
+    },
+    "whose": true
+   }
+  ],
+  "tiles_note": "A beetle stands for insects: “insectivorous” means insect-eating.",
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "Swallows eat insects, and so they are migrants in cold and temperate lands.",
+     "on": [
+      "flight"
+     ]
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "len"
+  },
+  "bars": [],
+  "wingspan": {
+   "id": "span",
+   "number": "ext"
+  },
+  "weight": {
+   "id": "weight",
+   "none": "The book we read for this bird gives no weight in its account of it.",
+   "looked": "Coues, 1903, vol. 1, pp. 353–354: none. Wikidata, item Q1059968, as it stood on 5 December 2026 at 01:05 UTC: no mass."
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "In the grown male all the under parts are pure silky white, and so are the sides of the head to just above the eyes.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "His upper parts are rich velvety-green, mixed with a little violet-purple.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "These rich colours do not shine: they have no gloss or sheen. The wings and tail are blackish, with a violet and purplish gloss.",
+     "on": [
+      "opaque"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look4",
+     "say": "The female and young birds differ only in this: the colours of their upper parts are less pure and less strong.",
+     "on": [
+      "female"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": [
+      "su-USB",
+      "CAN"
+     ],
+     "kind": "breeds",
+     "word": {
+      "id": "map1",
+      "word": "range",
+      "from": "Middle and Western Provinces, U. S., and adjoining portions of British America",
+      "to": "Middle and Western Provinces, U. S., and adjoining portions of British America"
+     },
+     "why": {
+      "id": "map1w",
+      "quote": "range",
+      "from": "Breeds throughout its range",
+      "to": "Breeds throughout its range"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "range",
+      "from": "E. to the Upper Missouri",
+      "to": "E. to the Upper Missouri"
+     },
+     "why": "a limit (“E. to”) and a river, not a land"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "range",
+      "from": "N. to the Yukon",
+      "to": "N. to the Yukon"
+     },
+     "why": "a limit (“N. to”): the book says how far north it goes"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "range",
+      "from": "S. in winter to Costa Rica",
+      "to": "S. in winter to Costa Rica"
+     },
+     "why": "a limit (“S. … to”): the book says how far south it goes in winter, not that it winters all through that land"
+    },
+    {
+     "word": {
+      "id": "nd4",
+      "word": "range",
+      "from": "winters extralimital",
+      "to": "winters extralimital"
+     },
+     "why": "a word, not a land: it winters outside the limits the book keeps to"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "The United States (without Alaska and Hawaii) and Canada are filled whole. The book means the middle and western parts of the one and the adjoining parts of the other. “British America” is drawn as Canada.",
+   "on": [
+    "range"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It lives in the middle and western United States and in the parts of British America next to them.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "It breeds all through its range. In winter it goes south as far as Costa Rica.",
+     "on": [
+      "range"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "Its first name, Tachycineta, is from a Greek word that means moving rapidly.",
+     "on": [
+      "H:g"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "nam2",
+     "say": "The book calls this bird and its nearest kin the Iris Swallows, or Violet-velvet Swallows.",
+     "on": [
+      "H:g"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its names in the old books, by year",
+  "list": [
+   {
+    "year_of": "coues1903",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "Violet-green Swallow.",
+      "to": "Violet-green Swallow."
+     },
+     {
+      "id": "name2",
+      "word": "H:g",
+      "from": "Iris Swallows.",
+      "to": "Iris Swallows.",
+      "whose": true
+     },
+     {
+      "id": "name3",
+      "word": "H:g",
+      "from": "Violet-velvet Swallows.",
+      "to": "Violet-velvet Swallows.",
+      "whose": true
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "No picture: the two pages of the account (pp. 353–354) have drawings of two other swallows and none of this one, and the bird’s heading names no figure. The rest of the book was not searched; the text layers of the other books held were searched for the bird’s names (nothing but one line of a synopsis in Cassin, p. 245, which cites Audubon’s plates and has no plate of its own: text layer only). The page has no picture and says so. A picture is still missing.",
+  "Four of the five fun facts and the food are what the book says of all swallows (the family, pp. 350–351), and one of three swallows by name, this one among them. The opening lines say so and each ⓘ repeats it. The book’s own account of the species gives its look, its measures and its range, and “A lovely species.”",
+  "The fact about the nest rests on the book’s numbered list of how its swallows nest (p. 351): the line “2. Holes in trees or rocks not made by the birds, fairly furnished with soft material” names three birds, “T. thalassina” the last. “T.” is read as Tachycineta, which stands written out just before it.",
+  "Food: “insectivorous” (of the family) is shown under a beetle; the book names no insect.",
+  "“Ill-adapted”: the print divides the word at a line end, at a hyphen. It is set with the hyphen. The text layer of this volume has no place where the word stands inside a line, so it does not show whether the book would write it with a hyphen or as one word; the hyphen is the writer’s choice.",
+  "The map fills the United States (without Alaska and Hawaii) and Canada whole for “Middle and Western Provinces, U. S., and adjoining portions of British America”: the rule fills an area that is named in part. The East and the far north are coloured. “British America” is drawn as Canada: the site’s own match of an old name, from general knowledge. The sentence under the map says so. Listed for the work that reads a second book.",
+  "“N. to the Yukon” is read as a limit and listed, though the set has an area named Yukon; “S. in winter to Costa Rica” the same. Both as “S. to S. Carolina” on the Peregrine’s page.",
+  "The whole range is “Breeds”, for “Breeds throughout its range”.",
+  "Wikidata gives a wingspan (0.271 metre, citing a paper on the flight of birds). It is not shown: the book gives one (“extent 11.50–12.50”), and Wikidata’s is taken only where no book does.",
+  "The length and the wingspan are two figures each (“4.50–5.50”, “11.50–12.50”): the bar is drawn to the smaller and goes on, paler, to the larger; the line of the wings has a tick at each.",
+  "“Prowess of pinion” is given as “their wings”; “unsurpassed in powers of flight” as “no birds fly better”; “opaque” as “do not shine”; “extralimital” as “outside the limits the book keeps to”: the site’s own plain words for the book’s.",
+  "No weight: Wikidata has no mass for this bird (item Q1059968, read on 5 December 2026).",
+  "The length and the spread of the wings stand in the book’s description of the grown male (“Adult ♂:”), some lines after the mark. The page first gave them as the bird’s. A reader who was given the figure and a cut-out of the print, and neither the label nor the passage, said “the male”; the label in the data, the line under the figure and the row of the ruler now name the male. The passage in the data begins after the mark, so the mark itself is not among the proved words: what holds it is the reader’s answer, which quotes it."
+ ]
+}

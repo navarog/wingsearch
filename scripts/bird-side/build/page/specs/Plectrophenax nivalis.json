@@ -1,0 +1,465 @@
+{
+ "bird": "Plectrophenax nivalis",
+ "slug": "snow-bunting",
+ "sheet": "page-long.css",
+ "name": "Snow Bunting",
+ "works": [
+  "saunders1899"
+ ],
+ "cite_every_page": true,
+ "intro": {
+  "id": "intro",
+  "say": "The book calls it the Snow-Bunting. To the British Islands it comes mostly as a visitor in cold weather.",
+  "on": [
+   "H:s",
+   "visitor"
+  ]
+ },
+ "hero": {
+  "figure": "saunders-p225",
+  "alt": "An old black-and-white engraving of a small bird standing on rocky ground, seen from the side. It is white below. Its back is dark, and its wing is dark with a broad white band along it.",
+  "credit": "From Saunders, 1899, p. 225, at the head of the bird’s account. No maker’s name was read on the picture.",
+  "note": "The book says the bird is figured as it is in autumn."
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "Col. Feilden found it nesting to the north, on Grinell Land, in 82° 33' N.",
+    "on": [
+     "north"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "Its nest is lined with a few hairs and many feathers, above all those of the Ptarmigan.",
+    "on": [
+     "lining"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "In the high north it may nest among the piles of drift-wood on the shores of the Arctic Sea.",
+    "on": [
+     "nest"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "While the female is sitting, the male sings a low, tuneful warble, often hovering in the air.",
+    "on": [
+     "song"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "In autumn the feathers of its upper parts have broad edges of pale chestnut.",
+    "on": [
+     "figured"
+    ]
+   },
+   "more": {
+    "id": "ff5b",
+    "say": "In winter these chestnut edges wear away, and white comes in their place.",
+    "on": [
+     "winter"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On the ground it runs fast. It also hops, and has often been seen to perch on trees.",
+   "on": [
+    "runs"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "For more than a century pairs were seen in summer on high Scottish mountains, but the nest and young were not found until July 1886.",
+   "on": [
+    "scotland"
+   ],
+   "why": "on the page under “Where it lives”"
+  },
+  {
+   "say": "In autumn and winter it does some damage to newly-sown corn.",
+   "on": [
+    "food"
+   ],
+   "why": "on the page under “What it eats”"
+  },
+  {
+   "say": "In Iceland it is plentiful all through the year.",
+   "on": [
+    "north"
+   ],
+   "why": "on the page under “Where it lives”"
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "delapouite/amber-mosquito",
+    "word": {
+     "id": "eat1",
+     "word": "food",
+     "from": "mosquitoes",
+     "to": "mosquitoes"
+    }
+   },
+   {
+    "icon": "delapouite/flying-beetle",
+    "word": {
+     "id": "eat2",
+     "word": "food",
+     "from": "other insects",
+     "to": "other insects"
+    }
+   },
+   {
+    "icon": "delapouite/plant-seed",
+    "word": {
+     "id": "eat3",
+     "word": "food",
+     "from": "seeds",
+     "to": "seeds"
+    }
+   },
+   {
+    "icon": "lorc/wheat",
+    "word": {
+     "id": "eat4",
+     "word": "food",
+     "from": "newly-sown corn",
+     "to": "newly-sown corn"
+    }
+   }
+  ],
+  "tiles_note": "A beetle stands for “other insects”, ears of wheat for “newly-sown corn”. The mosquito’s icon shows it inside a piece of amber.",
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "In summer young and old feed mostly on mosquitoes and other insects.",
+     "on": [
+      "food"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb2",
+     "say": "In autumn and winter they live on seeds, and do some damage to newly-sown corn.",
+     "on": [
+      "food"
+     ]
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "len"
+  },
+  "bars": [],
+  "wingspan": {
+   "id": "span",
+   "wikidata": "span"
+  },
+  "weight": {
+   "id": "weight",
+   "none": "The book we read for this bird gives no weight in its account of it.",
+   "looked": "Saunders, 1899, pp. 225–226: none. Wikidata, item Q26416, as it stood on 4 December 2026 at 21:06 UTC: no mass."
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "The grown male in breeding plumage is black on the back, on parts of the wings and on the six middle tail-feathers. The rest is mostly white.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "In the female the head and neck are streaked with greyish-black. Her upper parts are dull black, but some of her wing feathers are mostly white.",
+     "on": [
+      "female"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "On the ground it runs fast. It also hops, and has often been seen to perch on trees.",
+     "on": [
+      "runs"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": [
+      "GBR",
+      "IRL"
+     ],
+     "kind": "winters",
+     "word": {
+      "id": "map1",
+      "word": "visitor",
+      "from": "a cold-weather visitor to the British Islands",
+      "to": "a cold-weather visitor to the British Islands"
+     }
+    },
+    {
+     "area": "su-SCT",
+     "kind": "breeds",
+     "word": {
+      "id": "map2",
+      "word": "scotland",
+      "from": "on several of the higher mountains of the Scottish mainland, where they undoubtedly bred",
+      "to": "on several of the higher mountains of the Scottish mainland, where they undoubtedly bred"
+     }
+    },
+    {
+     "area": "FRO",
+     "kind": "breeds",
+     "word": {
+      "id": "map3",
+      "word": "north",
+      "from": "In the Færoes many Snow-Buntings breed",
+      "to": "in winter they are abundant there"
+     }
+    },
+    {
+     "area": "su-NSV",
+     "kind": "breeds",
+     "word": {
+      "id": "map4",
+      "word": "arctic",
+      "from": "In Spitsbergen",
+      "to": "In Spitsbergen"
+     },
+     "why": {
+      "id": "map4w",
+      "quote": "nest",
+      "from": "in the Færoes, Spitsbergen, and the high north, the nest is often but little above sea-level",
+      "to": "in the Færoes, Spitsbergen, and the high north, the nest is often but little above sea-level"
+     }
+    },
+    {
+     "area": "su-RUA",
+     "kind": "lives",
+     "word": {
+      "id": "map5",
+      "word": "arctic",
+      "from": "Siberia",
+      "to": "Siberia"
+     }
+    },
+    {
+     "area": "ISL",
+     "kind": "all-year",
+     "word": {
+      "id": "map6",
+      "word": "north",
+      "from": "throughout the year in Iceland",
+      "to": "throughout the year in Iceland"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "arctic",
+      "from": "Franz Josef Land",
+      "to": "Franz Josef Land"
+     },
+     "why": "no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "arctic",
+      "from": "Novaya Zemlya",
+      "to": "Novaya Zemlya"
+     },
+     "why": "no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "arctic",
+      "from": "the Arctic regions generally",
+      "to": "the Arctic regions generally"
+     },
+     "why": "a region of the world; no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd4",
+      "word": "north",
+      "from": "Grinell Land in 82° 33' N.",
+      "to": "Grinell Land in 82° 33' N."
+     },
+     "why": "no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd5",
+      "word": "visitor",
+      "from": "the Shetlands",
+      "to": "the Shetlands"
+     },
+     "why": "no area of the map’s set has that name"
+    },
+    {
+     "word": {
+      "id": "nd6",
+      "word": "arctic",
+      "from": "migrating southwards in winter to Georgia in North America",
+      "to": "Northern Africa"
+     },
+     "why": "limits (“southwards … to”): the book says how far south it goes in winter, not that it winters all through these lands"
+    },
+    {
+     "word": {
+      "id": "nd7",
+      "word": "arctic",
+      "from": "occasionally to the Azores",
+      "to": "occasionally to the Azores"
+     },
+     "why": "a limit (“to”), reached only now and then (“occasionally”)"
+    },
+    {
+     "word": {
+      "id": "nd8",
+      "word": "europe",
+      "from": "as far as the central portions of Europe",
+      "to": "as far as the central portions of Europe"
+     },
+     "why": "a limit (“as far as”): the book says how far its yearly visits reach"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "“Winters” is drawn for the book’s “cold-weather visitor”, and “Lives” in Siberia for “widely distributed in summer”. The British Islands are drawn as the United Kingdom and Ireland, Siberia as the part of Russia that lies in Asia. Scotland is filled whole for “several of the higher mountains of the Scottish mainland”. Scotland and the Færoes are drawn as “Breeds” only. The book also says that in winter the birds are plentiful in the Færoes, and that the bird comes to the British Islands mostly in cold weather. Scotland is part of the British Islands.",
+   "on": [
+    "visitor",
+    "arctic",
+    "scotland",
+    "north"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "To the British Islands it comes mostly in cold weather. It is in the Shetlands from September on, and mostly goes north again in March or April.",
+     "on": [
+      "visitor"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "For more than a century pairs were seen in summer on several of the higher mountains of the Scottish mainland. The nest and young were not found until July 1886, in Sutherland.",
+     "on": [
+      "scotland"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "In summer it is widespread in Spitsbergen, Siberia and the Arctic regions generally. In winter it moves south, as far as Georgia in North America, Japan and Northern Africa.",
+     "on": [
+      "arctic"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv4",
+     "say": "In Iceland it is plentiful all through the year.",
+     "on": [
+      "north"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "In its autumn dress it has been called the “Tawny Bunting”.",
+     "on": [
+      "tawny",
+      "figured"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its names in the old books, by year",
+  "list": [
+   {
+    "year_of": "saunders1899",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "THE SNOW-BUNTING.",
+      "to": "THE SNOW-BUNTING."
+     },
+     {
+      "id": "name2",
+      "word": "H:s",
+      "from": "Plectróphenax nivális",
+      "to": "Plectróphenax nivális"
+     },
+     {
+      "id": "name3",
+      "word": "tawny",
+      "from": "Tawny Bunting",
+      "to": "Tawny Bunting"
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "The wingspan (35 cm) is Wikidata’s, not a book’s. Its one reference is a web address (app.bto.org/birdfacts/results/bob18500.htm), which we have not read: only the Internet Archive, the icons’ host and Wikimedia were asked for anything. The page says so beside the figure. Whether a bare web address is “a reference” in the owner’s sense was put to the owner as a decision; ruled 5 Dec 2026: it stands as built.",
+  "No weight: Wikidata has no mass for this bird (item Q26416, read on 4 December 2026).",
+  "The winter lands the book lists after “migrating southwards in winter to” (Georgia in North America, Japan, Northern China, Turkestan, South Russia, the shores of the Mediterranean, Malta, Northern Africa, the Azores) are not drawn: they are read as limits, as “S. to S. Carolina” is on the Peregrine’s page. The sample map in map/RULE.md drew six of them as “Winters”. So the map shows nothing in America, where the book names only Georgia. Put to the owner as a decision; ruled 5 Dec 2026: it stands as built.",
+  "“The British Islands” is drawn as the United Kingdom and Ireland: the site’s own match of an old name, from general knowledge, not from a source. Scotland is drawn as “Breeds” for “the Scottish mainland”: the words hold “Scottish”, not “Scotland”; the match is the site’s own.",
+  "“Siberia” is drawn as Russia in Asia, and as “Lives” for “widely distributed in summer” (at first as “Breeds”; a fresh reader found that the book says nothing of nesting there): both are the site’s reading; the legend shows the book’s words. “The Færoes” is drawn as the Faroe Islands, “Spitsbergen” as Svalbard: old names matched by hand.",
+  "The Færoes are “Breeds”, though the book adds that the birds are abundant there in winter too: one area takes one label. Scotland is “Breeds”, filled whole, inside a United Kingdom of “Winters”, though the book has the bird breeding only on several of the higher mountains and calls it principally a cold-weather visitor to the British Islands. After a second reading the legend quotes the book’s sentence on the Færoes as far as “abundant there”, and the sentence under the map says both things; that “Scotland is part of the British Islands” is the site’s own, from general knowledge. Whether the Færoes should be “All year” instead was put to the owner as a decision; ruled 5 Dec 2026: it stands as built.",
+  "Ears of wheat stand for “newly-sown corn”: in a British book of 1899 “corn” is taken to mean grain, not maize. That is the writer’s reading, from general knowledge. The mosquito icon shows a mosquito inside a drop of amber; it is the only mosquito found, by name, in the lists of two of the collection’s makers (Lorc, Delapouite); the lists of its other makers were not read.",
+  "The page says the picture shows the bird in autumn: that rests on the book’s “In autumn the bird (as figured) …”.",
+  "“Greyish-black”: the print divides the word at a line end, at a hyphen. It is set with the hyphen; in this book’s text layer “greyish-black” stands six times inside a line and never as one word (text layer only, not read on the pictures).",
+  "“Low and melodious warble” is given as “a low, tuneful warble”; “runs with rapidity” as “runs fast”; “abraded” as “wear away”: the site’s own plain words for the book’s.",
+  "The picture’s maker: the record of the first twenty says that the book names none; on the picture itself no name was read. Kept on “70 years from publication” (1899).",
+  "The length stands in the book’s description of the grown male (“The adult male in breeding-plumage has …”), some lines after the mark. The page first gave it as the bird’s. A reader who was given the figure and a cut-out of the print, and neither the label nor the passage, said “the male”; the label in the data, the line under the figure and the row of the ruler now name the male. The passage in the data begins after the mark, so the mark itself is not among the proved words: what holds it is the reader’s answer, which quotes it. The wing of the same line is not on the page, and its label in the data is as it was."
+ ]
+}

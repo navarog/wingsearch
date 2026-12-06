@@ -1,0 +1,507 @@
+// The plates of the historical-plates pack that were edited after the cut.
+//
+// Some plates are edited for the site once the cutter has cut them: a frame or a painted background is
+// taken away, a straight cut edge fades to nothing. scripts/plates/style holds the tool that does it
+// (plate_style.py), the masks it reads and the rules it works by. An edited plate says so in its record:
+//
+//   scripts/plates/records.json        "picture" stays what the cutter makes from the scan; "edit" holds
+//                                      the outcome, the operations, the masks with their hashes, the words
+//                                      the credit adds and the edited picture's size and hash
+//   scripts/plates/style/masks         the masks, <card id>.<name>.png, 1-bit PNGs
+//   src/assets/cards/birds-plates      the pack's file of an edited plate is its edited picture
+//   src/assets/data/plates.json        "edited": what was done, in the tool's fixed words, for the credit
+//
+// What this test fails on, whatever is installed: a picture of the pack that is not its record's (an
+// edited picture without an "edit", or an "edit" that pins another picture), a mask whose hash is not the
+// record's, a mask no record names, a credit that is not what the operations make, an operation the pack
+// does not take, and an edit on a plate whose scan is under a licence. Each of those is planted further
+// down, in a copy of what was read, and has to be found.
+//
+// Whether an edited picture is what the tool makes from its scan, its operations and its masks needs the
+// scans, which are not in the repository, and the cutter's three packages. With PLATES_FETCHED=<folder>
+// set to where the fetched files are kept, and numpy, pillow and scipy installed in the versions of
+// scripts/plates/requirements.txt, this test runs `plate_style.py check`, which makes every edited
+// picture again and compares the bytes, and plants three faults for it in a copy of the pack.
+//
+// No model runs in any of this. The masks were made once, by scripts/plates/style/make_masks.py with a
+// segmentation model, and are files of the repository; nothing here, in a build or in CI runs that step.
+//
+// Run it with `npm run test:data`.
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { spawnSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import { cpSync, existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const root = fileURLToPath(new URL('../', import.meta.url))
+const read = path => readFileSync(join(root, path), 'utf8')
+const json = path => JSON.parse(read(path))
+const sha256 = data => createHash('sha256').update(data).digest('hex')
+const numeric = (a, b) => Number(a) - Number(b)
+
+const packDir = 'src/assets/cards/birds-plates'
+const styleDir = 'scripts/plates/style'
+const maskDir = `${styleDir}/masks`
+
+// What the tool calls things. The words of a credit and their order are the tool's; the import writes
+// them into plates.json from the operations, and the site prints them.
+const CREDIT = 'Edited for Wingsearch: '
+const WORDS = [['recut', 'recut'], ['frame removed', 'remove-frame'], ['background removed', 'remove-background'], ['edges softened', 'fade']]
+// The outcomes that make a picture, and the operations each may have. "levels", the one operation of
+// the tool that changes a colour, is not among them: the site says of its plates that nothing was recoloured.
+const OUTCOMES = {
+    fade: ['fade', 'remove-frame'],
+    'remove-background': ['remove-background', 'fade', 'remove-frame'],
+    recut: ['recut', 'remove-frame', 'remove-background', 'fade'],
+}
+const EDIT_KEYS = ['outcome', 'why', 'ops', 'masks', 'maskModel', 'prompts', 'credit', 'picture']
+// The model the masks were made with, and its weights' SHA-256, as the folder's README gives them.
+const MASK_MODEL = { name: 'HQ-SAM ViT-B', weights: '14a9d662cd6f5a9c2dba6d40ab0058d88d287e4a18fd6fdc6ad5fb1a3fdeaa57' }
+
+// A ground patch that a removed background keeps has a soft rim, which is a softened edge too.
+const wordsOf = ops => {
+    const done = new Set(ops.flatMap(op => op.op === 'remove-background' && op.ground ? [op.op, 'fade'] : [op.op]))
+    return WORDS.filter(([, op]) => done.has(op)).map(([words]) => words)
+}
+
+/** Everything the rule reads, so that a fault can be planted in a copy of it. */
+const state = () => {
+    const pack = Object.fromEntries(readdirSync(join(root, packDir)).filter(name => name.endsWith('.webp')).map(name => {
+        const data = readFileSync(join(root, packDir, name))
+        return [name.slice(0, -'.webp'.length), { bytes: data.length, sha256: sha256(data) }]
+    }))
+    const masks = Object.fromEntries(readdirSync(join(root, maskDir)).map(name => {
+        const data = readFileSync(join(root, maskDir, name))
+        // A PNG's header: the signature, then IHDR with the bit depth and the colour type at bytes 24 and 25.
+        const oneBit = data.subarray(0, 8).toString('latin1') === '\x89PNG\r\n\x1a\n' && data[24] === 1 && data[25] === 0
+        return [name, { sha256: sha256(data), oneBit }]
+    }))
+    return {
+        records: json('scripts/plates/records.json').plates,
+        held: Object.keys(json('scripts/plates/decisions.json').held).filter(id => id !== 'about'),
+        credits: json('src/assets/data/plates.json').plates,
+        pack,
+        masks,
+    }
+}
+
+/** What is wrong with the edited plates, as sentences that begin with the card's id or the file's name. */
+const problems = ({ records, held, credits, pack, masks }) => {
+    const found = []
+    const named = new Set()
+    for (const [id, plate] of Object.entries(records)) {
+        const edit = plate.edit
+        const file = pack[id]
+        const same = (a, b) => a?.bytes === b?.bytes && a?.sha256 === b?.sha256
+
+        // The pack's file: the cutter's picture, or, where the plate was edited, the edited picture.
+        if (file && !edit && !same(file, plate.picture))
+            found.push(`${id}: the pack's file is not the picture the cutter makes, and the record has no "edit": a picture that was edited after the cut needs its edit`)
+        if (file && edit && !same(file, edit.picture))
+            found.push(`${id}: the pack's file is not the edited picture the record pins ("edit.picture")`)
+        if (!held.includes(id) && credits[id] && (credits[id].edited !== undefined) !== (edit !== undefined))
+            found.push(`${id}: the credit ${edit ? 'does not say' : 'says'} that the plate was edited, and the record ${edit ? 'has' : 'has no'} "edit"`)
+        if (!edit) continue
+
+        const unknown = Object.keys(edit).filter(key => !EDIT_KEYS.includes(key))
+        if (unknown.length) found.push(`${id}: "edit" has ${unknown.join(', ')}, which is no part of an edit`)
+        if (!(edit.outcome in OUTCOMES)) found.push(`${id}: "edit.outcome" is ${edit.outcome}: an edit is a fade, a remove-background or a recut`)
+        if (!edit.why?.trim()) found.push(`${id}: "edit.why": one sentence on what the picture needed`)
+        const ops = Array.isArray(edit.ops) ? edit.ops : []
+        if (ops.length === 0) found.push(`${id}: "edit.ops": an edit has operations`)
+        for (const op of ops) {
+            if (op.op === 'levels') found.push(`${id}: "edit.ops" has a levels operation, which changes the picture's colours: the pack takes no such plate`)
+            else if (!(OUTCOMES[edit.outcome] ?? Object.values(OUTCOMES).flat()).includes(op.op))
+                found.push(`${id}: "edit.ops": ${op.op} is not an operation of a ${edit.outcome}`)
+        }
+        if (same(edit.picture, plate.picture)) found.push(`${id}: "edit.picture" is the cutter's picture: an edit that changes nothing is no edit`)
+        if (plate.licence !== undefined) found.push(`${id}: a plate whose scan is under a licence that asks for credit is not edited`)
+
+        // The credit: the tool's words for the operations, in the tool's order, in the record and on the site.
+        const words = wordsOf(ops)
+        if (edit.credit !== CREDIT + words.join(', '))
+            found.push(`${id}: "edit.credit" is "${edit.credit}", and the operations make "${CREDIT}${words.join(', ')}"`)
+        if (credits[id] && JSON.stringify(credits[id].edited) !== JSON.stringify(words))
+            found.push(`${id}: the credit the site shows says "${(credits[id].edited ?? []).join(', ')}", and the operations make "${words.join(', ')}"`)
+
+        // The masks: each is a file of the masks folder with the hash its record pins, and each mask an
+        // operation keeps is one the record has. A mask from the model names the model and its prompts.
+        const theirs = edit.masks ?? {}
+        for (const [name, mask] of Object.entries(theirs)) {
+            const expected = `${id}.${name}.png`
+            named.add(mask.file)
+            if (mask.file !== expected) found.push(`${id}: "edit.masks.${name}.file" is ${mask.file}, not ${expected}`)
+            else if (!masks[expected]) found.push(`${id}: ${maskDir}/${expected} is not there`)
+            else if (masks[expected].sha256 !== mask.sha256) found.push(`${id}: ${maskDir}/${expected} is not the mask the record pins ("edit.masks.${name}.sha256")`)
+            else if (!masks[expected].oneBit) found.push(`${id}: ${maskDir}/${expected} is not a 1-bit PNG`)
+            if (!Array.isArray(edit.prompts?.[name]) || edit.prompts[name].length === 0)
+                found.push(`${id}: "edit.prompts.${name}": the boxes and points the mask was made from`)
+        }
+        for (const kept of ops.flatMap(op => op.keep ?? []))
+            if (!(kept in theirs)) found.push(`${id}: an operation keeps the mask "${kept}", and "edit.masks" has none of that name`)
+        if (Object.keys(theirs).length > 0) {
+            if (edit.maskModel?.name !== MASK_MODEL.name || edit.maskModel?.weights !== MASK_MODEL.weights)
+                found.push(`${id}: "edit.maskModel": ${MASK_MODEL.name} and the SHA-256 of its weights, as ${styleDir}/README.md gives them`)
+            // The mask step keeps nothing outside a prompt box and says how far the bird's mask ran along one.
+            const cut = theirs.bird?.cut_at_box
+            if (theirs.bird && !(cut && ['left', 'top', 'right', 'bottom'].every(side => Number.isFinite(cut[side]))))
+                found.push(`${id}: "edit.masks.bird.cut_at_box": how far the bird's mask was cut at its prompt box, for each side`)
+        }
+    }
+    for (const name of Object.keys(masks).sort())
+        if (!named.has(name)) found.push(`${name}: a file in ${maskDir} that no record names`)
+    return found
+}
+
+const now = state()
+const edited = Object.keys(now.records).filter(id => now.records[id].edit).sort(numeric)
+
+test('every edited plate has its edit, its masks and its credit, and no other picture of the pack was edited', () => {
+    assert.deepEqual(problems(now), [])
+    assert.ok(edited.length > 0, 'no plate of the pack is edited')
+    // The cutter's picture of an edited plate is still in its record, and it is another picture.
+    for (const id of edited) assert.notEqual(now.records[id].picture.sha256, now.records[id].edit.picture.sha256, id)
+})
+
+// Three plates were looked at when the first plates were edited and are good as they are. An unchanged
+// plate has no edit, and its file is the file it was.
+const AS_THEY_WERE = {
+    498: { bird: 'Alpine Swift', bytes: 17302, sha256: 'bfa9c99eb451e33105e9af661419ea07152aa09955cbf9ab89846b90949b5f76' },
+    6: { bird: 'American Crow', bytes: 46022, sha256: '57f1d9540cedcb61234b4198ae13823af6539b8dcf6bde59ed70b92835d84e3a' },
+    11: { bird: 'American Robin', bytes: 22802, sha256: '83de25c6e7da0ca3bd49b12a142ddbd5e238bf6c8c8c65c35cc07f69d980a587' },
+}
+
+test('the three plates that were looked at and left as they are have no edit and are the files they were', () => {
+    for (const [id, { bird, ...file }] of Object.entries(AS_THEY_WERE)) {
+        assert.equal(now.records[id].bird, bird, id)
+        assert.equal(now.records[id].edit, undefined, `${id} ${bird}: an edit`)
+        assert.deepEqual(now.pack[id], file, `${id} ${bird}: not the file it was`)
+        assert.deepEqual(now.records[id].picture, file, `${id} ${bird}: not the picture it was`)
+        assert.equal(now.credits[id].edited, undefined, `${id} ${bird}: its credit says it was edited`)
+    }
+})
+
+// Each thing the rule is there to catch, planted in a copy of what was read. A planted fault that is
+// not found fails; so does one that is found for another reason than its own.
+test('a planted fault is found: a picture without its edit, another picture, a mask, a credit, an operation', () => {
+    const [first] = edited
+    const withMasks = edited.find(id => Object.keys(now.records[id].edit.masks ?? {}).length > 0)
+    assert.ok(withMasks, 'no edited plate has a mask')
+    const [maskName] = Object.keys(now.records[withMasks].edit.masks)
+    const maskFile = `${withMasks}.${maskName}.png`
+    const unedited = Object.keys(now.records).find(id => !now.records[id].edit && now.pack[id])
+    const licensed = Object.keys(now.records).find(id => now.records[id].licence && now.pack[id])
+    const planted = (change, expected) => {
+        const copy = structuredClone(now)
+        change(copy)
+        const found = problems(copy)
+        assert.ok(found.length > 0, `not found: ${expected}`)
+        assert.match(found.join('\n'), expected)
+        return found
+    }
+
+    // An edited picture without an edit: the record's edit taken out, and an edited file put on a plate that has none.
+    planted(({ records }) => { delete records[first].edit }, new RegExp(`^${first}: the pack's file is not the picture the cutter makes, and the record has no "edit"`, 'm'))
+    planted(({ pack }) => { pack[unedited] = pack[first] }, new RegExp(`^${unedited}: the pack's file is not the picture the cutter makes, and the record has no "edit"`, 'm'))
+    // An edit that pins another picture than the pack's file: the cutter's own picture left in the pack, and a changed pin.
+    planted(({ pack, records }) => { pack[first] = records[first].picture }, new RegExp(`^${first}: the pack's file is not the edited picture the record pins`, 'm'))
+    planted(({ records }) => { records[first].edit.picture.bytes += 1 }, new RegExp(`^${first}: the pack's file is not the edited picture the record pins`, 'm'))
+    planted(({ records, pack }) => { records[first].edit.picture = records[first].picture; pack[first] = records[first].picture },
+        new RegExp(`^${first}: "edit.picture" is the cutter's picture`, 'm'))
+    // A mask: another file than the record pins, a file that is gone, a file no record names, and a mask an operation keeps and no record has.
+    planted(({ masks }) => { masks[maskFile].sha256 = sha256('another mask') }, new RegExp(`^${withMasks}: ${maskDir}/${maskFile} is not the mask the record pins`, 'm'))
+    planted(({ records }) => { records[withMasks].edit.masks[maskName].sha256 = sha256('another mask') }, new RegExp(`^${withMasks}: ${maskDir}/${maskFile} is not the mask the record pins`, 'm'))
+    planted(({ masks }) => { delete masks[maskFile] }, new RegExp(`^${withMasks}: ${maskDir}/${maskFile} is not there`, 'm'))
+    planted(({ masks }) => { masks['9999.bird.png'] = masks[maskFile] }, /^9999\.bird\.png: a file in scripts\/plates\/style\/masks that no record names/m)
+    planted(({ masks }) => { masks[maskFile].oneBit = false }, new RegExp(`^${withMasks}: ${maskDir}/${maskFile} is not a 1-bit PNG`, 'm'))
+    planted(({ records }) => { records[first].edit.ops.push({ op: 'remove-background', keep: ['shadow'] }) }, new RegExp(`^${first}: an operation keeps the mask "shadow"`, 'm'))
+    planted(({ records }) => { delete records[withMasks].edit.maskModel }, new RegExp(`^${withMasks}: "edit.maskModel"`, 'm'))
+    planted(({ records }) => { delete records[withMasks].edit.prompts[maskName] }, new RegExp(`^${withMasks}: "edit.prompts.${maskName}"`, 'm'))
+    // A credit that is not what the operations make: in the record, on the site, and an operation added without its words.
+    planted(({ records }) => { records[first].edit.credit = `${CREDIT}background removed` }, new RegExp(`^${first}: "edit.credit" is "Edited for Wingsearch: background removed", and the operations make`, 'm'))
+    planted(({ credits }) => { credits[first].edited = ['recut'] }, new RegExp(`^${first}: the credit the site shows says "recut", and the operations make`, 'm'))
+    planted(({ credits }) => { delete credits[first].edited }, new RegExp(`^${first}: the credit does not say that the plate was edited`, 'm'))
+    planted(({ credits }) => { credits[unedited].edited = ['edges softened'] }, new RegExp(`^${unedited}: the credit says that the plate was edited, and the record has no "edit"`, 'm'))
+    planted(({ records }) => { records[first].edit.ops.unshift({ op: 'remove-frame', box: [0, 0, 10, 10] }) }, new RegExp(`^${first}: "edit.credit" is `, 'm'))
+    // What the pack does not take: a change of colour, an outcome that makes no picture, an edit on a licensed plate.
+    planted(({ records }) => { records[first].edit.ops.push({ op: 'levels', white: [240, 236, 220] }) }, new RegExp(`^${first}: "edit.ops" has a levels operation`, 'm'))
+    planted(({ records }) => { records[first].edit.outcome = 'no-change' }, new RegExp(`^${first}: "edit.outcome" is no-change`, 'm'))
+    planted(({ records }) => { records[first].edit.checks = {} }, new RegExp(`^${first}: "edit" has checks, which is no part of an edit`, 'm'))
+    assert.ok(licensed, 'no plate of the pack is under a licence')
+    planted(({ records, pack, credits }) => {
+        records[licensed].edit = structuredClone(records[first].edit)
+        pack[licensed] = records[licensed].edit.picture
+        credits[licensed].edited = credits[first].edited
+    }, new RegExp(`^${licensed}: a plate whose scan is under a licence that asks for credit is not edited`, 'm'))
+})
+
+// ---- The import, which writes the credit -------------------------------------------------------------
+//
+// scripts/plates/import-plates.py holds the form of an edit by itself, and writes "edited" into
+// plates.json. It reads no mask and no scan. Here it is run on one edited plate of the pack, as it is
+// and with each fault in turn; the message has to name the field.
+const python = process.env.PYTHON || 'python3'
+const hasPython = spawnSync(python, ['--version']).status === 0
+const needsPython = { skip: !hasPython && !process.env.CI && `needs ${python}` }
+
+const importOf = (records, { mode = ['--list'], pictures = join(root, packDir) } = {}) => {
+    const folder = mkdtempSync(join(tmpdir(), 'plate-style-'))
+    try {
+        writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: records }))
+        writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: {} }))
+        const run = spawnSync(python, ['scripts/plates/import-plates.py', ...mode, '--records', join(folder, 'records.json'),
+            '--decisions', join(folder, 'decisions.json'), '--pictures', pictures, '--out', join(folder, 'out')], { cwd: root, encoding: 'utf8' })
+        const written = run.status === 0 && mode.length === 0 ? JSON.parse(readFileSync(join(folder, 'out/data/plates.json'), 'utf8')).plates : undefined
+        return { ...run, written }
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+}
+
+test('the import takes an edited plate, writes what was done into its credit, and refuses an edit that is not whole', needsPython, () => {
+    const id = edited.find(key => now.records[key].edit.ops.length > 1) ?? edited[0]
+    const plate = now.records[id]
+    const good = importOf({ [id]: plate }, { mode: [] })
+    assert.equal(good.status, 0, good.stderr)
+    assert.deepEqual(good.written[id].edited, wordsOf(plate.edit.ops))
+    assert.match(good.stderr, /^1 plates pass: .*; 1 edited; /m)
+
+    const refused = (change, expected) => {
+        const changed = structuredClone(plate)
+        change(changed)
+        const run = importOf({ [id]: changed })
+        assert.notEqual(run.status, 0, `passed: ${expected}`)
+        assert.match(run.stderr, expected)
+    }
+    // An edited picture without its edit, and an edit whose picture is not the pack's file.
+    refused(record => { delete record.edit }, new RegExp(`^${id} [^\\n]*"picture": the size and SHA-256 are not those of the picture file \\(a picture that was edited after the cut needs its "edit"\\)`, 'm'))
+    refused(record => { record.edit.picture.bytes += 1 }, new RegExp(`^${id} [^\\n]*"edit\\.picture": the size and SHA-256 are not those of the picture file`, 'm'))
+    // A credit that is not what the operations make.
+    refused(record => { record.edit.credit = `${CREDIT}recut` }, new RegExp(`^${id} [^\\n]*"edit\\.credit": "${CREDIT}${wordsOf(plate.edit.ops).join(', ')}", which is what the operations did`, 'm'))
+    refused(record => { record.edit.ops = [{ op: 'fade', edge: 'bottom', width: 28 }, { op: 'levels', white: [240, 236, 220] }] }, new RegExp(`^${id} [^\\n]*"edit\\.ops": [^\\n]*levels`, 'm'))
+    refused(record => { record.edit.outcome = 'hold' }, new RegExp(`^${id} [^\\n]*"edit\\.outcome"`, 'm'))
+    refused(record => { delete record.edit.why }, new RegExp(`^${id} [^\\n]*"edit\\.why"`, 'm'))
+    refused(record => { record.edit.masks = { bird: { file: 'bird.png', sha256: 'none' } } }, new RegExp(`^${id} [^\\n]*"edit\\.masks"`, 'm'))
+    // A plate whose scan is under a licence says in its credit that its picture was cut to the card, and nothing else.
+    const licensed = Object.keys(now.records).find(key => now.records[key].licence && now.pack[key])
+    const run = importOf({ [licensed]: { ...now.records[licensed], edit: { ...plate.edit, masks: {}, prompts: {} } } })
+    assert.match(run.stderr, new RegExp(`^${licensed} [^\\n]*"edit": a plate whose scan is under a licence that asks for credit is not edited`, 'm'))
+})
+
+// ---- The tool ----------------------------------------------------------------------------------------
+//
+// What makes an edited picture is plain code: plate_style.py, with the pack's cutter loaded as a module.
+// It can ask no server and has no model in it. make_masks.py is the one file that runs a model, by hand,
+// and what it writes is masks and a record; its weights and the model's code are not in the repository.
+const importsOf = source => [...new Set([...source.matchAll(/^\s*(?:import\s+([\w.]+)|from\s+([\w.]+)\s+import\b)/gm)].map(match => match[1] ?? match[2]))].sort()
+const MODEL_WORDS = /\btorch\b|segment_anything|\bonnx|tensorflow|diffusers|transformers|\.predict\(|\.generate\(|sam_model_registry/
+
+test('the tool that edits a picture is plain code with the cutter loaded into it, and only the mask step names a model', () => {
+    const style = read(`${styleDir}/plate_style.py`)
+    assert.deepEqual(importsOf(style), ['PIL', 'argparse', 'contextlib', 'hashlib', 'importlib.util', 'io', 'json', 'numpy', 'pathlib', 'scipy', 'sys'])
+    assert.doesNotMatch(style, /__import__|urlopen|requests|curl|wget|subprocess|socket/)
+    assert.doesNotMatch(style, MODEL_WORDS)
+    // importlib is there for one thing: the pack's cutter, which is loaded from its own file and not copied.
+    assert.deepEqual([...style.matchAll(/spec_from_file_location\(([^\n]*)/g)].map(match => match[1]), ['"cut_plate", PLATES / "cut-plate.py")'])
+    assert.equal(existsSync(join(root, styleDir, 'cut-plate.py')) || existsSync(join(root, styleDir, 'cut_plate.py')), false, 'a second copy of the cutter')
+    // It never mirrors a picture, and the one resampling it does is the scaling to the card.
+    assert.doesNotMatch(style, /FLIP_|ImageOps|TRANSVERSE|\.mirror\(/)
+
+    const view = read(`${styleDir}/plate_view.py`)
+    assert.deepEqual(importsOf(view), ['PIL', 'argparse', 'io', 'json', 'math', 'numpy', 'pathlib', 'plate_style', 'scipy', 'sys'])
+    assert.doesNotMatch(view, /__import__|importlib|urlopen|requests|curl|wget|subprocess|socket/)
+    assert.doesNotMatch(view, MODEL_WORDS)
+
+    // The mask step: the model is imported inside the one function that loads it, its weights are a file
+    // named on the command line and pinned by hash, and the only pictures it saves are 1-bit masks.
+    const masks = read(`${styleDir}/make_masks.py`)
+    assert.deepEqual(importsOf(masks), ['PIL', 'argparse', 'hashlib', 'json', 'numpy', 'pathlib', 'scipy', 'segment_anything_hq', 'sys', 'torch'])
+    assert.doesNotMatch(masks, /__import__|importlib|urlopen|requests|curl|wget|subprocess|socket|from_pretrained|hf_hub_download/)
+    assert.match(masks, new RegExp(`^WEIGHTS_SHA256 = "${MASK_MODEL.weights}"$`, 'm'))
+    assert.match(masks, /weights_only=True/)
+    assert.deepEqual([...masks.matchAll(/\.save\(([^\n]*)/g)].map(match => match[1]), ['record_path.with_name(file), optimize=False)'])
+    assert.match(masks, /Image\.fromarray\(total\)\.convert\("1"\)\.save\(/)
+    assert.ok(read(`${styleDir}/README.md`).includes(MASK_MODEL.weights), 'the README no longer gives the SHA-256 of the weights')
+
+    // Nothing else under scripts/plates names a model, but for the upscaler's script: that one enlarges the cut of a
+    // plate whose scan is small, makes no picture of the pack today, and is held by test/plates-large.test.mjs
+    // (it reads its weights as numbers only and reaches nothing but the cutter). And nothing that a build, a test
+    // run or CI installs or runs names the mask step or what it needs.
+    const others = readdirSync(join(root, 'scripts/plates'), { recursive: true }).map(String)
+        .filter(name => /\.(?:py|mjs|sh)$/.test(name) && !name.endsWith('make_masks.py') && !name.endsWith('test_plate_style.py')
+            && name !== 'upscale-plate.py')
+    assert.ok(others.length > 5)
+    for (const name of others) assert.doesNotMatch(read(`scripts/plates/${name}`), MODEL_WORDS, `scripts/plates/${name}`)
+    const workflows = readdirSync(join(root, '.github/workflows')).map(name => read(`.github/workflows/${name}`))
+    // What a requirements file asks for is its lines that are not notes.
+    const asked = path => read(path).split('\n').filter(line => !line.trimStart().startsWith('#')).join('\n')
+    for (const text of [read('package.json'), asked('scripts/requirements.txt'), asked('scripts/plates/requirements.txt'), ...workflows])
+        assert.doesNotMatch(text, /make_masks|requirements-mask|segment-anything|\btorch/)
+})
+
+test('the folder holds the tool, the rules and the masks, and no weights or model code', () => {
+    const files = readdirSync(join(root, styleDir), { recursive: true }).map(String).filter(name => statSync(join(root, styleDir, name)).isFile())
+    const kinds = name => name.startsWith('masks/') ? /^masks\/[1-9]\d*\.[a-z]+\.png$/.test(name) : /^[\w-]+\.(?:py|md|txt)$/.test(name)
+    assert.deepEqual(files.filter(name => !kinds(name)), [], 'a file of another kind')
+    assert.deepEqual(files.filter(name => name.endsWith('.py')).sort(), ['make_masks.py', 'plate_style.py', 'plate_view.py', 'test_plate_style.py'])
+    // The weights are 379 MB and a mask is a few kB: nothing here is large.
+    for (const name of files) assert.ok(statSync(join(root, styleDir, name)).size < 200_000, `${name} is large`)
+})
+
+// The tool's files point a reader to its notes by their file names (the rules, the two READMEs). A
+// name that is no file of the repository leaves that reader with nothing: the tool once said that
+// a `SPEC.md` has where its limits come from, and no folder has such a file.
+test('a note that a file of the tool names is a file of the repository', () => {
+    const files = readdirSync(join(root, styleDir)).filter(name => /\.(?:py|md|txt)$/.test(name))
+    const named = files.flatMap(file => [...read(`${styleDir}/${file}`).matchAll(/[\w./-]*[\w-]\.md\b/g)].map(match => [file, match[0]]))
+    assert.ok(named.some(([file, name]) => file === 'plate_style.py' && name === 'RULES.md'), 'the tool no longer says where its limits come from')
+    // Beside the file, by its place from there (../README.md), or by its path from the root.
+    const there = name => [styleDir, ''].some(folder => existsSync(join(root, folder, name)))
+    assert.deepEqual(named.filter(([, name]) => !there(name)).map(([file, name]) => `${file} names ${name}, which is not there`), [])
+})
+
+// The words a credit adds are written in three places that cannot read each other: the tool, the
+// import, and the site's strings. They are the same words in the same order.
+test('the tool, the import and the site have the same words for what was done, in the same order', () => {
+    const style = read(`${styleDir}/plate_style.py`)
+    assert.match(style, new RegExp(`^CREDIT = "${CREDIT}"$`, 'm'))
+    const tool = [...style.slice(style.indexOf('def credit_words'), style.indexOf('def edit(')).matchAll(/\("([a-z ]+)", /g)].map(match => match[1])
+    assert.deepEqual(tool, [...WORDS.map(([words]) => words), 'levels matched'])
+    const theImport = read('scripts/plates/import-plates.py')
+    assert.match(theImport, new RegExp(`^EDITED = '${CREDIT}'$`, 'm'))
+    const table = /^EDITED_WORDS = \(((?:[^\n]*\n)*?[^\n]*)\)\n\n/m.exec(theImport)?.[1] ?? ''
+    assert.deepEqual([...table.matchAll(/\('([a-z ]+)', '([a-z-]+)'\)/g)].map(match => [match[1], match[2]]), WORDS)
+    assert.doesNotMatch(table, /levels/)
+    // The site: the line and the words are keys of the translation sheets, so each is written out in
+    // the service that puts the line together, and listed in strings.json in the same order.
+    const service = read('src/app/plates/plates.service.ts')
+    assert.match(service, new RegExp(`^export const EDITED_LINE = '${CREDIT}\\{what\\}'$`, 'm'))
+    const site = /^export const EDITED_WORDS = \[([^\]\n]*)\]$/m.exec(service)?.[1] ?? ''
+    assert.deepEqual([...site.matchAll(/'([a-z ]+)'/g)].map(match => match[1]), WORDS.map(([words]) => words))
+    const listed = Object.keys(json('scripts/plates/strings.json').strings)
+    assert.deepEqual(listed.slice(listed.indexOf(`${CREDIT}{what}`)).slice(0, 1 + WORDS.length), [`${CREDIT}{what}`, ...WORDS.map(([words]) => words)])
+})
+
+// The list of all credits tells a visitor what was done to some plates and how. Each of its
+// sentences is about the pack, so the records are held to it here: a plate that is edited in
+// another way, or a background that was taken away without the bird's mask, fails until the
+// sentence says so (scripts/plates/strings.json, and its key in the credits list).
+test('what the list of all credits says about the edited plates is true of them', () => {
+    const strings = Object.keys(json('scripts/plates/strings.json').strings)
+    const says = words => assert.ok(strings.some(string => string.includes(words)), `no string says "${words}"`)
+    const done = Object.fromEntries(edited.map(id => [id, wordsOf(now.records[id].edit.ops)]))
+    assert.ok(edited.length > 0, 'the list speaks of edited plates, and the pack has none')
+
+    // "Each was cut to the card from a scan. On some, this site took away a frame or a painted
+    // background or softened a cut edge; the credit of such a plate says so." A recut is a cut;
+    // the three other words are the three things the sentence names, and each is true of a plate.
+    says('Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; '
+        + 'the credit of such a plate says so.')
+    const named = ['frame removed', 'background removed', 'edges softened']
+    for (const id of edited) {
+        assert.deepEqual(done[id].filter(words => words !== 'recut' && !named.includes(words)), [], `${id}: edited in a way the list does not name`)
+        assert.ok(done[id].some(words => named.includes(words)), `${id}: an edited plate from which nothing was taken away and no edge softened`)
+        assert.deepEqual(now.credits[id]?.edited ?? (now.held.includes(id) ? done[id] : undefined), done[id], `${id}: its credit does not say so`)
+    }
+    for (const words of named)
+        assert.ok(edited.some(id => done[id].includes(words)), `the list says "${words}" of some plate, and it is true of none`)
+
+    // "Where a background was taken away, a program marked the bird's outline and plain code
+    // removed the rest." The program's outline is the mask named "bird", which the record pins
+    // with the model that made it and the boxes and points it was made from (the rule above holds
+    // those); the operation that takes the background away keeps it, and what the operation does
+    // with it is the tool's plain code (the test of the tool's imports above).
+    says("Where a background was taken away, a program marked the bird's outline and plain code removed the rest.")
+    for (const id of edited) {
+        const edit = now.records[id].edit
+        for (const op of edit.ops.filter(op => op.op === 'remove-background')) {
+            assert.ok(op.keep?.includes('bird'), `${id}: a background was taken away without the bird's mask`)
+            assert.ok(edit.masks?.bird && edit.maskModel?.name === MASK_MODEL.name && edit.prompts?.bird?.length > 0,
+                `${id}: the bird's mask is not one the record says a program made`)
+        }
+    }
+
+    // "Nothing was drawn, filled, repainted, recoloured or mirrored." An edit is made of the tool's
+    // operations and of nothing else, and the pack takes all of them but the one that changes a
+    // colour. With the scans at hand the tool's own check holds each picture to its scan's pixels
+    // (the last two tests); here the operations are held to the list.
+    says('Nothing was drawn, filled, repainted, recoloured or mirrored.')
+    assert.match(read(`${styleDir}/plate_style.py`), /^OPS = \("recut", "remove-frame", "remove-background", "fade", "levels"\)$/m)
+    for (const id of edited)
+        assert.deepEqual(now.records[id].edit.ops.map(op => op.op).filter(op => !WORDS.some(([, known]) => known === op)), [], `${id}: an operation the pack does not take`)
+})
+
+// The front README says that plates were edited, and the folder's README says which. They are the
+// pack's. The front README gives no number of them: every batch of edits would have to change it,
+// and two batches that are made side by side would change the same word.
+test('the plates the READMEs name as edited are the edited plates of the pack, each with the words its credit adds', () => {
+    const shown = edited.filter(id => !now.held.includes(id))
+    const front = /\. (\w+) were then edited for the site: /.exec(read('README.md'))?.[1]
+    assert.equal(front, shown.length ? 'Some' : undefined, 'README.md: that plates were edited for the site, without their number')
+
+    const readme = read('scripts/plates/README.md')
+    const section = readme.slice(readme.indexOf('\n## The edit\n'), readme.indexOf('\n## The frame on a card\'s page\n'))
+    const rows = [...section.matchAll(/^\| [^|(]+ \((\d+)\) \|[^|]*\| ([a-z, ]+) \|$/gm)].map(match => [match[1], match[2]])
+    assert.deepEqual(rows.sort(([a], [b]) => numeric(a, b)), edited.map(id => [id, wordsOf(now.records[id].edit.ops).join(', ')]),
+        'scripts/plates/README.md, the table of the plates that were edited')
+    for (const id of Object.keys(AS_THEY_WERE))
+        assert.match(section, new RegExp(`\\(${id}\\)`), `scripts/plates/README.md no longer names the plate ${id} that was left as it is`)
+})
+
+// ---- With the scans at hand: every edited picture, made again ------------------------------------------
+const canEdit = hasPython && spawnSync(python, ['-c', 'import numpy, PIL, scipy']).status === 0
+const withScans = {
+    skip: (!process.env.PLATES_FETCHED && 'set PLATES_FETCHED to the folder that holds the fetched files')
+        || (!canEdit && `needs numpy, pillow and scipy for ${python} (scripts/plates/requirements.txt)`),
+    timeout: 1200000,
+}
+const check = (...where) => spawnSync(python, [`${styleDir}/plate_style.py`, 'check', '--scans', process.env.PLATES_FETCHED, ...where],
+    { cwd: root, encoding: 'utf8', env: { ...process.env, PYTHONDONTWRITEBYTECODE: '1' } })
+
+test('every edited picture is what the tool makes of its scan, its operations and its masks, byte for byte', withScans, () => {
+    const run = check()
+    assert.equal(run.status, 0, run.stderr)
+    assert.match(run.stdout, new RegExp(`^${edited.length} edited plates: every picture is made again byte for byte from its scan, its operations and its masks, is the pack's file`, 'm'))
+})
+
+test('the tool finds an edit whose picture is not what it makes, a changed mask and another file in the pack', withScans, () => {
+    // A copy of the pack's record with the edited plates alone, of their pictures and of their masks.
+    const folder = mkdtempSync(join(tmpdir(), 'plate-style-pack-'))
+    try {
+        const [id] = edited
+        const records = Object.fromEntries(edited.map(key => [key, now.records[key]]))
+        const write = changed => writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: changed }))
+        cpSync(join(root, maskDir), join(folder, 'masks'), { recursive: true })
+        for (const key of edited) cpSync(join(root, packDir, `${key}.webp`), join(folder, 'pack', `${key}.webp`))
+        const where = ['--pack-records', join(folder, 'records.json'), '--pack', join(folder, 'pack'), '--masks', join(folder, 'masks')]
+        write(records)
+        const good = check(...where)
+        assert.equal(good.status, 0, good.stderr)
+
+        // An operation's number changed, and the picture left as it was: the edit's picture is not what the tool makes.
+        const changed = structuredClone(records)
+        const fade = changed[id].edit.ops.find(op => op.op === 'fade') ?? changed[id].edit.ops[0]
+        if (fade.op === 'fade') fade.width += 4
+        else fade.feather = (fade.feather ?? 0) + 3
+        write(changed)
+        assert.match(check(...where).stderr, new RegExp(`^${id} [^\\n]*: the picture made now is not the one the record pins$`, 'm'))
+        write(records)
+
+        // A mask with other bytes than the record pins.
+        const withMasks = edited.find(key => Object.keys(records[key].edit.masks ?? {}).length > 0)
+        const mask = Object.values(records[withMasks].edit.masks)[0].file
+        const bytes = readFileSync(join(folder, 'masks', mask))
+        writeFileSync(join(folder, 'masks', mask), Buffer.concat([bytes, Buffer.from([0])]))
+        assert.match(check(...where).stderr, new RegExp(`^${withMasks} [^\\n]*: not the mask the record pins: ${mask.replaceAll('.', '\\.')}$`, 'm'))
+        writeFileSync(join(folder, 'masks', mask), bytes)
+
+        // The cutter's own picture in the pack, where the record has an edit.
+        writeFileSync(join(folder, 'pack', `${id}.webp`), 'not the edited picture')
+        assert.match(check(...where).stderr, new RegExp(`^${id} [^\\n]*: the pack's picture is not the edited picture the record pins$`, 'm'))
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+})

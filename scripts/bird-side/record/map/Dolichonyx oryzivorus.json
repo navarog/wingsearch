@@ -1,0 +1,128 @@
+{
+ "bird": "Dolichonyx oryzivorus",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Chiefly eastern U. S. and Canada",
+   "fact": "map1"
+  },
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "Chiefly eastern U. S. and Canada",
+   "fact": "map1"
+  },
+  {
+   "area": "US-MT",
+   "kind": "lives",
+   "words": "occurs in Montana, Idaho, Washington, Utah, Nevada, etc.",
+   "fact": "map2"
+  },
+  {
+   "area": "US-ID",
+   "kind": "lives",
+   "words": "occurs in Montana, Idaho, Washington, Utah, Nevada, etc.",
+   "fact": "map2"
+  },
+  {
+   "area": "US-WA",
+   "kind": "lives",
+   "words": "occurs in Montana, Idaho, Washington, Utah, Nevada, etc.",
+   "fact": "map2"
+  },
+  {
+   "area": "US-UT",
+   "kind": "lives",
+   "words": "occurs in Montana, Idaho, Washington, Utah, Nevada, etc.",
+   "fact": "map2"
+  },
+  {
+   "area": "US-NV",
+   "kind": "lives",
+   "words": "occurs in Montana, Idaho, Washington, Utah, Nevada, etc.",
+   "fact": "map2"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "In the West Indies, where this bird retires in winter",
+   "fact": "map3"
+  },
+  {
+   "area": "BLZ",
+   "kind": "winters",
+   "words": "Central and South America",
+   "fact": "map4"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "Central and South America",
+   "fact": "map4"
+  },
+  {
+   "area": "HND",
+   "kind": "winters",
+   "words": "Central and South America",
+   "fact": "map4"
+  },
+  {
+   "area": "SLV",
+   "kind": "winters",
+   "words": "Central and South America",
+   "fact": "map4"
+  },
+  {
+   "area": "NIC",
+   "kind": "winters",
+   "words": "Central and South America",
+   "fact": "map4"
+  },
+  {
+   "area": "CRI",
+   "kind": "winters",
+   "words": "Central and South America",
+   "fact": "map4"
+  },
+  {
+   "area": "PAN",
+   "kind": "winters",
+   "words": "Central and South America",
+   "fact": "map4"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "winters",
+   "words": "Central and South America",
+   "fact": "map4"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. to 54° in the region of the Saskatchewan",
+   "why": "a limit (“N. to”): the book says how far north it goes, not a land it fills",
+   "fact": "nd1"
+  },
+  {
+   "words": "W. not ordinarily beyond the central plains",
+   "why": "a limit (“not … beyond”), and plains, which are no area of the map’s set",
+   "fact": "nd2"
+  },
+  {
+   "words": "sometimes S. to the Gulf States",
+   "why": "a limit (“S. to”), and no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "breeds mainly in about the northern half of its N. Am. range",
+   "why": "a half of a range, not a land with a name",
+   "fact": "nd4"
+  },
+  {
+   "words": "spreading over meadows of the Middle and Northern States from the Atlantic to Kansas and Dakota",
+   "why": "“the Middle and Northern States” are groups of states that the map’s set does not have under those names, and “from the Atlantic to Kansas and Dakota” gives the ends of a stretch, which are limits; the United States is already filled, as “Lives”",
+   "fact": "nd5"
+  }
+ ]
+}

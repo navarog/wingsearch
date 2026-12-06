@@ -1,0 +1,1098 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Loxia curvirostra",
+ "common": "Red Crossbill",
+ "card": {
+  "id": 194,
+  "common": "Red Crossbill",
+  "set": "core",
+  "points": 6.0,
+  "wingspan_cm": 28,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "These birds use their specialized bills to pry apart conifer seed cones.",
+  "power": "All players gain 1 [seed] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 441,
+   "page": "385",
+   "lines": [
+    [
+     441,
+     28
+    ],
+    [
+     441,
+     29
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "385",
+     "text_layer": "L. curviros'tra mi'nor. (Lat. curvirostris, curve-billed; minor, lesser, smallei-. Figs. 245, 246.) Aaierican Red Crossbill.",
+     "text": "L. curviros'tra mi'nor. (Lat. curvirostris, curve-billed; minor, lesser, smaller. Figs. 245, 246.) American Red Crossbill.",
+     "differences": [
+      {
+       "text_layer": "smallei-.",
+       "scan": "smaller."
+      },
+      {
+       "text_layer": "Aaierican",
+       "scan": "American"
+      }
+     ]
+    }
+   ],
+   "level": "form, as a species heading",
+   "speaks_of": "L. curvirostra minor, “American Red Crossbill”: the American form of the card's species",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n438/mode/1up",
+   "of": "of the form minor",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "f",
+   "volume": "coues1903-1",
+   "leaf": 442,
+   "page": "386",
+   "lines": [
+    [
+     442,
+     32
+    ],
+    [
+     442,
+     32
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "386",
+     "text_layer": "L. c. strick'landi. (To H. E. Strickland. Fig. 247.) Mexican Crossbill.",
+     "text": "L. c. strick'landi. (To H. E. Strickland. Fig. 247.) Mexican Crossbill.",
+     "differences": []
+    }
+   ],
+   "level": "form",
+   "speaks_of": "the form L. c. stricklandi, “Mexican Crossbill”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up",
+   "of": "of the form stricklandi",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "coues1903-1",
+   "leaf": 440,
+   "page": "384",
+   "lines": [
+    [
+     440,
+     6
+    ],
+    [
+     440,
+     6
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "384",
+     "text_layer": "LOX'IA. (Gr. \\o^6si loxos, crooked.) Crossbills.",
+     "text": "LOX'IA. (Gr. λοξός, loxos, crooked.) Crossbills.",
+     "differences": [
+      {
+       "text_layer": "\\o^6si loxos",
+       "scan": "λοξός, loxos"
+      }
+     ]
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Loxia, “Crossbills”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n437/mode/1up",
+   "of": "of the genus",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "flocks",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 442,
+   "page": "386",
+   "lines": [
+    [
+     442,
+     20
+    ],
+    [
+     442,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "386",
+     "text_layer": "abundant irregularly, in unwary but timid flocks, usually including some individuals of the other species, fluttering and creeping about in the foliage of coniferous trees.",
+     "text": "abundant irregularly, in unwary but timid flocks, usually including some individuals of the other species, fluttering and creeping about in the foliage of coniferous trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up"
+   ],
+   "of": "of the form minor",
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "red",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 441,
+   "page": "385",
+   "lines": [
+    [
+     441,
+     29
+    ],
+    [
+     441,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "385",
+     "text_layer": "Adult ^: Red; wings and tail blackish, without white markings.",
+     "text": "Adult ♂: Red; wings and tail blackish, without white markings.",
+     "differences": [
+      {
+       "text_layer": "Adult ^:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    },
+    {
+     "leaf": 441,
+     "page": "385",
+     "text_layer": "It is usually tile -red or cinnabar, heightening in some cases to vermilion, in olhers shading to brownish-red, and often mixed not only with gray, but with olivaceous or saffron-yellowish tints.",
+     "text": "It is usually tile-red or cinnabar, heightening in some cases to vermilion, in others shading to brownish-red, and often mixed not only with gray, but with olivaceous or saffron-yellowish tints.",
+     "differences": [
+      {
+       "text_layer": "tile -red",
+       "scan": "tile-red"
+      },
+      {
+       "text_layer": "olhers",
+       "scan": "others"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n438/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n438/mode/1up"
+   ],
+   "of": "of the form minor",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 441,
+   "page": "385",
+   "lines": [
+    [
+     441,
+     51
+    ],
+    [
+     441,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "385",
+     "text_layer": "Length about 6.00",
+     "text": "Length about 6.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n438/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n438/mode/1up"
+   ],
+   "of": "of the form minor",
+   "label": "Length, male",
+   "value": "6.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 441,
+   "page": "385",
+   "lines": [
+    [
+     441,
+     51
+    ],
+    [
+     441,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "385",
+     "text_layer": "wing 3.50",
+     "text": "wing 3.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n438/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n438/mode/1up"
+   ],
+   "of": "of the form minor",
+   "label": "Wing, male",
+   "value": "3.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "8.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 442,
+   "page": "386",
+   "lines": [
+    [
+     442,
+     17
+    ],
+    [
+     442,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "386",
+     "text_layer": "N. Am., alpine and northerly; S. in most of the U. S. in winter, sometimes even to South",
+     "text": "N. Am., alpine and northerly; S. in most of the U. S. in winter, sometimes even to South",
+     "differences": []
+    },
+    {
+     "leaf": 442,
+     "page": "386",
+     "text_layer": "Carolina and Louisiana; resident in Maine.",
+     "text": "Carolina and Louisiana; resident in Maine,",
+     "differences": [
+      {
+       "text_layer": "Maine.",
+       "scan": "Maine,"
+      }
+     ],
+     "joins": "runs on; the text layer has the lines out of order"
+    },
+    {
+     "leaf": 442,
+     "page": "386",
+     "text_layer": "etc., mountains S. to Georgia, and in the Rocky and other mountains of the West",
+     "text": "etc., mountains S. to Georgia, and in the Rocky and other mountains of the West",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up"
+   ],
+   "of": "of the form minor",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 442,
+   "page": "386",
+   "lines": [
+    [
+     442,
+     22
+    ],
+    [
+     442,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "386",
+     "text_layer": "Nesting often in winter or early spring when snow still covers the ground; nest in forks or among twigs of a tree, founded on a mass of twigs and bark-strips, the inside felted of finer materials, including small twigs, rootlets, grasses, hair, feathers, etc.",
+     "text": "Nesting often in winter or early spring when snow still covers the ground; nest in forks or among twigs of a tree, founded on a mass of twigs and bark-strips, the inside felted of finer materials, including small twigs, rootlets, grasses, hair, feathers, etc.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up"
+   ],
+   "of": "of the form minor",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 442,
+   "page": "386",
+   "lines": [
+    [
+     442,
+     24
+    ],
+    [
+     442,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "386",
+     "text_layer": "eggs 8-4",
+     "text": "eggs 3–4",
+     "differences": [
+      {
+       "text_layer": "8-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up"
+   ],
+   "of": "of the form minor",
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "which",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 442,
+   "page": "386",
+   "lines": [
+    [
+     442,
+     28
+    ],
+    [
+     442,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "386",
+     "text_layer": "Our bird is recognizable as a subspecies distinct from L. curvirostra of Europe",
+     "text": "Our bird is recognizable as a subspecies distinct from L. curvirostra of Europe",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up"
+   ],
+   "of": "of the form minor",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "frange",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 442,
+   "page": "386",
+   "lines": [
+    [
+     442,
+     35
+    ],
+    [
+     442,
+     38
+    ]
+   ],
+   "heading": "f",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "386",
+     "text_layer": "Southern Eocky Mts.; westward to the Sierras Nevadas, and southward on the table lands of Mexico to Guatemala.",
+     "text": "Southern Rocky Mts.; westward to the Sierras Nevadas, and southward on the table lands of Mexico to Guatemala.",
+     "differences": [
+      {
+       "text_layer": "Eocky",
+       "scan": "Rocky"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up"
+   ],
+   "of": "of the form stricklandi",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap245",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 441,
+   "page": "385",
+   "lines": [
+    [
+     441,
+     53
+    ],
+    [
+     441,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "385",
+     "text_layer": "Fio. 245. —Common CrossbiU, cf 9, rediiced. (Sheppard del. Nichols sc.)",
+     "text": "Fig. 245. — Common Crossbill, ♂ ♀, reduced. (Sheppard del. Nichols sc.)",
+     "differences": [
+      {
+       "text_layer": "Fio.",
+       "scan": "Fig."
+      },
+      {
+       "text_layer": "—Common CrossbiU, cf 9, rediiced.",
+       "scan": "— Common Crossbill, ♂ ♀, reduced."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n438/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n438/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap246",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 442,
+   "page": "386",
+   "lines": [
+    [
+     442,
+     2
+    ],
+    [
+     442,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "386",
+     "text_layer": "-American Red Crossbill. (L. A. Fuertes.)",
+     "text": "Fig. 246. — American Red Crossbill. (L. A. Fuertes.)",
+     "differences": [
+      {
+       "text_layer": "-American",
+       "scan": "Fig. 246. — American"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up"
+   ],
+   "heading_note": "a caption; it stands by its figure on the page of the account",
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the cut-out given to the second reading missed the first words; the first reading of the whole caption stands",
+    "second_reading_found": [
+     {
+      "same": null,
+      "note": "the picture is cut off at the left: it shows only '— American Red Crossbill. (L. A. Fuertes.)', which agrees with the words; the leading 'Fig. 246.' is not in the picture, so that part could not be checked",
+      "then": "the cut-out given to the second reading missed the first words; the first reading of the whole caption stands",
+      "words": "Fig. 246. — American Red Crossbill. (L. A. Fuertes.)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "crossed",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 440,
+   "page": "384",
+   "lines": [
+    [
+     440,
+     6
+    ],
+    [
+     440,
+     7
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "384",
+     "text_layer": "Bill metagnuthoiis; both mandibles falcate, deflected to opposite sides, their points crossed (unique among birds).",
+     "text": "Bill metagnathous; both mandibles falcate, deflected to opposite sides, their points crossed (unique among birds).",
+     "differences": [
+      {
+       "text_layer": "metagnuthoiis",
+       "scan": "metagnathous"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n437/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 440,
+   "page": "384",
+   "lines": [
+    [
+     440,
+     32
+    ],
+    [
+     440,
+     33
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "384",
+     "text_layer": "Sexes dissimilar in color. $ red, 9 brown with olive or yellowish tinge.",
+     "text": "Sexes dissimilar in color. ♂ red, ♀ brown with olive or yellowish tinge.",
+     "differences": [
+      {
+       "text_layer": "$ red, 9 brown",
+       "scan": "♂ red, ♀ brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n437/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nestlings",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 440,
+   "page": "384",
+   "lines": [
+    [
+     440,
+     35
+    ],
+    [
+     440,
+     36
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "384",
+     "text_layer": "The conformation is only completed at maturity, for in nestlings the points of the bill are not crossed.",
+     "text": "The conformation is only completed at maturity, for in nestlings the points of the bill are not crossed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n437/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tool",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 440,
+   "page": "384",
+   "lines": [
+    [
+     440,
+     36
+    ],
+    [
+     440,
+     40
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "384",
+     "text_layer": "The structures concerned in what would appear at first sight to be a deformity constitute a handy tool for cracking nuts of some kinds and shelling out their kernels; it acts like a pair of cutting pliers, — pincers and scissors in one, — and the tongue comes into play at the same time as a scoop to secure the seed or pip thus exposed in a pine-cone or fleshy fruit.",
+     "text": "The structures concerned in what would appear at first sight to be a deformity constitute a handy tool for cracking nuts of some kinds and shelling out their kernels; it acts like a pair of cutting pliers, — pincers and scissors in one, — and the tongue comes into play at the same time as a scoop to secure the seed or pip thus exposed in a pine-cone or fleshy fruit.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n437/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "winterbreed",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 440,
+   "page": "384",
+   "lines": [
+    [
+     440,
+     40
+    ],
+    [
+     440,
+     42
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "384",
+     "text_layer": "Our two species inhabit the northern parts of America, coming southward in flocks in the fall; but they are also resident in northern and mountainous parts of the U. S., where they sometimes breed in winter.",
+     "text": "Our two species inhabit the northern parts of America, coming southward in flocks in the fall; but they are also resident in northern and mountainous parts of the U. S., where they sometimes breed in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n437/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "gfood",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 440,
+   "page": "384",
+   "lines": [
+    [
+     440,
+     42
+    ],
+    [
+     440,
+     45
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 440,
+     "page": "384",
+     "text_layer": "They are irregularly migratory according to exigencies of weather and food-supply; are eminently gregarious, and feed principally upon pine seeds, which they skilfully husk out of the cones with their curious bills.",
+     "text": "They are irregularly migratory according to exigencies of weather and food-supply; are eminently gregarious, and feed principally upon pine seeds, which they skilfully husk out of the cones with their curious bills.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n437/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "captive",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 441,
+   "page": "385",
+   "lines": [
+    [
+     441,
+     48
+    ],
+    [
+     441,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 441,
+     "page": "385",
+     "text_layer": "Orange, chrome, or gamboge ^ ^ are sometimes seen, and in captivity the European species of which ours is a variety is well known to lose the rod tints; the same is doubtless true under some circumstances of all the members of this genus, in a state of nature.",
+     "text": "Orange, chrome, or gamboge ♂ ♂ are sometimes seen, and in captivity the European species of which ours is a variety is well known to lose the red tints; the same is doubtless true under some circumstances of all the members of this genus, in a state of nature.",
+     "differences": [
+      {
+       "text_layer": "gamboge ^ ^ are",
+       "scan": "gamboge ♂ ♂ are"
+      },
+      {
+       "text_layer": "rod tints",
+       "scan": "red tints"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n438/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n438/mode/1up"
+   ],
+   "of": "of the form minor",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 442,
+   "page": "386",
+   "lines": [
+    [
+     442,
+     4
+    ],
+    [
+     442,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 442,
+     "page": "386",
+     "text_layer": "9 and young: Dull gre<'nish-olive, inueh mixed with gray or dusky, brighter and more yellowish on head and rump",
+     "text": "♀ and young: Dull greenish-olive, much mixed with gray or dusky, brighter and more yellowish on head and rump",
+     "differences": [
+      {
+       "text_layer": "9 and young",
+       "scan": "♀ and young"
+      },
+      {
+       "text_layer": "gre<'nish-olive, inueh",
+       "scan": "greenish-olive, much"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n439/mode/1up"
+   ],
+   "of": "of the form minor",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "flocks",
+     "red",
+     "len",
+     "wing",
+     "range",
+     "nest",
+     "eggs",
+     "which",
+     "frange",
+     "cap245",
+     "cap246",
+     "crossed",
+     "sexes",
+     "nestlings",
+     "tool",
+     "winterbreed",
+     "gfood",
+     "captive",
+     "female"
+    ]
+   }
+  }
+ },
+ "left_out": [
+  {
+   "part": "wingspan",
+   "why": "the account gives no extent of wings"
+  }
+ ],
+ "dropped": [],
+ "uses": [
+  "flocks",
+  "red",
+  "len",
+  "wing",
+  "range",
+  "nest",
+  "eggs",
+  "which",
+  "frange",
+  "cap245",
+  "cap246",
+  "crossed",
+  "sexes",
+  "nestlings",
+  "tool",
+  "winterbreed",
+  "gfood",
+  "captive",
+  "female"
+ ]
+}
