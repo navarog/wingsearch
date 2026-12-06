@@ -1,0 +1,232 @@
+bird	mark	key	text	made_from
+Anarhynchus frontalis	source	buller1873	Buller, 1873	list: the short name and the year of the work (works.json)
+Anarhynchus frontalis	source	buller1888	Buller, 1888	list: the short name and the year of the work (works.json)
+Anarhynchus frontalis	alt	buller1888-plate-wrybill	A small grey and white shore bird with a long black bill and a dark band on its breast, standing on sand before a rock.	spec: written for this page; held against the picture by a second reader: agrees
+Anarhynchus frontalis	passage	cap88	WRY-BILLED PLOVER. ANARHYNCHUS FRONTALIS.	data: the passage of this entry, as proved
+Anarhynchus frontalis	source	buller1888	Walter Lawry Buller, A History of the Birds of New Zealand, second edition, vol. 2, 1888, plate after p. 10.	list: the work (works.json) and the page of the entry
+Anarhynchus frontalis	credit	buller1888-plate-wrybill	Part of a plate by J. G. Keulemans, in Buller, 1888.	spec: written for this page; held against the picture by a second reader: agrees
+Anarhynchus frontalis	credit	buller1888-plate-wrybill	The orange feet at the top are another bird’s: the plate shows two.	spec: written for this page; held against the picture by a second reader: agrees
+Anarhynchus frontalis	passage	right	Bill longer than the head, pointed, curved to the right or off side, curled slightly on itself in a leaf-like manner	data: the passage of this entry, as proved
+Anarhynchus frontalis	source	buller1873	Walter Lawry Buller, A History of the Birds of New Zealand, 1873, p. 217.	list: the work (works.json) and the page of the entry
+Anarhynchus frontalis	whose	right	Words of T. H. Potts, as Buller gives him.	data: whose words the entry gives
+Anarhynchus frontalis	passage	always	At this early stage the peculiar deflection of the bill, although slight, is perceptible; and it is always turned to the right or off side.	data: the passage of this entry, as proved
+Anarhynchus frontalis	source	buller1873	Walter Lawry Buller, A History of the Birds of New Zealand, 1873, p. 218.	list: the work (works.json) and the page of the entry
+Anarhynchus frontalis	whose	always	Words of T. H. Potts, as Buller transcribes him.	data: whose words the entry gives
+Anarhynchus frontalis	passage	wheel	They run with marvellous celerity, their little black legs, when viewed sideways, appearing to revolve like the spokes of a wheel.	data: the passage of this entry, as proved
+Anarhynchus frontalis	source	buller1888	Walter Lawry Buller, A History of the Birds of New Zealand, second edition, vol. 2, 1888, p. 10.	list: the work (works.json) and the page of the entry
+Anarhynchus frontalis	passage	syringe	the closed mandibles would form a tube through which water and insects could be drawn up, as water is sucked up by a syringe.	data: the passage of this entry, as proved
+Anarhynchus frontalis	source	buller1873	Walter Lawry Buller, A History of the Birds of New Zealand, 1873, p. 219.	list: the work (works.json) and the page of the entry
+Anarhynchus frontalis	whose	syringe	Words of T. H. Potts, as Buller transcribes him.	data: whose words the entry gives
+Anarhynchus frontalis	passage	deform	Mr. G. R. Gray, in his List of New-Zealand Birds (July 1862), pronounced the curved bill a mere deformity, adding “the bill is perfectly straight in most specimens,” a statement which appears to have been purely hypothetical.	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	scoop	A bird endowed with a straight bill, or with an upcurved or decurved one, would be less fitted for the peculiar mode of hunting by which the Anarhynchus obtains its living, as must be at once apparent to any one who has watched this bird running rapidly round the boulders that lie on the surface of the ground and inserting its scoop sidewise at every step, in order to collect the insects and their larvæ that find concealment there.	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	food88	It is generally met with in small flocks on the smooth ocean-beach, or on the broad sand-banks and shingle-beds at the mouths of our tidal rivers, where it feeds upon minute crustaceans, fluviatile insects, and other marine life, for the capture of which its peculiar bill is specially adapted.	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	thrust	The horny point of the bill of this bird, from its peculiar form, is sufficiently strong to be used for thrusting between and under stones and pebbles.	data: the passage of this entry, as proved
+Anarhynchus frontalis	whose	thrust	Words of T. H. Potts, as Buller transcribes him.	data: whose words the entry gives
+Anarhynchus frontalis	passage	len	Total length 8 inches	data: the passage of this entry, as proved
+Anarhynchus frontalis	source	buller1873	Walter Lawry Buller, A History of the Birds of New Zealand, 1873, p. 216.	list: the work (works.json) and the page of the entry
+Anarhynchus frontalis	conv	len	The book’s own figure: 8 inches. 1 inch = 2.54 cm, so 8 × 2.54 = 20.3 cm.	data: the book’s figure, and the figure times the stated factor
+Anarhynchus frontalis	numlabel	len	Total length	data: what the entry measures
+Anarhynchus frontalis	looked	span	Buller, 1873, pp. 216–219: gives the folded wing (“wing, from flexure, 4·75”), not the spread of both wings. Buller, 1888, vol. 2, pp. 9–10: none. Wikidata, item Q901136, read on 4 December 2026 at 20:23 UTC: no wingspan.	spec: what was read for it; a second reader held it against the pages it names (readings/not-found.json)
+Anarhynchus frontalis	looked	weight	Buller, 1873, pp. 216–219, and Buller, 1888, vol. 2, pp. 9–10: none. Wikidata, item Q901136, read on 4 December 2026 at 20:23 UTC: one mass, 11.4 gram, marked as a weight at birth; none of a grown bird.	spec: what was read for it; a second reader held it against the pages it names (readings/not-found.json)
+Anarhynchus frontalis	passage	bill	Total length 8 inches; wing, from flexure, 4·75; tail 2; bill, following the curvature, 1·4	data: the passage of this entry, as proved
+Anarhynchus frontalis	conv	bill	The book’s own figure: 1·4 inches. 1 inch = 2.54 cm, so 1.4 × 2.54 = 3.6 cm.	data: the book’s figure, and the figure times the stated factor
+Anarhynchus frontalis	numlabel	bill	Bill, following the curvature	data: what the entry measures
+Anarhynchus frontalis	passage	C:pigeon_len	Length 17 in.	data: the passage of this entry, as proved
+Anarhynchus frontalis	source	saunders1899	Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 480.	list: the work (works.json) and the page of the entry
+Anarhynchus frontalis	conv	C:pigeon_len	The book’s own figure: 17 inches. 1 inch = 2.54 cm, so 17 × 2.54 = 43.2 cm.	data: the book’s figure, and the figure times the stated factor
+Anarhynchus frontalis	numlabel	C:pigeon_len	Length of a Wood-Pigeon	data: what the entry measures
+Anarhynchus frontalis	axis	built 0/5 of 50	0	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Anarhynchus frontalis	axis	built 1/5 of 50	10	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Anarhynchus frontalis	axis	built 2/5 of 50	20	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Anarhynchus frontalis	axis	built 3/5 of 50	30	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Anarhynchus frontalis	axis	built 4/5 of 50	40	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Anarhynchus frontalis	axis	built 5/5 of 50	50	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Anarhynchus frontalis	axis	built unit	cm	rule: the unit of the ruler’s numbers
+Anarhynchus frontalis	passage	look	Adult male. Crown, hind neck, and all the upper surface uniform dark grey, the wing-coverts edged with lighter … forehead, throat, and all the underparts pure white, the upper part of the breast crossed by a broad band of velvety black	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	female	Female. Similar to the male, but with the pectoral band much narrower and of a duller black.	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	spread88	a bird which had up to that period been deemed of rare occurrence was found to have a very general distribution along our shores, in all suitable localities, in both the North and South Islands.	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	where	These specimens were obtained on the shingly bed of the Rakaia, which is one of the largest of the snow rivers that intersect the Plains of Canterbury. The Anarhynchus, be it understood, is not confined to that locality; in fact it is of frequent occurrence, and may be observed during several months of the year at least, near the streams or back-waters of almost any of the rivers, which in their course disclose sandy spots and wide areas of shingle.	data: the passage of this entry, as proved
+Anarhynchus frontalis	whose	where	Words of T. H. Potts, as Buller transcribes him.	data: whose words the entry gives
+Anarhynchus frontalis	passage	young10	I have had much pleasure in presenting to the Museum specimens of the adult, and also the young bird in the state in which it may be found probably some ten days from the date on which it emerges from the shell (as figured in the Transactions).	data: the passage of this entry, as proved
+Anarhynchus frontalis	whose	young10	Words of T. H. Potts, as Buller transcribes him.	data: whose words the entry gives
+Anarhynchus frontalis	passage	north88	In the North Island the Wry-billed Plover is particularly plentiful during the spring and winter months on the extensive sand-banks at the mouth of the Kaipara, on the mud-flats of the Manukau basin*, in the Bay of Plenty, and on the ocean-beach between Waikanae and Wanganui, where numerous tidal streams and rivers discharge their waters.	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	nest	its nesting-place would be discovered with very little difficulty, were it not for the wonderful instinct it exhibits in selecting the ground for depositing its eggs. They are simply laid, without any preparation, amongst the pebbles of some river-bed usually, and never far from water	data: the passage of this entry, as proved
+Anarhynchus frontalis	whose	nest	Words of T. H. Potts, as Buller transcribes him.	data: whose words the entry gives
+Anarhynchus frontalis	passage	beds	Where we have seen this bird, it has never been far from water; and if, as I presume, the species is peculiar to this country, I can point to our larger river-beds as affording it admirable feeding-grounds.	data: the passage of this entry, as proved
+Anarhynchus frontalis	whose	beds	Words of T. H. Potts, as Buller transcribes him.	data: whose words the entry gives
+Anarhynchus frontalis	passage	H:s2	ANARHYNCHUS FRONTALIS. (WRY-BILLED PLOVER.)	data: the passage of this entry, as proved
+Anarhynchus frontalis	source	buller1888	Walter Lawry Buller, A History of the Birds of New Zealand, second edition, vol. 2, 1888, p. 9.	list: the work (works.json) and the page of the entry
+Anarhynchus frontalis	passage	named	The structural peculiarity from which this Plover derives its name is thus minutely described by	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	namedby	Potts from a fresh specimen:—Bill longer than the head, pointed, curved to the right or off side	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	native	Native name.—Ngutupare.	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	first	The species was first made known to science by MM. Quoy and Gaimard, who obtained it during the French Expedition in the years 1826–29	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	syn0	Anarhynchus frontalis, Quoy et Gaim. Voy. de l’Astr. Zool. i. p. 252, pl. 31, fig. 2 (1830).	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	syn1	Thinornis? frontalis, Gray, Gen. of B. iii., p. 545 (1847).	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	syn2	Anarhynchus albifrons, Schl. Handl. Dierk. i. p. 435 (1857).	data: the passage of this entry, as proved
+Anarhynchus frontalis	passage	syn3	Charadrius frontalis, Gray, Ibis, 1862, p. 234.	data: the passage of this entry, as proved
+Anarhynchus frontalis	source	buller1873	Walter Lawry Buller, A History of the Birds of New Zealand. London, 1873. Pages 216–219.	list: the work (works.json) and the pages of the entries this page stands on
+Anarhynchus frontalis	source	buller1888	Walter Lawry Buller, A History of the Birds of New Zealand, second edition, vol. 2. London, 1888. Pages 9–10; plate after p. 10.	list: the work (works.json) and the pages of the entries this page stands on
+Anarhynchus frontalis	source	saunders1899	Howard Saunders, An Illustrated Manual of British Birds. London, 1899. Page 480.	list: the work (works.json) and the pages of the entries this page stands on
+Anarhynchus frontalis	credit	buller1888-plate-wrybill	Public domain: published in London in 1888.	list: where and when the picture was published (pictures.json, its ground)
+Anarhynchus frontalis	source	icons	Food icons by Delapouite, from game-icons.net, licence CC BY 3.0; shown in the page’s ink.	list: the makers of the icons this page shows (icons.json)
+Falco peregrinus	source	coues1903	Coues, 1903	list: the short name and the year of the work (works.json)
+Falco peregrinus	passage	H:s	F. (R.) peregri'nus an'atum. (Lat. peregrinus, wandering; anatum, genitive plural of anas, a duck. Fig. 460.) American Peregrine Falcon. Duck Hawk. Great-footed Hawk.	data: the passage of this entry, as proved
+Falco peregrinus	source	coues1903	Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 669.	list: the work (works.json) and the page of the entry
+Falco peregrinus	whose	H:s	The book says this of the form anatum.	data: of which form of the bird the book says it
+Falco peregrinus	alt	coues-fig460	An old black-and-white picture from the book: two falcons on a rock, the nearer one facing us, the other behind it, seen from the side.	spec: written for this page; held against the picture by a second reader: agrees
+Falco peregrinus	passage	cap460	Fig. 460. — Peregrine Falcon, or Duck Hawk, ⅓ nat. size. (From Brehm.)	data: the passage of this entry, as proved
+Falco peregrinus	whose	cap460	The book says this of the form anatum.	data: of which form of the bird the book says it
+Falco peregrinus	credit	coues-fig460	From Coues, 1903, p. 669. The book took the cut from Brehm and does not name who drew it.	spec: written for this page; held against the picture by a second reader: agrees
+Falco peregrinus	passage	prowess	The Peregrine is a bird of noted prowess, habitually striking a quarry as large as itself or larger, as Grouse, Ducks, Herons, hares, etc.	data: the passage of this entry, as proved
+Falco peregrinus	source	coues1903	Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 670.	list: the work (works.json) and the page of the entry
+Falco peregrinus	whose	prowess	The book says this of the form anatum.	data: of which form of the bird the book says it
+Falco peregrinus	passage	tooth	Tomium of upper mandible strongly toothed, of under mandible deeply notched.	data: the passage of this entry, as proved
+Falco peregrinus	whose	tooth	The book says this of the form anatum.	data: of which form of the bird the book says it
+Falco peregrinus	passage	toes	toes very long, giving great grasp to the talons	data: the passage of this entry, as proved
+Falco peregrinus	whose	toes	The book says this of the form anatum.	data: of which form of the bird the book says it
+Falco peregrinus	passage	len	Size very variable; length of a good-sized ♀ 19.00	data: the passage of this entry, as proved
+Falco peregrinus	whose	len	The book says this of the form anatum.	data: of which form of the bird the book says it
+Falco peregrinus	conv	len	The book’s own figure: 19.00 inches. 1 inch = 2.54 cm, so 19.00 × 2.54 = 48.3 cm.	data: the book’s figure, and the figure times the stated factor
+Falco peregrinus	numlabel	len	Length, of a good-sized female	data: what the entry measures
+Falco peregrinus	passage	ext	Size very variable; length of a good-sized ♀ 19.00; extent 45.00	data: the passage of this entry, as proved
+Falco peregrinus	whose	ext	The book says this of the form anatum.	data: of which form of the bird the book says it
+Falco peregrinus	conv	ext	The book’s own figure: 45.00 inches. 1 inch = 2.54 cm, so 45.00 × 2.54 = 114.3 cm.	data: the book’s figure, and the figure times the stated factor
+Falco peregrinus	numlabel	ext	Extent, of a good-sized female	data: what the entry measures
+Falco peregrinus	looked	weight	Coues, 1903, vol. 2, pp. 669–670: none. Wikidata, item Q30535, read on 4 December 2026 at 20:23 UTC: no mass.	spec: what was read for it; a second reader held it against the pages it names (readings/not-found.json)
+Falco peregrinus	passage	C:pigeon_len	Length 17 in.	data: the passage of this entry, as proved
+Falco peregrinus	source	saunders1899	Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 480.	list: the work (works.json) and the page of the entry
+Falco peregrinus	conv	C:pigeon_len	The book’s own figure: 17 inches. 1 inch = 2.54 cm, so 17 × 2.54 = 43.2 cm.	data: the book’s figure, and the figure times the stated factor
+Falco peregrinus	numlabel	C:pigeon_len	Length of a Wood-Pigeon	data: what the entry measures
+Falco peregrinus	axis	built 0/5 of 150	0	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Falco peregrinus	axis	built 1/5 of 150	30	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Falco peregrinus	axis	built 2/5 of 150	60	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Falco peregrinus	axis	built 3/5 of 150	90	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Falco peregrinus	axis	built 4/5 of 150	120	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Falco peregrinus	axis	built 5/5 of 150	150	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Falco peregrinus	axis	built unit	cm	rule: the unit of the ruler’s numbers
+Falco peregrinus	passage	known	A medium-sized Falcon, about as large as the foregoing, but known at a glance from any bird of N. Am. by slaty-plumbeous or dark bluish-ash of upper parts, black “moustache,” and other marks, taken with its particular size and shape.	data: the passage of this entry, as proved
+Falco peregrinus	whose	known	The book says this of the form anatum.	data: of which form of the bird the book says it
+Falco peregrinus	passage	smaller	♂ averaging smaller	data: the passage of this entry, as proved
+Falco peregrinus	whose	smaller	The book says this of the form anatum.	data: of which form of the bird the book says it
+Falco peregrinus	passage	cosmo	This Falcon is the central figure in the whole genus, and in one or another of its geographical guises is cosmopolitan; it is universally but irregularly distributed in N. Am., scarcely to be considered common anywhere; breeds S. to S. Carolina on the Atlantic side, still farther S. in the West, usually in mountainous regions	data: the passage of this entry, as proved
+Falco peregrinus	whose	cosmo	The book says this of the form anatum.	data: of which form of the bird the book says it
+Falco peregrinus	passage	nest	nests on cliffs, niches of “cut banks,” or in hollows in high trees	data: the passage of this entry, as proved
+Falco peregrinus	whose	nest	The book says this of the form anatum.	data: of which form of the bird the book says it
+Falco peregrinus	source	coues1903	1903	list: the year of the work (works.json)
+Falco peregrinus	source	coues1903	Coues	list: the short name of the work (works.json)
+Falco peregrinus	source	coues1903	Elliott Coues, Key to North American Birds. Boston, 1903. Pages 669–670.	list: the work (works.json) and the pages of the entries this page stands on
+Falco peregrinus	source	saunders1899	Howard Saunders, An Illustrated Manual of British Birds. London, 1899. Page 480.	list: the work (works.json) and the pages of the entries this page stands on
+Falco peregrinus	credit	coues-fig460	Public domain: published in Boston in 1903.	list: where and when the picture was published (pictures.json, its ground)
+Falco peregrinus	source	icons	Food icons by Delapouite and Lorc, from game-icons.net, licence CC BY 3.0; shown in the page’s ink.	list: the makers of the icons this page shows (icons.json)
+Melanerpes formicivorus	source	cassin1856	Cassin, 1853–55	list: the short name and the year of the work (works.json)
+Melanerpes formicivorus	source	coues1903	Coues, 1903	list: the short name and the year of the work (works.json)
+Melanerpes formicivorus	source	beal1911	Beal, 1911	list: the short name and the year of the work (works.json)
+Melanerpes formicivorus	source	ridgway1914	Ridgway, 1914	list: the short name and the year of the work (works.json)
+Melanerpes formicivorus	passage	H:c	THE CALIFORNIAN WOODPECKER.	data: the passage of this entry, as proved
+Melanerpes formicivorus	source	cassin1856	John Cassin, Illustrations of the Birds of California, Texas, Oregon, British and Russian America, 1853–55, p. 9.	list: the work (works.json) and the page of the entry
+Melanerpes formicivorus	alt	cassin-plate2	An old coloured plate: two black, white and red woodpeckers on the trunk of a tree.	spec: written for this page; held against the picture by a second reader: agrees
+Melanerpes formicivorus	credit	cassin-plate2	Plate 2 of Cassin, 1853–55: drawn by Geo. G. White, put on stone by W. E. Hitchcock, printed and coloured by J. T. Bowen.	spec: written for this page; held against the picture by a second reader: agrees
+Melanerpes formicivorus	passage	c_holes	In the fall season this species is busily engaged in digging small holes in the bark of the pines and oaks, to receive acorns, one of which is placed in each hole, and is so tightly fitted or driven in, that it is with difficulty extracted.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	c_holes	Words of Dr A. L. Heermann, 1853, as Cassin transcribes him.	data: whose words the entry gives
+Melanerpes formicivorus	passage	c_nails	Thus the bark of a large pine, forty or fifty feet high, will present the appearance of being closely studded with brass nails, the heads only being visible.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	c_nails	Words of Dr A. L. Heermann, 1853, as Cassin transcribes him.	data: whose words the entry gives
+Melanerpes formicivorus	passage	c_stored	These acorns are thus stored in large quantities, and serve not only the woodpecker during the winter season, but are trespassed on by the jays, mice and squirrels.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	c_stored	Words of Dr A. L. Heermann, 1853, as Cassin transcribes him.	data: whose words the entry gives
+Melanerpes formicivorus	passage	H:ks	M. formici'vorus. (Lat. formica, an ant; voro, I devour. Fig. 409.) Ant-eating Woodpecker. Arizona Acorn Woodpecker.	data: the passage of this entry, as proved
+Melanerpes formicivorus	source	coues1903	Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 595.	list: the work (works.json) and the page of the entry
+Melanerpes formicivorus	whose	H:ks	The book says this of Coues’s “Arizona Acorn Woodpecker”.	data: of which form of the bird the book says it
+Melanerpes formicivorus	passage	b_name	The specific name of this bird, formicivorus, is not well chosen, for it eats fewer ants than most other species of woodpeckers.	data: the passage of this entry, as proved
+Melanerpes formicivorus	source	beal1911	F. E. L. Beal, Food of the Woodpeckers of the United States, 1911, p. 43.	list: the work (works.json) and the page of the entry
+Melanerpes formicivorus	whose	b_name	The book says this of the form bairdi.	data: of which form of the bird the book says it
+Melanerpes formicivorus	passage	b_larvae	No wood-boring larvæ were found. This seems to indicate that this bird uses its wood-pecking powers, not to find insects, but only to make places for storing food.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	b_larvae	The book says this of the form bairdi.	data: of which form of the bird the book says it
+Melanerpes formicivorus	passage	b_veg	The food was found to consist of 22.59 per cent of animal matter to 77.41 per cent of vegetable.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	b_veg	The book says this of the form bairdi.	data: of which form of the bird the book says it
+Melanerpes formicivorus	conv	b_veg	The book’s own figure: 77.41 per cent.	data: the book’s figure, and the figure times the stated factor
+Melanerpes formicivorus	numlabel	b_veg	Vegetable matter in the year's food	data: what the entry measures
+Melanerpes formicivorus	passage	b_animal	The food was found to consist of 22.59 per cent of animal matter to 77.41 per cent of vegetable.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	b_animal	The book says this of the form bairdi.	data: of which form of the bird the book says it
+Melanerpes formicivorus	conv	b_animal	The book’s own figure: 22.59 per cent.	data: the book’s figure, and the figure times the stated factor
+Melanerpes formicivorus	numlabel	b_animal	Animal matter in the year's food	data: what the entry measures
+Melanerpes formicivorus	passage	b_acorns	The principal item of the food of the California woodpecker is acorns. This amounts to 53.30 per cent of the food of the year	data: the passage of this entry, as proved
+Melanerpes formicivorus	source	beal1911	F. E. L. Beal, Food of the Woodpeckers of the United States, 1911, p. 44.	list: the work (works.json) and the page of the entry
+Melanerpes formicivorus	whose	b_acorns	The book says this of the form bairdi.	data: of which form of the bird the book says it
+Melanerpes formicivorus	conv	b_acorns	The book’s own figure: 53.30 per cent.	data: the book’s figure, and the figure times the stated factor
+Melanerpes formicivorus	numlabel	b_acorns	Acorns	data: what the entry measures
+Melanerpes formicivorus	passage	b_fruit	Fruit amounts to a little less than 23 per cent	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	b_fruit	The book says this of the form bairdi.	data: of which form of the bird the book says it
+Melanerpes formicivorus	conv	b_fruit	The book’s own figure: a little less than 23 per cent.	data: the book’s figure, and the figure times the stated factor
+Melanerpes formicivorus	numlabel	b_fruit	Fruit	data: what the entry measures
+Melanerpes formicivorus	passage	b_ants	Ants amount to 8.09 per cent of the food.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	b_ants	The book says this of the form bairdi.	data: of which form of the bird the book says it
+Melanerpes formicivorus	conv	b_ants	The book’s own figure: 8.09 per cent.	data: the book’s figure, and the figure times the stated factor
+Melanerpes formicivorus	numlabel	b_ants	Ants	data: what the entry measures
+Melanerpes formicivorus	axis	eats 0/5 of 100	0	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Melanerpes formicivorus	axis	eats 1/5 of 100	20	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Melanerpes formicivorus	axis	eats 2/5 of 100	40	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Melanerpes formicivorus	axis	eats 3/5 of 100	60	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Melanerpes formicivorus	axis	eats 4/5 of 100	80	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Melanerpes formicivorus	axis	eats 5/5 of 100	100	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Melanerpes formicivorus	axis	eats unit	%	rule: the unit of the ruler’s numbers
+Melanerpes formicivorus	passage	b_84	For the laboratory investigation of the food of the California woodpecker 84 stomachs were available.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	b_84	The book says this of the form bairdi.	data: of which form of the bird the book says it
+Melanerpes formicivorus	passage	k_len	Length (average of ♂ ♀) 9.50	data: the passage of this entry, as proved
+Melanerpes formicivorus	source	coues1903	Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 596.	list: the work (works.json) and the page of the entry
+Melanerpes formicivorus	whose	k_len	The book says this of Coues’s “Arizona Acorn Woodpecker”.	data: of which form of the bird the book says it
+Melanerpes formicivorus	conv	k_len	The book’s own figure: 9.50 inches. 1 inch = 2.54 cm, so 9.50 × 2.54 = 24.1 cm.	data: the book’s figure, and the figure times the stated factor
+Melanerpes formicivorus	numlabel	k_len	Length, average of male and female	data: what the entry measures
+Melanerpes formicivorus	passage	k_ext	Length (average of ♂ ♀) 9.50; extent 18.00	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	k_ext	The book says this of Coues’s “Arizona Acorn Woodpecker”.	data: of which form of the bird the book says it
+Melanerpes formicivorus	conv	k_ext	The book’s own figure: 18.00 inches. 1 inch = 2.54 cm, so 18.00 × 2.54 = 45.7 cm.	data: the book’s figure, and the figure times the stated factor
+Melanerpes formicivorus	numlabel	k_ext	Extent, average of male and female	data: what the entry measures
+Melanerpes formicivorus	looked	weight	Cassin, p. 9; Coues, 1903, vol. 2, pp. 595–596; Beal, 1911, pp. 43–44; Ridgway, 1914, pp. 100–107: none. Wikidata, item Q368657, read on 4 December 2026 at 20:23 UTC: no mass.	spec: what was read for it; a second reader held it against the pages it names (readings/not-found.json)
+Melanerpes formicivorus	passage	C:pigeon_len	Length 17 in.	data: the passage of this entry, as proved
+Melanerpes formicivorus	source	saunders1899	Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 480.	list: the work (works.json) and the page of the entry
+Melanerpes formicivorus	conv	C:pigeon_len	The book’s own figure: 17 inches. 1 inch = 2.54 cm, so 17 × 2.54 = 43.2 cm.	data: the book’s figure, and the figure times the stated factor
+Melanerpes formicivorus	numlabel	C:pigeon_len	Length of a Wood-Pigeon	data: what the entry measures
+Melanerpes formicivorus	axis	built 0/5 of 50	0	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Melanerpes formicivorus	axis	built 1/5 of 50	10	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Melanerpes formicivorus	axis	built 2/5 of 50	20	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Melanerpes formicivorus	axis	built 3/5 of 50	30	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Melanerpes formicivorus	axis	built 4/5 of 50	40	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Melanerpes formicivorus	axis	built 5/5 of 50	50	rule: a ruler has six lines, at every fifth of its end; the end is the first of a fixed list that holds every bar
+Melanerpes formicivorus	axis	built unit	cm	rule: the unit of the ruler’s numbers
+Melanerpes formicivorus	passage	k_eyes	Bill black; eyes white, often rosy, creamy, yellowish, milky, bluish, or brown.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	k_eyes	The book says this of Coues’s “Arizona Acorn Woodpecker”.	data: of which form of the bird the book says it
+Melanerpes formicivorus	passage	k_crown	forehead squarely white, continuous with a stripe down in front of eyes and thence broadly encircling throat, there becoming yellowish	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	k_crown	The book says this of Coues’s “Arizona Acorn Woodpecker”.	data: of which form of the bird the book says it
+Melanerpes formicivorus	alt	coues-fig409	An old black-and-white drawing of the head of a woodpecker, seen from the side.	spec: written for this page; held against the picture by a second reader: agrees
+Melanerpes formicivorus	passage	k_cap	Fig. 409. — Californian Woodpecker, nat. size. (Ad. nat. del. E. C. (Bill at a minimum.)	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	k_cap	The book says this of Coues’s “Arizona Acorn Woodpecker”.	data: of which form of the bird the book says it
+Melanerpes formicivorus	credit	coues-fig409	From Coues, 1903, p. 596. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name.	spec: written for this page; held against the picture by a second reader: agrees
+Melanerpes formicivorus	passage	k_frange	Pacific Coast region, abundant in California and N. to 44° in Oregon, mostly confined to areas W. of Sierras Nevadas and Cascade Range, but occasionally E. of latter in Oregon; N. Lower Cal.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	k_frange	The book says this of the form bairdi.	data: of which form of the bird the book says it
+Melanerpes formicivorus	passage	k_range	Southwestern U. S., from W. Texas through New Mexico and Arizona, to contiguous parts of California E. of the Sierras Nevadas, and S. into Mexico, common resident.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	k_range	The book says this of Coues’s “Arizona Acorn Woodpecker”.	data: of which form of the bird the book says it
+Melanerpes formicivorus	passage	b_oaks	It lives generally wherever large oaks are abundant, and from these it gets much of its living.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	b_oaks	The book says this of the form bairdi.	data: of which form of the bird the book says it
+Melanerpes formicivorus	passage	H:kg	MELANER'PES. (Gr. μέλας, melas, black; ἕρπης, herpes, a creeper.) Tricolor Woodpeckers.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	H:kg	The book says this of the genus.	data: of which form of the bird the book says it
+Melanerpes formicivorus	source	cassin1856	1853–55	list: the year of the work (works.json)
+Melanerpes formicivorus	source	cassin1856	Cassin	list: the short name of the work (works.json)
+Melanerpes formicivorus	source	coues1903	1903	list: the year of the work (works.json)
+Melanerpes formicivorus	source	coues1903	Coues	list: the short name of the work (works.json)
+Melanerpes formicivorus	passage	H:kf	M. f. bairdi. (To S. F. Baird.) Baird’s Woodpecker. Californian Acorn Woodpecker.	data: the passage of this entry, as proved
+Melanerpes formicivorus	whose	H:kf	The book says this of the form bairdi.	data: of which form of the bird the book says it
+Melanerpes formicivorus	source	beal1911	1911	list: the year of the work (works.json)
+Melanerpes formicivorus	source	beal1911	Beal	list: the short name of the work (works.json)
+Melanerpes formicivorus	passage	b_cap	California Woodpecker.	data: the passage of this entry, as proved
+Melanerpes formicivorus	source	beal1911	F. E. L. Beal, Food of the Woodpeckers of the United States, 1911, Pl. IV.	list: the work (works.json) and the page of the entry
+Melanerpes formicivorus	source	ridgway1914	1914	list: the year of the work (works.json)
+Melanerpes formicivorus	source	ridgway1914	Ridgway	list: the short name of the work (works.json)
+Melanerpes formicivorus	passage	H:rb	BALANOSPHYRA FORMICIVORA BAIRDI (Ridgway). CALIFORNIA WOODPECKER.	data: the passage of this entry, as proved
+Melanerpes formicivorus	source	ridgway1914	Robert Ridgway, The Birds of North and Middle America, part VI, 1914, p. 107.	list: the work (works.json) and the page of the entry
+Melanerpes formicivorus	whose	H:rb	The book says this of the form bairdi.	data: of which form of the bird the book says it
+Melanerpes formicivorus	source	cassin1856	John Cassin, Illustrations of the Birds of California, Texas, Oregon, British and Russian America. Philadelphia, 1853–55 (the copy scanned is dated 1862). Page 9.	list: the work (works.json) and the pages of the entries this page stands on
+Melanerpes formicivorus	source	coues1903	Elliott Coues, Key to North American Birds. Boston, 1903. Pages 595–596.	list: the work (works.json) and the pages of the entries this page stands on
+Melanerpes formicivorus	source	beal1911	F. E. L. Beal, Food of the Woodpeckers of the United States. Washington, 1911. Pages 43–44; Pl. IV.	list: the work (works.json) and the pages of the entries this page stands on
+Melanerpes formicivorus	source	ridgway1914	Robert Ridgway, The Birds of North and Middle America, part VI. Washington, 1914. Page 107.	list: the work (works.json) and the pages of the entries this page stands on
+Melanerpes formicivorus	source	saunders1899	Howard Saunders, An Illustrated Manual of British Birds. London, 1899. Page 480.	list: the work (works.json) and the pages of the entries this page stands on
+Melanerpes formicivorus	credit	cassin-plate2	Public domain: published in Philadelphia in 1862.	list: where and when the picture was published (pictures.json, its ground)
+Melanerpes formicivorus	credit	coues-fig409	Public domain: published in Boston in 1903.	list: where and when the picture was published (pictures.json, its ground)
+Melanerpes formicivorus	source	icons	Food icons by Delapouite and Lorc, from game-icons.net, licence CC BY 3.0; shown in the page’s ink.	list: the makers of the icons this page shows (icons.json)

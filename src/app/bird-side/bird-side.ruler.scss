@@ -1,0 +1,204 @@
+// How it's built: the book's numbers set big, and bars on a ruler, drawn by code from those numbers.
+// The shares of the bird's food stand on the same ruler.
+@use 'ink' as *;
+
+.nbs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0 32px;
+}
+
+.nb {
+    padding: 4px 0 14px;
+
+    & + .nb {
+        padding-left: 32px;
+        border-left: 1px solid $line;
+    }
+
+    .n {
+        font: 4.25rem/1 $head;
+        letter-spacing: 0.01em;
+        color: $dark;
+
+        small {
+            margin-left: 6px;
+            font: 400 1.375rem/1 $text;
+            letter-spacing: 0;
+        }
+
+        // The room before the "i": a fifth of the number's size, in the text's face.
+        .tie {
+            font-size: 0.66em;
+            letter-spacing: 0;
+        }
+    }
+
+    .whose {
+        margin: 6px 0 0;
+        font: 400 0.9375rem/1.4 $text;
+        color: $soft;
+    }
+
+    .none {
+        margin: 10px 0 0;
+        font: 400 1.25rem/1.4 $text;
+    }
+}
+
+.ruler {
+    max-width: 860px;
+    margin: 18px 0 6px;
+}
+
+.r-row {
+    display: grid;
+    grid-template-columns: 11.875rem minmax(0, 1fr) 7.25rem;
+    column-gap: 12px;
+    align-items: center;
+    min-height: 40px;
+}
+
+.r-name {
+    font: 400 1.0625rem/1.25 $text;
+}
+
+// Five lines of a grid behind the bars, and the ruler's end.
+.r-track {
+    position: relative;
+    height: 40px;
+    border-right: 1px solid $line;
+    background-image: linear-gradient(to right, $line 1px, transparent 1px);
+    background-size: 20% 100%;
+    // The ruler's numbers are sized by the ruler where it is narrow.
+    container-type: inline-size;
+}
+
+.r-bar {
+    position: absolute;
+    left: 0;
+    top: 11px;
+    height: 18px;
+    border-radius: 0 4px 4px 0;
+    background: $bird;
+
+    &.other {
+        background: $other;
+    }
+
+    &.veg {
+        background: $veg;
+    }
+
+    &.animal {
+        background: $animal;
+    }
+}
+
+// The spread of the wings: a line with an end mark at each end.
+.r-span {
+    position: absolute;
+    left: 0;
+    top: 19px;
+    height: 2px;
+    background: $dark;
+
+    &::before,
+    &::after {
+        content: '';
+        position: absolute;
+        top: -7px;
+        width: 2px;
+        height: 16px;
+        background: $dark;
+    }
+
+    &::before {
+        left: 0;
+    }
+
+    &::after {
+        right: 0;
+    }
+}
+
+.r-val {
+    font: 400 1.1875rem/1.2 $text;
+    font-variant-numeric: tabular-nums;
+    color: $dark;
+    white-space: nowrap;
+}
+
+.r-axis {
+    // Not as tall as a row with a bar, and the unit on the line of the numbers.
+    min-height: 0;
+    align-items: start;
+
+    .r-track {
+        height: 22px;
+        border: 0;
+        background: none;
+    }
+
+    // Six numbers under six lines. On a narrow ruler they are set smaller, so that at a large text
+    // size two of them never touch: the longest, "100", then takes less than a fifth of the ruler.
+    .t {
+        position: absolute;
+        top: 2px;
+        transform: translateX(-50%);
+        font: 400 0.875rem/1.2 $text;
+        font-size: min(0.875rem, 7cqw);
+        color: $soft;
+        white-space: nowrap;
+
+        &:first-child {
+            transform: none;
+        }
+    }
+
+    .r-val {
+        padding-top: 2px;
+        padding-left: 1.5em;
+        font: 400 0.875rem/1.2 $text;
+        color: $soft;
+    }
+}
+
+.shares {
+    margin: 0 0 4px;
+
+    .r-row {
+        grid-template-columns: 10.625rem minmax(0, 1fr) 14.75rem;
+    }
+
+    .r-name {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font: 400 1.3125rem/1.2 $text;
+        color: $dark;
+
+        svg {
+            flex: none;
+            width: 40px;
+            height: 40px;
+            fill: $dark;
+        }
+    }
+}
+
+.look {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: 44px;
+    align-items: start;
+    margin-top: 14px;
+
+    &.with-figure {
+        grid-template-columns: minmax(0, 1fr) 320px;
+    }
+
+    .blocks {
+        margin-top: 0;
+    }
+}

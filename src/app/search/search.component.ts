@@ -18,6 +18,7 @@ import { LanguageDialogComponent } from './language-dialog/language-dialog.compo
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsService } from '../analytics.service'
 import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
+import { fanArtFilter } from '../store/fan-art-filter'
 import { TranslatePipe } from '../translate.pipe'
 import { showsRow } from './understood/understood.component'
 
@@ -406,7 +407,15 @@ export class SearchComponent implements OnInit {
     this.onQueryChange()
   }
 
+  // Whether the form has the Fan Art Pack switch at all (store/fan-art-filter.ts).
+  get hasFanArtFilter(): boolean {
+    return fanArtFilter()
+  }
+
   toggleFanArt() {
+    // The switch is the only thing that calls this, and it is not drawn while the filter is hidden.
+    if (!this.hasFanArtFilter)
+      return
     this.query = { ...this.query, fanArt: !this.query.fanArt }
     this.onQueryChange()
   }
