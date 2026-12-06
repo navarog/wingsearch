@@ -182,6 +182,23 @@ def f_fixed_word():
     raise CannotPlant('no page has the fixed words “Red List status”')
 
 
+def f_title_among_the_fixed_words():
+    """The file names the words the site hands to its translation. A title is the page's own and English."""
+    slug, r, _ = a_title()
+    d = doc(slug)
+    d['labels'] = d['labels'] + [r['text']]
+    return slug, {app(slug): as_file(d)}
+
+
+def f_fixed_word_not_named():
+    slug = BIRDS[0]
+    d = doc(slug)
+    if 'Close' not in d['labels']:
+        raise CannotPlant('the first page does not name “Close” among its fixed words')
+    d['labels'] = [line for line in d['labels'] if line != 'Close']
+    return slug, {app(slug): as_file(d)}
+
+
 def a_title():
     """(slug, the row of a title in the record, the title as it stands in the part)."""
     for slug in BIRDS:
@@ -482,6 +499,8 @@ FAULTS = (
     ('a sentence written into the page outside every mark', ('loose',), f_text_outside_every_mark),
     ('the place of a sentence of Wikipedia’s changed in a box (another paragraph)', ('text',), f_place_of_a_sentence),
     ('a fixed word of the pages changed to one that is not approved', ('label',), f_fixed_word),
+    ('a title of the page named among the fixed words the site translates', ('label',), f_title_among_the_fixed_words),
+    ('a fixed word left out of those the file names for the translation', ('label',), f_fixed_word_not_named),
     ('a title changed in the record alone', ('name',), f_title_in_the_record_alone),
     ('a second reading: a title changed on the page and in the record alike', ('reading',), f_title_on_both),
     ('a second reading: the reader’s “true” on a line turned to “doubt”', ('reading',), f_reading_turned_to_doubt),

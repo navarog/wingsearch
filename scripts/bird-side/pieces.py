@@ -22,6 +22,7 @@ import base64
 import csv
 import hashlib
 import io
+import html
 import json
 import os
 import re
@@ -47,6 +48,23 @@ OWNED = (BUILD, MAP, RECORD, APP_DATA, APP_FILES)
 # ... and the single files beside them.
 OWNED_FILES = (HOME + '/borders.json', HOME + '/RULES-SECTIONS.md', MANIFEST)
 
+# The fonts of a page are the site's own files, already served, but for the few signs no font of the site holds
+# (a sign for female and for male, a fraction, three Greek letters with their breathings): the build made a small
+# font for those from open fonts (build/tools/fonts/README.md says from which, and how), and the site serves them
+# from its own font folder, with the licence texts the two open fonts came with.
+SITE_FONTS = 'src/assets/fonts'
+SERVED_FONT = re.compile(r'bird-side-signs-[a-z0-9-]+\.otf')
+SERVED_LICENCES = ('Cantarell-OFL.txt', 'SourceCodePro-OFL.txt')
+FONTS_FROM = BUILD + '/page/fonts'
+LICENCES_FROM = BUILD + '/tools/fonts'
+
+
+def served_font(rel):
+    """Whether a file of the site's font folder is one this tool writes there."""
+    folder, _, name = rel.rpartition('/')
+    return folder == SITE_FONTS and (SERVED_FONT.fullmatch(name) is not None or name in SERVED_LICENCES)
+
+
 BASE_FROM, BASE_TO = '<!--base-->', '<!--/base-->'
 PART_PLACE, BOXES_PLACE = '{{part}}', '{{boxes}}'
 PICTURE_IN = re.compile(r'<img src="data:image/webp;base64,([A-Za-z0-9+/=]+)" (width="\d+" height="\d+" data-figure="([^"]+)")')
@@ -54,6 +72,14 @@ PICTURE_OUT = re.compile(r'<img (width="\d+" height="\d+" data-figure="([^"]+)")
 FONT_FOLDERS = ('build/page/fonts', 'build/page/sections/fonts')
 # What the element of the site that holds the part is called: every rule of the part's style sheet begins with it.
 HOST = 'app-bird-side'
+# A handed-over page lays its parts out by the width of the window, in em (so that a reader's larger text moves the
+# break points). Its sheet takes 88px of the window from 760px up (2 x 44px of padding). The site's sheet takes 116px
+# there (2 x 24px of margin and 2 x 34px of padding, until the sheet is at its widest), so at one width of the
+# window the part is 28px narrower on the site. Every break point from the phone's (47.5em) up is therefore moved by
+# those 28px: the part on the site in a window V wide is laid out as the handed-over page in a window V - 28px wide,
+# where it is exactly as wide. Up to 760px both sheets take 32px, and the break points below the phone's stay.
+PHONE_EM = 47.5
+SHEET_TAKES_MORE = 28
 
 
 class Refused(Exception):
@@ -189,6 +215,19 @@ def _selectors(text):
     return [' '.join(s.split()) for s in out + [text[at:]]]
 
 
+def _for_the_sites_column(media):
+    """A rule for a width of the window, moved to where the part is as wide on the site (SHEET_TAKES_MORE)."""
+    left = re.sub(r'\((?:min|max)-width:\s*[\d.]+em\)', '', media[len('@media'):])
+    if re.sub(r'\band\b|,|\s', '', left):
+        raise Refused('a style sheet asks for something other than a width of the window in em: %s' % media[:80])
+
+    def moved(m):
+        if float(m.group(2)) < PHONE_EM:
+            return m.group(0)
+        return '(%s-width: calc(%sem + %dpx))' % (m.group(1), m.group(2), SHEET_TAKES_MORE)
+    return re.sub(r'\((min|max)-width:\s*([\d.]+)em\)', moved, media)
+
+
 def _scoped(css, prefix):
     made = []
     for before, inside in _blocks(css):
@@ -197,6 +236,8 @@ def _scoped(css, prefix):
                 continue              # the site has one theme, a light one: the dark rules are not served
             if not before.startswith(('@media', '@container', '@supports')):
                 raise Refused('a style sheet has a rule this tool does not know: %s' % before[:60])
+            if before.startswith('@media'):
+                before = _for_the_sites_column(before)
             made.append('%s{%s}' % (before, _scoped(inside, prefix)))
             continue
         mine = []
@@ -258,8 +299,23 @@ def site_css(sheets, used_by_page):
 
 # ---- the files the site is given ----
 
-def app_json(name, slug, used, always, part, boxes):
-    doc = {'bird': name, 'slug': slug, 'sheets': [sheet_class(n) for n in used if n not in always], 'part': part, 'boxes': boxes}
+LABEL_TEXT = re.compile(r'<[a-z0-9]+\b[^<>]*\sdata-label(?:="")?[^<>]*>([^<]*)<')
+NAME_TEXT = re.compile(r'\saria-label="([^"]*)"')
+
+
+def fixed_words(approved, part, boxes):
+    """The site's own words that a part draws: the lines of the approved list that stand in it as the text of
+    an element marked `data-label` or as the name of a control or a region, in the list's order. They are what
+    the site hands to its translation. Every other text so marked is a title or a name of the bird's own page,
+    which is English in every language, like its statements."""
+    markup = part + boxes
+    drawn = {html.unescape(t) for t in LABEL_TEXT.findall(markup)} | {html.unescape(t) for t in NAME_TEXT.findall(markup)}
+    return [line for line in approved if line and line in drawn]
+
+
+def app_json(name, slug, used, always, part, boxes, approved):
+    doc = {'bird': name, 'slug': slug, 'sheets': [sheet_class(n) for n in used if n not in always],
+           'labels': fixed_words(approved, part, boxes), 'part': part, 'boxes': boxes}
     return json.dumps(doc, ensure_ascii=False, indent=1) + '\n'
 
 

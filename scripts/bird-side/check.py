@@ -249,6 +249,9 @@ class Check:
             for rel in repo.files(folder):
                 if rel not in known and '/__pycache__/' not in rel:
                     self.wrong('files', '%s lies in a folder of scripts/bird-side/take-in.py and is no file it wrote' % rel)
+        for rel in repo.files(pieces.SITE_FONTS):
+            if pieces.served_font(rel) and rel not in known:
+                self.wrong('files', '%s is named as a font of the pages’ signs and is no file scripts/bird-side/take-in.py wrote' % rel)
         try:
             index = repo.json(pieces.INDEX)['birds']
         except (FileNotFoundError, ValueError, KeyError):
@@ -296,7 +299,7 @@ class Check:
             return
         if sha256(page.encode('utf-8')) != manifest['pages'][slug]['sha256']:
             wrong('page', 'the page put together from the repository’s pieces is not the page that was taken in')
-        if sorted(doc) != ['bird', 'boxes', 'part', 'sheets', 'slug'] or doc['bird'] != name or doc['slug'] != slug:
+        if sorted(doc) != ['bird', 'boxes', 'labels', 'part', 'sheets', 'slug'] or doc['bird'] != name or doc['slug'] != slug:
             wrong('page', 'the file the site is given is not of its shape, or names another bird')
         path = os.path.join(folder, slug + '.html')
         with open(path, 'w', encoding='utf-8', newline='') as f:
@@ -332,6 +335,11 @@ class Check:
             wrong('label', 'a word of the page that is neither on the approved list of fixed words nor a title or a name of the record: “%s”' % t[:120])
         for t in sorted(t for t in names - labels if not re.fullmatch(r'[\d.,]+', t)):
             wrong('name', 'a title or a name of the record is not on the page: “%s”' % t[:120])
+        # the site's own words are the ones the site translates: the file names them, and no title of the page among them
+        # (the page as it was handed over has a frame of its own around the part, with words the site does not draw)
+        named = given.get('labels')
+        if named != pieces.fixed_words(self.repo.text(pieces.LABELS).split('\n'), part, boxes) or not set(named) <= labels:
+            wrong('label', 'the fixed words the file names for the translation are not the fixed words the part draws')
         opened = set(re.findall(r'popovertarget="([^"]+)"', part))
         if len(opened) != boxes.count('<div popover '):
             wrong('text', '%d boxes, and %d marks that open one' % (boxes.count('<div popover '), len(opened)))
@@ -655,6 +663,25 @@ def build_tests():
 
 
 def main(argv):
+    if '--pages' in argv:
+        # The pages as they were handed over, put together from the repository's pieces: for a browser test that
+        # holds the part on the site to the page that was read and passed. Each is the page by its SHA-256, or none is written.
+        folder = argv[argv.index('--pages') + 1] if argv.index('--pages') + 1 < len(argv) else ''
+        if not os.path.isdir(folder):
+            print('check: --pages needs a folder that is there')
+            return 2
+        check = Check()
+        manifest = check.repo.json(pieces.MANIFEST)
+        made = {slug: check.page(slug)[1].encode('utf-8') for slug in manifest['birds']}
+        differ = [slug for slug, data in made.items() if sha256(data) != manifest['pages'][slug]['sha256']]
+        if differ:
+            print('check: these pages do not come back from the repository’s pieces as they were handed over: %s' % ', '.join(differ))
+            return 1
+        for slug, data in made.items():
+            with open(os.path.join(folder, slug + '.html'), 'wb') as f:
+                f.write(data)
+        print('check: wrote the %d pages as they were handed over' % len(made))
+        return 0
     only = [argv[i + 1] for i, a in enumerate(argv) if a == '--only' and i + 1 < len(argv)]
     said = problems(only=only or None)
     if said:

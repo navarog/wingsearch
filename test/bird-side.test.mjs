@@ -130,3 +130,161 @@ test('under a plate the bird side has the room of the plate’s narrowest column
   assert.ok(column['.with-plate .sheet > .hero'] >= column['.with-plate .sheet.hummingbird > .hero'],
     'the room of a bird’s credit is enough for a hummingbird’s, so one rule holds it for either page')
 })
+
+// ---- the site's frame around the part ----
+
+// The part reaches the page as markup. The app reads it into a document of its own and holds every
+// element and attribute to its lists before anything is moved into the page (bird-side-markup.ts);
+// the check reads the same markup by its lists before a commit can be merged. Two lists that differ
+// are a part that passes here and is refused in a visitor's browser, or the other way round.
+test('the app lets in the markup the check lets in: the two lists are one', () => {
+  const app = read('src/app/bird-side/bird-side-markup.ts')
+  const check = read(`${HERE}/check.py`)
+  const namesIn = text => [...text.matchAll(/'([^']+)'/g)].map(([, name]) => name).sort()
+  const listOfApp = name => namesIn(app.match(new RegExp(`export const ${name} = new Set\\(\\[([^\\]]+)\\]\\)`))[1])
+  const listOfCheck = name => namesIn(check.match(new RegExp(`^${name} = \\{([^}]+)\\}`, 'm'))[1])
+  assert.deepEqual(listOfApp('ELEMENTS'), listOfCheck('TAGS'))
+  assert.deepEqual(listOfApp('ATTRIBUTES'), listOfCheck('ATTRIBUTES'))
+  assert.ok(listOfApp('ELEMENTS').length > 20 && listOfApp('ATTRIBUTES').length > 20)
+  // No handler and no address but a link's among the attributes; no element that runs or frames anything.
+  assert.deepEqual(listOfApp('ATTRIBUTES').filter(name => /^on|^src|^action$|^formaction$|^xlink/.test(name)), [])
+  assert.deepEqual(listOfApp('ELEMENTS').filter(name => /^(script|iframe|object|embed|link|meta|base|form|input|foreignobject)$/.test(name)), [])
+  // The style an element may carry, as one pattern: the app's string is the check's, written twice there.
+  const style = app.match(/const A_STYLE = '([^']+)'/)[1].replaceAll('\\\\', '\\')
+  assert.equal(check.split(style).length - 1, 2, 'the style an element may carry is not the one the check allows')
+  // And the app does not hand the markup to Angular as HTML, nor switch its guard off for it.
+  // (Read without its comments, which say why.)
+  for (const file of files('src/app/bird-side').filter(name => name.endsWith('.ts') && !name.endsWith('.spec.ts'))) {
+    const code = read(file).replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '')
+    assert.doesNotMatch(code, /innerHTML|outerHTML|insertAdjacentHTML|bypassSecurityTrust|DomSanitizer|document\.write/, file)
+  }
+})
+
+// The part's style sheet is the build's, with its rules for a width of the window moved to where the
+// part is as wide on the site: the site's sheet takes more of the window than the page it was made
+// on. The number is the difference of the two sheets' margins and paddings, read here from both.
+test('the part’s break points are moved by what the site’s sheet takes more than the build’s page', () => {
+  const pieces = read(`${HERE}/pieces.py`)
+  const more = Number(pieces.match(/^SHEET_TAKES_MORE = (\d+)$/m)[1])
+  const phone = Number(pieces.match(/^PHONE_EM = ([\d.]+)$/m)[1])
+  const site = read('src/app/bird-card/bird-card-detail/bird-card-detail.component.scss')
+  const built = read(`${HERE}/build/page/page.css`)
+  const sides = rule => {
+    const [, margin] = rule.match(/margin:\s*\d+px (\d+|auto)(?:px)?/)
+    const [, padding] = rule.match(/padding:\s*\d+px (\d+)px/)
+    return [margin, Number(padding)]
+  }
+  // Between a phone and a wide screen the site's sheet has margins; the build's page has none there.
+  const between = site.split('@media (min-width: 761px) and (max-width: 1199px)')[1].match(/\.sheet \{([^}]+)\}/)[1]
+  const [marginSite, paddingSite] = sides(between)
+  const wide = built.match(/^\.sheet \{([^}]+)/m)[1]
+  const [marginBuilt, paddingBuilt] = sides(wide)
+  assert.equal(marginBuilt, 'auto')
+  assert.equal(2 * (Number(marginSite) + paddingSite) - 2 * paddingBuilt, more)
+  // On a phone the two sheets are the same, and both turn into one at the same width.
+  assert.match(site, /@media \(max-width: 760px\) \{\s*\.sheet,\s*\.with-plate \.sheet \{[^}]*margin: 0;\s*padding: 14px 16px 28px;/)
+  assert.match(built, /@media \(max-width: 47\.5em\) \{[^{}]*(?:\{[^{}]*\}[^{}]*)*\.sheet \{ margin: 0; padding: 14px 16px 28px;/)
+  assert.equal(phone * 16, 760)
+  // On a wide screen the build's sheet is 1152px at the most and the part 1064px; the site's sheet is
+  // wider where a plate has a column of its own, so the part is held to that width by the frame.
+  const [, widest] = wide.match(/max-width: (\d+)px/)
+  const frame = read('src/app/bird-side/bird-side.component.scss')
+  assert.equal(Number(frame.match(/^\s*max-width: (\d+)px;$/m)[1]), Number(widest) - 2 * paddingBuilt)
+  // What the site serves has no rule for a width left as the build wrote it, from the phone's width up.
+  const served = read('src/assets/bird-side/part.css')
+  // (A rule for the width of a box of the page, `@container`, is about the part and needs nothing.)
+  const widths = [...served.matchAll(/@media([^{]*)\{/g)]
+    .flatMap(([, rule]) => [...rule.matchAll(/\((?:min|max)-width: ([^()]*(?:\([^()]*\))?)\)/g)].map(([, width]) => width))
+  assert.ok(widths.length > 8)
+  for (const width of widths) {
+    const em = Number(width.match(/([\d.]+)em/)[1])
+    assert.equal(width, em >= phone ? `calc(${em}em + ${more}px)` : `${em}em`)
+  }
+})
+
+// A page that is held back is laid out and not shown (`visibility: hidden` on what the sheet holds).
+// A rule of the part that set `visibility` would draw a piece of it through that.
+test('nothing in the part’s style sheets sets visibility', () => {
+  for (const file of ['src/assets/bird-side/part.css', 'src/app/bird-side/bird-side.component.scss'])
+    assert.doesNotMatch(read(file).replace(/\/\/.*$/gm, ''), /visibility\s*:/, file)
+})
+
+// Four kinds of sign in the pages are in none of the site's text fonts. The build made three small
+// fonts for them from two open families; the site serves those files, with the families' licences.
+test('the signs’ fonts the site serves are the build’s, byte for byte, with their licences', () => {
+  const bytes = file => fs.readFileSync(new URL('../' + file, import.meta.url))
+  const fonts = files(`${HERE}/build/page/fonts`).filter(name => /bird-side-signs-[a-z0-9-]+\.otf$/.test(name))
+  assert.ok(fonts.length >= 3)
+  const frame = read('src/app/bird-side/bird-side.component.scss')
+  for (const font of fonts) {
+    const name = font.split('/').pop()
+    assert.ok(bytes(`src/assets/fonts/${name}`).equals(bytes(font)), name)
+    assert.ok(frame.includes(`url('../../assets/fonts/${name}')`), `${name} is declared by no rule of the part’s frame`)
+  }
+  for (const text of ['Cantarell-OFL.txt', 'SourceCodePro-OFL.txt'])
+    assert.ok(bytes(`src/assets/fonts/${text}`).equals(bytes(`${HERE}/build/tools/fonts/${text}`)), text)
+  // The fonts are no rule of the site's own style sheet: there they would be in the style every page
+  // of every card is served with.
+  assert.doesNotMatch(read('src/_fonts.scss') + read('src/styles.scss'), /bird-side-signs|Bird Side/)
+})
+
+// The site's own words in a part are the lines of the approved list. Each is a row of every language
+// file (scripts/bird-side/add-labels.py adds them), so that a translator has it; a page's own texts,
+// its titles among them, are no rows, and the site hands the translation only what a page's file
+// names. A title that happened to be a row some language has translated would otherwise change its
+// language in the middle of an English page.
+test('the fixed words of the pages are rows of every language file, and a page names no other for the translation', () => {
+  const approved = read(`${HERE}/build/page/sections/labels-approved.txt`).split('\n').filter(line => line)
+  assert.ok(approved.length > 70)
+  const languages = files('src/assets/data/i18n').filter(name => name.endsWith('.json'))
+  assert.ok(languages.length >= 11)
+  for (const language of languages) {
+    const rows = JSON.parse(read(language)).other
+    assert.deepEqual(approved.filter(line => !(line in rows)), [], `${language}: run scripts/bird-side/add-labels.py`)
+  }
+  const manifest = JSON.parse(read(`${HERE}/taken-in.json`))
+  const drawn = new Set()
+  for (const slug of manifest.birds) {
+    const page = JSON.parse(read(`src/assets/data/bird-side/${slug}.json`))
+    assert.deepEqual(page.labels.filter(label => !approved.includes(label)), [], slug)
+    page.labels.forEach(label => drawn.add(label))
+  }
+  // Three lines of the list are the words of the frame a page was made in, around the part: the site
+  // has its own frame and draws none of them. A fourth is noticed here.
+  assert.deepEqual(approved.filter(line => !drawn.has(line)).sort(), [
+    'In the game',
+    'The card, its numbers, its power, its bonus cards and the rulings stand here, as on the live page.',
+    '×',
+  ])
+})
+
+// A file for each bird, and at 747 birds a file for each of them. Listed among the files the service
+// worker keeps by their hash, each would be a line of ngsw.json, which every visitor's worker
+// downloads. So they are a data group, kept as they are seen, and no group fetches one ahead of time.
+test('the service worker lists no file of the bird pages and fetches none ahead of time', () => {
+  const { assetGroups, dataGroups } = JSON.parse(read('ngsw-config.json'))
+  const ours = ['/assets/bird-side/**', '/assets/data/bird-side/**']
+  for (const group of assetGroups) {
+    const named = group.resources.files.filter(pattern => /bird-side/.test(pattern))
+    if (group.resources.files.includes('/assets/**'))
+      assert.deepEqual(named, ours.map(pattern => '!' + pattern), `${group.name}: the files under assets, without the bird pages’`)
+    else
+      assert.deepEqual(named, [], group.name)
+  }
+  const group = dataGroups.filter(data => data.urls.some(url => /bird-side/.test(url)))
+  assert.equal(group.length, 1)
+  assert.deepEqual(group[0].urls, ours)
+  assert.equal(group[0].cacheConfig.strategy, 'freshness')
+  // Nothing of it is named by the page every visit begins with.
+  assert.doesNotMatch(read('src/index.html'), /bird-side/)
+  // And the app asks for a bird's own file, the style sheet and the lands by these addresses and no other.
+  const service = (read('src/app/bird-side/bird-side.service.ts') + read('src/app/bird-side/bird-side.component.ts'))
+    .replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '')
+  const asked = [...service.matchAll(/[`']((?:assets|media)\/[^`']+)[`']/g)].map(([, address]) => address).sort()
+  assert.deepEqual(asked, [
+    'assets/bird-side/${place.dataset.figure}.webp',
+    'assets/bird-side/map-base.svg',
+    'assets/bird-side/part.css',
+    'assets/data/bird-side/${this.birds[scientificName]}.json',
+  ])
+})

@@ -226,6 +226,7 @@ def plan(handover):
         used_by_page.append(used)
     css = pieces.site_css(sheets, used_by_page)
     always = [n for n in pieces.order_of(used_by_page) if all(n in u for u in used_by_page)]
+    approved = files[pieces.LABELS].decode('utf-8').split('\n')
 
     pages = {}
     for name in order:
@@ -235,7 +236,7 @@ def plan(handover):
         files['%s/texts/%s.tsv' % (pieces.RECORD, slug)] = (text_head + '\n' + ''.join(l + '\n' for l in texts_of[slug])).encode('utf-8')
         files['%s/pages/%s.html' % (pieces.RECORD, slug)] = skeleton.encode('utf-8')
         files['%s/map/%s.json' % (pieces.RECORD, name)] = read(os.path.join(handover, 'sections', 'map', name + '.json'))
-        files['%s/%s.json' % (pieces.APP_DATA, slug)] = pieces.app_json(name, slug, used, always, part, boxes).encode('utf-8')
+        files['%s/%s.json' % (pieces.APP_DATA, slug)] = pieces.app_json(name, slug, used, always, part, boxes, approved).encode('utf-8')
         for figure in pictures:
             files['%s/%s.webp' % (pieces.APP_FILES, figure)] = figures[figure]
         data = page.encode('utf-8')
@@ -246,6 +247,15 @@ def plan(handover):
     files[pieces.INDEX] = (json.dumps(index, ensure_ascii=False, indent=1) + '\n').encode('utf-8')
     files[pieces.MAP_BASE] = base.encode('utf-8')
     files[pieces.PART_CSS] = css.encode('utf-8')
+    # the fonts of the signs, and the licence texts of the fonts they were made from, where the site serves fonts from
+    for name, data in sorted(fonts.items()):
+        if pieces.SERVED_FONT.fullmatch(name):
+            files['%s/%s' % (pieces.SITE_FONTS, name)] = data
+    for name in pieces.SERVED_LICENCES:
+        rel = 'build/tools/fonts/' + name
+        if rel not in taken:
+            raise Refused('the hand-over lacks the licence text of a font its signs are made from: ' + rel)
+        files['%s/%s' % (pieces.SITE_FONTS, name)] = read(os.path.join(handover, rel))
 
     manifest = {
         'about': 'What scripts/bird-side/take-in.py took in from a hand-over of the bird pages: every file it wrote with its SHA-256, '
@@ -267,6 +277,9 @@ def owned_now(repo):
             for n in names:
                 out.add(os.path.relpath(os.path.join(where, n), repo).replace(os.sep, '/'))
     out |= {rel for rel in pieces.OWNED_FILES if os.path.isfile(os.path.join(repo, *rel.split('/')))}
+    fonts = os.path.join(repo, *pieces.SITE_FONTS.split('/'))
+    if os.path.isdir(fonts):
+        out |= {'%s/%s' % (pieces.SITE_FONTS, n) for n in os.listdir(fonts) if pieces.served_font('%s/%s' % (pieces.SITE_FONTS, n))}
     return out
 
 
@@ -333,7 +346,7 @@ def what_changed(repo, files, info):
             said.append('%s: %s' % (slug, line))
     build = []
     for rel, data in sorted(files.items()):
-        if rel.startswith((pieces.BUILD + '/', pieces.MAP + '/')) or rel in pieces.OWNED_FILES[:2] or rel in (pieces.MAP_BASE, pieces.PART_CSS):
+        if rel.startswith((pieces.BUILD + '/', pieces.MAP + '/')) or rel in pieces.OWNED_FILES[:2] or rel in (pieces.MAP_BASE, pieces.PART_CSS) or pieces.served_font(rel):
             before = old(rel)
             if before is None:
                 build.append('new: ' + rel)
