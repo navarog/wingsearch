@@ -3423,13 +3423,7 @@
     "The plate may face the other way than the printed card. The beak icon shows the printed direction.": {
       "Translated": null
     },
-    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
-      "Translated": null
-    },
     "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
-      "Translated": null
-    },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.": {
       "Translated": null
     },
     "Public domain: the artist died more than 100 years ago": {
@@ -4276,6 +4270,33 @@
       "Translated": null
     },
     "Every game is counted without cookies at its start and its end, with the puzzle's number alone.": {
+      "Translated": null
+    },
+    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
+      "Translated": null
+    },
+    "Edited for Wingsearch: {what}": {
+      "Translated": null
+    },
+    "recut": {
+      "Translated": null
+    },
+    "frame removed": {
+      "Translated": null
+    },
+    "background removed": {
+      "Translated": null
+    },
+    "edges softened": {
+      "Translated": null
+    },
+    "Edited for Wingsearch: painted scene removed.": {
+      "Translated": null
+    },
+    "Where a credit says \"painted scene removed\", the bird stood in a painted scene and the scene around it was left out as the plate was cut to the card; no outline was marked for it.": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
       "Translated": null
     }
   },

@@ -791,10 +791,24 @@ the Archive as the link to the leaf,
 and the ground with what it has beside it;
 the bird's row in the list must say the same.
 The Acorn Woodpecker's credit also follows a late language file, and its page is opened with nothing chosen, where it must have no plate.
+The American Coot's plate is one whose painted scene was left out:
+its credit must say "Edited for Wingsearch: painted scene removed." right under the artist,
+the work and the year,
+in letters no smaller than the line about the scan,
+on the page and in the bird's row of the list;
+the rows of the list that say it must be exactly the plates whose credit in the build's file says that the scene was left out,
+and no such plate may have the line of a plate that was edited after the cut as well.
+The Acorn Woodpecker's credit,
+which is of a plate that was edited after the cut,
+must have that line and not this one,
+and the American Robin's,
+which was cut from its paper and nothing else,
+must have neither.
 With the cookie question unanswered,
 at 1280x800,
 1000x800 and 390x844,
-every line of that credit,
+every line of the Acorn Woodpecker's credit and of the American Coot's,
+the line about the edit of each among them,
 its link and its button,
 and every line of the bird's row in the list are hit at their middle,
 line by line,
@@ -912,6 +926,31 @@ under the plate and in the list,
 the question is still there and no cookie was written.
 With the silhouettes chosen, the Avocet's page has no plate and asks for no plate picture and no credits file.
 
+[plates-edited.spec.ts](plates-edited.spec.ts) is about the plates that this site edited after they were cut to the card (`scripts/plates/style/`).
+With the plates chosen,
+the page of each of the six that were edited first has under its plate,
+after the line about the scan and before the ground,
+the line "Edited for Wingsearch:" with what was done,
+which is what the build's file of credits says of that plate;
+the line lies inside the credit,
+and the card and the plate's place are painted with the pack's file of that bird.
+The three plates that were looked at with them and left as they are have no such line.
+The credits list has the line in the rows of those six,
+in as many rows as the build's file of credits has edited plates and in none of the three,
+and says above its rows what was done to some plates and how,
+and after that,
+in the same paragraph,
+that a painted scene was left out by the cut where a credit says "painted scene removed".
+The spec types no list of all edited plates, so a plate that is edited later changes nothing in it.
+In German, Polish and Japanese the line reads as the language file has it, under the plate and in the list, which is in English until a translator has the rows.
+With the silhouettes chosen, the page of an edited plate has no plate, says nothing of an edit and asks for nothing of the pack.
+That every line of such a credit takes a press at its middle on a first visit (at 1280, 1000 and 390px),
+that nothing moves when the credit arrives late,
+and that the room held for a credit is enough for the longest one,
+which is an edited plate's,
+is in [plates.spec.ts](plates.spec.ts),
+on the Acorn Woodpecker's plate.
+
 [plate-frame.spec.ts](plate-frame.spec.ts) is about the frame of the plate on a card's page, which has the shape of the bird and not of the picture (`src/app/page-plate/plate-frame.ts`).
 A browser reads every plate of the build and the box of its pixels that are not fully transparent has to be the box the build ships for it,
 which `scripts/plates/plate-boxes.mjs` measured from the file's bytes without a browser.
@@ -926,6 +965,8 @@ the picture must be whole and in its own shape,
 and the bird must stand in the middle with its margin,
 by where the picture lies in the frame and again by the pixels of a screenshot of the frame that are not white;
 nothing may scroll sideways and the credit must begin right under the frame.
+The screenshot is read in the pixels of the device, of which the phone has three to a CSS pixel each way: scaled down to CSS pixels, a hard dark edge shows a row further out than it is drawn.
+One of the nine is a plate this site edited, whose perch fades where it was cut: by the pixels it ends where the fade is too faint to tell from the frame's white, which the spec says for that plate.
 A screenshot of an element begins at the whole pixel at or before the element's corner,
 and the frame's corner lies on whatever part of a pixel the text above it puts it,
 so the test counts that part of a pixel into where it looks for the bird;
