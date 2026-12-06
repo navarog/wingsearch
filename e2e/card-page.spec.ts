@@ -46,7 +46,9 @@ const symbols = (tile: Locator) => tile.evaluateAll(all =>
 
 /**
  * The card's page is open and complete: the card is drawn, the fonts are in, the species links have
- * arrived, and the page shows what it holds (it holds that back until the symbols and the fonts are here).
+ * arrived, the page shows what it holds (it holds that back until the symbols and the fonts are here),
+ * and it has its size: a dialog opens at four fifths of its size and grows for 150 ms, and until it
+ * has grown every box in it is read smaller, and nearer the middle of the window, than it stands.
  */
 async function shown(page: Page, card: { id: number, name: string }) {
   await expectPath(page, `card/${card.id}`)
@@ -54,6 +56,7 @@ async function shown(page: Page, card: { id: number, name: string }) {
   await expect(sheet(page).locator('.card-content .title')).toHaveText(card.name)
   await expect(sheet(page).locator('.rail.links-pending')).toHaveCount(0)
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
+  await expect(page.locator('.mat-mdc-dialog-surface', { has: scroller(page) })).toHaveCSS('transform', 'none')
   await page.evaluate(() => document.fonts.ready)
 }
 

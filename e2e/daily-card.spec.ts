@@ -46,6 +46,31 @@ async function expectOneCross(page: Page) {
   await expect(bar).not.toContainText('All cards')
 }
 
+/**
+ * What is laid over the page while a card is open: the `innerHTML` of a copy of it in which each
+ * tag's attributes were put in the order of their names, so everything `innerHTML` holds but that
+ * order. `innerHTML` writes a tag's attributes in the order the element first had them, and that
+ * order is not the page's alone: a browser writes an element's `style` down as an attribute only
+ * when something first asks for its attributes. The dialog's is set by a script as the dialog is
+ * made, a step before the page draws and gives the dialog its id and its role. So `style` stands
+ * before those when something read the dialog's attributes in between, as the snapshot Playwright
+ * takes for its trace after the click does when it comes before that drawing, and after them when
+ * nothing did. The copy stands in a document of its own, which asks for no picture and runs nothing.
+ */
+const laidOver = (page: Page) => page.locator('.cdk-overlay-container').evaluate(overlay => {
+  const copy = document.implementation.createHTMLDocument('').importNode(overlay, true)
+  const inOrder = (within: ParentNode) => {
+    for (const element of within.querySelectorAll('*')) {
+      const attributes = [...element.attributes].sort((one, other) => Number(one.name > other.name) - Number(one.name < other.name))
+      for (const attribute of attributes) element.removeAttributeNode(attribute)
+      for (const attribute of attributes) element.setAttributeNode(attribute)
+      if (element instanceof HTMLTemplateElement) inOrder(element.content)
+    }
+  }
+  inOrder(copy)
+  return copy.innerHTML
+})
+
 interface Place {
   /** Which entry of the tab's history the browser is on, and how many there are. */
   at: number
@@ -455,7 +480,7 @@ test('the card of the same bird on two days with different answers is the same: 
     await expect(cardPage(tab).getByRole('navigation')).toBeVisible()   // the species links, so the page is whole
     await tab.waitForLoadState('networkidle')
     const seen = {
-      drawn: await tab.locator('.cdk-overlay-container').evaluate(overlay => overlay.innerHTML),
+      drawn: await laidOver(tab),
       text: await cardPage(tab).evaluate(panel => (panel as HTMLElement).innerText),
       place: await place(tab),
       state: await tab.evaluate(() => JSON.stringify(history.state)),
