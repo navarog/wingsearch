@@ -381,45 +381,50 @@ test('a picture is noticed in each way the site can write it', () => {
 test('the players\' folder is taken without a picture and with pictures, and a fault is found either way', () => {
   assert.ok(MAY_BE_EMPTY.size > 0);
   for (const pattern of MAY_BE_EMPTY) {
+    const dir = path.posix.dirname(pattern);
     const picture = madeUp(pattern);
     const inFolder = patternToRegex(pattern);
     assert.ok(inFolder.test(picture) && BIRD_PICTURE.test(picture), `${picture} is no picture of ${pattern}`);
-    const states = { 'without a picture': served.filter(f => !inFolder.test(f)), 'with a picture': [...served.filter(f => !inFolder.test(f)), picture] };
-    for (const [state, files] of Object.entries(states)) {
-      const uses = drawn(files);
-      const ofFolder = uses.filter(use => use.pattern === pattern);
-      assert.ok(ofFolder.length > 0, `nothing draws ${pattern}`);
+    const without = served.filter(f => !inFolder.test(f));
+    const states = [['without a picture', without], ['with a picture', [...without, picture]]]
+      .map(([state, files]) => ({ state, files, uses: drawn(files) }));
+    // A picture in the folder changes nothing of what the rule says of the site.
+    assert.deepEqual(wrongPictures(states[1].uses), wrongPictures(states[0].uses));
+    // The rest is about this folder alone, so that a fault elsewhere fails its own test and not this one.
+    const only = { mayBeEmpty: new Set([pattern]) };
+    const ofFolder = uses => uses.filter(use => use.pattern === pattern);
+    for (const { state, files, uses } of states) {
+      assert.ok(ofFolder(uses).length > 0, `nothing draws ${pattern}`);
       // The trial is of the state it says: the rule sees the picture, or sees none.
-      for (const use of ofFolder) assert.deepEqual(use.files, state === 'with a picture' ? [picture] : [], state);
-      assert.deepEqual(wrongPictures(uses), [], state);
-      // An entry of the list that nothing draws.
-      assert.deepEqual(wrongPictures(uses.filter(use => use.pattern !== pattern)), [`${pattern} is in MAY_BE_EMPTY and nothing draws it`], state);
+      for (const use of ofFolder(uses)) assert.deepEqual(use.files, state === 'with a picture' ? [picture] : [], state);
+      assert.deepEqual(wrongPictures(ofFolder(uses), only), [], state);
       // No group the worker fetches by itself may reach the folder.
-      assert.deepEqual(big(files).filter(matcher([`${path.posix.dirname(pattern)}/**`])), [picture], state);
+      assert.deepEqual(big(files).filter(f => f.startsWith(`${dir}/`)), [picture], state);
     }
+    // An entry of the list that nothing draws.
+    assert.deepEqual(wrongPictures([], only), [`${pattern} is in MAY_BE_EMPTY and nothing draws it`]);
     // Without a picture the source is asked: the folder is gone, or the build leaves it out.
     // The second is also what is left of a folder with pictures that the build does not copy.
-    const empty = drawn(states['without a picture']);
-    const gone = wrongPictures(empty, { folder: () => false });
-    assert.equal(gone.length, 1);
-    assert.match(gone[0], new RegExp(`^src/app/[\\w./-]+:\\d+ draws ${pattern.replace(/[.*]/g, '\\$&')}, and src${path.posix.dirname(pattern)} is no folder$`));
-    const leftOut = wrongPictures(empty, { copies: () => false });
-    assert.equal(leftOut.length, 1);
-    assert.match(leftOut[0], /, and the build would copy no picture of that folder \(angular\.json\)$/);
+    const empty = ofFolder(states[0].uses);
+    const at = [...new Set(empty.map(use => `${use.file}:${use.line}`))];
+    assert.deepEqual(wrongPictures(empty, { ...only, folder: () => false }),
+      at.map(place => `${place} draws ${pattern}, and src${dir} is no folder`));
+    assert.deepEqual(wrongPictures(empty, { ...only, copies: () => false }),
+      at.map(place => `${place} draws ${pattern}, and the build would copy no picture of that folder (angular.json)`));
     // And the answers the repository gives are the builder's: the folder is there, a picture put
     // into it is copied, and what angular.json leaves out of it is not.
-    const dir = path.posix.dirname(pattern);
     assert.ok(isFolder(dir) && !isFolder(`${dir}-nowhere`) && !isFolder(picture));
     assert.ok(isCopied(picture) && !isCopied(`${dir}/.gitkeep`) && !isCopied(picture.replace(/\.webp$/, '.png')));
   }
   // Only a folder of bird pictures may be empty: any other picture has to be in the worker's list.
-  assert.deepEqual(wrongPictures(drawn(), { mayBeEmpty: new Set(['/assets/icons/png/*.webp']) }).filter(line => line.includes('MAY_BE_EMPTY')),
-    ['/assets/icons/png/*.webp is in MAY_BE_EMPTY and is no folder of bird pictures']);
+  assert.deepEqual(wrongPictures([], { mayBeEmpty: new Set(['/assets/icons/png/*.webp']) }),
+    ['/assets/icons/png/*.webp is in MAY_BE_EMPTY and is no folder of bird pictures', '/assets/icons/png/*.webp is in MAY_BE_EMPTY and nothing draws it']);
   // Every other address is held as before: one that fits no file, and a file that the list lacks.
   const made = (pattern, files) => [{ file: 'src/app/made-up.ts', line: 7, pattern, files }];
-  assert.deepEqual(wrongPictures(made('/assets/cards/birds-nowhere/*.webp', [])),
-    ['src/app/made-up.ts:7 draws /assets/cards/birds-nowhere/*.webp, and the build serves no such file', ...[...MAY_BE_EMPTY].map(p => `${p} is in MAY_BE_EMPTY and nothing draws it`)]);
-  assert.deepEqual(wrongPictures(made('/assets/made-up.webp', ['/assets/made-up.webp']), { mayBeEmpty: new Set() }),
+  const none = { mayBeEmpty: new Set() };
+  assert.deepEqual(wrongPictures(made('/assets/cards/birds-nowhere/*.webp', []), none),
+    ['src/app/made-up.ts:7 draws /assets/cards/birds-nowhere/*.webp, and the build serves no such file']);
+  assert.deepEqual(wrongPictures(made('/assets/made-up.webp', ['/assets/made-up.webp']), none),
     [`src/app/made-up.ts:7 can draw /assets/made-up.webp, which the worker does not fetch by itself: ${HOW}`]);
-  assert.deepEqual(wrongPictures(made('/assets/cards/birds/*.webp', ['/assets/cards/birds/11.webp']), { mayBeEmpty: new Set() }), []);
+  assert.deepEqual(wrongPictures(made('/assets/cards/birds/*.webp', ['/assets/cards/birds/11.webp']), none), []);
 });
