@@ -3060,8 +3060,9 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
 - **The licence texts are served with the fonts.**
   The Open Font License and the Apache License both ask that a copy of the licence goes wherever the font goes,
   and a visitor's browser is such a place,
-  so `angular.json` copies `src/assets/fonts/*.txt` to `assets/fonts/` in the build (40 kB, six texts).
-  Seven families and six texts: Cardenio Modern is CC BY 4.0, which asks for the credit and for the licence's text or its address, and the font file carries the credit and the address.
+  so `angular.json` copies `src/assets/fonts/*.txt` to `assets/fonts/` in the build (50 kB, eight texts).
+  Ten families and eight texts: Cardenio Modern is CC BY 4.0, which asks for the credit and for the licence's text or its address, and the font file carries the credit and the address.
+  Three of the ten are the files of signs that come with the part about the bird (`bird-side-signs-a`, `-b` and `-c`), made from two fonts, each with its own text.
   Nothing on the page links to them; that would be a design decision.
   [tools/card-pages/font-licences.test.mjs](tools/card-pages/font-licences.test.mjs),
   part of `npm run test:pages`,
