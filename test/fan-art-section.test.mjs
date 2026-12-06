@@ -5,8 +5,10 @@
 //   and GitHub fills a field in from the parameter that has the field's id. The form is a file of
 //   this repository, .github/ISSUE_TEMPLATE/bird-art.yml, and the link is held to it: to its file
 //   name, and to two of its fields.
-// - The pages written at build time (tools/card-pages), which have the same part as text: the same
-//   words, the same credits and the same link, for every bird and hummingbird card.
+// - The pages written at build time (tools/card-pages), which have the same part: the same words,
+//   the same pictures with the same credits and the same link, for every bird and hummingbird card.
+// - The line about the beak of a bird's Fan Art Pack card (src/app/bird-card/pack-beak), which stood
+//   in the part once and is written at build time too, in the app's words.
 // - The language files: every string of the part is a row of the `Other` sheet in every language.
 // - The import of a player's picture (scripts/bird-art), which says what a record's `licence` can
 //   be: the part has to have words for each, because it does not show a record without them. One
@@ -29,6 +31,7 @@ import * as pages from '../tools/card-pages/card-pages.mjs'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const read = path => readFileSync(join(root, path), 'utf8')
 const template = read('src/app/fan-art/fan-art.component.html')
+const beakTemplate = read('src/app/bird-card/pack-beak/pack-beak.component.html')
 const cards = pages.loadCards(join(root, 'src', 'assets', 'data'))
 const birds = cards.filter(card => card.CardType !== 'Bonus')
 const languages = readdirSync(join(root, 'src/assets/data/i18n')).filter(name => name.endsWith('.json'))
@@ -132,9 +135,24 @@ test('every link of the part leaves the site in a tab of its own, tells the othe
     assert.doesNotMatch(read(`src/app/fan-art/${file}`), /Analytics|sendEvent|gtag|document\.cookie|location\.|navigator\./, file)
   }
   // A player's name and link are a stranger's: the name is text, and the link is in an `href` and nowhere else.
-  assert.doesNotMatch(template.replace(/\[innerHTML\]="(fanArtBeakIcons|regularBeakIcons) \|\| words\('Neither'\) \| iconize"/g, ''),
-    /innerHTML|iconize|bypassSecurity/, 'only the beak symbols of the Fan Art Pack are markup')
+  assert.doesNotMatch(template, /innerHTML|iconize|bypassSecurity/, 'nothing in the part is markup')
   assert.doesNotMatch(template, /\|\s*translate\b/, 'the pipe is pure and does not run again when the language file arrives; use words()')
+})
+
+// The part is its heading, the pictures with their credits or the sentence that there are none, and
+// the way to send a picture. A credit is written in one place, under a picture's place, and the
+// sentence is the other branch of the same question, so the template cannot draw a heading or a
+// credit over nothing. (What the part draws for every bird is held by fan-art.spec.ts.)
+test('the part\'s template writes a credit only under a picture\'s place, and the sentence wherever there is no picture', () => {
+  const bare = template.replace(/<!--[\s\S]*?-->/g, '')
+  assert.deepEqual([...bare.matchAll(/<(h[1-6])\b/g)].map(([, tag]) => tag), ['h2'], 'the part\'s own heading and no other')
+  assert.equal(bare.split('<figcaption>').length - 1, 1, 'one place for a credit')
+  assert.match(bare, /<figure class="piece">\s*<div class="frame" \[style\.aspect-ratio\]="[^"]+">[\s\S]*?<\/div>\s*<figcaption>/,
+    'the credit follows the picture\'s place, inside one figure')
+  assert.match(bare, /@if \(pictures\.length\) \{\s*<ul class="pictures">[\s\S]*<\/ul>\s*\} @else \{\s*<p class="none">\{\{words\('No fan art for this bird yet\.'\)\}\}<\/p>\s*\}\s*<p class="submit">/,
+    'the pictures, or else the sentence, and then the way to send a picture')
+  // Nothing of the publisher's Fan Art Pack, of whose cards the site has no picture.
+  assert.doesNotMatch(template + read('src/app/fan-art/fan-art.component.ts').replace(/\/\*\*[\s\S]*?\*\//, ''), /Fan Art Pack|flavor|beak/i)
 })
 
 test('a picture of the part is left to the browser to ask for, has a text and has its place before it arrives', () => {
@@ -187,7 +205,8 @@ test('a picture that is shown by its artist\'s permission is credited without th
     date: '2026-12-01', issue: 12, changes: 'resized, WebP', sha256: '0'.repeat(64) })
   const credit = licence => pages.renderFanArt(pages.describeFanArt(kereru, { robbie: {}, pictures: { [kereru.id]: record(licence) } }))
     .find(line => line.startsWith('<ul'))
-  assert.equal(credit('Wingsearch-only'), `<ul class="card-summary-art"><li>By Jane Example · ${PERMISSION_CREDIT} · adapted to fit the card</li></ul>`)
+  assert.equal(credit('Wingsearch-only'), `<ul class="card-summary-art"><li><img src="assets/cards/birds-community/${kereru.id}.webp" `
+    + `alt="Kererū, fan art by Jane Example" width="220" height="330">By Jane Example · ${PERMISSION_CREDIT} · adapted to fit the card</li></ul>`)
   assert.match(credit('CC-BY-4.0'), /· <a href="https:\/\/creativecommons\.org\/licenses\/by\/4\.0\/"[^>]*>CC BY 4\.0<\/a> · adapted to fit the card/)
 })
 
@@ -198,7 +217,7 @@ const plain = key => key.replace(/[\u00A0\u1680\u180e\u2000-\u200a\u200b\u202f\u
 
 test('every string of the part is a row of every language file', () => {
   const strings = fanArtStrings()
-  for (const string of ['Fan art', 'Fan Art Pack', 'No fan art for this bird yet.', 'Submit your art', 'opens GitHub in a new tab',
+  for (const string of ['Fan art', 'No fan art for this bird yet.', 'Submit your art', 'opens GitHub in a new tab',
     'You need a GitHub account. The picture must be your own work and not made with AI.', PICTURE_TEXT, ROBBIE_CREDIT, PLAYER_CREDIT,
     PERMISSION_CREDIT]) {
     assert.ok(strings.includes(string), `"${string}" is no longer among the part's strings: ${strings.join(' | ')}`)
@@ -237,15 +256,33 @@ test('the page written at build time has the app\'s link for every bird and humm
 
 test('the page written at build time says the part in the app\'s words', () => {
   const words = pages.FAN_ART_WORDS
+  assert.equal(words.picture, PICTURE_TEXT)
   assert.equal(words.robbie, ROBBIE_CREDIT)
   assert.equal(words.player, PLAYER_CREDIT)
   assert.equal(words.permission, PERMISSION_CREDIT)
   // The others are the strings the part's template hands to the translation, letter for letter.
   const app = wordsOf(template)
-  const { robbie, player, permission, ...written } = words
+  const { picture, robbie, player, permission, ...written } = words
   for (const [name, text] of Object.entries(written)) assert.ok(app.includes(text), `${name}: the app does not say "${text}"`)
-  // And none of the part's strings is missing there, but the text of a picture: the page written at build time has none.
-  assert.deepEqual(fanArtStrings().filter(string => !Object.values(words).includes(string)).sort(), ['Neither', PICTURE_TEXT].sort())
+  // And none of the part's strings is missing there.
+  assert.deepEqual(fanArtStrings().filter(string => !Object.values(words).includes(string)), [])
   assert.deepEqual(pages.LICENCES, LICENCES)
   assert.deepEqual(pages.ROBBIE_HELPER, ROBBIE_HELPER)
+})
+
+// The beak of a bird's Fan Art Pack card stood in the part and stands with the card's facts now, in
+// the app (under the fold over what the card says) and on the page written at build time.
+test('the line about the beak of the Fan Art Pack\'s card is said in the app\'s words, which are rows of every language file', () => {
+  const app = wordsOf(beakTemplate)
+  assert.deepEqual(app, ['Beak direction', 'Fan Art card', 'Neither', 'Regular card', 'The beak filter uses the regular card.'])
+  // The page written at build time says a direction in words, so it has no use for the word of a beak that faces neither way.
+  assert.deepEqual(Object.values(pages.PACK_BEAK_WORDS), app.filter(word => word !== 'Neither'))
+  for (const language of languages) {
+    const other = new Set(Object.keys(JSON.parse(read(`src/assets/data/i18n/${language}`)).other).map(plain))
+    assert.deepEqual(app.filter(string => !other.has(string)), [], `${language} has no row for these`)
+  }
+  assert.doesNotMatch(beakTemplate, /\|\s*translate\b/, 'the pipe is pure and does not run again when the language file arrives; use words()')
+  // The same birds in the app's page and on the page written at build time.
+  assert.match(read('src/app/bird-card/pack-beak/pack-beak.component.ts'), /return fanArtBeakDiffers\(this\.card\)/)
+  assert.equal(cards.filter(card => pages.describePackBeak(card)).length, 40)
 })

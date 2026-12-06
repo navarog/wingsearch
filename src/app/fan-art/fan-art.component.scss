@@ -1,6 +1,6 @@
-// The "Fan art" part of a bird's page: a row of pictures, each with its credit under it, what the Fan
-// Art Pack adds to the card, and the way to send a picture. It is set as the page's other parts are:
-// the colours and the faces are the page's (bird-card-detail.component.scss).
+// The "Fan art" part of a bird's page: a row of pictures, each with its credit under it, or the
+// sentence that the bird has none, and the way to send a picture. It is set as the page's other
+// parts are: the colours and the faces are the page's (bird-card-detail.component.scss).
 $ink: #4a4139;
 $soft: #73675d;
 $line: #c7c1b3;
@@ -34,18 +34,6 @@ h2 {
     line-height: 1.15;
     letter-spacing: 0.02em;
     color: #666666;
-}
-
-// The small heading of what is inside a part, as a ruling's is.
-h3 {
-    margin: 0 0 2px;
-    font-family: Jost, sans-serif;
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    line-height: 1.5;
-    text-transform: uppercase;
-    color: $soft;
 }
 
 a {
@@ -119,46 +107,6 @@ figcaption {
         color: $ink;
         overflow-wrap: anywhere;
     }
-}
-
-// ---- what the Fan Art Pack adds ----
-
-.fan-art {
-    max-width: $measure;
-
-    // Italic like the flavour text printed on the card it comes from.
-    .fan-art-flavor {
-        font-style: italic;
-    }
-
-    .fan-art-beak-label {
-        margin-top: 8px;
-        font-weight: 400;
-    }
-
-    .fan-art-beak {
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        column-gap: 1.5em;
-
-        .direction {
-            white-space: nowrap;
-        }
-
-        .icons {
-            margin-left: 4px;
-        }
-    }
-
-    .fan-art-beak-note {
-        font-size: 0.85em;
-        color: #555555;
-    }
-}
-
-.pictures + .fan-art {
-    margin-top: 18px;
 }
 
 // ---- nothing yet, and the way to send a picture ----
