@@ -250,6 +250,7 @@ The same must hold when the choice is changed in the select during the visit.
 A bird with Robbie's drawing and a player's picture must show both, Robbie's first, each in a place of its file's shape.
 A hummingbird's page must have the part and a bonus card's dialog must not.
 A player's name that is written as markup must be shown as the letters it is.
+A made-up picture that is shown by its artist's permission must be credited with the name and the sentence that says so, and with no name of a licence and no link to one.
 The link's address is read letter for letter for a name with an apostrophe and for names with a letter outside the plain Latin ones,
 and must be the same in German,
 from a filtered list and with the plates chosen.
@@ -261,7 +262,9 @@ at 1280x800,
 every link of the part must take a press at the middle of each of its lines,
 and the link to the form must be 44px tall.
 At 320, 390, 768, 1280 and 1920px nothing of the part may lie on anything else of the page or reach out of the sheet, and the page's parts must stand in their order.
+The Acorn Woodpecker's page goes on with the part about the bird itself, which must come after the fan art, and after the plate where one is shown.
 With the pictures held back until the page is shown, nothing may move when they arrive: no layout shift, every element where it was, and the card's place is written into the report.
+That test opens the American Avocet, whose page ends with the fan art: the part about the bird itself puts a picture of its own in late, which [bird-side.spec.ts](bird-side.spec.ts) holds.
 The page must not be shown before the players' file has answered;
 with a file that never answers it must be shown after its three seconds,
 and when the file then comes nothing outside the part may move.

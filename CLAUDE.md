@@ -67,6 +67,7 @@ So both states are held whatever the flag says, and no spec changes when the fla
 the address of the form for every card,
 the pictures a card has there and their order,
 the credits,
+under a licence and by the artist's permission,
 the part being the same for every choice of "Bird display",
 a file of the players' pictures that is late,
 cannot be fetched or holds a record the site cannot credit,
@@ -197,10 +198,14 @@ and the plates' pictures are kept as a data group and not as hashed files (see "
 `test/fan-art-section.test.mjs` holds the "Fan art" part of a bird's page to the files beside the app (see "The Fan art part of a bird's page"):
 the link to the issue form names the bird and the card and nothing else,
 for every card,
-and fills in fields the form has (the form's file where it is in the tree, the ids it is to have until then);
+and opens the form the repository has,
+under the title that form has,
+and fills in two of its fields;
 every link of the part opens a tab of its own and nothing in the part is handed to Analytics;
-the part has a name and a link for every licence the import of a player's picture can write into a record,
-and for no other;
+the part has words for everything the import of a player's picture can write into a record as its licence,
+and for nothing else:
+a name and a link for a licence,
+and for the artist's permission a sentence that names no licence;
 every string of the part is a row of every language file;
 and the pages written at build time have the app's link and say the part in the app's words.
 `test/plate-boxes.test.mjs` holds the two files a card's page frames its plate with to the pictures (see "The page frames the bird" under "The historical plates"):
@@ -425,12 +430,15 @@ one with a made-up picture from a player and one with nothing,
 each with the silhouettes and with two other choices of "Bird display",
 where the part has to be the same;
 several pictures;
+a picture that is shown by its artist's permission,
+whose credit names no licence;
 the link's address for a name with an apostrophe and for one with a letter outside the plain Latin ones,
 the same in another language and from a filtered list;
 that pressing the part's links tells Analytics nothing;
 a first visit at three sizes of the window,
 with every link taking a press at the middle of each of its lines;
-nothing of the part over anything else at five widths and the page's parts in their order;
+nothing of the part over anything else at five widths and the page's parts in their order,
+with the part about the bird itself after it on a bird that has one;
 that nothing moves when the pictures arrive,
 with the card's place measured;
 the page waiting for the players' file,
@@ -3344,7 +3352,12 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
 
 ### The Fan art part of a bird's page
 
-Every bird's and every hummingbird's page has one part headed "Fan art", after the rulings and before the plate: `app-fan-art`, in [src/app/fan-art/](src/app/fan-art/).
+Every bird's and every hummingbird's page has one part headed "Fan art",
+after the rulings and before the plate and,
+on the few birds that have it,
+the part about the bird itself:
+`app-fan-art`,
+in [src/app/fan-art/](src/app/fan-art/).
 A bonus card's dialog has none.
 It holds,
 in this order,
@@ -3352,7 +3365,7 @@ whatever the bird has:
 Robbie's drawing with the credit the pack's note gives him;
 the pictures players sent (see "Bird art sent by players"),
 each with its sender's name,
-its licence and "adapted to fit the card",
+its licence (or, where the artist gave the site a permission and no licence, the sentence that says so) and "adapted to fit the card",
 the oldest first;
 and what the Fan Art Pack adds to the card,
 under a small heading of its own (`h3`; the site has no picture of the pack's card).
@@ -3367,7 +3380,7 @@ Last, always, comes the link "Submit your art" and one line under it about what 
 - **The link is the site's issue form with the bird filled in** (`submitArtUrl` in `fan-art-words.ts`):
   `https://github.com/navarog/wingsearch/issues/new?template=bird-art.yml&title=Bird%20art%3A%20<name>&bird=<name>&card=<id>`.
   GitHub fills a field of a form in from the parameter that has the field's id, so `bird` and `card` are the ids of two fields of `.github/ISSUE_TEMPLATE/bird-art.yml`.
-  `test/fan-art-section.test.mjs` holds the link to that file where it is in the tree, and to those two ids until it is.
+  `test/fan-art-section.test.mjs` holds the link to that file: its name, the title it gives an issue and those two fields.
   **The name is the card's English name in every language** (`englishName`), so the address holds the card and nothing of the visitor: no language, no setting, no address of the page.
   Every character but letters, digits and `-._~` is escaped, the apostrophe too (`escaped`; `encodeURIComponent` leaves `!'()*` as they are).
   The link opens a tab of its own with `rel="noopener noreferrer"`, so GitHub is not told which page it came from, and its name for a screen reader says that it opens GitHub in a new tab.
@@ -3398,8 +3411,18 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   The words are `LICENCES` in `fan-art-words.ts`,
   with a copy in `tools/card-pages/card-pages.mjs`,
   and `test/fan-art-section.test.mjs` holds both to the licences the import can write into a record (`RECORD_LICENCES` in `scripts/bird-art/pack.mjs`):
-  **a licence added to the import fails there until the part has a name and a link for it**,
+  **a licence added to the import fails there until the part has its words**,
   or the first picture under it would be shown nowhere and its bird's page would say that it has none.
+  A licence's words are its name and the address of its text, and the credit shows the name as a link.
+  **`Wingsearch-only` is no licence** (see "The two licences" under "Bird art sent by players"):
+  it is the artist's permission for this site alone,
+  so its entry is `null`,
+  the credit prints no licence's name and no link for it,
+  and says in that place "The picture is the artist's own and is used with permission" (`PERMISSION_CREDIT`).
+  The part shows such a picture on the bird's page and nowhere else:
+  the link-preview pictures are drawn from the card,
+  which the part's pictures are never on,
+  and the pages written at build time have the credit as text and no picture.
   `test/fan-art-section.test.mjs` fails on an `innerHTML` in the part's template other than the beak symbols of the Fan Art Pack.
 - **Nothing moves when a picture arrives.**
   A picture's place (`.frame`) has the shape of its file from the start (671×1028 for Robbie's drawings, 680×1020 for a player's picture, written in `fan-art.ts`),
@@ -3413,7 +3436,7 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   A picture that does not arrive is taken out of its place, which stays, empty, with its credit.
   A picture does not open larger: that would be a control of its own.
 - **Its words go through `words()`**, like the page's.
-  Nine strings came with the part (`scripts/fan-art/add-strings.py` adds the rows to every workbook and makes the language files again;
+  The part's strings are rows of the `Other` sheets (`scripts/fan-art/add-strings.py` adds the rows to every workbook and makes the language files again;
   `scripts/fan-art/list-strings.mjs` reads them from the template and `fan-art-words.ts`).
   None is translated yet, so every language shows them in English.
   The three sentences with a place in them (`{bird}`, `{artist}`, `{name}`) are filled in after the translation, and a translation that has lost a place is not used.
