@@ -183,8 +183,9 @@ and looks for the same kinds of slip in all 150 cards of the six packs.
 the two lines of `src/index.html` that hold the count addresses and that no other file names a host of the counter's,
 that no script comes from another host,
 what the service's code reads of the page and that it names no cookie and no store,
-and the four sentences about the count,
-which are rows of every language file and keep their names in every translation (see "The count without cookies").
+the four sentences about the count,
+which are rows of every language file and keep their names in every translation,
+and that no browser test writes the cookie question's heading itself (see "The count without cookies").
 `test/fan-art-filter.test.mjs` holds the flag that hides the Fan Art Pack filter to being one line and no setting (see "The Fan Art Pack"):
 the file that holds it reads nothing,
 only a Karma spec calls `tryFanArtFilter`,
@@ -2845,6 +2846,7 @@ That request is the whole count: no script of the counter's is loaded, and Googl
   So a commit that changes one line passes every test and is deployed.
   That was tried: the data tests, Karma, the build tests and the whole browser suite were run on the source and the build of each of the three states.
   **A browser test that looks for the cookie question takes its heading from `count-lines.ts`, never as a string of its own**, or it fails on the day a line is changed.
+  `test/count.test.mjs` fails on a file under `e2e` that writes either heading, and names the line.
   The lines are read once (`COUNT_ADDRESSES`).
   The card pages, `rulings.html`, `birdle.html` and `404.html` are copies of the shell, so each has the same two lines.
   `test/count.test.mjs` holds the source to it: the two lines, each empty or the one address it is for, and no host of the counter's named anywhere else under `src` or `tools`.

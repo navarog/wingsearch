@@ -170,3 +170,21 @@ test('no sentence about the count offers a visitor a look at the numbers', () =>
   for (const text of Object.keys(strings))
     assert.doesNotMatch(text, /dashboard|statistics|public|see the|look at|view the/i, text)
 })
+
+// The question has one of two headings, by the first of the two lines. A browser test that finds
+// it by a heading of its own passes on the build of one state and fails on the day a line is
+// changed, and a test written against a site that counted nothing fails the day it meets this one
+// (four merges of master each brought such a test). e2e/count-lines.ts reads the lines of the build
+// under test, and is the one file of the browser tests that writes the headings.
+test('no browser test writes the cookie question\'s heading itself: each asks e2e/count-lines.ts for it', () => {
+  const OLD_HEADING = 'May we count your visit?'
+  const lines = read('e2e/count-lines.ts')
+  for (const heading of [HEADING, OLD_HEADING])
+    assert.ok(lines.includes(`'${heading}'`), `e2e/count-lines.ts holds the heading "${heading}"`)
+  const own = filesUnder('e2e')
+    .filter(file => /\.(ts|mjs)$/.test(file) && file !== 'e2e/count-lines.ts')
+    .flatMap(file => read(file).split('\n')
+      .map((text, at) => [HEADING, OLD_HEADING].some(heading => text.includes(heading)) ? `${file}:${at + 1}` : '')
+      .filter(Boolean))
+  assert.deepEqual(own, [], 'a browser test that names the heading itself: import QUESTION from e2e/count-lines.ts in its place')
+})
