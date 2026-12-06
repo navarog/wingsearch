@@ -743,7 +743,7 @@ describe('SearchComponent template', () => {
     it('stands between the promo packs and Reset, and is a stop for Tab', () => {
       const wrapper: HTMLElement = fixture.nativeElement.querySelector('.fan-art-wrapper')
 
-      expect(wrapper.previousElementSibling.querySelector('[aria-label="Toggle Birds of U.S.A."]')).not.toBeNull()
+      expect(wrapper.previousElementSibling.querySelector('[aria-label="Birds of U.S.A. promo pack"]')).not.toBeNull()
       expect(wrapper.nextElementSibling.getAttribute('aria-label')).toBe('Reset all filters')
       expect(toggle.tabIndex).toBe(0)
     })
@@ -757,7 +757,8 @@ describe('SearchComponent template', () => {
     it('draws no switch, no count and no row for it', () => {
       expect(form().querySelector('.fan-art-toggle, .fan-art-wrapper, .fan-art-count')).toBeNull()
       expect(form().querySelector('[appanalyticsevent="Toggle fan art"]')).toBeNull()
-      expect(form().querySelector('[aria-pressed]')).toBeNull()
+      // The buttons of the filter rows say whether they are pressed. Nothing else in the form does.
+      expect(Array.from(form().querySelectorAll('[aria-pressed]')).filter(button => !button.closest('.choices, .packs'))).toEqual([])
     })
 
     it('says nothing of the pack, to the eye or to a screen reader', () => {
@@ -771,11 +772,15 @@ describe('SearchComponent template', () => {
     })
 
     it('has Reset right after the promo packs, with no stop for Tab between them', () => {
-      const packs: HTMLElement = form().querySelector('[aria-label="Toggle Birds of U.S.A."]').closest('div')
+      const packs: HTMLElement = form().querySelector('[aria-label="Birds of U.S.A. promo pack"]').closest('div')
       const reset: HTMLElement = form().querySelector('button[aria-label="Reset all filters"]')
 
       expect(packs.nextElementSibling).toBe(reset)
-      expect(packs.querySelector('[tabindex], button, a, input, select')).toBeNull()
+      // The six packs are buttons, each a stop for Tab. Their row holds no other stop.
+      expect(Array.from(packs.querySelectorAll('[tabindex], button, a, input, select')).map(stop => stop.getAttribute('aria-label'))).toEqual([
+        'Additional Asian Avians promo pack', 'British Birds promo pack', 'Birds of Canada promo pack',
+        'Birds of Continental Europe promo pack', 'Birds of New Zealand promo pack', 'Birds of U.S.A. promo pack',
+      ])
     })
 
     it('keeps the "Bird display" select between the promo packs and Reset when the search text is "images"', () => {
@@ -783,7 +788,7 @@ describe('SearchComponent template', () => {
       input.value = 'images'
       input.dispatchEvent(new Event('input'))
       fixture.detectChanges()
-      const packs: HTMLElement = form().querySelector('[aria-label="Toggle Birds of U.S.A."]').closest('div')
+      const packs: HTMLElement = form().querySelector('[aria-label="Birds of U.S.A. promo pack"]').closest('div')
 
       expect(packs.nextElementSibling.classList).toContain('assetPack-wrapper')
       expect(packs.nextElementSibling.nextElementSibling.getAttribute('aria-label')).toBe('Reset all filters')

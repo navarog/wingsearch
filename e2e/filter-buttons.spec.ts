@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { Locator, Page } from '@playwright/test'
 import { test, expect, tiles, openFilters } from './fixtures'
+import { QUESTION } from './count-lines'
 
 // The rows of buttons in the filter panel. A player who wants the birds with a yellow power clicks
 // the yellow button. Every colour was switched on to begin with, so that click used to switch
@@ -719,7 +720,7 @@ test.describe('an address from before', () => {
 // room under the search panel. Every button here must take its own taps with the question still
 // unanswered: a point at the middle of each belongs to that button.
 test.describe('with the cookie question unanswered', () => {
-  const question = (page: Page) => page.getByRole('region', { name: 'May we count your visit?' })
+  const question = (page: Page) => page.getByRole('region', { name: QUESTION })
 
   /** The buttons of the rows and the four ways back whose middle would send a tap somewhere else. */
   const missed = async (page: Page) => {

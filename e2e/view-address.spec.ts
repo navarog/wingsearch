@@ -721,8 +721,9 @@ test.describe('what Analytics is told', () => {
     await expect(wetland).toHaveCount(0)
     await settled(told.page, `${SENTENCE_FIND}&plain=wetland`)
     await openFilters(told.page)
-    await toggle(told.page, 'bowl')
-    await settled(told.page, `${SENTENCE_FIND}&plain=wetland&nest=cavity,ground,platform,wild,none`)
+    // The first click in the nests' row keeps the nest that was clicked: the ground nest, which Common Teal has.
+    await toggle(told.page, 'ground nest')
+    await settled(told.page, `${SENTENCE_FIND}&plain=wetland&nest=ground`)
     await expect.poll(() => events(told)).toContain('Toggle nest')
 
     // A card, Back and Forward across the removed chip, a page shown again, a reload.
