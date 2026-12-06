@@ -23,7 +23,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 470 plates: 434 birds and 36 hummingbirds; 408 are files of Wikimedia Commons and 62 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 26 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, and 5 whose bird stands in a painted scene. 245 credits name who the scan comes from.
+The pack holds 475 plates: 439 birds and 36 hummingbirds; 408 are files of Wikimedia Commons and 67 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 26 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, and 5 whose bird stands in a painted scene. 250 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -173,15 +173,23 @@ The record of such a plate is the same record, read from other files:
   a line under them is in the gutter of the scan) stands beside them under `note`, not in them.
 - **The name the plate prints is what ties the plate to the card, and an old book prints old
   names.** Where the printed words hold the card's English name or its scientific name, that is
-  the tie. Where they hold neither (35 of the plates from books that have a record: an older
+  the tie. Where they hold neither (40 of the plates from books that have a record: an older
   genus, an older English or a French name, a species word of another gender, or a name that is no
   longer the bird's at all), the plate has a line under `species` in `decisions.json` that says
-  which name ties it to the bird and where that name stands. For 16 of them the name is not on the
+  which name ties it to the bird and where that name stands. For 21 of them the name is not on the
   plate, and the record quotes it under `read.name` from a text in the fetch table: the heading
-  or the list of names of the plate's account in the same volume, and for two plates a second
+  or the list of names of the plate's account in the same volume, and for seven plates a second
   book (Gould's own *Handbook to the Birds of Australia* of 1865 for Lewin's Honeyeater, whose
   plate prints *Ptilotis chrysotis*; Cassin's *Illustrations* for the Pacific Sea-Eagle, whose
-  plate in Temminck is headed *Falco leucopterus*). Of the lines, 20 also say that Wikidata lists
+  plate in Temminck is headed *Falco leucopterus*; and the British Museum's *Catalogue of the
+  Birds* for five plates of Audubon and of Gould, each of which a volume of the Catalogue
+  enters by its book, volume and plate number: three under the name the card has; the
+  Bullfinch under *Pyrrhula europaea*, which the Catalogue keeps as a species beside
+  *Pyrrhula pyrrhula* and also lists as *Pyrrhula pyrrhula europaea*, read here as the western
+  race of the card's species, which is a judgement; and the New Holland Honeyeater in an
+  account that gives a name which Wikispecies has as an earlier name of the card's: that line
+  says that its last step rests on Wikispecies, whose page is not among the fetched files).
+  Of the lines, 20 also say that Wikidata lists
   an old name as a synonym of the species; that was read in Wikidata's entries on 3 December
   2026, the entries are not among the fetched files, and no script reads them: the test holds
   only that the entry named is the one `scripts/species/wikidata.json` has for the card's
@@ -217,9 +225,9 @@ The ground says what must be true. The record says where that was read.
 
 | `ground` | what must be true | plates | what the record has to hold |
 |---|---|---|---|
-| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 406 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
+| `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 409 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 18 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
-| `us-before-1929` | the plate was published in the United States before 1929 | 22 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
+| `us-before-1929` | the plate was published in the United States before 1929 | 24 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 18 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 6 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page), and the same year in `evidence.latest` |
 
@@ -502,8 +510,8 @@ margins, and in some books more. What a record's `cut` may set, and what was set
 
 | book | how its plates were cut |
 |---|---|
-| Audubon, *The Birds of America*, octavo edition (1840–44) | as they are: the caption and the plate number under the picture are small and are dropped. Two plates are bound sideways and were turned a quarter turn (`turn`), each the way it is bound |
-| Gould, *The Birds of Europe* (1837) | as they are. Fourteen plates are bound sideways and were turned a quarter turn |
+| Audubon, *The Birds of America*, octavo edition (1840–44) | as they are: the caption and the plate number under the picture are small and are dropped. Two plates are bound sideways and were turned a quarter turn (`turn`), each the way it is bound. One, the Dickcissel's (card 98), was cut again with a smaller `holeArea` (0.0004): the first cut kept seven patches of bare paper, of 26 pixels of the 446 by 684 and more, that the grass blades and the flower spike close in. The smaller number opens the three largest (about 250, 95 and 60 pixels); the four others, of 26 to 42 pixels, stay |
+| Gould, *The Birds of Europe* (1837) | as they are. Fourteen plates are bound sideways and were turned a quarter turn. One, the European Goldfinch's (card 119), was cut again with a smaller `holeArea` (0.0008): the first cut kept two patches of bare paper closed in between the birds and the twig. A third, of about 75 pixels between a leaf and the branch, stays. The bird's white cheek is a patch of almost the same size, a little smaller: a number between 0.00036 and 0.00037 would open the paper and still fill the cheek, and a smaller one opens both. The picture was not cut again with such a number |
 | Gould, *The Birds of Australia*, *The Birds of Great Britain*, *Birds of Asia*, *A Century of Birds from the Himalaya Mountains* | as they are |
 | Cassin, *Illustrations of the Birds of California, Texas, Oregon, British and Russian America* (1862) | the plates are printed on a tint block, whose edge the cutter takes for a drawn line. Five were cut from a box set just inside the block (`box`, in pixels of the page); the sixth is bound sideways, was turned, and needed no box |
 | Temminck, *Nouveau recueil de planches coloriées d'oiseaux*; Des Murs, *Iconographie ornithologique*; Spix, *Avium species novae* | as they are |
@@ -511,7 +519,8 @@ margins, and in some books more. What a record's `cut` may set, and what was set
 | Fisher, *The Hawks and Owls of the United States*; Sharpe, *Monograph of the Paradiseidae*; Buller, *A History of the Birds of New Zealand* (one plate each, all three held back) | as they are |
 
 `threshold`, `minArea` and `holeArea` are the cutter's own three numbers. No plate of the first
-import and no plate from a book needed another value than the cutter's own.
+import needed another value than the cutter's own, and of the plates from books two did: the
+Dickcissel's and the European Goldfinch's, each a smaller `holeArea` (the table above).
 
 A file of Wikimedia Commons that was found by the bird's name is a scan as someone uploaded it:
 a whole leaf with its lettering, a sheet with two prints pasted on it, or a picture already
@@ -534,13 +543,16 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   the bird (a white egret, gull or swan; a duck or a hawk whose white breast is gone, so that its
   legs stand apart from it), the plate is held back, for the reason the hand review left such
   plates out of the first import. Where only part of the bird is white and the rest still reads,
-  the plate is in the pack: on the site's white ground the missing part reads as white. Ten
+  the plate is in the pack: on the site's white ground the missing part reads as white. Thirteen
   plates are of that kind: the head of the Bald Eagle, the flanks of the eiders, the shoulders
   and thighs of the Pacific Sea-Eagle (card 466), the bellies of the Dovekies (477), the flank
   and collar of the Red-Breasted Merganser (199), the neck of the Grey Heron (142), the ruff and
   the wing patch of the Andean Condor (604), the neck stripes of the Lineated Woodpeckers (644),
-  the head and neck of the Orinoco Goose (657) and the thigh patch of the Great Cormorant (393).
-  On a ground that is not white each of these would show a hole. The ten are plates from books.
+  the head and neck of the Orinoco Goose (657), the thigh patch of the Great Cormorant (393),
+  and three of the five plates that came in last, whose missing parts are listed below: the
+  tail feathers and the throat of the Chestnut-Collared Longspur (70), the chin and throat of
+  the Dickcissels (98) and the tail tips of a New Holland Honeyeater (316). On a ground that
+  is not white each of these would show a hole. The thirteen are plates from books.
   Of the 35 plates under a licence, laid on a coloured ground, three are of that kind too: the
   flanks and breast of the Maned Duck (311), the neck of the Pink-Eared Duck (324) and the neck
   and the white of the tail of the Great Hornbill (394).
@@ -559,6 +571,44 @@ plate on, and on a dark ground, which shows paper that was left in. Three things
   Nobody has gone through all 392 for this. So the question that is open is not whether the site
   shows a bird in its scene at all, it does, but whether the plates from books whose scene fills
   the page are taken in too, and the list of credits says only that those are held back for now.
+
+The five plates from books that came in last (the Bullfinch's, card 55, the Chestnut-Collared
+Longspur's, 70, the Dickcissel's, 98, the European Goldfinch's, 119, and the New Holland
+Honeyeater's, 316) were each looked at beside the scan twice, the second time by a reader who
+had only the cut, the scan and the card's names. Both looks missed white parts of birds that
+went with the paper. A third look, at the scan with every pixel the cut leaves out painted on
+it, found them: three of the five are among the thirteen plates above. What is known of the
+five and kept (a number of pixels is of the 446 by 684; those of a bird's parts were counted
+inside outlines traced by hand on the scan and are good to about a fifth):
+
+- White and pale parts of a bird that went with the paper. On the Longspur's plate: the white
+  outer feathers of the spread tail, on both sides, which the plate draws as an outline on the
+  paper, so that the cut keeps the tail's dark middle alone; the white under the tail; and the
+  white throat. Together that is about 700 pixels. A dark feather tip under the tail, of about
+  50 pixels, is gone too: it stands too far from the body for the cutter to count it in. On
+  the Honeyeater's: the white tips of the lower bird's tail, whole, about 200 pixels; the dark
+  webs between them are kept. On the Dickcissel's: the male's white chin and throat, the white
+  between its bill and eye and the white under its eye, about 75 pixels; the pale throat of the
+  female; and bits of both birds' pale thighs. On the Goldfinch's: a hole of about 20 pixels in
+  the pale throat of the young bird. Both Bullfinches are whole, the white rump of the one and
+  the white belly of the other included. On the site's white ground none of this shows; on any
+  other ground each would be a hole.
+- Bare paper that the drawing closes in, in patches of 20 pixels and more: one of about 75 on
+  the Goldfinch's plate (the table above); four of 26 to 42 on the Dickcissel's (the table
+  above), two in the flower spike, one between the male's leg and a grass blade and one between
+  two blades; three of 21 to 40 where the leaves of the Longspur's plant meet its stem and the
+  ground; thirteen slivers of 22 to 62 between the leaves and twigs of the Honeyeater's; and
+  some seventeen, of 23 to 92, between the needles and twigs of the Bullfinches' larch and in
+  the leaves round the nest. On the site's white ground they do not show.
+- Of the plants, the Longspur's pink flower head is a little ragged, an unopened flower spike
+  beside the Honeyeaters is mostly gone, and so are the faint tufts of larch behind the
+  Bullfinches.
+- The figure numbers 1 and 2 that are engraved beside the two Dickcissels are in the cut as
+  specks of four or five faint pixels each, which cannot be read. A small spider drawn beside
+  the Longspur's plant is not in the cut.
+- The Bullfinches are small inside their larch bough with its nest, and the Longspur is small
+  beside its plant, because the cutter lays the whole drawing into the card's picture box. The
+  bough ends straight where it runs off the page.
 
 The plates found by the bird's name were looked at in the same way, each twice, and their
 pictures were then searched for paper kept as picture ("The plates found by the bird's name",
@@ -782,7 +832,8 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
   Archive. What was dropped was a file of Wikimedia Commons; the record is of another scan of the
   plate, or of another plate. Each entry says why the reason for the drop does not hold for it
   (the library's scan keeps no paper in its cut; the octavo edition gives the species a plate of
-  its own; the leaf is as the library scanned it and no retouched copy), or that it holds again
+  its own; the leaf is as the library scanned it and no retouched copy; the plate is another one,
+  which shows the bird of the card or prints who drew it), or that it holds again
   and the plate is held back.
 - `regrade`: "good" picks that are only "usable".
 - `credit`: credits corrected against the file page: a book, a year, an artist, a ground.
