@@ -430,6 +430,14 @@ that nothing the card adds tells one day from another or the day's bird from any
 and that the button moves nothing in a row.
 `e2e/daily-wingspan.spec.ts` holds the number in the wingspan's tile to the line of the points' and the eggs'.
 `e2e/daily-reveal.spec.ts` holds the card in the reveal to the list's card of the same bird, its size at four widths, the text a game shares, and the page standing still while the reveal arrives.
+`e2e/bonus-points.spec.ts` holds the scoring lines of two bonus cards as their dialogs draw them,
+Photographer's 3 and 6 points and Anatomist's 3 and 7,
+and the sentence in Anatomist's note about the Asia expansion's printing:
+once,
+at the note's end,
+and on a first visit at 1280,
+1000 and 390px on screen,
+with a press at the middle of each of its lines landing on the note.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
