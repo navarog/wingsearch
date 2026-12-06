@@ -889,8 +889,20 @@ test('a players\' file that does not answer holds the first page of a visit and 
     await released
     await route.fulfill({ json: { pictures: {} } })
   })
-  // How long a card's page keeps what it holds back, by the page's own clock: from the press on the
-  // card's tile to the first frame in which the page is there and not held back.
+  // How long a card's page keeps what it holds back, by the page's own clock and by its own mark:
+  // from the press on the card's tile to the change of the document at which the page, having been
+  // marked as held back, is so no longer.
+  //
+  // Not to the first frame in which the page is there without the mark, which is what was read
+  // here before. A page is in the document a moment before it is marked: the mark comes with the
+  // page's first pass of change detection, which runs in a timer or in a frame callback. A frame
+  // callback of the test's that was asked for before the one of that pass ran before it, and read
+  // a page that was not marked yet as a page that was shown: 48 ms after the press, once in a
+  // check of a pull request. Which of the two is asked for first follows from how long the press
+  // is held: a pass is planned when the button goes down, and it marks the page if it has not run
+  // by the time the button is let go (measured: always with a press that is not held, on a
+  // machine that is not busy, and never with a press held for 60 ms). The pass runs in that same
+  // frame, so nothing is drawn of a page that is not marked.
   const heldFor = async (card: Card) => {
     await searchBox(page).fill(card.name)
     await expect(birdTile(page, card.name)).toHaveCount(1)
@@ -899,18 +911,23 @@ test('a players\' file that does not answer holds the first page of a visit and 
       watch.heldFor = undefined
       document.addEventListener('click', () => {
         const pressed = performance.now()
-        const look = () => {
+        let marked = false
+        const changes = new MutationObserver(() => {
           const scroller = document.querySelector('.card-page')
-          if (scroller && !scroller.classList.contains('arriving')) watch.heldFor = performance.now() - pressed
-          else requestAnimationFrame(look)
-        }
-        requestAnimationFrame(look)
+          if (scroller?.classList.contains('arriving')) marked = true
+          else if (scroller && marked) {
+            watch.heldFor = performance.now() - pressed
+            changes.disconnect()
+          }
+        })
+        changes.observe(document, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] })
       }, { capture: true, once: true })
     })
     await birdTile(page, card.name).click()
-    const held = await page.waitForFunction(() => (window as unknown as { heldFor?: number }).heldFor, null, { timeout: 30_000 })
+    // The page shows what it holds, so whatever mark it had is gone, and the change that took it was seen.
     await shown(page, card)
-    return Math.round(await held.jsonValue())
+    // A page that was never marked was held back for no time at all.
+    return Math.round(await page.evaluate(() => (window as unknown as { heldFor?: number }).heldFor ?? 0))
   }
   const toTheList = async () => {
     await page.goBack()
