@@ -733,6 +733,7 @@ masks:
 | Anhinga (14) | the painted scene behind the two birds is taken away; the birds and the trunk they sit on stay, and the trunk fades where it was cut | background removed, edges softened |
 | Andean Condor (604) | the cut took the pale ruff and the pale wing feathers for paper, drawing and all, and left scan paper between the legs: the bird's own mask stands, so those parts show as the scan has them, and the rock fades where the plate's bottom line cut it | background removed, edges softened |
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
+| Common Moorhen (88) | the engraver's signature stood on the bank in the lower right corner, and the bank, the water and a small rock ended in straight cuts: the picture is cut again from a box that ends left of the signature, and the three cut sides fade | recut, edges softened |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
