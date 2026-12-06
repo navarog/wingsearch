@@ -2322,7 +2322,7 @@ The first layout of this part, for three birds and from old books alone, is gone
   of which the lands are 243 kB and a book's picture up to 70 kB.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part costs what it did: the bundle is 27 kB smaller than with the first layout (4 kB gzipped).
+  A page without the part costs what it did: the bundle is 26 kB smaller than with the first layout (4 kB gzipped).
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
   and the service worker has them in no list:
