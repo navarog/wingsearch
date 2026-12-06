@@ -1,0 +1,57 @@
+{
+ "bird": "Tachycineta thalassina",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Middle and Western Provinces, U. S., and adjoining portions of British America",
+   "fact": "map1",
+   "why": "“Breeds throughout its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Middle and Western Provinces, U. S., and adjoining portions of British America",
+   "fact": "map1",
+   "why": "“Breeds throughout its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AK",
+   "kind": "lives",
+   "words": "Alaska",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "E. to the Upper Missouri",
+   "why": "a limit (“E. to”) and a river, not a land",
+   "fact": "nd1"
+  },
+  {
+   "words": "N. to the Yukon",
+   "why": "a limit (“N. to”): the book says how far north it goes",
+   "fact": "nd2"
+  },
+  {
+   "words": "S. in winter to Costa Rica",
+   "why": "a limit (“S. … to”): the book says how far south it goes in winter, not that it winters all through that land",
+   "fact": "nd3"
+  },
+  {
+   "words": "winters extralimital",
+   "why": "a word, not a land: it winters outside the limits the book keeps to",
+   "fact": "nd4"
+  }
+ ]
+}

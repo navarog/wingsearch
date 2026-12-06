@@ -1,0 +1,126 @@
+{
+ "bird": "Gallus gallus",
+ "fills": [
+  {
+   "area": "PHL",
+   "kind": "lives",
+   "words": "throughout the Philippines",
+   "fact": "map1"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan, India, Nepal, Bhutan, and Bangladesh",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "Pakistan, India, Nepal, Bhutan, and Bangladesh",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Pakistan, India, Nepal, Bhutan, and Bangladesh",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BTN",
+   "kind": "lives",
+   "words": "Pakistan, India, Nepal, Bhutan, and Bangladesh",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Pakistan, India, Nepal, Bhutan, and Bangladesh",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Myanmar, Thailand, Cambodia, Laos, and Vietnam",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "Myanmar, Thailand, Cambodia, Laos, and Vietnam",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KHM",
+   "kind": "lives",
+   "words": "Myanmar, Thailand, Cambodia, Laos, and Vietnam",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LAO",
+   "kind": "lives",
+   "words": "Myanmar, Thailand, Cambodia, Laos, and Vietnam",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VNM",
+   "kind": "lives",
+   "words": "Myanmar, Thailand, Cambodia, Laos, and Vietnam",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MYS",
+   "kind": "lives",
+   "words": "Malaysia, Singapore, the Philippines, Indonesia, and Timor-Leste",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SGP",
+   "kind": "lives",
+   "words": "Malaysia, Singapore, the Philippines, Indonesia, and Timor-Leste",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "Malaysia, Singapore, the Philippines, Indonesia, and Timor-Leste",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TLS",
+   "kind": "lives",
+   "words": "Malaysia, Singapore, the Philippines, Indonesia, and Timor-Leste",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Malay and Indian Peninsulas",
+   "why": "two peninsulas; the map’s set has no area of either name (it has the countries Malaysia and India, which are not the peninsulas)",
+   "fact": "nd1"
+  },
+  {
+   "words": "Indo-Malayan Islands",
+   "why": "a group of islands; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "Indo-Chinese countries",
+   "why": "the book does not name the countries; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

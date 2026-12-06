@@ -1,0 +1,377 @@
+{
+ "bird": "Icteria virens",
+ "slug": "yellow-breasted-chat",
+ "sheet": "page-more.css",
+ "name": "Yellow-breasted Chat",
+ "works": [
+  "coues1903"
+ ],
+ "cite_every_page": true,
+ "hero": {
+  "figure": "coues-fig195",
+  "alt": "An old black-and-white picture from the book: a bird with a dark back and a pale breast on a thin twig among large leaves, its bill open.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap195"
+  },
+  "credit": "From Coues, 1903, p. 339. The picture is signed L. A. Fuertes."
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "In the mating season it performs extravagant flights, for which it is known.",
+    "on": [
+     "open"
+    ]
+   },
+   "more": {
+    "id": "ff1q",
+    "quote": "open",
+    "from": "performs the extravagant aërial evolutions",
+    "to": "it is noted."
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "The book also calls it Polyglot, Clown, Charlatan and Mountebank.",
+    "on": [
+     "H:s"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "It lives only in low, tangled undergrowth. Except in the mating season, it is heard more often than seen.",
+    "on": [
+     "open"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "The book says the chats are the largest of their family, the American Warblers.",
+    "on": [
+     "genus",
+     "H:rh"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "Its first name, Icteria, means yellowness. It comes from the bird’s golden breast.",
+    "on": [
+     "H:g"
+    ]
+   },
+   "more": {
+    "id": "ff5b",
+    "say": "The Greek word behind it, ikteros, means the jaundice.",
+    "on": [
+     "H:g"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is noted for the variety and the flow of its song.",
+   "on": [
+    "open"
+   ],
+   "why": "on the page, in the book’s own words under fact 1"
+  },
+  {
+   "say": "Its nest is in the crotch of a bush near the ground.",
+   "on": [
+    "nest"
+   ],
+   "why": "on the page under “Where it lives”"
+  },
+  {
+   "say": "It lays 3–5 eggs, very variable in size and markings.",
+   "on": [
+    "eggs"
+   ],
+   "why": "kept in reserve; five are on the page"
+  },
+  {
+   "say": "Its plumage differs little with age, sex or season.",
+   "on": [
+    "same"
+   ],
+   "why": "on the page under “How it’s built”"
+  }
+ ],
+ "eats": {
+  "none": {
+   "id": "eat0",
+   "none": "What it eats is in no book we have read.",
+   "looked": "Coues, 1903, vol. 1, pp. 338–339 (the genus, this bird and its long-tailed form): no food is named."
+  },
+  "blocks": []
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "len"
+  },
+  "bars": [],
+  "wingspan": {
+   "id": "span",
+   "number": "ext"
+  },
+  "weight": {
+   "id": "weight",
+   "none": "The book we read for this bird gives no weight in its account of it.",
+   "looked": "Coues, 1903, vol. 1, pp. 338–339: none. Wikidata, item Q787047, read on 4 December 2026 at 21:06 UTC: one mass, 3.25 gram, marked as a weight at birth; none of a grown bird."
+  },
+  "figure": {
+   "figure": "coues-fig196",
+   "alt": "An old black-and-white drawing of the head of a bird, seen from the side, with a white line above the eye and white round the eye.",
+   "caption": {
+    "id": "cap2",
+    "quote": "cap196",
+    "from": "Fig. 196.",
+    "to": "nat. size."
+   },
+   "credit": "From Coues, 1903, p. 339. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name."
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "Grown birds, male and female, are bright olive-green, and golden-yellow below.",
+     "on": [
+      "look"
+     ]
+    },
+    "more": {
+     "id": "look1b",
+     "say": "The belly is abruptly white.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "Its bill is blue-black and its feet are lead-coloured.",
+     "on": [
+      "bill"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "Its feathers differ little with age, sex or season.",
+     "on": [
+      "same"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look4",
+     "say": "The book calls the chats stout, and simply coloured: mostly olive, yellow and white.",
+     "on": [
+      "genus",
+      "H:g"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": "su-USB",
+     "kind": "breeds",
+     "word": {
+      "id": "map1",
+      "word": "range",
+      "from": "Eastern U. S.",
+      "to": "Eastern U. S."
+     },
+     "why": {
+      "id": "map1w",
+      "quote": "range",
+      "from": "breeds throughout its range",
+      "to": "breeds throughout its range"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "winters",
+     "word": {
+      "id": "map2",
+      "word": "range",
+      "from": "winters through E. Mexico",
+      "to": "winters through E. Mexico"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "range",
+      "from": "N. to Massachusetts, S. Minnesota, and S. Ontario",
+      "to": "N. to Massachusetts, S. Minnesota, and S. Ontario"
+     },
+     "why": "limits (“N. to”): the book says how far north it goes, not that it fills those lands"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "range",
+      "from": "to Central America",
+      "to": "to Central America"
+     },
+     "why": "a limit (“to”): the book says how far the winter range reaches, not that it fills that land"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "frange",
+      "from": "Middle and Western Provinces of the U. S.",
+      "to": "Middle and Western Provinces of the U. S."
+     },
+     "why": "said of the Long-tailed Chat, a form of this bird; the United States is already filled, as “Breeds”, from the words on the eastern bird"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "The book says “Eastern U. S.”; the map fills the United States whole, without Alaska and Hawaii. “Breeds” is drawn because the book says it breeds throughout its range.",
+   "on": [
+    "range"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It lives in the eastern United States, north to Massachusetts, southern Minnesota and southern Ontario.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "It breeds throughout its range. In winter it is found through eastern Mexico to Central America.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "Its nest is in the fork of a bush near the ground.",
+     "on": [
+      "nest"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv4",
+     "say": "The book’s Long-tailed Chat lives in the Middle and Western Provinces of the United States.",
+     "on": [
+      "frange",
+      "H:f"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "Its first name, Icteria, is from the Greek ikteros, the jaundice: hence yellowness, from the bird’s golden breast.",
+     "on": [
+      "H:g"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "nam2",
+     "say": "Its second name, virens, is Latin for “being green”.",
+     "on": [
+      "H:s"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its English names in the book",
+  "list": [
+   {
+    "year_of": "coues1903",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "Yellow-breasted Chat.",
+      "to": "Yellow-breasted Chat."
+     },
+     {
+      "id": "name2",
+      "word": "H:s",
+      "from": "Polyglot.",
+      "to": "Polyglot."
+     },
+     {
+      "id": "name3",
+      "word": "H:s",
+      "from": "Clown.",
+      "to": "Clown."
+     },
+     {
+      "id": "name4",
+      "word": "H:s",
+      "from": "Charlatan.",
+      "to": "Charlatan."
+     },
+     {
+      "id": "name5",
+      "word": "H:s",
+      "from": "Mountebank.",
+      "to": "Mountebank."
+     },
+     {
+      "id": "name6",
+      "word": "H:f",
+      "from": "Long-tailed Chat.",
+      "to": "Long-tailed Chat.",
+      "whose": true
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "“Eastern U. S.” fills the United States (main part) whole, the western half too (decision 3). The colour is “Breeds”, because the book says “breeds throughout its range”; the line under the map says both.",
+  "The range of the book’s Long-tailed Chat (“Middle and Western Provinces of the U. S.”) is listed and not drawn: the United States is filled already, as “Breeds”, from the words on the eastern bird, and the book does not say that the western form breeds throughout. So one colour covers both forms. (Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.) In the list of names, “Long-tailed Chat” has a small line under it that says of which form the book gives the name.",
+  "“Winters through E. Mexico” fills Mexico whole. “To Central America” is a limit and is not drawn, so Central America is not coloured although the book lets the winter range reach it. “N. to Massachusetts, S. Minnesota, and S. Ontario” is not drawn either; Ontario is not filled. (Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.)",
+  "No food is on the page: the two pages of the book (the genus, this bird, its long-tailed form) name none. No second book was looked for; the bird is on the list for the second book.",
+  "No weight is on the page. Wikidata’s item has one mass, 3.25 gram, marked as a weight at birth: not taken.",
+  "“Extravagant flights” stands for the book’s “extravagant aërial evolutions”; the book’s own words are shown right under the sentence. A first wording, “showy flights”, was doubted by the second reader and changed.",
+  "That the chats are “the largest of their family, the American Warblers” joins two places of the book: “Of largest size for this family” (of the genus) and the heading of the family. Both are behind the ⓘ.",
+  "The drawing of the head (fig. 196) bears only the initials “E. C.” in its caption (“Ad. nat. del. E. C.”). The page says that the letters match the initials of the book’s writer and that the caption gives no name, as the mock-up of the Acorn Woodpecker does. The ground for using it does not need the name: the book was published in 1903.",
+  "“About 19.1 cm” and “about 25.4 cm”: the book’s own figures carry the word “about”, and the page keeps it, small, before the large figure.",
+  "“Polyglot”, “Clown”, “Charlatan” and “Mountebank” are names the book gives the bird; the page does not explain them."
+ ]
+}

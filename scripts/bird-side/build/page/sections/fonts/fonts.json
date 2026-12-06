@@ -1,0 +1,87 @@
+{
+ "about": "every font file a page in sections may carry (page/fonts/, the first layout’s, and page/sections/fonts/): its SHA-256, the names and the version it carries, and the characters its own character map holds (written by tools/sections_fonts.py)",
+ "files": {
+  "fonts/CardenioModern-Bold.otf": {
+   "sha256": "8ae40976480c375b21db0451919523a83af55e15699bbcc763f7b77e554c57fb",
+   "bytes": 37256,
+   "family": "Cardenio Modern",
+   "name": "Cardenio Modern Bold",
+   "version": "Version 2.000;hotconv 1.0.109;makeotfexe 2.5.65596",
+   "holds": "U+0020-007E, U+00A0-0107, U+010A-0113, U+0116-011B, U+011E-0123, U+0126-0127, U+012A-012B, U+012E-0133, U+0136-0137, U+0139-013E, U+0141-0148, U+014A-014D, U+0150-015B, U+015E-0167, U+016A-016B, U+016E-017E, U+0218-021B, U+02C6-02C7, U+02C9, U+02D8-02DD, U+0300-0304, U+0306-0308, U+030A-030C, U+0326-0328, U+0335-0338, U+037E, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+2044, U+207F, U+20AC, U+2116, U+2122, U+2190-2199, U+2202, U+2205, U+220F, U+2211-2212, U+2215, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA"
+  },
+  "fonts/Yellowtail-Regular.woff2": {
+   "sha256": "fb80739a7152e20200f0e752d81abcb96bfebbaa265033d7ab53284fe7657959",
+   "bytes": 21648,
+   "family": "Yellowtail",
+   "name": "Yellowtail Regular",
+   "version": "Version 001.002 ",
+   "holds": "U+0020-007E, U+00A0-017E, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+2044, U+20AC, U+2122, U+2212"
+  },
+  "fonts/bird-side-signs-a.otf": {
+   "sha256": "0800a4b3a601a848f42b3d866cde07a962f9ff218cb37ddcb94a1c9e267d9489",
+   "bytes": 3772,
+   "family": "Bird Side Signs A",
+   "name": "Bird Side Signs A",
+   "version": "Version 2.030;PS 1.0;hotconv 16.6.51;makeotf.lib2.5.65220",
+   "holds": "U+2192, U+25A0, U+2640, U+2642"
+  },
+  "fonts/bird-side-signs-b.otf": {
+   "sha256": "2abd7845b033fd6c3e727831ac22bc969e9ef53396a27c9368c8b2f78f710da2",
+   "bytes": 2512,
+   "family": "Bird Side Signs B",
+   "name": "Bird Side Signs B",
+   "version": "Version 0.301",
+   "holds": "U+2153"
+  },
+  "fonts/bird-side-signs-c.otf": {
+   "sha256": "c2980178e20bb9d388993ca24d843e9c1a2ad7f2b215120eae5829c5b0d61845",
+   "bytes": 2872,
+   "family": "Bird Side Signs C",
+   "name": "Bird Side Signs C",
+   "version": "Version 0.301",
+   "holds": "U+1F15, U+1F34, U+1F44"
+  },
+  "fonts/jost-latin-wght-italic.woff2": {
+   "sha256": "0cadc07f42c10553256ae8fd50fe5eb8b09afe79443f68f50a977fdfc8d25ea8",
+   "bytes": 30700,
+   "family": "Jost",
+   "name": "Jost Italic",
+   "version": "Version 3.710",
+   "holds": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+0300-0301, U+0303-0304, U+0308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215"
+  },
+  "fonts/jost-latin-wght-normal.woff2": {
+   "sha256": "7726a5cd6f3c0e876c028ea2a643d45f7aad4b0f164b70966c669f4a4668f4b9",
+   "bytes": 26576,
+   "family": "Jost",
+   "name": "Jost Regular",
+   "version": "Version 3.710",
+   "holds": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+0300-0301, U+0303-0304, U+0308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215"
+  },
+  "fonts/open-sans-greek-wdth75-400-normal.woff2": {
+   "sha256": "99ef7fe3332137245b4f7c8db68ae529d27fb2ee2b910a434ef314af53b024c3",
+   "bytes": 9268,
+   "family": "Open Sans Condensed",
+   "name": "Open Sans Condensed",
+   "version": "Version 3.003",
+   "holds": "U+0020, U+00A0, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03CE, U+03D1-03D2, U+03D6"
+  },
+  "sections/fonts/jost-latin-ext-wght-italic.woff2": {
+   "sha256": "11391200629cbca418e8725426a9b8b3487de41079ad0425597b7ef6a34e3d27",
+   "bytes": 19436,
+   "family": "Jost",
+   "name": "Jost Italic",
+   "version": "Version 3.710",
+   "holds": "U+0020, U+0041, U+00A0, U+0100-0130, U+0132-0151, U+0154-017E, U+0192, U+0212-0213, U+0218-021B, U+0237, U+02C7, U+02DD, U+0300-0301, U+0303-0304, U+0308, U+1E80-1E89, U+1E9E, U+1EF2-1EF3, U+2020, U+20BD",
+   "from": "the same folder, unchanged. Licence: SIL Open Font License 1.1 (tools/fonts/Jost-OFL.txt)."
+  },
+  "sections/fonts/jost-latin-ext-wght-normal.woff2": {
+   "sha256": "312ef2b80cefd8d6fd0e8553536862e7103f80be117a5aeba333dac68e4c0a6a",
+   "bytes": 17104,
+   "family": "Jost",
+   "name": "Jost Regular",
+   "version": "Version 3.710",
+   "holds": "U+0020, U+0041, U+00A0, U+0100-0130, U+0132-0151, U+0154-017E, U+0192, U+0212-0213, U+0218-021B, U+0237, U+02C7, U+02DD, U+0300-0301, U+0303-0304, U+0308, U+1E80-1E89, U+1E9E, U+1EF2-1EF3, U+2020, U+20BD",
+   "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/fonts/, unchanged; that folder’s README names the package (@fontsource-variable/jost 5.3.0) and this SHA-256. Licence: SIL Open Font License 1.1 (tools/fonts/Jost-OFL.txt)."
+  }
+ }
+}

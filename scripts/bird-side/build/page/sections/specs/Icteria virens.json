@@ -1,0 +1,809 @@
+{
+ "bird": "Icteria virens",
+ "slug": "yellow-breasted-chat",
+ "name": "Yellow-breasted Chat",
+ "sources": {
+  "wikipedia": "Yellow-breasted_chat",
+  "wikidata": "Q787047"
+ },
+ "why": [
+  "The lead is the voice: both the 1903 book and Wikipedia know this bird first as one that is heard and not seen, with a song of many odd sounds, and that shows itself only when it sings in the breeding season.",
+  "Wikipedia gives five measures in centimetres, so the body stands on one ruler with its wings, its tail and its bill. The thin article allows 49 of its own words: they are spent on those figures and on the three of the nest."
+ ],
+ "hero": {
+  "figure": "coues-fig195",
+  "alt": "An old black-and-white picture from the book: a bird with a dark back and a pale breast on a thin twig among large leaves, its bill open.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap195"
+  },
+  "credit": "From Coues, 1903, p. 339. The picture is signed L. A. Fuertes."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Heard more often than seen",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "Its song is a strange, changeable mix of whistles, hoots, clucks and cackles.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "shy1",
+      "say": "It is a shy bird that keeps out of sight: people often hear it without seeing it.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "show1",
+      "say": "In the breeding season it is easiest to notice. Then it usually sings from places in plain view, and even flies out in the open, gurgling its song.",
+      "on": [
+       "wp:Description/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "show1b",
+      "say": "A 1903 book says it is oftener heard than seen, except in the mating season, when it performs the extravagant flights it is noted for.",
+      "on": [
+       "open"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mimic1",
+      "say": "Unlike most warblers, it is known to imitate other birds’ calls.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "17–19.1",
+        "unit": "cm",
+        "as": "17 to 19.1 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "23–27",
+        "unit": "cm",
+        "as": "23 to 27 cm",
+        "on": [
+         "wp:Description/p2/s1"
+        ],
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "What it can weigh",
+       "stat": {
+        "id": "weight",
+        "fig": "20.2–33.8",
+        "unit": "g",
+        "as": "20.2 to 33.8 g",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "other": true
+       },
+       {
+        "label": "Its tail",
+        "stat": {
+         "id": "tail",
+         "fig": "6.9–8.6",
+         "unit": "cm",
+         "as": "6.9 to 8.6 cm",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Its bill",
+        "stat": {
+         "id": "bill",
+         "fig": "1.3–1.6",
+         "unit": "cm",
+         "as": "1.3 to 1.6 cm",
+         "on": [
+          "wp:Description/p2/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above it is olive; its belly is white, its throat and breast bright yellow. Big white rings round the eyes and blackish legs also mark it out.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "big1",
+      "say": "Counted among the New World warblers, it was the largest of them. Its weight can often be more than double that of the others.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is found where dense shrubs are common.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Today that is often farmland people have given up, and other country places where plants have grown wild.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book calls it an exclusive inhabitant of low tangled undergrowth.",
+      "on": [
+       "open"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/berries-bowl",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a heaped bowl for “berries”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects and berries make up most of its food; blackberries and wild grapes are among them.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "The insects it typically takes are of up to middling size: ants, bees, wasps, beetles, weevils, moths and grasshoppers among them.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Now and then it also eats spiders and other animals without a backbone.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "three to five creamy-white eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "eggs 3–5",
+         "to": "eggs 3–5"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "11–12",
+        "unit": "days",
+        "as": "11 to 12 days",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "8–11",
+        "unit": "days",
+        "as": "8 to 11 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a cup, and a bulky one, of leaves, grasses, bark strips and weed stems, with a lining of finer stuff.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It sits in thick shrub, often only some 2.5 m up; a 1903 book says in the crotch of a bush near the ground.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are creamy white, blotched or speckled with reddish brown. The female sits on them.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book finds them very variable in size and markings.",
+      "on": [
+       "eggs"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Both parents look after the young.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its calls are a harsh “chak”.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is less strictly true to one mate than other warblers are.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Of 29 nestlings tested by their DNA in a central Kentucky study, 17% had a father other than the male of their pair.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "Eastern U. S.",
+       "to": "Eastern U. S."
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range",
+       "from": "breeds throughout its range",
+       "to": "breeds throughout its range"
+      }
+     },
+     {
+      "area": "MEX",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "range",
+       "from": "winters through E. Mexico",
+       "to": "winters through E. Mexico"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "N. to Massachusetts, S. Minnesota, and S. Ontario",
+       "to": "N. to Massachusetts, S. Minnesota, and S. Ontario"
+      },
+      "why": "limits (“N. to”): the book says how far north it goes, not that it fills those lands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "to Central America",
+       "to": "to Central America"
+      },
+      "why": "a limit (“to”): the book says how far the winter range reaches, not that it fills that land"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "frange",
+       "from": "Middle and Western Provinces of the U. S.",
+       "to": "Middle and Western Provinces of the U. S."
+      },
+      "why": "said of the Long-tailed Chat, a form of this bird; the United States is already filled, as “Breeds”, from the words on the eastern bird"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book says “Eastern U. S.”; the map fills the United States whole, without Alaska and Hawaii. “Breeds” is drawn because the book says it breeds throughout its range.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "winters",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Central America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States and Mexico are filled from a 1903 book; Central America is filled as a winter land for a sentence of Wikipedia’s. Each land is filled whole. Canada’s southern plains, where the first line below says it breeds too, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found all over North America. Its breeding range runs from Canada’s southern plains to the middle of Mexico.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It mainly spends the winter in Central America and Mexico; some may stay on coasts farther north.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book has it winter through eastern Mexico to Central America.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book gives its range as the eastern United States, north to Massachusetts, southern Minnesota and southern Ontario.",
+      "on": [
+       "range"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the east of North America its numbers are going down. Its habitat is lost or spoilt, as forests are cleared and towns grow.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is still sometimes a victim of brown-headed cowbirds, which are brood parasites, though it is less at risk than other cup nesters.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Its range is still wide.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Before it eats, it now and then holds its food in its feet. That is unique among passerines as big as it is.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A 1903 book lists four more names for it: Polyglot, Clown, Charlatan and Mountebank.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 2017, after studies of how birds are related, it was moved out of the New World warblers into a family all its own.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "The other placing is among the New World blackbirds, in a subfamily of its own.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, the Swedish naturalist, described it in 1758. He put it with the thrushes and named it Turdus virens.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book explains its names: Icteria from the Greek ikteros, the jaundice, hence yellowness, from the bird’s golden breast; virens, Latin for being green.",
+      "on": [
+       "H:g",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus, Icteria, now holds this one species and no other.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Birdwatchers with less practice sometimes miss it: they take its song for that of another bird, such as a gray catbird or a brown thrasher.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "true to the article and telling, but the lead already has four tiles of text; the mimicry stands"
+  },
+  {
+   "say": "A 1903 book finds little difference in its feathers with age, sex or season.",
+   "on": [
+    "same"
+   ],
+   "why": "the page was over its length; the colours are told once"
+  },
+  {
+   "say": "A 1903 book says the chats are of the largest size for their family, the American Warblers.",
+   "on": [
+    "genus",
+    "H:rh"
+   ],
+   "why": "the same fact as Wikipedia’s line on the largest warbler"
+  },
+  {
+   "say": "For breeding, its home is dense brushy growth or hedgerows.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "says once more what the habitat’s first line says"
+  },
+  {
+   "say": "It eats animals and plants alike, and looks for its food among thick plants.",
+   "on": [
+    "wp:Food_and_feeding/p1/s1"
+   ],
+   "why": "the pictures and the line on insects and berries say it"
+  },
+  {
+   "say": "The lining of the nest is of finer grasses, pine needles and wiry plant stems, sometimes with hair and roots.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "a list for a nest-builder; the page was over its length"
+  },
+  {
+   "say": "It seems to guard its nest watchfully: brown-headed cowbirds are parasites of its nest less often than of the nests of other birds that build cups.",
+   "on": [
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "the cowbirds stand once, under conservation"
+  },
+  {
+   "say": "In the last century the cowbirds widened their range, helped by the breaking up of the eastern forests.",
+   "on": [
+    "wp:Status/p1/s2"
+   ],
+   "why": "about the cowbird more than about the chat"
+  },
+  {
+   "say": "In the same study, three broods of nine held at least one chick of another father.",
+   "on": [
+    "wp:Breeding/p1/s9"
+   ],
+   "why": "a second figure of one study; the first tells it"
+  },
+  {
+   "say": "The book’s Long-tailed Chat lives in the Middle and Western Provinces of the United States.",
+   "on": [
+    "frange",
+    "H:f"
+   ],
+   "why": "a form the book keeps apart; the map’s line under the legend says the United States are filled whole"
+  },
+  {
+   "say": "Linnaeus worked from Mark Catesby’s “yellow brested chat”: that English naturalist had described the bird and drawn it.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a good detail of naming, but the names have three lines"
+  },
+  {
+   "say": "Louis Pierre Vieillot, a French ornithologist, set up the genus Icteria in 1808.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "a date of naming for a specialist"
+  },
+  {
+   "say": "By sight, nobody is likely to mix it up with another kind of bird.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "true to the article, but the part Size and look has four tiles; the colours say it"
+  },
+  {
+   "say": "A 1903 book gives its bill as blue-black and its feet as lead-coloured.",
+   "on": [
+    "bill"
+   ],
+   "why": "Wikipedia’s “blackish legs” stands on the face; a second line on the legs would only set two words for one colour side by side"
+  },
+  {
+   "say": "A 1903 book calls the chats stout, and simply coloured: mostly olive, yellow and white.",
+   "on": [
+    "genus",
+    "H:g"
+   ],
+   "why": "said of the genus; the colours of the bird itself are on the page"
+  },
+  {
+   "say": "Wikidata gives a clutch of 3.9, from a study of clutch sizes.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "an average inside the three to five that Wikipedia and the book give; a third figure under the clutch would add nothing"
+  },
+  {
+   "say": "In 2025 one list of the world’s birds placed it among the New World blackbirds; an American society of ornithologists turned the same move down that year.",
+   "on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "the dispute is told in one small line under a fun fact; its turns are not for a child’s page"
+  },
+  {
+   "say": "Its wing, folded, is 7.1 to […], and its tarsus 2.5 to 3.1 cm.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "measures for the hand; the ruler has four rows already, and the article’s words are few"
+  },
+  {
+   "say": "Linnaeus gave “America” as the place it came from; it has since been narrowed to South Carolina.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a fact of naming for a specialist"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The 1903 book’s length (about 19.1 cm) and wings spread (about 25.4 cm) lie inside Wikipedia’s spans (17 to 19.1 cm; 23 to 27 cm). Wikipedia’s stand on the face, the book’s in the boxes.",
+  "The legs: Wikipedia says “blackish”, the 1903 book calls the feet lead-coloured (“plumbeous”). The page shows Wikipedia’s; the book’s words are among the candidates.",
+  "The weight “can range from […]”: the name over the figure keeps the “can” (“What it can weigh”). Wikidata’s only mass (3.25 gram) is marked as a weight at birth and is not shown.",
+  "The clutch: Wikipedia three to five, the book “eggs 3–5”, Wikidata 3.9 (an average). The first stands on the face, the book’s words under it; Wikidata’s is not shown.",
+  "S1: the book’s map fills the United States (main part) as “Breeds” and Mexico as “Winters”; its “to Central America” was not drawn in the first layout (a limit). Wikipedia’s sentence wp:Distribution_and_habitat/p1/s2 names Central America outright as a land it mainly migrates to for the winter, so Central America is added as “Winters”: its seven countries south of Mexico, one by one, since the map’s own area “Central America” holds Mexico too and the sentence names Mexico beside it (and the book’s fill of Mexico stands). Canada is not added: the sentence names only its southern plains. Mexico stays “Winters” as the book has it, though the sentence has the bird breed as far as central Mexico; the line under the map and the first line of the range say where it breeds.",
+  "The family: Wikipedia’s opening places it “either” in a subfamily of its own among the New World blackbirds “or” in a family of its own; the section on taxonomy dates the family of its own to 2017. The fun fact tells the move of 2017 and the small line under it says that not all follow.",
+  "The status: Wikidata’s least concern (Red List 2021.3). The article’s one sentence on it says “of least concern globally” and names no year; nothing is added to the status tile.",
+  "“Passerines” is kept as the article’s word in the fun fact on the feet; the page does not explain it."
+ ]
+}

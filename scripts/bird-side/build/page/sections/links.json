@@ -1,0 +1,25 @@
+{
+ "about": "The links out of a bird's page, as the live site has them today: the species codes of its own file src/assets/data/species/en.json (github.com/navarog/wingsearch, master at commit e4801360; SHA-256 of the file be1cba9bfeef59b5cf93bc608c377860b29ba2e29b52927f5c66762d7c0340e6, the same bytes as at commit 40e47ec3). Links only: nothing of the sites they lead to was read. e: eBird species code; a: All About Birds guide page; w: English Wikipedia title.",
+ "birds": {
+  "Falco peregrinus": {"e": "perfal", "a": "Peregrine_Falcon", "w": "Peregrine falcon"},
+  "Anarhynchus frontalis": {"e": "wrybil1", "w": "Wrybill"},
+  "Batrachostomus moniliger": {"e": "ceyfro1", "w": "Sri Lanka frogmouth"},
+  "Agelaius phoeniceus": {"e": "rewbla", "a": "Red-winged_Blackbird", "w": "Red-winged blackbird"},
+  "Anthus spragueii": {"e": "sprpip", "a": "Spragues_Pipit", "w": "Sprague's pipit"},
+  "Buteo lineatus": {"e": "reshaw", "a": "Red-shouldered_Hawk", "w": "Red-shouldered hawk"},
+  "Buteo swainsoni": {"e": "swahaw", "a": "Swainsons_Hawk", "w": "Swainson's hawk"},
+  "Calcarius ornatus": {"e": "chclon", "a": "Chestnut-collared_Longspur", "w": "Chestnut-collared longspur"},
+  "Cygnus buccinator": {"e": "truswa", "a": "Trumpeter_Swan", "w": "Trumpeter swan"},
+  "Dolichonyx oryzivorus": {"e": "boboli", "a": "Bobolink", "w": "Bobolink"},
+  "Gallus gallus": {"e": "redjun", "a": "Red_Junglefowl", "w": "Red junglefowl"},
+  "Icteria virens": {"e": "yebcha", "a": "Yellow-breasted_Chat", "w": "Yellow-breasted chat"},
+  "Loxia curvirostra": {"e": "redcro", "a": "Red_Crossbill", "w": "Red crossbill"},
+  "Melanerpes formicivorus": {"e": "acowoo", "a": "Acorn_Woodpecker", "w": "Acorn woodpecker"},
+  "Meliphaga lewinii": {"e": "lewhon1", "w": "Lewin's honeyeater"},
+  "Passer montanus": {"e": "eutspa", "a": "Eurasian_Tree_Sparrow", "w": "Eurasian tree sparrow"},
+  "Plectrophenax nivalis": {"e": "snobun", "a": "Snow_Bunting", "w": "Snow bunting"},
+  "Poecile gambeli": {"e": "mouchi", "a": "Mountain_Chickadee", "w": "Mountain chickadee"},
+  "Sialia sialis": {"e": "easblu", "a": "Eastern_Bluebird", "w": "Eastern bluebird"},
+  "Tachycineta thalassina": {"e": "vigswa", "a": "Violet-green_Swallow", "w": "Violet-green swallow"}
+ }
+}

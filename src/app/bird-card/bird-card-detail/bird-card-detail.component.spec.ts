@@ -13,6 +13,7 @@ import { RulingSourcePipe } from '../../ruling-source.pipe'
 import { SafePipe } from '../../safe.pipe'
 import { TranslatePipe } from '../../translate.pipe'
 import { PLATE_PACK, PlatePack } from '../../plates/plates.service'
+import { PART_SHEET_LOADER } from '../../bird-side/bird-side.service'
 import { fakeCommunityArt } from '../../fan-art/community-art.fake'
 import { ANSWER_WITHIN, CommunityArtService } from '../../fan-art/community-art.service'
 import { COMMUNITY_ART, CommunityArt } from '../../fan-art/fan-art'
@@ -51,6 +52,8 @@ describe('BirdCardDetailComponent', () => {
     return fixture.nativeElement
   }
 
+  // Whether the style sheet of the part about the bird can be had.
+  let sheetArrives = true
   // The file of the players' pictures has answered, and holds none, unless a spec says otherwise.
   const NO_PICTURES: CommunityArt = { pictures: {} }
 
@@ -75,6 +78,8 @@ describe('BirdCardDetailComponent', () => {
         TranslatePipe,
         ...(players ? [{ provide: CommunityArtService, useValue: fakeCommunityArt(players) }] : []),
         ...(pack ? [{ provide: PLATE_PACK, useValue: pack }] : []),
+        // The style sheet of the part about the bird is a file of the site, which the spec's page does not have.
+        { provide: PART_SHEET_LOADER, useValue: () => of(sheetArrives) },
       ],
       schemas: [NO_ERRORS_SCHEMA],
     })
@@ -82,7 +87,10 @@ describe('BirdCardDetailComponent', () => {
     http = TestBed.inject(HttpTestingController)
   }
 
-  beforeEach(() => configure())
+  beforeEach(() => {
+    sheetArrives = true
+    configure()
+  })
 
   it('shows the Fan Art card\'s flavour text for a bird that has one', () => {
     const booby = byName('Abbott\'s Booby')
@@ -927,6 +935,25 @@ describe('BirdCardDetailComponent', () => {
       click(el.querySelector('.card-page'))
       expect(closed).toHaveBeenCalledTimes(1)
     })
+
+    // A box behind a small "i" of the part about the bird lies over the page, and a press beside it
+    // closes it, which the browser sees to. Where the press lands beside the sheet it is not also a
+    // press that closes the page.
+    it('does nothing on a click beside the sheet that closes an open box of the part about the bird', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      const box = document.createElement('div')
+      box.setAttribute('popover', '')
+      el.querySelector('.sheet').appendChild(box)
+      if (typeof box.showPopover !== 'function')
+        return pending('this browser does not know such boxes')
+      box.showPopover()
+      click(el.querySelector('.card-page'))
+      expect(closed).not.toHaveBeenCalled()
+
+      box.hidePopover()
+      click(el.querySelector('.card-page'))
+      expect(closed).toHaveBeenCalledTimes(1)
+    })
   })
 
   describe('the plate', () => {
@@ -1014,9 +1041,11 @@ describe('BirdCardDetailComponent', () => {
   })
 
   describe('the bird side', () => {
-    // What old books say about the bird itself: a few birds have it, each in a file of its own.
-    const FILE = 'assets/data/bird-side/melanerpes-formicivorus.json'
-    const SIDE = { bird: 'Melanerpes formicivorus' }
+    // What is known of the bird itself: some birds have it, each in a file of its own.
+    const FILE = 'assets/data/bird-side/acorn-woodpecker.json'
+    const SIDE = {
+      bird: 'Melanerpes formicivorus', slug: 'acorn-woodpecker', sheets: [] as string[], labels: [] as string[], part: '', boxes: '',
+    }
     const parts = (el: HTMLElement) => Array.from(el.querySelector('.sheet').children)
       .map(part => part.tagName.startsWith('APP-') ? part.tagName.toLowerCase() : part.className.split(' ')[0])
 
@@ -1039,8 +1068,18 @@ describe('BirdCardDetailComponent', () => {
       expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-bird-side'])
       const side = fixture.debugElement.query(node => node.name === 'app-bird-side')
       expect(side.properties['side']).toEqual(SIDE)
-      // The bird's own bar on the ruler is named as the card names the bird.
-      expect(side.properties['name']).toBe('Acorn Woodpecker')
+    })
+
+    it('is left out when its style sheet cannot be had: a part is never drawn as bare text', () => {
+      TestBed.resetTestingModule()
+      sheetArrives = false
+      configure()
+      const el = open(byName('Acorn Woodpecker'))
+      http.expectOne(FILE).flush(SIDE)
+      fixture.detectChanges()
+
+      expect(el.querySelector('app-bird-side')).toBeNull()
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art'])
     })
 
     it('is left out when its file cannot be fetched, and the page stays the page of the card', () => {

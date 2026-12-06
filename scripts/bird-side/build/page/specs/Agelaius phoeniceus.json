@@ -1,0 +1,413 @@
+{
+ "bird": "Agelaius phoeniceus",
+ "slug": "red-winged-blackbird",
+ "name": "Red-winged Blackbird",
+ "works": [
+  "coues1903"
+ ],
+ "intro": {
+  "id": "form",
+  "say": "The book calls it the Red-winged Blackbird, the Marsh Blackbird, or simply the Blackbird. Some facts below it tells of all its Red-wings together; the small “i” beside each fact says which.",
+  "on": [
+   "H:s",
+   "H:g",
+   "g_male"
+  ]
+ },
+ "hero": {
+  "figure": "coues-fig316",
+  "alt": "An old black-and-white engraving: a dark bird with a pale patch at the shoulder of each wing, perched on a bent, jointed stalk among long leaves.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap316"
+  },
+  "credit": "From Coues, 1903, p. 469. The caption says “Sheppard del. Nichols sc.”: drawn by Sheppard, engraved by Nichols."
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "Its nest is lined with finer grasses, sometimes with hair, and now and then with snake skins.",
+    "on": [
+     "lining"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "In August and September it gathers in immense flocks.",
+    "on": [
+     "flocks"
+    ]
+   },
+   "more": {
+    "id": "ff2b",
+    "say": "They throng wide stretches of wild oats and other water plants, in marshes and along water courses.",
+    "on": [
+     "flocks"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "Every known trick fails to protect the crops from the “dusky hordes”, the book says.",
+    "on": [
+     "hordes"
+    ]
+   },
+   "more": {
+    "id": "ff3q",
+    "quote": "hordes",
+    "from": "Thousands are destroyed",
+    "to": "scarcely diminish"
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "One of its names in the book is “Maize-thief”.",
+    "on": [
+     "H:s"
+    ]
+   },
+   "more": {
+    "id": "ff4b",
+    "say": "At other seasons, the book says, the “maize-thief” is harmless, if not positively useful.",
+    "on": [
+     "food"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "In all three of the book’s Red-wing Marsh Blackbirds, the male is glossy black all over, with red at the bend of the wing.",
+    "on": [
+     "g_male",
+     "H:g"
+    ]
+   },
+   "more": {
+    "id": "ff5q",
+    "quote": "male",
+    "from": "Lesser wing-coverts scarlet",
+    "to": "like arterial blood"
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its eggs are pale bluish, bluish-green or smoky-grey, with dark dots, blotches, clouds and scrawls.",
+   "on": [
+    "eggmarks"
+   ],
+   "why": "kept in reserve"
+  },
+  {
+   "say": "In the breeding season its “creaking chorus” makes a medley that cannot be described.",
+   "on": [
+    "voice"
+   ],
+   "why": "kept in reserve"
+  },
+  {
+   "say": "Birds bred in the south are much smaller, and glossier too.",
+   "on": [
+    "southern"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "It lays 2–6 eggs, usually 3 or 4.",
+   "on": [
+    "eggs"
+   ],
+   "why": "kept in reserve"
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "delapouite/flying-beetle",
+    "word": {
+     "id": "eat1",
+     "word": "food",
+     "from": "injurious insects",
+     "to": "injurious insects"
+    }
+   },
+   {
+    "icon": "delapouite/plant-seed",
+    "word": {
+     "id": "eat2",
+     "word": "food",
+     "from": "seeds of troublesome weeds",
+     "to": "seeds of troublesome weeds"
+    }
+   }
+  ],
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "The immense flocks of August and September visit grain-fields and do much damage there.",
+     "on": [
+      "flocks"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb2",
+     "say": "At other seasons, the book says, it destroys its share of harmful insects and of the seeds of troublesome weeds.",
+     "on": [
+      "food"
+     ]
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "lenm"
+  },
+  "bars": [
+   {
+    "num": {
+     "id": "lenf",
+     "number": "lenf"
+    }
+   }
+  ],
+  "wingspan": {
+   "id": "span",
+   "number": "extm"
+  },
+  "spans": [
+   {
+    "num": {
+     "id": "spanf",
+     "number": "extf"
+    }
+   }
+  ],
+  "weight": {
+   "id": "weight",
+   "none": "The book we read for this bird gives no weight in its account of it.",
+   "looked": "Coues, 1903, vol. 1, pp. 468–469: none. Wikidata, item Q754043, the copy fetched on 4 December 2026 at 21:05 UTC: no mass."
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "In the book’s Red-wing Marsh Blackbirds the female is streaked all over: blackish-brown with pale streaks above, whitish with many sharp dusky streaks below.",
+     "on": [
+      "g_female",
+      "H:g"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "Birds bred in the south are much smaller, and glossier too.",
+     "on": [
+      "southern"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": [
+      "CAN",
+      "su-USB"
+     ],
+     "kind": "lives",
+     "word": {
+      "id": "map1",
+      "word": "range",
+      "from": "Temperate N. Am.",
+      "to": "Temperate N. Am."
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "range",
+      "from": "N. to lat. 62°",
+      "to": "N. to lat. 62°"
+     },
+     "why": "a limit told by a line of latitude; the map draws whole areas and no such line"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "range",
+      "from": "chiefly E. of the Rocky Mts.",
+      "to": "chiefly E. of the Rocky Mts."
+     },
+     "why": "a side of a mountain range, not an area of the map’s set"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "range",
+      "from": "wintering from about lat. 35° S. to Central America",
+      "to": "wintering from about lat. 35° S. to Central America"
+     },
+     "why": "limits (a line of latitude, and “to”): the book says between which limits it winters; the map draws whole areas and no line of latitude"
+    },
+    {
+     "word": {
+      "id": "nd4",
+      "word": "range",
+      "from": "accidental in Europe",
+      "to": "accidental in Europe"
+     },
+     "why": "the book says it came there by accident, not that it lives there"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "The book says “Temperate N. Am.”: the temperate part of North America. The map fills Canada and the main part of the United States, each whole, and no other land.",
+   "on": [
+    "range"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It lives in the temperate part of North America, north to latitude 62°, but chiefly east of the Rocky Mountains.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "It breeds anywhere in its range. It winters from about latitude 35° southward to Central America.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "Before it flocks, it is spread through low or wet thickets and fields, swamps and marshes.",
+     "on": [
+      "flocks"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv4",
+     "say": "Its nest is usually in reeds or bushes near the ground, in a tussock of grass, or on the ground.",
+     "on": [
+      "nest"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "Its second name comes from the Latin phœniceus, red: a colour that the Phœnicians brought into Greece.",
+     "on": [
+      "H:s"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "nam2",
+     "say": "The book explains the name of its genus with the word agelaios, “gregarious”: living in flocks.",
+     "on": [
+      "H:g"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its English names in the book",
+  "list": [
+   {
+    "year_of": "coues1903",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "Blackbird.",
+      "to": "Blackbird."
+     },
+     {
+      "id": "name2",
+      "word": "H:s",
+      "from": "Marsh Blackbird.",
+      "to": "Marsh Blackbird."
+     },
+     {
+      "id": "name3",
+      "word": "H:s",
+      "from": "Swamp Blackbird.",
+      "to": "Swamp Blackbird."
+     },
+     {
+      "id": "name4",
+      "word": "H:s",
+      "from": "Red-winged Blackbird.",
+      "to": "Red-winged Blackbird."
+     },
+     {
+      "id": "name5",
+      "word": "H:s",
+      "from": "Red-and-buff-shouldered Marsh Blackbird.",
+      "to": "Red-and-buff-shouldered Marsh Blackbird."
+     },
+     {
+      "id": "name6",
+      "word": "H:s",
+      "from": "Maize-thief.",
+      "to": "Maize-thief."
+     },
+     {
+      "id": "name7",
+      "word": "H:s",
+      "from": "Hussar.",
+      "to": "Hussar."
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "The map fills Canada and the main part of the United States, each whole, for the book’s “Temperate N. Am.”: lands by name, and coarse. A first map filled the whole of North America as the map’s set draws it (with Greenland, Central America and the West Indies), a second the set’s “Northern America” (with Greenland, Bermuda and Saint Pierre and Miquelon); a fresh reader found each false, for the lands the book’s words do not cover. Alaska is not filled, though part of it lies south of lat. 62°. The book gives only the region and its limits (“N. to lat. 62°”, “chiefly E. of the Rocky Mts.”); no second book was looked for. The bird is listed for the later work that reads a second book.",
+  "“N. Am.” is read as North America: the site’s own reading of the book’s short form.",
+  "The label is “Lives”, though the book says “breeding anywhere in its range”: a fill of two whole lands as “Breeds” would say more than a coarse “Lives”. The winter range (“from about lat. 35° S. to Central America”) is not drawn: the book gives it as limits, and the map draws whole areas and no line of latitude.",
+  "No tile for grain. The book says the flocks do “much damage to grain-fields” and calls the bird “Maize-thief”; it does not say in so many words that the bird eats the grain. A wheat icon (lorc/wheat) is on the record and not used.",
+  "“Destroys” (insects, seeds of weeds) is shown under “What it eats”: the site reads the book’s “destroys its share of” as eating.",
+  "The male’s black and red (fun fact 5) and the female’s streaks are from the book’s account of the genus (“Our three species are very closely related: …”), not from the bird’s own; each ⓘ says so, and the opening lines say that some facts are told of all the book’s Red-wings together.",
+  "The length and the wingspan are the book’s averages (“average: Length 9.00; extent 14.50” for the male, “Length 7.65; extent 12.35” for the female); the book also gives the extremes, which are not drawn.",
+  "“Artifice” is given as “trick”, “innocuous” as “harmless”, “injurious” as “harmful”, “lustrous” as “glossy”: the site’s own plain words for the book’s.",
+  "The book’s two forms (the Sonoran Red-wing, the Bahaman Red-wing) and their ranges are proved entries of the first twenty and are not on the page: when the page was written both ranges lay inside the continent then filled. Now that the map fills Canada and the main part of the United States only, what of the two ranges lies outside them is not coloured.",
+  "The engraving (fig. 316) has a small mark of two characters in its lower left corner, below the stalk. A second reader, shown the corner enlarged four times, read it as roughly “E. S.” (the S fairly sure, the first character E or F) and took it for the draughtsman’s initials; that fits the Sheppard of the caption, and the credit rests on the caption alone. The first description said “reed”; the reader could tell a jointed stalk and not the plant, so the description now says “stalk”.",
+  "Words the second readers marked as ones a child of ten may not know, kept because they are the book’s own words or the name of a thing: immense, throng, water courses, dusky, hordes, maize, positively, bred, temperate, continent, latitude, chiefly, breeds, range, thickets, marshes, reeds, tussock, Latin, Phœnicians, genus, gregarious, Marsh, glossy, bend of the wing, grain-fields, its share, troublesome.",
+  "“S. to” in the book’s “wintering from about lat. 35° S. to Central America” is a direction (the same line has “N. to lat. 62°”): from about latitude 35° southward. The page first said “latitude 35° south”, which today reads as a place in the southern half of the world; a second reader caught it, and the sentence now says “southward”. The book does not print “north” after 35°, and the page does not add it.",
+  "The seed picture under “seeds of troublesome weeds” is the least sure of the food pictures: a reader who saw it without its name called it a bean, and said it could also be a sprouting seed or a fruit on a stem; the reader who held it against the words called it fitting (a seed with a shoot and a leaf). The beetle under “injurious insects” shows an insect and cannot show “injurious”."
+ ]
+}

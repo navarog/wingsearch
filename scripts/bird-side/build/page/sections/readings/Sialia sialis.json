@@ -1,0 +1,913 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sialia sialis",
+   "fact": "blue1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male in breeding feathers is bright blue, and easy to watch on a wire or an open perch: a favourite of birdwatchers.",
+   "key_sha256": "d3c9d659988b2bf9b1990ba19fbedefecd079ac33543b73f4bb4209755427a99",
+   "note": "The line follows \"bright-blue breeding […]\" closely.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "spring1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it come as one of the early signs of spring, “bringing its bit of blue sky with cheery, voluble song”.",
+   "key_sha256": "de8ff9f610f6ba933ed1dca332f67b579b807b2de03697b7773a28ab473bf9d4",
+   "note": "Coues, Key to North American Birds, 1903: \"comes as one of the early harbingers of spring ... bringing its bit of blue sky with cheery, voluble song.\" Leaving out \"or during mild winter weather\" is an omission, not an added claim, and the quote is exact.",
+   "rests_on": [
+    "spring"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "state1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Missouri and New York each have it as their state bird.",
+   "key_sha256": "c58f4b874b4c8fdc54d63004940fa3517b582a2a00ef2df1216567f96bc67934",
+   "note": "The grounds say \"It is the […].\"",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 16–21 cm",
+   "key_sha256": "e7a2dcd229ae628d460ca4c19dd379899a9719a46e9161c17d361226a2482ffd",
+   "note": "\"measure 16–21 cm ... long\" gives the same number, unit and span for length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 25–32 cm",
+   "key_sha256": "2c24fd05f139bde8b3c46a0967ef11acfa46f5bf61dee8c54fa1ca9c40b344e7",
+   "note": "\"span 25–32 cm ... across the wings\" is the wingspan, as named.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight: 27–34 g",
+   "key_sha256": "f3ad23c0ee2a484ca2bcafd27b63f382472b5d8639517ebf98a712596e1fa364",
+   "note": "\"weigh 27–34 g\" matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is bright on his head, back and wings; brownish red is the colour of his breast.",
+   "key_sha256": "89ff1ca75723b0fcb6182b81cbc97613d8dc34f7750f56c5f83d406f4ec87826",
+   "note": "\"Male bluebirds have […]\" and \"Their breast is […]\" are said of the male, and the line keeps them so.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is lighter: gray on her back and head, some blue on her tail and wings.",
+   "key_sha256": "bd319a1f37eb4aa761e077edefa0b956b419d84e7a9d798d69732c2bf129e941",
+   "note": "The line matches \"Females are lighter […]\"; the hedge \"some\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home tends to be open country with trees about, little undergrowth and thin cover on the ground.",
+   "key_sha256": "68497d11a23b133fcec70359b3bf40c6f7f212fe97c43a8787da2ecc1471b553",
+   "note": "\"tend to live […]\" is matched, and the hedge \"tend\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is most common along pastures and farm fields, in backyards and suburban parks, even on golf courses.",
+   "key_sha256": "9a4fc8f6f63b69ae011a6493a0aedf5d461df1a0d72d2924ab2f31b9d7f6ed92",
+   "note": "\"Today, they are […]\" is matched.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About two thirds of what a grown bluebird eats is insects and other animals without a backbone; the rest is wild fruits or berries.",
+   "key_sha256": "8ff21088d72816056cef26aa984f3827166ec146b6a34a91afd86129956d477a",
+   "note": "The grounds say \"About two thirds […]\" and \"The remainder is […].\" The line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes beetles, katydids, crickets and grasshoppers best.",
+   "key_sha256": "4f52d27d8ca705032151e5c23bdd01c47748f3ef19ee738dd33384a45b9533dd",
+   "note": "The grounds say \"has a preference […]\". \"Likes best\" is a plain rewording, and the line names the same four with nothing added.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "hunt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts from a high perch, like a fence post or a branch, and swoops down on insects at or close to the ground.",
+   "key_sha256": "6988e02f0ac8fcae5c54b81b029b3a891cacdf4eb9e3232adcfca3995c5642ca",
+   "note": "The grounds say \"perching on a […]\". The line matches them.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 13–16 days",
+   "key_sha256": "ebb5c0c55ed9c2c13f7747105ab7913b6cc2c1fa6d37057050948762df13330e",
+   "note": "The grounds say \"The female incubates […]\". The span and unit match, and the name of the figure fits incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days in the nest after hatching: 15–20 days",
+   "key_sha256": "dc75c8786de4c2e4655b0d1bdd34c836546371995c78178e425c22eb47312e0c",
+   "note": "The grounds say \"leave the nest […]\". The span and unit match, and \"days in the nest after hatching\" names the same figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in trees, in holes that woodpeckers have left or in other hollows that shelter it well enough.",
+   "key_sha256": "699d2ec8775cc8fd2d9681bb24765ce2eee2fb9a12c69045b85d806fd61ded37",
+   "note": "The grounds say \"in trees within […]\". The line leaves out the hedged height, which is allowed, and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book names natural or artificial hollows of trees, posts or bird-boxes.",
+   "key_sha256": "9545a69355edfb20ee4e7b70d76fe3c2c01a8c1f76681b1407930dc8f78f94ae",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which says \"natural or artificial hollows of trees, posts, or bird-boxes\". The kind of source, the year and the wording all match.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are light blue, rarely white. The female sits on them.",
+   "key_sha256": "d85041ff32d29f6ff9d38ce72fc0920005bbd7ba39ca780aef1a8c373dd65a8a",
+   "note": "The grounds say \"light-blue or […]\" and \"The female incubates […]\". The line keeps the hedge \"rarely\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents raise the young together, on food that is almost all insects.",
+   "key_sha256": "14e3c1b3fea4b8739a886493832044f6fb27629ec9e778ace246f863ad982f16",
+   "note": "The grounds say \"Both parents cooperate […]\". The line keeps the hedge \"almost\".",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "flock1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a social bird: sometimes more than a hundred flock together.",
+   "key_sha256": "d42cbaf8bcabea760a39169abe3bede4e2bca7d44d3e4a4d8a40d18b7d5e5a1b",
+   "note": "The grounds say \"are social, and […]\". The line keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "alarm1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a predator comes near, the male gives a warning cry like a song. If no male is about, a threatened female starts to sing, hoping to bring one back.",
+   "key_sha256": "2f4d737659a6b70c59bb57f94a090f1fab2656192be8451f6da73e03ec432bdf",
+   "note": "Grounds: 'the male makes […]' and 'If no male […].' The line keeps both.",
+   "rests_on": [
+    "wp:Breeding/p3/s9",
+    "wp:Breeding/p3/s10"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it can live: 6–10 years",
+   "key_sha256": "3ba7fe33355ada068e26a9d49cb7664bbe9e369c8b94637362fc0d09627c780f",
+   "note": "Grounds: 'can live for […].' The span, unit and hedge 'can' match.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most bluebirds, though, die before their first year is over.",
+   "key_sha256": "b5d2157b1d4b53a23d3c64eb336a0c4c1500dbae2c6c5f80436a02ff36817d9f",
+   "note": "Grounds: 'most bluebirds die […].' The line keeps 'most'.",
+   "rests_on": [
+    "wp:Breeding/p3/s3",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range lies east of the Rockies, from the Gulf states north to southern Canada, and from Nicaragua north to southeastern Arizona.",
+   "key_sha256": "f5d6fdc42f0ce75602afab8249c01e76fb0613bd647a91aa5ed9645d6ea55214",
+   "note": "Grounds: 'east of the […].' The line only reverses the order of each span.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whether a bird migrates often depends on whether there is food in winter.",
+   "key_sha256": "89bdbbe3b8131ac530b8aa1f2389581f5785fb7b8d0c6f34f56252a27364df75",
+   "note": "Grounds: 'The availability of […].' The line keeps 'often'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A subspecies lives cut off on the islands of Bermuda. Its blue is brighter than that of the mainland birds.",
+   "key_sha256": "cc2858e9d6f00a822af83b1b55ec9d1d70b0bc3e3a56a352236498691170a4d2",
+   "note": "Grounds: 'An isolated, insular subspecies ... is found on Bermuda ... brighter blue coloration […].' 'Islands of Bermuda' only restates 'insular' and 'Bermuda' and says nothing more about the bird.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Only 500 birds are thought to be left there, almost wholly dependent on nest boxes.",
+   "key_sha256": "31de62d0eda863d0992d5068a632d190109645a7bcedfb410a53032dce36e892",
+   "note": "Grounds: 'only 500 individuals […]' and 'almost completely dependent […].' The line drops 'for breeding', so it can be read as dependence in every respect.",
+   "rests_on": [
+    "wp:Conservation/p4/s2",
+    "wp:Conservation/p4/s3"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It did well through the 1700s and the 1800s. That is thought to be tied to settlers, whose cleared forests, apple orchards and rotting wooden fence posts gave it new habitat and places to nest.",
+   "key_sha256": "e0d42cf178c3d726fceda9805765e82e5b2921b95b46a00c2a9d2353a07b3896",
+   "note": "Grounds: 'thrived in the […]', and 'Clearing forests made […] ... apple orchards and ... wooden fence posts […].' The line matches all three.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In the early to middle 20th century its numbers fell badly. Among the main causes were changes in how land was used; logging and the clearing of dead trees upset its breeding.",
+   "key_sha256": "602a181585ccc5e979de4fea32bbb1013e0892b8fd1d1d894565e334f8a154b3",
+   "note": "Grounds: 'intensive logging and […].' The 'which' may refer only to clearing dead trees, but the line says logging also upset breeding.",
+   "rests_on": [
+    "wp:Conservation/p1/s5",
+    "wp:Conservation/p1/s6",
+    "wp:Conservation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "DDT added to the fall: through tainted insects that it ate, it came to lay eggs with weak shells that could break.",
+   "key_sha256": "72630517cb197312bf1e712bd7b860ec8046edd400206c92dc14e9fd60a9a807",
+   "note": "Grounds: 'DDT also contributed […].' The line drops 'during incubation', which is a fair omission.",
+   "rests_on": [
+    "wp:Conservation/p1/s8"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first bluebird trail was made in 1934 by Thomas Musselman: bluebird houses put up in rows along roads.",
+   "key_sha256": "d80d01e1aa8fa7a6fac177306bfde6b75f128753d5458234805b2b66cdaec0e8",
+   "note": "The grounds say that in 1934 \"Thomas Musselman created […]\". Dropping \"as early as\" does not change the claim.",
+   "rests_on": [
+    "wp:Conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 1966 to 2015 its numbers grew by more than 1.5% a year over most of its range.",
+   "key_sha256": "966b4bd04e12d4845b55d2a8d99d210eefe2b41a8c5ad59c8161608a8a42b0ae",
+   "note": "The grounds give \"From 1966–2015 … a greater than […]\". The line keeps \"most\" and leaves out the exceptions, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of the young stay close by the nest and help with the next brood.",
+   "key_sha256": "3138f77668ca5b5b7401d235a21502d4e3d5449d0ea711263e2423f58924603e",
+   "note": "The grounds say \"Some young stay […]\", and the line keeps \"Some\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The front of Bermuda’s current $2 note shows it prominently.",
+   "key_sha256": "9aaa3b6a8a48861fee959fb3ea724a3bbfa67c3ff6f6db538116b7f3ff97f5bd",
+   "note": "The grounds say it is \"featured prominently […]\". Obverse means front.",
+   "rests_on": [
+    "wp:In_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Haudenosaunee traditionally believe that a bluebird’s call wards off the icy power that the spirit of winter has: Sawiskera, also named Flint.",
+   "key_sha256": "2b2830b81e4c65e64ef416972a79954bdee717712a5ca57c7e1ed9453d19c87b",
+   "note": "The grounds say \"In traditional Haudenosaunee […]\". The line rewords this faithfully.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, the Swedish naturalist, described it in 1758 and named it Motacilla sialis.",
+   "key_sha256": "7637838b5d724064a8b72e08a145d2eada499f1f42530dd9e760fb0f6bc2d7f1",
+   "note": "The grounds say it was \"formally described […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains sialis as Greek for a kind of bird, and adds the names Wilson’s Bluebird and Blue Robin.",
+   "key_sha256": "8f56a81449daac641b209bf95fc761323e913c808adf96343be38cab68f464b8",
+   "note": "The 1903 Coues Key gives \"Gr. σιαλίς, sialis, a kind of bird\" and lists \"Wilson’s Bluebird. Blue Robin.\" The line names the right kind of source and year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its likeness to the European robin earned it the name “blue robin”.",
+   "key_sha256": "de36db371cc1d39d741e8bfbc73ea8c4dceeacb1a5c42a742418f032e1c1b403",
+   "note": "The grounds say \"referred to as […]\".",
+   "rests_on": [
+    "wp:In_culture/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The United States and Canada are filled from a 1903 book; Nicaragua and Bermuda for sentences of Wikipedia’s, each land whole. The lands between Arizona and Nicaragua are named in no sentence and stay unfilled, though the first line below runs the range through them.",
+   "key_sha256": "c4f88171130e3f3b032553b2b7c90417c08af6440fa2ef092e9a5aba912f2684",
+   "note": "The map lists \"Lives: Arizona\", filled from the book's \"S. Arizona and southward\", which is said \"of the form azurea\". The note does not name this fill or its source, yet its last clause implies Arizona is drawn. It also says Nicaragua is filled \"whole\" from \"as far as Nicaragua\", and the book's \"Eastern U. S. and Canada\" carries no \"Breeds\" kind.",
+   "rests_on": [
+    "range",
+    "frange",
+    "wp:Distribution_and_habitat/p2/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Nicaragua” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nicaragua”.",
+   "key_sha256": "f6f7b816277bec38d7f5d6348db638919c59e084d156688243328f8a55626abc",
+   "note": "\"Populations also occur … south as far […]\" says the range reaches Nicaragua. It is unclear whether that carries a fill of the whole land under \"Lives\" rather than only its edge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bermuda” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bermuda”.",
+   "key_sha256": "6f0abe89fa7f5ae800c0187f5a89d621516dd1f58878596dc6a624f81846e645",
+   "note": "The ground says \"An isolated, insular […]\". That carries filling Bermuda under \"Lives\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d161806d8f195d0c9eeb467f79103906d4177c4e9912d60f9ee146ca48671477",
+   "note": "\"Highly endangered\" is said only of \"the Bermuda population\", and only conditionally (\"If ... considered the product […] is not given as an IUCN Red List status of the species, and no newer year is stated.",
+   "rests_on": [
+    "wp:Conservation/p4/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s voice, in Wikipedia’s words",
+   "key_sha256": "7a23be03e4c13c9b3de73599dac5c53c89a4eceb7c425b1c29b9446b297b2d36",
+   "note": "The block under the label is \"The male's call includes ... or the melodious song ...\", so \"The male's voice\" matches it and claims no more.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bit of blue sky",
+   "key_sha256": "9236fa795ac01aec668a3aaf5922e9352b462fb210e329f788f6e1649b93f61e",
+   "note": "The title takes the 1903 book's words \"bringing its bit of blue sky with cheery, voluble song\", which are quoted under it. It claims no fact beyond the parts it stands over.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "spring",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "cap122"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "bf13191d26180586d0e61fa5e6c148028d758cb5825eaf26fb17c18bb095560e",
+   "note": "Under the title are length, wingspan and weight (\"16–21 cm\", \"25–32 cm\", \"27–34 g\") and the male's and female's colours. \"Size and look\" covers exactly these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch",
+   "key_sha256": "57b6a007d01eb334cd1f91237571ea389fbc1abaef0a5768b94015f77289c37b",
+   "note": "The ground says \"Each female lays […] ... eggs\" but never says this is per clutch. Calling the figure \"Eggs in a clutch\" may claim more than the sentence carries.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "be5ce6bd0979567a58418f7420ad422b19bcee54025baed2b523885428e61d58",
+   "note": "The quoted \"eggs 4–6\" comes from Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 257, so \"A 1903 book\" is the right kind of source and the right year.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which the label introduces correctly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The male is bright on head, back and wings, with a brownish-red breast.",
+   "key_sha256": "3dc382aaac92ce59accb5d2189b4dd2794ec71cff0af66fb9eaf0a0e7dcf5039",
+   "note": "The line restates \"Male bluebirds have […]\" and \"Their breast is […]\" and adds nothing.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each female’s three to seven eggs are light blue, rarely white. The female sits on them.",
+   "key_sha256": "537a7b3a4c1ccc62f82dc966558336ebf2ef44c5474bd583132ec60e65cc7a95",
+   "note": "The grounds carry each part: \"three to seven […]\" and \"The female incubates […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Only 500 birds are thought to be left there; for breeding they depend almost wholly on nest boxes.",
+   "key_sha256": "264dd6195686554c35feec4bb127da5237e7986bbe00a5600d8e0962974be6c3",
+   "note": "The grounds say \"only 500 individuals […]\" and \"almost completely dependent […]\". The hedge \"thought\" and the \"only\" are both the source's own.",
+   "rests_on": [
+    "wp:Conservation/p4/s2",
+    "wp:Conservation/p4/s3"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the early to middle 20th century its numbers fell badly. Changes in how land was used were among the main causes; dead trees were cleared away, which got in the way of its breeding.",
+   "key_sha256": "dbd4d9695f187e4a7e2d464d247c025f7e79a7420febdb3529d20075d07ecb97",
+   "note": "The grounds give \"major decline\" in the \"early to […]\" and name \"changes in land use\" among the main drivers. They also say \"clearing dead trees […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s5",
+    "wp:Conservation/p1/s6",
+    "wp:Conservation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "From a 1903 book: the United States and Canada, each filled whole, and Arizona for one form of the bird. Bermuda is filled for a sentence of Wikipedia’s. Nothing south of the United States is filled, though the first line below runs the range down to Nicaragua: its sentence names that land as an end, and no land between.",
+   "key_sha256": "5fcb5ab84f0af6c152b6d8a4f0dd2313c810a67d50ec74cca9ab343577dcbde7",
+   "note": "The book says \"Eastern U. S. and Canada\", yet the note says the United States and Canada are \"each filled whole\". That can be read as the book carrying the whole of both lands, which it does not. The Bermuda and Nicaragua parts agree with their sentences.",
+   "rests_on": [
+    "range",
+    "frange",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b9efbfe4487c2b0f858e016e4466b9cc2c927e95a7e2ab65d94cd2ff3fad4f79",
+   "note": "Everything under the title is length, wingspan, weight and plumage, from \"measure 16–21 cm … weigh 27–34 g\" and the colour sentences. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch",
+   "key_sha256": "247b6c7fc487c2036c6c360977be087c6d7e43d164499bfb30a1ccd195e955d1",
+   "note": "Wikidata gives \"litter size: 4.5\" from a study of clutch-size variation, so the figure is plainly an average. The label \"Eggs in a clutch\" does not say it is an average, and no clutch can hold 4.5 eggs.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "From a 1903 book: the United States and Canada, each filled whole though the book says “Eastern”, and Arizona for one form of the bird. Bermuda is filled for a sentence of Wikipedia’s. Nothing south of the United States is filled, though the first line below runs the range down to Nicaragua: its sentence names that land as an end, and no land between.",
+   "key_sha256": "16544d09e33facff46dfcacd4e20dfe2447dd5bbaf3d0cd237af071336199f5e",
+   "note": "The note matches its grounds. The book's 'Eastern U. S. and Canada' is filled whole, as the note admits, and 'S. Arizona and southward' is marked 'of the form azurea'. Bermuda rests on 'found on Bermuda', and the range sentence names Nicaragua only as the far end of 'southeastern Arizona to Nicaragua'.",
+   "rests_on": [
+    "range",
+    "frange",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch, on average",
+   "key_sha256": "cd224a84efc3aed47031a072892039bf89a8b6f97a54faacb5f6a5037928b9dc",
+   "note": "Wikidata says only 'litter size: 4.5' from a source on clutch size. 'Clutch' is carried, but 'on average' is not stated; the fractional value suggests a mean but could also be a midpoint or another measure.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "f90c70b05d994afbe5d8a54d228eafce6eb71a37a904576e3bb31f7e830475de",
+   "note": "The quotation 'eggs 4–6' is cited to Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 257, which is a book of 1903.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "4bdf18b8bbd03dbd6b5a56c040dbf663178f9e31c7d4e6756d58730356ee969d",
+   "note": "Coues gives \"eggs 4–6\" in his nesting description, which is the number of eggs laid, so \"Eggs in a clutch\" claims no more than that, though he does not use the word \"clutch\".",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "3e5bd3fbcc8f763edadc297ee7645481de7fd1af06d679c7b01b689b1d436e50",
+   "note": "\"Wikidata has:\" only introduces Wikidata's \"litter size: 4.5\". Its stated source, \"The worldwide variation in avian clutch size across species and space\", fits the figure's title \"Eggs in a clutch\".",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "824",
+   "verdict": "true",
+   "line": "Its nest is a small cup in a tree: in a hole that woodpeckers have left, or in another hollow that shelters it well enough. Hairs, stems, feathers and grass line it.",
+   "key_sha256": "10a469b8fb65b94eff8271813e5affc4d1e7f6a4a4d300780a0231124f3b0b18",
+   "note": "The grounds say \"constructed in trees […]\" and \"small, cup-like […]\". Leaving out the height hedge is an allowed omission.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "824",
+   "verdict": "true",
+   "line": "An insect that could as well be a grasshopper stands for “crickets”, a scarab beetle for “beetles”, a heaped bowl for “berries”.",
+   "key_sha256": "9f1decf7756f5033b304f71508151ccc0add881293fbc7bf20c581e8916add6c",
+   "note": "The readers' notes say the cricket picture is \"like a grasshopper or a cricket\", the beetle picture \"looks like an Egyptian scarab\", and the berries picture is \"A bowl heaped full of small round things\". Each is shown under the right word.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "824",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "23df69bbea4964bc037de9958b7bad29ebab5f09fac8e6419b3e035238dc48e9",
+   "note": "\"Eastern bluebirds measure […] ... long\" matches the row name \"Its length\" over 16–21 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "824",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "64a3d4b9e9c3c6ddf993fb67d6cd7349fdf0980441210529a031f13a4116f3be",
+   "note": "\"span 25–32 cm ... across the wings\" is the wingspan, which matches \"Its wings, spread\" over 25–32 cm.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "The male’s voice, in Wikipedia’s words",
+   "key_sha256": "66049c7f59999310db339ea92053ab4ecccbc00f5036e8bc2210f8901bc02ba6",
+   "note": "The grounds say \"The male's call […]…\". The block under the title is quoted from that sentence, and it is the male's voice.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sialia sialis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "fix1",
+   "verdict": "true",
+   "line": "A bit of blue sky",
+   "key_sha256": "aec630cd8a21f7b6f9db8ab482b8930df749ddbb892b1803284e7256d7cd11ea",
+   "note": "The title echoes the 1903 book's words \"bringing its bit of blue sky with cheery, voluble song\", which stand under it. The male's \"bright-blue breeding plumage\" below also carries it, so the title claims nothing new.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "spring",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "cap122"
+   ]
+  }
+ ]
+}

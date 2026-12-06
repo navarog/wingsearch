@@ -1,0 +1,849 @@
+{
+ "bird": "Passer montanus",
+ "slug": "eurasian-tree-sparrow",
+ "name": "Eurasian Tree Sparrow",
+ "sources": {
+  "wikipedia": "Eurasian_tree_sparrow",
+  "wikidata": "Q25968"
+ },
+ "why": [
+  "The lead is the bird’s two ways of life: Wikipedia has it as a country bird in Europe and a town bird in eastern Asia, beside the house sparrow, and that is what a child can check from a window.",
+  "The article gives many numbers, so they are drawn: how high it goes on one ruler, the nest boxes of a Spanish study on another, the twenty birds set free in America beside the thousands there now. The sparrow campaign in China stands under Conservation, which is titled for it."
+ ],
+ "hero": {
+  "figure": "saunders-p181",
+  "alt": "An old black-and-white engraving of a small bird standing on a rough branch, seen from the side. It has a dark patch on its pale cheek and a dark throat.",
+  "credit": "From Saunders, 1899, p. 181, at the head of the bird’s account. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Country bird, town bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In Europe it is a bird of the countryside. In eastern Asia it is a bird of towns and cities.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s3",
+       "wp:lead/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Where it shares a district with the bigger house sparrow, that bird usually breeds in built-up places, and the tree sparrow out in the country.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In the cities of the Philippines no bird is more common.",
+      "on": [
+       "wp:Relationships_with_humans/p5/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "12.5–14",
+        "unit": "cm",
+        "as": "12.5–14 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "21",
+        "unit": "cm",
+        "as": "about 21 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "24",
+        "unit": "g",
+        "as": "24 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "On an adult a black patch shaped like a kidney sits on each cheek, and the cheeks are pure white; the crown and the nape are a rich chestnut. The pattern of its face tells it apart in any plumage.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Male and female wear the same plumage, and that sets this sparrow apart within its genus.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "In Europe it lives in lightly wooded open country. Cliffs by the sea, buildings that stand empty and pollarded willows beside slow streams are places where it is often found.",
+      "on": [
+       "wp:lead/p3/s1",
+       "wp:Distribution_and_habitat/p5/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Switzerland: the highest it gets",
+        "stat": {
+         "id": "h-ch",
+         "fig": "700",
+         "unit": "m",
+         "as": "reaches 700 m",
+         "on": [
+          "wp:Distribution_and_habitat/p5/s1"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Northern Caucasus: a height where it has bred",
+        "stat": {
+         "id": "h-cau",
+         "fig": "1,700",
+         "unit": "m",
+         "as": "1,700 m",
+         "on": [
+          "wp:Distribution_and_habitat/p5/s1"
+         ]
+        }
+       },
+       {
+        "label": "Nepal: it has bred",
+        "other": true,
+        "stat": {
+         "id": "h-nep",
+         "fig": "4,270",
+         "unit": "m",
+         "as": "as high as 4,270 m",
+         "on": [
+          "wp:Distribution_and_habitat/p5/s1"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "For all its scientific name, it is not as a rule a bird of the mountains."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/plant-seed",
+       "word": {
+        "id": "eat1",
+        "word": "food",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "word": "food",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "word": "food",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are an 1899 book’s. A sprouting seed stands for “seeds”, a beetle for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds and grain are most of what it eats. Flocks of them feed on the ground, and house sparrows, buntings or finches are often among them.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Peanuts, especially, may bring it to a bird feeder.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the breeding season the young get mainly animal food, and the parents too eat small creatures then: insects, woodlice, millipedes, centipedes and spiders, for example.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–6",
+        "unit": "eggs",
+        "as": "typical clutch is five or six eggs",
+        "on": [
+         "wp:Breeding/p4/s3"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "4–6",
+         "to": "4–6"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–13",
+        "unit": "days",
+        "as": "12–13 days",
+        "on": [
+         "wp:Breeding/p4/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days more until the young fledge",
+       "stat": {
+        "id": "fledge",
+        "fig": "15–18",
+        "unit": "days",
+        "as": "A further 15–18 days",
+        "on": [
+         "wp:Breeding/p4/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is typically built in a hole, in a rock face or an old tree; hollows in the roofs of houses may be used too.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A Spanish study: boxes of wood mixed with concrete that were used",
+        "stat": {
+         "id": "box-wc",
+         "fig": "76.5",
+         "unit": "%",
+         "as": "76.5%",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "The same Spanish study: wooden boxes that were used",
+        "other": true,
+        "stat": {
+         "id": "box-w",
+         "fig": "33.5",
+         "unit": "%",
+         "as": "33.5%",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Both figures are from one Spanish study of nest boxes."
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white to pale grey, with heavy markings: speckles, small blotches or spots. Both parents sit on them.",
+      "on": [
+       "wp:Breeding/p4/s3",
+       "wp:Breeding/p4/s4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It has no true song. Males without a mate, and males that are courting, give an excited string of “tschip” calls.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Over most of its range it stays put all year. The breeding birds farthest north fly south for the winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The male calls in spring from close to the nest site, to claim it and to draw a mate. He does the same again in autumn.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "europe",
+       "from": "Throughout the rest of northern and temperate Europe",
+       "to": "generally distributed"
+      }
+     },
+     {
+      "area": [
+       "DZA",
+       "TUN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "africa",
+       "from": "In Algeria and Tunisia it is rare",
+       "to": "In Algeria and Tunisia it is rare"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd5",
+       "word": "asia",
+       "from": "throughout the greater part of Asia",
+       "to": "58° N. lat."
+      },
+      "why": "a part of Asia, bounded by a line of latitude (“south of about 58° N. lat.”); the map draws whole areas and no such line"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "asia",
+       "from": "down to the Philippines and the Malay Peninsula",
+       "to": "down to the Philippines and the Malay Peninsula"
+      },
+      "why": "a limit (“down to”): the book says how far south it goes, not that it is found all through those lands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "asia",
+       "from": "in Java, where it was introduced",
+       "to": "in Java, where it was introduced"
+      },
+      "why": "an island; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "africa",
+       "from": "it is said to visit Egypt and Arabia",
+       "to": "it is said to visit Egypt and Arabia"
+      },
+      "why": "the book only passes on what is said (“it is said to visit”); it does not itself say that the bird is found there"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "america",
+       "from": "Imported specimens, or their descendants, have been obtained in North America.",
+       "to": "Imported specimens, or their descendants, have been obtained in North America."
+      },
+      "why": "the book says only that birds brought there, or their descendants, have been obtained; it does not say where in North America, or that the bird has spread there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole. The book says less: in Portugal the bird had not yet been obtained. Asia is not filled for the book: it speaks of the greater part of Asia south of about 58° N., and the map draws whole areas. Of Arabia, which is part of Asia, it only says that the bird is said to visit it.",
+    "on": [
+     "europe",
+     "south",
+     "asia",
+     "africa"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "PHL",
+     "kind": "lives",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p2/s2",
+      "from": "the Philippines"
+     }
+    },
+    {
+     "area": "US-MO",
+     "kind": "lives",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Description/p3/s3",
+      "from": "Missouri"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Europe, Algeria and Tunisia are filled from a book of 1899; the Philippines and Missouri for two sentences of Wikipedia’s, and people brought the bird to both. The rest of Asia, where the first line below puts much of its natural range, is not drawn.",
+    "of": [
+     "map1",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its natural breeding range takes in most of the temperate parts of Asia and Europe, up to about 68° north, and runs on through Southeast Asia as far as Java and Bali.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People have taken it to other lands. It took hold in the Philippines, Micronesia, Sardinia and the east of Indonesia. In Bermuda and New Zealand it did not.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Brought from Germany and set free in April 1870, by one count",
+       "stat": {
+        "id": "us-1870",
+        "fig": "20",
+        "unit": "birds",
+        "as": "20 birds",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s6"
+        ]
+       },
+       "whose": "Another count says 12 pairs."
+      },
+      {
+       "kicker": "Now settled in and near St. Louis, North America",
+       "stat": {
+        "id": "us-now",
+        "fig": "15,000",
+        "unit": "birds",
+        "as": "about 15,000 birds",
+        "on": [
+         "wp:Distribution_and_habitat/p2/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and people",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Its decline in Great Britain, 1970 to 1998",
+       "stat": {
+        "id": "gb",
+        "fig": "95",
+        "unit": "%",
+        "as": "a 95% decline",
+        "on": [
+         "wp:Conservation_status/p2/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The large fall in its numbers is probably the work of more intensive farming: above all more weedkiller, and more crops sown in autumn, which leave no stubble fields in winter.",
+      "on": [
+       "wp:Conservation_status/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In April 1958 China’s leader, Mao Zedong, set millions of people to killing sparrows, to cut the damage they did to crops.",
+      "on": [
+       "wp:Relationships_with_humans/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "It did cut the number of sparrows. But the campaign overlooked that sparrows also ate insect pests, locusts among them, in large numbers. Harvests then collapsed, which made the Great Chinese Famine worse.",
+      "on": [
+       "wp:Relationships_with_humans/p3/s2",
+       "wp:Relationships_with_humans/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It will breed inside the stick nest of a big bird such as a white stork or an osprey, whether that nest is empty or in use.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A traditional dance of Japan, the Suzume Odori, grew out of the way this bird flutters.",
+      "on": [
+       "wp:Relationships_with_humans/p4/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A feeding sparrow can be a “producer”, which looks for food itself, or a “scrounger”, which just joins flock-mates that have already found some.",
+      "on": [
+       "wp:Feeding/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is made of two Latin words: passer means “sparrow”, montanus “of the mountains”.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It is called the tree sparrow because it likes holes in trees best for its nest.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In the United States it goes by two names, German sparrow and Eurasian tree sparrow, so that nobody mixes it up with a native bird, the American tree sparrow.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book thought it had very probably often been overlooked, because it looks like the House-Sparrow.",
+   "on": [
+    "overlooked"
+   ],
+   "why": "the lead has three lines already; the page ran long"
+  },
+  {
+   "say": "An 1899 book: almost any hole will serve for the nest.",
+   "on": [
+    "nest"
+   ],
+   "why": "the article’s line says the same with more detail"
+  },
+  {
+   "say": "It is roughly 10% smaller […].",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the lead calls the house sparrow the bigger of the two; the figure adds little"
+  },
+  {
+   "say": "In much of […] it has been declining, while it has been spreading in Fennoscandia and […].",
+   "on": [
+    "wp:Conservation_status/p2/s2"
+   ],
+   "why": "the page ran long; the British figure shows the fall"
+  },
+  {
+   "say": "For its nest it strongly prefers a place near wetland, and it avoids breeding on mixed farmland that is worked intensively.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s3"
+   ],
+   "why": "the page ran long; the weaker of the habitat lines"
+  },
+  {
+   "say": "An 1899 book heard a song: the male has a slight, though rather pleasant one, and the usual call is a shrill chirp.",
+   "on": [
+    "song"
+   ],
+   "why": "against Wikipedia’s “no true song”; told in the doubts, not on the face, to keep the page short"
+  },
+  {
+   "say": "A pair may raise two or three broods in a year.",
+   "on": [
+    "wp:Breeding/p4/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "In the Philippines “maya” is a name for several birds, this one among them; sometimes it is called, more exactly, “mayang simbahan”, the church sparrow.",
+   "on": [
+    "wp:Relationships_with_humans/p5/s1"
+   ],
+   "why": "the page ran long; the lead already has the Philippines"
+  },
+  {
+   "say": "In winter it goes to main roads and even to the streets of towns, for the horse-droppings.",
+   "on": [
+    "food"
+   ],
+   "why": "a fun fact of the first layout, from the 1899 book; here the three fun facts are things a child can picture today"
+  },
+  {
+   "say": "The oldest on record lived 13.1 years; three years is […] life.",
+   "on": [
+    "wp:Predators/p4/s3"
+   ],
+   "why": "the article says “about two years” in its opening and “three years” here; the two do not agree"
+  },
+  {
+   "say": "It is thought that there are 190 to 310 million of them.",
+   "on": [
+    "wp:Conservation_status/p1/s1"
+   ],
+   "why": "the build has no unit for millions of birds, and the part is full"
+  },
+  {
+   "say": "In a Hungarian […] had a father from outside the pair.",
+   "on": [
+    "wp:Breeding/p4/s10"
+   ],
+   "why": "not for a child of ten"
+  },
+  {
+   "say": "Its damage to crops in China was put at 4.5 kg of grain a bird each year.",
+   "on": [
+    "wp:Relationships_with_humans/p3/s1"
+   ],
+   "why": "an estimate made for the campaign; the line tells the campaign without it"
+  },
+  {
+   "say": "The famine led to the […].",
+   "on": [
+    "wp:Relationships_with_humans/p3/s3"
+   ],
+   "why": "true to the article, but a figure about people on a child’s page about a bird; the line says the famine was made worse"
+  },
+  {
+   "say": "About 1869 it reached the Færoes, and there its numbers grew very much.",
+   "on": [
+    "europe"
+   ],
+   "why": "the article says it formerly bred […]; the two together need more room than a fun fact has"
+  },
+  {
+   "say": "Hybrids with the house sparrow have been recorded in […].",
+   "on": [
+    "wp:Breeding/p5/s1"
+   ],
+   "why": "needs “hybrid” explained"
+  },
+  {
+   "say": "It is shown on postage stamps of many countries and has long been a subject of Chinese and Japanese art.",
+   "on": [
+    "wp:Relationships_with_humans/p4/s1",
+    "wp:Relationships_with_humans/p4/s3"
+   ],
+   "why": "the dance says the same more vividly"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: Wikipedia’s typical clutch is […], the 1899 book’s is 4–6, and Wikidata gives a “litter size” of 3.7 from a paper on clutch sizes. Wikipedia’s stands on the face in its own six words (a second reader held that the bare figure under “Eggs in a clutch” lost the word “typical”, and the build knows no hedge for it), the book’s words under it; Wikidata’s is not shown.",
+  "How long it lives: the article’s opening says the typical lifespan […], a later sentence says three years. Neither is shown.",
+  "The song: Wikipedia says it has no true song; the 1899 book says the male has a slight, though somewhat pleasant song. Wikipedia’s stands on the face; the book’s is among the candidates.",
+  "Algeria and Tunisia are filled as “Lives” for the 1899 book’s “In Algeria and Tunisia it is rare”; Wikipedia’s article lists both only as places where it has occurred as […]. The map is the first layout’s and is not changed for that.",
+  "The Færoes lie inside the filled Europe; the book says the bird reached them about 1869 and multiplied, the article that it formerly bred there. Not taken out: “formerly bred” does not say that no bird is there now.",
+  "S1: the Philippines are filled as “Lives” for the sentence that says the bird was introduced there successfully, and Missouri for the sentence that speaks of “the introduced […]”. Not added: Sardinia, eastern Indonesia, Micronesia, Borneo, Java and Bali (no whole land of the map, or a part of one), Illinois and Iowa (“neighbouring parts”), Victoria and New South Wales (towns and a region of each), and the lands of Asia at large (the article names a line of latitude, not lands).",
+  "The line under the legend (which) is the first layout’s with four words changed: “Asia is not filled” became “Asia is not filled for the book”, because a land of Asia, the Philippines, is now filled for Wikipedia.",
+  "Wikidata has the wingspan twice (21 cm, two references); Wikipedia’s “about 21 cm” says the same and stands alone. Wikidata’s mass (26 g, marked adult weight) is not shown: the build has no words for that value on the item’s page, and Wikipedia gives 24 g.",
+  "“Tschip” is the article’s way of writing the call, quoted as a word."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s2",
+   "why": "says the bird is not globally endangered, which agrees with Wikidata’s Least Concern; it names no status and no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "speaks of the Red List’s thresholds for decline and says the bird is not near them; no other status, no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p2/s1",
+   "why": "history: a campaign against the sparrow in China and what followed; no status on a list"
+  }
+ ]
+}
