@@ -1963,7 +1963,7 @@ A bonus card keeps its dialog.
     The plate is at its widest, 400px, on a screen of about 432 to 760px (a large phone, a phone held sideways), and there it is two thirds more.
     The card's own picture, on the page and in the list, is the card component's and is drawn as before.
   - **A screen with more device pixels than CSS pixels is given a larger picture**,
-    where the plate has one (456 of the 475; see "The larger picture" under "The historical plates"):
+    where the plate has one (461 of the 475; see "The larger picture" under "The historical plates"):
     `assets/cards/birds-plates/large/<id>.webp`,
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
@@ -3668,9 +3668,9 @@ One more asset pack, `plates`: "Historical plates", the last option of the publi
 14.5 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
 a plate for 475 of the 747 bird and hummingbird cards (63.6%).
-456 of the 475 plates have a larger picture for a card's page as well,
+461 of the 475 plates have a larger picture for a card's page as well,
 in `assets/cards/birds-plates/large/<id>.webp`,
-38.7 MB,
+39.2 MB,
 which no list names and only that page asks for ("The larger picture" below).
 408 are files of Wikimedia Commons and 67 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
@@ -4005,13 +4005,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   from a file that has at most 355 pixels for it,
   on a screen with two or three device pixels to a CSS pixel.
   So a plate can have a second file, `src/assets/cards/birds-plates/large/<id>.webp`, which the page's plate draws on such a screen (see "A bird's page") and nothing else ever asks for.
-  456 of the 475 plates have a larger picture: 456 from the scan's own pixels and none enlarged by an upscaler.
-  19 keep the card's picture:
-  14 whose scans have hardly more of the bird than the card's picture,
-  and of which an enlarged picture did not pass what is below,
-  and the 5 plates of the last import,
-  for which none has been cut yet.
-  Together they are 38.7 MB, 85 kB a plate and 220 kB at the most.
+  461 of the 475 plates have a larger picture: 461 from the scan's own pixels and none enlarged by an upscaler.
+  14 keep the card's picture: their scans have hardly more of the bird than the card's picture, and an enlarged picture of them did not pass what is below.
+  Together they are 39.2 MB, 85 kB a plate and 220 kB at the most.
   - **It is the bird's box alone**,
     without the card-shaped canvas:
     the cutter's cut-out,
@@ -4030,8 +4026,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     At about the same bytes a lower quality was closer to the scan,
     drawn as a phone draws it,
     than fewer pixels (measured on 23 plates),
-    and the two numbers were weighed on all 456 pictures (the folder's README has both tables).
-    At these qualities every larger picture is closer to the scan in brightness than the card's picture is.
+    and the two numbers were weighed on all 456 pictures the pack then had (the folder's README has both tables).
+    At these qualities every one of them is closer to the scan in brightness than the card's picture is; the five plates that came later were not weighed.
     **The data test fails at 40 MB,
     and the pack is close to it**:
     a new plate whose larger picture would not fit gets none,

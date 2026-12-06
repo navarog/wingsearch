@@ -693,11 +693,10 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-456 of the 475 plates have a larger picture: 456 from the scan's own pixels and none
-enlarged by an upscaler. 19 keep the card's picture: 14 because the scan has hardly more of the
-bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
-and the 5 plates of the last import, for which none has been cut yet.
-Together the larger pictures are 38.7 MB (the card's pictures are 14.5 MB); the mean is 85 kB and
+461 of the 475 plates have a larger picture: 461 from the scan's own pixels and none
+enlarged by an upscaler. 14 keep the card's picture, because the scan has hardly more of the
+bird than the card's picture shows, and an enlarged picture of it did not pass the checks below.
+Together the larger pictures are 39.2 MB (the card's pictures are 14.5 MB); the mean is 85 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -720,7 +719,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
-the 456 larger pictures that the scans' own pixels give are 50.6 MB. Two ways lead under 40, fewer pixels or
+the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (five
+plates came later, and the pack has 461). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -749,12 +749,13 @@ colour than the card's picture is.
 
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
-the pairs under 40 MB differ by little. At these qualities no picture is
+the pairs under 40 MB differ by little. With the five plates that came later the pack's larger
+pictures are 39.2 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 85 kB, so the pack has room for some fifteen more.
+**When the 40 MB are full.** A larger picture is about 85 kB, so the pack has room for nine more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
