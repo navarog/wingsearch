@@ -259,7 +259,8 @@ def main():
             continue
         net = net or network(args.model)
         started = time.time()
-        data = cut.webp_bytes(picture(cut, ex, enlarge(net, crop)), cut.LARGE_QUALITY)
+        made = picture(cut, ex, enlarge(net, crop))
+        data = cut.webp_bytes(made, cut.quality(made.size, crop.size))
         found, small, gain = problems(cut, ex, data)
         if found:
             print(f"{key} {record['bird']}: no enlarged picture: {'; '.join(found)}", file=sys.stderr)

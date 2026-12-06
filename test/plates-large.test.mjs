@@ -231,7 +231,7 @@ test('the upscaler reads its weights as numbers only, knows its two files by the
     assert.match(named('sha256'), /^[0-9a-f]{64}$/)
     assert.match(named('networkSha256'), /^[0-9a-f]{64}$/)
     // The outline and the bounds are the cutter's, not a copy.
-    for (const name of ['cut.outline(', 'cut.small_again(', 'cut.SMALL_AGAIN', 'cut.page_size(', 'cut.small(', 'cut.LARGE_QUALITY'])
+    for (const name of ['cut.outline(', 'cut.small_again(', 'cut.SMALL_AGAIN', 'cut.page_size(', 'cut.small(', 'cut.quality('])
         assert.ok(upscaler.includes(name), name)
     // Neither the weights nor the network's code are in the repository.
     assert.deepEqual(readdirSync(join(root, 'scripts/plates')).filter(name => /\.(pth|pt|ckpt|safetensors|onnx|bin)$/.test(name) || name === named('network')), [])
@@ -492,7 +492,7 @@ test('the cutter\'s check fails on a larger picture that is not the cut of its s
                 'import hashlib, io, json, sys',
                 'from PIL import Image',
                 'picture = Image.open(sys.argv[1]).convert("RGB")',
-                'data = io.BytesIO(); picture.save(data, "WEBP", quality=55, method=6)',
+                'data = io.BytesIO(); picture.save(data, "WEBP", quality=80, method=6)',
                 'open(sys.argv[2], "wb").write(data.getvalue())',
                 'print(json.dumps({"bytes": len(data.getvalue()), "sha256": hashlib.sha256(data.getvalue()).hexdigest()}))',
             ].join('\n'), join(largeDir, `${id}.webp`), join(elsewhere, `${id}.webp`)], { encoding: 'utf8' })

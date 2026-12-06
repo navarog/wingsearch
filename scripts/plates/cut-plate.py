@@ -92,8 +92,13 @@ WORTH = 1.25
 # The WebP quality of a larger picture. The card's picture is written at 80. At 80 the larger
 # pictures of the pack came to 47 MB, and they were to stay under 40: of the two ways there, fewer
 # pixels or a lower quality, the lower quality stays closer to the scan on a phone's screen
-# (measured on 23 plates; the README has the numbers).
+# (measured on 23 plates; the README has the numbers). So a picture that was made smaller than the
+# bird is in the scan is written at LARGE_QUALITY. One that was not, because the scan has no more
+# (the scan's pixels as they are, or enlarged by an upscaler), is written at WHOLE_QUALITY, as
+# the card's picture is: it has the fewest pixels, a screen enlarges it the most, and at the lower
+# quality some of these were farther from the scan in colour than the card's picture is.
 LARGE_QUALITY = 55
+WHOLE_QUALITY = 80
 # Where the scan's cut-out is less than this share of what PAGE_BOX would take, or too little for
 # a larger picture at all (WORTH), an upscaler may enlarge it (upscale-plate.py), to PAGE_BOX at
 # most and to no more than its own factor.
@@ -302,6 +307,11 @@ def to_page(ex):
     return crop if size == crop.size else crop.resize(size, Image.LANCZOS)
 
 
+def quality(size, scan):
+    """The WebP quality a larger picture of this size is written at, for a bird of that size in the scan."""
+    return LARGE_QUALITY if size[0] < scan[0] or size[1] < scan[1] else WHOLE_QUALITY
+
+
 def outline(ex, size):
     """The transparency of the cut-out at a size: the cut's own mask, resized as every picture here is."""
     crop = bird(ex)
@@ -311,7 +321,7 @@ def outline(ex, size):
 def small_again(picture, ex):
     """How far a larger picture is from the scan's cut-out when it is made small again to the
     cut-out's size, beside the cut-out's own plain enlargement: the cut-out resized to the picture's
-    size and written as the picture is (WebP at LARGE_QUALITY), made small again the same way.
+    size and written as the picture is (WebP, at the quality of that size), made small again the same way.
     `mean` is the picture's mean difference from the cut as a share of the plain enlargement's, and
     `worst` the most by which a block of 8 by 8 pixels is farther from the cut than the same block
     of the plain enlargement (see SMALL_AGAIN). A pixel counts where the cut keeps it and everything
@@ -329,7 +339,7 @@ def small_again(picture, ex):
         return np.abs(scan[..., :3].astype(np.float64) - np.asarray(small)[..., :3].astype(np.float64)).mean(axis=2)
 
     plain = crop if picture.size == crop.size else crop.resize(picture.size, Image.LANCZOS)
-    made, base = apart(picture), apart(Image.open(io.BytesIO(webp_bytes(plain, LARGE_QUALITY))))
+    made, base = apart(picture), apart(Image.open(io.BytesIO(webp_bytes(plain, quality(plain.size, crop.size)))))
     if not base[whole].mean() > 0:
         return None
     h, w = (n // 8 * 8 for n in whole.shape)
@@ -390,7 +400,7 @@ def large_problems(ex, record, data):
     if "upscaled" not in entry:
         if plain is None:
             return ['"large": the scan has too little for a larger picture, and the record pins one']
-        made = webp_bytes(plain, LARGE_QUALITY)
+        made = webp_bytes(plain, quality(plain.size, crop.size))
         if pinned(made, ex) != entry:
             return ["the larger picture is not what this script cuts from the scan"]
         return []
@@ -500,7 +510,7 @@ def write_large(ex, path):
         print(f"No larger picture: the bird is {crop.size[0]} by {crop.size[1]} pixels in the scan, which is less than "
               f"{WORTH} times its size in the card's picture.", file=sys.stderr)
     else:
-        data = webp_bytes(picture, LARGE_QUALITY)
+        data = webp_bytes(picture, quality(picture.size, crop.size))
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
         print('"large": ' + json.dumps(pinned(data, ex)))
