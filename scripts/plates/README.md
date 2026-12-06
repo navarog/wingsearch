@@ -733,6 +733,7 @@ masks:
 | Anhinga (14) | the painted scene behind the two birds is taken away; the birds and the trunk they sit on stay, and the trunk fades where it was cut | background removed, edges softened |
 | Andean Condor (604) | the cut took the pale ruff and the pale wing feathers for paper, drawing and all, and left scan paper between the legs: the bird's own mask stands, so those parts show as the scan has them, and the rock fades where the plate's bottom line cut it | background removed, edges softened |
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
+| Black Woodpecker (33) | the cut looked for a page inside the scan and ended on the tip of the bill: it is cut again from the whole scan, in which the bill is whole, and the trunk fades where the scan ends at the right and at the bottom | recut, edges softened |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
