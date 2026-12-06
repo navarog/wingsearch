@@ -7,7 +7,8 @@
 // connection, and for one who already has the worker when a new version starts to use it.
 //
 // This holds the list to the source: every picture a template, a component or a stylesheet can
-// draw is in it, except the bird pictures (too many to fetch for everyone) and the few that are
+// draw is in it, except the bird pictures (too many to fetch for everyone), the pictures from old
+// books on a bird's page (a few birds have them) and the few that are
 // named below with the reason; every line of the list names a file; nothing in it is drawn by
 // nothing; and no group the worker fetches by itself reaches the big things. An address that
 // is put together from pieces when the page runs cannot be followed, so that fails as well.
@@ -38,6 +39,10 @@ const BIRD_PICTURE = /^\/assets\/cards\/birds[^/]*\//;
 // picture is taken in. An address that fits no file is a mistake everywhere else. This entry has
 // to go with the first picture: the test fails while the folder is named here and holds one.
 const NO_PICTURE_YET = new Set(['/assets/cards/birds-community/*.webp']);
+// The pictures cut from old books that a bird's page shows under "The bird". A few birds have
+// them, and a page asks for one only when its place comes near the screen: a visitor keeps the
+// ones their own visits have shown, as with the birds' own pictures.
+const BOOK_PICTURE = /^\/assets\/bird-side\//;
 // The worker of every visitor fetches the whole list. What the page has just loaded is answered
 // by the browser's cache; the rest is a download, and at worst all of it is. So the list is
 // kept small: past this, raise the number on purpose or leave a large picture to the visit.
@@ -180,7 +185,7 @@ test('every picture a template, a component or a stylesheet can draw is fetched 
     }
     if (use.files.length === 0) wrong.push(`${use.file}:${use.line} draws ${use.pattern}, and the build serves no such file`);
     for (const f of use.files) {
-      if (kept(f) || takenOut(f) || BIRD_PICTURE.test(f) || LEFT_TO_THE_VISIT.has(f)) continue;
+      if (kept(f) || takenOut(f) || BIRD_PICTURE.test(f) || BOOK_PICTURE.test(f) || LEFT_TO_THE_VISIT.has(f)) continue;
       wrong.push(`${use.file}:${use.line} can draw ${f}, which the worker does not fetch by itself: ${HOW}`);
     }
   }
@@ -274,9 +279,9 @@ test('a file whose names are not looked at for a symbol writes no picture', () =
 });
 
 test('the worker fetches nothing big by itself', () => {
-  // What a group that is fetched in full must never reach: a bird's picture in any art, the
-  // link-preview pictures, the pages written at build time, the card data and translations.
-  const big = [...served.filter(f => BIRD_PICTURE.test(f) || f.startsWith('/assets/data/')), '/preview/11.jpg', '/card/11.html', '/sitemap.xml'];
+  // What a group that is fetched in full must never reach: a bird's picture in any art, a picture
+  // from a book, the link-preview pictures, the pages written at build time, the card data and translations.
+  const big = [...served.filter(f => BIRD_PICTURE.test(f) || BOOK_PICTURE.test(f) || f.startsWith('/assets/data/')), '/preview/11.jpg', '/card/11.html', '/sitemap.xml'];
   assert.ok(big.length > 700, 'the bird pictures were not found in src/assets');
   for (const g of assetGroups.filter(g => g.installMode !== 'lazy')) {
     assert.deepEqual(big.filter(matcher(g.resources.files)), [], `the ${g.name} group is fetched by every visitor, and reaches these`);

@@ -1,4 +1,5 @@
 import { SearchQuery } from './app.interfaces'
+import { tryFanArtFilter } from './fan-art-filter'
 import {
     FILLER, Filter, narrowQuery, nameIndex, Phrase, sentenceReader, stem, stillTyped, SYNONYMS, tokenize, UNITS,
 } from './sentence-search'
@@ -166,7 +167,59 @@ describe('reading a search as a sentence', () => {
             expect(filtersOf('flocking birds')).toEqual([{ bonus: 1004 }])
             expect(filtersOf('hummingbirds')).toEqual([{ type: 'hummingbirds' }])
             expect(filtersOf('facing left')).toEqual([{ beak: 'left' }])
-            expect(filtersOf('fan art')).toEqual([{ fanArt: true }])
+        })
+
+        // The Fan Art Pack filter is hidden (fan-art-filter.ts), and its phrase is the filter by another
+        // door. What the phrase is with the flag set, and what is left of it without.
+        describe('the Fan Art Pack filter\'s phrase', () => {
+            afterEach(() => tryFanArtFilter())
+
+            it('is the filter while the site has the filter', () => {
+                tryFanArtFilter(true)
+
+                expect(filtersOf('fan art')).toEqual([{ fanArt: true }])
+                each([
+                    ['fan art', ['Fan Art Pack'], ''],
+                    ['fan art pack', ['Fan Art Pack'], ''],
+                    ['wetland birds from the fan art pack', ['Wetland', 'Fan Art Pack'], ''],
+                ])
+            })
+
+            it('is words like any others while the filter is hidden', () => {
+                tryFanArtFilter(false)
+
+                expect(filtersOf('fan art')).toEqual([])
+                each([
+                    ['fan art', [], 'fan art'],
+                    ['fan art pack', [], 'fan art pack'],
+                    ['Fan Art Pack', [], 'fan art pack'],
+                    ['wetland birds from the fan art pack', ['Wetland'], 'fan art pack'],
+                    ['not fan art', [], ''],
+                ])
+                expect(reader.read('not fan art').refused).toEqual(['not', 'fan', 'art'])
+            })
+
+            it('is not read from a translator\'s label for it either while the filter is hidden', () => {
+                const german = () => sentenceReader(() => NAMES, { 'Fan Art Pack': 'Fankunst-Paket', Wetland: 'Feuchtgebiet' })
+                const chips = (text: string) => german().read(text).phrases.map(labelOf)
+
+                tryFanArtFilter(true)
+                expect(chips('Fankunst-Paket Feuchtgebiet')).toEqual(['Fan Art Pack', 'Wetland'])
+
+                tryFanArtFilter(false)
+                expect(chips('Fankunst-Paket Feuchtgebiet')).toEqual(['Wetland'])
+            })
+
+            it('follows the flag in a reader that has already read with it the other way', () => {
+                const one = sentenceReader(() => NAMES)
+
+                tryFanArtFilter(true)
+                expect(one.read('fan art').phrases.length).toBe(1)
+                tryFanArtFilter(false)
+                expect(one.read('fan art').phrases.length).toBe(0)
+                tryFanArtFilter(true)
+                expect(one.read('fan art').phrases.length).toBe(1)
+            })
         })
 
         it('reads the size words as numbers, and shows the numbers', () => {
@@ -900,6 +953,8 @@ describe('reading a search as a sentence', () => {
     })
 
     describe('narrowQuery', () => {
+        afterEach(() => tryFanArtFilter())
+
         const form = (overrides: Partial<SearchQuery> = {}): SearchQuery => ({
             main: 'typed',
             bonus: [],
@@ -1033,9 +1088,20 @@ describe('reading a search as a sentence', () => {
         })
 
         it('narrows the beak, and switches the Fan Art filter on', () => {
+            // The phrase is the filter only with the flag set (fan-art-filter.ts).
+            tryFanArtFilter(true)
+
             expect(narrow('facing left').query.beak).toEqual({ left: true, right: false })
             expect(narrow('fan art').query.fanArt).toBeTrue()
             expect(narrow('wetland', { fanArt: true }).query.fanArt).toBeTrue()
+        })
+
+        it('switches no Fan Art filter on while the filter is hidden', () => {
+            tryFanArtFilter(false)
+
+            expect(narrow('fan art').query.fanArt).toBeFalse()
+            expect(narrow('wetland fan art pack').query.fanArt).toBeFalse()
+            expect(narrow('wetland fan art pack').query.stats.habitat.wetland).toBe(1)
         })
 
         it('calls it impossible when the sentence and the panel contradict each other', () => {

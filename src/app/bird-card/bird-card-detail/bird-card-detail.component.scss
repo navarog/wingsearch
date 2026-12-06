@@ -102,7 +102,9 @@ $measure: 540px;
 // card's credit has no sentence about the beak and is as much shorter. e2e/plates.spec.ts holds the
 // longest credits to these numbers; a credit that outgrows one fails there. The longest of a bird's
 // page are those of the six plates from Cassin's Illustrations: a title of three lines, and after
-// the ground the sentence about the copyright notice in the source's record of the book.
+// the ground the sentence about the copyright notice in the source's record of the book. The longest
+// of a hummingbird's page are those of plates whose scan is under a licence that asks for credit,
+// which have a line more than the others, two lines tall.
 .with-plate .sheet > .hero {
     grid-column: 3;
     grid-row: 1 / span 2;
@@ -110,7 +112,7 @@ $measure: 540px;
 }
 
 .with-plate .sheet.hummingbird > .hero {
-    --caption-room: 123px;
+    --caption-room: 182px;
 }
 
 // A hummingbird card has no numbers, no power and no appendix entry, so beside the card there would be
@@ -330,7 +332,8 @@ h2 {
         grid-template-columns: clamp(260px, 36%, 330px) minmax(0, 1fr);
     }
 
-    // Nothing stands under it there, so its credit needs no room held.
+    // On most pages nothing stands under it there, so its credit needs no room held. A page that
+    // goes on with the bird side holds it: the last rules of this file.
     .with-plate .sheet > .hero,
     .with-plate .sheet.hummingbird > .hero {
         grid-column: 1 / -1;
@@ -370,7 +373,7 @@ h2 {
     }
 
     .with-plate .sheet.hummingbird > .hero {
-        --caption-room: 142px;
+        --caption-room: 201px;
     }
 }
 
@@ -426,5 +429,26 @@ h2 {
         max-width: 400px;
         margin: 24px auto 0;
         --caption-room: 0px;
+    }
+}
+
+// ---- a page that goes on under its plate ----
+
+// Below 1200px the plate comes after everything the card says, and on most pages nothing stands
+// under it. A bird's page that has the bird side goes on there, and that part moved down as far as
+// the credit is tall when the file of credits came. So on such a page the credit's room is held
+// below 1200px too. It is the room of the narrowest column a plate has (270px wide, from 1200 to
+// 1423px), and that is enough for every credit here: below 1200px a credit is nowhere narrower than
+// in that column (288px on a screen 320px wide, 330px from 761px), and the same words in a wider
+// box take no more lines. The number is that column's, above: a plate import that raises it there
+// raises it here, and test/bird-side.test.mjs fails until it does.
+// e2e/bird-side.spec.ts measures that nothing under the plate moves. Under a shorter credit the
+// rest of the room is empty paper above the bird side.
+// One rule, for a bird's page: no hummingbird has the bird side. If one ever has, this rule holds
+// the bird's room on its page too, which is more than a hummingbird's credit needs. A rule of its
+// own for that page was here and took this file over the size at which the build warns.
+@media (max-width: 1199px) {
+    .with-plate .sheet:has(> .bird-side) > .hero {
+        --caption-room: 282px;
     }
 }

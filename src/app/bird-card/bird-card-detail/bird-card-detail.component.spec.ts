@@ -1012,4 +1012,56 @@ describe('BirdCardDetailComponent', () => {
       http.expectNone('stand-in/plates.json')
     })
   })
+
+  describe('the bird side', () => {
+    // What old books say about the bird itself: a few birds have it, each in a file of its own.
+    const FILE = 'assets/data/bird-side/melanerpes-formicivorus.json'
+    const SIDE = { bird: 'Melanerpes formicivorus' }
+    const parts = (el: HTMLElement) => Array.from(el.querySelector('.sheet').children)
+      .map(part => part.tagName.startsWith('APP-') ? part.tagName.toLowerCase() : part.className.split(' ')[0])
+
+    it('is left out for a bird the site has none for, and nothing is asked for', () => {
+      const el = open(byName('American Robin'))
+
+      expect(el.querySelector('app-bird-side')).toBeNull()
+      http.expectNone(request => /bird-side/.test(request.url))
+    })
+
+    it('stands at the end of the sheet, after everything the card says, once its file is here', () => {
+      const woodpecker = byName('Acorn Woodpecker')
+      const el = open(woodpecker)
+      // Until then the page is the page of the card alone.
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'fan-art'])
+
+      http.expectOne(FILE).flush(SIDE)
+      fixture.detectChanges()
+
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'fan-art', 'app-bird-side'])
+      const side = fixture.debugElement.query(node => node.name === 'app-bird-side')
+      expect(side.properties['side']).toEqual(SIDE)
+      // The bird's own bar on the ruler is named as the card names the bird.
+      expect(side.properties['name']).toBe('Acorn Woodpecker')
+    })
+
+    it('is left out when its file cannot be fetched, and the page stays the page of the card', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      http.expectOne(FILE).error(new ProgressEvent('error'))
+      fixture.detectChanges()
+
+      expect(el.querySelector('app-bird-side')).toBeNull()
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'fan-art'])
+    })
+
+    it('follows the page to the next bird', () => {
+      const el = open(byName('Acorn Woodpecker'))
+      http.expectOne(FILE).flush(SIDE)
+      fixture.detectChanges()
+      expect(el.querySelector('app-bird-side')).not.toBeNull()
+
+      fixture.componentInstance.showCard(byName('American Robin'))
+      fixture.detectChanges()
+
+      expect(el.querySelector('app-bird-side')).toBeNull()
+    })
+  })
 })

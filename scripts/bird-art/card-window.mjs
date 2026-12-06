@@ -29,7 +29,7 @@ export const WINDOWS = {
     ],
     // Printed over the picture without a ground: for the eye.
     marks: [{ what: 'the wingspan', left: 0.775, right: 0.925, top: 0.6391, bottom: 0.6934 }],
-    // The rows the guidelines speak of, for the report: where the name row ends and the power starts.
+    // The rows the form's words about the picture speak of, for the report: where the name row ends and the power starts.
     nameRow: 0.22,
     below: 0.697,
   },
@@ -73,7 +73,7 @@ export function shownPart(kind, shape = ASKED_SHAPE) {
 }
 
 /**
- * The clear zone in the guidelines' terms, as fractions of the picture's height: where the name
+ * The clear zone in the form's terms, as fractions of the picture's height: where the name
  * row ends and where the power (or, on a hummingbird card, the card's lower edge) begins.
  */
 export function clearZone(kind, shape = ASKED_SHAPE) {

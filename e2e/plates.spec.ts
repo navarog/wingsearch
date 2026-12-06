@@ -1,4 +1,5 @@
 import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/test'
+import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, searchBox, tiles, birdCount, openFilters } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
 import { watchThePage } from './page-watch'
@@ -39,9 +40,10 @@ const CONDOR = {
   ground: 'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago',
   scan: 'https://commons.wikimedia.org/wiki/File:The_birds_of_America_(Pl._1)_BHL40383022.jpg',
 }
-// A plate was found for American Avocet and is held back (scripts/plates/decisions.json): the
-// page of its scan states a licence that the pack cannot credit yet. It keeps its silhouette.
-const AVOCET = { id: 3, scientific: 'Recurvirostra americana', names: { en: 'American Avocet', de: 'Braunhals-Säbelschnäbler' } }
+// A plate was found for Black Vulture and is held back (scripts/plates/decisions.json): the
+// page of its scan states a licence without saying clearly whom it asks to be named. It keeps
+// its silhouette. (A plate whose licence the pack can credit is in plates-licence.spec.ts.)
+const VULTURE = { id: 32, scientific: 'Coragyps atratus', names: { en: 'Black Vulture', de: 'Rabengeier' } }
 const BOOBY = { id: 263, scientific: 'Papasula abbotti', names: { en: 'Abbott\'s Booby', de: 'Abbott-Tölpel' } }
 // The library of this scan asks to be named with the scan's shelf mark.
 const TOUCAN = { id: 692, scan: 'Scan: Typ 805L.34, Houghton Library, Harvard University, via Wikimedia Commons' }
@@ -56,8 +58,11 @@ const BARBET = 376
 // in every language, in a column 270px and 320px wide): the long name of a library, a second
 // species on the plate, a library's citation. And a hummingbird's, which has no sentence about a beak.
 // Of the plates from books: one of the six from the book with the longest title, whose credit also
-// has a sentence after its ground and is the longest there is, and one with the longest ground.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 401]
+// has a sentence after its ground and is the longest of a bird's page, and one with the longest ground.
+// The last two are a bird and a hummingbird whose scan is under a licence that asks for credit,
+// which is one line more (plates-licence.spec.ts holds what that line says): the hummingbird's is
+// the longest of a hummingbird's page.
+const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 401, 269, 2017]
 // The languages that have words of their own for the credit.
 const WORDED = ['en', 'de', 'dk', 'es', 'fr', 'jp', 'nl', 'pl', 'pt', 'uk']
 // The four of them whose words take the most room on a phone.
@@ -143,7 +148,7 @@ const SCAN_VIA = '{institution}, via {source}'
 const scanLine = (say: (text: string) => string, institution: string, source = 'Wikimedia Commons') =>
   `${say('Scan')}: ${say(SCAN_VIA).replace('{institution}', institution).replace('{source}', source)}`
 const sourceLine = (say: (text: string) => string, source = 'Wikimedia Commons') => `${say('Source')}: ${source}`
-// The list of all credits: its three paragraphs.
+// The list of all credits: its four paragraphs.
 const LIST_ABOUT = [
   'The bird pictures are plates from old bird books, all in the public domain. '
     + 'Each was cut to the card from a scan and is otherwise shown as it was drawn.',
@@ -152,6 +157,9 @@ const LIST_ABOUT = [
     + 'Archive it is the library that the record of the book there names as its contributor. The repository of this '
     + 'site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program '
     + 'that names itself to the server.',
+  'Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, '
+    + 'and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, '
+    + 'and nothing in it was redrawn, recoloured, flipped or retouched.',
   'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, '
     + 'where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, '
     + 'where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird '
@@ -416,12 +424,12 @@ for (const language of ['en', 'de'] as const) {
       await expect(dialog).toHaveCount(0)
 
       // A bird whose plate is held back: as a bird without one. Nothing of the plate is asked for.
-      const avocet = await find(page, AVOCET.scientific)
-      await expect(avocet.locator('.title')).toHaveText(AVOCET.names[language])
-      await expect(art(avocet)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${AVOCET.id}\\.webp`))
-      await expect(avocet.locator('.beak')).toHaveCount(0)
-      await avocet.click()
-      await expect(dialog.locator('app-bird-card .title')).toHaveText(AVOCET.names[language])
+      const vulture = await find(page, VULTURE.scientific)
+      await expect(vulture.locator('.title')).toHaveText(VULTURE.names[language])
+      await expect(art(vulture)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${VULTURE.id}\\.webp`))
+      await expect(vulture.locator('.beak')).toHaveCount(0)
+      await vulture.click()
+      await expect(dialog.locator('app-bird-card .title')).toHaveText(VULTURE.names[language])
       await expect(dialog.getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
       await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
       await expect(pagePlate(dialog)).toHaveCount(0)
@@ -443,7 +451,7 @@ for (const language of ['en', 'de'] as const) {
       expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird that has none')
         .not.toContain(String(BOOBY.id))
       expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird whose plate is held back')
-        .not.toContain(String(AVOCET.id))
+        .not.toContain(String(VULTURE.id))
       expect(seen.credits.length, 'the credits file is fetched once').toBe(1)
       expect(seen.sources, 'requests the page made to the sources of the scans').toEqual([])
     })
@@ -508,6 +516,8 @@ test('the field and the list follow a change of language made in the same panel'
 // It is 144px now, which holds the longest name on one line. Where the row cannot give it that (a
 // 320px screen, beside the Fan Art toggle) the name goes on two lines. Either way the field's
 // box in the row is the one a short name has, so nothing beside or below it moves.
+// While the Fan Art Pack filter is hidden (src/app/store/fan-art-filter.ts) its toggle is not in
+// the row: the field then has its 144px on every screen and shares its line with Reset.
 const NAMES_SHOWN_WHOLE = ['en', 'de', 'dk', 'es', 'fr', 'jp', 'nl', 'pl', 'pt', 'uk']
 for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
   test(`the closed field shows each pack's name whole, in every language that has one, at ${width}px`,
@@ -558,10 +568,11 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
           underArrow: lines.some(r => r.right > arrow.left + 0.5),
           outsideField: lines.some(r => r.bottom > own.bottom + 0.5 || r.right > own.right + 0.5),
           pageWider: document.documentElement.scrollWidth - innerWidth,
-          // What must not move: the field's own box, the Fan Art toggle before it and Reset after it.
+          // What must not move: the field's own box, the Fan Art toggle before it (while the site
+          // has that filter) and Reset after it.
           boxes: {
             field: box(wrapper),
-            fanArt: box(document.querySelector('.fan-art-toggle')),
+            fanArt: document.querySelector('.fan-art-toggle') ? box(document.querySelector('.fan-art-toggle')) : null,
             reset: box(document.querySelector('button[aria-label="Reset all filters"]')),
             panel: box(document.querySelector('mat-expansion-panel')),
           },
@@ -589,9 +600,13 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
           `the field with "${name}" (${language}) at ${width}px is not as tall as with one line`).toBeLessThanOrEqual(0.5)
         // On a phone the field shares a line with the Fan Art toggle: beside it, not under it. The
         // line does not break for the wider field. (On a wide screen the toggle is a row further up.)
-        if (width < 600)
-          expect(Math.abs(long.boxes.fanArt[1] + long.boxes.fanArt[3] / 2 - (long.boxes.field[1] + long.boxes.field[3] / 2)),
-            'the Fan Art toggle and the field are not on one line').toBeLessThan(long.boxes.field[3] / 2)
+        // Without the toggle it is Reset that the field shares its line with.
+        expect(!!long.boxes.fanArt, 'the Fan Art toggle is in the panel').toBe(FAN_ART_FILTER)
+        if (width < 600) {
+          const beside = FAN_ART_FILTER ? long.boxes.fanArt : long.boxes.reset
+          expect(Math.abs(beside[1] + beside[3] / 2 - (long.boxes.field[1] + long.boxes.field[3] / 2)),
+            `${FAN_ART_FILTER ? 'the Fan Art toggle' : 'Reset'} and the field are not on one line`).toBeLessThan(long.boxes.field[3] / 2)
+        }
 
         // The same panel with the short name every language has: nothing is anywhere else.
         await packSelect(page).click()
@@ -931,7 +946,9 @@ test('on a phone the page\'s plate is put in when its place comes into view, and
 // arrives after the page is drawn. The plate's place is there from the start, and where the plate
 // has a column of its own (from 1200px) the room of its credit is too: that column is often the
 // tallest of the three, and without the room the bonus cards and the rulings under it moved down
-// when the credit came. Below 1200px the plate is the last part of the page, and nothing is under it.
+// when the credit came. Below 1200px the plate comes after everything the card says. On most pages
+// nothing is under it there and no room is held; a page that goes on with the bird side holds the
+// room of the 270px column there too (e2e/bird-side.spec.ts).
 for (const [width, height] of [[390, 844], [900, 800], [1200, 800], [1280, 800], [1424, 900], [1920, 1080]]) {
   test(`nothing in a card's page moves when the credit of its plate arrives after the page is drawn, ${width}px wide`,
     async ({ page, context, baseURL, isMobile }) => {
@@ -990,7 +1007,8 @@ for (const [width, height, column] of [[1200, 800, 270], [1424, 900, 320]]) {
   test(`the room held for a credit beside the card is enough for the longest credits in every language, in a column ${column}px wide`,
     async ({ page, context, baseURL, request, isMobile }) => {
       test.skip(isMobile, 'a wide screen: on a phone the plate is the last part of the page')
-      test.setTimeout(360_000)
+      // 3.3 s for each page it opens, which is what 360 s were while the list had eleven cards.
+      test.setTimeout(LONGEST.length * WORDED.length * 3_300)
       await page.setViewportSize({ width, height })
       const found: string[] = []
       for (const language of WORDED) {
@@ -1277,7 +1295,7 @@ test('the credits list names every plate, with its artist, who made its scan, it
     .toHaveText('The source notes a copyright of 1855 in its record of the book and says nothing else about rights.')
   await expect(fromABook.getByRole('link')).toHaveAttribute('href', WOODPECKER.scan)
   // A plate that is held back is not in the list.
-  await expect(dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${AVOCET.names.en}$`) }) })).toHaveCount(0)
+  await expect(dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${VULTURE.names.en}$`) }) })).toHaveCount(0)
 
   // Every row: the bird, who made the plate and when, the source by name with a link to the scan's
   // own page that opens in a new tab, and the ground. The link's text and address are the file's.
