@@ -777,7 +777,8 @@ describe('SearchComponent template', () => {
 
       expect(packs.nextElementSibling).toBe(reset)
       // The six packs are buttons, each a stop for Tab. Their row holds no other stop.
-      expect(Array.from(packs.querySelectorAll('[tabindex], button, a, input, select')).map(stop => stop.getAttribute('aria-label'))).toEqual([
+      const stops = Array.from(packs.querySelectorAll('[tabindex], button, a, input, select'))
+      expect(stops.map(stop => stop.getAttribute('aria-label'))).toEqual([
         'Additional Asian Avians promo pack', 'British Birds promo pack', 'Birds of Canada promo pack',
         'Birds of Continental Europe promo pack', 'Birds of New Zealand promo pack', 'Birds of U.S.A. promo pack',
       ])
