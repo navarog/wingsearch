@@ -13,6 +13,7 @@ import ExtraAssets from '../../assets/data/extra-assets.json'
 import { AnalyticsService } from '../analytics.service'
 import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { cardPageDialog, holdWidthBehind, releaseWidthBehind } from '../bird-card/card-page-dialog'
+import { CountService } from '../count.service'
 import { AppState, BirdCard } from '../store/app.interfaces'
 import { birdCards as englishBirds } from '../store/card-data'
 import { CLUES, GUESS_LIMIT, allMatch, valuesOf } from './daily-clues'
@@ -77,6 +78,11 @@ interface OpenCard {
  * events, so every count is a part of the count before it. Which of them a puzzle has sent is
  * kept with the game, so a page loaded again sends nothing twice.
  *
+ * **What the count without cookies is told** (CountService), for every visitor and only while
+ * the site has a views address: that a game of this puzzle began, at its first guess, and that it
+ * ended, however it ended. Each holds the puzzle's number and nothing else. Nothing is kept for
+ * it: "once" is the game's own record, in which a first guess and an end happen once.
+ *
  * **A bird's card** opens over the puzzle from the button of a guess's row and, once the game is
  * over, from the day's bird's card in the reveal: the page the list opens for a card
  * (`cardPageDialog`), with a way back that names the puzzle. The address stays
@@ -100,6 +106,7 @@ export class DailyPageComponent {
 
   private readonly store = inject<Store<{ app: AppState }>>(Store)
   private readonly analytics = inject(AnalyticsService)
+  private readonly cookieless = inject(CountService)
   private readonly document = inject(DOCUMENT)
   private readonly injector = inject(Injector)
   private readonly location = inject(Location)
@@ -200,8 +207,10 @@ export class DailyPageComponent {
   readonly said = signal('')
   readonly shareNote = signal('')
   readonly shareFallback = signal('')
-  /** The puzzle whose results the visitor cleared on this page: nothing more is sent for it. */
+  /** The puzzle whose results the visitor cleared on this page: Analytics is sent nothing more for it. */
   private uncounted: number | null = null
+  /** What the count without cookies was told while this page was open, as `start 12`. */
+  private readonly toldGames = new Set<string>()
   /** The card that is open over the puzzle, if one is. */
   private card: OpenCard | null = null
   /** The page has been taken down: the address is no longer the puzzle's. */
@@ -426,6 +435,20 @@ export class DailyPageComponent {
     this.update(progress => withSent(progress, number, bit))
   }
 
+  /**
+   * Tells the count without cookies that this puzzle's game began or ended: each once for a puzzle
+   * while this page is open. So a game played again here after the results were cleared is the
+   * same game, and one that was cleared half-way has its end counted when it is played to it:
+   * a start that was sent is not left without its finish.
+   */
+  private countGame(what: 'start' | 'finish') {
+    const game = `${what} ${this.number()}`
+    if (this.toldGames.has(game))
+      return
+    this.toldGames.add(game)
+    this.cookieless.birdle(what, this.number())
+  }
+
   /** Whether this puzzle's game is one Analytics is told about: its first guess was counted. */
   private counted(): boolean {
     return this.analytics.counting() && this.number() !== this.uncounted && wasSent(this.progress(), this.number(), SENT.start)
@@ -511,8 +534,10 @@ export class DailyPageComponent {
     this.newDay.set(false)
     this.freshRow.set(bird.id)
 
-    if (made === 1)
+    if (made === 1) {
       this.count(SENT.start, 'puzzle_start')
+      this.countGame('start')
+    }
     if (this.counted()) {
       this.analytics.sendEvent('puzzle_guess', { puzzle_number: number, guess_number: made })
       if (game.result === 'won')
@@ -559,9 +584,11 @@ export class DailyPageComponent {
 
   giveUp() {
     const number = this.number()
+    // A game that is over ends no second time.
+    const over = !!this.game().result
     this.givingUp.set(false)
     this.update(progress => withGiveUp(progress, number))
-    if (this.game().result !== 'gave')
+    if (over || this.game().result !== 'gave')
       return
     if (this.counted())
       this.count(SENT.gaveUp, 'puzzle_gave_up')
@@ -577,7 +604,9 @@ export class DailyPageComponent {
     return `${how} ${this.w(WORDS.todaysBird)}: ${answer['Common name']}.`
   }
 
+  /** The game has ended while the page was open: solved, out of guesses or given up. */
   private finish() {
+    this.countGame('finish')
     this.arriving.set(true)
     afterNextRender(() => this.reveal()?.focus(), { injector: this.injector })
   }
@@ -633,9 +662,10 @@ export class DailyPageComponent {
   }
 
   /**
-   * Removes everything the browser kept for the puzzle, today's game with it. What was sent for
-   * today's puzzle is forgotten too, so for as long as the page stays open nothing more is sent
-   * for it: a game played again on the same page is not counted a second time.
+   * Removes everything the browser kept for the puzzle, today's game with it. What Analytics was
+   * sent for today's puzzle is forgotten too, so for as long as the page stays open it is sent
+   * nothing more for it: a game played again on the same page is not counted a second time. The
+   * count without cookies keeps its own "once" for the page (`toldGames`).
    */
   clearStats() {
     this.uncounted = this.number()

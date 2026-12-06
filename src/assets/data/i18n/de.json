@@ -5618,14 +5618,8 @@
     "The plate may face the other way than the printed card. The beak icon shows the printed direction.": {
       "Translated": "Die Tafel kann in die andere Richtung zeigen als die gedruckte Karte. Das Schnabelsymbol zeigt die gedruckte Richtung."
     },
-    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan and is otherwise shown as it was drawn.": {
-      "Translated": "Die Vogelbilder sind Tafeln aus alten Vogelb\u00fcchern und alle gemeinfrei. Jede wurde aus einem Scan auf das Kartenformat zugeschnitten und wird sonst so gezeigt, wie sie gezeichnet wurde."
-    },
     "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
       "Translated": "Die Scans sind Dateien von Wikimedia Commons oder Seiten von B\u00fcchern im Internet Archive. Wo die Seite einer Datei die Bibliothek, das Museum oder eine andere Stelle nennt, von der der Scan stammt, nennt sie auch der Nachweis; bei einem Buch im Internet Archive ist es die Bibliothek, die der Datensatz des Buches dort als beitragende Einrichtung nennt. Das Repository der Website f\u00fchrt jede Datei mit Adresse und Pr\u00fcfsumme auf, so wie sie am 4. oder 5. Dezember 2026 von einem Programm abgerufen wurde, das sich dem Server zu erkennen gibt."
-    },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.": {
-      "Translated": "Eine Tafel wird zur\u00fcckgehalten, und ihr Vogel beh\u00e4lt seine Silhouette, wenn die Datei nach dem Scannen ver\u00e4ndert wurde, wenn die Datei einen neueren Urheberrechtsvermerk tr\u00e4gt, wenn ihre Seite eine Lizenz angibt, die diese Website noch nicht nachweisen kann, wenn ihre Seite sagt, dass die Tafel einen anderen Vogel zeigt, oder wenn beim Zuschneiden auf die Karte ein heller Vogel mit dem Papier verloren geht. Tafeln aus B\u00fcchern im Internet Archive, deren Vogel in einer gemalten Szene steht, werden vorerst zur\u00fcckgehalten."
     },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Gemeinfrei: Wer die Tafel schuf, starb vor mehr als 100 Jahren"
@@ -6459,6 +6453,45 @@
       "Translated": null
     },
     "\u00d7": {
+      "Translated": null
+    },
+    "May Google Analytics count your visit too?": {
+      "Translated": "Darf Google Analytics deinen Besuch auch z\u00e4hlen?"
+    },
+    "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
+      "Translated": "Jeder Besuch wird ohne Cookies von GoatCounter gez\u00e4hlt: die Website, von der du kommst, und dein Land."
+    },
+    "It also counts the kind of page you open and each {name} game started and finished.": {
+      "Translated": "Gez\u00e4hlt werden auch die Art der Seite, die du \u00f6ffnest, und jede begonnene und beendete {name}-Partie."
+    },
+    "Every game is counted without cookies at its start and its end, with the puzzle's number alone.": {
+      "Translated": null
+    },
+    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
+      "Translated": null
+    },
+    "Edited for Wingsearch: {what}": {
+      "Translated": null
+    },
+    "recut": {
+      "Translated": null
+    },
+    "frame removed": {
+      "Translated": null
+    },
+    "background removed": {
+      "Translated": null
+    },
+    "edges softened": {
+      "Translated": null
+    },
+    "Edited for Wingsearch: painted scene removed.": {
+      "Translated": null
+    },
+    "Where a credit says \"painted scene removed\", the bird stood in a painted scene and the scene around it was left out as the plate was cut to the card; no outline was marked for it.": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
       "Translated": null
     }
   },

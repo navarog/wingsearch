@@ -10,7 +10,9 @@ npm run test:e2e                 # Playwright, Chromium, desktop 1280x800 and ph
 ```
 
 [smoke.spec.ts](smoke.spec.ts) checks that cards render;
-that a first visit shows the cookie banner and sends nothing to an analytics host while it waits;
+that a first visit shows the cookie banner,
+with the line that says what is counted of every visit where the build counts visits,
+and sends nothing to an analytics host while it waits;
 that accepting requests the GA4 tag exactly once (and once more on the next visit) and declining requests nothing,
 then or after a reload;
 that a search finds Osprey and clearing it restores the list,
@@ -26,9 +28,118 @@ Google's font hosts included;
 the only ones a page may even attempt are the analytics tag's after Accept,
 and the accept test asserts the tag really tried to load,
 so the block is what stopped it.
+The count without cookies is no exception to that:
+the site sends it under its published name alone,
+so a build served here asks the counter for nothing,
+and a test in which it did would fail as for any other host.
 
 [own-origin.spec.ts](own-origin.spec.ts) is about the fonts, which the site serves itself.
 On a first visit, with the filter panel open and then on a card's page, every request made while the cookie banner waits must be to the site.
+Its first test shows the build under the published name,
+as count.spec.ts does,
+because there one request does leave the site:
+the count of the visit,
+once for each page that is loaded,
+and nothing else to the counter or to any other host.
+What the count is follows the build's two count lines: with a views address also the view of each page, and with no visits address nothing.
+
+[count-lines.ts](count-lines.ts) is where the tests learn what the build under test counts.
+It reads the two lines of the build's `index.html` (`<meta name="count-visits">` and `<meta name="count-views">`),
+once,
+and says what a build with those lines asks the counter for and what its pages say:
+the heading of the cookie question (`QUESTION`),
+the line about the count in the question and the footer,
+whether Birdle's sheets have their sentence,
+and the requests of a page that is loaded,
+a page that is opened and a game of Birdle.
+Each line is a switch of the site,
+and the tests follow the lines as they follow the flag of the Fan Art Pack filter:
+**a test that looks for the cookie question takes its heading from there and never writes it out**,
+and a test of what the build itself sends or says asks there.
+So no test changes when a line does.
+To try a state the build does not have, change the line in `src/index.html`, build, and run the suite.
+
+[count.spec.ts](count.spec.ts) is about the count without cookies (`src/app/count.service.ts`):
+one request to the counter when a page is first seen,
+for every visitor,
+whatever they answered about Google Analytics.
+The site counts only under its published name,
+so [count-stand-in.ts](count-stand-in.ts) shows the build under that name:
+the browser asks for `https://navarog.github.io/wingsearch/…`,
+every such request is answered from the local server that serves the build,
+and a request to a count address is answered by the stand-in and written down with its method,
+its fields,
+every header and its body.
+The live site and the counter are never asked.
+The page is handed stand-in addresses in place of the two lines of the build (`<meta name="count-visits">` and `<meta name="count-views">`),
+so that a test can have the views address set,
+which the build ships empty;
+the tests of the build as it is leave the lines alone and hold the build to what count-lines.ts says of them.
+What is sent:
+a first visit is one `POST` to the visits address with the path `/` and the mark of an automated browser,
+with no body,
+no `Cookie` and no `Referer` header (a cookie for the counter's host is put into the browser first),
+and nothing is kept:
+the stand-in's answer tries to set a cookie,
+and a second test shows that the same answer does leave that cookie when a request asks for cookies to be kept.
+A visitor who declines and one who accepts are counted the same, field for field, with only the answer kept, and nothing of the count in what Google's tag is given.
+With a views address a walk through the list,
+cards,
+the rules question page and Birdle is exactly the views of the pages that were opened,
+and none for closing a card;
+seven cards opened within a quarter of a second leave no more than four requests in any second.
+The build as it is sends what its two lines say and nothing else,
+through a walk of every kind of page and a game of Birdle:
+with the visits address alone the visit,
+to the site's own address,
+and nothing for a page view or a game;
+every page it serves has the same two lines,
+each empty or the one address it is for,
+and a request to the real address is refused before it leaves where no stand-in answers for it.
+The title of that group says which state the build is in.
+Nothing is counted on a local address, under another name, inside a frame, with no visits address (the pages then say nothing of a count), or while the page is hidden.
+What is never sent:
+a made-up word in `find`,
+`q`,
+`plain`,
+`ask`,
+an unknown parameter,
+the fragment and an unknown path is in no request's address or headers;
+typing,
+filters,
+Back and Forward,
+a page shown again and the cookie question's answers add no request;
+and of the page a visitor came from the count holds the host,
+tried from a page of another site that hands on its whole address,
+from a sister site and from the site itself.
+A counter that refuses,
+answers with an error or with 429,
+or never answers leaves the page working,
+with no uncaught error and no rejection and nothing sent twice;
+the console holds exactly one "Failed to load resource" line for each refused or failed count and nothing else,
+which is the browser's own line and cannot be switched off,
+and none when the counter never answers.
+Two tests let the service worker register:
+the count then leaves through the worker with the same method,
+address and headers,
+and behind the worker a counter that cannot be reached is a 504 the worker answers with,
+one console line again.
+The last groups hold the words to what is sent (on the build as it is,
+handed a visits address alone,
+both addresses and none,
+in three of the translated languages,
+and no link to the counter anywhere) and the question on a first visit at 1280x800,
+1000x800 and 390x844:
+its buttons and the two links under it each take a press at their middle and near both ends,
+the question is inside the window,
+and its line about the count ends above the falcon.
+The footer's line is held to lines alike in length at 1280, 1000 and 720px, so that it does not end on one word alone.
+With a views address the how-to-play sheet of Birdle still shows all it says on the phone, with its sentence about the count on two lines.
+With no visits address the question is the box it always was at those three sizes:
+347 by 200px,
+its buttons and the links taking their presses,
+its four texts held to the picture under them,
+and the list where it was once the question is answered.
 Jost,
 Open Sans,
 Pangolin and Material Icons must each be declared by `@font-face` rules that name the site's own files,
@@ -695,10 +806,24 @@ the Archive as the link to the leaf,
 and the ground with what it has beside it;
 the bird's row in the list must say the same.
 The Acorn Woodpecker's credit also follows a late language file, and its page is opened with nothing chosen, where it must have no plate.
+The American Coot's plate is one whose painted scene was left out:
+its credit must say "Edited for Wingsearch: painted scene removed." right under the artist,
+the work and the year,
+in letters no smaller than the line about the scan,
+on the page and in the bird's row of the list;
+the rows of the list that say it must be exactly the plates whose credit in the build's file says that the scene was left out,
+and no such plate may have the line of a plate that was edited after the cut as well.
+The Acorn Woodpecker's credit,
+which is of a plate that was edited after the cut,
+must have that line and not this one,
+and the American Robin's,
+which was cut from its paper and nothing else,
+must have neither.
 With the cookie question unanswered,
 at 1280x800,
 1000x800 and 390x844,
-every line of that credit,
+every line of the Acorn Woodpecker's credit and of the American Coot's,
+the line about the edit of each among them,
 its link and its button,
 and every line of the bird's row in the list are hit at their middle,
 line by line,
@@ -816,6 +941,31 @@ under the plate and in the list,
 the question is still there and no cookie was written.
 With the silhouettes chosen, the Avocet's page has no plate and asks for no plate picture and no credits file.
 
+[plates-edited.spec.ts](plates-edited.spec.ts) is about the plates that this site edited after they were cut to the card (`scripts/plates/style/`).
+With the plates chosen,
+the page of each of the six that were edited first has under its plate,
+after the line about the scan and before the ground,
+the line "Edited for Wingsearch:" with what was done,
+which is what the build's file of credits says of that plate;
+the line lies inside the credit,
+and the card and the plate's place are painted with the pack's file of that bird.
+The three plates that were looked at with them and left as they are have no such line.
+The credits list has the line in the rows of those six,
+in as many rows as the build's file of credits has edited plates and in none of the three,
+and says above its rows what was done to some plates and how,
+and after that,
+in the same paragraph,
+that a painted scene was left out by the cut where a credit says "painted scene removed".
+The spec types no list of all edited plates, so a plate that is edited later changes nothing in it.
+In German, Polish and Japanese the line reads as the language file has it, under the plate and in the list, which is in English until a translator has the rows.
+With the silhouettes chosen, the page of an edited plate has no plate, says nothing of an edit and asks for nothing of the pack.
+That every line of such a credit takes a press at its middle on a first visit (at 1280, 1000 and 390px),
+that nothing moves when the credit arrives late,
+and that the room held for a credit is enough for the longest one,
+which is an edited plate's,
+is in [plates.spec.ts](plates.spec.ts),
+on the Acorn Woodpecker's plate.
+
 [plate-frame.spec.ts](plate-frame.spec.ts) is about the frame of the plate on a card's page, which has the shape of the bird and not of the picture (`src/app/page-plate/plate-frame.ts`).
 A browser reads every plate of the build and the box of its pixels that are not fully transparent has to be the box the build ships for it,
 which `scripts/plates/plate-boxes.mjs` measured from the file's bytes without a browser.
@@ -830,6 +980,8 @@ the picture must be whole and in its own shape,
 and the bird must stand in the middle with its margin,
 by where the picture lies in the frame and again by the pixels of a screenshot of the frame that are not white;
 nothing may scroll sideways and the credit must begin right under the frame.
+The screenshot is read in the pixels of the device, of which the phone has three to a CSS pixel each way: scaled down to CSS pixels, a hard dark edge shows a row further out than it is drawn.
+One of the nine is a plate this site edited, whose perch fades where it was cut: by the pixels it ends where the fade is too faint to tell from the frame's white, which the spec says for that plate.
 A screenshot of an element begins at the whole pixel at or before the element's corner,
 and the frame's corner lies on whatever part of a pixel the text above it puts it,
 so the test counts that part of a pixel into where it looks for the bird;
@@ -1201,6 +1353,33 @@ by the bar's way back and by Back.
 Every hit must name the puzzle's plain address and its title, the stand-in must have heard of no change of the address, and no hit may hold a bird's name or the mark of the card's history entry.
 Each of these ends by making the stand-in speak.
 
+The group after it is about the count without cookies, with the counter's stand-in of count.spec.ts and a views address set, which the build ships empty.
+For a visitor who has not answered and for one who declined,
+a game that is won is one `wingsearch-birdle-start-<number>` at the first guess and one `wingsearch-birdle-finish-<number>` at the end,
+with the number the page shows:
+none for opening the page,
+for typing,
+for the two sheets,
+for a later guess,
+a hint,
+a share,
+or for a page loaded again in the middle of the game or after it.
+A game lost after eight guesses and a game given up, on the next day with the page left open, are each one start and one finish, under the new day's number.
+Every request is the path or one of those fixed names with the two marks the counter reads,
+and holds no bird,
+no typed letter,
+no number of guesses and no result;
+the browser keeps the game and,
+where one was given,
+the answer about cookies,
+and the game's record has no mark of anything sent.
+After Accept Google's tag gets its events as before and the count the same two.
+With storage refused the game is played and counted;
+after "Clear my results" the day's game played again on the same page is no second start or finish,
+and a game whose results were cleared half-way and that is then played to its end is the one start and its finish;
+and two browsers with one name are two starts and two finishes,
+each marked as an event and none with `ns`.
+
 [daily-card.spec.ts](daily-card.spec.ts) is a bird's card opened over the puzzle.
 A guess's row has one button,
 which holds the bird's picture and is named "Open the card of" and the bird;
@@ -1514,7 +1693,11 @@ A view that still differs is shot again, up to three times, and the closest pair
 Comparing a build with itself reports 0 of 12 views changed.
 
 Like the smoke tests, it refuses every request that leaves the site, so it reaches no other server.
-None of the twelve views accepts cookies, so a page has no reason to ask another host for anything, the analytics hosts included.
+None of the twelve views accepts cookies,
+and both builds are shown at a local address,
+where the count without cookies is not sent,
+so a page has no reason to ask another host for anything,
+the analytics hosts included.
 When a page of either build does,
 the request is named under its view in the report and in `summary.md`,
 and the script ends with an error once the report is written:

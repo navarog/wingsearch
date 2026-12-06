@@ -2,6 +2,7 @@ import { BrowserContext, Locator, Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, openFilters, ANALYTICS } from './fixtures'
 import { flatPicture } from './made-up-plate.mjs'
 import { LICENSED_CREDIT, LICENSED_ID } from './made-up-licensed-plate.mjs'
+import { QUESTION } from './count-lines'
 
 // A historical plate whose scan is under a licence that asks for credit (src/app/plates/,
 // src/app/page-plate/, scripts/plates/), in the real build. The credit under the plate on the
@@ -65,7 +66,7 @@ const rowOf = (page: Page, bird: string) =>
  * The question about counting the visit, which a first visit has not answered. By its place in the
  * page and not by its role: behind an open dialog everything else is hidden from a screen reader.
  */
-const question = (page: Page) => page.locator('app-consent', { hasText: 'May we count your visit?' })
+const question = (page: Page) => page.locator('app-consent', { hasText: QUESTION })
 const outside = (baseURL: string) => (url: string) => /^(https?|wss?):/.test(url) && !url.startsWith(new URL(baseURL).origin)
 
 /**
