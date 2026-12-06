@@ -142,6 +142,18 @@ const BUNTING = {
   facts: [(say => say(RIGHTS_NONE)) as Fact],
   scan: 'https://archive.org/details/magasindezoologi12pari/page/n126/mode/1up',
 }
+// Published in Washington in 1859, on a plate that letters no name of anyone: the credit says
+// "artist not named" where the artist's name stands, in every language, and the plate stands on
+// the year and the place.
+const FINCH = {
+  id: 65,
+  credit: 'artist not named · Reports of Explorations and Surveys · 1858–1859',
+  scanBy: 'MBLWHOI Library',
+  ground: 'Public domain: published in the United States before 1929',
+  detail: '',
+  facts: [] as Fact[],
+  scan: 'https://archive.org/details/reportsofexplora10unit/page/n636/mode/1up',
+}
 // A plate from a book whose bird stood in a painted scene. The scene was left out when the plate was
 // cut to the card, which is an edit of the plate, and the credit says so in a line of its own, under
 // the artist, the work and the year. (It is not one of the plates that were edited after the cut,
@@ -837,19 +849,20 @@ for (const language of ['en', 'de'] as const) {
 }
 
 // The plates from books at the Internet Archive, as the build ships them: one for each way such a
-// credit says why its plate is in the public domain, and one whose source states no rights. Under
-// the plate on the bird's page and in the bird's row of the list, the same words, in both languages.
+// credit says why its plate is in the public domain, one whose source states no rights and one whose
+// plate names no artist. Under the plate on the bird's page and in the bird's row of the list, the
+// same words, in both languages.
 for (const language of ['en', 'de'] as const) {
   test(`a plate from a book at the Internet Archive: its credit says why it is public domain, on its page and in the list (${language})`,
     async ({ page, context, baseURL, request }) => {
-      test.setTimeout(120_000)
+      test.setTimeout(150_000)
       const words = await wordsOf(request, language)
       if (language !== 'en')
         for (const text of [CROW.ground, RIGHTS_NOTICE, RIGHTS_NONE]) expect(words(text), `the German for "${text}"`).not.toBe(text)
       const seen = watch(context)
       await withPlates(context, baseURL, language)
 
-      const birds = [OWL, CROW, WOODPECKER, BUNTING]
+      const birds = [OWL, CROW, WOODPECKER, BUNTING, FINCH]
       for (const bird of birds) {
         const dialog = await openCard(page, bird.id)
         await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))

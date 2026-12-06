@@ -24,7 +24,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 ## What the pack holds
 
 <!-- numbers -->
-The pack holds 487 plates: 451 birds and 36 hummingbirds; 408 are files of Wikimedia Commons and 79 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 24 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 263 credits name who the scan comes from.
+The pack holds 488 plates: 452 birds and 36 hummingbirds; 408 are files of Wikimedia Commons and 80 are leaves of books at the Internet Archive. The scans of 35 of them are under a licence that asks for credit, 35 under CC BY 2.0 and 0 under CC BY-SA 4.0, and their credits name it. 10 of the leaves were cut with their painted scene left out, and their credits say that they were edited. 24 more have a record and are held back: 9 whose file was changed after the scan was made, 2 whose file carries a copyright notice, 1 whose page states a licence without saying clearly whom it asks to be named, 1 whose page states a licence that its record does not credit yet, 1 whose page says that the plate shows another bird, 7 whose cut loses a pale bird with the paper, 2 whose bird cannot be taken out of its painted scene whole, and 1 whose cut with the painted scene left out is not in the pack yet. 264 credits name who the scan comes from.
 <!-- /numbers -->
 `import-plates.py --check` prints the count, and `test/plates.test.mjs` fails when this paragraph
 no longer agrees with the records.
@@ -189,12 +189,13 @@ The record of such a plate is the same record, read from other files:
   beside a quoted "del." line would pass.
 - **The name the plate prints is what ties the plate to the card, and an old book prints old
   names.** Where the printed words hold the card's English name or its scientific name, that is
-  the tie. Where they hold neither (47 of the plates from books that have a record: an older
+  the tie. Where they hold neither (48 of the plates from books that have a record: an older
   genus, an older English or a French name, a species word of another gender, or a name that is no
   longer the bird's at all), the plate has a line under `species` in `decisions.json` that says
-  which name ties it to the bird and where that name stands. For 27 of them the name is not on the
+  which name ties it to the bird and where that name stands. For 28 of them the name is not on the
   plate, and the record quotes it under `read.name` from a text in the fetch table: the heading
-  or the list of names of the plate's account in the same volume, and for eight plates a second
+  or the list of names of the plate's account in the same volume, for one plate the volume's list
+  of illustrations (Cassin's Finch's, card 65, below), and for eight plates a second
   book (Gould's own *Handbook to the Birds of Australia* of 1865 for Lewin's Honeyeater, whose
   plate prints *Ptilotis chrysotis*; Cassin's *Illustrations* for the Pacific Sea-Eagle, whose
   plate in Temminck is headed *Falco leucopterus*; and the British Museum's *Catalogue of the
@@ -208,6 +209,16 @@ The record of such a plate is the same record, read from other files:
   the Savanna Hawk, whose plate in Temminck is lettered *Buse roussâtre* and whose account
   there is headed *Falco rutilans*, in an account whose list of names has the card's
   *Buteogallus meridionalis*).
+  Cassin's Finch's plate (card 65), in vol. X of the *Reports of Explorations and Surveys*, prints
+  no name of a bird at all: it is lettered "Birds — Plate XXVII." with "Fig. I" and "Fig. II"
+  beside its two birds. What ties it is the volume's own list of illustrations, which gives
+  Plate XXVII, Fig. 1, as *Carpodacus cassinii*, Baird, quoted under `read.name` from the text of
+  the scan: the species word of the card's *Haemorhous cassinii* under another genus. A reader
+  who has the cut, the scan and the card's names alone cannot have that tie, and one such reader
+  held the plate for its name alone; a tie in print that the record quotes answers that, and the
+  look at a cut beside its scan is about the cut and the picture. That *Carpodacus cassinii* and
+  the card's bird are one rests on a page of Wikimedia Commons that is not among the fetched
+  files, and the line under `species` says so.
   Of the lines, 20 also say that Wikidata lists
   an old name as a synonym of the species; that was read in Wikidata's entries on 3 December
   2026, the entries are not among the fetched files, and no script reads them: the test holds
@@ -246,7 +257,7 @@ The ground says what must be true. The record says where that was read.
 |---|---|---|---|
 | `artist` | everyone the source names as an artist of the plate died more than 100 years ago | 416 | `evidence.last` and `evidence.died`: who died last, and the year, 1925 or earlier. `evidence.names`: how every name the source gives is accounted for (below). `read.died`: the words that give each person's year of death |
 | `before-1870` | the plate was made before 1870, and the source states that its author died more than 100 years ago | 18 | a `date` whose latest year is before 1870, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
-| `us-before-1929` | the plate was published in the United States before 1929 | 27 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
+| `us-before-1929` | the plate was published in the United States before 1929 | 28 | a `date` whose latest year is before 1929, the same year in `evidence.latest`, and `evidence.publishedIn`: `"United States"`. For a book, `read.publishedIn` quotes the record's publisher field, and the import looks in those words for the place: New York, Philadelphia, Washington or Boston (a book from another city of the United States needs its city added to `PLACE_IN_THE_UNITED_STATES` first) |
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 18 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 8 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, and the same year in `evidence.latest` |
 
@@ -557,13 +568,15 @@ its own, "Painted scenes" below, and is not counted in this table):
 | Cassin, *Illustrations of the Birds of California, Texas, Oregon, British and Russian America* (1862) | the plates are printed on a tint block, whose edge the cutter takes for a drawn line. Five were cut from a box set just inside the block (`box`, in pixels of the page); the sixth is bound sideways, was turned, and needed no box |
 | Temminck, *Nouveau recueil de planches coloriées d'oiseaux*; Des Murs, *Iconographie ornithologique*; Spix, *Avium species novae* | as they are |
 | *Magasin de Zoologie*, second series (one plate, the Orange-Breasted Bunting's, card 656) | with a larger `minArea` (0.02): the cutter's own number kept two strips of the page's edge |
+| *Reports of Explorations and Surveys*, vol. X (one plate, Cassin's Finch's, card 65) | the plate has two figures of two kinds of bird: a box around the lower one, which ends under the upper bird's feet. `threshold` 28, because with the cutter's own number a patch of the pale belly went with the paper, and `holeArea` 0.0025, which opens a triangle of bare paper between twig, leg and belly |
 | Fisher, *The Hawks and Owls of the United States*; Sharpe, *Monograph of the Paradiseidae*; Buller, *A History of the Birds of New Zealand* (one plate each, all three held back) | as they are |
 | *The Book of Birds* (one plate, held back) | the page has four pictures: a box around the one of the card's bird |
 
 `threshold`, `minArea` and `holeArea` are the cutter's own three numbers. No plate of the first
 import needed another value than the cutter's own, and of the plates from books that were cut
-plainly three did: the Dickcissel's and the European Goldfinch's, each a smaller `holeArea`, and
-the Orange-Breasted Bunting's, a larger `minArea` (the table above). The plates whose painted scene was left out have settings of their own ("Painted
+plainly four did: the Dickcissel's and the European Goldfinch's, each a smaller `holeArea`, the
+Orange-Breasted Bunting's, a larger `minArea`, and Cassin's Finch's, a `threshold` and a
+`holeArea` (the table above). The plates whose painted scene was left out have settings of their own ("Painted
 scenes", below).
 
 A file of Wikimedia Commons that was found by the bird's name is a scan as someone uploaded it:
@@ -684,6 +697,19 @@ the throat. "gr. nat." beside the foot and the caption are not in the cut. The c
 journal is the Jean Gabriel Prêtre of Temminck's plates, so the name stays as it is lettered.
 It is the first plate of the pack whose source states no rights ("What a ground can have beside
 it", above).
+
+Cassin's Finch's plate (card 65), a leaf of vol. X of the *Reports of Explorations and Surveys*
+(Birds, Plate XXVII), was cut on 6 December 2026 and looked at in the same way. The cut is the
+lower figure alone, so the two twigs end straight at the top, where the box ends. A speck of
+paper stays between the toes on the right twig (about 24 pixels of the 446 by 684); the two
+closed-in parts of the belly, which are smaller than the triangle that was opened, stay filled.
+A look at the scan with every pixel the cut leaves out painted over found the finch whole, the
+pale belly with it, and "Fig. I" out. The plate letters no name of anyone, so its credit says
+"artist not named" ("A plate can name nobody", above): it is the first plate of the pack with
+that credit. Its record has no `pageSays.artist`, which most records of leaves repeat the
+plate's line of artists in, and its entry under `read.name` that is marked `"on": "plate"` is
+the plate's number and the label of the figure, by which the list of illustrations names the
+bird, and no name.
 
 The plates found by the bird's name were looked at in the same way, each twice, and their
 pictures were then searched for paper kept as picture ("The plates found by the bird's name",

@@ -275,6 +275,8 @@ It also runs `scripts/plates/import-plates.py`,
 which is the rule:
 on the committed record,
 on records changed so that each rule in turn is broken (the message has to name the field),
+on a record whose credit is changed to "artist not named",
+which is refused without the quoted lettering of its plate and beside the ground that rests on the artist and taken otherwise,
 a licence with NC or ND,
 a licence that is not listed,
 a ported one,
@@ -485,8 +487,9 @@ with no cookie written and the question still there at the end;
 a made-up plate from a book at the Internet Archive,
 whose credit names the library that scanned it and that source,
 and a second one whose credit says when its painter died and that the source states no rights;
-four plates from books as the build ships them,
-one for each way such a credit says why its plate is in the public domain and one whose source states no rights,
+five plates from books as the build ships them,
+one for each way such a credit says why its plate is in the public domain,
+one whose source states no rights and one whose plate names no artist,
 on the page and in the bird's row of the list,
 in two languages;
 a plate whose painted scene was left out,
@@ -4080,11 +4083,11 @@ What keeps them out of the site, and in a local build:
 ### The historical plates
 
 One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
-487 public-domain plates from old bird books (451 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
-14.8 MB,
+488 public-domain plates from old bird books (452 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
+14.9 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
-a plate for 487 of the 747 bird and hummingbird cards (65.2%).
-408 are files of Wikimedia Commons and 79 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
+a plate for 488 of the 747 bird and hummingbird cards (65.3%).
+408 are files of Wikimedia Commons and 80 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 24 plates have a record and are held back ("A plate can be held back" below).
 Chosen,
@@ -4134,11 +4137,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `assets/data/plates.json` (157 kB, 14 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
   The credit is the caption of `app-page-plate` (see "A bird's page"):
-  artist · work · year (40 of the 487 show no work,
+  artist · work · year (40 of the 488 show no work,
   all of them files of Wikimedia Commons:
   one is shown only where the record quotes a fetched page for the title,
   and the pack makes no title out of a page's citation of a book or a journal,
-  which is all most of them have),
+  which is all most of them have;
+  where a plate's own lettering names nobody who drew it the artist's place says "artist not named",
+  which the import takes only where the record quotes the lettering that was read on the plate and the ground asks for no artist),
   "Edited for Wingsearch: painted scene removed." where the plate's scene was left out (`scene` in `plates.json`, `.scene-removed` in both templates),
   one line for where the scan is from,
   where the scan is under a licence that asks for credit one line for that (see "A licence that asks for credit"),
@@ -4164,7 +4169,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and `test/plate-style.test.mjs` to the ones about the edited plates.
   - **Where the scan comes from.**
     Where the page of a scan names the library,
-    museum or other holder the scan comes from (`scan` in `plates.json`, 263 of the 487),
+    museum or other holder the scan comes from (`scan` in `plates.json`, 264 of the 488),
     the line reads "Scan: Biodiversity Heritage Library, via Wikimedia Commons";
     where it names nobody,
     "Source: Wikimedia Commons".
@@ -4355,9 +4360,17 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is what ties the plate to the card.
   `check-fetched.py` finds the first two in the fetched files; the third was read on the fetched picture when the record was written, and no script reads it, which the script says with a count.
   **An old book prints old names.**
-  Where the words a plate prints hold neither the card's English name nor its scientific name (47 of the plates from books that have a record),
+  Where the words a plate prints hold neither the card's English name nor its scientific name (48 of the plates from books that have a record),
   `species` in `decisions.json` has a line that says which name ties the plate to the bird and where it stands;
-  for 27 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume, and a second book for eight cards).
+  for 28 of them the record quotes that name under `read.name` from the text of a scan that is in the fetch table (the plate's account in the same volume,
+  the volume's own list of illustrations for card 65,
+  and a second book for eight cards).
+  Cassin's Finch's plate (65) prints no name of a bird, only its number and "Fig.
+  I": the list of illustrations gives that figure as *Carpodacus cassinii*, the species word of the card's *Haemorhous cassinii* under another genus.
+  A reader who has only the cut,
+  the scan and the card's names cannot have such a tie and may hold the plate for its name alone;
+  the tie in print that the record quotes answers that,
+  and the look at a cut is about the cut and the picture.
   The eight are cards 305 and 466 and the six whose plate the British Museum's *Catalogue of the Birds* enters by book, volume and plate number (55, 70, 98, 119, 316 and 673).
   Three of the six stand there under the card's scientific name.
   The Savanna Hawk's (673), which Temminck's book heads *Falco rutilans*, stands in an account whose list of names has the card's *Buteogallus meridionalis*.
@@ -4410,6 +4423,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   one of the cutter's own numbers (`threshold` where a pale part of the bird went with the paper, `holeArea` where paper was kept between a bird's legs or a white part of the bird was not).
   Two plates from books have a `holeArea` of their own too, the Dickcissel's and the European Goldfinch's, where the first cut kept bare paper that the drawing closes in.
   One has a `minArea` of its own, the Orange-Breasted Bunting's, where the first cut kept two strips of the page's edge.
+  Cassin's Finch's has a box around the lower of its plate's two figures, a `threshold` that keeps the pale belly and a `holeArea` that opens a patch of bare paper.
   A plate whose painted scene was left out has settings of its own (`wash`, `white`, `leaveOut`; see "A painted scene is left out, and the credit says so" below).
   The import takes no 0 for such a number, so the plate that was cut with no gap filled at all (the Rufous Hornero's, card 670) says `1e-07`, from which the cutter makes the same bytes.
   `cut-plate.py --check <folder>` cuts every picture that has a record again from the fetched files and compares the bytes with the record's `picture`,

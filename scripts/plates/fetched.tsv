@@ -1008,3 +1008,6 @@ card_id	what	address	log_time_utc	bytes	sha256
 -	book	https://archive.org/metadata/magasindezoologi12pari	2026-12-05T18:27:39Z	65790	f1096846054cf46a782d21467c7b8cb9a0042974f7342fd7b3101c673bc5b99b
 -	book	https://ia601606.us.archive.org/12/items/magasindezoologi12pari/magasindezoologi12pari_hocr_searchtext.txt.gz	2026-12-05T18:30:52Z	106899	a20d317cffc0fd2e575d025bd6138ef535c83d973fb5385bbdaf0bc649235b3a
 656	rendition	https://ia601606.us.archive.org/BookReader/BookReaderImages.php?id=magasindezoologi12pari&itemPath=%2F12%2Fitems%2Fmagasindezoologi12pari&server=ia601606.us.archive.org&page=n126_w960.jpg	2026-12-06T12:45:00Z	215963	7a1a600d02e5a519fcb94dfbd7f0926830be37a093239b9a2b2eadcb153cfb33
+-	book	https://archive.org/metadata/reportsofexplora10unit	2026-12-05T18:15:38Z	170421	ef39e7b0398187ca8b328af3140e66cd45cbb7561b895893512dcc193e4c9d27
+-	book	https://ia801608.us.archive.org/7/items/reportsofexplora10unit/reportsofexplora10unit_hocr_searchtext.txt.gz	2026-12-05T18:17:07Z	665731	2131698d2031b11bac6192046de8d87e163cc7e5ef19400b65248439c8a6d70a
+65	rendition	https://ia801608.us.archive.org/BookReader/BookReaderImages.php?id=reportsofexplora10unit&itemPath=%2F7%2Fitems%2Freportsofexplora10unit&server=ia801608.us.archive.org&page=n636_w960.jpg	2026-12-06T12:55:01Z	166328	303fee8cfd0b24e4f951681fc86148f4fde0258871993e6f1d99db21b3d338f6
