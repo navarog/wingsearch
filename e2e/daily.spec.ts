@@ -10,7 +10,7 @@ import {
   stored, tabTo, taps, wrongGuessThat, wrongGuesses,
 } from './daily'
 import { test, expect, expectPath, openFilters, searchBox, tiles } from './fixtures'
-import { QUESTION } from './count-lines'
+import { COUNTS, QUESTION } from './count-lines'
 
 // Birdle, the daily puzzle at /birdle: played through the way a visitor plays it, at
 // both sizes, with the page's clock held at a day so the bird is known. The guard of fixtures.ts
@@ -920,7 +920,9 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
   // that row is in the foot of the room the closed panel keeps free, so the cards start where they
   // start without the links. With the question unanswered they start lower, by what the question
   // with its line about the count is taller than that room leaves it, and go up by that at the
-  // answer, in one step (question-leaves.spec.ts holds the step). On a phone the two do not fit side
+  // answer, in one step (question-leaves.spec.ts holds the step). A build that counts nothing has no
+  // such line (count-lines.ts says which this build is): its question is as tall as the room leaves
+  // it, and the cards stay where they are at the answer. On a phone the two do not fit side
   // by side: they are two rows of 48px, the cards start that much lower than without them, and move
   // up at the answer by what the question took.
   for (const [width, height, phone] of ON_THE_LIST.filter(([wide]) => wide !== 960)) {
@@ -964,8 +966,10 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
       expect(answered.card - answered.without, 'what the links cost the cards once the question is answered').toBe(rows)
       expect(later, 'a later visit against the page just after the answer').toEqual(answered)
       // The cards move up at the answer: on a phone the question was in the flow above the links, and
-      // on a desk it was taller than the room it leaves.
-      expect(asked.card, 'the cards move up at the answer').toBeGreaterThan(answered.card)
+      // on a desk it was taller than the room it leaves, by its line about the count. Without that line
+      // it is as tall as the room, and the cards do not move.
+      if (phone || COUNTS.visits) expect(asked.card, 'the cards move up at the answer').toBeGreaterThan(answered.card)
+      else expect(asked.card, 'the cards stay where they are at the answer').toBe(answered.card)
     })
   }
 
