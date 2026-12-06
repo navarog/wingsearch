@@ -738,6 +738,7 @@ masks:
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
 | Common Kingfisher (84) | the plate's vignette of water, reeds and a far bank stood as a block behind the bird, with a straight lower edge: the scene is taken away, and the bird stays on the branch it stands on | background removed |
 | Ruddy Shelduck (426) | a painted scene of sky, water, grass, a tree and a bank stood as a block behind the bird, with a scale fraction printed on the rock, and the cut had taken the white wing patch for paper: the scene is taken away, the bird's own mask stands, so the wing patch shows as the scan has it, and the rock the bird stands on fades before the fraction and at its base | background removed, edges softened |
+| Sri Lanka Blue-Magpie (434) | the cut ended a large leaf's side and the branch's end on one straight upright line at the right of the picture: both fade there | edges softened |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
 American Crow (6) and the American Robin (11). They have no `edit` and their files are the files
