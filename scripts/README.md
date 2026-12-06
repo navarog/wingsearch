@@ -250,6 +250,12 @@ works on local files and asks no server for anything. `test/bird-art.test.mjs` h
 pictures, their records and the card data to each other, and `e2e/bird-art.spec.ts` runs the
 commands on shapes it draws when it runs.
 
+The form itself is `.github/ISSUE_TEMPLATE/bird-art.yml`. `form.mjs` reads the issues it makes,
+so the two are one contract (the fields' ids, labels, order and kinds, the two licences, the
+three boxes), and `test/bird-art-form.test.mjs` fails when one side changes without the other.
+`issue-form.mjs` is that test's reader of the form: the repository has no YAML library, so the
+form is written in a small part of YAML and the reader refuses the rest.
+
 ## [daily/](daily/) — the daily puzzle's schedule and words
 
 `pin-schedule.mjs` writes `src/app/daily/daily-schedule.pinned.json`: the bird of each of the
