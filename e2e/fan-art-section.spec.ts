@@ -1,4 +1,5 @@
-import { BrowserContext, Page } from '@playwright/test'
+import { readFileSync } from 'node:fs'
+import { Browser, BrowserContext, Page } from '@playwright/test'
 import { test, expect, expectPath, pressesMissed, searchBox, birdTile, openFilters } from './fixtures'
 import { events, leave, visitor } from './analytics-stand-in'
 import { flatPicture } from './made-up-plate.mjs'
@@ -12,20 +13,27 @@ import { type Shift, watchThePage } from './page-watch'
 // site's owner, 6 Dec 2026: such a bird's part was a small heading and a credit, and looked empty).
 // Where that pack's card has another beak, the page says so with the card's facts, under the fold.
 //
-// The players' pack is empty, so a player's picture here is made up: the test answers the request
-// for the file of records and for the picture itself, with a record of somebody who does not exist
-// and a picture of one flat colour that is made when the test asks for it. Neither is a file.
+// What a player's credit says, and what the part does while the players' file is on its way, is
+// tried with a players' file the test makes up: it answers the request for the file of records and
+// for the picture itself, with a record of somebody who does not exist and a picture of one flat
+// colour that is made when the test asks for it. Neither is a file.
+// A test that reads the players' file the build has does not name its bird: it finds one by what
+// the build has of it (`KINDS`, below), so that a player's picture of any bird can be taken in by
+// one green commit.
 // No test follows the link to the form: every request that leaves the site is refused (fixtures.ts).
 
 interface Card { id: number, name: string }
+// The birds the tests name, and what each is by the card data and the indexes of Robbie's drawings
+// and of the plates. A test names a bird where it answers the request for the players' file
+// itself, so that what the build has from players does not reach it, or where a player's picture
+// of the bird would change nothing in what it holds (the link to the form, the card's own picture).
 // Robbie has drawn it. The Fan Art Pack has no card of it; the historical plates have one.
 const REDSTART: Card = { id: 10, name: 'American Redstart' }
-// A card of the Fan Art Pack whose beak faces the other way, and no picture: the part says that there
-// is nothing yet, and the beak is told with the card's facts. An apostrophe in the name.
+// A card of the Fan Art Pack whose beak faces the other way, and no drawing by Robbie. An apostrophe in the name.
 const BOOBY: Card = { id: 263, name: 'Abbott\'s Booby' }
 // The bird that gets the made-up player's picture. A letter outside the plain Latin ones; a plate.
 const KERERU: Card = { id: 300, name: 'Kererū' }
-// Nothing: no drawing, no card in the pack, no plate.
+// No drawing by Robbie, no card in the pack, no plate.
 const WIGEON: Card = { id: 618, name: 'Chiloé Wigeon' }
 // Robbie's drawing, a card in the pack and a plate: with a made-up picture, every kind of picture at once.
 // Its page goes on after the fan art: it is one of the few birds with the part about the bird itself.
@@ -33,7 +41,8 @@ const WOODPECKER: Card = { id: 2, name: 'Acorn Woodpecker' }
 // The same kinds of thing, on a page that ends with the fan art.
 const AVOCET: Card = { id: 3, name: 'American Avocet' }
 const WOODSTAR: Card = { id: 2000, name: 'Amethyst Woodstar' }
-// A card of the Fan Art Pack with a ruling that links to the Common Moorhen's card, which has nothing.
+// A card of the Fan Art Pack with a ruling that links to the Common Moorhen's card, which has no
+// drawing by Robbie and no card in the pack.
 const KINGFISHER: Card = { id: 27, name: 'Belted Kingfisher' }
 const MOORHEN: Card = { id: 88, name: 'Common Moorhen' }
 const ANATOMIST: Card = { id: 1000, name: 'Anatomist' }
@@ -57,6 +66,70 @@ async function players(page: Page, pictures: Record<number, Made>) {
   // The size the import stores a player's picture at, in one colour.
   await page.route(PICTURE, route => route.fulfill({ contentType: 'image/webp', body: flatPicture(680, 1020, [91, 127, 154, 255]) }))
 }
+
+// ---- the birds of the build ----
+
+// A test that leaves the players' file to the build is about a kind of bird: one with Robbie's
+// drawing alone, one with a picture from a player, one with nothing. Which birds are of a kind
+// changes with every picture that is taken in, and a test that named its bird without a picture
+// failed in the commit that brought that bird's first picture. So such a test takes the first bird
+// of its kind, by what the build has of it in the files the site reads: the card data, the indexes
+// of Robbie's drawings and of the plates, and the players' records.
+// Where the build has no bird of a kind, the test of that kind is not run and its line says which
+// kind. Today that is a bird with a picture from a player.
+const SITE = process.env.E2E_SITE || 'dist/wingsearch'
+const data = (file: string) => JSON.parse(readFileSync(`${SITE}/assets/data/${file}`, 'utf8'))
+type Row = Record<string, unknown> & { id: number }
+const ROWS: Row[] = [...data('master.json'), ...data('hummingbirds.json')].sort((a: Row, b: Row) => a.id - b.id)
+const ROBBIE: Record<string, unknown> = data('extra-assets.json').robbie
+const PLATES: Record<string, unknown> = data('extra-assets.json').plates
+const FROM_PLAYERS: Record<string, Made> = data('community-art.json').pictures
+// Which sides a beak's code names (`LL` and `L` are both the left alone), as the page's line about the pack's beak reads it.
+const sides = (code: unknown) => ['L', 'R'].filter(side => String(code ?? '').includes(side)).join('')
+const bare = (row: Row) => !ROBBIE[row.id] && !FROM_PLAYERS[row.id]
+const inPack = (row: Row) => row.CardType === 'Bird' && !!row['Fan Art Pack?']
+// The pack's card faces one way and the bird's own card the other: the page then draws one beak for each.
+const turned = (row: Row) => inPack(row) && [sides(row['Beak direction']), sides(row['Fan art beak direction'])].sort().join() === 'L,R'
+const nameOf = (row: Row) => String(row['Common name'])
+const KINDS = {
+  drawn: {
+    is: 'bird with Robbie\'s drawing and no picture from a player',
+    fits: (row: Row) => !!ROBBIE[row.id] && !FROM_PLAYERS[row.id],
+  },
+  sent: { is: 'bird with a picture from a player', fits: (row: Row) => !!FROM_PLAYERS[row.id] },
+  turned: {
+    is: 'bird without a picture whose card in the Fan Art Pack faces the other way',
+    fits: (row: Row) => bare(row) && turned(row),
+  },
+  inPack: {
+    is: 'bird without a picture whose card in the Fan Art Pack faces the same way',
+    fits: (row: Row) => bare(row) && inPack(row) && sides(row['Beak direction']) === sides(row['Fan art beak direction']),
+  },
+  nothing: {
+    is: 'bird without a picture and without a card in the Fan Art Pack',
+    fits: (row: Row) => bare(row) && row.CardType === 'Bird' && !row['Fan Art Pack?'],
+  },
+  apostrophe: { is: 'bird without a picture whose name has an apostrophe', fits: (row: Row) => bare(row) && nameOf(row).includes('\'') },
+  otherLetter: {
+    is: 'bird without a picture whose name has a letter outside the plain Latin ones',
+    fits: (row: Row) => bare(row) && /[^\x20-\x7e]/.test(nameOf(row)),
+  },
+  hummingbird: { is: 'hummingbird card without a picture', fits: (row: Row) => bare(row) && row.CardType === 'Hummingbird' },
+}
+type Kind = keyof typeof KINDS
+/** The first bird of each kind, by card id; none where the build has no bird of the kind. */
+const PICK = Object.fromEntries(Object.entries(KINDS).map(([kind, { fits }]) => {
+  const row = ROWS.find(fits)
+  return [kind, row && { id: row.id, name: nameOf(row) }]
+})) as Record<Kind, Card | undefined>
+/** The line of a test that is not run, because the build has no bird of the kind it is about. */
+const noneOf = (kind: Kind) => `not tried: the build has no ${KINDS[kind].is}`
+/** What a card is painted with under each choice of "Bird display": the pack's picture where the pack has one of the bird. */
+const paintedWith = ({ id }: Card): Record<string, string> => ({
+  silhouette: `assets/cards/birds/${id}.webp`,
+  robbie: `assets/cards/${ROBBIE[id] ? 'birds-robbie' : 'birds'}/${id}.webp`,
+  plates: `assets/cards/${PLATES[id] ? 'birds-plates' : 'birds'}/${id}.webp`,
+})
 
 // ---- the page ----
 
@@ -148,28 +221,28 @@ const formLink = async (page: Page) => {
   return { href, page: url.origin + url.pathname, names: [...url.searchParams.keys()], ...Object.fromEntries(url.searchParams), hash: url.hash }
 }
 
-// ---- four birds, each with "Bird display" on the silhouettes and on another choice ----
+// ---- a bird of each kind, with "Bird display" on the silhouettes and on another choice ----
 
-// What each of the four has, and what its card is painted with under each choice. The part is the
-// same under all three: the choice is about the cards.
-const FOUR: { card: Card, what: string, made?: boolean, order: string[], art: Record<string, string>, expects: (page: Page) => Promise<void> }[] = [
+// What a bird of each kind has. The part is the same under all three choices: the choice is about
+// the cards. Four are birds of the build, found by their kind; the fifth is a named bird that gets
+// a made-up picture from a player, so that a player's credit is tried while the build has none.
+interface Shown { kind?: Kind, card?: Card, what: string, order: string[], expects: (page: Page, card: Card) => Promise<void> }
+const EACH: Shown[] = [
   {
-    card: REDSTART, what: 'a bird Robbie has drawn',
+    kind: 'drawn', what: 'a bird Robbie has drawn',
     order: ['H2', 'pictures', 'submit', 'submit-note'],
-    art: { silhouette: 'assets/cards/birds/10.webp', robbie: 'assets/cards/birds-robbie/10.webp', plates: 'assets/cards/birds-plates/10.webp' },
-    expects: async page => {
+    expects: async (page, card) => {
       const { pictures, links, text } = await drawn(page)
       expect(pictures).toEqual([expect.objectContaining({
-        src: 'assets/cards/birds-robbie/10.webp', alt: 'American Redstart, fan art by Robbie', file: '671x1028' })])
+        src: `assets/cards/birds-robbie/${card.id}.webp`, alt: `${card.name}, fan art by Robbie`, file: '671x1028' })])
       await expect(part(page).locator('figcaption')).toHaveText(ROBBIE_CREDIT)
       expect(links[0]).toEqual({ says: 'nightpool', href: 'https://github.com/nightpool', target: '_blank', rel: 'noopener noreferrer' })
       expect(text).not.toContain('No fan art')
     },
   },
   {
-    card: BOOBY, what: 'a bird of the Fan Art Pack, of which the site has no picture',
+    kind: 'turned', what: 'a bird of the Fan Art Pack, of which the site has no picture',
     order: ['H2', 'none', 'submit', 'submit-note'],
-    art: { silhouette: 'assets/cards/birds/263.webp', robbie: 'assets/cards/birds/263.webp', plates: 'assets/cards/birds/263.webp' },
     expects: async page => {
       const { pictures, text } = await drawn(page)
       // The site has no picture of the pack's card, so the part has none and says so: no heading
@@ -186,9 +259,8 @@ const FOUR: { card: Card, what: string, made?: boolean, order: string[], art: Re
     },
   },
   {
-    card: KERERU, what: 'a bird with a player\'s picture (made up)', made: true,
+    card: KERERU, what: 'a bird with a player\'s picture (made up)',
     order: ['H2', 'pictures', 'submit', 'submit-note'],
-    art: { silhouette: 'assets/cards/birds/300.webp', robbie: 'assets/cards/birds/300.webp', plates: 'assets/cards/birds-plates/300.webp' },
     expects: async page => {
       const { pictures, links, text } = await drawn(page)
       expect(pictures).toEqual([expect.objectContaining({
@@ -203,9 +275,27 @@ const FOUR: { card: Card, what: string, made?: boolean, order: string[], art: Re
     },
   },
   {
-    card: WIGEON, what: 'a bird with nothing',
+    // The picture a player sent, as the build has it: its file, at the size the import stores, over
+    // the name of its record, after Robbie's drawing where he has drawn the bird too.
+    kind: 'sent', what: 'a bird with a player\'s picture that the build has',
+    order: ['H2', 'pictures', 'submit', 'submit-note'],
+    expects: async (page, card) => {
+      const sender = String(FROM_PLAYERS[card.id].name)
+      const { pictures, text } = await drawn(page)
+      expect(pictures.map(picture => [picture.src, picture.file])).toEqual([
+        ...(ROBBIE[card.id] ? [[`assets/cards/birds-robbie/${card.id}.webp`, '671x1028']] : []),
+        [`assets/cards/birds-community/${card.id}.webp`, '680x1020'],
+      ])
+      expect(pictures.at(-1).alt).toBe(`${card.name}, fan art by ${sender}`)
+      await expect(part(page).locator('figcaption')).toHaveCount(pictures.length)
+      await expect(part(page).locator('figcaption .by').last()).toHaveText(`By ${sender}`)
+      await expect(part(page).locator('figcaption .terms').last()).toContainText('adapted to fit the card')
+      expect(text).not.toContain('No fan art')
+    },
+  },
+  {
+    kind: 'nothing', what: 'a bird with nothing',
     order: ['H2', 'none', 'submit', 'submit-note'],
-    art: { silhouette: 'assets/cards/birds/618.webp', robbie: 'assets/cards/birds/618.webp', plates: 'assets/cards/birds/618.webp' },
     expects: async page => {
       expect((await drawn(page)).pictures).toEqual([])
       await expect(part(page).locator('.none')).toHaveText('No fan art for this bird yet.')
@@ -213,10 +303,13 @@ const FOUR: { card: Card, what: string, made?: boolean, order: string[], art: Re
   },
 ]
 
-for (const { card, what, made, order: parts, art, expects } of FOUR) {
-  test(`${what}, ${card.name}: the part holds what the bird has, and is the same whatever "Bird display" is set to`,
+for (const { kind, what, order: parts, expects, ...named } of EACH) {
+  const card = named.card ?? PICK[kind]
+  test(`${what}${card ? `, ${card.name}` : ''}: the part holds what the bird has, and is the same whatever "Bird display" is set to`,
     async ({ page, context, baseURL }) => {
-      if (made) await players(page, { [card.id]: record(card) })
+      test.skip(!card, kind && noneOf(kind))
+      if (named.card) await players(page, { [card.id]: record(card) })
+      const art = paintedWith(card)
       const under: Record<string, Awaited<ReturnType<typeof drawn>>> = {}
       for (const choice of ['silhouette', 'robbie', 'plates']) {
         await context.clearCookies()
@@ -229,7 +322,7 @@ for (const { card, what, made, order: parts, art, expects } of FOUR) {
         await expect(part(page).getByRole('heading', { level: 2 })).toHaveText('Fan art')
         expect(await order(page)).toEqual(parts)
         await reach(page)
-        await expects(page)
+        await expects(page, card)
         await expect(submit(page)).toHaveText('Submit your art')
         await expect(part(page).locator('.submit-note')).toHaveText(NOTE)
         under[choice] = await drawn(page)
@@ -305,13 +398,18 @@ test('a bird with a drawing, a player\'s picture and a card in the pack has the 
     expect(frames[1].left >= frames[0].right || frames[1].top >= frames[0].bottom, 'the two places do not lie on each other').toBe(true)
   })
 
-test('a hummingbird card\'s page has the part too, and a bonus card has none', async ({ page, context, baseURL }) => {
+test('a hummingbird card\'s page has the part too', async ({ page, context, baseURL }) => {
+  const card = PICK.hummingbird
+  test.skip(!card, noneOf('hummingbird'))
   await returning(context, baseURL)
-  await open(page, WOODSTAR)
+  await open(page, card)
   await expect(part(page).getByRole('heading', { level: 2 })).toHaveText('Fan art')
   expect(await order(page)).toEqual(['H2', 'none', 'submit', 'submit-note'])
-  expect(await formLink(page)).toMatchObject({ title: 'Bird art: Amethyst Woodstar', bird: 'Amethyst Woodstar', card: '2000' })
+  expect(await formLink(page)).toMatchObject({ title: `Bird art: ${card.name}`, bird: card.name, card: String(card.id) })
+})
 
+test('a bonus card has no such part', async ({ page, context, baseURL }) => {
+  await returning(context, baseURL)
   await page.goto(`card/${ANATOMIST.id}`)
   await expect(dialog(page)).toHaveAccessibleName(ANATOMIST.name)
   await expect(page.locator('app-fan-art')).toHaveCount(0)
@@ -890,10 +988,14 @@ test('after a players\' file that could not be fetched, the cards an open page g
   })
 
 test('a picture that does not arrive leaves its place and its credit, and no broken picture', async ({ page, context, baseURL, guard }) => {
+  // A bird whose one picture is Robbie's drawing: the place that is left is the part's only one.
+  const card = PICK.drawn
+  test.skip(!card, noneOf('drawn'))
   await returning(context, baseURL)
-  guard.mayFail.push(/\/assets\/cards\/birds-robbie\/10\.webp$/)
-  await page.route(/\/assets\/cards\/birds-robbie\/10\.webp$/, route => route.fulfill({ status: 404, body: '' }))
-  await open(page, REDSTART)
+  const drawing = new RegExp(`/assets/cards/birds-robbie/${card.id}\\.webp$`)
+  guard.mayFail.push(drawing)
+  await page.route(drawing, route => route.fulfill({ status: 404, body: '' }))
+  await open(page, card)
   await part(page).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }))
   await expect(part(page).locator('.piece img')).toHaveCount(0)
   const frame = await part(page).locator('.frame').boundingBox()
@@ -914,9 +1016,12 @@ test('a picture that does not arrive leaves its place and its credit, and no bro
 // (the last test of this file holds that page). The test that holds the pictures back, above,
 // opens a card from the list, where the part asks for its pictures itself, once each.
 test('a picture of the part is left to the browser, with its size written on it, and is asked for once', async ({ page, context, baseURL, guard, isMobile }) => {
+  // A bird whose one picture is Robbie's drawing.
+  const card = PICK.drawn
+  test.skip(!card, noneOf('drawn'))
   await returning(context, baseURL)
-  await open(page, WOODPECKER)
-  const drawing = () => guard.requests.filter(url => /\/assets\/cards\/birds-robbie\/2\.webp$/.test(url)).length
+  await open(page, card)
+  const drawing = () => guard.requests.filter(url => url.endsWith(`/assets/cards/birds-robbie/${card.id}.webp`)).length
   const picture = part(page).locator('.piece img')
   await expect(picture).toHaveAttribute('loading', 'lazy')
   await expect(picture).toHaveAttribute('width', '671')
@@ -937,73 +1042,100 @@ test('a picture of the part is left to the browser, with its size written on it,
 // The page a card's address is served with is what a reader without scripts gets, and a crawler. Its
 // part follows the same rule as the app's: a credit stands under its picture, and a bird without a
 // picture gets the sentence. The picture is a plain one, so this browser, which runs no script,
-// draws it, and so does a browser that runs the app, until the app starts (the test after this one).
-test('a bird\'s address shows the part to a browser that runs no script: each credit under its picture, or the sentence, and the same link',
-  async ({ browser, baseURL, page }) => {
-    const context = await browser.newContext({ baseURL, javaScriptEnabled: false })
-    await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => route.abort('blockedbyclient'))
-    const plain = await context.newPage()
-    const summary = plain.locator('.card-summary')
+// draws it, and so does a browser that runs the app, until the app starts (the test after these).
+// The page is written when the site is built, from the players' file the build has, so no test
+// can hand it another: each of these is tried on a bird of the build, found by its kind.
+/** A browser that runs no script and asks no other host for anything, and the summary of the page it is shown. */
+async function withoutScripts(browser: Browser, baseURL: string) {
+  const context = await browser.newContext({ baseURL, javaScriptEnabled: false })
+  await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => route.abort('blockedbyclient'))
+  const plain = await context.newPage()
+  return { context, plain, summary: plain.locator('.card-summary') }
+}
+const AFTER_THE_PICTURES = `Submit your art (opens GitHub in a new tab) ${NOTE} Search all Wingspan cards`
+
+for (const kind of ['drawn', 'sent', 'turned', 'inPack', 'nothing', 'apostrophe', 'otherLetter', 'hummingbird'] as Kind[]) {
+  const card = PICK[kind]
+  test(`a browser that runs no script is shown the part by the address of a ${KINDS[kind].is}: `
+    + 'each credit under its picture, or the sentence, and the same link', async ({ browser, baseURL, page }) => {
+    test.skip(!card, noneOf(kind))
+    const { context, plain, summary } = await withoutScripts(browser, baseURL)
     await returning(page.context(), baseURL)
 
-    for (const [card, says, picture] of [
-      [REDSTART, ROBBIE_CREDIT, 'assets/cards/birds-robbie/10.webp'],
-      // A card in the Fan Art Pack, of which the site has no picture: nothing of the pack, and the sentence.
-      [BOOBY, 'No fan art for this bird yet.'],
-      [KINGFISHER, 'No fan art for this bird yet.'],
-      [KERERU, 'No fan art for this bird yet.'],
-      [WIGEON, 'No fan art for this bird yet.'],
-      [WOODSTAR, 'No fan art for this bird yet.'],
-    ] as [Card, string, string?][]) {
-      expect((await plain.goto(`card/${card.id}`)).status()).toBe(200)
-      await expect(summary.getByRole('heading', { level: 2 })).toHaveText('Fan art')
-      const text = (await summary.innerText()).replace(/\s+/g, ' ')
-      expect(text).toContain(`Fan art ${says} Submit your art (opens GitHub in a new tab) ${NOTE} Search all Wingspan cards`)
-      expect(text, card.name).not.toContain('Fan Art Pack')
-      expect(text, card.name).not.toContain('Illustrated by')
-      // The link is the one the app's page has for the card.
-      const link = summary.getByRole('link', { name: 'Submit your art' })
-      await expect(link).toHaveCount(1)
-      await expect(link).toHaveAttribute('target', '_blank')
-      await expect(link).toHaveAttribute('rel', 'noopener noreferrer')
-      await open(page, card)
-      expect(await link.getAttribute('href'), card.name).toBe((await formLink(page)).href)
-      // A credit has its picture over it, drawn, and a page without a credit has no picture.
-      const pictures = await summary.locator('img').evaluateAll((all: HTMLImageElement[]) => all.map(one => ({
-        src: one.getAttribute('src'), drawn: one.complete && one.naturalWidth > 0, alt: one.alt,
-        endsAt: one.getBoundingClientRect().bottom, wide: one.getBoundingClientRect().width,
-        // Where the words of the credit begin: what the picture's own list item holds after the picture.
-        creditAt: (() => {
-          const item = one.closest('li')
-          const words = document.createRange()
-          words.setStartAfter(one)
-          words.setEndAfter(item.lastChild)
-          return Math.min(...Array.from(words.getClientRects()).filter(rect => rect.width > 0).map(rect => rect.top))
-        })(),
-        credit: one.closest('li').textContent.replace(/\s+/g, ' ').trim(),
-      })))
-      expect(pictures.map(one => one.src), card.name).toEqual(picture ? [picture] : [])
-      for (const one of pictures) {
-        expect(one.drawn, `${one.src} is drawn`).toBe(true)
-        expect(one.alt).toBe(`${card.name}, fan art by Robbie`)
-        expect(one.wide).toBeGreaterThan(100)
-        expect(one.credit).toBe(says)
-        expect(one.creditAt, 'the credit begins under its picture').toBeGreaterThanOrEqual(one.endsAt - 0.5)
-        expect(one.creditAt - one.endsAt, 'and right under it').toBeLessThan(12)
-      }
+    // The pictures the build has of the bird, in the part's order, and how the credit of each begins.
+    const sender = FROM_PLAYERS[card.id] && String(FROM_PLAYERS[card.id].name).replace(/\s+/g, ' ').trim()
+    const piece = (pack: string, by: string, credit: string) =>
+      ({ src: `assets/cards/birds-${pack}/${card.id}.webp`, alt: `${card.name}, fan art by ${by}`, credit })
+    const has = [
+      ...(ROBBIE[card.id] ? [piece('robbie', 'Robbie', ROBBIE_CREDIT)] : []),
+      ...(sender ? [piece('community', sender, `By ${sender} · `)] : []),
+    ]
+
+    expect((await plain.goto(`card/${card.id}`)).status()).toBe(200)
+    await expect(summary.getByRole('heading', { level: 2 })).toHaveText('Fan art')
+    const text = (await summary.innerText()).replace(/\s+/g, ' ')
+    if (!has.length) expect(text).toContain(`Fan art No fan art for this bird yet. ${AFTER_THE_PICTURES}`)
+    else if (!sender) expect(text).toContain(`Fan art ${ROBBIE_CREDIT} ${AFTER_THE_PICTURES}`)
+    else {
+      expect(text).toContain(`Fan art ${ROBBIE[card.id] ? `${ROBBIE_CREDIT} ` : ''}By ${sender} · `)
+      expect(text).toContain(` · adapted to fit the card ${AFTER_THE_PICTURES}`)
+      expect(text).not.toContain('No fan art')
+    }
+    // A card in the Fan Art Pack, of which the site has no picture: nothing of the pack.
+    expect(text, card.name).not.toContain('Fan Art Pack')
+    expect(text, card.name).not.toContain('Illustrated by')
+    // The link is the one the app's page has for the card.
+    const link = summary.getByRole('link', { name: 'Submit your art' })
+    await expect(link).toHaveCount(1)
+    await expect(link).toHaveAttribute('target', '_blank')
+    await expect(link).toHaveAttribute('rel', 'noopener noreferrer')
+    await open(page, card)
+    expect(await link.getAttribute('href'), card.name).toBe((await formLink(page)).href)
+    // A credit has its picture over it, drawn, and a page without a credit has no picture.
+    const pictures = await summary.locator('img').evaluateAll((all: HTMLImageElement[]) => all.map(one => ({
+      src: one.getAttribute('src'), drawn: one.complete && one.naturalWidth > 0, alt: one.alt,
+      endsAt: one.getBoundingClientRect().bottom, wide: one.getBoundingClientRect().width,
+      // Where the words of the credit begin: what the picture's own list item holds after the picture.
+      creditAt: (() => {
+        const item = one.closest('li')
+        const words = document.createRange()
+        words.setStartAfter(one)
+        words.setEndAfter(item.lastChild)
+        return Math.min(...Array.from(words.getClientRects()).filter(rect => rect.width > 0).map(rect => rect.top))
+      })(),
+      credit: one.closest('li').textContent.replace(/\s+/g, ' ').trim(),
+    })))
+    expect(pictures.map(one => one.src), card.name).toEqual(has.map(one => one.src))
+    for (const [i, one] of pictures.entries()) {
+      expect(one.drawn, `${one.src} is drawn`).toBe(true)
+      expect(one.alt).toBe(has[i].alt)
+      expect(one.wide).toBeGreaterThan(100)
+      // Robbie's credit is all of its line; a player's begins with the name and ends with what was done to the picture.
+      if (has[i].credit === ROBBIE_CREDIT) expect(one.credit).toBe(ROBBIE_CREDIT)
+      else expect(one.credit.startsWith(has[i].credit) && one.credit.endsWith(' · adapted to fit the card'), one.credit).toBe(true)
+      expect(one.creditAt, 'the credit begins under its picture').toBeGreaterThanOrEqual(one.endsAt - 0.5)
+      expect(one.creditAt - one.endsAt, 'and right under it').toBeLessThan(12)
     }
 
     // The beak of the pack's card is told with the card's facts, before the part, in the app's words.
-    expect((await plain.goto(`card/${BOOBY.id}`)).status()).toBe(200)
-    const text = (await summary.innerText()).replace(/\s+/g, ' ')
-    const beak = 'Beak direction: Fan Art card right, regular card left. The beak filter uses the regular card.'
-    expect(text.split(beak), 'said once').toHaveLength(2)
-    expect(text.indexOf(beak)).toBeLessThan(text.indexOf('Fan art No fan art'))
-
-    expect((await plain.goto(`card/${ANATOMIST.id}`)).status()).toBe(200)
-    await expect(summary).not.toContainText('Fan art')
+    if (kind === 'turned') {
+      const row = ROWS.find(one => one.id === card.id)
+      const way = (code: unknown) => sides(code) === 'L' ? 'left' : 'right'
+      const beak = `Beak direction: Fan Art card ${way(row['Fan art beak direction'])}, regular card ${way(row['Beak direction'])}. `
+        + 'The beak filter uses the regular card.'
+      expect(text.split(beak), 'said once').toHaveLength(2)
+      expect(text.indexOf(beak)).toBeLessThan(text.indexOf('Fan art No fan art'))
+    }
     await context.close()
   })
+}
+
+test('a browser that runs no script is shown no such part by a bonus card\'s address', async ({ browser, baseURL }) => {
+  const { context, plain, summary } = await withoutScripts(browser, baseURL)
+  expect((await plain.goto(`card/${ANATOMIST.id}`)).status()).toBe(200)
+  await expect(summary).not.toContainText('Fan art')
+  await context.close()
+})
 
 // The same page in a browser that runs the app is what a visitor is shown until the app has started.
 // The app's scripts are held back here so that the moment lasts, and at first the stylesheet with
@@ -1013,6 +1145,9 @@ test('a bird\'s address shows the part to a browser that runs no script: each cr
 // page away and draws its own part, with the drawing the browser holds: it is not asked for again,
 // in a browser that keeps no file from one request to the next either (the test browser is one).
 test('until the app starts, a bird\'s address shows the drawing with its credit, no wider than it is drawn', async ({ page, context, baseURL, guard }) => {
+  // A bird whose one picture is Robbie's drawing.
+  const card = PICK.drawn
+  test.skip(!card, noneOf('drawn'))
   await returning(context, baseURL)
   let start: () => void
   const started = new Promise<void>(done => start = done)
@@ -1020,10 +1155,10 @@ test('until the app starts, a bird\'s address shows the drawing with its credit,
   let style: () => void
   const styled = new Promise<void>(done => style = done)
   await page.route(/\/styles[^/]*\.css$/, async route => { await styled; await route.continue() })
-  const drawing = () => guard.requests.filter(url => /\/assets\/cards\/birds-robbie\/10\.webp$/.test(url)).length
+  const drawing = () => guard.requests.filter(url => url.endsWith(`/assets/cards/birds-robbie/${card.id}.webp`)).length
 
   // An address whose scripts are held has not loaded, so the test goes on once the page is there.
-  await page.goto(`card/${REDSTART.id}`, { waitUntil: 'commit' })
+  await page.goto(`card/${card.id}`, { waitUntil: 'commit' })
   const summary = page.locator('app-root .card-summary')
   const seen = () => summary.evaluate(el => {
     const picture = el.querySelector('img')
@@ -1065,7 +1200,7 @@ test('until the app starts, a bird\'s address shows the drawing with its credit,
 
   // The app starts: the served page is gone, and the part has the drawing over the same credit.
   start()
-  await shown(page, REDSTART)
+  await shown(page, card)
   await expect(page.locator('.card-summary')).toHaveCount(0)
   await reach(page)
   await expect(part(page).locator('figcaption')).toHaveText(ROBBIE_CREDIT)
