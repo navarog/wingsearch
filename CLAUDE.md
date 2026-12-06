@@ -52,6 +52,13 @@ and the rulings view (~91% statement coverage of the store).
 `src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`;
 it exists because the one effect is a class field initialized from a constructor parameter property,
 which a compiler-flag default silently broke during the Angular 22 upgrade (see below).
+`src/app/translate.pipe.spec.ts` holds the pipe that says a text in the visitor's language (see "Internationalization"):
+that the rows of a language file are read once,
+however many pipes there are and whether they were made before the file arrived or after it,
+that the table of a long language file is ready in well under a second,
+that a key the file writes with another kind of space is found by the text with a plain one,
+that a text without a translation comes back in English,
+and that what reads its words through a method is drawn again when the language file arrives after it is on screen.
 `src/app/store/fan-art.spec.ts`,
 `bird-card-detail.component.spec.ts` and `search.component.spec.ts` cover the Fan Art Pack filter and what a bird's page tells of the pack's card;
 the two component specs are the first to render or construct a component outside the store,
@@ -103,13 +110,6 @@ including its rule with the filter panel,
 and `sentence-search.eval.spec.ts`,
 which measures the search on 398 queries and holds it to floors.
 `src/app/ruling-source.pipe.spec.ts` checks that every site the rulings cite has a spoken name (see "Routing and card detail").
-`src/app/translate.pipe.spec.ts` holds the pipe that says a text in the visitor's language (see "Internationalization"):
-that the rows of a language file are read once,
-however many pipes there are and whether they were made before the file arrived or after it,
-that the table of a long language file is ready in well under a second,
-that a key the file writes with another kind of space is found by the text with a plain one,
-that a text without a translation comes back in English,
-and that what reads its words through a method is drawn again when the language file arrives after it is on screen.
 `src/app/offline-files.spec.ts` covers handing the files a first visit has loaded to the service worker (see "What the service worker keeps for a visit without a connection").
 `src/app/store/view-address.spec.ts` and `src/app/view-address.service.spec.ts` cover the view kept in the address,
 and the rules question kept there with it:
