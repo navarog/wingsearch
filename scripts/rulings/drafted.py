@@ -13,6 +13,12 @@ row for which a record in this folder says it, on one of three grounds:
     commit     model-edits.json lists the row, with the commit that first held its present text
                and the language model that commit names as a co-author.
 
+The second half of the first ground goes by id and card and not by the text, so it cannot tell
+an edited proposal from a row that stood before the pipeline and later got an accepted proposal
+with its own id and card. No row was of that kind on 6 December 2026 (the older rows that share
+an id with an accepted proposal are all on other cards); one that ever is would have the
+sentence without a record of its text.
+
 A row with none of these gets no such sentence. That is so for the texts that stood in the file
 before the pipeline (30 August 2026), whose writer the repository does not name, and for a text
 that is edited later by hand: the record of a commit holds a hash of the text and no longer fits.

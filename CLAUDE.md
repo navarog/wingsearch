@@ -1500,6 +1500,7 @@ So every ruling, in every place the site shows one, has a small mark after its s
   The notebook imports it and writes the field: `true` on a card's own ruling where it holds and nothing otherwise, `true` or `false` on every row of `general.json`.
   **A row without a ground gets no such sentence, and that says nothing about who wrote it**: the texts that stood in the file before the pipeline (30 August 2026) have no writer the repository names.
   The first two grounds follow the pipeline by themselves.
+  The id and card half of the first cannot tell an edited proposal from a text that stood before the pipeline and later got an accepted proposal with its own id and card; no row is of that kind today.
   The third is a list of hashes of texts:
   a text that a person edits later no longer fits its record,
   loses the sentence,
@@ -1539,7 +1540,7 @@ So every ruling, in every place the site shows one, has a small mark after its s
   so the two go to the next line together when the text's last line has no room for both:
   that is the one way a ruling gets taller,
   by a whole line.
-  The source's link is therefore no longer a child of `.ruling` itself, which two tests' selectors had to follow.
+  The source's link is therefore no longer a child of `.ruling` itself, and `.marks` is a second `span` in it beside the text's; three selectors of older tests follow that.
   The icon is `info_outline` of the icon font (see "Fonts are files of the site" for how an icon is added).
 - **For a screen reader** the mark is a button named "About this text" with `aria-expanded` and `aria-controls`,
   and it is described by the box's sentences (`aria-describedby`) whether the box is drawn or not;
