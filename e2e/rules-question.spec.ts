@@ -269,7 +269,8 @@ test('a card the question names brings the rulings of its page, under a line of 
   await line.getByRole('link', { name: 'Mallard' }).click()
   await expect(page).toHaveURL(/\/wingsearch\/card\/\d+$/)
   await expect(page.getByRole('dialog').locator('.card-content .title')).toHaveText('Mallard')
-  await expect(page.getByRole('dialog').locator('.rulings .ruling > span')).toHaveText(shown)
+  // The ruling's text, and not the span beside it that holds its source's icon and the mark of its note.
+  await expect(page.getByRole('dialog').locator('.rulings .ruling > span:not(.marks)')).toHaveText(shown)
   await page.goBack()
   await expect(box(page)).toHaveValue('Mallard')
   await expect(onPage).toHaveCount(1)
