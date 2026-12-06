@@ -10,6 +10,14 @@ import { PLATES } from '../store/asset-packs'
 export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication' | 'printed-by-1849'
 
 /**
+ * What the cutter left out of a plate for this site besides the paper around the picture.
+ * `removed`: the bird stood in a painted scene, and the scene behind it is not shown. The import
+ * gives it to the plates whose record says so, and to no other. It is another thing than `edited`,
+ * which is what was done to a picture after it was cut.
+ */
+export type PlateScene = 'removed'
+
+/**
  * A licence that asks for credit, where the page of a plate's scan states one. The site owner
  * allows Creative Commons Attribution, with or without ShareAlike, and nothing with NC or ND;
  * `scripts/plates/import-plates.py` holds the records to that.
@@ -58,6 +66,8 @@ export interface PlateCredit {
   licence?: PlateLicence
   /** Scientific names of other species drawn on the same plate */
   also?: string[]
+  /** The plate's painted scene was left out when it was cut to the card. The credit says so. */
+  scene?: PlateScene
   /**
    * What this site did to the picture after it was cut to the card, in the fixed words of the tool
    * that did it (`scripts/plates/style/plate_style.py`) and in its order. None for most plates.
@@ -117,6 +127,20 @@ export const GROUND_TEXT: Record<PlateGround, string> = {
   'printed-by-1849': 'Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than ' +
     '70 years ago',
 }
+
+/**
+ * What the credit of a plate whose painted scene was left out says, under the artist's name and in
+ * the list of all credits: keys of the `Other` translation sheet. Wingsearch is the site's name and
+ * stays as it is. No other plate's credit has this line; a plate that was edited after the cut has
+ * a line of its own (`EDITED_LINE`, below), after the line where its scan is from.
+ */
+export const SCENE_TEXT: Record<PlateScene, string> = {
+  removed: 'Edited for Wingsearch: painted scene removed.',
+}
+
+/** That sentence in the reader's language, or nothing for a plate whose scene was not left out. */
+export const sceneWords = (credit: Pick<PlateCredit, 'scene'>, words: (text: string) => string): string =>
+  credit.scene && SCENE_TEXT[credit.scene] ? words(SCENE_TEXT[credit.scene]) : ''
 
 /**
  * The facts a ground can have beside it, each a sentence of its own after the ground and a key of

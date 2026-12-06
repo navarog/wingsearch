@@ -791,10 +791,24 @@ the Archive as the link to the leaf,
 and the ground with what it has beside it;
 the bird's row in the list must say the same.
 The Acorn Woodpecker's credit also follows a late language file, and its page is opened with nothing chosen, where it must have no plate.
+The American Coot's plate is one whose painted scene was left out:
+its credit must say "Edited for Wingsearch: painted scene removed." right under the artist,
+the work and the year,
+in letters no smaller than the line about the scan,
+on the page and in the bird's row of the list;
+the rows of the list that say it must be exactly the plates whose credit in the build's file says that the scene was left out,
+and no such plate may have the line of a plate that was edited after the cut as well.
+The Acorn Woodpecker's credit,
+which is of a plate that was edited after the cut,
+must have that line and not this one,
+and the American Robin's,
+which was cut from its paper and nothing else,
+must have neither.
 With the cookie question unanswered,
 at 1280x800,
 1000x800 and 390x844,
-every line of that credit,
+every line of the Acorn Woodpecker's credit and of the American Coot's,
+the line about the edit of each among them,
 its link and its button,
 and every line of the bird's row in the list are hit at their middle,
 line by line,
@@ -923,7 +937,10 @@ and the card and the plate's place are painted with the pack's file of that bird
 The three plates that were looked at with them and left as they are have no such line.
 The credits list has the line in the rows of those six,
 in as many rows as the build's file of credits has edited plates and in none of the three,
-and says above its rows what was done to some plates and how.
+and says above its rows what was done to some plates and how,
+and after that,
+in the same paragraph,
+that a painted scene was left out by the cut where a credit says "painted scene removed".
 The spec types no list of all edited plates, so a plate that is edited later changes nothing in it.
 In German, Polish and Japanese the line reads as the language file has it, under the plate and in the list, which is in English until a translator has the rows.
 With the silhouettes chosen, the page of an edited plate has no plate, says nothing of an edit and asks for nothing of the pack.

@@ -13,6 +13,10 @@
   <figcaption>
     @if (plate.credit) {
       <span class="credit">{{credit}}</span>
+      <!-- A plate whose painted scene was left out says so before anything else about it. -->
+      @if (sceneRemoved) {
+        <span class="scene-removed">{{sceneRemoved}}</span>
+      }
       <!-- One line for where the scan is from. Where its page names who the scan comes from, that
            name comes first and the source's name, which is the link to the page, after it. -->
       @if (plate.credit.scan) {

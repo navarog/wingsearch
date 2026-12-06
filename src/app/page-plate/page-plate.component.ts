@@ -4,17 +4,18 @@ import { TranslatePipe } from '../translate.pipe'
 import { openPlateCredits } from '../plates/plate-credits-dialog.component'
 import {
   GROUND_TEXT, LICENCE_LINE, SAME_LICENCE, SCAN_VIA, creditLine, editedLine, groundDetail, groundFacts, licenceName, licenceWords,
-  scanWords,
+  scanWords, sceneWords,
 } from '../plates/plates.service'
 import { Plate } from './page-plates.service'
 import { STEPS, placing } from './plate-frame'
 
 /**
  * A card's plate on the card's page: the picture with its credit under it. The credit is the
- * artist, the work and the year, who the scan comes from where its page says, the source's name
- * as the link to the scan's page, the licence of the scan where its page states one that asks for
- * credit, what this site did to the picture after the cut where it did anything, and the ground on
- * which the plate is in the public domain, with the facts that ground has beside it for this plate.
+ * artist, the work and the year, that the plate's painted scene was left out where it was, who the
+ * scan comes from where its page says, the source's name as the link to the scan's page, the
+ * licence of the scan where its page states one that asks for credit, what this site did to the
+ * picture after the cut where it did anything, and the ground on which the plate is in the public
+ * domain, with the facts that ground has beside it for this plate.
  *
  * The picture is put in when its place comes into view and not before: on a phone it is at the
  * end of the page. While a page has a plate only for a visitor who chose the plates, the card
@@ -59,6 +60,15 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
 
   get credit(): string {
     return creditLine(this.plate.credit)
+  }
+
+  /**
+   * "Edited for Wingsearch: painted scene removed." for a plate whose painted scene was left out,
+   * in the reader's language; nothing for any other. (What was done to a plate after the cut is
+   * `edited`, a line of its own.)
+   */
+  get sceneRemoved(): string {
+    return sceneWords(this.plate.credit, text => this.words(text))
   }
 
   /** The frame's shape, as wide to tall. Nothing where the pack has none for it: the stylesheet's is the whole picture's. */

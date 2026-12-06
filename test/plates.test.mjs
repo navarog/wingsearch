@@ -150,6 +150,7 @@ const creditOf = plate => ({
     ...(plate.pageSays.copyrightNotice === undefined ? {} : { noticeYear: plate.pageSays.copyrightNotice.year }),
     ...(plate.licence === undefined ? {} : { licence: licenceOf(plate) }),
     ...(plate.also === undefined ? {} : { also: plate.also }),
+    ...(plate.scene === undefined ? {} : { scene: plate.scene }),
     ...(plate.edit === undefined ? {} : { edited: editedWords(plate.edit.ops) }),
 })
 
@@ -430,6 +431,7 @@ const quotedPages = (records, review) => new Set([
     ...Object.values(records).filter(fromABook).map(plate => plate.fetched?.page?.address),
 ].filter(Boolean))
 const PLAIN_ADDRESS = /^https:\/\/[^\s?#]+$/
+const ARCHIVE_MACHINE = /^(?:ia|dn)\d+\.(?:us|ca)\./
 const LEAF_PICTURE = /^https:\/\/[\w.-]+\.archive\.org\/BookReader\/BookReaderImages\.php\?id=[\w.-]+&[^\s#]+$/
 
 /** What is wrong with a fetch table, held against the records and the hand review; nothing for a table that is whole. */
@@ -500,8 +502,9 @@ test('every plate has its two rows in the fetch table, and the table has no row 
     }
     assert.deepEqual(table.filter(row => row.address.includes('thumb.wikimedia.org')), [])
     assert.ok(table.some(row => row.card_id in held), 'the table has no row of a plate that is held back')
-    // Every host in the table is one of the two sources'.
-    assert.deepEqual([...new Set(table.map(row => new URL(row.address).host.replace(/^ia\d+\.us\./, '')))].sort(),
+    // Every host in the table is one of the two sources'. The Internet Archive serves a book's files from machines
+    // of its own, which it names by a number (ia800605.us.archive.org, dn790002.ca.archive.org).
+    assert.deepEqual([...new Set(table.map(row => new URL(row.address).host.replace(ARCHIVE_MACHINE, '')))].sort(),
         ['archive.org', 'commons.wikimedia.org', 'upload.wikimedia.org'])
 })
 
@@ -558,7 +561,7 @@ test('what a credit shows is in the words its record quotes', () => {
             assert.ok(entry.words?.trim(), `${id}: a quote without words`)
             // Another fetched page: one of Wikimedia Commons, or the text of the scan of a book at the Internet Archive.
             assert.ok(entry.in === undefined || /^https:\/\/commons\.wikimedia\.org\/wiki\/[^?#]+$/.test(entry.in)
-                || /^https:\/\/ia\d+\.us\.archive\.org\/\d+\/items\/([\w.-]+)\/\1_[\w.]+$/.test(entry.in), `${id}: ${entry.in}`)
+                || /^https:\/\/(?:ia|dn)\d+\.(?:us|ca)\.archive\.org\/\d+\/items\/([\w.-]+)\/\1_[\w.]+$/.test(entry.in), `${id}: ${entry.in}`)
             // Words printed on the plate itself are read on its picture, so they name no page.
             assert.ok(entry.on === undefined || (entry.on === 'plate' && entry.in === undefined && fromABook(plate)), `${id}: "on"`)
         }
@@ -901,15 +904,20 @@ const writtenIn = folder => ({
         .map(name => [name, readFileSync(join(folder, 'out/cards/birds-plates', name))])),
 })
 
+// The painted scenes that were brought in, as decisions.json lists them: a record of the pack that says
+// it was edited passes the import only beside its row there.
+const scenesOf = records => ({ plates: decisions.scenes.plates.filter(row => row.state === 'in' && String(row.card) in records) })
+
 /**
  * Runs the import on these records in a folder of their own; `pictures` is where their pictures are,
- * and `heldBack` the plates its list of plates that are held back names.
+ * `heldBack` the plates its list of plates that are held back names, and `scenes` its list of painted
+ * scenes (the rows the committed list has for these records, where nothing else is given).
  */
-async function runImport(records, { pictures = packDir, mode = ['--list'], heldBack = {} } = {}) {
+async function runImport(records, { pictures = packDir, mode = ['--list'], heldBack = {}, scenes = scenesOf(records) } = {}) {
     const folder = mkdtempSync(join(tmpdir(), 'plates-'))
     try {
         writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: records }))
-        writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: heldBack }))
+        writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: heldBack, scenes }))
         const result = await run([...mode, '--records', join(folder, 'records.json'), '--decisions', join(folder, 'decisions.json'),
             '--pictures', pictures, '--out', join(folder, 'out')])
         return { ...result, written: result.code === 0 && mode.length === 0 ? writtenIn(folder) : undefined }
@@ -1171,8 +1179,10 @@ const REFUSED = [
     ['a book whose picture is not of one of its leaves', changed(PRINTED, plate => { plate.fetched.rendition.address = plates[NO_RIGHTS].fetched.rendition.address }),
         /"fetched\.rendition\.address": not a picture of a leaf of that book/],
 
-    // The settings of the cut: a quarter turn, a box of the page, the cutter's three numbers, and nothing else.
-    ['a cut turned by an eighth', changed(TURNED, plate => { plate.cut.turn = 45 }), /"cut": the settings the picture was cut with \(turn, box, threshold, minArea, holeArea\)/],
+    // The settings of the cut: a quarter turn, a box of the page, the cutter's three numbers, the places of a wash that is
+    // left out and of a pale part that is kept, rectangles whose drawing is left out, and nothing else.
+    ['a cut turned by an eighth', changed(TURNED, plate => { plate.cut.turn = 45 }),
+        /"cut": the settings the picture was cut with \(turn, box, threshold, minArea, holeArea, wash, washTolerance, white, leaveOut\)/],
     ['a cut with a setting the cutter does not have', changed(TURNED, plate => { plate.cut.flip = true }), /"cut": the settings the picture was cut with/],
     ['a box that is no box', changed(TURNED, plate => { plate.cut.box = [10, 10, 5, 400] }), /"cut": the settings the picture was cut with/],
 
@@ -1384,9 +1394,10 @@ test('one line holds a plate back, the picture and the credit go, and taking the
     try {
         const [stays, moves] = [ONE, WITH_INSTITUTION]
         assert.notEqual(stays, moves)
-        writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [stays]: plates[stays], [moves]: plates[moves] } }))
+        const records = { [stays]: plates[stays], [moves]: plates[moves] }
+        writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: records }))
         const importWith = async (heldBack, mode = []) => {
-            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: heldBack }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: heldBack, scenes: scenesOf(records) }))
             return run([...mode, '--records', join(folder, 'records.json'), '--decisions', join(folder, 'decisions.json'),
                 '--pictures', packDir, '--out', join(folder, 'out')])
         }
@@ -1489,6 +1500,78 @@ test('a made-up plate from a book passes: the book\'s record, the leaf, and a pi
     }
 })
 
+// A plate whose bird stood in a painted scene is shown with the scene left out. The plate is then not the plate
+// as it was printed, and it is said: the record says "scene", the list of painted scenes in decisions.json brings
+// the plate in, and the credit the import writes says "scene", which the site turns into "Edited for Wingsearch:
+// painted scene removed." The two go together, shown here on the made-up plate: such a plate whose record does not
+// say so is refused, and so is a record that says it of a plate that list does not bring in. ("edit" in a record
+// is another thing: a plate that was withoutScene after the cut, which test/plate-style.test.mjs holds.)
+test('a plate whose painted scene was left out says so in its record and its credit, and no other plate can say it', needsPython, async () => {
+    const pictures = mkdtempSync(join(tmpdir(), 'plates-pictures-'))
+    try {
+        const picture = flatPicture()
+        writeFileSync(join(pictures, `${MADE_UP_ID}.webp`), picture)
+        const plain = { ...structuredClone(MADE_UP_RECORD), picture: { bytes: picture.length, sha256: sha256(picture) } }
+        const withoutScene = { ...structuredClone(plain), scene: 'removed' }
+        const row = { card: Number(MADE_UP_ID), bird: plain.bird, leaf: plain.scan.page, state: 'in', batch: 1 }
+        const importOf = (plate, rows) => runImport({ [MADE_UP_ID]: plate }, { pictures, mode: [], scenes: { plates: rows } })
+
+        // Said in both places, it passes, and the credit carries the word.
+        const said = await importOf(withoutScene, [row])
+        assert.equal(said.code, 0, said.stderr)
+        assert.deepEqual(said.written.credits, { [MADE_UP_ID]: { ...MADE_UP_CREDIT, scene: 'removed' } })
+        assert.match(said.stderr, /^1 plates pass: .*; 1 with a painted scene left out; 0 edited; /m)
+        // A plate whose scene was not left out has no such word in its credit.
+        const asPrinted = await importOf(plain, [])
+        assert.equal(asPrinted.code, 0, asPrinted.stderr)
+        assert.deepEqual(asPrinted.written.credits, { [MADE_UP_ID]: MADE_UP_CREDIT })
+        assert.match(asPrinted.stderr, /^1 plates pass: .*; 0 with a painted scene left out; 0 edited; /m)
+
+        const refused = async (what, plate, rows, message) => {
+            const run = await importOf(plate, rows)
+            assert.notEqual(run.code, 0, `${what}: the import took it`)
+            assert.match(run.stderr, message, what)
+            assert.equal(run.written, undefined, what)
+        }
+        // Such a plate without the words.
+        await refused('a painted scene that was brought in, whose record does not say that it was withoutScene', plain, [row],
+            /"scene": the plate is a painted scene that was brought in with its scene left out \("scenes" in decisions\.json\), and the record does not say so/)
+        await refused('a cut that leaves a wash out, in a record that does not say that the plate was withoutScene',
+            { ...structuredClone(plain), cut: { wash: [[120, 80]] } }, [],
+            /"scene": the cut leaves a painted wash out \("cut\.wash"\), so the record says what was left out/)
+        await refused('a cut that leaves a rectangle of the page out, in a record that does not say that the plate was withoutScene',
+            { ...structuredClone(plain), cut: { leaveOut: [[100, 80, 130, 110]] } }, [],
+            /"scene": the cut leaves out what is drawn in a part of the page \("cut\.leaveOut"\), which is an edit of the plate/)
+        // The words without such a plate.
+        await refused('a record that says "scene" of a plate the list of painted scenes does not name', withoutScene, [],
+            /"scene": the record says that the plate's painted scene was left out, and "scenes" in decisions\.json does not bring it in/)
+        await refused('a record that says "scene" of a painted scene that was skipped', withoutScene, [{ ...row, state: 'skipped', why: 'a reason, for this test' }],
+            /"scene": the record says that the plate's painted scene was left out, and "scenes" in decisions\.json does not bring it in/)
+        await refused('a record that says "scene" of another leaf than the one that was brought in', withoutScene,
+            [{ ...row, leaf: plain.scan.page.replace('n123', 'n124') }], /"scene": "scenes" in decisions\.json brings in another leaf for this card/)
+        // Something left out that the site has no words for.
+        await refused('something left out that the site has no words for', { ...structuredClone(plain), scene: 'recoloured' }, [row],
+            /"scene": 'recoloured' is not something the site has words for \(removed\)/)
+        // A painted scene that the list brings in and that has no record.
+        const other = { ...row, card: 5, bird: 'American Coot' }
+        const noRecord = await importOf(withoutScene, [row, other])
+        assert.match(noRecord.stderr, /^5 American Coot: "scenes" in decisions\.json brings the plate in, and there is no such record$/m)
+        // The places of a wash are whole pixels of the page.
+        for (const wash of [[], [[120]], [[120.5, 80]], [[-1, 80]], '120,80'])
+            await refused(`a wash at ${JSON.stringify(wash)}`, { ...structuredClone(withoutScene), cut: { wash } }, [row], /"cut": the settings the picture was cut with/)
+        // What is left out is a list of boxes of the page.
+        for (const leaveOut of [[], [100, 80, 130, 110], [[130, 80, 100, 110]], [[100, 80, 130]], [[100.5, 80, 130, 110]], '100,80,130,110'])
+            await refused(`a rectangle to leave out at ${JSON.stringify(leaveOut)}`, { ...structuredClone(withoutScene), cut: { leaveOut } }, [row],
+                /"cut": the settings the picture was cut with/)
+        const leftOut = await importOf({ ...structuredClone(withoutScene), cut: { leaveOut: [[100, 80, 130, 110], [300, 90, 320, 120]] } }, [row])
+        assert.equal(leftOut.code, 0, leftOut.stderr)
+        const washed = await importOf({ ...structuredClone(withoutScene), cut: { wash: [[120, 80], [300, 90]], washTolerance: 30, white: [[200, 400]] } }, [row])
+        assert.equal(washed.code, 0, washed.stderr)
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
 // A plate can rest on a licence alone: no public-domain ground, and a licence that asks for credit.
 // No plate of the pack does today, so this one is made up as well (e2e/made-up-licensed-plate.mjs):
 // a museum's photograph of a plate, under CC BY-SA 4.0. That licence also asks that a changed
@@ -1529,6 +1612,94 @@ test('a plate that rests on a licence alone passes, and a ShareAlike licence is 
         assert.match(bare.stderr, /"ground": None is none of artist, before-1870, us-before-1929, old-publication/)
     } finally {
         rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// The painted scenes. The search of the books at the Internet Archive found 90 plates whose bird stands in a
+// painted scene. "scenes" in decisions.json has a row for each, by its leaf, with what became of it: brought in
+// with its scene left out ("in", with the batch it came with), skipped, with the reason, or cut with the scene
+// left out and not in the pack yet ("waits", with what is to be looked at first and the settings of the cut).
+// The rows are held to the pack here, in both directions: a plate that was brought in has the record of that
+// leaf, the record says "scene", the plate is in the pack and its credit says "scene"; and no other record
+// and no other credit says so. The import refuses the same on its own; this holds the committed files to it,
+// and the list to being whole.
+const scenes = decisions.scenes.plates
+const scenesIn = scenes.filter(row => row.state === 'in')
+const scenesWaiting = scenes.filter(row => row.state === 'waits')
+const NOT_WHOLE = /^The bird cannot be taken out of its painted scene whole[.:]/
+// What a row that waits begins with, and what the line of the held list begins with where such a plate has a record.
+const WAITS = /^Cut with its scene left out, and not in the pack yet\. To be looked at first: \S/
+const SCENE_WAITS = /^The plate is a painted scene, and the cut that leaves its scene out is not in the pack yet/
+// The settings a cut can have (CUT in scripts/plates/import-plates.py).
+const CUT_SETTINGS = ['turn', 'box', 'threshold', 'minArea', 'holeArea', 'wash', 'washTolerance', 'white', 'leaveOut']
+test('every painted scene of the books has its state, and the ones that were brought in say that their scene was left out', () => {
+    assert.equal(scenes.length, 90, 'the painted scenes the search found')
+    const names = new Map([...json('src/assets/data/master.json'), ...json('src/assets/data/hummingbirds.json')].map(card => [card.id, card['Common name']]))
+    for (const row of scenes) {
+        const where = `${row.card} ${row.bird}, ${row.leaf}`
+        assert.equal(names.get(row.card), row.bird, where)
+        assert.match(row.leaf, /^https:\/\/archive\.org\/details\/[\w.-]+\/page\/n\d+\/mode\/1up$/, where)
+        if (row.state === 'in') {
+            assert.deepEqual(Object.keys(row), ['card', 'bird', 'leaf', 'state', 'batch'], where)
+            assert.ok(Number.isInteger(row.batch) && row.batch >= 1, where)
+        } else if (row.state === 'waits') {
+            assert.deepEqual(Object.keys(row), ['card', 'bird', 'leaf', 'state', 'why', 'cut'], where)
+            assert.match(row.why, WAITS, `${where}: what is to be looked at`)
+            assert.ok(row.cut && typeof row.cut === 'object' && !Array.isArray(row.cut), `${where}: the settings of the cut`)
+            assert.deepEqual(Object.keys(row.cut).filter(setting => !CUT_SETTINGS.includes(setting)), [], `${where}: a setting the cutter does not have`)
+        } else {
+            assert.deepEqual(Object.keys(row), ['card', 'bird', 'leaf', 'state', 'why'], where)
+            assert.equal(row.state, 'skipped', where)
+            assert.ok(typeof row.why === 'string' && row.why.trim().length > 20, `${where}: the reason`)
+        }
+    }
+    // A leaf stands once for a card. One leaf stands for two cards: a plate with two of the site's birds on it.
+    assert.equal(new Set(scenes.map(row => `${row.card} ${row.leaf}`)).size, scenes.length, 'a leaf is listed twice for one card')
+    assert.equal(new Set(scenes.map(row => row.leaf)).size, 89, 'the leaves of the painted scenes')
+    assert.equal(new Set(scenesIn.map(row => row.card)).size, scenesIn.length, 'two plates are brought in for one card')
+    assert.ok(scenesIn.length > 0, 'no painted scene was brought in')
+
+    for (const row of scenesIn) {
+        const id = String(row.card)
+        assert.equal(everything[id]?.scan.page, row.leaf, `${id}: the record is not of the leaf that was brought in`)
+        assert.equal(everything[id].scene, 'removed', `${id}: the record does not say that the plate's painted scene was left out`)
+        assert.ok(id in plates, `${id}: brought in and held back`)
+        assert.equal(manifest[id].scene, 'removed', `${id}: the credit does not say that the plate's painted scene was left out`)
+        assert.equal(everything[id].source.name, ARCHIVE, id)
+    }
+    const broughtIn = scenesIn.map(row => String(row.card)).sort()
+    assert.deepEqual(Object.keys(everything).filter(id => everything[id].scene !== undefined).sort(), broughtIn, 'the records that say "scene"')
+    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].scene !== undefined).sort(), broughtIn, 'the credits that say "scene"')
+    // A setting that leaves a painted wash or a rectangle of the page out is said, whatever else the record says.
+    assert.deepEqual(Object.keys(everything).filter(id => (everything[id].cut?.wash || everything[id].cut?.leaveOut) && everything[id].scene !== 'removed'), [])
+
+    for (const row of scenes.filter(row => row.state === 'skipped')) {
+        const id = String(row.card)
+        // The leaf of a plate that was skipped is not in the pack.
+        assert.ok(!(id in plates) || everything[id].scan.page !== row.leaf, `${id}: skipped, and its leaf is in the pack`)
+        // Skipped because its bird has a plate: the bird has one.
+        if (/^The bird has a plate already/.test(row.why)) assert.ok(id in plates, `${id}: skipped for a plate the bird does not have`)
+        // Skipped for another plate of the same bird: that one was brought in.
+        if (/^Another plate of this bird was brought in/.test(row.why)) assert.ok(broughtIn.includes(id), `${id}: skipped for a plate that was not brought in`)
+    }
+    // A plate that waits is not in the pack: no picture, no credit, and no record that says its scene was left out. Where
+    // its leaf has a record, that record is of the plain cut and is held back, and its line says why.
+    assert.equal(new Set(scenesWaiting.map(row => row.card)).size, scenesWaiting.length, 'two plates wait for one card')
+    for (const row of scenesWaiting) {
+        const id = String(row.card)
+        assert.ok(!(id in plates), `${id}: its plate waits, and the pack has a plate of the bird`)
+        assert.ok(!broughtIn.includes(id), `${id}: one plate of the bird waits and another was brought in`)
+        if (id in everything) {
+            assert.equal(everything[id].scan.page, row.leaf, `${id}: the record is of another leaf than the one that waits`)
+            assert.match(held[id]?.why ?? '', SCENE_WAITS, `${id}: its plate waits, and the line that holds its record back does not say so`)
+        }
+    }
+    // A record that is held back for its painted scene is one of the scenes that were skipped for it, or one that waits.
+    for (const [id, entry] of Object.entries(held)) {
+        if (!/^The plate is a painted scene/.test(entry.why)) continue
+        const row = scenes.find(row => row.leaf === everything[id].scan.page)
+        if (SCENE_WAITS.test(entry.why)) assert.equal(row?.state, 'waits', `${id}: held back until its cut is brought in, and "scenes" has no cut of it that waits`)
+        else assert.ok(row?.state === 'skipped' && NOT_WHOLE.test(row.why), `${id}: held back for its painted scene, which "scenes" does not skip for that`)
     }
 })
 
@@ -1666,7 +1837,8 @@ test('the cutter asks no server for anything and holds nothing that makes or cha
     assert.deepEqual([...new Set(modules)], ['PIL', 'argparse', 'concurrent.futures', 'hashlib', 'io', 'json', 'numpy', 'pathlib', 'scipy', 'sys'])
     assert.doesNotMatch(source, /__import__|importlib|urlopen|requests|curl|wget|subprocess|torch|onnx|tensorflow|diffusion|model\(|\.predict|\.generate/i)
     // What a record may set is what the import allows, and the cutter reads nothing else of a record's "cut".
-    for (const name of ['turn', 'box', 'threshold', 'minArea', 'holeArea']) assert.ok(source.includes(`"${name}"`), name)
+    for (const name of ['turn', 'box', 'threshold', 'minArea', 'holeArea', 'wash', 'washTolerance', 'white', 'leaveOut'])
+        assert.ok(source.includes(`"${name}"`), name)
     // It never mirrors a picture: the one thing it turns a scan with is a quarter turn, or two.
     assert.doesNotMatch(source, /FLIP_|ImageOps|TRANSPOSE|TRANSVERSE/)
     assert.deepEqual([...source.matchAll(/\.transpose\(([^)]*)\)/g)].map(match => match[1]), ['TURNS[settings["turn"]]'])
@@ -1696,6 +1868,98 @@ test('every picture is what the cutter makes of the fetched file with the record
         { cwd: root, encoding: 'utf8' })
     assert.equal(run.status, 0, run.stderr)
     assert.match(run.stdout, new RegExp(`^${Object.keys(everything).length} pictures are what this script cuts`))
+    // The plates whose painted scene was left out, measured: nothing of what is kept whole is another pixel than the
+    // scan's. The script says how many pixels that is and how large a share of what the cards draw, and the documents
+    // that give those numbers give the script's.
+    const withoutScene = Object.values(everything).filter(plate => plate.scene).length
+    const measured = run.stdout.match(new RegExp(`^${withoutScene} of them are plates whose painted scene was left out: (\\d+) of the (\\d+) pixels their cards draw are kept whole `
+        + `\\((\\d+\\.\\d)%; from (\\d+\\.\\d)% to (\\d+\\.\\d)% a plate\\), and each of those is the scan's own pixel`, 'm'))
+    assert.ok(measured, run.stdout)
+    const [whole, drawn, share, least, most] = measured.slice(1)
+    const grouped = number => Number(number).toLocaleString('en-US')
+    for (const path of ['scripts/plates/README.md', 'CLAUDE.md']) {
+        const text = read(path).replace(/\s+/g, ' ')
+        assert.ok(text.includes(`${grouped(whole)} of the ${grouped(drawn)} pixels`), `${path} does not give the measured ${grouped(whole)} of the ${grouped(drawn)} pixels`)
+        assert.ok(text.includes(`(${share}%`) && text.includes(`${least}%`) && text.includes(`${most}%`), `${path} does not give the measured shares ${share}%, ${least}% and ${most}%`)
+    }
+})
+
+// The step that leaves a painted wash out is arithmetic on the colours of the scan, and it is shown here on a
+// picture this test draws with numbers: paper, an oval wash of sky that fades into the paper, a strip of ground,
+// a dark bird with a paper-white belly that its body closes in, two legs, and a small dark mark beside the bird,
+// as a figure number of a caption stands among the grass of a plate. Cut with no settings, the sky is
+// kept as part of the picture, which is what a painted scene does to the cutter. With a place in the sky named
+// as a wash the sky is left out and the bird and the ground are kept, and the mark with them, because it stands
+// close to the bird; with a place in the belly named as white the belly is kept too; with a rectangle round the
+// mark named to be left out, the mark is gone and nothing else is. In each cut no pixel of the scan has another colour than it had, every pixel of the
+// card that is kept whole is the scan's own after the one resize, and the same scan with the same settings gives
+// the same bytes twice. It needs the cutter's three packages, which the workflow does not install.
+const WASH_ON_A_DRAWN_PICTURE = `
+import importlib.util, json, os, sys, tempfile
+import numpy as np
+from PIL import Image
+spec = importlib.util.spec_from_file_location('cut_plate', os.path.join('scripts', 'plates', 'cut-plate.py'))
+cutter = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(cutter)
+W, H = 600, 800
+paper, sky = np.array([236, 226, 204], np.float32), np.array([150, 178, 205], np.float32)
+yy, xx = np.mgrid[0:H, 0:W]
+oval = lambda cx, cy, rx, ry: ((xx - cx) / rx) ** 2 + ((yy - cy) / ry) ** 2
+page = np.tile(paper, (H, W, 1))
+# a wash of sky behind the bird: strongest in the middle, fading into the paper at its rim
+page += (sky - paper) * (np.clip(1.25 - np.sqrt(oval(300, 330, 240, 260)), 0, 1) * 0.9)[..., None]
+page[(yy > 560) & (yy < 620) & (xx > 150) & (xx < 450)] = (70, 90, 50)     # a strip of ground
+page[oval(300, 430, 110, 140) < 1] = (60, 45, 40)                          # the bird's body
+page[oval(300, 460, 60, 70) < 1] = (244, 240, 232)                         # its white belly, closed in by the body
+page[(np.abs(xx - 280) < 6) & (yy >= 560) & (yy < 575)] = (60, 45, 40)      # two legs down to the ground
+page[(np.abs(xx - 320) < 6) & (yy >= 560) & (yy < 575)] = (60, 45, 40)
+page[(xx >= 167) & (xx < 187) & (yy >= 420) & (yy < 446)] = (50, 40, 40)      # a mark of the print, 4 pixels from the body
+folder = tempfile.mkdtemp()
+scan = os.path.join(folder, 'scan.png')
+Image.fromarray(page.round().astype(np.uint8)).save(scan)
+SKY, BODY, BELLY, GROUND, PAPER, MARK = (300, 150), (300, 330), (300, 470), (200, 590), (40, 760), (175, 433)
+def alpha_at(ex):
+    x0, y0 = ex['page'][0], ex['page'][1]
+    a = np.asarray(ex['rgba'])[..., 3]
+    return {name: int(a[y - y0, x - x0])
+            for name, (x, y) in (('sky', SKY), ('body', BODY), ('belly', BELLY), ('ground', GROUND), ('paper', PAPER), ('mark', MARK))}
+def unchanged(ex):
+    x0, y0, x1, y1 = ex['page']
+    return bool(np.array_equal(np.asarray(ex['rgba'])[..., :3], np.asarray(Image.open(scan).convert('RGB'))[y0:y1, x0:x1]))
+out = {}
+for name, settings in (('plain', {}), ('wash', {'wash': [list(SKY)]}), ('washAndWhite', {'wash': [list(SKY)], 'white': [list(BELLY)]}),
+                       ('markLeftOut', {'wash': [list(SKY)], 'white': [list(BELLY)], 'leaveOut': [[161, 414, 189, 452]]})):
+    ex, card = cutter.cut_out(scan, settings)
+    inside, differ, drawn = cutter.kept_as_scanned(ex, card)
+    out[name] = {'alpha': alpha_at(ex), 'unchanged': unchanged(ex), 'keptWhole': inside, 'notTheScans': differ, 'drawn': drawn,
+                 'sameBytesTwice': cutter.cut(scan, settings) == cutter.cut(scan, settings),
+                 'drawnOnTheCard': int((np.asarray(card)[..., 3] > 0).sum()), 'keptLeft': ex['box'][0] + ex['page'][0]}
+print(json.dumps(out))
+`
+test('the cutter leaves a painted wash and a named rectangle out, keeps a pale part that is named, and changes no pixel, on a picture the test draws', {
+    skip: !canCut && `needs numpy, pillow and scipy for ${python} (scripts/plates/requirements.txt)`,
+}, () => {
+    const run = spawnSync(python, ['-c', WASH_ON_A_DRAWN_PICTURE], { cwd: root, encoding: 'utf8' })
+    assert.equal(run.status, 0, run.stderr)
+    const cuts = JSON.parse(run.stdout)
+    assert.deepEqual(cuts.plain.alpha, { sky: 255, body: 255, belly: 0, ground: 255, paper: 0, mark: 255 }, 'cut with no settings')
+    assert.deepEqual(cuts.wash.alpha, { sky: 0, body: 255, belly: 0, ground: 255, paper: 0, mark: 255 }, 'with the sky named as a wash')
+    assert.deepEqual(cuts.washAndWhite.alpha, { sky: 0, body: 255, belly: 255, ground: 255, paper: 0, mark: 255 }, 'with the belly named as white too')
+    assert.deepEqual(cuts.markLeftOut.alpha, { sky: 0, body: 255, belly: 255, ground: 255, paper: 0, mark: 0 }, 'with the mark left out as well')
+    for (const [name, cut] of Object.entries(cuts)) {
+        assert.ok(cut.unchanged, `${name}: a pixel of the scan has another colour in what was kept`)
+        assert.ok(cut.keptWhole > 10000, `${name}: ${cut.keptWhole} pixels kept whole`)
+        assert.equal(cut.notTheScans, 0, `${name}: pixels of the card that are kept whole and are not the scan's own`)
+        // The measure is of the pixels that are kept whole, which is not all the card draws: it says how many that is.
+        assert.equal(cut.drawn, cut.drawnOnTheCard, `${name}: the measure counts other pixels than the card draws`)
+        assert.ok(cut.keptWhole < cut.drawn, `${name}: every pixel the card draws counts as kept whole`)
+        assert.ok(cut.sameBytesTwice, `${name}: the same scan and settings gave other bytes the second time`)
+    }
+    // Less is drawn on the card once the sky is left out, and more again with the belly.
+    assert.ok(cuts.wash.drawnOnTheCard < cuts.washAndWhite.drawnOnTheCard && cuts.washAndWhite.drawnOnTheCard < cuts.plain.drawnOnTheCard)
+    // And less by the mark, with the bird at the size it had: the ground under it is wider than the mark stood out.
+    assert.ok(cuts.markLeftOut.drawnOnTheCard < cuts.washAndWhite.drawnOnTheCard, 'as much is drawn with the mark left out as with it')
+    assert.equal(cuts.markLeftOut.keptLeft, cuts.washAndWhite.keptLeft)
 })
 
 // The interface strings. A missing row in a workbook breaks nothing on screen -- the English shows --
@@ -1833,8 +2097,8 @@ test('what the list of all credits says about the pack is true of it', () => {
     says('where the file was changed after the scan was made, where the file carries a recent copyright notice, '
         + 'where its page states a licence that this site cannot credit yet, '
         + 'where its page says that the plate shows another bird, '
-        + 'or where cutting the plate to the card loses a pale bird with the paper. '
-        + 'Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.')
+        + 'where cutting the plate to the card loses a pale bird with the paper, '
+        + 'where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.')
     const reasons = [
         /^The file is not the scan as it was made\./,
         /^The file's embedded data names .* copyright/,
@@ -1843,11 +2107,14 @@ test('what the list of all credits says about the pack is true of it', () => {
         /^The page states a licence (?:without saying clearly whom it asks to be named\.|that asks for credit, and the record does not hold the credit yet:)/,
         /^The plate shows another bird than the card's\./,
         /^The cut loses the bird\./,
-        /^The plate is a painted scene\./,
     ]
-    assert.deepEqual(Object.keys(held).filter(id => !reasons.some(reason => reason.test(held[id].why))), [])
+    const sceneKept = /^The plate is a painted scene, and its bird cannot be taken out of it whole\./
+    assert.deepEqual(Object.keys(held).filter(id => ![...reasons, sceneKept, SCENE_WAITS].some(reason => reason.test(held[id].why))), [])
     for (const reason of reasons)
         assert.ok(Object.values(held).some(entry => reason.test(entry.why)), `no plate is held back for ${reason}`)
+    // "Where a bird cannot be taken out of its painted scene whole": such a plate need not have a record. The list of
+    // painted scenes has it, skipped with that reason.
+    assert.ok(scenes.some(row => row.state === 'skipped' && NOT_WHOLE.test(row.why)), 'no painted scene was skipped because its bird cannot be taken out whole')
 
     // "All in the public domain", in the pack's note and at the head of the list: every plate of the
     // pack has a public-domain ground, the ones whose scan is under a licence too. A plate that
@@ -1865,6 +2132,10 @@ test('what the list of all credits says about the pack is true of it', () => {
     says('it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.')
     assert.ok(Object.values(manifest).some(credit => credit.licence), 'the list speaks of a licence, and no plate has one')
     assert.deepEqual(Object.keys(plates).filter(id => plates[id].licence && plates[id].edit), [], 'a licensed plate that was edited after the cut')
+    // "It was cut to the card from the scan", and nothing else was done to it: a plate under a licence whose painted
+    // scene was left out would be more than cut, and neither this paragraph nor the credit's "Adapted (cut to the
+    // card)" would say all that was done to it. No plate is both today; the first that is needs those words changed.
+    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].licence && manifest[id].scene), [], 'a plate under a licence whose painted scene was left out')
 
     // "A recent copyright notice": the notice a plate is held back for is of a year from which a copyright can
     // still run, and the one notice the pack shows a plate beside is of a year from which none can (the credit
@@ -1873,10 +2144,93 @@ test('what the list of all credits says about the pack is true of it', () => {
         assert.ok(Number(/\d{4}/.exec(entry.words)?.[0]) >= 1929, `${id}: held back for a notice of ${entry.words}`)
     for (const [id, plate] of Object.entries(plates))
         if (plate.pageSays.copyrightNotice) assert.ok(plate.pageSays.copyrightNotice.year < 1929, `${id}: shown beside a notice of ${plate.pageSays.copyrightNotice.year}`)
-    // "Plates from books at the Internet Archive whose bird stands in a painted scene": every plate that is held
-    // back for its scene is from such a book. The sentence says nothing of the files of Wikimedia Commons, and
-    // the pack shows plates of that source whose bird stands in a vignette of ground, water and sky.
-    assert.deepEqual(Object.keys(held).filter(id => reasons[5].test(held[id].why) && everything[id].source.name !== ARCHIVE), [])
+    // Every plate that is held back for its scene is from a book at the Internet Archive. The sentence says nothing
+    // of the files of Wikimedia Commons, and the pack shows plates of that source whose bird stands in a vignette of
+    // ground, water and sky.
+    assert.deepEqual(Object.keys(held).filter(id => sceneKept.test(held[id].why) && everything[id].source.name !== ARCHIVE), [])
+    // "Or where a painted scene is not removed yet": a plate whose cut with the scene left out waits. Its record, where
+    // it has one, is held back; the sentence stands while a painted scene waits, and goes with the last one.
+    assert.equal(scenesWaiting.length > 0, strings.some(string => string.includes('or where a painted scene is not removed yet.')),
+        'the list says that a painted scene is not removed yet exactly while one waits')
+    assert.deepEqual(Object.keys(held).filter(id => SCENE_WAITS.test(held[id].why)),
+        scenesWaiting.map(row => String(row.card)).filter(id => id in everything))
+
+    // The first paragraph ends with a sentence about the plates whose painted scene was left out: where a credit says
+    // "painted scene removed", the bird stood in a painted scene and the scene around it was left out as the plate was
+    // cut to the card, and no outline was marked for it. It speaks of the credit and not of every bird in a scene,
+    // because the pack has plates of Wikimedia Commons whose vignette the plain cut kept. The plates it is true of
+    // are those the list of painted scenes brings in, and the words the site has for them end as the sentence quotes
+    // them. "As the plate was cut to the card": the picture of such a plate is the cutter's own (its record has no
+    // "edit", which is what a picture that was changed after the cut has). "No outline was marked for it": the
+    // sentences before it say that a program marked the bird's outline where a background was taken away, which is
+    // true of the plates that were edited after the cut (test/plate-style.test.mjs holds them to it) and of none of
+    // these: a record's masks are part of its "edit".
+    says('Where a credit says "painted scene removed", the bird stood in a painted scene and the scene around it was left out '
+        + 'as the plate was cut to the card; no outline was marked for it.')
+    assert.ok(scenesIn.length > 0 && scenesIn.every(row => manifest[row.card]?.scene === 'removed'))
+    assert.deepEqual(scenesIn.map(row => String(row.card)).filter(id => everything[id].edit !== undefined || fileOf(everything[id]) !== everything[id].picture), [],
+        'a plate whose painted scene was left out, and whose picture is not the cutter\'s own')
+    const sceneText = /removed: '(Edited for Wingsearch: [^']+)'/.exec(read('src/app/plates/plates.service.ts'))?.[1]
+    assert.ok(sceneText && strings.includes(sceneText), 'the words the site has for a plate whose painted scene was left out are not a string of the pack')
+    assert.ok(sceneText.endsWith(': painted scene removed.'), 'the credit\'s line no longer ends with the words the list quotes')
+    // The two parts of the first paragraph are drawn one after the other, in one paragraph of the list.
+    assert.match(read('src/app/plates/plate-credits-dialog.component.html'), /<p>\s*\{\{about \| translate\}\}\s*\{\{aboutAScene \| translate\}\}\s*<\/p>/)
+})
+
+// What is said of a plate whose painted scene was left out is what was done and what was measured, and no more. The cutter leaves the scene
+// out and keeps the scan's own pixels; the measure is of the pixels that are kept whole, which is a share of what a
+// card draws; a pale part of a bird can go with the paper or the wash; the edge of every cut is soft. So no text of
+// the pack says that nothing of the bird was changed, or that nothing is faded or blended, and the texts that give
+// the measure give it as a share.
+test('no text says more of a plate whose painted scene was left out than was done and measured', () => {
+    const texts = ['README.md', 'CLAUDE.md', 'scripts/plates/README.md', 'i18n/README.md', 'scripts/plates/cut-plate.py', 'scripts/plates/import-plates.py',
+        'scripts/plates/decisions.json', 'src/app/plates/plate-credits-dialog.component.html', 'e2e/plates.spec.ts', 'e2e/README.md']
+    const tooMuch = [/nothing of the bird (was|is) changed/i, /no pixel of the bird was changed/i, /(is|are) faded,? (or )?blended/i,
+        /by a second reader/i]
+    for (const path of texts) {
+        const text = read(path).replace(/\s+/g, ' ')
+        for (const pattern of tooMuch) assert.ok(!pattern.test(text), `${path} says "${text.match(pattern)?.[0]}"`)
+    }
+    for (const string of strings)
+        for (const pattern of tooMuch) assert.ok(!pattern.test(string), `a string of the pack says "${string.match(pattern)?.[0]}"`)
+    // The documents that speak of the measure say what it is of.
+    for (const path of ['CLAUDE.md', 'scripts/plates/README.md'])
+        assert.match(read(path).replace(/\s+/g, ' '), /pixels the cards draw/, `${path} does not say how much of what the cards draw the measure covers`)
+})
+
+// A rectangle a cut leaves out ("leaveOut") holds a mark of the print or a piece of the scene, and which is said
+// plate by plate: in the row of "scenes" while the plate waits, and in the folder's README, between its two marks,
+// once the plate is in the pack.
+test('what a rectangle that a cut leaves out holds is said for each plate that has one', () => {
+    const readme = read('scripts/plates/README.md')
+    const table = readme.slice(readme.indexOf('<!-- rectangles -->'), readme.indexOf('<!-- /rectangles -->'))
+    assert.ok(table.startsWith('<!-- rectangles -->'), 'scripts/plates/README.md no longer has the place for what the rectangles hold')
+    const withRectangles = Object.keys(everything).filter(id => everything[id].cut?.leaveOut)
+    for (const id of withRectangles) {
+        assert.ok(everything[id].scene, `${id}: a rectangle is left out of a plate that does not say that its scene was left out`)
+        assert.match(table, new RegExp(`^\\| ${everything[id].bird.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')} \\(${id}\\) \\| \\S`, 'm'),
+            `${id} ${everything[id].bird}: scripts/plates/README.md does not say what the rectangles of its cut hold`)
+    }
+    const rows = [...table.matchAll(/^\| .*? \((\d+)\) \|/gm)].map(([, id]) => id)
+    assert.deepEqual(rows.filter(id => !withRectangles.includes(id)), [], 'a row for a plate whose cut leaves no rectangle out')
+    for (const row of scenesWaiting.filter(row => row.cut.leaveOut))
+        assert.match(row.why, /rectangles? (is|are|of the page are) left out for /, `${row.card} ${row.bird}: the row does not say what its rectangles are left out for`)
+})
+
+// A white part of a bird goes with the paper, and with a painted scene left out it can go with the wash. The folder's
+// README names the plates of that kind that are kept with such a part gone: each named is such a plate of the pack, and
+// the two numbers of the sentence are the number named and the number of plates whose painted scene was left out.
+test('the plates whose painted scene was left out that the README names as kept with a white part gone are such plates of the pack', () => {
+    const said = read('scripts/plates/README.md').replace(/\s+/g, ' ')
+        .match(/(\w+) of the (\w+) plates whose painted scene was left out are of that kind as well: (.*?)\. On a ground that is not white/)
+    assert.ok(said, 'scripts/plates/README.md no longer names the plates whose painted scene was left out that are kept with a white part gone')
+    const NUMBER = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 }
+    const number = word => NUMBER[word.toLowerCase()] ?? Number(word)
+    const named = [...said[3].matchAll(/\((\d+)\)/g)].map(([, id]) => id)
+    assert.equal(number(said[1]), named.length, 'the number of plates the sentence names')
+    assert.equal(number(said[2]), scenesIn.length, 'the number of plates whose painted scene was left out')
+    assert.deepEqual(named.filter(id => !(plates[id]?.scene)), [], 'named, and not a plate of the pack whose painted scene was left out')
+    assert.equal(new Set(named).size, named.length)
 })
 
 // What check-fetched.py makes of the file history of a file page of Wikimedia Commons, shown on a folder the
@@ -1957,16 +2311,16 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const readme = read('scripts/plates/README.md').replace(/\s+/g, ' ')
     const licensed = Object.values(manifest).filter(credit => credit.licence)
     const under = title => licensed.filter(credit => titleOf(credit.licence) === title).length
-    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. The scans of (\d+) of them are under a licence that asks for credit, (\d+) under CC BY 2\.0 and (\d+) under CC BY-SA 4\.0, and their credits name it\. (\d+) more have a record and are held back: (\d+) whose file was changed after the scan was made, (\d+) whose file carries a copyright notice, (\d+) whose page states a licence without saying clearly whom it asks to be named, (\d+) whose page states a licence that its record does not credit yet, (\d+) whose page says that the plate shows another bird, (\d+) whose cut loses a pale bird with the paper, and (\d+) whose bird stands in a painted scene\. (\d+) credits name who the scan comes from\./)
+    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. The scans of (\d+) of them are under a licence that asks for credit, (\d+) under CC BY 2\.0 and (\d+) under CC BY-SA 4\.0, and their credits name it\. (\d+) of the leaves were cut with their painted scene left out, and their credits say that they were edited\. (\d+) more have a record and are held back: (\d+) whose file was changed after the scan was made, (\d+) whose file carries a copyright notice, (\d+) whose page states a licence without saying clearly whom it asks to be named, (\d+) whose page states a licence that its record does not credit yet, (\d+) whose page says that the plate shows another bird, (\d+) whose cut loses a pale bird with the paper, (\d+) whose bird cannot be taken out of its painted scene whole, and (\d+) whose cut with the painted scene left out is not in the pack yet\. (\d+) credits name who the scan comes from\./)
     assert.ok(said, 'scripts/plates/README.md no longer has the paragraph with the pack\'s numbers')
     const from = source => Object.values(plates).filter(plate => plate.source.name === source).length
     assert.deepEqual(said.slice(1).map(Number), [
         total, total - hummingbirds, hummingbirds, from(COMMONS), from(ARCHIVE),
-        licensed.length, under('CC BY 2.0'), under('CC BY-SA 4.0'), Object.keys(held).length,
+        licensed.length, under('CC BY 2.0'), under('CC BY-SA 4.0'), scenesIn.length, Object.keys(held).length,
         why(/^The file is not the scan as it was made\./), why(/^The file's embedded data names .* copyright/),
         why(/^The page states a licence without saying clearly whom it asks to be named\./),
         why(/^The page states a licence that asks for credit, and the record does not hold the credit yet:/), why(/^The plate shows another bird than the card's\./),
-        why(/^The cut loses the bird\./), why(/^The plate is a painted scene\./),
+        why(/^The cut loses the bird\./), why(/^The plate is a painted scene, and its bird cannot be taken out of it whole\./), why(SCENE_WAITS),
         Object.values(manifest).filter(credit => credit.scan).length,
     ], 'scripts/plates/README.md')
     assert.equal(licensed.length, under('CC BY 2.0') + under('CC BY-SA 4.0'), 'a licence the paragraph does not count')
@@ -2025,6 +2379,11 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // its credit names the library under CC BY 2.0.
     const fromFlickr = Object.keys(plates).filter(id => plates[id].licence && titleOf(plates[id].licence) === 'CC BY 2.0'
         && plates[id].licence.author === 'Biodiversity Heritage Library' && plates[id].read.licence.some(entry => entry.field === 'Flickr review'))
+    // The plates that are held back until the cut that leaves their painted scene out is brought in, and the painted
+    // scenes that were skipped, by the reason their row begins with.
+    const sceneWaits = heldFor(SCENE_WAITS)
+    const HAS_PLATE = /^The bird has a plate already/
+    const skippedFor = fits => scenes.filter(row => row.state === 'skipped' && fits(row)).length
     // The files that were found later by the bird's name, for birds that had no plate: every file of Wikimedia Commons
     // outside the first import but one, the wider scan of a plate that was in it (the American Bittern's), which is
     // held to the same rules and was cut a day later.
@@ -2068,19 +2427,28 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             + '(\\d+) whose page states a licence without saying clearly whom it asks to be named \\([^()]*, card (\\d+), [^()]*\\), '
             + '(\\d+) whose page states a licence that asks for credit while its record does not hold the credit yet \\([^()]*, card (\\d+), [^()]*\\), '
             + '(\\d+) whose page says that the plate shows another bird than the card\'s \\(the Emu\'s, card 286: .*?\\), '
-            + '(\\d+) whose cut loses a pale bird with the paper, and (\\d+) whose bird stands in a painted scene\\.'), [
+            + '(\\d+) whose cut loses a pale bird with the paper, (\\d+) whose bird cannot be taken out of its painted scene whole, '
+            + 'and (\\d+) whose cut with the painted scene left out is not in the pack yet \\([^()]*, card (\\d+)\\)\\.'), [
             Object.keys(held).length, why(/^The file is not the scan as it was made\./), ...otherVersions.map(Number),
             why(/^The file's embedded data names .* copyright/),
             unclear.length, ...unclear.map(Number), uncredited.length, ...uncredited.map(Number),
-            why(/^The plate shows another bird than the card's\./), why(/^The cut loses the bird\./), why(/^The plate is a painted scene\./),
+            why(/^The plate shows another bird than the card's\./), why(/^The cut loses the bird\./),
+            why(/^The plate is a painted scene, and its bird cannot be taken out of it whole\./), sceneWaits.length, ...sceneWaits.map(Number),
         ]],
         ['whose scans the plates under a licence are', /The (\d+) plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2\.0,/,
             [fromFlickr.length]],
         ['for how many plates under a licence the records hold no other scan', /They hold none for these (\d+),/, [licensed.length]],
         ['how many plates are under CC BY-SA', /(\w+) plates? of the pack (?:is|are) under CC BY-SA today: the (\w+) candidates? \(card (\d+)\) (?:is|are) held back/,
             [under('CC BY-SA 4.0'), shareAlike.length, ...shareAlike.map(Number)]],
-        ['how many plates were cut as a trial', /(\w+) such plates from books were cut to see what the cutter makes of them,/,
-            [why(/^The plate is a painted scene\./)]],
+        ['what became of the painted scenes of the books', new RegExp('found (\\d+) such plates, .*? '
+            + '(\\d+) are in the pack with the scene left out \\(`in`, with the batch\\), '
+            + '(\\d+) were cut with the scene left out and are not in the pack yet \\(`waits`[^()]*\\), '
+            + '(\\d+) were not cut because the bird has a plate already, '
+            + '(\\d+) because of what was known of the plate before any cutting \\([^()]*\\), '
+            + 'and (\\d+) were cut and are `skipped` because the bird cannot be taken out of its painted scene whole,'), [
+            scenes.length, scenesIn.length, scenesWaiting.length, skippedFor(row => HAS_PLATE.test(row.why)),
+            skippedFor(row => !HAS_PLATE.test(row.why) && !NOT_WHOLE.test(row.why)), skippedFor(row => NOT_WHOLE.test(row.why)),
+        ]],
         ['on how many plates the French national library has which name',
             /"Gallica Digital Library" on (\w+) plates and "Bibliothèque nationale de France" on a third\./, [scannedBy('Gallica Digital Library')]],
         ['how many plates say that the source notes a copyright', /the (\w+) plates of Cassin's \*Illustrations\*, whose record at the Internet Archive/,

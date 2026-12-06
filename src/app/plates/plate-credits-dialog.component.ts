@@ -6,7 +6,7 @@ import { map } from 'rxjs/operators'
 import { AppState } from '../store/app.interfaces'
 import {
   GROUND_TEXT, LICENCE_LINE, PlateCredit, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, creditLine, editedLine,
-  groundDetail, groundFacts, licenceName, licenceWords, scanWords,
+  groundDetail, groundFacts, licenceName, licenceWords, scanWords, sceneWords,
 } from './plates.service'
 import { TranslatePipe } from '../translate.pipe'
 
@@ -20,6 +20,14 @@ export const ABOUT_THE_PICTURES = 'The bird pictures are plates from old bird bo
   'Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; ' +
   'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code ' +
   'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.'
+
+/**
+ * What follows it in the same paragraph, a key of its own: what "painted scene removed" in a credit
+ * means. Such a scene was left out by the cutter when the plate was cut to the card, which is
+ * another thing than the backgrounds the paragraph's sentence about a program speaks of.
+ */
+export const ABOUT_A_SCENE = 'Where a credit says "painted scene removed", the bird stood in a painted scene and the scene ' +
+  'around it was left out as the plate was cut to the card; no outline was marked for it.'
 
 export interface PlateCreditRow {
   id: number
@@ -44,7 +52,8 @@ export interface PlateCreditRow {
 }
 
 /**
- * The credits list, "Plate credits": every historical plate with its artist, work, year, who made
+ * The credits list, "Plate credits": every historical plate with its artist, work, year, that its
+ * painted scene was left out where it was, who made
  * the scan where its page says, its source with a link to the scan's page, the licence of the scan
  * where its page states one that asks for credit, what this site did to the picture after the cut
  * where it did anything, and the ground on which it is public domain, with the facts that ground
@@ -63,6 +72,7 @@ export class PlateCreditsDialogComponent {
   private translate = inject(TranslatePipe)
 
   readonly about = ABOUT_THE_PICTURES
+  readonly aboutAScene = ABOUT_A_SCENE
 
   /**
    * The words of the line that names the source, in the site's language. A method, as in the
@@ -75,6 +85,11 @@ export class PlateCreditsDialogComponent {
   /** The words before and after the source's name in the line that names who made the scan. */
   scan(row: PlateCreditRow): [string, string] {
     return scanWords(row, this.words(SCAN_VIA))
+  }
+
+  /** That the painted scene of a row's plate was left out, in the words its credit under the plate has; nothing for any other. */
+  sceneRemoved(row: PlateCreditRow): string {
+    return sceneWords(row.credit, text => this.words(text))
   }
 
   /** "CC BY 2.0", the words of the link to a licence's text. */

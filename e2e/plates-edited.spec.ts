@@ -33,6 +33,11 @@ const LIST_ABOUT = 'The bird pictures are plates from old bird books, all in the
   + 'Each was cut to the card from a scan. On some, this site took away a frame or a painted background or softened a cut edge; '
   + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
   + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.'
+// The sentence that follows it in the same paragraph, a string of its own: it is about the plates whose
+// painted scene the cut itself left out, which are not edited plates in this spec's sense and have a
+// line of their own (e2e/plates.spec.ts holds that line).
+const LIST_ABOUT_A_SCENE = 'Where a credit says "painted scene removed", the bird stood in a painted scene and the scene '
+  + 'around it was left out as the plate was cut to the card; no outline was marked for it.'
 const CREDITS_NAME = 'Plate credits'
 
 type Say = (text: string) => string
@@ -122,7 +127,7 @@ test('the list of all credits says what was done in the rows of the edited plate
   const list = creditsList(page)
   await expect(list.getByRole('heading', { name: CREDITS_NAME })).toBeVisible()
 
-  await expect(list.locator('.plate-credits > p').first()).toHaveText(LIST_ABOUT)
+  await expect(list.locator('.plate-credits > p').first()).toHaveText(`${LIST_ABOUT} ${LIST_ABOUT_A_SCENE}`)
   // As many rows have the line as the build has edited plates: no other row has it.
   await expect(list.locator('li .edited')).toHaveCount(editedInTheBuild.length)
   for (const plate of EDITED) {
@@ -157,7 +162,8 @@ for (const language of ['de', 'pl', 'jp']) {
     await credit(dialog).getByRole('button').click()
     const row = creditsList(page).locator('li').filter({ has: page.locator(`a[href="${await credit(dialog).getByRole('link').getAttribute('href')}"]`) })
     await expect(row.locator('.edited')).toHaveText(editedLine(words, koel.done))
-    await expect(creditsList(page).locator('.plate-credits > p').first()).toHaveText(words(LIST_ABOUT))
+    await expect(creditsList(page).locator('.plate-credits > p').first())
+      .toHaveText(`${words(LIST_ABOUT)} ${words(LIST_ABOUT_A_SCENE)}`)
   })
 }
 

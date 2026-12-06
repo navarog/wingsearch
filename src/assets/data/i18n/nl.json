@@ -6694,9 +6694,6 @@
     "The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.": {
       "Translated": "De scans zijn bestanden van Wikimedia Commons of pagina's van boeken bij het Internet Archive. Waar de pagina van een bestand de bibliotheek, het museum of een andere houder noemt waar de scan vandaan komt, noemt de bronvermelding die ook; bij een boek van het Internet Archive is dat de bibliotheek die de beschrijving van het boek daar als bijdrager noemt. De repository van de site vermeldt elk bestand met adres en controlegetal, zoals het op 4 of 5 december 2026 is opgehaald door een programma dat zich bij de server bekendmaakt."
     },
-    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.": {
-      "Translated": "Een plaat wordt achtergehouden, en de vogel houdt zijn silhouet, als het bestand na het scannen is bewerkt, als het bestand een recente auteursrechtvermelding draagt, als de pagina een licentie noemt die deze site nog niet kan vermelden, als de pagina zegt dat de plaat een andere vogel toont, of als bij het uitsnijden op kaartformaat een lichte vogel met het papier verloren gaat. Platen uit boeken bij het Internet Archive waarvan de vogel in een geschilderd tafereel staat, worden voorlopig achtergehouden."
-    },
     "Public domain: the artist died more than 100 years ago": {
       "Translated": "Publiek domein: de kunstenaar is meer dan 100 jaar geleden overleden"
     },
@@ -7559,6 +7556,15 @@
       "Translated": null
     },
     "edges softened": {
+      "Translated": null
+    },
+    "Edited for Wingsearch: painted scene removed.": {
+      "Translated": null
+    },
+    "Where a credit says \"painted scene removed\", the bird stood in a painted scene and the scene around it was left out as the plate was cut to the card; no outline was marked for it.": {
+      "Translated": null
+    },
+    "A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.": {
       "Translated": null
     }
   },

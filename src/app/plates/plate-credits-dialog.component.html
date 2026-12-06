@@ -4,6 +4,7 @@
   <div matDialogContent class="plate-credits">
     <p>
       {{about | translate}}
+      {{aboutAScene | translate}}
     </p>
     <p>
       {{'The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file with its address and its checksum, as it was fetched on 4 or 5 December 2026 by a program that names itself to the server.' | translate}}
@@ -12,13 +13,16 @@
       {{'Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.' | translate}}
     </p>
     <p>
-      {{'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, or where cutting the plate to the card loses a pale bird with the paper. Plates from books at the Internet Archive whose bird stands in a painted scene are held back for now.' | translate}}
+      {{'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet.' | translate}}
     </p>
     <ul>
       @for (row of rows; track row.id) {
         <li>
           <span class="bird">{{row.name}}</span>
           <span class="credit">{{row.line}}</span>
+          @if (sceneRemoved(row); as said) {
+            <span class="scene-removed">{{said}}</span>
+          }
           @if (row.scan) {
             <span class="source">{{words('Scan')}}:
               {{scan(row)[0]}}<a [href]="row.page" target="_blank" rel="noopener noreferrer"

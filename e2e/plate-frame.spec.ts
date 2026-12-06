@@ -33,7 +33,7 @@ interface Framed { id: number, name: string, box: number[], tall: number, faint?
 const WIDEST: Framed[] = [
   { id: 140, name: 'Greater Roadrunner', box: [73, 195, 355, 152], tall: 40 },
   { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 },
-  { id: 3, name: 'American Avocet', box: [73, 186, 355, 170], tall: 43 },
+  { id: 462, name: 'Indian Courser', box: [73, 188, 355, 166], tall: 42 },
 ]
 // The three narrowest. All are taller than the tallest frame, which is the last step under the
 // picture's own shape: they stand in it with more room at their sides.
