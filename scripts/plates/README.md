@@ -738,6 +738,7 @@ masks:
 | Red-Breasted Nuthatch (200) | the trunk the two birds cling to ended in a straight cut at the bottom of the picture: it fades | edges softened |
 | Shining Sunbeam (2012) | the scan ends at the book's gutter, and the wash and the leaves beside the right-hand stem ended there in a straight cut: that stretch fades | edges softened |
 | Tufted Puffin (496) | specks of the caption and of the engravers' lines stood under the picture, and the ground under the two birds ended in straight cuts at the left, the bottom and the right: the picture is cut again from a box that ends above the lettering, and the three cut sides fade | recut, edges softened |
+| White-Breasted Nuthatch (245) | the trunk the four birds cling to ended in a straight cut at the bottom of the picture: it fades | edges softened |
 | Wilson's Storm Petrel (254) | the plate was kept as a block of painted sea and sky with a keg afloat, cut straight at three sides, behind two birds in flight: the scene is taken away, and the two birds stay as the scan has them | background removed |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
