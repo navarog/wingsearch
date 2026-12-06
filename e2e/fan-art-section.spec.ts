@@ -5,9 +5,12 @@ import { flatPicture } from './made-up-plate.mjs'
 import { type Shift, watchThePage } from './page-watch'
 
 // The "Fan art" part of a bird's page (src/app/fan-art). Every bird's and every hummingbird's page
-// has it, at one place, under one heading: Robbie's drawing where he has drawn the bird, the
-// pictures players sent, what the Fan Art Pack adds to the card, or the sentence that there is
-// nothing yet; and last, always, the way to send a picture.
+// has it, at one place, under one heading: Robbie's drawing where he has drawn the bird and the
+// pictures players sent, each with its credit under it, or the sentence that there is nothing yet;
+// and last, always, the way to send a picture. Nothing in it stands under no picture: the part says
+// nothing of the publisher's Fan Art Pack, of whose cards the site has no picture (reported by the
+// site's owner, 6 Dec 2026: such a bird's part was a small heading and a credit, and looked empty).
+// Where that pack's card has another beak, the page says so with the card's facts, under the fold.
 //
 // The players' pack is empty, so a player's picture here is made up: the test answers the request
 // for the file of records and for the picture itself, with a record of somebody who does not exist
@@ -17,13 +20,14 @@ import { type Shift, watchThePage } from './page-watch'
 interface Card { id: number, name: string }
 // Robbie has drawn it. The Fan Art Pack has no card of it; the historical plates have one.
 const REDSTART: Card = { id: 10, name: 'American Redstart' }
-// A card of the Fan Art Pack whose beak faces the other way, and nothing else. An apostrophe in the name.
+// A card of the Fan Art Pack whose beak faces the other way, and no picture: the part says that there
+// is nothing yet, and the beak is told with the card's facts. An apostrophe in the name.
 const BOOBY: Card = { id: 263, name: 'Abbott\'s Booby' }
 // The bird that gets the made-up player's picture. A letter outside the plain Latin ones; a plate.
 const KERERU: Card = { id: 300, name: 'Kererū' }
 // Nothing: no drawing, no card in the pack, no plate.
 const WIGEON: Card = { id: 618, name: 'Chiloé Wigeon' }
-// Robbie's drawing, a card in the pack and a plate: with a made-up picture, every kind of thing at once.
+// Robbie's drawing, a card in the pack and a plate: with a made-up picture, every kind of picture at once.
 // Its page goes on after the fan art: it is one of the few birds with the part about the bird itself.
 const WOODPECKER: Card = { id: 2, name: 'Acorn Woodpecker' }
 // The same kinds of thing, on a page that ends with the fan art.
@@ -163,19 +167,22 @@ const FOUR: { card: Card, what: string, made?: boolean, order: string[], art: Re
     },
   },
   {
-    card: BOOBY, what: 'a bird of the Fan Art Pack',
-    order: ['H2', 'fan-art', 'submit', 'submit-note'],
+    card: BOOBY, what: 'a bird of the Fan Art Pack, of which the site has no picture',
+    order: ['H2', 'none', 'submit', 'submit-note'],
     art: { silhouette: 'assets/cards/birds/263.webp', robbie: 'assets/cards/birds/263.webp', plates: 'assets/cards/birds/263.webp' },
     expects: async page => {
       const { pictures, text } = await drawn(page)
-      // The site has no picture of the pack's card.
+      // The site has no picture of the pack's card, so the part has none and says so: no heading
+      // of the pack and no credit of its artist with nothing over them.
       expect(pictures).toEqual([])
-      await expect(part(page).locator('.fan-art h3')).toHaveText('Fan Art Pack')
-      await expect(part(page).locator('.fan-art-flavor')).toHaveText('Kasey cut this Abbott\'s Booby from construction paper and toilet paper.')
-      await expect(part(page).locator('.fan-art-beak .direction')).toHaveText([/^Fan Art card/, /^Regular card/])
-      await expect(part(page).locator('.fan-art-beak .direction img')).toHaveCount(2)
-      await expect(part(page).locator('.fan-art-beak-note')).toHaveText('The beak filter uses the regular card.')
-      expect(text).not.toContain('No fan art')
+      await expect(part(page).locator('.none')).toHaveText('No fan art for this bird yet.')
+      expect(text).toBe(`Fan art No fan art for this bird yet. Submit your art ${NOTE}`)
+      await expect(part(page).locator('h3, figcaption')).toHaveCount(0)
+      // The pack's card has another beak, and that is said with the card's facts.
+      const beak = sheet(page).locator('.head > app-pack-beak')
+      await expect(beak.locator('.direction')).toHaveText([/^Fan Art card/, /^Regular card/])
+      await expect(beak.locator('.direction img')).toHaveCount(2)
+      await expect(beak.locator('.beak-note')).toHaveText('The beak filter uses the regular card.')
     },
   },
   {
@@ -271,17 +278,20 @@ test('the part stays as it is when the choice is changed in the "Bird display" l
 
 // ---- every kind of card ----
 
-test('a bird with a drawing, a player\'s picture and a card in the pack has them in that order, and several pictures stand in one row',
+test('a bird with a drawing, a player\'s picture and a card in the pack has the two pictures in that order, in one row, and nothing of the pack',
   async ({ page, context, baseURL, isMobile }) => {
     await returning(context, baseURL)
     await players(page, { [WOODPECKER.id]: record(WOODPECKER) })
     await open(page, WOODPECKER)
-    expect(await order(page)).toEqual(['H2', 'pictures', 'fan-art', 'submit', 'submit-note'])
+    expect(await order(page)).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
     await reach(page)
     const { pictures } = await drawn(page)
     expect(pictures.map(picture => picture.src)).toEqual(['assets/cards/birds-robbie/2.webp', 'assets/cards/birds-community/2.webp'])
     await expect(part(page).locator('figcaption .by')).toHaveText([ROBBIE_CREDIT, 'By Jane Example'])
-    await expect(part(page).locator('.fan-art h3')).toHaveText('Fan Art Pack')
+    // The site has no picture of the pack's card: the part has no heading and no credit for it.
+    await expect(part(page).locator('h3')).toHaveCount(0)
+    await expect(part(page)).not.toContainText('Fan Art Pack')
+    await expect(part(page).locator('figcaption')).toHaveCount(2)
     // Each picture in a place of its own shape, no wider than 220px and no wider than the page's column.
     const column = (await part(page).boundingBox()).width
     const frames = await part(page).locator('.frame').evaluateAll(all => all.map(el => el.getBoundingClientRect().toJSON()))
@@ -482,7 +492,9 @@ const misplaced = (page: Page, expected: string[]) => page.evaluate(expected => 
     if (el.scrollWidth > el.clientWidth + 1 && getComputedStyle(el).overflowX !== 'visible') found.push(`${name(el)} cuts its text off`)
   }
   // The things of the part, one under the other; the pictures of a row beside or under each other.
-  const things = Array.from(art.querySelectorAll('section > h2, .pictures > li, section > .fan-art, section > .none, section > .submit, section > .submit-note'))
+  const things = Array.from(art.querySelectorAll('section > h2, .pictures > li, section > .none, section > .submit, section > .submit-note'))
+  // And nothing else: whatever else stood in the part would stand under no picture.
+  if (art.querySelectorAll('section > *:not(.pictures), .pictures > *').length !== things.length) found.push('the part holds something else')
   things.forEach((a, i) => things.slice(i + 1).forEach(b => {
     if (overlap(box(a), box(b))) found.push(`${name(a)} lies on ${name(b)}`)
     if (!(a.tagName === 'LI' && b.tagName === 'LI') && box(b).top < box(a).bottom - 0.5) found.push(`${name(b)} begins above the end of ${name(a)}`)
@@ -500,9 +512,6 @@ const misplaced = (page: Page, expected: string[]) => page.evaluate(expected => 
     lines.forEach((a, i) => lines.slice(i + 1).forEach(b => { if (overlap(box(a), box(b))) found.push('two lines of a credit lie on each other') }))
     if (!credit.textContent.trim()) found.push('a picture without a credit')
   }
-  // What the Fan Art Pack adds: its lines one under the other.
-  const lines = Array.from(art.querySelectorAll('.fan-art > *'))
-  lines.forEach((a, i) => lines.slice(i + 1).forEach(b => { if (overlap(box(a), box(b))) found.push(`${name(a)} lies on ${name(b)}`) }))
   return found
 }, expected)
 
@@ -628,7 +637,6 @@ test('nothing on the page moves when the part\'s pictures arrive', async ({ page
   await open(page, AVOCET)
   expect(await cardArt(page)).toBe('assets/cards/birds/3.webp')
   await expect(sheet(page).locator('> app-bird-side'), 'a page that ends with the fan art').toHaveCount(0)
-  await expect(part(page).locator('.fan-art h3'), 'the bird has a card in the pack').toHaveText('Fan Art Pack')
   // The page is shown without waiting for them: their places are there, empty, at the pictures' shape.
   const before = { card: await cardPlace(page), all: await places(page) }
   await part(page).evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }))
@@ -689,7 +697,9 @@ test('the page waits for the file of the players\' pictures, so that the part is
       watch.whole ??= performance.now()
       if (performance.now() - watch.whole < 500) return null
       const frame = watch.frames.at(-1)
-      return { after: frame.after, shown: frame.shown, none: paper.querySelectorAll('app-fan-art .none').length }
+      // The part has no picture to show yet and says so, in a sheet that is held back: what counts is what is in sight.
+      const inSight = Array.from(paper.querySelectorAll('app-fan-art .none')).filter(el => getComputedStyle(el).visibility !== 'hidden')
+      return { after: frame.after, shown: frame.shown, none: inSight.length }
     }, null, { polling: 'raf', timeout: 60_000 })
     held = await whole.jsonValue()
     release()
@@ -701,10 +711,10 @@ test('the page waits for the file of the players\' pictures, so that the part is
   expect(first, 'three loads, and on each the page\'s three seconds were over before the file could be let go').toBeLessThan(WHOLE_WITHIN - 100)
   expect(asked, 'the file is asked for once').toBe(1)
   expect(held.shown, `the page shows what it holds ${Math.round(held.after)} ms after it came, with the players' file still on its way`).toBe(false)
-  expect(held.none, 'the page does not say "nothing yet" before it knows').toBe(0)
+  expect(held.none, 'the page does not show "nothing yet" before it knows').toBe(0)
   expect(first, 'the page is shown once the file has answered').toBeGreaterThanOrEqual(held.after)
 
-  // The part is shown as it stays: with the picture's place, and without ever having said that there is nothing.
+  // The part is shown as it stays: with the picture's place, and without ever having shown that there is nothing.
   expect(await order(page)).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
   const before = await places(page)
   await reach(page)
@@ -715,30 +725,50 @@ test('the page waits for the file of the players\' pictures, so that the part is
     + `after the page came, and the page was still held back; it was shown ${Math.round(first)} ms after it came, once the file had answered` })
 })
 
-test('when the file of the players\' pictures does not answer, the page is shown without it and nothing above the part moves when it comes',
-  async ({ page, context, baseURL }) => {
-    await returning(context, baseURL)
-    let release: () => void
-    const released = new Promise<void>(done => release = done)
-    await page.route(FILE, async route => {
-      await released
-      await route.fulfill({ json: { pictures: {} } })
-    })
-    await page.goto(`card/${WIGEON.id}`)
-    // The page's own limit is three seconds; then it shows what it has.
-    await expect(page.locator('.card-page.arriving')).toHaveCount(0, { timeout: 15_000 })
-    await shown(page, WIGEON)
-    // The heading and the way to send a picture are there, and the page does not say that there is nothing: it does not know.
-    expect(await order(page)).toEqual(['H2', 'submit', 'submit-note'])
-    const before = await places(page, true)
-    expect(Object.keys(before).length).toBeGreaterThan(100)
+// A page that is shown before the file has answered has no picture of the bird to show, and says
+// so: a heading with nothing under it but the link looked like a part that had failed to load. When
+// the file comes, a bird it has nothing of keeps its page as it is, to the pixel, and a bird it has
+// a picture of gets the picture in the sentence's place, with nothing above the part moving.
+for (const [brings, pictures] of [['nothing of the bird', {}], ['a picture of the bird', { [WIGEON.id]: record(WIGEON) }]] as [string, Record<number, Made>][]) {
+  test(`when the file of the players' pictures does not answer, the page is shown without it; it comes with ${brings}, and nothing above the part moves`,
+    async ({ page, context, baseURL }) => {
+      await returning(context, baseURL)
+      let release: () => void
+      const released = new Promise<void>(done => release = done)
+      await page.route(FILE, async route => {
+        await released
+        await route.fulfill({ json: { pictures } })
+      })
+      await page.route(PICTURE, route => route.fulfill({ contentType: 'image/webp', body: flatPicture(680, 1020, [91, 127, 154, 255]) }))
+      await page.goto(`card/${WIGEON.id}`)
+      // The page's own limit is three seconds; then it shows what it has.
+      await expect(page.locator('.card-page.arriving')).toHaveCount(0, { timeout: 15_000 })
+      await shown(page, WIGEON)
+      // The site has no picture of the bird to show, and the part says so, with the way to send one.
+      expect(await order(page)).toEqual(['H2', 'none', 'submit', 'submit-note'])
+      await expect(part(page).locator('.none')).toHaveText('No fan art for this bird yet.')
+      const before = { above: await places(page, true), all: await places(page) }
+      expect(Object.keys(before.above).length).toBeGreaterThan(100)
 
-    release()
-    await expect(part(page).locator('.none')).toHaveText('No fan art for this bird yet.')
-    expect(await order(page)).toEqual(['H2', 'none', 'submit', 'submit-note'])
-    // The part is the last of this page, so what its new line pushes down is its own link and nothing else.
-    expect(await places(page, true)).toEqual(before)
-  })
+      release()
+      if (brings === 'nothing of the bird') {
+        // What the part said was so. Nothing changes; the file is given the time a late answer takes to be drawn.
+        await page.waitForResponse(FILE)
+        await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))))
+        expect(await order(page)).toEqual(['H2', 'none', 'submit', 'submit-note'])
+        expect(await places(page), 'the whole sheet, the part too').toEqual(before.all)
+      } else {
+        // The sentence gives its place to the picture. The part is the last of this page, so what
+        // the picture pushes down is the part's own link and nothing else.
+        await expect(part(page).locator('.piece')).toHaveCount(1)
+        expect(await order(page)).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
+        await expect(part(page).locator('.none')).toHaveCount(0)
+        await reach(page)
+        await expect(part(page).locator('figcaption .by')).toHaveText('By Jane Example')
+        expect(await places(page, true)).toEqual(before.above)
+      }
+    })
+}
 
 // One request for the file serves a whole visit. A request that did not answer used to hold every
 // card's page of the visit for the page's three seconds, because each page waited for the same request.
@@ -785,7 +815,7 @@ test('a players\' file that does not answer holds the first page of a visit and 
   // The first page of the visit asks for the file and gives it the page's three seconds.
   const first = await heldFor(WIGEON)
   expect(first, 'the first page waits for the file as long as a page waits for anything').toBeGreaterThanOrEqual(WHOLE_WITHIN - 100)
-  expect(await order(page)).toEqual(['H2', 'submit', 'submit-note'])
+  expect(await order(page)).toEqual(['H2', 'none', 'submit', 'submit-note'])
   await toTheList()
 
   // The request is still out. It has had its time: the pages after it are not held for it.
@@ -793,15 +823,18 @@ test('a players\' file that does not answer holds the first page of a visit and 
   for (const card of [BOOBY, REDSTART, KERERU]) {
     later.push(await heldFor(card))
     expect(asked, 'one request for the visit').toBe(1)
-    await expect(part(page).locator('.none'), 'the page does not say "nothing yet" before it knows').toHaveCount(0)
+    // Each page shows what the site has without the file: Robbie's drawing, or the sentence that there is no picture.
+    expect(await order(page), card.name).toEqual(['H2', card === REDSTART ? 'pictures' : 'none', 'submit', 'submit-note'])
     if (card !== KERERU) await toTheList()
   }
   for (const held of later)
     expect(held, `the pages after the first were held for ${later.join(', ')} ms`).toBeLessThan(WHOLE_WITHIN / 2)
 
-  // The request went on, and the page that is open says what it brought.
+  // The request went on, and brought nothing of the bird whose page is open: the page stays as it is.
   release()
+  await page.waitForResponse(FILE)
   await expect(part(page).locator('.none')).toHaveText('No fan art for this bird yet.')
+  expect(await order(page)).toEqual(['H2', 'none', 'submit', 'submit-note'])
   expect(asked, 'one request for the visit').toBe(1)
   test.info().annotations.push({ type: 'measured', description: `with the players' file not answering, the first page of the visit was held for ${first} ms `
     + `and the three after it for ${later.join(', ')} ms` })
@@ -821,8 +854,9 @@ test('after a players\' file that could not be fetched, the cards an open page g
     await page.route(PICTURE, route => route.fulfill({ contentType: 'image/webp', body: flatPicture(680, 1020, [91, 127, 154, 255]) }))
 
     await open(page, KINGFISHER)
-    // What the site knows without the file is shown, and nothing is said of the players' pictures.
-    expect(await order(page)).toEqual(['H2', 'fan-art', 'submit', 'submit-note'])
+    // What the site has without the file is shown: no picture of this bird, which the part says.
+    // (The bird has a card in the Fan Art Pack, of which the part says nothing.)
+    expect(await order(page)).toEqual(['H2', 'none', 'submit', 'submit-note'])
     expect(asked).toBe(1)
     // A mark on the part, to see that the cards that follow are shown by the same one.
     await part(page).evaluate(el => el.setAttribute('data-made-for', 'the first card'))
@@ -840,7 +874,7 @@ test('after a players\' file that could not be fetched, the cards an open page g
     await page.goBack()
     await shown(page, KINGFISHER)
     await expect(part(page)).toHaveAttribute('data-made-for', 'the first card')
-    expect(await order(page)).toEqual(['H2', 'pictures', 'fan-art', 'submit', 'submit-note'])
+    expect(await order(page)).toEqual(['H2', 'pictures', 'submit', 'submit-note'])
     await reach(page)
     await expect(part(page).locator('figcaption .by')).toHaveText('By Jane Example')
     expect((await drawn(page)).pictures.map(picture => [picture.src, picture.file])).toEqual([['assets/cards/birds-community/27.webp', '680x1020']])
@@ -888,36 +922,74 @@ test('a picture of the part is left to the browser, with its size written on it,
 
 // ---- the page as it is written at build time ----
 
-test('a bird\'s address shows the part as text, with its credits and the same link, to a browser that runs no script', async ({ browser, baseURL, page }) => {
-  const context = await browser.newContext({ baseURL, javaScriptEnabled: false })
-  await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => route.abort('blockedbyclient'))
-  const plain = await context.newPage()
-  const summary = plain.locator('.card-summary')
-  await returning(page.context(), baseURL)
+// The page a card's address is served with is what a reader without scripts gets, and a crawler. Its
+// part follows the same rule as the app's: a credit stands under its picture, and a bird without a
+// picture gets the sentence. The picture is written inside <noscript>, so a browser that runs the
+// app does not ask for it a second time (the test above counts), and this one, which runs no
+// script, draws it.
+test('a bird\'s address shows the part to a browser that runs no script: each credit under its picture, or the sentence, and the same link',
+  async ({ browser, baseURL, page }) => {
+    const context = await browser.newContext({ baseURL, javaScriptEnabled: false })
+    await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => route.abort('blockedbyclient'))
+    const plain = await context.newPage()
+    const summary = plain.locator('.card-summary')
+    await returning(page.context(), baseURL)
 
-  for (const [card, says] of [
-    [REDSTART, ROBBIE_CREDIT],
-    [BOOBY, 'Fan Art Pack Kasey cut this Abbott\'s Booby from construction paper and toilet paper. '
-      + 'Beak direction: Fan Art card right, regular card left. The beak filter uses the regular card.'],
-    [KERERU, 'No fan art for this bird yet.'],
-    [WIGEON, 'No fan art for this bird yet.'],
-    [WOODSTAR, 'No fan art for this bird yet.'],
-  ] as [Card, string][]) {
-    expect((await plain.goto(`card/${card.id}`)).status()).toBe(200)
-    await expect(summary.getByRole('heading', { level: 2 })).toHaveText('Fan art')
+    for (const [card, says, picture] of [
+      [REDSTART, ROBBIE_CREDIT, 'assets/cards/birds-robbie/10.webp'],
+      // A card in the Fan Art Pack, of which the site has no picture: nothing of the pack, and the sentence.
+      [BOOBY, 'No fan art for this bird yet.'],
+      [KINGFISHER, 'No fan art for this bird yet.'],
+      [KERERU, 'No fan art for this bird yet.'],
+      [WIGEON, 'No fan art for this bird yet.'],
+      [WOODSTAR, 'No fan art for this bird yet.'],
+    ] as [Card, string, string?][]) {
+      expect((await plain.goto(`card/${card.id}`)).status()).toBe(200)
+      await expect(summary.getByRole('heading', { level: 2 })).toHaveText('Fan art')
+      const text = (await summary.innerText()).replace(/\s+/g, ' ')
+      expect(text).toContain(`Fan art ${says} Submit your art (opens GitHub in a new tab) ${NOTE} Search all Wingspan cards`)
+      expect(text, card.name).not.toContain('Fan Art Pack')
+      expect(text, card.name).not.toContain('Illustrated by')
+      // The link is the one the app's page has for the card.
+      const link = summary.getByRole('link', { name: 'Submit your art' })
+      await expect(link).toHaveCount(1)
+      await expect(link).toHaveAttribute('target', '_blank')
+      await expect(link).toHaveAttribute('rel', 'noopener noreferrer')
+      await open(page, card)
+      expect(await link.getAttribute('href'), card.name).toBe((await formLink(page)).href)
+      // A credit has its picture over it, drawn, and a page without a credit has no picture.
+      const pictures = await summary.locator('img').evaluateAll((all: HTMLImageElement[]) => all.map(one => ({
+        src: one.getAttribute('src'), drawn: one.complete && one.naturalWidth > 0, alt: one.alt,
+        endsAt: one.getBoundingClientRect().bottom, wide: one.getBoundingClientRect().width,
+        // Where the words of the credit begin: what the picture's own list item holds after the picture.
+        creditAt: (() => {
+          const item = one.closest('li')
+          const words = document.createRange()
+          words.setStartAfter(one.closest('noscript') ?? one)
+          words.setEndAfter(item.lastChild)
+          return Math.min(...Array.from(words.getClientRects()).filter(rect => rect.width > 0).map(rect => rect.top))
+        })(),
+        credit: one.closest('li').textContent.replace(/\s+/g, ' ').trim(),
+      })))
+      expect(pictures.map(one => one.src), card.name).toEqual(picture ? [picture] : [])
+      for (const one of pictures) {
+        expect(one.drawn, `${one.src} is drawn`).toBe(true)
+        expect(one.alt).toBe(`${card.name}, fan art by Robbie`)
+        expect(one.wide).toBeGreaterThan(100)
+        expect(one.credit).toBe(says)
+        expect(one.creditAt, 'the credit begins under its picture').toBeGreaterThanOrEqual(one.endsAt - 0.5)
+        expect(one.creditAt - one.endsAt, 'and right under it').toBeLessThan(12)
+      }
+    }
+
+    // The beak of the pack's card is told with the card's facts, before the part, in the app's words.
+    expect((await plain.goto(`card/${BOOBY.id}`)).status()).toBe(200)
     const text = (await summary.innerText()).replace(/\s+/g, ' ')
-    expect(text).toContain(`Fan art ${says} Submit your art (opens GitHub in a new tab) ${NOTE} Search all Wingspan cards`)
-    // The link is the one the app's page has for the card.
-    const link = summary.getByRole('link', { name: 'Submit your art' })
-    await expect(link).toHaveCount(1)
-    await expect(link).toHaveAttribute('target', '_blank')
-    await expect(link).toHaveAttribute('rel', 'noopener noreferrer')
-    await open(page, card)
-    expect(await link.getAttribute('href'), card.name).toBe((await formLink(page)).href)
-    // The page written at build time is text: it asks for no picture of the part.
-    await expect(summary.locator('img')).toHaveCount(0)
-  }
-  expect((await plain.goto(`card/${ANATOMIST.id}`)).status()).toBe(200)
-  await expect(summary).not.toContainText('Fan art')
-  await context.close()
-})
+    const beak = 'Beak direction: Fan Art card right, regular card left. The beak filter uses the regular card.'
+    expect(text.split(beak), 'said once').toHaveLength(2)
+    expect(text.indexOf(beak)).toBeLessThan(text.indexOf('Fan art No fan art'))
+
+    expect((await plain.goto(`card/${ANATOMIST.id}`)).status()).toBe(200)
+    await expect(summary).not.toContainText('Fan art')
+    await context.close()
+  })

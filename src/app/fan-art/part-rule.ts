@@ -33,7 +33,9 @@ export interface PartRule {
  */
 export function partFaults(part: Element, rule: PartRule = {}): string[] {
   const faults: string[] = []
-  const said = (node: Node) => (node.textContent ?? '').replace(/\s+/g, ' ').trim()
+  // What an element says, with a space between what its children say: a heading and the line under it are two things.
+  const words = (node: Node): string => node.nodeType === 3 ? node.textContent ?? '' : Array.from(node.childNodes).map(words).join(' ')
+  const said = (node: Node) => words(node).replace(/\s+/g, ' ').trim()
   const short = (text: string) => text.length > 70 ? text.slice(0, 67) + '…' : text
   const classOf = (el: Element) => (el.getAttribute('class') ?? '').trim()
   const named = (el: Element) => el.tagName.toLowerCase() + (classOf(el) ? '.' + classOf(el).split(/\s+/).join('.') : '')
