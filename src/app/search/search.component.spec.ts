@@ -23,6 +23,7 @@ import { CookiesService } from '../cookies.service'
 import { AnalyticsService } from '../analytics.service'
 import { bonusCardSearch, changeAssetPack, changeLanguage, resetLanguage, search } from '../store/app.actions'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
+import { tryFanArtFilter } from '../store/fan-art-filter'
 import { LANGUAGES, defaultQuery } from '../store/view-address'
 import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
@@ -85,8 +86,16 @@ describe('SearchComponent', () => {
     cookieJar = {}
   })
 
+  // A spec that tries the Fan Art Pack filter one way or the other says so itself; every other one
+  // runs with the flag as it is (store/fan-art-filter.ts).
+  afterEach(() => tryFanArtFilter())
+
+  // The filter is hidden. These hold what the form does with it when the flag is set.
   describe('the Fan Art Pack filter', () => {
-    beforeEach(() => open())
+    beforeEach(() => {
+      tryFanArtFilter(true)
+      open()
+    })
 
     it('starts off', () => {
       expect(component.query.fanArt).toBe(false)
@@ -115,6 +124,65 @@ describe('SearchComponent', () => {
       component.toggleFanArt()
 
       expect(cookies.setCookie).not.toHaveBeenCalled()
+    })
+  })
+
+  // The form while the filter is hidden: it has no way to ask for it, and what an address from
+  // before asks for is not taken over.
+  describe('the Fan Art Pack filter, hidden', () => {
+    beforeEach(() => tryFanArtFilter(false))
+
+    it('is not something the form can switch on', () => {
+      open()
+      const searches = dispatched(search.type).length
+      component.toggleFanArt()
+
+      expect(component.query.fanArt).toBe(false)
+      expect(dispatched(search.type).length).toBe(searches)
+      expect(bar.writes).toEqual([])
+    })
+
+    it('is left out of the view an address asks for, and the rest of that view is searched', () => {
+      open('?find=heron&nest=bowl&eggs=2-4&fanart=on&expansion=base,european&lang=de')
+
+      expect(component.query.fanArt).toBe(false)
+      expect(lastSearch().fanArt).toBe(false)
+      expect(lastSearch().main).toBe('heron')
+      expect(lastSearch().nest).toEqual({ bowl: true, cavity: false, ground: false, none: false, platform: false, wild: false })
+      expect(lastSearch().eggs).toEqual({ min: 2, max: 4 })
+      expect(component.eggs).toEqual({ min: 2, max: 4 })
+      expect(component.selectedExpansions).toEqual(['core', 'european'])
+      expect(component.language).toBe('de')
+      expect(dispatched(search.type).every(action => !action.fanArt)).toBe(true)
+    })
+
+    it('searches for everything at an address that asks for the filter alone, and keeps no cookie for it', () => {
+      open('?fanart=on')
+
+      expect(lastSearch()).toEqual({ ...defaultQuery(), type: search.type })
+      expect(cookies.setCookie).not.toHaveBeenCalled()
+      expect(cookies.deleteCookie).not.toHaveBeenCalled()
+    })
+
+    it('is not there for Reset to clear: Reset leaves the address plain', () => {
+      open('?find=heron&fanart=on')
+      component.clearFilter()
+
+      expect(component.query).toEqual(defaultQuery())
+      expect(lastSearch()).toEqual({ ...defaultQuery(), type: search.type })
+      expect(bar.search()).toBe('')
+    })
+
+    it('is not in the view that Back and Forward hand to the form', () => {
+      open('?find=heron')
+      bar.entries = ['?find=owl&fanart=on', '?find=heron']
+      bar.index = 1
+      bar.back()
+
+      expect(component.query.main).toBe('owl')
+      expect(component.query.fanArt).toBe(false)
+      expect(lastSearch().main).toBe('owl')
+      expect(lastSearch().fanArt).toBe(false)
     })
   })
 
@@ -257,6 +325,8 @@ describe('SearchComponent', () => {
     })
 
     it('stores a set the visitor switches off', () => {
+      // The link's filter is the Fan Art Pack's, which the address has only with the flag set.
+      tryFanArtFilter(true)
       open('?fanart=on')
       component.expansionChange(['core', 'european', 'oceania', 'americas'])
 
@@ -333,6 +403,8 @@ describe('SearchComponent', () => {
     })
 
     it('load the language of the entry, without storing or reporting it', () => {
+      // The filter that makes the second entry is the Fan Art Pack's, which the form has only with the flag set.
+      tryFanArtFilter(true)
       open()
       component.query.main = 'owl'
       component.onQueryChange()
@@ -582,7 +654,6 @@ class PageWithQuestionComponent {}
 // span with role="button", so Enter and Space both have to be wired up by hand.
 describe('SearchComponent template', () => {
   let fixture: ComponentFixture<SearchComponent>
-  let toggle: HTMLElement
 
   beforeEach(() => {
     const cookies = jasmine.createSpyObj('CookiesService', ['getCookie', 'setCookie', 'deleteCookie', 'hasConsent'])
@@ -612,41 +683,109 @@ describe('SearchComponent template', () => {
     })
     fixture = TestBed.createComponent(SearchComponent)
     fixture.detectChanges()
-    toggle = fixture.nativeElement.querySelector('.fan-art-toggle')
   })
 
-  const press = (key: string) => {
-    const event = new KeyboardEvent('keydown', { key, cancelable: true, bubbles: true })
-    toggle.dispatchEvent(event)
+  afterEach(() => tryFanArtFilter())
+
+  /** The form drawn anew, with the Fan Art Pack filter shown or hidden (store/fan-art-filter.ts). */
+  const drawnWithFilter = (shown: boolean) => {
+    fixture.destroy()
+    tryFanArtFilter(shown)
+    fixture = TestBed.createComponent(SearchComponent)
     fixture.detectChanges()
-    return event
   }
 
-  it('shows the count of birds on display that have a Fan Art card', () => {
-    expect(toggle.textContent).toContain('Fan Art Pack')
-    expect(toggle.querySelector('.fan-art-count').textContent.trim()).toBe('255')
+  // The filter is hidden. These hold its switch as it is when the flag is set.
+  describe('the Fan Art Pack switch', () => {
+    let toggle: HTMLElement
+
+    beforeEach(() => {
+      drawnWithFilter(true)
+      toggle = fixture.nativeElement.querySelector('.fan-art-toggle')
+    })
+
+    const press = (key: string) => {
+      const event = new KeyboardEvent('keydown', { key, cancelable: true, bubbles: true })
+      toggle.dispatchEvent(event)
+      fixture.detectChanges()
+      return event
+    }
+
+    it('shows the count of birds on display that have a Fan Art card', () => {
+      expect(toggle.textContent).toContain('Fan Art Pack')
+      expect(toggle.querySelector('.fan-art-count').textContent.trim()).toBe('255')
+    })
+
+    it('toggles on click, and reports its state', () => {
+      expect(toggle.getAttribute('aria-pressed')).toBe('false')
+      toggle.click()
+      fixture.detectChanges()
+
+      expect(fixture.componentInstance.query.fanArt).toBe(true)
+      expect(toggle.getAttribute('aria-pressed')).toBe('true')
+    })
+
+    it('toggles on Enter', () => {
+      press('Enter')
+
+      expect(fixture.componentInstance.query.fanArt).toBe(true)
+    })
+
+    it('toggles on Space without scrolling the page', () => {
+      const event = press(' ')
+
+      expect(fixture.componentInstance.query.fanArt).toBe(true)
+      expect(event.defaultPrevented).toBe(true)
+    })
+
+    it('stands between the promo packs and Reset, and is a stop for Tab', () => {
+      const wrapper: HTMLElement = fixture.nativeElement.querySelector('.fan-art-wrapper')
+
+      expect(wrapper.previousElementSibling.querySelector('[aria-label="Toggle Birds of U.S.A."]')).not.toBeNull()
+      expect(wrapper.nextElementSibling.getAttribute('aria-label')).toBe('Reset all filters')
+      expect(toggle.tabIndex).toBe(0)
+    })
   })
 
-  it('toggles on click, and reports its state', () => {
-    expect(toggle.getAttribute('aria-pressed')).toBe('false')
-    toggle.click()
-    fixture.detectChanges()
+  describe('with the Fan Art Pack filter hidden', () => {
+    const form = () => fixture.nativeElement as HTMLElement
 
-    expect(fixture.componentInstance.query.fanArt).toBe(true)
-    expect(toggle.getAttribute('aria-pressed')).toBe('true')
-  })
+    beforeEach(() => drawnWithFilter(false))
 
-  it('toggles on Enter', () => {
-    press('Enter')
+    it('draws no switch, no count and no row for it', () => {
+      expect(form().querySelector('.fan-art-toggle, .fan-art-wrapper, .fan-art-count')).toBeNull()
+      expect(form().querySelector('[appanalyticsevent="Toggle fan art"]')).toBeNull()
+      expect(form().querySelector('[aria-pressed]')).toBeNull()
+    })
 
-    expect(fixture.componentInstance.query.fanArt).toBe(true)
-  })
+    it('says nothing of the pack, to the eye or to a screen reader', () => {
+      const said = [
+        form().textContent,
+        ...Array.from(form().querySelectorAll('*')).flatMap(el => Array.from(el.attributes).map(attribute => attribute.value)),
+      ].join(' ')
 
-  it('toggles on Space without scrolling the page', () => {
-    const event = press(' ')
+      expect(said).not.toMatch(/fan\s*art|palette/i)
+      expect(form().textContent).not.toContain('255')
+    })
 
-    expect(fixture.componentInstance.query.fanArt).toBe(true)
-    expect(event.defaultPrevented).toBe(true)
+    it('has Reset right after the promo packs, with no stop for Tab between them', () => {
+      const packs: HTMLElement = form().querySelector('[aria-label="Toggle Birds of U.S.A."]').closest('div')
+      const reset: HTMLElement = form().querySelector('button[aria-label="Reset all filters"]')
+
+      expect(packs.nextElementSibling).toBe(reset)
+      expect(packs.querySelector('[tabindex], button, a, input, select')).toBeNull()
+    })
+
+    it('keeps the "Bird display" select between the promo packs and Reset when the search text is "images"', () => {
+      const input: HTMLInputElement = form().querySelector('mat-panel-title input')
+      input.value = 'images'
+      input.dispatchEvent(new Event('input'))
+      fixture.detectChanges()
+      const packs: HTMLElement = form().querySelector('[aria-label="Toggle Birds of U.S.A."]').closest('div')
+
+      expect(packs.nextElementSibling.classList).toContain('assetPack-wrapper')
+      expect(packs.nextElementSibling.nextElementSibling.getAttribute('aria-label')).toBe('Reset all filters')
+    })
   })
 
   // The plates have no control of their own in the panel. They are a value of the "Bird display"

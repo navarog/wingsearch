@@ -2,6 +2,7 @@ import { appReducer, initialState } from './app.reducer'
 import * as appActions from './app.actions'
 import { AppState, BirdCard, isBirdCard, isBonusCard, isHummingbirdCard, isRulingCard, SearchQuery } from './app.interfaces'
 import { bonusSearchMap } from './bonus-search-map'
+import { tryFanArtFilter } from './fan-art-filter'
 import DeJson from '../../assets/data/i18n/de.json'
 import FrJson from '../../assets/data/i18n/fr.json'
 
@@ -720,6 +721,65 @@ describe('a search read as a sentence', () => {
             expect(cardsOf(inGerman).length).toBe(6)
             expect(readingOf(back)).toEqual(readingOf(english))
             expect(idsOf(back)).toEqual(idsOf(english))
+        })
+    })
+
+    // The Fan Art Pack filter is hidden (fan-art-filter.ts), and its phrase is one the reader knows only
+    // while the filter is shown. Each spec here says which way it tries it.
+    describe('the words "fan art"', () => {
+        const TYPED = ['fan art', 'fan art pack', 'Fan Art Pack', 'birds with a fan art pack card']
+
+        afterEach(() => tryFanArtFilter())
+
+        it('are the Fan Art Pack filter while the filter is shown', () => {
+            tryFanArtFilter(true)
+
+            TYPED.forEach(typed => {
+                const state = search(typed)
+
+                expect([typed, labelsOf(state)]).toEqual([typed, ['Fan Art Pack']])
+                expect([typed, birdsOf(state).length, cardsOf(state).length]).toEqual([typed, 255, 255])
+            })
+        })
+
+        it('are words no card has while the filter is hidden: the page is empty and says nothing was understood', () => {
+            tryFanArtFilter(false)
+
+            TYPED.slice(0, 3).forEach(typed => {
+                const state = search(typed)
+
+                expect([typed, cardsOf(state).length]).toEqual([typed, 0])
+                expect([typed, state.understood]).toEqual([typed, null])
+                expect([typed, state.suggestionsFor]).toEqual([typed, null])
+            })
+        })
+
+        it('are searched as words while the filter is hidden, in a sentence that has a filter of its own', () => {
+            tryFanArtFilter(false)
+            const state = search('wetland fan art')
+
+            // `art` is in the names of five wetland birds (Purple Martin, Plumbeous Redstart); none of them has `fan`.
+            expect(readingOf(state)).toEqual({ chips: ['wetland'], text: 'art', unused: 'fan' })
+            expect(labelsOf(state)).toEqual(['Wetland'])
+            expect(cardsOf(state).length).toBe(5)
+            expect(birdsOf(state).every(card => !!card.Wetland && /art/i.test(card['Common name'] + card['Scientific name']))).toBeTrue()
+
+            // With the filter shown the same sentence is the wetland birds of the pack.
+            tryFanArtFilter(true)
+            const shown = search('wetland fan art')
+
+            expect(labelsOf(shown)).toEqual(['Wetland', 'Fan Art Pack'])
+            expect(birdsOf(shown).length).toBeGreaterThan(5)
+            expect(birdsOf(shown).length).toBeLessThan(cardsOf(search('wetland zzz')).length)
+            expect(birdsOf(shown).every(card => !!card.Wetland && !!card['Fan Art Pack?'])).toBeTrue()
+        })
+
+        it('narrow nothing while the filter is hidden, whatever the panel or an address asked for beside them', () => {
+            tryFanArtFilter(false)
+            const state = search('wetland birds under 30cm', { fanArt: true })
+
+            expect(idsOf(state)).toEqual(idsOf(search('wetland birds under 30cm')))
+            expect(labelsOf(state)).toEqual(labelsOf(search('wetland birds under 30cm')))
         })
     })
 })

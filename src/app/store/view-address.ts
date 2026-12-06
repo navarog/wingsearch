@@ -1,4 +1,5 @@
 import { Expansion, PromoPack, SearchQuery } from './app.interfaces'
+import { fanArtFilter } from './fan-art-filter'
 import { stillTyped } from './sentence-search'
 import BonusCards from '../../assets/data/bonus.json'
 
@@ -130,6 +131,11 @@ export const RANGE_STEPS = {
 
 type Names = { [key: string]: string }
 
+// The Fan Art Pack filter. While the filter is hidden (fan-art-filter.ts) this is still one of the view's
+// names, so that an address that has it is put right and not left saying something the list does not
+// show: it is read like any other parameter and the filter is then left off, and it is never written.
+const FAN_ART = 'fanart'
+
 // Filters whose values are each on or off: `where` finds the object in the query that holds them, and
 // `names` maps its keys to the words in the address. `on` is the default of every value in the group.
 const SWITCHES: { param: string, on: boolean, where: (query: SearchQuery) => { [key: string]: any }, names: Names }[] = [
@@ -144,7 +150,7 @@ const SWITCHES: { param: string, on: boolean, where: (query: SearchQuery) => { [
         names: { bowl: 'bowl', cavity: 'cavity', ground: 'ground', platform: 'platform', wild: 'wild', none: 'none' },
     },
     { param: 'beak', on: true, where: query => query.beak, names: { left: 'left', right: 'right' } },
-    { param: 'fanart', on: false, where: query => query, names: { fanArt: 'on' } },
+    { param: FAN_ART, on: false, where: query => query, names: { fanArt: 'on' } },
     {
         param: 'expansion', on: true, where: query => query.expansion,
         names: { core: 'base', european: 'european', oceania: 'oceania', asia: 'asia', americas: 'americas' },
@@ -188,7 +194,7 @@ const LANGUAGE = 'lang'
 
 /** The order of the parameters in the address. */
 const ORDER = [
-    TEXT, PLAIN, 'kind', 'rulings', 'habitat', 'food', 'power', 'nest', 'beak', 'eggs', 'points', 'wingspan', 'cost', BONUS, 'fanart',
+    TEXT, PLAIN, 'kind', 'rulings', 'habitat', 'food', 'power', 'nest', 'beak', 'eggs', 'points', 'wingspan', 'cost', BONUS, FAN_ART,
     'expansion', 'promo', LANGUAGE,
 ]
 
@@ -252,7 +258,10 @@ const removedChips = (query: SearchQuery, phrases: string[] = query.asText ?? []
 /**
  * The parameters that say `view`, in the order they are written; none for the visitor's own home view.
  */
-export const toParams = (view: AddressView, home: Home): [string, string][] => {
+export const toParams = (asked: AddressView, home: Home): [string, string][] => {
+    // While the Fan Art Pack filter is hidden (fan-art-filter.ts) no address says it. A view that asks
+    // for it all the same is written as the view without it, so that the filter alone is the plain address.
+    const view = fanArtFilter() || !asked.query.fanArt ? asked : { ...asked, query: { ...asked.query, fanArt: false } }
     if (!changedFields(view, homeView(home)).length)
         return []
 
@@ -375,6 +384,12 @@ export const fromParams = (params: string | URLSearchParams, home: Home): Addres
             said = true
         }
     }
+
+    // A link or a bookmark from when the site had the Fan Art Pack filter: the same view without the
+    // filter. The parameter still counts as something the address says, so the rest is read as it
+    // always was (the sets it does not name are all on), and what is written back leaves it out.
+    if (!fanArtFilter())
+        query.fanArt = false
 
     const language = LANGUAGES.find(code => code === (given.get(LANGUAGE) ?? '').trim().toLowerCase())
     if (!said && !language)
