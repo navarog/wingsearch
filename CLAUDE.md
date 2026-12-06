@@ -3580,6 +3580,11 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   in their own text.
   **A place whose picture did not arrive keeps its credit** (below), and the rule names such a place as a fault.
   The tests that read every bird draw every picture from a file the site has, so they meet no such place; the picture that does not arrive has a spec and a browser test of its own.
+  **No test of the part takes a named bird for one without a player's picture**:
+  a test that goes by the players' file of the repository or of a build finds its birds by what the site has of them,
+  and says so where the site has no bird of a kind,
+  so that a player's picture of any bird can be taken in by one green commit.
+  A test that names a bird hands the part a players' file of its own, or holds what a player's picture of that bird does not change.
   **The sentence is said wherever the part has no picture to show**,
   also while the players' file has not answered and when it could not be fetched:
   the part does not know then whether a player has sent a picture of the bird,
