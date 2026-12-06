@@ -337,7 +337,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       await page.setViewportSize({ width, height })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      await expect(page.getByRole('region', { name: 'May we count your visit?' })).toBeVisible()
+      await expect(page.getByRole('region', { name: 'May Google Analytics count your visit too?' })).toBeVisible()
       await openFilters(page)
       await page.evaluate(() => document.fonts.ready)
 
@@ -360,7 +360,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       // The rulings switch, two beaks, the language, the expansions, six promo packs, eight slider handles and Reset.
       expect(pressed.tried, 'controls pressed').toBeGreaterThanOrEqual(19)
       expect(pressed.missed).toEqual([])
-      await expect(page.getByRole('region', { name: 'May we count your visit?' })).toHaveCount(1)
+      await expect(page.getByRole('region', { name: 'May Google Analytics count your visit too?' })).toHaveCount(1)
     })
   }
 })
