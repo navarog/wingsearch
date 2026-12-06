@@ -85,7 +85,9 @@ and what the page is told and draws with a stand-in pack that says where its bir
 `src/app/page-plate/plate-large.spec.ts` holds the larger picture of that plate:
 that it lies exactly where the bird's box of the card's picture lies,
 who is told of it,
-the `<source>` that offers it to a screen with more device pixels and the card's picture on a screen with one,
+the one picture the page draws on a screen with more device pixels and on a screen with one (a screen of the spec's own says which it is),
+a screen that changes,
+the page on its way to paper,
 a larger picture that does not arrive,
 and the line "Upscaled for Wingsearch" under the plate and in the list of credits.
 `search.component.spec.ts` also renders the real search template, to cover the toggle's keyboard handling.
@@ -524,6 +526,10 @@ at four sizes of the window;
 that nothing moves when the larger picture arrives;
 that a plate whose larger picture does not arrive is drawn from the card's picture,
 with the bird in the same place;
+that on paper the plate is the picture the screen has,
+where that picture lies,
+printed from one device pixel and from two,
+the first time and again;
 that the list,
 the card on its page,
 the pack's note,
@@ -1968,15 +1974,40 @@ A bonus card keeps its dialog.
     the bird's box alone,
     with up to twice the pixels a phone 390px wide draws of the bird.
     With the card's file such a phone drew the bird from a half or a third of the pixels its screen has.
-    The larger picture is a `<source>` of the plate's `<picture>` with the media condition `(min-resolution: 1.5dppx)` (`DENSE_SCREEN` in `plate-frame.ts`),
-    and the component's stylesheet lays it by the same condition:
-    the card's picture is drawn larger than the frame,
+    The card's picture is drawn larger than the frame,
     and the larger picture fills the place of the bird's box in it (`placingBox()`),
     so the two files lie in different places of the frame and the bird in the same one.
-    That is why it is a media condition and not a `srcset` with `2x`: a stylesheet cannot ask which candidate of a `srcset` the browser took, and the two have to agree.
-    It is not `image-set()` either, because the plate is an `<img>`, with its `alt` and put in only when its place comes into view, and a background is neither.
-    `test/plates-large.test.mjs` holds the template's condition and the stylesheet's to each other.
-    A screen with one device pixel to a CSS pixel asks for the card's file and nothing else, as before, and the `<img>`'s own `src` is the card's file on every screen.
+    **Which file is drawn and where it lies are therefore one answer, and the component gives it.**
+    It asks the screen itself (`PLATE_SCREEN` in `plate-screen.ts`,
+    a media query list for `(min-resolution: 1.5dppx)`,
+    which is `DENSE_SCREEN` in `plate-frame.ts`,
+    and listens for its changes) and draws one `<img>`:
+    the file it chose,
+    laid where that file belongs.
+    Each of the two files has an element of its own,
+    because an `<img>` that is handed another address goes on drawing the picture it has until the next one is here,
+    and would draw it in the other's place meanwhile.
+    **It is not a `<source>` with a media condition, a `srcset` or `image-set()`, and the stylesheet has no rule about the screen.**
+    A browser follows such a condition with its stylesheet at once and with a picture's file when it has that file.
+    The page was built that way first,
+    with the `<source>`'s condition written a second time in the stylesheet,
+    and paper counts as a dense screen:
+    a page printed from a screen with one device pixel had the card's picture,
+    whole,
+    squeezed into the place of the bird's box,
+    on the first print and on every second one after it.
+    A window moved to another screen, or zoomed past one and a half, was open to the same.
+    `test/plates-large.test.mjs` fails on a `<source>`, a `srcset` or a condition in the component's stylesheet, and on a second place that reads the plate's larger picture.
+    **On its way to paper the page keeps the picture it has on the screen**:
+    between `beforeprint` and `afterprint` the screen is not asked,
+    because the answer is then the paper's and the other file would have to be fetched while the sheet is made.
+    So a page printed from one device pixel has the card's picture where it lies on the screen, as before there were larger pictures, and one printed from a dense screen has the larger picture.
+    `e2e/plate-large.spec.ts` prints the two pages that go to paper whole and have a larger picture,
+    three times each from one device pixel and from two,
+    and reads from the printed file which picture lies where (`e2e/pdf-pictures.mjs`):
+    the bird is on the same place of the same sheet in all six.
+    Tried in headless Chromium only: not with a print dialog, and not in Firefox or Safari.
+    A screen with one device pixel to a CSS pixel asks for the card's file and nothing else, as before.
     The frame,
     the bird's place,
     the credit and everything around them are the same whichever file is drawn (`e2e/plate-large.spec.ts` compares every element's box),
@@ -1987,7 +2018,11 @@ A bonus card keeps its dialog.
     which the card above the plate is painted with,
     and may never have asked for the larger one,
     and the frame would stay empty on exactly the screens the larger picture is for.
-    The `<source>` is then taken out, the browser draws the `<img>`'s own file, and the credit says nothing of an upscaler.
+    The plate is then drawn from the card's picture, where that picture lies, and the credit says nothing of an upscaler.
+    Until the larger picture is here or given up the frame is empty on such a screen,
+    with its height held:
+    the card's picture is not drawn in its place meanwhile,
+    which would be a second picture to lay and to take away.
     The one thing a screen that is given an upscaled picture has more is the credit's line "Upscaled for Wingsearch",
     after the words the credit always had;
     where the plate has a column of its own the room held for the credit is enough for it,

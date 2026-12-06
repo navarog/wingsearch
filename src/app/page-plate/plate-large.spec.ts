@@ -9,6 +9,7 @@ import { take, toArray } from 'rxjs/operators'
 import { PagePlateComponent } from './page-plate.component'
 import { PagePlates, Plate } from './page-plates.service'
 import { DENSE_SCREEN, GREATEST, PICTURE, PlateBox, STEPS, framesText, placing, placingBox } from './plate-frame'
+import { PLATE_SCREEN } from './plate-screen'
 import { PLATE_PACK, PlateCredit, PlatePack, UPSCALED } from '../plates/plates.service'
 import { PlateCreditsDialogComponent } from '../plates/plate-credits-dialog.component'
 import { initialState } from '../store/app.reducer'
@@ -20,8 +21,9 @@ import PlatesFile from '../../assets/data/plates.json'
 // The larger picture of a plate on a card's page: the bird's box alone, with more pixels, which a
 // screen with more device pixels than CSS pixels is given in place of the card's picture
 // (scripts/plates/cut-plate.py makes it). Where it lies, who is told of it, and what the page
-// draws. The test browser has one device pixel to a CSS pixel, so what it draws is the card's
-// picture; that a screen with more takes the larger one is e2e/plate-large.spec.ts.
+// draws. The test browser has one device pixel to a CSS pixel, so the specs hand the component a
+// screen of their own, which says what they tell it to; what a real screen with more device pixels
+// is given, and what goes to paper, is e2e/plate-large.spec.ts.
 
 describe('the larger picture of a plate on a card\'s page', () => {
   // A stand-in pack of three plates that says where its birds are, as in plate-frame.spec.ts. One
@@ -43,8 +45,32 @@ describe('the larger picture of a plate on a card\'s page', () => {
   })
   const CREDITS = { plates: { 2: credit('A. Painter', 'scan'), 10: credit('B. Painter', 'upscaled'), 2000: credit('C. Painter') } }
 
+  // The screen the component asks: it says what a spec sets, and tells its listeners of a change as a
+  // media query list does. `tell()` alone is a change the browser tells of late, with the answer as it is by then.
+  class Screen extends EventTarget {
+    matches = false
+    listeners = 0
+    turn(dense: boolean) {
+      this.matches = dense
+      this.tell()
+    }
+    tell() {
+      this.dispatchEvent(new Event('change'))
+    }
+    override addEventListener(...args: Parameters<EventTarget['addEventListener']>) {
+      this.listeners++
+      super.addEventListener(...args)
+    }
+    override removeEventListener(...args: Parameters<EventTarget['removeEventListener']>) {
+      this.listeners--
+      super.removeEventListener(...args)
+    }
+  }
+  let screen: Screen
+
   let http: HttpTestingController
   const configure = (pack?: PlatePack, assetPack = 'plates') => {
+    screen = new Screen()
     TestBed.configureTestingModule({
       declarations: [PagePlateComponent],
       providers: [
@@ -53,6 +79,7 @@ describe('the larger picture of a plate on a card\'s page', () => {
         provideHttpClientTesting(),
         TranslatePipe,
         { provide: MatDialog, useValue: { open: () => undefined } },
+        { provide: PLATE_SCREEN, useValue: screen },
         ...(pack ? [{ provide: PLATE_PACK, useValue: pack }] : []),
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -215,121 +242,256 @@ describe('the larger picture of a plate on a card\'s page', () => {
       window.scrollTo(0, 0)
     })
 
-    it('offers the larger picture to a screen with more device pixels, as a source beside the card\'s picture', async () => {
-      const el = show(plate(2, 'large-source'))
-      const picture = await drawn(el)
-      const source = el.querySelector('.frame picture > source')
-      expect(source.getAttribute('srcset')).toBe('assets/cards/birds/2.webp?large-source-larger')
-      expect(source.getAttribute('media')).toBe(DENSE_SCREEN)
-      expect(DENSE_SCREEN).toBe('(min-resolution: 1.5dppx)')
-      // The shape the source says is the bird's box.
-      expect([source.getAttribute('width'), source.getAttribute('height')]).toEqual(['272', '340'])
-      // The `<img>` is still the card's picture, with the card's picture's size and place.
-      expect(picture.getAttribute('src')).toBe('assets/cards/birds/2.webp?large-source')
-      expect(picture.hasAttribute('srcset')).toBeFalse()
+    const dense = (is = true) => screen.matches = is
+    const sides = ['left', 'top', 'width', 'height'] as const
+    /** Holds a picture to the card's file of a plate, laid as the card's picture is. */
+    const expectTheCards = (picture: HTMLImageElement, id: 2 | 10 | 2000, query: string) => {
+      expect(picture.getAttribute('src')).toBe(`assets/cards/birds/${id}.webp?${query}`)
       expect([picture.getAttribute('width'), picture.getAttribute('height')]).toEqual(['446', '684'])
-      const at = placing(BOXES.boxes[2], 98)
-      for (const side of ['left', 'top', 'width', 'height'] as const)
+      expect(picture.classList.contains('alone')).toBeFalse()
+      const at = placing(BOXES.boxes[id], FRAMED.frames.charCodeAt([2, 10, 2000].indexOf(id)))
+      for (const side of sides)
         expect(parseFloat(picture.style[side])).withContext(side).toBeCloseTo(at[side], 3)
-      // And the place of the larger picture is handed to the stylesheet.
-      const alone = placingBox(BOXES.boxes[2], 98)
-      for (const side of ['left', 'top', 'width', 'height'] as const)
-        expect(parseFloat(picture.style.getPropertyValue(`--box-${side}`))).withContext(side).toBeCloseTo(alone[side], 3)
-      expect(picture.classList.contains('larger')).toBeTrue()
+    }
+    /** Holds a picture to the larger file of a plate, laid where the bird's box lies. */
+    const expectTheLarger = (picture: HTMLImageElement, id: 2 | 10, query: string) => {
+      expect(picture.getAttribute('src')).toBe(`assets/cards/birds/${id}.webp?${query}-larger`)
+      // The shape the picture says of itself is the bird's box.
+      expect([picture.getAttribute('width'), picture.getAttribute('height')]).toEqual(BOXES.boxes[id].slice(2).map(String))
+      expect(picture.classList.contains('alone')).toBeTrue()
+      const at = placingBox(BOXES.boxes[id], FRAMED.frames.charCodeAt([2, 10, 2000].indexOf(id)))
+      for (const side of sides)
+        expect(parseFloat(picture.style[side])).withContext(side).toBeCloseTo(at[side], 3)
+    }
+    /** What the frame holds: one picture, and nothing that hands a file over by a condition of its own. */
+    const expectOnePicture = (el: HTMLElement) => {
+      expect(el.querySelectorAll('.frame img').length).toBe(1)
+      expect(el.querySelector('.frame picture, .frame source')).toBeNull()
+      const picture = el.querySelector('.frame img')
+      expect(['srcset', 'sizes'].filter(name => picture.hasAttribute(name))).toEqual([])
+    }
+
+    it('asks the real screen for one and a half device pixels to a CSS pixel, where a spec hands in no other', () => {
+      expect(DENSE_SCREEN).toBe('(min-resolution: 1.5dppx)')
+      TestBed.resetTestingModule()
+      TestBed.configureTestingModule({})
+      const asked = spyOn(window, 'matchMedia').and.callThrough()
+      const real = TestBed.inject(PLATE_SCREEN)
+      expect(asked).toHaveBeenCalledOnceWith(DENSE_SCREEN)
+      expect(window.devicePixelRatio).withContext('the test browser').toBe(1)
+      expect(real.matches).toBeFalse()
+    })
+
+    it('draws the larger picture on a screen with more device pixels, alone, where the bird\'s box lies', async () => {
+      dense()
+      const el = show(plate(2, 'large-dense'))
+      const picture = await drawn(el)
+      expectOnePicture(el)
+      expectTheLarger(picture, 2, 'large-dense')
+      await until(() => picture.naturalWidth > 0, 'the picture to load')
+      // In the frame it is the bird's box: 320 pixels inside the frame's line of one pixel.
+      const frame = el.querySelector<HTMLElement>('.frame').getBoundingClientRect()
+      const at = placingBox(BOXES.boxes[2], 98)
+      const box = picture.getBoundingClientRect()
+      expect((box.left - frame.left - 1) / 320 * 100).toBeCloseTo(at.left, 1)
+      expect(box.width / 320 * 100).toBeCloseTo(at.width, 1)
+      expect(getComputedStyle(picture).objectFit).toBe('fill')
     })
 
     it('draws the card\'s picture on a screen with one device pixel to a CSS pixel, where it always lay', async () => {
-      expect(window.devicePixelRatio).withContext('the test browser').toBe(1)
       const el = show(plate(2, 'large-one'))
       const picture = await drawn(el)
+      expectOnePicture(el)
+      expectTheCards(picture, 2, 'large-one')
       await until(() => picture.naturalWidth > 0, 'the picture to load')
       expect(picture.currentSrc).toContain('assets/cards/birds/2.webp?large-one')
       expect(picture.currentSrc).not.toContain('larger')
       const frame = el.querySelector<HTMLElement>('.frame').getBoundingClientRect()
       const at = placing(BOXES.boxes[2], 98)
       const box = picture.getBoundingClientRect()
-      // 320 pixels inside the frame's line of one pixel.
       expect((box.left - frame.left - 1) / 320 * 100).toBeCloseTo(at.left, 1)
       expect(box.width / 320 * 100).toBeCloseTo(at.width, 1)
       expect(getComputedStyle(picture).objectFit).toBe('cover')
     })
 
-    it('has no source for a plate without a larger picture, and the picture as it was', async () => {
+    it('draws the card\'s picture of a plate without a larger one on every screen', async () => {
+      dense()
       const el = show(plate(2000, 'large-none'))
       const picture = await drawn(el)
-      expect(el.querySelector('source')).toBeNull()
-      expect(picture.classList.contains('larger')).toBeFalse()
-      expect(picture.style.getPropertyValue('--box-left')).toBe('')
-      expect(picture.getAttribute('src')).toBe('assets/cards/birds/2000.webp?large-none')
+      expectOnePicture(el)
+      expectTheCards(picture, 2000, 'large-none')
+      // A larger picture the page cannot lay (a pack that does not say where its birds are) is not drawn either.
+      const { frame, ...whole } = plate(2, 'large-whole')
+      expect(frame && whole.larger).toBeTruthy()
+      const drawnWhole = await drawn(show(whole))
+      expect(drawnWhole.getAttribute('src')).toBe('assets/cards/birds/2.webp?large-whole')
+      expect(drawnWhole.getAttribute('style') || '').toBe('')
     })
 
-    it('takes the source out with the picture when the page moves on to another card', async () => {
+    // The file and its place are one answer. Whenever the screen changes, the picture that was drawn
+    // goes with its element: an `<img>` that is handed another address goes on drawing the picture it
+    // has until the next one is here, and would draw it in the other's place meanwhile.
+    it('follows a screen that changes with another element for the other file, never the old picture in the new place', async () => {
+      const el = show(plate(2, 'large-changes'))
+      const card = await drawn(el)
+      expectTheCards(card, 2, 'large-changes')
+
+      screen.turn(true)
+      fixture.detectChanges()
+      expectOnePicture(el)
+      const larger = el.querySelector('img')
+      expect(larger).not.toBe(card)
+      expect(card.isConnected).toBeFalse()
+      expectTheLarger(larger, 2, 'large-changes')
+
+      screen.turn(false)
+      fixture.detectChanges()
+      expectOnePicture(el)
+      const again = el.querySelector('img')
+      expect(again).not.toBe(larger)
+      expect(larger.isConnected).toBeFalse()
+      expectTheCards(again, 2, 'large-changes')
+    })
+
+    // Paper counts as a dense screen, so on the way to paper a screen with one device pixel says that
+    // it is dense. The page keeps the picture it has: the other file would have to be fetched while
+    // the sheet is made. This is what a page printed from one device pixel had wrong.
+    it('keeps the picture it has while the page is on its way to paper, and its place with it', async () => {
+      const el = show(plate(10, 'large-paper'), true)
+      const card = await drawn(el)
+      expect(el.querySelector('.upscaled')).toBeNull()
+
+      window.dispatchEvent(new Event('beforeprint'))
+      screen.turn(true)
+      fixture.detectChanges()
+      expect(el.querySelector('img')).toBe(card)
+      expectTheCards(card, 10, 'large-paper')
+      expect(el.querySelector('.upscaled')).toBeNull()
+      // Back on the screen. A browser can tell of the change to paper only now: the answer is the screen's as it is.
+      screen.matches = false
+      window.dispatchEvent(new Event('afterprint'))
+      screen.tell()
+      fixture.detectChanges()
+      expect(el.querySelector('img')).toBe(card)
+      expectTheCards(card, 10, 'large-paper')
+
+      // From a dense screen the larger picture goes to paper, and stays.
+      screen.turn(true)
+      fixture.detectChanges()
+      const larger = el.querySelector('img')
+      expectTheLarger(larger, 10, 'large-paper')
+      window.dispatchEvent(new Event('beforeprint'))
+      screen.tell()
+      fixture.detectChanges()
+      window.dispatchEvent(new Event('afterprint'))
+      screen.tell()
+      fixture.detectChanges()
+      expect(el.querySelector('img')).toBe(larger)
+      expect(el.querySelector('.upscaled')).not.toBeNull()
+      // And the screen is asked again once the page is back from paper.
+      screen.turn(false)
+      fixture.detectChanges()
+      expectTheCards(el.querySelector('img'), 10, 'large-paper')
+    })
+
+    it('takes the picture out when the page moves on to another card, and asks the screen for that card\'s', async () => {
+      dense()
       const el = show(plate(2, 'large-moves'))
-      await drawn(el)
-      expect(el.querySelector('source')).not.toBeNull()
+      expectTheLarger(await drawn(el), 2, 'large-moves')
       fixture.componentRef.setInput('plate', plate(2000, 'large-moves'))
       fixture.detectChanges()
       expect(el.querySelector('img')).toBeNull()
-      expect(el.querySelector('source')).toBeNull()
-      await drawn(el)
-      expect(el.querySelector('source')).toBeNull()
+      expectTheCards(await drawn(el), 2000, 'large-moves')
+      fixture.componentRef.setInput('plate', plate(10, 'large-moves'))
+      fixture.detectChanges()
+      expect(el.querySelector('img')).toBeNull()
+      expectTheLarger(await drawn(el), 10, 'large-moves')
+    })
+
+    it('listens to the screen while it is on the page, and no longer', () => {
+      expect(screen.listeners).toBe(0)
+      show(plate(2, 'large-listens'))
+      expect(screen.listeners).toBe(1)
+      fixture.destroy()
+      expect(screen.listeners).toBe(0)
     })
 
     it('gives a larger picture up that does not arrive, and draws the card\'s picture where it always lay', async () => {
+      dense()
       const el = show(plate(10, 'large-lost'), true)
       const picture = await drawn(el)
-      expect(el.querySelector('source')).not.toBeNull()
+      expectTheLarger(picture, 10, 'large-lost')
       expect(el.querySelector('.upscaled')).not.toBeNull()
-      // The card's own picture that does not arrive is no reason: the larger one was not the file the browser took.
-      picture.dispatchEvent(new Event('error'))
-      fixture.detectChanges()
-      expect(el.querySelector('source')).not.toBeNull()
-      expect(picture.classList.contains('larger')).toBeTrue()
 
-      // The larger picture was the file the browser took, and it did not arrive.
-      const taken = new URL('assets/cards/birds/10.webp?large-lost-larger', document.baseURI).href
-      Object.defineProperty(picture, 'currentSrc', { value: taken, configurable: true })
+      // The larger picture was the file that was drawn, and it did not arrive.
       picture.dispatchEvent(new Event('error'))
       fixture.detectChanges()
-      expect(el.querySelector('source')).toBeNull()
+      expectOnePicture(el)
       const now = el.querySelector('img')
-      expect(now.getAttribute('src')).toBe('assets/cards/birds/10.webp?large-lost')
-      expect(now.classList.contains('larger')).toBeFalse()
-      expect(now.style.getPropertyValue('--box-left')).toBe('')
-      const at = placing(BOXES.boxes[10], FRAMED.frames.charCodeAt(1))
-      for (const side of ['left', 'top', 'width', 'height'] as const)
-        expect(parseFloat(now.style[side])).withContext(side).toBeCloseTo(at[side], 3)
+      expect(now).not.toBe(picture)
+      expectTheCards(now, 10, 'large-lost')
       // Nothing is said of an upscaler under a picture that is not the upscaled one.
       expect(el.querySelector('.upscaled')).toBeNull()
 
-      // The next card's plate is offered its larger picture like any other.
+      // The card's own picture that does not arrive changes nothing: there is no other file to draw.
+      now.dispatchEvent(new Event('error'))
+      fixture.detectChanges()
+      expect(el.querySelector('img')).toBe(now)
+      // Nor does a screen that changes bring a picture back that did not arrive.
+      screen.turn(false)
+      fixture.detectChanges()
+      screen.turn(true)
+      fixture.detectChanges()
+      expect(el.querySelector('img')).toBe(now)
+      expectTheCards(now, 10, 'large-lost')
+
+      // The next card's plate is given its larger picture like any other.
       fixture.componentRef.setInput('plate', plate(2, 'large-lost'))
       fixture.detectChanges()
-      await drawn(el)
-      expect(el.querySelector('source')).not.toBeNull()
-      expect(el.querySelector('img').classList.contains('larger')).toBeTrue()
+      expectTheLarger(await drawn(el), 2, 'large-lost')
     })
 
-    it('says "Upscaled for Wingsearch" after the words of the credit of an enlarged picture, and of no other', async () => {
+    it('leaves the larger picture alone when the card\'s own does not arrive on a screen with one device pixel', async () => {
+      const el = show(plate(2, 'large-cards-lost'))
+      const card = await drawn(el)
+      card.dispatchEvent(new Event('error'))
+      screen.turn(true)
+      fixture.detectChanges()
+      expectTheLarger(el.querySelector('img'), 2, 'large-cards-lost')
+    })
+
+    it('says "Upscaled for Wingsearch" after the words of the credit of an enlarged picture, where that picture is drawn', async () => {
+      dense()
       const el = show(plate(10, 'large-words'), true)
       const lines = [...el.querySelectorAll('figcaption > *')].map(line => line.className || line.tagName)
       // After the sentence about the beak, which was the credit's last, and before the way to the list.
       expect(lines.slice(-3)).toEqual(['note', 'upscaled', 'all'])
       expect(el.querySelector('.upscaled').textContent).toBe(UPSCALED)
       expect(UPSCALED).toBe('Upscaled for Wingsearch')
-      // Said where the enlarged picture is the one drawn: this screen draws the card's picture.
-      expect(getComputedStyle(el.querySelector('.upscaled')).display).toBe('none')
+      expect(getComputedStyle(el.querySelector('.upscaled')).display).not.toBe('none')
+      // It is said before the picture is in view: the credit does not change when the picture is put in.
+      expect(el.querySelector('img')).toBeNull()
 
       for (const id of [2, 2000] as const)
         expect(show(plate(id, 'large-words')).querySelector('.upscaled')).withContext(String(id)).toBeNull()
       // An enlarged picture that the page cannot draw (a pack that does not say where its birds are) is not spoken of.
-      const { larger, ...cardOnly } = plate(10, 'large-words')
-      expect(larger).toBeDefined()
-      expect(show(cardOnly).querySelector('.upscaled')).toBeNull()
+      const { frame, ...whole } = plate(10, 'large-words')
+      expect(frame).toBeDefined()
+      expect(show(whole).querySelector('.upscaled')).toBeNull()
+      // Nor is one on a screen that draws the card's picture: such a screen is told nothing new.
+      dense(false)
+      const one = show(plate(10, 'large-words'), true)
+      expect(one.querySelector('.upscaled')).toBeNull()
+      expect([...one.querySelectorAll('figcaption > *')].map(line => line.className || line.tagName).slice(-2)).toEqual(['note', 'all'])
+      // It comes and goes with the picture when the screen changes.
+      screen.turn(true)
+      fixture.detectChanges()
+      expect(one.querySelector('.upscaled').textContent).toBe(UPSCALED)
     })
 
     it('says it in the reader\'s language once the language file is here', () => {
       const translate = TestBed.inject(TranslatePipe)
+      dense()
       const el = show(plate(10, 'large-language'))
       expect(el.querySelector('.upscaled').textContent).toBe(UPSCALED)
       const spoken = spyOn(translate, 'transform').and.callFake((text: string) => text === UPSCALED ? 'Für Wingsearch hochskaliert' : text)

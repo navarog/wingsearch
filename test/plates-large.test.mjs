@@ -578,35 +578,61 @@ test('the cutter\'s check fails on a larger picture that is not the cut of its s
     }
 })
 
-// ---- Who asks for a larger picture -----------------------------------------------------------------
-// The page of a card, for its plate, on a screen with one and a half device pixels to a CSS pixel or
-// more: a `<source>` of the plate's `<picture>` with that media condition. The page's stylesheet lays
-// the picture by the same condition, because the larger picture lies elsewhere in the frame than the
-// card's picture, so the two conditions have to be one.
-test('the page hands the larger picture over by one media condition, which its stylesheet shares', () => {
-    const condition = read('src/app/page-plate/plate-frame.ts').match(/^export const DENSE_SCREEN = '([^']+)'$/m)?.[1]
-    assert.equal(condition, '(min-resolution: 1.5dppx)')
-    const styles = read('src/app/page-plate/page-plate.component.scss')
-    const media = [...styles.matchAll(/@media ([^{]+?)\s*\{/g)].map(match => match[1])
-    assert.deepEqual(media, [condition, condition], 'the stylesheet\'s conditions: the picture\'s place, and the line of an upscaled picture')
-    const template = read('src/app/page-plate/page-plate.component.html')
-    assert.match(template, /<source \[attr\.srcset\]="larger" \[attr\.media\]="dense"/)
-    const component = read('src/app/page-plate/page-plate.component.ts')
-    assert.match(component, /readonly dense = DENSE_SCREEN$/m)
-    // The card's picture stays the `<img>`'s own address: a screen the condition does not fit asks for nothing else.
-    assert.match(template, /<img #drawn \[src\]="address"/)
-    assert.doesNotMatch(template, /<img[^>]*srcset/)
-    // The source's address is the plate's larger picture until that picture has failed to arrive, and
-    // the picture lies as the larger one only while it has that source: the two go together.
-    assert.match(component, /get larger\(\): string \| null \{\n\s+return this\.plate\.larger && !this\.lost\(\) \? this\.plate\.larger : null\n/)
-    assert.match(template, /\[class\.larger\]="!!larger"/)
-    assert.match(template, /\(error\)="onLost\(drawn\)"/)
-    assert.equal(component.match(/this\.plate\.larger/g).length, 2, 'the component reads the plate\'s larger picture in one place')
-})
-
 const sourcesOf = folder => readdirSync(join(root, folder), { recursive: true, withFileTypes: true })
     .filter(entry => entry.isFile() && /\.(ts|html|scss)$/.test(entry.name) && !/\.spec\.ts$/.test(entry.name))
     .map(entry => join(entry.parentPath, entry.name).slice(root.length))
+
+// ---- Who asks for a larger picture -----------------------------------------------------------------
+// The page of a card, for its plate, on a screen with one and a half device pixels to a CSS pixel or
+// more. The larger picture lies elsewhere in the frame than the card's picture, so which file is
+// drawn and where it lies have to be one answer: the plate's component asks the screen and draws one
+// `<img>` from what it is told, an element of its own for each of the two files. Nothing else may choose. A `<source>` with a media condition, a
+// `srcset` and a rule of the stylesheet about the screen are each followed by a browser at a moment
+// of its own: while the page had a `<source>` and the stylesheet the same condition, a page printed
+// from a screen with one device pixel had the card's picture in the place of the larger one, because
+// paper counts as a dense screen and the stylesheet knew before the picture did.
+test('the plate\'s component alone chooses between the two pictures, and lays the one it chose', () => {
+    const condition = read('src/app/page-plate/plate-frame.ts').match(/^export const DENSE_SCREEN = '([^']+)'$/m)?.[1]
+    assert.equal(condition, '(min-resolution: 1.5dppx)')
+    assert.match(read('src/app/page-plate/plate-screen.ts'), /factory: \(\) => matchMedia\(DENSE_SCREEN\),$/m)
+
+    // The stylesheet has no condition at all, and names no picture.
+    const styles = read('src/app/page-plate/page-plate.component.scss').replace(/^\s*\/\/.*$/gm, '')
+    assert.doesNotMatch(styles, /@media|@container|@supports|resolution|dppx|image-set|url\(/)
+    assert.doesNotMatch(styles, /!important|--box-/, 'the picture\'s place is written in one place, on the element')
+
+    // The template draws one picture: an `<img>` with one address, of the larger picture where the
+    // component says so and of the card's picture otherwise, and nothing that offers a second file.
+    const template = read('src/app/page-plate/page-plate.component.html').replace(/<!--[\s\S]*?-->/g, '')
+    assert.doesNotMatch(template, /<source|<picture|srcset|sizes=|media\b/)
+    const pictures = template.match(/<img\b[^>]*>/g)
+    assert.equal(pictures.length, 2)
+    assert.match(template, /@if \(plate\.credit && picture\(\); as card\) \{\s+@if \(larger; as alone\) \{\s+<img [^>]*>\s+\} @else \{\s+<img [^>]*>\s+\}\s+\}/)
+    assert.match(pictures[0], /^<img class="alone" \[src\]="alone" /)
+    assert.match(pictures[0], /\[style\]="placed" \(error\)="onLost\(\)">$/)
+    assert.match(pictures[1], /^<img \[src\]="card" [^>]*width="446" height="684"[^>]* \[style\]="placed">$/)
+
+    // The component: the file, its place, its size and the credit's line about an upscaler all ask
+    // the one getter, which asks the screen, and the plate's larger picture is read nowhere else.
+    const component = read('src/app/page-plate/page-plate.component.ts')
+    assert.match(component,
+        /get larger\(\): string \| null \{\n\s+return this\.plate\.larger && this\.plate\.frame\?\.box && this\.dense\(\) && !this\.lost\(\) \? this\.plate\.larger : null\n/)
+    assert.equal(component.match(/this\.plate\.larger/g).length, 2, 'the component reads the plate\'s larger picture in one place')
+    assert.match(component, /= this\.larger \? placingBox\(frame\.box, frame\.height\) : placing\(frame\.box, frame\.height\)\n/)
+    assert.match(component, /return this\.larger && this\.plate\.credit\?\.large === 'upscaled' \? this\.words\(UPSCALED\) : ''\n/)
+    assert.equal(component.match(/this\.larger\b/g).length, 2, 'the place and the credit\'s line ask the same getter as the template')
+    // The screen is asked in one place, and not while the page is on its way to paper.
+    assert.match(component, /private readonly dense = signal\(this\.screen\.matches\)\n/)
+    assert.match(component, /if \(!this\.printing\)\n\s+this\.dense\.set\(this\.screen\.matches\)\n/)
+    assert.equal(component.match(/this\.dense\.set\(/g).length, 1)
+    assert.match(component, /@HostListener\('window:beforeprint'\)\n\s+toPaper\(\): void \{\n\s+this\.printing = true\n/)
+    assert.match(component, /@HostListener\('window:afterprint'\)\n\s+fromPaper\(\): void \{\n\s+this\.printing = false\n/)
+    assert.doesNotMatch(component, /devicePixelRatio|matchMedia|currentSrc/)
+
+    // And nothing else under the plate's folder, or in the page around it, has a condition about device pixels.
+    const about = sourcesOf('src/app').filter(path => /dppx|min-resolution|devicePixelRatio|image-set/.test(read(path)))
+    assert.deepEqual(about, ['src/app/page-plate/plate-frame.ts'])
+})
 
 test('nothing but the plate of a card\'s page names a larger picture', () => {
     // One place makes the address, and one place asks the pack for it.

@@ -4,6 +4,7 @@ import { Browser, BrowserContext, Page } from '@playwright/test'
 import { ZONE, answerOf, at, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
 import { test, expect, openFilters, searchBox, tiles } from './fixtures'
 import { watchThePage } from './page-watch'
+import { picturesOf } from './pdf-pictures.mjs'
 
 // The larger picture of a plate on a card's page. A plate's picture is the card's picture box, 446
 // by 684 pixels, and the page draws the bird's part of it up to 358 CSS pixels wide: on a phone,
@@ -11,15 +12,16 @@ import { watchThePage } from './page-watch'
 // pixels the screen has. So most plates have a second file, `birds-plates/large/<id>.webp`: the
 // bird's box alone, cut from the same scan with more of the scan's pixels (or, for a small scan,
 // enlarged by an upscaler, which the credit then says; no plate of the pack has such a picture
-// today, and the tests make some up). The page hands it to a screen with one and a half device
-// pixels to a CSS pixel or more, and to no other.
+// today, and the tests make some up). The page draws it on a screen with one and a half device
+// pixels to a CSS pixel or more, and on no other.
 //
 // What is held here, on the build: which screen is given which file, and when; that the page
 // stands where it stood, to the pixel, whichever file is drawn, and that nothing moves when the
-// larger file arrives; that the list, the card, the puzzle and the list of credits ask for the
-// card's pictures only, on a screen with three device pixels too; where "Upscaled for Wingsearch"
-// is said, that it takes a tap on a first visit, and that the room held for a credit is enough
-// with it; and that the service worker fetches no larger picture by itself.
+// larger file arrives; that on paper the plate is the picture the screen has, in that picture's
+// place, printed from either kind of screen; that the list, the card, the puzzle and the list of
+// credits ask for the card's pictures only, on a screen with three device pixels too; where
+// "Upscaled for Wingsearch" is said, that it takes a tap on a first visit, and that the room held
+// for a credit is enough with it; and that the service worker fetches no larger picture by itself.
 
 const read = (path: string) => JSON.parse(readFileSync(join(__dirname, '..', path), 'utf8'))
 /** What the site's file of credits says of each plate: `large` is `scan`, `upscaled` or not there. */
@@ -139,16 +141,19 @@ async function screen(browser: Browser, baseURL: string, size: { width: number, 
 const everything = (page: Page, box: number[]) => page.locator('.card-page').evaluate((scroller, [left, top, width, height]) => {
   const round = (value: number) => Math.round(value * 100) / 100
   const origin = scroller.querySelector('.sheet').getBoundingClientRect()
+  // An element's place among those beside it is counted without the line about an upscaled picture,
+  // which is there under one of the two pictures only: what stands after it has one path either way.
+  const among = (el: Element) => [...el.parentElement.children].filter(other => other === el || !other.classList.contains('upscaled'))
   const path = (el: Element): string => el === scroller ? '' : `${path(el.parentElement)}/${el.tagName.toLowerCase()}`
     + `${el.className && typeof el.className === 'string' ? '.' + el.className.trim().split(/\s+/).join('.') : ''}`
-    + `[${[...el.parentElement.children].indexOf(el)}]`
+    + `[${among(el).indexOf(el)}]`
   const plate = scroller.querySelector('app-page-plate')
   const caption = plate.querySelector('figcaption')
   const img = plate.querySelector('img')
   const boxes: Record<string, number[]> = {}
   for (const el of scroller.querySelectorAll('*')) {
     // The picture's own box is the whole picture or the bird's box, and is looked at by itself.
-    if (el === img || el.tagName === 'SOURCE' || el.tagName === 'PICTURE') continue
+    if (el === img) continue
     const at = el.getBoundingClientRect()
     boxes[path(el)] = [round(at.left - origin.left), round(at.top - origin.top), round(at.width), round(at.height)]
   }
@@ -220,8 +225,13 @@ for (const dpr of [1, 1.25, 1.5, 2, 3]) {
         const size = await picture.evaluate((img: HTMLImageElement) => [img.naturalWidth, img.naturalHeight])
         expect(size, `card ${id}: the picture's own size`)
           .toEqual(larger ? RECORDS[id].large.size : [PICTURE.width, PICTURE.height])
-        // The `<img>` itself names the card's picture on every screen: a browser that does not know `<source>` draws that.
-        await expect(picture).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${id}\\.webp$`))
+        // One `<img>` with one address, the file that is drawn: nothing in the frame offers a browser a second file to
+        // take at a moment of its own, and the picture lies as that file is laid.
+        await expect(picture).toHaveCount(1)
+        await expect(picture).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${larger ? 'large/' : ''}${id}\\.webp$`))
+        await expect(pagePlate(page).locator('picture, source, img[srcset], img[sizes]')).toHaveCount(0)
+        expect(await picture.evaluate(img => getComputedStyle(img).objectFit), `card ${id}: how the picture fills its place`)
+          .toBe(larger ? 'fill' : 'cover')
         await page.waitForLoadState('networkidle')
         const asked = guard.requests.slice(before)
         expect(asked.filter(url => LARGER.test(url)), `card ${id}: requests for a larger picture`)
@@ -242,9 +252,10 @@ for (const dpr of [1, 1.25, 1.5, 2, 3]) {
 
 // The page stands where it stood. On a screen that is given the larger picture, everything of the
 // page is where it is with the card's picture: the frame, the bird in it, the credit, and all that
-// is around them. Both are looked at on the same screen, the second with the page put back to what
-// it was before there were larger pictures (no `<source>`, the picture laid as the card's picture
-// is, no line about an upscaler): two screens with different device pixels would also differ by
+// is around them. Both are looked at on the same screen, the second with the page as it was before
+// there were larger pictures (the card's picture, laid as the card's picture is, no line about an
+// upscaler), which is what the page draws on this screen once it is told that the larger picture
+// did not arrive: two screens with different device pixels would also differ by
 // where a browser puts a symbol of the card on its pixels, which is nothing of the plate's. The one
 // thing that differs is the line "Upscaled for Wingsearch" under an upscaled picture, with what
 // stands after it in the credit; where the plate has a column of its own the room held for the
@@ -272,13 +283,9 @@ for (const [width, height, dpr] of [[1280, 800, 2], [1000, 800, 1.5], [1440, 900
         const is = await everything(page, BOXES[id])
         expect(is.alone, `card ${id}: the larger picture is the one drawn`).toBe(!!kind)
         // The page as it was: the card's picture, where the component lays it, and nothing said of an upscaler.
-        await pagePlate(page).evaluate(host => {
-          host.querySelector('source')?.remove()
-          host.querySelector('img').classList.remove('larger')
-          const line = host.querySelector<HTMLElement>('.upscaled')
-          if (line) line.style.display = 'none'
-        })
+        if (kind) await pagePlate(page).locator('img').evaluate(img => { img.dispatchEvent(new Event('error')) })
         await expect.poll(() => drawnFrom(page)).toMatch(PLATE)
+        await expect(said(page)).toHaveCount(0)
         await pagePlate(page).locator('img').evaluate((img: HTMLImageElement) => img.decode())
         await fromTheTop()
         const was = await everything(page, BOXES[id])
@@ -388,7 +395,8 @@ for (const [width, height, dpr] of [[1280, 800, 2], [390, 844, 3]]) {
         await expect.poll(() => drawnFrom(page), `card ${id}: the file the plate is drawn from`)
           .toMatch(new RegExp(`/assets/cards/birds-plates/${id}\\.webp$`))
         expect(refused, `card ${id}: requests for the larger picture`).toBe(1)
-        await expect(pagePlate(page).locator('source')).toHaveCount(0)
+        await expect(pagePlate(page).locator('img')).toHaveCount(1)
+        await expect(pagePlate(page).locator('img')).toHaveAttribute('src', new RegExp(`assets/cards/birds-plates/${id}\\.webp$`))
         await expect(said(page)).toHaveCount(0)
         await pagePlate(page).locator('img').evaluate((img: HTMLImageElement) => img.decode())
         await fromTheTop()
@@ -418,6 +426,101 @@ for (const [width, height, dpr] of [[1280, 800, 2], [390, 844, 3]]) {
     }
   })
 }
+
+// On paper. A card's page that has the part about the bird itself is printed whole, on as many
+// sheets as it takes, and its plate with it. Paper counts as a screen with many device pixels,
+// whatever screen the page is printed from, and a browser tells a page's stylesheet of it at once
+// and a picture's `<source>` when it has that file: while the page chose its file that way, a page
+// printed from a screen with one device pixel had the card's picture, whole, squeezed into the
+// place of the bird's box, on the first print and on every second one after it. The page keeps the
+// picture it has on the screen: printed from one device pixel the plate is the card's picture
+// where it lies on the screen, with no larger picture asked for, and printed from two it is the
+// larger picture in the place of the bird's box. The bird is on the same place of the same sheet
+// either way, which is read from the printed file itself (pdf-pictures.mjs).
+const CARDS: { id: number, 'Scientific name': string }[] = read('src/assets/data/master.json')
+const WITH_THE_BIRD: string[] = Object.keys(read('src/assets/data/bird-side/index.json').birds)
+/** The cards whose page goes to paper whole and whose plate has a larger picture. */
+const ON_PAPER = CARDS.filter(card => WITH_THE_BIRD.includes(card['Scientific name']) && IDS.includes(card.id) && kindOf(card.id))
+  .map(card => card.id)
+
+test('on paper the plate is the picture the screen has, where that picture lies: printed from one device pixel and from two', async ({
+  browser, baseURL, isMobile,
+}) => {
+  test.skip(isMobile, 'printed from a window on a desk')
+  test.setTimeout(240_000)
+  expect(ON_PAPER.length, 'pages that print whole and have a larger picture').toBeGreaterThan(0)
+  for (const id of ON_PAPER) {
+    const [left, top, width, height] = BOXES[id]
+    const [largeWidth, largeHeight] = RECORDS[id].large.size
+    /** Where the bird lies on its sheet in each print: the sheet, then left, top, right and bottom in points. */
+    const birds: { from: string, sheet: number, box: number[] }[] = []
+    /** Where the card at the top of the page is painted with the card's picture, which every print has. */
+    const cards: number[][] = []
+    for (const dpr of [2, 1]) {
+      const { context, page, requests } = await screen(browser, baseURL, { width: 1280, height: 800 }, dpr, false)
+      try {
+        await openPlate(page, id)
+        // The part that sends the page to paper whole.
+        await expect(page.getByRole('dialog').locator('app-bird-side')).toHaveCount(1)
+        const onScreen = await pagePlate(page).locator('img').evaluate(img => [img.getAttribute('src'), img.getAttribute('style')])
+        expect(await drawnFrom(page), `card ${id}: the file on a screen with ${dpr} device pixel(s)`).toMatch(dpr === 1 ? PLATE : LARGER)
+        // The first print and the ones after it: a browser that has a file by the second print drew another picture then.
+        for (const print of [1, 2, 3]) {
+          const from = `card ${id}, print ${print} from ${dpr} device pixel${dpr === 1 ? '' : 's'}`
+          const pictures = picturesOf(await page.pdf({ printBackground: true }))
+          const larger = pictures.filter(picture => picture.width === largeWidth && picture.height === largeHeight)
+          const whole = pictures.filter(picture => picture.width === PICTURE.width && picture.height === PICTURE.height)
+          if (dpr === 2) {
+            // The larger picture, once, and the card's picture only where the card at the top is painted with it.
+            expect(larger.length, `${from}: the larger picture on paper`).toBe(1)
+            expect(whole.length, `${from}: the card's picture on paper`).toBe(1)
+            cards.push(whole[0].box)
+            birds.push({ from, sheet: larger[0].sheet, box: larger[0].box })
+          } else {
+            // The card's picture twice, on the card and as the plate, and no larger picture.
+            expect(larger, `${from}: a larger picture on paper`).toEqual([])
+            expect(whole.length, `${from}: the card's picture on paper`).toBe(2)
+            const card = whole.find(picture => picture.box.every((side, at) => Math.abs(side - cards[0][at]) < 1))
+            expect(card, `${from}: the card at the top of the page, where it is from two device pixels`).toBeTruthy()
+            const plate = whole.find(picture => picture !== card)
+            // The plate's picture is whole and in its own shape, and the bird is the box of its drawn pixels.
+            const pixel = [(plate.box[2] - plate.box[0]) / PICTURE.width, (plate.box[3] - plate.box[1]) / PICTURE.height]
+            expect(pixel[0] / pixel[1], `${from}: the plate's picture is not pulled out of shape`).toBeCloseTo(1, 2)
+            birds.push({
+              from,
+              sheet: plate.sheet,
+              box: [
+                plate.box[0] + left * pixel[0], plate.box[1] + top * pixel[1],
+                plate.box[0] + (left + width) * pixel[0], plate.box[1] + (top + height) * pixel[1],
+              ],
+            })
+          }
+        }
+        // The page on the screen is as it was before it went to paper: the same file, laid the same.
+        expect(await pagePlate(page).locator('img').evaluate(img => [img.getAttribute('src'), img.getAttribute('style')])).toEqual(onScreen)
+        expect(requests.filter(url => LARGER.test(url)).length, `card ${id}: requests for a larger picture from ${dpr} device pixel(s)`)
+          .toBe(dpr === 1 ? 0 : 1)
+      } finally {
+        await context.close()
+      }
+    }
+    // The bird is on the same place of the same sheet in every print, to a point (a browser lays a picture
+    // on whole pixels of the sheet, three quarters of a point each), and has the shape of its box.
+    const [first, ...others] = birds
+    expect(birds.length).toBe(6)
+    const bird = first.box
+    expect((bird[2] - bird[0]) / (bird[3] - bird[1]) / (width / height), `${first.from}: the bird's shape`).toBeCloseTo(1, 1)
+    expect(bird[2] - bird[0], `${first.from}: the bird's width on the sheet, in points`).toBeGreaterThan(100)
+    for (const other of others) {
+      expect(other.sheet, `${other.from}: the sheet the plate is on`).toBe(first.sheet)
+      for (const side of [0, 1, 2, 3]) {
+        const which = ['left', 'top', 'right', 'bottom'][side]
+        expect(Math.abs(other.box[side] - bird[side]), `${other.from}: the bird's ${which} on the sheet, against ${first.from}`)
+          .toBeLessThan(1)
+      }
+    }
+  }
+})
 
 // Only a card's page has a larger picture. Everything else that shows a plate shows the card's
 // picture, on a screen with three device pixels as on any other: the tiles of the list, the card

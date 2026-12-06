@@ -797,7 +797,8 @@ a plate without a larger picture draws the card's on every screen.
 At 1280x800 with two device pixels to a CSS pixel,
 1000x800 with one and a half,
 1440x900 with three and 390x844 with three it reads the box of every element of the page with the larger picture drawn,
-puts the page back to what it was before there were larger pictures (no `<source>`, the card's picture laid as the component lays it, nothing said of an upscaler) and reads them again:
+has the page draw what it drew before there were larger pictures (the card's picture laid as the component lays it and nothing said of an upscaler,
+which is what the page draws on that screen once it is told that the larger picture did not arrive) and reads them again:
 every element must have the same box,
 and the bird's own box must be the same within a twentieth of a pixel;
 on the page of an upscaled plate the one difference is the credit's line "Upscaled for Wingsearch" and what stands under it in the credit.
@@ -807,6 +808,16 @@ With the request for the larger picture refused,
 as on a visit without a connection,
 the plate has to be drawn from the card's picture,
 with the bird where it stands with the larger one and no word of an upscaler.
+On paper:
+the two pages that are printed whole and have a larger picture are printed three times each from a window with one device pixel and from one with two,
+and [pdf-pictures.mjs](pdf-pictures.mjs) reads from each printed file which pictures it draws and where on its sheets.
+From one device pixel the plate has to be the card's picture,
+in its own shape,
+with no larger picture asked for;
+from two it has to be the larger picture;
+and the bird has to be on the same place of the same sheet in all six prints,
+to a point.
+The reader reads the PDFs a browser writes and refuses a file it cannot read.
 With three device pixels to a CSS pixel the list,
 the card on its page,
 the pack's note,

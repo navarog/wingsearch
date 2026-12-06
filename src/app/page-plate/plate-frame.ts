@@ -102,9 +102,10 @@ export function placingBox(box: PlateBox, height: number): { left: number, top: 
 
 /**
  * The screens that are given the larger picture: one and a half device pixels to a CSS pixel and
- * more. A media condition, because the page's stylesheet has to know which file is drawn (the two
- * lie in different places of the frame) and a condition is the one thing an `<img>` and a
- * stylesheet can share. The same words are in page-plate.component.scss; test/plates-large.test.mjs
- * holds the two to each other.
+ * more. The plate's component asks the screen this itself (plate-screen.ts) and then draws one file
+ * in that file's place. It is not the condition of a `<source>` beside a rule of the stylesheet:
+ * the two files lie in different places of the frame, and a browser does not follow a condition
+ * with its picture and with its stylesheet at the same moment. On paper, which counts as a dense
+ * screen, the stylesheet moved the picture at once while the `<img>` still held the card's file.
  */
 export const DENSE_SCREEN = '(min-resolution: 1.5dppx)'
