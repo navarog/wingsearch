@@ -5175,6 +5175,15 @@
     "What was measured:": {
       "Translated": null
     },
+    "Adapted (cut to the card) from a scan by {author} under {licence}.": {
+      "Translated": null
+    },
+    "This cut picture is offered under the same licence.": {
+      "Translated": null
+    },
+    "Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.": {
+      "Translated": null
+    },
     "May Google Analytics count your visit too?": {
       "Translated": "\u00bfPuede Google Analytics contar tambi\u00e9n tu visita?"
     },

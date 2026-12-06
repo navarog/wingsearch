@@ -333,6 +333,7 @@ a card reached from such a card through a ruling's link must lead back to the qu
 and after a reload the same card must read "All cards" and lead to the list,
 where Back is the card again and then the question.
 The longer words must stand where "All cards" stands and be drawn like it, with the card's name and Close beside them inside the screen, at 320px wide too.
+A page's boxes are read only once the page has its size: a dialog opens at four fifths of its size and grows for 150 ms, and the file's `shown()` waits until it has.
 With the cookie question unanswered the way back and Close must each take their own press, at the middle and at both ends, at 1280, 1000 and 390px wide.
 Escape and a click beside the sheet return to the question and its rulings too;
 a click beside the sheet closes the page,
@@ -608,7 +609,7 @@ one line names the library the scan comes from and the source,
 whose name is the link to the scan,
 and the credit's button opens the list of every credit.
 The American Robin's credit, whose scan's page names nobody, has the source alone.
-Abbott's Booby, which has no plate, and the American Avocet, whose plate is held back, keep their silhouettes and their pages have no plate.
+Abbott's Booby, which has no plate, and the Black Vulture, whose plate is held back, keep their silhouettes and their pages have no plate.
 The note that opens when the plates are chosen says,
 in both languages,
 what the pictures are and how many birds have one,
@@ -686,13 +687,53 @@ On the Coal Tit, which has six eggs, the beak marker touches neither the eggs, t
 On the Barn Owl, which faces neither way, it is both beak icons, faded, under a stroke at least 2px thick.
 The choice survives a reload of the whole list both ways once the cookie question has been answered and lasts for the visit only before that,
 it changes no search result and Reset leaves it alone,
-the credits list says where the scans come from and why a plate can be held back and has a row for every plate in the manifest,
+the credits list says where the scans come from,
+what the credit of a scan under a licence holds and why a plate can be held back,
+and has a row for every plate in the manifest,
 with its artist,
 who its scan comes from where the credit names one,
 its source and the link to its scan,
 and no row for a plate that is held back,
 `ngsw.json` lists no plate,
 and no test makes a request to a host of Wikimedia or of the Internet Archive.
+
+[plates-licence.spec.ts](plates-licence.spec.ts) is about a plate whose scan is under a licence that asks for credit.
+With the plates chosen,
+the American Avocet's page has under its plate,
+between the line about the scan and the ground,
+a line that says the picture was cut to the card and names whom the licence asks to be named and the licence;
+the licence's name is a link to the licence's own address that opens a new tab,
+every line of the credit is inside it,
+the credit is under the plate and no taller than the room the page holds for it,
+and a press at the middle of each link lands on the link.
+The bird's row in the credits list has the same line,
+the list says above its rows what was done to such a picture,
+and every plate whose credit holds a licence has the line in its row,
+with that licence's address,
+and no other row has one.
+One test follows the link,
+under the plate and in the list,
+in a browser profile of its own where every address of another host is answered by the test:
+nothing leaves the site before the link is pressed,
+each press opens the licence's address in a new tab that cannot reach the page it came from,
+and no request reaches Creative Commons.
+One test serves a made-up plate that rests on a licence alone ([made-up-licensed-plate.mjs](made-up-licensed-plate.mjs); `test/plates.test.mjs` runs the import on its record):
+its credit and its row name no ground,
+and say that the cut picture is offered under the same licence,
+which that licence asks for.
+A licensed plate's credit has a line more than any other,
+so with the file of credits held back the pages of the bird and the hummingbird whose licensed credits are the tallest are measured before and after it arrives,
+at 1200 and 1424px:
+nothing may move,
+and the credit may not be taller than the room held for it.
+On a first visit,
+with the cookie question unanswered and the plates chosen in the "Bird display" list,
+at 1280,
+1000 and 390px,
+a press at the middle of the licence's link lands on it,
+under the plate and in the list,
+the question is still there and no cookie was written.
+With the silhouettes chosen, the Avocet's page has no plate and asks for no plate picture and no credits file.
 
 [plate-frame.spec.ts](plate-frame.spec.ts) is about the frame of the plate on a card's page, which has the shape of the bird and not of the picture (`src/app/page-plate/plate-frame.ts`).
 A browser reads every plate of the build and the box of its pixels that are not fully transparent has to be the box the build ships for it,
@@ -1141,6 +1182,11 @@ the title and what the browser stores are compared;
 and before the game is over a history entry that names the day's bird and one that names a bird that was not guessed give the same page and the same requests,
 with no card,
 while after the end the first opens the card.
+The drawn content is the `innerHTML` of a copy of everything laid over the page, made with each tag's attributes in the order of their names, and not the page's own `innerHTML`.
+A browser writes a `style` that a script has set down as an attribute only when something first reads the element's attributes,
+so in `innerHTML` the dialog's `style` stood before its id and its role when the snapshot for Playwright's trace was taken before the page's next drawing,
+and after them otherwise,
+and the same card on two days then differed by that order and nothing else.
 A ruling's link in the card to another card leaves for that card's address,
 where the list's page shows it with the window held once;
 Back returns to the card over the puzzle and Back again to the puzzle,
@@ -1180,6 +1226,7 @@ be whole on the screen's width with nothing over it and over nothing,
 hold no text smaller than 7px or cut short,
 and the page must be no wider than the screen.
 Before the game is over the page must hold no card and ask for none of its files.
+The bird's name is looked for once the page has drawn the emptied guess box: it puts the list of the letters typed before away a moment after the key, not within it.
 While the reveal arrives every frame is read:
 nothing that is laid out may change its place after the first frame that shows the reveal,
 and for a visitor who asked for reduced motion nothing may animate.
