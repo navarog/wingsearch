@@ -567,7 +567,12 @@ test('what a credit shows is in the words its record quotes', () => {
         }
         // Each name of the credit: its last word is in the words quoted for the artist.
         const artistWords = plain(wordsOf(plate, 'artist').join(' | '))
-        const names = plate.artist.split(/, | and /).map(name => name.trim().split(' ').pop())
+        // A plate whose own lettering names nobody says so in these words (the site owner's ruling of 5 December 2026): its record
+        // quotes the lettering that was read on the plate, and stands on a ground that asks for no artist.
+        const notNamed = plate.artist === 'artist not named'
+        if (notNamed) assert.ok(plate.ground !== 'artist' && plate.read.artist.some(entry => entry.on === 'plate' && entry.words),
+            `${id}: a credit that names no artist quotes the plate's lettering and does not stand on the artist ground`)
+        const names = notNamed ? [] : plate.artist.split(/, | and /).map(name => name.trim().split(' ').pop())
             .filter(name => !['artist', 'others'].includes(name))
         for (const name of names) assert.ok(artistWords.includes(plain(name)), `${id}: "${name}" is not in ${JSON.stringify(wordsOf(plate, 'artist'))}`)
 
@@ -1151,6 +1156,15 @@ const REFUSED = [
         /"read\.date": the words quoted do not give \d{4}, which the credit shows/],
     ['a title that the quoted words do not hold', changed(US_BOOK, plate => { plate.work = 'Another Book of Birds' }), /"read\.work": the words quoted do not hold the title the credit shows/],
     ['a library that the quoted words do not name', changed(US_BOOK, plate => { plate.scan.by = 'Another Library' }), /"read\.scanBy": the words quoted do not hold "scan\.by", which the credit shows/],
+    // A credit that says "artist not named" (the site owner's ruling of 5 December 2026): only where the record quotes the lettering
+    // that was read on the plate, and not on the ground that rests on the artist.
+    ['artist not named, on a record that quotes no lettering of its plate', changed(BEFORE_1870, plate => { plate.artist = 'artist not named' }),
+        /"read\.artist": a credit that says "artist not named" quotes the lettering that was read on the plate, marked "on": "plate"/],
+    ['artist not named, on a plate from a book whose quote is not marked as read on the plate',
+        changed(BY_1849, plate => { plate.artist = 'artist not named'; for (const entry of plate.read.artist) delete entry.on }),
+        /"read\.artist": a credit that says "artist not named" quotes the lettering that was read on the plate, marked "on": "plate"/],
+    ['artist not named, beside the ground that rests on the artist', changed(PRINTED, plate => { plate.artist = 'artist not named' }),
+        /"ground": a plate whose credit says "artist not named" cannot stand on the artist ground/],
 
     // A painter who is known to have died less than 100 years ago, beside a ground that rests on a year.
     ['a painter without a year of death', changed(NO_RIGHTS, plate => { plate.evidence.painter = { who: 'Louis Agassiz Fuertes' } }),
@@ -1354,6 +1368,20 @@ test('the import refuses a record that lacks what its ground or its licence need
         assert.match(runs[i].stderr, /nothing written\.\n$/, what)
         assert.equal(runs[i].stdout, '', what)
     })
+})
+
+// A plate whose own lettering names nobody is credited "artist not named" (the site owner's ruling of 5 December 2026). The list above
+// shows the two refusals; here the import takes the words, on a plate from a book that stands on the year of its
+// printing and quotes its plate's lettering, made into one. Whether the quoted lettering names somebody is read by
+// a person, as every quote marked "on": "plate" is: no script can tell.
+test('the import takes the credit "artist not named" where the record quotes the lettering of its plate and the ground asks for no artist', needsPython, async () => {
+    const notNamed = changed(BY_1849, plate => { plate.artist = 'artist not named' })
+    assert.ok(notNamed[BY_1849].read.artist.some(entry => entry.on === 'plate' && entry.words), 'the plate quotes its lettering')
+    const control = await runImport({ [BY_1849]: everything[BY_1849] })
+    assert.equal(control.code, 0, control.stderr)
+    const run = await runImport(notNamed)
+    assert.equal(run.code, 0, run.stderr)
+    assert.match(run.stderr, /^1 plates pass: /m)
 })
 
 // A file of Wikimedia Commons can be offered under several versions of one licence at once, which its

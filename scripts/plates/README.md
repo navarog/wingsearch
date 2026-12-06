@@ -176,6 +176,15 @@ The record of such a plate is the same record, read from other files:
   `name`, the name the plate prints for its bird. Those were read on the fetched picture, and no
   script reads them: `check-fetched.py` counts them and says so. A remark about such words (that
   a line under them is in the gutter of the scan) stands beside them under `note`, not in them.
+- **A plate can name nobody.** Where its lettering has no line that says who drew it or put it
+  on stone, the credit's artist is `artist not named`, in these words (the site owner's ruling of
+  5 December 2026). `read.artist` then quotes the whole lettering that was read on the plate, marked
+  `"on": "plate"`, so that what was read is on record, and the plate stands on a ground that
+  asks for no artist. The import refuses the words without that entry, and beside the `artist`
+  ground; `test/plates.test.mjs` shows both refusals, and the words taken, on changed copies of
+  records. Whether the quoted lettering names somebody is read by a person, as every quote
+  marked `"on": "plate"` is: no script can tell, and a record that says `artist not named`
+  beside a quoted "del." line would pass.
 - **The name the plate prints is what ties the plate to the card, and an old book prints old
   names.** Where the printed words hold the card's English name or its scientific name, that is
   the tie. Where they hold neither (46 of the plates from books that have a record: an older

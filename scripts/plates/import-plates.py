@@ -572,11 +572,26 @@ def read_problems(record):
     return found
 
 
+# The credit of a plate whose own lettering names nobody who drew it (the site owner's ruling of 5 December 2026). The record
+# quotes the whole lettering that was read on the plate, so that what was read is on record, and stands on a
+# ground that asks for no artist.
+ARTIST_NOT_NAMED = 'artist not named'
+
+
 def shown_problems(record):
     """What the credit shows is in the words the record quotes for it: each artist's name, the work, every year, the library."""
     found = []
     artist_words = plain(' | '.join(quoted(record, 'artist')))
-    for name in re.split(r', | and ', text(record.get('artist'))):
+    names = re.split(r', | and ', text(record.get('artist')))
+    if text(record.get('artist')) == ARTIST_NOT_NAMED:
+        names = []
+        if not any(isinstance(entry, dict) and entry.get('on') == 'plate' and text(entry.get('words'))
+                   for entry in record['read'].get('artist') or []):
+            found.append(f'"read.artist": a credit that says "{ARTIST_NOT_NAMED}" quotes the lettering that was read on '
+                         f'the plate, marked "on": "plate"')
+        if record.get('ground') == 'artist':
+            found.append(f'"ground": a plate whose credit says "{ARTIST_NOT_NAMED}" cannot stand on the artist ground')
+    for name in names:
         last = name.strip().split(' ')[-1]
         if last not in ('artist', 'others') and plain(last) not in artist_words:
             found.append(f'"read.artist": the words quoted do not name {name.strip()}, whom the credit names')
