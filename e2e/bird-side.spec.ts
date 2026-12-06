@@ -621,7 +621,8 @@ test.describe('over the daily puzzle', () => {
 
     // Every name of the row: a place of this bird's page, by the card's address and not the puzzle's.
     const names = side(page).locator('.sx-jump a')
-    const places = await side(page).locator('main > section[id]').evaluateAll(all => all.map(part => part.id).filter(part => part !== 'sources'))
+    const places = await side(page).locator('section[data-top]').evaluateAll(all => all.map(part => part.id).filter(part => part !== 'sources'))
+    expect(places).toEqual(PARTS.filter(part => places.includes(part)))
     expect(places.length).toBeGreaterThanOrEqual(PARTS.length - 1)
     expect(await names.evaluateAll(all => all.map((a: HTMLAnchorElement) => a.href)))
       .toEqual(places.map(part => new URL(`card/${id}#${part}`, baseURL).href))
