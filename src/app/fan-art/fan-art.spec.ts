@@ -11,6 +11,7 @@ import { TranslatePipe } from '../translate.pipe'
 import { initialState } from '../store/app.reducer'
 import { BirdCard } from '../store/app.interfaces'
 import { birdCards as cardData } from '../store/card-data'
+import { fanArtBeakDiffers, hasFanArtCard } from '../store/fan-art'
 import { addLocalPack } from '../store/local-packs'
 import extraAssets from '../../assets/data/extra-assets.json'
 import hummingbirdData from '../../assets/data/hummingbirds.json'
@@ -26,20 +27,28 @@ import { partFaults } from './part-rule'
 
 // The "Fan art" part of a bird's page: what it shows for a bird with Robbie's drawing, with a player's
 // picture and with neither, the credits, and the way to send a picture; and that the part of no bird
-// holds a heading, a credit or a note with no picture under it. The players' pack is empty, so its
-// records here are made up, and so is every name in them.
+// holds a heading, a credit or a note with no picture under it.
+//
+// Which players' pictures a test's part is drawn with is the test's own matter. All but the tests of
+// every card of the site, near the end, hand the part a players' file of their own: `EMPTY`, or
+// records that are made up, as is every name in them (`pack`). They do not wait for a player, and
+// what the site has from players does not reach them, so they name their birds.
+// The tests of every card of the site read the players' file the site ships, and find the birds
+// they plant a fault on by what the site has of them (`KIND`, there), so that a player's picture of
+// any bird can be taken in by one green commit.
 
 const birds = initialState.birdCards as BirdCard[]
 const byName = (name: string) => birds.find(card => card['Common name'] === name)
 
+// What these birds are by the card data and by the index of Robbie's drawings.
 // Robbie has drawn it, and the Fan Art Pack has no card of it.
 const REDSTART = byName('American Redstart')
-// A card in the Fan Art Pack, whose beak faces the other way. Nobody has drawn it for the site, and
-// the site has no picture of the pack's card.
+// A card in the Fan Art Pack, whose beak faces the other way, and no drawing by Robbie. The site has
+// no picture of the pack's card.
 const BOOBY = byName('Abbott\'s Booby')
-// A card in the Fan Art Pack and nothing else: the bird the fault was reported on.
+// A card in the Fan Art Pack and no drawing by Robbie: the bird the fault was reported on.
 const LAUGHINGTHRUSH = byName('White-Crested Laughingthrush')
-// Nothing: no drawing, no card in the pack.
+// No drawing by Robbie and no card in the pack.
 const WIGEON = byName('Chiloé Wigeon')
 // Robbie's drawing and a card in the pack.
 const WOODPECKER = byName('Acorn Woodpecker')
@@ -55,6 +64,9 @@ const EMPTY: CommunityArt = { pictures: {} }
 
 describe('the cards the fan art is tried on', () => {
   it('are what the spec takes them for', () => {
+    const robbie: Record<string, unknown> = extraAssets.robbie
+    expect([REDSTART, BOOBY, LAUGHINGTHRUSH, WIGEON, WOODPECKER, WOODSTAR].map(card => !!robbie[card.id]))
+      .toEqual([true, false, false, false, true, false])
     expect(REDSTART['Fan Art Pack?']).toBeFalsy()
     expect(BOOBY['Fan Art Pack?']).toBeTruthy()
     expect(LAUGHINGTHRUSH['Fan Art Pack?']).toBeTruthy()
@@ -622,7 +634,8 @@ describe('FanArtComponent', () => {
     // and test/bird-art.test.mjs, and on a build tools/card-pages/fan-art.test.mjs.)
     const FILES: Record<number, string[]> = {}
     const add = (id: string | number, file: string) => (FILES[Number(id)] ??= []).push(file)
-    Object.keys(extraAssets.robbie).forEach(id => add(id, `assets/cards/birds-robbie/${id}.webp`))
+    const ROBBIE: Record<string, unknown> = extraAssets.robbie
+    Object.keys(ROBBIE).forEach(id => add(id, `assets/cards/birds-robbie/${id}.webp`))
     Object.keys(shippedArt.pictures).forEach(id => add(id, `assets/cards/birds-community/${id}.webp`))
     // The words of the part's four lines that stand without a picture, and the form its link opens.
     const RULE = {
@@ -655,19 +668,21 @@ describe('FanArtComponent', () => {
 
       const wrong: string[] = []
       let withPicture = 0
+      let saysNone = 0
       for (const card of birds) {
         // A part of its own for every card, as a page that is opened on that card has.
         const el = show(card)
         const faults = faultsOf(card, el)
         if (faults.length) wrong.push(`${card['Common name']} (${card.id}): ${faults.join('; ')}`)
         if (el.querySelector('.piece img')) withPicture++
+        if (el.querySelector('.none')) saysNone++
         fixture.destroy()
       }
       expect(wrong.length).withContext(first(wrong)).toBe(0)
-      // The run met the birds with a picture as well as those without.
+      // A picture on as many cards as the site has a picture of, and the sentence on every other card.
       expect(withPicture).toBe(Object.keys(FILES).length)
+      expect(saysNone).toBe(birds.length - Object.keys(FILES).length)
       expect(withPicture).toBeGreaterThan(0)
-      expect(withPicture).toBeLessThan(birds.length)
     })
 
     it('holds the same while the players\' file is on its way or cannot be fetched, on a page that goes from card to card', () => {
@@ -691,6 +706,38 @@ describe('FanArtComponent', () => {
     // The controls: the rule has to find each kind of fault when one is there. Each is planted in
     // a part that is drawn right, and the rule is run on it as it is run on every bird above.
     describe('and the rule finds a fault that is planted', () => {
+      // The birds the faults are planted on. A control needs a bird of a kind: one the site has no
+      // picture of, to see that a credit in its part is found, or one with a picture, to see that a
+      // credit is found beside it. Which birds are of a kind changes with every picture that is
+      // taken in, so a control takes the first bird of its kind by what the site has (`FILES`, the
+      // players' file and the card data), and not a bird by its name: a bird that was named as one
+      // without a picture failed its controls in the commit that brought its first picture.
+      // Where the site has no bird of a kind, a control of that kind is not run, and its name says
+      // which kind. Today the site has no picture from a player.
+      const bare = (card: BirdCard) => !FILES[card.id]
+      const KIND = {
+        drawn: { is: 'bird Robbie has drawn', card: birds.find(card => !!ROBBIE[card.id]) },
+        sent: { is: 'bird with a picture from a player', card: birds.find(card => !!SHIPPED.pictures[card.id]) },
+        inPack: {
+          is: 'bird without a picture that has a card in the Fan Art Pack',
+          card: birds.find(card => bare(card) && hasFanArtCard(card)),
+        },
+        otherBeak: {
+          is: 'bird without a picture whose card in the Fan Art Pack has another beak',
+          card: birds.find(card => bare(card) && fanArtBeakDiffers(card)),
+        },
+        nothing: {
+          is: 'bird without a picture and without a card in the Fan Art Pack',
+          card: birds.find(card => bare(card) && card.CardType === 'Bird' && !hasFanArtCard(card)),
+        },
+      }
+      // A control, with the kinds of bird it is tried on; it is handed the first bird of each.
+      const control = (name: string, kinds: (keyof typeof KIND)[], body: (...cards: BirdCard[]) => void) => {
+        const none = kinds.filter(kind => !KIND[kind].card).map(kind => `no ${KIND[kind].is}`).join(' and ')
+        if (none) it(`${name} (not tried: the site has ${none})`, () => pending(`the site has ${none}`))
+        else it(name, () => body(...kinds.map(kind => KIND[kind].card)))
+      }
+
       const planted = (card: BirdCard, plant: (section: HTMLElement) => void): string[] => {
         TestBed.resetTestingModule()
         configure(of(SHIPPED))
@@ -705,14 +752,15 @@ describe('FanArtComponent', () => {
         return holder.firstElementChild
       }
 
-      it('a small heading with no picture under it', () => {
-        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('h2').after(make('<h3>Fan Art Pack</h3>'))))
+      control('a small heading with no picture under it', ['inPack'], inPack => {
+        expect(planted(inPack, section => section.querySelector('h2').after(make('<h3>Fan Art Pack</h3>'))))
           .toEqual(['the heading "Fan Art Pack" (h3) stands under no picture'])
       })
 
-      it('a credit with no picture under it, as the part of this bird was', () => {
-        // What the part held for this bird before: the pack's heading and credit in the sentence's place.
-        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('.none').replaceWith(make(
+      const beside: (keyof typeof KIND)[] = ['inPack', 'drawn']
+      control('a credit with no picture under it, as the part of a bird of the Fan Art Pack was', beside, (inPack, drawn) => {
+        // What the part held for such a bird before: the pack's heading and credit in the sentence's place.
+        expect(planted(inPack, section => section.querySelector('.none').replaceWith(make(
           '<div class="fan-art"><h3>Fan Art Pack</h3> '
           + '<div class="fan-art-flavor">Illustrated by McKay Anderson (@geeksprout.gaming)</div></div>'))))
           .toEqual([
@@ -720,7 +768,7 @@ describe('FanArtComponent', () => {
             'the part has no picture and does not say that the bird has no fan art',
           ])
         // The same beside a picture, where the sentence is not owed: the credit is still under no picture.
-        expect(planted(WOODPECKER, section => section.querySelector('.pictures').after(make(
+        expect(planted(drawn, section => section.querySelector('.pictures').after(make(
           '<div class="fan-art"><h3>Fan Art Pack</h3> <div class="fan-art-flavor">Illustrated by Somebody</div></div>'))))
           .toEqual([
             'the text "Fan Art Pack Illustrated by Somebody" (div.fan-art) stands under no picture',
@@ -728,138 +776,151 @@ describe('FanArtComponent', () => {
           ])
       })
 
-      it('a caption among the pictures that has no picture\'s place over it', () => {
-        expect(planted(REDSTART, section => section.querySelector('.pictures').append(make(
+      control('a caption among the pictures that has no picture\'s place over it', ['drawn'], drawn => {
+        expect(planted(drawn, section => section.querySelector('.pictures').append(make(
           '<li><figure class="piece"><figcaption>By Jane Example</figcaption></figure></li>'))))
           .toEqual(['the credit "By Jane Example" does not stand under the place of a picture'])
-        expect(planted(REDSTART, section => section.querySelector('.pictures')
+        expect(planted(drawn, section => section.querySelector('.pictures')
           .append(make('<li><figcaption>By Jane Example</figcaption></li>'))))
           .toEqual(['the credit "By Jane Example" (figcaption) stands under no picture'])
       })
 
-      it('a credit under a place that holds no picture, and under a picture the site does not have', () => {
-        expect(planted(REDSTART, section => section.querySelector('.piece img').remove()))
+      control('a credit under a place that holds no picture, and under a picture the site does not have', ['drawn'], drawn => {
+        // Robbie's drawing is the first picture of its part, before a player's picture of the bird where the site has one.
+        const files = FILES[drawn.id]
+        expect(files[0]).toBe(`assets/cards/birds-robbie/${drawn.id}.webp`)
+        expect(planted(drawn, section => section.querySelector('.piece img').remove()))
           .toEqual([
             'the credit "Drawn by Robbie with the help from nightpool" stands under a place with no picture in it',
-            'the part shows [] and the site has [assets/cards/birds-robbie/10.webp]',
+            `the part shows [${files.slice(1).join(', ')}] and the site has [${files.join(', ')}]`,
           ])
-        expect(planted(REDSTART, section => section.querySelector('.piece img').setAttribute('src', 'assets/cards/birds-fanart/10.webp')))
+        const other = `assets/cards/birds-fanart/${drawn.id}.webp`
+        expect(planted(drawn, section => section.querySelector('.piece img').setAttribute('src', other)))
           .toEqual([
-            'the credit "Drawn by Robbie with the help from nightpool" stands under assets/cards/birds-fanart/10.webp, '
-              + 'which is no picture the site has',
-            'the part shows [assets/cards/birds-fanart/10.webp] and the site has [assets/cards/birds-robbie/10.webp]',
+            `the credit "Drawn by Robbie with the help from nightpool" stands under ${other}, which is no picture the site has`,
+            `the part shows [${[other, ...files.slice(1)].join(', ')}] and the site has [${files.join(', ')}]`,
           ])
       })
 
-      it('a note with no picture under it', () => {
-        expect(planted(BOOBY, section => section.querySelector('.none').after(make(
+      // The same under the picture a player sent, which is the last of its part.
+      control('a player\'s credit under a place that holds no picture', ['sent'], sent => {
+        const files = FILES[sent.id]
+        expect(files.at(-1)).toBe(`assets/cards/birds-community/${sent.id}.webp`)
+        const faults = planted(sent, section => section.querySelector('.pictures li:last-child img').remove())
+        expect(faults.length).toBe(2)
+        expect(faults[0]).toMatch(/^the credit "By .+" stands under a place with no picture in it$/)
+        expect(faults[1]).toBe(`the part shows [${files.slice(0, -1).join(', ')}] and the site has [${files.join(', ')}]`)
+      })
+
+      control('a note with no picture under it', ['otherBeak', 'nothing'], (otherBeak, nothing) => {
+        expect(planted(otherBeak, section => section.querySelector('.none').after(make(
           '<div class="fan-art-beak-note">The beak filter uses the regular card.</div>'))))
           .toEqual([
             'the text "The beak filter uses the regular card." (div.fan-art-beak-note) stands under no picture',
             'the sentence that the bird has no fan art is not followed by the way to send a picture',
           ])
-        expect(planted(WIGEON, section => section.querySelector('h2').after('A word about the pictures')))
+        expect(planted(nothing, section => section.querySelector('h2').after('A word about the pictures')))
           .toEqual(['the text "A word about the pictures" stands under no picture'])
       })
 
       // The heading, the sentence, the link and the note are the four places of the part where words
       // stand without a picture. A credit that is written into one of them is under no picture too,
       // and the part's elements are then the ones of a part that is right.
-      it('a credit or a small heading put into the heading, into the line of the link or into the note', () => {
+      control('a credit or a small heading put into the heading, into the line of the link or into the note', beside, (inPack, drawn) => {
         const CREDIT = 'Illustrated by McKay Anderson (@geeksprout.gaming)'
         const credit = () => make(`<small class="credit">${CREDIT}</small>`)
-        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('h2').append(credit())))
+        expect(planted(inPack, section => section.querySelector('h2').append(credit())))
           .toEqual([
             `the credit "${CREDIT}" (small.credit) stands in the part's heading, under no picture`,
             `the part's heading says "Fan art ${CREDIT}" and not "Fan art"`,
           ])
-        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('.submit').prepend(make('<h3>Fan Art Pack</h3>'), credit())))
+        expect(planted(inPack, section => section.querySelector('.submit').prepend(make('<h3>Fan Art Pack</h3>'), credit())))
           .toEqual([
             'the heading "Fan Art Pack" (h3) stands in the line of the link that sends a picture, under no picture',
             `the credit "${CREDIT}" (small.credit) stands in the line of the link that sends a picture, under no picture`,
           ])
-        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('.submit').prepend('Fan Art Pack: ')))
+        expect(planted(inPack, section => section.querySelector('.submit').prepend('Fan Art Pack: ')))
           .toEqual(['the text "Fan Art Pack:" stands in the line of the link that sends a picture, under no picture'])
-        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('.submit a').append(credit())))
+        expect(planted(inPack, section => section.querySelector('.submit a').append(credit())))
           .toEqual([
             `the credit "${CREDIT}" (small.credit) stands in the line of the link that sends a picture, under no picture`,
             `the link that sends a picture says "Submit your art ${CREDIT}" and not "Submit your art"`,
           ])
-        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('.submit-note').append(credit())))
+        expect(planted(inPack, section => section.querySelector('.submit-note').append(credit())))
           .toEqual([
             `the credit "${CREDIT}" (small.credit) stands in the note about sending a picture, under no picture`,
             `the note about sending a picture says "${RULE.note.slice(0, 67)}…" and not "${RULE.note}"`,
           ])
-        expect(planted(LAUGHINGTHRUSH, section => section.querySelector('.none').append(credit())))
+        expect(planted(inPack, section => section.querySelector('.none').append(credit())))
           .toEqual([
             `the part says "${`No fan art for this bird yet. ${CREDIT}`.slice(0, 67)}…" where a bird without a picture says `
               + '"No fan art for this bird yet."',
             `the credit "${CREDIT}" (small.credit) stands in the sentence that the bird has no fan art, under no picture`,
           ])
         // The same beside a picture.
-        expect(planted(REDSTART, section => section.querySelector('.submit-note').append(credit())).length).toBe(2)
+        expect(planted(drawn, section => section.querySelector('.submit-note').append(credit())).length).toBe(2)
       })
 
-      it('other words in the heading, in the link or in the note: a credit in the place of one of them', () => {
+      control('other words in the heading, in the link or in the note: a credit in the place of one of them', ['inPack'], inPack => {
         const CREDIT = 'Fan Art Pack: illustrated by McKay Anderson (@geeksprout.gaming)'
-        expect(planted(LAUGHINGTHRUSH, section => { section.querySelector('.submit-note').textContent = CREDIT }))
+        expect(planted(inPack, section => { section.querySelector('.submit-note').textContent = CREDIT }))
           .toEqual([`the note about sending a picture says "${CREDIT}" and not "${RULE.note}"`])
-        expect(planted(LAUGHINGTHRUSH, section => { section.querySelector('h2').textContent = 'Fan Art Pack' }))
+        expect(planted(inPack, section => { section.querySelector('h2').textContent = 'Fan Art Pack' }))
           .toEqual(['the part\'s heading says "Fan Art Pack" and not "Fan art"'])
-        expect(planted(LAUGHINGTHRUSH, section => { section.querySelector('.submit a').textContent = CREDIT }))
+        expect(planted(inPack, section => { section.querySelector('.submit a').textContent = CREDIT }))
           .toEqual([`the link that sends a picture says "${CREDIT}" and not "Submit your art"`])
-        expect(planted(LAUGHINGTHRUSH, section => { section.querySelector('.submit-note').textContent = ' ' }))
+        expect(planted(inPack, section => { section.querySelector('.submit-note').textContent = ' ' }))
           .toEqual(['the note about sending a picture has no words'])
       })
 
       // The part is everything its element draws. Its lines are in one section, and a credit that
       // the part draws beside that section is in the part all the same, under no picture.
-      it('a credit after the part\'s lines, and a small heading with a credit before them', () => {
+      control('a credit after the part\'s lines, and a small heading with a credit before them', beside, (inPack, drawn) => {
         const CREDIT = 'Illustrated by McKay Anderson (@geeksprout.gaming)'
         const credit = () => make(`<p class="credit">${CREDIT}</p>`)
         const beside = 'stands beside the part\'s lines, under no picture'
-        expect(planted(LAUGHINGTHRUSH, section => section.after(credit())))
+        expect(planted(inPack, section => section.after(credit())))
           .toEqual([`the credit "${CREDIT}" (p.credit) ${beside}`])
-        expect(planted(LAUGHINGTHRUSH, section => section.before(make('<h3>Fan Art Pack</h3>'), credit())))
+        expect(planted(inPack, section => section.before(make('<h3>Fan Art Pack</h3>'), credit())))
           .toEqual([`the heading "Fan Art Pack" (h3) ${beside}`, `the credit "${CREDIT}" (p.credit) ${beside}`])
         // Both in a second section, and the credit as words written straight into the part.
         const second = () => make(`<section class="art"><h3>Fan Art Pack</h3><p>${CREDIT}</p></section>`)
-        expect(planted(LAUGHINGTHRUSH, section => section.after(second())))
+        expect(planted(inPack, section => section.after(second())))
           .toEqual([`the text "Fan Art Pack ${CREDIT}" (section.art) ${beside}`, 'the part has more than one section of lines'])
-        expect(planted(LAUGHINGTHRUSH, section => section.after(CREDIT)))
+        expect(planted(inPack, section => section.after(CREDIT)))
           .toEqual([`the text "${CREDIT}" ${beside}`])
         // Beside something that is put around the section.
-        expect(planted(LAUGHINGTHRUSH, section => {
+        expect(planted(inPack, section => {
           const around = make('<div class="with-pack"></div>')
           section.replaceWith(around)
           around.append(section, credit())
         })).toEqual([`the credit "${CREDIT}" (p.credit) ${beside}`])
         // The same beside a picture: the credit is under none.
-        expect(planted(REDSTART, section => section.after(credit())))
+        expect(planted(drawn, section => section.after(credit())))
           .toEqual([`the credit "${CREDIT}" (p.credit) ${beside}`])
       })
 
-      it('a bird without a picture whose part does not say so', () => {
-        expect(planted(WIGEON, section => section.querySelector('.none').remove()))
+      control('a bird without a picture whose part does not say so', ['nothing'], nothing => {
+        expect(planted(nothing, section => section.querySelector('.none').remove()))
           .toEqual(['the part has no picture and does not say that the bird has no fan art'])
-        expect(planted(WIGEON, section => { section.querySelector('.none').textContent = 'Nothing here.' }))
+        expect(planted(nothing, section => { section.querySelector('.none').textContent = 'Nothing here.' }))
           .toEqual(['the part says "Nothing here." where a bird without a picture says "No fan art for this bird yet."'])
       })
 
-      it('the sentence without the link after it', () => {
-        expect(planted(WIGEON, section => section.querySelector('.submit').remove()))
+      control('the sentence without the link after it', ['nothing'], nothing => {
+        expect(planted(nothing, section => section.querySelector('.submit').remove()))
           .toEqual(['the part has no way to send a picture'])
-        expect(planted(WIGEON, section => section.append(section.querySelector('.submit'))))
+        expect(planted(nothing, section => section.append(section.querySelector('.submit'))))
           .toEqual([
             'the sentence that the bird has no fan art is not followed by the way to send a picture',
             'the way to send a picture is not followed by the note about it',
           ])
-        expect(planted(WIGEON, section => section.querySelector('.submit a').removeAttribute('href')))
+        expect(planted(nothing, section => section.querySelector('.submit a').removeAttribute('href')))
           .toEqual(['the way to send a picture is not one link to the form', 'the link does not send a picture of this bird'])
       })
 
-      it('the sentence beside a picture', () => {
-        expect(planted(REDSTART, section => section.querySelector('.pictures')
+      control('the sentence beside a picture', ['drawn'], drawn => {
+        expect(planted(drawn, section => section.querySelector('.pictures')
           .after(make('<p class="none">No fan art for this bird yet.</p>'))))
           .toEqual([
             'the part says that the bird has no fan art, and has a picture',
