@@ -80,3 +80,31 @@ export function placing(box: PlateBox, height: number): { left: number, top: num
     height: PICTURE.height * scale / tall * 100,
   }
 }
+
+/**
+ * The larger picture of a plate, which the page draws on a screen with more device pixels than
+ * CSS pixels, holds the bird's box and nothing around it (scripts/plates/cut-plate.py). This is
+ * where it lies in a frame of that height: exactly where the box of the whole picture lies, in
+ * the same percent as `placing()` gives. So the bird stands in the same place whichever of the
+ * two files is drawn, and the frame and everything around it are the same.
+ */
+export function placingBox(box: PlateBox, height: number): { left: number, top: number, width: number, height: number } {
+  const [, , boxWidth, boxHeight] = box
+  const tall = height / STEPS
+  const scale = Math.min((1 - 2 * MARGIN) / boxWidth, (tall - 2 * MARGIN) / boxHeight)
+  return {
+    left: (1 - boxWidth * scale) / 2 * 100,
+    top: (tall - boxHeight * scale) / 2 / tall * 100,
+    width: boxWidth * scale * 100,
+    height: boxHeight * scale / tall * 100,
+  }
+}
+
+/**
+ * The screens that are given the larger picture: one and a half device pixels to a CSS pixel and
+ * more. A media condition, because the page's stylesheet has to know which file is drawn (the two
+ * lie in different places of the frame) and a condition is the one thing an `<img>` and a
+ * stylesheet can share. The same words are in page-plate.component.scss; test/plates-large.test.mjs
+ * holds the two to each other.
+ */
+export const DENSE_SCREEN = '(min-resolution: 1.5dppx)'

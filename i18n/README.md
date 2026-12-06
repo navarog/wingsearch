@@ -159,6 +159,7 @@ Write a code exactly as the table, or the English text of the same card, has it,
 | predator, flocking, hummingbirds| Chips for predators, flocking birds and the hummingbird cards |
 | beak facing left, beak facing right| Chip for the direction a bird's beak points |
 | points, eggs, food cost| Goes before a number on a chip: `points ≥ 5`, `eggs = 6`, `food cost ≤ 1` |
+| Upscaled for Wingsearch| A line at the end of the credit under a plate on a card's page, and in that plate's row of the list of all credits, where the scan of the plate has too few pixels for the page and the larger picture the page draws on a phone was enlarged by an upscaler. `Wingsearch` is the site's name |
 
 `Official ruling`, `Applies to` and `Show less` are not printed on a card — they label the site's own rulings section. The rulings themselves stay in English: they quote official answers, and a paraphrase of a rules answer is a different answer.
 
@@ -168,7 +169,7 @@ The five cookie banner rows label the banner a first-time visitor sees and the f
 
 The two `Learn more about this bird` and `Wikipedia (English)` rows are not printed on a card either: they label the links from a bird's detail view to its pages on eBird, All About Birds and Wikipedia. Please translate them like any other label.
 
-The rows from `Historical plates` to `{artist} died in {year}.` belong to the historical plates: the public-domain pictures from old bird books that a visitor can choose in place of the silhouettes, the note that opens when they are chosen, the credit under a plate on a card's own page, and the list of all credits. Artists' names, book titles, years and the names of a library and of a source in a credit are not translated; only these labels and sentences are. In the row with `{plates}` and `{birds}`, keep those two words and their braces exactly as they are: the site puts the two numbers in their place, wherever your sentence has them. The same goes for `{institution}` and `{source}`, where the site puts the two names: `Biodiversity Heritage Library, via Wikimedia Commons`.
+The rows from `Historical plates` to `{artist} died in {year}.`, and the row `Upscaled for Wingsearch` at the end of the sheet, belong to the historical plates: the public-domain pictures from old bird books that a visitor can choose in place of the silhouettes, the note that opens when they are chosen, the credit under a plate on a card's own page, and the list of all credits. Artists' names, book titles, years and the names of a library and of a source in a credit are not translated; only these labels and sentences are. In the row with `{plates}` and `{birds}`, keep those two words and their braces exactly as they are: the site puts the two numbers in their place, wherever your sentence has them. The same goes for `{institution}` and `{source}`, where the site puts the two names: `Biodiversity Heritage Library, via Wikimedia Commons`.
 
 The rows from `Guess today's bird` to `Start guessing` are the page of Birdle, the site's daily puzzle (`/birdle`): the line under its name, its buttons, the sentences that say how a guess compares with the bird of the day, the results sheet and the how-to-play sheet. A few things to know when translating them:
 

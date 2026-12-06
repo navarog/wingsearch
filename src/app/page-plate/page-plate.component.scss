@@ -21,11 +21,31 @@
     // Where the frame has the bird's shape the picture is larger than the frame, and the component
     // says where it lies (`placed`): the bird fills the frame up to its margin, and the frame cuts
     // off the rest of the picture, which is empty.
+    // The `<picture>` is there for its `<source>` and has no box of its own.
+    picture {
+        display: contents;
+    }
+
     img {
         display: block;
         width: 100%;
         height: 100%;
         object-fit: cover;
+    }
+
+    // On a screen with one and a half device pixels to a CSS pixel or more the `<source>` hands the
+    // plate's larger picture over, which is the bird's box alone: it lies where that box lies
+    // (`--box-…`, from the component) and fills its place. The condition is the `<source>`'s own
+    // (`DENSE_SCREEN` in plate-frame.ts), so the file and its place always go together. `!important`
+    // because the place of the card's picture is written on the element.
+    @media (min-resolution: 1.5dppx) {
+        img.larger {
+            left: var(--box-left) !important;
+            top: var(--box-top) !important;
+            width: var(--box-width) !important;
+            height: var(--box-height) !important;
+            object-fit: fill;
+        }
     }
 }
 
@@ -55,6 +75,19 @@ figcaption {
     .also,
     .note {
         flex-basis: 100%;
+    }
+
+    // "Upscaled for Wingsearch": said where the upscaled picture is the one drawn, which is on the
+    // screens the larger picture is for. A screen that draws the card's picture is told nothing new.
+    .upscaled {
+        display: none;
+        flex-basis: 100%;
+    }
+
+    @media (min-resolution: 1.5dppx) {
+        .upscaled {
+            display: block;
+        }
     }
 
     .note {

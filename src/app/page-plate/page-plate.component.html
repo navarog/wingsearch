@@ -4,7 +4,16 @@
        frame cuts off is the empty part of the picture. Its height is known from the start. -->
   <div #frame class="frame" [style.aspect-ratio]="shape">
     @if (plate.credit && picture(); as address) {
-      <img [src]="address" [alt]="name + ': ' + credit" width="446" height="684" decoding="async" [style]="placed">
+      <!-- A screen with one and a half device pixels to a CSS pixel or more is given the plate's
+           larger picture, where it has one: the bird's box alone, which the stylesheet lays where
+           the box of the card's picture lies. Every other screen asks for the card's picture only. -->
+      <picture>
+        @if (boxSize; as size) {
+          <source [attr.srcset]="plate.larger" [attr.media]="dense" [attr.width]="size.width" [attr.height]="size.height">
+        }
+        <img [src]="address" [alt]="name + ': ' + credit" width="446" height="684" decoding="async"
+          [class.larger]="!!plate.larger" [style]="placed">
+      </picture>
     }
   </div>
   <!-- The credit's place is there before the credit is: where the plate has a column of its own the
@@ -33,6 +42,10 @@
       }
       @if (beakNote) {
         <span class="note">{{words('The plate may face the other way than the printed card. The beak icon shows the printed direction.')}}</span>
+      }
+      <!-- After the words the credit always had, and only on a screen that is given the upscaled picture. -->
+      @if (upscaled) {
+        <span class="upscaled">{{upscaled}}</span>
       }
       <button type="button" class="all" (click)="openCredits()">{{words('Plate credits')}}</button>
     }

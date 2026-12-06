@@ -145,10 +145,17 @@ const visit = (page: Page, card: Card, openFold: boolean, plate = false) => page
     if (shape < 0.5 - 0.005 || shape > 684 / 446 + 0.005)
       found.push(`the plate's frame is ${Math.round(inner.width)} by ${Math.round(inner.height)}`)
     const picture = whole().getBoundingClientRect()
-    const pixel = picture.width / 446
-    if (Math.abs(picture.height / 684 - pixel) > 0.002) found.push('the plate is pulled out of shape')
-    const sides = [picture.left + box[0] * pixel - inner.left, inner.left + inner.width - picture.left - (box[0] + box[2]) * pixel]
-    const ends = [picture.top + box[1] * pixel - inner.top, inner.top + inner.height - picture.top - (box[1] + box[3]) * pixel]
+    // A screen with more device pixels is given the plate's larger picture, where it has one: the
+    // bird's box alone, so where that picture lies is where the bird is. Every other screen is
+    // given the card's picture, in which the bird is the box.
+    const alone = /\/large\/\d+\.webp$/.test(whole().currentSrc)
+    const pixel = alone ? picture.width / box[2] : picture.width / 446
+    if (Math.abs(picture.height / (alone ? box[3] : 684) - pixel) > 0.002) found.push('the plate is pulled out of shape')
+    const [left, top] = alone ? [0, 0] : [box[0], box[1]]
+    const sides = [picture.left + left * pixel - inner.left, inner.left + inner.width - picture.left - (left + box[2]) * pixel]
+    const ends = alone
+      ? [picture.top - inner.top, inner.top + inner.height - picture.bottom]
+      : [picture.top + top * pixel - inner.top, inner.top + inner.height - picture.top - (top + box[3]) * pixel]
     const margin = inner.width / 20
     const spaces = [...sides, ...ends].map(space => Math.round(space * 10) / 10).join(', ')
     const said = `${spaces}px around the bird in a frame ${Math.round(inner.width * 10) / 10}px wide`

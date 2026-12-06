@@ -518,7 +518,11 @@ the three narrowest,
 a wide one,
 a tall one and a hummingbird's,
 the frame must have the height the rule gives for the bird,
-the picture must be whole and in its own shape,
+the picture must be whole and in its own shape (on the phone,
+whose screen has three device pixels to a CSS pixel,
+that is the plate's larger picture where it has one:
+the bird's box alone,
+in the box's shape),
 and the bird must stand in the middle with its margin,
 by where the picture lies in the frame and again by the pixels of a screenshot of the frame that are not white;
 nothing may scroll sideways and the credit must begin right under the frame.
@@ -539,6 +543,39 @@ on the page of the widest plate,
 where everything under the frame has moved the most,
 every line of the credit,
 its link and its button take a tap at their middle at the same three sizes.
+
+[plate-large.spec.ts](plate-large.spec.ts) is about the larger picture of the plate on a card's page (`src/assets/cards/birds-plates/large/<id>.webp`:
+the bird's box alone,
+with more pixels,
+for a screen with more device pixels than CSS pixels).
+It opens plates of each kind, picked from the build's own credits: with a larger picture from the scan, with one an upscaler enlarged, and without one.
+At 1,
+1.25,
+1.5,
+2 and 3 device pixels to a CSS pixel it reads which file the plate's `<img>` drew and how large that file is:
+the card's picture below one and a half,
+the larger picture from there on,
+asked for once,
+and on a phone not before the plate's place comes into view;
+a plate without a larger picture draws the card's on every screen.
+At 1280x800 with two device pixels to a CSS pixel,
+1000x800 with one and a half,
+1440x900 with three and 390x844 with three it reads the box of every element of the page with the larger picture drawn,
+puts the page back to what it was before there were larger pictures (no `<source>`, the card's picture laid as the component lays it, nothing said of an upscaler) and reads them again:
+every element must have the same box,
+and the bird's own box must be the same within a twentieth of a pixel;
+on the page of an upscaled plate the one difference is the credit's line "Upscaled for Wingsearch" and what stands under it in the credit.
+Both are read on one screen, because two screens with different device pixels also differ by where a browser puts a symbol of the card on its pixels.
+With the larger picture held back, nothing in the page may move when it arrives.
+With three device pixels to a CSS pixel the list,
+the card on its page,
+the pack's note,
+the list of credits and the daily puzzle must ask for the card's pictures only,
+and the list of credits must say "Upscaled for Wingsearch" in exactly the rows of the upscaled plates.
+On a first visit, with the cookie question unanswered, that line and every other line of such a credit take a tap at their middle at 1280x800, 1000x800 and 390x844.
+The room the page holds for a credit must be enough for every credit with that line, in English and for the tallest ones in each other language, in both widths of the plate's column.
+And `ngsw.json` must name no larger picture in a list, the data group of the plates must have room for both files of every plate, and `index.html` and a card's page must name none.
+The browsers with other device pixels are contexts the tests open themselves, which refuse every request that leaves the site as the fixture does.
 
 [typo-search.spec.ts](typo-search.spec.ts) checks the note above the cards when a misspelt name is guessed.
 [sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck cards` and checks the chips under the search box:

@@ -2,9 +2,9 @@ import { AfterViewInit, Component, ElementRef, Input, OnChanges, OnDestroy, View
 import { MatDialog } from '@angular/material/dialog'
 import { TranslatePipe } from '../translate.pipe'
 import { openPlateCredits } from '../plates/plate-credits-dialog.component'
-import { GROUND_TEXT, SCAN_VIA, creditLine, groundDetail, groundFacts, scanWords } from '../plates/plates.service'
+import { GROUND_TEXT, SCAN_VIA, UPSCALED, creditLine, groundDetail, groundFacts, scanWords } from '../plates/plates.service'
 import { Plate } from './page-plates.service'
-import { STEPS, placing } from './plate-frame'
+import { DENSE_SCREEN, STEPS, placing, placingBox } from './plate-frame'
 
 /**
  * A card's plate on the card's page: the picture with its credit under it. The credit is the
@@ -23,6 +23,14 @@ import { STEPS, placing } from './plate-frame'
  * card's picture box with the bird in a part of it, and drawn whole the bird stood small in a tall
  * white frame. The frame's height comes with the plate from the first moment; where the bird is
  * in the picture comes with the credit, and the picture is then laid so that the bird fills the frame.
+ *
+ * The file is the card's, which has at most 355 by 340 pixels for the bird, and the page draws the
+ * bird larger than that: soft on a screen that has two or three device pixels to a CSS pixel. So a
+ * plate can have a larger picture (`plate.larger`), which holds the bird's box alone with more of
+ * the scan's pixels, and such a screen (`DENSE_SCREEN`) is given that one and not the card's. It is
+ * a `<source>` of the `<picture>` with that media condition, and the stylesheet lays it by the same
+ * condition: the two files lie in different places of the frame, the bird in the same place. A
+ * screen with one device pixel to a CSS pixel asks for the card's file and nothing else, as before.
  */
 @Component({
   standalone: false,
@@ -51,6 +59,9 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
   /** The picture's address once its place has been seen; until then the page has no `<img>` for it. */
   readonly picture = signal<string | null>(null)
 
+  /** The screens that are given the larger picture, as the `<source>` says it. */
+  readonly dense = DENSE_SCREEN
+
   private watcher: IntersectionObserver | null = null
 
   get credit(): string {
@@ -68,7 +79,34 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
     if (!frame?.box)
       return null
     const { left, top, width, height } = placing(frame.box, frame.height)
-    return { position: 'absolute', left: `${left}%`, top: `${top}%`, width: `${width}%`, height: `${height}%` }
+    return { position: 'absolute', left: `${left}%`, top: `${top}%`, width: `${width}%`, height: `${height}%`, ...this.placedLarger }
+  }
+
+  /**
+   * Where the larger picture lies in the frame: the place of the bird's box, which is all it
+   * holds. Handed to the stylesheet as custom properties, which it uses on a screen that is given
+   * that picture. Nothing for a plate without one.
+   */
+  private get placedLarger(): Record<string, string> {
+    const frame = this.plate.frame
+    if (!this.plate.larger || !frame?.box)
+      return {}
+    const { left, top, width, height } = placingBox(frame.box, frame.height)
+    return { '--box-left': `${left}%`, '--box-top': `${top}%`, '--box-width': `${width}%`, '--box-height': `${height}%` }
+  }
+
+  /** The larger picture's shape for its `<source>`: the box, in pixels of the card's picture. Nothing for a plate without one. */
+  get boxSize(): { width: number, height: number } | null {
+    const box = this.plate.frame?.box
+    return this.plate.larger && box ? { width: box[2], height: box[3] } : null
+  }
+
+  /**
+   * What the credit says of a larger picture that an upscaler enlarged, in the reader's language;
+   * nothing for every other plate. The stylesheet shows it where that picture is the one drawn.
+   */
+  get upscaled(): string {
+    return this.plate.larger && this.plate.credit?.large === 'upscaled' ? this.words(UPSCALED) : ''
   }
 
   /** The words before and after the source's name in the line that names who the scan comes from. */
