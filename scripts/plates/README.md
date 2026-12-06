@@ -735,6 +735,7 @@ masks:
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
 | Common Moorhen (88) | the engraver's signature stood on the bank in the lower right corner, and the bank, the water and a small rock ended in straight cuts: the picture is cut again from a box that ends left of the signature, and the three cut sides fade | recut, edges softened |
 | Northern Harrier (179) | specks of the artist's and the engraver's lines stood under the picture, and the ground under the lowest bird and the branch's end were cut straight by the plate's own edges: the picture is cut again from a box that leaves the lettering out, and the three cut sides fade | recut, edges softened |
+| Red-Breasted Nuthatch (200) | the trunk the two birds cling to ended in a straight cut at the bottom of the picture: it fades | edges softened |
 | Shining Sunbeam (2012) | the scan ends at the book's gutter, and the wash and the leaves beside the right-hand stem ended there in a straight cut: that stretch fades | edges softened |
 | Wilson's Storm Petrel (254) | the plate was kept as a block of painted sea and sky with a keg afloat, cut straight at three sides, behind two birds in flight: the scene is taken away, and the two birds stay as the scan has them | background removed |
 
