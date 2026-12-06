@@ -6460,6 +6460,18 @@
     },
     "\u00d7": {
       "Translated": null
+    },
+    "May Google Analytics count your visit too?": {
+      "Translated": "Darf Google Analytics deinen Besuch auch z\u00e4hlen?"
+    },
+    "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
+      "Translated": "Jeder Besuch wird ohne Cookies von GoatCounter gez\u00e4hlt: die Website, von der du kommst, und dein Land."
+    },
+    "It also counts the kind of page you open and each {name} game started and finished.": {
+      "Translated": "Gez\u00e4hlt werden auch die Art der Seite, die du \u00f6ffnest, und jede begonnene und beendete {name}-Partie."
+    },
+    "Every game is counted without cookies at its start and its end, with the puzzle's number alone.": {
+      "Translated": null
     }
   },
   "parameters": {

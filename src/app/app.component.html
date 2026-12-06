@@ -55,6 +55,9 @@
     <br><br>
     This is not an official Stonemaier Games app and has no official connection to Wingspan
     <br><br>
+    @if (counted(); as line) {
+      <span class="counted">{{ line }}</span><br>
+    }
     <button type="button" class="cookie-settings" (click)="openConsent()">{{ t('Cookie settings') }}</button>
   </div>
 </div>
