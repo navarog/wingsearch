@@ -64,6 +64,9 @@ describe('RulingFinderComponent', () => {
 
     expect(words(el.querySelector('.finder-intro'))).toContain('looks through the 468 rulings')
     expect(words(el.querySelector('.finder-intro'))).toContain('does not write an answer of its own')
+    // What it shows is the site's summary of each ruling, and the page says so before the first result.
+    expect(words(el.querySelector('.finder-intro')))
+      .toContain('shows the closest ones, each in this site\'s summary, with its cards and its source')
     expect(el.querySelectorAll('.examples button').length).toBe(3)
     expect(words(status(el))).toBe('')
     expect(el.querySelector('.finder-results')).toBeNull()
@@ -127,8 +130,9 @@ describe('RulingFinderComponent', () => {
     expect(source.querySelector('mat-icon').getAttribute('svgIcon')).toBe('externalLink')
   })
 
-  // Nothing is generated, summarised or reworded: what is on the page is the ruling's own markup,
-  // put through the same pipe the card dialogs put it through.
+  // The page generates, summarises and rewords nothing: what is on it is the ruling's stored markup,
+  // put through the same pipe the card dialogs put it through. (The stored text is itself the
+  // site's summary of an answer, which the note beside each ruling says.)
   it('shows every ruling exactly as it is stored', () => {
     const shown = document.createElement('div')
     Fixture.answered.slice(0, 25).forEach(item => {
