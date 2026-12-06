@@ -734,6 +734,7 @@ masks:
 | Andean Condor (604) | the cut took the pale ruff and the pale wing feathers for paper, drawing and all, and left scan paper between the legs: the bird's own mask stands, so those parts show as the scan has them, and the rock fades where the plate's bottom line cut it | background removed, edges softened |
 | Asian Koel (359) | a frame was drawn round the picture: the scan is cut from a box just inside it, and the branch and leaves fade where they ran into it | frame removed, edges softened |
 | Black Woodpecker (33) | the cut looked for a page inside the scan and ended on the tip of the bill: it is cut again from the whole scan, in which the bill is whole, and the trunk fades where the scan ends at the right and at the bottom | recut, edges softened |
+| Black-Tailed Godwit (40) | the plate's sheet ends at the right and cut the grass, the nest with its eggs and the ground in one straight line: that stretch fades, and the bird, which is whole, is as it was | edges softened |
 | Coal Tit (76) | the scan is a crop of a larger plate, and its lower edge ran through the top of a second bird, through the ground and through a cone: it is cut again from a box that ends just above that bird, and the ground and the cones fade at the bottom and at the right, where the scan ends | recut, edges softened |
 
 Three plates were looked at with them and are good as they are: the Alpine Swift (498), the
