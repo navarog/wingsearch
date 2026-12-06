@@ -52,6 +52,15 @@ and the rulings view (~91% statement coverage of the store).
 `src/app/store/app.effects.spec.ts` constructs `AppEffects` for real against `HttpTestingController`;
 it exists because the one effect is a class field initialized from a constructor parameter property,
 which a compiler-flag default silently broke during the Angular 22 upgrade (see below).
+`src/app/translate.pipe.spec.ts` holds the pipe that says a text in the visitor's language (see "Internationalization"):
+that the rows of a language file are read once,
+however many pipes there are and whether they were made before the file arrived or after it,
+and not again when something else in the store changes,
+that the table of a long language file is ready in well under a second,
+that a key the file writes with another kind of space is found by the text with a plain one,
+that a text without a translation comes back in English,
+also one that the language before had a translation for,
+and that what reads its words through a method is drawn again when the language file arrives after it is on screen.
 `src/app/store/fan-art.spec.ts`,
 `bird-card-detail.component.spec.ts` and `search.component.spec.ts` cover the Fan Art Pack filter and what a bird's page tells of the pack's card;
 the two component specs are the first to render or construct a component outside the store,
@@ -2107,6 +2116,20 @@ There is no compile-time locale build.
   which propagates it into every language's `Other` sheet (before that existed, ten of the eleven were nine rows behind the template and no translator had ever been shown them).
   (One existing key, `of cards`, contains a non-breaking space; the pipe normalizes NBSP and friends to plain spaces when it builds its lookup, so don't "fix" the spreadsheet.)
 
+  **Every pipe reads one table.**
+  A template makes a pipe for every `| translate` it holds, and a list makes one for every row.
+  Each pipe used to build a table of its own from the language file:
+  when it was made,
+  and again at every language file that arrived for as long as the page was open,
+  because a pipe stayed subscribed to the store after its template was gone.
+  And it built the table by copying it once for every row of the file.
+  The list of plate credits makes a pipe for each of its rows.
+  In German it took 3.3 to 4.3 s to appear where the English one took 0.1 s,
+  and the next change of language after it took as long again (six takes each at 1280×800 and at 390×844, on a busy machine, 6 Dec 2026).
+  `TranslatedWords` in `translate.pipe.ts` now holds the one table, in a signal: it is built once for a language file, in one pass over its rows, and every pipe reads it.
+  The German list then appears as fast as the English one.
+  It is provided in the root injector by its own decorator and reads the store there, so nothing in `app.module.ts` names it.
+
   **The pipe is pure.**
   `| translate` in a template runs once for a string and not again when the language file arrives or the language is changed.
   Text that can be on screen at such a moment has to read its words through a component method that calls `transform()`, which follows the pipe's signal.
@@ -3520,7 +3543,7 @@ The things worth knowing before touching it:
   The row of the two links is the one thing under the panel that is not in there:
   it follows the form,
   pulled up into the room only while the form's row of chips shows nothing (see "Reading a search as a sentence").
-- `TranslatePipe` keeps its lookup in a signal.
+- The lookup that `TranslatePipe` reads is kept in a signal.
   The banner is usually on screen before the language file arrives and calls `transform()` from a method, so a plain field left it in English.
 
 ### The count without cookies
