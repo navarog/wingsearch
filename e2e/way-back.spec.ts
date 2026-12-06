@@ -36,6 +36,9 @@ const sheet = (page: Page) => page.locator('.card-page .sheet')
 const close = (page: Page) => page.locator('mat-dialog-container').getByRole('button', { name: 'Close', exact: true })
 const address = (page: Page) => page.url().replace(/^.*\/wingsearch\//, '')
 const entries = (page: Page) => page.evaluate(() => history.length)
+/** Which entry of the tab's history the browser is on, by the browser's own account (the Navigation API). */
+const entryAt = (page: Page) =>
+  page.evaluate(() => (window as unknown as { navigation: { currentEntry: { index: number } } }).navigation.currentEntry.index)
 const pinned = (page: Page) => page.locator('html.cdk-global-scrollblock')
 const finder = (page: Page) => page.getByRole('dialog', { name: 'Rules questions' })
 const found = (page: Page) => finder(page).locator('.finder-results > .ruling')
@@ -264,12 +267,15 @@ test('a card opened over the puzzle is left for the puzzle as it was: its guesse
       await rowButton(page, bird).click()
       await shownOverPuzzle(page, bird)
       const open = await entries(page)
+      const at = await entryAt(page)
 
       await leave(page)
       await expect(overPuzzle(page), `the card after ${way}`).toHaveCount(0)
       expect(await puzzle(page), `the puzzle after ${way}`).toEqual(before)
       await expect(rowButton(page, bird), `the row's button after ${way}`).toBeFocused()
       await expect(pinned(page)).toHaveCount(0)
+      // The entry before the card's, which is the puzzle's, and nothing added.
+      expect(await entryAt(page), `the entry the browser is on after ${way}`).toBe(at - 1)
       expect(await entries(page), `entries of the history after ${way}`).toBe(open)
     }
 
@@ -296,11 +302,13 @@ test('the day\'s bird\'s card, opened from the solved puzzle, is left for the pu
       await card.click()
       await shownOverPuzzle(page, answer)
       const open = await entries(page)
+      const at = await entryAt(page)
 
       await leave(page)
       await expect(overPuzzle(page), `the card after ${way}`).toHaveCount(0)
       expect(await puzzle(page), `the puzzle after ${way}`).toEqual(before)
       await expect(card, `the reveal's card after ${way}`).toBeFocused()
+      expect(await entryAt(page), `the entry the browser is on after ${way}`).toBe(at - 1)
       expect(await entries(page), `entries of the history after ${way}`).toBe(open)
     }
   })
@@ -566,12 +574,14 @@ test('a card over the puzzle that is loaded again is still left for the puzzle a
     await rowButton(page, guesses[0]).click()
     await shownOverPuzzle(page, guesses[0])
     const open = await entries(page)
+    const at = await entryAt(page)
     await page.reload()
     await shownOverPuzzle(page, guesses[0])
 
     await leave(page)
     await expect(overPuzzle(page), `the card after ${way}`).toHaveCount(0)
     await expect(rows(page)).toHaveCount(2)
+    expect(await entryAt(page), `the entry the browser is on after ${way}`).toBe(at - 1)
     const after = await puzzle(page)
     expect({ ...after, place: before.place }, `the puzzle after ${way}`).toEqual(before)
     places.push(after.place)
