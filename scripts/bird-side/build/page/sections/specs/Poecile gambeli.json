@@ -1,0 +1,674 @@
+{
+ "bird": "Poecile gambeli",
+ "slug": "mountain-chickadee",
+ "name": "Mountain Chickadee",
+ "sources": {
+  "wikipedia": "Mountain_chickadee",
+  "wikidata": "Q973320"
+ },
+ "why": [
+  "The lead is the white eyebrow: Wikipedia’s article says it tells this chickadee from every other in North America, and the 1903 book describes the same stripe; the book’s picture shows it.",
+  "The article is short (45 sentences), so the page is smaller than most. Its figures are few and plain (length, wings, eggs, days); the one block of Wikipedia’s own words is the call and the song written out. The 1903 book gives a second set of measures, shown beside Wikipedia’s on one ruler."
+ ],
+ "hero": {
+  "figure": "coues-fig132",
+  "alt": "An old drawing of a small bird clinging to an upright twig, its body hanging below its feet. It has a dark cap with a white stripe over the eye, a pale cheek and a dark throat.",
+  "caption": {
+   "id": "cap1",
+   "quote": "cap132"
+  },
+  "credit": "From Coues, 1903, vol. 1, p. 271. Signed in the picture: Louis A. Fuertes."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white eyebrow",
+   "tiles": [
+    {
+     "line": {
+      "id": "big1",
+      "say": "A white line runs through the side of its black cap. By that line it can be told from the other chickadees of North America.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "big1b",
+      "say": "A 1903 book: a conspicuous white stripe over the eye, in the black cap, usually meeting the stripe of the other side across the forehead.",
+      "on": [
+       "stripe"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a small songbird of the tit family, and a bird of the mountains.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is a very active bird: it grasps small twigs and often hangs upside down.",
+      "on": [
+       "wp:Behavior/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "13–15",
+        "unit": "cm",
+        "as": "13–15 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread, a typical adult",
+       "stat": {
+        "id": "span",
+        "fig": "19",
+        "unit": "cm",
+        "as": "19 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its length in a 1903 book",
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        },
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread"
+       },
+       {
+        "label": "Its wings, spread, in a 1903 book",
+        "stat": {
+         "id": "span-book",
+         "number": "ext"
+        },
+        "other": true
+       }
+      ],
+      "note": "Two sources side by side: Wikipedia’s article and a 1903 book."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female alike have a black cap, a black stripe behind the eye and white eyebrows.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The back and flanks are grey and the underparts a paler grey; the bill is short and black, and there is a black bib.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in mountain country, at many heights and in many kinds of ecosystem.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "A 1903 book: chiefly in alpine regions.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Birds in towns seem to get used to new things quickly, which may let the species nest well among people.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s4",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s4",
+        "from": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "A scarab beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In summer and the breeding season it eats mainly insects; it takes seeds all year, of conifers and of other plants.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It clings to tree trunks and to the underside of branches, searching the bark for food, and hammers seeds open with its beak.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It eats many kinds of insects: the article names beetles, caterpillars, pupae and insect eggs, and counts spiders with them.",
+      "on": [
+       "wp:Diet/p1/s3",
+       "wp:Diet/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "Only 30 per cent of its food is plants; the rest is insects. Eating so many, it helps to keep insect numbers in check.",
+      "on": [
+       "wp:Diet/p1/s6",
+       "wp:Diet/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, on average",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–9",
+        "unit": "eggs",
+        "as": "5 to 9 eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "14",
+        "unit": "days",
+        "as": "14 days",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the young stay in the nest",
+       "stat": {
+        "id": "nestdays",
+        "fig": "21",
+        "unit": "days",
+        "as": "21 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It builds its nest in a cavity. Nests are commonly found in wood; but it cannot dig into wood that has not gone soft, so it also uses holes that formed by themselves or that another species made.",
+      "on": [
+       "wp:Nesting/p1/s1",
+       "wp:Nesting/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The nest is on average between 13 and 27 centimetres deep, and may be used for several years.",
+      "on": [
+       "wp:Nesting/p1/s6",
+       "wp:Nesting/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white with speckles the colour of terracotta; now and then one has no such colour at all.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A pair raises one or two broods a year. The female sits on the eggs, and both parents feed the young in the nest.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Voice and ways",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalization/p1/s1",
+      "from": "chick-adee-dee-dee",
+      "to": "fee-bee-fee-bee"
+     },
+     "lead_in": "Its call and its song, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It goes about in small groups or in pairs; once breeding is over it may join feeding flocks of several species.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Young birds often leave the groups of adults to feed in summer, and come back to flock with the older birds in winter.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When a female picks a mate, the more dominant male tends to win: a big male that calls loudly tends to be chosen over smaller, quieter ones.",
+      "on": [
+       "wp:Vocalization/p1/s4",
+       "wp:Vocalization/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It hides food for later (food-caching), and some evidence points to a sense of place for where the food is hidden.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "wp:Behavior/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Recent studies indicate that black-capped chickadees get the upper hand over it where the two flock together.",
+      "on": [
+       "wp:Behavior/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range",
+       "from": "U. S., from Eastern foot-hills of the Rocky Mts. to the Pacific",
+       "to": "U. S., from Eastern foot-hills of the Rocky Mts. to the Pacific"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range",
+       "from": "British Columbia to Lower California",
+       "to": "British Columbia to Lower California"
+      },
+      "why": "the two ends of its range from north to south (“… to …”): limits, which say how far it goes, not that it lives all through those lands"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range",
+       "from": "chiefly in alpine regions",
+       "to": "chiefly in alpine regions"
+      },
+      "why": "a kind of country, not a land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The United States are filled whole, without Alaska and Hawaii. The book means only the part from the eastern foot-hills of the Rocky Mountains to the Pacific.",
+    "on": [
+     "range"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "lives",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Canada"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States are filled from a 1903 book, Canada for a word of Wikipedia’s. Both are filled whole, though the first line below places the bird in the mountain country of their west.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is common in mountain country in the west of Canada and the United States. Its range reaches from California and the Rocky Mountain States of the United States north to the southern Yukon.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book: from the eastern foot-hills of the Rocky Mountains to the Pacific, and from British Columbia to Lower California.",
+      "on": [
+       "range"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Whether it migrates is not well recorded: a few birds may go downhill to the foothills for the winter and uphill again for the summer.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book says of its whole family that most are hardy birds that bear the hard winter without trouble, and so none truly migrates.",
+      "on": [
+       "hardy",
+       "H:fam"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Wikipedia’s article calls it common in the mountains where it lives.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Where it can live is often set by nesting places: its populations keep to spots with good sites and plenty of cavities.",
+      "on": [
+       "wp:Nesting/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Listen to its song and you may hear the word “Cheeseburger”, whistled.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Inside the nest the female builds a seal for the entrance, out of fur and other things she collects.",
+      "on": [
+       "wp:Nesting/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "When she is away from the nest, the seal protects her newly laid eggs. If the hole is large she may also use such things to insulate the nest.",
+      "on": [
+       "wp:Nesting/p1/s4",
+       "wp:Nesting/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book says of the whole family of titmice and chickadees that they take very little notice of people, and eat everything.",
+      "on": [
+       "ditty",
+       "H:fam"
+      ]
+     },
+     "more": {
+      "id": "ff3q",
+      "quote": "ditty",
+      "from": "They are musical",
+      "to": "quaint ditty"
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its second scientific name, gambeli, honours the naturalist William Gambel.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A 1903 book: named for Wm. Gambel, who first described it, as P. montanus. The book also calls the bird Gambel’s Chickadee.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "With most other tits it once stood in the genus Parus; DNA data and its build suggest that a genus apart, Poecile, shows these birds’ kinship better.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Its sister species is the black-capped chickadee; that is what studies of the birds’ molecules have shown.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A 1903 book: the sides of its head and neck are white; the top of its head and its throat are black.",
+   "on": [
+    "look"
+   ],
+   "why": "Wikipedia’s lines on the look stand; the book’s are on the first layout’s page"
+  },
+  {
+   "say": "Some of the family live in knot-holes, and in snug places like them that they usually dig out for themselves.",
+   "on": [
+    "holes"
+   ],
+   "why": "said of the family; Wikipedia says of this bird that it cannot dig into wood that […]"
+  },
+  {
+   "say": "Birds of the family lay many eggs and raise more than one brood in a season.",
+   "on": [
+    "prolific"
+   ],
+   "why": "said of the family; Wikipedia’s figures for this bird stand"
+  },
+  {
+   "say": "A 1903 book has its eggs “spotted as usual in this genus, or not”.",
+   "on": [
+    "eggs"
+   ],
+   "why": "the same as Wikipedia’s line on the speckles; left out for length"
+  },
+  {
+   "say": "It is one of […].",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the article says “one of 55” in one sentence and “the 55 […]” in the next; not shown"
+  },
+  {
+   "say": "It spends most of the daylight hours looking for food and feeding.",
+   "on": [
+    "wp:Diet/p1/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Its calls and songs matter much for its breeding.",
+   "on": [
+    "wp:Vocalization/p1/s6"
+   ],
+   "why": "a conclusion of the article’s; the line on the choice of mates carries the fact"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “Mountain chickadee”, the revision of 18 May 2026: no sentence gives a weight. Wikidata, item Q973320, as it stood on 15 November 2026: no mass. Coues, 1903, vol. 1, pp. 271–272 (this bird) and p. 267 (the family): none."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Mountain chickadee”, the revision of 18 May 2026: no sentence speaks of either. Wikidata, item Q973320, as it stood on 15 November 2026: the status alone. Coues, 1903, vol. 1, pp. 271–272: nothing on either."
+  }
+ ],
+ "doubts": [
+  "The measures differ: Wikipedia gives a length of 13–15 cm and a typical wingspan of 19 cm; the 1903 book “about 5.00” inches (12.7 cm) and an extent of 8.30 inches (21.1 cm); the game card prints 23 cm (not shown). The ruler shows Wikipedia’s and the book’s side by side.",
+  "The clutch: “the average clutch […]”. A second reader doubted the bare “Eggs in a clutch: 5–9 eggs” (the word “average” was lost; it is no hedge the generator knows), so the name over the figure reads “Eggs in a clutch, on average”, which the checker’s nesting test does not yet allow (a request is written).",
+  "The article counts spiders among the insects (“These insects include … spiders”); the line says that the article counts them so.",
+  "S1: the book’s map colours the United States alone (whole; its “British Columbia to Lower California” are limits and not drawn). Wikipedia: “the mountainous regions […]”. map_wikipedia proposes Canada (“lives”), filled whole for a bird of its western mountains, as the book’s fill colours the whole United States; the other way would be the Yukon alone (named as the range’s northern end), which would leave British Columbia blank between two fills. map_note is true of the book’s map; map_note_s1 is the line for the map with Canada.",
+  "S3: no sentence of the article names a Red List status, the IUCN, “threatened”, “endangered” or a year; nothing to add to Wikidata’s status.",
+  "Conservation has the status and two lines that are not about threats (common; kept to places with nesting cavities): the article has no part on conservation, and the sources’ list says once that no threat was found.",
+  "The block of Wikipedia’s own words (the call and the song written out) takes 23 of the 41 words this thin article allows; so the broods, the depth of the nest and the share of plants in its food are said in lines and not shown as figures.",
+  "The third fun fact and the line on migration under Range are what the 1903 book says of the whole family (p. 267); each line says so.",
+  "The two food pictures (a caterpillar under “caterpillars”, a beetle under “beetles”, both words of Wikipedia’s) have not been read against their words yet."
+ ]
+}

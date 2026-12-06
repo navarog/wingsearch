@@ -1,0 +1,389 @@
+{
+ "bird": "Anthus spragueii",
+ "slug": "spragues-pipit",
+ "name": "Sprague's Pipit",
+ "works": [
+  "coues1903"
+ ],
+ "intro": {
+  "id": "form",
+  "say": "The book calls it the Sky Pipit, Sprague’s Pipit, or the Missouri Titlark. Some facts below it tells of all the pipits together; the small “i” beside each fact says which.",
+  "on": [
+   "H:s",
+   "H:g"
+  ]
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "It soars as it sings. Its flight and its song, the book says, have all that made the Skylark of Europe famous.",
+    "on": [
+     "song"
+    ]
+   },
+   "more": {
+    "id": "ff1q",
+    "quote": "song",
+    "from": "no less worthy",
+    "to": "in poetry"
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "Its nest is on the ground, made of fine dried grasses, and sometimes arched over.",
+    "on": [
+     "nest"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "In every pipit the hind claw is lengthened and straightened.",
+    "on": [
+     "g_claw"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "The colours of the pipits are “niggled”, the book says: broken up in streaks and spots.",
+    "on": [
+     "g_niggled"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "In summer the grey edgings of the feathers of its upper parts are made smaller by wearing away, and the bird becomes darker above.",
+    "on": [
+     "wear"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The sexes cannot be told apart; the female is rather smaller than the male.",
+   "on": [
+    "sexes"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "In the grown bird the two outer pairs of tail feathers are all or mostly pure white.",
+   "on": [
+    "tail"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "It lays 4–5 eggs.",
+   "on": [
+    "eggs"
+   ],
+   "why": "kept in reserve"
+  },
+  {
+   "say": "It is named after Isaac Sprague.",
+   "on": [
+    "H:s"
+   ],
+   "why": "on the page under “The name”"
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "delapouite/flying-beetle",
+    "word": {
+     "id": "eat1",
+     "word": "g_food",
+     "from": "insectivorous",
+     "to": "insectivorous"
+    },
+    "whose": true
+   }
+  ],
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "The book says of all the pipits that they are insect-eaters.",
+     "on": [
+      "g_food",
+      "H:g"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "eatb2",
+     "none": "The book does not say what this one bird eats.",
+     "looked": "Coues, 1903, vol. 1, pp. 303–304, the bird’s own account: no food named."
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "len"
+  },
+  "bars": [
+   {
+    "label": "Its hind claw",
+    "num": {
+     "id": "claw",
+     "number": "claw"
+    }
+   }
+  ],
+  "wingspan": {
+   "id": "span",
+   "number": "ext"
+  },
+  "weight": {
+   "id": "weight",
+   "none": "The book we read for this bird gives no weight in its account of it.",
+   "looked": "Coues, 1903, vol. 1, pp. 303–304: none. Wikidata, item Q1588724, the copy fetched on 4 December 2026 at 21:05 UTC: one mass, 2.47 gram, marked “birth weight”; none of a grown bird."
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "The grown bird is streaked above with dark brown and grey. The grey is the edging of the feathers.",
+     "on": [
+      "look"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "Below, the grown bird is dull whitish, with sharp dusky streaks on the breast.",
+     "on": [
+      "below"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "In the grown bird the two outer pairs of tail feathers are all or mostly pure white.",
+     "on": [
+      "tail"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look4",
+     "say": "The sexes cannot be told apart; the female is rather smaller than the male.",
+     "on": [
+      "sexes"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": "su-USB",
+     "kind": "lives",
+     "word": {
+      "id": "map1",
+      "word": "range",
+      "from": "Central portions of the U. S.",
+      "to": "Central portions of the U. S."
+     }
+    },
+    {
+     "area": [
+      "US-ND",
+      "US-SD"
+     ],
+     "kind": "breeds",
+     "word": {
+      "id": "map2",
+      "word": "range",
+      "from": "breeding in profusion in Dakota",
+      "to": "breeding in profusion in Dakota"
+     }
+    },
+    {
+     "area": "US-MT",
+     "kind": "breeds",
+     "word": {
+      "id": "map3",
+      "word": "range",
+      "from": "Montana",
+      "to": "Montana"
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "range",
+      "from": "adjoining British Provinces",
+      "to": "adjoining British Provinces"
+     },
+     "why": "no area of the map’s set has that name, and the book does not say here which provinces it means"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "range",
+      "from": "from E. edge of the high Central Plains to the Rocky Mts.",
+      "to": "from E. edge of the high Central Plains to the Rocky Mts."
+     },
+     "why": "limits told by plains and a mountain range, not areas of the map’s set"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "range",
+      "from": "from the valleys of the Red River of the North and of the Saskatchewan",
+      "to": "from the valleys of the Red River of the North and of the Saskatchewan"
+     },
+     "why": "a limit told by the valleys of two rivers; a river’s valley is no area of the map’s set (the set’s Saskatchewan is a province)"
+    },
+    {
+     "word": {
+      "id": "nd4",
+      "word": "range",
+      "from": "to Texas and the table lands of Mexico",
+      "to": "to Texas and the table lands of Mexico"
+     },
+     "why": "a limit (“to”): the book says how far the range reaches, not that the bird lives all through Mexico; Texas lies inside the land already filled"
+    },
+    {
+     "word": {
+      "id": "nd5",
+      "word": "range",
+      "from": "accidental in South Carolina",
+      "to": "accidental in South Carolina"
+     },
+     "why": "the book says it came there by accident, not that it lives there"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "“Dakota” is drawn as North Dakota and South Dakota: the site’s own match of an old name. The United States is filled whole, without Alaska and Hawaii, though the book says “central portions”.",
+   "on": [
+    "range"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It lives in the central parts of the United States, and in the British Provinces next to them.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "Its range runs from the east edge of the high Central Plains to the Rocky Mountains.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "It breeds in great numbers in Dakota and Montana.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv4",
+     "say": "The pipits, the book says, are birds of the ground that go more or less in flocks, and they migrate.",
+     "on": [
+      "g_food",
+      "H:g"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "It is named after Isaac Sprague.",
+     "on": [
+      "H:s"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "nam2",
+     "say": "The name of its genus is the Latin anthus, “a kind of bird”, the book says.",
+     "on": [
+      "H:g"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its English names in the book",
+  "list": [
+   {
+    "year_of": "coues1903",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "Sky Pipit.",
+      "to": "Sky Pipit."
+     },
+     {
+      "id": "name2",
+      "word": "H:s",
+      "from": "Sprague’s Pipit.",
+      "to": "Sprague’s Pipit."
+     },
+     {
+      "id": "name3",
+      "word": "H:s",
+      "from": "Missouri Titlark.",
+      "to": "Missouri Titlark."
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "What it eats is from the book’s account of the genus (“migratory and insectivorous”); the bird’s own account names no food. The tile shows the genus’s word, the line under it says whose it is, and a note says that the book is silent on this one bird.",
+  "The hind claw “lengthened and straightened” and the “niggled” colouring are from the account of the genus; each ⓘ says so.",
+  "The map fills the United States whole (without Alaska and Hawaii) for “Central portions of the U. S.”, and North Dakota and South Dakota for “Dakota”: the site’s own match of an old name, from general knowledge, not from a source.",
+  "“U. S.” is drawn as the map set’s “United States (main part)”: the site’s own match.",
+  "“Adjoining British Provinces” is not drawn: the book does not say which. The bird’s range in Canada is therefore not on the map. Listed for the later work that reads a second book.",
+  "“Breeds” for Dakota and Montana rests on “breeding in profusion in Dakota and Montana”; “in profusion” is given as “in great numbers”.",
+  "The length and the wingspan are the book’s usual ranges (“Length 6.25–6.75, rarely 7.00; extent 10.00–11.00, generally about 10.50, rarely 11.50”); the “rarely” figures are not drawn. Each range is drawn as two bars from the same start: a faint one to the greater figure and a full one to the lesser.",
+  "Wikidata’s one mass for this bird (2.47 gram) is marked “birth weight”; it is not shown.",
+  "“Sexes indistinguishable” is given as “cannot be told apart”, “wholly” as “all”: the site’s own plain words.",
+  "The streaks above, the whitish below and the white of the tail are from the description the book heads “Adult ♂ ♀:”; the sentences say “the grown bird”, and the two passages that begin after that mark were cut anew from the beginning of that description.",
+  "The name at the top is the card’s, written as the site’s data writes it (“Sprague's Pipit”, with a typewriter’s apostrophe); the page’s own sentences use the curved one. Which of the two the page’s heading should carry is for the site to settle for every card name with an apostrophe.",
+  "Words the second readers marked as ones a child of ten may not know, kept because they are the book’s own words or the name of a thing: Titlark, soars, arched, hind, niggled, sexes, portions, Provinces, range, Plains, breeds, migrate, genus, Latin, edgings, upper parts, edging, dusky.",
+  "The length, the wingspan and the hind claw stand in the book after the passage on the young, with no new head, straight after the words that the sexes cannot be told apart and that the female is rather smaller. The page gives them as the bird’s, with no sex and no age named. A second reader, given the figures and the print of the whole description but not the page’s labels, read them so too (“both sexes, or no sex named”) and noted that the print does not say the age in so many words."
+ ]
+}

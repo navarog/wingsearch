@@ -105,10 +105,11 @@
       <app-page-plate class="hero" [plate]="plate" [name]="data.card['Common name']" [beakNote]="!hummingbird"></app-page-plate>
     }
 
-    <!-- The bird side: what old books say about the bird itself, after everything the card says. Only
-         the few birds the site has it for have this part; for every other the page ends above. -->
+    <!-- The bird side: the bird itself, in sections, after everything the card says: what Wikipedia,
+         Wikidata and old books say of it, each statement with its source. Only the birds the site has
+         it for have this part; for every other the page ends above. -->
     @if (side$ | async; as side) {
-      <app-bird-side class="bird-side" [side]="side" [name]="data.card['Common name']"></app-bird-side>
+      <app-bird-side class="bird-side" [side]="side" [card]="data.card.id"></app-bird-side>
     }
   </article>
 </div>

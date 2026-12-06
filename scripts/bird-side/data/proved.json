@@ -1,9 +1,0 @@
-{
- "about": "The data files as proof/proof.py proved them against the scans: the sha256 of each. Written by `proof.py --record`, never by hand. test/bird-side.test.mjs fails when a data file is not the file that was proved.",
- "files": {
-  "_compare.json": "6168603ca29e7522d7da3d323ba856371c039a831763d54ecb8b3780bb494e23",
-  "anarhynchus-frontalis.json": "ad089c4056060a9dad3c6f1d71351db3d496c2a6c4708d2dfed1ea5e0f24c65c",
-  "falco-peregrinus.json": "735bb73d2fff93e79050dd9fd2cd2e869e180b1c3ba668af7f62e3833ad1db94",
-  "melanerpes-formicivorus.json": "84cf0cf80bce314ee499a20eb3f25644d749b3918df97786488101cd38fe9fd7"
- }
-}

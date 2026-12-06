@@ -1,0 +1,1563 @@
+{
+ "what": "Every place where a state disputes how Natural Earth shares out the land, and the area with which the base of the bird maps fills it. The maps draw no line between two areas, so a choice shows only where a fill ends (\"shows\"). map_build.py rebuilds the base from this file; to change a choice, change the line \"choice\" of its case to another of its \"ways\" and build again.",
+ "rule": [
+  "A bird map shows where a bird lives. It fills land with a colour. It says nothing about who owns the land.",
+  "No line is drawn between two areas. The land has one colour, and the coast is the only line of the map.",
+  "The shapes are Natural Earth's (1:50m). Natural Earth ends an area where one state's administration ends.",
+  "Where a state disputes that, the base follows the United Nations' own map of the world (No. 4651, October 2022).",
+  "Land that the UN sheet draws inside a state: filled with that state.",
+  "Land that the UN sheet draws as a place of its own (named, or a cell with a line on every side): an area of its own. It is filled when a bird's list names it, the world, its continent or the sub-region this file states for it; never with a neighbour.",
+  "So a choice of this file shows on a map only where a fill ends: one of two areas is filled and the other is not, or the two are filled as different kinds.",
+  "An area carries the name the UN sheet prints for it; where the sheet prints none, Natural Earth's.",
+  "Where the UN sheet does not show a place, or the place is too small for the 1:50m shapes, the base keeps Natural Earth's areas and the case stays open.",
+  "Every such choice is one entry of this file. The base is rebuilt from it, and a test holds each entry."
+ ],
+ "the_ways": {
+  "as Natural Earth": "nothing is changed",
+  "with <code>": "the pieces are land of that country: filled with it; a piece that was an area keeps its id as a part of that country",
+  "own area": "the pieces are one area of their own: filled when a list names it, the world, its continent or the sub-region that the way states (\"subregion\"; null for none); never with a neighbour"
+ },
+ "un_sheet": {
+  "title": "Map of the World",
+  "number": "Map No. 4651",
+  "date": "Oct 2022",
+  "by": "United Nations Geospatial",
+  "page": "https://www.un.org/geospatial/content/map-world",
+  "address": "https://www.un.org/geospatial/sites/default/files/files/documents/2022/Oct/world_map_4651_oct22_115.pdf",
+  "read": "2026-12-05",
+  "sha256": "c549e144a4e558b55c8e82d32d08d7e9f2d512bad089518d42715b2fa933d94a",
+  "legend": [
+   "The boundaries and names shown and the designations used on this map do not imply official endorsement or acceptance by the United Nations.",
+   "Final boundary between the Republic of Sudan and the Republic of South Sudan has not yet been determined.",
+   "Dotted line represents approximately the Line of Control in Jammu and Kashmir agreed upon by India and Pakistan. The final status of Jammu and Kashmir has not yet been agreed upon by the parties.",
+   "A dispute exists between the Governments of Argentina and the United Kingdom of Great Britain and Northern Ireland concerning sovereignty over the Falkland Islands (Malvinas).",
+   "*Non-Self-Governing Territory"
+  ],
+  "how_it_was_read": "The words from the text of the file; what is drawn from the file enlarged 10 to 90 times, region by region, and from the strokes of the file. The sheet draws a dashed line as a row of separate short strokes; every such row was listed, and they lie at seven places: the line between Sudan and South Sudan, Jammu and Kashmir, the line between Ethiopia and Somalia, the two places marked \"#\", the line between Egypt and Sudan, the Ilemi Triangle and the line between the two Koreas. The sheet is a drawing at about 1 to 100 million: it shows that a line is there or not, never where exactly it runs. No shape was taken from it."
+ },
+ "not_read": "Not read on 5 December 2026: any resolution of the General Assembly or of the Security Council.",
+ "the_list": "The cases name, under \"pieces\", every piece of Natural Earth's two layers of disputed areas (1:50m: 28 pieces; 1:10m: 99 pieces) that touches the land of a 1:50m country: every corner point of the piece, and a grid of points inside it, was tried against each country. Of the 99 pieces at 1:10m, 70 touch such land. Of the other 29, 28 stand under \"not_on_the_base\"; one, B69, is Natural Earth's piece for the Chagos Archipelago itself, which at 1:10m touches no 1:50m land, and the case \"chagos\" names it. A test holds all of this. Three cases name no piece: two places where the UN sheet draws the line between two states dashed, and Antarctica.",
+ "not_on_the_base": {
+  "what": "Pieces of Natural Earth's 1:10m layer of disputed areas that touch no land of the 1:50m countries (no corner point and no point of a grid inside them lies on it), so nothing can be filled there and nothing is decided. The codes and names are Natural Earth's.",
+  "un": "The sheet prints \"Gibraltar *\" (\"*Non-Self-Governing Territory\"). The other places were not looked for on it.",
+  "pieces": {
+   "B18": "Pinnacle Is.",
+   "B21": "Hans Island",
+   "B23": "Juan De Nova I.",
+   "B24": "Glorioso Is.",
+   "B25": "Tromelin I.",
+   "B26": "Europa Island",
+   "B27": "Bassas da India",
+   "B31": "Rockall I.",
+   "B34": "Navassa I.",
+   "B39": "Dokdo",
+   "B41": "Bajo Nuevo Bank (Petrel Is.)",
+   "B42": "Serranilla Bank",
+   "B46": "Spratly Is.",
+   "B47": "Paracel Is.",
+   "B48": "Bird Island",
+   "B52": "Mbane Island",
+   "B55": "Gibraltar",
+   "B59": "Wake Atoll",
+   "B63": "Peñón de Vélez de la Gomera",
+   "B65": "Islas Chafarinas",
+   "B66": "Matthew and Hunter Is.",
+   "B68": "Tiran and Sanafir Is.",
+   "B70": "Scarborough Reef",
+   "B71": "Swains Island",
+   "B73": "Abu Musa I.",
+   "B80": "Sapodilla Cayes",
+   "B84": "Korean islands under UN jurisdiction",
+   "B87": "Doumera Island"
+  }
+ },
+ "cases": [
+  {
+   "case": "crimea",
+   "title": "Crimea",
+   "kind": "the UN sheet draws it inside a state",
+   "areas": [
+    "su-RUC",
+    "UA-43",
+    "UA-40",
+    "UKR",
+    "RUS",
+    "su-UKR"
+   ],
+   "pieces": [
+    "B89"
+   ],
+   "natural_earth": "With Russia: a part of Russia (map subunit RUC, \"Admin. by Russia; Claimed by Ukraine\"), with two units under Ukrainian codes. Its edge between Ukraine and Russia runs across the isthmus.",
+   "un": "The sheet draws no line between UKRAINE and the peninsula, and the peninsula carries no name of its own.",
+   "choice": "with UKR",
+   "filled_with": "Ukraine (UKR); the peninsula is its part su-RUC.",
+   "shows": "When Ukraine and Russia in Europe are filled differently (one is filled and the other is not, or the two as different kinds): the peninsula has what Ukraine has.",
+   "status": "decided",
+   "why": "The UN sheet draws the peninsula as land of Ukraine. This one was decided before the others: the base follows the United Nations' view.",
+   "other_ways": {
+    "as Natural Earth": "Crimea is filled with Russia: a fill of Ukraine ends at the isthmus."
+   },
+   "ways": {
+    "with UKR": {
+     "pieces": [
+      {
+       "subunit": "RUC",
+       "of": "RUS",
+       "states": [
+        "UA-43",
+        "UA-40"
+       ]
+      }
+     ]
+    },
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "northern-cyprus",
+   "title": "Northern Cyprus",
+   "kind": "the UN sheet draws it inside a state",
+   "areas": [
+    "CYN",
+    "CYP",
+    "su-CYP"
+   ],
+   "pieces": [
+    "B20",
+    "B43"
+   ],
+   "natural_earth": "A country of its own (CYN, \"Self admin.; Claimed by Cyprus\"): the island is two areas. Natural Earth's 1:10m layer also lists the \"Cyprus U.N. Buffer Zone\" between the two (341 square kilometres, no note); at 1:50m half of it lies in the shape of Cyprus and half in the shape of Northern Cyprus.",
+   "un": "The sheet draws CYPRUS as one island with no line across it.",
+   "choice": "with CYP",
+   "filled_with": "Cyprus (CYP); the north is its part CYN.",
+   "shows": "When Cyprus is filled: this land is filled with it. Between the two, a fill ends only when a list names one of them alone.",
+   "status": "open",
+   "why": "The UN sheet draws one Cyprus. The north stays an area that a list can name, as a part of Cyprus.",
+   "other_ways": {
+    "as Natural Earth": "Northern Cyprus is an area of its own: a list that names Cyprus fills the south of the island only."
+   },
+   "ways": {
+    "with CYP": {
+     "pieces": [
+      {
+       "country": "CYN"
+      }
+     ]
+    },
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "somaliland",
+   "title": "Somaliland",
+   "kind": "the UN sheet draws it inside a state",
+   "areas": [
+    "SOL",
+    "SOM",
+    "su-SOM"
+   ],
+   "pieces": [
+    "B30"
+   ],
+   "natural_earth": "A country of its own (SOL, \"Self admin.; Claimed by Somalia\").",
+   "un": "The sheet draws SOMALIA as one area from Djibouti to Kenya, with no line across it.",
+   "choice": "with SOM",
+   "filled_with": "Somalia (SOM); the north-west is its part SOL.",
+   "shows": "When Somalia is filled: this land is filled with it. Between the two, a fill ends only when a list names one of them alone.",
+   "status": "open",
+   "why": "The UN sheet draws one Somalia. The north-west stays an area that a list can name, as a part of Somalia.",
+   "other_ways": {
+    "as Natural Earth": "Somaliland is an area of its own: a list that names Somalia does not fill it."
+   },
+   "ways": {
+    "with SOM": {
+     "pieces": [
+      {
+       "country": "SOL"
+      }
+     ]
+    },
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "kosovo",
+   "title": "Kosovo",
+   "kind": "the UN sheet draws it inside a state",
+   "areas": [
+    "KOS",
+    "SRB",
+    "su-SRS",
+    "su-SRV"
+   ],
+   "pieces": [
+    "B57"
+   ],
+   "natural_earth": "A country of its own (KOS, type \"Disputed\").",
+   "un": "The sheet draws no line between SERBIA and the land that Natural Earth draws as Kosovo, and prints no name there.",
+   "choice": "with SRB",
+   "filled_with": "Serbia (SRB); it is its part KOS.",
+   "shows": "When Serbia is filled: this land is filled with it. Between the two, a fill ends only when a list names one of them alone.",
+   "status": "open",
+   "why": "The UN sheet draws it inside Serbia. It stays an area that a list can name, as a part of Serbia.",
+   "other_ways": {
+    "as Natural Earth": "Kosovo is an area of its own: a list that names Serbia does not fill it."
+   },
+   "ways": {
+    "with SRB": {
+     "pieces": [
+      {
+       "country": "KOS"
+      }
+     ]
+    },
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "chagos",
+   "title": "Chagos Archipelago",
+   "kind": "the UN sheet draws it inside a state",
+   "areas": [
+    "IOT",
+    "MUS",
+    "su-MUS"
+   ],
+   "pieces": [
+    "B44",
+    "B69"
+   ],
+   "natural_earth": "A country of its own, \"British Indian Ocean Territory\" (IOT, \"Admin. by U.K.; Claimed by Mauritius and Seychelles\"). At 1:50m it is one island. Natural Earth's 1:10m layer also lists, on that island, the \"Diego Garcia NSF\" (\"Leased to U.S.A by U.K.; Claimed by Mauritius and Seychelles\").",
+   "un": "The sheet prints \"Chagos Archipelago (Mauritius)\".",
+   "choice": "with MUS",
+   "filled_with": "Mauritius (MUS); the island is its part IOT.",
+   "shows": "When Mauritius is filled: the island is filled with it. An island: no fill ends on land there.",
+   "status": "open",
+   "why": "The UN sheet names it with Mauritius. What changes is the name, and that a list that names Mauritius (or the sub-region Mauritius is filed under) fills it. Mauritius stays filed where it was.",
+   "other_ways": {
+    "as Natural Earth": "The island is an area of its own under the name \"British Indian Ocean Territory\"."
+   },
+   "ways": {
+    "with MUS": {
+     "pieces": [
+      {
+       "country": "IOT",
+       "name": "Chagos Archipelago"
+      }
+     ]
+    },
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "jammu-and-kashmir",
+   "title": "Jammu and Kashmir",
+   "kind": "the UN sheet draws it as a place of its own",
+   "areas": [
+    "KAS",
+    "IN-JK",
+    "IN-LA",
+    "IND",
+    "PAK",
+    "su-INX",
+    "IN-region-north"
+   ],
+   "pieces": [
+    "B05",
+    "B08",
+    "B09",
+    "B45"
+   ],
+   "natural_earth": "In three parts, each with the state that administers it: one with India (the units IN-JK and IN-LA), one with Pakistan, and the Siachen Glacier as an area of its own (KAS). The edge between the first two runs along the Line of Control.",
+   "un": "The sheet prints \"Jammu and Kashmir\" over one area, with dashed lines against India and Pakistan and a dotted line inside it. Its legend: \"Dotted line represents approximately the Line of Control in Jammu and Kashmir agreed upon by India and Pakistan. The final status of Jammu and Kashmir has not yet been agreed upon by the parties.\"",
+   "choice": "own area",
+   "filled_with": "An area of its own (KAS), filed under Southern Asia.",
+   "shows": "When India or Pakistan is filled and Jammu and Kashmir is not, or as another kind: the fill ends at the edge of the area. Not when Southern Asia or Asia is filled: then all three are.",
+   "status": "open",
+   "why": "The UN sheet draws and names one area and says that its status is not settled. So it is one area, under the id Natural Earth has for its own piece there (KAS).",
+   "other_ways": {
+    "as Natural Earth": "Each part is filled with the state that administers it; KAS is the Siachen Glacier alone."
+   },
+   "ways": {
+    "own area": {
+     "area": "KAS",
+     "name": "Jammu and Kashmir",
+     "pieces": [
+      {
+       "disputed": "B05",
+       "of": "IND",
+       "states": [
+        "IN-JK",
+        "IN-LA"
+       ]
+      },
+      {
+       "disputed": "B08",
+       "of": "PAK"
+      },
+      {
+       "country": "KAS"
+      }
+     ]
+    },
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "western-sahara",
+   "title": "Western Sahara",
+   "kind": "the UN sheet draws it as a place of its own",
+   "areas": [
+    "SAH",
+    "MAR"
+   ],
+   "pieces": [
+    "B19",
+    "B28"
+   ],
+   "natural_earth": "In two parts along the sand wall: the west as part of the shape of Morocco (178,000 of 269,000 square kilometres), the east as an area of its own (SAH, \"Self admin.; Claimed by Morocco\").",
+   "un": "The sheet prints \"Western Sahara *\" over one area with a line on each of its three land sides and none inside; \"*Non-Self-Governing Territory\".",
+   "choice": "own area",
+   "filled_with": "An area of its own (SAH), filed under Northern Africa.",
+   "shows": "When Morocco is filled and Western Sahara is not, or as another kind: the fill ends at the edge of the area. Not when Northern Africa or Africa is filled.",
+   "status": "open",
+   "why": "The UN sheet draws and names one territory. So it is one area, under the id it has (SAH).",
+   "other_ways": {
+    "as Natural Earth": "The part west of the sand wall is filled with Morocco; SAH is the part east of the wall."
+   },
+   "ways": {
+    "own area": {
+     "area": "SAH",
+     "pieces": [
+      {
+       "disputed": "B19",
+       "less": [
+        "SAH"
+       ],
+       "of": "MAR"
+      },
+      {
+       "country": "SAH"
+      }
+     ]
+    },
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "aksai-chin",
+   "title": "Aksai Chin",
+   "kind": "the UN sheet draws it as a place of its own",
+   "areas": [
+    "B07",
+    "CHN",
+    "CN-XJ",
+    "CN-XZ",
+    "su-CHI",
+    "CN-region-northwest-china",
+    "CN-region-southwest-china"
+   ],
+   "pieces": [
+    "B07"
+   ],
+   "natural_earth": "With China (\"Admin. by China; Claimed by India\"), in the regions of Xinjiang and Xizang: no area of its own.",
+   "un": "The sheet draws a cell there with a solid line on each side and no name. Its legend says nothing of it.",
+   "choice": "own area",
+   "filled_with": "An area of its own (B07), filed under Eastern Asia.",
+   "shows": "When China is filled and the cell is not, or as another kind: the fill ends at the edge of the cell. Also when Southern Asia is filled and Eastern Asia is not: the cell stays unfilled beside Jammu and Kashmir.",
+   "status": "open",
+   "why": "The UN sheet gives the cell to neither side. So it is an area of its own, under Natural Earth's code for the piece (B07).",
+   "other_ways": {
+    "as Natural Earth": "The land is filled with China."
+   },
+   "ways": {
+    "own area": {
+     "area": "B07",
+     "subregion": "Eastern Asia",
+     "pieces": [
+      {
+       "disputed": "B07",
+       "of": "CHN",
+       "cut_states": [
+        "CN-XJ",
+        "CN-XZ"
+       ]
+      }
+     ]
+    },
+    "as Natural Earth": {}
+   },
+   "filed": {
+    "what": "The sub-region under which the area is filed while it is an area of its own: the line \"subregion\" of the way \"own area\" (a sub-region's name as Natural Earth writes it, or null for none).",
+    "natural_earth": "Natural Earth files the piece under \"Eastern Asia\", the sub-region of the state that its note names as administering it; the state that its note names as claiming it is filed under \"Southern Asia\".",
+    "un": "The sheet shows no sub-regions. Not read: the UN's list of regions.",
+    "why": "The sheet does not say, so line 9 of the rule keeps Natural Earth's filing. A list that names Eastern Asia then fills the cell; a list that names Southern Asia does not.",
+    "other_ways": [
+     {
+      "subregion": "Southern Asia",
+      "then": "A list that names Southern Asia fills the cell; a list that names Eastern Asia does not."
+     },
+     {
+      "subregion": null,
+      "then": "No sub-region fills the cell: only its own name, Asia or the world. A list of Eastern Asia with Southern Asia leaves it in the land colour."
+     }
+    ]
+   }
+  },
+  {
+   "case": "arunachal-pradesh",
+   "title": "Arunachal Pradesh",
+   "kind": "the UN sheet draws it as a place of its own",
+   "areas": [
+    "B00",
+    "IN-AR",
+    "IND",
+    "su-INX",
+    "IN-region-northeast"
+   ],
+   "pieces": [
+    "B00"
+   ],
+   "natural_earth": "With India (\"Admin. by India; Claimed by China\"), as most of the Indian state of that name (IN-AR): no area of its own.",
+   "un": "The sheet draws a cell there, east of Bhutan, with a solid line on each side and no name. Its legend says nothing of it.",
+   "choice": "own area",
+   "filled_with": "An area of its own (B00), filed under Southern Asia.",
+   "shows": "When India is filled and the cell is not, or as another kind: the fill ends at the edge of the cell. Also when Eastern Asia is filled and Southern Asia is not: the cell stays unfilled beside China.",
+   "status": "open",
+   "why": "The UN sheet gives the cell to neither side. So it is an area of its own, under Natural Earth's code for the piece (B00) and Natural Earth's name for it; the sheet prints no name.",
+   "other_ways": {
+    "as Natural Earth": "The land is filled with India."
+   },
+   "ways": {
+    "own area": {
+     "area": "B00",
+     "subregion": "Southern Asia",
+     "pieces": [
+      {
+       "disputed": "B00",
+       "of": "IND",
+       "states": [
+        "IN-AR"
+       ]
+      }
+     ]
+    },
+    "as Natural Earth": {}
+   },
+   "filed": {
+    "what": "The sub-region under which the area is filed while it is an area of its own: the line \"subregion\" of the way \"own area\" (a sub-region's name as Natural Earth writes it, or null for none).",
+    "natural_earth": "Natural Earth files the piece under \"Southern Asia\", the sub-region of the state that its note names as administering it; the state that its note names as claiming it is filed under \"Eastern Asia\".",
+    "un": "The sheet shows no sub-regions. Not read: the UN's list of regions.",
+    "why": "The sheet does not say, so line 9 of the rule keeps Natural Earth's filing. A list that names Southern Asia then fills the cell; a list that names Eastern Asia does not.",
+    "other_ways": [
+     {
+      "subregion": "Eastern Asia",
+      "then": "A list that names Eastern Asia fills the cell; a list that names Southern Asia does not."
+     },
+     {
+      "subregion": null,
+      "then": "No sub-region fills the cell: only its own name, Asia or the world. A list of Southern Asia with Eastern Asia leaves it in the land colour."
+     }
+    ]
+   }
+  },
+  {
+   "case": "ilemi-triangle",
+   "title": "Ilemi Triangle",
+   "kind": "the UN sheet draws it as a place of its own",
+   "areas": [
+    "B17",
+    "KEN",
+    "SDS"
+   ],
+   "pieces": [
+    "B17",
+    "B74"
+   ],
+   "natural_earth": "With Kenya (\"Admin. by Kenya; Claimed by South Sudan\"): no area of its own. Natural Earth's 1:10m layer also lists a second piece of 18 square kilometres beside it, with South Sudan in its record and no note; at 1:50m it lies inside the shape of Kenya.",
+   "un": "The sheet draws a small triangle where SOUTH SUDAN, ETHIOPIA and KENYA meet, with no name: its south side is a solid line, its north-west and east sides are dashed. Its legend says nothing of it.",
+   "choice": "own area",
+   "filled_with": "An area of its own (B17), filed under Eastern Africa.",
+   "shows": "When Kenya, South Sudan or Ethiopia is filled and the triangle is not, or as another kind: the fill ends at the edge of the triangle. Not when Eastern Africa or Africa is filled.",
+   "status": "open",
+   "why": "The UN sheet draws the triangle as a cell with a line on every side, solid to the south and dashed to the north. So it is an area of its own, under Natural Earth's code for the piece (B17).",
+   "other_ways": {
+    "as Natural Earth": "The land is filled with Kenya.",
+    "with SDS": "The land is filled with South Sudan."
+   },
+   "ways": {
+    "own area": {
+     "area": "B17",
+     "subregion": "Eastern Africa",
+     "pieces": [
+      {
+       "disputed": "B17",
+       "of": "KEN"
+      }
+     ]
+    },
+    "as Natural Earth": {},
+    "with SDS": {
+     "pieces": [
+      {
+       "disputed": "B17",
+       "of": "KEN"
+      }
+     ]
+    }
+   },
+   "filed": {
+    "what": "The sub-region under which the area is filed while it is an area of its own: the line \"subregion\" of the way \"own area\" (a sub-region's name as Natural Earth writes it, or null for none).",
+    "natural_earth": "Natural Earth files the piece under \"Eastern Africa\". Kenya, South Sudan and Ethiopia are filed there too.",
+    "un": "The sheet shows no sub-regions. Not read: the UN's list of regions.",
+    "why": "The three states round it are filed under one sub-region, and so is the cell.",
+    "other_ways": [
+     {
+      "subregion": null,
+      "then": "No sub-region fills the cell: a list that names Eastern Africa leaves it in the land colour."
+     }
+    ]
+   }
+  },
+  {
+   "case": "falkland-islands",
+   "title": "Falkland Islands (Malvinas)",
+   "kind": "the UN sheet draws it as a place of its own",
+   "areas": [
+    "FLK"
+   ],
+   "pieces": [
+    "B12"
+   ],
+   "natural_earth": "An area of its own, \"Falkland Islands\" (FLK, \"Admin. by U.K.; Claimed by Argentina\").",
+   "un": "The sheet prints \"Falkland Islands (Malvinas) *\"; \"*Non-Self-Governing Territory\". Its legend: \"A dispute exists between the Governments of Argentina and the United Kingdom of Great Britain and Northern Ireland concerning sovereignty over the Falkland Islands (Malvinas).\"",
+   "choice": "own area",
+   "filled_with": "An area of its own (FLK), as in Natural Earth.",
+   "shows": "Never as a fill: both ways fill the same area. The choice is the name.",
+   "status": "open",
+   "why": "Both draw the islands as a place of its own. The base takes the name the UN sheet prints.",
+   "other_ways": {
+    "as Natural Earth": "The same area under the name \"Falkland Islands\"."
+   },
+   "ways": {
+    "own area": {
+     "names": {
+      "FLK": "Falkland Islands (Malvinas)"
+     }
+    },
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "palestine",
+   "title": "State of Palestine",
+   "kind": "the UN sheet draws it as a place of its own",
+   "areas": [
+    "PSX",
+    "su-GAZ",
+    "su-WEB",
+    "ISR"
+   ],
+   "pieces": [
+    "B53",
+    "B54",
+    "B78",
+    "B79",
+    "B98",
+    "B99"
+   ],
+   "natural_earth": "An area of its own, \"Palestine\" (PSX, \"Partial self-admin.\"): the West Bank and Gaza. Natural Earth's 1:10m layer lists as pieces the West Bank and Gaza (no note) and East Jerusalem, Mount Scopus and two strips it calls no man's land (\"Admin. By Israel; Claimed by Palestine\"); at 1:50m these four lie in the shape of the West Bank, but for a sixth of the strip at Latrun and a seventieth of East Jerusalem, which lie in the shape of Israel.",
+   "un": "The sheet marks two places with \"#\", with dashed lines round them, and its key reads \"# State of Palestine\".",
+   "choice": "own area",
+   "filled_with": "An area of its own (PSX), as in Natural Earth.",
+   "shows": "Never as a fill: both ways fill the same area. The choice is the name.",
+   "status": "open",
+   "why": "Both draw it as a place of its own. The base takes the name the UN sheet prints. East Jerusalem and the strips Natural Earth calls no man's land are too small for the 1:50m shapes.",
+   "other_ways": {
+    "as Natural Earth": "The same area under the name \"Palestine\"."
+   },
+   "ways": {
+    "own area": {
+     "names": {
+      "PSX": "State of Palestine"
+     }
+    },
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "taiwan",
+   "title": "Taiwan",
+   "kind": "the UN sheet draws it as a place of its own",
+   "areas": [
+    "TWN",
+    "CHN"
+   ],
+   "pieces": [
+    "B77"
+   ],
+   "natural_earth": "A country of its own (TWN, \"Self admin.; Claimed by China\").",
+   "un": "The sheet prints \"Taiwan\" in italic type, with no state after it; it prints \"Hong Kong, China\" and \"Macau, China\" in upright type. Not read on 5 December 2026: any resolution of the General Assembly or of the Security Council.",
+   "choice": "as Natural Earth",
+   "filled_with": "An area of its own (TWN), as in Natural Earth.",
+   "shows": "When China is filled and Taiwan is not, or as another kind: the island does not take the fill of China. An island: no fill ends on land there.",
+   "status": "open",
+   "why": "The UN sheet names the island by itself, and so does the base. Whether a list that names China should colour it is not said by the sheet.",
+   "other_ways": {
+    "with CHN": "A list that names China fills the island too; it stays an area that a list can name."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "with CHN": {
+     "pieces": [
+      {
+       "country": "TWN"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "mayotte",
+   "title": "Mayotte",
+   "kind": "the UN sheet does not show it",
+   "areas": [
+    "su-MYT",
+    "FRA",
+    "COM"
+   ],
+   "pieces": [
+    "B22"
+   ],
+   "natural_earth": "A part of France (map subunit MYT, \"Admin. by France; Claimed by Comoros\").",
+   "un": "The sheet prints COMOROS and no name for Mayotte; it prints \"Réunion (Fr.)\" for the French island further south. Not read on 5 December 2026: any resolution of the General Assembly or of the Security Council.",
+   "choice": "as Natural Earth",
+   "filled_with": "France (FRA); the island is its part su-MYT.",
+   "shows": "When France and the Comoros are filled differently (one is filled and the other is not, or the two as different kinds): the island has what France has. An island: no fill ends on land there.",
+   "status": "open",
+   "why": "The sheet does not say. The choice is which list fills the island.",
+   "other_ways": {
+    "with COM": "A list that names the Comoros fills the island; a list that names France does not."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "with COM": {
+     "pieces": [
+      {
+       "subunit": "MYT",
+       "of": "FRA"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "golan-heights",
+   "title": "Golan Heights",
+   "kind": "the UN sheet does not show it",
+   "areas": [
+    "ISR",
+    "SYR"
+   ],
+   "pieces": [
+    "B16",
+    "B49"
+   ],
+   "natural_earth": "With Israel (\"Admin. By Israel; Claimed by Syria\"): no area of its own. Natural Earth's 1:10m layer also lists the \"UNDOF Zone\" beside it (265 square kilometres, \"UN Patrolled Zone in Syria\"); at 1:50m seven eighths of it lie in the shape of Syria and an eighth in the shape of Israel.",
+   "un": "Between the end of the line round LEBANON and the corner of JORDAN, 2.2 points of the page, the sheet draws no line between ISRAEL and the SYRIAN ARAB REP.; at its scale the place cannot be told apart. Not read on 5 December 2026: any resolution of the General Assembly or of the Security Council.",
+   "choice": "as Natural Earth",
+   "filled_with": "Israel (ISR), as in Natural Earth.",
+   "shows": "When Israel and Syria are filled differently (one is filled and the other is not, or the two as different kinds): the land has what Israel has, and the fill ends at Natural Earth's edge east of it.",
+   "status": "open",
+   "why": "No UN source was read for it, so nothing is changed.",
+   "other_ways": {
+    "with SYR": "The land is filled with Syria."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "with SYR": {
+     "pieces": [
+      {
+       "disputed": "B16",
+       "of": "ISR"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "kuril-islands",
+   "title": "Southern Kuril Islands",
+   "kind": "the UN sheet does not show it",
+   "areas": [
+    "RUS",
+    "RU-SAK",
+    "JPN"
+   ],
+   "pieces": [
+    "B29"
+   ],
+   "natural_earth": "With Russia (\"Admin. by Russia; Claimed by Japan\"), inside the region of Sakhalin.",
+   "un": "The sheet draws the islands and prints no name and no line there. Not read on 5 December 2026: any resolution of the General Assembly or of the Security Council.",
+   "choice": "as Natural Earth",
+   "filled_with": "Russia (RUS), in its region of Sakhalin (RU-SAK), as in Natural Earth.",
+   "shows": "When Sakhalin (or Russia) and Japan are filled differently (one is filled and the other is not, or the two as different kinds): the islands have what Sakhalin has. Islands: no fill ends on land there.",
+   "status": "open",
+   "why": "No UN source was read for it, so nothing is changed.",
+   "other_ways": {
+    "with JPN": "The islands are filled with Japan."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "with JPN": {
+     "pieces": [
+      {
+       "disputed": "B29",
+       "of": "RUS",
+       "cut_states": [
+        "RU-SAK"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "shaksgam-valley",
+   "title": "Shaksgam Valley",
+   "kind": "the UN sheet does not show it",
+   "areas": [
+    "CHN",
+    "CN-XJ"
+   ],
+   "pieces": [
+    "B06"
+   ],
+   "natural_earth": "With China (\"Admin. by China; Ceded to China by Pakistan; Claimed by India\"; Natural Earth writes \"Shaksam Valley\"): no area of its own.",
+   "un": "The sheet draws a solid line along the north of Jammu and Kashmir; at its scale it cannot be told on which side of that line the valley lies.",
+   "choice": "as Natural Earth",
+   "filled_with": "China (CHN), in its region of Xinjiang (CN-XJ), as in Natural Earth.",
+   "shows": "When China is filled and Jammu and Kashmir is not, or as another kind: the valley has what China has, and the fill ends at the edge of Jammu and Kashmir.",
+   "status": "open",
+   "why": "The sheet does not show it, so nothing is changed.",
+   "other_ways": {
+    "own area": "The valley is an area of its own (B06), filed under Eastern Asia, where Natural Earth files the piece."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "own area": {
+     "area": "B06",
+     "subregion": "Eastern Asia",
+     "pieces": [
+      {
+       "disputed": "B06",
+       "of": "CHN",
+       "cut_states": [
+        "CN-XJ"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "courantyne-headwaters",
+   "title": "Headwaters of the Courantyne",
+   "kind": "the UN sheet does not show it",
+   "areas": [
+    "GUY",
+    "SUR"
+   ],
+   "pieces": [
+    "B15"
+   ],
+   "natural_earth": "With Guyana (\"Admin. by Guyana; Claimed by Suriname\"): no area of its own.",
+   "un": "The sheet draws one solid line between GUYANA and SURINAME; at its scale it cannot be told which of the two lines it follows.",
+   "choice": "as Natural Earth",
+   "filled_with": "Guyana (GUY), as in Natural Earth.",
+   "shows": "When Guyana and Suriname are filled differently (one is filled and the other is not, or the two as different kinds): the land has what Guyana has.",
+   "status": "open",
+   "why": "The sheet does not show it, so nothing is changed.",
+   "other_ways": {
+    "with SUR": "The land is filled with Suriname."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "with SUR": {
+     "pieces": [
+      {
+       "disputed": "B15",
+       "of": "GUY"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "lawa-headwaters",
+   "title": "Headwaters of the Lawa",
+   "kind": "the UN sheet does not show it",
+   "areas": [
+    "FRA",
+    "su-GUF",
+    "SUR"
+   ],
+   "pieces": [
+    "B14"
+   ],
+   "natural_earth": "With French Guiana (\"Admin. by France; Claimed by Suriname\"): no area of its own.",
+   "un": "The sheet draws one solid line between SURINAME and French Guiana; at its scale it cannot be told which of the two lines it follows.",
+   "choice": "as Natural Earth",
+   "filled_with": "France (FRA), in its part French Guiana (su-GUF), as in Natural Earth.",
+   "shows": "When French Guiana and Suriname are filled differently (one is filled and the other is not, or the two as different kinds): the land has what French Guiana has.",
+   "status": "open",
+   "why": "The sheet does not show it, so nothing is changed.",
+   "other_ways": {
+    "with SUR": "The land is filled with Suriname."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "with SUR": {
+     "pieces": [
+      {
+       "disputed": "B14",
+       "of": "FRA"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "abyei",
+   "title": "Abyei",
+   "kind": "the UN sheet does not show it",
+   "areas": [
+    "SDN",
+    "SDS"
+   ],
+   "pieces": [
+    "B13"
+   ],
+   "natural_earth": "With Sudan (\"Admin. by Sudan; Claimed by South Sudan\"): no area of its own.",
+   "un": "The sheet draws one dashed line between SUDAN and SOUTH SUDAN and nothing else there: no box, no cell and no second line at Abyei, and no name. Its legend: \"Final boundary between the Republic of Sudan and the Republic of South Sudan has not yet been determined.\"",
+   "choice": "as Natural Earth",
+   "filled_with": "Sudan (SDN), as in Natural Earth.",
+   "shows": "When Sudan and South Sudan are filled differently (one is filled and the other is not, or the two as different kinds): the land has what Sudan has.",
+   "status": "open",
+   "why": "The sheet does not show Abyei apart from the two states, so nothing is changed.",
+   "other_ways": {
+    "own area": "The land is an area of its own (B13), filled with neither state and filed under Northern Africa, where Natural Earth files the piece. The UN sheet does not draw it so.",
+    "with SDS": "The land is filled with South Sudan."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "own area": {
+     "area": "B13",
+     "subregion": "Northern Africa",
+     "pieces": [
+      {
+       "disputed": "B13",
+       "of": "SDN"
+      }
+     ]
+    },
+    "with SDS": {
+     "pieces": [
+      {
+       "disputed": "B13",
+       "of": "SDN"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "abkhazia",
+   "title": "Abkhazia",
+   "kind": "Natural Earth and the UN sheet draw it the same way",
+   "areas": [
+    "GEO"
+   ],
+   "pieces": [
+    "B35"
+   ],
+   "natural_earth": "Inside Georgia, as part of its shape: Natural Earth keeps the shape in its layer of breakaway and disputed areas (\"Self admin.\"), and its countries file has no area for it. ",
+   "un": "The sheet draws no line inside GEORGIA.",
+   "choice": "as Natural Earth",
+   "filled_with": "Georgia (GEO), as in Natural Earth.",
+   "shows": "Never by itself: it is no area. It is filled when Georgia is.",
+   "status": "open",
+   "why": "Both draw it inside Georgia. Nothing is changed.",
+   "other_ways": {
+    "own area": "The land is an area of its own (B35): a list that names Georgia no longer fills it."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "own area": {
+     "area": "B35",
+     "subregion": "Western Asia",
+     "pieces": [
+      {
+       "disputed": "B35",
+       "of": "GEO"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "south-ossetia",
+   "title": "South Ossetia",
+   "kind": "Natural Earth and the UN sheet draw it the same way",
+   "areas": [
+    "GEO"
+   ],
+   "pieces": [
+    "B37"
+   ],
+   "natural_earth": "Inside Georgia, as part of its shape: Natural Earth keeps the shape in its layer of breakaway and disputed areas (\"Self admin.\"), and its countries file has no area for it. ",
+   "un": "The sheet draws no line inside GEORGIA.",
+   "choice": "as Natural Earth",
+   "filled_with": "Georgia (GEO), as in Natural Earth.",
+   "shows": "Never by itself: it is no area. It is filled when Georgia is.",
+   "status": "open",
+   "why": "Both draw it inside Georgia. Nothing is changed.",
+   "other_ways": {
+    "own area": "The land is an area of its own (B37): a list that names Georgia no longer fills it."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "own area": {
+     "area": "B37",
+     "subregion": "Western Asia",
+     "pieces": [
+      {
+       "disputed": "B37",
+       "of": "GEO"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "transnistria",
+   "title": "Transnistria",
+   "kind": "Natural Earth and the UN sheet draw it the same way",
+   "areas": [
+    "MDA"
+   ],
+   "pieces": [
+    "B36"
+   ],
+   "natural_earth": "Inside Moldova, as part of its shape: Natural Earth keeps the shape in its layer of breakaway and disputed areas (\"Self admin.\"), and its countries file has no area for it. ",
+   "un": "The sheet draws no line inside REP. OF MOLDOVA.",
+   "choice": "as Natural Earth",
+   "filled_with": "Moldova (MDA), as in Natural Earth.",
+   "shows": "Never by itself: it is no area. It is filled when Moldova is.",
+   "status": "open",
+   "why": "Both draw it inside Moldova. Nothing is changed.",
+   "other_ways": {
+    "own area": "The land is an area of its own (B36): a list that names Moldova no longer fills it."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "own area": {
+     "area": "B36",
+     "subregion": "Eastern Europe",
+     "pieces": [
+      {
+       "disputed": "B36",
+       "of": "MDA"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "nagorno-karabakh",
+   "title": "Nagorno-Karabakh",
+   "kind": "Natural Earth and the UN sheet draw it the same way",
+   "areas": [
+    "AZE"
+   ],
+   "pieces": [
+    "B38"
+   ],
+   "natural_earth": "Inside Azerbaijan, as part of its shape: Natural Earth keeps the shape in its layer of breakaway and disputed areas (\"Self admin.\"), and its countries file has no area for it. Natural Earth names the shape \"Artsakh\". ",
+   "un": "The sheet draws no line inside AZERBAIJAN.",
+   "choice": "as Natural Earth",
+   "filled_with": "Azerbaijan (AZE), as in Natural Earth.",
+   "shows": "Never by itself: it is no area. It is filled when Azerbaijan is.",
+   "status": "open",
+   "why": "Both draw it inside Azerbaijan. Nothing is changed.",
+   "other_ways": {
+    "own area": "The land is an area of its own (B38): a list that names Azerbaijan no longer fills it."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "own area": {
+     "area": "B38",
+     "subregion": "Western Asia",
+     "pieces": [
+      {
+       "disputed": "B38",
+       "of": "AZE"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "donetsk",
+   "title": "Donetsk",
+   "kind": "Natural Earth and the UN sheet draw it the same way",
+   "areas": [
+    "UKR"
+   ],
+   "pieces": [
+    "C02"
+   ],
+   "natural_earth": "Inside Ukraine, as part of its shape: Natural Earth keeps the shape in its layer of breakaway and disputed areas (\"Self admin.\"), and its countries file has no area for it. Natural Earth names the shape \"Donetsk People's Republic\". ",
+   "un": "The sheet draws no line inside UKRAINE.",
+   "choice": "as Natural Earth",
+   "filled_with": "Ukraine (UKR), as in Natural Earth.",
+   "shows": "Never by itself: it is no area. It is filled when Ukraine is.",
+   "status": "open",
+   "why": "Both draw it inside Ukraine. Nothing is changed.",
+   "other_ways": {
+    "own area": "The land is an area of its own (C02): a list that names Ukraine no longer fills it."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "own area": {
+     "area": "C02",
+     "subregion": "Eastern Europe",
+     "pieces": [
+      {
+       "disputed": "C02",
+       "of": "UKR"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "luhansk",
+   "title": "Luhansk",
+   "kind": "Natural Earth and the UN sheet draw it the same way",
+   "areas": [
+    "UKR"
+   ],
+   "pieces": [
+    "C03"
+   ],
+   "natural_earth": "Inside Ukraine, as part of its shape: Natural Earth keeps the shape in its layer of breakaway and disputed areas (\"Self admin.\"), and its countries file has no area for it. Natural Earth names the shape \"Luhansk People's Republic\". ",
+   "un": "The sheet draws no line inside UKRAINE.",
+   "choice": "as Natural Earth",
+   "filled_with": "Ukraine (UKR), as in Natural Earth.",
+   "shows": "Never by itself: it is no area. It is filled when Ukraine is.",
+   "status": "open",
+   "why": "Both draw it inside Ukraine. Nothing is changed.",
+   "other_ways": {
+    "own area": "The land is an area of its own (C03): a list that names Ukraine no longer fills it."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "own area": {
+     "area": "C03",
+     "subregion": "Eastern Europe",
+     "pieces": [
+      {
+       "disputed": "C03",
+       "of": "UKR"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "north-borneo",
+   "title": "North Borneo (Sabah)",
+   "kind": "Natural Earth and the UN sheet draw it the same way",
+   "areas": [
+    "MYS"
+   ],
+   "pieces": [
+    "C04"
+   ],
+   "natural_earth": "With Malaysia: no area of its own (a shape in the layer of breakaway and disputed areas, without a note).",
+   "un": "The sheet draws no line across the Malaysian part of Borneo.",
+   "choice": "as Natural Earth",
+   "filled_with": "Malaysia (MYS), as in Natural Earth.",
+   "shows": "Never by itself: it is no area. It is filled when Malaysia is.",
+   "status": "open",
+   "why": "Both draw it inside Malaysia. Nothing is changed.",
+   "other_ways": {
+    "own area": "The land is an area of its own (C04): a list that names Malaysia no longer fills it."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "own area": {
+     "area": "C04",
+     "subregion": "South-Eastern Asia",
+     "pieces": [
+      {
+       "disputed": "C04",
+       "of": "MYS"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "junagadh",
+   "title": "Junagadh and Manavadar",
+   "kind": "Natural Earth and the UN sheet draw it the same way",
+   "areas": [
+    "IND",
+    "IN-GJ"
+   ],
+   "pieces": [
+    "C01"
+   ],
+   "natural_earth": "With India (\"Admin. by India; Claimed by Pakistan\"), inside the state of Gujarat: no area of its own.",
+   "un": "The sheet draws no line there.",
+   "choice": "as Natural Earth",
+   "filled_with": "India (IND), in its state of Gujarat (IN-GJ), as in Natural Earth.",
+   "shows": "Never by itself: it is no area. It is filled when Gujarat (or India) is.",
+   "status": "open",
+   "why": "Both draw it inside India. Nothing is changed.",
+   "other_ways": {
+    "own area": "The land is an area of its own (C01): a list that names India no longer fills it."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "own area": {
+     "area": "C01",
+     "subregion": "Southern Asia",
+     "pieces": [
+      {
+       "disputed": "C01",
+       "of": "IND",
+       "cut_states": [
+        "IN-GJ"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "case": "essequibo",
+   "title": "West of the Essequibo River",
+   "kind": "Natural Earth and the UN sheet draw it the same way",
+   "areas": [
+    "GUY",
+    "VEN"
+   ],
+   "pieces": [
+    "B56"
+   ],
+   "natural_earth": "With Guyana (\"Admin. by Guyana; Claimed by Venezuela\"): no area of its own; 143,018 square kilometres. Natural Earth has the shape at 1:10m only.",
+   "un": "The sheet draws GUYANA as one area, with a solid line against VENEZUELA and no line inside.",
+   "choice": "as Natural Earth",
+   "filled_with": "Guyana (GUY), as in Natural Earth.",
+   "shows": "When Guyana and Venezuela are filled differently (one is filled and the other is not, or the two as different kinds): the land has what Guyana has, and the fill ends at Guyana's western edge.",
+   "status": "open",
+   "why": "Both draw it inside Guyana. Nothing is changed.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "belize",
+   "title": "Belize (a piece Natural Earth lists)",
+   "kind": "Natural Earth and the UN sheet draw it the same way",
+   "areas": [
+    "BLZ"
+   ],
+   "pieces": [
+    "B51"
+   ],
+   "natural_earth": "A piece of 7,984 square kilometres inside Belize that Natural Earth lists at 1:10m under the name \"Belize\", of the type \"Disputed\", without a note. Its countries file draws Belize as one area.",
+   "un": "The sheet draws BELIZE as one area, with a solid line against GUATEMALA and no line inside.",
+   "choice": "as Natural Earth",
+   "filled_with": "Belize (BLZ), as in Natural Earth.",
+   "shows": "Never by itself: it is no area. It is filled when Belize is.",
+   "status": "open",
+   "why": "Both draw Belize as one area. Nothing is changed.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "israel",
+   "title": "Israel (a piece Natural Earth lists)",
+   "kind": "Natural Earth and the UN sheet draw it the same way",
+   "areas": [
+    "ISR"
+   ],
+   "pieces": [
+    "B91"
+   ],
+   "natural_earth": "A piece of 20,785 square kilometres that Natural Earth lists at 1:10m under the name \"Israel\", of the type \"Disputed\", without a note. Its countries file draws Israel as a country (ISR).",
+   "un": "The sheet prints \"ISRAEL\" in capital letters, as it prints the names of the states round it.",
+   "choice": "as Natural Earth",
+   "filled_with": "Israel (ISR), as in Natural Earth.",
+   "shows": "Never by itself: the piece is Israel's own area.",
+   "status": "open",
+   "why": "Both draw it as a state. Nothing is changed.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "baykonur",
+   "title": "Baykonur",
+   "kind": "Natural Earth and the UN sheet draw it the same way",
+   "areas": [
+    "KAZ"
+   ],
+   "pieces": [
+    "B40"
+   ],
+   "natural_earth": "Inside Kazakhstan (\"Leased to Russia by Kazakhstan\"): no area of its own; 6,486 square kilometres. Natural Earth has the shape at 1:10m only.",
+   "un": "The sheet draws no line inside KAZAKHSTAN.",
+   "choice": "as Natural Earth",
+   "filled_with": "Kazakhstan (KAZ), as in Natural Earth.",
+   "shows": "Never by itself: it is no area, and it lies inside Kazakhstan. It is filled when Kazakhstan is.",
+   "status": "open",
+   "why": "Both draw it inside Kazakhstan. Nothing is changed.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "guantanamo-bay",
+   "title": "Guantanamo Bay",
+   "kind": "Natural Earth and the UN sheet draw it the same way",
+   "areas": [
+    "CUB"
+   ],
+   "pieces": [
+    "B50"
+   ],
+   "natural_earth": "A piece of 66 square kilometres that Natural Earth lists at 1:10m as \"Guantanamo Bay USNB\", of the type \"Lease\" (\"Leased to U.S.A. by Cuba; Claimed by Cuba\"), in two rings, one on each shore of the bay; no area of its own. At 1:50m, of every 100 parts of it 43 lie in the shape of Cuba and 57 in the water of the bay. Natural Earth has the shape at 1:10m only.",
+   "un": "The sheet draws CUBA as one island: no line on it, and no name at the bay.",
+   "choice": "as Natural Earth",
+   "filled_with": "Cuba (CUB), where the piece lies on Cuba's 1:50m shape; the rest of it is water.",
+   "shows": "Never by itself: it is no area, and no other area touches it. It is filled when Cuba is.",
+   "status": "open",
+   "why": "Both draw it as land of Cuba. Nothing is changed.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "small-valleys-india-china",
+   "title": "Demchok and the valleys of Tirpani, Bara Hotii and Samdu",
+   "kind": "the UN sheet does not show it",
+   "areas": [
+    "IND",
+    "CHN"
+   ],
+   "pieces": [
+    "B01",
+    "B02",
+    "B03",
+    "B04"
+   ],
+   "natural_earth": "Four small pieces where India and China meet (300 to 2,300 square kilometres each; \"Admin. by India; Claimed by China\"); none is an area. At 1:50m, of every 100 parts of Demchok 99 lie in the shape of China; of the Tirpani valleys 84 lie in the shape of India and 16 in the shape of China; of the Bara Hotii valleys 92 and 8; of the Samdu valleys 97 and 3.",
+   "un": "At the scale of the sheet they cannot be told apart.",
+   "choice": "as Natural Earth",
+   "filled_with": "India (IND) and China (CHN), each as far as its 1:50m shape reaches into a piece, as in Natural Earth.",
+   "shows": "When India and China are filled differently (one is filled and the other is not, or the two as different kinds): the fill ends at the 1:50m edge, which runs through the pieces. At most a few pixels.",
+   "status": "open",
+   "why": "Too small for a bird map: at most a few pixels. Nothing is changed.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "bhutan-and-china",
+   "title": "Two pieces between Bhutan and China",
+   "kind": "the UN sheet does not show it",
+   "areas": [
+    "BTN",
+    "CHN"
+   ],
+   "pieces": [
+    "B75",
+    "B76"
+   ],
+   "natural_earth": "Two pieces that Natural Earth lists under the name of Bhutan, in the north-west and at the Chumbi salient (1,239 and 147 square kilometres; \"Admin. by Bhutan; Claimed by China\"); neither is an area. At 1:50m the edge between Bhutan and China runs through both: of every 100 parts of the first, 55 lie in the shape of Bhutan and 45 in the shape of China; of the second, 48 in the shape of Bhutan and 52 in the shape of China. Natural Earth has the shape at 1:10m only.",
+   "un": "The sheet draws BHUTAN as one area with a solid line round it; at its scale the pieces cannot be told apart.",
+   "choice": "as Natural Earth",
+   "filled_with": "Bhutan (BTN) and China (CHN), each as far as its 1:50m shape reaches into a piece, as in Natural Earth.",
+   "shows": "When Bhutan and China are filled differently (one is filled and the other is not, or the two as different kinds): the fill ends at the 1:50m edge, which runs through both pieces.",
+   "status": "open",
+   "why": "The sheet does not show them, so nothing is changed.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "southern-patagonian-ice-field",
+   "title": "Southern Patagonian Ice Field",
+   "kind": "the UN sheet does not show it",
+   "areas": [
+    "ARG",
+    "CHL"
+   ],
+   "pieces": [
+    "B97"
+   ],
+   "natural_earth": "A piece of 1,404 square kilometres where Argentina and Chile meet (\"Claimed by Chile and Argentina; under survey\"); no area of its own. At 1:50m, of every 100 parts of it 98 lie in the shape of Argentina and 2 in the shape of Chile. Natural Earth has the shape at 1:10m only.",
+   "un": "The sheet draws one solid line between CHILE and ARGENTINA; at its scale the piece cannot be told apart.",
+   "choice": "as Natural Earth",
+   "filled_with": "Argentina (ARG), but for a fiftieth that lies in the 1:50m shape of Chile, as in Natural Earth.",
+   "shows": "When Argentina and Chile are filled differently (one is filled and the other is not, or the two as different kinds): the fill ends at the 1:50m edge west of the piece.",
+   "status": "open",
+   "why": "The sheet does not show it, so nothing is changed.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "small-pieces",
+   "title": "Twelve small pieces",
+   "kind": "the UN sheet does not show it",
+   "areas": [
+    "ESP",
+    "MAR",
+    "BRA",
+    "ARG",
+    "IND",
+    "ISR",
+    "HRV"
+   ],
+   "pieces": [
+    "B58",
+    "B60",
+    "B61",
+    "B62",
+    "B64",
+    "B67",
+    "B82",
+    "B85",
+    "B88",
+    "B92",
+    "B95",
+    "B96"
+   ],
+   "natural_earth": "Twelve pieces of Natural Earth's 1:10m layer, each under 600 square kilometres; none is an area, and at 1:50m each lies, whole or for the most part, in the shape of one country: Olivenza (593 square kilometres, with Spain; \"Admin. by Spain; Claimed by Portugal\"); the Corner of Artigas (268, with Brazil, a sixteenth of it in the shape of Uruguay; \"Admin. by Brazil; Claimed by Uruguay\"); the Brazilian Island (3; \"Claimed by Brazil and Uruguay\"; at 1:50m inside Argentina); the land near Om Parvat (60, with India; \"Admin. by India; Claimed by Nepal\"); the Shebaa Farms (18, with Israel, a seventh of it in the shape of Lebanon; \"Admin. By Israel; Claimed by Lebanon\"); Šarengrad Island, Vukovar Island and the Dragonja River (11, 1 and 1; no note; at 1:50m inside Croatia); Ceuta and Melilla (43 and 18; no note; Natural Earth's record names Spain; at 1:50m inside the shape of Morocco, but for a quarter of Melilla, which lies off the 1:50m coast); Penon de Alhucemas and Isla del Perejil (under 1 each; \"Admin. by Spain; Claimed by Morocco\"; at 1:50m inside the shape of Morocco).",
+   "un": "The sheet prints no name for any of them; at its scale none can be told apart.",
+   "choice": "as Natural Earth",
+   "filled_with": "The country in whose 1:50m shape each piece lies, as in Natural Earth.",
+   "shows": "When the country that holds a piece and the next one are filled differently (one is filled and the other is not, or the two as different kinds): the piece has what its holder has. Under one pixel to a few pixels.",
+   "status": "open",
+   "why": "Too small for a bird map: under one pixel to a few pixels. Nothing is changed.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "halayib-and-bir-tawil",
+   "title": "Halayib Triangle and Bir Tawil",
+   "kind": "the UN sheet draws it as a place of its own",
+   "areas": [
+    "EGY",
+    "SDN"
+   ],
+   "pieces": [
+    "B93",
+    "B94"
+   ],
+   "natural_earth": "The Halayib Triangle with Egypt and Bir Tawil with Sudan; neither is an area. Natural Earth has shapes for them at 1:10m only.",
+   "un": "The sheet draws the line between EGYPT and SUDAN solid along a parallel, a triangle in dashed lines north of it at the Red Sea, and a small piece in dashed lines south of it. No names; its legend says nothing of them.",
+   "choice": "as Natural Earth",
+   "filled_with": "Egypt (EGY) for the Halayib Triangle, Sudan (SDN) for Bir Tawil, as in Natural Earth.",
+   "shows": "When Egypt and Sudan are filled differently (one is filled and the other is not, or the two as different kinds): the fill ends at the parallel, with the triangle on Egypt's side and Bir Tawil on Sudan's.",
+   "status": "open",
+   "why": "The UN sheet draws both apart, but the 1:50m files have no shape for either, and a 1:10m shape does not sit on the 1:50m edges. Not built.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "sudan-and-south-sudan",
+   "title": "Where Sudan and South Sudan meet",
+   "kind": "the UN sheet draws the line between two states dashed",
+   "areas": [
+    "SDN",
+    "SDS"
+   ],
+   "pieces": [],
+   "natural_earth": "Two countries (SDN, SDS) that meet along one edge.",
+   "un": "The sheet draws the line between them dashed. Its legend: \"Final boundary between the Republic of Sudan and the Republic of South Sudan has not yet been determined.\"",
+   "choice": "as Natural Earth",
+   "filled_with": "Each state as far as Natural Earth's edge between the two.",
+   "shows": "When Sudan and South Sudan are filled differently (one is filled and the other is not, or the two as different kinds): the fill ends at Natural Earth's edge.",
+   "status": "open",
+   "why": "The sheet says that the boundary is not determined, and does not show another. Each state is filled as far as Natural Earth's edge.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "korea",
+   "title": "Where the two Koreas meet",
+   "kind": "the UN sheet draws the line between two states dashed",
+   "areas": [
+    "PRK",
+    "KOR"
+   ],
+   "pieces": [
+    "B10",
+    "B11"
+   ],
+   "natural_earth": "Two countries (PRK, KOR) that meet along the military demarcation line. Natural Earth's 1:10m layer lists a strip on each side of it as the \"Korean Demilitarized Zone\" (1,141 square kilometres north of it, 1,097 south of it); neither is an area. At 1:50m nineteen twentieths of each strip lie in the shape of the state on its side.",
+   "un": "The sheet draws the line between them dashed.",
+   "choice": "as Natural Earth",
+   "filled_with": "Each state as far as Natural Earth's edge between the two.",
+   "shows": "When the two Koreas are filled differently (one is filled and the other is not, or the two as different kinds): the fill ends at Natural Earth's edge.",
+   "status": "open",
+   "why": "The sheet does not show another edge. Each state is filled as far as Natural Earth's edge.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "ethiopia-and-somalia",
+   "title": "Where Ethiopia and Somalia meet",
+   "kind": "the UN sheet draws the line between two states dashed",
+   "areas": [
+    "ETH",
+    "SOM"
+   ],
+   "pieces": [],
+   "natural_earth": "Two countries (ETH, SOM) that meet along one edge.",
+   "un": "The sheet draws the south-eastern stretch of the line between them dashed.",
+   "choice": "as Natural Earth",
+   "filled_with": "Each state as far as Natural Earth's edge between the two.",
+   "shows": "When Ethiopia and Somalia are filled differently (one is filled and the other is not, or the two as different kinds): the fill ends at Natural Earth's edge.",
+   "status": "open",
+   "why": "The sheet does not show another edge. Each state is filled as far as Natural Earth's edge.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "south-georgia",
+   "title": "South Georgia and the South Sandwich Islands",
+   "kind": "the UN sheet does not show it",
+   "areas": [
+    "SGS",
+    "su-SGG",
+    "su-SGX"
+   ],
+   "pieces": [
+    "B32",
+    "B33"
+   ],
+   "natural_earth": "An area of its own (\"Admin. by U.K.; Claimed by Argentina\").",
+   "un": "The sheet prints no name there.",
+   "choice": "as Natural Earth",
+   "filled_with": "An area of its own (SGS), as in Natural Earth.",
+   "shows": "Never with a state: it is filled only when a list names it, its sub-region, its continent or the world.",
+   "status": "open",
+   "why": "An area of its own already: it is filled with no state. Nothing is changed.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "case": "antarctica",
+   "title": "Antarctica",
+   "kind": "the UN sheet does not show it",
+   "areas": [
+    "ATA",
+    "su-ATB",
+    "con-antarctica"
+   ],
+   "pieces": [],
+   "natural_earth": "An area of its own (\"Multiple claims held in abeyance by treaty\"): one area, whatever is claimed.",
+   "un": "The sheet ends north of Antarctica.",
+   "choice": "as Natural Earth",
+   "filled_with": "An area of its own (ATA), as in Natural Earth.",
+   "shows": "Never with a state: it is filled only when a list names it, its continent or the world.",
+   "status": "open",
+   "why": "An area of its own already, and no claim is an area. Nothing is changed.",
+   "other_ways": {},
+   "ways": {
+    "as Natural Earth": {}
+   }
+  }
+ ],
+ "groups_what": "Two groupings of Natural Earth that are no border but shape the frames: under which sub-region a part of a country is filed.",
+ "groups": [
+  {
+   "group": "russia-in-asia",
+   "title": "Russia in Asia",
+   "areas": [
+    "su-RUA",
+    "sub-central-asia"
+   ],
+   "natural_earth": "Natural Earth files the part of Russia that lies in Asia under the sub-region \"Central Asia\"; its record of the country files Russia under \"Eastern Europe\".",
+   "un": "Not read: the UN's list of regions.",
+   "choice": "no sub-region",
+   "status": "open",
+   "why": "A list that names Central Asia then fills Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan, and the frame of that name is cut for them. Russia in Asia is named by itself (su-RUA) or with Asia. No name is invented, no area loses its id, and no frame of a built bird changes.",
+   "other_ways": {
+    "as Natural Earth": "Central Asia reaches from the Caspian Sea to the Bering Strait."
+   },
+   "ways": {
+    "no sub-region": {
+     "subregion": {
+      "RUA": null
+     }
+    },
+    "as Natural Earth": {}
+   }
+  },
+  {
+   "group": "chatham-islands",
+   "title": "Chatham Islands",
+   "areas": [
+    "su-NZC",
+    "sub-melanesia",
+    "sub-australia-and-new-zealand"
+   ],
+   "natural_earth": "Natural Earth files the Chatham Islands under the sub-region \"Melanesia\"; the rest of New Zealand, and its record of the country, under \"Australia and New Zealand\".",
+   "un": "Not read: the UN's list of regions.",
+   "choice": "as Natural Earth",
+   "status": "open",
+   "why": "Left as it is. Filed with the rest of New Zealand, the frame of Melanesia no longer reaches to the Chathams, and the list Fiji, Tonga, Samoa gets another frame than the one that one of the 33 map tests holds by name. That test is not this file's to change.",
+   "other_ways": {
+    "with the rest of New Zealand": "The Chatham Islands are filed under \"Australia and New Zealand\"; six frames get another box, and one map test must be changed with it."
+   },
+   "ways": {
+    "as Natural Earth": {},
+    "with the rest of New Zealand": {
+     "subregion": {
+      "NZC": "Australia and New Zealand"
+     }
+    }
+   }
+  }
+ ]
+}

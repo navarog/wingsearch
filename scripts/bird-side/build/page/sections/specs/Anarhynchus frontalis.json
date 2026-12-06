@@ -1,0 +1,694 @@
+{
+ "bird": "Anarhynchus frontalis",
+ "slug": "wrybill",
+ "name": "Wrybill",
+ "sources": {
+  "wikipedia": "Wrybill",
+  "wikidata": "Q901136"
+ },
+ "why": [
+  "The lead is the bill: no other bird has one bent sideways, and both the 1873 book and Wikipedia are at their best on it; the body is measured against the bill on one ruler.",
+  "Its yearly move between the two islands has no part of its own: it stands under the map. Conservation is fuller than on the other two pages, because here the sources give numbers."
+ ],
+ "hero": {
+  "figure": "buller1888-plate-wrybill",
+  "alt": "A small grey and white shore bird with a long black bill and a dark band on its breast, standing on sand before a rock.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap88"
+  },
+  "credit": "Part of a plate by J. G. Keulemans, in Buller, 1888.",
+  "note": "The orange feet at the top are another bird’s: the plate shows two."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "bill1",
+      "say": "No other bird in the world has a bill that bends to one side. The Wrybill’s always turns to the right.",
+      "on": [
+       "wp:lead/p1/s2",
+       "always"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far it turns to the right",
+       "stat": {
+        "id": "angle",
+        "fig": "12–26",
+        "unit": "°",
+        "as": "about 12–26 degrees",
+        "on": [
+         "wp:Diet_and_foraging/p1/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "The bill, along its curve",
+       "stat": {
+        "id": "bill",
+        "number": "bill"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "bill2",
+      "say": "Why it bends is not settled. One idea: it lets the bird reach insect larvae sheltering under stones. Nobody has proved it.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill3",
+      "say": "It runs fast round the stones and pushes its bill in sideways at every step.",
+      "on": [
+       "scoop"
+      ]
+     },
+     "more": {
+      "id": "bill3b",
+      "say": "To collect the insects and larvae hiding there, says an 1873 book.",
+      "on": [
+       "scoop"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "20–21",
+        "unit": "cm",
+        "as": "20 to 21 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "43–71",
+        "unit": "g",
+        "as": "between 43 and 71 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "bill",
+        "label": "Its bill",
+        "other": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For breeding it wants a big braided river: one that keeps shifting and stays clear of weeds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Outside the breeding season it lives on sheltered coasts and shallow estuaries.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1873 book never saw it far from water.",
+      "on": [
+       "beds"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_foraging/p1/s1",
+        "from": "insect larvae"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat2",
+        "word": "food88",
+        "from": "minute crustaceans",
+        "to": "minute crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A shrimp stands for “minute crustaceans”, which are an 1888 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is usually found feeding along shallow channels and round the edges of pools; now and then it takes a small fish.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "eggs",
+         "from": "three in number",
+         "to": "three in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "30–36",
+        "unit": "days",
+        "as": "30 to 36 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a shallow scrape among big stones or sand.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1873 book: the eggs are simply laid among the pebbles, usually of a river bed, with nothing made ready.",
+      "on": [
+       "nest"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg colour: very pale grey with tiny brown spots, hard to tell from the shingle around.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When something comes near its eggs it acts as if in distress and moves off, drawing the intruder away.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In winter it roosts in big flocks, usually standing on one leg.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A pair stays together and returns, year after year, to its old territory.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "NZ-region-north-island",
+       "NZ-region-south-island"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "spread88",
+       "from": "in both the North and South Islands",
+       "to": "in both the North and South Islands"
+      }
+     },
+     {
+      "area": "NZ-CAN",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "where",
+       "from": "the Plains of Canterbury",
+       "to": "the Plains of Canterbury",
+       "also": [
+        "young10"
+       ]
+      },
+      "why": {
+       "id": "map2w",
+       "say": "a young bird, probably about ten days out of the egg, was got on the bed of the Rakaia, a river that crosses these plains",
+       "on": [
+        "young10",
+        "where"
+       ]
+      }
+     },
+     {
+      "area": "NZ-BOP",
+      "kind": "winters",
+      "word": {
+       "id": "map3",
+       "word": "north88",
+       "from": "in the Bay of Plenty",
+       "to": "in the Bay of Plenty"
+      },
+      "why": {
+       "id": "map3w",
+       "quote": "north88",
+       "from": "particularly plentiful",
+       "to": "winter months"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "north88",
+       "from": "the mouth of the Kaipara",
+       "to": "the mouth of the Kaipara"
+      },
+      "why": "the mouth of a water, not a land; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "north88",
+       "from": "the Manukau basin",
+       "to": "the Manukau basin"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "north88",
+       "from": "the ocean-beach between Waikanae and Wanganui",
+       "to": "the ocean-beach between Waikanae and Wanganui"
+      },
+      "why": "a beach between two places; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "south88",
+       "from": "Queen Charlotte’s Sound",
+       "to": "Queen Charlotte’s Sound"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "south88",
+       "from": "all the snow-rivers that find their outlet eastward",
+       "to": "all the snow-rivers that find their outlet eastward"
+      },
+      "why": "rivers, not a land"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "where",
+       "from": "the shingly bed of the Rakaia",
+       "to": "the shingly bed of the Rakaia"
+      },
+      "why": "a river bed; the land the book names with it, the Plains of Canterbury, is drawn"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The 1873 book names a river, the Rakaia, which crosses the Plains of Canterbury. The two islands and the bay are named in the newer edition of the book (1888).",
+    "on": [
+     "where",
+     "spread88",
+     "north88"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere but New Zealand.",
+      "on": [
+       "wd:P183",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It breeds in the South Island, on rivers of Canterbury and Otago.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Around late December to early February it leaves for harbours of the North Island; in August it flies back south.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5",
+       "wp:Distribution_and_habitat/p1/s6",
+       "wp:Ecology/p1/s5"
+      ]
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from an 1873 book and its newer edition of 1888. Otago is marked as a breeding land for a sentence of Wikipedia’s, which the line below rests on too.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "rng2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZ-OTA",
+     "kind": "breeds",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Otago"
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Birds once, before the increase",
+        "stat": {
+         "id": "pop-1940",
+         "fig": "2,000",
+         "unit": "birds",
+         "as": "around 2000 birds",
+         "on": [
+          "wp:Conservation_status/p2/s2"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Birds today",
+        "stat": {
+         "id": "pop-now",
+         "fig": "5,000",
+         "unit": "birds",
+         "as": "around 5000 individuals",
+         "on": [
+          "wp:Ecology/p1/s6"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Protected in 1940. “Today” and “current” are the source’s own words; neither sentence names a year for the 5,000."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Animals that people brought in are a serious threat to it: stoats, ferrets, weasels and hedgehogs among them.",
+      "on": [
+       "wp:Predators_and_threats/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Floods at nesting time, weeds spreading over the shingle and vehicles on the river beds add to the danger.",
+      "on": [
+       "wp:Predators_and_threats/p1/s2",
+       "wp:Predators_and_threats/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It now holds only about 60% of what is thought to be its old range.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When it runs, its legs, seen from the side, seem to spin like the spokes of a wheel.",
+      "on": [
+       "wheel"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the 1800s its numbers fell because museums collected it for its strange bill.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 1862 a Mr. Gray wrote that the bent bill was only a fault, and that most of these birds had straight bills.",
+      "on": [
+       "deform"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "The 1873 book says his words about straight bills seem to have been a guess.",
+      "on": [
+       "deform"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its Māori name is ngutuparore.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1888 book gives its native name as Ngutupare.",
+      "on": [
+       "native"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Two French naturalists, Quoy and Gaimard, made it known to science; they obtained it on a French expedition of 1826–29.",
+      "on": [
+       "first",
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The old books call it the Wry-billed Plover.",
+      "on": [
+       "H:s",
+       "H:s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The black breast band is plainer on the right side of the bird, an 1873 book found.",
+   "on": [
+    "band"
+   ],
+   "why": "surprising, but one writer’s finding on his own specimens; Wikipedia does not repeat it"
+  },
+  {
+   "say": "Chicks fledge after about 35 days and are on their own at once.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "a plain figure; it belongs under Nesting if that part is given a fifth line"
+  },
+  {
+   "say": "A writer in the 1873 book thought its shut bill would make a tube.",
+   "on": [
+    "syringe"
+   ],
+   "why": "a guess of 1873, not a fact about the bird"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Wrybill”, the revision of 17 May 2026: no sentence gives one. Wikidata, item Q901136, as it stood on 20 November 2026: no wingspan. Buller, 1873, pp. 216–220, and Buller, 1888, vol. 2, pp. 9–10: the folded wing only (“wing, from flexure, 4·75”)."
+  }
+ ],
+ "doubts": [
+  "The clutch: Wikipedia says two eggs, the 1873 book three. The page shows two (the rule: the newer source wins a figure of the living bird) and sets the book’s three right under it.",
+  "“Birds now”: about 5,000 is Wikipedia’s “current population” in a revision of 17 May 2026; the sentence names no year.",
+  "The Māori name: Wikipedia writes ngutuparore, the 1888 book Ngutupare. The page gives both, each with its source.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; Wikipedia’s article says “vulnerable” too and names no year in its text.",
+  "When it was described: the 1873 book’s list of names gives 1830 for Quoy and Gaimard’s name, Wikipedia says they described it in 1832. The page gives no year for it.",
+  "Wikidata’s only mass for this bird is 11.4 gram, marked “birth weight”; it is not shown.",
+  "Wikidata gives an incubation of 33 days and names the Handbook of the Birds of the World as its source: the printed forerunner of the Cornell Lab’s Birds of the World, which this site links and never copies. The figure is not shown (it lies inside Wikipedia’s 30 to 36 days); the generator refuses a statement with such a source.",
+  "The map is the book’s (1873 and 1888): both islands, Canterbury as “Breeds”, the Bay of Plenty as “Winters”. Otago is added as “Breeds” for Wikipedia’s sentence that names it (S1); the winter harbours of the North Island are not named as lands the map has and stay in words."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s1",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  }
+ ]
+}

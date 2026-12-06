@@ -1,0 +1,1021 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Plectrophenax nivalis",
+ "common": "Snow Bunting",
+ "card": {
+  "id": 222,
+  "common": "Snow Bunting",
+  "set": "european",
+  "points": 5.0,
+  "wingspan_cm": 35,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Male snow buntings fly north early to find suitable nesting sites in the harsh Arctic climate.",
+  "power": "When another player tucks a [card] for any reason, tuck 1 [card] from your hand behind this bird, then draw 1 [card] at the end of their turn.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 411,
+   "page": "225",
+   "lines": [
+    [
+     411,
+     2
+    ],
+    [
+     411,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "225",
+     "text_layer": "THE SNOW-BUNTING. Plectrophenax nivalis (Linnaeus).",
+     "text": "THE SNOW-BUNTING. Plectróphenax nivális (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Plectrophenax nivalis (Linnaeus)",
+       "scan": "Plectróphenax nivális (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Snow-Bunting”, Plectrophenax nivalis (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n410/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "visitor",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 411,
+   "page": "225",
+   "lines": [
+    [
+     411,
+     4
+    ],
+    [
+     411,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "225",
+     "text_layer": "The Snow-Bunting is principally a cold-weather visitor to the British Islands, frequenting the Shetlands from September onward, though seldom reaching the east coast of England until October, and generally returning northwards in March or April.",
+     "text": "The Snow-Bunting is principally a cold-weather visitor to the British Islands, frequenting the Shetlands from September onward, though seldom reaching the east coast of England until October, and generally returning northwards in March or April.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n410/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n410/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "north",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 411,
+   "page": "225",
+   "lines": [
+    [
+     411,
+     18
+    ],
+    [
+     411,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "225",
+     "text_layer": "In the Faeroes many Snow-Buntings breed, and in winter they are abundant there, as they are throughout the year in Iceland; while northward. Col. Feilden found them nesting on Grinell Land in 82° 33' N.",
+     "text": "In the Færoes many Snow-Buntings breed, and in winter they are abundant there, as they are throughout the year in Iceland; while northward, Col. Feilden found them nesting on Grinell Land in 82° 33' N.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      },
+      {
+       "text_layer": "northward. Col.",
+       "scan": "northward, Col."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n410/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n410/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "arctic",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 411,
+   "page": "225",
+   "lines": [
+    [
+     411,
+     21
+    ],
+    [
+     412,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "225",
+     "text_layer": "In Spitsbergen, Franz Josef Land, Novaya Zemlya, Siberia, and the Arctic regions generally, this species is widely distributed in summer; migrating southwards in winter to Georgia",
+     "text": "In Spitsbergen, Franz Josef Land, Novaya Zemlya, Siberia, and the Arctic regions generally, this species is widely distributed in summer; migrating southwards in winter to Georgia",
+     "differences": []
+    },
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "in North America, Japan, Northern China, Turkestan, South Russia, the shores of the Mediterranean, Malta, Northern Africa, and occasionally to the Azores.",
+     "text": "in North America, Japan, Northern China, Turkestan, South Russia, the shores of the Mediterranean, Malta, Northern Africa, and occasionally to the Azores.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n410/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n410/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "europe",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     3
+    ],
+    [
+     412,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "It is of annual occurrence as far as the central portions of Europe, but its visits south of the Alps are exceptional.",
+     "text": "It is of annual occurrence as far as the central portions of Europe, but its visits south of the Alps are exceptional.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     6
+    ],
+    [
+     412,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "Near the southern extremity of its breeding-range the Snow- Bunting builds in the \" screes \" or stony sides of mountains, but in the Fseroes, Spitsbergen, and the high north, the nest is often but little above sea-level, generally in some crevice behind or under rocks and boulders, or among the piles of drift-wood which fringe the shores of the Arctic Sea, though sometimes fully exposed.",
+     "text": "Near the southern extremity of its breeding-range the Snow-Bunting builds in the “screes” or stony sides of mountains, but in the Færoes, Spitsbergen, and the high north, the nest is often but little above sea-level, generally in some crevice behind or under rocks and boulders, or among the piles of drift-wood which fringe the shores of the Arctic Sea, though sometimes fully exposed.",
+     "differences": [
+      {
+       "text_layer": "Snow- Bunting",
+       "scan": "Snow-Bunting"
+      },
+      {
+       "text_layer": "\" screes \"",
+       "scan": "“screes”"
+      },
+      {
+       "text_layer": "Fseroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     13
+    ],
+    [
+     412,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "the 4-6 eggs",
+     "text": "the 4–6 eggs",
+     "differences": [
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     17
+    ],
+    [
+     412,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "In summer both young and old feed principally on mosquitoes and other insects, but in autumn and winter they live on seeds, and do some damage to newly-sown corn.",
+     "text": "In summer both young and old feed principally on mosquitoes and other insects, but in autumn and winter they live on seeds, and do some damage to newly-sown corn.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "song",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     15
+    ],
+    [
+     412,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "While the female is sitting the male utters a low and melodious warble, often hovering in the air; the call-note is a long-drawn tsee.",
+     "text": "While the female is sitting the male utters a low and melodious warble, often hovering in the air; the call-note is a long-drawn tsee.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "runs",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     20
+    ],
+    [
+     412,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "On the ground the Snow-Bunting runs with rapidity; it also hops, and has frequently been observed to perch on trees.",
+     "text": "On the ground the Snow-Bunting runs with rapidity; it also hops, and has frequently been observed to perch on trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     22
+    ],
+    [
+     412,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "The adult male in breeding-plumage has the mantle, inner secondaries, terminal part of primaries, and the six central tailfeathers, black; the rest of the plumage mostly white",
+     "text": "The adult male in breeding-plumage has the mantle, inner secondaries, terminal part of primaries, and the six central tail-feathers, black; the rest of the plumage mostly white",
+     "differences": [
+      {
+       "text_layer": "tailfeathers",
+       "scan": "tail-feathers"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 250 %, the mark after “primaries” has a short tail; it is a comma",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "terminal part of primaries, and the six",
+        "picture_has": "terminal part of primaries. and the six",
+        "class": "punctuation"
+       }
+      ],
+      "note": "In the picture the mark after 'primaries' is a round dot with no visible tail, unlike the clear commas after 'mantle,' and 'secondaries,' nearby. A lower-case 'and' follows, so it may be a comma whose tail failed to print; as seen it reads as a full stop. All other characters agree.",
+      "then": "kept: enlarged to 250 %, the mark after “primaries” has a short tail; it is a comma",
+      "words": "The adult male in breeding-plumage has the mantle, inner secondaries, terminal part of primaries, and the six central tail-feathers, black; the rest of the plumage mostly white"
+     }
+    ]
+   }
+  },
+  {
+   "id": "figured",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     28
+    ],
+    [
+     412,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "In autumn the bird (as figured) has the feathers of the upper parts broadly edged with pale chestnut, and the bill yellow with a black tip",
+     "text": "In autumn the bird (as figured) has the feathers of the upper parts broadly edged with pale chestnut, and the bill yellow with a black tip",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     25
+    ],
+    [
+     412,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "Length 6\"65 in.",
+     "text": "Length 6·65 in.",
+     "differences": [
+      {
+       "text_layer": "6\"65",
+       "scan": "6·65"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "6·65",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "16.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wing",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     25
+    ],
+    [
+     412,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "wing 4'4 in.",
+     "text": "wing 4·4 in.",
+     "differences": [
+      {
+       "text_layer": "4'4",
+       "scan": "4·4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "4·4",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "11.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "scotland",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 411,
+   "page": "225",
+   "lines": [
+    [
+     411,
+     7
+    ],
+    [
+     411,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "225",
+     "text_layer": "For more than a century, however, pairs had been noticed in summer on several of the higher mountains of the Scottish mainland, where they undoubtedly bred, but it was not until July 1886 that Messrs. Peach and Hinxman discovered the nest and young in Sutherland.",
+     "text": "For more than a century, however, pairs had been noticed in summer on several of the higher mountains of the Scottish mainland, where they undoubtedly bred, but it was not until July 1886 that Messrs. Peach and Hinxman discovered the nest and young in Sutherland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n410/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n410/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lining",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     11
+    ],
+    [
+     412,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "It is formed of dry grass and moss, lined with a few hairs and many feathers — especially those of the Ptarmigan",
+     "text": "It is formed of dry grass and moss, lined with a few hairs and many feathers—especially those of the Ptarmigan",
+     "differences": [
+      {
+       "text_layer": "feathers — especially",
+       "scan": "feathers—especially"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tawny",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     30
+    ],
+    [
+     412,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "in this state it has been called the \"Tawny Bunting.\"",
+     "text": "in this state it has been called the “Tawny Bunting.”",
+     "differences": [
+      {
+       "text_layer": "\"Tawny Bunting.\"",
+       "scan": "“Tawny Bunting.”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "winter",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     31
+    ],
+    [
+     412,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "In winter the chestnut margins are abraded and are succeeded by white.",
+     "text": "In winter the chestnut margins are abraded and are succeeded by white.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 412,
+   "page": "226",
+   "lines": [
+    [
+     412,
+     26
+    ],
+    [
+     412,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "226",
+     "text_layer": "In the female the head and neck are streaked with greyishblack, and the upper parts are dull black, except the secondaries, which are chiefly white.",
+     "text": "In the female the head and neck are streaked with greyish-black, and the upper parts are dull black, except the secondaries, which are chiefly white.",
+     "differences": [
+      {
+       "text_layer": "greyishblack",
+       "scan": "greyish-black"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n411/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "plate": {
+   "fig": "saunders-p225",
+   "heads": [
+    "s"
+   ],
+   "items": [
+    "figured"
+   ]
+  },
+  "opening": "visitor",
+  "compare": [
+   {
+    "what": "Food",
+    "card": "food",
+    "items": [
+     "food"
+    ]
+   },
+   {
+    "what": "Nest",
+    "card": "nest",
+    "items": [
+     "nest"
+    ]
+   },
+   {
+    "what": "Eggs",
+    "card": "eggs",
+    "items": [
+     "eggs"
+    ]
+   },
+   {
+    "what": "Continents",
+    "card": "continents",
+    "items": [
+     "arctic",
+     "europe"
+    ]
+   }
+  ],
+  "eats": {
+   "items": [
+    "food"
+   ]
+  },
+  "built": {
+   "items": [
+    "look",
+    "runs",
+    "song"
+   ],
+   "numbers": {
+    "items": [
+     "len",
+     "wing"
+    ]
+   }
+  },
+  "lives": {
+   "items": [
+    "visitor",
+    "north",
+    "arctic",
+    "europe"
+   ]
+  },
+  "name": {
+   "heads": [
+    "s"
+   ]
+  },
+  "new_layout": {
+   "all": {
+    "items": [
+     "visitor",
+     "north",
+     "arctic",
+     "europe",
+     "nest",
+     "eggs",
+     "food",
+     "song",
+     "runs",
+     "look",
+     "figured",
+     "len",
+     "wing",
+     "scotland",
+     "lining",
+     "tawny",
+     "winter",
+     "female"
+    ]
+   }
+  }
+ },
+ "left_out": [
+  {
+   "part": "wingspan",
+   "why": "the book gives the length and the wing, not the spread of the wings"
+  },
+  {
+   "part": "map",
+   "why": "no map: the book gives the range as a region, in the words shown here; the lands it names beside that are parts, limits and single places of it, and a map tinting only those would show them and not the range. A region is not drawn: only lands a book names are tinted",
+   "item": "arctic",
+   "words": "the Arctic regions generally"
+  }
+ ],
+ "dropped": [],
+ "uses": [
+  "figured",
+  "visitor",
+  "food",
+  "nest",
+  "eggs",
+  "arctic",
+  "europe",
+  "look",
+  "runs",
+  "song",
+  "len",
+  "wing",
+  "north",
+  "scotland",
+  "lining",
+  "tawny",
+  "winter",
+  "female"
+ ]
+}

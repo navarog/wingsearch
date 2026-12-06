@@ -1,0 +1,1434 @@
+#!/usr/bin/env python3
+"""sections.py: the bird side laid out in sections, on the generator of the twenty pages (make.py).
+
+    python3 -I sections.py        writes, into the folder above the build (or SECTIONS_OUT_DIR): sections/<slug>.html,
+                                  sections/map/<bird>.json, sections/measures.json, FACTS.tsv, PAGE-TEXTS.tsv;
+                                  and page/sections/labels-seen.txt
+
+make.py is not changed and still makes the twenty pages of the first layout. This file makes a page in
+sections for every bird that has a spec in sections/specs/, with make.py's own pieces: its statements and
+their boxes, its bars and rulers, its pictures, its map block (make.Bird.part_lives, as it is) and its fonts.
+
+A page in sections rests on four kinds of source, and every line or tile names its own:
+
+    a book          an entry of the proved data, as on the first pages (say, quote, word, number)
+    Wikipedia       a sentence of the pinned revision of the bird's article:  "on": ["wp:<section>/p<n>/s<n>"]
+    Wikidata        a statement of the pinned copy of the bird's item:        "on": ["wd:P141"]
+    the game card   a value of the card, from the site's own data:            "on": ["card:nest"]
+
+Statements a page in sections has besides make.py's five:
+
+    fig     a figure read in a Wikipedia sentence, with the words it stands in there ("as"): {"fig": "34–58", "unit": "cm", "as": "34 to 58 cm"}
+    wd      a value of a Wikidata statement, in Wikidata's words:                           {"wd": "P141"}
+    wpw     a word or a few of a Wikipedia sentence, exactly (under a food sign):           {"wpw": "wp:…", "from": "…", "to": "…"}
+    wpq     words of a Wikipedia sentence, exactly, shown as Wikipedia's: a block under CC BY-SA 4.0
+    card    what the game card prints:                                                      {"card": "nest"}
+
+The parts of a page stand in one order on every page (ORDER); a page leaves out a part it has nothing sourced
+for, may give a part its own title, and opens with one part of its own choice, the lead. The map is the one
+make.py builds. A page in sections is built only on the map base that draws no border: this file refuses
+the other one.
+
+Standard library only. No request. The pages are static: no script, everything inside the file.
+"""
+import base64
+import csv
+import hashlib
+import math
+import html
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+WS = os.path.dirname(HERE)
+TOOLS = os.path.join(WS, 'tools')
+SPECS = os.path.join(HERE, 'sections', 'specs')
+
+# The map tools and the map base are the build's own: tools/map_rule.py, and the base that draws no border in the
+# folder `map` beside the build (where make.py looks for it too, when the build stands beside its pages).
+# BIRD_MAP_TOOLS names another folder that holds a map_rule.py to draw with, and BIRD_MAP_DIR another base.
+_map_tools = os.environ.get('BIRD_MAP_TOOLS') or ''
+if not _map_tools and os.path.isfile(os.path.join(os.path.dirname(WS), 'map', 'areas.json')):
+    os.environ.setdefault('BIRD_MAP_DIR', os.path.join(os.path.dirname(WS), 'map'))
+if _map_tools:
+    _map_tools = os.path.abspath(_map_tools)
+    os.environ.setdefault('BIRD_MAP_DIR', os.path.join(os.path.dirname(_map_tools), 'map'))
+    sys.path.insert(0, _map_tools)
+    import map_rule  # noqa: E402,F401  (imported first, so that make.py draws with this one)
+    sys.path.remove(_map_tools)
+sys.path.insert(0, HERE)
+import make  # noqa: E402
+sys.path.insert(0, TOOLS)
+import overlap  # noqa: E402
+import wikidata_entity  # noqa: E402
+import wikipedia_read  # noqa: E402
+
+E = html.escape
+map_rule = make.map_rule
+SOURCES = make.read_json(os.path.join(TOOLS, 'sections-sources.json'))['files']
+SOURCES_DIR = os.environ.get('BIRD_SIDE_SOURCES') or os.path.join(WS, 'sources')
+LINKS = make.read_json(os.path.join(HERE, 'sections', 'links.json'))
+READINGS = make.read_json(os.path.join(HERE, 'sections', 'readings.json'))['readings']
+# the readings of the birds that came after the first three: one file per bird (page/sections/readings/<scientific name>.json)
+_per_bird = os.path.join(HERE, 'sections', 'readings')
+if os.path.isdir(_per_bird):
+    for _f in sorted(os.listdir(_per_bird)):
+        if _f.endswith('.json'):
+            READINGS = READINGS + make.read_json(os.path.join(_per_bird, _f))['readings']
+# A reading is held to the very words read: the line, then the words it rests on. The record keeps the SHA-256 of
+# those words (“key_sha256”), the line, and where its grounds stand, never the grounds themselves: a ground may be a
+# sentence of Wikipedia's, and no file of this build but the pinned article holds one (ruled 5 Dec 2026, S9).
+# (A file written while a page is under way may still carry the words themselves as “key”; it is hashed here.)
+READ = {}
+for _r in READINGS:
+    READ[(_r['bird'], _r.get('key_sha256') or hashlib.sha256(_r['key'].encode('utf-8')).hexdigest())] = _r   # the last reading of these very words
+# What every font file a page may carry holds, from the file's own character map (tools/sections_fonts.py writes the list).
+FONTS = make.read_json(os.path.join(HERE, 'sections', 'fonts', 'fonts.json'))['files']
+MORE_LETTERS = [('sections/fonts/jost-latin-ext-wght-normal.woff2', 'normal'), ('sections/fonts/jost-latin-ext-wght-italic.woff2', 'italic')]
+FONTS_PLACE = '/*the fonts*/'
+# a picture held against its word by a reader who saw the picture first: (icon, word) -> the reading
+ICON_READINGS = {(r['icon'], r['word']): r for r in make.read_json(os.path.join(HERE, 'sections', 'icon-readings.json'))['readings']}
+
+# The parts, in the one order every page keeps, each with its usual title and the sign beside its heading: an
+# icon the build already holds (page/icons.json), or none. No heading has a sign today: of the nine signs tried
+# from the icons the build holds, a reader who saw each picture before its word said three do not fit (a tape
+# beside “Its size”, a feather beside “Behaviour”, a hand beside “Conservation”) and one fits only some birds
+# (a pine beside “Habitat”); the build holds no better picture for them, and this work draws none
+# (sections/icon-readings.json; RULES-SECTIONS.md, DECISION S5). A sign set here is shown only on a reader's
+# “fits” or “stand-in” for that icon beside that title.
+ORDER = ['lead', 'size', 'habitat', 'food', 'nesting', 'behaviour', 'range', 'conservation', 'fun', 'names']
+PARTS = {
+    'lead': ('', None),
+    'size': ('Its size', None),
+    'habitat': ('Habitat', None),
+    'food': ('Food', None),
+    'nesting': ('Nesting', None),
+    'behaviour': ('Behaviour', None),
+    'range': ('Range', None),
+    'conservation': ('Conservation', None),
+    'fun': ('Fun facts', None),
+    'names': ('Its names', None),
+    'sources': ('Sources', None),
+}
+WIDE = {'lead', 'size', 'range', 'fun'}          # these take the whole width of the grid at a desk's width
+RULER_ENDS = [10, 25, 50, 90, 100, 150, 200, 250, 300, 400, 500, 1000, 1500, 2000, 2500, 5000, 10000, 15000, 20000, 25000, 50000, 100000, 250000, 500000, 1000000]
+MAP_DRAWS_NO_BORDERS = make.MAP_DRAWS_NO_BORDERS    # the first sentence of the box “About this map”: make.py's, the same on every page
+# What a Red List status means, in one line. The page's own words: no source that this work may ask states
+# the categories (RULES-SECTIONS.md, DECISION S4). The key is Wikidata's word for the status.
+STATUS_MEANS = {
+    'least concern': 'Least Concern: the Red List’s name for a species that is not threatened, and not close to it.',
+    'near threatened': 'Near Threatened: the Red List’s name for a species that is not threatened now, but close to it.',
+    'vulnerable': 'Vulnerable: the Red List’s name for a species at high risk of dying out in the wild.',
+    'endangered': 'Endangered: the Red List’s name for a species at very high risk of dying out in the wild.',
+    'critically endangered': 'Critically Endangered: the Red List’s name for a species at extremely high risk of dying out in the wild.',
+}
+STATUS_READ_NOTE = 'The status is read from Wikidata alone; this site has not read the Red List itself.'
+# which words of a page are under which licence: one line of the sources, in two forms (with and without a block of Wikipedia's words).
+# Both end with the sentence on a book's own words: a page quotes an old book in quotation marks here and there (“three in
+# number”, a caption, a place on the map), and those words are the book's, not this site's wording.
+BOOKS_OWN_WORDS = 'Words in quotation marks are an old book’s own, unless the page marks them as Wikipedia’s; the books are in the public domain.'
+LICENCE_NOTE = {
+    True: ('Words in a box marked “Wikipedia · CC BY-SA 4.0” are Wikipedia’s own and stay under that licence; so do the few words of '
+           'Wikipedia’s quoted behind an “i”, in the map’s legend or under a food picture. ' + BOOKS_OWN_WORDS + ' Every other line is '
+           'this site’s own wording of a fact. Wikipedia’s sentences are not copied here: an “i” names the place in the article and links to it.'),
+    False: (BOOKS_OWN_WORDS + ' Every other line of this page is this site’s own wording of a fact. Wikipedia’s sentences are not copied here: '
+            'an “i” names the place in the article and links to it. The few words of Wikipedia’s quoted behind an “i”, in the map’s legend '
+            'or under a food picture are Wikipedia’s own, under CC BY-SA 4.0.'),
+}
+# under the place of a sentence, in every box that rests on Wikipedia
+WP_NOT_COPIED = 'The sentence is not copied here. Wikipedia’s text is under CC BY-SA 4.0.'
+MOST_WORDS_OF_A_FIGURE = 8                       # how a figure is written in its sentence: the number, its unit, its hedge, and no more
+SITE_LINE = 'Bars and rulers are drawn by code from the numbers above.'
+# The Cornell Lab's sites, and the printed forerunner of one of them: linked, never copied. A statement of Wikidata's that names one of
+# them as its own source is not shown (RULES-SECTIONS.md, DECISION S6).
+LINK_ONLY = ('Birds of the World', 'All About Birds', 'eBird', 'Cornell Lab', 'Macaulay Library')
+# “fainter”, not “pale”: in the dark theme the end of a bar that shows the larger figure is the dimmer one, and “fainter” is true of both themes
+RULER_TWO_ENDS = 'Where a source gives two figures, the fainter end of a bar or a line shows the larger.'
+STATUS_WHEN = {'edition': 'From the Red List’s edition of %d.', 'published': 'From a source published in %d.', 'retrieved': 'As Wikidata looked it up in %d.'}
+STATUS_FROM = 'Read from Wikidata alone, not from the Red List itself.'
+# S1 (ruled 5 Dec 2026): a sentence of Wikipedia's that names a land the map has may add a fill or take one away. Such a place is
+# marked in the legend as Wikipedia's; “Not here” is a kind of its own, drawn as plain land; the box “About this map” says so.
+MOST_WORDS_OF_A_PLACE = 6     # of Wikipedia's words for one land of the map: its name as the sentence writes it
+MOST_WORDS_OF_PLACES = 20     # and for a row of lands that one sentence names one after the other
+MAP_KIND_NOT_HERE = 'not-here'
+MAP_NOT_HERE = 'Not here'
+MAP_WIKIPEDIAS = 'Wikipedia'
+MAP_WIKIPEDIA_NOTE = ('A place marked “Wikipedia” in the list beside the map is filled, or left unfilled, for a sentence of Wikipedia’s that names it; '
+                      'every other place is filled for an old book’s words. Not here: the sentence says the bird is missing from that land, and the map leaves it plain.')
+# S3 (ruled 5 Dec 2026): Wikidata's status with its year, always; when a sentence of the pinned article states another status or a
+# newer year, both are shown, each with its source. The words a sentence that speaks of a status is known by (the writer of a page
+# must show such a sentence beside Wikidata's status, or say in the spec why not: "status_read").
+STATUS_SENTENCE = re.compile(r'\bIUCN\b|\bRed List\b|\bleast[- ]concern\b|\bnear[- ]threatened\b|\bcritically endangered\b|\bconservation status\b'
+                             r'|\b(?:threatened|endangered) species\b|\b(?:listed|classified|classed|assessed|rated|evaluated|categori[sz]ed|uplisted|downlisted)\b[^.]{0,80}\b(?:vulnerable|endangered|threatened|concern)\b'
+                             # widened after the second reading (finding 4): a body's own words for a listing that the first pattern let through
+                             r'|\bat risk\b|\bspecial concern\b|\bextirpated\b|\b(?:considered|declared|designated|deemed|regarded as)\b[^.]{0,40}\b(?:vulnerable|endangered|threatened)\b'
+                             r'|\b(?:vulnerable|endangered|threatened)\b[^.]{0,60}\b(?:Act|[Ll]ist|Committee|COSEWIC)\b', re.I)
+# The properties of Wikidata's that count things. A value of theirs with a fraction is not shown (count_gate).
+WD_COUNTS = ('P7725',)
+
+
+def whole_number(amount):
+    """Is a quantity of Wikidata's (“+6”, “4.5”) a whole number?"""
+    return float(amount) == int(float(amount))
+
+
+STATUS_ALSO = 'Wikipedia’s article:'
+# A note that says a weight or a wingspan was "not found" is held against the whole pinned article: its sentences, and what
+# stands in its lists, tables, captions and box (tools/wikipedia_read.py: rest). Where the article has the thing, the note
+# says where it stands and that the page does not show it ("stands" in the spec), under the words NOT_SHOWN; it never says
+# "not found". Every such note is read by a second reader against that whole text too (grounds_of).
+NOT_FOUND = 'Looked for, and not found:'
+NOT_SHOWN = 'Not shown:'
+NOT_FOUND_WORDS = {'weight': r'\bweigh(?:s|t|ts|ed|ing)?\b|\bmass\b|\bgrams?\b|\bounces?\b|\d\s?(?:g|kg|oz|lb)\b',
+                   'wingspan': r'\bwing[\s-]?span\b|\bwing[\s-]?spread\b'}
+REST_KIND = {'list': 'a list', 'table': 'a table', 'box': 'the box of the species', 'caption': 'a caption'}
+# The credit of the map in the sources: the first layout's line, or this one where a sentence of Wikipedia's fills or clears a land
+MAP_LINE_WITH_WIKIPEDIA = 'Map: shapes from Natural Earth, public domain; drawn by this site from the books’ words and, where the legend says so, from Wikipedia’s.'
+# Wikipedia's own words in quotation marks on a face carry this line (the sources say: "unless the page marks them as Wikipedia's")
+WIKIPEDIAS_WORDS = 'Wikipedia’s words.'
+# what a second reader is asked of a sentence that speaks of a status and is not shown beside Wikidata's (S3)
+STATUS_NOT_SHOWN = ('Wikidata gives this bird the Red List status “%s” (%s). The sentence of Wikipedia’s given as the ground states no other Red List status of '
+                    'the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.')
+CARD_LINE = 'What the game card prints is named as the card’s; it is the game’s, not a statement about the bird.'
+# how a figure's hedge may be worded on the page (the key), for the hedges a source may use (the values)
+HEDGES = {'about': ['about', 'around', 'roughly', 'approximately'], 'nearly': ['nearly', 'almost', 'close to'], 'over': ['over', 'more than'],
+          'up to': ['up to', 'reaches', 'as many as', 'as much as', 'as long as', 'as large as', 'as heavy as', 'as high as'], 'usually': ['usually', 'generally', 'typically', 'typical'], 'under': ['less than', 'under']}
+NUMBER_WORDS = {'a single': 1, 'single': 1, 'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'nine': 9,
+                'ten': 10, 'eleven': 11, 'twelve': 12}
+UNIT_WORDS = {'cm': ['cm', 'centimetres', 'centimetre', 'centimeters', 'centimeter'], 'g': ['g', 'grams', 'gram'], 'kg': ['kg', 'kilograms', 'kilogram'],
+              'km/h': ['km/h'], 'days': ['days', 'day'], '°': ['degrees'],
+              'eggs': ['eggs', 'egg'], 'egg': ['egg', 'eggs'], 'birds': ['individuals', 'birds'], '%': ['%', 'percent'],
+              'm': ['m', 'metre', 'metres', 'meter', 'meters'], 'years': ['years', 'year'],
+              'mm': ['mm', 'millimetres', 'millimeters'], 'km': ['km', 'kilometres', 'kilometers'], 'pairs': ['pairs', 'pair'], 'weeks': ['weeks', 'week'],
+              'months': ['months', 'month'], 'hours': ['hours', 'hour'], 'broods': ['broods', 'brood'], 'ha': ['ha', 'hectares', 'hectare'],
+              'km²': ['km2', 'km²'], 'subspecies': ['subspecies'], 'species': ['species'], 'young': ['young', 'chicks', 'nestlings'],
+              'acorns': ['acorns'], 'holes': ['holes'], 'trees': ['trees', 'tree'], 'types': ['types', 'type'], 'nests': ['nests', 'nest'],
+              'males': ['males'], 'females': ['females'], 'kHz': ['kHz'], 'songs': ['songs', 'song'], 'notes': ['notes', 'note']}
+WD_UNITS = {'metre': 'm', 'centimetre': 'cm', 'gram': 'g', 'kilogram': 'kg', 'day': 'days'}
+
+
+def span_set(spans):
+    """'U+0041-0043, U+0050' -> {0x41, 0x42, 0x43, 0x50}"""
+    out = set()
+    for r in spans.split(','):
+        lo, _, hi = r.strip()[2:].partition('-')
+        out.update(range(int(lo, 16), int(hi or lo, 16) + 1))
+    return out
+
+
+def spans_of(cps):
+    """{0x41, 0x42, 0x43, 0x50} -> 'U+0041-0043,U+0050', as a style sheet's unicode-range takes it"""
+    out, cps = [], sorted(cps)
+    i = 0
+    while i < len(cps):
+        j = i
+        while j + 1 < len(cps) and cps[j + 1] == cps[j] + 1:
+            j += 1
+        out.append('U+%04X' % cps[i] if i == j else 'U+%04X-%04X' % (cps[i], cps[j]))
+        i = j + 1
+    return ','.join(out)
+
+
+def held(*files):
+    """The characters that every one of these font files holds."""
+    sets = [span_set(FONTS[f]['holds']) for f in files]
+    return set.intersection(*sets)
+
+
+LATIN = held('fonts/jost-latin-wght-normal.woff2', 'fonts/jost-latin-wght-italic.woff2')
+MORE_LATIN = held(*[f for f, _ in MORE_LETTERS]) - LATIN            # the letters the two further files of Jost are asked for
+GREEK = held('fonts/open-sans-greek-wdth75-400-normal.woff2') & set(range(0x370, 0x400))
+SIGNS = held('fonts/bird-side-signs-a.otf') | held('fonts/bird-side-signs-b.otf') | held('fonts/bird-side-signs-c.otf')
+
+
+def page_text(page):
+    """Everything of a page that a browser sets as text: the page without its style sheets and without its tags."""
+    return html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<style>.*?</style>', ' ', page, flags=re.S)))
+
+
+def numbers_in(text):
+    """The numbers a stretch of a sentence holds, in their order: digits (commas dropped) and the number words to twelve."""
+    out = []
+    for m in re.finditer(r'\d[\d,]*(?:\.\d+)?|\b(?:%s)\b' % '|'.join(sorted(NUMBER_WORDS, key=len, reverse=True)), text.lower()):
+        t = m.group(0)
+        out.append(float(NUMBER_WORDS[t]) if t in NUMBER_WORDS else float(t.replace(',', '')))
+    return out
+
+
+def figures_of(fig):
+    """The figure, or the two ends, of a figure as a page shows it: “184”, “34–58”, “1,500–2,000”."""
+    return [float(x.replace(',', '')) for x in fig.split('–')]
+
+
+def few(words, most=4):
+    """The first words of a row of Wikipedia's, for a message: a refusal is written into records that are handed over, and
+    no such record holds a sentence of Wikipedia's (S9)."""
+    w = words.split()
+    return ' '.join(w[:most]) + (' …' if len(w) > most else '')
+
+
+def label_measure(text, sentences):
+    """The measure of a title, a name or a note against Wikipedia's sentences (tools/overlap.py), and whether it is close."""
+    m = overlap.measure(text, sentences)
+    m['close'] = m['run'] >= overlap.RUN_LIMIT or (m['words'] >= overlap.RUN_LIMIT and m['share'] >= overlap.SHARE_LIMIT) or (
+        m['words'] >= overlap.IN_ORDER_FROM and m['in_order'] >= overlap.IN_ORDER_LIMIT)
+    return m
+
+
+def reading_key(line, grounds):
+    """What a second reader was given for a plain sentence: the line and the words it rests on, as one string."""
+    return line + ' ⟵ ' + ' ¦ '.join(grounds)
+
+
+class SBird(make.Bird):
+    def __init__(self, name):
+        super().__init__(name)                       # the data, and the spec of the first layout (its sheet, its works)
+        first = self.spec
+        self.first_lives = first.get('lives')        # the first layout's map and the line under its legend
+        self.spec = make.read_json(os.path.join(SPECS, name + '.json'))
+        self.slug = self.spec['slug']
+        self.spec.setdefault('works', first['works'])
+        if first.get('cite_every_page'):
+            self.spec.setdefault('cite_every_page', True)
+        self.sheet = None
+        src = self.spec['sources']
+        self.wp_file = 'sections/wikipedia/%s.html' % src['wikipedia']
+        self.wp = wikipedia_read.read(os.path.join(SOURCES_DIR, self.wp_file))
+        self.wp_sentences = {k: v['text'] for k, v in self.wp['sentences'].items()}
+        self.wd_files = ['sections/wikidata/%s.json' % src['wikidata'], 'sections/wikidata/%s.html' % src['wikidata']]
+        self.wdr = wikidata_entity.read(*[os.path.join(SOURCES_DIR, f) for f in self.wd_files])
+        self.measures = {}           # fact id -> the overlap measure of a line that rests on Wikipedia
+        self.signs = []              # the icons of the headings, for the credit
+        self.food_icons = []
+        self.pictures = []           # every picture shown with the word it stands under or beside, and the reader's verdict
+        self.cc_blocks = 0
+        self.figs = {}               # fact id -> (the figures, the unit) of every fig, number and wd quantity: for the rulers
+        self.notes = []              # the lines under a ruler, under food signs or under the map that say something of the facts beside them
+        self.named = set()           # the titles and names already noted for PAGE-TEXTS.tsv
+        self.said = []               # the titles and names a spec gives that say something of this bird, each with the statements it stands over: for the second reader
+        self.two_ends = set()        # the parts in which the line on the pale end of a bar already stands
+        self.more_letters = False    # whether the page has a letter the first layout's fonts do not hold (“ā”)
+        self.part = ''
+        self.icons_wanted = []       # pictures no reader has held against their word yet (only with SECTIONS_ICONS_UNREAD)
+        self.map_wiki = []           # the fills and the missing lands that rest on a sentence of Wikipedia's (S1)
+        self.status_reads = []       # the sentences that speak of a status and are not shown beside Wikidata's, as a second reader is asked of each (S3)
+        self.map_reads = []          # each of them as a second reader is given it: the land, what the map does with it, the words, the sentence
+        self.in_legend = False       # the statement being written stands in the map's legend
+        self.measured = []           # every title, name and note with its measure against Wikipedia's sentences (note 17 of the second reading)
+
+    # ---- the fonts ----
+    def letters(self, text):
+        """Every character of the page's text must be held by a font the page carries; a character none holds would be
+        drawn by a font of the reader's device, or put together from parts (an “a” and a loose macron for “ā”).
+        Says whether the page needs the two further files of Jost."""
+        more = False
+        for ch in sorted(set(text)):
+            cp = ord(ch)
+            if cp <= 0x20 or cp in LATIN or cp in GREEK or cp in SIGNS:
+                continue
+            if cp not in MORE_LATIN:
+                raise SystemExit('%s: the character “%s” (U+%04X) is held by no font a page may carry (page/sections/fonts/fonts.json)' % (self.name, ch, cp))
+            more = True
+        return more
+
+    def fonts_css(self):
+        css = super().fonts_css()
+        if not self.more_letters:
+            return css
+        for rel, style in MORE_LETTERS:              # after the Latin faces: for a character both could be asked for, the later rule is the one a browser takes
+            with open(os.path.join(HERE, rel), 'rb') as fh:
+                data = fh.read()
+            if hashlib.sha256(data).hexdigest() != FONTS[rel]['sha256']:
+                raise SystemExit('%s is not the listed file (page/sections/fonts/fonts.json)' % rel)
+            css += ("@font-face{font-family:Jost;font-style:%s;font-weight:100 900;font-display:block;unicode-range:%s;src:url(data:font/woff2;base64,%s) format('woff2')}"
+                    % (style, spans_of(MORE_LATIN), base64.b64encode(data).decode()))
+        return css
+
+    # ---- sources other than the books ----
+    def wp_day(self):
+        m = re.search(r'last edited on (\d+ \w+ \d{4})', self.wp['last_edited'])
+        return m.group(1) if m else ''
+
+    def wd_day(self):
+        return make.day_words(self.wdr['modified'])
+
+    def wp_place(self, e):
+        """Where a sentence of the pinned revision stands, in words: the article, the section, the paragraph, the sentence, the day."""
+        return 'Wikipedia, “%s”, %s, paragraph %d, sentence %d, as the article stood on %s.' % (
+            self.wp['title'], ('section “%s”' % e['heading']) if e['heading'] else 'the opening', e['paragraph'], e['sentence'], self.wp_day())
+
+    def entry(self, ref):
+        if ref.startswith('wp:'):
+            s = self.wp['sentences'].get(ref[3:])
+            if s is None:
+                raise SystemExit('%s: the pinned revision of “%s” has no sentence %s' % (self.name, self.wp['title'], ref[3:]))
+            return dict(s, ref=ref, kind='wikipedia')
+        if ref.startswith('wd:'):
+            return {'ref': ref, 'kind': 'wikidata', 'st': wikidata_entity.statement(self.wdr, ref[3:])}
+        if ref.startswith('card:'):
+            if ref[5:] not in self.data['card']:
+                raise SystemExit('%s: the card data has no “%s”' % (self.name, ref[5:]))
+            return {'ref': ref, 'kind': 'card', 'key': ref[5:], 'value': self.data['card'][ref[5:]]}
+        return super().entry(ref)
+
+    def ground(self, ref):
+        """The words a reference stands for, as a second reader is given them."""
+        e = self.entry(ref)
+        if e['kind'] == 'wikipedia':
+            return e['text']
+        if e['kind'] == 'wikidata':
+            return self.wd_line(e['st']) + ' ' + self.wd_ref_line(e['st'])
+        if e['kind'] == 'card':
+            return 'The game card: %s: %s.' % (e['key'], e['value'])
+        return '%s [%s%s]' % (make.words(e), make.cite_long(e['volume'], e.get('page')), ('; ' + e['of']) if e.get('of') else '')
+
+    def wd_value(self, st):
+        """A Wikidata value as a page shows it: a quantity with the unit's short form, an item's words."""
+        if st['kind'] == 'quantity':
+            return '%s %s' % (st['amount'], WD_UNITS.get(st['unit'], st['unit']))
+        return st['value']
+
+    def wd_line(self, st):
+        marks = ('; marked: ' + '; '.join('%s: %s' % (q['property'], q['value']) for q in st['qualifiers'])) if st['qualifiers'] else ''
+        return 'Wikidata’s item of the bird (%s) says: %s: %s%s.' % (self.wdr['item'], st['property'], st['value'], marks)
+
+    def wd_ref_line(self, st):
+        if not st['referenced']:
+            return 'Wikidata names no source for it.'
+        return 'Wikidata names its source: %s.' % wikidata_entity.reference_words(st)
+
+    def passage_html(self, ref):
+        e = self.entry(ref)
+        if e['kind'] == 'wikipedia':
+            # The place of the sentence and a link to it. The sentence itself is not shown: a page takes facts from
+            # Wikipedia, not its text (RULES-SECTIONS.md, section 4; DECISION S9). The record keeps the sentence.
+            shown = self.wp_place(e)
+            place = self.T('data-source', 'wikipedia', shown, 'wikipedia: the title, the section, the paragraph, the sentence and the day of the pinned revision (tools/wikipedia_read.py)',
+                           'p', 'looked', more=' data-of="%s"' % E(ref))
+            return ''.join([self.L('Where Wikipedia says it', 'p', 'kicker'), place,
+                            '<p class="src">%s <a href="%s" data-label>%s</a></p>' % (
+                                self.L(WP_NOT_COPIED), E(self.wp['permalink'] + (('#' + e['section']) if e['section'] != 'lead' else '')),
+                                E(self._label('Read it in this revision')))])
+        if e['kind'] == 'wikidata':
+            st = e['st']
+            made = 'wikidata: made from the pinned entity data and item page (tools/wikidata_entity.py)'
+            src = self.T('data-source', 'wikidata', 'Wikidata, item %s, as it stood on %s. Wikidata’s data is free for all (CC0).' % (self.wdr['item'], self.wd_day()),
+                         'wikidata: the item and the day of the pinned revision', more=' data-of="%s"' % E(ref))
+            return ''.join([self.L('Wikidata’s statement', 'p', 'kicker'),
+                            self.T('data-passage', ref, self.wd_line(st), made, 'p', 'looked'),
+                            self.T('data-wd', ref, self.wd_ref_line(st), made, 'p', 'looked'),
+                            '<p class="src">%s <a href="%s" data-label>%s</a></p>' % (src, E(self.wdr['permalink']), E(self._label('See the item on Wikidata')))])
+        if e['kind'] == 'card':
+            return ''.join([self.L('The game card', 'p', 'kicker'),
+                            self.T('data-passage', ref, 'The card prints: %s: %s.' % (e['key'], e['value']), 'data: the card, as the data holds it', 'p', 'looked'),
+                            '<p class="src">%s</p>' % self.T('data-source', 'card', 'From %s.' % self.data['card']['from'],
+                                                             'data: where the card’s values were read', more=' data-of="%s"' % E(ref))])
+        return super().passage_html(ref)
+
+    # ---- statements ----
+    def S(self, s, marks=True, info=True, cls='st', big_number=False):
+        fid = s['id']
+        new = next((k for k in ('fig', 'wd', 'wpw', 'wpq', 'card') if k in s), None)
+        if new is None:
+            out = super().S(s, marks=marks, info=False, cls=cls, big_number=big_number)
+            fact = self.facts[-1]
+            if fact['kind'] == 'number':
+                e = self.entry(s['number'])
+                self.figs[fid] = (make.figures_of(e['conversion']['value']) if e.get('conversion') else figures_of(e['value']),
+                                  e['conversion']['unit'] if e.get('conversion') else e['unit'])
+        else:
+            if fid in self.ids:
+                raise SystemExit('%s: the id %s is used twice' % (self.name, fid))
+            self.ids.add(fid)
+            fact = {'id': fid, 'section': self.section, 'refs': [], 'note': '', 'kind': new}
+            before = after = ''
+            if new == 'fig':
+                q = (s['q'] + ' ') if s.get('q') else ''
+                gap = '' if s['unit'] in ('°', '%') else ' '
+                fact.update(shown=q + s['fig'] + gap + s['unit'], refs=list(s['on']), fig=s['fig'], unit=s['unit'], q=s.get('q', ''), stands=s['as'])
+                self.figure_stands(fact)
+                self.figs[fid] = (figures_of(s['fig']), s['unit'])
+                inner = ((('<small class="q">%s</small>' % E(q)) if q else '') + E(s['fig']) + '<small>' + E(gap + s['unit']) + '</small>') if big_number else E(fact['shown'])
+            elif new == 'wd':
+                st = wikidata_entity.statement(self.wdr, s['wd'])
+                if not st['referenced']:
+                    raise SystemExit('%s: %s rests on a statement of Wikidata’s that names no source (%s); a page may not show it' % (self.name, fid, s['wd']))
+                if not st['labelled']:
+                    raise SystemExit('%s: %s: the item page has no words for the value of %s; a page may not show it' % (self.name, fid, s['wd']))
+                cited = wikidata_entity.reference_words(st)
+                if any(w in cited for w in LINK_ONLY):
+                    raise SystemExit('%s: %s rests on a statement of Wikidata’s whose own source is one of the works that this site links and never copies (%s); a page may not show it'
+                                     % (self.name, fid, cited))
+                shown = self.wd_value(st)
+                if st['property_id'] == 'P141':
+                    shown = shown.title()
+                fact.update(shown=shown, refs=['wd:' + s['wd']], wd=s['wd'])
+                if st['kind'] == 'quantity':
+                    value, unit = shown.rsplit(' ', 1)
+                    self.figs[fid] = ([float(value)], unit)
+                    inner = (E(value) + '<small>' + E(' ' + unit) + '</small>') if big_number else E(shown)
+                else:
+                    inner = E(shown)
+            elif new in ('wpw', 'wpq'):
+                ref = s[new]
+                text = self.entry(ref)['text']
+                a, b = s.get('from'), s.get('to', s.get('from'))
+                i = text.find(a) if a else 0
+                j = (text.find(b, i) + len(b)) if a else len(text)
+                if i < 0 or j < len(b or ''):
+                    raise SystemExit('%s: “%s” … “%s” is not in %s' % (self.name, a, b, ref))
+                shown = text[i:j]
+                fact.update(shown=shown, refs=[ref])
+                inner = E(shown)
+                if new == 'wpq':
+                    before, after = '“' + ('… ' if i > 0 else ''), (' …' if j < len(text) else '') + '”'
+                    cls += ' q'
+                elif marks:                        # a word or two of Wikipedia's in a line of the page's own (the map's legend): in quotation marks, as a book's
+                    before, after = '“', '”'
+            elif new == 'card':
+                e = self.entry('card:' + s['card'])
+                fact.update(shown=str(e['value']), refs=['card:' + s['card']])
+                inner = E(str(e['value']))
+            self.facts.append(fact)
+            out = '%s<span class="%s" data-fact="%s">%s</span>%s' % (before, cls, fid, inner, after)
+        fact['part'] = self.part
+        if fact['kind'] != 'none' and any(r.startswith('wp:') for r in fact['refs']):
+            self.measures[fid] = overlap.measure(fact['shown'], self.wp_sentences)
+            if fact['kind'] == 'say' and self.measures[fid]['close'] and not os.environ.get('SECTIONS_LET_CLOSE'):
+                m = self.measures[fid]
+                raise SystemExit('%s: %s is close to Wikipedia’s words (a shared run of %d words, beginning “%s”; %.2f of the line in shared runs; %.2f of its words in '
+                                 'one sentence’s order). Write it again, or show the words as Wikipedia’s (wpq).' % (self.name, fid, m['run'], few(m['run_words']), m['share'], m['in_order']))
+        elif fact['kind'] == 'say' and not os.environ.get('SECTIONS_LET_CLOSE'):
+            # a line that rests on a book, on Wikidata or on the card is the page's own wording too: it may not, by chance or by
+            # habit, run along a sentence of the article (the checker measures every plain line against every sentence)
+            m = overlap.measure(fact['shown'], self.wp_sentences)
+            if m['close']:
+                raise SystemExit('%s: %s does not rest on Wikipedia, and yet is close to its words (a shared run of %d words, beginning “%s”; %.2f of the line in shared '
+                                 'runs; %.2f of its words in one sentence’s order). Write it again.' % (self.name, fid, m['run'], few(m['run_words']), m['share'], m['in_order']))
+        if s.get('others'):                        # what other sources say of the same thing: kept in the record, shown in the box
+            fact['others'] = s['others']
+        if info:
+            out += self.info(fact)
+        if new == 'wpw' and self.in_legend:        # a place of the map that rests on Wikipedia's sentence says so, in the legend
+            out += ' <span class="sx-wpmark">%s</span>' % self.L(MAP_WIKIPEDIAS)
+        return out
+
+    def figure_stands(self, f):
+        """A figure of Wikipedia's is read in one sentence, with its unit, its span and its hedge (the test holds the same)."""
+        who = '%s: %s (%s)' % (self.name, f['id'], f['shown'])
+        if len(f['refs']) != 1 or not f['refs'][0].startswith('wp:'):
+            raise SystemExit('%s: a figure rests on one sentence of Wikipedia’s' % who)
+        text = self.entry(f['refs'][0])['text']
+        if f['stands'] not in text:
+            raise SystemExit('%s: “%s” does not stand in its sentence (%s, which begins “%s”)' % (who, few(f['stands'], MOST_WORDS_OF_A_FIGURE), f['refs'][0], few(text)))
+        if numbers_in(f['stands']) != figures_of(f['fig']):
+            raise SystemExit('%s: the numbers of “%s” are %s, the figure’s %s' % (who, few(f['stands'], MOST_WORDS_OF_A_FIGURE), numbers_in(f['stands']), figures_of(f['fig'])))
+        if not any(re.search(r'(?<![A-Za-z])%s(?![A-Za-z])' % re.escape(u), f['stands']) for u in UNIT_WORDS.get(f['unit'], [])):
+            raise SystemExit('%s: “%s” does not name the unit %s (UNIT_WORDS)' % (who, few(f['stands'], MOST_WORDS_OF_A_FIGURE), f['unit']))
+        hedges = [k for k, ws in HEDGES.items() if any(re.search(r'\b%s\b' % re.escape(w), f['stands'], re.I) for w in ws)]
+        if f['q'] and f['q'] not in hedges:
+            raise SystemExit('%s: the page says “%s”, the sentence’s words “%s” do not' % (who, f['q'], few(f['stands'], MOST_WORDS_OF_A_FIGURE)))
+        if not f['q'] and hedges:
+            raise SystemExit('%s: the sentence hedges (“%s”), the page does not (q)' % (who, few(f['stands'], MOST_WORDS_OF_A_FIGURE)))
+        at = text.find(f['stands'])
+        before = text[max(0, at - 14):at].lower() if at > 0 else ''
+        lost = [w for ws in HEDGES.values() for w in ws if re.search(r'\b%s\s*$' % re.escape(w), before)]
+        if lost and not f['q']:
+            raise SystemExit('%s: the sentence says “%s” before the figure, the page does not (take the hedge into “as” and set q)' % (who, ', '.join(lost)))
+
+    def info(self, fact):
+        out = super().info(fact)
+        if fact['kind'] == 'none' and getattr(self, '_stands', False):     # the box of a thing the article has and the page does not show
+            was = self.L('Read for it, and not found', 'p', 'kicker')
+            if was not in self.pops[-1]:
+                raise SystemExit('%s: make.py’s box of a “not found” note is not built as this file expects' % self.name)
+            self.pops[-1] = self.pops[-1].replace(was, self.L('Read for it, and not shown', 'p', 'kicker'))
+        extra = []
+        if fact['kind'] == 'fig':
+            if len(overlap.words(fact['stands'])) > MOST_WORDS_OF_A_FIGURE:
+                raise SystemExit('%s: %s: “%s” is more than %d words of Wikipedia’s; a box shows only how the figure is written there'
+                                 % (self.name, fact['id'], few(fact['stands']), MOST_WORDS_OF_A_FIGURE))
+            extra.append(self.T('data-conv', fact['id'], 'The figure stands there as “%s”.' % fact['stands'],
+                                'spec: the words of the sentence the figure is read in; the test holds them against the sentence and the figure', 'p', 'conv'))
+        if fact['kind'] == 'wd' and fact['wd'] == 'P141':
+            extra.append(self.L(STATUS_READ_NOTE, 'p', 'conv'))
+        for o in fact.get('others', []):           # each is a statement of its own, with its own source
+            extra.append(self.L('Another source', 'p', 'kicker'))
+            extra.append('<p class="looked other">%s</p>' % self.S(o, info=False))
+            self.facts[-1]['other_of'] = fact['id']
+            for ref in self.facts[-1]['refs']:
+                extra.append(self.passage_html(ref))
+        if extra:
+            self.pops[-1] = self.pops[-1][:-len('</div>')] + ''.join(extra) + '</div>'
+        return out
+
+    def fact(self, fid):
+        return next(f for f in self.facts if f['id'] == fid)
+
+    def says(self, what, text, of):
+        """A title or a name that the spec gives (not one of this file's fixed words) says something of this bird: it is kept
+        for the second reader with the statements it stands over, and is read like a line (RULES-SECTIONS.md, section 3)."""
+        self.said.append({'part': self.part, 'what': what, 'text': text, 'of': list(of)})
+        self.not_close(what, text)
+
+    def not_close(self, what, text):
+        """A title, a name or a note is measured against Wikipedia's sentences like every line of the page's own, and refused
+        when it is close. One difference, said in the rules: the share in runs counts only from five words, since a name of
+        three or four words that a sentence has too is a name and not a copy (the run of five and the order still hold)."""
+        m = label_measure(text, self.wp_sentences)
+        self.measured.append(dict(m, part=self.part, what=what, text=text))
+        if ('name', self.part, text) not in self.named:      # its row in PAGE-TEXTS.tsv: a title or a name is a text of this page, not one of the build's fixed words
+            self.named.add(('name', self.part, text))
+            self.texts.append({'mark': 'name', 'key': '%s: %s' % (self.part, what), 'text': text,
+                               'made_from': 'spec: a title, a name or a note of this page; measured against the article’s sentences and, where it says something '
+                                            'of the bird, read by a second reader (the readings, kind “label” or “note”)'})
+        if m['close'] and not os.environ.get('SECTIONS_LET_CLOSE'):
+            raise SystemExit('%s: %s, “%s”, is close to Wikipedia’s words (a shared run of %d words, beginning “%s”; %.2f in shared runs; %.2f in one sentence’s order). Write it again.'
+                             % (self.name, what, text, m['run'], few(m['run_words']), m['share'], m['in_order']))
+
+    # ---- tiles ----
+    def sign(self, name):
+        return '<svg class="sx-sign" viewBox="0 0 512 512" aria-hidden="true"><path d="%s"/></svg>' % make.ICONS[name]['glyph']
+
+    def picture_read(self, icon, word):
+        """The reading of a picture against its word. A page shows a picture only where a reader, shown the picture before
+        the word, said that it fits or that it is a fair stand-in."""
+        r = ICON_READINGS.get((icon, word))
+        if not r and os.environ.get('SECTIONS_ICONS_UNREAD'):      # a page under way: the pair is noted for the reader of pictures, and the page is no page to hand over
+            self.icons_wanted.append({'icon': icon, 'word': word})
+            return {'verdict': 'unread', 'seen_before_the_word': '', 'note': ''}
+        if not r:
+            raise SystemExit('%s: no reader has held the picture %s against “%s” (sections/icon-readings.json); a page may not show it there' % (self.name, icon, word))
+        if r['verdict'] not in ('fits', 'stand-in'):
+            raise SystemExit('%s: a reader said the picture %s does not fit “%s” (%s); a page may not show it there' % (self.name, icon, word, r['note']))
+        return r
+
+    def tile(self, t):
+        if 'line' in t:
+            out = '<p class="sx-line%s">%s</p>' % (' big' if t.get('big') else '', self.S(t['line']))
+            if t.get('more'):
+                out += '<p class="sx-more">%s</p>' % self.S(t['more'])
+            return '<div class="sx-tile sx-l">%s</div>' % out
+        if 'figs' in t:
+            cells = []
+            for f in t['figs']:
+                stat = self.S(f['stat'], big_number=True, cls='')
+                said = self.fact(f['stat']['id'])
+                # a figure that a source writes in words (“three or four, rarely five”) is set smaller and may break: it is a phrase, not a number
+                in_words = said['kind'] in ('wpw', 'word', 'quote') and len(said['shown']) > 9
+                cell = [self.L(f['kicker'], 'p', 'kicker'), '<div class="n%s">%s</div>' % (' w' if in_words else '', stat)]
+                self.fact(f['stat']['id'])['label'] = f['kicker']
+                if self.fact(f['stat']['id'])['kind'] != 'fig':        # a figure of Wikipedia's is read with its name; any other name is read by itself
+                    self.says('the name over a figure', f['kicker'], [f['stat']['id']])
+                else:
+                    self.not_close('the name over a figure', f['kicker'])
+                if said['kind'] == 'wpw':
+                    cell.append(self.L(WIKIPEDIAS_WORDS, 'p', 'whose'))
+                if f.get('whose'):
+                    cell.append(self.L(f['whose'], 'p', 'whose'))
+                    self.says('a small line under the figure named “%s”' % f['kicker'], f['whose'], [f['stat']['id']])
+                if f.get('also'):                  # a second figure under the first (the other sex; what another source says, shown)
+                    cell.append('<p class="also">%s %s</p>' % (self.L(f['also']['label']), self.S(f['also']['stat'], cls='')))
+                    self.fact(f['also']['stat']['id'])['label'] = f['kicker'] + ' ' + f['also']['label']
+                    if self.fact(f['also']['stat']['id'])['kind'] != 'fig':
+                        self.says('the words before a second figure or quotation, under the figure named “%s”' % f['kicker'], f['also']['label'], [f['also']['stat']['id']])
+                    else:
+                        self.not_close('the words before a second figure', f['also']['label'])
+                cells.append('<div class="sx-fig">%s</div>' % ''.join(cell))
+            return '<div class="sx-tile sx-figs n%d">%s</div>' % (len(cells), ''.join(cells))
+        if 'ruler' in t:
+            return self.ruler(t['ruler'])
+        if 'tiles' in t:
+            lis, seen = [], []
+            for x in t['tiles']:
+                if x['icon'] not in self.food_icons:
+                    self.food_icons.append(x['icon'])
+                lis.append('<li class="tile">%s<span class="word">%s</span></li>' % (self.icon(x['icon']), self.S(x['word'], marks=False)))
+                word = self.fact(x['word']['id'])['shown']
+                r = self.picture_read(x['icon'], word)
+                self.pictures.append({'icon': x['icon'], 'word': word, 'verdict': r['verdict'], 'part': self.part})
+                seen.append('The picture under “%s” (%s): a reader who saw it before the word wrote “%s”; held against the word: %s.' % (
+                    word, x['icon'], r['seen_before_the_word'], r['verdict']))
+            out = '<ul class="tiles">%s</ul>' % ''.join(lis)
+            if any(pic['verdict'] == 'stand-in' for pic in self.pictures[-len(lis):]) and not t.get('tiles_note'):
+                raise SystemExit('%s: a picture under the food words of “%s” is a stand-in, and no line under the pictures says so (tiles_note)' % (self.name, self.part))
+            if t.get('tiles_note'):
+                out += self.L(t['tiles_note'], 'p', 'note')
+                self.notes.append({'part': self.part, 'text': t['tiles_note'], 'of': [x['word']['id'] for x in t['tiles']], 'icons': seen})
+                self.not_close('a line under food pictures', t['tiles_note'])
+            return '<div class="sx-tile sx-food">%s</div>' % out
+        if 'wp' in t:                              # Wikipedia's own words: a block under its licence, marked on the block
+            self.cc_blocks += 1
+            lead_in = self.L(t['lead_in'], 'p', 'kicker') if t.get('lead_in') else ''
+            if t.get('lead_in'):
+                self.says('the small line over a block of Wikipedia’s own words', t['lead_in'], [t['wp']['id']])
+            mark = '<footer><span class="sx-cc">%s</span> <a href="%s" data-label>%s</a></footer>' % (
+                self.T('data-licence', t['wp']['id'], 'Wikipedia · CC BY-SA 4.0', 'fixed: the mark of a block of Wikipedia’s own words (sections.py)'),
+                E(self.wp['permalink']), E(self._label('this revision')))
+            block = self.S(t['wp'])
+            shown = self.fact(t['wp']['id'])
+            if any(len(overlap.words(shown['shown'])) >= len(overlap.words(self.wp_sentences[r[3:]])) for r in shown['refs']):
+                raise SystemExit('%s: the block %s is a whole sentence of Wikipedia’s. A block shows a part of one: the record and the sheet for translation '
+                                 'hold a block’s words, and no file but the pinned article holds a sentence (S9)' % (self.name, t['wp']['id']))
+            return '<div class="sx-tile"><blockquote class="sx-wp" data-cc="CC BY-SA 4.0">%s<p>%s</p>%s</blockquote></div>' % (lead_in, block, mark)
+        if 'status' in t:
+            return self.status(t)
+        if 'card' in t:
+            out = '<p class="sx-card">%s <b>%s</b></p>' % (self.L(t['label']), self.S(t['card'], cls=''))
+            self.says('the words before what the game card prints', t['label'], [t['card']['id']])
+            return out
+        raise SystemExit('%s: a tile of no kind: %s' % (self.name, list(t)))
+
+    def ruler(self, r):
+        """Bars on one ruler: each row names a figure of the page by its id, and is as wide as that figure is of
+        the ruler's end. A figure with two ends is a faint bar to the greater and a full one to the lesser."""
+        rows, cells, top, unit = [], [], 0.0, None
+        for row in r['rows']:
+            if 'stat' in row:                      # the row's own figure: shown here first, with its box
+                cells.append((row['stat']['id'], self.S(row['stat'], cls='')))
+                self.fact(row['stat']['id'])['label'] = row['label']
+                if self.fact(row['stat']['id'])['kind'] != 'fig':
+                    self.says('the name of a row of a ruler', row['label'], [row['stat']['id']])
+                else:
+                    self.not_close('the name of a row of a ruler', row['label'])
+            elif row['of'] not in self.figs:
+                raise SystemExit('%s: the ruler names %s, which is no figure shown before it' % (self.name, row['of']))
+            else:                                  # a figure shown before: said again beside its bar, under the row's own name
+                cells.append((row['of'], None))
+                self.says('the name of a row of a ruler, beside a figure shown before', row['label'], [row['of']])
+            vals, u = self.figs[cells[-1][0]]
+            if unit not in (None, u):
+                raise SystemExit('%s: one ruler, two units (%s, %s)' % (self.name, unit, u))
+            unit, top = u, max(top, max(vals))
+        end = 100 if unit in ('%', 'per cent') and top <= 100 else next(a for a in RULER_ENDS if a >= top)   # a part of a whole is drawn against the whole
+        for row, (fid, cell) in zip(r['rows'], cells):
+            vals, _ = self.figs[fid]
+            fact = next(f for f in self.facts if f['id'] == fid)
+            amount = vals[0] if len(vals) == 1 else (vals[0], vals[-1])
+            again = cell or '<span data-fact="%s">%s</span>' % (fid, E(fact['shown']))
+            rows.append(self.ruler_row(self.L(row['label']), 'r-span' if row.get('kind') == 'span' else 'r-bar' + (' other' if row.get('other') else ''),
+                                       fid, amount, end, again, wrap=len(fact['shown']) > 10))
+        out = '<div class="ruler">%s%s</div>' % (''.join(rows), self.axis(end, unit))
+        if any(len(self.figs[fid][0]) > 1 for fid, _ in cells) and self.part not in self.two_ends:
+            self.two_ends.add(self.part)           # how two ends are drawn: said once in a part, under the first ruler that draws them
+            out += self.L(RULER_TWO_ENDS, 'p', 'note')
+        if r.get('note'):
+            out += self.L(r['note'], 'p', 'note')
+            self.notes.append({'part': self.part, 'text': r['note'], 'of': [fid for fid, _ in cells]})
+            self.not_close('a line under a ruler', r['note'])
+        # the unit stands after the last number of the axis; a long unit word after a long number needs more room than the usual
+        wide = 4 * len('{:,}'.format(end)) + 7 * len(unit) > 46
+        # Six numbers do not fit under every ruler: where the ruler is narrower than its numbers need, the axis keeps its first and
+        # its last (sections.css, a container query on the ruler's own width in rem, so that it holds at any text size). What the
+        # numbers need is reckoned from the two widest that stand side by side: half a rem a figure, a little for a comma, and the
+        # gap; rounded up to half a rem, which names the class.
+        number = lambda v: ('{:,}'.format(int(v)) if float(v).is_integer() else '%g' % v)
+        width = lambda t: sum(0.45 if c in ',.' else 1 for c in t)
+        marks = [number(end * k / 5) for k in range(6)]
+        need = 5 * (max((width(a) + width(b)) / 2 for a, b in zip(marks, marks[1:])) * 0.46 + 0.443)
+        ax = ('%g' % (math.ceil(need * 2) / 2)).replace('.', '-')
+        if not 6 <= math.ceil(need * 2) / 2 <= 16:
+            raise SystemExit('%s: a ruler whose numbers need %.1f rem: sections.css has the classes ax-6 to ax-16' % (self.name, need))
+        return '<div class="sx-tile sx-ruler%s ax-%s">%s</div>' % (' u-wide' if wide else '', ax, out)
+
+    def axis(self, end, unit):
+        """The ruler's numbers, as make.py sets them, written as the figures beside them are written: a thousand with its comma."""
+        number = lambda v: ('{:,}'.format(int(v)) if float(v).is_integer() else '%g' % v)
+        ticks = ''.join('<span class="t" style="left:%d%%" data-label>%s</span>' % (k * 20, E(self._label(number(end * k / 5)))) for k in range(6))
+        return ('<div class="r-row r-axis" aria-hidden="true"><span class="r-name"></span><span class="r-track">%s</span>'
+                '<span class="r-val" data-label>%s</span></div>' % (ticks, E(self._label(unit))))
+
+    def status(self, t):
+        s = t['status']
+        st = wikidata_entity.statement(self.wdr, s['wd'])
+        year, how = wikidata_entity.reference_year(st)
+        if st['property_id'] != 'P141' or year is None or st['value'] not in STATUS_MEANS:
+            raise SystemExit('%s: the status needs a statement of P141 whose reference names a year, and a line for what “%s” means' % (self.name, st['value']))
+        made = 'wikidata: made from the statement’s reference in the pinned entity data (tools/wikidata_entity.py)'
+        word = self.S(s, cls='')
+        # S3: what a sentence of the pinned article says of the status, when it states another status or a year: shown under
+        # Wikidata's, in the page's own words, with its own “i”. Never in place of Wikidata's.
+        also = ''
+        if t.get('also'):
+            if not all(r.startswith('wp:') for r in t['also'].get('on', [])) or 'say' not in t['also']:
+                raise SystemExit('%s: what the article says of the status (also) is a line of the page’s own that rests on sentences of Wikipedia’s' % self.name)
+            also = '<p class="sx-also">%s %s</p>' % (self.L(STATUS_ALSO, 'span', 'kicker'), self.S(t['also']))
+            self.fact(t['also']['id'])['status_also'] = True
+        return ('<div class="sx-tile sx-status" data-status="%s">%s<p class="sx-statusword">%s</p><p class="whose">%s %s</p><p class="sx-means">%s</p>%s</div>' % (
+            E(st['value']), self.L('Red List status', 'p', 'kicker'), word,
+            self.T('data-wd', 'wd:%s:year' % s['wd'], STATUS_WHEN[how] % year, made), self.L(STATUS_FROM),
+            self.L(STATUS_MEANS[st['value']]), also))
+
+    def count_gate(self):
+        """A count that Wikidata gives with a fraction (a “litter size” of 4.5) is by its look a mean, and the item does not
+        say so: a page cannot say “on average” with a source, and may not show the number as the count. Held when the page is
+        whole, for every statement that rests on such a property (WD_COUNTS)."""
+        for f in self.facts:
+            for ref in f['refs']:
+                if ref.startswith('wd:') and ref[3:].partition(':')[0] in WD_COUNTS:
+                    st = wikidata_entity.statement(self.wdr, ref[3:])
+                    if not whole_number(st['amount']):
+                        raise SystemExit('%s: %s rests on Wikidata’s “%s” of %s, which is no whole number: by its look a mean, and the item does not say so; '
+                                         'a page may not show it as a count' % (self.name, f['id'], st['property'], st['amount']))
+
+    def status_sentences(self):
+        """The sentences of the pinned article that speak of a status, by the words such a sentence is known by."""
+        return ['wp:' + sid for sid, text in self.wp_sentences.items() if STATUS_SENTENCE.search(text)]
+
+    def status_gate(self):
+        """S3, held when the page is whole: every sentence of the article that speaks of a status is either shown beside
+        Wikidata's status (the status tile's “also” rests on it), or the spec names it ("status_read", with why it is not
+        shown: the same status and no year; a list of one country, not the Red List; not about this bird) and a second reader
+        is asked whether the sentence states no other Red List status and no newer year (self.status_reads)."""
+        shown = {r for f in self.facts if f.get('status_also') for r in f['refs']}
+        given = {x['on']: x.get('why', '') for x in self.spec.get('status_read', [])}
+        st = wikidata_entity.statement(self.wdr, 'P141')
+        year, how = wikidata_entity.reference_year(st)
+        self.status_reads = []
+        for ref in given:
+            if ref[3:] not in self.wp_sentences:
+                raise SystemExit('%s: status_read names %s, which is no sentence of the pinned revision' % (self.name, ref))
+            if ref not in shown:
+                self.status_reads.append({'on': ref, 'text': STATUS_NOT_SHOWN % (st['value'], (lambda w: w[0].lower() + w[1:].rstrip('.'))(STATUS_WHEN[how] % year))})
+        for ref in self.status_sentences():
+            if ref not in shown and not given.get(ref):
+                raise SystemExit('%s: the article’s sentence %s speaks of a status (“%s …”); show what it says beside Wikidata’s status (the status tile’s “also”, when it '
+                                 'states another status than Wikidata’s, or a newer year), or say in the spec why not ("status_read": [{"on": "%s", "why": "…"}])'
+                                 % (self.name, ref, few(self.wp_sentences[ref[3:]]), ref))
+
+    # ---- the parts ----
+    def heading(self, key, title):
+        sign = PARTS[key][1]
+        if sign:
+            r = self.picture_read(sign, PARTS[key][0])
+            self.pictures.append({'icon': sign, 'word': PARTS[key][0], 'verdict': r['verdict'], 'part': key})
+            if sign not in self.signs:
+                self.signs.append(sign)
+            return '<h2>%s%s</h2>' % (self.sign(sign), self.L(title))
+        return self.L(title, 'h2')
+
+    def part_html(self, p, first, wide=False):
+        key = p['part']
+        title = p.get('title') or PARTS[key][0]
+        self.section, self.part = title, key
+        cls = 'part sx-part sx-%s%s%s' % (key, ' first' if first else '', ' sx-wide' if wide else '')
+        out = ['<section class="%s" id="%s" data-top="%s">' % (cls, key, key)]
+        before = len(self.facts)
+        if key == 'lead':
+            body = [self.L(p.get('kicker', 'What it is known for'), 'p', 'kicker'), self.L(title, 'h2')] + [self.tile(t) for t in p['tiles']]
+            if self.spec.get('hero'):
+                out.append('<div class="sx-leadrow"><div class="sx-leadtext">%s</div>%s</div>' % (''.join(body), self.figure(self.spec['hero'], 'hero')))
+            else:
+                out.append('<div class="sx-leadtext">%s</div>' % ''.join(body))
+        elif key == 'range':
+            out.append(self.heading(key, title))
+            out.append(self.map_block(p))
+            out += [self.tile(t) for t in p.get('tiles', [])]
+        elif key == 'fun':
+            out.append(self.heading(key, title))
+            out.append('<ol class="facts">')
+            for b in p['facts']:
+                out.append(self.block(b, cls='', tag='li').replace('<li class="">', '<li><div>').replace('</li>', '</div></li>'))
+            out.append('</ol>')
+        else:
+            out.append(self.heading(key, title))
+            out += [self.tile(t) for t in p['tiles']]
+        under = [f['id'] for f in self.facts[before:] if not f.get('other_of')]
+        if p.get('title'):                         # a title of the page's own (the lead always has one) says something of the bird
+            self.says('the title of the page’s first part, which says what the bird is known for' if key == 'lead' else 'the title of a part of the page', title, under)
+        if p.get('kicker'):
+            self.says('the small line over the title of the page’s first part', p['kicker'], under)
+        out.append('</section>')
+        return ''.join(out)
+
+    def wp_words(self, w):
+        """The words of a sentence of Wikipedia's that a statement of the kind wpw shows, exactly."""
+        text = self.entry(w['wpw'])['text']
+        a, b = w['from'], w.get('to', w['from'])
+        i = text.find(a)
+        j = text.find(b, i) + len(b) if i >= 0 else -1
+        if i < 0 or j < len(b):
+            raise SystemExit('%s: “%s” … “%s” is not in %s' % (self.name, a, b, w['wpw']))
+        return text[i:j]
+
+    def bird_map(self):
+        """The bird's list for the map rule: the book's fills, as make.py reads them, and after them what rests on a sentence
+        of Wikipedia's (S1): a fill of its own (“source”: “wikipedia”), or a land where the bird is missing (“not_here”)."""
+        sp = self.spec['lives']['map']
+        with_wikipedias = sp['fills']
+        sp['fills'] = [f for f in with_wikipedias if 'wpw' not in f['word']]
+        try:
+            bm = super().bird_map()
+        finally:
+            sp['fills'] = with_wikipedias
+        areas = map_rule.areas()
+        book_fills = [f for f in sp['fills'] if 'wpw' not in f['word']]
+        books = {leaf: kind for leaf, (kind, lv, own) in map_rule.paint_plan(list(bm['fills'])).items()}     # what the book's fills paint, path by path
+        for w in self.map_wiki:
+            words = self.wp_words(w['word'])
+            lands = w['area'] if isinstance(w['area'], list) else [w['area']]
+            most = MOST_WORDS_OF_A_PLACE if len(lands) == 1 else MOST_WORDS_OF_PLACES
+            if len(overlap.words(words)) > most:
+                raise SystemExit('%s: “%s” is more than %d words of Wikipedia’s for %s of the map; name the land and no more' % (
+                    self.name, few(words), most, 'a place' if len(lands) == 1 else 'places'))
+            for area in lands:
+                if area not in areas:
+                    raise SystemExit('%s: the map has no area %s' % (self.name, area))
+                if w['kind'] == MAP_KIND_NOT_HERE:
+                    bm.setdefault('not_here', []).append({'area': area, 'words': words, 'fact': w['word']['id'], 'source': 'wikipedia'})
+                elif w['kind'] in map_rule.KINDS:
+                    bm['fills'].append({'area': area, 'kind': w['kind'], 'words': words, 'fact': w['word']['id'], 'source': 'wikipedia'})
+                else:
+                    raise SystemExit('%s: a place of the map that rests on Wikipedia is one of %s or “%s”, not “%s”' % (self.name, ', '.join(map_rule.KINDS), MAP_KIND_NOT_HERE, w['kind']))
+            # A sentence adds a fill where the book's map has none, or a finer one of another kind inside a book's fill, or takes a land out.
+            # It does not paint over a book's fill: a land the book fills as “lives” is not turned into “breeds” for Wikipedia's word, and a
+            # land that already has the kind is not named twice (the legend would list a place that changes nothing on the map).
+            if w['kind'] != MAP_KIND_NOT_HERE:
+                leaves = [l for a in lands for l in areas[a]['leaves']]
+                if all(books.get(l) == w['kind'] for l in leaves):
+                    raise SystemExit('%s: the book’s map already shows %s as “%s”; a sentence of Wikipedia’s adds a fill, it does not name one again (map_wikipedia)'
+                                     % (self.name, ', '.join(areas[a]['name'] for a in lands), w['kind']))
+                for f in book_fills:
+                    mine = [l for a in (f['area'] if isinstance(f['area'], list) else [f['area']]) for l in areas[a]['leaves'] if books.get(l) == f['kind']]
+                    if mine and all(l in leaves for l in mine):
+                        raise SystemExit('%s: Wikipedia’s fill of %s (“%s”) would paint over the whole of a fill of the book’s (“%s”); the book’s fill stands (map_wikipedia)'
+                                         % (self.name, ', '.join(areas[a]['name'] for a in lands), w['kind'], f['kind']))
+            elif not any(l in books for a in lands for l in areas[a]['leaves']) and 'a-coast' not in books:
+                raise SystemExit('%s: %s is “not here” for a sentence of Wikipedia’s, but the book’s map does not fill it: there is nothing to take away (map_wikipedia)'
+                                 % (self.name, ', '.join(areas[a]['name'] for a in lands)))
+            names = ['“%s”' % areas[a]['name'] for a in lands]
+            self.map_reads.append({'fact': w['word']['id'], 'on': w['word']['wpw'],       # one item for a second reader: the lands, what the map does with them, the words
+                                   'text': 'On the map the %s %s %s, for these words of Wikipedia’s: “%s”.' % (
+                                       'area' if len(lands) == 1 else 'areas', names[0] if len(lands) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1],
+                                       ('is' if len(lands) == 1 else 'are') + (' left unfilled and listed under “Not here” (the bird is missing there)' if w['kind'] == MAP_KIND_NOT_HERE
+                                                                               else ' filled and listed under “%s”' % map_rule.KIND_WORD[w['kind']]), words)})
+        return bm
+
+    def legend_in_words(self):
+        """The legend as the page shows it, in words: each place with the words it is filled for, whose words they are, and
+        the lands of the map. For the reader of a line that speaks of the map."""
+        areas = map_rule.areas()
+        out = []
+        for f in self.spec['lives']['map']['fills'] + [w for w in self.map_wiki if w['kind'] == MAP_KIND_NOT_HERE]:
+            fact = self.fact(f['word']['id'])
+            lands = f['area'] if isinstance(f['area'], list) else [f['area']]
+            out.append('%s: “%s” (%s), on the map: %s.' % (MAP_NOT_HERE if f['kind'] == MAP_KIND_NOT_HERE else map_rule.KIND_WORD[f['kind']], fact['shown'],
+                                                       'Wikipedia’s words' if fact['kind'] == 'wpw' else 'the book’s words', ', '.join(areas[a]['name'] for a in lands)))
+        return 'The map’s legend, as the page shows it: ' + ' '.join(out)
+
+    def map_block(self, p):
+        """The map with its legend and its box, as make.py builds them (part_lives), without that part's heading."""
+        if '.coast path' not in map_rule.SHARED_CSS:
+            raise SystemExit('A page in sections is built only on the map base that draws no border: the map rule in use strokes more than the coast (tools/map_rule.py, or the folder BIRD_MAP_TOOLS names).')
+        self.map_wiki = list(p.get('map_wikipedia', []))
+        for w in self.map_wiki:
+            if set(w['word']) - {'id', 'wpw', 'from', 'to'} or 'wpw' not in w['word']:
+                raise SystemExit('%s: a place of the map that rests on Wikipedia names the sentence and the land’s name in it (word: id, wpw, from)' % self.name)
+        # the legend lists the book's places and, after them, Wikipedia's of the same kind; a land that is “not here” has a line of its own under them
+        self.spec['lives'] = {'map': dict(p['map'], fills=p['map']['fills'] + [w for w in self.map_wiki if w['kind'] != MAP_KIND_NOT_HERE]), 'which': p['which']}
+        # The line under the legend is the first layout's, read there. Where a sentence of Wikipedia's changes the map, that line may
+        # no longer be true of it (“and no other land”): then the spec words it anew, and it is read here like any line of the page.
+        which_anew = bool(self.first_lives) and p['which'] != self.first_lives.get('which')
+        self.first_which_close = bool(self.first_lives) and overlap.measure(self.first_lives['which'].get('say', ''), self.wp_sentences)['close']
+        if which_anew and not self.map_wiki and not self.first_which_close:
+            raise SystemExit('%s: the line under the legend (which) is the first layout’s, unless a sentence of Wikipedia’s changes the map (map_wikipedia) '
+                             'or the first layout’s line is close to a sentence of the article by the measure' % self.name)
+        had = 'Where it lives' in self.labels
+        before = len(self.facts)
+        self.in_legend = True
+        block = self.part_lives()
+        self.in_legend = False
+        for f in self.facts[before:]:                # the map's own statements are the first layout's, word for word, and were read there
+            if which_anew and f['id'] == p['which']['id']:
+                f['of_the_map'] = True               # worded anew: read here, and its reader is given the map in words beside the book's passage
+            elif f['kind'] != 'wpw':                 # (a place that rests on Wikipedia is read here, by a second reader of its own)
+                f['first_layout'] = True
+        if not had:
+            self.labels.discard('Where it lives')
+        a, b = block.index('</h2>') + len('</h2>'), block.rindex('<div class="blocks"></div></section>')
+        if not block.startswith('<section class="part p-lives"') or b < 0:
+            raise SystemExit('%s: make.py’s map block is not built as this file expects' % self.name)
+        # The box “About this map” begins with the sentence that the map draws no borders: make.py's part_lives() writes
+        # it there. It is held here by the box's id (p-<slug>-map), not by its place among the boxes: make.py makes a
+        # second box after it, that of the line under the legend, and a sentence in that one stands behind another button.
+        box = [pop for pop in self.pops if pop.startswith('<div popover id="p-%s-map"' % self.slug)]
+        if len(box) != 1:
+            raise SystemExit('%s: make.py’s map block made %d boxes “About this map”, not one' % (self.name, len(box)))
+        if not re.match(r'<div popover id="p-%s-map"[^>]*><button\b[^>]*>[^<]*</button><p class="mapnote" data-source="site">%s</p>'
+                        % (re.escape(self.slug), re.escape(E(MAP_DRAWS_NO_BORDERS))), box[0]):
+            raise SystemExit('%s: the box “About this map” does not begin with the sentence that the map draws no borders' % self.name)
+        # One line under the map says what the map is filled from and where it differs from the lines under it: the fills are
+        # the books', the lines may be Wikipedia's, and a reader must not find the two at odds without a word (RULES-SECTIONS.md, section 10).
+        note = p.get('map_note')
+        if not note or not note.get('text') or not note.get('of'):
+            raise SystemExit('%s: the range has no line under its map that says what the map is filled from and where it differs from the lines under it (map_note: text, of)' % self.name)
+        self.notes.append({'part': self.part, 'text': note['text'], 'of': note['of'], 'icons': ['The map, in the words its rule makes of it: ' + map_rule.text_alternative(self.bm)]})
+        self.not_close('the line under the map', note['text'])
+        inner = block[a:b]
+        if self.map_wiki:
+            gone = [w for w in self.map_wiki if w['kind'] == MAP_KIND_NOT_HERE]
+            if gone:                                 # “Not here”: a kind of its own in the legend, after the kinds that are filled
+                self.in_legend = True
+                places = ''.join('<li>%s <span class="as">%s %s</span></li>' % (
+                    self.S(w['word']), self.L('on the map:'), ', '.join(
+                        self.T('data-area', x, map_rule.areas()[x]['name'], 'list: the name of the area in map/areas.json') for x in (w['area'] if isinstance(w['area'], list) else [w['area']])))
+                    for w in gone)
+                self.in_legend = False
+                at = inner.index('</ul><p class="which">')
+                inner = inner[:at] + '<li><span class="kind"><span class="sw not-here"></span>%s</span><ul class="places">%s</ul></li>' % (self.L(MAP_NOT_HERE), places) + inner[at:]
+            k = self.pops.index(box[0])              # the box “About this map” says what a place marked “Wikipedia” is, right after its first sentence
+            first = '<p class="mapnote" data-source="site">%s</p>' % E(MAP_DRAWS_NO_BORDERS)
+            self.pops[k] = self.pops[k].replace(first, first + self.L(MAP_WIKIPEDIA_NOTE, 'p', 'mapnote'), 1)
+        return '<div class="sx-map">%s%s</div>' % (inner, self.L(note['text'], 'p', 'note sx-mapnote'))
+
+    def pages_of(self, work):
+        all_facts = self.facts
+        self.facts = [dict(f, refs=[r for r in f['refs'] if r[:3] not in ('wp:', 'wd:') and not r.startswith('card:')]) for f in all_facts]
+        try:
+            return super().pages_of(work)
+        finally:
+            self.facts = all_facts
+
+    def whole_article(self):
+        """The pinned article as the reader of a “not found” note is given it: every sentence, then what the article shows
+        outside its running text (items of lists, rows of tables and of the box, captions), each under its heading."""
+        if not hasattr(self, '_whole'):
+            rest = wikipedia_read.rest(os.path.join(SOURCES_DIR, self.wp_file))
+            lines = ['[%s] %s' % (k, v) for k, v in self.wp_sentences.items()]
+            lines += ['[%s under “%s”] %s' % (REST_KIND[u['kind']], u['heading'] or 'the lead', u['text']) for u in rest]
+            self._whole = (rest, '\n'.join(lines) + '\n')
+        return self._whole
+
+    def article_has(self, pattern):
+        """Where the whole pinned article has words of this pattern: in which sentences, and in what outside the running text."""
+        rest = self.whole_article()[0]
+        return (['the sentence %s' % k for k, v in self.wp_sentences.items() if re.search(pattern, v, re.I)]
+                + ['%s under “%s”' % (REST_KIND[u['kind']], u['heading'] or 'the lead') for u in rest if re.search(pattern, u['text'], re.I)])
+
+    def not_found(self):
+        """What was looked for and not found, or stands in the article and is not shown: one line each, said once, in the
+        sources, never as a part of its own. Which of the two a note of a weight or a wingspan says is not the writer's to
+        choose: the whole pinned article has the thing or has it not."""
+        out = []
+        for n in self.spec.get('not_found', []):
+            stands = bool(n.get('stands'))
+            pattern = NOT_FOUND_WORDS.get(n['what'])
+            where = self.article_has(pattern) if pattern else []
+            if where and not stands:
+                raise SystemExit('%s: %s says “not found”, and the pinned article has it: %s. Say where it stands and that the page does not show it '
+                                 '("stands": true), or take the note out' % (self.name, n['id'], '; '.join(sorted(set(where))[:3])))
+            if stands and pattern and not where:
+                raise SystemExit('%s: %s says the article has it and the page does not show it; nothing of the kind stands in the pinned article' % (self.name, n['id']))
+            self._stands = stands
+            try:
+                html_of = self.S({'id': n['id'], 'none': n['none'], 'looked': n['looked']})
+            finally:
+                self._stands = False
+            self.facts[-1].update(what=n['what'], stands=stands)
+            out.append((stands, html_of))
+        return out
+
+    def part_sources(self):
+        self.section, self.part = 'Sources', 'sources'
+        out = ['<section class="part p-sources sx-sources" id="sources" data-top="sources">', self.heading('sources', 'Sources'), '<ul>']
+        used = lambda prefix: any(r.startswith(prefix) for f in self.facts for r in f['refs'])
+        if used('wp:'):
+            line = self.T('data-source', 'wikipedia', 'Wikipedia, “%s”, the revision of %s (no. %s). Text under CC BY-SA 4.0.' % (self.wp['title'], self.wp_day(), self.wp['revision']),
+                          'wikipedia: the title, the day and the number of the pinned revision (tools/wikipedia_read.py)')
+            out.append('<li>%s <a href="%s" data-label>%s</a> <a href="https://creativecommons.org/licenses/by-sa/4.0/" data-label>%s</a></li>' % (
+                line, E(self.wp['permalink']), E(self._label('This revision')), E(self._label('The licence'))))
+        if used('wd:'):
+            line = self.T('data-source', 'wikidata', 'Wikidata, item %s, as it stood on %s (revision %s). Data under CC0.' % (self.wdr['item'], self.wd_day(), self.wdr['revision']),
+                          'wikidata: the item, the day and the number of the pinned revision (tools/wikidata_entity.py)')
+            out.append('<li>%s <a href="%s" data-label>%s</a></li>' % (line, E(self.wdr['permalink']), E(self._label('The item'))))
+        works, volume_of = [], {}
+        for f in self.facts:
+            for ref in f['refs']:
+                if ref[:3] in ('wp:', 'wd:') or ref.startswith('card:'):
+                    continue
+                v = self.entry(ref)['volume']
+                volume_of.setdefault(make.work_of(v), v)
+                if make.work_of(v) not in works:
+                    works.append(make.work_of(v))
+        for w in [x for x in self.spec['works'] if x in works] + [x for x in works if x not in self.spec['works']]:
+            work = make.WORKS[w]
+            when = '%s, %s' % (work['place'], work['year'])
+            if str(work['published']) not in work['year']:
+                when += ' (the copy scanned is dated %d)' % work['published']
+            pages = re.sub(r'^pp\. ', 'Pages ', re.sub(r'^p\. ', 'Page ', self.pages_of(w)))
+            line = self.T('data-source', w, '%s, %s. %s. %s. Public domain.' % (work['author'], work['title'], when, pages),
+                          'list: the work (tools/works.json) and the pages of the entries this page stands on',
+                          inner='%s, <i>%s</i>. %s. %s. Public domain.' % (E(work['author']), E(work['title']), E(when), E(pages)))
+            out.append('<li>%s <a href="https://archive.org/details/%s" data-label>%s</a></li>' % (line, make.BOOKS[volume_of[w]]['item'], E(self._label('The scan'))))
+        if self.spec.get('hero'):
+            f = self.spec['hero']
+            made = make.FIGURES[f['figure']]
+            out.append('<li><span data-label>%s</span> %s %s <a href="%s" data-label>%s</a></li>' % (
+                E(self._label('Picture:')),
+                self.T('data-credit', f['figure'], f['credit'], 'spec: written for this page; ' + make.picture_reading(f['figure'], f['credit'])),
+                self.T('data-credit', f['figure'], 'Public domain: ' + made['ground']['says'].split(';')[0] + '.',
+                       'list: where and when the picture was published (figures/figures-made.json, its ground)'),
+                E(made['scan']), E(self._label('The scan'))))
+        if used('card:'):
+            out.append('<li>%s %s</li>' % (self.L(CARD_LINE), self.T('data-source', 'card', 'Read from %s.' % self.data['card']['from'], 'data: where the card’s values were read')))
+        icons = self.food_icons + [i for i in self.signs if i not in self.food_icons]
+        if icons:
+            authors = sorted({make.ICONS[i]['author'] for i in icons})
+            out.append(self.T('data-source', 'icons', 'Icons by %s, from game-icons.net, licence CC BY 3.0; shown in the page’s ink.' % ' and '.join(authors),
+                              'list: the makers of the icons this page shows (page/icons.json)', 'li'))
+        if getattr(self, 'map_wiki', None):
+            out.append(self.T('data-source', 'naturalearth', MAP_LINE_WITH_WIKIPEDIA, 'fixed: the line of a page whose map a sentence of Wikipedia’s changes (sections.py)', 'li'))
+        else:
+            out.append(self.T('data-source', 'naturalearth', make.MAP_LINE, 'fixed: the same line on every page whose map is the books’ alone (make.py)', 'li'))
+        for stands, note in self.not_found():        # each on a line of its own: two “i” in one running line can come to stand one under the other
+            out.append('<li class="nf">%s %s</li>' % (self.L(NOT_SHOWN if stands else NOT_FOUND), note))
+        out.append(self.L(LICENCE_NOTE[self.cc_blocks > 0], 'li'))
+        out.append(self.T('data-source', 'site', SITE_LINE, 'fixed: the same line on every page (sections.py)', 'li'))
+        out.append('</ul></section>')
+        return ''.join(out)
+
+    def links_html(self):
+        """The links out, as the live page has them today: the same names, the same addresses, links only."""
+        entry = LINKS['birds'].get(self.name)
+        if not entry:
+            return ''
+        links = []
+        if entry.get('e'):
+            links.append(('eBird', 'https://ebird.org/species/' + entry['e']))
+        if entry.get('a'):
+            links.append(('All About Birds', 'https://www.allaboutbirds.org/guide/' + entry['a']))
+        if entry.get('w'):
+            links.append(('Wikipedia', 'https://en.wikipedia.org/wiki/' + entry['w'].replace(' ', '_')))
+        return '<nav class="sx-links" aria-label="%s">%s <span class="links">%s</span></nav>' % (
+            E(self._label('Learn more about this bird')), self.L('Learn more about this bird', 'span', 'title'),
+            ' '.join('<a href="%s" target="_blank" rel="noopener noreferrer" data-label>%s</a>' % (E(h), E(self._label(t))) for t, h in links))
+
+    # ---- the page ----
+    def html(self):
+        d = self.data
+        parts = self.spec['parts']
+        keys = [p['part'] for p in parts]
+        if keys[0] != 'lead' or keys != [k for k in ORDER if k in keys] or len(set(keys)) != len(keys):
+            raise SystemExit('%s: the parts must begin with the lead and keep the order %s; they are %s' % (self.name, ', '.join(ORDER), ', '.join(keys)))
+        for p in parts:                            # short parts: two to four tiles (the map is one; the card's line stands beside them), two or three fun facts
+            n = len(p['facts']) if p['part'] == 'fun' else len([t for t in p.get('tiles', []) if 'card' not in t]) + (1 if p['part'] == 'range' else 0)
+            if not (2 <= n <= (3 if p['part'] == 'fun' else 4)):
+                raise SystemExit('%s: the part “%s” has %d tiles; a part has two to four (fun facts: two or three)' % (self.name, p['part'], n))
+        # at a desk's width the parts stand two in a row, in their order; a part of WIDE takes a row, and so does
+        # one that would stand alone in its row (the next is wide, or it is the last)
+        wide, left = {}, True
+        for k, key in enumerate(keys):
+            if k == 0 or key in WIDE:
+                wide[key], left = True, True
+            elif left and (k + 1 == len(keys) or keys[k + 1] in WIDE):
+                wide[key] = True
+            else:
+                wide[key], left = False, not left
+        self.wide = wide
+        body = []
+        for k, p in enumerate(parts):
+            body.append(self.part_html(p, k == 0, wide[p['part']]))
+        self.status_gate()
+        self.count_gate()
+        sources = self.part_sources()
+        self.section, self.part = 'The bird', 'top'
+        srcs = ['Wikipedia', 'Wikidata'] + ['%s, %s' % (make.WORKS[w]['cite'], make.WORKS[w]['year']) for w in self.spec['works']]
+        top = [self.L('The bird', 'p', 'kicker'),
+               '<p class="from">%s %s</p>' % (self.L('Facts from:'), ' · '.join(
+                   self.T('data-source', 'from', x, 'list: the sources this page rests on (the spec, tools/works.json)') for x in srcs))]
+        jump = '<nav class="sx-jump" aria-label="%s">%s</nav>' % (E(self._label('On this page')), ''.join(
+            '<a href="#%s" data-label>%s</a>' % (p['part'], E(self._label(p.get('title') or PARTS[p['part']][0]))) for p in parts))
+        with open(os.path.join(HERE, 'page.css'), encoding='utf-8') as fh:
+            css = fh.read()
+        if self.fits:
+            with open(os.path.join(HERE, make.SHEET_FIT), encoding='utf-8') as fh:
+                css += fh.read()
+        if self.lines:
+            with open(os.path.join(HERE, make.SHEET_LINES), encoding='utf-8') as fh:
+                css += fh.read()
+        with open(os.path.join(HERE, 'sections.css'), encoding='utf-8') as fh:
+            css += fh.read()
+        standin = '<p class="standin">%s %s</p>' % (
+            self.L('In the game', 'b'),
+            self.L('The card, its numbers, its power, its bonus cards and the rulings stand here, as on the live page.'))
+        doc = ['<!doctype html>', '<html lang="en">', '<head>', '<meta charset="utf-8">',
+               '<meta name="viewport" content="width=device-width, initial-scale=1">',
+               '<meta name="color-scheme" content="light dark">',
+               '<title>%s: the bird side in sections (mock-up)</title>' % E(d['common']),
+               '<style>%s</style>' % FONTS_PLACE, '<style>%s</style>' % css, '</head>', '<body>',
+               '<header class="bar sx-bar"><span class="close" aria-hidden="true" data-label>%s</span></header>' % E(self._label('×')),
+               '<article class="sheet">',
+               '<div class="head">%s%s</div>' % (
+                   self.T('data-card', 'common', d['common'], 'data: the bird’s name on its card', 'h1'),
+                   self.T('data-card', 'scientific', d['scientific'], 'data: the bird’s scientific name on its card', 'div', 'scientific')),
+               standin,
+               '<main class="bird sx" id="the-bird" data-top="bird">', ''.join(top), jump,
+               body[0], '<div class="sx-grid">%s</div>' % ''.join(body[1:]), self.links_html(), sources, '</main>',
+               '</article>', ''.join(self.pops), '</body>', '</html>']
+        page = '\n'.join(doc) + '\n'
+        self.more_letters = self.letters(page_text(page))
+        return page.replace(FONTS_PLACE, self.fonts_css(), 1)
+
+
+# ---- the record ----
+COLUMNS = make.COLUMNS + ['part', 'source_kind', 'source_revision', 'licence', 'sentence_sha256', 'sentence_words', 'longest_shared_run', 'shared_run_words',
+                          'share_in_runs', 'share_in_order', 'close_to_wikipedia', 'shown_as', 'second_reader']
+# For a line that rests on Wikipedia the record keeps the place of the sentence (“entry”: wp:<section>/p<n>/s<n>, in the
+# revision “source_revision” of the pinned file “text_layer_file”) and the SHA-256 of the sentence as the reader tool
+# cuts it (“sentence_sha256”, with its number of words), not the sentence: the test reads the sentence anew from the
+# pinned file and holds its hash (ruled 5 Dec 2026, S9). “passage” stays empty for such a line.
+SENTENCE_NOT_KEPT = ''
+
+
+def sentence_sha256(text):
+    return hashlib.sha256(text.encode('utf-8')).hexdigest()
+
+
+def read_as(bird, fact):
+    """What a second reader is given for a statement: a plain sentence as it stands; a figure with what the page says it is.
+    None for a statement that needs no reader (exact words, a value of Wikidata's, the card's)."""
+    if fact.get('first_layout'):
+        return None
+    if fact['kind'] == 'say':
+        return fact['shown']
+    if fact['kind'] == 'fig' and fact.get('label'):
+        return '%s: %s' % (fact['label'], fact['shown'])
+    if fact['kind'] == 'none':
+        return '%s %s Read for it: %s' % (NOT_SHOWN if fact.get('stands') else NOT_FOUND, fact['shown'], fact['looked'])
+    return None
+
+
+def grounds_of(bird, fact):
+    out = [bird.ground(r) for r in fact['refs']]
+    if fact['kind'] == 'none':                       # read against the whole pinned article, lists, tables, captions and box included: the reading is held to that text
+        out.append('The pinned article, whole: its sentences, and what stands in its lists, tables, captions and box (given after the items). SHA-256 of that text: %s'
+                   % hashlib.sha256(bird.whole_article()[1].encode('utf-8')).hexdigest())
+    if fact.get('of_the_map'):                       # a line that speaks of the map: its reader is given the legend and the map in words too
+        out.append(bird.legend_in_words())
+        out.append('The map, in the words its rule makes of it: ' + map_rule.text_alternative(bird.bm))
+    return out
+
+
+def key_sha256(line, grounds):
+    return hashlib.sha256(reading_key(line, grounds).encode('utf-8')).hexdigest()
+
+
+def find_reading(bird, line, grounds):
+    return READ.get((bird.name, key_sha256(line, grounds)))   # the last reading of these very words
+
+
+def reading_of(bird, fact):
+    """The second reader's verdict on a statement as it stands today with the words it rests on."""
+    line = read_as(bird, fact)
+    return find_reading(bird, line, grounds_of(bird, fact)) if line else None
+
+
+def label_grounds(bird, said):
+    """What a second reader is given for a title or a name: what it is, and every statement it stands over with its grounds."""
+    out = ['This is %s. It stands over, or beside, what follows.' % said['what']]
+    for fid in said['of']:
+        f = bird.fact(fid)
+        out.append('On the page: %s' % f['shown'])
+        out += grounds_of(bird, f)
+    return out
+
+
+def note_grounds(bird, note):
+    out = []
+    for fid in note['of']:
+        f = bird.fact(fid)
+        out.append('On the page: %s%s' % ((f['label'] + ': ') if f.get('label') else '', f['shown']))
+        out += grounds_of(bird, f)
+    return out + note.get('icons', [])
+
+
+def facts_rows(bird):
+    rows = []
+    for f in bird.facts:
+        m = bird.measures.get(f['id'], {})
+        base = {'bird': bird.name, 'page': 'sections/%s.html' % bird.slug, 'section': f['section'], 'part': f.get('part', ''), 'fact': f['id'], 'kind': f['kind'],
+                'shown': f['shown'], 'longest_shared_run': m.get('run', ''), 'shared_run_words': m.get('run_words', ''), 'share_in_runs': m.get('share', ''),
+                'share_in_order': m.get('in_order', ''),
+                'close_to_wikipedia': ('yes' if m.get('close') else 'no') if m else '',
+                'shown_as': 'Wikipedia’s own words, in a block marked CC BY-SA 4.0' if f['kind'] == 'wpq' else
+                            ('another source’s figure, in the box of %s' % f['other_of']) if f.get('other_of') else ''}
+        if read_as(bird, f):
+            r = reading_of(bird, f)
+            base['second_reader'] = ('%s (round %s)' % (r['verdict'], r['round'])) if r else 'NOT YET READ'
+        elif f.get('first_layout') and f['kind'] == 'say':
+            base['second_reader'] = 'read in the first layout (the map and its lines are that layout’s, unchanged)'
+        if f['kind'] == 'none':
+            rows.append(dict(base, passage='', source_kind='none', note=('the article has it and the page does not show it; read for it: ' if f.get('stands')
+                                                                         else 'nothing was found; read for it: ') + f['looked']))
+            continue
+        for n, ref in enumerate(f['refs'], 1):
+            e = bird.entry(ref)
+            row = dict(base, passage_no='%d of %d' % (n, len(f['refs'])), entry=ref)
+            if e['kind'] == 'wikipedia':
+                row.update(passage=SENTENCE_NOT_KEPT, sentence_sha256=sentence_sha256(e['text']), sentence_words=len(overlap.words(e['text'])),
+                           book='Wikipedia, “%s”%s, paragraph %d, sentence %d' % (bird.wp['title'], (', section “%s”' % e['heading']) if e['heading'] else ', the opening', e['paragraph'], e['sentence']),
+                           text_layer_file=bird.wp_file, text_layer_sha256=SOURCES[bird.wp_file]['sha256'], scan=bird.wp['permalink'],
+                           source_kind='wikipedia', source_revision=bird.wp['revision'], licence='CC BY-SA 4.0',
+                           proved='the sentence is read in the pinned copy by tools/wikipedia_read.py (fetched %s); the record keeps its place and its SHA-256, not its words' % SOURCES[bird.wp_file]['fetched'],
+                           note={'say': 'a short plain sentence in this site’s own words; to be judged against the sentence: does it say anything the sentence does not?',
+                                 'fig': 'the figure stands in the sentence as “%s”' % f.get('stands', ''),
+                                 'wpw': 'the shown words stand in the sentence exactly' + ('; the place they name is %s on the map for them (S1)' % ('left unfilled' if any(w['word']['id'] == f['id'] and w['kind'] == MAP_KIND_NOT_HERE for w in bird.map_wiki) else 'filled') if f.get('part') == 'range' else ''),
+                                 'wpq': 'the shown words stand in the sentence exactly; shown as Wikipedia’s own, marked CC BY-SA 4.0 with a link to the revision'}.get(f['kind'], ''))
+            elif e['kind'] == 'wikidata':
+                st = e['st']
+                row.update(passage=bird.wd_line(st) + ' ' + bird.wd_ref_line(st), book='Wikidata, item %s' % bird.wdr['item'],
+                           text_layer_file=' '.join(bird.wd_files), text_layer_sha256=' '.join(SOURCES[x]['sha256'] for x in bird.wd_files),
+                           scan=bird.wdr['permalink'], source_kind='wikidata', source_revision=str(bird.wdr['revision']), licence='CC0 1.0',
+                           proved='the statement %s is read in the pinned entity data by tools/wikidata_entity.py (fetched %s)' % (st['statement'], SOURCES[bird.wd_files[0]]['fetched']),
+                           note='Wikidata’s value in Wikidata’s words; what it cites was not read')
+            elif e['kind'] == 'card':
+                row.update(passage='The card prints: %s: %s.' % (e['key'], e['value']), book='The game card, from ' + bird.data['card']['from'],
+                           source_kind='card', note='what the card prints, named as the card’s')
+            else:
+                vol = make.BOOKS[e['volume']]
+                pics = sorted({vol['scans'][str(p['leaf'])] for p in e['parts'] if str(p['leaf']) in vol.get('scans', {})})
+                checks = e.get('checks', {})
+                note = {'say': 'a short plain sentence; to be judged against the passage: does it say anything the passage does not?',
+                        'quote': 'the shown words stand in the passage exactly', 'word': 'the shown words stand in the passage exactly'}.get(f['kind'], '')
+                if f['kind'] == 'number':
+                    c = e.get('conversion')
+                    note = ('the book’s figure %s %s; %s; shown as %s' % (e['value'], e['unit'], c['how'], f['shown'])) if c else 'the book’s figure %s %s' % (e['value'], e['unit'])
+                row.update(passage=make.words(e), differences=make.differences(e), book=make.cite_long(e['volume']).rstrip('.'),
+                           printed_page=','.join(make.pages_of_parts(e['parts'])) if bird.spec.get('cite_every_page') else str(e.get('page', '')),
+                           leaf=','.join(str(p['leaf']) for p in e['parts']), text_layer_file=vol['text_file'], text_layer_sha256=make.sha_of(vol['text_file']),
+                           page_picture=' '.join(pics), page_picture_sha256=' '.join(make.sha_of(p) for p in pics), scan=e.get('scan', ''),
+                           whose='; '.join(x for x in [e.get('by') and 'words of ' + e['by'], e.get('of')] if x),
+                           proved=checks.get('words_script', ''), read_on_the_picture=checks.get('words_scan', ''), second_reading=checks.get('words_second_reading', ''),
+                           source_kind='book', licence='public domain', note=note)
+            rows.append(row)
+    return rows
+
+
+def out_dir():
+    """Where the pages in sections and their record are written: the folder SECTIONS_OUT_DIR names, else the one above the build."""
+    return os.path.abspath(os.environ['SECTIONS_OUT_DIR']) if os.environ.get('SECTIONS_OUT_DIR') else os.path.dirname(WS)
+
+
+def build(names=None):
+    """Every page in sections, built in memory: [(bird, page)]."""
+    names = names or sorted(f[:-5] for f in os.listdir(SPECS) if f.endswith('.json'))
+    if os.environ.get('SECTIONS_ONLY'):              # while pages are being written: only the birds named (scientific names, with commas between)
+        names = [n for n in names if n in os.environ['SECTIONS_ONLY'].split(',')]
+    names = [n for n in make.FIRST if n in names] + [n for n in names if n not in make.FIRST]
+    out = []
+    for name in names:
+        b = SBird(name)
+        out.append((b, b.html()))
+    return out
+
+
+def count_words(text):
+    return len(re.findall(r"[A-Za-zÀ-ÿāēīōū0-9][A-Za-zÀ-ÿāēīōū0-9’',.–/%°-]*", text))
+
+
+def measures_of(bird, page):
+    """Words of each part and of the page: the statements and the page's own labels a reader meets on the page's face
+    (the boxes behind an “i” and the sources are counted apart)."""
+    face, boxes = page.split('<div popover', 1)[0], page.count('<div popover')
+    per = {}
+    for m in re.finditer(r'<section class="part[^"]*" id="([a-z]+)"[^>]*>(.*?)</section>', face, re.S):
+        text = re.sub(r'<svg.*?</svg>', ' ', m.group(2), flags=re.S)
+        text = re.sub(r'<button[^>]*class="i".*?</button>', ' ', text, flags=re.S)
+        text = html.unescape(re.sub(r'<[^>]+>', ' ', text))
+        per[m.group(1)] = count_words(text)
+    kinds = {}
+    for f in bird.facts:
+        kinds[f['kind']] = kinds.get(f['kind'], 0) + 1
+    by_source = {}
+    for f in bird.facts:
+        for src in sorted({'wikipedia' if r.startswith('wp:') else 'wikidata' if r.startswith('wd:') else 'card' if r.startswith('card:') else 'book' for r in f['refs']} or {'none'}):
+            by_source[src] = by_source.get(src, 0) + 1
+    return {'page': 'sections/%s.html' % bird.slug, 'bytes': len(page.encode('utf-8')), 'statements': len(bird.facts), 'by_kind': kinds,
+            'statements_by_source': by_source, 'boxes': boxes, 'cc_by_sa_blocks': bird.cc_blocks, 'wikipedias_words': wikipedias_words(bird),
+            'parts': [p['part'] for p in bird.spec['parts']], 'words_per_part': per, 'words_on_the_face': sum(v for k, v in per.items() if k != 'sources'),
+            'words_in_sources': per.get('sources', 0), 'frame': bird.frame['id'], 'not_found': [n['what'] for n in bird.spec.get('not_found', [])]}
+
+
+def wikipedias_words(bird):
+    """What a page shows of Wikipedia's own words, counted in words: the marked block, the words under food pictures, and
+    how each figure is written in its sentence; beside the article's sentences and words, and the sentences the page cites."""
+    count = lambda kind, key: sum(len(overlap.words(f[key])) for f in bird.facts if f['kind'] == kind and any(r.startswith('wp:') for r in f['refs']))
+    block, quoted, figures = count('wpq', 'shown'), count('wpw', 'shown'), count('fig', 'stands')
+    on_the_map = sum(len(overlap.words(f['shown'])) for f in bird.facts if f['kind'] == 'wpw' and f.get('part') == 'range')
+    food = quoted - on_the_map
+    of = sum(len(overlap.words(s)) for s in bird.wp_sentences.values())
+    return {'in_the_marked_block': block, 'under_food_pictures': food, 'in_the_maps_legend': on_the_map, 'how_figures_are_written': figures, 'in_all': block + food + on_the_map + figures,
+            'the_article': {'sentences': len(bird.wp_sentences), 'words': of}, 'share_of_the_article': round((block + food + on_the_map + figures) / of, 3),
+            'sentences_cited': len({r for f in bird.facts for r in f['refs'] if r.startswith('wp:')})}
+
+
+def write_tsv(path, columns, rows):
+    with open(path, 'w', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, columns, delimiter='\t', lineterminator='\n', quoting=csv.QUOTE_NONE, escapechar='\\', quotechar=None)
+        w.writeheader()
+        for r in rows:
+            w.writerow({c: str(r.get(c, '')).replace('\t', ' ').replace('\n', ' ') for c in columns})
+
+
+def main_only(names):
+    """One page or a few, while they are written: the page and its record into SECTIONS_OUT_DIR, nothing into the build's own lists."""
+    out = out_dir()
+    os.makedirs(os.path.join(out, 'sections'), exist_ok=True)
+    approved = set(open(os.path.join(HERE, 'sections', 'labels-approved.txt'), encoding='utf-8').read().split('\n'))
+    for b, page in build(names):
+        with open(os.path.join(out, 'sections', b.slug + '.html'), 'w', encoding='utf-8') as f:
+            f.write(page)
+        write_tsv(os.path.join(out, 'FACTS-%s.tsv' % b.slug), COLUMNS, facts_rows(b))
+        m = measures_of(b, page)
+        with open(os.path.join(out, 'measures-%s.json' % b.slug), 'w', encoding='utf-8') as f:
+            json.dump(m, f, indent=1, ensure_ascii=False)
+            f.write('\n')
+        with open(os.path.join(out, 'labels-new-%s.txt' % b.slug), 'w', encoding='utf-8') as f:
+            f.write('\n'.join(sorted(b.labels - approved)) + '\n')
+        with open(os.path.join(out, 'icons-wanted-%s.json' % b.slug), 'w', encoding='utf-8') as f:
+            json.dump(b.icons_wanted, f, indent=1, ensure_ascii=False)
+            f.write('\n')
+        print('%-26s %7d bytes, %3d statements %s, words on the face %d, blocks under CC BY-SA %d; frame %s'
+              % (b.slug + '.html', m['bytes'], m['statements'], m['statements_by_source'], m['words_on_the_face'], m['cc_by_sa_blocks'], m['frame']))
+        w = m['wikipedias_words']
+        if w['in_all'] > 80 or w['in_all'] > 0.05 * w['the_article']['words']:      # the checker holds this; a writer hears it here
+            print('  TOO MANY of Wikipedia’s own words: %d, the most this page may show is %d (80, and 5%% of the article’s %d)'
+                  % (w['in_all'], min(80, int(0.05 * w['the_article']['words'])), w['the_article']['words']))
+        print('  Wikipedia’s own words on the page: %d (%.1f%% of the article’s %d; at most 80 and 5%%); new labels %d; pictures not yet read %d'
+              % (w['in_all'], 100 * w['share_of_the_article'], w['the_article']['words'], len(b.labels - approved), len(b.icons_wanted)))
+
+
+def main():
+    if '--only' in sys.argv:
+        return main_only(sys.argv[sys.argv.index('--only') + 1:])
+    out = out_dir()
+    os.makedirs(os.path.join(out, 'sections'), exist_ok=True)
+    rows, texts, labels, measures = [], [], set(), {}
+    for b, page in build():
+        with open(os.path.join(out, 'sections', b.slug + '.html'), 'w', encoding='utf-8') as f:
+            f.write(page)
+        os.makedirs(os.path.join(out, 'sections', 'map'), exist_ok=True)
+        with open(os.path.join(out, 'sections', 'map', b.name + '.json'), 'w', encoding='utf-8') as f:
+            json.dump(b.bm, f, indent=1, ensure_ascii=False)
+            f.write('\n')
+        rows += facts_rows(b)
+        texts += [dict(t, page='sections/%s.html' % b.slug) for t in b.texts]
+        labels |= b.labels
+        measures[b.name] = measures_of(b, page)
+        m = measures[b.name]
+        print('%-26s %7d bytes, %3d statements %s, words on the face %d, blocks under CC BY-SA %d; frame %s'
+              % (b.slug + '.html', m['bytes'], m['statements'], m['statements_by_source'], m['words_on_the_face'], m['cc_by_sa_blocks'], m['frame']))
+    write_tsv(os.path.join(out, 'FACTS.tsv'), COLUMNS, rows)
+    write_tsv(os.path.join(out, 'PAGE-TEXTS.tsv'), make.TEXT_COLUMNS, texts)
+    with open(os.path.join(out, 'sections', 'measures.json'), 'w', encoding='utf-8') as f:
+        json.dump(measures, f, indent=1, ensure_ascii=False)
+        f.write('\n')
+    with open(os.path.join(HERE, 'sections', 'labels-seen.txt'), 'w', encoding='utf-8') as f:
+        f.write('\n'.join(sorted(labels)) + '\n')
+    print('FACTS.tsv: %d rows; PAGE-TEXTS.tsv: %d rows; labels: %d' % (len(rows), len(texts), len(labels)))
+
+
+if __name__ == '__main__':
+    main()

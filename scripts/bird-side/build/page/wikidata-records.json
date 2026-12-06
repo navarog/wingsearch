@@ -1,0 +1,262 @@
+{
+ "about": "The weights and wingspans that some pages take from Wikidata (CC0 1.0), each as the item page has it, and the works they cite as their own item pages describe them. Written by tools/wikidata_hold.py take from pinned copies of the pages; the record test reads the copies again.",
+ "licence": "CC0 1.0",
+ "birds": {
+  "Cygnus buccinator": {
+   "item": "Q733375",
+   "label": "Trumpeter Swan",
+   "file": "wikidata/Q733375.html",
+   "url": "https://www.wikidata.org/wiki/Q733375",
+   "fetched": "2026-12-04T21:05:59Z",
+   "read_words": "4 December 2026 at 21:05 UTC",
+   "figures": {
+    "mass_m": {
+     "property": "P2067",
+     "statement": "Q733375$1e62fba7-a635-4b3b-85ab-a37d0a03ce2f",
+     "value": "11.4",
+     "margin": "",
+     "unit": "kilogram",
+     "qualifiers": [
+      [
+       "sex or gender",
+       "male organism"
+      ],
+      [
+       "object of statement has role",
+       "adult weight"
+      ]
+     ],
+     "references": [
+      [
+       [
+        "stated in",
+        "AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING",
+        "Q56946309"
+       ]
+      ]
+     ],
+     "cites": "Q56946309"
+    },
+    "mass_f": {
+     "property": "P2067",
+     "statement": "Q733375$9457a003-f5fb-46f7-8fb2-71a2aac6a1bd",
+     "value": "10.3",
+     "margin": "",
+     "unit": "kilogram",
+     "qualifiers": [
+      [
+       "sex or gender",
+       "female organism"
+      ],
+      [
+       "object of statement has role",
+       "adult weight"
+      ]
+     ],
+     "references": [
+      [
+       [
+        "stated in",
+        "AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING",
+        "Q56946309"
+       ]
+      ]
+     ],
+     "cites": "Q56946309"
+    }
+   },
+   "not_taken": [
+    "the wingspan (245±15 centimetre): the book gives one"
+   ]
+  },
+  "Dolichonyx oryzivorus": {
+   "item": "Q591831",
+   "label": "Bobolink",
+   "file": "wikidata/Q591831.html",
+   "url": "https://www.wikidata.org/wiki/Q591831",
+   "fetched": "2026-12-04T21:06:04Z",
+   "read_words": "4 December 2026 at 21:06 UTC",
+   "figures": {},
+   "not_taken": [
+    "the one mass (2.75 gram): marked as a weight at birth"
+   ]
+  },
+  "Gallus gallus": {
+   "item": "Q184774",
+   "label": "Red Junglefowl",
+   "file": "wikidata/Q184774.html",
+   "url": "https://www.wikidata.org/wiki/Q184774",
+   "fetched": "2026-12-04T21:06:10Z",
+   "read_words": "4 December 2026 at 21:06 UTC",
+   "figures": {
+    "mass_m": {
+     "property": "P2067",
+     "statement": "Q184774$685945a6-54d9-4d7e-af42-86abc1b8cc6d",
+     "value": "844",
+     "margin": "",
+     "unit": "gram",
+     "qualifiers": [
+      [
+       "sex or gender",
+       "male organism"
+      ],
+      [
+       "object of statement has role",
+       "adult weight"
+      ]
+     ],
+     "references": [
+      [
+       [
+        "stated in",
+        "AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING",
+        "Q56946309"
+       ]
+      ]
+     ],
+     "cites": "Q56946309"
+    },
+    "mass_f": {
+     "property": "P2067",
+     "statement": "Q184774$933f5509-9ebf-455c-8be2-07f61435d791",
+     "value": "500",
+     "margin": "",
+     "unit": "gram",
+     "qualifiers": [
+      [
+       "sex or gender",
+       "female organism"
+      ],
+      [
+       "object of statement has role",
+       "adult weight"
+      ]
+     ],
+     "references": [
+      [
+       [
+        "stated in",
+        "AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING",
+        "Q56946309"
+       ]
+      ]
+     ],
+     "cites": "Q56946309"
+    }
+   },
+   "not_taken": [
+    "the wingspan (704±13 millimetre): its reference names a report, “Determination of body density for twelve bird species” (Q76660662), which was not read; nothing read says whether wild birds or farm fowls were measured. Taken at first; left off the page after a second reading"
+   ]
+  },
+  "Icteria virens": {
+   "item": "Q787047",
+   "label": "Yellow-breasted Chat",
+   "file": "wikidata/Q787047.html",
+   "url": "https://www.wikidata.org/wiki/Q787047",
+   "fetched": "2026-12-04T21:06:15Z",
+   "read_words": "4 December 2026 at 21:06 UTC",
+   "figures": {},
+   "not_taken": [
+    "the one mass (3.25 gram): marked as a weight at birth"
+   ]
+  },
+  "Loxia curvirostra": {
+   "item": "Q26552",
+   "label": "Red Crossbill",
+   "file": "wikidata/Q26552.html",
+   "url": "https://www.wikidata.org/wiki/Q26552",
+   "fetched": "2026-12-04T21:06:20Z",
+   "read_words": "4 December 2026 at 21:06 UTC",
+   "figures": {},
+   "not_taken": [
+    "the one mass (2.95 gram): marked as a weight at birth",
+    "the wingspan (29 centimetre): its only reference is a web address, at a host this site does not read (its robots.txt closes it); no work is named"
+   ]
+  },
+  "Meliphaga lewinii": {
+   "item": "Q657063",
+   "label": "Lewin's Honeyeater",
+   "file": "wikidata/Q657063.html",
+   "url": "https://www.wikidata.org/wiki/Q657063",
+   "fetched": "2026-12-04T19:24:38Z",
+   "read_words": "4 December 2026 at 19:24 UTC",
+   "figures": {
+    "mass_m": {
+     "property": "P2067",
+     "statement": "Q657063$68cbbcb3-60fb-405d-981b-4e83b4d77320",
+     "value": "36",
+     "margin": "",
+     "unit": "gram",
+     "qualifiers": [
+      [
+       "sex or gender",
+       "male organism"
+      ],
+      [
+       "object of statement has role",
+       "adult weight"
+      ]
+     ],
+     "references": [
+      [
+       [
+        "stated in",
+        "Handbook of Australian, New Zealand and Antarctic Birds",
+        "Q3847315"
+       ]
+      ]
+     ],
+     "cites": "Q3847315"
+    },
+    "mass_f": {
+     "property": "P2067",
+     "statement": "Q657063$fed1957f-08d6-44dc-add6-8d4763050f4b",
+     "value": "32",
+     "margin": "",
+     "unit": "gram",
+     "qualifiers": [
+      [
+       "sex or gender",
+       "female organism"
+      ],
+      [
+       "object of statement has role",
+       "adult weight"
+      ]
+     ],
+     "references": [
+      [
+       [
+        "stated in",
+        "Handbook of Australian, New Zealand and Antarctic Birds",
+        "Q3847315"
+       ]
+      ]
+     ],
+     "cites": "Q3847315"
+    }
+   },
+   "not_taken": []
+  }
+ },
+ "works": {
+  "Q56946309": {
+   "label": "AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING",
+   "title": "Avian body sizes in relation to fecundity, mating system, display behavior, and resource sharing",
+   "date": "June 2007",
+   "description": "article by Terje Lislevand et al published June 2007 in Ecology",
+   "file": "wikidata/Q56946309.html",
+   "url": "https://www.wikidata.org/wiki/Q56946309",
+   "fetched": "2026-12-05T00:58:03Z"
+  },
+  "Q3847315": {
+   "label": "Handbook of Australian, New Zealand and Antarctic Birds",
+   "title": "Handbook of Australian, New Zealand and Antarctic Birds",
+   "date": "",
+   "description": "scientific reference on birds",
+   "file": "wikidata/Q3847315.html",
+   "url": "https://www.wikidata.org/wiki/Q3847315",
+   "fetched": "2026-12-05T01:19:02Z"
+  }
+ }
+}

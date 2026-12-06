@@ -1,293 +1,165 @@
-// The bird side of a card's page: its frame, a statement with its "i", the box behind an "i", and the
-// pieces every part uses (a short block, a picture in its mat). The way things are set (big numbers,
-// short blocks, hairlines between blocks, a small spaced line over a block, a picture in a mat beside
-// its words) is the block's; colours, faces and rhythm are the page's.
+// The frame of the part about the bird on the site.
 //
-// The block's styles are four files, by subject, because the build holds a stylesheet to a size:
-// this one, the six parts (bird-side.parts.scss), the numbers and the ruler (bird-side.ruler.scss)
-// and what changes on a narrower screen (bird-side.narrow.scss), which has to come last.
-//
-// Type is in rem and the three break points are in em, so both follow the reader's own text size:
-// with the browser's text at 20 or 24px the block is laid out as on a narrower screen and nothing is
-// cut. A phone here is up to 47.5em, which at the usual 16px is the page's own 760px.
-@use 'ink' as *;
+// How the part is set is not here: its style sheet is `assets/bird-side/part.css`, made with the pages
+// by `scripts/bird-side/take-in.py` and never changed by hand. Here is only what the site has to say
+// of the element that holds the part, because the handed-over page says it of a document of its own.
+// Each rule outweighs the part's sheet, whichever of the two the browser was given first.
 
-:host {
+// Eight signs that no font of the site holds: the books' marks for female and male, an arrow and a
+// square, a fraction, and three Greek letters with a breathing and an accent. The pages bring a small
+// font for them, made from open fonts (`src/assets/fonts/README.md`). A range each, so that a page
+// without the signs asks for none of the three files.
+@font-face {
+    font-family: 'Bird Side Signs';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../../assets/fonts/bird-side-signs-a.otf') format('opentype');
+    unicode-range: U+2192, U+25A0, U+2640, U+2642;
+}
+
+@font-face {
+    font-family: 'Bird Side Signs';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../../assets/fonts/bird-side-signs-b.otf') format('opentype');
+    unicode-range: U+2153;
+}
+
+@font-face {
+    font-family: 'Bird Side Signs';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../../assets/fonts/bird-side-signs-c.otf') format('opentype');
+    unicode-range: U+1F15, U+1F34, U+1F44;
+}
+
+// The no-break space that ties a small "i" to a number set in the headings' face. The site declares that
+// face for a range without the space, so that the space went to a font of the device, of another width
+// on every device; a handed-over page has the face whole. It is the same file under a name of its own,
+// for that one character: the site's face is left as it is for every other page.
+@font-face {
+    font-family: 'Bird Side Head Space';
+    font-style: normal;
+    font-display: swap;
+    src: url('../../assets/fonts/CardenioModern-Bold.otf') format('opentype');
+    unicode-range: U+00A0;
+}
+
+:host:not(.no-frame):not(.no-sheet) {
     display: block;
-    margin-top: 30px;
-    padding-top: 22px;
-    border-top: 1px solid $line;
-    color: $ink;
-    font: 300 1.25rem/1.5 $text;
-    letter-spacing: normal;
-    // A word longer than its line (a scientific name beside a year, at a large text size) breaks
-    // rather than running out of the sheet.
-    overflow-wrap: anywhere;
+    // A handed-over page lies on a ground of its own colour. Here the page's sheet is the paper.
+    background: none;
+    // The faces by the names the site's style sheet gives them. The signs come before Open Sans, which
+    // holds two of the eight in another shape: on a handed-over page the small font draws all eight.
+    // The headings' face is the part's own list with the space behind it, and without the site's second
+    // face for headings: nothing of the part is set in that one, and the space cost a visitor its file.
+    --head: CardenioModernBold, 'Bird Side Head Space', sans-serif;
+    --text: Jost, 'Bird Side Signs', 'Open Sans', sans-serif;
+    // A handed-over page's sheet is 1152px at its widest, and the part 1064px. The site's sheet is
+    // wider than that where a plate has a column of its own.
+    max-width: 1064px;
 }
 
-a {
-    color: $link;
-}
-
-.kicker {
-    margin: 0;
-    font: 600 0.8125rem/1.4 $text;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: $soft;
-}
-
-.from {
-    margin: 4px 0 0;
-    font: 400 0.9375rem/1.45 $text;
-    color: $soft;
-}
-
-.intro {
-    max-width: 34em;
-    margin: 10px 0 0;
-    font: 400 1.25rem/1.45 $text;
-}
-
-.part {
-    margin-top: 44px;
-    padding-top: 26px;
-    border-top: 1px solid $line;
-
-    &.first {
-        margin-top: 18px;
-        padding-top: 0;
-        border-top: 0;
-    }
-
-    .title {
-        margin: 0 0 14px;
-        font: 2.25rem/1.05 $head;
-        letter-spacing: 0.03em;
-        text-transform: uppercase;
-        color: $dark;
+// A browser that does not know the boxes behind a small "i" (Firefox before 125) would print every
+// box, one after the other, under the sources. There the boxes and their buttons are left out; every
+// source is still named in the list at the end of the part.
+@supports not selector(:popover-open) {
+    :host ::ng-deep [popover],
+    :host ::ng-deep .tie {
+        display: none;
     }
 }
 
-// ---- a statement and its "i" ----
-
-.q {
-    font-style: italic;
+// A picture whose file has not been asked for yet shows its description in the picture's place. It is
+// there for a screen reader; a reader who scrolls fast would see it flash before the picture.
+:host ::ng-deep img[data-figure]:not([src]) {
+    color: transparent;
 }
 
-// The space that ties an "i" to its statement is set in the text's face wherever it stands. After a
-// number it stood in the title's face, which has no such space, and a browser fetched the title's
-// second face for that one sign.
-.tie {
-    font-family: $text;
-    white-space: nowrap;
-}
+// The part on paper.
+@media print {
+    // The page around it. A card's page is a dialog the size of the window with its own scroller, so
+    // a printer is given its first screen and nothing else; that is how every other card's page
+    // prints. The part is at the end of the page and is there to be read, so where a page has it the
+    // dialog, its scroller and the pinned list behind them are let go on paper, and the page runs
+    // over as many sheets as it needs. These rules are about elements outside the component, so they
+    // are global (`::ng-deep`), and they are here and not in the site's stylesheet so that they exist
+    // only once a part has been drawn: the site's stylesheet, and the part of it that is written
+    // into every page, stay as they were. `!important` because Material and the CDK write several of
+    // these inline or in stylesheets that come later.
+    ::ng-deep html:has(app-bird-side) {
+        position: static !important;
+        height: auto !important;
+        overflow: visible !important;
 
-.i {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 24px;
-    height: 24px;
-    margin: 0;
-    padding: 0;
-    vertical-align: 2px;
-    border: 1px solid $soft;
-    border-radius: 50%;
-    background: transparent;
-    color: $soft;
-    font: italic 600 15px/1 $text;
-    cursor: pointer;
+        body {
+            width: auto !important;
+            height: auto !important;
+        }
 
-    // The letter is drawn here: the button's name is the statement it belongs to.
-    &::before {
-        content: 'i';
-    }
+        // The list behind the page, and the bar that leads back to it.
+        .flycatcher,
+        .cdk-overlay-backdrop,
+        .card-page .page-bar {
+            display: none !important;
+        }
 
-    // The ring is 24px; a finger gets 44.
-    &::after {
-        content: '';
-        position: absolute;
-        inset: -11px;
-    }
+        .cdk-overlay-container,
+        .cdk-global-overlay-wrapper,
+        .cdk-overlay-pane,
+        .mat-mdc-dialog-container,
+        .mat-mdc-dialog-inner-container,
+        .mat-mdc-dialog-surface,
+        .mat-mdc-dialog-component-host,
+        .card-page {
+            position: static !important;
+            display: block !important;
+            width: auto !important;
+            height: auto !important;
+            max-height: none !important;
+            overflow: visible !important;
+        }
 
-    &:hover,
-    &:focus-visible {
-        border-color: $ink;
-        background: $ink;
-        color: $paper;
-        outline: none;
-    }
+        // The wrapper is in the browser's top layer, where an element is placed against the window
+        // whatever its `position`: from the top of the first sheet, as wide as the sheet.
+        .cdk-global-overlay-wrapper {
+            position: absolute !important;
+            inset: 0 auto auto 0 !important;
+            width: 100% !important;
+            margin: 0 !important;
+        }
 
-    &:focus-visible {
-        box-shadow: 0 0 0 3px rgba(51, 98, 122, 0.45);
-    }
-}
+        .card-page .sheet {
+            margin: 0 auto;
+            box-shadow: none;
 
-// ---- the box behind an "i" ----
-
-.pop {
-    box-sizing: border-box;
-    width: min(560px, calc(100vw - 28px));
-    max-height: calc(100vh - 40px);
-    max-height: calc(100dvh - 40px);
-    padding: 0;
-    border: 1px solid $line;
-    border-radius: 12px;
-    background: $white;
-    color: $ink;
-    box-shadow: 0 10px 40px rgba(20, 40, 40, 0.35);
-    font: 300 1.0625rem/1.5 $text;
-
-    // "Close" above, the text under it; only the text scrolls.
-    &[open] {
-        display: flex;
-        flex-direction: column;
-    }
-
-    &::backdrop {
-        background: rgba(40, 30, 20, 0.38);
-    }
-
-    .pop-head {
-        flex: none;
-        display: flex;
-        justify-content: flex-end;
-        padding: 14px 16px 6px 22px;
-    }
-
-    .shut {
-        min-height: 32px;
-        padding: 3px 14px;
-        border: 1px solid $line;
-        border-radius: 16px;
-        background: $paper;
-        color: $ink;
-        font: 400 0.9375rem/1.4 $text;
-        cursor: pointer;
-
-        &:hover,
-        &:focus-visible {
-            border-color: $soft;
+            // A heading is not left alone at the foot of a sheet.
+            h2 {
+                break-after: avoid;
+            }
         }
     }
 
-    .pop-body {
-        flex: 1 1 auto;
-        min-height: 0;
-        overflow-y: auto;
-        overscroll-behavior: contain;
-        padding: 0 22px 18px;
+    // A sheet's end never falls inside a picture with its lines, a statement with what follows it or
+    // a line of a list.
+    :host ::ng-deep figure,
+    :host ::ng-deep li,
+    :host ::ng-deep p {
+        break-inside: avoid;
     }
 
-    .kicker {
-        margin-bottom: 6px;
+    // A browser leaves backgrounds out on paper; the bars, the keys of the map and the sea are backgrounds.
+    :host ::ng-deep * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
     }
 
-    blockquote {
-        margin: 0 0 6px;
-        padding: 0 0 0 14px;
-        border-left: 3px solid $line;
-        font: italic 300 1.0625rem/1.5 $text;
-    }
-
-    .src {
-        margin: 0 0 14px;
-        font: 400 0.9375rem/1.45 $text;
-        color: $soft;
-    }
-
-    .conv,
-    .looked {
-        margin: 0 0 12px;
-        font: 400 0.9375rem/1.45 $text;
-    }
-}
-
-// A link that leaves the site, with the site's mark for it.
-.out {
-    white-space: nowrap;
-
-    mat-icon {
-        width: 0.75em;
-        height: 0.75em;
-        margin-left: 0.2em;
-        vertical-align: baseline;
-    }
-
-    // Two links side by side are two.
-    & + & {
-        margin-left: 0.9em;
-    }
-}
-
-.big {
-    margin: 0;
-    font: 400 1.5rem/1.36 $text;
-    color: $dark;
-}
-
-.more {
-    margin: 6px 0 0;
-    font: 300 1.1875rem/1.45 $text;
-}
-
-figure {
-    margin: 0;
-
-    &.hero {
-        grid-column: 2;
-        grid-row: 1 / span 2;
-    }
-}
-
-.mat {
-    padding: 10px;
-    border: 1px solid $line;
-    border-radius: 12px;
-    background: $white;
-    box-shadow: 0 4px 16px rgba(40, 30, 20, 0.14);
-
-    // The picture's place, at the picture's shape (the template gives it), before the picture is here.
-    .place {
-        border-radius: 6px;
-        overflow: hidden;
-    }
-
-    img {
-        display: block;
-        width: 100%;
-        height: 100%;
-    }
-}
-
-figcaption {
-    margin-top: 8px;
-    font: 400 0.875rem/1.45 $text;
-    color: $soft;
-
-    .cap {
-        display: block;
-        font: italic 400 0.9375rem/1.4 $text;
-        color: $ink;
-    }
-}
-
-// ---- short blocks ----
-
-.blocks {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
-    gap: 0 44px;
-    margin-top: 8px;
-}
-
-.blk {
-    padding: 14px 0;
-    border-top: 1px solid $line;
-
-    .big {
-        font-size: 1.375rem;
+    // The small "i" opens a box, which paper cannot; nor can paper follow the row of part names.
+    :host ::ng-deep .tie,
+    :host ::ng-deep .sx-jump {
+        display: none !important;
     }
 }

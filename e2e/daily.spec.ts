@@ -388,7 +388,7 @@ test.describe('on a day whose bird has a historical plate', () => {
     await expectPath(page, 'birdle')
     const dialog = page.getByRole('dialog')
     await expect(dialog.locator('app-bird-card .title')).toHaveText(BIRD['Common name'])
-    await expect(dialog.getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
+    await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
     await page.locator('.card-page').evaluate(scroller => scroller.scrollTo(0, scroller.scrollHeight))
     await expect(dialog.locator('app-page-plate')).toHaveCount(0)
     await page.waitForLoadState('networkidle')

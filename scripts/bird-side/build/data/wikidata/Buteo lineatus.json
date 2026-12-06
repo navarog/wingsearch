@@ -1,0 +1,175 @@
+{
+ "about": "What the Wikidata item page of the bird gives for a weight and a wingspan, read by tools/wikidata_weight.py from the copy of the page named here. Wikidata’s data is CC0 1.0. A figure is shown on a page only when `shown` is true.",
+ "scientific": "Buteo lineatus",
+ "item": "Q1052043",
+ "label": "Red-shouldered Hawk",
+ "page": {
+  "file": "www.wikidata.org/Q1052043.extract.html",
+  "url": "https://www.wikidata.org/wiki/Q1052043",
+  "sha256": "c62361383e0b64dc190dcbadd78cc738cde274e207623b12a4cf279f89726c05",
+  "bytes": 11588,
+  "fetched": "2026-12-04T21:05:43Z",
+  "fetched_by": "an earlier part of this work (read here from the fetch tool’s cache)",
+  "log_line": 4558,
+  "extract_of": {
+   "sha256": "835da62512769642ca31e85fdcc320b73fbc4cc46013d34e5d0d9c88347542fb",
+   "bytes": 578392,
+   "groups": [
+    "P2067",
+    "P2050"
+   ],
+   "made_by": "tools/wikidata_weight.py extract; the whole page is not kept here"
+  }
+ },
+ "mass": [
+  {
+   "statement": "Q1052043$5b92d414-1060-47d5-b12f-7d944685834d",
+   "value": "550 gram",
+   "unit": "gram",
+   "figure": "550",
+   "qid": "",
+   "qualifiers": [
+    {
+     "property": "sex or gender",
+     "pid": "P21",
+     "value": "male organism",
+     "qid": "Q44148"
+    },
+    {
+     "property": "object of statement has role",
+     "pid": "P3831",
+     "value": "adult weight",
+     "qid": "Q78101716"
+    }
+   ],
+   "references": [
+    [
+     {
+      "property": "stated in",
+      "pid": "P248",
+      "value": "AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING",
+      "qid": "Q56946309"
+     }
+    ]
+   ],
+   "references_the_page_counts": 1,
+   "shown": true,
+   "shows": "550 g",
+   "of": "A grown male",
+   "id": "m"
+  },
+  {
+   "statement": "Q1052043$947f0d74-8eb1-41a0-b07b-f793a44f565b",
+   "value": "701 gram",
+   "unit": "gram",
+   "figure": "701",
+   "qid": "",
+   "qualifiers": [
+    {
+     "property": "sex or gender",
+     "pid": "P21",
+     "value": "female organism",
+     "qid": "Q43445"
+    },
+    {
+     "property": "object of statement has role",
+     "pid": "P3831",
+     "value": "adult weight",
+     "qid": "Q78101716"
+    }
+   ],
+   "references": [
+    [
+     {
+      "property": "stated in",
+      "pid": "P248",
+      "value": "AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING",
+      "qid": "Q56946309"
+     }
+    ]
+   ],
+   "references_the_page_counts": 1,
+   "shown": true,
+   "shows": "701 g",
+   "of": "A grown female",
+   "id": "f"
+  }
+ ],
+ "wingspan": [
+  {
+   "statement": "Q1052043$e5357966-45e7-c266-294f-599f1c4d3013",
+   "value": "102±12 centimetre",
+   "unit": "centimetre",
+   "figure": "102±12",
+   "qid": "",
+   "qualifiers": [],
+   "references": [
+    [
+     {
+      "property": "stated in",
+      "pid": "P248",
+      "value": "Handbook of the Birds of the World",
+      "qid": "Q1809095"
+     }
+    ]
+   ],
+   "references_the_page_counts": 1,
+   "shown": false,
+   "not_shown_because": "a wingspan from Wikidata is shown only where no book gives one"
+  }
+ ],
+ "papers": {
+  "Q56946309": {
+   "label": "AVIAN BODY SIZES IN RELATION TO FECUNDITY, MATING SYSTEM, DISPLAY BEHAVIOR, AND RESOURCE SHARING",
+   "title": "Avian body sizes in relation to fecundity, mating system, display behavior, and resource sharing",
+   "title_as_the_page_shows_it": "Avian body sizes in relation to fecundity, mating system, display behavior, and resource sharing (English)",
+   "authors": [
+    {
+     "name": "Terje Lislevand",
+     "as": "author",
+     "ordinal": "1",
+     "qid": "Q57195072"
+    },
+    {
+     "name": "Jordi Figuerola",
+     "as": "author",
+     "ordinal": "2",
+     "qid": "Q47502966"
+    },
+    {
+     "name": "Tamás Székely",
+     "as": "author name string",
+     "ordinal": "3",
+     "qid": ""
+    }
+   ],
+   "authors_order": "in the order of the item’s “series ordinal”",
+   "published_in": "Ecology",
+   "volume": "88",
+   "issue": "6",
+   "pages": "1605-1605",
+   "date": "June 2007",
+   "doi": "10.1890/06-2054",
+   "file": "www.wikidata.org/Q56946309.extract.html",
+   "sha256": "f2bdc5ff3e8affffcd288a8c00c00dccbd4cbbacc13108fe7f49b824d4ac7146",
+   "url": "https://www.wikidata.org/wiki/Q56946309",
+   "fetched": "2026-12-05T00:58:03Z",
+   "extract_of": {
+    "sha256": "0f440a4f3604cad1d56b6cbab910c3b61a0439a4fb56c8a0c15507b6cf2aa282",
+    "bytes": 84667,
+    "groups": [
+     "P50",
+     "P2093",
+     "P1476",
+     "P1433",
+     "P478",
+     "P433",
+     "P304",
+     "P577",
+     "P356"
+    ],
+    "made_by": "tools/wikidata_weight.py extract; the whole page is not kept here"
+   }
+  }
+ }
+}

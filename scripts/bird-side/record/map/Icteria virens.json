@@ -1,0 +1,85 @@
+{
+ "bird": "Icteria virens",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "breeds",
+   "words": "Eastern U. S.",
+   "fact": "map1",
+   "why": "“breeds throughout its range”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "MEX",
+   "kind": "winters",
+   "words": "winters through E. Mexico",
+   "fact": "map2"
+  },
+  {
+   "area": "BLZ",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. to Massachusetts, S. Minnesota, and S. Ontario",
+   "why": "limits (“N. to”): the book says how far north it goes, not that it fills those lands",
+   "fact": "nd1"
+  },
+  {
+   "words": "to Central America",
+   "why": "a limit (“to”): the book says how far the winter range reaches, not that it fills that land",
+   "fact": "nd2"
+  },
+  {
+   "words": "Middle and Western Provinces of the U. S.",
+   "why": "said of the Long-tailed Chat, a form of this bird; the United States is already filled, as “Breeds”, from the words on the eastern bird",
+   "fact": "nd3"
+  }
+ ]
+}

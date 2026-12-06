@@ -1,0 +1,404 @@
+{
+ "bird": "Buteo swainsoni",
+ "slug": "swainsons-hawk",
+ "name": "Swainson's Hawk",
+ "works": [
+  "coues1903"
+ ],
+ "cite_every_page": true,
+ "intro": {
+  "id": "form",
+  "say": "The book calls it Swainson’s Buzzard, or the Common American Buzzard.",
+  "on": [
+   "H:s"
+  ]
+ },
+ "funfacts": [
+  {
+   "head": {
+    "id": "ff1",
+    "say": "It eats insects, especially the grasshoppers and large crickets that abound in the West.",
+    "on": [
+     "food"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff2",
+    "say": "The book calls it “a light-weight Hawk”.",
+    "on": [
+     "light"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff3",
+    "say": "In many regions it is the commonest of the large hawks.",
+    "on": [
+     "range"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff4",
+    "say": "Its eggs look like hen’s eggs: nearly colourless and unmarked.",
+    "on": [
+     "eggslook"
+    ]
+   }
+  },
+  {
+   "head": {
+    "id": "ff5",
+    "say": "It nests on the ground, on cliffs, in bushes or in trees, and makes no difference between them.",
+    "on": [
+     "nest"
+    ]
+   }
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its nestlings are covered with white fluffy down.",
+   "on": [
+    "nestlings"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "It usually lays 2 eggs.",
+   "on": [
+    "eggs"
+   ],
+   "why": "kept in reserve"
+  },
+  {
+   "say": "The grown bird’s large quills, and those of the tail most of all, vary much in shade with wear. New feathers are strongly slate-coloured, old ones plain dark brown.",
+   "on": [
+    "wear"
+   ],
+   "why": "on the page under “How it’s built”"
+  },
+  {
+   "say": "The grown bird’s eyes are brown, never yellow. Its feet are rich chrome-yellow.",
+   "on": [
+    "soft"
+   ],
+   "why": "on the page under “How it’s built”"
+  }
+ ],
+ "eats": {
+  "tiles": [
+   {
+    "icon": "delapouite/rat",
+    "word": {
+     "id": "eat1",
+     "word": "food",
+     "from": "small mammals",
+     "to": "small mammals"
+    }
+   },
+   {
+    "icon": "lorc/snake",
+    "word": {
+     "id": "eat2",
+     "word": "food",
+     "from": "reptiles",
+     "to": "reptiles"
+    }
+   },
+   {
+    "icon": "delapouite/flying-beetle",
+    "word": {
+     "id": "eat3",
+     "word": "food",
+     "from": "insects",
+     "to": "insects"
+    }
+   },
+   {
+    "icon": "delapouite/cricket",
+    "word": {
+     "id": "eat4",
+     "word": "food",
+     "from": "grasshoppers and large crickets",
+     "to": "grasshoppers and large crickets"
+    }
+   }
+  ],
+  "blocks": [
+   {
+    "head": {
+     "id": "eatb1",
+     "say": "Its food is mainly small mammals, reptiles and insects.",
+     "on": [
+      "food"
+     ]
+    }
+   }
+  ]
+ },
+ "built": {
+  "length": {
+   "id": "len",
+   "number": "lenm"
+  },
+  "bars": [
+   {
+    "num": {
+     "id": "lenf",
+     "number": "lenf"
+    }
+   }
+  ],
+  "wingspan": {
+   "id": "span",
+   "number": "extm"
+  },
+  "spans": [
+   {
+    "num": {
+     "id": "spanf",
+     "number": "extf"
+    }
+   }
+  ],
+  "weight": {
+   "id": "weight",
+   "wikidata": [
+    "m",
+    "f"
+   ]
+  },
+  "figure": {
+   "figure": "coues-fig469",
+   "alt": "An old black-and-white engraving: a hawk-like bird perched on top of a wooden post.",
+   "caption": {
+    "id": "cap2",
+    "quote": "cap469"
+   },
+   "credit": "From Coues, 1903, p. 688. The caption says “From Brehm”; it does not name who drew the picture."
+  },
+  "look": [
+   {
+    "head": {
+     "id": "look1",
+     "say": "The grown male has a broad patch of bright chestnut on the breast, set off sharply from a pure white throat.",
+     "on": [
+      "male"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look2",
+     "say": "The grown female is much darker underneath than the male; her throat is pure white.",
+     "on": [
+      "female"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look3",
+     "say": "The grown bird’s eyes are brown, never yellow. Its feet are rich chrome-yellow.",
+     "on": [
+      "soft"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look4",
+     "say": "The grown bird’s large quills, and those of the tail most of all, vary much in shade with wear. New feathers are strongly slate-coloured, old ones plain dark brown.",
+     "on": [
+      "wear"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look5",
+     "say": "Its nestlings are covered with white fluffy down.",
+     "on": [
+      "nestlings"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "look6",
+     "say": "In North America, the book says, it takes the place of the Buzzard of Europe, and differs little from it in plumage.",
+     "on": [
+      "which"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "lookof",
+     "say": "The picture is the book’s, of the Buzzard of Europe. In the cut, its caption says, that bird cannot be told from one of the plumages of this one.",
+     "on": [
+      "cap469"
+     ]
+    }
+   }
+  ]
+ },
+ "lives": {
+  "map": {
+   "fills": [
+    {
+     "area": [
+      "CAN",
+      "su-USB",
+      "su-USK"
+     ],
+     "kind": "lives",
+     "word": {
+      "id": "map1",
+      "word": "range",
+      "from": "Western N. Am.",
+      "to": "Western N. Am."
+     }
+    }
+   ],
+   "not_drawn": [
+    {
+     "word": {
+      "id": "nd1",
+      "word": "range",
+      "from": "Mississippi Valley to the Pacific",
+      "to": "Mississippi Valley to the Pacific"
+     },
+     "why": "limits told by a river’s valley and an ocean, not areas of the map’s set"
+    },
+    {
+     "word": {
+      "id": "nd2",
+      "word": "range",
+      "from": "occasionally E. through the northern States to New England",
+      "to": "occasionally E. through the northern States to New England"
+     },
+     "why": "the book says it comes there only occasionally; the lands lie inside the main part of the United States, which is already filled"
+    },
+    {
+     "word": {
+      "id": "nd3",
+      "word": "range",
+      "from": "N. to Hudson’s Bay and the Fur countries, including Alaska",
+      "to": "N. to Hudson’s Bay and the Fur countries, including Alaska"
+     },
+     "why": "a limit (“N. to”); Alaska is already filled, and no area of the map’s set is named Hudson’s Bay or the Fur countries"
+    },
+    {
+     "word": {
+      "id": "nd4",
+      "word": "range",
+      "from": "S. to Central and South America",
+      "to": "S. to Central and South America"
+     },
+     "why": "a limit (“S. to”): the book says how far south the range reaches, not that the bird lives all through Central or South America"
+    }
+   ]
+  },
+  "which": {
+   "id": "which",
+   "say": "The book says “Western N. Am.”: the west of North America. The map fills Canada, the main part of the United States and Alaska, each whole, and no other land.",
+   "on": [
+    "range"
+   ]
+  },
+  "blocks": [
+   {
+    "head": {
+     "id": "liv1",
+     "say": "It lives in the west of North America, from the Mississippi Valley to the Pacific, and is abundant there.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv2",
+     "say": "Occasionally it comes east through the northern States to New England.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv3",
+     "say": "Its range reaches north to Hudson’s Bay and the Fur countries, including Alaska, and south to Central and South America.",
+     "on": [
+      "range"
+     ]
+    }
+   },
+   {
+    "head": {
+     "id": "liv4",
+     "say": "In most places it stays the year round, but it migrates from the far ends of its range.",
+     "on": [
+      "resident"
+     ]
+    }
+   }
+  ]
+ },
+ "names": {
+  "blocks": [
+   {
+    "head": {
+     "id": "nam1",
+     "say": "It is named after a man the book gives as “Wm. Swainson”.",
+     "on": [
+      "H:s"
+     ]
+    }
+   }
+  ],
+  "list_label": "Its English names in the book",
+  "list": [
+   {
+    "year_of": "coues1903",
+    "names": [
+     {
+      "id": "name1",
+      "word": "H:s",
+      "from": "Common American Buzzard.",
+      "to": "Common American Buzzard."
+     },
+     {
+      "id": "name2",
+      "word": "H:s",
+      "from": "Swainson’s Buzzard.",
+      "to": "Swainson’s Buzzard."
+     }
+    ]
+   }
+  ]
+ },
+ "doubts": [
+  "The picture under “How it’s built” (fig. 469) is not of this bird: it is the book’s picture of the Buzzard of Europe (“Buteo vulgaris of Europe”), which its caption says is “not distinguishable in the cut from one of the plumages of B. swainsoni”. The last of the sentences on the bird’s look, which stands at the picture, says so in plain words, and the caption stands under the picture. It is not the first picture of the page. Put to the owner as a decision. Ruled 5 Dec 2026: it stands as built.",
+  "The caption is shown without its note of the size (“… nat. size”): the fraction could not be read for certain on the picture of the page, enlarged twice. The three points on the page mark the gap.",
+  "The picture’s maker is not named: the caption says “From Brehm”. Beside the post at the lower right are pen strokes in a column that may be a draughtsman’s mark or may be grass; enlarged two and four times no name could be read in them, by the writer or by a second reader (who took them for grass, “about 80% sure”). The ground for calling the picture public domain is the publication in Boston in 1903 with no maker named (decision 8 of the mock-ups).",
+  "The map fills Canada, the main part of the United States and Alaska, each whole, for the book’s “Western N. Am.”: lands by name, and coarse. A first map filled the whole of North America as the map’s set draws it (with Greenland, Central America and the West Indies), a second the set’s “Northern America” (with Greenland, Bermuda and Saint Pierre and Miquelon); a fresh reader found each false, for the lands the book’s words do not cover. Alaska is filled because the book says “including Alaska”; the words stand inside a limit (“N. to Hudson’s Bay and the Fur countries, including Alaska”), and the reader of the fill called it the weakest of the seven. The book gives only the region and its limits; no second book was looked for. “S. to Central and South America” is a limit and is not drawn, so neither Mexico nor South America is on the map. The bird is listed for the later work that reads a second book.",
+  "“N. Am.” is read as North America: the site’s own reading of the book’s short form.",
+  "The weight is not from a book: Wikidata’s two figures (male 808 g, female 1.109 kg), each marked “adult weight”, each with a reference to a paper of 2007 that this site did not read. The page says so in the cell, in each ⓘ and under “Sources”.",
+  "Wikidata also gives a wingspan (127±10 centimetre, citing the Handbook of the Birds of the World); it is not shown, because the book gives one.",
+  "The lengths and the female’s wingspan are drawn as ranges (a faint bar to the greater figure and a full one to the lesser); the male’s wingspan is the book’s “about 49.00”.",
+  "One icon, a cricket, stands for the book’s “grasshoppers and large crickets”: no grasshopper was found in the set under the two names asked for. A rat stands for “small mammals”, a snake for “reptiles”, a beetle for “insects”: the nearest icons of the set. A second reader, shown each picture without its name, called the cricket “a long-legged jumping insect” that a child would call a grasshopper, and the rat a small rodent that a child would call a mouse; held against the words, each was called fitting.",
+  "“Indifferently” (of where it nests) is given as “makes no difference between them”, “represents” as “takes the place of”, “resident” as “stays the year round”, “iris” as “eyes”: the site’s own plain words.",
+  "“A light-weight Hawk” stands in the book beside a point of its wing feathers (“with only 3 primaries cut — not 4”); the page quotes the first words only.",
+  "The colours of the eyes and feet and the wear of the quills are from the description the book heads “Adult ♂ ♀:”, which begins on the page before; the sentences say “the grown bird”, and the two passages were cut anew so that each carries the mark.",
+  "The name at the top is the card’s, written as the site’s data writes it (“Swainson's Hawk”, with a typewriter’s apostrophe); the page’s own sentences use the curved one. Which of the two the page’s heading should carry is for the site to settle for every card name with an apostrophe.",
+  "Words the second readers marked as ones a child of ten may not know, kept because they are the book’s own words or the name of a thing: Buzzard, abound, cut, caption, plumages, chestnut, set off, nestlings, down, continent, abundant, range, Fur countries, migrates, Wm., quills, slate-coloured, wear, plumage, chrome-yellow.",
+  "The four measures stand in the descriptions the book heads “Adult ♂:” and “Adult ♀:”. Their passages were first cut as the figures alone; after a second reading they were cut anew so that each carries its mark (“Adult ♂: … Length 19.00–20.00”), and the ⓘ now shows it. A second reader, given the figures and the print of both descriptions but not the page’s labels, said of each whose it is; all four agree with the labels."
+ ]
+}

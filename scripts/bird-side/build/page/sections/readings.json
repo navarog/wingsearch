@@ -1,0 +1,2394 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Falco peregrinus",
+   "fact": "dive",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "It hunts by climbing high and then dropping steeply at great speed. Falconers call the dive a stoop.",
+   "key_sha256": "8bcd0742440af3c3e48aa0250f7df9fc235f4cafe5471efa907460cb82b76b0f",
+   "note": "'soaring to a […]' carries the first sentence, and the grounds do name the dive a 'stoop'. But they never say who calls it that: 'Falconers' is added (true of the real word, as far as I know, yet not in the grounds)."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "v-radar",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "The fastest dive that radar has reliably measured: 184 km/h",
+   "key_sha256": "03bd5d4ff8a5c1d1456bbf5204f3defca44a3a1cf70df5d4c17224f80aad521b",
+   "note": "Figure and unit match ('highest reliably measured […]'), but the source hedges it as 'Other sources state that...' and the label gives it as plain fact, unlike the two labels beside it that keep their attribution. The word 'dive' also rests only on 'these kinds of speeds'."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "v-some",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "What some sources say it can pass in a dive: over 320 km/h",
+   "key_sha256": "b0fba788c105ad893be235c5cdc27ffbe1f87046bc451aef4fd8023418f4b27f",
+   "note": "'Some sources state […] ... during its stoop': figure, unit, 'over' and 'some sources' are all kept.",
+   "rests_on": [
+    "wp:Speed/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "v-2005",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "One dive in 2005, as a television programme told it: 389 km/h",
+   "key_sha256": "fdf704835b0e76b08f14e50abff44b357bcbbcb8f16bb6d092caf635a44639f3",
+   "note": "'According to a […]': year, attribution, figure and unit match. 'Top speed' is not repeated but the figure is not made wrong by that.",
+   "rests_on": [
+    "wp:Speed/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "strike",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "It hits its prey in the air with a foot held clenched; the blow stuns or kills.",
+   "key_sha256": "e7904d99b58b04073381a525f4cbd0b0c484a64c0f7c2f144537052e5a06aae4",
+   "note": "'strikes its prey […]' carries the foot and the blow. But the source says prey is 'typically […] line says flatly that it hits its prey in the air, so the hedge is lost."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "How long: 34–58 cm",
+   "key_sha256": "a55efd4e68c1f184301233fa4985b99b446b98ab2f1cf4e708517339138bcab5",
+   "note": "'body length of […]': same figures, same unit, no hedge in the source.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "Wings spread: 74–120 cm",
+   "key_sha256": "5080dae6caecd471c5ed987e508756234a2c778722d752a12b367244b83545ad",
+   "note": "'a wingspan from […]': same figures, same unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "How heavy, a male: 330–1,000 g",
+   "key_sha256": "21a3549129c9c300e7594ffdfbbd2e4b739c1edce53b9324a61703470828544c",
+   "note": "'Males weigh 330 […]': same figures, same unit, for the male.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "How heavy, a female: 700–1,500 g",
+   "key_sha256": "4a2fc4b1dbce56d5868b3979dca2665827eb740d3a2a2154c812a2db285df138",
+   "note": "'females weigh 700 […]': same figures, same unit, for the female.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "bigger",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "The female is the bigger bird, by as much as 30%.",
+   "key_sha256": "cf3ca782e1d9574dc19fc4f0e7fffbc5191f94211a2afba16936e65b327199f1",
+   "note": "'the female measuring […]': 'by as much as 30%' keeps the 'up to'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Mountain ranges, river valleys and coasts are its usual country; more and more, cities too.",
+   "key_sha256": "784a48b7b140b0098834f04063b0b79698462537250994b4871c225d255f0702",
+   "note": "'lives mostly along […]': 'usual country' keeps 'mostly', 'more and more' keeps 'increasingly'.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "It hunts in the open: over water and marsh, valleys, fields and tundra.",
+   "key_sha256": "b82700d9ec50d745d375a21186f68b0031683245e09f41e47fe0f87350fd4de7",
+   "note": "'requires open space […]' carries 'hunts in the open', and the five places match. But the source says it 'often hunts over' them; the line drops 'often' and its colon makes the list read as the whole of where it hunts."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "In towns, tall buildings serve it as nesting cliffs.",
+   "key_sha256": "c57dfa61086430c196552e4ff3c8025965242ddcd5115cb50cad2e625284a595",
+   "note": "'taking advantage of […] 'these human-made structures ... closely resemble the […]' carry it. 'In much of […]' is left out, but the line does not claim every town.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "wp:Reproduction/p2/s9"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Nearly all of its food is medium-sized birds.",
+   "key_sha256": "7c189af103923f24914fa65d14ccf867d12b5490136628f490da5dfad30df0f4",
+   "note": "'its diet consists […]': 'Nearly all' keeps 'almost exclusively'.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Now and then it takes a small mammal, a reptile or an insect.",
+   "key_sha256": "93dab0f145ed12fe25a7f96c64425c4e74b7acd9e02179ad2669e79e3164f3ed",
+   "note": "'will sometimes hunt […]': 'Now and then' keeps 'sometimes'. The source says 'small reptiles' where the line says only 'a reptile'; this is a leaving-out, not a wrong claim.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "In cities, pigeons are most of what it eats.",
+   "key_sha256": "0cb11da768dd31889a915f25d67895b9e099d27396cb07bc53e66c81050225f2",
+   "note": "'In urban areas ... it subsists mostly […]': 'most of what it eats' keeps 'mostly'.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "It makes a habit of striking prey as big as itself, or bigger.",
+   "key_sha256": "782c22b0d9bd28a9eeaa755e6510a3369e5176b7c90bddce455214b8841e480c",
+   "note": "'habitually striking a quarry as large as itself or larger' is rendered word for word. The passage is tagged as of the form anatum and is an old book's claim given in the page's own voice; modern accounts (and the line 'Nearly all of its food is medium-sized birds') would put 'habitually' less strongly."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "An old book’s examples: grouse, ducks, herons and hares.",
+   "key_sha256": "feb265d2eb6689475a720f9d8375aab7cda761d21ae9c8661202eb092874960d",
+   "note": "'as Grouse, Ducks, Herons, hares, etc.': the four are the book's, and 'examples' covers the dropped 'etc.'."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–4 eggs",
+   "key_sha256": "2d3ea7213ac565be860fbcfabf91e028979a10f6ace5223ab93a957c92edd660",
+   "note": "'Generally three to […]': figure matches and 'usually' keeps 'Generally'.",
+   "rests_on": [
+    "wp:Reproduction/p5/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 29–33 days",
+   "key_sha256": "f4f4e97da9990afca3fd8b7979f7d2eec434169e6dee4386c0dbd084b1871bba",
+   "note": "'They are incubated […]': same figures, same unit.",
+   "rests_on": [
+    "wp:Reproduction/p5/s5"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "It builds no nest. The female scrapes a shallow hollow, mostly on a cliff edge, and lays there.",
+   "key_sha256": "11e263d8e7d716320bcfae1485983a6048920b01b242da0330eeee32c415a183",
+   "note": "'nests in a […]' and 'No nest materials […]' carry every clause; 'mostly' keeps 'normally'. 'Builds no nest' is a slightly free reading of 'No nest materials […]' but follows from it.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1",
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "An old book adds hollows in high trees.",
+   "key_sha256": "f964c43f0ca674e82452df7ea934aa679067afaca6a9b4cc292ba5ac386f0f15",
+   "note": "'nests on cliffs, niches of cut banks, or in hollows in high trees': the book passage gives exactly this."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "The shells are white or buff, marked in red or brown.",
+   "key_sha256": "6d2b5f3353bfaa2e4b166ec28da41a89002be3250c31f556000c19eaa3323f17",
+   "note": "'The eggs are […]': same colours; 'white or buff' for 'white to buff' is plain rewording."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "A pair stays together for life and comes back to its old nesting place each year.",
+   "key_sha256": "814e79fbed0ba9e12fc5266fa140a8596ca82d5b33b74aac5c1ca60304c5e1f9",
+   "note": "'A pair mates […]': both clauses stated, no hedge in the source to lose.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "It hunts mostly at dawn and dusk; in cities also by night.",
+   "key_sha256": "11ec17f099b3eb9cc2bda9a386ff02db4f6c8a3e2600d9b0f7d816483d1b3b0c",
+   "note": "'hunts most often […]': 'mostly' keeps 'most often', and the left-out migration clause does not make the rest wrong.",
+   "rests_on": [
+    "wp:Feeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "Only the birds that breed in the Arctic travel far for the winter.",
+   "key_sha256": "721b30432b0af5abfa98e92d702abc60ef942be0623fc4c81ea3cf22f66afeb0",
+   "note": "The source says 'Only populations that […]'; the line drops 'typically' and so makes an absolute 'Only ... travel far'. 'Arctic climates' also becomes 'the Arctic'."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "The whole map is filled for one word of the book: “cosmopolitan”, which means found all over the world.",
+   "key_sha256": "ae90dabe5def6028ab260d6c52673543b33801953e0ec81e4cf10d21a015372b",
+   "note": "The book does say 'in one or another of its geographical guises is cosmopolitan', so the one word is there. But the grounds show nothing of the map, so 'The whole map is filled' cannot be checked, and the gloss 'found all over the world' is the reader's dictionary, not the grounds."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Almost the whole Earth has it. Missing: the coldest polar lands, the highest mountains and most rainforest of the tropics.",
+   "key_sha256": "caa859f36ef507588c40f657cd26e02c2d877f9b6aa07412e692efb2ae50e4b5",
+   "note": "'found nearly everywhere […]': 'Almost' and 'most' are kept. 'Coldest' for 'extreme' and 'the highest' for 'very high' are free renderings but I read them as rewording.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "New Zealand is the one large ice-free land without it.",
+   "key_sha256": "b7dda274caf726808605a054629aa150b98fe01192beb6e1dc4ad6640b00ca70",
+   "note": "'The only major […]': 'the one large ice-free land without it' says the same.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "From the 1950s to the 1970s pesticides, above all DDT, thinned its eggshells. Fewer eggs hatched, and across a large part of its range it became endangered.",
+   "key_sha256": "d74a6ba5c64a0fe5b51f75c84b2cbdf3bc7e405a584bb0540b5b003dc293931a",
+   "note": "'endangered species over […]' and 'With thinner shells […]' carry each clause.",
+   "rests_on": [
+    "wp:Decline_due_to_pesticides/p1/s1",
+    "wp:Decline_due_to_pesticides/p1/s2",
+    "wp:Decline_due_to_pesticides/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Since DDT was banned in the early 1970s its numbers have come back, helped by guarded nest sites and by releases.",
+   "key_sha256": "976ee40ada47700b9365d6f745bd6003386885ffcfd7a92984ebfc11e69b1e6d",
+   "note": "'Since the ban […]': all three parts are stated.",
+   "rests_on": [
+    "wp:lead/p4/s4"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "The United States struck it from its endangered list in 1999, on 25 August.",
+   "key_sha256": "c311819a31b9491ec2e8587144ac3bcbf7be4909d9f6a52dd90ea372b929a3ca",
+   "note": "'removed from the […]': day, month and year match.",
+   "rests_on": [
+    "wp:Recovery_efforts/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "The male hands prey to the female in the air; she turns upside-down in flight to take it.",
+   "key_sha256": "fb426b2d69033ff7203a88d245c54bb2391429bd9d10495127a3130c58428a9f",
+   "note": "'The male passes prey ... to the female […]' and 'the female flies […]': both clauses stated, sexes not swapped.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4",
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "By one estimate it preys, somewhere in the world, on 1,500 to 2,000 kinds of bird: about a fifth of all there are.",
+   "key_sha256": "5d8f9f9764afa7b26ae088eb7be42ea5f143f02d2706e3752fee5dc97858b65d",
+   "note": "'it is estimated […]': figures match, 'By one estimate' and 'about' keep the hedges.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Its name means “wandering falcon”, in English and in Latin alike.",
+   "key_sha256": "c42cd7d965c637485820a28f8c1dfc181f847a71a4fb7b584d906d376d583790",
+   "note": "'Both the English […]', and the book gives 'Lat. peregrinus, wandering'."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "In North America it long went by the name duck hawk, and in Australia by black-cheeked falcon.",
+   "key_sha256": "626e8a249349fea914cf865f4b09649177c6a2c244ad45f11e00eebc932d7ece",
+   "note": "The two names and their places match ('black-cheeked falcon […]'). But the source says only 'Historically ... has also been […]'; 'long went by the name' adds a length of time, and drops the 'also' that marks them as side names."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "An old American book also calls it the Great-footed Hawk.",
+   "key_sha256": "483a2dd26d88644143558946fe72e688fbecbf2549009ac92484f4e93f7604a3",
+   "note": "'Duck Hawk. Great-footed Hawk.' stands in the book passage, so the name is there. The grounds do not say the book is American (they only name the form 'American Peregrine Falcon'); I believe it is in fact an American book, but 'American' is added here where the other lines say only 'an old book'."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "501",
+   "verdict": "true",
+   "line": "Three figures that do not agree. Wikipedia gives all three, and so does this page.",
+   "key_sha256": "f22c5cbb2dcb82273b805695fd8568d95e0c736c12d2badb50ea3b4650e2cf75",
+   "note": "The three items above give 184 km/h, over 320 km/h and 389 km/h, each with its own source sentence, and the 184 sentence itself says radar has 'never confirmed these […]', so they do not agree. All three sentences are given as source and all three figures stand on the page."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "Where a source gives two figures, the pale end of a bar shows the larger.",
+   "key_sha256": "12510f06209e512987c06eb7f79fddf5fbe8811412da264128029cb41d9a90f5",
+   "note": "Both items above do carry two figures from the source ('34 to 58 cm', '74 to 120 cm'), so the first half holds. Nothing in the grounds describes the bars, so whether 'the pale end ... shows the larger' cannot be told from the hand-out."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "501",
+   "verdict": "true",
+   "line": "A duck stands for “waterfowl”, a sparrow for “songbirds”.",
+   "key_sha256": "60872597f9e89dcc7d432a8720798c8f3da51fff134a06735448b282bc1868c6",
+   "note": "The grounds list 'delapouite/duck under waterfowl' and 'lorc/sparrow under songbirds', and the source sentence names both 'waterfowl' and 'songbirds' as food."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "No other bird in the world has a bill bent sideways. The Wrybill’s always turns to the right.",
+   "key_sha256": "b33c690526d93af49b4fcf92eb43f435d6d6fc0dc161ff3afd5acaf913948384",
+   "note": "The grounds claim only a beak ‘bent sideways in […]’ and say in the same sentence that the crossbills’ mandible tips are ‘bent sideways […]’; the line drops ‘in one direction’, so ‘No other bird in the world has a bill bent sideways’ is wider than its grounds. ‘Always turns to the right’ is given by both passages."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "angle",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "How far it turns to the right: about 12–26°",
+   "key_sha256": "6582d35f9c2dd1e3de02e2e6f20395f48d12f0856bfe403d21fa994d8707ccba",
+   "note": "‘slightly tilted towards […]’: same two figures, same unit, and ‘about’ is kept.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "bill2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Why it bends is not settled. One idea: it lets the bird reach insect larvae sheltering under stones. Nobody has proved it.",
+   "key_sha256": "1639cdcd70605d9ecd64ddbadaae8ca0265fd15bee675db753991f7f7f8e3b82",
+   "note": "‘is speculated to […]’: ‘one idea’ keeps ‘speculated’ and ‘nobody has proved it’ keeps the last clause. ‘Not settled’ follows from the same words.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "bill3",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "It runs fast round the stones and pushes its bill in sideways at every step.",
+   "key_sha256": "d7cf1e9ba5ce499da97b294a911acaaf3abc619efa72c629cf1393a0d3358deb",
+   "note": "‘running rapidly round the boulders ... and inserting its scoop sidewise at every step’: each clause is there, with ‘stones’ for ‘boulders’ and ‘bill’ for ‘scoop’."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "bill3b",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "So an 1873 book watched it get at the insects hiding there.",
+   "key_sha256": "924f013d2d67fba1c4f83fb8e09aa88c18f3e10e691cc5216b3f2b6f61d4e7ed",
+   "note": "The passage speaks of ‘any one who has watched this bird’ and says the bill goes in ‘in order to collect the insects and their larvæ that find concealment there’, which is the aim and not a sight of the bird getting them; ‘watched it get at the insects’ can fairly be read as more than that. The year 1873 is not in the grounds either."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "How long: 20–21 cm",
+   "key_sha256": "40f90b6346ccf8c1d84bf2966ec1f1a6042d70366c02485d51b2e9431c7097ff",
+   "note": "‘measuring 20 to […]’: same figures and unit, and the source has no hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "How heavy: 43–71 g",
+   "key_sha256": "79611c2c851ace52e54cd909af72c73f3bcaba09ab58d11e8d66bcde5c759930",
+   "note": "‘weighing between 43 […]’: same figures and unit, no hedge in the source.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "For breeding it wants a big braided river: one that keeps shifting and stays clear of weeds.",
+   "key_sha256": "a60f12b57fc34e77652eb14d6dc02d046cf1fa5310aa7d2dc25445fd28656560",
+   "note": "‘It breeds on […]’: ‘wants’ keeps ‘preferring’ and ‘stays clear of weeds’ is the last clause. ‘Keeps shifting’ is the page’s plain word for ‘dynamic’, which I take as rewording.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Outside the breeding season it lives on sheltered coasts and shallow estuaries.",
+   "key_sha256": "cf0a5e256b0ec41f92febd3d057798ade9c524697a57bc870a2f1d6f0773c6be",
+   "note": "‘After breeding ... they leave their […]’: both kinds of place are named, and ‘outside the breeding season’ follows from ‘after breeding’.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "An 1873 book never saw it far from water.",
+   "key_sha256": "eb458d8ccfe5a6e57d7e3f35b8501a76285b84f478d53a28ffbd398444714739",
+   "note": "‘Where we have seen this bird, it has never been far from water’: the same statement, kept as what the writers saw. The year 1873 is not in the grounds and I could not check it from them."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "It feeds along shallow channels and round the edges of pools, and now and then takes a small fish.",
+   "key_sha256": "9c3c7b5c63c12877cf6bd222c6315b62a2c27dfe5e26134bad81dd9c67bed631",
+   "note": "‘sometimes small fish’ is kept as ‘now and then’, but the source has the birds ‘usually found foraging […]’ and the line states the places flatly: the hedge ‘usually’ is lost."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "71de68601f1eb4948f4a2f867b09176d8d27e27deb016ebc248f552af7106106",
+   "note": "‘The clutch size […]’: same figure, no hedge in the source.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 30–36 days",
+   "key_sha256": "f229957de3db1853a989ccef39a5ff833256e96c10839973d1fa0c0313a25600",
+   "note": "‘incubated by both parents ... for 30 to […]’: same figures and unit.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "The nest is a shallow scrape among big stones or sand.",
+   "key_sha256": "0b742cd3d8fc0545aa3bf06053c6392375904a91a8d286a4e766c52309321fbf",
+   "note": "‘Nesting sites are […]’: the same, reworded.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "An 1873 book: the eggs are simply laid among the pebbles of a river bed, with nothing made ready.",
+   "key_sha256": "83502be3d1b1b54d3f7930fa96e529a0da8e46e74cd0239c0becd3660bfcbab3",
+   "note": "‘simply laid, without any preparation, amongst the pebbles of some river-bed usually’: the line keeps everything but ‘usually’, so the river bed is given as the rule without the source’s hedge. The year 1873 is not in the grounds either."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Egg colour: very pale grey with tiny brown spots, hard to tell from the shingle around.",
+   "key_sha256": "d3a3128b7b66e6016c70074c9c469a2a9c76d9bb01aa6df2dbfdcaddc059c7ab",
+   "note": "‘very pale grey […]’: colour, spots and the blending are all there.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "When something comes near its eggs it acts as if in distress and moves off, drawing the intruder away.",
+   "key_sha256": "9c42202c3d229451dfea8ea865c9f95bfd71e237c0cb628d60318eac4e9073d4",
+   "note": "‘distracts intruders by […]’: ‘acts as if in distress and moves off’ is the same. I read ‘drawing the intruder away’ as the source’s ‘distracts’; it is a shade stronger if taken to mean the intruder follows.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "In winter it roosts in big flocks, usually standing on one leg.",
+   "key_sha256": "1796200b239a4b7d531395a7664aa42febcfb001759eb7e4a65b438a51c3a2b7",
+   "note": "‘like to roost […]’ and ‘They usually roost […]’: both clauses are given and ‘usually’ is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "A pair stays together and returns, year after year, to its old territory.",
+   "key_sha256": "26d1c7260f7d3f9443a63729a6b289a98ac58b0793bcf19a3961ffec3155644c",
+   "note": "‘form monogamous bonds […]’: both clauses are there.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "a young bird, probably about ten days out of the egg, was got on the bed of the Rakaia, a river that crosses these plains",
+   "key_sha256": "a5a692724057c1d6b0c4d5ded4a98d98f95802f11dd4a1d7369587397dc6395f",
+   "note": "‘the young bird in the state in which it may be found probably some ten days from the date on which it emerges from the shell’ and ‘These specimens were obtained on the shingly bed of the Rakaia ... snow rivers that intersect the Plains of Canterbury’: ‘probably about’ keeps the hedge. It rests on ‘These specimens’ of the second passage being the specimens of the first, which is the plain reading but is not shown as one running text."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "The 1873 book names a river, the Rakaia, which crosses the Plains of Canterbury. The two islands and the bay are named in the newer edition of the book (1888).",
+   "key_sha256": "49444d93b3d15b03b420486bf0e9e83c1c5642d54fb40a192b9ed6f5d0b6cb91",
+   "note": "The places are all in the passages (‘the Rakaia ... the Plains of Canterbury’; ‘both the North and South Islands’; ‘the Bay of Plenty’), but the grounds carry no date, so which passage is the 1873 book and which the 1888 edition, the whole point of the line, cannot be told from them. Only the ids in wrybill-book.txt point that way (spread88 and north88 for the islands and the bay, no year mark on the Rakaia passage)."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "It lives nowhere but New Zealand.",
+   "key_sha256": "6befb90ccfdfe2c349afb9ffecd5e3b549762bc1541751172e43f8377ca85c66",
+   "note": "‘endemic to: New Zealand’ (Wikidata) and ‘The wrybill is […]’: ‘nowhere but’ is what endemic means.",
+   "rests_on": [
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "It breeds in the South Island, on rivers of Canterbury and Otago.",
+   "key_sha256": "8b9fc0bcc20f9c232477f9325056a4aaa089fbc1fdc58de23cb79883963dba24",
+   "note": "‘It breeds on […]’: the same, with ‘large braided’ left out.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Around late December to early February it leaves for harbours of the North Island; in August it flies back south.",
+   "key_sha256": "7cbcd56d6f7a9a45b8ab2b79ad97f56f3de305e7b0576108056430288e4d649b",
+   "note": "‘around late December […] ... the North Island’ and ‘Migration back to […]’: times and the hedge ‘around’ are kept. ‘Harbours’ is narrower than ‘shallow estuaries and […]’, but three of the four areas named are harbours (the fourth is the Firth of Thames), so what remains is not wrong.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "pop-1940",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "Birds in 1940, when it was protected: about 2,000 birds",
+   "key_sha256": "a9223f5be0e55a9f3c653878d4ddb62a8d268baa882ea77b2714de764ddb4a00",
+   "note": "‘In 1940 they […]’: the figure and ‘about’ match, but the sentence only sets the protection and the rise side by side. It does not say outright that the count of around 2000 is of 1940, which is what the label names."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "pop-now",
+   "kind": "fig",
+   "round": "501",
+   "verdict": "true",
+   "line": "Birds now: about 5,000 birds",
+   "key_sha256": "96308b134a1ee3617f05604c1a4451c432609c6e96213a31145fa9373b7efbcc",
+   "note": "‘The current population […]’: same figure, ‘about’ for ‘around’, ‘now’ for ‘current’."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "Its chief enemies are animals that people brought in: stoats, ferrets, weasels and hedgehogs.",
+   "key_sha256": "d28383d10de761b060caa0db1fd8835fb39d27473acd7ec8278ec7e754e4670d",
+   "note": "‘Introduced mammalian predators […]’: the four animals and ‘brought in’ are right, but ‘a significant threat’ is not ‘chief enemies’, and ‘such as’ (examples only) is lost."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Floods at nesting time, weeds spreading over the shingle and vehicles on the river beds add to the danger.",
+   "key_sha256": "4ef0db575794138cda15c613eb461e859b05f79af15d1b6a1f04adb862fea5e4",
+   "note": "‘flooding during nesting time ... disturbance from vehicles […]’ and the introduced plants that ‘threaten the wrybill’s […]’ where the birds want ‘an open clear […]’: all three dangers are given. ‘Weeds’ stands for the introduced gorse, willow, broom and lupin.",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s2",
+    "wp:Predators_and_threats/p1/s8"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "doubt",
+   "line": "It now holds only about 60% of the range it once had.",
+   "key_sha256": "1b4e553ffe4801d72bf27d0dad83350bb92c857b9dc15d22c2f6309b07f2bae5",
+   "note": "‘now only occupies […]’: the figure, ‘only’ and ‘about’ match, but ‘estimated’ is dropped, so ‘the range it once had’ is stated as known. A small loss of hedge, nothing else."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "When it runs, its legs, seen from the side, seem to spin like the spokes of a wheel.",
+   "key_sha256": "c4d8394f952ddc37c75a1c38f5ed32ea4ea00a960ee55fe0d311b4ae6993563e",
+   "note": "‘their little black legs, when viewed sideways, appearing to revolve like the spokes of a wheel’: the same, with ‘seem’ keeping ‘appearing’."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "In the 1800s its numbers fell because museums collected it for its strange bill.",
+   "key_sha256": "823f927e8c9c7ca315bd06f7a8f85c71f26b5a0bf3daf266d64bee5f2180fd15",
+   "note": "‘The population declined […]’: time, cause and reason are all given.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "In 1862 a Mr. Gray wrote that the bent bill was only a fault, and that most of these birds had straight bills.",
+   "key_sha256": "5567aa61b6aaa2771d9bcbe12b799d87c039ab262128779f3eb2f5219918b804",
+   "note": "‘Mr. G. R. Gray, in his List of New-Zealand Birds (July 1862), pronounced the curved bill a mere deformity, adding “the bill is perfectly straight in most specimens”’: year, name and both statements are there, with ‘only a fault’ for ‘a mere deformity’."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "The 1873 book says his words about straight bills seem to have been a guess.",
+   "key_sha256": "435e0466d750194741a9f83bf5439f4c6773ca04326c13c012454508c4f1ee88",
+   "note": "‘a statement which appears to have been purely hypothetical’: ‘seem to have been a guess’ keeps the hedge ‘appears’. The year 1873 is not in the grounds and I could not check it from them."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "Its Māori name is ngutuparore.",
+   "key_sha256": "e514eac9a940e9f71692962ce3855ac9b4e4c951430a72a954e7505633f2aea0",
+   "note": "‘(Māori: ngutuparore)’: the same word, letter for letter.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "501",
+   "verdict": "true",
+   "line": "An 1888 book gives its native name as Ngutupare.",
+   "key_sha256": "a63729696da5d1bf9fa7dc745c35cfdcad87138b0e7a55de7bfe66f6d7247e00",
+   "note": "‘Native name.—Ngutupare.’: the same word, letter for letter. The year 1888 is not in the grounds; in wrybill-book.txt this passage’s id has no 88, though it stands just before the passages that do."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "501",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Wrybill”, the revision of 17 May 2026: no sentence gives one. Wikidata, item Q901136, as it stood on 20 November 2026: no wingspan. Buller, 1873, pp. 216–220, and Buller, 1888, vol. 2, pp. 9–10: the folded wing only (“wing, from flexure, 4·75”).",
+   "key_sha256": "1190d03672b8a4da91ac73f548d5f4e3ba3bb339be3b4454ce4bc7598a58ca24",
+   "note": "No wingspan is in any of the three files: the article gives only length and weight, Wikidata has no P2050 statement although the tool reads that property, and the only wing measure among the book passages is ‘wing, from flexure, 4·75’, quoted exactly. The files show revision ids (1354710637 and 2572798938) but not the dates 17 May and 20 November 2026, nor Buller’s name, the years or the page numbers, so those parts, and ‘only’ for whole pages, reach further than I can check."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "501",
+   "verdict": "true",
+   "line": "A shrimp stands for “minute crustaceans”, which are an 1888 book’s words.",
+   "key_sha256": "2e96f6457167485811fb753aff0e6c3183fa601215250f6a2e6ae7d9060196c3",
+   "note": "‘delapouite/shrimp under “minute crustaceans”’ and the passage ‘feeds upon minute crustaceans, fluviatile insects, and other marine life’: the icon and the quoted words are as the note says. The year 1888 is not in the grounds (the passage’s id in wrybill-book.txt is food88)."
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "hide1",
+   "kind": "say",
+   "round": "502",
+   "verdict": "doubt",
+   "line": "Its feathers look like dried leaves, and by day it sits still on a branch: very hard to see.",
+   "key_sha256": "2316e366a9c04bfc829cdb7ca3532e95dc3edfe3db46ca5dfba5fd6dbe2833bd",
+   "note": "The grounds say the bird 'roosts […]'; they give no time, so 'by day' is added, and 'difficult' has been raised to 'very hard'. 'Sits still' is also only one reading of 'roosts quietly'."
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "hide2",
+   "kind": "say",
+   "round": "502",
+   "verdict": "doubt",
+   "line": "When alarmed it slowly lifts its bill skyward and passes for a broken branch.",
+   "key_sha256": "0548cea843da457cabbf43cd4a99150a3e72f99a6f16007bfe97266843767977",
+   "note": "'Slowly lifts its bill skyward' matches 'slowly moves its […]', but the grounds say it 'can easily […] broken branch and the line states flatly that it 'passes for' one. The gain in certainty is small, but the 'can' is gone."
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "hide2b",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "An 1895 book tells of one found asleep by day across a bamboo, its bill turned upwards and its eyes closed.",
+   "key_sha256": "e3de8c1d8ee94ff9f82415dcbc743b8cf25a3830d09446c2ddbb11b7623b4b77",
+   "note": "The citation year is 1895, and 'found one sleeping perched across a bamboo in the daytime' with 'its bill was turned upwards and its eyes closed' is carried over with nothing added.",
+   "rests_on": [
+    "sleep"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "hide3",
+   "kind": "say",
+   "round": "502",
+   "verdict": "doubt",
+   "line": "It keeps to one roost for months.",
+   "key_sha256": "e5a7869d171bda2827aa69ba94cec83c1f727baa5ebc5bf22d5926ac7f788924",
+   "note": "The grounds say it 'regularly uses […]'; 'keeps to one roost' drops 'regularly' and can be read as unbroken, exclusive use. The gap is small, but the line is the firmer of the two."
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "len",
+   "kind": "fig",
+   "round": "502",
+   "verdict": "true",
+   "line": "How long: up to 23 cm",
+   "key_sha256": "ca7362149a2262b6653330a10eb21a42036f2673f89a4f4e1ea89b44abc21b5c",
+   "note": "'This bird reaches […] ... in length' gives the figure 23 and the unit cm for length, and 'reaches' is fairly shown as 'up to'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "look1",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "Males are grey-brown, finely barred, the crown spotted; females are redder, a rufous or chestnut brown.",
+   "key_sha256": "459d5436eae4bdf74dea3ba154352bdce29ad6de2671e20e5a497967d4b07520",
+   "note": "'Gray-brown with […]' and 'more rufous or […]' are both carried; 'redder' is only a gloss of 'more rufous'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "look2",
+   "kind": "say",
+   "round": "502",
+   "verdict": "false",
+   "line": "A wide, hooked bill, and big eyes that face forward.",
+   "key_sha256": "f3e4a78b5f8fad3e82a0cbc3a44951b371e58f95c2ee80fbe90074c8a43cca36",
+   "note": "The grounds give 'a wide and […]' and 'eyes facing forward', but 'large' belongs to the head ('the large head […]'), not to the eyes, so 'big eyes' is not stated. Frogmouths do in fact have large eyes as far as I know, but these grounds do not say it."
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "food1",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "It takes them on the wing, or picks them off the ground and off branches.",
+   "key_sha256": "ce9ad6774cfa7d6abbe0ea643f85b0b547f58310723e697c0c523ef4ffe96118",
+   "note": "'Catching them in […]' matches all three ways of feeding. 'Them' has no antecedent inside the line and has to be the 'insects' of the grounds, named elsewhere on the page.",
+   "rests_on": [
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "502",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1 egg",
+   "key_sha256": "0e48ba192cb32668d94ae2e9d37b108d9f7fdcd83bed2758f13881f5dc7ddfe7",
+   "note": "'The bird incubates […]' gives one egg, with no hedge in the source and none in the line.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "The egg is pure white, smooth and without gloss; an 1895 book judged so from fragments of one.",
+   "key_sha256": "8c1e7a668032ec91c1f4d5625323fc75f3dedc716566c5a24074bbf41674bd1a",
+   "note": "'Fragments of the egg showed that it was pure white, smooth, and glossless', citation year 1895. The line names the fragments of one egg as the basis, so the general 'The egg is' is not left standing alone.",
+   "rests_on": [
+    "egg"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "A small pad of moss makes the nest: down inside, lichen and bark outside.",
+   "key_sha256": "8cddcd536fb590455d1114498d1aa114974519b34a265b9ddf224f86741e3441",
+   "note": "'A small pad […]': the pad, the moss, the down lining and the lichen-and-bark outside all match.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "An 1895 book describes one in the fork of a sapling, about 15 feet from the ground.",
+   "key_sha256": "3baa3b5a659fa04d0f2b110624e0261fc8c2e05fc3ec89fd3509c316960d307c",
+   "note": "Citation year is 1895, and 'in the fork of a sapling about 15 feet from the ground' is carried with its 'about', the figure 15 and the unit feet.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "By day the male often sits on the egg; at night the two parents take turns.",
+   "key_sha256": "6e024797a04f263efbf724f09177eb7654a355e81e3041c96059639ad0cab123",
+   "note": "'The male often […]': 'often' is kept, and 'sits on the egg' and 'take turns' are plain rewordings of 'broods' and 'share the duty'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "502",
+   "verdict": "doubt",
+   "line": "It is a bird of the night, and is rarely seen by day.",
+   "key_sha256": "f8ec151f09903eb5d15e972f439404ff24fe9a15d3733db74e4a0200d23d8f9b",
+   "note": "'Nocturnal' supports 'a bird of the night', but the grounds say 'rarely seen during […]'. Dropping that exception makes 'rarely seen by day' broader than the source."
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "502",
+   "verdict": "doubt",
+   "line": "Its way of threatening: a mouth opened wide.",
+   "key_sha256": "e6e8b04e4721084b93ffb103a03b755fc2a11d460b035ea8d4b0e88b027852cf",
+   "note": "The grounds say it 'may open […]'; the line loses the 'may', and 'Its way of threatening' presents this as the bird's settled, single way."
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "Small songbirds sometimes mob it where it roosts by day.",
+   "key_sha256": "abf4a651cf912faeeee7a643885020063efa4d02fab0f8b8e1d7f8b051b73dca",
+   "note": "'It is sometimes […]': 'sometimes', the day roost and the small songbirds are all kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s7"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "Two homes: Sri Lanka, and the Western Ghats in the south-west of India.",
+   "key_sha256": "8cc1dd9552921af2eed8f51960a1ce1d31a432dff25bab7811811f0d7c86a23d",
+   "note": "'Found in the […]' names exactly these two places, so 'Two homes' only counts what is given.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "It lives in tropical forest, mostly where the undergrowth is thick.",
+   "key_sha256": "2c38c034a4233d9b09e3115bdd41ed11a6eaed86554aa7f410b85c989282fe36",
+   "note": "'Its habitat is […]': the hedge 'usually' is kept as 'mostly', and 'thick' stands for 'dense'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "Now and then it turns up in more disturbed places, plantations among them.",
+   "key_sha256": "0a9a3b1ff2e3c584a9f3d987721c0eb782d3e4fa9ef26d69eb4e2b26805106b4",
+   "note": "'It can sometimes […]': 'sometimes' is kept as 'Now and then', and plantations are given as one case among others.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "con1",
+   "kind": "say",
+   "round": "502",
+   "verdict": "doubt",
+   "line": "It is easily overlooked, being active at night and well hidden; two observers in an 1895 book thought it less rare than it seems.",
+   "key_sha256": "3cc7a30dc1c8e63dae4a54d18e7844970d47cd35c60d3d2abb14008b2ec2e750",
+   "note": "The second half is sound ('Both Legge and Bourdillon ... both think this species less rare than it appears to be', citation year 1895). But 'Its presence may […]' has become 'It is easily overlooked': the 'may' is lost and 'easily' is added."
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "Once the chick has flown, the male wrecks the nest.",
+   "key_sha256": "65ecf86712aa6fc8eef8c86daefdd2cdf9ecc408733c4698a8920d65f8e33783",
+   "note": "'After the chick […]': 'has flown' for 'fledges' and 'wrecks' for 'destroys' are plain rewordings.",
+   "rests_on": [
+    "wp:Behaviour/p2/s5"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "502",
+   "verdict": "true",
+   "line": "The young bird may stay a couple of months longer, huddled between its parents where they roost.",
+   "key_sha256": "a82464ad0af0ae6c0dd3b308f7f5828f7f2abe5fbe45652707d4fdd62be55d26",
+   "note": "'The juvenile may […]': 'may' and 'a couple of months' are kept. 'Longer' is the only word not in the grounds and says no more than 'stay' already does.",
+   "rests_on": [
+    "wp:Behaviour/p2/s7"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "502",
+   "verdict": "doubt",
+   "line": "Looked for, and not found: a wingspan; Read for it: Wikipedia, “Sri Lanka frogmouth”, the revision of 29 August 2026: no sentence gives one. Wikidata, item Q1267780, as it stood on 21 August 2026: no wingspan. Blanford, 1895, pp. 196–197: the folded wing only (“wing 4·75”).",
+   "key_sha256": "541cbd3f5b16680bff323ffd60d954dab9b44fd236a17f8062386e9aacf26cd4",
+   "note": "No wingspan is in any of the three files (the article speaks only of 'small wings', 'wing coverts' and a 'wing mirror'; Wikidata shows only P141 and P181, no P2050; the book has 'wing 4·75', quoted exactly), but the passage says only 'wing', so 'folded' is the note's own gloss, though as far as I know it is how such handbooks measured. The dates and 'pp. 196–197' reach past the files, which give only revision numbers 1371971314 and 2533954809 and no page numbers."
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "502",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Sri Lanka frogmouth”, the revision of 29 August 2026: no sentence gives one. Wikidata, item Q1267780, as it stood on 21 August 2026: no mass. Blanford, 1895, pp. 196–197: none.",
+   "key_sha256": "5ad2cccf802b507833bb9c512b249fa5c07ce8c513231b2077926d0208dc7748",
+   "note": "No weight or mass is in any of the three files: no article sentence gives one, Wikidata shows only P141 and P181 (P2067 mass is read but absent), and the book's size passage gives only length, tail, wing, tarsus and bill width. The dates and 'pp. 196–197' reach past the files (revision numbers 1371971314 and 2533954809 only, no page numbers in the book passages), so 'none' holds for the passages given, not for whole pages I cannot see."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "dive",
+   "kind": "say",
+   "round": "503",
+   "verdict": "true",
+   "line": "It hunts by climbing high and then dropping steeply at great speed. The dive is called a stoop.",
+   "key_sha256": "bf255f54874a39de33ec30ab0f2230323125714af71d3dc08e617471ca04cdad",
+   "note": "Grounds: \"hunting stoop (high […]\"; climbing high, dropping steeply, great speed and the name stoop are all there. \"It hunts by\" rests on \"characteristic hunting stoop\", which is close enough.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "v-radar",
+   "kind": "fig",
+   "round": "503",
+   "verdict": "true",
+   "line": "The highest reliably measured, other sources say: 184 km/h",
+   "key_sha256": "1115bff1d966d8521480396dd4253af9a0f7955300e7aa350b329d2ca87a2cd5",
+   "note": "Grounds: \"Other sources state ... the highest reliably […])\"; figure 184, unit km/h and the attribution to other sources all match, and the source has no \"about\" to lose.",
+   "rests_on": [
+    "wp:Speed/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "strike",
+   "kind": "say",
+   "round": "503",
+   "verdict": "true",
+   "line": "It usually strikes prey in mid-air, with a clenched foot; the blow stuns or kills.",
+   "key_sha256": "002dbd1de9562af031ec6c8c45b1845a2aba26572ec2d55ccfba6681488af1db",
+   "note": "Grounds: \"typically struck and […]\"; \"usually\" keeps \"typically\" and the blow that stuns or kills is the impact.",
+   "rests_on": [
+    "wp:Feeding/p4/s6"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "503",
+   "verdict": "true",
+   "line": "It needs open space to hunt, so it is often over open water, marsh, valleys, fields or tundra.",
+   "key_sha256": "ac69ebae63e92e42865acc58aa4f6e09bdf51155ed3b64566e5841c83c44fc30",
+   "note": "Grounds: \"requires open space […]\"; cause, \"often\" and the five places are kept. \"Is often over\" is slightly looser than \"often hunts over\" but follows from it.",
+   "rests_on": [
+    "wp:Feeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "503",
+   "verdict": "true",
+   "line": "It makes a habit of striking prey as big as itself, or bigger.",
+   "key_sha256": "575f80a330c7f8bce5b431ca2161cc65412043a02c382464b4aa234fd3933061",
+   "note": "Grounds: \"habitually striking a quarry as large as itself or larger\"; \"makes a habit of\" keeps \"habitually\". The line does not say this comes from a 1903 book writing under the form anatum, and by what I know most prey of the real bird is smaller than the falcon, so the old book's \"habitually\" is on the strong side.",
+   "rests_on": [
+    "prowess"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "503",
+   "verdict": "true",
+   "line": "An old book’s examples: grouse, ducks, herons and hares.",
+   "key_sha256": "42888ffb95ae1848cfc53d1ae08b6ff9b07afc42e816f599edd95ff80cf84ecd",
+   "note": "Grounds: \"as Grouse, Ducks, Herons, hares, etc.\" in Coues 1903; the four are the book's own, and \"examples\" covers the dropped \"etc.\".",
+   "rests_on": [
+    "prowess"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "503",
+   "verdict": "true",
+   "line": "An old book adds hollows in high trees.",
+   "key_sha256": "b47e4f090d487df2f03176b6f906b30582d58659d16c36a69209c71413aa9fbf",
+   "note": "Grounds: \"nests on cliffs, niches of 'cut banks,' or in hollows in high trees\" in Coues 1903, so the old book does name hollows in high trees. \"Adds\" refers to a line above that I was not given, and the book says it of the form anatum.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "503",
+   "verdict": "true",
+   "line": "Its eggs: white or buff, marked in red or brown.",
+   "key_sha256": "866fa762990b3e30529ce68a826493ea571eab6fcaf3acb7924720a60512d60b",
+   "note": "Grounds: \"The eggs are […]\"; ground colour and marking colours match. \"White or buff\" for \"white to buff\" turns a range into two alternatives, a small loss that does not make the line wrong.",
+   "rests_on": [
+    "wp:Reproduction/p5/s4"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "503",
+   "verdict": "true",
+   "line": "As a rule, only the breeders of Arctic climates travel far for the winter.",
+   "key_sha256": "59b3cda9daeeaf6d75053eaee6b66943ab09aa026c405eff8b6464b848a8ce13",
+   "note": "Grounds: \"Only populations that […]\"; \"as a rule\" keeps \"typically\", \"travel far\" is \"migrate great distances\", and \"only\" is the source's.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "503",
+   "verdict": "true",
+   "line": "Falconry with this bird is over 3,000 years old; it began among nomads of central Asia.",
+   "key_sha256": "d5c0dcab26f95ab6b3f8483ba5c1bb764c25a973d5d0b6ee7cd2236bd55216a2",
+   "note": "Grounds: \"used in falconry […]\"; \"over 3,000 years\" and \"began among nomads of central Asia\" say the same and add nothing.",
+   "rests_on": [
+    "wp:Use_in_falconry/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "nam0",
+   "kind": "say",
+   "round": "503",
+   "verdict": "true",
+   "line": "Its name means “wandering falcon”, in English and in Latin alike.",
+   "key_sha256": "4a711c264eec5f533356de49631c4ab4e8ea1589aa1dd0a8d248acffdf32889d",
+   "note": "Grounds: \"Both the English […]'\" and Coues's \"Lat. peregrinus, wandering\"; \"in Latin\" for the scientific name is carried by the second. That falco is Latin for falcon is not spelled out but is implied by the first sentence.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "503",
+   "verdict": "true",
+   "line": "In the past it has also been called the duck hawk (North America) and the black-cheeked falcon (Australia).",
+   "key_sha256": "8df9173d41979d2cc4f4279e7a121cea21d7658555ed3d99d4ec4a9994aecbb9",
+   "note": "Grounds: \"Historically ... known as the […]\"; \"in the past\" is \"historically\", and both names sit with the right place.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "503",
+   "verdict": "true",
+   "line": "A 1903 book of North American birds also calls it the Great-footed Hawk.",
+   "key_sha256": "d62c5ce8a134da2046cd2f54ad2773e0575d4117210ba257cc185de66b66b5bf",
+   "note": "Citation \"Key to North American Birds, vol. 2, 1903\" matches \"a 1903 book of North American birds\", and the passage lists \"Great-footed Hawk\" after \"Duck Hawk\". The book gives the name to the American form anatum, which the line's wording about North American birds fairly signals.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "503",
+   "verdict": "true",
+   "line": "Three figures that do not agree. Wikipedia gives all three, and so does this page.",
+   "key_sha256": "6ef60b21422c9ccd40bc0509eea7dde2079425400fd8905969e3f649a682aca9",
+   "note": "The page lines above give 184 km/h, over 320 km/h and 389 km/h, each matching its source sentence, and the 184 sentence says radar \"never confirmed these […]\", so the three are not in agreement. Strictly the clash is 184 against the other two, since 389 is itself \"over 320\".",
+   "rests_on": [
+    "wp:Speed/p1/s4",
+    "wp:Speed/p1/s2",
+    "wp:Speed/p1/s3"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "hide1",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "Its feathers have the colours of dried leaves, and it roosts quietly on a branch: hard to see.",
+   "key_sha256": "85ba3ee9d5ace457e9874a9d692535c2408f62b1bc40bbbb5cf3f629abfc23ba",
+   "note": "Judged by \"plumage coloration resembles […]\", \"roosts quietly on branches\" and \"making it difficult […]\": all three clauses are there and nothing is added. \"Have the colours of\" for \"resembles that of\" is the nearest point of strain, but I read it as plain rewording.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "hide2",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "When alarmed it slowly lifts its bill skyward, and can then easily be taken for a broken branch.",
+   "key_sha256": "8cb7ad678e6d6cb4d120ae156bd7e04887d681f7cffbbe64f066cd6d6d46e6f5",
+   "note": "Judged by \"When alarmed ... it slowly moves […]\": \"slowly\", \"can\" and \"easily\" are all kept. The line drops \"at its perch\" and \"jagged\" and adds \"then\", but the ground ties the mistaking to the same alarmed posture, so what remains is not made wrong."
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "hide3",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "It regularly comes back to the same roost for months.",
+   "key_sha256": "a366b883fd29cb5fbe87f716c5c24c979be00aa3ccef35e73d5b7a9aa87e2b2d",
+   "note": "Judged by \"It regularly uses […]\": \"regularly\", \"same roost\" and \"for months\" are kept. \"Comes back to\" for \"uses\" follows directly from regular use of one roost spot over months."
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "look2",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "A large head, a wide hooked bill, and eyes that face forward.",
+   "key_sha256": "7ef50b31e5b72e62f2636c184835b80d9478e827e13f47d57db789ffb5483a54",
+   "note": "Judged by \"a wide and […]\": all three features are stated. The nostrils and the binocular vision are left out without harm.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "It is a bird of the night, rarely seen by day except at its roost or when flushed.",
+   "key_sha256": "aba492526e4f7453bbfe50f18191c04f3befca085689bf6df4c456a1aed899cc",
+   "note": "Judged by \"it is nocturnal\" and \"rarely seen during […]\": \"rarely\" and both exceptions are kept, and \"bird of the night\" is no more than \"nocturnal\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "It may threaten by opening its mouth wide.",
+   "key_sha256": "e244a3e942af8af51f228c65749dfd3f0c0edc0593d7b63d4776b9684cd9a920",
+   "note": "Judged by \"It may open […]\": the hedge \"may\" is kept and \"threaten by opening its mouth wide\" is the same statement turned round.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "con1",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "It may be overlooked, being active at night and well hidden; two observers in an 1895 book thought it less rare than it seems.",
+   "key_sha256": "9ea3037924389a24b41f8cfe19673b062cb0c2a887efc04bcf0762bc7dc0d00a",
+   "note": "Judged by \"may be overlooked […]\" and \"Both Legge and Bourdillon ... both think this species less rare than it appears to be\", cited to Blanford, 1895, p. 197: the \"may\" is kept, two named men are two observers (they \"noticed\" the cry), and the year 1895 matches the citation. \"Well hidden\" for \"camouflage\" is a little loose (the \"well\" is the line's own) but I read it as rewording, not an added claim.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s4",
+    "cry"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "504",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan; Read for it: Wikipedia, “Sri Lanka frogmouth”, the revision of 29 August 2026: no sentence gives one. Wikidata, item Q1267780, as it stood on 21 August 2026: no wingspan. Blanford, 1895, pp. 196–197: the only measure of a wing is “wing 4·75”; no spread of the wings is given.",
+   "key_sha256": "0b7be7df5f24b08496162a4fda4adf67ec533922c40bcb42aa89ab17702d35d6",
+   "note": "Article header gives revision 1371971314, last edited 29 August 2026, and none of its sentences gives a wingspan (only \"23 centimetres (9.1 […]\" and \"small wings\"); the Wikidata header gives Q1267780, last changed 21 August 2026, with only P141 and P181 stated and no P2050 (wingspan); the book file's only wing measure is \"wing 4·75\" (p. 197, quoted exactly) and no spread of the wings appears in any passage, including those from pp. 193-194. One point cannot be checked from these files and is not marked down: that pp. 196-197 is the range of the book's whole account (the passages of the species account do all carry p. 196 or p. 197)."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "No other bird in the world has a bill that bends to one side. The Wrybill’s always turns to the right.",
+   "key_sha256": "36009307f4a41585212217f091e715495cbdef0a87e176bbf9092e75c9ccf007",
+   "note": "Grounds: \"the only species […]\", and the 1873 passage \"always turned to the right\". Both sentences of the line are stated; nothing added.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "always"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "bill3",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "It runs fast round the stones and pushes its bill in sideways at every step.",
+   "key_sha256": "e710e593e8cc8b0504eadc221c767773ccb52b8b457aa4a7eec64848cd4b76bb",
+   "note": "Grounds: \"running rapidly round the boulders ... and inserting its scoop sidewise at every step\". \"Stones\" for \"boulders\" and \"bill\" for \"scoop\" are plain rewording; \"fast\" and \"at every step\" are both in the source.",
+   "rests_on": [
+    "scoop"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "bill3b",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "To collect the insects and larvae hiding there, says an 1873 book.",
+   "key_sha256": "88e5d38160c2a6fe67f25c8a2fe8338baff964e94c1494b4ddbb4033dc5c6176",
+   "note": "Grounds: \"in order to collect the insects and their larvae that find concealment there\", cited to Buller 1873, p. 219. Purpose, prey and the year of the book all match.",
+   "rests_on": [
+    "scoop"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "An 1873 book never saw it far from water.",
+   "key_sha256": "081489524c12978e3a8c7da841dceb9bb9480f070682f9d166b91aed131536fa",
+   "note": "Grounds: \"Where we have seen this bird, it has never been far from water\", cited 1873. The line keeps it as the book's own observation and the year matches the citation.",
+   "rests_on": [
+    "beds"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "It is usually found feeding along shallow channels and round the edges of pools; now and then it takes a small fish.",
+   "key_sha256": "26dfba6c8a0050f1ca3fb29342ea3fac4c79e808753abce6035e4313c97bf74d",
+   "note": "Grounds: \"usually found foraging […] ... and sometimes small fish\". \"Usually\" is kept and \"now and then\" carries \"sometimes\"; \"along\" for \"around\" is a small rewording that does not change the claim.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "An 1873 book: the eggs are simply laid among the pebbles, usually of a river bed, with nothing made ready.",
+   "key_sha256": "e809fff19c26e5f1022724792d51f129229014f3e346367346387366fb0a3b76",
+   "note": "Grounds: \"simply laid, without any preparation, amongst the pebbles of some river-bed usually\", cited 1873. \"Simply\", \"usually\" and \"nothing made ready\" all match, and the year matches the citation.",
+   "rests_on": [
+    "nest"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "pop-1940",
+   "kind": "fig",
+   "round": "504",
+   "verdict": "true",
+   "line": "Birds once, before the increase: about 2,000 birds",
+   "key_sha256": "f0fade714852c7f1afc3852421ce0b1d6cd4459297b63350a9ad11b38924801c",
+   "note": "Grounds: \"the population has […]\". Figure 2,000, unit birds and hedge \"about\" for \"around\" all match, and the label \"before the increase\" claims no year the source does not give.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "pop-now",
+   "kind": "fig",
+   "round": "504",
+   "verdict": "true",
+   "line": "Birds today: about 5,000 birds",
+   "key_sha256": "063770cefd20471edc1f329b61488ec6aaad520c2e051d49f02326a1b207a12f",
+   "note": "Grounds: \"The current population […].\" Figure 5,000 and hedge \"about\" for \"around\" match; \"birds\" for \"individuals\" and \"today\" for \"current\" are plain rewording.",
+   "rests_on": [
+    "wp:Ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "Animals that people brought in are a serious threat to it: stoats, ferrets, weasels and hedgehogs among them.",
+   "key_sha256": "ca5fe6d71b5585bac7d2a282be25689a21c13b9e901c402acf822629a31c604b",
+   "note": "Grounds: \"Introduced mammalian predators […]\". \"Among them\" keeps \"such as\" and \"serious\" stands for \"significant\"; \"animals that people brought in\" is wider than \"introduced mammalian predators\" but the four named keep it from saying more.",
+   "rests_on": [
+    "wp:Predators_and_threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "It now holds only about 60% of what is thought to be its old range.",
+   "key_sha256": "728c558ab1894460247fdc643af09f0bc559c4c74579a1c89c4e4f40a4bd6bad",
+   "note": "Grounds: \"now only occupies […]\". 60% matches, \"about\" keeps \"around\" and \"what is thought to be\" keeps \"estimated\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "When it runs, its legs, seen from the side, seem to spin like the spokes of a wheel.",
+   "key_sha256": "f4216a9c147defc7bf480bec709ee1bdc418d4e35d011b8bda7dbf86479320c9",
+   "note": "Grounds: \"their little black legs, when viewed sideways, appearing to revolve like the spokes of a wheel\". \"Seem to spin\" keeps \"appearing to revolve\" and \"seen from the side\" keeps \"viewed sideways\"; no book year is named in the line.",
+   "rests_on": [
+    "wheel"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "In 1862 a Mr. Gray wrote that the bent bill was only a fault, and that most of these birds had straight bills.",
+   "key_sha256": "6de24850d57ee531742fcecc1140564430b2e4957aff53b11a0e66ec08adca2b",
+   "note": "Grounds: \"Mr. G. R. Gray, in his List of New-Zealand Birds (July 1862), pronounced the curved bill a mere deformity, adding 'the bill is perfectly straight in most specimens'\". Year, name and both claims match; \"only a fault\" is a simpler word for \"mere deformity\" and \"birds\" stands for \"specimens\".",
+   "rests_on": [
+    "deform"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "The 1873 book says his words about straight bills seem to have been a guess.",
+   "key_sha256": "ba9f6145152a88f82df4e070a780173935e5253b4c86a1197c7d805d610dd48f",
+   "note": "Grounds: \"a statement which appears to have been purely hypothetical\", cited 1873, and it refers to the straight-bill quotation. \"Seem\" keeps the hedge \"appears\" and \"a guess\" is a fair plain word for \"purely hypothetical\".",
+   "rests_on": [
+    "deform"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "An 1888 book gives its native name as Ngutupare.",
+   "key_sha256": "5945586bdeedd43a7a486acc5a92334ac593d846861d457a42fad5f917bab87c",
+   "note": "Grounds: \"Native name.-Ngutupare.\" with the citation \"second edition, vol. 2, 1888, p. 9\". Name and the year of the book both match.",
+   "rests_on": [
+    "native"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "504",
+   "verdict": "true",
+   "line": "Two French naturalists, Quoy and Gaimard, made it known to science; their expedition of 1826–29 had obtained it.",
+   "key_sha256": "cb92b79b4f26502f1fffcd6c291a53af820a904c1d73bbd406a46af73c3c0e6d",
+   "note": "Grounds: \"first made known to science by MM. Quoy and Gaimard, who obtained it during the French Expedition in the years 1826-29\" and \"French naturalists ... Quoy and ... Gaimard\". All parts are given; the one loose spot is \"their expedition\", since the source says only that the two men obtained it during the French expedition, not whose expedition it was (as far as I know it was Dumont d'Urville's voyage, on which they served as naturalists)."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "504",
+   "verdict": "doubt",
+   "line": "The old books call it the Wry-billed Plover.",
+   "key_sha256": "9fdcc4d7e3e37878871faa184627ed2f6092461338a87fbee29dec32b5cedf23",
+   "note": "The line says \"the old books\" (plural), but the grounds give one heading from one book: \"(WRY-BILLED PLOVER.)\" in Buller 1873, p. 216. The name is right; that more than one old book uses it is not shown here (I believe the 1888 edition has the same heading, but it is not in the grounds)."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "504",
+   "verdict": "true",
+   "line": "A shrimp stands for “minute crustaceans”, which are an 1888 book’s words.",
+   "key_sha256": "a531a171628a2820f12c7b3950f7a687018874bac5df10392ab9fd93eced967b",
+   "note": "Grounds: the icon \"delapouite/shrimp under 'minute crustaceans'\" and the passage \"feeds upon minute crustaceans\" cited to the second edition, 1888, p. 10. Both the picture and the attribution of the words to an 1888 book are so."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "504",
+   "verdict": "true",
+   "line": "Protected in 1940. Wikipedia gives no year for the earlier count.",
+   "key_sha256": "cc7c3f29229f7850f25504413677e4aa0862778ce2b430516596821b0a062193",
+   "note": "Grounds: \"In 1940 they […]\"; 1940 is the year of protection and no year is attached to the 2000 count in either sentence shown. I can only vouch for these two sentences, not the whole article, and the sentence does set 1940 right beside the figure, so some readers would take 2000 as the count of about that year."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "505",
+   "verdict": "true",
+   "line": "Two French naturalists, Quoy and Gaimard, made it known to science; they obtained it on a French expedition of 1826–29.",
+   "key_sha256": "697f308cd9e982a327d4cb44ce6f01acd6a4b75d2463e6b611fbe4314defc2f4",
+   "note": "Buller has \"first made known to science by MM. Quoy and Gaimard, who obtained it during the French Expedition in the years 1826–29\", and the article sentence calls the two men \"French naturalists\". Dropping \"first\" and writing \"a French expedition of 1826–29\" is plain rewording; nothing is added.",
+   "rests_on": [
+    "first",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "505",
+   "verdict": "true",
+   "line": "The old books call it the Wry-billed Plover.",
+   "key_sha256": "68153d4a1522ae90118a28477a1985aa5084c9aa7c5295910238b9d878581fa7",
+   "note": "Both headings read \"ANARHYNCHUS FRONTALIS. (WRY-BILLED PLOVER.)\", and the citations are dated 1873 and 1888, so \"old\" holds. The plural \"books\" rests on two editions of Buller's one work (first edition and second edition, vol. 2), which I accept as two books.",
+   "rests_on": [
+    "H:s",
+    "H:s2"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "505",
+   "verdict": "true",
+   "line": "Protected in 1940. The sentence gives no year for the earlier count.",
+   "key_sha256": "2693c392db5732bf126bc54d9a3ccbc475732b1c3f7f9f4be0f6c86990940f79",
+   "note": "\"In 1940 they […]\" gives the protection year. In the same sentence \"has increased from […]\" attaches no year to the 2000 figure (\"In 1940\" governs only the protection clause), so the note's statement about the earlier count is so."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "food1c",
+   "kind": "say",
+   "round": "506",
+   "verdict": "true",
+   "line": "Other typical prey: songbirds, seabirds, waders, parrots and gamebirds.",
+   "key_sha256": "6587da744fa42b4913715d2686c128ab34b04a65013aacde104f5d7a74843612",
+   "note": "All five members (songbirds, seabirds, waders, parrots, gamebirds) are in the source list and “typical” keeps “typically feeds on”; none is added or changed. The line does not carry “medium-sized birds […]”, but it names only groups the source names.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "506",
+   "verdict": "doubt",
+   "line": "A dove stands for “pigeons and doves”, a duck for “waterfowl”.",
+   "key_sha256": "4233a65f8d1501f0dce1339c092be665ae321c9c1bc620ec1b5aa01c0fa2d049",
+   "note": "The other reader saw “a generic flying bird, dove-like or hawk-like”, not plainly a dove, so “A dove” says more than the description gives. The duck was judged “fits”, not “stand-in”, yet the line puts it under “stands for” as well."
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "506",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "001632fa1d138c180cbfff5f407e9e222b46c95ee733ce81dce4ac877f9a2904",
+   "note": "The other reader saw “a scarab beetle ... wings spread” and gave the verdict “stand-in”, so “A beetle stands for” matches; “insects” is the source's word in “it feeds on insects”.",
+   "rests_on": [
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "506",
+   "verdict": "true",
+   "line": "A shrimp stands for “minute crustaceans”, which are an 1888 book’s words.",
+   "key_sha256": "7225d7dbe5856847fc914aaa12a8437ccb308a120d5f316bc08fec60b5901e3d",
+   "note": "The other reader saw “a shrimp or prawn” and gave the verdict “stand-in”, so “A shrimp stands for” claims no more than that; “minute crustaceans” is in the Buller sentence, cited as a book of 1888.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s1",
+    "food88"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "507",
+   "verdict": "true",
+   "line": "The bird in flight stands for “pigeons and doves”.",
+   "key_sha256": "c10fbf704ec24aa35a04a93a1d125923d8a48a6851dcd01cf01f7e58dad3cef3",
+   "note": "Judged by the other reader's words “a bird in flight ... a generic flying bird, dove-like or hawk-like” with the verdict “stand-in”, and by the page and source words “pigeons and doves”. The line names the picture only as “the bird in flight” (the duck is seen standing, so there is no confusion), says only that it “stands for” the quoted words, and does not claim the picture shows a dove or anything else.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "508",
+   "verdict": "true",
+   "line": "It also goes by Sri Lankan frogmouth and Ceylon frogmouth.",
+   "key_sha256": "92c4ee565aee8ebd71459d595f6edd5a352909dfc09e302eb452a3e40b0fffe8",
+   "note": "The grounds read \"The Sri Lanka […])\"; the line gives the same two other names in the same spelling and adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "508",
+   "verdict": "true",
+   "line": "An 1895 book calls it the Ceylonese Frogmouth.",
+   "key_sha256": "500d1ed878e3880f685b881ae167aad89be7914738efc158fac08b8e0272e56a",
+   "note": "The grounds read \"Batrachostomus moniliger. The Ceylonese Frogmouth.\" and the citation carries a book dated 1895 (Blanford, The Fauna of British India: Birds, vol. III); the line names no author and nothing more, and the name is spelled as in the grounds.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "508",
+   "verdict": "true",
+   "line": "On the same page stands another name, with Jerdon’s name after it: the Wynaad Frogmouth.",
+   "key_sha256": "9a2d602aeccaf0bb016062075f210c4f2157630131c842a27d0c8960ed6cbdd9",
+   "note": "The grounds read \"The Wynaad Frogmouth, Jerdon.\" and both passages are cited to the same p. 196; the line says only that the name stands on that page with Jerdon's name after it, not that Jerdon coined it, and \"Wynaad\" is spelled as in the grounds.",
+   "rests_on": [
+    "wynaad",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "509",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903 that calls the bird cosmopolitan. The lands the lines below name as missing, New Zealand among them, are not taken out of it.",
+   "key_sha256": "455c1f88ab093b62b276171f9a2f59bc9fcd00cf3f8ca6ad99f4a2dc2a2776f1",
+   "note": "The citation “Elliott Coues, Key to North American Birds, vol. 2, 1903, p. 670” carries the year, and “This Falcon ... in one or another of its geographical guises is cosmopolitan” carries the word for the bird as a whole. The map words say “Lives: The whole world”, so the lands the page lines name as missing (“the coldest polar lands, the highest mountains and most rainforest of the tropics”, “New Zealand is the one large ice-free land without it”) are not taken out."
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "The dive",
+   "key_sha256": "80f10784091403733cdb2bff20c8331c10eb80bc8539a13f29a70bbf5bc77174",
+   "note": "What stands under the title is about the dive: “characteristic hunting stoop […]”, and the three speeds 184, over 320 and 389 km/h “during its stoop”. The title names that and claims nothing else.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Speed/p1/s4",
+    "wp:Speed/p1/s2",
+    "wp:Speed/p1/s3",
+    "wp:Feeding/p4/s6",
+    "cap460"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "454a9264f2f4f5ab3a1e8f3ce9b2738e90744b6fe737fe9ac023a0ad85877ee8",
+   "note": "Beside it stands 34–58 cm, carried by “a body length […])”; a plain name of the measure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "80dab7135da51b4bff91016d51260e61816b5566c694399b4d83edecb4765950",
+   "note": "Beside it stands 74–120 cm, carried by “a wingspan from […])”; “Its wings, spread” is a plain name of the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "What follows is “platform”, and the ground reads “The game card: nest: platform.”",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "hide2",
+   "kind": "say",
+   "round": "509",
+   "verdict": "true",
+   "line": "If something alarms it, the head moves slowly until the bill points up; then the bird can easily be taken for a broken, jagged branch.",
+   "key_sha256": "e3c277ce2fa1bb136677289590fa3b3ee8c24c6d9564f628885b4cdc7b0d6820",
+   "note": "Judged by “When alarmed at […].” Slow head movement, bill upward, “can easily” and the jagged, broken branch are all carried; “at its perch” is left out but the branch likeness keeps the bird perched, so nothing is added.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "hide3",
+   "kind": "say",
+   "round": "509",
+   "verdict": "true",
+   "line": "For months, it regularly keeps to one roosting spot.",
+   "key_sha256": "7b61b71b5d2a4aac00d92c918af1dea408247904e60a5a31355033de78765a6e",
+   "note": "Judged by “It regularly uses […].” The line keeps “regularly”, “for months” and the one same roost spot, and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "509",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1895 and shows Sri Lanka alone. The Western Ghats of India, named in the line below, are not drawn.",
+   "key_sha256": "c722cf063dae92d0cb74237393f2bee629d8d7566aae95705dc6b8ff87a532a7",
+   "note": "The year 1895 is in the Blanford citation and the map’s words speak of “the book”; “Lives: Sri Lanka” and “The picture shows: Sri Lanka” carry Sri Lanka alone. The Western Ghats are named in the page line “Two homes: Sri Lanka, and the Western Ghats in the south-west of India” as a home apart from Sri Lanka, so with Sri Lanka the only place drawn they are not drawn; only the word “below” (the position of that line) rests on the order of the grounds, not on a stated ground.",
+   "rests_on": [
+    "dist",
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "Hiding in plain sight",
+   "key_sha256": "5e85d2593dd38d40b93534e648bb39039c55b25533a973f38c5330a94175b790",
+   "note": "Title of the first part; under it stand “roosts quietly on […]”, the bird found “sleeping perched across a bamboo in the daytime” and the same roost […]. A bird that sits on a branch by day yet is hard to see is what the title says, and it claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Behaviour/p1/s3",
+    "sleep",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "6737f8f0bc101a4a3b940c70a150db61dc060032323857dc7f103ef536b1eadb",
+   "note": "Plain name of a measure beside “up to 23 cm”; the ground “This bird reaches […]” shows that what stands under it is a length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a827fd2e2bbe58a015803d0df41cc3913442f5c95b4350d8dfc405c93c22487c",
+   "note": "Title of a part; under it stand the size (“reaches 23 centimetres ... in length”) and the look (male “gray-brown with […]”, female “more rufous or […]”, “wide and hooked bill”, “large head with […]”). The title names just these two things.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "Words before what the game card prints; under it stands “bowl” and the ground gives “The game card: nest: bowl.” The label says no more than that the card gives the nest.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "Its voice, in Wikipedia’s words",
+   "key_sha256": "1e6f0a0fc4c94ad1afc76b090752d3c008fca85a4ef1e8f99874c3f25ff88534",
+   "note": "The first ground calls it the line over a block of Wikipedia’s own words; the block on the page, “the call of […]”, is word for word a piece of the source sentence and is about the bird’s call. The label claims only that this is its voice in those words.",
+   "rests_on": [
+    "wp:Behaviour/p1/s8"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "93b85ff0c70b0134a826523576940abd883d57606352b468e81d74227ebe33bf",
+   "note": "Title of a part; under it stand behaviour (“nocturnal”, “rarely seen during […]”) and voice (“the call of […]\"”). The title names just these.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s8",
+    "wp:Behaviour/p1/s5",
+    "wp:Behaviour/p1/s7"
+   ]
+  },
+  {
+   "bird": "Batrachostomus moniliger",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "7a40dbd7297d92f2a887e776eedabc8f1c3bc9270fe649ea9384dd40b397003e",
+   "note": "Title of a part; under it stand places (“Throughout Ceylon, in Travancore, and doubtless in the Wynaad”, “the Western Ghats […]”) and habitat (“tropical forest, usually […]”). All of it is where the bird lives, and the title claims nothing further.",
+   "rests_on": [
+    "dist",
+    "dist",
+    "dist",
+    "dist",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s2",
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "509",
+   "verdict": "true",
+   "line": "The map is filled from an 1873 book and its newer edition of 1888. Otago, which a line below names as a second breeding land, is not marked as one.",
+   "key_sha256": "3506f458df2ce06380579e54550c21d676e0dd37391cb3e66b302edc78e4a7a1",
+   "note": "The citations carry both years and the edition (“A History of the Birds of New Zealand, 1873” and “second edition, vol. 2, 1888”), and the map's marks rest on those passages (“in both the North and South Islands”, “the Plains of Canterbury”, “in the Bay of Plenty”). The page line “on rivers of Canterbury and Otago” names Otago as a second breeding land, and the map words give only “Breeds: Canterbury”, so Otago is not marked."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "509",
+   "verdict": "doubt",
+   "line": "Protected in 1940. Wikipedia gives no year for either count; “today” is its own word.",
+   "key_sha256": "e48017c07cdf1e9bb21fb3b1292fded006cfcf6f2755a1f58d4ebcd29353bdfa",
+   "note": "“In 1940 they […]” carries the year and “5000 birds today” carries “today” as the source's own word. But no ground names the source, so the name “Wikipedia” is not carried; and “gives no year for either count” is a claim about the whole source resting on two sentences, one of which sets 1940 in the same sentence as the rise “from around 2000 birds”, so it can be read as dating the earlier count."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "The bill, along its curve",
+   "key_sha256": "55ce301e61b9ea2e90be31681123873ece747d568386b47134102aa2547bfb2c",
+   "note": "The figure under it, 3.6 cm, rests on “bill, following the curvature, 1·4” in a list that opens “Total length 8 inches”; “along its curve” says the same as “following the curvature” and nothing more.",
+   "rests_on": [
+    "bill"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "The bill",
+   "key_sha256": "79f2a029e2cef68029130d9210eb6d70b1ffaa23b07a28f5b378c1023d77079e",
+   "note": "Every line under the title is about the bill: “a beak that […]”, “about 12–26 degrees”, “bill, following the curvature, 1·4”, “inserting its scoop sidewise at every step”. The title names that part and claims nothing else.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "always",
+    "wp:Diet_and_foraging/p1/s2",
+    "bill",
+    "wp:Diet_and_foraging/p1/s2",
+    "scoop",
+    "scoop",
+    "cap88"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "9988a5df154193ec389a210df40fbe8820d7a750f470fcf2f2f4af6003867e31",
+   "note": "Beside it stands 20–21 cm, carried by “measuring 20 to […]”; a plain name of the measure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "Its bill",
+   "key_sha256": "59e778186c781763f691f103fcb617f62ba95c1a07240723a77a7c3305388067",
+   "note": "Beside it stands 3.6 cm, carried by “bill, following the curvature, 1·4” (inches, as in “Total length 8 inches”); a plain name of the part measured.",
+   "rests_on": [
+    "bill"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "An 1873 book says:",
+   "key_sha256": "443b6d1c6019637b8bc67f50c2e18bab23ffc1b924920429227f768c703e36cc",
+   "note": "What follows, “three in number”, stands word for word in “Its oval-shaped eggs are three in number”, cited to Buller, A History of the Birds of New Zealand, 1873, p. 218; the year and “book” are carried by that citation.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "509",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "What follows is “ground”, and the ground reads “The game card: nest: ground.”",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "510",
+   "verdict": "true",
+   "line": "Protected in 1940. “Today” and “current” are the source’s own words; neither sentence gives the 5,000 a year.",
+   "key_sha256": "137bc765a552413e89f3c9cdcf79e2104365bd050558c7d8430a8e18a98c8596",
+   "note": "“In 1940 they […]” carries “Protected in 1940”; “5000 birds today” and “The current population […]” carry “today” and “current” as the source’s own words. The only year in either sentence is 1940, which is tied to the protection and not to the 5000, so “neither sentence gives the 5,000 a year” holds, read as: neither sentence dates the 5,000."
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "511",
+   "verdict": "true",
+   "line": "Protected in 1940. “Today” and “current” are the source’s own words; neither sentence names a year for the 5,000.",
+   "key_sha256": "5d8451d9a065716ecd07119490c9e0a2a8e21ccaec5e574f3da5ea2e9f0f062b",
+   "note": "“In 1940 they […]” carries “Protected in 1940”; “to 5000 birds today” and “The current population […]” carry the two quoted words as the source’s own. The only year in either sentence, 1940, is tied to the protection and not to the 5000, and the second sentence has no year, so “neither sentence names a year for the 5,000” holds.",
+   "rests_on": [
+    "wp:Conservation_status/p2/s2",
+    "wp:Ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903 that calls the bird cosmopolitan. New Zealand is left plain for a sentence of Wikipedia’s; the other lands the first line below names as missing are not taken out.",
+   "key_sha256": "ac851bcb062ae5b601186f671b26618d18b6f0f8922506ed5a640d1686b23315",
+   "note": "Coues's Key (1903) says the falcon 'in one or another of its geographical guises is cosmopolitan', and Wikipedia says it is 'entirely absent' from 'the islands of […]'. The map's own rule shows the whole world with only New Zealand under 'Not here', so the polar lands, high mountains and rainforests named as missing are indeed not taken out.",
+   "rests_on": [
+    "cosmo",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “New Zealand”.",
+   "key_sha256": "4d9769847acf9dd699621a2d1c4b80d58109aa9d3a918eb3515c0c482320e67f",
+   "note": "Wikipedia says the only major […]', which carries leaving New Zealand unfilled and listing it under 'Not here'.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "701",
+   "verdict": "true",
+   "line": "The map is filled from an 1873 book and its newer edition of 1888. Otago is marked as a breeding land for a sentence of Wikipedia’s, which the line below rests on too.",
+   "key_sha256": "31bd5fbbe69f522f82f8c1196ec837fb7374a16986071ee8da221c6b5e7187da",
+   "note": "The map's areas come from Buller's 1873 book and its 1888 second edition ('in both the North and South Islands', 'the Plains of Canterbury', 'in the Bay of Plenty'). Otago's breeding mark rests on Wikipedia's 'breeds on large […]', which also carries the line 'It breeds in the South Island, on rivers of Canterbury and Otago'.",
+   "rests_on": [
+    "spread88",
+    "where",
+    "young10",
+    "north88",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "701",
+   "verdict": "true",
+   "line": "On the map the area “Otago” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Otago”.",
+   "key_sha256": "84de41690419cf5080fb06afd15963b30c79ab73b6c712f58f57705550a7cd4e",
+   "note": "The Wikipedia sentence 'It breeds on […]' carries listing Otago under Breeds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "702",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6dc7092893b9a19bff07debc70131bdd9086b3cac5ba0c08adbac52b2dd7ed0e",
+   "note": "'became an endangered […]' describes regional decline. It names no IUCN Red List category and no year.",
+   "rests_on": [
+    "wp:lead/p4/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "702",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b04a89c0a25f1f2658e3fbcfc65eef8d7cdbc4c3c45054378deffd129e240950",
+   "note": "The sentence names only the 'US Endangered […]', which is a national law, not the Red List. Its 'Until 2004' is about falconry, not a status.",
+   "rests_on": [
+    "wp:Use_in_falconry/p4/s2"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "702",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7d84e1ae01660e1b43188833971a2875e95f5069933d1e798f12d667162671af",
+   "note": "'removed from the […]' concerns a national list, not the IUCN Red List.",
+   "rests_on": [
+    "wp:Use_in_falconry/p4/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "702",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ecb978825f58fc76a47d77d1ebf81930ee66b0152fb4c49f3a0637e6a711fc52",
+   "note": "'became an endangered […]' is a general, partial-range statement. It names no Red List category, and no year newer than 2021.",
+   "rests_on": [
+    "wp:Decline_due_to_pesticides/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "702",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5a947b8c5c4dc8a2129428fd14419ccfe4a7579843a517f11bf64904c264a092",
+   "note": "'removed from the […]' concerns a national list, and 1999 is older than 2021.",
+   "rests_on": [
+    "wp:Recovery_efforts/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "status-read-6",
+   "kind": "status",
+   "round": "702",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "87e9f374e8d285733b50e0d2c1eef261d30a07622a46e35a6a1fb42e5fac1b0e",
+   "note": "The sentence is about a 1986 TV episode and 'the endangered […]'. It states no Red List status.",
+   "rests_on": [
+    "wp:Cultural_significance/p4/s1"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "702",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c69bfe19ecdb4bda2de3825a8e001fc8bfe0ffe846ab176256ed7d842180d946",
+   "note": "The sentence says only \"rated as vulnerable […] ... IUCN's Red List\" and gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anarhynchus frontalis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "702",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "04c583a6de1de7235eba35617df25d83c03770ad1647102a9eb15959474df155",
+   "note": "The sentence says only \"The wrybill is […] ... IUCN's Red List\" and gives no other status and no year. It ends in a comma, but nothing given after it states another status.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "703",
+   "verdict": "doubt",
+   "line": "The map is filled for one word of the book: “cosmopolitan”, which means found all over the world.",
+   "key_sha256": "43cadeb326eb608c7c7b0344caea51a360adc3688f738474665eab6d3a481b0d",
+   "note": "The book does call the falcon \"cosmopolitan\", but only \"in one or another of its geographical guises\", and adds \"universally but irregularly distributed\" and \"scarcely to be considered common anywhere\". The gloss \"found all over the world\", used to fill the map, drops that hedge, and the grounds say nothing about how the map is filled.",
+   "rests_on": [
+    "cosmo"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "704",
+   "verdict": "true",
+   "line": "The map is filled for one word of the book, “cosmopolitan”: found all over the world, in one form or another.",
+   "key_sha256": "31424af239248060cff2eb32a8f5e0acc49a38d442ddb3b5d26ec1687be2d4b9",
+   "note": "The book says \"in one or another of its geographical guises is cosmopolitan\", which the line fairly renders as \"found all over the world, in one form or another\", and the map is filled under \"Lives: The whole world\". The map's \"Not here: New Zealand\" has no ground in this sentence, but the line makes no claim about it.",
+   "rests_on": [
+    "cosmo"
+   ]
+  },
+  {
+   "bird": "Falco peregrinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "705",
+   "verdict": "true",
+   "line": "The map is filled for one word of the book, “cosmopolitan”: found all over the world, in one form or another.",
+   "key_sha256": "23c04a817880932ab99efb26e4f123b9faba94d456073927fd57a6055b76a2ca",
+   "note": "The book says \"in one or another of its geographical guises is cosmopolitan\", and the legend fills \"The whole world\" for that one word. \"Found all over the world, in one form or another\" is a plain rendering of it that adds nothing.",
+   "rests_on": [
+    "cosmo"
+   ]
+  }
+ ]
+}
