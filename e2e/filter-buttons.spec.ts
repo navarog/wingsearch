@@ -359,6 +359,41 @@ test('nothing in the panel moves when a way back comes or goes', async ({ page }
   expect(await places()).toEqual(before)
 })
 
+// The packs' marks need room under the packs, 8px: without it Reset lies over the marks of the
+// packs above it. On a window wider than 460px the room is taken from the margin above the packs'
+// row (or, where the Fan Art Pack switch is drawn after the row, from that switch's margin), so that
+// nothing else in the panel stands lower for it: every other control stands where it stands when
+// the row is drawn without the room.
+for (const width of [1280, 1000, 700, 500]) {
+  test(`the room for the promo packs' marks moves nothing else in the panel, at ${width}px`, async ({ page }, testInfo) => {
+    test.skip((testInfo.project.name === 'phone') !== (width < 600), 'the widths below 600px in the phone project, the others in the desktop project')
+    await page.setViewportSize({ width, height: 844 })
+    await openPanel(page)
+    const places = () => page.locator('mat-expansion-panel').evaluate(panel => {
+      const box = (el: Element) => {
+        const { left, top, width: wide, height } = el.getBoundingClientRect()
+        return [left, top + scrollY, wide, height].map(n => Math.round(n * 10) / 10).join(' ')
+      }
+      const others = Array.from(panel.querySelectorAll('.filter-row [role="button"], .beak-wrapper [role="button"], .ngx-slider-pointer, '
+        + 'mat-form-field, .rulings-toggle, .fan-art-toggle, button[aria-label="Reset all filters"]'))
+      return [`the panel ${box(panel)}`, ...others.map((el, index) => `${el.getAttribute('aria-label') || `${el.tagName.toLowerCase()} ${index}`} ${box(el)}`)]
+    })
+    const withRoom = await places()
+    expect(withRoom.length).toBeGreaterThan(30)
+    await expect(page.locator('.packs')).toHaveCSS('padding-bottom', '8px')
+
+    // The row without the room: nothing under the packs, and the 8px back where they were taken from.
+    await page.locator('.packs').evaluate((row: HTMLElement) => {
+      row.style.paddingBottom = '0'
+      const next = row.nextElementSibling as HTMLElement
+      if (next?.classList.contains('fan-art-wrapper')) next.style.marginTop = '10px'
+      else row.style.marginTop = '10px'
+    })
+    await expect(page.locator('.packs')).toHaveCSS('padding-bottom', '0px')
+    expect(await places()).toEqual(withRoom)
+  })
+}
+
 // A player with two buttons in mind taps the second where it was when they looked. On a phone the
 // count chips stand above the rows, and they used to take two lines under the full list and one
 // under a short one: after the first tap every row stood 33px higher, and the second tap, made at

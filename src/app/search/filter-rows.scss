@@ -109,9 +109,20 @@
     pointer-events: none;
 }
 
-// Room for the packs' marks inside their own row. Where the row is followed by the Fan Art Pack
-// toggle (a wide screen) the 8px are taken from that toggle's margin, so nothing stands lower; on
-// a phone the next line begins with the Reset button, which lay over the last pack's mark.
+// Room for the packs' marks inside their own row: 8px under the pictures, where Reset or the next
+// line would otherwise lie over the last packs' marks. On a window wider than 460px nothing else
+// in the panel stands lower for it. Where the Fan Art Pack switch follows the row, the 8px are
+// taken from the switch's margin (`.fan-art-wrapper` in search.component.scss). Where the switch
+// is not drawn (store/fan-art-filter.ts) they are taken from the row's own margin above it: the
+// packs stand 8px nearer to the Expansions list, and Reset and the panel's foot stay where they are.
+// Up to 460px the foot of the panel is a row that wraps and has no such margin, so the line the
+// packs are on is 8px taller there.
 .packs {
     padding-bottom: 8px;
+}
+
+@media screen and (min-width: 461px) {
+    .packs:not(:has(+ .fan-art-wrapper)) {
+        margin-top: 2px;
+    }
 }
