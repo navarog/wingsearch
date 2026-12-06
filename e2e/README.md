@@ -724,6 +724,18 @@ and the explanation and percentage must be at least 10px,
 except Forest Population Monitor's percentage on a phone,
 which has 8px of card left.
 
+[de-bonus-cards.spec.ts](de-bonus-cards.spec.ts) opens three bonus cards of the Asia expansion in German,
+each from the list and at its own address:
+the two whose points line was read on a German card (Bewahrer gefährdeter Arten, Gewölleanalytiker) and Vogelzüchter,
+one of the nine that have no German line and show the English one.
+Each has to show its scoring lines and no other,
+every number with the point symbol,
+its condition with the symbols the card prints,
+the German appendix entry under "Appendix entry",
+whole and as the language file has it,
+and no line of text or symbol outside the card.
+The German file used to have the appendix entry where the points belong: on the build from before, what the Vogelzüchter's card holds ends 415px under the card at 1280px and 334px at 390px.
+
 [readable-text.spec.ts](readable-text.spec.ts) is about the page's own text standing out from its ground:
 4.5 to 1,
 and 3 to 1 for type of 24px and more (18.66px in bold) and for a symbol of the icon font.

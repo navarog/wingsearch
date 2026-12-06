@@ -32,6 +32,7 @@ app imports. This is the only path by which card data changes.
 | `json-transformer.ipynb` | → `master.json`, `hummingbirds.json`, `bonus.json`, `general.json`, `goals.json`, `parameters.json` |
 | `language-to-json.ipynb` | `i18n/*.xlsx` → `src/assets/data/i18n/<lang>.json` |
 | `sync-i18n-sheets.py` | brings `i18n/*.xlsx` back in line with the card data |
+| `de-asia-bonus-cards.py` | one correction of `i18n/de.xlsx`, kept as a script because a workbook cannot be merged: the eleven German bonus cards of the Asia expansion get their appendix entry in `Note` and a points line in `VP` only where one was read on a German card. Safe to run again; `--check` writes nothing |
 | `run.py` | runs a notebook's code cells without Jupyter |
 
 Open them in Jupyter to edit, or run them headless:

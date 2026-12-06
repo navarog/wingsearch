@@ -227,6 +227,16 @@ the four sentences about the count,
 which are rows of every language file and keep their names in every translation,
 the notes that `i18n/README.md` has for translators about those rows,
 and that no browser test writes the cookie question's heading itself (see "The count without cookies").
+`test/de-asia-bonus-cards.test.mjs` holds the German bonus cards of the Asia expansion (ids 1039 to 1049) to their two fields (see "Internationalization"):
+the card's entry in the German appendix is its `Note`,
+character for character,
+and `VP` is a points line only where one was read on a German card (two cards, each with where) and is empty on the other nine,
+which then show the English line;
+it tries the check on copies of the file with one fault each,
+and runs `scripts/transform/de-asia-bonus-cards.py`,
+the script that changed the workbook,
+on the workbook,
+on a copy put back to what it was and on copies it has to stop at.
 `test/fan-art-filter.test.mjs` holds the flag that hides the Fan Art Pack filter to being one line and no setting (see "The Fan Art Pack"):
 the file that holds it reads nothing,
 only a Karma spec calls `tryFanArtFilter`,
@@ -647,6 +657,11 @@ with the historical plates chosen,
 the page of every card that has one,
 which also holds the frame of each plate to its bird (in the middle, up to the margin, and no taller than the bird takes) and each credit to the room the page keeps for it.
 On a bird whose page ends with the part about the bird itself it waits for that part and for the part's pictures, which are asked for when their places come near, so the part is held to the same.
+`e2e/de-bonus-cards.spec.ts` opens three German bonus cards of the Asia expansion in German,
+from the list and at their own address (see "Internationalization"):
+the two whose points line was read on a German card and one of the nine that show the English line in its place,
+each with those scoring lines and no other,
+the German appendix entry under "Appendix entry" and nothing of the card outside the card.
 `e2e/plate-frame.spec.ts` holds the frame of the page's plate on the build:
 that the boxes a build ships are the boxes of what a browser draws of each picture;
 that the bird fills its frame up to the margin at 1280x800,
@@ -1980,6 +1995,18 @@ There is no compile-time locale build.
   **rebuilds both FlexSearch indexes**,
   and **re-runs the stored query** (see "Why the language handlers re-run the search").
   `resetLanguage` restores the English arrays and re-runs the query too.
+- **A bonus card's `VP` is its points line and `Note` its appendix entry.**
+  The card draws `VP` where a card prints its points, and the dialog shows `Note` under "Appendix entry".
+  The German sheet had the appendix entries of the Asia expansion's eleven bonus cards (ids 1039 to 1049) in `VP`, with `Note` empty.
+  A German visitor got a paragraph in the place of the points, up to 415px out of the card at 1280px, no points, and the English entry under the heading.
+  The entries are in `Note` now.
+  Two of the eleven have the points line their German card prints,
+  each read on a German card;
+  the other nine have an empty `VP` and show the English line under their German name and condition,
+  because a line that somebody made up is not a printed one.
+  `test/de-asia-bonus-cards.test.mjs` holds the eleven to that and says where the two lines were read,
+  and `scripts/transform/de-asia-bonus-cards.py` is how the workbook was changed (a workbook cannot be merged, so it is a script that can be run again).
+  The bonus search reads `VP` and not `Note`, so a word that stands only in a card's appendix entry does not find the card.
 - `TranslatePipe` translates static UI strings from the `other` sheet.
   It's both declared as a pipe and provided as a service, and components inject it directly (e.g. `bird-card.component.ts` for power titles).
   A missing or blank key falls back to the English string,
