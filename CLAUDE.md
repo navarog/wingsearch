@@ -4073,9 +4073,9 @@ requires ImageMagick / cwebp / OpenCV and operates on the gitignored `new_assets
 
 ### Bird art sent by players
 
-Players will be able to send a picture of a bird through an issue form.
-The form, and the place where a visitor sees the pictures, come in changes of their own; nothing shows them yet.
-What is here is where they go, and the only way in.
+Players send a picture of a bird through an issue form, `.github/ISSUE_TEMPLATE/bird-art.yml`.
+The place where a visitor sees the pictures, and the link to the form on a bird's page, come in changes of their own; nothing shows a picture yet.
+What is here is the form, where the pictures go, and the only way in.
 
 - **The pack is `src/assets/cards/birds-community/<card id>.webp` and `src/assets/data/community-art.json`**, `{ about, pictures: { "<id>": record } }`.
   **The credit file is the record and the index at once**: a card has a community picture exactly when its id is a key of `pictures`.
@@ -4087,7 +4087,7 @@ What is here is where they go, and the only way in.
   `scientific`,
   `name`,
   an optional `link`,
-  `licence` (`CC-BY-4.0` or `CC0-1.0`; each picture stays its artist's and is not under the repository's licence),
+  `licence` (`CC-BY-4.0` or `Wingsearch-only`, see "The two licences" below; each picture stays its artist's and is not under the repository's licence),
   `date`,
   `issue`,
   `changes` and the `sha256` of the served file.
@@ -4104,6 +4104,87 @@ What is here is where they go, and the only way in.
   The folder's `.gitkeep` is kept out of the build by `angular.json` (the `**/.gitkeep` line, in the build options' list of assets and in the copy of that list the `ai-pack` configuration has):
   Angular leaves a `.gitkeep` out by itself only at the top of an assets folder.
   `test/bird-art.test.mjs` reads both lists, and `e2e/bird-art.spec.ts` looks for the file in the build.
+- **The form and `scripts/bird-art/form.mjs` are one contract.**
+  The script reads the text of the issue the form makes: a `###` heading for each field's label, in the form's order.
+  The ids of the fields, their labels, their order, their kinds and which must be filled in are `FIELDS` in `form.mjs`, the two licences `LICENCES` and the three boxes `STATEMENTS`.
+  `test/bird-art-form.test.mjs` fails when one side differs from the other, so **a heading that is renamed or a field that is added goes into both files in one commit**.
+  The descriptions and the text at the top of the form can be changed freely,
+  apart from two things in the picture's description that the test holds:
+  its numbers,
+  which are the script's limits,
+  and a way to add the file without dragging it,
+  because a phone has no dragging.
+  What the form asks is the owner's ruling and the same test holds it:
+  the bird and the card's number,
+  the picture,
+  the name and a link,
+  a licence that is a choice of exactly two with none chosen beforehand,
+  and three boxes that are each required,
+  "I made this myself",
+  "It is not AI-generated" and "I'm 13 or over" (nothing else is said of age and no age is asked).
+  An issue without all three boxes, without a licence or with a text the form did not make is refused in a sentence that can be quoted in the issue.
+  **On whether a picture is the artist's own and made by hand the form asks for the three ticked statements and for nothing else**, by the owner's ruling: the judging is the maintainer's.
+  The form had one more text box while it was being written; an issue that still carries its heading (`NOT_ASKED_ANY_MORE` in `form.mjs`) is read like any other and nothing under that heading is read.
+  `test/bird-art-form.test.mjs` fails on a word,
+  in the form,
+  in the tool's files,
+  in the tests' expected texts or in CONTRIBUTING.md,
+  that asks an artist for more than the statements or tells the maintainer to ask.
+  A heading and a box are read blind to which apostrophe is written, the straight one of the form's file or the typographic one, and to nothing else.
+  **No label of a one-line field or of a text box may read as a request for a secret or for payment data.**
+  GitHub refuses a form for a "forbidden word" in such a label and its documentation names only `password`,
+  so the list the test holds the labels to (`card`, `credit`, `key` and the like) is the repository's own caution and not GitHub's.
+  That is why the field with the id `card` is called "Number of the bird's page on Wingsearch" and the name's field "Name to show with the picture";
+  if GitHub refuses the form with that error all the same,
+  those labels are the place to look.
+- **A link fills two fields of the form by their ids, `bird` and `card`** (`.../issues/new?template=bird-art.yml&bird=Acorn+Woodpecker&card=2`).
+  So those two are one-line fields with exactly those ids, and no field may take the id of a parameter GitHub reads from that address for itself (`title`, `labels`, `template`).
+  The card's number may be left empty, and it never stands against the bird's name: where both are given they must be the same card.
+- **The picture goes into a text box, not into an upload field.**
+  GitHub's documentation of form fields (read on 4 December 2026) lists a field of the kind `upload`;
+  the form does not use it,
+  because nothing in the repository can try a form on GitHub,
+  and what GitHub does with a form that has a kind of field it does not take was not read anywhere (at worst the form is not offered at all).
+  The same documentation says that a text box of a form takes files and that an uploaded file is kept under `https://github.com/user-attachments/`;
+  `uploads()` in `form.mjs` finds such an address in the answer,
+  and row 10 of the review prints it and nothing ever fetches it.
+  A change to `upload` is a change of the kind in `FIELDS` and of what `uploads()` looks for, after a real issue has shown what GitHub writes for such a field.
+- **The repository has no YAML library, so the form is written in a small part of YAML**: text in double quotes, one item of a list a line, `|` for text of several lines.
+  `scripts/bird-art/issue-form.mjs` reads exactly that part and refuses the rest with the line (a `yes` or an `on` without quotes,
+  which YAML reads as a truth value;
+  a list in brackets;
+  a comment after a value).
+  It also holds what GitHub documents of issue forms (the keys of a form, the kinds of field and what each may have, ids and labels that must be unique),
+  and makes the text of an issue as the form makes one,
+  for the tests.
+  A `config.yml` added to that folder is read by the same reader (`configProblems()`),
+  so it is written in that part too:
+  GitHub's own example has `url: https://...` without quotes,
+  which the reader refuses,
+  and the test then says that the reader is the repository's and how the file is written for it.
+  **Not checked,
+  because it needs the form on GitHub:**
+  whether GitHub takes the form and how it draws it,
+  whether a link's two fields arrive filled,
+  and the text GitHub writes for a file dragged into a text box.
+- **The two licences.**
+  `CC-BY-4.0` is the Creative Commons licence: anyone may use the picture with credit, and whatever shows it names the licence and links to it.
+  `Wingsearch-only` is not a licence with a text.
+  It is the artist's permission,
+  given in the public issue the record names,
+  for Wingsearch to fit the picture to the card,
+  to show it on the site with the credit and to keep its file in the repository,
+  and for nothing else.
+  So whatever shows such a picture prints no licence's name beside it and says that the picture is the artist's and is used with permission;
+  the site uses it on its own pages only (not in a link-preview picture, which other sites show);
+  the artist gave nobody else a permission.
+  The file is still in a public repository:
+  GitHub's Terms of Service (D.5) give its users the right to view such a repository and to fork it on GitHub,
+  and make whoever commits another person's work answerable for its being allowed there.
+  Section D.4 of the same terms is GitHub's own grant for everything that is put on GitHub; CONTRIBUTING.md and the tool's README quote it, and `test/bird-art.test.mjs` holds them to its words.
+  So no document says that nobody else can do anything with the file, and `test/bird-art.test.mjs` holds them to naming the fork.
+  It is taken off the site when the artist asks (`remove`); the repository's history keeps the copy it has.
+  The script, the pack's check in `test/bird-art.test.mjs` and the form's test each refuse a third value.
 - **Everything from the form is a stranger's data.**
   The name is stored exactly as typed (refused only when empty, over 80 characters, or holding a line break or a control character),
   and it is text:
