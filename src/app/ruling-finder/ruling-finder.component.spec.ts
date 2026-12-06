@@ -177,6 +177,41 @@ describe('RulingFinderComponent', () => {
     expect(shown.querySelector('span.source').getAttribute('tabindex')).toBe('0')
   })
 
+  // A ruling's text is the site's summary of an answer, and the note beside it says so
+  // (ruling-note.component.spec.ts has what it says, and of which ruling). Here: that no ruling
+  // is shown without it, among the results and on the page of a named card alike, that each note
+  // is handed the ruling it stands beside, and that its link is counted as the source's is.
+  it('puts the note in the heading of every ruling it shows, after the source', () => {
+    const questions = [...Fixture.answered, ...Fixture.unanswered, ...Fixture.limits].map(item => item.question)
+    let shown = 0
+    let onPages = 0
+    for (const question of [...questions, 'Mallard', 'Acadian Flycatcher']) {
+      const el = open(question)
+      const page = finder.search(question)
+      const entries = [...page.hits.map(hit => hit.entry), ...page.cardPages.flatMap(named => named.rulings)]
+      const drawn = [...rulings(el), ...pageRulings(el)]
+
+      expect(drawn.length).withContext(question).toBe(entries.length)
+      expect(el.querySelectorAll('.ruling').length).withContext(question).toBe(entries.length)
+      drawn.forEach((ruling, index) => {
+        const row = Array.from(ruling.querySelectorAll('.ruling-header > *'))
+        const note = row[2] as unknown as HTMLElement & { ruling: unknown, counted: unknown }
+
+        expect(row.map(part => part.tagName === 'H3' ? 'H3' : part.className)).withContext(question)
+          .toEqual(['H3', 'source', 'in-row'])
+        expect(note.tagName).withContext(question).toBe('APP-RULING-NOTE')
+        expect(ruling.querySelectorAll('app-ruling-note').length).withContext(question).toBe(1)
+        expect(note.ruling).withContext(question).toBe(entries[index])
+        expect(note.counted).withContext(question).toBe(true)
+      })
+      shown += rulings(el).length
+      onPages += pageRulings(el).length
+      fixture.destroy()
+    }
+    expect(shown).toBeGreaterThan(200)
+    expect(onPages).toBeGreaterThan(2)
+  })
+
   // The two kinds of result must not look alike: a question no ruling settles gets the plain
   // statement, a different bar, a differently named list, and three rulings at most.
   it('says so plainly when no ruling is close, and offers the rest only as the nearest by wording', () => {

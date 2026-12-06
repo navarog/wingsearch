@@ -292,8 +292,50 @@ describe('BirdCardDetailComponent', () => {
       expect(own.querySelector('h3')).toBeNull()
       expect(general.querySelectorAll('.ruling').length).toBe(3)
       expect(general.querySelectorAll('.ruling > h3').length).toBe(3)
-      // Where it was published stays a child of the ruling, after its text.
-      expect(el.querySelectorAll('.ruling > a[aria-label^="Ruling source: "]').length).toBe(4)
+      // Where it was published stays in the ruling, after its text: in the last part of it, which
+      // keeps the source's icon and the mark of the note on one line.
+      expect(el.querySelectorAll('.ruling > .marks:last-child > a[aria-label^="Ruling source: "]').length).toBe(4)
+    })
+
+    // A ruling's text is the site's summary of an answer, and the note beside it says so
+    // (ruling-note.component.spec.ts has what it says, and of which ruling). Here: that no ruling
+    // of any card is drawn without it, and that each note is handed the ruling it stands beside.
+    it('puts the note beside every ruling of every bird and hummingbird card, after the source', () => {
+      let rulings = 0
+      let cards = 0
+      for (const card of birds) {
+        const shown = [...(card.rulings ?? []), ...(card.additionalRulings ?? [])]
+        if (!shown.length) continue
+        const drawn = Array.from(open(card).querySelectorAll<HTMLElement>('.rulings .ruling'))
+        const beside = drawn.map(ruling => {
+          const marks = Array.from(ruling.querySelectorAll(':scope > .marks > *'))
+          // The source's control, then the note, and no second note anywhere in the ruling.
+          return marks.length === 2 && marks[0].matches('a[aria-label^="Ruling source: "]')
+            && marks[1].matches('app-ruling-note') && ruling.querySelectorAll('app-ruling-note').length === 1
+            ? (marks[1] as unknown as { ruling: unknown }).ruling : null
+        })
+        expect(beside.length).withContext(card['Common name']).toBe(shown.length)
+        expect(beside.every((ruling, index) => ruling === shown[index])).withContext(card['Common name']).toBe(true)
+        rulings += drawn.length
+        cards++
+        fixture.destroy()
+      }
+      // Every card that has a ruling was looked at: the cards and the rulings the card data has.
+      expect(cards).toBe(birds.filter(card => card.rulings?.length || card.additionalRulings?.length).length)
+      expect(rulings).toBe(birds.reduce((sum, card) => sum + (card.rulings?.length ?? 0) + (card.additionalRulings?.length ?? 0), 0))
+      expect(cards).toBeGreaterThan(600)
+    })
+
+    it('puts the note beside the rulings in the fold of a phone too', () => {
+      const woodpecker = byName('Acorn Woodpecker')
+      const el = open(woodpecker, true)
+      const folded = Array.from(el.querySelectorAll('.rulings > details.related .ruling'))
+
+      expect(folded.length).toBe(woodpecker.additionalRulings.length)
+      expect(folded.map(ruling => (ruling.querySelector(':scope > .marks > app-ruling-note') as unknown as { ruling: unknown })?.ruling))
+        .toEqual(woodpecker.additionalRulings)
+      expect(el.querySelectorAll('.rulings .ruling app-ruling-note').length)
+        .toBe(woodpecker.rulings.length + woodpecker.additionalRulings.length)
     })
 
     it('never sets more columns than there are rulings', () => {
