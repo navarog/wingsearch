@@ -104,7 +104,9 @@ $measure: 540px;
 // card's credit has no sentence about the beak and is as much shorter. e2e/plates.spec.ts holds the
 // longest credits to these numbers; a credit that outgrows one fails there. The longest of a bird's
 // page are those of the six plates from Cassin's Illustrations: a title of three lines, and after
-// the ground the sentence about the copyright notice in the source's record of the book.
+// the ground the sentence about the copyright notice in the source's record of the book. The longest
+// of a hummingbird's page are those of plates whose scan is under a licence that asks for credit,
+// which have a line more than the others, two lines tall.
 .with-plate .sheet > .hero {
     grid-column: 3;
     grid-row: 1 / span 2;
@@ -112,7 +114,7 @@ $measure: 540px;
 }
 
 .with-plate .sheet.hummingbird > .hero {
-    --caption-room: 123px;
+    --caption-room: 182px;
 }
 
 // A hummingbird card has no numbers, no power and no appendix entry, so beside the card there would be
@@ -409,7 +411,7 @@ h2 {
     }
 
     .with-plate .sheet.hummingbird > .hero {
-        --caption-room: 142px;
+        --caption-room: 201px;
     }
 }
 
