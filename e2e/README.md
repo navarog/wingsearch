@@ -360,7 +360,9 @@ each on a first visit with the cookie banner unanswered:
 every ruling has one mark,
 closed and named "About this text",
 and its box says what the text is,
-adds that it was drafted with a language model for a ruling whose record shows that and for no other,
+adds that it was drafted with a language model,
+or that it was edited with one,
+for a ruling whose record shows the one or the other and for no other (on a bird's page and in a bonus card's dialog a ruling older than the rulings pipeline says "edited" and a newer one "drafted"),
 and gives the original as a link to the address the source's own icon has,
 or the document's name without a link;
 on a bird's page and on the rules question page the box opens under the mouse and stays while the mouse crosses to its link,
@@ -369,6 +371,16 @@ and with the keyboard opens on Tab,
 closes on Escape with the page behind still open,
 is opened and closed by Enter and by Space,
 and with no box open Escape closes the page;
+Escape also closes a box,
+and not the page,
+while the focus is outside the note:
+a box the mouse opened,
+and a box opened by a press that left the focus where it was (the test cancels the mark's `mousedown`, which is what a browser that does not focus a pressed button amounts to);
+on a bird's page,
+Back from a card that was reached by a ruling's link,
+with the keyboard on a mark there,
+gives the focus back to the mark at the same place and opens no note,
+and the keyboard opens it afterwards;
 and at 1280x800,
 at 900px wide and at 390x844 every mark is at least 24px (44px where a finger presses),
 lies on no part of its source's control,

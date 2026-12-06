@@ -85,8 +85,12 @@ which measures the search on 398 queries and holds it to floors.
 what it says of a ruling by its record and by its source,
 its name for a screen reader,
 when it shows,
-what Escape does and what Analytics hears.
-`src/app/store/ruling-notes.spec.ts` holds what the note is told (`modelDrafted`) to being the same wherever one text of one ruling is shown and to reaching the list's panels and the rules question page.
+what another ruling in its place does,
+what Escape does,
+with the focus in the note and elsewhere,
+and what Analytics hears.
+`src/app/store/ruling-notes.spec.ts` holds what the note is told (`modelDrafted`, `modelEdited`) to never being both,
+to being the same wherever one text of one ruling is shown and to reaching the list's panels and the rules question page.
 The specs of the four places that show a ruling (`bird-card-detail.component.spec.ts`,
 `bonus-card-detail.component.spec.ts`,
 `ruling-card.component.spec.ts`,
@@ -183,7 +187,9 @@ to having each key once and every row the chips of a sentence read (see "Interna
 every ruling the site shows,
 and every row of `rulings.tsv`,
 has a source the note can give (an `https` address of one of the four sites the rulings cite, written as a browser writes it, or the name of a document the test knows; no address is opened);
-the card data says "drafted with a language model" of exactly the rows `scripts/rulings/drafted.py` finds a record for,
+the card data says "drafted with a language model" and "edited with a language model" of exactly the rows of which `scripts/rulings/drafted.py` says so,
+"drafted" of no ruling whose id stood in the file before the rulings pipeline,
+with the record of that file pinned,
 and the record of commits fits the rows as they are;
 and the note's words are rows of every workbook and every language file,
 with no word written in the note's template.
@@ -1513,33 +1519,64 @@ So every ruling, in every place the site shows one, has a small mark after its s
   **A new place that shows a ruling's text puts the note beside it**, after the source, and gets a spec like the four places have: every ruling it can show, one note, that ruling handed to it.
 - **What it says is true of the row it stands on.**
   Of every ruling: "This text is the site's summary of the ruling."
-  Of a ruling whose record shows it (`Ruling.modelDrafted`), also: "It was drafted with a language model."
+  Then at most one sentence about a language model, where a record shows it: "It was drafted with a language model."
+  (`Ruling.modelDrafted`) of a ruling that came with the rulings pipeline, "It was edited with a language model."
+  (`Ruling.modelEdited`) of one that stood in the file before the pipeline and whose words a model has changed since.
   Then the source:
   "The original:" and a link named after the source's site (`rulingSite()`, the names `RulingSourcePipe` speaks) where the source is an address,
   "Source:" and the document's name where it is one.
-  On 6 Dec 2026 `rulings.tsv` had 590 rows; 462 had the second sentence, 582 had an address and 8 a document's name.
+  On 6 Dec 2026 `rulings.tsv` had 590 rows; 400 said "drafted", 61 "edited" and 129 neither, 582 had an address and 8 a document's name.
   The words are `NOTE_WORDS` in `ruling-note-words.ts`,
-  rows of the `Other` sheet (`scripts/rulings/add-strings.py` adds them; none is translated),
+  rows of the `Other` sheet (`scripts/rulings/add-strings.py` adds them),
   read through `words()` because a card's page can be drawn before its language file is there.
-- **`modelDrafted` is a record, not a guess.**
-  [scripts/rulings/drafted.py](scripts/rulings/drafted.py) says of each row of `rulings.tsv` whether a file of that folder shows a model drafted its text,
+  None of the rows the note brought is translated.
+  `Source`,
+  the word before a document's name,
+  is an older row that the plates' credit reads too and that eight languages have translated,
+  so in German such a note says "Quelle: Oceania Expansion rulebook" under an English sentence.
+  **That the texts older than the pipeline are the site's own wording is not something the repository shows**:
+  the file arrived whole,
+  139 rows,
+  in one commit of 1 October 2020,
+  and no file names their writer.
+- **The two flags are a record, not a guess.**
+  [scripts/rulings/drafted.py](scripts/rulings/drafted.py) says of each row of `rulings.tsv` whether a file of that folder shows that a model worded its text as it is,
   on one of three grounds:
   `proposal` (the text is an accepted proposal's in `proposals.json`, or the row has the id and a card of one),
   `curation` (the text is an entry of that card's applied plan in `curation.json` that `curate.py` rewrote or merged) and `commit` (`model-edits.json` lists the row with the commit that first held its present text and the model that commit names as co-author).
-  The notebook imports it and writes the field: `true` on a card's own ruling where it holds and nothing otherwise, `true` or `false` on every row of `general.json`.
-  **A row without a ground gets no such sentence, and that says nothing about who wrote it**: the texts that stood in the file before the pipeline (30 August 2026) have no writer the repository names.
+  **A ground does not say that the ruling began with a model.**
+  `curate.py` marks an entry as rewritten when all it did was put the card's name in the place of "this bird",
+  and a commit that names a model can hold a ruling that stood for years with one word changed.
+  The note said "drafted" of 62 such rows at first.
+  So which sentence a row with a ground gets goes by `before-pipeline.json`,
+  the record of the file in the last commit before the first one that names a model (186 rows under 75 ruling ids, each text as a hash of its words):
+  "drafted" where the row's ruling id is not in that file,
+  "edited" where the id is there and the row's words are not,
+  and neither where the words are the old file's (one row differs from its old text by a space at its end).
+  It goes by the id and not by the id and the card,
+  because a ruling can be filed anew:
+  five rows carry the id of a ruling that the old file had as a general one or under a card's name spelt another way.
+  "Edited" says that a model changed the words and not by how much: by one name or by most of the text.
+  The notebook imports the script and writes the two fields:
+  `true` on a card's own ruling where one holds and nothing otherwise,
+  `true` or `false` for each on every row of `general.json`;
+  no ruling has both.
+  **A row without a ground gets neither sentence,
+  and that says nothing about who wrote it**:
+  the texts that stood in the file before the pipeline (30 August 2026) and stand there unchanged have no writer the repository names.
   The first two grounds follow the pipeline by themselves.
-  The id and card half of the first cannot tell an edited proposal from a text that stood before the pipeline and later got an accepted proposal with its own id and card; no row is of that kind today.
+  The id and card half of the first cannot tell an edited proposal from a text that a person wrote later under a proposal's id and card; no row of the second kind is known.
   The third is a list of hashes of texts:
   a text that a person edits later no longer fits its record,
   loses the sentence,
   and `drafted.py --check` (which `test/ruling-notes.test.mjs` runs) fails until `drafted.py --record` has written the list again.
-  `--record` is the one mode that reads git, and it needs the whole history.
+  `--record` is the one mode that reads git, and it needs the whole history; it writes both records.
+  The old file never changes, so `test/ruling-notes.test.mjs` pins its record: the clone CI makes has no history to write it from.
   **After texts were changed in a commit that names a model as co-author, run it, then the notebook.**
   Rows that share an id and a text never disagree,
   which is what lets the list's panels and the rules question page,
   which show such a ruling once,
-  carry the field over (`rulings.ts`, `ruling-finder.ts`; `ruling-notes.spec.ts`).
+  carry the two fields over (`rulings.ts`, `ruling-finder.ts`; `ruling-notes.spec.ts`).
 - **A source that is a document's name stays a name.**
   Eight rows cite "Oceania Expansion rulebook",
   "European Expansion" or "Card update pack.",
@@ -1560,11 +1597,32 @@ So every ruling, in every place the site shows one, has a small mark after its s
   A press pins the box until the next press or a press anywhere else; the mouse and the focus only show it, and the mouse has `LEAVE_DELAY` (300 ms) to cross to the link.
   **Escape closes the open box and stops there** (`stopPropagation`),
   because the dialog or the page behind closes on the same key;
-  with the box closed the key is not touched,
+  with the box closed the note listens for no key,
   so a second Escape closes the page.
+  The key is heard on the document,
+  in the capturing phase,
+  for as long as the box is open,
+  and not on the note alone:
+  the box can be open while the focus is somewhere else (under the mouse, or after a press in a browser that does not give a pressed button the focus),
+  and the dialogs listen on the document's body.
+  Heard on the note alone, Escape closed the page behind an open note in those two cases.
   When the focus was on the link it goes back to the mark, and `returning` keeps that from opening the box again.
+- **Another ruling in its place closes it.**
+  A bird's page is used again for the next card and its lists keep each place (`track $index`),
+  so the note at one place then stands on another ruling,
+  and the page gives the focus back to the control that had it.
+  The note closes when its ruling is replaced by one of another id or text,
+  and a focus that arrives before the visitor has pressed a key or a pointer opens nothing (`replaced`):
+  before that,
+  Back to another card opened the note of whatever ruling stood where the focus had been.
+  The same ruling as a new object, as when a card's language file arrives, changes nothing.
 - **The mark is 24px for a mouse and 44px for a finger, and takes no room of a line.**
   Below 600px or on a coarse pointer the button is 44 by 44px with negative margins, so a ruling's lines are as tall as without it.
+  That box reaches 23px under its line,
+  and where the next ruling begins close under it,
+  into a control in that ruling's first line (a card's link in a bonus card's dialog, where the rulings stand 10px apart).
+  The control is drawn later and takes the press, so the mark gives up that corner of its own area and takes nothing from the other.
+  A mark never lies on its own source's control.
   In a bird's page and a bonus card's dialog the source's icon and the mark are in one `.marks` span that does not break,
   so the two go to the next line together when the text's last line has no room for both:
   that is the one way a ruling gets taller,
@@ -4163,7 +4221,9 @@ every merged ruling would be re-appended on the next run,
 forever.
 
 After a run: read the TSV diff, then the queues (`proposals.json` entries with `"review": "pending"`, `curation.json` plans with `confidence != high` or a non-empty `warnings`).
-The note beside a ruling says "drafted with a language model" of a row that a proposal or a plan accounts for without anything being run (see "The note beside a ruling");
+The note beside a ruling says "drafted with a language model" of a row that a proposal or a plan accounts for,
+or "edited" where the ruling is older than the pipeline,
+without anything being run (see "The note beside a ruling");
 a text edited by hand afterwards in a commit that names a model as co-author needs `scripts/rulings/drafted.py --record` and the notebook once more.
 If `rulings.spec.ts` failed, a general ruling's fan-out changed — update the pinned counts in the same commit and say why.
 
