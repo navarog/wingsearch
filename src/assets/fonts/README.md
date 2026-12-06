@@ -49,7 +49,7 @@ address, and the font file carries the credit and the address.
 | `pangolin-vietnamese-400-normal.woff2` | Pangolin, vietnamese | Kevin Burke | OFL-1.1 | `Pangolin-OFL.txt` | https://github.com/googlefonts/pangolin | `@fontsource/pangolin` 5.3.0 | `files/pangolin-vietnamese-400-normal.woff2` | `2328e1587c41ca9eb87ce06d28591be2259171aaee915dabfa6e666aa1336bc9` |
 | `pangolin-cyrillic-400-normal.woff2` | Pangolin, cyrillic | Kevin Burke | OFL-1.1 | `Pangolin-OFL.txt` | https://github.com/googlefonts/pangolin | `@fontsource/pangolin` 5.3.0 | `files/pangolin-cyrillic-400-normal.woff2` | `028b7dcd43d87fbc18089ef28938d4ba05e531122a4a1bf3d2589dac698148a4` |
 | `pangolin-cyrillic-ext-400-normal.woff2` | Pangolin, cyrillic-ext | Kevin Burke | OFL-1.1 | `Pangolin-OFL.txt` | https://github.com/googlefonts/pangolin | `@fontsource/pangolin` 5.3.0 | `files/pangolin-cyrillic-ext-400-normal.woff2` | `4a768d4d7e68f96ee982b90729731c2f96e9195e1fc6981d4de6b7fa9714be61` |
-| `material-icons.woff2` | Material Icons, the icons the site uses | Google | Apache-2.0 | `MaterialIcons-LICENSE.txt` | https://github.com/google/material-design-icons | `material-icons` 1.13.14 | `iconfont/material-icons.woff2`, subset | `41bcb10135cbd4bcb71ebb6b2240542a887e8c7ec736abd7a8289903278d3c6f` |
+| `material-icons.woff2` | Material Icons, the icons the site uses | Google | Apache-2.0 | `MaterialIcons-LICENSE.txt` | https://github.com/google/material-design-icons | `material-icons` 1.13.14 | `iconfont/material-icons.woff2`, subset | `3fae4151139bbafdd0af4cdb84aa42a1b143fab74364320dd6252d4748447311` |
 | `bird-side-signs-a.otf` | Bird Side Signs A, the signs → ■ ♀ ♂, made from Source Code Pro Light | Paul D. Hunt, Teo Tuominen | OFL-1.1 | `SourceCodePro-OFL.txt` | https://github.com/adobe-fonts/source-code-pro | the Linux package `adobe-source-code-pro-fonts` 2.030.1.050 | `SourceCodePro-Light.otf`, subset | `0800a4b3a601a848f42b3d866cde07a962f9ff218cb37ddcb94a1c9e267d9489` |
 | `bird-side-signs-b.otf` | Bird Side Signs B, the sign ⅓, made from Cantarell Light | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Light.otf`, subset | `2abd7845b033fd6c3e727831ac22bc969e9ef53396a27c9368c8b2f78f710da2` |
 | `bird-side-signs-c.otf` | Bird Side Signs C, the letters ἕ ἴ ὄ, made from Cantarell Regular | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Regular.otf`, subset | `c2980178e20bb9d388993ca24d843e9c1a2ad7f2b215120eae5829c5b0d61845` |
@@ -69,7 +69,8 @@ What each one is used for:
   below).
 - **Open Sans**, condensed to width 75: the power text and the flavour text on bird cards.
 - **Pangolin**: the card counts, the labels of the search form and the names of bonus cards.
-- **Material Icons**: the icons in the search form and on the close button of a card's dialog.
+- **Material Icons**: the icons in the search form, on the close button of a card's dialog and
+  beside a ruling.
   The file holds only those icons; see "The icon font" below.
 - **Bird Side Signs A, B and C**: eight signs in the part about the bird at the end of some birds'
   pages, which none of the fonts above holds: the old books' marks for female and male, an arrow
@@ -244,7 +245,7 @@ of them.
 
 `material-icons.woff2` is a made file. The package's file holds 2,189 icons in 128,352 bytes,
 and every visitor downloaded all of it for the few icons the site draws. The file here holds
-those icons and nothing else, in 1,300 bytes.
+those icons and nothing else.
 
 The font is published under the Apache License 2.0, which asks that a changed file says it was
 changed. **This file is changed from the package's file**: every icon that is not in the list
@@ -254,7 +255,7 @@ and the rule that turns each of their names into the icon. So each icon is drawn
 package's file draws it. The file is served without this README, so it says the same about
 itself in its name table (the description, the licence and the licence's address).
 
-The icons in the file: `cancel`, `close`, `filter_alt`, `gavel`, `help_outline`, `palette`.
+The icons in the file: `cancel`, `close`, `filter_alt`, `gavel`, `help_outline`, `info_outline`, `palette`.
 
 They are listed, one name per line, in `material-icons.list`, and the file is made from that
 list. A page draws an icon by writing its name (`<mat-icon>close</mat-icon>`). A name the file

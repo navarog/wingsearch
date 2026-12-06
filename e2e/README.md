@@ -580,6 +580,51 @@ belongs to that control (the ends as well, because two things that overlap by a 
 and the same for the line above the results,
 which is no control but has a place of its own.
 
+[ruling-note.spec.ts](ruling-note.spec.ts) covers the note beside a ruling,
+the small mark after a ruling's source that says its text is the site's summary,
+in the four places a ruling is shown (a bird's page, a bonus card's dialog, the list's panel and the rules question page),
+each on a first visit with the cookie banner unanswered:
+every ruling has one mark,
+closed and named "About this text",
+and its box says what the text is,
+adds that it was drafted with a language model,
+or that it was edited with one,
+for a ruling whose record shows the one or the other and for no other (on a bird's page and in a bonus card's dialog a ruling older than the rulings pipeline says "edited" and a newer one "drafted"),
+and gives the original as a link to the address the source's own icon has,
+or the document's name without a link;
+on a bird's page and on the rules question page the box opens under the mouse and stays while the mouse crosses to its link,
+opens on a tap inside the screen with a link 44px tall,
+and with the keyboard opens on Tab,
+closes on Escape with the page behind still open,
+is opened and closed by Enter and by Space,
+and with no box open Escape closes the page;
+Escape also closes a box,
+and not the page,
+while the focus is outside the note:
+a box the mouse opened,
+and a box opened by a press that left the focus where it was (the test cancels the mark's `mousedown`, which is what a browser that does not focus a pressed button amounts to);
+on a bird's page,
+Back from a card that was reached by a ruling's link,
+with the keyboard on a mark there,
+gives the focus back to the mark at the same place and opens no note,
+and the keyboard opens it afterwards;
+and at 1280x800,
+at 900px wide and at 390x844 every mark is at least 24px (44px where a finger presses),
+lies on no part of its source's control,
+takes a press at its middle,
+is inside the window,
+leaves every other control of the place its own middle,
+takes no press from a control of another ruling where its area reaches into one (a finger's mark reaches under its line,
+and in a bonus card's dialog into the link that begins the next ruling:
+the Cartographer's dialog is opened for that with a finger,
+and a press in the corner the two share has to be the link's),
+makes a ruling no taller than whole lines,
+and every box,
+opened in turn,
+is inside the window and clear of its mark with its link taking a press;
+on the list also with the banner answered.
+No link to a source is followed.
+
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
 with the cookie banner unanswered,
 at both sizes and at 320px wide,

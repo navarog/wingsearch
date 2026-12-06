@@ -103,6 +103,22 @@ including its rule with the filter panel,
 and `sentence-search.eval.spec.ts`,
 which measures the search on 398 queries and holds it to floors.
 `src/app/ruling-source.pipe.spec.ts` checks that every site the rulings cite has a spoken name (see "Routing and card detail").
+`src/app/ruling-note/ruling-note.component.spec.ts` holds the note beside a ruling (see "The note beside a ruling"):
+what it says of a ruling by its record and by its source,
+its name for a screen reader,
+when it shows,
+what another ruling in its place does,
+what Escape does,
+with the focus in the note and elsewhere,
+and what Analytics hears.
+`src/app/store/ruling-notes.spec.ts` holds what the note is told (`modelDrafted`, `modelEdited`) to never being both,
+to being the same wherever one text of one ruling is shown and to reaching the list's panels and the rules question page.
+The specs of the four places that show a ruling (`bird-card-detail.component.spec.ts`,
+`bonus-card-detail.component.spec.ts`,
+`ruling-card.component.spec.ts`,
+`ruling-finder.component.spec.ts`) each hold every ruling the place can show to having one note,
+after its source,
+with that ruling handed to it.
 `src/app/offline-files.spec.ts` covers handing the files a first visit has loaded to the service worker (see "What the service worker keeps for a visit without a connection").
 `src/app/store/view-address.spec.ts` and `src/app/view-address.service.spec.ts` cover the view kept in the address,
 and the rules question kept there with it:
@@ -187,6 +203,17 @@ a card's page or the card data (see "What the service worker keeps for a visit w
 `test/sentence-search-rows.test.mjs` holds the `Other` sheet of every workbook,
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
+`test/ruling-notes.test.mjs` holds three things about the note beside a ruling that are about files beside the app (see "The note beside a ruling"):
+every ruling the site shows,
+and every row of `rulings.tsv`,
+has a source the note can give (an `https` address of one of the four sites the rulings cite, written as a browser writes it, or the name of a document the test knows; no address is opened);
+the card data says "drafted with a language model" and "edited with a language model" of exactly the rows of which `scripts/rulings/drafted.py` says so,
+"drafted" of no ruling whose id stood in the file before the rulings pipeline,
+with the record of that file pinned,
+the one ruling of that file that a plan merged into a ruling with a new id is the one the guide names,
+and the record of commits fits the rows as they are;
+and the note's words are rows of every workbook and every language file,
+with no word written in the note's template.
 `test/fan-card-corrections.test.mjs` pins nine fields of the fan-designed promo packs that were corrected against the publisher's card files (eight slips of punctuation,
 and American Wigeon's beak,
 which counts both ways),
@@ -523,6 +550,23 @@ as many rows of the list with the line as the build's file of credits has edited
 the list's first paragraph;
 the line following the language file under the plate and in the list;
 and nothing of an edited plate for a visitor who has not chosen the plates.
+`e2e/ruling-note.spec.ts` holds the note beside a ruling in the four places that show one (see "The note beside a ruling"),
+each on a first visit:
+the mark,
+its name and what its box says,
+with "edited" and not "drafted" on a ruling that is older than the rulings pipeline;
+on a bird's page and on the rules question page the mouse,
+a finger and the keyboard,
+with Escape closing the box and then the page,
+also while the focus is not in the note (under the mouse, and after a press that leaves the focus where it was);
+that Back to another card opens no note;
+and at the two usual sizes and at 900px wide that a mark is a finger's size where a finger presses,
+does not lie on its own source's control,
+takes a press at its middle and leaves every other control of its ruling its middle,
+takes no press from a control of another ruling that its area reaches into (a bonus card whose rulings begin with a card's link is opened for that with a finger,
+and the press in the shared corner has to be the link's),
+makes no line taller (a ruling is taller only by a whole line, where the source's icon and the mark go to a line of their own),
+and that every box is inside the window with its link taking a press.
 `e2e/daily-card.spec.ts` holds a bird's card opened over the puzzle,
 from a row's button and from the reveal's card:
 the ways in,
@@ -1471,6 +1515,8 @@ Those numbers move whenever `rulings.tsv` or a general predicate changes, exactl
 Not the rulings view above.
 That one adds rulings to the card search's result by the search's own text matching; this one ranks every ruling against a sentence and shows nothing else.
 **Nothing on it is written by the app**: a result is a ruling's stored text, the cards it is filed under (links to `/card/<id>`) and its source as the card dialogs link it.
+That stored text is the site's summary of an answer,
+which the page's introduction says ("each in this site's summary") and the note beside each result says of that result (see "The note beside a ruling").
 An offline experiment on the publisher's FAQ threads settled that before any of this was built: no generated answer on the site, a search that shows existing rulings, yes.
 
 [src/app/store/ruling-finder.ts](src/app/store/ruling-finder.ts) is the search:
@@ -1721,6 +1767,167 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   a result's card in a new tab) and fails if a request to an analytics host holds `ask=` or a word of the question.
   The page's own events do not hold it either: `Rules questions`, `Rules question`, `Ruling source` with the ruling's id, `Ruling card link` with the card's name.
   The last is sent only for a click that does not move this tab (Ctrl or Cmd held): on a plain click the router closes the dialog, and with it the link's listener, before the listener runs.
+
+### The note beside a ruling
+
+A ruling's text is not the answer the publisher gave: it is the site's summary of it, and since the rulings pipeline most of those summaries were drafted with a language model.
+So every ruling, in every place the site shows one, has a small mark after its source, and the mark shows a box that says so, with the original one press away.
+[src/app/ruling-note/](src/app/ruling-note/) is the one part for all of them.
+
+- **Four places show a ruling,
+  and each hands it to `app-ruling-note`**:
+  the `#rule` template of a bird's page,
+  the bonus card's dialog,
+  the list's panel (`RulingCardComponent`) and the rules question page.
+  **A new place that shows a ruling's text puts the note beside it**, after the source, and gets a spec like the four places have: every ruling it can show, one note, that ruling handed to it.
+- **What it says is true of the row it stands on.**
+  Of every ruling: "This text is the site's summary of the ruling."
+  Then at most one sentence about a language model, where a record shows it: "It was drafted with a language model."
+  (`Ruling.modelDrafted`) of a ruling that came with the rulings pipeline, "It was edited with a language model."
+  (`Ruling.modelEdited`) of one that stood in the file before the pipeline and whose words a model has changed since.
+  Then the source:
+  "The original:" and a link named after the source's site (`rulingSite()`, the names `RulingSourcePipe` speaks) where the source is an address,
+  "Source:" and the document's name where it is one.
+  On 6 Dec 2026 `rulings.tsv` had 590 rows; 400 said "drafted", 61 "edited" and 129 neither, 582 had an address and 8 a document's name.
+  The words are `NOTE_WORDS` in `ruling-note-words.ts`,
+  rows of the `Other` sheet (`scripts/rulings/add-strings.py` adds them),
+  read through `words()` because a card's page can be drawn before its language file is there.
+  None of the rows the note brought is translated.
+  `Source`,
+  the word before a document's name,
+  is an older row that the plates' credit reads too and that eight languages have translated,
+  so in German such a note says "Quelle: Oceania Expansion rulebook" under an English sentence.
+  **That the texts older than the pipeline are the site's own wording is not something the repository shows**:
+  the file arrived whole,
+  139 rows,
+  in one commit of 1 October 2020,
+  and no file names their writer.
+- **The two flags are a record, not a guess.**
+  [scripts/rulings/drafted.py](scripts/rulings/drafted.py) says of each row of `rulings.tsv` whether a file of that folder shows that a model worded its text as it is,
+  on one of three grounds:
+  `proposal` (the text is an accepted proposal's in `proposals.json`, or the row has the id and a card of one),
+  `curation` (the text is an entry of that card's applied plan in `curation.json` that `curate.py` rewrote or merged) and `commit` (`model-edits.json` lists the row with the commit that first held its present text and the model that commit names as co-author).
+  **A ground does not say that the ruling began with a model.**
+  `curate.py` marks an entry as rewritten when all it did was put the card's name in the place of "this bird",
+  and a commit that names a model can hold a ruling that stood for years with one word changed.
+  The note said "drafted" of 62 such rows at first.
+  So which sentence a row with a ground gets goes by `before-pipeline.json`,
+  the record of the file in the last commit before the first one that names a model (186 rows under 75 ruling ids, each text as a hash of its words):
+  "drafted" where the row's ruling id is not in that file,
+  "edited" where the id is there and the row's words are not,
+  and neither where the words are the old file's (one row differs from its old text by a space at its end).
+  It goes by the id and not by the id and the card,
+  because a ruling can be filed anew:
+  five rows carry the id of a ruling that the old file had as a general one or under a card's name spelt another way.
+  It does not see a ruling of the old file whose place on its card a ruling with a new id has taken.
+  Two rows are such,
+  and both say "drafted":
+  `20230910` on Yellowhammer,
+  a model's sentence into which an applied plan of `curation.json` merged the old `20191204` with one clause of its text,
+  and `20191201` on Northern Bobwhite,
+  a model's sentence that took the place of the old `20191203a` in the commit that published it.
+  On 6 Dec 2026 those were the only two rows of the old file whose id no longer stood on their card.
+  `test/ruling-notes.test.mjs` fails on the next ruling of the old file that an applied plan merges into a new id,
+  so that its row is looked at;
+  a row that a commit replaces outright,
+  as one did Northern Bobwhite's,
+  is seen by no test.
+  "Edited" says that a model changed the words and not by how much: by one name or by most of the text.
+  The notebook imports the script and writes the two fields:
+  `true` on a card's own ruling where one holds and nothing otherwise,
+  `true` or `false` for each on every row of `general.json`;
+  no ruling has both.
+  **A row without a ground gets neither sentence,
+  and that says nothing about who wrote it**:
+  the texts that stood in the file before the pipeline (30 August 2026) and stand there unchanged have no writer the repository names.
+  The first two grounds follow the pipeline by themselves.
+  The id and card half of the first cannot tell an edited proposal from a text that a person wrote later under a proposal's id and card; no row of the second kind is known.
+  The third is a list of hashes of texts:
+  a text that a person edits later no longer fits its record,
+  loses the sentence,
+  and `drafted.py --check` (which `test/ruling-notes.test.mjs` runs) fails until `drafted.py --record` has written the list again.
+  `--record` is the one mode that reads git, and it needs the whole history; it writes both records.
+  The old file never changes, so `test/ruling-notes.test.mjs` pins its record: the clone CI makes has no history to write it from.
+  **After texts were changed in a commit that names a model as co-author, run it, then the notebook.**
+  Rows that share an id and a text never disagree,
+  which is what lets the list's panels and the rules question page,
+  which show such a ruling once,
+  carry the two fields over (`rulings.ts`, `ruling-finder.ts`; `ruling-notes.spec.ts`).
+- **A source that is a document's name stays a name.**
+  Eight rows cite "Oceania Expansion rulebook",
+  "European Expansion" or "Card update pack.",
+  and the repository holds no address for any of them,
+  so the note shows the name without a link,
+  as the places themselves do.
+  `test/ruling-notes.test.mjs` knows those three and the four sites; a source of another kind fails there until someone has decided what the note shows for it.
+- **The box is a `popover`** (`popover="manual"`),
+  placed by the component in the window's coordinates:
+  under the mark,
+  over it where the window has no room below and has it above,
+  and sideways never nearer than 8px to an edge.
+  The rulings of a bird's page stand in columns inside a scroller that cuts off what reaches out of it, so a box laid out among them would be cut.
+  In the document the box stays where it is written, after its button, which is what keeps Tab going from the mark to the link in the box inside a dialog that holds the focus.
+  A browser without `popover` gets the same box by its class, fixed in the window (not tried in such a browser).
+- **It shows on the mouse over it, on the keyboard's focus and on a press.**
+  Only a mouse hovers: a finger's press reports a pointer too, and the click that follows opens the box.
+  A press pins the box until the next press or a press anywhere else; the mouse and the focus only show it, and the mouse has `LEAVE_DELAY` (300 ms) to cross to the link.
+  **Escape closes the open box and stops there** (`stopPropagation`),
+  because the dialog or the page behind closes on the same key;
+  with the box closed the note listens for no key,
+  so a second Escape closes the page.
+  The key is heard on the document,
+  in the capturing phase,
+  for as long as the box is open,
+  and not on the note alone:
+  the box can be open while the focus is somewhere else (under the mouse, or after a press in a browser that does not give a pressed button the focus),
+  and the dialogs listen on the document's body.
+  Heard on the note alone, Escape closed the page behind an open note in those two cases.
+  **The key is stopped and never cancelled** (no `preventDefault`):
+  zone.js keeps one listener of the browser's for all the capturing key listeners of the document,
+  the first of them is the CDK's and is passive,
+  and a key cancelled from there is a console error on the built site,
+  which the unit specs cannot see and every browser test fails on.
+  When the focus was on the link it goes back to the mark, and `returning` keeps that from opening the box again.
+- **Another ruling in its place closes it.**
+  A bird's page is used again for the next card and its lists keep each place (`track $index`),
+  so the note at one place then stands on another ruling,
+  and the page gives the focus back to the control that had it.
+  The note closes when its ruling is replaced by one of another id or text,
+  and a focus that arrives before the visitor has pressed a key or a pointer opens nothing (`replaced`):
+  before that,
+  Back to another card opened the note of whatever ruling stood where the focus had been.
+  The same ruling as a new object, as when a card's language file arrives, changes nothing.
+- **The mark is 24px for a mouse and 44px for a finger, and takes no room of a line.**
+  Below 600px or on a coarse pointer the button is 44 by 44px with negative margins, so a ruling's lines are as tall as without it.
+  That box reaches 23px under its line,
+  and where the next ruling begins close under it,
+  into a control in that ruling's first line:
+  by 8.8px into a card's link in a bonus card's dialog,
+  where the rulings stand 10px apart,
+  and by 1.5px on a bird's page (measured on 6 Dec 2026 at 390px wide: on 4 of the 33 bonus cards that have rulings and on 35 of the 663 birds' pages).
+  The control is drawn later and takes the press, so the mark gives up that corner of its own area and takes nothing from the other.
+  A link in the text of the mark's own ruling is drawn before the mark,
+  and where the mark's box touches one the sliver is the mark's:
+  0.2px deep for a finger and 0.6px for a mouse,
+  in a bonus card's dialog.
+  A mark never lies on its own source's control.
+  In a bird's page and a bonus card's dialog the source's icon and the mark are in one `.marks` span that does not break,
+  so the two go to the next line together when the text's last line has no room for both:
+  that is the one way a ruling gets taller,
+  by a whole line.
+  The source's link is therefore no longer a child of `.ruling` itself, and `.marks` is a second `span` in it beside the text's; three selectors of older tests follow that.
+  The icon is `info_outline` of the icon font (see "Fonts are files of the site" for how an icon is added).
+- **For a screen reader** the mark is a button named "About this text" with `aria-expanded` and `aria-controls`,
+  and it is described by the box's sentences (`aria-describedby`) whether the box is drawn or not;
+  the box is a `role="note"` named by its title.
+- **Analytics hears nothing of the note being opened.**
+  The link in the box sends `Ruling source` with the ruling's id exactly where the source's own link beside it does (`[counted]="true"`: the list's panel and the rules question page),
+  so a visit to a source is counted the same from either link;
+  on a bird's page and in a bonus card's dialog neither link sends anything.
+- **Room for one more sentence.**
+  What a place puts between the tags of `app-ruling-note` is drawn after the note's own sentences and before the source (`<ng-content>` in `.says`), as a `.line`.
+  That is where a line about a translated text would go; nothing uses it yet.
+- **Not the note's business**: the headings stay "Official rulings", and no ruling's text, order or source was changed for it.
 
 ### Card model and the CardType discriminator
 
@@ -3506,7 +3713,7 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   `material-icons.woff2` is not the package's file either.
   The package's file has 2,189 icons in 128,352 bytes,
   which was 40% of the font bytes of a first visit;
-  [scripts/fonts/subset-material-icons.py](scripts/fonts/subset-material-icons.py) cuts it down to the icons named in `src/assets/fonts/material-icons.list` (six, 1,300 bytes),
+  [scripts/fonts/subset-material-icons.py](scripts/fonts/subset-material-icons.py) cuts it down to the icons named in `src/assets/fonts/material-icons.list`,
   with their outlines and metrics copied as they are,
   so each is drawn exactly as before.
   A `<mat-icon>` names its icon in text and the font turns the name into the glyph,
@@ -4966,6 +5173,10 @@ every merged ruling would be re-appended on the next run,
 forever.
 
 After a run: read the TSV diff, then the queues (`proposals.json` entries with `"review": "pending"`, `curation.json` plans with `confidence != high` or a non-empty `warnings`).
+The note beside a ruling says "drafted with a language model" of a row that a proposal or a plan accounts for,
+or "edited" where the ruling is older than the pipeline,
+without anything being run (see "The note beside a ruling");
+a text edited by hand afterwards in a commit that names a model as co-author needs `scripts/rulings/drafted.py --record` and the notebook once more.
 If `rulings.spec.ts` failed, a general ruling's fan-out changed — update the pinned counts in the same commit and say why.
 
 ### Species mapping

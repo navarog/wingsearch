@@ -523,7 +523,7 @@ export function renderRulingsPage(shell) {
     '<article class="card-summary" lang="en">',
     '<h1>Wingspan rules questions</h1>',
     `<p>${description}</p>`,
-    '<p>The page shows rulings as they are, with their source. It does not write an answer of its own.</p>',
+    '<p>The page shows each ruling in this site\'s summary, with its source. It does not write an answer of its own.</p>',
     '<p><a href="./">Search all Wingspan cards</a></p>',
     '</article>',
   ].join('\n')

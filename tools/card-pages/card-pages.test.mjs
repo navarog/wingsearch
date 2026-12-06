@@ -154,6 +154,10 @@ test('the rules question page carries its own head tags, the site picture and a 
   assert.match(html, /<meta name="description" content="Type a Wingspan rules question in plain words/)
   assert.match(html, /<meta property="og:description" content="Type a Wingspan rules question in plain words/)
   assert.match(html, /<app-root>\n<article class="card-summary" lang="en">\n<h1>Wingspan rules questions<\/h1>/)
+  // A ruling's text is the site's summary of an answer (the note beside each ruling says so), and
+  // this page says the same of what it shows: it used to say "rulings as they are".
+  assert.match(html, /<p>The page shows each ruling in this site's summary, with its source\. It does not write an answer of its own\.<\/p>/)
+  assert.doesNotMatch(html, /rulings as they are/)
   assert.match(html, /<meta property="og:image" content="https:\/\/navarog\.github\.io\/wingsearch\/assets\/ogimage\.jpg">/)
   assert.doesNotMatch(html, /Browse all cards of popular board game Wingspan|Not sure how to play a card/)
   assert.throws(() => renderRulingsPage(SHELL.replace('<app-root></app-root>', '<app-root>x</app-root>')), /app-root/)
